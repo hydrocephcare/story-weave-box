@@ -1,348 +1,502 @@
 {
  "medical": true,
- "clinicalScope": "Interpretation of serum alkaline phosphatase (ALP) elevation in patients of all ages presenting to low‑resource East African hospitals, focusing on common hepatic and bone causes.",
- "title": "Alkaline Phosphatase Elevation",
+ "clinicalScope": "Alkaline phosphatase as a serum biomarker and enzyme in pathology, relevant to patients with hepatobiliary, bone, or haematological disease in East African and low-resource hospital settings.",
+ "title": "Alkaline Phosphatase in Pathology",
  "subject": "Pathology",
- "summary": "Alkaline phosphatase (ALP) is an enzyme that rises when the liver, bile ducts, bone, placenta or gut are damaged. In East African settings the most frequent reasons are viral hepatitis, obstructive gallstone disease, schistosomal peri‑portal fibrosis, vitamin‑D deficiency rickets and sickle‑cell bone infarcts.",
+ "summary": "Alkaline phosphatase is an enzyme found on cell surfaces in the liver, bones, gut, placenta, and kidneys; when these tissues are damaged or growing rapidly, blood levels rise. Clinically, a raised ALP helps identify cholestasis, bone disease, or Paget's disease, and its isoenzyme pattern narrows the source.",
  "aka": [
   "Serum alkaline phosphatase",
-  "Liver‑bone enzyme"
+  "Alkaline phosphatase (ectoenzyme)"
+ ],
+ "glance": [
+  {
+   "a": "Sources",
+   "b": "Liver, bile ducts, bone, placenta, gut, and kidney produce ALP."
+  },
+  {
+   "a": "Key elevation",
+   "b": "Raised ALP with high bilirubin suggests cholestasis; with high calcium suggests bone disease."
+  },
+  {
+   "a": "Paediatric note",
+   "b": "Children have higher normal ALP due to active growth plate osteoblasts."
+  },
+  {
+   "a": "LAP test",
+   "b": "Leukocyte alkaline phosphatase is high in leukemoid reaction and low in CML."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and classification",
-   "p": "Serum alkaline phosphatase (ALP) is an ecto‑enzyme attached to the outer surface of cells in liver, bone, placenta and the gastrointestinal tract. Clinically it is reported as an activity (IU/dL) and is used as a surrogate marker of hepatobiliary or skeletal turnover. ALP elevation is classified by source (hepatic vs. bone) and by magnitude (mild 200‑400, moderate 400‑800, severe >800 IU/dL).",
+   "h": "Overview and biological role",
+   "p": "Alkaline phosphatase is a membrane-bound ectoenzyme that hydrolyses phosphate esters in an alkaline environment. It plays a key role in bone mineralisation and hepatic bile transport, and its serum level reflects activity in these tissues.",
    "b": [
-    "Normal adult range: <200 IU/dL; paediatric range higher due to growth plates.",
-    "Hepatic ALP rises with cholestasis; bone ALP rises with increased osteoblastic activity.",
-    "Isoenzyme electrophoresis or heat inactivation can separate hepatic from bone fractions when available.",
-    "Low ALP is rare and suggests hypophosphatasia or severe malnutrition."
-   ]
-  },
-  {
-   "h": "Aetiology and risk factors",
-   "p": "In low‑resource East Africa the leading drivers of raised ALP are infections, nutritional deficiencies and hereditary haemoglobinopathies. Understanding local epidemiology guides the differential.",
-   "b": [
-    "Viral hepatitis B/C (common in HIV co‑infection).",
-    "Obstructive biliary disease: gallstones, schistosomal peri‑portal fibrosis, HIV‑related cholangiopathy.",
-    "Bone disease: vitamin‑D deficiency rickets/osteomalacia, sickle‑cell bone infarcts, Paget disease (rare), metastatic bone disease.",
-    "Pregnancy (third trimester physiological rise) and intestinal infection with severe diarrhoea (minor rise)."
-   ]
-  },
-  {
-   "h": "Pathogenesis step by step",
-   "p": "ALP is released from damaged hepatocyte canalicular membranes or activated osteoblasts. In cholestasis bile acids accumulate, stretching the canalicular membrane and stimulating ALP synthesis. In bone, low vitamin D or hypoxia triggers osteoblast proliferation, increasing ALP synthesis to remodel bone matrix.",
-   "b": [
-    "Hepatic: obstruction → ↑ bile pressure → membrane disruption → ALP spill into serum.",
-    "Bone: low 25‑OH vitamin D → secondary hyperparathyroidism → ↑ osteoblastic activity → ALP release.",
-    "Sickle‑cell: vaso‑occlusive infarcts → local bone necrosis → reparative osteoblast surge.",
-    "Schistosomiasis: peri‑portal fibrosis compresses bile ducts, mimicking mechanical obstruction."
-   ]
-  },
-  {
-   "h": "Gross morphology",
-   "p": "ALP itself is a soluble protein; the term ‘gross morphology’ refers to the macroscopic appearance of organs that produce it when disease is present. In cholestatic liver disease the gallbladder may be distended and the bile ducts appear thickened. In rickets the growth plates are widened and the metaphysis shows cupping on radiographs.",
-   "b": [
-    "Obstructive jaundice: palpable gallbladder (Courvoisier sign) if cystic duct patent.",
-    "Schistosomal peri‑portal fibrosis: firm, nodular liver on palpation.",
-    "Rickets: bowing of long bones, frontal bossing, and widened wrists.",
-    "Paget disease: enlarged, deformed skull or pelvis on inspection."
-   ]
-  },
-  {
-   "h": "Microscopic morphology",
-   "p": "Histology reveals the tissue‑specific changes that drive ALP release. In the liver, cholangiocyte proliferation and bile duct plugging are seen; in bone, increased osteoid seams and active osteoblasts dominate.",
-   "b": [
-    "Liver biopsy (when available): bile duct proliferation, portal fibrosis, inflammatory infiltrates.",
-    "Bone biopsy (rare): thickened osteoid seams, numerous cuboidal osteoblasts, reduced mineralisation front.",
-    "Placental tissue (pregnancy): syncytiotrophoblasts with abundant ALP granules.",
-    "Intestinal mucosa in severe diarrhoea: villous blunting without specific ALP changes."
-   ]
-  },
-  {
-   "h": "Clinical manifestations",
-   "p": "Symptoms reflect the organ of origin. Hepatic ALP rise presents with jaundice, pruritus and right upper‑quadrant discomfort; bone ALP rise presents with bone pain, deformities, or fractures. Systemic features such as fatigue or weight loss may accompany both.",
-   "b": [
-    "Hepatic: yellow sclerae, dark urine, pale stools, itching, RUQ tenderness.",
-    "Bone: leg pain, difficulty walking, bowing of legs in children, pathological fractures.",
-    "Pregnancy: usually asymptomatic; ALP rise noted incidentally.",
-    "Severe elevation (>800 IU/dL) often heralds obstructive jaundice or extensive bone disease."
-   ]
-  },
-  {
-   "h": "Investigations and diagnostic criteria",
-   "p": "Interpretation hinges on pattern recognition and selective testing. In low‑resource settings, a limited panel can still differentiate hepatic from bone sources.",
+    "ALP is concentrated in the canalicular (bile-side) membrane of hepatocytes and rises markedly in cholestasis or bile duct obstruction.",
+    "In bone, ALP is secreted by active osteoblasts during matrix mineralisation; levels reflect osteoblastic activity, not osteoclastic resorption.",
+    "During the third trimester, placental ALP crosses into maternal circulation, producing a physiological rise in normal pregnancy.",
+    "Growing children have higher ALP than adults because of active growth-plate chondrocytes and osteoblasts laying down new bone.",
+    "In East African hospitals, the commonest causes of raised ALP are obstructive jaundice from gallstones, viral hepatitis, schistosomal peri-portal fibrosis, and vitamin-D deficiency rickets.",
+    "Serum ALP above 200 IU/dL in an adult is considered elevated; paediatric ranges are proportionally higher due to skeletal growth."
+   ],
    "t": [
     {
-     "a": "Serum ALP activity",
-     "b": "Is ALP elevated? – Confirms the presence of hepatobiliary or skeletal turnover."
+     "a": "Total serum ALP",
+     "b": "Screening test; elevated in hepatobiliary obstruction, Paget's disease, rickets, osteomalacia, and healing fractures."
     },
     {
-     "a": "Gamma‑glutamyl transferase (GGT)",
-     "b": "Is the source hepatic? – Elevated GGT supports hepatic origin; normal GGT suggests bone."
-    },
-    {
-     "a": "Serum calcium, phosphate, PTH, 25‑OH vitamin D",
-     "b": "Is bone turnover driven by vitamin‑D deficiency? – Low vitamin D with low/normal calcium and low phosphate points to rickets/osteomalacia."
-    },
-    {
-     "a": "Abdominal ultrasound (or bedside ultrasound)",
-     "b": "Is there biliary obstruction? – Dilated intra‑hepatic ducts or gallstones confirm hepatic cause."
-    },
-    {
-     "a": "Radiographs of long bones",
-     "b": "Is bone disease present? – Looser’s zones, metaphyseal cupping, or osteolytic lesions indicate skeletal origin."
+     "a": "ALP isoenzymes or heat inactivation",
+     "b": "Separates hepatic from bone ALP; heat stability distinguishes Regan (placental) isoenzyme from others."
     }
    ]
   },
   {
-   "h": "Grading and staging",
-   "p": "Severity is graded by ALP magnitude and by organ‑specific complications. No universal staging system exists, but clinicians use pragmatic categories.",
+   "h": "Structure and key components",
+   "p": "Alkaline phosphatase is a zinc- and magnesium-dependent glycoprotein dimer anchored to cell membranes by a GPI (glycosylphosphatidylinositol) anchor. Several gene products produce tissue-specific isoenzymes.",
    "b": [
-    "Mild (200‑400 IU/dL): usually asymptomatic; monitor and seek cause.",
-    "Moderate (400‑800 IU/dL): may have jaundice or bone pain; start targeted therapy.",
-    "Severe (>800 IU/dL): high risk of obstructive jaundice, cholangitis, or pathological fractures; urgent referral.",
-    "Complication‑based staging: hepatic (Child‑Pugh for cirrhosis) or bone (fracture risk scores)."
+    "Each monomer is approximately 50 kDa; the active enzyme functions as a homodimer with two catalytic zinc ions per active site.",
+    "The ALPL gene encodes the tissue-nonspecific (TNSALP) isoenzyme found in liver, bone, kidney, and gut.",
+    "Separate genes encode the liver/biliary-bone ALP and the placental (Regan) isoenzyme, which is heat-stable unlike other forms.",
+    "The Regan isoenzyme (also called placental-type) can be produced by certain malignancies such as testicular carcinoma and appears in pregnancy.",
+    "A quaternary structure with tightly bound zinc and magnesium ions is essential for catalytic hydrolysis of phosphate monoesters at pH 8-10.",
+    "GPI anchoring releases soluble ALP into circulation when cells are damaged or during high-turnover states."
+   ],
+   "t": [
+    {
+     "a": "Heat inactivation test",
+     "b": "Incubating serum at 56 degrees Celsius for 10 minutes denatures liver and bone ALP but spares the heat-stable Regan (placental) isoenzyme."
+    },
+    {
+     "a": "Electrophoresis",
+     "b": "Separates hepatic, bone, and placental bands to identify the tissue source of elevated ALP."
+    }
    ]
   },
   {
-   "h": "Complications and prognosis",
-   "p": "Unaddressed causes of ALP elevation can lead to organ failure. Prognosis depends on underlying disease rather than the enzyme level alone.",
+   "h": "Pathway or mechanism step by step",
+   "p": "ALP catalyses the hydrolysis of organic phosphate esters to release inorganic phosphate, especially under alkaline conditions. In bone, the released phosphate combines with calcium to form hydroxyapatite crystals.",
    "b": [
-    "Obstructive jaundice → cholangitis, hepatic failure, mortality if untreated.",
-    "Severe rickets → growth retardation, permanent deformities, hypocalcaemic seizures.",
-    "Sickle‑cell bone crisis → avascular necrosis, chronic pain, reduced mobility.",
-    "Persistent unexplained ALP >800 IU/dL → consider malignancy; prognosis varies widely."
+    "Step 1: Substrate (e.g., sodium phenylphosphate) binds to the active site containing zinc ions on the membrane-bound enzyme.",
+    "Step 2: Zinc-activated water performs nucleophilic attack on the phosphorus atom of the ester bond.",
+    "Step 3: The phosphate monoester is cleaved, releasing inorganic phosphate and the corresponding alcohol.",
+    "Step 4: In bone, locally released inorganic phosphate combines with calcium at the mineralisation front to form hydroxyapatite.",
+    "Step 5: In hepatocytes, ALP on the canalicular membrane participates in bile acid transport regulation and phosphate homeostasis.",
+    "Step 6: Cell injury or increased synthesis releases soluble ALP into the bloodstream, raising measured serum levels."
+   ],
+   "t": [
+    {
+     "a": "Serum inorganic phosphate",
+     "b": "Low phosphate with high ALP suggests osteomalacia or vitamin-D deficiency where mineralisation is impaired."
+    },
+    {
+     "a": "Serum calcium",
+     "b": "Low or normal calcium with high ALP and high PTH indicates secondary hyperparathyroidism from renal or vitamin-D deficiency."
+    }
    ]
   },
   {
-   "h": "Treatment principles",
-   "p": "Management targets the underlying aetiology, supports organ function, and monitors ALP trends. In low‑resource settings, inexpensive interventions are prioritized.",
+   "h": "Enzymes and cofactors",
+   "p": "Alkaline phosphatase requires divalent metal ions as cofactors for catalytic activity. Its regulation and related enzymes provide additional diagnostic clues in haematological and metabolic disease.",
    "b": [
-    "Hepatic cholestasis: treat underlying infection (e.g., tenofovir for HBV), relieve obstruction (ERCP if available, otherwise surgical drainage).",
-    "Vitamin‑D deficiency rickets: high‑dose oral vitamin D3 (cholecalciferol) plus calcium supplementation; re‑measure ALP after 4‑6 weeks.",
-    "Sickle‑cell bone crisis: analgesia, hydration, blood transfusion if severe; hydroxyurea long‑term to reduce crises.",
-    "Avoid drugs that increase bone turnover (phenytoin, high‑dose vitamin A) unless indicated."
+    "Zinc is the essential catalytic cofactor; each active site contains one zinc ion activated by a second magnesium or manganese ion.",
+    "Magnesium acts as a structural cofactor stabilising the enzyme conformation and enhancing substrate binding at the active site.",
+    "Leukocyte alkaline phosphatase (LAP) score assesses neutrophil ALP; it is high in leukemoid reactions and infections but low in chronic myelogenous leukaemia.",
+    "In CML, the BCR-ABL fusion gene suppresses neutrophil ALP production, giving a characteristically low LAP score.",
+    "Parathyroid hormone stimulates osteoblast ALP synthesis as part of the bone response to hypocalcaemia.",
+    "Vitamin D (calcitriol) promotes osteoblast differentiation and ALP gene transcription, linking mineral metabolism to bone ALP levels."
+   ],
+   "t": [
+    {
+     "a": "LAP score",
+     "b": "High in leukemoid reaction, polycythaemia vera, and aplastic anaemia; low in CML and paroxysmal nocturnal haemoglobinuria."
+    },
+    {
+     "a": "Bone-specific ALP",
+     "b": "Confirms osteoblastic origin when total ALP is elevated; useful in distinguishing bone from hepatic disease."
+    }
    ]
   },
   {
-   "h": "Clinical‑pathological correlations",
-   "p": "Linking lab patterns to tissue changes improves diagnostic confidence. A high ALP with normal GGT and low vitamin D points to bone disease, whereas a high ALP with raised GGT and dilated ducts on ultrasound indicates hepatic cholestasis.",
+   "h": "Regulation",
+   "p": "Alkaline phosphatase is an ectoenzyme anchored to cell membranes, especially in bile duct epithelium, osteoblasts, placenta and intestinal cells. Its serum level reflects synthesis and release from these tissues.",
    "b": [
-    "Hepatic ALP ↑ + GGT ↑ + bilirubin ↑ → cholestasis.",
-    "Bone ALP ↑ + GGT normal + low vitamin D → rickets/osteomalacia.",
-    "ALP ↑ + leukocyte alkaline phosphatase (LAP) ↑ → reactive leukocytosis, not CML.",
-    "Persistent severe ALP ↑ despite treatment → consider metastatic bone disease."
+    "ALP is a membrane-bound ectoenzyme cleaving phosphate esters at alkaline pH; it is not a single enzyme but a family of isoenzymes.",
+    "Hepatic ALP is induced by bile acid accumulation in cholestasis; bile salts stimulate synthesis and release from canalicular membranes.",
+    "Bone ALP is released by osteoblasts during active bone formation; PTH and vitamin D upregulate osteoblastic activity.",
+    "Placental ALP rises progressively in pregnancy, produced by syncytiotrophoblast; it appears from about six weeks of gestation.",
+    "Intestinal ALP is induced after meals and in conditions with high intestinal absorption; it is also raised in pregnancy.",
+    "Leucocyte ALP is produced by neutrophils and is used to distinguish leukaemoid reaction from chronic myeloid leukaemia."
+   ],
+   "t": [
+    {
+     "a": "Isoenzyme sources",
+     "b": "Liver, bone, placenta, intestine, leucocytes each contribute a distinct isoenzyme separable by electrophoresis or heat inactivation."
+    }
+   ]
+  },
+  {
+   "h": "Integration and energy balance",
+   "p": "ALP participates in phosphate homeostasis by hydrolysing pyrophosphate, an inhibitor of mineralisation, thereby promoting hydroxyapatite deposition in bone. It also aids intracellular phosphate transport in the gut.",
+   "b": [
+    "In bone, ALP removes pyrophosphate which inhibits hydroxyapatite crystal formation, thus enabling normal mineralisation of osteoid matrix.",
+    "In vitamin D deficiency, unmineralised osteoid accumulates, osteoblasts proliferate, and ALP rises as a compensatory bone-formation marker.",
+    "In renal failure, phosphate retention stimulates FGF-23 and secondary hyperparathyroidism, raising both PTH and bone ALP.",
+    "ALP in the intestinal brush border aids phosphate uptake; hypophosphataemia downregulates intestinal ALP as a protective mechanism.",
+    "In hepatobiliary disease, impaired bile flow causes intracellular cholate accumulation that induces ALP gene transcription in cholangiocytes.",
+    "Pregnancy creates a high-turnover state with placental ALP, increased bone turnover from fetal demand, and intestinal ALP from dietary calcium absorption."
+   ],
+   "t": [
+    {
+     "a": "Vitamin D deficiency axis",
+     "b": "Low vitamin D causes low calcium, secondary PTH rise, phosphate wasting, and high ALP from compensatory osteoblastic activity."
+    }
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Raised ALP narrows to hepatobiliary or bone origin; in East African settings the commonest causes are obstructive jaundice, viral hepatitis, vitamin D deficiency rickets, and schistosomal periportal fibrosis.",
+   "b": [
+    "Obstructive jaundice from gallstones or cholangiocarcinoma produces marked ALP elevation with conjugated hyperbilirubinaemia and dark urine.",
+    "Osteomalacia and rickets in vitamin D deficiency show ALP usually below 200 IU/dL with low phosphate and raised PTH.",
+    "Paget's disease of bone causes markedly elevated ALP with normal calcium and phosphate due to intense osteoblastic activity.",
+    "Sickle cell disease raises ALP from bone infarction and increased marrow turnover, confounding interpretation in paediatric patients.",
+    "Chronic myeloid leukaemia shows low leucocyte ALP, whereas leukaemoid reaction shows high LAP, aiding differential diagnosis.",
+    "Hyperparathyroidism raises bone ALP through increased osteoclastic and osteoblastic coupling; serum calcium is high and phosphate is low."
+   ],
+   "t": [
+    {
+     "a": "Cholestatic vs bone pattern",
+     "b": "High ALP with high GGT and bilirubin indicates hepatobiliary origin; high ALP with normal GGT suggests bone or placental source."
+    },
+    {
+     "a": "LAP score",
+     "b": "Low LAP supports CML; high LAP supports leukaemoid reaction, pregnancy, or infection."
+    }
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Normal adult ALP is below 200 IU/dL; paediatric values are higher due to growth plate activity. Interpretation requires clinical context and fractionation when origin is unclear.",
+   "b": [
+    "Confirm raised ALP by repeating the assay; rule out physiological causes such as pregnancy, healing fracture, or childhood growth.",
+    "Measure GGT alongside ALP; a concurrent GGT rise confirms hepatobiliary origin rather than bone disease.",
+    "If GGT is normal, check calcium, phosphate, PTH, and vitamin D to evaluate bone or renal causes.",
+    "Isoenzyme electrophoresis or heat inactivation at 56 degrees Celsius separates bone-labile from liver-stable ALP fractions.",
+    "In obstructive jaundice, ALP may rise to several times the upper limit; degree of elevation does not indicate severity.",
+    "Trend ALP serially in Paget's disease or hyperparathyroidism to monitor treatment response and detect recurrence or complication."
+   ],
+   "t": [
+    {
+     "a": "GGT",
+     "b": "Confirms hepatic origin of raised ALP; elevated GGT with high ALP indicates cholestasis or infiltrative liver disease."
+    },
+    {
+     "a": "Bone-specific ALP",
+     "b": "Measures the bone isoenzyme directly; avoids need for GGT when bone disease is suspected and liver function is normal."
+    }
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Alkaline phosphatase (ALP) is an enzyme found in liver, bile ducts, bone, placenta and gut. A raised level usually means cholestasis or increased bone turnover.",
+   "b": [
+    "Hepatic ALP rises when bile flow is blocked or bile ducts are injured, as in gallstone obstruction or schistosomal peri-portal fibrosis.",
+    "Bone ALP rises with increased osteoblastic activity, such as rickets from vitamin D deficiency, healing fractures or Paget disease.",
+    "Normal adult range is below 200 IU/dL; children have higher values because of growing bone.",
+    "Isoenzyme electrophoresis or heat inactivation separates liver ALP from bone ALP.",
+    "Low leukocyte alkaline phosphatase supports chronic myeloid leukaemia; high values occur in reactive leukocytosis.",
+    "ALP may be raised in pregnancy because of placental production."
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "ALP itself is not treated; the underlying disorder is managed. Treating the cause should lower ALP.",
+   "b": [
+    "Relieve biliary obstruction with surgery or endoscopic drainage when gallstones or strictures block the duct.",
+    "Treat vitamin D deficiency with supplementation and correct calcium intake to lower bone ALP in rickets.",
+    "Manage schistosomiasis with praziquantel to reduce peri-portal fibrosis and cholestatic enzyme rise.",
+    "Treat sickle-cell bone crises with hydration, analgesia and oxygen; ALP may rise during infarct healing.",
+    "Monitor serial ALP to assess response to treatment in cholestatic or metabolic bone disease.",
+    "Do not give drugs solely to lower ALP; it is a marker, not a disease target."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Do not assume a raised ALP always means liver disease. Bone and placental sources are common causes.",
+   "b": [
+    "Do not diagnose hepatitis from ALP alone; transaminases rise more in hepatocellular injury.",
+    "Do not ignore pregnancy as a cause of raised ALP from placental enzyme.",
+    "Do not forget children normally have higher ALP because of active growth plates.",
+    "Do not confuse total ALP with isoenzyme source without electrophoresis or fractionation.",
+    "Do not treat the enzyme; treat the underlying cholestatic, bone or placental condition.",
+    "Do not use a single ALP value to judge severity without clinical context."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "When faced with an elevated ALP on a ward round, follow a systematic algorithm: confirm elevation, categorize source, order focused tests, and initiate condition‑specific therapy while arranging referral if severe.",
+   "p": "Ask about jaundice, itch, bone pain, fractures, pregnancy and diet. Examine for jaundice, hepatomegaly and bony tenderness.",
    "b": [
-    "Step 1: Repeat ALP to exclude lab error.",
-    "Step 2: Check GGT or AST/ALT to differentiate hepatic vs bone.",
-    "Step 3: Assess calcium, phosphate, vitamin D, PTH for bone aetiology.",
-    "Step 4: Perform bedside ultrasound for biliary dilation if hepatic suspected.",
-    "Step 5: Start empiric therapy (e.g., vitamin D for deficiency, antibiotics for cholangitis) while awaiting results."
+    "Check total ALP with gamma-glutamyl transferase to confirm hepatic origin.",
+    "Measure calcium, phosphate, vitamin D and PTH when bone disease is suspected.",
+    "Request liver ultrasound to look for dilated bile ducts or gallstones.",
+    "Use ALP isoenzyme studies if the source remains unclear after initial tests.",
+    "Present as raised ALP with likely hepatic or bone source pending further tests.",
+    "Mention common East African causes such as viral hepatitis, schistosomiasis and nutritional rickets."
+   ],
+   "t": [
+    {
+     "a": "Gamma-glutamyl transferase",
+     "b": "Rises with hepatic ALP; normal GGT suggests bone or placental source."
+    },
+    {
+     "a": "Liver ultrasound",
+     "b": "Shows dilated bile ducts in obstruction or normal ducts in hepatocellular disease."
+    },
+    {
+     "a": "ALP isoenzyme electrophoresis",
+     "b": "Separates liver, bone, placental and intestinal ALP fractions."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Progressive jaundice, encephalopathy, or fever → possible cholangitis.",
-  "Severe bone pain with deformity or inability to bear weight → risk of fracture.",
-  "ALP >800 IU/dL without clear cause → urgent specialist evaluation."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can a normal ALP rule out liver disease?",
-   "a": "No; early hepatitis may have normal ALP. Look at transaminases and clinical picture."
+   "q": "How do I tell if a raised ALP is liver or bone in origin?",
+   "a": "Check GGT and ALT. If GGT is also raised, the source is hepatobiliary. If GGT is normal with raised ALP, suspect bone disease. In pregnancy, placental ALP may also raise GGT-negative ALP."
   },
   {
-   "q": "Why is GGT useful in low‑resource settings?",
-   "a": "GGT is cheap and rises with hepatic ALP but not with bone ALP, helping source identification."
+   "q": "Why is ALP very high in children without obvious disease?",
+   "a": "Growing children have active osteoblasts at growth plates, producing physiological bone ALP. Paediatric reference ranges are higher than adult ranges and should not be interpreted using adult cut-offs."
   },
   {
-   "q": "Is a high ALP always dangerous?",
-   "a": "It signals disease activity; severity depends on the underlying cause, not the enzyme itself."
+   "q": "Does ALP fall after successful treatment of obstructive jaundice?",
+   "a": "Yes. ALP is induced by bile salt accumulation and falls gradually after relief of obstruction, but the decline may take weeks, so a persistently high level does not mean failed surgery."
   }
  ],
  "exam": [
-  "A 7‑year‑old child from a rural clinic has bowed legs, low calcium and an ALP of 650 IU/dL. What is the most likely diagnosis and first‑line treatment? — Vitamin‑D deficiency rickets; give high‑dose vitamin D3 and calcium, monitor ALP for decline.",
-  "A 45‑year‑old man with known hepatitis B presents with jaundice and ALP 900 IU/dL. GGT is also markedly raised. What is the next best step? — Assess for obstructive cholangiopathy (ultrasound); if stones or strictures found, arrange ERCP or surgical drainage.",
-  "In a patient with sickle‑cell disease, ALP is 720 IU/dL and GGT is normal. What does this pattern suggest? — Bone‑derived ALP from a vaso‑occlusive bone crisis; manage pain, hydration, consider transfusion.",
-  "Why might leukocyte alkaline phosphatase be high in a patient with a white‑cell count of 80 ×10⁹/L? — Reactive leukocytosis (leukemoid reaction); low LAP would suggest chronic myeloid leukaemia.",
-  "A pregnant woman in her third trimester has an ALP of 210 IU/dL, GGT normal, and no symptoms. How should this be interpreted? — Physiological placental ALP rise; no further work‑up needed.",
-  "What laboratory test can you use when GGT is unavailable to differentiate hepatic from bone ALP? — Compare AST/ALT ratio; disproportionate ALP with normal transaminases points to bone origin.",
-  "A patient with severe malaria has an ALP of 380 IU/dL and mild transaminase rise. What is the most likely cause of the ALP elevation? — Minor hepatic involvement due to malaria‑related cholestasis; treat malaria and re‑check after recovery.",
-  "How does schistosomal peri‑portal fibrosis cause ALP elevation? — Fibrosis compresses intra‑hepatic bile ducts, producing cholestasis and hepatic ALP release.",
-  "When is an ALP level considered ‘severe’ and what urgent action does it trigger? — >800 IU/dL; prompts urgent imaging and specialist referral for possible obstructive jaundice or aggressive bone disease.",
-  "Explain why low vitamin D leads to high ALP in the context of calcium‑phosphate homeostasis. — Vitamin D deficiency reduces intestinal calcium absorption, causing secondary hyperparathyroidism; PTH stimulates osteoblasts, raising ALP."
+  "A 55-year-old woman presents with painless jaundice and ALP of 450 IU/L. What is your next investigation? — Ultrasound abdomen to assess bile duct dilatation; if dilated, proceed to ERCP for diagnosis and therapeutic drainage.",
+  "A patient with bone pain has ALP 380 IU/L, normal GGT, normal calcium and normal phosphate. What diagnosis do you consider? — Osteomalacia or Paget's disease; check vitamin D level and consider bone-specific ALP or plain radiographs.",
+  "Why do you check GGT when ALP is elevated? — GGT confirms hepatobiliary origin; it is induced by bile acids and drugs, so a raised GGT alongside ALP points to cholestasis rather than bone disease.",
+  "A pregnant woman in her third trimester has ALP 320 IU/L. How do you interpret this? — Placental ALP production raises total ALP physiologically in late pregnancy; isolated ALP elevation without jaundice or other LFT abnormalities is expected.",
+  "In a patient with suspected vitamin D deficiency rickets, what is the expected biochemical profile? — Low or normal calcium, low phosphate, raised PTH, and raised ALP due to increased osteoblastic activity at unmineralised growth plates.",
+  "How do you differentiate CML from a leukemoid reaction using leukocyte alkaline phosphatase? — LAP score is low in CML and high in leukemoid reaction; this is a classical but less-used test now replaced by BCR-ABL molecular testing.",
+  "A patient with extrahepatic biliary obstruction has ALP 500 IU/L. After surgical relief, ALP remains at 400 IU/L one week later. Is this concerning? — No; ALP has a long half-life and falls slowly over weeks after decompression; clinical improvement and falling bilirubin are more reliable early markers.",
+  "What are the common causes of raised ALP in East African adults? — Obstructive gallstone disease, viral hepatitis, schistosomal peri-portal fibrosis, vitamin D deficiency, bone metastases, and Paget's disease are the most frequent.",
+  "A child presents with bowing deformities and ALP is markedly elevated. What additional tests confirm rickets? — Radiographs showing widened, cupped metaphyses; low serum phosphate; low or normal calcium; elevated PTH; and low 25-hydroxyvitamin D.",
+  "Why might ALP be raised in a patient with a femoral neck fracture awaiting surgery? — Increased osteoblastic activity during fracture healing releases bone-specific ALP; the elevation is local and usually modest, not in the range of cholestasis.",
+  "A patient with known schistosomiasis has isolated ALP elevation of 260 IU/L. What complication do you suspect? — Schistosomal peri-portal fibrosis causing partial biliary obstruction or portal hypertension with subclinical cholestasis.",
+  "What is the significance of an isolated raised ALP with entirely normal liver transaminases and bilirubin? — Consider infiltrative liver disease (granulomas, metastases), early partial obstruction, bone disease, or Paget's; imaging and GGT help distinguish."
  ],
  "mcqs": [
   {
-   "q": "A 30‑year‑old woman presents with pruritus, jaundice and an ALP of 720 IU/dL. GGT is normal. Which is the most likely explanation?",
+   "q": "A 32-year-old woman at 36 weeks of pregnancy has an isolated alkaline phosphatase of 450 IU/dL with normal ALT, normal bilirubin, and no symptoms. What is the most likely explanation?",
    "o": [
-    "Obstructive gallstone disease",
-    "Pregnancy‑related placental ALP",
-    "Vitamin‑D deficiency rickets",
-    "Hepatic metastasis",
-    "Acute viral hepatitis"
+    "Obstructive jaundice from a bile-duct stone",
+    "Viral hepatitis",
+    "Placental production of alkaline phosphatase",
+    "Osteomalacia",
+    "Paget's disease of bone"
    ],
    "a": 2,
-   "e": "Normal GGT makes a hepatic source unlikely; high ALP with normal calcium/phosphate suggests bone origin, most common in this setting is vitamin‑D deficiency rickets."
+   "e": "ALP has a placental isoenzyme produced in the third trimester, causing physiological elevation. Viral hepatitis and obstructive jaundice would raise ALT or bilirubin. Osteomalacia and Paget's are bone causes but less likely without risk factors in pregnancy."
   },
   {
-   "q": "In a child with sickle‑cell disease, ALP is markedly raised but GGT is normal. Which additional finding supports a bone‑derived ALP?",
+   "q": "A 6-year-old boy presents with bowing of the legs, wrist widening, and delayed fontanelle closure. Labs show calcium low-normal, phosphate low, PTH elevated, and ALP markedly raised. What is the deficiency responsible?",
    "o": [
-    "Elevated bilirubin",
-    "Low serum phosphate",
-    "Elevated serum calcium",
-    "Radiographic metaphyseal cupping",
-    "Elevated serum amylase"
-   ],
-   "a": 3,
-   "e": "Metaphyseal cupping on X‑ray is classic for bone turnover in sickle‑cell bone infarcts; other options point to hepatic or pancreatic pathology."
-  },
-  {
-   "q": "Which of the following is the most cost‑effective initial test to differentiate hepatic from bone ALP in a district hospital without isoenzyme electrophoresis?",
-   "o": [
-    "Serum calcium",
-    "Serum GGT",
-    "Serum albumin",
-    "Serum bilirubin",
-    "Serum alkaline phosphatase isoenzyme assay"
-   ],
-   "a": 1,
-   "e": "GGT rises with hepatic ALP but not with bone ALP, making it the cheapest and most informative test."
-  },
-  {
-   "q": "A patient with known chronic hepatitis B has an ALP of 850 IU/dL and a bilirubin of 12 mg/dL. Ultrasound shows dilated intra‑hepatic ducts. What is the most appropriate next step?",
-   "o": [
-    "Start high‑dose vitamin D",
-    "Arrange ERCP for stone removal",
-    "Prescribe phenytoin",
-    "Observe and repeat labs in 2 weeks",
-    "Give oral antibiotics only"
-   ],
-   "a": 1,
-   "e": "Dilated ducts indicate obstructive cholangiopathy; ERCP (or surgical drainage if unavailable) is required to relieve obstruction."
-  },
-  {
-   "q": "Which condition is least likely to cause a severe (>800 IU/dL) ALP elevation in an East African adult?",
-   "o": [
-    "Paget disease of bone",
-    "Obstructive gallstone disease",
-    "Vitamin‑D deficiency rickets",
-    "Schistosomal peri‑portal fibrosis",
-    "Metastatic prostate cancer"
+    "Calcium deficiency",
+    "Vitamin C deficiency",
+    "Vitamin D deficiency",
+    "Iron deficiency",
+    "Folate deficiency"
    ],
    "a": 2,
-   "e": "Vitamin‑D deficiency usually causes moderate rises; severe elevations are typical of obstructive biliary disease or high‑turnover bone disease like Paget or metastasis."
+   "e": "Vitamin D deficiency rickets causes low or normal calcium, low phosphate, raised PTH (secondary hyperparathyroidism), and high ALP from increased osteoblastic activity. Vitamin C deficiency causes scurvy, not this biochemical pattern."
   },
   {
-   "q": "Leukocyte alkaline phosphatase (LAP) is high in which scenario?",
+   "q": "A 45-year-old man with prolonged jaundice has ALP of 600 IU/dL, GGT of 400 IU/dL, and conjugated bilirubin of 120 micromol/L. Which additional test best confirms the ALP elevation is hepatobiliary in origin?",
    "o": [
+    "Serum amylase",
+    "Heat inactivation of the sample",
+    "Serum creatinine",
+    "Complete blood count",
+    "Urinalysis"
+   ],
+   "a": 1,
+   "e": "Heat inactivation (or electrophoresis) separates hepatic/bone ALP isoenzymes. A raised GGT alongside ALP also strongly suggests hepatobiliary origin. Amylase, creatinine, CBC, and urinalysis do not distinguish ALP isoenzymes."
+  },
+  {
+   "q": "A 28-year-old woman with a leukemoid reaction (WBC 80 × 10⁹/L, predominantly neutrophils) is being evaluated. Which stain result helps distinguish a leukemoid reaction from chronic myeloid leukaemia?",
+   "o": [
+    "Myeloperoxidase stain",
+    "Sudan Black B stain",
+    "Leukocyte alkaline phosphatase (LAP) score",
+    "Periodic acid–Schiff stain",
+    "Flow cytometry for CD34"
+   ],
+   "a": 2,
+   "e": "LAP score is elevated in a leukemoid (reactive) process and low in CML. This is a classic distinguishing test in resource-limited settings where flow cytometry may be unavailable. The other stains do not reliably differentiate these two conditions."
+  },
+  {
+   "q": "A 55-year-old man with sickle-cell disease presents with bone pain. His ALP is 350 IU/dL, calcium is 2.3 mmol/L, phosphate is normal, and renal function is normal. What is the most likely cause of the elevated ALP?",
+   "o": [
+    "Obstructive jaundice",
+    "Vitamin D deficiency",
+    "Increased osteoblastic activity from bone infarction",
+    "Pregnancy",
+    "Pulmonary embolism"
+   ],
+   "a": 2,
+   "e": "Bone infarction in sickle-cell disease activates osteoblasts, raising bone-derived ALP. Calcium and phosphate are typically normal. Obstructive jaundice would raise GGT and bilirubin. Pregnancy is not applicable in a male patient."
+  },
+  {
+   "q": "A 50-year-old woman with known schistosomal liver fibrosis presents with ascites. Her ALP is 280 IU/dL, ALT is 40 IU/dL, and albumin is 28 g/L. Which mechanism best explains the modestly raised ALP?",
+   "o": [
+    "Vitamin D deficiency",
+    "Placental isoenzyme production",
+    "Periportal fibrosis causing partial biliary obstruction",
+    "Paget's disease of bone",
+    "Hyperparathyroidism"
+   ],
+   "a": 2,
+   "e": "Schistosomal periportal fibrosis causes presinusoidal portal hypertension and can compress intrahepatic bile ducts, producing mild cholestasis and raised ALP. The normal ALT with low albumin fits fibrosis rather than active hepatocellular injury. Other options have no supporting features here."
+  },
+  {
+   "q": "A 12-year-old child in an East African hospital has bowing of the legs, wrist widening, low serum calcium, low phosphate, high PTH and high alkaline phosphatase. What is the most likely diagnosis?",
+   "o": [
+    "Osteomalacia",
+    "Rickets",
+    "Osteoporosis",
+    "Osteopetrosis",
+    "Paget disease"
+   ],
+   "a": 1,
+   "e": "Growing child with bowing, wrist widening, low calcium, low phosphate, high PTH and high ALP fits rickets due to vitamin D deficiency. Osteomalacia occurs after growth plates close. Osteoporosis and osteopetrosis do not show this biochemical pattern. Paget disease is uncommon in children."
+  },
+  {
+   "q": "A 45-year-old woman has high alkaline phosphatase, high gamma-glutamyl transferase, high bilirubin and right upper quadrant pain. Which condition best explains the enzyme pattern?",
+   "o": [
+    "Viral hepatitis",
+    "Obstructive gallstone disease",
+    "Sickle-cell bone infarct",
+    "Schistosomal peri-portal fibrosis",
+    "Vitamin D deficiency"
+   ],
+   "a": 1,
+   "e": "High ALP with high GGT and bilirubin indicates cholestasis from biliary obstruction, classically gallstone disease. Viral hepatitis mainly raises transaminases. Bone infarct raises bone ALP without GGT or bilirubin. Schistosomal fibrosis and vitamin D deficiency do not typically cause this acute obstructive pattern."
+  },
+  {
+   "q": "A patient with suspected chronic myeloid leukaemia has a leukocyte alkaline phosphatase score measured. What does a low score indicate?",
+   "o": [
+    "Reactive leukocytosis",
     "Chronic myeloid leukaemia",
-    "Leukemoid reaction",
-    "Acute lymphoblastic leukaemia",
-    "Essential thrombocythemia",
-    "Polycythaemia vera"
+    "Leukaemoid reaction",
+    "Iron deficiency",
+    "Vitamin B12 deficiency"
    ],
    "a": 1,
-   "e": "LAP is elevated in reactive leukocytosis (leukemoid reaction) and low in CML; the other disorders do not characteristically affect LAP."
+   "e": "Leukocyte alkaline phosphatase is low in chronic myeloid leukaemia and high in reactive leukocytosis or leukaemoid reaction. Iron and B12 deficiencies are not diagnosed by this score."
   },
   {
-   "q": "A pregnant woman at 34 weeks gestation has an ALP of 190 IU/dL, GGT normal, no symptoms. What is the correct management?",
+   "q": "A pregnant woman has isolated high alkaline phosphatase with normal transaminases, bilirubin and gamma-glutamyl transferase. What is the most likely cause?",
    "o": [
-    "Order liver biopsy",
-    "Start ursodeoxycholic acid",
-    "Reassure and repeat in 4 weeks",
-    "Begin high‑dose vitamin D",
-    "Refer for obstetric cholestasis work‑up"
+    "Acute fatty liver of pregnancy",
+    "Intrahepatic cholestasis of pregnancy",
+    "Placental production",
+    "Viral hepatitis",
+    "Gallstone obstruction"
    ],
    "a": 2,
-   "e": "Physiological placental ALP rise is expected; no intervention needed unless other cholestasis signs appear."
+   "e": "Placental production raises alkaline phosphatase in pregnancy without liver injury. Cholestasis and hepatitis raise GGT, bilirubin or transaminases. Gallstone obstruction causes pain and abnormal cholestatic enzymes."
   },
   {
-   "q": "Which of the following drugs can falsely raise serum ALP by increasing bone turnover?",
+   "q": "A 60-year-old man has high alkaline phosphatase, bone pain and enlarged skull. Serum calcium and phosphate are normal. What is the most likely diagnosis?",
    "o": [
-    "Atenolol",
-    "Phenytoin",
-    "Metformin",
-    "Ceftriaxone",
-    "Rifampicin"
+    "Osteomalacia",
+    "Paget disease of bone",
+    "Osteoporosis",
+    "Osteomyelitis",
+    "Bone metastases"
    ],
    "a": 1,
-   "e": "Phenytoin induces hepatic enzymes and increases bone turnover, leading to higher bone ALP."
+   "e": "High alkaline phosphatase with bone pain, skull enlargement and normal calcium and phosphate fits Paget disease from increased osteoblastic activity. Osteomalacia causes low calcium and phosphate. Osteoporosis does not raise ALP. Infection and metastases are less likely without focal signs or history."
   },
   {
-   "q": "In a patient with severe malaria, ALP is 380 IU/dL, GGT 45 IU/dL, bilirubin 3 mg/dL. Which statement is true?",
+   "q": "A 10-year-old with sickle cell disease has acute bone pain and high alkaline phosphatase. What complication best explains this?",
    "o": [
-    "ALP rise is due to hemolysis",
-    "ALP rise is primarily hepatic",
-    "ALP rise indicates bone fracture",
-    "ALP rise is unrelated to malaria",
-    "ALP rise mandates immediate liver biopsy"
+    "Bone infarct",
+    "Avascular necrosis of the femoral head",
+    "Osteomyelitis",
+    "Rickets",
+    "Cholelithiasis"
    ],
-   "a": 1,
-   "e": "Mild ALP elevation with modest GGT rise suggests hepatic involvement from malaria‑induced cholestasis."
-  },
-  {
-   "q": "Which imaging modality is most useful to confirm biliary obstruction when ultrasound is unavailable?",
-   "o": [
-    "CT abdomen",
-    "MRI cholangiography",
-    "Plain abdominal X‑ray",
-    "Chest X‑ray",
-    "Bone scan"
-   ],
-   "a": 1,
-   "e": "MRI cholangiography (MRCP) visualises the biliary tree without contrast; CT is less specific for ductal dilation."
+   "a": 0,
+   "e": "Acute bone pain with high alkaline phosphatase in sickle cell disease is most consistent with bone infarction from vaso-occlusion. Avascular necrosis is a chronic complication. Osteomyelitis usually causes fever and local tenderness. Rickets and cholelithiasis do not explain acute bone pain."
   }
  ],
  "saqs": [
   {
-   "q": "Explain how you would differentiate hepatic from bone alkaline phosphatase elevation in a patient presenting to a district hospital with limited laboratory resources. (5 marks)",
+   "q": "List five sources of alkaline phosphatase and state the normal adult upper limit used in this study page.",
    "marks": 5,
-   "answer": "1. Confirm ALP elevation with repeat test (1). 2. Order serum GGT – if raised, hepatic source; if normal, bone source (1). 3. Look at transaminases – disproportionate ALP with normal AST/ALT supports bone (1). 4. Check calcium, phosphate, vitamin D, PTH – low vitamin D with low/normal calcium and low phosphate points to bone disease (1). 5. Use bedside ultrasound for biliary dilation if hepatic source suspected; if unavailable, rely on clinical signs (Courvoisier) and bilirubin level (1)."
+   "answer": "Liver, bile ducts, bone, placenta and gastrointestinal tract. Normal adult upper limit: below 200 IU/dL."
   },
   {
-   "q": "A 10‑year‑old child from a malaria‑endemic area has ALP 720 IU/dL, calcium 8.5 mg/dL, phosphate 2.8 mg/dL, vitamin D 12 ng/mL, and no jaundice. Outline the management plan, including investigations, treatment and follow‑up. (5 marks)",
+   "q": "A child has vitamin D deficiency, low phosphate and raised alkaline phosphatase. Name the condition and explain why alkaline phosphatase is raised.",
    "marks": 5,
-   "answer": "1. Diagnose vitamin‑D deficiency rickets (low vitamin D, low/normal calcium, low phosphate, high ALP) (1). 2. Start high‑dose oral vitamin D3 (cholecalciferol) and calcium supplementation (1). 3. Counsel on sunlight exposure and diet rich in calcium (1). 4. Re‑measure ALP, calcium, phosphate, vitamin D after 4‑6 weeks; expect >50 % fall in ALP (1). 5. Arrange follow‑up with growth monitoring and repeat radiographs if deformities persist (1)."
+   "answer": "Rickets. Vitamin D deficiency causes defective bone mineralisation, increasing osteoblastic activity and bone alkaline phosphatase release."
   },
   {
-   "q": "Discuss the pathophysiological link between schistosomal peri‑portal fibrosis and alkaline phosphatase elevation, and how this influences clinical decision‑making. (5 marks)",
+   "q": "Name two East African causes of raised alkaline phosphatase due to liver or bile duct disease and two due to bone disease.",
    "marks": 5,
-   "answer": "1. Schistosome eggs deposit in peri‑portal spaces causing granulomatous inflammation and fibrosis (1). 2. Fibrosis compresses intra‑hepatic bile ducts, leading to cholestasis (1). 3. Cholestasis increases canalicular membrane stress, stimulating hepatic ALP synthesis and release (1). 4. Elevated ALP with raised GGT and bilirubin suggests schistosomal cholangiopathy; guides need for anti‑schistosomal therapy (praziquantel) and possible biliary drainage (1). 5. Recognising this mechanism avoids mislabeling the rise as bone disease and prompts appropriate referral (1)."
+   "answer": "Liver or bile duct: viral hepatitis and obstructive gallstone disease. Bone: vitamin D deficiency rickets and sickle-cell bone infarcts."
+  },
+  {
+   "q": "How can laboratory testing distinguish hepatic from bone alkaline phosphatase?",
+   "marks": 5,
+   "answer": "Use alkaline phosphatase isoenzyme electrophoresis or heat inactivation to separate hepatic and bone isoenzymes."
+  },
+  {
+   "q": "A patient with suspected chronic myeloid leukaemia has a leukocyte alkaline phosphatase score. State whether the score is expected to be high or low and how this differs from a leukemoid reaction.",
+   "marks": 5,
+   "answer": "Low in chronic myeloid leukaemia. High in reactive leukocytosis or leukemoid reaction."
+  },
+  {
+   "q": "Describe how alkaline phosphatase behaves in normal pregnancy and why transaminases remain normal.",
+   "marks": 5,
+   "answer": "Alkaline phosphatase rises because of placental production. Albumin falls and transaminases stay normal, suggesting a non-hepatic source."
+  },
+  {
+   "q": "State why alkaline phosphatase is higher in children than adults.",
+   "marks": 5,
+   "answer": "Paediatric range is higher because of active growth plates and increased osteoblastic activity."
   }
  ],
  "essays": [
   {
-   "q": "Write a comprehensive essay on the evaluation and management of severe alkaline phosphatase elevation (>800 IU/dL) in an adult patient in a low‑resource East African hospital. Include epidemiology, differential diagnosis, investigative algorithm, treatment priorities, and follow‑up strategies. (20 marks)",
+   "q": "Discuss alkaline phosphatase under the headings: sources and function, causes of elevation, mechanisms, clinical features, investigations, interpretation in low-resource settings, and complications of untreated underlying disease.",
    "marks": 20,
-   "answer": "1. Introduction (2 marks): Define ALP, normal range, significance of severe elevation, relevance to East African epidemiology (viral hepatitis, schistosomiasis, vitamin‑D deficiency, sickle‑cell disease). 2. Epidemiology & common causes (3 marks): Discuss prevalence of HBV/HCV, gallstone disease, schistosomal peri‑portal fibrosis, bone disorders (rickets, sickle‑cell), pregnancy, and malignancy. 3. Differential diagnosis (3 marks): List hepatic (obstructive cholangitis, viral hepatitis, schistosomiasis, drug‑induced cholestasis) vs. bone (severe rickets, Paget, metastasis, sickle‑cell crisis). Include “often confused with” table (e.g., CML with low LAP). 4. Investigative algorithm (5 marks): a. Repeat ALP, obtain GGT, AST/ALT, bilirubin. b. If GGT ↑ → hepatic; order bedside ultrasound for ductal dilation; if unavailable, assess for Courvoisier sign and bilirubin >3 mg/dL. c. If GGT normal → bone; check calcium, phosphate, PTH, 25‑OH vitamin D; obtain plain radiographs of long bones. d. Additional tests: viral hepatitis serology, HIV test, stool for schistosome ova, full blood count with LAP, pregnancy test in women. e. When imaging unavailable, use clinical clues and refer. 5. Immediate management (4 marks): a. Stabilise patient – IV fluids, analgesia, anti‑emetics. b. Treat suspected cholangitis (IV ceftriaxone, urgent drainage). c. Start vitamin D and calcium if bone deficiency suspected. d. Initiate anti‑HBV therapy (tenofovir) if HBV active. 6. Definitive treatment (2 marks): a. ERCP or surgical biliary drainage for obstruction. b. Orthopaedic referral for fractures or severe rickets. c. Chemotherapy or hormonal therapy for metastatic disease if identified. 7. Follow‑up (1 mark): Monitor ALP weekly until trend down, repeat liver panel or bone panel, assess clinical response, arrange specialist referral if no improvement. 8. Prevention (1 mark): Vaccination against hepatitis B, mass de‑worming for schistosomiasis, nutrition programmes for vitamin D, sickle‑cell screening. 9. Conclusion (1 mark): Emphasise that ALP is a flag for serious hepatic or skeletal disease; systematic approach enables timely, cost‑effective care even in low‑resource settings."
+   "answer": "**Sources and function (4 marks)** Alkaline phosphatase is an ecto-enzyme on cell membranes. It is found in liver, bile ducts, bone, placenta and gastrointestinal tract. It rises when these tissues are damaged or when osteoblastic activity increases. **Causes of elevation (4 marks)** Hepatic causes include viral hepatitis, obstructive gallstone disease and schistosomal peri-portal fibrosis. Bone causes include vitamin D deficiency rickets and osteomalacia and sickle-cell bone infarcts. Physiological causes include pregnancy and childhood growth. **Mechanism (4 marks)** Hepatic alkaline phosphatase rises with cholestasis and bile duct injury. Bone alkaline phosphatase rises with increased osteoblastic activity during defective mineralisation or bone infarction. Placental production raises it in pregnancy. **Clinical features (4 marks)** Features depend on the cause. Liver disease may cause jaundice, dark urine, pale stools and itching. Bone disease may cause bone pain, deformity, fractures and proximal muscle weakness. Rickets causes delayed growth and skeletal deformities. **Investigations (4 marks)** Measure serum alkaline phosphatase, calcium, phosphate, vitamin D, parathyroid hormone, liver tests and bilirubin. Use isoenzyme electrophoresis or heat inactivation to separate hepatic and bone sources. Imaging may show biliary obstruction or bone changes. **Interpretation in low-resource settings (2 marks)** Normal adult range is below 200 IU/dL; paediatric range is higher. In East Africa, common causes are viral hepatitis, gallstone obstruction, schistosomal fibrosis, vitamin D deficiency and sickle-cell bone disease. **Complications of untreated underlying disease (2 marks)** Untreated liver or bile duct disease can progress to cirrhosis, liver failure and portal hypertension. Untreated vitamin D deficiency causes persistent bone pain, deformity, fractures and growth failure."
   }
  ],
  "related": [
-  "Liver function tests",
-  "Vitamin D deficiency",
-  "Sickle‑cell disease bone crisis",
-  "Schistosomiasis hepatobiliary disease",
-  "Hyperparathyroidism",
-  "Paget disease of bone",
+  "Cholestasis",
+  "Vitamin D deficiency rickets",
+  "Paget's disease of bone",
   "Obstructive jaundice",
-  "Rickets"
+  "Schistosomiasis",
+  "Leukocyte alkaline phosphatase score",
+  "Bone metabolism markers",
+  "Pregnancy-related liver disease"
  ],
- "kind": "pathology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-02",
+ "kind": "biochemistry",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-02",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

@@ -1,233 +1,481 @@
 {
  "medical": true,
- "clinicalScope": "Interpretation of the Full Blood Count (FBC) in adult patients presenting to low‑resource East African hospitals, focusing on common tropical and regional conditions.",
- "title": "Full Blood Count Interpretation",
+ "clinicalScope": "Full Blood Count in low‑resource East African hospitals",
+ "title": "Full Blood Count",
  "subject": "Medicine",
- "summary": "A Full Blood Count (FBC) is a quick laboratory snapshot of red cells, white cells and platelets. It helps clinicians detect anaemia, infection, inflammation or bone‑marrow problems, even when advanced tests are unavailable.",
+ "summary": "A full blood count measures red cells, white cells and platelets, giving quick insight into anaemia, infection and marrow function. It is essential for ward rounds and exams, especially where resources are limited.",
  "aka": [
   "Complete Blood Count"
  ],
+ "glance": [
+  {
+   "a": "Cell count",
+   "b": "Red cells, white cells, platelets measured per microlitre"
+  },
+  {
+   "a": "Key ratios",
+   "b": "Hemoglobin, hematocrit, MCV, MCH, MCHC, RDW, neutrophils, lymphocytes, platelets"
+  },
+  {
+   "a": "Clinical clues",
+   "b": "Anaemia, infection, inflammation, marrow failure, bleeding risk"
+  },
+  {
+   "a": "Interpretation",
+   "b": "Compare to age‑sex normal ranges, look for shifts or extreme values"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "The Full Blood Count (FBC) measures haemoglobin, haematocrit, red‑cell indices, total white‑cell count with differential, and platelet count. It is the most frequently ordered test worldwide and is essential in low‑resource settings where point‑of‑care diagnostics are limited.",
+   "h": "What it measures and the principle behind it",
+   "p": "It quantifies blood cell populations using automated optical and electrical methods, providing indices that reflect cell size and hemoglobin content.",
    "b": [
-    "Provides quantitative data on the three major blood lineages.",
-    "Guides initial management of fever, bleeding, or chronic disease.",
-    "Available in most district hospitals in East Africa.",
-    "Interpretation must consider local disease prevalence (malaria, HIV, TB, sickle‑cell disease)."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Abnormal FBC results arise from infections, haematologic disorders, nutritional deficiencies, and chronic organ disease. In East Africa the most common drivers are malaria, HIV, tuberculosis, and sickle‑cell disease.",
-   "b": [
-    "Infection‑driven leukocytosis: malaria, bacterial sepsis, TB.",
-    "Anaemia: iron deficiency, chronic disease, sickle‑cell disease, hookworm.",
-    "Thrombocytopenia: malaria, HIV, hypersplenism, drug‑induced marrow suppression.",
-    "Leukopenia: advanced HIV, aplastic anaemia, chemotherapy."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Blood cell production occurs in the bone marrow under cytokine control. Infections stimulate cytokines (IL‑6, G‑CSF) causing neutrophilia, while chronic inflammation suppresses erythropoiesis (anaemia of chronic disease). Sickle‑cell disease leads to chronic haemolysis and marrow hyper‑activity.",
-   "b": [
-    "Cytokine‑mediated shift from erythropoiesis to myelopoiesis in acute infection.",
-    "Iron sequestration by hepcidin reduces haemoglobin synthesis.",
-    "Malaria parasites destroy red cells, prompting reticulocytosis.",
-    "HIV directly infects marrow stromal cells, reducing all lineages."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients present with symptoms that reflect the dominant lineage abnormality. Anaemia causes fatigue and dyspnoea; leukocytosis often accompanies fever; thrombocytopenia may manifest as bruising or bleeding.",
-   "b": [
-    "Fatigue, pallor, tachycardia → anaemia.",
-    "Fever, chills, rigors → leukocytosis (often neutrophilic).",
-    "Petechiae, mucosal bleeding → thrombocytopenia.",
-    "Mixed picture (e.g., malaria) → anaemia + thrombocytopenia + leukocytosis."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and exam narrow the differential before ordering the FBC. Ask about recent fever, travel, malaria prophylaxis, HIV status, menstrual history, and drug exposure.",
-   "b": [
-    "Check for pallor, jaundice, splenomegaly, and lymphadenopathy.",
-    "Inspect for petechiae, ecchymoses, or oral ulcers.",
-    "Assess for signs of chronic disease (weight loss, night sweats).",
-    "Document medication list, especially antiretrovirals, antimalarials, and chemotherapy."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Interpretation of each cell line guides a differential list. Combine clinical clues with the pattern of abnormalities to prioritize likely causes.",
-   "b": [
-    "Neutrophilic leukocytosis + fever → bacterial sepsis, malaria, TB.",
-    "Lymphocytosis + weight loss → HIV, TB, lymphoma.",
-    "Microcytic anaemia → iron deficiency, thalassaemia, chronic disease.",
-    "Macrocytic anaemia → folate/B12 deficiency, hydroxyurea, marrow failure."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "The FBC is interpreted alongside clinical context and other basic tests (malaria rapid test, HIV test, renal function). The table below lists each component, the question it answers, and the meaning of typical thresholds.",
-   "b": [
-    "If malaria rapid test is unavailable, a peripheral smear showing parasites confirms malaria‑related cytopenias.",
-    "When HIV testing is not possible, consider CD4‑related cytopenias in patients with opportunistic infections."
+    "Red cell count, hemoglobin, hematocrit, MCV, MCH, MCHC, RDW",
+    "White cell count with differential: neutrophils, lymphocytes, monocytes, eosinophils, basophils",
+    "Platelet count and mean platelet volume (MPV)",
+    "Automated counters use impedance for cell counting and light scatter for sizing",
+    "Results are expressed per microlitre or as percentages of total leukocytes"
    ],
    "t": [
     {
-     "a": "Haemoglobin (Hb)",
-     "b": "Is the patient anaemic? <13 g/dL (men), <12 g/dL (women). Low Hb with low MCV → iron deficiency; low Hb with normal/high MCV → chronic disease or B12/folate deficiency."
-    },
-    {
-     "a": "Mean Corpuscular Volume (MCV)",
-     "b": "What is the red‑cell size? <80 fL → microcytic; 80‑100 fL → normocytic; >100 fL → macrocytic. Guides anaemia aetiology."
-    },
-    {
-     "a": "White‑cell count (WCC)",
-     "b": "Is there leukocytosis or leukopenia? >11 × 10⁹/L → leukocytosis; <4 × 10⁹/L → leukopenia. Pattern (neutrophils vs lymphocytes) narrows infection vs chronic disease."
-    },
-    {
-     "a": "Neutrophil percentage",
-     "b": "Is there a neutrophilic shift? >75 % suggests bacterial infection or malaria; <40 % suggests viral infection or marrow suppression."
-    },
-    {
-     "a": "Lymphocyte percentage",
-     "b": "Elevated >40 % points to viral infection, HIV, or TB."
-    },
-    {
-     "a": "Platelet count",
-     "b": "Is thrombocytopenia present? <150 × 10⁹/L indicates possible malaria, HIV, hypersplenism; >450 × 10⁹/L may be reactive (infection) or myeloproliferative."
-    },
-    {
-     "a": "Reticulocyte count (if available)",
-     "b": "Is marrow responding? >2 % indicates haemolysis or acute blood loss; low retic with anaemia suggests marrow failure."
+     "a": "CBC",
+     "b": "Shows cell counts and indices; abnormal values suggest anaemia, infection, marrow disease"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity thresholds guide urgency of treatment and need for transfusion. Staging of anaemia, leukocytosis, and thrombocytopenia follows WHO and local guidelines.",
+   "h": "When to ask for it",
+   "p": "Request a CBC when clinical assessment suggests blood disorder, infection, or to monitor treatment in resource‑limited settings.",
    "b": [
-    "Severe anaemia: Hb < 7 g/dL → urgent transfusion if symptomatic.",
-    "Moderate anaemia: Hb 7‑9 g/dL → consider transfusion based on clinical status.",
-    "Severe thrombocytopenia: platelets < 20 × 10⁹/L → high bleeding risk, give platelet transfusion.",
-    "Leukocytosis >20 × 10⁹/L with shock → treat as severe sepsis."
+    "Suspected anaemia: fatigue, pallor, tachycardia, low BP",
+    "Suspected infection: fever, elevated WBC, neutropenia risk",
+    "Monitoring malaria or sickle cell crises",
+    "Post‑surgical haemorrhage assessment",
+    "Baseline before starting drugs that affect marrow (e.g., antimalarials)"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Several conditions can mask or mimic true cytopenias. Dehydration concentrates cells, while pregnancy dilutes them. Chronic kidney disease reduces erythropoietin, causing anaemia independent of iron status.",
+   "h": "Preparation and how it is done",
+   "p": "Collect venous blood into anticoagulant tubes, process within hours, and run on an automated analyser.",
    "b": [
-    "Dehydration → spuriously high Hb and haematocrit.",
-    "Pregnancy → physiologic dilutional anaemia, lower Hb thresholds.",
-    "Hemolysis → high reticulocyte count, indirect bilirubin rise.",
-    "Drug‑induced marrow suppression (e.g., zidovudine) → pancytopenia."
+    "Use 5‑ml EDTA tube; avoid tourniquet >1 minute",
+    "Label with patient ID, date, time",
+    "Transport to lab within 2 hours; keep at room temperature",
+    "Run on analyser; quality control with control samples",
+    "Report includes counts, indices, differential percentages"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Management starts with treating the underlying cause, then correcting the specific cytopenia if it threatens organ function.",
+   "h": "Normal values and normal appearance",
+   "p": "Reference ranges vary by age and sex; values appear as numeric ranges and colour‑coded flags on the report.",
    "b": [
-    "Treat infection first: antimalarials for malaria, antibiotics for bacterial sepsis, antitubercular therapy for TB.",
-    "Anaemia: iron supplementation for iron‑deficiency, folate/B12 for macrocytic anaemia, transfusion for severe Hb < 7 g/dL.",
-    "Thrombocytopenia: stop offending drugs, treat malaria/HIV, give platelet transfusion if <20 × 10⁹/L with bleeding.",
-    "Leukopenia: consider granulocyte‑colony stimulating factor only in severe neutropenia with infection; otherwise monitor."
+    "Red cells: 4.5–5.5×10^12/L (men), 4.0–5.0×10^12/L (women)",
+    "Hemoglobin: 13.5–17.5 g/dL (men), 12.0–15.5 g/dL (women)",
+    "Hematocrit: 41–53% (men), 36–48% (women)",
+    "MCV: 80–100 fL",
+    "WBC: 4.0–11.0×10^9/L",
+    "Platelets: 150–400×10^9/L"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Certain FBC patterns signal life‑threatening complications that require urgent escalation.",
+   "h": "How to read it step by step",
+   "p": "A full blood count (FBC) measures haemoglobin, white cell count and differential, and platelets. In a low-resource setting it is often the first and most informative blood test.",
    "b": [
-    "Hb < 5 g/dL with tachycardia → cardiac failure, urgent transfusion.",
-    "Platelets < 10 × 10⁹/L → spontaneous intracranial bleed risk.",
-    "WCC > 30 × 10⁹/L with left shift → possible septic shock.",
-    "Sudden drop in all lineages → bone‑marrow infiltration or aplasia."
+    "Step 1: Read the haemoglobin. Compare to WHO thresholds: anaemia is below 110 g/L in children aged 5–11 years, below 120 g/L in non-pregnant women, below 130 g/L in men.",
+    "Step 2: Calculate the red cell indices — MCV (mean corpuscular volume), MCH (mean corpuscular haemoglobin), and MCHC (mean corpuscular haemoglobin concentration) — to classify anaemia morphologically.",
+    "Step 3: Read the total white cell count. Normal range is 4–11 × 10⁹/L. Leucocytosis suggests infection, inflammation, or leukaemia; leucopenia suggests marrow failure, severe sepsis, or viral suppression.",
+    "Step 4: Examine the differential count. Neutrophilia with left shift suggests bacterial infection; lymphocytosis suggests viral illness or pertussis; eosinophilia suggests helminths or allergy.",
+    "Step 5: Read the platelet count. Normal range is 150–400 × 10⁹/L. Thrombocytopenia below 50 × 10⁹/L raises bleeding risk; above 450 × 10⁹/L is thrombocytosis.",
+    "Step 6: Integrate all values with the clinical picture. Example: a malaria-endemic patient with Hb 60 g/L, platelets 80 × 10⁹/L, and parasitaemia fits severe malarial anaemia."
+   ],
+   "t": [
+    {
+     "a": "Haemoglobin",
+     "b": "Confirms anaemia and guides transfusion decisions; WHO thresholds define severity."
+    },
+    {
+     "a": "MCV",
+     "b": "Classifies anaemia as microcytic (below 80 fL), normocytic (80–100 fL), or macrocytic (above 100 fL)."
+    },
+    {
+     "a": "White cell count and differential",
+     "b": "Identifies infection type, marrow suppression, or haematological malignancy."
+    },
+    {
+     "a": "Platelet count",
+     "b": "Screens for bleeding risk, consumptive processes, or reactive thrombocytosis."
+    }
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Interpretation must be adapted for children, pregnant women, and patients with sickle‑cell disease.",
+   "h": "Abnormal patterns and what they mean",
+   "p": "Recognising FBC patterns narrows the differential diagnosis and guides urgent management decisions on the ward.",
    "b": [
-    "Pregnancy: use Hb < 11 g/dL as anaemia threshold; avoid transfusion unless symptomatic.",
-    "Sickle‑cell disease: chronic haemolytic anaemia with high reticulocytes; watch for acute chest syndrome when WCC spikes.",
-    "Elderly: higher baseline Hb thresholds; consider renal disease as anaemia cause.",
-    "HIV‑positive: monitor for ART‑related marrow suppression."
+    "Microcytic hypochromic anaemia (low MCV, low MCH): think iron deficiency, thalassaemia trait, or anaemia of chronic disease; check ferritin or haemoglobin electrophoresis.",
+    "Macrocytic anaemia (MCV above 100 fL): consider vitamin B12 or folate deficiency, alcohol, liver disease, hypothyroidism, or reticulocytosis from haemolysis.",
+    "Pancytopenia (low haemoglobin, low white cells, low platelets): consider aplastic anaemia, megaloblastic anaemia, malaria, visceral leishmaniasis, or HIV-related marrow suppression.",
+    "Isolated thrombocytopenia: in East Africa consider dengue, malaria, HIV, ITP, or hypersplenism; exclude pseudothrombocytopenia from EDTA clumping on blood film.",
+    "Neutrophilia with left shift and toxic granulation: strongly suggests bacterial sepsis; in severe falciparum malaria leucopenia is more typical initially.",
+    "Blastic cells on blood film in a patient with anaemia, thrombocytopenia, and bone pain: suspect acute leukaemia and request urgent referral."
+   ],
+   "t": [
+    {
+     "a": "Blood film examination",
+     "b": "Confirms morphology suggested by FBC indices; identifies malaria parasites, blastic cells, or dysplastic changes."
+    },
+    {
+     "a": "Reticulocyte count",
+     "b": "Distinguishes hypoproliferative from haemolytic or haemorrhagic anaemia; elevated in haemolysis."
+    }
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Serial FBCs track response to therapy. Prevention focuses on malaria control, nutrition, and HIV care.",
+   "h": "What can give a false result",
+   "p": "Several pre-analytical and analytical factors can distort FBC results, leading to misdiagnosis if not recognised.",
    "b": [
-    "Re‑check FBC 48‑72 h after initiating antimicrobial therapy to gauge response.",
-    "Iron supplementation for at least 3 months after correction of deficiency.",
-    "Routine malaria prophylaxis and insecticide‑treated nets reduce malaria‑related cytopenias.",
-    "Integrate FBC monitoring into HIV clinics for early detection of drug toxicity."
+    "EDTA-dependent pseudothrombocytopenia: platelet clumping in EDTA tubes causes falsely low platelet count; confirm by examining a blood film or using a citrate tube.",
+    "Dehydration raises haemoglobin and haematocrit falsely, masking true anaemia; recheck after rehydration before diagnosing polycythaemia.",
+    "Overhydration or intravenous fluid administration dilutes the sample, causing falsely low haemoglobin and white cell counts.",
+    "Marked leucocytosis above 100 × 10⁹/L can cause a spuriously high MCV because automated counters miscount white cells as red cells.",
+    "In malaria-endemic areas, high parasitaemia can artefactually lower platelet counts on automated analysers; confirm with a blood film.",
+    "Recent blood transfusion alters haemoglobin and red cell indices; note transfusion history before interpreting FBC values."
+   ],
+   "t": [
+    {
+     "a": "Peripheral blood film",
+     "b": "Resolves artefacts such as platelet clumps, confirms true morphology, and detects parasites missed by automated counters."
+    },
+    {
+     "a": "Citrate tube platelet count",
+     "b": "Used when EDTA pseudothrombocytopenia is suspected; multiply result by 1.1 to correct for dilution."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain laboratory artefacts or physiological states can produce misleading FBC values.",
+   "h": "How good the test is",
+   "p": "The FBC is a sensitive screening tool for anaemia, infection, and bleeding disorders, but has important limitations in specificity and context.",
    "b": [
-    "Cold agglutinins can falsely lower Hb; warm the sample before analysis.",
-    "Platelet clumping on smear may give spuriously low platelet count; repeat with citrate tube.",
-    "High white‑cell count in dehydration may normalize after fluid replacement.",
-    "Recent transfusion can mask underlying anaemia; interpret Hb in context of timing."
+    "FBC is highly sensitive for detecting anaemia; haemoglobin measurement correlates well with clinical signs, though conjunctival pallor alone is unreliable below Hb 90 g/L.",
+    "White cell count has poor sensitivity for localising infection; a normal count does not exclude serious bacterial infection, especially in HIV or malnutrition.",
+    "Automated differential counts agree well with manual counts for neutrophils and lymphocytes but may misidentify blasts or abnormal cells, requiring film review.",
+    "In low-resource settings, point-of-care haemoglobin measurement (e.g., HemoCue) is reliable for screening but less accurate at very low values below 70 g/L.",
+    "FBC cannot distinguish iron deficiency from thalassaemia trait in microcytic anaemia; both show low MCV, so ferritin or electrophoresis is needed.",
+    "Platelet count by automated analyser is a good screen but underestimates true count when clumping occurs; clinical bleeding correlates better with film-confirmed counts."
+   ],
+   "t": [
+    {
+     "a": "HemoCue point-of-care haemoglobin",
+     "b": "Rapid bedside screening; acceptable accuracy for detecting anaemia but confirm low values with laboratory analyser."
+    },
+    {
+     "a": "Peripheral blood film",
+     "b": "Gold standard for confirming morphological abnormalities and identifying organisms or cells missed by automated analysis."
+    }
+   ]
+  },
+  {
+   "h": "What to do with the result",
+   "p": "A full blood count (FBC) measures haemoglobin, white cell count and differential, and platelet count. In a low-resource hospital it is often the first and most informative blood test ordered at the bedside.",
+   "b": [
+    "Always interpret the FBC in context: symptoms, physical findings, and local disease prevalence such as malaria or HIV.",
+    "Compare with any previous FBC; a falling haemoglobin over days signals acute bleeding or haemolysis even if still within normal range.",
+    "In suspected malaria, correlate parasitaemia level with haemoglobin drop to decide transfusion urgency rather than relying on haemoglobin alone.",
+    "A raised white cell count with neutrophilia suggests bacterial infection; lymphocytosis is more typical of viral illness or pertussis.",
+    "Platelet count below 50 000 warrants caution before invasive procedures; below 20 000 consider spontaneous bleeding risk and transfusion.",
+    "Use the FBC to monitor response to treatment: rising haemoglobin and falling white cell count confirm therapeutic effectiveness."
+   ],
+   "t": [
+    {
+     "a": "Haemoglobin",
+     "b": "Low haemoglobin indicates anaemia; classify by MCV and clinical context into microcytic, normocytic, or macrocytic."
+    },
+    {
+     "a": "Total white cell count",
+     "b": "Elevated count suggests infection, inflammation, or haematological malignancy; low count may indicate severe sepsis or drug toxicity."
+    },
+    {
+     "a": "Platelet count",
+     "b": "Thrombocytopenia below 150 000 prompts evaluation for dengue, malaria, HIV, or hypersplenism in endemic settings."
+    },
+    {
+     "a": "MCV",
+     "b": "Low MCV suggests iron deficiency or thalassaemia; high MCV suggests B12 or folate deficiency or alcohol use."
+    }
+   ]
+  },
+  {
+   "h": "Risks and contraindications",
+   "p": "The FBC itself carries no risk as it requires only a small venous sample. However, misinterpretation or delayed action on abnormal results can lead to serious harm.",
+   "b": [
+    "Do not transfuse based on a single haemoglobin value without clinical assessment; acute bleeding may show a normal initial haemoglobin.",
+    "Avoid assuming a normal white cell count excludes infection; elderly, malnourished, and immunosuppressed patients may not mount leucocytosis.",
+    "In severe malaria, a falsely reassuring platelet count may improve before treatment; do not delay antimalarial therapy.",
+    "Do not perform lumbar puncture or central line insertion if platelets are critically low without first correcting the deficit.",
+    "Beware of over-transfusion in chronic anaemia; rapid haemoglobin correction can cause fluid overload and heart failure in depleted patients."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect you to interpret an FBC systematically, link it to a clinical scenario, and state your next action. Practice reading results aloud in a structured order.",
+   "b": [
+    "Always state the three components of an FBC: haemoglobin, white cell count with differential, and platelet count.",
+    "Link each abnormality to a differential diagnosis relevant to the clinical vignette presented by the examiner.",
+    "Mention the effect of reticulocytosis on MCV and how hydroxycarbamide raises MCV in sickle cell disease patients.",
+    "Explain that in sickle cell disease the baseline haemoglobin varies between individuals and must be known for comparison.",
+    "State that a normal haemoglobin does not exclude iron depletion; ferritin or response to iron therapy may be needed.",
+    "Describe how portal hypertension causes hypersplenism, leading to thrombocytopenia visible on the FBC in liver disease patients."
+   ],
+   "t": [
+    {
+     "a": "MCV and hydroxycarbamide",
+     "b": "Hydroxycarbamide raises MCV in sickle cell patients by inducing fetal haemoglobin; useful marker of medication adherence."
+    },
+    {
+     "a": "Reticulocyte count",
+     "b": "Elevated reticulocytes indicate active bone marrow response; distinguishes haemolysis or blood loss from production failure."
+    },
+    {
+     "a": "Ferritin",
+     "b": "Low ferritin confirms iron deficiency even when haemoglobin is normal; acute-phase reactant so may be falsely normal in inflammation."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Hb < 5 g/dL with cardiovascular instability",
-  "Platelets < 10 × 10⁹/L or active bleeding",
-  "WCC > 30 × 10⁹/L with hypotension or organ dysfunction",
-  "Sudden pancytopenia suggesting marrow failure"
+  "Haemoglobin dropping rapidly with pallor, breathlessness, or collapse",
+  "White-cell count very high with fever and rigors suggesting sepsis",
+  "Platelet count falling with spontaneous bleeding or petechiae",
+  "Neutropenic fever — any temperature above 38.3 degrees Celsius with very low neutrophils",
+  "Sudden drop in haemoglobin in a patient with sickle cell disease — possible aplastic or sequestration crisis"
  ],
  "faq": [
   {
-   "q": "Why can malaria cause both anaemia and thrombocytopenia?",
-   "a": "Parasites destroy red cells and trigger splenic sequestration of platelets, while inflammatory cytokines suppress platelet production."
+   "q": "Can a normal haemoglobin exclude iron deficiency?",
+   "a": "No. Ferritin or other iron studies are needed, especially with prolonged heavy bleeding or dietary deficiency."
   },
   {
-   "q": "Can a normal haemoglobin rule out iron deficiency?",
-   "a": "No; iron stores may be depleted while Hb remains normal, so ferritin or transferrin‑saturation testing is needed if suspicion persists."
+   "q": "Why might the MCV be high in a patient with sickle cell disease?",
+   "a": "Reticulocytosis raises MCV, and hydroxycarbamide therapy also macrocytoses red cells independently of B12 or folate deficiency."
   },
   {
-   "q": "What is the best way to differentiate bacterial from viral infection using the FBC?",
-   "a": "Bacterial infection usually shows neutrophilic leukocytosis (>75 % neutrophils) whereas viral infection often shows lymphocytosis (>40 % lymphocytes) and normal or low neutrophils."
+   "q": "What does a raised white-cell count mean on a full blood count in a ward patient?",
+   "a": "It most commonly indicates infection or inflammation, but leucocytosis also occurs with stress, steroids, and myeloproliferative disease."
   }
  ],
  "exam": [
-  "A 28‑year‑old man with fever, chills and a WCC of 15 × 10⁹/L, neutrophils 80 %—what is the most likely aetiology and immediate management? — Bacterial sepsis; start broad‑spectrum antibiotics and source control, monitor for organ dysfunction.",
-  "A pregnant woman at 20 weeks presents with Hb 10 g/dL, MCV 78 fL, and low ferritin—how do you treat her anaemia? — Oral iron supplementation, dietary advice, and repeat FBC in 4 weeks; transfusion only if symptomatic or Hb < 7 g/dL.",
-  "A patient on zidovudine has Hb 9 g/dL, reticulocyte count 1 %—what is the likely cause and next step? — Drug‑induced marrow suppression; consider switching ART regimen and monitor blood counts.",
-  "In a malaria‑endemic area, a child has Hb 6 g/dL, platelets 80 × 10⁹/L, and a peripheral smear showing parasites—what are the key components of management? — Prompt antimalarial therapy, blood transfusion if symptomatic, monitor platelets, treat any concurrent bacterial infection.",
-  "How does dehydration affect the interpretation of an FBC and what correction should be made? — It concentrates cells, giving falsely high Hb/Hct and WCC; re‑hydrate and repeat the test if values are critical.",
-  "A patient with known HIV presents with platelets 12 × 10⁹/L but no bleeding—what is the threshold for platelet transfusion and why? — Transfuse if platelets < 10 × 10⁹/L or if bleeding occurs; otherwise treat underlying cause and monitor.",
-  "What FBC pattern would you expect in a patient with acute bacterial meningitis? — Marked neutrophilic leukocytosis (>15 × 10⁹/L, neutrophils >80 %), possible mild anaemia of chronic disease.",
-  "Explain why a macrocytic anaemia with normal B12 and folate may still require further investigation. — Could indicate marrow dysplasia, alcohol excess, or drug effect; bone‑marrow assessment may be needed.",
-  "A patient’s repeat FBC shows a sudden drop in all three lineages after starting TB therapy—what is your differential and action? — Possible drug‑induced aplastic reaction; stop offending drug, supportive care, refer for haematology.",
-  "When is a platelet count of 150 × 10⁹/L considered abnormal in pregnancy and why? — In pregnancy, physiological dilution lowers the threshold; counts <150 × 10⁹/L may still be normal, but <100 × 10⁹/L warrants evaluation."
+  "A patient with sickle cell disease has a haemoglobin that has dropped 2 g/dL below baseline — what do you do next? — Check reticulocyte count; low reticulocytes suggest aplastic crisis (parvovirus B19); high reticulocytes suggest sequestration or haemolysis; transfuse if symptomatic.",
+  "How do you differentiate iron deficiency anaemia from anaemia of chronic disease on a full blood count? — Iron deficiency: low MCV, low MCH, high RDW; chronic disease: usually normocytic, normal or low transferrin receptor, raised ferritin as acute-phase reactant.",
+  "A patient on hydroxycarbamide has an MCV of 105 fL — what do you do next? — Hydroxycarbamide causes macrocytosis; check B12 and folate before stopping the drug; MCV is a marker of compliance in sickle cell disease.",
+  "Why is a full blood count ordered in every patient presenting with fever in a low-resource setting? — Identifies leucocytosis or leucopenia suggesting infection severity; detects anaemia needing transfusion; flags thrombocytopenia suggesting malaria or sepsis.",
+  "What finding on a full blood count would make you suspect acute leukaemia? — Normocytic anaemia, very high or very low white-cell count, blasts on film, and thrombocytopenia together.",
+  "A patient with portal hypertension has a platelet count of 60 — what is the mechanism? — Hypersplenism causes sequestration and destruction of platelets in an enlarged spleen.",
+  "When would you suspect megaloblastic anaemia from a full blood count alone? — MCV above 110 fL, macro-ovalocytes, hypersegmented neutrophils on film, and often pancytopenia from ineffective erythropoiesis.",
+  "Why must you interpret the white-cell count cautiously in a patient with sickle cell disease at baseline? — Chronic inflammation and functional asplenia may raise the baseline; a count that is relatively low in a crisis may indicate severe infection with exhaustion of marrow reserve.",
+  "A pregnant woman has an MCV of 72 fL and haemoglobin of 8 g/dL — what additional test guides management? — Ferritin; a low ferritin confirms iron deficiency even if MCV is not yet very low; treat with oral iron and monitor reticulocyte response.",
+  "What is the significance of an elevated RDW on a full blood count? — High RDW indicates variable red-cell sizes, seen early in nutritional deficiency before MCV falls, and helps distinguish mixed deficiency from single-type anaemia.",
+  "A patient with tuberculosis has a normal haemoglobin — does this exclude anaemia of chronic disease? — No; early or mild disease may not yet cause anaemia; serial monitoring and clinical correlation are needed.",
+  "How does a full blood count help assess severity of pneumonia on the ward? — Leucocytosis with neutrophilia suggests bacterial cause; leucopenia may indicate severe sepsis or exhaustion; anaemia may worsen tissue oxygen delivery."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman with heavy menstrual bleeding has Hb 98 g/L, MCV 72 fL, and RDW 18%. Which additional test best confirms the suspected diagnosis?",
+   "o": [
+    "Serum folate",
+    "Reticulocyte count",
+    "Serum ferritin",
+    "Peripheral blood film for target cells",
+    "Bone marrow aspirate"
+   ],
+   "a": 2,
+   "e": "Low MCV with high RDW and menorrhagia strongly suggests iron deficiency. Serum ferritin is the most practical confirmatory test. Folate deficiency causes macrocytosis, not microcytosis. Reticulocyte count assesses marrow response, not aetiology. Target cells suggest thalassaemia or liver disease. Bone marrow is invasive and rarely needed when ferritin suffices."
+  },
+  {
+   "q": "A 35-year-old man with sickle cell disease presents with fever and back pain. His baseline Hb is 78 g/L and current Hb is 52 g/L. Reticulocyte count is undetectably low. Which diagnosis does this pattern indicate?",
+   "o": [
+    "Hyperhaemolytic crisis",
+    "Aplastic crisis",
+    "Sequestration crisis",
+    "Splenic infarction",
+    "Mega-spleen crisis"
+   ],
+   "a": 1,
+   "e": "Transient aplastic crisis (usually parvovirus B19) causes a precipitous Hb drop with absent reticulocytes. Hyperhaemolytic crisis would show markedly raised reticulocytes. Sequestration crisis shows splenic enlargement with reticulocytosis. Splenic infarction does not typically cause isolated reticulocyte suppression."
+  },
+  {
+   "q": "A 45-year-old man with cirrhosis has platelets of 42 × 10⁹/L, Hb 105 g/L, and WCC 3.1 × 10⁹/L. Which mechanism best explains the pancytopenia?",
+   "o": [
+    "Bone marrow infiltration by fibrosis",
+    "Hypersplenism with sequestration",
+    "Dilutional anaemia from ascites",
+    "Chronic gastrointestinal blood loss",
+    "Folate deficiency from poor diet"
+   ],
+   "a": 1,
+   "e": "Portal hypertension causes congestive splenomegaly; the enlarged spleen sequesters and destroys platelets and white cells, producing pancytopenia. Marrow fibrosis is not typical in cirrhosis. Dilutional anaemia alone does not explain low WCC and platelets. GI blood loss causes isolated iron-deficiency anaemia. Folate deficiency causes macrocytic anaemia without thrombocytopenia."
+  },
+  {
+   "q": "A 6-year-old boy with HbSS has temperature 39.5 °C, Hb 65 g/L, WCC 22 × 10⁹/L, and a large spleen palpable to the umbilicus. Which acute complication is most likely?",
+   "o": [
+    "Aplastic crisis",
+    "Acute chest syndrome",
+    "Splenic sequestration crisis",
+    "Avascular necrosis of femoral head",
+    "Pre-sinusoidal pain crisis"
+   ],
+   "a": 2,
+   "e": "Rapidly enlarging spleen with a steep Hb drop in a young child with HbSS indicates splenic sequestration. Aplastic crisis shows low reticulocytes, not splenomegaly. Acute chest syndrome requires respiratory signs and new infiltrates. Avascular necrosis causes joint pain, not acute anaemia. Pain crises do not cause massive splenomegaly with Hb drop."
+  },
+  {
+   "q": "A 50-year-old man with chronic kidney disease has Hb 88 g/L, MCV 89 fL, and reticulocyte count 0.5% (normal 1–2%). Iron studies are normal. Which mechanism best explains the anaemia?",
+   "o": [
+    "Iron malabsorption",
+    "Erythropoietin deficiency",
+    "Chronic blood loss",
+    "Vitamin B12 deficiency",
+    "Haemolytic anaemia"
+   ],
+   "a": 1,
+   "e": "Failing kidneys produce insufficient erythropoietin, causing normocytic, hypoproliferative anaemia with a low reticulocyte count. Iron malabsorption would show low ferritin or transferrin saturation. B12 deficiency causes macrocytosis. Haemolysis would raise reticulocytes. Chronic blood loss causes microcytic iron-deficiency anaemia."
+  },
+  {
+   "q": "A 30-year-old woman with HbSS is on hydroxycarbamide. Her FBC shows Hb 95 g/L (baseline 85 g/L), MCV 110 fL, and WCC 6.5 × 10⁹/L. Which is the most appropriate interpretation?",
+   "o": [
+    "The raised MCV indicates new folate deficiency",
+    "Hydroxycarbamide is producing the expected therapeutic effect",
+    "The Hb rise indicates developing polycythaemia requiring stopping the drug",
+    "The normal WCC excludes drug-induced marrow suppression",
+    "The results suggest transformation to acute leukaemia"
+   ],
+   "a": 1,
+   "e": "Hydroxycarbamide induces fetal haemoglobin and raises MCV through macrocytosis (similar to hydroxycarbamide's action on erythropoiesis). A modest Hb rise with high MCV is the expected therapeutic response. Folate deficiency would not be the first explanation when the drug is known to raise MCV. The WCC is acceptable and not alarming. There are no blasts or other leukaemic features."
+  },
+  {
+   "q": "A 28‑year‑old woman in a low‑resource East African hospital presents with fever, headache and a 2‑day history of cough. Her full blood count shows Hb 9.5 g/dL, WBC 13,000/µL, platelets 180,000/µL. Which investigation is most appropriate to confirm the likely diagnosis?",
+   "o": [
+    "Sputum Gram stain and culture",
+    "Peripheral blood smear for malaria",
+    "Serum ferritin level",
+    "Bone marrow aspirate",
+    "Urine dipstick"
+   ],
+   "a": 0,
+   "e": "The presentation suggests bacterial pneumonia; sputum Gram stain and culture is the first step. Malaria smear is less likely with normal platelets; ferritin is for iron deficiency; bone marrow is invasive; urine dipstick is non‑specific."
+  },
+  {
+   "q": "A 45‑year‑old man with chronic kidney disease on haemodialysis has a full blood count showing Hb 10.0 g/dL, WBC 8,500/µL, platelets 220,000/µL. Which drug is indicated to treat his anaemia?",
+   "o": [
+    "Intravenous iron sucrose",
+    "Oral ferrous sulfate",
+    "Erythropoietin analogue",
+    "Tranexamic acid",
+    "Vitamin B12"
+   ],
+   "a": 2,
+   "e": "Erythropoietin analogues stimulate erythropoiesis in CKD anaemia. Iron therapy alone is insufficient; B12 is not indicated; tranexamic acid treats bleeding, not anaemia."
+  },
+  {
+   "q": "A 60‑year‑old patient with suspected sepsis has a full blood count showing WBC 18,000/µL, neutrophils 85%, platelets 90,000/µL. Which complication is most likely?",
+   "o": [
+    "Severe sepsis with DIC",
+    "Acute respiratory distress syndrome",
+    "Cardiac tamponade",
+    "Pulmonary embolism",
+    "Hypothyroidism"
+   ],
+   "a": 0,
+   "e": "High WBC with neutrophilia and thrombocytopenia suggests sepsis progressing to DIC. ARDS is respiratory; tamponade and PE are unrelated; hypothyroidism is unlikely."
+  },
+  {
+   "q": "In a pregnant woman with a full blood count showing Hb 8.0 g/dL, MCV 78 fL, platelets 150,000/µL, which cause of anaemia is most probable in a low‑resource setting?",
+   "o": [
+    "Iron deficiency",
+    "Vitamin B12 deficiency",
+    "Sickle cell disease",
+    "Thalassemia",
+    "Aplastic anaemia"
+   ],
+   "a": 0,
+   "e": "Low MCV and common nutritional deficiency make iron deficiency most likely. B12 causes macrocytosis; sickle cell and thalassemia have characteristic hemoglobin patterns; aplastic anaemia is rare."
+  },
+  {
+   "q": "A 35‑year‑old man with HIV on antiretroviral therapy has a full blood count: Hb 11.5 g/dL, WBC 4,200/µL, platelets 140,000/µL. Which opportunistic infection should be considered?",
+   "o": [
+    "Tuberculosis",
+    "Candidiasis",
+    "Pneumocystis jirovecii",
+    "Kaposi sarcoma",
+    "Leishmaniasis"
+   ],
+   "a": 2,
+   "e": "Lymphopenia (low WBC) in HIV predisposes to Pneumocystis jirovecii pneumonia. TB and candidiasis are common but not linked to low WBC; Kaposi sarcoma and leishmaniasis are not blood‑count related."
+  },
+  {
+   "q": "A 50‑year‑old patient with a full blood count shows Hb 12.0 g/dL, WBC 12,000/µL, platelets 250,000/µL. He reports fatigue and easy bruising. Which further test is most useful?",
+   "o": [
+    "Peripheral smear for schistocytes",
+    "Serum ferritin",
+    "Coagulation profile",
+    "Serum albumin",
+    "Serum calcium"
+   ],
+   "a": 0,
+   "e": "Schistocytes on smear indicate microangiopathic haemolysis (e.g., TTP). Ferritin, albumin, calcium are less specific; coagulation profile is useful but not first."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the normal reference range for a full blood count in a healthy adult?",
+   "marks": 5,
+   "answer": "Hemoglobin 13.5–17.5 g/dL (men), 12–15.5 g/dL (women); Hematocrit 40–50% (men), 35–45% (women); White cell count 4.0–11.0 ×10^9/L; Platelet count 150–400 ×10^9/L."
+  },
+  {
+   "q": "Which full blood count finding is most suggestive of acute bacterial infection in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Leukocytosis with a left shift: total WBC >11.0 ×10^9/L and neutrophils >70% with band forms."
+  },
+  {
+   "q": "How does iron deficiency anaemia typically present on a full blood count?",
+   "marks": 5,
+   "answer": "Microcytic hypochromic anemia: Hb <12 g/dL, MCV <80 fL, low ferritin, high total iron binding capacity."
+  },
+  {
+   "q": "What full blood count abnormality would raise suspicion for splenic sequestration in sickle cell disease?",
+   "marks": 5,
+   "answer": "Sudden drop in hemoglobin with a marked increase in platelet count and reticulocytosis, often with a normal or low WBC."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the role of the full blood count in the assessment of a patient with suspected malaria in a low‑resource East African hospital.",
+   "marks": 20,
+   "answer": "**Introduction (4 marks)** The full blood count (FBC) is a rapid, inexpensive test that provides essential information on haemoglobin, white cells and platelets, which are critical in malaria evaluation. **Clinical features and differential diagnosis (4 marks)** Malaria often presents with fever, chills and anaemia. The FBC helps distinguish malaria from bacterial sepsis or nutritional anaemia by showing haemoglobin levels, reticulocyte response and platelet trends. **Interpretation of key FBC parameters (6 marks)** - **Anaemia**: Hb <10 g/dL suggests significant haemolysis; a low MCV indicates microcytic anaemia, possibly iron deficiency. - **Leukocyte count**: Normal or mild leukocytosis is typical; marked leukocytosis may indicate bacterial co‑infection. - **Platelets**: Thrombocytopenia (<150 ×10^9/L) is common in malaria and supports the diagnosis. **Integration with other investigations (4 marks)** Combine FBC with rapid diagnostic tests (RDTs) or microscopy; a normal FBC does not exclude malaria but can guide urgency of treatment. **Management implications (2 marks)** An abnormal FBC (anaemia, thrombocytopenia) prompts transfusion or platelet support and alerts clinicians to monitor for severe disease. **Conclusion (0 marks)** The FBC remains a cornerstone of malaria assessment, guiding diagnosis, prognosis and therapeutic decisions in resource‑limited settings."
+  },
+  {
+   "q": "Discuss the full blood count findings in a patient with suspected sepsis in a low‑resource East African hospital, including causes, mechanisms, and management implications.",
+   "marks": 20,
+   "answer": "**Causes of abnormal FBC in sepsis (4 marks)** Sepsis induces systemic inflammation, cytokine release and bone marrow suppression, leading to leukocytosis, neutrophilia, and thrombocytopenia. Anaemia may result from haemolysis or bleeding. **Mechanisms (5 marks)** - **Leukocytosis**: Myeloid proliferation and demargination of neutrophils. - **Left shift**: Release of band neutrophils due to marrow stimulation. - **Thrombocytopenia**: Consumption in microthrombi, splenic sequestration, or bone marrow suppression. - **Anaemia**: Acute blood loss, haemolysis, or reduced erythropoiesis. **Key FBC findings (5 marks)** - WBC >11.0 ×10^9/L with >70% neutrophils and bands. - Platelet count <150 ×10^9/L. - Hb <10 g/dL indicates significant anaemia. **Management implications (4 marks)** - Prompt antibiotic therapy guided by clinical suspicion. - Monitor platelet trend; transfuse if <50 ×10^9/L or active bleeding. - Address anaemia with transfusion if Hb <7 g/dL or symptomatic. - Use FBC trends to assess response to therapy and detect complications such as DIC. **Conclusion (2 marks)** In low‑resource settings, the FBC provides rapid, actionable data that informs early sepsis management, guides transfusion decisions and helps monitor treatment efficacy."
+  }
  ],
  "related": [
-  "Malaria diagnosis",
-  "HIV and haematology",
-  "Iron deficiency anaemia",
-  "Sickle‑cell disease",
-  "Acute bacterial sepsis",
-  "Thrombocytopenia in tropical diseases",
-  "Bone‑marrow failure syndromes",
-  "Pregnancy‑related anaemia"
+  "Iron studies and ferritin",
+  "Sickle cell disease and haemoglobin variants",
+  "Malaria diagnostics",
+  "Hypersplenism and portal hypertension",
+  "Reticulocyte count interpretation",
+  "Hydroxycarbamide therapy in sickle cell disease",
+  "Anaemia of chronic disease",
+  "Peripheral blood film review"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "model": "openai/gpt-oss-20b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-20b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

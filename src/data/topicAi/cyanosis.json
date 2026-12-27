@@ -1,218 +1,476 @@
 {
  "medical": true,
- "clinicalScope": "Cyanosis in children (0‑18 years) presenting to low‑resource hospitals in East Africa, focusing on central and peripheral cyanosis from common cardiac and respiratory causes.",
- "title": "Cyanosis in Paediatric Patients",
+ "clinicalScope": "Cyanosis in infants and children presenting to low‑resource hospitals",
+ "title": "Paediatric Cyanosis Overview",
  "subject": "Paediatrics",
- "summary": "Cyanosis is a bluish tint of the skin or mucous membranes caused by low oxygen in the blood. In African children it usually signals serious heart or lung disease and must be distinguished quickly between central and peripheral forms.",
+ "summary": "Cyanosis is a bluish discoloration of skin or mucous membranes caused by increased deoxygenated haemoglobin. In children it signals hypoxaemia from cardiac, pulmonary or haemoglobin disorders and requires urgent assessment.",
  "aka": [
   "Blue discoloration",
-  "Deoxy‑haemoglobin tint"
+  "Central cyanosis"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Bluish hue from >5 g/dL deoxy‑Hb in capillary blood"
+  },
+  {
+   "a": "Urgency",
+   "b": "Indicates hypoxaemia; assess airway, breathing, circulation immediately"
+  },
+  {
+   "a": "Key causes",
+   "b": "Congenital heart disease, severe pneumonia, airway obstruction, methemoglobinemia"
+  },
+  {
+   "a": "Exam clue",
+   "b": "Central cyanosis persists despite supplemental O₂"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Cyanosis is a visible bluish discoloration of skin, mucosa or nails caused by ≥5 g/dL deoxygenated haemoglobin in capillary blood. Central cyanosis (lips, tongue, nail beds) always indicates hypoxaemia; peripheral cyanosis (fingers, toes) may be physiological or due to poor perfusion. In sub‑Saharan Africa, cyanosis accounts for 10‑15 % of paediatric admissions, most often from congenital heart disease, severe pneumonia, bronchiolitis, and sickle‑cell crises.",
+   "h": "What it means",
+   "p": "Cyanosis shows that arterial oxygen saturation is low enough to raise deoxygenated haemoglobin to visible levels. It may be central (tongue, lips) or peripheral (extremities).",
    "b": [
-    "Central cyanosis = systemic hypoxaemia; peripheral cyanosis = local circulatory compromise.",
-    "Common in newborns (acral cyanosis) and in children with congenital heart disease.",
-    "Higher incidence in regions with high malaria, HIV, and sickle‑cell prevalence.",
-    "Urgent assessment required when SpO₂ < 92 % or cyanosis worsens despite oxygen."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource settings the hierarchy of causes begins with cardiac shunts, then severe lower‑respiratory infections, and finally haemoglobinopathies or peripheral circulatory disorders. Recognising the most probable aetiology guides immediate management and investigations.",
-   "b": [
-    "Congenital cyanotic heart disease (e.g., Tetralogy of Fallot, tricuspid atresia).",
-    "Severe pneumonia or bronchiolitis causing ventilation‑perfusion mismatch.",
-    "Sickle‑cell disease vaso‑occlusive crisis with acute chest syndrome.",
-    "Methemoglobinemia from local herbal remedies or nitrate‑containing water."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Deoxygenated haemoglobin absorbs light at 600‑640 nm, giving a blue hue. Central cyanosis results when arterial PaO₂ falls < 50 mmHg or when right‑to‑left shunts bypass pulmonary oxygenation. Peripheral cyanosis occurs when local blood flow slows, increasing extraction of O₂ and raising venous deoxy‑Hb.",
-   "b": [
-    "Right‑to‑left cardiac shunt → mixed venous blood enters systemic circulation.",
-    "Alveolar hypoventilation or diffusion impairment → low PaO₂.",
-    "Increased capillary extraction in cold or vasoconstricted limbs → peripheral cyanosis.",
-    "Methemoglobin (Fe³⁺) cannot bind O₂, shifting the oxygen‑dissociation curve rightward."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Children with central cyanosis appear blue around the lips, tongue and nail beds, often accompanied by tachypnoea, tachycardia, and poor feeding. Peripheral cyanosis is limited to extremities and may be accentuated by cold. Associated signs point to the underlying cause.",
-   "b": [
-    "Lips/tongue blue, nail beds bluish, SpO₂ < 92 % despite supplemental O₂.",
-    "Respiratory distress: rapid breathing, nasal flaring, chest retractions.",
-    "Cardiac signs: murmur, hepatomegaly, clubbing in chronic cases.",
-    "Peripheral cyanosis: cold, mottled hands/feet, normal oral mucosa."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and systematic exam differentiate central from peripheral cyanosis and narrow the differential. In low‑resource settings, rely on clinical clues when investigations are limited.",
-   "b": [
-    "Onset: sudden (e.g., pneumothorax) vs. gradual (congenital heart disease).",
-    "Associated fever, cough, wheeze → respiratory infection; cyanotic spells after feeding → cardiac.",
-    "Examine for murmurs, hepatomegaly, clubbing, and differential pulse pressures.",
-    "Check capillary refill, skin temperature, and response to warming."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Distinguish true cyanosis from mimics such as pallor, anemia, or skin discoloration. Central cyanosis must be separated from peripheral causes and from conditions that cause a blue hue without hypoxaemia.",
-   "b": [
-    "Anemia → pale, not blue; pulse oximetry normal.",
-    "Argyria or drug‑induced discoloration → gray‑blue skin, no hypoxaemia.",
-    "Acrocyanosis in newborns → benign, resolves within weeks.",
-    "Methemoglobinemia → chocolate‑brown blood, SpO₂ ~85 % unresponsive to O₂."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Select tests that answer the key clinical question: is hypoxaemia present, and what is its source? When a test is unavailable, use bedside alternatives.",
+    "Central cyanosis appears on lips and tongue, indicating systemic hypoxaemia; peripheral cyanosis appears on hands/feet, often from poor perfusion",
+    "A saturation below 85 % usually produces visible cyanosis in infants with normal haemoglobin",
+    "In low‑resource settings, cyanosis often prompts urgent evaluation for cardiac shunt or severe lung infection",
+    "Persistent cyanosis despite 100 % oxygen suggests right‑to‑left shunt or abnormal haemoglobin",
+    "Cyanosis can be masked in anaemia; low haemoglobin reduces colour change even with hypoxaemia"
+   ],
    "t": [
     {
      "a": "Pulse oximetry",
-     "b": "Is there hypoxaemia? SpO₂ < 92 % indicates significant cyanosis; if unchanged with 100 % O₂, suspect shunt."
-    },
-    {
-     "a": "Arterial blood gas (ABG)",
-     "b": "What is the PaO₂ and PaCO₂? PaO₂ < 50 mmHg confirms hypoxaemia; elevated PaCO₂ suggests ventilation failure."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Is there lung pathology or cardiac silhouette abnormality? Look for consolidation, pneumothorax, or cardiomegaly."
-    },
-    {
-     "a": "Echocardiography (if feasible)",
-     "b": "Is there a structural heart defect? Identify shunts, ventricular hypertrophy, or outflow obstruction."
+     "b": "Gives SpO₂; value below 92 % in a child warrants urgent investigation for cyanotic cause"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity guides urgency of intervention. Staging combines clinical appearance with objective oxygenation data.",
+   "h": "How it is produced (mechanism)",
+   "p": "Deoxygenated haemoglobin absorbs light at 660 nm, giving skin a bluish colour when its concentration exceeds a threshold.",
    "b": [
-    "Mild: Bluish tint only in nail beds, SpO₂ 90‑94 % on room air.",
-    "Moderate: Lips/tongue blue, SpO₂ 85‑89 % despite O₂, increased work of breathing.",
-    "Severe: Deep cyanosis, SpO₂ < 85 % despite O₂, lethargy, hypotension, or bradycardia.",
-    "Critical: Silent chest, SpO₂ < 80 %, cardiac arrest risk – requires immediate resuscitation."
+    "Oxygen uptake falls, haemoglobin releases O₂, increasing deoxy‑Hb concentration in capillaries",
+    "Right‑to‑left cardiac shunt mixes venous blood with arterial flow, raising systemic deoxy‑Hb",
+    "Severe V/Q mismatch in pneumonia or bronchiolitis reduces arterial O₂, raising deoxy‑Hb",
+    "Methemoglobin or sulfhaemoglobin bind O₂ poorly, increasing the fraction of haemoglobin that appears blue",
+    "Cold‑induced peripheral vasoconstriction reduces perfusion, concentrating deoxy‑Hb in extremities"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Several conditions can mask or exaggerate cyanosis, especially where diagnostic tools are limited.",
+   "h": "Causes, most likely first",
+   "p": "In African paediatric practice the commonest causes are congenital heart disease with cyanotic shunt and severe lower respiratory infection.",
    "b": [
-    "Severe anemia reduces colour intensity despite hypoxaemia.",
-    "Cold exposure causes peripheral cyanosis that may be misread as central.",
-    "Methemoglobinemia yields a false‑high SpO₂ reading (≈85 % fixed).",
-    "High altitude living raises baseline deoxy‑Hb, altering visual assessment."
+    "Tetralogy of Fallot – pulmonary stenosis with VSD creates right‑to‑left shunt; cyanosis worsens with crying or feeding",
+    "Transposition of the great arteries – parallel circulations; cyanosis present at birth, improves only after prostaglandin E1",
+    "Severe pneumonia or bronchiolitis – alveolar filling causes V/Q mismatch, cyanosis improves with oxygen",
+    "Airway obstruction (foreign body, severe croup) – reduces ventilation, leading to rapid cyanosis",
+    "Methemoglobinemia from nitrate‑containing water – cyanosis unresponsive to oxygen, chocolate‑brown blood"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the underlying cause while stabilising oxygenation. In low‑resource settings, prioritize simple, high‑impact actions.",
+   "h": "Causes that must not be missed",
+   "p": "Certain aetiologies are rapidly fatal or require specific therapy; they must be identified early even in low‑resource settings.",
    "b": [
-    "Give 100 % oxygen via mask; if SpO₂ does not improve, suspect right‑to‑left shunt.",
-    "Treat pneumonia with empiric antibiotics (e.g., ampicillin‑gentamicin) and supportive care.",
-    "For bronchiolitis, provide humidified oxygen, nasal suction, and consider trial of bronchodilator if wheeze present.",
-    "If methemoglobinemia suspected and methylene blue unavailable, give high‑flow O₂ and consider exchange transfusion in severe cases."
+    "Critical congenital heart disease with duct‑dependent systemic flow (e.g., pulmonary atresia) – needs prostaglandin E1 to keep ductus open",
+    "Tension pneumothorax – sudden unilateral hyper‑resonance, absent breath sounds, tracheal deviation away; emergency needle decompression required",
+    "Severe sepsis with septic shock – cyanosis with hypotension, warm extremities; requires fluid resuscitation and antibiotics",
+    "Methemoglobinemia – cyanosis with normal PaO₂; treat with methylene blue if available",
+    "Anaphylaxis causing airway edema – rapid cyanosis, stridor; requires intramuscular adrenaline immediately"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Unrecognised or untreated cyanosis can rapidly progress to organ failure.",
+   "h": "History to take",
+   "p": "Ask about onset, triggers, associated symptoms and perinatal factors that may explain low oxygen saturation in children.",
    "b": [
-    "Hypoxic brain injury – altered mental status, seizures.",
-    "Cardiac arrest – bradycardia, hypotension, pulselessness.",
-    "Pulmonary hypertension leading to right‑heart failure (cor pulmonale).",
-    "Acute chest syndrome in sickle‑cell disease – multilobar infiltrates, severe pain."
+    "Onset: sudden versus gradual; sudden suggests cardiac shunt or pneumothorax, gradual points to lung disease or infection.",
+    "Presence of cyanotic spells, especially during feeding or crying, indicating possible congenital heart disease.",
+    "Recent fever, cough or sick contacts to assess infectious causes such as pneumonia or bronchiolitis.",
+    "Birth history: prematurity, low birth weight, neonatal intensive care stay, or known cardiac anomaly.",
+    "Exposure to high altitude, smoke, or household fuels that can worsen hypoxaemia.",
+    "Family history of congenital heart disease, sickle cell disease or pulmonary hypertension."
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Certain paediatric sub‑populations need tailored assessment.",
+   "h": "Examination",
+   "p": "Observe colour changes and respiratory effort, then perform a focused cardio‑pulmonary exam.",
    "b": [
-    "Neonates: differentiate acrocyanosis (benign) from central cyanosis; check for persistent pulmonary hypertension.",
-    "Sickle‑cell children: monitor for vaso‑occlusive crises and acute chest syndrome.",
-    "HIV‑infected children: higher risk of opportunistic pneumonia causing cyanosis.",
-    "Malnourished children: may have reduced muscle mass, making visual cyanosis harder to detect."
+    "Central cyanosis (lips, tongue) indicates arterial desaturation; peripheral cyanosis (hands, feet) may reflect poor perfusion.",
+    "Measure respiratory rate; tachypnoea (>60/min in infants) suggests respiratory compromise.",
+    "Auscultate lungs for bronchial breath sounds, crackles or absent sounds indicating consolidation or pneumothorax.",
+    "Check heart sounds for murmurs: harsh systolic murmur at left upper sternal border suggests Tetralogy of Fallot.",
+    "Palpate peripheral pulses; weak or delayed femoral pulses raise suspicion for duct‑dependent lesions.",
+    "Look for signs of right‑sided heart strain: hepatomegaly, peripheral oedema, or a right ventricular heave."
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Outcome depends on cause and timeliness of treatment. Preventive measures reduce incidence in low‑resource settings.",
+   "h": "Red flags",
+   "p": "Identify features that demand immediate intervention or referral.",
    "b": [
-    "Early vaccination (pneumococcal, Hib, RSV prophylaxis) lowers respiratory‑related cyanosis.",
-    "Newborn screening for congenital heart disease improves survival.",
-    "Sickle‑cell prophylaxis (penicillin, hydroxyurea) reduces acute chest events.",
-    "Community education on seeking care when lips turn blue."
+    "Severe cyanosis with SpO2 below 85% despite supplemental oxygen.",
+    "Rapid deterioration with tachycardia, hypotension, or altered mental status.",
+    "Absent breath sounds on one side with hyper‑resonance, indicating tension pneumothorax.",
+    "New murmur with a harsh systolic component and worsening cyanosis, suggesting obstructed cardiac outflow.",
+    "Signs of heart failure: pulmonary oedema, hepatomegaly, or peripheral oedema in a child under 2 years.",
+    "Persistent respiratory distress after bronchodilator trial, indicating possible airway obstruction or severe infection."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls are common when resources are scarce.",
+   "h": "Investigations and how to read them",
+   "p": "Select tests that differentiate cardiac from pulmonary causes and assess severity of hypoxaemia.",
    "b": [
-    "Pulse oximetry may read falsely high in methemoglobinemia; consider co‑oximetry if available.",
-    "Low haemoglobin can mask cyanosis; always correlate colour with SpO₂.",
-    "Cold‑induced peripheral cyanosis can be mistaken for central hypoxaemia; warm the child and reassess.",
-    "Chest X‑ray may miss small pneumothorax; clinical tension signs (tracheal deviation, absent breath sounds) trump imaging."
+    "Pulse oximetry: screens for arterial desaturation; values <92% warrant urgent evaluation.",
+    "Chest X‑ray: looks for lung consolidation, hyperlucent hemithorax, cardiac silhouette enlargement or boot‑shaped heart.",
+    "ECG: identifies right‑axis deviation, right ventricular hypertrophy or left‑axis deviation with LV hypertrophy (tricuspid atresia).",
+    "Echocardiography: definitive for structural heart disease; detects shunts, outflow obstruction or ventricular function.",
+    "ABG (arterial blood gas): measures PaO2, PaCO2 and pH; PaO2 <60 mmHg confirms significant hypoxaemia."
+   ],
+   "t": [
+    {
+     "a": "Pulse oximetry",
+     "b": "Answers whether arterial oxygen saturation is low; SpO2 <92% indicates clinically significant cyanosis."
+    },
+    {
+     "a": "Chest X‑ray",
+     "b": "Answers whether lung parenchyma or pleural space is abnormal; consolidation appears as opacity, pneumothorax as absent lung markings, cardiac enlargement as widened silhouette."
+    },
+    {
+     "a": "ECG",
+     "b": "Answers whether electrical axis suggests specific congenital lesions; right‑axis deviation points to right‑sided obstruction, left‑axis with LV hypertrophy suggests tricuspid atresia."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Answers presence and type of structural heart disease; detection of VSD, overriding aorta, pulmonary stenosis confirms Tetralogy of Fallot."
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Answers severity of gas exchange defect; PaO2 <60 mmHg confirms hypoxaemia, PaCO2 >50 mmHg indicates hypoventilation."
+    }
+   ]
+  },
+  {
+   "h": "Reaching the diagnosis",
+   "p": "Cyanosis is a bluish discoloration of skin or mucosa indicating arterial desaturation. In children it often points to congenital heart disease or severe respiratory pathology.",
+   "b": [
+    "Observe central cyanosis (lips, tongue) versus peripheral cyanosis (extremities) to gauge arterial versus venous cause.",
+    "Measure SpO2; values below 92% in a calm infant suggest significant shunt or V/Q mismatch.",
+    "Check for associated signs: murmur, clubbing, tachypnoea, hepatomegaly, or chest asymmetry.",
+    "Perform bedside pulse oximetry and capillary refill; prolonged refill >2 seconds supports poor perfusion.",
+    "Obtain chest X‑ray; right‑to‑left shunt lesions show decreased pulmonary vascular markings.",
+    "Electrocardiogram may reveal left axis deviation and left ventricular hypertrophy suggesting tricuspid atresia."
+   ],
+   "t": [
+    {
+     "a": "Pulse oximetry",
+     "b": "Confirms oxygen saturation; <92% indicates need for urgent investigation."
+    },
+    {
+     "a": "Chest X‑ray",
+     "b": "Differentiates pulmonary causes (consolidation, pneumothorax) from cardiac silhouettes."
+    },
+    {
+     "a": "ECG",
+     "b": "Identifies axis deviation or hypertrophy patterns characteristic of specific congenital lesions."
+    }
+   ]
+  },
+  {
+   "h": "Management",
+   "p": "Initial steps aim to improve oxygen delivery while identifying the underlying cause. Stabilisation precedes definitive therapy.",
+   "b": [
+    "Administer 100 % oxygen via mask; observe for improvement—lack of response suggests cardiac shunt.",
+    "If tension pneumothorax suspected, perform immediate needle decompression at 2nd intercostal space mid‑clavicular line.",
+    "Start prostacyclin infusion for severe pulmonary hypertension when refractory to oxygen.",
+    "Arrange urgent echocardiography to define structural heart disease and plan surgical repair.",
+    "Provide gentle fluid resuscitation if hypotensive, avoiding overload in cyanotic heart disease.",
+    "Monitor SpO2, heart rate, and mental status continuously; escalate to intensive care if deterioration."
+   ],
+   "t": [
+    {
+     "a": "Echocacy",
+     "b": "Gold standard for diagnosing congenital cyanotic lesions; defines anatomy for surgical planning."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs are used to optimise pulmonary blood flow, reduce pulmonary vascular resistance, or treat emergent complications.",
+   "b": [
+    "Prostacyclin (epoprostenol): vasodilates pulmonary arteries via cAMP; IV infusion, metabolised hepatically, half‑life ~6 min; watch for hypotension, flushing, bleeding; contraindicated in active hemorrhage; monitor MAP and SpO2.",
+    "Inhaled nitric oxide: selective pulmonary vasodilator activating guanylate cyclase; rapid onset, exhaled unchanged; monitor methemoglobin levels; avoid in methemoglobinemia; watch for rebound pulmonary hypertension on abrupt stop.",
+    "Sodium bicarbonate (rarely): buffers severe acidosis; IV, renal excretion; monitor pH and serum Na; contraindicated in hypoventilation‑induced respiratory acidosis; watch for hypernatremia.",
+    "Dobutamine (if low cardiac output): β1‑agonist increasing contractility; hepatic metabolism, renal excretion; monitor heart rate, arrhythmias; contraindicated in obstructive cardiomyopathy; watch for tachyarrhythmia.",
+    "Furosemide (if fluid overload): loop diuretic inhibiting Na‑K‑2Cl transporter; oral and IV absorption, renal excretion, half‑life ~2 h; monitor electrolytes, renal function; avoid in severe hypovolemia."
+   ]
+  },
+  {
+   "h": "Children, pregnancy and older people",
+   "p": "Cyanosis in infants often reflects congenital heart disease; management must consider growth, developmental needs, and resource limits.",
+   "b": [
+    "In newborns with suspected cyanotic heart disease, arrange transfer to centre with paediatric cardiac surgery within 24 h.",
+    "During pregnancy, maternal cyanosis from pulmonary hypertension warrants early delivery planning and maternal ICU support.",
+    "Elderly patients with chronic obstructive pulmonary disease may present as 'blue bloater'; focus on oxygen titration and pulmonary rehab.",
+    "Low‑resource settings rely on clinical signs and bedside ultrasound when echocardiography unavailable.",
+    "Vaccination against pneumococcus and influenza reduces secondary infections that can precipitate cyanosis in children.",
+    "Educate caregivers on recognizing worsening cyanosis, feeding difficulty, and when to seek urgent care."
+   ]
+  },
+  {
+   "h": "Glance",
+   "p": "Key points to remember about cyanosis in children.",
+   "b": [
+    "Definition: bluish discoloration of skin/mucosa from deoxygenated haemoglobin",
+    "Common cause in Africa: congenital heart disease or severe pneumonia",
+    "Critical threshold: SpO2 <92% or PaO2 <60 mmHg warrants urgent action",
+    "Distinguish central (lips, tongue) from peripheral (extremities) cyanosis",
+    "Immediate management: secure airway, give 100% O2, treat underlying cause"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Assess cyanosis by observing colour, location and response to oxygen, then look for cardiac or respiratory clues.",
+   "b": [
+    "Inspect lips, tongue and nail beds for central cyanosis; peripheral cyanosis appears in fingers and toes",
+    "Palpate capillary refill; >3 seconds suggests poor perfusion and severe hypoxaemia",
+    "Auscultate heart: loud single S2 may indicate tetralogy of Fallot; murmurs suggest shunt lesions",
+    "Auscultate lungs: crackles point to pneumonia, wheeze to bronchiolitis, absent breath sounds to pneumothorax",
+    "Check for signs of heart failure: hepatomegaly, peripheral oedema, tachycardia",
+    "Measure SpO2; persistent <92% despite supplemental O2 signals cyanotic heart disease or severe lung disease"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "SpO₂ persistently < 92 % despite oxygen",
-  "Rapid progression to deep cyanosis with lethargy or seizures",
-  "Signs of tension pneumothorax (tracheal deviation, hypotension, absent breath sounds)",
-  "Severe respiratory distress with silent chest"
+  "Severe cyanosis with SpO2 below 92%",
+  "Rapid worsening of cyanosis despite oxygen",
+  "Signs of respiratory failure: silent chest, bradycardia, hypotension",
+  "Altered mental status or seizures"
  ],
  "faq": [
   {
-   "q": "Can a child look blue and still have normal oxygen levels?",
-   "a": "Only peripheral cyanosis can occur with normal arterial oxygen; central cyanosis always reflects low PaO₂."
+   "q": "Why does cyanosis appear blue?",
+   "a": "Deoxygenated hemoglobin absorbs red light, reflecting blue‑green wavelengths."
   },
   {
-   "q": "Why does cyanosis not improve with 100 % oxygen in some children?",
-   "a": "Because a right‑to‑left cardiac shunt bypasses the lungs, so oxygen cannot reach the systemic circulation."
+   "q": "What is the difference between central and peripheral cyanosis?",
+   "a": "Central cyanosis affects tongue/mucosa, indicates arterial hypoxaemia; peripheral cyanosis affects extremities, often due to poor perfusion."
   },
   {
-   "q": "Is methemoglobinemia common in East Africa?",
-   "a": "It is rare but can occur after ingestion of nitrate‑rich water or certain herbal medicines; suspect if SpO₂ stays around 85 % despite high‑flow O₂."
+   "q": "When is cyanosis not an emergency?",
+   "a": "Mild peripheral cyanosis in cold exposure without respiratory distress is usually benign."
   }
  ],
  "exam": [
-  "A 6‑month‑old with Tetralogy of Fallot presents with worsening central cyanosis despite O₂ – what is the next immediate step? — Assess for a hypercyanotic spell, give knee‑to‑chest position, start IV fluids, and prepare for prostaglandin E1 if ductus‑dependent circulation is suspected.",
-  "A child with severe pneumonia has SpO₂ 88 % on room air; after 30 min of 100 % O₂ the SpO₂ remains 89 % – what does this indicate and how should management change? — Suggests a right‑to‑left shunt or severe V/Q mismatch; add diuretics if heart failure, consider early referral for echocardiography.",
-  "Explain why peripheral cyanosis can be present in a cold‑exposed child with normal ABG values. — Cold causes vasoconstriction, increasing O₂ extraction locally; arterial oxygenation remains normal, so ABG is unchanged.",
-  "A 10‑year‑old with sickle‑cell disease develops sudden chest pain, fever, and central cyanosis. What is the most likely diagnosis and first treatment? — Acute chest syndrome; start empiric antibiotics, give O₂, analgesia, and consider simple transfusion.",
-  "How does methemoglobinemia alter pulse‑oximeter readings and what bedside clue helps differentiate it? — Pulse‑ox reads ~85 % regardless of true O₂; chocolate‑brown blood and lack of improvement with O₂ are clues.",
-  "List three clinical signs that differentiate tension pneumothorax from severe pneumonia in a cyanotic child. — Tracheal deviation away from affected side, hyper‑resonant percussion, absent breath sounds on the affected side.",
-  "Why is clubbing a late sign of chronic cyanotic heart disease and not useful in acute assessment? — Clubbing reflects long‑term hypoxaemia; it does not change quickly enough to guide acute management.",
-  "In a resource‑limited setting without ABG, how can you estimate the severity of hypoxaemia? — Use SpO₂, work of breathing, mental status, and presence of cyanosis in lips/nails.",
-  "What are the key components of the WHO Integrated Management of Childhood Illness (IMCI) algorithm for a child with cyanosis? — Assess breathing, give O₂, treat fever, look for danger signs (lethargy, inability to drink), refer if severe.",
-  "A child with congenital heart disease is given nitroglycerin for hypertension – why is this contraindicated? — Nitroglycerin reduces preload and can worsen right‑to‑left shunt, decreasing systemic oxygen delivery."
+  "What is the most likely cardiac cause of cyanosis with left axis deviation and left ventricular hypertrophy in a newborn? — Tricuspid atresia; explain the anatomic obstruction and resulting physiology.",
+  "How does a tension pneumothorax present in a child with cyanosis? — Severe distress, tachycardia, hypotension, distended neck veins, tracheal deviation away, hyper‑resonant hemithorax, absent breath sounds.",
+  "What bedside test confirms central cyanosis? — Observe bluish discoloration of tongue or oral mucosa; pulse oximetry <92% supports arterial desaturation.",
+  "Why is 100% oxygen ineffective in cyanosis due to right‑to‑left shunt? — Blood bypasses ventilated alveoli, so oxygen cannot raise arterial PaO2 significantly.",
+  "Which physical sign distinguishes cyanotic congenital heart disease from pulmonary causes? — Presence of a heart murmur with differential clubbing or a single S2, not typical in primary lung disease.",
+  "What is the first emergency step for a child with suspected tension pneumothorax and cyanosis? — Immediate needle decompression at the second intercostal space mid‑clavicular line.",
+  "Why should morphine be avoided in a cyanotic child with severe hypoxaemia? — It depresses respiratory drive, worsening hypoventilation and cyanosis.",
+  "How does chronic cyanosis lead to “blue bloater” phenotype? — Long‑standing hypoxia causes pulmonary hypertension, right‑heart strain, peripheral oedema, and CO2 retention.",
+  "What laboratory value directly reflects the degree of cyanosis? — Arterial oxygen saturation (SpO2) correlates with visible cyanosis when <85% in children.",
+  "What imaging finding supports tricuspid atresia in a cyanotic newborn? — Chest X‑ray shows decreased pulmonary vascular markings and left‑axis deviation.",
+  "When is prostacyclin therapy indicated in paediatric cyanotic heart disease? — In severe pulmonary hypertension unresponsive to conventional therapy; avoid in left‑to‑right shunts.",
+  "How does cold exposure cause peripheral cyanosis without hypoxaemia? — Vasoconstriction reduces blood flow to skin, increasing deoxygenated hemoglobin locally."
+ ],
+ "mcqs": [
+  {
+   "q": "A 3‑week‑old infant in a rural hospital presents with persistent cyanosis despite 100% oxygen, a harsh systolic murmur, and an ECG showing left axis deviation with left ventricular hypertrophy. Which cardiac lesion is most likely?",
+   "o": [
+    "Tetralogy of Fallot",
+    "Transposition of the great arteries",
+    "Tricuspid atresia",
+    "Pulmonary atresia with intact septum",
+    "Ventricular septal defect"
+   ],
+   "a": 2,
+   "e": "Tricuspid atresia classically causes cyanosis, left axis deviation and left ventricular hypertrophy. Tetralogy shows right axis deviation; transposition shows no LV hypertrophy; pulmonary atresia shows RV hypertrophy; VSD alone is not cyanotic."
+  },
+  {
+   "q": "A 5‑year‑old boy with chronic cough, barrel chest, and peripheral cyanosis is examined. Which description best fits his phenotype?",
+   "o": [
+    "Pink puffer",
+    "Blue bloater",
+    "Asthmatic wheezer",
+    "Bronchiolitis obliterans",
+    "Primary ciliary dyskinesia"
+   ],
+   "a": 1,
+   "e": "The child has chronic bronchitis features: cyanosis, overweight, oedema – the classic \"blue bloater\". Pink puffers are thin, non‑cyanotic emphysema patients."
+  },
+  {
+   "q": "In a low‑resource district hospital, a child with severe respiratory distress has absent breath sounds on the left, hyper‑resonance, and tracheal deviation to the right. What is the immediate management step?",
+   "o": [
+    "Needle thoracostomy on the left side",
+    "Chest physiotherapy",
+    "High‑flow nasal cannula",
+    "Intravenous diuretics",
+    "Oral antibiotics"
+   ],
+   "a": 0,
+   "e": "The presentation is tension pneumothorax; immediate needle thoracostomy on the affected side is required. Other options are not emergency interventions for tension."
+  },
+  {
+   "q": "A 2‑month‑old infant with fever, tachypnoea, and worsening cyanosis has dullness to percussion over the right lower lung field, bronchial breath sounds, and increased vocal resonance. Which diagnosis is most consistent?",
+   "o": [
+    "Bronchiolitis",
+    "Pneumonia with consolidation",
+    "Pleural effusion",
+    "Pulmonary embolism",
+    "Bronchial asthma"
+   ],
+   "a": 1,
+   "e": "Dullness, bronchial breath sounds and increased vocal resonance indicate lung consolidation typical of pneumonia. Bronchiolitis gives wheeze and hyper‑resonance; effusion is dull with absent breath sounds."
+  },
+  {
+   "q": "During assessment of a child with suspected severe asthma, which finding would indicate an impending life‑threatening asthma attack?",
+   "o": [
+    "Peak expiratory flow 70% predicted",
+    "SpO2 95% on room air",
+    "Silent chest on auscultation",
+    "Mild accessory muscle use",
+    "Respiratory rate 30/min"
+   ],
+   "a": 2,
+   "e": "Silent chest reflects minimal airflow and is a red flag for life‑threatening asthma. The other findings are less severe."
+  },
+  {
+   "q": "A 7‑year‑old with cystic fibrosis presents with chronic cough, digital clubbing, and cyanosis. Which investigation best confirms the cause of cyanosis?",
+   "o": [
+    "Chest X‑ray showing hyperinflation",
+    "Arterial blood gas showing PaO2 55 mmHg",
+    "Spirometry showing FEV1 40% predicted",
+    "Pulse oximetry showing SpO2 88%",
+    "Echocardiogram showing right‑to‑left shunt"
+   ],
+   "a": 1,
+   "e": "Arterial blood gas directly measures hypoxaemia causing cyanosis; PaO2 55 mmHg confirms significant desaturation. Pulse oximetry is useful but less definitive; other tests assess complications."
+  },
+  {
+   "q": "A 3‑week‑old infant in a rural hospital presents with worsening cyanosis, tachypnoea, and a harsh systolic murmur. Chest X‑ray shows a small, boot‑shaped heart. Which immediate intervention is most appropriate?",
+   "o": [
+    "Administer prostaglandin E1 infusion",
+    "Give high‑flow oxygen via nasal cannula",
+    "Perform urgent cardiac catheterisation",
+    "Start oral furosemide",
+    "Place the infant in the prone position"
+   ],
+   "a": 0,
+   "e": "Prostaglandin E1 maintains ductal patency and is first‑line for cyanotic congenital heart disease with duct‑dependent systemic or pulmonary flow, such as tricuspid atresia. Oxygen alone may worsen pulmonary over‑circulation. Catheterisation is not immediate. Diuretics and positioning do not address the underlying ductal closure."
+  },
+  {
+   "q": "A 5‑year‑old boy with cystic fibrosis presents with new‑onset peripheral cyanosis, productive cough, and a chest exam showing coarse crackles and wheeze. Which drug is the best next step in management in a low‑resource setting?",
+   "o": [
+    "Intravenous aminophylline",
+    "Inhaled short‑acting β2‑agonist",
+    "Oral azithromycin",
+    "Intravenous ceftriaxone",
+    "High‑dose oral vitamin D"
+   ],
+   "a": 1,
+   "e": "In acute bronchospasm with cyanosis, a short‑acting β2‑agonist delivered by metered‑dose inhaler with spacer provides rapid bronchodilation. Aminophylline has narrow therapeutic index and limited availability. Azithromycin is for chronic infection, not acute bronchodilation. Ceftriaxone treats bacterial infection but does not relieve bronchospasm. Vitamin D is not an acute therapy."
+  },
+  {
+   "q": "A 2‑month‑old neonate with severe respiratory distress is unresponsive to 100% oxygen, has a hyper‑resonant left hemithorax, absent breath sounds on the left, and tracheal deviation to the right. What is the definitive emergency treatment?",
+   "o": [
+    "Needle thoracostomy on the right side",
+    "Needle thoracostomy on the left side",
+    "Chest physiotherapy",
+    "Immediate intubation and ventilation",
+    "Administration of surfactant"
+   ],
+   "a": 1,
+   "e": "Tension pneumothorax requires immediate needle thoracostomy on the affected side (left) to decompress the pleural space. Performing it on the opposite side would not relieve the pressure. Chest physiotherapy and surfactant are irrelevant. Intubation does not treat the underlying tension."
+  },
+  {
+   "q": "In a child with chronic bronchitis (blue bloater) living at altitude, which complication is most likely to develop if untreated?",
+   "o": [
+    "Pulmonary hypertension leading to right‑heart failure",
+    "Acute myocardial infarction",
+    "Severe hypoglycaemia",
+    "Renal tubular acidosis",
+    "Osteoporosis"
+   ],
+   "a": 0,
+   "e": "Chronic hypoxaemia from blue‑bloater disease causes pulmonary vasoconstriction, leading to pulmonary hypertension and cor pulmonale (right‑heart failure). Myocardial infarction, hypoglycaemia, renal tubular acidosis, and osteoporosis are not typical sequelae of chronic bronchitis."
+  },
+  {
+   "q": "A 7‑day‑old term newborn in a district hospital develops cyanosis that does not improve with oxygen, has a harsh systolic murmur, and a single second heart sound. Which congenital defect is most consistent with these findings?",
+   "o": [
+    "Tetralogy of Fallot",
+    "Transposition of the great arteries",
+    "Tricuspid atresia",
+    "Ventricular septal defect",
+    "Patent ductus arteriosus"
+   ],
+   "a": 2,
+   "e": "Tricuspid atresia presents with cyanosis unresponsive to oxygen, a harsh systolic murmur, and a single S2 due to absent pulmonary component. Tetralogy and transposition also cause cyanosis but have different murmur patterns and heart sounds. VSD and PDA usually improve with oxygen."
+  },
+  {
+   "q": "A child with severe asthma exacerbation presents with silent chest, cyanosis, and a peak expiratory flow <33% of predicted. Which sign indicates the need for immediate transfer to a higher‑level facility?",
+   "o": [
+    "SpO2 of 94% on room air",
+    "Heart rate 110 bpm",
+    "Presence of wheeze on auscultation",
+    "Hypotension with systolic pressure <70 mmHg",
+    "Mild accessory muscle use"
+   ],
+   "a": 3,
+   "e": "Hypotension (systolic <70 mmHg) signals impending respiratory or circulatory failure and mandates urgent transfer. SpO2 94% and heart rate 110 are less critical. Wheeze may be absent in severe obstruction; silent chest is already present. Mild accessory muscle use is not a transfer criterion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the pathophysiological basis of cyanosis in a child with congenital heart disease that causes right‑to‑left shunt?",
+   "marks": 5,
+   "answer": "Cyanosis results when deoxygenated haemoglobin exceeds 5 g/dL. In right‑to‑left shunt lesions, venous blood bypasses the lungs and mixes with arterial blood, lowering arterial oxygen saturation. The increased proportion of reduced haemoglobin imparts a bluish colour to skin and mucous membranes. The degree of cyanosis correlates with the volume of shunted blood and the total haemoglobin concentration."
+  },
+  {
+   "q": "List three clinical clues that suggest cyanosis is due to a respiratory cause rather than a cardiac cause in an African child.",
+   "marks": 5,
+   "answer": "1. Presence of chest signs such as coarse crackles, bronchial breathing or pleural rub indicating lung pathology. 2. Rapid improvement of cyanosis with supplemental oxygen. 3. Associated respiratory distress features – tachypnoea, nasal flaring, intercostal retractions, and auscultatory findings of consolidation or pneumothorax."
+  },
+  {
+   "q": "Describe the emergency management steps for a tension pneumothorax presenting with cyanosis in a low‑resource paediatric setting.",
+   "marks": 5,
+   "answer": "1. Recognise clinical signs – severe distress, cyanosis, tracheal deviation away from the affected side, hyper‑resonance, absent breath sounds. 2. Perform immediate needle decompression at the second intercostal space mid‑clavicular line using a large‑bore needle. 3. Follow with a chest tube insertion if available. 4. Provide high‑flow oxygen and monitor vitals. 5. Arrange rapid transfer to a facility with surgical support."
+  },
+  {
+   "q": "Explain why a child with advanced chronic bronchitis (the “blue bloater”) may remain cyanosed despite high flow oxygen.",
+   "marks": 5,
+   "answer": "In chronic bronchitis, ventilation‑perfusion mismatch and diffusion impairment persist despite oxygen therapy. Airway obstruction and mucus plugging cause alveolar hypoventilation, leading to retained CO₂ and reduced alveolar O₂. High flow oxygen improves PaO₂ but does not correct the underlying V/Q mismatch, so a proportion of haemoglobin remains deoxygenated, maintaining cyanosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the differential diagnosis of cyanosis in the newborn in low‑resource settings, outlining the underlying mechanisms, key clinical features, investigations and initial management for each major cause.",
+   "marks": 20,
+   "answer": "**Mechanisms (5 marks)** Cyanosis arises when deoxygenated haemoglobin exceeds 5 g/dL. In newborns the main mechanisms are right‑to‑left cardiac shunt, pulmonary hypoplasia or obstruction, and severe haemoglobinopathies. Each produces low arterial oxygen saturation but via different pathways. **Cardiac Causes (5 marks)** Typical lesions include transposition of the great arteries, truncus arteriosus, tetralogy of Fallot and tricuspid atresia. They create a systemic right‑to‑left shunt, delivering venous blood to the systemic circulation. Key signs: central cyanosis unresponsive to oxygen, murmur (e.g., harsh systolic ejection murmur in Tetralogy), and possible left‑axis deviation with left ventricular hypertrophy on ECG for tricuspid atresia. Investigations: pulse oximetry (SpO₂ < 92 %), chest X‑ray (egg‑on‑a‑string in transposition), and bedside echocardiography if available. Initial management: maintain ductal patency with prostaglandin E₁, provide high‑flow oxygen, and arrange transfer for surgical correction. **Respiratory Causes (5 marks)** Severe pneumonia, meconium aspiration, and tension pneumothorax are common. Pneumonia presents with fever, tachypnoea, dull percussion, bronchial breath sounds and coarse crackles. Tension pneumothorax shows hyper‑resonance, absent breath sounds, tracheal deviation away, hypotension and cyanosis. Mechanism: impaired gas exchange or lung collapse reduces arterial O₂. Investigations: chest X‑ray (consolidation or absent lung markings), arterial blood gas (PaO₂ < 60 mmHg). Management: antibiotics for pneumonia, needle decompression for tension pneumothorax, and supportive oxygen. **Haemoglobinopathies (5 marks)** Methemoglobinemia and severe anaemia can cause cyanosis. Methemoglobinemia produces chocolate‑brown blood and cyanosis despite normal PaO₂; diagnosis by co‑oximetry. Treatment is methylene blue if available. Severe anaemia lowers total haemoglobin, reducing the absolute amount of deoxygenated haemoglobin needed for cyanosis; transfusion is indicated. **Initial Approach in Low‑Resource Settings (5 marks)** 1. Assess airway, breathing, circulation; give high‑flow oxygen. 2. Look for rapid clues: murmur, chest asymmetry, fever, trauma. 3. Perform bedside pulse oximetry; if <92 % consider cardiac or severe respiratory cause. 4. Use portable ultrasound or clinical ECG to detect cardiac axis deviation. 5. Initiate empiric antibiotics for pneumonia, give prostaglandin if cardiac lesion suspected, and perform needle thoracostomy for tension pneumothorax. 6. Arrange urgent referral for definitive cardiac surgery or intensive care. Overall, recognising the mechanism guides targeted therapy and improves survival in resource‑limited environments."
+  },
+  {
+   "q": "Outline the assessment and management pathway for a child with chronic cyanosis secondary to bronchopulmonary dysplasia (BPD) in a low‑resource paediatric ward, including prevention of complications.",
+   "marks": 20,
+   "answer": "**Assessment (5 marks)** - History: prematurity, prolonged ventilation, recurrent infections, growth failure. - Examination: barrel‑shaped chest, diffuse rhonchi, peripheral cyanosis, clubbing, signs of right‑heart strain (jugular venous distension, hepatomegaly). - Vital signs: SpO₂ < 92 % at rest, tachypnoea, possible tachycardia. - Investigations: pulse oximetry, chest X‑ray (hyperinflation, fibrosis), echocardiogram for pulmonary hypertension, arterial blood gas if available. **Immediate Management (5 marks)** - Provide humidified high‑flow oxygen to maintain SpO₂ 92‑96 %. - Optimize nutrition with high‑calorie feeds to support growth. - Treat acute infections promptly with appropriate antibiotics. - Use bronchodilators (e.g., salbutamol) if wheeze present; consider inhaled steroids for airway inflammation if resources allow. **Long‑Term Strategies (5 marks)** - Enrol in pulmonary rehabilitation: chest physiotherapy, postural drainage. - Vaccinate against influenza and pneumococcus. - Monitor for pulmonary hypertension: regular echocardiography, consider diuretics (e.g., furosemide) for right‑heart failure signs. - Educate caregivers on recognizing worsening cyanosis, feeding difficulties and infection signs. **Complication Prevention (5 marks)** - Prevent cor pulmonale by controlling hypoxia, using diuretics for fluid overload, and limiting exposure to smoke or indoor pollutants. - Reduce risk of severe infections with strict hand hygiene and prophylactic antibiotics only when indicated. - Monitor growth; intervene with supplemental calories or feeding tubes if weight gain stalls. - Plan timely referral for advanced therapies (e.g., inhaled nitric oxide, ECMO) if severe pulmonary hypertension develops. By following this structured pathway, clinicians can stabilise chronic cyanosis, limit progression to right‑heart failure and improve quality of life even where resources are limited."
+  }
  ],
  "related": [
   "Tetralogy of Fallot",
-  "Acute chest syndrome",
-  "Methemoglobinemia",
-  "Bronchiolitis",
-  "Pneumonia in children",
-  "Sickle‑cell disease",
-  "Tension pneumothorax",
-  "Peripheral cyanosis"
+  "Transposition of the great arteries",
+  "Persistent truncus arteriosus",
+  "Pulmonary hypertension in children",
+  "Bronchiolitis with hypoxaemia",
+  "Acute severe asthma (status asthmaticus)",
+  "Neonatal sepsis with respiratory failure",
+  "Chest radiography in paediatric cyanosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

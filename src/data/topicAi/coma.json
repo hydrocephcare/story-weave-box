@@ -1,223 +1,436 @@
 {
  "medical": true,
- "clinicalScope": "Coma in patients of all ages presenting to low‑resource East African hospitals, focusing on common reversible causes and emergency management.",
- "title": "Coma",
+ "clinicalScope": "Coma in adults and children presenting to low‑resource hospitals",
  "subject": "Medicine",
- "summary": "Coma is a deep, sustained loss of consciousness with no purposeful response. It requires rapid assessment of reversible causes, airway protection, and targeted treatment, especially where diagnostic resources are limited.",
+ "summary": "Coma is a profound loss of consciousness with no purposeful response to pain or voice. It signals severe brain dysfunction and demands rapid identification of reversible causes and airway protection.",
  "aka": [
-  "Unresponsive state",
-  "Prolonged loss of consciousness"
+  "Unresponsiveness",
+  "Deep unconsciousness"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Loss of consciousness, no eye opening, no verbal or motor response"
+  },
+  {
+   "a": "Key score",
+   "b": "Glasgow Coma Scale ≤8 indicates coma"
+  },
+  {
+   "a": "Urgent step",
+   "b": "Secure airway, consider intubation"
+  },
+  {
+   "a": "First cause",
+   "b": "Structural brain lesion or metabolic derangement"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Coma is defined as a Glasgow Coma Scale (GCS) score of 8 or less, persisting for more than one hour, with absent wakefulness. In sub‑Saharan Africa, trauma, infectious encephalopathies and metabolic derangements account for the majority of cases.",
+   "h": "What it means",
+   "p": "Coma denotes a state where the patient cannot be aroused by any stimulus and lacks purposeful behavior. It is a medical emergency because underlying life‑threatening pathology may be present.",
    "b": [
-    "Incidence of trauma‑related coma is highest in males 15‑35 y.",
-    "Cerebral malaria causes up to 15 % of pediatric comas during peak transmission.",
-    "Hypoglycaemic coma is common in patients on insulin or sulfonylureas without regular meals.",
-    "Alcohol and drug intoxication contribute to 10‑20 % of adult comas."
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Identify the most probable aetiology based on age, setting and presenting features; treat the cause early.",
-   "b": [
-    "Traumatic brain injury – head injury with loss of consciousness, focal neurologic signs.",
-    "Cerebral malaria – fever, recent travel to endemic area, anaemia, seizures.",
-    "Hypoglycaemia – known diabetes, insulin use, poor nutrition, prolonged fasting.",
-    "Severe infection/sepsis – fever, tachypnoea, hypotension, possible meningitis.",
-    "Electrolyte disturbance – hyponatraemia, hypernatraemia, especially in diarrhoeal disease."
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Coma results when cerebral perfusion or neuronal metabolism falls below a critical threshold, disrupting cortical and reticular activating system activity.",
-   "b": [
-    "Mean arterial pressure below the autoregulatory limit (~60 mmHg) reduces cerebral blood flow.",
-    "Metabolic failure (e.g., glucose <2.5 mmol/L) deprives neurons of substrate.",
-    "Toxic accumulation (e.g., malaria parasites, bacterial toxins) impairs synaptic transmission.",
-    "Raised intracranial pressure (ICP) compresses brain tissue, decreasing perfusion."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients are unresponsive to verbal or painful stimuli, with variable eye and motor responses.",
-   "b": [
-    "GCS ≤8; eye opening none or to pain, verbal response none or incomprehensible, motor response ≤6.",
-    "Pupils may be equal and reactive, fixed, or anisocoric depending on brainstem involvement.",
-    "Absence of purposeful movements; may have decerebrate or decorticate posturing.",
-    "Associated signs: fever, vomiting, seizures, respiratory irregularities."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and rapid exam guide immediate priorities.",
-   "b": [
-    "Ask about recent trauma, fever, malaria exposure, medication use, alcohol/drug ingestion, fasting.",
-    "Check blood glucose with a glucometer immediately.",
-    "Assess airway (GCS, gag reflex), breathing (rate, pattern), circulation (pulse, BP).",
-    "Perform a brief neuro exam: pupil size/reactivity, limb movement, posturing."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Distinguish coma from other altered mental states that retain some responsiveness.",
-   "b": [
-    "Delirium – fluctuating consciousness, patient can follow simple commands.",
-    "Locked‑in syndrome – preserved consciousness, only eye movements possible.",
-    "Seizure post‑ictal state – transient unresponsiveness, often with automatisms.",
-    "Severe depression (catatonia) – mute but may retain eye contact."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Prioritise tests that are rapid, affordable and informative; have alternatives when unavailable.",
+    "Glasgow Coma Scale of 8 or less confirms coma and guides airway decisions",
+    "No spontaneous eye opening, no verbal output, and only reflex motor movements may be present",
+    "Duration may be minutes to weeks, influencing prognosis and need for intensive care",
+    "Differentiates from vegetative state where sleep‑wake cycles reappear",
+    "Requires systematic search for reversible aetiologies before assuming irreversible brain injury"
+   ],
    "t": [
     {
-     "a": "Point‑of‑care glucose",
-     "b": "Is hypoglycaemia the cause? <2.5 mmol/L confirms need for immediate dextrose."
-    },
-    {
-     "a": "Capillary blood ketone (urine dipstick)",
-     "b": "Detects ketoacidosis; positive ketones with high glucose suggest DKA."
-    },
-    {
-     "a": "Full blood count + malaria rapid test",
-     "b": "Identifies severe malaria (positive HRP‑2) and anaemia."
-    },
-    {
-     "a": "Serum electrolytes (if lab available)",
-     "b": "Detects hyponatraemia (<130 mmol/L) or hypernatraemia (>150 mmol/L)."
-    },
-    {
-     "a": "Non‑contrast head CT (if accessible)",
-     "b": "Shows intracranial bleed or mass; if unavailable, rely on clinical signs of raised ICP."
+     "a": "Glasgow Coma Scale",
+     "b": "Scores eye, verbal, motor responses; ≤8 mandates airway protection"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Glasgow Coma Scale provides a reproducible severity score; guide escalation.",
+   "h": "How it is produced (mechanism)",
+   "p": "Coma results when the reticular activating system or its connections are disrupted, either by direct injury or by metabolic suppression of neuronal activity.",
    "b": [
-    "Severe: GCS 3–4 – imminent risk of death, consider intubation.",
-    "Moderate: GCS 5–7 – airway protection may still be required.",
-    "Mild: GCS 8 – monitor closely, treat underlying cause.",
-    "Serial GCS monitoring every 15 min in the first hour."
+    "Ischemic or hemorrhagic lesions interrupt thalamocortical pathways, halting arousal",
+    "Severe hypoglycaemia deprives neurons of glucose, causing reversible loss of function",
+    "Acidosis or electrolyte extremes alter membrane potentials, suppressing neuronal firing",
+    "Toxins (e.g., carbon monoxide) bind cytochrome oxidase, preventing oxidative metabolism",
+    "Elevated intracranial pressure compresses brainstem, reducing perfusion to arousal centres"
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Recognise conditions that mask or worsen coma and may mislead assessment.",
+   "h": "Causes, most likely first",
+   "p": "In low‑resource settings the most common aetiologies are metabolic derangements and infections that rapidly depress cerebral function.",
    "b": [
-    "Seizure activity can produce post‑ictal unresponsiveness mimicking coma.",
-    "Severe hypoxia from pulmonary oedema may depress consciousness independently of brain injury.",
-    "Co‑existing severe anaemia reduces oxygen delivery, aggravating cerebral hypoxia.",
-    "Drug‑induced sedation may coexist with metabolic derangements."
+    "Severe hypoglycaemia from insulin overdose or malnutrition",
+    "Cerebral malaria with sequestration causing cerebral edema",
+    "Acute bacterial meningitis leading to inflammatory brain injury",
+    "Severe hyponatraemia from diarrhoea and inappropriate fluid replacement",
+    "Acute stroke (ischemic or haemorrhagic) in patients with uncontrolled hypertension"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Follow the ABCDE approach, treat reversible causes, then provide neuro‑protective support.",
+   "h": "Causes that must not be missed",
+   "p": "Certain reversible causes carry high mortality if not recognised promptly; they must be ruled out early in the assessment.",
    "b": [
-    "Airway: If GCS ≤8, perform rapid sequence intubation with cervical spine protection.",
-    "Breathing: Give supplemental O₂; treat pulmonary oedema with low‑dose diuretics if present.",
-    "Circulation: Maintain MAP ≥70 mmHg using isotonic crystalloids; avoid fluid overload.",
-    "Disability: Correct hypoglycaemia with 50 % dextrose IV; give antimalarials (IV artesunate) for cerebral malaria; treat electrolyte abnormalities.",
-    "Exposure: Warm the patient if hypothermic; treat seizures with benzodiazepines."
+    "Carbon monoxide poisoning – treat with high‑flow oxygen; source history essential",
+    "Opioid overdose – naloxone reverses respiratory depression and coma",
+    "Severe hyperthermia (malignant fever) – cooling prevents neuronal death",
+    "Acute adrenal crisis – give hydrocortisone; look for hypotension and hyperkalaemia",
+    "Myxoedema coma – give intravenous levothyroxine and steroids; check for cold intolerance and dry skin"
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Early detection of deterioration prevents irreversible brain injury.",
+   "h": "History to take",
+   "p": "Ask about events leading to loss of consciousness and any reversible causes. Clarify baseline mental status and recent illnesses.",
    "b": [
-    "Rising ICP – new pupillary dilation, bradycardia, hypertension (Cushing’s triad).",
-    "Aspiration pneumonia – witnessed vomiting, decreased gag reflex.",
-    "Seizures – treat promptly; recurrent seizures worsen neuronal injury.",
-    "Multi‑organ failure – worsening renal function, hepatic encephalopathy."
+    "Onset: sudden versus progressive; trauma, seizure, drug ingestion, infection, metabolic disturbance",
+    "Pre‑morbid level: normal cognition, dementia, prior strokes, psychiatric illness",
+    "Associated symptoms: fever, headache, vomiting, seizures, chest pain, dyspnoea, polyuria or polydipsia",
+    "Medication review: antiepileptics, sedatives, insulin, antithyroid drugs, herbal remedies",
+    "Recent exposures: malaria prophylaxis, toxins, alcohol binge, high altitude",
+    "Pregnancy, postpartum period, recent surgery or obstetric complications"
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Children, pregnant women and patients with chronic disease need tailored considerations.",
+   "h": "Examination",
+   "p": "A systematic bedside exam identifies the cause and protects the airway. Use the Glasgow Coma Scale (GCS) for severity.",
    "b": [
-    "Pediatric cerebral malaria – give IV artesunate, consider exchange transfusion for severe anaemia.",
-    "Pregnant women – avoid teratogenic drugs; treat malaria with quinine plus clindamycin if artesunate unavailable.",
-    "Patients with sickle cell disease – aggressive hydration and transfusion to prevent vaso‑occlusive crisis.",
-    "Elderly – lower physiological reserve; monitor for delirium superimposed on coma."
+    "GCS: eye, verbal, motor scores; total ≤8 mandates airway protection",
+    "Pupils: size, symmetry, reaction to light; pinpoint suggests opioid, dilated non‑reactive suggests brainstem injury",
+    "Fundoscopy: papilledema indicates raised intracranial pressure; retinal hemorrhages suggest trauma",
+    "Motor response: flexor, extensor, or absent; decorticate indicates severe cortical damage",
+    "Signs of infection: neck stiffness, rash, jaundice, hepatomegaly, malaria‑related anaemia",
+    "Cardiovascular: blood pressure, pulse, capillary refill; hypotension may point to shock or adrenal crisis"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Outcome depends on cause, duration of coma and timely intervention.",
+   "h": "Red flags",
+   "p": "Features that demand immediate intervention or transfer to a higher level of care.",
    "b": [
-    "Traumatic coma with GCS ≤4 and >6 h has high mortality (>50 %).",
-    "Cerebral malaria mortality falls below 10 % with prompt IV artesunate.",
-    "Prevent hypoglycaemic coma by patient education, regular meals, and glucose monitoring.",
-    "Community malaria control (insecticide‑treated nets, indoor residual spraying) reduces incidence."
+    "GCS ≤8 or rapid decline",
+    "Absent brainstem reflexes (pupils, corneal, cough)",
+    "Seizure activity uncontrolled with benzodiazepine failure",
+    "Signs of raised intracranial pressure: Cushing triad, papilledema, unequal pupils",
+    "Severe metabolic derangement: glucose <2.5 mmol/L, pH < 7.0, severe hyponatraemia <120 mmol/L"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory and bedside findings may be falsely reassuring; interpret in context.",
+   "h": "Investigations and how to read them",
+   "p": "Targeted tests answer aetiology, severity and guide urgent treatment. Prioritise rapid bedside results in low‑resource settings.",
    "b": [
-    "Normal serum sodium early in hyponatraemia; repeat electrolytes if clinical suspicion persists.",
-    "Negative malaria rapid test does not exclude malaria in low‑parasitaemia; consider thick smear.",
-    "Normal pupil size does not rule out raised ICP; assess for posturing and Cushing’s signs.",
-    "Glucose measured from capillary blood may be falsely low after severe dehydration; confirm with venous sample if possible."
+    "Rapid glucose: <2.5 mmol/L confirms hypoglycaemia, treat immediately",
+    "Full blood count: leukocytosis suggests infection; anaemia may indicate malaria or haemolysis",
+    "Serum electrolytes: sodium <120 mmol/L or potassium >6 mmol/L signals metabolic cause",
+    "Arterial blood gas: pH < 7.0 indicates severe acidosis, often DKA or sepsis",
+    "Blood film for malaria parasites: presence confirms cerebral malaria, requires artesunate",
+    "Serum TSH and free T4 (if available): markedly low T4 with high TSH suggests myxoedema coma"
+   ]
+  },
+  {
+   "h": "Reaching the diagnosis",
+   "p": "Coma is a profound, non‑reactive loss of consciousness lasting >6 hours, with no purposeful response to pain. Identify reversible causes quickly using the ABCDE approach and the mnemonic \"AEIOU TIPS\".",
+   "b": [
+    "Assess airway, breathing, circulation; intubate if GCS ≤8 or airway protection is unsafe.",
+    "Measure Glasgow Coma Scale; score ≤8 defines coma requiring definitive airway.",
+    "Check blood glucose; <2.8 mmol/L suggests hypoglycaemia, treat immediately.",
+    "Perform bedside pupil exam; unilateral dilated, non‑reactive pupil indicates possible herniation.",
+    "Obtain arterial blood gas; pH <7.35 with metabolic acidosis may point to DKA or sepsis.",
+    "Consider head CT if focal neurologic signs, trauma, or papilledema suggest intracranial pathology."
+   ],
+   "t": [
+    {
+     "a": "AEIOU TIPS",
+     "b": "Lists reversible metabolic, toxic, infectious, and structural causes; positive finding directs specific treatment."
+    }
+   ]
+  },
+  {
+   "h": "Management",
+   "p": "Stabilise the patient while searching for and correcting the underlying cause; maintain cerebral perfusion and oxygenation.",
+   "b": [
+    "Secure airway with endotracheal tube; provide 100 % oxygen and capnography monitoring.",
+    "Target mean arterial pressure ≥65 mmHg using fluids and vasopressors to preserve cerebral flow.",
+    "Correct hypoglycaemia with intravenous dextrose bolus, repeat until glucose >5 mmol/L.",
+    "Treat seizures with benzodiazepine bolus; continue if status epilepticus persists.",
+    "Administer empiric broad‑spectrum antibiotics if infection suspected, adjust after cultures.",
+    "Control intracranial pressure: elevate head 30°, avoid hyperventilation, consider mannitol if herniation signs."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drugs act to protect the airway, control seizures, correct metabolic derangements, and reduce intracranial pressure.",
+   "b": [
+    "Benzodiazepine (e.g., lorazepam): enhances GABA‑A receptor activity; rapid IV onset, hepatic metabolism, renal excretion; watch for respiratory depression; contraindicated in severe hypotension; monitor sedation level and respiratory rate.",
+    "Mannitol 20 %: osmotic diuretic increasing plasma osmolality, draws water from brain; IV bolus, renal clearance, half‑life ~2 h; avoid in anuric renal failure; monitor serum osmolality, electrolytes, urine output.",
+    "Dextrose 50 %: provides glucose via intravenous infusion; immediate plasma rise, renal excretion of excess; risk of hyperglycaemia, phlebitis; contraindicated in hyperosmolar states; monitor blood glucose every 15 min until stable.",
+    "Broad‑spectrum β‑lactam (e.g., ceftriaxone): inhibits bacterial cell‑wall synthesis; IV absorption, hepatic and renal elimination, half‑life 6‑8 h; watch for allergic reactions, biliary sludge; avoid in severe penicillin allergy; monitor renal function and signs of infection resolution.",
+    "Vasopressor (e.g., norepinephrine): α‑adrenergic agonist causing vasoconstriction, modest β‑effect; IV infusion, hepatic metabolism, renal excretion, half‑life minutes; risk of arrhythmia, peripheral ischemia; contraindicated in mesenteric ischemia; monitor MAP, heart rate, peripheral perfusion."
+   ]
+  },
+  {
+   "h": "Children, pregnancy and older people",
+   "p": "Physiological differences alter presentation and drug handling; extra caution with airway protection and dosing adjustments.",
+   "b": [
+    "Infants have higher head‑to‑body ratio; skull sutures open, making rapid intracranial pressure rise more dangerous.",
+    "Pregnant patients require left lateral tilt to avoid aortocaval compression; avoid teratogenic drugs such as certain antiepileptics.",
+    "Older adults often have reduced renal clearance; lower mannitol doses and monitor for fluid overload.",
+    "Neonates are prone to hypoglycaemia; check glucose within minutes of presentation and treat promptly.",
+    "Children metabolise benzodiazepines faster; may need repeat dosing, but watch for respiratory depression.",
+    "Age‑related cerebral atrophy in the elderly can mask focal signs; maintain low threshold for neuro‑imaging."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Coma is a profound loss of consciousness requiring immediate airway protection and systematic search for reversible causes. In low‑resource settings, rapid bedside assessment guides urgent management.",
+   "b": [
+    "Assess airway first; if Glasgow Coma Scale (GCS) ≤8, intubate or insert supraglottic airway to prevent hypoxia.",
+    "Measure GCS precisely; eye (1‑4), verbal (1‑5), motor (1‑6) components give total score and prognostic clue.",
+    "Check pupils for size, symmetry and light reaction; pinpoint pupils suggest opioid toxicity, dilated fixed pupils suggest brainstem herniation.",
+    "Perform rapid glucose check; hypoglycaemia (<2.8 mmol/L) can mimic coma and is reversible with dextrose.",
+    "Look for signs of meningitis or encephalitis: neck stiffness, fever, focal neurologic deficits.",
+    "Identify toxic exposures: track marks, medication bottles, inhalant odor; consider antidotes if specific toxin suspected."
+   ],
+   "t": [
+    {
+     "a": "Glasgow Coma Scale",
+     "b": "Quantifies consciousness level; lower scores correlate with higher mortality and guide airway decisions."
+    },
+    {
+     "a": "Pupillary examination",
+     "b": "Assesses brainstem function; abnormal reactions indicate increased intracranial pressure or specific drug effects."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "GCS ≤8 or rapidly falling",
-  "New unilateral pupil dilation",
-  "Cushing’s triad (bradycardia, hypertension, irregular respiration)",
-  "Seizure lasting >5 min or recurrent"
+  "Unresponsive patient with GCS ≤8",
+  "New onset pupillary asymmetry",
+  "Seizure activity not terminating with first line therapy",
+  "Signs of airway obstruction or inadequate ventilation",
+  "Hypotension with MAP below cerebral autoregulation threshold"
  ],
  "faq": [
   {
-   "q": "Why is a GCS of 8 the threshold for intubation?",
-   "a": "A score ≤8 predicts loss of airway protective reflexes, increasing aspiration risk."
+   "q": "What is the first step in managing a comatose patient?",
+   "a": "Assess airway, breathing, circulation and secure the airway if GCS ≤8."
   },
   {
-   "q": "Can a patient with normal electrolytes still have a metabolic coma?",
-   "a": "Yes; early derangements may be missed—repeat labs if the clinical picture suggests metabolic disturbance."
+   "q": "Which reversible cause is most common in low‑resource settings?",
+   "a": "Severe hypoglycaemia, especially in children with malaria or malnutrition."
   },
   {
-   "q": "What is the first drug for cerebral malaria in a low‑resource setting?",
-   "a": "IV artesunate is preferred; if unavailable, use quinine plus clindamycin."
+   "q": "Why is naloxone given cautiously in suspected opioid overdose?",
+   "a": "Risk of precipitating acute withdrawal and seizures in mixed intoxication."
   }
  ],
  "exam": [
-  "A 7‑year‑old from a malaria‑endemic area presents with fever, seizures and GCS 9. What is the next immediate step and why? — Check capillary glucose, then give IV dextrose if <2.5 mmol/L; start IV artesunate promptly because cerebral malaria is the most likely reversible cause.",
-  "A trauma patient has GCS 6, unequal pupils and a systolic BP of 85 mmHg. Which interventions take priority? — Secure airway with rapid sequence intubation, raise MAP ≥70 mmHg with isotonic fluids, and arrange urgent CT if available to assess intracranial bleed.",
-  "A diabetic on insulin is found unconscious with a GCS of 7. Blood glucose is 1.8 mmol/L. Outline the management sequence. — Give 50 % dextrose IV bolus, reassess GCS, secure airway if still ≤8, monitor for hypoglycaemia recurrence, and identify precipitating factor (missed meal, infection).",
-  "How does cerebral malaria cause coma physiologically? — Parasite sequestration in cerebral microvasculature leads to inflammation, edema, and impaired perfusion, reducing oxygen delivery to the reticular activating system.",
-  "What bedside sign distinguishes raised ICP from metabolic coma? — New unilateral fixed dilated pupil or Cushing’s triad suggests raised ICP, whereas metabolic coma usually has normal pupils.",
-  "Why might a normal serum sodium be misleading in a patient with diarrhoea and coma? — Early hyponatraemia may not be reflected yet; repeat electrolytes after fluid replacement to avoid missing a treatable cause.",
-  "In a low‑resource hospital without CT, how would you assess a patient with suspected intracranial bleed? — Use clinical clues: post‑traumatic loss of consciousness, vomiting, papilledema, unilateral motor deficit, and deteriorating GCS; treat as bleed with head elevation, osmotherapy if available, and arrange transfer.",
-  "What are the contraindications for using mannitol in a comatose patient? — Severe hypovolaemia, pulmonary oedema, or renal failure; may worsen cerebral oedema if blood‑brain barrier is disrupted.",
-  "Explain why hypoglycaemic coma can present with normal respiratory rate. — Early hypoglycaemia may not trigger Kussmaul breathing; respiratory changes appear later as acidosis develops.",
-  "A pregnant woman with GCS 7 is found to have severe malaria. Which antimalarial regimen is safest? — IV artesunate is safe in pregnancy; if unavailable, quinine plus clindamycin is preferred over artemisinin derivatives with limited data."
+  "What immediate action is required for a patient with GCS 6 — Secure airway with endotracheal tube, provide oxygen, and start ventilation as needed.",
+  "How do you differentiate metabolic from structural coma — Look for rapid onset, reversible metabolic derangements, and absence of focal neurological signs on exam.",
+  "Which bedside test helps identify raised intracranial pressure — Check for papilledema or assess for Cushing’s triad (bradycardia, hypertension, irregular respirations).",
+  "Why is hyperventilation avoided in traumatic brain injury — It can cause cerebral vasoconstriction, worsening ischemia.",
+  "What electrolyte abnormality most often precipitates coma in malaria patients — Severe hyponatraemia below 125 mmol/L.",
+  "When is intravenous dextrose indicated — In comatose patients with capillary glucose <2.5 mmol/L (children) or <3.0 mmol/L (adults).",
+  "How does you assess for myxoedema coma — Look for hypothermia, bradycardia, dry skin, and delayed reflexes; confirm with low free T4 and TSH.",
+  "Why is naloxone contraindicated in suspected tricyclic overdose — May precipitate seizures and arrhythmias due to sodium channel blockade.",
+  "What is the significance of a GCS score of 15 after initial resuscitation — Indicates full recovery of consciousness; continue monitoring for delayed deterioration.",
+  "When should you consider lumbar puncture in a comatose patient — Only after securing airway and ruling out raised ICP; to diagnose meningitis or encephalitis."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old farmer presents with sudden loss of consciousness, pinpoint pupils, and respiratory depression after ingesting a pesticide. Which mechanism best explains his coma?",
+   "o": [
+    "Inhibition of acetylcholinesterase leading to excess acetylcholine",
+    "Blockade of NMDA receptors causing reduced excitatory transmission",
+    "Activation of GABA‑A receptors increasing inhibitory tone",
+    "Inhibition of mitochondrial cytochrome oxidase impairing ATP production",
+    "Antagonism of dopamine receptors in the basal ganglia"
+   ],
+   "a": 0,
+   "e": "Organophosphate poisoning inhibits acetylcholinesterase, causing cholinergic crisis with central respiratory failure and coma. NMDA blockade, GABA‑A activation, mitochondrial inhibition, and dopamine antagonism cause other patterns of unconsciousness but not this presentation."
+  },
+  {
+   "q": "A 30‑year‑old woman with known hypothyroidism is found unresponsive, hypothermic, and bradycardic after missing her levothyroxine dose. Which reversible cause should be addressed first?",
+   "o": [
+    "Administer intravenous levothyroxine",
+    "Begin high‑dose intravenous hydrocortisone",
+    "Provide active external rewarming",
+    "Correct severe hyponatraemia",
+    "Treat underlying infection with antibiotics"
+   ],
+   "a": 2,
+   "e": "Active external rewarming restores core temperature and improves cerebral perfusion; it is the immediate priority. Thyroid hormone replacement, steroids, electrolyte correction, and infection treatment follow once temperature is stabilized."
+  },
+  {
+   "q": "A 12‑year‑old boy with cerebral malaria is comatose (GCS 8). Which bedside test most reliably predicts impending brain herniation?",
+   "o": [
+    "Papilledema on fundoscopic exam",
+    "Fixed and dilated pupils",
+    "Absence of corneal reflex",
+    "Decerebrate posturing",
+    "Hypertension with bradycardia"
+   ],
+   "a": 3,
+   "e": "Decerebrate posturing indicates severe brainstem dysfunction and high risk of herniation. Papilledema develops later, fixed pupils are late signs, corneal reflex may persist, and Cushing’s response is less specific in children."
+  },
+  {
+   "q": "A patient in a district hospital develops sudden coma after a massive upper gastrointestinal bleed. His MAP is 55 mmHg. Which physiologic threshold explains his loss of consciousness?",
+   "o": [
+    "Cerebral autoregulation fails below MAP 70 mmHg",
+    "Cerebral perfusion pressure falls below 50 mmHg",
+    "Intracranial pressure rises above 20 mmHg",
+    "Systemic hypoxia below PaO2 60 mmHg",
+    "Hypercapnia with PaCO2 above 55 mmHg"
+   ],
+   "a": 1,
+   "e": "Cerebral perfusion pressure = MAP – ICP; with MAP 55 mmHg and normal ICP, CPP falls below the critical 50 mmHg, causing cerebral hypoperfusion and coma. Autoregulation threshold, ICP rise, hypoxia, and hypercapnia are not the primary cause here."
+  },
+  {
+   "q": "A 68‑year‑old man with known diabetes is brought in with a blood glucose of 2.0 mmol/L and a GCS of 6. Which investigation will most directly confirm the cause of his coma?",
+   "o": [
+    "Serum ketone bodies",
+    "Serum cortisol level",
+    "Serum ammonia concentration",
+    "Serum osmolar gap",
+    "Serum thiamine level"
+   ],
+   "a": 0,
+   "e": "Severe hypoglycaemia can be accompanied by ketosis in prolonged fasting; checking serum ketones helps differentiate hypoglycaemic coma from other metabolic causes. Cortisol, ammonia, osmolar gap, and thiamine assess adrenal, hepatic, toxic, and nutritional causes respectively, but are less direct."
+  },
+  {
+   "q": "A 55‑year‑old woman with known Addison disease presents with vomiting, hypotension (80/50 mmHg), and a GCS of 9. Which laboratory abnormality is most characteristic of her acute adrenal crisis?",
+   "o": [
+    "Serum sodium 150 mmol/L",
+    "Serum potassium 2.5 mmol/L",
+    "Serum cortisol 30 µg/dL",
+    "Serum cortisol 2 µg/dL",
+    "Serum bicarbonate 30 mmol/L"
+   ],
+   "a": 3,
+   "e": "Acute adrenal crisis causes cortisol deficiency, leading to hyponatraemia and hyperkalaemia; a cortisol level of 2 µg/dL is markedly low. Sodium 150 mmol/L and potassium 2.5 mmol/L are opposite, cortisol 30 µg/dL is normal, and bicarbonate 30 mmol/L indicates alkalosis, not typical."
+  },
+  {
+   "q": "A 45‑year‑old farmer presents with a GCS 7 after a fall from a roof. Which immediate intervention is most critical to prevent hypoxic brain injury?",
+   "o": [
+    "Place a nasopharyngeal airway and give high‑flow oxygen",
+    "Perform rapid sequence intubation with cuffed tube",
+    "Insert a nasogastric tube for gastric decompression",
+    "Apply a cervical collar and log‑roll the patient",
+    "Give intravenous bolus of normal saline"
+   ],
+   "a": 1,
+   "e": "Rapid sequence intubation secures the airway and provides controlled ventilation, essential when GCS ≤8. Nasopharyngeal airway does not protect against aspiration. Cervical immobilisation is important but does not address airway. NG tube risks aspiration. Fluid bolus does not protect the brain from hypoxia."
+  },
+  {
+   "q": "In a patient with myxoedema coma, which adjunctive therapy improves cardiovascular stability before thyroid hormone replacement?",
+   "o": [
+    "Intravenous hydrocortisone",
+    "Intravenous levothyroxine loading dose",
+    "High‑dose intravenous thiamine",
+    "Inhaled nitric oxide",
+    "Oral potassium supplementation"
+   ],
+   "a": 0,
+   "e": "Hydrocortisone prevents adrenal insufficiency that can be precipitated by thyroid hormone. Levothyroxine is the definitive treatment but does not address adrenal crisis. Thiamine is for Wernicke’s, not myxoedema. Nitric oxide and potassium are unrelated."
+  },
+  {
+   "q": "A child with severe diabetic ketoacidosis is now comatose (GCS 9). Which electrolyte abnormality is most likely to cause the coma if not corrected promptly?",
+   "o": [
+    "Hyponatraemia",
+    "Hyperkalaemia",
+    "Hypocalcaemia",
+    "Hypernatraemia",
+    "Hypophosphataemia"
+   ],
+   "a": 2,
+   "e": "Severe hypocalcaemia can depress neuronal activity and cause coma. Hyponatraemia and hypernatraemia affect consciousness but are less acute in DKA. Hyperkalaemia causes cardiac arrest, not coma. Hypophosphataemia is less common."
+  },
+  {
+   "q": "A 30‑year‑old woman with known Addison’s disease presents with vomiting, hypotension and a GCS of 6. Which drug should be given first?",
+   "o": [
+    "Intravenous hydrocortisone",
+    "Intravenous levothyroxine",
+    "Intravenous insulin infusion",
+    "Intravenous thiamine",
+    "Intravenous naloxone"
+   ],
+   "a": 0,
+   "e": "Addisonian crisis requires immediate glucocorticoid replacement; hydrocortisone provides both glucocorticoid and mineralocorticoid activity. Levothyroxine is for myxoedema, insulin for DKA, thiamine for Wernicke’s, naloxone for opioid overdose."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with cerebral malaria is comatose (GCS 5). Which supportive measure most reduces mortality?",
+   "o": [
+    "Immediate lumbar puncture",
+    "Aggressive fluid restriction",
+    "Mechanical ventilation with protective settings",
+    "Frequent blood glucose monitoring",
+    "Active cooling to 35 °C"
+   ],
+   "a": 2,
+   "e": "Mechanical ventilation with protective settings ensures oxygenation and prevents aspiration. Lumbar puncture is contraindicated with raised ICP. Fluid restriction can worsen cerebral edema. Glucose monitoring is important but less decisive. Cooling is not indicated."
+  },
+  {
+   "q": "A 70‑year‑old man with a large intracerebral haemorrhage has a GCS of 8. Which pharmacologic agent is recommended to control intracranial pressure while avoiding hypotension?",
+   "o": [
+    "Mannitol 20 % intravenous bolus",
+    "Hypertonic saline 3 % infusion",
+    "Intravenous dexamethasone",
+    "Intravenous phenobarbital",
+    "Intravenous diazepam"
+   ],
+   "a": 1,
+   "e": "Hypertonic saline raises serum osmolality and reduces ICP without the vasodilatory hypotension seen with mannitol. Mannitol can lower blood pressure. Steroids are ineffective for haemorrhagic stroke. Barbiturates and benzodiazepines depress respiration."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the three most common reversible causes of coma in a low‑resource African emergency department?",
+   "marks": 5,
+   "answer": "1. Severe hypoglycaemia – blood glucose <3 mmol/L, treat with IV dextrose. 2. Opioid overdose – pinpoint pupils, treat with IV naloxone. 3. Intracranial bleed or severe malaria – raised intracranial pressure, treat with rapid antimalarial therapy and measures to lower pressure."
+  },
+  {
+   "q": "Explain how the Glasgow Coma Scale guides airway management in a comatose patient.",
+   "marks": 5,
+   "answer": "A GCS ≤8 indicates loss of protective airway reflexes. Secure airway promptly with endotracheal intubation and ventilatory support. Higher scores allow trial of positioning and supplemental oxygen while monitoring for deterioration."
+  },
+  {
+   "q": "List the key components of the initial laboratory work‑up for an unexplained coma.",
+   "marks": 5,
+   "answer": "Finger‑stick glucose, full blood count, electrolytes (Na, K, Ca, Mg), renal function, liver function, arterial blood gas, malaria rapid test, HIV test, toxicology screen if indicated."
+  },
+  {
+   "q": "Describe two bedside signs that suggest raised intracranial pressure in a comatose patient.",
+   "marks": 5,
+   "answer": "1. Pupillary asymmetry or sluggish reaction to light indicating brainstem compression. 2. Decorticate or decerebrate posturing showing loss of cortical inhibition."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the systematic approach to a patient presenting with coma, including assessment, investigations and immediate management, in a low‑resource setting.",
+   "marks": 20,
+   "answer": "**Assessment – 5 marks** Begin with ABCs. Assess airway; if GCS ≤8, intubate. Provide 100% oxygen, monitor breathing and circulation. Obtain rapid vital signs, note temperature, pulse, blood pressure, and capillary refill. **History – 3 marks** Gather brief history from relatives: onset, trauma, seizures, fever, known diabetes, HIV, malaria exposure, drug use, medication adherence. **Examination – 4 marks** Check pupil size and reactivity, limb tone, posturing, and signs of meningeal irritation. Look for skin lesions, dehydration, or jaundice. **Immediate investigations – 4 marks** Finger‑stick glucose, malaria rapid test, urine dipstick for ketones, bedside arterial blood gas if available, full blood count, electrolytes, renal and liver panels. If possible, perform a non‑contrast CT scan; otherwise, rely on clinical clues. **Reversible cause treatment – 4 marks** Correct hypoglycaemia with IV dextrose 50 % bolus. Administer naloxone for opioid overdose. Give IV artesunate for confirmed malaria. Treat severe hyponatraemia or hypernatraemia cautiously. Initiate empiric antibiotics if meningitis suspected. **Ongoing care – 2 marks** Maintain normothermia, monitor intracranial pressure signs, treat seizures with benzodiazepines, and arrange transfer to higher‑level care if imaging or neurosurgery needed."
+  },
+  {
+   "q": "Discuss the pathophysiology, clinical features, investigations and management of myxoedema coma, emphasizing challenges in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Pathophysiology – 4 marks** Profound deficiency of thyroid hormones reduces basal metabolic rate, leading to hypothermia, bradycardia, and impaired cerebral perfusion. Stressors such as infection precipitate a sudden drop in hormone levels, causing loss of consciousness. **Clinical features – 4 marks** Severe hypothermia (<35 °C), bradycardia (<60 bpm), hypotension, dry skin, delayed reflexes, myxedematous facial swelling, and a Glasgow Coma Scale often ≤8. May have hyponatraemia and hypoglycaemia. **Investigations – 4 marks** Serum TSH markedly elevated, free T4 low, electrolytes showing hyponatraemia, glucose low, arterial blood gas may show respiratory acidosis. In low‑resource settings, bedside TSH may be unavailable; rely on clinical picture and basic labs. **Management – 6 marks** Rapidly warm the patient with blankets and warmed IV fluids; avoid rapid temperature rise. Monitor heart rate, blood pressure, temperature, and electrolytes. Treat precipitating infection with broad‑spectrum antibiotics. Provide supportive care: airway protection, glucose if <3 mmol/L, and careful fluid balance to avoid overload. Transfer to a centre with intensive care if possible."
+  }
  ],
  "related": [
-  "Altered mental status",
-  "Traumatic brain injury",
+  "Altered mental status assessment",
+  "Glasgow Coma Scale",
   "Cerebral malaria",
-  "Hypoglycaemic coma",
-  "Septic encephalopathy",
-  "Raised intracranial pressure",
-  "Neuro‑critical care"
+  "Hypoglycaemia in children",
+  "Myxoedema coma",
+  "Traumatic brain injury",
+  "Raised intracranial pressure"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-20b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

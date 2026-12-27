@@ -1,200 +1,476 @@
 {
+ "medical": true,
+ "clinicalScope": "Nephrotic syndrome in children and adults presenting to low‑resource hospitals in East Africa",
+ "title": "Nephrotic Syndrome Overview",
+ "subject": "Medicine",
+ "summary": "Nephrotic syndrome is a kidney disorder causing massive protein loss in urine, low blood protein, swelling and high blood fats. It results from increased glomerular permeability and is classified by primary versus secondary causes.",
  "aka": [
-  "Nephrotic Syndrome"
+  "Nephrotic syndrome"
  ],
- "faq": [
+ "glance": [
   {
-   "a": "The liver increases lipoprotein synthesis in response to low plasma oncotic pressure (due to hypoalbuminemia) and reduced catabolism of lipids, leading to elevated cholesterol and triglycerides.",
-   "q": "Why do patients with nephrotic syndrome get hyperlipidemia?"
+   "a": "Core triad",
+   "b": "Proteinuria, hypoalbuminaemia, oedema"
   },
   {
-   "a": "Patients lose immunoglobulins (antibodies) in the urine due to increased glomerular permeability, leading to impaired humoral immunity. They also have impaired cellular immunity and may be on immunosuppressive therapy, increasing infection risk.",
-   "q": "Why are patients with nephrotic syndrome prone to infections?"
+   "a": "Key lab",
+   "b": "Urine protein ≥2.5 g/day"
   },
   {
-   "a": "Renal biopsy is crucial for determining the specific underlying glomerular pathology (e.g., minimal change disease, FSGS, membranous nephropathy). This diagnosis guides specific immunosuppressive therapy, especially in adults or when the cause is unclear.",
-   "q": "What is the role of renal biopsy in nephrotic syndrome?"
+   "a": "Typical lipids",
+   "b": "Hypercholesterolaemia, triglycerides ↑"
+  },
+  {
+   "a": "Common cause",
+   "b": "Minimal‑change disease in children"
   }
  ],
- "exam": [
-  "A 45-year-old man presents with generalized oedema, frothy urine, and fatigue. His urine dipstick shows 4+ protein. What is your immediate diagnostic approach and what are the most likely causes in an East African setting? — Confirm diagnosis with UPCR or 24hr urine protein, serum albumin, lipids, creatinine. Consider HIV, malaria, hepatitis B/C, schistosomiasis, diabetes, lupus, and primary glomerular diseases (FSGS, membranous nephropathy) as causes.",
-  "You diagnose nephrotic syndrome in a 7-year-old child. What is the most likely cause, and how would your initial management differ from an adult? — Minimal change disease is most likely. Initial management often involves empirical corticosteroids without biopsy, as MCD is highly steroid-responsive in children. Adults typically require a biopsy to guide treatment.",
-  "A patient with nephrotic syndrome develops sudden onset severe abdominal pain and fever. What is your immediate concern and how would you investigate? — Spontaneous bacterial peritonitis (SBP) is a major concern. Perform an urgent paracentesis for ascitic fluid analysis (cell count, culture, protein) and start empirical broad-spectrum antibiotics.",
-  "Your patient with nephrotic syndrome has severe oedema and a serum albumin of 15 g/L. You consider giving intravenous albumin. What are the potential benefits and risks, and how would you administer it? — Benefits: transiently increases plasma oncotic pressure, potentially enhancing diuretic response. Risks: fluid overload, pulmonary oedema, cost. Administer slowly with concurrent loop diuretics, closely monitoring vital signs and fluid balance.",
-  "A 30-year-old woman with nephrotic syndrome develops sudden shortness of breath and pleuritic chest pain. What life-threatening complication are you concerned about, and what initial steps would you take? — Pulmonary embolism (PE) due to hypercoagulability. Stabilize the patient (ABCDE), administer oxygen, obtain an ECG, chest X-ray, and consider urgent D-dimer (if available) and CT pulmonary angiogram (if available and stable enough) or empiric anticoagulation.",
-  "You are managing a patient with nephrotic syndrome and decide to start an ACE inhibitor. What specific parameters must you monitor closely, and why? — Monitor serum creatinine and potassium closely. ACE inhibitors can cause acute kidney injury (especially if hypovolemic) and hyperkalemia, particularly in patients with impaired renal function or those on potassium-sparing diuretics.",
-  "A patient with nephrotic syndrome is on high-dose steroids and develops new onset hypertension. How would you manage this? — First, confirm the hypertension. Manage with antihypertensive agents, prioritizing those that also reduce proteinuria (e.g., ACE inhibitors/ARBs). Consider reducing steroid dose if clinically appropriate, but balance this with disease control. Monitor for steroid-induced complications."
- ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "title": "Nephrotic Syndrome: Clinical Approach",
- "medical": true,
- "related": [
-  "Acute Kidney Injury",
-  "Chronic Kidney Disease",
-  "Glomerulonephritis",
-  "Hypertension",
-  "Diabetes Mellitus",
-  "Systemic Lupus Erythematosus",
-  "HIV-associated Nephropathy",
-  "Diuretics"
- ],
- "subject": "Medicine",
- "summary": "Nephrotic syndrome is a kidney disorder characterized by significant proteinuria, hypoalbuminemia, oedema, and hyperlipidemia. It results from increased glomerular permeability, leading to protein loss in the urine. Clinical management focuses on symptom control, complication prevention, and treating the underlying cause.",
  "sections": [
   {
+   "h": "Definition and classification",
+   "p": "Nephrotic syndrome denotes a constellation of laboratory and clinical findings caused by glomerular protein leak.",
    "b": [
-    "Hypoalbuminemia: Serum albumin less than 30 g/L.",
-    "Oedema: Peripheral and/or periorbital oedema, often pitting and generalized.",
-    "Hyperlipidemia: Elevated serum cholesterol and triglycerides."
-   ],
-   "h": "Definition and diagnosis",
-   "p": "Nephrotic syndrome is a clinical constellation, not a single disease. It is defined by four key features, all of which must be present for diagnosis. Understanding these criteria is crucial for distinguishing it from other renal conditions and initiating appropriate management."
+    "Serum albumin ≤25 g/L (2.5 g/dL) reflecting intravascular depletion.",
+    "Peripheral oedema, often periorbital in children and dependent in adults.",
+    "Hyperlipidaemia with serum cholesterol ≥5 mmol/L and triglycerides ≥2 mmol/L.",
+    "Primary (idiopathic) forms include minimal‑change disease, focal segmental glomerulosclerosis, membranous nephropathy.",
+    "Secondary forms arise from diabetes, lupus, infections, malignancy, or drugs."
+   ]
   },
   {
+   "h": "Epidemiology",
+   "p": "Nephrotic syndrome affects all ages but shows distinct patterns in East Africa.",
    "b": [
-    "Mild: Periorbital or pedal oedema, manageable with diuretics.",
-    "Moderate: Generalized oedema (anasarca), scrotal/labial oedema, ascites, pleural effusions, requiring more aggressive diuretic therapy.",
-    "Severe: Marked anasarca, significant serous effusions, acute kidney injury, or severe complications like thrombosis or infection."
-   ],
-   "h": "Severity and staging",
-   "p": "Severity is primarily assessed by the degree of oedema, the extent of proteinuria, and the presence of complications. There isn't a formal staging system like for chronic kidney disease, but the clinical impact guides management."
+    "Incidence in children approximates 2–7 per 100 000 per year worldwide; similar rates reported in Kenyan paediatric hospitals.",
+    "Adults over 60 represent the majority of secondary cases, especially due to diabetes and HIV‑associated nephropathy.",
+    "Minimal‑change disease accounts for 70‑80 % of paediatric cases in Kenya.",
+    "Focal segmental glomerulosclerosis is the leading primary cause in African adults.",
+    "HIV prevalence amplifies secondary nephrotic syndrome, particularly in coastal Kenya and Uganda."
+   ]
   },
   {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are divided into primary glomerular diseases and systemic conditions that damage the filtration barrier.",
    "b": [
-    "Primary glomerular diseases (most common in children): Minimal change disease (MCD), Focal segmental glomerulosclerosis (FSGS), Membranous nephropathy (MN).",
-    "Secondary causes (common in adults and low-resource settings):",
-    "Infections: HIV-associated nephropathy (HIVAN), Malaria (especially Plasmodium malariae), Hepatitis B and C, Schistosomiasis, Syphilis.",
-    "Systemic diseases: Diabetes mellitus (diabetic nephropathy), Systemic lupus erythematosus (lupus nephritis), Amyloidosis.",
-    "Drugs/Toxins: NSAIDs, gold, penicillamine, traditional herbal remedies.",
-    "Malignancies: Lymphoma, leukaemia, solid tumours."
-   ],
-   "h": "Causes, most likely first",
-   "p": "The causes of nephrotic syndrome vary geographically. In low-resource settings, infections and secondary causes are particularly prevalent. Always consider the local epidemiology."
+    "Minimal‑change disease: T‑cell mediated podocyte injury, common after recent infection or immunisation.",
+    "Focal segmental glomerulosclerosis: APOL1 risk alleles, obesity, hypertension, and HIV infection.",
+    "Membranous nephropathy: anti‑phospholipase A2 receptor antibodies, hepatitis B, malaria exposure.",
+    "Systemic lupus erythematosus: immune complex deposition causing diffuse proliferative nephritis.",
+    "Diabetes mellitus: non‑enzymatic glycation of basement membrane leading to increased permeability.",
+    "Drugs such as NSAIDs, gold salts, and penicillamine can precipitate proteinuria."
+   ]
   },
   {
+   "h": "Pathogenesis: how it develops",
+   "p": "A cascade from podocyte injury to clinical signs links each step to a measurable finding.",
    "b": [
-    "Oedema: Often starts periorbitally (especially in children) or in dependent areas (ankles, sacrum), progressing to generalized anasarca.",
-    "Weight gain: Due to fluid retention.",
-    "Frothy urine: Due to high protein content.",
-    "Fatigue and malaise: Non-specific, but common.",
-    "Abdominal pain: Can be due to ascites or spontaneous bacterial peritonitis.",
-    "Shortness of breath: Due to pleural effusions or severe ascites compressing the diaphragm.",
-    "Signs of underlying cause: Rashes (lupus), jaundice (hepatitis), lymphadenopathy (HIV, lymphoma)."
-   ],
-   "h": "How it presents",
-   "p": "The presentation is dominated by fluid retention and its consequences. A thorough history and physical examination are key to identifying the syndrome and clues to its underlying cause."
+    "Circulating cytokines or antibodies damage podocyte foot processes, widening slit diaphragms.",
+    "Loss of charge‑selective barrier permits albumin and IgG to cross into Bowman’s space.",
+    "Filtered albumin binds to tubular proteins, overwhelming reabsorption and causing urinary protein ≥2.5 g/day.",
+    "Reduced plasma oncotic pressure draws fluid into interstitium, producing peripheral oedema and ascites.",
+    "Hepatic synthesis of lipoproteins rises to compensate for albumin loss, generating hypercholesterolaemia.",
+    "Hypovolaemia activates renin‑angiotensin‑aldosterone system, worsening sodium retention and oedema."
+   ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the diagnosis, assess severity, identify complications, and determine the underlying cause. Prioritize readily available tests.",
+   "h": "Pathology and organ changes",
+   "p": "Nephrotic syndrome results from diffuse podocyte injury causing loss of the glomerular filtration barrier. The primary organ involved is the kidney; secondary hepatic changes occur as a response to protein loss.",
+   "b": [
+    "Gross kidney appears normal; no cortical scarring in primary forms",
+    "Light microscopy shows diffuse podocyte effacement and mesangial expansion",
+    "Electron microscopy reveals widespread foot‑process effacement and loss of slit diaphragms",
+    "Immunofluorescence may be negative (minimal change) or show IgM/C3 deposits in secondary causes",
+    "Liver synthesises increased α2‑macroglobulin and cholesterol to compensate hypoalbuminaemia"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with massive protein loss leading to fluid shifts and dyslipidaemia. The classic tetrad is proteinuria, hypoalbuminaemia, oedema and hyperlipidaemia.",
+   "b": [
+    "Serum albumin usually <25 g/L causing peripheral and periorbital oedema",
+    "Edema may be generalized; shifting dullness indicates ascites in severe cases",
+    "Hypercholesterolaemia often exceeds 6 mmol/L with triglycerides elevated",
+    "Infections such as peritonitis are common due to loss of immunoglobulins"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history identifies precipitating diseases and complications, while exam confirms fluid accumulation and looks for secondary causes.",
+   "b": [
+    "Ask about recent infections, drug exposures, or known systemic disease (e.g., lupus)",
+    "Inquire about weight gain, facial puffiness, and reduced urine output",
+    "Inspect for periorbital swelling, dependent limb oedema, and abdominal distension",
+    "Percuss flanks: dependent flank dull, upper flank resonant (shifting dullness)",
+    "Auscultate lungs for pleural effusion; check for deep venous thrombosis signs"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging differentiate primary from secondary nephrotic syndrome and assess complications.",
+   "b": [
+    "Serum albumin <25 g/L supports hypoalbuminaemia component",
+    "Lipid profile: total cholesterol >6 mmol/L indicates hyperlipidaemia",
+    "Selectivity index = (urine IgG/serum IgG)/(urine albumin/serum albumin) ×100; low value suggests selective loss typical of minimal change",
+    "Renal ultrasound: normal size kidneys, no obstruction; helps rule out chronic scarring",
+    "Kidney biopsy indicated when proteinuria persists >4 weeks despite steroids or atypical features appear"
+   ],
    "t": [
     {
-     "a": "Urine dipstick",
-     "b": "Screens for proteinuria. A 3+ or 4+ protein suggests significant proteinuria. If unavailable, look for frothy urine."
-    },
-    {
-     "a": "24-hour urine protein collection",
-     "b": "Quantifies proteinuria. A result of 3.5 grams or more per 24 hours confirms nephrotic range proteinuria. If unavailable, use a spot urine protein-to-creatinine ratio."
-    },
-    {
      "a": "Serum albumin",
-     "b": "Measures circulating protein. A level less than 30 g/L confirms hypoalbuminemia. Low levels correlate with oedema severity."
+     "b": "Answers degree of hypoalbuminaemia; <25 g/L confirms major loss"
     },
     {
-     "a": "Serum creatinine and urea",
-     "b": "Assesses kidney function and detects acute kidney injury. Elevated levels indicate impaired renal function."
+     "a": "Lipid profile",
+     "b": "Answers presence of hyperlipidaemia; cholesterol >6 mmol/L typical"
     },
     {
-     "a": "Electrolytes (Na, K)",
-     "b": "Monitors for electrolyte imbalances, especially with diuretic use. Hyponatremia can occur due to fluid overload."
+     "a": "Selectivity index",
+     "b": "Answers pattern of protein loss; low index (<0.1) indicates selective loss, common in minimal change"
     },
     {
-     "a": "Lipid profile (cholesterol, triglycerides)",
-     "b": "Confirms hyperlipidemia. Elevated levels are characteristic of nephrotic syndrome."
+     "a": "Renal ultrasound",
+     "b": "Answers structural kidney status; normal size supports primary nephrotic syndrome"
     },
     {
-     "a": "Full blood count (FBC)",
-     "b": "Checks for anaemia, infection (leukocytosis), or other haematological abnormalities. Anaemia can be due to chronic disease or iron deficiency."
-    },
-    {
-     "a": "HIV serology, Hepatitis B and C serology, Malaria rapid diagnostic test/smear, Schistosomiasis serology/urine microscopy",
-     "b": "Screens for common infectious causes in endemic areas. Positive results guide specific treatment."
-    },
-    {
-     "a": "Antinuclear antibody (ANA), Complement levels (C3, C4)",
-     "b": "Screens for systemic autoimmune diseases like lupus. Positive ANA or low complement suggests lupus nephritis. May not be available in all low-resource settings."
-    },
-    {
-     "a": "Renal biopsy",
-     "b": "Definitive diagnosis of the underlying glomerular pathology. Essential for guiding specific immunosuppressive therapy, especially in adults or atypical presentations. May not be available in many low-resource hospitals; consider referral if possible."
+     "a": "Kidney biopsy",
+     "b": "Answers underlying histology; needed for steroid‑resistant or atypical presentations"
     }
    ]
   },
   {
+   "h": "Differential diagnosis",
+   "p": "Nephrotic syndrome is defined by massive protein loss in urine, low serum albumin, edema and hyperlipidaemia. Other conditions can mimic parts of this picture.",
    "b": [
-    "Thromboembolism: Due to loss of anticoagulant proteins (e.g., antithrombin III). Presents as deep vein thrombosis (DVT), pulmonary embolism (PE), or renal vein thrombosis. Sudden onset flank pain, haematuria, or acute kidney injury can suggest renal vein thrombosis.",
-    "Infection: Due to loss of immunoglobulins and impaired cellular immunity. Common infections include spontaneous bacterial peritonitis (SBP), cellulitis, and pneumonia. Fever, abdominal pain, or localized tenderness are warning signs.",
-    "Acute kidney injury (AKI): Can be due to hypovolemia (over-diuresis), renal vein thrombosis, or progression of the underlying glomerular disease.",
-    "Severe oedema: Leading to skin breakdown, impaired mobility, and respiratory compromise from pleural effusions or ascites.",
-    "Cardiovascular disease: Due to persistent hyperlipidemia."
+    "Minimal change disease – most common in children, selective proteinuria, rapid steroid response",
+    "Focal segmental glomerulosclerosis – adult onset, resistant to steroids, often associated with hypertension",
+    "Membranous nephropathy – adult, non‑selective proteinuria, associated with hepatitis B, malignancy",
+    "Diabetic nephropathy – long‑standing diabetes, nodular glomerulosclerosis, micro‑albuminuria precedes nephrotic range",
+    "Amyloidosis – systemic deposition, proteinuria with low voltage ECG, Congo‑red positive biopsy"
    ],
-   "h": "Red flags and complications",
-   "p": "Nephrotic syndrome carries a high risk of serious complications, some of which are life-threatening. Vigilance for these is paramount."
+   "t": [
+    {
+     "a": "Urine protein quantification",
+     "b": "Confirms ≥2.5 g/day; distinguishes nephrotic from subnephrotic proteinuria"
+    },
+    {
+     "a": "Serum albumin",
+     "b": "Shows hypoalbuminaemia <30 g/L; degree correlates with edema severity"
+    },
+    {
+     "a": "Lipid profile",
+     "b": "Elevated cholesterol >5 mmol/L and triglycerides indicate hepatic compensation"
+    }
+   ]
   },
   {
+   "h": "Severity and staging",
+   "p": "Staging guides urgency of diuresis, albumin replacement and referral for biopsy. It is based on protein loss, serum albumin and renal function.",
    "b": [
-    "Oedema management: Loop diuretics (e.g., Furosemide) are first-line. Start low and titrate up. Consider combining with albumin infusions in severe hypoalbuminemia to enhance diuretic effect, but use cautiously due to risk of fluid overload. Monitor electrolytes closely.",
-    "Proteinuria reduction: Angiotensin-converting enzyme (ACE) inhibitors (e.g., Enalapril) or Angiotensin receptor blockers (ARBs) (e.g., Losartan) reduce proteinuria and blood pressure. Start at low doses and monitor for hyperkalemia and acute kidney injury.",
-    "Lipid management: Statins (e.g., Simvastatin) are used for hyperlipidemia if lifestyle modifications are insufficient, especially in adults with prolonged nephrotic syndrome.",
-    "Anticoagulation: Prophylactic anticoagulation (e.g., low molecular weight heparin) may be considered in high-risk patients (e.g., severe hypoalbuminemia <20 g/L, history of thrombosis, prolonged immobility), but this is debated and requires careful risk-benefit assessment.",
-    "Infection prevention: Pneumococcal vaccination is recommended. Prompt treatment of any suspected infection with appropriate antibiotics.",
-    "Dietary modifications: Sodium restriction for oedema, adequate protein intake (but not excessive), and fluid restriction if hyponatremia is severe.",
-    "Specific treatment for underlying cause: Immunosuppression (e.g., corticosteroids, cyclophosphamide, calcineurin inhibitors) for primary glomerular diseases or systemic autoimmune conditions. Antiretrovirals for HIVAN, antimalarials for malaria, etc. This often requires specialist input."
+    "Stage 1: proteinuria 2.5–5 g/day, albumin 25‑30 g/L, eGFR ≥ 60 mL/min/1.73 m² – outpatient monitoring",
+    "Stage 2: proteinuria > 5 g/day, albumin 15‑24 g/L, eGFR 30‑59 mL/min/1.73 m² – consider diuretics, start steroids",
+    "Stage 3: proteinuria > 5 g/day, albumin < 15 g/L, eGFR < 30 mL/min/1.73 m² – hospital admission, albumin infusion",
+    "Stage 4: refractory edema despite diuretics, rising creatinine, signs of intravascular depletion – urgent biopsy, consider immunosuppressants",
+    "Stage 5: nephrotic syndrome with acute kidney injury requiring dialysis – multidisciplinary care"
    ],
-   "h": "Management",
-   "p": "Management is multi-faceted, focusing on symptomatic relief, preventing complications, and treating the underlying cause. Prioritize fluid and electrolyte balance."
+   "t": [
+    {
+     "a": "eGFR calculation (CKD‑EPI)",
+     "b": "Assesses renal function; lower values move patient to higher stage"
+    }
+   ]
   },
   {
+   "h": "Management, step by step",
+   "p": "Treatment aims to reduce protein loss, control edema, prevent complications and address the underlying cause.",
    "b": [
-    "Regular monitoring: Blood pressure, urine protein, serum creatinine, albumin, and electrolytes.",
-    "Education: Patients should be educated on signs of relapse, complications (e.g., thrombosis, infection), and medication adherence.",
-    "Vaccinations: Ensure up-to-date vaccinations, especially pneumococcal and influenza.",
-    "Lifestyle modifications: Healthy diet, regular exercise, smoking cessation to reduce cardiovascular risk.",
-    "Early detection and treatment of underlying conditions: For example, good glycemic control in diabetes, effective management of HIV or hepatitis."
+    "Confirm diagnosis with urine protein, serum albumin, lipids; rule out secondary causes (infection, drugs, malignancy)",
+    "Start non‑pharmacologic measures: low‑salt diet, fluid restriction < 2 L/day, elevate legs",
+    "Initiate first‑line steroid (prednisone) for idiopathic disease; monitor response over 4‑6 weeks",
+    "If edema severe, give intravenous albumin 20 g/L followed by loop diuretic to mobilise fluid",
+    "Add ACE inhibitor or ARB to reduce intraglomerular pressure and proteinuria",
+    "For steroid‑resistant or secondary forms, refer for renal biopsy and consider calcineurin inhibitor or cyclophosphamide"
    ],
-   "h": "Follow-up and prevention",
-   "p": "Long-term follow-up is essential to monitor disease activity, manage complications, and assess treatment response. Prevention focuses on managing underlying conditions."
+   "t": [
+    {
+     "a": "Kidney biopsy",
+     "b": "Indicated in steroid‑resistant, atypical presentation, or suspicion of secondary disease; defines histology"
+    }
+   ]
   },
   {
+   "h": "Pharmacology of the drugs used",
+   "p": "Key agents are corticosteroids, ACE inhibitors/ARBs, loop diuretics and albumin solutions; each has specific actions and monitoring needs.",
    "b": [
-    "Acute kidney injury (AKI): While AKI can complicate nephrotic syndrome, AKI primarily presents with rapid decline in GFR and often less pronounced oedema initially, unless severe. Nephrotic syndrome's hallmark is massive proteinuria and hypoalbuminemia.",
-    "Cardiac failure: Presents with oedema, but typically also with dyspnoea, orthopnoea, and signs of elevated jugular venous pressure. Proteinuria is usually mild or absent.",
-    "Liver cirrhosis: Causes ascites and peripheral oedema due to hypoalbuminemia, but typically has signs of chronic liver disease (e.g., jaundice, spider naevi, hepatosplenomegaly) and normal renal function (unless hepatorenal syndrome). Proteinuria is usually mild or absent.",
-    "Protein-losing enteropathy: Hypoalbuminemia and oedema, but due to protein loss from the gut. Urine protein is normal. May have gastrointestinal symptoms like diarrhoea."
-   ],
-   "h": "Often confused with",
-   "p": "Distinguishing nephrotic syndrome from other oedematous states is critical for correct management."
+    "Corticosteroid: binds glucocorticoid receptor, suppresses immune activation, reduces podocyte injury; metabolised hepatically, renal excretion; monitor blood pressure, glucose, infection risk",
+    "ACE inhibitor: blocks conversion of angiotensin I to II, lowers glomerular pressure, reduces proteinuria; oral absorption, hepatic metabolism, renal elimination; watch for hyperkalaemia, cough, rise in creatinine",
+    "Loop diuretic: inhibits Na‑K‑2Cl transporter in thick ascending limb, increases natriuresis; oral and IV absorption, hepatic metabolism minimal, renal excretion; monitor electrolytes, volume status, ototoxicity at high doses",
+    "Albumin solution (human serum albumin 20 %): expands intravascular oncotic pressure, transiently raises serum albumin; IV infusion, half‑life ≈ 19 days; avoid in severe heart failure, monitor for pulmonary edema",
+    "Calcineurin inhibitor (e.g., cyclosporine): inhibits T‑cell activation, reduces podocyte cytokine release; oral absorption variable, hepatic CYP3A4 metabolism, biliary excretion; monitor trough levels, renal function, hypertension, gingival hyperplasia"
+   ]
   },
   {
+   "h": "Complications and red flags",
+   "p": "Nephrotic syndrome predisposes to life‑threatening events that require urgent recognition. Watch for signs of thrombosis, infection, and renal decline.",
    "b": [
-    "Normal serum creatinine: Does not rule out significant glomerular disease, especially in early stages or with low muscle mass. Proteinuria is the key indicator.",
-    "Negative urine dipstick for protein: Can occur with dilute urine, even if significant proteinuria is present. Always confirm with UPCR or 24-hour collection.",
-    "Transient oedema: Can be mistaken for simple fluid retention. Always consider nephrotic syndrome if oedema is persistent, generalized, or associated with frothy urine.",
-    "Hyponatremia: Often dilutional due to severe fluid overload, not true sodium depletion. Aggressive sodium replacement can worsen oedema.",
-    "Elevated D-dimer: Can be elevated in nephrotic syndrome even without thrombosis due to increased fibrin turnover. Clinical suspicion and imaging are needed to diagnose thrombosis."
-   ],
-   "h": "Where results can mislead",
-   "p": "Certain clinical scenarios or test results can be misinterpreted, leading to diagnostic or management errors."
+    "Deep vein thrombosis or pulmonary embolism: sudden leg pain, swelling, dyspnoea; anticoagulation indicated promptly",
+    "Spontaneous bacterial peritonitis: fever, abdominal tenderness, cloudy ascitic fluid; culture and antibiotics essential",
+    "Acute kidney injury: rising creatinine, oliguria, volume overload; may need renal replacement therapy",
+    "Severe hypoalbuminaemia (<20 g/L) with hypotension: indicates intravascular depletion, risk of shock",
+    "Hyperlipidaemia‑related pancreatitis: epigastric pain, elevated lipase, triglycerides >11 mmol/L"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be adapted for pregnancy, children, the elderly and co‑morbid infections common in low‑resource settings.",
+   "b": [
+    "Pregnancy: treat with steroids; avoid high‑dose diuretics; monitor for pre‑eclampsia and fetal growth restriction",
+    "Breast‑feeding: steroids are compatible; continue albumin‑sparing diet; monitor infant for infections",
+    "expect remission within 2‑4 weeks",
+    "Older adults: higher risk of steroid‑induced diabetes and osteoporosis; use lowest effective dose and bone protection",
+    "Concurrent HIV or TB: treat underlying infection; steroids still indicated but monitor for opportunistic infections",
+    "Chronic liver disease: protein loss worsens ascites; diuretics used cautiously, albumin infusions may be needed"
+   ]
+  },
+  {
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Preventing relapses and complications relies on vaccination, regular monitoring and lifestyle measures, especially where resources are limited.",
+   "b": [
+    "Primary prevention: maintain normal blood pressure, avoid nephrotoxic drugs, treat infections promptly",
+    "Secondary prevention: prophylactic anticoagulation in documented thrombosis; pneumococcal and influenza vaccines to reduce infection risk",
+    "Tertiary prevention: early treatment of relapses with steroids to preserve renal function; consider calcineurin inhibitors if steroid‑dependent",
+    "Follow‑up: urine protein quantification every 1‑3 months, serum albumin and lipids each visit, blood pressure each clinic",
+    "Prognosis: steroid‑responsive children have >90 % long‑term remission; adults have higher risk of chronic kidney disease progression"
+   ]
   }
  ],
- "generatedAt": "2026-10-16",
  "whenToSeekHelp": [
-  "Sudden onset shortness of breath or chest pain",
-  "Unilateral leg swelling and pain",
-  "Sudden severe abdominal pain with fever",
-  "Decreased urine output or rapid worsening of oedema",
-  "Fever with no obvious source"
+  "Sudden shortness of breath or chest pain suggesting pulmonary embolism",
+  "Rapidly increasing abdominal girth or tense ascites",
+  "Acute kidney injury with oliguria",
+  "Severe hypertension >180/110 mmHg",
+  "Fever with flank pain indicating possible infection"
  ],
+ "faq": [
+  {
+   "q": "What are the four classic features of nephrotic syndrome?",
+   "a": "Proteinuria ≥2.5 g/day, hypoalbuminemia, peripheral edema, hyperlipidemia."
+  },
+  {
+   "q": "Why is a kidney biopsy often required in adults with nephrotic syndrome?",
+   "a": "To identify the underlying histologic cause, which guides specific therapy."
+  },
+  {
+   "q": "What complication is most responsible for the increased thrombotic risk in nephrotic syndrome?",
+   "a": "Loss of antithrombin III and other anticoagulant proteins in the urine."
+  }
+ ],
+ "exam": [
+  "What laboratory criteria confirm nephrotic syndrome — proteinuria ≥2.5 g/day, serum albumin <30 g/L, hyperlipidemia, and edema.",
+  "How does hypoalbuminemia lead to peripheral edema — reduced plasma oncotic pressure causes fluid shift to interstitium.",
+  "Which histologic pattern is most common in primary adult nephrotic syndrome — membranous nephropathy.",
+  "Why are high‑dose diuretics used cautiously in nephrotic patients — they may worsen intravascular volume depletion.",
+  "What is the role of ACE inhibitors or ARBs in nephrotic syndrome — they reduce proteinuria by lowering intraglomerular pressure.",
+  "How does hyperlipidemia arise in nephrotic syndrome — hepatic synthesis of lipoproteins increases to compensate for urinary loss of albumin.",
+  "When is anticoagulation indicated in nephrotic syndrome — in presence of documented venous thrombosis or very low antithrombin levels.",
+  "What infection risk is heightened by urinary loss of immunoglobulins — spontaneous bacterial peritonitis and cellulitis.",
+  "Why is a renal biopsy urgent in a child with steroid‑resistant nephrotic syndrome — to differentiate focal segmental glomerulosclerosis from other causes.",
+  "How does the selectivity index help monitor disease — a decreasing IgG/albumin clearance ratio suggests worsening permeability."
+ ],
+ "mcqs": [
+  {
+   "q": "A 7‑year‑old boy presents with periorbital edema, urine dipstick +++, serum albumin 18 g/L, cholesterol 7 mmol/L. Which pathophysiologic change most directly explains the edema?",
+   "o": [
+    "Increased glomerular capillary hydrostatic pressure",
+    "Decreased renal sodium excretion",
+    "Reduced plasma oncotic pressure",
+    "Elevated hepatic synthesis of fibrinogen",
+    "Increased lymphatic drainage"
+   ],
+   "a": 2,
+   "e": "Reduced plasma oncotic pressure from hypoalbuminaemia pulls fluid into the interstitium, causing edema. Increased hydrostatic pressure is seen in nephritic syndrome; sodium retention is secondary; fibrinogen affects coagulability; lymphatic drainage is not primary."
+  },
+  {
+   "q": "Which laboratory finding best distinguishes nephrotic syndrome from nephritic syndrome in a child?",
+   "o": [
+    "Urine red blood cell casts",
+    "Serum complement C3 low",
+    "Proteinuria >2.5 g/day",
+    "Serum creatinine >200 µmol/L",
+    "Urine leukocyte esterase positive"
+   ],
+   "a": 2,
+   "e": "Proteinuria >2.5 g/day is the quantitative threshold for nephrotic syndrome. RBC casts and low complement suggest nephritis; creatinine rise indicates renal failure; leukocyte esterase indicates infection."
+  },
+  {
+   "q": "A 55‑year‑old man with nephrotic syndrome develops a deep‑vein thrombosis. Which laboratory abnormality most likely contributed?",
+   "o": [
+    "Elevated antithrombin III",
+    "Increased fibrinogen",
+    "Decreased protein C activity",
+    "Low platelet count",
+    "High serum calcium"
+   ],
+   "a": 2,
+   "e": "Nephrotic syndrome causes loss of protein C and S, leading to decreased protein C activity and hypercoagulability. Fibrinogen is often increased but protein C loss is more specific; antithrombin III is also lost but the key defect is protein C."
+  },
+  {
+   "q": "In a child with newly diagnosed nephrotic syndrome, which test is most appropriate to assess disease selectivity?",
+   "o": [
+    "Serum cholesterol level",
+    "Urine sodium concentration",
+    "Selectivity index (IgG/albumin clearance ratio)",
+    "Serum complement C4",
+    "Renal ultrasound size"
+   ],
+   "a": 2,
+   "e": "The selectivity index (IgG/albumin clearance ratio) measures protein selectivity and helps predict steroid response. Cholesterol reflects hyperlipidaemia; urine sodium is nonspecific; complement and ultrasound are not for selectivity."
+  },
+  {
+   "q": "Which of the following is the first‑line therapy for a steroid‑responsive nephrotic syndrome in a child after confirming the diagnosis?",
+   "o": [
+    "Cyclophosphamide for 12 weeks",
+    "High‑dose intravenous methylprednisolone for 3 days",
+    "Oral prednisolone daily for 4 weeks then alternate‑day for 4 weeks",
+    "Mycophenolate mofetil as maintenance",
+    "Rituximab infusion"
+   ],
+   "a": 2,
+   "e": "Oral prednisolone daily for 4 weeks then alternate‑day for 4 weeks is the standard initial regimen for steroid‑responsive nephrotic syndrome. Cyclophosphamide and mycophenolate are second‑line; IV pulse is for severe cases; rituximab is for refractory disease."
+  },
+  {
+   "q": "A 10‑year‑old with nephrotic syndrome presents with severe hypoalbuminaemia and signs of intravascular depletion. Which fluid management strategy is safest?",
+   "o": [
+    "Rapid infusion of 20 mL/kg normal saline over 30 min",
+    "Albumin 20 % 1 g/kg over 2 h followed by diuretics",
+    "Only oral salt restriction and diuretics",
+    "Continuous renal replacement therapy",
+    "No fluid; start high‑dose steroids immediately"
+   ],
+   "a": 1,
+   "e": "Giving albumin 20 % 1 g/kg restores intravascular volume, then diuretics prevent fluid overload. Rapid saline can worsen edema; oral restriction alone may not correct depletion; CRRT is not first‑line; steroids treat underlying disease but not acute volume status."
+  },
+  {
+   "q": "A 7‑year‑old boy presents with periorbital edema, urine dipstick 4+ protein, serum albumin 18 g/L, cholesterol 7 mmol/L. After 2 weeks of oral prednisolone, proteinuria persists. What is the next best step?",
+   "o": [
+    "Add cyclophosphamide",
+    "Start high‑dose intravenous methylprednisolone",
+    "Obtain a renal biopsy",
+    "Switch to tacrolimus",
+    "Continue steroids for another 4 weeks"
+   ],
+   "a": 2,
+   "e": "Renal biopsy is indicated when steroid resistance persists beyond 4 weeks in children, to identify underlying histology. Cyclophosphamide or tacrolimus are second‑line after biopsy confirmation. Continuing steroids alone delays diagnosis."
+  },
+  {
+   "q": "A 55‑year‑old man with nephrotic syndrome develops sudden unilateral leg pain and swelling. Which investigation confirms the most likely complication?",
+   "o": [
+    "D‑dimer assay",
+    "Duplex ultrasonography of the leg veins",
+    "CT pulmonary angiography",
+    "Serum antithrombin III level",
+    "Echocardiography"
+   ],
+   "a": 1,
+   "e": "Duplex ultrasound is the first‑line test for deep‑vein thrombosis, a common hypercoagulable complication of nephrotic syndrome. D‑dimer is nonspecific; CT angiography is for pulmonary embolism; antithrombin level does not diagnose DVT; echo is irrelevant."
+  },
+  {
+   "q": "In a pregnant woman with newly diagnosed nephrotic syndrome, which drug is safest for long‑term proteinuria control?",
+   "o": [
+    "Mycophenolate mofetil",
+    "Cyclophosphamide",
+    "Prednisone",
+    "Cyclosporine",
+    "Rituximab"
+   ],
+   "a": 2,
+   "e": "Prednisone is compatible with pregnancy and effective for nephrotic syndrome. Mycophenolate, cyclophosphamide, cyclosporine, and rituximab have teratogenic or insufficient safety data."
+  },
+  {
+   "q": "A child with nephrotic syndrome presents with severe hypoalbuminaemia (15 g/L) and hypotension after diuretic use. Which immediate therapy is recommended?",
+   "o": [
+    "Albumin 20 % infusion 10 mL/kg",
+    "Rapid intravenous furosemide bolus",
+    "Intravenous normal saline 10 mL/kg",
+    "High‑dose oral steroids",
+    "Plasmapheresis"
+   ],
+   "a": 2,
+   "e": "Intravenous normal saline restores intravascular volume before albumin infusion; giving albumin alone can worsen third‑spacing. Furosemide would worsen depletion; steroids do not correct volume; plasmapheresis is not indicated."
+  },
+  {
+   "q": "Which lipid abnormality is characteristic of nephrotic syndrome and guides dietary advice?",
+   "o": [
+    "Elevated LDL cholesterol",
+    "Elevated triglycerides > 2 mmol/L",
+    "Low HDL cholesterol",
+    "Elevated VLDL only",
+    "Normal lipid profile"
+   ],
+   "a": 0,
+   "e": "Nephrotic syndrome typically causes marked elevation of LDL cholesterol; triglycerides may rise but LDL is the hallmark. Dietary restriction focuses on saturated fat to lower LDL."
+  },
+  {
+   "q": "In an adult with nephrotic syndrome secondary to membranous nephropathy, which serologic test helps identify the underlying cause?",
+   "o": [
+    "Anti‑GBM antibodies",
+    "Anti‑PLA2R antibodies",
+    "ANCA titers",
+    "Complement C3 level",
+    "Serum IgA level"
+   ],
+   "a": 1,
+   "e": "Anti‑PLA2R antibodies are present in most primary membranous nephropathy and help differentiate from secondary causes. Anti‑GBM, ANCA, complement, and IgA are linked to other glomerulopathies."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Which laboratory test best distinguishes selective from non‑selective proteinuria in nephrotic syndrome?",
+   "marks": 5,
+   "answer": "The selectivity index, calculated as (urine IgG ÷ plasma IgG) ÷ (urine albumin ÷ plasma albumin) × 100. Values below 0.2 indicate selective proteinuria, typical of minimal‑change disease."
+  },
+  {
+   "q": "A child with nephrotic syndrome presents with sudden respiratory distress. What is the most likely complication and its pathophysiology?",
+   "marks": 5,
+   "answer": "Pulmonary embolism due to hypercoagulability. Loss of antithrombin III, protein C and S in urine, together with increased hepatic synthesis of clotting factors, predisposes to venous thrombosis that can embolise to the lungs."
+  },
+  {
+   "q": "Outline the initial management steps for an adult with newly diagnosed nephrotic syndrome in a low‑resource setting.",
+   "marks": 5,
+   "answer": "1. Confirm proteinuria >2.5 g/day on a spot urine protein‑creatinine ratio. 2. 3. Restrict dietary sodium to 2 g/day and give diuretics (e.g., furosemide) for oedema. 4. Provide prophylactic anticoagulation if albumin <20 g/L and high thrombotic risk. 5. Counsel on infection prevention and arrange lipid‑lowering therapy if cholesterol >5 mmol/L."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology of nephrotic syndrome, linking the glomerular lesion to the clinical manifestations.",
+   "marks": 20,
+   "answer": "**Pathophysiology – 5 marks** In nephrotic syndrome the glomerular basement membrane and podocyte foot processes are damaged, increasing the size‑selective permeability of the filtration barrier. This allows large amounts of albumin and other plasma proteins to leak into the urine. Fluid shifts from the intravascular to the interstitial space, producing peripheral and sometimes anasarca oedema. **Hyperlipidaemia – 3 marks** The liver compensates for protein loss by up‑regulating synthesis of lipoproteins, especially VLDL and LDL, leading to elevated cholesterol and triglycerides. **Edema formation – 3 marks** Reduced oncotic pressure plus sodium‑water retention (stimulated renin‑angiotensin‑aldosterone system) cause fluid accumulation in dependent areas; shifting dullness is observed when fluid settles in the dependent flank. **Hypercoagulability – 3 marks** Urinary loss of antithrombin III, protein C, and protein S, together with increased hepatic production of fibrinogen and factors V, VIII, creates a pro‑thrombotic state, predisposing to deep‑vein thrombosis and pulmonary embolism. **Immune susceptibility – 2 marks** Loss of immunoglobulins and complement proteins impairs humoral immunity, increasing risk of peritonitis and cellulitis, especially from encapsulated organisms."
+  },
+  {
+   "q": "Outline a comprehensive approach to the diagnosis and management of nephrotic syndrome in an adult patient presenting to a low‑resource East African hospital.",
+   "marks": 20,
+   "answer": "**Initial Assessment – 4 marks** Take a focused history (edema onset, infections, thrombotic events, medication use). Perform physical exam for peripheral oedema, ascites, and signs of fluid shift (shifting dullness). Measure blood pressure and weight. **Laboratory Confirmation – 4 marks** Obtain spot urine protein‑creatinine ratio; a value ≥3.5 g/g approximates 2.5 g/day proteinuria. Check serum albumin, total cholesterol, renal function, electrolytes, and complete blood count. Screen for hepatitis B/C, HIV, and malaria where endemic. Advise sodium restriction to ≤2 g/day and fluid restriction if pulmonary oedema present. Use loop diuretic (e.g., furosemide) to control oedema; add thiazide if diuretic resistance. **Adjunctive Measures – 3 marks** Prescribe statin if cholesterol >5 mmol/L. Provide prophylactic anticoagulation (e.g., low‑molecular‑weight heparin) when albumin <20 g/L and high thrombotic risk. Vaccinate against pneumococcus and influenza. **Monitoring and Escalation – 4 marks** Re‑measure urine protein after 2 weeks; if <50 % reduction, consider adding calcineurin inhibitor (cyclosporine) if available. Monitor blood pressure, glucose, and infection signs. Arrange renal biopsy only if proteinuria persists >6 months or atypical features (hematuria, renal impairment) appear. **Complication Management – 2 marks** Treat spontaneous bacterial peritonitis promptly with third‑generation cephalosporin. Manage thrombotic events with anticoagulation and monitor for bleeding. Address severe hypoalbuminaemia with albumin infusion only in the setting of intravascular depletion or refractory edema."
+  }
+ ],
+ "related": [
+  "Minimal change disease",
+  "Focal segmental glomerulosclerosis",
+  "Membranous nephropathy",
+  "Secondary causes of nephrotic syndrome",
+  "Management of edema in nephrotic syndrome",
+  "Thromboembolic complications of nephrotic syndrome",
+  "Infection prophylaxis in nephrotic patients",
+  "Renal biopsy technique and indications"
+ ],
+ "kind": "disease",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

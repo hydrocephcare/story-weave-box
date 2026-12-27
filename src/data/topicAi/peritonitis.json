@@ -1,588 +1,472 @@
 {
  "medical": true,
+ "clinicalScope": "Spontaneous bacterial peritonitis in adults with cirrhosis presenting in low‑resource East African hospitals",
+ "title": "Spontaneous Bacterial Peritonitis",
  "subject": "Medicine",
- "summary": "Peritonitis is an inflammation of the peritoneal lining, usually from infection or perforation. Rapid recognition and treatment prevent sepsis and organ failure.",
- "aka": [
-  "Peritoneal inflammation",
-  "Peritoneal infection"
+ "summary": "Peritonitis is inflammation of the peritoneal lining, often due to infection. In cirrhotic patients, bacteria can translocate into ascitic fluid causing spontaneous bacterial peritonitis (SBP). SBP is diagnosed by a polymorphonuclear count > 250 cells/µL in ascitic fluid and requires urgent treatment to prevent sepsis.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Gram‑negative enteric bacilli most common; also streptococci and anaerobes"
+  },
+  {
+   "a": "Fluid",
+   "b": "PMN > 250 cells/µL confirms infection"
+  },
+  {
+   "a": "Risk",
+   "b": "Advanced cirrhosis with low protein ascites"
+  },
+  {
+   "a": "First‑line",
+   "b": "Third‑generation cephalosporin (empiric)"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Peritonitis is the acute inflammation of the peritoneum, often bacterial, that can arise from perforated viscus, spontaneous bacterial peritonitis (SBP) in ascites, or other causes. Diagnosis relies on clinical suspicion, ascitic fluid analysis, and imaging.",
+   "h": "Definition and classification",
+   "p": "SBP is an infection of ascitic fluid without an intra‑abdominal source. It is classified as culture‑positive or culture‑negative neutrocytic ascites.",
    "b": [
-    "Acute abdominal pain, guarding, rebound tenderness",
-    "Ascitic fluid PMN >250 cells/µL suggests SBP"
+    "Infection arises from bacterial translocation across the gut wall",
+    "Culture‑positive SBP: organism isolated from ascitic fluid",
+    "Culture‑negative neutrocytic ascites: PMN > 250 cells/µL, no organism grown",
+    "Secondary peritonitis: perforated viscus, requires surgery, not SBP",
+    "Recurrent SBP: new episode within 6 months after treatment"
    ],
    "t": [
     {
-     "a": "Ascitic fluid culture",
-     "b": "Identifies organism; guides antibiotics"
-    },
-    {
-     "a": "Ascitic fluid PMN count",
-     "b": "PMN >250 cells/µL indicates bacterial peritonitis"
-    },
-    {
-     "a": "CT abdomen",
-     "b": "Detects perforation, abscess, or obstruction"
-    },
-    {
-     "a": "CBC",
-     "b": "Leukocytosis supports infection"
-    },
-    {
-     "a": "Serum lactate",
-     "b": "Elevated lactate indicates hypoperfusion and sepsis"
+     "a": "Ascitic fluid analysis",
+     "b": "PMN count > 250 cells/µL confirms SBP; culture guides targeted therapy"
     }
    ]
   },
   {
+   "h": "Epidemiology",
+   "p": "SBP occurs in up to 30 % of cirrhotic patients with ascites, especially in sub‑Saharan Africa where hepatitis B and alcohol are prevalent.",
+   "b": [
+    "Most common in adults with decompensated cirrhosis, median age 45‑55 years",
+    "Higher incidence in Kenya and Tanzania due to hepatitis B prevalence and limited access to prophylaxis",
+    "Incidence rises with Child‑Pugh class C and serum ascitic albumin < 1.5 g/dL",
+    "Male predominance reflects higher rates of alcohol‑related liver disease",
+    "Hospital‑based studies report 10‑20 % of cirrhotic admissions complicated by SBP"
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The peritoneal cavity is a potential space lined by serous membrane, receiving blood from the gastro‑omental and inferior epigastric arteries.",
+   "b": [
+    "Parietal peritoneum lines abdominal wall; visceral peritoneum covers organs",
+    "Blood supply: branches of the superior and inferior epigastric arteries, gastro‑omental arcade",
+    "Innervation: somatic nerves (phrenic, intercostal) produce sharp pain; visceral afferents cause vague discomfort",
+    "Fluid accumulates in dependent pockets: pouch of Douglas, paracolic gutters, and subphrenic spaces",
+    "Peritoneal irritation causes guarding, rebound tenderness, and referred shoulder pain via diaphragmatic irritation"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "SBP results from bacterial translocation in cirrhosis; several host and environmental factors increase susceptibility.",
+   "b": [
+    "Intestinal overgrowth of gram‑negative rods due to impaired motility and low gastric acidity",
+    "Reduced complement and immunoglobulin in ascitic fluid impair bacterial clearance",
+    "Low ascitic protein (< 1.5 g/dL) diminishes opsonisation",
+    "Recent gastrointestinal bleeding introduces bacteria into the peritoneal cavity",
+    "Use of proton‑pump inhibitors increases gut colonisation with pathogenic bacteria"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Bacterial translocation from the gut lumen into mesenteric lymph nodes and then the ascitic fluid triggers an inflammatory cascade, producing peritoneal irritation and systemic signs.",
+   "b": [
+    "In cirrhosis, portal hypertension causes ascites, providing a nutrient‑rich medium for gut bacteria to migrate across a thinned intestinal wall.",
+    "Translocated bacteria stimulate neutrophil recruitment; peritoneal fluid polymorphonuclear count rises above 250 cells/µL, confirming infection.",
+    "Neutrophils release cytokines (IL‑6, TNF‑α) causing fever, tachycardia, and abdominal pain with guarding.",
+    "Systemic cytokine surge leads to leukocytosis and elevated C‑reactive protein, reflecting acute inflammation.",
+    "If untreated, vasodilation and capillary leak progress to septic shock and multi‑organ failure."
+   ],
+   "t": [
+    {
+     "a": "Diagnostic paracentesis",
+     "b": "Counts neutrophils; >250 cells/µL indicates spontaneous bacterial peritonitis and predicts need for antibiotics."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The peritoneum shows diffuse exudative inflammation with fibrin deposition; underlying liver disease often coexists.",
+   "b": [
+    "Grossly, the peritoneal cavity contains clear or turbid yellow fluid with fibrin strands coating the serosa.",
+    "Microscopically, fibrinous exudate contains abundant neutrophils and occasional bacterial colonies.",
+    "The inflamed peritoneum may develop fibrinous adhesions that tether bowel loops.",
+    "Liver shows cirrhotic nodules, portal hypertension, and ascites formation as the predisposing substrate.",
+    "In tuberculous peritonitis, lymphocytes dominate the infiltrate, distinguishing it from bacterial neutrophilic pattern."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with acute abdominal pain, tenderness, and systemic signs of infection, often on a background of chronic liver disease.",
+   "b": [
+    "Sudden diffuse abdominal pain with guarding and rebound tenderness, indicating peritoneal irritation.",
+    "Fever ≥38 °C and chills accompany the local pain in most cases.",
+    "Tachycardia ≥100 bpm and hypotension signal evolving sepsis.",
+    "New or worsening encephalopathy may appear due to hepatic decompensation.",
+    "Ascitic fluid may be visibly cloudy; however, fluid appearance alone is unreliable."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history identifies risk factors such as cirrhosis, recent antibiotics, or intra‑abdominal surgery; examination confirms peritoneal signs and assesses severity.",
+   "b": [
+    "Ask about known liver disease, alcohol use, and prior episodes of ascites or SBP.",
+    "Inquire about recent gastrointestinal bleeding, endoscopic procedures, or abdominal trauma.",
+    "Examine for distended abdomen, shifting dullness confirming ascites, and fluid wave.",
+    "Percuss flanks; dependent flank becomes dull while upper flank remains resonant, indicating fluid shift.",
+    "Elicit guarding, rigidity, and rebound tenderness; these are classic signs of peritoneal inflammation."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnostic paracentesis is the single most important test; results guide both diagnosis and treatment decisions.",
+   "b": [
+    "Ascitic fluid PMN count of 250 or more cells per microlitre confirms bacterial peritonitis regardless of Gram stain result.",
+    "Culture of ascitic fluid grown in blood-culture bottles increases yield; inoculate at the bedside before antibiotics start.",
+    "Ascitic albumin minus serum albumin above 11 g/L indicates exudate, suggesting secondary rather than spontaneous cause.",
+    "Ascitic fluid glucose below 2.8 mmol/L or LDH above serum upper limit suggests secondary bacterial peritonitis.",
+    "Blood tests: raised creatinine, low sodium, high bilirubin, and prolonged INR indicate hepatic decompensation and worse prognosis.",
+    "In tuberculous peritonitis, lymphocyte-predominant ascites with high adenosine deaminase supports the diagnosis when culture is unavailable."
+   ],
+   "t": [
+    {
+     "a": "Diagnostic paracentesis with PMN count",
+     "b": "Answers: Is there peritonitis? PMN 250 or more per microlitre confirms bacterial peritonitis."
+    },
+    {
+     "a": "Ascitic fluid culture (blood-culture bottles)",
+     "b": "Answers: Which organism? Positive culture guides targeted antibiotic therapy."
+    },
+    {
+     "a": "Serum-ascites albumin gradient (SAAG)",
+     "b": "Answers: Is portal hypertension the cause? SAAG 11 g/L or more indicates portal hypertensive ascites."
+    },
+    {
+     "a": "Ascitic fluid total protein",
+     "b": "Answers: Spontaneous or secondary? Low protein below 10 g/L favours SBP; high protein suggests secondary cause."
+    },
+    {
+     "a": "Ascitic LDH and glucose",
+     "b": "Answers: Secondary peritonitis? Glucose below 2.8 mmol/L or LDH above serum level suggests perforation."
+    },
+    {
+     "a": "Full blood count, urea, creatinine, electrolytes, CRP",
+     "b": "Answers: Severity and organ dysfunction? Leukocytosis, rising creatinine, and high CRP indicate sepsis severity."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Peritonitis must be distinguished from secondary (surgical) causes and from non-infectious peritoneal inflammation.",
+   "b": [
+    "Secondary bacterial peritonitis from perforated viscus: polymicrobial culture, very high ascitic LDH, free air on imaging.",
+    "Tuberculous peritonitis: lymphocyte-predominant ascites, high adenosine deaminase, night sweats, and weight loss.",
+    "Peritoneal carcinomatosis: bloody ascites, cytology positive for malignant cells, often primary ovarian or gastric cancer.",
+    "Pancreatitis: severe epigastric pain radiating to back, raised serum amylase and lipase, amylase-rich ascitic fluid.",
+    "Pelvic inflammatory disease: lower abdominal pain, cervical motion tenderness, vaginal discharge; consider in young women.",
+    "Acute gastroenteritis or malaria: diffuse pain without guarding or rebound; ascitic PMN count is normal."
+   ]
+  },
+  {
    "h": "Severity and staging",
-   "p": "Severity is graded by organ dysfunction and source control needs. The most common staging is the peritonitis severity score: mild (no organ failure), moderate (single organ failure), severe (multiple organ failures).",
+   "p": "Severity guides urgency of treatment and prognosis; organ failure defines the worst category.",
    "b": [
-    "Severe: septic shock, multi‑organ failure"
+    "Child-Pugh class reflects underlying liver severity; class C patients with SBP have highest mortality risk.",
+    "Serum creatinine above 21 mmol/L or rising during treatment indicates hepatorenal syndrome triggered by SBP.",
+    "Septic shock with hypotension requiring vasopressors defines severe SBP with circulatory failure and organ dysfunction.",
+    "Absence of improvement in fever, pain, or encephalopathy after 48 hours of antibiotics suggests complications.",
+    "Mild SBP: isolated fever or abdominal pain with no organ failure; severe SBP: shock or renal impairment.",
+    "MELD score incorporating creatinine, bilirubin, and INR predicts short-term mortality and guides transplant listing."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The leading causes differ by setting. In low‑resource hospitals, common etiologies include perforated appendicitis, typhoid perforation, and spontaneous bacterial peritonitis in cirrhosis. Tropical infections such as tuberculosis and schistosomiasis also contribute.",
+   "h": "Management, step by step",
+   "p": "Treatment combines prompt antibiotics, haemodynamic support, and prevention of recurrence; surgery is reserved for secondary causes.",
    "b": [
-    "Surgical complications (e.g., post‑operative leak)"
+    "Step 1: Start intravenous third-generation cephalosporin (e.g., cefotaxime) empirically after obtaining ascitic fluid cultures.",
+    "Step 2: Administer intravenous albumin on day one to reduce risk of hepatorenal syndrome and improve survival.",
+    "Step 3: Resuscitate with crystalloid fluids; insert nasogastric tube and urinary catheter if septic shock present.",
+    "Step 4: Review ascitic culture at 48 hours; narrow antibiotics to sensitivities if organism identified.",
+    "Step 5: If secondary peritonitis suspected (polymicrobial growth, high LDH), arrange urgent surgical laparotomy.",
+    "Step 6: After resolution, start long-term norfloxacin or trimethoprim-sulfamethoxazole as secondary prophylaxis against recurrence."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with sudden, diffuse abdominal pain, guarding, and signs of systemic infection. In SBP, pain may be less dramatic but fever and leukocytosis are common.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgical intervention is required for secondary peritonitis from perforated viscus, ischemia, or uncontrolled infection. Goal is source control and peritoneal lavage.",
    "b": [
-    "Leukocytosis, high CRP"
+    "Indications: perforated ulcer, ruptured appendix, bowel ischemia, traumatic gut injury, uncontrolled sepsis despite antibiotics",
+    "Options: emergency laparotomy, laparoscopy if expertise and patient stable, damage‑control surgery for shock",
+    "Main steps: midline incision, identify leak, resect non‑viable bowel, close perforation, thorough saline lavage, place drains",
+    "Structures at risk: inferior epigastric vessels during midline entry, ureters in retro‑peritoneal dissection, mesenteric vessels during bowel resection",
+    "Post‑op care: ICU monitoring, fluid resuscitation, broad‑spectrum antibiotics, analgesia, early ambulation, drain monitoring"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigation prioritizes rapid fluid analysis and imaging when available. In resource‑limited settings, bedside ultrasound and basic labs guide management.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Empiric antibiotics target gram‑negative rods, anaerobes, and streptococci; choice guided by local resistance patterns.",
    "b": [
-    "Plain abdominal X‑ray if CT unavailable"
+    "Third‑generation cephalosporin (e.g., cefotaxime) inhibits bacterial cell‑wall synthesis; renal excretion, half‑life ~1 h; watch for allergic reactions",
+    "Metronidazole disrupts DNA synthesis in anaerobes; hepatic metabolism, half‑life ~8 h; avoid in severe liver disease, monitor neuropathy",
+    "Gentamicin binds 30S ribosomal subunit, causing mis‑reading; renal excretion, half‑life ~2 h; monitor trough levels, avoid nephro‑ototoxicity",
+    "Piperacillin‑tazobactam provides extended gram‑negative and anaerobic coverage; renal excretion, half‑life ~1 h; contraindicated in severe penicillin allergy, watch for thrombocytopenia",
+    "Fluoroquinolones (e.g., ciprofloxacin) inhibit DNA gyrase; hepatic metabolism and renal excretion, half‑life ~4 h; avoid in tendon disease, monitor QT interval"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Red flags include hemodynamic instability, worsening abdominal distension, and signs of peritonitis that do not improve with initial resuscitation. Complications can be septic shock, organ failure, and death.",
+   "h": "Complications and red flags",
+   "p": "Failure to achieve source control or treat infection promptly leads to systemic deterioration and organ failure.",
    "b": [
-    "Multi‑organ failure"
+    "Persistent fever or rising white cell count after 48 h suggests inadequate source control or resistant organism",
+    "Development of hypotension, lactate >2 mmol/L, or oliguria indicates septic shock requiring vasopressors",
+    "New abdominal distension with absent bowel sounds suggests intra‑abdominal abscess or ongoing leak",
+    "Respiratory distress with PaO2/FiO2 <300 signals acute lung injury from sepsis",
+    "Renal failure with creatinine rise >0.3 mg/dL in 48 h denotes acute kidney injury",
+    "Coagulopathy with INR >1.5 or platelets <50 ×10⁹/L marks disseminated intravascular coagulation"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the source, provide supportive care, and start empiric broad‑spectrum antibiotics. Source control may require surgery or percutaneous drainage.",
+   "h": "Special groups",
+   "p": "Drug choice and surgical timing must be adapted for vulnerable populations while maintaining effective source control.",
    "b": [
-    "Early surgical consultation for perforation or obstruction"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Monitor clinical status, repeat fluid analysis if SBP, and prevent recurrence with prophylactic antibiotics in cirrhotics. Address underlying causes such as ulcer disease or malignancy.",
-   "b": [
-    "Vaccination against encapsulated organisms in immunocompromised"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Peritonitis can mimic acute appendicitis, pancreatitis, or ectopic pregnancy. Distinguishing features rely on imaging and fluid analysis.",
-   "b": [
-    "Ectopic pregnancy – positive pregnancy test, pelvic pain"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low PMN counts can occur in early SBP; normal lactate may be seen in compensated sepsis. Imaging may miss micro‑perforations.",
-   "b": [
-    "Plain X‑ray may miss small perforations"
+    "Pregnancy: avoid gentamicin if possible; use cefotaxime and metronidazole, monitor fetal heart rate",
+    "Breastfeeding: cefotaxime and metronidazole are compatible; avoid fluoroquinolones due to limited data",
+    "Newborns/children: weight‑based dosing of cefotaxime and metronidazole; avoid nephrotoxic agents if renal function immature",
+    "Older people: reduced renal clearance; adjust gentamicin dose, monitor for delirium and falls",
+    "Kidney disease: reduce or omit gentamicin; use cefotaxime with dose adjustment, monitor creatinine",
+    "Liver disease: avoid metronidazole if Child‑Pugh C; use cefotaxime, monitor bilirubin and transaminases",
+    "HIV: higher risk of opportunistic peritonitis; ensure CD4 count, consider prophylactic TMP‑SMX, monitor drug‑drug interactions with antiretrovirals"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Hypotension or shock",
-  "Rapidly worsening abdominal pain",
-  "Failure to improve after 24h of antibiotics",
-  "New organ dysfunction"
+  "Sudden severe abdominal pain with rigidity",
+  "Hypotension (systolic <90 mmHg) or shock signs",
+  "Rapidly rising respiratory rate (>30/min)",
+  "Altered mental status or decreased urine output",
+  "Fever >38°C with worsening abdominal signs"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of peritonitis in cirrhotics?",
-   "a": "Spontaneous bacterial peritonitis, usually due to gut translocation of gram‑negative bacteria."
+   "q": "What fluid analysis threshold confirms spontaneous bacterial peritonitis?",
+   "a": "Polymorphonuclear count greater than 250 cells/µL in ascitic fluid."
   },
   {
-   "q": "Why is metronidazole added to the empiric regimen?",
-   "a": "It covers anaerobes that are common in perforated viscus and intra‑abdominal infections."
+   "q": "Which organisms are most common in spontaneous bacterial peritonitis?",
+   "a": "Gram‑negative enteric bacilli, especially Escherichia coli, and Streptococcus species."
   },
   {
-   "q": "Can peritonitis be treated without surgery?",
-   "a": "Yes, if the source is SBP or a contained abscess; surgery is needed for perforation or uncontrolled bleeding."
+   "q": "Why are anaerobes less common in spontaneous bacterial peritonitis?",
+   "a": "Ascitic fluid is low in oxygen, but most infections arise from translocation of aerobic gut flora."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for spontaneous bacterial peritonitis and why ascitic fluid PMN >250 cells/µL is used.",
-  "Describe the initial resuscitation steps for a patient with peritonitis presenting in shock.",
-  "Outline the empiric antibiotic regimen for peritonitis in a low‑resource setting and justify each drug choice."
+  "What is the diagnostic fluid criterion for spontaneous bacterial peritonitis? — Ascitic fluid polymorphonuclear count greater than 250 cells/µL.",
+  "Which bedside sign suggests intra‑abdominal free fluid? — Shifting dullness: fluid moves to dependent flank, making it dull, while upper flank remains resonant.",
+  "How do you differentiate spontaneous bacterial peritonitis from tuberculous peritonitis on fluid cytology? — SBP shows neutrophil predominance; TB peritonitis shows lymphocyte predominance.",
+  "What initial resuscitation steps are required for a patient with suspected perforated peritonitis? — Give IV crystalloids, insert nasogastric tube, and urinary catheter; start broad‑spectrum antibiotics.",
+  "When should surgical consultation be obtained in peritonitis? — Immediately if there is perforation, obstruction, signs of strangulation, or failure to improve with medical therapy.",
+  "Why is albumin given after diagnosis of spontaneous bacterial peritonitis? — To reduce risk of renal impairment and improve survival in patients with serum creatinine >1 mg/dL or bilirubin >4 mg/dL.",
+  "Which antibiotic class is avoided in patients with severe penicillin allergy when treating SBP? — Cephalosporins are avoided; use a carbapenem or quinolone instead.",
+  "What is the significance of a positive peritoneal fluid culture in SBP? — Confirms bacterial etiology but treatment should not wait for results; start empiric therapy immediately.",
+  "How does the presence of ascites alter the clinical presentation of peritonitis? — Pain may be less localized; signs of peritoneal irritation can be subtle.",
+  "What vaccination is recommended for patients with cirrhosis to prevent peritonitis? — Vaccinate against encapsulated organisms: Streptococcus pneumoniae, Haemophilus influenzae type b, and Neisseria meningitidis.",
+  "What laboratory finding supports the diagnosis of peritonitis besides fluid analysis? — Elevated serum CRP and leukocytosis (>10 000/µL).",
+  "Why is early source control crucial in secondary bacterial peritonitis? — It prevents ongoing contamination, reduces sepsis risk, and improves survival."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man with cirrhosis and ascites presents with fever, abdominal pain and mild tenderness. Paracentesis shows 320 polymorphonuclear cells/µL and no organisms on Gram stain. Which is the most appropriate next step?",
+   "o": [
+    "Start oral ciprofloxacin",
+    "Start intravenous cefotaxime",
+    "Observe and repeat paracentesis in 48 h",
+    "Begin anti‑tuberculous therapy",
+    "Refer for emergency laparotomy"
+   ],
+   "a": 1,
+   "e": "SBP is diagnosed by PMN >250 cells/µL; first‑line therapy is IV third‑generation cephalosporin (e.g., cefotaxime). Oral fluoroquinolones are less reliable; observation is unsafe; TB therapy is for lymphocytic fluid; surgery is for perforation."
+  },
+  {
+   "q": "A 30‑year‑old woman with a perforated duodenal ulcer develops diffuse abdominal rigidity, absent bowel sounds and a fever of 38.5 °C. Which finding on plain abdominal X‑ray best supports the diagnosis of generalized peritonitis in a low‑resource setting?",
+   "o": [
+    "Free subdiaphragmatic air on upright chest film",
+    "Multiple air‑fluid levels in the small bowel",
+    "Calcified gallstones in the right upper quadrant",
+    "Enlarged cardiac silhouette",
+    "Widened mediastinum"
+   ],
+   "a": 0,
+   "e": "Free air under the diaphragm indicates perforation leading to secondary peritonitis. Air‑fluid levels suggest obstruction; other options are unrelated."
+  },
+  {
+   "q": "In a patient with tuberculous peritonitis, the ascitic fluid analysis most commonly shows which cellular pattern?",
+   "o": [
+    "Polymorphonuclear count >250 cells/µL",
+    "Lymphocyte predominance",
+    "Eosinophil predominance",
+    "Predominant red blood cells",
+    "Absence of cells"
+   ],
+   "a": 1,
+   "e": "TB peritonitis typically yields lymphocyte‑rich fluid. High PMN suggests bacterial peritonitis; eosinophils are seen in parasitic disease; RBCs indicate hemorrhage."
+  },
+  {
+   "q": "A 60‑year‑old postoperative patient develops sudden severe abdominal pain, tachycardia 115/min, hypotension 90/60 mmHg and a rigid abdomen. Which bedside maneuver helps confirm free intraperitoneal fluid in this unstable patient?",
+   "o": [
+    "Percussion of shifting dullness",
+    "Auscultation for bowel sounds",
+    "Palpation for rebound tenderness",
+    "Fluid wave test",
+    "Observation of urine output"
+   ],
+   "a": 2,
+   "e": "Rebound tenderness indicates peritoneal irritation and is quickly assessable at bedside. Shifting dullness and fluid wave need patient repositioning, unsuitable for unstable patients."
+  },
+  {
+   "q": "Which of the following organisms is most frequently isolated from spontaneous bacterial peritonitis in cirrhotic patients in East Africa?",
+   "o": [
+    "Escherichia coli",
+    "Streptococcus pneumoniae",
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Enterococcus faecalis"
+   ],
+   "a": 0,
+   "e": "Gram‑negative enteric bacilli, especially E. coli, are the commonest cause of SBP. Streptococcus pneumoniae is more typical of infections in splenectomy; others are less frequent."
+  },
+  {
+   "q": "A child with peritoneal dialysis presents with abdominal pain, fever and cloudy dialysate. The dialysate white cell count is 600 cells/µL, 85% polymorphonuclear. Which is the most appropriate initial management?",
+   "o": [
+    "Increase dialysate dwell time",
+    "Start intraperitoneal vancomycin alone",
+    "Start intraperitoneal cefazolin and amikacin",
+    "Switch to hemodialysis immediately",
+    "Administer oral metronidazole"
+   ],
+   "a": 2,
+   "e": "Peritonitis in peritoneal dialysis is treated empirically with intraperitoneal cefazolin (covers Gram‑positive) plus amikacin (covers Gram‑negative). Vancomycin alone misses Gram‑negatives; other options are ineffective."
+  },
+  {
+   "q": "A 30‑year‑old woman with perforated appendicitis develops diffuse abdominal guarding 12 h after surgery. Which finding most strongly suggests ongoing peritoneal infection requiring re‑exploration?",
+   "o": [
+    "Persistent fever >38 °C",
+    "Leukocyte count 14 × 10⁹/L",
+    "Increasing abdominal girth with tense abdomen",
+    "Elevated serum lactate 2.5 mmol/L",
+    "New onset oliguria"
+   ],
+   "a": 2,
+   "e": "Tense, distended abdomen indicates accumulating fluid or pus and often mandates re‑exploration. Fever and leukocytosis are non‑specific; lactate rise may be early; oliguria suggests hypoperfusion but not directly peritoneal."
+  },
+  {
+   "q": "In a patient with tuberculous peritonitis, which cell type predominates in ascitic fluid analysis?",
+   "o": [
+    "Neutrophils",
+    "Eosinophils",
+    "Lymphocytes",
+    "Basophils",
+    "Monocytes"
+   ],
+   "a": 2,
+   "e": "Lymphocyte‑predominant ascites is characteristic of tuberculous peritonitis. Neutrophils dominate bacterial peritonitis; eosinophils and basophils are rare; monocytes are not a defining feature."
+  },
+  {
+   "q": "A 60‑year‑old HIV‑positive man with low CD4 count presents with acute peritonitis after a perforated duodenal ulcer. Which prophylactic vaccine is most important before discharge?",
+   "o": [
+    "Pneumococcal polysaccharide vaccine",
+    "Influenza vaccine",
+    "Hepatitis B vaccine",
+    "Meningococcal conjugate vaccine",
+    "Varicella vaccine"
+   ],
+   "a": 0,
+   "e": "Encapsulated organisms cause severe infections in cirrhosis and HIV; pneumococcal vaccine reduces risk. Influenza is seasonal; hepatitis B prevents liver disease; meningococcal and varicella are less relevant."
+  },
+  {
+   "q": "A child in a low‑resource hospital presents with generalized peritonitis after a traumatic bowel perforation. Which bedside investigation is most useful when CT is unavailable?",
+   "o": [
+    "Abdominal ultrasound showing free fluid",
+    "Plain upright chest X‑ray for free air",
+    "Serum amylase level",
+    "Urine dipstick for leukocytes",
+    "Electrocardiogram"
+   ],
+   "a": 1,
+   "e": "Upright chest X‑ray readily shows free intraperitoneal air under the diaphragm, confirming perforation. Ultrasound detects fluid but not air; amylase, urine dipstick, ECG are unrelated."
+  },
+  {
+   "q": "After successful treatment of spontaneous bacterial peritonitis, which strategy best reduces recurrence risk?",
+   "o": [
+    "Long‑term prophylactic norfloxacin daily",
+    "Monthly therapeutic paracentesis",
+    "High‑dose vitamin C supplementation",
+    "Weekly albumin infusions",
+    "Routine colonoscopy"
+   ],
+   "a": 0,
+   "e": "Continuous low‑dose norfloxacin prophylaxis lowers SBP recurrence. Therapeutic paracentesis treats ascites but not infection; vitamin C, albumin, colonoscopy have no proven preventive effect."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What peritoneal fluid analysis result is diagnostic for spontaneous bacterial peritonitis?",
+   "marks": 5,
+   "answer": "A polymorphonuclear leukocyte count greater than 250 cells per microlitre in ascitic fluid is diagnostic for spontaneous bacterial peritonitis."
+  },
+  {
+   "q": "List three common precipitating causes of secondary bacterial peritonitis in low‑resource settings.",
+   "marks": 5,
+   "answer": "Perforated peptic ulcer, ruptured appendix, and postoperative anastomotic leak are frequent causes of secondary bacterial peritonitis."
+  },
+  {
+   "q": "Describe two key clinical signs that suggest peritoneal irritation in a patient with ascites.",
+   "marks": 5,
+   "answer": "Guarding of the abdomen and rebound tenderness on palpation indicate peritoneal irritation in ascitic patients."
+  },
+  {
+   "q": "What preventive measure reduces the incidence of spontaneous bacterial peritonitis in cirrhotic patients?",
+   "marks": 5,
+   "answer": "Primary prophylaxis with oral antibiotics (e.g., quinolone) after a prior SBP episode or in patients with ascitic protein less than 150 mg/dL lowers recurrence."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the pathophysiology, clinical presentation, diagnostic work‑up and initial management of spontaneous bacterial peritonitis in a cirrhotic patient.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Portal hypertension leads to ascites; bacterial translocation from gut lumen across a compromised intestinal barrier enters the fluid. Impaired opsonisation and complement deficiency in cirrhosis favour bacterial growth, most often Gram‑negative aerobes and anaerobes. **Clinical presentation (5 marks)** Patients may have vague abdominal discomfort, low‑grade fever, or altered mental status. On exam there is diffuse tenderness, guarding, or rebound; signs of chronic liver disease (jaundice, spider naevi) are present. Absence of overt peritoneal signs does not exclude SBP. **Diagnostic work‑up (5 marks)** Perform diagnostic paracentesis within 1 hour of presentation. Send fluid for cell count, Gram stain, culture, and albumin. A polymorphonuclear count greater than 250 cells/µL confirms SBP. Serum‑ascites albumin gradient helps differentiate portal hypertension‑related ascites. Baseline labs: full blood count, renal function, electrolytes, coagulation profile. **Initial management (5 marks)** Resuscitate with intravenous crystalloids, insert nasogastric tube if vomiting, and urinary catheter for output monitoring. Start empiric third‑generation cephalosporin (e.g., cefotaxime) promptly. Give albumin 1.5 g/kg on day 1 and 1 g/kg on day 3 to reduce renal failure risk. Monitor renal function, mental status, and repeat paracentesis if no clinical improvement after 48 hours. Arrange early hepatology follow‑up and consider secondary prophylaxis."
+  },
+  {
+   "q": "Discuss the differences between spontaneous bacterial peritonitis and secondary bacterial peritonitis, including causes, fluid analysis, and management priorities in a low‑resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Spontaneous bacterial peritonitis occurs in cirrhotic patients with ascites without an intra‑abdominal source; common organisms are Gram‑negative bacilli and anaerobes. Secondary bacterial peritonitis follows a perforated viscus, intra‑abdominal infection, or postoperative leak, and often involves mixed aerobic‑anaerobic flora. **Pathophysiology (3 marks)** SBP results from bacterial translocation across a compromised gut wall and impaired immune opsonisation. Secondary peritonitis is a direct contamination of the peritoneal cavity by gastrointestinal contents. **Fluid analysis (5 marks)** In SBP, polymorphonuclear count >250 cells/µL, low protein, and usually a single organism on culture. In secondary peritonitis, polymorphonuclear count >250 cells/µL plus at least two of: ascitic fluid total protein >1 g/dL, lactate dehydrogenase > upper limit of serum, or glucose <50 mg/dL, and polymicrobial growth. **Clinical presentation (3 marks)** SBP may present with subtle systemic signs; peritoneal signs can be absent. Secondary peritonitis typically shows acute severe pain, guarding, rebound, and signs of sepsis. **Management priorities (5 marks)** Both require urgent fluid resuscitation and broad‑spectrum antibiotics. SBP is treated with a third‑generation cephalosporin and albumin; surgery is not indicated. Secondary peritonitis mandates early surgical consultation for source control (laparotomy or percutaneous drainage) in addition to antibiotics. In low‑resource settings, use available imaging (plain X‑ray) to detect free air and prioritize operative intervention when perforation is suspected."
+  }
  ],
  "related": [
-  "Spontaneous bacterial peritonitis",
-  "Perforated viscus",
-  "Sepsis",
-  "Abdominal sepsis",
-  "Peritoneal dialysis complications"
+  "Cirrhosis and ascites management",
+  "Acute abdomen differential diagnosis",
+  "Septic shock guidelines",
+  "Peritoneal dialysis-associated peritonitis",
+  "Tuberculous peritonitis",
+  "Intra‑abdominal abscess"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic abdominal exam allow rapid differentiation of primary peritonitis from secondary causes and guide urgent source control.",
-    "b": [
-     "Onset: sudden vs. gradual; time since perforating event or surgery",
-     "Associated symptoms: fever, vomiting, diarrhoea, urinary symptoms, recent travel, TB exposure",
-     "Risk factors: cirrhosis, ascites, HIV, recent abdominal instrumentation, pregnancy",
-     "Medication history: NSAIDs, steroids, chemotherapy, herbal remedies",
-     "Past abdominal surgery or trauma",
-     "Alcohol use and malnutrition status"
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Looks for distension, surgical scars, visible peristalsis; a tense, shiny abdomen suggests peritonitis but cannot determine source"
-     },
-     {
-      "a": "Auscultation",
-      "b": "Absent or hypoactive bowel sounds support ileus; hyperactive sounds may be early peritonitis but are not specific"
-     },
-     {
-      "a": "Percussion – tympany and dullness",
-      "b": "Generalized tympany with localized dullness over a perforation site; percussion cannot differentiate bacterial from chemical peritonitis"
-     },
-     {
-      "a": "Palpation – guarding and rigidity",
-      "b": "Voluntary guarding = pain‑induced muscle tension; involuntary rigidity = peritoneal irritation; both indicate peritonitis but not etiology"
-     },
-     {
-      "a": "Rebound tenderness (Blumberg sign)",
-      "b": "Pain on release of pressure confirms peritoneal irritation; a negative test does not exclude deep or retro‑peritoneal infection"
-     },
-     {
-      "a": "Percussion tenderness (Murphy’s, McBurney’s)",
-      "b": "Localizes organ‑specific inflammation; a positive McBurney’s points to appendicitis, not primary peritonitis"
-     },
-     {
-      "a": "Fluid thrill and shifting dullness",
-      "b": "Detect ascites; a positive test indicates fluid but cannot tell if it is transudate, exudate, or infected"
-     },
-     {
-      "a": "Rectal/ pelvic exam",
-      "b": "May reveal tenderness, masses or blood; cannot diagnose peritonitis but helps rule out gynecologic mimics"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Prioritise rapid bedside tests, then use laboratory and imaging to confirm diagnosis, assess severity and guide source control, with alternatives when resources are limited.",
-    "b": [
-     "Diagnostic paracentesis if ascites present – PMN ≥250 cells/µL confirms SBP; culture guides antibiotics",
-     "Serum lactate – >2 mmol/L suggests tissue hypoperfusion; rising levels signal worsening sepsis",
-     "Full blood count – leukocytosis >12 ×10⁹/L supports infection; left shift adds weight",
-     "Renal panel – rising creatinine signals organ dysfunction",
-     "Arterial blood gas – metabolic acidosis with low bicarbonate (<22 mmol/L) indicates severity"
-    ],
-    "t": [
-     {
-      "a": "Paracentesis fluid analysis",
-      "b": "Answers: Is there infection? PMN ≥250 cells/µL = SBP; Gram stain & culture guide therapy; albumin level helps calculate SAAG"
-     },
-     {
-      "a": "Serum‑ascites albumin gradient (SAAG)",
-      "b": "Answers: Portal‑hypertension vs. other causes; SAAG ≥1.1 g/dL = portal hypertension; low SAAG suggests infection, TB or malignancy"
-     },
-     {
-      "a": "Blood cultures (2 sets)",
-      "b": "Answers: Identify causative organism; positive result directs targeted antibiotics; negative does not exclude infection"
-     },
-     {
-      "a": "Plain abdominal X‑ray",
-      "b": "Answers: Free air (Rigler sign) → perforation; dilated loops → obstruction; may miss small perforations"
-     },
-     {
-      "a": "Focused ultrasound (FAST)",
-      "b": "Answers: Detect free fluid, organ injury; bedside and radiation‑free; cannot reliably locate small perforations"
-     },
-     {
-      "a": "CT abdomen/pelvis (if available)",
-      "b": "Answers: Precise source (perforation, abscess, ischemia); contrast enhances detection; unavailable → rely on clinical + X‑ray"
-     },
-     {
-      "a": "Serum lactate",
-      "b": "Answers: Perfusion status; >2 mmol/L = concern, repeat to trend; if unavailable use capillary refill and mental status"
-     },
-     {
-      "a": "ABG with electrolytes",
-      "b": "Answers: Acid‑base disturbance; metabolic acidosis with low bicarbonate (<22 mmol/L) indicates severity; calculate anion gap = Na – (Cl + HCO3); normal gap 8‑16 mmol/L"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates source (primary vs secondary), physiologic derangement and need for urgent source control.",
-    "b": [
-     "Primary peritonitis (spontaneous) – ascites present, no perforation, common in cirrhosis",
-     "Secondary peritonitis – perforated viscus, postoperative leak, trauma, or intra‑abdominal infection",
-     "Sepsis‑3 definition: infection + SOFA increase ≥2 points; septic shock = persisting MAP <65 mmHg after fluid resuscitation",
-     "Peritonitis severity grading (low, moderate, high) based on organ dysfunction: low – no organ failure; moderate – one organ failure; high – ≥2 organ failures or shock",
-     "Source‑control urgency: immediate (perforation), early (abscess needing drainage), delayed (conservative management)"
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several acute abdominal entities mimic peritonitis; careful history, targeted exam and selective imaging separate them.",
-    "b": [
-     "Acute appendicitis – right lower quadrant pain, McBurney’s tenderness, often no generalized guarding",
-     "Acute pancreatitis – epigastric pain radiating to back, serum amylase/lipase >3× ULN, no diffuse rigidity",
-     "Ectopic pregnancy – positive β‑hCG, pelvic pain, adnexal mass; peritoneal signs may be present after rupture",
-     "Tuberculous peritonitis – subacute onset, weight loss, low ascitic PMN (<250) but high lymphocytes, SAAG low",
-     "Ischemic bowel – severe pain out of proportion, lactate >2 mmol/L, CT shows pneumatosis"
-    ],
-    "t": [
-     {
-      "a": "Appendicitis vs peritonitis",
-      "b": "Localized McBurney’s tenderness, normal abdominal distension; CT or ultrasound shows inflamed appendix; peritonitis shows diffuse signs"
-     },
-     {
-      "a": "Pancreatitis vs peritonitis",
-      "b": "Elevated amylase/lipase, epigastric tenderness, often no guarding; imaging shows pancreatic inflammation; peritonitis lacks enzyme rise"
-     },
-     {
-      "a": "Ectopic pregnancy vs peritonitis",
-      "b": "Positive urine β‑hCG, pelvic ultrasound shows gestational sac outside uterus; peritonitis lacks pregnancy test positivity"
-     },
-     {
-      "a": "TB peritonitis vs SBP",
-      "b": "Ascitic fluid lymphocyte predominance, low PMN, high ADA; SBP has PMN ≥250 cells/µL, neutrophil predominance"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach saves lives. Begin with resuscitation, secure the source, then provide targeted antimicrobial therapy while monitoring for deterioration.",
-    "b": [
-     "1. Immediate ABCs – give high‑flow oxygen, secure airway if needed, and start large‑bore IV fluids (crystalloid) to restore perfusion.",
-     "2. Obtain blood cultures, ascitic fluid (if present) and any accessible pus before antibiotics, but do not delay therapy >1 hour.",
-     "3. Empiric broad‑spectrum antibiotics: a third‑generation cephalosporin plus metronidazole for gram‑negative and anaerobic coverage; consider carbapenem if ESBL risk.",
-     "4. Source control – urgent surgical consultation for perforation, abscess drainage, or percutaneous catheter placement; in SBP treat medically with antibiotics alone.",
-     "5. Ongoing monitoring – vitals, urine output, lactate, mental status, and repeat labs every 4–6 h; watch for rising lactate or falling MAP.",
-     "6. Escalate to ICU or senior surgeon if shock persists, organ failure develops, or source control cannot be achieved within 6 h.",
-     "7. Avoid aminoglycosides as sole therapy (nephrotoxicity, poor peritoneal penetration) and avoid prolonged monotherapy with narrow‑spectrum agents."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Antibiotics and supportive drugs have predictable adverse profiles; early recognition prevents worsening sepsis or organ injury.",
-    "b": [
-     "Cephalosporins – may cause allergic rash or C. difficile colitis; stop if severe rash, start oral vancomycin if diarrhea develops.",
-     "Metronidazole – can produce peripheral neuropathy with prolonged use; assess for tingling and switch to clindamycin if neuropathy appears.",
-     "Carbapenems – risk of seizures in renal failure; monitor mental status and adjust dose if creatinine rises.",
-     "Fluids – rapid crystalloid can cause pulmonary edema in heart failure; watch lung fields and limit to 30 mL/kg bolus if signs of overload.",
-     "Vasopressors (norepinephrine) – may cause peripheral ischemia; check limb perfusion every hour and consider vasopressin adjunct if high doses needed."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Peritonitis can rapidly progress to life‑threatening states; early detection of complications triggers higher‑level care.",
-    "b": [
-     "Septic shock – MAP <65 mmHg despite fluids; start norepinephrine and consider ICU transfer.",
-     "Acute kidney injury – rise in creatinine >0.3 mg/dL or urine <0.5 mL/kg/h; begin renal‑protective measures and nephrology consult.",
-     "Abdominal compartment syndrome – intra‑abdominal pressure >20 mmHg with organ dysfunction; urgent decompressive laparotomy.",
-     "Fungal peritonitis – persistent fever after 48 h of antibiotics; add echinocandin if Candida suspected.",
-     "Multidrug‑resistant infection – no clinical improvement after 72 h; obtain repeat cultures and broaden coverage per local antibiogram."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV – lower CD4 may blunt fever; opportunistic pathogens (Mycobacterium, fungi) require broader coverage.",
-     "TB peritonitis – presents with sub‑acute ascites, high protein; consider anti‑TB regimen if granulomas on fluid cytology.",
-     "Malnutrition – hypoalbuminemia lowers oncotic pressure, exaggerates ascites; give albumin 1 g/kg after large‑volume paracentesis.",
-     "Pregnancy – avoid teratogenic drugs (fluoroquinolones); use beta‑lactam + metronidazole, monitor fetal heart rate.",
-     "Diabetes – hyperglycemia worsens infection; insulin infusion to keep glucose 140‑180 mg/dL.",
-     "Alcoholic liver disease – risk of SBP; give prophylactic norfloxacin after first episode.",
-     "Renal failure – avoid nephrotoxic agents, dose‑adjust antibiotics, give albumin with cefotaxime if SBP.",
-     "Extreme ages – neonates need ampicillin + gentamicin; elderly have reduced physiologic reserve, lower threshold for ICU."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring care to the patient’s context maximises outcomes, especially where resources are limited.",
-    "b": [
-     "Children – use weight‑based dosing, prefer ampicillin + gentamicin for SBP, consider early laparoscopy for perforated appendicitis.",
-     "Pregnancy – prioritize maternal survival; beta‑lactam + metronidazole is safe, avoid radiographs unless essential.",
-     "Elderly – start fluids slower to avoid overload, monitor delirium, consider frailty when deciding on surgery.",
-     "People with HIV – screen for CMV, fungal pathogens; add fluconazole if CD4 <100 cells/µL and Candida risk."
-    ]
-   }
-  ],
-  "facts": [
-   "Peritonitis: acute inflammation of peritoneum, usually bacterial, requiring source control.",
-   "Spontaneous bacterial peritonitis (SBP) diagnosis: ascitic fluid polymorphonuclear leukocytes ≥250 cells/µL.",
-   "Serum‑ascites albumin gradient (SAAG) ≥1.1 g/dL indicates portal hypertension; <1.1 g/dL suggests peritoneal infection or malignancy.",
-   "Empiric antibiotics for community‑acquired peritonitis in low‑resource settings: ceftriaxone plus metronidazole.",
-   "Septic shock definition: MAP <65 mmHg after fluid resuscitation, requiring vasopressors.",
-   "Normal anion gap: 8‑16 mmol/L; calculated as Na⁺ – (Cl⁻ + HCO₃⁻).",
-   "Peritoneal signs: guarding, rebound tenderness, rigidity; indicate irritation of parietal peritoneum.",
-   "Mortality rises sharply when organ dysfunction (renal, respiratory, hepatic) is present."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What are the diagnostic criteria for spontaneous bacterial peritonitis?",
-    "a": "Ascitic fluid polymorphonuclear leukocytes ≥250 cells/µL, or a positive culture with any cell count, in a patient with cirrhosis and no intra‑abdominal source.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Outline the initial resuscitation steps for a patient with peritonitis in septic shock.",
-    "a": "Secure airway, give high‑flow oxygen, obtain large‑bore IV access, give 30 mL/kg crystalloid bolus, start broad‑spectrum antibiotics within 1 hour, and monitor lactate.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Why is ceftriaxone plus metronidazole the preferred empiric regimen in low‑resource hospitals?",
-    "a": "Ceftriaxone covers Gram‑negative bacilli and streptococci; metronidazole adds anaerobic coverage common in gastrointestinal perforations.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What bedside sign distinguishes free intraperitoneal air from bowel gas on plain X‑ray?",
-    "a": "Rigler’s sign – visualization of both sides of the bowel wall indicating free air under the diaphragm."
-   },
-   {
-    "q": "How do you calculate the anion gap and why is it relevant in septic patients?",
-    "a": "Anion gap = Na⁺ – (Cl⁻ + HCO₃⁻); a gap >16 mmol/L suggests metabolic acidosis from lactate accumulation in sepsis."
-   },
-   {
-    "q": "A premature infant with Bell stage III NEC perforates. What limited‑surgery option avoids extensive laparotomy?",
-    "a": "Percutaneous peritoneal drainage under ultrasound guidance, providing temporary source control until the infant stabilises.",
-    "past": true
-   },
-   {
-    "q": "Which incision‑related complication is most common after a midline laparotomy for emergency peritonitis?",
-    "a": "Incisional wound infection due to contamination and poor tissue perfusion.",
-    "past": true
-   },
-   {
-    "q": "What surgical classification best describes emergency faecal peritonitis from a perforated sigmoid diverticulum?",
-    "a": "Contaminated (Class III) operative field – gross spillage of enteric contents without gross pus.",
-    "past": true
-   },
-   {
-    "q": "Calculate the anion gap for a patient with Na 140, Cl 100, HCO₃ 16 mmol/L.",
-    "a": "Anion gap = 140 – (100 + 16) = 24 mmol/L, indicating high‑gap metabolic acidosis.",
-    "past": true
-   },
-   {
-    "q": "In a partial small‑bowel obstruction without peritonitis, what is the next management step after fluids and NG tube?",
-    "a": "Observe for resolution; if no improvement within 24‑48 h, consider contrast‑enhanced CT to rule out transition point.",
-    "past": true
-   },
-   {
-    "q": "Which systemic complication is most directly linked to severe peritonitis with gangrenous bowel in an infant?",
-    "a": "Septic shock with multi‑organ dysfunction, especially acute kidney injury.",
-    "past": true
-   },
-   {
-    "q": "What is the recommended management of an incidentally found Meckel’s diverticulum during surgery for unrelated peritonitis?",
-    "a": "Leave it alone unless it is >2 cm, has a palpable ectopic tissue, or shows inflammation; otherwise resection is not routinely indicated.",
-    "past": true
-   },
-   {
-    "q": "A neonate with bilious vomiting is unstable; why might an upper GI contrast study be deferred?",
-    "a": "Because the infant is in shock; immediate resuscitation and possible surgical exploration take precedence over imaging.",
-    "past": true
-   },
-   {
-    "q": "Discuss the clinical features, diagnosis, and management principles of SBP.",
-    "a": "Features: fever, abdominal pain, encephalopathy; diagnosis: ascitic PMN ≥250 cells/µL; management: cefotaxime (or ceftriaxone) for 5 days, albumin 1.5 g/kg day 1 and 1 g/kg day 3, treat precipitating factors.",
-    "past": true
-   },
-   {
-    "q": "What bedside examination steps confirm peritoneal irritation?",
-    "a": "Inspect for distension, auscultate for absent bowel sounds, percuss for tympany, palpate for guarding, perform rebound tenderness; positive signs indicate parietal peritoneal inflammation."
-   },
-   {
-    "q": "When CT is unavailable, which imaging modality helps identify perforation?",
-    "a": "Plain upright abdominal X‑ray showing free subdiaphragmatic air; lateral decubitus view increases sensitivity."
-   },
-   {
-    "q": "Why should fluoroquinolones be avoided as first‑line therapy for peritonitis in low‑resource settings?",
-    "a": "High resistance rates among Gram‑negative enteric organisms and risk of tendon toxicity; safer alternatives exist."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 55‑year‑old cirrhotic patient presents with fever and abdominal pain. Ascitic fluid analysis shows PMN 300 cells/µL, albumin 1.2 g/dL, serum albumin 3.5 g/dL. What is the next best step?",
-    "o": [
-     "Perform diagnostic laparoscopy",
-     "Obtain CT abdomen before antibiotics",
-     "Start cefotaxime and give albumin",
-     "Give oral metronidazole only"
-    ],
-    "a": 2,
-    "e": "PMN ≥250 confirms SBP; cefotaxime plus albumin is guideline‑based.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is NOT a typical peritoneal sign?",
-    "o": [
-     "Guarding",
-     "Rebound tenderness",
-     "Rigidity",
-     "Murphy’s sign"
-    ],
-    "a": 3,
-    "e": "Murphy’s sign relates to gallbladder inflammation, not peritonitis."
-   },
-   {
-    "q": "A patient with perforated appendicitis receives ceftriaxone + metronidazole. Which organism is this regimen primarily targeting?",
-    "o": [
-     "Enterococcus faecalis",
-     "Bacteroides fragilis",
-     "Pseudomonas aeruginosa",
-     "Staphylococcus aureus"
-    ],
-    "a": 1,
-    "e": "Metronidazole provides anaerobic coverage, especially Bacteroides species."
-   },
-   {
-    "q": "In a resource‑limited setting without CT, a patient with suspected perforated ulcer shows which plain film finding?",
-    "o": [
-     "Free air under diaphragm",
-     "Double bubble sign",
-     "Rigler’s sign only in supine view",
-     "Ground‑glass opacity"
-    ],
-    "a": 0,
-    "e": "Free subdiaphragmatic air on upright film indicates perforation."
-   },
-   {
-    "q": "Which of the following best describes a contaminated (Class III) surgical field?",
-    "o": [
-     "Clean – no entry into respiratory, alimentary, genital, or urinary tracts",
-     "Clean‑contaminated – controlled entry into those tracts",
-     "Dirty – existing infection or perforated viscera",
-     "Contaminated – gross spillage of gastrointestinal contents"
-    ],
-    "a": 3,
-    "e": "Class III involves gross spillage without established infection.",
-    "past": true
-   },
-   {
-    "q": "An infant with necrotising enterocolitis and perforation is unstable. Which bedside procedure offers temporary source control?",
-    "o": [
-     "Open laparotomy",
-     "Percutaneous peritoneal drainage",
-     "Endoscopic stenting",
-     "Nasogastric decompression only"
-    ],
-    "a": 1,
-    "e": "Percutaneous drainage is less invasive and can stabilise the infant.",
-    "past": true
-   },
-   {
-    "q": "Which laboratory abnormality most strongly predicts mortality in septic peritonitis?",
-    "o": [
-     "Elevated CRP",
-     "Leukocytosis >15 ×10⁹/L",
-     "Lactate >4 mmol/L",
-     "Low platelet count"
-    ],
-    "a": 2,
-    "e": "High lactate reflects tissue hypoperfusion and correlates with mortality."
-   },
-   {
-    "q": "A 70‑year‑old man after midline laparotomy for peritonitis develops a seroma. Which preventive measure is most effective?",
-    "o": [
-     "Meticulous fascial closure with retention sutures",
-     "Prophylactic antibiotics for 7 days",
-     "Routine subcutaneous drains",
-     "Early ambulation"
-    ],
-    "a": 0,
-    "e": "Strong fascial closure reduces wound complications; seroma is a superficial issue."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 38‑year‑old man with known alcoholic cirrhosis presents with fever, mild abdominal pain, and confusion. BP 95/60 mmHg, HR 112 bpm. Ascitic tap yields fluid: PMN 420 cells/µL, albumin 1.0 g/dL, total protein 1.2 g/dL.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Spontaneous bacterial peritonitis."
-     },
-     {
-      "q": "What immediate management should be started?",
-      "a": "Begin cefotaxime (or ceftriaxone) and give albumin 1.5 g/kg day 1 and 1 g/kg day 3."
-     },
-     {
-      "q": "Which bedside sign would you look for to assess peritoneal irritation?",
-      "a": "Rebound tenderness and guarding on palpation of the abdomen."
-     }
-    ]
-   },
-   {
-    "v": "A 2‑month‑old preterm infant (weight 2.2 kg) in NICU develops abdominal distension, feeding intolerance, and bloody stools. Ultrasound shows pneumoperitoneum. The infant is hypotensive and ventilated.",
-    "qs": [
-     {
-      "q": "What is the preferred initial surgical intervention?",
-      "a": "Percutaneous peritoneal drainage under sterile conditions."
-     },
-     {
-      "q": "Why is immediate open laparotomy not the first choice?",
-      "a": "The infant is hemodynamically unstable; extensive surgery carries high mortality."
-     },
-     {
-      "q": "Which systemic complication should be monitored closely after drainage?",
-      "a": "Septic shock with possible acute kidney injury."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing SAAG with total protein; SAAG determines portal hypertension, not infection.",
-   "Using potassium in the anion gap calculation, which overestimates the gap.",
-   "Starting metronidazole alone for SBP, missing Gram‑negative coverage.",
-   "Delaying antibiotics >1 hour after recognition of septic peritonitis.",
-   "Assuming a normal lactate rules out severe sepsis; lactate may be normal early.",
-   "Performing CT when a plain X‑ray would suffice in a low‑resource setting, wasting time.",
-   "Resecting an incidentally found Meckel’s diverticulum without indication, increasing operative risk.",
-   "Neglecting to give albumin in SBP, missing mortality benefit."
-  ],
-  "exam": [
-   "What are the diagnostic criteria for spontaneous bacterial peritonitis? — Ascitic fluid polymorphonuclear leukocytes ≥250 cells/µL, or a positive culture with any cell count, in a patient with cirrhosis and no intra‑abdominal source.",
-   "Outline the initial resuscitation steps for a patient with peritonitis in septic shock. — Secure airway, give high‑flow oxygen, obtain large‑bore IV access, give 30 mL/kg crystalloid bolus, start broad‑spectrum antibiotics within 1 hour, and monitor lactate.",
-   "Why is ceftriaxone plus metronidazole the preferred empiric regimen in low‑resource hospitals? — Ceftriaxone covers Gram‑negative bacilli and streptococci; metronidazole adds anaerobic coverage common in gastrointestinal perforations.",
-   "What bedside sign distinguishes free intraperitoneal air from bowel gas on plain X‑ray? — Rigler’s sign – visualization of both sides of the bowel wall indicating free air under the diaphragm.",
-   "How do you calculate the anion gap and why is it relevant in septic patients? — Anion gap = Na⁺ – (Cl⁻ + HCO₃⁻); a gap >16 mmol/L suggests metabolic acidosis from lactate accumulation in sepsis.",
-   "A premature infant with Bell stage III NEC perforates. What limited‑surgery option avoids extensive laparotomy? — Percutaneous peritoneal drainage under ultrasound guidance, providing temporary source control until the infant stabilises.",
-   "Which incision‑related complication is most common after a midline laparotomy for emergency peritonitis? — Incisional wound infection due to contamination and poor tissue perfusion.",
-   "What surgical classification best describes emergency faecal peritonitis from a perforated sigmoid diverticulum? — Contaminated (Class III) operative field – gross spillage of enteric contents without gross pus.",
-   "Calculate the anion gap for a patient with Na 140, Cl 100, HCO₃ 16 mmol/L. — Anion gap = 140 – (100 + 16) = 24 mmol/L, indicating high‑gap metabolic acidosis.",
-   "In a partial small‑bowel obstruction without peritonitis, what is the next management step after fluids and NG tube? — Observe for resolution; if no improvement within 24‑48 h, consider contrast‑enhanced CT to rule out transition point.",
-   "Which systemic complication is most directly linked to severe peritonitis with gangrenous bowel in an infant? — Septic shock with multi‑organ dysfunction, especially acute kidney injury.",
-   "What is the recommended management of an incidentally found Meckel’s diverticulum during surgery for unrelated peritonitis? — Leave it alone unless it is >2 cm, has a palpable ectopic tissue, or shows inflammation; otherwise resection is not routinely indicated.",
-   "A neonate with bilious vomiting is unstable; why might an upper GI contrast study be deferred? — Because the infant is in shock; immediate resuscitation and possible surgical exploration take precedence over imaging.",
-   "Discuss the clinical features, diagnosis, and management principles of SBP. — Features: fever, abdominal pain, encephalopathy; diagnosis: ascitic PMN ≥250 cells/µL; management: cefotaxime (or ceftriaxone) for 5 days, albumin 1.5 g/kg day 1 and 1 g/kg day 3, treat precipitating factors."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-05",
-  "checked": "2026-11-05"
- }
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

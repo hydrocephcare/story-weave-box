@@ -1,580 +1,413 @@
 {
  "medical": true,
- "summary": "Hypersensitivity refers to exaggerated or inappropriate immune responses that cause tissue damage and disease. These reactions are classified into four main types (I-IV) based on the immune mechanism and timing. Understanding the specific type helps guide diagnosis and management to prevent severe outcomes.",
+ "clinicalScope": "Hypersensitivity reactions in patients of all ages, with emphasis on low‑resource settings",
+ "title": "Hypersensitivity Reactions",
+ "subject": "Pathology",
+ "summary": "Hypersensitivity is an exaggerated immune response that damages host tissue. It is classified into four types (I‑IV) based on the immune mechanisms and timing of the reaction.",
  "aka": [
-  "Allergy",
-  "Immune Hypersensitivity Reaction"
+  "Allergic reaction",
+  "Immune hypersensitivity"
+ ],
+ "glance": [
+  {
+   "a": "Types",
+   "b": "I, II, III, IV based on immune mechanism"
+  },
+  {
+   "a": "Immediate",
+   "b": "Type I occurs within minutes, mediated by IgE"
+  },
+  {
+   "a": "Delayed",
+   "b": "Type IV peaks 48‑72 h, T‑cell mediated"
+  },
+  {
+   "a": "Key test",
+   "b": "Skin prick for IgE, patch test for Type IV"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hypersensitivity reactions are detrimental immune responses to otherwise harmless antigens, leading to tissue injury and disease. They are classified by the Gell and Coombs system into four types, each with distinct immunological mechanisms and clinical presentations. Diagnosis involves identifying the specific type of reaction and the causative antigen.",
+   "h": "Definition and classification",
+   "p": "Hypersensitivity describes immune responses that cause tissue injury beyond that needed to eliminate the antigen.",
    "b": [
-    "Type I (Immediate/Anaphylactic): IgE-mediated, rapid onset (minutes). Mast cell and basophil degranulation releases mediators like histamine.",
-    "Type II (Cytotoxic): IgG or IgM antibodies bind to cell surface antigens, leading to cell destruction via complement activation or antibody-dependent cellular cytotoxicity (ADCC).",
-    "Type III (Immune Complex): Soluble antigen-antibody complexes form in circulation, deposit in tissues, and activate complement, causing inflammation and tissue damage.",
-    "Type IV (Delayed-Type Hypersensitivity, DTH): T-cell mediated, typically manifesting 24-72 hours after antigen exposure. Involves sensitized T lymphocytes releasing cytokines."
+    "Four types defined by Gell and Coombs, each with distinct immunologic pathways",
+    "Type I: IgE‑mediated mast‑cell degranulation, causing urticaria, anaphylaxis",
+    "Type II: Antibody‑dependent cytotoxicity, seen in hemolytic anemia, Goodpasture syndrome",
+    "Type III: Immune‑complex deposition, produces serum sickness, hypersensitivity pneumonitis",
+    "Type IV: Cell‑mediated delayed reaction, causes contact dermatitis, tuberculin skin test"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of hypersensitivity reactions ranges from mild localized symptoms to life-threatening systemic responses. Staging is crucial for immediate management, especially for Type I reactions like anaphylaxis.",
+   "h": "Aetiology and risk factors",
+   "p": "Triggers are environmental, microbial, drug‑related or endogenous antigens that the host recognises as harmful.",
    "b": [
-    "Mild: Localized skin reactions (urticaria, pruritus), mild rhinitis or conjunctivitis.",
-    "Moderate: Widespread urticaria, angioedema, mild bronchospasm, gastrointestinal symptoms (nausea, vomiting).",
-    "Severe (Anaphylaxis): Rapidly progressing, life-threatening systemic reaction involving multiple organ systems. Characterized by airway compromise (stridor, dyspnea), circulatory shock (hypotension), and severe skin/mucosal changes.",
-    "Chronic: Persistent inflammation and tissue damage, as seen in chronic hypersensitivity pneumonitis leading to fibrosis."
+    "Inhaled allergens (dust mites, pollen) precipitate Type I asthma in atopic individuals",
+    "Certain drugs (penicillins, sulfonamides) provoke Type I urticaria or Type IV contact dermatitis",
+    "Occupational exposures (bird proteins, mould spores) cause Type III hypersensitivity pneumonitis",
+    "Autoantibodies generated after infection or malignancy lead to Type II cytotoxic reactions",
+    "Genetic predisposition (HLA‑DR alleles) increases risk of drug‑induced Type IV reactions"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes vary widely depending on the type of hypersensitivity, involving environmental, food, drug, and occupational exposures.",
+   "h": "Pathogenesis step by step",
+   "p": "Each type follows a characteristic cascade linking antigen exposure to clinical signs.",
    "b": [
-    "Type I: Pollen (e.g., goldenrod), dust mites, animal dander, insect venom, foods (e.g., milk in Heiner syndrome), drugs (e.g., penicillin). Often associated with atopy in childhood asthma, stimulated by IL-4 and IL-5.",
-    "Type II: Drug-induced hemolytic anemia (e.g., penicillin, quinidine), transfusion reactions, autoimmune hemolytic anemia, Rh incompatibility.",
-    "Type III: Serum sickness (e.g., animal antitoxins, some drugs), immune complex glomerulonephritis, Arthus reaction.",
-    "Type IV: Contact dermatitis (e.g., poison ivy, nickel), tuberculin skin test reaction, graft rejection, hypersensitivity pneumonitis (immune reaction to inhaled organic antigens like mouldy hay for farmer's lung, bird droppings for bird fancier's lung).",
-    "Occupational exposures for Type IV: Silica, asbestos, coal, certain drugs (amiodarone, methotrexate, nitrofurantoin, bleomycin), radiation."
+    "Type I: Allergen binds IgE on mast cells → cross‑linking → histamine release → wheal‑and‑flare, bronchospasm, hypotension",
+    "Type II: IgG/IgM bind cell surface antigen → complement activation → cell lysis → hemoglobinuria, renal impairment",
+    "Type III: Soluble antigen‑antibody complexes form → deposit in vessel walls → complement C3a/C5a attract neutrophils → fibrinoid necrosis, palpable purpura",
+    "Type IV: Sensitized T‑cells recognize antigen on skin → cytokine release → macrophage activation → erythema, vesiculation after 48 h",
+    "Laboratory correlation: Elevated serum tryptase after anaphylaxis indicates mast‑cell activation (Type I)"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical presentation is diverse, reflecting the specific immune mechanism and target tissues involved.",
+   "h": "Gross morphology",
+   "p": "Visible tissue changes reflect the underlying immune mechanism and timing of injury.",
    "b": [
-    "Type I: Rapid onset (minutes to hours) of urticaria, angioedema, pruritus, rhinitis, conjunctivitis, bronchospasm, abdominal pain, hypotension, or anaphylactic shock.",
-    "Type II: Hemolytic anemia (fatigue, pallor, jaundice), thrombocytopenia (purpura, bleeding), or neutropenia (infections). Symptoms depend on the affected cell type.",
-    "Type III: Manifests hours to days after exposure with fever, rash (urticarial or vasculitic), arthralgia, lymphadenopathy, and sometimes glomerulonephritis.",
-    "Type IV: Delayed onset (24-72 hours) with contact dermatitis (erythema, vesicles, pruritus), granulomas, or flu-like symptoms (fever, cough, dyspnea) in acute hypersensitivity pneumonitis. Chronic hypersensitivity pneumonitis can lead to progressive dyspnea and cough."
+    "Type I anaphylaxis: edematous mucosa, laryngeal swelling, no necrosis",
+    "Type II cytotoxic disease: hemorrhagic infarcts in kidney or lung, petechiae on skin",
+    "Type III immune‑complex disease: granular deposits visible as yellow‑brown plaques in vessels, palpable purpura",
+    "Type IV contact dermatitis: well‑demarcated erythematous plaques with vesicles, later crusting",
+    "Chronic exposure (e.g., hypersensitivity pneumonitis) may show firm, fibrotic lung nodules on gross exam"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm hypersensitivity, identify the specific type, and pinpoint the causative allergen or antigen. Availability of tests may vary in low-resource settings, necessitating reliance on clinical history and physical examination.",
+   "h": "Microscopic morphology",
+   "p": "Biopsy of hypersensitivity pneumonitis shows cellular infiltrates and granulomas caused by immune complex deposition. The pattern reflects a mixed type III/IV reaction.",
+   "b": [
+    "Lymphocytic alveolitis with >50% lymphocytes in bronchoalveolar lavage fluid indicates active disease",
+    "Non‑caseating granulomas are small, poorly formed, and located around bronchioles and alveolar walls",
+    "Interstitial edema and fibrin exudate appear early, producing a loose, ground‑glass appearance",
+    "Chronic lesions show interstitial fibrosis with collagen deposition and honey‑comb change",
+    "Bronchiolar wall thickening reflects chronic inflammation and peribronchiolar fibrosis"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients develop respiratory symptoms after repeated inhalation of organic antigens, often in occupational or domestic settings.",
+   "b": [
+    "Fever, chills, and malaise appear 4–8 hours after exposure, mimicking flu-like illness",
+    "Dry cough and dyspnea worsen with continued antigen contact, limiting activity",
+    "Chest tightness may be present but wheeze is uncommon",
+    "Physical exam reveals fine inspiratory crackles at lung bases in subacute phase",
+    "Weight loss and clubbing develop only in chronic fibrotic disease"
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis combines exposure history, functional testing, imaging, and bronchoalveolar lavage (BAL) findings.",
+   "b": [
+    "High‑resolution CT shows diffuse ground‑glass opacities and centrilobular nodules in acute phase",
+    "BAL lymphocytosis >30% supports hypersensitivity pneumonitis and excludes infection",
+    "Serum precipitating antibodies to the suspected antigen are supportive but not required",
+    "Pulmonary function tests reveal restrictive pattern with reduced diffusing capacity",
+    "Improvement after antigen avoidance confirms diagnosis"
+   ],
    "t": [
     {
-     "a": "Skin Prick Test (SPT)",
-     "b": "Does the patient have IgE antibodies to specific allergens? A wheal and flare reaction indicates Type I hypersensitivity to that allergen. If unavailable, careful history of exposure and reaction is critical."
+     "a": "HRCT chest",
+     "b": "What pattern is present? Ground‑glass opacities and centrilobular nodules suggest acute hypersensitivity pneumonitis"
     },
     {
-     "a": "Specific IgE Blood Test (RAST/ImmunoCAP)",
-     "b": "Are there circulating IgE antibodies to specific allergens? Elevated levels support Type I hypersensitivity. Useful when skin testing is contraindicated or unavailable."
+     "a": "BAL lymphocyte count",
+     "b": "What is the cellular profile? >30% lymphocytes indicates immune‑mediated alveolitis"
     },
     {
-     "a": "Patch Test",
-     "b": "Is there a delayed (Type IV) hypersensitivity reaction to a contact allergen? Erythema, papules, or vesicles at the site 48-72 hours after application indicate a positive reaction."
+     "a": "Serum precipitin test",
+     "b": "Does the patient have specific antibodies? Positive result supports exposure to relevant antigen"
     },
     {
-     "a": "Complete Blood Count (CBC) with Differential",
-     "b": "Are there signs of immune activation or cell destruction? Eosinophilia suggests Type I, II, or III. Anemia, thrombocytopenia, or neutropenia may suggest Type II. If unavailable, clinical signs of anemia or bleeding are important."
-    },
-    {
-     "a": "Serum Complement Levels (C3, C4)",
-     "b": "Is there complement consumption, suggesting immune complex (Type III) or cytotoxic (Type II) reactions? Decreased levels support these types."
-    },
-    {
-     "a": "Biopsy (e.g., skin, lung)",
-     "b": "What is the underlying tissue pathology? Histology can differentiate types (e.g., eosinophils in Type I, immune complex deposition in Type III, granulomas in Type IV). Essential for diagnosing conditions like hypersensitivity pneumonitis."
-    },
-    {
-     "a": "Allergen Challenge Test (Oral, Inhalation)",
-     "b": "Is a specific substance truly causing the reaction? Carefully controlled exposure under medical supervision can confirm hypersensitivity, especially for foods or drugs. Reserved for specific situations due to risk."
+     "a": "Spirometry",
+     "b": "What is the ventilatory defect? Reduced forced vital capacity and DLCO indicate restrictive physiology"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition of severe reactions is critical to prevent life-threatening complications and long-term organ damage.",
+   "h": "Grading and staging",
+   "p": "The American Thoracic Society classifies hypersensitivity pneumonitis into acute, subacute, and chronic stages, guiding management intensity.",
    "b": [
-    "Anaphylaxis: Rapid onset of airway obstruction (stridor, hoarseness), severe bronchospasm, hypotension, cardiovascular collapse. This is a medical emergency.",
-    "Angioedema of the airway: Swelling of the tongue, lips, or larynx, leading to respiratory compromise.",
-    "Organ damage: Acute kidney injury (Type III glomerulonephritis), lung fibrosis (chronic hypersensitivity pneumonitis), hemolytic crisis (Type II).",
-    "Shock: Profound hypotension and inadequate tissue perfusion, particularly in severe Type I reactions."
+    "Acute stage: hours‑days after exposure, symptoms reversible with antigen avoidance; treat with steroids if severe",
+    "Subacute stage: weeks‑months, persistent ground‑glass changes; steroids plus strict avoidance are indicated",
+    "Chronic stage: >6 months, fibrosis and honey‑comb on CT; antifibrotic therapy considered, steroids less effective",
+    "Stage determines need for immunosuppression versus supportive care",
+    "Early stage reversal improves prognosis; chronic fibrosis carries higher mortality"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on immediate life support for severe reactions, identifying and avoiding the trigger, and modulating the immune response.",
+   "h": "Complications and prognosis",
+   "p": "Hypersensitivity pneumonitis can progress from acute inflammation to chronic fibrosis, affecting long‑term lung function. Early removal of antigen improves outcome.",
    "b": [
-    "Emergency Management (Anaphylaxis): Administer epinephrine intramuscularly immediately. Secure airway, provide oxygen, intravenous fluids for hypotension. Antihistamines and corticosteroids are adjuncts.",
-    "Avoidance: Crucial for all types. Identify and eliminate exposure to the causative allergen/antigen. For Heiner syndrome, a milk-free diet is essential.",
-    "Antihistamines (e.g., H1 blockers like diphenhydramine, loratadine): Used for symptomatic relief of pruritus, urticaria, and rhinitis in Type I reactions. Chosen for efficacy and side effect profile.",
-    "Corticosteroids (e.g., prednisone, hydrocortisone): Reduce inflammation in Type I (severe), Type III, and Type IV reactions. Used systemically for severe cases or topically for localized reactions.",
-    "Immunosuppressants (e.g., methotrexate, azathioprine): May be used for chronic or severe Type III or Type IV reactions, such as severe hypersensitivity pneumonitis, when corticosteroids are insufficient or contraindicated.",
-    "Desensitization/Immunotherapy: Gradually introduce increasing doses of allergen to induce tolerance in selected Type I hypersensitivity cases (e.g., pollen, insect venom).",
-    "Supportive Care: Symptomatic treatment for rash, pain, fever. Monitor vital signs and organ function, especially in systemic reactions."
+    "Acute HP resolves within weeks if antigen avoidance; relapse common if exposure continues",
+    "Chronic HP leads to irreversible interstitial fibrosis, presenting with restrictive spirometry",
+    "Pulmonary hypertension may develop secondary to fibrotic remodeling",
+    "Increased risk of respiratory failure during acute exacerbations",
+    "Mortality rises when fibrosis exceeds 30 % of lung fields on HRCT"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term management involves patient education, monitoring, and strategies to prevent future reactions.",
+   "h": "Treatment principles",
+   "p": "The cornerstone is strict avoidance of the inciting antigen, supplemented by anti‑inflammatory therapy when needed.",
    "b": [
-    "Patient Education: Teach patients to recognize symptoms, avoid triggers, and use emergency medications (e.g., auto-injectable epinephrine).",
-    "Allergen Avoidance: Strict adherence to dietary restrictions (e.g., milk-free for Heiner syndrome), environmental controls (e.g., dust mite covers), or occupational safety measures.",
-    "Medical Alert Identification: Patients with severe allergies should wear medical alert bracelets or carry cards.",
-    "Regular Monitoring: For chronic conditions like hypersensitivity pneumonitis, regular pulmonary function tests and imaging are needed to monitor disease progression.",
-    "Pharmacological Prevention: Daily antihistamines for chronic allergic rhinitis, mast cell stabilizers (e.g., cromolyn) for some allergic conditions."
+    "Identify and eliminate exposure source; patient education essential in low‑resource settings",
+    "Taper steroids over 4–6 weeks based on clinical response and radiologic improvement",
+    "Consider steroid‑sparing agents (azathioprine) only in steroid‑dependent chronic HP",
+    "Supportive care: supplemental oxygen for hypoxaemia, pulmonary rehabilitation",
+    "Vaccinate against influenza and pneumococcus to prevent superimposed infections"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguishing hypersensitivity from other conditions with similar symptoms is vital for correct diagnosis and treatment.",
+   "h": "Clinical‑pathological correlations",
+   "p": "HP results from type III/IV immune reactions to inhaled organic antigens, producing characteristic histology and imaging patterns.",
    "b": [
-    "Autoimmune Diseases: Both involve immune system dysregulation, but autoimmune diseases target self-antigens, while hypersensitivity targets external antigens.",
-    "Infections: Viral exanthems or bacterial toxins can cause rashes and systemic symptoms mimicking hypersensitivity reactions.",
-    "Drug Side Effects (Non-Allergic): Many drugs cause adverse reactions not mediated by the immune system (e.g., nausea, diarrhea, direct histamine release from opioids).",
-    "NASH (Non-alcoholic steatohepatitis): Comes with insulin resistance, not hypersensitivity, despite some shared inflammatory pathways."
+    "Inhaled antigens form immune complexes (type III) causing alveolar wall inflammation",
+    "T‑cell mediated granulomatous response (type IV) leads to non‑caseating granulomas",
+    "Bronchoalveolar lavage shows lymphocytosis >30 % of cells, supporting diagnosis",
+    "High‑resolution CT shows ground‑glass opacities, centrilobular nodules, and mosaic attenuation",
+    "Biopsy reveals poorly formed granulomas, interstitial lymphocytic infiltrate, and occasional fibrosis",
+    "Lymphatic drainage impairment contributes to interstitial oedema and antigen presentation"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting diagnostic tests requires careful clinical correlation, as certain factors can lead to misleading results.",
+   "h": "Exam approach",
+   "p": "Focus on exposure history, characteristic imaging, and supportive laboratory findings to differentiate HP from other interstitial lung diseases.",
    "b": [
-    "False Negative Skin Prick Test: Can occur if patient is on antihistamines, has poor skin reactivity, or if allergen extract potency is low.",
-    "False Positive Skin Prick Test: Irritant reactions, dermographism, or cross-reactivity with unrelated allergens can cause false positives.",
-    "Specific IgE Blood Test: Elevated levels indicate sensitization but not necessarily clinical allergy; many sensitized individuals do not react clinically.",
-    "Patch Test Interpretation: Requires expertise to differentiate irritant reactions from true allergic contact dermatitis. Reading too early or too late can miss reactions.",
-    "Challenge Tests: Risk of severe reaction, requiring careful patient selection and expert supervision. Negative challenge does not always rule out a rare or unusual reaction."
-   ]
-  },
-  {
-   "h": "When to seek help",
-   "p": "Immediate medical attention is required for signs of a severe or rapidly worsening allergic reaction.",
-   "b": [
-    "Difficulty breathing, wheezing, or stridor.",
-    "Swelling of the face, lips, tongue, or throat.",
-    "Sudden widespread rash or hives.",
-    "Dizziness, lightheadedness, or fainting.",
-    "Rapid heart rate or a sudden drop in blood pressure.",
-    "Severe abdominal pain, vomiting, or diarrhea after exposure."
+    "Ask about occupational, hobby, or home exposures to mould, bird droppings, or farm dust",
+    "Listen for inspiratory crackles; note absence of wheeze distinguishes from asthma",
+    "Perform chest auscultation; shifting dullness is irrelevant—look for dry rales",
+    "Order HRCT; ground‑glass opacities with mosaic pattern suggest HP",
+    "Obtain BAL; lymphocyte count >30 % confirms immune‑mediated process",
+    "If HRCT and BAL inconclusive, consider surgical lung biopsy for granulomas"
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the main difference between allergy and hypersensitivity?",
-   "a": "Allergy is a common term for Type I hypersensitivity, specifically referring to IgE-mediated reactions. Hypersensitivity is a broader medical term encompassing all four types of exaggerated immune responses that cause tissue damage."
+   "q": "What are the four types of hypersensitivity reactions?",
+   "a": "Type I IgE‑mediated, Type II antibody‑mediated cytotoxic, Type III immune‑complex, Type IV delayed‑type cell‑mediated."
   },
   {
-   "q": "Can hypersensitivity reactions change over time?",
-   "a": "Yes, hypersensitivity reactions can evolve. For example, childhood allergies may resolve, or new sensitivities can develop with repeated exposure. Chronic exposure in Type IV reactions can lead to irreversible tissue damage like fibrosis."
+   "q": "Which hypersensitivity type causes immediate wheeze after milk ingestion in infants?",
+   "a": "Type I IgE‑mediated reaction, as seen in Heiner syndrome."
   },
   {
-   "q": "Is it possible to be allergic to multiple things?",
-   "a": "Yes, it is common for individuals to be sensitized to multiple allergens, especially in Type I hypersensitivity. This is often seen in atopic individuals who may have allergic rhinitis, asthma, and food allergies."
+   "q": "Why is co‑trimoxazole avoided in severe hypersensitivity reactions?",
+   "a": "It can precipitate or worsen severe cutaneous drug reactions such as Stevens‑Johnson syndrome."
   }
  ],
  "exam": [
-  "A patient presents with acute dyspnea and widespread urticaria shortly after eating. How would you classify this reaction, what is the underlying mechanism, and what is your immediate management plan?",
-  "Describe the key differences in immune mechanisms and clinical presentation between Type I and Type IV hypersensitivity reactions, providing an example for each.",
-  "A farmer develops progressive shortness of breath and cough. What type of hypersensitivity might be involved, what investigations would you consider, and how would you manage this condition?"
+  "What clinical features distinguish a Type I hypersensitivity reaction from a Type IV reaction? — Type I: rapid onset (seconds‑minutes), urticaria, bronchospasm, anaphylaxis; Type IV: delayed (48‑72 h), eczematous rash, granulomas.",
+  "How does Heiner syndrome present and what is the definitive management? — Chronic cough, haemoptysis, pulmonary infiltrates in infants; diagnosis by milk‑specific IgG/IgE and exclusion of other causes; management is strict milk‑free diet.",
+  "What laboratory finding supports a diagnosis of hypersensitivity pneumonitis? — Lymphocytic alveolitis on bronchoalveolar lavage (>50 % lymphocytes).",
+  "Why is nitrofurantoin a common cause of drug‑induced hypersensitivity pneumonitis? — It acts as a hapten, triggering a type III/IV immune response in lung interstitium.",
+  "Which occupational exposure is most likely to cause a type III hypersensitivity reaction in the lung? — Bird proteins or mould spores leading to farmer’s lung.",
+  "What is the pathophysiological basis for interstitial oedema in chronic hypersensitivity pneumonitis? — Impaired peribronchovascular lymphatic drainage from inflammation leads to fluid accumulation and fibrotic deposition.",
+  "How does pruritic papular eruption (PPE) differ from atopic dermatitis? — PPE: symmetrical intensely itchy papules on extremities due to insect‑bite hypersensitivity in immune‑dysregulated hosts; atopic dermatitis: eczematous lesions, often flexural, associated with personal or family atopy.",
+  "When evaluating a patient with suspected drug‑induced hypersensitivity, what key history points are essential? — Timing of drug exposure, previous reactions, concomitant medications, and resolution after drug withdrawal.",
+  "What imaging pattern is typical for chronic hypersensitivity pneumonitis? — Diffuse ground‑glass opacities with centrilobular nodules and possible fibrosis in upper lobes.",
+  "Why are corticosteroids used in acute hypersensitivity pneumonitis? — They suppress the Th1‑mediated inflammatory response, reducing alveolitis and preventing progression to fibrosis.",
+  "What distinguishes immune complex deposition in type III hypersensitivity from granuloma formation in type IV? — Type III: deposition of antigen‑antibody complexes with complement activation; Type IV: T‑cell mediated macrophage activation forming non‑caseating granulomas.",
+  "How does a milk‑free diet lead to resolution of pulmonary findings in Heiner syndrome? — Removal of the offending antigen stops IgG/IgE‑mediated inflammation, allowing clearance of infiltrates and symptom improvement."
+ ],
+ "mcqs": [
+  {
+   "q": "A 3‑month‑old infant presents with chronic cough, failure to thrive and diffuse pulmonary infiltrates. Symptoms improve after eliminating cow’s milk from the diet. Which hypersensitivity mechanism underlies this condition?",
+   "o": [
+    "Type I IgE‑mediated mast cell degranulation",
+    "Type II antibody‑mediated cytotoxicity",
+    "Type III immune‑complex deposition in alveolar walls",
+    "Type IV delayed‑type T‑cell mediated granuloma formation",
+    "Mixed type I and type III reactions"
+   ],
+   "a": 2,
+   "e": "Heiner syndrome is a milk‑induced pulmonary hypersensitivity driven by immune‑complex (type III) deposition in the lung. Type I would cause urticaria, type II cytotoxicity is seen in hemolysis, type IV produces granulomas such as in sarcoidosis, and mixed reactions are not characteristic."
+  },
+  {
+   "q": "A 45‑year‑old farmer develops dyspnea, fever and dry cough after cleaning a hay loft. Chest CT shows ground‑glass opacities and centrilobular nodules. Which test best confirms hypersensitivity pneumonitis?",
+   "o": [
+    "Serum specific IgG precipitins to the offending antigen",
+    "Bronchoalveolar lavage showing neutrophil predominance",
+    "High‑resolution CT pattern alone",
+    "Pulmonary function test showing restrictive defect",
+    "Skin prick test for common aeroallergens"
+   ],
+   "a": 0,
+   "e": "Specific IgG precipitins demonstrate immune‑complex formation and are the most specific laboratory test for hypersensitivity pneumonitis. BAL neutrophilia is nonspecific, HRCT supports but does not confirm, PFTs show restriction but are not diagnostic, and skin prick testing assesses type I allergy, not type III/IV HP."
+  },
+  {
+   "q": "A patient with known severe penicillin allergy requires treatment for a urinary tract infection. Which drug is contraindicated because it can precipitate a severe hypersensitivity reaction?",
+   "o": [
+    "Nitrofurantoin",
+    "Ceftriaxone",
+    "Co‑trimoxazole",
+    "Gentamicin",
+    "Fosfomycin"
+   ],
+   "a": 2,
+   "e": "Co‑trimoxazole contains sulfonamide and can trigger severe hypersensitivity in patients with a known drug allergy. Nitrofurantoin, ceftriaxone, gentamicin and fosfomycin are not cross‑reactive with penicillin."
+  },
+  {
+   "q": "During examination of a child with pruritic papular eruption (PPE) on the arms and legs, the lesions are described as symmetrical, intensely itchy papules. Which underlying mechanism is most likely?",
+   "o": [
+    "Type I IgE‑mediated response to insect saliva",
+    "Type II antibody‑mediated cytotoxicity against keratinocytes",
+    "Type III immune‑complex deposition in dermis",
+    "Type IV delayed‑type T‑cell reaction to arthropod antigens",
+    "Autoimmune IgG against basement membrane"
+   ],
+   "a": 3,
+   "e": "PPE in immune‑dysregulated hosts is a type IV delayed‑type T‑cell reaction to repeated insect bites. Type I causes urticaria, type II cytotoxicity targets cells, type III forms immune complexes, and autoantibodies are not involved."
+  },
+  {
+   "q": "A 60‑year‑old miner presents with progressive dyspnea and a restrictive pattern on spirometry. HRCT shows subpleural fibrosis and honeycombing. Which hypersensitivity type is most implicated in the pathogenesis of his lung disease?",
+   "o": [
+    "Type I allergic asthma",
+    "Type II antibody‑mediated pneumonitis",
+    "Type III immune‑complex interstitial pneumonitis",
+    "Type IV granulomatous reaction",
+    "Type V antibody‑mediated stimulation"
+   ],
+   "a": 3,
+   "e": "Silica exposure causes a type IV granulomatous reaction leading to fibrotic interstitial lung disease. Type I relates to asthma, type II to cytotoxic pneumonitis, type III to immune‑complex HP, and type V is not a recognized hypersensitivity category."
+  },
+  {
+   "q": "In a patient suspected of hypersensitivity pneumonitis, bronchoalveolar lavage shows a lymphocyte count of 45 % of total cells. How should this result be interpreted?",
+   "o": [
+    "Indicative of bacterial infection",
+    "Typical for hypersensitivity pneumonitis",
+    "Suggestive of pulmonary embolism",
+    "Consistent with eosinophilic pneumonia",
+    "Normal finding in healthy individuals"
+   ],
+   "a": 1,
+   "e": "A lymphocyte proportion above 30 % in BAL is characteristic of hypersensitivity pneumonitis. Bacterial infection yields neutrophilia, pulmonary embolism does not alter BAL differential, eosinophilic pneumonia shows eosinophils, and healthy BAL has <10 % lymphocytes."
+  },
+  {
+   "q": "A 3‑month‑old infant presents with chronic cough, failure to thrive and diffuse pulmonary infiltrates. Symptoms improve after removal of cow’s milk from the diet. Which management step is most appropriate?",
+   "o": [
+    "Start oral corticosteroids",
+    "Begin a milk‑free diet",
+    "Prescribe daily co‑trimoxazole",
+    "Refer for bronchoscopy",
+    "Administer inhaled bronchodilator"
+   ],
+   "a": 1,
+   "e": "A milk‑free diet treats the underlying cause; corticosteroids are not first line, co‑trimoxazole is contraindicated in severe hypersensitivity, bronchoscopy is unnecessary, bronchodilators do not address the immune reaction."
+  },
+  {
+   "q": "A 45‑year‑old farmer develops dyspnea, fever and dry cough after handling moldy hay. Chest imaging shows ground‑glass opacities. Which drug should be avoided because it can worsen his condition?",
+   "o": [
+    "Prednisone",
+    "Azithromycin",
+    "Co‑trimoxazole",
+    "Montelukast",
+    "Albuterol"
+   ],
+   "a": 2,
+   "e": "Co‑trimoxazole is contraindicated in severe hypersensitivity reactions; the others are not known to exacerbate hypersensitivity pneumonitis."
+  },
+  {
+   "q": "A patient with HIV presents with intensely itchy papules on the arms and legs after a night outdoors. The lesions are symmetric and papular. What is the most likely diagnosis?",
+   "o": [
+    "Pruritic papular eruption",
+    "Atopic dermatitis",
+    "Scabies",
+    "Papular urticaria",
+    "Dermatitis herpetiformis"
+   ],
+   "a": 0,
+   "e": "Symmetric, intensely itchy papules in an immune‑dysregulated host describe pruritic papular eruption; atopic dermatitis is eczematous, scabies shows burrows, papular urticaria is acute bite reaction, dermatitis herpetiformis is vesicular."
+  },
+  {
+   "q": "A worker exposed to bird feathers develops cough, fever and lymphocytic alveolitis. Which immunologic mechanism is primarily responsible?",
+   "o": [
+    "Type I IgE‑mediated mast cell degranulation",
+    "Type II antibody‑mediated cytotoxicity",
+    "Type III immune‑complex deposition",
+    "Type IV T‑cell mediated granulomatous response",
+    "Complement deficiency"
+   ],
+   "a": 3,
+   "e": "Hypersensitivity pneumonitis is driven by a Th1‑mediated type IV granulomatous response; type I causes allergy, type II cytotoxicity, type III immune complexes are less central, complement deficiency is unrelated."
+  },
+  {
+   "q": "In a low‑resource hospital, a child with suspected Heiner syndrome needs confirmation. Which investigation is most feasible?",
+   "o": [
+    "Serum specific IgE to cow’s milk",
+    "Bronchoalveolar lavage with lymphocyte count",
+    "Chest radiograph showing interstitial infiltrates",
+    "Lung biopsy showing granulomas",
+    "Milk‑challenge test after a period of avoidance"
+   ],
+   "a": 2,
+   "e": "Chest radiograph is readily available and shows characteristic interstitial changes; specific IgE is not relevant, BAL and biopsy are unavailable, and a challenge may be unsafe."
+  },
+  {
+   "q": "A 60‑year‑old man with chronic silica exposure presents with progressive dyspnea. Which type of hypersensitivity reaction underlies his lung disease?",
+   "o": [
+    "Type I immediate hypersensitivity",
+    "Type II antibody‑mediated cytotoxicity",
+    "Type III immune‑complex deposition",
+    "Type IV delayed‑type hypersensitivity",
+    "Mixed type I and III"
+   ],
+   "a": 3,
+   "e": "Silica‑induced fibrosis is mediated by a type IV delayed‑type hypersensitivity granulomatous response; the other types do not explain chronic interstitial fibrosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the immunologic mechanism of a type I hypersensitivity reaction that leads to anaphylaxis, and name one common trigger in low‑resource settings.",
+   "marks": 5,
+   "answer": "IgE antibodies bind to high‑affinity FcεRI receptors on mast cells and basophils. Upon re‑exposure, allergen cross‑links IgE, causing rapid degranulation with histamine, leukotrienes and prostaglandins. Vasodilation, increased permeability and bronchoconstriction produce hypotension, urticaria and airway obstruction. Common trigger: Hymenoptera (bee or wasp) sting."
+  },
+  {
+   "q": "Describe the key clinical features that differentiate hypersensitivity pneumonitis from asthma in a patient presenting with cough and dyspnoea.",
+   "marks": 5,
+   "answer": "Hypersensitivity pneumonitis presents with fever, chills, dry cough, and progressive dyspnoea; symptoms improve away from exposure and may have inspiratory crackles. Asthma shows wheeze, reversible airflow obstruction, and nocturnal symptoms without systemic signs. HP often has a history of organic dust exposure; asthma is linked to atopy."
+  },
+  {
+   "q": "List three occupational agents that can cause a type III/IV hypersensitivity lung disease and the typical radiographic pattern seen.",
+   "marks": 5,
+   "answer": "Silica, asbestos, and bird protein (feather duvet). Chest radiograph shows diffuse ground‑glass opacities early, progressing to reticular pattern and honey‑comb fibrosis in chronic disease."
+  },
+  {
+   "q": "What is the first‑line management for a patient with severe drug‑induced type IV hypersensitivity (e.g., Stevens‑Johnson syndrome) and why is co‑trimoxazole contraindicated?",
+   "marks": 5,
+   "answer": "Immediate withdrawal of the offending drug and supportive care in a high‑dependency unit; fluid balance, wound care and infection prevention. Co‑trimoxazole is contraindicated because it can precipitate or worsen severe cutaneous adverse reactions, including Stevens‑Johnson syndrome."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hypersensitivity pneumonitis, covering its causes, immunopathogenesis, clinical presentation, investigations, management and potential complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Organic antigens such as mould spores, bird proteins, and farm dusts are inhaled and trigger disease. Occupational exposure to silica, asbestos or chemicals can produce a similar immune response. **Immunopathogenesis (5 marks)** Inhaled antigens form immune complexes in the alveolar interstitium (type III) and activate Th1 lymphocytes (type IV). This leads to lymphocytic alveolitis, non‑caseating granuloma formation and, with chronic exposure, interstitial fibrosis. **Clinical presentation (4 marks)** Acute phase: fever, chills, dry cough, dyspnoea, and pleuritic chest pain within hours of exposure. Sub‑acute: gradual dyspnoea, weight loss, and inspiratory crackles. Chronic phase: progressive dyspnoea, digital clubbing, and restrictive pattern on spirometry. **Investigations (3 marks)** High‑resolution CT shows ground‑glass opacities, centrilobular nodules and mosaic attenuation. Bronchoalveolar lavage reveals lymphocytosis (>30 %). Serum precipitating antibodies may be present but are not required for diagnosis. **Management (2 marks)** Remove the offending antigen; educate patient on avoidance and use of protective masks. **Complications (1 mark)** Untreated chronic disease leads to irreversible pulmonary fibrosis, respiratory failure and increased mortality."
+  },
+  {
+   "q": "Outline the classification of hypersensitivity reactions, give an example of each type relevant to low‑resource African hospitals, and describe the key diagnostic test for each type.",
+   "marks": 20,
+   "answer": "**Type I – Immediate (5 marks)** Mediated by IgE on mast cells; causes urticaria, anaphylaxis. Example: Bee‑sting anaphylaxis. Diagnostic test: Skin prick test or serum specific IgE. **Type II – Cytotoxic (4 marks)** IgG/IgM antibodies bind cell surfaces, causing complement‑mediated lysis. Example: Autoimmune hemolytic anemia secondary to malaria‑induced auto‑antibodies. Diagnostic test: Direct Coombs test. **Type III – Immune‑complex (5 marks)** Antigen‑antibody complexes deposit in tissues, activating complement. Example: Post‑streptococcal glomerulonephritis after untreated skin infection. Diagnostic test: Low complement C3 levels with renal biopsy showing granular IgG deposits. **Type IV – Delayed‑type (6 marks)** T‑cell mediated macrophage activation; manifests after 48‑72 h. Example: Tuberculin skin reaction in BCG‑vaccinated children or contact dermatitis from traditional herbal creams. Diagnostic test: Patch test for contact dermatitis; Mantoux test for TB exposure. Each type is distinguished by timing, cellular effectors and the laboratory test that demonstrates the underlying immune mechanism."
+  }
  ],
  "related": [
-  "Anaphylaxis",
-  "Asthma",
-  "Allergic Rhinitis",
-  "Contact Dermatitis",
-  "Autoimmune Diseases",
-  "Immunology",
-  "Inflammation",
-  "Drug Reactions"
+  "Atopic asthma",
+  "Drug‑induced lung disease",
+  "Occupational lung diseases",
+  "Immune complex vasculitis",
+  "Granulomatous diseases",
+  "Eosinophilic pneumonia",
+  "Allergic rhinitis"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam can differentiate the four hypersensitivity types and gauge severity, especially in low‑resource settings where laboratory support is limited.",
-    "b": [
-     "Onset timing: minutes (Type I), hours‑days (Type II/III), 24‑72 h (Type IV).",
-     "Trigger identification: foods, drugs, insect stings, occupational dusts, metals, or prior transfusion.",
-     "Previous exposures or sensitisation events (e.g., prior anaphylaxis, atopy, vaccinations).",
-     "Systemic symptoms: urticaria, angio‑edema, wheeze, hypotension (Type I); hemolysis, jaundice, petechiae (Type II); fever, arthralgia, rash (Type III); localized swelling, vesicles, induration (Type IV).",
-     "Medication history: recent antibiotics, NSAIDs, antiretrovirals, or herbal remedies.",
-     "Pregnancy, HIV status, renal/hepatic disease, and age (children vs elderly) that modify presentation."
-    ],
-    "t": [
-     {
-      "a": "Inspection for cutaneous signs",
-      "b": "Looks for urticaria, angio‑edema, vesicles, or target lesions; presence of wheals suggests Type I, vesicles suggest Type IV; target lesions point to erythema multiforme, not a hypersensitivity type."
-     },
-     {
-      "a": "Palpation for edema",
-      "b": "Assess for angio‑edema of lips, tongue, or airway; firm, non‑pitting swelling favours angio‑edema (Type I) while pitting suggests fluid overload unrelated to hypersensitivity."
-     },
-     {
-      "a": "Auscultation of lungs",
-      "b": "Detect wheeze or bronchospasm indicating airway involvement (Type I); absent wheeze does not exclude systemic reaction."
-     },
-     {
-      "a": "Blood pressure and pulse assessment",
-      "b": "Identify hypotension or tachycardia that signal anaphylaxis; normal vitals do not rule out severe cutaneous or localized Type IV reactions."
-     },
-     {
-      "a": "Bedside capillary glucose (if available)",
-      "b": "Rule out hypoglycaemia as a confounder for altered mental status during anaphylaxis; does not diagnose hypersensitivity."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer the key clinical questions: trigger identification, immune mechanism, and severity. Provide alternatives when a test is unavailable.",
-    "b": [
-     "Serum total IgE – suggests atopic predisposition; markedly elevated levels vary by age, no universal cut‑off.",
-     "Specific IgE (ImmunoCAP or skin prick) – confirms IgE‑mediated sensitisation; positive if wheal ≥3 mm larger than negative control after 15 min.",
-     "Serum tryptase (drawn ≤4 h after reaction) – supportive of mast cell activation; >11.4 µg/L supports anaphylaxis but does not confirm it.",
-     "Direct Coombs test – detects IgG/IgM coating of red cells; positive in Type II hemolytic anemia.",
-     "Complement levels (C3, C4) – low C3/C4 suggest immune‑complex consumption (Type III).",
-     "Urine eosinophils (eosinophiluria) – may be present in drug‑induced interstitial nephritis (Type IV).",
-     "Skin biopsy (H&E) – look for eosinophilic infiltrate (Type I) or granulomas with Langhans giant cells (Type IV)."
-    ],
-    "t": [
-     {
-      "a": "Serum total IgE",
-      "b": "Answers whether the patient has a high atopic load; values above age‑specific reference suggest predisposition but are not diagnostic alone."
-     },
-     {
-      "a": "Specific IgE or skin prick test",
-      "b": "Answers which allergen is responsible; a wheal ≥3 mm larger than control confirms sensitisation. If reagents unavailable, use detailed exposure history."
-     },
-     {
-      "a": "Serum tryptase",
-      "b": "Answers if mast cell degranulation occurred; >11.4 µg/L within 4 h supports anaphylaxis. If unavailable, rely on clinical criteria."
-     },
-     {
-      "a": "Direct Coombs test",
-      "b": "Answers whether antibodies are bound to red cells; a positive result confirms immune‑mediated hemolysis (Type II)."
-     },
-     {
-      "a": "Complement C3/C4 levels",
-      "b": "Answers whether immune complexes are consuming complement; low C3/C4 supports Type III disease such as serum sickness."
-     },
-     {
-      "a": "Skin biopsy",
-      "b": "Answers the cellular pattern; eosinophil‑rich infiltrate points to Type I, granulomatous inflammation to Type IV. If histology unavailable, clinical pattern guides classification."
-     },
-     {
-      "a": "Complete blood count with differential",
-      "b": "Answers presence of eosinophilia (>500 cells/µL) suggesting Type I or parasitic exposure; neutropenia may indicate drug‑induced Type II."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification follows the Gell‑Coombs scheme and severity grading (mild, moderate, severe/anaphylaxis, chronic). Use WHO‑WAO anaphylaxis criteria for acute reactions.",
-    "b": [
-     "Identify type by mechanism: IgE‑mediated (Type I), antibody‑mediated cytotoxic (Type II), immune‑complex (Type III), T‑cell mediated (Type IV).",
-     "Mild: localized urticaria, pruritus, or limited contact dermatitis; no systemic involvement.",
-     "Moderate: widespread urticaria, angio‑edema, mild bronchospasm, gastrointestinal upset; may need observation.",
-     "Severe (anaphylaxis): acute onset involving skin/mucosa AND respiratory compromise OR hypotension; requires immediate IM epinephrine.",
-     "Chronic: persistent inflammation (e.g., hypersensitivity pneumonitis) with radiographic fibrosis; staged by extent of functional impairment.",
-     "Use WAO criteria: (1) skin/mucosal involvement plus respiratory compromise or hypotension; OR (2) two organ systems involved after exposure."
-    ],
-    "t": [
-     {
-      "a": "Type I – Immediate IgE",
-      "b": "Diagnosed by rapid onset, positive specific IgE, elevated tryptase; severity graded by skin, respiratory, cardiovascular signs."
-     },
-     {
-      "a": "Type II – Cytotoxic",
-      "b": "Diagnosed by hemolysis, thrombocytopenia, positive Coombs; severity based on hemoglobin drop, bleeding risk."
-     },
-     {
-      "a": "Type III – Immune complex",
-      "b": "Diagnosed by fever, urticarial vasculitis, low complement; severity judged by organ involvement (renal, joint)."
-     },
-     {
-      "a": "Type IV – Delayed cell‑mediated",
-      "b": "Diagnosed by 24‑72 h onset, granulomas on biopsy, patch‑test positivity; severity from localized dermatitis to systemic organ damage."
-     }
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic hypersensitivity reactions; a focused comparison helps avoid misdiagnosis.",
-    "b": [
-     "Erythema multiforme – target lesions, often HSV‑related; not a hypersensitivity type.",
-     "Septic shock – hypotension and rash, but fever, leukocytosis, and positive cultures differentiate it.",
-     "Autoimmune hemolytic anemia – Coombs‑positive but no external trigger; consider drug‑induced Type II if exposure recent.",
-     "Vasculitic urticaria – palpable purpura, low complement; immune‑complex (Type III) rather than IgE."
-    ],
-    "t": [
-     {
-      "a": "Erythema multiforme",
-      "b": "Key points: target lesions, often after HSV; biopsy shows necrotic keratinocytes, not eosinophils. Separate by morphology."
-     },
-     {
-      "a": "Septic shock",
-      "b": "Key points: fever, leukocytosis, source infection; cultures positive. Anaphylaxis lacks infectious source and has rapid onset after exposure."
-     },
-     {
-      "a": "Autoimmune hemolytic anemia",
-      "b": "Key points: positive Coombs without drug exposure; drug‑induced hemolysis (Type II) has temporal link to medication."
-     },
-     {
-      "a": "Urticarial vasculitis",
-      "b": "Key points: painful, lasting >24 h, bruising; low C3/C4 and biopsy with leukocytoclastic vasculitis indicate Type III."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures rapid control of airway, breathing and circulation, followed by targeted therapy and safe escalation.",
-    "b": [
-     "1. Assess airway, breathing, circulation; give high‑flow oxygen and position patient upright.",
-     "2. Immediate intramuscular epinephrine (1:1000) in the mid‑outer thigh – first‑line for anaphylaxis of any severity.",
-     "3. Call for help; prepare intravenous access for fluids and possible vasopressors.",
-     "4. Adjunctive antihistamine (H1 blocker) and corticosteroid – give after epinephrine, not before.",
-     "5. Bronchodilator (inhaled β2‑agonist) for bronchospasm only after epinephrine.",
-     "6. Monitor vitals, pulse oximetry, mental status, and repeat epinephrine every 5‑15 min if no improvement.",
-     "7. If hypotension persists despite fluids and epinephrine, consider vasopressor infusion (e.g., norepinephrine).",
-     "8. Escalate to higher‑level care or transfer if airway compromise, refractory hypotension, or need for intensive monitoring."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions prevents worsening of the reaction and guides safe adjunct therapy.",
-    "b": [
-     "Epinephrine may cause tachycardia, arrhythmia, or hypertension – monitor cardiac rhythm; treat severe arrhythmia with appropriate anti‑arrhythmic, avoid beta‑blockers.",
-     "H1 antihistamines can cause sedation and anticholinergic effects – avoid in patients with glaucoma or urinary retention; consider non‑sedating second‑generation agents.",
-     "Systemic corticosteroids may raise blood glucose and mask infection – monitor glucose, give stress‑dose insulin if needed, and reassess for infection.",
-     "Inhaled β2‑agonists can precipitate hypokalemia – check serum potassium in severe asthma exacerbations, replace if low.",
-     "Intravenous fluids (crystalloids) risk fluid overload in heart failure – give slower bolus and monitor lung fields and JVP."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Prompt recognition of deterioration guides timely referral to higher‑level facilities.",
-    "b": [
-     "Progressive airway edema (stridor, hoarseness, worsening voice) – immediate airway protection, consider intubation or surgical airway.",
-     "Refractory hypotension despite two doses of epinephrine and fluid bolus – start vasopressor infusion and transfer to ICU.",
-     "Persistent bronchospasm with SpO2 < 90 % after epinephrine and inhaled β2‑agonist – consider magnesium sulfate infusion and higher‑level respiratory support.",
-     "Late‑phase reaction (hours after initial event) with new urticaria or wheeze – repeat epinephrine if systemic signs reappear.",
-     "Anaphylaxis in pregnancy with fetal distress – maternal stabilization is priority; add continuous fetal monitoring and arrange obstetric consult."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions alter presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV: May have lower IgE responses; skin‑prick tests can be falsely negative – rely on clinical history and serum tryptase.",
-     "TB or other chronic infections: Baseline eosinophilia may be blunted; avoid systemic steroids until infection ruled out.",
-     "Malnutrition: Reduced mast cell granule content can lessen skin test reactivity – interpret negative tests cautiously.",
-     "Pregnancy: Physiologic ↑ in plasma volume dilutes serum tryptase; epinephrine remains first‑line, avoid high‑dose steroids.",
-     "Diabetes: Corticosteroids raise glucose; monitor capillary glucose and adjust insulin.",
-     "Herbal remedies (e.g., St. John’s wort): Induce CYP enzymes, may lower plasma epinephrine effectiveness – consider drug levels if available.",
-     "Alcohol: Vasodilation can worsen hypotension after epinephrine – monitor blood pressure closely.",
-     "Renal failure: Accumulation of histamine‑releasing metabolites; avoid nephrotoxic adjuncts and adjust fluid volume.",
-     "Liver failure: Impaired metabolism of antihistamines – use lower‑dose, non‑sedating agents.",
-     "Age extremes: Infants have higher airway resistance; elderly have blunted cardiovascular response – tailor epinephrine dose to weight and monitor closely."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and therapy to vulnerable populations ensures safety and efficacy in low‑resource settings.",
-    "b": [
-     "Pregnancy: Keep mother supine with left tilt; give IM epinephrine without dose reduction; avoid teratogenic drugs.",
-     "Elderly: Start with standard epinephrine dose but watch for arrhythmia; consider lower‑threshold for fluid overload.",
-     "People with HIV: Screen for opportunistic infections before giving systemic steroids; use prophylactic antibiotics if CD4 < 200 cells/µL.",
-     "Low‑resource settings: If auto‑injector unavailable, use 1:1000 epinephrine ampoule for IM injection; use bedside capillary glucose instead of lab serum; rely on clinical scoring (e.g., WAO criteria) when tryptase unavailable."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Anaphylaxis WAO criteria: acute onset with skin/mucosal involvement plus respiratory compromise OR hypotension.",
-   "Serum tryptase >11.4 µg/L within 4 h supports anaphylaxis but does not confirm it.",
-   "Skin prick test positive: wheal ≥3 mm larger than negative control after 15 min.",
-   "Eosinophilia >500 cells/µL suggests Type I hypersensitivity or parasitic infection.",
-   "Beta‑blockers contraindicated in anaphylaxis because they may blunt adrenaline response.",
-   "Type I: IgE‑mediated, mast cell/basophil degranulation, minutes onset.",
-   "Type II: IgG/IgM cytotoxic, cell surface antigen binding, hemolysis or thrombocytopenia.",
-   "Type III: Immune‑complex deposition, complement activation, vasculitis.",
-   "Type IV: T‑cell mediated, 24‑72 h onset, contact dermatitis, granulomas."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define the four types of hypersensitivity with their key immune mechanisms.",
-    "a": "Type I – IgE‑mediated mast cell degranulation; Type II – IgG/IgM cytotoxic antibodies to cell surfaces; Type III – Immune‑complex deposition with complement activation; Type IV – T‑cell mediated delayed response.",
-    "hot": true
-   },
-   {
-    "q": "What is the first‑line drug for anaphylaxis and why must it be given before antihistamines?",
-    "a": "Intramuscular adrenaline; it reverses airway edema, bronchospasm and hypotension rapidly, whereas antihistamines are only adjuncts and do not treat life‑threatening features.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate Type I from Type IV hypersensitivity on clinical grounds?",
-    "a": "Type I is immediate (minutes), with urticaria, angioedema, bronchospasm; Type IV appears 24‑72 h later, causing contact dermatitis or granulomas, no mast cell degranulation.",
-    "hot": true
-   },
-   {
-    "q": "Explain why beta‑blockers are avoided in anaphylaxis.",
-    "a": "They block adrenergic receptors, reducing adrenaline efficacy and may precipitate refractory hypotension and bronchospasm.",
-    "hot": true
-   },
-   {
-    "q": "A farmer with progressive dyspnea and cough likely has which hypersensitivity type?",
-    "a": "Type III (immune‑complex) and Type IV combined – hypersensitivity pneumonitis involves immune complexes and T‑cell mediated inflammation."
-   },
-   {
-    "q": "List the bedside steps to assess a suspected anaphylactic reaction.",
-    "a": "1) Observe airway patency, stridor, hoarseness; 2) Measure blood pressure and heart rate; 3) Look for urticaria, angioedema; 4) Auscultate lungs for wheeze; 5) Check capillary refill; 6) Record time of onset."
-   },
-   {
-    "q": "When is serum tryptase useful and what result supports anaphylaxis?",
-    "a": "Draw within 4 h of reaction; a level >11.4 µg/L supports mast cell activation, aiding diagnosis when clinical picture is unclear."
-   },
-   {
-    "q": "Why are skin prick tests not definitive for diagnosing anaphylaxis?",
-    "a": "They assess sensitisation, not clinical reactivity; a positive test does not predict severity, and false‑negatives occur with antihistamine use."
-   },
-   {
-    "q": "A 22‑year‑old woman with tender shins nodules, hilar adenopathy, non‑caseating granulomas – which hypersensitivity type is this?",
-    "a": "Type IV – cell‑mediated delayed hypersensitivity forming granulomas (sarcoidosis).",
-    "past": true
-   },
-   {
-    "q": "Which hypersensitivity reaction underlies drug‑induced hemolytic anemia from penicillin?",
-    "a": "Type II – IgG antibodies bind red‑cell surface penicillin hapten, leading to complement‑mediated lysis.",
-    "past": true
-   },
-   {
-    "q": "How does HIV infection modify hypersensitivity presentations?",
-    "a": "Reduced CD4 counts may blunt Type IV responses; paradoxically, immune reconstitution can trigger severe Type I reactions to drugs."
-   },
-   {
-    "q": "Explain the role of complement in Type III hypersensitivity.",
-    "a": "Immune complexes activate the classical complement pathway, generating C3a/C5a (anaphylatoxins) and C5b‑9 membrane attack complex, causing tissue inflammation and vasculitis."
-   },
-   {
-    "q": "What is the correct interpretation of a skin prick wheal that is 2 mm larger than control?",
-    "a": "Negative – the wheal must be ≥3 mm larger than the negative control to be considered positive."
-   },
-   {
-    "q": "Why are subcutaneous adrenaline injections discouraged in acute anaphylaxis?",
-    "a": "Absorption is slower, leading to delayed peak levels; intramuscular injection provides faster, more reliable plasma concentrations."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old man develops wheezing, urticaria, and hypotension 10 minutes after a bee sting. Which hypersensitivity type is responsible?",
-    "o": [
-     "Type I",
-     "Type II",
-     "Type III",
-     "Type IV"
-    ],
-    "a": 0,
-    "e": "Bee sting anaphylaxis is IgE‑mediated immediate reaction (Type I)."
-   },
-   {
-    "q": "Which laboratory test is most specific for confirming an acute anaphylactic episode?",
-    "o": [
-     "Serum IgE level",
-     "Complement C3",
-     "Serum tryptase",
-     "Eosinophil count"
-    ],
-    "a": 2,
-    "e": "Elevated tryptase within 4 h reflects mast cell degranulation."
-   },
-   {
-    "q": "A patient on penicillin develops sudden hemoglobin drop, jaundice, and a positive direct Coombs test. The reaction is best classified as:",
-    "o": [
-     "Type I",
-     "Type II",
-     "Type III",
-     "Type IV"
-    ],
-    "a": 1,
-    "e": "Penicillin hapten binds RBCs, IgG‑mediated cytotoxicity = Type II.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is NOT a typical feature of Type IV hypersensitivity?",
-    "o": [
-     "Eosinophilia",
-     "24‑72 h onset",
-     "Granuloma formation",
-     "Negative skin prick test"
-    ],
-    "a": 0,
-    "e": "Eosinophilia is characteristic of Type I, not Type IV."
-   },
-   {
-    "q": "In low‑resource settings without auto‑injectors, the preferred route and concentration of adrenaline for anaphylaxis is:",
-    "o": [
-     "Subcutaneous 1:1000",
-     "Inhaled 1:1000",
-     "Intravenous 1:10,000",
-     "Intramuscular 1:1000"
-    ],
-    "a": 3,
-    "e": "IM 1:1000 provides rapid absorption and is recommended when auto‑injectors are unavailable."
-   },
-   {
-    "q": "A 45‑year‑old farmer presents with cough, dyspnea, and diffuse ground‑glass opacities after handling moldy hay. Which combination of hypersensitivity types is implicated?",
-    "o": [
-     "Type I only",
-     "Type II only",
-     "Type III and IV",
-     "Type IV only"
-    ],
-    "a": 2,
-    "e": "Hypersensitivity pneumonitis involves immune‑complex (III) and T‑cell mediated (IV) mechanisms."
-   },
-   {
-    "q": "A child with atopic dermatitis develops vesicular lesions after contact with poison ivy. Which hypersensitivity type explains the vesicles?",
-    "o": [
-     "Type I",
-     "Type II",
-     "Type III",
-     "Type IV"
-    ],
-    "a": 3,
-    "e": "Vesicles are typical of delayed‑type (Type IV) contact dermatitis.",
-    "past": true
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Confusing target lesions with Type I or IV reactions – target lesions belong to erythema multiforme, not hypersensitivity types.",
-   "Using an absolute 200 IU/mL IgE cut‑off for ‘markedly elevated’ – IgE levels vary by age and population.",
-   "Declaring a skin prick test positive with any wheal – the wheal must be ≥3 mm larger than the negative control.",
-   "Relying on antihistamines or bronchodilators before giving adrenaline in anaphylaxis.",
-   "Administering adrenaline subcutaneously for acute anaphylaxis, leading to delayed effect.",
-   "Omitting beta‑blocker contraindication in anaphylaxis management.",
-   "Assuming vesicles are a feature of Type I reactions – they are typical of Type IV.",
-   "Failing to recognize that serum tryptase is supportive, not definitive, for anaphylaxis diagnosis."
-  ],
-  "exam": [
-   "Define the four types of hypersensitivity with their key immune mechanisms. — Type I – IgE‑mediated mast cell degranulation; Type II – IgG/IgM cytotoxic antibodies to cell surfaces; Type III – Immune‑complex deposition with complement activation; Type IV – T‑cell mediated delayed response.",
-   "What is the first‑line drug for anaphylaxis and why must it be given before antihistamines? — Intramuscular adrenaline; it reverses airway edema, bronchospasm and hypotension rapidly, whereas antihistamines are only adjuncts and do not treat life‑threatening features.",
-   "How do you differentiate Type I from Type IV hypersensitivity on clinical grounds? — Type I is immediate (minutes), with urticaria, angioedema, bronchospasm; Type IV appears 24‑72 h later, causing contact dermatitis or granulomas, no mast cell degranulation.",
-   "Explain why beta‑blockers are avoided in anaphylaxis. — They block adrenergic receptors, reducing adrenaline efficacy and may precipitate refractory hypotension and bronchospasm.",
-   "A farmer with progressive dyspnea and cough likely has which hypersensitivity type? — Type III (immune‑complex) and Type IV combined – hypersensitivity pneumonitis involves immune complexes and T‑cell mediated inflammation.",
-   "List the bedside steps to assess a suspected anaphylactic reaction. — 1) Observe airway patency, stridor, hoarseness; 2) Measure blood pressure and heart rate; 3) Look for urticaria, angioedema; 4) Auscultate lungs for wheeze; 5) Check capillary refill; 6) Record time of onset.",
-   "When is serum tryptase useful and what result supports anaphylaxis? — Draw within 4 h of reaction; a level >11.4 µg/L supports mast cell activation, aiding diagnosis when clinical picture is unclear.",
-   "Why are skin prick tests not definitive for diagnosing anaphylaxis? — They assess sensitisation, not clinical reactivity; a positive test does not predict severity, and false‑negatives occur with antihistamine use.",
-   "A 22‑year‑old woman with tender shins nodules, hilar adenopathy, non‑caseating granulomas – which hypersensitivity type is this? — Type IV – cell‑mediated delayed hypersensitivity forming granulomas (sarcoidosis).",
-   "Which hypersensitivity reaction underlies drug‑induced hemolytic anemia from penicillin? — Type II – IgG antibodies bind red‑cell surface penicillin hapten, leading to complement‑mediated lysis.",
-   "How does HIV infection modify hypersensitivity presentations? — Reduced CD4 counts may blunt Type IV responses; paradoxically, immune reconstitution can trigger severe Type I reactions to drugs.",
-   "Explain the role of complement in Type III hypersensitivity. — Immune complexes activate the classical complement pathway, generating C3a/C5a (anaphylatoxins) and C5b‑9 membrane attack complex, causing tissue inflammation and vasculitis.",
-   "What is the correct interpretation of a skin prick wheal that is 2 mm larger than control? — Negative – the wheal must be ≥3 mm larger than the negative control to be considered positive.",
-   "Why are subcutaneous adrenaline injections discouraged in acute anaphylaxis? — Absorption is slower, leading to delayed peak levels; intramuscular injection provides faster, more reliable plasma concentrations."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-01",
-  "checked": "2026-11-01",
-  "trimmed": 5
- }
+ "kind": "pathology",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

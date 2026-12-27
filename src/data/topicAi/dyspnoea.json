@@ -1,589 +1,454 @@
 {
  "medical": true,
- "title": "Dyspnoea (Shortness of Breath)",
+ "clinicalScope": "Acute pulmonary embolism presenting with dyspnoea in adults in low‑resource hospitals",
+ "title": "Acute Pulmonary Embolism",
  "subject": "Medicine",
- "summary": "Dyspnoea is the subjective sensation of breathing difficulty. It requires a systematic bedside approach to identify life‑threatening causes, common tropical diseases, and appropriate investigations in low‑resource settings.",
+ "summary": "Dyspnoea is a common symptom when a clot blocks pulmonary arteries, reducing oxygen delivery. Acute pulmonary embolism is the sudden obstruction of a pulmonary artery by thrombus, causing rapid‑onset breathlessness and possible chest pain.",
  "aka": [
-  "Shortness of breath",
-  "Breathlessness"
+  "Pulmonary thrombo‑embolism"
+ ],
+ "glance": [
+  {
+   "a": "Key symptom",
+   "b": "Sudden dyspnoea with pleuritic chest pain"
+  },
+  {
+   "a": "Risk factor",
+   "b": "Recent immobilisation or surgery"
+  },
+  {
+   "a": "Diagnostic clue",
+   "b": "Elevated D‑dimer in low‑pretest probability"
+  },
+  {
+   "a": "First‑line test",
+   "b": "CT pulmonary angiography if available"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Dyspnoea is a patient‑reported feeling of uncomfortable breathing. Diagnosis starts with a focused history and physical exam, then targeted tests to confirm the underlying pathology.",
+   "h": "What it means",
+   "p": "Acute pulmonary embolism is a life‑threatening blockage of the pulmonary arterial tree that presents with abrupt shortness of breath. It signals impaired gas exchange and right‑ventricular strain.",
    "b": [
-    "Ask about onset, duration, triggers, and associated symptoms.",
-    "Assess severity with the Modified Borg Scale (0‑10)."
+    "Rapid‑onset dyspnoea often within minutes to hours of the inciting event",
+    "Pleuritic chest pain caused by infarction of lung parenchyma",
+    "Tachypnoea and tachycardia reflect compensatory response to hypoxaemia",
+    "Hypoxaemia out of proportion to lung findings on auscultation",
+    "Possible syncope if massive obstruction reduces cardiac output"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity guides urgency and level of care. Use the Borg scale and the WHO functional class for chronic disease.",
+   "h": "How it is produced (mechanism)",
+   "p": "A thrombus formed in the deep veins travels to the pulmonary arteries, occluding flow and raising pulmonary vascular resistance.",
    "b": [
-    "Mild: Borg ≤ 3, no activity limitation.",
-    "Moderate: Borg 4‑6, limited daily activities.",
-    "Severe: Borg ≥ 7, requires urgent assessment."
+    "Venous stasis, endothelial injury, or hypercoagulability generate deep‑vein thrombus",
+    "Embolus lodges in segmental or subsegmental arteries, creating ventilation‑perfusion mismatch",
+    "Dead‑space ventilation leads to increased alveolar dead space and CO₂ retention",
+    "Right‑ventricular after‑load rises, causing dilatation and tricuspid regurgitation",
+    "Reduced left‑ventricular preload lowers systemic blood pressure"
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "Categorise by organ system and consider local epidemiology.",
+   "p": "Identify the most common precipitating conditions for embolus formation in this setting.",
    "b": [
-    "Cardiac: acute decompensated heart failure, pericardial effusion.",
-    "Pulmonary: pneumonia, TB, PCP, asthma, COPD, pulmonary embolism.",
-    "Hematologic: severe anaemia, sickle‑cell crisis.",
-    "Metabolic: severe acidosis, electrolyte imbalance.",
-    "Psychogenic: anxiety, panic attack."
+    "Recent surgery or prolonged immobilisation (e.g., long travel, bed rest)",
+    "Active cancer, especially adenocarcinoma of lung or gastrointestinal tract",
+    "Hormonal therapy or pregnancy‑related hypercoagulability",
+    "Previous deep‑vein thrombosis or known thrombophilia",
+    "Severe infection or inflammatory states increasing clotting cascade"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Typical patterns help narrow the differential.",
+   "h": "Causes that must not be missed",
+   "p": "These alternative diagnoses can mimic or coexist with pulmonary embolism and require urgent recognition.",
    "b": [
-    "Orthopnoea & paroxysmal nocturnal dyspnoea → left‑sided heart failure.",
-    "Pleuritic pain, dry cough, fever → infection (TB, pneumonia, PCP).",
-    "Wheeze, prolonged expiration → obstructive airway disease.",
-    "Sudden onset, pleuritic chest pain, tachycardia → pulmonary embolism."
+    "Pneumonia with pleuritic pain – look for fever, productive cough, focal crackles",
+    "Acute heart failure – orthopnoea, peripheral oedema, elevated JVP, bibasal crackles",
+    "Pneumothorax – sudden unilateral chest pain, absent breath sounds, hyperresonance",
+    "Aortic dissection – tearing chest pain radiating to back, pulse deficit, widened mediastinum",
+    "Severe asthma exacerbation – wheeze, reversible obstruction, history of atopy"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "History to take",
+   "p": "Ask about timing, triggers and associated symptoms to differentiate cardiac, pulmonary and thromboembolic causes of breathlessness.",
+   "b": [
+    "Onset sudden versus gradual; pleuritic chest pain suggests pulmonary embolism or pleuritis",
+    "Exertional limitation, orthopnoea and paroxysmal nocturnal dyspnoea point to heart failure",
+    "Recent immobilisation, surgery, long travel or known deep‑vein thrombosis raise embolic risk",
+    "Fever, cough or sputum production suggest infection rather than embolism",
+    "Past history of cancer, pregnancy, hormonal therapy or inherited clotting disorder increases suspicion"
+   ]
+  },
+  {
+   "h": "Examination",
+   "p": "Focused physical exam looks for signs of right‑heart strain, hypoxia and alternative diagnoses.",
+   "b": [
+    "Observe respiratory rate; >20 breaths/min often indicates significant impairment",
+    "Check oxygen saturation; <94% on room air is abnormal and may need supplemental O2",
+    "Inspect lower limbs for unilateral swelling or tenderness suggesting deep‑vein thrombosis",
+    "Auscultate lungs; clear fields are common in pulmonary embolism, whereas crackles suggest fluid overload",
+    "Examine neck veins; distended jugular veins indicate right‑sided pressure elevation"
+   ]
+  },
+  {
+   "h": "Red flags",
+   "p": "Identify features that demand urgent investigation or admission.",
+   "b": [
+    "Sudden severe dyspnoea with chest pain and tachycardia (>100 bpm)",
+    "Hypotension (systolic <90 mmHg) or shock signs such as cold clammy skin",
+    "Syncope or presyncope without another clear cause",
+    "Severe hypoxaemia (saturation <90% on room air)",
+    "Rapidly rising heart rate with new right‑sided heart sounds"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Targeted tests confirm embolism, assess severity and rule out mimics.",
+   "b": [
+    "Chest X‑ray mainly excludes other pathology; a normal film does not exclude embolism",
+    "ECG may show sinus tachycardia, S1Q3T3 pattern or right‑axis deviation",
+    "D‑dimer is sensitive; a normal result rules out embolism in low‑risk patients",
+    "CT pulmonary angiography visualises intraluminal filling defects; central clot predicts higher mortality",
+    "Echocardiography detects right‑ventricular dilation or hypokinesis, supporting massive embolism"
+   ],
    "t": [
     {
-     "a": "Pulse oximetry",
-     "b": "Is oxygenation adequate? – SpO₂ < 92% suggests hypoxaemia; give supplemental O₂."
-    },
-    {
-     "a": "Chest X‑ray (portable if needed)",
-     "b": "What structural abnormality is present? – Look for infiltrates, cardiomegaly, pleural effusion, pneumothorax."
+     "a": "Chest X‑ray",
+     "b": "Rules out pneumonia, pneumothorax or heart failure; normal image common in pulmonary embolism"
     },
     {
      "a": "ECG",
-     "b": "Is there cardiac or pulmonary vascular involvement? – Signs of ischemia, right‑heart strain, or pericarditis."
+     "b": "Identifies right‑heart strain patterns; sinus tachycardia is most frequent finding"
     },
     {
-     "a": "Full blood count",
-     "b": "Is anaemia or infection present? – Hb < 8 g/dL supports severe anaemia; leukocytosis suggests bacterial infection."
+     "a": "D‑dimer",
+     "b": "High sensitivity; value below assay‑specific cut‑off excludes embolism in low‑pre‑test probability"
     },
     {
-     "a": "Sputum microscopy (Ziehl‑Neelsen) or GeneXpert",
-     "b": "Is TB the cause? – Positive smear or GeneXpert confirms pulmonary TB."
+     "a": "CT pulmonary angiography",
+     "b": "Gold standard; intraluminal contrast defect confirms embolus; location predicts severity"
     },
     {
-     "a": "Arterial blood gas (if possible)",
-     "b": "What is the gas exchange status? – PaO₂ < 60 mmHg or PaCO₂ > 45 mmHg indicates respiratory failure."
+     "a": "Transthoracic echocardiography",
+     "b": "Shows right‑ventricular enlargement or McConnell’s sign; indicates haemodynamic compromise"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that demand immediate intervention.",
+   "h": "Reaching the diagnosis",
+   "p": "Dyspnoea with sudden onset, pleuritic chest pain and risk factors suggests acute pulmonary embolism (PE). Confirm with imaging and biomarkers.",
    "b": [
-    "Sudden severe dyspnoea with chest pain → consider pneumothorax or massive PE.",
-    "SpO₂ < 85% despite O₂ → impending respiratory failure.",
-    "Altered mental status, hypotension, or new arrhythmia → cardiac collapse."
+    "Assess onset: sudden dyspnoea, pleuritic pain, tachypnoea, tachycardia indicate high pre‑test probability for PE",
+    "Identify risk factors: recent surgery, immobilisation, pregnancy, cancer, previous VTE, oral contraceptives",
+    "Perform bedside exam: clear lungs, possible accentuated P2, unilateral leg swelling suggests deep‑vein thrombosis",
+    "Calculate Wells score; ≥4 points denotes likely PE, prompting urgent imaging",
+    "Check oxygen saturation; <90% or desaturation on exertion supports significant ventilation‑perfusion mismatch"
+   ],
+   "t": [
+    {
+     "a": "D‑dimer",
+     "b": "Negative result (<500 µg/L) rules out PE in low‑risk patients; positive result requires imaging"
+    },
+    {
+     "a": "CT pulmonary angiography",
+     "b": "Shows intraluminal filling defects; gold standard for diagnosing PE"
+    },
+    {
+     "a": "Ventilation‑perfusion scan",
+     "b": "Used when CT unavailable or contraindicated; mismatched perfusion defects indicate PE"
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Detects right‑ventricular strain in massive PE; guides urgency of reperfusion"
+    }
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive care.",
+   "p": "Initial management stabilises haemodynamics and prevents clot propagation while definitive therapy is arranged.",
    "b": [
-    "Oxygen: titrate to SpO₂ ≥ 94% (≤ 88% in COPD).",
-    "Diuretics (e.g., furosemide) for fluid overload in heart failure.",
-    "Bronchodilators (short‑acting β2‑agonist) for asthma/COPD exacerbations.",
-    "Antibiotics for bacterial pneumonia; anti‑TB regimen for confirmed TB.",
-    "Trimethoprim‑sulfamethoxazole for PCP in HIV patients.",
-    "Analgesia (paracetamol) for pleuritic pain; avoid NSAIDs in severe renal disease."
+    "Give supplemental oxygen to maintain SpO₂ ≥ 94 %",
+    "If haemodynamically unstable, start rapid‑acting anticoagulant (e.g., unfractionated heparin) and consider thrombolysis",
+    "For stable patients, start low‑molecular‑weight heparin or fondaparinux as bridge to oral anticoagulant",
+    "Assess bleeding risk; with high risk, use inferior‑vena‑cava filter if anticoagulation contraindicated",
+    "Encourage early ambulation once anticoagulated and pain controlled",
+    "Educate patient on signs of recurrent VTE and need for follow‑up imaging"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Arrange review based on cause and severity.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Anticoagulants interrupt the coagulation cascade to prevent further clot growth and allow endogenous fibrinolysis.",
    "b": [
-    "Heart failure: review in 1 week, optimise diuretics, counsel on salt restriction.",
-    "TB: ensure directly observed therapy, monitor sputum conversion.",
-    "COPD: smoking cessation, inhaler technique check, vaccinate against influenza and pneumococcus."
+    "Unfractionated heparin: binds antithrombin, potentiates inhibition of factor IIa and Xa; IV, renal clearance, half‑life ≈ 1 h; monitor aPTT; contraindicated in heparin‑induced thrombocytopenia",
+    "Low‑molecular‑weight heparin: enhances antithrombin inhibition of factor Xa; subcutaneous, renal elimination, half‑life ≈ 4‑5 h; monitor anti‑Xa in severe renal impairment; avoid in active major bleeding",
+    "Fondaparinux: synthetic pentasaccharide, selective factor Xa inhibition via antithrombin; subcutaneous, renal elimination, half‑life ≈ 17 h; contraindicated in severe renal failure; minimal drug interactions",
+    "Direct oral anticoagulants (e.g., rivaroxaban, apixaban): direct factor Xa inhibition; oral absorption, hepatic metabolism (CYP3A4), renal excretion, half‑life ≈ 9‑12 h; avoid with strong CYP3A4 inhibitors; monitor renal function",
+    "Thrombolytics (alteplase): recombinant tissue‑type plasminogen activator, converts plasminogen to plasmin; IV bolus, hepatic clearance, half‑life ≈ 5 min; major bleeding risk, contraindicated in recent surgery or intracranial haemorrhage"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic dyspnoea but have distinct management.",
+   "h": "Children, pregnancy and older people",
+   "p": "Special populations require adjusted diagnostic pathways and drug choices to balance efficacy and safety.",
    "b": [
-    "Chest pain from myocardial infarction – focus on ECG and cardiac enzymes.",
-    "Anxiety‑related hyperventilation – look for normal oxygenation and psychosocial triggers.",
-    "Anemia‑related fatigue – check hemoglobin; treat with transfusion if severe."
+    "In children, use age‑adjusted Wells score; imaging preference is ventilation‑perfusion scan to limit radiation",
+    "Pregnant women: prioritize compression ultrasound of legs; if PE suspected, use ventilation‑perfusion scan; treat with low‑molecular‑weight heparin, avoid warfarin",
+    "Elderly: higher bleeding risk; prefer low‑molecular‑weight heparin with dose reduction if creatinine clearance < 30 mL/min",
+    "Monitor anti‑Xa levels in pregnancy and renal impairment rather than routine aPTT",
+    "Educate caregivers on signs of bleeding and importance of adherence to follow‑up appointments"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
+   "h": "Exam approach",
+   "p": "Assess dyspnoea by characterising onset, severity, and associated features, then perform a focused physical exam to identify cardiac, pulmonary or systemic causes.",
    "b": [
-    "Normal chest X‑ray does not exclude early pulmonary embolism.",
-    "Mild leukocytosis may be absent in HIV‑related infections.",
-    "SpO₂ can be falsely high in carbon monoxide poisoning."
+    "Ask onset: sudden suggests embolism or pneumothorax; gradual points to heart failure or COPD.",
+    "Determine orthopnoea, paroxysmal nocturnal dyspnoea, and exertional limitation to gauge cardiac reserve.",
+    "Inspect for cyanosis, use of accessory muscles, and chest wall deformities indicating chronic lung disease.",
+    "Palpate for tracheal deviation, tactile fremitus, and peripheral oedema suggesting fluid overload.",
+    "Auscultate for bibasal crackles (pulmonary oedema), pleural rub (pleuritis), or absent breath sounds (pneumothorax).",
+    "Measure respiratory rate, oxygen saturation, and pulse; tachypnoea with low saturation supports ventilation‑perfusion mismatch."
+   ],
+   "t": [
+    {
+     "a": "Chest radiograph",
+     "b": "Identifies pneumothorax, pleural effusion, cardiomegaly, or pulmonary infiltrates; normal film does not exclude embolism."
+    },
+    {
+     "a": "ECG",
+     "b": "Looks for sinus tachycardia, S1Q3T3 pattern, or new right‑bundle branch block suggesting pulmonary embolism."
+    },
+    {
+     "a": "Point‑of‑care ultrasound",
+     "b": "Detects B‑lines (interstitial fluid), pleural sliding loss (pneumothorax), and right‑ventricular dilation indicating strain."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset severe dyspnoea with chest pain or syncope",
-  "SpO₂ persistently < 85% despite oxygen",
-  "Rapidly rising respiratory rate > 30/min with use of accessory muscles",
-  "Altered consciousness or hemodynamic instability"
+  "Sudden severe breathlessness",
+  "Chest pain that is pleuritic and worsening",
+  "Syncope or near‑syncope",
+  "Hypotension (systolic <90 mmHg) or shock",
+  "Severe hypoxia (SpO₂ < 90% on room air)"
  ],
  "faq": [
   {
-   "q": "Why does heart failure cause dyspnoea?",
-   "a": "Elevated left‑ventricular pressure backs up into pulmonary veins, causing interstitial oedema that stiffens the lung and impairs gas exchange."
+   "q": "What is the most important initial investigation for suspected pulmonary embolism?",
+   "a": "A bedside transthoracic echocardiogram looking for right‑ventricular strain while arranging definitive imaging."
   },
   {
-   "q": "When is a chest X‑ray essential?",
-   "a": "In any acute dyspnoea to look for pneumonia, effusion, pneumothorax, or cardiomegaly, especially when bedside ultrasound is unavailable."
+   "q": "Which clinical score helps estimate pre‑test probability of pulmonary embolism?",
+   "a": "The Wells score, categorising patients as low, intermediate or high probability."
   },
   {
-   "q": "Can TB present with isolated dyspnoea?",
-   "a": "Yes; primary or re‑activation TB may cause progressive dyspnoea with a dry cough and normal early X‑ray, so sputum testing is crucial in endemic areas."
+   "q": "Why is anticoagulation started before confirmatory imaging?",
+   "a": "Because early anticoagulation reduces mortality and prevents clot propagation while awaiting results."
   }
  ],
  "exam": [
-  "What immediate bedside maneuver distinguishes a tension pneumothorax from severe asthma? — Look for absent breath sounds, hyper‑resonance, and tracheal deviation; treat with needle decompression.",
-  "A 45‑year‑old farmer with chronic cough presents with worsening dyspnoea; what is the most likely diagnosis and why? — COPD from biomass exposure; chronic productive cough, FEV₁/FVC <0.7, limited reversibility.",
-  "How would you prioritize investigations for a HIV‑positive patient with dyspnoea and dry cough in a district hospital? — Pulse oximetry, bedside ultrasound, sputum GeneXpert, and if possible ABG; treat PCP if SpO₂ < 92% and chest X‑ray shows ground‑glass.",
-  "Why is a high‑dose diuretic preferred over a vasodilator in acute decompensated heart failure with pulmonary oedema? — Diuretics remove excess fluid rapidly, reducing pulmonary capillary pressure; vasodilators may worsen hypotension.",
-  "Explain the pathophysiological reason for orthopnoea in left‑sided heart failure. — Supine position increases venous return, raising pulmonary capillary pressure and causing fluid transudation, worsening breathlessness.",
-  "What are the red‑flag signs that convert a stable dyspnoea presentation into an emergency? — Sudden severe dyspnoea, SpO₂ <85%, hypotension, altered mental status, and signs of shock.",
-  "When is non‑invasive ventilation indicated for dyspnoea, and why might it be unavailable in low‑resource settings? — Indicated for hypercapnic respiratory failure (COPD exacerbation) when PaCO₂ >45 mmHg and pH <7.35; lack of machines or electricity limits use.",
-  "How does anemia cause dyspnoea, and when should you transfuse in a low‑resource hospital? — Reduced oxygen‑carrying capacity forces higher cardiac output and ventilation; transfuse when Hb <7 g/dL or symptomatic with tissue hypoxia."
+  "What history elements raise suspicion for pulmonary embolism — Recent immobilisation, surgery, cancer, previous VTE, oral contraceptives, leg swelling, pleuritic chest pain, sudden dyspnoea.",
+  "How do you differentiate pulmonary embolism from acute heart failure on exam — PE: clear lungs, normal JVP, no peripheral oedema; HF: bibasal crackles, elevated JVP, peripheral oedema, S3.",
+  "What is the next step after a high Wells score and positive D‑dimer? — Proceed to definitive imaging, preferably CT pulmonary angiography if available; otherwise V/Q scan.",
+  "Why is thrombolysis indicated in massive pulmonary embolism? — Hemodynamic instability (hypotension or shock) despite anticoagulation; thrombolysis rapidly dissolves clot and restores perfusion.",
+  "What contraindications would prevent use of systemic thrombolysis? — Recent intracranial surgery, active bleeding, stroke within 3 months, known intracranial neoplasm, uncontrolled hypertension.",
+  "Which bedside ultrasound finding supports the diagnosis of pulmonary embolism? — Right‑ventricular dilatation with hypokinesis of the free wall and preserved apical contractility (McConnell sign).",
+  "How is anticoagulation initiated in a patient with suspected PE and normal renal function? — Start low‑molecular‑weight heparin (e.g., enoxaparin) at weight‑adjusted dose subcutaneously.",
+  "What monitoring is required after starting anticoagulation for PE? — Observe for bleeding, check platelet count if using heparin, assess renal function for dose adjustment, monitor clinical response.",
+  "Why are direct oral anticoagulants preferred for many patients with PE? — Fixed dosing, no routine laboratory monitoring, rapid onset, and comparable efficacy to warfarin.",
+  "When is an inferior vena cava filter indicated in PE management? — When anticoagulation is absolutely contraindicated or recurrent emboli occur despite therapeutic anticoagulation.",
+  "What long‑term follow‑up is needed after a first unprovoked PE? — Evaluate for underlying thrombophilia, assess need for indefinite anticoagulation, and monitor for chronic thromboembolic pulmonary hypertension.",
+  "How does pregnancy alter the diagnostic approach to suspected PE? — Avoid radiation; use compression ultrasound of the legs first, and if needed, ventilation‑perfusion scan; anticoagulate with low‑molecular‑weight heparin."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55‑year‑old man with long‑standing COPD presents with worsening dyspnoea on exertion, a productive cough and a low‑grade fever. Which pathophysiological mechanism most directly explains his increased work of breathing?",
+   "o": [
+    "Airway obstruction causing increased airway resistance",
+    "Loss of alveolar capillary surface area due to emphysema",
+    "Reduced diaphragmatic contractility from malnutrition",
+    "Pulmonary vasoconstriction leading to right‑heart strain",
+    "Pleural effusion limiting lung expansion"
+   ],
+   "a": 0,
+   "e": "Airway obstruction increases resistance and the effort needed to generate tidal flow, directly raising work of breathing. Emphysema reduces surface area but does not acutely raise effort; malnutrition and vasoconstriction affect ventilation later; pleural effusion is not present."
+  },
+  {
+   "q": "A 30‑year‑old woman with HIV presents with progressive dyspnoea, dry cough and oxygen saturation of 84 % on room air. Chest CT shows bilateral ground‑glass opacities. Which investigation is most specific for confirming the suspected diagnosis?",
+   "o": [
+    "Sputum Gram stain",
+    "Serum β‑D‑glucan assay",
+    "Bronchoalveolar lavage with silver stain",
+    "Arterial blood gas analysis",
+    "Chest X‑ray"
+   ],
+   "a": 2,
+   "e": "Bronchoalveolar lavage with silver stain visualises Pneumocystis jirovecii, the organism causing PCP. β‑D‑glucan is sensitive but not specific; sputum Gram stain misses this organism; ABG shows hypoxaemia but not etiology; chest X‑ray is non‑specific."
+  },
+  {
+   "q": "A 68‑year‑old man with known ischaemic cardiomyopathy (EF 30 %) reports a 2‑week history of worsening dyspnoea on exertion and left‑sided pleuritic chest pain. Which bedside sign most strongly suggests pulmonary congestion rather than pulmonary embolism?",
+   "o": [
+    "Bibasal crackles on auscultation",
+    "Unilateral leg swelling",
+    "Pleural friction rub",
+    "Elevated respiratory rate",
+    "Hypotension"
+   ],
+   "a": 0,
+   "e": "Bibasal crackles indicate fluid in alveolar spaces, typical of pulmonary congestion. Leg swelling may occur in both; friction rub suggests pleuritis; tachypnoea is non‑specific; hypotension is more common in massive PE."
+  },
+  {
+   "q": "A patient presents with sudden onset dyspnoea, pleuritic chest pain and tachycardia. Which laboratory test, when markedly elevated, most supports the diagnosis of acute pulmonary embolism?",
+   "o": [
+    "Serum troponin I",
+    "Serum BNP",
+    "D‑dimer",
+    "Serum lactate",
+    "C‑reactive protein"
+   ],
+   "a": 2,
+   "e": "A markedly elevated D‑dimer reflects activation of coagulation and fibrinolysis and is used to rule out PE when low. Troponin and BNP may rise in right‑heart strain but are not primary screening tools; lactate and CRP are non‑specific."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with suspected heart failure cannot obtain a BNP test. Which chest‑radiograph finding is most reliable for supporting the diagnosis?",
+   "o": [
+    "Kerley B lines",
+    "Cardiothoracic ratio greater than 0.5",
+    "Pleural effusion on the right side only",
+    "Hyperinflated lungs",
+    "Mediastinal shift to the left"
+   ],
+   "a": 1,
+   "e": "A cardiothoracic ratio greater than 0.5 on a PA film indicates cardiomegaly, a classic sign of chronic heart failure. Kerley B lines are subtle and often missed; unilateral effusion is non‑specific; hyperinflation suggests COPD; mediastinal shift implies volume loss."
+  },
+  {
+   "q": "A 45‑year‑old woman with asthma reports increasing dyspnoea and wheeze despite regular inhaled corticosteroid use. Which spirometric pattern best confirms an acute exacerbation?",
+   "o": [
+    "Reduced FEV1 with normal FVC, FEV1/FVC ratio <70 %",
+    "Increased total lung capacity with normal FEV1/FVC",
+    "Reduced FEV1 and reduced FVC with unchanged ratio",
+    "Elevated FEV1/FVC ratio above 80 %",
+    "Normal spirometry with reduced diffusion capacity"
+   ],
+   "a": 0,
+   "e": "An acute asthma exacerbation shows a reduced FEV1, relatively preserved FVC, and a lowered FEV1/FVC ratio (<70 %). The other patterns describe restrictive disease, chronic obstruction, or normal lung function."
+  },
+  {
+   "q": "A 45‑year‑old farmer presents with sudden onset pleuritic chest pain, tachycardia 110/min, oxygen saturation 88% on room air, and unilateral leg swelling. Which is the most appropriate initial diagnostic test?",
+   "o": [
+    "Chest X‑ray",
+    "D‑dimer assay",
+    "Ventilation‑perfusion scan",
+    "CT pulmonary angiography",
+    "Echocardiography"
+   ],
+   "a": 3,
+   "e": "CT pulmonary angiography directly visualises emboli and is first‑line in hemodynamically stable patients. Chest X‑ray is non‑specific, D‑dimer is useful only if low pre‑test probability, V/Q scan is secondary when CT unavailable, echo assesses right heart but not diagnosis."
+  },
+  {
+   "q": "In a patient with confirmed massive pulmonary embolism and persistent hypotension, which drug is recommended as first‑line reperfusion therapy?",
+   "o": [
+    "Unfractionated heparin",
+    "Low‑molecular‑weight heparin",
+    "Alteplase (tPA)",
+    "Atenolol",
+    "Nifedipine"
+   ],
+   "a": 2,
+   "e": "Alteplase is the thrombolytic of choice for massive PE with shock. Unfractionated heparin prevents propagation but does not dissolve clot. LMWH is for submassive PE. Beta‑blocker and calcium channel blocker are irrelevant."
+  },
+  {
+   "q": "A 30‑week pregnant woman develops dyspnoea and pleuritic pain. Imaging confirms pulmonary embolism. Which anticoagulant is safest for her?",
+   "o": [
+    "Warfarin",
+    "Unfractionated heparin",
+    "Low‑molecular‑weight heparin",
+    "Rivaroxaban",
+    "Aspirin"
+   ],
+   "a": 1,
+   "e": "Unfractionated heparin does not cross placenta and has a short half‑life, making it safest in pregnancy. LMWH is also safe but UFH is preferred when delivery timing is uncertain. Warfarin and DOACs are teratogenic."
+  },
+  {
+   "q": "Which complication is most likely to develop within the first week after a large pulmonary embolism if untreated?",
+   "o": [
+    "Pulmonary hypertension",
+    "Deep‑vein thrombosis recurrence",
+    "Right‑ventricular failure",
+    "Pleural effusion",
+    "Bronchiectasis"
+   ],
+   "a": 2,
+   "e": "Acute right‑ventricular failure can occur rapidly due to sudden pressure overload. Chronic pulmonary hypertension develops later. DVT recurrence is possible but not the immediate hallmark. Pleural effusion and bronchiectasis are unrelated."
+  },
+  {
+   "q": "A patient with acute pulmonary embolism is started on anticoagulation. Which sign indicates successful treatment during follow‑up?",
+   "o": [
+    "Resolution of pleuritic pain within 24 h",
+    "Normalization of D‑dimer after 1 week",
+    "Decrease in right‑ventricular systolic pressure on echo after 3 months",
+    "Absence of leg swelling after 2 days",
+    "Improvement in oxygen saturation to >95% within 6 h"
+   ],
+   "a": 2,
+   "e": "A fall in right‑ventricular systolic pressure on echocardiography reflects reduced pulmonary artery pressure and is a reliable marker of treatment response. Pain and saturation improve early but are non‑specific. D‑dimer may remain elevated; leg swelling may persist despite adequate therapy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the three most important historical features that help differentiate acute pulmonary embolism from heart failure in a patient presenting with dyspnoea.",
+   "marks": 5,
+   "answer": "1. Sudden onset dyspnoea, often at rest. 2. Pleuritic chest pain that worsens on deep inspiration. 3. Absence of orthopnoea, peripheral oedema or raised JVP; presence of risk factors such as recent immobilisation, surgery or active cancer."
+  },
+  {
+   "q": "What bedside examination finding is most suggestive of pulmonary embolism and how is it elicited?",
+   "marks": 5,
+   "answer": "A pleural friction rub heard over the affected hemithorax, best heard with the stethoscope diaphragm during deep inspiration, indicating inflamed pleura from infarction."
+  },
+  {
+   "q": "Name two first‑line investigations for suspected acute pulmonary embolism and the key result each provides.",
+   "marks": 5,
+   "answer": "1. D‑dimer – a negative result (<500 µg/L) virtually excludes PE in low‑risk patients. 2. CT pulmonary angiography – visualises filling defects in pulmonary arteries, confirming PE."
+  },
+  {
+   "q": "Outline the initial management steps for a haemodynamically stable patient with confirmed pulmonary embolism.",
+   "marks": 5,
+   "answer": "1. Start therapeutic anticoagulation with low‑molecular‑weight heparin (adjusted for weight and renal function). 2. Provide supplemental oxygen to maintain SpO2 ≥ 94 %. 3. Assess for contraindications to anticoagulation and arrange early discharge planning if appropriate."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the approach to a patient with acute dyspnoea in a low‑resource setting, covering differential diagnosis, pathophysiology, clinical assessment, investigations and management, with emphasis on distinguishing pulmonary embolism from heart failure.",
+   "marks": 20,
+   "answer": "**Differential diagnosis (4 marks)** Identify common causes: pulmonary embolism, acute decompensated heart failure, pneumonia, COPD exacerbation, asthma, pneumothorax, anemia. Prioritise life‑threatening conditions. **Pathophysiology (4 marks)** Pulmonary embolism blocks pulmonary arteries, raising right‑ventricular afterload, causing ventilation‑perfusion mismatch and hypoxaemia. Heart failure leads to left‑sided pressure overload, pulmonary congestion, interstitial oedema and reduced lung compliance. **History and examination (4 marks)** Determine onset (sudden vs gradual), pleuritic pain, orthopnoea, leg swelling, recent immobilisation, surgery, cancer, fever. Examine for JVP elevation, peripheral oedema, bibasal crackles, wheeze, friction rub, asymmetrical chest expansion, and signs of deep‑vein thrombosis. **Investigations (4 marks)** In low‑resource hospitals: bedside pulse oximetry, ECG (right‑axis deviation, S1Q3T3 for PE; LV hypertrophy for HF), bedside ultrasound – focused cardiac (right‑ventricular dilation suggests PE) and lung (B‑lines for HF). If available, D‑dimer (rule‑out in low‑risk) and chest X‑ray (clear lungs in PE, cardiomegaly/Kerley B lines in HF). Use clinical decision rules (Wells or revised Geneva) to stratify risk. **Management (4 marks)** For suspected PE with high clinical probability: give therapeutic low‑molecular‑weight heparin immediately (adjust for renal function). For haemodynamically unstable PE, arrange rapid transfer for thrombolysis if possible. For heart failure, provide oxygen, diuretics (if fluid overload) and treat underlying cause; avoid excessive fluids. Monitor vitals, oxygen saturation and urine output. Educate on early mobilisation and prophylaxis. **Complications and follow‑up (2 marks)** PE may cause chronic thrombo‑embolic pulmonary hypertension; HF may progress to refractory oedema. Arrange outpatient anticoagulation review, echocardiography for RV function, and education on symptom warning signs."
+  },
+  {
+   "q": "Explain the mechanisms by which pleuritic chest pain and hypoxaemia develop in acute pulmonary embolism, and describe how these features guide diagnosis and treatment.",
+   "marks": 20,
+   "answer": "**Mechanism of pleuritic pain (5 marks)** Embolic occlusion causes distal infarction of lung parenchyma. Necrotic tissue irritates the visceral pleura, producing sharp pain that worsens with deep inspiration as the pleura stretches. **Mechanism of hypoxaemia (5 marks)** Ventilation‑perfusion mismatch occurs because obstructed vessels receive ventilation but no perfusion, while adjacent areas are perfused but poorly ventilated. This reduces arterial oxygen tension and triggers tachypnoea. **Diagnostic relevance (5 marks)** Pleuritic pain and sudden hypoxaemia raise suspicion for PE, especially with risk factors. They prompt use of clinical decision rules, bedside ultrasound for right‑ventricular strain, and urgent imaging (CT pulmonary angiography) when available. **Therapeutic implications (5 marks)** Recognition of hypoxaemia mandates supplemental oxygen to maintain SpO2 ≥ 94 %. Pleuritic pain signals possible infarction; anticoagulation is started promptly to prevent propagation. In severe cases with haemodynamic compromise, thrombolysis is considered. Monitoring pain resolution helps assess treatment response."
+  }
  ],
  "related": [
-  "Acute heart failure",
-  "Pneumonia",
-  "Pulmonary embolism",
-  "Chronic obstructive pulmonary disease",
-  "Tuberculosis",
-  "Pneumocystis jirovecii pneumonia",
-  "Anemia"
+  "Deep vein thrombosis",
+  "Chronic thromboembolic pulmonary hypertension",
+  "Right‑ventricular failure",
+  "Ventilation‑perfusion scanning",
+  "D‑dimer testing",
+  "Low‑molecular‑weight heparin",
+  "Direct oral anticoagulants",
+  "Inferior vena cava filter"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam allow rapid discrimination between cardiac, pulmonary, haematologic and psychogenic dyspnoea, even where investigations are limited.",
-    "b": [
-     "Onset: sudden (PE, pneumothorax) vs gradual (CHF, COPD, anaemia).",
-     "Duration: minutes‑hours (acute) vs days‑weeks (chronic).",
-     "Triggers: exertion, lying flat, allergens, recent surgery, travel, infection symptoms.",
-     "Associated symptoms: chest pain, cough, fever, wheeze, orthopnoea, PND, haemoptysis, leg swelling, anxiety.",
-     "Context: HIV status, TB exposure, pregnancy, recent blood loss, medication use (NSAIDs, opioids).",
-     "Severity: Modified Borg Scale (0‑10) and WHO functional class for chronic disease.",
-     "Red‑flag queries: syncope, altered mental status, hypotension, SpO₂ < 85 % on room air."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for use of accessory muscles, tripod position, cyanosis, clubbing, chest wall deformities; positive indicates increased work of breathing or chronic hypoxia."
-     },
-     {
-      "a": "Palpation – tactile fremitus",
-      "b": "Feel for vibration over bronchi; increased fremitus suggests consolidation, decreased suggests pleural effusion or pneumothorax; cannot differentiate cause of consolidation."
-     },
-     {
-      "a": "Percussion",
-      "b": "Dullness = fluid or consolidation; hyper‑resonance = air‑filled space (pneumothorax, emphysema); cannot quantify volume of fluid."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Crackles (fluid, fibrosis), wheeze (airway obstruction), pleural rub (pleuritis), absent breath sounds (large effusion or pneumothorax); cannot assess severity of obstruction."
-     },
-     {
-      "a": "Chest expansion",
-      "b": "Measure bilateral movement; asymmetry suggests unilateral pathology (effusion, pneumothorax, lobar collapse)."
-     },
-     {
-      "a": "Jugular venous pressure (JVP)",
-      "b": "Elevated JVP indicates right‑sided pressure overload (CHF, PE); normal JVP does not exclude left‑sided failure."
-     },
-     {
-      "a": "Peripheral oedema and hepato‑jugular reflux",
-      "b": "Suggest systemic congestion; absent does not rule out early cardiac dyspnoea."
-     },
-     {
-      "a": "Bedside point‑of‑care ultrasound (if available)",
-      "b": "Detect B‑lines (interstitial edema), pleural sliding (rules out pneumothorax), effusion size; cannot replace formal chest X‑ray for detailed anatomy."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Prioritise tests that answer a specific clinical question; use algorithms that adapt when a test is unavailable.",
-    "b": [
-     "Pulse oximetry – immediate oxygenation status; SpO₂ < 94 % (≥ 88 % in COPD) triggers supplemental O₂.",
-     "Chest X‑ray – first‑line imaging; look for infiltrates, effusion, pneumothorax, cardiomegaly, pulmonary congestion.",
-     "ECG – screens for ischemia, arrhythmia, right‑heart strain; new ST changes suggest cardiac cause.",
-     "Full blood count – anaemia (Hb < 8 g/dL) or leukocytosis; severe anaemia explains dyspnoea, triggers transfusion.",
-     "Serum electrolytes & renal function – detect metabolic acidosis, hyper‑kalaemia, renal failure that may worsen dyspnoea.",
-     "Arterial blood gas (if available) – assess PaO₂, PaCO₂, pH; PaO₂ < 60 mmHg or PaCO₂ > 45 mmHg guides ventilation support.",
-     "D‑dimer – rule‑out PE in low‑risk patients; negative (< 500 ng/mL) essentially excludes PE.",
-     "Sputum microscopy (Ziehl‑Neelsen) – for TB in HIV‑positive or chronic cough; positive confirms mycobacterial infection.",
-     "HIV rapid test – influences differential (TB, PCP, lymphoma).",
-     "Echocardiography (portable) – evaluates LV function, pericardial effusion; EF < 40 % supports heart failure."
-    ],
-    "t": [
-     {
-      "a": "Chest X‑ray – What is the anatomic cause?",
-      "b": "Consolidation = pneumonia/TB; fluid level = pleural effusion; absent lung markings + hyper‑lucency = pneumothorax; cardiomegaly = chronic heart failure."
-     },
-     {
-      "a": "D‑dimer – Does PE need imaging?",
-      "b": "Result < 500 ng/mL in low‑risk patient rules out PE; if ≥ 500 ng/mL proceed to CT‑PA or bedside ultrasound."
-     },
-     {
-      "a": "Serum‑ascites albumin gradient (SAAG) – Not directly for dyspnoea but for pleural fluid analysis.",
-      "b": "SAAG ≥ 1.1 g/dL indicates transudate (CHF, cirrhosis); < 1.1 g/dL indicates exudate (infection, malignancy)."
-     },
-     {
-      "a": "Pleural fluid analysis – What type of effusion?",
-      "b": "Light’s criteria: pleural protein/serum protein > 0.5 or LDH ratio > 0.6 or pleural LDH > 2/3 upper normal = exudate; exudate + lymphocyte predominance suggests TB."
-     },
-     {
-      "a": "ABG – Is there respiratory failure?",
-      "b": "PaO₂ < 60 mmHg = hypoxemia; PaCO₂ > 45 mmHg = hypercapnia; pH < 7.35 with high PaCO₂ indicates need for ventilation support."
-     },
-     {
-      "a": "Echocardiography – Is cardiac dysfunction present?",
-      "b": "EF < 40 % or right‑ventricular dilation with McConnell’s sign supports heart failure or massive PE; absent findings shift focus to pulmonary causes."
-     },
-     {
-      "a": "Point‑of‑care ultrasound – Does lung sliding exist?",
-      "b": "Absent sliding with lung point = pneumothorax; multiple B‑lines = interstitial edema; cannot replace CT for detailed PE assessment."
-     },
-     {
-      "a": "When a test is unavailable",
-      "b": "Rely on bedside clinical algorithm: e.g., if ABG unavailable, use SpO₂ < 85 % and mental status to decide on ventilation; if D‑dimer unavailable, use Wells score to decide on imaging."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine history, exam and targeted investigations to place dyspnoea into a recognised classification that guides urgency and treatment.",
-    "b": [
-     "Acute severe dyspnoea with SpO₂ < 85 % or altered mental status = emergency; immediate airway, O₂, and cause‑specific therapy.",
-     "Moderate dyspnoea (Borg 4‑6) with stable vitals = urgent assessment; admit if underlying cardiac or pulmonary disease likely.",
-     "Mild dyspnoea (Borg ≤ 3) with no organ dysfunction = outpatient work‑up unless red‑flags present.",
-     "WHO functional class I‑IV for chronic disease: I = no limitation, IV = symptoms at rest; used for COPD, asthma, heart failure.",
-     "PE severity index (PESI) – low‑risk (class I‑II) may be managed outpatient if resources allow; high‑risk (≥ III) requires admission.",
-     "Heart failure NYHA class I‑IV aligns with Borg scale; NYHA III‑IV often need diuretics and possible NIV.",
-     "TB severity: smear‑positive pulmonary disease with extensive infiltrates = high transmission risk; start isolation and treatment promptly."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several entities mimic dyspnoea; a focused comparison table helps avoid misdiagnosis.",
-    "t": [
-     {
-      "a": "Tension pneumothorax vs severe asthma",
-      "b": "Unilateral hyper‑resonance, absent breath sounds, and tracheal deviation (late) point to tension; asthma shows diffuse wheeze, prolonged expiration, normal percussion."
-     },
-     {
-      "a": "Pleural effusion vs massive atelectasis",
-      "b": "Effusion: dullness, decreased tactile fremitus, fluid level on X‑ray; atelectasis: bronchial breath sounds, increased fremitus, shift toward side of collapse."
-     },
-     {
-      "a": "Pulmonary embolism vs pneumonia",
-      "b": "PE: pleuritic pain, tachycardia, clear lungs, normal or low fever; pneumonia: productive cough, fever, localized crackles, infiltrate on X‑ray."
-     },
-     {
-      "a": "Anemia vs cardiac failure",
-      "b": "Anemia: low Hb, normal cardiac exam, high-output signs; heart failure: elevated JVP, peripheral oedema, cardiomegaly on X‑ray."
-     },
-     {
-      "a": "Anxiety‑induced hyperventilation vs metabolic acidosis",
-      "b": "Anxiety: rapid shallow breathing, normal ABG or mild respiratory alkalosis; metabolic acidosis: low pH, low HCO₃⁻, compensatory hyperventilation."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides acute and chronic dyspnoea care, beginning with airway, oxygen and immediate safety, then addressing the underlying cause, monitoring response and escalating when thresholds are crossed.",
-    "b": [
-     "1. Assess airway and breathing; give high‑flow O₂ to keep SpO₂ ≥ 94 % (≤ 88 % in COPD).",
-     "2. Position upright, give bronchodilator inhaler (short‑acting β2‑agonist ± anticholinergic) if wheeze present.",
-     "3. If cardiac cause suspected, start loop diuretic (e.g., furosemide) and consider IV nitrates; avoid pure vasodilators in preload‑dependent shock.",
-     "4. For suspected infection, start empiric antibiotics covering local pathogens (e.g., TB, bacterial pneumonia, PCP) after cultures if possible.",
-     "5. Initiate anticoagulation (low‑molecular‑weight heparin) when pulmonary embolism is likely and no contraindication.",
-     "6. Monitor vitals, urine output, repeat SpO₂, and mental status every 15 min initially; watch for rising lactate or worsening acidosis.",
-     "7. Escalate to non‑invasive ventilation if SpO₂ < 85 % despite O₂, respiratory rate > 30, or PaCO₂ rising; intubate if mental status deteriorates.",
-     "8. Refer to higher‑level centre for tension pneumothorax, massive hemothorax, or refractory shock."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects, drug‑drug interactions and mitigation strategies for the medicines most often used in dyspnoea.",
-    "b": [
-     "Loop diuretics may cause hypokalaemia; give potassium‑sparing agent or replace K⁺ if serum < 3.5 mmol/L.",
-     "β2‑agonists can provoke tachycardia and hypokalaemia; monitor heart rate and electrolytes, avoid in severe arrhythmia.",
-     "Anticholinergics may precipitate urinary retention in elderly; assess bladder function before use.",
-     "Heparin can cause heparin‑induced thrombocytopenia; check platelet count after 5‑7 days, switch to alternative if falling >50 %.",
-     "Macrolide antibiotics (e.g., azithromycin) prolong QT; avoid with other QT‑prolonging drugs and monitor ECG if baseline QT > 450 ms.",
-     "Corticosteroids raise blood glucose; monitor glucose in diabetics and adjust insulin accordingly.",
-     "Nitroglycerin may cause severe hypotension in hypovolaemic patients; ensure adequate preload before administration."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise early signs of deterioration that demand rapid escalation or transfer.",
-    "b": [
-     "SpO₂ persistently < 85 % despite maximal O₂ → start NIV or intubation.",
-     "Respiratory rate ≥ 30 /min with use of accessory muscles → consider NIV.",
-     "New or worsening altered mental status → airway protection, urgent transfer.",
-     "Systolic blood pressure < 90 mmHg or MAP < 65 mmHg → treat shock, consider inotropes, refer.",
-     "Rapid rise in serum lactate (> 2 mmol/L) or worsening acidosis → investigate sepsis or tissue hypoxia, escalate care.",
-     "Development of new chest pain with unilateral absent breath sounds → suspect tension pneumothorax, perform immediate needle decompression."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions that modify presentation, investigations or treatment of dyspnoea in low‑resource settings.",
-    "b": [
-     "HIV infection: higher risk of PCP, TB and opportunistic infections; CD4 count guides prophylaxis, sputum GeneXpert if available.",
-     "Malnutrition lowers albumin, may mask pleural effusion size on ultrasound; use bedside thoracic tap for diagnosis.",
-     "Pregnancy: physiological dyspnoea, avoid teratogenic drugs (e.g., ACE inhibitors); use low‑dose steroids cautiously.",
-     "Diabetes: steroids and β2‑agonists raise glucose; monitor capillary glucose frequently.",
-     "Herbal remedies (e.g., kava) can depress respiration; ask about use and discontinue if respiratory depression present.",
-     "Alcohol excess predisposes to aspiration pneumonia and cardiomyopathy; consider liver function when prescribing diuretics.",
-     "Renal failure limits loop diuretic clearance and may cause fluid overload; use cautious dosing and monitor electrolytes.",
-     "Liver failure reduces synthesis of clotting factors; avoid invasive thoracentesis without correction of coagulopathy."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches for vulnerable populations and settings with limited resources.",
-    "b": [
-     "Children: use age‑appropriate respiratory scores (e.g., WHO pneumonia score); avoid adult‑dose diuretics, give nebulised salbutamol with spacer.",
-     "Pregnant women: prioritize maternal oxygenation, use low‑molecular‑weight heparin for PE, avoid ACE inhibitors and high‑dose diuretics.",
-     "Elderly: start diuretics low‑dose, watch for orthostatic hypotension; prefer inhaled bronchodilators over systemic β‑agonists.",
-     "People with HIV: start cotrimoxazole prophylaxis if CD4 < 200, treat PCP with high‑dose TMP‑SMX, consider adjunctive steroids for severe disease.",
-     "Low‑resource hospitals: use bedside ultrasound for pleural effusion, pneumothorax and IVC assessment; rely on clinical scoring when labs unavailable."
-    ]
-   }
-  ],
-  "facts": [
-   "Modified Borg Scale 0‑10: ≤3 mild, 4‑6 moderate, ≥7 severe",
-   "SpO₂ target 94% (≤88% in COPD)",
-   "Pneumothorax: unilateral hyper‑resonance, absent breath sounds, tracheal deviation late",
-   "PE: sudden dyspnoea, pleuritic pain, tachycardia, hypoxia, normal chest auscultation",
-   "Atelectasis: dullness, decreased breath sounds, shift toward affected side",
-   "Hemothorax: bloody fluid, low haemoglobin, hypotension",
-   "COPD exacerbation: prolonged expiration, wheeze, use of accessory muscles",
-   "Anemia: dyspnoea when Hb <8 g/dL in low‑resource settings"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What bedside manoeuvre distinguishes tension pneumothorax from severe asthma?",
-    "a": "Check for unilateral hyper‑resonance and absent breath sounds; absence of wheeze and presence of tracheal deviation favour pneumothorax.",
-    "hot": true
-   },
-   {
-    "q": "A 45‑year‑old farmer with chronic cough presents with worsening dyspnoea; what is the most likely diagnosis?",
-    "a": "Pulmonary tuberculosis, given chronic cough, low‑resource setting and high prevalence.",
-    "hot": true
-   },
-   {
-    "q": "How would you prioritise investigations for an HIV‑positive patient with dyspnoea and dry cough?",
-    "a": "Start with chest X‑ray, sputum microscopy for AFB, pulse oximetry, and CBC; if hypoxia or abnormal X‑ray, add ABG and consider empiric TB treatment.",
-    "hot": true
-   },
-   {
-    "q": "Why is a high‑dose diuretic preferred over a vasodilator in acute decompensated heart failure with pulmonary oedema?",
-    "a": "Diuretics reduce preload and pulmonary congestion rapidly; vasodilators may worsen hypotension and are less effective in low‑output states.",
-    "hot": true
-   },
-   {
-    "q": "Explain the pathophysiological reason for orthopnoea in left‑sided heart failure.",
-    "a": "Left ventricular failure increases pulmonary venous pressure; lying flat raises venous return, worsening pulmonary congestion and causing dyspnoea.",
-    "hot": true
-   },
-   {
-    "q": "What red‑flag signs convert a stable dyspnoea presentation into an emergency?",
-    "a": "SpO₂ <85% despite O₂, altered mental status, hypotension, new arrhythmia, sudden severe chest pain, or signs of tension pneumothorax.",
-    "hot": true
-   },
-   {
-    "q": "When is non‑invasive ventilation indicated for dyspnoea, and why might it be unavailable in low‑resource settings?",
-    "a": "Indicated in acute hypercapnic respiratory failure (COPD) or early cardiogenic pulmonary oedema; may be unavailable due to cost, lack of equipment, or training.",
-    "hot": true
-   },
-   {
-    "q": "How does anemia cause dyspnoea, and when should you transfuse in a low‑resource hospital?",
-    "a": "Reduced oxygen carrying capacity leads to tissue hypoxia; transfuse if Hb <8 g/dL or symptomatic despite correction of causes.",
-    "hot": true
-   },
-   {
-    "q": "A 58‑year‑old postoperative patient has dyspnoea, dullness to percussion over the right lower zone, elevation of the right hemidiaphragm and tracheal shift toward the same side on X‑ray. What type of atelectasis is most likely?",
-    "a": "Lobar atelectasis of the right lower lobe; the shift toward the affected side reflects collapse.",
-    "past": true
-   },
-   {
-    "q": "A 54‑year‑old man presents with a 2‑week history of pleuritic chest pain and dyspnoea. Examination reveals stony dullness at the left lung base with absent breath sounds. Which physical sign best helps differentiate this?",
-    "a": "Absent breath sounds with dullness suggests pleural effusion; a positive fluid thrill or shifting dullness would confirm a large effusion.",
-    "past": true
-   },
-   {
-    "q": "A 50‑year‑old woman with breast cancer presents with a recurrent right‑sided pleural effusion causing severe dyspnoea. Fluid analysis shows a bloody appearance. Which measurement definitively confirms a haemothorax if suspected?",
-    "a": "Pleural fluid haemoglobin >50 g/L or pleural fluid/serum haemoglobin ratio >0.5 confirms haemothorax.",
-    "past": true
-   },
-   {
-    "q": "A 70‑year‑old man with a massive right‑sided pleural effusion is undergoing therapeutic thoracentesis to relieve severe dyspnoea. To prevent re‑expansion pulmonary oedema, what safety precaution must the clinician observe?",
-    "a": "Remove no more than 1.5 L at a time and monitor for sudden dyspnoea; avoid rapid large‑volume drainage.",
-    "past": true
-   },
-   {
-    "q": "An emergency department patient presents with severe dyspnoea and absent breath sounds on the left. Bedside thoracic ultrasound is performed as the gold standard imaging modality. What distinct advantage does ultrasound have?",
-    "a": "Rapid bedside diagnosis, no radiation, can detect pneumothorax, pleural effusion, and lung sliding in real time.",
-    "past": true
-   },
-   {
-    "q": "A 24‑year‑old tall, thin male presents with sudden‑onset right‑sided pleuritic chest pain and dyspnoea. Physical examination reveals hyper‑resonance and absent breath sounds on the right. What is the primary underlying pathology?",
-    "a": "Spontaneous primary pneumothorax due to rupture of subpleural blebs.",
-    "past": true
-   },
-   {
-    "q": "A 28‑year‑old woman with a history of recurrent wheezing presents with severe dyspnoea. On examination she has nasal polyps, and her symptoms are notably exacerbated whenever she takes pain medication for her headaches.",
-    "a": "Allergic bronchopulmonary aspergillosis or aspirin‑exacerbated respiratory disease; NSAIDs trigger bronchospasm.",
-    "past": true
-   },
-   {
-    "q": "A 45‑year‑old man presents with a left‑sided supraclavicular lymphadenopathy (Virchow's node), a persistent cough, and dyspnoea. Scrotal examination reveals a small, hard, painless intratesticular nodule. What do these findings suggest?",
-    "a": "Metastatic carcinoma (likely testicular) with widespread lymphatic spread; consider staging and palliative care.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following is the most appropriate first step in a patient with acute dyspnoea and SpO₂ 80% on room air?",
-    "o": [
-     "Administer high‑flow oxygen",
-     "Give intravenous morphine",
-     "Start nebulised salbutamol",
-     "Order an urgent chest X‑ray"
-    ],
-    "a": 0,
-    "e": "Immediate oxygen to correct hypoxia"
-   },
-   {
-    "q": "A patient with suspected pulmonary embolism has a Wells score of 4.5. What is the next best step?",
-    "o": [
-     "Order a CT pulmonary angiogram",
-     "Start anticoagulation",
-     "Perform a D‑dimer test",
-     "Give low‑dose aspirin"
-    ],
-    "a": 0,
-    "e": "Wells >4 warrants imaging"
-   },
-   {
-    "q": "Which sign is NOT typical of tension pneumothorax?",
-    "o": [
-     "Unilateral hyper‑resonance",
-     "Tracheal deviation away from the affected side",
-     "Bilateral wheeze",
-     "Absent breath sounds"
-    ],
-    "a": 2,
-    "e": "Bilateral wheeze is not seen"
-   },
-   {
-    "q": "In a patient with COPD exacerbation, which drug is contraindicated in the presence of severe hypoxaemia?",
-    "o": [
-     "Sodium bicarbonate",
-     "Hydrocortisone",
-     "Sodium chloride",
-     "Beta‑blocker"
-    ],
-    "a": 3,
-    "e": "Beta‑blockers worsen bronchospasm"
-   },
-   {
-    "q": "Which investigation is most useful to differentiate pleural effusion from atelectasis?",
-    "o": [
-     "Chest X‑ray",
-     "Thoracic ultrasound",
-     "Spirometry",
-     "Arterial blood gas"
-    ],
-    "a": 1,
-    "e": "Ultrasound shows fluid vs collapse"
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 32‑year‑old woman presents with sudden dyspnoea, chest pain, and tachycardia. She is a smoker, has no known cardiac disease, and reports a recent hiking trip. Examination shows unilateral hyper‑resonance and absent breath sounds on the left. SpO₂ 88% on 2 L O₂.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Spontaneous primary pneumothorax"
-     },
-     {
-      "q": "What bedside test confirms it?",
-      "a": "Lung ultrasound showing absent lung sliding"
-     },
-     {
-      "q": "What is the immediate management?",
-      "a": "Insert a small‑bore needle or chest tube to evacuate air"
-     }
-    ]
-   },
-   {
-    "v": "A 65‑year‑old man with known COPD presents with worsening dyspnoea, productive cough, and fever. He is on long‑acting bronchodilators. Examination shows bilateral wheeze, use of accessory muscles, and SpO₂ 90% on 2 L O₂. Chest X‑ray shows hyperinflated lungs with a new infiltrate.",
-    "qs": [
-     {
-      "q": "What is the most likely complication?",
-      "a": "Acute exacerbation of COPD with possible pneumonia"
-     },
-     {
-      "q": "Which investigation will guide antibiotic choice?",
-      "a": "Sputum Gram stain and culture"
-     },
-     {
-      "q": "What is the first step in management?",
-      "a": "Administer nebulised bronchodilators and systemic corticosteroids"
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all dyspnoea is cardiac; ignoring pulmonary causes",
-   "Using high‑dose vasodilators in acute pulmonary oedema",
-   "Treating anaemia with transfusion only when Hb <4 g/dL",
-   "Overlooking the need for oxygen titration in COPD",
-   "Failing to recognise tracheal deviation as a late sign of tension pneumothorax",
-   "Misinterpreting pleural fluid haemoglobin as a diagnostic criterion without ratio",
-   "Not using ultrasound to differentiate effusion from atelectasis",
-   "Assuming all pleural effusions are malignant in cancer patients"
-  ],
-  "exam": [
-   "What bedside manoeuvre distinguishes tension pneumothorax from severe asthma? — Check for unilateral hyper‑resonance and absent breath sounds; absence of wheeze and presence of tracheal deviation favour pneumothorax.",
-   "A 45‑year‑old farmer with chronic cough presents with worsening dyspnoea; what is the most likely diagnosis? — Pulmonary tuberculosis, given chronic cough, low‑resource setting and high prevalence.",
-   "How would you prioritise investigations for an HIV‑positive patient with dyspnoea and dry cough? — Start with chest X‑ray, sputum microscopy for AFB, pulse oximetry, and CBC; if hypoxia or abnormal X‑ray, add ABG and consider empiric TB treatment.",
-   "Why is a high‑dose diuretic preferred over a vasodilator in acute decompensated heart failure with pulmonary oedema? — Diuretics reduce preload and pulmonary congestion rapidly; vasodilators may worsen hypotension and are less effective in low‑output states.",
-   "Explain the pathophysiological reason for orthopnoea in left‑sided heart failure. — Left ventricular failure increases pulmonary venous pressure; lying flat raises venous return, worsening pulmonary congestion and causing dyspnoea.",
-   "What red‑flag signs convert a stable dyspnoea presentation into an emergency? — SpO₂ <85% despite O₂, altered mental status, hypotension, new arrhythmia, sudden severe chest pain, or signs of tension pneumothorax.",
-   "When is non‑invasive ventilation indicated for dyspnoea, and why might it be unavailable in low‑resource settings? — Indicated in acute hypercapnic respiratory failure (COPD) or early cardiogenic pulmonary oedema; may be unavailable due to cost, lack of equipment, or training.",
-   "How does anemia cause dyspnoea, and when should you transfuse in a low‑resource hospital? — Reduced oxygen carrying capacity leads to tissue hypoxia; transfuse if Hb <8 g/dL or symptomatic despite correction of causes.",
-   "A 58‑year‑old postoperative patient has dyspnoea, dullness to percussion over the right lower zone, elevation of the right hemidiaphragm and tracheal shift toward the same side on X‑ray. What type of atelectasis is most likely? — Lobar atelectasis of the right lower lobe; the shift toward the affected side reflects collapse.",
-   "A 54‑year‑old man presents with a 2‑week history of pleuritic chest pain and dyspnoea. Examination reveals stony dullness at the left lung base with absent breath sounds. Which physical sign best helps differentiate this? — Absent breath sounds with dullness suggests pleural effusion; a positive fluid thrill or shifting dullness would confirm a large effusion.",
-   "A 50‑year‑old woman with breast cancer presents with a recurrent right‑sided pleural effusion causing severe dyspnoea. Fluid analysis shows a bloody appearance. Which measurement definitively confirms a haemothorax if suspected? — Pleural fluid haemoglobin >50 g/L or pleural fluid/serum haemoglobin ratio >0.5 confirms haemothorax.",
-   "A 70‑year‑old man with a massive right‑sided pleural effusion is undergoing therapeutic thoracentesis to relieve severe dyspnoea. To prevent re‑expansion pulmonary oedema, what safety precaution must the clinician observe? — Remove no more than 1.5 L at a time and monitor for sudden dyspnoea; avoid rapid large‑volume drainage.",
-   "An emergency department patient presents with severe dyspnoea and absent breath sounds on the left. Bedside thoracic ultrasound is performed as the gold standard imaging modality. What distinct advantage does ultrasound have? — Rapid bedside diagnosis, no radiation, can detect pneumothorax, pleural effusion, and lung sliding in real time.",
-   "A 24‑year‑old tall, thin male presents with sudden‑onset right‑sided pleuritic chest pain and dyspnoea. Physical examination reveals hyper‑resonance and absent breath sounds on the right. What is the primary underlying pathology? — Spontaneous primary pneumothorax due to rupture of subpleural blebs."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-03",
-  "checked": "2026-11-03"
- }
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

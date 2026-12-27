@@ -1,440 +1,449 @@
 {
  "medical": true,
+ "clinicalScope": "Normal cortisol physiology in adults, covering secretion, cellular actions, and feedback regulation as tested in ward rounds and exams.",
+ "title": "Cortisol Physiology",
  "subject": "Physiology",
- "summary": "Cortisol is a vital steroid hormone produced by the adrenal glands, primarily known for its role in the body's stress response. It regulates metabolism, inflammation, and blood pressure, helping the body adapt to various physiological challenges.",
+ "summary": "Cortisol is a hormone made by the adrenal glands that helps the body handle stress, keep blood sugar stable, and control inflammation. Precisely, it is the main human glucocorticoid, secreted in a circadian pattern under hypothalamic-pituitary-adrenal axis control, acting on nearly every tissue via intracellular nuclear receptors.",
  "aka": [
   "Hydrocortisone",
-  "Stress hormone"
+  "Glucocorticoid (endogenous)",
+  "Compound F"
+ ],
+ "glance": [
+  {
+   "a": "Source",
+   "b": "Zona fasciculata of the adrenal cortex; the main endogenous glucocorticoid."
+  },
+  {
+   "a": "Control",
+   "b": "Hypothalamic CRH drives pituitary ACTH, which drives cortisol; negative feedback closes the loop."
+  },
+  {
+   "a": "Rhythm",
+   "b": "Cortisol peaks at dawn, troughs at midnight; loss of rhythm is an early disease sign."
+  },
+  {
+   "a": "Key action",
+   "b": "Promotes gluconeogenesis, protein catabolism, and permissive vascular tone for catecholamines."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Cortisol is a glucocorticoid hormone synthesized from cholesterol in the zona fasciculata of the adrenal cortex. It is essential for life, playing a crucial role in maintaining homeostasis, especially during periods of stress. Its effects are widespread, influencing nearly every organ system.",
+   "h": "Overview and homeostasis",
+   "p": "Cortisol is the principal glucocorticoid in humans, essential for life and stress adaptation. It maintains glucose homeostasis, modulates inflammation, and supports cardiovascular function.",
    "b": [
-    "It is released in a diurnal rhythm, with highest levels in the morning and lowest at night.",
-    "Cortisol is critical for the body's adaptive responses to stress and tissue repair, such as wound healing."
-   ]
-  },
-  {
-   "h": "How it works",
-   "p": "Cortisol exerts its effects by binding to intracellular glucocorticoid receptors, which then translocate to the nucleus to modify gene expression. This leads to a wide range of metabolic, anti-inflammatory, and immunosuppressive actions.",
-   "b": [
-    "Glucose Production: Promotes gluconeogenesis in the liver, converting amino acids into glucose to maintain blood glucose levels during fasting or stress.",
-    "Protein Catabolism: Enhances the breakdown of proteins, releasing amino acids for glucose production, critical for energy.",
-    "Fat Metabolism: Influences fat redistribution, contributing to central obesity in states of excess.",
-    "Anti-inflammatory Effects: Suppresses the immune system by inhibiting inflammatory mediators and reducing leukocyte migration.",
-    "Mineralocorticoid Activity: Exhibits some mineralocorticoid activity, contributing to sodium retention and fluid balance."
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Cortisol secretion is tightly regulated by the hypothalamic-pituitary-adrenal (HPA) axis through a negative feedback loop. Stressors, both physical and psychological, can override this feedback and stimulate increased cortisol release.",
-   "b": [
-    "Hypothalamus releases corticotropin-releasing hormone (CRH).",
-    "CRH stimulates the anterior pituitary to release adrenocorticotropic hormone (ACTH).",
-    "ACTH stimulates the adrenal cortex to synthesize and release cortisol.",
-    "High cortisol levels inhibit CRH and ACTH release, completing the negative feedback loop."
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Dysregulation of cortisol can lead to significant health problems, primarily due to either chronic excess or deficiency. These conditions can arise from problems in the adrenal glands themselves, the pituitary gland, or the hypothalamus.",
-   "b": [
-    "Cushing Syndrome: Caused by prolonged exposure to high cortisol levels.",
-    "Adrenal Insufficiency (Addison's Disease): Results from insufficient cortisol production."
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "Understanding cortisol's physiology is crucial for diagnosing and managing various endocrine disorders. Clinicians frequently assess cortisol levels to evaluate adrenal function and guide treatment strategies.",
+    "Cortisol is synthesised from cholesterol in the zona fasciculata of the adrenal cortex via a series of cytochrome P450–mediated steps.",
+    "Cortisol is about 90% protein-bound, mainly to corticosteroid-binding globulin (CBG) and, to a lesser extent, albumin.",
+    "Only the free (unbound) fraction is biologically active and able to enter target cells.",
+    "Besides glucocorticoid effects, cortisol has weak mineralocorticoid activity, contributing modestly to sodium retention at high concentrations.",
+    "Cortisol is inactivated primarily in the liver by reduction of the A-ring double bond and conjugation, then excreted in urine."
+   ],
    "t": [
     {
-     "a": "24-hour urinary free cortisol",
-     "b": "Answers: Is there excess cortisol production? A consistently elevated level suggests Cushing syndrome. This is a good screening test as it reflects unbound, biologically active cortisol over a day."
-    },
-    {
-     "a": "Late-night salivary cortisol",
-     "b": "Answers: Is the diurnal rhythm of cortisol disrupted? Elevated levels in the evening, when cortisol should be low, are highly suggestive of Cushing syndrome. This is a convenient, non-invasive screening test."
-    },
-    {
-     "a": "Low-dose dexamethasone suppression test",
-     "b": "Answers: Can cortisol secretion be suppressed? In healthy individuals, dexamethasone (a synthetic glucocorticoid) suppresses ACTH and thus cortisol. Failure of cortisol suppression (e.g., cortisol >50 nmol/L or 1.8 mcg/dL) indicates Cushing syndrome. This is a key diagnostic test."
-    },
-    {
-     "a": "ACTH stimulation test (Synacthen test)",
-     "b": "Answers: Can the adrenal glands produce cortisol in response to stimulation? A blunted or absent rise in cortisol after synthetic ACTH administration indicates primary adrenal insufficiency. This test helps differentiate primary from secondary adrenal insufficiency."
-    },
-    {
      "a": "Serum cortisol (morning)",
-     "b": "Answers: Is there severe adrenal insufficiency? A very low morning cortisol level (e.g., <80 nmol/L or <3 mcg/dL) strongly suggests adrenal insufficiency, especially in a symptomatic patient. However, a single normal value does not rule out insufficiency."
+     "b": "Baseline screening; low morning cortisol suggests adrenal insufficiency."
+    },
+    {
+     "a": "24-hour urinary free cortisol",
+     "b": "Captures total unbound cortisol output; elevated in hypercortisolism."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Cortisol is a frequently tested topic due to its broad physiological impact and association with common endocrine disorders. Focus on the HPA axis, its metabolic effects, and the diagnostic approach to cortisol excess and deficiency.",
+   "h": "Normal physiology step by step",
+   "p": "Cortisol secretion follows a predictable diurnal pattern driven by the hypothalamic-pituitary-adrenal (HPA) axis. Understanding each step is essential for interpreting dynamic tests.",
    "b": [
-    "Cushing syndrome presents with central obesity, purple striae, proximal weakness, hypertension, and hyperglycemia.",
-    "In Cushing syndrome, cortisol is not suppressed by dexamethasone, a key diagnostic feature.",
-    "Severe adrenal insufficiency can lead to dangerously low serum cortisol levels, requiring urgent treatment.",
-    "Stress, such as surgery or infection, significantly increases the body's demand for cortisol."
+    "Step 1: The paraventricular nucleus of the hypothalamus secretes corticotropin-releasing hormone (CRH) into the hypophyseal portal system.",
+    "Step 2: CRH stimulates anterior pituitary corticotroph cells to release adrenocorticotropic hormone (ACTH).",
+    "Step 3: ACTH travels via the systemic circulation to bind melanocortin-2 receptors on zona fasciculata cells.",
+    "Step 4: ACTH stimulates cholesterol transport into mitochondria (via StAR protein) and its conversion to pregnenolone, the rate-limiting step.",
+    "Step 5: Pregnenolone is converted through progesterone and 17-hydroxypregnenolone to cortisol by 17α-hydroxylase, 11β-hydroxylase, and aldosterone synthase enzymes.",
+    "Step 6: Cortisol is released into the bloodstream; rising levels suppress further CRH and ACTH secretion by negative feedback."
+   ],
+   "t": [
+    {
+     "a": "Diurnal variation",
+     "b": "Cortisol peaks around 6-8 AM and nadirs around midnight; disrupted rhythm suggests pathology."
+    },
+    {
+     "a": "ACTH stimulation test",
+     "b": "Synthetic ACTH given; normal adrenal response is a cortisol rise, confirming adrenal reserve."
+    }
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Cortisol is lipophilic and acts through intracellular receptors that directly regulate gene transcription. Two receptor types mediate its diverse effects.",
+   "b": [
+    "Cortisol diffuses across the cell membrane and binds the glucocorticoid receptor (GR), a cytoplasmic receptor complexed with heat-shock proteins.",
+    "Ligand binding causes GR dissociation from heat-shock proteins, dimerisation, and translocation to the nucleus.",
+    "In the nucleus, the GR dimer binds glucocorticoid response elements (GREs) on DNA, upregulating genes such as those for gluconeogenic enzymes (PEPCK, glucose-6-phosphatase).",
+    "GR also interacts with transcription factors like NF-κB and AP-1, suppressing pro-inflammatory gene expression (anti-inflammatory mechanism).",
+    "Mineralocorticoid receptor (MR) is protected from cortisol by the enzyme 11β-hydroxysteroid dehydrogenase type 2 (11β-HSD2) in the kidney.",
+    "When 11β-HSD2 is inhibited (e.g., by liquorice inhibiting the enzyme), cortisol activates MR, causing hypertension and hypokalaemia."
+   ],
+   "t": [
+    {
+     "a": "11β-HSD2 deficiency",
+     "b": "Apparent mineralocorticoid excess; cortisol acts on MR unchecked, causing low renin hypertension."
+    },
+    {
+     "a": "GR knockdown models",
+     "b": "Confirm GR is essential for cortisol's metabolic and anti-inflammatory genomic effects."
+    }
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "The HPA axis is tightly regulated by ultradian and circadian rhythms and by negative feedback at multiple levels. Stress overrides some of this control.",
+   "b": [
+    "Long-loop negative feedback: high cortisol inhibits both CRH release from the hypothalamus and ACTH release from the pituitary.",
+    "Short-loop feedback: ACTH itself inhibits hypothalamic CRH neurons, adding a second layer of negative regulation.",
+    "Circadian rhythm: CRH secretion is highest in the late evening, driving the morning cortisol peak via pulsatile ACTH release.",
+    "Ultradian pulses: ACTH is released in discrete episodes roughly every 60 to 90 minutes throughout the day.",
+    "Physical or psychological stress, hypoglycaemia, infection, surgery, and trauma all increase CRH drive, overriding normal feedback suppression.",
+    "Oestrogen increases CBG production, raising total cortisol without necessarily increasing free (active) cortisol levels."
+   ],
+   "t": [
+    {
+     "a": "Dexamethasone suppression test",
+     "b": "Exogenous potent glucocorticoid suppresses ACTH; failure to suppress cortisol confirms hypercortisolism (Cushing syndrome)."
+    },
+    {
+     "a": "Insulin hypoglycaemia test",
+     "b": "Induced hypoglycaemia is a severe stress; adequate cortisol rise confirms intact HPA axis."
+    }
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Cortisol is the body's master stress hormone, touching almost every organ. It keeps blood sugar stable, supports blood pressure, modulates inflammation, and helps the body adapt to injury or fasting.",
+   "b": [
+    "Carbohydrate: cortisol stimulates gluconeogenesis in the liver, raising blood glucose during fasting, stress, or illness to fuel the brain and muscles.",
+    "Protein metabolism: cortisol promotes breakdown of muscle protein, releasing amino acids that the liver converts to glucose for sustained energy supply.",
+    "Fat redistribution: excess cortisol shifts fat deposition to the face, trunk, and back, sparing the limbs — the basis of Cushingoid fat pattern.",
+    "Cardiovascular: cortisol potentiates vasoconstrictor effects of catecholamines, maintaining blood pressure and vascular tone even in hypovolaemia.",
+    "Immune modulation: cortisol suppresses inflammatory cytokines, prostaglandins, and leukocyte migration, explaining both its therapeutic anti-inflammatory use and infection risk.",
+    "Bone: cortisol inhibits osteoblast function, reduces intestinal calcium absorption, and suppresses gonadotropins, contributing to osteoporosis with chronic excess."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Cortisol secretion follows a circadian rhythm and rises sharply in response to stress. Multiple factors can alter its production, binding, and clearance.",
+   "b": [
+    "Circadian rhythm: cortisol peaks around 6–8 AM and nadirs around midnight; loss of diurnal variation is an early feature of Cushing syndrome.",
+    "HPA axis feedback: hypothalamic CRH drives pituitary ACTH release, which stimulates adrenal cortisol; high cortisol inhibits both CRH and ACTH.",
+    "Stress: surgery, sepsis, trauma, hypoglycaemia, and emotional stress increase CRH-ACTH drive, raising cortisol two- to threefold above baseline.",
+    "Cortisol-binding globulin (CBG): pregnancy, oestrogen therapy, and hepatitis raise CBG, increasing total cortisol while free cortisol stays normal.",
+    "Drugs: rifampicin and phenytoin induce hepatic metabolism, lowering cortisol; etomidate inhibits 11-beta-hydroxylase, acutely blocking cortisol synthesis.",
+    "Age: cortisol production is relatively preserved but clearance declines with ageing; CBG falls, slightly reducing total cortisol levels."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Either too much or too little cortisol causes distinct clinical syndromes. Understanding the feedback loop explains why causes are classified as ACTH-dependent or ACTH-independent.",
+   "b": [
+    "Cushing syndrome (excess): pituitary adenoma secreting ACTH (Cushing disease) is the commonest endogenous cause; adrenal tumours cause ACTH-independent excess.",
+    "Ectopic ACTH: small-cell lung carcinoma or bronchial carcinoid secretes ACTH autonomously, producing severe hypokalaemic alkalosis and rapid pigmentation.",
+    "Iatrogenic: exogenous glucocorticoid use is the most common overall cause; suppresses CRH-ACTH, causing adrenal atrophy on withdrawal.",
+    "Adrenal insufficiency (Addison disease): autoimmune destruction is commonest in high-income settings; tuberculosis is the leading cause in East Africa.",
+    "Waterhouse-Friderichsen syndrome: meningococcal sepsis causes bilateral adrenal haemorrhage and acute adrenal crisis with cardiovascular collapse.",
+    "Congenital adrenal hyperplasia: 21-hydroxylase deficiency blocks cortisol synthesis, shunting precursors to androgens, causing virilisation and salt wasting."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Hypercortisolism produces a recognisable phenotype; hypocortisolism presents with non-specific symptoms that are easily missed. Both can be life-threatening if unrecognised.",
+   "b": [
+    "Cushing features: central obesity, wide purple striae, moon face, buffalo hump, proximal myopathy, thin skin, easy bruising, and hypertension.",
+    "Cushing metabolic effects: hyperglycaemia or diabetes, hypokalaemic alkalosis from mineralocorticoid cross-reactivity, and secondary immunosuppression with opportunistic infections.",
+    "Addison features: fatigue, weight loss, hypotension, hyponatraemia, hyperkalaemia, and salt craving; dehydration and postural dizziness are prominent.",
+    "Hyperpigmentation in primary adrenal insufficiency: elevated ACTH stimulates melanocytes, darkening palmar creases, buccal mucosa, and old scars.",
+    "Adrenal crisis: acute hypotension, vomiting, abdominal pain, fever, and shock; triggered by stress in patients with insufficient cortisol reserve.",
+    "Nelson syndrome: after bilateral adrenalectomy for Cushing disease, rising ACTH drives pituitary tumour growth with marked skin pigmentation."
+   ],
+   "t": [
+    {
+     "a": "Short Synacthen (ACTH stimulation) test",
+     "b": "Cortisol peak below 500 nmol/L at 60 minutes confirms adrenal insufficiency regardless of cause."
+    },
+    {
+     "a": "Plasma ACTH level",
+     "b": "High or normal ACTH with high cortisol indicates ACTH-dependent Cushing; suppressed ACTH indicates adrenal (ACTH-independent) cause."
+    },
+    {
+     "a": "Morning serum cortisol",
+     "b": "Below 50 nmol/L strongly suggests adrenal insufficiency; above 500 nmol/L essentially excludes it in most assays."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Cortisol assessment relies on dynamic tests because a single random level is hard to interpret. The choice of test depends on whether you suspect Cushing syndrome or adrenal insufficiency.",
+   "t": [
+    {
+     "a": "24-hour urinary free cortisol",
+     "b": "Measures total unbound cortisol over a full day. Elevated levels confirm hypercortisolism. Must be collected properly; one normal result does not exclude Cushing syndrome."
+    },
+    {
+     "a": "Late-night salivary cortisol",
+     "b": "Assesses loss of normal diurnal rhythm. Elevated midnight salivary cortisol supports Cushing syndrome because healthy people have nadir cortisol late at night."
+    },
+    {
+     "a": "Short Synacthen (ACTH stimulation) test",
+     "b": "Diagnoses adrenal insufficiency. Give 250 micrograms tetracosactide intravenously; measure cortisol at 30 and 60 minutes. Peak cortisol below 500 nanomoles per litre indicates adrenal insufficiency."
+    },
+    {
+     "a": "Morning serum cortisol (08:00)",
+     "b": "Baseline screening. A value below 50 nanomoles per litre strongly suggests adrenal insufficiency; above 400 nanomoles per litre makes it unlikely."
+    },
+    {
+     "a": "Plasma ACTH",
+     "b": "Distinguishes cause of cortisol abnormality. High ACTH with low cortisol means primary adrenal failure; low ACTH with high cortisol suggests pituitary or hypothalamic cause."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Understanding cortisol physiology directly guides diagnosis and management of adrenal disorders and stress responses in surgical and medical wards.",
+   "b": [
+    "Cushing syndrome presents with central obesity, purple abdominal striae, proximal myopathy, hypertension, and hyperglycaemia due to cortisol's catabolic and metabolic effects.",
+    "Addisonian crisis is a medical emergency: hypotension, hyponatraemia, hyperkalaemia, and hypoglycaemia require immediate hydrocortisone without waiting for confirmatory tests.",
+    "In low-resource settings, tuberculosis is the most common cause of primary adrenal insufficiency; consider it in patients with hyperpigmentation and low cortisol.",
+    "Cortisol promotes gluconeogenesis and protein catabolism; prolonged stress or exogenous steroid use causes muscle wasting, poor wound healing, and immune suppression.",
+    "Perioperative stress increases cortisol demand; patients on long-term steroids need supplemental coverage during surgery to avoid adrenal crisis.",
+    "Cortisol has mild mineralocorticoid activity contributing to sodium retention; this explains hypertension in Cushing syndrome alongside potassium wasting."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Several errors recur in exams and clinical practice regarding cortisol interpretation and steroid use.",
+   "b": [
+    "A single random cortisol is not diagnostic; timing matters because cortisol follows a diurnal rhythm peaking around 08:00 and nadiring at midnight.",
+    "Dexamethasone suppresses ACTH but does not interfere with cortisol assays; students confuse this with cortisol being measured falsely.",
+    "Adding prednisolone to a cortisol assay causes cross-reactivity; only dexamethasone is used in suppression tests because it does not cross-react.",
+    "Hyperpigmentation in Addison disease results from elevated ACTH (shared precursor with melanocyte-stimulating hormone), not from elevated cortisol itself.",
+    "Patients abruptly stopping long-term steroids risk adrenal crisis because the hypothalamic-pituitary-adrenal axis is suppressed and cannot mount a cortisol response.",
+    "Cortisol deficiency causes hypotension partly through loss of permissive effect on catecholamine vasoconstriction, not solely through mineralocorticoid loss."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Structure answers around the axis, the test logic, and the clinical correlation. Examiners expect you to link physiology to bedside findings and investigation choice.",
+   "b": [
+    "When asked about cortisol, start with the hypothalamic-pituitary-adrenal axis: CRH from hypothalamus, ACTH from anterior pituitary, cortisol from adrenal cortex zona fasciculata.",
+    "For a Cushing case, describe clinical features first, then screening test (overnight dexamethasone), then confirmatory testing, then localise with ACTH levels.",
+    "For adrenal insufficiency, differentiate primary (high ACTH, salt craving, hyperpigmentation) from secondary (low ACTH, no hyperpigmentation, preserved aldosterone).",
+    "Always mention diurnal variation when discussing sampling: morning cortisol is the most informative single measurement for suspected insufficiency.",
+    "Link cortisol to glucose metabolism: gluconeogenesis, insulin antagonism, and why Cushing patients develop diabetes or impaired glucose tolerance.",
+    "In emergency scenarios, state that treatment (hydrocortisone) must not be delayed for test results; draw blood for cortisol and ACTH first, then give steroids."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the main function of cortisol?",
-   "a": "Cortisol's main function is to help the body respond to stress, regulate metabolism (especially glucose), reduce inflammation, and maintain blood pressure."
+   "q": "How does cortisol differ from aldosterone in function?",
+   "a": "Cortisol is primarily glucocorticoid: it drives gluconeogenesis, protein catabolism, and stress adaptation. Aldosterone is primarily mineralocorticoid: it regulates sodium retention and potassium excretion. Cortisol has mild mineralocorticoid activity but is not its main role."
   },
   {
-   "q": "Why is cortisol often called the 'stress hormone'?",
-   "a": "It's called the 'stress hormone' because its levels significantly rise during physical or psychological stress, helping the body mobilize energy and adapt to the challenge."
+   "q": "Why is cortisol important during surgery or trauma?",
+   "a": "Cortisol demand rises sharply during stress. It supports wound healing, maintains blood glucose via gluconeogenesis, and provides permissive effects on catecholamines for vascular tone."
   },
   {
-   "q": "Can cortisol levels be too low?",
-   "a": "Yes, very low cortisol levels can lead to adrenal insufficiency (Addison's disease), causing symptoms like fatigue, weakness, weight loss, and low blood pressure, which can be life-threatening."
+   "q": "Can cortisol levels be normal in someone who looks Cushingoid?",
+   "a": "Yes. Pseudo-Cushing states such as alcohol excess, severe obesity, or poorly controlled diabetes can mimic Cushingoid features with mildly elevated cortisol that suppresses on high-dose dexamethasone."
   }
  ],
  "exam": [
-  "Describe the physiological roles of cortisol in maintaining homeostasis and its adaptive response to stress. How do these roles manifest clinically in conditions of cortisol excess or deficiency?",
-  "Outline the regulation of cortisol secretion by the HPA axis, including the key hormones involved and the negative feedback mechanisms. What are the implications of a disrupted HPA axis?",
-  "A patient presents with central obesity, purple striae, and hypertension. Discuss the diagnostic approach to confirm or exclude Cushing syndrome, including specific tests and their expected results."
+  "A patient on long-term prednisolone presents for elective surgery — assess for hypothalamic-pituitary-adrenal axis suppression; consider stress-dose steroids perioperatively to avoid adrenal crisis",
+  "How do you differentiate Cushing disease from an adrenal adenoma biochemically? — Cushing disease (pituitary ACTH-dependent) shows high ACTH and cortisol suppresses with high-dose dexamethasone; adrenal adenoma shows suppressed ACTH and no suppression",
+  "Why does Cushing syndrome cause hypokalaemia in some patients? — Very high cortisol saturates 11-beta-HSD2 in the kidney, allowing cortisol to activate mineralocorticoid receptors, causing potassium wasting",
+  "What is the diurnal pattern of cortisol and why is it clinically relevant? — Cortisol peaks in the early morning and nadirs around midnight; loss of diurnal variation is an early feature of Cushing syndrome; late-night salivary cortisol tests this",
+  "A patient with adrenal insufficiency develops fever during ward round — what do you do? — Increase glucocorticoid dose (stress dosing) immediately; fever increases cortisol demand that the insufficient adrenal cannot meet",
+  "How does cortisol contribute to hyperglycaemia? — Cortisol promotes gluconeogenesis in the liver, reduces peripheral glucose uptake in muscle and fat, and antagonises insulin action",
+  "Why might a patient with nephrotic syndrome have low serum cortisol despite normal adrenal function? — Cortisol-binding globulin and cortisol itself are lost in urine; total cortisol falls but free cortisol may remain normal",
+  "Describe the feedback loop regulating cortisol secretion — Hypothalamus releases CRH; anterior pituitary releases ACTH; adrenal cortex produces cortisol; cortisol exerts negative feedback on both CRH and ACTH",
+  "A patient on chronic steroids presents with secondary adrenal insufficiency after abrupt cessation — explain the mechanism — Exogenous glucocorticoids suppress CRH and ACTH; the adrenal cortex atrophies; abrupt withdrawal leaves no endogenous cortisol production",
+  "How does cortisol affect protein metabolism and what clinical signs result? — Cortisol enhances protein catabolism releasing amino acids for gluconeogenesis; clinical signs include thin skin, proximal muscle wasting, wide purple striae, and poor wound healing",
+  "What distinguishes adrenal crisis from septic shock on the ward? — Adrenal crisis features hypotension refractory to fluids and vasopressors, hyponatraemia, hyperkalaemia (in primary insufficiency), and known steroid use or abrupt withdrawal; rapid steroid replacement is diagnostic and therapeutic"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old woman presents with weight gain, facial rounding, purple abdominal striae and proximal muscle weakness. Overnight dexamethasone suppression test shows cortisol not suppressed. Which mechanism best explains her hypertension?",
+   "o": [
+    "Increased cortisol-mediated vasoconstriction enhancing catecholamine sensitivity on vascular smooth muscle",
+    "Direct sodium excretion by cortisol causing volume depletion and reflex tachycardia",
+    "Suppression of renin leading to hyperkalaemia and peripheral vasodilation",
+    "Decreased prostaglandin synthesis causing endothelial relaxation",
+    "Increased nitric oxide production causing systemic vasodilation"
+   ],
+   "a": 0,
+   "e": "Cortisol potentiates vasoconstrictor effects of catecholamines and angiotensin II on vessels. Option B is wrong because cortisol causes sodium retention, not excretion. Option C is wrong because renin suppression does not cause vasodilation. Options D and E describe vasodilatory mechanisms opposite to hypertension."
+  },
+  {
+   "q": "A patient on long-term corticosteroids for nephrotic syndrome cannot stop the drug due to cost. Which adrenal change is expected if the drug is abruptly stopped?",
+   "o": [
+    "Adrenal hyperplasia with excess aldosterone secretion",
+    "Secondary adrenal insufficiency due to suppressed CRH and ACTH",
+    "Primary adrenal insufficiency with adrenal necrosis",
+    "Increased ACTH driving cortisol overproduction",
+    "Normal adrenal function resumes within 24 hours"
+   ],
+   "a": 1,
+   "e": "Exogenous steroids suppress hypothalamic CRH and pituitary ACTH, causing adrenal atrophy. Abrupt withdrawal cannot support cortisol needs. Option A is wrong because exogenous steroids suppress, not stimulate, the adrenal. Option C describes primary adrenal damage, not suppression. Option D is opposite to reality. Option E is too rapid for recovery."
+  },
+  {
+   "q": "A 28-year-old man with severe sepsis has a random cortisol of 180 nmol/L. He is hypotensive despite fluids and vasopressors. Which additional finding supports a diagnosis of critical illness-related corticosteroid insufficiency?",
+   "o": [
+    "Plasma ACTH markedly elevated above reference range",
+    "Failure of cortisol to rise by 500 nmol/L or more after cosyntropin stimulation",
+    "Serum aldosterone markedly decreased",
+    "Prolactin level below normal",
+    "Thyroid-stimulating hormone elevated"
+   ],
+   "a": 1,
+   "e": "In critical illness-related corticosteroid insufficiency, the adrenal cannot mount an adequate cortisol response to cosyntropin (a delta cortisol rise of less than 500 nmol/L is the standard threshold). Option A is wrong because ACTH is usually low or normal in critical illness. Option C is not the primary diagnostic criterion. Options D and E are unrelated to adrenal assessment."
+  },
+  {
+   "q": "A 45-year-old woman with known Cushing syndrome due to a pituitary adenoma undergoes transsphenoidal surgery. Postoperatively she develops fatigue, nausea and hypotension. Which is the most appropriate interpretation?",
+   "o": [
+    "Reactivation of the pituitary adenoma causing cortisol excess",
+    "Transient secondary adrenal insufficiency due to suppressed normal corticotroph cells",
+    "Primary adrenal haemorrhage",
+    "Syndrome of inappropriate antidiuretic hormone secretion alone",
+    "Thyroid storm from surgical stress"
+   ],
+   "a": 1,
+   "e": "The pituitary adenoma secretes ACTH autonomously, suppressing normal corticotrophs. After adenoma removal, normal ACTH secretion is temporarily absent, causing secondary adrenal insufficiency. Option A is wrong because cortisol would be high, not low. Option C is not typical post-pituitary surgery. Option D does not explain hypotension and fatigue fully. Option E is not supported by the clinical picture."
+  },
+  {
+   "q": "A pregnant woman at 32 weeks presents with hypoglycaemia, hypotension and hyperpigmentation of palmar creases. Sodium is 128 mmol/L and potassium is 5.6 mmol/L. Which investigation confirms the diagnosis?",
+   "o": [
+    "Random blood cortisol measured at time of hypoglycaemia",
+    "Short Synacthen (cosyntropin) stimulation test showing inadequate cortisol rise",
+    "Thyroid function tests",
+    "Plasma metanephrines",
+    "24-hour urinary free cortisol"
+   ],
+   "a": 1,
+   "e": "The clinical picture (hyperpigmentation, hyponatraemia, hyperkalaemia, hypotension, hypoglycaemia) indicates primary adrenal insufficiency. The short Synacthen test confirms adrenal failure by showing an inadequate cortisol response. Option A is unreliable without a standardised stimulus. Option C is unrelated. Option D tests for phaeochromocytoma. Option E tests for hypercortisolism, the opposite condition."
+  },
+  {
+   "q": "A 35-year-old woman on long-term prednisolone for nephrotic syndrome presents with fatigue, dizziness and hypotension after a dental extraction. What is the most appropriate immediate management?",
+   "o": [
+    "Reassure and observe",
+    "Give IV hydrocortisone immediately",
+    "Oral fludrocortisone alone",
+    "Perform a short Synacthen test first",
+    "Reduce prednisolone by half and monitor"
+   ],
+   "a": 1,
+   "e": "Chronic glucocorticoid use suppresses the HPA axis; surgical stress demands extra cortisol. IV hydrocortisone provides immediate glucocorticoid and mineralocorticoid cover. Testing first delays life-saving treatment. Fludrocortisone alone lacks glucocorticoid activity. Halving the dose worsens the crisis."
+  },
+  {
+   "q": "A patient with ACTH-secreting pituitary adenoma (Cushing disease) undergoes transsphenoidal surgery. Post-operatively she develops fever, hypotension and hyponatraemia. What is the most likely explanation?",
+   "o": [
+    "SIADH from pituitary manipulation",
+    "Secondary adrenal insufficiency due to suppressed normal corticotrophs",
+    "Water intoxication from excess IV fluids",
+    "Addison disease (autoimmune adrenalitis)",
+    "Cerebral salt wasting"
+   ],
+   "a": 1,
+   "e": "The normal corticotroph cells in the pituitary are suppressed by chronic high cortisol and take months to recover. Abrupt removal of the adenoma leaves the axis unable to produce cortisol, causing acute secondary adrenal insufficiency. SIADH would not cause hypotension. Autoimmune adrenalitis is unrelated."
+  },
+  {
+   "q": "A 50-year-old man with adrenal insufficiency on hydrocortisone presents with severe vomiting and cannot keep oral medication down. He is pale and hypotensive. What is the next best step?",
+   "o": [
+    "Give oral hydrocortisone with antiemetics",
+    "Administer IM hydrocortisone and IV normal saline",
+    "Wait until vomiting settles then give oral steroids",
+    "Start oral fludrocortisone",
+    "Perform a random cortisol level"
+   ],
+   "a": 1,
+   "e": "This is an adrenal crisis. IM hydrocortisone bypasses the gut and provides immediate glucocorticoid cover; IV saline corrects hypotension and hyponatraemia. Waiting or relying on oral route risks fatal deterioration. Random cortisol is unhelpful in an emergency."
+  },
+  {
+   "q": "A 45-year-old woman with Cushing syndrome due to an adrenal adenoma undergoes unilateral adrenalectomy. On day 3 she complains of diffuse abdominal pain and nausea. Her temperature is normal. What complication should you suspect most?",
+   "o": [
+    "Wound infection",
+    "Venous thromboembolism",
+    "Bowel perforation",
+    "Acute pancreatitis",
+    "Pneumonia"
+   ],
+   "a": 1,
+   "e": "Cushing syndrome creates a hypercoagulable state; the risk of venous thromboembolism remains elevated for weeks post-operatively. Abdominal pain with nausea in this context should prompt evaluation for mesenteric or renal vein thrombosis. Infection would typically cause fever by day 3."
+  },
+  {
+   "q": "A 60-year-old diabetic man on long-term prednisolone has a fasting glucose of 14 mmol/L. Which is the most appropriate first-line agent to add for glycaemic control?",
+   "o": [
+    "Insulin",
+    "Metformin",
+    "Gliclazide",
+    "Acarbose",
+    "Pioglitazone"
+   ],
+   "a": 0,
+   "e": "Glucocorticoid-induced hyperglycaemia is predominantly post-prandial and driven by increased hepatic gluconeogenesis and insulin resistance. Insulin is the most effective and titratable agent. Metformin and sulfonylureas act less reliably against the steroid-driven pattern. Thiazolidinediones have slow onset."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name three metabolic actions of cortisol and explain how each contributes to the clinical features of Cushing syndrome.",
+   "marks": 5,
+   "answer": "1. Gluconeogenesis: Cortisol stimulates hepatic conversion of amino acids to glucose, causing hyperglycaemia and, when severe, steroid diabetes. 2. Protein catabolism: Breakdown of muscle protein releases amino acids for gluconeogenesis but causes proximal muscle wasting and weakness. 3. Lipolysis with redistribution: Cortisol mobilises peripheral fat and deposits it centrally, producing truncal obesity, moon face and buffalo hump. Additionally, cortisol's mineralocorticoid activity promotes sodium and water retention, contributing to hypertension. These combined actions explain the characteristic phenotype of Cushing syndrome."
+  },
+  {
+   "q": "A 35-year-old woman on oral contraceptive pills is being screened for Cushing syndrome. Explain why a single 24-hour urinary free cortisol may be falsely elevated and suggest a more reliable initial test in this setting.",
+   "marks": 5,
+   "answer": "Oral contraceptive pills increase cortisol-binding globulin (CBG), raising total serum cortisol without increasing free cortisol. However, some assays may cross-react with synthetic oestrogen metabolites, potentially causing falsely elevated urinary free cortisol. A more reliable initial screening test is the late-night salivary cortisol, which is unaffected by CBG changes because it measures free cortisol. In low-resource settings, confirming hypercortisolism with at least two abnormal results from different tests before proceeding to localisation imaging is essential."
+  },
+  {
+   "q": "Describe the diurnal rhythm of cortisol secretion and explain its clinical relevance when sampling for suspected adrenal insufficiency.",
+   "marks": 5,
+   "answer": "Cortisol secretion follows a circadian rhythm peaking in the early morning (around 6–8 AM) and reaching its nadir around midnight. This rhythm is driven by pulsatile ACTH release from the anterior pituitary. Clinical relevance: when screening for adrenal insufficiency, a morning (8–9 AM) serum cortisol is most informative because a healthy person should have a peak value. A morning cortisol below 3 µg/dL (83 nmol/L) strongly suggests adrenal insufficiency, while a value above 18 µg/dL (500 nmol/L) after ACTH stimulation confirms adequate adrenal reserve. Afternoon samples are less useful as normal cortisol is already declining."
+  },
+  {
+   "q": "Explain the mechanism by which chronic physiological stress increases cortisol demand and list two clinical situations where supplemental glucocorticoid cover may be needed.",
+   "marks": 5,
+   "answer": "During stress, the hypothalamus increases CRH secretion, driving ACTH release and stimulating the adrenal cortex to produce more cortisol. This supports adaptation through enhanced gluconeogenesis, vascular responsiveness to catecholamines, and modulation of inflammation. Clinical situations requiring supplemental cover: 1. Major surgery or severe illness in patients with known adrenal insufficiency (Addison's disease or secondary adrenal suppression from long-term steroids), where the suppressed HPA axis cannot mount an adequate response. 2. Patients on chronic glucocorticoid therapy (e.g., prednisolone for nephrotic syndrome) undergoing emergency surgery or septic shock, as abrupt withdrawal or inadequate dosing can precipitate adrenal crisis with hypotension and hypoglycaemia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the physiology of cortisol, including its secretion, transport, metabolic actions, and feedback regulation. Then discuss how dysregulation in either excess or deficiency produces distinct clinical syndromes.",
+   "marks": 20,
+   "answer": "**Secretion and Regulation (5 marks)** Cortisol is synthesised and released by the zona fasciculata of the adrenal cortex. Its secretion is controlled by the hypothalamic-pituitary-adrenal (HPA) axis. The paraventricular nucleus releases corticotropin-releasing hormone (CRH) into the hypophyseal portal system, stimulating anterior pituitary corticotrophs to secrete ACTH. ACTH then triggers cholesterol conversion through pregnenolone to cortisol via a series of enzymatic steps. Secretion follows a diurnal rhythm with peak levels in the early morning and nadir around midnight. Stress, hypoglycaemia, infection, surgery, and trauma all increase CRH drive and cortisol output. **Transport and Metabolism (4 marks)** In circulation, approximately 90% of cortisol binds to cortisol-binding globulin (CBG, transcortin), with a smaller fraction bound to albumin. Only the free (unbound) fraction is biologically active and able to enter target cells. Cortisol is metabolised primarily in the liver by reduction of the A-ring (to cortisone, which is largely inactive) and conjugation for urinary excretion. About 90% is excreted as urinary free cortisol and 11-hydroxycorticosteroids. The enzyme 11-beta-hydroxysteroid dehydrogenase (11β-HSD) interconverts cortisol and cortisone in peripheral tissues, protecting the mineralocorticoid receptor from excessive cortisol exposure. **Metabolic Actions (5 marks)** Cortisol has major glucocorticoid and modest mineralocorticoid activity. Key actions include: gluconeogenesis — cortisol induces hepatic enzymes (e.g., PEPCK) to convert amino acids to glucose, raising blood sugar during fasting or stress. Protein catabolism — muscle, bone, and skin protein breakdown supplies amino acids for gluconeogenesis, explaining thin skin, striae, and proximal myopathy when excessive. Anti-inflammatory and immunosuppressive effects — cortisol inhibits phospholipase A2, reduces prostaglandin and leukotriene synthesis, and suppresses cytokine production. Permissive effect on catecholamines — cortisol upregulates vascular alpha-adrenergic receptors, maintaining blood pressure. Mineralocorticoid effect — at high concentrations cortisol activates mineralocorticoid receptors causing sodium retention and potassium excretion, normally prevented locally by 11β-HSD2 in the kidney. **Features of Cortisol Excess — Cushing Syndrome (3 marks)** Excess cortisol produces central obesity, moon face, buffalo hump, purple abdominal striae, proximal muscle wasting, hypertension, hyperglycaemia, osteoporosis, thin skin with easy bruising, psychiatric disturbance, and immunosuppression. Causes include exogenous steroid use (most common), pituitary ACTH-secreting adenoma (Cushing disease), adrenal adenoma or carcinoma, and ectopic ACTH secretion (e.g., small cell lung cancer). **Features of Cortisol Deficiency — Adrenal Insufficiency (3 marks)** Primary adrenal insufficiency (Addison's disease) destroys the adrenal cortex, causing deficiency of cortisol, aldosterone, and androgens. Features include fatigue, weight loss, hypotension, hyponatraemia, hyperkalaemia, hyperpigmentation (from elevated ACTH/MSH peptides), and hypoglycaemia. Secondary insufficiency results from pituitary or hypothalamic disease or exogenous steroid withdrawal; aldosterone is preserved, so hyperpigmentation and severe electrolyte disturbance are absent. Adrenal crisis — acute hypotension, shock, and altered consciousness — is a medical emergency requiring immediate hydrocortisone "
+  },
+  {
+   "q": "Discuss the investigation and interpretation of suspected Cushing syndrome in a low-resource hospital setting, including screening tests, confirmation, localisation, and key pitfalls.",
+   "marks": 20,
+   "answer": "**Clinical Suspicion and Initial Assessment (3 marks)** Suspect Cushing syndrome in patients with progressive central obesity, wide purple striae, proximal muscle weakness, unexplained hypertension with hypokalaemia, or easy bruising with thin skin. Always exclude exogenous glucocorticoid use first, as this is the most common cause. History should include traditional medicine use, which may contain undisclosed steroids. Physical examination should document blood pressure, body mass index, striae colour and width, and formal proximal muscle testing. **Screening Tests (5 marks)** No single test is perfect; at least two abnormal results guide diagnosis. Options in order of reliability: 1. Late-night salivary cortisol — loss of diurnal rhythm is an early sign; cortisol should be low at midnight. Salivary assays may be unavailable in many district hospitals. 2. A cortisol level not suppressed (commonly using a cut-off of 5 µg/dL or 138 nmol/L) suggests hypercortisolism. False positives occur with alcoholism, depression, obesity, and drugs increasing dexamethasone metabolism (e.g., rifampicin, phenytoin). 3. 24-hour urinary free cortisol — collects total unbound cortisol excreted over 24 hours. Requires accurate urine collection. Elevated in hypercortisolism but may be falsely raised in poorly controlled diabetes or renal impairment. In resource-limited settings, the overnight dexamethasone test is often most practical. **Confirmation of Hypercortisolism (3 marks)** A second abnormal screening test from a different category strengthens the diagnosis. Failure to suppress cortisol at any point during the 48-hour collection confirms Cushing syndrome. In very low-resource settings where dexamethasone assays are unavailable, two concordant abnormal results (e.g., non-suppression on overnight test plus elevated urinary free cortisol) may be accepted pragmatically. **Localisation — Determining the Cause (5 marks)** Once hypercortisolism is confirmed, measure plasma ACTH. Low or suppressed ACTH indicates an adrenal cause (adenoma, carcinoma, or nodular hyperplasia). Normal or elevated ACTH indicates ACTH-dependent disease. Inferior petrosal sinus sampling (IPSS) is the definitive test but requires specialised centres. In practice, pituitary MRI is performed first; if a pituitary lesion is seen with suppressed ACTH, Cushing disease is likely. If no lesion is found and ectopic source is suspected, CT chest and abdomen searches for small cell lung cancer or bronchial carcinoid. **Key Pitfalls and Practical Considerations (4 marks)** Exogenous steroid use must always be excluded — check prescriptions, injectable preparations, and traditional medicines. Pseudo-Cushing states (alcoholism, severe obesity, poorly controlled diabetes, major depression) can cause mild hypercortisolism with partial suppression. Cyclic Cushing syndrome may require repeated testing across multiple episodes. Pregnancy raises CBG and cortisol, complicating interpretation. In adrenal carcinoma, very high cortisol and precursor steroids (e.g., 17-hydroxyprogesterone) may be present. Bilateral adrenalectomy for refractory Cushing disease mandates lifelong steroid replacement and carries risk of Nelson syndrome (pituitary tumour enlargement with extreme ACTH and pigmentation). Always document baseline cortisol before surgery and provide perioperative steroid cover to prevent adrenal crisis."
+  }
  ],
  "related": [
-  "Adrenal gland",
-  "ACTH",
+  "Hypothalamic-pituitary-adrenal axis",
   "Cushing syndrome",
+  "Adrenal insufficiency",
+  "Congenital adrenal hyperplasia",
   "Addison's disease",
-  "Gluconeogenesis",
-  "HPA axis",
-  "Steroid hormones",
-  "Dexamethasone suppression test"
+  "Glucocorticoid therapy and adrenal suppression",
+  "Diabetes mellitus and steroid-induced hyperglycaemia",
+  "Mineralocorticoid physiology"
  ],
  "kind": "physiology",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam reveal the spectrum of cortisol excess or deficiency, guiding urgent investigations and management.",
-    "b": [
-     "History: ask about weight change, menstrual irregularity, proximal muscle weakness, skin bruising, hypertension, sleep pattern, appetite, mood swings, and recent infections or steroid use.",
-     "Examination: inspect for moon face, buffalo hump, purple striae, central obesity, thin skin, easy bruising; palpate for abdominal striae and muscle wasting; assess blood pressure supine and standing; check for hyperpigmentation of mucosa.",
-     "Sign: purple striae – long‑standing excess cortisol; positive indicates chronic Cushing’s.",
-     "Sign: proximal muscle weakness – test by asking patient to lift arms and legs against gravity; positive suggests cortisol‑mediated catabolism.",
-     "Sign: skin thinning and easy bruising – inspect for fine telangiectasia; positive indicates glucocorticoid excess.",
-     "Sign: hypertension – measure BP in both arms; sustained elevation supports hypercortisolism.",
-     "Sign: hypoglycaemia in morning – check fasting glucose; low values may suggest adrenal insufficiency.",
-     "Bedside test limitation: physical signs are insensitive early; they cannot quantify cortisol levels or differentiate endogenous from exogenous sources."
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Key tests confirm hypercortisolism, differentiate causes, and assess adrenal reserve; interpretation follows established thresholds and indices."
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Diagnostic criteria integrate biochemical, imaging and clinical findings; severity grading informs treatment urgency.",
-    "b": [
-     "Cushing’s syndrome: 24‑h UFC >90th percentile + unsuppressed dexamethasone test + ACTH level + imaging confirming adenoma or tumour."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic cortisol excess; distinguishing features rely on hormonal patterns and clinical context.",
-    "t": [
-     {
-      "a": "Pseudo‑Cushing’s (e.g., alcoholism, depression)",
-      "b": "High cortisol but normal suppression on dexamethasone; consider repeat testing after abstinence."
-     },
-     {
-      "a": "Addison’s disease",
-      "b": "Low cortisol with high ACTH; presents with hypotension, hyperpigmentation, hyponatraemia."
-     },
-     {
-      "a": "Ectopic ACTH syndrome",
-      "b": "High ACTH, lack of suppression on high‑dose dexamethasone, often rapid onset and hypokalaemia."
-     },
-     {
-      "a": "Secondary adrenal insufficiency",
-      "b": "Low ACTH, low cortisol; normal electrolytes; due to pituitary or hypothalamic disease."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Treat cortisol excess or deficiency in a staged, resource‑aware manner, prioritising life‑saving measures and tailoring therapy to the underlying cause.",
-    "b": [
-     "1. Immediate assessment of haemodynamic stability; give IV fluids if hypotensive, avoid fluids that worsen oedema.",
-     "2. Confirm diagnosis: 24‑hour urinary free cortisol, low‑dose dexamethasone suppression, ACTH level, adrenal imaging.",
-     "3. Definitive treatment: adrenalectomy for unilateral adenoma, trans‑sphenoidal surgery for pituitary adenoma, or medical suppression (ketoconazole, metyrapone) if surgery delayed.",
-     "4. Post‑op or post‑medical therapy: start physiologic glucocorticoid replacement (hydrocortisone or prednisolone) and mineralocorticoid (fludrocortisone) if needed; avoid over‑replacement which causes hypertension and weight gain.",
-     "5. Monitor: daily weight, BP, glucose, electrolytes; check serum cortisol 24‑h post‑surgery or after 2–4 weeks of medical therapy."
-    ],
-    "t": [
-     {
-      "a": "Avoid",
-      "b": "High‑dose steroids or mineralocorticoids that can precipitate Cushingoid features; avoid NSAIDs that may mask adrenal insufficiency symptoms."
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognise and manage the common adverse effects and interactions of glucocorticoid‑modifying drugs.",
-    "b": [
-     "Ketoconazole: hepatotoxicity—check LFTs weekly; stop if transaminases >3× ULN.",
-     "Metyrapone: hypokalaemia—monitor K+; give potassium supplements if <3.5 mmol/L.",
-     "Etomidate: adrenal suppression—avoid in patients with adrenal insufficiency.",
-     "Corticosteroid replacement: hyperglycaemia—monitor fasting glucose; adjust antidiabetic meds.",
-     "Fludrocortisone: hypernatremia, hypokalaemia—check serum Na+ and K+; adjust dose accordingly."
-    ],
-    "t": [
-     {
-      "a": "Interaction",
-      "b": "Corticosteroids increase warfarin effect—monitor INR; they reduce efficacy of oral contraceptives—advise non‑hormonal contraception."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Identify life‑threatening sequelae of cortisol disorders and act promptly.",
-    "b": [
-     "Cushingoid complications: uncontrolled diabetes, hypertension, osteopenia—refer to endocrinology for optimisation.",
-     "Addisonian crisis: hyperkalemia, hyponatraemia—start IV hydrocortisone and correct electrolytes.",
-     "Severe hypokalaemia (<3.0 mmol/L) or hyperglycaemia (>20 mmol/L) warrants escalation to intensive care."
-    ],
-    "t": [
-     {
-      "a": "Escalate",
-      "b": "If patient fails to respond to initial steroid bolus or develops multi‑organ dysfunction, transfer to ICU."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Adjust investigations and therapy in the presence of comorbidities common in low‑resource settings.",
-    "b": [
-     "HIV: opportunistic infections can mimic adrenal insufficiency; use ACTH stimulation test cautiously as immune activation may alter results.",
-     "TB: adrenal TB can cause bilateral adrenal destruction—improve with anti‑TB therapy plus steroids.",
-     "Malnutrition: low albumin may affect cortisol binding; interpret free cortisol cautiously.",
-     "Pregnancy: physiologic cortisol rise—use low‑dose dexamethasone suppression only after 12 weeks.",
-     "Diabetes: steroids worsen glycaemia—tight glucose control needed.",
-     "Herbal remedies: St. John’s wort induces CYP3A4, reducing steroid levels—ask about use.",
-     "Alcohol: chronic use impairs liver metabolism of steroids—monitor LFTs.",
-     "Renal failure: reduced clearance of hydrocortisone metabolites—dose adjustment may be needed.",
-     "Liver failure: impaired steroid synthesis—consider exogenous replacement.",
-     "Age extremes: elderly may have blunted cortisol response—interpret tests with caution; children need weight‑adjusted doses."
-    ],
-    "t": [
-     {
-      "a": "Adjust",
-      "b": "If imaging unavailable, rely on biochemical tests and clinical judgement; if dexamethasone test cannot be performed, use low‑dose ACTH stimulation as alternative."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor cortisol management for vulnerable populations and resource‑limited contexts.",
-    "b": [
-     "Pregnancy: prefer hydrocortisone over prednisolone; avoid high‑dose steroids after 20 weeks.",
-     "Elderly: monitor for frailty, osteoporosis; use lowest effective steroid dose.",
-     "HIV patients: monitor for drug interactions with antiretrovirals; adjust steroid dose accordingly.",
-     "Low‑resource settings: use generic hydrocortisone; rely on bedside signs (skin hyperpigmentation, hypotension) when labs scarce; use oral ketoconazole if surgery delayed."
-    ],
-    "t": [
-     {
-      "a": "Monitoring",
-      "b": "In low‑resource settings, check weight, BP, glucose, and clinical signs weekly; use urine dipstick for proteinuria as surrogate for renal function."
-     }
-    ]
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside, investigations, management, complications and special factors.",
-    "b": [
-     "1. A 35‑year‑old woman with weight gain and purple striae has an ACTH of 50 pg/mL. What is the most likely diagnosis?",
-     "2. What bedside sign indicates adrenal insufficiency in a hypotensive patient?",
-     "4. A patient on ketoconazole develops jaundice. What is the next step?",
-     "5. How would you manage a patient with suspected adrenal crisis who cannot receive IV fluids?",
-     "6. In a patient with HIV on efavirenz, how does this affect steroid therapy?",
-     "7. What is the first line treatment for a unilateral adrenal adenoma causing Cushing’s syndrome?",
-     "8. Which sign on abdominal examination suggests central obesity?",
-     "9. How does pregnancy alter the interpretation of the low‑dose dexamethasone suppression test?",
-     "10. What is the recommended monitoring parameter after adrenalectomy for Cushing’s syndrome?"
-    ]
-   }
-  ],
-  "facts": [
-   "Cortisol peak 08:00–10:00, nadir 22:00–24:00",
-   "Morning serum cortisol >18 µg/dL (≈500 nmol/L) suggests Cushing’s",
-   "ACTH‑stimulated (Synacthen) test: peak cortisol ≥18 µg/dL (≈500 nmol/L) indicates intact HPA axis",
-   "Addison’s disease: serum sodium >150 mmol/L, potassium >5.5 mmol/L, serum cortisol <5 µg/dL (≈140 nmol/L)",
-   "21‑hydroxylase deficiency: 17‑α‑hydroxyprogesterone >200 ng/dL (≈600 nmol/L) in newborn screening",
-   "Cushingoid features: central obesity, buffalo hump, purple striae, proximal muscle weakness",
-   "Mineralocorticoid activity of cortisol: contributes to sodium retention when aldosterone low"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Explain how cortisol maintains vascular responsiveness during stress.",
-    "a": "Cortisol upregulates β‑adrenergic receptors and phospholipase A2, enhancing catecholamine sensitivity and preserving peripheral resistance.",
-    "hot": true
-   },
-   {
-    "q": "A 60‑year‑old woman has a 4 cm adrenal mass with high CT attenuation and elevated cortisol. What is the most appropriate surgical approach?",
-    "a": "Laparoscopic adrenalectomy is preferred for a unilateral adrenal mass with suspected adenoma; open surgery reserved for large (>6 cm) or invasive lesions.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "During a stress test, cortisol rises but CRH does not. How is this achieved?",
-    "a": "CRH is released centrally; during acute stress, ACTH release is driven by CRH‑independent mechanisms such as sympathetic activation and cytokines.",
-    "hot": true
-   },
-   {
-    "q": "A patient with Cushing’s has a unilateral adrenal adenoma. What happens to cortisol after adrenalectomy?",
-    "a": "Cortisol levels fall to normal; if the adenoma is ACTH‑independent, no further HPA axis suppression is needed.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What bedside sign differentiates Cushing’s from primary adrenal insufficiency?",
-    "a": "Cushing’s shows central obesity and purple striae; Addison’s shows weight loss, hyperpigmentation, hypotension, and skin hyperelasticity."
-   },
-   {
-    "q": "Why is dexamethasone avoided in patients with suspected adrenal insufficiency?",
-    "a": "Dexamethasone suppresses ACTH, potentially worsening adrenal crisis; it should be withheld until adrenal function is confirmed."
-   },
-   {
-    "q": "How do you interpret a serum cortisol of 4 µg/dL (≈140 nmol/L) in a patient with suspected Addison’s?",
-    "a": "It is below the normal reference (<5 µg/dL) and supports adrenal insufficiency; confirm with ACTH stimulation test."
-   },
-   {
-    "q": "What is the significance of a low ACTH (≤10 pg/mL) in a patient with Cushing’s syndrome?",
-    "a": "Low ACTH indicates ACTH‑independent Cushing’s, usually due to an adrenal adenoma or carcinoma."
-   },
-   {
-    "q": "Describe the key history questions for a patient with suspected Cushing’s syndrome.",
-    "a": "Ask about rapid weight gain, proximal muscle weakness, hypertension, menstrual irregularities, skin changes, and exposure to exogenous steroids."
-   },
-   {
-    "q": "Explain the pathophysiology of hyperpigmentation in primary adrenal insufficiency.",
-    "a": "High ACTH stimulates melanocyte‑stimulating hormone receptors, increasing melanin production and causing skin hyperpigmentation."
-   },
-   {
-    "q": "What complication is most common after adrenalectomy for Cushing’s?",
-    "a": "Hypocortisolism due to suppression of the contralateral adrenal gland; requires temporary glucocorticoid replacement."
-   },
-   {
-    "q": "How would you differentiate Cushing’s disease from ectopic ACTH syndrome?",
-    "a": "Cushing’s disease shows pituitary MRI lesions and normal ACTH after high‑dose dexamethasone; ectopic ACTH has no pituitary lesion and no suppression."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old man with weight gain, proximal muscle weakness, and hyperpigmentation has an ACTH of 250 pg/mL and serum cortisol >50% of the normal range. Which is the most likely diagnosis?",
-    "o": [
-     "Cushing’s disease",
-     "Addison’s disease",
-     "Ectopic ACTH syndrome",
-     "Congenital adrenal hyperplasia"
-    ],
-    "a": 2,
-    "e": "High ACTH with cortisol excess indicates ectopic ACTH syndrome.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is the best initial screening test for hypercortisolism?",
-    "o": [
-     "Plasma ACTH",
-     "24‑hour urinary free cortisol",
-     "Late‑night salivary cortisol",
-     "Low‑dose dexamethasone suppression test"
-    ],
-    "a": 3,
-    "e": "Low‑dose dexamethasone suppression is the standard first‑line screen."
-   },
-   {
-    "q": "A patient with suspected adrenal insufficiency has a serum cortisol of 3 µg/dL. What is the next step?",
-    "o": [
-     "Start hydrocortisone immediately",
-     "Order an ACTH stimulation test",
-     "Repeat cortisol in 24 h",
-     "Give IV fluids"
-    ],
-    "a": 1,
-    "e": "Confirm adrenal failure with ACTH stimulation before treatment."
-   },
-   {
-    "q": "Which drug is contraindicated in a patient with active adrenal crisis?",
-    "o": [
-     "Dexamethasone",
-     "Hydrocortisone",
-     "Prednisolone",
-     "Methylprednisolone"
-    ],
-    "a": 0,
-    "e": "Dexamethasone suppresses ACTH and can worsen crisis."
-   },
-   {
-    "q": "Which of the following is a typical feature of Cushing’s disease?",
-    "o": [
-     "Hypertension",
-     "Low serum potassium",
-     "Hypoglycaemia",
-     "Hyperpigmentation"
-    ],
-    "a": 0,
-    "e": "Hypertension is common in Cushing’s disease."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 32‑year‑old woman presents with rapid weight gain, purple striae, and proximal muscle weakness. She reports no steroid use. Examination shows central obesity and buffalo hump.",
-    "qs": [
-     {
-      "q": "What is the most appropriate initial investigation?",
-      "a": "Low‑dose dexamethasone suppression test to assess cortisol suppression."
-     },
-     {
-      "q": "If the test is positive, what is the next step?",
-      "a": "High‑dose dexamethasone suppression test and MRI of the pituitary to differentiate Cushing’s disease from ectopic ACTH."
-     },
-     {
-      "q": "If imaging shows a pituitary microadenoma, what is the definitive treatment?",
-      "a": "Trans‑sphenoidal pituitary surgery to remove the adenoma."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming normal cortisol in late‑night salivary test without confirming diurnal pattern",
-   "Interpreting a single low cortisol as Addison’s without ACTH stimulation",
-   "Overlooking exogenous steroid use in history",
-   "Failing to differentiate ACTH‑dependent from ACTH‑independent Cushing’s",
-   "Treating adrenal crisis with dexamethasone instead of hydrocortisone",
-   "Ignoring hyperpigmentation as a clue to primary adrenal insufficiency",
-   "Not checking serum potassium in suspected Addison’s"
-  ],
-  "exam": [
-   "Explain how cortisol maintains vascular responsiveness during stress. — Cortisol upregulates β‑adrenergic receptors and phospholipase A2, enhancing catecholamine sensitivity and preserving peripheral resistance.",
-   "A 60‑year‑old woman has a 4 cm adrenal mass with high CT attenuation and elevated cortisol. What is the most appropriate surgical approach? — Laparoscopic adrenalectomy is preferred for a unilateral adrenal mass with suspected adenoma; open surgery reserved for large (>6 cm) or invasive lesions.",
-   "During a stress test, cortisol rises but CRH does not. How is this achieved? — CRH is released centrally; during acute stress, ACTH release is driven by CRH‑independent mechanisms such as sympathetic activation and cytokines.",
-   "A patient with Cushing’s has a unilateral adrenal adenoma. What happens to cortisol after adrenalectomy? — Cortisol levels fall to normal; if the adenoma is ACTH‑independent, no further HPA axis suppression is needed.",
-   "What bedside sign differentiates Cushing’s from primary adrenal insufficiency? — Cushing’s shows central obesity and purple striae; Addison’s shows weight loss, hyperpigmentation, hypotension, and skin hyperelasticity.",
-   "Why is dexamethasone avoided in patients with suspected adrenal insufficiency? — Dexamethasone suppresses ACTH, potentially worsening adrenal crisis; it should be withheld until adrenal function is confirmed.",
-   "How do you interpret a serum cortisol of 4 µg/dL (≈140 nmol/L) in a patient with suspected Addison’s? — It is below the normal reference (<5 µg/dL) and supports adrenal insufficiency; confirm with ACTH stimulation test.",
-   "What is the significance of a low ACTH (≤10 pg/mL) in a patient with Cushing’s syndrome? — Low ACTH indicates ACTH‑independent Cushing’s, usually due to an adrenal adenoma or carcinoma.",
-   "Describe the key history questions for a patient with suspected Cushing’s syndrome. — Ask about rapid weight gain, proximal muscle weakness, hypertension, menstrual irregularities, skin changes, and exposure to exogenous steroids.",
-   "Explain the pathophysiology of hyperpigmentation in primary adrenal insufficiency. — High ACTH stimulates melanocyte‑stimulating hormone receptors, increasing melanin production and causing skin hyperpigmentation.",
-   "What complication is most common after adrenalectomy for Cushing’s? — Hypocortisolism due to suppression of the contralateral adrenal gland; requires temporary glucocorticoid replacement.",
-   "How would you differentiate Cushing’s disease from ectopic ACTH syndrome? — Cushing’s disease shows pituitary MRI lesions and normal ACTH after high‑dose dexamethasone; ectopic ACTH has no pituitary lesion and no suppression."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-06",
-  "checked": "2026-11-06"
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

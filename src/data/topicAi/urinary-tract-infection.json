@@ -1,553 +1,548 @@
 {
  "medical": true,
+ "clinicalScope": "Urinary tract infection in all age groups, with emphasis on presentation and management in East African hospitals",
+ "title": "Urinary Tract Infection",
  "subject": "Medicine",
- "summary": "Urinary tract infection (UTI) is an inflammation of the urinary system caused by bacteria, most often E. coli. Diagnosis relies on symptoms, urine dipstick, and culture. Management balances effective antibiotics with local resistance patterns and patient safety.",
+ "summary": "A urinary tract infection is a bacterial infection anywhere along the urinary system, from the kidneys to the urethra. It causes inflammation, detected by white cells and bacteria in urine. Clinically it ranges from mild bladder irritation to life-threatening kidney infection or bloodstream invasion.",
  "aka": [
-  "Urinary tract infection"
+  "urinary infection",
+  "infection of urinary tract"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Escherichia coli causes most community-acquired UTIs worldwide"
+  },
+  {
+   "a": "Spread",
+   "b": "Bacteria ascend from the perineum through the urethra into the bladder"
+  },
+  {
+   "a": "Key test",
+   "b": "Urine dipstick for nitrites and leukocyte esterase; confirm with microscopy and culture"
+  },
+  {
+   "a": "First-line",
+   "b": "Nitrofurantoin for lower UTI; cotrimoxazole or ciprofloxacin per local sensitivity"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "UTI is an infection of any part of the urinary tract. Diagnosis starts with clinical suspicion, confirmed by a positive urine dipstick for leukocyte esterase or nitrites and a urine culture showing ≥10⁵ CFU/mL of a single organism.",
+   "h": "Definition and classification",
+   "p": "UTI is inflammation of any part of the urinary tract caused by microbial invasion, confirmed by significant bacteriuria and pyuria.",
    "b": [
-    "Symptoms: dysuria, frequency, urgency, suprapubic pain, fever.",
-    "Risk factors: female sex, catheter use, pregnancy, diabetes, structural abnormalities."
+    "Classified anatomically as upper tract (acute pyelonephritis, renal abscess) or lower tract (cystitis, urethritis).",
+    "Classified clinically as uncomplicated (healthy non-pregnant women) or complicated (structural abnormality, catheter, pregnancy, diabetes, renal impairment).",
+    "Recurrent UTI means two or more episodes in six months or three or more in twelve months.",
+    "Asymptomatic bacteriuria is 100 000 or more colony-forming units per millilitre without symptoms; treat in pregnancy only.",
+    "Catheter-associated UTI (CAUTI) develops in patients with indwelling urethral catheters and is the commonest hospital-acquired infection.",
+    "Neonatal and paediatric UTI is classified separately because of immature immunity and frequent underlying uropathy."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "UTI severity is staged by anatomic location and systemic involvement. Simple cystitis is uncomplicated; pyelonephritis is upper tract infection; urosepsis is systemic spread.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "UTI is one of the most common bacterial infections globally, affecting women far more than men outside infancy.",
    "b": [
-    "Uncomplicated cystitis: no fever, no flank pain.",
-    "Complicated cystitis: fever, flank pain, pregnancy, diabetes, catheter.",
-    "Pyelonephritis: fever, chills, flank pain, costovertebral angle tenderness.",
-    "Urosepsis: hypotension, altered mental status, organ dysfunction."
+    "Women account for roughly 80 percent of uncomplicated cystitis episodes, driven by a short urethra and periurethral colonisation.",
+    "In Kenya, UTI is a leading indication for urine dipstick testing in public hospitals and antenatal clinics.",
+    "Healthcare-associated UTI, especially catheter-associated, is common in East African surgical and obstetric wards.",
+    "Transmission is primarily faecal-oral or periurethral; bacteria ascend the urethra, making it a self-inoculating route.",
+    "Pregnancy, diabetes mellitus, urinary stony or obstruction, and indwelling catheters are the strongest modifiable risk factors.",
+    "Sexual activity, use of diaphragms, and new sexual partner increase risk in young women with recurrent cystitis."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The majority of UTIs are caused by gram‑negative rods, especially E. coli, that ascend from the perineum. Other organisms include Klebsiella, Proteus, Enterococcus, and in low‑resource settings, Staphylococcus saprophyticus and Candida.",
+   "h": "Aetiology and risk factors",
+   "p": "Over 80 percent of community UTIs are caused by uropathogenic Escherichia coli, but other organisms matter in specific settings.",
    "b": [
-    "E. coli (most common)",
-    "Klebsiella",
-    "Proteus",
-    "Enterococcus",
-    "Staph saprophyticus",
-    "Candida"
+    "Escherichia coli accounts for most cases; it possesses P-fimbriae that bind uroepithelial receptors and resist flushing by urine.",
+    "Klebsiella, Proteus mirabilis, and Enterobacter are common in complicated or catheter-associated UTI in East African hospitals.",
+    "Proteus mirabilis produces urease, alkalinising urine and struvite stones; suspect with alkaline urine and staghorn calculi.",
+    "Staphylococcus saprophyticus causes UTI in young sexually active women but is nitrite-negative on dipstick.",
+    "Pseudomonas aeruginosa and extended-spectrum beta-lactamase (ESBL) producers are increasing in low-resource hospital settings.",
+    "Risk factors include vesicoureteric reflux, prostatic enlargement, neurogenic bladder, immunosuppression, and poor perineal hygiene."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Infection follows a sequence from perineal colonisation through ascent, adhesion, multiplication, and tissue invasion, each step producing clinical or laboratory findings.",
+   "b": [
+    "Perineal or faecal E. coli colonise the distal urethra; vaginal flora changes (e.g. after antibiotics) facilitate overgrowth.",
+    "Bacteria ascend into the bladder; flagellated motility helps them reach the ureters and renal pelvis.",
+    "P-fimbriae on uropathogenic E. coli bind globoside receptors on uroepithelium, preventing washout during micturition.",
+    "Bacterial multiplication triggers neutrophil influx into urine, producing pyuria (white cells on dipstick or microscopy).",
+    "Bacterial nitrate reductase converts urinary nitrate to nitrite, giving a positive nitrite dipstick test with high specificity.",
+    "If infection reaches renal parenchyma, cytokines enter the bloodstream causing fever, flank pain, and positive blood cultures in pyelonephritis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Urinary tract infection (UTI) is bacterial inflammation of any part of the urinary system, from urethra to renal parenchyma. Most cases result from ascending infection of gut flora reaching the bladder or kidneys.",
+   "b": [
+    "Gross: bladder mucosa shows oedema, hyperaemia, and sometimes petechial haemorrhages; in acute pyelonephritis the kidney is swollen, capsule strips easily, and cortical abscesses may appear.",
+    "Microscopic: bladder biopsy shows neutrophil infiltration of urothelium and lamina propria; pyelonephritis shows neutrophil casts in tubules and interstitial abscess formation.",
+    "Organs affected: urethra (urethritis), bladder (cystitis), ureters, renal pelvis and parenchyma (pyelonephritis); prostrate in men.",
+    "Virulence factors enabling infection: bacterial P-fimbriae (adhesins), ability to utilise urea, and flagellae that resist washout by urine flow.",
+    "Host defence loss—stasis from obstruction, vesicoureteric reflux, catheter biofilm, or impaired mucosal glycosaminoglycan layer—predisposes to infection.",
+    "Chronic pyelonephritis shows thyroidisation (dilated tubules filled with colloid-like material), interstitial fibrosis, and deformed calyces on imaging."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "UTI spans a spectrum from localized lower-tract infection (cystitis) to systemic upper-tract disease (pyelonephritis) and urosepsis. Recognising which stage guides urgency and antibiotic choice.",
+   "b": [
+    "Lower UTI (cystitis/urethritis): dysuria, frequency, urgency, suprapubic discomfort, haematuria; no fever or loin pain.",
+    "Upper UTI (pyelonephritis): fever above 38 °C, rigors, loin pain, renal-angle tenderness, and systemic toxicity.",
+    "Complicated UTI: infection with structural abnormality, catheter, obstruction, pregnancy, diabetes, or male sex—higher resistance risk.",
+    "Urosepsis: UTI plus hypotension, tachycardia, altered consciousness, or organ dysfunction; requires emergency resuscitation.",
+    "Asymptomatic bacteriuria: significant growth without symptoms; treat only in pregnancy or before urological procedures.",
+    "Recurrent UTI: two or more episodes in six months or three in twelve months; prompts investigation for underlying cause."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history distinguishes lower from upper tract disease and identifies complications or predisposing factors. Examination confirms localisation and detects systemic involvement.",
+   "b": [
+    "Ask about dysuria, frequency, urgency, suprapubic pain, visible haematuria, fever, rigors, loin pain, and vaginal discharge.",
+    "Risk factors: pregnancy, diabetes, catheter, recent instrumentation, vesicoureteric reflux, stones, sexual activity, spermicide use.",
+    "In women, recurrent episodes suggest behavioural or anatomical factors; in men always consider prostatitis or obstruction.",
+    "Examination: suprapubic tenderness suggests cystitis; renal-angle tenderness (percussion over costovertebral angle) suggests pyelonephritis.",
+    "Check temperature, pulse, blood pressure, and signs of sepsis; examine for suprapubic mass (distended bladder).",
+    "In males, examine prostate (if prostatitis suspected, prostate is tender, warm, swollen—avoid vigorous massage in acute infection)."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis combines dipstick screening, microscopy, and culture. Imaging is reserved for complicated, recurrent, or treatment-failure cases.",
+   "b": [
+    "Urine dipstick: leucocyte esterase detects white cells; nitrites detect Gram-negative bacteria converting nitrate to nitrite.",
+    "Midstream urine culture: growth of 100 000 or more colony-forming units per millilitre confirms significant bacteriuria.",
+    "Microscopy: more than 10 white blood cells per high-power field indicates pyuria supporting infection.",
+    "Renal function tests: creatinine and urea elevated suggest upper-tract involvement or sepsis-related acute kidney injury.",
+    "Ultrasound kidney: done if pyelonephritis is severe, recurrent, or fails to improve after 48–72 hours of antibiotics.",
+    "CT abdomen: gold standard for stones, abscess, or emphysematous pyelonephritis when ultrasound is inconclusive or patient deteriorates."
    ],
    "t": [
     {
-     "a": "Urine dipstick",
-     "b": "Detects leukocyte esterase and nitrites; positive suggests bacterial infection."
+     "a": "Urine dipstick (leucocyte esterase)",
+     "b": "Detects pyuria; positive supports UTI but is not specific—false positives from contamination or sterile inflammation."
     },
     {
-     "a": "Urine culture",
-     "b": "Identifies organism and antibiotic susceptibility; confirms diagnosis."
+     "a": "Urine dipstick (nitrites)",
+     "b": "Positive indicates nitrate-reducing bacteria (mainly Gram-negatives like E. coli); negative does not exclude UTI."
     },
     {
-     "a": "Urine microscopy",
-     "b": "Counts white cells and bacteria; helps gauge severity."
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report painful urination, increased frequency, urgency, and sometimes fever. In children, fever and poor urine stream may be the only clues.",
-   "b": [
-    "Adults: dysuria, frequency, suprapubic pain, low‑grade fever.",
-    "Children: fever, irritability, poor stream, abdominal pain.",
-    "Pregnancy: fever, flank pain, risk of pyelonephritis."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Key tests confirm infection and guide therapy. In low‑resource settings, a dipstick plus microscopy may suffice when culture is unavailable.",
-   "t": [
-    {
-     "a": "Urine dipstick",
-     "b": "Answers whether leukocytes or nitrites are present; a positive result supports infection."
+     "a": "Midstream urine culture and sensitivity",
+     "b": "Confirms organism and antibiotic susceptibility; 100 000 or more CFU/mL is significant in symptomatic patients."
     },
     {
      "a": "Urine microscopy",
-     "b": "Answers if white cells or bacteria are seen; helps estimate bacterial load."
+     "b": "More than 10 white blood cells per high-power field indicates pyuria; presence of white cell casts localises infection to kidney."
     },
     {
-     "a": "Urine culture",
-     "b": "Answers which organism is present and its antibiotic sensitivity; essential for complicated or recurrent cases."
-    },
-    {
-     "a": "Blood cultures",
-     "b": "Answers if bacteremia is present; indicated in fever, chills, or suspected sepsis."
+     "a": "Serum creatinine and urea",
+     "b": "Elevated levels suggest acute kidney injury from obstruction, sepsis, or bilateral pyelonephritis."
     },
     {
      "a": "Renal ultrasound",
-     "b": "Answers if obstruction or stones are present; indicated in recurrent or complicated UTIs."
+     "b": "Detects hydronephrosis, abscess, stones, or structural abnormality; indicated in complicated or recurrent UTI."
+    },
+    {
+     "a": "CT abdomen (contrast-enhanced)",
+     "b": "Best for perinephric abscess, emphysematous pyelonephritis, or stones when ultrasound is equivocal."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed if there is hypotension, altered mental status, severe flank pain, or signs of sepsis. Complications include pyelonephritis, urosepsis, renal scarring, and infertility.",
+   "h": "Differential diagnosis",
+   "p": "Many conditions mimic UTI symptoms; always confirm with urinalysis and culture before labelling. In low-resource settings, consider sexually transmitted infections and urinary stones frequently.",
    "b": [
-    "Severe flank pain with fever – possible pyelonephritis.",
-    "Hypotension or tachycardia – possible urosepsis.",
-    "Recurrent UTIs in children – risk of renal scarring.",
-    "Pregnancy with UTI – risk of preterm labor."
+    "Sexually transmitted infections such as gonorrhoea and chlamydia cause urethritis with dysuria but no significant bacteriuria on culture.",
+    "Genital ulcer disease including herpes simplex and syphilis causes suprapubic or urethral pain without pyuria on dipstick.",
+    "Vaginitis from candida, trichomonas, or bacterial vaginosis causes dysuria external to the urethra with vaginal discharge.",
+    "Bladder or renal stones cause flank pain, haematuria, and can coexist with or mimic infection symptoms.",
+    "Acute appendicitis in a woman of childbearing age may present with suprapubic tenderness and sterile pyuria.",
+    "Renal tuberculosis causes sterile pyuria, frequency, and haematuria unresponsive to standard antibiotics; consider in endemic areas."
+   ],
+   "t": [
+    {
+     "a": "Urine dipstick nitrites",
+     "b": "Positive nitrites indicate Gram-negative bacteria converting nitrate to nitrite; negative does not exclude UTI if organism does not reduce nitrate."
+    },
+    {
+     "a": "Urine dipstick leukocyte esterase",
+     "b": "Positive indicates pyuria (white blood cells); sensitive but not specific for UTI versus other inflammatory causes."
+    },
+    {
+     "a": "Urine microscopy",
+     "b": "More than 5 white blood cells per high-power field confirms pyuria; presence of bacteria supports infection over sterile causes."
+    },
+    {
+     "a": "Urine culture and sensitivity",
+     "b": "Gold standard; 100,000 or more colony-forming units per millilitre in a clean-catch midstream sample confirms UTI and guides antibiotic choice."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the identified organism with an appropriate antibiotic, considering local resistance. Supportive care includes hydration and pain control. Monitor for treatment failure or complications.",
+   "h": "Management, step by step",
+   "p": "Management depends on whether infection is lower tract (cystitis) or upper tract (pyelonephritis), and on pregnancy status. Always send culture before starting antibiotics when feasible.",
    "b": [
-    "First‑line: nitrofurantoin or trimethoprim‑sulfamethoxazole for uncomplicated cystitis.",
-    "Second‑line: fluoroquinolones or beta‑lactams for resistant strains.",
-    "Avoid: fluoroquinolones in pregnancy; avoid NSAIDs in severe infection.",
-    "Supportive: oral fluids, analgesia, and monitoring of symptoms."
+    "Confirm diagnosis clinically and with dipstick; send midstream clean-catch urine for culture and sensitivity before antibiotics if possible.",
+    "Classify as uncomplicated cystitis, complicated UTI, acute pyelonephritis, or catheter-associated; pregnancy changes the entire management pathway.",
+    "For uncomplicated cystitis in non-pregnant adults, use a first-line oral antibiotic guided by local resistance patterns.",
+    "For acute pyelonephritis with fever and flank pain, start empirical antibiotics covering Gram-negative organisms; admit if vomiting or septic.",
+    "In pregnancy, screen all pregnant women for asymptomatic bacteriuria and treat to prevent progression to pyelonephritis.",
+    "Review culture results at 48-72 hours; adjust antibiotics if organism is resistant; ensure full course completion to prevent relapse."
+   ],
+   "t": [
+    {
+     "a": "Uncomplicated cystitis",
+     "b": "Dysuria, frequency without fever or flank pain; outpatient oral antibiotics for 3-7 days depending on agent chosen."
+    },
+    {
+     "a": "Acute pyelonephritis",
+     "b": "Fever above 38 degrees Celsius, flank tenderness, systemic illness; may need admission and intravenous antibiotics initially."
+    },
+    {
+     "a": "Complicated UTI",
+     "b": "UTI with structural abnormality, catheter, diabetes, or immunosuppression; longer course and broader empirical cover needed."
+    },
+    {
+     "a": "Pregnancy-associated UTI",
+     "b": "Screen and treat asymptomatic bacteriuria; avoid nitrofurantoin near term and avoid fluoroquinolones throughout pregnancy."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Re‑check urine after treatment if symptoms persist. Prevention focuses on hydration, proper perineal hygiene, and early treatment of asymptomatic bacteriuria in high‑risk groups.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotic choice for UTI depends on urinary concentration, tissue penetration, local resistance, and patient factors. Key drugs include nitrofurantoin, trimethoprim, fosfomycin, fluoroquinolones, aminoglycosides, and third-generation cephalosporins.",
    "b": [
-    "Encourage 2–3 L of water daily.",
-    "Use front‑to‑back wiping.",
-    "Avoid unnecessary catheter use.",
-    "Screen pregnant women for asymptomatic bacteriuria."
+    "Nitrofurantoin: bactericidal via ribosomal protein synthesis inhibition; concentrates in urine only, not tissue; avoid in renal impairment and near term.",
+    "Trimethoprim: inhibits bacterial dihydrofolate reductase; well absorbed; contraindicated in first trimester due to folate antagonism; monitor potassium.",
+    "Fluoroquinolones (ciprofloxacin, ofloxacin): inhibit DNA gyrase and topoisomerase IV; avoid in pregnancy and children; risk of tendinopathy.",
+    "Third-generation cephalosporins (ceftriaxone, cefotaxime): inhibit cell wall cross-linking; parenteral; safe in pregnancy; used for pyelonephritis.",
+    "Aminoglycosides (gentamicin): bind 30S ribosomal subunit causing bactericidal effect; nephrotoxic and ototoxic; monitor renal function and levels.",
+    "Fosfomycin: inhibits enolpyruvyl transferase in cell wall synthesis; single oral dose for cystitis; achieves high urinary concentrations."
+   ],
+   "t": [
+    {
+     "a": "Nitrofurantoin monitoring",
+     "b": "Check renal function before use; contraindicated if creatinine clearance is low; watch for pulmonary fibrosis with prolonged use."
+    },
+    {
+     "a": "Gentamicin monitoring",
+     "b": "Check baseline renal function; monitor urine output, creatinine, and if available peak and trough levels to avoid toxicity."
+    },
+    {
+     "a": "Trimethoprim interactions",
+     "b": "Increases potassium with ACE inhibitors or spironolactone; antagonises folic acid metabolism; avoid with methotrexate."
+    },
+    {
+     "a": "Ceftriaxone cautions",
+     "b": "Avoid with calcium-containing IV fluids in neonates; can cause biliary sludging; hypersensitivity in penicillin-allergic patients."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "UTI can mimic prostatitis, interstitial cystitis, and sexually transmitted infections. Distinguishing features include fever and leukocytes for UTI, versus chronic pain without infection for interstitial cystitis.",
+   "h": "Complications and red flags",
+   "p": "Most uncomplicated cystitis resolves without sequelae, but certain features signal serious disease requiring urgent action. Recognising complications early prevents renal damage and sepsis.",
    "b": [
-    "Prostatitis – fever, chills, and pelvic pain.",
-    "Interstitial cystitis – chronic pain without infection.",
-    "Sexually transmitted infections – urethral discharge, genital lesions."
+    "Acute pyelonephritis: fever, rigors, flank tenderness; can progress to renal abscess or perinephric abscess needing drainage.",
+    "Urosepsis: hypotension, tachycardia, altered consciousness with urinary source; requires resuscitation and intravenous antibiotics urgently.",
+    "Renal papillary necrosis: seen in diabetes and sickle cell disease; presents with haematuria and flank colic from sloughed papillae.",
+    "Emphysematous pyelonephritis: gas-forming infection in diabetics; causes rapid deterioration; needs emergency drainage or nephrectomy.",
+    "Obstructive pyonephrosis: stone blocking an infected system; surgical emergency requiring nephrostomy or ureteric stent.",
+    "Chronic pyelonephritis with reflux: leads to renal scarring and progressive chronic kidney disease, especially in children."
+   ],
+   "t": [
+    {
+     "a": "Red flag: fever above 39 degrees Celsius with flank pain",
+     "b": "Suggests acute pyelonephritis or abscess; requires urgent imaging and parenteral antibiotics."
+    },
+    {
+     "a": "Red flag: anuria or oliguria with sepsis",
+     "b": "Suggests bilateral obstruction or severe dehydration; needs urgent renal ultrasound and urological review."
+    },
+    {
+     "a": "Red flag: pregnancy with fever and flank pain",
+     "b": "Acute pyelonephritis in pregnancy risks preterm labour and sepsis; requires admission and intravenous antibiotics."
+    },
+    {
+     "a": "Red flag: recurrent UTI with haematuria",
+     "b": "Consider staghorn calculus, renal tuberculosis, or malignancy; needs imaging and cystoscopy."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Dipstick may be negative in early infection or with low bacterial load. Microscopy can miss bacteria in dilute samples. Culture may be delayed or unavailable in low‑resource settings.",
+   "h": "Special groups",
+   "p": "UTI management differs significantly in pregnancy, children, older adults, and immunocompromised patients. Drug safety, diagnostic thresholds, and complications vary by group, requiring tailored approaches that balance efficacy against organ-specific risks.",
    "b": [
-    "False‑negative dipstick in early UTI.",
-    "Low urine volume dilutes cells and bacteria.",
-    "Delayed culture results delay targeted therapy."
+    "Pregnancy: asymptomatic bacteriuria is screened and treated to prevent pyelonephritis; avoid nitrofurantoin near term and trimethoprim in the first trimester.",
+    "Breastfeeding: most first-line antibiotics are compatible; nitrofurantoin is avoided in the infant if the baby is under one month or has G6PD deficiency.",
+    "Newborns and children: febrile UTI in infants under two years warrants imaging to detect vesicoureteric reflux and renal scarring risk.",
+    "Older people: atypical presentations include confusion, falls, and functional decline; asymptomatic bacteriuria generally does not require treatment except before urological procedures.",
+    "Kidney disease: dose-adjust antibiotics for reduced glomerular filtration rate; avoid nephrotoxic agents and monitor renal function closely during acute infection.",
+    "HIV: UTIs may be more frequent and relapsing; consider unusual organisms, TB, and drug interactions when selecting antimicrobial therapy."
+   ],
+   "t": [
+    {
+     "a": "Urine culture in pregnancy",
+     "b": "Screens for asymptomatic bacteriuria; any growth of 100 000 or more colony-forming units per millilitre warrants treatment to prevent pyelonephritis."
+    },
+    {
+     "a": "Renal ultrasound in children",
+     "b": "Identifies hydronephrosis, scarring, or reflux after first febrile UTI in infants; guides need for further imaging such as DMSA scan."
+    }
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Preventing UTI combines patient-level measures with public health strategies, especially where antimicrobial resistance is rising and follow-up is limited in low-resource settings.",
+   "b": [
+    "Primary prevention: adequate hydration, perineal hygiene, avoiding unnecessary catheterisation, and treating constipation reduce initial UTI risk in both sexes.",
+    "Secondary prevention: post-treatment follow-up urine cultures in pregnancy and recurrent UTI cases detect relapse or resistance early for regimen adjustment.",
+    "Tertiary prevention: long-term low-dose antibiotic prophylaxis or methenamine hippurate may prevent recurrence after repeated infections in selected patients.",
+    "Vaccination: no widely licensed UTI vaccine exists; research into UPM-fimbriated E. coli vaccines targets recurrent infection prevention in high-risk groups.",
+    "Screening: routine urine screening in pregnancy is standard; mass screening in other groups is not recommended due to overtreatment and resistance risks.",
+    "Public health measures: antimicrobial stewardship programmes, clean delivery practices, and access to clean water reduce UTI incidence and resist spread of resistant organisms."
+   ],
+   "t": [
+    {
+     "a": "Antimicrobial susceptibility testing",
+     "b": "Guides empirical-to-targeted therapy switch; essential where resistance rates to first-line agents like trimethoprim or co-trimoxazole are high."
+    },
+    {
+     "a": "Post-treatment culture in pregnancy",
+     "b": "Confirms eradication of bacteriuria; persistent or relapsing growth requires second-line agent guided by sensitivity results."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe flank pain with fever",
-  "Hypotension or tachycardia",
-  "Altered mental status",
-  "Persistent fever after 48 hours of therapy",
-  "Recurrent UTIs in children"
+  "Fever with flank pain",
+  "Vomiting and inability to keep fluids down",
+  "Confusion or new drowsiness",
+  "No urine passed for many hours",
+  "Blood in the urine",
+  "Pregnant woman with any UTI symptoms",
+  "Symptoms not improving after starting treatment"
  ],
  "faq": [
   {
-   "q": "Can a UTI be asymptomatic?",
-   "a": "Yes, especially in pregnant women or catheterised patients; screening is recommended in these groups."
+   "q": "What is a urinary tract infection?",
+   "a": "A bacterial infection of the urinary system, most often caused by E. coli, affecting the bladder or kidneys."
   },
   {
-   "q": "Why is nitrofurantoin used for uncomplicated cystitis?",
-   "a": "It concentrates in urine, has broad gram‑negative coverage, and is safe for most patients except pregnancy and renal impairment."
+   "q": "How is it diagnosed?",
+   "a": "By symptoms plus urine dipstick showing leukocyte esterase or nitrites, confirmed by urine culture when available."
   },
   {
-   "q": "When should I use a fluoroquinolone?",
-   "a": "When local resistance to first‑line agents is high or the infection is complicated; avoid in pregnancy and in patients with tendon disorders."
+   "q": "Can it be treated without antibiotics?",
+   "a": "No. Antibiotics are needed; choice depends on local resistance patterns and patient factors."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for uncomplicated cystitis and why a urine culture is not always needed.",
-  "Describe the management plan for a pregnant woman with a positive urine culture for E. coli.",
-  "Identify red flags that would change a simple UTI into a case of urosepsis."
+  "What distinguishes uncomplicated cystitis from pyelonephritis? — Cystitis causes dysuria, frequency and suprapubic pain without fever; pyelonephritis adds fever, chills and flank pain or tenderness.",
+  "What urine findings support UTI? — Positive leukocyte esterase or nitrites on dipstick, with white cells and bacteria on microscopy and significant growth on culture.",
+  "Why avoid fluoroquinolones in pregnancy? — They may harm fetal cartilage development and are generally avoided unless no safer option exists.",
+  "What is the next step after a male patient has a UTI? — Investigate for structural abnormality, obstruction or prostatitis because UTI is uncommon in males.",
+  "Why send urine culture before antibiotics in a catheterised patient? — To identify the organism and guide therapy based on local resistance patterns.",
+  "What complication follows recurrent febrile UTI in a young child? — Renal scarring and possible hypertension or chronic kidney disease later.",
+  "When is imaging indicated in UTI? — In males, recurrent infections, failure to respond, suspected stones or obstruction, and children with febrile UTI.",
+  "Why is asymptomatic bacteriuria treated in pregnancy but not in most non-pregnant adults? — To prevent pyelonephritis and premature delivery in pregnancy; treatment elsewhere promotes resistance without benefit.",
+  "What does a staghorn calculus suggest in an older woman with recurrent Proteus UTI? — Infection-related stone formation due to urease-producing organisms.",
+  "What danger signs require urgent care in UTI? — Fever with vomiting, confusion, inability to pass urine, sepsis signs, or pregnancy with symptoms.",
+  "How does diabetes affect UTI risk and severity? — Higher risk of infection, recurrence, emphysematous pyelonephritis and poorer outcomes.",
+  "What is the role of local antibiotic guidelines? — They match empiric therapy to regional resistance patterns and preserve effective drugs."
+ ],
+ "mcqs": [
+  {
+   "q": "A 26-year-old pregnant woman has dysuria, frequency and suprapubic pain. Dipstick shows leukocyte esterase and nitrites. Which finding best supports uncomplicated lower urinary tract infection rather than pyelonephritis?",
+   "o": [
+    "Flank pain",
+    "Costovertebral angle tenderness",
+    "Fever of 39°C",
+    "Absence of systemic features",
+    "Vomiting"
+   ],
+   "a": 3,
+   "e": "Lower UTI causes local urinary symptoms without fever, flank pain, costovertebral angle tenderness, nausea or vomiting. Pyelonephritis is suggested by fever, flank pain, costovertebral angle tenderness or systemic illness."
+  },
+  {
+   "q": "A catheterised patient has fever and suprapubic pain. Urine culture grows 100,000 colony-forming units per millilitre of Escherichia coli. What does this colony count indicate in a symptomatic patient?",
+   "o": [
+    "Contamination",
+    "Significant bacteriuria supporting UTI",
+    "Normal bladder flora",
+    "Asymptomatic bacteriuria requiring no treatment",
+    "Prostatitis"
+   ],
+   "a": 1,
+   "e": "In a symptomatic patient, 100,000 or more colony-forming units per millilitre supports significant bacteriuria. Lower counts may still be significant in symptomatic women or catheterised patients, but this count is clearly supportive."
+  },
+  {
+   "q": "A 65-year-old man has dysuria and frequency. Which feature most strongly suggests complicated UTI?",
+   "o": [
+    "Female sex",
+    "Urinary catheter",
+    "First episode",
+    "Age under 65",
+    "No diabetes"
+   ],
+   "a": 1,
+   "e": "Complicated UTI occurs with structural or functional urinary tract abnormalities, catheter use, obstruction, pregnancy, immunosuppression or male sex. A catheter is a clear complicating factor."
+  },
+  {
+   "q": "A 30-year-old woman has recurrent cystitis. Which organism is the most common cause of uncomplicated urinary tract infection?",
+   "o": [
+    "Escherichia coli",
+    "Staphylococcus saprophyticus",
+    "Proteus mirabilis",
+    "Klebsiella pneumoniae",
+    "Enterococcus faecalis"
+   ],
+   "a": 0,
+   "e": "Escherichia coli causes most uncomplicated UTIs. Staphylococcus saprophyticus is an important but less common cause in young women; Proteus and Klebsiella are more associated with complicated infection or catheters."
+  },
+  {
+   "q": "A 4-year-old boy has had three febrile urinary tract infections. Which investigation is most important to look for vesicoureteric reflux?",
+   "o": [
+    "Renal ultrasound",
+    "Voiding cystourethrogram",
+    "CT urography",
+    "Plain abdominal X-ray",
+    "Urine culture alone"
+   ],
+   "a": 1,
+   "e": "Voiding cystourethrogram directly demonstrates vesicoureteric reflux. Renal ultrasound detects structural abnormalities and scarring but is less sensitive for reflux."
+  },
+  {
+   "q": "A 70-year-old woman with diabetes has fever, flank pain and costovertebral angle tenderness. Which diagnosis is most likely?",
+   "o": [
+    "Uncomplicated cystitis",
+    "Asymptomatic bacteriuria",
+    "Acute pyelonephritis",
+    "Lower urinary tract infection",
+    "Urethritis"
+   ],
+   "a": 2,
+   "e": "Fever with flank pain and costovertebral angle tenderness indicates upper urinary tract infection, acute pyelonephritis. Diabetes makes it complicated. Cystitis causes dysuria and frequency without systemic features."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 20 weeks gestation has asymptomatic bacteriuria on screening dipstick (leucocyte esterase positive, nitrites positive). She has no dysuria, frequency or fever. What is the most appropriate next step in management?",
+   "o": [
+    "Reassure and repeat dipstick at 28 weeks",
+    "Prescribe a 7-day course of oral nitrofurantoin",
+    "Send urine for culture and sensitivity, then treat if confirmed",
+    "Start IV gentamicin empirically",
+    "Refer to urology for cystoscopy"
+   ],
+   "a": 2,
+   "e": "Asymptomatic bacteriuria in pregnancy must be confirmed by culture before treating, as dipstick alone is insufficient. Untreated bacteriuria carries 20-30% risk of pyelonephritis. Nitrofurantoin may be used but only after culture confirmation. Gentamicin is avoided in pregnancy due to ototoxicity. Cystoscopy is not indicated."
+  },
+  {
+   "q": "A 65-year-old diabetic man presents with 3 days of rigors, right flank pain, fever of 39.5°C, and tenderness over the right renal angle. BP is 90/60 mmHg, pulse 110. Urine dipstick shows blood, leucocytes and nitrites. He has already had one dose of IV gentamicin in the local clinic. What is the most likely diagnosis?",
+   "o": [
+    "Acute cystitis",
+    "Acute pyelonephritis with sepsis",
+    "Prostate cancer",
+    "Renal cell carcinoma",
+    "Acute glomerulonephritis"
+   ],
+   "a": 1,
+   "e": "Fever, rigors, flank pain, renal angle tenderness, positive nitrites and hypotension indicate upper UTI with systemic sepsis. Cystitis does not cause rigors or haemodynamic instability. Prostate cancer and renal cell carcinoma do not present acutely with sepsis. Glomerulonephritis shows proteinuria and haematuria without nitrites or sepsis."
+  },
+  {
+   "q": "A 30-year-old woman presents with recurrent uncomplicated UTIs (four episodes in 12 months). Urine cultures grow E. coli each time, sensitive to multiple antibiotics. She has no structural abnormality on ultrasound. Which strategy is most appropriate for prevention?",
+   "o": [
+    "Continuous low-dose trimethoprim prophylaxis for 6 months",
+    "Single-dose antibiotic prophylaxis after intercourse if intercourse is a trigger",
+    "Long-term ciprofloxacin for 12 months",
+    "Daily high-dose amoxicillin",
+    "Interferon bladder instillation"
+   ],
+   "a": 1,
+   "e": "Single-dose post-coital prophylaxis is evidence-based when UTIs are triggered by intercourse, minimising resistance risk. Continuous low-dose trimethoprim is an alternative but carries resistance concerns. Long-term fluoroquinolones are reserved for complicated cases due to adverse effects. High-dose amoxicillin is not standard prophylaxis. Interferon instillation is not standard practice."
+  },
+  {
+   "q": "A 24-year-old woman at 32 weeks gestation presents with fever 38.8°C, right-sided flank pain, vomiting and tachycardia. Urine dipstick is positive for nitrites and leucocytes. She is diagnosed with acute pyelonephritis in pregnancy. What is the most appropriate inpatient management?",
+   "o": [
+    "Oral amoxicillin for 7 days",
+    "IV ceftriaxone and admission for monitoring",
+    "Oral nitrofurantoin for 14 days",
+    "IM gentamicin as a single dose",
+    "No treatment; await culture results"
+   ],
+   "a": 1,
+   "e": "Pyelonephritis in pregnancy requires hospital admission and IV antibiotics. Ceftriaxone is safe and effective in pregnancy. Oral amoxicillin has high resistance rates and is inadequate for pyelonephritis. Nitrofurantoin does not achieve adequate renal tissue levels for pyelonephritis. Gentamicin carries fetal ototoxicity risk. Waiting without treatment risks sepsis and preterm labour."
+  },
+  {
+   "q": "A 6-year-old boy presents with his first febrile UTI (fever 39°C, positive urine nitrites, culture growing E. coli >100,000 colonies). After treatment, what is the most appropriate next investigation to evaluate for underlying uropathy?",
+   "o": [
+    "CT abdomen with contrast immediately",
+    "Intravenous urogram or renal and bladder ultrasound",
+    "MRI pelvis",
+    "Voiding cystourethrogram as first-line in all cases",
+    "No further imaging needed after first UTI"
+   ],
+   "a": 1,
+   "e": "After a first febrile UTI in a child, renal and bladder ultrasound is the appropriate initial imaging to assess for structural abnormalities. IV urogram (or ultrasound) evaluates anatomy non-invasively. CT exposes children to radiation unnecessarily as first-line. Voiding cystourethrogram may follow if ultrasound is abnormal or recurrent UTI occurs, but is not always first-line. Doing nothing after a febrile UTI risks missing correctable uropathy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four organisms that commonly cause urinary tract infection and state which is most frequent.",
+   "marks": 5,
+   "answer": "1. Escherichia coli – most common cause of both uncomplicated and complicated UTI, especially community-acquired. 2. Klebsiella species – second most common Gram-negative uropathogen. 3. Proteus mirabilis – associated with struvite stones and alkaline urine. 4. Staphylococcus saprophyticus – common in young sexually active females. Other important organisms include Enterococcus faecalis, Pseudomonas aeruginosa, and in catheter-associated UTI, Candida species. In hospital settings, Gram-negative resistance to commonly used antibiotics is increasingly prevalent."
+  },
+  {
+   "q": "A 2-year-old boy presents with recurrent febrile UTIs, poor urinary stream, and a distended bladder. What is the most likely diagnosis and what investigations would you request?",
+   "marks": 5,
+   "answer": "Most likely diagnosis: posterior urethral valves causing bladder outlet obstruction. Investigations: 1. Urinalysis and urine culture to confirm infection. 2. Ultrasound kidney, ureter, and bladder – looking for hydronephrosis, thick-walled bladder, and keyhole appearance suggesting posterior urethral valves. 3. Voiding cystourethrogram (VCUG) – gold standard to demonstrate posterior urethral valves. 4. Uroflowmetry if the child can cooperate. 5. Serum creatinine and electrolytes to assess renal function. 6. DMSA scan later to assess renal scarring after acute infection resolves."
+  },
+  {
+   "q": "Describe the pathogenesis of ascending urinary tract infection from periurethral colonisation to pyelonephritis.",
+   "marks": 5,
+   "answer": "1. Periurethral colonisation: faecal organisms, mainly uropathogenic E. coli with P fimbriae, colonise the periurethral area and ascend into the bladder. 2. Adhesion: bacterial fimbriae (P fimbriae, type 1 fimbriae) bind to uroepithelial receptors, preventing washout during micturition. 3. Bladder invasion: bacteria multiply in bladder urine causing cystitis with white cells and bacteria visible on dipstick. 4. Ascension to upper tracts: bacteria travel up ureters, aided by vesicoureteric reflux or obstruction. 5. Renal parenchymal infection: in the kidney, bacteria activate inflammatory cascades producing neutrophil infiltration, oedema, and characteristic tubular abscesses of acute pyelonephritis."
+  },
+  {
+   "q": "State five risk factors for complicated urinary tract infection and explain why each increases risk.",
+   "marks": 5,
+   "answer": "1. Urinary catheterisation – breaches the natural defence of intact urethral mucosa and provides a biofilm surface for bacterial ascent. 2. Structural abnormalities (e.g. stones, obstruction) – cause urinary stasis allowing bacterial multiplication and prevent complete bladder emptying. 3. Pregnancy – progesterone-mediated ureteric dilatation and mechanical compression by the gravid uterus cause stasis and reflux. 4. Diabetes mellitus – impaired neutrophil function and glucosuric urine promote bacterial growth. 5. Female sex – short urethra in close proximity to the anus facilitates periurethral colonisation and ascending infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the aetiology, pathogenesis, clinical features, investigations, management, and complications of urinary tract infection.",
+   "marks": 20,
+   "answer": "**Definition and Aetiology (3 marks)** Urinary tract infection is bacterial infection of any part of the urinary system. Escherichia coli is the most common uropathogen, accounting for the majority of community cases. Other organisms include Klebsiella, Proteus mirabilis, Staphylococcus saprophyticus, Enterococcus, and Pseudomonas. In catheter-associated and hospital-acquired UTIs, polymicrobial and resistant Gram-negative organisms are more frequent. Fungal UTIs occur in immunocompromised or catheterised patients. **Pathogenesis (4 marks)** Infection usually begins with periurethral colonisation by faecal organisms. Bacterial adhesion to uroepithelium via P fimbriae and type 1 fimbriae prevents washout. Bacteria ascend to the bladder causing cystitis. Vesicoureteric reflux or obstruction allows ascent to the renal pelvis and parenchyma, producing pyelonephritis. Host defences include urine flow, uroepithelial glycosaminoglycan layer, and immunoglobulin A secretion. Impairment of any defence increases susceptibility. **Clinical Features (4 marks)** Lower tract infection (cystitis): dysuria, urinary frequency, urgency, suprapubic pain, and haematuria. Upper tract infection (pyelonephritis): fever, rigors, flank pain, tenderness over the renal angle, nausea, and vomiting. In neonates and young children, features are non-specific: fever, poor feeding, irritability, and jaundice. Catheter-associated UTI may present only with fever or altered mental state in the elderly. **Investigations (4 marks)** Urinalysis: dipstick positive for nitrites (Gram-negative bacteria) and leucocyte esterase (pyuria). Midstream urine culture and sensitivity is the gold standard; significant growth is 100,000 or more colony-forming units per millilitre. Imaging: ultrasound in recurrent, complicated, or paediatric UTI to exclude obstruction, stones, or abscess. Voiding cystourethrogram to detect vesicoureteric reflux. In complicated cases, CT abdomen may identify renal abscess or emphysematous pyelonephritis. Blood cultures if the patient is septic. **Management (3 marks)** Uncomplicated cystitis: short-course oral antibiotics guided by local resistance patterns. Acute pyelonephritis: hospital admission if septic, pregnant, or unable to take oral intake; intravenous antibiotics initially, switching to oral once improving. Complicated UTI: longer antibiotic course, removal or exchange of catheter, and correction of underlying obstruction. Pregnancy: asymptomatic bacteriuria must be treated to prevent pyelonephritis and preterm labour. Prophylaxis may be considered in recurrent UTIs after weighing risks and benefits. **Complications (2 marks)** Acute pyelonephritis may progress to renal abscess, perinephric abscess, or urosepsis. Emphysematous pyelonephritis is a severe gas-forming infection seen in diabetic patients. Chronic pyelonephritis and reflux nephropathy lead to progressive renal scarring and chronic kidney disease. Struvite stones form with urea-splitting organisms such as Proteus. In pregnancy, complications include preterm labour, low birth weight, and sepsis."
+  },
+  {
+   "q": "Discuss the approach to a patient with recurrent urinary tract infection, including classification, investigation strategy, and preventive measures in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Definition and Classification (3 marks)** Recurrent UTI is defined as two or more culture-confirmed episodes within six months or three or more within twelve months. It is classified as relapse (same organism, suggesting incomplete eradication or obstructed focus) or reinfection (different organism, suggesting new ascending infection). Recurrence is further divided into uncomplicated (healthy non-pregnant women) and complicated (associated with structural, functional, or iatrogenic abnormality). Understanding the pattern guides investigation and prevention. **Predisposing Factors and Causes (4 marks)** In women: sexual activity, use of diaphragm or spermicide, oestrogen deficiency after menopause, and residual urine from cystocele. In men: prostatic enlargement and chronic bacterial prostatitis. In both: urinary stones (especially struvite stones with Proteus), neurogenic bladder, diabetes, and catheterisation. Congenital anomalies such as vesicoureteric reflux are important in children. Sickle cell disease in East African populations increases risk through papillary necrosis and impaired concentrating ability. **Investigation Strategy (5 marks)** Confirm each episode with urine culture and sensitivity to distinguish relapse from reinfection and to detect resistance. Baseline ultrasound of the kidneys and bladder to identify stones, hydronephrosis, residual volume, or structural anomalies. In women with suspected voiding dysfunction, post-void residual measurement. In men, assess prostate and consider prostatitis. CT scanning if stones or abscess are suspected but ultrasound is inconclusive. In children with first febrile UTI, renal ultrasound; VCUG if hydronephrosis or recurrence is found. In resource-limited settings, ultrasound is the most accessible and essential imaging modality. **Management of Acute Episodes (3 marks)** Treat each episode according to culture results and local antibiogram. Empirical therapy for uncomplicated cystitis should use narrow-spectrum agents to which local E. coli resistance is low. Complicated UTI or pyelonephritis requires longer courses and sometimes parenteral therapy. Remove or replace any indwelling catheter. Address obstruction promptly with nephrostomy or ureteric stenting if sepsis is present with obstruction. **Preventive Measures (5 marks)** Non-antibiotic measures: increased fluid intake, cranberry products (modest evidence), post-coital voiding, topical oestrogen in postmenopausal women, and proper catheter care. Antibiotic prophylaxis: low-dose nightly or post-coital antibiotics may be used after failure of non-antibiotic measures, but must be periodically reassessed due to resistance risk. Methenamine hippurate is an alternative in some guidelines. Surgical correction of obstruction, stones, or reflux where available. In low-resource settings, emphasis is on risk-factor modification, appropriate antibiotic stewardship, and ensuring complete treatment of acute episodes to prevent relapse. Patient education on early presentation and adherence is critical."
+  }
  ],
  "related": [
-  "Antimicrobial resistance",
-  "Catheter‑associated urinary tract infection",
-  "Urinary tract stones",
-  "Pregnancy and urinary tract infection",
-  "Kidney infection (pyelonephritis)"
+  "Pyelonephritis",
+  "Cystitis",
+  "Asymptomatic bacteriuria",
+  "Catheter-associated urinary tract infection",
+  "Prostatitis",
+  "Renal stone disease",
+  "Vesicoureteric reflux",
+  "Sepsis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam differentiate uncomplicated cystitis from pyelonephritis, urosepsis and mimics, while recognising red‑flags in low‑resource settings.",
-    "b": [
-     "Onset, duration and progression of dysuria, frequency, urgency, suprapubic pain.",
-     "Fever, chills, flank pain, nausea, vomiting – suggest upper tract involvement.",
-     "Altered mental status, hypotension, tachycardia, respiratory rate ≥ 22 – screen for sepsis.",
-     "Pregnancy status, recent catheterisation, recent antibiotics, diabetes, HIV, malnutrition.",
-     "History of stones, reflux, neurogenic bladder, prior UTIs, recent imaging or surgery."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for suprapubic tenderness, costovertebral angle (CVA) tenderness, edema, catheter site infection; positive CVA tenderness indicates possible pyelonephritis."
-     },
-     {
-      "a": "Palpation",
-      "b": "Gentle suprapubic pressure elicits bladder tenderness (cystitis); deep flank percussion for CVA tenderness; absence of rebound rules out peritonitis."
-     },
-     {
-      "a": "Percussion – CVA tenderness",
-      "b": "Tap over the 12th rib at the flank; pain radiating to the back suggests renal involvement; cannot differentiate bacterial from non‑infectious causes."
-     },
-     {
-      "a": "Urine dipstick at bedside",
-      "b": "Detects leukocyte esterase and nitrites; positive leukocyte esterase + nitrite strongly supports infection; cannot identify organism or resistance pattern."
-     },
-     {
-      "a": "Fluid balance assessment",
-      "b": "Observe intake/output and signs of dehydration; low output may indicate sepsis; bedside test cannot quantify renal function."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests that answer the key clinical questions; when a test is unavailable, use the next best alternative.",
-    "b": [
-     "Blood cultures – indicated in suspected urosepsis; positive growth confirms bloodstream infection.",
-     "Ultrasound kidney‑ureter – rule out obstruction, stones, hydronephrosis when fever persists > 48 h or in children."
-    ],
-    "t": [
-     {
-      "a": "Urine dipstick (leukocyte esterase, nitrite, blood, protein)",
-      "b": "Answers: Is there inflammation or bacteriuria? Positive leukocyte esterase + nitrite = high likelihood of gram‑negative UTI; negative does not exclude infection in early disease."
-     },
-     {
-      "a": "Urine microscopy (WBC, RBC, bacteria)",
-      "b": "Answers: Is there pyuria? ≥ 10 WBC/HPF confirms inflammation; presence of casts suggests renal involvement; absent pyuria makes infection unlikely."
-     },
-     {
-      "a": "Urine culture",
-      "b": "Answers: What organism and susceptibility? ≥ 10⁵ CFU/mL of a single species confirms infection; mixed growth suggests contamination; if unavailable, treat empirically based on local resistance patterns."
-     },
-     {
-      "a": "Blood culture",
-      "b": "Answers: Is there bacteremia? Positive culture confirms urosepsis; negative does not rule out sepsis if antibiotics started early."
-     },
-     {
-      "a": "Renal ultrasound",
-      "b": "Answers: Is there obstruction or abscess? Hydronephrosis or stone seen → need for urology referral; if unavailable, consider CT if patient stable and resources allow."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates anatomic location, systemic response and host factors to guide management.",
-    "b": [
-     "Uncomplicated cystitis – dysuria, frequency, suprapubic pain, no fever, no flank pain, no structural abnormality.",
-     "Complicated cystitis – same symptoms plus any of: pregnancy, diabetes, catheter, urinary obstruction, immunosuppression.",
-     "Acute pyelonephritis – fever ≥ 38 °C, chills, flank pain, CVA tenderness, positive urine findings.",
-     "Urosepsis – meets Sepsis‑3 criteria (infection + SOFA ≥ 2) or qSOFA ≥ 2 (altered mentation, systolic BP ≤ 100 mmHg, RR ≥ 22).",
-     "Recurrent UTI – ≥ 2 episodes in six months or ≥ 3 in a year, prompting evaluation for reflux or obstruction."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several non‑infectious or alternative infectious processes can mimic UTI; systematic comparison avoids misdiagnosis.",
-    "t": [
-     {
-      "a": "Interstitial cystitis",
-      "b": "Chronic suprapubic pain, urgency, no pyuria, negative dipstick; cystoscopy shows glomerulations; absence of infection distinguishes it."
-     },
-     {
-      "a": "Vaginitis / cervicitis",
-      "b": "Dyspareunia, discharge, burning on urination; vaginal pH > 4.5, positive whiff test; urine dipstick negative for nitrites."
-     },
-     {
-      "a": "Renal colic (ureteric stone)",
-      "b": "Sudden severe flank pain radiating to groin, hematuria, no fever; ultrasound/CT shows stone; dipstick may show blood but no leukocyte esterase."
-     },
-     {
-      "a": "Acute prostatitis",
-      "b": "Perineal pain, dysuria, tender prostate on digital exam, fever; urine may show pyuria but prostate tenderness differentiates."
-     },
-     {
-      "a": "Pyelonephritis secondary to TB",
-      "b": "Chronic flank pain, sterile pyuria, positive urine AFB; imaging shows calcifications; lack of acute systemic signs helps separate."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides clinicians from initial assessment to definitive therapy, monitoring, and escalation, ensuring safe care in low‑resource settings.",
-    "b": [
-     "1. Confirm suspicion: symptom checklist + dip‑stick (leukocyte esterase + nitrite) or microscopy if available.",
-     "2. Obtain urine culture before antibiotics when feasible; in uncomplicated cystitis culture may be omitted.",
-     "4. For complicated infection or pyelonephritis: begin oral or IV trimethoprim‑sulfamethoxazole or ceftriaxone; adjust after culture.",
-     "5. Monitor: temperature, pain, urine output, mental status; repeat dip‑stick in 48 h if no improvement.",
-     "6. Escalate: persistent fever > 48 h, worsening flank pain, hypotension, or rising creatinine → IV broad‑spectrum (ceftriaxone ± gentamicin) and urgent referral.",
-     "7. Complete therapy: at least 3 days for uncomplicated cystitis, 7–14 days for pyelonephritis; ensure adherence."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse reactions, drug‑drug interactions and actions to mitigate them are highlighted for the most common agents.",
-    "b": [
-     "Nitrofurantoin: pulmonary fibrosis with prolonged use – stop if dyspnoea or cough develop; avoid in GFR < 60 mL/min.",
-     "Fosfomycin: gastrointestinal upset – give with food; rare hypersensitivity – discontinue if rash.",
-     "Trimethoprim‑sulfamethoxazole: hyperkalaemia, rise in creatinine, folate antagonism – monitor electrolytes, avoid in severe renal impairment.",
-     "Ceftriaxone: biliary sludge, allergic reaction – stop if jaundice or rash; no dose adjustment needed in renal failure.",
-     "Gentamicin (if used): nephro‑ and ototoxicity – monitor serum creatinine and hearing; avoid prolonged courses."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognize early signs of progression to pyelonephritis, urosepsis or renal damage and act promptly.",
-    "b": [
-     "Fever ≥ 38 °C with flank pain or costovertebral angle tenderness → suspect pyelonephritis; start IV antibiotics.",
-     "Hypotension (systolic < 100 mmHg), tachycardia > 100 bpm, altered mental status → urosepsis; initiate sepsis bundle and transfer to higher‑level care.",
-     "Persistent bacteriuria after 48 h of appropriate therapy → consider resistant organism or obstruction; obtain imaging.",
-     "Recurrent infections (> 3 year) with renal scarring on ultrasound → refer for urological assessment.",
-     "Acute kidney injury (rise in creatinine ≥ 0.3 mg/dL) during treatment – stop nephrotoxic drugs, adjust dosing, consider renal replacement."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Various comorbidities and external influences modify presentation, test interpretation and therapeutic choices.",
-    "b": [
-     "HIV: higher rate of atypical organisms (e.g., Enterococcus); CD4 < 200 cells/µL may need broader coverage.",
-     "TB: concurrent genitourinary TB can cause sterile pyuria; culture negative – consider PCR or imaging.",
-     "Malnutrition: reduced immunity, altered drug pharmacokinetics – monitor for treatment failure.",
-     "Diabetes: glucosuria promotes bacterial growth; higher risk of emphysematous pyelonephritis – low threshold for imaging.",
-     "Herbal remedies (e.g., cranberry) – may interfere with warfarin; counsel on lack of proven benefit.",
-     "Alcohol excess – can worsen dehydration and hepatic metabolism of sulfonamides."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches for children, pregnant women, the elderly and low‑resource environments ensure safe and effective care.",
-    "b": [
-     "Children: use age‑appropriate oral agents – trimethoprim‑sulfamethoxazole (if > 2 months) or cefixime; obtain urine by catheterization to avoid contamination.",
-     "Pregnancy: first‑line amoxicillin‑clavulanate or ceftriaxone; avoid fluoroquinolones and tetracyclines; screen for asymptomatic bacteriuria at 12‑16 weeks.",
-     "Elderly: higher prevalence of atypical symptoms (confusion, falls); start with ceftriaxone if systemic signs; adjust for reduced renal clearance.",
-     "HIV positive: consider opportunistic pathogens; ensure CD4 count; prophylactic TMP‑SMX may mask symptoms – interpret dip‑stick cautiously.",
-     "Low‑resource settings: rely on dip‑stick + microscopy; if culture unavailable, treat based on local resistance patterns; use fosfomycin single dose when tablets are scarce."
-    ],
-    "t": [
-     {
-      "a": "Bedside history",
-      "b": "Ask about dysuria, frequency, urgency, flank pain, fever, recent catheter use, pregnancy status, diabetes control, and recent antibiotics."
-     },
-     {
-      "a": "Physical exam",
-      "b": "Inspect abdomen, palpate suprapubic tenderness, percuss CVA for flank pain, assess vitals for sepsis; note mental status changes in elderly."
-     },
-     {
-      "a": "Urine dip‑stick",
-      "b": "Leukocyte esterase + nitrite strongly suggests gram‑negative infection; negative nitrite does not rule out infection."
-     },
-     {
-      "a": "Microscopy (if available)",
-      "b": "≥ 10 WBC/HPF supports infection; presence of bacteria confirms."
-     },
-     {
-      "a": "Culture (when possible)",
-      "b": "Guides definitive therapy; report organism and susceptibility."
-     },
-     {
-      "a": "Imaging",
-      "b": "Renal ultrasound for children with febrile UTI or adults with suspected obstruction; CT if severe flank pain or stone suspicion."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Uncomplicated cystitis: dysuria + frequency + positive dipstick (nitrite or leukocyte esterase) without fever or flank pain.",
-   "Pyelonephritis: fever ≥38°C, flank pain, costovertebral angle tenderness, and positive urine culture.",
-   "Urosepsis qSOFA criteria: RR ≥22, SBP ≤100 mmHg, altered mental status; ≥2 indicates high risk.",
-   "E. coli accounts for ~75% of community‑acquired UTIs; other common pathogens: Klebsiella, Proteus, Staph saprophyticus, Enterococcus.",
-   "Proteus and other urease‑producing organisms raise urine pH to >7.0 and predispose to struvite stones.",
-   "Recurrent UTI definition: ≥2 episodes in 6 months or ≥3 in 12 months.",
-   "Dipstick nitrite positivity requires at least 4 hours of bladder incubation; a negative nitrite does not rule out infection."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define uncomplicated cystitis and state why a urine culture is not mandatory in typical cases.",
-    "a": "Infection of the bladder with dysuria, frequency and positive dipstick, no systemic signs; guidelines allow diagnosis without culture when symptoms are classic.",
-    "hot": true
-   },
-   {
-    "q": "What are the three qSOFA criteria and how many are met in a 78‑year‑old with RR 24/min and SBP 95 mmHg?",
-    "a": "RR ≥22, SBP ≤100 mmHg, altered mentation; this patient meets two criteria (RR and SBP).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Explain the pharmacologic rationale for combining trimethoprim with sulfamethoxazole.",
-    "a": "Trimethoprim blocks dihydrofolate reductase; sulfamethoxazole blocks dihydropteroate synthase; together they produce sequential blockade of folate synthesis, synergistic bactericidal effect.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What urine pH is typical in a patient with a Proteus‑associated struvite stone?",
-    "a": "Urine pH >7.0 (alkaline) due to urease‑mediated ammonia production.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which dipstick pH value strongly suggests infection with a urea‑splitting organism?",
-    "a": "pH ≥7.0 (alkaline) on dipstick.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What long‑term complication is most likely in a child with grade IV vesicoureteral reflux?",
-    "a": "Progressive renal scarring leading to hypertension and chronic kidney disease.",
-    "past": true
-   },
-   {
-    "q": "In a neurogenic bladder child with high residuals, what is the principal risk to the kidneys?",
-    "a": "Recurrent infection causing reflux nephropathy and eventual renal insufficiency.",
-    "past": true
-   },
-   {
-    "q": "Why is vancomycin ineffective for a community‑acquired E. coli UTI?",
-    "a": "Vancomycin targets Gram‑positive cell walls and has no activity against Gram‑negative rods like E. coli.",
-    "past": true
-   },
-   {
-    "q": "List the key bedside history questions for a suspected UTI.",
-    "a": "Onset, dysuria, frequency, urgency, suprapubic pain, flank pain, fever, recent antibiotics, catheter use, pregnancy, diabetes, prior UTIs."
-   },
-   {
-    "q": "Describe the step‑by‑step abdominal exam to detect costovertebral angle tenderness.",
-    "a": "Patient seated, percussion over the 12th rib and adjacent vertebra; pain indicates pyelonephritis."
-   },
-   {
-    "q": "When urine microscopy is unavailable, what is the minimum dipstick result that justifies empiric therapy?",
-    "a": "Positive leukocyte esterase plus nitrite, or leukocyte esterase with ≥5 WBC/hpf on microscopy if done."
-   },
-   {
-    "q": "What imaging is recommended after a first febrile UTI in a child under 2 years?",
-    "a": "Renal and bladder ultrasound to assess for obstruction or reflux."
-   },
-   {
-    "q": "What are the red‑flag signs that convert a simple cystitis into urosepsis?",
-    "a": "Hypotension, tachypnea, altered mental status, high fever, rapid progression, organ dysfunction."
-   },
-   {
-    "q": "Explain why a single positive nitrite on dipstick does not confirm infection in a catheterised patient.",
-    "a": "Catheter biofilm may produce nitrite without true infection; culture is required for confirmation."
-   },
-   {
-    "q": "What is the recommended duration of therapy for uncomplicated cystitis in non‑pregnant women?",
-    "a": "3‑5 days of appropriate oral antibiotic."
-   },
-   {
-    "q": "Why should metronidazole not be added empirically to ceftriaxone for suspected urosepsis?",
-    "a": "E. coli, the main pathogen, is not anaerobic; metronidazole adds no coverage and increases toxicity."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which urine pH is most suggestive of infection with a urease‑producing organism?",
-    "o": [
-     "4.5",
-     "5.5",
-     "6.5",
-     "7.5"
-    ],
-    "a": 3,
-    "e": "Urease splits urea to ammonia, raising pH above 7.0.",
-    "past": true
-   },
-   {
-    "q": "A 78‑year‑old with confusion, RR 24/min and SBP 95 mmHg is evaluated. According to qSOFA, how many criteria are met?",
-    "o": [
-     "0",
-     "1",
-     "2",
-     "3"
-    ],
-    "a": 2,
-    "e": "RR ≥22 and SBP ≤100 mmHg meet two criteria.",
-    "past": true
-   },
-   {
-    "q": "Which organism is most likely to cause a staghorn calculus?",
-    "o": [
-     "E. coli",
-     "Proteus mirabilis",
-     "Klebsiella pneumoniae",
-     "Staph saprophyticus"
-    ],
-    "a": 1,
-    "e": "Proteus produces urease, leading to struvite stones.",
-    "past": true
-   },
-   {
-    "q": "Why is vancomycin not appropriate for a community‑acquired E. coli UTI?",
-    "o": [
-     "Renal toxicity",
-     "Allergy risk",
-     "Poor oral absorption",
-     "Lack of Gram‑negative coverage"
-    ],
-    "a": 3,
-    "e": "Vancomycin only covers Gram‑positive bacteria.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 5‑year‑old boy with known grade III vesicoureteral reflux presents with fever 38.8 °C, flank pain and vomiting. Urine dip‑stick: leukocyte esterase ++, nitrite +, pH 7.2. No prior imaging in last year.",
-    "qs": [
-     {
-      "q": "What is the immediate management?",
-      "a": "Start IV ceftriaxone, obtain blood cultures, and arrange renal ultrasound to assess for obstruction."
-     },
-     {
-      "q": "Which urine pH finding supports a urease‑producing organism?",
-      "a": "Alkaline pH ≥7.0."
-     },
-     {
-      "q": "What long‑term renal risk does this child face?",
-      "a": "Progressive renal scarring leading to hypertension and chronic kidney disease."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming a negative nitrite rules out UTI without considering short bladder dwell time.",
-   "Prescribing fluoroquinolones in pregnancy despite contraindications.",
-   "Adding metronidazole to empiric therapy for urosepsis without anaerobic suspicion.",
-   "Using vancomycin alone for a Gram‑negative UTI.",
-   "Failing to recognize alkaline urine as a clue to urease‑producing bacteria.",
-   "Neglecting to assess for red‑flag signs (hypotension, altered mental status) before labeling infection uncomplicated.",
-   "Not defining recurrent UTI correctly (≥2 episodes in 6 months or ≥3 in 12 months)."
-  ],
-  "exam": [
-   "Define uncomplicated cystitis and state why a urine culture is not mandatory in typical cases. — Infection of the bladder with dysuria, frequency and positive dipstick, no systemic signs; guidelines allow diagnosis without culture when symptoms are classic.",
-   "What are the three qSOFA criteria and how many are met in a 78‑year‑old with RR 24/min and SBP 95 mmHg? — RR ≥22, SBP ≤100 mmHg, altered mentation; this patient meets two criteria (RR and SBP).",
-   "Explain the pharmacologic rationale for combining trimethoprim with sulfamethoxazole. — Trimethoprim blocks dihydrofolate reductase; sulfamethoxazole blocks dihydropteroate synthase; together they produce sequential blockade of folate synthesis, synergistic bactericidal effect.",
-   "What urine pH is typical in a patient with a Proteus‑associated struvite stone? — Urine pH >7.0 (alkaline) due to urease‑mediated ammonia production.",
-   "Which dipstick pH value strongly suggests infection with a urea‑splitting organism? — pH ≥7.0 (alkaline) on dipstick.",
-   "What long‑term complication is most likely in a child with grade IV vesicoureteral reflux? — Progressive renal scarring leading to hypertension and chronic kidney disease.",
-   "In a neurogenic bladder child with high residuals, what is the principal risk to the kidneys? — Recurrent infection causing reflux nephropathy and eventual renal insufficiency.",
-   "Why is vancomycin ineffective for a community‑acquired E. coli UTI? — Vancomycin targets Gram‑positive cell walls and has no activity against Gram‑negative rods like E. coli.",
-   "List the key bedside history questions for a suspected UTI. — Onset, dysuria, frequency, urgency, suprapubic pain, flank pain, fever, recent antibiotics, catheter use, pregnancy, diabetes, prior UTIs.",
-   "Describe the step‑by‑step abdominal exam to detect costovertebral angle tenderness. — Patient seated, percussion over the 12th rib and adjacent vertebra; pain indicates pyelonephritis.",
-   "When urine microscopy is unavailable, what is the minimum dipstick result that justifies empiric therapy? — Positive leukocyte esterase plus nitrite, or leukocyte esterase with ≥5 WBC/hpf on microscopy if done.",
-   "What imaging is recommended after a first febrile UTI in a child under 2 years? — Renal and bladder ultrasound to assess for obstruction or reflux.",
-   "What are the red‑flag signs that convert a simple cystitis into urosepsis? — Hypotension, tachypnea, altered mental status, high fever, rapid progression, organ dysfunction.",
-   "Explain why a single positive nitrite on dipstick does not confirm infection in a catheterised patient. — Catheter biofilm may produce nitrite without true infection; culture is required for confirmation."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-08",
-  "checked": "2026-11-08",
-  "trimmed": 12
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

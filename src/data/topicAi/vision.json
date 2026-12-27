@@ -1,200 +1,426 @@
 {
  "medical": true,
- "clinicalScope": "Normal visual physiology and its clinical assessment in humans, focusing on adults and children seen in low‑resource East African hospitals.",
- "title": "Human Vision Physiology",
+ "clinicalScope": "Normal visual physiology in children and adults, relevant to low‑resource settings",
+ "title": "Vision Physiology Overview",
  "subject": "Physiology",
- "summary": "Vision is the process by which light entering the eye is turned into electrical signals that the brain interprets as images. Understanding how this works helps clinicians recognise when the system is failing and guides basic bedside testing even where advanced imaging is unavailable.",
+ "summary": "Vision is how light entering the eye becomes electrical signals the brain reads as images. It involves corneal refraction, lens focusing, photoreceptor transduction, and neural processing.",
  "aka": [
-  "Visual system",
-  "Sight physiology"
+  "Visual function",
+  "Ophthalmic physiology"
+ ],
+ "glance": [
+  {
+   "a": "Components",
+   "b": "Cornea, lens, retina, optic nerve, visual cortex"
+  },
+  {
+   "a": "Photoreceptors",
+   "b": "Rods detect dim light, cones detect colour and detail"
+  },
+  {
+   "a": "Signal conversion",
+   "b": "Phototransduction changes light into graded potentials then action potentials"
+  },
+  {
+   "a": "Pathway",
+   "b": "Retinal ganglion cells → optic nerve → lateral geniculate body → visual cortex"
+  }
  ],
  "sections": [
   {
    "h": "Overview and homeostasis",
-   "p": "The visual system maintains a stable perception of the world despite changes in lighting, distance, and eye position. Homeostatic mechanisms include pupillary reflexes, accommodation, and retinal adaptation that keep retinal illumination within a functional range.",
+   "p": "The eye maintains a clear optical medium and stable intra‑ocular pressure to keep images focused on the retina.",
    "b": [
-    "Pupillary light reflex adjusts pupil size via parasympathetic (constriction) and sympathetic (dilation) pathways.",
-    "Accommodation changes lens curvature through ciliary muscle contraction to focus near objects.",
-    "Photoreceptor adaptation (bleaching and regeneration of photopigments) prevents saturation in bright light.",
-    "Blood‑retinal barrier preserves ionic balance essential for phototransduction."
+    "Cornea provides two‑thirds of eye’s refractive power, remaining power from lens.",
+    "Aqueous humour circulates from ciliary body to anterior chamber, draining via trabecular meshwork to maintain pressure 10‑21 mmHg.",
+    "Lens shape altered by ciliary muscle via zonular fibers for accommodation.",
+    "Retina receives oxygen from choroidal circulation; metabolic demand met by high blood flow.",
+    "Intra‑ocular pressure regulated by balance of aqueous production and outflow."
    ]
   },
   {
    "h": "Normal physiology step by step",
-   "p": "Light first passes through the cornea, aqueous humor, pupil, lens, and vitreous before reaching the retina. The retina contains rods (scotopic vision) and cones (photopic, colour vision). Phototransduction converts photons into graded potentials, which become action potentials in retinal ganglion cells that travel via the optic nerve to the visual cortex.",
+   "p": "Light passes through ocular media, is focused on photoreceptor layer, and is converted into neural signals.",
    "b": [
-    "Cornea provides ~2 D of refractive power; it is avascular and contributes to most of the eye’s focusing power.",
-    "Lens fine‑tunes focus; its curvature is altered by the ciliary muscle (accommodation).",
-    "Rods are highly sensitive, mediate night vision, and are concentrated peripherally.",
-    "Cones are less sensitive, mediate colour and high‑resolution central vision, and are densest in the fovea."
+    "Light enters through cornea, passes aqueous humour, pupil, lens, and vitreous humour.",
+    "Lens curvature adjusted by ciliary muscle for near (accommodation) and far vision.",
+    "Photons absorbed by photopigments in rods (rhodopsin) and cones (opsins).",
+    "Isomerisation of 11‑cis‑retinal to all‑trans‑retinal initiates phototransduction cascade.",
+    "Hyperpolarisation of photoreceptor reduces glutamate release, modulating bipolar cell activity.",
+    "Signal travels via retinal ganglion cells forming the optic nerve."
    ]
   },
   {
    "h": "Cellular and molecular mechanisms",
-   "p": "Phototransduction begins when a photon is absorbed by 11‑cis‑retinal bound to opsin, converting it to all‑trans‑retinal. This triggers a cascade that closes cyclic‑GMP‑gated Na⁺ channels, hyperpolarising the photoreceptor and reducing glutamate release onto bipolar cells.",
+   "p": "Phototransduction relies on G‑protein signalling and ion channel modulation within photoreceptors.",
    "b": [
-    "Rhodopsin (rods) and cone opsins differ in spectral sensitivity (peak ~500 nm for rods, 420‑560 nm for cones).",
-    "cGMP phosphodiesterase activation lowers intracellular cGMP, closing Na⁺ channels.",
-    "Hyperpolarisation decreases glutamate, switching bipolar cells from OFF to ON signalling.",
-    "Horizontal cells provide lateral inhibition, enhancing contrast."
+    "Photon absorption changes retinal configuration, activating opsin G‑protein (transducin).",
+    "Transducin activates phosphodiesterase, lowering cGMP concentration.",
+    "Reduced cGMP closes Na⁺ channels, causing photoreceptor hyperpolarisation.",
+    "Hyperpolarisation decreases glutamate release, altering ON/OFF bipolar cell responses.",
+    "Calcium feedback via guanylate cyclase restores cGMP, resetting photoreceptor.",
+    "Rods are most sensitive; cones require higher light intensity but provide colour discrimination."
    ]
   },
   {
    "h": "Regulation and feedback",
-   "p": "Retinal feedback loops modulate signal strength. Light‑induced hyperpolarisation reduces calcium influx, which in turn regulates guanylate cyclase activity to restore cGMP levels, allowing the photoreceptor to recover quickly.",
+   "p": "Visual processing is modulated by neural adaptation, ocular accommodation, and pupillary reflexes.",
    "b": [
-    "Calcium‑binding proteins (recoverin) inhibit rhodopsin kinase, slowing opsin phosphorylation in dim light.",
-    "Guanylate cyclase‑activating proteins (GCAPs) sense Ca²⁺ fall and accelerate cGMP synthesis.",
-    "Neurotransmitter feedback from amacrine cells shapes temporal response of ganglion cells.",
-    "Pupillary reflex provides extrinsic feedback to keep retinal illumination within optimal range."
+    "Pupillary light reflex: afferent via optic nerve, efferent via parasympathetic fibers to sphincter pupillae, constricts pupil in bright light.",
+    "Accommodation reflex: visual cortex signals Edinger‑Westphal nucleus, causing ciliary muscle contraction, lens thickening for near focus.",
+    "Dark adaptation: increased cGMP synthesis restores Na⁺ channel opening, enhancing rod sensitivity over 20‑30 minutes.",
+    "Photopic to scotopic shift mediated by rod‑cone interactions in retinal circuitry.",
+    "Cortical feedback via visual association areas refines perception and attention.",
+    "Intra‑ocular pressure feedback via trabecular meshwork stretch receptors influences aqueous outflow."
    ]
   },
   {
    "h": "Integration across organ systems",
-   "p": "Vision integrates with the vestibular system for gaze stabilization, with the autonomic nervous system for pupil control, and with higher cortical areas for perception, attention, and coordination of motor responses.",
+   "p": "Vision relies on coordinated activity of the eye, optic pathways, and cortical processing, linking sensory input to motor and cognitive responses.",
    "b": [
-    "Vestibulo‑ocular reflex (VOR) uses brainstem pathways to keep images steady during head movement.",
-    "Supra‑optic nucleus receives visual input and modulates sympathetic outflow (pupil dilation).",
-    "Frontal eye fields coordinate voluntary saccades and visual attention.",
-    "Visual input to the superior colliculus guides reflexive eye movements."
+    "Retinal photoreceptors convert photons to neural signals via phototransduction cascade",
+    "Signal travels through bipolar, ganglion cells to optic nerve, integrating with ocular blood flow",
+    "Optic chiasm partially decussates fibers, allowing binocular visual fields",
+    "Lateral geniculate nucleus relays to primary visual cortex for orientation and motion processing",
+    "Cortical visual areas interact with parietal lobe for spatial awareness and with frontal eye fields for gaze control"
    ]
   },
   {
    "h": "Factors affecting normal function",
-   "p": "Age, nutrition, systemic disease, and environmental exposures modify visual performance. In low‑resource settings, malnutrition, vitamin A deficiency, and infectious keratitis are common disruptors.",
+   "p": "Several intrinsic and extrinsic variables modulate visual performance, especially in low‑resource settings where lighting and nutrition vary.",
    "b": [
-    "Vitamin A deficiency impairs rhodopsin regeneration, causing night‑blindness.",
-    "Uncontrolled diabetes leads to retinal microvascular damage (diabetic retinopathy).",
-    "Chronic exposure to smoke or UV accelerates cataract formation.",
-    "Anemia reduces oxygen delivery, compromising retinal metabolism."
+    "Ambient illumination intensity influences pupil size and retinal adaptation speed",
+    "Age‑related lens yellowing reduces short‑wave transmission, affecting colour discrimination",
+    "Nutrient deficiencies (vitamin A, zinc) impair photoreceptor regeneration and dark adaptation",
+    "Systemic hypoxia or anemia decreases retinal oxygen delivery, causing transient visual blur",
+    "Medications with anticholinergic effects reduce tear production, leading to corneal surface irregularities"
    ]
   },
   {
    "h": "Pathophysiology: what goes wrong",
-   "p": "When any step of the visual cascade fails, specific patterns of loss appear. For example, rod dysfunction yields nyctalopia, while cone loss produces colour‑vision deficits. Disruption of the optic nerve causes a central scotoma, whereas retinal vascular occlusion creates sectoral visual field loss.",
+   "p": "Disruption at any step of the visual pathway produces characteristic deficits that help localise the lesion.",
    "b": [
-    "Optic neuritis (often demyelinating) reduces visual acuity and colour perception.",
-    "Glaucoma raises intra‑ocular pressure, compressing the optic nerve head.",
-    "Retinal detachment separates photoreceptors from the retinal pigment epithelium, causing sudden field loss.",
-    "Cortical blindness results from occipital lobe injury despite intact eyes."
+    "Photoreceptor loss (e.g., vitamin A deficiency) causes night blindness and reduced visual acuity",
+    "Optic nerve demyelination slows conduction, producing decreased contrast sensitivity and afferent pupillary defect",
+    "Retinal vascular occlusion leads to sudden scotoma corresponding to affected retinal quadrant",
+    "Cortical stroke in occipital lobe creates homonymous hemianopia with preserved pupillary reflexes",
+    "Increased intracranial pressure compresses optic chiasm, causing bilateral papilledema and transient visual obscurations"
    ]
   },
   {
    "h": "Clinical manifestations",
-   "p": "Patients may report blurred vision, loss of colour, difficulty seeing at night, visual field cuts, or photophobia. Examination findings include reduced visual acuity, abnormal pupil reactions, fundoscopic changes, and visual‑field defects on confrontation testing.",
+   "p": "History and bedside examination reveal patterns that point to the anatomical level of visual disturbance.",
    "b": [
-    "Reduced Snellen acuity (<6/12) suggests macular or optic‑nerve involvement.",
-    "Relative afferent pupillary defect (RAPD) indicates unilateral optic nerve disease.",
-    "Cherry‑red spot on macula points to central retinal artery occlusion.",
-    "Peripheral field loss on confrontation suggests glaucoma or retinal disease."
+    "Patient reports difficulty seeing in dim light or after bright exposure, suggesting photoreceptor or retinal dysfunction",
+    "Relative afferent pupillary defect on swinging flashlight test indicates unilateral optic nerve disease",
+    "Visual field testing shows a wedge‑shaped defect, typical of retinal artery occlusion",
+    "Bitemporal field loss on confrontation testing suggests chiasmal compression",
+    "Loss of colour discrimination, especially red‑green, is classic for optic neuritis"
+   ],
+   "t": [
+    {
+     "a": "Swinging flashlight test",
+     "b": "Detects afferent pupillary defect; absent response on affected eye indicates optic nerve pathology"
+    },
+    {
+     "a": "Confrontation visual field",
+     "b": "Maps gross field deficits; bitemporal loss points to chiasmal involvement"
+    },
+    {
+     "a": "Colour vision test (Ishihara)",
+     "b": "Assesses cone function; red‑green errors suggest optic nerve demyelination"
+    }
    ]
   },
   {
    "h": "Investigations and interpretation",
+   "p": "Vision physiology is assessed by tests that quantify visual acuity, field, colour perception and ocular motility. Each test answers a specific functional question.",
+   "b": [
+    "Visual acuity (Snellen chart) answers sharpness of central vision; 6/6 indicates normal, worse than 6/12 suggests refractive error or optic disease.",
+    "Automated perimetry answers peripheral field integrity; a concentric loss pattern points to glaucoma, arcuate defects suggest optic neuritis.",
+    "Colour vision testing (Ishihara plates) answers cone function; inability to read plates indicates optic nerve disease or toxic neuropathy.",
+    "Fundus photography answers retinal and optic disc status; disc pallor indicates optic atrophy, cupping suggests glaucoma.",
+    "Ocular motility exam answers extra‑ocular muscle function; limitation in any direction suggests nerve palsy or restrictive disease."
+   ],
    "t": [
     {
      "a": "Snellen chart",
-     "b": "What is the best corrected visual acuity? – Determines severity of visual loss; <6/12 warrants further work‑up."
+     "b": "Tests central visual acuity; 6/6 normal, 6/12 or worse indicates reduced acuity."
     },
     {
-     "a": "Confrontation visual field",
-     "b": "Is there a peripheral field defect? – Detects gross scotomas; a superior temporal defect suggests glaucoma."
+     "a": "Automated perimetry",
+     "b": "Maps visual field; diffuse loss = generalized neuropathy, sector loss = glaucoma."
     },
     {
-     "a": "Direct ophthalmoscopy",
-     "b": "What retinal signs are present? – Disc pallor = optic atrophy; hemorrhages = hypertensive retinopathy."
+     "a": "Ishihara plates",
+     "b": "Detects red‑green colour deficiency; failure suggests optic nerve or toxic injury."
     },
     {
-     "a": "Pupillary light reflex",
-     "b": "Is the reaction brisk and symmetric? – Absent or sluggish response suggests optic nerve or severe retinal disease."
+     "a": "Fundus photograph",
+     "b": "Documents optic disc and retina; disc pallor = optic atrophy, increased cup‑disc ratio = glaucoma."
     },
     {
-     "a": "Fundus photography (if available)",
-     "b": "Document retinal pathology for follow‑up; when unavailable, rely on careful ophthalmoscopic description."
+     "a": "Cover test with prisms",
+     "b": "Assesses ocular alignment; presence of deviation indicates extra‑ocular muscle or nerve palsy."
     }
    ]
   },
   {
    "h": "Clinical applications",
-   "p": "A systematic bedside visual exam can triage patients for urgent referral (e.g., sudden loss, RAPD) even without imaging. In low‑resource settings, simple tools—Snellen chart, torch, and ophthalmoscope—guide decisions about cataract surgery, anti‑TB ocular therapy, or vitamin A supplementation.",
+   "p": "Understanding normal vision guides detection of common ocular emergencies and chronic diseases in low‑resource settings.",
    "b": [
-    "Acute painless loss with RAPD → urgent neuro‑ophthalmology referral.",
-    "Night‑blindness in a child → assess dietary vitamin A, give high‑dose supplementation.",
-    "Progressive peripheral field loss → screen for glaucoma, start topical beta‑blocker if prostaglandin analogues unavailable.",
-    "Red‑eye with corneal ulcer → start broad‑spectrum topical antibiotics; culture only if facilities exist."
+    "Reduced acuity with painless, progressive loss suggests cataract, treatable with surgery when available.",
+    "Sudden painless loss of peripheral vision raises suspicion for retinal detachment; urgent referral needed.",
+    "Colour vision loss in a patient on ethambutol signals optic neuritis; stop drug promptly.",
+    "Visual field constriction in a hypertensive patient may indicate papilledema; manage blood pressure and assess intracranial pressure.",
+    "Abnormal ocular motility after head trauma indicates cranial nerve palsy; monitor for recovery or consider imaging."
    ]
   },
   {
    "h": "Common misconceptions",
-   "p": "Many learners think that ‘blurred vision’ always means refractive error, or that a normal pupil reaction rules out optic‑nerve disease. In reality, early optic neuritis may have a subtle RAPD, and cataract can coexist with retinal pathology. Vision loss can be central (macular) or peripheral; both require distinct assessments.",
+   "p": "Students often confuse physiological findings with disease signs or over‑interpret minor variations.",
    "b": [
-    "Blurred vision ≠ only refractive error; consider media opacity, retinal disease, or neurological causes.",
-    "A normal direct light reflex does not exclude a relative afferent defect; compare both eyes.",
-    "Colour‑vision loss is not exclusive to optic neuritis; vitamin A deficiency and toxic optic neuropathy also affect cones.",
-    "Peripheral visual field loss can be missed without formal perimetry; confrontation testing is essential."
+    "A mild decrease to 6/9 is not pathological in a tired child; repeat after rest before labeling refractive error.",
+    "Peripheral field loss is not always glaucoma; retinal disease can produce similar patterns.",
+    "Colour vision defects are not always congenital; drug toxicity and nutritional deficiency are reversible causes.",
+    "Disc cupping alone does not confirm glaucoma; correlate with intra‑ocular pressure and visual field.",
+    "Ocular misalignment of <5 prism diopters in children may be physiologic; observe before prescribing prisms."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "When faced with a visual complaint, start with a focused history (onset, laterality, associated symptoms), perform a stepwise exam (visual acuity, pupils, fields, fundus), and decide which bedside test will most change management. Prioritise urgent red‑flags (sudden loss, RAPD, pain) for rapid referral.",
+   "p": "Structure the eye exam: inspection, visual acuity, pupil reaction, ocular motility, visual fields and fundus assessment.",
    "b": [
-    "History: onset (acute vs chronic), pain, colour changes, systemic disease (diabetes, TB).",
-    "Exam sequence: acuity → pupils → fields → ophthalmoscopy.",
-    "Red‑flag checklist: sudden unilateral loss, RAPD, painful eye, systemic signs.",
-    "Document findings clearly; use simple charts to track progression."
+    "Ask the patient to read a Snellen chart at 6 m; record the smallest line read correctly.",
+    "Perform a swinging flashlight test; note relative afferent pupillary defect indicating optic nerve injury.",
+    "Conduct a cover‑uncover test in all gazes; document any uncovered deviation.",
+    "Ask the patient to count fingers in each quadrant of the visual field; note any sector loss.",
+    "Use direct ophthalmoscope to examine the optic disc; describe colour, cupping and any haemorrhages."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden unilateral vision loss",
-  "Presence of a relative afferent pupillary defect",
-  "Severe eye pain with photophobia",
-  "Acute visual field loss or double vision"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does vitamin A deficiency cause night‑blindness?",
-   "a": "Vitamin A is needed to regenerate 11‑cis‑retinal; without it rods cannot recover, reducing scotopic sensitivity."
+   "q": "What part of the eye converts light into electrical signals?",
+   "a": "The retina, specifically the photoreceptor cells (rods and cones)."
   },
   {
-   "q": "Can a normal fundus rule out optic‑nerve disease?",
-   "a": "No; early optic neuritis may show a normal disc; functional tests (visual acuity, RAPD) are more sensitive."
+   "q": "Which ocular nerve is responsible for transmitting visual information to the brain?",
+   "a": "The optic nerve (cranial nerve II)."
   },
   {
-   "q": "What bedside test best detects a peripheral visual field defect?",
-   "a": "Confrontation visual field testing using a finger or a moving object in each quadrant."
+   "q": "What is the first step in a basic visual examination on the ward?",
+   "a": "Assess visual acuity using a Snellen chart or a near vision card."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer presents with painless, progressive peripheral vision loss; what bedside test would you perform first and why? — Confrontation visual field to detect early glaucomatous field loss; guides urgency of referral.",
-  "Explain the phototransduction cascade and why a defect in cGMP phosphodiesterase would cause night‑blindness. — Cascade: photon → opsin activation → PDE activation → cGMP fall → Na⁺ channel closure → hyperpolarisation; loss of PDE prevents cGMP reduction, keeping channels open, reducing signal in dim light.",
-  "During a routine exam you note a relative afferent pupillary defect; list three possible aetiologies and the next management step. — Optic neuritis, severe retinal ischemia, compressive optic‑nerve lesion; arrange urgent neuro‑ophthalmology referral and imaging if available.",
-  "Describe how the vestibulo‑ocular reflex maintains visual stability during head movement. — VOR uses semicircular canal input to drive extra‑ocular muscles via brainstem pathways, producing compensatory eye movements opposite to head motion.",
-  "Why does uncontrolled diabetes predispose to retinal disease, and what simple screening can be done without fundoscopy? — Hyperglycaemia damages retinal microvasculature causing leakage and neovascularisation; screening with visual acuity and colour‑vision testing can flag early changes.",
-  "A patient reports colour distortion and reduced acuity; fundus shows a pale optic disc. Which part of the visual pathway is most likely affected? — Optic nerve (retro‑chiasmal) involvement, typical of optic neuritis.",
-  "What is the physiological basis for the pupillary light reflex, and which drugs can blunt it? — Parasympathetic fibers from Edinger‑Westphal nucleus cause sphincter pupillae contraction; anticholinergics (e.g., atropine) block muscarinic receptors, preventing constriction.",
-  "In a low‑resource clinic you lack a Snellen chart; how can you approximate visual acuity? — Use a near‑vision chart (e.g., Jaeger) at a standard distance or a printed ‘E’ chart at 6 m; record the smallest line read.",
-  "List two common causes of acute painful red eye in East Africa and the first‑line management for each. — 1) Bacterial keratitis: intensive topical antibiotics (e.g., ciprofloxacin drops). 2) Acute anterior uveitis (often TB‑related): topical steroids with cycloplegic agents, after ruling out infection."
+  "What is the next step after noting reduced visual acuity on a ward round? — Perform a pinhole test to differentiate refractive error from pathology and arrange formal ophthalmology review if not improved.",
+  "How does optic neuritis present and why is it relevant in patients on ethambutol? — Pain on eye movement, colour vision loss, central scotoma; ethambutol can cause reversible optic neuritis, so stop the drug immediately.",
+  "Which sign distinguishes a central retinal artery occlusion from a vitreous hemorrhage? — Cherry‑red spot at the macula with a pale retina indicates arterial occlusion; vitreous hemorrhage shows diffuse haziness without a red spot.",
+  "Why is a relative afferent pupillary defect important in unilateral vision loss? — It indicates asymmetric optic nerve or retinal disease and guides further neuro‑ophthalmic work‑up.",
+  "What does a positive swinging flashlight test indicate? — An afferent defect in the eye with the weaker response, suggesting optic nerve pathology.",
+  "How does colour vision testing help detect ethambutol toxicity? — Early loss of red‑green discrimination precedes visual acuity decline, prompting drug cessation.",
+  "When should fundoscopy be performed in a patient with headache and blurred vision? — Immediately if papilledema is suspected to assess for raised intracranial pressure.",
+  "What is the clinical relevance of a relative afferent pupillary defect in diabetic patients? — It may reveal early ischemic optic neuropathy requiring urgent glycaemic control.",
+  "Why is it contraindicated to give mydriatic drops in a patient with narrow‑angle glaucoma? — Dilating the pupil can precipitate acute angle‑closure glaucoma, a vision‑threatening emergency.",
+  "How does the swinging flashlight test differ from the consensual light reflex? — Swinging test assesses afferent pathway asymmetry; consensual reflex evaluates intact efferent pathway bilaterally."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old woman presents with painless loss of red‑green colour discrimination after 4 months of ethambutol therapy for TB. Which ocular structure is primarily affected?",
+   "o": [
+    "Retina",
+    "Optic nerve",
+    "Lens",
+    "Cornea",
+    "Macula"
+   ],
+   "a": 1,
+   "e": "Ethambutol causes optic neuritis, damaging the optic nerve and leading to colour vision loss. The retina, lens, cornea and macula are not directly affected by this drug."
+  },
+  {
+   "q": "During a routine exam a patient reports seeing halos around lights at night. Which physiological abnormality best explains this symptom?",
+   "o": [
+    "Increased intra‑ocular pressure compressing the trabecular meshwork",
+    "Reduced corneal endothelial pump function causing stromal edema",
+    "Lens opacity scattering light",
+    "Retinal photoreceptor degeneration",
+    "Optic nerve demyelination"
+   ],
+   "a": 2,
+   "e": "Halos are classic for early cataract where lens opacity scatters light. Elevated intra‑ocular pressure causes pain, not halos; corneal edema gives blurred vision; retinal degeneration causes night blindness; optic demyelination causes visual field loss."
+  },
+  {
+   "q": "A child is unable to focus on near objects but sees distant objects clearly. Which part of the eye is failing to accommodate?",
+   "o": [
+    "Ciliary muscle",
+    "Pupil sphincter",
+    "Retina",
+    "Optical nerve",
+    "Vitreous humor"
+   ],
+   "a": 0,
+   "e": "Accommodation requires contraction of the ciliary muscle to increase lens curvature for near focus. The pupil sphincter controls pupil size, not focus; retina, optic nerve and vitreous humor are unrelated to accommodation."
+  },
+  {
+   "q": "A patient with uncontrolled diabetes complains of blurred vision that improves after a few days of good glycaemic control. What reversible physiological change is responsible?",
+   "o": [
+    "Retinal oedema due to capillary leakage",
+    "Lens swelling from osmotic shifts",
+    "Increased intra‑ocular pressure",
+    "Optic nerve ischemia",
+    "Corneal epithelial defect"
+   ],
+   "a": 1,
+   "e": "Hyperglycaemia causes osmotic influx of fluid into the lens, leading to reversible swelling and refractive change. Retinal oedema is usually persistent; intra‑ocular pressure, optic ischemia and corneal defects do not improve rapidly with glucose control."
+  },
+  {
+   "q": "During fundoscopy a clinician notes a pale optic disc with a sharp margin in a patient with recent severe headache and vomiting. Which sign does this represent?",
+   "o": [
+    "Papilledema",
+    "Optic atrophy",
+    "Cherry‑red spot",
+    "Cotton‑wool spots",
+    "Retinal hemorrhages"
+   ],
+   "a": 1,
+   "e": "A pale disc with a sharp margin indicates optic atrophy, reflecting loss of axons. Papilledema is swollen, hyperemic disc; cherry‑red spot is macular; cotton‑wool spots are nerve‑fiber layer infarcts; retinal hemorrhages are blood spots."
+  },
+  {
+   "q": "A 45‑year‑old man presents with sudden unilateral loss of vision and a relative afferent pupillary defect (RAPD). Which pathway lesion does RAPD most specifically indicate?",
+   "o": [
+    "Retinal ganglion cell loss",
+    "Optic nerve anterior to chiasm",
+    "Optic chiasm",
+    "Optic tract",
+    "Visual cortex"
+   ],
+   "a": 1,
+   "e": "RAPD reflects an afferent defect anterior to the optic chiasm, most commonly optic nerve injury. Retinal ganglion loss can cause RAPD but the classic sign points to optic nerve. Lesions at chiasm, tract or cortex do not produce RAPD."
+  },
+  {
+   "q": "A 7‑year‑old boy in a rural hospital presents with progressive loss of red‑green colour discrimination over 3 weeks while on anti‑tuberculosis therapy. Which drug is most likely responsible?",
+   "o": [
+    "Isoniazid",
+    "Rifampicin",
+    "Ethambutol",
+    "Pyrazinamide",
+    "Streptomycin"
+   ],
+   "a": 2,
+   "e": "Ethambutol causes optic neuritis with colour vision loss, especially red‑green. Isoniazid and rifampicin cause hepatotoxicity, pyrazinamide causes gout, streptomycin causes ototoxicity."
+  },
+  {
+   "q": "A pregnant woman in her second trimester reports new onset blurred vision and severe headache. Which danger sign does this represent and what is the immediate management?",
+   "o": [
+    "Pre‑eclampsia; give oral antihypertensives and arrange delivery",
+    "Placental abruption; give uterotonics",
+    "Maternal anemia; give iron supplements",
+    "Gestational diabetes; start insulin",
+    "Urinary tract infection; give antibiotics"
+   ],
+   "a": 0,
+   "e": "Blurred vision and severe headache in pregnancy indicate pre‑eclampsia, requiring blood pressure control and urgent obstetric assessment. Other options do not match the symptom complex."
+  },
+  {
+   "q": "A 65‑year‑old farmer with cataract surgery complains of difficulty reading small print despite good visual acuity. Which ocular condition is most likely and what is the first‑line treatment?",
+   "o": [
+    "Presbyopia; prescribe reading glasses",
+    "Glaucoma; start topical beta‑blocker",
+    "Age‑related macular degeneration; give anti‑VEGF injection",
+    "Diabetic retinopathy; start laser photocoagulation",
+    "Dry eye; use lubricating drops"
+   ],
+   "a": 0,
+   "e": "Presbyopia is loss of near focus with normal distance acuity, treated with reading glasses. Glaucoma, AMD, diabetic retinopathy and dry eye present with different signs."
+  },
+  {
+   "q": "A child with cerebral palsy is unable to track moving objects and has a fixed, deviated gaze. Which neurological sign does this describe?",
+   "o": [
+    "Parinaud syndrome",
+    "Ocular bobbing",
+    "Gaze palsy",
+    "Nystagmus",
+    "Marcus Gunn pupil"
+   ],
+   "a": 2,
+   "e": "A fixed, deviated gaze indicates a gaze palsy due to brainstem or cortical injury. Parinaud syndrome includes vertical gaze limitation with pupillary light‑near dissociation; ocular bobbing is rhythmic upward movement; nystagmus is involuntary oscillation; Marcus Gunn pupil is afferent pupillary defect."
+  },
+  {
+   "q": "A 30‑year‑old HIV‑positive patient on antiretroviral therapy develops painless, progressive peripheral visual field loss. Which ocular complication should be suspected?",
+   "o": [
+    "Cytomegalovirus retinitis",
+    "Optic neuritis from ethambutol",
+    "Papilledema from meningitis",
+    "Keratitis from HSV",
+    "Uveitis from toxoplasmosis"
+   ],
+   "a": 0,
+   "e": "CMV retinitis causes painless peripheral visual field loss in immunocompromised patients. Ethambutol optic neuritis presents with colour loss, not peripheral field loss. Papilledema is usually bilateral and associated with headache."
+  },
+  {
+   "q": "In a low‑resource clinic, a patient presents with sudden unilateral loss of vision and a relative afferent pupillary defect. Which immediate investigation is essential?",
+   "o": [
+    "Fundoscopic examination of the retina",
+    "CT scan of the brain",
+    "MRI of the orbits",
+    "Fluorescein angiography",
+    "Visual field testing"
+   ],
+   "a": 0,
+   "e": "A relative afferent pupillary defect suggests optic nerve or retinal pathology; direct fundoscopy can reveal retinal artery occlusion or optic disc swelling. CT/MRI are not first‑line in this setting; angiography and visual fields are not emergent."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how the retina converts light into neural signals, naming the key photoreceptor cells and the primary neurotransmitter involved.",
+   "marks": 5,
+   "answer": "Light passes through the cornea, aqueous humor, lens and vitreous to reach the retina. Photoreceptors (rods for low light, cones for colour) contain photopigments that change configuration when photons are absorbed. This triggers hyperpolarisation, reducing release of glutamate, the primary neurotransmitter of photoreceptors. Bipolar cells respond oppositely depending on whether they are ON or OFF types, transmitting the signal to ganglion cells whose axons form the optic nerve."
+  },
+  {
+   "q": "What is the clinical significance of a relative afferent pupillary defect and how is it tested?",
+   "marks": 5,
+   "answer": "A relative afferent pupillary defect (RAPD) indicates asymmetric optic nerve or severe retinal disease. It is tested with the swinging flashlight test: shine light alternately in each eye, observing for a slower constriction or dilation when the affected eye is illuminated. Presence of RAPD suggests unilateral or asymmetrical pathology despite normal direct pupillary response."
+  },
+  {
+   "q": "List three systemic conditions that can cause optic neuropathy and describe one key visual symptom for each.",
+   "marks": 5,
+   "answer": "1. Ethambutol toxicity – loss of red‑green colour discrimination. 2. Nutritional B12 deficiency – decreased visual acuity with peripheral field loss. 3. Multiple sclerosis – transient visual blurring (optic neuritis) often with pain on eye movement."
+  },
+  {
+   "q": "Describe how increased intracranial pressure can affect vision and which sign on fundoscopy is most characteristic.",
+   "marks": 5,
+   "answer": "Raised intracranial pressure transmits via the subarachnoid space to the optic nerve sheath, causing papilledema. On fundoscopy, the optic disc appears swollen with blurred margins, hyperaemic rim, and often peripapillary haemorrhages. Visual fields may show peripheral constriction."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the physiology of normal vision, covering ocular structures, the visual pathway, and how disturbances at each level produce specific clinical signs.",
+   "marks": 20,
+   "answer": "**Ocular Structures (5 marks)** Light enters through the cornea, passes the aqueous humor, pupil (controlled by sphincter and dilator muscles), lens (accommodation), and vitreous humor to reach the retina. The cornea provides most refractive power; the lens fine‑tunes focus for near objects via ciliary muscle contraction. **Retinal Phototransduction (5 marks)** The retina contains rods (scotopic vision) and cones (photopic, colour vision). Photopigment isomerisation triggers hyperpolarisation, decreasing glutamate release. Bipolar cells convert this change into depolarisation or hyperpolarisation, which is relayed to ganglion cells. The ganglion cell axons form the optic nerve. **Visual Pathway (4 marks)** Optic nerves converge at the optic chiasm; nasal fibres cross, temporal fibres remain ipsilateral, creating partial decussation. Post‑chiasmal fibres travel as optic tracts to the lateral geniculate nucleus, then via optic radiations to the primary visual cortex (occipital lobe). Damage before the chiasm causes monocular loss; chiasmal lesions cause bitemporal field loss; post‑chiasmal lesions cause homonymous field defects. **Clinical Correlates (6 marks)** - Corneal opacity → reduced acuity, glare. - Cataract (lens opacity) → blurred vision, colour desaturation. - Macular degeneration (central retina) → loss of central acuity, reading difficulty. - Optic neuritis → painful visual loss, central scotoma, RAPD. - Glaucoma (optic nerve head damage) → peripheral field loss, cupping on fundoscopy. - Papilledema (raised ICP) → swollen disc, transient visual obscurations. Understanding each step enables targeted examination and appropriate investigations."
+  }
  ],
  "related": [
-  "Cataract",
-  "Glaucoma",
-  "Diabetic retinopathy",
-  "Optic neuritis",
-  "Vitamin A deficiency",
-  "Traumatic eye injury",
-  "Visual field testing",
-  "Pupillary reflex"
+  "Retinal anatomy",
+  "Optic nerve disorders",
+  "Ophthalmic drug toxicities",
+  "Visual acuity testing",
+  "Pupillary reflexes",
+  "Fundoscopic examination",
+  "Colour vision assessment",
+  "Neuro‑ophthalmology"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

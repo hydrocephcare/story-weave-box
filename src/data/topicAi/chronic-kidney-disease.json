@@ -1,300 +1,510 @@
 {
  "medical": true,
- "clinicalScope": "Chronic Kidney Disease (CKD) in adult patients in East African and other low‑resource hospitals, focusing on common tropical causes and limited laboratory availability",
+ "clinicalScope": "Chronic kidney disease in adult patients presenting to low‑resource hospitals in East Africa",
  "title": "Chronic Kidney Disease",
  "subject": "Medicine",
- "summary": "CKD is long‑term loss of kidney function, often from diabetes, hypertension or infections. In low‑resource settings, malaria, schistosomiasis and herbal nephrotoxins add to the burden. Early recognition and simple interventions can slow progression.",
- "aka": [
-  "Kidney failure",
-  "Renal failure"
+ "summary": "Kidney function falls gradually, leading to waste buildup, fluid overload and hormonal changes. CKD is defined by persistent reduced eGFR or structural damage for at least three months, staged by eGFR.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "eGFR <60 mL/min/1.73 m² or kidney damage ≥3 months"
+  },
+  {
+   "a": "Stages",
+   "b": "G1‑G5 based on eGFR, A1‑A3 based on albuminuria"
+  },
+  {
+   "a": "Key risk",
+   "b": "Diabetes, hypertension, HIV, herbal nephrotoxins"
+  },
+  {
+   "a": "Complication",
+   "b": "Anaemia, mineral bone disorder, cardiovascular disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "CKD is persistent kidney damage or an eGFR <60 mL/min/1.73 m² for ≥3 months. In East Africa, prevalence is 10–15 % in adults, rising with HIV and malaria exposure.",
+   "h": "Definition and classification",
+   "p": "CKD is a chronic, irreversible loss of renal function measured by eGFR or markers of kidney damage lasting three months or longer.",
    "b": [
-    "eGFR <60 mL/min/1.73 m² for ≥3 months or markers of kidney damage (proteinuria, hematuria)",
-    "CKD stages 1–5 per KDIGO guidelines",
-    "High prevalence in HIV, TB, malaria, schistosomiasis, herbal remedies"
+    "eGFR categories: G1 ≥90, G2 60‑89, G3a 45‑59, G3b 30‑44, G4 15‑29, G5 <15 mL/min/1.73 m².",
+    "Staging combines G and A categories to guide referral and treatment intensity.",
+    "CKD is irreversible; progression may be slowed but not cured except by transplantation.",
+    "In low‑resource settings, diagnosis often relies on serum creatinine and dipstick protein."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "CKD prevalence rises with age, diabetes, hypertension and HIV, and is higher in rural Kenya where herbal medicines are common.",
+   "b": [
+    "National surveys estimate CKD prevalence around 12 % in Kenyan adults, similar to other sub‑Saharan countries.",
+    "Prevalence increases to >20 % in patients with type 2 diabetes or uncontrolled hypertension.",
+    "Women are slightly more affected, reflecting higher rates of hypertension in pregnancy and HIV.",
+    "Rural districts report higher CKD due to limited screening and exposure to nephrotoxic traditional remedies.",
+    "Urban tertiary centres see more advanced CKD because referral pathways concentrate severe cases.",
+    "CKD mortality is among the top ten causes of death in Kenya, driven by cardiovascular complications.",
+    "Age distribution peaks in the fifth to seventh decades, mirroring global patterns."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main drivers of CKD in East Africa are metabolic diseases, vascular injury and infectious or toxic insults.",
+   "b": [
+    "Diabetic nephropathy accounts for roughly half of CKD cases; poor glycaemic control accelerates glomerular damage.",
+    "Hypertensive nephrosclerosis follows long‑standing uncontrolled blood pressure, causing arteriolar narrowing and ischemia.",
+    "HIV‑associated nephropathy presents with focal segmental glomerulosclerosis, especially in untreated patients.",
+    "Chronic glomerulonephritis from post‑streptococcal infection or lupus contributes to proteinuric CKD.",
+    "Obstructive uropathy from stones or prostatic enlargement leads to back‑pressure injury.",
+    "Polycystic kidney disease, though less common, causes enlarged kidneys and progressive loss of nephrons.",
+    "Repeated exposure to nephrotoxic herbs (e.g., Aristolochia) or non‑steroidal anti‑inflammatory drugs increases risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Initial injury reduces nephron number; surviving nephrons hyperfilter, causing progressive sclerosis, hormonal dysregulation and systemic complications.",
+   "b": [
+    "Loss of nephrons lowers filtration surface, raising intraglomerular pressure in remaining units (hyperfiltration).",
+    "Hyperfiltration stretches podocytes, leading to protein leakage detectable as albuminuria.",
+    "Proteinuria triggers tubular inflammation, releasing cytokines that promote interstitial fibrosis.",
+    "Fibrosis replaces functional tissue, further decreasing eGFR and creating a vicious cycle.",
+    "Reduced renal mass diminishes erythropoietin production, causing normocytic, low‑retic anaemia.",
+    "Impaired 1‑α‑hydroxylase activity lowers active vitamin D, causing hypocalcaemia and secondary hyperparathyroidism.",
+    "Sodium retention and impaired water excretion produce peripheral oedema and hypertension, evident on physical exam.",
+    "Uremic toxin accumulation leads to nausea, pruritus and pericardial friction rub in advanced stages."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Chronic kidney disease (CKD) is persistent structural or functional kidney impairment lasting at least three months. The disease progressively shrinks renal mass and remodels remaining nephrons.",
+   "b": [
+    "Gross kidneys become small, scarred, and cortico‑medullary differentiation is lost; average length falls below 9 cm unless diabetes or polycystic disease causes enlargement",
+    "Microscopic examination shows glomerulosclerosis, tubular atrophy, interstitial fibrosis, and arteriolar hyalinosis in hypertensive or diabetic nephropathy",
+    "Diabetic nephropathy displays nodular (Kimmelstiel‑Wilson) lesions within glomeruli and thickened basement membranes",
+    "Hypertensive nephrosclerosis reveals concentric arteriolar thickening and ischemic glomerular collapse",
+    "Chronic glomerulonephritis presents with immune complex deposition, crescents, or membranous thickening depending on subtype",
+    "Polycystic kidney disease shows numerous fluid‑filled cysts replacing normal parenchyma, often preserving overall kidney size"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients may be asymptomatic early, but as filtration falls they develop systemic signs of toxin accumulation and hormonal deficiency.",
+   "b": [
+    "Gradual fatigue, loss of appetite, and pruritus reflect uremic toxin buildup and are common after eGFR falls below 30 mL/min/1.73 m²",
+    "Normocytic, low‑reticulocyte anaemia results from reduced erythropoietin production and appears early in CKD",
+    "Bone pain, fractures, and vascular calcification arise from secondary hyperparathyroidism and disturbed calcium‑phosphate balance",
+    "Peripheral oedema, especially ankle swelling, occurs when sodium retention exceeds compensatory diuresis",
+    "Hypertension is present in most patients, often resistant to two or more agents, due to volume overload and renin‑angiotensin activation",
+    "Altered mental status, such as confusion or asterixis, may develop when urea exceeds 100 mg/dL"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and physical exam uncover the aetiology, stage, and complications of CKD, guiding further testing and management.",
+   "b": [
+    "Ask about diabetes duration, blood pressure control, and use of nephrotoxic drugs such as NSAIDs or herbal remedies",
+    "Inquire about family history of polycystic disease, lupus, or other hereditary kidney disorders",
+    "Document urinary symptoms: nocturia, hematuria, proteinuria, or obstructive complaints that suggest specific causes",
+    "Measure blood pressure in both arms; sustained readings of 140/90 mmHg or higher support hypertensive nephropathy",
+    "Inspect for pallor, peripheral oedema, and skin changes such as brownish hyperpigmentation from uremia",
+    "Palpate abdomen; kidneys are usually non‑palpable, but in polycystic disease they may be enlarged and felt laterally"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging studies confirm CKD, stage severity, and identify treatable complications. Interpretation follows guideline thresholds.",
+   "b": [
+    "Serum creatinine and cystatin C are used to calculate eGFR; eGFR 45–59 mL/min/1.73 m² indicates stage 3a CKD",
+    "Serum calcium, phosphate, and intact PTH assess mineral‑bone disorder; phosphate >1.45 mmol/L or PTH >70 pg/mL suggests secondary hyperparathyroidism",
+    "Hemoglobin <12 g/dL in women or <13 g/dL in men indicates CKD‑related anaemia requiring evaluation of iron stores",
+    "Blood pressure ≥140/90 mmHg despite three antihypertensives prompts referral for resistant hypertension work‑up",
+    "Renal ultrasound measures kidney length; length <9 cm supports chronicity, while cystic enlargement points to polycystic disease"
    ],
    "t": [
     {
-     "a": "eGFR",
-     "b": "Values <60 mL/min/1.73 m² for ≥3 months confirm CKD"
+     "a": "eGFR (CKD‑EPI or MDRD)",
+     "b": "Answers renal filtration level; eGFR 30–44 mL/min/1.73 m² = stage 3b, 15–29 mL/min/1.73 m² = stage 4, <15 mL/min/1.73 m² = stage 5"
     },
     {
-     "a": "Serum creatinine",
-     "b": "Elevated creatinine reflects reduced filtration"
-    }
-   ]
-  },
-  {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource settings, infections and traditional medicines are major contributors alongside classic metabolic causes.",
-   "b": [
-    "Diabetic nephropathy (most common worldwide)",
-    "Hypertensive nephrosclerosis (second most common)",
-    "Chronic glomerulonephritis (post‑infectious, IgA)",
-    "Schistosomiasis‑related nephropathy",
-    "Malaria‑associated acute kidney injury progressing to CKD",
-    "HIV‑associated nephropathy",
-    "Herbal nephrotoxins (e.g., Aristolochia)",
-    "Obstructive uropathy (stone disease, prostate enlargement)"
-   ],
-   "t": [
-    {
-     "a": "Urine microscopy",
-     "b": "Suggests glomerular disease"
+     "a": "Serum calcium, phosphate, PTH",
+     "b": "Answers mineral‑bone disorder; phosphate >1.45 mmol/L or PTH >70 pg/mL indicates secondary hyperparathyroidism"
     },
     {
-     "a": "Serum HIV",
-     "b": "Positive in patients with proteinuria and reduced eGFR"
-    }
-   ]
-  },
-  {
-   "h": "How it develops (pathophysiology)",
-   "p": "Nephron loss triggers hyperfiltration and hypertrophy in remaining nephrons, leading to glomerulosclerosis and a vicious cycle of further loss.",
-   "b": [
-    "Hyperfiltration increases intraglomerular pressure",
-    "Tubular interstitial inflammation and fibrosis",
-    "Reduced erythropoietin production → anemia",
-    "Loss of vitamin D activation → secondary hyperparathyroidism",
-    "Electrolyte disturbances (hyperkalemia, metabolic acidosis)"
-   ],
-   "t": [
+     "a": "Complete blood count with iron studies",
+     "b": "Answers anaemia type; normocytic, low‑retic anaemia with ferritin >100 ng/mL suggests EPO deficiency"
+    },
     {
-     "a": "Serum bicarbonate",
-     "b": "Normal 22–28 mmol/L; <22 mmol/L indicates acidosis"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms are often subtle until advanced stages; patients may report fatigue, swelling, or blood pressure changes.",
-   "b": [
-    "Fatigue, pallor from anemia",
-    "Edema (peripheral, ascites)",
-    "Hypertension (often resistant)",
-    "Polyuria, nocturia",
-    "Loss of appetite, nausea"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure",
-     "b": "≥140/90 mmHg in CKD patients"
-    }
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "History should elicit risk factors, medication use, infections, and traditional remedies. Examination focuses on signs of fluid overload, anemia, and hypertension.",
-   "b": [
-    "Ask about diabetes, hypertension, HIV, TB, malaria, schistosomiasis, herbal medicines",
-    "Review medications (NSAIDs, herbal nephrotoxins)",
-    "Check for edema, jugular venous distension, ankle swelling",
-    "Measure BP in both arms",
-    "Look for pallor, conjunctival pallor"
-   ],
-   "t": [
-    {
-     "a": "BP measurement",
-     "b": "≥140/90 mmHg"
+     "a": "Renal ultrasound",
+     "b": "Answers structural change; kidneys <9 cm long indicate chronic atrophy, multiple cysts suggest autosomal dominant polycystic kidney disease"
     }
    ]
   },
   {
    "h": "Differential diagnosis",
-   "p": "Conditions mimicking CKD include acute kidney injury, pre‑renal azotemia, and transient proteinuria.",
+   "p": "Chronic kidney disease (CKD) is persistent reduction in kidney function. Identify reversible causes before labeling irreversible.",
    "b": [
-    "Acute kidney injury (AKI) – sudden rise in creatinine",
-    "Pre‑renal azotemia – low urine sodium, high urine osmolality",
-    "Transient proteinuria – post‑viral, exercise, fever"
+    "Hypertensive nephrosclerosis: slowly falling eGFR with left ventricular hypertrophy and uncontrolled blood pressure.",
+    "Chronic glomerulonephritis: hematuria, proteinuria and low complement suggesting immune‑mediated disease.",
+    "Polycystic kidney disease: enlarged kidneys with multiple cysts on ultrasound, family history of renal cysts.",
+    "Obstructive uropathy: hydronephrosis on imaging with history of stones or prostatic enlargement."
    ],
    "t": [
     {
-     "a": "Urine sodium",
-     "b": "<20 mmol/L suggests pre‑renal"
-    }
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Use simple, affordable tests; interpret with local reference ranges.",
-   "b": [
-    "Serum creatinine, eGFR",
-    "Serum electrolytes (K+, Na+, bicarbonate)",
-    "Urine microscopy",
-    "Blood pressure",
-    "HbA1c (if diabetic)",
-    "Serum albumin"
-   ],
-   "t": [
-    {
-     "a": "Serum creatinine",
-     "b": "Elevated indicates reduced filtration"
-    },
-    {
-     "a": "Serum potassium",
-     "b": ">5.5 mmol/L is dangerous"
+     "a": "Renal ultrasound",
+     "b": "Shows kidney size, cysts or obstruction; small kidneys (<9 cm) support chronic damage."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "KDIGO stages 1–5 guide management and prognosis.",
+   "p": "Staging uses estimated glomerular filtration rate (eGFR) and albuminuria. Guides referral and treatment intensity.",
    "b": [
-    "Stage 1: eGFR ≥90 mL/min/1.73 m² with damage markers",
-    "Stage 2: eGFR 60–89",
-    "Stage 3a: eGFR 45–59",
-    "Stage 3b: eGFR 30–44",
-    "Stage 4: eGFR 15–29",
-    "Stage 5: eGFR <15 or dialysis"
+    "Stage 3a: eGFR 45‑59 mL/min/1.73 m², any albuminuria level.",
+    "Stage 3b: eGFR 30‑44 mL/min/1.73 m², any albuminuria level.",
+    "Stage 4: eGFR 15‑29 mL/min/1.73 m², any albuminuria level.",
+    "Stage 5: eGFR <15 mL/min/1.73 m², dialysis or transplant indicated."
    ],
    "t": [
     {
-     "a": "eGFR",
-     "b": "<60 mL/min/1.73 m² indicates CKD"
-    }
-   ]
-  },
-  {
-   "h": "Complicating and confounding factors",
-   "p": "Infections, anemia, and medication toxicity can mask or worsen CKD.",
-   "b": [
-    "HIV, TB, malaria",
-    "Anemia of chronic disease",
-    "NSAID use",
-    "Herbal nephrotoxins",
-    "Volume overload"
-   ],
-   "t": [
-    {
-     "a": "Hemoglobin",
-     "b": "Low Hb indicates anemia"
+     "a": "CKD‑EPI equation",
+     "b": "Calculates eGFR from serum creatinine, age, sex and ethnicity; preferred in low‑resource settings."
     }
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "Treat underlying cause, control blood pressure, manage complications, and monitor progression.",
+   "p": "Treat underlying cause, slow progression, manage complications, and prepare for renal replacement when needed.",
    "b": [
-    "Control BP with ACEI/ARB (if tolerated)",
-    "Manage diabetes (HbA1c <7%)",
-    "Avoid nephrotoxic drugs",
-    "Treat anemia with iron and consider ESA if eGFR <30",
-    "Correct hyperkalemia with diet, diuretics, or dialysis",
-    "Address secondary hyperparathyroidism with vitamin D analogues"
-   ],
-   "t": [
-    {
-     "a": "ACEI/ARB",
-     "b": "Start at low dose, titrate"
-    }
-   ]
-  },
-  {
-   "h": "Complications and red flags",
-   "p": "Early recognition of life‑threatening complications improves outcomes.",
-   "b": [
-    "Hyperkalemia (>5.5 mmol/L) – risk of arrhythmia",
-    "Metabolic acidosis (bicarbonate <22 mmol/L) – risk of bone disease",
-    "Severe anemia (Hb <8 g/dL) – risk of heart failure",
-    "Volume overload – risk of pulmonary edema"
+    "Control blood pressure <130/80 mmHg using ACE inhibitor or ARB; monitor potassium and creatinine after initiation.",
+    "Optimize glycaemic control (HbA1c ≈ 7 %); avoid nephrotoxic drugs such as NSAIDs.",
+    "Limit dietary sodium to <2 g/day; advise low‑protein (0.8 g/kg) diet if eGFR < 30 mL/min/1.73 m².",
+    "Treat anaemia with erythropoiesis‑stimulating agent when haemoglobin <10 g/dL and iron replete.",
+    "Correct mineral bone disorder: give active vitamin D analogues if PTH >600 pg/mL, supplement calcium if <8.5 mg/dL.",
+    "Plan renal replacement: refer to nephrology when eGFR <15 mL/min/1.73 m² or symptomatic uremia."
    ],
    "t": [
     {
      "a": "Serum potassium",
-     "b": ">5.5 mmol/L"
+     "b": "Detects hyperkalaemia from ACE‑I/ARB; >5.5 mmol/L requires dietary restriction or medication adjustment."
+    },
+    {
+     "a": "Ferritin and transferrin saturation",
+     "b": "Ensures iron stores before erythropoiesis‑stimulating therapy; ferritin >100 µg/L and TSAT >20 % are adequate."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drug classes address blood pressure, anaemia, bone disease and diabetes. Understanding pharmacology prevents harm.",
+   "b": [
+    "ACE inhibitor: blocks angiotensin‑II formation, reduces intraglomerular pressure; oral absorption high, hepatic metabolism minimal, renal excretion unchanged; watch for cough, angioedema, hyperkalaemia; contraindicated in pregnancy; interacts with potassium‑sparing diuretics increasing K+.",
+    "ARBs: block angiotensin‑II receptor, similar renal effects; metabolised hepatically, excreted renally; avoid with dual renin‑angiotensin blockade; monitor K+ and creatinine.",
+    "Erythropoiesis‑stimulating agents: recombinant EPO binds marrow receptors, stimulates red cell production; subcutaneous absorption, renal clearance minimal; risk hypertension, thromboembolism; contraindicated in uncontrolled hypertension; monitor haemoglobin weekly until stable.",
+    "Active vitamin D analogues (calcitriol): bind VDR, increase intestinal calcium absorption; oral absorption variable, hepatic 25‑hydroxylation, renal 1‑α hydroxylation minimal; hypercalcaemia and hyperphosphataemia are main adverse effects; avoid in granulomatous disease; monitor calcium, phosphate, PTH.",
+    "SGLT2 inhibitor (if available): blocks proximal tubular glucose reabsorption, reduces hyperfiltration; oral absorption good, hepatic metabolism moderate, renal excretion; risk genital infection, euglycaemic ketoacidosis; contraindicated in type 1 diabetes; monitor eGFR and volume status."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Chronic kidney disease (CKD) progresses to systemic complications that signal urgent reassessment. Recognising these red flags prevents rapid decline and guides timely referral.",
+   "b": [
+    "Accelerating decline in eGFR >5 mL/min/1.73 m² per year suggests uncontrolled underlying cause and warrants nephrology review.",
+    "New onset or worsening hypertension despite three agents indicates volume overload or secondary hyperaldosteronism.",
+    "Rapid rise in serum potassium above 6.0 mmol/L or refractory hyperkalaemia is life‑threatening and needs emergency management.",
+    "Anaemia with haemoglobin below 8 g/dL, fatigue and tachycardia may require erythropoiesis‑stimulating agents and iron repletion.",
+    "Persistent metabolic acidosis (bicarbonate <22 mmol/L) accelerates bone loss and muscle wasting; treat with oral bicarbonate.",
+    "Symptomatic uremia—pericarditis, encephalopathy, pruritus, or severe nausea—signals need for dialysis initiation.",
+    "Fluid overload causing pulmonary crackles, orthopnoea, or shifting dullness on exam indicates congestive heart failure or volume excess.",
+    "Bone pain, fractures, or radiographic subperiosteal resorption reflect severe secondary hyperparathyroidism and renal osteodystrophy."
+   ],
+   "t": [
+    {
+     "a": "eGFR trend",
+     "b": "Serial eGFR values confirm chronicity and rate of decline; a steep downward slope triggers escalation of care."
+    },
+    {
+     "a": "Serum potassium",
+     "b": "Identifies hyperkalaemia; values >6.0 mmol/L demand urgent intervention to prevent cardiac arrhythmia."
+    },
+    {
+     "a": "Serum bicarbonate",
+     "b": "Assesses metabolic acidosis; low bicarbonate (<22 mmol/L) guides alkali therapy."
     }
    ]
   },
   {
    "h": "Special groups",
-   "p": "Pregnancy, HIV, and children require tailored approaches.",
+   "p": "CKD management must be adapted for physiological differences in pregnancy, children, the elderly, co‑existing liver disease, and HIV infection, especially in low‑resource settings.",
    "b": [
-    "Pregnancy – avoid ACEI/ARB, monitor fetal growth",
-    "HIV – antiretroviral choice to avoid nephrotoxicity",
-    "Children – growth monitoring, dose adjustments"
+    "Pregnant women with CKD require close monitoring of blood pressure and proteinuria; ACE inhibitors are stopped and replaced with labetalol if needed.",
+    "Breastfeeding mothers can continue most CKD medications except ACE inhibitors and angiotensin receptor blockers, which are contraindicated.",
+    "In children, CKD staging uses height‑adjusted eGFR; growth failure is a key concern and requires nutrition and growth‑hormone assessment.",
+    "Older adults often have reduced muscle mass, so cystatin‑C‑based eGFR may be more accurate than creatinine alone.",
+    "Patients with chronic liver disease have altered drug metabolism; dose‑adjusted diuretics and careful potassium monitoring are essential.",
+    "HIV‑positive individuals on tenofovir may experience accelerated eGFR decline; switch to tenofovir‑alafenamide when possible."
    ],
    "t": [
     {
-     "a": "Serum creatinine",
-     "b": "Elevated indicates need to switch ART"
+     "a": "Cystatin‑C eGFR",
+     "b": "Provides renal function estimate independent of muscle mass, useful in the elderly and malnourished."
     }
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Regular monitoring slows progression; public health measures reduce incidence.",
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Preventing CKD onset and slowing progression rely on primary, secondary, and tertiary strategies, combined with public‑health measures suitable for low‑resource hospitals.",
    "b": [
-    "Annual eGFR and UACR",
-    "Blood pressure control",
-    "Vaccination against hepatitis B",
-    "Education on herbal medicine risks",
-    "Early treatment of infections"
+    "Primary prevention: control diabetes and hypertension through lifestyle counseling, low‑salt diet, and affordable antihypertensives like thiazides.",
+    "Secondary prevention: screen high‑risk adults (diabetes, hypertension, HIV) with dipstick proteinuria and eGFR annually; early ACE inhibitor use reduces proteinuria.",
+    "Tertiary prevention: treat anaemia with iron and erythropoiesis‑stimulating agents, manage mineral‑bone disorder with calcium carbonate and vitamin D analogues, and plan timely dialysis access.",
+    "Vaccination: give hepatitis B, pneumococcal (PCV13 then PPSV23), and annual influenza vaccines to reduce infection‑related renal insults.",
+    "Public health: implement community blood pressure kiosks, diabetes education groups, and point‑of‑care creatinine testing to improve early detection.",
+    "Follow‑up: schedule eGFR and electrolytes every 3–6 months for stage 3–4 CKD; adjust interval based on stability and comorbidities.",
+    "Prognosis: each 10 mL/min/1.73 m² decline in eGFR roughly doubles risk of cardiovascular mortality; early intervention improves survival."
    ],
    "t": [
     {
-     "a": "eGFR",
-     "b": "Decline >5 mL/min/1.73 m² per year is rapid"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal or abnormal in low‑resource settings.",
-   "b": [
-    "Serum creatinine may be normal in advanced CKD if muscle mass is low",
-    "UACR can be affected by recent exercise",
-    "Blood pressure may be masked by dehydration"
-   ],
-   "t": [
+     "a": "Point‑of‑care creatinine test",
+     "b": "Enables rapid eGFR estimation in clinics lacking laboratory facilities; guides immediate referral decisions."
+    },
     {
-     "a": "Serum creatinine",
-     "b": "Consider cystatin C if available"
+     "a": "Cardiovascular risk calculator (e.g., QRISK3)",
+     "b": "Integrates CKD stage to estimate 10‑year cardiovascular event risk, informing statin therapy."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of kidney function, hyperkalemia >5.5 mmol/L, severe anemia (Hb <8 g/dL), pulmonary edema, uncontrolled hypertension >180/110 mmHg"
+  "Sudden onset of severe dyspnoea or pulmonary oedema",
+  "Rapid rise in serum creatinine >30% within 48 h",
+  "New onset of hyperkalaemia >6 mmol/L with ECG changes",
+  "Severe uncontrolled hypertension >180/110 mmHg with end‑organ damage",
+  "Persistent vomiting, diarrhoea or inability to take oral meds",
+  "Signs of uremic encephalopathy such as confusion or seizures"
  ],
  "faq": [
   {
-   "q": "Why is an ACE inhibitor used in CKD?",
-   "a": "It reduces intraglomerular pressure, slows progression, and lowers proteinuria."
+   "q": "What defines chronic kidney disease?",
+   "a": "Kidney damage or eGFR <60 mL/min/1.73 m² persisting for ≥3 months."
   },
   {
-   "q": "What is the first step if a patient has hyperkalemia?",
-   "a": "Give a fast‑acting insulin‑glucose drip, then consider loop diuretics or dialysis if refractory."
+   "q": "Why does CKD cause anaemia?",
+   "a": "Loss of renal erythropoietin production leads to normocytic, low‑reticulocyte anaemia."
   },
   {
-   "q": "Can herbal medicines be safely used in CKD?",
-   "a": "Most herbal remedies are nephrotoxic; avoid them unless proven safe."
+   "q": "When should erythropoiesis‑stimulating agents be considered?",
+   "a": "In CKD stage 3–5 with haemoglobin 8–10 g/dL after iron repletion."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with diabetes presents with edema and a serum creatinine of 2.5 mg/dL. What is the most appropriate first‑line antihypertensive? — ACEI/ARB to reduce intraglomerular pressure and proteinuria.",
-  "A patient with CKD stage 3b has a serum potassium of 5.8 mmol/L. What is the next best step? — Administer insulin‑glucose, then loop diuretic or dialysis if refractory.",
-  "Why is an ACE inhibitor contraindicated in pregnancy? — It causes fetal renal dysgenesis and oligohydramnios.",
-  "A 30‑year‑old HIV patient develops proteinuria. Which antiretroviral is least nephrotoxic? — Tenofovir disoproxil fumarate is nephrotoxic; switch to TDF‑Alafenamide or other non‑nephrotoxic regimen.",
-  "What laboratory finding distinguishes pre‑renal azotemia from intrinsic AKI? — Urine sodium <20 mmol/L and high urine osmolality in pre‑renal.",
-  "A patient with CKD stage 4 has a hemoglobin of 7.5 g/dL. Which therapy is indicated? — Iron supplementation and consider erythropoiesis‑stimulating agent if eGFR <30.",
-  "Why should vitamin D analogues be used in CKD? — To treat secondary hyperparathyroidism and prevent bone disease.",
-  "A patient with CKD presents with sudden chest pain and elevated troponin. What is the most likely cause? — Acute coronary syndrome; CKD increases cardiovascular risk.",
-  "Which infection is a common cause of CKD in East Africa? — Schistosomiasis and malaria can lead to chronic kidney damage."
+  "What is the diagnostic criterion for CKD? — eGFR <60 mL/min/1.73 m² or markers of kidney damage for ≥3 months.",
+  "How do you stage CKD using eGFR? — Stage 1 ≥90 with damage, 2 = 60‑89, 3a = 45‑59, 3b = 30‑44, 4 = 15‑29, 5 < 15 mL/min/1.73 m².",
+  "Which cause of CKD is most common worldwide? — Diabetic nephropathy.",
+  "What laboratory test helps differentiate anaemia of CKD from iron‑deficiency anaemia? — Low reticulocyte count with normal ferritin and transferrin saturation.",
+  "What imaging finding suggests CKD of non‑obstructive origin? — Small, shrunken kidneys (<9 cm) on ultrasound.",
+  "Why is a loop diuretic preferred for volume overload in CKD? — It remains effective at low GFR and reduces sodium reabsorption in the thick ascending limb.",
+  "What electrolyte disturbance is typical in advanced CKD and how is it managed acutely? — Hyperkalaemia >6 mmol/L; give calcium gluconate, insulin‑glucose, and consider dialysis.",
+  "When is renal replacement therapy indicated in CKD? — Persistent eGFR <15 mL/min/1.73 m² with uremic symptoms, refractory fluid overload, or severe electrolyte imbalance.",
+  "What is the role of vitamin D analogues in CKD? — They suppress secondary hyperparathyroidism by activating the vitamin D receptor.",
+  "Why are ACE inhibitors or ARBs used early in CKD? — They lower intraglomerular pressure, reduce proteinuria, and slow progression.",
+  "What clinical sign indicates fluid accumulation in CKD? — Shifting dullness: fluid moves to dependent flank, making that flank dull and the upper flank resonant.",
+  "Why should metformin be avoided when eGFR falls below 30 mL/min/1.73 m²? — Accumulation increases risk of lactic acidosis."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 55‑year‑old man with type 2 diabetes presents with fatigue, hemoglobin 10 g/dL, MCV 88 fL, reticulocyte count 0.5 %. Serum creatinine 2.2 mg/dL, eGFR 35 mL/min/1.73 m². Which mechanism best explains his anaemia?",
+   "o": [
+    "Iron deficiency from chronic blood loss",
+    "Bone‑marrow infiltration by diabetes",
+    "Reduced erythropoietin production by diseased kidneys",
+    "Vitamin B12 malabsorption due to metformin",
+    "Hemolysis from uremic toxins"
+   ],
+   "a": 2,
+   "e": "CKD reduces renal erythropoietin synthesis, causing normocytic, low‑retic anaemia. Iron deficiency would show microcytosis; B12 deficiency macrocytosis; marrow infiltration is rare; hemolysis is not typical."
+  },
+  {
+   "q": "A 68‑year‑old woman with hypertension and CKD stage 4 has serum calcium 8.2 mg/dL, phosphate 5.8 mg/dL, PTH 750 pg/mL. Which finding is most consistent with secondary hyperparathyroidism?",
+   "o": [
+    "Elevated 1,25‑dihydroxyvitamin D",
+    "Low urinary phosphate excretion",
+    "High bone‑specific alkaline phosphatase",
+    "Decreased fibroblast growth factor‑23",
+    "Increased renal calcium reabsorption"
+   ],
+   "a": 2,
+   "e": "CKD impairs phosphate excretion and vitamin D activation, stimulating PTH and causing high bone turnover, reflected by raised bone‑specific alkaline phosphatase. 1,25‑D is low; urinary phosphate excretion is reduced; FGF‑23 is often high but not the primary marker; calcium reabsorption is not increased."
+  },
+  {
+   "q": "A patient with CKD stage 3 has a kidney ultrasound showing both kidneys 8 cm in length, smooth cortex, and no cysts. Which underlying aetiology is most likely?",
+   "o": [
+    "Polycystic kidney disease",
+    "Obstructive uropathy",
+    "Diabetic nephropathy",
+    "Chronic glomerulonephritis",
+    "Hypertensive nephrosclerosis"
+   ],
+   "a": 4,
+   "e": "Hypertensive nephrosclerosis typically produces small, shrunken kidneys with preserved cortical echogenicity. PKD shows enlarged kidneys with cysts; obstruction may cause hydronephrosis; diabetic kidneys are often normal‑size or enlarged; chronic glomerulonephritis can cause scarring but not classic size reduction."
+  },
+  {
+   "q": "In a low‑resource hospital, which test is the most practical initial method to estimate GFR in a patient with suspected CKD?",
+   "o": [
+    "24‑hour creatinine clearance",
+    "Serum cystatin C level",
+    "Inulin clearance",
+    "eGFR using creatinine‑based equation",
+    "Radioisotope renal scan"
+   ],
+   "a": 3,
+   "e": "Creatinine‑based eGFR equations require only serum creatinine, age, sex, and race, making them feasible where advanced labs are unavailable. 24‑hour clearance is cumbersome; cystatin C, inulin, and radionuclide studies are rarely available."
+  },
+  {
+   "q": "A 45‑year‑old man with CKD stage 5 presents with pruritus, dry skin, and serum calcium 9.0 mg/dL, phosphate 6.5 mg/dL. Which intervention directly addresses the phosphate excess?",
+   "o": [
+    "Calcium carbonate supplementation",
+    "Low‑phosphate diet alone",
+    "Sevelamer carbonate therapy",
+    "High‑dose vitamin D analogues",
+    "Parathyroidectomy"
+   ],
+   "a": 2,
+   "e": "Sevelamer carbonate binds dietary phosphate in the gut without adding calcium, suitable for CKD patients with hyperphosphataemia. Calcium carbonate adds calcium; diet alone is insufficient; vitamin D raises calcium; parathyroidectomy treats refractory hyperparathyroidism, not primary phosphate control."
+  },
+  {
+   "q": "A 60‑year‑old woman with CKD stage 3 has a blood pressure of 158/92 mmHg despite ACE‑inhibitor therapy. Which additional medication is recommended to slow CKD progression?",
+   "o": [
+    "Amlodipine",
+    "Furosemide",
+    "Hydrochlorothiazide",
+    "Spironolactone",
+    "Beta‑blocker"
+   ],
+   "a": 0,
+   "e": "Calcium‑channel blockers such as amlodipine effectively lower BP and are safe in CKD, providing additional renoprotective benefit. Loop diuretics manage volume but do not improve BP control alone; thiazides lose efficacy when eGFR <30; spironolactone risks hyperkalaemia; beta‑blockers do not specifically slow CKD progression."
+  },
+  {
+   "q": "A 58‑year‑old man with diabetic nephropathy presents with haemoglobin 9 g/dL, normocytic blood film and reticulocyte count 0.5%. His eGFR is 28 mL/min/1.73 m². What is the most appropriate next step?",
+   "o": [
+    "Start oral iron supplementation",
+    "Begin erythropoiesis‑stimulating agent therapy",
+    "Transfuse two units of packed red cells",
+    "Refer for renal transplant evaluation",
+    "Order bone marrow biopsy"
+   ],
+   "a": 1,
+   "e": "Erythropoiesis‑stimulating agents are indicated for CKD‑related anaemia when Hb <10 g/dL and eGFR <30. Iron is given only if deficiency is present; transfusion is reserved for symptomatic severe anaemia; transplant referral is not first step; bone marrow biopsy is unnecessary."
+  },
+  {
+   "q": "A 45‑year‑old woman with stage 4 CKD (eGFR 22 mL/min/1.73 m²) has serum phosphate 6.2 mg/dL, calcium 8.2 mg/dL, PTH 650 pg/mL. Which intervention best addresses secondary hyperparathyroidism?",
+   "o": [
+    "High‑dose calcium carbonate",
+    "Low‑phosphate diet alone",
+    "Calcitriol supplementation",
+    "Sevelamer carbonate plus low‑phosphate diet",
+    "Parathyroidectomy"
+   ],
+   "a": 3,
+   "e": "Sevelamer binds phosphate without adding calcium, reducing phosphate load and PTH stimulus; calcitriol can worsen hyperphosphataemia; calcium carbonate may increase calcium load; diet alone is insufficient; surgery is reserved for refractory disease."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with CKD stage 5 presents with pericardial friction rub and hypotension. Which electrolyte abnormality is most likely responsible?",
+   "o": [
+    "Hyperkalemia",
+    "Hyponatraemia",
+    "Hypermagnesemia",
+    "Hypocalcaemia",
+    "Hyperphosphataemia"
+   ],
+   "a": 3,
+   "e": "Severe hypocalcaemia can cause uremic pericarditis with a friction rub and hypotension. Hyperkalemia causes arrhythmias, not pericardial signs; other electrolytes are less directly linked."
+  },
+  {
+   "q": "A 30‑year‑old man with autosomal dominant polycystic kidney disease has an eGFR of 55 mL/min/1.73 m². Which statement about his renal imaging is correct?",
+   "o": [
+    "Kidneys are typically shrunken below 9 cm",
+    "Kidneys are usually enlarged with multiple cysts",
+    "Ultrasound shows normal size kidneys",
+    "CT scan is required for diagnosis",
+    "Kidneys are always bilateral and symmetric"
+   ],
+   "a": 1,
+   "e": "In ADPKD kidneys are usually enlarged with numerous cysts; shrunken kidneys occur in advanced CKD of other etiologies. Ultrasound can demonstrate cystic kidneys; CT is not mandatory for routine monitoring."
+  },
+  {
+   "q": "A 70‑year‑old woman with CKD stage 3b (eGFR 38 mL/min/1.73 m²) is started on an ACE inhibitor for hypertension. Which monitoring parameter is essential after 2 weeks?",
+   "o": [
+    "Serum potassium",
+    "Serum sodium",
+    "Serum magnesium",
+    "Serum uric acid",
+    "Serum albumin"
+   ],
+   "a": 0,
+   "e": "ACE inhibitors can cause hyperkalaemia, especially in CKD; potassium should be checked within 1–2 weeks. Sodium, magnesium, uric acid and albumin are not primary concerns for this drug."
+  },
+  {
+   "q": "A 65‑year‑old man on haemodialysis complains of bone pain and pruritus. Labs show calcium 7.8 mg/dL, phosphate 7.0 mg/dL, PTH 900 pg/mL. Which therapy is most appropriate?",
+   "o": [
+    "High‑dose vitamin D3",
+    "Low‑dose calcitriol plus phosphate binder",
+    "Dialysis frequency increase only",
+    "Parathyroidectomy",
+    "Calcium‑based phosphate binder alone"
+   ],
+   "a": 1,
+   "e": "Calcitriol corrects vitamin D deficiency while a non‑calcium phosphate binder reduces phosphate load, addressing renal osteodystrophy and pruritus. High‑dose vitamin D can raise calcium excessively; surgery is for refractory disease; calcium binders worsen hypercalcaemia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the two most common causes of chronic kidney disease and how do they lead to nephron loss?",
+   "marks": 5,
+   "answer": "Diabetic nephropathy causes hyperglycaemia‑induced glomerular basement membrane thickening, mesangial expansion and podocyte loss, reducing filtration surface. Hypertensive nephropathy produces arteriolar narrowing and ischemic injury, leading to glomerulosclerosis. Both mechanisms cause progressive nephron loss and compensatory hyperfiltration in remaining nephrons."
+  },
+  {
+   "q": "A patient with CKD stage 4 presents with normocytic anaemia. Explain the pathophysiology and the next diagnostic step.",
+   "marks": 5,
+   "answer": "Reduced renal mass lowers erythropoietin production, causing normocytic, low‑reticulocyte anaemia. The next step is to measure serum creatinine, calculate eGFR and confirm chronicity, then assess iron studies before considering erythropoiesis‑stimulating agents."
+  },
+  {
+   "q": "List three biochemical abnormalities typical of secondary hyperparathyroidism in CKD and their clinical consequences.",
+   "marks": 5,
+   "answer": "Low 1,25‑dihydroxyvitamin D, low serum calcium and elevated phosphate lead to increased parathyroid hormone. Consequences include renal osteodystrophy, vascular calcification and pruritus."
+  },
+  {
+   "q": "How does ultrasound help differentiate chronic kidney disease from acute kidney injury?",
+   "marks": 5,
+   "answer": "In CKD kidneys are usually small (<9 cm) and echogenic with loss of corticomedullary differentiation. Acute injury shows normal size, may have increased cortical thickness and less echogenicity."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the comprehensive management of chronic kidney disease, covering causes, pathophysiology, clinical features, investigations, treatment and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Diabetic nephropathy is the leading cause, followed by hypertensive nephropathy. Other important etiologies include chronic glomerulonephritis, autosomal dominant polycystic kidney disease and obstructive uropathy. **Pathophysiology (4 marks)** Loss of nephrons triggers hyperfiltration in remaining units, raising intraglomerular pressure. Persistent hyperfiltration causes segmental sclerosis, further nephron loss and a self‑propagating cycle. Reduced renal mass diminishes erythropoietin, vitamin D activation and phosphate excretion. **Clinical Features (4 marks)** Patients may be asymptomatic early. Later they develop fatigue (anaemia), bone pain (secondary hyperparathyroidism), nocturnal polyuria, peripheral oedema and hypertension. Physical exam may reveal small, shrunken kidneys on palpation or ultrasound. **Investigations (4 marks)** Calculate eGFR using serum creatinine and the CKD‑EPI equation; confirm chronicity >3 months. Urine albumin‑to‑creatinine ratio identifies proteinuria. Serum calcium, phosphate, PTH and 25‑hydroxyvitamin D assess mineral bone disorder. Full blood count detects normocytic anaemia. Renal ultrasound evaluates size and cystic disease. **Management (4 marks)** Control blood pressure (target ≤130/80 mmHg) using ACE inhibitors or ARBs. Optimise glycaemic control (HbA1c ≈ 7%). Treat anaemia with iron repletion and erythropoiesis‑stimulating agents when haemoglobin <10 g/dL. Manage mineral bone disorder with phosphate binders, active vitamin D analogues and calcimimetics. Dietary sodium restriction, protein moderation (0.8 g/kg/day) and avoidance of nephrotoxins are essential. Prepare for renal replacement therapy when eGFR <15 mL/min/1.73 m² or complications become refractory. **Complications (4 marks)** Anaemia, secondary hyperparathyroidism, cardiovascular disease, electrolyte disturbances (hyperkalaemia, metabolic acidosis) and increased infection risk. Early identification and targeted therapy reduce morbidity and delay progression to end‑stage renal disease."
+  }
+ ],
+ "related": [
+  "Diabetic nephropathy",
+  "Hypertensive nephrosclerosis",
+  "Renal osteodystrophy",
+  "Hyperkalaemia management",
+  "Erythropoiesis‑stimulating agents",
+  "Renal replacement therapy options",
+  "Secondary hyperparathyroidism in CKD",
+  "Urinalysis interpretation in CKD"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-12-01",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-20b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 0
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

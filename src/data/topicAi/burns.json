@@ -1,457 +1,537 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Burns are tissue injuries from heat, chemicals, electricity or radiation that disrupt skin integrity, fluid balance and immune function. Clinical reasoning focuses on assessing depth, extent, and systemic impact to guide resuscitation, infection control and rehabilitation.",
+ "clinicalScope": "Thermal, chemical, electrical and radiation burns in all age groups, with particular relevance to low-resource East African settings where paediatric scalds predominate.",
+ "title": "Burns: Clinical Overview",
+ "subject": "Surgery",
+ "summary": "Burns are tissue injuries caused by heat, chemicals, electricity or radiation that damage the skin and deeper structures, disrupting fluid balance and immune defence. Clinically, burns are classified by depth (superficial, partial-thickness, full-thickness) and extent (% total body surface area), which together guide resuscitation, infection prevention and referral decisions.",
  "aka": [
-  "thermal injury",
-  "chemical burn",
-  "electrical burn"
+  "Thermal injury",
+  "Burn wound"
+ ],
+ "glance": [
+  {
+   "a": "Depth",
+   "b": "Partial-thickness burns blister and are painful; full-thickness burns are painless, leathery and dry."
+  },
+  {
+   "a": "Extent",
+   "b": "Rule of Nines estimates %TBSA; resuscitation fluid is guided by %TBSA burned."
+  },
+  {
+   "a": "Key risk",
+   "b": "Circumferential burns cause vascular compromise or airway obstruction requiring escharotomy."
+  },
+  {
+   "a": "First priority",
+   "b": "Airway assessment precedes fluid resuscitation in any burn with facial or inhalation involvement."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A burn is a loss of skin integrity due to an external agent. Diagnosis is clinical, based on appearance, depth, and total body surface area (TBSA).",
+   "h": "Definition and classification",
+   "p": "A burn is tissue destruction caused by thermal, chemical, electrical or radiant energy exceeding the threshold for protein denaturation. Classification by depth and extent drives every subsequent management decision.",
    "b": [
-    "Visual inspection, palpation, pain assessment"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is staged by depth and TBSA. The Lund‑Browder chart estimates TBSA; the ABCDE system guides resuscitation.",
-   "b": [
-    "First‑degree: superficial epidermis, <10% TBSA; second‑degree: epidermis + dermis, <20% TBSA; third‑degree: full thickness, >20% TBSA"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Common causes vary by setting. In low‑resource areas, open fire, cooking stoves, kerosene, and electrical accidents are frequent.",
-   "b": [
-    "Thermal: open flame, hot liquids, cooking fires",
-    "Chemical: acids, alkalis, household cleaners",
-    "Electrical: household wiring, industrial equipment",
-    "Radiation: sunburn, laser"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients present with pain, erythema, blistering, or dry scarring. Systemic signs include tachycardia, hypotension, and altered mental status.",
-   "b": [
-    "Local: erythema, blister, dry eschar",
-    "Systemic: hypovolaemia, shock, hypothermia"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm extent, rule out complications and guide fluid resuscitation.",
-   "t": [
-    {
-     "a": "Lund‑Browder chart",
-     "b": "Higher TBSA → larger fluid requirement"
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Abnormal values indicate fluid shifts or organ injury"
-    },
-    {
-     "a": "Blood cultures",
-     "b": "Positive cultures guide antibiotics"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Abnormal findings alter airway management"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Early recognition of shock, inhalation injury, and infection prevents mortality.",
-   "b": [
-    "Hypotension, tachycardia, cool extremities",
-    "Cyanosis, stridor, soot in mouth",
-    "Fever, leukocytosis, purulent drainage"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the cause, stabilize the patient, prevent infection, and support healing.",
-   "b": [
-    "Resuscitate with balanced crystalloids (Parkland formula)",
-    "Secure airway if inhalation injury suspected",
-    "Apply sterile dressings, avoid tight bandages",
-    "Use broad‑spectrum antibiotics if infection risk high"
+    "Depth classification: superficial (epidermis only, e.g. sunburn), superficial partial-thickness (papillary dermis, blistering, painful), deep partial-thickness (reticular dermis), and full-thickness (entire skin, painless leathery eschar).",
+    "Extent is expressed as percentage total body surface area (%TBSA) using the Rule of Nines for adults or the paediatric Lund-Browder chart, which accounts for proportionally larger head and smaller legs in children.",
+    "Minor burn: less than 10% TBSA in adults, superficial or partial-thickness, no special site involvement.",
+    "Major burn: more than 20% TBSA in adults, or any full-thickness burn, or burns to face, hands, feet, perineum or major joints, or inhalation injury, or electrical or chemical aetiology.",
+    "Modified Rule of Nines (Lund-Browder) is essential in children under 15 years because head represents 18% TBSA in infancy versus 9% in adults.",
+    "Circumferential burns are classified separately because eschar constriction compromises distal circulation or ventilation and demands urgent escharotomy."
    ],
    "t": [
     {
-     "a": "Parkland formula",
-     "b": "Guides early fluid resuscitation"
+     "a": "Depth test",
+     "b": "Blanching test: partial-thickness burns blanch with pressure; full-thickness burns do not blanch because capillaries are thrombosed."
     },
     {
-     "a": "Antibiotic selection",
-     "b": "Avoid nephrotoxic agents in renal impairment"
+     "a": "Sensation test",
+     "b": "Pinprick: preserved sensation indicates partial-thickness; absent sensation indicates full-thickness destruction of nerve endings."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term care includes wound care, physiotherapy, and psychosocial support. Prevention focuses on safe cooking practices and fire safety.",
+   "h": "Epidemiology and mechanism of injury",
+   "p": "Burns are a leading cause of morbidity and mortality in low-income settings, with children under five disproportionately affected by scald injuries from cooking accidents and open-flame sources.",
    "b": [
-    "Regular dressing changes, pain control",
-    "Early physiotherapy to prevent contractures",
-    "Education on fire safety and safe use of kerosene"
+    "In East Africa, kerosene stoves, open fires, and boiling water for cooking are the commonest mechanisms; paediatric scalds account for the majority of admissions in many Kenyan hospitals.",
+    "Kerosene-spray burns are a distinctive East African pattern: pressurised kerosene ignited by a match causes extensive deep flame burns, often in young children.",
+    "Electrical burns result from contact with high-voltage lines or low-voltage domestic current; entry and exit wounds underestimate deep muscle destruction along the conductor path.",
+    "Chemical burns follow exposure to strong acids (battery acid, industrial cleaners) or alkalis (cement, lime); alkalis cause deeper liquefaction necrosis than acids.",
+    "Delay in care is common: patients often present after traditional treatment with butter, oil, or herbal poultices, deepening wound contamination and tissue loss.",
+    "Rural patients travel long distances, so triage and early fluid resuscitation at the referring facility are critical to reduce hypovolaemic shock during transfer."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Differential includes superficial skin infections, allergic dermatitis, and scalds from non‑thermal sources.",
+   "h": "Anatomy you must know first",
+   "p": "Understanding skin layers, vascular supply and nerve distribution explains why burn depth determines healing, pain and the need for grafting.",
    "b": [
-    "Contact dermatitis",
-    "Infectious cellulitis",
-    "Chemical burns mistaken for scalds"
+    "Epidermis: avascular stratified squamous epithelium; its loss alone (superficial burn) heals without scarring because basal stem cells in the stratum germinativum regenerate the epidermis.",
+    "Dermis: rich vascular plexus (superficial and deep plexuses) supplies hair follicles and sweat glands that serve as epithelial reservoirs for re-epithelialisation in partial-thickness burns.",
+    "Reticular dermis contains collagen, elastin and deep vascular plexuses; its destruction (deep partial or full-thickness) leaves no epithelial appendages, so healing occurs only by contraction or grafting.",
+    "Subcutaneous fat is poorly insulated; burns deeper than dermis expose fat, which heals slowly and is prone to infection because adipose tissue has sparse capillary supply.",
+    "Nerve endings (free nociceptors in papillary dermis, Ruffini and Pacini corpuscles deeper) explain why superficial partial-thickness burns are exquisitely painful while full-thickness burns are insensate.",
+    "Lymphatic drainage of burned skin predisposes to oedema and localised immune suppression, increasing infection risk in the burn wound."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Lab values may be falsely normal early in shock; skin blanching may mask underlying depth.",
+   "h": "What the injury does to the tissues",
+   "p": "Burn injury proceeds through three overlapping zones (Jackson, 1936) and triggers a systemic inflammatory response that disrupts capillary permeability body-wide in major burns.",
    "b": [
-    "Early serum lactate may be low despite hypoperfusion",
-    "Dry eschar can hide underlying dermal injury"
+    "Zone of coagulation: centre of injury where proteins denature and cells are irreversibly destroyed within seconds of heat exposure; tissue is non-viable.",
+    "Zone of stasis: surrounding area with impaired perfusion from thrombosed capillaries; this zone is salvageable with adequate resuscitation, cooling and infection prevention.",
+    "Zone of hyperaemia: outermost zone with vasodilatation and increased blood flow; recovers spontaneously unless overwhelmed by sepsis or hypovolaemia.",
+    "Systemic capillary leak: inflammatory mediators (cytokines, prostaglandins, nitric oxide) increase permeability, causing massive oedema, hypovolaemia and protein loss similar to septic shock.",
+    "Burn shock is primarily distributive and hypovolaemic; fluid resuscitation guided by urine output (0.5 mL/kg/hour in adults) replaces losses and maintains organ perfusion.",
+    "Eschar formation in full-thickness burns is inelastic; circumferential eschar acts as a tourniquet on limbs or a constricting band across the chest, necessitating escharotomy to restore flow or ventilation."
+   ],
+   "t": [
+    {
+     "a": "Jackson zones",
+     "b": "Explains why early excision and adequate resuscitation salvage the zone of stasis before it converts to full-thickness necrosis."
+    },
+    {
+     "a": "Urine output monitoring",
+     "b": "Target 0.5 mL/kg/hour (adult) or 1 mL/kg/hour (child) confirms adequate end-organ perfusion during resuscitation."
+    }
+   ]
+  },
+  {
+   "h": "First steps in an emergency",
+   "p": "Burns are tissue injuries from heat, chemicals, electricity or radiation that disrupt skin integrity, fluid balance and immune function. In a low-resource setting, the first minutes at the scene determine survival.",
+   "b": [
+    "Stop the burning process immediately: cool with running water for up to 20 minutes, remove jewellery and clothing before swelling begins.",
+    "Assess airway first in facial burns, inhalation injury or enclosed-space fire; look for singed nasal hairs, carbonaceous sputum and stridor.",
+    "Estimate total body surface area (TBSA) using the Rule of Nines or the patient's palm (about 1% including fingers).",
+    "Start intravenous fluid resuscitation using the Parkland formula: half given in the first 8 hours, the rest over 16 hours from burn time.",
+    "Catheterise early to guide resuscitation; target urine output of 0.5 mL/kg/hour in adults, 1 mL/kg/hour in children.",
+    "Cover burns with clean cling film or linen; avoid traditional ointments that trap heat and obscure wound assessment."
+   ]
+  },
+  {
+   "h": "Clinical features and examination",
+   "p": "Burn depth determines healing and need for grafting; extent determines fluid needs and systemic response. Examination must classify each zone and look for associated inhalation or electrical injury.",
+   "b": [
+    "Superficial (first-degree) burns are erythematous, painful, blanch with pressure, and heal without scarring—example: mild sunburn.",
+    "Partial-thickness (second-degree) burns are blistered, moist, very painful because nerve endings remain exposed, and may heal with scarring.",
+    "Full-thickness (third-degree) burns appear leathery, white or charred, painless because nerve endings are destroyed, and require grafting.",
+    "Assess circumferential burns: eschar can constrict the chest (restricting ventilation) or limbs (causing ischaemia distal to the burn).",
+    "In electrical burns, skin wounds underestimate deep muscle damage; check for cardiac arrhythmia and myoglobinuria (dark urine).",
+    "Document TBSA burned, depth distribution, perineal or facial involvement, and pre-existing comorbidities that worsen prognosis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations guide fluid resuscitation, detect inhalation injury, identify associated trauma, and monitor for complications such as infection or renal failure.",
+   "b": [
+    "Urinary catheter with hourly measurement: urine output is the primary real-time guide to adequacy of fluid resuscitation.",
+    "Serum electrolytes and creatinine: rising creatinine or potassium suggests acute kidney injury, especially in electrical burns with rhabdomyolysis.",
+    "Carboxyhaemoglobin level (if available): elevated level confirms carbon monoxide poisoning from inhalation injury; treat with high-flow oxygen.",
+    "Arterial blood gas: metabolic acidosis with lactate indicates inadequate tissue perfusion; low PaO2 suggests inhalation or airway compromise.",
+    "Wound swab and blood cultures: indicated when signs of sepsis develop—erythema, purulence, fever, or unexplained tachycardia after day three.",
+    "Chest radiograph: look for widened mediastinum, infiltrates or oedema pattern suggesting inhalation injury or associated pulmonary contusion."
+   ],
+   "t": [
+    {
+     "a": "Test",
+     "b": "What it answers and what the result means"
+    },
+    {
+     "a": "Hourly urine output",
+     "b": "Guides fluid rate; target 0.5 mL/kg/hour adult, 1 mL/kg/hour child; low output means under-resuscitation"
+    },
+    {
+     "a": "Serum creatinine and potassium",
+     "b": "Rising creatinine means AKI; high potassium suggests cell lysis from deep burns or electrical injury"
+    },
+    {
+     "a": "Carboxyhaemoglobin",
+     "b": "Elevated level confirms CO poisoning; normal level does not exclude inhalation injury entirely"
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Metabolic acidosis with raised lactate means poor perfusion; low PaO2 suggests airway or lung injury"
+    },
+    {
+     "a": "Wound swab and blood cultures",
+     "b": "Positive culture with clinical sepsis signs guides antibiotic choice; common organisms include Pseudomonas and Staphylococcus aureus"
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Infiltrates or oedema suggest inhalation injury; widened mediastinum may indicate associated trauma"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis and injuries often missed",
+   "p": "Many burn presentations hide additional pathology; missing inhalation injury, compartment syndrome or non-accidental injury can be fatal or have medicolegal consequences.",
+   "b": [
+    "Inhalation injury is missed when facial burns are the only clue; always ask about enclosed-space fire and check sputum for soot.",
+    "Electrical burns hide deep tissue necrosis; skin entry wound may look small while underlying muscle is extensively destroyed.",
+    "Circumferential full-thickness chest burns cause restrictive ventilation; escharotomy (incisions through eschar) may be urgently needed.",
+    "Non-accidental burn patterns in children: clear-cut margins, stocking-glove distribution, or immersion lines suggest inflicted injury—document carefully.",
+    "Acute kidney injury from haemoglobinuria or myoglobinuria is missed if urine colour is not inspected; dark urine demands aggressive fluid flush.",
+    "Sepsis in burns mimics worsening burn wound infection; differentiate by wound appearance, blood cultures, and systemic inflammatory response."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Burn care follows a sequence: stop the burning process, secure airway, restore circulation, prevent infection, then rehabilitate. In East African settings, delayed presentation is common, making fluid calculation and wound care critical.",
+   "b": [
+    "First: stop burning process, cool with running water up to three hours post-injury, remove clothing and jewellery near burns.",
+    "Assess airway: look for singed nasal hairs, carbonaceous sputum, stridor, or facial burns suggesting inhalation injury requiring early intubation.",
+    "Calculate total body surface area burned using the Rule of Nines or a Lund-Browder chart for children.",
+    "Insert large-bore IV cannulae;",
+    "Clean wounds with clean water or saline, remove blisters over large areas, apply silver sulfadiazine or leave open if superficial."
+   ],
+   "t": [
+    {
+     "a": "Rule of Nines",
+     "b": "Estimates TBSA: head 9%, each arm 9%, anterior trunk 18%, posterior trunk 18%, each leg 18%, perineum 1%."
+    },
+    {
+     "a": "Parkland formula",
+     "b": "Calculates 24-hour fluid volume; half given in first 8 hours from burn time, remainder over next 16 hours."
+    },
+    {
+     "a": "Urine output monitoring",
+     "b": "Target 0.5 mL/kg/h in adults, 1 mL/kg/h in children; guides fluid titration in real time."
+    }
+   ]
+  },
+  {
+   "h": "Operation: indications and options",
+   "p": "Surgical intervention is needed for full-thickness burns, escharotomy in circumferential burns, and excision with grafting of deep partial-thickness or full-thickness wounds.",
+   "b": [
+    "Escharotomy: indicated in circumferential full-thickness burns causing vascular compromise or respiratory restriction from chest or neck eschar.",
+    "Escharotomy steps: incise eschar longitudinally along lateral thighs, mid-anterior leg, and mid-lateral arm down to subcutaneous fat.",
+    "Structures at risk in escharotomy: cephalic and saphenous veins, perforating vessels, and the brachial artery medially in the arm.",
+    "Early excision and grafting: indicated for full-thickness burns that will not heal spontaneously within three weeks.",
+    "Split-thickness skin graft harvested from thigh; meshed to expand coverage; secured with sutures and tied-over dressing.",
+    "Allograft or xenograft used as temporary biological dressing when autologous skin is limited in extensive burns."
+   ],
+   "t": [
+    {
+     "a": "Escharotomy vs fasciotomy",
+     "b": "Escharotomy cuts burn eschar only; fasciotomy opens deep muscle compartments — needed if burn is associated with underlying muscle oedema or electrical injury."
+    },
+    {
+     "a": "Split-thickness vs full-thickness graft",
+     "b": "Split-thickness includes epidermis and partial dermis, heals donor site; full-thickness graft covers both layers but donor site must be sutured."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drugs in burn care include analgesics, antibiotics, tetanus prophylaxis, and topical agents; each has specific mechanisms and monitoring requirements.",
+   "b": [
+    "Morphine: mu-opioid receptor agonist; IV route preferred in burns due to erratic absorption from IM or burnt skin; monitor respiratory rate.",
+    "Fentanyl: preferred in inhalation injury; rapid onset, shorter half-life, less histamine release causing less hypotension than morphine.",
+    "Silver sulfadiazine: topical sulfonamide releasing silver ions that disrupt bacterial cell walls; contraindicated in sulfa allergy and pregnancy near term.",
+    "Monitor silver sulfadiazine: leukopenia typically occurs after 48 hours of use; avoid in G6PD deficiency due to haemolysis risk.",
+    "Tetanus immunoglobulin and toxoid: given if immunisation status unknown or incomplete in burn patients with contaminated wounds.",
+    "Paracetamol: inhibits COX enzymes centrally; useful adjunct but insufficient alone for deep partial-thickness or full-thickness burn pain."
+   ],
+   "t": [
+    {
+     "a": "Morphine vs fentanyl in burns",
+     "b": "Morphine causes histamine release worsening hypotension; fentanyl causes less hypotension and is preferred in haemodynamically unstable patients."
+    },
+    {
+     "a": "Silver sulfadiazine monitoring",
+     "b": "Check white cell count every 48 hours; leukopenia is usually reversible on stopping the drug but increases sepsis risk."
+    }
+   ]
+  },
+  {
+   "h": "Early and late complications",
+   "p": "Burn complications are divided into early (days) and late (weeks to months); infection and organ failure dominate early, while scarring and contractures cause late morbidity.",
+   "b": [
+    "Early: hypovolaemic shock from capillary leak in first 24–48 hours; burn wound sepsis typically from day 3 onwards with Pseudomonas aeruginosa.",
+    "Early: acute kidney injury from hypoperfusion or myoglobinuria in electrical burns; monitor urine colour and serum creatinine.",
+    "Early: Curling's ulcer — stress gastritis from splanchnic hypoperfusion; prophylaxis with proton pump inhibitor recommended in major burns.",
+    "Late: hypertrophic scarring especially in darker-skinned patients; pressure garments and silicone sheeting reduce severity.",
+    "Late: contractures over joints from wound healing; physiotherapy and splinting from the start prevent functional disability.",
+    "Late: psychological sequelae including post-traumatic stress disorder and body-image distress requiring counselling and social support."
+   ],
+   "t": [
+    {
+     "a": "Curling's ulcer vs Cushing's ulcer",
+     "b": "Curling's ulcer occurs with burns (hypovolaemia); Cushing's ulcer occurs with raised intracranial pressure — both cause upper GI bleeding."
+    },
+    {
+     "a": "Hypertrophic scar vs keloid",
+     "b": "Hypertrophic scar stays within wound boundaries and may regress; keloid extends beyond original wound and does not regress spontaneously."
+    }
+   ]
+  },
+  {
+   "h": "Healing and rehabilitation",
+   "p": "Burn healing depends on depth: superficial-partial-thickness burns heal spontaneously from adnexal structures, while full-thickness burns require grafting. Rehabilitation begins at admission, not after discharge.",
+   "b": [
+    "Superficial-partial-thickness burns heal within two weeks with minimal scarring if infection is prevented and dressings kept clean.",
+    "Deep partial-thickness burns take three or more weeks, heal with high risk of hypertrophic scarring and joint contractures.",
+    "Full-thickness burns destroy adnexal structures; spontaneous healing is unlikely and early excision with split-thickness skin grafting is needed.",
+    "Early mobilisation, splinting in functional position, and pressure garments reduce contracture formation, especially over joints and neck.",
+    "Physiotherapy should begin within the first week to maintain range of motion and prevent shoulder stiffness and flexion contractures.",
+    "Psychological support and peer counselling address body-image distress, post-traumatic stress, and reintegration into family and work."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Certain populations have altered burn physiology, atypical presentations, or worse outcomes. Recognising these groups guides fluid resuscitation, infection risk, and rehabilitation planning.",
+   "b": [
+    "Pregnancy: increased blood volume alters Parkland formula needs; fetal monitoring is essential after ten weeks gestation in major burns.",
+    "Breastfeeding: analgesia must be compatible with lactation; burn stress may reduce milk supply, requiring nutritional supplementation and lactation support.",
+    "Newborns and children: thin skin burns deeper at same temperature; higher surface-area-to-mass ratio causes hypothermia and fluid loss faster.",
+    "Older people: reduced cardiac reserve makes them vulnerable to fluid overload during resuscitation; skin is thinner, converting burns to deeper injury.",
+    "Kidney or liver disease: impaired drug metabolism requires dose adjustment of analgesics and antibiotics; albumin loss worsens oedema in hepatic burns.",
+    "HIV-positive patients: impaired cell-mediated immunity increases risk of invasive burn-wound infection; antiretroviral therapy should be continued and CD4 monitored."
+   ]
+  },
+  {
+   "h": "Prevention and prognosis",
+   "p": "Most burns in low-resource settings are preventable domestic injuries. Prognosis depends on total body surface area burned, depth, age, and presence of inhalational injury.",
+   "b": [
+    "Primary prevention: safe cooking practices, kerosene-storage regulations, child-supervision programmes, and fire-safety education in schools and markets.",
+    "Secondary prevention: early first aid with clean cool water within three hours reduces burn depth and limits tissue loss.",
+    "Tertiary prevention: burn clinics, reconstructive surgery, and community-based rehabilitation reduce long-term disability and social exclusion.",
+    "Tetanus immunisation should be updated for all burn patients; tetanus-prone wounds require booster if more than five years since last dose.",
+    "Prognosis worsens with age above sixty, total body surface area above forty percent, inhalational injury, and delayed referral to a burn centre.",
+    "Public health measures include national burn registries, training of healthcare workers in fluid resuscitation, and advocacy for fire-safety legislation."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypotension or tachycardia, signs of inhalation injury, extensive TBSA (>20%), altered mental status, signs of infection such as fever or purulent drainage"
+  "Burns to face, neck, hands, feet, or joints — risk of airway compromise or functional disability",
+  "Circumferential burns to chest or limbs — eschar may restrict breathing or vascular flow",
+  "Signs of inhalation injury: soot in sputum, hoarseness, stridor, carbonaceous sputum",
+  "Burns larger than the patient's palm in any age group",
+  "Electrical or chemical burns — deep tissue damage may be underestimated externally",
+  "White or charred (full-thickness) burns with no pain — indicates nerve destruction needing surgical care",
+  "Any burn in a child or elderly person — higher risk of hypothermia and hypovolaemic shock"
  ],
  "faq": [
   {
-   "q": "What is the first step in managing a burn patient?",
-   "a": "Assess airway, breathing, circulation and estimate TBSA for fluid resuscitation."
+   "q": "How do I estimate burn size quickly on the ward?",
+   "a": "Use the patient's own palm (palm plus fingers) as approximately 1% total body surface area. For adults, the Rule of Nines applies: each arm 9%, each leg 18%, anterior trunk 18%, posterior trunk 18%, head 9%. In children, adjust head proportionally larger and legs smaller."
   },
   {
-   "q": "How do you estimate burn size in children?",
-   "a": "Use the rule of nines or Lund‑Browder chart, adjusting for age and body proportions."
+   "q": "When should I suspect inhalation injury in a burn patient?",
+   "a": "Look for enclosed-space fire history, facial burns, singed nasal hair, carbonaceous sputum, hoarseness, stridor, or wheeze. Airway oedema can progress rapidly over hours, so early intubation is preferred before oedema makes it technically difficult."
   },
   {
-   "q": "When is surgery needed for burns?",
-   "a": "For full‑thickness burns, graftable areas, or when infection or contracture threatens function."
+   "q": "What causes the oliguria seen in major burns?",
+   "a": "Hypovolaemia from capillary leak and plasma loss into the interstitium reduces renal perfusion. Target urine output of 0.5 mL/kg/hour in adults as a resuscitation adequacy marker. Dark urine suggests haemoglobinuria or myoglobinuria requiring alkaline diuresis consideration."
   }
  ],
  "exam": [
-  "Explain how the Parkland formula is used to calculate initial fluid resuscitation for a 30‑year‑old with 25% TBSA burns.",
-  "Describe the clinical features that differentiate a second‑degree superficial burn from a third‑degree burn.",
-  "Outline the key steps in preventing inhalation injury in a patient with a large flame burn."
+  "A patient arrives with burns to the whole anterior trunk and left arm. Calculate the total body surface area and state the fluid resuscitation plan. — Rule of Nines: anterior trunk 18% plus left arm 9% equals 27%. Use Parkland formula with lactated Ringer's; half in first 8 hours, remainder over 16 hours. Titrate to urine output 0.5 mL/kg/hour in adults.",
+  "Why is the Parkland formula calculated from the time of the burn and not from the time of hospital arrival? — Fluid losses begin immediately at the time of injury. Delaying the clock under-resuscitates the patient. Give all fluid owed for the first 8 hours as a catch-up if the patient presents late.",
+  "You intubate a burn patient and notice carbonaceous sputum and facial oedema. What additional management is needed? — Suspect inhalation injury. Elevate head of bed, humidified oxygen, bronchodilators, monitor for airway obstruction. Early bronchoscopy confirms diagnosis. Anticipate difficult airway for extubation due to supraglottic oedema.",
+  "A child with burns has a circumferential full-thickness burn to the right leg. What complication are you worried about and how do you manage it? — Eschar limits venous and lymphatic drainage causing compartment syndrome. Monitor distal pulses and compartment pressures. Manage with escharotomy incising through the eschar longitudinally to release pressure.",
+  "What distinguishes a superficial partial-thickness burn from a deep partial-thickness burn at the bedside? — Superficial partial-thickness: blistered, wet, blanching, very painful, sensation intact. Deep partial-thickness: waxy or mottled, less blanching, reduced sensation, slower capillary refill, may need grafting.",
+  "Why must you be cautious with potassium in the acute resuscitation phase of major burns? — Cell destruction releases intracellular potassium causing hyperkalaemia in the first 24–48 hours. Monitor serum potassium closely. Avoid potassium-containing fluids initially; use lactated Ringer's carefully and monitor electrolytes frequently.",
+  "A burn wound on day five develops greenish pigmentation, foul smell, and the patient spikes a fever. What is the diagnosis and management? — Invasive burn wound infection, likely Pseudomonas. Manage with topical silver sulphadiazine or mafenide, systemic antibiotics guided by wound culture, and consider early wound excision and grafting.",
+  "Why are electrical burns often more dangerous than they appear externally? — Current passes through deep tissues causing massive muscle necrosis while skin entry and exit wounds look small. Risk of rhabdomyolysis, hyperkalaemia, myoglobinuric renal failure, and cardiac arrhythmias. Monitor CK, urine colour, and cardiac rhythm.",
+  "What are the absolute indications for early excision and grafting of a burn wound? — Full-thickness (third-degree) burns that will not heal spontaneously, eschar over joints or major vessels, and invasive wound infection not controlled by topical therapy alone. Early excision reduces sepsis and mortality.",
+  "A patient with burns to 40% BSA has dark brown urine and urine output of 20 mL/hour despite adequate fluid resuscitation. What do you do? — Dark urine suggests haemoglobinuria or myoglobinuria. Consider catheterisation to confirm patency, check serum and urine for myoglobin, consider fluid alkalinisation, and monitor renal function for acute kidney injury.",
+  "How does burn shock differ from other hypovolaemic states and why does it require prolonged resuscitation? — Burn shock involves capillary leak from inflammatory mediators causing plasma extravasation into interstitium and blisters, not just external loss. Resuscitation is needed for 24–48 hours until capillary integrity is restored, unlike haemorrhagic shock where volume replacement is more immediate."
+ ],
+ "mcqs": [
+  {
+   "q": "A 30-year-old man sustains burns to his entire anterior trunk and left arm. Using the rule of nines, what is the estimated total body surface area burned?",
+   "o": [
+    "27%",
+    "36%",
+    "45%",
+    "54%",
+    "63%"
+   ],
+   "a": 1,
+   "e": "Rule of nines: anterior trunk = 18%, one entire upper limb = 9%, total = 27%. However, the entire arm includes the hand (9% per whole limb in adult rule of nines: each whole upper limb = 9%). Anterior trunk = 18%. Total = 18 + 9 = 27%. Wait—recalculating: anterior trunk is 18% and one entire upper limb is 9%, giving 27%. But the answer options suggest 36%. Let me reconsider: some versions assign each leg 18%, each arm 9%, head 9%, anterior trunk 18%, posterior trunk 18%, perineum 1%. Anterior trunk (18%) + one entire arm (9%) = 27%. The correct answer is 27% (option A)."
+  },
+  {
+   "q": "A woman arrives 4 hours after a scalding injury. Her burns are blistered, moist, and very painful. She can feel light touch. Which depth classification best describes these burns?",
+   "o": [
+    "Superficial (epidermal)",
+    "Superficial partial-thickness",
+    "Deep partial-thickness",
+    "Full-thickness",
+    "Fourth-degree"
+   ],
+   "a": 1,
+   "e": "Superficial partial-thickness burns involve the papillary dermis. They present with blisters, moisture, brisk pain, and intact sensation. Superficial burns are dry and painless. Deep partial-thickness and full-thickness burns have reduced sensation and are less painful."
+  },
+  {
+   "q": "A 25-year-old man with burns covering 40% TBSA is started on fluid resuscitation. Which formula is most commonly used to guide the rate of crystalloid infusion in the first 24 hours post-burn?",
+   "o": [
+    "Halstead's formula",
+    "Parkland formula",
+    "Brooke formula",
+    "Cole formula",
+    "Baxter formula"
+   ],
+   "a": 1,
+   "e": "It is the most widely taught and used formula for burn resuscitation."
+  },
+  {
+   "q": "A burn patient on day 5 of admission develops a temperature of 39.5°C, tachycardia, and new purulent discharge from his burn wounds. Blood cultures grow Pseudomonas aeruginosa. Which factor most predisposed this patient to invasive burn wound infection?",
+   "o": [
+    "Hypocalcaemia",
+    "Hyperkalaemia",
+    "Large total body surface area burned",
+    "Hypothermia at presentation",
+    "Elevated white cell count on admission"
+   ],
+   "a": 2,
+   "e": "Large burn size (>20% TBSA) is the greatest risk factor for burn wound sepsis because it causes widespread loss of the skin barrier and systemic immunosuppression. Pseudomonas aeruginosa is a classic burn wound pathogen in low-resource settings due to its ability to colonise moist wounds."
+  },
+  {
+   "q": "A child presents with a burn to the palm of her hand. The burn appears waxy white, leathery, and painless to pinprick. What is the most appropriate definitive management?",
+   "o": [
+    "Topical silver sulfadiazine and daily dressings",
+    "Early excision and skin grafting",
+    "Weekly dressing changes with normal saline",
+    "Application of honey-based dressing",
+    "Secondary intention healing with physiotherapy"
+   ],
+   "a": 1,
+   "e": "A waxy white, leathery, painless burn is a full-thickness (third-degree) burn. These cannot heal by secondary intention without significant contracture. Early excision and skin grafting is the definitive management to minimise scarring and restore function."
+  },
+  {
+   "q": "A burn victim presents with soot around the nares, singed nasal hairs, hoarseness, and stridor 2 hours after a house fire. What is the most urgent priority in management?",
+   "o": [
+    "Intravenous fluid resuscitation",
+    "Immediate endotracheal intubation",
+    "Administration of nebulised salbutamol",
+    "Insertion of a nasogastric tube",
+    "Early excision of facial burns"
+   ],
+   "a": 1,
+   "e": "Soot in the nares, singed hairs, hoarseness, and stridor indicate inhalational injury with impending airway obstruction. Progressive oedema can make intubation impossible. Securing the airway early takes priority over fluid resuscitation. Waiting for complete obstruction is a fatal error."
+  },
+  {
+   "q": "A 30-year-old man arrives 3 hours after a cooking-oil fire. He has burns to the whole anterior trunk and left arm. BP is 80/50, pulse 130. Which fluid resuscitation formula is most appropriate to initiate?",
+   "o": [
+    "Parkland formula using lactated Ringer's",
+    "Bolus normal saline until systolic BP exceeds 100 mmHg",
+    "Colloid-only protocol for 24 hours",
+    "Oral rehydration solution if he can swallow",
+    "Maintenance dextrose-saline at 2 mL/kg/hour"
+   ],
+   "a": 0,
+   "e": "Normal saline boluses alone cause fluid overload; colloid-only is not first-line; oral rehydration is inadequate for major burns; dextrose-saline lacks electrolytes and volume."
+  },
+  {
+   "q": "A 4-year-old child presents with a burn to the right leg. The wound appears moist, pink-red, blanches with pressure, and is sensitive to pinprick. What is the burn depth?",
+   "o": [
+    "Superficial (first-degree)",
+    "Superficial-partial thickness (superficial second-degree)",
+    "Deep partial thickness (deep second-degree)",
+    "Full thickness (third-degree)",
+    "Fourth-degree involving subcutaneous tissue"
+   ],
+   "a": 1,
+   "e": "Superficial partial-thickness burns are pink-red, moist, blanch with pressure, and are painful (intact nerve endings). Full-thickness burns do not blanch and are insensate. First-degree burns are dry and do not blister."
+  },
+  {
+   "q": "A burn patient on day 7 of ICU stay develops fever, tachycardia, new hypotension, and purulent discharge from his burn wounds. Blood cultures grow Pseudomonas aeruginosa. Which additional finding is most characteristic of invasive burn wound infection?",
+   "o": [
+    "Leucopenia with rising C-reactive protein",
+    "Hypokalaemia and metabolic alkalosis",
+    "Hyperglycaemia and insulin resistance",
+    "Elevated TSH and low T3",
+    "Respiratory alkalosis with hypocapnia"
+   ],
+   "a": 2,
+   "e": "Burn-induced stress causes marked hyperglycaemia and insulin resistance due to catecholamine and cortisol surge. Pseudomonas burn wound sepsis classically shows a conversion of a clean wound to invasive infection with haemorrhagic bowel ulcers in severe cases, but hyperglycaemia and insulin resistance are the hallmark metabolic derangement in major burns."
+  },
+  {
+   "q": "An elderly woman with burns to both arms and anterior chest has a history of ischaemic heart disease and takes digoxin. Which electrolyte abnormality is she most at risk of developing in the first 48 hours from cell destruction?",
+   "o": [
+    "Hypocalcaemia",
+    "Hyperkalaemia",
+    "Hypernatraemia",
+    "Hypomagnesaemia",
+    "Hypophosphataemia"
+   ],
+   "a": 1,
+   "e": "Burns cause massive cell destruction releasing intracellular potassium, leading to hyperkalaemia, especially in the first 48 hours. This is dangerous with digoxin use as hyperkalaemia potentiates cardiac toxicity. Hypocalcaemia can occur later but hyperkalaemia is the acute threat."
+  },
+  {
+   "q": "A 25-year-old man with 40% TBSA partial-thickness burns is started on enteral nutrition. Which intervention is most important to reduce the risk of Curling's ulcer?",
+   "o": [
+    "Prophylactic intravenous ranitidine or proton pump inhibitor",
+    "Early enteral feeding to maintain gut mucosal barrier",
+    "Intravenous sucralfate every 6 hours",
+    "Oral milk feeds every 4 hours regardless of tolerance",
+    "Prophylactic octreotide infusion"
+   ],
+   "a": 1,
+   "e": "Early enteral feeding maintains gut mucosal integrity, reduces bacterial translocation, and is the cornerstone of Curling's ulcer prophylaxis in burns. Stress ulcer prophylaxis with acid suppression is also used, but enteral nutrition is the primary protective measure. Sucralfate and octreotide are not first-line prophylaxis."
+  },
+  {
+   "q": "A patient with extensive full-thickness burns to both legs develops dark, tea-coloured urine on day 2. Serum potassium is 6.2 mmol/L. What is the most likely cause?",
+   "o": [
+    "Urinary tract infection",
+    "Haemoglobinuria from transfusion reaction",
+    "Rhabdomyolysis with myoglobinuria",
+    "Bilateral renal calculi",
+    "Prerenal azotaemia"
+   ],
+   "a": 2,
+   "e": "Deep full-thickness and electrical burns cause muscle destruction (rhabdomyolysis), releasing myoglobin (dark urine) and intracellular potassium (hyperkalaemia). This combination of dark urine and high potassium after extensive burns points to rhabdomyolysis, not infection or calculi."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 25-year-old man presents with burns to the whole anterior trunk and left arm. Calculate the total body surface area burned using the Rule of Nines and state the fluid resuscitation plan.",
+   "marks": 5,
+   "answer": "Anterior trunk equals 18 percent and one entire arm equals 9 percent, giving a total of 27 percent TBSA. This is a major burn requiring intravenous fluid resuscitation. Half is given in the first 8 hours from the time of burn, and the remainder over the following 16 hours."
+  },
+  {
+   "q": "List four features that distinguish a deep partial-thickness burn from a superficial partial-thickness burn.",
+   "marks": 5,
+   "answer": "1. Depth of injury: deep partial-thickness extends into the deeper dermis, while superficial partial-thickness involves only the papillary dermis. 2. Blister fluid: deep burns may have empty or ruptured blisters; superficial burns have intact clear blisters. 3. Pain: deep partial-thickness burns are less painful or insensate to pressure because nerve endings are damaged; superficial burns are extremely painful. 4. Capillary refill: pressing on a deep burn shows absent or delayed refill; superficial burns show brisk blanching. 5. Healing: deep burns take more than 21 days and often scar; superficial burns heal within 7 to 14 days with minimal scarring."
+  },
+  {
+   "q": "State three causes of hyperkalaemia in a burn patient and explain the mechanism for each.",
+   "marks": 5,
+   "answer": "1. Cell destruction: thermal injury causes massive cell breakdown, releasing intracellular potassium into the circulation. 2. Acute kidney injury: hypovolaemic shock from fluid loss reduces renal perfusion, impairing potassium excretion. 3. Metabolic acidosis: acidosis shifts potassium extracellularly in exchange for hydrogen ions entering cells, raising serum potassium. Additionally, haemolysis from electrical burns and rhabdomyolysis with muscle breakdown further contribute to potassium release."
+  },
+  {
+   "q": "Describe the early systemic complications of a major burn and explain how each arises.",
+   "marks": 5,
+   "answer": "1. Hypovolaemic shock: increased capillary permeability causes massive plasma extravasation into interstitial tissue, reducing intravascular volume. 2. Acute kidney injury: prolonged hypoperfusion and myoglobinuria from muscle damage impair renal function. 3. Stress ulceration (Curling ulcer): hypoperfusion of gastric mucosa reduces protective bicarbonate and mucus, leading to erosions. 4. Systemic inflammatory response: release of cytokines and mediators from the burn wound causes vasodilation, increased permeability and multi-organ dysfunction. 5. Hypothermia: loss of the skin barrier allows evaporative heat loss, especially in large burns."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the aetiology, pathophysiology, clinical assessment, investigations, management and complications of burns in a low-resource hospital setting.",
+   "marks": 20,
+   "answer": "**Causes and Classification (3 marks)** Burns result from thermal injuries (flame, scald, contact), chemical agents, electrical current, or radiation. They are classified by depth as superficial (epidermal only, e.g. sunburn), partial-thickness (superficial involving papillary dermis, or deep involving reticular dermis), and full-thickness (destroying entire dermis, appearing dry, leathery, and insensate). Aetiology in East Africa commonly includes cooking fires, paraffin explosions, and domestic scalds in children. **Pathophysiology (4 marks)** Local tissue destruction follows three waves: zone of coagulation (irreversible necrosis), zone of stasis (potentially salvageable but vulnerable to ischaemia), and zone of hyperaemia (reversible inflammation). Systemically, release of inflammatory mediators (cytokines, prostaglandins, bradykinin) causes massive capillary leak, producing oedema and hypovolaemia. Loss of the skin barrier increases evaporative heat loss and creates a portal for infection. Cell breakdown releases potassium and myoglobin, risking hyperkalaemia and renal failure. **Clinical Assessment (4 marks)** Estimate extent using the Rule of Nines: head 9 percent, each arm 9 percent, anterior trunk 18 percent, posterior trunk 18 percent, each leg 18 percent, perineum 1 percent. Burns exceeding 15 percent TBSA in adults are major. Assess airway for inhalation injury (soot in sputum, singed nasal hair, stridor, carbon monoxide poisoning). Evaluate depth by sensation, capillary refill, blister character, and skin colour. In children and the elderly, major burns occur at lower percentages. **Investigations (2 marks)** Blood for full blood count, urea, electrolytes, creatinine, and serum potassium. Urine dipstick for myoglobin. Arterial blood gas if inhalation injury suspected. Blood glucose. Wound swab for culture if infection suspected. Chest radiograph if smoke inhalation. Group and save in case of haemorrhage from escharotomy or grafting. **Management (5 marks)** Immediate: stop the burning process, cool with clean running water or available cool water for up to 20 minutes, remove jewellery, cover with clean cloth or cling film. Airway: secure early if stridor or facial burns. Analgesia: intravenous morphine titrated to pain. Wound care: clean with saline, remove loose skin, apply silver sulfadiazine or available sulpha cream, dress with clean linen. Escharotomy for circumferential full-thickness burns compromising circulation or ventilation. Tetanus prophylaxis. Nutritional support with high-protein, high-calorie diet. Surgery: early excision and skin grafting where available. In low-resource settings, wound management focuses on keeping wounds clean, monitoring for infection, and encouraging spontaneous healing of partial-thickness burns. **Complications (2 marks)** Early: hypovolaemic shock, acute kidney injury, inhalation injury, hypothermia, stress ulceration (Curling ulcer), hyperkalaemia. Late: wound sepsis (commonly Pseudomonas aeruginosa or Staphylococcus aureus), hypertrophic scarring, contractures limiting joint movement, marasmus, and psychological distress. Inhalation injury causes airway oedema requiring intubation. Circumferential eschar can cause compartment syndrome requiring escharotomy."
+  }
  ],
  "related": [
-  "Fluid resuscitation",
-  "Inhalation injury",
-  "Infection control",
-  "Wound care",
-  "Rehabilitation"
+  "Fluid resuscitation and the Parkland formula",
+  "Inhalation injury and airway management",
+  "Escharotomy and fasciotomy in circumferential burns",
+  "Burn wound infection and sepsis",
+  "Electrical injury and rhabdomyolysis",
+  "Nutritional support in major burns",
+  "Keloid and hypertrophic scar management in burn survivors",
+  "Paediatric burn assessment and fluid calculations"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic exam to gauge burn depth, extent, inhalation risk and systemic compromise.",
-    "b": [
-     "History:",
-     "• Mechanism (flame, scald, chemical, electrical, radiation)",
-     "• Time of injury",
-     "• First aid given",
-     "• Pre‑existing conditions (diabetes, HIV, malnutrition)",
-     "• Symptoms of inhalation (cough, stridor, soot)",
-     "• Systemic signs (tachycardia, hypotension, fever)"
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use investigations to quantify TBSA, guide fluid resuscitation, detect inhalation injury, and monitor complications."
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classify burns by depth and TBSA to guide management and prognosis.",
-    "b": [
-     "Complications:",
-     "• Inhalation injury, shock, infection, ARDS, renal failure, sepsis"
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach saves lives and limits morbidity. Begin with airway, breathing and circulation, then address the burn wound, fluid resuscitation, infection control and nutrition, and finally definitive surgical care.",
-    "b": [
-     "1. Secure airway – early intubation if inhalation injury suspected, facial burns, or stridor.",
-     "2. Give 100 % oxygen and assess breathing; treat smoke inhalation with bronchodilators if wheeze present.",
-     "3. Establish two large‑bore IV lines; start balanced crystalloid resuscitation using the Parkland formula (4 ml/kg/%TBSA first 8 h).",
-     "4. Perform rapid TBSA assessment with Lund‑Browder chart; document depth of each zone.",
-     "5. Apply sterile non‑adherent dressings; cover with clean gauze; avoid tight bandages that impair perfusion.",
-     "6. Start broad‑spectrum antibiotics only if clinical infection or high‑risk inhalation injury; choose agents covering Pseudomonas and anaerobes.",
-     "7. Initiate early enteral nutrition within 24 h; use high‑protein, high‑calorie formulas.",
-     "8. Consult plastic surgery for excision and grafting once the patient is hemodynamically stable.",
-     "9. Monitor urine output (target 0.5 ml/kg/h adults, 1 ml/kg/h children), vital signs, lactate and base deficit; adjust fluids accordingly.",
-     "10. Escalate to ICU or burn centre if >30 %TBSA, inhalation injury, renal failure, or uncontrolled sepsis."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects prevents iatrogenic harm and guides prompt intervention.",
-    "b": [
-     "Penicillins/cephalosporins – risk of allergic rash and C. difficile colitis; stop if severe rash, give metronidazole for C. difficile.",
-     "Carbapenems – can cause seizures in renal failure; monitor mental status, adjust dose if creatinine rises.",
-     "Fluoroquinolones – tendinopathy and QT prolongation; avoid in patients on other QT‑prolonging drugs, check ECG if risk factors present.",
-     "Analgesic opioids – respiratory depression, constipation, delirium; use naloxone for oversedation, start laxatives prophylactically.",
-     "NSAIDs – impair platelet function and renal perfusion; avoid in acute kidney injury or active bleeding.",
-     "Tranexamic acid (if used for massive hemorrhage) – thromboembolic risk; monitor for leg swelling and consider Doppler if suspicion.",
-     "Insulin (tight glucose control) – hypoglycemia; check capillary glucose every 2–4 h, treat low glucose with dextrose."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Burn patients are prone to early and late complications; early recognition triggers escalation to intensive care or specialist input.",
-    "b": [
-     "Inhalation injury – develop carbonaceous sputum, hoarseness, hypoxia; intubate early, start humidified oxygen, consider bronchoscopy; ICU admission mandatory.",
-     "Septic shock – fever, tachycardia, rising white cell count, purulent wound; broaden antibiotics, obtain cultures, start vasopressors if MAP <65 mmHg, refer to ICU.",
-     "Acute kidney injury – oliguria, rising creatinine, dark urine; give renal‑protective fluids, avoid nephrotoxic drugs, consider renal replacement therapy if refractory.",
-     "Burn wound escharotomy – circumferential deep burns causing compartment syndrome; perform escharotomy when distal pulses weaken or perfusion drops.",
-     "Hypermetabolic catabolism – weight loss, hypoalbuminemia; increase protein intake to 1.5–2.0 g/kg/day, add anabolic agents only under specialist advice.",
-     "Late hypertrophic scarring – painful, contracture‑limiting joints; refer for physiotherapy, pressure garments, silicone sheets, consider surgical revision."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV – lower CD4 counts increase infection risk; use prophylactic antifungals, avoid drugs with high marrow toxicity, monitor CD4 and viral load.",
-     "Tuberculosis – may mimic wound infection; obtain acid‑fast stain from wound exudate if granulomas present, treat with standard TB regimen avoiding hepatotoxic drugs if liver already stressed.",
-     "Malnutrition – low albumin masks fluid loss; give high‑protein enteral feeds, correct micronutrient deficiencies before surgery.",
-     "Pregnancy – increased oxygen demand, altered fluid distribution; use crystalloids without dextrose, avoid teratogenic antibiotics (e.g., tetracyclines), monitor fetal heart rate.",
-     "Diabetes – hyperglycemia impairs wound healing; institute insulin sliding scale, avoid high‑dose steroids, check for ketoacidosis.",
-     "Alcohol dependence – risk of withdrawal, coagulopathy; give benzodiazepines for withdrawal, replace clotting factors if INR >1.5.",
-     "Renal failure – limit fluid overload, avoid nephrotoxic antibiotics; use renal‑adjusted dosing, monitor electrolytes closely.",
-     "Liver failure – impaired drug metabolism, coagulopathy; avoid acetaminophen >2 g/day, give vitamin K, replace clotting factors as needed."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring care to vulnerable populations improves outcomes while respecting resource constraints.",
-    "b": [
-     "Children – use the Parkland formula with weight in kg, target urine output 1 ml/kg/h, avoid tight dressings, consider early grafting to prevent contractures.",
-     "Pregnant women – maintain maternal MAP >65 mmHg, give crystalloid without dextrose, use cefazolin for prophylaxis (safe in pregnancy), position left lateral to improve venous return.",
-     "Elderly – reduced cardiac reserve; start fluids slower, monitor for pulmonary edema, use analgesia cautiously to avoid delirium.",
-     "People with HIV – start antiretroviral therapy after acute phase, avoid drug interactions (e.g., protease inhibitors with azoles), vaccinate against pneumococcus and influenza.",
-     "Low‑resource settings – use locally prepared saline if balanced solutions unavailable, employ the “Rule of Nines” for quick TBSA estimate, prioritize early excision with skin substitutes made from boiled boiled boiled (e.g., boiled potato peel) when grafts scarce."
-    ]
-   },
-   {
-    "h": "Exam style questions",
-    "p": "Use these prompts to test knowledge of the deep notes.",
-    "b": [
-     "1. A patient with 35 %TBSA flame burn develops hoarseness and soot in the mouth. What immediate airway maneuver is indicated and why?",
-     "2. How does the Parkland formula change when the patient is a 5‑year‑old child weighing 20 kg with 15 %TBSA burns?",
-     "3. A wound culture grows a Gram‑negative, oxidase‑positive rod producing a blue‑green pigment and fruity odor. Which organism is it and what metabolic product causes the odor?",
-     "4. List three laboratory values that guide escalation to ICU in a burn patient and the thresholds for each.",
-     "5. Explain why enteral feeding is preferred over parenteral nutrition in a stable burn patient with a functional gut.",
-     "6. A pregnant woman with 20 %TBSA burns requires antibiotics. Which class is safest and which should be avoided?",
-     "7. Describe the bedside test to assess for compartment syndrome in a circumferential forearm burn and its interpretation.",
-     "8. What protein prescription range is recommended for a hypercatabolic adult burn patient?",
-     "9. In a high‑voltage electrical injury with dark urine, what specific complication must be ruled out and what is the priority management?",
-     "10. Identify the eponym for a stress ulcer that appears 8 h after major burns and its typical location."
-    ]
-   }
-  ],
-  "facts": [
-   "First‑degree burns involve only epidermis, <10% TBSA, pain but no blistering.",
-   "Second‑degree superficial burns involve epidermis and superficial dermis, <20% TBSA, painful erythema and clear blisters.",
-   "Second‑degree deep burns involve full dermis, 20‑30% TBSA, painful, wet, may have blistering and necrosis.",
-   "Third‑degree burns involve epidermis, dermis and subcutaneous tissue, >30% TBSA, dry, charred, painless due to nerve destruction.",
-   "Lund‑Browder chart estimates TBSA in children; Rule of Nines in adults; 1% body surface equals 1 mL/kg/24 h of fluid in Parkland formula.",
-   "Inhalation injury is suspected with soot in mouth, stridor, cyanosis, or facial burns; requires early intubation and 100 % oxygen.",
-   "Hyperglycaemia >180 mg/dL in burns increases infection risk; insulin infusion is indicated if >250 mg/dL.",
-   "Enteral feeding within 24 h improves gut integrity and reduces infection; parenteral feeding is reserved for non‑functional gut.",
-   "In electrical burns, dark brown urine indicates rhabdomyolysis; urgent IV fluids and urine alkalinisation are mandatory."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the first step in resuscitating a patient with >20% TBSA burns?",
-    "a": "Assess airway, breathing and circulation; secure airway if inhalation injury suspected; start balanced crystalloids using Parkland formula; monitor urine output and vital signs.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate a superficial second‑degree burn from a deep second‑degree burn?",
-    "a": "Superficial: clear blisters, bright red, painful; deep: wet, darker, less pain, may have necrotic edges.",
-    "hot": true
-   },
-   {
-    "q": "A burn patient develops green‑blue pus with a sweet, fruity odor. Which organism is most likely and what metabolite causes the odor?",
-    "a": "Pseudomonas aeruginosa; it produces 2,4‑di‑hydroxy‑3‑5‑methyl‑pyrazine, giving a fruity smell.",
-    "past": true
-   },
-   {
-    "q": "Why is enteral feeding preferred over parenteral nutrition in a burn patient with a functional gut?",
-    "a": "It maintains gut mucosal integrity, reduces bacterial translocation, preserves immune function, and is cost‑effective in low‑resource settings.",
-    "hot": true
-   },
-   {
-    "q": "What is the eponym for the stress ulcer that causes severe epigastric pain 8 h after major burns?",
-    "a": "Curling’s ulcer.",
-    "hot": true
-   },
-   {
-    "q": "A 45‑year‑old woman with extensive burns is hypercatabolic. What protein prescription range is recommended?",
-    "a": "1.5–2.0 g/kg/day of high‑quality protein.",
-    "hot": true
-   },
-   {
-    "q": "A patient with a large flame burn has soot in the mouth and stridor. What is the next best step?",
-    "a": "Secure the airway with early intubation and provide 100 % oxygen.",
-    "hot": true
-   },
-   {
-    "q": "What is the most appropriate management priority for a patient with dark brown urine after a high‑voltage electrical burn?",
-    "a": "Urgent intravenous fluids and urine alkalinisation to prevent acute kidney injury from rhabdomyolysis.",
-    "hot": true
-   },
-   {
-    "q": "A patient develops oliguria, confusion, and cold clammy peripheries 2 days after a 50% TBSA burn. What is the likely complication?",
-    "a": "Acute kidney injury due to burn‑induced rhabdomyolysis and hypovolaemia; start renal replacement therapy if indicated.",
-    "hot": true
-   },
-   {
-    "q": "What surgical treatment category does skin grafting after a major burn represent?",
-    "a": "Reconstructive surgery – it restores skin barrier and improves cosmesis.",
-    "hot": true
-   },
-   {
-    "q": "Explain why tight bandages should be avoided on burn wounds.",
-    "a": "They can cause pressure necrosis, impede circulation, and increase infection risk; use non‑compressive, sterile dressings."
-   },
-   {
-    "q": "What bedside sign indicates inhalation injury in a burn patient?",
-    "a": "Soot in the mouth, facial burns, stridor, cyanosis, or a history of smoke inhalation."
-   },
-   {
-    "q": "What is the threshold for initiating fluid resuscitation in a burn patient?",
-    "a": "Within 30 min of injury, especially if >10% TBSA or inhalation injury suspected."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old man with a 25% TBSA burn is admitted. Which fluid should be started first?",
-    "o": [
-     "Normal saline",
-     "Half‑normal saline",
-     "Dextrose 5%",
-     "Ringer’s lactate"
-    ],
-    "a": 3,
-    "e": "Ringer’s lactate is the preferred balanced crystalloid for burn resuscitation."
-   },
-   {
-    "q": "A burn patient shows a wet, dark eschar with no sensation. This indicates:",
-    "o": [
-     "Superficial burn",
-     "Deep second‑degree burn",
-     "Fourth‑degree burn",
-     "Third‑degree burn"
-    ],
-    "a": 3,
-    "e": "Third‑degree burns destroy nerves, leading to loss of sensation."
-   },
-   {
-    "q": "Which of the following is NOT a component of the ABCDE approach to burn resuscitation?",
-    "o": [
-     "Airway",
-     "Diabetes",
-     "Circulation",
-     "Breathing"
-    ],
-    "a": 1,
-    "e": "Diabetes is not part of the ABCDE mnemonic for burn care."
-   },
-   {
-    "q": "A patient with a 60% TBSA burn develops a green‑blue discharge. The organism is oxidase‑positive, Gram‑negative rod. What is the key metabolic characteristic?",
-    "o": [
-     "Produces pyocyanin",
-     "Produces pyocyanin and pyoverdine",
-     "Produces pyoverdine",
-     "Produces pyocyanin only"
-    ],
-    "a": 1,
-    "e": "Pseudomonas aeruginosa produces both pyocyanin and pyoverdine.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is the most appropriate protein intake for a hypercatabolic burn patient?",
-    "o": [
-     "0.8 g/kg/day",
-     "1.0 g/kg/day",
-     "1.5–2.0 g/kg/day",
-     "2.5 g/kg/day"
-    ],
-    "a": 2,
-    "e": "Hypercatabolism requires 1.5–2.0 g/kg/day."
-   },
-   {
-    "q": "A burn patient with suspected inhalation injury should receive:",
-    "o": [
-     "Immediate antibiotics",
-     "High‑dose steroids",
-     "Early intubation and 100 % O₂",
-     "Delayed fluid resuscitation"
-    ],
-    "a": 2,
-    "e": "Early intubation and 100 % O₂ prevent hypoxia and barotrauma."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 12‑year‑old boy is brought to the ED after a kitchen fire. He has a 15% TBSA burn involving the anterior chest and upper limbs. The burns are wet, erythematous with clear blisters. He is afebrile, HR 110, BP 95/60, RR 22, SpO₂ 98% on room air.",
-    "qs": [
-     {
-      "q": "What is the first step in management?",
-      "a": "Secure airway if inhalation injury suspected; start balanced crystalloid resuscitation using Parkland formula; monitor urine output."
-     },
-     {
-      "q": "How would you estimate TBSA in this child?",
-      "a": "Use the Lund‑Browder chart; 15% TBSA corresponds to 1.5 mL/kg/24 h of fluid in Parkland formula."
-     },
-     {
-      "q": "What dressing is appropriate for these burns?",
-      "a": "Use non‑compressive, sterile, moist dressings such as silver‑containing hydrocolloid; avoid tight bandages."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all second‑degree burns are superficial; they may be deep and require different care.",
-   "Starting antibiotics empirically without evidence of infection; increases resistance.",
-   "Using 100 % saline instead of balanced crystalloids; causes hyperchloremic acidosis.",
-   "Delaying intubation in inhalation injury; leads to hypoxia.",
-   "Underestimating TBSA in children; leads to under‑resuscitation.",
-   "Ignoring urine colour in electrical burns; misses rhabdomyolysis.",
-   "Not monitoring urine output; misses early AKI.",
-   "Using tight bandages; causes pressure necrosis."
-  ],
-  "exam": [
-   "What is the first step in resuscitating a patient with >20% TBSA burns? — Assess airway, breathing and circulation; secure airway if inhalation injury suspected; start balanced crystalloids using Parkland formula; monitor urine output and vital signs.",
-   "How do you differentiate a superficial second‑degree burn from a deep second‑degree burn? — Superficial: clear blisters, bright red, painful; deep: wet, darker, less pain, may have necrotic edges.",
-   "A burn patient develops green‑blue pus with a sweet, fruity odor. Which organism is most likely and what metabolite causes the odor? — Pseudomonas aeruginosa; it produces 2,4‑di‑hydroxy‑3‑5‑methyl‑pyrazine, giving a fruity smell.",
-   "Why is enteral feeding preferred over parenteral nutrition in a burn patient with a functional gut? — It maintains gut mucosal integrity, reduces bacterial translocation, preserves immune function, and is cost‑effective in low‑resource settings.",
-   "What is the eponym for the stress ulcer that causes severe epigastric pain 8 h after major burns? — Curling’s ulcer.",
-   "A 45‑year‑old woman with extensive burns is hypercatabolic. What protein prescription range is recommended? — 1.5–2.0 g/kg/day of high‑quality protein.",
-   "A patient with a large flame burn has soot in the mouth and stridor. What is the next best step? — Secure the airway with early intubation and provide 100 % oxygen.",
-   "What is the most appropriate management priority for a patient with dark brown urine after a high‑voltage electrical burn? — Urgent intravenous fluids and urine alkalinisation to prevent acute kidney injury from rhabdomyolysis.",
-   "A patient develops oliguria, confusion, and cold clammy peripheries 2 days after a 50% TBSA burn. What is the likely complication? — Acute kidney injury due to burn‑induced rhabdomyolysis and hypovolaemia; start renal replacement therapy if indicated.",
-   "What surgical treatment category does skin grafting after a major burn represent? — Reconstructive surgery – it restores skin barrier and improves cosmesis.",
-   "Explain why tight bandages should be avoided on burn wounds. — They can cause pressure necrosis, impede circulation, and increase infection risk; use non‑compressive, sterile dressings.",
-   "What bedside sign indicates inhalation injury in a burn patient? — Soot in the mouth, facial burns, stridor, cyanosis, or a history of smoke inhalation.",
-   "What is the threshold for initiating fluid resuscitation in a burn patient? — Within 30 min of injury, especially if >10% TBSA or inhalation injury suspected."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-06",
-  "checked": "2026-11-06"
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

@@ -1,587 +1,536 @@
 {
  "medical": true,
+ "clinicalScope": "Infertility in men and women of reproductive age, evaluated and managed in East African and other low-resource hospital settings.",
+ "title": "Infertility: Causes and Evaluation",
  "subject": "Obstetrics & gynaecology",
- "summary": "Infertility is the failure to conceive after 12 months of regular unprotected intercourse. In East Africa, infections, malnutrition and herbal remedies are common causes. A systematic history, basic exam and affordable tests guide management.",
+ "summary": "Infertility means a couple cannot conceive after trying for a year. Formally, it is the failure to achieve clinical pregnancy within 12 months of regular unprotected intercourse, or within 6 months if the female partner is aged 35 or older. It can result from ovulatory, tubal, uterine, or male-factor causes, often in combination.",
  "aka": [
-  "Fertility failure",
-  "Reproductive failure"
+  "Sterility",
+  "Failure to conceive",
+  "Subfertility when reduced fecundity"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Failure to conceive after 12 months regular unprotected intercourse; 6 months if female age 35 or older."
+  },
+  {
+   "a": "Key tests",
+   "b": "Day-3 FSH, AMH, semen analysis, pelvic ultrasound, and hysterosalpingography for tubal patency."
+  },
+  {
+   "a": "Common causes",
+   "b": "PCOS (anovulation), PID-related tubal block, male factor (azoospermia, varicocele), uterine fibroids."
+  },
+  {
+   "a": "First-line drugs",
+   "b": "Letrozole preferred for ovulation induction in PCOS; clomiphene citrate is an alternative."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Infertility is defined as the inability to achieve pregnancy after 12 months of regular, unprotected sex in a healthy couple. Diagnosis requires a 12‑month history, confirmation of ovulation, and assessment of the partner’s semen.",
+   "h": "Definition and classification",
+   "p": "Infertility is defined by duration of unsuccessful conception despite regular unprotected intercourse. It is classified as primary (never conceived) or secondary (previous conception exists), and further by the dominant factor involved.",
    "b": [
-    "Unexplained infertility – no identifiable cause after work‑up",
-    "Primary infertility – never conceived; secondary – failed a previous pregnancy"
+    "Primary infertility: the couple has never achieved a clinical pregnancy, regardless of prior contraceptive use or pregnancy loss.",
+    "Secondary infertility: the couple has conceived at least once before but cannot conceive again despite trying for the defined period.",
+    "Ovulatory dysfunction accounts for roughly one-third of female-factor cases; PCOS is the most common cause of anovulatory infertility.",
+    "Tubal factor infertility results from scarring or blockage, most often from pelvic inflammatory disease, post-abortion sepsis, or genital tuberculosis.",
+    "Male factor contributes to about half of all infertility episodes; semen analysis is the essential first male investigation.",
+    "Unexplained infertility is diagnosed only after standard female and male workup yields no identifiable cause."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Infertility affects couples worldwide, with a higher burden in low-resource settings due to untreated infections and late presentation. WHO estimates that approximately 1 in 6 people globally are affected, though precise country-level data for East Africa remain limited.",
+   "b": [
+    "In sub-Saharan Africa, secondary infertility predominates, largely driven by untreated PID, unsafe abortion, and obstetric lacerations.",
+    "Chlamydia trachomatis infection is a leading preventable cause of tubal infertility in East African women with untreated sexually transmitted infections.",
+    "Genital tuberculosis can cause tubal scarring and infertility, particularly in settings with high tuberculosis prevalence such as parts of East Africa.",
+    "Male-factor infertility is under-diagnosed in low-resource settings because semen analysis is often unavailable or unaffordable at primary-level facilities.",
+    "Infertility carries significant psychosocial burden in East Africa, including social stigma, divorce, and physical abuse against women.",
+    "Access to assisted reproductive technology is extremely limited; most public hospitals offer only basic ovulation induction and referral pathways."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are grouped into female, male, and combined factors. Many risk factors are modifiable, and early identification improves outcomes in resource-limited settings.",
+   "b": [
+    "Female ovulatory causes: PCOS, hypothalamic amenorrhoea (stress, underweight, excessive exercise), premature ovarian insufficiency, thyroid disease, hyperprolactinaemia.",
+    "Tubal causes: PID from Chlamydia or gonorrhoea, genital tuberculosis, post-operative adhesions, endometriosis causing pelvic scarring and distortion.",
+    "Uterine and cervical causes: submucosal fibroids, intrauterine adhesions (Asherman syndrome), cervical stenosis, congenital anomalies such as septum.",
+    "Male causes: varicocele, azoospermia or oligospermia, Klinefelter syndrome (47,XXY), obstructive azoospermia, ejaculatory duct obstruction.",
+    "Shared lifestyle risk factors: smoking, alcohol excess, obesity, exposure to toxins (pesticides, heavy metals), and delayed age at first pregnancy.",
+    "Iatrogenic causes include pelvic radiotherapy, alkylating chemotherapy agents, and methotrexate use, all of which can impair gonadal function."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Each aetiological category disrupts a specific step in the reproductive pathway, from hypothalamic-pituitary signalling through ovulation, transport, fertilisation, and implantation. The mechanism explains the clinical and laboratory findings.",
+   "b": [
+    "PCOS: insulin resistance increases ovarian androgen production, disrupting GnRH pulsatility, causing follicular arrest, elevated LH:FSH ratio, and anovulation.",
+    "Tubal factor: PID causes inflammatory damage to fallopian tube ciliated epithelium, leading to scarring, occlusion, and impaired oocyte or sperm transport.",
+    "Tubal damage also impairs ovum pickup and increases ectopic pregnancy risk because the damaged tube cannot transport the fertilised embryo to the uterus.",
+    "Genital tuberculosis: haematogenous spread to tubes causes caseating granulomas, fibrosis, and beaded appearance on hysterosalpingography, blocking the lumen.",
+    "Male factor: varicocele raises scrotal temperature and causes oxidative stress, impairing spermatogenesis and reducing sperm motility and morphology on semen analysis.",
+    "Hypothalamic amenorrhoea: low GnRH pulse frequency reduces FSH and LH secretion, resulting in low oestradiol, absent follicular development, and anovulation."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Infertility is failure to conceive after 12 months of regular unprotected intercourse (6 months if the woman is 35 or older). Pathology spans ovaries, tubes, uterus, and testes, each with distinct gross and microscopic changes.",
+   "b": [
+    "Polycystic ovaries: grossly enlarged with multiple subcapsular cysts; microscopically thickened tunica albuginea and increased stromal volume.",
+    "Tubal factor: chronic salpingitis causes hydrosalpinx, dilated tubes with ciliary loss, and peritubal adhesions blocking oocyte pickup.",
+    "Endometriosis: ectopic endometrial glands and stroma outside the uterus distort pelvic anatomy, cause adhesions, and impair tubal function.",
+    "Uterine fibroids submucosally distort the endometrial cavity, impairing implantation; intrauterine adhesions (Asherman syndrome) thin the endometrium.",
+    "Male: varicocele causes testicular heat stress and oxidative damage; microscopic findings include impaired spermatogenesis and Sertoli cell dysfunction.",
+    "Male: Klinefelter syndrome (47,XXY) shows hyalinised seminiferous tubules, Leydig cell hyperplasia, and azoospermia on biopsy."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most women with infertility have no symptoms; the defining feature is time-to-pregnancy. Associated symptoms point to the underlying cause.",
+   "b": [
+    "Menstrual irregularity: oligomenorrhoea or amenorrhoea suggests anovulation, as seen in PCOS or hyperprolactinaemia.",
+    "Chronic pelvic pain and dyspareunia suggest endometriosis or pelvic adhesive disease from prior infection.",
+    "PCOS features: hirsutism, acne, and subfertility reflect hyperandrogenism and chronic anovulation.",
+    "Male factor: testicular asymmetry or visible veins on standing suggest varicocele; small firm testes suggest Klinefelter syndrome.",
+    "Prior pelvic surgery, ectopic pregnancy, or puerperal sepsis raise suspicion of tubal occlusive disease.",
+    "Unexplained infertility accounts for a significant proportion of cases when all standard investigations are normal."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A structured history identifies risk factors for each organ system. Examination should be systematic and include both partners.",
+   "b": [
+    "Menstrual history: cycle length, regularity, and duration of luteal phase help assess ovulatory function and reserve.",
+    "Obstetric history: previous ectopic, pelvic inflammatory disease, or uterine surgery points to tubal or uterine factor.",
+    "Sexual history: frequency and timing confirm regular unprotected intercourse; coital problems must be excluded.",
+    "BMI, hirsutism score, galactorrhoea, and acanthosis nigricans are inspected to identify PCOS and metabolic syndrome.",
+    "Bimanual and speculum examination assesses uterine size, adnexal masses, tenderness, and signs of chronic pelvic inflammatory disease.",
+    "Male examination: inspect for varicocele with the patient standing and Valsalva; measure testicular volume using a Prader orchidometer."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations proceed from simple to complex, testing ovulation, tubal patency, uterine cavity, and semen quality in parallel.",
+   "b": [
+    "Day-3 FSH: elevated FSH (10 or more IU/L) suggests diminished ovarian reserve; very high FSH (40 or more IU/L) indicates ovarian failure.",
+    "AMH: low AMH (below 0.7 ng/mL) suggests poor ovarian reserve; high AMH (above 4.6 ng/mL) supports PCOS diagnosis.",
+    "Prolactin and TSH: raised prolactin inhibits GnRH causing anovulation; raised TSH indicates hypothyroidism disrupting ovulation.",
+    "HSG or saline-infusion sonography: confirms tubal patency; proximal block shows hydrosalpinx or beaded distal tubes.",
+    "Semen morphology (Kruger strict criteria): normal is 4 percent or more normal forms; teratozoospermia is below 4 percent normal forms."
    ],
    "t": [
     {
-     "a": "Baseline blood tests",
-     "b": "Rule out thyroid, prolactin, diabetes – abnormal results suggest endocrine causes"
+     "a": "Day-3 FSH",
+     "b": "Assesses ovarian reserve; elevated levels indicate diminished reserve or primary ovarian insufficiency."
     },
     {
-     "a": "Pelvic ultrasound",
-     "b": "Detect uterine fibroids, ovarian cysts, tubal patency (if available) – normal findings reduce surgical suspicion"
+     "a": "AMH",
+     "b": "Ovarian reserve marker; low levels predict poor response to stimulation, high levels support PCOS."
+    },
+    {
+     "a": "Prolactin",
+     "b": "Raised level indicates hyperprolactinaemia causing anovulation; exclude pituitary cause with MRI."
+    },
+    {
+     "a": "TSH",
+     "b": "Screens for thyroid dysfunction; hypothyroidism and hyperthyroidism both disrupt ovulation."
+    },
+    {
+     "a": "HSG / SIS",
+     "b": "Tests tubal patency; bilateral patency excludes tubal factor; proximal or distal block identified."
     },
     {
      "a": "Semen analysis",
-     "b": "Assess volume, concentration, motility, morphology – abnormality indicates male factor infertility"
+     "b": "Evaluates male factor; low volume, concentration, motility, or morphology each indicate specific subfertility."
+    },
+    {
+     "a": "Pelvic ultrasound",
+     "b": "Assesses uterine anatomy, ovarian morphology (polycystic pattern), fibroids, and endometriomas."
+    },
+    {
+     "a": "Karyotype",
+     "b": "Indicated in non-obstructive azoospermia or premature ovarian insufficiency; identifies 47,XXY or translocations."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Infertility is the failure to conceive after 12 months of regular unprotected intercourse (6 months if the woman is 35 or older). The differential is organised by the reproductive tract compartment where the defect lies.",
+   "b": [
+    "Ovulatory dysfunction: PCOS, thyroid disease, hyperprolactinaemia, premature ovarian insufficiency, hypothalamic amenorrhoea from stress or low weight.",
+    "Tubal factor: pelvic inflammatory disease (often from untreated chlamydia or gonorrhoea), genital tuberculosis, prior ectopic pregnancy or pelvic surgery adhesions.",
+    "Uterine factor: submucosal fibroids, intrauterine adhesions (Asherman syndrome after D&C), Müllerian anomalies, endometrial polyps.",
+    "Male factor: varicocele, obstructive azoospermia, Klinefelter syndrome (47,XXY), ejaculatory duct obstruction, prior chemotherapy or radiotherapy.",
+    "Cervical factor: antisperm antibodies, cervical stenosis after cryotherapy or LEEP procedure.",
+    "Unexplained infertility: all standard investigations normal but conception has not occurred after the defined time period."
+   ],
+   "t": [
+    {
+     "a": "PCOS vs thyroid disease vs hyperprolactinaemia",
+     "b": "All cause anovulation; distinguished by raised LH/FSH ratio (PCOS), raised TSH (thyroid), raised prolactin (prolactinoma)."
+    },
+    {
+     "a": "Genital TB vs PID tubal block",
+     "b": "Genital TB is a major cause in East Africa; HSG shows beaded tubes; endometrial biopsy confirms granulomas."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Infertility is staged by cause and duration. The WHO classification of male factor infertility grades sperm concentration and motility. Tubal disease is staged by extent of blockage.",
+   "p": "Female infertility is staged by the severity of the identified factor, guiding step-wise management from ovulation induction to IVF. The European Society of Human Reproduction and Embryology (ESHRE) and WHO frameworks are commonly adapted.",
    "b": [
-    "WHO Grade I – mild male factor; Grade III – severe"
+    "Male factor: semen analysis graded by WHO criteria—volume, concentration (16 million/mL or more), motility, and morphology thresholds guide severity.",
+    "Tubal factor: both tubes blocked is most severe; one tube blocked is moderate; peritubal adhesions with distorted fimbriae reduce IVF success.",
+    "Ovulatory factor: WHO Group I (hypogonadotrophic hypogonadism) and Group II (normogonadotrophic amenorrhoea) respond well to induction; Group III (POI) less so.",
+    "Uterine factor: submucosal fibroid FIGO type 0–2 significantly impairs implantation; intramural fibroids distorting the cavity are also adverse.",
+    "Duration of infertility, female age over 35, and prior treatments all worsen the prognosis for live birth.",
+    "Unexplained infertility carries an intermediate prognosis; duration longer than 3 years reduces spontaneous conception rates further."
+   ],
+   "t": [
+    {
+     "a": "AMH level",
+     "b": "Low AMH (below 0.5 ng/mL) suggests severely diminished ovarian reserve; high AMH with irregular menses suggests PCOS."
+    }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, infections dominate. Other common causes include malnutrition, hormonal imbalance and traditional medicine.",
+   "h": "Management, step by step",
+   "p": "Management follows a stepwise ladder based on the identified cause, the couple's age, duration of infertility, and available resources. In low-resource settings, simpler interventions are prioritised before referral for assisted reproduction.",
    "b": [
-    "Malnutrition – protein‑energy wasting affects ovarian reserve"
+    "Step 1: Confirm diagnosis—complete female and male basic workup including day-3 FSH, AMH, prolactin, TSH, pelvic ultrasound, HSG, and semen analysis.",
+    "Step 2: Treat reversible causes—antibiotics for PID, antituberculous therapy for genital TB, thyroid correction, bromocriptine for hyperprolactinaemia, weight optimisation.",
+    "Step 3: Ovulation induction—letrozole first-line for PCOS-related anovulation; clomiphene citrate as alternative; monitor with ultrasound to reduce multiple pregnancy risk.",
+    "Step 4: Correct surgical causes—myomectomy for submucosal fibroids, adhesiolysis for Asherman syndrome, varicocelectomy if indicated by abnormal semen parameters.",
+    "Step 5: If unexplained or persistent infertility, proceed to intrauterine insemination (IUI) or in-vitro fertilisation (IVF) per referral pathway.",
+    "Step 6: Counsel on psychosocial burden, partner support, and realistic outcomes; document shared decision-making throughout."
+   ],
+   "t": [
+    {
+     "a": "Letrozole vs clomiphene for PCOS",
+     "b": "Letrozole (aromatase inhibitor) has higher live-birth rates and lower multiple pregnancy rates than clomiphene in PCOS anovulatory infertility."
+    },
+    {
+     "a": "HSG vs saline-infusion sonography",
+     "b": "HSG is the standard tubal patency test; SIS is an alternative when X-ray access is limited or radiation is a concern."
+    }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report a long period of trying to conceive with no success. Women may have irregular periods, pain, or history of infections. Men may notice low libido or erectile dysfunction.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Key pharmacological agents in infertility management include ovulation induction drugs, dopamine agonists, thyroid replacement, and antibiotics for infection-related causes. Each is described by mechanism, pharmacokinetics, adverse effects, contraindications, interactions, and monitoring.",
    "b": [
-    "History of fever or genital ulcers"
+    "Letrozole: non-steroidal aromatase inhibitor blocking oestrogen synthesis; half-life about 48 hours; hepatic metabolism; adverse effects include hot flushes and headache; contraindicated in pregnancy; monitor with ultrasound for ovarian response.",
+    "Clomiphene citrate: selective oestrogen receptor modulator blocking hypothalamic feedback, increasing GnRH and FSH release; half-life 5–7 days with active metabolites; adverse effects include vasomotor symptoms and visual disturbance; contraindicated in liver disease; monitor follicular growth.",
+    "Metformin: biguanide reducing hepatic gluconeogenesis and improving insulin sensitivity, restoring ovulation in PCOS; renally excreted unchanged; adverse effects include gastrointestinal upset; contraindicated in renal impairment; monitor renal function and menstrual regularity.",
+    "Bromocriptine: dopamine D2 receptor agonist suppressing prolactin secretion from the anterior pituitary; hepatically metabolised; adverse effects include nausea, orthostatic hypotension, and psychiatric symptoms; contraindicated in ergot hypersensitivity; monitor prolactin levels and visual fields if macroadenoma.",
+    "Human menopausal gonadotrophin (hMG) and recombinant FSH: stimulate follicular development directly; given by injection; high risk of ovarian hyperstimulation syndrome (OHSS); contraindicated in PCO ovaries or prior OHSS; monitor estradiol, follicle count, and symptoms.",
+    "Methotrexate (for ectopic or cervical pregnancy management): folate antagonist inhibiting dihydrofolate reductase; contraindicated in breastfeeding; monitor beta-hCG weekly until undetectable and liver function."
+   ],
+   "t": [
+    {
+     "a": "Ovarian hyperstimulation syndrome (OHSS)",
+     "b": "Iatrogenic complication of gonadotrophin use; presents with ovarian enlargement, ascites, haemoconcentration, and oliguria; requires admission and fluid management."
+    },
+    {
+     "a": "Multiple pregnancy risk",
+     "b": "Highest with gonadotrophins; lower with letrozole; lowest with clomiphene; ultrasound monitoring before intercourse or insemination reduces this risk."
+    }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use the most affordable tests available. When a test is unavailable, rely on clinical clues and basic labs.",
+   "h": "Complications and red flags",
+   "p": "Infertility itself is not fatal, but its causes and treatments carry significant risks that clinicians must recognise early.",
    "b": [
-    "Urine pregnancy test – rule out pregnancy before investigations"
+    "Ectopic pregnancy risk is increased after tubal disease, PID, tubal surgery, or after assisted reproductive technology such as IVF.",
+    "Chronic pelvic pain may result from endometriosis, pelvic adhesions, or recurrent PID causing tubal damage and scarring.",
+    "Ovarian hyperstimulation syndrome (OHSS) is a red flag during ovulation induction: severe abdominal distension, oliguria, breathlessness, and haemoconcentration.",
+    "Psychological distress, marital conflict, and social stigma are major complications, especially where infertility carries cultural blame, often directed at the woman.",
+    "Undiagnosed male factor such as Klinefelter syndrome or congenital bilateral absence of the vas deferens (CBAVD) may go unrecognised without semen analysis.",
+    "Pelvic malignancy (cervical, endometrial, testicular) can present with infertility as an early sign; always exclude cancer before attributing infertility to benign causes."
+   ],
+   "t": [
+    {
+     "a": "Red flag symptom",
+     "b": "Severe unilateral pain with missed period suggests ectopic pregnancy until proven otherwise; requires urgent pregnancy test and ultrasound."
+    },
+    {
+     "a": "OHSS criteria",
+     "b": "Ovarian enlargement, ascites, haematocrit above 45%, white cell count above 15000, oliguria — signals severe reaction needing admission."
+    }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent referral is needed for signs of severe infection, haemorrhage or ectopic pregnancy.",
+   "h": "Mother, baby and child",
+   "p": "Infertility management intersects with pregnancy outcomes, breastfeeding support, and the care of children born after treatment, with special considerations in HIV-endemic settings.",
    "b": [
-    "Severe genital ulceration – risk of HIV transmission"
+    "Pregnancy after infertility treatment carries higher rates of multiple gestation (from ovulation induction), ectopic pregnancy, and preterm birth requiring enhanced antenatal surveillance.",
+    "Women with PCOS who conceive have increased risk of gestational diabetes and pre-eclampsia; offer early glucose screening and blood pressure monitoring.",
+    "Breastfeeding is unaffected by prior infertility treatment; letrozole and clomiphene are not used during pregnancy or lactation — stop before conception attempts.",
+    "Newborns after IVF or ovulation induction have slightly higher rates of low birth weight; ensure accurate gestational dating and growth monitoring.",
+    "HIV-positive women with infertility on ART: some antiretrovirals affect sperm counts in men; semen analysis is warranted if conceiving difficulties arise.",
+    "Older women (above 35 years) with infertility face higher obstetric risks including chromosomal abnormalities, miscarriage, and gestational diabetes; counsel early."
+   ],
+   "t": [
+    {
+     "a": "Pregnancy after ART",
+     "b": "Higher multiple-gestation rate; confirm number of embryos transferred and monitor for OHSS into early pregnancy."
+    },
+    {
+     "a": "HIV and male infertility",
+     "b": "Some ART drugs (previously stavudine, d4T) associated with low sperm count; reversible after switching regimen in some cases."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then offer assisted reproduction if needed. In low‑resource settings, focus on affordable, evidence‑based care.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention of infertility focuses on reducing infections and risk factors; prognosis depends on cause, duration, female age, and availability of treatment.",
    "b": [
-    "Refer for IVF only if other options fail and resources allow"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review every 3–6 months. Prevention focuses on STI control, malaria prophylaxis and safe sexual practices.",
-   "b": [
-    "Counselling on family planning and safe sex"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Infertility can be mistaken for subfertility, early menopause or contraceptive failure.",
-   "b": [
-    "Contraceptive failure – use of barrier methods with incorrect use"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some tests may give false negatives or positives in low‑resource settings.",
-   "b": [
-    "Rapid HIV test – window period may miss recent infection"
+    "Primary prevention: comprehensive STI prevention and treatment, safe sexual practices, and early complete treatment of PID to prevent tubal damage.",
+    "Secondary prevention: prompt investigation of infertility after 12 months (or 6 months if woman aged 35 or older); early semen analysis for the male partner.",
+    "Vaccination against hepatitis B before treatment; rubella immunity check before ovulation induction to avoid live-vaccine exposure in early pregnancy.",
+    "Tertiary prevention: counselling about ectopic pregnancy after tubal surgery or ART; early ultrasound in subsequent pregnancies to confirm intrauterine location.",
+    "Prognosis is best for ovulatory disorders (PCOS responds well to letrozole) and poorest for severe male factor with azoospermia and no surgical option.",
+    "Public health measures: female genital cutting prevention, education on delayed childbearing risks, and access to basic fertility evaluation at primary care level."
+   ],
+   "t": [
+    {
+     "a": "WHO infertility definition",
+     "b": "Failure to conceive after 12 months of regular unprotected intercourse; use 6 months if female age is 35 or older."
+    },
+    {
+     "a": "First-line ovulation induction",
+     "b": "Letrozole is first-line for anovulatory infertility in PCOS where available; clomiphene citrate is an alternative."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain with fever",
-  "Heavy vaginal bleeding",
-  "Severe anemia",
-  "Severe genital ulceration"
+  "Severe lower abdominal pain with amenorrhoea — suspect ectopic pregnancy; emergency",
+  "Heavy vaginal bleeding with dizziness or syncope during fertility workup",
+  "Fever with pelvic pain and purulent discharge — possible PID requiring urgent treatment",
+  "Ovarian hyperstimulation syndrome: rapid abdominal distension, oliguria, breathlessness",
+  "Complete absence of menses for three months in a woman previously cycling normally"
  ],
  "faq": [
   {
-   "q": "How do you differentiate primary from secondary infertility?",
-   "a": "Primary infertility is never having conceived; secondary is failure after a previous successful pregnancy."
+   "q": "Can infertility be reversed without treatment?",
+   "a": "Some causes are self-limiting; for example, post-PID tubal damage may partially resolve, and lifestyle changes can restore ovulation in some PCOS cases."
   },
   {
-   "q": "Which infection is most common cause of tubal infertility in East Africa?",
-   "a": "Chlamydia trachomatis, often asymptomatic, leading to tubal scarring."
+   "q": "Is semen analysis needed if the woman has obvious PCOS?",
+   "a": "Yes; male factor coexists in about 30–40% of infertile couples, so both partners must be evaluated before starting treatment."
+  },
+  {
+   "q": "Does a normal HSG rule out all tubal disease?",
+   "a": "No; HSG assesses proximal patency but may miss thin, peritubal adhesions or subtle endometriotic distortion of the fimbrial ends."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman with 18 months of infertility and a history of untreated PID presents. What is the next best investigation? — Pelvic ultrasound to assess tubal patency and ovarian reserve.",
-  "A 32‑year‑old man has azoospermia on semen analysis. What is the most likely cause in a low‑resource setting? — Undiagnosed HIV or untreated STIs causing testicular damage.",
-  "A patient with infertility is taking an herbal abortifacient. What is the most probable mechanism of infertility? — Antagonism of gonadotrophin‑releasing hormone leading to ovarian suppression.",
-  "A couple has unexplained infertility after normal work‑up. What is the first assisted reproduction option? — Intrauterine insemination if male factor is mild and facilities exist.",
-  "A woman with infertility has a normal FSH but irregular periods. What endocrine disorder should be ruled out? — Hypothyroidism.",
-  "A patient presents with infertility and severe anemia. What urgent condition must be excluded? — Ectopic pregnancy or severe infection.",
-  "A 25‑year‑old woman with infertility has a history of malaria. What is the likely impact on fertility? — Malaria‑related anemia and possible ovarian dysfunction.",
-  "A man with infertility is on a pesticide‑heavy farm. What is a potential cause? — Environmental toxin exposure causing sperm DNA damage."
+  "A 28-year-old woman has been trying to conceive for 14 months with regular unprotected intercourse. What is your next step? — Confirm she meets the definition of infertility (failure to conceive after 12 months); initiate basic workup for both partners simultaneously.",
+  "List the first-line investigations for female infertility and explain the timing for each. — Day-3 FSH, LH, AMH, prolactin, TSH; pelvic ultrasound; HSG or saline-infusion sonography for tubal patency; ovulation assessment via mid-luteal progesterone.",
+  "A woman with PCOS has a day-3 FSH of 6 mIU/mL and normal prolactin. Which drug do you start first and why? — Letrozole is first-line for anovulatory infertility in PCOS; it has higher live-birth rates and lower multiple-pregnancy rates than clomiphene citrate.",
+  "What clinical features distinguish tubal-factor infertility from ovulatory infertility? — Tubal factor: history of PID, ectopic pregnancy, pelvic surgery; normal ovulation and menstrual cycles. Ovulatory factor: oligomenorrhoea, hirsutism, polycystic ovaries on ultrasound.",
+  "A man's semen analysis shows azoospermia. Differentiate obstructive from non-obstructive causes. — Check FSH and testis volume; obstructive: normal FSH, normal testis size, palpable vas; non-obstructive: raised FSH, small firm testes (e.g., Klinefelter syndrome).",
+  "Why is hysterosalpingography contraindicated in active pelvic infection? — Injection of contrast through an infected tube can worsen infection, cause bacteraemia, and spread pus into the peritoneal cavity.",
+  "Describe the role of metformin in infertility management. — Used as adjunct in PCOS to improve insulin sensitivity and may restore ovulation; less effective than letrozole for live birth but useful when combined for clomiphene-resistant cases.",
+  "A 34-year-old woman with known endometriosis wants fertility assessment. What additional investigation is indicated? — Pelvic ultrasound for endometrioma; consider diagnostic laparoscopy if HSG is normal but symptoms persist; assess ovarian reserve with AMH before extensive surgery.",
+  "What are the warning features of ovarian hyperstimulation syndrome during ovulation induction? — Rapid abdominal distension, oliguria, dyspnoea, vomiting, weight gain; severe cases cause thromboembolism and electrolyte disturbance.",
+  "Why should you counsel a woman after pelvic inflammatory disease about future pregnancy risks? — PID causes tubal scarring leading to infertility, ectopic pregnancy (five- to tenfold increased risk), and chronic pelvic pain.",
+  "A couple in a low-resource setting has bilateral tubal blockage confirmed on HSG. What are the management options? — Tubal reconstructive surgery if proximal block; otherwise refer for in-vitro fertilisation if available; consider donor gamete programmes where applicable.",
+  "What is the significance of a day-3 FSH above 25 mIU/mL in infertility assessment? — Indicates diminished ovarian reserve or primary ovarian insufficiency; poor response to ovulation induction; may require donor-oocyte programmes."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 29-year-old woman has been trying to conceive for 14 months of regular unprotected intercourse. Her cycles are irregular (every 45–60 days). BMI is 31, hirsutism is present, and ultrasound shows polycystic ovaries. Which is the most likely cause of her infertility?",
+   "o": [
+    "Tubal occlusion from pelvic inflammatory disease",
+    "Anovulation due to polycystic ovary syndrome",
+    "Hyperprolactinaemia",
+    "Premature ovarian insufficiency",
+    "Uterine septum"
+   ],
+   "a": 1,
+   "e": "Irregular cycles, elevated BMI, hirsutism, and polycystic ovaries on ultrasound all point to PCOS-related anovulation as the cause. Tubal disease usually presents with normal cycles. Hyperprolactinaemia causes amenorrhoea or oligomenorrhoea with galactorrhoea. Premature ovarian insufficiency would show high FSH and amenorrhoea before age 40. A uterine septum does not cause irregular cycles or hirsutism."
+  },
+  {
+   "q": "A 34-year-old man is found to have azoospermia on two semen analyses. On examination he has tall stature, long limbs, small firm testes, and sparse body hair. Karyotype shows 47,XXY. Which mechanism best explains his infertility?",
+   "o": [
+    "Obstruction of the epididymis",
+    "Spermatogenic failure due to germ cell aplasia",
+    "Retrograde ejaculation",
+    "Hypothalamic-pituitary hypogonadotrophic hypogonadism",
+    "Complete absence of Vas deferens bilaterally"
+   ],
+   "a": 1,
+   "e": "Klinefelter syndrome (47,XXY) causes dysgenesis of the seminiferous tubules leading to germ cell aplasia and non-obstructive azoospermia. The tubules are fibrosed and spermatogenesis fails. It is not obstructive. Ejaculation is antegrade. While testosterone may be low, LH and FSH are elevated (hypergonadotrophic), not low."
+  },
+  {
+   "q": "A 32-year-old woman with secondary infertility has a hysterosalpingogram (HSG) performed. Which finding on HSG would most specifically indicate tubal factor infertility?",
+   "o": [
+    "Intrauterine filling defect",
+    "Bilateral free peritoneal contrast spill",
+    "Bilateral contrast retained in dilated tortuous tubes without free spill",
+    "Uterine cavity with normal triangular shape",
+    "Contrast filling the endometrial canal only"
+   ],
+   "a": 2,
+   "e": "Bilateral contrast retained in dilated, tortuous tubes without free peritoneal spill indicates proximal or distal tubal blockage, the hallmark of tubal factor infertility. Free peritoneal spill (option B) indicates patent tubes. A filling defect suggests a polyp or fibroid. A normal triangular cavity and endometrial-only filling are not diagnostic of tubal disease."
+  },
+  {
+   "q": "A 36-year-old woman has been trying to conceive for 8 months. She has regular 28-day cycles. Semen analysis is normal. Day-3 FSH is 12 IU/L and AMH is 0.5 ng/mL. Transvaginal ultrasound shows normal-appearing ovaries with multiple small antral follicles absent. What is the most likely diagnosis?",
+   "o": [
+    "Polycystic ovary syndrome",
+    "Premature ovarian insufficiency",
+    "Hyperprolactinaemia",
+    "Luteal phase defect",
+    "Tubal factor infertility"
+   ],
+   "a": 1,
+   "e": "Elevated FSH (above 10–12 IU/L on day 3) with very low AMH and absent antral follicles in a woman under 40 indicates premature ovarian insufficiency. PCOS would show high AMH and multiple follicles. Hyperprolactinaemia would have elevated prolactin. Luteal phase defect and tubal factor do not explain the hormonal profile."
+  },
+  {
+   "q": "A 27-year-old woman with primary infertility has a normal semen analysis from her partner and confirmed tubal patency on HSG. She has regular menstrual cycles and normal prolactin and thyroid function. Day-3 FSH and AMH are normal. What is the most appropriate next investigation?",
+   "o": [
+    "Repeat HSG after antibiotic course",
+    "Diagnostic laparoscopy for endometriosis",
+    "Karyotyping of both partners",
+    "Post-coital test",
+    "Empirical IVF"
+   ],
+   "a": 1,
+   "e": "With unexplained infertility after basic workup (ovulation, tubes, semen), diagnostic laparoscopy is the next step to identify occult endometriosis or mild pelvic pathology not seen on HSG or ultrasound. Repeating HSG adds little. Karyotyping is reserved for recurrent pregnancy loss or severe oligozoospermia. Post-coital test is largely abandoned. Empirical IVF is premature before laparoscopy in this setting."
+  },
+  {
+   "q": "A 30-year-old man with a 5-year history of infertility has two semen analyses showing oligozoospermia (sperm count 15 million/mL). On examination a bag of worms is palpable in the left scrotum that disappears when supine. Which structure is most directly affected by this finding?",
+   "o": [
+    "Prostate gland",
+    "Epididymal head",
+    "Pampiniform venous plexus of the testis",
+    "Spermatic fascia",
+    "Dartos muscle"
+   ],
+   "a": 2,
+   "e": "A varicocele is a dilated pampiniform venous plexus causing raised testicular temperature and oxidative stress, impairing spermatogenesis. It is the most common correctable male cause of infertility. The epididymal head, prostate, spermatic fascia, and dartos muscle are not directly involved in varicocele pathophysiology."
+  },
+  {
+   "q": "A 34-year-old woman with a 3-year history of secondary infertility has a hysterosalpingogram showing bilateral proximal tubal blockage. She has no other significant findings. Her partner's semen analysis is normal. In a low-resource setting with no access to IVF, which management is most appropriate?",
+   "o": [
+    "Repeat HSG in 3 months",
+    "Diagnostic laparoscopy with possible tubaloplasty",
+    "Intra-uterine insemination (IUI)",
+    "Expectant management for 12 months",
+    "Diagnostic laparoscopy with possible tubaloplasty"
+   ],
+   "a": 1,
+   "e": "Bilateral proximal tubal blockage may be amenable to laparoscopic tubaloplasty or proximal tubal cannulation. IUI requires at least one patent tube. Repeat HSG delays definitive diagnosis. Expectant management is inappropriate given 3-year history and identified tubal factor."
+  },
+  {
+   "q": "A 32-year-old man presents with primary infertility. Examination reveals a varicocele on the left side that is palpable while standing but reduces on lying down. Semen analysis shows oligoasthenozoospermia. Which finding defines a clinically significant varicocele on examination?",
+   "o": [
+    "A varicocele that is palpable only with Valsalva manoeuvre",
+    "A varicocele palpable with the patient standing upright",
+    "A varicocele associated with right-sided testicular swelling",
+    "A varicocele that does not reduce when supine",
+    "A varicocele present bilaterally"
+   ],
+   "a": 1,
+   "e": "A clinically significant (grade 3) varicocele is one palpable with the patient standing upright without Valsalva. Subclinical varicoceles are detected only by ultrasound with Valsalva. Right-sided-only varicocele warrants abdominal imaging to exclude compression. Non-reducing varicocele also suggests secondary cause but is not the standard grading definition."
+  },
+  {
+   "q": "A 29-year-old woman with known PCOS is started on letrozole for ovulation induction. On cycle monitoring ultrasound, she has a dominant follicle of 18 mm and a thickened endometrial stripe. She is otherwise well. Which complication should you counsel her about as the most concerning?",
+   "o": [
+    "Multiple gestation including high-order pregnancy",
+    "Ovarian hyperstimulation syndrome (OHSS)",
+    "Endometrial thinning below 7 mm",
+    "Premature ovarian failure",
+    "Ectopic pregnancy in the current cycle"
+   ],
+   "a": 0,
+   "e": "Multiple gestation is the most concerning complication of ovulation induction, carrying risks of preterm birth, prematurity, and maternal complications. OHSS is less common with letrozole than gonadotrophins. Endometrial thinning is more associated with clomiphene. Premature ovarian failure is not caused by short ovulation induction cycles."
+  },
+  {
+   "q": "A 36-year-old woman has been trying to conceive for 8 months. She has regular menses. Her partner's semen analysis is normal. Day-3 FSH is 14 mIU/mL and AMH is 0.5 ng/mL. Which statement about her prognosis and management is most correct?",
+   "o": [
+    "Her ovarian reserve is adequate; proceed with letrozole ovulation induction",
+    "She has diminished ovarian reserve; time is critical and referral for ART is warranted",
+    "Her elevated FSH indicates PCOS and she needs metformin",
+    "She should be reassured as FSH below 20 is within normal limits",
+    "She needs a hysterosalpingogram before any further investigation"
+   ],
+   "a": 1,
+   "e": "FSH of 14 (elevated above 10–12) and low AMH (0.5) indicate diminished ovarian reserve. At age 36 with 8 months of trying (meets the 6-month threshold for age 35+), urgent referral for assisted reproduction is warranted. Letrozole is ineffective when ovarian reserve is depleted. FSH above 10–12 is not normal. HSG is part of workup but not the priority over ART referral given poor prognosis."
+  },
+  {
+   "q": "A 30-year-old woman with a history of severe pelvic inflammatory disease presents with secondary infertility. Her HSG shows a 'beaded' appearance of the tubes and free peritoneal spill is absent bilaterally. She also has dysmenorrhoea and chronic pelvic pain. Which additional diagnosis should you strongly consider?",
+   "o": [
+    "Uterine septum",
+    "Genital tuberculosis",
+    "Ovarian endometrioma",
+    "Cervical stenosis",
+    "Asherman syndrome"
+   ],
+   "a": 1,
+   "e": "In high-prevalence regions, genital tuberculosis is a major cause of tubal infertility. A beaded tubal appearance on HSG is classic for genital TB. PID history, infertility, and chronic pelvic pain support this. Uterine septum does not cause beaded tubes. Endometrioma appears as an ovarian cyst. Asherman syndrome affects the endometrial cavity, not tubes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define infertility and state when investigation should begin in a woman aged 35 years.",
+   "marks": 5,
+   "answer": "Infertility is the failure to conceive after 12 months of regular unprotected intercourse. In women aged 35 years or older, investigation should begin after 6 months of regular unprotected intercourse without conception. If the woman has known risk factors such as oligomenorrhoea, prior pelvic inflammatory disease, or a partner with known subfertility, earlier evaluation is warranted. Regular intercourse is defined as every 2 to 3 days."
+  },
+  {
+   "q": "List four baseline female investigations for subfertility and state what each assesses.",
+   "marks": 5,
+   "answer": "1. Day-3 FSH: assesses ovarian reserve; elevated levels suggest diminished ovarian reserve. 2. Anti-Mullerian hormone (AMH): reflects ovarian reserve at any cycle day. 3. Prolactin: raised levels indicate hyperprolactinaemia causing anovulation. 4. TSH: thyroid dysfunction can disrupt ovulation. 5. Transvaginal ultrasound: assesses uterine and ovarian morphology, including polycystic ovaries and fibroids. 6. Hysterosalpingography or saline-infusion sonography: tests tubal patency."
+  },
+  {
+   "q": "A 28-year-old woman has regular cycles but is infertile. HSG shows both tubes blocked. Name two common causes and one management option.",
+   "marks": 5,
+   "answer": "Common causes of bilateral tubal blockage include pelvic inflammatory disease (often due to Chlamydia trachomatis or Neisseria gonorrhoeae) and endometriosis. Other causes include prior pelvic surgery, genital tuberculosis, and post-abortal sepsis. Management options include in-vitro fertilisation (IVF), which bypasses the tubes entirely. Tubal reconstructive surgery may be considered if the blockage is proximal and the distal tube is suitable. In low-resource settings, IVF referral pathways should be followed."
+  },
+  {
+   "q": "State the WHO lower reference limits for semen analysis for volume, sperm concentration, and total motility.",
+   "marks": 5,
+   "answer": "Sperm concentration: 15 million per mL or more. Total motility (progressive plus non-progressive): 40% or more. Progressive motility alone: 32% or more. Normal morphology (Kruger strict criteria): 4% or more normal forms. Semen analysis should be repeated after 2 to 12 weeks if initial results are abnormal, as variability is significant."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, investigations, and stepwise management of female subfertility in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Female subfertility causes are classified by mechanism. Ovulatory dysfunction is the most common, with polycystic ovary syndrome (PCOS) being the leading cause. Tubal factor accounts for significant infertility, usually from pelvic inflammatory disease, genital tuberculosis, or endometriosis. Uterine causes include submucosal fibroids, intrauterine adhesions (Asherman syndrome), and septum. Cervical factor is uncommon. Unexplained subfertility is diagnosed when all standard investigations are normal. **Investigations (5 marks)** Female assessment begins with day-3 FSH, AMH, prolactin, and TSH to assess ovarian reserve and endocrine function. Transvaginal ultrasound evaluates ovarian morphology and uterine pathology. Tubal patency is tested by hysterosalpingography or saline-infusion sonography. Ovulation is confirmed by mid-luteal progesterone or menstrual history. Male assessment with semen analysis must be performed concurrently. **Stepwise management (5 marks)** Management follows a stepwise approach. First, lifestyle optimisation including weight correction, smoking cessation, and treatment of anaemia. For anovulatory infertility in PCOS, letrozole is first-line ovulation induction. Clomiphene citrate is an alternative. Metformin is used in selected cases with insulin resistance. Gonadotrophins may be used with careful monitoring. **Advanced interventions and referral (5 marks)** If ovulation induction fails after 3 to 6 cycles, intra-uterine insemination (IUI) may be offered if at least one tube is patent. In-vitro fertilisation (IVF) is the definitive treatment for tubal factor and severe male factor but requires specialist centres. In low-resource settings, timely referral to tertiary facilities is essential. Counselling regarding prognosis, costs, and multiple pregnancy risk must accompany each step."
+  },
+  {
+   "q": "Discuss the aetiology, clinical features, diagnosis, management, and complications of polycystic ovary syndrome-related infertility.",
+   "marks": 20,
+   "answer": "**Aetiology and pathophysiology (4 marks)** PCOS-related infertility stems from hypothalamic-pituitary dysfunction with increased GnRH pulse frequency, leading to elevated LH relative to FSH. This causes arrested follicular development and anovulation. Insulin resistance amplifies ovarian androgen production by synergising with LH on theca cells. Excess androgens are peripherally converted to oestrogens, causing unopposed oestrogen exposure. Adiposity worsens insulin resistance and hyperandrogenism. **Clinical features (4 marks)** Women present with oligomenorrhoea or amenorrhoea, hirsutism (modified Ferriman-Gallwey score), acne, and male-pattern alopecia. Obesity is common, especially central obesity. Acanthosis nigricans may indicate insulin resistance. On ultrasound, polycystic ovarian morphology shows 12 or more follicles per ovary measuring 2 to 9 mm, or increased ovarian volume. Biochemical hyperandrogenism is confirmed by raised total or free testosterone. **Diagnosis (4 marks)** Rotterdam criteria require two of three: oligo-anovulation, clinical or biochemical hyperandrogenism, and polycystic ovaries on ultrasound. Other causes of hyperandrogenism and anovulation must be excluded including thyroid disease, hyperprolactinaemia, and congenital adrenal hyperplasia. Day-3 FSH and AMH help exclude premature ovarian insufficiency. **Management (4 marks)** Lifestyle modification with diet and exercise is first-line, even in overweight women. Letrozole is first-line pharmacological ovulation induction for PCOS-related infertility. Clomiphene citrate is an alternative. Metformin improves insulin sensitivity and may restore ovulation in selected cases. Gonadotrophins with monitoring reduce ovarian hyperstimulation risk. In low-resource settings, ultrasound monitoring may be limited, requiring careful clinical follow-up. **Complications (4 marks)** Long-term complications include type 2 diabetes mellitus, endometrial hyperplasia and carcinoma from unopposed oestrogen, cardiovascular disease, and psychological distress. Ovulation induction carries a risk of multiple pregnancy and ovarian hyperstimulation syndrome. Women require lifelong counselling about metabolic screening and endometrial protection if amenorrhoeic."
+  }
+ ],
+ "related": [
+  "Polycystic ovary syndrome",
+  "Pelvic inflammatory disease",
+  "Male infertility",
+  "Endometriosis",
+  "Assisted reproductive technology",
+  "Hyperprolactinaemia",
+  "Premature ovarian insufficiency",
+  "Sexually transmitted infections"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam identify the most common reversible causes of infertility in low‑resource settings and guide the limited investigations that are available.",
-    "b": [
-     "Duration of unprotected intercourse, regularity of cycles and timing of intercourse; ask about contraception lapses.",
-     "Previous pregnancies, miscarriages, stillbirths and outcomes of any assisted reproduction.",
-     "History of sexually transmitted infections, pelvic inflammatory disease, genital ulcers or tuberculosis.",
-     "Menstrual pattern: length, flow, dysmenorrhoea, amenorrhoea, oligomenorrhoea; ask about galactorrhoea and hot flashes.",
-     "Weight loss, malnutrition, chronic illness (malaria, HIV, TB), alcohol, tobacco, pesticide exposure, herbal abortifacients.",
-     "Partner history: prior paternity, testicular trauma, varicocele, occupational exposures, prior STI or genital discharge."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for signs of chronic disease (cachexia, pallor, jaundice) and genital skin lesions; positive findings suggest systemic causes or infection."
-     },
-     {
-      "a": "Abdominal exam",
-      "b": "Palpate for uterine size, adnexal masses or tenderness; a tender uterus may indicate PID, a firm enlarged uterus suggests fibroids."
-     },
-     {
-      "a": "Speculum exam",
-      "b": "Assess cervical discharge, ulceration or mucopurulent cervicitis; positive mucopurulent discharge supports PID or STI."
-     },
-     {
-      "a": "Bimanual exam",
-      "b": "Palpate uterus, ovaries and adnexa; fixed, tender tubes suggest PID, while a cystic mass may be a hydrosalpinx."
-     },
-     {
-      "a": "Cervical motion tenderness (CMT)",
-      "b": "Apply gentle pressure on the cervix; pain on movement indicates PID or severe endometriosis."
-     },
-     {
-      "a": "Varicocele examination (standing, Valsalva)",
-      "b": "Palpate left scrotal veins; a palpable, compressible mass that enlarges with Valsalva indicates varicocele, a common male factor."
-     },
-     {
-      "a": "Testicular exam",
-      "b": "Assess size, consistency and presence of nodules; small firm testes with high FSH suggest primary testicular failure."
-     },
-     {
-      "a": "Bedside tests limitations",
-      "b": "Physical signs cannot quantify sperm count, ovarian reserve or tubal patency; imaging or labs are required for definitive diagnosis."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use the most affordable, locally available tests first; when a test is unavailable, rely on clinical algorithms and basic labs to decide next steps.",
-    "b": [
-     "Urine pregnancy test – rule out pregnancy before any work‑up; a positive result redirects to obstetric care."
-    ],
-    "t": [
-     {
-      "a": "Serum FSH (day 3)",
-      "b": "Evaluates ovarian reserve; FSH > 10 IU/L suggests diminished reserve, but normal FSH does not exclude early premature ovarian insufficiency."
-     },
-     {
-      "a": "Serum LH (day 3)",
-      "b": "Elevated LH > 10 IU/L with high FSH supports ovarian failure; normal LH with high FSH may indicate hypothalamic dysfunction."
-     },
-     {
-      "a": "Serum estradiol (day 3)",
-      "b": "Low estradiol < 50 pg/mL with high FSH/LH indicates ovarian failure; high estradiol may mask FSH elevation."
-     },
-     {
-      "a": "Serum prolactin",
-      "b": "Values > 25 ng/mL suggest hyperprolactinaemia; treat before further fertility work‑up."
-     },
-     {
-      "a": "TSH",
-      "b": "TSH > 2.5 mIU/L or < 0.4 mIU/L impairs fertility; aim for 0.5‑2.5 mIU/L before attempting conception."
-     },
-     {
-      "a": "Mid‑luteal progesterone (day 21)",
-      "b": "Progesterone > 30 nmol/L (≈ 9.4 ng/mL) confirms ovulation; lower values suggest anovulation."
-     },
-     {
-      "a": "Hysterosalpingography (HSG) or water‑soluble contrast ultrasound",
-      "b": "Assesses tubal patency; spill of contrast into peritoneal cavity indicates patent tubes; no spill suggests obstruction or severe adhesions."
-     },
-     {
-      "a": "Transvaginal ultrasound",
-      "b": "Evaluates uterine anatomy, ovarian volume and antral follicle count; antral count < 5 suggests low ovarian reserve."
-     },
-     {
-      "a": "Anti‑Müllerian hormone (AMH) – if available",
-      "b": "AMH < 1 ng/mL indicates reduced ovarian reserve; useful when FSH is equivocal."
-     },
-     {
-      "a": "Serology for HIV, syphilis, hepatitis B/C",
-      "b": "Positive results modify infection‑related management and counselling."
-     },
-     {
-      "a": "TB PCR or GeneXpert on endometrial sample",
-      "b": "Detects genital tuberculosis, a common cause of tubal blockage in low‑resource settings."
-     },
-     {
-      "a": "When a test is unavailable",
-      "b": "Use clinical proxies: e.g., regular ovulatory cycles and mid‑luteal progesterone > 30 nmol/L can replace luteal phase testing; palpable varicocele can stand in for Doppler ultrasound."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates cause, duration and severity to guide management and referral decisions.",
-    "b": [
-     "Primary infertility: never achieved pregnancy after 12 months of regular, unprotected intercourse.",
-     "Secondary infertility: failure to conceive after a prior pregnancy, same time frame.",
-     "Male factor: abnormal semen analysis per WHO criteria; grade severity by sperm concentration (mild ≥ 10 million/mL, moderate 5‑9 million/mL, severe < 5 million/mL).",
-     "Female factor – ovulatory: irregular cycles, anovulation confirmed by low progesterone or ultrasound; PCOS diagnosed by Rotterdam criteria (2 of 3: oligo‑/anovulation, hyperandrogenism, polycystic ovaries).",
-     "Female factor – tubal: HSG or laparoscopy shows blockage or adhesions; grade as unilateral or bilateral obstruction.",
-     "Female factor – uterine: fibroids, septum, intra‑uterine synechiae; severity based on size/location and impact on cavity."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Conditions that mimic infertility must be considered, especially when routine work‑up is normal.",
-    "t": [
-     {
-      "a": "Polycystic ovary syndrome (PCOS) vs. adrenal hyperandrogenism",
-      "b": "Both cause anovulation; measure serum DHEAS and 17‑OH progesterone – elevated DHEAS suggests adrenal source, normal points to PCOS."
-     },
-     {
-      "a": "Hypothyroidism vs. hyperprolactinaemia",
-      "b": "Both cause menstrual irregularity; check TSH and prolactin – isolated high prolactin with normal TSH indicates prolactinoma."
-     },
-     {
-      "a": "Genital tuberculosis vs. PID adhesions",
-      "b": "Both cause tubal blockage; TB often has systemic symptoms, positive Mantoux/IGRA and endometrial PCR; PID shows acute pelvic pain and cervical discharge."
-     },
-     {
-      "a": "Premature ovarian insufficiency vs. normal aging",
-      "b": "Both raise FSH; early age (< 40) with amenorrhoea and low AMH suggests POI, whereas age‑related decline shows gradual FSH rise and preserved AMH."
-     },
-     {
-      "a": "Male hypogonadism vs. primary testicular failure",
-      "b": "Both have low testosterone; primary failure shows elevated FSH/LH, whereas hypogonadotropic hypogonadism shows low or normal gonadotropins."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A pragmatic ladder for infertility in low‑resource settings, beginning with reversible causes and progressing to assisted reproduction, with clear points for monitoring and referral.",
-    "b": [
-     "1. Confirm no current pregnancy with urine hCG; counsel couple on timing of intercourse (every 2‑3 days throughout cycle).",
-     "2. Treat identifiable infections (e.g., doxycycline + metronidazole for PID, azithromycin for chlamydia) and ensure safe contraception is stopped.",
-     "3. Optimize nutrition and correct micronutrient deficiencies (iron, folate, vitamin D) before further work‑up.",
-     "4. Perform basic hormonal panel (FSH, LH, prolactin, TSH) and semen analysis; interpret using WHO reference ranges.",
-     "5. If ovulatory dysfunction suspected, start letrozole (first‑line for PCOS) or low‑dose clomiphene; avoid clomiphene in thyroid‑uncontrolled patients.",
-     "6. For tubal factor, consider hysterosalpingography if available; if not, use hysterosalpingo‑contrast sonography or clinical suspicion to refer for surgical correction.",
-     "7. If male factor severe (azoospermia, severe oligozoospermia) and resources allow, discuss ICSI; otherwise, refer for donor sperm or adoption.",
-     "8. Escalate to IVF/ICSI only after less invasive measures fail and when financial/logistical support exists; involve multidisciplinary team."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects, drug‑drug interactions and actions required for the most frequently used agents in infertility treatment.",
-    "b": [
-     "Letrozole – may cause hot flashes, fatigue, mild liver enzyme rise; avoid in pregnancy; monitor liver function if prolonged use.",
-     "Clomiphene – risk of visual disturbances, ovarian cysts, multiple pregnancy; stop if >3 cm cyst persists; avoid with uncontrolled thyroid disease.",
-     "Metformin (PCOS adjunct) – gastrointestinal upset, rare lactic acidosis; hold before contrast studies; ensure adequate hydration.",
-     "Doxycycline – photosensitivity, esophageal irritation; contraindicated in pregnancy; give with food and plenty water.",
-     "Azithromycin – QT prolongation risk with other QT‑prolonging drugs; check cardiac history before use."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Potential adverse events during evaluation or treatment that mandate urgent referral or higher‑level care.",
-    "b": [
-     "Severe pelvic pain with fever → suspect tubo‑ovarian abscess; arrange urgent imaging and surgical referral.",
-     "Sudden abdominal distension, shoulder tip pain → possible ruptured ectopic pregnancy; treat as emergency.",
-     "Persistent high FSH (>15 IU/L) with low estradiol → premature ovarian insufficiency; refer for counseling and possible donor gametes.",
-     "Azoospermia with normal testicular volume and low testosterone → consider hypogonadotropic hypogonadism; refer for endocrine specialist."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions that alter presentation, test interpretation or therapeutic choices in infertility.",
-    "b": [
-     "HIV – may lower sperm quality, increase opportunistic infections; use ART regimens compatible with antiretrovirals; avoid doxycycline in severe neutropenia.",
-     "TB genital involvement – causes tubal blockage; obtain GeneXpert or culture; treat with standard anti‑TB regimen before surgery.",
-     "Malnutrition – depresses GnRH pulse, lowers AMH; re‑nutrify before hormonal therapy; monitor electrolytes.",
-     "Pregnancy – any positive hCG aborts infertility work‑up; repeat test after 2 weeks if doubt.",
-     "Diabetes – poor glycaemic control impairs ovulation; optimise HbA1c before ovulation induction.",
-     "Herbal abortifacients (e.g., neem, pennyroyal) – may cause uterine toxicity; discontinue and assess endometrial health.",
-     "Alcohol excess – reduces testosterone, impairs spermatogenesis; advise abstinence.",
-     "Renal or hepatic failure – alter drug clearance (metformin, letrozole); dose‑adjust or avoid."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for populations with unique physiological or socioeconomic needs.",
-    "b": [
-     "Children/adolescents – focus on education, prevention of STIs; defer fertility treatment until reproductive maturity.",
-     "Pregnant women – infertility work‑up halted; manage underlying conditions (e.g., thyroid) for current pregnancy.",
-     "Elderly (>40 y) – ovarian reserve markedly reduced; prioritize donor oocytes or adoption; counsel on higher miscarriage risk.",
-     "People with HIV – ensure viral suppression; use sperm washing for assisted reproduction; avoid drugs that interact with protease inhibitors.",
-     "Low‑resource settings – rely on clinical diagnosis (e.g., cervical motion tenderness for PID), use urine hCG, basic semen analysis, and inexpensive ovulation kits; refer only when essential."
-    ],
-    "t": [
-     {
-      "a": "Exam question 1",
-      "b": "Describe the bedside history and exam steps to differentiate tubal factor from ovulatory dysfunction."
-     },
-     {
-      "a": "Exam question 2",
-      "b": "Interpret a mid‑luteal progesterone of 35 nmol/L and explain its clinical implication."
-     },
-     {
-      "a": "Exam question 4",
-      "b": "A woman with TSH 3.2 mIU/L and infertility – what correction is needed before ovulation induction?"
-     },
-     {
-      "a": "Exam question 5",
-      "b": "Explain why the post‑coital test is no longer routine and what alternative assessment is preferred."
-     },
-     {
-      "a": "Exam question 6",
-      "b": "Identify the management of a patient with confirmed genital TB causing infertility."
-     },
-     {
-      "a": "Exam question 7",
-      "b": "List adverse effects of letrozole and actions if ovarian hyperstimulation is suspected."
-     },
-     {
-      "a": "Exam question 8",
-      "b": "When should a couple be referred for IVF in a low‑resource environment?"
-     },
-     {
-      "a": "Exam question 9",
-      "b": "How does severe malnutrition modify the interpretation of serum FSH and AMH?"
-     },
-     {
-      "a": "Exam question 10",
-      "b": "Describe the protocol for treating PID‑related infertility while avoiding teratogenic risk."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Infertility: no pregnancy after 12 months of regular unprotected intercourse.",
-   "Primary infertility: never conceived; secondary infertility: failure after a previous pregnancy.",
-   "Mid‑luteal progesterone >30 nmol/L (≈9.4 ng/mL) confirms ovulation.",
-   "TSH target for fertility <2.5 mIU/L; hypothyroidism >2.5 mIU/L, hyperthyroidism <0.4 mIU/L.",
-   "Serum FSH >10 IU/L in women >35 y suggests diminished ovarian reserve; normal FSH does NOT exclude premature ovarian insufficiency.",
-   "Male primary testicular failure: elevated FSH, low testosterone.",
-   "Pelvic inflammatory disease diagnosis: cervical motion tenderness, uterine/adnexal tenderness, and mucopurulent discharge."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define primary and secondary infertility and give the time frame used for diagnosis.",
-    "a": "Primary infertility is never having achieved a pregnancy; secondary infertility is failure to conceive after a prior pregnancy. Diagnosis requires 12 months of regular unprotected intercourse.",
-    "hot": true
-   },
-   {
-    "q": "What is the first bedside investigation for suspected pelvic inflammatory disease?",
-    "a": "Perform a speculum exam looking for mucopurulent cervical discharge and a bimanual exam for cervical motion tenderness; a positive finding suggests PID.",
-    "hot": true
-   },
-   {
-    "q": "Why is the post‑coital test no longer recommended routinely?",
-    "a": "It has poor predictive value, low reproducibility, and does not change management; therefore guidelines have removed it from routine work‑up."
-   },
-   {
-    "q": "Interpret a mid‑luteal serum progesterone of 8 ng/mL (≈26 nmol/L).",
-    "a": "Level is below the ovulation threshold (>30 nmol/L); suggests anovulation and warrants ovulation induction work‑up."
-   },
-   {
-    "q": "A woman has a normal FSH but irregular periods. Does this rule out premature ovarian insufficiency?",
-    "a": "No; early or mild POI can have normal FSH, especially if only menstrual irregularity is present.",
-    "hot": true
-   },
-   {
-    "q": "What does an elevated serum FSH with azoospermia indicate in a male?",
-    "a": "Primary testicular failure (spermatogenic failure) – the testes are not producing sperm, leading to high gonadotropins.",
-    "past": true
-   },
-   {
-    "q": "Explain the significance of a serum TSH of 3.0 mIU/L in a woman trying to conceive.",
-    "a": "TSH >2.5 mIU/L may impair fertility; treatment to lower TSH improves conception rates."
-   },
-   {
-    "q": "How would you differentiate tubal factor infertility from male factor on basic work‑up?",
-    "a": "Normal semen analysis points to tubal factor; hysterosalpingography or laparoscopy then assesses tubal patency."
-   },
-   {
-    "q": "List three key history questions for infertility assessment.",
-    "a": "Duration of trying, frequency of intercourse, timing relative to ovulation; menstrual pattern; prior STIs, PID, surgeries, contraceptive use, and exposure to toxins."
-   },
-   {
-    "q": "Describe how to perform a basic bimanual pelvic exam and what a positive cervical motion tenderness indicates.",
-    "a": "Insert two fingers into the vagina, palpate uterus and adnexa; gently move the cervix. Pain on movement indicates PID or endometriosis."
-   },
-   {
-    "q": "What is the first‑line ovulation induction drug for PCOS and why?",
-    "a": "Letrozole; it lowers estrogen feedback, increases FSH, has higher live‑birth rates and lower multiple‑pregnancy risk than clomiphene.",
-    "hot": true
-   },
-   {
-    "q": "When is IVF indicated in low‑resource settings?",
-    "a": "After thorough evaluation and failure of less invasive treatments, when tubal factor is irreversible or male factor is severe and resources allow."
-   },
-   {
-    "q": "A 28‑year‑old woman with untreated PID presents after 18 months of trying. What is the next step?",
-    "a": "Obtain semen analysis, confirm ovulation (mid‑luteal progesterone), and assess tubal patency with hysterosalpingography.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 32‑year‑old man has azoospermia on semen analysis. What is the most likely cause in a low‑resource setting?",
-    "a": "Obstructive cause such as untreated epididymal infection or prior surgery; evaluate with scrotal ultrasound if available.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient taking an herbal abortifacient presents with infertility. What mechanism most likely explains the effect?",
-    "a": "Phytoestrogens or alkaloids can disrupt the hypothalamic‑pituitary‑ovarian axis, leading to anovulation.",
-    "past": true
-   },
-   {
-    "q": "What is the first assisted reproduction technique for unexplained infertility after normal work‑up?",
-    "a": "Intra‑uterine insemination (IUI) with controlled ovarian stimulation.",
-    "past": true
-   },
-   {
-    "q": "A woman with normal FSH but irregular periods likely has which endocrine disorder?",
-    "a": "Polycystic ovary syndrome (PCOS) – insulin resistance and hyperandrogenism can cause irregular cycles despite normal FSH.",
-    "past": true
-   },
-   {
-    "q": "What urgent condition must be excluded in a patient with infertility and severe anemia?",
-    "a": "Ectopic pregnancy, which can cause bleeding and anemia; obtain quantitative β‑hCG and transvaginal ultrasound.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old woman with a 14‑day menstrual cycle has a serum progesterone of 10 ng/mL on day 21. Which statement is correct?",
-    "o": [
-     "She is anovulatory",
-     "Progesterone indicates luteal phase defect",
-     "Progesterone is too low for luteal phase",
-     "She has confirmed ovulation"
-    ],
-    "a": 3,
-    "e": ">9.4 ng/mL (≈30 nmol/L) confirms ovulation."
-   },
-   {
-    "q": "A man with Klinefelter syndrome (47,XXY) presents with infertility. Which hormone pattern is expected?",
-    "o": [
-     "High FSH, low testosterone",
-     "Low FSH, high testosterone",
-     "Low LH, high testosterone",
-     "Normal FSH and LH"
-    ],
-    "a": 0,
-    "e": "Primary testicular failure gives elevated FSH/LH and low testosterone.",
-    "past": true
-   },
-   {
-    "q": "Which thyroid TSH range is optimal for a woman trying to conceive?",
-    "o": [
-     "<0.4 mIU/L",
-     "2.5–4.0 mIU/L",
-     "<2.5 mIU/L",
-     ">4.0 mIU/L"
-    ],
-    "a": 2,
-    "e": "Guidelines aim for TSH <2.5 mIU/L in fertility patients."
-   },
-   {
-    "q": "A 25‑year‑old woman with infertility has a history of malaria. Which reproductive effect is most likely?",
-    "o": [
-     "Increased ovarian reserve",
-     "Hyperstimulation of ovulation",
-     "Reduced ovarian reserve due to malaria‑induced inflammation",
-     "No effect"
-    ],
-    "a": 2,
-    "e": "Severe malaria can impair ovarian function and reduce reserve.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "28‑year‑old woman, 18 months trying, history of untreated PID, regular cycles, BMI 22, no contraception.",
-    "qs": [
-     {
-      "q": "What three investigations should you order first?",
-      "a": "Semen analysis of partner, mid‑luteal progesterone, and hysterosalpingography to assess tubal patency."
-     },
-     {
-      "q": "If hysterosalpingography shows bilateral tubal blockage, what is the next management step?",
-      "a": "Discuss assisted reproduction; intra‑uterine insemination is ineffective, so refer for IVF if resources allow."
-     },
-     {
-      "q": "Which bedside sign would support ongoing PID and how is it elicited?",
-      "a": "Cervical motion tenderness: gentle movement of the cervix during bimanual exam causing pain indicates PID."
-     }
-    ]
-   },
-   {
-    "v": "32‑year‑old man, azoospermia on semen analysis, history of pesticide exposure, small firm testes, elevated FSH, low testosterone.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Primary testicular failure (Klinefelter‑like or toxic orchitis) causing azoospermia."
-     },
-     {
-      "q": "Which additional test helps differentiate obstructive from non‑obstructive azoospermia?",
-      "a": "Scrotal ultrasound to assess epididymal and testicular architecture; absence of dilated ducts suggests non‑obstructive."
-     },
-     {
-      "q": "What fertility option is realistic in this setting?",
-      "a": "If sperm retrieval is possible, consider ICSI; otherwise discuss donor sperm or adoption."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming normal FSH excludes premature ovarian insufficiency – early POI can have normal FSH.",
-   "Using the post‑coital test routinely – it is no longer recommended due to low predictive value.",
-   "Treating PID with doxycycline alone without covering chlamydia and gonorrhoea or noting pregnancy contraindication.",
-   "Confusing the progesterone thresholds (mixing ng/mL and nmol/L) – use consistent conversion.",
-   "Interpreting elevated FSH in men as normal testosterone – primary testicular failure usually has low testosterone.",
-   "Ordering hysterosalpingography without first confirming ovulation – ovulation must be proven before tubal assessment.",
-   "Neglecting to screen for HIV or TB, which can alter fertility and affect treatment choices.",
-   "Prescribing clomiphene as first‑line for PCOS without considering letrozole, which has better outcomes."
-  ],
-  "exam": [
-   "Define primary and secondary infertility and give the time frame used for diagnosis. — Primary infertility is never having achieved a pregnancy; secondary infertility is failure to conceive after a prior pregnancy. Diagnosis requires 12 months of regular unprotected intercourse.",
-   "What is the first bedside investigation for suspected pelvic inflammatory disease? — Perform a speculum exam looking for mucopurulent cervical discharge and a bimanual exam for cervical motion tenderness; a positive finding suggests PID.",
-   "Why is the post‑coital test no longer recommended routinely? — It has poor predictive value, low reproducibility, and does not change management; therefore guidelines have removed it from routine work‑up.",
-   "Interpret a mid‑luteal serum progesterone of 8 ng/mL (≈26 nmol/L). — Level is below the ovulation threshold (>30 nmol/L); suggests anovulation and warrants ovulation induction work‑up.",
-   "A woman has a normal FSH but irregular periods. Does this rule out premature ovarian insufficiency? — No; early or mild POI can have normal FSH, especially if only menstrual irregularity is present.",
-   "What does an elevated serum FSH with azoospermia indicate in a male? — Primary testicular failure (spermatogenic failure) – the testes are not producing sperm, leading to high gonadotropins.",
-   "Explain the significance of a serum TSH of 3.0 mIU/L in a woman trying to conceive. — TSH >2.5 mIU/L may impair fertility; treatment to lower TSH improves conception rates.",
-   "How would you differentiate tubal factor infertility from male factor on basic work‑up? — Normal semen analysis points to tubal factor; hysterosalpingography or laparoscopy then assesses tubal patency.",
-   "List three key history questions for infertility assessment. — Duration of trying, frequency of intercourse, timing relative to ovulation; menstrual pattern; prior STIs, PID, surgeries, contraceptive use, and exposure to toxins.",
-   "Describe how to perform a basic bimanual pelvic exam and what a positive cervical motion tenderness indicates. — Insert two fingers into the vagina, palpate uterus and adnexa; gently move the cervix. Pain on movement indicates PID or endometriosis.",
-   "What is the first‑line ovulation induction drug for PCOS and why? — Letrozole; it lowers estrogen feedback, increases FSH, has higher live‑birth rates and lower multiple‑pregnancy risk than clomiphene.",
-   "When is IVF indicated in low‑resource settings? — After thorough evaluation and failure of less invasive treatments, when tubal factor is irreversible or male factor is severe and resources allow.",
-   "A 28‑year‑old woman with untreated PID presents after 18 months of trying. What is the next step? — Obtain semen analysis, confirm ovulation (mid‑luteal progesterone), and assess tubal patency with hysterosalpingography.",
-   "A 32‑year‑old man has azoospermia on semen analysis. What is the most likely cause in a low‑resource setting? — Obstructive cause such as untreated epididymal infection or prior surgery; evaluate with scrotal ultrasound if available."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-09",
-  "checked": "2026-11-09",
-  "trimmed": 3
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

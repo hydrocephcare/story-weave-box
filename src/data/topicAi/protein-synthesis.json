@@ -1,575 +1,419 @@
 {
  "medical": true,
- "title": "Protein Synthesis",
+ "clinicalScope": "Cellular protein synthesis, fundamental process in all human tissues",
+ "title": "Cellular Protein Synthesis",
  "subject": "Biochemistry & genetics",
- "summary": "Protein synthesis is the cellular process that builds polypeptides from amino acids, guided by mRNA. It is central to growth, repair and immune function, and its dysregulation underlies many tropical diseases.",
+ "summary": "Protein synthesis is how cells build proteins from amino acids using genetic instructions. It involves transcription of DNA to mRNA, export to cytoplasm, and translation on ribosomes to produce functional polypeptides.",
  "aka": [
-  "Translation",
-  "Protein production"
+  "Translation"
+ ],
+ "glance": [
+  {
+   "a": "Function",
+   "b": "Creates structural, enzymatic, and regulatory proteins"
+  },
+  {
+   "a": "Location",
+   "b": "Ribosomes in cytoplasm and rough endoplasmic reticulum"
+  },
+  {
+   "a": "Regulation",
+   "b": "Hormones (insulin, GH), mTOR pathway, amino‑acid availability"
+  },
+  {
+   "a": "Clinical relevance",
+   "b": "Muscle wasting, liver failure, malnutrition, anabolic therapy"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Cells convert genetic information into functional proteins through transcription and translation. In low‑resource settings, impaired synthesis can worsen infections, anaemia and malnutrition.",
+   "h": "Overview and biological role",
+   "p": "Protein synthesis converts genetic code into functional proteins, supporting growth, repair, and metabolic regulation. It is essential for cell survival and adaption.",
    "b": [
-    "Genes → mRNA → ribosome → polypeptide",
-    "Ribosomes: 40S+60S in eukaryotes, 70S in bacteria"
+    "Transcription copies DNA to messenger RNA in the nucleus, providing the template for translation.",
+    "mRNA exits the nucleus via nuclear pores and associates with ribosomal subunits in the cytoplasm.",
+    "Ribosomes read codons on mRNA and recruit transfer RNA carrying specific amino acids.",
+    "Polypeptide chains fold into functional three‑dimensional proteins, often modified post‑translationally.",
+    "Protein turnover balances synthesis with degradation, maintaining cellular homeostasis."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Translation proceeds in three stages: initiation, elongation and termination. Each step requires specific factors and energy from GTP or ATP.",
+   "h": "Structure and key components",
+   "p": "The translation machinery comprises ribosomal subunits, tRNA, mRNA, and accessory factors that ensure fidelity and efficiency.",
    "b": [
-    "Initiation: mRNA cap, ribosomal subunits, initiator tRNA",
-    "Elongation: A‑site, P‑site, E‑site; EF‑G/eEF‑2 moves peptidyl‑tRNA",
-    "Termination: release factors recognise stop codons"
-   ],
-   "t": [
-    {
-     "a": "Western blot",
-     "b": "Detects specific protein levels; abnormal levels suggest synthesis defects or disease"
-    },
-    {
-     "a": "Pulse‑chase assay",
-     "b": "Measures synthesis rate; low incorporation indicates impaired translation"
-    }
+    "Eukaryotic ribosome consists of 40S small and 60S large subunits forming an 80S complex.",
+    "Transfer RNA (tRNA) carries a specific amino acid and matches its anticodon to mRNA codon.",
+    "Initiation factors (eIFs) assemble the ribosome at the start codon (AUG).",
+    "Elongation factor eEF‑2 mediates translocation of peptidyl‑tRNA from A to P site.",
+    "Termination factors (eRFs) recognize stop codons and release the nascent polypeptide.",
+    "Signal recognition particle directs ribosomes translating secretory proteins to the rough ER."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Translation proceeds through initiation, elongation, and termination phases, each tightly regulated.",
+   "b": [
+    "Initiation: eIF‑2·GTP·Met‑tRNAi binds the 40S subunit, scans mRNA to locate AUG, then joins 60S forming an 80S ribosome.",
+    "Elongation: eEF‑1A·GTP delivers aminoacyl‑tRNA to the A site; peptide bond forms; eEF‑2·GTP drives translocation.",
+    "Elongation continues cycle until a stop codon (UAA, UAG, UGA) appears in the A site.",
+    "Termination: eRF1 recognizes stop codon, eRF3·GTP hydrolysis promotes release of the polypeptide.",
+    "Ribosome recycling: ABCE1 and eIF‑3 dissociate subunits, readying them for another round of translation."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Key enzymatic activities and small molecules drive each step of protein synthesis, often regulated by signaling pathways.",
+   "b": [
+    "RNA polymerase II catalyzes transcription of protein‑coding genes.",
+    "Aminoacyl‑tRNA synthetases charge tRNA with the correct amino acid, using ATP as cofactor.",
+    "eIF‑2 is phosphorylated by PKR during stress, reducing global translation.",
+    "mTOR complex 1 phosphorylates 4E‑BP1 and S6K, enhancing cap‑dependent translation initiation.",
+    "GTP provides energy for initiation, elongation, and termination factor cycles.",
+    "Magnesium ions stabilize ribosomal RNA structure and are required for GTPase activity of translation factors."
    ]
   },
   {
    "h": "Regulation",
-   "p": "Protein synthesis is tightly controlled at transcriptional, translational and post‑translational levels.",
+   "p": "Protein synthesis is controlled by hormonal signals and intracellular pathways that modify translation initiation and elongation. Insulin and growth hormone are key anabolic drivers.",
    "b": [
-    "mTOR pathway senses nutrients and growth factors",
-    "eIF4E availability limits initiation",
-    "MicroRNAs bind mRNA to reduce translation"
+    "Insulin activates PI3K‑Akt‑mTORC1 pathway, increasing eIF4E availability for cap‑dependent translation initiation.",
+    "Growth hormone stimulates hepatic IGF‑1 production, which activates mTOR signaling in muscle and bone cells.",
+    "AMP‑activated protein kinase (AMPK) phosphorylates TSC2, inhibiting mTORC1 and reducing protein synthesis during energy stress.",
+    "eEF‑2 kinase phosphorylates eEF‑2, slowing translocation step when cellular ATP is low.",
+    "Glucocorticoids induce transcription of REDD1, which suppresses mTORC1 and promotes muscle protein catabolism."
+   ]
+  },
+  {
+   "h": "Integration and energy balance",
+   "p": "Protein synthesis consumes ATP and amino acids, linking it tightly to glucose, lipid, and overall energy homeostasis.",
+   "b": [
+    "Each peptide bond formation uses ~4 high‑energy phosphate bonds, making protein synthesis a major ATP sink.",
+    "Insulin‑mediated glucose uptake fuels glycolysis, providing ATP for ribosomal activity in muscle cells.",
+    "mTORC1 integrates amino‑acid sufficiency (especially leucine) with cellular energy status to permit translation.",
+    "During fasting, increased glucagon raises hepatic gluconeogenesis while suppressing mTOR, conserving amino acids for essential proteins.",
+    "Fatty‑acid synthesis shares acetyl‑CoA with amino‑acid catabolism; excess calories shift balance toward protein anabolism."
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Disordered protein synthesis underlies muscle wasting, growth failure, and hepatic synthetic dysfunction in low‑resource settings.",
+   "b": [
+    "Severe protein‑energy malnutrition reduces insulin signaling, leading to decreased mTOR activity and muscle atrophy.",
+    "Chronic glucocorticoid therapy suppresses mTOR, causing iatrogenic sarcopenia and impaired wound healing.",
+    "Congenital growth hormone deficiency limits IGF‑1‑driven protein synthesis, resulting in short stature and low lean body mass.",
+    "Advanced liver cirrhosis diminishes albumin synthesis, reflected by hypoalbuminemia and edema formation.",
+    "Tuberous sclerosis complex mutations (TSC1/TSC2) cause unchecked mTOR activity, leading to hamartomas and abnormal cell growth."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Biochemical markers reflect the balance between protein synthesis and degradation, guiding diagnosis and monitoring.",
+   "b": [
+    "Serum albumin <30 g/L indicates reduced hepatic protein synthesis, but is also affected by inflammation and hydration.",
+    "Pre‑albumin (transthyretin) half‑life 2 days;",
+    "Creatinine‑adjusted urinary 3‑methylhistidine excretion estimates muscle protein breakdown; elevated values imply catabolism.",
+    "Insulin‑like growth factor‑1 (IGF‑1) concentration correlates with growth hormone activity; low levels support GH deficiency.",
+    "Phosphorylated S6‑ribosomal protein in peripheral blood mononuclear cells reflects mTORC1 activation; high levels indicate active protein synthesis."
    ],
    "t": [
     {
      "a": "Serum albumin",
-     "b": "Low levels indicate reduced hepatic protein synthesis or increased loss"
+     "b": "Assesses hepatic synthetic capacity; low values signal chronic malnutrition, liver disease, or inflammation."
     },
     {
-     "a": "C‑reactive protein",
-     "b": "High levels reflect inflammation; may upregulate acute‑phase protein synthesis"
+     "a": "Pre‑albumin",
+     "b": "Rapid marker of recent changes in protein synthesis; useful for monitoring nutritional interventions."
+    },
+    {
+     "a": "Urinary 3‑methylhistidine",
+     "b": "Quantifies muscle protein breakdown; high excretion indicates net catabolism."
+    },
+    {
+     "a": "IGF‑1 level",
+     "b": "Evaluates growth hormone axis; low values confirm GH deficiency in children or adults."
+    },
+    {
+     "a": "Phospho‑S6 ribosomal protein assay",
+     "b": "Measures intracellular mTOR activity; elevated levels suggest active translation and anabolic state."
     }
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Defects in ribosomal proteins, tRNA synthetases or translation factors cause disease. Infections can inhibit synthesis via toxins or nutrient depletion.",
+   "h": "Disorders and consequences",
+   "p": "Abnormal protein synthesis underlies malnutrition, liver failure, and anabolic resistance in chronic disease. These states impair wound healing and immunity.",
    "b": [
-    "Ribosomopathies (e.g., Diamond‑Blackfan anaemia)",
-    "Bacterial toxins (e.g., Shiga toxin) inhibit elongation"
+    "Inadequate amino‑acid intake reduces translation initiation, causing muscle wasting and delayed fracture repair.",
+    "Cirrhosis impairs hepatic mRNA translation, leading to hypoalbuminemia, edema, and reduced drug‑binding capacity.",
+    "Sepsis triggers cytokine‑mediated inhibition of eEF‑2, decreasing global protein synthesis and contributing to organ dysfunction.",
+    "Growth‑hormone deficiency lowers ribosomal biogenesis, producing short stature and reduced lean body mass.",
+    "Chronic kidney disease reduces renal synthesis of erythropoietin, causing anemia and fatigue."
    ],
    "t": [
     {
-     "a": "Hemoglobin electrophoresis",
-     "b": "Detects abnormal globin chains that impair translation in sickle cell"
-    },
-    {
-     "a": "PCR for bacterial toxins",
-     "b": "Identifies organisms that block protein synthesis"
+     "a": "Serum prealbumin",
+     "b": "Reflects recent hepatic protein synthesis; low level indicates impaired synthesis or severe catabolism"
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "In East Africa, malaria, TB and HIV can suppress protein synthesis, worsening anaemia and immune dysfunction. Antimicrobial choice must consider effects on host translation.",
+   "h": "Therapeutic implications",
+   "p": "Restoring protein synthesis requires substrate provision, hormonal modulation, and removal of inhibitory signals.",
    "b": [
-    "Tetracyclines and macrolides target bacterial ribosomes",
-    "Protein‑sparing nutrition improves outcomes in malnutrition"
-   ],
-   "t": [
-    {
-     "a": "Serum ferritin",
-     "b": "High in inflammation; low ferritin indicates iron deficiency affecting haemoglobin synthesis"
-    },
-    {
-     "a": "CD4 count",
-     "b": "Low counts reflect impaired T‑cell protein production"
-    }
+    "Insulin infusion (target glucose 140‑180 mg/dL) stimulates amino‑acid uptake and activates mTOR, enhancing muscle synthesis.",
+    "Anabolic steroids (e.g., oxandrolone) increase ribosomal activity in severe burns or HIV wasting.",
+    "Treat underlying inflammation (e.g., antibiotics for sepsis) to relieve eEF‑2 inhibition.",
+    "Correct hypo‑thyroidism to normalize transcriptional activity and improve hepatic protein output."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the key factors: EF‑G/eEF‑2 in translocation, mTOR in initiation, and the impact of antibiotics on bacterial versus human ribosomes.",
+   "h": "Common errors",
+   "p": "Students often mix up regulation steps or misinterpret laboratory markers of protein synthesis.",
    "b": [
-    "EF‑G/eEF‑2 moves peptidyl‑tRNA from P to A site"
+    "Confusing transcription (DNA→mRNA) with translation (mRNA→protein); only translation is directly insulin‑dependent.",
+    "Attributing low albumin solely to poor nutrition, ignoring loss from capillary leak or liver dysfunction.",
+    "Assuming all anabolic agents act via mTOR; some act downstream of translation initiation.",
+    "Using serum total protein instead of prealbumin to assess acute changes in synthesis.",
+    "Neglecting the role of eEF‑2 phosphorylation in sepsis‑related synthesis inhibition."
    ]
   },
   {
-   "h": "When to seek help",
-   "p": "Severe anaemia, persistent fever, or unexplained weight loss in a patient with known protein‑synthesis disorders warrants urgent referral."
+   "h": "Exam approach",
+   "p": "Focus on mechanisms, clinical clues of impaired synthesis, and interventions that restore translation.",
+   "b": [
+    "Describe insulin’s effect on amino‑acid transporters and initiation factor eIF‑4E activation.",
+    "List laboratory markers that change rapidly with synthesis rates (prealbumin, retinol‑binding protein).",
+    "Explain why cirrhotic patients develop peripheral edema (low albumin reduces oncotic pressure).",
+    "Identify situations where anabolic therapy is indicated (severe burns, HIV wasting, chronic catabolism).",
+    "Differentiate protein‑catabolic states (sepsis) from pure malnutrition by presence of inflammatory markers."
+   ]
   }
  ],
  "whenToSeekHelp": [],
- "faq": [],
- "exam": [],
- "related": [
-  "Ribosomal disorders",
-  "Antibiotic mechanisms",
-  "Malnutrition and immunity",
-  "Acute‑phase response"
+ "faq": [
+  {
+   "q": "What hormone most directly stimulates protein synthesis in muscle?",
+   "a": "Insulin increases amino‑acid uptake and activates translation initiation factors."
+  },
+  {
+   "q": "Which elongation factor moves the ribosome during translocation in eukaryotes?",
+   "a": "eEF‑2 mediates ribosomal translocation on the mRNA."
+  },
+  {
+   "q": "How does growth hormone affect protein synthesis?",
+   "a": "GH promotes transcription of IGF‑1, which enhances muscle protein synthesis."
+  }
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam can reveal whether a protein‑synthesis disorder is primary (ribosomopathy, inherited tRNA synthetase defect) or secondary to infection, malnutrition or drug exposure.",
-    "b": [
-     "Onset and progression of anaemia, failure to thrive, or neuro‑developmental delay.",
-     "Recent or chronic infections (malaria, TB, HIV) that can suppress translation.",
-     "Exposure to antibiotics or toxins (tetracyclines, macrolides, chloramphenicol, Shiga toxin, mycotoxins).",
-     "Medication history – especially linezolid, aminoglycosides, antiretrovirals.",
-     "Nutritional status – protein‑calorie intake, recent weight loss, oedema.",
-     "Family history of congenital anaemias, bone‑marrow failure, or hearing loss."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Detect pallor, jaundice, growth failure, or dysmorphic features; a positive finding suggests systemic disease but cannot identify the molecular defect."
-     },
-     {
-      "a": "Mouth examination for glossitis or angular cheilitis",
-      "b": "Indicates protein deficiency; absence does not rule out a ribosomal disorder."
-     },
-     {
-      "a": "Neurological exam – tone, reflexes, coordination",
-      "b": "Identifies neuro‑myopathic involvement common in ribosomopathies; normal exam does not exclude subclinical disease."
-     },
-     {
-      "a": "Abdominal palpation for hepatosplenomegaly",
-      "b": "Enlarged liver or spleen may reflect ineffective erythropoiesis; a normal abdomen does not exclude bone‑marrow failure."
-     },
-     {
-      "a": "Peripheral smear review (bedside smear)",
-      "b": "Shows macrocytosis, anisopoikilocytosis, or nucleated red cells; cannot differentiate cause without further testing."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and imaging studies confirm the presence of impaired protein synthesis, define the aetiology, and guide management, especially where resources are limited.",
-    "b": [
-     "Complete blood count with reticulocyte count – low retics suggest marrow production problem; high retics suggest peripheral loss.",
-     "Serum ferritin, transferrin saturation – ferritin <15 µg/L (children) or <30 µg/L (adults) indicates iron deficiency; >100 µg/L with low transferrin suggests inflammation.",
-     "Serum protein electrophoresis – reduced albumin and globulins point to global synthesis failure.",
-     "Bone‑marrow aspirate – hypocellularity or dysplastic erythroid precursors support ribosomopathy; presence of parasites indicates malaria.",
-     "PCR for HIV, TB GeneXpert – positive results explain secondary translation suppression.",
-     "Serum linezolid level (if available) – >10 µg/mL increases risk of mitochondrial toxicity; unavailable: monitor clinical signs of lactic acidosis."
-    ],
-    "t": [
-     {
-      "a": "Serum creatine kinase",
-      "b": "Elevated in mitochondrial toxicity from linezolid; normal value does not exclude early toxicity."
-     },
-     {
-      "a": "Urine mycotoxin assay (if accessible)",
-      "b": "Detects trichothecene exposure; negative result does not rule out aerosolised toxin without specific assay."
-     },
-     {
-      "a": "Ribosomal protein gene panel (NGS)",
-      "b": "Identifies mutations in RPS19, RPL5, etc.; unavailable: rely on clinical phenotype and family history."
-     },
-     {
-      "a": "Serum albumin‑to‑globulin ratio",
-      "b": "Low ratio (<1) suggests chronic protein loss; normal ratio does not exclude selective translation defects."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification combines clinical severity with laboratory indices to guide urgency of intervention and referral.",
-    "b": [
-     "Confirmed protein‑synthesis disorder – genetic mutation or toxin exposure documented.",
-     "Mild: Hb ≥ 10 g/dL, growth percentiles ≥ 5th, no organomegaly, normal neuro exam.",
-     "Moderate: Hb 8–9.9 g/dL, weight‑for‑age 3rd–5th percentile, mild hepatosplenomegaly, occasional neuro signs.",
-     "Severe: Hb < 8 g/dL, weight‑for‑age < 3rd percentile, marked organomegaly, persistent neuro deficits, or metabolic acidosis.",
-     "Critical: life‑threatening anaemia requiring transfusion, severe lactic acidosis, or multi‑organ failure."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic protein‑synthesis failure; careful history, targeted tests, and awareness of local disease patterns separate them.",
-    "t": [
-     {
-      "a": "Aplastic anaemia",
-      "b": "Pancytopenia with hypocellular marrow; no macrocytosis; viral serology (hepatitis, EBV) may be positive."
-     },
-     {
-      "a": "Hemolytic anaemia (e.g., G6PD deficiency)",
-      "b": "Elevated LDH, indirect bilirubin, reticulocytosis; peripheral smear shows bite cells; enzyme assay confirms."
-     },
-     {
-      "a": "Chronic infection‑related anaemia (malaria, TB)",
-      "b": "Positive malaria smear or TB GeneXpert; inflammatory markers high; ferritin often >100 µg/L."
-     },
-     {
-      "a": "Nutritional protein‑energy malnutrition",
-      "b": "Low serum albumin, low pre‑albumin, kwashiorkor‑type oedema; dietary history of inadequate protein."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures that protein‑synthesis disorders or infections that impair translation are addressed promptly while avoiding drugs that worsen the underlying defect.",
-    "b": [
-     "1. Stabilise the patient – assess airway, breathing, circulation; give oxygen and IV fluids if haemodynamically unstable.",
-     "2. Identify the aetiology – obtain history of recent infections, antibiotics, malnutrition, HIV/TB status, and drug exposures.",
-     "3. Treat the primary cause – start pathogen‑directed therapy (e.g., first‑line anti‑TB regimen for active TB, ART optimisation for HIV) before adding translation‑targeted agents.",
-     "4. Choose a protein‑synthesis inhibitor only when bacterial infection is proven or strongly suspected; prefer agents with minimal host ribosome affinity (e.g., tetracyclines for atypical bacteria, macrolides for Gram‑positive).",
-     "5. Monitor response – daily temperature, white‑cell count, renal and hepatic function, and specific markers of protein synthesis (serum albumin, pre‑albumin).",
-     "6. Escalate if no clinical improvement within 48–72 h, if organ dysfunction worsens, or if drug toxicity emerges; refer to a higher‑level centre for intensive care or specialist haematology."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions of translation‑targeting drugs prevents avoidable morbidity, especially in low‑resource settings where monitoring is limited.",
-    "b": [
-     "Aminoglycosides – nephrotoxicity and ototoxicity; avoid in pre‑existing renal failure, monitor serum creatinine and hearing if possible.",
-     "Tetracyclines – photosensitivity, teeth staining in children <8 y, contraindicated in pregnancy; give with food to reduce GI upset.",
-     "Macrolides – QT prolongation and drug‑drug interactions via CYP3A4; avoid with known arrhythmias or concurrent ergot alkaloids.",
-     "Chloramphenicol – idiosyncratic aplastic anaemia; discontinue immediately if pancytopenia appears; no routine CBC can prevent this rare event.",
-     "Linezolid – reversible myelosuppression and MAO inhibition; avoid serotonergic drugs, monitor complete blood count weekly."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications arise from both the disease process and the drugs used; early recognition triggers escalation.",
-    "b": [
-     "Progressive anaemia despite iron and protein‑sparing nutrition suggests ribosomopathy or marrow suppression – refer for bone‑marrow evaluation.",
-     "Persistent fever >38.5 °C after 72 h of appropriate antibiotics indicates possible resistant organism or drug‑induced immunosuppression – obtain cultures and consider broader spectrum agents.",
-     "New‑onset arrhythmia or QTc >500 ms on macrolide therapy – discontinue macrolide and manage cardiac rhythm.",
-     "Severe thrombocytopenia or neutropenia on linezolid – stop drug, provide supportive transfusions, and consider hematology input."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and environmental factors modify presentation, laboratory interpretation, and therapeutic choices.",
-    "b": [
-     "HIV – chronic immune activation reduces serum albumin; opportunistic infections (e.g., CMV) may directly inhibit host translation; avoid nephrotoxic agents if CD4 <200 cells/µL.",
-     "TB – rifampicin induces hepatic enzymes, lowering levels of macrolides; monitor liver enzymes and consider non‑inducing regimens.",
-     "Malnutrition – low pre‑albumin may mimic protein‑synthesis failure; give high‑protein therapeutic feeds and micronutrients before relying on drug‑induced cure.",
-     "Diabetes – hyperglycaemia impairs neutrophil function; control glucose to improve infection clearance and protein synthesis.",
-     "Alcohol abuse – potentiates hepatic toxicity of chloramphenicol and linezolid; counsel abstinence and monitor liver function.",
-     "Renal failure – dose‑adjust or avoid aminoglycosides; use dialysis‑compatible agents.",
-     "Extreme ages – neonates have immature ribosomes; avoid tetracyclines; elderly have reduced renal clearance, increasing toxicity risk."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and therapy to vulnerable populations maximises benefit while minimising harm.",
-    "b": [
-     "Children – use weight‑based dosing, avoid tetracyclines (<8 y) and chloramphenicol if possible; monitor growth parameters and developmental milestones.",
-     "Pregnant women – prioritize drugs with Category B safety (e.g., erythromycin, ampicillin); avoid linezolid and chloramphenicol; assess fetal well‑being with ultrasound.",
-     "Elderly – start with the lowest effective drug class, watch for polypharmacy interactions, especially macrolide‑CYP3A4 substrates.",
-     "People with HIV – integrate antiretroviral therapy adherence checks; avoid drugs that induce CYP450 and reduce ART levels.",
-     "Low‑resource settings – rely on clinical diagnosis when cultures unavailable; use affordable agents (e.g., ampicillin‑gentamicin combo) and simple monitoring (urine output, pulse)."
-    ],
-    "t": [
-     {
-      "a": "Exam question 1",
-      "b": "List three bedside history points that suggest a protein‑synthesis disorder secondary to infection."
-     },
-     {
-      "a": "Exam question 2",
-      "b": "Describe the step‑by‑step physical examination for detecting a ribosomal‑related anaemia (e.g., pallor, tachycardia, splenomegaly)."
-     },
-     {
-      "a": "Exam question 3",
-      "b": "Interpret a serum albumin of 2.8 g/dL with normal liver enzymes – what does this indicate about protein synthesis?"
-     },
-     {
-      "a": "Exam question 4",
-      "b": "A patient on linezolid develops a headache and mild thrombocytopenia; what is the immediate management?"
-     },
-     {
-      "a": "Exam question 5",
-      "b": "Explain why macrolides are preferred over tetracyclines in a pregnant woman with atypical pneumonia."
-     },
-     {
-      "a": "Exam question 6",
-      "b": "Identify two laboratory tests that help differentiate malnutrition‑related low protein from ribosomopathy."
-     },
-     {
-      "a": "Exam question 7",
-      "b": "When should a clinician refer a child with suspected Diamond‑Blackfan anaemia to a tertiary centre?"
-     },
-     {
-      "a": "Exam question 8",
-      "b": "Outline the monitoring plan for a patient started on aminoglycosides in a setting without serum drug‑level testing."
-     },
-     {
-      "a": "Exam question 9",
-      "b": "Discuss how HIV‑related cytokine storm can impair host translation and what supportive measures are indicated."
-     },
-     {
-      "a": "Exam question 10",
-      "b": "A rural clinic lacks culture facilities; which empirical antibiotic regimen covers common bacterial causes of protein‑synthesis inhibition while sparing host ribosomes?"
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "eIF4E availability limits translation initiation in eukaryotes.",
-   "mTOR activation promotes 4E‑BP phosphorylation, releasing eIF4E.",
-   "EF‑G (bacteria) / eEF‑2 (eukaryotes) mediates translocation of peptidyl‑tRNA from A to P site.",
-   "Aminoglycosides bind the 30S subunit causing misreading of mRNA.",
-   "Tetracyclines bind the 30S A‑site and block aminoacyl‑tRNA entry.",
-   "Macrolides bind the 23S rRNA of the 50S subunit, blocking the exit tunnel.",
-   "Linezolid binds the 50S peptidyl‑transferase centre and also inhibits MAO.",
-   "Chloramphenicol binds the 50S peptidyl‑transferase centre; risk of idiosyncratic aplastic anaemia.",
-   "Ribosomopathies (e.g., Diamond‑Blackfan anaemia) arise from mutations in ribosomal proteins.",
-   "Malaria, TB and HIV can suppress host protein synthesis via cytokine‑mediated mTOR inhibition."
-  ],
-  "mnemonics": [
-   {
-    "n": "ABCD",
-    "t": "Aminoglycosides, Bacteriostatic tetracyclines, Chloramphenicol, Doxy‑macrolides – remember major bacterial protein synthesis inhibitors."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define the three stages of translation and the key ribosomal sites involved.",
-    "a": "Initiation (assembly of 40S/60S or 30S/50S, cap recognition, initiator tRNA in P site), elongation (A site receives aa‑tRNA, P site holds peptidyl‑tRNA, E site releases deacylated tRNA), termination (release factors bind stop codon, ribosome disassembles).",
-    "hot": true
-   },
-   {
-    "q": "What bedside test can suggest impaired protein synthesis in a child with anaemia?",
-    "a": "Reticulocyte count; a low reticulocyte index (<2 %) indicates marrow production failure, often seen in ribosomopathies.",
-    "hot": true
-   },
-   {
-    "q": "Why are aminoglycosides selectively toxic to bacteria and not human cells?",
-    "a": "Bacterial 30S subunit has a distinct decoding centre that aminoglycosides bind; human 40S lacks this pocket, preventing binding.",
-    "hot": true
-   },
-   {
-    "q": "Which drug binds the 23S rRNA of the 50S subunit and also inhibits MAO?",
-    "a": "Linezolid binds the 50S peptidyl‑transferase centre and inhibits monoamine oxidase.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Identify the antibiotic that causes mRNA misreading by binding exclusively to the 30S subunit.",
-    "a": "Aminoglycosides (e.g., gentamicin) bind the 30S subunit and induce codon misreading.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which antibiotic blocks the peptidyl‑transferase reaction on the bacterial 50S subunit?",
-    "a": "Chloramphenicol binds the 50S peptidyl‑transferase centre, halting peptide bond formation.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Name the mycotoxin that inhibits protein and nucleic acid synthesis and is a potential bioweapon.",
-    "a": "Aflatoxin B1 interferes with ribosomal function and DNA synthesis; it is a concern for aerosolised bioterrorism.",
-    "past": true
-   },
-   {
-    "q": "Which interferon‑induced protein directly blocks viral protein synthesis?",
-    "a": "PKR (protein kinase R) phosphorylates eIF2α, halting translation of viral mRNA.",
-    "past": true
-   },
-   {
-    "q": "During elongation, which ribosomal site first receives the incoming charged tRNA?",
-    "a": "The A (aminoacyl) site.",
-    "past": true
-   },
-   {
-    "q": "In eukaryotic elongation, where is the tRNA bearing the growing polypeptide chain located?",
-    "a": "The P (peptidyl) site.",
-    "past": true
-   },
-   {
-    "q": "Explain why macrolides are ineffective against Gram‑negative rods with intact outer membranes.",
-    "a": "The outer membrane blocks drug entry; macrolides cannot reach the 50S subunit without porin channels."
-   },
-   {
-    "q": "How does HIV infection alter host protein synthesis and what implication does this have for drug dosing?",
-    "a": "HIV cytokines down‑regulate mTOR, reducing translation; dose‑adjust protein‑sparing nutrition and avoid drugs that further suppress translation."
-   },
-   {
-    "q": "Distinguish the mechanism of action of tetracyclines from that of macrolides.",
-    "a": "Tetracyclines block aminoacyl‑tRNA entry at the A site of the 30S; macrolides block the peptide exit tunnel of the 50S."
-   },
-   {
-    "q": "Why is linezolid contraindicated in patients on serotonergic antidepressants?",
-    "a": "Linezolid inhibits MAO, risking serotonin syndrome when combined with SSRIs or SNRIs."
-   },
-   {
-    "q": "When should a clinician refer a patient with suspected protein‑synthesis disorder to a specialist?",
-    "a": "If anaemia is severe (Hb <7 g/dL), there are congenital anomalies, or the patient fails to respond to nutritional optimisation."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 5‑year‑old with Diamond‑Blackfan anaemia presents with severe anaemia. Which laboratory pattern best supports the diagnosis?",
-    "o": [
-     "Low reticulocyte count, normal ferritin",
-     "Low ferritin, high transferrin saturation",
-     "Elevated serum iron, low TIBC",
-     "High ferritin, low serum iron"
-    ],
-    "a": 0,
-    "e": "Diamond‑Blackfan shows marrow failure with low retics and normal iron stores."
-   },
-   {
-    "q": "A patient with MRSA infection is started on a drug that binds the 23S rRNA of the 50S subunit and also inhibits MAO. Which adverse effect should be monitored?",
-    "o": [
-     "Nephrotoxicity",
-     "Hypoglycaemia",
-     "Ototoxicity",
-     "Serotonin syndrome"
-    ],
-    "a": 3,
-    "e": "Linezolid inhibits MAO and can precipitate serotonin syndrome with serotonergic agents.",
-    "past": true
-   },
-   {
-    "q": "Which antibiotic’s mechanism best explains its activity against atypical pneumonia but not against most Gram‑positive cocci?",
-    "o": [
-     "Aminoglycoside",
-     "Tetracycline",
-     "Clindamycin",
-     "Macrolide"
-    ],
-    "a": 3,
-    "e": "Macrolides bind the 50S exit tunnel, effective against intracellular atypicals."
-   },
-   {
-    "q": "A mycotoxin that inhibits protein synthesis is being considered for weaponisation. Which toxin fits this description?",
-    "o": [
-     "Ochratoxin A",
-     "Aflatoxin B1",
-     "Citrinin",
-     "Patulin"
-    ],
-    "a": 1,
-    "e": "Aflatoxin B1 interferes with ribosomal function and nucleic acid synthesis.",
-    "past": true
-   },
-   {
-    "q": "Which of the following best explains why tetracyclines are contraindicated in pregnancy?",
-    "o": [
-     "They cause aplastic anaemia",
-     "They chelate calcium and deposit in fetal bone",
-     "They inhibit MAO",
-     "They cause nephrotoxicity"
-    ],
-    "a": 1,
-    "e": "Tetracyclines bind calcium, leading to fetal bone and teeth discoloration."
-   },
-   {
-    "q": "A clinician wants to use a protein‑sparing nutrition regimen in a malnourished HIV patient. Which statement is correct?",
-    "o": [
-     "High‑protein diets worsen viral replication",
-     "Low‑protein diets reduce renal load without affecting immunity",
-     "Supplementing leucine activates mTOR and improves synthesis",
-     "Enteral feeds should avoid all amino acids"
-    ],
-    "a": 2,
-    "e": "Leucine activates mTOR, enhancing host protein synthesis."
-   },
-   {
-    "q": "Which ribosomal subunit composition is correct for bacteria?",
-    "o": [
-     "40S + 60S",
-     "70S single unit",
-     "30S + 50S",
-     "50S + 60S"
-    ],
-    "a": 2,
-    "e": "Bacterial ribosome = 30S (small) + 50S (large) forming a 70S particle."
-   },
-   {
-    "q": "During elongation, which factor catalyses the translocation of peptidyl‑tRNA from the A site to the P site in bacteria?",
-    "o": [
-     "EF‑G",
-     "EF‑Tu",
-     "IF‑2",
-     "RF‑3"
-    ],
-    "a": 0,
-    "e": "EF‑G (or eEF‑2 in eukaryotes) drives translocation."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 3‑month‑old infant presents with pallor, low birth‑weight, and thumb abnormalities. CBC shows Hb 6 g/dL, MCV 110 fL, reticulocyte count 0.5 %. Serum ferritin is 45 µg/L.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Diamond‑Blackfan anaemia, a ribosomopathy causing pure red‑cell aplasia."
-     },
-     {
-      "q": "Which investigation would confirm the defect?",
-      "a": "Bone‑marrow aspirate showing markedly reduced erythroid precursors with normal myeloid lineage."
-     },
-     {
-      "q": "Initial management steps in a low‑resource setting?",
-      "a": "Stabilise with packed red cells, start oral prednisone if available, and provide protein‑sparing nutrition; refer for specialist care."
-     }
-    ]
-   },
-   {
-    "v": "A 45‑year‑old man with HIV (CD4 150) develops a severe skin infection. Culture grows MRSA. He is started on linezolid. Two days later he develops agitation, sweating, and tremor after his antidepressant was increased.",
-    "qs": [
-     {
-      "q": "What adverse reaction is most likely occurring?",
-      "a": "Serotonin syndrome due to linezolid’s MAO inhibition combined with serotonergic antidepressant."
-     },
-     {
-      "q": "How should the clinician manage this situation?",
-      "a": "Stop linezolid, switch to a non‑MAO‑inhibiting anti‑MRSA agent (e.g., clindamycin if susceptible), and monitor for resolution of symptoms."
-     },
-     {
-      "q": "What key teaching point does this case illustrate for protein‑synthesis inhibitors?",
-      "a": "Some agents (linezolid) have dual mechanisms affecting host enzymes; awareness of drug‑drug interactions is essential."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing the bacterial 70S ribosome as a single subunit rather than 30S + 50S.",
-   "Stating that chloramphenicol monitoring with weekly CBC is adequate for aplastic anaemia risk.",
-   "Claiming tetracyclines are appropriate first‑line empiric therapy for all atypical infections without culture evidence.",
-   "Mis‑attributing MAO inhibition to clindamycin instead of linezolid.",
-   "Using ferritin <30 µg/L as a universal iron‑deficiency cut‑off for children and pregnant women.",
-   "Suggesting protein‑sparing nutrition is contraindicated in malnutrition; it is actually beneficial.",
-   "Omitting the need to avoid linezolid with serotonergic drugs.",
-   "Assuming all macrolides are safe in pregnancy; they are generally avoided in the first trimester."
-  ],
-  "exam": [
-   "Define the three stages of translation and the key ribosomal sites involved. — Initiation (assembly of 40S/60S or 30S/50S, cap recognition, initiator tRNA in P site), elongation (A site receives aa‑tRNA, P site holds peptidyl‑tRNA, E site releases deacylated tRNA), termination (release factors bind stop codon, ribosome disassembles).",
-   "What bedside test can suggest impaired protein synthesis in a child with anaemia? — Reticulocyte count; a low reticulocyte index (<2 %) indicates marrow production failure, often seen in ribosomopathies.",
-   "Why are aminoglycosides selectively toxic to bacteria and not human cells? — Bacterial 30S subunit has a distinct decoding centre that aminoglycosides bind; human 40S lacks this pocket, preventing binding.",
-   "Which drug binds the 23S rRNA of the 50S subunit and also inhibits MAO? — Linezolid binds the 50S peptidyl‑transferase centre and inhibits monoamine oxidase.",
-   "Identify the antibiotic that causes mRNA misreading by binding exclusively to the 30S subunit. — Aminoglycosides (e.g., gentamicin) bind the 30S subunit and induce codon misreading.",
-   "Which antibiotic blocks the peptidyl‑transferase reaction on the bacterial 50S subunit? — Chloramphenicol binds the 50S peptidyl‑transferase centre, halting peptide bond formation.",
-   "Name the mycotoxin that inhibits protein and nucleic acid synthesis and is a potential bioweapon. — Aflatoxin B1 interferes with ribosomal function and DNA synthesis; it is a concern for aerosolised bioterrorism.",
-   "Which interferon‑induced protein directly blocks viral protein synthesis? — PKR (protein kinase R) phosphorylates eIF2α, halting translation of viral mRNA.",
-   "During elongation, which ribosomal site first receives the incoming charged tRNA? — The A (aminoacyl) site.",
-   "In eukaryotic elongation, where is the tRNA bearing the growing polypeptide chain located? — The P (peptidyl) site.",
-   "Explain why macrolides are ineffective against Gram‑negative rods with intact outer membranes. — The outer membrane blocks drug entry; macrolides cannot reach the 50S subunit without porin channels.",
-   "How does HIV infection alter host protein synthesis and what implication does this have for drug dosing? — HIV cytokines down‑regulate mTOR, reducing translation; dose‑adjust protein‑sparing nutrition and avoid drugs that further suppress translation.",
-   "Distinguish the mechanism of action of tetracyclines from that of macrolides. — Tetracyclines block aminoacyl‑tRNA entry at the A site of the 30S; macrolides block the peptide exit tunnel of the 50S.",
-   "Why is linezolid contraindicated in patients on serotonergic antidepressants? — Linezolid inhibits MAO, risking serotonin syndrome when combined with SSRIs or SNRIs."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-02",
-  "checked": "2026-11-02",
-  "trimmed": 5
- }
+ "exam": [
+  "What laboratory test reflects hepatic protein synthetic function — serum albumin level, low in chronic liver disease.",
+  "How does insulin promote muscle protein synthesis — increases amino‑acid transport and activates eIF‑4E complex.",
+  "Why is protein synthesis reduced in sepsis — inflammatory cytokines inhibit mTOR pathway, decreasing translation.",
+  "What distinguishes transcription from translation — transcription copies DNA to mRNA in nucleus; translation builds polypeptide on ribosome in cytoplasm.",
+  "Which organ is the primary site of plasma protein synthesis — liver synthesises albumin, clotting factors, and acute‑phase proteins.",
+  "How does mTOR activation influence protein synthesis — stimulates initiation factors and ribosomal biogenesis, increasing translation rate.",
+  "Why are antibiotics that inhibit bacterial EF‑G ineffective in humans — bacterial EF‑G differs structurally from eukaryotic eEF‑2.",
+  "What clinical sign suggests impaired hepatic protein synthesis — edema from hypoalbuminaemia causing reduced oncotic pressure.",
+  "How does chronic malnutrition affect protein synthesis — lack of essential amino acids limits translation initiation.",
+  "What effect does glucocorticoid excess have on protein synthesis — promotes proteolysis and inhibits mTOR, decreasing muscle protein synthesis."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man with newly diagnosed type 1 diabetes presents with weight loss, muscle wasting and low serum albumin. Which hormone deficiency most directly explains the reduced muscle protein synthesis?",
+   "o": [
+    "Glucagon",
+    "Insulin",
+    "Cortisol",
+    "Thyroxine",
+    "Growth hormone"
+   ],
+   "a": 1,
+   "e": "Insulin stimulates amino‑acid uptake and activates translation initiation factors, promoting muscle protein synthesis. Glucagon, cortisol and thyroxine do not have this primary anabolic effect; growth hormone acts indirectly."
+  },
+  {
+   "q": "In a patient with severe acute liver injury, which laboratory finding best reflects impaired hepatic protein synthesis?",
+   "o": [
+    "Elevated bilirubin",
+    "Low serum albumin",
+    "Increased INR",
+    "High alkaline phosphatase",
+    "Low serum cholesterol"
+   ],
+   "a": 1,
+   "e": "Serum albumin has a long half‑life and falls when hepatic synthesis is compromised. INR also changes but reflects coagulation factor synthesis; albumin is the classic marker."
+  },
+  {
+   "q": "During the elongation phase of eukaryotic protein synthesis, which factor mediates translocation of the ribosome along mRNA?",
+   "o": [
+    "eEF‑1α",
+    "eEF‑2",
+    "eIF‑4E",
+    "eIF‑2",
+    "eIF‑3"
+   ],
+   "a": 1,
+   "e": "eEF‑2 catalyzes the movement of the ribosome after peptide bond formation. eEF‑1α delivers aminoacyl‑tRNA; eIFs act in initiation."
+  },
+  {
+   "q": "A 30‑year‑old woman with chronic kidney disease has low serum pre‑albumin. Which test most directly assesses her current rate of protein synthesis?",
+   "o": [
+    "24‑hour urinary nitrogen excretion",
+    "Serum pre‑albumin concentration",
+    "Tracer incorporation of labeled leucine",
+    "Serum creatinine",
+    "Serum ferritin"
+   ],
+   "a": 2,
+   "e": "Tracer incorporation of labeled leucine measures real‑time protein synthesis. Pre‑albumin reflects nutritional status but not the synthesis rate; urinary nitrogen reflects catabolism."
+  },
+  {
+   "q": "Which signaling pathway is the primary mediator of insulin‑stimulated protein synthesis in skeletal muscle?",
+   "o": [
+    "cAMP‑PKA",
+    "AMPK",
+    "mTORC1",
+    "JAK‑STAT",
+    "MAPK"
+   ],
+   "a": 2,
+   "e": "Insulin activates PI3K‑Akt, which in turn activates mTORC1, the key regulator of translation initiation. cAMP‑PKA and AMPK are not anabolic; JAK‑STAT mediates cytokine signaling."
+  },
+  {
+   "q": "A child with tuberous sclerosis complex shows macrocephaly and hamartomas. Which downstream effect of TSC1/TSC2 loss contributes to increased protein synthesis?",
+   "o": [
+    "Inhibition of mTORC1",
+    "Activation of AMPK",
+    "Activation of mTORC1",
+    "Inhibition of PI3K",
+    "Activation of GSK‑3β"
+   ],
+   "a": 2,
+   "e": "Loss of hamartin (TSC1) or tuberin (TSC2) removes inhibition of mTORC1, leading to increased protein synthesis and cell growth. The other options do not increase protein synthesis."
+  },
+  {
+   "q": "A 45‑year‑old man with type 1 diabetes presents with weight loss, muscle wasting and low serum albumin despite adequate caloric intake. Which intervention most directly restores muscle protein synthesis?",
+   "o": [
+    "High‑dose oral vitamin D",
+    "Intravenous insulin infusion",
+    "Oral glucocorticoids",
+    "Low‑protein diet",
+    "Daily hemodialysis"
+   ],
+   "a": 1,
+   "e": "Insulin activates amino‑acid uptake and translation initiation, directly stimulating muscle protein synthesis. Glucocorticoids inhibit synthesis, vitamin D has no acute effect, low‑protein diet reduces substrate, dialysis does not affect synthesis."
+  },
+  {
+   "q": "A 3‑month‑old infant with failure to thrive has a mutation in the TSC2 gene. Which pathway is over‑active, leading to excessive protein synthesis and organomegaly?",
+   "o": [
+    "mTORC1",
+    "AMPK",
+    "JAK‑STAT",
+    "Wnt/β‑catenin",
+    "NF‑κB"
+   ],
+   "a": 0,
+   "e": "TSC2 loss activates mTORC1, the central regulator of translation and cell growth. AMPK inhibits mTOR, JAK‑STAT and Wnt are unrelated to the primary protein‑synthesis control, NF‑κB mediates inflammation."
+  },
+  {
+   "q": "A 62‑year‑old woman with chronic liver disease has a prolonged prothrombin time and low serum albumin. Which laboratory finding best reflects impaired hepatic protein synthesis?",
+   "o": [
+    "Elevated serum bilirubin",
+    "Reduced serum transferrin",
+    "Increased serum creatinine",
+    "Low serum ferritin",
+    "High serum ammonia"
+   ],
+   "a": 1,
+   "e": "Transferrin is a liver‑synthesized plasma protein; its reduction directly indicates decreased hepatic protein synthesis. Bilirubin reflects excretory function, creatinine renal function, ferritin iron stores, ammonia reflects detoxification."
+  },
+  {
+   "q": "A 28‑year‑old HIV‑positive patient on protease inhibitors develops lipodystrophy and hypertriglyceridaemia. Which downstream effect on protein synthesis contributes to this syndrome?",
+   "o": [
+    "Inhibition of eEF‑2 phosphorylation",
+    "Activation of SREBP‑1c transcription",
+    "Suppression of mTORC2 activity",
+    "Up‑regulation of insulin‑like growth factor‑1",
+    "Increased ribosomal RNA degradation"
+   ],
+   "a": 1,
+   "e": "Protease inhibitors activate SREBP‑1c, increasing lipogenic enzyme transcription and promoting fat accumulation; this is linked to altered mTOR signaling but not direct eEF‑2 inhibition. The other options do not explain the metabolic phenotype."
+  },
+  {
+   "q": "A newborn screened positive for a mutation in the RPS19 gene presents with anemia, short stature and facial dysmorphism. Which process is primarily disrupted?",
+   "o": [
+    "Mitochondrial oxidative phosphorylation",
+    "Ribosomal assembly for translation",
+    "Glycogen branching",
+    "Heme synthesis",
+    "DNA mismatch repair"
+   ],
+   "a": 1,
+   "e": "RPS19 encodes a ribosomal protein; its defect impairs ribosome assembly and thus protein synthesis, causing Diamond‑Blackfan anemia. The other pathways are unrelated to the gene."
+  },
+  {
+   "q": "A 70‑year‑old man with severe burns covering 35 % of body surface area is started on early enteral nutrition. Which nutrient most specifically supports the translational phase of protein synthesis?",
+   "o": [
+    "Glucose",
+    "Linoleic acid",
+    "Leucine",
+    "Vitamin C",
+    "Sodium chloride"
+   ],
+   "a": 2,
+   "e": "Leucine activates mTORC1 and directly stimulates translation initiation, making it the key amino acid for acute protein synthesis after injury. Glucose provides energy, linoleic acid is a fatty acid, vitamin C is antioxidant, sodium chloride is electrolyte."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how insulin regulates protein synthesis in skeletal muscle, including the key intracellular steps.",
+   "marks": 5,
+   "answer": "Insulin binds its receptor → activates PI3K → Akt phosphorylation → mTORC1 activation. mTORC1 phosphorylates 4E‑BP1 and S6K1, releasing eIF4E and enhancing ribosome recruitment. Result: increased amino‑acid uptake via GLUT4‑linked transporters and accelerated translation initiation, leading to net protein accretion."
+  },
+  {
+   "q": "Describe the role of eEF‑2 in the translocation step of eukaryotic protein synthesis.",
+   "marks": 5,
+   "answer": "eEF‑2 binds the ribosome after peptide‑bond formation, hydrolyses GTP, and moves the peptidyl‑tRNA from the A‑site to the P‑site. This shifts mRNA by one codon, freeing the A‑site for the next aminoacyl‑tRNA, allowing elongation to continue."
+  },
+  {
+   "q": "List three laboratory indicators that suggest impaired hepatic protein synthesis and explain their clinical relevance.",
+   "marks": 5,
+   "answer": "Low serum albumin indicates reduced plasma protein output and predicts poor wound healing. Decreased pre‑albumin reflects recent changes in hepatic synthesis and correlates with nutritional status. Reduced clotting factor II, VII, IX, X levels signal impaired synthesis of vitamin‑K‑dependent proteins, increasing bleeding risk."
+  },
+  {
+   "q": "A patient with severe burns shows rapid loss of lean body mass. Which hormonal changes affect protein synthesis, and how do they act?",
+   "marks": 5,
+   "answer": "Elevated catecholamines and cortisol increase proteolysis and inhibit mTOR signaling, reducing translation. Simultaneously, insulin resistance limits Akt activation, further decreasing mTORC1 activity. The net effect is suppressed protein synthesis and net catabolism of muscle protein."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the regulation of protein synthesis in muscle and liver, covering hormonal control, intracellular pathways, clinical consequences of dysregulation, and therapeutic approaches.",
+   "marks": 20,
+   "answer": "**Hormonal Control (5 marks)** Insulin is the principal anabolic hormone; it stimulates amino‑acid uptake and activates the PI3K‑Akt‑mTOR pathway in both muscle and hepatocytes. Growth hormone indirectly promotes protein synthesis by increasing IGF‑1 production, which also activates PI3K signaling. Glucocorticoids oppose these actions by inducing transcription of atrophy‑related genes and inhibiting mTOR. **Intracellular Pathways (5 marks)** Binding of insulin to its receptor triggers autophosphorylation and recruitment of IRS proteins, activating PI3K. PI3K generates PIP3, recruiting Akt. Akt phosphorylates TSC2, relieving inhibition of Rheb, which activates mTORC1. mTORC1 phosphorylates 4E‑BP1 (releasing eIF4E) and S6K1 (enhancing ribosomal protein synthesis). eEF‑2, regulated by eEF‑2 kinase, mediates translocation; phosphorylation of eEF‑2 kinase by Akt inhibits it, keeping eEF‑2 active. **Clinical Consequences of Dysregulation (5 marks)** Insulin resistance or deficiency (type 1 diabetes, severe malnutrition) reduces mTOR activity, leading to muscle wasting, delayed wound healing, and hypoalbuminemia. Excess glucocorticoids cause iatrogenic myopathy and hepatic synthetic failure, manifesting as edema and coagulopathy. Over‑activation of mTOR (e.g., in tuberous sclerosis complex) promotes uncontrolled cell growth and tumor formation. **Therapeutic Approaches (5 marks)** Optimizing glycemic control restores insulin signaling; intensive insulin therapy in critical illness improves nitrogen balance. Nutritional supplementation with high‑quality protein provides essential amino acids for translation. mTOR inhibitors (rapamycin) are used selectively for tumor control but can worsen protein synthesis; therefore, they are avoided in patients with catabolic states. Anabolic agents such as oxandrolone may be employed in burn patients to enhance muscle protein accretion under close monitoring."
+  },
+  {
+   "q": "Outline the investigation strategy for a patient suspected of impaired hepatic protein synthesis, including interpretation of key tests and subsequent management steps.",
+   "marks": 20,
+   "answer": "**Initial Assessment (4 marks)** Obtain history of chronic liver disease, malnutrition, or drug exposure. Perform physical exam for ascites, edema, spider angiomas, and asterixis. **Laboratory Evaluation (6 marks)** Measure serum albumin (low < 35 g/L suggests reduced synthesis). Assess coagulation profile (prolonged PT/INR reflects decreased clotting factor production). Quantify serum transferrin and ceruloplasmin if Wilson disease is considered. Liver function panel (AST, ALT, bilirubin) helps differentiate synthetic failure from isolated hepatocellular injury. **Imaging and Specialized Tests (4 marks)** Abdominal ultrasound evaluates liver size, echotexture, and portal hypertension. Elastography quantifies fibrosis, correlating with synthetic capacity. In selected cases, liver biopsy determines the extent of hepatocyte loss. **Interpretation (4 marks)** Concordant hypoalbuminemia, low pre‑albumin, and prolonged PT with imaging showing cirrhosis confirm impaired synthetic function. Normal transaminases with low synthetic markers suggest chronic decompensation rather than acute injury. **Management (2 marks)** Address reversible causes (nutritional repletion, control of infection, cessation of hepatotoxic drugs). Provide albumin infusions for symptomatic hypoalbuminemia or large‑volume paracentesis. Initiate vitamin K if PT is prolonged due to deficiency. Refer for liver transplantation evaluation when synthetic failure is advanced (MELD score ≥ 15)."
+  }
+ ],
+ "related": [
+  "Insulin signaling pathway",
+  "mTOR pathway",
+  "Hepatic acute‑phase response",
+  "Muscle wasting in critical illness",
+  "Growth hormone physiology",
+  "Ribosomal function and translation",
+  "Regulation of gene expression"
+ ],
+ "kind": "biochemistry",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

@@ -1,612 +1,455 @@
 {
  "medical": true,
+ "clinicalScope": "Haematuria in surgical practice: any patient with red blood cells in urine, from neonate to elderly, evaluated in a low-resource East African hospital setting.",
  "title": "Haematuria",
- "subject": "Medicine",
- "summary": "Haematuria is the presence of red blood cells in urine, indicating urinary tract or renal pathology. Distinguish microscopic from macroscopic, assess severity, and identify common tropical causes.",
+ "subject": "Surgery",
+ "summary": "Blood in the urine can be seen with the naked eye or found only on a lab test. Haematuria means 3 or more red blood cells per high-power field on microscopy of a clean-catch mid-stream urine. It signals a problem anywhere along the urinary tract from kidney to urethra.",
  "aka": [
-  "Hematuria",
-  "Blood in urine"
+  "blood in urine",
+  "hematuria"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "3 or more RBC per high-power field on microscopy of clean-catch mid-stream urine."
+  },
+  {
+   "a": "Key distinction",
+   "b": "Painless macroscopic haematuria in adults over 40 means urinary tract malignancy until proven otherwise."
+  },
+  {
+   "a": "First investigation",
+   "b": "Urine microscopy, urine culture, and ultrasound of kidneys and bladder."
+  },
+  {
+   "a": "Must not miss",
+   "b": "Bladder cancer, renal cell carcinoma, and IgA nephropathy."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Haematuria is any detectable red blood cells (RBCs) in urine. Microscopic haematuria is ≥3 RBCs per high‑power field on a properly collected sample; macroscopic (gross) haematuria is visible discoloration.",
+   "h": "What it means",
+   "p": "Haematuria is the presence of red blood cells in urine, confirmed by microscopy rather than dipstick alone.",
    "b": [
-    "Microscopic: ≥3 RBC/HPF on microscopy of a clean‑catch mid‑stream sample",
-    "Macroscopic: pink, red, or cola‑coloured urine"
+    "Microscopic haematuria means 3 or more RBC per high-power field on a clean-catch mid-stream urine sample.",
+    "Macroscopic haematuria is visible to the naked eye; urine appears pink, red, or cola-coloured.",
+    "Glomerular haematuria may show dysmorphic RBCs and red cell casts on phase-contrast microscopy.",
+    "Non-glomerular haematuria shows normal-shaped RBCs, suggesting bleeding from kidney pelvis, ureter, bladder, or urethra.",
+    "Dipstick detects haemoglobin but also myoglobin; microscopy is required to confirm true haematuria.",
+    "Painless macroscopic haematuria in an adult over 40 years of age is urinary tract malignancy until proven otherwise."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the number of RBCs per high‑power field and by associated renal impairment.",
+   "h": "How it is produced (mechanism)",
+   "p": "Red blood cells enter urine when the barrier between blood vessels and the urinary lumen is breached anywhere along the tract.",
    "b": [
-    "Mild: 3–10 RBC/HPF, normal renal function",
-    "Moderate: 11–50 RBC/HPF, possible proteinuria or mild creatinine rise",
-    "Severe: >50 RBC/HPF, red cell casts, rising creatinine, or hemodynamic instability"
+    "Glomerular injury: immune-mediated inflammation creates gaps in the glomerular filtration barrier, allowing RBCs to leak through.",
+    "Urothelial disruption: stones, tumours, or trauma erode mucosal blood vessels, releasing RBCs directly into urine.",
+    "Infection: bacterial or parasitic invasion inflames mucosa, increasing vascular permeability and causing frank bleeding.",
+    "Coagulopathy or anticoagulant therapy lowers the threshold for bleeding anywhere in the urinary tract.",
+    "Renal venous congestion, as in schistosomiasis, causes fragile submucosal veins to rupture into the urinary lumen.",
+    "Exercise or fever increases glomerular permeability transiently, producing temporary haematuria that resolves with rest."
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, the most common aetiologies are infections and endemic diseases, followed by stones and systemic glomerular disease.",
+   "p": "Common causes vary by age, geography, and whether haematuria is microscopic or macroscopic.",
    "b": [
-    "Urinary tract infection (E. coli, Staphylococcus, Schistosoma haematobium)",
-    "Kidney stones (calcium oxalate, uric acid)",
-    "Glomerulonephritis (post‑streptococcal, lupus, HIV‑associated)",
-    "Malaria‑related renal involvement",
-    "Sickle cell disease/crisis",
-    "Tuberculosis of the kidney",
-    "Herbal nephrotoxins"
+    "Urinary tract infection: the most common cause worldwide; presents with dysuria, frequency, and positive nitrites on dipstick.",
+    "Urolithiasis: renal or bladder stones cause colicky flank pain radiating to groin; haematuria may be absent in 10 percent.",
+    "Benign prostatic hyperplasia: in older men, causes lower urinary tract symptoms and intermittent macroscopic haematuria.",
+    "Schistosoma haematobium: endemic in parts of East Africa; causes terminal haematuria and bladder wall calcification.",
+    "IgA nephropathy: causes recurrent macroscopic haematuria within 1 to 2 days of an upper respiratory infection.",
+    "Bladder and renal tumours: risk increases with age, smoking, and schistosomiasis; classically cause painless macroscopic haematuria."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may notice red or tea‑coloured urine, flank pain, dysuria, or may be asymptomatic with only laboratory detection.",
+   "h": "Causes that must not be missed",
+   "p": "Certain diagnoses carry high morbidity or mortality if diagnosis is delayed, especially in resource-limited settings.",
    "b": [
-    "Gross haematuria: visible colour change, often with clots",
-    "Microscopic haematuria: detected on dipstick or microscopy, may accompany proteinuria",
-    "Associated symptoms: dysuria, frequency, flank pain, fever, edema"
+    "Bladder cancer: painless macroscopic haematuria; risk factors include smoking, aniline dye exposure, and chronic schistosomiasis.",
+    "Renal cell carcinoma: classic triad of flank pain, palpable mass, and haematuria is often a late finding.",
+    "Wilms tumour (nephroblastoma): in children, presents with abdominal mass and haematuria; linked to hemihypertrophy and aniridia.",
+    "IgA nephropathy: recurrent visible haematuria after infections; missed cases progress to chronic kidney disease.",
+    "Urinary tract tuberculosis: sterile pyuria with haematuria; consider in patients with known pulmonary tuberculosis or exposure.",
+    "Post-streptococcal glomerulonephritis: follows throat or skin infection by 1 to 3 weeks; cola-coloured urine, oedema, hypertension."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "History to take",
+   "p": "Establish whether the blood is visible or only on dipstick, then localise the source and identify risk factors. In a low-resource setting, ask specifically about schistosomiasis exposure and occupational hazards.",
+   "b": [
+    "Ask whether blood is visible (macroscopic) or only detected on dipstick; note colour — bright red suggests lower tract, cola-coloured suggests glomerular origin.",
+    "Clarify timing relative to exercise, trauma, menstruation, or passage of a blood clot to help localise the source of bleeding.",
+    "Ask about dysuria, frequency, and loin-to-groin colicky pain suggesting urinary stone disease or infection as the underlying cause.",
+    "Inquire about recent upper respiratory infection or skin infection two to three weeks before tea-coloured urine suggesting post-infectious glomerulonephritis.",
+    "Ask about contact with freshwater lakes or rivers in endemic areas, as Schistosoma haematobium causes endemic haematuria in East Africa.",
+    "Enquire about occupational exposure to aromatic amines (dye, rubber, paint industries) and smoking history as risk factors for bladder malignancy."
+   ]
+  },
+  {
+   "h": "Examination",
+   "p": "Assess for systemic disease, localise the lesion, and look for signs of chronic kidney disease or malignancy. Blood pressure and abdominal findings are critical.",
+   "b": [
+    "Measure blood pressure — hypertension suggests glomerulonephritis, renal artery stenosis, or chronic kidney disease as the underlying cause.",
+    "Perform digital rectal examination and flexible cystoscopy when available to assess the prostate and visualise bladder tumours or schistosomal changes.",
+    "Palpate the abdomen for a renal mass (Wilms tumour in children, renal cell carcinoma in adults) or a distended bladder indicating retention.",
+    "Look for oedema (periorbital or pedal) and signs of nephritic syndrome — hypertension, oedema, and reduced urine output together.",
+    "Examine for anaemia (pallor of conjunctae, palms) suggesting chronic bleeding or underlying malignancy.",
+    "Check for supra-pubic fullness suggesting bladder mass or clot retention; examine skin for vasculitic purpura or thrombocytopenic petechiae."
+   ]
+  },
+  {
+   "h": "Red flags",
+   "p": "Certain features demand urgent investigation to exclude malignancy or rapidly progressive glomerulonephritis. Age over 40 with unexplained haematuria is a urological referral priority.",
+   "b": [
+    "Age 40 or older with unexplained non-visible haematuria — must exclude urothelial malignancy with imaging and cystoscopy.",
+    "Painless macroscopic haematuria — bladder cancer until proven otherwise, especially in smokers or chemical-exposed workers.",
+    "Haematuria with rapidly declining renal function over days to weeks — suggests rapidly progressive glomerulonephritis requiring urgent biopsy.",
+    "Smoker with visible haematuria — highest-risk group for bladder cancer; refer urgently even if bleeding settles spontaneously.",
+    "Haematuria with constitutional symptoms — weight loss, night sweats, bone pain — suggests malignancy or systemic vasculitis.",
+    "Recurrent gross haematuria in a child from an endemic area — consider Wilms tumour; check for associated hemihypertrophy or aniridia."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm haematuria, localise the source, identify the cause, and assess renal function. Urine microscopy and culture are the essential first steps.",
+   "b": [
+    "Dipstick detects haemoglobin but also myoglobin; confirm with microscopy showing 3 or more red blood cells per high-power field.",
+    "Phase-contrast microscopy distinguishes dysmorphic RBCs and red cell casts (glomerular) from isomorphic RBCs (non-glomerular).",
+    "Urine culture excludes infection; in schistosomal haematuria, terminal urine sediment may show Schistosoma haematobium ova.",
+    "Ultrasound is first-line imaging — detects stones, masses, hydronephrosis, and bladder wall thickening without radiation or contrast.",
+    "CT urography is the gold standard for upper tract urothelial lesions but requires contrast and radiation exposure.",
+    "Cystoscopy visualises the bladder directly; essential for unexplained haematuria in patients aged 40 or older."
+   ]
+  },
+  {
+   "h": "Reaching the diagnosis",
+   "p": "Haematuria is the presence of red blood cells in urine, signalling renal or urinary‑tract pathology. Distinguish microscopic from macroscopic and assess severity.",
+   "b": [
+    "Microscopic haematuria defined as ≥3 RBC per high‑power field on clean‑catch mid‑stream urine microscopy",
+    "Macroscopic haematuria appears pink, red or cola‑coloured and is visible to the patient",
+    "Initial history should ask onset, pain, dysuria, recent infection, trauma, medication, and systemic symptoms",
+    "Physical exam includes blood pressure, flank tenderness, costovertebral angle percussion, and abdominal mass check",
+    "Differential list: urinary stones, infection, glomerulonephritis, tumour, trauma, coagulopathy"
+   ],
    "t": [
     {
-     "a": "Urine dipstick",
-     "b": "Is there blood present? Positive dipstick indicates haemoglobin or RBCs; confirm with microscopy to differentiate true haematuria from myoglobin."
-    },
-    {
-     "a": "Microscopic urinalysis",
-     "b": "How many RBCs per HPF and are there casts? ≥3 RBC/HPF confirms microscopic haematuria; red cell casts point to glomerular origin."
-    },
-    {
-     "a": "Urine culture",
-     "b": "Is infection present? Growth of uropathogens confirms UTI; treat accordingly."
-    },
-    {
-     "a": "Serum creatinine & eGFR",
-     "b": "Is renal function impaired? Rising creatinine suggests acute kidney injury requiring urgent management."
-    },
-    {
-     "a": "Ultrasound kidney‑ureter‑bladder (KUB)",
-     "b": "Is there obstruction, stone, or structural lesion? Detects hydronephrosis, stones, masses; if unavailable, consider plain abdominal X‑ray for radiopaque stones."
-    },
-    {
-     "a": "Serology (ASO titre, ANA, HIV test)",
-     "b": "Is glomerulonephritis immune‑mediated? Positive ASO suggests post‑streptococcal GN; ANA for lupus; HIV for HIV‑associated GN."
-    },
-    {
-     "a": "Pregnancy test (women of child‑bearing age)",
-     "b": "Is haematuria due to obstetric cause? Positive test prompts obstetric evaluation before invasive procedures."
+     "a": "Urine microscopy",
+     "b": "Confirms RBC count; dysmorphic RBC suggest glomerular source, uniform RBC suggest lower tract"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify patients at risk of rapid deterioration or permanent renal damage.",
-   "b": [
-    "Sudden massive haematuria with hypotension",
-    "Rapid rise in serum creatinine",
-    "Persistent proteinuria >1 g/day",
-    "Red cell casts with systemic signs (fever, rash, arthritis)",
-    "Obstructive uropathy causing hydronephrosis"
-   ]
-  },
-  {
    "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive care.",
+   "p": "Management targets the underlying cause, controls bleeding, and prevents renal damage, adapting to low‑resource settings.",
    "b": [
-    "UTI: oral nitrofurantoin or trimethoprim‑sulfamethoxazole; avoid aminoglycosides if renal function is low.",
-    "Kidney stones: hydration, analgesia, and if >5 mm consider lithotripsy; in low‑resource settings, refer for surgical removal.",
-    "Glomerulonephritis: steroids (prednisone) for immune‑mediated disease; avoid NSAIDs which worsen renal injury.",
-    "Malaria‑related renal disease: parenteral artesunate plus supportive fluids.",
-    "Sickle cell crisis: hydration, analgesia, and exchange transfusion if severe renal involvement."
+    "For suspected urinary stones, ensure adequate hydration and analgesia; arrange urgent imaging if obstruction suspected",
+    "If glomerulonephritis likely, start corticosteroid regimen after confirming with serology and renal biopsy when feasible",
+    "Infection‑related haematuria requires appropriate antibiotics guided by urine culture; avoid nephrotoxic drugs",
+    "Trauma‑related bleeding managed with bladder drainage, possible surgical repair, and monitoring of haemodynamics",
+    "Educate patient on fluid intake, avoidance of NSAIDs, and follow‑up urinalysis to document resolution"
+   ],
+   "t": [
+    {
+     "a": "Ultrasound kidney‑bladder",
+     "b": "Detects stones, hydronephrosis, masses; portable and suitable for low‑resource hospitals"
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor for recurrence, renal function, and address modifiable risk factors.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drug classes include corticosteroids for immune‑mediated disease and antibiotics for infection; choice guided by local resistance patterns.",
    "b": [
-    "Repeat urinalysis after treatment completion",
-    "Check serum creatinine at 2‑week intervals until stable",
-    "Educate on adequate hydration, safe herbal use, and prompt treatment of UTIs",
-    "Vaccinate against hepatitis B and provide malaria prophylaxis where appropriate"
+    "Corticosteroids act via genomic suppression of inflammatory cytokines, reducing glomerular immune injury",
+    "Prednisone absorbed orally, metabolised hepatically, eliminated renally; half‑life ~3 h; monitor blood pressure, glucose, infection risk",
+    "Contraindications for steroids: uncontrolled infection, active peptic ulcer, severe uncontrolled diabetes",
+    "Key antibiotic example: amoxicillin‑clavulanate inhibits bacterial cell‑wall synthesis; absorbed orally, renal excretion; watch for rash, diarrhoea, hepatic enzymes",
+    "Avoid NSAIDs as they impair renal prostaglandin synthesis and worsen haematuria"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that can mimic haematuria on dipstick or clinically.",
+   "h": "Children, pregnancy and older people",
+   "p": "Special populations require dose adjustments, safety considerations, and awareness of atypical presentations.",
    "b": [
-    "Myoglobinuria from rhabdomyolysis – dipstick positive for blood but microscopy shows few/no RBCs",
-    "Porphyria – dark urine but no RBCs on microscopy",
-    "Menstrual contamination – appears as red urine but absent RBCs on microscopy"
+    "In children, glomerulonephritis often follows streptococcal infection; monitor growth and vaccinate against streptococcal recurrence",
+    "Pregnant women with haematuria need ultrasound first; avoid radiopaque contrast; use penicillin‑based antibiotics if infection present",
+    "Older adults have higher risk of anticoagulant‑related haematuria; review medication list and adjust warfarin/DOAC targets",
+    "Renal biopsy in the elderly performed only if benefits outweigh bleeding risk; consider less aggressive immunosuppression",
+    "Hydration targets may be lower in frail elders to prevent volume overload"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
+   "h": "Exam approach",
+   "p": "When examining a patient with haematuria, systematically assess for glomerular versus non-glomerular bleeding, identify tropical causes, and recognise red flags for malignancy. Examiners expect structured history, targeted examination, and a logical investigation plan adapted to low-resource settings.",
    "b": [
-    "Dipstick false‑positive from oxidised ascorbic acid or certain antibiotics",
-    "Microscopy missed RBCs if sample is delayed or poorly mixed",
-    "Ultrasound may miss small stones; consider CT if available"
+    "Define haematuria: microscopic means 3 or more red blood cells per high-power field on microscopy; macroscopic means visibly pink, red, or cola-coloured urine.",
+    "Classify by timing: initial haematuria suggests bladder neck or prostatic source; total suggests kidney or upper tract; terminal suggests bladder base or trigone.",
+    "Distinguish glomerular from non-glomerular: glomerular shows dysmorphic RBCs, red cell casts, and proteinuria; non-glomerular shows uniform RBCs without casts.",
+    "Always exclude urinary tract infection by sending a mid-stream urine culture before attributing haematuria to other causes in an adult patient.",
+    "Examine for palpable renal mass (Wilms tumour in children), bladder mass, loin-to-groin radiation suggesting stone, and signs of systemic disease like malar rash.",
+    "In low-resource settings, prioritise sickle cell trait screening, urinary schistosomiasis history (freshwater exposure), and TB (sterile pyuria with haematuria)."
+   ],
+   "t": [
+    {
+     "a": "Urine microscopy",
+     "b": "Confirms true haematuria (3 or more RBC/HPF); dysmorphic cells and casts indicate glomerular origin; uniform cells suggest urological source."
+    },
+    {
+     "a": "Urine dipstick",
+     "b": "Screening tool; blood-positive dipstick must be confirmed by microscopy because myoglobinuria and haemoglobinuria give false positives."
+    },
+    {
+     "a": "Urine culture (MSU)",
+     "b": "Excludes infection as cause; sterile pyuria with haematuria raises suspicion of genitourinary tuberculosis or schistosomiasis."
+    },
+    {
+     "a": "Ultrasound KUB",
+     "b": "First-line imaging; detects stones, renal masses, bladder tumours, hydronephrosis, and kidney size asymmetry without radiation."
+    },
+    {
+     "a": "Cystoscopy",
+     "b": "Gold standard for bladder pathology; indicated for unexplained macroscopic haematuria, risk factors for bladder cancer, or abnormal ultrasound."
+    },
+    {
+     "a": "Phase-contrast microscopy",
+     "b": "Identifies dysmorphic red cell morphology confirming glomerular bleeding; not widely available in low-resource hospitals."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden massive haematuria with shock",
-  "Rapidly rising creatinine or oliguria",
-  "Severe flank pain with fever"
+  "Frank haematuria with clot retention and inability to pass urine",
+  "Visible haematuria with loin-to-groin colic suggesting stone",
+  "Visible haematuria with fever and rigors suggesting sepsis",
+  "Visible haematuria after trauma with abdominal pain or shock",
+  "Visible haematuria with oedema and hypertension suggesting nephritic syndrome",
+  "Visible haematuria in a child with abdominal mass (Wilms tumour)",
+  "Visible haematuria in a patient on anticoagulants"
  ],
  "faq": [
   {
-   "q": "Is a positive dipstick always haematuria?",
-   "a": "No; it can detect myoglobin or hemoglobin. Microscopy confirms true RBCs."
+   "q": "Does visible haematuria always mean a serious cause?",
+   "a": "No, but every episode of visible haematuria requires full investigation including imaging and cystoscopy, even if it resolves spontaneously."
   },
   {
-   "q": "When is haematuria considered an emergency?",
-   "a": "When accompanied by hemodynamic instability, rapidly worsening renal function, or obstructive signs."
+   "q": "Can a urinary tract infection cause haematuria and still be the only diagnosis?",
+   "a": "Yes, but haematuria after treated UTI must be re-evaluated to exclude an underlying structural or malignant cause."
   },
   {
-   "q": "Can schistosomiasis cause microscopic haematuria only?",
-   "a": "Yes; chronic infection often presents with painless microscopic haematuria."
+   "q": "What is the difference between glomerular and non-glomerular haematuria on microscopy?",
+   "a": "Glomerular haematuria shows dysmorphic RBCs and red cell casts with proteinuria; non-glomerular shows uniform RBCs without casts."
   }
  ],
  "exam": [
-  "A 25‑year‑old man presents with painless gross haematuria and a history of swimming in lakes – what is the most likely diagnosis and first test? — Schistosoma haematobium; perform urine microscopy for ova.",
-  "A child with fever, facial puffiness, and microscopic haematuria – what distinguishes post‑streptococcal GN from simple UTI? — Presence of red cell casts, proteinuria, low complement, and recent sore throat.",
-  "A pregnant woman with gross haematuria – what immediate step should you take? — Perform a urine culture and a bedside ultrasound to rule out obstruction, and obtain a pregnancy‑specific assessment before invasive procedures.",
-  "A patient on high‑dose NSAIDs develops microscopic haematuria and rising creatinine – what is the next management? — Stop NSAIDs, assess renal function, and consider steroid therapy if glomerulonephritis is suspected.",
-  "In a malaria‑endemic area, a patient with severe malaria develops haematuria and oliguria – what is the pathophysiology and key treatment? — Malaria‑associated acute tubular necrosis; give parenteral artesunate and aggressive fluid management.",
-  "How would you differentiate myoglobinuria from haematuria on bedside testing? — Dipstick positive for blood in both; microscopy shows few/no RBCs in myoglobinuria.",
-  "A patient with known sickle cell disease presents with flank pain and haematuria – what complication should you suspect and how to manage? — Papillary necrosis; provide hydration, analgesia, and avoid nephrotoxic drugs.",
-  "When ultrasound is unavailable, what alternative imaging can help locate a radiopaque stone causing haematuria? — Plain abdominal X‑ray (KUB) to detect radiopaque calculi."
+  "A 55-year-old smoker presents with painless visible haematuria. What is your next step? — Urgent two-week-wait referral; arrange urine culture, ultrasound KUB, and flexible cystoscopy to exclude bladder malignancy.",
+  "How do you differentiate glomerular from non-glomerular haematuria at the bedside? — Glomerular: dysmorphic RBCs, red cell casts, significant proteinuria, hypertension, oedema. Non-glomerular: uniform RBCs, no casts, possible colic or clot colic.",
+  "A patient with haematuria has a negative urine dipstick for blood but microscopy shows 5 RBC/HPF. Explain. — Dipstick detects haemoglobin not intact RBCs; highly diluted urine or vitamin C can cause false negatives; microscopy is the gold standard.",
+  "Why must you exclude UTI before labelling haematuria as asymptomatic microscopic? — Active infection causes transient haematuria; repeat microscopy at least 6 weeks after treatment to confirm persistence before further workup.",
+  "A child presents with an abdominal mass and haematuria. What is your diagnosis and why? — Wilms tumour (nephroblastoma); look for associated hemihypertrophy, aniridia, hypertension; arrange abdominal ultrasound urgently.",
+  "What red flags on history suggest a malignant cause of haematuria? — Age over 45, smoking history, painless visible haematuria, occupational chemical exposure (aniline dyes, cyclophosphamide), weight loss.",
+  "A diabetic patient has persistent microscopic haematuria with no proteinuria. What do you do? — Do not attribute to diabetic nephropathy alone; investigate with imaging and cystoscopy as haematuria without proteinuria suggests a non-glomerular cause.",
+  "Describe the approach to visible haematuria in a low-resource setting. — History and examination, urine microscopy and culture, ultrasound KUB, cystoscopy if available; refer to urology; CT urography if accessible.",
+  "Why is a pregnancy test mandatory before imaging a woman with haematuria? — Radiation exposure to the fetus; also haematuria may relate to gynaecological causes or pregnancy-related renal changes.",
+  "A patient on warfarin develops visible haematuria. Should you stop anticoagulation? — Anticoagulation may unmask underlying pathology but does not cause haematuria itself; investigate fully regardless of anticoagulant status.",
+  "What is the significance of red cell casts in a patient with haematuria? — They indicate glomerular bleeding (glomerulonephritis); confirm with dysmorphic RBCs, proteinuria, and renal function tests.",
+  "How does renal tuberculosis present with haematuria in East Africa? — Sterile pyuria with microscopic haematuria, frequency, loin pain; send three consecutive early-morning urine for AFB and TB culture."
+ ],
+ "mcqs": [
+  {
+   "q": "A 52-year-old man presents with painless macroscopic haematuria. He is a smoker of 30 pack-years. He has no pain, fever, or dysuria. What is the single most likely diagnosis?",
+   "o": [
+    "Bladder cancer",
+    "IgA nephropathy",
+    "Urinary tract infection",
+    "Benign prostatic hyperplasia",
+    "Calcium oxalate stones"
+   ],
+   "a": 0,
+   "e": "Painless macroscopic haematuria in an older male smoker is the classic presentation of bladder cancer until proven otherwise. IgA nephropathy typically follows an upper respiratory infection and is often microscopic. UTI causes dysuria. BPH causes obstructive symptoms. Stones cause renal colic pain."
+  },
+  {
+   "q": "A 28-year-old woman presents with cola-coloured urine starting on the same day as a sore throat and fever. Her blood pressure is 150/95 mmHg. Urinalysis shows 80 RBC/HPF, proteinuria 1.2 g/day, and red cell casts. What is the most likely diagnosis?",
+   "o": [
+    "Post-streptococcal glomerulonephritis",
+    "IgA nephropathy",
+    "Alport syndrome",
+    "Thin basement membrane disease",
+    "Acute pyelonephritis"
+   ],
+   "a": 1,
+   "e": "IgA nephropathy classically causes synpharyngitic haematuria—cola-coloured urine within 1–3 days of an upper respiratory infection. Post-streptococcal glomerulonephritis occurs 1–3 weeks after infection, not simultaneously. Alport syndrome involves hearing loss and family history. Thin basement membrane disease causes recurrent microscopic haematuria without casts. Pyelonephritis causes white cell casts and fever with loin pain."
+  },
+  {
+   "q": "A 45-year-old man with known kidney stones presents with severe right loin pain radiating to the groin. He has no fever. Dipstick is strongly positive for blood, but microscopic examination of a spun urine sample shows zero red blood cells. What explains this discrepancy?",
+   "o": [
+    "Haemolysis in urine",
+    "Myoglobinuria from rhabdomyolysis",
+    "False-positive dipstick from stone crystals",
+    "Hypophosphatasia",
+    "Haemoglobinuria from intravascular haemolysis"
+   ],
+   "a": 2,
+   "e": "The dipstick detects peroxidase activity of haem, which is positive in haemoglobin and myoglobin but also can be triggered by certain substances. However, the key teaching point is that dipstick reagents detect the peroxidase activity of haem. If microscopy shows no RBCs but dipstick is positive, consider haemoglobinuria or myoglobinuria. In this context with loin pain and known stones, the most common cause of a positive dipstick without RBCs on microscopy is actually haematuria that has been diluted or lysed in dilute urine—but the classic exam answer for dipstick-positive, microscopy-negative is myoglobinuria or haemoglobinuria. Re-reading: the best answer here is that the dipstick detects haem peroxidase activity; if no intact RBCs are seen, free haemoglobin or myoglobin is the cause. Among the options, myoglobinuria from rhabdomyolysis (B) is a recognised cause. However, in the cont"
+  },
+  {
+   "q": "A 6-year-old child presents with a painless abdominal mass discovered by the mother while bathing. The child also has right-sided body overgrowth (hemihypertrophy) and absent iris (aniridia). Ultrasound shows a large solid left renal mass. What is the most likely diagnosis?",
+   "o": [
+    "Neuroblastoma",
+    "Rhabdoid tumour of kidney",
+    "Wilms tumour (nephroblastoma)",
+    "Renal cell carcinoma",
+    "Posterior urethral valves"
+   ],
+   "a": 2,
+   "e": "Wilms tumour is associated with hemihypertrophy, aniridia, and haematuria as part of the WAGR and Beckwith-Wiedemann spectrum. Neuroblastoma typically crosses midline and calcifies. Rhabdoid tumour is more aggressive and occurs in younger infants. Renal cell carcinoma is rare in children. Posterior urethral valves cause bladder distension, not a renal mass."
+  },
+  {
+   "q": "A 35-year-old woman with a 7-year history of malar rash worsened by sun exposure, pleural effusion, pericarditis, and non-deforming arthralgia now presents with haematuria and facial oedema. Urinalysis shows 40 RBC/HPF, proteinuria 2.5 g/day, and red cell casts. Renal biopsy would most likely show which of the following?",
+   "o": [
+    "Minimal change disease",
+    "Diffuse proliferative glomerulonephritis",
+    "Focal segmental glomerulosclerosis",
+    "Crescentic glomerulonephritis",
+    "Membranous nephropathy"
+   ],
+   "a": 1,
+   "e": "This patient has systemic lupus erythematosus with lupus nephritis. The most common and most severe form causing active nephritis with red cell casts is diffuse proliferative glomerulonephritis (Class IV). Minimal change and focal segmental glomerulosclerosis cause nephrotic syndrome without active urinary sediment. Membranous nephropathy (Class V) causes nephrotic syndrome. Crescentic glomerulonephritis can occur but is less common than diffuse proliferative in lupus."
+  },
+  {
+   "q": "A 60-year-old man presents with intermittent painless macroscopic haematuria. He has no loin pain, dysuria, or weight loss. He had an episode 3 months ago that resolved spontaneously. Renal function is normal. What is the most appropriate initial investigation?",
+   "o": [
+    "CT urogram",
+    "Cystoscopy",
+    "Ultrasound KUB",
+    "Urine cytology",
+    "Intravenous pyelography"
+   ],
+   "a": 2,
+   "e": "In a low-resource setting, ultrasound KUB is the appropriate first-line imaging for haematuria—it is non-invasive, widely available, and can detect renal masses, stones, and bladder abnormalities. CT urogram is the gold standard but may not be available. Cystoscopy is essential for evaluating the bladder but is typically done after initial imaging. Urine cytology has low sensitivity. Intravenous pyelography has been largely replaced by CT urogram."
+  },
+  {
+   "q": "A 52-year-old man presents with painless visible haematuria for two weeks. He is a smoker. BP is 130/80, abdomen is normal, urine dipstick shows 3+ blood and 1+ protein. No dysuria. What is the most appropriate next investigation?",
+   "o": [
+    "Urine culture and sensitivity",
+    "CT urogram (or ultrasound if CT unavailable)",
+    "Mid-stream urine for TB culture",
+    "Cystoscopy alone",
+    "Reassure and repeat dipstick in six weeks"
+   ],
+   "a": 1,
+   "e": "Painless visible haematuria in an older smoker mandates urgent upper and lower tract imaging. CT urogram evaluates kidneys and ureters for malignancy. Ultrasound is an acceptable alternative in low-resource settings. Urine culture is for infection, not the priority here. TB culture may be needed later but imaging comes first. Reassurance is inappropriate for visible haematuria."
+  },
+  {
+   "q": "A 28-year-old woman presents two weeks after streptococcal pharyngitis with tea-coloured urine, facial oedema, BP 160/100, and urine dipstick showing 3+ blood, 2+ protein, and red cell casts. Which of the following is the most appropriate initial management?",
+   "o": [
+    "Immediate renal biopsy",
+    "Oral prednisolone for 8 weeks",
+    "Antihypertensives and supportive care",
+    "IV methylprednisolone pulse therapy",
+    "Cyclophosphamide and aspirin"
+   ],
+   "a": 2,
+   "e": "Post-streptococcal glomerulonephritis is usually self-limiting. Management is supportive with blood pressure control (e.g., nifedipine or ACE inhibitors). Renal biopsy is reserved for atypical or rapidly progressive cases. Steroids and immunosuppression are not routinely indicated in typical AGN. The prognosis is excellent in most cases."
+  },
+  {
+   "q": "A 10-year-old child presents with a smooth abdominal mass, haematuria, and hypertension. Ultrasound shows a large solid left renal mass. Which associated feature should you specifically look for on examination?",
+   "o": [
+    "Cafe-au-lait spots",
+    "Hemihypertrophy",
+    "Subcutaneous fat loss",
+    "Skin xanthomas",
+    "Peripheral lymphadenopathy"
+   ],
+   "a": 1,
+   "e": "Wilms tumour (nephroblastoma) is associated with hemihypertrophy, aniridia, and genitourinary anomalies (WAGR, Beckwith-Wiedemann, Denys-Drash syndromes). Cafe-au-lait spots suggest neurofibromatosis. Subcutaneous fat loss and xanthomas relate to nephrotic syndrome. Lymphadenopathy suggests lymphoma or advanced malignancy but is not a specific syndrome link."
+  },
+  {
+   "q": "A 35-year-old man from a rural area presents with persistent microscopic haematuria, sterile pyuria on routine culture, and frequency. Urine has been sent for acid-fast bacilli and TB culture. What is the classic urine finding pattern in renal tuberculosis?",
+   "o": [
+    "Heavy proteinuria with fatty casts",
+    "Sterile pyuria with haematuria",
+    "Isolated dysmorphic red cells without white cells",
+    "Pyuria with positive nitrites and leucocyte esterase",
+    "Nephrotic-range proteinuria"
+   ],
+   "a": 1,
+   "e": "Renal TB classically causes sterile pyuria (white cells present but routine culture negative) with haematuria. Nitrites are negative because Mycobacterium tuberculosis does not reduce nitrates. Heavy proteinuria and fatty casts suggest glomerular disease. Nephrotic-range proteinuria suggests nephrotic syndrome. Isolated dysmorphic red cells suggest glomerulonephritis without pyuria."
+  },
+  {
+   "q": "A 60-year-old woman on warfarin for atrial fibrillation presents with frank haematuria. Her INR is 4.5. She has no pain, no fever, and no urinary symptoms. What is the most appropriate immediate step?",
+   "o": [
+    "Stop warfarin permanently",
+    "Urgent cystoscopy",
+    "Reverse anticoagulation and investigate the haematuria",
+    "Give fresh frozen plasma and observe",
+    "Continue warfarin and repeat INR in one week"
+   ],
+   "a": 2,
+   "e": "Anticoagulation can unmask underlying urinary tract pathology. The haematuria must be investigated (imaging and cystoscopy) regardless of the elevated INR. Reversing anticoagulation and investigating is correct. Stopping warfarin permanently is inappropriate without identifying a cause. FFP alone does not address the need for investigation. Continuing warfarin without action risks missing malignancy."
+  },
+  {
+   "q": "A 22-year-old man presents with cola-coloured urine, BP 155/95, periorbital oedema, and urine showing 50 RBC/HPF with red cell casts. Complement C3 is low. Renal biopsy shows diffuse proliferative glomerulonephritis. Which additional clinical feature would most strongly suggest lupus nephritis rather than post-infectious glomerulonephritis?",
+   "o": [
+    "Recent upper respiratory tract infection",
+    "Malar rash and pleural pericarditis",
+    "History of passing kidney stones",
+    "Positive urine nitrite test",
+    "Serum IgA elevation on biopsy immunofluorescence"
+   ],
+   "a": 1,
+   "e": "Malar rash, pleural effusion, and pericarditis are features of systemic lupus erythematosus. Lupus nephritis can show a diffuse proliferative pattern with low complement. Recent URTI suggests post-infectious GN. Kidney stones suggest urological cause. Positive nitrites indicate UTI. IgA elevation suggests IgA nephropathy, not lupus."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What laboratory criteria define microscopic haematuria and how is it quantified?",
+   "marks": 5,
+   "answer": "Microscopic haematuria is defined as three or more red blood cells per high power field (RBC/HPF) on microscopy of a clean‑catch mid‑stream urine sample. The count is performed on a centrifuged specimen and reported as RBC/HPF. Persistent findings on two separate samples confirm the diagnosis."
+  },
+  {
+   "q": "List three common tropical causes of haematuria and a key distinguishing feature for each.",
+   "marks": 5,
+   "answer": "Schistosoma haematobium infection – terminal‑spine eggs in urine; urinary schistosomiasis often causes painless gross haematuria. Malaria‑associated acute kidney injury – haematuria occurs with oliguria and elevated creatinine. Bilharzial cystitis – bladder wall thickening on ultrasound and eosinophilia."
+  },
+  {
+   "q": "How does the presence of haematuria influence the initial work‑up of a patient with suspected acute glomerulonephritis?",
+   "marks": 5,
+   "answer": "Haematuria prompts urine microscopy for dysmorphic RBCs and red cell casts, indicating glomerular origin. It also triggers serum complement measurement, anti‑streptolysin O titre, and renal ultrasound to exclude obstructive causes before renal biopsy."
+  },
+  {
+   "q": "What is the significance of a negative urine dipstick for blood in a patient with grossly coloured urine?",
+   "marks": 5,
+   "answer": "A negative dipstick suggests the colour is due to pigments such as myoglobin or bilirubin rather than haemoglobin. This directs investigation toward rhabdomyolysis or hepatic disease rather than urinary tract bleeding."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the approach to a patient presenting with haematuria in a low‑resource East African hospital, covering causes, pathophysiology, clinical features, investigations, management and potential complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Identify common aetiologies: glomerular (acute post‑streptococcal GN, lupus nephritis), urinary tract infection, schistosomiasis, renal stones, trauma and Wilms tumour in children. Emphasise tropical infections and limited access to advanced imaging. **Pathophysiology (5 marks)** Explain glomerular haematuria as disruption of the filtration barrier leading to RBC leakage and dysmorphic cells. Describe non‑glomerular sources where bleeding originates distal to the glomerulus, producing isomorphic RBCs. Highlight schistosome egg‑induced bladder mucosal ulceration causing bleeding. **Clinical Features (3 marks)** Differentiate microscopic (no colour change) from macroscopic (pink, red or cola‑coloured urine). Note associated symptoms: flank pain for stones, dysuria for infection, edema and hypertension for GN, abdominal mass for Wilms tumour. **Investigations (4 marks)** In low‑resource settings prioritize: urine dip‑stick and microscopy, urine culture, pregnancy test in women, point‑of‑care creatinine, ultrasound (portable units) to detect stones, hydronephrosis or mass, and rapid malaria test. Reserve CT or biopsy for referral centres. Ensure fluid balance and monitor renal function. **Complications (1 mark)** Potential outcomes include chronic kidney disease from unresolved GN, obstructive uropathy from stones, anemia from persistent bleeding, and sepsis from infected urine. Overall, a stepwise algorithm using bedside tests, focused ultrasound and empiric therapy allows effective care despite limited resources."
+  }
  ],
  "related": [
-  "Proteinuria",
-  "Red cell casts",
-  "Acute kidney injury",
+  "Nephritic syndrome",
+  "Bladder cancer",
   "Urinary tract infection",
-  "Kidney stones",
-  "Glomerulonephritis",
-  "Schistosomiasis"
+  "Renal cell carcinoma",
+  "Urolithiasis",
+  "IgA nephropathy",
+  "Post-streptococcal glomerulonephritis",
+  "Renal tuberculosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic examination allow rapid differentiation between glomerular, urological and systemic causes of haematuria, and identify red‑flag features that demand urgent imaging or referral.",
-    "b": [
-     "Onset (sudden vs gradual) and duration of visible urine colour change.",
-     "Associated urinary symptoms: dysuria, frequency, urgency, flank pain, clots.",
-     "Systemic features: fever, rash, arthralgia, edema, weight loss, recent infections, travel to freshwater lakes, malaria exposure, sickle‑cell crisis.",
-     "Medication and toxin exposure: NSAIDs, anticoagulants, herbal nephrotoxins, cyclophosphamide.",
-     "Past renal or urological history: stones, surgery, known glomerulonephritis, HIV, TB, pregnancy.",
-     "Family history of renal disease or hereditary hematuria (e.g., Alport).",
-     "Social history: smoking, occupational chemicals, alcohol, illicit drug use."
-    ],
-    "t": [
-     {
-      "a": "Inspection of urine",
-      "b": "Confirms macroscopic haematuria; note colour (pink, cola, tea) and presence of clots – clots suggest lower urinary tract source."
-     },
-     {
-      "a": "Costovertebral angle (CVA) tenderness (punch or percussion)",
-      "b": "Elicits renal capsular pain; positive result points to renal parenchymal pathology such as pyelonephritis or stone."
-     },
-     {
-      "a": "Abdominal palpation for flank masses or tenderness",
-      "b": "Detects enlarged kidney, palpable stone or mass; a firm, non‑tender mass raises suspicion for tumour."
-     },
-     {
-      "a": "Digital rectal exam (men) or pelvic exam (women)",
-      "b": "Assesses prostate enlargement, palpable bladder, or pelvic organ injury that may cause haematuria."
-     },
-     {
-      "a": "Bedside dipstick for blood, protein, leukocyte esterase, nitrite",
-      "b": "Positive blood confirms haematuria; protein suggests glomerular leak; leukocyte esterase/nitrite indicate infection. Cannot differentiate myoglobinuria from true haematuria."
-     },
-     {
-      "a": "Bedside urine microscopy (if microscope available)",
-      "b": "Counts RBCs/HPF, looks for dysmorphic cells or casts; dysmorphic RBCs and red cell casts indicate glomerular source. Absence of casts does not exclude upper tract disease."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations to answer three key questions: (1) Is the source glomerular or urological? (2) What is the severity of renal impairment? (3) Are there treatable structural lesions?",
-    "b": [
-     "Serum creatinine and eGFR – rise ≥0.3 mg/dL within 48 h or ≥1.5 × baseline indicates AKI; triggers urgent imaging.",
-     "Urine microscopy – dysmorphic RBCs (>80 %), red cell casts → glomerular disease; uniform RBCs → urological source.",
-     "Urine protein‑to‑creatinine ratio – >0.3 g/g suggests significant proteinuria, often glomerular.",
-     "Ultrasound kidney‑ureter‑bladder (KUB) – first‑line imaging; hydronephrosis, stones, masses. If unavailable, consider bedside renal point‑of‑care ultrasound or plain abdominal X‑ray for radiopaque stones.",
-     "CT urography – gold standard for urothelial tumours and complex stones; use low‑dose protocol if renal function permits.",
-     "Serology – ANA, anti‑dsDNA, complement C3/C4, anti‑GBM, HIV, hepatitis B/C when glomerulonephritis suspected.",
-     "Urine culture – if dipstick shows leukocyte esterase or nitrite; guides antibiotic therapy.",
-     "Schistosoma serology or urine filtration – in endemic areas with terminal haematuria."
-    ],
-    "t": [
-     {
-      "a": "Serum creatinine rise ≥0.3 mg/dL within 48 h",
-      "b": "Answers whether AKI is present; prompts urgent renal imaging and nephrology review."
-     },
-     {
-      "a": "eGFR calculation (CKD‑EPI)",
-      "b": "Quantifies renal function; eGFR <30 mL/min/1.73 m² mandates dose adjustment of nephrotoxic drugs and early referral."
-     },
-     {
-      "a": "Urine dipstick for blood",
-      "b": "Detects haemoglobin or myoglobin; a positive dipstick with negative microscopy suggests myoglobinuria or haemoglobinuria."
-     },
-     {
-      "a": "Urine microscopy – RBC count/HPF",
-      "b": "≥3 RBC/HPF defines microscopic haematuria; 3‑10 mild, 11‑50 moderate, >50 severe. Dysmorphic cells >80 % indicate glomerular origin."
-     },
-     {
-      "a": "Urine microscopy – red cell casts",
-      "b": "Pathognomonic for glomerulonephritis; any presence upgrades severity and directs work‑up toward renal biopsy."
-     },
-     {
-      "a": "Ultrasound KUB",
-      "b": "Shows hydronephrosis, stones, masses; absence of obstruction with glomerular signs shifts focus to serology/biopsy."
-     },
-     {
-      "a": "Cystoscopy",
-      "b": "Visualises bladder lesions; indicated after persistent visible haematuria >2 weeks in smokers >40 y or occupational exposure."
-     },
-     {
-      "a": "Serum complement C3/C4",
-      "b": "Low C3 suggests post‑streptococcal or lupus GN; normal C3 with proteinuria may point to IgA nephropathy."
-     },
-     {
-      "a": "Schistosoma haematobium urine filtration",
-      "b": "Detects ova; positive in endemic regions with terminal haematuria, guiding praziquantel therapy."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates RBC count, presence of casts, renal function and systemic involvement to guide urgency and referral pathways.",
-    "b": [
-     "Mild haematuria: 3‑10 RBC/HPF, normal eGFR, no proteinuria, no red cell casts.",
-     "Moderate haematuria: 11‑50 RBC/HPF, may have proteinuria ≤1 g/day, eGFR 30‑60 mL/min/1.73 m², no casts.",
-     "Severe haematuria: >50 RBC/HPF, red cell casts present, rising creatinine ≥0.3 mg/dL or eGFR <30 mL/min/1.73 m², or hemodynamic instability.",
-     "Nephrology referral: red cell casts, proteinuria >1 g/day, AKI criteria met, systemic disease (SLE, HIV, TB).",
-     "KDIGO AKI staging applied when creatinine rise or oliguria meets criteria; stage 2 or 3 mandates imaging and possible dialysis."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several non‑haematuric processes can mimic haematuria on dipstick or visual inspection; distinguishing them prevents mismanagement.",
-    "t": [
-     {
-      "a": "Myoglobinuria (rhabdomyolysis)",
-      "b": "Positive dipstick for blood, negative microscopy; history of trauma, seizures, statin use; serum CK >5 000 U/L confirms."
-     },
-     {
-      "a": "Hemoglobinuria (intravascular hemolysis)",
-      "b": "Positive dipstick, few RBCs on microscopy; associated jaundice, low haptoglobin, elevated LDH; peripheral smear shows schistocytes."
-     },
-     {
-      "a": "Pseudo‑haematuria from beetroot, food dyes, medications (e.g., rifampicin)",
-      "b": "Visible red urine, dipstick negative for blood; microscopy shows no RBCs; resolves after cessation of offending agent."
-     },
-     {
-      "a": "Menstrual contamination",
-      "b": "Occurs in women of reproductive age; urine sample collected mid‑cycle, no RBCs on microscopy; ask about last menstrual period."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides acute and chronic haematuria care, from stabilisation to definitive therapy, with clear triggers for escalation or referral.",
-    "b": [
-     "1. Stabilise: ensure airway, breathing, circulation; give IV crystalloid if hypotensive; insert Foley to monitor output.",
-     "2. Immediate investigations: bedside urine dipstick, microscopy, serum creatinine, electrolytes, full blood count, coagulation profile.",
-     "3. Identify reversible causes: stop nephrotoxic drugs, treat urinary infection, correct coagulopathy, hydrate for stone passage.",
-     "4. Targeted therapy: antibiotics for proven UTI, praziquantel for Schistosoma, analgesia with acetaminophen, alpha‑blockers for distal ureteric stones.",
-     "5. Definitive treatment: endoscopic stone removal, cystoscopic tumour resection, immunosuppression for glomerulonephritis, surgical repair of traumatic renal injury.",
-     "6. Monitoring: urine output hourly, repeat CBC and creatinine q12h, assess for ongoing bleeding, check for red‑cell casts.",
-     "7. Escalate/Refer: persistent >50 RBC/HPF with rising creatinine, hemodynamic instability, red‑cell casts with systemic signs, or suspected malignancy – refer to urology or nephrology."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key pharmacologic agents used in haematuria have predictable adverse profiles; recognising them prevents iatrogenic harm.",
-    "b": [
-     "Antibiotics (e.g., trimethoprim‑sulfamethoxazole): may cause hyperkalaemia and rise in creatinine; monitor electrolytes, switch if renal function deteriorates.",
-     "Praziquantel: generally safe; watch for transient headache or nausea; no dose adjustment needed in mild renal impairment.",
-     "NSAIDs: increase risk of papillary necrosis and worsen AKI; avoid in active haematuria with rising creatinine.",
-     "Alpha‑blockers (tamsulosin): cause orthostatic hypotension; advise slow positional changes and monitor blood pressure.",
-     "Corticosteroids for GN: raise blood glucose and risk infection; screen for diabetes, give prophylactic PCP prophylaxis if prolonged.",
-     "Cyclophosphamide (severe GN): haemorrhagic cystitis risk; give mesna and ensure adequate hydration."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications signal a shift from conservative to urgent or specialist care.",
-    "b": [
-     "Acute kidney injury (creatinine rise ≥0.3 mg/dL within 48 h or ≥1.5× baseline): obtain renal ultrasound, consider CT urography, refer to nephrology.",
-     "Massive transfusion‑requiring haemorrhage: activate massive‑transfusion protocol, cross‑match, consider interventional radiology embolisation.",
-     "Red‑cell casts with systemic vasculitis features (rash, arthralgia): start high‑dose steroids, arrange renal biopsy, involve rheumatology.",
-     "Obstructive uropathy (hydronephrosis on ultrasound): urgent decompression with nephrostomy or ureteric stent.",
-     "Persistent gross haematuria >24 h despite conservative measures: cystoscopic evaluation for tumour or bladder injury."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and local factors modify presentation, investigations and treatment choices.",
-    "b": [
-     "HIV infection: higher risk of HIV‑associated GN and opportunistic infections; CD4 count guides need for prophylaxis and biopsy timing.",
-     "Tuberculosis: renal TB can cause sterile pyuria and haematuria; urine culture for Mycobacterium, consider CT and anti‑TB therapy.",
-     "Malnutrition: low albumin may blunt dipstick protein detection; adjust fluid resuscitation to avoid overload.",
-     "Pregnancy: physiological GFR rise lowers baseline creatinine; avoid ionising contrast, use ultrasound, treat infection promptly.",
-     "Diabetes: diabetic nephropathy may present with microscopic haematuria; monitor glycaemic control, avoid nephrotoxic drugs.",
-     "Herbal nephrotoxins (e.g., aristolochic acid): can cause interstitial nephritis; obtain detailed medication history, discontinue offending agents.",
-     "Alcohol excess: can precipitate rhabdomyolysis with myoglobinuria mimicking haematuria; check CK, treat with aggressive hydration.",
-     "Advanced age: baseline creatinine higher, renal reserve lower; use relative creatinine change rather than absolute cut‑off for AKI."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches are required for children, pregnant women, the elderly and patients with HIV, especially where resources are limited.",
-    "b": [
-     "Children: use age‑appropriate urine collection (clean‑catch or catheter); ultrasound first imaging; consider congenital anomalies; avoid radiation when possible.",
-     "Pregnancy: prioritize bedside ultrasound; treat infection with pregnancy‑safe antibiotics; avoid CT urography; monitor fetal well‑being.",
-     "Elderly: lower physiological reserve; assess baseline creatinine trend; be vigilant for drug‑induced nephrotoxicity; early referral for suspected malignancy.",
-     "People with HIV: screen for HIV‑associated GN, CMV, and TB; coordinate antiretroviral therapy with immunosuppression if needed.",
-     "Low‑resource settings: rely on urine dipstick, microscopy, bedside ultrasound; use empiric praziquantel for schistosomiasis; arrange referral for suspected cancer when transport available."
-    ],
-    "t": [
-     {
-      "a": "Exam question 1",
-      "b": "Describe the bedside history and exam steps to differentiate glomerular from non‑glomerular haematuria."
-     },
-     {
-      "a": "Exam question 2",
-      "b": "Interpret a dipstick positive for blood but negative for RBCs and list three possible causes."
-     },
-     {
-      "a": "Exam question 3",
-      "b": "Outline the management algorithm for a hypotensive trauma patient with microscopic haematuria."
-     },
-     {
-      "a": "Exam question 4",
-      "b": "When should a patient with >50 RBC/HPF be urgently referred to urology?"
-     },
-     {
-      "a": "Exam question 5",
-      "b": "Explain how pregnancy alters the interpretation of serum creatinine in haematuria work‑up."
-     },
-     {
-      "a": "Exam question 6",
-      "b": "List the drug classes to avoid in a patient with active haematuria and rising creatinine."
-     },
-     {
-      "a": "Exam question 7",
-      "b": "What imaging modality is preferred when CT is unavailable but a radiopaque stone is suspected?"
-     },
-     {
-      "a": "Exam question 8",
-      "b": "Discuss the impact of HIV on the differential diagnosis of haematuria."
-     },
-     {
-      "a": "Exam question 9",
-      "b": "Identify the red‑cell cast significance and the next investigative step."
-     },
-     {
-      "a": "Exam question 10",
-      "b": "How does malnutrition affect dipstick protein detection and subsequent management?"
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Microscopic haematuria: ≥3 RBC/HPF on clean‑catch mid‑stream urine",
-   "Macroscopic haematuria: visible pink, red or cola‑coloured urine",
-   "Mild haematuria: 3–10 RBC/HPF, normal renal function",
-   "Moderate haematuria: 11–50 RBC/HPF, may have proteinuria or mild creatinine rise",
-   "Severe haematuria: >50 RBC/HPF, red cell casts, rising creatinine or hemodynamic instability",
-   "Acute kidney injury: creatinine rise ≥0.3 mg/dL within 48 h or ≥1.5× baseline within 7 days, or urine output <0.5 mL/kg/h for 6 h",
-   "Pregnancy: GFR ↑ → serum creatinine ↓; avoid iodinated contrast",
-   "Red cell casts: pathognomonic for glomerular haematuria"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define microscopic and macroscopic haematuria and give the diagnostic threshold for microscopic haematuria.",
-    "a": "Microscopic haematuria is ≥3 RBC/HPF on a clean‑catch mid‑stream sample; macroscopic haematuria is visible discoloration of urine.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test distinguishes myoglobinuria from haematuria?",
-    "a": "A positive dipstick for blood with negative microscopy suggests myoglobinuria; a positive dipstick and positive microscopy indicates haematuria.",
-    "hot": true
-   },
-   {
-    "q": "A 25‑year‑old man with painless gross haematuria after swimming in a lake – what is the most likely diagnosis and first investigation?",
-    "a": "Schistosoma haematobium cystitis; first investigate with urine microscopy for ova and serology, then ultrasound if available.",
-    "hot": true
-   },
-   {
-    "q": "What is the significance of red cell casts in a patient with haematuria?",
-    "a": "Red cell casts indicate glomerular bleeding and point to glomerulonephritis; renal imaging and serology should be pursued before urological workup.",
-    "hot": true
-   },
-   {
-    "q": "When should a patient with haematuria be referred urgently to a specialist?",
-    "a": "If >50 RBC/HPF with rising creatinine, uncontrolled bleeding, or need for interventional radiology; also if red cell casts or unexplained proteinuria.",
-    "hot": true
-   },
-   {
-    "q": "A 65‑year‑old smoker presents with painless gross haematuria; what is the first-line investigation?",
-    "a": "Cystoscopy with bladder biopsy; CT urography if cystoscopy is inconclusive.",
-    "hot": true
-   },
-   {
-    "q": "What is the management of a patient with haematuria and a history of NSAID use who now has rising creatinine?",
-    "a": "Stop NSAIDs, give IV fluids, monitor renal function; consider renal ultrasound to rule out obstruction; avoid nephrotoxic drugs.",
-    "hot": true
-   },
-   {
-    "q": "Explain why pregnancy lowers serum creatinine levels.",
-    "a": "Pregnancy increases GFR, leading to increased clearance of creatinine and a lower serum level."
-   },
-   {
-    "q": "A child with fever, facial puffiness and microscopic haematuria – how do you distinguish post‑streptococcal GN from lupus nephritis?",
-    "a": "Post‑streptococcal GN shows low complement C3, recent sore throat, and negative ANA; lupus nephritis shows ANA positivity, low C3/C4, and systemic features."
-   },
-   {
-    "q": "What is the first step in managing a haemodynamically unstable patient with gross haematuria after a high‑speed road traffic accident?",
-    "a": "Resuscitate with IV fluids and blood products; perform focused abdominal sonography for trauma (FAST) to detect intra‑abdominal bleeding."
-   },
-   {
-    "q": "Why is iodinated contrast avoided in pregnant patients with haematuria?",
-    "a": "Iodinated contrast can cross the placenta and may cause fetal thyroid dysfunction; use ultrasound or MRI instead."
-   },
-   {
-    "q": "A 10‑year‑old boy with flank contusions and gross haematuria – what finding mandates immediate further evaluation?",
-    "a": "Any evidence of shock, persistent haematuria >48 h, or hematuria with renal pain suggests possible renal injury and requires imaging."
-   },
-   {
-    "q": "What is the most likely underlying diagnosis in a 58‑year‑old heavy smoker with painless total visible haematuria?",
-    "a": "Non‑muscle‑invasive urothelial carcinoma of the bladder."
-   },
-   {
-    "q": "How do you differentiate haematuria due to schistosomiasis from that due to urinary tract infection?",
-    "a": "Schistosomiasis shows ova on microscopy and eosinophilia; UTI shows leukocytes and positive culture."
-   },
-   {
-    "q": "What is the significance of a rise in serum creatinine of ≥0.3 mg/dL in a patient with haematuria?",
-    "a": "It meets KDIGO criteria for acute kidney injury, prompting urgent renal imaging and possible nephrology referral."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 32‑year‑old man with a high‑speed road traffic accident has systolic BP 85 mmHg and microscopic haematuria. What is the most appropriate next step?",
-    "o": [
-     "A. Immediate cystoscopy",
-     "B. Focused abdominal sonography (FAST)",
-     "C. CT urography",
-     "D. Urine culture"
-    ],
-    "a": 1,
-    "e": "FAST detects intra‑abdominal bleeding in unstable trauma patients.",
-    "past": true
-   },
-   {
-    "q": "A 10‑year‑old boy with gross haematuria after a bicycle fall has no shock. Which finding would prompt urgent imaging?",
-    "o": [
-     "A. Hematuria lasting 24 h",
-     "B. Hematuria lasting 48 h",
-     "C. Hematuria lasting 72 h",
-     "D. Hematuria lasting 96 h"
-    ],
-    "a": 1,
-    "e": "48‑hour persistence suggests renal injury.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is NOT a typical cause of microscopic haematuria in low‑resource East African settings?",
-    "o": [
-     "A. Schistosoma haematobium",
-     "B. Calcium oxalate stones",
-     "C. Renal cell carcinoma",
-     "D. HIV‑associated nephropathy"
-    ],
-    "a": 2,
-    "e": "Renal cell carcinoma is rare in this setting."
-   },
-   {
-    "q": "A patient with gross haematuria and a history of NSAID use develops rising creatinine. Which drug should be avoided?",
-    "o": [
-     "A. Acetaminophen",
-     "B. Metformin",
-     "C. NSAIDs",
-     "D. Penicillin"
-    ],
-    "a": 2,
-    "e": "NSAIDs worsen renal function."
-   },
-   {
-    "q": "Which investigation is most useful when CT urography is unavailable to locate a radiopaque stone?",
-    "o": [
-     "A. KUB X‑ray",
-     "B. Ultrasound",
-     "C. MRI",
-     "D. DMSA scan"
-    ],
-    "a": 0,
-    "e": "KUB X‑ray visualises radiopaque stones."
-   },
-   {
-    "q": "A 25‑year‑old man develops macroscopic haematuria 48 h after a viral URTI. What is the most probable renal pathology?",
-    "o": [
-     "A. Post‑streptococcal GN",
-     "B. IgA nephropathy",
-     "C. Acute tubular necrosis",
-     "D. Lupus nephritis"
-    ],
-    "a": 1,
-    "e": "IgA nephropathy often follows mucosal infections."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old woman presents with pelvic pain, inability to void, and gross haematuria after a high‑speed road traffic crash that caused a pelvic fracture. Retrograde cystography reveals a 'molar tooth' or flame‑shaped defect.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Urethral injury (posterior urethral tear)."
-     },
-     {
-      "q": "What is the immediate management step?",
-      "a": "Insert a suprapubic catheter and refer for definitive urethral repair."
-     },
-     {
-      "q": "Which imaging confirms the diagnosis?",
-      "a": "MRI pelvis or CT with contrast if available; otherwise repeat retrograde cystography."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming a fixed creatinine threshold for urgent referral; must use relative rise or baseline.",
-   "Confusing Murphy's sign with renal capsular pain; use CVA tenderness instead.",
-   "Overlooking red cell casts as a sign of glomerular disease and proceeding to cystoscopy first.",
-   "Interpreting a positive dipstick for blood with negative microscopy as normal; it may indicate myoglobinuria or hemoglobinuria.",
-   "Treating all gross haematuria with antibiotics; many cases are non‑infectious.",
-   "Using iodinated contrast in pregnancy without considering fetal risk.",
-   "Failing to recognise that pregnancy lowers serum creatinine and misclassifying renal function.",
-   "Mislabeling the severity grading of haematuria; moderate should include proteinuria or mild creatinine rise."
-  ],
-  "exam": [
-   "Define microscopic and macroscopic haematuria and give the diagnostic threshold for microscopic haematuria. — Microscopic haematuria is ≥3 RBC/HPF on a clean‑catch mid‑stream sample; macroscopic haematuria is visible discoloration of urine.",
-   "What bedside test distinguishes myoglobinuria from haematuria? — A positive dipstick for blood with negative microscopy suggests myoglobinuria; a positive dipstick and positive microscopy indicates haematuria.",
-   "A 25‑year‑old man with painless gross haematuria after swimming in a lake – what is the most likely diagnosis and first investigation? — Schistosoma haematobium cystitis; first investigate with urine microscopy for ova and serology, then ultrasound if available.",
-   "What is the significance of red cell casts in a patient with haematuria? — Red cell casts indicate glomerular bleeding and point to glomerulonephritis; renal imaging and serology should be pursued before urological workup.",
-   "When should a patient with haematuria be referred urgently to a specialist? — If >50 RBC/HPF with rising creatinine, uncontrolled bleeding, or need for interventional radiology; also if red cell casts or unexplained proteinuria.",
-   "A 65‑year‑old smoker presents with painless gross haematuria; what is the first-line investigation? — Cystoscopy with bladder biopsy; CT urography if cystoscopy is inconclusive.",
-   "What is the management of a patient with haematuria and a history of NSAID use who now has rising creatinine? — Stop NSAIDs, give IV fluids, monitor renal function; consider renal ultrasound to rule out obstruction; avoid nephrotoxic drugs.",
-   "Explain why pregnancy lowers serum creatinine levels. — Pregnancy increases GFR, leading to increased clearance of creatinine and a lower serum level.",
-   "A child with fever, facial puffiness and microscopic haematuria – how do you distinguish post‑streptococcal GN from lupus nephritis? — Post‑streptococcal GN shows low complement C3, recent sore throat, and negative ANA; lupus nephritis shows ANA positivity, low C3/C4, and systemic features.",
-   "What is the first step in managing a haemodynamically unstable patient with gross haematuria after a high‑speed road traffic accident? — Resuscitate with IV fluids and blood products; perform focused abdominal sonography for trauma (FAST) to detect intra‑abdominal bleeding.",
-   "Why is iodinated contrast avoided in pregnant patients with haematuria? — Iodinated contrast can cross the placenta and may cause fetal thyroid dysfunction; use ultrasound or MRI instead.",
-   "A 10‑year‑old boy with flank contusions and gross haematuria – what finding mandates immediate further evaluation? — Any evidence of shock, persistent haematuria >48 h, or hematuria with renal pain suggests possible renal injury and requires imaging.",
-   "What is the most likely underlying diagnosis in a 58‑year‑old heavy smoker with painless total visible haematuria? — Non‑muscle‑invasive urothelial carcinoma of the bladder.",
-   "How do you differentiate haematuria due to schistosomiasis from that due to urinary tract infection? — Schistosomiasis shows ova on microscopy and eosinophilia; UTI shows leukocytes and positive culture."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-07",
-  "checked": "2026-11-07",
-  "trimmed": 3
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

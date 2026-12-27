@@ -1,203 +1,452 @@
 {
  "medical": true,
- "clinicalScope": "Embolism (thrombo‑embolic disease) in adults presenting to low‑resource hospitals in East Africa, with emphasis on pulmonary embolism and systemic arterial embolism from cardiac sources.",
- "title": "Embolism",
+ "clinicalScope": "Pulmonary embolism in adults presenting to low‑resource hospitals in Kenya and East Africa",
+ "title": "Pulmonary Embolism Overview",
  "subject": "Pathology",
- "summary": "An embolism is a travelling clot, fat, air or other material that blocks a blood vessel, causing tissue damage. In East African hospitals the most common are blood clots that break off from deep‑vein thrombosis or the heart and lodge in the lungs or arteries.",
+ "summary": "Pulmonary embolism is a sudden blockage of a lung artery by a clot that travelled from elsewhere in the body. In clinical terms it is a thrombotic obstruction of the pulmonary arterial tree causing acute dyspnoea, chest pain and hypoxia.",
  "aka": [
-  "Thromboembolism",
-  "Pulmonary embolism",
-  "Systemic arterial embolism"
+  "Pulmonary thrombo‑embolism"
+ ],
+ "glance": [
+  {
+   "a": "Clot source",
+   "b": "Usually deep‑vein thrombosis of the lower limbs"
+  },
+  {
+   "a": "Key sign",
+   "b": "Sudden pleuritic chest pain with tachycardia"
+  },
+  {
+   "a": "First test",
+   "b": "CT pulmonary angiography shows intraluminal filling defect"
+  },
+  {
+   "a": "Initial Rx",
+   "b": "Low‑molecular‑weight heparin or unfractionated heparin"
+  }
  ],
  "sections": [
   {
    "h": "Definition and classification",
-   "p": "An embolus is any detached intravascular mass—solid (thrombus, fat, tumor), liquid (amniotic fluid, septic material) or gas—that travels through the circulation and occludes a downstream vessel. Classification is based on composition (thrombotic, fat, air, septic, tumor) and destination (pulmonary, systemic arterial, cerebral, peripheral).",
+   "p": "Pulmonary embolism (PE) is the acute occlusion of a pulmonary artery branch by material that originated elsewhere, most often a thrombus.",
    "b": [
-    "Thrombotic emboli: most common, usually from deep‑vein thrombosis (DVT) or cardiac mural thrombus.",
-    "Fat emboli: released after long‑bone fracture; cause a ‘shower’ of micro‑emboli.",
-    "Air emboli: iatrogenic during central line insertion or diving accidents.",
-    "Septic emboli: fragments of infected thrombus, seen in infective endocarditis."
+    "Thrombotic PE: clot from deep veins, accounts for >90 % of cases",
+    "Septic PE: emboli containing bacteria, seen with infected catheters",
+    "Fat embolism: post‑traumatic release of marrow fat, causes diffuse lung injury",
+    "Air embolism: iatrogenic entry of air into venous circulation",
+    "Amniotic fluid embolism: rare obstetric emergency, presents with shock and coagulopathy",
+    "Classification by severity: massive (sustained hypotension), sub‑massive (right‑ventricular strain), low‑risk (stable)"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "PE is a leading cause of sudden death worldwide and increasingly recognized in East Africa as urbanisation raises venous‑thrombo‑embolism risk.",
+   "b": [
+    "Incidence in Kenya estimated 0.5–1.0 per 1,000 adults per year, similar to other low‑income settings",
+    "Peak age 50–70 years; male predominance modest (≈55 % male)",
+    "Higher rates in postoperative patients, trauma victims, and those with HIV infection",
+    "Urban hospitals report clustering after long‑haul bus travel or prolonged immobility",
+    "Rural districts see fewer diagnosed cases, likely due to limited imaging",
+    "Seasonal variation minimal; however, rainy season may increase indoor confinement and immobility"
    ]
   },
   {
    "h": "Aetiology and risk factors",
-   "p": "Risk factors differ by embolus type but share elements of Virchow’s triad—stasis, endothelial injury and hypercoagulability. In low‑resource settings, additional contributors include untreated HIV, sickle‑cell disease, rheumatic heart disease, and limited access to prophylactic anticoagulation after surgery or prolonged travel.",
+   "p": "Most PE arise from venous thrombi; risk factors are grouped into Virchow’s triad: stasis, endothelial injury, hypercoagulability.",
    "b": [
-    "Recent immobilisation (post‑surgery, long bus rides, labour).",
-    "Active infection (TB, HIV, malaria) that raises coagulation factors.",
-    "Cardiac arrhythmia (atrial fibrillation) or valvular disease (rheumatic).",
-    "Trauma with long‑bone fracture (fat embolism)."
+    "Prolonged immobility: long journeys, bed rest after surgery, or severe malaria coma",
+    "Recent major surgery or trauma, especially orthopaedic fracture of the femur",
+    "Active cancer, particularly adenocarcinoma of lung, pancreas or cervix",
+    "Pregnancy and puerperium, with hormonal‑induced hypercoagulability",
+    "Inherited thrombophilia: factor V Leiden, prothrombin G20210A mutation",
+    "Acquired hypercoagulable states: HIV infection, nephrotic syndrome, antiphospholipid syndrome"
    ]
   },
   {
-   "h": "Pathogenesis step by step",
-   "p": "A clot forms at a primary site, detaches, travels with blood flow, and lodges at a vessel branch where its diameter exceeds the embolus size. Occlusion produces sudden loss of perfusion, upstream pressure rise, downstream ischemia, and, if the vessel supplies lung tissue, ventilation‑perfusion mismatch leading to hypoxaemia.",
+   "h": "Pathogenesis: how it develops",
+   "p": "A deep‑vein thrombus dislodges, travels through the right heart and lodges in a pulmonary artery, triggering a cascade of haemodynamic and inflammatory changes.",
    "b": [
-    "Thrombus formation: endothelial injury → platelet adhesion → fibrin mesh.",
-    "Embolisation: shear forces dislodge a fragment; size determines destination.",
-    "Vascular obstruction: mechanical blockage + local inflammatory response.",
-    "Ischemic injury: cellular ATP depletion, lactic acidosis, possible infarction."
+    "Thrombus formation in leg veins creates a mobile clot fragment",
+    "Fragment embolises to the pulmonary trunk, most often at arterial bifurcations",
+    "Mechanical obstruction raises pulmonary vascular resistance, causing acute right‑ventricular pressure overload",
+    "Right‑ventricular dilation produces a parasternal heave and may cause hypotension",
+    "Ischemic lung tissue releases inflammatory mediators, leading to pleuritic chest pain and haemoptysis",
+    "Ventilation‑perfusion mismatch produces hypoxaemia; arterial blood gas shows low PaO2 and respiratory alkalosis"
    ]
   },
   {
-   "h": "Gross morphology",
-   "p": "Pulmonary emboli appear as firm, red‑white occlusive plugs within segmental or subsegmental arteries; older emboli may be organized and fibrotic. Systemic arterial emboli are often pale (cholesterol) or red (thrombus) and may cause wedge‑shaped infarcts in the kidney, spleen or brain.",
+   "h": "Pathology and organ changes",
+   "p": "An embolus is a material that travels through the bloodstream and occludes a distant vessel. In pulmonary embolism the embolus is usually a fibrin‑rich thrombus from deep veins.",
    "b": [
-    "Pulmonary artery: pale, firm clot adherent to intima; may cause hemorrhagic infarct in peripheral lung.",
-    "Systemic artery: red‑white thrombus in limb arteries; distal tissue appears pale and necrotic.",
-    "Fat emboli: microscopic oil droplets, not visible grossly, but cause petechial rash and pulmonary haemorrhage.",
-    "Septic emboli: friable, yellow‑tan material with surrounding pus."
+    "Grossly the embolus appears as a firm, pale or red‑brown clot lodged in a segmental or subsegmental pulmonary artery.",
+    "Microscopically the clot shows lines of Zahn—alternating layers of platelets/fibrin and red cells.",
+    "The affected lung shows a pale, wedge‑shaped infarct with hemorrhagic peripheral rim if reperfusion occurs.",
+    "Right‑ventricular pressure rises, causing dilation and interventricular septal flattening on gross inspection.",
+    "Chronic emboli may organize into fibrous tissue, producing pulmonary artery narrowing and secondary pulmonary hypertension."
    ]
   },
   {
-   "h": "Microscopic morphology",
-   "p": "Histology shows lines of Zahn (alternating layers of platelets/fibrin and red cells) in fresh thrombotic emboli, confirming ante‑mortem formation. Fat emboli contain vacuolated adipocytes within pulmonary capillaries. Septic emboli reveal bacterial colonies surrounded by neutrophils.",
+   "h": "Clinical features",
+   "p": "Pulmonary embolism presents with sudden, often pleuritic, chest pain and unexplained breathlessness, but signs can be subtle in low‑resource settings.",
    "b": [
-    "Lines of Zahn: diagnostic of true thrombus, absent in post‑mortem clots.",
-    "Oil droplets: clear vacuoles that dissolve during routine processing.",
-    "Granulomatous reaction: may be seen around chronic embolic material.",
-    "Microvascular hemorrhage: common in fat embolism syndrome."
+    "Sudden pleuritic chest pain worsens on deep inspiration and may radiate to the shoulder.",
+    "Tachypnoea out of proportion to fever; respiratory rate often 22 /min or higher.",
+    "Tachycardia (heart rate 100 bpm or higher) is common and may be the only clue.",
+    "Hypoxaemia (oxygen saturation below 92 %) occurs despite normal chest expansion.",
+    "Low‑grade fever (≤38 °C) may accompany the event, especially with infarction.",
+    "Occasional hemoptysis when pulmonary infarction causes blood‑stained sputum."
    ]
   },
   {
-   "h": "Clinical manifestations",
-   "p": "Presentation depends on embolus size and site. Pulmonary embolism (PE) classically causes sudden pleuritic chest pain, dyspnoea, tachycardia and hypoxaemia; massive PE adds hypotension and shock. Systemic arterial emboli cause acute limb ischaemia (pain, pallor, pulselessness), stroke‑like deficits, or organ‑specific infarction.",
+   "h": "History and examination",
+   "p": "A focused history identifies risk factors for venous thromboembolism, while bedside examination looks for signs of right‑heart strain and deep‑vein thrombosis.",
    "b": [
-    "PE: pleuritic chest pain, tachypnoea, oxygen saturation < 92 %.",
-    "Massive PE: systolic BP < 90 mmHg or drop > 40 mmHg for >15 min.",
-    "Acute limb ischaemia: 6 P’s—pain, pallor, pulselessness, paresthesia, poikilothermia, paralysis.",
-    "Cerebral embolism: sudden focal neurological deficit, often with atrial fibrillation history."
+    "Ask about recent immobilisation, surgery, pregnancy, malignancy, or oral contraceptive use.",
+    "Enquire about prior DVT, PE, or known clotting disorders.",
+    "Examine lower limbs for unilateral swelling, tenderness, or calf circumference increase.",
+    "Assess for pleural rub; it may be heard over the infarcted area.",
+    "Observe for jugular venous distension indicating right‑sided pressure overload.",
+    "Check for paradoxical septal motion on inspiration suggesting right‑ventricular overload."
    ]
   },
   {
-   "h": "Investigations and diagnostic criteria",
-   "p": "In low‑resource settings, bedside tools (clinical probability scores, bedside ultrasound) guide further testing. When CT‑PA is unavailable, a combination of D‑dimer, compression ultrasound of the legs and bedside echocardiography can be used.",
+   "h": "Investigations and how to read them",
+   "p": "In low‑resource hospitals, a stepwise approach using clinical probability, D‑dimer, and imaging confirms pulmonary embolism.",
+   "b": [
+    "Calculate Wells or revised Geneva score; a score ≥4 indicates moderate‑to‑high probability and prompts imaging.",
+    "A negative D‑dimer (<500 µg/L) effectively rules out PE in low‑probability patients.",
+    "Chest X‑ray is usually normal; a wedge‑shaped opacity suggests infarction but is not diagnostic.",
+    "CT pulmonary angiography (CT‑PA) is gold standard; a filling defect in a pulmonary artery confirms PE.",
+    "Ventilation‑perfusion (V/Q) scan is useful when CT unavailable; mismatched perfusion defects support PE diagnosis.",
+    "Echocardiography may show right‑ventricular dilation and McConnell’s sign in massive PE."
+   ],
    "t": [
     {
      "a": "Wells or revised Geneva score",
-     "b": "Estimates pre‑test probability of PE; high score → treat empirically if imaging unavailable."
+     "b": "Estimates pre‑test probability; score ≥4 = moderate/high, guiding need for imaging."
     },
     {
-     "a": "D‑dimer (rapid point‑of‑care)",
-     "b": "Elevated (>500 µg/L FEU) supports thrombus formation; a normal result rules out PE in low‑risk patients."
+     "a": "D‑dimer",
+     "b": "Screening test; result <500 µg/L rules out PE in low‑probability patients."
     },
     {
-     "a": "Compression ultrasound of lower limbs",
-     "b": "Detects proximal DVT; a positive study confirms source of embolus."
+     "a": "Chest X‑ray",
+     "b": "Excludes alternative diagnoses; normal film does not exclude PE."
     },
     {
-     "a": "Bedside transthoracic echocardiography",
-     "b": "Shows right‑ventricular dilation or McConnell’s sign, indicating significant PE when CT unavailable."
+     "a": "CT pulmonary angiography",
+     "b": "Gold‑standard imaging; visualises intraluminal filling defect confirming embolus."
     },
     {
-     "a": "CT pulmonary angiography (if accessible)",
-     "b": "Filling defect in pulmonary artery confirms PE; wedge‑shaped peripheral opacity suggests infarction."
+     "a": "Ventilation‑perfusion scan",
+     "b": "Alternative when CT unavailable; mismatched perfusion defects indicate PE."
+    },
+    {
+     "a": "Transthoracic echocardiography",
+     "b": "Detects right‑ventricular strain; McConnell’s sign suggests massive PE."
     }
    ]
   },
   {
-   "h": "Grading and staging",
-   "p": "Severity is stratified by haemodynamic impact and right‑ventricular (RV) injury. Three categories guide therapy: massive (hemodynamic collapse), sub‑massive (RV dysfunction or myocardial necrosis without shock), and low‑risk (stable vitals, no RV strain).",
+   "h": "Differential diagnosis",
+   "p": "Pulmonary embolism (PE) presents with acute dyspnoea and chest pain; many other conditions mimic these features, especially in low‑resource settings.",
    "b": [
-    "Massive PE: systolic BP <90 mmHg or need for vasopressors.",
-    "Sub‑massive PE: normal BP but RV/echo signs (RV/LV ratio >0.9) or troponin rise.",
-    "Low‑risk PE: PESI (Pulmonary Embolism Severity Index) ≤ 65, no RV strain.",
-    "Systemic arterial embolism: graded by limb viability (Rutherford classification)."
+    "Deep‑vein thrombosis (DVT) may precede PE; look for unilateral calf swelling, tenderness, and positive Homans sign.",
+    "Pneumonia causes fever, productive cough, and infiltrates; differentiate by sputum, leukocytosis, and response to antibiotics.",
+    "Pneumothorax produces sudden unilateral chest hyper‑resonance and absent breath sounds; auscultation is key.",
+    "Acute coronary syndrome gives chest pressure, ECG changes, and troponin rise; not typically pleuritic.",
+    "Heart failure exacerbation shows bilateral crackles, peripheral oedema, and elevated BNP, not isolated pleuritic pain."
    ]
   },
   {
-   "h": "Complications and prognosis",
-   "p": "Early mortality is driven by right‑heart failure in massive PE or irreversible organ loss in systemic embolism. Long‑term sequelae include chronic thrombo‑embolic pulmonary hypertension (CTEPH) and post‑thrombotic syndrome. Prompt anticoagulation markedly improves survival.",
+   "h": "Severity and staging",
+   "p": "Risk stratification guides intensity of anticoagulation, monitoring, and need for reperfusion therapy, using validated scores and imaging findings.",
    "b": [
-    "CTEPH: persistent dyspnoea, pulmonary hypertension after 3 months; treat with pulmonary endarterectomy if feasible.",
-    "Post‑thrombotic syndrome: chronic leg swelling, pain, ulceration after DVT.",
-    "Limb loss: occurs when ischemia exceeds 6 hours without reperfusion.",
-    "Recurrent embolism: risk rises if underlying cause (e.g., AF) untreated."
+    "Pulmonary Embolism Severity Index (PESI) class I‑II predicts low 30‑day mortality; outpatient treatment may be safe.",
+    "High‑risk (massive) PE: sustained systolic BP < 90 mmHg or need for vasopressors; immediate reperfusion indicated.",
+    "Intermediate‑high risk: RV dysfunction on echo plus elevated cardiac troponin; consider thrombolysis if deteriorating.",
+    "Intermediate‑low risk: either RV dysfunction or troponin rise alone; monitor closely, anticoagulate.",
+    "Low‑risk PE: normal vitals, no RV strain, PESI class I‑II; consider early discharge with oral anticoagulant."
    ]
   },
   {
-   "h": "Treatment principles",
-   "p": "Initial management focuses on stabilisation, anticoagulation, and, when indicated, reperfusion. In low‑resource settings, unfractionated heparin (IV) is preferred because monitoring (aPTT) is feasible. Thrombolysis is reserved for massive PE or limb‑threatening arterial embolism when surgical options are unavailable.",
+   "h": "First steps in an emergency",
+   "p": "Rapid assessment and stabilization prevent death while definitive diagnosis is pursued; actions must be feasible in low‑resource wards.",
    "b": [
-    "Stabilise airway, oxygen, and haemodynamics; give high‑flow O₂.",
-    "Start IV unfractionated heparin: target aPTT 1.5–2.5 × control.",
-    "Massive PE or acute limb ischaemia: consider streptokinase or tenecteplase if fibrinolysis is the only option.",
-    "Long‑term: transition to oral vitamin‑K antagonist (target INR 2–3) for ≥3 months in provoked PE; indefinite if unprovoked or persistent risk."
+    "Assess airway, breathing, circulation; give supplemental oxygen to maintain SpO₂ ≥ 94 %.",
+    "Obtain two large‑bore IV lines; draw blood for CBC, renal function, troponin, and D‑dimer if time permits.",
+    "If systolic BP < 90 mmHg after fluids, start norepinephrine infusion; avoid delaying thrombolysis.",
+    "Administer weight‑based unfractionated heparin bolus (70 U/kg) followed by infusion targeting aPTT 1.5‑2.5× control.",
+    "If bedside echo available, look for right‑ventricular dilatation (> 30 % of LV size) as rapid bedside clue."
    ]
   },
   {
-   "h": "Clinical‑pathological correlations",
-   "p": "The size of the embolus explains the abruptness of symptoms; a large clot in a main pulmonary artery produces shock, whereas a small subsegmental embolus may be silent. Histologic lines of Zahn correlate with a fresh thrombus, confirming that the obstruction formed in vivo rather than post‑mortem.",
+   "h": "Management, step by step",
+   "p": "Therapeutic goals are to prevent clot propagation, resolve obstruction, and reduce recurrence, using anticoagulation and, when needed, reperfusion.",
    "b": [
-    "Massive PE → RV overload → hypotension; pathology shows large central clot.",
-    "Fat embolism syndrome → petechial rash, respiratory distress; pathology shows fat droplets in pulmonary capillaries.",
-    "Septic emboli → fever, lung infiltrates; pathology reveals bacterial colonies within embolic material.",
-    "Chronic emboli → organised fibrotic tissue causing CTEPH."
+    "For all confirmed PE, start therapeutic anticoagulation immediately; unfractionated heparin preferred where monitoring is possible.",
+    "Low‑risk patients may transition to oral direct factor Xa inhibitor after 5‑7 days, provided renal function is adequate.",
+    "monitor for bleeding.",
+    "If systemic thrombolysis contraindicated, consider catheter‑directed low‑dose alteplase or surgical embolectomy where expertise exists.",
+    "Continue anticoagulation for at least 3 months; extend to 6‑12 months if unprovoked or persistent risk factors.",
+    "Screen for underlying thrombophilia only after completing anticoagulation, unless recurrent events suggest inherited disorder."
    ]
   },
   {
-   "h": "Exam approach",
-   "p": "When faced with a suspected embolism, the examiner expects a systematic bedside assessment, appropriate use of limited investigations, rapid risk stratification, and a clear treatment plan that reflects resource constraints.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Anticoagulants prevent clot propagation and allow endogenous fibrinolysis. Choice depends on availability, renal function and need for monitoring in low‑resource settings.",
    "b": [
-    "History: onset, risk factors (immobility, AF, recent surgery, trauma).",
-    "Examination: vitals, signs of RV strain (jugular venous distension), limb pulses.",
-    "Investigations: apply Wells score, D‑dimer, bedside ultrasound before ordering CT.",
-    "Management: decide anticoagulation vs. thrombolysis based on haemodynamic status.",
-    "Follow‑up: arrange INR monitoring, compression stockings for DVT, educate on mobility."
+    "Unfractionated heparin (UFH) binds antithrombin, potentiating inhibition of factor IIa and Xa; given IV, cleared renally, half‑life 1‑2 h; monitor aPTT 1.5‑2.5 × control; bleeding, heparin‑induced thrombocytopenia contraindicate use.",
+    "Low‑molecular‑weight heparin (LMWH) enhances antithrombin inhibition of factor Xa more than IIa; sub‑Q absorption >90 %; renal clearance, half‑life 4‑6 h; monitor anti‑Xa in severe renal failure; avoid in active bleeding, spinal/epidural catheter placement without dose adjustment.",
+    "Vitamin K antagonists (warfarin) inhibit synthesis of vitamin‑K‑dependent clotting factors II, VII, IX, X; oral absorption complete, hepatic metabolism via CYP2C9, half‑life 20‑60 h; monitor INR target 2‑3; contraindicated in pregnancy, uncontrolled hypertension, recent major surgery; interact with antibiotics, antifungals, amiodarone.",
+    "Direct oral anticoagulants (DOACs) – factor Xa inhibitors (rivaroxaban, apixaban) and direct thrombin inhibitor (dabigatran); rapid oral absorption, hepatic metabolism (CYP3A4 for Xa inhibitors) and renal excretion; half‑life 8‑14 h; monitor renal function, avoid in severe hepatic impairment, pregnancy, mechanical heart valves; minimal routine labs needed.",
+    "Thrombolytics (alteplase) convert plasminogen to plasmin, lysing fibrin; given IV bolus then infusion, cleared renally, half‑life ~5 min; monitor for major bleeding, intracranial hemorrhage; contraindicated in recent surgery, active bleeding, uncontrolled hypertension; use only in massive PE with hemodynamic collapse."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Recognise early signs of deterioration and long‑term sequelae to intervene promptly and prevent mortality.",
+   "b": [
+    "Hypotension (systolic < 90 mmHg) or shock indicates massive PE; requires immediate thrombolysis or surgical embolectomy.",
+    "Right‑ventricular (RV) strain on ECG (S1Q3T3, T‑wave inversion in V1‑V4) or echocardiography predicts poor outcome; monitor closely.",
+    "Recurrent embolism despite therapeutic anticoagulation suggests underlying malignancy, antiphospholipid syndrome, or sub‑therapeutic INR; investigate cause.",
+    "Pulmonary infarction may cause hemoptysis, pleuritic pain, and wedge‑shaped opacity; monitor oxygenation and treat pain; avoid anticoagulation if massive hemorrhage occurs.",
+    "Chronic thromboembolic pulmonary hypertension (CTEPH) presents months after PE with dyspnoea, exercise intolerance; refer for ventilation‑perfusion scan and possible pulmonary endarterectomy."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Dose adjustments and drug choices differ in pregnancy, children, the elderly, renal/hepatic impairment and HIV infection.",
+   "b": [
+    "Pregnancy: UFH or LMWH are preferred; warfarin is teratogenic (especially weeks 6‑12) and contraindicated; monitor anti‑Xa if LMWH dose adjusted.",
+    "Breastfeeding: LMWH and UFH are safe; warfarin is compatible; DOACs lack safety data and should be avoided.",
+    "Neonates/children: UFH IV infusion with aPTT monitoring; LMWH weight‑based dosing with anti‑Xa monitoring; DOACs not approved for < 18 years.",
+    "Older people: reduced renal clearance increases LMWH accumulation; consider dose reduction or UFH with aPTT monitoring; watch for falls and polypharmacy interactions.",
+    "Renal disease: CrCl < 30 mL/min – use UFH or dose‑adjusted LMWH; avoid DOACs cleared renally (dabigatran, edoxaban).",
+    "Hepatic disease: severe Child‑Pugh C – avoid warfarin (unstable INR) and Xa‑inhibitors (CYP metabolism); UFH preferred; monitor liver enzymes for drug‑induced injury."
+   ]
+  },
+  {
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Primary, secondary and tertiary strategies reduce incidence, recurrence and long‑term disability from embolic events.",
+   "b": [
+    "Primary prevention: early ambulation, pneumatic compression devices, and prophylactic LMWH for surgical patients or those with prolonged immobilisation.",
+    "Secondary prevention: continue anticoagulation for at least 3 months after provoked PE, longer if unprovoked; target INR 2‑3 for warfarin or therapeutic dose of LMWH/DOAC.",
+    "Tertiary prevention: pulmonary rehabilitation, graded exercise, and long‑term anticoagulation in CTEPH; consider balloon pulmonary angioplasty if surgery unsuitable.",
+    "Vaccination: influenza and pneumococcal vaccines reduce respiratory infections that can precipitate thrombosis in high‑risk patients.",
+    "Screening: duplex ultrasonography of lower limbs in patients with unexplained dyspnoea or recurrent PE; assess for inherited thrombophilia only after two unprovoked events."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden chest pain with shortness of breath and low blood pressure",
-  "Unexplained loss of limb pulse or sudden paralysis",
-  "Severe headache or focal neurological deficit after cardiac surgery"
+  "Sudden chest pain with shortness of breath",
+  "Severe unexplained tachycardia or hypotension",
+  "Rapid onset of unilateral weakness or speech loss",
+  "Worsening hypoxia despite oxygen therapy",
+  "Altered mental status after fracture"
  ],
  "faq": [
   {
-   "q": "Can a pulmonary embolism be present with a normal chest X‑ray?",
-   "a": "Yes; up to 50 % of PE patients have a normal radiograph; diagnosis relies on clinical probability and CT‑PA or bedside ultrasound."
+   "q": "What is the first investigation for suspected pulmonary embolism when CT is not available?",
+   "a": "Perform bedside compression ultrasound for DVT and assess right‑ventricular strain on echocardiography."
   },
   {
-   "q": "Why is unfractionated heparin preferred over low‑molecular‑weight heparin in many African hospitals?",
-   "a": "It can be given intravenously and its effect monitored with aPTT, which is available even in modest labs."
+   "q": "Why is anticoagulation contraindicated in massive haemorrhagic stroke?",
+   "a": "It would increase intracranial bleeding and worsen outcome."
   },
   {
-   "q": "What distinguishes a fat embolism from a thrombotic pulmonary embolism?",
-   "a": "Fat embolism follows long‑bone fracture, often presents with a triad (respiratory distress, petechial rash, neuro‑behavioural changes) and shows oil droplets on microscopy."
+   "q": "What clinical triad suggests fat embolism syndrome?",
+   "a": "Respiratory distress, petechial rash, and neuro‑cognitive changes after long‑bone fracture."
   }
  ],
  "exam": [
-  "A 35‑year‑old farmer presents with sudden dyspnoea, pleuritic chest pain and tachycardia after a 12‑hour bus ride; what is your immediate diagnostic algorithm and why? — Apply Wells score, obtain bedside D‑dimer, perform lower‑limb compression US; if high probability and imaging unavailable, start therapeutic heparin.",
-  "A patient with known atrial fibrillation develops left‑leg pain, pallor and absent pulses; what is the most likely embolic source and next step? — Cardiac mural thrombus; urgent heparin and consider surgical embolectomy if limb threatened.",
-  "Explain why a normal D‑dimer does not rule out PE in a patient with massive haemodynamic collapse. — In massive PE, the test may be falsely low due to consumption; clinical instability overrides lab results.",
-  "You have only a portable ultrasound and no CT; how can you confirm a sub‑massive PE? — Look for right‑ventricular dilation, McConnell’s sign, and compressible proximal leg veins indicating DVT source.",
-  "What are the contraindications to systemic thrombolysis in massive PE in a low‑resource setting? — Recent intracranial surgery/bleed, active GI bleeding, uncontrolled hypertension, known bleeding diathesis.",
-  "A postoperative patient on prophylactic LMWH develops sudden leg swelling; what investigation confirms DVT and how does it change management? — Compression ultrasound; start therapeutic heparin and arrange for possible IVC filter if anticoagulation contraindicated.",
-  "Describe the pathophysiological reason for hypoxaemia in PE and how it guides oxygen therapy. — V/Q mismatch from obstructed perfusion leads to shunt; high‑flow O₂ improves alveolar PO₂ but does not correct shunt, so monitor for refractory hypoxia.",
-  "How does rheumatic heart disease increase the risk of systemic embolism? — Mitral stenosis creates left‑atrial stasis, predisposing to thrombus formation that can embolise to the brain or limbs.",
-  "A patient with sickle‑cell disease presents with chest pain after a vaso‑occlusive crisis; how do you differentiate sickle‑cell chest syndrome from PE? — Look for fever, infiltrates on CXR, and hemolysis markers; D‑dimer may be elevated in both, so rely on echocardiography and clinical context.",
-  "What follow‑up is required after a provoked PE treated for three months? — Discontinue anticoagulation if risk factor resolved, educate on mobilisation, consider repeat ultrasound to ensure DVT resolution, and assess for CTEPH if dyspnoea persists."
+  "What is the most appropriate next step in a patient with sudden pleuritic chest pain, tachycardia, and a positive D‑dimer? — Obtain CT pulmonary angiography if available; otherwise start therapeutic anticoagulation after bedside ultrasound confirms DVT.",
+  "How does an embolus to the middle cerebral artery typically present? — Acute hemiparesis, facial droop, and aphasia; symptoms are often symmetric because the embolus lodges at the MCA bifurcation.",
+  "Which finding on bedside echocardiography supports a diagnosis of massive pulmonary embolism? — Right‑ventricular dilatation with interventricular septal flattening.",
+  "Why is thrombolysis avoided in a patient with recent intracranial surgery presenting with PE? — High risk of catastrophic intracranial bleeding outweighs benefit.",
+  "What distinguishes a fat embolism from a pulmonary embolism on imaging? — Fat embolism shows diffuse alveolar infiltrates and possible hemorrhagic white‑matter lesions on MRI, whereas PE shows a filling defect in pulmonary arteries.",
+  "When is mechanical thrombectomy indicated in ischemic stroke? — For large‑vessel occlusion confirmed by CTA within 24 h of onset, especially when NIHSS ≥6.",
+  "What is the target INR range for warfarin therapy in a provoked pulmonary embolism? — 2 to 3 (aim 2.5).",
+  "Which prophylactic measure reduces the risk of DVT in immobilised patients? — Intermittent pneumatic compression combined with low‑molecular‑weight heparin if available.",
+  "How does the clinical presentation of pulmonary infarction differ from uncomplicated PE? — Pleural‑based chest pain, haemoptysis, and wedge‑shaped opacity on imaging.",
+  "Why is early fixation of long‑bone fractures important in preventing fat embolism? — Stabilisation limits marrow fat release into circulation and reduces embolic load."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old farmer presents with sudden pleuritic chest pain, tachycardia 112/min, and oxygen saturation 88% on room air. He has been immobile for 5 days after a tibial fracture. D‑dimer is markedly elevated. Which investigation will most reliably confirm the suspected diagnosis?",
+   "o": [
+    "Ventilation‑perfusion scan",
+    "Chest X‑ray",
+    "CT pulmonary angiography",
+    "Lower‑limb Doppler ultrasound",
+    "Echocardiography"
+   ],
+   "a": 2,
+   "e": "CT pulmonary angiography directly visualises intraluminal filling defects, the gold standard for pulmonary embolism. V/Q scan is less specific and may be unavailable. Chest X‑ray is often normal. Doppler ultrasound detects DVT but does not confirm PE. Echocardiography shows right‑ventricular strain but is not definitive."
+  },
+  {
+   "q": "A 30‑year‑old male with a femur fracture develops confusion, hypoxaemia and a petechial rash on the chest 48 hours later. Which finding best supports fat embolism rather than pulmonary thrombo‑embolism?",
+   "o": [
+    "Wedge‑shaped peripheral opacity on CT",
+    "Elevated D‑dimer",
+    "Ground‑glass opacities on chest CT",
+    "Pleural rub on auscultation",
+    "Right‑ventricular dilatation on echocardiography"
+   ],
+   "a": 2,
+   "e": "Ground‑glass opacities reflect diffuse alveolar injury typical of fat embolism. A wedge‑shaped opacity suggests pulmonary infarction from thrombo‑embolism. D‑dimer rises in both conditions. Pleural rub and right‑ventricular dilatation are common in PE."
+  },
+  {
+   "q": "In a patient with confirmed pulmonary embolism, which laboratory target guides warfarin therapy for a provoked event?",
+   "o": [
+    "INR 1 to 2",
+    "INR 2 to 3",
+    "INR 3 to 4",
+    "INR 1.5 to 2.5",
+    "INR 4 to 5"
+   ],
+   "a": 1,
+   "e": "Guidelines recommend an INR of 2 to 3 (aim 2.5) for at least 3 months in provoked PE. Lower ranges risk recurrence; higher ranges increase bleeding without added benefit."
+  },
+  {
+   "q": "A 60‑year‑old woman with recent abdominal surgery develops sudden dyspnoea, tachycardia and a systolic blood pressure of 78 mmHg. Which therapeutic option is indicated emergently?",
+   "o": [
+    "Low‑dose unfractionated heparin infusion",
+    "Systemic thrombolysis with alteplase",
+    "Oral rivaroxaban loading dose",
+    "High‑flow oxygen alone",
+    "Compression stockings"
+   ],
+   "a": 1,
+   "e": "Systemic thrombolysis is indicated for massive PE with haemodynamic instability (systolic ≤90 mmHg). Low‑dose heparin is insufficient for shock. Oral anticoagulants are contraindicated until stabilised. Compression stockings do not treat acute PE."
+  },
+  {
+   "q": "Which clinical decision rule is most appropriate to estimate pre‑test probability of pulmonary embolism in a low‑resource setting?",
+   "o": [
+    "Wells score",
+    "CHADS‑VASc score",
+    "Glasgow coma scale",
+    "APACHE II score",
+    "MELD score"
+   ],
+   "a": 0,
+   "e": "The Wells score combines clinical features and risk factors to stratify PE probability. CHADS‑VASc assesses stroke risk in atrial fibrillation; Glasgow assesses consciousness; APACHE II predicts ICU mortality; MELD assesses liver disease."
+  },
+  {
+   "q": "A patient with confirmed PE is started on low‑molecular‑weight heparin. Which laboratory test is required to monitor therapy?",
+   "o": [
+    "Activated partial thromboplastin time",
+    "Prothrombin time/INR",
+    "Platelet count",
+    "Serum creatinine",
+    "No routine laboratory monitoring needed"
+   ],
+   "a": 4,
+   "e": "LMWH has predictable pharmacokinetics and does not require routine monitoring. Unfractionated heparin is monitored with aPTT; warfarin with INR. Platelet count is checked only for HIT suspicion."
+  },
+  {
+   "q": "A 28‑year‑old woman with a recent uncomplicated caesarean section presents 10 days post‑op with sudden dyspnoea, pleuritic chest pain and tachycardia. D‑dimer is markedly elevated. Which initial therapy is most appropriate?",
+   "o": [
+    "Unfractionated heparin infusion",
+    "Low‑molecular‑weight heparin subcutaneous injection",
+    "Oral rivaroxaban loading dose",
+    "Thrombolysis with alteplase",
+    "No anticoagulation, observe"
+   ],
+   "a": 1,
+   "e": "LMWH is first‑line for provoked PE in postpartum women; it does not cross placenta and can be given safely. UFH is reserved for imminent surgery or renal failure. Oral factor Xa inhibitors are not recommended immediately postpartum. Thrombolysis is for haemodynamic collapse. Observation is unsafe."
+  },
+  {
+   "q": "A patient with massive pulmonary embolism presents with sustained systolic blood pressure 78 mmHg despite fluid resuscitation. Which intervention should be performed next?",
+   "o": [
+    "Systemic thrombolysis with alteplase",
+    "Immediate surgical embolectomy",
+    "Catheter‑directed thrombolysis",
+    "Placement of an inferior vena cava filter",
+    "High‑dose unfractionated heparin bolus"
+   ],
+   "a": 0,
+   "e": "Systemic thrombolysis is first‑line for high‑risk (massive) PE with shock. Surgical embolectomy is reserved when thrombolysis is contraindicated or fails. Catheter‑directed therapy is an alternative but not first choice in haemodynamic collapse. IVC filter does not treat the acute clot. UFH alone does not reverse shock."
+  },
+  {
+   "q": "A 45‑year‑old man with a recent long‑haul flight develops calf swelling and pain. Duplex ultrasound confirms a proximal deep‑vein thrombosis. He has a history of severe haemophilia A (baseline factor VIII 5%). Which management is safest?",
+   "o": [
+    "Therapeutic low‑molecular‑weight heparin without factor replacement",
+    "Therapeutic low‑molecular‑weight heparin after raising factor VIII to >30%",
+    "Placement of an inferior vena cava filter only",
+    "Systemic thrombolysis",
+    "No anticoagulation, observe"
+   ],
+   "a": 1,
+   "e": "In haemophilia, anticoagulation can be given safely after correcting factor VIII to >30% to prevent bleeding. LMWH is preferred. Full‑dose LMWH without replacement risks severe haemorrhage. IVC filter alone does not treat the clot. Thrombolysis is contraindicated. Observation risks propagation."
+  },
+  {
+   "q": "A 55‑year‑old man with a confirmed pulmonary embolism is found to have a large, mobile right‑ventricular thrombus on echocardiography. Which complication is he at highest risk for if untreated?",
+   "o": [
+    "Recurrent deep‑vein thrombosis",
+    "Chronic thromboembolic pulmonary hypertension",
+    "Right‑ventricular failure and cardiogenic shock",
+    "Pulmonary infarction with haemoptysis",
+    "Systemic arterial embolism"
+   ],
+   "a": 2,
+   "e": "A right‑ventricular thrombus indicates severe strain and can obstruct outflow, leading to right‑ventricular failure and cardiogenic shock. Recurrent DVT is possible but less immediate. Chronic thromboembolic pulmonary hypertension develops over months. Pulmonary infarction is already present. Systemic arterial embolism is rare from right‑heart thrombus without a shunt."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common source of emboli that cause pulmonary embolism and how does it reach the pulmonary arteries?",
+   "marks": 5,
+   "answer": "The most common source is a thrombus from the deep veins of the lower limbs, especially the femoral and popliteal veins. Venous stasis, endothelial injury, or hypercoagulability initiates clot formation. The clot dislodges, travels up the inferior vena cava, passes through the right atrium and right ventricle, and lodges in a branch of the pulmonary artery, most often at a bifurcation where the vessel diameter narrows."
+  },
+  {
+   "q": "List three key clinical features that should raise suspicion of pulmonary embolism in a low‑resource setting.",
+   "marks": 5,
+   "answer": "1. Sudden pleuritic chest pain that worsens on inspiration. 2. Unexplained tachypnoea or tachycardia (heart rate ≥ 100 bpm). 3. Disproportionate dyspnoea with risk factors such as recent immobilisation, surgery, or known deep‑vein thrombosis. Additional clues include low‑grade fever and clear lung fields on chest auscultation."
+  },
+  {
+   "q": "Explain the role of D‑dimer testing in the diagnostic pathway for suspected pulmonary embolism and its limitations in low‑resource hospitals.",
+   "marks": 5,
+   "answer": "D‑dimer is a fibrin degradation product that is markedly elevated in acute thrombus formation. A negative D‑dimer (below the age‑adjusted cut‑off) effectively rules out pulmonary embolism in patients with low pre‑test probability, reducing the need for imaging. However, in low‑resource settings the test may be unavailable, and false‑positive results are common in infection, pregnancy, or recent surgery, limiting its specificity."
+  },
+  {
+   "q": "What are the first‑line anticoagulant options for a patient with a provoked pulmonary embolism when warfarin monitoring is feasible, and what is the target INR?",
+   "marks": 5,
+   "answer": "When warfarin monitoring is feasible, the first‑line regimen is initial low‑molecular‑weight heparin (or unfractionated heparin if LMWH unavailable) overlapped with warfarin. The target INR is 2 to 3 (aim 2.5) for at least 3 months in a provoked pulmonary embolism. Dose adjustments are made based on regular INR checks to maintain the therapeutic range."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology, clinical presentation, investigation, management and potential complications of pulmonary embolism.",
+   "marks": 20,
+   "answer": "**Pathophysiology (4 marks)** A thrombus forms in the deep veins of the legs or pelvis due to Virchow’s triad: stasis, endothelial injury, hypercoagulability. The clot embolises, travels through the right heart and lodges in a pulmonary arterial branch, obstructing blood flow. Obstruction raises pulmonary artery pressure, reduces ventilation‑perfusion matching and can cause right‑ventricular strain. **Clinical Presentation (4 marks)** Typical features include sudden pleuritic chest pain, unexplained dyspnoea, tachypnoea, tachycardia, and sometimes haemoptysis. Fever is low‑grade or absent. Physical exam may show clear breath sounds, a pleural rub, or a right‑sided S1‑Q3‑T3 pattern on ECG. In low‑resource settings, the triad of dyspnoea, chest pain and risk factors is most useful. **Investigations (5 marks)** Initial assessment uses a clinical probability score (e.g., Wells). In low‑probability patients a negative age‑adjusted D‑dimer excludes PE. High‑probability patients require imaging: CT pulmonary angiography (gold standard) shows a filling defect; if unavailable, ventilation‑perfusion scan or bedside echocardiography for right‑ventricular dysfunction may be used. Chest X‑ray is often normal but can show wedge‑shaped opacity if infarction occurs. **Management (4 marks)** Stabilise airway, oxygen, and haemodynamics. Start anticoagulation promptly: LMWH (or unfractionated heparin if LMWH not available) overlapped with warfarin, targeting INR 2 to 3 for at least 3 months in provoked cases. In massive PE with haemodynamic collapse, consider thrombolysis (e.g., alteplase) if resources allow, or surgical embolectomy. **Complications (3 marks)** Acute right‑ventricular failure, pulmonary infarction with haemorrhagic pleural effusion, chronic thrombo‑embolic pulmonary hypertension, and recurrent embolism if anticoagulation is inadequate. Long‑term follow‑up includes repeat imaging and assessment of functional status."
+  },
+  {
+   "q": "Explain the mechanisms, clinical features and diagnostic approach to fat embolism syndrome in trauma patients.",
+   "marks": 20,
+   "answer": "**Mechanisms (5 marks)** Fat embolism syndrome (FES) follows long‑bone or pelvic fractures. Mechanical theory: marrow fat globules enter torn venules and travel to the pulmonary circulation. Biochemical theory: circulating free fatty acids cause endothelial injury, leading to inflammation and capillary leakage. Both result in a ‘shower’ of emboli affecting lungs, brain and skin. **Clinical Features (5 marks)** The classic triad appears 24‑72 hours after injury: 1) respiratory distress with hypoxaemia, often requiring supplemental O₂; 2) neurological impairment ranging from confusion to seizures; 3) petechial rash on conjunctiva, chest, or oral mucosa. Additional signs include fever, tachycardia and anaemia due to haemorrhagic alveolar infiltrates. **Diagnostic Approach (6 marks)** Diagnosis is clinical; no single test confirms FES. Use Gurd’s criteria: at least one major (respiratory distress, cerebral signs, petechiae) plus two minor (tachycardia, fever, retinal changes, anaemia, thrombocytopenia, high ESR). Chest X‑ray shows diffuse bilateral infiltrates; CT may reveal ground‑glass opacities. MRI of the brain can demonstrate diffuse white‑matter hyperintensities. Laboratory findings often include thrombocytopenia and elevated serum lipase. **Management (4 marks)** Supportive care is paramount: maintain adequate oxygenation, monitor fluid balance, and treat pain to reduce further fat release. Early fixation of fractures reduces ongoing embolisation. No proven pharmacologic therapy; corticosteroids are controversial and not routinely recommended in low‑resource settings. Monitor for progression to acute respiratory distress syndrome and provide ventilatory support if needed."
+  }
  ],
  "related": [
   "Deep‑vein thrombosis",
-  "Pulmonary hypertension",
-  "Atrial fibrillation",
-  "Rheumatic heart disease",
-  "Sickle‑cell disease",
-  "Trauma‑related fat embolism",
-  "Septic emboli from infective endocarditis",
-  "Anticoagulation monitoring"
+  "Anticoagulation monitoring",
+  "Stroke thrombolysis guidelines",
+  "Mechanical ventilation in respiratory failure",
+  "Trauma‑induced coagulopathy",
+  "Endovascular thrombectomy",
+  "Pneumatic compression devices",
+  "Warfarin pharmacology"
  ],
- "kind": "pathology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "kind": "disease",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }

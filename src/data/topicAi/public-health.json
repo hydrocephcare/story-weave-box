@@ -1,567 +1,446 @@
 {
  "medical": true,
+ "clinicalScope": "Public health is the science and art of preventing disease, prolonging life and promoting health through organised community efforts for populations in East African and low-resource hospitals.",
+ "title": "Public Health Principles",
  "subject": "Public health",
- "summary": "Key principles for preventing disease in East African hospitals: sanitation, vaccination, nutrition, surveillance, and rapid response. Clinicians must integrate public health into bedside care and ward management.",
+ "summary": "Public health protects whole communities rather than treating one patient at a time. It uses organised efforts such as clean water, immunisation, disease reporting and health education to stop illness before it starts and to improve life expectancy.",
  "aka": [
-  "Community Health"
+  "Population health",
+  "Community medicine"
+ ],
+ "glance": [
+  {
+   "a": "Core aim",
+   "b": "Prevent disease, prolong life, promote health through organised community action."
+  },
+  {
+   "a": "Key tools",
+   "b": "Surveillance, vaccination, safe water, sanitation, nutrition and rapid outbreak response."
+  },
+  {
+   "a": "Data use",
+   "b": "Count cases, plan services, manage budgets and drug supply, monitor trends."
+  },
+  {
+   "a": "East Africa focus",
+   "b": "Sanitation, vaccination, nutrition, surveillance and rapid response in low-resource hospitals."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Public health focuses on population health, disease prevention, and health promotion. In low‑resource settings, it is essential for reducing preventable admissions and improving outcomes.",
+   "h": "Definition and scope",
+   "p": "Public health is the science and art of preventing disease, prolonging life and promoting health through organised community efforts. It focuses on populations rather than individual patients.",
    "b": [
-    "Disease burden driven by sanitation, nutrition, and infectious agents",
-    "Health systems rely on surveillance, vaccination, and basic hygiene"
+    "Public health prevents disease, prolongs life and promotes health through organised community action.",
+    "It differs from clinical medicine by targeting populations, not single patients.",
+    "Core functions include surveillance, health promotion, disease prevention and health protection.",
+    "Environmental health assesses and controls physical, chemical and biological hazards in surroundings.",
+    "Public health guides sanitation, vaccination, nutrition, outbreak response and health-system planning.",
+    "Clinicians integrate public health into bedside care and ward management in low-resource settings."
    ]
   },
   {
-   "h": "Features of the Public Health System",
-   "p": "A functional public health system includes surveillance, vaccination programmes, water and sanitation, nutrition, and health education.",
+   "h": "Epidemiology and burden",
+   "p": "Disease burden in East Africa is driven by poor sanitation, undernutrition and infectious agents. Outbreaks can spread rapidly through contaminated water and food.",
    "b": [
-    "Surveillance: case reporting, trend analysis",
-    "Vaccination: routine and outbreak control",
-    "Water & sanitation: safe drinking water, latrine coverage",
-    "Nutrition: iron‑deficiency prevention, complementary feeding"
+    "Communicable diseases spread through contaminated water, food, person-to-person contact or vectors.",
+    "Non-communicable diseases are rising alongside persistent infectious disease burdens.",
+    "Children, pregnant women and people in crowded or underserved areas face higher risk.",
+    "Kenya and East Africa experience frequent cholera and other waterborne outbreaks during rainy seasons.",
+    "Burden is measured by incidence, prevalence, mortality, disability-adjusted life years and health-service use.",
+    "Reliable data guide resource allocation, drug supply and prioritisation of interventions."
    ]
   },
   {
-   "h": "Transmission and Life Cycle of Key Preventable Diseases",
-   "p": "Many common infections spread via contaminated water, food, or vectors. Understanding their life cycles guides control measures.",
+   "h": "Determinants and risk factors",
+   "p": "Health outcomes are shaped by social, economic, environmental and biological conditions. Unsafe water and poor sanitation increase enteric disease transmission.",
    "b": [
-    "Water‑borne: cholera, typhoid",
-    "Food‑borne: hepatitis A, E",
-    "Vector‑borne: malaria, dengue"
+    "Access to safe drinking water and functional latrines reduces faecal-oral disease transmission.",
+    "Household food security and nutrition status affect immunity, growth and recovery from illness.",
+    "Vaccination coverage determines population-level protection against measles and other infections.",
+    "Poverty, education, gender and geographic location influence access to timely care.",
+    "Overcrowding in households and institutions facilitates spread of respiratory and skin infections.",
+    "Environmental hazards such as indoor air pollution and unsafe waste disposal raise disease risk."
+   ]
+  },
+  {
+   "h": "Surveillance and data interpretation",
+   "p": "Surveillance means continuous collection, analysis and interpretation of health data for action. Trend analysis detects outbreaks and guides public-health response.",
+   "b": [
+    "Case reporting from hospitals and clinics feeds district and national health information systems.",
+    "An outbreak is suspected when case numbers rise above the expected local baseline.",
+    "Thresholds trigger investigation, notification and mobilisation of rapid-response teams.",
+    "Data quality depends on standard case definitions, complete registers and timely laboratory confirmation.",
+    "Interpretation compares current counts with historical data and accounts for under-reporting.",
+    "Feedback to clinicians improves diagnosis, treatment, notification and prevention at ward level."
+   ]
+  },
+  {
+   "h": "Screening and prevention",
+   "p": "Public health screening means testing people who feel well to find disease early, while prevention aims to stop disease before it starts. In East African hospitals, screening and prevention form the backbone of disease control.",
+   "b": [
+    "Primary prevention targets causes before disease onset: immunisation, clean water, sanitation, nutrition, and health education in the community.",
+    "Secondary prevention uses screening tests such as blood pressure measurement or tuberculosis sputum microscopy to detect disease early in asymptomatic people.",
+    "Tertiary prevention reduces complications and disability in existing disease through rehabilitation, adherence support, and regular clinical review.",
+    "Universal salt iodisation prevents goitre and intellectual disability caused by iodine deficiency across entire populations without requiring individual action.",
+    "Screening programmes must meet criteria: the condition should be recognisable latent stage, have a acceptable test, and have available treatment.",
+    "Opportunistic screening at antenatal clinics identifies HIV, syphilis, anaemia, and hypertension, reaching women who might not attend health facilities otherwise."
    ],
    "t": [
     {
-     "a": "Stool culture",
-     "b": "Positive indicates diarrhoeal disease source"
+     "a": "Primary vs secondary vs tertiary prevention",
+     "b": "Primary prevents onset (vaccination); secondary detects early (screening); tertiary limits disability (rehabilitation)."
     },
     {
-     "a": "Blood culture",
-     "b": "Positive suggests invasive infection"
-    },
-    {
-     "a": "Rapid diagnostic test for malaria",
-     "b": "Positive guides antimalarial therapy"
+     "a": "Wilson and Jungner criteria",
+     "b": "Ten classic WHO criteria deciding whether a screening programme is justified: important condition, acceptable test, available treatment, cost balance."
     }
    ]
   },
   {
-   "h": "Disease it Causes",
-   "p": "Public health failures lead to outbreaks of diarrhoea, typhoid, malaria, and nutritional deficiencies.",
+   "h": "Interventions and implementation",
+   "p": "Public health interventions range from mass vaccination campaigns to point-of-care water treatment. Successful implementation in low-resource settings depends on community participation, supply chains, and trained personnel.",
    "b": [
-    "Diarrhoeal disease: high morbidity in children",
-    "Typhoid fever: fever, abdominal pain, rose spots"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Clinical assessment combined with simple tests is often sufficient.",
-   "b": [
-    "History of water source, sanitation",
-    "Physical signs: dehydration, pallor"
+    "Mass drug administration for soil-transmitted helminths and schistosomiasis reaches entire at-risk populations regardless of individual infection status.",
+    "Oral rehydration therapy and zinc supplementation for diarrhoeal disease are community-level interventions that reduce child mortality significantly.",
+    "Vector control through insecticide-treated nets and indoor residual spraying prevents malaria transmission in endemic East African regions.",
+    "Cold chain management ensures vaccine potency from manufacturer to injection site; temperature monitoring and vaccine carriers are essential.",
+    "Health promotion interventions combine education, behaviour change communication, and policy to improve handwashing, exclusive breastfeeding, and food hygiene.",
+    "Rapid outbreak response requires immediate case investigation, specimen collection, ring vaccination or chemoprophylaxis, and transparent risk communication."
    ],
    "t": [
     {
-     "a": "Hemoglobin",
-     "b": "<10 g/dL indicates moderate anaemia"
+     "a": "Mass drug administration vs targeted treatment",
+     "b": "MDA treats all eligible people in a geographic area; targeted treatment tests then treats only confirmed cases. MDA suits prevalent, treatable, subclinical infections."
     },
     {
-     "a": "Rapid malaria test",
-     "b": "Positive confirms malaria"
+     "a": "Cold chain failure",
+     "b": "Vaccines exposed to heat above recommended range lose potency irreversibly. Freeze-sensitive vaccines like pentavalent must not freeze either."
     }
    ]
   },
   {
-   "h": "Treatment and Control",
-   "p": "Treat the cause, provide supportive care, and implement preventive measures.",
+   "h": "Health systems and policy",
+   "p": "Health systems deliver public health through six WHO building blocks: leadership, workforce, information, access, funding, and medical products. Policy translates evidence into enforceable standards.",
    "b": [
-    "Antibiotics for bacterial infections",
-    "ORS for dehydration",
-    "Antimalarials for confirmed malaria"
+    "Surveillance systems combine routine notifiable disease reporting, outbreak investigation, and trend analysis to guide resource allocation and rapid response.",
+    "Universal health coverage policies aim to remove financial barriers so that all people access needed health services without hardship.",
+    "Health workforce distribution is often skewed toward urban areas; rural posting incentives and task-shifting to clinical officers address gaps.",
+    "Essential medicines lists and national formulary standardise drug procurement, reduce costs, and guide rational prescribing in public facilities.",
+    "Health information systems use routine data from hospitals and community health workers to monitor indicators and detect service disruptions early.",
+    "Public-private partnerships and donor coordination can strengthen supply chains but risk creating parallel systems that weaken national ownership."
    ],
    "t": [
     {
-     "a": "ORS solution",
-     "b": "Administer 1–2 L per day based on severity"
+     "a": "Passive vs active surveillance",
+     "b": "Passive relies on facilities reporting cases; active involves health workers actively seeking cases. Active detects more but costs more resources."
     },
     {
-     "a": "Antimalarial (artemether/lumefantrine)",
-     "b": "Avoids resistance by full course"
+     "a": "Six WHO health system building blocks",
+     "b": "Service delivery, health workforce, information, medical products, financing, and leadership/governance. Weakness in any block reduces overall system performance."
     }
    ]
   },
   {
-   "h": "Exam Pearls",
-   "p": "Clinicians must link bedside findings to public health interventions.",
+   "h": "Equity and community engagement",
+   "p": "Health equity means everyone has a fair opportunity to reach their full health potential, with extra effort directed toward the most disadvantaged. Community engagement ensures interventions are acceptable, accessible, and sustainable.",
    "b": [
-    "Ask about water source in diarrhoea",
-    "Check vaccination status in febrile illness",
-    "Advise iron supplementation in anaemic children"
+    "Social determinants such as poverty, education, gender inequality, and housing shape health outcomes more than clinical care alone.",
+    "Community health workers bridge the gap between households and facilities, delivering first-level care and health education in underserved areas.",
+    "Gender-disaggregated data collection reveals unequal access to services; for example, girls may have lower school attendance affecting health literacy.",
+    "Participatory needs assessment involves communities in identifying priorities, ensuring interventions match local context and cultural beliefs.",
+    "Financial protection strategies like fee exemptions for vulnerable groups reduce catastrophic health expenditure and improve facility utilisation among the poorest.",
+    "Indigenous knowledge and local leaders can be allies in health promotion; engaging them builds trust and improves vaccine acceptance and referral compliance."
+   ],
+   "t": [
+    {
+     "a": "Equity vs equality",
+     "b": "Equality gives everyone the same resource; equity gives more to those with greater need. Equity-based allocation reduces health disparities."
+    },
+    {
+     "a": "Community health worker model",
+     "b": "Trained lay workers deliver basic services (e.g., malaria testing, health education, referral) in their own communities, extending reach where professional staff are scarce."
+    }
    ]
   },
   {
-   "h": "Often Confused With",
-   "p": "Some conditions mimic public health problems but have different management.",
+   "h": "Monitoring and evaluation",
+   "p": "Public health tracks disease patterns to guide services and measure impact. It uses routine data, surveys and outbreak reports to judge whether interventions work.",
    "b": [
-    "Typhoid vs. malaria: both febrile but differ in stool culture and malaria test"
+    "Count cases regularly and report them through district health information systems to detect trends early.",
+    "Compare disease rates before and after an intervention to assess effectiveness.",
+    "Use surveillance dashboards to monitor vaccine coverage, water safety and nutrition indicators.",
+    "Evaluate outbreak response by tracking attack rates, case fatality and time to control.",
+    "Audit health facility records to verify completeness and timeliness of notifiable disease reporting.",
+    "Conduct community surveys to estimate coverage of sanitation, immunisation and screening programmes."
    ]
   },
   {
-   "h": "Where Results Can Mislead",
-   "p": "Low sensitivity of tests and false negatives can delay treatment.",
+   "h": "Clinical relevance",
+   "p": "Public health shapes the conditions in which patients present and how hospitals prevent disease spread. Clinicians must report notifiable diseases and support vaccination, hygiene and outbreak control.",
    "b": [
-    "Rapid malaria test may miss low parasitaemia",
-    "Stool culture may be negative if antibiotics used"
+    "Recognise that sanitation, nutrition and immunisation drive much of the disease burden in East African hospitals.",
+    "Report suspected notifiable infections promptly to district health authorities for contact tracing.",
+    "Apply standard precautions and isolation to limit hospital transmission of infectious diseases.",
+    "Advocate for safe water, latrine use and hand hygiene in the community and wards.",
+    "Support outbreak investigation by providing accurate clinical specimens and case details.",
+    "Integrate preventive services such as vaccination and screening into routine ward care."
    ]
   },
   {
-   "h": "When to Seek Help",
-   "p": "Urgent referral for severe dehydration, shock, or haemorrhage.",
+   "h": "Common limitations",
+   "p": "Weak surveillance, limited laboratory capacity and poor data quality reduce the reliability of public health action. Supply shortages and workforce gaps further delay response.",
    "b": [
-    "Signs of shock: tachycardia >120/min, hypotension",
-    "Severe anaemia: Hb <7 g/dL with tachycardia"
+    "Under-reporting occurs when clinics lack forms, transport or staff to notify district health offices.",
+    "Diagnostic uncertainty arises where microscopy, culture or rapid tests are unavailable or unreliable.",
+    "Paper-based records delay trend analysis and hinder rapid outbreak detection and response.",
+    "Stock-outs of vaccines, antibiotics or testing kits interrupt prevention and treatment programmes.",
+    "Geographic barriers prevent remote communities from accessing surveillance, care and health education.",
+    "Donor-driven priorities may not match local disease burden or community needs."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect candidates to define public health, describe surveillance and prevention, and apply measures to local outbreaks. Focus on practical steps rather than memorising statistics.",
+   "b": [
+    "Define public health as organised community efforts to prevent disease, prolong life and promote health.",
+    "Describe surveillance as systematic collection, analysis and interpretation of health data for action.",
+    "Distinguish primary prevention (immunisation, sanitation) from secondary prevention (screening, early treatment).",
+    "Outline outbreak response steps: confirm diagnosis, verify outbreak, define cases, implement control measures.",
+    "Explain notification duties for notifiable diseases and the role of district health management teams.",
+    "Connect bedside care to community health by identifying preventable risk factors in every admission."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the most common preventable cause of hospital admissions in Kenya?",
-   "a": "Diarrhoeal disease due to poor sanitation and unsafe water."
+   "q": "What is the core definition of public health?",
+   "a": "The science and art of preventing disease, prolonging life, and promoting health through organised community efforts."
   },
   {
-   "q": "Which vaccine is essential for children in East Africa?",
-   "a": "Oral cholera vaccine and routine immunisations (BCG, measles, polio)."
+   "q": "How does environmental health relate to public health?",
+   "a": "Environmental health is the branch of public health concerned with assessing, preventing, and controlling environmental factors that adversely affect health."
   },
   {
-   "q": "How do you manage a child with suspected iron‑deficiency anaemia?",
-   "a": "Give oral iron supplements, counsel on iron‑rich diet, and investigate for ongoing blood loss."
+   "q": "Why is universal salt iodisation considered a major public health strategy?",
+   "a": "It ensures adequate iodine intake across populations, preventing iodine deficiency disorders such as goitre and cretinism at minimal individual cost."
   }
  ],
  "exam": [
-  "A 5‑year‑old presents with fever and abdominal pain; stool culture is negative. What is the next step? — Consider typhoid; repeat culture or use Widal test; start empiric antibiotics if high suspicion.",
-  "A patient with suspected malaria has a negative rapid test but high clinical suspicion. What do you do? — Repeat test, consider microscopy, treat empirically if severe.",
-  "A ward has an outbreak of diarrhoea. What public health measure should you implement first? — Ensure safe drinking water, promote hand hygiene, isolate cases.",
-  "Why is iron supplementation avoided in a patient with haemoglobinuria? — Risk of worsening renal damage; investigate underlying cause first.",
-  "What is the key difference between typhoid fever and malaria on physical exam? — Typhoid may have rose spots; malaria often has splenomegaly.",
-  "When is oral cholera vaccine indicated? — During cholera outbreaks or in high‑risk communities."
+  "Define public health and give three examples of organised community efforts — Prevention of disease, prolonging life, promoting health; examples include vaccination programmes, sanitation campaigns, and nutritional supplementation.",
+  "Distinguish the role of surveillance from outbreak investigation — Surveillance is continuous case counting, trend analysis, and reporting; outbreak investigation is a time-limited response to a sudden increase in cases above expected levels.",
+  "Name five pillars of public health practice in East African hospitals — Sanitation, vaccination, nutrition, disease surveillance, and rapid outbreak response.",
+  "Explain how a clinician integrates public health into ward management — Report notifiable diseases, enforce isolation precautions, ensure safe water and latrine use, educate patients on prevention, and contribute data for trend monitoring.",
+  "Describe the difference between incidence and prevalence and state when each is most useful — Incidence measures new cases over time and is useful for acute outbreaks; prevalence measures existing cases and is useful for chronic disease burden planning.",
+  "What is the role of the Environmental Health department in a district hospital? — Assessing and controlling environmental hazards such as contaminated water, poor waste disposal, and unsafe food handling to prevent disease.",
+  "Why is mass drug administration used for some diseases but not others? — Used when a drug can interrupt transmission across a whole community regardless of individual symptom status, such as in trachoma or lymphatic filariasis elimination programmes.",
+  "Explain the concept of herd immunity and its relevance to vaccination programmes — When enough of a community is immune, susceptible individuals are protected because transmission chains are broken.",
+  "Describe the public health response to a suspected cholera case in a low-resource hospital — Notify authorities, collect stool sample, ensure oral rehydration, provide safe water, conduct contact tracing, and initiate ring vaccination if indicated.",
+  "What is the difference between primary, secondary, and tertiary prevention? Give one example each — Primary: vaccination before exposure; Secondary: early screening and treatment; Tertiary: rehabilitation to limit disability from established disease.",
+  "Why is universal salt iodisation preferred over individual supplementation at population level? — It reaches all households without requiring health-seeking behaviour, is sustainable, and prevents deficiency uniformly across age and sex groups.",
+  "How does malnutrition act as both a cause and a consequence of poor public health? — Malnutrition increases susceptibility to infection, while recurrent infections worsen nutritional status, creating a synergistic cycle that community-level interventions must break."
  ],
- "related": [],
- "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-28",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic exam to identify key public‑health clues and rule out mimics.",
-    "b": [
-     "History: source of drinking water, sanitation facilities, recent travel, food intake, vaccination status, exposure to animals, recent fever or rash, family history of TB or malaria.",
-     "Examination: inspect skin for pallor, jaundice, rashes; check conjunctiva for pallor or icterus; auscultate lungs for wheeze or crackles; palpate abdomen for tenderness, hepatosplenomegaly, ascites (shifting dullness).",
-     "Check capillary refill (<2 s normal); assess dehydration by skin turgor, sunken eyes, dry mucosa; note any fever spikes or night sweats."
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use point‑of‑care tests and simple labs to confirm etiology, gauge severity, and guide treatment, especially where resources are limited.",
-    "t": [
-     {
-      "a": "Rapid diagnostic test for malaria",
-      "b": "Detects Plasmodium antigens; positive confirms malaria, negative with high clinical suspicion warrants microscopy or repeat test."
-     },
-     {
-      "a": "Hemoglobin and hematocrit",
-      "b": "Assesses anemia; <10 g/dL in children suggests iron deficiency or chronic disease."
-     },
-     {
-      "a": "Oral rehydration solution test (water clarity)",
-      "b": "Evaluates dehydration severity; clear urine and normal skin turgor indicate mild dehydration."
-     },
-     {
-      "a": "Stool culture for Salmonella Typhi",
-      "b": "Any growth confirms typhoid; guides antibiotic choice."
-     },
-     {
-      "a": "Urine dipstick for protein",
-      "b": "Positive proteinuria may indicate renal involvement or severe malaria."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Shows infiltrates or effusion; helps differentiate pneumonia from TB."
-     },
-     {
-      "a": "Mantoux test or interferon‑γ release assay",
-      "b": "Positive indicates latent TB; negative in immunocompromised may miss infection."
-     },
-     {
-      "a": "Rapid antigen test for rotavirus",
-      "b": "Positive confirms viral gastroenteritis; guides supportive care."
-     },
-     {
-      "a": "Blood glucose",
-      "b": "Hyperglycemia can worsen infection outcomes; normal range 70‑110 mg/dL."
-     },
-     {
-      "a": "CBC with differential",
-      "b": "Leukocytosis with left shift suggests bacterial infection; eosinophilia may hint at parasitic disease."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply standard classification systems to stratify patients and decide management pathways.",
-    "b": [
-     "Diarrhoea: WHO danger signs – lethargy, vomiting, inability to drink, sunken eyes, skin pinch >2 s."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differentiate common mimics using key clinical and investigative clues.",
-    "t": [
-     {
-      "a": "Typhoid fever",
-      "b": "Fever, abdominal pain, rose spots; confirm with stool culture or Widal test."
-     },
-     {
-      "a": "Malaria",
-      "b": "Sudden fever spikes, chills, anemia; confirm with RDT or microscopy."
-     },
-     {
-      "a": "Cholera",
-      "b": "Rapid, profuse watery diarrhoea, no blood; confirm with stool culture for Vibrio cholerae."
-     },
-     {
-      "a": "Acute viral gastroenteritis",
-      "b": "Fever, vomiting, watery stool, no blood; supportive care only."
-     },
-     {
-      "a": "Severe acute malnutrition",
-      "b": "Weight‑for‑height Z < ‑3, MUAC < 115 mm, or bilateral pitting oedema; requires therapeutic feeding."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach ensures that immediate threats are addressed, definitive therapy is started, and the patient is monitored for response and complications, with clear triggers for escalation or referral.",
-    "b": [
-     "1. Stabilise airway, breathing, circulation; give high‑flow oxygen if hypoxic and start IV access.",
-     "2. Re‑hydrate with oral rehydration solution; if capillary refill >2 seconds or shock signs, give rapid IV isotonic fluids.",
-     "3. Start empiric antimicrobial therapy based on likely pathogen (e.g., fluoroquinolone for suspected typhoid, artemisinin‑based combination for confirmed malaria).",
-     "4. Initiate disease‑specific interventions: ORS for diarrhoea, antipyretics for fever, vitamin A for measles, iron supplementation only after ruling out haemoglobinuria.",
-     "5. Monitor vitals, urine output, stool frequency, and hydration status every hour initially; repeat malaria test if clinical suspicion persists.",
-     "6. Escalate to referral if: persistent shock despite fluids, severe dehydration with altered mental status, failure to defervesce after 48 h, or need for intensive care.",
-     "7. Document and report case to local surveillance system within 24 h; trigger community‑level interventions (water safety, vaccination campaigns)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions prevents iatrogenic harm and guides prompt management.",
-    "b": [
-     "Fluoroquinolones: tendinitis, QT prolongation; avoid in patients on anti‑arrhythmics or with known cardiac conduction disease.",
-     "Artemisinin‑based combos: rare hepatotoxicity; check baseline transaminases if pre‑existing liver disease.",
-     "Macrolides (azithromycin): gastrointestinal upset, possible drug‑drug interaction with protease inhibitors; monitor for diarrhoea.",
-     "Cotrimoxazole (for opportunistic infections): can cause severe neutropenia; stop if white cell count falls below 1 × 10⁹/L.",
-     "Iron salts: cause constipation and oxidative stress; discontinue if haemoglobinuria or infection worsens."
-    ],
-    "t": [
-     {
-      "a": "QT prolongation",
-      "b": "Obtain ECG; if QT >500 ms, switch to non‑QT‑prolonging antibiotic."
-     },
-     {
-      "a": "Hepatotoxicity",
-      "b": "If transaminases rise >5 × ULN, pause antimalarial and reassess."
-     },
-     {
-      "a": "Neutropenia",
-      "b": "Hold cotrimoxazole, give granulocyte colony‑stimulating factor if severe."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Early recognition of complications guides timely referral and prevents mortality.",
-    "b": [
-     "Severe dehydration: persistent tachycardia, hypotension, capillary refill >2 seconds after two fluid boluses – refer for intensive care.",
-     "Acute kidney injury: oliguria <0.5 mL/kg/h, rising creatinine – initiate renal monitoring and consider referral.",
-     "Septic shock: lactate >2 mmol/L, mental status change – start vasopressors and transfer.",
-     "Severe anaemia (Hb <5 g/dL) from malaria or typhoid – arrange blood transfusion.",
-     "Intestinal perforation in typhoid – urgent surgical assessment."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and contextual factors modify presentation, test performance, and therapeutic choices.",
-    "b": [
-     "HIV: lower CD4 reduces febrile response; opportunistic infections mimic malaria; prefer rapid antigen tests with higher sensitivity.",
-     "TB co‑infection: may cause chronic fever, anemia; avoid BCG revaccination in active disease.",
-     "Severe acute malnutrition: weight‑for‑height Z‑score < ‑3, MUAC < 115 mm, or bilateral pitting oedema – fluid resuscitation must be cautious, use low‑volume ORS.",
-     "Pregnancy: avoid tetracyclines and fluoroquinolones; use azithromycin for typhoid, ACTs safe in second/third trimester.",
-     "Diabetes: hyperglycaemia worsens infection outcomes; monitor glucose and adjust insulin during infection.",
-     "Alcohol use: impairs liver metabolism of antimalarials; watch for hepatotoxicity.",
-     "Renal failure: dose‑adjust antibiotics cleared renally; prefer ceftriaxone over renally cleared drugs.",
-     "Elderly: blunted fever, higher risk of dehydration; lower fluid thresholds, monitor electrolytes closely."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring interventions to vulnerable populations maximises benefit while minimising harm.",
-    "b": [
-     "Children <5 years: use weight‑based ACTs, give zinc with ORS, monitor for rapid dehydration; avoid ibuprofen if dehydration present.",
-     "Pregnant women: give ACTs (artesunate‑lumefantrine) after first trimester, azithromycin for typhoid, iron only after confirming no haemoglobinuria.",
-     "Elderly: start fluids slower, watch for heart failure, choose antibiotics with low nephrotoxicity.",
-     "People with HIV: screen for CD4, use cotrimoxazole prophylaxis, consider drug‑drug interactions with antiretrovirals.",
-     "Low‑resource settings: rely on clinical algorithms, use point‑of‑care malaria RDTs, treat presumptively when labs unavailable, reinforce community water safety."
-    ],
-    "t": [
-     {
-      "a": "Point‑of‑care testing",
-      "b": "When microscopy unavailable, use RDTs for malaria; if negative but high suspicion, repeat after 24 h."
-     },
-     {
-      "a": "Community interventions",
-      "b": "If outbreak of diarrhoea, first implement chlorination of water sources and hand‑washing stations."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Severe acute malnutrition: weight‑for‑height Z‑score <‑3, MUAC <115 mm, or bilateral pitting oedema.",
-   "Stool culture positive for Salmonella Typhi: any growth confirms diagnosis.",
-   "BCG vaccine is not given to children >5 years with active pulmonary TB; it is for infants to prevent severe TB forms.",
-   "Capillary refill >2 seconds indicates severe dehydration; IV fluids are required before ORS.",
-   "Oral rehydration solution (ORS) composition: 75 mmol/L sodium, 75 mmol/L glucose, osmolarity ≤300 mOsm/L.",
-   "Typhoid fever incubation: 7‑14 days; classic rose spots appear on trunk in 10‑30% of cases.",
-   "Cholera oral vaccine (Euvichol‑Plus) is indicated for travelers to endemic areas and during outbreaks in high‑risk populations.",
-   "Standard TB treatment regimen (RIPE): Rifampicin, Isoniazid, Pyrazinamide, Ethambutol for 2 months intensive phase.",
-   "WHO growth reference: MUAC 115‑125 mm indicates moderate acute malnutrition.",
-   "Vector‑borne malaria: rapid diagnostic test (RDT) sensitivity >95% for P. falciparum when parasite density >100/µL."
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – first‑line drugs for active TB."
-   },
-   {
-    "n": "VITAL",
-    "t": "Vaccination, Infrastructure, Training, Access, Legislation – core components of a functional public health system."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "What public‑health action is essential after diagnosing a child with pulmonary TB?",
-    "a": "Report to the national TB programme, initiate contact tracing of household members, and start directly observed therapy (DOT) for the child.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What proportion of the global chronic disease burden is preventable by optimal dietary habits?",
-    "a": "Approximately 20‑30% of non‑communicable disease burden can be averted through improved diet.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which age‑related pattern is seen for pediatric enteric viral pathogens?",
-    "a": "Rotavirus peaks at 6‑24 months, while norovirus (calicivirus) is more common after 2 years and in older children.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Antigenic shift in influenza is most often driven by:",
-    "a": "Reassortment of gene segments between human and animal (avian or swine) influenza viruses.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Calicivirus outbreaks in daycare centers differ from rotavirus outbreaks by:",
-    "a": "Shorter incubation (12‑48 h) and a higher proportion of vomiting than diarrhoea.",
-    "past": true
-   },
-   {
-    "q": "Which healthcare tier is used when a village‑level immunisation drive is launched for measles?",
-    "a": "Primary health care level – community health workers and health‑facility nurses delivering vaccines.",
-    "past": true
-   },
-   {
-    "q": "What is the likely consequence of bypassing local leadership during community entry?",
-    "a": "Loss of community trust, reduced participation, and possible resistance to interventions.",
-    "past": true
-   },
-   {
-    "q": "A 4‑year‑old presents with abrupt fever, severe sore throat, inspiratory stridor progressing rapidly. What is the most likely diagnosis?",
-    "a": "Acute epiglottitis; requires immediate airway protection and IV antibiotics.",
-    "past": true
-   },
-   {
-    "q": "Why is iron supplementation avoided in a patient with haemoglobinuria?",
-    "a": "Because excess iron can promote bacterial growth and worsen haemolysis; also risk of oxidative injury."
-   },
-   {
-    "q": "How do you differentiate typhoid fever from malaria on physical exam?",
-    "a": "Typhoid often shows relative bradycardia and rose spots; malaria may have splenomegaly and periodic chills."
-   },
-   {
-    "q": "When is oral cholera vaccine indicated?",
-    "a": "During cholera outbreaks, for travelers to endemic areas, and in high‑risk populations lacking safe water."
-   },
-   {
-    "q": "What bedside test cannot reliably distinguish between bacterial and viral diarrhoea?",
-    "a": "Stool microscopy for leukocytes; it has low specificity in low‑resource settings."
-   },
-   {
-    "q": "What is the first public‑health measure in a ward outbreak of diarrhoea?",
-    "a": "Ensure safe water and reinforce hand‑washing; isolate cases and provide ORS."
-   },
-   {
-    "q": "Why is capillary refill >2 seconds a trigger for IV fluids in severe dehydration?",
-    "a": "It indicates poor peripheral perfusion; oral rehydration alone may be insufficient."
-   },
-   {
-    "q": "What is the role of surveillance in low‑resource public‑health systems?",
-    "a": "Early detection of outbreaks, trend analysis, and guiding resource allocation for interventions."
-   },
-   {
-    "q": "Explain one reason why BCG is not given to a 7‑year‑old with active pulmonary TB.",
-    "a": "BCG is a prophylactic vaccine; it does not treat active disease and offers limited benefit after exposure."
-   },
-   {
-    "q": "What is the key component of nutrition‑focused public‑health interventions for children under five?",
-    "a": "Promotion of exclusive breastfeeding for 6 months and timely complementary feeding with micronutrient‑rich foods."
-   },
-   {
-    "q": "How does HIV infection modify the presentation of TB in the community?",
-    "a": "Higher rates of extrapulmonary TB, atypical chest X‑ray, and faster progression to severe disease."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following best describes antigenic shift in influenza viruses?",
-    "o": [
-     "Point mutations in hemagglutinin gene",
-     "Loss of neuraminidase activity",
-     "Gradual antigenic drift over seasons",
-     "Reassortment of whole genome segments between species"
-    ],
-    "a": 3,
-    "e": "Shift occurs when two different influenza viruses infect the same cell and exchange gene segments, creating a novel subtype.",
-    "past": true
-   },
-   {
-    "q": "In a community outbreak of cholera, which intervention provides the greatest immediate reduction in transmission?",
-    "o": [
-     "Mass oral cholera vaccination",
-     "Distribution of zinc tablets",
-     "Provision of safe drinking water and chlorination",
-     "Health education on hand‑washing"
-    ],
-    "a": 2,
-    "e": "Safe water and chlorination stop the fecal‑oral spread instantly; vaccines take weeks to confer immunity."
-   },
-   {
-    "q": "A 7‑year‑old with confirmed pulmonary TB is started on treatment. Which statement is correct regarding BCG vaccination?",
-    "o": [
-     "BCG is contraindicated in active disease",
-     "Give BCG now to boost immunity",
-     "BCG should be given after treatment completion",
-     "BCG is optional in school‑aged children"
-    ],
-    "a": 0,
-    "e": "BCG is a preventive vaccine; it is not indicated for children with active TB.",
-    "past": true
-   },
-   {
-    "q": "Which sign differentiates ascites from pleural effusion on physical exam?",
-    "o": [
-     "Shifting dullness",
-     "Fluid thrill",
-     "Kernig's sign",
-     "Egophony"
-    ],
-    "a": 0,
-    "e": "Shifting dullness is specific for fluid in the abdomen; pleural effusion shows dullness that does not shift with position."
-   },
-   {
-    "q": "During a measles outbreak, which level of the health system is primarily responsible for vaccine delivery?",
-    "o": [
-     "Tertiary referral hospitals",
-     "Primary health care facilities",
-     "District hospitals",
-     "National public‑health agency"
-    ],
-    "a": 1,
-    "e": "Primary health care facilities and community health workers conduct routine immunisation campaigns.",
-    "past": true
-   },
-   {
-    "q": "A child with severe acute malnutrition presents with bilateral pitting oedema. Which classification applies?",
-    "o": [
-     "Moderate acute malnutrition",
-     "Kwashiorkor",
-     "Marasmus",
-     "Severe acute malnutrition"
-    ],
-    "a": 3,
-    "e": "Presence of bilateral pitting oedema meets the WHO criteria for severe acute malnutrition regardless of anthropometry."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 2‑month‑old infant in a rural health centre develops watery diarrhoea, vomiting, and sunken eyes. Capillary refill is 3 seconds, and the infant is lethargic. No stool microscopy is available.",
-    "qs": [
-     {
-      "q": "What is the first line of rehydration?",
-      "a": "Begin intravenous isotonic fluid bolus (20 mL/kg) because capillary refill >2 seconds indicates severe dehydration."
-     },
-     {
-      "q": "If IV access cannot be obtained, what is the next best option?",
-      "a": "Administer oral rehydration solution using a nasogastric tube if the infant can tolerate it."
-     },
-     {
-      "q": "Which public‑health intervention will prevent future cases in this community?",
-      "a": "Improve water safety through chlorination and promote hand‑washing with soap at household level."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Omitting bilateral pitting oedema as a criterion for severe acute malnutrition.",
-   "Stating a numeric CFU cut‑off for Salmonella Typhi stool culture; any growth is diagnostic.",
-   "Recommending BCG vaccination for a child with active pulmonary TB.",
-   "Using capillary refill >2 seconds as a reason to give only ORS in severe dehydration.",
-   "Confusing antigenic drift with antigenic shift in influenza.",
-   "Assuming a negative malaria RDT rules out malaria without considering parasite density.",
-   "Neglecting to report a confirmed TB case to the national programme.",
-   "Failing to consider HIV co‑infection when evaluating atypical TB presentations."
-  ],
-  "exam": [
-   "What public‑health action is essential after diagnosing a child with pulmonary TB? — Report to the national TB programme, initiate contact tracing of household members, and start directly observed therapy (DOT) for the child.",
-   "What proportion of the global chronic disease burden is preventable by optimal dietary habits? — Approximately 20‑30% of non‑communicable disease burden can be averted through improved diet.",
-   "Which age‑related pattern is seen for pediatric enteric viral pathogens? — Rotavirus peaks at 6‑24 months, while norovirus (calicivirus) is more common after 2 years and in older children.",
-   "Antigenic shift in influenza is most often driven by: — Reassortment of gene segments between human and animal (avian or swine) influenza viruses.",
-   "Calicivirus outbreaks in daycare centers differ from rotavirus outbreaks by: — Shorter incubation (12‑48 h) and a higher proportion of vomiting than diarrhoea.",
-   "Which healthcare tier is used when a village‑level immunisation drive is launched for measles? — Primary health care level – community health workers and health‑facility nurses delivering vaccines.",
-   "What is the likely consequence of bypassing local leadership during community entry? — Loss of community trust, reduced participation, and possible resistance to interventions.",
-   "A 4‑year‑old presents with abrupt fever, severe sore throat, inspiratory stridor progressing rapidly. What is the most likely diagnosis? — Acute epiglottitis; requires immediate airway protection and IV antibiotics.",
-   "Why is iron supplementation avoided in a patient with haemoglobinuria? — Because excess iron can promote bacterial growth and worsen haemolysis; also risk of oxidative injury.",
-   "How do you differentiate typhoid fever from malaria on physical exam? — Typhoid often shows relative bradycardia and rose spots; malaria may have splenomegaly and periodic chills.",
-   "When is oral cholera vaccine indicated? — During cholera outbreaks, for travelers to endemic areas, and in high‑risk populations lacking safe water.",
-   "What bedside test cannot reliably distinguish between bacterial and viral diarrhoea? — Stool microscopy for leukocytes; it has low specificity in low‑resource settings.",
-   "What is the first public‑health measure in a ward outbreak of diarrhoea? — Ensure safe water and reinforce hand‑washing; isolate cases and provide ORS.",
-   "Why is capillary refill >2 seconds a trigger for IV fluids in severe dehydration? — It indicates poor peripheral perfusion; oral rehydration alone may be insufficient."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-09",
-  "checked": "2026-11-09",
-  "trimmed": 3
- }
+ "mcqs": [
+  {
+   "q": "A 32-year-old woman in rural Kenya presents with a persistent productive cough and night sweats for 3 weeks. She is diagnosed with pulmonary tuberculosis. As part of public health disease control, what is the primary strategy to prevent transmission in her community?",
+   "o": [
+    "Prophylactic isoniazid for all household contacts",
+    "Directly observed treatment short course (DOTS) for the full treatment regimen",
+    "Hospital isolation for 6 weeks from diagnosis",
+    "Sputum screening of all community members over age 15",
+    "Monthly chest radiographs for all close contacts"
+   ],
+   "a": 1,
+   "e": "DOTS is the WHO-recommended strategy ensuring treatment completion and reducing transmission. Prophylactic isoniazid is for latent TB in specific groups, not the primary transmission prevention. Hospital isolation is impractical in low-resource settings. Mass radiographic screening is not recommended; contact tracing with symptom screening is preferred."
+  },
+  {
+   "q": "A 14-month-old child in a rural district hospital is diagnosed with measles during a reported outbreak. The district health team wants to implement a public health intervention to prevent further cases in the community. What is the most appropriate population-level strategy?",
+   "o": [
+    "Ring vaccination of all contacts within 72 hours",
+    "Mass vaccination campaign targeting all children aged 9 months to 15 years in the district",
+    "Administering vitamin A to all children presenting with fever",
+    "Quarantine of all households with febrile illness for 21 days",
+    "Distribution of insecticide-treated nets to all households"
+   ],
+   "a": 1,
+   "e": "Mass vaccination campaigns during measles outbreaks target broad age groups to achieve herd immunity. Ring vaccination is used for small outbreaks but mass campaigns are standard in epidemic-prone settings. Vitamin A reduces severity but does not prevent transmission. Quarantine is ineffective for measles given its high transmissibility before symptoms."
+  },
+  {
+   "q": "A 6-year-old boy presents with acute flaccid paralysis. He has sudden weakness of both legs, decreased reflexes, and no sensory loss. Poliovirus is suspected. Which investigation is essential for public health confirmation of the diagnosis?",
+   "o": [
+    "Cerebrospinal fluid PCR for enterovirus",
+    "Stool specimen for poliovirus culture within 14 days of paralysis onset",
+    "Serum anti-poliovirus IgM antibody testing",
+    "Thigh muscle biopsy for viral culture",
+    "Nerve conduction studies of lower limbs"
+   ],
+   "a": 1,
+   "e": "Stool culture for poliovirus is the gold standard for confirming poliomyelitis and is required for global eradication surveillance. Two stool specimens collected within 14 days of paralysis onset are needed. CSF PCR is less sensitive. Serology does not distinguish wild from vaccine strains. Nerve conduction studies are not specific."
+  },
+  {
+   "q": "During a cholera outbreak in a coastal town in Tanzania, a 28-year-old man presents with rice-water stools and severe dehydration. Beyond individual treatment, what is the most important public health measure to control the outbreak?",
+   "o": [
+    "Immediate administration of oral rehydration solution to all cases",
+    "Chlorination of the town's water supply and investigation of the water source",
+    "Aerial spraying of insecticide over affected neighborhoods",
+    "Mass administration of a single-dose oral cholera vaccine to all adults",
+    "Restriction of all public gatherings for 30 days"
+   ],
+   "a": 1,
+   "e": "Identifying and securing the water source is critical in cholera outbreaks. Water chlorination interrupts transmission. While oral rehydration saves lives individually, it does not control the source. Cholera vaccine campaigns take time to deploy. Insecticide spraying is irrelevant. Gathering restrictions alone do not address waterborne transmission."
+  },
+  {
+   "q": "A 45-year-old man in a refugee settlement presents with acute watery diarrhoea, vomiting, and dehydration. A cholera outbreak is confirmed. The clinician asks about chemoprophylaxis for the household. Which statement about antibiotic prophylaxis in cholera contacts is correct according to public health guidelines?",
+   "o": [
+    "Antibiotic prophylaxis is routinely recommended for all household contacts",
+    "Single-dose doxycycline is recommended for all close household contacts",
+    "Antibiotic prophylaxis is not routinely recommended for contacts; focus is on water sanitation and vaccination",
+    "Amoxicillin for 7 days is recommended for all children under 5 in the household",
+    "Ciprofloxacin single dose is recommended for pregnant women in the household"
+   ],
+   "a": 2,
+   "e": "WHO guidelines do not recommend routine antibiotic prophylaxis for cholera contacts. The priority is safe water, sanitation, oral rehydration, and oral cholera vaccination. Mass antibiotic prophylaxis promotes resistance and does not substitute for water intervention. Specific antibiotic regimens are for treatment, not prophylaxis."
+  },
+  {
+   "q": "A 10-year-old girl in a rural Ugandan district is found to have an enlarged thyroid gland and a family history of goitre. The district medical officer is reviewing iodine deficiency disorders. Which public health intervention has the strongest evidence for preventing iodine deficiency disorders at the population level?",
+   "o": [
+    "Annual vitamin D supplementation for all children under 12",
+    "Universal salt iodisation through legislation and food industry regulation",
+    "Monthly iron-folic acid supplementation for all adolescent girls",
+    "Biannual deworming with albendazole in all school-age children",
+    "Distribution of multi-micronutrient powders to all pregnant women"
+   ],
+   "a": 1,
+   "e": "Universal salt iodisation is the most effective population-level strategy for eliminating iodine deficiency disorders. It is sustainable, cost-effective, and reaches all age groups through daily salt consumption. Individual supplementation programs are less sustainable and harder to maintain long-term at population level."
+  },
+  {
+   "q": "A 3-year-old child has watery diarrhoea and dehydration in an area with limited laboratory services. Which public health measure most directly prevents this disease at community level?",
+   "o": [
+    "Universal salt iodisation",
+    "Improved sanitation and safe water",
+    "Routine vitamin A supplementation",
+    "Bed net distribution",
+    "Mass deworming"
+   ],
+   "a": 1,
+   "e": "Safe water and sanitation interrupt faecal-oral transmission of diarrhoeal pathogens. Salt iodisation prevents iodine deficiency disorders, vitamin A reduces deficiency-related morbidity, bed nets prevent malaria, and deworming targets helminths."
+  },
+  {
+   "q": "A patient with suspected pertussis presents within two weeks of cough onset. Which class of antimicrobial reduces transmission and is given according to public health timing guidance?",
+   "o": [
+    "Macrolide",
+    "Penicillin",
+    "Tetracycline",
+    "Fluoroquinolone",
+    "Aminoglycoside"
+   ],
+   "a": 0,
+   "e": "Macrolides reduce Bordetella pertussis transmission when started early in illness. The other classes are not recommended for pertussis chemoprophylaxis or treatment."
+  },
+  {
+   "q": "A household has one case of scabies. Which management reflects public health guidance for close contacts?",
+   "o": [
+    "Treat the index patient only",
+    "Treat all household contacts simultaneously",
+    "Treat only symptomatic contacts",
+    "Isolate the index patient for 14 days",
+    "Apply topical treatment to bedding only"
+   ],
+   "a": 1,
+   "e": "Simultaneous treatment of all contacts prevents reinfestation from asymptomatic infested individuals. Treating only the index case or symptomatic contacts leaves reservoirs of mites."
+  },
+  {
+   "q": "A pregnant woman in an iodine-deficient region presents with goitre. Which public health strategy prevents fetal and neonatal neurodevelopmental impairment?",
+   "o": [
+    "Universal salt iodisation",
+    "Routine iron supplementation",
+    "Vitamin A supplementation",
+    "Bed net use",
+    "Deworming in pregnancy"
+   ],
+   "a": 0,
+   "e": "Universal salt iodisation ensures adequate iodine intake and prevents iodine deficiency disorders including impaired neurodevelopment. The other strategies do not correct iodine deficiency."
+  },
+  {
+   "q": "A 6-month-old infant has not received any vaccines. Which public health intervention should be prioritised at the first contact?",
+   "o": [
+    "Start routine vaccination according to national schedule",
+    "Give only vitamin A",
+    "Wait until the infant is 12 months old",
+    "Administer antibiotics prophylactically",
+    "Advise exclusive breastfeeding only"
+   ],
+   "a": 0,
+   "e": "Catch-up routine vaccination should begin at first contact to protect against preventable diseases. Delaying increases risk, and antibiotics or breastfeeding alone do not replace immunisation."
+  },
+  {
+   "q": "During a ward round, a clinician notices several patients with similar febrile illness after a community water source was contaminated. Which public health action is most important?",
+   "o": [
+    "Treat each patient individually without reporting",
+    "Report cases and investigate the common source",
+    "Restrict all visitors to the ward",
+    "Start prophylactic antibiotics for all staff",
+    "Close the hospital temporarily"
+   ],
+   "a": 1,
+   "e": "Case reporting and source investigation enable outbreak control and prevent further exposure. Individual treatment alone does not stop community transmission."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define public health and state its three main aims.",
+   "marks": 5,
+   "answer": "Public health is the science and art of preventing disease, prolonging life, and promoting health through organised community efforts. Its three main aims are: (1) Prevention – stopping disease before it occurs through vaccination, sanitation, and health education; (2) Early detection and treatment – screening and prompt case management to limit spread and complications; (3) Health promotion – improving living and working conditions, nutrition, and health literacy so communities maintain optimal wellbeing. These aims are achieved through surveillance, epidemiology, health policy, and community engagement rather than individual bedside care alone."
+  },
+  {
+   "q": "Name five key principles for preventing disease in East African hospitals and give one example of each.",
+   "marks": 5,
+   "answer": "1. Sanitation – provision of latrines and safe disposal of hospital waste to prevent faecal-oral transmission. 2. Vaccination – routine childhood immunisation and outbreak-response vaccination to prevent vaccine-preventable diseases. 3. Nutrition – iron and folate supplementation and balanced diets to reduce malnutrition-related infection susceptibility. 4. Surveillance – systematic case reporting, trend analysis, and outbreak investigation to detect epidemics early. 5. Rapid response – immediate isolation, contact tracing, and targeted treatment when an outbreak is confirmed, limiting further transmission."
+  },
+  {
+   "q": "Explain how universal salt iodisation prevents disease at a population level.",
+   "marks": 5,
+   "answer": "Universal salt iodisation adds iodine to all table salt consumed by the general population, regardless of socioeconomic status. Iodine is essential for thyroid hormone synthesis. Adequate iodine prevents goitre, hypothyroidism, and critically, prevents intellectual disability from maternal iodine deficiency (cretinism). Because the intervention reaches everyone through a common food product, it avoids the need for individual supplementation programmes, requires no clinical visit, and is sustainable. Monitoring salt iodine content at production sites ensures adequacy. It is a classic example of population-level prevention rather than individual clinical care."
+  },
+  {
+   "q": "A confirmed cholera case is admitted to your ward. List four immediate public health actions you would take.",
+   "marks": 5,
+   "answer": "1. Notification – report the case immediately to the district surveillance officer and national public health authority as cholera is a notifiable disease. 2. Isolation and rehydration – place the patient in an oral rehydration or IV rehydration area with strict enteric precautions to prevent nosocomial spread. 3. Contact tracing and chemoprophylaxis – identify close contacts (household, ward staff) and provide targeted antibiotics or prophylaxis per national guidelines. 4. Environmental assessment – inspect the patient's water source and sanitation facilities; ensure chlorination of water supply and safe disposal of stools and vomitus to interrupt the transmission chain."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the principles, key components, and clinical relevance of public health in East African hospitals.",
+   "marks": 20,
+   "answer": "**Definition and Scope (3 marks)** Public health is the science and art of preventing disease, prolonging life, and promoting health through organised community efforts. Unlike clinical medicine, which focuses on the individual patient, public health addresses entire populations. In East African hospitals, clinicians must integrate public health principles into ward management because resource limitations make prevention and early population-level intervention essential for reducing disease burden. **Key Components of Public Health Practice (5 marks)** Surveillance involves systematic case reporting, trend analysis, and outbreak detection. Vaccination programmes include routine childhood immunisation and outbreak-response campaigns. Water and sanitation measures ensure safe drinking water and adequate latrine coverage to prevent faecal-oral diseases. Nutrition programmes address iron-deficiency anaemia, vitamin A deficiency, and protein-energy malnutrition. Environmental health assesses and controls environmental factors—air, water, soil, and waste—that adversely affect health. Health education empowers communities with knowledge about hygiene, safe food handling, and disease prevention. **Disease Burden and Determinants (4 marks)** The disease burden in East Africa is driven by poor sanitation, malnutrition, and infectious agents including diarrhoeal diseases, vaccine-preventable illnesses, and waterborne outbreaks such as cholera. Social determinants—poverty, education level, and access to clean water—interact with biological susceptibility. Understanding these determinants helps clinicians recognise that treating an individual case without addressing upstream causes will not reduce community disease burden. **The Clinician's Role in Public Health (5 marks)** Every clinician contributes to public health through accurate case notification, infection prevention practices on the ward, health education for patients and families, and participation in outbreak investigations. Counting cases enables planning of services, budgets, and drug supply. Monitoring trends allows early identification of epidemics. When a clinician recognises a cluster of similar presentations, they trigger the public health response that protects the wider community. **Challenges and Opportunities in Low-Resource Settings (3 marks)** Challenges include incomplete surveillance data, limited laboratory capacity, workforce shortages, and funding constraints. However, opportunities exist through community health worker programmes, mobile health technologies for reporting, and integration of public health interventions into routine clinical care. Strengthening these systems reduces both individual and population-level disease burden."
+  },
+  {
+   "q": "Discuss the causes, prevention strategies, and the role of the clinician in controlling communicable diseases of public health importance in East Africa.",
+   "marks": 20,
+   "answer": "**Causes of Communicable Disease Transmission (4 marks)** Communicable diseases spread through person-to-person contact, contaminated water and food (faecal-oral route), vector-borne transmission (mosquitoes, tsetse flies), and airborne droplets. Key underlying causes include inadequate sanitation, unsafe drinking water, poor nutrition weakening immune defences, low vaccination coverage, and population movement. In East African hospitals, nosocomial transmission occurs when infection prevention practices are weak, turning wards into amplification sites for outbreaks. **Prevention Strategies at Population Level (6 marks)** Vaccination is the most cost-effective intervention, preventing diseases such as measles, polio, diphtheria, pertussis, tetanus, and hepatitis B. Universal salt iodisation prevents iodine deficiency disorders. Safe water and sanitation—including chlorination of water supplies, latrine construction, and proper solid waste management—interrupt faecal-oral transmission. Health education promotes handwashing with soap, safe food preparation, and timely care-seeking. Vector control includes insecticide-treated nets for malaria and indoor residual spraying. Environmental health officers assess and control environmental hazards in communities and health facilities. **Surveillance and Outbreak Response (5 marks)** Surveillance involves routine case reporting from health facilities to district and national levels, enabling trend analysis and early epidemic detection. When an outbreak is suspected, rapid response includes epidemiological investigation, specimen collection, ring vaccination or chemoprophylaxis for contacts, health education, and environmental remediation. Notifiable diseases such as cholera, plague, and viral haemorrhagic fevers require immediate reporting by the attending clinician. **Role of the Clinician (5 marks)** The clinician integrates public health into bedside care by accurately diagnosing and notifying cases, practising standard and transmission-based precautions, prescribing appropriate antibiotics to limit resistance, educating patients and families about prevention, and participating in outbreak investigations. Clinicians also contribute to planning services, budgets, and drug supply by documenting disease patterns. In low-resource settings, the clinician often serves as the bridge between the hospital and the community, translating population-level strategies into actionable local interventions."
+  }
+ ],
+ "related": [
+  "Epidemiology",
+  "Vaccination and immunisation schedules",
+  "Water, sanitation and hygiene (WASH)",
+  "Disease surveillance and notifiable diseases",
+  "Nutrition and micronutrient deficiency disorders",
+  "Environmental health",
+  "Outbreak investigation",
+  "Health systems strengthening"
+ ],
+ "kind": "publicHealth",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

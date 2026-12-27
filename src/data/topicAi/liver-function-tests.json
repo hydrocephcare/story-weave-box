@@ -1,315 +1,432 @@
 {
  "medical": true,
- "clinicalScope": "Liver function tests in adult patients in low‑resource East African hospitals",
+ "clinicalScope": "Liver function tests in adult patients in East African and low-resource hospitals.",
  "title": "Liver Function Tests",
  "subject": "Medicine",
- "summary": "Liver function tests (LFTs) are a panel of blood tests that assess liver health by measuring enzymes, proteins and bilirubin. In low‑resource settings they guide diagnosis of common tropical liver diseases and drug toxicity, but results must be interpreted with clinical context.",
+ "summary": "Liver function tests are blood tests that show how well the liver is working. They measure enzymes, proteins and bilirubin to detect liver injury, bile flow problems or poor liver function.",
  "aka": [
   "LFTs",
-  "Liver panel"
+  "Liver panel",
+  "Hepatic function tests"
+ ],
+ "glance": [
+  {
+   "a": "Pattern",
+   "b": "Interpret the pattern rather than a single value."
+  },
+  {
+   "a": "Injury",
+   "b": "ALT and AST indicate hepatocellular injury."
+  },
+  {
+   "a": "Cholestasis",
+   "b": "ALP and GGT indicate cholestasis or biliary obstruction."
+  },
+  {
+   "a": "Synthesis",
+   "b": "Albumin and INR assess liver synthetic function."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and classification",
-   "p": "LFTs are not a single test but a group of assays that reflect hepatocellular injury, cholestasis, synthetic function and haemolysis. They are usually ordered together as a ‘liver panel’.",
+   "h": "What it measures and the principle behind it",
+   "p": "Liver function tests measure substances made or handled by the liver to detect injury, cholestasis or poor synthetic function.",
    "b": [
-    "AST (SGOT) – released from damaged hepatocytes",
-    "ALT (SGPT) – more specific to liver",
-    "ALP – bone and biliary source",
-    "GGT – biliary activity and drug exposure",
-    "Bilirubin (total, direct, indirect) – excretion of urobilinogen",
-    "Albumin, INR – synthetic capacity",
-    "LDH, CK – non‑specific injury"
-   ],
-   "t": [
-    {
-     "a": "AST",
-     "b": "↑ indicates liver or muscle damage; >10× ULN suggests acute injury"
-    },
-    {
-     "a": "ALT",
-     "b": "↑ is more liver‑specific; >5× ULN suggests acute hepatitis"
-    },
-    {
-     "a": "ALP",
-     "b": "↑ with normal GGT suggests bone or pregnancy; ↑ with high GGT suggests biliary obstruction"
-    },
-    {
-     "a": "GGT",
-     "b": "↑ supports cholestasis or alcohol use; normal GGT with high ALP points to bone"
-    },
-    {
-     "a": "Total Bilirubin",
-     "b": "↑ indicates impaired excretion or haemolysis; direct >20% suggests conjugated hyperbilirubinaemia"
-    },
-    {
-     "a": "Albumin",
-     "b": "↓ indicates chronic liver disease or protein loss"
-    },
-    {
-     "a": "INR",
-     "b": "↑ indicates synthetic failure or vitamin K deficiency"
-    }
+    "ALT and AST rise when liver cells are damaged and release enzymes into the blood.",
+    "ALP rises with cholestasis or biliary obstruction and can also come from bone.",
+    "GGT confirms that a raised ALP comes from the liver rather than bone.",
+    "Bilirubin rises when production, uptake, conjugation or excretion is abnormal.",
+    "Albumin falls when the liver cannot make enough protein over time.",
+    "INR rises when the liver makes too little clotting factor."
    ]
   },
   {
-   "h": "Aetiology and risk factors",
-   "p": "In East Africa the most frequent causes of abnormal LFTs are infectious, metabolic and iatrogenic.",
+   "h": "When to ask for it",
+   "p": "Request liver function tests when there is suspected liver disease, jaundice, abnormal bleeding or before starting potentially hepatotoxic treatment.",
    "b": [
-    "Hepatitis B and C – endemic, often asymptomatic until cirrhosis",
-    "Malaria‑related hepatic injury – especially severe falciparum",
-    "Schistosomiasis – portal hypertension",
-    "Alcoholic liver disease – increasing with urbanisation",
-    "Non‑alcoholic fatty liver disease – linked to obesity, HIV",
-    "Herbal and over‑the‑counter remedies – hepatotoxicity",
-    "Drug‑induced liver injury – antituberculars, antimalarials, antiretrovirals"
-   ],
-   "t": [
-    {
-     "a": "HBV DNA",
-     "b": "Positive indicates chronic infection; high viral load predicts progression"
-    },
-    {
-     "a": "HCV RNA",
-     "b": "Positive confirms chronic infection; genotype guides therapy"
-    },
-    {
-     "a": "Serum ferritin",
-     "b": "↑ may indicate iron overload"
-    },
-    {
-     "a": "Serum ceruloplasmin",
-     "b": "↓ suggests Wilson disease"
-    }
+    "Check in patients with jaundice, dark urine, pale stools or right upper quadrant pain.",
+    "Use to assess suspected viral hepatitis, alcohol-related liver disease or drug-induced liver injury.",
+    "Request before and during treatment with medicines known to cause liver toxicity.",
+    "Check in patients with unexplained nausea, fatigue, itching or abnormal bleeding.",
+    "Use to monitor known chronic liver disease and response to treatment."
    ]
   },
   {
-   "h": "Pathogenesis step by step",
-   "p": "Liver injury in these settings follows a common sequence: viral replication or toxin exposure → hepatocyte apoptosis/necrosis → release of enzymes → inflammation and fibrosis.",
+   "h": "Preparation and how it is done",
+   "p": "A venous blood sample is collected and sent to the laboratory for automated analysis.",
    "b": [
-    "Viral entry via hepatocyte receptors (HBV: NTCP, HCV: CD81)",
-    "Innate immune activation (NK cells, cytokines)",
-    "Oxidative stress and mitochondrial dysfunction",
-    "Cytokine‑mediated apoptosis (TNF‑α, FasL)",
-    "Fibrogenesis via stellate cell activation → collagen deposition"
-   ],
-   "t": [
-    {
-     "a": "ALT",
-     "b": "↑ reflects cell membrane leakage"
-    },
-    {
-     "a": "ALP",
-     "b": "↑ indicates impaired bile flow"
-    }
+    "No routine fasting is required unless the local laboratory requests it.",
+    "Collect blood into the correct tube and label with patient details and time.",
+    "Avoid haemolysis by using a suitable needle and gentle mixing.",
+    "Send the sample promptly to prevent deterioration of analytes.",
+    "Record current medicines, alcohol use and recent illness on the request form."
    ]
   },
   {
-   "h": "Gross morphology",
-   "p": "On imaging, liver size, texture and vascularity change with disease.",
+   "h": "Normal values and normal appearance",
+   "p": "Reference ranges vary by laboratory, so always use the range printed on the result.",
    "b": [
-    "Cirrhosis – nodular surface, coarse echo pattern",
-    "Acute hepatitis – hepatomegaly, bright echogenicity",
-    "Cholestasis – dilated intra‑hepatic ducts",
-    "Hepatocellular carcinoma – focal mass, arterial phase hyperenhancement"
+    "GGT is within the local reference range and rises with liver or bile duct disease.",
+    "Total bilirubin is usually low, with most bilirubin conjugated in health.",
+    "Albumin is typically within the local reference range, often around 35 to 50 grams per litre.",
+    "INR is usually around 1.0 in people not taking anticoagulants."
+   ]
+  },
+  {
+   "h": "How to read it step by step",
+   "p": "Liver function tests are blood tests that show how the liver is working and where damage may be. Read the pattern of all results together rather than one value alone.",
+   "b": [
+    "Check ALT and AST first; high levels suggest hepatocellular injury from hepatitis, toxins or ischaemia.",
+    "Check ALP and GGT; raised ALP with raised GGT points to cholestasis or biliary obstruction.",
+    "Check bilirubin; conjugated hyperbilirubinaemia suggests liver or bile duct disease, unconjugated suggests haemolysis or Gilbert syndrome.",
+    "Check albumin and INR; low albumin or high INR suggests poor synthetic function but can be affected by nutrition, kidney disease or anticoagulants.",
+    "Compare results with the local laboratory reference range because normal values vary.",
+    "Look for a rising or falling trend over time rather than a single result."
+   ]
+  },
+  {
+   "h": "Abnormal patterns and what they mean",
+   "p": "Different patterns localise liver injury to hepatocytes, bile ducts or synthetic failure. Combine with history, examination and ultrasound.",
+   "b": [
+    "High ALT and AST with normal ALP and bilirubin suggests acute hepatitis, drug injury or ischaemic hepatitis.",
+    "High ALP and GGT with high conjugated bilirubin suggests cholestasis from stones, stricture or tumour.",
+    "High ALT and AST with high ALP and bilirubin suggests mixed injury such as severe hepatitis or early obstruction.",
+    "Low albumin and high INR suggest chronic liver disease and reduced synthetic function.",
+    "Isolated high ALP with normal GGT may come from bone disease, healing fracture or pregnancy.",
+    "High unconjugated bilirubin with normal liver enzymes suggests haemolysis or Gilbert syndrome."
+   ]
+  },
+  {
+   "h": "What can give a false result",
+   "p": "Many non-liver conditions and sample issues can change results. Always repeat unexpected results before deciding.",
+   "b": [
+    "Strenuous exercise or muscle injury can raise AST without liver disease.",
+    "Pregnancy, bone growth and healing fractures can raise ALP with normal GGT.",
+    "Antiepileptic drugs, antibiotics and herbal medicines can raise ALT, AST or ALP.",
+    "Haemolysis can falsely raise bilirubin and AST.",
+    "Low albumin can result from kidney disease, malnutrition or inflammation, not only liver failure.",
+    "INR can be raised by warfarin, vitamin K deficiency or severe infection."
+   ]
+  },
+  {
+   "h": "How good the test is",
+   "p": "LFTs are sensitive screening tools but not specific for one disease. Normal results do not exclude significant liver disease.",
+   "b": [
+    "ALT and AST detect hepatocellular injury but cannot tell the cause.",
+    "ALP and GGT detect cholestasis but need imaging to find obstruction.",
+    "Bilirubin detects jaundice but not the exact mechanism.",
+    "Albumin and INR assess synthetic function but are affected by many non-hepatic factors.",
+    "Normal LFTs can occur in early cirrhosis or fatty liver disease.",
+    "Abnormal LFTs can occur without significant liver disease."
    ],
    "t": [
     {
      "a": "Ultrasound",
-     "b": "Detects cirrhosis, masses, biliary dilation"
-    }
-   ]
-  },
-  {
-   "h": "Microscopic morphology",
-   "p": "Histology confirms the type of injury and stage of fibrosis.",
-   "b": [
-    "Acute hepatitis – neutrophilic infiltrate, ballooning degeneration",
-    "Chronic hepatitis – lymphocytic infiltrate, interface hepatitis",
-    "Cirrhosis – regenerative nodules, bridging fibrosis",
-    "Drug‑induced injury – eosinophils, cholestasis"
-   ],
-   "t": [
-    {
-     "a": "Liver biopsy",
-     "b": "Shows fibrosis stage, inflammation, etiology"
-    }
-   ]
-  },
-  {
-   "h": "Clinical manifestations",
-   "p": "Symptoms vary with the underlying process but jaundice, abdominal pain and ascites are common.",
-   "b": [
-    "Jaundice – yellowing of skin/eyes, pale stools",
-    "Right upper quadrant pain – hepatomegaly or cholangitis",
-    "Ascites – shifting dullness, fluid wave",
-    "Encephalopathy – confusion, asterixis",
-    "Bleeding – oesophageal varices, bruising"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Spiders, palmar erythema, caput medusae"
-    }
-   ]
-  },
-  {
-   "h": "Investigations and diagnostic criteria",
-   "p": "LFTs are the first step; further tests confirm etiology and severity.",
-   "b": [
-    "Baseline LFTs – AST, ALT, ALP, GGT, bilirubin, albumin, INR",
-    "Serology – HBsAg, anti‑HBc, anti‑HCV",
-    "Viral load – HBV DNA, HCV RNA",
-    "Imaging – abdominal ultrasound, Doppler",
-    "Serum ferritin, ceruloplasmin if indicated"
-   ],
-   "t": [
-    {
-     "a": "AST/ALT ratio",
-     "b": "AST>ALT, ratio >2 suggests alcohol"
+     "b": "Confirms biliary obstruction, ascites or chronic liver texture when LFTs are abnormal."
     },
     {
-     "a": "ALP/GGT ratio",
-     "b": "High ALP with normal GGT suggests bone"
-    },
-    {
-     "a": "INR",
-     "b": "INR>1.5 indicates significant dysfunction"
+     "a": "ALT/AST ratio",
+     "b": "Helps distinguish alcoholic liver disease from viral hepatitis but is not diagnostic alone."
     }
    ]
   },
   {
-   "h": "Grading and staging",
-   "p": "Severity is graded by enzyme levels and synthetic function; fibrosis is staged by biopsy or non‑invasive scores.",
+   "h": "What to do with the result",
+   "p": "Liver function tests are blood tests that show how well the liver is working. Interpret the pattern of results rather than one value alone.",
    "b": [
-    "Acute liver failure – INR>1.5, encephalopathy, <7 days onset",
-    "Chronic liver disease – Child‑Pugh score (B/C)",
-    "Fibrosis staging – METAVIR F0‑F4"
-   ],
-   "t": [
-    {
-     "a": "Child‑Pugh",
-     "b": "Score 5–6: A, 7–9: B, 10–15: C"
-    }
+    "Raised ALT and AST indicate hepatocellular injury; ALT is more specific to the liver than AST.",
+    "Raised ALP with raised GGT suggests cholestasis or biliary obstruction; GGT confirms a hepatic source of ALP.",
+    "Raised bilirubin may be conjugated or unconjugated; conjugated bilirubin points to hepatocellular or obstructive disease.",
+    "Low albumin or raised INR suggests impaired synthetic function, though both can be affected by non-liver conditions.",
+    "Repeat abnormal results and correlate with symptoms, examination findings and ultrasound before making a diagnosis.",
+    "Do not treat an isolated abnormal value without clinical context; many abnormalities are transient or non-hepatic."
    ]
   },
   {
-   "h": "Complications and prognosis",
-   "p": "Complications drive mortality; early recognition improves outcomes.",
+   "h": "Risks and contraindications",
+   "p": "Liver function tests require a venous blood sample. The procedure is safe for nearly all patients.",
    "b": [
-    "Portal hypertension – variceal bleeding, ascites",
-    "Hepatic encephalopathy – confusion, coma",
-    "Hepatocellular carcinoma – surveillance needed",
-    "Acute liver failure – fulminant death if untreated"
-   ],
-   "t": [
-    {
-     "a": "Platelet count",
-     "b": "↓ platelets suggest splenic sequestration"
-    }
-   ]
-  },
-  {
-   "h": "Treatment principles",
-   "p": "Treat the underlying cause, support liver function and prevent complications.",
-   "b": [
-    "Antiviral therapy – tenofovir for HBV, DAAs for HCV",
-    "Alcohol cessation – counselling, nutritional support",
-    "Antimalarials – artesunate for severe malaria",
-    "Antituberculars – monitor LFTs, adjust doses",
-    "Supportive care – diuretics for ascites, lactulose for encephalopathy"
-   ],
-   "t": [
-    {
-     "a": "Tenofovir",
-     "b": "Reduces progression to cirrhosis"
-    },
-    {
-     "a": "Lactulose",
-     "b": "Lowers ammonia, improves cognition"
-    }
-   ]
-  },
-  {
-   "h": "Clinical‑pathological correlations",
-   "p": "Lab patterns reflect underlying pathology and guide management.",
-   "b": [
-    "AST>ALT, ratio >2 – alcoholic hepatitis",
-    "ALP↑ with GGT↑ – cholestasis",
-    "Direct bilirubin↑ – obstructive jaundice",
-    "Low albumin + high INR – synthetic failure"
-   ],
-   "t": [
-    {
-     "a": "AST/ALT ratio",
-     "b": ">2 suggests alcohol"
-    }
+    "Bruising or haematoma may occur at the venepuncture site, especially in patients with coagulopathy.",
+    "Fainting can happen during or after blood draw; seat or lie the patient down.",
+    "No absolute contraindication exists; use gentle pressure after sampling in patients with low platelets or raised INR.",
+    "In low-resource settings, use sterile single-use needles and gloves to prevent blood-borne infection.",
+    "Haemolysis from rough handling can falsely alter potassium, LDH and AST results.",
+    "Inform the laboratory if the patient is on biotin or has recently had intravenous contrast, as interference may occur."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "History, exam, LFTs, imaging and serology form the diagnostic algorithm.",
+   "p": "Explain the test pattern clearly and link it to the likely anatomical site of liver dysfunction.",
    "b": [
-    "Ask about alcohol, drugs, travel, sexual history, family liver disease",
-    "Examine for jaundice, stigmata of chronic liver disease",
-    "Order baseline LFTs and viral serology",
-    "If cholestasis, get ultrasound",
-    "If acute liver failure, assess encephalopathy and INR"
+    "State whether the pattern is hepatocellular, cholestatic, mixed or isolated synthetic dysfunction.",
+    "Mention ALT and AST for hepatocellular injury, ALP and GGT for cholestasis, bilirubin for excretion, albumin and INR for synthesis.",
+    "Use ultrasound to distinguish obstructive from non-obstructive cholestasis when ALP and GGT are raised.",
+    "Consider hepatitis B and C, alcohol, drugs and non-alcoholic fatty liver disease as common causes in East Africa.",
+    "Do not diagnose liver failure from abnormal enzymes alone; assess encephalopathy, coagulopathy and synthetic function.",
+    "Present the likely diagnosis, next investigation and safety-netting plan in a structured summary."
    ],
    "t": [
     {
-     "a": "Algorithm",
-     "b": "History → exam → LFTs → serology → imaging"
+     "a": "ALT",
+     "b": "Hepatocellular injury marker; higher values suggest acute liver cell damage."
+    },
+    {
+     "a": "AST",
+     "b": "Hepatocellular injury marker; also raised in muscle and cardiac injury."
+    },
+    {
+     "a": "ALP",
+     "b": "Cholestasis or biliary obstruction marker; also raised in bone disease and pregnancy."
+    },
+    {
+     "a": "GGT",
+     "b": "Confirms hepatic source of raised ALP; raised in biliary disease and enzyme-inducing drug use."
+    },
+    {
+     "a": "Bilirubin",
+     "b": "Conjugated or unconjugated fractionation helps localise pre-hepatic, hepatic or post-hepatic jaundice."
+    },
+    {
+     "a": "Albumin",
+     "b": "Synthetic function marker; low levels suggest chronic liver disease but also malnutrition or inflammation."
+    },
+    {
+     "a": "INR",
+     "b": "Synthetic function marker; raised INR indicates reduced clotting factor production by the liver."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Acute jaundice with fever and abdominal pain (possible viral hepatitis or malaria), severe ascites, variceal bleeding, hepatic encephalopathy, sudden worsening of LFTs in a known liver disease patient"
+  "Jaundice",
+  "Dark urine",
+  "Pale stools",
+  "Abdominal swelling",
+  "Confusion",
+  "Easy bleeding",
+  "Vomiting blood"
  ],
  "faq": [
   {
-   "q": "Why is ALT more liver‑specific than AST?",
-   "a": "AST is also found in heart, muscle and red cells, so ALT rises mainly with hepatocyte injury."
+   "q": "What do liver function tests measure?",
+   "a": "They measure liver enzymes, bilirubin, albumin and clotting to detect injury, cholestasis and poor liver synthetic function."
   },
   {
-   "q": "Can malaria cause elevated LFTs?",
-   "a": "Yes, severe falciparum malaria can cause hepatocellular injury, leading to mild to moderate transaminase elevations."
+   "q": "What does a raised ALT or AST mean?",
+   "a": "It suggests hepatocellular injury, such as from viral hepatitis, alcohol or drug-induced liver injury."
   },
   {
-   "q": "When is a liver biopsy needed in low‑resource settings?",
-   "a": "When diagnosis remains uncertain after serology and imaging, or to stage fibrosis in chronic hepatitis B/C."
+   "q": "What does a raised ALP with raised GGT mean?",
+   "a": "It suggests a hepatic source of cholestasis or biliary obstruction rather than bone disease."
   }
  ],
  "exam": [
-  "1. A 35‑year‑old man presents with jaundice and dark urine. LFTs show AST 80, ALT 90, ALP 120, GGT 110. What is the most likely diagnosis? — Viral hepatitis (HBV/HCV) – ALT/AST > ALP, GGT elevated.",
-  "2. A patient with chronic hepatitis B has ALT 120, AST 100, INR 1.4, albumin 3.8. What is the next step? — Start tenofovir; monitor LFTs and viral load.",
-  "3. A 28‑year‑old woman with fever, RUQ pain, LFTs AST 300, ALT 350, ALP 90. What is the most likely cause? — Acute viral hepatitis (viral or drug‑induced).",
-  "4. A patient on antitubercular therapy develops AST 400, ALT 450. What is the management? — Stop hepatotoxic drugs, give supportive care, consider alternative regimen.",
-  "5. A 50‑year‑old man with chronic alcohol use has AST 250, ALT 80. What does the AST/ALT ratio suggest? — Alcoholic hepatitis (ratio >2).",
-  "6. A patient with jaundice has normal ALP but high GGT. What does this indicate? — Biliary obstruction or cholestasis; GGT confirms biliary source.",
-  "7. A child presents with pale stools and abdominal pain. LFTs show ALP 200, GGT 180. What is the likely diagnosis? — Biliary atresia (or choledochal cyst).",
-  "8. A patient with cirrhosis develops sudden confusion and asterixis. What is the likely complication? — Hepatic encephalopathy; treat with lactulose.",
-  "9. A patient with chronic hepatitis B has a normal INR but low albumin. What does this suggest? — Early synthetic dysfunction; monitor closely.",
-  "10. A patient with acute malaria has LFTs AST 150, ALT 170. What is the significance? — Malaria can cause mild hepatocellular injury; monitor and treat malaria promptly.",
-  "11. A patient with elevated ALP and normal GGT is found to have a recent fracture. What explains the ALP rise? — Bone healing releases ALP; not liver disease.",
-  "12. A patient with chronic hepatitis C has normal ALT but high AST. What is the likely explanation? — Possible extra‑hepatic source (muscle) or lab error; repeat test."
+  "How do you interpret liver function tests? — Interpret the pattern rather than a single value; ALT and AST show hepatocellular injury, ALP and GGT show cholestasis or biliary obstruction, bilirubin shows conjugated or unconjugated patterns, albumin and INR assess synthetic function.",
+  "What does an isolated mildly raised ALP with normal GGT suggest? — It is often not clinically significant alone and may come from bone growth, healing fractures, pregnancy or medications.",
+  "When should liver function tests be repeated? — Baseline then as clinically indicated, especially if hepatotoxicity is suspected.",
+  "What additional test is useful for conjugated, prolonged jaundice or pale stools? — Abdominal ultrasound to assess for biliary obstruction or biliary atresia.",
+  "What does a raised bilirubin indicate? — It helps localise the problem according to whether it is conjugated or unconjugated.",
+  "Why are albumin and INR used? — They assess liver synthetic function, although both have non-hepatic influences.",
+  "What pattern suggests viral hepatitis? — Markedly raised ALT and AST with hepatocellular injury pattern.",
+  "What pattern suggests biliary obstruction? — Raised ALP and GGT with conjugated hyperbilirubinaemia.",
+  "What does prolonged INR indicate in liver disease? — Impaired synthesis of clotting factors by the liver.",
+  "What does low albumin suggest? — Reduced hepatic synthetic function, though it can also fall in malnutrition, kidney disease and inflammation."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has ALT 180 U/L and AST 160 U/L with normal ALP, GGT, bilirubin, albumin and INR. What is the most likely pattern?",
+   "o": [
+    "Hepatocellular injury",
+    "Cholestasis",
+    "Impaired synthetic function",
+    "Extrahepatic obstruction",
+    "Bone disease"
+   ],
+   "a": 0,
+   "e": "Markedly raised ALT and AST indicate hepatocellular injury. Normal ALP and GGT argue against cholestasis. Normal albumin and INR argue against impaired synthesis. Normal bilirubin makes obstruction less likely."
+  },
+  {
+   "q": "A patient has ALP 300 U/L, GGT 290 U/L, bilirubin 40 micromol/L, normal ALT and AST. What does the raised GGT establish?",
+   "o": [
+    "The raised ALP is hepatic in origin",
+    "The raised ALP is from bone",
+    "The patient has hepatitis",
+    "The patient has cirrhosis",
+    "The patient has haemolysis"
+   ],
+   "a": 0,
+   "e": "GGT rises with hepatobiliary disease and supports a hepatic source of raised ALP. Bone disease raises ALP without GGT. Normal ALT and AST make isolated hepatocellular injury unlikely."
+  },
+  {
+   "q": "A patient has conjugated bilirubin 60 micromol/L, unconjugated bilirubin 10 micromol/L, pale stools and dark urine. Where is the problem most likely localised?",
+   "o": [
+    "Hepatobiliary excretion or bile flow",
+    "Increased red cell breakdown",
+    "Reduced hepatic uptake",
+    "Gilbert syndrome",
+    "Vitamin B12 deficiency"
+   ],
+   "a": 0,
+   "e": "Predominantly conjugated hyperbilirubinuria with pale stools and dark urine suggests impaired excretion or obstructed bile flow. Unconjugated predominance suggests haemolysis or reduced uptake."
+  },
+  {
+   "q": "A patient has albumin 25 g/L and INR 2.0. What do these tests assess?",
+   "o": [
+    "Hepatic synthetic function",
+    "Hepatocellular injury",
+    "Cholestasis",
+    "Bilirubin excretion",
+    "Red cell lifespan"
+   ],
+   "a": 0,
+   "e": "Albumin and clotting factors are made by the liver, so low albumin and raised INR reflect impaired synthetic function. They are not markers of hepatocellular injury or cholestasis."
+  },
+  {
+   "q": "A patient has mildly raised ALP with normal GGT, normal bilirubin, ALT and AST. What is the best interpretation?",
+   "o": [
+    "Likely not clinically significant",
+    "Definite biliary obstruction",
+    "Definite hepatocellular injury",
+    "Definite bone disease",
+    "Definite liver failure"
+   ],
+   "a": 0,
+   "e": "Mild isolated ALP elevation with normal GGT and other LFTs is often not clinically significant and may reflect bone or other non-hepatic sources. Further values are normal."
+  },
+  {
+   "q": "A patient has AST 250 U/L, ALT 100 U/L, raised GGT and a history of regular alcohol use. What pattern is suggested?",
+   "o": [
+    "Alcohol-related hepatocellular injury",
+    "Cholestatic pattern",
+    "Isolated synthetic failure",
+    "Haemolysis",
+    "Bone disease"
+   ],
+   "a": 0,
+   "e": "AST higher than ALT with raised GGT and alcohol use suggests alcohol-related hepatocellular injury. Cholestasis would show ALP and GGT predominance with bilirubin."
+  },
+  {
+   "q": "A patient has ALT 120 U/L, AST 100 U/L, normal bilirubin, albumin and INR. What pattern does this show?",
+   "o": [
+    "Hepatocellular injury",
+    "Cholestasis",
+    "Synthetic failure",
+    "Haemolysis",
+    "Bone disease"
+   ],
+   "a": 0,
+   "e": "Raised ALT and AST indicate hepatocellular injury. Normal bilirubin, albumin and INR argue against cholestasis, synthetic failure, haemolysis or bone disease."
+  },
+  {
+   "q": "ALP is raised with normal GGT. What is the most likely explanation?",
+   "o": [
+    "Hepatic cholestasis",
+    "Extra-hepatic source such as bone",
+    "Acute hepatitis",
+    "Gilbert syndrome",
+    "Drug-induced liver injury"
+   ],
+   "a": 1,
+   "e": "GGT supports a hepatic source of raised ALP. Normal GGT makes an extra-hepatic source such as bone more likely. The others do not fit this pattern."
+  },
+  {
+   "q": "A patient with jaundice has conjugated hyperbilirubinaemia, pale stools and dark urine. What does this suggest?",
+   "o": [
+    "Obstructive jaundice",
+    "Haemolytic jaundice",
+    "Hepatocellular jaundice only",
+    "Gilbert syndrome",
+    "Physiological jaundice"
+   ],
+   "a": 0,
+   "e": "Conjugated bilirubin with pale stools and dark urine suggests impaired biliary excretion or obstruction. Haemolysis causes unconjugated hyperbilirubinaemia."
+  },
+  {
+   "q": "Which two tests best assess hepatic synthetic function?",
+   "o": [
+    "Albumin and INR",
+    "ALT and AST",
+    "ALP and GGT",
+    "Bilirubin and ALT",
+    "Creatinine and electrolytes"
+   ],
+   "a": 0,
+   "e": "Albumin and INR reflect liver synthetic function, though both have non-hepatic influences. ALT, AST, ALP, GGT and bilirubin do not primarily assess synthesis."
+  },
+  {
+   "q": "A patient with known cirrhosis has ascites and confusion. Which finding supports hepatic encephalopathy rather than another cause of confusion?",
+   "o": [
+    "Asterixis",
+    "Jaundice",
+    "Spider naevi",
+    "Palmar erythema",
+    "Gynaecomastia"
+   ],
+   "a": 0,
+   "e": "Asterixis is a flapping tremor associated with hepatic encephalopathy. The other signs indicate chronic liver disease but do not specifically show encephalopathy."
+  },
+  {
+   "q": "A pregnant woman has pruritus and raised bile acids with normal transaminases. What is the key concern?",
+   "o": [
+    "Intrahepatic cholestasis of pregnancy",
+    "Acute fatty liver of pregnancy",
+    "Hyperemesis gravidarum",
+    "Viral hepatitis",
+    "Cholelithiasis"
+   ],
+   "a": 0,
+   "e": "Pruritus with raised bile acids in pregnancy suggests intrahepatic cholestasis of pregnancy, which can affect fetal wellbeing. The other conditions do not match this pattern."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has ALT 120 U/L and AST 110 U/L with normal ALP, GGT, bilirubin, albumin and INR. What pattern does this show and what does it indicate?",
+   "marks": 5,
+   "answer": "Hepatocellular pattern. Raised transaminases with normal cholestatic and synthetic tests indicate hepatocellular injury rather than cholestasis or impaired synthesis. Common causes include viral hepatitis, alcohol, drugs and fatty liver disease."
+  },
+  {
+   "q": "A patient has raised ALP and GGT with raised conjugated bilirubin. What pattern is this and what is the likely problem?",
+   "marks": 5,
+   "answer": "Cholestatic pattern. Raised ALP and GGT confirm a hepatic source of ALP. With conjugated hyperbilirubinemia this suggests biliary obstruction or intrahepatic cholestasis; ultrasound is the first-line imaging test."
+  },
+  {
+   "q": "A patient has jaundice with raised unconjugated bilirubin, normal transaminases, ALP, GGT, albumin and INR. What is the likely mechanism?",
+   "marks": 5,
+   "answer": "Pre-hepatic jaundice. Increased unconjugated bilirubin from excess red cell breakdown, such as haemolysis, with normal liver enzymes and synthetic function indicates the liver is not primarily injured."
+  },
+  {
+   "q": "A patient has low albumin and raised INR. What aspect of liver function do these tests assess and what is a key limitation?",
+   "marks": 5,
+   "answer": "Hepatic synthetic function. Albumin is made by the liver and INR reflects clotting factor production. Both can be abnormal from non-hepatic causes such as malnutrition, kidney disease, inflammation or anticoagulant therapy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe how to interpret liver function tests in a low-resource hospital, including patterns, common causes and next steps.",
+   "marks": 20,
+   "answer": "**Interpret the pattern, not a single value (5 marks).** Compare ALT, AST, ALP, GGT, bilirubin, albumin and INR against the local reference range. A single abnormal result is less useful than the overall pattern, because many tests are affected by non-liver disease. **Hepatocellular pattern (5 marks).** Raised ALT and AST indicate hepatocellular injury. ALT is more liver-specific; AST is also in muscle, heart and red cells. Common causes in East Africa include viral hepatitis, alcohol, drugs, malaria and fatty liver disease. Look for risk factors and exposure history. **Cholestatic pattern (5 marks).** Raised ALP and GGT with raised conjugated bilirubin suggest biliary obstruction or cholestasis. GGT confirms that raised ALP comes from liver rather than bone. First-line investigation is abdominal ultrasound to look for dilated ducts or gallstones. **Synthetic function (5 marks).** Low albumin and raised INR suggest reduced liver synthesis. Albumin falls slowly and is affected by nutrition and kidney loss. INR is affected by vitamin K deficiency, warfarin and clotting factor problems, so interpret with the clinical context. **Next steps (5 marks).** Repeat abnormal tests, check hepatitis serology where available, review medications and alcohol, and use ultrasound for cholestasis. Refer for specialist care when available, and manage complications such as ascites, bleeding and encephalopathy according to local resources."
+  }
  ],
  "related": [
-  "Hepatitis B management",
-  "Drug‑induced liver injury",
-  "Acute liver failure",
+  "Hepatitis B",
+  "Hepatitis C",
+  "Non-alcoholic fatty liver disease",
   "Portal hypertension",
-  "Non‑alcoholic fatty liver disease"
+  "Oesophageal varices",
+  "Acute pancreatitis",
+  "Cholestasis",
+  "Jaundice"
  ],
- "kind": "pathology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-26",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-26",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

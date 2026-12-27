@@ -1,498 +1,461 @@
 {
  "medical": true,
+ "clinicalScope": "Primary hypothyroidism in adults presenting to low‑resource East African hospitals",
+ "title": "Primary Hypothyroidism",
  "subject": "Medicine",
- "summary": "Hypothyroidism is a condition where the thyroid gland does not produce enough thyroid hormones, leading to a general slowing of metabolic processes. It can result from various causes, including autoimmune disease and iodine deficiency, and is managed with hormone replacement.",
+ "summary": "Hypothyroidism means the thyroid does not make enough hormone, causing a slow metabolism. In adults it presents with fatigue, cold intolerance, weight gain and characteristic physical signs.",
  "aka": [
-  "Underactive thyroid"
+  "Underactive thyroid",
+  "Myxedema"
+ ],
+ "glance": [
+  {
+   "a": "Hormone",
+   "b": "Low free T4, high TSH"
+  },
+  {
+   "a": "Gender",
+   "b": "Female predominance ~6:1"
+  },
+  {
+   "a": "Common cause",
+   "b": "Hashimoto thyroiditis"
+  },
+  {
+   "a": "Key sign",
+   "b": "Delayed ankle‑jerk relaxation"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hypothyroidism is defined by the insufficient production of thyroid hormones (thyroxine T4 and triiodothyronine T3) by the thyroid gland. This leads to a wide range of symptoms due to a generalized slowing of metabolic rate. Diagnosis typically involves blood tests measuring thyroid-stimulating hormone (TSH) and thyroid hormone levels.",
+   "h": "Definition and classification",
+   "p": "Primary hypothyroidism is inadequate thyroid hormone production with a compensatory rise in thyroid‑stimulating hormone.",
    "b": [
-    "Primary hypothyroidism: Problem originates in the thyroid gland itself, leading to high TSH and low T4.",
-    "Secondary/tertiary hypothyroidism: Problem originates in the pituitary or hypothalamus, leading to low TSH and low T4."
+    "Primary refers to gland failure; secondary originates from pituitary dysfunction.",
+    "Clinical severity graded as subclinical (normal T4, elevated TSH) or overt (low T4, elevated TSH).",
+    "Subclinical often asymptomatic but may progress to overt disease.",
+    "Overt disease presents with classic metabolic slowing signs.",
+    "Classification includes iodine‑deficiency, autoimmune (Hashimoto), post‑surgical, and drug‑induced forms.",
+    "In low‑resource settings, iodine deficiency remains an important cause despite national iodisation."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of hypothyroidism is often classified based on TSH and free T4 levels, and the presence and impact of symptoms. Subclinical hypothyroidism involves elevated TSH with normal free T4, while overt hypothyroidism shows elevated TSH and low free T4.",
+   "h": "Epidemiology",
+   "p": "Hypothyroidism affects women far more than men and prevalence increases with age, especially in iodine‑deficient regions.",
    "b": [
-    "Subclinical hypothyroidism: TSH is elevated, but free T4 is within the normal range; symptoms may be mild or absent.",
-    "Overt hypothyroidism: TSH is elevated and free T4 is low, with clear clinical symptoms.",
-    "Myxedema coma: A severe, life-threatening form of hypothyroidism characterized by profound metabolic slowing, hypothermia, and altered mental status."
+    "Female‑to‑male ratio approximately 6:1 worldwide.",
+    "Prevalence rises to about 10 % in people over 60 years.",
+    "In Kenya, endemic goitre persists in Rift Valley where soil iodine is low.",
+    "Urban Kenyan hospitals report Hashimoto as the leading cause in iodine‑sufficient patients.",
+    "Post‑partum thyroiditis contributes to transient hypothyroidism in up to 5 % of recent mothers.",
+    "Iodine‑deficiency accounts for roughly 20 % of primary hypothyroidism cases in rural East Africa."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The causes of hypothyroidism can be broadly categorized based on whether the problem lies within the thyroid gland (primary) or in the pituitary/hypothalamus (secondary/tertiary). Primary causes are far more common.",
+   "h": "Normal hormone and metabolic control",
+   "p": "The hypothalamic‑pituitary‑thyroid axis maintains steady free T4 and T3 through negative feedback.",
    "b": [
-    "Hashimoto’s Disease: Autoimmune destruction of the thyroid gland (chronic thyroiditis), the most common cause in iodine-sufficient areas.",
-    "Iodine Deficiency: Leads to endemic goiter as the gland enlarges under constant TSH stimulation to capture trace iodine, common in low-resource settings.",
-    "Post-ablative: After radioactive iodine therapy or surgical removal of the thyroid gland.",
-    "Medication-induced: Drugs like lithium (linked to rapid cycling in bipolar disorder) and amiodarone can impair thyroid function.",
-    "Congenital Hypothyroidism: Present at birth, can lead to cretinism (stunted physical and mental development) if untreated.",
-    "Central hypothyroidism: Pituitary or hypothalamic dysfunction leading to insufficient TSH stimulation of the thyroid."
+    "Hypothalamus releases thyrotropin‑releasing hormone (TRH) stimulating pituitary thyrotropin (TSH) secretion.",
+    "TSH drives thyroid follicular cells to synthesize and release T4 and T3.",
+    "Peripheral conversion of T4 to active T3 occurs mainly in liver and kidney.",
+    "Elevated free T4/T3 suppresses TRH and TSH release, completing the feedback loop.",
+    "Iodine is essential substrate; deficiency reduces hormone synthesis, raising TSH.",
+    "In primary hypothyroidism, low T4 fails to suppress TSH, producing a high TSH level."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Hypothyroidism presents with a wide array of non-specific symptoms reflecting a generalized slowing of metabolic processes. The onset is often insidious, making early diagnosis challenging.",
+   "h": "Aetiology and risk factors",
+   "p": "Multiple factors impair thyroid hormone synthesis or increase gland destruction, leading to primary hypothyroidism.",
    "b": [
-    "Fatigue and lethargy: Common and often one of the earliest symptoms.",
-    "Weight gain: Despite reduced appetite, due to decreased metabolism.",
-    "Cold intolerance: Feeling cold even in warm environments.",
-    "Bradycardia: Slower than normal heart rate.",
-    "Constipation: Due to slowed gastrointestinal motility.",
-    "Dry skin and hair loss: Reflecting reduced cellular turnover.",
-    "Hoarseness and goiter: Due to thyroid gland enlargement or vocal cord changes.",
-    "Menstrual irregularities and infertility: Affecting reproductive health."
+    "Chronic autoimmune thyroiditis (Hashimoto) is the commonest cause in iodine‑adequate areas.",
+    "Iodine deficiency causes endemic goitre and hypothyroidism, especially in inland Kenya.",
+    "Thyroidectomy or radioactive iodine therapy for hyperthyroidism removes hormone‑producing tissue.",
+    "Drugs such as amiodarone, lithium, and interferon‑α can inhibit hormone synthesis.",
+    "Post‑partum thyroiditis reflects transient autoimmune inflammation after delivery.",
+    "Family history of autoimmune disease raises risk for Hashimoto thyroiditis."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Laboratory tests are crucial for diagnosing hypothyroidism and differentiating between primary and central causes. Clinical assessment guides which tests are most appropriate.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Insufficient thyroid hormone production reduces basal metabolic rate, causing systemic slowing. Each hormonal deficit links to a characteristic sign or lab abnormality.",
+   "b": [
+    "Iodine deficiency or autoimmune destruction lowers thyroxine (T4) and triiodothyronine (T3) output, raising thyroid‑stimulating hormone (TSH) via negative feedback",
+    "Elevated TSH stimulates thyroid hypertrophy, producing a diffuse, rubbery goitre in Hashimoto disease",
+    "Reduced T3 diminishes β‑adrenergic receptor activity, leading to bradycardia and cold intolerance",
+    "Low thyroid hormone slows gastrointestinal motility, causing constipation and delayed gastric emptying",
+    "Decreased protein synthesis and mucopolysaccharide degradation produce myxoedema with facial puffiness and periorbital oedema"
+   ],
    "t": [
     {
-     "a": "Thyroid-stimulating hormone (TSH)",
-     "b": "Answers: Is the thyroid gland being adequately stimulated? Result: High TSH indicates primary hypothyroidism (thyroid failing despite pituitary effort); low TSH with low T4 suggests central hypothyroidism (pituitary/hypothalamus problem). If unavailable, clinical assessment of symptoms and signs is paramount, and a tri"
+     "a": "Serum TSH",
+     "b": "Elevated TSH confirms primary hypothyroidism; degree correlates with severity"
     },
     {
-     "a": "Free Thyroxine (Free T4)",
-     "b": "Answers: What is the level of active thyroid hormone? Result: Low Free T4 confirms overt hypothyroidism. Normal Free T4 with high TSH suggests subclinical hypothyroidism. If unavailable, TSH alone can guide initial diagnosis, but Free T4 helps confirm severity and type."
-    },
-    {
-     "a": "Thyroid peroxidase antibodies (TPO Ab)",
-     "b": "Answers: Is an autoimmune process causing the hypothyroidism? Result: Positive TPO antibodies support a diagnosis of Hashimoto's thyroiditis. This helps predict future progression to overt hypothyroidism in subclinical cases."
-    },
-    {
-     "a": "Thyroid ultrasound",
-     "b": "Answers: Are there structural abnormalities in the thyroid gland? Result: Can show goiter, nodules, or changes consistent with chronic thyroiditis. Useful for assessing gland size and morphology, especially if a goiter is palpable."
+     "a": "Free T4",
+     "b": "Low free T4 indicates insufficient hormone despite high TSH"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "While often a chronic condition, hypothyroidism can lead to severe complications if left untreated, some of which are life-threatening and require urgent medical attention.",
+   "h": "Pathology and organ changes",
+   "p": "The thyroid gland shows diffuse lymphocytic infiltration and follicular destruction; systemic effects reflect metabolic slowdown.",
    "b": [
-    "Myxedema coma: A medical emergency characterized by severe hypothermia, bradycardia, hypoventilation, and altered mental status.",
-    "Cardiac complications: Pericardial effusion, bradycardia, and increased risk of atherosclerosis and coronary artery disease.",
-    "Neuropsychiatric issues: Depression, cognitive impairment, and in severe cases, psychosis.",
-    "Infertility and adverse pregnancy outcomes: Untreated hypothyroidism can affect fertility and lead to complications during pregnancy.",
-    "Cretinism: Severe mental and physical developmental delay in infants with congenital hypothyroidism if not treated early."
+    "Gross thyroid appears enlarged, firm, non‑tender, often described as rubbery",
+    "Microscopy shows dense lymphocytic infiltrate with germinal centres and Hürthle cell metaplasia",
+    "Follicles are atrophic with scant colloid, reflecting impaired hormone synthesis",
+    "Myxoedema results from dermal accumulation of glycosaminoglycans, giving dry, coarse skin",
+    "Cardiac tissue shows reduced contractility and mild pericardial effusion due to fluid shift"
    ]
   },
   {
-   "h": "Management",
-   "p": "The primary goal of managing hypothyroidism is to restore normal thyroid hormone levels, thereby alleviating symptoms and preventing complications. Treatment is typically lifelong.",
+   "h": "Clinical features",
+   "p": "Patients present with multisystem signs of slowed metabolism, most evident in skin, cardiovascular, and neuromuscular systems.",
    "b": [
-    "Levothyroxine: Synthetic T4 is the mainstay of treatment for primary hypothyroidism, chosen for its long half-life and conversion to T3 in the body.",
-    "Dose adjustment: The dose is adjusted based on TSH levels, aiming to normalize them. Regular monitoring is essential.",
-    "Supportive care: Addressing specific symptoms like constipation or fatigue while awaiting hormone normalization.",
-    "Iodine supplementation: For cases of iodine deficiency, but must be carefully managed to avoid iodine-induced hyperthyroidism."
+    "Fatigue, generalized weakness, and slowed movements dominate daily activity",
+    "Cold intolerance and weight gain despite unchanged diet reflect reduced basal metabolism",
+    "Bradycardia, low‑voltage ECG, and occasional pericardial effusion are cardiac hallmarks",
+    "Delayed relaxation of the ankle jerk (hung‑up reflex) indicates slowed neuromuscular transmission",
+    "Dry, coarse skin, loss of the outer third of eyebrows, and periorbital puffiness illustrate myxoedema",
+    "Constipation, slowed gastric emptying, and occasional carpal tunnel syndrome result from mucopolysaccharide deposition"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is crucial for patients with hypothyroidism to ensure optimal hormone replacement and to monitor for any complications or changes in their condition. Prevention strategies focus on addressing common causes.",
+   "h": "History and examination",
+   "p": "Focused questioning and targeted physical exam reveal the classic constellation of hypothyroidism, guiding further testing.",
    "b": [
-    "Regular TSH monitoring: Initially every 6-8 weeks until stable, then annually or as clinically indicated.",
-    "Clinical symptom assessment: To ensure symptom resolution and detect any new or worsening symptoms.",
-    "Iodine prophylaxis: Universal salt iodization is a key public health strategy to prevent iodine deficiency in endemic areas.",
-    "Screening: Neonatal screening for congenital hypothyroidism is vital for early detection and prevention of cretinism."
+    "Ask about progressive fatigue, cold feelings, weight change, and menstrual irregularities in women",
+    "Inquire about constipation, hoarseness, and swelling of the face or hands",
+    "Inspect for dry skin, loss of lateral eyebrows, and facial puffiness",
+    "Palpate thyroid for diffuse, firm, non‑tender enlargement",
+    "Measure heart rate; bradycardia (<60 bpm) supports metabolic slowing",
+    "Test deep tendon reflexes; delayed ankle‑jerk relaxation is characteristic"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "The non-specific nature of hypothyroid symptoms means it can be mistaken for other conditions, especially those causing fatigue or weight changes.",
+   "h": "Investigations and how to read them",
+   "p": "Basic tests confirm low thyroid hormone and identify cause. In low‑resource settings, TSH is the most useful initial screen.",
    "b": [
-    "Depression: Shares symptoms like fatigue, low mood, and weight changes.",
-    "Chronic fatigue syndrome: Characterized by profound fatigue not relieved by rest.",
-    "Anemia: Can cause fatigue, weakness, and cold intolerance.",
-    "Obesity: Shares weight gain and sometimes fatigue, but without the specific hormonal imbalance."
+    "Serum TSH >4.5 mIU/L indicates primary hypothyroidism; the higher the value, the more severe the deficiency.",
+    "Free T4 below the laboratory reference range confirms insufficient hormone despite elevated TSH.",
+    "Anti‑TPO antibodies positive support autoimmune (Hashimoto) aetiology; negative does not exclude it.",
+    "CBC may show normocytic anaemia; lipid profile often reveals raised LDL cholesterol.",
+    "Electrolytes usually normal; hyponatraemia can appear in severe myxoedema."
+   ],
+   "t": [
+    {
+     "a": "Serum TSH",
+     "b": "Answers whether the thyroid is under‑stimulated; result >4.5 mIU/L means primary hypothyroidism."
+    },
+    {
+     "a": "Free T4",
+     "b": "Answers if biologically active hormone is low; result below reference confirms hypothyroidism."
+    },
+    {
+     "a": "Anti‑TPO antibodies",
+     "b": "Answers autoimmune cause; positive result indicates Hashimoto thyroiditis."
+    },
+    {
+     "a": "CBC",
+     "b": "Answers for anaemia; normocytic anaemia supports chronic hypothyroidism."
+    },
+    {
+     "a": "Lipid profile",
+     "b": "Answers for dyslipidaemia; elevated LDL is common in untreated hypothyroidism."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Several factors can influence thyroid function test results, potentially leading to misinterpretation or inaccurate diagnosis. Clinicians must consider these when evaluating a patient.",
+   "h": "Differential diagnosis",
+   "p": "Consider other conditions that produce similar fatigue, weight gain and cold intolerance, especially in resource‑limited settings.",
    "b": [
-    "Sick euthyroid syndrome (non-thyroidal illness): Acute or chronic illness can alter TSH and thyroid hormone levels without true thyroid dysfunction.",
-    "Medications: Certain drugs (e.g., glucocorticoids, dopamine, high-dose biotin) can affect TSH or thyroid hormone levels.",
-    "Pregnancy: TSH reference ranges change during pregnancy, and increased thyroid hormone binding globulin can affect total T4 levels.",
-    "TSH resistance: Rare genetic conditions where target tissues do not respond normally to TSH, leading to elevated TSH with normal or high T4."
+    "Primary adrenal insufficiency – low cortisol, hyperpigmentation, hyponatraemia, hyperkalaemia; ACTH stimulation test distinguishes it.",
+    "Depression – prominent low mood, preserved appetite, normal thyroid labs; response to antidepressants differs.",
+    "Chronic kidney disease – anaemia, oedema, elevated creatinine; eGFR helps separate it from myxoedema.",
+    "Anemia of chronic disease – low ferritin, normal iron; thyroid function normal.",
+    "Medication‑induced hypothyroidism – lithium or amiodarone use; drug history clarifies cause."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity is graded by TSH level and presence of myxoedema; staging guides urgency of treatment.",
+   "b": [
+    "Mild: TSH 4.5–10 mIU/L, free T4 low‑normal, no myxoedema; outpatient levothyroxine initiation.",
+    "Moderate: TSH 10–20 mIU/L, free T4 clearly low, subtle myxoedema; start low‑dose levothyroxine, monitor closely.",
+    "Severe: TSH >20 mIU/L, free T4 markedly low, overt myxoedema or pericardial effusion; consider inpatient replacement and cardiac monitoring.",
+    "Myxoedema coma: altered mental status, hypothermia, hypotension, hyponatraemia; emergency intravenous levothyroxine and supportive care.",
+    "Pregnant woman: any TSH >2.5 mIU/L warrants treatment to protect fetal neurodevelopment."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Replace missing hormone, treat precipitating factors, and monitor for overtreatment, especially where laboratory follow‑up is limited.",
+   "b": [
+    "Check TSH after 6 weeks; adjust dose to keep TSH within 0.5–2.5 mIU/L for most adults.",
+    "Educate patient to take medication on empty stomach, avoid soy/iron within 1 hour, and report palpitations.",
+    "Screen for other autoimmune diseases (celiac, type 1 diabetes) when anti‑TPO positive."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Thyroid hormone replacement restores normal metabolism. Levothyroxine (synthetic T4) is first‑line; liothyronine (synthetic T3) is reserved for selective cases.",
+   "b": [
+    "Levothyroxine is absorbed mainly in the jejunum and ileum; food, calcium and iron reduce absorption.",
+    "It is deiodinated peripherally to active T3; eliminated renally as conjugated metabolites, half‑life 6‑7 days.",
+    "Adverse effects include iatrogenic hyperthyroidism: tachycardia, atrial fibrillation, bone loss, anxiety.",
+    "Contraindicated in untreated adrenal insufficiency and acute myocardial infarction because excess hormone stresses the heart.",
+    "Interactions: proton‑pump inhibitors, sucralfate, cholestyramine, and glucocorticoids lower serum levels; monitor TSH every 6‑12 weeks after dose change."
+   ],
+   "t": [
+    {
+     "a": "Serum TSH",
+     "b": "Primary screening; elevated TSH with low free T4 confirms primary hypothyroidism."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Untreated hypothyroidism can progress to life‑threatening myxoedema coma and cause chronic organ damage.",
+   "b": [
+    "Myxoedema coma presents with hypothermia, altered consciousness, bradycardia; requires urgent IV levothyroxine and supportive care.",
+    "Cardiovascular: pericardial effusion, diastolic hypertension, accelerated atherosclerosis.",
+    "Skeletal: prolonged untreated disease accelerates osteoporosis and fracture risk.",
+    "Neurocognitive: persistent depression, memory impairment, slowed psychomotor speed.",
+    "Pregnancy: increased miscarriage, pre‑eclampsia, fetal neurodevelopmental delay if maternal hypothyroidism untreated."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Dose adjustments and monitoring differ in vulnerable populations because of altered hormone metabolism and risk of overtreatment.",
+   "b": [
+    "Pregnancy: increase levothyroxine dose by 30 % early; maintain TSH < 2.5 mU/L to protect fetal brain.",
+    "Breastfeeding: continue pre‑pregnancy dose; monitor infant thyroid function if maternal dose changes.",
+    "Neonates/children: use weight‑based levothyroxine; aim for free T4 in upper normal range to support growth.",
+    "Elderly: start with half usual dose; avoid overtreatment that precipitates atrial fibrillation or osteoporosis.",
+    "Renal failure: reduced clearance of conjugated metabolites; monitor TSH closely, dose may need modest reduction.",
+    "HIV infection: protease inhibitors may lower levothyroxine levels; check TSH after antiretroviral regimen change."
+   ]
+  },
+  {
+   "h": "Prevention, follow‑up and prognosis",
+   "p": "Early detection and adequate replacement prevent most sequelae; long‑term outlook is excellent with adherence.",
+   "b": [
+    "Primary prevention: ensure adequate dietary iodine (iodized salt) in endemic areas to reduce goitre formation.",
+    "Secondary prevention: screen high‑risk groups (women > 60 y, postpartum, autoimmune disease) with serum TSH.",
+    "Tertiary prevention: maintain TSH within target range to avoid cardiovascular, bone and neurocognitive complications.",
+    "Follow‑up: check TSH 6‑12 weeks after any dose change, then annually once stable; assess heart rate, weight, skin and reflexes.",
+    "Prognosis: with appropriate levothyroxine, mortality normalizes; untreated myxoedema coma carries > 30 % mortality."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Profound fatigue or weakness that prevents daily activities",
-  "Severe cold intolerance with body temperature dropping below normal",
-  "Significant changes in mental status, confusion, or unresponsiveness",
-  "Swelling around the eyes or in the face, especially if rapidly worsening",
-  "Difficulty breathing or very slow heart rate"
+  "Severe bradycardia (<40 bpm)",
+  "Altered mental status or coma",
+  "Temperature <35 °C",
+  "Rapidly enlarging neck swelling with airway compromise",
+  "Myxedema coma signs"
  ],
  "faq": [
   {
-   "q": "Can hypothyroidism be cured?",
-   "a": "For most causes, such as Hashimoto's disease or after thyroidectomy, hypothyroidism is a lifelong condition requiring continuous hormone replacement therapy. Some temporary forms, like postpartum thyroiditis, may resolve."
+   "q": "What is the most common cause of hypothyroidism in iodine‑sufficient regions?",
+   "a": "Hashimoto’s thyroiditis."
   },
   {
-   "q": "How long does it take for levothyroxine to work?",
-   "a": "While some patients may feel better within a few weeks, it typically takes several weeks to months for symptoms to fully improve as hormone levels stabilize and the body adjusts to the new metabolic state. TSH levels are usually rechecked after 6-8 weeks."
+   "q": "Which physical sign is characteristic of chronic hypothyroidism?",
+   "a": "Loss of the outer third of the eyebrows."
   },
   {
-   "q": "Does hypothyroidism affect fertility?",
-   "a": "Yes, untreated or poorly managed hypothyroidism can disrupt menstrual cycles, interfere with ovulation, and increase the risk of infertility and adverse pregnancy outcomes. Achieving euthyroid status is important for reproductive health."
+   "q": "Why is levothyroxine preferred over combination therapy in primary hypothyroidism?",
+   "a": "It provides the physiologic hormone T4, which is converted peripherally to T3, simplifying dosing and monitoring."
   }
  ],
  "exam": [
-  "A 45-year-old woman presents with fatigue, weight gain, and cold intolerance. Her TSH is high, and Free T4 is low. What is the most likely diagnosis, and what is the initial management plan?",
-  "Discuss the differential diagnosis for a patient presenting with symptoms suggestive of hypothyroidism, and explain how you would distinguish between primary and central hypothyroidism.",
-  "Outline the potential complications of untreated hypothyroidism and explain the importance of neonatal screening for congenital hypothyroidism, especially in low-resource settings."
+  "What laboratory test confirms primary hypothyroidism — Elevated TSH with low free T4.",
+  "What is the first‑line treatment for an adult with overt hypothyroidism — Daily oral levothyroxine, dose adjusted to TSH target.",
+  "How does Hashimoto’s thyroiditis differ histologically from iodine‑deficiency goitre — Lymphocytic infiltrate with Hürthle cells versus simple follicular hyperplasia.",
+  "Which clinical feature helps distinguish hypothyroidism from depression — Delayed relaxation of ankle jerk reflexes.",
+  "Why should amiodarone be avoided in untreated hypothyroidism — It contains iodine and can worsen thyroid dysfunction.",
+  "What is the recommended target TSH range for most non‑pregnant adults on replacement — 0.5 to 4.0 mIU/L.",
+  "How does myxedema present on skin examination — Dry, coarse, puffy skin with non‑pitting facial edema.",
+  "What emergency condition can result from untreated severe hypothyroidism — Myxedema coma, requiring ICU support.",
+  "Which medication can precipitate a hypothyroid crisis in a patient on levothyroxine — Lithium, due to inhibition of thyroid hormone release.",
+  "What is the appropriate management of hypothyroidism in pregnancy — Increase levothyroxine dose to keep TSH <2.5 mIU/L.",
+  "How does the presence of anti‑TPO antibodies influence prognosis — Predicts progression to overt hypothyroidism and guides monitoring."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old woman from a coastal region presents with fatigue, cold intolerance, weight gain, dry skin, loss of the outer third of the eyebrows and a non‑tender rubbery goitre. TSH is 12 mIU/L (reference 0.4‑4.0) and free T4 is low. Which pathophysiological mechanism most directly explains her condition?",
+   "o": [
+    "Iodine deficiency causing reduced thyroid hormone synthesis",
+    "Autoimmune destruction of thyroid follicles with anti‑TPO antibodies",
+    "Excessive peripheral conversion of T4 to reverse T3",
+    "Pituitary adenoma secreting excess TSH",
+    "Medication‑induced inhibition of thyroid peroxidase"
+   ],
+   "a": 1,
+   "e": "Hashimoto’s thyroiditis is the commonest cause of primary hypothyroidism in iodine‑sufficient areas; anti‑TPO antibodies mediate follicular destruction. Iodine deficiency is less common in coastal East Africa, pituitary adenoma causes secondary hypothyroidism, and drugs affect synthesis but not via autoimmunity."
+  },
+  {
+   "q": "A 30‑year‑old man with known hypothyroidism on levothyroxine presents with persistent fatigue despite a TSH of 0.6 mIU/L. Which laboratory test is most appropriate to assess adherence and absorption?",
+   "o": [
+    "Serum total T3",
+    "Serum free T4",
+    "Serum thyroglobulin antibodies",
+    "Serum cortisol",
+    "Serum cholesterol"
+   ],
+   "a": 1,
+   "e": "Free T4 reflects the biologically active hormone and will be low if levothyroxine is not absorbed or taken irregularly. Total T3 is less reliable, antibodies are for diagnosis, cortisol and cholesterol are unrelated."
+  },
+  {
+   "q": "In a patient with overt hypothyroidism, which electrocardiographic finding is most characteristic?",
+   "o": [
+    "Shortened QT interval",
+    "Peaked T waves",
+    "Sinus bradycardia",
+    "Atrial fibrillation",
+    "Ventricular premature beats"
+   ],
+   "a": 2,
+   "e": "Hypothyroidism slows sinus node activity, producing sinus bradycardia. QT prolongation may occur but is not the most characteristic; other listed arrhythmias are more typical of hyperthyroidism or electrolyte disturbances."
+  },
+  {
+   "q": "A 65‑year‑old woman with long‑standing untreated hypothyroidism develops a puffy face, periorbital edema and a thickened tongue. Which histologic change underlies these findings?",
+   "o": [
+    "Amyloid deposition in the dermis",
+    "Accumulation of glycosaminoglycans in interstitial tissue",
+    "Lipid infiltration of subcutaneous tissue",
+    "Fibrous scar formation",
+    "Calcific deposition"
+   ],
+   "a": 1,
+   "e": "Myxedema results from accumulation of hydrophilic glycosaminoglycans (e.g., hyaluronic acid) in the dermis and other tissues, causing non‑pitting edema. Amyloid, lipid, fibrosis and calcification are not typical."
+  },
+  {
+   "q": "Which of the following is the most sensitive initial screening test for primary hypothyroidism in a low‑resource setting?",
+   "o": [
+    "Serum free T4",
+    "Serum TSH",
+    "Serum anti‑TPO antibodies",
+    "Serum total T3",
+    "Serum cholesterol"
+   ],
+   "a": 1,
+   "e": "TSH is the most sensitive screening test because it rises early in primary hypothyroidism. Free T4 confirms but is less sensitive; antibodies are diagnostic, not screening; T3 and cholesterol are not primary tests."
+  },
+  {
+   "q": "A 45‑year‑old woman from a rural hospital presents with fatigue, cold intolerance, weight gain, dry skin and a delayed relaxation of the ankle jerk. TSH is 12 mIU/L and free T4 is low. Which initial therapy is most appropriate?",
+   "o": [
+    "Levothyroxine tablets taken in the morning on an empty stomach",
+    "Liothyronine tablets taken once daily",
+    "Combined levothyroxine and liothyronine tablets",
+    "Desiccated animal thyroid extract",
+    "Observation without medication"
+   ],
+   "a": 0,
+   "e": "Levothyroxine is the standard replacement for primary hypothyroidism; it restores normal T4 and peripheral conversion. Liothyronine is not first‑line because of short half‑life. Combination therapy lacks proven benefit. Desiccated thyroid is not recommended in guidelines. Observation would leave the patient untreated."
+  },
+  {
+   "q": "In a 70‑year‑old man with known hypothyroidism who is started on levothyroxine, which laboratory finding should be monitored to assess adequacy of treatment after 6‑8 weeks?",
+   "o": [
+    "Serum TSH",
+    "Serum free T3",
+    "Serum total cholesterol",
+    "Serum cortisol",
+    "Serum anti‑TPO antibodies"
+   ],
+   "a": 0,
+   "e": "Serum TSH normalizes before free T3 and reflects overall thyroid status. Cholesterol may improve but is not the primary monitoring tool. Cortisol and anti‑TPO antibodies are unrelated to dosing adequacy."
+  },
+  {
+   "q": "A pregnant woman at 12 weeks gestation is diagnosed with overt hypothyroidism (TSH 10 mIU/L, free T4 low). Which adjustment to her thyroid replacement is recommended?",
+   "o": [
+    "Increase levothyroxine dose by approximately 30 %",
+    "Switch to liothyronine monotherapy",
+    "Add iodine supplementation of 150 µg/day",
+    "Add levothyroxine only after the first trimester",
+    "Maintain the pre‑pregnancy dose and re‑check in the third trimester"
+   ],
+   "a": 0,
+   "e": "Pregnancy increases thyroid‑binding globulin and deiodinase activity; a 30 % dose increase is advised. Liothyronine is not used in pregnancy. Routine iodine supplementation is already part of prenatal care but does not replace dose increase. Delay until later trimester would risk fetal neurodevelopment."
+  },
+  {
+   "q": "Which complication is most strongly associated with long‑standing untreated hypothyroidism in adults?",
+   "o": [
+    "Dilated cardiomyopathy",
+    "Myxedema coma",
+    "Hypercholesterolaemia",
+    "Peripheral neuropathy",
+    "Atrial fibrillation"
+   ],
+   "a": 1,
+   "e": "Myxedema coma is the life‑threatening emergency of severe untreated hypothyroidism. Dilated cardiomyopathy and atrial fibrillation are more typical of hyperthyroidism. Hypercholesterolaemia occurs but is less acute; peripheral neuropathy is a possible symptom but not the hallmark complication."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with suspected hypothyroidism cannot afford laboratory tests. Which clinical sign is most specific for primary hypothyroidism?",
+   "o": [
+    "Cold intolerance",
+    "Weight gain",
+    "Delayed ankle‑jerk relaxation",
+    "Dry skin",
+    "Bradycardia"
+   ],
+   "a": 2,
+   "e": "Delayed relaxation of the ankle jerk (hung‑up reflex) is a classic, relatively specific sign of primary hypothyroidism. The other features are common but less specific and can occur in many chronic illnesses."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common cause of primary hypothyroidism in iodine‑sufficient East African populations?",
+   "marks": 5,
+   "answer": "Hashimoto’s thyroiditis, an autoimmune chronic thyroiditis characterised by anti‑thyroid peroxidase and anti‑thyroglobulin antibodies, a firm rubbery non‑tender goitre and lymphocytic infiltration with Hürthle cells on histology."
+  },
+  {
+   "q": "Explain the pathophysiological mechanism by which hypothyroidism leads to myxoedema.",
+   "marks": 5,
+   "answer": "Low thyroid hormone reduces basal metabolic rate, decreasing Na⁺/K⁺‑ATPase activity and lymphatic drainage. Glycosaminoglycans accumulate in dermis, drawing water and causing non‑pitting oedema (myxoedema) with characteristic facial puffiness and periorbital swelling."
+  },
+  {
+   "q": "List three key clinical signs that help differentiate hypothyroidism from other causes of fatigue.",
+   "marks": 5,
+   "answer": "Delayed relaxation of ankle jerk, dry coarse skin with loss of the outer third of eyebrows, and bradycardia (heart rate <60 bpm) are classic signs pointing to hypothyroidism."
+  },
+  {
+   "q": "Which laboratory findings confirm primary hypothyroidism and how do they differ from secondary disease?",
+   "marks": 5,
+   "answer": "Elevated serum TSH (typically >10 mIU/L) with low free T4 confirms primary hypothyroidism. In secondary disease, TSH is low or inappropriately normal despite low free T4."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, clinical presentation, investigation and management of primary hypothyroidism in low‑resource settings.",
+   "marks": 20,
+   "answer": "**Aetiology (5 marks)** Primary hypothyroidism most often results from Hashimoto’s thyroiditis in iodine‑sufficient areas; anti‑TPO antibodies mediate lymphocytic destruction. Iodine deficiency remains a significant cause in some East African regions, producing endemic goitre and hypothyroidism. Post‑radioiodine or surgical removal and certain drugs (e.g., amiodarone) are less common. **Pathophysiology (3 marks)** Loss of thyroid follicular cells reduces T3/T4 synthesis, leading to loss of negative feedback on the pituitary. TSH rises, stimulating gland hypertrophy (goitre) and further thyroid injury. **Clinical Presentation (5 marks)** Patients present with fatigue, weight gain, cold intolerance, constipation, bradycardia, and slowed cognition. Specific signs include delayed ankle‑jerk relaxation, dry coarse skin, loss of the outer third of eyebrows, periorbital oedema, macroglossia, and hoarse voice. Menstrual irregularities and carpal tunnel syndrome may be present. **Investigations (4 marks)** First‑line test: serum TSH and free T4. Primary disease shows TSH >10 mIU/L with low free T4. Anti‑TPO antibodies support autoimmune aetiology. In low‑resource settings, point‑of‑care TSH assays may be used; ultrasound can identify a diffuse rubbery goitre. **Management (5 marks)** Start levothyroxine orally, dose adjusted to weight and age; aim for TSH 0.5–2.5 mIU/L. In pregnancy, target TSH <2.5 mIU/L. Monitor TSH every 6–8 weeks after initiation, then every 6–12 months. Educate patients on adherence, timing (30 min before food), and signs of overtreatment. Address iodine deficiency with community iodised salt programs. **Complications (2 marks)** Untreated disease can progress to myxoedema coma, pericardial effusion, hypercholesterolaemia, and impaired neurocognitive development in children. **Relevance to Low‑Resource Settings (1 mark)** Simplified protocols using fixed low‑dose levothyroxine and periodic TSH checks enable effective care where laboratory capacity is limited."
+  },
+  {
+   "q": "Outline the investigation strategy for a patient with suspected hypothyroidism presenting with a goitre in a district hospital.",
+   "marks": 20,
+   "answer": "**History (4 marks)** Ask about fatigue, weight change, cold intolerance, menstrual disturbances, family history of autoimmune disease, iodine intake, and exposure to goitrogenic drugs. **Physical Examination (4 marks)** Assess for diffuse rubbery non‑tender goitre, bradycardia, delayed ankle‑jerk relaxation, dry skin, loss of outer eyebrows, and peripheral oedema. **Initial Laboratory Tests (5 marks)** Order serum TSH and free T4. Elevated TSH with low free T4 confirms primary hypothyroidism. If TSH is normal or low, consider secondary causes. Add anti‑TPO antibodies if autoimmune aetiology is suspected and resources allow. **Additional Tests (3 marks)** Full blood count (to detect anaemia), lipid profile (hypercholesterolaemia common), and serum creatinine (baseline before levothyroxine). In iodine‑deficient areas, urinary iodine may be measured. **Imaging (2 marks)** If goitre is large, perform thyroid ultrasound to differentiate diffuse from nodular disease and to assess vascularity. Fine‑needle aspiration is reserved for suspicious nodules. **Interpretation and Follow‑up (2 marks)** Interpret TSH/free T4 results to classify primary versus secondary disease. Initiate levothyroxine for confirmed primary hypothyroidism, and arrange repeat TSH in 6–8 weeks. Provide patient education on medication timing and potential side effects. **Resource Considerations (0 marks – optional)** When laboratory capacity is limited, a single TSH measurement can guide treatment; levothyroxine can be started empirically in symptomatic patients with a goitre and high clinical suspicion."
+  }
  ],
  "related": [
-  "Hashimoto's Thyroiditis",
-  "Hyperthyroidism",
-  "Thyroid Function Tests",
-  "Iodine Deficiency",
-  "Goiter",
-  "Myxedema Coma",
-  "Levothyroxine",
-  "Congenital Hypothyroidism"
+  "Hashimoto’s thyroiditis",
+  "Iodine‑deficiency goitre",
+  "Myxedema coma",
+  "Levothyroxine dosing and monitoring",
+  "Thyroid function tests interpretation",
+  "Pregnancy and thyroid disease",
+  "Thyroid storm"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic exam to identify the classic slowing of metabolism and neuro‑cognitive features of hypothyroidism.",
-    "b": [
-     "History: fatigue, weight gain, cold intolerance, constipation, dry skin, menstrual irregularity, memory issues, depression, hoarseness, family history of thyroid disease, iodine deficiency exposure, prior thyroid surgery or radiation, medications (lithium, amiodarone, interferon).",
-     "Examination: inspect for goitre, facial puffiness, dry coarse skin, hair loss, delayed relaxation of deep tendon reflexes (especially ankle), bradycardia, low blood pressure, delayed speech, slow gait, and myxedema (non‑pitting oedema).",
-     "Eliciting reflexes: tap patellar tendon with reflex hammer, observe for delayed return to baseline; a delayed or absent ankle jerk suggests hypothyroidism.",
-     "Assess for myxedema: press thumb on forearm; a persistent indentation indicates non‑pitting oedema; this sign cannot quantify hormone levels but suggests severe disease."
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a tiered approach: baseline thyroid function tests, autoantibodies, and imaging when indicated; interpret results with reference ranges and indices.",
-    "b": [],
-    "t": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classify based on TSH, free T4, and clinical features; use standard thresholds to guide treatment intensity.",
-    "b": [
-     "Primary overt hypothyroidism: TSH >4.0 mIU/L, free T4 <0.7 ng/dL, clinical symptoms present.",
-     "Primary subclinical hypothyroidism: TSH 4.0–10.0 mIU/L, free T4 normal, symptoms may be mild or absent.",
-     "Secondary (central) hypothyroidism: TSH <0.5 mIU/L, free T4 low, with pituitary or hypothalamic disease.",
-     "Myxedema coma: life‑threatening, marked hypothermia, bradycardia, hypoventilation, altered mental status; requires ICU."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differentiate from disorders that mimic hypothyroid features.",
-    "t": [
-     {
-      "a": "Depression",
-      "b": "Often co‑exists; look for weight loss, insomnia, psychomotor slowing rather than weight gain and cold intolerance."
-     },
-     {
-      "a": "Anemia",
-      "b": "Can cause fatigue; check haemoglobin, ferritin; anaemia does not explain cold intolerance or bradycardia."
-     },
-     {
-      "a": "Hypopituitarism",
-      "b": "Low ACTH, low cortisol; assess cortisol levels to rule out central adrenal insufficiency."
-     },
-     {
-      "a": "Chronic kidney disease",
-      "b": "May raise TSH due to decreased clearance; check eGFR and adjust levothyroxine dose."
-     },
-     {
-      "a": "Medication side effects (e.g., beta‑blockers)",
-      "b": "Can cause bradycardia and fatigue; review drug list and consider stopping or switching."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures safe correction of hormone deficiency while recognising red‑flags that need urgent escalation.",
-    "b": [
-     "1. Confirm diagnosis: elevated TSH with low free T4 (primary) or low/normal TSH with low free T4 (central).",
-     "2. Initiate levothyroxine replacement – oral, once daily on an empty stomach.",
-     "3. Re‑check TSH and free T4 after 4–6 weeks of any dose change; aim for the laboratory reference range (≈0.4–4.0 mIU/L).",
-     "4. Adjust dose based on TSH trend, clinical response, weight, age and comorbidities; avoid overtreatment (TSH < 0.1 mIU/L).",
-     "5. Escalate care if: myxedema coma, severe cardiovascular disease, persistent symptoms despite normal TSH, or inability to achieve target despite adherence.",
-     "6. Refer to endocrinology for central hypothyroidism, pregnancy, refractory cases, or when surgery/radioiodine has removed the gland."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Levothyroxine is generally safe, but several adverse effects and interactions require vigilance.",
-    "b": [
-     "Excessive dose → iatrogenic hyperthyroidism: palpitations, tremor, weight loss, atrial fibrillation; lower the dose and re‑measure TSH in 4–6 weeks.",
-     "Absorption reduced by calcium, iron, sucralfate, and some proton‑pump inhibitors; advise taking levothyroxine with water 30‑60 min before breakfast and separate from these agents by at least 4 hours (iron, calcium) or 1 hour (PPIs).",
-     "Amiodarone, lithium, and interferon can blunt response or cause hypothyroidism; monitor TSH every 6 weeks after starting and adjust levothyroxine accordingly.",
-     "Pregnancy increases thyroid‑binding globulin and deiodinase activity; anticipate a 25‑30 % dose rise and check TSH every 4–6 weeks in the first half of pregnancy.",
-     "Severe liver or renal failure may alter peripheral conversion; monitor free T4 and clinical status closely, adjusting dose more conservatively."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Untreated or undertreated hypothyroidism can progress to life‑threatening or organ‑damaging states.",
-    "b": [
-     "Myxedema coma – altered mental status, hypothermia, hypotension, hyponatraemia; treat emergently with IV levothyroxine, stress‑dose steroids and intensive care support.",
-     "Pericardial effusion or tamponade – muffled heart sounds, pulsus paradoxus; obtain echocardiogram, consider urgent drainage and rapid hormone replacement.",
-     "Severe hypercholesterolaemia – LDL > 190 mg/dL; start statin if cardiovascular risk high while optimizing thyroid therapy.",
-     "Pregnancy complications – miscarriage, pre‑eclampsia, impaired neurodevelopment; intensify monitoring and dose adjustments promptly.",
-     "Persistent dyslipidaemia or anaemia despite euthyroid labs – reassess adherence, drug interactions, and consider secondary causes."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions and external factors can mask or modify hypothyroidism presentation and test results.",
-    "b": [
-     "HIV infection – opportunistic infections and ART can cause non‑thyroidal illness; interpret TSH with caution, repeat after stabilisation.",
-     "Tuberculosis – granulomatous thyroiditis may produce transient hyper‑ then hypothyroidism; monitor serial TSH.",
-     "Severe malnutrition – low protein reduces thyroid‑binding globulin, lowering total T4; rely on free T4 and TSH.",
-     "Diabetes mellitus – autonomic neuropathy may blunt typical symptoms; screen for dyslipidaemia and cardiovascular disease.",
-     "Alcohol excess – impairs hepatic deiodination; consider higher levothyroxine dose if clinical hypothyroidism persists.",
-     "Renal failure – reduced clearance of levothyroxine metabolites; start with lower increments and monitor TSH closely.",
-     "Liver disease – decreased conversion of T4 to T3; free T4 is the preferred marker.",
-     "Age extremes – infants require weight‑based dosing; elderly are more sensitive to excess hormone, aim for TSH in the upper normal range."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring management to physiological and resource contexts improves outcomes.",
-    "b": [
-     "Children – use weight‑based levothyroxine, monitor growth velocity and developmental milestones; aim for TSH 0.5‑2.0 mIU/L.",
-     "Pregnancy – target trimester‑specific TSH (0.1‑2.5 mIU/L first, 0.2‑3.0 mIU/L later); increase dose early and check every 4‑6 weeks.",
-     "Elderly – start with low‑dose levothyroxine, titrate slowly; avoid suppressing TSH below 0.5 mIU/L to reduce atrial fibrillation risk.",
-     "People with HIV – consider drug‑drug interactions with protease inhibitors; monitor TSH every 3 months after any ART change.",
-     "Low‑resource settings – if free T4 unavailable, use TSH plus total T4 with local reference; treat clinically if labs not feasible, and prioritize levothyroxine adherence education."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "TSH >4.0 mIU/L with free T4 <0.7 pmol/L indicates overt primary hypothyroidism",
-   "TSH 4.0–10.0 mIU/L with normal free T4 defines subclinical hypothyroidism",
-   "TSH <0.5 mIU/L with low free T4 indicates central hypothyroidism",
-   "Pregnancy increases levothyroxine requirement by 25–30 % in the first trimester",
-   "TSH target first trimester 0.1–2.5 mIU/L, 0.2–3.0 mIU/L second/third",
-   "Hypercholesterolaemia (total >5.5 mmol/L) is common in primary hypothyroidism",
-   "Amiodarone 200 mg/day can precipitate hypothyroidism in 10–15 %",
-   "Lithium therapy can reduce T4 synthesis and raise TSH in 30–40 % of patients"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define primary hypothyroidism and its laboratory profile",
-    "a": "Primary hypothyroidism is due to thyroid gland failure; TSH is high, free T4 low.",
-    "hot": true
-   },
-   {
-    "q": "What are the key history questions for a patient with suspected hypothyroidism?",
-    "a": "Ask about fatigue, weight change, cold intolerance, menstrual pattern, constipation, dry skin, hair loss, and family history of thyroid disease.",
-    "hot": true
-   },
-   {
-    "q": "Which bedside sign is most specific for myxedema?",
-    "a": "Non-pitting, indurated swelling of the face and tongue; indicates severe hypothyroidism.",
-    "hot": true
-   },
-   {
-    "q": "Interpret a TSH of 12 mIU/L and free T4 of 0.5 pmol/L.",
-    "a": "Consistent with overt primary hypothyroidism; start levothyroxine.",
-    "hot": true
-   },
-   {
-    "q": "Why is levothyroxine taken 4 hours after iron supplements?",
-    "a": "Iron chelates the levothyroxine, reducing absorption; spacing improves bioavailability.",
-    "hot": true
-   },
-   {
-    "q": "What is the first-line treatment for congenital hypothyroidism detected by newborn screening?",
-    "a": "Immediate oral levothyroxine to prevent neurodevelopmental delay.",
-    "hot": true
-   },
-   {
-    "q": "Explain the difference between subclinical and overt hypothyroidism.",
-    "a": "Subclinical: high TSH, normal free T4; overt: high TSH, low free T4 with symptoms."
-   },
-   {
-    "q": "When should TSH be monitored during pregnancy?",
-    "a": "Every 4–6 weeks in first half, then once per trimester if stable."
-   },
-   {
-    "q": "What is the most common cause of permanent congenital hypothyroidism worldwide?",
-    "a": "Dyshormonogenesis due to thyroid peroxidase deficiency.",
-    "past": true
-   },
-   {
-    "q": "Why is a goiter almost always present in dyshormonogenesis?",
-    "a": "TSH stimulation causes thyroid enlargement when hormone synthesis is blocked.",
-    "past": true
-   },
-   {
-    "q": "What pattern of TSH and T4 is typical in central hypothyroidism?",
-    "a": "Low or normal TSH with low free T4.",
-    "past": true
-   },
-   {
-    "q": "Describe the clinical features of myxedema coma.",
-    "a": "Hypothermia, bradycardia, hypotension, altered mental status, hypoventilation, and hypoglycaemia.",
-    "past": true
-   },
-   {
-    "q": "What mechanism underlies autoimmune hypothyroidism in Hashimoto’s?",
-    "a": "Autoantibodies (anti‑TPO, anti‑Tg) target thyroid cells, causing chronic inflammation and destruction.",
-    "past": true
-   },
-   {
-    "q": "If a patient develops hypothyroidism after radioactive iodine, what is the primary treatment?",
-    "a": "Long‑term oral levothyroxine replacement.",
-    "past": true
-   },
-   {
-    "q": "Outline investigations for primary hypothyroidism.",
-    "a": "TSH, free T4, anti‑TPO antibodies; ultrasound if goiter present; consider pituitary MRI if central suspected."
-   },
-   {
-    "q": "What is the epidemiology of congenital hypothyroidism?",
-    "a": "Incidence 1–2 per 1000 live births; higher in iodine‑deficient areas."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old woman with fatigue, weight gain, and cold intolerance has TSH 15 mIU/L and free T4 0.6 pmol/L. Which lipid abnormality is most likely?",
-    "o": [
-     "Elevated triglycerides",
-     "Low HDL cholesterol",
-     "Elevated LDL cholesterol",
-     "Low LDL cholesterol"
-    ],
-    "a": 2,
-    "e": "Primary hypothyroidism raises LDL and total cholesterol.",
-    "past": true
-   },
-   {
-    "q": "Which drug is most likely to precipitate hypothyroidism in a patient with bipolar disorder?",
-    "o": [
-     "Valproate",
-     "Lithium",
-     "Carbamazepine",
-     "Lamotrigine"
-    ],
-    "a": 1,
-    "e": "Lithium inhibits thyroid hormone synthesis.",
-    "past": true
-   },
-   {
-    "q": "A neonate has a TSH of 30 mIU/L on screening. What is the next step?",
-    "o": [
-     "Order thyroid ultrasound",
-     "Wait for repeat TSH",
-     "Order free T4",
-     "Start levothyroxine immediately"
-    ],
-    "a": 3,
-    "e": "High TSH warrants prompt treatment to prevent neurodevelopment.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is NOT a typical symptom of hypothyroidism?",
-    "o": [
-     "Cold intolerance",
-     "Hyperactivity",
-     "Bradycardia",
-     "Constipation"
-    ],
-    "a": 1,
-    "e": "Hyperactivity is opposite of hypothyroid symptoms."
-   },
-   {
-    "q": "A patient on amiodarone develops fatigue and weight gain. Which lab finding supports amiodarone‑induced hypothyroidism?",
-    "o": [
-     "TSH 8 mIU/L",
-     "TSH 0.2 mIU/L",
-     "TSH 0.8 mIU/L",
-     "TSH 15 mIU/L"
-    ],
-    "a": 0,
-    "e": "Amiodarone raises TSH due to iodine load."
-   },
-   {
-    "q": "Which statement about levothyroxine dosing in pregnancy is correct?",
-    "o": [
-     "Increase dose by 50 % in first trimester",
-     "Maintain same dose",
-     "Decrease dose in second trimester",
-     "Increase dose by 25–30 % in first trimester"
-    ],
-    "a": 3,
-    "e": "Typical increase is 25–30 % in first trimester."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 7‑year‑old boy presents with delayed growth, constipation, and a mild goitre. His TSH is 18 mIU/L and free T4 is 0.4 pmol/L. He has no family history of thyroid disease.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Primary congenital hypothyroidism due to dyshormonogenesis."
-     },
-     {
-      "q": "What is the first-line treatment?",
-      "a": "Immediate oral levothyroxine replacement."
-     },
-     {
-      "q": "What investigation would confirm the underlying defect?",
-      "a": "Thyroid peroxidase activity assay or genetic testing for TPO mutations."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all hypothyroidism is autoimmune",
-   "Treating subclinical hypothyroidism without considering TSH trend",
-   "Ignoring pregnancy TSH targets",
-   "Starting levothyroxine without confirming free T4",
-   "Over‑treating with levothyroxine in pregnancy",
-   "Failing to separate central from primary hypothyroidism",
-   "Not spacing levothyroxine from iron or calcium",
-   "Misinterpreting a high TSH as secondary hypothyroidism"
-  ],
-  "exam": [
-   "Define primary hypothyroidism and its laboratory profile — Primary hypothyroidism is due to thyroid gland failure; TSH is high, free T4 low.",
-   "What are the key history questions for a patient with suspected hypothyroidism? — Ask about fatigue, weight change, cold intolerance, menstrual pattern, constipation, dry skin, hair loss, and family history of thyroid disease.",
-   "Which bedside sign is most specific for myxedema? — Non-pitting, indurated swelling of the face and tongue; indicates severe hypothyroidism.",
-   "Interpret a TSH of 12 mIU/L and free T4 of 0.5 pmol/L. — Consistent with overt primary hypothyroidism; start levothyroxine.",
-   "Why is levothyroxine taken 4 hours after iron supplements? — Iron chelates the levothyroxine, reducing absorption; spacing improves bioavailability.",
-   "What is the first-line treatment for congenital hypothyroidism detected by newborn screening? — Immediate oral levothyroxine to prevent neurodevelopmental delay.",
-   "Explain the difference between subclinical and overt hypothyroidism. — Subclinical: high TSH, normal free T4; overt: high TSH, low free T4 with symptoms.",
-   "When should TSH be monitored during pregnancy? — Every 4–6 weeks in first half, then once per trimester if stable.",
-   "What is the most common cause of permanent congenital hypothyroidism worldwide? — Dyshormonogenesis due to thyroid peroxidase deficiency.",
-   "Why is a goiter almost always present in dyshormonogenesis? — TSH stimulation causes thyroid enlargement when hormone synthesis is blocked.",
-   "What pattern of TSH and T4 is typical in central hypothyroidism? — Low or normal TSH with low free T4.",
-   "Describe the clinical features of myxedema coma. — Hypothermia, bradycardia, hypotension, altered mental status, hypoventilation, and hypoglycaemia.",
-   "What mechanism underlies autoimmune hypothyroidism in Hashimoto’s? — Autoantibodies (anti‑TPO, anti‑Tg) target thyroid cells, causing chronic inflammation and destruction.",
-   "If a patient develops hypothyroidism after radioactive iodine, what is the primary treatment? — Long‑term oral levothyroxine replacement."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-04",
-  "checked": "2026-11-04",
-  "trimmed": 1
- }
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

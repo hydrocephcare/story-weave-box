@@ -1,616 +1,661 @@
 {
  "medical": true,
+ "clinicalScope": "Systemic lupus erythematosus is a multisystem autoimmune disease affecting predominantly women of childbearing age, with high relevance in East African hospitals where renal and late presentations dominate.",
+ "title": "Systemic Lupus Erythematosus Overview",
  "subject": "Medicine",
- "summary": "Systemic Lupus Erythematosus (SLE) is a multisystem autoimmune disease with diverse manifestations. Diagnosis relies on clinical criteria plus autoantibodies; severity ranges from mild skin disease to life‑threatening organ involvement.",
+ "summary": "Lupus is a disease where the immune system attacks the body's own tissues, causing inflammation in many organs at once. Systemic lupus erythematosus (SLE) is a chronic multisystem autoimmune condition characterised by autoantibodies including ANA and anti-dsDNA, with variable organ involvement from skin and joints to kidneys and brain.",
  "aka": [
-  "Lupus"
+  "Lupus vulgaris (incorrect - do not confuse with cutaneous TB",
+  "Systemic lupus"
+ ],
+ "glance": [
+  {
+   "a": "Who",
+   "b": "Women aged 15-45, ten times more common than men; African descent increases severity."
+  },
+  {
+   "a": "Key antibody",
+   "b": "ANA is the entry criterion; anti-dsDNA is specific and correlates with nephritis activity."
+  },
+  {
+   "a": "Main killer",
+   "b": "Lupus nephritis is the leading cause of morbidity and mortality in East Africa."
+  },
+  {
+   "a": "Diagnosis",
+   "b": "No single test; requires combination of clinical criteria plus immunological findings."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "SLE is a chronic autoimmune disorder causing immune complex deposition and inflammation in skin, joints, kidneys, CNS, and other organs. Diagnosis uses the 2019 EULAR/ACR criteria: ≥10 points from clinical items plus a positive ANA (≥1:80).",
+   "h": "Definition and classification",
+   "p": "SLE is a chronic, relapsing-remitting autoimmune disorder with polyclonal autoantibody production and multi-organ inflammation. Classification uses the 2019 EULAR/ACR criteria requiring ANA at 1:80 or more as entry, then weighted clinical and immunological domains totalling 10 or more.",
    "b": [
-    "ANA positive is entry criterion; subsequent items (e.g., anti‑dsDNA, low complement) add points.",
-    "At least 4 clinical domains (e.g., arthritis, renal, neurologic) often needed."
+    "Malar rash is a fixed erythematous flush across cheeks and bridge of nose, sparing nasolabial folds, unlike the annular rash of erythema migrans.",
+    "Discoid lupus produces scarring, follicular plugging and pigmentary change, distinguishing it from the non-scarring malar erythema.",
+    "Lupus nephritis is classified histologically into six classes (I-VI) on renal biopsy, guiding immunosuppression intensity.",
+    "SLE may be primary, drug-induced (e.g. hydralazine, procainamide, isoniazid), or secondary to overlap with other connective tissue diseases.",
+    "Neuropsychiatric lupus covers seizures, psychosis, and cognitive dysfunction after excluding infection and metabolic causes.",
+    "Libman-Sacks endocarditis involves sterile, verrucous vegetations along lines of valve closure, most often on the mitral valve."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "SLE affects all populations but is markedly more common and severe in people of African, Asian, and Hispanic descent. Kenya and East Africa show higher incidence and earlier, more renal-predominant disease than high-income settings.",
+   "b": [
+    "Prevalence in sub-Saharan Africa is estimated at 300-700 per 100,000, roughly double rates reported in European populations.",
+    "Female-to-male ratio is approximately 9:1 during reproductive years, narrowing to 3:1 in childhood-onset disease.",
+    "Peak onset in East African series is the third to fourth decade, often with fulminant nephritis at presentation.",
+    "African-ancestry patients have higher rates of lupus nephritis, proliferative glomerulonephritis, and disease-related mortality.",
+    "SLE does not spread person-to-person; risk clusters in families with shared HLA-DR2 and HLA-DR3 haplotypes.",
+    "Late diagnosis is common in low-resource settings due to limited access to serology and rheumatology training."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "SLE arises from gene-environment interactions that break immune tolerance to nuclear self-antigens. No single cause exists; multiple triggers converge on defective clearance of apoptotic debris.",
+   "b": [
+    "Genetic risk: HLA-DR2 and HLA-DR3 haplotypes, complement C1q, C2, and C4 deficiencies, and STAT4 polymorphisms increase susceptibility.",
+    "Sex hormones: oestrogen enhances B-cell survival and antibody production, explaining female predominance and pregnancy-related flares.",
+    "Ultraviolet B radiation triggers keratinocyte apoptosis, exposing nuclear antigens and initiating loss of tolerance in predisposed individuals.",
+    "Infections including Epstein-Barr virus are strongly associated; molecular mimicry and bystander activation are proposed mechanisms.",
+    "Drug-induced lupus follows exposure to hydralazine, procainamide, isoniazid, or minocycline; anti-histone antibodies are typical and rash is milder.",
+    "Silica exposure and smoking are environmental risk factors, particularly relevant for occupational histories in mining regions."
    ],
    "t": [
     {
-     "a": "ANA (screen)",
-     "b": "Is there an autoimmune process? Positive ANA (≥1:80) allows further scoring; a negative ANA makes SLE unlikely."
+     "a": "Direct Coombs test",
+     "b": "Detects autoantibodies on red cells; positive in SLE indicating autoimmune haemolytic anaemia component."
     },
     {
-     "a": "Anti‑dsDNA / anti‑Smith",
-     "b": "Specificity for SLE? High‑titer anti‑dsDNA indicates active renal disease; anti‑Smith is highly specific but less sensitive."
-    },
-    {
-     "a": "Complement C3/C4",
-     "b": "Are immune complexes consuming complement? Low C3/C4 supports active disease, especially renal or neuro involvement."
-    },
-    {
-     "a": "Urinalysis with microscopy",
-     "b": "Is there renal involvement? Proteinuria ≥0.5 g/day or cellular casts suggest lupus nephritis."
-    },
-    {
-     "a": "Kidney biopsy (if available)",
-     "b": "What is the histologic class? Guides immunosuppression; if unavailable, treat based on clinical severity."
+     "a": "Anti-histone antibody",
+     "b": "Positive in over 95% of drug-induced lupus; helps distinguish from idiopathic SLE where anti-dsDNA predominates."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is gauged by organ involvement and activity scores (e.g., SLEDAI, BILAG). Lupus nephritis is staged by ISN/RPS class I–VI; neuropsychiatric disease, vasculitis, and serositis also denote high severity.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The final common pathway is impaired clearance of apoptotic cells leading to nuclear antigen exposure, loss of B-cell and T-cell tolerance, autoantibody production, and immune-complex-mediated tissue damage.",
    "b": [
-    "Mild: skin, arthritis, serology only.",
-    "Moderate: hematologic, serositis, mild renal proteinuria.",
-    "Severe: nephritis class III–V, CNS lupus, vasculitis, pulmonary hemorrhage."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "SLE results from genetic susceptibility, hormonal influence, and environmental triggers that break tolerance.",
-   "b": [
-    "Genetic: HLA‑DR2/DR3, complement deficiencies.",
-    "Hormonal: female sex hormones, pregnancy.",
-    "Infections: EBV, HIV, hepatitis B/C – especially relevant in low‑resource settings.",
-    "Drugs/herbal: procainamide, hydralazine, herbal alkaloids."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often have a combination of constitutional symptoms, mucocutaneous lesions, arthritis, and organ‑specific signs.",
-   "b": [
-    "Fatigue, fever, weight loss.",
-    "Malar rash, photosensitivity, oral ulcers.",
-    "Symmetric non‑erosive arthritis of small joints.",
-    "Renal: edema, hypertension, hematuria.",
-    "Neuro: seizures, psychosis, headaches."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Targeted labs and imaging confirm organ involvement and guide therapy.",
-   "b": [
-    "Baseline CBC, renal and liver panels.",
-    "Urine protein/creatinine ratio.",
-    "Chest X‑ray for pleuritis or pneumonitis."
+    "Defective apoptotic cell clearance exposes nuclear debris (dsDNA, histones, Ro, La), forming neoepitopes that break self-tolerance.",
+    "Type I interferon production by plasmacytoid dendritic cells amplifies B-cell activation, causing elevated anti-dsDNA and ANA titres.",
+    "Anti-dsDNA antibodies form immune complexes that deposit in glomerular mesangium and subendothelium, activating complement and causing nephritis.",
+    "Complement consumption (low C3, C4, CH50) reflects ongoing immune-complex formation and correlates with active lupus nephritis.",
+    "Autoantibodies against ribosomal P protein cross the blood-brain barrier, contributing to neuropsychiatric lupus manifestations such as psychosis.",
+    "Antiphospholipid antibodies (lupus anticoagulant, anticardiolipin) activate endothelium and platelets, causing thrombosis and recurrent miscarriage."
    ],
    "t": [
     {
-     "a": "CBC",
-     "b": "Is there cytopenia? Anemia, leukopenia, or thrombocytopenia suggest hematologic activity."
+     "a": "Anti-dsDNA titre",
+     "b": "Rises with disease activity, especially nephritis; falls with treatment response; distinguishes SLE from drug-induced lupus."
     },
     {
-     "a": "Urine protein/creatinine ratio",
-     "b": "Quantifies proteinuria; >0.5 g/day indicates nephritis needing aggressive treatment."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Detects pleural effusion or pulmonary infiltrates; normal film does not rule out serositis."
+     "a": "Complement C3 and C4",
+     "b": "Low levels indicate active immune-complex consumption; normal levels suggest quiescent disease or isolated skin/joint involvement."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify life‑threatening features early to prevent mortality.",
+   "h": "Immunology and autoantibodies",
+   "p": "SLE is a multisystem autoimmune disease where the immune system attacks the body's own tissues. Loss of tolerance to nuclear antigens leads to autoantibody production, immune complex deposition, and complement consumption causing widespread organ damage.",
    "b": [
-    "Rapidly rising creatinine or nephrotic‑range proteinuria.",
-    "Neuropsychiatric flare (seizure, psychosis).",
-    "Pulmonary hemorrhage or diffuse alveolar hemorrhage.",
-    "Libman‑Sacks endocarditis causing emboli."
+    "ANA (antinuclear antibody) is the entry criterion; highly sensitive but not specific; positive in over 95 percent of SLE patients.",
+    "Anti-dsDNA antibodies are highly specific for SLE; titres correlate with disease activity and lupus nephritis risk.",
+    "Anti-Smith antibodies are also highly specific for SLE but do not fluctuate with disease activity like anti-dsDNA.",
+    "Antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-beta-2-glycoprotein I) increase thrombosis and pregnancy loss risk.",
+    "Low complement C3 and C4 indicate active immune complex consumption and correlate with disease flares.",
+    "Anti-Ro (SSA) antibodies cross the placenta causing neonatal lupus and congenital heart block in exposed fetuses."
+   ],
+   "t": [
+    {
+     "a": "ANA by indirect immunofluorescence on HEp-2 cells",
+     "b": "Screening test; negative ANA makes SLE very unlikely; any positive pattern requires further specific antibody testing."
+    },
+    {
+     "a": "Anti-dsDNA by ELISA or Farr assay",
+     "b": "Confirms SLE diagnosis; rising titres suggest active nephritis; used to monitor treatment response."
+    },
+    {
+     "a": "Complement C3 and C4",
+     "b": "Low levels indicate active immune complex-mediated disease; useful for monitoring flares versus infection where complement is normal or high."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying autoimmunity, protect organs, and minimise drug toxicity.",
+   "h": "Pathology and organ changes",
+   "p": "Immune complexes deposit in vessel walls and tissue basement membranes, activating complement and recruiting inflammatory cells. The kidneys, skin, joints, serous membranes, heart valves, and brain are most commonly affected.",
    "b": [
-    "Hydroxychloroquine for all patients – reduces flares and improves survival.",
-    "Low‑dose glucocorticoids for active disease; taper quickly to avoid damage.",
-    "Immunosuppressants: mycophenolate mofetil or azathioprine for moderate disease; cyclophosphamide for severe nephritis or CNS lupus.",
-    "Avoid long‑term high‑dose steroids because of infection, osteoporosis, and hypertension."
+    "Kidney (lupus nephritis): mesangial, membranous, or proliferative patterns; diffuse proliferative (Class IV) is most common and severe.",
+    "Microscopic hallmark: subendothelial immune complex deposits producing 'wire loop' lesions visible on light microscopy.",
+    "Immunofluorescence shows 'full house' pattern with IgG, IgA, IgM, C3, and C1q deposited along the glomerular basement membrane.",
+    "Skin: interface dermatitis with basal cell vacuolation, thickened basement membrane, and perivascular lymphocytic infiltrate.",
+    "Heart: Libman-Sacks endocarditis produces sterile, verrucous vegetations on valve surfaces, usually mitral or aortic.",
+    "Lung: pleuritis with fibrinous exudate; chronic forms include shrinking lung syndrome and pulmonary hypertension."
+   ],
+   "t": [
+    {
+     "a": "Renal biopsy WHO/ISN classification",
+     "b": "Classifies lupus nephritis into six classes guiding treatment intensity; Class III and IV (proliferative) require aggressive immunosuppression."
+    },
+    {
+     "a": "Full-house immunofluorescence",
+     "b": "Distinguishes lupus nephritis from other glomerulonephritides that show IgG and C3 only without IgA, IgM, or C1q."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring prevents irreversible organ damage.",
+   "h": "Clinical features",
+   "p": "SLE presents with multisystem symptoms that mimic infection or other rheumatological diseases. Features span skin, joints, kidneys, CNS, blood, and serous membranes, often with periods of remission and flare.",
    "b": [
-    "Clinic review every 3–6 months; more often during flares.",
-    "Annual eye exam for hydroxychloroquine toxicity.",
-    "Vaccinate against influenza, pneumococcus, HPV; avoid live vaccines in high‑dose steroids.",
-    "Counsel on sun protection and smoking cessation."
+    "Malar (butterfly) rash spares nasolabial folds; photosensitive; distinguishes SLE from erythema multiforme and rosacea.",
+    "Discoid lupus lesions heal with scarring, dyspigmentation, and follicular plugging; may progress to discoid scarring alopecia.",
+    "Non-erosive polyarthritis affecting small joints; Jaccoud's arthropathy allows reducible deformities without bone erosion.",
+    "Lupus nephritis presents with proteinuria, haematuria, cellular casts, and nephrotic or nephritic features.",
+    "Neuropsychiatric lupus includes seizures, psychosis, cognitive dysfunction, and stroke; diagnosis of exclusion after excluding infection.",
+    "Libman-Sacks endocarditis may cause valvular regurgitation detected as new murmur on auscultation."
+   ],
+   "t": [
+    {
+     "a": "2019 EULAR/ACR classification criteria",
+     "b": "Requires ANA at least 1:80 as entry; then weighted domains; total score of 10 or more classifies SLE."
+    },
+    {
+     "a": "SLICC criteria",
+     "b": "Requires at least 4 criteria including at least 1 clinical and 1 immunological, or biopsy-proven nephritis with ANA/anti-dsDNA."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions sharing rash, arthritis, or serology can mimic SLE.",
+   "h": "History and examination",
+   "p": "Ask about photosensitivity, oral ulcers, joint pain pattern, and systemic symptoms. In low-resource settings, delay in diagnosis is common; maintain high index of suspicion in young African women with multisystem illness.",
    "b": [
-    "Rheumatoid arthritis – erosive joints, negative ANA.",
-    "Dermatomyositis – Gottron papules, muscle weakness, anti‑Mi‑2 antibodies.",
-    "Mixed connective tissue disease – high anti‑RNP, overlapping features.",
-    "Infection‑related arthritis (e.g., hepatitis B) – serology distinguishes."
+    "Ask about rash triggered by sunlight, oral or nasal ulceration, and whether joint pains are symmetric and morning-stiff.",
+    "Screen for pleuritic chest pain, dyspnoea, oedema, seizures, psychosis, Raynaud's phenomenon, and oral ulcers.",
+    "Examine for malar rash sparing nasolabial folds, discoid plaques, alopecia, joint synovitis, and pericardial rub.",
+    "Check blood pressure and urinalysis for proteinuria and haematuria at every visit to detect nephritis early.",
+    "In low-resource settings, exclude malaria, tuberculosis, HIV, and infective endocarditis before attributing symptoms to SLE.",
+    "Assess for venous thrombosis or pregnancy morbidity suggesting coexisting antiphospholipid syndrome requiring anticoagulation."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain labs may be falsely normal or abnormal, leading to diagnostic error.",
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm autoimmunity, assess organ damage, and monitor disease activity. In low-resource settings, ANA by indirect immunofluorescence on HEp-2 cells is the essential entry test.",
    "b": [
-    "ANA can be negative early in disease; repeat if suspicion persists.",
-    "Complement levels may normalize during quiescent phases, masking activity.",
-    "Anti‑dsDNA titers can fluctuate; clinical correlation is essential."
+    "ANA by indirect immunofluorescence is the entry criterion; sensitivity exceeds 95% but specificity is low, so a negative result makes SLE very unlikely.",
+    "Anti-dsDNA antibodies are highly specific for SLE; levels rise during active disease, especially when lupus nephritis is present.",
+    "Anti-Sm antibodies are highly specific but less sensitive than ANA; they confirm SLE even when disease activity is low or treated.",
+    "Low C3 and C4 complement indicate consumption by immune complexes; falling levels suggest active flare, especially nephritis.",
+    "Anti-phospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-beta-2-glycoprotein I) raise thrombosis and pregnancy-loss risk; must be tested.",
+    "Urine dipstick for protein and blood, plus urine microscopy for red-cell casts, screens for lupus nephritis at every visit."
+   ],
+   "t": [
+    {
+     "a": "ANA (indirect immunofluorescence)",
+     "b": "Entry screening test; positive at titre 1:80 or more supports autoimmunity but is not specific; negative makes SLE very unlikely."
+    },
+    {
+     "a": "Anti-dsDNA",
+     "b": "Highly specific for SLE; rising titres correlate with disease activity and lupus nephritis; used to monitor flares."
+    },
+    {
+     "a": "Anti-Sm",
+     "b": "Highly specific for SLE; may persist when disease is inactive; useful when ANA is borderline or clinical picture unclear."
+    },
+    {
+     "a": "Complement C3 and C4",
+     "b": "Low levels indicate immune-complex consumption; falling complement signals active disease, especially renal involvement."
+    },
+    {
+     "a": "Anti-phospholipid antibodies",
+     "b": "Lupus anticoagulant, anticardiolipin IgG/IgM, anti-beta-2-glycoprotein I; positive results indicate thrombosis and obstetric risk."
+    },
+    {
+     "a": "Urine dipstick and microscopy",
+     "b": "Proteinuria or haematuria with red-cell casts suggests lupus nephritis; quantify with protein-to-creatinine ratio."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Anaemia, leukopenia (below 4000 or more per microlitre) and thrombocytopenia (below 100000 or more per microlitre) indicate active SLE."
+    },
+    {
+     "a": "Renal function and urinalysis",
+     "b": "Rising creatinine with active urinary sediment demands urgent renal assessment and possible biopsy if feasible."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "SLE mimics many diseases; always distinguish from infections, other connect-tissue diseases, and drug-induced causes before committing to the diagnosis.",
+   "b": [
+    "Rheumatoid arthritis: symmetrical small-joint polyarthritis with morning stiffness; RF and anti-CCP positive; no malar rash, nephritis, or cytopenias typical of SLE.",
+    "Infective endocarditis: fever, new murmur, positive blood cultures; SLE may have sterile Libman-Sacks vegetations with negative cultures instead.",
+    "Idiopathic thrombocytopenic purpura: isolated thrombocytopenia without ANA, rash, arthritis, or renal involvement that characterises SLE.",
+    "Discoid lupus erythematosus: skin-limited disease with scarring discoid plaques; systemic features and positive anti-dsDNA are absent.",
+    "Drug-induced lupus: positive ANA and arthralgia after hydralazine, procainamide, or isoniazid; anti-histone antibodies present, anti-dsDNA usually absent.",
+    "Vasculitis such as ANCA-associated: necrotising vasculitis with renal and lung involvement; ANCA positive rather than ANA and anti-dsDNA."
+   ],
+   "t": [
+    {
+     "a": "Rheumatoid arthritis",
+     "b": "Symmetrical polyarthritis, positive RF and anti-CCP; lacks malar rash, serositis, nephritis, and cytopenias of SLE."
+    },
+    {
+     "a": "Infective endocarditis",
+     "b": "Fever with positive blood cultures and vegetations on echo; SLE vegetations (Libman-Sacks) are sterile with negative cultures."
+    },
+    {
+     "a": "ITP",
+     "b": "Isolated thrombocytopenia without ANA positivity, rash, arthritis, or renal disease; SLE thrombocytopenia accompanies systemic features."
+    },
+    {
+     "a": "Drug-induced lupus",
+     "b": "ANA positive, anti-histone positive, anti-dsDNA usually negative; symptoms resolve on withdrawal of causative drug."
+    },
+    {
+     "a": "Discoid lupus",
+     "b": "Skin-limited discoid plaques with scarring; no systemic involvement, negative anti-dsDNA, low complement not expected."
+    },
+    {
+     "a": "ANCA vasculitis",
+     "b": "Pauci-immune glomerulonephritis with ANCA positivity; ANA and anti-dsDNA negative; no malar rash or arthritis pattern."
+    }
+   ]
+  },
+  {
+   "h": "Classification criteria and disease activity",
+   "p": "The 2019 ACR/EULAR classification criteria use ANA at 1:80 or more as the entry criterion, then score weighted clinical and immunological domains.",
+   "b": [
+    "Entry criterion: ANA at 1:80 or more on HEp-2 immunofluorescence; if negative, do not score further for SLE classification.",
+    "Clinical domains: each weighted item (pleural effusion, pericarditis, joint involvement, oral ulcers, alopecia, renal, neurological, haematological) contributes points.",
+    "Immunological domains: anti-dsDNA or anti-Sm, antiphospholipid antibodies, complement low (C3 or C4), and direct Coombs test contribute weighted points.",
+    "A total score of 10 or more out of a maximum classifies the patient as having SLE; at least one clinical criterion must be present.",
+    "SLEDAI-2K scores disease activity across 24 weighted items; a score of 10 or more indicates severe activity requiring aggressive immunosuppression.",
+    "Anti-dsDNA rising with falling complement strongly suggests an impending or active flare, especially lupus nephritis."
+   ],
+   "t": [
+    {
+     "a": "2019 ACR/EULAR entry criterion",
+     "b": "ANA at 1:80 or more on HEp-2 cells; mandatory entry; score only if positive."
+    },
+    {
+     "a": "Weighted clinical domains",
+     "b": "Pleural/pericardial serositis, joint disease, oral ulcers, alopecia, renal, neurological, haematological items each add weighted points."
+    },
+    {
+     "a": "Weighted immunological domains",
+     "b": "Anti-dsDNA, anti-Sm, antiphospholipid antibodies, low C3 or C4, direct Coombs positive each add weighted points."
+    },
+    {
+     "a": "Classification threshold",
+     "b": "Total score of 10 or more with at least one clinical criterion classifies the patient as SLE."
+    },
+    {
+     "a": "SLEDAI-2K",
+     "b": "Validated activity index across 24 items; score of 10 or more indicates severe active disease needing escalation."
+    },
+    {
+     "a": "Serological flare markers",
+     "b": "Rising anti-dsDNA with falling C3 and C4 indicates active disease, especially renal flare, and guides treatment intensification."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treatment is stratified by severity: mild disease needs hydroxychloroquine alone; moderate disease adds corticosteroids and steroid-sparing agents; severe organ-threatening disease requires induction immunosuppression.",
+   "b": [
+    "Hydroxychloroquine is the cornerstone of all SLE treatment; it reduces flares, organ damage, and mortality and should be continued long-term.",
+    "Mild disease (rash, arthritis): hydroxychloroquine plus NSAIDs for symptoms and low-dose prednisolone if needed for bridging.",
+    "Moderate disease (significant arthritis, serositis, haematological): add prednisolone with a steroid-sparing agent such as methotrexate or azathioprine.",
+    "Severe renal lupus (proliferative nephritis): induction with high-dose corticosteroids plus mycophenolate mofetil or cyclophosphamide, then maintenance with azathioprine or mycophenolate.",
+    "Neuropsychiatric lupus: high-dose corticosteroids with cyclophosphamide or rituximab; exclude infection and thrombosis before attributing symptoms to lupus.",
+    "Antiphospholipid antibody-positive patients with thrombosis require long-term anticoagulation with warfarin targeting an INR of 2.0 to 3.0."
+   ],
+   "t": [
+    {
+     "a": "Hydroxychloroquine (all patients)",
+     "b": "Cornerstone therapy; reduces flares, damage accrual, thrombosis, and mortality; monitor retina annually after five years of use."
+    },
+    {
+     "a": "Mild disease (skin, joints)",
+     "b": "Hydroxychloroquine plus NSAIDs; short-course low-dose prednisolone acceptable for bridging; avoid prolonged high-dose steroids."
+    },
+    {
+     "a": "Moderate disease (serositis, cytopenias)",
+     "b": "Prednisolone plus methotrexate or azathioprine as steroid-sparing agent; taper steroids gradually to minimise toxicity."
+    },
+    {
+     "a": "Severe renal lupus (class III/IV)",
+     "b": "Induction: high-dose IV methylprednisolone then oral prednisolone with mycophenolate mofetil or cyclophosphamide; maintenance: azathioprine or mycophenolate."
+    },
+    {
+     "a": "Neuropsychiatric lupus",
+     "b": "High-dose corticosteroids plus cyclophosphamide or rituximab; always exclude CNS infection and thrombosis first."
+    },
+    {
+     "a": "Antiphospholipid syndrome with thrombosis",
+     "b": "Long-term warfarin with target INR 2.0 to 3.0; avoid direct oral anticoagulants in triple-positive patients."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Lupus treatment is guided by organ involvement: mild disease needs hydroxychloroquine alone or with NSAIDs; severe disease requires glucocorticoids plus a steroid-sparing immunosuppressant.",
+   "b": [
+    "Hydroxychloroquine: raises lysosomal pH, impairing antigen processing; half-life about 40 days; retinal toxicity needs annual screening after five years; contraindicated in retinal disease.",
+    "Prednisolone: binds cytoplasmic glucocorticoid receptors altering gene transcription; hepatic conversion to active form; causes hyperglycaemia, osteoporosis, infection; monitor blood pressure and glucose.",
+    "Azathioprine: purine analogue inhibiting lymphocyte proliferation; converted to 6-mercaptopurine; TPMT deficiency causes severe myelosuppression; monitor full blood count and liver enzymes monthly.",
+    "Mycophenolate mofetil: inhibits inosine monophosphate dehydrogenase blocking lymphocyte purine synthesis; teratogenic; monitor white cells and liver function; used for lupus nephritis maintenance.",
+    "Cyclophosphamide: alkylating agent cross-linking DNA; hepatically activated; causes haemorrhagic cystitis and infertility; monitor white cells; reserved for severe organ-threatening lupus nephritis.",
+    "Methotrexate: inhibits dihydrofolate reductase reducing lymphocyte proliferation; renally excreted; teratogenic; avoid in renal impairment; monitor liver enzymes and full blood count regularly."
+   ],
+   "t": [
+    {
+     "a": "TPMT genotype before azathioprine",
+     "b": "Identifies enzyme deficiency causing life-threatening myelosuppression at standard doses"
+    },
+    {
+     "a": "Ophthalmology review on hydroxychloroquine",
+     "b": "Detects early retinal toxicity; annual screening after five years of use"
+    },
+    {
+     "a": "Full blood count and liver function on azathioprine",
+     "b": "Monitors for myelosuppression and hepatotoxicity; check monthly once stable"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Lupus affects every organ system; certain findings signal imminent organ damage and demand urgent intervention.",
+   "b": [
+    "Lupus nephritis: proteinuria or red cell casts signal renal flare; biopsy guides immunosuppression choice and predicts long-term kidney outcome.",
+    "Libman-Sacks endocarditis: sterile vegetations on heart valves cause regurgitation; suspect in lupus patients with new murmur or embolic events.",
+    "Pulmonary hypertension: progressive dyspnoea with loud pulmonary second heart sound; echocardiography confirms; carries poor prognosis if untreated.",
+    "Thrombosis from antiphospholipid antibodies: recurrent venous or arterial clots and pregnancy morbidity; requires long-term anticoagulation with warfarin.",
+    "Adrenal crisis: abrupt glucocorticoid withdrawal causes hypotension and shock; always stress-dose steroids during surgery or severe infection.",
+    "Infection: leading cause of death on immunosuppression; fever in lupus demands cultures before assuming a disease flare."
+   ],
+   "t": [
+    {
+     "a": "Urine dipstick and microscopy",
+     "b": "Proteinuria or red cell casts suggest lupus nephritis requiring urgent renal biopsy"
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Detects Libman-Sacks vegetations, pericardial effusion, or pulmonary hypertension"
+    },
+    {
+     "a": "Antiphospholipid antibody panel",
+     "b": "Lupus anticoagulant, anticardiolipin, and anti-beta-2-glycoprotein predict thrombosis and pregnancy loss"
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, renal impairment, and HIV each alter lupus management significantly and require individualised drug selection.",
+   "b": [
+    "Pregnancy: disease must be inactive for six months before conception; avoid methotrexate, cyclophosphamide, and mycophenolate; hydroxychloroquine and azathioprine are safe.",
+    "Breastfeeding: hydroxychloroquine, prednisolone, and azathioprine are compatible; mycophenolate and cyclophosphamide are contraindicated during lactation.",
+    "Children: lupus is more aggressive with higher renal involvement; treat with aggressive immunosuppression; monitor growth on steroids closely.",
+    "Older people: increased infection risk and cardiovascular disease; prefer lower steroid doses; screen for osteoporosis and renal impairment before immunosuppression.",
+    "Kidney disease: adjust renally cleared drugs; mycophenolate preferred over cyclophosphamide in chronic renal impairment; avoid NSAIDs.",
+    "HIV: lupus and HIV overlap clinically; avoid cyclophosphamide if possible; hydroxychloroquine is safe; monitor immune status closely on immunosuppression."
+   ],
+   "t": [
+    {
+     "a": "Urine protein-to-creatinine ratio in pregnancy",
+     "b": "Distinguishes lupus nephritis flare from pre-eclampsia; rising ratio suggests active renal disease"
+    },
+    {
+     "a": "HIV viral load and CD4 count before immunosuppression",
+     "b": "Guides safety of immunosuppressive therapy; severe immunosuppression risks opportunistic infection"
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Structured follow-up reduces flares and organ damage; vaccination and sun protection are key preventive measures.",
+   "b": [
+    "Primary prevention: sun avoidance with protective clothing and sunscreen reduces cutaneous and systemic flares triggered by ultraviolet exposure.",
+    "Secondary prevention: regular clinical review every three to six months with urine dipstick, full blood count, complement, and anti-dsDNA monitoring.",
+    "Tertiary prevention: ACE inhibitors for lupus nephritis proteinuria slow progression to end-stage renal disease and cardiovascular complications.",
+    "Vaccination: inactivated vaccines including pneumococcal, influenza, and hepatitis B before immunosuppression; live vaccines are contraindicated on immunosuppressive therapy.",
+    "Screening: annual renal function, urinalysis, and fundoscopic review on hydroxychloroquine detect silent organ damage early.",
+    "Prognosis: five-year survival exceeds 90 percent with treatment; renal and neuropsychiatric involvement and antiphospholipid antibodies worsen outcome."
+   ],
+   "t": [
+    {
+     "a": "Serial complement C3 and C4",
+     "b": "Falling levels indicate active consumption and predict impending flare, especially nephritis"
+    },
+    {
+     "a": "Anti-dsDNA titre trend",
+     "b": "Rising titre correlates with disease activity and lupus nephritis risk; used to guide treatment escalation"
+    },
+    {
+     "a": "24-hour urine protein or protein-to-creatinine ratio",
+     "b": "Detects silent renal relapse; persistent proteinuria above 0.5 grams per day warrants biopsy"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of kidney function, severe hypertension, or anuria",
-  "New onset seizures, severe headache, or psychosis",
-  "Chest pain with shortness of breath suggesting pericarditis or pulmonary hemorrhage"
+  "Sudden severe headache, seizures, or altered consciousness — possible neuropsychiatric lupus",
+  "Rapidly worsening breathlessness or chest pain — serositis, pleural effusion, or pulmonary embolism",
+  "Marked reduction in urine output or new foamy urine — active lupus nephritis",
+  "High fever with rigors in an immunosuppressed patient — superimposed infection",
+  "Sudden severe abdominal pain — mesenteric vasculitis or thrombosis",
+  "New purplish skin ulcers or gangrenous digits — active vasculitis or antiphospholipid syndrome"
  ],
  "faq": [
   {
-   "q": "Why is hydroxychloroquine recommended for all SLE patients?",
-   "a": "It reduces disease activity, prevents flares, and improves survival with low toxicity when screened for retinal risk."
+   "q": "Is lupus curable?",
+   "a": "No, but it is a treatable chronic condition. Remissions are achievable with immunosuppressive therapy and regular monitoring."
   },
   {
-   "q": "Can a patient have SLE with a negative ANA?",
-   "a": "Rarely; ANA is the entry criterion, but if clinical suspicion is high, repeat testing or alternative autoantibodies may be considered."
+   "q": "Can a woman with lupus have a healthy pregnancy?",
+   "a": "Yes, if disease is in remission for at least six months, on pregnancy-safe medications, and under joint obstetric-rheumatology care."
   },
   {
-   "q": "What distinguishes lupus nephritis from other glomerulonephritides?",
-   "a": "Presence of full‑house immunofluorescence (IgG, IgA, IgM, C3, C1q) and low complement levels are characteristic."
+   "q": "Why is sun exposure important to avoid in lupus?",
+   "a": "Ultraviolet light triggers skin lesions and can precipitate systemic flares by inducing keratinocyte apoptosis and exposing nuclear antigens."
   }
  ],
  "exam": [
-  "List the 2019 EULAR/ACR classification criteria and explain how points are assigned.",
-  "Describe the management hierarchy for a patient presenting with new‑onset lupus nephritis class III.",
-  "Identify three red‑flag complications of SLE and the immediate actions required."
+  "A 28-year-old African woman presents with malar rash, oral ulcers, and polyarthritis. What initial investigations confirm the diagnosis? — ANA as entry criterion, anti-dsDNA, complement C3 and C4, full blood count for cytopenias, urinalysis for proteinuria and cellular casts.",
+  "How do you differentiate lupus arthritis from rheumatoid arthritis clinically? — Lupus arthritis is non-erosive and migratory; Jaccoud's arthropathy is reducible; rheumatoid factor may be positive in both but anti-CCP favours RA.",
+  "A lupus patient on hydroxychloroquine asks about eye side effects. What do you counsel? — Retinal toxicity risk increases after five years of use; annual ophthalmologic screening with spectral-domain OCT and visual fields is recommended after five years.",
+  "Why is live vaccine contraindicated in active lupus on immunosuppression? — Live attenuated organisms can cause disseminated infection when cell-mediated immunity is suppressed by corticosteroids or cyclophosphamide.",
+  "Describe the renal presentation that mandates urgent biopsy in lupus. — Nephritic or nephrotic-range proteinuria, active urinary sediment with red cell casts, rising creatinine, or declining eGFR.",
+  "What distinguishes neuropsychiatric lupus from an infective cause in a febrile lupus patient? — CSF analysis, blood cultures, imaging; neuropsychiatric lupus is a diagnosis of exclusion after infection is ruled out.",
+  "A patient with lupus and recurrent first-trimester losses — what antibody do you test and what does it imply? — Antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti-beta-2-glycoprotein I); indicates antiphospholipid syndrome with thrombosis and pregnancy morbidity risk.",
+  "Why might a lupus patient have a positive syphilis serology (VDRL/RPR) without syphilis? — Antiphospholipid antibodies cross-react with cardiolipin antigen used in the test; a false-positive biological result.",
+  "What is the role of complement levels in monitoring lupus activity? — Low C3 and C4 indicate consumption by immune complexes; falling levels suggest active disease, especially nephritis.",
+  "How would you manage an acute lupus flare with serositis in a low-resource setting? — Corticosteroids (prednisolone), NSAIDs if renal function permits, aspirin for pericarditis; ensure echocardiography if available to assess effusion severity.",
+  "A lupus nephritis patient is started on mycophenolate mofetil. What monitoring is essential? — Full blood count for leukopenia, liver function tests, blood pressure, urine protein quantification; ensure contraception counselling due to teratogenicity."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old African woman presents with fever, oral ulcers, and a facial rash sparing the nasolabial folds. Which autoantibody is most specific for her likely diagnosis?",
+   "o": [
+    "Anti-Smith (anti-Sm) antibody",
+    "Anti-Ro (SSA) antibody",
+    "Anti-La (SSB) antibody",
+    "Rheumatoid factor",
+    "Anti-centromere antibody"
+   ],
+   "a": 0,
+   "e": "Anti-Sm is highly specific for SLE though less sensitive than ANA. Anti-Ro and anti-La occur in SLE and Sjögren's but are not specific. Rheumatoid factor is non-specific. Anti-centromere is associated with limited systemic sclerosis (CREST)."
+  },
+  {
+   "q": "A patient with biopsy-proven lupus nephritis has rising anti-dsDNA titres and falling C3 and C4. What does this combination most directly indicate?",
+   "o": [
+    "Resolution of renal disease",
+    "Active immune complex-mediated renal injury",
+    "Conversion to lupus anticoagulant positivity",
+    "Drug-induced lupus",
+    "Irreversible chronic scarring without activity"
+   ],
+   "a": 1,
+   "e": "Rising anti-dsDNA with consuming complement (low C3/C4) reflects active immune complex deposition causing glomerular injury. Resolution would show falling titres and normalising complement. Drug-induced lupus typically has anti-histone antibodies, not rising anti-dsDNA. Chronic scarring lacks serological activity."
+  },
+  {
+   "q": "A 35-year-old woman with SLE presents with seizures and psychosis. Cerebral MRI is normal. Which antibody is most strongly associated with neuropsychiatric lupus in this context?",
+   "o": [
+    "Anti-ribosomal P antibody",
+    "Anti-histone antibody",
+    "Anti-U1 RNP antibody",
+    "Anti-Jo-1 antibody",
+    "Anti-Scl-70 antibody"
+   ],
+   "a": 0,
+   "e": "Anti-ribosomal P antibodies are specifically associated with neuropsychiatric SLE, particularly psychosis. Anti-histone relates to drug-induced lupus. Anti-U1 RNP is seen in mixed connective tissue disease. Anti-Jo-1 is associated with myositis/antisynthetase syndrome. Anti-Scl-70 is specific for diffuse systemic sclerosis."
+  },
+  {
+   "q": "A woman with SLE has recurrent first-trimester miscarriages and a prolonged aPTT that does not correct on mixing study. Which mechanism explains these findings?",
+   "o": [
+    "Anti-Ro antibody crossing the placenta",
+    "Lupus anticoagulant causing phospholipid-dependent interference",
+    "Anti-dsDNA depositing in placental vessels",
+    "Deficiency of complement factor C2",
+    "Anti-Ro causing endometrial inflammation"
+   ],
+   "a": 1,
+   "e": "Lupus anticoagulant is an antiphospholipid antibody that interferes with phospholipid-dependent coagulation tests, causing prolonged aPTT that does not correct on mixing, and predisposes to thrombosis and pregnancy loss. Anti-Ro crossing the placenta causes neonatal lupus/heart block, not miscarriage with prolonged aPTT."
+  },
+  {
+   "q": "A 30-year-old woman with SLE has an echocardiogram showing sterile, warty vegetations on the mitral valve without fever or positive blood cultures. What is the most likely eponym for this finding?",
+   "o": [
+    "Osler nodes",
+    "Libman-Sacks endocarditis",
+    "Marantic endocarditis",
+    "Aschoff bodies",
+    "Guaino-Warthin vegetation"
+   ],
+   "a": 1,
+   "e": "Libman-Sacks endocarditis refers to sterile verrucous vegetations along the lines of closure of cardiac valves, characteristic of SLE and antiphospholipid syndrome. Osler nodes are seen in infective endocarditis (immune-mediated). Marantic endocarditis is non-bacterial thrombotic endocarditis of malignancy. Aschoff bodies are in rheumatic fever. Guaino-Warthin is not a recognised eponym."
+  },
+  {
+   "q": "A 25-year-old woman with SLE presents with proteinuria (urine protein-to-creatinine ratio 3.0 g/g). Renal biopsy shows mesangial proliferation with subendothelial immune complex deposits and 'wire loop' lesions. What ISN/RPS class does this represent?",
+   "o": [
+    "Class II (mesangial proliferative)",
+    "Class III (focal proliferative)",
+    "Class IV (diffuse proliferative)",
+    "Class V (membranous)",
+    "Class VI (advanced sclerosing)"
+   ],
+   "a": 2,
+   "e": "Wire loop lesions (subendothelial deposits thickening capillary walls) with diffuse involvement indicate Class IV diffuse proliferative lupus nephritis, the most severe and common proliferative form. Class II has only mesangial deposits. Class III involves less than 50% of glomeruli. Class V shows subepithelial deposits with nephrotic syndrome but no wire loops."
+  },
+  {
+   "q": "A 28-year-old African woman with biopsy-proven lupus nephritis (WHO class III) is on prednisolone and azathioprine maintenance. She presents with active urinary protein, rising creatinine and anti-dsDNA titres. What is the most appropriate next step?",
+   "o": [
+    "Increase azathioprine dose only",
+    "Add mycophenolate mofetil and pulse intravenous methylprednisolone",
+    "Start hydroxychloroquine alone",
+    "Refer for renal transplant evaluation",
+    "Stop all immunosuppression and observe"
+   ],
+   "a": 1,
+   "e": "Active proliferative lupus nephritis requires induction with high-dose glucocorticoids plus mycophenolate mofetil or cyclophosphamide. Increasing azathioprine alone is insufficient for active disease; hydroxychloroquine alone cannot control severe renal flares; transplant is premature before trying induction therapy."
+  },
+  {
+   "q": "A 35-year-old woman with SLE on long-term prednisolone presents with fever, right upper lobe consolidation and a cavity on chest X-ray. She is not on any additional immunosuppression. Which organism is the most likely cause?",
+   "o": [
+    "Mycobacterium tuberculosis",
+    "Pneumococcus",
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa",
+    "Cryptococcus neoformans"
+   ],
+   "a": 0,
+   "e": "In East Africa, tuberculosis is the most common opportunistic infection in patients on chronic corticosteroids, and upper-lobe cavitary disease is classic. While staphylococcus and pneumococcus can cause pneumonia, the subacute presentation with cavitation in an endemic setting strongly favours TB."
+  },
+  {
+   "q": "A 22-year-old woman with newly diagnosed SLE is started on hydroxychloroquine. During her year-3 review she reports blurred vision and difficulty reading at night. Which investigation is most important to arrange urgently?",
+   "o": [
+    "Full blood count",
+    "Serum complement levels",
+    "Ophthalmologic examination with spectral-domain OCT and visual field testing",
+    "Anti-dsDNA antibody titre",
+    "Renal function tests"
+   ],
+   "a": 2,
+   "e": "Hydroxychloroquine can cause irreversible retinal toxicity. Early detection with spectral-domain OCT and automated visual field testing allows drug cessation before permanent damage. Other tests assess lupus activity but do not address the presenting visual complaint."
+  },
+  {
+   "q": "A 30-year-old pregnant woman with SLE in remission for 12 months on hydroxychloroquine and low-dose aspirin presents at 28 weeks with hypertension and proteinuria. Which feature most strongly suggests superimposed pre-eclampsia rather than a lupus nephritis flare?",
+   "o": [
+    "Rising anti-dsDNA titre",
+    "Low maternal complement levels",
+    "New-onset hypertension with normal complement and stable anti-dsDNA",
+    "Presence of cellular casts on urine microscopy",
+    "Diffuse proliferative rash"
+   ],
+   "a": 2,
+   "e": "Pre-eclampsia typically presents with new hypertension and proteinuria but without complement consumption or rising anti-dsDNA. Flares show falling complement, rising anti-dsDNA and active urinary sediment. Cellular casts and rash indicate active nephritis, not pre-eclampsia."
+  },
+  {
+   "q": "A 40-year-old man with SLE presents with sudden onset of hemiplegia and aphasia. CT brain shows no haemorrhage or large-vessel occlusion. He has a history of recurrent miscarriages. Which antibody is most likely responsible?",
+   "o": [
+    "Anti-Ro (SSA) antibodies",
+    "Anti-Smith antibodies",
+    "Antiphospholipid antibodies (lupus anticoagulant)",
+    "Anti-ribosomal P antibodies",
+    "Anti-histone antibodies"
+   ],
+   "a": 2,
+   "e": "Antiphospholipid antibodies cause arterial and venous thrombosis, including stroke, and recurrent pregnancy loss. Anti-Ro is associated with neonatal lupus; anti-Smith is specific for SLE but not thrombotic; anti-ribosomal P relates to neuropsychiatric lupus without thrombosis; anti-histone is drug-induced lupus."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List five clinical features of systemic lupus erythematosus.",
+   "marks": 5,
+   "answer": "1. Malar rash over the cheeks and nasal bridge. 2. Non-erosive polyarthritis affecting small joints. 3. Photosensitivity. 4. Oral or nasopharyngeal ulcers. 5. Renal involvement with proteinuria or cellular casts."
+  },
+  {
+   "q": "Name three autoantibodies used in the diagnosis of systemic lupus erythematosus.",
+   "marks": 5,
+   "answer": "1. Antinuclear antibody. 2. Anti-double-stranded DNA antibody. 3. Anti-Smith antibody."
+  },
+  {
+   "q": "State two laboratory findings that support active systemic lupus erythematosus.",
+   "marks": 5,
+   "answer": "1. Low serum complement C3 or C4. 2. Elevated anti-double-stranded DNA antibody titre."
+  },
+  {
+   "q": "Give two serious complications of systemic lupus erythematosus.",
+   "marks": 5,
+   "answer": "1. Lupus nephritis causing proteinuria, haematuria or renal failure. 2. Neuropsychiatric lupus causing seizures or psychosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management and complications of systemic lupus erythematosus.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Systemic lupus erythematosus is a multisystem autoimmune disease. It occurs more often in women of childbearing age. Genetic susceptibility, ultraviolet light, certain drugs and infections may trigger disease in predisposed people. **Mechanism (4 marks)** Loss of self-tolerance leads to production of autoantibodies against nuclear antigens. Immune complexes deposit in tissues and activate complement, causing inflammation and organ injury. Complement consumption lowers serum C3 and C4. **Features (4 marks)** Patients may have fever, malaise, malar rash, discoid rash, photosensitivity, oral ulcers, non-erosive polyarthritis, serositis, cytopenias, renal disease, neuropsychiatric symptoms and Raynaud phenomenon. **Investigations (4 marks)** Antinuclear antibody is the entry test. Anti-double-stranded DNA and anti-Smith antibodies support diagnosis. Complement C3 and C4 are often low. Urine testing shows proteinuria or cellular casts. Blood counts may reveal anaemia, leukopenia or thrombocytopenia. **Management (4 marks)** Hydroxychloroquine is used for long-term disease control. Non-steroidal anti-inflammatory drugs help arthritis and serositis. Corticosteroids treat flares. Immunosuppressants such as mycophenolate or cyclophosphamide are used for lupus nephritis or severe disease. Avoid sun exposure. **Complications (4 marks)** Lupus nephritis may progress to chronic kidney disease. Neuropsychiatric lupus can cause seizures or stroke. Accelerated atherosclerosis increases cardiovascular risk. Antiphospholipid antibodies may cause thrombosis."
+  }
  ],
  "related": [
-  "Rheumatoid arthritis",
-  "Mixed connective tissue disease",
-  "Antiphospholipid syndrome",
   "Lupus nephritis",
+  "Antiphospholipid syndrome",
+  "Drug-induced lupus",
   "Neuropsychiatric lupus",
-  "Libman‑Sacks endocarditis"
+  "Systemic sclerosis",
+  "Rheumatoid arthritis",
+  "Vasculitis",
+  "Corticosteroid therapy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam uncover the multisystem nature of SLE and differentiate it from mimics, while recognising the limits of bedside testing.",
-    "b": [
-     "Onset and duration of fatigue, fever, weight loss – constitutional symptoms.",
-     "Pattern of joint pain: symmetric small‑joint arthritis, morning stiffness, swelling, erosions absent.",
-     "Skin lesions: malar rash, discoid plaques, photosensitivity, oral ulcers – timing and triggers.",
-     "Renal clues: edema, foamy urine, hypertension, hematuria, flank pain.",
-     "Neuro‑psychiatric symptoms: seizures, psychosis, headaches, mood changes.",
-     "Serositis: pleuritic chest pain, dyspnoea, pericardial rub.",
-     "Obstetric history: miscarriages, pre‑eclampsia, flares in pregnancy.",
-     "Medication and herbal exposure: hydralazine, procainamide, traditional remedies."
-    ],
-    "t": [
-     {
-      "a": "Joint exam – swelling and tenderness",
-      "b": "Palpate MCP, PIP, wrist; non‑erosive, symmetric swelling supports SLE arthritis; cannot differentiate from rheumatoid arthritis without serology."
-     },
-     {
-      "a": "Blood pressure and peripheral edema assessment",
-      "b": "Elevated BP or pitting edema may indicate renal involvement; bedside cannot quantify proteinuria."
-     },
-     {
-      "a": "Neurological exam – mental status, focal deficits",
-      "b": "Identify seizures, focal weakness, or psychosis; bedside cannot distinguish lupus cerebritis from infection or metabolic causes."
-     },
-     {
-      "a": "Cardiac auscultation for pericardial rub",
-      "b": "Friction rub heard best with patient leaning forward; positive suggests serositis, but cannot assess effusion size."
-     },
-     {
-      "a": "Abdominal exam for ascites (shifting dullness)",
-      "b": "Patient supine, percuss flanks; fluid shifts when patient turns – indicates significant serous effusion, not specific to SLE."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and imaging tests answer specific clinical questions, guide classification, and monitor activity. When a test is unavailable, use surrogate markers or clinical judgment.",
-    "b": [
-     "Anti‑dsDNA ELISA – disease activity; high titres correlate with renal flares, >100 IU/mL considered significant.",
-     "Complement C3/C4 – consumption; low C3 (<0.9 g/L) or C4 (<0.1 g/L) supports active immune complex disease.",
-     "Renal biopsy (when feasible) – classifies lupus nephritis (I–VI) per ISN/RPS; guides immunosuppression.",
-     "CBC with differential – anemia of chronic disease, leukopenia (<4.0 ×10⁹/L), neutropenia (<1.5 ×10⁹/L), thrombocytopenia (<150 ×10⁹/L).",
-     "Anti‑phospholipid panel – lupus anticoagulant, anticardiolipin IgG/IgM, β2‑glycoprotein I; positive with clinical thrombosis or pregnancy loss.",
-     "Chest X‑ray – pleural effusion or pneumonitis; normal does not exclude serositis."
-    ],
-    "t": [
-     {
-      "a": "ANA pattern (homogeneous, speckled)",
-      "b": "Helps support SLE when titre high; pattern does not change management."
-     },
-     {
-      "a": "Anti‑dsDNA level",
-      "b": "Answers: is disease active? High level (>100 IU/mL) suggests renal activity; falling titre indicates response."
-     },
-     {
-      "a": "Serum complement C3/C4",
-      "b": "Answers: is there active consumption? Low C3/C4 supports flare; normal levels do not exclude disease."
-     },
-     {
-      "a": "Renal biopsy (IF and EM)",
-      "b": "Answers: what class of nephritis? Class III/IV needs aggressive immunosuppression; Class V managed with antiproteinuric agents."
-     },
-     {
-      "a": "CBC with differential",
-      "b": "Answers: are cytopenias present? Leukopenia <4.0 ×10⁹/L, neutropenia <1.5 ×10⁹/L, thrombocytopenia <150 ×10⁹/L inform severity."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Answers: is there pleural or pulmonary involvement? New infiltrates or effusion support serositis; normal does not rule out early disease."
-     },
-     {
-      "a": "If complement unavailable",
-      "b": "Use serial anti‑dsDNA and clinical assessment; rising dsDNA with new symptoms suggests activity."
-     },
-     {
-      "a": "If renal biopsy unavailable",
-      "b": "Rely on urine protein‑creatinine ratio, serum creatinine trend, and ultrasound; treat as proliferative if proteinuria ≥1 g/g and rising creatinine."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification uses the 2019 EULAR/ACR criteria; severity is gauged by organ involvement and activity scores such as SLEDAI‑2K.",
-    "b": [
-     "Entry criterion: positive ANA ≥1:80 on immunofluorescence.",
-     "Add points for clinical items (e.g., acute cutaneous lupus 6, arthritis 6, renal proteinuria ≥0.5 g/g 4).",
-     "Add points for immunologic items (anti‑dsDNA 6, low complement 4, antiphospholipid antibodies 2).",
-     "Classification requires total ≥10 points and at least one clinical domain.",
-     "Renal severity: Class III/IV (proliferative) = severe; Class V (membranous) = moderate‑severe; Class I/II = mild.",
-     "Neuro‑psychiatric involvement (seizure, psychosis) automatically raises severity.",
-     "Cardiopulmonary vasculitis, pulmonary hemorrhage, or diffuse alveolar hemorrhage = life‑threatening."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic SLE clinically or serologically; careful history, targeted labs, and, when possible, tissue diagnosis separate them.",
-    "t": [
-     {
-      "a": "Mixed connective tissue disease",
-      "b": "Prominent Raynaud’s, esophageal dysmotility, high anti‑U1 RNP; ANA positive but anti‑dsDNA usually negative."
-     },
-     {
-      "a": "Drug‑induced lupus (hydralazine, procainamide)",
-      "b": "Occurs after months of exposure; antihistone antibodies positive, anti‑dsDNA usually negative, symptoms improve after drug cessation."
-     },
-     {
-      "a": "Rheumatoid arthritis",
-      "b": "Symmetric erosive arthritis, rheumatoid factor and anti‑CCP positive; skin rash and renal involvement uncommon."
-     },
-     {
-      "a": "Infection‑related immune complex disease (e.g., post‑streptococcal GN)",
-      "b": "Low complement, hematuria, but history of recent infection, ASO titre high, anti‑dsDNA negative."
-     },
-     {
-      "a": "Dermatomyositis",
-      "b": "Gottron papules, heliotrope rash, muscle weakness; anti‑Mi‑2 or anti‑MDA5 positive, CK markedly elevated."
-     },
-     {
-      "a": "Antiphospholipid syndrome alone",
-      "b": "Thrombosis, recurrent miscarriage, positive lupus anticoagulant; no other SLE clinical criteria, anti‑dsDNA negative."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides acute and chronic SLE care, balancing disease control, organ protection and drug safety, especially where resources are limited.",
-    "b": [
-     "1. Stabilise life‑threatening organ involvement: give intravenous methylprednisolone pulses for severe nephritis, CNS lupus, pulmonary hemorrhage or vasculitis.",
-     "2. Initiate disease‑modifying therapy: start hydroxychloroquine for all patients unless contraindicated; add oral prednisone (low‑to‑moderate dose) for active arthritis, serositis or mild renal disease.",
-     "3. Escalate to immunosuppressive agents when organ damage persists despite steroids: mycophenolate mofetil or cyclophosphamide for class III/IV lupus nephritis; azathioprine for maintenance; belimumab for refractory systemic disease.",
-     "4. Monitor response: repeat urine protein‑to‑creatinine ratio, serum creatinine, complement C3/C4 and anti‑dsDNA every 2–3 months; adjust therapy if activity rises or toxicity appears.",
-     "5. Escalate or refer: if renal function worsens, new neuro‑psychiatric features, or uncontrolled disease after 3 months of optimal therapy, refer to a nephrologist or rheumatology centre for possible renal biopsy or biologic therapy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse events early prevents irreversible damage and guides safe continuation of therapy.",
-    "b": [
-     "Glucocorticoids – hyperglycaemia, hypertension, osteoporosis: screen fasting glucose, blood pressure, give calcium/vitamin D and bisphosphonate prophylaxis; taper promptly.",
-     "Mycophenolate – gastrointestinal upset, cytopenia, teratogenicity: monitor CBC and liver enzymes; avoid in pregnancy, use contraception.",
-     "Cyclophosphamide – haemorrhagic cystitis, infertility, marrow suppression: give adequate hydration, consider mesna; monitor urine for haematuria, CBC weekly.",
-     "Azathioprine – myelosuppression in TPMT deficiency: test TPMT before start; if low, avoid or use reduced dose; monitor CBC monthly.",
-     "Belimumab – infusion reactions, increased infection risk: pre‑medicate with antihistamine; watch for fever, cough; vaccinate before therapy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Key SLE complications demand rapid escalation of therapy or specialist input.",
-    "b": [
-     "New onset seizures, psychosis, or severe headache → high‑dose IV steroids, add cyclophosphamide or plasma exchange; urgent neurology referral.",
-     "Persistent pleuritis or pericardial effusion with tamponade physiology → IV steroids, consider NSAIDs if no renal contraindication, cardiology input for drainage."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities common in low‑resource settings can mask SLE activity, alter test performance and limit therapeutic choices.",
-    "b": [
-     "HIV infection – may cause low complement and proteinuria; screen with rapid test; avoid cyclophosphamide if CD4 < 200 cells/µL; prefer mycophenolate with antiretroviral coverage.",
-     "Active tuberculosis – glucocorticoids increase dissemination; obtain sputum GeneXpert before high‑dose steroids; treat TB first, then start hydroxychloroquine.",
-     "Malnutrition – low albumin can exaggerate protein‑to‑creatinine ratio; correct nutrition, repeat urine test after re‑feeding before escalating therapy.",
-     "Pregnancy – physiological rise in complement, proteinuria; use hydroxychloroquine, azathioprine (if needed), avoid mycophenolate and cyclophosphamide; involve obstetrics early.",
-     "Diabetes – steroids worsen glycaemia; monitor fasting glucose, adjust oral hypoglycemics or insulin; consider steroid‑sparing agents.",
-     "Herbal remedies (e.g., aristolochic acid) – may cause interstitial nephritis; obtain thorough medication history, discontinue offending agents.",
-     "Alcohol excess – potentiates hepatotoxicity of azathioprine and mycophenolate; counsel abstinence, monitor liver enzymes.",
-     "Renal or hepatic failure – dose‑adjust or avoid mycophenolate and azathioprine; prefer cyclophosphamide (adjusted) or belimumab if liver safe."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches respect physiological differences, safety concerns and resource constraints.",
-    "b": [
-     "Children – higher prevalence of nephritis; start hydroxychloroquine early, use weight‑based mycophenolate or cyclophosphamide for class III/IV; monitor growth and bone density.",
-     "Elderly – increased infection and osteoporosis risk; prefer low‑dose prednisone, hydroxychloroquine, and azathioprine; avoid cyclophosphamide unless life‑threatening.",
-     "People with HIV – prioritize antiretroviral adherence; use hydroxychloroquine and azathioprine; reserve cyclophosphamide for severe organ disease after viral suppression.",
-     "Low‑resource settings – rely on clinical assessment, urine dipstick, CBC, ESR/CRP; if renal biopsy unavailable, treat presumptive class III/IV with mycophenolate if affordable, otherwise cyclophosphamide; use generic hydroxychloroquine for maintenance."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam‑style questions",
-    "p": "Use these prompts to test knowledge of history, examination, investigations, management and special considerations in SLE.",
-    "b": [
-     "1. Which bedside question best elicits photosensitivity in a suspected SLE patient?",
-     "2. Describe how to perform and interpret shifting dullness for ascites; why it cannot quantify volume.",
-     "3. A urine protein‑to‑creatinine ratio returns 0.25 g/g; what does this indicate and how does it influence management?",
-     "4. How would you differentiate low complement due to active SLE from complement consumption in acute infection?",
-     "5. List the first‑line disease‑modifying drug for all SLE patients and its key safety monitoring.",
-     "6. When should intravenous methylprednisolone pulses be given in lupus nephritis?",
-     "7. Explain why mycophenolate is preferred over cyclophosphamide for induction in class III/IV nephritis in women of child‑bearing age.",
-     "8. A patient on hydroxychloroquine develops visual disturbances; what is the next step?",
-     "9. How does active tuberculosis alter your steroid dosing strategy in SLE?",
-     "10. Outline the anticoagulation regimen for a pregnant SLE patient with antiphospholipid antibodies and a prior DVT.",
-     "11. What adjustments are needed for SLE therapy in a patient with chronic hepatitis B?",
-     "12. In a setting without renal biopsy, which clinical and laboratory criteria would prompt treatment as class IV lupus nephritis?"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "ANA positivity (titer ≥1:80) is the entry criterion for the 2019 EULAR/ACR classification.",
-   "Anti‑dsDNA positivity adds 6 points; low complement (C3 < 0.9 g/L or C4 < 0.1 g/L) adds 4 points.",
-   "Lupus‑related neutropenia is defined as neutrophils <1.5 ×10⁹/L.",
-   "SLEDAI score ≥6 denotes active disease; ≥10 denotes high activity.",
-   "Class III/IV lupus nephritis requires induction with high‑dose glucocorticoid plus either MMF or cyclophosphamide.",
-   "Hydroxychloroquine is recommended for all SLE patients unless contraindicated; it reduces flare risk and may lower thrombosis risk.",
-   "Pregnant SLE patients with antiphospholipid antibodies need low‑dose aspirin plus prophylactic LMWH throughout pregnancy."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What type of hypersensitivity reaction underlies immune‑complex deposition in lupus nephritis?",
-    "a": "Type III hypersensitivity – circulating immune complexes deposit in glomeruli causing complement activation and inflammation.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Explain the mechanism described in a patient with SLE, arthralgia and proteinuria who has hypocomplementemia.",
-    "a": "Immune‑complex formation consumes complement, leading to low C3/C4; the complexes deposit in renal glomeruli causing proteinuria.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which laboratory finding helps differentiate intrinsic AKI from post‑infectious GN or SLE?",
-    "a": "Low complement levels (C3 < 0.9 g/L) with positive anti‑dsDNA suggest SLE‑related intrinsic AKI.",
-    "past": true
-   },
-   {
-    "q": "What is the classic age‑gender epidemiology of SLE?",
-    "a": "Peak incidence in females aged 15‑45 years; female‑to‑male ratio about 9:1.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which autoantibody is most specific for SLE compared with other connective‑tissue diseases?",
-    "a": "Anti‑double‑stranded DNA (anti‑dsDNA) is highly specific for SLE.",
-    "past": true
-   },
-   {
-    "q": "A patient with SLE develops DVT and recurrent miscarriage; labs show lupus anticoagulant. What is the paradoxical in‑vivo effect?",
-    "a": "Despite prolonging clotting assays in vitro, lupus anticoagulant promotes thrombosis in vivo.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which organ system involvement accounts for the greatest morbidity and mortality in SLE?",
-    "a": "Renal involvement (lupus nephritis) is the leading cause of morbidity and mortality.",
-    "past": true
-   },
-   {
-    "q": "What is the most common cardiac manifestation in SLE?",
-    "a": "Pericarditis, often presenting with chest pain and a friction rub.",
-    "past": true
-   },
-   {
-    "q": "List three key environmental or infectious risk factors for SLE in low‑resource settings.",
-    "a": "Ultraviolet light exposure, chronic hepatitis B or C infection, and exposure to silica dust or certain herbal alkaloids."
-   },
-   {
-    "q": "Outline the major autoantibody spectrum seen in SLE.",
-    "a": "ANA, anti‑dsDNA, anti‑Smith, anti‑Ro/SSA, anti‑La/SSB, antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti‑β2‑glycoprotein I)."
-   },
-   {
-    "q": "What are the principal hematologic manifestations of SLE?",
-    "a": "Autoimmune hemolytic anemia, immune thrombocytopenia, leukopenia, and lupus‑related neutropenia (<1.5 ×10⁹/L)."
-   },
-   {
-    "q": "How would you assess a patient with suspected lupus arthritis at the bedside?",
-    "a": "Ask about symmetric joint pain, morning stiffness, swelling; examine small joints for non‑erosive synovitis, tenderness, and limited range; look for deformities (swan‑neck) absent in erosive arthritis."
-   },
-   {
-    "q": "When is a renal biopsy indicated in SLE patients with proteinuria?",
-    "a": "When proteinuria ≥0.5 g/24 h or rising creatinine suggests lupus nephritis and the result will change management, considering resource availability."
-   },
-   {
-    "q": "Why is prophylactic TMP‑SMX not given to every SLE patient on steroids?",
-    "a": "It is reserved for high‑dose or prolonged glucocorticoid therapy to prevent Pneumocystis jirovecii pneumonia, not merely low CD4 counts."
-   },
-   {
-    "q": "What monitoring is recommended for disease activity in a stable SLE patient?",
-    "a": "Every 3‑6 months: urine protein‑to‑creatinine ratio, serum creatinine, complement C3/C4, anti‑dsDNA; frequency increases with flare or new organ involvement."
-   },
-   {
-    "q": "How does hydroxychloroquine affect antiphospholipid antibody titres?",
-    "a": "It does not lower titres; it may reduce thrombotic risk but titres remain unchanged."
-   },
-   {
-    "q": "What are the contraindications to azathioprine in pregnancy?",
-    "a": "Azathioprine is considered safe; TPMT testing is for myelosuppression risk, not teratogenicity."
-   },
-   {
-    "q": "In a pregnant SLE patient with antiphospholipid antibodies, what is the standard anticoagulation regimen?",
-    "a": "Low‑dose aspirin plus prophylactic low‑molecular‑weight heparin throughout pregnancy, continuing hydroxychloroquine at usual dose."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old woman with SLE presents with new‑onset hypertension, edema, and urine protein‑to‑creatinine ratio of 0.3 g/g. Which next step is most appropriate?",
-    "o": [
-     "Start high‑dose oral prednisolone alone",
-     "Obtain renal biopsy before any treatment",
-     "Refer for renal biopsy if proteinuria persists >0.5 g/g or creatinine rises",
-     "Begin hydroxychloroquine and monitor"
-    ],
-    "a": 2,
-    "e": "Biopsy is indicated when proteinuria ≥0.5 g/g or creatinine rises; here monitoring first is reasonable."
-   },
-   {
-    "q": "Which of the following serologic patterns best fits active lupus nephritis?",
-    "o": [
-     "Positive anti‑dsDNA, low C3/C4, rising anti‑dsDNA titres",
-     "Positive ANA, normal complement, negative anti‑dsDNA",
-     "Isolated low C4 with normal anti‑dsDNA",
-     "Positive rheumatoid factor only"
-    ],
-    "a": 0,
-    "e": "Active nephritis shows anti‑dsDNA positivity with low complement levels."
-   },
-   {
-    "q": "Which clinical feature distinguishes lupus arthritis from rheumatoid arthritis?",
-    "o": [
-     "Symmetric small‑joint involvement",
-     "Erosions on X‑ray",
-     "Positive rheumatoid factor",
-     "Non‑erosive synovitis without deformities"
-    ],
-    "a": 3,
-    "e": "Lupus arthritis is non‑erosive; erosions suggest rheumatoid arthritis."
-   },
-   {
-    "q": "In a low‑resource setting without access to anti‑dsDNA testing, which combination best supports a diagnosis of SLE?",
-    "o": [
-     "ANA negative, high ESR, fever",
-     "ANA positive, low complement, clinical domain ≥4",
-     "Positive RF, anemia",
-     "Elevated liver enzymes, thrombocytopenia"
-    ],
-    "a": 1,
-    "e": "ANA positivity plus low complement and sufficient clinical criteria can substitute for anti‑dsDNA."
-   },
-   {
-    "q": "Which sign is most reliable for detecting pleural effusion in SLE?",
-    "o": [
-     "Egophony",
-     "Increased tactile fremitus",
-     "Dullness to percussion at the base",
-     "Bronchial breath sounds"
-    ],
-    "a": 2,
-    "e": "Dullness to percussion over the lower lung fields indicates fluid."
-   },
-   {
-    "q": "A 25‑year‑old SLE patient presents with fever, new‑onset seizures, and MRI showing diffuse white‑matter lesions. Which diagnosis is most likely?",
-    "o": [
-     "Neuro‑lupus (central nervous system involvement)",
-     "Infective meningitis",
-     "Migraine",
-     "Epilepsy unrelated to SLE"
-    ],
-    "a": 0,
-    "e": "Seizures with diffuse lesions in SLE suggest CNS lupus."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old woman presents with a 2‑week history of joint pain in hands and wrists, photosensitive rash on cheeks, and frothy urine. BP 140/90 mmHg. Labs: ANA 1:640, anti‑dsDNA positive, C3 0.6 g/L, urine protein‑to‑creatinine ratio 0.35 g/g, serum creatinine 1.2 mg/dL.",
-    "qs": [
-     {
-      "q": "What is the most likely class of lupus nephritis?",
-      "a": "Class III (focal proliferative) or Class V (membranous) is possible; proteinuria 0.35 g/g suggests early proliferative disease, so Class III is most likely."
-     },
-     {
-      "q": "What is the immediate management step?",
-      "a": "Start oral prednisone (moderate dose) and add hydroxychloroquine; arrange renal biopsy if proteinuria rises >0.5 g/g or creatinine worsens."
-     },
-     {
-      "q": "Which monitoring parameters should be checked in the next 3 months?",
-      "a": "Urine protein‑to‑creatinine ratio, serum creatinine, complement C3/C4, anti‑dsDNA titres, blood pressure, and assess for steroid side effects."
-     }
-    ]
-   },
-   {
-    "v": "A 32‑year‑old pregnant woman (20 weeks gestation) with known SLE on hydroxychloroquine presents with unilateral leg swelling, pain, and D‑dimer 1.5 µg/mL (normal <0.5). Anticardiolipin IgG high, lupus anticoagulant positive.",
-    "qs": [
-     {
-      "q": "What is the most appropriate anticoagulation strategy?",
-      "a": "Start prophylactic low‑molecular‑weight heparin and continue low‑dose aspirin; maintain hydroxychloroquine."
-     },
-     {
-      "q": "Which fetal monitoring is indicated?",
-      "a": "Serial ultrasound for growth and Doppler studies; consider obstetric review for pre‑eclampsia."
-     },
-     {
-      "q": "What counseling should be given regarding future pregnancies?",
-      "a": "Emphasize strict control of SLE activity, continuation of hydroxychloroquine, and lifelong anticoagulation in future pregnancies if antiphospholipid antibodies persist."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Stating that weekly monitoring of urine protein, creatinine, complement and anti‑dsDNA is required; routine monitoring is every 3‑6 months unless a flare occurs.",
-   "Claiming hydroxychloroquine lowers antiphospholipid antibody titres; it does not change titres, only may reduce thrombosis risk.",
-   "Avoiding azathioprine in pregnancy because of low TPMT; TPMT testing is for myelosuppression risk, not teratogenicity, and azathioprine is safe.",
-   "Suggesting renal biopsy for any proteinuria >0.5 g/24 h; biopsy is indicated when results will alter management and resources allow.",
-   "Prescribing prophylactic TMP‑SMX for all steroid‑treated SLE patients; it is reserved for high‑dose or prolonged steroid courses.",
-   "Confusing lupus‑related neutropenia threshold with <1.0 ×10⁹/L; the correct cut‑off is <1.5 ×10⁹/L.",
-   "Assuming men can become pregnant; pregnancy‑related recommendations apply only to female patients."
-  ],
-  "exam": [
-   "What type of hypersensitivity reaction underlies immune‑complex deposition in lupus nephritis? — Type III hypersensitivity – circulating immune complexes deposit in glomeruli causing complement activation and inflammation.",
-   "Explain the mechanism described in a patient with SLE, arthralgia and proteinuria who has hypocomplementemia. — Immune‑complex formation consumes complement, leading to low C3/C4; the complexes deposit in renal glomeruli causing proteinuria.",
-   "Which laboratory finding helps differentiate intrinsic AKI from post‑infectious GN or SLE? — Low complement levels (C3 < 0.9 g/L) with positive anti‑dsDNA suggest SLE‑related intrinsic AKI.",
-   "What is the classic age‑gender epidemiology of SLE? — Peak incidence in females aged 15‑45 years; female‑to‑male ratio about 9:1.",
-   "Which autoantibody is most specific for SLE compared with other connective‑tissue diseases? — Anti‑double‑stranded DNA (anti‑dsDNA) is highly specific for SLE.",
-   "A patient with SLE develops DVT and recurrent miscarriage; labs show lupus anticoagulant. What is the paradoxical in‑vivo effect? — Despite prolonging clotting assays in vitro, lupus anticoagulant promotes thrombosis in vivo.",
-   "Which organ system involvement accounts for the greatest morbidity and mortality in SLE? — Renal involvement (lupus nephritis) is the leading cause of morbidity and mortality.",
-   "What is the most common cardiac manifestation in SLE? — Pericarditis, often presenting with chest pain and a friction rub.",
-   "List three key environmental or infectious risk factors for SLE in low‑resource settings. — Ultraviolet light exposure, chronic hepatitis B or C infection, and exposure to silica dust or certain herbal alkaloids.",
-   "Outline the major autoantibody spectrum seen in SLE. — ANA, anti‑dsDNA, anti‑Smith, anti‑Ro/SSA, anti‑La/SSB, antiphospholipid antibodies (lupus anticoagulant, anticardiolipin, anti‑β2‑glycoprotein I).",
-   "What are the principal hematologic manifestations of SLE? — Autoimmune hemolytic anemia, immune thrombocytopenia, leukopenia, and lupus‑related neutropenia (<1.5 ×10⁹/L).",
-   "How would you assess a patient with suspected lupus arthritis at the bedside? — Ask about symmetric joint pain, morning stiffness, swelling; examine small joints for non‑erosive synovitis, tenderness, and limited range; look for deformities (swan‑neck) absent in erosive arthritis.",
-   "When is a renal biopsy indicated in SLE patients with proteinuria? — When proteinuria ≥0.5 g/24 h or rising creatinine suggests lupus nephritis and the result will change management, considering resource availability.",
-   "Why is prophylactic TMP‑SMX not given to every SLE patient on steroids? — It is reserved for high‑dose or prolonged glucocorticoid therapy to prevent Pneumocystis jirovecii pneumonia, not merely low CD4 counts."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-08",
-  "checked": "2026-11-08",
-  "trimmed": 13
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

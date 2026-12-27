@@ -1,622 +1,372 @@
 {
  "medical": true,
- "summary": "Blood transfusion is the process of transferring blood or blood components from one person (donor) into another person's (recipient) bloodstream. It is used to replace blood lost due to surgery or injury, or to treat conditions like severe anaemia or certain blood disorders.",
+ "clinicalScope": "Blood transfusion in children and adults with severe anaemia or sickle‑cell complications in low‑resource hospitals",
+ "title": "Blood Transfusion Essentials",
+ "subject": "Medicine",
+ "summary": "Blood transfusion replaces lost or defective red cells to restore oxygen delivery. In practice it is used for severe anaemia, sickle‑cell crises, and pre‑operative optimisation, following strict safety steps.",
  "aka": [
-  "Transfusion therapy"
+  "Red cell transfusion",
+  "Whole blood transfusion"
+ ],
+ "glance": [
+  {
+   "a": "Goal",
+   "b": "Restore haemoglobin to safe level for tissue oxygenation"
+  },
+  {
+   "a": "Indication",
+   "b": "Hb < 7 g/dL or sickle‑cell crisis with organ threat"
+  },
+  {
+   "a": "Risk",
+   "b": "Allergic, febrile, haemolytic, infection"
+  },
+  {
+   "a": "Key Test",
+   "b": "Cross‑match and blood group compatibility"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Blood transfusion involves administering blood or its components to a recipient to restore blood volume, improve oxygen-carrying capacity, or correct clotting deficiencies. Diagnosis of the need for transfusion is based on clinical signs of anaemia or bleeding and laboratory confirmation of low blood counts or clotting abnormalities.",
+   "h": "What it is and why it is done",
+   "p": "Transfusion is the intravenous infusion of donor red cells or whole blood to treat life‑threatening anaemia or to modify disease physiology. It is a temporising measure until the underlying cause can be addressed.",
    "b": [
-    "Clinical assessment for anaemia, shock, or bleeding.",
-    "Laboratory confirmation of low haemoglobin or platelet counts."
+    "Restores oxygen‑carrying capacity when haemoglobin falls below 7 g/dL in stable patients",
+    "Reduces sickled red cell proportion in acute chest syndrome or stroke risk",
+    "Provides volume support in massive haemorrhage after crystalloid bolus",
+    "Improves tissue perfusion during pre‑operative preparation for high‑risk surgery",
+    "Allows exchange of abnormal cells in sickle‑cell disease to lower HbS below 30 %"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is determined by the degree of blood loss, the patient's haemoglobin level, and the presence of symptoms. For example, severe anaemia requiring transfusion is often defined as a haemoglobin below 7 g/dL, but this threshold can be lower in patients with significant comorbidities or active bleeding.",
+   "h": "Indications",
+   "p": "Transfusion is reserved for situations where the benefit outweighs the risk, guided by haemoglobin level, clinical severity, and disease‑specific thresholds.",
    "b": [
-    "Mild: Haemoglobin 7-10 g/dL, asymptomatic.",
-    "Moderate: Haemoglobin 5-7 g/dL, symptomatic (fatigue, dyspnea).",
-    "Severe: Haemoglobin <5 g/dL or active significant bleeding, signs of hypoperfusion."
+    "Hb < 7 g/dL in steady‑state anaemia without cardiac disease",
+    "Hb < 5 g/dL in children with malaria or severe infection",
+    "Acute splenic sequestration with haemodynamic compromise",
+    "Acute chest syndrome or stroke in sickle‑cell disease, using exchange transfusion",
+    "Pre‑operative optimisation for major surgery when predicted blood loss exceeds 20 % of blood volume"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The need for transfusion arises from acute blood loss (trauma, surgery, gastrointestinal bleeding) or chronic conditions leading to anaemia (nutritional deficiencies, chronic disease, haemolysis, bone marrow failure). In low-resource settings, malaria and parasitic infections can also contribute to anaemia.",
+   "h": "Contraindications and risks to weigh",
+   "p": "Absolute contraindications are rare; most decisions balance potential adverse events against the urgency of correction.",
    "b": [
-    "Acute blood loss (trauma, surgery, GI bleed).",
-    "Chronic anaemia (iron deficiency, B12/folate deficiency).",
-    "Haemolytic anaemia (autoimmune, inherited disorders like sickle cell, thalassaemia).",
-    "Bone marrow failure (aplastic anaemia, leukaemia).",
-    "Infections (malaria, hookworm)."
+    "Known severe IgA deficiency with anti‑IgA antibodies – avoid plasma‑containing components",
+    "Uncorrected severe coagulopathy when volume alone would worsen bleeding",
+    "Patient refusal based on religious belief",
+    "Risk of transfusion‑related acute lung injury outweighs benefit in mild anaemia",
+    "Consider infection risk in settings with limited screening; use screened units"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may present with pallor, fatigue, weakness, shortness of breath, dizziness, or tachycardia. Severe blood loss can lead to hypotension, shock, confusion, and organ dysfunction. Specific conditions like aplastic crisis or splenic sequestration in sickle cell disease have distinct presentations.",
+   "h": "Anatomy you must know first",
+   "p": "Understanding venous anatomy and donor‑recipient compatibility is essential for safe cannulation, blood collection, and recognising transfusion reactions.",
    "b": [
-    "Symptoms of anaemia: fatigue, dyspnea on exertion, pallor.",
-    "Signs of hypovolemia: tachycardia, hypotension, cool extremities.",
-    "Specific presentations: jaundice in haemolysis, bone pain in sickle cell crisis."
+    "Median cubital vein offers superficial access for adult phlebotomy; avoid arterial puncture",
+    "In children, use a 22‑24 G peripheral cannula in the dorsum of the hand or foot",
+    "Upper limb veins drain to the axillary then subclavian vein, joining the brachiocephalic to form the superior vena cava",
+    "Blood group antigens (ABO, Rh) are expressed on red cell membranes; incompatibility causes haemolysis",
+    "Major histocompatibility complex antigens are not relevant for red cell transfusion but matter for platelet or plasma products",
+    "Lymphatic drainage of the arm follows the cephalic and basilic veins to the axillary nodes, explaining local swelling after multiple cannulations"
    ]
   },
   {
-   "h": "Investigations",
-   "t": [
-    {
-     "a": "Complete Blood Count (CBC)",
-     "b": "Assesses haemoglobin, haematocrit, and red blood cell indices to quantify anaemia and guide transfusion decisions. Low haemoglobin below 7 g/dL typically indicates a need for transfusion unless contraindicated."
-    },
-    {
-     "a": "Blood type and crossmatch",
-     "b": "Determines the recipient's blood group (ABO and Rh) and screens for antibodies to ensure compatibility, preventing transfusion reactions. Essential before any transfusion."
-    },
-    {
-     "a": "Coagulation profile (PT/INR, aPTT)",
-     "b": "Evaluates clotting function to identify coagulopathies that may require fresh frozen plasma or other blood products alongside red blood cells."
-    },
-    {
-     "a": "Reticulocyte count",
-     "b": "Indicates the bone marrow's response to anaemia. A low count suggests impaired production, while a high count suggests peripheral destruction or blood loss."
-    }
+   "h": "Preparing the patient and consent",
+   "p": "Explain the purpose, risks and alternatives of transfusion in simple language, then obtain written informed consent. Verify identity and blood group before proceeding.",
+   "b": [
+    "Confirm patient identity using two identifiers and match with blood bank label",
+    "Check that the indicated blood component matches the order (red cells, whole blood, etc.)",
+    "Discuss transfusion reactions, infection risk, and need for monitoring during and after the procedure",
+    "Obtain written consent; for minors obtain guardian signature and document assent when appropriate",
+    "Ensure patient is fasting if general anaesthesia may be required for massive transfusion"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications of transfusion can be severe and include febrile non-haemolytic reactions, allergic reactions, haemolytic transfusion reactions (acute or delayed), transfusion-associated circulatory overload (TACO), transfusion-related acute lung injury (TRALI), and transmission of infectious agents. Volume overload is a significant risk in patients with cardiac or renal compromise.",
+   "h": "Equipment and anaesthesia",
+   "p": "Gather all supplies needed for a safe transfusion and prepare the patient for possible discomfort or reactions.",
    "b": [
-    "Acute haemolytic reaction: fever, chills, back pain, haemoglobinuria.",
-    "Allergic reaction: urticaria, pruritus, bronchospasm, anaphylaxis.",
-    "TACO: dyspnea, hypertension, pulmonary edema.",
-    "Infectious disease transmission (HIV, Hepatitis B/C, malaria).",
-    "Electrolyte imbalance (hyperkalemia from stored blood)."
+    "Two large‑bore intravenous cannulae (14‑16 G) in separate veins for rapid infusion and emergency access",
+    "Blood warmer or fluid‑warming device to prevent hypothermia in massive transfusion",
+    "Infusion set with a 170‑micron filter for red cell components",
+    "Syringe of 0.9 % saline for line flushing and emergency medication administration",
+    "Resuscitation drugs (adrenaline, antihistamine, hydrocortisone) readily available"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause of anaemia or blood loss, and providing supportive care. Transfusion is indicated for severe anaemia (Hb < 7 g/dL) or active bleeding. Blood components (packed red blood cells, platelets, plasma) are used based on specific deficiencies. Careful monitoring for transfusion reactions is crucial.",
+   "h": "Steps in order",
+   "p": "Follow a strict sequence to verify, administer and monitor the transfusion, stopping immediately if any adverse sign appears.",
    "b": [
-    "Treat underlying cause (e.g., iron for deficiency anaemia, antimalarials for malaria).",
-    "Administer packed red blood cells for symptomatic anaemia or significant blood loss.",
-    "Provide platelets for thrombocytopenia with active bleeding.",
-    "Administer fresh frozen plasma for coagulopathy.",
-    "Monitor vital signs and for signs of transfusion reactions."
+    "Perform bedside double‑check: patient name, hospital number, blood group, expiration date, and unit identification with a second qualified staff member",
+    "Prime the infusion set with normal saline, then connect the blood unit ensuring no air bubbles",
+    "Start transfusion at 0.5 mL/kg/min for the first 15 minutes; observe for fever, rash, or respiratory distress",
+    "If no reaction, increase rate to 2–4 mL/kg/hour as tolerated, documenting start and finish times",
+    "Monitor vital signs every 15 minutes for the first hour, then hourly; stop immediately if hypotension, dyspnoea, or chills occur"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up involves monitoring the patient's clinical status and haemoglobin levels to assess the effectiveness of the transfusion and the resolution of the underlying cause. Prevention strategies include screening blood donors for infectious diseases and using appropriate transfusion triggers to avoid unnecessary transfusions.",
+   "h": "Care afterwards",
+   "p": "After completing the transfusion, assess the patient’s response, document the event and arrange follow‑up investigations if needed.",
    "b": [
-    "Monitor haemoglobin levels post-transfusion.",
-    "Assess for resolution of symptoms.",
-    "Ensure adequate iron stores if iron deficiency was the cause.",
-    "Screen blood donors rigorously for infections."
+    "Record the total volume transfused, any reactions, and the final vital signs in the patient chart",
+    "Obtain a post‑transfusion full blood count to confirm haemoglobin rise of at least 1 g/dL",
+    "Provide oral fluids and warm blankets to maintain normothermia",
+    "Educate the patient on delayed reactions such as fever or jaundice occurring up to 24 hours later",
+    "Arrange repeat blood group and antibody screen if the patient will need future transfusions"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that can mimic anaemia or the need for transfusion include dehydration (which can falsely elevate haemoglobin), hypervolemia, and other causes of fatigue or shortness of breath. Non-transfusion related causes of fever or allergic reactions can also be mistaken for transfusion reactions.",
+   "h": "Complications and what to do",
+   "p": "Transfusion can cause acute and delayed problems that require prompt recognition and specific treatment, especially in low‑resource settings.",
    "b": [
-    "Dehydration (falsely elevated Hb).",
-    "Anxiety or deconditioning (causing dyspnea).",
-    "Other causes of fever (infection, inflammatory conditions)."
+    "Acute hemolytic reaction: fever, flank pain, dark urine; stop transfusion, give IV fluids, monitor renal function",
+    "Febrile non‑hemolytic reaction: chills, fever; stop transfusion, give antipyretic, consider pre‑medication for future units",
+    "Allergic reaction: urticaria, itching; stop transfusion, give antihistamine, epinephrine if airway compromise",
+    "Transfusion‑related acute lung injury: sudden dyspnoea, hypoxia, bilateral crackles; stop transfusion, provide oxygen, consider diuretics",
+    "Delayed hemolysis: falling haemoglobin 7‑10 days post‑transfusion; monitor labs, supportive care, avoid repeat incompatible units"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Haemoglobin levels can be misleading in early or chronic blood loss where the body has compensated. A normal haemoglobin in a patient with symptoms of anaemia might indicate a recent haemolytic event or dilution. Conversely, a low haemoglobin might not always require transfusion if the patient is stable and asymptomatic.",
+   "h": "Reading the result",
+   "p": "The blood bank report tells you the compatibility, unit type and any special processing needed before you give the product.",
    "b": [
-    "Normal haemoglobin in acute haemorrhage (due to fluid shifts).",
-    "Low haemoglobin in chronic anaemia may be tolerated.",
-    "False positive crossmatch due to cold agglutinins."
+    "ABO and RhD compatibility must be identical between donor unit and recipient",
+    "Cross‑match result: ‘compatible’ means no agglutination at immediate and anti‑human globulin phases",
+    "Unit type: packed red cells (≈55 % haematocrit), whole blood, or washed cells for IgA‑deficient patients",
+    "Irradiated units prevent graft‑versus‑host disease in immunocompromised recipients",
+    "Leukoreduced units reduce febrile non‑hemolytic reactions and CMV transmission"
+   ]
+  },
+  {
+   "h": "Alternatives",
+   "p": "When blood is unavailable or contraindicated, other strategies can temporarily support oxygen delivery or reduce transfusion need.",
+   "b": [
+    "Intravenous iron sucrose or ferric carboxymaltose for iron‑deficiency anaemia, monitor ferritin and haemoglobin",
+    "Erythropoietin stimulating agents for chronic kidney disease or chemotherapy‑induced anaemia, watch for hypertension",
+    "Volume expanders (crystalloid or colloid) for hypovolaemia when haemoglobin is above 7 g/dL",
+    "Cell salvage during surgery reduces allogeneic exposure, requires functional centrifuge",
+    "Tranexamic acid early in trauma reduces bleeding and transfusion requirement"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect you to demonstrate systematic assessment of a transfusion request, recognition of reactions and appropriate next steps.",
+   "b": [
+    "Confirm patient identity, ABO/Rh, and indication before any blood is taken",
+    "State the three main indications: severe anaemia (<7 g/dL), acute splenic sequestration, and exchange for stroke/ACS",
+    "Describe pre‑transfusion checks: two‑person verification, bedside label matching, and vital signs baseline",
+    "Explain immediate management of a suspected acute reaction: stop, maintain IV, notify blood bank, document",
+    "Outline post‑transfusion monitoring: vitals every 15 min for first hour, then hourly for 2 hours"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Signs of severe allergic reaction (difficulty breathing, swelling of face/throat).",
-  "Signs of acute haemolytic reaction (sudden fever, chills, back pain, dark urine).",
-  "Signs of circulatory overload (severe shortness of breath, chest pain, rapid pulse)."
+  "Uncontrolled bleeding despite two large‑bore IVs and crystalloid bolus",
+  "Hemoglobin falling below 5 g/dL with signs of shock",
+  "Severe chest pain or respiratory distress suggestive of acute chest syndrome"
  ],
  "faq": [
   {
-   "q": "What is the main goal of blood transfusion?",
-   "a": "To restore oxygen-carrying capacity, blood volume, or clotting factors when the body cannot produce enough or has lost them."
+   "q": "When is simple red cell transfusion indicated in sickle cell disease?",
+   "a": "For severe anaemia (Hb < 7 g/dL), aplastic crisis, or splenic sequestration with haemodynamic compromise."
   },
   {
-   "q": "How is blood compatibility ensured?",
-   "a": "Through blood typing (ABO and Rh) and crossmatching, which mixes donor red cells with recipient serum to detect antibodies."
+   "q": "What is the goal of exchange transfusion in acute stroke?",
+   "a": "To reduce HbS fraction to less than 30 % rapidly, limiting further sickling injury."
   },
   {
-   "q": "What are the risks of blood transfusion?",
-   "a": "Risks include allergic reactions, febrile reactions, haemolytic reactions, fluid overload, and transmission of infections, though these are rare with modern screening."
+   "q": "How does a chronic transfusion programme prevent stroke?",
+   "a": "Regular transfusions keep HbS < 30 % and are guided by transcranial Doppler velocities."
   }
  ],
  "exam": [
-  "A patient presents with severe anaemia (Hb 5 g/dL) and is hypotensive. What are your immediate management steps, including the role of blood transfusion?",
-  "Describe the potential complications of blood transfusion and how you would monitor for them.",
-  "When would you consider transfusing a patient with a haemoglobin of 8 g/dL?"
+  "What is the first step in managing a child with acute chest syndrome? — Give oxygen, start broad‑spectrum antibiotics, and arrange urgent exchange transfusion if hypoxia persists.",
+  "How do you differentiate splenic sequestration from simple anaemia? — Rapid splenomegaly, falling Hb, and rising reticulocyte count indicate sequestration.",
+  "Why is exchange transfusion preferred over simple transfusion for stroke? — It rapidly lowers HbS < 30 % while avoiding volume overload.",
+  "When should tranexamic acid be given in massive haemorrhage? — Within three hours of bleeding onset, after crystalloid resuscitation.",
+  "What monitoring is required during a transfusion? — Vital signs every 15 min, observe for fever, chills, urticaria, and urine output.",
+  "Why avoid transfusing a patient with a positive direct Coombs test without cross‑match? — Risk of hemolytic transfusion reaction; compatible blood is essential.",
+  "What is the target haemoglobin after simple transfusion for severe anaemia? — Raise Hb to approximately 9–10 g/dL, avoiding hyperviscosity.",
+  "How is a chronic transfusion programme initiated? — Baseline HbS level, transcranial Doppler screening, then regular simple transfusions to keep HbS < 30 %.",
+  "What are the signs of a transfusion reaction? — Fever, chills, hypotension, dyspnoea, flank pain, or hemoglobinuria.",
+  "Why is warmed crystalloid given before blood in shock? — Prevents hypothermia and improves circulating volume while awaiting blood."
+ ],
+ "mcqs": [
+  {
+   "q": "A 7‑year‑old child with sickle cell disease presents with acute chest syndrome. Which transfusion strategy best reduces mortality in this setting?",
+   "o": [
+    "Simple packed red cell transfusion to raise haemoglobin to 10 g/dL",
+    "Exchange transfusion aiming to lower HbS to <30 %",
+    "Platelet transfusion only",
+    "Whole blood transfusion",
+    "No transfusion, give antibiotics alone"
+   ],
+   "a": 1,
+   "e": "Exchange transfusion rapidly reduces HbS proportion and improves oxygenation, proven to lower mortality in acute chest syndrome. Simple transfusion raises Hb but does not lower HbS enough. Platelets are not indicated. Whole blood is not preferred. Antibiotics alone do not address the sickled red cells."
+  },
+  {
+   "q": "A child with sickle cell disease develops splenic sequestration and is hypotensive. Which laboratory threshold confirms the need for urgent transfusion?",
+   "o": [
+    "Haemoglobin 8 g/dL",
+    "Haemoglobin 7 g/dL",
+    "Haemoglobin 6 g/dL",
+    "Haemoglobin 5 g/dL",
+    "Haemoglobin 4 g/dL"
+   ],
+   "a": 3,
+   "e": "Splenic sequestration with haemodynamic compromise requires transfusion when haemoglobin falls to 5 g/dL or lower. Higher values may be tolerated if stable. The 5 g/dL cut‑off is the guideline threshold."
+  },
+  {
+   "q": "A patient undergoing elective caesarean section in a district hospital has a pre‑operative haemoglobin of 6 g/dL. Which transfusion approach is recommended?",
+   "o": [
+    "Pre‑operative simple transfusion to reach 10 g/dL",
+    "Pre‑operative exchange transfusion to HbS <30 %",
+    "No transfusion, give iron supplements",
+    "Intra‑operative massive transfusion protocol",
+    "Post‑operative transfusion only if bleeding occurs"
+   ],
+   "a": 0,
+   "e": "In low‑resource settings, simple transfusion to raise haemoglobin to around 10 g/dL before surgery is standard. Exchange transfusion is reserved for stroke or ACS, not routine obstetric surgery. Iron alone is too slow. Massive protocol is for massive bleeding, not prophylaxis. Waiting until postoperative bleeding occurs risks maternal hypoxia."
+  },
+  {
+   "q": "During a sickle cell crisis, a patient receives a simple transfusion. Which laboratory result best indicates that the transfusion was effective?",
+   "o": [
+    "HbS fraction reduced to 45 %",
+    "Haemoglobin increased by 2 g/dL",
+    "Platelet count unchanged",
+    "Serum bilirubin decreased",
+    "Reticulocyte count fell to zero"
+   ],
+   "a": 1,
+   "e": "Simple transfusion primarily raises haemoglobin concentration; an increase of about 2 g/dL reflects effective red cell replacement. HbS fraction changes minimally with simple transfusion. Platelets and bilirubin are unrelated. Reticulocyte count may stay elevated."
+  },
+  {
+   "q": "A 3‑year‑old with sickle cell disease presents with fever and a haemoglobin of 6 g/dL. Which adjunctive therapy should be given while arranging blood?",
+   "o": [
+    "IV 10 % dextrose",
+    "Magnesium sulphate",
+    "Tranexamic acid",
+    "Paracetamol and tepid sponging",
+    "Diazepam"
+   ],
+   "a": 3,
+   "e": "Fever in sickle cell disease is managed with paracetamol and tepid sponging while blood is prepared. Dextrose treats hypoglycaemia, not fever. Magnesium sulphate is for eclampsia. Tranexamic acid is for haemorrhage. Diazepam is for seizures."
+  },
+  {
+   "q": "A 7‑year‑old child with sickle cell disease presents with acute chest syndrome, SpO2 88% on room air, and Hb 9 g/dL. Which is the most appropriate transfusion strategy?",
+   "o": [
+    "Simple top‑up transfusion to raise Hb to 10 g/dL",
+    "Exchange transfusion aiming HbS <30%",
+    "Platelet transfusion",
+    "Whole blood transfusion",
+    "No transfusion, start antibiotics only"
+   ],
+   "a": 1,
+   "e": "Exchange transfusion rapidly lowers HbS and improves oxygenation, indicated for severe ACS. Simple top‑up does not reduce HbS proportion. Platelets are not indicated. Whole blood is not preferred. Antibiotics alone do not address sickling."
+  },
+  {
+   "q": "A 3‑year‑old with aplastic crisis secondary to parvovirus B19 has Hb 5 g/dL. Which threshold justifies transfusion in this setting?",
+   "o": [
+    "Hb ≤6 g/dL with stable vitals",
+    "Hb ≤7 g/dL regardless of symptoms",
+    "Hb ≤8 g/dL if tachycardic",
+    "Hb ≤5 g/dL only if hypotensive",
+    "Hb ≤9 g/dL in any child"
+   ],
+   "a": 1,
+   "e": "Guidelines recommend transfusion when Hb falls below 7 g/dL in children with sickle cell disease, regardless of symptoms. Lower thresholds risk organ ischemia. Higher thresholds are not required."
+  },
+  {
+   "q": "During a simple transfusion, a nurse notices the patient developing fever and chills after 15 minutes. What is the most likely cause?",
+   "o": [
+    "Acute hemolytic reaction due to ABO incompatibility",
+    "Febrile non‑hemolytic reaction",
+    "Transfusion‑related acute lung injury",
+    "Bacterial contamination of the unit",
+    "Allergic urticaria"
+   ],
+   "a": 1,
+   "e": "Fever and chills without respiratory distress or hemoglobinuria suggest a febrile non‑hemolytic reaction, common in repeat transfusions. Acute hemolysis presents with pain, dark urine, hypotension. TRALI shows respiratory failure. Bacterial contamination causes rigors and shock. Allergic reaction causes rash, itching."
+  },
+  {
+   "q": "A pregnant woman at 32 weeks with sickle cell disease requires a transfusion before cesarean section. Which blood product is preferred?",
+   "o": [
+    "Whole blood",
+    "Leukoreduced packed red cells",
+    "Fresh frozen plasma",
+    "Platelet concentrate",
+    "Cryoprecipitate"
+   ],
+   "a": 1,
+   "e": "Leukoreduced packed red cells reduce alloimmunisation risk and provide needed oxygen‑carrying capacity. Whole blood is unnecessary and increases volume. Plasma and platelets are not indicated for anemia. Cryoprecipitate is for fibrinogen deficiency."
+  },
+  {
+   "q": "In a rural hospital, a child with severe anemia receives a top‑up transfusion of 10 mL/kg packed cells. Which monitoring step is essential during the first 30 minutes?",
+   "o": [
+    "Check serum potassium every 5 minutes",
+    "Measure blood pressure every 15 minutes",
+    "Assess for signs of fluid overload and monitor vitals continuously",
+    "Obtain repeat hemoglobin at 10 minutes",
+    "Administer calcium gluconate prophylactically"
+   ],
+   "a": 2,
+   "e": "Continuous vital monitoring and observation for fluid overload are critical during rapid transfusion. Electrolytes and repeat Hb are not needed immediately. Calcium is not routinely required."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the three main categories of blood transfusion used in sickle cell disease and give one indication for each.",
+   "marks": 5,
+   "answer": "Simple transfusion – severe anaemia or aplastic crisis; Exchange transfusion – acute stroke or severe acute chest syndrome; Chronic transfusion programme – primary stroke prevention guided by transcranial Doppler."
+  },
+  {
+   "q": "What haemoglobin level triggers a blood transfusion in a child with sickle cell disease in a low‑resource setting?",
+   "marks": 5,
+   "answer": "A haemoglobin level below 7 g/dL, provided the child is clinically stable and no contraindications exist."
+  },
+  {
+   "q": "Describe the immediate steps to control haemorrhage and prepare for transfusion in a patient with massive obstetric bleeding.",
+   "marks": 5,
+   "answer": "Insert two large‑bore cannulae, obtain blood for grouping and cross‑match, give a warmed crystalloid bolus of 1–2 L (Ringer's lactate or saline), start tranexamic acid within 3 hours, and arrange early compatible blood transfusion."
+  },
+  {
+   "q": "Identify two common adverse reactions to blood transfusion and a brief management for each.",
+   "marks": 5,
+   "answer": "Febrile non‑haemolytic reaction – give antipyretic (paracetamol) and continue monitoring; Acute haemolytic reaction – stop transfusion, maintain IV access, give fluids, and notify senior staff for further management."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the role of blood transfusion in the management of sickle cell disease, covering indications, mechanisms, investigations, practical management and potential complications.",
+   "marks": 20,
+   "answer": "**Indications (5 marks)** Severe anaemia (Hb < 7 g/dL), aplastic crisis, acute splenic sequestration with haemodynamic compromise, acute stroke, severe or progressive acute chest syndrome, pre‑operative optimisation, and primary stroke prevention using a chronic transfusion programme guided by transcranial Doppler velocities. **Mechanism (4 marks)** Transfusion raises the proportion of normal adult haemoglobin (HbA) and reduces sickle haemoglobin (HbS), improving oxygen‑carrying capacity, decreasing blood viscosity, and limiting vaso‑occlusion. Exchange transfusion replaces a larger volume of HbS with donor red cells, aiming for HbS < 30 %. **Investigations (3 marks)** Baseline full blood count, haemoglobin electrophoresis or point‑of‑care HbS quantification, blood grouping and cross‑match, renal and liver function tests, and transcranial Doppler for children considered for chronic transfusion. **Practical Management (5 marks)** Obtain two large‑bore IV lines, warm all fluids, give a crystalloid bolus if hypovolaemic, then transfuse compatible packed red cells (simple) or set up an apheresis circuit (exchange). Monitor vitals, urine output, and for signs of reaction every 15 minutes during the first hour. Document transfusion volume, start and end times, and post‑transfusion haemoglobin. **Complications (3 marks)** Febrile non‑haemolytic reactions, acute haemolytic reactions, transfusion‑related acute lung injury, allo‑immunisation, iron overload (especially with chronic programmes), and volume overload. Management includes antipyretics, stopping the transfusion, supportive care, iron chelation for overload, and careful matching to reduce allo‑immunisation."
+  },
+  {
+   "q": "Discuss the essential components of emergency obstetric care (EmOC) related to blood transfusion, including preparation, delivery, and post‑delivery considerations in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "**Preparation (5 marks)** Maintain an on‑site blood bank or reliable donor network, ensure availability of O‑negative or low‑titer group‑specific blood, and keep warmed crystalloid solutions. Train staff in rapid blood grouping, cross‑match, and emergency release protocols. **Delivery (7 marks)** For massive obstetric haemorrhage, insert two large‑bore cannulae, draw blood for full panel, give a warmed crystalloid bolus of 1–2 L (Ringer's lactate or saline), administer tranexamic acid within 3 hours, and start compatible blood transfusion promptly. If haemodynamic instability persists, consider massive transfusion protocol with balanced red cells, plasma, and platelets where available. Perform the caesarean section or surgical intervention while maintaining uterine tone with uterotonics. **Post‑delivery (5 marks)** Monitor vital signs, urine output, and haemoglobin every 6 hours for 24 hours. Treat fever with paracetamol and tepid sponging, manage hypoglycaemia with IV 10 % dextrose, and give magnesium sulphate or diazepam if seizures occur and eclampsia cannot be excluded. Arrange follow‑up for iron supplementation and counselling on future pregnancy planning. **Challenges and Solutions (3 marks)** Limited blood supply – develop community donor registries and use low‑volume whole‑blood units. Lack of laboratory capacity – employ point‑of‑care haemoglobin devices and rapid cross‑match kits. Ensure staff competence through regular drills and protocol checklists."
+  }
  ],
  "related": [
-  "Anaemia",
-  "Haemolytic Disease of the Newborn",
-  "Sickle Cell Disease",
-  "Thalassaemia",
-  "Haemorrhage",
-  "Shock",
-  "Blood Components",
-  "Blood Typing and Crossmatching"
+  "Acute chest syndrome",
+  "Sickle cell disease – aplastic crisis",
+  "Splenic sequestration crisis",
+  "Transcranial Doppler screening",
+  "Exchange transfusion technique",
+  "Blood bank cross‑matching",
+  "Management of massive obstetric haemorrhage"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic exam to identify anaemia, hypovolaemia or bleeding, and to rule out other causes of low haemoglobin.",
-    "b": [
-     "History: onset, duration, bleeding history (gastrointestinal, genitourinary, trauma), symptoms (fatigue, dyspnea, dizziness), medication and herbal use, infections, pregnancy, chronic disease, transfusion history",
-     "Examination: inspect for pallor, jaundice, petechiae; auscultate heart for tachycardia, murmurs; palpate abdomen for organomegaly; check capillary refill, skin temperature; assess for orthostatic hypotension; evaluate for signs of shock (cool extremities, weak pulses)"
-    ],
-    "t": [
-     {
-      "a": "Peripheral pulse",
-      "b": "Rate >100/min suggests anaemia or hypovolaemia; weak pulse indicates shock"
-     },
-     {
-      "a": "Capillary refill",
-      "b": ">2 s indicates poor perfusion"
-     },
-     {
-      "a": "Orthostatic BP",
-      "b": "Drop >20 mmHg systolic or >10 mmHg diastolic indicates volume loss"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a tiered approach: basic labs first, then targeted tests; interpret indices and thresholds to guide transfusion decisions.",
-    "b": [
-     "CBC with indices: Hb, Hct, MCV, MCHC, RDW",
-     "Reticulocyte count: ↑ indicates haemolysis or bleeding; ↓ suggests marrow failure",
-     "Peripheral smear: morphology, schistocytes, spherocytes",
-     "Coagulation profile: PT/INR, aPTT, fibrinogen",
-     "Serum electrolytes, BUN/Cr, LFTs",
-     "Serum ferritin, transferrin saturation",
-     "Haptoglobin, LDH, indirect bilirubin"
-    ],
-    "t": [
-     {
-      "a": "Hb",
-      "b": "Primary trigger for transfusion; <7 g/dL in stable adults, <8 g/dL if symptomatic or cardiovascular disease"
-     },
-     {
-      "a": "MCV",
-      "b": "<80 fL microcytic (iron deficiency), 80-100 normocytic, >100 macrocytic (folate/B12)"
-     },
-     {
-      "a": "RDW",
-      "b": "↑ indicates anisocytosis, common in iron deficiency or mixed anaemia"
-     },
-     {
-      "a": "Retic count",
-      "b": ">2.5% suggests haemolysis or bleeding; <1% suggests marrow suppression"
-     },
-     {
-      "a": "Coagulation",
-      "b": "INR >2.0-2.5 with bleeding warrants plasma"
-     },
-     {
-      "a": "Ferritin",
-      "b": "<30 ng/mL indicates iron deficiency; >1000 ng/mL suggests overload"
-     },
-     {
-      "a": "Transferrin saturation",
-      "b": "<15% indicates iron deficiency; >50% suggests overload"
-     },
-     {
-      "a": "Haptoglobin",
-      "b": "↓ indicates haemolysis"
-     },
-     {
-      "a": "LDH",
-      "b": "↑ indicates haemolysis or tissue injury"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classify anaemia by severity and underlying cause to decide transfusion urgency.",
-    "b": [
-     "Severity: Mild Hb 7-10 g/dL, asymptomatic; Moderate Hb 5-7 g/dL, symptomatic; Severe Hb <5 g/dL or active bleeding, signs of hypoperfusion"
-    ],
-    "t": [
-     {
-      "a": "Transfusion trigger",
-      "b": "Stable adult: Hb <7 g/dL; symptomatic or cardiovascular disease: Hb <8 g/dL; pregnancy: Hb <7 g/dL (or <8 g/dL third trimester with symptoms)"
-     }
-    ]
-   },
-   {
-    "h": "Look‑like conditions",
-    "p": "Differentiate anaemia from other causes of pallor or low Hb.",
-    "t": [
-     {
-      "a": "Thalassaemia",
-      "b": "Microcytic anaemia with normal iron studies, target cells on smear"
-     },
-     {
-      "a": "Sickle cell crisis",
-      "b": "Painful vaso‑occlusive episodes, sickled cells on smear, normal iron studies"
-     },
-     {
-      "a": "Hypothyroidism",
-      "b": "Normocytic anaemia, low TSH, normal iron studies"
-     },
-     {
-      "a": "Vitamin B12 deficiency",
-      "b": "Macrocytic anaemia, high methylmalonic acid, low B12"
-     },
-     {
-      "a": "Chronic kidney disease",
-      "b": "Normocytic anaemia, low EPO, normal iron studies"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Follow a clear ladder from immediate stabilization to definitive therapy, monitoring, and escalation. Use evidence‑based triggers and avoid unnecessary interventions.",
-    "b": [
-     "2. Confirm type and crossmatch; use O‑negative for emergencies if typing delayed.",
-     "3. Start transfusion with low‑volume, low‑potassium PRBC; avoid plasma unless indicated for coagulopathy (INR >2.5 with active bleeding).",
-     "4. Monitor vitals every 5–10 min first 30 min, then hourly; watch for fever, chills, hypotension, dyspnea, rash.",
-     "5. Check CBC, electrolytes, renal function 12–24 h post‑transfusion or sooner if clinical change.",
-     "6. If febrile non‑hemolytic reaction: stop infusion, give antihistamine and antipyretic; if hemolytic: stop, give fluids, alkalinize urine, consider dialysis.",
-     "7. Escalate to ICU if respiratory distress, shock, or transfusion‑related acute lung injury develops; refer to specialist if underlying disease (e.g., thalassemia) requires chronic transfusion plan."
-    ],
-    "t": [
-     {
-      "a": "Airway",
-      "b": "Ensure patency; intubate if respiratory failure."
-     },
-     {
-      "a": "Breathing",
-      "b": "Assess oxygenation; give supplemental O₂ if SpO₂ <94%."
-     },
-     {
-      "a": "Circulation",
-      "b": "Check pulse, BP, capillary refill; treat hypotension with fluids or vasopressors."
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognise key adverse effects of transfusion and related drugs, and intervene promptly.",
-    "b": [
-     "Antihistamines (diphenhydramine) for mild allergic reactions; avoid if patient has severe bronchospasm.",
-     "Corticosteroids for severe allergic or anaphylactic reactions; monitor blood glucose.",
-     "Antipyretics (acetaminophen) for febrile reactions; avoid NSAIDs if renal impairment.",
-     "IV fluids (normal saline) for hemolysis or hyperkalemia; avoid large volumes if cardiac failure.",
-     "Platelet transfusion triggers: count <20,000/µL with bleeding or <50,000/µL before invasive procedure; avoid if platelet function defect suspected."
-    ],
-    "t": [
-     {
-      "a": "Febrile non‑hemolytic reaction",
-      "b": "Stop transfusion, give antipyretic, monitor temperature."
-     },
-     {
-      "a": "Hemolytic reaction",
-      "b": "Stop transfusion, give IV fluids, alkalinize urine, consider dialysis."
-     },
-     {
-      "a": "Allergic reaction",
-      "b": "Give antihistamine; if severe, stop and give steroids."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Identify early signs of serious complications and know when to intervene or refer.",
-    "b": [
-     "TACO: sudden dyspnea, hypertension, pulmonary edema; treat with diuretics, stop infusion, consider ICU.",
-     "TRALI: acute hypoxemia, bilateral infiltrates within 6 h; stop infusion, give oxygen, consider steroids.",
-     "Severe hyperkalemia: peaked T waves, arrhythmia; treat with calcium, insulin/glucose, bicarbonate, dialysis if needed.",
-     "Severe hemolysis: hemoglobinuria, AKI; urgent nephrology consult.",
-     "Infection transmission: monitor for fever, rash, hepatitis serology if high risk; refer to infectious disease."
-    ],
-    "t": [
-     {
-      "a": "TACO",
-      "b": "Stop transfusion, give diuretics, monitor vitals."
-     },
-     {
-      "a": "TRALI",
-      "b": "Supportive care, oxygen, consider steroids, notify blood bank."
-     },
-     {
-      "a": "Hyperkalemia",
-      "b": "Treat immediately, monitor ECG, consider dialysis."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Adjust assessment and management when comorbidities or local factors alter presentation or treatment options.",
-    "b": [
-     "HIV: higher risk of transfusion‑transmitted infections; use screened blood, monitor CD4, consider prophylaxis.",
-     "TB: anemia may be multifactorial; treat underlying disease, avoid high‑dose steroids unless indicated.",
-     "Malnutrition: low albumin affects volume status; monitor fluid shifts closely.",
-     "Pregnancy: transfuse only if Hb <7 g/dL symptomatic or <8 g/dL third trimester; use low‑potassium, low‑volume products.",
-     "Diabetes: monitor glucose; avoid high‑glucose solutions.",
-     "Herbal remedies: some may increase bleeding risk; ask about use and consider platelet function tests.",
-     "Alcohol: coagulopathy; check INR, transfuse plasma if INR >2.5 with bleeding.",
-     "Kidney failure: avoid hyperkalemic blood, monitor electrolytes closely.",
-     "Liver failure: consider plasma if INR >2.5; avoid plasma if volume overload risk.",
-     "Age extremes: infants need smaller volumes, elderly need careful monitoring for cardiac strain."
-    ],
-    "t": [
-     {
-      "a": "HIV",
-      "b": "Use screened blood, monitor for opportunistic infections."
-     },
-     {
-      "a": "Pregnancy",
-      "b": "Restrict transfusion thresholds, use low‑potassium products."
-     },
-     {
-      "a": "Kidney failure",
-      "b": "Avoid hyperkalemic products, monitor electrolytes."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor transfusion strategy to children, pregnancy, elderly, HIV, and low‑resource settings.",
-    "b": [
-     "Children: use weight‑based volume (10–15 mL/kg), monitor for volume overload, avoid high‑potassium products.",
-     "Pregnancy: use low‑volume, low‑potassium PRBC; monitor fetal heart rate if possible.",
-     "Elderly: lower transfusion threshold (Hb <7 g/dL) unless symptomatic; monitor for cardiac strain.",
-     "HIV: use pathogen‑reduced blood if available; monitor for opportunistic infections.",
-     "Low‑resource settings: rely on clinical assessment, use O‑negative if typing unavailable, prioritize plasma for severe coagulopathy, use simple bedside tests (e.g., capillary Hb)."
-    ],
-    "t": [
-     {
-      "a": "Children",
-      "b": "Weight‑based dosing, monitor for overload."
-     },
-     {
-      "a": "Pregnancy",
-      "b": "Low‑volume PRBC, fetal monitoring."
-     },
-     {
-      "a": "Low‑resource",
-      "b": "Clinical assessment, O‑negative, simple labs."
-     }
-    ]
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside, investigations, management, complications and special populations.",
-    "b": [
-     "1. A 45‑year‑old woman with Hb 5 g/dL and hypotension: first step in management?",
-     "2. What bedside sign indicates pulmonary edema during transfusion?",
-     "3. Which laboratory value would prompt you to stop a transfusion immediately?",
-     "4. How would you manage a patient with a known IgA deficiency receiving a transfusion?",
-     "5. In a child weighing 20 kg, how much PRBC should be given if transfusion is indicated?",
-     "6. What is the threshold Hb for transfusion in a stable adult with cardiovascular disease?",
-     "7. Which sign on chest X‑ray suggests TRALI?",
-     "8. How does chronic kidney disease alter the transfusion trigger?",
-     "9. What monitoring is essential in the first 24 h after transfusion?",
-     "10. In a low‑resource setting, what is the safest blood type to use if typing is unavailable?"
-    ]
-   }
-  ],
-  "facts": [
-   "Hb <7 g/dL in stable adults is transfusion trigger",
-   "Hb <8 g/dL in symptomatic or cardiovascular disease",
-   "Hb <7 g/dL in critical care or active bleeding",
-   "Hb <7 g/dL in pregnancy if symptomatic, <8 g/dL third trimester/postpartum with symptoms",
-   "Plasma considered if INR >2.0–2.5 with active bleeding in liver dysfunction",
-   "Irradiated cellular components for all stem‑cell transplant recipients",
-   "Check CBC, electrolytes, renal function every 12–24 h or as clinically indicated",
-   "Use low‑volume, low‑potassium products in pregnancy",
-   "Avoid plasma products if IgA deficiency suspected; use washed red cells for recurrent severe allergic reactions",
-   "Use washed red cells for patients with severe allergic reactions not responsive to antihistamines"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the transfusion trigger for a stable adult with no comorbidities?",
-    "a": "Hb <7 g/dL",
-    "hot": true
-   },
-   {
-    "q": "A 32‑year‑old woman in labour has Hb 6.5 g/dL and is symptomatic. What is the indication for transfusion?",
-    "a": "Hb <7 g/dL in pregnancy if symptomatic; transfuse",
-    "hot": true
-   },
-   {
-    "q": "A patient develops sudden dyspnea and pulmonary infiltrates 2 h after transfusion. What is the most likely diagnosis?",
-    "a": "Transfusion‑associated circulatory overload (TACO)",
-    "hot": true
-   },
-   {
-    "q": "Why is plasma avoided in patients with IgA deficiency?",
-    "a": "Risk of anaphylaxis due to anti‑IgA antibodies"
-   },
-   {
-    "q": "What is the correct interpretation of a fever and back pain after transfusion?",
-    "a": "Acute haemolytic transfusion reaction; check urine for haemoglobinuria"
-   },
-   {
-    "q": "When should you crossmatch blood?",
-    "a": "Before transfusion to ensure ABO and Rh compatibility"
-   },
-   {
-    "q": "A patient with type A blood receives type B blood. What happens?",
-    "a": "Acute haemolytic reaction due to anti‑B antibodies; can cause fever, hypotension, renal failure"
-   },
-   {
-    "q": "What monitoring is required during a transfusion?",
-    "a": "Vital signs every 15 min first hour, then hourly; look for fever, rash, hypotension, respiratory distress"
-   },
-   {
-    "q": "Why are washed red cells used in severe allergic reactions?",
-    "a": "They remove plasma proteins that trigger IgE‑mediated reactions"
-   },
-   {
-    "q": "What is the threshold for transfusing a CKD patient undergoing elective surgery?",
-    "a": "Hb <8 g/dL if symptomatic or undergoing major surgery"
-   },
-   {
-    "q": "A patient with severe iron overload from transfusions needs liver biopsy. What stain confirms iron deposition?",
-    "a": "Prussian blue stain shows iron in hepatocytes and Kupffer cells",
-    "past": true
-   },
-   {
-    "q": "What is the main complication of transfusing stored blood?",
-    "a": "Hyperkalaemia due to potassium leakage from red cells"
-   },
-   {
-    "q": "Why is it important to check INR before giving plasma in liver disease?",
-    "a": "To avoid unnecessary transfusion and assess bleeding risk; give plasma if INR >2.0–2.5 with active bleeding"
-   },
-   {
-    "q": "What is the first step in managing a patient with suspected transfusion‑related acute lung injury (TRALI)?",
-    "a": "Stop transfusion, give oxygen, consider diuretics, monitor for ARDS"
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old male with Hb 5.8 g/dL and chest pain is admitted. Which transfusion trigger applies?",
-    "o": [
-     "Hb <7 g/dL",
-     "Hb <8 g/dL",
-     "Hb <6 g/dL",
-     "Hb <9 g/dL"
-    ],
-    "a": 0,
-    "e": "Stable adult with no comorbidity"
-   },
-   {
-    "q": "Which of the following is a contraindication for blood transfusion?",
-    "o": [
-     "Severe IgA deficiency",
-     "Pregnancy with Hb 7.5 g/dL",
-     "Active bleeding",
-     "All of the above"
-    ],
-    "a": 3,
-    "e": "All listed are contraindications"
-   },
-   {
-    "q": "A patient develops flushing and hypotension immediately after transfusion but remains afebrile. What is the likely cause?",
-    "o": [
-     "Acute haemolytic reaction",
-     "Allergic reaction",
-     "TACO",
-     "TRALI"
-    ],
-    "a": 1,
-    "e": "Allergic reaction presents with flushing, hypotension, no fever"
-   },
-   {
-    "q": "Which component should be irradiated for a stem‑cell transplant recipient?",
-    "o": [
-     "Packed red cells",
-     "Platelets",
-     "Granulocytes",
-     "All cellular components"
-    ],
-    "a": 3,
-    "e": "All cellular components must be irradiated"
-   },
-   {
-    "q": "In a patient with type O negative blood, which plasma component is safest?",
-    "o": [
-     "Fresh frozen plasma",
-     "Cryoprecipitate",
-     "Whole blood",
-     "None of the above"
-    ],
-    "a": 0,
-    "e": "FFP is safest as it contains all coagulation factors"
-   },
-   {
-    "q": "What is the recommended monitoring interval for CBC after a transfusion in a stable patient?",
-    "o": [
-     "Every 4 h",
-     "Every 8 h",
-     "Every 12–24 h",
-     "Daily"
-    ],
-    "a": 2,
-    "e": "12–24 h is adequate for routine monitoring"
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old woman presents with dizziness, pallor, and tachycardia. Hb is 5.2 g/dL. She is in labour. She has no known chronic disease.",
-    "qs": [
-     {
-      "q": "Which product is preferred in pregnancy?",
-      "a": "Low‑volume, low‑potassium packed red cells"
-     },
-     {
-      "q": "When should you consider plasma?",
-      "a": "If INR >2.0–2.5 and active bleeding"
-     }
-    ]
-   },
-   {
-    "v": "A 60‑year‑old man with known hepatitis C and cirrhosis presents with melena. Hb is 6.0 g/dL, INR 2.8. He is hypotensive.",
-    "qs": [
-     {
-      "q": "What is the transfusion trigger?",
-      "a": "Hb <7 g/dL in stable adults; consider plasma due to INR >2.5"
-     },
-     {
-      "q": "Which component should be irradiated?",
-      "a": "None, as he is not a stem‑cell transplant recipient"
-     },
-     {
-      "q": "What monitoring is required during transfusion?",
-      "a": "Vitals every 15 min first hour, then hourly; watch for signs of TACO or TRALI"
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all transfusions need plasma",
-   "Using plasma in IgA deficiency without checking IgA levels",
-   "Transfusing packed cells without checking potassium in pregnancy",
-   "Over‑monitoring CBC every 4 h",
-   "Ignoring INR threshold for plasma in liver disease",
-   "Not using washed red cells in severe allergic reactions",
-   "Transfusing type B blood to type A patient",
-   "Using stored blood without considering hyperkalaemia risk"
-  ],
-  "exam": [
-   "What is the transfusion trigger for a stable adult with no comorbidities? — Hb <7 g/dL",
-   "A 32‑year‑old woman in labour has Hb 6.5 g/dL and is symptomatic. What is the indication for transfusion? — Hb <7 g/dL in pregnancy if symptomatic; transfuse",
-   "A patient develops sudden dyspnea and pulmonary infiltrates 2 h after transfusion. What is the most likely diagnosis? — Transfusion‑associated circulatory overload (TACO)",
-   "Why is plasma avoided in patients with IgA deficiency? — Risk of anaphylaxis due to anti‑IgA antibodies",
-   "What is the correct interpretation of a fever and back pain after transfusion? — Acute haemolytic transfusion reaction; check urine for haemoglobinuria",
-   "When should you crossmatch blood? — Before transfusion to ensure ABO and Rh compatibility",
-   "A patient with type A blood receives type B blood. What happens? — Acute haemolytic reaction due to anti‑B antibodies; can cause fever, hypotension, renal failure",
-   "What monitoring is required during a transfusion? — Vital signs every 15 min first hour, then hourly; look for fever, rash, hypotension, respiratory distress",
-   "Why are washed red cells used in severe allergic reactions? — They remove plasma proteins that trigger IgE‑mediated reactions",
-   "What is the threshold for transfusing a CKD patient undergoing elective surgery? — Hb <8 g/dL if symptomatic or undergoing major surgery",
-   "A patient with severe iron overload from transfusions needs liver biopsy. What stain confirms iron deposition? — Prussian blue stain shows iron in hepatocytes and Kupffer cells",
-   "What is the main complication of transfusing stored blood? — Hyperkalaemia due to potassium leakage from red cells",
-   "Why is it important to check INR before giving plasma in liver disease? — To avoid unnecessary transfusion and assess bleeding risk; give plasma if INR >2.0–2.5 with active bleeding",
-   "What is the first step in managing a patient with suspected transfusion‑related acute lung injury (TRALI)? — Stop transfusion, give oxygen, consider diuretics, monitor for ARDS"
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-10-30",
-  "checked": "2026-10-30"
- }
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

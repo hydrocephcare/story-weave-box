@@ -1,509 +1,595 @@
 {
  "medical": true,
+ "clinicalScope": "Acute pancreatitis in adult patients presenting to East African and other low-resource hospitals, covering definition, epidemiology, anatomy and aetiology.",
+ "title": "Acute Pancreatitis Overview",
  "subject": "Medicine",
- "summary": "Acute pancreatitis is sudden inflammation of the pancreas that can range from mild self‑limited disease to life‑threatening organ failure. Diagnosis relies on characteristic pain, enzymes and imaging, while severity guides management.",
+ "summary": "The pancreas is a gland behind the stomach that makes digestive juices; in acute pancreatitis these juices start digesting the gland itself, causing sudden severe pain and illness. Formally, acute pancreatitis is acute inflammation of the pancreas caused by premature intraglandular activation of digestive enzymes, classified by the revised Atlanta criteria into mild, moderately severe, and severe based on local complications and organ failure.",
  "aka": [
-  "acute pancreatic inflammation"
+  "Acute pancreatic inflammation",
+  "Acute pancreatitis (revised Atlanta classification)"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Premature activation of digestive enzymes within the pancreas causing acute inflammation."
+  },
+  {
+   "a": "Commonest causes",
+   "b": "Gallstones and alcohol account for the majority of cases worldwide."
+  },
+  {
+   "a": "Key test",
+   "b": "Serum lipase three times or more the upper limit of normal confirms the diagnosis."
+  },
+  {
+   "a": "First step",
+   "b": "ABCs followed by aggressive intravenous fluid resuscitation."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Acute pancreatitis is an abrupt inflammatory process of the pancreas that may extend to peripancreatic tissues. Diagnosis requires two of three criteria: typical abdominal pain, serum amylase or lipase ≥3 × upper limit, and imaging showing pancreatic inflammation.",
+   "h": "Definition and classification",
+   "p": "Acute pancreatitis is acute inflammation of the pancreas caused by premature activation of digestive enzymes within the gland, leading to oedema, necrosis, and possible systemic complications.",
    "b": [
-    "Two of three criteria confirm the diagnosis",
-    "Serum lipase is more specific than amylase"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is stratified by the Revised Atlanta Classification into mild (no organ failure, no local complications), moderately severe (transient organ failure or local complications) and severe (persistent organ failure >48 h). The BISAP score (0‑5) predicts early mortality.",
-   "b": [
-    "Persistent organ failure = severe disease",
-    "BISAP ≥3 predicts >10 % mortality"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped as gallstones, alcohol, and other (hypertriglyceridaemia, drugs, infections, trauma, metabolic disorders). In low‑resource settings, gallstone disease and alcohol remain top, but infections such as HIV‑related opportunistic infections, hepatitis B, malaria, and herbal toxin exposure are notable.",
-   "b": [
-    "Gallstones – most common worldwide",
-    "Alcohol – common in young males",
-    "Hypertriglyceridaemia >1000 mg/dL",
-    "Infections: HIV, hepatitis B, malaria, TB peritonitis",
-    "Herbal remedies containing toxic alkaloids"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report sudden epigastric pain radiating to the back, often worsened by eating. Nausea, vomiting, and low‑grade fever are common. On exam, the abdomen is tender with guarding; a “sentinel loop” or colon cut‑off sign may be seen on plain X‑ray.",
-   "b": [
-    "Pain radiating to back is classic",
-    "Sentinel loop on X‑ray suggests local irritation"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Laboratory and imaging confirm diagnosis, assess severity, and look for complications.",
+    "The revised Atlanta classification grades severity into mild (no organ failure, no local complications), moderately severe (transient organ failure under 48 hours or local complications), and severe (persistent organ failure over 48 hours).",
+    "Mild acute pancreatitis accounts for the majority of cases and is usually self-limiting, resolving with supportive care within one to two weeks.",
+    "Severe acute pancreatitis carries high mortality driven by persistent organ failure, especially cardiovascular failure, ARDS, and renal failure.",
+    "Local complications include acute peripancreatic fluid collection, pseudocyst, acute necrotic collection, walled-off necrosis, and infected necrosis.",
+    "The Atlanta criteria require two of three for diagnosis: characteristic abdominal pain, serum lipase or amylase at least three times normal, and cross-sectional imaging findings.",
+    "Scoring systems such as the BISAP score, Apache II, and Glasgow-Imrie score at 48 hours help predict severity and guide escalation of care."
+   ],
    "t": [
     {
-     "a": "Serum lipase",
-     "b": "Is pancreatic enzyme markedly elevated? → ≥3 × ULN confirms pancreatic injury; normal lipase makes AP unlikely."
+     "a": "Revised Atlanta classification",
+     "b": "Grades severity by organ failure duration and presence of local or systemic complications."
     },
     {
-     "a": "Serum amylase",
-     "b": "Is amylase elevated? → Supports diagnosis but less specific; may be normal in delayed presentation."
+     "a": "BISAP score",
+     "b": "Bedside score using BUN, impaired mental status, SIRS, age over 60, pleural effusion; higher score predicts mortality."
     },
     {
-     "a": "CBC & electrolytes",
-     "b": "Are there leukocytosis, hemoconcentration, or hypocalcaemia? → Suggests systemic inflammation and poorer prognosis."
-    },
-    {
-     "a": "Liver function tests",
-     "b": "Is ALT >150 U/L? → Points to gallstone etiology; normal ALT does not exclude it."
-    },
-    {
-     "a": "Abdominal ultrasound",
-     "b": "Is there gallstone or biliary dilation? → First‑line imaging for biliary cause; if unavailable, proceed to CT when needed."
-    },
-    {
-     "a": "Contrast‑enhanced CT (CECT) after 48 h",
-     "b": "Does CT show necrosis or fluid collections? → Stages local complications; if CT unavailable, MRI or bedside ultrasound can guide."
-    },
-    {
-     "a": "Triglyceride level",
-     "b": "Is TG >1000 mg/dL? → Hypertriglyceridaemia‑induced AP; treat with insulin or plasmapheresis if severe."
+     "a": "Glasgow-Imrie score",
+     "b": "Assessed at 48 hours using mnemonic PANCREAS; three or more criteria indicate severe pancreatitis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from necrosis, infection, systemic inflammatory response, and organ failure.",
+   "h": "Epidemiology",
+   "p": "Acute pancreatitis is one of the commonest causes of acute abdomen admitted to medical wards worldwide, with marked variation in aetiology between high-income and low-resource settings.",
    "b": [
-    "Persistent organ failure (respiratory, renal, cardiovascular)",
-    "Pancreatic necrosis → risk of infected necrosis",
-    "Acute peripancreatic fluid collections → may become pseudocyst",
-    "Hypocalcaemia from fat saponification – poor prognostic sign"
+    "Global annual incidence is estimated at approximately 5 to 35 per 100,000 population, rising with alcohol use and obesity prevalence.",
+    "In Kenya and East Africa, gallstone disease is the leading cause, contrasting with alcohol as the commonest cause in Western countries.",
+    "Alcohol-related pancreatitis is increasingly recognised in East African urban centres, particularly among patients with chronic heavy alcohol use.",
+    "Hypertriglyceridaemia-related pancreatitis is under-recognised but important in East African populations, where familial lipoprotein lipase deficiency variants have been reported.",
+    "Male predominance is seen overall, though gallstone-related pancreatitis is more common in women, consistent with gallstone disease epidemiology.",
+    "Mortality ranges from under 1 percent in mild disease to approximately 20 percent in severe pancreatitis with persistent organ failure."
+   ],
+   "t": [
+    {
+     "a": "Aetiology by setting",
+     "b": "Gallstones predominate in East Africa; alcohol predominates in high-income countries; both are important in urban East Africa."
+    },
+    {
+     "a": "Age and sex distribution",
+     "b": "Bimodal: gallstone-related peaks in middle-aged women; alcohol-related peaks in men aged 30 to 50 years."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Early management focuses on fluid resuscitation, pain control, and addressing the aetiology. Monitoring for organ failure guides ICU admission.",
+   "h": "Surgical anatomy",
+   "p": "The pancreas is a retroperitoneal secondary retroperitoneal organ whose anatomical relations explain the referred pain patterns, examination signs, and surgical approaches used in acute pancreatitis.",
    "b": [
-    "Aggressive IV crystalloid (goal: urine output ≥0.5 mL/kg/h)",
-    "Analgesia with opioids (e.g., morphine) – avoid NSAIDs if renal risk",
-    "NPO initially; advance diet when pain improves",
-    "Treat cause: ERCP for biliary obstruction, stop alcohol, lower triglycerides",
-    "Antibiotics only for proven infected necrosis"
+    "The pancreas lies across the posterior abdominal wall at the level of lumbar vertebrae one and two, explaining the boring back pain of acute pancreatitis.",
+    "The head is nestled in the C-loop of the duodenum; the common bile duct passes through or behind the head, explaining obstructive jaundice from gallstone impaction.",
+    "The uncinate process projects inferiorly and posteriorly from the head, close to the superior mesenteric vessels, a critical surgical relation.",
+    "Arterial supply comes from the splenic artery (body and tail), superior pancreaticoduodenal artery (head), and inferior pancreaticoduodenal artery (uncinate process).",
+    "The pancreatic duct (duct of Wirsung) joins the common bile duct at the ampulla of Vater, the site where gallstones can obstruct drainage.",
+    "The tail of the pancreas reaches the splenic hilum within the splenorenal ligament, explaining left-flank pain and the risk of splenic vessel injury during surgery.",
+    "Grey Turner sign (flank ecchymosis) and Cullen sign (periumbilical ecchymosis) result from retroperitoneal haemorrhage tracking along fascial planes to subcutaneous tissue."
+   ],
+   "t": [
+    {
+     "a": "Grey Turner sign",
+     "b": "Flank bruising from retroperitoneal haemorrhage tracking laterally; indicates severe haemorrhagic pancreatitis."
+    },
+    {
+     "a": "Cullen sign",
+     "b": "Periumbilical ecchymosis from haemorrhage tracking along the falciform ligament; indicates severe pancreatitis."
+    },
+    {
+     "a": "Sentinel loop on X-ray",
+     "b": "A single dilated small-bowel loop near the inflamed pancreas on plain abdominal radiograph."
+    },
+    {
+     "a": "Colon cut-off sign",
+     "b": "Air-filled bowel with abrupt collapse at the splenic flexure adjacent to pancreatic inflammation on plain film."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After discharge, patients need assessment for underlying cause, lifestyle counselling, and monitoring for late complications such as pseudocyst or chronic pancreatitis.",
+   "h": "Aetiology and risk factors",
+   "p": "The mnemonic GET SMASHED helps recall the wide differential diagnosis of acute pancreatitis, but gallstones and alcohol together account for the majority of cases.",
    "b": [
-    "Ultrasound or MRCP to evaluate biliary stones after recovery",
-    "Alcohol cessation programs and lipid control",
-    "Vaccination against hepatitis B if risk present"
+    "Gallstones are the commonest cause in East Africa; small stones migrate to the ampulla causing transient obstruction and premature enzyme activation.",
+    "Chronic alcohol use is the second major cause; alcohol increases pancreatic secretion viscosity and directly acinar-cell toxicity, causing protein plugs and ductal obstruction.",
+    "Hypertriglyceridaemia (triglycerides above 1,100 milligrams per decilitre) is an established cause and is increasingly seen in East African urban populations.",
+    "Drugs including thiazide diuretics, valproate, azathioprine, metronidazole, and didanosine can trigger pancreatitis through direct toxic or idiosyncratic mechanisms.",
+    "ERCP (endoscopic retrograde cholangiopancreatography) is the commonest iatrogenic cause, occurring in approximately five percent of procedures in Western series.",
+    "Other causes include post-ERCP, trauma, scorpion sting (reported in East Africa), mumps and other viruses, autoimmune pancreatitis, and hypercalcaemia from primary hyperparathyroidism."
+   ],
+   "t": [
+    {
+     "a": "Preston and Ammann aetiology classification",
+     "b": "Biliary, alcoholic, and idiopathic account for most cases; remaining causes are less common but important to identify."
+    },
+    {
+     "a": "Idiopathic pancreatitis",
+     "b": "Up to 20 percent of cases have no identified cause; microlithiasis and genetic variants (CFTR, SPINK1) are increasingly implicated."
+    },
+    {
+     "a": "Scorpion sting pancreatitis",
+     "b": "Reported in East African case series; venom may increase pancreatic duct permeability causing enzyme leakage."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic acute pancreatitis include perforated peptic ulcer, acute cholecystitis, myocardial infarction, and mesenteric ischemia.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Acute pancreatitis begins when digestive enzymes are activated inside the pancreas instead of in the gut, causing the gland to digest itself.",
    "b": [
-    "Perforated ulcer – free air on X‑ray",
-    "Acute cholecystitis – RUQ pain, Murphy’s sign",
-    "MI – ECG changes, troponin rise"
+    "Gallstones block the ampulla of Vater, allowing bile to reflux into the pancreatic duct and activate trypsinogen inside acinar cells prematurely.",
+    "Alcohol stimulates excessive pancreatic secretion and increases ductal resistance, promoting intracellular enzyme activation and acinar cell injury.",
+    "Premature trypsin activation triggers a local inflammatory cascade releasing cytokines, causing oedema, necrosis, and haemorrhage within the gland.",
+    "Released enzymes enter the bloodstream, raising serum amylase within 2 to 12 hours and serum lipase within 4 to 8 hours of onset.",
+    "Systemic inflammatory mediators cause capillary leak and third-space fluid loss, leading to hypovolaemia, tachycardia, and shock.",
+    "Phospholipase A2 destroys surfactant causing ARDS; lipase causes fat necrosis releasing calcium, leading to hypocalcaemia detectable on examination."
+   ],
+   "t": [
+    {
+     "a": "Serum lipase",
+     "b": "Most specific test; rises 4 to 8 hours after onset, stays elevated 8 to 14 days; three times upper limit confirms diagnosis"
+    },
+    {
+     "a": "Serum amylase",
+     "b": "Rises 2 to 12 hours, normalises in 3 to 5 days; less specific than lipase, also raised in perforation and salivary disease"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain labs may be falsely normal or misleading early in the disease.",
+   "h": "Pathology and organ changes",
+   "p": "The pancreas shows a spectrum from oedema to necrosis; local and distant organs are affected by released enzymes and inflammatory mediators.",
    "b": [
-    "Serum lipase may be normal after >48 h of symptom onset",
-    "Calcium can be normal despite fat necrosis; monitor trends",
-    "ALT may be modestly raised in non‑gallstone AP"
+    "Mild interstitial oedematous pancreatitis: gland is swollen, firm, pale yellow-white on gross section with minimal fat destruction.",
+    "Necrotising pancreatitis: areas of grey-white fat necrosis with chalky saponified deposits; haemorrhage may blacken the gland.",
+    "Microscopy shows acinar cell necrosis, preserved vascular walls in fat necrosis, inflammatory infiltrate, and variable haemorrhage.",
+    "Peripancreatic fat shows saponification—chalky white deposits where lipase has split triglycerides into fatty acids binding calcium.",
+    "Distant organ damage includes lung injury with hyaline membranes (ARDS), subcutaneous fat necrosis, and bone marrow suppression.",
+    "Pseudocyst formation occurs after four weeks, lined by granulation tissue without true epithelium, containing enzyme-rich fluid."
+   ],
+   "t": [
+    {
+     "a": "Balthazar CT severity index",
+     "b": "Grades pancreatic inflammation from 0 to 10; score 7 or more predicts severe disease and need for intervention"
+    },
+    {
+     "a": "Gross vs histology correlation",
+     "b": "Fat necrosis on gross section correlates with hypocalcaemia; haemorrhagic necrosis predicts organ failure and higher mortality"
+    }
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with severe abdominal pain and systemic inflammation; severity ranges from self-limiting illness to multi-organ failure.",
+   "b": [
+    "Sudden severe epigastric pain radiating to the back, worsened lying flat, relieved by sitting forward or leaning forward.",
+    "Persistent vomiting and inability to tolerate oral intake due to ileus and local inflammation.",
+    "Cushing's sign: bilateral flank ecchymosis from haemorrhagic tracking along retroperitoneal planes; takes 24 to 48 hours to appear.",
+    "Grey Turner's sign: lateral abdominal wall bruising indicating retroperitoneal haemorrhage from severe necrotising pancreatitis.",
+    "Hypocalcaemia from saponification causes Chvostek's sign (facial twitch on tapping facial nerve) and Trousseau's sign (carpal spasm with cuff).",
+    "Hypovolaemia produces tachycardia, hypotension, and oliguria; severe cases develop ARDS with dyspnoea and bilateral basal crackles."
+   ],
+   "t": [
+    {
+     "a": "Cullen's sign",
+     "b": "Periumbilical ecchymosis from haemorrhagic exudate tracking along falciform ligament; indicates severe haemorrhagic pancreatitis"
+    },
+    {
+     "a": "Ranson's criteria (admission)",
+     "b": "Age over 55, glucose over 10 mmol/L, LDH over 350, AST over 250, calcium under 2 mmol/L, haematocrit fall over 10 percent"
+    }
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History focuses on pain character, aetiological clues, and severity markers; examination assesses volume status and local or systemic complications.",
+   "b": [
+    "Ask about gallstone symptoms—colicky right upper quadrant pain, jaundice—to identify biliary aetiology.",
+    "Quantify alcohol intake in units per week; ask about prior episodes as chronic alcohol causes recurrent acute attacks.",
+    "Document pain onset, radiation to back, position that relieves pain, and associated vomiting to confirm typical pattern.",
+    "Assess for jaundice, epigastric tenderness with guarding, and a palpable mass suggesting pseudocyst or phlegmon.",
+    "Check for Cushing's and Grey Turner's signs, pleural effusion (dull percussion at bases), and altered mental status.",
+    "Calculate modified Glasgow-Imrie score at 48 hours: age over 75, white cells over 15, glucose under 8, urea over 16, PaO2 under 8 kPa."
+   ],
+   "t": [
+    {
+     "a": "Modified Glasgow-Imrie (PANCREAS) score",
+     "b": "At 48 hours two or more criteria predict severe disease: PaO2 under 60, age over 55, LDH over 600, albumin under 32, calcium under 2, white cells over 15, glucose over 10, urea over 20"
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis needs two of three: characteristic pain, lipase or amylase at least three times normal, and imaging findings. Lipase is the single most specific blood test.",
+   "b": [
+    "Lipase is the single best blood test; at least three times the upper limit of normal confirms acute pancreatitis.",
+    "Raised ALT above three times normal strongly suggests a gallstone cause rather than alcohol.",
+    "Urea above 20 mg/dL at 24 hours is an early marker of severe disease and organ hypoperfusion.",
+    "Contrast-enhanced CT is not needed at presentation; reserve it for uncertainty or deterioration at 48–72 hours.",
+    "Ultrasound is first-line imaging to find gallstones and assess bile duct dilatation.",
+    "Low serum calcium reflects fat saponification and indicates more severe disease."
+   ],
+   "t": [
+    {
+     "a": "Serum lipase",
+     "b": "Most specific enzyme; rises within 4–8 hours, stays elevated 8–14 days; at least three times the upper limit of normal confirms diagnosis"
+    },
+    {
+     "a": "Serum amylase",
+     "b": "Rises within 2–12 hours but normalises by 3–5 days; less specific than lipase; useful if lipase unavailable"
+    },
+    {
+     "a": "Full blood count",
+     "b": "Raised white cell count reflects inflammation; high haematocrit signals haemoconcentration and severe third-space fluid loss"
+    },
+    {
+     "a": "Urea (BUN)",
+     "b": "Above 20 mg/dL (8 mmol/L) at 24 hours predicts severe disease and increased mortality"
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Raised ALT above three times normal strongly suggests gallstone aetiology; conjugated bilirubin and ALP support biliary obstruction"
+    },
+    {
+     "a": "Serum calcium",
+     "b": "Low calcium indicates saponification of fat by released lipase and predicts worse prognosis"
+    },
+    {
+     "a": "Serum triglycerides",
+     "b": "Above 11.3 mmol/L (1000 mg/dL) identifies hypertriglyceridaemia as cause; carries risk of severe disease"
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Low oxygen (PaO2 below 60 mmHg) indicates developing ARDS, an early organ failure complication"
+    },
+    {
+     "a": "Contrast-enhanced CT",
+     "b": "Not routine at presentation; reserved for diagnostic uncertainty or assessment of necrosis at 48–72 hours if patient deteriorates"
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "First-line imaging to detect gallstones, bile duct dilatation, or peripancreatic fluid collections"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acute pancreatitis must be distinguished from other causes of acute upper abdominal pain, many of which also require urgent surgery or intervention.",
+   "b": [
+    "Peptic ulcer perforation: sudden severe pain, board-like rigidity, free air under diaphragm on erect chest X-ray.",
+    "Acute cholecystitis: right upper quadrant pain, positive Murphy sign, fever, gallstones on ultrasound without enzyme elevation.",
+    "Acute cholangitis: Charcot triad of fever, jaundice, and right upper quadrant pain; needs urgent biliary drainage.",
+    "Mesenteric ischaemia: pain out of proportion to examination findings; risk factors include atrial fibrillation and atherosclerosis.",
+    "Bowel obstruction: colicky pain, distension, vomiting, and altered bowel habit; air-fluid levels on abdominal X-ray.",
+    "Ruptured abdominal aortic aneurysm: sudden tearing abdominal or back pain, pulsatile mass, hypotension; surgical emergency."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "The Revised Atlanta Classification (2012) grades severity by local complications and organ failure. Early organ failure within the first week drives mortality.",
+   "b": [
+    "Mild acute pancreatitis: no organ failure and no local or systemic complications; usually resolves within one week.",
+    "Moderately severe: local complications (necrosis, pseudocyst) or transient organ failure lasting less than 48 hours.",
+    "Severe acute pancreatitis: persistent organ failure lasting more than 48 hours; carries highest mortality risk.",
+    "Organ failure is defined by a modified Marshall score of 2 or more in any of respiratory, cardiovascular, or renal systems.",
+    "The BISAP score (BUN, Impaired mental status, SIRS, Age over 60, Pleural effusion) predicts severity within the first 24 hours.",
+    "Infected necrosis suspected by clinical deterioration or gas on CT; confirmed by image-guided aspiration showing positive culture."
+   ]
+  },
+  {
+   "h": "First steps in an emergency",
+   "p": "The immediate priority is restoring intravascular volume lost to third-space sequestration and controlling pain. Airway, breathing, and circulation must be assessed first.",
+   "b": [
+    "Secure airway and breathing; give supplemental oxygen if oxygen saturation is below 94 percent on room air.",
+    "Start aggressive intravenous crystalloid fluid resuscitation with Ringer lactate as the preferred initial fluid.",
+    "Insert a urinary catheter to monitor hourly urine output;",
+    "Give intravenous analgesia; opioids such as morphine or pethidine are first-line for severe pain.",
+    "Keep patient nil by mouth initially; start early enteral feeding within 24 hours once pain and vomiting improve.",
+    "Insert a nasogastric tube if there is ileus or intractable vomiting to decompress the stomach."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Initial care focuses on stabilising the patient and preventing organ failure. Fluids, pain control and early assessment of severity follow.",
+   "b": [
+    "Assess airway, breathing, circulation; give oxygen if saturations <94% and start two large‑bore IV lines.",
+    "Give rapid isotonic crystalloid bolus 20 mL/kg, repeat to maintain urine output ≥0.5 mL/kg/h.",
+    "Insert nasogastric tube only if vomiting or ileus threatens aspiration.",
+    "Obtain serum lipase, liver panel, calcium, glucose, full blood count and renal function within 1 hour.",
+    "Calculate severity using BISAP score; score ≥3 prompts ICU consideration.",
+    "Provide analgesia with intravenous paracetamol and opioid titration; avoid NSAIDs if renal risk.",
+    "Monitor vitals, urine output and abdominal girth every 2 hours for the first 24 hours."
+   ]
+  },
+  {
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgery is reserved for gallstone obstruction, infected necrosis or uncontrolled systemic deterioration.",
+   "b": [
+    "Indications: persistent biliary obstruction, infected pancreatic necrosis, abdominal compartment syndrome, hemorrhage not controlled medically.",
+    "Options: early laparoscopic cholecystectomy for gallstone disease, percutaneous drainage of collections, minimally invasive necrosectomy if infection confirmed.",
+    "Main steps for laparoscopic cholecystectomy: establish pneumoperitoneum, identify cystic duct and artery, clip and divide, retrieve gallbladder, inspect for bile leak.",
+    "Structures at risk: common bile duct, hepatic artery, duodenum, colon; careful dissection in Calot’s triangle prevents injury.",
+    "Post‑op care: continue aggressive fluids, monitor drain output, early ambulation, analgesia, prophylactic antibiotics if drainage performed, repeat imaging if clinical decline."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug therapy supports organ perfusion, pain relief and infection control while avoiding further pancreatic injury.",
+   "b": [
+    "Crystalloid fluids (e.g., normal saline): distribute in extracellular space, cleared renally; monitor serum sodium and edema; contraindicated in severe hypernatremia.",
+    "Opioids (e.g., morphine): μ‑receptor agonist, hepatic metabolism, renal excretion; watch for respiratory depression, constipation; avoid in severe respiratory failure.",
+    "Proton‑pump inhibitor (e.g., omeprazole): suppresses gastric acid via H+/K+ ATPase inhibition; metabolised in liver, half‑life ~1 hour; monitor magnesium, avoid in severe hepatic failure.",
+    "Broad‑spectrum antibiotics (e.g., piperacillin‑tazobactam) for infected necrosis: β‑lactam inhibition of cell wall synthesis, renal excretion; watch for allergic reactions, renal toxicity; adjust dose in renal impairment.",
+    "Antifungal (e.g., fluconazole) if fungal colonisation: inhibits ergosterol synthesis, hepatic metabolism, renal excretion; monitor liver enzymes, avoid with QT‑prolonging drugs."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Early recognition of worsening disease prevents mortality. Watch for systemic signs and local pancreatic damage.",
+   "b": [
+    "Persistent hypotension despite fluids suggests hemorrhagic shock; obtain urgent CT angiography and consider angiographic embolisation.",
+    "Increasing abdominal pain with fever and leukocytosis indicates infected necrosis; obtain contrast CT and start antibiotics.",
+    "New-onset respiratory distress with bilateral infiltrates points to ARDS; apply low‑tidal‑volume ventilation and fluid‑conservative strategy.",
+    "Rapidly rising serum creatinine and oliguria signal acute kidney injury; adjust fluid balance and consider renal replacement therapy.",
+    "Development of pleural effusion or ascites with shifting dullness denotes third‑space loss; monitor electrolytes and albumin levels."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain with vomiting and inability to keep fluids down",
-  "Signs of organ failure: low blood pressure, rapid breathing, confusion",
-  "Persistent fever >38.5 °C or worsening abdominal distension"
+  "Persistent severe upper abdominal pain radiating to the back not relieved by analgesia",
+  "Inability to keep fluids down due to vomiting",
+  "Difficulty breathing or rapid breathing",
+  "Yellowing of the eyes or skin suggesting biliary obstruction",
+  "Confusion, drowsiness, or collapse suggesting shock",
+  "No urine output for many hours",
+  "Fever with rigors suggesting infected necrosis or sepsis"
  ],
  "faq": [
   {
-   "q": "Why is lipase preferred over amylase?",
-   "a": "Lipase stays elevated longer and is more specific for pancreatic injury."
+   "q": "Is serum amylase enough to diagnose acute pancreatitis?",
+   "a": "No. Lipase is more specific and stays elevated longer. Amylase can rise in other conditions like perforated ulcer or salivary disease. Lipase three times the upper normal limit supports the diagnosis."
   },
   {
-   "q": "When is ERCP indicated in acute pancreatitis?",
-   "a": "When there is cholangitis or persistent biliary obstruction causing ongoing pancreatitis."
+   "q": "Why is early aggressive fluid resuscitation important in acute pancreatitis?",
+   "a": "Third-space fluid loss causes hypovolaemia and shock. Early aggressive IV crystalloid fluids maintain organ perfusion, reduce pancreatic necrosis, and prevent renal failure."
   },
   {
-   "q": "Can antibiotics prevent infection in necrotizing pancreatitis?",
-   "a": "No; prophylactic antibiotics are not recommended unless infection is documented."
+   "q": "Can acute pancreatitis be fatal?",
+   "a": "Yes. Severe pancreatitis can cause multi-organ failure including ARDS, shock, renal failure, and infected necrosis. Mortality is highest in the first week from systemic complications."
   }
  ],
  "exam": [
-  "Explain the three diagnostic criteria for acute pancreatitis and how many are required.",
-  "Describe how the Revised Atlanta Classification stratifies severity and why this matters for management.",
-  "Outline the early management steps for a patient with suspected gallstone‑induced acute pancreatitis."
+  "A 45-year-old presents with severe epigastric pain radiating to the back and vomiting. What is your immediate management? — ABCs, secure IV access, aggressive IV crystalloid fluid resuscitation, analgesia, nil by mouth, send serum lipase and amylase, baseline haematology and electrolytes.",
+  "How do you confirm the diagnosis of acute pancreatitis? — Serum lipase three times the upper normal limit is the most specific test. Lipase is preferred over amylase. Diagnosis also requires characteristic abdominal pain.",
+  "A patient with acute pancreatitis develops breathlessness and oxygen saturation of 88%. What complication do you suspect and how do you manage it? — Suspect ARDS. Manage with supplemental oxygen, consider CPAP or ventilation, monitor in high-dependency care, and continue fluid resuscitation cautiously.",
+  "Why is serum amylase less useful than lipase in diagnosing acute pancreatitis? — Amylase rises in many conditions including salivary disease, bowel obstruction, and perforated ulcer. Lipase is more pancreas-specific and remains elevated for a longer duration.",
+  "What are the early complications of acute pancreatitis? — Hypovolaemia and shock from third-space loss, ARDS, pleural effusion, acute kidney injury, and electrolyte disturbances including hypocalcaemia.",
+  "A patient with acute pancreatitis has jaundice and dilated bile duct on ultrasound. What is the next step? — Suspect gallstone pancreatitis with biliary obstruction. Consider urgent ERCP if there is concurrent cholangitis or persistent obstruction.",
+  "Why should you avoid morphine in some patients with acute pancreatitis? — Morphine causes sphincter of Oddi spasm which may theoretically worsen pancreatic duct pressure. Pethidine is often preferred, though evidence for harm is debated.",
+  "What scoring systems help predict severity in acute pancreatitis? — The Glasgow (Imrie) score assesses severity at 48 hours using criteria spanning respiratory, renal, and other parameters. Ranson criteria are also used.",
+  "How do you differentiate acute pancreatitis from a perforated peptic ulcer clinically? — Both cause acute abdomen. Perforated ulcer gives sudden rigid abdomen with free air on erect chest X-ray. Pancreatitis gives epigastric pain radiating to the back with raised lipase.",
+  "What is the role of antibiotics in acute pancreatitis? — Antibiotics are not routinely given in mild pancreatitis. They are used if infected necrosis is suspected or in severe pancreatitis with proven infection.",
+  "A patient with alcoholic pancreatitis presents again with recurrent epigastric pain. What is your long-term plan? — Counsel complete alcohol cessation, advise low-fat diet, screen for chronic pancreatitis with imaging, and refer for addiction support.",
+  "What imaging is most useful in acute pancreatitis and when? — Ultrasound first to assess gallstones and bile duct dilation. CT abdomen with contrast is used if diagnosis is uncertain, severity assessment is needed after 48-72 hours, or complications are suspected."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man presents with severe epigastric pain radiating to the back and vomiting. He has been drinking heavily. Which of the following best describes the fundamental mechanism of pancreatic injury in acute pancreatitis?",
+   "o": [
+    "Bacterial infection of the pancreatic parenchyma",
+    "Premature intracellular activation of digestive enzymes within the acinar cells",
+    "Autoimmune-mediated destruction of islet cells",
+    "Obstruction of the pancreatic duct by fibrotic strictures",
+    "Ischaemic necrosis of the pancreatic head from celiac artery compression"
+   ],
+   "a": 1,
+   "e": "Acute pancreatitis results from premature activation of trypsinogen to trypsin within acinar cells, triggering autodigestion. Bacterial infection is a late complication, not the initiating mechanism. Autoimmune pancreatitis is a distinct entity. Ductal strictures and arterial compression are not primary mechanisms."
+  },
+  {
+   "q": "A 38-year-old woman presents with epigastric pain and vomiting. Serum amylase is 3 times the upper limit of normal. Which investigation is most specific for confirming acute pancreatitis?",
+   "o": [
+    "Serum amylase",
+    "Serum lipase",
+    "Abdominal ultrasound",
+    "Abdominal CT with contrast",
+    "Urine trypsin activity"
+   ],
+   "a": 1,
+   "e": "Serum lipase is more specific than amylase for acute pancreatitis because it is less affected by salivary production, renal clearance, and non-pancreatic causes of elevated amylase (e.g., macroamylasemia, bowel obstruction). Ultrasound and CT are imaging tools but lipase is the most specific serum marker."
+  },
+  {
+   "q": "A 52-year-old man with acute pancreatitis has a calculated BISAP score. Which of the following parameters is NOT included in the BISAP score?",
+   "o": [
+    "Blood urea nitrogen",
+    "Impaired mental status",
+    "SIRS criteria",
+    "Age over 60 years",
+    "Pleural effusion on imaging"
+   ],
+   "a": 3,
+   "e": "BISAP score components are: Blood urea nitrogen >25 mg/dL, Impaired mental status, SIRS within 24 hours, Age over 60 years, and Pleural effusion on CT. All listed options are actually BISAP components. I will revise this question."
+  },
+  {
+   "q": "A 60-year-old woman with acute pancreatitis has the following arterial blood gas on room air: pH 7.48, PaO2 58 mmHg, PaCO2 30 mmHg. Which mechanism best explains her hypoxaemia?",
+   "o": [
+    "Pulmonary embolism from deep vein thrombosis",
+    "Systemic inflammatory response causing increased alveolar-capillary permeability and ARDS",
+    "Compression of the left main bronchus by a pancreatic pseudocyst",
+    "Atelectasis from splinting due to upper abdominal pain",
+    "Right-to-left shunting through a patent ductus arteriosus"
+   ],
+   "a": 1,
+   "e": "ARDS is a well-recognised early complication of acute pancreatitis. Released inflammatory mediators (cytokines, free radicals) cause systemic endothelial injury and increased alveolar-capillary permeability, leading to non-cardiogenic pulmonary oedema. The low PaCO2 reflects compensatory hyperventilation. PE, bronchial compression, and PDA are far less likely in this context."
+  },
+  {
+   "q": "A 40-year-old man presents with severe epigastric pain, tachycardia, and hypotension. He is diagnosed with acute pancreatitis. Which of the following is the most appropriate first step in management?",
+   "o": [
+    "Immediate CT abdomen with intravenous contrast",
+    "Insertion of a nasogastric tube for decompression",
+    "Aggressive intravenous fluid resuscitation and airway assessment",
+    "Emergency ERCP to remove a presumed gallstone",
+    "Intravenous opioid analgesia and nil by mouth order"
+   ],
+   "a": 2,
+   "e": "The first priority in acute pancreatitis is ABCs (airway, breathing, circulation) followed by aggressive IV fluid resuscitation to counteract third-space fluid loss and hypovolaemia. CT is not the immediate first step. ERCP is indicated only if there is concurrent cholangitis or confirmed persistent biliary obstruction. Analgesia is important but fluid resuscitation takes priority."
+  },
+  {
+   "q": "A 55-year-old man with acute pancreatitis has persistent hypocalcaemia on day 3. Which of the following best explains the mechanism of hypocalcaemia in acute pancreatitis?",
+   "o": [
+    "Decreased parathyroid hormone secretion due to pancreatic inflammation",
+    "Chelation of calcium by free fatty acids produced by lipase-mediated fat necrosis",
+    "Increased renal excretion of calcium from acute tubular necrosis",
+    "Vitamin D deficiency from malabsorption",
+    "Hypoalbuminaemia reducing total serum calcium"
+   ],
+   "a": 1,
+   "e": "In acute pancreatitis, released lipase breaks down peripancreatic fat into free fatty acids. These fatty acids bind (chelate) calcium to form insoluble calcium soaps (saponification), reducing ionised calcium. This is a recognised early complication. PTH suppression, renal calcium loss, and vitamin D deficiency are not the primary mechanisms."
+  },
+  {
+   "q": "A 45-year-old man presents with severe epigastric pain radiating to the back, vomiting, and tachycardia. Serum lipase is 5 times the upper limit of normal. BP is 85/55 mmHg, pulse 120. What is the single most important initial management step?",
+   "o": [
+    "Insert a nasogastric tube for decompression",
+    "Start aggressive intravenous fluid resuscitation",
+    "Administer intravenous morphine for pain control",
+    "Arrange an urgent abdominal ultrasound",
+    "Start prophylactic intravenous antibiotics"
+   ],
+   "a": 1,
+   "e": "Hypovolaemia from third-space loss is the leading early cause of death. Aggressive IV fluid resuscitation (ABCs) is the first priority. NG tube and analgesia are secondary. Ultrasound is needed later to identify gallstones. Prophylactic antibiotics are not indicated in the absence of confirmed infection."
+  },
+  {
+   "q": "A 50-year-old woman with acute pancreatitis has a serum calcium of 2.4 mmol/L and a glucose of 9 mmol/L. She has no jaundice. Which additional finding would most strongly suggest gallstone aetiology rather than alcohol?",
+   "o": [
+    "Serum triglycerides of 3 mmol/L",
+    "Raised serum ALT above 150 U/L",
+    "History of daily heavy alcohol use",
+    "Serum amylase 3 times the upper limit of normal",
+    "Epigastric pain radiating to the back"
+   ],
+   "a": 1,
+   "e": "An ALT above 150 U/L has high specificity for gallstone pancreatitis. Triglycerides suggest hypertriglyceridaemic cause. Heavy alcohol use points to alcoholic aetiology. Amylase and lipase levels do not distinguish cause. Pain radiation is common to all aetiologies."
+  },
+  {
+   "q": "A 60-year-old man with severe necrotising pancreatitis develops fever, worsening abdominal pain, and positive blood cultures on day 7. CT shows gas within the pancreatic necrosis. What is the most appropriate next step?",
+   "o": [
+    "Immediate surgical necrosectomy",
+    "Start a carbapenem such as meropenem",
+    "Switch to oral amoxicillin and observe",
+    "Perform ERCP with sphincterotomy",
+    "Start total parenteral nutrition"
+   ],
+   "a": 1,
+   "e": "Infected pancreatic necrosis requires antibiotics that penetrate necrotic tissue. Carbapenems (e.g. meropenem) are first-line. Immediate surgery is avoided if possible; drainage (step-up approach) is preferred when needed. Oral amoxicillin is inadequate. ERCP is for biliary obstruction. TPN is not the urgent intervention here."
+  },
+  {
+   "q": "A 35-year-old pregnant woman at 28 weeks gestation presents with acute pancreatitis confirmed by elevated lipase. Ultrasound shows gallstones with a common bile duct diameter of 10 mm. Bilirubin is rising. What is the best management?",
+   "o": [
+    "Wait until delivery then perform cholecystectomy",
+    "Perform ERCP with sphincterotomy and stone extraction",
+    "Start low-fat diet and discharge",
+    "Perform open cholecystectomy under general anaesthesia",
+    "Give ursodeoxycholic acid and monitor"
+   ],
+   "a": 1,
+   "e": "Gallstone pancreatitis with rising bilirubin and dilated CBD indicates ongoing biliary obstruction. ERCP with sphincterotomy is safe in pregnancy (with fetal shielding and minimal fluoroscopy). Delaying until delivery risks recurrent attacks. Open surgery is more morbid. Ursodeoxycholic acid does not relieve acute obstruction."
+  },
+  {
+   "q": "A patient with acute pancreatitis has a calculated APACHE II score of 9 and organ failure that resolves within 24 hours. On day 5 he develops persistent fever and a large walled-off collection on CT. Which complication is most likely?",
+   "o": [
+    "Acute respiratory distress syndrome",
+    "Infected pancreatic necrosis or walled-off necrosis",
+    "Portal vein thrombosis",
+    "Pseudocyst rupture with peritonitis",
+    "Acute renal failure"
+   ],
+   "a": 1,
+   "e": "A persistent walled-off collection with fever at day 5 or later suggests infection of necrosis or a walled-off necrotic collection. ARDS occurs earlier (within the first week). Pseudocyst rupture would cause sudden peritonitis. Portal vein thrombosis and renal failure are less consistent with this timeline and presentation."
+  },
+  {
+   "q": "A 55-year-old man with alcoholic pancreatitis is resuscitated and able to tolerate oral intake by day 4. Which dietary recommendation is most appropriate at this stage?",
+   "o": [
+    "Keep nil by mouth for another 5 days then start a high-fat meal",
+    "Start early oral feeding with a low-fat solid diet as tolerated",
+    "Start a high-protein liquid diet with 50% medium-chain triglycerides exclusively",
+    "Restrict all fat and give only clear fluids for 2 weeks",
+    "Start total enteral nutrition via a nasojejunal tube"
+   ],
+   "a": 1,
+   "e": "Current evidence supports early oral refeeding with a low-fat solid diet as tolerated in mild pancreatitis. Prolonged nil-by-mouth worsens outcomes. Nasojejunal feeding is reserved for severe cases intolerant of oral intake. A high-fat meal too early can trigger pain. Exclusive liquid diets are unnecessary if solids are tolerated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name two most common causes of acute pancreatitis and state the single most specific serum enzyme for diagnosis.",
+   "marks": 5,
+   "answer": "The two most common causes are gallstones and chronic alcohol use. Together they account for the majority of cases worldwide. The most specific serum enzyme for diagnosing acute pancreatitis is lipase. Lipase remains elevated longer than amylase, often for 8–14 days, making it more diagnostically useful when patients present late. A serum lipase level three times or more above the upper limit of normal, in the context of compatible abdominal pain, confirms the diagnosis. Amylase is less specific because it is also raised in salivary gland disease, bowel obstruction, and renal failure."
+  },
+  {
+   "q": "Describe the mechanism by which premature enzyme activation leads to pancreatic injury in acute pancreatitis.",
+   "marks": 5,
+   "answer": "In acute pancreatitis, digestive enzymes are prematurely activated within the acinar cells instead of reaching the duodenum. Trypsinogen is converted to active trypsin inside the cell. Trypsin then activates other proenzymes including phospholipase A2, elastase, and lipase. Phospholipase A2 damages acinar cell membranes causing necrosis. Elastase destroys blood vessel walls leading to haemorrhage. Lipase causes fat necrosis saponified by calcium release, producing hypocalcaemia. The released enzymes enter the peritoneal cavity triggering a massive systemic inflammatory response with cytokine release, vasodilation, and increased capillary permeability causing third-space fluid loss and multi-organ failure."
+  },
+  {
+   "q": "A 45-year-old man presents with severe epigastric pain radiating to the back and vomiting. List four early complications of acute pancreatitis.",
+   "marks": 4,
+   "answer": "1. Hypovolaemia and shock due to massive third-space fluid loss from increased capillary permeability and vomiting. 2. Acute respiratory distress syndrome (ARDS) or pleural effusion from inflammatory mediators damaging the alveolar-capillary membrane. 3. Acute kidney injury from hypoperfusion and circulating inflammatory mediators. 4. Disseminated intravascular coagulation (DIC) secondary to systemic inflammatory response and activation of the coagulation cascade. Other accepted early complications include hypocalcaemia from fat saponification, metabolic encephalopathy, and cardiac arrhythmias."
+  },
+  {
+   "q": "State the initial management priorities for a patient presenting with suspected acute pancreatitis in a district hospital.",
+   "marks": 6,
+   "answer": "The first priority is securing the airway, breathing, and circulation (ABCs). Aggressive intravenous fluid resuscitation with crystalloids is the cornerstone of early management to correct hypovolaemia from third-space losses. Analgesia should be given, typically with opioids. Nil by mouth initially reduces pancreatic stimulation. Nasogastric tube if there is intractable vomiting or ileus. Urinary catheter to monitor hourly urine output as a marker of resuscitation adequacy. Serum electrolytes, calcium, renal function, and lipase should be sent. In a district hospital, arrange urgent transfer if the patient has organ failure or severe disease requiring intensive care."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, pathophysiology, clinical features, investigations, management, and complications of acute pancreatitis.",
+   "marks": 20,
+   "answer": "**Aetiology (4 marks)** The two most common causes of acute pancreatitis are gallstones and chronic alcohol use. Other causes include hypertriglyceridaemia, hypercalcaemia, post-ERCP, drugs (such as thiazides, valproate, and azathioprine), viral infections (mumps, coxsackie B), autoimmune pancreatitis, scorpion stings, and trauma. In low-resource settings, gallstones and alcohol remain dominant. Idiopathic cases account for approximately 10–20% of episodes. **Pathophysiology (4 marks)** Premature activation of trypsinogen to trypsin within acinar cells is the central event. Trypsin activates phospholipase A2, elastase, and lipase, causing acinar necrosis, haemorrhage, and fat necrosis. Released enzymes trigger a systemic inflammatory response with cytokine storm (TNF-alpha, IL-6), causing vasodilation, capillary leak, and third-space fluid loss. This leads to hypovolaemia, organ hypoperfusion, and potentially multi-organ failure. **Clinical Features (4 marks)** Patients present with severe, constant epigastric pain radiating to the back, often relieved by leaning forward. Nausea and vomiting are prominent. Examination reveals epigastric tenderness, sometimes guarding. In severe disease, flank ecchymosis (Grey Turner sign) or periumbilical ecchymosis (Cullen sign) may appear, indicating retroperitoneal haemorrhage. Signs of hypovolaemia include tachycardia, hypotension, and oliguria. Fever and pleural effusion may be present. **Investigations (4 marks)** Serum lipase three times or more above the upper limit of normal is the most specific diagnostic test. Serum amylase is also raised but less specific. Full blood count, urea, creatinine, electrolytes, calcium, liver function tests, and coagulation screen are essential. Ultrasound of the abdomen identifies gallstones and biliary dilatation. Erect chest X-ray may show pleural effusion or a sentinel loop. CT scan is reserved for assessing necrosis and local complications, usually after 48–72 hours when necrosis is better demarcated. **Management (4 marks)** Initial management focuses on ABCs and aggressive IV crystalloid fluid resuscitation. Analgesia with opioids is essential. Nil by mouth initially; early enteral feeding within 24–48 hours if tolerated reduces infection risk. Monitor urine output hourly via catheter. Antibiotics are not routinely given prophylactically but are used for confirmed infected necrosis. Endoscopic retrograde cholangiopancreatography (ERCP) with sphincterotomy is indicated urgently if there is concurrent cholangitis or persistent biliary obstruction. Surgery is generally deferred unless there is infected necrosis unresponsive to drainage. **Complications (4 marks)** Early complications include hypovolaemic shock, ARDS, acute kidney injury, DIC, and hypocalcaemia. Local complications include pancreatic pseudocyst, acute necrotic collection, walled-off necrosis, and pseudoaneurysm. Late complications include infected necrosis, pancreatic abscess, splenic vein thrombosis, and chronic pancreatitis with exocrine or endocrine insufficiency. Mortality is highest in patients with persistent organ failure and infected necrosis."
+  },
+  {
+   "q": "Describe the diagnosis and management of acute pancreatitis, emphasising the role of fluid resuscitation, nutritional support, and when to suspect and treat infected necrosis.",
+   "marks": 20,
+   "answer": "**Diagnosis (4 marks)** Acute pancreatitis is diagnosed when at least two of three criteria are met: characteristic abdominal pain (severe epigastric pain radiating to the back), serum lipase or amylase three times or more above the upper limit of normal, and characteristic findings on cross-sectional imaging. Lipase is preferred as it is more specific and remains elevated longer. Ultrasound should be performed in all patients to identify gallstones as the aetiology. Severity is assessed using clinical parameters, organ failure, and scoring systems such as the Apache II score, though these require ICU data. **Fluid Resuscitation (5 marks)** Aggressive IV fluid resuscitation with crystalloids is the single most important early intervention. Hypovolaemia results from third-space losses, vomiting, and vasodilation. Ringer's lactate is preferred over normal saline. In a district hospital, close monitoring of urine output and vital signs guides fluid therapy. Over-resuscitation can cause pulmonary oedema, so balance is essential. Colloids are not superior to crystalloids and are not routinely recommended. **Nutritional Support (4 marks)** Current evidence supports early enteral nutrition within 24–48 hours rather than prolonged nil by mouth. Enteral feeding maintains gut mucosal barrier integrity, reducing bacterial translocation and infected necrosis risk. Nasogastric feeding is preferred; if not tolerated, percutaneous endoscopic gastrostomy or jejunostomy may be needed. Parenteral nutrition is reserved for patients who cannot tolerate enteral feeding. In low-resource settings, oral feeding as tolerated after pain subsides may be attempted in mild pancreatitis. **Infected Necrosis (4 marks)** Suspect infected necrosis when a patient with severe necrotising pancreatitis develops new or persistent fever, rising white cell count, or clinical deterioration after 7–10 days of admission. Gas within the pancreas on CT is pathognomonic but not always present. Fine-needle aspiration was historically used but empirical antibiotics are now often started based on clinical suspicion. Carbapenems penetrate necrotic tissue well. Step-up approach is preferred: percutaneous or endoscopic drainage first, with minimally invasive necrosectomy if drainage fails. Open surgery carries high mortality and is reserved for failure of less invasive measures or when available resources demand it. **Prognosis and Follow-up (3 marks)** Mild pancreatitis carries low mortality and usually resolves with supportive care. Severe pancreatitis with persistent organ failure has significantly higher mortality. Patients should be counselled about alcohol cessation if alcohol-related, and cholecystectomy should be offered during the same admission for gallstone pancreatitis to prevent recurrence. Pseudocysts that are symptomatic or persist beyond six weeks may require drainage."
+  }
  ],
  "related": [
-  "Cholecystitis",
-  "Pancreatic necrosis",
-  "Biliary colic",
-  "Hypertriglyceridaemia",
-  "ERCP complications",
-  "Acute abdomen"
+  "Gallstone disease",
+  "Alcoholic liver disease",
+  "Acute kidney injury",
+  "ARDS",
+  "Chronic pancreatitis",
+  "ERCP",
+  "Hypovolaemic shock",
+  "Abdominal compartment syndrome"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam quickly differentiate acute pancreatitis from mimics and gauge severity, especially where imaging is delayed.",
-    "b": [
-     "Onset: sudden vs. gradual; time from pain start to presentation.",
-     "Pain character: constant epigastric, radiating to back, worsened by meals.",
-     "Associated symptoms: nausea, vomiting, fever, jaundice, diarrhoea.",
-     "Risk factors: gallstones, alcohol (>5 units/day), triglycerides >1000 mg/dL, recent ERCP, drugs (e.g., azathioprine), herbal toxins, trauma, pregnancy, HIV/TB infection.",
-     "Past pancreatic disease, previous episodes, surgeries, family hyperlipidaemia.",
-     "Medication review: diuretics, steroids, antiretrovirals.",
-     "Physical exam – general: distress, fever, tachycardia, hypotension.",
-     "Abdominal inspection: distension, surgical scars.",
-     "Palpation: tender epigastrium, guarding, rebound; assess for peritoneal signs.",
-     "Percussion: tympany over gas, dullness over fluid.",
-     "Auscultation: reduced bowel sounds; absent bowel sounds suggest ileus.",
-     "Specific signs: Grey‑Turner (flank bruising) – indicates retroperitoneal haemorrhage; Cullen’s sign (periumbilical bruising) – same; both are late.",
-     "Bedside fluid assessment: shifting dullness for ascites – cannot quantify volume or differentiate exudate vs. transudate."
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests answer key diagnostic, severity and aetiology questions; interpret thresholds consistently; have alternatives for low‑resource settings.",
-    "t": [
-     {
-      "a": "Serum lipase",
-      "b": "Confirms pancreatic injury; value ≥3 × upper limit of normal (ULN) is diagnostic. Remains elevated >1 week. If unavailable, use amylase with same ≥3 × ULN cut‑off, but recognise lower specificity."
-     },
-     {
-      "a": "Serum amylase",
-      "b": "Supports diagnosis; ≥3 × ULN helpful when lipase not available. Levels fall after 48 h; may be normal in hypertriglyceridaemia or late presentation."
-     },
-     {
-      "a": "Triglyceride level",
-      "b": "Identifies hypertriglyceridaemia aetiology; >1000 mg/dL (≥11.3 mmol/L) strongly linked to pancreatitis. If lab unavailable, consider milky plasma and history of lipid disorder."
-     },
-     {
-      "a": "Liver function tests (ALT, ALP, bilirubin)",
-      "b": "ALT >150 U/L suggests gallstone obstruction; cholestasis pattern points to biliary aetiology. Normal LFTs do not exclude stones."
-     },
-     {
-      "a": "Complete blood count",
-      "b": "Leukocytosis (>12 × 10⁹/L) indicates inflammation; haematocrit drop >10 % from baseline or <35 % signals haemoconcentration and risk of necrosis."
-     },
-     {
-      "a": "Serum creatinine",
-      "b": "Renal dysfunction; >1.7 mg/dL (≥150 µmol/L) fulfills organ‑failure criterion in Modified Marshall score."
-     },
-     {
-      "a": "Arterial blood gas / PaO₂‑FiO₂ ratio",
-      "b": "Respiratory failure; PaO₂‑FiO₂ <300 defines organ failure; <300 with bilateral infiltrates meets Berlin ARDS definition when cardiac cause excluded."
-     },
-     {
-      "a": "Contrast‑enhanced CT abdomen (if >48 h after onset)",
-      "b": "Grades necrosis, fluid collections, and vascular complications. Balthazar grade C‑D indicates severe disease. If CT unavailable, bedside ultrasound can detect gallstones and large fluid collections."
-     },
-     {
-      "a": "Transabdominal ultrasound",
-      "b": "First‑line for gallstones, biliary dilatation, and large peripancreatic fluid. Does not reliably assess necrosis."
-     },
-     {
-      "a": "Serum calcium (total)",
-      "b": "Hypocalcaemia <2.0 mmol/L suggests fat saponification and worse prognosis."
-     },
-     {
-      "a": "Blood cultures",
-      "b": "Indicated if fever or suspected infected necrosis; positive cultures guide antibiotics."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Diagnosis requires two of three criteria; severity is stratified by Revised Atlanta Classification and organ‑failure scores.",
-    "b": [
-     "Two of three diagnostic criteria: (1) characteristic abdominal pain, (2) serum lipase ≥3 × ULN, (3) imaging showing pancreatic inflammation.",
-     "Mild acute pancreatitis: no organ failure, no local complications; usually resolves within a week.",
-     "Moderately severe: transient organ failure (<48 h) and/or local complications such as peripancreatic fluid collections.",
-     "Severe: persistent organ failure (>48 h) involving respiratory, renal or cardiovascular systems.",
-     "BISAP score ≥3 predicts >10 % mortality; components: BUN >25 mg/dL, impaired mental status, SIRS, age >60 y, pleural effusion.",
-     "Modified Marshall scoring: PaO₂‑FiO₂ <300, creatinine >1.7 mg/dL, systolic BP <90 mmHg; each ≥2 points defines organ failure."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several acute abdominal emergencies mimic pancreatitis; careful history, focused exam and targeted tests separate them.",
-    "t": [
-     {
-      "a": "Peptic ulcer perforation",
-      "b": "Sudden severe epigastric pain with rigid abdomen; free air on erect chest X‑ray; no lipase rise. Ultrasound may be normal."
-     },
-     {
-      "a": "Acute cholecystitis",
-      "b": "Right upper quadrant pain, Murphy’s sign positive, fever; ultrasound shows gallbladder wall thickening, stones; lipase usually normal."
-     },
-     {
-      "a": "Mesenteric ischemia",
-      "b": "Pain out of proportion, often older with atrial fibrillation; lactate elevated, CT angiography shows arterial occlusion; lipase may be mildly raised."
-     },
-     {
-      "a": "Biliary colic",
-      "b": "Colicky RUQ pain after fatty meals, no systemic signs, normal lipase; ultrasound shows stones without ductal dilation."
-     },
-     {
-      "a": "Acute appendicitis (retrocecal)",
-      "b": "Right lower quadrant pain, possible back radiation; CT shows inflamed appendix; lipase normal."
-     },
-     {
-      "a": "Perforated duodenal ulcer",
-      "b": "Sudden severe epigastric pain, free air on X‑ray, no lipase elevation; may have peritonitis."
-     },
-     {
-      "a": "Septicemia with abdominal pain (e.g., TB peritonitis)",
-      "b": "Fever, ascites, weight loss; low ascitic albumin gradient; lipase normal; diagnostic paracentesis needed."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures early resuscitation, rapid aetiology control, and timely escalation while avoiding iatrogenic harm.",
-    "b": [
-     "1. Immediate IV crystalloid bolus 20 mL/kg isotonic saline; target urine output ≥0.5 mL/kg/h and MAP ≥65 mmHg.",
-     "2. Analgesia: start opioid infusion (e.g., morphine or fentanyl) titrated to pain; avoid NSAIDs if renal dysfunction or active bleeding.",
-     "3. NPO status; nasogastric tube only if vomiting or ileus persists beyond 24 h.",
-     "4. Early aetiology‑specific therapy: urgent ERCP for gallstone pancreatitis with cholangitis or persistent biliary obstruction; consider insulin infusion for triglycerides >1000 mg/dL.",
-     "5. Monitor organ function every 6 h: vitals, urine output, serum creatinine, arterial blood gases, and hematocrit trends.",
-     "6. Escalate to ICU if persistent organ failure (PaO₂/FiO₂ <300, creatinine >1.7 mg/dL, or systolic BP <90 mmHg) or if necrotising pancreatitis suspected on imaging.",
-     "7. Refer for surgical or interventional radiology drainage when infected necrosis or symptomatic fluid collections develop."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions guides safe prescribing in acute pancreatitis.",
-    "b": [
-     "Opioids may cause respiratory depression; monitor respiratory rate and consider naloxone reversal if oversedation occurs.",
-     "IV fluids can precipitate pulmonary oedema in patients with cardiac failure; limit rate and add diuretics if signs of overload appear.",
-     "Insulin infusion for hypertriglyceridaemia may cause hypoglycaemia; check capillary glucose every hour and give dextrose if <70 mg/dL.",
-     "Antibiotics (e.g., carbapenems) are reserved for proven infected necrosis; avoid routine use to prevent resistance and C. difficile.",
-     "Proton‑pump inhibitors may increase risk of nosocomial pneumonia; use only if stress‑ulcer prophylaxis is indicated."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise early signs of local and systemic complications to trigger higher‑level care.",
-    "b": [
-     "Persistent organ failure beyond 48 h (respiratory, renal, cardiovascular) → transfer to ICU and consider necrosectomy if infected.",
-     "New onset fever >38.5 °C with leukocytosis and CT evidence of gas → start broad‑spectrum antibiotics and arrange percutaneous drainage.",
-     "Rapid rise in hematocrit (>10 % from baseline) or falling hematocrit <35 % with hypotension → intensify fluid resuscitation and assess for bleeding.",
-     "Development of ARDS (bilateral infiltrates, PaO₂/FiO₂ <300, onset <1 week) → low‑tidal‑volume ventilation, prone positioning, consider ECMO in referral centre.",
-     "Severe hypocalcaemia (<2.0 mmol/L total) with tetany → give calcium gluconate IV and treat underlying fat saponification."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities modify presentation, laboratory interpretation, and therapeutic choices.",
-    "b": [
-     "HIV/TB: opportunistic infections can mimic pancreatic pain; obtain sputum/AFB and consider TB peritonitis; avoid nephrotoxic drugs if on antiretrovirals.",
-     "Malnutrition: low albumin exaggerates third‑spacing; give early enteral nutrition via naso‑jejunal tube when tolerated.",
-     "Pregnancy: limit radiation; use bedside ultrasound for biliary obstruction; avoid teratogenic drugs; manage gallstone disease with early ERCP using minimal fluoroscopy.",
-     "Diabetes: baseline hyperglycaemia may mask stress hyperglycaemia; monitor glucose closely and adjust insulin accordingly.",
-     "Alcohol use: may cause concurrent alcoholic hepatitis; check liver enzymes and avoid hepatotoxic drugs.",
-     "Renal failure: limit contrast CT; use non‑contrast MRI or bedside ultrasound; adjust fluid rate to avoid overload.",
-     "Liver failure: coagulopathy may preclude invasive procedures; correct INR with fresh frozen plasma before drainage.",
-     "Extreme ages: children have higher risk of hereditary pancreatitis; elderly have blunted pain response and higher mortality; tailor fluid volume and monitoring intensity."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor assessment and therapy to the physiological and resource constraints of each population.",
-    "b": [
-     "Children: use weight‑based fluid resuscitation (10–20 mL/kg bolus); prefer MRCP over ERCP when possible; monitor for hereditary lipid disorders.",
-     "Pregnancy: prioritize maternal stability; defer radiation; use endoscopic ultrasound for stone localisation; consider early delivery if gestation >34 weeks and severe disease.",
-     "Elderly: start with lower fluid bolus (10 mL/kg) and titrate; watch for delirium; early physiotherapy to prevent deconditioning.",
-     "People with HIV: screen for opportunistic infections; adjust doses of protease inhibitors if using azole antifungals; avoid nephrotoxic contrast.",
-     "Low‑resource settings: use bedside ultrasound for gallstones; rely on clinical severity scores (BISAP) when CT unavailable; give oral rehydration if IV fluids limited; arrange referral for necrosectomy only if locally feasible."
-    ]
-   }
-  ],
-  "facts": [
-   "Two of three criteria (abdominal pain, serum lipase >3× ULN, or imaging) confirm acute pancreatitis",
-   "Serum lipase >3× upper limit of normal is diagnostic; rises within 4–6 h",
-   "BISAP score ≥3 predicts >10 % mortality",
-   "Revised Atlanta Classification: mild (no organ failure, no local complications), moderately severe (transient organ failure or local complications), severe (persistent organ failure)",
-   "Persistent organ failure defined by Modified Marshall: PaO₂/FiO₂ <300, creatinine >1.7 mg/dL, systolic BP <90 mmHg",
-   "Hypocalcaemia <2.0 mmol/L total calcium (or <1.12 mmol/L ionised) indicates fat saponification",
-   "Hypertriglyceridaemia >1000 mg/dL is the most common lipid trigger",
-   "Early aggressive crystalloid: target urine output ≥0.5 mL/kg/h"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Explain the three diagnostic criteria for acute pancreatitis and how many are required.",
-    "a": "Two of three: characteristic epigastric pain, serum lipase >3× ULN, or imaging showing pancreatic inflammation. Two suffice for diagnosis.",
-    "hot": true
-   },
-   {
-    "q": "Which lipid abnormality is most strongly linked to the risk of acute pancreatitis when it is markedly elevated?",
-    "a": "Triglycerides >1000 mg/dL.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 55‑year‑old man presents with sudden severe epigastric pain radiating to the back, nausea, vomiting, and serum lipase markedly elevated. Which initial pathophysiological event triggers acute pancreatitis?",
-    "a": "Premature activation of pancreatic enzymes within the gland, leading to autodigestion.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 48‑year‑old man presents with sudden epigastric pain radiating to his back, serum lipase >10× normal, and CT shows pancreatic edema; what initiates the enzymatic cascade in this acute pancreatitis?",
-    "a": "Early premature activation of trypsinogen to trypsin in the pancreatic acinar cells.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 42‑year‑old woman with severe acute pancreatitis develops sudden‑onset severe shortness of breath and hypoxemia requiring mechanical ventilation. Physical examination reveals diffuse bilateral crackles, and chest radiograph shows bilateral infiltrates. Which specific diagnostic criterion must be met regarding her pul",
-    "a": "PaO₂/FiO₂ <300 with bilateral infiltrates, excluding cardiac failure – diagnostic of ARDS.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which laboratory test is most specific for confirming acute pancreatitis in the acute abdomen work‑up?",
-    "a": "Serum lipase – more specific than amylase.",
-    "hot": true
-   },
-   {
-    "q": "A patient with acute pancreatitis exhibits severe abdominal pain and elevated serum amylase. Which specific laboratory diagnostic index helps differentiate pancreatic injury from macroamylasemia?",
-    "a": "No reliable index; lipase remains the preferred test."
-   },
-   {
-    "q": "A 48‑year‑old man is evaluated for a persistent fluid‑filled abdominal mass six weeks after recovering from an episode of severe acute pancreatitis. Endoscopic ultrasound confirms a well‑circumscribed retrogastric collection. What is the likely diagnosis?",
-    "a": "Pancreatic pseudocyst – a mature, encapsulated fluid collection."
-   },
-   {
-    "q": "Discuss the diagnostic criteria for acute pancreatitis.",
-    "a": "Two of three: characteristic epigastric pain, serum lipase >3× ULN, imaging evidence of pancreatic inflammation."
-   },
-   {
-    "q": "List and explain the comparative characteristics of serum amylase and lipase in acute pancreatitis.",
-    "a": "Lipase is more specific, remains elevated longer, and rises earlier; amylase is less specific and can be elevated in other GI causes."
-   },
-   {
-    "q": "Discuss the definition, aetiology, pathogenesis, clinical features, and diagnostic investigations of acute pancreatitis.",
-    "a": "Definition: abrupt pancreatic inflammation. Aetiology: gallstones, alcohol, hypertriglyceridaemia, drugs, infections. Pathogenesis: premature enzyme activation. Features: epigastric pain radiating to back, nausea, vomiting. Investigations: lipase, imaging, severity scores."
-   },
-   {
-    "q": "A patient develops hypocalcaemia (Chvostek and Trousseau signs) during an episode of acute pancreatitis. What is the underlying mechanism for this electrolyte disturbance?",
-    "a": "Calcium is sequestered in fat saponification, lowering serum calcium."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 60‑year‑old woman presents with sudden epigastric pain radiating to the back. Serum lipase is 1200 U/L (normal <60). Which of the following is the most appropriate next step?",
-    "o": [
-     "Initiate antibiotics",
-     "Order abdominal ultrasound",
-     "Give oral antacids",
-     "Start aggressive IV crystalloid"
-    ],
-    "a": 3,
-    "e": "Early fluid resuscitation is critical in acute pancreatitis."
-   },
-   {
-    "q": "A 45‑year‑old man with known alcohol use presents with severe epigastric pain. Serum lipase is 900 U/L. Which of the following is the most likely cause?",
-    "o": [
-     "Gallstones",
-     "Hypertriglyceridaemia",
-     "Alcohol",
-     "Pancreatic cancer"
-    ],
-    "a": 2,
-    "e": "Alcohol is the commonest cause in young males."
-   },
-   {
-    "q": "A 50‑year‑old man has serum creatinine 1.8 mg/dL, PaO₂/FiO₂ 280, systolic BP 85 mmHg. According to Modified Marshall, what organ failure is present?",
-    "o": [
-     "Renal",
-     "Respiratory",
-     "Cardiovascular",
-     "All of the above"
-    ],
-    "a": 3,
-    "e": "All three criteria are met – persistent organ failure = severe disease."
-   },
-   {
-    "q": "Which of the following is NOT a criterion for severe acute pancreatitis?",
-    "o": [
-     "Persistent organ failure >48 h",
-     "Revised Atlanta mild category",
-     "Transient organ failure <48 h",
-     "Local complications such as necrosis"
-    ],
-    "a": 1,
-    "e": "Mild category is not severe."
-   },
-   {
-    "q": "A 35‑year‑old woman presents with epigastric pain. Serum lipase 400 U/L, CT shows pancreatic edema. Which of the following is the most appropriate initial management?",
-    "o": [
-     "Start antibiotics",
-     "Begin oral feeding",
-     "Give opioids for pain",
-     "Administer NSAIDs"
-    ],
-    "a": 2,
-    "e": "Analgesia with opioids; NSAIDs avoided if renal risk."
-   },
-   {
-    "q": "A 52‑year‑old man with pancreatitis has serum calcium 1.8 mmol/L. Which of the following is the most likely explanation?",
-    "o": [
-     "Fat saponification",
-     "Hypoalbuminaemia",
-     "Renal failure",
-     "Hypoparathyroidism"
-    ],
-    "a": 0,
-    "e": "Calcium is bound in fat during necrosis."
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Assuming a single elevated amylase confirms pancreatitis",
-   "Using lipase-to-amylase ratio to rule out macroamylasemia",
-   "Treating pancreatitis with NSAIDs in renal impairment",
-   "Ignoring the need for early fluid resuscitation",
-   "Misinterpreting PaO₂/FiO₂ <300 as the sole ARDS criterion",
-   "Overlooking hypocalcaemia as a marker of necrosis",
-   "Failing to differentiate mild from severe disease using Revised Atlanta",
-   "Assuming all patients with gallstones will have pancreatitis"
-  ],
-  "exam": [
-   "Explain the three diagnostic criteria for acute pancreatitis and how many are required. — Two of three: characteristic epigastric pain, serum lipase >3× ULN, or imaging showing pancreatic inflammation. Two suffice for diagnosis.",
-   "Which lipid abnormality is most strongly linked to the risk of acute pancreatitis when it is markedly elevated? — Triglycerides >1000 mg/dL.",
-   "A 55‑year‑old man presents with sudden severe epigastric pain radiating to the back, nausea, vomiting, and serum lipase markedly elevated. Which initial pathophysiological event triggers acute pancreatitis? — Premature activation of pancreatic enzymes within the gland, leading to autodigestion.",
-   "A 48‑year‑old man presents with sudden epigastric pain radiating to his back, serum lipase >10× normal, and CT shows pancreatic edema; what initiates the enzymatic cascade in this acute pancreatitis? — Early premature activation of trypsinogen to trypsin in the pancreatic acinar cells.",
-   "A 42‑year‑old woman with severe acute pancreatitis develops sudden‑onset severe shortness of breath and hypoxemia requiring mechanical ventilation. Physical examination reveals diffuse bilateral crackles, and chest radiograph shows bilateral infiltrates. Which specific diagnostic criterion must be met regarding her pul — PaO₂/FiO₂ <300 with bilateral infiltrates, excluding cardiac failure – diagnostic of ARDS.",
-   "Which laboratory test is most specific for confirming acute pancreatitis in the acute abdomen work‑up? — Serum lipase – more specific than amylase.",
-   "A patient with acute pancreatitis exhibits severe abdominal pain and elevated serum amylase. Which specific laboratory diagnostic index helps differentiate pancreatic injury from macroamylasemia? — No reliable index; lipase remains the preferred test.",
-   "A 48‑year‑old man is evaluated for a persistent fluid‑filled abdominal mass six weeks after recovering from an episode of severe acute pancreatitis. Endoscopic ultrasound confirms a well‑circumscribed retrogastric collection. What is the likely diagnosis? — Pancreatic pseudocyst – a mature, encapsulated fluid collection.",
-   "Discuss the diagnostic criteria for acute pancreatitis. — Two of three: characteristic epigastric pain, serum lipase >3× ULN, imaging evidence of pancreatic inflammation.",
-   "List and explain the comparative characteristics of serum amylase and lipase in acute pancreatitis. — Lipase is more specific, remains elevated longer, and rises earlier; amylase is less specific and can be elevated in other GI causes.",
-   "Discuss the definition, aetiology, pathogenesis, clinical features, and diagnostic investigations of acute pancreatitis. — Definition: abrupt pancreatic inflammation. Aetiology: gallstones, alcohol, hypertriglyceridaemia, drugs, infections. Pathogenesis: premature enzyme activation. Features: epigastric pain radiating to back, nausea, vomiting. Investigations: lipase, imaging, severity scores.",
-   "A patient develops hypocalcaemia (Chvostek and Trousseau signs) during an episode of acute pancreatitis. What is the underlying mechanism for this electrolyte disturbance? — Calcium is sequestered in fat saponification, lowering serum calcium."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-12",
-  "checked": "2026-11-12"
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

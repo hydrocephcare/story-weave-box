@@ -1,605 +1,566 @@
 {
  "medical": true,
- "title": "Squamous Cell Carcinoma",
+ "clinicalScope": "Squamous cell carcinoma of the uterine cervix in adult women, with emphasis on East African presentation and low-resource diagnostics",
+ "title": "Squamous Cell Carcinoma of Cervix",
  "subject": "Pathology",
- "summary": "Squamous cell carcinoma (SCC) is a malignant tumour of keratinising epithelium. In low‑resource East African settings it often arises in the cervix, bladder, skin (Marjolin ulcer) or penis, frequently linked to HPV, schistosomiasis or chronic irritation.",
+ "summary": "Cervical squamous cell carcinoma is a cancer that starts in the thin squamous cells lining the outer part of the cervix. It is the commonest cervical malignancy, driven by persistent high-risk HPV infection, and accounts for the majority of cervical cancers in Kenya and East Africa.",
  "aka": [
-  "Keratinising carcinoma"
+  "Cervical SCC",
+  "Squamous cell carcinoma of the cervix uteri",
+  "SCC cervix"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Transformation-zone squamous epithelium of the cervix, driven by persistent high-risk HPV 16 or 18"
+  },
+  {
+   "a": "Red flag",
+   "b": "Postcoital bleeding in any woman, especially HIV-positive; always exclude cervical cancer"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Cervical biopsy showing keratin pearls, intercellular bridges, positive p16 and p63 immunostaining"
+  },
+  {
+   "a": "Key paraneoplastic",
+   "b": "SCC can secrete PTHrP causing humoral hypercalcaemia with suppressed PTH"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "SCC is a cancer of squamous epithelium that shows keratin pearls and intercellular bridges on histology. Diagnosis requires a tissue sample (biopsy or excision) examined by a pathologist.",
+   "h": "Definition and classification",
+   "p": "Squamous cell carcinoma of the cervix arises from the squamous epithelium of the ectocervix and transformation zone. It is the most common cervical cancer type worldwide and in East Africa.",
    "b": [
-    "Biopsy shows nests of atypical squamous cells with keratinisation",
-    "Immunohistochemistry: p16 positivity suggests HPV‑related disease"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Staging follows the TNM system for each organ (e.g., cervix, bladder, skin). T describes size/invasion, N regional nodes, M distant metastases. Stage guides treatment and prognosis.",
-   "b": [
-    "T1‑T4 based on depth of invasion",
-    "N0‑N3 based on nodal involvement",
-    "M0‑M1 for distant spread"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In East Africa the most common aetiologies are:",
-   "b": [
-    "HPV infection (cervix, penis, vulva, vagina)",
-    "Schistosoma haematobium – chronic bladder irritation",
-    "Chronic ulcer or burn scar (Marjolin ulcer)",
-    "Tobacco smoking – lung and oral SCC",
-    "Immunosuppression (HIV) – higher HPV persistence"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation depends on site but typical red‑flag symptoms include:",
-   "b": [
-    "Cervical/vaginal SCC – post‑coital bleeding, foul discharge, pelvic pain",
-    "Bladder SCC – painless haematuria, irritative voiding, recurrent UTIs",
-    "Skin SCC – ulcerated, indurated lesion on scar or chronically inflamed skin",
-    "Penile SCC – ulcer or plaque on glans or shaft, often with foul smell"
-   ]
-  },
-  {
-   "h": "Investigations",
+    "Histologically, cervical SCC shows nests of atypical squamous cells with keratin pearls and intercellular bridges (desmosomes visible on microscopy).",
+    "Well-differentiated SCC retains abundant keratin pearls; poorly differentiated SCC shows minimal keratinisation and more pleomorphic cells.",
+    "Immunohistochemistry confirms squamous lineage: p63, p40, and CK5/6 are positive; diffuse block p16 positivity reflects high-risk HPV integration.",
+    "Adenocarcinoma of the cervix is a separate entity arising from endocervical glands and is not included under SCC.",
+    "Sarcomatoid carcinoma is a rare biphasic variant with both squamous and mesenchymal malignant components.",
+    "SCC accounts for approximately 70 to 80 percent of all invasive cervical cancers; adenocarcinoma comprises most of the remainder."
+   ],
    "t": [
     {
-     "a": "Biopsy / excisional specimen",
-     "b": "Confirms malignant squamous cells and grade – required for any definitive diagnosis"
+     "a": "p16 block positivity",
+     "b": "Confirms high-risk HPV-driven aetiology; diffuse strong staining distinguishes HPV-related SCC from HPV-independent tumours"
     },
     {
-     "a": "HPV DNA or p16 immunostain",
-     "b": "Identifies HPV‑driven tumour – influences prognosis and eligibility for de‑escalated therapy"
-    },
-    {
-     "a": "Ultrasound (abdominal or pelvic) – if biopsy not available",
-     "b": "Detects mass, hydronephrosis or bladder wall thickening; guides referral for imaging"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Screens for lung metastases when CT unavailable"
-    },
-    {
-     "a": "Serum calcium and PTHrP",
-     "b": "Elevated calcium with low PTH suggests humoral hypercalcaemia of malignancy, common in SCC"
+     "a": "p63 / p40",
+     "b": "Squamous differentiation markers; positive in SCC, negative in adenocarcinoma, helping confirm cell of origin"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from local invasion or systemic spread.",
+   "h": "Epidemiology and risk factors",
+   "p": "Cervical SCC is the leading cancer killer among women in Kenya and sub-Saharan Africa. Persistent high-risk HPV infection is necessary but not sufficient; co-factors determine which women progress to invasive cancer.",
    "b": [
-    "Obstructive uropathy from bladder SCC",
-    "Fistula formation (recto‑vaginal, vesico‑vaginal)",
-    "Humoral hypercalcaemia causing confusion, polyuria, renal failure",
-    "Rapid nodal or distant metastasis leading to cachexia"
+    "HPV types 16 and 18 cause the majority of cervical SCC; these high-risk types integrate into the host genome and drive malignant transformation.",
+    "HIV co-infection markedly increases risk; Kenyan women living with HIV have higher rates and faster progression to invasive cervical cancer.",
+    "Early sexual debut, multiple sexual partners, and partner with high parity increase exposure to HPV and co-factors such as chlamydia.",
+    "Long-term oral contraceptive use (five or more years), smoking, and high parity are established co-factors that synergise with HPV.",
+    "Low-resource settings have limited HPV vaccination and cytology screening, so late-stage disease predominates in East Africa.",
+    "Age peak is 40 to 55 years in HIV-endemic regions; younger age at diagnosis compared with high-income countries."
+   ],
+   "t": [
+    {
+     "a": "HIV status",
+     "b": "Immunosuppression reduces HPV clearance; co-infected women progress from CIN to invasive SCC faster"
+    },
+    {
+     "a": "Smoking",
+     "b": "Tobacco carcinogens concentrate in cervical mucus; smoking roughly doubles SCC risk in persistent HPV carriers"
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment combines local control, systemic therapy and symptom relief.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Cervical SCC develops through a well-defined sequence from HPV infection to pre-invasive dysplasia (CIN) to invasive carcinoma. Understanding this sequence underpins screening and early detection.",
    "b": [
-    "Surgery: wide local excision for skin SCC; radical hysterectomy or cystectomy for cervical/bladder disease when feasible",
-    "Radiotherapy: primary modality where surgery is not possible; especially for cervical SCC",
-    "Chemotherapy: platinum‑based doublets (cisplatin + 5‑FU) for advanced disease; avoid nephrotoxic agents if renal function impaired",
-    "Palliative care: bisphosphonates or denosumab for hypercalcaemia, analgesia, wound care for ulcerated lesions"
+    "The cell of origin is the reserve (basal) cell of the transformation zone, where columnar epithelium meets squamous epithelium.",
+    "HPV entry requires micro-abrasions; the viral genome then persists episomally or integrates, disrupting E2 and upregulating E6 and E7.",
+    "Low-grade squamous intraepithelial lesion (LSIL, CIN 1) involves the lower one-third of epithelium and often regresses spontaneously.",
+    "High-grade squamous intraepithelial lesion (HSIL, CIN 2/3) involves two-thirds to full thickness; progression rate to invasion is substantial without treatment.",
+    "Carcinoma in situ (CIN 3) involves full-thickness epithelial dysplasia without basement membrane breach; it is the immediate precursor to invasive SCC.",
+    "Key molecular events include E6-mediated p53 degradation, E7-mediated Rb inactivation, and telomerase activation by HPV E6."
+   ],
+   "t": [
+    {
+     "a": "CIN grading (WHO)",
+     "b": "CIN 1 = lower third; CIN 2 = lower two-thirds; CIN 3 = full thickness or carcinoma in situ"
+    },
+    {
+     "a": "Colposcopy with biopsy",
+     "b": "Localises the lesion; biopsy confirms grade and excludes invasion before treatment planning"
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term surveillance prevents recurrence and detects second primaries.",
+   "h": "Molecular pathogenesis",
+   "p": "High-risk HPV drives cervical SCC through viral oncoproteins that inactivate key tumour suppressors and activate growth pathways. Additional host-genome mutations accumulate during progression.",
    "b": [
-    "Clinical exam every 3‑6 months for 2 years, then annually",
-    "HPV vaccination (if available) for primary prevention",
-    "Treat schistosomiasis with praziquantel to lower bladder SCC risk",
-    "Smoking cessation counseling"
+    "HPV E6 binds E6AP ubiquitin ligase to degrade p53, abolishing cell-cycle arrest and apoptosis in damaged keratinocytes.",
+    "HPV E7 binds and degrades Rb, releasing E2F transcription factors and driving uncontrolled S-phase entry in basal cells.",
+    "Viral integration into the host genome disrupts E2, removing negative feedback on E6/E7 transcription and locking in oncoprotein overexpression.",
+    "Telomerase reverse transcriptase (hTERT) is activated by E6, granting replicative immortality to pre-malignant and malignant cells.",
+    "Host mutations in PIK3CA, EGFR, and epigenetic silencing of repair genes accumulate during progression from CIN to invasive SCC.",
+    "SCC cells can secrete parathyroid hormone-related peptide (PTHrP), causing humoral hypercalcaemia with suppressed PTH—a paraneoplastic feature."
+   ],
+   "t": [
+    {
+     "a": "Serum calcium and PTH",
+     "b": "Elevated calcium with normal or suppressed PTH suggests PTHrP-mediated paraneoplastic hypercalcaemia, seen in SCC"
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic SCC clinically or histologically:",
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Cervical squamous cell carcinoma (SCC) arises from the transformation zone where columnar epithelium meets squamous epithelium. It is the commonest cervical cancer in East Africa, driven by high-risk HPV types 16 and 18.",
    "b": [
-    "Verrucous carcinoma – well‑differentiated, less aggressive variant",
-    "Basal cell carcinoma – pearly papule, rare in mucosal sites",
-    "Chronic ulcer or granuloma – may look similar before biopsy"
+    "Grossly, SCC typically appears as an exophytic or fungating growth at the ectocervix, often ulcerated and friable on contact.",
+    "Endophytic (infiltrative) type causes cervical barrel-shaped enlargement with relatively intact external surface but extensive stromal invasion.",
+    "Microscopically, nests of malignant squamous cells show keratin pearls and intercellular bridges, the hallmarks of squamous differentiation.",
+    "Well-differentiated tumours retain abundant keratin production; poorly differentiated tumours show minimal keratin and more pleomorphic nuclei.",
+    "Immunohistochemistry markers p63 and p40 confirm squamous lineage, distinguishing SCC from adenocarcinoma of the cervix.",
+    "HPV DNA testing or p16 immunostaining supports the diagnosis, as high-risk HPV drives nearly all cervical SCC cases."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation:",
+   "h": "Clinical features: local, spread and general",
+   "p": "Most patients in East Africa present at FIGO stage IIIB or IV because early disease is asymptomatic. The cardinal symptom is postcoital or irregular vaginal bleeding in a woman over 40.",
    "b": [
-    "Normal serum calcium does not exclude early humoral hypercalcaemia; repeat if symptoms develop",
-    "HPV‑negative SCC can still be aggressive – do not rely solely on p16",
-    "Ultrasound may miss small nodal metastases; clinical exam remains essential"
+    "Vaginal bleeding is the earliest symptom; postcoital bleeding is especially characteristic of cervical SCC.",
+    "Profuse malodorous watery or blood-stained discharge develops as the tumour ulcerates and becomes secondarily infected.",
+    "Pelvic or lumbar pain suggests parametrial invasion or ureteric obstruction causing hydronephrosis.",
+    "Advanced disease causes unilateral or bilateral leg oedema from pelvic lymphatic or venous obstruction by enlarged nodes.",
+    "Fistula formation—vesicovaginal or rectovaginal—is a hallmark of late-stage locally advanced cervical SCC.",
+    "Cachexia, anaemia from chronic bleeding, and uraemia from obstructive uropathy are late general features."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Cervical SCC spreads mainly by direct extension and lymphatic routes; haematogenous spread is late and uncommon. Understanding these pathways guides staging and radiotherapy field design.",
+   "b": [
+    "Direct extension: laterally into the parametrium (cardinal ligaments), anteriorly to bladder, posteriorly to rectum.",
+    "Downward spread into the upper vagina; tumour reaching the lower third upstages to FIGO stage IIIA.",
+    "Lymphatic spread follows predictable chains: first parametrial, then obturator, internal and external iliac nodes.",
+    "Para-aortic nodes are involved by retrograde lymphatic spread; pelvic node status determines FIGO stage IIIC1.",
+    "Haematogenous spread is rare but can reach lungs, liver, or bones in very advanced disease.",
+    "Ureteric obstruction at the trigone level causes hydronephrosis and is a major cause of renal failure."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis requires tissue confirmation; staging in low-resource settings relies on clinical examination under anaesthesia plus imaging when available. FIGO 2018 staging is predominantly clinical.",
+   "b": [
+    "Visual inspection with acetic acid (3–5%) turns abnormal epithelium white (acetowhite change), guiding biopsy site selection.",
+    "Cervical biopsy (preferably punch biopsy of the lesion) is the gold standard; histology confirms SCC and grade.",
+    "HPV DNA testing identifies high-risk types 16 and 18; positive result supports diagnosis and guides screening programmes.",
+    "CT abdomen and pelvis with contrast assesses parametrial extension, pelvic nodes, and hydronephrosis for FIGO staging.",
+    "Chest X-ray screens for pulmonary metastasis; in East Africa it is often the only available cross-sectional imaging.",
+    "Intravenous pyelogram or ultrasound kidneys detect hydronephrosis, which automatically upstages disease to FIGO stage IIIB."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "In a woman from East Africa presenting with a friable cervix, contact bleeding, or a pelvic mass with hydronephrosis, several diagnoses compete. The key is to distinguish invasive cervical SCC from its precursors, other genital malignancies, and benign mimics that can coexist.",
+   "b": [
+    "Chronic cervicitis from infection (Chlamydia, gonorrhoea, tuberculosis) causes cervical induration and bleeding but lacks a discrete exophytic mass on biopsy.",
+    "Vaginal intraepithelial neoplasia (VAIN) presents as white or pigmented mucosal patches; colposcopy with directed biopsy distinguishes it from frank invasion.",
+    "Gestational trophoblastic disease presents with irregular bleeding and elevated beta-hCG; ultrasound shows a snowstorm pattern unlike the solid cervical mass of SCC.",
+    "Endocervical adenocarcinoma arises from the transformation zone but tends to grow endophytically; histology shows glandular differentiation, not keratin pearls.",
+    "Carcinoma of the vulva may extend to the cervix but is primarily an external lesion; careful inspection and biopsy localise the primary site.",
+    "Leiomyoma of the cervix is a benign smooth-tumour mimic; firm, whorled on section, and lacks the friability and atypia of malignancy."
+   ],
+   "t": [
+    {
+     "a": "Colposcopy with directed biopsy",
+     "b": "Gold standard to distinguish CIN, VAIN, and invasive SCC; acetowhite epithelium with atypical vessels suggests high-grade disease."
+    },
+    {
+     "a": "HPV DNA testing",
+     "b": "Identifies high-risk HPV types 16 and 18 as causative agents; positive result supports diagnosis but does not confirm invasion."
+    },
+    {
+     "a": "CT or MRI pelvis",
+     "b": "Assesses parametrial involvement, bladder or rectal invasion, and pelvic lymphadenopathy for FIGO staging."
+    },
+    {
+     "a": "Cystoscopy and proctoscopy",
+     "b": "Required when tumour appears to invade bladder or rectum; identifies mucosal involvement that upstages to Stage IVA."
+    }
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "Cervical SCC is staged using the FIGO (International Federation of Gynecology and Obstetrics) system, which is predominantly clinical. Staging determines whether a patient receives surgery, radiotherapy, or chemo-radiation, making accurate staging the single most important prognostic step.",
+   "b": [
+    "Stage I: tumour confined to the cervix; IA is stromal invasion 5 or fewer mm deep, IB is clinically visible or greater than 5 mm depth of invasion.",
+    "Stage II: tumour extends beyond the uterus but not to the pelvic wall or lower third of vagina; IIA spares parametria, IIB involves parametria.",
+    "Stage III: tumour reaches pelvic wall, or involves lower third of vagina, or causes hydronephrosis or non-functioning kidney, or has pelvic nodes.",
+    "Stage IV A: tumour invades bladder or rectal mucosa confirmed on cystoscopy or proctoscopy; IV B: distant organs such as lung, liver, or bone.",
+    "Histological grading (Broders): Grade 1 is well-differentiated with abundant keratin pearls; Grade 3 is poorly differentiated with minimal keratinisation.",
+    "Parametrial involvement (Stage IIB) is the critical surgical threshold; once present, radical hysterectomy is abandoned in favour of chemo-radiation."
+   ],
+   "t": [
+    {
+     "a": "FIGO Stage I vs IIB",
+     "b": "Stage I is surgically curable; Stage IIB (parametrial spread) requires concurrent chemo-radiation, not surgery alone."
+    },
+    {
+     "a": "Hydronephrosis on imaging",
+     "b": "Automatically upstages to at least Stage IIIB regardless of tumour size, indicating pelvic wall or ureteric obstruction."
+    },
+    {
+     "a": "Pelvic lymph node status",
+     "b": "Positive pelvic or supraclavicular nodes upstage to IIIC or IVB respectively, shifting management to systemic therapy."
+    }
+   ]
+  },
+  {
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment follows FIGO stage: early disease is surgically resectable, locally advanced disease requires platinum-based chemo-radiation, and metastatic disease receives palliative systemic therapy. In East African settings, late presentation means many patients present at Stage III–IV.",
+   "b": [
+    "Stage IA1 with no lymphovascular space invasion: simple hysterectomy is sufficient; fertility-sparing trachelectomy may be considered in selected young women.",
+    "Stage IB to IIA: radical hysterectomy with pelvic lymphadenectomy (Wertheim procedure) is the standard surgical approach for fit patients.",
+    "Stage IIB to IVA: concurrent cisplatin-based chemoradiation (external beam plus intracavitary brachytherapy) is the curative-intent standard of care.",
+    "Stage IVB or recurrent disease: platinum-based combination chemotherapy (cisplatin or carboplatin with paclitaxel) provides palliative disease control.",
+    "Brachytherapy (internal radiation source placed in the uterine cavity and vagina) is essential for all radiotherapy-treated cervical cancers and improves local control.",
+    "Uncontrolled haemorrhage from an advanced tumour may require pelvic packing, vaginal packing with adrenaline, or emergency pelvic angiographic embolisation as a bridge."
+   ],
+   "t": [
+    {
+     "a": "Radical hysterectomy vs chemo-radiation",
+     "b": "Surgery suits Stage I–IIA; chemo-radiation suits Stage IIB–IVA; combining both modalities increases toxicity without survival benefit."
+    },
+    {
+     "a": "Brachytherapy alone vs external beam alone",
+     "b": "Brachytherapy delivers the highest tumicidal dose to the cervix; omitting it significantly reduces local control rates in advanced disease."
+    },
+    {
+     "a": "Bevacizumab addition",
+     "b": "Adding this anti-VEGF agent to chemoradiation in Stage IVB improves survival but risks fistula formation, especially with prior tumour necrosis."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Cisplatin is the radiosensitiser and backbone drug for cervical SCC; carboplatin substitutes when cisplatin is contraindicated. Paclitaxel and cisplatin together form the standard palliative regimen for metastatic or recurrent disease.",
+   "b": [
+    "Cisplatin: cross-links DNA at the N7 position of guanine, blocking replication; given intravenously; renally excreted with minimal hepatic metabolism.",
+    "Cisplatin toxicity: dose-limiting nephrotoxicity, irreversible ototoxicity (high-frequency hearing loss), severe emesis, and peripheral neuropathy; monitor creatinine and audiometry.",
+    "Cisplatin prevention: aggressive pre- and post-hydration with saline, mannitol diuresis, and modern 5-HT3 antagonist plus dexamethasone antiemetics reduce acute toxicity.",
+    "Carboplatin: same DNA cross-linking mechanism but dosed by calculated glomerular filtration rate (Calvert formula); less nephrotoxic and neurotoxic but more myelosuppressive.",
+    "Paclitaxel: stabilises microtubules preventing mitotic spindle depolymerisation; causes peripheral neuropathy, neutropenia, and hypersensitivity reactions requiring premedication with corticosteroids and antihistamines.",
+    "Bevacizumab: monoclonal antibody against VEGF-A, inhibiting tumour angiogenesis; key toxicity is hypertension, proteinuria, impaired wound healing, and risk of fistula or perforation."
+   ],
+   "t": [
+    {
+     "a": "Creatinine monitoring before cisplatin",
+     "b": "Ensures adequate renal function; cisplatin is contraindicated if creatinine clearance is significantly reduced due to nephrotoxic accumulation."
+    },
+    {
+     "a": "Full blood count before each chemotherapy cycle",
+     "b": "Detects nadir neutropenia and anaemia; dose delay or reduction prevents febrile neutropenia and its infectious complications."
+    },
+    {
+     "a": "Audiometry before and during cisplatin",
+     "b": "Documents high-frequency hearing loss early; cumulative ototoxicity is dose-dependent and irreversible, guiding switch to carboplatin."
+    },
+    {
+     "a": "Blood pressure and urine dipstick on bevacizumab",
+     "b": "Detects hypertension and proteinuria, the earliest signs of anti-VEGF vascular toxicity requiring dose interruption or discontinuation."
+    }
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Cervical squamous cell carcinoma causes life-threatening complications through local invasion and treatment sequelae. In East Africa, advanced-stage disease at presentation means these complications are common and often the reason for emergency admission.",
+   "b": [
+    "Severe vaginal haemorrhage from tumour erosion into vaginal walls or adjacent vessels; requires vaginal packing, tranexamic acid, and urgent gynaecology referral for haemostatic radiotherapy.",
+    "Obstructive uropathy: tumour compresses or invades ureters causing hydronephrosis, uraemia, and anuria; the commonest cause of renal death in cervical cancer.",
+    "Renal failure from bilateral hydronephrosis; percutaneous nephrostomy or ureteric stenting relieves obstruction and may preserve renal function enough to allow definitive treatment.",
+    "Fistula formation: vesicovaginal or rectovaginal fistula develops from tumour necrosis or post-radiotherapy tissue damage, causing continuous urinary or faecal incontinence per vagina.",
+    "Sepsis from necrotic tumour tissue, urinary tract infection above obstruction, or post-procedural infection; a major cause of pyaemia and death in late-stage disease.",
+    "Pelvic thrombosis and pulmonary embolism: advanced pelvic tumour compresses iliac veins creating venous stasis; cancer itself adds a hypercoagulable state increasing thrombotic risk."
+   ],
+   "t": [
+    {
+     "a": "Clinical clue to obstructive uropathy",
+     "b": "Uraemia with hydronephrosis on ultrasound in a cervical cancer patient indicates Stage IIIB or higher disease and requires urgent drainage before other treatment."
+    },
+    {
+     "a": "Vaginal packing for haemorrhage",
+     "b": "First-line emergency measure; if bleeding persists, emergency pelvic angiography with embolisation or haemostatic radiotherapy is needed."
+    },
+    {
+     "a": "Fistula timing",
+     "b": "Malignant fistulae presenting within six months of radiotherapy suggest radiation damage; later fistulae suggest persistent or recurrent tumour."
+    }
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "Cervical cancer prognosis depends heavily on stage at diagnosis. In East Africa most women present with Stage IIIB or IV disease because screening access is limited, making five-year survival poor compared to high-resource settings.",
+   "b": [
+    "Visual inspection with acetic acid (VIA) applies 5% acetic acid to the cervix; acetowhite epithelium that persists for 15 minutes or more indicates high-grade lesion or cancer.",
+    "Visual inspection with Lugol's iodine (VLI) shows non-staining (iodine-negative) areas suggesting glycogen-poor dysplastic or malignant epithelium requiring further evaluation.",
+    "HPV DNA testing is increasingly used as primary screening; detection of high-risk HPV types 16 or 18 triggers genotyping and triage to cytology or direct treatment.",
+    "Stage I disease treated surgically has a five-year survival above 70%; Stage IV disease has survival below 15% even with treatment.",
+    "Post-treatment follow-up includes clinical examination, cytology, and assessment for recurrence; most recurrences occur within two years of completing primary therapy.",
+    "Hypercalcaemia due to PTHrP secretion is a paraneoplastic complication of cervical SCC; normal PTH with elevated calcium confirms a paraneoplastic source and indicates poor prognosis."
+   ],
+   "t": [
+    {
+     "a": "VIA result interpretation",
+     "b": "Acetowhite change visible at 15 minutes or more is positive; refers patient to colposcopy or same-day cryotherapy if CIN, or biopsy if invasive cancer suspected."
+    },
+    {
+     "a": "HPV DNA testing",
+     "b": "Detects high-risk HPV types 16 and 18; positive result requires triage by cytology or VIA to identify women needing treatment or referral."
+    },
+    {
+     "a": "Recurrence detection",
+     "b": "Most local recurrences present as vaginal vault induration or mass on examination; biopsy confirms; imaging assesses distant spread before re-treatment planning."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of severe haematuria with clot retention",
-  "Rapidly enlarging ulcerated skin lesion with foul discharge",
-  "New onset confusion, polyuria and serum calcium >12 mg/dL"
+  "Heavy vaginal bleeding soaking more than one pad per hour",
+  "Complete inability to pass urine suggesting bilateral ureteric obstruction",
+  "New onset swelling of both legs suggesting pelvic venous or lymphatic obstruction",
+  "Fever with foul purulent vaginal discharge suggesting pelvic sepsis or tumour necrosis",
+  "Severe loin pain with fever suggesting obstructive uropathy and urosepsis",
+  "Unilateral or bilateral leg pain with swelling suggesting deep vein thrombosis"
  ],
  "faq": [
   {
-   "q": "Why is HPV testing important in SCC?",
-   "a": "HPV positivity predicts better response to radiotherapy and may allow treatment de‑escalation."
+   "q": "What is the most common histological type of cervical cancer in East Africa?",
+   "a": "Squamous cell carcinoma accounts for approximately 75 to 80 percent of cervical cancers, with adenocarcinoma making up most of the remainder."
   },
   {
-   "q": "Can SCC cause high calcium without bone metastasis?",
-   "a": "Yes, SCC often secretes PTH‑related peptide, causing humoral hypercalcaemia."
+   "q": "Why does cervical squamous cell carcinoma cause hypercalcaemia less commonly than lung squamous cell carcinoma?",
+   "a": "Parathyroid hormone-related peptide secretion is a classic paraneoplastic feature of lung squamous cell carcinoma; it is uncommon in cervical squamous cell carcinoma."
   },
   {
-   "q": "What is the role of surgery in bladder SCC in low‑resource settings?",
-   "a": "Radical cystectomy offers the best chance of cure but may be limited; partial cystectomy or palliative radiotherapy are alternatives."
+   "q": "Can cervical squamous cell carcinoma be cured if detected at an early stage?",
+   "a": "Yes, stage IA to IIA disease treated with surgery or radiotherapy has high cure rates; late presentation remains the main barrier in low-resource settings."
   }
  ],
  "exam": [
-  "A 55‑year‑old woman from a rural clinic presents with post‑coital bleeding; what is your next diagnostic step and why? — Obtain a cervical biopsy to confirm SCC; visual inspection alone cannot rule out malignancy.",
-  "How does chronic Schistosoma haematobium infection lead to bladder SCC? — Repeated irritation causes squamous metaplasia, which can undergo malignant transformation.",
-  "A patient with known lung SCC develops confusion and a calcium of 13 mg/dL; what does this indicate and how should you manage it? — Suggests humoral hypercalcaemia; give IV fluids, bisphosphonate, and test PTHrP.",
-  "What are the key histological features that differentiate SCC from verrucous carcinoma? — SCC shows keratin pearls and atypia; verrucous carcinoma is well‑differentiated with minimal atypia and pushing borders.",
-  "In a setting without CT, how would you stage a cervical SCC? — Use clinical exam for tumour size, palpate parametrial involvement, assess nodal status, and perform chest X‑ray for distant spread.",
-  "Why is cisplatin preferred over methotrexate in advanced SCC when renal function is borderline? — Cisplatin has higher response rates; methotrexate is more nephrotoxic and less effective in SCC.",
-  "What red‑flag symptom would prompt urgent referral for a penile ulcer? — Rapidly enlarging ulcer with foul smell or bleeding, suggesting invasive SCC.",
-  "Explain why smoking cessation is part of SCC management even after tumour removal. — Ongoing tobacco exposure increases risk of second primary tumours and impairs wound healing."
+  "A 45-year-old woman presents with contact bleeding. What is your immediate next step? — Visual inspection with speculum, then cervical biopsy; in East African settings VIA may be used for screening but biopsy is needed for diagnosis.",
+  "How do you differentiate cervical squamous cell carcinoma from adenocarcinoma clinically? — Both present with contact bleeding; definitive differentiation requires histology; SCC more commonly arises from the transformation zone visible on the ectocervix.",
+  "A patient with bulky cervical cancer has bilateral hydronephrosis and raised creatinine. What is your next management step? — Urgent nephrostomy or ureteric stenting to relieve obstruction before definitive chemoradiation can proceed.",
+  "Why is FIGO staging preferred over TNM staging for cervical cancer? — FIGO staging is clinically based, incorporating cystoscopy and proctoscopy, which is essential where surgical-pathological correlation is limited.",
+  "What paraneoplastic syndrome is associated with squamous cell carcinoma and which histological subtype is most notorious for it? — Hypercalcaemia due to parathyroid hormone-related peptide; most classically associated with lung squamous cell carcinoma.",
+  "A cervical biopsy shows squamous cell carcinoma. What are the three routes of spread? — Direct extension into parametrium and vagina; lymphatic spread to pelvic and para-aortic nodes; haematogenous spread is late and uncommon.",
+  "Describe the FIGO stage IIA cervical cancer. — Carcinoma invades beyond the uterus but involves the upper two-thirds of the vagina without parametrial involvement.",
+  "Why might a patient with advanced cervical SCC present with lower limb oedema? — Tumour compression of pelvic lymphatics or veins, or bilateral iliofemoral lymph node involvement obstructing drainage.",
+  "What histological features confirm squamous cell carcinoma of the cervix on biopsy? — Keratin pearls, intercellular bridges, and positive immunohistochemistry for p63 and p40.",
+  "A 50-year-old with cervical SCC has a calcium of 3.0 and normal PTH. What is the mechanism? — Tumour secretion of parathyroid hormone-related peptide causing humoral hypercalcaemia; more typical of lung SCC but possible in cervical SCC.",
+  "What is the role of HPV testing in cervical squamous cell carcinoma? — HPV types 16 and 18 are the main high-risk types; testing aids screening and risk stratification but biopsy remains the diagnostic gold standard.",
+  "Why is delay in diagnosis particularly common for cervical squamous cell carcinoma in East Africa? — Limited screening access, low health literacy, presentation only at advanced stages, and referral delays from peripheral facilities."
+ ],
+ "mcqs": [
+  {
+   "q": "A 52-year-old woman with a biopsy-proven squamous cell carcinoma of the cervix presents with bone pain, confusion, and serum calcium of 3.2 mmol/L. PTH is suppressed. Which mechanism best explains her hypercalcaemia?",
+   "o": [
+    "Osteolytic metastases releasing cytokines from bone",
+    "Ectopic secretion of parathyroid hormone-related peptide (PTHrP) by the tumour",
+    "Excess 1,25-dihydroxyvitamin D production by tumour cells",
+    "Primary parathyroid gland hyperplasia",
+    "Tumour-induced hypophosphataemia driving calcium release"
+   ],
+   "a": 1,
+   "e": "Squamous cell carcinoma classically causes humoral hypercalcaemia of malignancy via PTHrP secretion. Suppressed PTH excludes primary hyperparathyroidism. Osteolytic metastases are uncommon in early cervical cancer. Ectopic calcitriol production is more typical of lymphoma."
+  },
+  {
+   "q": "A 48-year-old woman with cervical squamous cell carcinoma has a normal-sized uterus on examination but imaging shows tumour extending to the lower third of the vagina without reaching the pelvic wall. According to FIGO staging, what is the stage?",
+   "o": [
+    "Stage IIA",
+    "Stage IIB",
+    "Stage IIIA",
+    "Stage IIIB",
+    "Stage IVA"
+   ],
+   "a": 2,
+   "e": "FIGO Stage IIIA: tumour involves the lower third of the vagina but does not extend to the pelvic wall. Stage IIIB requires pelvic wall involvement or hydronephrosis. Stage IIA involves the upper two-thirds of the vagina only."
+  },
+  {
+   "q": "A 55-year-old woman with advanced cervical squamous cell carcinoma presents with bilateral lower limb oedema and uremia. Imaging shows hydronephrosis bilaterally. Which feature of cervical cancer spread best explains these findings?",
+   "o": [
+    "Haematogenous spread to the renal parenchyma",
+    "Lateral extension of tumour into the parametrium compressing the ureters",
+    "Retrograde lymphatic spread causing renal vein thrombosis",
+    "Direct invasion through the bladder wall into the ureteric orifices",
+    "Paraneoplastic syndrome causing functional renal failure"
+   ],
+   "a": 1,
+   "e": "Cervical cancer spreads laterally into the parametrium, where it compresses or obstructs the ureters, causing hydronephrosis and post-renal failure. Haematogenous spread to kidneys is rare. Direct ureteric orifice invasion is not the typical mechanism."
+  },
+  {
+   "q": "A 45-year-old woman with a cervical biopsy showing squamous cell carcinoma has the stain profile: p16 positive, p63 positive, CK5/6 positive. Which additional finding on histology would most strongly confirm squamous differentiation?",
+   "o": [
+    "Glandular mucin production within stromal glands",
+    "Keratin pearls and intercellular bridges",
+    "Psammoma bodies in a papillary pattern",
+    "Amyloid deposition with Congo red staining",
+    "Mucin-secreting signet ring cells"
+   ],
+   "a": 1,
+   "e": "Keratin pearls and intercellular bridges are hallmark features of squamous differentiation. p63 and CK5/6 support squamous lineage. Glandular mucin and signet ring cells indicate adenocarcinoma. Psammoma bodies suggest papillary serous carcinoma."
+  },
+  {
+   "q": "A 50-year-old woman with FIGO Stage IIB cervical squamous cell carcinoma is planned for chemoradiation. Which investigation is essential before treatment to exclude bladder or rectal mucosal involvement?",
+   "o": [
+    "Abdominal ultrasound",
+    "CT chest",
+    "Cystoscopy and proctoscopy",
+    "MRI pelvis",
+    "PET-CT whole body"
+   ],
+   "a": 2,
+   "e": "Cystoscopy and proctoscopy are required to assess bladder and rectal mucosal invasion, which would upstage the cancer to Stage IVA. MRI helps assess parametrial involvement but does not reliably evaluate mucosal surfaces."
+  },
+  {
+   "q": "A 58-year-old woman with cervical squamous cell carcinoma presents with massive vaginal haemorrhage unresponsive to conservative packing. Which anatomical feature of cervical cancer makes this a life-threatening emergency?",
+   "o": [
+    "Tumour erosion into a major vessel such as the uterine or internal iliac artery",
+    "Tumour-induced disseminated intravascular coagulation",
+    "Rupture of a concurrent ovarian cyst",
+    "Venous thromboembolism causing hypovolaemic shock",
+    "Uraemia from obstructive nephropathy causing platelet dysfunction"
+   ],
+   "a": 0,
+   "e": "Advanced cervical cancer can erode into adjacent major pelvic vessels (uterine, internal iliac), causing catastrophic haemorrhage. This is a recognised oncological emergency. DIC and uraemia-related coagulopathy are less common primary causes of massive bleeding."
+  },
+  {
+   "q": "A 52-year-old woman with FIGO Stage IIB cervical squamous cell carcinoma is planned for radical pelvic radiotherapy. Which chemotherapy agent is given concurrently as a radiosensitiser?",
+   "o": [
+    "Paclitaxel weekly",
+    "Cisplatin weekly",
+    "Doxorubicin every three weeks",
+    "Carboplatin monthly",
+    "5-Fluorouracil continuous infusion"
+   ],
+   "a": 1,
+   "e": "Weekly cisplatin is the standard concurrent radiosensitiser with pelvic radiotherapy for locally advanced cervical cancer. Paclitaxel, doxorubicin, carboplatin, and 5-fluorouracil are not the established standard radiosensitiser in this setting."
+  },
+  {
+   "q": "A 45-year-old woman with advanced cervical cancer presents with absent urine output, bilateral hydronephrosis, and serum creatinine of 480 micromol/L on ultrasound. What is the most appropriate immediate management?",
+   "o": [
+    "Emergency hysterectomy",
+    "Bilateral percutaneous nephrostomy",
+    "Hemodialysis alone",
+    "Intravenous fluids and observation",
+    "Bilateral ureteric stenting only"
+   ],
+   "a": 1,
+   "e": "Obstructive uropathy from advanced cervical cancer requires urgent urinary decompression. Percutaneous nephrostomy is often preferred when retrograde stenting fails or is technically difficult due to cervical tumour obliteration. Dialysis alone does not relieve obstruction."
+  },
+  {
+   "q": "A 48-year-old woman with biopsy-proven cervical squamous cell carcinoma has a normal serum calcium but a markedly elevated parathyroid hormone-related peptide (PTHrP). Which additional primary site should be actively excluded?",
+   "o": [
+    "Hepatocellular carcinoma",
+    "Lung squamous cell carcinoma",
+    "Colorectal adenocarcinoma",
+    "Thyroid follicular carcinoma",
+    "Osteosarcoma"
+   ],
+   "a": 1,
+   "e": "PTHrP-mediated hypercalcaemia is most characteristic of squamous cell carcinoma, especially of the lung. Although cervical SCC can rarely secrete PTHrP, lung SCC is the most common source and must be excluded when PTHrP is elevated."
+  },
+  {
+   "q": "A 55-year-old woman with cervical cancer has completed radical radiotherapy. Six weeks later, she develops profuse vaginal bleeding with clot formation and a haemoglobin of 55 g/L. What is the most likely cause?",
+   "o": [
+    "Radiation cystitis",
+    "Tumour recurrence at the vault",
+    "Radiation-induced necrosis with fistula formation",
+    "Pelvic thrombophlebitis",
+    "Ureteric obstruction with reflex haematuria"
+   ],
+   "a": 2,
+   "e": "Early massive haemorrhage after pelvic radiotherapy for cervical cancer is classically due to radiation-induced tissue necrosis and fistula formation, not tumour recurrence. Six weeks post-radiotherapy is too early for recurrence to cause such bleeding."
+  },
+  {
+   "q": "A 44-year-old HIV-positive woman with invasive cervical squamous cell carcinoma is being counselled about prognosis. Which statement about HIV-associated cervical cancer is correct?",
+   "o": [
+    "It is exclusively adenocarcinoma, not squamous cell carcinoma",
+    "It presents only at Stage I due to screening",
+    "It tends to present at a younger age and at a more advanced stage",
+    "It has a better prognosis than HIV-negative cervical cancer",
+    "HPV vaccination eliminates the risk entirely"
+   ],
+   "a": 2,
+   "e": "HIV-positive women with cervical cancer tend to present at a younger age and at more advanced FIGO stages due to impaired immune surveillance and limited access to screening. The disease is still predominantly squamous cell carcinoma, not exclusively adenocarcinoma."
+  },
+  {
+   "q": "A 50-year-old woman with FIGO Stage IIIB cervical squamous cell carcinoma has a large exophytic tumour extending to the pelvic sidewall. Which investigation is most important for confirming that the parametria are involved?",
+   "o": [
+    "Abdominal X-ray",
+    "MRI of the pelvis",
+    "Bone scan",
+    "Liver function tests",
+    "Sputum cytology"
+   ],
+   "a": 1,
+   "e": "MRI of the pelvis is the most accurate imaging modality for assessing parametrial involvement and local tumour extent in cervical cancer, directly guiding FIGO staging. Abdominal X-ray, bone scan, liver function tests, and sputum cytology do not assess parametrial invasion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the key microscopic features that distinguish cervical squamous cell carcinoma from benign cervical epithelium?",
+   "marks": 5,
+   "answer": "Invasive nests of atypical squamous cells infiltrate the stroma. Cells show pleomorphic nuclei, increased nuclear‑to‑cytoplasmic ratio, irregular chromatin, prominent nucleoli, and abnormal mitoses. Keratin pearls may be present. The basement membrane is breached, unlike in benign dysplasia where the membrane remains intact."
+  },
+  {
+   "q": "Which HPV types are most strongly associated with cervical squamous cell carcinoma and how do they contribute to carcinogenesis?",
+   "marks": 5,
+   "answer": "HPV types 16 and 18 are most strongly linked. Their E6 and E7 oncoproteins inactivate p53 and retinoblastoma protein, respectively, leading to uncontrolled cell proliferation, genomic instability and progression from high‑grade intra‑epithelial lesion to invasive carcinoma."
+  },
+  {
+   "q": "List the FIGO 2024 staging criteria for cervical squamous cell carcinoma up to stage III.",
+   "marks": 5,
+   "answer": "Stage I: carcinoma confined to cervix (IA microscopic, IB clinically visible). Stage II: spread beyond uterus but not to pelvic wall or lower third vagina (IIA limited to upper two‑thirds vagina, IIB parametrial involvement). Stage III: extension to lower third vagina (IIIA) or to pelvic wall, hydronephrosis, or non‑functioning kidney (IIIB)."
+  },
+  {
+   "q": "What is the most common paraneoplastic syndrome associated with advanced cervical squamous cell carcinoma and its biochemical hallmark?",
+   "marks": 5,
+   "answer": "Humoral hypercalcaemia of malignancy caused by tumour secretion of parathyroid hormone‑related peptide (PTHrP). Laboratory shows elevated calcium with suppressed or normal PTH."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathogenesis, clinical presentation, diagnostic work‑up and management of cervical squamous cell carcinoma in low‑resource settings.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Cervical squamous cell carcinoma arises from persistent infection with high‑risk HPV, chiefly types 16 and 18. Viral integration disrupts E6/E7 regulation, leading to p53 and Rb inactivation, genomic instability and progression from low‑grade to high‑grade intra‑epithelial neoplasia and finally invasive carcinoma. **Clinical Presentation (5 marks)** Women typically present after age 40 with post‑coital bleeding, intermenstrual spotting, or a foul vaginal discharge. Advanced disease may cause pelvic pain, urinary frequency, rectal pressure, or weight loss. In East African settings, late presentation is common due to limited screening. **Diagnostic Work‑up (5 marks)** Visual inspection with acetic acid (VIA) or Pap smear identifies precancerous changes. Confirmatory diagnosis requires a punch or cone biopsy showing invasive squamous nests breaching the basement membrane. Staging uses the FIGO 2024 system based on clinical examination, pelvic exam, and limited imaging (ultrasound or plain radiograph) when CT/MRI are unavailable. Baseline labs include full blood count, renal function and calcium to detect paraneoplastic hypercalcaemia. **Management (5 marks)** Early stage (IA‑IB) is treated with radical hysterectomy plus pelvic lymphadenectomy when surgical expertise exists; otherwise, definitive radiotherapy (external beam plus brachytherapy) is used. For locally advanced disease (II‑III), concurrent chemoradiation with weekly cisplatin is standard, but in low‑resource hospitals single‑modality radiotherapy may be the only option. Palliative care addresses pain, bleeding, and hypercalcaemia with hydration, bisphosphonates, and analgesics. Follow‑up includes regular VIA or Pap testing and symptom review."
+  },
+  {
+   "q": "Explain the routes of spread, common complications and emergency presentations of cervical squamous cell carcinoma, and outline appropriate immediate interventions.",
+   "marks": 20,
+   "answer": "**Routes of Spread (5 marks)** The tumour extends directly into the parametrium, vagina, bladder and rectum. Lymphatic dissemination follows the obturator, internal and external iliac nodes, then para‑aortic nodes. Hematogenous spread may seed lungs, liver and bone in late stages. **Common Complications (5 marks)** Severe vaginal bleeding from tumour erosion, obstructive uropathy causing hydronephrosis, fistula formation between vagina and bladder or rectum, and humoral hypercalcaemia due to PTHrP secretion. Chronic pain and anemia are frequent sequelae. **Emergency Presentations (5 marks)** Massive haemorrhage requiring rapid transfusion, acute renal failure from obstructive uropathy, and hypercalcaemic crisis with altered mental status. Each demands prompt stabilization. **Immediate Interventions (5 marks)** For massive bleeding: apply a vaginal pack, give IV crystalloids, cross‑match blood and transfuse; consider urgent radiotherapy or arterial embolisation if available. For obstructive uropathy: insert a ureteric stent or percutaneous nephrostomy to relieve pressure. For hypercalcaemic crisis: aggressive IV hydration, loop diuretics after re‑hydration, and bisphosphonate infusion if accessible. All patients should receive analgesia, broad‑spectrum antibiotics if infection is suspected, and early referral to oncology for definitive therapy."
+  }
  ],
  "related": [
-  "Human papillomavirus infection",
-  "Schistosomiasis and bladder cancer",
-  "Marjolin ulcer",
-  "Humoral hypercalcaemia of malignancy",
-  "Cervical cancer staging",
-  "Skin cancer management"
+  "Human papillomavirus and cervical carcinogenesis",
+  "FIGO staging of cervical cancer",
+  "VIA and VILI screening in low-resource settings",
+  "Chemoradiation for locally advanced cervical cancer",
+  "Cervical intraepithelial neoplasia",
+  "Obstructive uropathy in pelvic malignancy",
+  "Palliative management of advanced cervical cancer",
+  "HPV vaccination programmes in Africa"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam reveal the site, risk factors and local invasion of SCC and help differentiate it from mimics.",
-    "b": [
-     "Duration and evolution of the lesion or symptom (weeks vs months).",
-     "Site‑specific symptoms: bleeding, dysphagia, urinary changes, pain, ulceration, foul discharge.",
-     "Risk‑factor enquiry: tobacco, alcohol, HPV exposure, freshwater contact, chronic ulcer or scar, schistosomiasis, HIV status, immunosuppression, occupational irritants.",
-     "Systemic red‑flags: weight loss, night sweats, bone pain, hypercalcaemia symptoms.",
-     "Previous lesions or treatments, family cancer history, vaccination status (HPV)."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Identify size, colour, ulceration, induration, or exophytic growth; a raised, keratinised nodule suggests SCC, but cannot determine depth of invasion."
-     },
-     {
-      "a": "Palpation for induration",
-      "b": "Firm, fixed tissue indicates deeper invasion or desmoplastic reaction; mobility suggests superficial disease; cannot measure exact depth."
-     },
-     {
-      "a": "Regional lymph node exam",
-      "b": "Palpate for size >1 cm, fixation, matting; positive nodes raise N stage but cannot differentiate reactive from metastatic without imaging."
-     },
-     {
-      "a": "Digital rectal or pelvic exam (when indicated)",
-      "b": "Detect fixation, nodularity, or ulceration of rectum, vagina or prostate; a fixed mass suggests T3/T4 disease, but cannot stage exact depth."
-     },
-     {
-      "a": "Airway assessment for upper‑airway SCC",
-      "b": "Observe stridor, voice change, cough; bedside cannot quantify airway narrowing – requires endoscopy."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer the key clinical questions of histology, extent, nodal status and distant spread; include alternatives for low‑resource settings.",
-    "b": [
-     "Biopsy (incisional or excisional) – confirms SCC; keratin pearls and intercellular bridges are diagnostic.",
-     "p16 immunohistochemistry – surrogate for high‑risk HPV; positivity supports HPV‑related SCC but is not a prognostic marker alone.",
-     "Ultrasound of regional nodes – assesses size, shape, hilum; loss of hilum or >1 cm suggests metastatic involvement.",
-     "Chest X‑ray (where CT unavailable) – screens for lung metastases or primary lung SCC; new nodules >1 cm are suspicious.",
-     "Abdominal ultrasound – evaluates bladder wall thickening, hydronephrosis; irregular wall >5 mm raises suspicion for muscle invasion.",
-     "Basic labs (CBC, calcium, renal function) – hypercalcaemia (>12 mg/dL) suggests humoral hypercalcaemia of malignancy; anemia may indicate chronic blood loss."
-    ],
-    "t": [
-     {
-      "a": "Histopathology",
-      "b": "Answers: Is the lesion SCC? Look for keratin pearls, intercellular bridges; presence of dysplasia or carcinoma in situ indicates precursor lesion."
-     },
-     {
-      "a": "p16 IHC",
-      "b": "Answers: Is HPV likely involved? Strong nuclear and cytoplasmic staining supports HPV‑related SCC; negative does not exclude SCC."
-     },
-     {
-      "a": "Ultrasound of inguinal/pelvic nodes",
-      "b": "Answers: Are nodes involved? Nodes >1 cm, round, loss of fatty hilum = metastatic; if unavailable, rely on clinical palpation."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Answers: Is there pulmonary metastasis? New opacities or nodules >1 cm suggest spread; if equivocal, arrange referral for CT when possible."
-     },
-     {
-      "a": "Bladder ultrasound",
-      "b": "Answers: Is there muscle invasion? Irregular wall >5 mm or loss of smooth contour suggests T2+; if unavailable, cystoscopy is the next step."
-     },
-     {
-      "a": "Serum calcium",
-      "b": "Answers: Is humoral hypercalcaemia present? Calcium ≥12 mg/dL indicates paraneoplastic syndrome; triggers work‑up for bone mets and palliative measures."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Staging follows organ‑specific TNM systems; severity combines stage with performance status and comorbidities.",
-    "b": [
-     "Confirm diagnosis histologically with SCC features.",
-     "Assign T stage according to organ: e.g., skin T1 ≤2 cm, T2 >2 cm ≤5 cm, T3 >5 cm or deep invasion; bladder T1 lamina propria, T2 muscle, T3 perivesical fat.",
-     "Assign N stage organ‑specifically: N0 no regional nodes, N1 single ipsilateral node ≤3 cm, N2 multiple or >3 cm, N3 contralateral or supraclavicular nodes.",
-     "Assign M stage: M0 no distant disease, M1 distant metastasis (lung, bone, liver).",
-     "Combine TNM into stage group (I‑IV) per AJCC 8th edition for the specific site.",
-     "Assess performance status (ECOG 0‑2 for curative intent).",
-     "Note HIV positivity or severe malnutrition as factors that may up‑stage functional status."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several lesions mimic SCC clinically or histologically; careful correlation of history, exam and targeted tests separates them.",
-    "b": [
-     "Verrucous carcinoma – exophytic, warty lesion; histology shows minimal atypia, broad pushing borders, no keratin pearls; p16 usually negative.",
-     "Basal cell carcinoma – ulcerated nodule with pearly border; histology shows peripheral palisading, mucinous stroma; lacks intercellular bridges.",
-     "Marjolin ulcer (squamous carcinoma arising in chronic scar) – history of burn or ulcer; same histology as SCC but preceded by long‑standing scar.",
-     "Keratoacanthoma – rapid‑growing dome‑shaped nodule with central keratin plug; histology shows well‑circumscribed crater; may regress spontaneously."
-    ],
-    "t": [
-     {
-      "a": "Clinical clue",
-      "b": "History of chronic scar or burn points to Marjolin ulcer; absence suggests de novo SCC."
-     },
-     {
-      "a": "Histology",
-      "b": "Broad pushing margins without infiltrative nests favour verrucous carcinoma; infiltrative nests with keratin pearls confirm SCC."
-     },
-     {
-      "a": "p16 IHC",
-      "b": "Positive in HPV‑related SCC; usually negative in basal cell carcinoma and verrucous carcinoma."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A pragmatic ladder for squamous cell carcinoma (SCC) that can be applied across organ sites in low‑resource settings.",
-    "b": [
-     "1. Confirm diagnosis with adequate biopsy; send for H&E and p16 if HPV‑related disease is suspected.",
-     "2. Stage clinically using organ‑specific TNM (size, depth, nodal palpation, distant symptoms) when imaging is unavailable.",
-     "3. Multidisciplinary decision: surgery for resectable disease, definitive radiotherapy ± concurrent cisplatin for non‑resectable or organ‑preserving intent.",
-     "5. Post‑treatment surveillance: clinical exam every 3 months for 2 years, then every 6 months; imaging only if new symptoms.",
-     "6. Escalate to palliative radiotherapy, systemic immunotherapy (PD‑1 inhibitor) or best‑supportive care when progression occurs or performance status declines.",
-     "7. Refer to tertiary centre for complex reconstruction, clinical trials, or management of severe complications."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key toxicities of agents used in SCC and practical mitigation strategies.",
-    "b": [
-     "Cisplatin – nephrotoxicity: ensure adequate hydration, avoid concurrent nephrotoxic drugs (aminoglycosides, NSAIDs); monitor creatinine before each cycle.",
-     "Cisplatin – ototoxicity: ask about tinnitus, perform audiometry if available; consider dose reduction or switch to carboplatin if hearing loss emerges.",
-     "Cisplatin – nausea/vomiting: give a 5‑HT3 antagonist and dexamethasone pre‑medication; use metoclopramide if breakthrough.",
-     "Cisplatin – peripheral neuropathy: assess for tingling; if grade 2+, pause treatment and consider substitution.",
-     "PD‑1 inhibitors – immune‑related pneumonitis: obtain chest X‑ray if new dyspnoea; start steroids promptly.",
-     "PD‑1 inhibitors – colitis: monitor stool frequency; treat grade 2+ with steroids and hold immunotherapy.",
-     "Radiotherapy – skin ulceration: keep area clean, use non‑adhesive dressings; refer for wound care if necrosis develops.",
-     "Radiotherapy – oesophageal stricture: assess dysphagia; dilatation endoscopically if severe."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications that signal need for urgent referral or change in treatment plan.",
-    "b": [
-     "Rapidly enlarging ulcer or foul discharge → suspect infection or malignant fistula; obtain culture and refer for surgical assessment.",
-     "New onset hoarseness or stridor in head‑neck SCC → possible airway invasion; arrange urgent airway imaging and ENT review.",
-     "Progressive dysphagia with weight loss despite stent → consider tumour overgrowth; refer for re‑stenting or palliative radiotherapy.",
-     "Unexplained fever, night sweats, and lymphadenopathy → rule out TB co‑infection; send sputum for GeneXpert and refer to TB programme.",
-     "Severe mucositis (grade 3) impairing oral intake → start opioid analgesia, nutritional support, and pause chemoradiation until healing."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "How common comorbidities and contextual issues modify presentation, investigations and therapy.",
-    "b": [
-     "HIV infection – higher HPV persistence; CD4 <200 cells/µL may reduce chemotherapy tolerance; ensure ART adherence and consider prophylactic PCP.",
-     "Tuberculosis – chronic cough may mask oesophageal SCC; perform sputum GeneXpert when respiratory symptoms present.",
-     "Malnutrition – low albumin (<30 g/L) predicts poor wound healing; provide high‑protein oral supplements before surgery.",
-     "Pregnancy – avoid radiotherapy and cisplatin in first trimester; consider surgery if feasible, otherwise defer definitive therapy until postpartum.",
-     "Diabetes – hyperglycaemia worsens wound infection risk; optimise glucose before any operative procedure.",
-     "Herbal remedies (e.g., St. John’s wort) – can induce CYP enzymes, lowering cisplatin efficacy; counsel patients to stop them.",
-     "Alcohol abuse – increases liver toxicity and interferes with wound healing; screen and offer brief intervention.",
-     "Renal failure – cisplatin contraindicated when eGFR <30 mL/min; use carboplatin or radiotherapy alone.",
-     "Advanced age (>75 years) – higher risk of treatment‑related toxicity; favour hypofractionated radiotherapy and careful renal monitoring."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for vulnerable populations in low‑resource environments.",
-    "b": [
-     "Children – SCC rare; when present (e.g., oral), prioritize surgery with clear margins; avoid radiotherapy when possible due to growth‑plate damage.",
-     "Pregnancy – stage‑appropriate surgery in second trimester; postpone systemic therapy until after delivery; use shielding if imaging required.",
-     "People with HIV – integrate oncology and HIV services; continue ART; monitor for drug‑drug interactions (e.g., protease inhibitors increasing cisplatin nephrotoxicity).",
-     "Low‑resource settings – use clinical staging (palpable nodes, ulcer size) when CT unavailable; employ hypofractionated radiotherapy schedules; rely on generic cisplatin rather than newer agents."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam style questions",
-    "p": "Sample questions to test mastery of the above material.",
-    "b": [
-     "1. Which bedside sign helps differentiate a malignant ulcer from a simple chronic wound? Explain its technique and limitation.",
-     "2. A patient with cervical SCC has a serum calcium of 13 mg/dL. What does this indicate and how should you manage it?",
-     "3. How would you stage a bladder SCC clinically when ultrasound is the only imaging modality?",
-     "4. List three drug–drug interactions that require stopping a herbal remedy before starting cisplatin.",
-     "5. In a HIV‑positive man with oesophageal SCC, what modification to concurrent chemoradiation is recommended?",
-     "6. Describe the management steps when a patient develops grade 3 mucositis during chemoradiation.",
-     "7. What is the preferred systemic agent for palliation of metastatic SCC when renal function is borderline?",
-     "8. How does chronic Schistosoma haematobium infection lead to bladder SCC at the molecular level?",
-     "9. A pregnant woman in her second trimester presents with a 3 cm oral SCC. Outline the definitive treatment plan.",
-     "10. When is it acceptable to use hypofractionated radiotherapy for SCC in a low‑resource centre, and what schedule is commonly used?"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "SCC is keratinising squamous epithelium with keratin pearls and intercellular bridges.",
-   "Biopsy shows nests of atypical squamous cells with keratinisation; p16 positivity indicates HPV‑related disease.",
-   "HPV infection is the leading cause of SCC in cervix, penis, vulva and vagina; Schistosoma haematobium is the main risk factor for bladder SCC in East Africa; chronic ulcer or burn scar (Marjolin ulcer",
-   "Typical red‑flag symptoms: post‑coital bleeding (cervical SCC), painless haematuria (bladder SCC), ulcerated indurated lesion on scar (cutaneous SCC), ulcer or plaque on glans/shaft with foul smell (p",
-   "Complications: local invasion causing obstruction (bladder SCC), fistula formation, humoral hypercalcaemia, rapid nodal/distant metastasis.",
-   "Cisplatin is preferred over methotrexate in advanced SCC because it is more effective and has a different toxicity profile; methotrexate is not a standard first‑line agent for SCC.",
-   "Smoking cessation is mandatory even after tumour removal to reduce recurrence and second primary cancers.",
-   "In low‑resource settings, clinical staging of cervical SCC relies on digital rectal exam, speculum exam, and ultrasound if available; CT/MRI may be unavailable.",
-   "Immunohistochemistry: p63 and CK5/6 are positive in SCC; p16 positivity suggests HPV‑related disease; EMA and androgen receptor are positive in keratinising sebaceous carcinoma, not SCC."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A 55‑year‑old woman presents with post‑coital bleeding. What is the next step?",
-    "a": "Perform a speculum examination and obtain a cervical biopsy to confirm SCC.",
-    "hot": true
-   },
-   {
-    "q": "How does chronic Schistosoma haematobium infection lead to bladder SCC?",
-    "a": "Repeated bladder irritation and chronic inflammation cause squamous metaplasia, dysplasia and eventually malignant transformation.",
-    "hot": true
-   },
-   {
-    "q": "A patient with lung SCC develops confusion and a calcium of 13 mg/dL. What does this indicate?",
-    "a": "Humoral hypercalcaemia of malignancy, often due to PTHrP secretion, requiring calcium‑lowering therapy and treating the tumour.",
-    "hot": true
-   },
-   {
-    "q": "What histological feature differentiates SCC from verrucous carcinoma?",
-    "a": "Verrucous carcinoma shows broad pushing borders and minimal atypia, whereas SCC has keratin pearls, intercellular bridges and cytologic atypia.",
-    "hot": true
-   },
-   {
-    "q": "In a setting without CT, how would you stage a cervical SCC?",
-    "a": "Use clinical staging: digital rectal exam, speculum exam, and pelvic ultrasound if available; rely on tumour size and nodal assessment by palpation.",
-    "hot": true
-   },
-   {
-    "q": "What red‑flag symptom would prompt urgent referral for a penile ulcer?",
-    "a": "Foul‑smelling, rapidly enlarging ulcer with induration and possible lymphadenopathy.",
-    "hot": true
-   },
-   {
-    "q": "Explain why smoking cessation is part of SCC management even after tumour removal.",
-    "a": "It reduces recurrence risk, prevents second primary tumours, and improves overall survival.",
-    "hot": true
-   },
-   {
-    "q": "A 65‑year‑old male smoker presents with progressive dysphagia. Biopsy confirms mid‑oesophageal SCC. Which treatment is most appropriate?",
-    "a": "Neoadjuvant chemoradiotherapy followed by oesophagectomy if fit; otherwise definitive chemoradiotherapy.",
-    "past": true
-   },
-   {
-    "q": "Which specific population should always be asked about freshwater exposure during history taking for haematuria due to associated SCC risk?",
-    "a": "People living around Lake Victoria or other endemic schistosomiasis areas.",
-    "past": true
-   },
-   {
-    "q": "A 53‑year‑old man is diagnosed with bladder SCC in Kenya. Aside from smoking, what is a major endemic factor contributing equally to this histology type?",
-    "a": "Schistosoma haematobium infection.",
-    "past": true
-   },
-   {
-    "q": "A 58‑year‑old Kenyan man presents with progressive dysphagia. Biopsy shows SCC. In which stage is the tumour likely to be?",
-    "a": "T3 or T4, as mid‑oesophageal SCC often presents late with invasion beyond muscularis.",
-    "past": true
-   },
-   {
-    "q": "Why does submucosal lymphatic spread make assessment of the tumour’s longitudinal extent difficult?",
-    "a": "Submucosal nodes are not palpable and imaging may miss them, leading to under‑staging of tumour length.",
-    "past": true
-   },
-   {
-    "q": "Which investigation is mandatory alongside chest CT and EUS to rule out airway invasion in upper‑third oesophageal SCC?",
-    "a": "Bronchoscopy with biopsy or brush cytology.",
-    "past": true
-   },
-   {
-    "q": "Which investigation is best to safely exclude an anastomotic leak before restarting oral intake after Ivor Lewis oesophagectomy?",
-    "a": "Contrast swallow study (barium swallow) to detect leak.",
-    "past": true
-   },
-   {
-    "q": "Detail the risk factors and morphological variants of penile SCC.",
-    "a": "Risk factors: HPV infection, phimosis, chronic inflammation, smoking, HIV. Variants: keratinising, basaloid, warty, verrucous.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 60‑year‑old man with upper‑third oesophageal SCC is scheduled for staging. Which investigation is mandatory to assess airway invasion?",
-    "o": [
-     "Chest X‑ray",
-     "Ultrasound",
-     "CT chest",
-     "Bronchoscopy"
-    ],
-    "a": 3,
-    "e": "Bronchoscopy directly visualises airway involvement."
-   },
-   {
-    "q": "A patient with bladder SCC has a calcium of 13 mg/dL. Which is the most likely cause?",
-    "o": [
-     "PTH secretion",
-     "Hyperthyroidism",
-     "Vitamin D intoxication",
-     "PTHrP secretion"
-    ],
-    "a": 3,
-    "e": "SCC often secretes PTHrP causing humoral hypercalcaemia."
-   },
-   {
-    "q": "Which IHC marker indicates HPV‑related cervical SCC?",
-    "o": [
-     "p63",
-     "CK5/6",
-     "p16",
-     "EMA"
-    ],
-    "a": 2,
-    "e": "p16 overexpression is a surrogate for high‑risk HPV infection."
-   },
-   {
-    "q": "A 55‑year‑old woman with post‑coital bleeding should first undergo which examination?",
-    "o": [
-     "Digital rectal exam",
-     "Speculum exam",
-     "Pelvic ultrasound",
-     "CT pelvis"
-    ],
-    "a": 1,
-    "e": "Speculum exam visualises cervical lesions."
-   },
-   {
-    "q": "Which factor is NOT a risk for cutaneous SCC?",
-    "o": [
-     "Chronic sun exposure",
-     "Marjolin ulcer",
-     "HPV infection",
-     "Tobacco smoking"
-    ],
-    "a": 2,
-    "e": "HPV is not a major risk for skin SCC."
-   },
-   {
-    "q": "Cisplatin is preferred over methotrexate in advanced SCC because:",
-    "o": [
-     "It is less nephrotoxic",
-     "It is more effective",
-     "It is cheaper",
-     "It has fewer side effects"
-    ],
-    "a": 1,
-    "e": "Cisplatin has proven efficacy in SCC."
-   },
-   {
-    "q": "Which sign is most specific for bladder SCC?",
-    "o": [
-     "Painless haematuria",
-     "Urinary frequency",
-     "Painful urination",
-     "Urine pH >7"
-    ],
-    "a": 0,
-    "e": "Painless haematuria is classic for bladder SCC."
-   },
-   {
-    "q": "Which imaging modality is best to assess nodal involvement in cervical SCC when CT is unavailable?",
-    "o": [
-     "Pelvic ultrasound",
-     "MRI pelvis",
-     "PET‑CT",
-     "Lymphoscintigraphy"
-    ],
-    "a": 0,
-    "e": "Pelvic ultrasound can detect enlarged nodes when CT is not available."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 48‑year‑old man presents with a non‑healing ulcer on the glans penis, foul odour and regional lymphadenopathy. Examination reveals a 2 cm indurated plaque with a raised margin.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Penile squamous cell carcinoma, keratinising type."
-     },
-     {
-      "q": "What is the first investigation you would order?",
-      "a": "Punch biopsy of the lesion for histology and IHC."
-     },
-     {
-      "q": "Which risk factor is most relevant in this patient?",
-      "a": "HPV infection, especially high‑risk types 16/18."
-     }
-    ]
-   },
-   {
-    "v": "A 70‑year‑old woman from rural Kenya reports painless haematuria for 3 months. She is a chronic smoker and lives near Lake Victoria. Cystoscopy shows a papillary tumour on the bladder wall.",
-    "qs": [
-     {
-      "q": "What is the most likely histology?",
-      "a": "Squamous cell carcinoma of the bladder."
-     },
-     {
-      "q": "Which endemic infection should be investigated?",
-      "a": "Schistosoma haematobium via urine microscopy."
-     },
-     {
-      "q": "What is the first step in staging?",
-      "a": "Clinical staging with digital rectal exam, cystoscopy findings and ultrasound for nodal assessment."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all SCCs use the same TNM criteria; staging is organ‑specific.",
-   "Confusing p16 positivity as a prognostic marker; it indicates HPV infection, not prognosis.",
-   "Over‑relying on CT for cervical SCC staging when clinical exam is adequate.",
-   "Mistaking methotrexate for a first‑line agent in SCC; cisplatin is standard.",
-   "Ignoring the possibility of humoral hypercalcaemia in SCC presenting with confusion.",
-   "Failing to recognise that smoking cessation is essential even after tumour removal.",
-   "Misidentifying verrucous carcinoma as SCC based solely on keratin pearls.",
-   "Assuming bladder SCC always presents with painful haematuria; it is usually painless."
-  ],
-  "exam": [
-   "A 55‑year‑old woman presents with post‑coital bleeding. What is the next step? — Perform a speculum examination and obtain a cervical biopsy to confirm SCC.",
-   "How does chronic Schistosoma haematobium infection lead to bladder SCC? — Repeated bladder irritation and chronic inflammation cause squamous metaplasia, dysplasia and eventually malignant transformation.",
-   "A patient with lung SCC develops confusion and a calcium of 13 mg/dL. What does this indicate? — Humoral hypercalcaemia of malignancy, often due to PTHrP secretion, requiring calcium‑lowering therapy and treating the tumour.",
-   "What histological feature differentiates SCC from verrucous carcinoma? — Verrucous carcinoma shows broad pushing borders and minimal atypia, whereas SCC has keratin pearls, intercellular bridges and cytologic atypia.",
-   "In a setting without CT, how would you stage a cervical SCC? — Use clinical staging: digital rectal exam, speculum exam, and pelvic ultrasound if available; rely on tumour size and nodal assessment by palpation.",
-   "What red‑flag symptom would prompt urgent referral for a penile ulcer? — Foul‑smelling, rapidly enlarging ulcer with induration and possible lymphadenopathy.",
-   "Explain why smoking cessation is part of SCC management even after tumour removal. — It reduces recurrence risk, prevents second primary tumours, and improves overall survival.",
-   "A 65‑year‑old male smoker presents with progressive dysphagia. Biopsy confirms mid‑oesophageal SCC. Which treatment is most appropriate? — Neoadjuvant chemoradiotherapy followed by oesophagectomy if fit; otherwise definitive chemoradiotherapy.",
-   "Which specific population should always be asked about freshwater exposure during history taking for haematuria due to associated SCC risk? — People living around Lake Victoria or other endemic schistosomiasis areas.",
-   "A 53‑year‑old man is diagnosed with bladder SCC in Kenya. Aside from smoking, what is a major endemic factor contributing equally to this histology type? — Schistosoma haematobium infection.",
-   "A 58‑year‑old Kenyan man presents with progressive dysphagia. Biopsy shows SCC. In which stage is the tumour likely to be? — T3 or T4, as mid‑oesophageal SCC often presents late with invasion beyond muscularis.",
-   "Why does submucosal lymphatic spread make assessment of the tumour’s longitudinal extent difficult? — Submucosal nodes are not palpable and imaging may miss them, leading to under‑staging of tumour length.",
-   "Which investigation is mandatory alongside chest CT and EUS to rule out airway invasion in upper‑third oesophageal SCC? — Bronchoscopy with biopsy or brush cytology.",
-   "Which investigation is best to safely exclude an anastomotic leak before restarting oral intake after Ivor Lewis oesophagectomy? — Contrast swallow study (barium swallow) to detect leak."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-07",
-  "checked": "2026-11-07",
-  "trimmed": 7
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

@@ -1,236 +1,452 @@
 {
  "medical": true,
- "clinicalScope": "Pruritus (generalised or localized itching) in adults presenting to low‑resource East African hospitals, including dermatologic, renal and hepatobiliary causes.",
- "title": "Pruritus in Adults",
+ "clinicalScope": "Generalised pruritus in adult patients presenting to low‑resource East African hospitals",
+ "title": "Generalised Pruritus",
  "subject": "Medicine",
- "summary": "Itching is an uncomfortable skin sensation that makes people want to scratch. In East African hospitals it often signals skin infections, kidney failure, or liver disease, and the work‑up must fit limited laboratory resources.",
+ "summary": "Itching that affects large body areas can be a sign of systemic disease. In this setting the most common serious causes are chronic kidney disease, cholestatic liver disease and HIV infection.",
  "aka": [
-  "itching",
-  "pruritus"
+  "Itching"
+ ],
+ "glance": [
+  {
+   "a": "Red flag",
+   "b": "Uremia, cholestasis, HIV"
+  },
+  {
+   "a": "Key test",
+   "b": "Serum creatinine, ALP, HIV rapid test"
+  },
+  {
+   "a": "First line",
+   "b": "Treat underlying disease, moisturise skin"
+  },
+  {
+   "a": "Typical pattern",
+   "b": "Diffuse, worse at night, no primary rash"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Pruritus is a sensory phenomenon that leads to the urge to scratch. It is a common presenting complaint in primary care and emergency departments worldwide, with higher prevalence in patients with chronic kidney disease (up to 40 %) and cholestatic liver disease (10‑30 %). In East Africa, scabies and atopic dermatitis are the leading dermatologic causes, while uremic pruritus is rising with increasing dialysis availability.",
+   "h": "What it means",
+   "p": "Generalised pruritus is an uncomfortable skin sensation prompting scratching, without a primary dermatologic lesion.",
    "b": [
-    "Sensory nerve C‑fibres transmit itch signals from skin to spinal cord.",
-    "Itch intensity is usually recorded on a 0‑10 numeric rating scale.",
-    "Prevalence increases with age and with chronic systemic illnesses.",
-    "In low‑resource settings, limited access to dialysis and hepatology services delays diagnosis."
+    "It reflects activation of peripheral itch fibres by systemic mediators such as bile acids, uremic toxins, or cytokines.",
+    "It is a symptom, not a disease, and signals possible organ dysfunction that requires investigation.",
+    "In low‑resource settings, it often prompts referral for kidney or liver assessment before dermatology.",
+    "The absence of primary rash helps differentiate from eczema or scabies.",
+    "It may be severe enough to disturb sleep and impair quality of life."
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "When evaluating a patient with itching, prioritize common, treatable conditions that are prevalent locally before rarer systemic diseases.",
+   "h": "How it is produced (mechanism)",
+   "p": "Systemic accumulation of pruritogenic substances stimulates cutaneous nerve endings.",
    "b": [
-    "Scabies (Sarcoptes scabiei) – nocturnal worsening, burrows on wrists and webs.",
-    "Atopic dermatitis – personal or family history of allergy, flexural lichenification.",
-    "Uremic pruritus – CKD stage 4‑5, especially on inadequate dialysis.",
-    "Cholestatic liver disease – jaundice, alkaline phosphatase markedly raised.",
-    "HIV‑related dermatoses – papular pruritic eruption, weight loss.",
-    "Drug‑induced itch – antihypertensives, antiretrovirals, antibiotics."
+    "Uremic toxins (e.g., guanidines) bind Mas‑related G‑protein receptors on C‑fibres, generating itch signals.",
+    "Bile salts and bilirubin activate Mas‑related G‑protein receptors and histamine‑independent pathways.",
+    "HIV‑related cytokines (IL‑31, TNF‑α) sensitize peripheral nerves, enhancing itch perception.",
+    "Peripheral nerve activation leads to dorsal horn transmission via the spinothalamic tract.",
+    "Central sensitisation can amplify itch, making it persistent despite removal of the peripheral trigger."
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Itch arises when peripheral pruriceptors are activated by chemical mediators, leading to central processing in the dorsal horn. Systemic diseases generate pruritus through accumulation of pruritogenic substances (e.g., bile salts, uremic toxins) or immune dysregulation.",
+   "h": "Causes, most likely first",
+   "p": "In East African hospitals the three systemic conditions most frequently cause diffuse itch.",
    "b": [
-    "Histamine released from mast cells binds H1 receptors → itch (often responsive to antihistamines).",
-    "Bile acids activate Mas‑related G‑protein‑coupled receptor X4 on sensory nerves.",
-    "Uremic toxins (e.g., parathyroid hormone, calcium‑phosphate crystals) sensitize C‑fibres.",
-    "Cytokines (IL‑31, IL‑4, IL‑13) from Th2 cells amplify itch in atopic dermatitis."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Pruritus may be localized or generalized, acute (<6 weeks) or chronic (>6 weeks). The pattern often hints at the cause.",
-   "b": [
-    "Scabies – intense nocturnal itching, linear burrows, papules on interdigital spaces.",
-    "Uremic – diffuse, dry, often worse after dialysis sessions, no primary skin lesions.",
-    "Cholestatic – generalized itching with scratch marks, may be worse after meals.",
-    "Drug‑induced – sudden onset after new medication, may be accompanied by rash."
-   ]
-  },
-  {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and skin examination can narrow the differential even without labs.",
-   "b": [
-    "Onset, duration, diurnal variation, aggravating factors (heat, sweat, night).",
-    "Associated systemic symptoms: jaundice, weight loss, fever, dysuria, dialysis schedule.",
-    "Medication list, recent travel, exposure to infected contacts or animals.",
-    "Examination: look for primary lesions (burrows, vesicles), secondary excoriations, xerosis, jaundice, lymphadenopathy."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Separate primary dermatologic itch from systemic itch and from psychogenic scratching.",
-   "b": [
-    "Dermatologic: scabies, contact dermatitis, fungal infections, psoriasis.",
-    "Renal: uremic pruritus, dialysis‑related xerosis.",
-    "Hepatobiliary: cholestasis, primary biliary cholangitis, gallstone disease.",
-    "Hematologic: polycythaemia vera, iron‑deficiency anaemia, lymphoma.",
-    "Psychogenic: anxiety‑related scratching, delusional infestation."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "Targeted tests are ordered based on the most likely aetiology; when a test is unavailable, clinical judgement guides management.",
+    "Chronic kidney disease (stage 4‑5) – serum creatinine markedly elevated, often with anaemia and fluid overload.",
+    "Cholestatic liver disease (primary biliary cholangitis, hepatitis B/C) – alkaline phosphatase markedly raised, jaundice may be present.",
+    "Advanced HIV infection – CD4 count low, opportunistic infections common, weight loss and night sweats.",
+    "Iron‑deficiency anaemia – microcytic anaemia, pica may coexist, but itch is usually mild.",
+    "Thyroid dysfunction – hypothyroidism with dry skin, but pruritus is typically localized."
+   ],
    "t": [
     {
-     "a": "Serum creatinine & eGFR",
-     "b": "Is renal function impaired? eGFR < 15 mL/min/1.73 m² supports uremic pruritus."
+     "a": "Serum creatinine",
+     "b": "Elevated indicates renal failure; >300 µmol/L suggests uremic pruritus"
     },
     {
-     "a": "Liver function tests (ALT, AST, ALP, GGT, bilirubin)",
-     "b": "Is there cholestasis? ALP > 3 × ULN with raised GGT indicates biliary obstruction."
+     "a": "Alkaline phosphatase",
+     "b": "Markedly raised (>2 times upper limit) points to cholestasis"
     },
     {
-     "a": "Full blood count",
-     "b": "Look for eosinophilia (parasitic or allergic), anemia (iron deficiency), or leukocytosis (infection)."
-    },
-    {
-     "a": "Serology for HIV, hepatitis B/C (if risk factors present)",
-     "b": "Positive HIV may explain generalized pruritic papular eruption; hepatitis B/C can cause cholestasis."
-    },
-    {
-     "a": "Skin scrapings (microscopy) – if scabies suspected",
-     "b": "Identification of mites, eggs or feces confirms scabies; if microscopy unavailable, treat empirically based on clinical picture."
+     "a": "HIV rapid test",
+     "b": "Positive confirms HIV as a pruritic trigger"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Quantifying itch guides therapy intensity and follow‑up.",
+   "h": "Causes that must not be missed",
+   "p": "Certain diagnoses require urgent action because delay leads to morbidity or mortality.",
    "b": [
-    "Mild: ≤3/10, no sleep disturbance, occasional scratching.",
-    "Moderate: 4‑6/10, intermittent sleep loss, visible excoriations.",
-    "Severe: ≥7/10, nightly awakening, extensive scratch marks, anxiety or depression.",
-    "Very severe (rare): >9/10, self‑inflicted skin loss, risk of secondary infection."
+    "Acute cholestatic hepatitis – rapid rise in bilirubin and ALP, risk of hepatic failure; treat underlying cause urgently.",
+    "Severe chronic kidney disease requiring dialysis – pruritus may be the first sign of uremia; initiate renal replacement.",
+    "HIV seroconversion with high viral load – early antiretroviral therapy reduces progression and itch.",
+    "Parasitic infestation (scabies) – intense nocturnal itch with burrows; treat to prevent secondary infection.",
+    "Drug‑induced pruritus (e.g., antiretrovirals, antibiotics) – identify and discontinue offending agent promptly."
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Several conditions can mask or worsen pruritus, especially in low‑resource settings.",
+   "h": "History to take",
+   "p": "Ask about onset, distribution, timing, aggravating and relieving factors, and associated systemic symptoms to narrow the cause of itching.",
    "b": [
-    "Co‑existing skin infection (impetigo, cellulitis) can turn simple itch into a septic emergency.",
-    "Malnutrition and vitamin A deficiency increase xerosis, amplifying itch.",
-    "Concurrent use of antihistamines for other conditions may mask histamine‑mediated itch, delaying diagnosis.",
-    "Traditional herbal remedies may cause contact dermatitis or contain irritant compounds."
+    "When did the itching start and is it continuous or intermittent?",
+    "Which body areas are affected and are there visible rash or burrows?",
+    "Does itching worsen at night, after meals, or with dialysis sessions?",
+    "Any recent weight loss, jaundice, dark urine, fever or abdominal pain?",
+    "History of kidney disease, liver disease, HIV, or recent travel to crowded settings?",
+    "Medication list including traditional remedies and recent antibiotics?"
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the underlying cause first; then add symptomatic relief tailored to resources.",
+   "h": "Examination",
+   "p": "Inspect skin thoroughly, then perform focused systemic exam to detect clues for renal, hepatic or infectious aetiologies.",
    "b": [
-    "Dermatologic cause → topical permethrin 5 % for scabies (single dose, repeat in 1 week); emollients for xerosis; antifungal cream for tinea.",
-    "Uremic pruritus → optimise dialysis adequacy (increase Kt/V if possible); low‑dose gabapentin (if available) or gabapentin‑free alternatives such as phototherapy.",
-    "Symptomatic relief → non‑sedating H1 antihistamine (e.g., cetirizine) for histamine‑driven itch; cool compresses and oatmeal baths for all types.",
-    "Avoid scratching → soft clothing, short nails, wound care for excoriations."
+    "Look for excoriations, papules, burrows, or scaly plaques suggesting scabies or eczema.",
+    "Check for jaundice of sclerae, palms, or skin indicating cholestasis.",
+    "Palpate abdomen for hepatomegaly, tender gallbladder, or ascites.",
+    "Assess for peripheral edema, dry skin, or uremic frost on fingertips.",
+    "Examine nails for onycholysis or pallor suggesting chronic disease.",
+    "Measure blood pressure and pulse; hypertension may accompany renal failure."
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Uncontrolled itch can lead to serious outcomes.",
+   "h": "Red flags",
+   "p": "Identify features that demand urgent investigation or referral to prevent serious morbidity.",
    "b": [
-    "Secondary bacterial infection of excoriated skin → cellulitis, sepsis.",
-    "Sleep deprivation → impaired cognition, worsening of chronic disease control.",
-    "Psychiatric sequelae – anxiety, depression, suicidal ideation.",
-    "Acute worsening with fever, swelling, or lymphangitis → urgent evaluation for cellulitis or systemic infection."
+    "Sudden generalized pruritus with new-onset jaundice suggests obstructive biliary disease.",
+    "Acute worsening of itching with confusion, seizures or asterixis indicates uremic encephalopathy.",
+    "Fever, lymphadenopathy, or rapidly spreading rash may signal secondary infection.",
+    "Severe weight loss, night sweats, or palpable abdominal mass raises suspicion of malignancy.",
+    "Rapidly progressive renal failure signs (oliguria, edema) require dialysis assessment.",
+    "Bleeding tendency or petechiae with itching suggests platelet dysfunction in renal disease."
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Pregnant women, children and patients with HIV require adapted approaches.",
+   "h": "Investigations and how to read them",
+   "p": "Select affordable tests that answer key diagnostic questions about renal, hepatic and parasitic causes of pruritus.",
    "b": [
-    "Pregnancy – avoid systemic antihistamines with known fetal risk; use topical steroids and emollients.",
-    "Children – scabies dosing of permethrin is weight‑based; avoid gabapentin.",
-    "HIV‑positive – screen for opportunistic skin infections; consider drug‑interaction with antiretrovirals when prescribing antihistamines or rifampicin.",
-    "Dialysis patients – timing of antihistamine dosing after dialysis to reduce removal."
+    "Serum creatinine and eGFR determine if uremic pruritus is likely; eGFR below 15 mL/min/1.73 m² is high risk.",
+    "Liver function panel (ALT, AST, ALP, bilirubin) identifies cholestatic pattern; ALP markedly above ALT suggests biliary obstruction.",
+    "Serum bilirubin level above 2 mg/dL supports cholestasis as itch source.",
+    "Stool microscopy for ova and parasites detects Enterobius or other helminths causing nocturnal itching.",
+    "Skin scrapings examined under microscopy confirm scabies by finding mites, eggs or feces."
+   ],
+   "t": [
+    {
+     "a": "Serum creatinine/eGFR",
+     "b": "Answers whether renal failure is present; eGFR <15 mL/min/1.73 m² indicates high likelihood of uremic pruritus."
+    },
+    {
+     "a": "Liver function panel",
+     "b": "Answers if cholestasis is present; ALP >3 times upper limit with bilirubin >2 mg/dL points to hepatic itch."
+    },
+    {
+     "a": "Serum bilirubin",
+     "b": "Answers severity of biliary obstruction; bilirubin >2 mg/dL correlates with pruritus intensity."
+    },
+    {
+     "a": "Stool microscopy",
+     "b": "Answers presence of intestinal parasites; identification of ova confirms parasitic itch source."
+    },
+    {
+     "a": "Skin scrapings microscopy",
+     "b": "Answers for scabies; detection of Sarcoptes scabiei confirms infestation as itch cause."
+    }
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Most causes are reversible with appropriate therapy; follow‑up focuses on symptom control and monitoring for complications.",
+   "h": "Reaching the diagnosis",
+   "p": "Pruritus is an unpleasant skin sensation that provokes the desire to scratch. In low‑resource settings it often signals systemic disease such as cholestasis, renal failure, or dermatologic infestation.",
    "b": [
-    "Re‑evaluate itch severity after 2 weeks of therapy; if no improvement, reassess diagnosis.",
-    "In CKD, regular assessment of dialysis adequacy reduces uremic itch prevalence.",
-    "Vaccination against hepatitis B and safe water/sanitation reduce cholestatic and parasitic itch causes.",
-    "Education on skin hygiene and avoidance of known irritants lowers recurrence."
+    "Ask about onset, distribution, timing (nocturnal vs daytime) and aggravating factors; chronic >6 weeks suggests systemic cause",
+    "Inspect for primary skin lesions; absence of rash points to systemic or neuropathic itch",
+    "Palpate for scratch marks, excoriations, and secondary infection, especially in warm climates",
+    "Ask about jaundice, dark urine, pale stools – clues to cholestatic liver disease",
+    "Inquire about dialysis, reduced urine output, or known kidney disease for uremic itch",
+    "Screen for recent travel, exposure to scabies or lice, and household contacts"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory values may be normal despite significant itch, especially in early cholestasis or mild renal impairment.",
+   "h": "Management",
+   "p": "Treat the underlying cause first; symptomatic relief is added with topical and systemic agents that modulate itch pathways.",
    "b": [
-    "Normal ALP does not exclude early intra‑hepatic cholestasis; consider GGT and bilirubin trends.",
-    "Serum creatinine may appear normal in sarcopenic patients; use eGFR and dialysis adequacy metrics.",
-    "Eosinophil count can be normal in scabies; rely on clinical burrows and response to treatment.",
-    "Negative HIV rapid test in the window period; repeat after 4 weeks if risk persists."
+    "If cholestasis confirmed, consider ursodeoxycholic acid and refer for hepatology evaluation",
+    "For uremic pruritus, optimise dialysis adequacy and correct calcium‑phosphate balance",
+    "Apply cool compresses or wet dressings to reduce skin temperature and nerve firing",
+    "Use emollients containing ceramides to restore barrier and reduce xerosis",
+    "Escalate to systemic antihistamines or gabapentinoids when topical measures fail",
+    "Educate patient to keep nails short, avoid hot showers, and use cotton clothing to limit skin trauma"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Pruritus is frequently mistaken for other sensations or conditions.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Systemic agents act on histamine receptors, calcium channels, or central neuropathic pathways; most are inexpensive and widely available.",
    "b": [
-    "Pain – both use C‑fibres but differ in quality; ask the patient to describe ‘tingling vs burning’.",
-    "Urticaria – transient wheals that resolve within 24 h; pruritus of scabies is persistent.",
-    "Dermatographism – linear wheal after stroking skin; not associated with systemic disease.",
-    "Psychogenic itch – occurs without any skin findings and often linked to psychiatric history."
+    "First‑generation antihistamine (e.g., diphenhydramine): H1 blockade, oral absorption rapid, hepatic metabolism, renal excretion, sedation, anticholinergic effects; avoid in glaucoma, urinary retention, elderly",
+    "Second‑generation antihistamine (e.g., cetirizine): selective H1 blockade, oral absorption good, minimal metabolism, renal excretion, less sedation; contraindicated in severe renal impairment without dose adjustment",
+    "Gabapentin: binds α2δ subunit of voltage‑gated calcium channels, oral absorption 35‑50%, renal excretion unchanged, half‑life 5‑7 h; dizziness, somnolence; avoid in severe renal failure without dose reduction; monitor renal function and sedation",
+    "Pregabalin: similar mechanism to gabapentin, oral absorption >90%, renal excretion, half‑life 6 h; peripheral edema, dizziness; contraindicated in severe renal impairment without adjustment; monitor renal function and weight gain",
+    "Methylprednisolone (short course): glucocorticoid receptor agonist, oral absorption high, hepatic metabolism, renal excretion, half‑life 2‑3 h; hyperglycaemia, infection risk; avoid uncontrolled diabetes, active infection; monitor blood glucose and blood pressure"
+   ]
+  },
+  {
+   "h": "Children, pregnancy and older people",
+   "p": "Pruritus in these groups requires extra caution because drug metabolism and safety profiles differ, and underlying causes vary.",
+   "b": [
+    "In children, infestations (scabies, lice) are common; use topical permethrin first, reserve systemic agents for refractory cases",
+    "Pregnant women: avoid sedating antihistamines and gabapentinoids; use low‑potency topical steroids and moisturisers; treat cholestasis with ursodeoxycholic acid under obstetric guidance",
+    "Elderly: higher risk of sedation and anticholinergic side effects; prefer non‑sedating antihistamines and low‑dose gabapentin with renal dose adjustment",
+    "Renal dosing: reduce gabapentin and pregabalin dose when eGFR <60 mL/min/1.73 m²; monitor for accumulation and falls",
+    "Skin barrier is thinner in older adults; emphasize emollient use and gentle cleansing to prevent excoriation"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Pruritus is an uncomfortable skin sensation prompting scratching; in low‑resource East African settings it often signals systemic disease such as renal failure, cholestasis, or skin infestation. A focused history and targeted physical exam help differentiate dermatologic from systemic causes and guide limited investigations.",
+   "b": [
+    "Ask about onset, duration, and pattern (generalised vs localized); nocturnal worsening suggests scabies or Enterobius, while constant itching points to cholestasis or uraemia.",
+    "Inquire about associated symptoms: jaundice, dark urine, pale stools, weight loss, dysuria, or dialysis history to identify hepatic or renal aetiologies.",
+    "Examine skin for primary lesions (papules, vesicles, burrows) and secondary changes (excoriations, lichenification); note distribution—flexural for scabies, palms/soles for cholestatic itch.",
+    "Palpate abdomen for hepatomegaly, tender gallbladder, or renal masses; assess for splenomegaly indicating portal hypertension.",
+    "Check nails and hair for pallor or brittle changes that may accompany chronic kidney disease or malnutrition."
+   ],
+   "t": [
+    {
+     "a": "Serum alkaline phosphatase",
+     "b": "Elevated >2 times upper limit suggests cholestasis; supports primary biliary cholangitis when paired with ALP >> ALT."
+    },
+    {
+     "a": "Serum creatinine",
+     "b": "Raised >200 µmol/L indicates renal impairment; pruritus common in uraemia when dialysis not yet initiated."
+    },
+    {
+     "a": "Stool ova‑and‑parasite exam",
+     "b": "Detects Enterobius eggs; positive result confirms parasitic cause of nocturnal perianal itching."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid spreading redness with warmth (cellulitis)",
-  "Fever, chills, or lymphangitis accompanying itch",
-  "Severe sleep loss with suicidal thoughts",
-  "New onset generalized itch with jaundice or rapid weight loss"
+  "Sudden widespread itching with rash suggesting anaphylaxis",
+  "Severe itching with fever, swelling or pus indicating cellulitis",
+  "Pruritus accompanied by jaundice, dark urine or pale stools suggesting cholestasis",
+  "Intense itching with new onset confusion or seizures indicating uremic encephalopathy"
  ],
  "faq": [
   {
-   "q": "Why does kidney failure cause itching?",
-   "a": "Uremic toxins, calcium‑phosphate crystals and secondary hyperparathyroidism sensitize skin nerves, producing chronic itch."
+   "q": "What is the most common systemic cause of chronic generalized pruritus in adults with kidney disease?",
+   "a": "Uremic pruritus due to accumulation of nitrogenous waste in advanced chronic kidney disease."
   },
   {
-   "q": "Can antihistamines cure cholestatic itch?",
-   "a": "They help only if histamine is a major mediator; cholestatic itch usually requires bile‑acid binding agents or rifampicin."
+   "q": "Why is a normal liver function test important when evaluating pruritus?",
+   "a": "It helps exclude cholestatic liver disease, which presents with markedly elevated alkaline phosphatase and bilirubin."
   },
   {
-   "q": "Is scratching ever safe?",
-   "a": "Gentle scratching may relieve momentary itch, but vigorous scratching breaks skin and risks infection."
+   "q": "What bedside test can suggest uremic platelet dysfunction in a patient with pruritus?",
+   "a": "Presence of petechiae or easy bruising without trauma indicates platelet dysfunction common in uraemia."
   }
  ],
  "exam": [
-  "A 45‑year‑old man on haemodialysis reports nightly itching that worsens after sessions — what is the next best step? — Review dialysis adequacy (Kt/V) and add gabapentin if dialysis is optimized.",
-  "A child presents with intense nocturnal itching and burrows on the wrists — which single‑dose treatment is most appropriate? — Apply permethrin 5 % cream to the whole body, repeat in 7 days.",
-  "A patient with known hepatitis B develops generalized pruritus and ALP 4 × ULN — which medication should be started first? — Begin cholestyramine to bind bile acids; consider rifampicin if no response.",
-  "You have a patient with severe itch (8/10) but no skin lesions and normal basic labs; what rare cause should you consider in East Africa? — Early cholestatic liver disease; order GGT and repeat LFTs.",
-  "During examination you note excoriations and a dry, scaly rash on the forearms of a patient with CKD stage 5 — what is the most likely contributing factor? — Xerosis secondary to uremia; treat with emollients and optimise dialysis.",
-  "A HIV‑positive adult develops a pruritic papular eruption; which cytokine is most implicated and what targeted therapy could be used if antihistamines fail? — IL‑31; consider dupilumab (if available) or phototherapy.",
-  "What red‑flag symptom accompanying pruritus mandates urgent referral? — Fever with swelling (suggesting cellulitis) or new neuro‑cognitive changes (uremic encephalopathy).",
-  "Why is rifampicin contraindicated in a patient receiving antiretroviral therapy? — Rifampicin induces hepatic enzymes, reducing antiretroviral levels and risking virologic failure.",
-  "A pregnant woman with atopic dermatitis has severe itch; which medication class should be avoided? — Systemic corticosteroids and first‑generation antihistamines due to fetal risks; use topical steroids and emollients.",
-  "Explain how a low‑dose gabapentin reduces uremic itch without affecting histamine pathways. — Gabapentin modulates central neuronal excitability, decreasing the transmission of pruriceptive signals in the dorsal horn.",
-  "A patient reports itch that improves with cold water; which receptor is likely involved? — TRPM8 cold‑sensing receptors, indicating non‑histaminergic itch.",
-  "In a resource‑limited clinic without skin microscopy, how would you confirm scabies? — Diagnose clinically based on typical burrows, distribution, and nocturnal worsening; treat empirically with permethrin."
+  "What laboratory investigations are most useful to identify uremic pruritus — Check serum creatinine, urea, electrolytes and estimate glomerular filtration rate; rule out hepatic cholestasis with bilirubin and alkaline phosphatase.",
+  "How does uremic pruritus differ from cholestatic pruritus in clinical presentation — Uremic itch is often generalized, worse at night, without jaundice; cholestatic itch is associated with yellow skin, dark urine and high alkaline phosphatase.",
+  "Which medication should be avoided in severe uremic pruritus because it may worsen renal function — NSAIDs, as they can further reduce renal perfusion and increase uremic toxin levels.",
+  "What non‑pharmacologic measure can provide immediate relief for uremic itching — Cool compresses or lukewarm baths with gentle skin moisturisation.",
+  "Why is dialysis initiation considered for refractory uremic pruritus — Dialysis removes accumulated pruritogenic solutes, often relieving itch when conservative measures fail.",
+  "What skin finding supports a diagnosis of uremic platelet dysfunction — Petechiae or small ecchymoses on extremities without trauma.",
+  "How would you differentiate nocturnal scabies from uremic pruritus — Scabies shows burrows and intense itching aggravated by heat; uremic itch lacks specific lesions.",
+  "Which antihistamine is preferred for symptomatic relief in uremic pruritus and why — A non‑sedating H1 blocker to reduce itching without compromising cognition.",
+  "What is the role of gabapentin in uremic pruritus — Low‑dose gabapentin can modulate neuropathic itch pathways when other measures fail.",
+  "When should you consider referral to a nephrologist for a patient with pruritus — When serum creatinine is ≥ 300 µmol/L or eGFR ≤ 15 mL/min/1.73 m², or pruritus is refractory to basic measures.",
+  "What dietary advice may help reduce uremic pruritus — Limit high‑phosphate foods and maintain adequate hydration to lessen toxin buildup.",
+  "How does dialysis modality affect pruritus severity — Hemodialysis with high‑flux membranes often improves itch more than low‑flux or peritoneal dialysis."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man with end‑stage renal disease on conservative management presents with generalized nocturnal itching without rash. Which pathophysiologic mechanism most directly explains his symptom?",
+   "o": [
+    "Elevated serum bile acids",
+    "Accumulation of uremic toxins stimulating peripheral nerve endings",
+    "Increased histamine release from mast cells",
+    "Peripheral neuropathy due to vitamin B12 deficiency",
+    "Iron deficiency anemia"
+   ],
+   "a": 1,
+   "e": "Uremic pruritus is caused by accumulation of nitrogenous waste products that directly stimulate cutaneous nerve endings. Bile acids cause cholestatic itch, histamine is not primary, neuropathy and anemia are unrelated."
+  },
+  {
+   "q": "A 32‑year‑old woman with fatigue, pruritus, and alkaline phosphatase 3 times upper limit of normal is evaluated. Which single test best confirms the most likely diagnosis?",
+   "o": [
+    "Hepatitis B surface antigen",
+    "Anti‑mitochondrial antibody",
+    "Serum ceruloplasmin",
+    "Anti‑smooth muscle antibody",
+    "Serum IgG4 level"
+   ],
+   "a": 1,
+   "e": "Primary biliary cholangitis presents with cholestatic LFTs and pruritus; anti‑mitochondrial antibody is highly specific. Hepatitis B, ceruloplasmin, smooth muscle, and IgG4 are unrelated."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with chronic kidney disease and severe pruritus is evaluated. Which bedside investigation is most useful to exclude a dermatologic cause?",
+   "o": [
+    "Wood's lamp examination",
+    "KOH preparation of skin scrapings",
+    "Dermatoscopic evaluation",
+    "Skin biopsy",
+    "Tzanck smear"
+   ],
+   "a": 1,
+   "e": "KOH preparation quickly identifies fungal elements, a common cause of pruritus, and requires minimal equipment. Wood's lamp, dermatoscopy, biopsy, and Tzanck are less feasible or less specific."
+  },
+  {
+   "q": "A 58‑year‑old man with known cirrhosis presents with intense itching and excoriations. Which laboratory pattern best supports cholestatic pruritus?",
+   "o": [
+    "ALT 150 U/L, AST 140 U/L, ALP 90 U/L",
+    "ALT 45 U/L, AST 40 U/L, ALP 350 U/L",
+    "ALT 300 U/L, AST 280 U/L, ALP 120 U/L",
+    "ALT 70 U/L, AST 65 U/L, ALP 80 U/L",
+    "ALT 20 U/L, AST 18 U/L, ALP 30 U/L"
+   ],
+   "a": 1,
+   "e": "Cholestatic itch correlates with alkaline phosphatase markedly above the upper limit, while transaminases are only mildly elevated. Option 2 shows ALP 350 U/L with modest ALT/AST."
+  },
+  {
+   "q": "Which of the following skin findings would most strongly suggest a systemic cause of pruritus rather than a primary dermatologic disease?",
+   "o": [
+    "Linear excoriations in a web‑space distribution",
+    "Urticarial wheals that blanch with pressure",
+    "Urticaria pigmentosa lesions",
+    "Urticaria‑like papules with central crust",
+    "Generalized xerosis with fine scaling"
+   ],
+   "a": 4,
+   "e": "Generalized xerosis with fine scaling is common in uremia and cholestasis and points to systemic itch. Linear excoriations, urticarial wheals, and urticaria pigmentosa are primary skin disorders."
+  },
+  {
+   "q": "A patient with chronic kidney disease reports worsening pruritus after starting a new medication. Which drug class is most likely to exacerbate uremic itch?",
+   "o": [
+    "Beta‑blockers",
+    "Calcium channel blockers",
+    "Loop diuretics",
+    "Phosphate binders containing calcium carbonate",
+    "ACE inhibitors"
+   ],
+   "a": 3,
+   "e": "Calcium carbonate phosphate binders can increase calcium load and precipitate skin calcium deposits, worsening pruritus. Beta‑blockers, CCBs, loop diuretics, and ACE inhibitors are not typical triggers."
+  },
+  {
+   "q": "A 55‑year‑old man with end‑stage renal disease on conservative management presents with severe generalized pruritus that worsens at night. Which medication is first‑line for symptom control in this setting?",
+   "o": [
+    "Hydroxyzine",
+    "Gabapentin",
+    "Cholestyramine",
+    "Doxepin",
+    "Topical menthol"
+   ],
+   "a": 1,
+   "e": "Gabapentin is first‑line for uremic pruritus due to its central neuropathic effect. Hydroxyzine is sedating but less effective; cholestyramine treats cholestatic itch; doxepin is a tricyclic with anticholinergic side effects; menthol provides only mild topical relief."
+  },
+  {
+   "q": "A 38‑year‑old woman with primary biliary cholangitis complains of intense itching on her palms and soles. Which laboratory pattern best supports the diagnosis?",
+   "o": [
+    "ALT 150 U/L, AST 130 U/L, ALP 120 U/L",
+    "ALT 45 U/L, AST 40 U/L, ALP 350 U/L",
+    "ALT 300 U/L, AST 280 U/L, ALP 90 U/L",
+    "ALT 70 U/L, AST 65 U/L, ALP 110 U/L",
+    "ALT 20 U/L, AST 18 U/L, ALP 80 U/L"
+   ],
+   "a": 1,
+   "e": "Primary biliary cholangitis shows a cholestatic pattern with ALP markedly higher than ALT/AST. Option 1 has only mild ALP rise; others show hepatocellular patterns. Option 1 correctly reflects ALP >> ALT/AST."
+  },
+  {
+   "q": "A 70‑year‑old woman with chronic liver disease and bilirubin 12 mg/dL has severe pruritus. Which intervention should be considered next after antihistamines have failed?",
+   "o": [
+    "Ursodeoxycholic acid",
+    "Rifampicin",
+    "Cholestyramine",
+    "Phototherapy",
+    "Liver transplantation evaluation"
+   ],
+   "a": 1,
+   "e": "Rifampicin is the second‑line systemic agent for cholestatic pruritus after cholestyramine and antihistamines. Ursodeoxycholic acid improves cholestasis but not itch; phototherapy is rarely used; transplantation is reserved for decompensation."
+  },
+  {
+   "q": "A patient with HIV on protease inhibitors develops generalized itching and a papular rash. Which drug is most likely responsible?",
+   "o": [
+    "Efavirenz",
+    "Zidovudine",
+    "Nevirapine",
+    "Lamivudine",
+    "Abacavir"
+   ],
+   "a": 2,
+   "e": "Nevirapine commonly causes a maculopapular rash and pruritus. Efavirenz causes vivid dreams; zidovudine causes anemia; lamivudine and abacavir have lower rash rates."
+  },
+  {
+   "q": "A 45‑year‑old man with severe uremic pruritus is scheduled for dialysis initiation. Which complication should be monitored closely after starting hemodialysis?",
+   "o": [
+    "Hypotension during sessions",
+    "Dialysis‑related amyloidosis",
+    "Worsening of pruritus due to dialyzer bioincompatibility",
+    "Infection of vascular access",
+    "Hyperkalemia"
+   ],
+   "a": 2,
+   "e": "Dialyzer bioincompatibility can transiently worsen pruritus due to complement activation. Hypotension and access infection are common but not directly related to itch; amyloidosis is long‑term; hyperkalemia is corrected by dialysis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the three most common systemic causes of generalized pruritus in adults presenting to a low‑resource East African hospital?",
+   "marks": 5,
+   "answer": "1. Chronic kidney disease/uremia – accumulation of nitrogenous waste stimulates itch pathways. 2. Cholestatic liver disease – bile salts deposit in skin and activate pruriceptors. 3. HIV infection – opportunistic skin infections and cytokine release produce itching. Each can be identified with basic renal function tests, alkaline phosphatase level, and rapid HIV antibody test respectively."
+  },
+  {
+   "q": "Explain the pathophysiological mechanism by which uremia produces pruritus.",
+   "marks": 5,
+   "answer": "Uremia leads to accumulation of middle‑molecule toxins (e.g., urea, guanidines) that stimulate peripheral C‑fibres. Concurrently, secondary hyperparathyroidism raises calcium‑phosphate product, causing dermal calcium deposition. Both processes increase histamine‑independent itch signalling via opioid receptor imbalance, resulting in chronic generalized pruritus."
+  },
+  {
+   "q": "A patient with known primary biliary cholangitis reports severe itching. Which laboratory pattern supports this diagnosis and what is the key auto‑antibody?",
+   "marks": 5,
+   "answer": "Laboratory pattern shows alkaline phosphatase markedly higher than alanine aminotransferase, with normal bilirubin early in disease. The characteristic auto‑antibody is anti‑mitochondrial antibody (AMA), present in >90 % of cases."
+  },
+  {
+   "q": "List three bedside investigations that can help differentiate dermatologic from systemic pruritus when laboratory resources are limited.",
+   "marks": 5,
+   "answer": "1. Skin inspection for primary lesions (e.g., papules, burrows) suggests dermatologic cause. 2. Palpation for liver edge enlargement or gall‑bladder tenderness points to hepatobiliary disease. 3. Assessment of peripheral edema and blood pressure; hypertension with edema suggests renal failure. Each can be performed without advanced equipment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the approach to a patient presenting with generalized pruritus in a low‑resource setting, covering causes, investigation, management and potential complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Identify three categories: systemic (uremia, cholestasis, HIV, endocrine disorders), dermatologic (scabies, atopic dermatitis, fungal infection) and drug‑induced (antiretrovirals, antihypertensives). Emphasise that in East Africa, chronic kidney disease and viral hepatitis are prevalent. **Mechanism (3 marks)** Explain that systemic itch is often histamine‑independent, involving accumulation of toxins (uremic solutes, bile salts) and cytokine‑mediated activation of peripheral itch fibres. **History & Examination (4 marks)** Ask about duration, nocturnal worsening, associated weight loss, jaundice, urinary symptoms, medication use. Examine skin for primary lesions, look for scleral icterus, hepatomegaly, peripheral edema, and assess blood pressure. **Investigations (4 marks)** Use point‑of‑care creatinine, urine dipstick for protein, rapid hepatitis B/C test, alkaline phosphatase if available, HIV rapid test, and basic microscopy for skin scrapings. Ultrasound may be limited but can confirm gall‑bladder distension. **Management (3 marks)** Treat underlying cause: start renal replacement or optimise dialysis for uremia; refer for antiviral therapy or cholestasis management; treat scabies with topical permethrin. Provide symptomatic relief with cool compresses, emollients, and low‑dose antihistamines if needed. **Complications (1 marks)** Uncontrolled itch leads to excoriation, secondary infection, sleep disturbance, and reduced quality of life; systemic disease progression may be missed. **Summary (0 marks)** A stepwise, resource‑adapted algorithm ensures that pruritus is not dismissed and that treatable systemic disease is identified promptly."
+  },
+  {
+   "q": "Explain why pruritus is a red‑flag symptom in patients with advanced renal disease and outline the steps to manage it before dialysis can be initiated.",
+   "marks": 20,
+   "answer": "**Red‑Flag Significance (5 marks)** Pruritus indicates accumulation of uremic toxins and possible secondary hyperparathyroidism; it correlates with higher morbidity and predicts progression to dialysis‑dependent renal failure. **Pathophysiology (4 marks)** Uremic solutes stimulate peripheral C‑fibres; calcium‑phosphate deposition alters skin nerve endings; opioid receptor imbalance enhances itch signalling, all independent of histamine. **Assessment (3 marks)** Document itch intensity, distribution, and impact on sleep. Exclude dermatologic causes by skin inspection. Check creatinine, estimated glomerular filtration rate, calcium, phosphate and parathyroid hormone if available. **Non‑dialytic Management (5 marks)** 1. Optimize fluid balance and dietary protein restriction to reduce toxin load. 2. Use low‑dose gabapentin (if renal dosing known) for neuropathic itch. 3. Apply topical menthol or calamine for cooling effect. 4. Encourage regular moisturisation to prevent xerosis. 5. Treat secondary infection with topical antibiotics if excoriation present. **Preparation for Dialysis (3 marks)** Arrange vascular access, educate patient on signs of worsening uremia, and prioritize referral to dialysis centre. Monitor electrolytes closely to avoid hyperkalaemia during interim. **Outcome Monitoring (0 marks)** Re‑assess itch weekly; improvement suggests adequate toxin control, while persistence warrants expedited dialysis referral."
+  }
  ],
  "related": [
-  "Scabies",
-  "Uremic syndrome",
+  "Chronic kidney disease",
+  "Dialysis adequacy",
   "Cholestatic liver disease",
-  "Atopic dermatitis",
-  "Dermatophytosis",
-  "HIV‑related skin disease",
-  "Polycythaemia vera"
+  "Scabies and other parasitic skin infestations",
+  "Uremic platelet dysfunction",
+  "Electrolyte disturbances in renal failure",
+  "Skin moisturisation strategies",
+  "Neuropathic itch management"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

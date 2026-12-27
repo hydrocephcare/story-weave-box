@@ -1,538 +1,392 @@
 {
  "medical": true,
+ "clinicalScope": "Therapeutic anticoagulation for venous thromboembolism and atrial fibrillation in adult patients in low‑resource settings",
+ "title": "Anticoagulants Overview",
  "subject": "Pharmacology",
- "summary": "Anticoagulants prevent clot propagation and reduce thrombo‑embolic risk. In low‑resource hospitals clinicians must choose agents, monitor safely, and recognise when bleeding or drug interactions demand urgent action.",
+ "summary": "Anticoagulants are medicines that stop blood clots from forming or growing. They are essential for treating and preventing venous thromboembolism, atrial fibrillation‑related stroke, and other thrombotic conditions, especially where monitoring resources are limited.",
  "aka": [
-  "Blood thinners",
-  "Antithrombotic agents",
-  "Oral anticoagulants",
-  "Heparins"
+  "Blood thinners"
+ ],
+ "glance": [
+  {
+   "a": "Target",
+   "b": "Coagulation cascade enzymes"
+  },
+  {
+   "a": "Forms",
+   "b": "Injectable and oral agents"
+  },
+  {
+   "a": "Monitoring",
+   "b": "Variable; some require lab tests"
+  },
+  {
+   "a": "Reversal",
+   "b": "Specific agents or plasma"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Anticoagulants are drugs that inhibit the coagulation cascade, reducing formation or extension of fibrin clots. Diagnosis of a condition requiring anticoagulation is clinical (e.g., DVT, PE, atrial fibrillation) supported by bedside scores and limited imaging.",
+   "h": "Drug class and classification",
+   "p": "Anticoagulants are grouped by mechanism and route, guiding choice in resource‑limited hospitals.",
    "b": [
-    "Therapeutic anticoagulation is indicated when the benefit of preventing a clot outweighs bleeding risk.",
-    "In low‑resource settings, diagnosis often relies on Wells score for PE or the 2‑point DVT clinical prediction rule."
+    "Unfractionated heparin – intravenous, rapid onset, requires aPTT monitoring",
+    "Low‑molecular‑weight heparin – subcutaneous, predictable kinetics, anti‑Xa activity",
+    "Vitamin K antagonists – oral, inhibit synthesis of factors II, VII, IX, X, INR monitoring",
+    "Direct factor Xa inhibitors – oral, block factor Xa, no routine monitoring",
+    "Direct thrombin inhibitors – intravenous or oral, bind thrombin active site"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Bleeding risk is staged using the HAS‑BLED or local bleeding score; clot burden is staged by clinical severity (e.g., massive PE with hypotension).",
+   "h": "Prototypes and structure‑activity relationships",
+   "p": "Key structural features determine binding to coagulation proteins and pharmacologic behavior.",
    "b": [
-    "High‑risk PE: systolic BP <90 mmHg or need for vasopressors.",
-    "Moderate DVT: proximal leg vein involvement without limb threat."
+    "Heparin polymers consist of sulfated glycosaminoglycan chains; longer chains increase anti‑IIa activity",
+    "LMWH fragments retain the pentasaccharide sequence that binds antithrombin, enhancing factor Xa inhibition",
+    "Warfarin is a coumarin derivative; aromatic rings confer inhibition of vitamin K epoxide reductase",
+    "Rivaroxaban and apixaban share a common oxazolidinone core that fits the factor Xa active site",
+    "Dabigatran is a prodrug with a benzyl‑guanidine moiety that converts to the active thrombin inhibitor"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Clot formation is driven by Virchow’s triad: stasis, endothelial injury, hypercoagulability. In East Africa, common precipitants include:",
+   "h": "Mechanism of action",
+   "p": "Each class interferes with clot formation at a distinct point in the cascade.",
    "b": [
-    "Stasis from prolonged travel, postpartum immobilisation, or sickle‑cell vaso‑occlusion.",
-    "Endothelial injury from rheumatic mitral stenosis, HIV‑associated vasculitis, or malaria‑related hemolysis.",
-    "Hypercoagulability from HIV, tuberculosis, pregnancy, or herbal remedies containing vitamin K antagonists."
+    "Unfractionated heparin accelerates antithrombin, inactivating thrombin (IIa) and factor Xa",
+    "LMWH preferentially enhances antithrombin inhibition of factor Xa over thrombin",
+    "Vitamin K antagonists prevent γ‑carboxylation of factors II, VII, IX, X, producing inactive clotting proteins",
+    "Direct factor Xa inhibitors bind the active site of factor Xa, blocking conversion of prothrombin to thrombin",
+    "Direct thrombin inhibitors bind thrombin’s catalytic site, preventing fibrinogen cleavage"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may present with leg swelling and pain (DVT), sudden dyspnoea, chest pain and tachycardia (PE), or systemic emboli causing stroke or limb ischemia.",
+   "h": "Pharmacokinetics",
+   "p": "Understanding absorption, distribution, metabolism and excretion helps select agents for patients with organ dysfunction.",
    "b": [
-    "Unilateral calf swelling >3 cm compared with the opposite leg suggests DVT.",
-    "Tachypnoea >22/min, pleuritic chest pain, and hypoxia raise suspicion for PE."
+    "Unfractionated heparin has a short half‑life (~1 hour) and is cleared renally and by the reticulo‑endothelial system",
+    "LMWH has a half‑life of 4–6 hours, predominantly renal excretion; dose adjustment needed in severe renal impairment",
+    "Vitamin K antagonists have oral bioavailability >90 %, hepatic metabolism, and a half‑life of 20–60 hours; onset delayed 48–72 hours",
+    "Direct factor Xa inhibitors are orally absorbed, hepatic metabolism via CYP3A4, and half‑life 8–12 hours; renal clearance contributes 30 %",
+    "Direct thrombin inhibitors (e.g., dabigatran) are oral prodrugs, converted by esterases, with half‑life 12–17 hours and primarily renal elimination"
    ]
   },
   {
-   "h": "Investigations",
-   "t": [
-    {
-     "a": "D‑dimer (if available)",
-     "b": "Rules out clot when low pre‑test probability; a normal result means no further imaging needed."
-    },
-    {
-     "a": "Compression ultrasound",
-     "b": "Detects non‑compressible vein indicating DVT; if unavailable, rely on clinical prediction and start empiric therapy if risk high."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Excludes alternative diagnoses for dyspnoea; a normal film does not rule out PE."
-    },
-    {
-     "a": "ECG",
-     "b": "Looks for right‑heart strain (S1Q3T3) in PE; also screens for atrial fibrillation needing anticoagulation."
-    },
-    {
-     "a": "INR (for warfarin monitoring)",
-     "b": "Target 2.0–3.0 for most indications; if lab unavailable, use clinical signs of over‑anticoagulation (bleeding, bruising)."
-    }
+   "h": "Pharmacodynamics",
+   "p": "Anticoagulants interfere with the coagulation cascade to prevent fibrin clot formation. They act either by enhancing antithrombin, directly inhibiting factor Xa, or blocking vitamin K recycling.",
+   "b": [
+    "Unfractionated heparin binds antithrombin, accelerating inhibition of thrombin (factor IIa) and factor Xa",
+    "Low‑molecular‑weight heparins preferentially inhibit factor Xa via antithrombin",
+    "Direct factor Xa inhibitors bind the active site of factor Xa, preventing conversion of prothrombin to thrombin",
+    "Direct thrombin inhibitors bind thrombin’s catalytic site, blocking fibrinogen cleavage",
+    "Vitamin K antagonists inhibit hepatic synthesis of vitamin K‑dependent clotting factors II, VII, IX, X"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Bleeding is the most feared complication. Recognise early signs and act promptly.",
+   "h": "Indications and clinical selection",
+   "p": "Anticoagulants are used when the risk of thrombus outweighs bleeding risk, with choice guided by diagnosis, renal function, and monitoring capacity.",
    "b": [
-    "Visible haematuria, melena, or intracranial bleed symptoms (headache, focal deficit).",
-    "Rapid fall in haemoglobin >2 g/dL over 24 h.",
-    "Skin bruising extending beyond the site of venipuncture."
+    "Acute venous thromboembolism (deep‑vein thrombosis or pulmonary embolism) – start parenteral then oral agent",
+    "Atrial fibrillation with CHA₂DS₂‑VASc score ≥2 – oral factor Xa inhibitor or vitamin K antagonist",
+    "Mechanical heart valve – vitamin K antagonist is only approved oral option",
+    "Pregnancy‑associated thrombosis – low‑molecular‑weight heparin preferred",
+    "Patients with severe renal impairment – avoid most direct oral anticoagulants, use unfractionated heparin or vitamin K antagonist"
    ]
   },
   {
-   "h": "Management",
-   "p": "Start with rapid‑acting parenteral agents, then transition to oral therapy when stable. Choose agents based on availability, renal function, and interaction profile.",
+   "h": "Contraindications and precautions",
+   "p": "Bleeding risk dictates absolute and relative contraindications; many conditions require dose adjustment or alternative agents.",
    "b": [
-    "Unfractionated heparin (UFH) – IV infusion, reversible with protamine; favoured when renal failure or need for quick reversal.",
-    "Low‑molecular‑weight heparin (LMWH) – sub‑Q, predictable effect, no routine monitoring; avoid in severe renal impairment (CrCl < 30 mL/min).",
-    "Warfarin – oral vitamin K antagonist; requires INR monitoring; avoided in pregnancy and severe liver disease.",
-    "DOACs (rivaroxaban, apixaban) – fixed dosing, no INR; contraindicated in moderate‑to‑severe rheumatic mitral stenosis, severe kidney disease, and pregnancy.",
-    "If bleeding occurs, stop anticoagulant, give protamine for UFH, PCC or fresh frozen plasma for warfarin, and consider idarucizumab for dabigatran if available."
+    "Active major bleeding or intracranial hemorrhage – absolute contraindication to all anticoagulants",
+    "Platelet count <50 × 10⁹/L – avoid unfractionated heparin and direct thrombin inhibitors",
+    "Severe hepatic disease – vitamin K antagonist effect unpredictable, monitor INR closely",
+    "Recent major surgery (<48 h) – postpone therapeutic anticoagulation unless life‑threatening thrombosis",
+    "Concurrent strong CYP3A4 inducers (e.g., rifampicin) – reduce efficacy of factor Xa inhibitors"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regularly reassess bleeding risk, renal function, and adherence. Educate patients on signs of bleeding and drug interactions (e.g., rifampicin reduces DOAC levels).",
+   "h": "Adverse effects and toxicity",
+   "p": "Bleeding is the principal toxicity; each class has characteristic laboratory and clinical clues to excess anticoagulation.",
    "b": [
-    "INR check weekly for the first month of warfarin, then monthly.",
-    "Renal function test every 3 months for patients on LMWH or DOACs.",
-    "Vaccinate against hepatitis B and provide malaria prophylaxis to reduce infection‑related hypercoagulability."
+    "Unfractionated heparin excess – prolonged activated partial thromboplastin time, risk of heparin‑induced thrombocytopenia",
+    "Low‑molecular‑weight heparin excess – modest rise in anti‑Xa level, bleeding without routine lab monitoring",
+    "Factor Xa inhibitor excess – elevated anti‑Xa assay, no specific reversal except andexanet alfa where available",
+    "Direct thrombin inhibitor excess – prolonged thrombin time, dabigatran reversed by idarucizumab",
+    "Vitamin K antagonist excess – INR >4, corrected with vitamin K administration"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Antiplatelet agents act on platelets, not the coagulation cascade, and are used for arterial disease rather than venous thrombosis.",
+   "h": "Interactions",
+   "p": "Anticoagulants are affected by many drugs that alter clotting factor synthesis or clearance. Recognising these avoids unexpected bleeding or clotting.",
    "b": [
-    "Aspirin and clopidogrel – prevent arterial clot, not adequate for DVT/PE.",
-    "Heparin‑induced thrombocytopenia – paradoxical clotting despite anticoagulation."
+    "Concurrent warfarin and broad‑spectrum antibiotics (e.g., fluoroquinolones) increase INR, raising bleeding risk",
+    "Rifampicin induces CYP3A4, lowering DOAC plasma levels and reducing efficacy",
+    "Antifungals such as ketoconazole inhibit CYP3A4, raising DOAC concentrations and bleeding potential",
+    "NSAIDs add platelet inhibition, synergising with anticoagulants to cause gastrointestinal bleeding",
+    "Herbal supplements containing ginkgo or garlic potentiate anticoagulant effect through platelet inhibition"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain conditions alter routine tests, giving a false sense of safety.",
+   "h": "Monitoring and special populations",
+   "p": "Monitoring differs between vitamin K antagonists and direct oral anticoagulants, and adjustments are needed for renal or hepatic impairment.",
    "b": [
-    "Elevated D‑dimer in infection or pregnancy can lead to unnecessary imaging.",
-    "Low INR in patients on warfarin with concurrent herbal vitamin K intake may mask inadequate anticoagulation."
+    "Warfarin requires INR 2‑3 for most indications; target adjusted based on indication and comorbidities",
+    "DOACs need renal function assessment; avoid if creatinine clearance below 30 mL/min for most agents",
+    "Pregnancy contraindicates DOACs; low‑molecular‑weight heparin is preferred with anti‑Xa monitoring if needed",
+    "Elderly patients often have reduced renal reserve; dose‑reduce DOACs according to age‑specific guidelines",
+    "Patients with severe liver disease have impaired synthesis of clotting factors; warfarin monitoring is unreliable, consider heparin"
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "True anticoagulant resistance is rare; stewardship focuses on appropriate indication, duration, and avoidance of over‑anticoagulation.",
+   "b": [
+    "Apparent warfarin resistance often reflects poor adherence or drug interactions, not true pharmacologic failure",
+    "DOAC failure (recurrent thrombosis) prompts evaluation for malabsorption, drug interactions, or subtherapeutic dosing",
+    "Limit anticoagulation to evidence‑based indications to reduce unnecessary bleeding events",
+    "Re‑assess need for long‑term therapy at 3‑6 months, especially after provoked venous thromboembolism",
+    "Educate patients on missed doses; a single missed DOAC dose should be taken promptly, not doubled"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners test ability to choose, dose, and monitor anticoagulants while recognising contraindications and drug interactions.",
+   "b": [
+    "Identify indication (e.g., atrial fibrillation, VTE) and select warfarin or a DOAC based on renal function and pregnancy status",
+    "State target INR range for warfarin and explain why it differs for mechanical heart valves versus VTE",
+    "Explain when to hold anticoagulation before invasive procedures and how to bridge with short‑acting agents",
+    "Describe reversal strategies: vitamin K for warfarin, idarucizumab for dabigatran, and andexanet alfa for factor Xa inhibitors",
+    "Interpret a rising INR in a patient on warfarin as possible interaction, liver disease, or dietary vitamin K change"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden loss of consciousness or focal neurological deficit (possible intracranial bleed).",
-  "Severe abdominal or back pain with hypotension (possible retroperitoneal bleed).",
-  "Rapidly expanding bruises or bleeding from gums despite compression."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can I use a DOAC in a patient with severe malaria?",
-   "a": "Yes, if renal function is adequate, but avoid if the patient is on rifampicin, which reduces DOAC levels."
+   "q": "What is the first step when pulmonary embolism is strongly suspected?",
+   "a": "Start therapeutic anticoagulation immediately if bleeding risk is acceptable."
   },
   {
-   "q": "Why is warfarin still used when DOACs are available?",
-   "a": "Warfarin is cheap, widely available, and can be reversed with vitamin K; it is preferred where monitoring is possible and cost is a concern."
+   "q": "When are direct oral anticoagulants contraindicated in rheumatic heart disease?",
+   "a": "In moderate-to-severe rheumatic mitral stenosis."
+  },
+  {
+   "q": "Why must anticoagulation be continued in peripartum cardiomyopathy with EF < 35%?",
+   "a": "Because the peripartum period carries a high pro‑thrombotic risk."
   }
  ],
  "exam": [
-  "A 28‑year‑old postpartum woman presents with unilateral leg swelling; what bedside test confirms DVT and what is the next management step? — Perform compression ultrasound; start LMWH if high probability and no contraindication.",
-  "A patient with rheumatic mitral stenosis develops atrial fibrillation; which oral anticoagulant is contraindicated and why? — DOACs are contraindicated because they are less effective in moderate‑to‑severe mitral stenosis; use warfarin.",
-  "You have a patient on warfarin with INR 1.5 but a recent CT shows a new pulmonary embolism; how do you adjust therapy? — Increase warfarin dose to achieve INR 2.0–3.0 and consider bridging with LMWH until therapeutic INR is reached.",
-  "In a resource‑limited hospital without INR capability, how would you monitor warfarin therapy? — Use clinical signs of over‑ or under‑anticoagulation (bleeding, bruising, recurrent thrombosis) and schedule regular INR checks at a referral lab if possible.",
-  "A patient on rivaroxaban develops severe renal failure (CrCl < 15 mL/min); what is your next step? — Discontinue rivaroxaban and switch to UFH or LMWH with dose adjustment for renal function.",
-  "Explain why heparin‑induced thrombocytopenia (HIT) can paradoxically cause thrombosis despite anticoagulation. — HIT antibodies activate platelets, leading to a pro‑thrombotic state; stop all heparin and start a non‑heparin anticoagulant.",
-  "A pregnant woman with a history of DVT requires anticoagulation; which agent is safest? — LMWH is preferred; warfarin and DOACs are teratogenic."
+  "What immediate action is required for a patient with high clinical suspicion of pulmonary embolism — start therapeutic anticoagulation without waiting for imaging if bleeding risk is low.",
+  "How does low‑molecular‑weight heparin differ from unfractionated heparin in monitoring — LMWH has predictable kinetics, no routine APTT monitoring needed.",
+  "When is warfarin preferred over a DOAC in low‑resource settings — when regular INR testing is feasible and DOACs are unavailable or unaffordable.",
+  "Why is a DOAC avoided in severe renal impairment — because renal clearance is essential for drug elimination and accumulation raises bleeding risk.",
+  "What laboratory test is used to monitor unfractionated heparin therapy — activated partial thromboplastin time (APTT).",
+  "Explain the mechanism of action of factor Xa inhibitors — they directly inhibit factor Xa, preventing conversion of prothrombin to thrombin.",
+  "Identify a key sign of bleeding risk that would postpone anticoagulation — active gastrointestinal bleeding or intracranial hemorrhage.",
+  "What is the role of anticoagulation in dilated cardiomyopathy with atrial fibrillation — reduces risk of cardioembolic stroke and systemic embolism.",
+  "Why is anticoagulation contraindicated in pregnancy for most DOACs — they cross the placenta and lack safety data; warfarin is teratogenic especially in first trimester.",
+  "Describe how to reverse unfractionated heparin rapidly — give protamine sulfate in a dose proportional to heparin amount.",
+  "When would you choose a vitamin K antagonist over a DOAC in a patient on rifampicin — because rifampicin induces metabolism of many DOACs, reducing efficacy."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man with deep‑vein thrombosis is started on unfractionated heparin. Which laboratory test best monitors its anticoagulant effect?",
+   "o": [
+    "Activated partial thromboplastin time",
+    "Prothrombin time",
+    "International normalized ratio",
+    "Platelet count",
+    "Serum fibrinogen"
+   ],
+   "a": 0,
+   "e": "Unfractionated heparin potentiates antithrombin and prolongs the intrinsic pathway; the activated partial thromboplastin time is the standard monitoring test. PT/INR monitors vitamin K antagonists, platelet count detects heparin‑induced thrombocytopenia, fibrinogen is not used for monitoring."
+  },
+  {
+   "q": "A pregnant woman with a mechanical mitral valve requires anticoagulation. Which agent is contraindicated?",
+   "o": [
+    "Low‑molecular‑weight heparin",
+    "Warfarin",
+    "Unfractionated heparin",
+    "Fondaparinux",
+    "Direct oral anticoagulant"
+   ],
+   "a": 4,
+   "e": "Direct oral anticoagulants are contraindicated in pregnancy and in mechanical mitral valves because of lack of safety data. LMWH, unfractionated heparin, and warfarin (with careful timing) are used; fondaparinux is not standard for mechanical valves."
+  },
+  {
+   "q": "A patient on warfarin presents with an INR of 4.5 but no bleeding. Which action is most appropriate?",
+   "o": [
+    "Hold the next dose and repeat INR in 24 h",
+    "Administer vitamin K intravenously",
+    "Give fresh‑frozen plasma",
+    "Switch to a direct oral anticoagulant",
+    "Increase the warfarin dose"
+   ],
+   "a": 0,
+   "e": "An INR of 4.5 without bleeding warrants holding the next dose and rechecking; vitamin K is reserved for bleeding or INR > 5, plasma for urgent reversal, and dose increase is inappropriate."
+  },
+  {
+   "q": "Which mechanism best describes the action of dabigatran?",
+   "o": [
+    "Direct factor Xa inhibition",
+    "Indirect antithrombin activation",
+    "Direct thrombin inhibition",
+    "Vitamin K epoxide reductase blockade",
+    "Platelet ADP‑receptor antagonism"
+   ],
+   "a": 2,
+   "e": "Dabigatran binds directly to thrombin (factor IIa) and inhibits its activity. Factor Xa inhibitors block Xa, warfarin blocks vitamin K recycling, heparin activates antithrombin, and ADP antagonists affect platelets."
+  },
+  {
+   "q": "A 60‑year‑old with atrial fibrillation has a CrCl of 25 mL/min. Which anticoagulant choice is safest?",
+   "o": [
+    "Apixaban",
+    "Rivaroxaban",
+    "Dabigatran",
+    "Edoxaban",
+    "Warfarin"
+   ],
+   "a": 4,
+   "e": "In severe renal impairment (CrCl < 30 mL/min) DOACs accumulate; warfarin, which is not renally cleared, is the safest option. Apixaban has some renal clearance but is still cautioned; the others are contraindicated."
+  },
+  {
+   "q": "During evaluation for pulmonary embolism, a D‑dimer is ordered. Which result most reliably excludes PE in a low‑risk patient?",
+   "o": [
+    "D‑dimer 0.8 µg/mL",
+    "D‑dimer 1.5 µg/mL",
+    "D‑dimer 2.0 µg/mL",
+    "D‑dimer 3.5 µg/mL",
+    "D‑dimer 5.0 µg/mL"
+   ],
+   "a": 0,
+   "e": "A D‑dimer below the conventional cut‑off of 0.5 µg/mL (or 0.8 µg/mL depending on assay) effectively rules out PE in low‑risk patients. Higher values do not exclude disease and require imaging."
+  },
+  {
+   "q": "A 45‑year‑old woman with severe rheumatic mitral stenosis presents with new‑onset atrial fibrillation. Which anticoagulant is contraindicated for long‑term stroke prevention?",
+   "o": [
+    "Warfarin",
+    "Low‑molecular‑weight heparin",
+    "Apixaban",
+    "Rivaroxaban",
+    "Unfractionated heparin"
+   ],
+   "a": 3,
+   "e": "Rivaroxaban (a DOAC) is contraindicated in moderate‑to‑severe rheumatic mitral stenosis because trials excluded these patients and risk of thrombosis is higher. Warfarin and heparins are safe. Apixaban shares the same contraindication, but the question asks for a single best answer; rivaroxaban is the most commonly cited example. Unfractionated heparin is used acutely and not contraindicated."
+  },
+  {
+   "q": "A 30‑year‑old postpartum woman, 2 weeks after delivery, has an ejection fraction of 30% and a left‑ventricular mural thrombus on echo. What is the preferred oral anticoagulant for her long‑term management?",
+   "o": [
+    "Warfarin",
+    "Dabigatran",
+    "Apixaban",
+    "Rivaroxaban",
+    "Low‑molecular‑weight heparin"
+   ],
+   "a": 0,
+   "e": "Warfarin is the standard oral anticoagulant for peripartum cardiomyopathy with low EF and mural thrombus, especially when breastfeeding or in settings without DOAC monitoring. DOACs lack robust data in this specific scenario. Low‑molecular‑weight heparin is used initially, not for long‑term oral therapy."
+  },
+  {
+   "q": "In a low‑resource district hospital, a patient with confirmed pulmonary embolism and no major bleeding risk needs immediate anticoagulation. Which regimen is most feasible?",
+   "o": [
+    "Unfractionated heparin infusion with aPTT monitoring",
+    "Low‑molecular‑weight heparin subcutaneous injection",
+    "Rivaroxaban oral loading dose",
+    "Apixaban oral loading dose",
+    "Fondaparinux subcutaneous injection"
+   ],
+   "a": 1,
+   "e": "Low‑molecular‑weight heparin given subcutaneously is practical where laboratory monitoring for unfractionated heparin is unavailable. It provides predictable dosing. Unfractionated heparin requires aPTT monitoring, often not feasible. DOAC loading doses need reliable renal function assessment and may be costly. Fondaparinux is less available."
+  },
+  {
+   "q": "A 68‑year‑old man on warfarin for atrial fibrillation presents with a sudden drop in hemoglobin and a painful swollen left calf. Which complication is most likely?",
+   "o": [
+    "Heparin‑induced thrombocytopenia",
+    "Warfarin‑induced skin necrosis",
+    "Deep‑vein thrombosis despite anticoagulation",
+    "Spontaneous intramuscular hematoma",
+    "Pulmonary embolism"
+   ],
+   "a": 2,
+   "e": "Deep‑vein thrombosis can occur despite therapeutic warfarin, especially if INR is subtherapeutic. Heparin‑induced thrombocytopenia requires heparin exposure. Warfarin skin necrosis is rare and presents with skin lesions. Spontaneous intramuscular hematoma is possible but less likely with calf swelling. Pulmonary embolism would present with respiratory symptoms."
+  },
+  {
+   "q": "A patient with severe chronic kidney disease (eGFR 20 mL/min) requires anticoagulation for a newly diagnosed atrial fibrillation. Which oral agent should be avoided?",
+   "o": [
+    "Warfarin",
+    "Apixaban",
+    "Rivaroxaban",
+    "Low‑molecular‑weight heparin",
+    "Dabigatran"
+   ],
+   "a": 4,
+   "e": "Dabigatran is contraindicated when eGFR is below 30 mL/min because it is renally cleared and accumulates, increasing bleeding risk. Apixaban can be used with dose adjustment. Rivaroxaban also requires caution but has a lower threshold. Warfarin is safe in renal impairment. Low‑molecular‑weight heparin dose‑adjusts for renal function."
+  },
+  {
+   "q": "During a sepsis work‑up, a patient develops sudden hypotension, petechial rash, and a rapidly falling platelet count. Which anticoagulant‑related adverse event should be considered?",
+   "o": [
+    "Heparin‑induced thrombocytopenia",
+    "Waterhouse‑Friderichsen syndrome",
+    "Warfarin‑related necrosis",
+    "Disseminated intravascular coagulation",
+    "Vitamin K deficiency"
+   ],
+   "a": 2,
+   "e": "Warfarin‑related necrosis can occur early in therapy, especially with protein C deficiency, presenting with skin necrosis and systemic signs. Heparin‑induced thrombocytopenia presents with thrombosis, not hypotension. Waterhouse‑Friderichsen is adrenal hemorrhage, not anticoagulant related. DIC fits sepsis but is not an anticoagulant adverse event. Vitamin K deficiency causes bleeding, not the described rash."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the primary mechanism by which unfractionated heparin exerts its anticoagulant effect?",
+   "marks": 5,
+   "answer": "Unfractionated heparin binds antithrombin III, causing a conformational change that accelerates inhibition of factor IIa (thrombin) and factor Xa. This reduces conversion of fibrinogen to fibrin and limits clot propagation."
+  },
+  {
+   "q": "Name two laboratory tests used to monitor the activity of low‑molecular‑weight heparin and explain what they measure.",
+   "marks": 5,
+   "answer": "Anti‑Xa assay measures the ability of plasma to inhibit factor Xa in the presence of heparin, reflecting drug activity. Activated partial thromboplastin time is less sensitive but may be used in extreme renal failure or overdose to assess overall coagulation time."
+  },
+  {
+   "q": "List three major contraindications to the use of direct oral factor Xa inhibitors in low‑resource settings.",
+   "marks": 5,
+   "answer": "Severe renal impairment (creatinine clearance below 15 mL/min), pregnancy, and moderate‑to‑severe rheumatic mitral stenosis are absolute contraindications because drug clearance is reduced or the condition predisposes to valve thrombosis."
+  },
+  {
+   "q": "Describe the clinical signs that would prompt urgent reversal of warfarin therapy.",
+   "marks": 5,
+   "answer": "Life‑threatening bleeding such as intracranial hemorrhage, massive gastrointestinal bleed, or surgical site bleeding with hemodynamic instability; also rapid INR rise above therapeutic range with active bleeding warrants immediate reversal."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the approach to anticoagulation in a patient with acute pulmonary embolism in a low‑resource hospital, including choice of agent, monitoring, and reversal strategies.",
+   "marks": 20,
+   "answer": "**Choice of Anticoagulant – 5 marks** In a setting where laboratory monitoring is limited, low‑molecular‑weight heparin (LMWH) is preferred because it has predictable pharmacokinetics and does not require routine lab tests. If LMWH is unavailable, unfractionated heparin (UFH) can be used with activated partial thromboplastin time monitoring. **Initial Dosing and Administration – 4 marks** Administer therapeutic dose subcutaneously (LMWH) or intravenously (UFH) as soon as pulmonary embolism is clinically suspected and bleeding risk is acceptable. Weight‑based dosing is used, but exact numbers are omitted per instructions. **Monitoring – 4 marks** For LMWH, monitor platelet count every 5‑7 days for heparin‑induced thrombocytopenia; routine anti‑Xa testing is optional if available. For UFH, check activated partial thromboplastin time 4‑6 hours after start and after any dose change, aiming for 1.5‑2.5 times control. **Transition to Oral Therapy – 3 marks** Once the patient is stable, switch to a vitamin K antagonist (warfarin) with overlapping UFH/LMWH until INR reaches therapeutic range (2.0‑3.0). Direct oral anticoagulants are avoided if renal function is unknown or if severe rheumatic mitral stenosis is present. for LMWH, give protamine at half the UFH dose. For warfarin, administer vitamin K intravenously and consider prothrombin complex concentrate if rapid reversal is needed. Ensure blood products are available for massive bleeding."
+  },
+  {
+   "q": "Discuss the pharmacological differences between vitamin K antagonists and direct oral factor Xa inhibitors, and explain how these differences influence their use in patients with heart failure, pregnancy, and renal impairment in low‑resource settings.",
+   "marks": 20,
+   "answer": "**Mechanism of Action – 4 marks** Vitamin K antagonists (VKAs) inhibit synthesis of clotting factors II, VII, IX, and X by blocking vitamin K recycling. Direct oral factor Xa inhibitors (DOACs) bind directly to factor Xa, preventing conversion of prothrombin to thrombin. **Pharmacokinetics – 4 marks** VKAs have a long half‑life, require hepatic metabolism, and need regular INR monitoring. DOACs have predictable oral absorption, shorter half‑life, and are partially renally excreted; they do not require routine lab monitoring. **Use in Heart Failure – 3 marks** In dilated cardiomyopathy with atrial fibrillation, both agents prevent thromboembolism. VKAs are often used where INR monitoring is feasible; DOACs are attractive if monitoring capacity is limited, provided renal function is adequate. **Use in Pregnancy – 3 marks** VKAs cross the placenta and cause fetal warfarin syndrome; therefore they are contraindicated. Low‑molecular‑weight heparin is the agent of choice in pregnancy; DOACs are contraindicated because of placental transfer and lack of safety data. **Use in Renal Impairment – 3 marks** Severe renal impairment markedly prolongs DOAC clearance, increasing bleeding risk; thus DOACs are avoided. VKAs are metabolised hepatically and can be used with careful INR monitoring, making them preferable when dialysis or creatinine clearance measurement is unreliable. **Practical Considerations in Low‑Resource Settings – 3 marks** Availability of INR testing determines VKA feasibility; if testing is unreliable, LMWH or UFH may be preferred despite injection requirements. DOACs simplify dosing but may be limited by cost and lack of reversal agents. Choice must balance monitoring capacity, renal assessment, and pregnancy status."
+  }
  ],
  "related": [
-  "Deep Vein Thrombosis",
-  "Pulmonary Embolism",
-  "Heparin‑Induced Thrombocytopenia",
-  "Atrial Fibrillation",
-  "Rheumatic Heart Disease",
-  "Pregnancy‑Associated Thromboembolism"
+  "Heparin pharmacology",
+  "Direct oral anticoagulants",
+  "Warfarin management",
+  "Renal dosing of anticoagulants",
+  "Anticoagulation in pregnancy",
+  "Bleeding risk assessment",
+  "Monitoring of anticoagulation therapy",
+  "Thromboembolism prophylaxis"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect focused history and perform systematic exam to identify venous thromboembolism (VTE) features, recognising that bedside tests cannot confirm clot presence.",
-    "b": [
-     "History: sudden unilateral leg pain/swelling, calf tenderness, previous immobility, recent surgery, pregnancy, malignancy, HIV, TB, herbal vitamin K use, family VTE",
-     "History: dyspnoea onset, pleuritic chest pain, syncope, tachycardia, orthopnoea, haemoptysis",
-     "Exam: inspect calf for asymmetry, colour, warmth; palpate for tenderness, Homan’s sign (pain on dorsiflexion) – positive suggests DVT but not specific",
-     "Exam: measure calf circumference difference >3 cm – indicates DVT; assess for pitting oedema",
-     "Exam: assess respiratory rate >22/min, oxygen saturation <94% on room air – raises PE suspicion",
-     "Exam: auscultate heart for tachycardia, loud P2, tricuspid regurgitation – may hint at right‑ventricular strain",
-     "Exam: look for signs of right‑ventricular failure (JVD, hepatomegaly) – suggests massive PE",
-     "Bedside tests (e.g., Wells score, 2‑point DVT rule) guide further workup but cannot replace imaging"
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use point‑of‑care and laboratory tests to confirm VTE, assess severity, and guide therapy, adapting when resources are limited.",
-    "t": [
-     {
-      "a": "D-dimer",
-      "b": "Rule out VTE when low; normal in low‑pretest probability, but high levels are non‑specific and can be elevated in infection, pregnancy, malignancy"
-     },
-     {
-      "a": "Compression ultrasonography",
-      "b": "Gold standard for DVT; positive if vein compressibility absent; negative in proximal veins or if limited by obesity"
-     },
-     {
-      "a": "CT pulmonary angiography (CTPA)",
-      "b": "Diagnostic for PE; shows filling defects; contraindicated in severe renal failure or contrast allergy"
-     },
-     {
-      "a": "Ventilation–Perfusion (V/Q) scan",
-      "b": "Alternative when CTPA unavailable; mismatched perfusion defects suggest PE; normal scan rules out PE"
-     },
-     {
-      "a": "Echocardiography",
-      "b": "Assess right‑ventricular dysfunction (McConnell sign, RV/LV ratio >1) – indicates intermediate‑high risk PE"
-     },
-     {
-      "a": "INR (for warfarin)",
-      "b": "Target 2.0–3.0 for most indications; <1.5 indicates sub‑therapeutic anticoagulation"
-     },
-     {
-      "a": "Anti‑Xa activity (for LMWH)",
-      "b": "Target 0.3–0.7 IU/mL for therapeutic dosing; unavailable in many low‑resource settings – use weight‑based dosing instead"
-     },
-     {
-      "a": "Renal function (CrCl)",
-      "b": "CrCl <30 mL/min: avoid LMWH or adjust dose; UFH preferred; CrCl <15 mL/min: UFH strongly preferred"
-     },
-     {
-      "a": "Liver function tests",
-      "b": "ALT/AST >3× upper limit or INR >1.5 indicates hepatic dysfunction – warfarin contraindicated"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classify VTE based on clinical and imaging findings to stratify risk and guide treatment intensity.",
-    "b": [
-     "DVT: proximal (popliteal, femoral) vs distal (crural) – proximal higher risk of PE"
-    ],
-    "t": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "Begin with rapid assessment, secure anticoagulation, then monitor and adjust. Escalation is guided by haemodynamic status and bleeding risk.",
-    "b": [
-     "1. Confirm diagnosis with bedside tests (e.g., Homan’s sign, calf circumference >3 cm) and imaging if available.",
-     "2. Initiate parenteral anticoagulation: unfractionated heparin (UFH) for patients with CrCl <30 mL/min or bleeding risk; low‑molecular‑weight heparin (LMWH) otherwise.",
-     "3. Transition to oral therapy once stable: warfarin for long‑term use, DOACs (rivaroxaban, apixaban) when renal function >30 mL/min and no contraindications.",
-     "4. Monitor anticoagulation: for UFH, aPTT every 6–12 h; for warfarin, INR weekly until stable; for DOACs, clinical review and renal function every 3 months.",
-     "5. Stop anticoagulant and give reversal agents (protamine for UFH, PCC or FFP for warfarin) if major bleeding occurs.",
-     "6. Escalate to specialist care or ICU if haemodynamic instability, massive haemorrhage, or failure to control clot burden."
-    ],
-    "t": [
-     {
-      "a": "UFH",
-      "b": "Chosen for renal failure or need for rapid reversal; monitored by aPTT."
-     },
-     {
-      "a": "LMWH",
-      "b": "Preferred for most patients; dose adjusted if CrCl <30 mL/min."
-     },
-     {
-      "a": "Warfarin",
-      "b": "Long‑term oral; requires INR monitoring; avoid in pregnancy and severe liver disease."
-     },
-     {
-      "a": "DOACs",
-      "b": "Fixed dosing, no routine monitoring; avoid if CrCl <30 mL/min or severe mitral stenosis."
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Anticoagulants carry bleeding risks and drug interactions that must be recognised and managed promptly.",
-    "b": [
-     "Bleeding: monitor for haematuria, melena, bruising, or sudden drop in haemoglobin; stop drug and give reversal if >2 g/dL fall in 24 h.",
-     "Platelet drop: suspect heparin‑induced thrombocytopenia; stop heparin, start argatroban or bivalirudin.",
-     "Drug interactions: warfarin with antibiotics, antifungals, antiplatelets, and herbal supplements (e.g., garlic, ginkgo) can increase INR; adjust dose or switch to DOAC.",
-     "Renal impairment: DOACs require dose adjustment or avoidance if CrCl <30 mL/min; LMWH dose adjusted similarly.",
-     "Liver disease: warfarin metabolism impaired; consider LMWH or DOAC with caution; monitor INR closely."
-    ],
-    "t": [
-     {
-      "a": "PCC",
-      "b": "Reverses warfarin; give 4‑factor PCC 25 IU/kg."
-     },
-     {
-      "a": "FFP",
-      "b": "Alternative reversal for warfarin if PCC unavailable."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Bleeding, thrombosis, and organ dysfunction are the main complications; escalation is required when they become uncontrolled.",
-    "b": [
-     "Major bleeding: any intracranial, retroperitoneal, or gastrointestinal bleed; immediate reversal and surgical or interventional support.",
-     "Thrombotic events: new or enlarging clot despite therapy; consider higher intensity anticoagulation or thrombectomy.",
-     "Renal failure: rising creatinine or oliguria; switch to UFH and adjust dosing.",
-     "Severe liver dysfunction: rising INR >4 despite warfarin; consider LMWH or DOAC if renal function permits."
-    ],
-    "t": [
-     {
-      "a": "Intracranial bleed",
-      "b": "Urgent CT, reversal, neurosurgical consult."
-     },
-     {
-      "a": "Retroperitoneal bleed",
-      "b": "Imaging, blood transfusion, surgical review."
-     },
-     {
-      "a": "New clot",
-      "b": "Escalate to higher intensity anticoagulation or consider thrombolysis if life‑threatening."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Multiple comorbidities and local factors alter presentation, lab interpretation, and treatment choice.",
-    "b": [
-     "HIV: ↑coagulopathy and drug interactions with antiretrovirals; monitor INR closely.",
-     "TB: hepatotoxicity may impair warfarin metabolism; consider LMWH.",
-     "Malnutrition: low protein may reduce clotting factors; adjust warfarin dose.",
-     "Pregnancy: warfarin teratogenic; use LMWH or UFH; DOACs contraindicated.",
-     "Diabetes: may mask bleeding signs; monitor glucose as anticoagulants can affect insulin sensitivity.",
-     "Herbal remedies: vitamin K–rich herbs increase INR; garlic or ginkgo increase bleeding risk.",
-     "Alcohol: chronic use impairs liver function, increasing warfarin effect.",
-     "Kidney failure: CrCl <30 mL/min favors UFH; LMWH dose adjusted.",
-     "Liver failure: reduces synthesis of clotting factors; warfarin less reliable; LMWH preferred.",
-     "Age extremes: elderly have higher bleeding risk; children require weight‑based dosing and careful monitoring."
-    ],
-    "t": [
-     {
-      "a": "CrCl <30 mL/min",
-      "b": "Prefer UFH; adjust LMWH dose."
-     },
-     {
-      "a": "Pregnancy",
-      "b": "Avoid warfarin; use LMWH or UFH."
-     },
-     {
-      "a": "HIV on protease inhibitors",
-      "b": "Increase warfarin effect; monitor INR."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored anticoagulation strategies are essential for children, pregnancy, the elderly, HIV patients, and low‑resource settings.",
-    "b": [
-     "Children: use weight‑based LMWH; monitor anti‑Xa; avoid warfarin unless long‑term.",
-     "Pregnancy: LMWH or UFH; avoid DOACs; monitor anti‑Xa for LMWH.",
-     "Elderly: higher bleeding risk; start with lower intensity; monitor INR closely.",
-     "HIV patients: consider drug interactions; monitor INR; use LMWH if antiretrovirals potentiate warfarin.",
-     "Low‑resource settings: rely on clinical scores (Wells, 2‑point DVT); use UFH for flexibility; monitor aPTT; use point‑of‑care INR devices if available."
-    ],
-    "t": [
-     {
-      "a": "Weight‑based LMWH",
-      "b": "Adjust dose by weight; monitor anti‑Xa if available."
-     },
-     {
-      "a": "UFH in pregnancy",
-      "b": "Safe, reversible; monitor aPTT."
-     },
-     {
-      "a": "Point‑of‑care INR",
-      "b": "Useful where lab access limited; aim for 2–3 in atrial fibrillation."
-     }
-    ]
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside assessment, interpretation, management, and complications.",
-    "b": [
-     "1. A postpartum woman with calf swelling >3 cm on the right side; what bedside test confirms DVT?",
-     "2. A patient with rheumatic mitral stenosis develops atrial fibrillation; which oral anticoagulant is contraindicated?",
-     "3. A warfarinised patient with INR 1.5 has a new pulmonary embolism on CT; what is the next step?",
-     "4. In a hospital without INR capability, how would you monitor warfarin therapy?",
-     "5. A patient on rivaroxaban develops CrCl 12 mL/min; what is your next step?",
-     "6. Explain why heparin‑induced thrombocytopenia can cause thrombosis.",
-     "7. Which agent is safest for a pregnant woman with prior DVT?",
-     "8. A patient on warfarin is scheduled for cataract surgery; what is the best approach?",
-     "9. During massive transfusion, a patient develops ionised hypocalcaemia; which preservative is responsible?",
-     "10. Which anticoagulant solution is used in plastic bags for voluntary donor blood collection?",
-     "11. Which complication of nephrotic syndrome results from loss of natural anticoagulants?",
-     "12. Which lab test and tube are used to monitor warfarin?"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Unfractionated heparin (UFH) preferred when CrCl <30 mL/min due to non‑renal clearance and reversibility.",
-   "Low‑molecular‑weight heparin (LMWH) dose adjustment or careful use when CrCl <30 mL/min; not universally contraindicated.",
-   "DOACs (rivaroxaban, apixaban) avoided in severe renal impairment (CrCl <30 mL/min).",
-   "High‑risk pulmonary embolism (PE) defined by systolic BP <90 mmHg or need for vasopressors.",
-   "Intermediate‑risk PE defined by right ventricular dysfunction or elevated troponin without haemodynamic instability.",
-   "HAS‑BLED score ≥3 indicates high bleeding risk; score 0‑2 low risk.",
-   "Wells score ≥2.5 suggests high probability of PE; 0‑1 low probability.",
-   "DVT clinical prediction rule: 2‑point score (leg swelling + pain) indicates moderate probability.",
-   "Pregnancy‑safe anticoagulant: low‑dose UFH or LMWH; warfarin teratogenic.",
-   "Prothrombin time (PT) and INR used to monitor warfarin; PT measured in citrated plasma, INR calculated by international sensitivity index."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What bedside test confirms DVT in a postpartum woman with unilateral leg swelling?",
-    "a": "Apply the 2‑point DVT clinical prediction rule; a score of 2 (leg swelling and pain) indicates moderate probability and warrants further imaging.",
-    "hot": true
-   },
-   {
-    "q": "In a resource‑limited hospital without INR capability, how would you monitor warfarin therapy?",
-    "a": "Use clinical signs of over‑ or under‑anticoagulation, periodic PT if available, and adjust dose based on bleeding risk and therapeutic targets.",
-    "hot": true
-   },
-   {
-    "q": "A patient on rivaroxaban develops severe renal failure (CrCl <15 mL/min); what is your next step?",
-    "a": "Discontinue rivaroxaban, consider UFH or LMWH with dose adjustment, and monitor for bleeding; avoid further DOAC use until renal function improves.",
-    "hot": true
-   },
-   {
-    "q": "Explain why heparin‑induced thrombocytopenia (HIT) can paradoxically cause thrombosis despite anticoagulation?",
-    "a": "HIT is an immune reaction forming antibodies against platelet factor 4–heparin complexes, activating platelets and promoting clot formation.",
-    "hot": true
-   },
-   {
-    "q": "A pregnant woman with a history of DVT requires anticoagulation; which agent is safest?",
-    "a": "Low‑dose unfractionated heparin or low‑molecular‑weight heparin; warfarin is teratogenic and contraindicated.",
-    "hot": true
-   },
-   {
-    "q": "A patient on warfarin for atrial fibrillation is scheduled for cataract surgery. What is the best approach to his anticoagulant?",
-    "a": "Stop warfarin 5 days before, bridge with LMWH if CHA₂DS₂‑VASc high, resume warfarin post‑op once haemostasis achieved.",
-    "past": true
-   },
-   {
-    "q": "During a massive transfusion protocol, a patient develops ionised hypocalcaemia. This is most likely a direct metabolic consequence of which preservative or anticoagulant used in blood storage?",
-    "a": "Citrate in stored blood binds calcium, causing hypocalcaemia during massive transfusion.",
-    "past": true
-   },
-   {
-    "q": "Which anticoagulant solution is commonly used in plastic bags for blood collection from voluntary donors?",
-    "a": "Citrate phosphate dextrose adenine (CPDA‑1) is the standard anticoagulant for donor blood bags.",
-    "past": true
-   },
-   {
-    "q": "Which complication of nephrotic syndrome is a direct result of the urinary loss of natural anticoagulants?",
-    "a": "Thromboembolism due to loss of antithrombin III, protein C and protein S in urine.",
-    "past": true
-   },
-   {
-    "q": "A patient on oral anticoagulant therapy needs their medication level monitored. Which laboratory test and corresponding blood collection tube are specifically used to monitor warfarin?",
-    "a": "Prothrombin time (PT) measured in a citrated plasma tube; INR calculated from PT.",
-    "past": true
-   },
-   {
-    "q": "Which natural anticoagulant requires Protein S as a cofactor to successfully inactivate Factors Va and VIIIa?",
-    "a": "Protein C requires Protein S as a cofactor to inactivate Factors Va and VIIIa.",
-    "past": true
-   },
-   {
-    "q": "In the natural anticoagulant system, how is Protein C activated to inactivate Factors Va and VIIIa?",
-    "a": "Activated by thrombin bound to thrombomodulin on endothelial cells, forming a complex that activates Protein C.",
-    "past": true
-   },
-   {
-    "q": "How does antithrombin III exert its anticoagulant effect?",
-    "a": "Antithrombin III inactivates thrombin and factor Xa by forming a stable complex after conformational change induced by heparin.",
-    "past": true
-   },
-   {
-    "q": "List and explain the main components and natural anticoagulants of the hemostatic system.",
-    "a": "Key components: platelets, coagulation factors, fibrinolytic system. Natural anticoagulants: antithrombin III (inactivates thrombin, Xa), Protein C (with Protein S) (inactivates Va, VIIIa), Tissue factor pathway inhibitor (TFPI) (inhibits TF‑factor VIIa complex).",
-    "past": true
-   },
-   {
-    "q": "Discuss the comprehensive role of clinical biochemistry in modern medicine. Your answer should cover: 1. The fundamental purpose and at least three distinct analytical methodologies employed in the field. 2. At least fou",
-    "a": "Clinical biochemistry measures biomarkers to diagnose, monitor, and guide therapy. Methods include spectrophotometry, immunoassays, and mass spectrometry. It informs drug dosing, disease monitoring, and metabolic profiling.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 65‑year‑old man with a history of atrial fibrillation is started on warfarin. His INR is 1.8. Which of the following is the best next step?",
-    "o": [
-     "Increase warfarin dose",
-     "Continue warfarin and repeat INR in 1 week",
-     "Add aspirin",
-     "Switch to LMWH"
-    ],
-    "a": 1,
-    "e": "INR below therapeutic range; continue and recheck."
-   },
-   {
-    "q": "Which of the following is NOT a contraindication for warfarin use?",
-    "o": [
-     "Severe liver disease",
-     "Active bleeding",
-     "Pregnancy",
-     "Renal failure"
-    ],
-    "a": 2,
-    "e": "Warfarin is teratogenic; pregnancy is contraindication."
-   },
-   {
-    "q": "Which anticoagulant is preferred in a patient with severe renal impairment (CrCl 20 mL/min) requiring anticoagulation?",
-    "o": [
-     "UFH",
-     "Warfarin",
-     "DOAC",
-     "LMWH"
-    ],
-    "a": 0,
-    "e": "UFH is preferred due to non‑renal clearance."
-   },
-   {
-    "q": "A patient on LMWH develops a sudden drop in hemoglobin of 3 g/dL over 24 h. What is the most likely complication?",
-    "o": [
-     "Renal failure",
-     "Thrombosis",
-     "Infection",
-     "Bleeding"
-    ],
-    "a": 3,
-    "e": "Acute bleeding is most likely."
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Assuming DOACs are safe in severe renal failure; they should be avoided when CrCl <30 mL/min.",
-   "Believing LMWH is contraindicated below 30 mL/min; dose adjustment is usually sufficient.",
-   "Overlooking the need for UFH in patients with CrCl <30 mL/min due to its non‑renal clearance.",
-   "Failing to recognize that a low INR (<2) does not automatically mean the patient is safe; therapeutic range must be confirmed.",
-   "Misidentifying the correct anticoagulant for pregnancy; warfarin is teratogenic.",
-   "Confusing the role of protein S; it is a cofactor for protein C, not an anticoagulant itself.",
-   "Assuming that a drop in hemoglobin always indicates bleeding; it can also reflect hemolysis or dilutional effects.",
-   "Not adjusting LMWH dose in renal impairment; using standard dose can lead to accumulation and bleeding."
-  ],
-  "exam": [
-   "What bedside test confirms DVT in a postpartum woman with unilateral leg swelling? — Apply the 2‑point DVT clinical prediction rule; a score of 2 (leg swelling and pain) indicates moderate probability and warrants further imaging.",
-   "In a resource‑limited hospital without INR capability, how would you monitor warfarin therapy? — Use clinical signs of over‑ or under‑anticoagulation, periodic PT if available, and adjust dose based on bleeding risk and therapeutic targets.",
-   "A patient on rivaroxaban develops severe renal failure (CrCl <15 mL/min); what is your next step? — Discontinue rivaroxaban, consider UFH or LMWH with dose adjustment, and monitor for bleeding; avoid further DOAC use until renal function improves.",
-   "Explain why heparin‑induced thrombocytopenia (HIT) can paradoxically cause thrombosis despite anticoagulation? — HIT is an immune reaction forming antibodies against platelet factor 4–heparin complexes, activating platelets and promoting clot formation.",
-   "A pregnant woman with a history of DVT requires anticoagulation; which agent is safest? — Low‑dose unfractionated heparin or low‑molecular‑weight heparin; warfarin is teratogenic and contraindicated.",
-   "A patient on warfarin for atrial fibrillation is scheduled for cataract surgery. What is the best approach to his anticoagulant? — Stop warfarin 5 days before, bridge with LMWH if CHA₂DS₂‑VASc high, resume warfarin post‑op once haemostasis achieved.",
-   "During a massive transfusion protocol, a patient develops ionised hypocalcaemia. This is most likely a direct metabolic consequence of which preservative or anticoagulant used in blood storage? — Citrate in stored blood binds calcium, causing hypocalcaemia during massive transfusion.",
-   "Which anticoagulant solution is commonly used in plastic bags for blood collection from voluntary donors? — Citrate phosphate dextrose adenine (CPDA‑1) is the standard anticoagulant for donor blood bags.",
-   "Which complication of nephrotic syndrome is a direct result of the urinary loss of natural anticoagulants? — Thromboembolism due to loss of antithrombin III, protein C and protein S in urine.",
-   "A patient on oral anticoagulant therapy needs their medication level monitored. Which laboratory test and corresponding blood collection tube are specifically used to monitor warfarin? — Prothrombin time (PT) measured in a citrated plasma tube; INR calculated from PT.",
-   "Which natural anticoagulant requires Protein S as a cofactor to successfully inactivate Factors Va and VIIIa? — Protein C requires Protein S as a cofactor to inactivate Factors Va and VIIIa.",
-   "In the natural anticoagulant system, how is Protein C activated to inactivate Factors Va and VIIIa? — Activated by thrombin bound to thrombomodulin on endothelial cells, forming a complex that activates Protein C.",
-   "How does antithrombin III exert its anticoagulant effect? — Antithrombin III inactivates thrombin and factor Xa by forming a stable complex after conformational change induced by heparin.",
-   "List and explain the main components and natural anticoagulants of the hemostatic system. — Key components: platelets, coagulation factors, fibrinolytic system. Natural anticoagulants: antithrombin III (inactivates thrombin, Xa), Protein C (with Protein S) (inactivates Va, VIIIa), Tissue factor pathway inhibitor (TFPI) (inhibits TF‑factor VIIa complex)."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-06",
-  "checked": "2026-11-06",
-  "trimmed": 5
- }
+ "kind": "pharmacology",
+ "model": "cloudflare/@cf/openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }
