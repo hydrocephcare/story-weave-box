@@ -1855,48 +1855,28 @@
    "lastAttempt": "2026-12-01T14:33:50.966Z"
   },
   "pharmacology": {
-   "hash": "bfa4ca8839d4",
-   "validated": false,
-   "high": 1,
+   "hash": "0e0d1eb869dd",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching from efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin severely reduces protease inhibitor levels; instead, efavirenz is continued or dolutegravir is adjusted.",
-     "fix": "Continue efavirenz or use a double-dose or dolutegravir-based regimen with rifampicin, avoiding standard protease inhibitors without boosters."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-27",
-   "repairStatus": "held",
-   "repairAttempts": 54,
-   "lastAttempt": "2026-12-27T07:11:43.965Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 55,
+   "lastAttempt": "2026-12-27T08:23:37.991Z"
   },
   "geriatrics": {
-   "hash": "6448b046795e",
-   "validated": false,
-   "high": 2,
+   "hash": "1472338abc20",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
-     "problem": "KDIGO CKD stages are defined incorrectly: stage 2 is 60-89, stage 3a is 45-59, stage 3b is 30-44, and stage 3 overall is 30-59 mL/min.",
-     "fix": "Renal – eGFR ≥90 (stage 1), 60‑89 (stage 2), 45‑59 (stage 3a), 30‑44 (stage 3b), <30 (stage 4/5)."
-    },
-    {
-     "severity": "high",
-     "where": "Clinical case, Question 2 answer",
-     "problem": "Nitrofurantoin is contraindicated or ineffective in upper UTIs or significant renal impairment/pyelonephritis often present with fever and acute presentation.",
-     "fix": "Use a systemic antibiotic appropriate for complicated UTI/pyelonephritis according to local guidelines instead of nitrofurantoin."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-27",
-   "repairStatus": "held",
-   "repairAttempts": 52,
-   "lastAttempt": "2026-12-27T07:10:44.473Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 53,
+   "lastAttempt": "2026-12-27T08:23:26.443Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
