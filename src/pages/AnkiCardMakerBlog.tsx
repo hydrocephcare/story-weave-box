@@ -24,22 +24,20 @@ export default function AnkiCardMakerBlog() {
 
   return (
     <div className="pb-16">
-      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Anki Card Maker", to: "/anki-card-maker" }, { label: "Why I built it" }]} title="Create Anki cards from lecture materials with OmpathStudy"
-        lead="A free Windows companion app for preparing Anki flashcards from lecture materials." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-card-maker/blog" />
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Anki Card Maker", to: "/anki-card-maker" }, { label: "About the tool" }]} title="Create Anki cards from lecture materials with OmpathStudy"
+        lead="A free Windows companion app for preparing Anki flashcards from lecture materials." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "About the tool" }]} here="/anki-card-maker/blog" />
     <article className="mx-auto max-w-6xl px-5 py-6 sm:py-8 [&>*]:max-w-3xl [&>p:first-child]:mt-0">
 
       <p className={P}>
-        If you study medicine, you know the problem. You sit through a lecture, you get a 90-slide PowerPoint, and you promise yourself
-        you will make flashcards tonight.
+        Preparing useful flashcards from lecture slides and notes can take time, especially when several lectures need to be covered.
       </p>
       <p className={P}>OmpathStudy Anki Card Maker is designed to reduce the manual work involved in preparing cards from lecture materials.</p>
       <p className={P}>
-        I am a Year 4 medical student, and I hit that wall again and again. Anki works. Spaced repetition works. The part that does not
-        scale is <strong>making the cards</strong>. So I built <strong>Anki Card Maker</strong>.
+        OmpathStudy Anki Card Maker helps reduce the repetitive work of preparing cards while keeping the finished material in your own Anki collection.
       </p>
 
       <h2 className={H2}>What it does</h2>
-      <p className={P}>You give it your lecture file: a PDF, a PowerPoint or a Word document. It reads the content and builds cards straight into your own Anki.</p>
+      <p className={P}>Select a PDF, PowerPoint presentation or Word document, or choose a folder of lecture files. The app prepares concept question-and-answer cards and cloze cards, then sends them to the Anki deck you select.</p>
       <ul className="mt-4 list-disc space-y-2 pl-6">
         <li className={LI}><strong>Concept cards</strong> that ask a proper question and give a structured answer, the way a good worksheet would.</li>
         <li className={LI}><strong>Cloze cards</strong> for the facts you simply need to know cold.</li>
@@ -67,8 +65,7 @@ export default function AnkiCardMakerBlog() {
 
       <h2 className={H2}>Be careful with AI cards</h2>
       <p className={P}>
-        I want to be straight with you. AI makes mistakes. It can get a drug dose wrong or mix up two similar conditions. So treat the
-        cards as a first draft:
+        AI-generated cards can contain errors, including incorrect drug doses or confusion between similar conditions. Treat generated cards as a first draft:
       </p>
       <ul className="mt-4 list-disc space-y-2 pl-6">
         <li className={LI}>Skim every deck before you start studying it.</li>
@@ -83,9 +80,7 @@ export default function AnkiCardMakerBlog() {
 
       <h2 className={H2}>The aim: less manual preparation</h2>
       <p className={P}>
-        I use AI every day, and I think a lot about what it does to how we learn. The part I am happy to hand over is the typing. The
-        part I am not handing over is the understanding. A tool like this is only worth it if the time you save goes into actually
-        learning the material.
+        The purpose is to reduce repetitive card preparation, not to replace understanding. Use the time saved to verify the content, improve unclear cards and practise active recall.
       </p>
 
       <div className="mt-10 rounded-2xl border border-border bg-card p-6 text-center">
@@ -105,7 +100,7 @@ export default function AnkiCardMakerBlog() {
       </div>
 
       <p className="mt-8 text-sm text-muted-foreground">
-        If something breaks or you want a feature, tell me. I am making this for students, so your feedback shapes what comes next.
+        If you encounter a problem or have a suggestion, use the OmpathStudy contact page to share your feedback.
         Anki Card Maker is a study aid. It is not medical advice.
       </p>
     </article>
