@@ -4,8 +4,8 @@ import { eventKey, pageText, pickEvents, readFeed } from "../../scripts/news/pic
 import { SOURCES } from "../../scripts/news/sources.mjs";
 import { readPictures } from "../../scripts/news/pictures.mjs";
 import { readNewsTags, readReport, toHtml, toStoryRow } from "../../api/_lib/newsHtml.js";
-import { numbersIn, problemsWith, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
-import { cleanReport, draftReport, publishLaunch, saveReport } from "../../api/_lib/newsDesk.js";
+import { fit, missingParts, numbersIn, problemsWith, repair, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
+import { cleanReport, draftReport, growReport, publishLaunch, saveReport } from "../../api/_lib/newsDesk.js";
 import { faq, newsListPage, newsPage, newsSitemap } from "../../functions/_lib/newsPages.js";
 
 const now = Date.parse("2026-12-27T10:00:00Z");
@@ -151,4 +151,32 @@ describe("articles written by hand", () => {
     expect(r.data).toEqual({ saved: ["new"], held: ["bare"], already: 1 });
     expect(inserts).toBe(1);
   });
+});
+
+describe("repairs before an article is refused", () => {
+  const src = [{ name: "MoH", url: "https://www.health.go.ke/a", title: "Cholera", text: "Forty cases, 45 of them in Isiolo. ".repeat(12), official: true }];
+  it("cuts a long summary at a sentence and never leaves a loose word", () => {
+    const long = `${"Cholera is spreading in Isiolo after floods cut off clean water. ".repeat(5)}`;
+    const s = fit(long, 255, 90);
+    expect(s.length).toBeLessThanOrEqual(255); expect(s.endsWith(".")).toBe(true);
+    expect(fit("Cholera spreads in Isiolo and the neighbouring counties of northern Kenya after floods, with more people at risk in the camps there", 110, 25).length).toBeLessThanOrEqual(110);
+  });
+  it("takes out sentences and rows with figures that no source has, and keeps decimals and the teaching part", () => {
+    const r = repair({ title: "Cholera in Isiolo: what is known so far", summary: "Too short.", section: "kenya", key: ["There are 45 cases.", "There are 99 deaths."], body: "There are 45 cases in Isiolo. There are 99 deaths.\n\n## Figures\n\n| a | b |\n| - | - |\n| cases | 45 |\n| deaths | 99 |\n\n## For medical students\n\nGive 75 ml per kg." }, src);
+    expect(r.body).not.toContain("99"); expect(r.body).toContain("| cases | 45 |"); expect(r.body).toContain("75 ml"); expect(r.key).toEqual(["There are 45 cases."]);
+  });
+  it("adds the missing parts in their place", async () => {
+    const body = "Opening paragraph. ".repeat(60) + "\n\n## What this means for Kenya\n\nWash hands.";
+    expect(missingParts({ body, section: "kenya" }).map((p) => p.kind)).toEqual(["more", "students"]);
+    const text = "Clean water matters to everyone in the county. ".repeat(12);
+    const r = await growReport({ report: { title: "Cholera in Isiolo", section: "kenya", key: [], body }, sources: src }, {}, (async () => ({ text: JSON.stringify({ sections: [{ h: "Why floods spread it", b: text }, { h: "For medical students", b: text }] }) })) as never);
+    const heads = (r.data as { report: { body: string } }).report.body.match(/^## .*$/gm);
+    expect(heads).toEqual(["## Why floods spread it", "## What this means for Kenya", "## For medical students"]);
+  });
+});
+
+it("does not write a story again under another name", () => {
+  const known = [{ event: "cholera-outbreak-kenya-2026", title: "Cholera in northern Kenya: what is known", time: now - 3_600_000 }];
+  expect(pickEvents(feeds(), { now, known, max: 9 }).some((e: { event: string }) => /cholera-(isiolo|kenya)/.test(e.event))).toBe(false);
+  expect(pickEvents(feeds(), { now, known: [], max: 9 }).some((e: { event: string }) => /cholera/.test(e.event))).toBe(true);
 });

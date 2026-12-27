@@ -33,6 +33,50 @@ export function sharedRun(text, source) {
 
 export const wordCount = (t) => words(t).length;
 
+const sentences = (t) => String(t).match(/[^.!?]+(?:[.!?]+(?=\s|$)|[.!?](?=\S)[^.!?]*)*[.!?]*\s*/g) || [];
+/** Shortens a text at the end of a sentence, or else at a comma or a word. */
+export function fit(text, max, least = 0) {
+  const t = String(text || "").trim();
+  if (t.length <= max) return t;
+  let out = "";
+  for (const s of sentences(t)) { if ((out + s).trim().length > max) break; out += s; }
+  if (out.trim().length >= Math.max(least, 1)) return out.trim();
+  const cut = t.slice(0, max - 1), comma = Math.max(cut.lastIndexOf(", "), cut.lastIndexOf("; "), cut.lastIndexOf(": "));
+  return (comma >= Math.max(least, max * 0.6) ? cut.slice(0, comma) : cut.slice(0, cut.lastIndexOf(" "))).replace(/[\s,;:]+$/, "").replace(/\s+(?:and|or|the|a|an|of|in|to|for|with|as|by)$/i, "") + (max > 150 ? "." : "");
+}
+
+/** Repairs what needs no judgement: lengths of the title and summary, and any sentence, point or table row with a figure that no source contains. */
+export function repair(report, sources) {
+  const r = { ...report, key: [...(report.key || [])] };
+  const text = sources.map((s) => `${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n");
+  const bad = (t) => unsupportedNumbers({ title: "", summary: "", key: [], body: t }, text).length > 0;
+  const keep = (t) => sentences(t).filter((s) => !bad(s)).join("").trim();
+  r.title = fit(r.title, 110, 25);
+  r.summary = keep(r.summary); r.key = r.key.filter((k) => !bad(k));
+  const [news, ...rest] = String(r.body || "").split(/^(?=## For medical students)/m);
+  const lines = news.split("\n").map((line) => {
+    if (!bad(line)) return line;
+    if (/^\s*(?:\||[-*] |\d+\. )/.test(line)) return null;
+    return /^#/.test(line) ? line.replace(/\s*\b\d[\d,.]*\b/g, "") : keep(line) || null;
+  }).filter((l) => l !== null);
+  // a heading or a table head left with nothing under it goes too
+  r.body = (lines.join("\n").replace(/^\|[^\n]*\|\n\|[-:| ]+\|\n(?!\|)/gm, "").replace(/^## [^\n]*\n+(?=## |$(?![\s\S]))/gm, "").replace(/\n{3,}/g, "\n\n") + (rest.length ? "\n\n" + rest.join("") : "")).replace(/\n{3,}(?=## )/g, "\n\n").trim();
+  for (const k of [...r.key, ...sentences(r.body.split(/^## /m)[0])]) { if (r.summary.length >= 110) break; if (!r.summary.includes(k.trim())) r.summary = `${r.summary} ${k.trim()}`.trim(); }
+  r.summary = fit(r.summary, 255, 90);
+  return r;
+}
+
+/** Whole parts that are missing, so that they can be written on their own and added. */
+export function missingParts(report) {
+  const out = [], body = String(report.body || ""), students = /^## For medical students/m.test(body) || report.section === "training";
+  let short = MIN_WORDS + 60 - wordCount(body) - (students ? 0 : 280);
+  const heads = (body.match(/^## /gm) || []).length + (students ? 0 : 1);
+  const n = Math.max(Math.ceil(short / 200), 5 - heads, 0);
+  if (n) out.push({ kind: "more", count: Math.min(n, 4), words: 230 });
+  if (!students) out.push({ kind: "students", count: 1, words: 320 });
+  return out;
+}
+
 /** A list of reasons a report may not be published. Empty means it may. */
 export function problemsWith(report, sources) {
   const out = [];

@@ -6,7 +6,8 @@ const tag = (xml, ...names) => { for (const n of names) { const m = new RegExp(`
 export function readFeed(source, raw) {
   const items = [];
   if (source.kind === "who") {
-    const data = JSON.parse(raw);
+    // the list sometimes has raw line breaks inside its texts, which strict JSON does not allow
+    const data = JSON.parse(String(raw).replace(/[\u0000-\u001f]+/g, " "));
     for (const v of data.value || []) items.push({ title: decode(v.OverrideTitle || v.Title), url: `https://www.who.int/emergencies/disease-outbreak-news/item/${String(v.UrlName || v.ItemDefaultUrl || "").replace(/^\//, "")}`, text: decode(v.Summary || v.Overview || ""), date: v.PublicationDateAndTime || v.PublicationDate });
   } else {
     for (const m of String(raw).matchAll(/<(item|entry)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)) {
@@ -90,11 +91,16 @@ export function pickEvents(items, { now = Date.now(), days = 4, known = [], max 
   const groups = [];
   for (const item of usable) { const g = groups.find((x) => x.some((y) => same(y, item))); if (g) g.push(item); else groups.push([item]); }
   const old = known.map((k) => ({ ...k, bag: bag(k.title) }));
+  // the same illness in the same country is the same story, however the two were named
+  const wordsOf = (t) => new Set(String(t).toLowerCase().replace(/\bdrc\b|democratic republic of (?:the )?congo/g, "congo").split(/[^a-z]+/));
+  const told = known.filter((k) => now - k.time < again * 86_400_000).map((k) => wordsOf(`${k.event} ${k.title}`));
+  const covered = (e) => { const i = e.items[0]; return i.diseases.length > 0 && told.some((w) => [...wordsOf(e.event)].every((x) => w.has(x) || (e.kenya && !i.diseases.join(" ").toLowerCase().includes(x) && w.has("kenya")))); };
   return groups
     .map((g) => ({ event: eventKey(g), score: weigh(g), kenya: g.some((i) => i.kenya), items: g.slice(0, 6), title: g[0].title }))
     .filter((e) => e.score >= least)
     .filter((e) => e.items.some((i) => i.official) || new Set(e.items.map((i) => i.source)).size >= 2)
     .filter((e) => !old.some((k) => now - k.time < again * 86_400_000 && (k.event === e.event || [...e.items[0].bag].filter((w) => k.bag.has(w)).length >= 4)))
+    .filter((e) => !covered(e))
     .sort((a, b) => b.score - a.score)
     .filter((e, i, all) => all.findIndex((x) => x.event === e.event) === i)
     .slice(0, max);

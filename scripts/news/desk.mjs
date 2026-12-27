@@ -36,13 +36,17 @@ async function withText(items) {
 async function publish(job, used) {
   const { sources } = job;
   let { report, problems } = await maintenanceRequest("news-draft", { title: job.title, kind: job.kind, sources });
-  for (let round = 0; problems.length && round < 2; round++) ({ report, problems } = await maintenanceRequest("news-draft", { kind: job.kind, report, issues: problems, sources }));
-  if (problems.length) throw new Error(`held: ${problems[0]}`);
+  // Missing parts are written on their own; anything else is corrected in the text.
+  const short = (list) => list.some((p) => /words; at least|headed sections|"For medical students"/.test(p));
+  const mend = async () => { for (let round = 0; problems.length && round < 3; round++) ({ report, problems } = short(problems) && report.body ? await maintenanceRequest("news-grow", { kind: job.kind, report, sources }) : await maintenanceRequest("news-draft", { title: job.title, kind: job.kind, sources, ...(report.body ? { report, issues: problems } : {}) })); };
+  await mend();
+  if (problems.length) throw new Error(`held: ${problems.join(" ")}`);
   let review = await maintenanceRequest("news-check", { report, sources });
   if (!review.important && job.kind !== "guide" && !relaxed) throw new Error("held: the reviewer judged it not significant enough");
   if (review.issues.length) {
     ({ report, problems } = await maintenanceRequest("news-draft", { kind: job.kind, report, issues: review.issues, sources }));
-    if (problems.length) throw new Error(`held: ${problems[0]}`);
+    await mend();
+    if (problems.length) throw new Error(`held: ${problems.join(" ")}`);
     review = await maintenanceRequest("news-check", { report, sources });
     if (review.issues.length) throw new Error(`held: ${review.issues[0]}`);
   }

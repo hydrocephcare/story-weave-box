@@ -2,7 +2,7 @@
 // steps here are separate requests, so each stays inside the time a request may take.
 import { askGroqDraft, askGeminiReview, extractJson } from "../../supabase/functions/_shared/topicAi.js";
 import { NEWS_CATEGORY, SECTIONS, headingId, readNewsTags, toStoryRow } from "./newsHtml.js";
-import { MIN_WORDS, problemsWith } from "./newsRules.js";
+import { MIN_WORDS, missingParts, problemsWith, repair } from "./newsRules.js";
 
 const clip = (v, n) => String(v ?? "").replace(/\s+\n/g, "\n").trim().slice(0, n);
 export function cleanSources(list) {
@@ -79,9 +79,44 @@ export async function draftReport(body, env, ask = askGroqDraft) {
     ? fixPrompt({ report: cleanReport(body.report), issues: body.issues.map((x) => clip(x, 400)).slice(0, 12), sources, date })
     : draftPrompt({ kind: body.kind === "guide" ? "guide" : "news", title: clip(body.title, 200), sources, date });
   const answer = await ask(prompt, { env, timeoutMs: 80000, maxTokens: 6500, temperature: 0.45 });
-  const report = cleanReport(extractJson(answer.text));
+  let report = cleanReport(extractJson(answer.text));
   if (body.kind === "guide") report.section = "training";
+  report = repair(report, sources);
   return { status: 200, data: { report, problems: problemsWith(report, sources), model: answer.model } };
+}
+
+/** Writes only the parts that are missing and puts them in their place, because asking for the whole article again rarely makes it longer. */
+export async function growReport(body, env, ask = askGroqDraft) {
+  const sources = cleanSources(body.sources), report = cleanReport(body.report);
+  if (!sources.length || !report.body) return { status: 400, data: { error: "Nothing to add to." } };
+  const parts = missingParts(report);
+  if (!parts.length) return { status: 200, data: { report, problems: problemsWith(report, sources) } };
+  const wants = parts.map((p) => p.kind === "students"
+    ? `- One section with the heading "For medical students", ${p.words} to 400 words: accurate exam-level teaching on the condition or issue in this article: cause, spread or mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.`
+    : `- ${p.count} new section${p.count > 1 ? "s" : ""}, each ${p.words} to 300 words, on useful things the article does not cover yet, such as the background, who is most affected, how the response works, what readers in Kenya should do, or what is not known yet. Give each its own specific heading.`).join("\n");
+  const answer = await ask(`An article for a medical education site in Kenya needs more parts. Write only these parts:
+${wants}
+
+${VOICE}
+- Do not repeat what the article already says. General health teaching may use accepted medical knowledge, but anything about this event must be in the sources, and use no figure about it that they do not give.
+- Paragraphs of two to four sentences. A list with "- " where it helps.
+
+Reply with ONLY one JSON object: {"sections":[{"h":"heading","b":"the text"}]}
+
+ARTICLE
+${report.title}
+${report.body}
+
+SOURCES
+${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\n")}`.slice(0, 25500), { env, timeoutMs: 80000, maxTokens: 5000, temperature: 0.4 });
+  const made = (extractJson(answer.text)?.sections || []).map((s) => ({ h: clip(s?.h, 90).replace(/^#+\s*/, "").replace(/\s*\u2014\s*/g, ", "), b: cleanReport({ body: s?.b }).body.replace(/^##+ /gm, "### ") })).filter((s) => s.h && s.b.length > 300);
+  const has = new Set((report.body.match(/^## .*$/gm) || []).map((h) => h.slice(3).trim().toLowerCase()));
+  const student = made.find((s) => /medical students/i.test(s.h));
+  const more = made.filter((s) => s !== student && !has.has(s.h.toLowerCase())).map((s) => `## ${s.h}\n\n${s.b}`).join("\n\n");
+  if (more) { const at = report.body.search(/^## (?:What this means for Kenya|For medical students|Common questions)/m); report.body = at < 0 ? `${report.body}\n\n${more}` : `${report.body.slice(0, at)}${more}\n\n${report.body.slice(at)}`; }
+  if (student && !/^## For medical students/m.test(report.body)) report.body += `\n\n## For medical students\n\n${student.b}`;
+  const whole = repair(cleanReport(report), sources);
+  return { status: 200, data: { report: whole, problems: problemsWith(whole, sources), model: answer.model } };
 }
 
 export async function checkReport(body, env, ask = askGeminiReview) {
@@ -144,6 +179,7 @@ export async function publishLaunch(db, rows) {
 export async function newsTask(task, body, { db, env, launch = [] }) {
   if (task === "news-known") return { status: 200, data: { reports: await knownReports(db()) } };
   if (task === "news-draft") return draftReport(body, env);
+  if (task === "news-grow") return growReport(body, env);
   if (task === "news-check") return checkReport(body, env);
   if (task === "news-launch") return publishLaunch(db(), launch);
   if (task === "news-save") return saveReport(body, db());
