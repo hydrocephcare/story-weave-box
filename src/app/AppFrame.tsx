@@ -4,6 +4,7 @@ import { ArrowLeft, Search } from "lucide-react";
 import { useTheme } from "next-themes";
 import BellSoon from "@/components/BellSoon";
 import { openSearch } from "@/lib/searchEvents";
+import { keepOffline } from "@/app/keepOffline";
 import { appOutdated, canPull, connectApp, fullScreen, onApp, tabOf, tellApp } from "@/lib/phoneApp";
 
 const ROOTS = ["/", "/blog", "/practice", "/papers", "/me"];
@@ -24,7 +25,14 @@ export default function AppFrame() {
   const [later, setLater] = useState(false);
   const root = ROOTS.includes(pathname);
 
-  useEffect(() => { connectApp(); }, []);
+  useEffect(() => { connectApp(); const t = window.setTimeout(() => void keepOffline(), 5000); return () => window.clearTimeout(t); }, []);
+  useEffect(() => { // a list opened without internet fills itself when the internet is back
+    let missed = !navigator.onLine;
+    const off = () => { missed = true; };
+    const on = () => { if (missed && canPull(window.location.pathname)) window.location.reload(); missed = false; };
+    window.addEventListener("offline", off); window.addEventListener("online", on);
+    return () => { window.removeEventListener("offline", off); window.removeEventListener("online", on); };
+  }, []);
   useEffect(() => {
     const go = (path: string) => navigate(path);
     (window as Window & { ompathGo?: typeof go }).ompathGo = go;
