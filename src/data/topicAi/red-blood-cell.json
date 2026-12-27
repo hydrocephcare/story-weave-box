@@ -1,234 +1,456 @@
 {
  "medical": true,
- "clinicalScope": "Red blood cell structure, function and the most common adult disorders (anemia, polycythemia, hemolysis) encountered on ward rounds in East African and other low‑resource hospitals",
- "title": "Red Blood Cell: Physiology and Common Disorders",
- "subject": "Medicine",
- "summary": "Red blood cells (RBCs) are the tiny, biconcave cells that carry oxygen from the lungs to tissues and return carbon dioxide. In low‑resource settings, clinicians most often see disorders that change the number or quality of RBCs, such as anemia, polycythemia and hemolysis.",
+ "clinicalScope": "Red blood cell structure, function and regulation in adult patients in East African and low-resource hospitals",
+ "title": "Red Blood Cell Physiology",
+ "subject": "Physiology",
+ "summary": "Red blood cells are biconcave cells that carry oxygen from the lungs to tissues and return carbon dioxide. They contain haemoglobin, the protein that binds oxygen, and lack a nucleus so more space is available for haemoglobin.",
  "aka": [
-  "Erythrocyte"
+  "Erythrocytes",
+  "Red cells"
+ ],
+ "glance": [
+  {
+   "a": "Main protein",
+   "b": "Haemoglobin binds oxygen in red cells"
+  },
+  {
+   "a": "Lifespan",
+   "b": "About 120 days in circulation"
+  },
+  {
+   "a": "Production site",
+   "b": "Bone marrow in adults"
+  },
+  {
+   "a": "Key regulator",
+   "b": "Erythropoietin from kidneys controls production"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Red blood cells are anucleate, biconcave cells whose main role is gas transport. In sub‑Saharan Africa, anemia affects up to 60 % of women of reproductive age and 30 % of children, while polycythemia is rare but may follow chronic hypoxia (e.g., high altitude, COPD).",
+   "h": "Overview and homeostasis",
+   "p": "Red blood cells maintain oxygen delivery and carbon dioxide removal while keeping their number stable through balanced production and removal.",
    "b": [
-    "Normal adult RBC count: 4.5–5.9 million/µL (men), 4.0–5.2 million/µL (women)",
-    "Mean corpuscular volume (MCV) 80–100 fL indicates normocytic size",
-    "Hemoglobin (Hb) normal: ≥13 g/dL (men), ≥12 g/dL (women)",
-    "Prevalence of sickle‑cell disease in East Africa ≈1‑2 % of newborns"
+    "Normal adult count is 4.5 to 5.9 million per microlitre in men and 4.0 to 5.2 million per microlitre in women",
+    "Average lifespan is about 120 days before removal by the spleen and liver",
+    "Spleen filters senescent and rigid red cells through mechanical trapping in red pulp",
+    "Bone marrow replaces cells lost through ageing, bleeding or destruction",
+    "Iron, vitamin B12 and folate are required for effective red cell production",
+    "Haemoglobin inside each cell binds oxygen in the lungs and releases it in tissues"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource hospitals, the leading causes of abnormal RBC indices are nutritional deficiencies, infectious diseases and inherited hemoglobinopathies.",
+   "h": "Normal physiology step by step",
+   "p": "Red cells develop from stem cells in bone marrow, mature without a nucleus, circulate, and are removed when old or damaged.",
    "b": [
-    "Iron deficiency from malaria, hookworm, menstrual loss – most common anemia",
-    "Vitamin B12 or folate deficiency – malnutrition, chronic alcoholism",
-    "Sickle‑cell disease and trait – hereditary, high prevalence in Kenya, Tanzania, Uganda",
-    "Chronic kidney disease – reduced erythropoietin production",
-    "Chronic hypoxia (COPD, high altitude) – secondary polycythemia"
+    "Haematopoietic stem cells in bone marrow commit to the erythroid lineage under erythropoietin stimulation",
+    "Erythroblasts divide and synthesise large amounts of haemoglobin while shrinking in size",
+    "The nucleus is extruded to form a reticulocyte that still contains residual RNA",
+    "Reticulocytes mature into biconcave red cells over about one to two days in blood",
+    "Biconcave shape increases surface area for gas exchange and allows passage through narrow capillaries",
+    "Red cells travel through arteries to capillaries, release oxygen, collect carbon dioxide, and return via veins"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Erythropoiesis occurs in red marrow under erythropoietin (EPO) control; deficiencies or destruction alter RBC mass.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Haemoglobin binds oxygen reversibly, while red cell metabolism maintains cell flexibility and protects against oxidative injury.",
    "b": [
-    "Iron deficiency limits hemoglobin synthesis → microcytic, hypochromic cells",
-    "Vitamin B12/folate deficiency impairs DNA synthesis → macrocytic, megaloblastic cells",
-    "Sickle‑cell polymerisation under low O₂ → rigid cells, vaso‑occlusion, hemolysis",
-    "Autoimmune hemolysis: antibodies bind RBCs → splenic clearance",
-    "EPO excess (e.g., high altitude) → increased RBC production → polycythemia"
+    "Haemoglobin contains four globin chains, each with an iron-containing haem group that binds one oxygen molecule",
+    "Oxygen binding in one haem unit increases affinity in the others, called cooperative binding",
+    "Carbon dioxide is carried mainly as bicarbonate after conversion by carbonic anhydrase inside red cells",
+    "The pentose phosphate pathway generates NADPH to maintain reduced glutathione and protect against oxidative stress",
+    "ATP from glycolysis maintains the sodium-potassium pump and cell volume",
+    "Spectrin and actin form a membrane skeleton that gives red cells deformability and resilience"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with symptoms reflecting oxygen delivery, blood viscosity or hemolysis.",
+   "h": "Regulation and feedback",
+   "p": "Kidney oxygen sensing controls erythropoietin release, which adjusts red cell production to tissue oxygen demand.",
    "b": [
-    "Fatigue, dyspnea on exertion, pallor – anemia",
-    "Jaundice, dark urine, splenomegaly – hemolysis",
-    "Headache, dizziness, ruddy complexion, hypertension – polycythemia",
-    "Chest pain or vaso‑occlusive crisis in sickle‑cell disease",
-    "Rapid heart rate (tachycardia) as compensatory response"
+    "Kidney peritubular cells detect low tissue oxygen and increase erythropoietin secretion",
+    "Erythropoietin binds receptors on bone marrow erythroid precursors to stimulate proliferation and differentiation",
+    "Rising haemoglobin and improved oxygen delivery reduce erythropoietin release through negative feedback",
+    "Hypoxia-inducible factors activate erythropoietin gene transcription when oxygen is low",
+    "Iron availability limits haemoglobin synthesis even when erythropoietin is high",
+    "Inflammation can suppress erythropoietin response and reduce iron release from stores"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and physical can narrow the differential before labs.",
+   "h": "Integration across organ systems",
+   "p": "Red blood cells carry oxygen from the lungs to tissues and return carbon dioxide for exhalation. Their number and quality affect every organ that depends on oxygen delivery.",
    "b": [
-    "Ask about diet, menstrual history, deworming, malaria episodes, sickle‑cell family history",
-    "Enquire about recent infections, drug exposures (e.g., dapsone), altitude travel",
-    "Inspect for pallor of conjunctivae, nail beds, and tongue; note jaundice",
-    "Palpate spleen (enlargement suggests hemolysis or infection)",
-    "Measure blood pressure and pulse; high BP may accompany polycythemia"
+    "Lungs oxygenate haemoglobin and remove carbon dioxide produced by tissues.",
+    "Heart increases output when oxygen-carrying capacity falls to maintain tissue perfusion.",
+    "Kidneys sense low oxygen and release erythropoietin to stimulate red cell production.",
+    "Brain and heart show symptoms earliest during anaemia because of high oxygen demand.",
+    "Spleen removes aged or damaged red cells and filters the circulating red cell mass.",
+    "Bone marrow produces red cells in response to erythropoietin and available iron, folate and vitamin B12."
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Distinguish anemia types, hemolysis, and polycythemia based on history, exam and simple labs.",
+   "h": "Factors affecting normal function",
+   "p": "Normal red cell function depends on adequate production, survival and removal, with enough haemoglobin to bind oxygen. Nutrient deficiency, blood loss, inflammation or marrow failure can reduce output or shorten cell life.",
    "b": [
-    "Microcytic anemia: iron deficiency, thalassemia, chronic disease",
-    "Normocytic anemia: acute blood loss, hemolysis, chronic kidney disease",
-    "Macrocytic anemia: B12/folate deficiency, alcohol, hypothyroidism",
-    "Secondary polycythemia: chronic hypoxia, COPD, high altitude",
-    "Primary polycythemia (PV) – rare, JAK2 mutation, not typical in low‑resource settings"
+    "Iron, folate and vitamin B12 are required for haemoglobin synthesis and normal red cell maturation.",
+    "Erythropoietin from the kidneys stimulates marrow production when tissue oxygen falls.",
+    "Chronic inflammation suppresses erythropoietin response and reduces iron availability for red cell production.",
+    "Blood loss removes red cells and iron faster than the marrow can replace them.",
+    "Splenomegaly increases destruction of red cells and can cause anaemia even with normal production.",
+    "Haemoglobin variants such as sickle haemoglobin reduce cell survival and distort cell shape."
    ]
   },
   {
-   "h": "Investigations and how to read them",
-   "p": "Basic haematology plus targeted tests guide diagnosis; alternatives are offered when equipment is lacking.",
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Disease reduces oxygen delivery by lowering red cell count, reducing haemoglobin, or producing cells that are fragile or misshapen. The marrow may compensate by increasing output if nutrients and marrow reserve are adequate.",
+   "b": [
+    "Iron deficiency causes small pale red cells with reduced haemoglobin and impaired oxygen transport.",
+    "Vitamin B12 or folate deficiency causes large immature red cells from impaired DNA synthesis.",
+    "Haemolysis shortens red cell survival and releases free haemoglobin into the plasma.",
+    "Blood loss causes anaemia once iron stores are exhausted and marrow output cannot match losses.",
+    "Bone marrow failure reduces all blood cell lines and causes anaemia with low reticulocyte production.",
+    "Sickle haemoglobin polymerises when deoxygenated, making cells rigid and prone to vaso-occlusion."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Symptoms reflect reduced oxygen delivery and develop gradually unless bleeding or haemolysis is rapid. Signs are often mild until haemoglobin falls substantially.",
+   "b": [
+    "Fatigue and exertional breathlessness occur as oxygen delivery to muscles falls.",
+    "Pallor is most visible in the conjunctivae, palms and nail beds.",
+    "Tachycardia and flow murmurs develop as cardiac output rises to compensate.",
+    "Jaundice and dark urine suggest haemolysis with increased bilirubin from red cell breakdown.",
+    "Splenomegaly may be felt in chronic haemolysis or sequestration.",
+    "Koilonychia and glossitis suggest chronic iron deficiency."
+   ],
    "t": [
     {
-     "a": "Full blood count (FBC)",
-     "b": "Quantifies RBC count, Hb, Hct, MCV, MCHC – determines anemia vs polycythemia and cell size"
+     "a": "Full blood count",
+     "b": "Reports haemoglobin, red cell count, indices and reticulocytes to classify anaemia and guide further testing."
     },
     {
-     "a": "Peripheral smear",
-     "b": "Looks for shape abnormalities (sickle cells, schistocytes) – confirms hemolysis or specific disorders"
-    },
-    {
-     "a": "Serum ferritin or iron studies",
-     "b": "Low ferritin confirms iron‑deficiency anemia; if unavailable, use transferrin saturation"
+     "a": "Peripheral blood smear",
+     "b": "Shows cell size, shape, inclusions and parasites such as malaria in endemic settings."
     },
     {
      "a": "Reticulocyte count",
-     "b": "Elevated (>2 %) indicates marrow response (hemolysis or blood loss); low suggests production problem"
-    },
-    {
-     "a": "Serum B12 / folate",
-     "b": "Low levels diagnose macrocytic anemia; if unavailable, use methylmalonic acid (if possible) or clinical clues"
-    },
-    {
-     "a": "Haptoglobin",
-     "b": "Low in intravascular hemolysis; if not available, rely on LDH, bilirubin and smear"
+     "b": "Indicates whether marrow is responding appropriately to anaemia or is failing."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity guides urgency of treatment and need for transfusion.",
+   "h": "Investigations and interpretation",
+   "p": "Red blood cells carry oxygen from the lungs to tissues. Tests show whether the count, size, haemoglobin content or destruction is abnormal.",
    "b": [
-    "Mild anemia: Hb 10‑12 g/dL – observe, oral iron if iron‑deficient",
-    "Moderate anemia: Hb 7‑9 g/dL – consider transfusion if symptomatic or pregnant",
-    "Severe anemia: Hb < 7 g/dL – urgent packed RBC transfusion",
-    "Polycythemia: Hct > 55 % – risk of thrombosis, consider phlebotomy if symptomatic",
-    "Hemolytic crisis: rapid Hb drop > 2 g/dL in 24 h – admit, start supportive care"
+    "Full blood count answers whether red cell count, haemoglobin, haematocrit, MCV and RDW are normal.",
+    "Peripheral blood smear answers whether red cells show sickling, spherocytes, malaria parasites or fragmentation.",
+    "Reticulocyte count answers whether bone marrow is producing new red cells appropriately.",
+    "Serum iron, ferritin, vitamin B12 and folate answer whether a nutritional deficiency is causing anaemia.",
+    "Direct antiglobulin test answers whether antibodies are coating red cells in immune haemolysis."
+   ],
+   "t": [
+    {
+     "a": "Full blood count",
+     "b": "Answers if anaemia or polycythaemia is present; low haemoglobin with low MCV suggests iron deficiency, high MCV suggests B12 or folate deficiency."
+    },
+    {
+     "a": "Peripheral blood smear",
+     "b": "Answers the red cell morphology; sickled cells suggest sickle disease, spherocytes suggest hereditary spherocytosis, parasites suggest malaria."
+    },
+    {
+     "a": "Reticulocyte count",
+     "b": "Answers marrow response; high count suggests blood loss or haemolysis, low count suggests marrow failure or nutritional deficiency."
+    },
+    {
+     "a": "Serum ferritin",
+     "b": "Answers iron stores; low ferritin confirms iron deficiency, high ferritin may indicate inflammation or iron overload."
+    },
+    {
+     "a": "Direct antiglobulin test",
+     "b": "Answers immune haemolysis; a positive test means antibodies or complement coat red cells."
+    }
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑existing conditions may mask or worsen RBC disorders.",
+   "h": "Clinical applications",
+   "p": "Red cell disorders cause fatigue, breathlessness, pallor and, in severe cases, organ hypoxia. Management targets the underlying cause and symptom severity.",
    "b": [
-    "Malaria can cause both anemia (hemolysis) and splenomegaly",
-    "HIV infection predisposes to anemia of chronic disease and opportunistic marrow suppression",
-    "Chronic kidney disease reduces EPO – anemia may persist despite iron repletion",
-    "Pregnancy dilutes blood volume, lowering Hb without true loss of RBCs",
-    "Altitude exposure temporarily raises Hb, potentially confusing polycythemia assessment"
+    "Transfuse packed red cells when haemoglobin is very low or the patient has cardiovascular compromise.",
+    "Give oral iron for iron deficiency and continue for three months after haemoglobin normalises.",
+    "Treat malaria promptly with artemisinin-based combination therapy in endemic areas.",
+    "Use folic acid supplementation in chronic haemolysis to support red cell production.",
+    "Avoid oxidative drugs such as rasburicase in G6PD deficiency to prevent haemolysis."
+   ],
+   "t": [
+    {
+     "a": "Packed red cell transfusion",
+     "b": "Indicated for severe symptomatic anaemia or acute blood loss; target haemoglobin guided by symptoms and comorbidities."
+    },
+    {
+     "a": "Oral iron therapy",
+     "b": "First-line for iron deficiency anaemia; take on empty stomach with vitamin C to improve absorption."
+    },
+    {
+     "a": "Artemisinin-based combination therapy",
+     "b": "First-line for uncomplicated falciparum malaria; clears parasites and reduces red cell destruction."
+    },
+    {
+     "a": "Folic acid supplementation",
+     "b": "Used in chronic haemolysis and pregnancy; supports increased red cell turnover."
+    }
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the underlying cause, replace deficits, and monitor for complications.",
+   "h": "Common misconceptions",
+   "p": "Pallor alone does not prove anaemia, and a normal red cell count does not exclude haemolysis. Context and indices matter.",
    "b": [
-    "Sickle‑cell crisis: analgesia, hydration, oxygen, consider blood transfusion if severe",
-    "Hemolysis from malaria: parenteral artesunate followed by ACT; monitor Hb",
-    "Severe anemia (Hb < 7 g/dL): transfuse packed RBCs, target Hb ≥ 9 g/dL in pregnancy",
-    "EPO therapy for chronic kidney disease when Hb < 10 g/dL and iron stores adequate"
+    "Pallor is insensitive; haemoglobin measurement is required to diagnose anaemia.",
+    "A normal MCV does not exclude iron deficiency early in the disease.",
+    "Jaundice can result from haemolysis, liver disease or biliary obstruction; not all jaundice is haemolytic.",
+    "A high reticulocyte count indicates marrow response, not necessarily recovery.",
+    "Not all anaemia requires transfusion; treat the cause first unless severe or symptomatic."
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Recognize life‑threatening sequelae early.",
+   "h": "Exam approach",
+   "p": "Ask about fatigue, dyspnoea, bleeding, diet and travel. Examine for pallor, jaundice, splenomegaly and signs of heart failure.",
    "b": [
-    "High‑output cardiac failure from chronic severe anemia – dyspnea, peripheral edema",
-    "Acute chest syndrome in sickle‑cell disease – chest pain, hypoxia, new infiltrate",
-    "Thromboembolism in polycythemia – sudden dyspnea, leg swelling",
-    "Hyperbilirubinemia causing kernicterus in newborns – yellow sclera, lethargy",
-    "Sepsis in patients with severe anemia or splenomegaly – fever, hypotension"
-   ]
-  },
-  {
-   "h": "Special groups",
-   "p": "Pregnant women, children and patients with HIV need tailored approaches.",
-   "b": [
-    "Pregnancy: lower Hb thresholds for treatment; iron tablets safe, avoid high‑dose folate excess",
-    "Children <5 y: use weight‑based iron dosing; monitor growth and developmental milestones",
-    "HIV‑positive: screen for zidovudine‑induced anemia, treat opportunistic infections",
-    "Sickle‑cell disease: prophylactic penicillin in children, vaccination against encapsulated organisms",
-    "Elderly: consider comorbid cardiac disease before transfusion"
-   ]
-  },
-  {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Most anemia causes are reversible with proper therapy; prevention focuses on nutrition and infection control.",
-   "b": [
-    "Iron‑deficiency: repeat Hb in 4 weeks; expect rise of 1‑2 g/dL per month",
-    "Sickle‑cell disease: life expectancy now > 50 y with comprehensive care",
-    "Polycythemia: regular phlebotomy reduces thrombotic risk; monitor Hct every 3‑6 months",
-    "Prevent malaria‑related anemia with insecticide‑treated nets and intermittent preventive therapy",
-    "Deworming programs and iron‑fortified foods lower community anemia rates"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain lab patterns may be falsely normal or abnormal in low‑resource settings.",
-   "b": [
-    "Ferritin is an acute‑phase reactant; it may be normal or high during infection despite iron deficiency",
-    "Reticulocyte count can be falsely low if sample is delayed or stored improperly",
-    "Peripheral smear quality may suffer without a good microscope, missing subtle schistocytes",
-    "Hematocrit may be overestimated in dehydration; correct with clinical assessment of volume status"
+    "Inspect conjunctivae and palms for pallor; check sclera and skin for jaundice.",
+    "Palpate the spleen and liver; note tenderness and size below the costal margin.",
+    "Measure heart rate and blood pressure; look for postural changes suggesting volume loss.",
+    "Order full blood count, reticulocytes and smear based on suspected cause.",
+    "Interpret indices together: MCV, MCH, MCHC and RDW guide the differential diagnosis."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden drop in hemoglobin >2 g/dL within 24 h",
-  "Chest pain, dyspnea, or new hypoxia in a sickle‑cell patient",
-  "Signs of high‑output heart failure (rapid breathing, peripheral edema) in severe anemia",
-  "Neurological changes with jaundice suggesting bilirubin encephalopathy"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does iron deficiency cause microcytic anemia?",
-   "a": "Lack of iron limits hemoglobin synthesis, so red cells are produced smaller to conserve resources."
+   "q": "What is a red blood cell?",
+   "a": "A biconcave cell that contains haemoglobin and carries oxygen from the lungs to tissues while returning carbon dioxide."
   },
   {
-   "q": "Can a patient have both anemia and polycythemia?",
-   "a": "Yes, in mixed disorders such as sickle‑cell disease with chronic hemolysis (anemia) and secondary polycythemia from hypoxia."
+   "q": "What is the normal adult red blood cell count?",
+   "a": "Men 4.5–5.9 million per microlitre; women 4.0–5.2 million per microlitre."
   },
   {
-   "q": "What is the first test if a malaria‑endemic patient presents with severe anemia?",
-   "a": "A rapid diagnostic test (RDT) for malaria, followed by a full blood count to assess hemoglobin."
+   "q": "What does haemoglobin do?",
+   "a": "It binds oxygen in the lungs and releases it in tissues, and helps carry carbon dioxide back to the lungs."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman from rural Kenya presents with fatigue, pallor and a diet low in meat; Hb 9 g/dL, MCV 72 fL. What is the most likely diagnosis and first‑line treatment? — Iron‑deficiency anemia; start oral ferrous sulfate with vitamin C, counsel on dietary iron.",
-  "A 5‑year‑old boy with sickle‑cell disease develops chest pain, fever, and a new infiltrate on chest X‑ray. Which complication should you suspect and what immediate step is required? — Acute chest syndrome; give supplemental oxygen, analgesia, and consider blood transfusion.",
-  "A patient with chronic kidney disease has Hb 9 g/dL despite iron supplementation. Which medication is indicated and why? — Erythropoiesis‑stimulating agent (EPO) because renal production of EPO is insufficient.",
-  "During a malaria outbreak, a 12‑year‑old has Hb 6 g/dL and a positive malaria RDT. What are the transfusion thresholds and why? — Transfuse packed RBCs if Hb < 7 g/dL or symptomatic; aim to raise Hb above 7‑8 g/dL to improve oxygen delivery.",
-  "A 45‑year‑old smoker living at 2500 m altitude has Hb 18 g/dL, Hct 55 %. What is the most likely cause and first management? — Secondary polycythemia from chronic hypoxia; low‑dose aspirin and consider phlebotomy if symptomatic.",
-  "A patient presents with jaundice, dark urine, and a reticulocyte count of 5 %. Which laboratory test will confirm intravascular hemolysis and what result is expected? — Low haptoglobin; a result < 0.1 g/L supports intravascular hemolysis.",
-  "In a resource‑limited clinic, the hemoglobinometer is unavailable. Which bedside sign can help estimate severe anemia? — Marked conjunctival pallor combined with tachycardia and exertional dyspnea.",
-  "Why might ferritin be normal in a patient with iron‑deficiency anemia who also has malaria? — Ferritin rises as an acute‑phase reactant during infection, masking iron deficiency.",
-  "A 60‑year‑old with COPD has Hb 17 g/dL, Hct 52 %. He complains of headache and visual disturbances. What complication is he at risk for and how can you reduce it? — Thromboembolic events; give low‑dose aspirin and maintain hydration.",
-  "During a blood transfusion, the patient develops fever and chills after 15 minutes. What is the most likely cause and immediate action? — Acute hemolytic transfusion reaction; stop transfusion, maintain IV access, and start supportive care."
+  "Describe the normal structure and function of a red blood cell — biconcave shape, no nucleus, contains haemoglobin, transports oxygen and carbon dioxide.",
+  "State the normal adult red blood cell count — men 4.5–5.9 million per microlitre; women 4.0–5.2 million per microlitre.",
+  "List common disorders that change red blood cell number or quality — anemia, polycythemia and hemolysis.",
+  "Explain the splenic role in red blood cell physiology — the spleen filters senescent and rigid red blood cells in the red pulp.",
+  "Describe red blood cell casts in urine — they indicate glomerular bleeding rather than pre-renal failure.",
+  "Interpret pink frothy sputum — it suggests severe pulmonary oedema with red blood cells in alveolar fluid, though the oedema fluid is mainly plasma.",
+  "Distinguish plasma leakage from red blood cell leakage in pulmonary oedema — fluid is mainly plasma, not whole red blood cells.",
+  "Explain severe malaria red blood cell pathology — parasitized red blood cells cytoadhere and sequester in the microcirculation causing obstruction.",
+  "Describe the approach to anemia in a low-resource hospital — history, examination, blood smear, haemoglobin measurement and identification of cause.",
+  "Explain when packed red blood cell transfusion is considered — symptomatic anemia or very low haemoglobin with clinical compromise.",
+  "Describe oral iron therapy role — replenishes depleted iron stores after hemoglobin stabilization.",
+  "Outline red blood cell indices use — mean corpuscular volume helps classify anemia as microcytic, normocytic or macrocytic."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman presents with fatigue, pallor, and dark urine. Urinalysis shows red blood cells too numerous to count and red blood cell casts. What is the most likely diagnosis?",
+   "o": [
+    "Acute glomerulonephritis",
+    "Acute tubular necrosis",
+    "Acute pyelonephritis",
+    "Rhabdomyolysis",
+    "Hemolytic uremic syndrome"
+   ],
+   "a": 0,
+   "e": "Red blood cell casts are pathognomonic for glomerular injury, such as in acute glomerulonephritis. Tubular necrosis shows muddy brown casts, pyelonephritis shows white cells and bacteria, and rhabdomyolysis shows myoglobin."
+  },
+  {
+   "q": "A 40-year-old man with severe falciparum malaria develops hypotension, tachycardia, and altered mental status. What is the primary pathophysiological mechanism?",
+   "o": [
+    "Direct myocardial depression",
+    "Distributive shock from cytokine release",
+    "Obstructive shock from cardiac tamponade",
+    "Hypovolemic shock from gastrointestinal losses",
+    "Cardiogenic shock from pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "Severe malaria causes distributive shock via massive cytokine release (cytokine storm) and microvascular obstruction by sequestered parasitized red blood cells. It does not primarily cause cardiogenic or obstructive shock."
+  },
+  {
+   "q": "A 5-year-old child presents with pallor, jaundice, and splenomegaly. His reticulocyte count is elevated. Which of the following is the most likely underlying mechanism?",
+   "o": [
+    "Increased red blood cell destruction",
+    "Decreased red blood cell production",
+    "Increased red blood cell loss",
+    "Increased red blood cell sequestration",
+    "Decreased red blood cell lifespan"
+   ],
+   "a": 0,
+   "e": "The combination of hemolysis (jaundice, splenomegaly), anemia (pallor), and an elevated reticulocyte count indicates increased red blood cell destruction (hemolysis)."
+  },
+  {
+   "q": "A 30-year-old man with a history of sickle cell disease presents with severe abdominal pain, fever, and dark urine. His urine dipstick is positive for hemoglobin. What is the most likely diagnosis?",
+   "o": [
+    "Acute splenic sequestration",
+    "Acute chest syndrome",
+    "Vaso-occlusive crisis with hemolysis",
+    "Splenic infarction",
+    "Acute cholecystitis"
+   ],
+   "a": 2,
+   "e": "Vaso-occlusive crises in sickle cell disease can lead to hemolysis, evidenced by dark urine (hemoglobinuria) and a positive dipstick. Splenic sequestration presents with massive splenomegaly and anemia."
+  },
+  {
+   "q": "A 35-year-old man with chronic kidney disease presents with fatigue. His hemoglobin is 7.5 g/dL. What is the most appropriate initial treatment?",
+   "o": [
+    "Oral iron supplementation",
+    "Intravenous iron dextran",
+    "Erythropoiesis-stimulating agent",
+    "Transfusion of packed red blood cells",
+    "Folic acid supplementation"
+   ],
+   "a": 2,
+   "e": "Anemia of chronic kidney disease is primarily treated with an erythropoiesis-stimulating agent to stimulate red blood cell production. Iron is often given concurrently. Transfusion is reserved for severe symptomatic anemia."
+  },
+  {
+   "q": "A 50-year-old man presents with a history of heavy menstrual bleeding. His hemoglobin is 8.0 g/dL. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anemia",
+    "Thalassemia minor",
+    "Sickle cell trait",
+    "Hemoglobinopathy",
+    "Aplastic anemia"
+   ],
+   "a": 0,
+   "e": "Chronic blood loss is the most common cause of iron deficiency anemia. The history of heavy menstrual bleeding is the most likely explanation for the patient's anemia."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 28 weeks has haemoglobin 9.8 g/dL, MCV 72 fL, and serum ferritin 12 ng/mL. She has no symptoms. What is the most appropriate initial management?",
+   "o": [
+    "Transfuse packed red cells",
+    "Start oral iron supplementation",
+    "Start intravenous iron",
+    "Observe and repeat haemoglobin in 4 weeks",
+    "Start folic acid only"
+   ],
+   "a": 1,
+   "e": "Iron deficiency anaemia in pregnancy is treated with oral iron as first line when asymptomatic and haemoglobin is above transfusion threshold. Transfusion is reserved for severe symptomatic anaemia or imminent delivery. Intravenous iron is for intolerance or failure of oral therapy. Folic acid alone does not correct iron deficiency."
+  },
+  {
+   "q": "A 6-year-old child with severe malaria has haemoglobin 5.0 g/dL, marked respiratory distress, and impaired consciousness. What is the transfusion threshold for packed red cells in this setting?",
+   "o": [
+    "Transfuse if haemoglobin below 5 g/dL",
+    "Transfuse if haemoglobin below 7 g/dL",
+    "Transfuse if haemoglobin below 9 g/dL",
+    "Transfuse only if haemoglobin below 3 g/dL",
+    "Never transfuse in cerebral malaria"
+   ],
+   "a": 1,
+   "e": "In children with severe malaria, transfusion is indicated when haemoglobin is below 7 g/dL, especially with respiratory distress or impaired consciousness. Transfusing at higher thresholds increases circulatory overload risk. Lower thresholds apply to stable non-severe cases."
+  },
+  {
+   "q": "A patient with autoimmune haemolytic anaemia develops fever, jaundice, and dark urine after a transfusion. Which complication is most likely?",
+   "o": [
+    "Delayed haemolytic transfusion reaction",
+    "Acute haemolytic transfusion reaction",
+    "Transfusion-associated circulatory overload",
+    "Febrile non-haemolytic reaction",
+    "Allergic urticarial reaction"
+   ],
+   "a": 0,
+   "e": "Fever, jaundice, and dark urine days after transfusion suggest delayed haemolytic transfusion reaction from anamnestic antibodies. Acute reactions occur during or within hours of transfusion. Circulatory overload causes respiratory distress. Febrile reactions lack jaundice and haemoglobinuria."
+  },
+  {
+   "q": "A 55-year-old man with chronic kidney disease and haemoglobin 8.5 g/dL has normocytic normochromic anaemia. What is the main mechanism?",
+   "o": [
+    "Iron deficiency from chronic blood loss",
+    "Decreased erythropoietin production",
+    "Vitamin B12 deficiency",
+    "Haemolysis from uraemia",
+    "Bone marrow infiltration"
+   ],
+   "a": 1,
+   "e": "Chronic kidney disease causes anaemia mainly through reduced erythropoietin production by the kidneys. Normocytic normochromic indices fit this pattern. Iron deficiency is microcytic. B12 deficiency is macrocytic. Uraemic haemolysis and marrow infiltration are less common primary causes."
+  },
+  {
+   "q": "A 40-year-old woman with hereditary spherocytosis presents with pallor, fatigue, and splenomegaly. Which finding supports the diagnosis?",
+   "o": [
+    "Positive direct antiglobulin test",
+    "Spherocytes on peripheral blood smear",
+    "Target cells on peripheral blood smear",
+    "Sickle cells on peripheral blood smear",
+    "Heinz bodies on supravital stain"
+   ],
+   "a": 1,
+   "e": "Hereditary spherocytosis shows spherocytes on peripheral blood smear due to membrane cytoskeletal defects. Direct antiglobulin test is positive in autoimmune haemolysis. Target cells suggest haemoglobin C or liver disease. Sickle cells indicate sickle cell disease. Heinz bodies indicate oxidative haemolysis."
+  },
+  {
+   "q": "A 30-year-old man with severe falciparum malaria and haemoglobin 6.2 g/dL is planned for transfusion. Which blood product should be used?",
+   "o": [
+    "Whole blood",
+    "Packed red cells",
+    "Fresh frozen plasma",
+    "Platelet concentrate",
+    "Cryoprecipitate"
+   ],
+   "a": 1,
+   "e": "Packed red cells are preferred to raise oxygen-carrying capacity while minimizing volume overload in severe malaria anaemia. Whole blood adds unnecessary plasma volume. Plasma, platelets, and cryoprecipitate do not treat anaemia unless specific coagulation deficits exist."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the pathophysiological mechanism by which severe malaria leads to anaemia in a low‑resource setting",
+   "marks": 5,
+   "answer": "Plasmodium falciparum infects red blood cells (RBCs). Infected RBCs rupture during schizogony, releasing merozoites and destroying the cell. Uninfected RBCs are also cleared by splenic macrophages because of reduced deformability. Cytokine‑mediated bone‑marrow suppression reduces erythropoiesis. The combined loss of infected and uninfected cells plus impaired production produces rapid, severe anaemia."
+  },
+  {
+   "q": "List three key clinical signs that suggest chronic iron‑deficiency anaemia in an adult patient",
+   "marks": 5,
+   "answer": "Pale conjunctivae, spoon‑shaped (koilocytotic) nails, and tachycardia at rest. Additional supportive findings include glossitis and reduced exercise tolerance, but the three listed are the most specific bedside clues."
+  },
+  {
+   "q": "What laboratory investigations differentiate haemolytic anaemia from anaemia of chronic disease?",
+   "marks": 5,
+   "answer": "Peripheral smear showing schistocytes or spherocytes, elevated lactate dehydrogenase, low haptoglobin, and indirect hyperbilirubinaemia point to haemolysis. In anaemia of chronic disease, ferritin is normal or high, serum iron is low, and total iron‑binding capacity is reduced."
+  },
+  {
+   "q": "Describe the initial management steps for a patient with symptomatic severe anaemia (Hb < 7 g/dL) in a district hospital lacking blood bank facilities",
+   "marks": 5,
+   "answer": "Stabilise airway, breathing, circulation; give high‑flow oxygen; start IV crystalloid if hypotensive; give oral or rectal iron if chronic; consider tranexamic acid if bleeding; arrange urgent referral for packed RBC transfusion; monitor vitals and urine output closely."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the major causes, diagnostic approach, and management of anaemia in adults presenting to low‑resource hospitals in East Africa",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** - Nutritional iron deficiency due to low dietary intake or chronic blood loss (e.g., helminths, menorrhagia). - Chronic disease (HIV, tuberculosis, chronic kidney disease). - Hemolytic disorders (sickle cell disease, malaria‑induced haemolysis, G6PD deficiency). - Bone‑marrow suppression (malnutrition, chemotherapy, aplastic anaemia). **Diagnostic Approach (7 marks)** - History: diet, menstrual losses, infections, sickle‑cell status, drug exposure. - Physical exam: pallor, jaundice, splenomegaly, nail changes, tachycardia. - Basic labs: full blood count with RBC indices, peripheral smear, reticulocyte count. - Iron studies if available: serum ferritin, serum iron, total iron‑binding capacity. - Malaria rapid test or thick smear if febrile. - Urine dipstick for hemoglobinuria in hemolysis. **Management (8 marks)** - Treat underlying cause: antimalarials for malaria, antiretrovirals for HIV, anti‑TB therapy, deworming, control of bleeding. monitor for gastrointestinal intolerance. - Blood transfusion: packed RBCs if Hb < 7 g/dL with symptoms, or < 5 g/dL in pregnancy, using cross‑match if possible; otherwise arrange emergency referral. - Education: dietary counseling, use of insecticide‑treated nets to prevent malaria, adherence to chronic disease medication. - Follow‑up: repeat haemoglobin after 4 weeks, assess response, adjust therapy."
+  },
+  {
+   "q": "Explain the role of the spleen in red blood cell homeostasis and how splenic dysfunction contributes to anaemia in malaria‑endemic regions",
+   "marks": 20,
+   "answer": "**Anatomical and Physiological Role (5 marks)** - The spleen filters blood, removing senescent or rigid RBCs via the red pulp cords and sinusoidal channels. - Macrophages phagocytose damaged cells and recycle iron from haemoglobin. - The marginal zone initiates immune responses to blood‑borne pathogens. **Mechanisms of Splenic Clearance in Malaria (6 marks)** - Parasitised RBCs become less deformable; they are trapped in splenic cords and destroyed. - Uninfected RBCs also lose flexibility due to oxidative stress, leading to premature splenic removal. - Cytoadherence of infected cells to endothelial receptors reduces splenic clearance but increases microvascular obstruction. **Consequences of Splenic Over‑activity (5 marks)** - Accelerated loss of both infected and uninfected RBCs causes rapid drop in haemoglobin. - Iron recycling may be overwhelmed, limiting availability for new erythropoiesis. - Massive splenomegaly can sequester a large blood volume, worsening anaemia and causing hypersplenism. **Clinical Implications and Management (4 marks)** - Recognise splenomegaly on exam (palpable tip below left costal margin). - Treat malaria promptly to reduce parasitaemia and splenic load. - Consider antimalarial prophylaxis in endemic areas. - In severe hypersplenism, splenectomy is rarely performed in low‑resource settings; focus on controlling infection and providing transfusion support when needed."
+  }
  ],
  "related": [
-  "Iron‑deficiency anemia",
-  "Sickle‑cell disease",
-  "Malaria‑induced hemolysis",
-  "Chronic kidney disease anemia",
-  "Polycythemia vera",
-  "Nutritional deficiencies",
-  "Blood transfusion safety",
-  "High‑altitude physiology"
+  "Anemia",
+  "Polycythemia",
+  "Hemolysis",
+  "Severe malaria",
+  "Iron deficiency",
+  "Blood transfusion",
+  "Reticulocyte count",
+  "Peripheral blood smear"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-20",
+ "kind": "physiology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-20",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
  },
  "reviewed": false
 }
