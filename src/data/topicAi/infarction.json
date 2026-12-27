@@ -519,5 +519,480 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A structured history and focused examination can often point strongly to the organ and type of infarction before any lab result is available. In a district hospital without CT or angiography, clinical reasoning at the bedside is your most powerful diagnostic tool.",
+    "b": [
+     "History – pain character: Ask about onset, quality (crushing, tearing, sharp), radiation (to left arm/jaw for myocardial; to back for aortic dissection; to flank for renal), and whether it is pleuritic (suggests pulmonary or splenic infarction).",
+     "History – timing and triggers: Sudden maximal onset suggests embolism or rupture; crescendo pattern over hours suggests thrombotic occlusion. Note exertion, stress, or rest onset.",
+     "History – associated symptoms: Dyspnoea (left heart failure), syncope (arrhythmia or massive loss), haematuria (renal), melaena or bloody diarrhoea (mesenteric), focal neurological deficit (cerebral).",
+     "History – risk factor profile: Document hypertension, diabetes, smoking, rheumatic fever history, atrial fibrillation, prior infarction, and drug use including oral contraceptives.",
+     "Examination – general appearance and vitals: Patient writhing rather than lying still suggests renal or mesenteric colic; patient still and motionless suggests peritonitis from myocardial or splenic infarction. Record blood pressure in both arms (difference of 20 mmHg or more suggests aortic dissection).",
+     "Examination – cardiovascular: Look for jugular venous distension (raised right atrial pressure in right ventricular infarction), displaced apical impulse (cardiomegaly), new murmur (papillary muscle rupture – acute mitral regurgitation; ventricular septal rupture – harsh pansystolic murmur with thrill), and pericardial friction rub (days 2–4 post transmural infarction).",
+     "Examination – abdomen: Guarding and rebound suggest bowel infarction with transmural necrosis; a pulsatile mass suggests ruptured abdominal aortic aneurysm mimicking mesenteric ischaemia; absent peripheral pulses localise the level of arterial occlusion.",
+     "Examination – neurological: Rapid assessment using Glasgow Coma Scale, limb power, and speech. A stroke pattern (unilateral weakness, aphasia, gaze deviation) localises cerebral infarction territory."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In low-resource settings you must often rely on ECG, chest X-ray, and basic blood tests. The table below lists each investigation, the clinical question it answers, and how to interpret the result. When a test is unavailable, the right-hand column suggests what to do instead.",
+    "t": [
+     {
+      "a": "12-lead ECG",
+      "b": "Answers: Is there acute ischaemia? Which territory? ST elevation in 2 or more contiguous leads (threshold: 1 mm in limb leads, 2 mm in V2–V3 for men aged under 40, 1.5 mm for other men and 1 mm for women) confirms STEMI. Reciprocal ST depression supports the diagnosis. New left bundle branch block with symptoms is trea"
+     },
+     {
+      "a": "Cardiac troponin (I or T)",
+      "b": "Answers: Has myocardial necrosis occurred? Troponin rises 3–4 hours after symptom onset, peaks at 12–24 hours, and remains elevated 7–10 days. Any value above the 99th percentile upper reference limit of the local assay, with a rise-and-fall pattern, confirms infarction. High-sensitivity assays allow diagnosis within 1"
+     },
+     {
+      "a": "Full blood count",
+      "b": "Answers: Is there anaemia (reducing oxygen delivery), infection (stress trigger), or thrombocytopenia (contraindicating anticoagulation)? White cell count rises in response to necrosis. Haemoglobin below 80 g/L may worsen ischaemia and consider transfusion."
+     },
+     {
+      "a": "Urea and electrolytes / creatinine",
+      "b": "Answers: Is there renal impairment (affecting drug dosing and contrast safety)? A creatinine above 120 micromol/L or eGFR below 60 mL/min requires caution with contrast agents. Urea rising disproportionately to creatinine suggests prerenal state from low cardiac output."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Answers: Is there pulmonary oedema (bilateral alveolar infiltrates, Kerley B lines, cardiomegaly)? Is there a widened mediastinum suggesting aortic dissection? Is there free air under the diaphragm suggesting perforated viscus rather than mesenteric infarction? When unavailable: clinical assessment of lung crepitations"
+     },
+     {
+      "a": "Echocardiography (if available)",
+      "b": "Answers: Is there regional wall motion abnormality? What is the ejection fraction? Is there pericardial effusion, mechanical complication (VSD, free wall rupture, papillary muscle dysfunction), or alternative diagnosis (dissection, tamponade)? Handheld or basic ultrasound machines in district hospitals can detect gross"
+     },
+     {
+      "a": "D-dimer",
+      "b": "Answers: In suspected pulmonary infarction or mesenteric ischaemia, a raised D-dimer supports thrombosis but is non-specific. A normal D-dimer makes pulmonary embolism less likely in low-probability patients. When unavailable: clinical probability scoring (e.g., Wells score) guides empiric anticoagulation."
+     },
+     {
+      "a": "Blood glucose and HbA1c",
+      "b": "Answers: Is diabetes present or is stress hyperglycaemia masking it? Glucose above 11.1 mmol/L random with HbA1c above 6.5% confirms diabetes. Hyperglycaemia in acute MI worsens prognosis regardless of prior diabetes status."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Standardised criteria and staging systems guide treatment and predict prognosis. The Universal Definition of Myocardial Infarction (4th Edition, 2018) is the internationally accepted framework. Killip classification grades heart failure severity at presentation. These are used together in clinical practice and examinations.",
+    "b": [
+     "Universal Definition of MI – Myocardial infarction is diagnosed when there is a rise and/or fall of cardiac troponin (at least one value above the 99th percentile URL) with evidence of ischaemia: symptoms, new ischaemic ECG changes, development of pathological Q waves, imaging evidence of new loss of viable myocardium, or angiographic thrombus.",
+     "Type 1 MI: spontaneous MI related to atherothrombotic disease (plaque rupture or erosion). Type 2 MI: ischaemic imbalance due to increased oxygen demand or decreased supply (e.g., severe anaemia, arrhythmia, hypotension) without acute plaque event.",
+     "STEMI vs NSTEMI: STEMI shows persistent ST elevation meeting threshold criteria and requires immediate reperfusion. NSTEMI has troponin rise-and-fall without ST elevation; managed with risk stratification (GRACE or TIMI score) and early invasive or conservative strategy.",
+     "Killip classification (for acute MI): Class I – no failure (no crackles, no S3, no raised JVP). Class II – mild failure (crackles in lower half of lungs, S3 gallop, raised JVP). Class III – severe failure (pulmonary oedema, crackles in more than half the lung fields). Class IV – cardiogenic shock (hypotension, peripheral vasoconstriction, hypoperfusion). Mortality rises from le",
+     "TIMI Risk Score for UA/NSTEMI (0–7 points): age 65 or more, 3 or more coronary risk factors, known coronary stenosis 50% or more, ST deviation, 2 or more anginal events in 7 days, aspirin use in past 7 days, raised cardiac markers. Higher score predicts death, new MI, or urgent revascularisation.",
+     "GRACE Score: uses age, heart rate, systolic BP, creatinine, Killip class, cardiac arrest at admission, ST deviation, and raised troponin to estimate in-hospital mortality. Low risk (below 108), intermediate (109–140), high (above 140). Guides timing of invasive strategy.",
+     "For mesenteric ischaemia: acute mesenteric ischaemia is suspected when there is pain out of proportion to physical findings. CT angiography is the gold standard. Without imaging, lactate above 2 mmol/L and metabolic acidosis support the diagnosis but are late signs.",
+     "For cerebral infarction: use the NIH Stroke Scale to grade severity (0–42). Thrombolysis window is within 4.5 hours of onset (where available). In low-resource settings, the FAST mnemonic (Face droop, Arm weakness, Speech difficulty, Time to call help) enables rapid community recognition."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Many conditions mimic infarction. Misdiagnosis can be fatal – for example, thrombolysing an aortic dissection can cause fatal haemorrhage. The table below contrasts the key differentials with distinguishing features.",
+    "t": [
+     {
+      "a": "Aortic dissection vs STEMI",
+      "b": "Dissection: tearing pain radiating to back, pulse deficit or BP difference between arms, widened mediastinum on CXR, may have aortic regurgitation murmur. STEMI: crushing substernal pain, no pulse deficit, ST elevation on ECG. Key danger: giving thrombolytics to dissection patient can kill. Bedside clue: compare both a"
+     },
+     {
+      "a": "Acute pericarditis vs STEMI",
+      "b": "Pericarditis: sharp pleuritic pain relieved by sitting forward, diffuse concave ST elevation in multiple territories with PR depression, no reciprocal changes (except aVR). STEMI: regional ST elevation with reciprocal depression, pain not positional. Pericarditis does not cause a rise-and-fall troponin to the same degr"
+     },
+     {
+      "a": "Pulmonary embolism with pulmonary infarction vs MI",
+      "b": "PE: sudden dyspnoea and pleuritic chest pain, tachycardia, hypoxia, risk factors (immobility, surgery, oral contraceptives), S1Q3T3 pattern on ECG (rare), raised D-dimer. MI: crushing central chest pain, radiation to arm/jaw, ST elevation in coronary territory. Both can cause troponin elevation – clinical context is es"
+     },
+     {
+      "a": "Acute abdomen (perforated ulcer, pancreatitis) vs mesenteric infarction",
+      "b": "Perforated ulcer: sudden rigid abdomen, free air on erect CXR, history of NSAIDs or peptic ulcer. Mesenteric infarction: pain out of proportion to early signs, bloody stool later, risk of atrial fibrillation or atherosclerosis, raised lactate. Pancreatitis: epigastric pain radiating to back, amylase/lipase elevated, no"
+     },
+     {
+      "a": "Haemorrhagic stroke vs cerebral infarction",
+      "b": "Haemorrhage: sudden severe headache, vomiting, very high BP, rapid loss of consciousness, CT shows hyperdense blood. Ischaemic stroke: focal deficit evolving over minutes to hours, often noticed on waking, CT may be normal early. In low-resource settings without CT, the speed and severity of consciousness loss favours "
+     },
+     {
+      "a": "Unstable angina vs NSTEMI",
+      "b": "Both have ischaemic symptoms and possible ST changes. The distinguishing feature is troponin: raised in NSTEMI, normal in unstable angina. Unstable angina pain occurs at rest or with minimal exertion but without myocyte necrosis. Management differs: NSTEMI mandates antithrombotic therapy and risk-stratified invasive ap"
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Managing an infarction follows a logical ladder: stabilise the patient first, restore blood flow as fast as possible, then monitor for complications and escalate when needed. In low-resource settings where thrombolysis or angioplasty may not be immediately available, the principles remain the same but the tools differ.",
+    "b": [
+     "Step 1 – Immediate stabilisation: give supplemental oxygen if saturations are below 94 percent, secure IV access, attach cardiac monitoring, and obtain a 12-lead ECG within 10 minutes of arrival.",
+     "Step 2 – Pain relief: administer analgesia (morphine is standard) because pain drives sympathetic activation, raises heart rate and blood pressure, and increases myocardial oxygen demand. Avoid NSAIDs as they impair healing and increase reinfarction risk.",
+     "Step 3 – Antiplatelet therapy: give aspirin immediately (chewed for faster absorption) plus a second agent such as clopidogrel or ticagrelor (dual antiplatelet therapy). These prevent further platelet aggregation on the ruptured plaque.",
+     "Step 4 – Anticoagulation: unfractionated heparin or low-molecular-weight heparin prevents thrombus propagation. In resource-limited settings without heparin, ensure aspirin is given without delay.",
+     "Step 5 – Reperfusion: primary percutaneous coronary intervention (PCI) is preferred if available within 120 minutes of first medical contact. If PCI is unavailable, thrombolysis (streptokinase, alteplase, or tenecteplase) should be given within 30 minutes of diagnosis if no contraindications exist.",
+     "Step 6 – Adjunctive drugs: beta-blockers reduce mortality by lowering heart rate and myocardial oxygen demand; start within 24 hours if no heart failure, hypotension, or bradycardia. High-intensity statin stabilises plaque. ACE inhibitors reduce remodelling in anterior infarction or reduced ejection fraction.",
+     "Step 7 – Monitoring and escalation: continuous ECG monitoring for at least 48 hours to detect arrhythmias. Serial troponin and ECGs confirm diagnosis and detect extension. Escalate to higher centre if cardiogenic shock, mechanical complications, or refractory arrhythmias develop.",
+     "Step 8 – What to avoid: do not give beta-blockers acutely in patients with signs of heart failure or cardiogenic shock. Do not delay reperfusion for troponin results if clinical picture and ECG are diagnostic of STEMI. Do not use NSAIDs or COX-2 inhibitors as they worsen outcomes."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Every drug used in infarction management carries risks. Knowing the adverse effects and interactions lets you act early rather than react to a crisis. The table below pairs each major drug class with its key adverse effect and the immediate action required.",
+    "b": [
+     "Aspirin: causes gastrointestinal bleeding and rarely aspirin-exacerbated respiratory disease. If bleeding occurs, stop aspirin, give a proton pump inhibitor, and consider transfusion. In patients with active peptic ulcer, use clopidogrel as alternative.",
+     "Clopidogrel / ticagrelor: major risk is bleeding, especially intracranial. Ticagrelor causes dyspnoea in some patients; distinguish from heart failure. If serious bleeding, stop the drug and reverse with platelet transfusion if needed.",
+     "Heparin: causes heparin-induced thrombocytopenia (HIT) typically 5 to 10 days after exposure. If platelets fall by more than 50 percent from baseline, stop all heparin, confirm with HIT antibody test, and switch to a direct oral anticoagulant such as argatroban.",
+     "Morphine: can cause respiratory depression and hypotension. It also reduces absorption of oral antiplatelet drugs, potentially blunting their effect. Monitor respiratory rate; if depressed, give naloxone. Consider earlier oral antiplatelet administration.",
+     "Beta-blockers: can precipitate bradycardia, heart block, or acute heart failure. If heart rate drops below 60 or systolic blood pressure falls below 100, hold the dose and reassess. In acute heart failure, use short-acting agents cautiously.",
+     "ACE inhibitors: cause hypotension, acute kidney injury, and hyperkalaemia. Check renal function and potassium before starting. If potassium is 5.5 or more, hold and treat hyperkalaemia first. In bilateral renal artery stenosis, ACE inhibitors are contraindicated.",
+     "Thrombolytics: major risk is intracranial haemorrhage (approximately 1 percent). Absolute contraindications include recent stroke, active bleeding, and uncontrolled hypertension. If suspected intracranial bleed, stop thrombolytic, give cryoprecipitate and urgent CT brain."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications of infarction range from life-threatening arrhythmias to mechanical defects that require surgery. Recognising them early determines survival. Each complication has a characteristic clinical clue that should trigger immediate escalation.",
+    "b": [
+     "Arrhythmias: ventricular fibrillation is the commonest cause of sudden death in the first hours. Ventricular tachycardia, complete heart block (especially in inferior infarction), and new atrial fibrillation all require urgent monitoring and treatment.",
+     "Cardiogenic shock: occurs when more than 40 percent of left ventricle is destroyed. Presents with hypotension, raised jugular venous pressure, pulmonary oedema, and cold peripheries. Requires inotropes, urgent revascularisation, and possibly mechanical support.",
+     "Free wall rupture: typically days 3 to 7 post-infarction. Sudden hypotension, pulseless electrical activity, and blood in the pericardium on ultrasound. Almost uniformly fatal without emergency surgery. Escalate immediately.",
+     "Interventricular septum rupture: new loud holosystolic murmur with thrill, usually days 3 to 5. Causes left-to-right shunt and rapid heart failure. Requires urgent surgical repair. Distinguish from papillary muscle rupture by echocardiography.",
+     "Papillary muscle rupture: acute severe mitral regurgitation with pulmonary oedema, often a soft murmur. Occurs days 2 to 7, especially with inferior infarction (posteromedial papillary muscle has single blood supply). Needs urgent surgery.",
+     "Ventricular aneurysm and mural thrombus: develops weeks later. Presents with persistent ST elevation, heart failure, or systemic embolism. Anticoagulate and consider surgical aneurysmectomy if thrombus persists.",
+     "Dressler syndrome: autoimmune pericarditis 2 to 10 weeks post-infarction with fever, pleuritic chest pain, and pericardial rub. Treat with aspirin or colchicine; avoid anticoagulation as it may haemorrhage into the pericardium.",
+     "Escalation triggers: any new murmur, sudden hypotension, refractory arrhythmia, or signs of embolism warrant immediate senior review, echocardiography, and discussion with a surgical or interventional cardiology centre."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "In East African and similar settings, infarction rarely occurs in isolation. Co-existing conditions change the clinical picture, alter drug metabolism, and limit treatment options. Recognising these modifiers prevents both misdiagnosis and harmful prescribing.",
+    "b": [
+     "HIV: protease inhibitors cause dyslipidaemia and accelerate atherosclerosis. Some antiretrovirals (e.g., abacavir) increase myocardial infarction risk. HIV-associated endothelial dysfunction means infarction can occur at younger ages and with less traditional risk factors.",
+     "Tuberculosis: chronic inflammation accelerates atherosclerosis. Pericardial TB can mimic or co-exist with post-infarction pericarditis. Rifampicin induces hepatic enzymes, reducing effectiveness of clopidogrel and some anticoagulants.",
+     "Malnutrition: low albumin worsens oedema and delays wound healing. Electrolyte disturbances (hypokalaemia, hypomagnesaemia) increase arrhythmia risk. Repletion must be cautious to avoid fluid overload in heart failure.",
+     "Diabetes: often presents as silent infarction due to autonomic neuropathy blunting pain. Diffuse coronary disease makes revascularisation harder. Metformin must be stopped before contrast angiography if eGFR is below 30 to avoid lactic acidosis.",
+     "Chronic kidney disease: alters drug clearance (enoxaparin accumulates, digoxin toxicity risk rises). Uraemic pericarditis confuses the picture. Contrast nephropathy risk is higher during PCI; use minimal contrast and hydrate.",
+     "Pregnancy: spontaneous coronary artery dissection becomes an important cause. Warfarin and ACE inhibitors are teratogenic. Thrombolysis is relatively contraindicated. Management requires joint obstetric-cardiology input.",
+     "Alcohol and herbal remedies: chronic alcohol use causes cardiomyopathy confounding infarction diagnosis. Some herbal preparations contain sympathomimetics worsening ischaemia or interact with anticoagulants (e.g., garlic, ginkgo increase bleeding risk).",
+     "Age extremes: elderly patients have atypical presentations (dyspnoea, confusion, syncope rather than chest pain) and higher bleeding risk on antithrombotics. Children with infarction usually have congenital coronary anomalies, Kawasaki sequelae, or thrombophilia."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Certain populations need modified approaches to infarction care. The table summarises key differences in presentation, diagnosis, and management for each group commonly encountered in East African and low-resource hospitals.",
+    "b": [
+     "Children: infarction is rare and usually secondary to congenital coronary anomaly, sickle cell disease, Kawasaki disease aneurysms, or severe dehydration with polycythaemia. Thrombolytics are used more often than PCI because paediatric interventional facilities are scarce.",
+     "Pregnancy: peripartum cardiomyopathy can mimic infarction. Spontaneous coronary artery dissection accounts for a significant proportion of pregnancy-associated infarction. Avoid radiation where possible; use echocardiography and MRI. Plan delivery timing with cardiology.",
+     "Elderly (75 or more): higher comorbidity burden, atypical symptoms, and frailty limit aggressive intervention. Bleeding risk with anticoagulation is higher. Consider renal function before dosing. Goals of care discussions are essential.",
+     "People living with HIV: drug interactions between antiretrovirals and cardiovascular medications are frequent and clinically significant. Lipid management is complicated by lipodystrophy. Cardiovascular risk calculators may underestimate risk in HIV-positive patients.",
+     "Low-resource settings: limited cardiac catheterisation means thrombolysis is often first-line. Streptokinase is cheaper but less effective and cannot be repeated within one year. Tenecteplase is single-bolus, easier to administer, and may be preferred if available.",
+     "Transfer and referral: establish clear criteria for transferring patients to centres with PCI capability. In district hospitals, thrombolyse and stabilise, then transfer for angiography if the patient survives the acute phase. Document time delays to help audit system performance."
+    ],
+    "t": [
+     {
+      "a": "Group",
+      "b": "Key modification to standard care"
+     },
+     {
+      "a": "Children",
+      "b": "Look for sickle cell, congenital anomaly; thrombolyse rather than PCI"
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Avoid warfarin/ACE inhibitors; consider coronary dissection; joint obstetric-cardiology plan"
+     },
+     {
+      "a": "Elderly",
+      "b": "Atypical presentation; higher bleeding risk; adjust doses for renal function"
+     },
+     {
+      "a": "HIV-positive",
+      "b": "Check antiretroviral interactions; assume accelerated atherosclerosis; lower threshold for investigation"
+     },
+     {
+      "a": "Low-resource setting",
+      "b": "Thrombolyse first; use streptokinase if tenecteplase unavailable; establish transfer pathways"
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "Troponin I rises 3–4 hours after MI, peaks at 12–24 hours, stays elevated 7–10 days",
+   "ST-elevation ≥ 2 mm in two contiguous limb leads or ≥ 1 mm in two contiguous chest leads confirms STEMI",
+   "TIMI risk score 0–7; score 5–7 is high risk for adverse outcome in NSTEMI/UA",
+   "Target LDL-C < 70 mg/dL (1.8 mmol/L) in very-high-risk patients; add ezetimibe if statin alone insufficient",
+   "Dual antiplatelet therapy (aspirin + one P2Y12 inhibitor) for at least 12 months post-ACS",
+   "Bare-metal stent: minimum 1 month DAPT before elective surgery; drug-eluting stent: at least 6 months (ideally 12)",
+   "ACE inhibitors reduce mortality in MI and should be started within 24 hours if BP tolerates",
+   "Contraction band necrosis on histology indicates reperfusion injury (restored blood flow to ischaemic tissue)",
+   "Ventricular free-wall rupture typically occurs 3–7 days post-MI and causes sudden tamponade death",
+   "Intestinal infarction at the splenic flexure reflects watershed territory between SMA and IMA supply"
+  ],
+  "mnemonics": [
+   {
+    "n": "VINDICATE",
+    "t": "Differential diagnosis framework: Vascular, Infective, Neoplastic, Degenerative, Iatrogenic, Congenital, Autoimmune, Traumatic, Endocrine — useful when asked to list differentials for chest pain or abdominal pain mimicking infarction."
+   },
+   {
+    "n": "MONA (historical mnemonic for initial MI management)",
+    "t": "Morphine, Oxygen, Nitroglycerin, Aspirin — reminds students of the four immediate drugs in suspected MI, though current practice emphasises oxygen only if SpO₂ < 90% and morphine cautiously."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 65-year-old woman post-MI presents with hypotension (85/50 mmHg), raised JVP and pulmonary crackles. Describe her haemodynamic pattern.",
+    "a": "She has cardiogenic shock: reduced cardiac output (low CO, low BP) with elevated left- and right-sided filling pressures (high PCWP causing pulmonary congestion, high RA pressure causing JVD). The combination of hypotension plus pulmonary oedema with raised JVP distinguishes this from pure hypovolaemia or obstructive causes.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 66-year-old man with COPD and prior MI is started on a new drug for dyspnoea and develops worsening cough after 2 weeks. Which drug is responsible?",
+    "a": "An ACE inhibitor (e.g., ramipril, enalapril). Accumulation of bradykinin in the respiratory tract causes a dry cough in about 10–20% of patients. The drug should be switched to an ARB (angiotensin-receptor blocker) which does not affect bradykinin metabolism.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A clinician codes 'acute MI' but selects the SNOMED-CT code for 'chronic MI'. What interoperability issue does this illustrate?",
+    "a": "This illustrates a semantic (meaning-level) interoperability failure. The system accepted the entry syntactically but the clinical meaning is wrong, which can corrupt epidemiological data, trigger inappropriate care pathways, and prevent accurate cross-institutional data exchange.",
+    "past": true
+   },
+   {
+    "q": "A 71-year-old man post-MI develops left lower quadrant pain and bloody diarrhoea. Sigmoidoscopy shows dusky mucosa at the splenic flexure. What is the diagnosis and why that site?",
+    "a": "Ischaemic colitis. The splenic flexure is a watershed area between the superior mesenteric artery (middle colic) and inferior mesenteric artery (left colic) supply, making it the most vulnerable segment during low-flow states or atherosclerotic narrowing.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "An unstable plaque ruptures exposing its thrombogenic core. What is the primary component that forms the occluding thrombus?",
+    "a": "The necrotic lipid core (containing cholesterol crystals, debris and tissue factor) is exposed to blood. Tissue factor activates the extrinsic coagulation cascade, while exposed collagen and von Willebrand factor promote platelet adhesion and aggregation, forming the occlusive thrombus.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 60-year-old man with recent anterior MI develops sudden haemodynamic collapse and a new loud holosystolic murmur. What mechanical complication is most likely?",
+    "a": "Ventricular septal rupture (post-infarct VSD). Anterior MI from LAD occlusion causes septal necrosis; the resulting shunt produces a harsh pansystolic murmur best heard at the left sternal edge, often with a palpable thrill, and rapid cardiogenic shock.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "An autopsy shows contraction band necrosis at the periphery of an acute MI. What causes this morphology?",
+    "a": "Contraction band necrosis is the hallmark of reperfusion injury. When coronary blood flow is restored (by thrombolysis, PCI or spontaneous lysis), calcium floods ischaemic myocytes causing hypercontracted sarcomeres visible as transverse dark bands. It confirms that the infarct was reperfused.",
+    "past": true
+   },
+   {
+    "q": "A 58-year-old woman on moderate-intensity atorvastatin has LDL-C of 95 mg/dL post-MI. What next step reduces her risk further?",
+    "a": "Add ezetimibe (inhibits intestinal NPC1L1 cholesterol absorption) to the statin. If LDL remains ≥ 70 mg/dL despite maximally tolerated statin plus ezetimibe, a PCSK9 inhibitor is the next option. The goal in very-high-risk patients is LDL-C < 70 mg/dL.",
+    "past": true
+   },
+   {
+    "q": "An immunocompromised patient has necrotic skin lesions with fungal hyphae invading blood vessel walls causing thrombosis and infarction. Which genus is most characteristic?",
+    "a": "Aspergillus. It is angioinvasive: hyphae penetrate vessel walls causing thrombosis, ischaemia and haemorrhagic necrosis. Histologically, septate hyphae branching at acute (45°) angles within vessel walls confirm the diagnosis. Mucor species are less septate and branch at right angles.",
+    "past": true
+   },
+   {
+    "q": "A coronary autopsy shows a ruptured fibrous cap with overlying thrombosis. Which cellular component within the atheroma primarily weakens the cap?",
+    "a": "Macrophages (and their derived matrix metalloproteinases) in the shoulder region of the plaque degrade collagen and smooth-muscle matrix, thinning the fibrous cap. A thin-cap fibroatheroma with a large lipid core and sparse smooth muscle is the classic high-risk vulnerable plaque.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old man collapses with crushing chest pain. Autopsy shows acute LV infarction with a ruptured plaque and overlying occlusive thrombus. Describe the expected gross appearance of the myocardium at 12 hours.",
+    "a": "At 12 hours the infarcted myocardium appears mottled with dark red-blue discolouration transitioning to pale zones (haemorrhagic infarct). Histologically, early coagulative necrosis with wavy fibres and beginning neutrophil infiltration would be expected.",
+    "past": true
+   },
+   {
+    "q": "A 59-year-old man had a drug-eluting stent placed 4 months ago and now needs elective hernia repair. What is the recommended waiting period and why?",
+    "a": "Ideally defer elective surgery until at least 6 months (preferably 12 months) after DES placement. Premature cessation of dual antiplatelet therapy risks late stent thrombosis, which carries 20–45% mortality. If surgery is urgent, at minimum 3 months DAPT with brief aspirin interruption may be considered with cardiology input.",
+    "past": true
+   },
+   {
+    "q": "How do you differentiate myocardial infarction from unstable angina at the bedside before troponin results are available?",
+    "a": "Clinically they overlap. ST-elevation on ECG confirms STEMI immediately. For suspected NSTEMI vs UA, serial troponins are decisive: elevated troponin (above the 99th percentile upper reference limit with a rise/fall pattern) confirms MI; normal serial troponins favour unstable angina. Clinical severity scores (TIMI, GRACE) guide urgency but cannot alone distinguish them.",
+    "hot": true
+   },
+   {
+    "q": "Why is morphine used cautiously in acute MI and what are its risks?",
+    "a": "Morphine venodilates (reducing preload, which can worsen hypotension), causes respiratory depression, and delays gastric emptying reducing absorption of oral antiplatelet drugs (especially ticagrelor). Current guidelines reserve it for pain unrelieved by nitrates and advise cautious titration."
+   },
+   {
+    "q": "What ECG leads correspond to the left circumflex artery territory and how do you identify that infarction?",
+    "a": "The LCx supplies the lateral wall: leads I, aVL, V5 and V6 show ST changes. Isolated posterior MI (sometimes from LCx or right coronary) shows ST depression in V1–V3 with tall R waves — placing posterior leads V7–V9 reveals ST elevation."
+   },
+   {
+    "q": "Describe the timeline of gross and microscopic changes in a myocardial infarct from 0 to 4 weeks.",
+    "a": "0–12 h: no gross change; early coagulative necrosis and wavy fibres microscopically. 12–24 h: dark mottling grossly; neutrophil infiltration. 1–3 days: yellow-tan centre; full neutrophil response with digestion of necrotic fibres. 3–7 days: hyperaemic border; macrophages remove debris. 1–2 weeks: granulation tissue with new capillaries. 2–8 weeks: progressive collagen deposition. > 2 months: dense grey-white scar with no contractility."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 65-year-old woman with a history of myocardial infarction presents with hypotension (BP 85/50 mmHg), jugular venous distension and pulmonary crackles. Which haemodynamic pattern best describes her condition?",
+    "o": [
+     "Normal filling pressures with markedly elevated cardiac output",
+     "Isolated reduced left ventricular end-diastolic pressure with normal systemic vascular resistance",
+     "Elevated right atrial pressure with low pulmonary capillary wedge pressure",
+     "Isolated elevated pulmonary capillary wedge pressure with low cardiac output"
+    ],
+    "a": 3,
+    "e": "Left ventricular failure from prior MI elevates PCWP (causing pulmonary crackles) and reduces cardiac output (causing hypotension); JVD reflects secondary right-sided failure from chronic pulmonary hypertension.",
+    "past": true
+   },
+   {
+    "q": "A 66-year-old man with COPD and a history of myocardial infarction is started on a new medication for his dyspnoea. After 2 weeks he reports worsening cough and sputum production. Which drug is most likely responsible?",
+    "o": [
+     "Bisoprolol",
+     "Furosemide",
+     "Ramipril",
+     "Aspirin"
+    ],
+    "a": 2,
+    "e": "ACE inhibitors increase bradykinin in the respiratory tract, causing a dry or productive cough in up to 20 percent of patients; this is a class effect, not allergy.",
+    "past": true
+   },
+   {
+    "q": "A hospital's EHR uses SNOMED-CT for diagnosis coding. A clinician enters a diagnosis of 'acute myocardial infarction' but selects the code for 'chronic myocardial infarction'. Which interoperability issue does this illustrate?",
+    "o": [
+     "Semantic interoperability failure",
+     "Syntactic interoperability failure",
+     "Infrastructure interoperability failure",
+     "Organisational interoperability failure"
+    ],
+    "a": 0,
+    "e": "Semantic interoperability is the ability to convey the same meaning across systems; selecting the wrong clinical concept code misrepresents meaning even though data transfer (syntactic) succeeded.",
+    "past": true
+   },
+   {
+    "q": "A 71-year-old man with a history of myocardial infarction develops sudden left lower quadrant abdominal pain and bloody diarrhoea. Sigmoidoscopy shows dusky, haemorrhagic mucosa restricted to the splenic flexure. What is the most likely diagnosis?",
+    "o": [
+     "Ulcerative proctitis",
+     "Ischaemic colitis at a watershed area",
+     "Clostridioides difficile colitis",
+     "Sigmoid volvulus"
+    ],
+    "a": 1,
+    "e": "The splenic flexure is a watershed zone between SMA and IMA territories; atherosclerotic low-flow states (common after MI) precipitate non-occlusive ischaemic colitis here.",
+    "past": true
+   },
+   {
+    "q": "A coronary artery section from a patient who died of acute myocardial infarction shows an unstable atherosclerotic plaque with a ruptured fibrous cap, exposing thrombogenic core material. What primary component forms the thrombus occluding the lumen?",
+    "o": [
+     "Aggregated platelets on exposed sub-endothelial collagen and tissue factor",
+     "Fibrin mesh trapping red blood cells only",
+     "Neutrophil-rich microabscess",
+     "Calcified embolus dislodged from the valve"
+    ],
+    "a": 0,
+    "e": "Plaque rupture exposes collagen and tissue factor, triggering immediate platelet adhesion (via GPVI and GP Ib receptors) and aggregation, forming the initial white thrombus that occludes the lumen.",
+    "past": true
+   },
+   {
+    "q": "A 60-year-old man with a history of acute anterior wall myocardial infarction develops sudden haemodynamic collapse with severe hypotension and a new loud holosystolic murmur. Which mechanical complication has most likely occurred?",
+    "o": [
+     "Left ventricular free-wall rupture",
+     "Ventricular septal rupture",
+     "Acute mitral regurgitation from papillary muscle rupture",
+     "Pulmonary embolism"
+    ],
+    "a": 1,
+    "e": "Anterior MI complications typically occur 3 to 7 days post-infarction; ventricular septal rupture produces a harsh holosystolic murmur with left-to-right shunt causing rapid cardiogenic shock.",
+    "past": true
+   },
+   {
+    "q": "An autopsy of a patient who died after an acute myocardial infarction shows contraction band necrosis in the peripheral zone of the infarct. This specific morphology is primarily caused by:",
+    "o": [
+     "Autoimmune-mediated myocyte destruction",
+     "Extension of the original ischaemic necrosis",
+     "Reperfusion injury with calcium overload into myocytes",
+     "Doxorubicin cardiotoxicity"
+    ],
+    "a": 2,
+    "e": "Contraction bands (hypercontracted sarcomeres with disrupted Z-lines) are the hallmark of reperfusion injury; restored blood flow causes calcium overload and paradoxical contraction of already ischaemic myocytes.",
+    "past": true
+   },
+   {
+    "q": "A 59-year-old man suffered a drug-eluting stent placement 4 months ago for an acute myocardial infarction and now requires elective ventral hernia repair. What is the recommended minimum waiting period before performing elective non-cardiac surgery after a drug-eluting stent?",
+    "o": [
+     "No waiting period required if on aspirin alone",
+     "At least 1 month",
+     "At least 12 months",
+     "At least 6 months"
+    ],
+    "a": 3,
+    "e": "Drug-eluting stents require prolonged dual antiplatelet therapy (minimum 6 months for elective surgery) because delayed endothelialisation increases very-late stent thrombosis risk compared to bare-metal stents.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 58-year-old man presents to a district hospital in Kenya with 3 hours of severe crushing central chest pain radiating to the left arm, associated with sweating and nausea. He smokes 20 cigarettes daily and has known hypertension. BP is 100/60 mmHg, pulse 110 regular, and the ECG shows ST elevation in V1–V4 with reciprocal ST depression in II, III and aVF. Troponin I is markedly elevated. Cardiac catheterisation is not available.",
+    "qs": [
+     {
+      "q": "Which coronary artery is most likely occluded and what territory is at risk?",
+      "a": "The left anterior descending (LAD) artery. ST elevation in V1–V4 indicates an extensive anterior wall infarction; the LAD supplies the anterior left ventricle, anterior two-thirds of the septum and the apex. Reciprocal changes in inferior leads confirm the anterior location."
+     },
+     {
+      "q": "On day 3 he develops a new loud pansystolic murmur and acute pulmonary oedema. What complication should you suspect and how do you confirm it?",
+      "a": "Ventricular septal rupture (VSR) — a mechanical complication typically occurring 3 to 7 days post-anterior MI. Confirm with urgent transthoracic echocardiography showing a colour-Doppler left-to-right shunt across the interventricular septum. This requires urgent surgical repair; mortality is very high without intervention."
+     }
+    ]
+   },
+   {
+    "v": "A 72-year-old woman with a history of atrial fibrillation (not on anticoagulation) and prior myocardial infarction presents with sudden severe abdominal pain out of proportion to examination findings. She has bloody stools. Abdomen is soft but diffusely tender. Lactate is 5.2 mmol/L. CT angiography shows an embolus at the superior mesenteric artery origin.",
+    "qs": [
+     {
+      "q": "What is the mechanism of infarction in this patient?",
+      "a": "Cardioembolic arterial occlusion. Atrial fibrillation causes blood stasis in the left atrial appendage, forming a thrombus that embolises to the SMA. The sudden onset and pain out of proportion to findings are classic for acute mesenteric ischaemia — the bowel is infarcting before peritoneal signs develop."
+     },
+     {
+      "q": "How does the pathology of this bowel infarction differ from a myocardial infarction grossly in the first 24 hours?",
+      "a": "Bowel infarcts are haemorrhagic (red/mottled) because the bowel wall has a rich anastomotic collateral network and loose areolar tissue that allows blood to pool into necrotic areas. Myocardial infarcts are pale (anaemic) because the heart has end-arterial circulation with dense muscle that resists haemorrhage into the necrotic zone."
+     },
+     {
+      "q": "What is the definitive management and what is the prognosis?",
+      "a": "Emergency laparotomy with embolectomy and resection of non-viable bowel is required. Prognosis is poor — mortality exceeds 50 percent even with surgery, higher in elderly patients with delayed presentation. Broad-spectrum antibiotics and fluid resuscitation are essential adjuncts."
+     }
+    ]
+   },
+   {
+    "v": "A 45-year-old immunocompromised man (HIV, CD4 count 80 cells/microlitre) presents with fever, right-sided pleuritic chest pain and haemoptysis. Chest X-ray shows a cavitating right lower lobe nodule. Biopsy of a skin lesion reveals septate hyphae with acute-angle branching invading blood vessel walls, causing thrombosis and tissue infarction.",
+    "qs": [
+     {
+      "q": "Which fungal genus is most likely responsible and what is the mechanism of tissue infarction?",
+      "a": "Aspergillus (most commonly Aspergillus fumigatus). The hyphae are angioinvasive — they penetrate arterial walls, causing thrombosis, vessel wall necrosis and downstream tissue infarction. This angioinvasion is the hallmark of invasive aspergillosis in immunocompromised hosts."
+     },
+     {
+      "q": "What histological feature distinguishes Aspergillus from Mucor in tissue sections?",
+      "a": "Aspergillus shows narrow (3–6 micrometre), regularly septate hyphae with acute-angle (45-degree) dichotomous branching. Mucorales show broad (6–25 micrometre), ribbon-like, pauciseptate or aseptate hyphae with right-angle (90-degree) branching."
+     },
+     {
+      "q": "What is the first-line antifungal and why is early diagnosis critical in this setting?",
+      "a": "Voriconazole is the first-line treatment for invasive aspergillosis. Early diagnosis is critical because antifungal therapy alone cannot reverse established infarction; treatment must begin before extensive tissue necrosis occurs, and galactomannan antigen testing or beta-D-glucan assays can aid rapid diagnosis when biopsy is not feasible."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing the timeline of troponin rise: students often say troponin rises immediately, but it typically becomes detectable 3 to 4 hours after symptom onset and peaks at 12 to 24 hours — missing an early presenters' trop",
+   "Assuming all ST elevation means acute MI: students forget that left bundle branch block, ventricular aneurysm, pericarditis and early repolarisation can mimic STEMI on ECG, leading to inappropriate thrombolysis.",
+   "Misidentifying the watershed area in ischaemic colitis: students commonly say the rectosigmoid junction, but the classic watershed zone is the splenic flexure (SMA–IMA border) — Griffiths' point — not the sigmoid.",
+   "Confusing red (haemorrhagic) infarcts with pale (anaemic) infarcts: students reverse these — lungs and bowel are red/haemorrhagic due to dual blood supply or loose tissue, while heart, kidney and spleen are pale due to e",
+   "Not distinguishing between the two phases of myocardial infarction complications: early (within hours) includes arrhythmias and pump failure; late (days to weeks) includes papillary muscle rupture, septal rupture, ventri",
+   "Overlooking the role of reperfusion injury: students attribute all necrosis to ischaemia alone and miss contraction band necrosis, calcium overload and free-radical generation as additional mechanisms when blood flow is ",
+   "Failing to recognise that in low-resource settings, rheumatic heart disease and untreated hypertension contribute significantly to MI — students trained only on Western epidemiology miss these aetiologies in viva discuss",
+   "Prescribing beta-blockers in acute MI complicated by cardiogenic shock or heart failure: students reflexively list beta-blockers as standard care without checking for hypotension, bradycardia or signs of pulmonary oedema"
+  ],
+  "exam": [
+   "A 65-year-old woman post-MI presents with hypotension (85/50 mmHg), raised JVP and pulmonary crackles. Describe her haemodynamic pattern. — She has cardiogenic shock: reduced cardiac output (low CO, low BP) with elevated left- and right-sided filling pressures (high PCWP causing pulmonary congestion, high RA pressure causing JVD). The combination of hypotension plus pulmonary oedema with raised JVP distinguishes this from pure hypovolaemia or obstructive causes.",
+   "A 66-year-old man with COPD and prior MI is started on a new drug for dyspnoea and develops worsening cough after 2 weeks. Which drug is responsible? — An ACE inhibitor (e.g., ramipril, enalapril). Accumulation of bradykinin in the respiratory tract causes a dry cough in about 10–20% of patients. The drug should be switched to an ARB (angiotensin-receptor blocker) which does not affect bradykinin metabolism.",
+   "A clinician codes 'acute MI' but selects the SNOMED-CT code for 'chronic MI'. What interoperability issue does this illustrate? — This illustrates a semantic (meaning-level) interoperability failure. The system accepted the entry syntactically but the clinical meaning is wrong, which can corrupt epidemiological data, trigger inappropriate care pathways, and prevent accurate cross-institutional data exchange.",
+   "A 71-year-old man post-MI develops left lower quadrant pain and bloody diarrhoea. Sigmoidoscopy shows dusky mucosa at the splenic flexure. What is the diagnosis and why that site? — Ischaemic colitis. The splenic flexure is a watershed area between the superior mesenteric artery (middle colic) and inferior mesenteric artery (left colic) supply, making it the most vulnerable segment during low-flow states or atherosclerotic narrowing.",
+   "An unstable plaque ruptures exposing its thrombogenic core. What is the primary component that forms the occluding thrombus? — The necrotic lipid core (containing cholesterol crystals, debris and tissue factor) is exposed to blood. Tissue factor activates the extrinsic coagulation cascade, while exposed collagen and von Willebrand factor promote platelet adhesion and aggregation, forming the occlusive thrombus.",
+   "A 60-year-old man with recent anterior MI develops sudden haemodynamic collapse and a new loud holosystolic murmur. What mechanical complication is most likely? — Ventricular septal rupture (post-infarct VSD). Anterior MI from LAD occlusion causes septal necrosis; the resulting shunt produces a harsh pansystolic murmur best heard at the left sternal edge, often with a palpable thrill, and rapid cardiogenic shock.",
+   "An autopsy shows contraction band necrosis at the periphery of an acute MI. What causes this morphology? — Contraction band necrosis is the hallmark of reperfusion injury. When coronary blood flow is restored (by thrombolysis, PCI or spontaneous lysis), calcium floods ischaemic myocytes causing hypercontracted sarcomeres visible as transverse dark bands. It confirms that the infarct was reperfused.",
+   "A 58-year-old woman on moderate-intensity atorvastatin has LDL-C of 95 mg/dL post-MI. What next step reduces her risk further? — Add ezetimibe (inhibits intestinal NPC1L1 cholesterol absorption) to the statin. If LDL remains ≥ 70 mg/dL despite maximally tolerated statin plus ezetimibe, a PCSK9 inhibitor is the next option. The goal in very-high-risk patients is LDL-C < 70 mg/dL.",
+   "An immunocompromised patient has necrotic skin lesions with fungal hyphae invading blood vessel walls causing thrombosis and infarction. Which genus is most characteristic? — Aspergillus. It is angioinvasive: hyphae penetrate vessel walls causing thrombosis, ischaemia and haemorrhagic necrosis. Histologically, septate hyphae branching at acute (45°) angles within vessel walls confirm the diagnosis. Mucor species are less septate and branch at right angles.",
+   "A coronary autopsy shows a ruptured fibrous cap with overlying thrombosis. Which cellular component within the atheroma primarily weakens the cap? — Macrophages (and their derived matrix metalloproteinases) in the shoulder region of the plaque degrade collagen and smooth-muscle matrix, thinning the fibrous cap. A thin-cap fibroatheroma with a large lipid core and sparse smooth muscle is the classic high-risk vulnerable plaque.",
+   "A 62-year-old man collapses with crushing chest pain. Autopsy shows acute LV infarction with a ruptured plaque and overlying occlusive thrombus. Describe the expected gross appearance of the myocardium at 12 hours. — At 12 hours the infarcted myocardium appears mottled with dark red-blue discolouration transitioning to pale zones (haemorrhagic infarct). Histologically, early coagulative necrosis with wavy fibres and beginning neutrophil infiltration would be expected.",
+   "A 59-year-old man had a drug-eluting stent placed 4 months ago and now needs elective hernia repair. What is the recommended waiting period and why? — Ideally defer elective surgery until at least 6 months (preferably 12 months) after DES placement. Premature cessation of dual antiplatelet therapy risks late stent thrombosis, which carries 20–45% mortality. If surgery is urgent, at minimum 3 months DAPT with brief aspirin interruption may be considered with cardiology input.",
+   "How do you differentiate myocardial infarction from unstable angina at the bedside before troponin results are available? — Clinically they overlap. ST-elevation on ECG confirms STEMI immediately. For suspected NSTEMI vs UA, serial troponins are decisive: elevated troponin (above the 99th percentile upper reference limit with a rise/fall pattern) confirms MI; normal serial troponins favour unstable angina. Clinical severity scores (TIMI, GRACE) guide urgency but cannot alone distinguish them.",
+   "Why is morphine used cautiously in acute MI and what are its risks? — Morphine venodilates (reducing preload, which can worsen hypotension), causes respiratory depression, and delays gastric emptying reducing absorption of oral antiplatelet drugs (especially ticagrelor). Current guidelines reserve it for pain unrelieved by nitrates and advise cautious titration."
+  ],
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }

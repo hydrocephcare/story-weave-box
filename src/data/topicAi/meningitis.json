@@ -225,5 +225,601 @@
   "reviewedAt": "2026-11-23",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and How to Examine",
+    "p": "A focused history and examination can narrow the likely cause and guide urgent treatment before any lab result is available. In a low-resource setting, clinical reasoning at the bedside is often the most powerful diagnostic tool.",
+    "b": [
+     "Ask about onset speed: bacterial meningitis typically worsens over hours; TB meningitis evolves over days to weeks; cryptococcal meningitis over weeks.",
+     "Ask about preceding illness — recent otitis media, sinusitis, pneumonia, or skin infection suggests pneumococcus or Haemophilus influenzae spreading locally.",
+     "Ask about TB contact: a household member with cough or known TB raises suspicion for TB meningitis, especially in a child or HIV-positive adult.",
+     "Ask about HIV status, ART adherence, and CD4 count if known; a low CD4 count (below 100 cells per microlitre) strongly favours cryptococcal meningitis.",
+     "Ask about recent travel, head injury, neurosurgery, or ear surgery — these point to hospital-acquired or post-traumatic organisms.",
+     "Ask about vaccination status: unvaccinated child during a dry-season outbreak suggests meningococcus or Hib.",
+     "Examine for the classic triad — fever, neck stiffness, altered consciousness — but remember it is complete in fewer than half of cases, especially in young children.",
+     "In infants, check the anterior fontanelle: a tense, bulging fontanelle suggests raised intracranial pressure even without neck stiffness."
+    ],
+    "t": [
+     {
+      "a": "Kernig's sign",
+      "b": "Patient supine; extend the knee while passively flexing the hip to 90 degrees. Resistance or pain causing the knee to spring back is positive — indicates meningeal irritation but is not specific to infection."
+     },
+     {
+      "a": "Brudzinski's neck sign",
+      "b": "Passive flexion of the neck causes involuntary flexion of the hips and knees. Positive result suggests meningeal irritation; insensitive in infants and in deeply comatose patients."
+     },
+     {
+      "a": "Photophobia test",
+      "b": "Shine a torch from the side rather than directly into the eyes. Patient squints or reports pain — suggests meningeal or subarachnoid irritation."
+     },
+     {
+      "a": "Papilloedema (fundoscopy)",
+      "b": "Blurred disc margins, loss of venous pulsation, or elevated disc suggest raised intracranial pressure. Its absence does not rule out raised ICP because it takes hours to develop."
+     },
+     {
+      "a": "Pupillary size and reactivity",
+      "b": "A unilateral fixed, dilated pupil suggests uncal herniation from a mass lesion or severe oedema — an absolute indication to defer lumbar puncture and start empiric treatment."
+     },
+     {
+      "a": "Purpuric or petechial rash",
+      "b": "Non-blanching, raised or flat purple lesions, especially on trunk and extremities, strongly suggest meningococcal septicaemia. Press with a glass slide — meningococcal rash does not blanch."
+     },
+     {
+      "a": "Glasgow Coma Scale",
+      "b": "Score below 8 indicates severe impairment of consciousness, correlates with raised ICP, and is a contraindication to immediate LP without prior neuroimaging if available."
+     },
+     {
+      "a": "What bedside examination cannot tell you",
+      "b": "You cannot distinguish bacterial from viral or TB meningitis by signs alone. CSF analysis and, where possible, microbiological stains are required for aetiological diagnosis."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "CSF analysis is the cornerstone of diagnosis. In a low-resource hospital, a basic CSF cell count, Gram stain, and bedside biochemical tests can be done with minimal equipment. Each test answers a specific clinical question.",
+    "b": [
+     "Perform a lumbar puncture (LP) unless there are contraindications: focal neurological deficit, papilloedema, GCS below 8, seizures without recovery, or coagulopathy. Start empiric antibiotics immediately if LP is delayed.",
+     "In bacterial meningitis, CSF is turbid or purulent; opening pressure is often above 200 mm H₂O. In TB meningitis, CSF is clear or slightly opalescent with a cobweb clot on standing.",
+     "A CSF white cell count above 100 cells per microlitre with neutrophil predominance strongly suggests bacterial meningitis. Viral meningitis usually shows 10–300 lymphocytes per microlitre.",
+     "Viral meningitis usually has a normal ratio.",
+     "Gram stain of centrifuged CSF can identify the organism within minutes. Sensitivity is about 60–80 percent for pneumococcus and higher for meningococcus when CSF bacterial load is high.",
+     "India ink preparation of CSF is a rapid, low-cost test for Cryptococcus neoformans — look for budding yeast with a clear halo against a dark background. Sensitivity exceeds 80 percent in HIV-positive patients.",
+     "If a lab is unavailable, a bedside crystal violet (Wright or Giemsa) stain of CSF can provide a rough cell count and organism morphology."
+    ],
+    "t": [
+     {
+      "a": "CSF opening pressure",
+      "b": "Measured with a manometer during LP. Above 250 mm H₂O suggests raised ICP — common in cryptococcal and TB meningitis. Above 400 mm H₂O increases herniation risk during LP."
+     },
+     {
+      "a": "CSF cell count and differential",
+      "b": "Bacterial: above 100 cells per microlitre, neutrophils predominate. TB: 50–500 cells per microlitre, lymphocyte-predominant (early may be neutrophil). Viral: usually below 300, lymphocyte-predominant. Fungal: variable, often lymphocyte-predominant."
+     },
+     {
+      "a": "Gram stain",
+      "b": "Identifies organism morphology: Gram-positive diplococci (pneumococcus), Gram-negative diplococci (meningococcus), Gram-positive cocci in chains (Streptococcus), Gram-positive rods (Listeria). Sensitivity drops after antibiotic administration."
+     },
+     {
+      "a": "India ink stain",
+      "b": "Detects the polysaccharide capsule of Cryptococcus neoformans as a clear halo around the yeast. Most useful in HIV-positive patients with subacute meningitis. Quick, cheap, no special equipment needed."
+     },
+     {
+      "a": "Blood culture",
+      "b": "Positive in about 50–70 percent of pneumococcal and meningococcal meningitis cases. Draw before antibiotics. In low-resource settings, may not be available but is worth sending if possible."
+     },
+     {
+      "a": "HIV test",
+      "b": "Essential in every adult and adolescent with meningitis. A positive result shifts the differential towards cryptococcal and TB meningitis and changes management and prognosis."
+     },
+     {
+      "a": "What to do when tests are unavailable",
+      "b": "Treat empirically based on age, season, immune status, and CSF appearance. Turbid CSF with high cell count = bacterial. Clear CSF with lymphocytes and high protein in an HIV-positive patient = consider TB or crypto. Start treatment — do not delay for results."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Classifying severity helps guide treatment intensity, predict outcomes, and decide when to refer. Several recognised systems exist; the most practical in clinical use combines clinical signs with CSF findings.",
+    "b": [
+     "Bacterial meningitis severity can be assessed by the Glasgow Coma Scale, presence of shock, seizure frequency, and focal neurological signs. A GCS of 8 or below indicates severe disease with high mortality risk.",
+     "TB meningitis is staged using the Medical Research Council (MRC) grading system: Grade I — alert with no neurological deficit; Grade II — alert with neurological deficit; Grade III — stupor or coma, or with paraparesis. Lower grades have better outcomes with treatment.",
+     "Cryptococcal meningitis severity is guided by opening pressure, consciousness level, and clinical dehydration. Opening pressure above 400 mm H₂O requires therapeutic CSF drainage, not just medical therapy.",
+     "Meningococcal meningitis must be assessed for septic shock (cold extremities, prolonged capillary refill, weak pulses) and purpura fulminans — both indicate Waterhouse-Friderichsen syndrome (adrenal haemorrhage) and carry very high mortality.",
+     "Partial treated meningitis (recent antibiotic use before LP) can produce a falsely reassuring CSF picture: lower cell counts, positive Gram stain may be negative, but glucose and protein remain abnormal. Always ask about prior antibiotics.",
+     "In children, assess for bulging fontanelle, inability to feed, seizures, and abnormal cry — these are severity markers even when classic signs like neck stiffness are absent.",
+     "A patient who fails to improve after 48–72 hours of appropriate antibiotics should be reassessed for complications: subdural empyema, hydrocephalus, cerebral venous sinus thrombosis, or drug-resistant organism."
+    ],
+    "t": [
+     {
+      "a": "MRC Grade I (TB meningitis)",
+      "b": "Patient is alert with no focal neurological deficit. Mortality with treatment is low (around 10–15 percent in resource-limited settings). Treat as outpatient or short inpatient stay if reliable follow-up is possible."
+     },
+     {
+      "a": "MRC Grade II (TB meningitis)",
+      "b": "Alert but with one or more focal neurological signs — cranial nerve palsy, hemiparesis, or papilloedema. Mortality rises to 25–30 percent. Requires inpatient management and close monitoring."
+     },
+     {
+      "a": "MRC Grade III (TB meningitis)",
+      "b": "Stupor, coma, or paraparesis. Mortality exceeds 30–50 percent even with treatment. Needs intensive care-level monitoring, CSF drainage if hydrocephalus is present, and urgent neurosurgical review."
+     },
+     {
+      "a": "GCS-based severity (bacterial meningitis)",
+      "b": "GCS 15 — mild; GCS 9–14 — moderate; GCS 8 or below — severe. Severe disease requires airway protection, mannitol or hypertonic saline for ICP, and ICU-level care where available."
+     },
+     {
+      "a": "Signs of impending herniation",
+      "b": "Cushing's triad — hypertension, bradycardia, irregular breathing — plus unilateral fixed dilated pupil and decerebrate posturing. This is a neurosurgical emergency; defer LP and give osmotherapy immediately."
+     },
+     {
+      "a": "Treatment failure criteria",
+      "b": "Persistent fever, worsening consciousness, new focal signs, or increasing head circumference in infants after 48–72 hours of appropriate therapy. Requires imaging (CT or ultrasound) and reassessment of organism and drug penetration."
+     }
+    ]
+   },
+   {
+    "h": "Look-Alike Conditions",
+    "p": "Several conditions mimic meningitis clinically. Misdiagnosis leads to unnecessary antibiotics or missed treatment. Use CSF findings, onset speed, and local epidemiology to separate them.",
+    "b": [
+     "Subarachnoid haemorrhage presents with sudden severe headache and neck stiffness but no fever. CSF shows uniformly blood-stained fluid (not clearing with successive tubes) and xanthochromia (yellow supernatant after centrifugation).",
+     "Cerebral malaria can cause fever, altered consciousness, and seizures — especially in endemic areas. Check a blood film or rapid diagnostic test for parasitaemia. CSF is usually normal or shows mild protein elevation with normal glucose.",
+     "Encephalitis (viral) presents with fever, altered mental status, and seizures. Unlike meningitis, focal neurological signs and personality change are prominent. CSF shows lymphocytic pleocytosis with normal glucose — but MRI or PCR is needed for definitive diagnosis.",
+     "Brain abscess or space-occupying lesion causes headache, fever, focal deficits, and papilloedema. LP may be dangerous. CT or MRI is needed. CSF may show raised protein with normal or low glucose — similar to bacterial meningitis.",
+     "Subacute bacterial endocarditis can seed the meninges and cause meningitis-like presentation with fever and neck stiffness. Look for murmur, splenomegaly, and peripheral stigmata. Blood cultures are key.",
+     "Typhoid fever (Salmonella typhi) in endemic areas causes fever, headache, and altered consciousness. Neck stiffness is uncommon. Blood culture and Widal test (less reliable) help distinguish. CSF is normal unless meningitis complicates it."
+    ],
+    "t": [
+     {
+      "a": "Subarachnoid haemorrhage vs meningitis",
+      "b": "SAH: sudden thunderclap headache, no fever, CSF uniformly blood-stained with xanthochromia. Meningitis: gradual onset, fever, CSF turbid with high white cells and low glucose."
+     },
+     {
+      "a": "Cerebral malaria vs bacterial meningitis",
+      "b": "Cerebral malaria: blood film positive for parasites, CSF normal or near-normal. Bacterial meningitis: CSF turbid, high neutrophils, low glucose, high protein. Both cause fever and altered consciousness."
+     },
+     {
+      "a": "Viral encephalitis vs bacterial meningitis",
+      "b": "Encephalitis: prominent altered behaviour, focal signs, seizures; CSF lymphocytic with normal glucose. Bacterial meningitis: CSF neutrophilic with low glucose and high protein."
+     },
+     {
+      "a": "Brain abscess vs meningitis",
+      "b": "Abscess: focal neurological signs dominate, papilloedema common, risk of herniation with LP. Meningitis: meningeal signs dominate, no focal mass effect on imaging. CT or MRI distinguishes them."
+     },
+     {
+      "a": "TB meningitis vs cryptococcal meningitis",
+      "b": "Both subacute, both cause lymphocytic CSF with high protein and low glucose. India ink and CrAg (cryptococcal antigen) test distinguish crypto. TB meningitis shows basilar meningeal enhancement on imaging and may have spinal arachnoiditis."
+     },
+     {
+      "a": "Meningitis vs sepsis without CNS involvement",
+      "b": "Sepsis: fever, tachycardia, altered consciousness but no meningeal signs; CSF is normal. Meningitis: meningeal signs present, CSF abnormal. However, meningococcal disease can cause both simultaneously."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Meningitis is a medical emergency. Every minute of delay in antibiotics increases the chance of death or brain damage. The ladder below is ordered by urgency: stabilise first, then diagnose, then treat, then monitor.",
+    "b": [
+     "Step 1 – ABC and stabilise: secure airway, give oxygen, establish IV access, treat seizures with benzodiazepines, and position the patient laterally if GCS is low.",
+     "Step 2 – Empirical antibiotics within one hour: start IV ceftriaxone (or cefotaxime) immediately after blood cultures; do not wait for lumbar puncture results. In neonates add amoxicillin or ampicillin plus gentamicin to cover Listeria and Gram-negatives.",
+     "Step 3 – Adjunctive dexamethasone: give before or with the first dose of antibiotics in suspected bacterial meningitis (especially pneumococcal) to reduce cerebral inflammation and hearing loss; avoid in TB meningitis where evidence differs.",
+     "Step 4 – Lumbar puncture: perform once there are no signs of raised intracranial pressure (no focal deficit, no papilloedema, no new seizures, stable GCS). Send CSF for cell count, Gram stain, protein, glucose, and culture.",
+     "Step 5 – Fluid resuscitation: use isotonic crystalloid (normal saline or Ringer's lactate); avoid hypotonic fluids which worsen cerebral oedema.",
+     "Step 6 – Monitoring: hourly GCS, pupil size and reactivity, vital signs, urine output; repeat CSF at 48 hours if no clinical improvement.",
+     "Step 7 – Escalate or refer: if GCS drops, pupils become unequal, or seizures recur, suspect herniation or hydrocephalus and arrange urgent neurosurgical review for ventricular drain.",
+     "What to avoid: do not give mannitol routinely (it does not improve outcomes in bacterial meningitis); do not delay antibiotics for imaging; do not use hypotonic maintenance fluids."
+    ],
+    "t": [
+     {
+      "a": "Suspected bacterial meningitis in a child",
+      "b": "Ceftriaxone IV empirically; add vancomycin if pneumococcal resistance is prevalent locally."
+     },
+     {
+      "a": "Suspected neonatal sepsis/meningitis",
+      "b": "Ampicillin plus gentamicin; avoid ceftriaxone in neonates (bilirubin displacement)."
+     },
+     {
+      "a": "Suspected TB meningitis",
+      "b": "Four-drug ATT (isoniazid, rifampicin, pyrazinamide, ethambutol); add corticosteroids; do not use dexamethasone as for acute bacterial meningitis."
+     },
+     {
+      "a": "Suspected cryptococcal meningitis in HIV",
+      "b": "Amphotericin B plus flucytosine (induction); fluconazole consolidation; manage raised ICP with serial LPs."
+     }
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Several drugs used in meningitis have important side effects that can be missed in a busy ward. Knowing what to watch for and how to act saves lives.",
+    "b": [
+     "Ceftriaxone: can cause biliary sludging (pseudolithiasis) — if abdominal pain or jaundice develops, switch to cefotaxime; also displaces bilirubin so avoid in hyperbilirubinaemic neonates.",
+     "Vancomycin: nephrotoxic and can cause 'red man syndrome' (flushing of face and neck) if infused too rapidly — slow the infusion rate and monitor renal function.",
+     "Rifampicin: turns urine, tears and sweat orange-red — reassure the family this is expected, not haematuria; also induces hepatic enzymes and reduces efficacy of oral contraceptives and some antiretrovirals.",
+     "Isoniazid: can cause peripheral neuropathy — always co-prescribe pyridoxine (vitamin B6); also hepatotoxic, so check liver function if jaundice or vomiting develops.",
+     "Amphotericin B: causes nephrotoxicity, hypokalaemia, hypomagnesaemia and infusion reactions (rigors, fever) — pre-medicate with paracetamol and antihistamine, supplement potassium and magnesium, and monitor creatinine daily.",
+     "Dexamethasone: can mask fever, raise blood glucose, and cause gastric irritation — monitor blood glucose in diabetic patients and consider adding an antacid if on prolonged course.",
+     "Pyrazinamide: raises uric acid and can precipitate gout — monitor if patient has joint pain; also hepatotoxic."
+    ],
+    "t": [
+     {
+      "a": "Orange-red urine on rifampicin",
+      "b": "Expected drug effect; distinguish from true haematuria by urine microscopy (no red cells seen)."
+     },
+     {
+      "a": "New-onset seizures on isoniazid",
+      "b": "Consider isoniazid toxicity (especially in slow acetylators or overdose); give pyridoxine high-dose and stop isoniazid temporarily."
+     },
+     {
+      "a": "Rising creatinine on amphotericin B",
+      "b": "Hydrate with normal saline before each dose, replace electrolytes, consider switching to liposomal formulation if available."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Meningitis can destroy the brain, ears and optic nerves even when the infection is cured. Complications are the main reason for death and disability, so early recognition is critical.",
+    "b": [
+     "Cerebral oedema and herniation: worsening GCS, unequal pupils, Cushing's reflex (hypertension with bradycardia) — escalate immediately for neurosurgical review; consider urgent ventricular drain.",
+     "Hydrocephalus: rapidly increasing head circumference in infants, 'cracked pot' percussion note, sunset eyes — needs neurosurgical shunt; do not delay referral.",
+     "Subdural effusion: common complication of Haemophilus influenzae type b meningitis in infants; if large and symptomatic (seizures, bulging fontanelle) may need aspiration.",
+     "Sensorineural hearing loss: the most common long-term complication of bacterial meningitis (especially pneumococcal); arrange audiometry before discharge and at 4–6 weeks follow-up.",
+     "Seizures: occur in about a third of bacterial meningitis cases; if seizures last more than five minutes or recur, treat as status epilepticus and consider neuroimaging.",
+     "Cerebral venous sinus thrombosis: presents with worsening headache, focal deficits and seizures days into treatment — needs CT venography and anticoagulation.",
+     "Stroke (arteritis): pneumococcal and TB meningitis can inflame cerebral vessels causing infarction, especially in the basal circles — look for focal signs developing after initial improvement."
+    ],
+    "t": [
+     {
+      "a": "GCS drops by 2 or more points",
+      "b": "Assume raised ICP or herniation until proven otherwise; elevate head of bed, give mannitol only if herniation signs present, call neurosurgery."
+     },
+     {
+      "a": "New focal neurological deficit after 48 hours",
+      "b": "Consider stroke, abscess, or venous thrombosis; arrange urgent imaging (CT if available)."
+     },
+     {
+      "a": "Persistent fever beyond 48–72 hours on appropriate antibiotics",
+      "b": "Consider drug fever, subdural effusion, resistant organism, or a non-infective cause; repeat CSF and review culture sensitivities."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Certain conditions change how meningitis looks, how tests perform, and how safely you can treat. Missing these modifiers leads to wrong diagnoses and wrong drug choices.",
+    "b": [
+     "HIV: CD4 count below 200 raises risk of cryptococcal and TB meningitis; CSF may show fewer white cells than expected despite severe infection; India ink stain and cryptococcal antigen are rapid bedside aids.",
+     "Malnutrition: blunts immune response and reduces serum protein, so CSF protein rise may be less dramatic; also increases drug toxicity risk (especially aminoglycosides and amphotericin).",
+     "Pregnancy: immune modulation makes Listeria monocytogenes a risk; treat empirically with ampicillin in addition to standard cover; fetal monitoring needed if viable gestation.",
+     "Renal failure: adjust doses of vancomycin, gentamicin, and amphotericin; avoid ceftriaxone dose reduction (hepatically cleared) but monitor for accumulation of renally-cleared drugs.",
+     "Liver failure: rifampicin and isoniazid are hepatotoxic — use cautiously, monitor liver enzymes, and consider shorter or alternative regimens for TB meningitis.",
+     "Diabetes: increases risk of Gram-negative meningitis and mucormycosis; dexamethasone will worsen glycaemic control — monitor blood glucose closely and adjust insulin.",
+     "Herbal remedies and traditional medicines: some contain nephrotoxic or hepatotoxic compounds that interact with antituberculous drugs; always ask about them during history-taking."
+    ],
+    "t": [
+     {
+      "a": "HIV-positive adult with subacute headache and cranial nerve palsy",
+      "b": "Think TB or cryptococcal meningitis; do serum cryptococcal antigen, CSF CrAg, TB PCR (GeneXpert), and start empiric cover accordingly."
+     },
+     {
+      "a": "Patient on antiretrovirals starting TB treatment",
+      "b": "Check drug interactions — rifampicin reduces levels of protease inhibitors and some integrase inhibitors; consider rifabutin substitution or ART adjustment."
+     },
+     {
+      "a": "Pregnant woman with fever and neck stiffness",
+      "b": "Add ampicillin for Listeria cover; avoid CT if possible (use MRI if available); monitor fetal heart rate."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Meningitis does not look the same in every patient. A neonate, a pregnant woman, and an elderly person with diabetes each need a different approach to diagnosis and treatment.",
+    "b": [
+     "Neonates (0–28 days): often lack neck stiffness and classic triad; look instead for temperature instability, poor feeding, apnoea, jaundice, and bulging fontanelle; use ampicillin plus gentamicin (not ceftriaxone).",
+     "Children: most common pathogens are S | PCV and Hib vaccines have reduced incidence but pneumococcal resistance is rising; dexamethasone benefit is less clear in children than adults.",
+     "People with HIV: at any CD4 count meningitis can occur, but Cryptococcus dominates below 100; CSF may have only mildly abnormal glucose and modest pleocytosis; always send CrAg.",
+     "Pregnant women: Listeria risk increases; use ampicillin empirically; fetal distress may be the only sign of maternal sepsis; avoid unnecessary radiation.",
+     "Elderly: presentations are atypical — confusion without fever may be the only sign; S | renal impairment limits drug choices; mortality is higher.",
+     "Low-resource settings: limited CSF analysis (often only Gram stain and basic chemistry); treat empirically based on clinical picture and season; Latex agglutination tests for common antigens are useful when culture is unavailable.",
+     "Immunocompromised (transplant, chemotherapy): consider Listeria, Gram-negatives, Cryptococcus, Nocardia, and Toxoplasma; broaden empirical cover and arrange imaging before LP if focal signs exist."
+    ],
+    "t": [
+     {
+      "a": "Neonate with suspected meningitis",
+      "b": "Ampicillin plus gentamicin; do not use ceftriaxone (bilirubin displacement risk); admit to neonatal unit if available."
+     },
+     {
+      "a": "HIV patient with CD4 below 100 and headache",
+      "b": "Serum and CSF cryptococcal antigen; if positive, start amphotericin-based induction and manage raised ICP with daily LPs."
+     },
+     {
+      "a": "Elderly patient with confusion and no fever",
+      "b": "Do not exclude meningitis just because temperature is normal; check CSF and start empiric antibiotics if any suspicion exists."
+     },
+     {
+      "a": "Outbreak setting with limited lab support",
+      "b": "Use clinical syndrome (fever, rash, neck stiffness) plus season to guide empirical ceftriaxone; give chemoprophylaxis to close contacts; notify public health authorities."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "CSF glucose ratio (CSF glucose ÷ blood glucose): bacterial meningitis typically less than 0.4; normal ratio is about 0.6",
+   "Normal CSF white-cell count: 0–5 lymphocytes per mm³ in adults; higher thresholds apply in neonates",
+   "Bacterial meningitis CSF: neutrophil-predominant pleocytosis, raised protein (more than 45 mg/dL), low glucose, raised opening pressure",
+   "TB meningitis CSF: lymphocyte-predominant pleocytosis, very high protein (often 100–500 mg/dL), low glucose, cobweb coagulation film on standing",
+   "Cryptococcal meningitis: India ink stain shows encapsulated yeast; CSF cryptococcal antigen (CrAg) lateral-flow assay is highly sensitive and specific",
+   "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol (RIPE); Streptomycin may substitute in some regimens",
+   "Rifampicin causes orange-red discolouration of urine, tears, sweat and other body fluids — harmless but alarming to patients",
+   "Ceftriaxone is the empiric antibiotic of choice for suspected bacterial meningitis in children and adults in East Africa",
+   "Dexamethasone is given in suspected bacterial meningitis (especially pneumococcal) to reduce inflammation and hearing loss; avoid in TB meningitis unless TB meningitis is excluded",
+   "Group B Streptococcus (Streptococcus agalactiae) is a gram-positive coccus in chains; maternal vaginal-rectal colonisation is the strongest predictor of neonatal GBS disease"
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol — the four first-line anti-tuberculosis drugs. Remember this for TB meningitis treatment and for identifying drug side-effects (e.g. Rifampicin → red urine)."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A child on treatment for TB meningitis presents with red-coloured urine. Which medication is causing this?",
+    "a": "Rifampicin. It contains a red-orange pigment (rifamycin derivative) that discolouration urine, tears, sweat and other body fluids. This is harmless and expected, not haematuria.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 4-year-old boy on amoxicillin for otitis media develops signs of meningitis. Which diagnostic stain of the CSF would be most useful?",
+    "a": "Gram stain. It allows rapid identification of the causative organism (e.g. gram-positive diplococci suggesting pneumococcus, or gram-negative diplococci suggesting meningococcus) and guides antibiotic choice, especially important when the child has already received antibiotics that may sterilise culture.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which statement is NOT true concerning meningococcal meningitis?",
+    "a": "Common false statements examiners test: that it always produces a rash (the rash is absent in some cases), that it is gram-positive (it is gram-negative diplococci), or that it does not spread via respiratory droplets (it does). The petechial/purpuric rash occurs in about 50–80% of cases, not all.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which organisms cause meningitis in an infant aged 0–2 years EXCEPT?",
+    "a": "The common organisms are Group B Streptococcus, Escherichia coli, Listeria monocytogenes, Streptococcus pneumoniae, Haemophilus influenzae type b, and Neisseria meningitidis. Cryptococcus neoformans is the exception — it is rare in immunocompetent infants and typically affects immunocompromised adults.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a contraindication to performing a lumbar puncture in a child suspected of meningitis?",
+    "a": "Fever alone is NOT a contraindication. True contraindications include: signs of markedly raised intracranial pressure with focal neurological signs or papilloedema (risk of herniation), coagulopathy, and infection at the puncture site. A febrile child without focal signs or papilloedema can safely undergo LP.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which of the following statements about tuberculous meningitis in children is FALSE?",
+    "a": "Common false statements tested: that CSF in TB meningitis is neutrophil-predominant (it is lymphocyte-predominant), that CSF glucose is normal (it is low), or that cranial nerve palsies are rare (they are common, especially CN VI and CN III). The basal meningeal exudate causes cranial nerve involvement and hydrocephalus.",
+    "past": true
+   },
+   {
+    "q": "A two-year-old presents with one day of high fever, neck stiffness, generalized seizures and prolonged loss of consciousness. Which CSF finding is most consistent with bacterial meningitis?",
+    "a": "Turbid/cloudy CSF with markedly raised white-cell count (often >1000 cells/mm³) showing neutrophil predominance, raised protein (>100 mg/dL), and low glucose (CSF-to-blood ratio less than 0.4). Opening pressure is typically elevated.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Amoxicillin was begun 4 days ago for otitis media in a 4-year-old boy. He now presents with signs of meningitis and CSF shows pleocytosis with 126 leukocytes/mm³. What diagnostic stain is most useful?",
+    "a": "Gram stain of the CSF. Prior antibiotic use may render cultures negative (partially treated meningitis), but Gram stain can still reveal organism morphology — in this case likely gram-positive diplococci (pneumococci) or gram-negative organisms — guiding continued or adjusted therapy.",
+    "past": true
+   },
+   {
+    "q": "A 6-month-old infant has meningitis. CSF shows gram-positive cocci in chains. The organism is likely Group B Streptococcus. Which maternal factor most strongly predicts this outcome?",
+    "a": "Maternal vaginal-rectal colonisation with Group B Streptococcus. The infant acquires GBS during passage through the birth canal. Maternal intrapartum antibiotic prophylaxis (penicillin) reduces but does not eliminate this risk.",
+    "past": true
+   },
+   {
+    "q": "How do you differentiate bacterial from viral meningitis on CSF analysis?",
+    "a": "Bacterial: turbid CSF, neutrophil predominance (>100–1000+ cells), protein >100 mg/dL, glucose ratio <0.4, raised opening pressure. Viral: clear CSF, lymphocyte predominance (though early viral may be neutrophilic), normal or mildly raised protein, normal glucose ratio (about 0.6), normal or mildly raised pressure.",
+    "hot": true
+   },
+   {
+    "q": "What are the key indications for performing a CT head before lumbar puncture in suspected meningitis?",
+    "a": "Indications suggesting a mass lesion or obstructive hydrocephalus that could herniate: papilloedema, focal neurological deficits (other than cranial nerve palsy), new-onset seizures with focal features, altered consciousness (GCS ≤10), and immunocompromise. In low-resource settings where CT is unavailable, clinical judgement and empiric treatment take priority.",
+    "hot": true
+   },
+   {
+    "q": "Describe the CSF findings in tuberculous meningitis and how they differ from bacterial meningitis.",
+    "a": "TB meningitis: clear or slightly opalescent CSF, lymphocyte-predominant pleocytosis (usually 10–500 cells), very high protein (100–500 mg/dL), low glucose (ratio <0.4), and a cobweb or pellicle film that forms if the CSF is left standing for 12–24 hours. Bacterial meningitis shows neutrophil predominance and is more acutely turbid."
+   },
+   {
+    "q": "Why is dexamethasone given in bacterial meningitis but generally avoided in TB meningitis?",
+    "a": "In bacterial (especially pneumococcal) meningitis, dexamethasone reduces the inflammatory response to bacterial cell-wall lysis triggered by antibiotics, decreasing cerebral oedema and hearing loss. In TB meningitis, steroids are actually part of standard treatment (to reduce basal exudate and hydrocephalus), so the statement 'avoided' is nuanced — the exam point is that dexamethasone's role differs: adjunctive in bacterial, and a core treatment drug in TB meningitis."
+   },
+   {
+    "q": "A HIV-positive adult presents with subacute headache, weight loss and cranial nerve palsy. How would you investigate for cryptococcal meningitis?",
+    "a": "Lumbar puncture with: India ink stain (shows narrow-based budding encapsulated yeast), cryptococcal antigen (CrAg) lateral-flow assay on CSF (highly sensitive and specific), and CSF fungal culture. Serum CrAg is also useful. Opening pressure is often markedly elevated (>25 cm H₂O)."
+   },
+   {
+    "q": "What are the complications of tuberculous meningitis in children and how do you prevent some of them?",
+    "a": "Complications include hydrocephalus (most common), cranial nerve palsies (especially VI, III, IV), stroke from basal vasculitis (especially of the middle cerebral artery), hyponatraemia from SIADH, and tuberculomas. Prevention: early diagnosis, full course of anti-TB drugs, adjunctive corticosteroids (prednisolone or dexamethasone), and neurosurgical referral for shunt placement if hydrocephalus develops."
+   },
+   {
+    "q": "List three bedside signs that suggest raised intracranial pressure in meningitis.",
+    "a": "1) Papilloedema on fundoscopy (swelling of the optic disc). 2) Cushing's reflex — hypertension with bradycardia and irregular breathing. 3) Altered consciousness progressing from drowsiness to coma. Other signs include bulging fontanelle in infants, sixth nerve palsy, and unilateral or bilateral pupillary dilatation."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A child on treatment for TB meningitis presents with red-coloured urine. Which medication is causing this?",
+    "o": [
+     "Ethambutol",
+     "Isoniazid",
+     "Pyrazinamide",
+     "Rifampicin"
+    ],
+    "a": 3,
+    "e": "Rifampicin causes harmless orange-red discolouration of urine, tears and sweat; it is expected and does not indicate renal damage.",
+    "past": true
+   },
+   {
+    "q": "A 4-year-old boy on oral amoxicillin for otitis media develops fever, neck stiffness and seizures. CSF shows 126 leukocytes/mm³. Which diagnostic stain of the CSF would be most useful?",
+    "o": [
+     "India ink",
+     "Acid-fast bacillus (Ziehl-Neelsen) stain",
+     "Gram stain",
+     "Giemsa stain"
+    ],
+    "a": 2,
+    "e": "Prior antibiotic use may render cultures sterile, but Gram stain can still reveal organisms (here likely partially treated pneumococcus or Hib) and guide ongoing therapy.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is NOT a contraindication to performing a lumbar puncture in a child suspected of meningitis?",
+    "o": [
+     "Purpura without raised intracranial pressure",
+     "Papilloedema",
+     "Focal neurological deficit suggesting a mass lesion",
+     "Signs of impending brain herniation (blown pupil, Cushing response)"
+    ],
+    "a": 0,
+    "e": "Purpura alone (e.g. meningococcaemia) is not a contraindication to LP; it is the classic indication. Contraindications are signs of focal mass effect or impending herniation.",
+    "past": true
+   },
+   {
+    "q": "A 2-year-old presents with one day of high fever, neck stiffness, generalised seizures and prolonged loss of consciousness. Which CSF finding is most consistent with bacterial meningitis?",
+    "o": [
+     "Turbid CSF, neutrophils 1500/mm³, glucose 0.3 mmol/L, protein 3.0 g/L",
+     "Clear CSF, lymphocytes 50/mm³, glucose normal, protein 0.4 g/L",
+     "Blood-stained CSF with xanthochromia, RBCs equal in all tubes",
+     "Cloudy CSF, lymphocytes 200/mm³, glucose 2.0 mmol/L, protein 1.0 g/L"
+    ],
+    "a": 0,
+    "e": "Bacterial meningitis classically shows turbid CSF with very high neutrophil-predominant pleocytosis, markedly low glucose (CSF-to-blood ratio below 0.5), and high protein.",
+    "past": true
+   },
+   {
+    "q": "Which of the following statements is NOT true concerning meningococcal meningitis?",
+    "o": [
+     "It is transmitted by respiratory droplets",
+     "The CSF typically shows lymphocytic predominance",
+     "A petechial purpuric rash is characteristic",
+     "Chemoprophylaxis is recommended for close contacts"
+    ],
+    "a": 1,
+    "e": "Meningococcal meningitis is bacterial and produces a neutrophil-predominant CSF pleocytosis, not lymphocytic; lymphocytic predominance suggests TB or viral causes.",
+    "past": true
+   },
+   {
+    "q": "Which organism does NOT commonly cause meningitis in infants aged 0–2 years?",
+    "o": [
+     "Streptococcus pneumoniae",
+     "Haemophilus influenzae type b",
+     "Cryptococcus neoformans",
+     "Group B Streptococcus"
+    ],
+    "a": 2,
+    "e": "Cryptococcal meningitis occurs almost exclusively in immunocompromised adults (especially HIV-positive); it is exceedingly rare in immunocompetent infants.",
+    "past": true
+   },
+   {
+    "q": "A 6-month-old infant develops meningitis. CSF Gram stain shows Gram-positive cocci in chains. The organism is likely Group B Streptococcus. Which maternal factor most strongly predicts this outcome?",
+    "o": [
+     "Advanced maternal age",
+     "Previous caesarean section",
+     "Low maternal haemoglobin",
+     "Maternal Group B Streptococcus rectovaginal colonisation (unscreened)"
+    ],
+    "a": 3,
+    "e": "Maternal GBS colonisation of the genital tract is the primary source of neonatal and young-infant GBS disease; lack of screening and prophylaxis is the key risk factor.",
+    "past": true
+   },
+   {
+    "q": "Which of the following statements about tuberculous meningitis in children is FALSE?",
+    "o": [
+     "The CSF basal exudate may cause cranial nerve palsies",
+     "CSF shows a markedly elevated neutrophil count as the dominant finding",
+     "CSF glucose is typically normal in early TB meningitis",
+     "Contrast-enhanced CT may show basal meningeal enhancement"
+    ],
+    "a": 1,
+    "e": "TB meningitis characteristically shows lymphocyte-predominant pleocytosis (not neutrophil-predominant); a very high neutrophil count suggests acute bacterial meningitis instead.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 3-year-old boy is brought by his mother with a 12-hour history of high fever, vomiting, and refusal to feed. He has become increasingly drowsy this morning. On examination he is irritable, temperature 39.8 °C, heart rate 160/min, with neck stiffness and a few petechiae on the abdomen. Fundi are normal. There is no focal neurological deficit.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and the probable organism?",
+      "a": "Acute bacterial meningitis, most likely meningococcal (Neisseria meningitidis) given the age, acute onset, and petechial rash. Pneumococcal meningitis is the next consideration."
+     },
+     {
+      "q": "What are the immediate management steps before any investigation?",
+      "a": "Start empiric IV ceftriaxone immediately (do not delay for LP). Secure the airway, give IV fluids for hydration, manage seizures if present, and check capillary blood glucose. Perform LP urgently but after empirical antibiotics if there is any delay."
+     },
+     {
+      "q": "What CSF findings would you expect, and how would you confirm the organism in a district hospital with limited laboratory support?",
+      "a": "Expect turbid CSF with neutrophil-predominant pleocytosis (often >1000 cells/mm³), CSF glucose below 2.2 mmol/L (or CSF-to-blood ratio below 0.5), and protein above 1 g/L. Gram stain of the CSF can reveal Gram-negative diplococci (meningococcus) or Gram-positive diplococci (pneumococcus), guiding continued therapy."
+     }
+    ]
+   },
+   {
+    "v": "A 14-year-old girl from a rural village in Kenya presents with a 2-week history of progressive headache, low-grade fever, and double vision. She has lost weight and has had contact with her uncle who was 'hospitalised for brain fever'. On examination she has temperature 37.9 °C, mild neck stiffness, a left sixth nerve palsy, and papilloedema bilaterally. She is alert but slow to answer.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and what features support it?",
+      "a": "Tuberculous meningitis. Supporting features include subacute onset (2 weeks), TB contact, raised intracranial pressure (papilloedema, cranial nerve VI palsy causing diplopia), and low-grade fever rather than the abrupt high fever of acute bacterial meningitis."
+     },
+     {
+      "q": "How does the CSF profile in TB meningitis differ from acute bacterial meningitis?",
+      "a": "TB meningitis CSF typically shows: clear or cobweb-appearing fluid, lymphocyte-predominant pleocytosis (10–500 cells/mm³), moderately elevated protein (1–5 g/L), and low glucose. Acute bacterial meningitis shows turbid fluid, neutrophil predominance (>1000 cells/mm³), very high protein, and very low glucose. A high CSF neutrophil count early in TB meningitis can briefly mimic bacterial meningitis before shifting to lymphocytes."
+     },
+     {
+      "q": "What investigations would you request, and what is the first-line treatment regimen?",
+      "a": "Investigations: CSF for GeneXpert MTB/RIF, AFB smear (Ziehl-Neelsen), mycobacterial culture, and CSF glucose/protein/cell count; chest X-ray; HIV test; tuberculin skin test if available. First-line treatment is the four-drug regimen of rifampicin, isoniazid, pyrazinamide, and ethambutol (intensive phase for 2 months), followed by rifampicin and isoniazid (continuation phase). Adjunctive dexamethasone is given to reduce cerebral oedema and improve survival."
+     }
+    ]
+   },
+   {
+    "v": "A 55-year-old HIV-positive man (CD4 count 45 cells/mm³, not on antiretroviral therapy) presents with a 3-week history of progressive headache, fever, and confusion. On examination he is drowsy (GCS 12), has no neck stiffness, no papilloedema, and no focal motor deficit. Fundoscopy is deferred. Random capillary blood glucose is 6.2 mmol/L.",
+    "qs": [
+     {
+      "q": "What is the most likely organism, and what bedside test can be done with minimal resources?",
+      "a": "Cryptococcus neoformans is the most likely pathogen given the advanced immunosuppression (CD4 below 100 cells/mm³) and subacute presentation. The latex agglutination test (CrAg) on CSF or serum is highly sensitive and specific and can be performed in district hospitals with basic laboratory support."
+     },
+     {
+      "q": "What CSF findings would you expect, and what additional CSF test is critical for diagnosis?",
+      "a": "CSF may show mildly elevated opening pressure, lymphocyte-predominant pleocytosis (often modest, sometimes very low WBC if severely immunosuppressed), elevated protein, and low glucose. The critical test is the cryptococcal antigen (CrAg) test on CSF; India ink staining may also show encapsulated yeast but is less sensitive."
+     },
+     {
+      "q": "Outline the management approach including timing of antiretroviral therapy.",
+      "a": "Induction with liposomal amphotericin B (or amphotericin B deoxycholate if liposomal is unavailable) plus flucytosine for at least 2 weeks, followed by fluconazole consolidation and then maintenance. Antiretroviral therapy should be deferred for 4–6 weeks after starting antifungal treatment to reduce the risk of immune reconstitution inflammatory syndrome (IRIS), which can be fatal in cryptococcal meningitis."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Delaying antibiotics to perform a lumbar puncture — in suspected bacterial meningitis, empiric antibiotics must be given immediately; LP should not delay treatment, especially when CT or other investigations are needed f",
+   "Confusing rifampicin-induced orange-red urine discolouration with haematuria — students often panic when a TB meningitis patient reports red urine; rifampicin harmlessly discolours urine, tears, and sweat and requires no",
+   "Misinterpreting CSF glucose — always compare CSF glucose to simultaneous blood glucose (ratio below 0.5 suggests bacterial or TB meningitis); a 'low' absolute CSF glucose may be normal if the patient is hyperglycaemic.",
+   "Forgetting to test for HIV in every adult presenting with meningitis — HIV status fundamentally changes the differential diagnosis (cryptococcal, TB), the CSF interpretation, and the management plan including ART timing.",
+   "Assuming that the absence of neck stiffness rules out meningitis — nuchal rigidity is absent in many infants, in elderly patients, and in deeply comatose patients; a high index of suspicion is essential.",
+   "Starting antiretroviral therapy immediately in a newly diagnosed HIV patient with cryptococcal meningitis — this dramatically increases the risk of fatal IRIS; ART should be deferred for 4–6 weeks after antifungal initia",
+   "Failing to recognise partially treated meningitis — prior antibiotic use can render CSF cultures negative while Gram stain, antigen testing, or PCR may still identify the organism; the CSF cell profile may also be altere",
+   "Not performing a CrAg test or India ink in an immunocompromised patient with subacute meningitis — missing cryptococcal meningitis because clinicians only consider bacterial or TB causes leads to fatal delay in diagnosis"
+  ],
+  "exam": [
+   "A child on treatment for TB meningitis presents with red-coloured urine. Which medication is causing this? — Rifampicin. It contains a red-orange pigment (rifamycin derivative) that discolouration urine, tears, sweat and other body fluids. This is harmless and expected, not haematuria.",
+   "A 4-year-old boy on amoxicillin for otitis media develops signs of meningitis. Which diagnostic stain of the CSF would be most useful? — Gram stain. It allows rapid identification of the causative organism (e.g. gram-positive diplococci suggesting pneumococcus, or gram-negative diplococci suggesting meningococcus) and guides antibiotic choice, especially important when the child has already received antibiotics that may sterilise culture.",
+   "Which statement is NOT true concerning meningococcal meningitis? — Common false statements examiners test: that it always produces a rash (the rash is absent in some cases), that it is gram-positive (it is gram-negative diplococci), or that it does not spread via respiratory droplets (it does). The petechial/purpuric rash occurs in about 50–80% of cases, not all.",
+   "Which organisms cause meningitis in an infant aged 0–2 years EXCEPT? — The common organisms are Group B Streptococcus, Escherichia coli, Listeria monocytogenes, Streptococcus pneumoniae, Haemophilus influenzae type b, and Neisseria meningitidis. Cryptococcus neoformans is the exception — it is rare in immunocompetent infants and typically affects immunocompromised adults.",
+   "Which of the following is NOT a contraindication to performing a lumbar puncture in a child suspected of meningitis? — Fever alone is NOT a contraindication. True contraindications include: signs of markedly raised intracranial pressure with focal neurological signs or papilloedema (risk of herniation), coagulopathy, and infection at the puncture site. A febrile child without focal signs or papilloedema can safely undergo LP.",
+   "Which of the following statements about tuberculous meningitis in children is FALSE? — Common false statements tested: that CSF in TB meningitis is neutrophil-predominant (it is lymphocyte-predominant), that CSF glucose is normal (it is low), or that cranial nerve palsies are rare (they are common, especially CN VI and CN III). The basal meningeal exudate causes cranial nerve involvement and hydrocephalus.",
+   "A two-year-old presents with one day of high fever, neck stiffness, generalized seizures and prolonged loss of consciousness. Which CSF finding is most consistent with bacterial meningitis? — Turbid/cloudy CSF with markedly raised white-cell count (often >1000 cells/mm³) showing neutrophil predominance, raised protein (>100 mg/dL), and low glucose (CSF-to-blood ratio less than 0.4). Opening pressure is typically elevated.",
+   "Amoxicillin was begun 4 days ago for otitis media in a 4-year-old boy. He now presents with signs of meningitis and CSF shows pleocytosis with 126 leukocytes/mm³. What diagnostic stain is most useful? — Gram stain of the CSF. Prior antibiotic use may render cultures negative (partially treated meningitis), but Gram stain can still reveal organism morphology — in this case likely gram-positive diplococci (pneumococci) or gram-negative organisms — guiding continued or adjusted therapy.",
+   "A 6-month-old infant has meningitis. CSF shows gram-positive cocci in chains. The organism is likely Group B Streptococcus. Which maternal factor most strongly predicts this outcome? — Maternal vaginal-rectal colonisation with Group B Streptococcus. The infant acquires GBS during passage through the birth canal. Maternal intrapartum antibiotic prophylaxis (penicillin) reduces but does not eliminate this risk.",
+   "How do you differentiate bacterial from viral meningitis on CSF analysis? — Bacterial: turbid CSF, neutrophil predominance (>100–1000+ cells), protein >100 mg/dL, glucose ratio <0.4, raised opening pressure. Viral: clear CSF, lymphocyte predominance (though early viral may be neutrophilic), normal or mildly raised protein, normal glucose ratio (about 0.6), normal or mildly raised pressure.",
+   "What are the key indications for performing a CT head before lumbar puncture in suspected meningitis? — Indications suggesting a mass lesion or obstructive hydrocephalus that could herniate: papilloedema, focal neurological deficits (other than cranial nerve palsy), new-onset seizures with focal features, altered consciousness (GCS ≤10), and immunocompromise. In low-resource settings where CT is unavailable, clinical judgement and empiric treatment take priority.",
+   "Describe the CSF findings in tuberculous meningitis and how they differ from bacterial meningitis. — TB meningitis: clear or slightly opalescent CSF, lymphocyte-predominant pleocytosis (usually 10–500 cells), very high protein (100–500 mg/dL), low glucose (ratio <0.4), and a cobweb or pellicle film that forms if the CSF is left standing for 12–24 hours. Bacterial meningitis shows neutrophil predominance and is more acutely turbid.",
+   "Why is dexamethasone given in bacterial meningitis but generally avoided in TB meningitis? — In bacterial (especially pneumococcal) meningitis, dexamethasone reduces the inflammatory response to bacterial cell-wall lysis triggered by antibiotics, decreasing cerebral oedema and hearing loss. In TB meningitis, steroids are actually part of standard treatment (to reduce basal exudate and hydrocephalus), so the statement 'avoided' is nuanced — the exam point is that dexamethasone's role differs: adjunctive in bacterial, and a core treatment drug in TB meningitis.",
+   "A HIV-positive adult presents with subacute headache, weight loss and cranial nerve palsy. How would you investigate for cryptococcal meningitis? — Lumbar puncture with: India ink stain (shows narrow-based budding encapsulated yeast), cryptococcal antigen (CrAg) lateral-flow assay on CSF (highly sensitive and specific), and CSF fungal culture. Serum CrAg is also useful. Opening pressure is often markedly elevated (>25 cm H₂O)."
+  ],
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }

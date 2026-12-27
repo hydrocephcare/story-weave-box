@@ -460,5 +460,432 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "In a busy East African ward you may see a tachycardic patient before any monitor is attached. A structured history and focused examination can often distinguish harmless sinus tachycardia from a dangerous arrhythmia or identify the underlying cause, saving costly investigations.",
+    "b": [
+     "**Onset and termination** – Ask: did the fast heartbeat start suddenly (like a light switch) or gradually (like a dimmer)? Abrupt onset and offset suggest a re-entrant supraventricular tachycardia (SVT); gradual onset and offset suggest sinus tachycardia driven by fever, pain, or hypovolaemia.",
+     "**Regularity** – Patient or relative: 'Is the pulse perfectly even, or does it skip and vary?' Irregularly irregular points to atrial fibrillation; regularly irregular may indicate Wenckebach (Mobitz type I) second-degree block.",
+     "**Triggers and relieving factors** – Caffeine, energy drinks, tobacco, illicit stimulants, β-agonist inhalers. Vagal manoeuvres (Valsalva, carotid sinus massage) that abruptly stop the tachycardia support a re-entrant SVT.",
+     "**Associated symptoms** – Chest pain (ischaemia or pericarditis), dyspnoea (heart failure, pulmonary oedema, pulmonary embolism), syncope (haemodynamic compromise), polyuria and thirst (hyperglycaemia, diabetic ketoacidosis), heat intolerance and weight loss (hyperthyroidism).",
+     "**Past cardiac history and medications** – Previous SVT episodes, rheumatic heart disease, congenital heart disease, digoxin use (toxicity can cause tachyarrhythmias), sympathomimetic decongestants.",
+     "**Examine the pulse** – Feel both radials simultaneously. Note rate, rhythm, volume, and character. A collapse (rapid dicrotic) pulse suggests aortic regurgitation; a pulsus paradoxus (fall in systolic pressure ≥10 mmHg during inspiration) suggests cardiac tamponade or severe asthma.",
+     "**Jugular venous pressure (JVP)** – Raise the head of the bed to 30–45°. Elevated JVP with prominent 'a' waves suggests tricuspid stenosis or pulmonary hypertension; cannon 'a' waves indicate AV dissociation (e.g., complete heart block with junctional escape).",
+     "**Auscultation** – Listen for added sounds: a gallop (S3 or S4) indicates ventricular dysfunction; a new murmur suggests valvular disease or papillary muscle dysfunction; a friction rub suggests pericarditis. Irregularly irregular rhythm with variable S1 intensity supports atrial fibrillation."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Investigations confirm the rhythm, identify the cause, and assess end-organ damage. In low-resource settings you must often rely on a 12-lead ECG, basic bloods, and clinical judgement before advanced imaging is available.",
+    "b": [
+     "**12-lead ECG** – The single most important test. Classify the rhythm as narrow or wide QRS, regular or irregular, and look for P waves, delta waves, QT prolongation, or pre-excitation patterns.",
+     "**Narrow QRS tachycardia** – QRS <120 ms. Could be sinus tachycardia, atrial fibrillation, atrial flutter, or AVRT/AVNRT. Look for flutter waves (sawtooth pattern in II, III, aVF), fibrillatory baseline, or retrograde P waves.",
+     "**Wide QRS tachycardia** – QRS ≥120 ms. Assume ventricular tachycardia (VT) until proven otherwise, especially with structural heart disease. Features favouring VT: AV dissociation, capture or fusion beats, extreme axis deviation, QRS >140 ms in precordial leads.",
+     "**Haemoglobin** – Full blood count. Hb <8 g/dL causes compensatory tachycardia; transfuse if symptomatic. In malaria-endemic areas, a thick film or RDT is essential alongside the FBC.",
+     "**Serum electrolytes and renal function** – Potassium <3.5 mmol/L or >5.5 mmol/L predisposes to arrhythmias. Raised creatinine and urea suggest dehydration or cardiorenal syndrome.",
+     "**Thyroid function tests** – Low TSH with high free T4 confirms thyrotoxicosis. In resource-limited settings, clinical suspicion (tremor, lid retraction, goitre) may precede lab confirmation.",
+     "**Blood glucose and ketones** – Rule out diabetic ketoacidosis (DKA) as a cause of tachycardia with Kussmaul breathing and abdominal pain.",
+     "**Chest X-ray** – Cardiomegaly, pulmonary oedema, or widened mediastinum. In infants with tachycardia and hepatomegaly, cardiomegaly on CXR suggests congenital heart disease or cardiomyopathy.",
+     "**Echocardiography** – When available, assess structural heart disease, ejection fraction, valvular lesions, pericardial effusion, and intracardiac shunts. In low-resource settings, a hand-held or referral-centre echo may be the only advanced imaging."
+    ],
+    "t": [
+     {
+      "a": "Test",
+      "b": "Question it answers and how to read the result"
+     },
+     {
+      "a": "12-lead ECG",
+      "b": "Classifies rhythm (narrow vs wide QRS, regular vs irregular). Narrow QRS + irregular = atrial fibrillation. Wide QRS + AV dissociation = VT. Delta wave + short PR = WPW pre-excitation."
+     },
+     {
+      "a": "Full blood count",
+      "b": "Anaemia (Hb <8 g/dL) causes compensatory tachycardia. Leucocytosis suggests infection or sepsis as the underlying driver."
+     },
+     {
+      "a": "Serum electrolytes (K⁺, Na⁺, Mg²⁺, Ca²⁺)",
+      "b": "Hypokalaemia (<3.5 mmol/L) and hypomagnesaemia (<0.7 mmol/L) increase arrhythmia risk. Hyperkalaemia (>5.5 mmol/L) can cause wide-complex rhythms."
+     },
+     {
+      "a": "Thyroid function (TSH, free T4)",
+      "b": "Suppressed TSH with elevated free T4 confirms thyrotoxicosis as the cause of sinus tachycardia and atrial fibrillation."
+     },
+     {
+      "a": "Blood glucose and urine ketones",
+      "b": "High glucose with ketones indicates DKA, which presents with tachycardia, Kussmaul breathing, and abdominal pain."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Cardiomegaly suggests structural heart disease or cardiomyopathy. Pulmonary oedema indicates heart failure. Widened mediastinum raises aortic dissection."
+     },
+     {
+      "a": "Echocardiography",
+      "b": "Assesses ejection fraction, valvular disease, pericardial effusion, and congenital lesions. Essential when heart failure or structural disease is suspected."
+     },
+     {
+      "a": "Troponin (if available)",
+      "b": "Elevated troponin indicates myocardial injury (ischaemia, myocarditis). In low-resource settings, clinical assessment of chest pain and ECG changes guide management when troponin is unavailable."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Once the rhythm is classified, severity is assessed by haemodynamic stability. The approach mirrors advanced guidelines but is adapted to what is available at the bedside.",
+    "b": [
+     "**Unstable tachycardia** – Hypotension (systolic <90 mmHg), altered mental status, signs of shock (cold, clammy extremities, weak pulses), chest pain, or pulmonary oedema. Requires immediate synchronised cardioversion if pulse is present; CPR if pulseless.",
+     "**Stable narrow-complex tachycardia** – Patient is alert, perfusing well. Try vagal manoeuvres (Valsalva, modified Valsalva).",
+     "**Stable wide-complex tachycardia** – Treat as VT until proven otherwise. Amiodone is the preferred antiarrhythmic in many guidelines. Procainamide is an alternative if amiodarone is unavailable.",
+     "**Sinus tachycardia** – Not a primary arrhythmia but a sign of underlying illness. Treat the cause: fluids for dehydration, antimalarials for malaria, blood transfusion for severe anaemia, antipyretics for fever.",
+     "**Atrial fibrillation with rapid ventricular response** – Assess rate control (β-blockers or digoxin) versus rhythm control. In low-resource settings, rate control with digoxin is often more practical, especially in heart failure.",
+     "**Paediatric tachycardia** – Normal resting heart rate varies by age: neonate 120–160 bpm, infant 100–160 bpm, toddler 90–140 bpm, school-age 70–110 bpm. Tachycardia thresholds are age-specific; always compare to age-adjusted norms.",
+     "**Severity scoring** – In adults, the Modified Early Warning Score (MEWS) incorporates heart rate: ≥101 bpm scores 1, ≥111 bpm scores 2. A rising MEWS triggers escalation of care."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions mimic tachycardia or are easily confused with it. Distinguishing them at the bedside or with simple tests prevents misdiagnosis and inappropriate treatment.",
+    "b": [
+     "**Sinus tachycardia vs inappropriate sinus tachycardia (IST)** – IST is a resting rate >100 bpm without an identifiable cause, often in young women. Sinus tachycardia has a clear trigger (fever, anaemia, anxiety). IST does not resolve with treatment of hypothetical triggers.",
+     "**Atrial flutter with variable block vs atrial fibrillation** – Both are irregularly irregular. Atrial flutter shows sawtooth F waves on ECG (best seen in II, III, aVF); atrial fibrillation shows a chaotic baseline with no organised atrial activity.",
+     "**Ventricular tachycardia vs supraventricular tachycardia with aberrant conduction** – Wide QRS tachycardia is VT until proven otherwise, especially with structural heart disease. AV dissociation, capture beats, and fusion beats confirm VT.",
+     "**Postural orthostatic tachycardia syndrome (POTS)** – Excessive heart rate increase (≥30 bpm) on standing without orthostatic hypotension. Common in young women; often misdiagnosed as anxiety. Confirmed by active stand test or head-up tilt table.",
+     "**Febrile non-haemolytic transfusion reaction vs sepsis** – Both cause fever and tachycardia after transfusion. Sepsis shows hypotension, positive blood cultures, and a clear source; febrile reactions are self-limiting.",
+     "**Thyrotoxic crisis (thyroid storm)** – Severe tachycardia, fever, agitation, and gastrointestinal symptoms in a patient with known or undiagnosed hyperthyroidism. A medical emergency with high mortality if untreated."
+    ],
+    "t": [
+     {
+      "a": "Condition",
+      "b": "What points to it and how to separate it from tachycardia mimics"
+     },
+     {
+      "a": "Inappropriate sinus tachycardia (IST)",
+      "b": "Resting rate >100 bpm without a clear cause, often in young women. No trigger identified. Separate from sinus tachycardia by absence of fever, anaemia, or other identifiable stimulus."
+     },
+     {
+      "a": "Atrial flutter with variable block",
+      "b": "Irregularly irregular rhythm, but ECG shows sawtooth F waves (rate ~300 bpm) in inferior leads. Atrial fibrillation has no organised atrial activity."
+     },
+     {
+      "a": "Ventricular tachycardia (VT)",
+      "b": "Wide QRS (≥120 ms), AV dissociation, capture or fusion beats. Most wide-complex tachycardias in patients with structural heart disease are VT, not SVT with aberrancy."
+     },
+     {
+      "a": "Postural orthostatic tachycardia syndrome (POTS)",
+      "b": "Heart rate rises ≥30 bpm on standing without a drop in blood pressure. Common in young women. Confirmed by active stand test; separate from anxiety by absence of orthostatic hypotension."
+     },
+     {
+      "a": "Thyrotoxic crisis (thyroid storm)",
+      "b": "Severe tachycardia (>140 bpm), fever, agitation, nausea, vomiting, and precipitating event (infection, surgery). High mortality. Separate from simple sinus tachycardia by severity and systemic features."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: first check if the person is unwell from the fast heartbeat, then treat the cause, not just the rate. Medical framing: assess airway, breathing, circulation and level of consciousness; identify stable versus unstable tachycardia using signs such as low blood pressure, altered consciousness, chest pain or heart failure; treat reversible causes before rate control.",
+    "b": [
+     "Check airway, breathing, circulation and consciousness; attach ECG and pulse oximeter; measure blood pressure and temperature.",
+     "If unstable (low blood pressure, altered consciousness, chest pain, heart failure), prepare for urgent cardioversion after expert help is called.",
+     "If stable, look for and treat causes: fever, dehydration, bleeding, anaemia, sepsis, thyrotoxicosis, drugs or withdrawal.",
+     "Sinus tachycardia usually needs no anti-arrhythmic drug; treat the underlying trigger.",
+     "Narrow-complex regular tachycardia: vagal manoeuvres first, then adenosine if available and appropriate.",
+     "Wide-complex tachycardia: treat as ventricular tachycardia until proven otherwise; seek urgent expert help.",
+     "Monitor heart rate, rhythm, blood pressure, urine output and consciousness; escalate if the patient worsens or the rhythm does not respond."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: medicines that slow the heart can also lower blood pressure or worsen breathing, so watch closely and stop or change treatment if problems appear. Medical framing: list key adverse effects and interactions of drugs used in tachycardia and the correct response to each.",
+    "b": [
+     "Beta-blockers: may cause wheeze, fatigue, low blood pressure or slow heart rate; avoid in acute asthma and decompensated heart failure; stop and review if wheeze or severe bradycardia develops.",
+     "Adenosine: may cause brief flushing, chest tightness or heart block; stop the infusion if symptoms persist beyond the expected short effect.",
+     "Calcium-channel blockers used for rate control: may cause low blood pressure, ankle swelling or constipation; avoid in heart failure with reduced ejection fraction; monitor blood pressure.",
+     "Digoxin: toxicity causes nausea, visual changes, confusion and arrhythmias; check levels and electrolytes, stop the drug and seek expert advice if toxicity is suspected.",
+     "Amiodarone: may cause thyroid, liver or lung problems and interacts with many medicines; use only with expert supervision and monitor organ function.",
+     "Avoid giving rate-slowing drugs to someone whose tachycardia is compensating for bleeding, sepsis or severe anaemia without treating the cause first."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: a very fast heart can stop filling properly, lower blood pressure, cause chest pain or lead to cardiac arrest; get help early if the person looks sick. Medical framing: complications arise from reduced coronary perfusion, shortened diastole and haemodynamic compromise; escalation is based on clinical instability and rhythm type.",
+    "b": [
+     "Reduced cardiac output causing low blood pressure, shock, pulmonary oedema or cardiogenic shock.",
+     "Chest pain or myocardial ischaemia from increased oxygen demand and reduced diastolic filling time.",
+     "Cardiac arrest from ventricular tachycardia degenerating into ventricular fibrillation.",
+     "Stroke or systemic embolism if atrial fibrillation with rapid ventricular response is present and anticoagulation status is unknown.",
+     "Escalate immediately for any unstable tachycardia, wide-complex tachycardia, failure of first-line treatment, or diagnostic uncertainty.",
+     "Request senior or critical-care review before cardioversion or when structural heart disease, heart failure or pregnancy is present."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses and substances can make tachycardia look worse, hide its cause, or change which medicines are safe. Medical framing: comorbidities and exposures alter presentation, investigation results and treatment choices.",
+    "b": [
+     "HIV: consider opportunistic infections, myocarditis, pericardial effusion and drug interactions with antiretrovirals.",
+     "TB: fever, anaemia and dehydration from chronic infection can drive sinus tachycardia; check for pericardial disease.",
+     "Malnutrition: electrolyte disturbances and reduced cardiac reserve increase arrhythmia risk and drug sensitivity.",
+     "Pregnancy: physiological sinus tachycardia is common; avoid drugs harmful to the fetus and involve obstetric care early.",
+     "Diabetes: dehydration from hyperglycaemia and silent ischaemia may mask symptoms; check glucose and ketones.",
+     "Alcohol and stimulants: withdrawal or intoxication causes tachycardia; assess recent use and manage withdrawal safely.",
+     "Herbal remedies: some contain stimulants or interact with cardiac medicines; ask specifically about them.",
+     "Kidney or liver failure: altered drug clearance raises toxicity risk; adjust choice and monitoring of rate-control drugs.",
+     "Age extremes: infants and older adults may show few symptoms; normal heart rate varies by age, so compare with age-appropriate ranges."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: children, pregnant women, older people and people with HIV need different checks and safer medicines because their bodies respond differently. Medical framing: tailor assessment, thresholds and treatment to physiology, comorbidity and resource availability.",
+    "b": [
+     "Children: use age-normal heart-rate ranges; common causes are fever, dehydration and anaemia; look for signs of shock such as poor perfusion and lethargy.",
+     "Pregnancy: physiological tachycardia is common; treat anaemia and infection early; avoid medications with known fetal risk unless clearly indicated.",
+     "Elderly: atrial fibrillation and medication effects are more common; symptoms may be subtle; start monitoring early and avoid excessive rate slowing.",
+     "People with HIV: assess for opportunistic infection, myocarditis and antiretroviral interactions; maintain continuity of antiretroviral therapy where possible.",
+     "Low-resource settings: rely on history, examination, ECG and basic laboratory tests; use oral rehydration and available antibiotics; arrange early transfer when advanced care is needed."
+    ]
+   }
+  ],
+  "facts": [
+   "Normal resting heart rate in adults: 60–100 bpm; tachycardia is sustained rate above 100 bpm at rest",
+   "Fever raises sinus rate by approximately 10 bpm per 1 °C above 38 °C",
+   "Synchronized cardioversion 50–100 J (biphasic) for unstable SVT or atrial fibrillation with haemodynamic compromise",
+   "Defibrillation at 200 J biphasic for pulseless ventricular tachycardia or ventricular fibrillation",
+   "Vagal manoeuvres (Valsalva, modified Valsalva, carotid sinus massage) are first-line before drugs in stable SVT",
+   "Paediatric tachycardia thresholds: above 180 bpm in infants, above 160 bpm in children aged 1–2 years at rest",
+   "Dehydration assessment: sunken fontanelle, weak pulses and tachycardia together indicate approximately 9–10 % dehydration (some/severe)",
+   "Serum calcium below 7.5 mg/dL in acute pancreatitis is a Ranson criterion predicting severe disease and mortality"
+  ],
+  "mnemonics": [
+   {
+    "n": "Ranson's Criteria (for acute pancreatitis severity)",
+    "t": "On admission: Age >55, WCC >16 000, glucose >10 mmol/L, LDH >350 IU/L, AST >250 IU/L. Within 48 h: haematocrit fall >10 %, calcium <2 mmol/L, PaO₂ <60 mmHg, base deficit >5 mEq/L, fluid sequestration >6 L. Three or more predict severe pancreatitis."
+   },
+   {
+    "n": "PEA and VT — shockable vs non-shockable rhythms in cardiac a",
+    "t": "Shockable rhythms: VF and pulseless VT (defibrillate immediately). Non-shockable: PEA and asystole (CPR and adrenaline only, no shock). This guides immediate action during resuscitation."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 3-month-old infant presents with poor feeding, tachycardia, gallop rhythm, hepatomegaly and cardiomegaly on chest X-ray. What is the most likely diagnosis?",
+    "a": "Congestive cardiac failure, most likely from a large ventricular septal defect (VSD) or other left-to-right shunt. The VSD becomes haemodynamically significant at 6–8 weeks when pulmonary vascular resistance falls, leading to pulmonary overcirculation, left heart volume overload and heart failure. Cardiomegaly, gallop rhythm, hepatomegaly and tachycardia are cardinal signs.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "An alert infant with 2 days of diarrhoea has a depressed fontanelle, tachycardia, sunken eyes and loss of skin elasticity. What is the approximate percentage of dehydration?",
+    "a": "Approximately 9–10 % dehydration (classified as 'some' or 'moderate-to-severe' dehydration). WHO Plan B/C applies. The combination of depressed fontanelle, tachycardia and poor skin turgor indicates significant volume loss. In infants, even 5 % dehydration can cause tachycardia because of their smaller circulating volume.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 13-month-old infant with non-bloody diarrhoea for 3 days has lethargy, tachycardia, weak radial pulse, sunken eyes and Kussmaul breathing. What is the best immediate management?",
+    "a": "Immediate IV fluid resuscitation with Ringer's lactate (or normal saline) as a bolus. The Kussmaul breathing indicates concurrent metabolic acidosis from bicarbonate loss in stool and lactic acidosis from hypoperfusion. This child has severe dehydration with shock (WHO Plan C). Rapid IV access and bolus fluid are life-saving before any other investigation.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 2-year-old child with very high fever has an ECG showing regular narrow-complex tachycardia. What is the most likely rhythm?",
+    "a": "Supraventricular tachycardia (SVT). In young children, SVT is the most common pathological tachycardia and typically presents at rates of 200–300 bpm with a regular, narrow QRS complex. Fever may precipitate or worsen SVT, but the ECG pattern of a regular narrow-complex tachycardia at this rate distinguishes it from simple sinus tachycardia, which rarely exceeds 180–200 bpm even with high fever.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 62-year-old COPD patient needs intra-operative bronchodilation. Which drug combination provides optimal bronchodilation without significant tachycardia?",
+    "a": "Ipratropium (short-acting anticholinergic/antimuscarinic) combined with a selective β₂-agonist such as salbutamol. Ipratropium blocks muscarinic M₃ receptors on airway smooth muscle causing bronchodilation without the β₁-mediated tachycardia of non-selective β-agonists. The combination gives additive bronchodilation through different receptor pathways while minimising cardiac side effects.",
+    "past": true
+   },
+   {
+    "q": "A 22-year-old woman undergoing thyroidectomy develops sudden tachycardia, hypertension and a drop in end-tidal CO₂. What complication should be suspected first?",
+    "a": "Thyroid storm (thyrotoxic crisis) or catecholamine release from handling the thyroid gland. In a patient with undiagnosed or poorly controlled hyperthyroidism, surgical manipulation can trigger massive thyroid hormone release, causing tachycardia, hypertension and hypermetabolism. The drop in end-tidal CO₂ may reflect increased minute ventilation from the hypermetabolic state or early cardiovascular instability.",
+    "past": true
+   },
+   {
+    "q": "A 27-year-old man presents with tremor, sweating, tachycardia and dilated pupils after abruptly stopping his daily benzodiazepine. What is the most appropriate acute management?",
+    "a": "Restart a long-acting benzodiazepine (e.g. diazepam) and initiate a gradual tapering schedule. Benzodiazepine withdrawal causes GABA-A receptor unmasking with autonomic hyperactivity (tachycardia, sweating, tremor) and risk of seizures. Abrupt cessation must be avoided; a long-acting agent provides stable plasma levels and smoother withdrawal compared to short-acting agents.",
+    "past": true
+   },
+   {
+    "q": "A 54-year-old man with gallstone pancreatitis develops tachycardia, hypotension, haematocrit rise and serum calcium of 7.2 mg/dL within 24 hours. Which early complication is most likely?",
+    "a": "Severe (necrotising) acute pancreatitis with third-space fluid loss and systemic inflammatory response. The falling calcium results from saponification (calcium binding to free fatty acids from fat necrosis). Haemoconcentration (rising haematocrit) reflects massive fluid sequestration behind the peritoneum and retroperitoneum. Both are Ranson criteria indicating severe disease requiring aggressive fluid resuscitation and ICU monitoring.",
+    "past": true
+   },
+   {
+    "q": "How do you differentiate sinus tachycardia from re-entrant SVT at the bedside when an ECG machine is not immediately available?",
+    "a": "Sinus tachycardia has a gradual onset and offset, rate rarely exceeds 150–180 bpm at rest, and the pulse is usually regular but varies slightly with respiration. Re-entrant SVT has abrupt onset and offset (patient may describe 'palpitations starting and stopping suddenly'), rate typically 150–250 bpm, and is perfectly regular. Vagal manoeuvres that terminate SVT have no effect on sinus tachycardia.",
+    "hot": true
+   },
+   {
+    "q": "Why is adenosine contraindicated or used with extreme caution in patients on dipyridamole or with known bronchospasm?",
+    "a": "Dipyridamole blocks cellular adenosine reuptake, potentiating adenosine's effect and risking prolonged asystole or severe bronchospasm. In patients with asthma or severe COPD, adenosine can trigger bronchoconstriction via mast cell degranulation and muscarinic receptor stimulation in the airways. In these situations, alternatives such as verapamil or synchronized cardioversion are preferred."
+   },
+   {
+    "q": "What ECG features distinguish ventricular tachycardia from supraventricular tachycardia with aberrant conduction, and why does this distinction matter?",
+    "a": "VT shows wide QRS (≥120 ms), AV dissociation (P waves independent of QRS), capture or fusion beats, and concordance across precordial leads. SVT with aberrancy typically has a rate-dependent bundle branch block pattern. The distinction matters because treating VT with verapamil or adenosine can cause haemodynamic collapse or cardiac arrest, whereas these drugs are safe and effective for SVT."
+   },
+   {
+    "q": "What are the modified Duke criteria used for in a tachycardic febrile patient, and how would you apply them?",
+    "a": "The modified Duke criteria diagnose infective endocarditis. Major criteria: positive blood cultures (typical organisms) and evidence of endocardial involvement on echocardiography (vegetation, abscess, new valvar regurgitation). Minor criteria: predisposition, fever ≥38 °C, vascular and immunological phenomena. In a tachycardic febrile patient with a murmur, obtaining 3 sets of blood cultures from separate sites and arranging echocardiography are the key investigative steps."
+   },
+   {
+    "q": "How does benzodiazepine withdrawal cause tachycardia, and what makes it dangerous compared to other withdrawal states?",
+    "a": "Chronic benzodiazepine use enhances GABA-A receptor-mediated inhibition. Abrupt cessation removes this inhibition, causing unopposed glutamatergic excitation and autonomic hyperactivity (tachycardia, hypertension, sweating). It is dangerous because it can progress to generalised tonic-clonic seizures and delirium tremens-like states with significant mortality if untreated, unlike alcohol withdrawal alone which is more predictable in timeline."
+   },
+   {
+    "q": "In a low-resource hospital without telemetry, how would you monitor a patient being treated for sustained tachycardia with IV amiodarone?",
+    "a": "Continuous ECG monitoring if available; otherwise serial 12-lead ECGs every 6 hours to check QTc interval (stop if QTc prolongs beyond 500 ms), daily blood pressure checks for hypotension, and clinical observation for bradycardia (<50 bpm). Also monitor for phlebitis at the IV site (amiodarone is a vesicant) and baseline/serial liver function tests if treatment extends beyond 24–48 hours."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 3-month-old infant has poor feeding, breathlessness during feeds, failure to thrive, chronic cough, tachycardia, gallop rhythm, hepatomegaly and cardiomegaly on chest radiograph. What is the most likely diagnosis?",
+    "o": [
+     "Severe pneumonia",
+     "Congenital heart disease with heart failure",
+     "Tuberculosis",
+     "Iron-deficiency anaemia"
+    ],
+    "a": 1,
+    "e": "The combination of feeding difficulty, failure to thrive, gallop rhythm, hepatomegaly and cardiomegaly indicates congenital heart disease complicated by heart failure.",
+    "past": true
+   },
+   {
+    "q": "An alert infant with two days of diarrhoea has a depressed fontanelle, tachycardia, sunken eyes and loss of skin elasticity. What is the approximate degree of dehydration?",
+    "o": [
+     "No dehydration",
+     "Some dehydration",
+     "Severe dehydration",
+     "Shock"
+    ],
+    "a": 1,
+    "e": "Two or more signs such as sunken eyes, depressed fontanelle, tachycardia and reduced skin elasticity indicate some dehydration.",
+    "past": true
+   },
+   {
+    "q": "A 13-month-old infant with non-bloody diarrhoea for three days is lethargic, tachycardic, has a weak radial pulse, sunken eyes, deep breathing and weighs 9 kg. What is the best immediate management?",
+    "o": [
+     "Oral rehydration solution only",
+     "Antibiotics immediately",
+     "Intravenous fluids immediately",
+     "Zinc supplementation only"
+    ],
+    "a": 2,
+    "e": "Lethargy, weak radial pulse and deep breathing indicate severe dehydration requiring immediate intravenous fluids.",
+    "past": true
+   },
+   {
+    "q": "A 2-year-old child with very high fever and tachycardia has a regular narrow-complex tachycardia on ECG. What is the most likely rhythm?",
+    "o": [
+     "Ventricular tachycardia",
+     "Supraventricular tachycardia",
+     "Sinus tachycardia",
+     "Atrial fibrillation"
+    ],
+    "a": 2,
+    "e": "Fever commonly causes sinus tachycardia, which is regular, narrow-complex and has visible P waves.",
+    "past": true
+   },
+   {
+    "q": "A 54-year-old man with gallstone pancreatitis develops tachycardia, hypotension, rising haematocrit and serum calcium of 7.2 mg/dL within 24 hours. Which early complication is most likely?",
+    "o": [
+     "Chronic pancreatitis",
+     "Pseudocyst",
+     "Pancreatic abscess",
+     "Severe acute pancreatitis"
+    ],
+    "a": 3,
+    "e": "Tachycardia, hypotension, haemoconcentration and hypocalcaemia within 24 hours indicate severe acute pancreatitis.",
+    "past": true
+   },
+   {
+    "q": "A 22-year-old woman undergoing thyroidectomy develops sudden tachycardia, hypertension and a fall in end-tidal carbon dioxide. Which complication should be suspected first?",
+    "o": [
+     "Venous air embolism",
+     "Thyroid storm",
+     "Anaphylaxis",
+     "Pneumothorax"
+    ],
+    "a": 0,
+    "e": "Sudden tachycardia, hypertension and falling end-tidal carbon dioxide during surgery suggest venous air embolism.",
+    "past": true
+   },
+   {
+    "q": "A patient develops tremor, sweating, tachycardia and dilated pupils after abruptly stopping daily benzodiazepines. What is the most appropriate acute management?",
+    "o": [
+     "Observe without treatment",
+     "Give high-dose haloperidol",
+     "Start propranolol alone",
+     "Restart a benzodiazepine and taper gradually"
+    ],
+    "a": 3,
+    "e": "Abrupt benzodiazepine withdrawal can cause seizures, so the patient should be restarted on a benzodiazepine and tapered under supervision.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28-year-old man arrives at the emergency department with palpitations for two hours. He feels light-headed but is alert. Blood pressure is 100/60 mmHg, heart rate is 190 beats per minute, respiratory rate is 22 breaths per minute and oxygen saturation is 96% on air. The ECG shows a regular narrow-complex tachycardia at 190 beats per minute with no visible P waves.",
+    "qs": [
+     {
+      "q": "What is the most likely rhythm?",
+      "a": "Regular narrow-complex tachycardia at 190 beats per minute without visible P waves is most consistent with supraventricular tachycardia."
+     },
+     {
+      "q": "What is the first treatment step if he remains haemodynamically stable?",
+      "a": "Perform vagal manoeuvres, such as asking the patient to blow into a syringe or carry out a Valsalva manoeuvre."
+     },
+     {
+      "q": "What should be done if vagal manoeuvres fail and he remains stable?",
+      "a": "Give adenosine by rapid intravenous push followed by a saline flush, with continuous ECG monitoring."
+     }
+    ]
+   },
+   {
+    "v": "A 65-year-old woman with hypertension collapses in the ward. She is unresponsive, pulseless and apnoeic. The monitor shows a wide-complex tachycardia at 200 beats per minute.",
+    "qs": [
+     {
+      "q": "What is the immediate management?",
+      "a": "Start cardiopulmonary resuscitation immediately and call for the resuscitation team; treat as cardiac arrest."
+     },
+     {
+      "q": "What is the priority treatment for this rhythm in cardiac arrest?",
+      "a": "Deliver an unsynchronised direct-current shock as soon as a defibrillator is available."
+     },
+     {
+      "q": "Why is adenosine not appropriate here?",
+      "a": "Adenosine is used for stable narrow-complex supraventricular tachycardia, not for pulseless wide-complex tachycardia."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming every tachycardia needs anti-arrhythmic drugs; first identify and treat the cause such as fever, dehydration, anaemia or sepsis.",
+   "Calling any fast regular narrow-complex rhythm supraventricular tachycardia without checking for visible P waves, which would indicate sinus tachycardia.",
+   "Using adenosine in an unstable patient with a wide-complex tachycardia instead of immediate cardioversion.",
+   "Forgetting that beta-blockers can precipitate bronchospasm in a patient with asthma or severe COPD.",
+   "Giving verapamil or diltiazem to a patient with wide-complex tachycardia of uncertain type, which can be dangerous if it is ventricular tachycardia.",
+   "Missing hypoglycaemia as a reversible cause of tachycardia and sweating, especially in a patient on insulin or sulfonylureas.",
+   "Overlooking thyroid storm in a febrile tachycardic patient with recent thyroid surgery or untreated hyperthyroidism.",
+   "Discharging a patient after the heart rate normalises without checking for anaemia, infection, thyrotoxicosis or medication side effects."
+  ],
+  "exam": [
+   "A 3-month-old infant presents with poor feeding, tachycardia, gallop rhythm, hepatomegaly and cardiomegaly on chest X-ray. What is the most likely diagnosis? — Congestive cardiac failure, most likely from a large ventricular septal defect (VSD) or other left-to-right shunt. The VSD becomes haemodynamically significant at 6–8 weeks when pulmonary vascular resistance falls, leading to pulmonary overcirculation, left heart volume overload and heart failure. Cardiomegaly, gallop rhythm, hepatomegaly and tachycardia are cardinal signs.",
+   "An alert infant with 2 days of diarrhoea has a depressed fontanelle, tachycardia, sunken eyes and loss of skin elasticity. What is the approximate percentage of dehydration? — Approximately 9–10 % dehydration (classified as 'some' or 'moderate-to-severe' dehydration). WHO Plan B/C applies. The combination of depressed fontanelle, tachycardia and poor skin turgor indicates significant volume loss. In infants, even 5 % dehydration can cause tachycardia because of their smaller circulating volume.",
+   "A 13-month-old infant with non-bloody diarrhoea for 3 days has lethargy, tachycardia, weak radial pulse, sunken eyes and Kussmaul breathing. What is the best immediate management? — Immediate IV fluid resuscitation with Ringer's lactate (or normal saline) as a bolus. The Kussmaul breathing indicates concurrent metabolic acidosis from bicarbonate loss in stool and lactic acidosis from hypoperfusion. This child has severe dehydration with shock (WHO Plan C). Rapid IV access and bolus fluid are life-saving before any other investigation.",
+   "A 2-year-old child with very high fever has an ECG showing regular narrow-complex tachycardia. What is the most likely rhythm? — Supraventricular tachycardia (SVT). In young children, SVT is the most common pathological tachycardia and typically presents at rates of 200–300 bpm with a regular, narrow QRS complex. Fever may precipitate or worsen SVT, but the ECG pattern of a regular narrow-complex tachycardia at this rate distinguishes it from simple sinus tachycardia, which rarely exceeds 180–200 bpm even with high fever.",
+   "A 62-year-old COPD patient needs intra-operative bronchodilation. Which drug combination provides optimal bronchodilation without significant tachycardia? — Ipratropium (short-acting anticholinergic/antimuscarinic) combined with a selective β₂-agonist such as salbutamol. Ipratropium blocks muscarinic M₃ receptors on airway smooth muscle causing bronchodilation without the β₁-mediated tachycardia of non-selective β-agonists. The combination gives additive bronchodilation through different receptor pathways while minimising cardiac side effects.",
+   "A 22-year-old woman undergoing thyroidectomy develops sudden tachycardia, hypertension and a drop in end-tidal CO₂. What complication should be suspected first? — Thyroid storm (thyrotoxic crisis) or catecholamine release from handling the thyroid gland. In a patient with undiagnosed or poorly controlled hyperthyroidism, surgical manipulation can trigger massive thyroid hormone release, causing tachycardia, hypertension and hypermetabolism. The drop in end-tidal CO₂ may reflect increased minute ventilation from the hypermetabolic state or early cardiovascular instability.",
+   "A 27-year-old man presents with tremor, sweating, tachycardia and dilated pupils after abruptly stopping his daily benzodiazepine. What is the most appropriate acute management? — Restart a long-acting benzodiazepine (e.g. diazepam) and initiate a gradual tapering schedule. Benzodiazepine withdrawal causes GABA-A receptor unmasking with autonomic hyperactivity (tachycardia, sweating, tremor) and risk of seizures. Abrupt cessation must be avoided; a long-acting agent provides stable plasma levels and smoother withdrawal compared to short-acting agents.",
+   "A 54-year-old man with gallstone pancreatitis develops tachycardia, hypotension, haematocrit rise and serum calcium of 7.2 mg/dL within 24 hours. Which early complication is most likely? — Severe (necrotising) acute pancreatitis with third-space fluid loss and systemic inflammatory response. The falling calcium results from saponification (calcium binding to free fatty acids from fat necrosis). Haemoconcentration (rising haematocrit) reflects massive fluid sequestration behind the peritoneum and retroperitoneum. Both are Ranson criteria indicating severe disease requiring aggressive fluid resuscitation and ICU monitoring.",
+   "How do you differentiate sinus tachycardia from re-entrant SVT at the bedside when an ECG machine is not immediately available? — Sinus tachycardia has a gradual onset and offset, rate rarely exceeds 150–180 bpm at rest, and the pulse is usually regular but varies slightly with respiration. Re-entrant SVT has abrupt onset and offset (patient may describe 'palpitations starting and stopping suddenly'), rate typically 150–250 bpm, and is perfectly regular. Vagal manoeuvres that terminate SVT have no effect on sinus tachycardia.",
+   "Why is adenosine contraindicated or used with extreme caution in patients on dipyridamole or with known bronchospasm? — Dipyridamole blocks cellular adenosine reuptake, potentiating adenosine's effect and risking prolonged asystole or severe bronchospasm. In patients with asthma or severe COPD, adenosine can trigger bronchoconstriction via mast cell degranulation and muscarinic receptor stimulation in the airways. In these situations, alternatives such as verapamil or synchronized cardioversion are preferred.",
+   "What ECG features distinguish ventricular tachycardia from supraventricular tachycardia with aberrant conduction, and why does this distinction matter? — VT shows wide QRS (≥120 ms), AV dissociation (P waves independent of QRS), capture or fusion beats, and concordance across precordial leads. SVT with aberrancy typically has a rate-dependent bundle branch block pattern. The distinction matters because treating VT with verapamil or adenosine can cause haemodynamic collapse or cardiac arrest, whereas these drugs are safe and effective for SVT.",
+   "What are the modified Duke criteria used for in a tachycardic febrile patient, and how would you apply them? — The modified Duke criteria diagnose infective endocarditis. Major criteria: positive blood cultures (typical organisms) and evidence of endocardial involvement on echocardiography (vegetation, abscess, new valvar regurgitation). Minor criteria: predisposition, fever ≥38 °C, vascular and immunological phenomena. In a tachycardic febrile patient with a murmur, obtaining 3 sets of blood cultures from separate sites and arranging echocardiography are the key investigative steps.",
+   "How does benzodiazepine withdrawal cause tachycardia, and what makes it dangerous compared to other withdrawal states? — Chronic benzodiazepine use enhances GABA-A receptor-mediated inhibition. Abrupt cessation removes this inhibition, causing unopposed glutamatergic excitation and autonomic hyperactivity (tachycardia, hypertension, sweating). It is dangerous because it can progress to generalised tonic-clonic seizures and delirium tremens-like states with significant mortality if untreated, unlike alcohol withdrawal alone which is more predictable in timeline.",
+   "In a low-resource hospital without telemetry, how would you monitor a patient being treated for sustained tachycardia with IV amiodarone? — Continuous ECG monitoring if available; otherwise serial 12-lead ECGs every 6 hours to check QTc interval (stop if QTc prolongs beyond 500 ms), daily blood pressure checks for hypotension, and clinical observation for bradycardia (<50 bpm). Also monitor for phlebitis at the IV site (amiodarone is a vesicant) and baseline/serial liver function tests if treatment extends beyond 24–48 hours."
+  ],
+  "model": "nvidia/qwen/qwen4-35b-a3b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }
