@@ -65,7 +65,6 @@ const FlashcardStudy = lazy(() => import("./pages/FlashcardStudy"));
 const GeneratedFlashcardStudy = lazy(() => import("./pages/GeneratedFlashcardStudy"));
 const Exams = lazy(() => import("./pages/Exams"));
 const ExamStart = lazy(() => import("./pages/ExamStart"));
-const ExamChallenge = lazy(() => import("./pages/ExamChallenge"));
 const McqSet = lazy(() => import("./pages/McqSet"));
 const McqHub = lazy(() => import("./pages/McqHub"));
 const AdminEditor = lazy(() => import("./pages/AdminEditor"));
@@ -90,7 +89,6 @@ const AdminTools = lazy(() => import("./pages/AdminTools"));
 const AdminContentHealth = lazy(() => import("./pages/AdminContentHealth"));
 const AdminPolish = lazy(() => import("./pages/AdminPolish"));
 const Imed = lazy(() => import("./pages/Imed"));
-const SemesterOneExamHub = lazy(() => import("./pages/SemesterOneExamHub"));
 const MyWeek = lazy(() => import("./pages/MyWeek"));
 const AdminDuplicates = lazy(() => import("./pages/AdminDuplicates"));
 const AdminThinTopics = lazy(() => import("./pages/AdminThinTopics"));
@@ -279,7 +277,7 @@ const AnimatedRoutes = () => {
             <Route path="/supplementary-revision" element={<Navigate to="/revision-planner" replace />} />
             <Route path="/revision-index" element={<Navigate to="/revision-planner" replace />} />
             <Route path="/imed" element={<RailLayout><Imed /></RailLayout>} />
-            <Route path="/year-4/semester-one-exam-hub" element={<RailLayout><SemesterOneExamHub /></RailLayout>} />
+            <Route path="/year-4/semester-one-exam-hub" element={<Navigate to="/exam-revision" replace />} />
             <Route path="/my-week" element={<SignedInRoute><MyWeek /></SignedInRoute>} />
             <Route path="/revise" element={<SignedInRoute><SmartRevision /></SignedInRoute>} />
             <Route path="/dashboard" element={<SignedInRoute><Dashboard /></SignedInRoute>} />
@@ -346,7 +344,7 @@ const AnimatedRoutes = () => {
             <Route path="/mcqs/:id/question/:questionNumber" element={<SignedInRoute><McqSet /></SignedInRoute>} />
             <Route path="/mcqs/:id" element={<SignedInRoute><McqSet /></SignedInRoute>} />
             <Route path="/exams" element={<SignedInRoute><RailLayout><Exams /></RailLayout></SignedInRoute>} />
-            <Route path="/exam-challenge" element={<SignedInRoute><RailLayout><ExamChallenge /></RailLayout></SignedInRoute>} />
+            <Route path="/exam-challenge" element={<Navigate to="/friend-zone" replace />} />
             <Route path="/exams/:id" element={<SignedInRoute><ExamLinkRedirect /></SignedInRoute>} />
             <Route path="/exams/:id/start" element={<SignedInRoute><ExamStart /></SignedInRoute>} />
             <Route path="/contests" element={<RailLayout><Contests /></RailLayout>} />

@@ -119,7 +119,7 @@ export default function Exams() {
         lead="A new exam for each unit every week, plus unit exams and past papers. You get a score, then every answer explained."
         search={{ value: q, onChange: setQ, placeholder: "Search a unit, for example pathology" }}
         tabs={mine ? undefined : [{ value: null, label: "All years", count: pool.length || undefined }, ...YEARS.map((y) => ({ value: y, label: `Year ${y}`, count: yearCounts[y] || undefined }))]} tab={year} onTab={setYear}
-        aside={<Link to="/exam-challenge" className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">Challenge a friend</Link>}
+        aside={<Link to="/friend-zone" className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">Challenge a friend</Link>}
       />
       <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
         {loading ? (

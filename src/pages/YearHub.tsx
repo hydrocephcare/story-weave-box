@@ -231,7 +231,7 @@ export default function YearHub() {
           </div>
           <ul className="border-t border-white/10 bg-white/5 px-6 py-4 sm:px-7 md:border-l md:border-t-0 md:py-6">
             {[
-              ...(parsedYear === 4 ? [{ label: "Internal Medicine and Psychiatry hub", to: "/year-4/semester-one-exam-hub" }, { label: "Internal medicine, system by system", to: "/imed" }] : []),
+              ...(parsedYear === 4 ? [{ label: "Internal medicine, system by system", to: "/imed" }] : []),
               ...(parsedYear === 3 ? YEAR3_PRIORITY.map((x) => ({ label: x.title, to: x.to })) : []),
               ...(hasAponeurosis ? [{ label: "Aponeurosis image spot bank", to: `/blog?year=${inYear}&unit=${encodeURIComponent(`${yearLabel}: Aponeurosis - Anatomy`)}` }] : []),
               { label: "Revise by CAT", to: `/exam-revision?year=${parsedYear}` },

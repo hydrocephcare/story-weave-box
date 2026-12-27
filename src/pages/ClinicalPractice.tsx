@@ -1,6 +1,7 @@
+import ClinicalBand from "@/components/clinical/ClinicalBand";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowRight, Gauge, Layers, Workflow } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ALL_CASES } from "@/clinical";
 import { REASON_DRILLS } from "@/clinical/reasoning";
 import { recordDrill, useClinicalProgress } from "@/clinical/progress";
@@ -141,15 +142,10 @@ export default function ClinicalPractice() {
   const reason = pathname.endsWith("/reason");
   const cards = pathname.endsWith("/cards");
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-3xl px-4 py-7 sm:px-5 sm:py-10">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><Link to="/clinical" className="hover:underline">Clinical simulator</Link> › {cards ? "Recall cards" : reason ? "Reverse reasoning" : "Consultant interrogation"}</p>
-          <h1 className="mt-1 flex items-center gap-2 font-serif text-2xl font-bold text-foreground sm:text-3xl">{cards ? <Layers className="h-6 w-6 text-primary" /> : reason ? <Workflow className="h-6 w-6 text-primary" /> : <Gauge className="h-6 w-6 text-primary" />} {cards ? "If you see THIS → think THESE" : reason ? "From finding to diagnosis — backwards" : "Rapid-fire with the consultant"}</h1>
-          <p className="mt-2 text-sm text-muted-foreground">{cards ? "Pattern recognition cards from every case. Say the answer first, then reveal it." : reason ? "Start from a clinical finding and work out the mechanism, the system, the diseases, and the question, examination and test that separates them." : "Questions from every case, mixed together. Use hints, think out loud — what you get wrong comes back sooner."}</p>
-        </div>
-      </section>
-      <div className="mx-auto max-w-3xl space-y-4 px-4 py-6 sm:px-5">{cards ? <CardsMode /> : reason ? <ReasonMode /> : <ConsultantMode />}</div>
+    <div>
+      <ClinicalBand here={pathname.replace(/\/$/, "")} title={cards ? "Recall cards" : reason ? "From finding to diagnosis" : "Rapid-fire with the consultant"}
+        lead={cards ? "See the clue, say what it means, then turn the card." : reason ? "Start from one clinical finding and work out the mechanism, the diseases and the test that separates them." : "Questions from every case, mixed together. What you get wrong comes back sooner."} />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8"><div className="max-w-3xl space-y-4">{cards ? <CardsMode /> : reason ? <ReasonMode /> : <ConsultantMode />}</div></div>
     </div>
   );
 }

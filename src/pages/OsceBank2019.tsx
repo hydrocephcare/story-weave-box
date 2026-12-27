@@ -1,6 +1,6 @@
+import ClinicalBand from "@/components/clinical/ClinicalBand";
 import { useMemo, useState } from "react";
 import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
 import DATA from "@/data/osce2019.json";
 
 type Q = { q: string; m?: number; a: string[] };
@@ -24,24 +24,17 @@ export default function OsceBank2019() {
         <meta name="description" content={`${ALL.length} Internal Medicine OSCE stations and emergency vivas (gastroenterology, pulmonology, rheumatology, cardiology, ECGs) with the clinical pictures, X-rays and model answers.`} />
         <link rel="canonical" href="https://www.ompathstudy.com/clinical/osce-2019" />
       </Helmet>
-      <header className="topic-hero relative isolate overflow-hidden border-b border-border/60">
-        <div className="mx-auto max-w-3xl px-5 pb-10 pt-8 sm:px-6">
-          <nav className="text-xs font-semibold text-muted-foreground"><Link to="/clinical/osce" className="hover:text-primary">OSCE</Link> / Internal Medicine 2019</nav>
-          <p className="mt-6 text-[11px] font-bold uppercase tracking-[0.16em] text-primary">MBChB · Internal Medicine</p>
-          <h1 className="mt-2 font-serif text-4xl font-bold leading-[1.08] sm:text-6xl">Internal Medicine OSCEs 2019</h1>
-          <p className="mt-3 text-lg leading-relaxed text-foreground/85">{ALL.length} stations and {total} questions with the clinical pictures, X-rays and ECGs. Look, answer in your head, then reveal the model answer.</p>
-          <div className="mt-5 flex flex-wrap gap-2">
-            {["all", ...GROUPS].map((g) => <button key={g} type="button" onClick={() => setGroup(g)} aria-pressed={group === g} className={`${pill} ${group === g ? "border-primary bg-primary text-primary-foreground" : "border-border bg-background/80 hover:text-primary"}`}>{g === "all" ? "All" : g}</button>)}
-          </div>
-          <p className="mt-4 text-sm font-bold"><button type="button" onClick={() => setOpen(new Set(shown.flatMap((s) => s.qs.map((_, i) => `${s.id}-${i}`))))} className="text-primary hover:underline">Show all answers</button><button type="button" onClick={() => setOpen(new Set())} className="ml-4 text-muted-foreground hover:underline">Hide all</button><Link to="/clinical/osce-stations" className="ml-4 text-muted-foreground hover:underline">Photo stations pack</Link></p>
-        </div>
-      </header>
-      <main className="mx-auto max-w-3xl px-5 pb-24 sm:px-6">
+      <ClinicalBand here="/clinical/osce-2019" title="Internal Medicine OSCEs 2019" lead={`${ALL.length} stations and ${total} questions with the clinical pictures, X-rays and ECGs. Answer in your head, then open the model answer.`} />
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-5 pt-6">
+        {["all", ...GROUPS].map((g) => <button key={g} type="button" onClick={() => setGroup(g)} aria-pressed={group === g} className={`${pill} ${group === g ? "border-primary bg-primary text-primary-foreground" : "border-border hover:text-primary"}`}>{g === "all" ? "All" : g}</button>)}
+        <span className="flex gap-4 text-sm font-bold sm:ml-auto"><button type="button" onClick={() => setOpen(new Set(shown.flatMap((s) => s.qs.map((_, i) => `${s.id}-${i}`))))} className="text-primary hover:underline">Show all answers</button><button type="button" onClick={() => setOpen(new Set())} className="text-muted-foreground hover:underline">Hide all</button></span>
+      </div>
+      <main className="mx-auto max-w-6xl px-5 pb-16 [&>section]:max-w-3xl">
         {shown.map((s, n) => (
-          <section key={s.id} id={s.id} className="mt-14 scroll-mt-20 border-t border-border pt-8">
+          <section key={s.id} id={s.id} className="mt-10 scroll-mt-20 border-t border-border pt-8">
             {(n === 0 || (s.figs.length > 0 && !shown[n - 1].figs.length)) && <h2 className="mb-6 font-serif text-2xl font-bold text-primary">{s.figs.length ? "Picture questions" : "Written questions"}</h2>}
-            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{s.g} · Station {ALL.indexOf(s) + 1}</p>
-            <h2 className="font-serif text-3xl font-bold">{s.title}</h2>
+            <p className="text-sm font-semibold text-primary">{s.g}, station {ALL.indexOf(s) + 1}</p>
+            <h2 className="font-serif text-2xl font-bold">{s.title}</h2>
             <p className="text-sm font-semibold text-muted-foreground">{s.tag}</p>
             <p className="mt-4 rounded-r-lg border-l-4 border-primary bg-muted/60 p-4 text-[16.5px] italic leading-relaxed text-foreground">{s.case}</p>
             {s.figs.length > 0 && (

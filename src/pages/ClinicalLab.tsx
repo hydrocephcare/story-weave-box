@@ -1,6 +1,7 @@
+import ClinicalBand from "@/components/clinical/ClinicalBand";
 import { Suspense, lazy, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { BookX, Calculator, ClipboardCheck, FlaskConical, HelpCircle, Layers, MessageCircleQuestion, Pill, ScanLine, ShieldAlert, Timer, type LucideIcon } from "lucide-react";
+import { BookX, Calculator, ClipboardCheck, FlaskConical, HelpCircle, Layers, MessageCircleQuestion, Pill, ScanLine, ShieldAlert, Timer } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 
 const lz = <K extends string>(loader: () => Promise<Record<K, React.ComponentType>>, name: K) => lazy(() => loader().then((m) => ({ default: m[name] })));
@@ -55,15 +56,9 @@ export default function ClinicalLab() {
   else if (lab === "counsel") view = id ? <CounselRunner /> : <CounselList />;
 
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className={`mx-auto px-4 py-7 sm:px-5 sm:py-10 ${meta.wide ? "max-w-5xl" : "max-w-3xl"}`}>
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><Link to="/clinical" className="hover:underline">Clinical simulator</Link> › {meta.title}</p>
-          <h1 className="mt-1 flex items-center gap-2 font-serif text-2xl font-bold leading-tight text-foreground sm:text-3xl"><Icon className="h-6 w-6 shrink-0 text-primary" /> <span className="min-w-0">{meta.h1}</span></h1>
-          <p className="mt-2 text-sm text-muted-foreground">{meta.blurb}</p>
-        </div>
-      </section>
-      <div className={`mx-auto px-4 py-6 sm:px-5 ${meta.wide ? "max-w-5xl" : "max-w-3xl"}`}>
+    <div>
+      <ClinicalBand here={pathname.replace(/\/$/, "")} title={meta.title} lead={meta.blurb.replace(/\s+—\s+/g, ", ")} />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
         <Suspense fallback={<div className="flex items-center gap-2 py-10 text-sm text-muted-foreground"><FlaskConical className="h-4 w-4 animate-pulse" /> Loading…</div>}>
           <div key={pathname}>{view}</div>
         </Suspense>

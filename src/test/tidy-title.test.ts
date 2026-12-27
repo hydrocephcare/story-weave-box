@@ -9,6 +9,10 @@ describe("titles students gave their files", () => {
     expect(tidyTitle("paed cat21 (1)")).toBe("Paediatrics CAT 2021");
     expect(tidyTitle("PAEDIATRICS")).toBe("Paediatrics");
     expect(tidyTitle("PIIDS (1)")).toBe("PIIDS");
+    expect(tidyTitle("hemat paeds")).toBe("Haematology Paediatrics");
+    expect(tidyTitle("HEMATOLOGY EOY 2025")).toBe("Hematology end of year 2025");
+    expect(tidyTitle("PAEDS END YEAR 2019 + END SEM 2023")).toBe("Paediatrics end of year 2019 + end of semester 2023");
+    expect(tidyTitle("Paeds 5 Kudra")).toBe("Paediatrics 5 Kudra");
   });
   it("leaves a proper title alone and never cuts one", () => {
     const t = "MKU Paediatrics and Child Health End of semester exam 2024 · 90 MCQs";

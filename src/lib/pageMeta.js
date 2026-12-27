@@ -30,7 +30,6 @@ export const PAGE_META = {
   "/games": page("Medical Quiz Games, New Every Day | Ompath Study", "Daily medical quiz games: image spot, true or false, case showdowns and more. Play alone or challenge a friend."),
   "/revision-pack": page("Make a Medical Revision Pack | Ompath Study", "Pick a unit and build a revision pack of notes, questions and past papers you can read on screen or print."),
   "/exam-revision": page("CAT and Exam Revision by Unit | Ompath Study", "Past papers, MCQs and essay questions sorted by CAT, semester and unit, so you can revise for the exam that is coming next.", ["/papers", "/mcqs", "/exams", "/blog", "/revision-pack"]),
-  "/year-4/semester-one-exam-hub": page("Year 4 Semester One Exam Revision | Ompath Study", "Everything for the Year 4 semester one exams in one place: medicine, surgery, obstetrics and paediatrics notes, questions and papers.", ["/year/4", "/papers", "/exam-revision", "/clinical"]),
   "/imed": page("Internal Medicine Notes and Questions | Ompath Study", "Internal medicine for the junior clerkship: notes by system, practice questions, ECG and clinical cases.", ["/year/4", "/clinical", "/pharmacology", "/topics"]),
   "/course-outlines": page("MBChB Course Outlines by Department | Ompath Study", "Course outlines by department and year, with the topics each unit covers and links to notes and questions on them."),
   "/about-us": page("About Ompath Study: Who We Are | Ompath Study", "Ompath Study is a free revision library built for medical and health students, with notes, questions, past papers and study tools.", ["/", "/contact", "/partners", "/contribute"]),
@@ -57,7 +56,7 @@ export const isPrivatePath = (path) => PRIVATE_PATHS.some((p) => path === p || p
 const LEAF = "[^/]+";
 const KNOWN = [
   "", "ai", "flashcards", "mcqs", "exams", "essays", "blog", "papers", "contests", "stories", "friend-zone", "finalists", "share-your-story", "about", "timetable", "timetable-2026", "library", "dental", "research",
-  "year-[1-4]-library", "library/.+", "dental/.+", "research/.+", `timetable/${LEAF}`, `course-outlines/${LEAF}`, "year/[1-6]", `year/[1-6]/unit/${LEAF}`,
+  "year-4/semester-one-exam-hub", "exam-challenge", "year-[1-4]-library", "library/.+", "dental/.+", "research/.+", `timetable/${LEAF}`, `course-outlines/${LEAF}`, "year/[1-6]", `year/[1-6]/unit/${LEAF}`,
   `(?:blog|mcqs|flashcards|essays|papers|full-papers|topic|notes|contributed|stories|share-your-story|books|exams|contests)/${LEAF}`,
   `mcqs/${LEAF}/question/\\d+`, `exams/${LEAF}/start`, `books/${LEAF}/${LEAF}`, `contests/${LEAF}/.+`, `pharmacology/drug/${LEAF}`,
   `clinical/(?:stations|why|drugs|counsel)/${LEAF}`,

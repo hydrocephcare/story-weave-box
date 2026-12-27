@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 import { supabase } from "@/integrations/supabase/client";
 import { updateMetaTags } from "@/lib/seo";
 import { isPublicMcqSet } from "@/lib/content-policy";
-import { canonicalUnit, examUnit, examYear, isWeekly, setPath, shortTitle, type CatalogRow } from "@/lib/examMeta";
+import { canonicalUnit, examUnit, examYear, isWeekly, setPath, shortTitle, tidyTitle, type CatalogRow } from "@/lib/examMeta";
 import { useMyYear } from "@/hooks/useMyYear";
 import { isMku, useUniversity } from "@/lib/university";
 
@@ -105,8 +105,9 @@ export default function ExamRevisionHub() {
       });
     }
     for (const c of shared) {
+      if (/course (?:outline|curriculum)/i.test(c.title)) continue;
       out.push({
-        id: `shared-${c.slug}`, title: c.title, href: `/contributed/${c.slug}`, slot: cutOf(`${c.assessment} ${c.title}`, "", "past_paper"),
+        id: `shared-${c.slug}`, title: tidyTitle(c.title), href: `/contributed/${c.slug}`, slot: cutOf(`${c.assessment} ${c.title}`, "", "past_paper"),
         unit: canonicalUnit(c.unit), year: c.year, sem: semesterOf(c.title, ""), real: true, questions: c.question_count, examYear: c.exam_year || "", university: c.university,
       });
     }
