@@ -12,6 +12,7 @@ import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 import { sweepBatch } from "./contentSweep.js";
 import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 import { newsTask } from "./newsDesk.js";
+import { wrapFigures } from "./wrapFigures.js";
 import launch from "../../src/data/newsLaunch.json";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
@@ -172,6 +173,12 @@ export default async function handler(req, res) {
       return res.status(200).json({ ok: true, publishedTopics: Number(rows[0]?.count || 0) });
     }
 
+
+    if (task === "wrap-figures") {
+      const year = Number(body.year);
+      if (!Number.isInteger(year) || year < 2026 || year > 2100) return res.status(400).json({ error: "A year is needed." });
+      return res.status(200).json(await wrapFigures(getDb(), year));
+    }
 
     if (task.startsWith("news-")) {
       const result = await newsTask(task, body, { db: getDb, env: aiEnv, launch });

@@ -37,6 +37,7 @@ export const PAGE_META = {
   "/privacy": page("Privacy Policy | Ompath Study", "What Ompath Study stores about you, why, and how to have it removed, written in plain words.", ["/", "/about-us", "/contact"]),
   "/partners": page("Partner with Ompath Study", "Universities, student societies, publishers, hospitals and sponsors can work with Ompath Study to support medical students.", ["/", "/about-us", "/contact"]),
   "/contribute": page("Share a Past Paper, Unlock Premium | Ompath Study", "Upload a past paper or CAT, help other medical students revise and unlock premium access free.", ["/papers", "/exam-revision", "/"]),
+  "/wrap": page("OmpathStudy Wrap: the Year in Numbers", "How OmpathStudy grew this year, in a short film you can share: the notes, the practice questions, the topics and the day it all started.", ["/news", "/topics", "/blog", "/"]),
   "/news": page("Health News for Kenya and the World | OmpathStudy", "The latest health and medical education news from Kenya, Africa and the world, explained in plain language for medical students, with sources.", ["/stories", "/topics", "/blog", "/"]),
   "/download-app": page("Download the Ompath Study Android App", "Get medical notes, MCQs, flashcards and past papers on your Android phone, with offline reading.", ["/", "/games", "/blog"]),
   "/learning-intelligence": page("Turn Anki Reviews into a Study Plan | Ompath Study", "Connect Anki and see which topics you are forgetting, what to review today and which notes to read next.", ["/anki-card-maker", "/anki-for-medical-students", "/flashcards"]),
@@ -58,7 +59,7 @@ const LEAF = "[^/]+";
 const KNOWN = [
   "", "ai", "flashcards", "mcqs", "exams", "essays", "blog", "papers", "contests", "stories", "news", "friend-zone", "finalists", "share-your-story", "about", "timetable", "timetable-2026", "library", "dental", "research",
   "year-4/semester-one-exam-hub", "exam-challenge", "year-[1-4]-library", "library/.+", "dental/.+", "research/.+", `timetable/${LEAF}`, `course-outlines/${LEAF}`, "year/[1-6]", `year/[1-6]/unit/${LEAF}`,
-  `(?:blog|mcqs|flashcards|essays|papers|full-papers|topic|notes|contributed|stories|news|share-your-story|books|exams|contests)/${LEAF}`,
+  `(?:blog|mcqs|flashcards|essays|papers|full-papers|topic|notes|contributed|stories|news|wrap|share-your-story|books|exams|contests)/${LEAF}`,
   `mcqs/${LEAF}/question/\\d+`, `exams/${LEAF}/start`, `books/${LEAF}/${LEAF}`, `contests/${LEAF}/.+`, `pharmacology/drug/${LEAF}`,
   `clinical/(?:stations|why|drugs|counsel)/${LEAF}`,
 ].map((p) => new RegExp(`^/${p}$`));

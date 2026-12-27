@@ -1,0 +1,40 @@
+name: OmpathStudy Wrap of the year
+on:
+  schedule:
+    # Every year on 20 December: counts the year, makes the two films and puts them on the site.
+    - cron: "0 4 20 12 *"
+  workflow_dispatch:
+    inputs:
+      year:
+        description: Year (empty means this year)
+permissions:
+  contents: write
+  id-token: write
+  pull-requests: write
+jobs:
+  wrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Count the year and make the films
+        env:
+          YEAR: ${{ inputs.year }}
+        run: |
+          YEAR="${YEAR:-$(date +%Y)}"; [[ "$YEAR" =~ ^20[0-9]{2}$ ]]; echo "YEAR=$YEAR" >> "$GITHUB_ENV"
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          mkdir -p /tmp/pw && npm install --prefix /tmp/pw --no-audit --no-fund playwright-core@1
+          node scripts/wrap/figures.mjs "$YEAR"
+          PLAYWRIGHT=/tmp/pw/node_modules/playwright-core node scripts/wrap/render.mjs "$YEAR"
+          for f in "public/wrap/$YEAR.mp4" "public/wrap/$YEAR-wide.mp4"; do s=$(stat -c %s "$f"); [ "$s" -gt 1000000 ] && [ "$s" -lt 24000000 ]; done
+      - name: Put it on the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/wraps.json public/wrap; git commit -m "OmpathStudy Wrap $YEAR"
+          git pull --rebase origin main
+          git push origin HEAD:main || { git push origin "HEAD:wrap-$YEAR"; gh pr create --base main --head "wrap-$YEAR" --title "OmpathStudy Wrap $YEAR" --body "The film of the year is ready. Merge to publish it."; }

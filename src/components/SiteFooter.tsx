@@ -31,6 +31,7 @@ const COMPANY = [
   { to: "/download-app", label: "Get the app" },
   { to: "/news", label: "Health news" },
   { to: "/stories", label: "Student stories" },
+  { to: "/wrap", label: "OmpathStudy Wrap" },
   { to: "/research", label: "Research Hub" },
   { to: "/privacy", label: "Privacy, terms and disclaimer" },
 ];
