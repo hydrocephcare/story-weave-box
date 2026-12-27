@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T16:05:13.930Z",
+  "generatedAt": "2026-12-27T17:51:01.249Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3121,
-    "complete": 291,
-    "incomplete": 2830,
-    "completenessPercent": 9.3,
+    "complete": 294,
+    "incomplete": 2827,
+    "completenessPercent": 9.4,
     "incompleteExamples": [
       {
         "slug": "obesity",
@@ -1363,42 +1363,6 @@
         }
       },
       {
-        "slug": "vasculitis",
-        "name": "Vasculitis",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:8",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:8",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 405,
-          "sections": 10,
-          "weakSections": 8,
-          "examPrompts": 3,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "ace-inhibitors",
         "name": "ACE Inhibitors",
         "publishedReady": false,
@@ -1433,14 +1397,50 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "septic-shock",
+        "name": "Septic Shock",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 430,
+          "sections": 10,
+          "weakSections": 3,
+          "examPrompts": 3,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "localGeneratedSources": {
     "total": 3121,
-    "complete": 257,
-    "incomplete": 2864,
-    "completenessPercent": 8.2,
+    "complete": 260,
+    "incomplete": 2861,
+    "completenessPercent": 8.3,
     "incompleteExamples": [
       {
         "slug": "obesity",
@@ -2834,10 +2834,10 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 1045,
-    "complete": 294,
-    "incomplete": 751,
-    "completenessPercent": 28.1,
+    "total": 1047,
+    "complete": 297,
+    "incomplete": 750,
+    "completenessPercent": 28.4,
     "incompleteExamples": [
       {
         "slug": "initial-management",
@@ -3955,8 +3955,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4166,
-    "completeRecords": 585,
-    "incompleteRecords": 3581
+    "publishedTopicRecords": 4168,
+    "completeRecords": 591,
+    "incompleteRecords": 3577
   }
 }
