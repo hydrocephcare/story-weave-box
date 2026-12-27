@@ -794,7 +794,8 @@ export function preprocessContent(raw: string): string {
       const hashes = t.match(/^#{1,6}/)?.[0] || "##";
       const rawHeading = t.replace(/^#{1,6}\s*/, "");
       const { heading, extras } = splitMalformedHeading(rawHeading);
-      if (heading && META_HEADING.test(heading)) continue;
+      // "Key points" stays: without its name the first list of a note hangs in the air
+      if (heading && META_HEADING.test(heading) && !/^key points$/i.test(heading)) continue;
       if (heading) out.push(`${hashes.length === 1 ? "##" : hashes} ${heading}`);
       extras.forEach((extra) => out.push(extra));
       continue;

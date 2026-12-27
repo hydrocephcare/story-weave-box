@@ -57,6 +57,9 @@ function themePicture(it) {
 const ALSO = { hypertension: ["Blood pressure", "Sphygmomanometer"], anaemia: ["Iron deficiency anemia", "Red blood cells"], epilepsy: ["Seizure", "EEG"], sepsis: ["Septic shock", "Bacteremia"], jaundice: ["Bilirubin", "Neonatal jaundice"], preeclampsia: ["Pre eclampsia", "Eclampsia"], hiv: ["HIV virus", "HIV replication"], "hiv-and-aids": ["HIV virion", "HIV"] };
 for (const it of items) if (it.k === "t" && ALSO[it.id]) it.subs = [...it.subs, ...ALSO[it.id]];
 const order = { a: 0, m: 1, t: 2, f: 3, e: 4 };
+// chosen by eye: these pages get exactly these pictures
+const PINS = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts/pictures/pins.json"), "utf8"));
+for (const it of items) for (const f of PINS[`${it.k}:${key(it)}`] ?? []) if (bank[f] && !used.has(f)) give(it, { f, x: bank[f] });
 const queue = items.filter((i) => !has(i)).sort((x, y) => Number(y.k === "t" && y.d >= 60) - Number(x.k === "t" && x.d >= 60) || (x.k === "t" && (x.d ?? 0) >= 25 ? 0.5 : order[x.k]) - (y.k === "t" && (y.d ?? 0) >= 25 ? 0.5 : order[y.k]) || (y.d ?? 0) - (x.d ?? 0));
 const why = {};
 for (const pass of ["subject", "theme"]) for (const it of queue) {

@@ -12,8 +12,11 @@ import { AI_STATE_EVENT, openAI } from "@/lib/aiEvents";
 const KEY = "ompath_ai_pill";
 const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
 
+// on a phone it starts as the thin edge tab, which sits in the page margin and never covers an answer
+const phone = () => typeof window !== "undefined" && window.innerWidth < 640;
+
 function load(): { docked: boolean; y: number } {
-  try { const v = JSON.parse(localStorage.getItem(KEY) ?? "{}"); return { docked: Boolean(v.docked), y: typeof v.y === "number" ? Math.max(128, v.y) : 132 }; } catch { return { docked: false, y: 132 }; }
+  try { const v = JSON.parse(localStorage.getItem(KEY) ?? "{}"); return { docked: typeof v.docked === "boolean" ? v.docked : phone(), y: typeof v.y === "number" ? Math.max(128, v.y) : 132 }; } catch { return { docked: phone(), y: 132 }; }
 }
 
 export default function AIPill() {

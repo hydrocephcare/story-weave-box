@@ -279,7 +279,7 @@ export default function FlashcardDeck({ cards: base, title, category, mode = "de
     <div className="flex items-center gap-2 pb-2 pt-1">
       <Link to="/flashcards" aria-label="Back to flashcards" className="-ml-1 rounded-full p-2 text-muted-foreground hover:bg-muted hover:text-foreground"><ArrowLeft className="h-5 w-5" /></Link>
       <div className="min-w-0 flex-1">
-        <p className="truncate font-serif text-[18px] font-bold leading-tight text-foreground">{name}</p>
+        <h1 className="break-words font-serif text-[18px] font-bold leading-tight text-foreground">{name}</h1>
         <p className="truncate text-xs text-muted-foreground">{mode === "today" ? "Due cards and a few new ones" : `${category.replace(/^Year\s*\d\s*:\s*/i, "")} · ${cards.length} cards`}</p>
       </div>
       {streak() > 0 && <span className="inline-flex items-center gap-1 text-sm font-bold text-orange-500" title="Days in a row"><Flame className="h-4 w-4" aria-hidden />{streak()}</span>}
@@ -350,7 +350,7 @@ export default function FlashcardDeck({ cards: base, title, category, mode = "de
         </span>
         <button type="button" onClick={hide} aria-label="Never show this card again" className="rounded-full p-2 hover:bg-muted hover:text-foreground"><EyeOff className="h-4 w-4" /></button>
       </div>
-      {mcq && <Link to={mcq} className="mx-auto mt-1 block w-full max-w-md text-center text-sm font-bold text-primary hover:underline sm:max-w-xl">Test yourself with MCQs on this topic →</Link>}
+      {mcq && <Link to={mcq} className="mx-auto mt-1 block w-full max-w-md text-center text-sm font-bold text-primary hover:underline sm:max-w-xl">Test yourself with MCQs on this topic</Link>}
       <div className="sticky bottom-0 z-10 mx-auto mt-2 w-full max-w-md sm:max-w-xl bg-background/95 pb-3 pt-1 backdrop-blur">
         {!flipped ? (
           <>

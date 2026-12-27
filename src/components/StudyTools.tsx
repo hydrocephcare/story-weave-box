@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import ListenControl from "@/components/ListenControl";
 import { Link } from "react-router-dom";
-import { Check, ClipboardCheck, FileText, Image as ImageIcon, Layers, Loader2, X } from "lucide-react";
+import { Check, ClipboardCheck, FileText, Image as ImageIcon, Layers, ListChecks, Loader2, X } from "lucide-react";
 import { openAI } from "@/lib/aiEvents";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { requestDeck } from "@/lib/myDecks";
@@ -57,7 +57,7 @@ function studyError(error: unknown): string {
 }
 
 /** Three things to do with the page you are reading: turn it into flashcards for daily review, quiz yourself on it, or listen to it. */
-export default function StudyTools({ title, path, text, className = "", pictures = false, articleId, category = "" }: { title: string; path: string; text: string; className?: string; pictures?: boolean; articleId?: string; category?: string }) {
+export default function StudyTools({ title, path, text, className = "", pictures = false, articleId, category = "", onPaper }: { title: string; path: string; text: string; className?: string; pictures?: boolean; articleId?: string; category?: string; /** opens the note's questions laid out as an exam paper */ onPaper?: () => void }) {
   const [busy, setBusy] = useState<"" | "cards" | "quiz" | "essays">("");
   const [essays, setEssays] = useState<Essay[] | null>(null);
   const [openEssay, setOpenEssay] = useState<number | null>(null);
@@ -110,6 +110,7 @@ export default function StudyTools({ title, path, text, className = "", pictures
         <button type="button" className={btn} onClick={makeQuiz} disabled={Boolean(busy)}>{busy === "quiz" ? <Loader2 className="h-4 w-4 animate-spin" /> : <ClipboardCheck className="h-4 w-4 text-primary" aria-hidden />} Test me on this page</button>
         <button type="button" className={btn} onClick={makeEssays} disabled={Boolean(busy)}>{busy === "essays" ? <Loader2 className="h-4 w-4 animate-spin" /> : <FileText className="h-4 w-4 text-primary" aria-hidden />} Essay questions</button>
         {pictures && <button type="button" className={btn} onClick={() => openAI(`Give me anatomy spot questions on ${title}`)}><ImageIcon className="h-4 w-4 text-primary" aria-hidden /> Picture questions</button>}
+        {onPaper && <button type="button" className={btn} onClick={onPaper}><ListChecks className="h-4 w-4 text-primary" aria-hidden /> See as an exam paper</button>}
         <ListenControl text={text} path={path} btnClass={btn} />
       </div>
       {note && <p className={cn("mt-3 text-sm font-semibold", note.ok ? "text-primary" : "text-destructive")} role="status">{note.text} {note.ok && <Link to={reviewPath || "/flashcards"} className="underline">Review now</Link>}</p>}

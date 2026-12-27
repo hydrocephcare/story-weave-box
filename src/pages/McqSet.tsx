@@ -413,7 +413,7 @@ export function McqPracticeBank({ set, track = true }: { set: McqSetRow; track?:
       />
       <div className="mx-auto max-w-6xl px-5 pb-24 pt-6 sm:pt-8">
       {/* phone: how far you are, out of the way while you scroll down; tap it for every question */}
-      <button type="button" onClick={() => setPanelOpen(true)} aria-label={`Progress: ${answered} of ${qs.length} answered. Tap for details.`} className={`fixed bottom-4 left-4 z-40 rounded-full px-4 py-2.5 text-sm font-bold tabular-nums shadow-lg transition-all duration-200 lg:hidden ${tone} ${away || showUnlockBar ? "pointer-events-none translate-y-16 opacity-0" : ""}`}>
+      <button type="button" onClick={() => setPanelOpen(true)} aria-label={`Progress: ${answered} of ${qs.length} answered. Tap for details.`} className={`fixed bottom-4 left-4 z-40 rounded-full px-4 py-2.5 text-sm font-bold tabular-nums shadow-lg transition-all duration-200 lg:hidden ${tone} ${away || showUnlockBar || !answered ? "pointer-events-none translate-y-16 opacity-0" : ""}`}>
         {answered} of {qs.length}{tried ? `, ${pct}%` : ""}
       </button>
       {showUnlockBar && lockedCount > 0 && !access.hasPass && !access.isAdmin && (

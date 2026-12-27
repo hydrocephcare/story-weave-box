@@ -722,21 +722,6 @@ function ExamPreviewModal({ article, open, onClose }: { article: any; open: bool
   );
 }
 
-function ExamPreviewBall({ onOpen }: { onOpen: () => void }) {
-  return (
-    <button
-      type="button"
-      onClick={onOpen}
-      aria-label="Preview exam paper"
-      title="Preview exam paper"
-      className="fixed top-[4.5rem] right-4 z-30 flex items-center gap-1.5 rounded-full border border-border bg-background/90 px-3 py-1.5 text-xs font-semibold text-foreground shadow-md backdrop-blur-md transition-colors hover:border-primary/40 hover:text-primary sm:right-6"
-    >
-      <ListChecks className="h-3.5 w-3.5" />
-      <span className="hidden sm:inline">Preview</span>
-    </button>
-  );
-}
-
 /* ─── Article content renderer ─── */
 let _sec = 0;
 
@@ -2175,7 +2160,6 @@ export default function BlogPost() {
   return (
     <>
       <ReadingProgress />
-      <ExamPreviewBall onOpen={() => setPreviewOpen(true)} />
       {!slideDeck && toc.length > 1 && (tabsHidden ? (
         <button type="button" onClick={() => setTabs(false)} aria-label="Show the section tabs" className="fixed bottom-3 left-3 z-40 inline-flex h-10 items-center gap-1.5 rounded-full border border-border bg-background/95 px-3.5 text-xs font-bold text-foreground shadow-md backdrop-blur lg:hidden print:hidden"><ListChecks className="h-4 w-4 text-primary" aria-hidden /> Sections</button>
       ) : (
@@ -2259,8 +2243,8 @@ export default function BlogPost() {
             {!bandHero && heroEl}
 
             {!slideDeck && <OutlineLine title={article.title || ""} year={yearOfCategory(article.category)} className="mb-4" />}
-            {article.slug && <PageSummary id={`a:${article.slug}`} className="mb-6 max-sm:hidden [&_p:first-child]:text-sm [&_p:first-child]:normal-case [&_p:first-child]:tracking-normal" />}
-            {!slideDeck && (article.content || "").length > 600 && <StudyTools className="mb-6 max-sm:[&>div:first-child]:-mx-5 max-sm:[&>div:first-child]:flex-nowrap max-sm:[&>div:first-child]:overflow-x-auto max-sm:[&>div:first-child]:px-5 max-sm:[&>div:first-child]:[scrollbar-width:none] max-sm:[&>div>div]:shrink-0 max-sm:[&>div>div]:flex-nowrap max-sm:[&_button]:shrink-0 max-sm:[&_button]:whitespace-nowrap" title={article.title || ""} path={buildBlogPath(article)} text={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)} articleId={article.id} category={article.category} />}
+            {article.slug && !/^\s*#{1,3}\s*key points/i.test(article.content || "") && <PageSummary id={`a:${article.slug}`} className="mb-6 max-sm:hidden [&_p:first-child]:text-sm [&_p:first-child]:normal-case [&_p:first-child]:tracking-normal" />}
+            {!slideDeck && (article.content || "").length > 600 && <StudyTools className="mb-6 max-sm:[&>div:first-child]:-mx-5 max-sm:[&>div:first-child]:flex-nowrap max-sm:[&>div:first-child]:overflow-x-auto max-sm:[&>div:first-child]:px-5 max-sm:[&>div:first-child]:[scrollbar-width:none] max-sm:[&>div>div]:shrink-0 max-sm:[&>div>div]:flex-nowrap max-sm:[&_button]:shrink-0 max-sm:[&_button]:whitespace-nowrap" title={article.title || ""} path={buildBlogPath(article)} text={(article.content || "").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").slice(0, 6000)} articleId={article.id} category={article.category} onPaper={() => setPreviewOpen(true)} />}
 
             <HtmlEmbed data={(article as any).html_embed} position="top" />
             <VimeoEmbed url={(article as any).html_embed?.vimeo_url} />
