@@ -282,7 +282,11 @@ export async function loadStoredPage(slug: string): Promise<AiPage | null> {
   // Guests always get the public page, so they need not wait for the sign-in check (5 seconds and more on a slow line).
   if (isGuest() && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) && typeof fetch === "function") {
     try {
-      const response = await fetch(`/api/site-data?topic=${encodeURIComponent(slug)}`);
+      const url = `/api/site-data?topic=${encodeURIComponent(slug)}`;
+      // index.html asks for the text of a topic page before the app itself has arrived
+      const early = (window as unknown as { __early?: { u: string; r: Promise<Response | null> } }).__early;
+      if (early) delete (window as unknown as { __early?: unknown }).__early;
+      const response = (early?.u === url ? await early.r : null) ?? await fetch(url);
       const rows = response.ok ? ((await response.json()) as { rows?: { content?: AiPage; reviewed?: boolean }[] }).rows : null;
       if (Array.isArray(rows)) return rows[0]?.content ? { ...rows[0].content, reviewed: Boolean(rows[0].reviewed) } : null;
     } catch { /* the usual way still works */ }
@@ -455,7 +459,8 @@ export function useTopicPage(slug: string) {
       const [target, t, stored] = await Promise.all([
         resolveTopicSlug(slug),
         loadTopic(slug),
-        loadStoredPage(slug),
+        // a finished page is shown the moment it arrives; the index and the extras join it afterwards
+        loadStoredPage(slug).then((s) => { if (on && isComprehensiveTopicPage(s)) { setPage(s); setPhase("ready"); } return s; }),
       ]);
       if (!on) return;
       if (target && target !== slug && allowTopicRedirect(slug, target)) { setRedirectTo(target); return; }
@@ -491,7 +496,7 @@ export function useTopicPage(slug: string) {
       };
       let waiting = true;
       const watch = async () => {
-        await new Promise((r) => setTimeout(r, 5000));
+        await new Promise((r) => setTimeout(r, 3000));
         while (waiting && on) {
           const s = await topicWriteStatus(slug);
           if (waiting && on && s.status === "generating") show(s.partial);
