@@ -8,7 +8,6 @@ import AiFailureWatcher from "@/components/AiFailureWatcher";
 import AIGate from "@/components/ai/AIGate";
 import AIPill from "@/components/ai/AIPill";
 import AnnouncementBar from "@/components/AnnouncementBar";
-import ContestStrip from "@/components/ContestStrip";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -22,7 +21,6 @@ const NewsRead = lazy(() => import("./pages/NewsRead"));
 import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "@/hooks/useAuth";
-import ReadNotifier from "@/components/ReadNotifier";
 import ImageLightbox from "@/components/ImageLightbox";
 import AccountSync from "@/components/AccountSync";
 import SelectionAsk from "@/components/SelectionAsk";
@@ -38,11 +36,21 @@ import { Loader2 } from "lucide-react";
 import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import LearnerProfileGate from "@/components/LearnerProfileGate";
 import AccessibilityTools from "@/components/AccessibilityTools";
-import TopicPeekHost from "@/components/TopicPeek";
 import PageQualityMonitor from "@/components/PageQualityMonitor";
 import { AdminRoute, SignedInRoute, StudentRoute } from "@/components/AccessRoute";
 import AdminShell from "@/components/admin/AdminShell";
 import MaintenanceGate from "@/components/MaintenanceGate";
+
+const ContestStrip = lazy(() => import("@/components/ContestStrip"));
+const ReadNotifier = lazy(() => import("@/components/ReadNotifier"));
+const TopicPeekHost = lazy(() => import("@/components/TopicPeek"));
+
+/** Parts that are not needed to read the page. They are fetched once it has been drawn. */
+function Later({ children }: { children: React.ReactNode }) {
+  const [now, setNow] = useState(false);
+  useEffect(() => { const t = window.setTimeout(() => setNow(true), 1500); return () => window.clearTimeout(t); }, []);
+  return now ? <Suspense fallback={null}>{children}</Suspense> : null;
+}
 
 /** A short exam link, /exams/<slug>, opens the exam. */
 const ExamLinkRedirect = () => { const { id } = useParams(); return <Navigate to={`/exams/${id}/start`} replace />; };
@@ -192,6 +200,12 @@ const queryClient = new QueryClient({
     },
   },
 });
+
+/** Takes away the first-open cover (index.html) once the first page has loaded and drawn. */
+const BootDone = () => {
+  useEffect(() => { document.getElementById("boot")?.remove(); }, []);
+  return null;
+};
 
 const RouteLoader = () => {
   const [takingTooLong, setTakingTooLong] = useState(false);
@@ -431,6 +445,7 @@ const AnimatedRoutes = () => {
             <Route path="/anki-card-maker/blog" element={<AnkiCardMakerBlog />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          <BootDone />
         </Suspense>
       </main>
     </RouteErrorBoundary>
@@ -459,14 +474,14 @@ const App = () => {
             <PurchaseResume />
             <LearnerProfileGate />
             <AccessibilityTools />
-            <TopicPeekHost />
+            <Later><TopicPeekHost /></Later>
             <PageQualityMonitor />
             <AnnouncementBar />
-            <ContestStrip />
+            <Later><ContestStrip /></Later>
             <SearchGate />
             <UpdateNotifier />
             <ReminderWatcher />
-            <ReadNotifier />
+            <Later><ReadNotifier /></Later>
             <ImageLightbox />
             <AccountSync />
             <SelectionAsk />

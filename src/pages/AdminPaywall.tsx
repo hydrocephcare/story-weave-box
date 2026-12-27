@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 import { supabase } from "@/integrations/supabase/client";
 import { Switch } from "@/components/ui/switch";
 import { Input } from "@/components/ui/input";

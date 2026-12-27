@@ -5,7 +5,7 @@ import { Accessibility, BookOpen, GraduationCap, Home, LayoutDashboard, Network,
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import ThemeToggle from "./ThemeToggle";
-import NotificationsBell from "./NotificationsBell";
+import BellSoon from "./BellSoon";
 import HeaderSearch from "./HeaderSearch";
 import TrackSwitch from "./TrackSwitch";
 import paperCategories from "@/data/dentalCategories.json";
@@ -301,13 +301,13 @@ export default function Navbar() {
             ))}
             <Link to="/contribute" className="inline-flex items-center gap-1.5 rounded-full bg-[#5eead4] px-3.5 py-1.5 text-sm font-bold text-[hsl(174,62%,16%)] transition hover:bg-white"><CloudUpload className="h-4 w-4" aria-hidden /> Upload</Link>
             <MegaMenu groups={menu} isActive={isActive} />
-            <NotificationsBell />
+            <BellSoon />
             <ThemeToggle />
           </div>
 
           <div className="flex shrink-0 items-center gap-0.5 lg:hidden sm:gap-2">
             <HeaderSearch variant="desktop" />
-            <NotificationsBell />
+            <BellSoon />
             <ThemeToggle />
             <Sheet open={sidebarOpen} onOpenChange={setSidebarOpen}>
               <SheetTrigger asChild>

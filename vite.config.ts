@@ -28,6 +28,7 @@ export default defineConfig(({ command }) => ({
           if (!id.includes("node_modules")) return undefined;
           if (/node_modules[\\/](react|react-dom|scheduler|react-router|react-router-dom|@remix-run)[\\/]/.test(id)) return "vendor-react";
           if (id.includes("@supabase")) return "vendor-supabase";
+          if (/@neondatabase|better-auth|@better-fetch|nanostores/.test(id)) return "vendor-neon";
           if (id.includes("@radix-ui")) return "vendor-radix";
           if (id.includes("@tanstack")) return "vendor-query";
           return undefined;

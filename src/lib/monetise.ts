@@ -1,7 +1,7 @@
 // Ways the site can pay for itself. Everything is OFF until the admin switches it on (src/pages/AdminMonetise.tsx), stored in app_settings
 // under "monetise". Subscribers and the admin never see ads. Nothing here ever appears in exams or quizzes.
 import { useEffect, useState } from "react";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 
 export interface Affiliate { id: string; title: string; url: string; label: string; keywords: string }
 export interface MonetiseConfig {

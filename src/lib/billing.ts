@@ -1,6 +1,6 @@
 // Admin billing: money overview, prices, access passes. The database functions only answer an administrator, so nothing here needs trusting in the browser.
 import { supabase } from "@/integrations/supabase/client";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 import { resetPaymentSettings, type AccessPlan } from "@/lib/access";
 import { loadSubscriptionMode, setSubscriptionMode } from "@/lib/subscriptionMode";
 

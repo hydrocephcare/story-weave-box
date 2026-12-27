@@ -1,7 +1,7 @@
 // Admin-editable site configuration, stored as one JSON value in app_settings ("site_config").
 // Everything here has a built-in default, so the site works the same if the setting is missing or unreadable.
 import { useEffect, useState } from "react";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 import { OFFICIAL_2026_SCHEDULES, type OfficialScheduleTable } from "@/lib/timetable2026";
 
 export interface KeyDate { id: string; label: string; date: string } // date = YYYY-MM-DD

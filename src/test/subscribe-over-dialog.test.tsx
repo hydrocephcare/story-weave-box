@@ -8,7 +8,7 @@ import { CLOSE_OVERLAYS_EVENT, openSubscribePrompt } from "@/lib/subscribe-promp
 import { loadSubscriptionMode } from "@/lib/subscriptionMode";
 
 // the subscribe prompt only exists while the admin has subscriptions switched on
-vi.mock("@/lib/store", () => ({ getSetting: async (k: string) => (k === "subscriptions_enabled" ? "true" : ""), saveSetting: async () => undefined }));
+vi.mock("@/lib/appSettings", () => ({ getSetting: async (k: string) => (k === "subscriptions_enabled" ? "true" : ""), saveSetting: async () => undefined }));
 
 const settings = { price: 150, revealPrice: 150, plans: [{ id: "semester", label: "Semester pass (3 months)", price: 150, days: 90, download: true }, { id: "annual", label: "Annual pass (12 months)", price: 400, days: 365, download: true }] } as never;
 

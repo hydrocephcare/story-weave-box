@@ -1,7 +1,7 @@
 // One master switch for subscriptions, kept in app_settings ("subscriptions_enabled"). Off = everything is free (how the site runs today).
 // On = the original rules: prices and plans from the payment settings, Pro features, daily free allowances and the subscribe prompts.
 import { useEffect, useState } from "react";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 
 const KEY = "subscriptions_enabled";
 let on = false;

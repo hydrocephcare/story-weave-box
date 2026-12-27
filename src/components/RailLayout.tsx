@@ -1,7 +1,10 @@
+import { Suspense, lazy } from "react";
 import { useLocation } from "react-router-dom";
-import StudyPanel from "@/components/StudyPanel";
 import StickyRail from "@/components/StickyRail";
 import { useAuth } from "@/hooks/useAuth";
+
+// signed-in readers only, so guests never download it
+const StudyPanel = lazy(() => import("@/components/StudyPanel"));
 
 /**
  * Puts the study desk beside a page on wide screens. The desk is sticky, so it stays beside the page
@@ -19,7 +22,7 @@ export default function RailLayout({ children }: { children: React.ReactNode }) 
       <div className="min-w-0">{children}</div>
       <aside className="hidden xl:block" aria-label="Study desk">
         <StickyRail className="py-6">
-          <StudyPanel year={viewed ? Number(viewed[1]) : undefined} />
+          <Suspense fallback={<div aria-hidden className="h-96 animate-pulse rounded-xl bg-muted" />}><StudyPanel year={viewed ? Number(viewed[1]) : undefined} /></Suspense>
         </StickyRail>
       </aside>
     </div>

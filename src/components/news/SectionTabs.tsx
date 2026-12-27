@@ -1,17 +1,18 @@
 import { Link } from "react-router-dom";
-import { SECTIONS } from "@/lib/news";
 
-const TABS: string[][] = [["", "Latest", "/news"], ...Object.entries(SECTIONS as Record<string, string>).map(([k, v]) => [k, v, `/news?section=${k}`]), ["stories", "Student stories", "/stories"]];
+const TABS = [["news", "News", "/news"], ["stories", "Stories", "/stories"]] as const;
 
-/** The heading and the sections shared by the news pages and the student stories. */
-export default function SectionTabs({ title, note, here = "" }: { title: string; note?: string; here?: string }) {
+/** The heading shared by the news page and the student stories: two sections, each a large title. */
+export default function SectionTabs({ here, children }: { here: "news" | "stories"; children?: React.ReactNode }) {
   return (
-    <div className="mb-6 sm:mb-8">
-      <h1 className="font-serif text-3xl font-bold sm:text-4xl">{title}</h1>
-      {note && <p className="mt-1.5 text-lg text-foreground/75">{note}</p>}
-      <nav aria-label="Sections" className="mt-4 flex gap-6 overflow-x-auto border-b border-border [scrollbar-width:none]">
-        {TABS.map(([key, name, to]) => <Link key={to} to={to} aria-current={here === key ? "page" : undefined} className={`-mb-px whitespace-nowrap border-b-[3px] pb-2.5 text-[1.0625rem] font-bold ${here === key ? "border-primary text-primary" : "border-transparent text-foreground/70 hover:text-foreground"}`}>{name}</Link>)}
+    <div className="mb-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-b border-border sm:mb-8">
+      <h1 className="sr-only">{here === "news" ? "Health news" : "Student stories"}</h1>
+      <nav aria-label="News and stories" className="flex gap-7 sm:gap-9">
+        {TABS.map(([key, name, to]) => (
+          <Link key={key} to={to} aria-current={here === key ? "page" : undefined} className={`-mb-px border-b-4 pb-2.5 font-serif text-3xl font-bold sm:text-4xl ${here === key ? "border-primary text-foreground" : "border-transparent text-foreground/45 hover:text-foreground"}`}>{name}</Link>
+        ))}
       </nav>
+      {children}
     </div>
   );
 }

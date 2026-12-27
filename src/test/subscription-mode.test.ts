@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const store = new Map<string, string>();
-vi.mock("@/lib/store", () => ({
+vi.mock("@/lib/appSettings", () => ({
   getSetting: async (k: string) => store.get(k) ?? "",
   saveSetting: async (k: string, v: string) => { store.set(k, v); },
 }));

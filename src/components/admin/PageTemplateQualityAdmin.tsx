@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { AlertTriangle, CheckCircle2, Clock3, RefreshCw, Sparkles } from "lucide-react";
-import { getSetting } from "@/lib/store";
+import { getSetting } from "@/lib/appSettings";
 import { PAGE_TEMPLATES, PAGE_TEMPLATE_AUDIT_VERSION, templateReportSettingKey, templateAuditStorageKey, type PageTemplateAudit } from "@/lib/pageQuality";
 import { Button } from "@/components/ui/button";
 

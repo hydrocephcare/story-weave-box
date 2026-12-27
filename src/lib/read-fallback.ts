@@ -63,7 +63,8 @@ export async function rememberRead(key: string, response: Response): Promise<voi
 
 /** A recent copy for a signed-out visitor, so the page need not wait for the database. */
 export function freshRead(key: string): Response | null {
-  return key.startsWith(PREFIX + "guest:") ? recallRead(key, FRESH_MS) : null;
+  // news comes in all day, so its lists are asked for again after a minute
+  return key.startsWith(PREFIX + "guest:") ? recallRead(key, key.includes(":stories?") ? 60_000 : FRESH_MS) : null;
 }
 
 export function recallRead(key: string, maxAgeMs = MAX_AGE_MS): Response | null {

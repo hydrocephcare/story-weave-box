@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { getSetting } from "@/lib/store";
+import { getSetting } from "@/lib/appSettings";
 
 export interface SiteSettings {
   /** Founder / About page is hidden by default; can be unhidden in Admin. */
