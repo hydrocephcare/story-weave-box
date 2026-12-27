@@ -1,7 +1,7 @@
 /** Makes the app open without internet: the screens a student uses most are saved on the phone after the first start, with whatever this first page loaded. */
 const SCREENS = [
   () => import("@/app/AppHome"), () => import("@/app/AppPractice"), () => import("@/app/AppMe"), () => import("@/pages/Blog"), () => import("@/pages/BlogPost"),
-  () => import("@/pages/PastPapers"), () => import("@/pages/Flashcards"), () => import("@/pages/FlashcardStudy"), () => import("@/pages/McqHub"), () => import("@/pages/McqSet"),
+  () => import("@/pages/PapersLibrary"), () => import("@/pages/TopicPage"), () => import("@/pages/Flashcards"), () => import("@/pages/FlashcardStudy"), () => import("@/pages/McqHub"), () => import("@/pages/McqSet"),
 ];
 const CACHE = "ompath-v12"; // the name in public/sw.js
 const SAVE = /^\/(assets\/|api\/(data-cache|site-data))|\.(webp|png|jpe?g|svg|woff2)$/;

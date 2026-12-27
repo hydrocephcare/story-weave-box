@@ -33,6 +33,8 @@ export default function AuthCallback() {
       } catch {}
     }
 
+    if (inApp && searchParams.get("error")) { navigate("/login", { replace: true }); return; }
+
     let done = false;
     const finish = () => {
       if (done) return;
