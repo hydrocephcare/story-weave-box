@@ -7,6 +7,7 @@
 //   2. It counts where each topic is mentioned across notes, MCQ sets and essays, and keeps the ones the site really covers.
 //   3. For each topic it collects: the notes about it, the sentences that define it, images, practice questions with answers, related topics.
 //   4. It writes public/topics/<slug>.json (one per topic), public/topics/index.json and public/topics/aliases.json.
+import { tidyTopics } from "./tidy-topics.mjs";
 import { cleanExplanation, soundQuestion, stemKey } from "../../src/lib/mcqQuality.js";
 import { isJunkTopic, topicWords } from "../../src/lib/topicMeta.js";
 import fs from "fs";
@@ -328,8 +329,8 @@ topics.forEach((t, i) => {
   const sources = dlist.filter((x) => (x.d.kind === "note" || x.d.kind === "article") && relevant(x)).slice(0, 10).map((x) => ({ t: x.d.title.replace(/\s+—\s+Past Paper.*$/i, ""), u: x.d.url, k: x.d.kind, y: x.d.year, n: x.d.unit, m: x.e.inTitle ? 1 : 0 }));
   const sets = dlist.filter((x) => (x.d.kind === "mcq" || x.d.kind === "essay") && (x.e.inTitle || x.e.n >= 2)).slice(0, 6).map((x) => ({ t: x.d.title, u: x.d.url, k: x.d.kind, y: x.d.year, n: x.d.unit }));
   const snip = snippets.get(t.slug).sort((a, b) => b.def - a.def || a.rank - b.rank).filter((s, ix, arr) => arr.findIndex((o) => o.t === s.t) === ix).slice(0, 8).map((s) => ({ t: s.t, u: docs[s.d].url, s: docs[s.d].title.slice(0, 80) }));
-  const qs = questions.get(t.slug).sort((a, b) => b.h - a.h).slice(0, 8).map((q) => ({ q: q.q, o: q.o, a: q.a, e: q.e, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
-  const es = essays.get(t.slug).slice(0, 4).map((q) => ({ q: q.q, m: q.m, k: q.marks, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
+  const qs = questions.get(t.slug).sort((a, b) => b.h - a.h).slice(0, 24).map((q) => ({ q: q.q, o: q.o, a: q.a, e: q.e, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
+  const es = essays.get(t.slug).slice(0, 10).map((q) => ({ q: q.q, m: q.m, k: q.marks, u: docs[q.d].url, s: docs[q.d].title.slice(0, 80) }));
   const imgs = images.get(t.slug).slice(0, 8).map((im) => ({ u: im.u, a: im.a, p: docs[im.d].url, s: docs[im.d].title.slice(0, 80) }));
   const years = [...new Set(dlist.map((x) => x.d.year).filter(Boolean))].sort();
   const domain = seedDomain.get(t.k) || voteDomain(dlist.slice(0, 40).map((x) => ({ text: `${x.d.unit}`, w: 1 + (x.e.inTitle ? 2 : 0) })), t.k);
@@ -389,4 +390,5 @@ aliasMap["rheumatoid-heart-disease"] = "rheumatic-heart-disease";
 index.sort((a, b) => b.d - a.d);
 fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify(index));
 fs.writeFileSync(path.join(OUT, "aliases.json"), JSON.stringify(aliasMap));
+console.log("tidied:", tidyTopics(OUT));
 console.log(`wrote ${topics.length} topic pages to ${OUT}/ (${(fs.readdirSync(OUT).reduce((a, f) => a + fs.statSync(path.join(OUT, f)).size, 0) / 1e6).toFixed(1)} MB)`);

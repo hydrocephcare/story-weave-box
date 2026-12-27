@@ -31,6 +31,10 @@ import {
   ChevronDown, ChevronRight, FileText, HelpCircle, Sparkles, GitMerge, Settings2, ImagePlus, X, Eye, EyeOff, Lock,
 } from "lucide-react";
 import ShareButtons from "@/components/ShareButtons";
+import ArticleRail, { railGrid } from "@/components/ArticleRail";
+import Contents from "@/components/Contents";
+import RelatedReading, { type Related } from "@/components/RelatedReading";
+import TopicPractice, { topicEssays, topicMcqs, useTopicOf } from "@/components/TopicPractice";
 import ArticleComments from "@/components/ArticleComments";
 import { Countdown, HtmlEmbed, VimeoEmbed, PasswordGate, ContentToc } from "@/components/ContentExtras";
 import { motion, AnimatePresence } from "framer-motion";
@@ -496,25 +500,6 @@ function InlineAnswerBlock({ raw }: { raw: string }) {
 }
 
 /** Six notes to read next, each with its own picture. */
-function RelatedNotes({ articles }: { articles: any[] }) {
-  const pictures = usePictures("article");
-  const list = Array.from(new Map(articles.filter((a) => a?.id).map((a) => [String(a.title || a.id).trim().toLowerCase(), a])).values()).slice(0, 6);
-  return (
-    <section className="mt-14" aria-labelledby="read-next">
-      <h2 id="read-next" className="font-serif text-2xl font-bold">Read next</h2>
-      <ul className="mt-4 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
-        {list.map((a) => (
-          <li key={a.id}><Link to={buildBlogPath(a)} className="group block">
-            <PictureThumb picture={pictures?.(a.id) ?? null} title={`${a.title} ${a.category}`} size={500} className="aspect-[16/10] w-full rounded-xl" />
-            <span className="mt-2.5 block font-semibold leading-snug group-hover:text-primary">{decodeEntities(a.title || "")}</span>
-            <span className="mt-0.5 block text-xs text-muted-foreground">{getCategoryDisplayName(a.category)}</span>
-          </Link></li>
-        ))}
-      </ul>
-    </section>
-  );
-}
-
 /* ─── Classic magazine-style article hero ─── */
 function ClassicHero(props: { cover?: OwnPicture | null; imageHint?: string; minutes?: number; studyText?: string; studyPath?: string; articleId?: string; summaryId?: string; title: string; image: string; date: string; unit: string; shareUrl: string; description: string; category?: string; paperLine?: string; band?: boolean; aiReviewStatus?: string; aiReviewCount?: number; verificationStatus?: string }) {
   return <ClassicHeroInner {...props} />;
@@ -1440,29 +1425,6 @@ function QuestionIndex() {
 }
 
 /* ─── Sidebar TOC ─── */
-function SidebarToc({ items, activeId }: { items: TocItem[]; activeId: string }) {
-  if (items.length < 1) return null;
-  return (
-    <nav className="space-y-0.5">
-      <p className="mb-3 pl-4 text-sm font-bold text-muted-foreground">On this page</p>
-      {items.map(item => (
-        <a
-          key={item.id}
-          href={`#${item.id}`}
-          className={`block text-[15px] leading-snug py-1.5 pl-4 border-l-2 transition-colors ${
-            activeId === item.id
-              ? "border-primary text-primary font-medium"
-              : "border-transparent text-muted-foreground hover:text-foreground hover:border-muted-foreground/30"
-          }`}
-        >
-          {item.text}
-        </a>
-      ))}
-    </nav>
-  );
-}
-
-
 /* ─── Main BlogPost component ─── */
 export default function BlogPost() {
   const { slug } = useParams();
@@ -1485,6 +1447,7 @@ export default function BlogPost() {
   const [suggestion, setSuggestion] = useState<{ id: string; title: string; path: string } | null>(null);
   const [loading, setLoading] = useState(true);
   const [actionLoading, setActionLoading] = useState<string | null>(null);
+  const pageTopic = useTopicOf(article?.title);
   const [related, setRelated] = useState<{ articles: any[]; flashcards: any[]; mcqs: any[]; essays: any[] }>({ articles: [], flashcards: [], mcqs: [], essays: [] });
   const [activeSection, setActiveSection] = useState("");
   // long notes are shown in slices; the contents list is watched again once the last slice is in
@@ -2123,7 +2086,12 @@ export default function BlogPost() {
     return parts.join(" · ");
   })();
   const isPastPaperPage = /^(?:past paper|exam paper|question paper)$/i.test(String((article as any).content_type || "").trim()) || Boolean(paperLine);
-  const hasRelated = related.flashcards.length > 0 || related.mcqs.length > 0;
+  const reading: Related[] = [
+    ...(pageTopic?.src ?? []).filter((x) => x.m).slice(0, 5).map((x) => ({ to: x.u, title: cleanNoteTitle(x.t), detail: [x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
+    ...related.articles.slice(0, 6).map((a: any) => ({ to: buildBlogPath(a), title: decodeEntities(a.title || ""), detail: getCategoryDisplayName(a.category), kind: "article" as const, id: a.id })),
+    ...related.mcqs.slice(0, 3).map((m: any) => ({ to: buildMcqPath(m), title: m.title, detail: `MCQs${m.question_count ? ` · ${m.question_count} questions` : ""}`, kind: "mcq" as const, id: m.id })),
+    ...related.flashcards.slice(0, 2).map((f: any) => ({ to: buildFlashcardPath(f), title: f.title, detail: "Flashcards", kind: "flashcard" as const, id: f.id })),
+  ];
   const articleEssay = related.essays?.[0];
   // stored practice questions that are really headings or plain statements (made badly from the notes) are not shown
   const realEssay = (q: any) => {
@@ -2136,7 +2104,8 @@ export default function BlogPost() {
   // a picture already shown beside the title is not shown a second time in the text
   const heroImage = paperLine || pictures[0] ? "" : usableImage(article);
   const fileOf = (url: string) => url.split(/[?#]/)[0].split("/").pop()!.replace(/^\d+px-/, "").toLowerCase();
-  const bodyText = heroImage ? (article.content || "").replace(/!\[[^\]]*\]\(([^)\s]+)\)/g, (m, url: string) => (fileOf(url) === fileOf(heroImage) ? "" : m)) : article.content || "";
+  const ownText = (article.content || "").replace(/!\[[^\]]*Image from the Wikipedia article[^\]]*\]\([^)\s]+\)/g, "");
+  const bodyText = heroImage ? ownText.replace(/!\[[^\]]*\]\(([^)\s]+)\)/g, (m, url: string) => (fileOf(url) === fileOf(heroImage) ? "" : m)) : ownText;
   const bandHero = !slideDeck && !(article as any).password_protected;
   const heroEl = (
     <ClassicHero
@@ -2216,17 +2185,11 @@ export default function BlogPost() {
 
       {/* Main layout */}
       <div className="mx-auto max-w-6xl px-5 py-5 pb-20 sm:py-8 lg:pb-12">
-        <div className={slideDeck || toc.length < 3 ? "" : "lg:grid lg:grid-cols-[12.5rem_minmax(0,1fr)] lg:gap-12"}>
-          {!slideDeck && toc.length >= 3 && (
-            <aside className="hidden lg:block">
-              <div className="sticky top-24 max-h-[calc(100dvh-7rem)] space-y-4 overflow-y-auto pr-1">
-                <SidebarToc items={toc} activeId={activeSection} />
-              </div>
-            </aside>
-          )}
-
+        <div className={slideDeck || toc.length < 3 ? "" : railGrid}>
+          {!slideDeck && toc.length >= 3 && <ArticleRail items={toc.map((t) => ({ id: t.id, t: t.text }))} next={reading} here={article.title} />}
           <article id="section-top" className={slideDeck ? "min-w-0" : "min-w-0"}>
             {toc.length < 3 && !slideDeck && <div className="mb-5"><QuestionIndex /></div>}
+            {!slideDeck && toc.length >= 3 && <Contents items={toc.map((t) => ({ id: t.id, t: t.text }))} className="mb-7" />}
             <Countdown data={(article as any).countdown} />
             <PasswordGate
               enabled={(article as any).password_protected}
@@ -2308,6 +2271,15 @@ export default function BlogPost() {
               </div>
             )}
 
+            {!isPastPaperPage && !(article as any).password_protected && (
+              <TopicPractice className="mt-14" name={pageTopic?.n ?? cleanMetaTitle(article)} mcqs={topicMcqs(pageTopic)} essays={[
+                ...[...essaySaqs, ...essayLaqs].map((q: any) => ({ q: q.question || "", a: q.model_answer || q.answer || "", marks: q.marks ?? null })),
+                ...topicEssays(pageTopic),
+              ]} />
+            )}
+
+            <RelatedReading className="mt-14" here={article.title} items={reading} />
+
             <div className="mt-10 pt-6 border-t border-border">
               <div className="mb-5"><HelpfulVote resourceType="article" resourceId={article.id} /></div>
               <ShareButtons
@@ -2318,94 +2290,14 @@ export default function BlogPost() {
               />
             </div>
 
-            {(essaySaqs.length > 0 || essayLaqs.length > 0) && (
-              <section className="mt-12 border-t border-border pt-6">
-                <div className="flex items-center gap-2 mb-4">
-                  <HelpCircle className="h-4 w-4 text-primary" />
-                  <h2 className="font-serif text-xl font-bold text-foreground">Practice Essay Questions</h2>
-                </div>
-                {essaySaqs.length > 0 && (
-                  <div className="mb-6">
-                    <p className="text-sm font-semibold text-muted-foreground mb-3">Short Answer Questions</p>
-                    <div className="space-y-2">
-                      {essaySaqs.map((q: any, i: number) => (
-                        <EssayQuestion
-                          key={`saq-${i}`}
-                          number={`${i + 1}`}
-                          question={q.question || ""}
-                          answer={q.model_answer || q.answer || ""}
-                        />
-                      ))}
-                    </div>
-                  </div>
-                )}
-                {essayLaqs.length > 0 && (
-                  <div>
-                    <p className="text-sm font-semibold text-muted-foreground mb-3">Long Answer Questions</p>
-                    <div className="space-y-2">
-                      {essayLaqs.map((q: any, i: number) => (
-                        <EssayQuestion
-                          key={`laq-${i}`}
-                          number={`${i + 1}`}
-                          question={q.question || ""}
-                          answer={q.model_answer || q.answer || ""}
-                        />
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </section>
-            )}
-
+            {(article as any).comments_enabled !== false && <ArticleComments articleId={article.id} />}
             <BooksForPage text={`${article.title} ${(article.content || "").slice(0, 4000)}`} className="mt-12" />
             <AdSlot />
             {!isPastPaperPage && <TopicGame title={article.title} category={article.category} content={article.content || ""} className="mt-10" />}
             {!isPastPaperPage && <NoteTopics text={article.content || ""} title={article.title} className="mt-10" />}
             <SponsorLine className="mt-8" />
 
-            {hasRelated && (
-              <div className="mt-12 border-t border-border pt-6">
-                <div className="flex items-center gap-2 mb-4">
-                  <FileText className="h-4 w-4 text-primary" />
-                  <h3 className="font-semibold text-foreground">Continue Learning</h3>
-                </div>
-                <div className="space-y-4">
-                  {related.flashcards.length > 0 && (
-                    <div>
-                      <p className="text-sm font-semibold text-muted-foreground mb-2">Flashcards</p>
-                      <div className="space-y-1.5">
-                        {related.flashcards.map((f: any) => (
-                          <Link key={f.id} to={buildFlashcardPath(f)} className="flex items-center gap-3 rounded-lg border border-border p-3 hover:border-primary/40 hover:bg-muted/30 transition-colors">
-                            <GraduationCap className="h-4 w-4 text-primary shrink-0" />
-                            <span className="truncate text-sm font-medium text-foreground">{f.title}</span>
-                            {(f.cards as any[])?.length > 0 && <span className="ml-auto text-xs text-muted-foreground">{(f.cards as any[]).length} cards</span>}
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                  {related.mcqs.length > 0 && (
-                    <div>
-                      <p className="text-sm font-semibold text-muted-foreground mb-2">MCQ Quizzes</p>
-                      <div className="space-y-1.5">
-                        {related.mcqs.map((m: any) => (
-                          <Link key={m.id} to={buildMcqPath(m)} className="flex items-center gap-3 rounded-lg p-2.5 hover:bg-muted/40 transition-colors">
-                            <ListChecks className="h-4 w-4 text-primary shrink-0" />
-                            <span className="truncate text-sm font-medium text-foreground">{m.title}</span>
-                            {m.question_count > 0 && <span className="ml-auto text-xs text-muted-foreground">{m.question_count} Qs</span>}
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </div>
-            )}
-
-            {related.articles && related.articles.length > 0 && <RelatedNotes articles={related.articles} />}
-
             {!slideDeck && <ArticleNav id={article.id} category={article.category} createdAt={(article as any).created_at} />}
-            {(article as any).comments_enabled !== false && <ArticleComments articleId={article.id} />}
             {!slideDeck && !isPastPaperPage && (
               <ConnectedLearning className="mt-14" target={{ id: `note:${article.id}`, title: article.title, where: article.category, year: Number((yearName || "").match(/[1-6]/)?.[0]) || null }} />
             )}

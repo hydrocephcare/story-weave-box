@@ -336,9 +336,17 @@ export default async function handler(req, res) {
       if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;
       return res.status(500).json({ status: "failed", reason: "topic_validation" });
     }
-    const rows = await getDb()`SELECT public.publish_topic_page(
-      ${slug}, ${name.slice(0, 80)}, ${category}, ${JSON.stringify(data.page)}::jsonb, ${String(data.page.model || "groq").slice(0, 60)}
-    ) AS result`;
+    // publish_topic_page only accepts a signed-in caller. A visitor's page has passed the same checks and the visitor limits
+    // above, so the server saves it itself; asking the function refused every one of them and wasted the AI quota.
+    const model = String(data.page.model || "groq").slice(0, 60);
+    const rows = token
+      ? await getDb()`SELECT public.publish_topic_page(
+          ${slug}, ${name.slice(0, 80)}, ${category}, ${JSON.stringify(data.page)}::jsonb, ${model}
+        ) AS result`
+      : (await getDb()`UPDATE public.topic_pages
+          SET content = ${JSON.stringify(data.page)}::jsonb, status = 'published', model = ${model}, generator_model = ${model}, reviewed = false,
+              ai_review_status = 'passed', ai_review_model = ${String(data.page.aiReview?.model || "").slice(0, 60)}, ai_reviewed_at = now(), updated_at = now()
+          WHERE slug = ${slug} AND status = 'generating' RETURNING slug`).map(() => ({ result: { ok: true, existing: false } }));
     const saved = rows[0]?.result;
     if (!saved?.ok) {
       if (!token || claimedIncompletePublished || claimedFreshRow) await getDb()`UPDATE public.topic_pages SET status = ${claimedIncompletePublished ? "published" : "failed"}, updated_at = now() WHERE slug = ${slug} AND status = 'generating'`;

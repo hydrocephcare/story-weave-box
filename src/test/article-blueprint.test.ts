@@ -15,8 +15,8 @@ describe("subject-aware article blueprints", () => {
     const blueprint = getArticleBlueprint("Peptic Ulcer Disease", "Internal Medicine");
     expect(blueprint.domain).toBe("clinical");
     expect(blueprint.scope).toBe("comprehensive");
-    expect(blueprint.minimumWords).toBe(750);
-    expect(blueprint.minimumSections).toBe(8);
+    expect(blueprint.minimumWords).toBe(1200);
+    expect(blueprint.minimumSections).toBe(10);
     expect(blueprint.minimumQuestions).toBe(8);
     expect(blueprint.requiredAreas.join(" ")).toContain("pathophysiology");
     expect(blueprint.requiredAreas.join(" ")).toContain("differential diagnosis");

@@ -517,7 +517,8 @@ body.no-copy img {
   line-height: 1.55;
 }
 .note-body .note-table-fit table { min-width: 100%; }
-.note-body .note-table-wide table { min-width: 44rem; width: max-content; }
+.note-body .note-table-wide table { min-width: 44rem; width: 100%; }
+.note-body .note-table-wide td { min-width: 9.5rem; }
 .note-body .note-table th {
   position: sticky;
   top: 0;
@@ -653,8 +654,8 @@ html.a11y-calm *, html.a11y-calm *::before, html.a11y-calm *::after { animation:
 a.topic-link { text-decoration: none; border-bottom: 1.5px solid hsl(var(--primary) / 0.45); color: inherit; }
 a.topic-link:hover { background: hsl(var(--primary) / 0.1); border-bottom-color: hsl(var(--primary)); }
 /* a topic mentioned inside a note: a highlighter stripe that opens the topic's own page */
-a.topic-link { text-decoration: none; color: inherit; border-bottom: 0; background: linear-gradient(transparent 58%, hsl(var(--primary) / 0.22) 58%); border-radius: 2px; padding: 0 0.12em; transition: background 0.15s; }
-a.topic-link:hover, a.topic-link:focus-visible { background: linear-gradient(transparent 0%, hsl(var(--primary) / 0.22) 0%); }
+a.topic-link { text-decoration: none; color: inherit; border-bottom: 1.5px solid hsl(var(--primary) / 0.5); transition: background 0.15s; }
+a.topic-link:hover, a.topic-link:focus-visible { background: hsl(var(--primary) / 0.12); }
 
 .note-body .note-figure { margin: 1.4rem 0; overflow: hidden; border: 1px solid hsl(var(--border)); border-radius: 1rem; background: #fff; }
 .note-body .note-figure img { display: block; width: 100%; max-height: 26rem; object-fit: contain; background: #fff; }
@@ -773,14 +774,16 @@ body[data-scroll-locked] [data-floating-helper] { display: none !important; }
 /* ── Study-note reading comfort: larger, clearer typography ────────────────
    Applies to static Year 1–6 notes and note previews, without enlarging
    compact navigation, metadata, or past-paper question layouts. */
-.note-body:not(.paper-body) {
-  font-size: 1.125rem;
-  line-height: 1.82;
-}
+.note-body:not(.paper-body),
 .note-body:not(.paper-body) p,
-.note-body:not(.paper-body) li {
-  font-size: 1.125rem;
-  line-height: 1.82;
+.note-body:not(.paper-body) li,
+.article-reader p,
+.article-reader li,
+.topic-article .topic-prose,
+.topic-article .topic-prose p,
+.topic-article .topic-prose li {
+  font-size: 1.25rem;
+  line-height: 1.75;
 }
 .note-body:not(.paper-body) h1 { font-size: 2.25rem; }
 .note-body:not(.paper-body) h2 {
@@ -792,16 +795,21 @@ body[data-scroll-locked] [data-floating-helper] { display: none !important; }
   line-height: 1.35;
 }
 .note-body:not(.paper-body) h4 { font-size: 1.2rem; }
-.note-body:not(.paper-body) .note-table table { font-size: 1rem; line-height: 1.65; }
+.note-body:not(.paper-body) .note-table table { font-size: 1.125rem; line-height: 1.6; }
 .note-body:not(.paper-body) .note-table th,
 .note-body:not(.paper-body) .note-table td { padding: 0.85rem 1rem; }
 
 @media (max-width: 640px) {
-  .note-body:not(.paper-body) { font-size: 1.0625rem; line-height: 1.8; }
+  .note-body:not(.paper-body),
   .note-body:not(.paper-body) p,
-  .note-body:not(.paper-body) li { font-size: 1.0625rem; line-height: 1.8; }
+  .note-body:not(.paper-body) li,
+  .article-reader p,
+  .article-reader li,
+  .topic-article .topic-prose,
+  .topic-article .topic-prose p,
+  .topic-article .topic-prose li { font-size: 1.15rem; line-height: 1.7; }
   .note-body:not(.paper-body) h1 { font-size: 1.9rem; }
   .note-body:not(.paper-body) h2 { font-size: 1.6rem; }
   .note-body:not(.paper-body) h3 { font-size: 1.25rem; }
-  .note-body:not(.paper-body) .note-table table { font-size: 0.96rem; }
+  .note-body:not(.paper-body) .note-table table { font-size: 1.03rem; }
 }

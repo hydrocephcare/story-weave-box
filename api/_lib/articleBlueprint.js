@@ -1,3 +1,4 @@
+import { planSections, sectionBrief } from "../../supabase/functions/_shared/topicPlan.js";
 import { LAYOUT_RULES } from "../../src/lib/noteClean.js";
 const DISEASE_TERMS = /\b(disease|disorder|syndrome|cancer|carcinoma|malignancy|infection|failure|ulcer|pneumonia|hepatitis|nephritis|stroke|diabetes|asthma|tuberculosis|pre-?eclampsia|eclampsia|sepsis|shock|PUD|COPD|CKD|AKI|CHF|ACS|MI|TB|HIV)\b/i;
 const FOCUSED_TERMS = /\b(score|scale|sign|symptom|tenderness|rigidity|guarding|reflex|test|criteria|grading|staging|index|formula|range|maneuver|manoeuvre|single procedure|single investigation|interpretation|comparison)\b/i;
@@ -144,7 +145,7 @@ export function getArticleBlueprint(title, category = "") {
   const focused = !disease && FOCUSED_TERMS.test(titleText);
   const scope = disease ? "comprehensive" : focused ? "focused" : "standard";
   const minimum = scope === "comprehensive"
-    ? { words: 750, sections: 8, questions: 8, questionRange: "8–10" }
+    ? { words: 1200, sections: 10, questions: 8, questionRange: "8–10" }
     : scope === "focused"
       ? { words: 350, sections: 4, questions: 4, questionRange: "4–6" }
       : { words: 550, sections: 6, questions: 6, questionRange: "6–8" };
@@ -155,6 +156,8 @@ export function getArticleBlueprint(title, category = "") {
   for (const key of domains) {
     for (const area of AREAS[key] || AREAS.clinical) if (!requiredAreas.includes(area)) requiredAreas.push(area);
   }
+  // the same key areas a topic page on this subject has, chosen from what it is (life cycle for a parasite, staging for a cancer…)
+  const plan = focused ? null : planSections(disease || domain === "clinical" ? "disease" : domain, titleText, categoryText);
   const labels = domains.map((key) => key === "publicHealth" ? "public health" : key === "obstetrics" ? "obstetrics and gynaecology" : key === "paediatrics" ? "paediatrics and neonatology" : key === "investigation" ? "clinical investigation" : key);
   return {
     domain: labels.join(" + "),
@@ -163,7 +166,8 @@ export function getArticleBlueprint(title, category = "") {
     minimumSections: minimum.sections,
     minimumQuestions: minimum.questions,
     questionRange: minimum.questionRange,
-    requiredAreas
+    requiredAreas,
+    plan
   };
 }
 
@@ -173,6 +177,7 @@ export function formatArticleBlueprint(blueprint, { layout = false } = {}) {
     "Primary subject: " + blueprint.domain + ". Scope: " + blueprint.scope + ".",
     "Minimum quality gate: " + blueprint.minimumWords + " meaningful words, " + blueprint.minimumSections + " substantive numbered sections and " + blueprint.minimumQuestions + " answered exam questions.",
     "Cover the relevant areas: " + blueprint.requiredAreas.join("; ") + ".",
+    ...(blueprint.plan ? ["Key sections for this topic, in this order (leave one out only when it truly does not apply): " + blueprint.plan.map((h, i) => (i + 1) + ". " + h).join("; ") + ". " + sectionBrief(blueprint.plan)] : []),
     "Combine overlapping areas naturally. Omit genuinely irrelevant areas rather than adding empty headings or padding."
   ].join("\n");
 }

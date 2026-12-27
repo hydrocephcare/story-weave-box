@@ -61,6 +61,7 @@ describe("public guest topic generation", () => {
       if (query.includes("SELECT count(*)")) return Promise.resolve([{ total: 0 }]);
       if (query.includes("INSERT INTO public.topic_pages")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
       if (query.includes("SELECT public.publish_topic_page")) return Promise.resolve([{ result: { ok: true, existing: false } }]);
+      if (query.includes("SET content =")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
       if (query.includes("UPDATE public.topic_pages SET status = 'generating'")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
       if (query.includes("UPDATE public.topic_pages")) return Promise.resolve([]);
       return Promise.resolve([]);
@@ -77,6 +78,8 @@ describe("public guest topic generation", () => {
 
     expect(res.statusCode).toBe(200);
     expect(res.body).toMatchObject({ status: "published", saved: true, slug: "nephrotic-syndrome" });
+    // the sign-in-only database function refuses visitors, so it must not be asked
+    expect(mocks.sql.mock.calls.some(([q]) => q.join(" ").includes("publish_topic_page"))).toBe(false);
     const gatewayCall = mocks.fetch.mock.calls.find(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"));
     expect(gatewayCall).toBeDefined();
     expect(JSON.parse(gatewayCall[1].body)).toMatchObject({ task: "public_topic", name: "Nephrotic syndrome" });
@@ -99,6 +102,7 @@ describe("public guest topic generation", () => {
       if (query.includes("SELECT status, content")) return Promise.resolve([{
         status: "published", content: legacyPage, updated_at: new Date().toISOString(), name: "Nephrotic syndrome",
       }]);
+      if (query.includes("SET content =")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
       if (query.includes("UPDATE public.topic_pages SET status = 'generating'")) return Promise.resolve([{ slug: "nephrotic-syndrome" }]);
       if (query.includes("SELECT public.publish_topic_page")) return Promise.resolve([{ result: { ok: true, existing: false } }]);
       return Promise.resolve([]);

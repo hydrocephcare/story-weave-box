@@ -5,13 +5,18 @@ import { useReadLog } from "@/lib/readLog";
 import SaveTopicButton from "@/components/SaveTopicButton";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
 import MyNotesBox from "@/components/MyNotesBox";
-import { useScrollSpy } from "@/hooks/useScrollSpy";
 import BooksForPage from "@/components/BooksForPage";
 import SponsorLine from "@/components/SponsorLine";
 import AdSlot from "@/components/AdSlot";
 import StudyTools from "@/components/StudyTools";
 import OwnFigure from "@/components/OwnFigure";
 import { useOwnPictures } from "@/lib/pictures";
+import ArticleRail, { railGrid } from "@/components/ArticleRail";
+import Contents from "@/components/Contents";
+import NoteComments from "@/components/NoteComments";
+import { cleanTitle } from "@/components/NoteRow";
+import RelatedReading, { type Related } from "@/components/RelatedReading";
+import TopicPractice, { McqList, tidyMcqs, topicEssays, topicMcqs, type PracticeEssay, type PracticeMcq } from "@/components/TopicPractice";
 import OutlineLine from "@/components/OutlineLine";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -24,7 +29,6 @@ import { openSubscribePrompt } from "@/lib/subscribe-prompt";
 import { DOMAIN_STYLE, imageCaption, type DeepNotes, rememberTopic, slugFromName, topicPath, useTopicIndex, useTopicPage, type TopicIndexItem, type TopicQuestion } from "@/lib/topics";
 import { useWebMedia } from "@/lib/webMedia";
 import { Answer } from "@/components/ai/AnswerText";
-import { rebalanceMcqAnswerLetters } from "@/lib/store";
 import { useAuth } from "@/hooks/useAuth";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
@@ -101,69 +105,13 @@ function Bullets({ items, self = "" }: { items: string[]; self?: string }) {
 
 function TestTable({ rows }: { rows: { a: string; b: string }[] }) {
   return (
-    <dl className="topic-facts space-y-4">
-      {rows.map((r, i) => (
-        <div key={i}><dt className="font-semibold text-foreground">{r.a}</dt><dd className="mt-1 text-foreground/80">{r.b}</dd></div>
-      ))}
-    </dl>
-  );
-}
-
-function Mcq({ q, n, topic }: { q: TopicQuestion; n: number; topic?: string }) {
-  const [pick, setPick] = useState<number | null>(null);
-  const done = pick !== null;
-  return (
-    <article className="py-1">
-      <p className="text-xs font-bold text-muted-foreground">Question {n}</p>
-      <h3 className="mt-1.5 text-[17px] font-semibold leading-snug text-foreground">{q.q}</h3>
-      <ul className="mt-4 grid gap-2">
-        {q.o.map((o, i) => {
-          const right = i === q.a, chosen = pick === i;
-          return (
-            <li key={i}>
-              <button type="button" disabled={done} onClick={() => setPick(i)} aria-pressed={chosen}
-                className={cn("flex w-full items-start gap-3 rounded-xl border px-4 py-3 text-left text-[15px] leading-snug transition",
-                  !done && "border-border hover:border-primary/60 hover:bg-primary/5",
-                  done && right && "border-emerald-500/60 bg-emerald-500/10",
-                  done && chosen && !right && "border-red-500/60 bg-red-500/10",
-                  done && !chosen && !right && "border-border opacity-60")}>
-                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-muted text-[11px] font-bold">{"ABCDE"[i]}</span>
-                <span className="min-w-0 flex-1">{o}</span>
-                {done && right && <Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" aria-label="Correct answer" />}
-                {done && chosen && !right && <X className="mt-0.5 h-4 w-4 shrink-0 text-red-600" aria-label="Your answer" />}
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-      {done && (
-        <div className="mt-4 rounded-xl bg-muted/70 p-4 text-[15px] leading-relaxed" role="status">
-          <p className="font-bold">{pick === q.a ? "Correct." : `Not quite. The answer is ${"ABCDE"[q.a]}.`}</p>
-          {q.e && <p className="mt-1 text-muted-foreground">{q.e}</p>}
-          {q.u && <Link to={q.u} className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">From: {q.s} <ChevronRight className="h-3.5 w-3.5" /></Link>}
-        </div>
-      )}
-      {done && <TopicRevisionAction question={q.q} options={q.o} explanation={q.e} correctAnswer={q.o[q.a]} category={topic} parentTopic={topic} compact />}
-    </article>
-  );
-}
-
-/** A model answer that arrived as one run of text ("a) **Epidemiology** … b) **Classification** … * item * item") laid out as paragraphs and bullet lists. */
-function prettyAnswer(m: string): string {
-  return m.replace(/\r/g, "").replace(/\s+\*\s+(?=\S)/g, "\n- ").replace(/([.:;)])\s+(?=[a-eA-E]\)\s)/g, "$1\n\n").replace(/(\*\*)\s+(?=\*\*[A-Z])/g, "$1\n\n").replace(/\n{3,}/g, "\n\n").trim();
-}
-/** A question cut off in the middle of a sentence ends with an ellipsis, not a dangling word. */
-const tidyQuestion = (q: string) => { const t = q.replace(/\s+/g, " ").trim(); return /[?.:!)…]$/.test(t) ? t : `${t}…`; };
-
-function Written({ q, m, k, u, s }: { q: string; m: string; k: number | null; u: string; s: string }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <article className="py-1">
-      <p className="text-xs font-bold text-muted-foreground">Written question{k ? ` · ${k} marks` : ""}</p>
-      <h3 className="mt-1.5 text-[17px] font-semibold leading-snug">{tidyQuestion(q)}</h3>
-      <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-border px-4 py-1.5 text-sm font-bold hover:border-primary/60">{open ? "Hide model answer" : "Show model answer"}</button>
-      {open && <div className="mt-3 text-[16px] leading-relaxed text-foreground/85"><Answer text={prettyAnswer(m) + (m.length >= 699 ? "…" : "")} /><Link to={u} className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">Full answer: {s} <ChevronRight className="h-3.5 w-3.5" /></Link></div>}
-    </article>
+    <div className="overflow-hidden rounded-xl border border-border">
+      <dl>
+        {rows.map((r, i) => (
+          <div key={i} className="grid gap-x-8 gap-y-1 border-b border-border px-5 py-3.5 last:border-b-0 odd:bg-muted/50 sm:grid-cols-[minmax(0,17rem)_minmax(0,1fr)]"><dt className="text-[1.1rem] font-bold leading-snug sm:text-[1.15rem]">{r.a}</dt><dd className="text-[1.1rem] leading-relaxed text-foreground/85 sm:text-[1.15rem]">{r.b}</dd></div>
+        ))}
+      </dl>
+    </div>
   );
 }
 
@@ -249,8 +197,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
     );
   }
   // pages saved before the answer letters were dealt by the site are evened out as they are shown (a fair page is shown as saved)
-  const deepMcqs = rebalanceMcqAnswerLetters((deep.mcqs ?? []).map((m) => ({ q: m.q, o: m.o, a: m.a, e: m.e, u: "", s: "", question: m.q, options: m.o, correct_answer: m.a, explanation: m.e })))
-    .map((b) => ({ q: b.q, o: b.options as string[], a: b.correct_answer as number, e: b.e, u: "", s: "" }));
+  const deepMcqs = tidyMcqs(deep.mcqs ?? []);
   const vivas: { q: string; a: string; hot?: boolean; past?: boolean }[] = deep.vivas?.length ? deep.vivas : deep.exam.map((t) => { const i = t.search(/\?\s[—–]\s/); return i > 0 ? { q: t.slice(0, i + 1), a: t.slice(i + 1).replace(/^\s[—–]\s/, "") } : { q: t, a: "" }; });
   const counts: [number, string][] = [[vivas.length, "viva questions"], [deep.mcqs?.length ?? 0, "MCQs"], [deep.cases?.length ?? 0, "cases"], [deep.facts?.length ?? 0, "numbers to memorise"]];
   const shown = canRead ? deep.sections : deep.sections.slice(0, 1);
@@ -294,7 +241,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
           )}
           {(deep.mcqs?.length ?? 0) > 0 && (
             <Section id="deep-mcqs" title="Test yourself: MCQs" deep>
-              <div className="space-y-8">{deepMcqs.map((m, i) => <Mcq key={m.q} n={i + 1} q={m} topic={name} />)}</div>
+              <McqList mcqs={deepMcqs} topic={name} />
             </Section>
           )}
           {(deep.cases?.length ?? 0) > 0 && (
@@ -412,24 +359,6 @@ function ExaminerQuestion({ n, text, q, a, hot, past }: { n: number; text?: stri
   );
 }
 
-/** The "On this page" rail: the section you are in is highlighted and a bar shows how far down you are. */
-function TopicRail({ toc }: { toc: { id: string; t: string }[] }) {
-  const spy = useScrollSpy(toc.map((t) => t.id));
-  return (
-    <aside className="hidden lg:block">
-      <nav aria-label="On this page" className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto border-l border-border text-[15px]">
-        <p className="pl-4 text-xs font-bold text-muted-foreground">On this page</p>
-        <ul className="mt-3 space-y-0.5">{toc.map((t) => <li key={t.id}><a href={`#${t.id}`} aria-current={spy.active === t.id ? "location" : undefined} className={`-ml-px block border-l-2 py-1.5 pl-4 font-medium transition-colors hover:border-primary hover:text-foreground ${spy.active === t.id ? "border-primary font-bold text-primary" : "border-transparent text-muted-foreground"}`}>{t.t}</a></li>)}</ul>
-        <div className="mt-5 pl-4 pr-1">
-          <div className="flex items-center justify-between text-xs font-bold text-muted-foreground"><span>Reading</span><span>{spy.progress}%</span></div>
-          <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuenow={spy.progress} aria-valuemin={0} aria-valuemax={100} aria-label="How far down this page you are"><div className="h-full rounded-full bg-primary transition-[width] duration-200" style={{ width: `${spy.progress}%` }} /></div>
-          <button type="button" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="mt-3 block w-full text-left text-xs font-bold text-muted-foreground hover:text-primary">↑ Back to top</button>
-        </div>
-      </nav>
-    </aside>
-  );
-}
-
 export default function TopicPage() {
   const { slug = "" } = useParams();
   const [shared, setShared] = useState("");
@@ -447,14 +376,12 @@ export default function TopicPage() {
   useEffect(() => { if (!fresh) return; setShowFresh(true); const t = setTimeout(() => setShowFresh(false), 9000); return () => clearTimeout(t); }, [fresh]);
   useEffect(() => { document.body.classList.add("has-toc-bar"); return () => document.body.classList.remove("has-toc-bar"); }, []);
   useEffect(() => { if (topic || page) rememberTopic(slug, topic?.n ?? name); }, [slug, topic, page]); // eslint-disable-line react-hooks/exhaustive-deps
-  // practice questions: stray "Answer: B" tails removed from options, and the correct letters spread so the key never repeats
-  const qs = useMemo<TopicQuestion[]>(() => {
-    const tail = /\s*[✅✔☑✓]?\s*(?:correct\s*)?answers?\s*[:\-]?\s*\(?[A-F]\)?\b.*$/i;
-    const base = (topic?.qs ?? []).map((q) => ({ ...q, q: q.q.replace(/\s*[-–—]{2,}\s*$/, ""), question: q.q, options: q.o.map((o) => o.replace(tail, "").trim()), correct_answer: q.a, explanation: q.e }));
-    return rebalanceMcqAnswerLetters(base).map((b) => ({ q: b.q, o: b.options as string[], a: b.correct_answer as number, e: b.e, u: b.u, s: b.s }));
-  }, [topic]);
-  // the online encyclopaedia is asked for words only, and only while a topic has no page of its own; pictures come from the register
-  const media = useWebMedia(name, [...(topic?.a ?? []), ...(page?.aka ?? [])], phase !== "loading" && !page?.sections?.length);
+  const practice = useMemo<PracticeMcq[]>(() => [...topicMcqs(topic), ...(page?.mcqs ?? [])], [topic, page]);
+  const written = useMemo<PracticeEssay[]>(() => [
+    ...topicEssays(topic),
+    ...[...(page?.essays ?? []), ...(page?.saqs ?? [])].map((q) => ({ q: q.q, a: q.answer, marks: q.marks })),
+    ...(page?.exam ?? []).map((t) => { const i = t.search(/\?\s[—–]\s/); return i > 0 ? { q: t.slice(0, i + 1), a: t.slice(i + 1).replace(/^\s*[—–]\s*/, "") } : { q: "", a: "" }; }),
+  ], [topic, page]);
   const pictures = useOwnPictures("topic", slug);
   const hero = pictures[0] ?? null;
   const subject = topic?.c ?? (page as { subject?: string } | null)?.subject ?? "";
@@ -463,11 +390,11 @@ export default function TopicPage() {
 
   const summary = useMemo(() => {
     if (page?.summary) return page.summary;
-    // a clean definition beats a line lifted from an exam question, so the web summary comes before the site's own snippet
     const own = topic?.sec?.[0]?.b?.[0];
     if (own && own.length >= 60) return own;
-    return media?.extract ?? "";
-  }, [page, topic, media]);
+    const line = topic?.lead?.t ?? "";
+    return line.length >= 60 && !/[:?]\s*$/.test(line) ? line : "";
+  }, [page, topic]);
 
   const related = useMemo(() => {
     const seen = new Set<string>(); const out: { s: string; n: string }[] = [];
@@ -557,29 +484,25 @@ export default function TopicPage() {
   }
 
   const aiSections = page?.sections ?? [];
-  // with no written article yet, the introduction found online is the overview, followed by its sections
-  const parts = aiSections.length || media?.sections.length || 0;
+  const parts = aiSections.length;
   // the other pictures are spread through the article: after the first section, then further down
   const figureAfter = (i: number) => { const rest = pictures.slice(1); const step = Math.max(1, Math.floor(parts / Math.max(1, rest.length))); return i % step === 0 ? rest[i / step] : undefined; };
-  const intro = (!aiSections.length && media?.intro ? media.intro.split(/\n+/).filter(Boolean) : []).map((p, i) => (i === 0 && summary && p.startsWith(summary) ? p.slice(summary.length).trim() : p)).filter(Boolean);
-  const wikiSections = !aiSections.length ? (media?.sections ?? []) : [];
   const manage = aiSections.find((s) => /manage|treat/i.test(s.h));
   const seekAfter = aiSections.length ? Math.max(0, manage ? aiSections.indexOf(manage) : aiSections.length - 1) : -1;
-  const hasStudy = Boolean(topic && (topic.sec?.length || topic.src.length || topic.sets.length || topic.imgs.length || topic.qs.length || topic.es.length));
+  const reading: Related[] = [
+    ...(topic?.src ?? []).map((x) => ({ to: x.u, title: cleanTitle(x.t), detail: [x.y ? `Year ${x.y}` : "", x.n].filter(Boolean).join(" · "), kind: "article" as const })),
+    ...related.slice(0, 8).map((r) => ({ to: topicPath(r.s), title: r.n, detail: "Topic page", kind: "topic" as const, id: r.s })),
+  ];
   const toc = view === "deep" && deep ? (canRead
     ? [...deep.sections.map((x) => ({ id: `deep-${anchor(x.h)}`, t: x.h })), ...(deep.facts?.length ? [{ id: "deep-memorise", t: "Numbers to memorise" }] : []), ...(deep.vivas?.length || deep.exam.length ? [{ id: "deep-exam", t: "Viva questions" }] : []), ...(deep.mcqs?.length ? [{ id: "deep-mcqs", t: "MCQs" }] : []), ...(deep.cases?.length ? [{ id: "deep-cases", t: "Cases" }] : [])]
     : [...deep.sections.slice(0, 1).map((x) => ({ id: `deep-${anchor(x.h)}`, t: x.h })), { id: "deep-locked", t: "Pro: the rest" }]
   ) : [
-    ...(intro.length ? [{ id: "overview", t: "Overview" }] : []),
     ...aiSections.map((s) => ({ id: anchor(s.h), t: s.h })),
-    ...wikiSections.map((w) => ({ id: anchor(w.h), t: w.h })),
-    ...(page?.exam?.length ? [{ id: "examiner", t: "Examiner questions" }] : []),
-    ...(page?.whenToSeekHelp?.length ? [{ id: "seek-help", t: "When to seek help" }] : []),
     ...(topic?.sec?.length ? [{ id: "notes-say", t: "In our notes" }] : []),
-    ...((topic && (topic.qs.length || topic.es.length)) || (page?.mcqs?.length || page?.saqs?.length || page?.essays?.length) ? [{ id: "practice", t: "Test yourself" }] : []),
+    ...(practice.length ? [{ id: "mcqs", t: "MCQs" }] : []),
+    ...(written.length ? [{ id: "essays", t: "Essay questions" }] : []),
     ...(page?.faq?.length ? [{ id: "faq", t: "Common questions" }] : []),
-    ...(hasStudy ? [{ id: "material", t: "Study material" }] : []),
-    ...(related.length ? [{ id: "related", t: "Related topics" }] : []),
+    ...(reading.length ? [{ id: "related", t: "Related reading" }] : []),
   ];
   const title = topicTitle(name, topic?.c);
   // a page that has no written overview yet, or a phrase that is not a subject, is kept out of search results until it has real content
@@ -602,16 +525,15 @@ export default function TopicPage() {
       </Helmet>
 
       <header className="bg-[hsl(var(--ink))] text-white">
-        <div className={cn("mx-auto grid max-w-6xl items-center gap-x-12 gap-y-7 px-5 pb-9 pt-6 sm:pb-12 sm:pt-8", hero && "md:grid-cols-[minmax(0,1fr)_21rem]")}>
+        <div className={cn("mx-auto grid max-w-6xl items-center gap-x-14 gap-y-8 px-5 pb-10 pt-6 sm:pt-8 lg:pb-14", hero && "lg:grid-cols-[minmax(0,1fr)_26rem]")}>
           <div className="min-w-0">
             <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-sm text-white/70"><Link to="/topics" className="hover:text-white hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden /><Link to={subject ? `/topics?subject=${encodeURIComponent(subject)}` : "/topics"} className="hover:text-white hover:underline">{style.label}</Link></nav>
-            <h1 className="mt-2 font-serif text-4xl font-bold leading-[1.08] tracking-tight [overflow-wrap:anywhere] sm:text-5xl">{name}</h1>
-            {aka.length > 0 && <p className="mt-2 text-[15px] text-white/65">Also called {aka.join(", ")}</p>}
-            {summary ? <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-white/90 sm:text-lg">{summary}</p> : writing ? <div className="mt-5 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-white/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-white/10" /></div> : null}
+            <h1 className="mt-3 text-balance font-serif text-[2.6rem] font-bold leading-[1.04] tracking-tight [overflow-wrap:anywhere] sm:text-6xl">{name}</h1>
+            {aka.length > 0 && <p className="mt-3 text-base text-white/70">Also called {aka.slice(0, 3).join(", ")}</p>}
+            {summary ? <p className={cn("mt-5 text-[1.15rem] leading-relaxed text-white/90 sm:text-xl sm:leading-relaxed", hero ? "max-w-2xl" : "max-w-3xl")}>{summary}</p> : writing ? <div className="mt-5 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-white/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-white/10" /></div> : null}
             <div className="mt-6 flex flex-wrap items-center gap-2.5 [&_button]:min-h-11 [&_a]:min-h-11">
-              {topic && topic.qs.length > 0 && <a href="#practice" className="inline-flex items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-[15px] font-bold text-slate-950 hover:brightness-105"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
+              {practice.length > 0 && <a href="#mcqs" className="inline-flex items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-[15px] font-bold text-slate-950 hover:brightness-105"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
               <button type="button" onClick={() => openAI(`Explain ${name} simply, then give me the five points an examiner expects.`)} className={darkButton}><Sparkles className="h-4 w-4" aria-hidden /> Ask Ompath AI</button>
-              <Link to={`/revision-pack?topic=${encodeURIComponent(name)}`} className={darkButton}>Revision pack</Link>
               <button type="button" onClick={async () => {
                 const url = `${SITE}${topicPath(slug)}`;
                 try { if (navigator.share) { await navigator.share({ title: `${name} | Ompath Study`, url }); return; } } catch { return; }
@@ -625,9 +547,18 @@ export default function TopicPage() {
         </div>
       </header>
 
-      <div className="topic-layout mx-auto grid max-w-6xl gap-10 px-5 pt-6 sm:pt-8 lg:grid-cols-[12.5rem_minmax(0,1fr)] lg:gap-12">
-        <TopicRail toc={toc} />
+      {(page?.glance?.length ?? 0) > 2 && (
+        <section aria-label="At a glance" className="border-b border-border bg-muted/50">
+          <dl className="mx-auto grid max-w-6xl px-5 sm:grid-cols-2 lg:grid-cols-4">
+            {page!.glance!.slice(0, 4).map((g) => (
+              <div key={g.a} className="border-b border-border py-5 last:border-b-0 sm:pr-6 lg:border-b-0 lg:border-l lg:pl-6 lg:first:border-l-0 lg:first:pl-0"><dt className="text-base font-bold text-primary">{g.a}</dt><dd className="mt-1 text-lg font-semibold leading-snug">{g.b}</dd></div>
+            ))}
+          </dl>
+        </section>
+      )}
 
+      <div className={cn("topic-layout mx-auto max-w-6xl px-5 pt-6 sm:pt-8", railGrid)}>
+        <ArticleRail items={toc} next={reading} here={name} />
         <div className="topic-article min-w-0">
           {isAdmin && page && (
             <div className="mb-4 flex flex-wrap items-center gap-2 rounded-xl border border-dashed border-primary/50 bg-primary/5 px-3 py-2 text-xs font-semibold">
@@ -640,9 +571,10 @@ export default function TopicPage() {
 
           <OutlineLine title={name} className="mb-5" />
           {(summary || aiSections.length > 0) && <StudyTools className="mb-6" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((x) => [x.h, x.p, ...(x.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
+          <Contents items={toc} className="mb-10" />
           <div className="topic-content-start space-y-4">
             {writing && <Writing name={name} />}
-            {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !intro.length && (
+            {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !topic?.sec?.length && (
               <div className="py-6">
                 <p className="font-serif text-2xl font-bold">This page is taking a moment</p>
                 <p className="mt-1 text-[16px] text-muted-foreground">Tap below to load the full write-up on {name}.</p>
@@ -664,11 +596,7 @@ export default function TopicPage() {
             )}
             {view === "deep" && page && <DeepView slug={slug} name={name} deep={deep} canRead={canRead} />}
 
-            {intro.length > 0 && (
-              <Section id="overview" title="Overview" first>
-                {intro.map((p, i) => <Paras key={i} text={p} self={slug} />)}
-              </Section>
-            )}
+            {page?.unchecked && view !== "deep" && <p role="note" className="mb-8 border-l-[3px] border-amber-500 pl-4 text-[17px] leading-relaxed text-foreground/85"><b>Awaiting its second check.</b> This page is complete enough to study from, but confirm treatment against your national guideline.</p>}
 
             {aiSections.map((s, i) => (
               <div key={`${s.h}-${i}`}>
@@ -689,23 +617,6 @@ export default function TopicPage() {
                 )}
               </div>
             ))}
-
-            {wikiSections.map((w, i) => (
-              <div key={w.h}>
-                <Section id={anchor(w.h)} title={w.h}>
-                  {w.p.map((p, j) => <Paras key={j} text={p} self={slug} />)}
-                </Section>
-                {figureAfter(i) && <OwnFigure picture={figureAfter(i)!} title={`${name}: ${w.h}`} className="mt-8" />}
-              </div>
-            ))}
-
-            {page?.exam && page.exam.length > 0 && (
-              <Section id="examiner" title="Questions an examiner may ask">
-                <ol className="space-y-5">{page.exam.map((q, i) => <ExaminerQuestion key={q} n={i + 1} text={q} />)}</ol>
-                <p className="text-sm text-muted-foreground">Try answering aloud before you scroll back up.</p>
-              </Section>
-            )}
-
 
             {topic?.rx && !aiSections.length && (
               <Section id="treatment" title="Treatment at a glance">
@@ -738,26 +649,7 @@ export default function TopicPage() {
               </Section>
             )}
 
-            {((topic && (topic.qs.length > 0 || topic.es.length > 0)) || (page?.mcqs?.length || page?.saqs?.length || page?.essays?.length)) && (
-              <Section id="practice" title={`Test yourself on ${name}`}>
-                <p className="text-base text-muted-foreground">Questions from OmpathStudy past papers, MCQ sets and the topic revision bank. Choose an answer or reveal a model answer.</p>
-                <div className="space-y-10">
-                  {qs.map((q, i) => <Mcq key={q.q} q={q} n={i + 1} topic={name} />)}
-                  {(topic?.es ?? []).map((e) => <Written key={e.q} {...e} />)}
-                  {(page?.mcqs ?? []).map((q, i) => <Mcq key={`generated-${i}-${q.q}`} n={qs.length + i + 1} topic={name} q={{ q: q.q, o: q.o, a: q.a, e: q.e, u: "", s: "OmpathStudy topic revision" }} />)}
-                  {[...(page?.saqs ?? []), ...(page?.essays ?? [])].map((q, i) => (
-                    <article key={`written-${i}-${q.q}`} className="py-1">
-                      <p className="text-xs font-bold text-muted-foreground">{i < (page?.saqs?.length ?? 0) ? "Short-answer question" : "Essay question"}{q.marks ? ` · ${q.marks} marks` : ""}</p>
-                      <h3 className="mt-1.5 text-[17px] font-semibold leading-snug">{q.q}</h3>
-                      <details className="mt-3">
-                        <summary className="inline-flex cursor-pointer list-none rounded-full border border-border px-4 py-1.5 text-sm font-bold hover:border-primary/60">Show model answer</summary>
-                        <div className="mt-3 rounded-xl bg-muted/50 p-4 text-[15px] leading-relaxed"><Answer text={prettyAnswer(q.answer)} /></div>
-                      </details>
-                    </article>
-                  ))}
-                </div>
-              </Section>
-            )}
+            <TopicPractice name={name} mcqs={practice} essays={written} className="mt-16 sm:mt-20" />
 
             {topic && topic.imgs.length > 0 && (
               <Section id="exam-images" title="Images from past papers">
@@ -779,9 +671,6 @@ export default function TopicPage() {
               </Section>
             )}
 
-            {page && <HelpfulVote slug={slug} />}
-            {page && <MyNotesBox title={name} />}
-
             {page?.faq && page.faq.length > 0 && (
               <Section id="faq" title="Common questions">
                 <div className="space-y-5">
@@ -792,14 +681,10 @@ export default function TopicPage() {
               </Section>
             )}
 
-            {topic && (topic.src.length > 0 || topic.sets.length > 0) && (
-              <Section id="material" title={`Study material on ${name}`}>
-                <ul className="space-y-4">
-                  {topic.src.map((s) => <li key={s.u}><Link to={s.u} className="group flex items-center gap-3"><span className="min-w-0 flex-1"><span className="block text-base font-bold leading-snug group-hover:text-primary">{s.t}</span><span className="mt-0.5 block text-sm text-muted-foreground">{[s.y ? `Year ${s.y}` : "", s.n].filter(Boolean).join(" · ")}</span></span><ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-primary" /></Link></li>)}
-                  {topic.sets.map((s) => <li key={s.u}><Link to={s.u} className="group flex items-center gap-3"><span className="min-w-0 flex-1"><span className="block text-base font-bold leading-snug group-hover:text-primary">{s.t}</span><span className="mt-0.5 block text-sm text-muted-foreground">{s.k === "mcq" ? "MCQ set" : "Essay questions"}{s.y ? ` · Year ${s.y}` : ""}</span></span><ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-primary" /></Link></li>)}
-                </ul>
-              </Section>
-            )}
+            <RelatedReading items={reading} here={name} className="mt-16 sm:mt-20" />
+            {page && <HelpfulVote slug={slug} />}
+            <NoteComments slug={`topic-${slug}`} title={name} />
+            {page && <MyNotesBox title={name} />}
 
             <div className="mt-14 sm:mt-20">
               <p className="flex items-center gap-2 font-serif text-[1.6rem] font-bold sm:text-[2rem]"><Sparkles className="h-5 w-5 text-primary" aria-hidden /> Study {name} with Ompath AI</p>
@@ -810,15 +695,10 @@ export default function TopicPage() {
                   ["Quiz me", `Ask me 5 exam-style MCQs on ${name}, one at a time, and mark my answers.`],
                   ["Exam questions", `What are the most likely exam questions on ${name}, with model answers?`],
                   ["Ward round", `I am presenting a patient with ${name} on a ward round. How do I present and what will the consultant ask me?`],
-                ].map(([label, q]) => <button key={label} type="button" onClick={() => openAI(q)} className="rounded-full border border-border bg-background px-4 py-2.5 text-sm font-bold transition hover:border-primary/60 hover:bg-primary/5 active:scale-[.97]">{label}</button>)}
+                ].map(([label, q]) => <button key={label} type="button" onClick={() => openAI(q)} className="rounded-full border border-border bg-background px-4 py-2.5 text-base font-bold transition hover:border-primary/60 hover:bg-primary/5 active:scale-[.97]">{label}</button>)}
+                <Link to={`/revision-pack?topic=${encodeURIComponent(name)}`} className="rounded-full border border-border bg-background px-4 py-2.5 text-base font-bold transition hover:border-primary/60 hover:bg-primary/5">Make a revision pack</Link>
               </div>
             </div>
-
-            {related.length > 0 && (
-              <Section id="related" title="Related topics">
-                <ul className="flex flex-wrap gap-2.5">{related.map((r) => <li key={r.s}><Link to={topicPath(r.s)} className="inline-flex rounded-full border border-border bg-background px-4 py-2 text-base font-semibold hover:border-primary/60 hover:text-primary">{r.n}</Link></li>)}</ul>
-              </Section>
-            )}
 
             <BooksForPage text={`${name} ${summary}`} className="mt-14 sm:mt-20" />
             <AdSlot />

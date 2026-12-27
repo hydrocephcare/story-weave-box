@@ -11,6 +11,7 @@ import { onRequest as publishingMcp } from "./api/mcp.js";
 import { onRequest as topicWriteRoute } from "./api/topic-write.js";
 import aiHandler from "../api/ai.js";
 import mergedContent from "./_lib/mergedContent.json";
+import mergedTopics from "./_lib/mergedTopics.json";
 import { handleDataApiCache } from "./_lib/dataApiCache.ts";
 
 type StoriesEnv = { DATABASE_URL?: string };
@@ -38,6 +39,8 @@ const MERGED_PAGES: Record<string, string> = { "/about": "/about-us", "/library"
 export function keptAddress(path: string): string | null {
   let plain = path;
   try { plain = decodeURIComponent(path); } catch { /* a badly encoded address is looked up as it is */ }
+  const topic = /^\/topic\/([^/]+)$/.exec(plain)?.[1], topics = mergedTopics as Record<string, string>;
+  if (topic && Object.hasOwn(topics, topic)) return `/topic/${topics[topic]}`;
   const merged = mergedContent as Record<string, string>;
   return Object.hasOwn(MERGED_PAGES, plain) ? MERGED_PAGES[plain] : Object.hasOwn(merged, plain) ? merged[plain].split("/").map(encodeURIComponent).join("/") : null;
 }
