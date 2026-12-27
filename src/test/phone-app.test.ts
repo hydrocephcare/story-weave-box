@@ -32,6 +32,15 @@ describe("saving the app for use without internet", () => {
     for (const p of ["/assets/Blog-1.js", "/api/data-cache/articles?x=1", "/api/site-data?rpc=category_counts", "/photos/a.webp"]) expect(worthSaving(o + p, o), p).toBe(true);
     for (const u of [o + "/api/paystack", o + "/api/neon-functions", o + "/login", "https://x.neonauth.aws.neon.tech/neondb/auth/get-session", "https://evil.example/assets/a.js", "nonsense"]) expect(worthSaving(u, o), u).toBe(false);
   });
+  it("saves the page behind every tab", async () => {
+    const fs = await import("node:fs");
+    const app = fs.readFileSync("src/App.tsx", "utf8"), keep = fs.readFileSync("src/app/keepOffline.ts", "utf8");
+    for (const tab of ["/blog", "/papers", "/mcqs", "/practice", "/me"]) {
+      const element = app.split("\n").find((l) => l.includes(`path="${tab}"`))!;
+      const page = [...element.matchAll(/<([A-Z]\w+)/g)].map((m) => m[1]).find((n) => !["Route", "RailLayout", "Navigate"].includes(n))!;
+      expect(keep, tab).toMatch(new RegExp(`/${page}"`));
+    }
+  });
   it("uses the same store name as the service worker", async () => {
     const fs = await import("node:fs");
     const name = /CACHE_NAME = "([^"]+)"/.exec(fs.readFileSync("public/sw.js", "utf8"))![1];
