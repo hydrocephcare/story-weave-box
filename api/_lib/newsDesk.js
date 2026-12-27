@@ -127,10 +127,25 @@ export async function saveReport(body, db) {
   return { status: 200, data: { saved: true, slug: saved[0]?.slug || slug } };
 }
 
-export async function newsTask(task, body, { db, env }) {
+/** Articles written and checked by hand and kept with the code (scripts/news/launch). Only that file is published, never text from the request; one that is already there is left alone. */
+export async function publishLaunch(db, rows) {
+  const known = await db`SELECT slug FROM public.stories WHERE slug = ANY(${rows.map((r) => r.slug)})`;
+  const have = new Set(known.map((k) => k.slug)), saved = [], held = [];
+  for (const r of rows) {
+    if (have.has(r.slug)) continue;
+    if (!r.cover_image_url || !r.content) { held.push(r.slug); continue; }
+    await db`INSERT INTO public.stories (title, slug, content, category, published, created_at, meta_title, meta_description, cover_image_url, og_image_url, reading_time_minutes, tags)
+      VALUES (${r.title}, ${r.slug}, ${r.content}, ${r.category}, true, ${r.created_at}, ${r.meta_title}, ${r.meta_description}, ${r.cover_image_url}, ${r.og_image_url}, ${r.reading_time_minutes}, ${r.tags})`;
+    saved.push(r.slug);
+  }
+  return { status: 200, data: { saved, held, already: have.size } };
+}
+
+export async function newsTask(task, body, { db, env, launch = [] }) {
   if (task === "news-known") return { status: 200, data: { reports: await knownReports(db()) } };
   if (task === "news-draft") return draftReport(body, env);
   if (task === "news-check") return checkReport(body, env);
+  if (task === "news-launch") return publishLaunch(db(), launch);
   if (task === "news-save") return saveReport(body, db());
   return null;
 }
