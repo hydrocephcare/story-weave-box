@@ -1,5 +1,6 @@
 // Topic pages: /topic/<slug> gathers everything the site teaches about one subject (a disease, a bone, a process) onto one page.
 // The files are built from the notes, MCQs and essays by scripts/topics/build-topics.mjs and served from /topics/.
+import { isGuest } from "@/lib/signedInFlag";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { buildBlogPath } from "@/lib/store";
@@ -278,6 +279,14 @@ const deslug = (slug: string) => decodeURIComponent(slug).replace(/-/g, " ").rep
 export const slugFromName = (name: string) => name.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 export async function loadStoredPage(slug: string): Promise<AiPage | null> {
+  // Guests always get the public page, so they need not wait for the sign-in check (5 seconds and more on a slow line).
+  if (isGuest() && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) && typeof fetch === "function") {
+    try {
+      const response = await fetch(`/api/site-data?topic=${encodeURIComponent(slug)}`);
+      const rows = response.ok ? ((await response.json()) as { rows?: { content?: AiPage; reviewed?: boolean }[] }).rows : null;
+      if (Array.isArray(rows)) return rows[0]?.content ? { ...rows[0].content, reviewed: Boolean(rows[0].reviewed) } : null;
+    } catch { /* the usual way still works */ }
+  }
   try {
     // The database RPC returns the public revision page to everyone and adds
     // the nested Deep Exam Notes only when the current account is entitled.

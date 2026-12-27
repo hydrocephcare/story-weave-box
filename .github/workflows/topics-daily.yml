@@ -93,7 +93,7 @@ jobs:
       - name: Generate through Supabase, independently review with Gemini, and publish topic pages to Neon
         id: topic_pages
         continue-on-error: true
-        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event.schedule == '0 2 * * *' && '45') || '35' }} --parallel=3
+        run: node scripts/topics/bulk-fill.mjs ${{ inputs.count || (github.event.schedule == '0 2 * * *' && '60') || '50' }} --parallel=3
       - name: Rebuild static topic pages with the new comprehensive AI content
         id: merge_new_topics
         continue-on-error: true

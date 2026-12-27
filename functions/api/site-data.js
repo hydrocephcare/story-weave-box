@@ -17,8 +17,14 @@ export async function onRequestGet({ request, waitUntil }) {
   const url = new URL(request.url);
   const rpc = url.searchParams.get("rpc");
   const table = url.searchParams.get("table");
+  const topic = url.searchParams.get("topic");
   let text, label;
-  if (rpc) {
+  if (topic) {
+    // asked with nobody signed in, so the database itself leaves out what guests may not see (members-only deep notes)
+    if (topic.length > 80 || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(topic)) return json({ error: "Bad topic." }, 400);
+    text = `SELECT p->'content' AS content, p->'reviewed' AS reviewed FROM public.get_topic_page('${topic}') AS p WHERE p IS NOT NULL`;
+    label = `topic|${topic}`;
+  } else if (rpc) {
     if (!RPCS[rpc]) return json({ error: "Unknown read." }, 400);
     text = RPCS[rpc]; label = rpc;
   } else {
@@ -46,6 +52,8 @@ export async function onRequestGet({ request, waitUntil }) {
     const url2 = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
     if (!url2) throw new Error("Database is not configured.");
     const rows = await neon(url2).query(text);
+    // a topic that is not written yet may be ready a minute later, so "nothing" is never kept
+    if (topic && !rows.length) return json({ rows }, 200, "miss");
     const stored = new Response(JSON.stringify({ rows }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=604800", "x-cached-at": String(Date.now()) } });
     await cache.put(key, stored.clone());
     return stored;
