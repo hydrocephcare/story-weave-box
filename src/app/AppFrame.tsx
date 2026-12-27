@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { ArrowLeft, Search } from "lucide-react";
 import { useTheme } from "next-themes";
@@ -38,7 +38,7 @@ export default function AppFrame() {
     (window as Window & { ompathGo?: typeof go }).ompathGo = go;
     return onApp("go", (m) => { if (typeof m.path === "string" && m.path.startsWith("/")) { if (m.path === window.location.pathname) window.scrollTo({ top: 0, behavior: "smooth" }); else go(m.path); } });
   }, [navigate]);
-  useEffect(() => { tellApp("page", { path: pathname, tab: tabOf(pathname), full: fullScreen(pathname), pull: canPull(pathname), root }); }, [pathname, root]);
+  useLayoutEffect(() => { tellApp("page", { path: pathname, tab: tabOf(pathname), full: fullScreen(pathname), pull: canPull(pathname), root }); }, [pathname, root]);
   useEffect(() => { tellApp("theme", { dark: resolvedTheme === "dark" }); }, [resolvedTheme]);
 
   if (fullScreen(pathname)) return null;

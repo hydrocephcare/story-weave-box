@@ -477,7 +477,7 @@ const App = () => {
             <MaintenanceGate>
             <ScrollToTop />
             <ReturnToNote />
-            <ScrollProgressBar />
+            {!inApp && <ScrollProgressBar />}
             {!inApp && <BackToTopButton />}
             <ContentProtection />
             <PurchaseResume />

@@ -16,7 +16,7 @@ export default function AppList({ title, rows }: { title: string; rows: Row[] })
     <section className="pt-6">
       <h2 className="px-5 pb-1 text-[15px] font-bold text-muted-foreground">{title}</h2>
       <ul className="divide-y divide-border border-y border-border">
-        {rows.map((r) => <li key={r.label}>{r.to ? <Link to={r.to} className={row}>{inside(r)}</Link> : r.onClick ? <button type="button" onClick={r.onClick} className={row}>{inside(r)}</button> : <div className={row}>{inside(r)}</div>}</li>)}
+        {rows.map((r) => <li key={r.label}>{r.to ? <Link to={r.to} className={row}>{inside(r)}</Link> : r.onClick ? <button type="button" onClick={r.onClick} className={row}>{inside(r)}</button> : <label className={row}>{inside(r)}</label>}</li>)}
       </ul>
     </section>
   );
