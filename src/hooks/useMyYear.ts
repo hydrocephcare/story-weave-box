@@ -1,3 +1,4 @@
+import { isGuest } from "@/lib/signedInFlag";
 import { useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
@@ -74,7 +75,7 @@ export function useMyYear(): { year: number | null; ready: boolean } {
   // Read the current account's key during render so account switching never
   // briefly displays the previous account's selected year.
   void revision;
-  return { year: told(user?.id) ?? (user && profile?.userId === user.id ? profile.year : null), ready };
+  return { year: told(user?.id) ?? (user && profile?.userId === user.id ? profile.year : null), ready: ready || (!user && isGuest()) }; // a guest has no saved year to wait for
 }
 
 /** "All years" is also account-scoped; one learner cannot change another learner's browsing mode. */
