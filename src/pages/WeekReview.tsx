@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { CalendarDays, Flame, History, Pill, RotateCcw, Stethoscope } from "lucide-react";
+import { CalendarDays, Pill, RotateCcw, Stethoscope } from "lucide-react";
+import PageBand from "@/components/PageBand";
 import { BUILTIN_CASES } from "@/clinical";
 import { ALL_PDRUGS } from "@/pharm";
 import type { MCQ } from "@/clinical/types";
@@ -80,27 +81,17 @@ export default function WeekReview() {
   };
 
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-2xl px-4 py-7 sm:px-5 sm:py-10">
-          <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><History className="h-4 w-4" aria-hidden /> Rewind</p>
-          <h1 className="mt-1 font-serif text-2xl font-bold text-foreground sm:text-4xl">This week</h1>
-          <p className="mt-2 text-sm text-muted-foreground">Everything from the last seven days in one place: the daily questions{withDrug ? ", the drug" : ""}{clinical ? " and the case" : ""} of each day. Replay a day, or test yourself on the whole week.</p>
-          <div className="mt-3 flex flex-wrap gap-2 text-xs font-bold">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-amber-800"><Flame className="h-4 w-4" aria-hidden /> {scored.length}/7 days done</span>
-            {avg !== null && <span className="rounded-full bg-primary/10 px-3 py-1 text-primary">Average {avg}%</span>}
-            {weekly[weekKey] !== undefined && <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-emerald-800">Last week test {weekly[weekKey]}%</span>}
-          </div>
-        </div>
-      </section>
-
-      <div className="mx-auto max-w-2xl space-y-4 px-4 py-6 sm:px-5">
+    <div>
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Daily dose", to: "/daily" }, { label: "This week" }]} title="This week"
+        lead={`The last seven days in one place. ${scored.length} of 7 days done${avg !== null ? `, ${avg}% on average` : ""}${weekly[weekKey] !== undefined ? `, last week test ${weekly[weekKey]}%` : ""}.`}
+        links={[{ to: "/daily", label: "Today" }, { to: "/daily/week", label: "This week" }]} here="/daily/week" />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
         {run ? (
           <div className="space-y-3">
             <p className="text-sm font-bold text-foreground">{run.title}</p>
             {!res ? <McqSeries key={run.n} qs={run.qs} labels={run.qs.map((_, i) => `Question ${i + 1} of ${run.qs.length}`)} onFinish={finish} finishLabel="See my score" /> : (
               <>
-                <ResultCard title={run.week ? "Week test complete" : "Day replay complete"} pct={res.pct}><p className="mt-1 text-xs text-muted-foreground">{res.pct >= 75 ? "Solid. This week is sticking." : "Replay the days you missed to lock them in."}</p></ResultCard>
+                <ResultCard title={run.week ? "Week test complete" : "Day replay complete"} pct={res.pct}><p className="mt-1 text-[15px] text-muted-foreground">{res.pct >= 75 ? "Solid. This week is sticking." : "Replay the days you missed to lock them in."}</p></ResultCard>
                 <div className="flex flex-wrap gap-2">
                   <button type="button" onClick={() => start(run.title, run.qs, run.week)} className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-bold hover:border-primary/50"><RotateCcw className="h-4 w-4" aria-hidden /> Try again</button>
                   <button type="button" onClick={() => { setRun(null); setRes(null); }} className="rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground">Back to the week</button>
@@ -111,25 +102,25 @@ export default function WeekReview() {
           </div>
         ) : (
           <>
-            <section className="rounded-2xl border border-primary/30 bg-primary/5 p-4">
-              <h2 className="font-serif text-lg font-bold text-foreground">Test yourself on the whole week</h2>
-              <p className="mt-1 text-xs text-muted-foreground">{clinical ? "Questions from all seven days, plus one drug question and one case question for each day." : `Questions from all seven days, from your Year ${year} notes${withDrug ? " and the drug of each day" : ""}.`}</p>
+            <section>
+              <h2 className="font-serif text-2xl font-bold">Test yourself on the whole week</h2>
+              <p className="mt-1 text-[15px] text-muted-foreground">{clinical ? "Questions from all seven days, plus one drug question and one case question for each day." : `Questions from all seven days, from your Year ${year} notes${withDrug ? " and the drug of each day" : ""}.`}</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <button type="button" onClick={quick} className="rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground">Quick check (12)</button>
                 <button type="button" onClick={full} className="rounded-full border border-border bg-card px-5 py-2.5 text-sm font-bold hover:border-primary/50">Full week ({weekQs().length})</button>
               </div>
             </section>
 
-            <ul className="space-y-3">
+            <ul className="mt-8 grid gap-x-10 border-t border-border md:grid-cols-2">
               {days.map((d) => (
-                <li key={d.key} className="rounded-2xl border border-border bg-card p-4">
+                <li key={d.key} className="border-b border-border py-5">
                   <div className="flex items-center justify-between gap-3">
-                    <p className="flex items-center gap-2 text-sm font-bold text-foreground"><CalendarDays className="h-4 w-4 text-primary" aria-hidden /> {d.label}</p>
+                    <p className="flex items-center gap-2 text-lg font-bold"><CalendarDays className="h-4 w-4 text-primary" aria-hidden /> {d.label}</p>
                     <span className={`text-xs font-bold ${log[d.key] === undefined ? "text-muted-foreground" : log[d.key] >= 75 ? "text-emerald-700" : "text-amber-700"}`}>{log[d.key] === undefined ? "Not done" : `Daily dose ${log[d.key]}%`}</span>
                   </div>
                   <div className="mt-2 grid gap-2 text-sm sm:grid-cols-2">
-                    {withDrug && d.drug && <Link to={`/pharmacology/drug/${d.drug.id}?card=1`} className="flex items-start gap-2 rounded-xl bg-muted/50 p-2.5 hover:bg-muted"><Pill className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /><span className="min-w-0"><span className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Drug of the day</span><span className="block font-bold text-foreground">{d.drug.name}</span><span className="block truncate text-xs text-muted-foreground">{d.drug.cls}</span></span></Link>}
-                    {clinical && d.cs && <Link to={`/clinical/case/${d.cs.id}?mode=full`} className="flex items-start gap-2 rounded-xl bg-muted/50 p-2.5 hover:bg-muted"><Stethoscope className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /><span className="min-w-0"><span className="block text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Case of the day</span><span className="block font-bold leading-snug text-foreground">{d.cs.title}</span></span></Link>}
+                    {withDrug && d.drug && <Link to={`/pharmacology/drug/${d.drug.id}?card=1`} className="flex items-start gap-2 rounded-xl bg-muted/50 p-2.5 hover:bg-muted"><Pill className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /><span className="min-w-0"><span className="block text-sm text-muted-foreground">Drug of the day</span><span className="block font-bold text-foreground">{d.drug.name}</span><span className="block text-sm text-muted-foreground">{d.drug.cls}</span></span></Link>}
+                    {clinical && d.cs && <Link to={`/clinical/case/${d.cs.id}?mode=full`} className="flex items-start gap-2 rounded-xl bg-muted/50 p-2.5 hover:bg-muted"><Stethoscope className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /><span className="min-w-0"><span className="block text-sm text-muted-foreground">Case of the day</span><span className="block font-bold leading-snug text-foreground">{d.cs.title}</span></span></Link>}
                   </div>
                   <button type="button" onClick={() => start(`${d.label}: replay`, qsOf(d.key))} className="mt-3 rounded-full border border-border px-4 py-2 text-xs font-bold hover:border-primary/50">Replay this day ({qsOf(d.key).length} questions)</button>
                 </li>

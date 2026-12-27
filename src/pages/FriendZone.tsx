@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import PageBand from "@/components/PageBand";
+import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
 import { Helmet } from "react-helmet-async";
-import { Bot, Clock, Gamepad2, Heart, Loader2, LogIn, Lock, Plus, Skull, Sparkles, Timer, Trophy, Users, Zap } from "lucide-react";
+import { Clock, Heart, Loader2, Lock, Plus, Skull, Sparkles, Timer, Trophy, Users, Zap } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { useMyYear } from "@/hooks/useMyYear";
 import { useTopicIndex } from "@/lib/topics";
@@ -155,62 +157,41 @@ export default function FriendZone() {
 
   const join = () => { const c = normaliseCode(code); if (c.length < 9) { setErr("Type the 4-character code your friend sent, for example ZONE-48K2."); return; } nav(`/zone/${c}`); };
 
-  const card = "rounded-2xl border border-border bg-card p-4 sm:p-5";
+  const card = "border-t-2 border-foreground/80 pt-4";
   const chip = (on: boolean) => `rounded-full border px-3 py-1.5 text-xs font-bold transition-colors ${on ? "border-primary bg-primary text-primary-foreground" : "border-border text-muted-foreground hover:border-primary/50"}`;
   const field = "w-full rounded-xl border border-border bg-background px-4 py-3 text-sm outline-none focus:border-primary";
-  const lbl = "text-[11px] font-bold uppercase tracking-wider text-muted-foreground";
+  const lbl = "text-sm font-bold";
 
   return (
-    <main className="mx-auto max-w-3xl px-4 py-6 sm:px-6 sm:py-10">
+    <div>
       <Helmet>
         <title>Friend Zone: study games with friends | Ompath Study</title>
         <meta name="description" content="Challenge a friend on any topic: pick a game, share the code, and everyone starts together after a countdown. Quizzes, image spot, true or false, case showdowns and more from Ompath Study." />
       </Helmet>
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">Ompath Study</p>
-      <h1 className="mt-1 flex items-center gap-2 font-serif text-3xl font-bold sm:text-4xl"><Gamepad2 className="h-8 w-8 text-primary" aria-hidden /> Friend Zone</h1>
-      <p className="mt-2 text-sm text-muted-foreground">Pick a topic, share a code, and race your friends on questions taken from this site. Everyone starts together after a countdown. {year ? `Year ${year} and the years below.` : ""}</p>
-
-      <div className="mt-5 grid gap-3 sm:grid-cols-3">
-        <button type="button" onClick={() => preset(false)} className={`${card} text-left transition-colors hover:border-primary/60`}><Users className="h-6 w-6 text-primary" aria-hidden /><p className="mt-2 font-serif text-lg font-bold">Create a room</p><p className="text-xs text-muted-foreground">Host a game and share the code.</p></button>
-        <button type="button" onClick={() => document.getElementById("zone-join")?.scrollIntoView({ behavior: "smooth", block: "center" })} className={`${card} text-left transition-colors hover:border-primary/60`}><LogIn className="h-6 w-6 text-primary" aria-hidden /><p className="mt-2 font-serif text-lg font-bold">Join with a code</p><p className="text-xs text-muted-foreground">A friend sent you a code.</p></button>
-        <button type="button" onClick={() => preset(true)} className={`${card} text-left transition-colors hover:border-primary/60`}><Bot className="h-6 w-6 text-primary" aria-hidden /><p className="mt-2 font-serif text-lg font-bold">Play the AI</p><p className="text-xs text-muted-foreground">Only when you ask for it.</p></button>
-      </div>
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Games", to: "/games" }, { label: "Friend Zone" }]} title="Friend Zone"
+        lead={`Pick a topic, share a code and race your friends on real questions.${year ? ` Year ${year} and the years below.` : ""}`}
+        aside={<div className="flex flex-wrap gap-2.5"><button type="button" onClick={() => preset(false)} className="rounded-full bg-[hsl(var(--highlight))] px-5 py-2.5 font-bold text-[hsl(var(--ink))] hover:opacity-90">Create a room</button><button type="button" onClick={() => preset(true)} className="rounded-full border border-white/30 px-4 py-2 text-sm font-semibold hover:border-white hover:bg-white/10">Play the AI</button></div>} />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+      <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
+      <div className="min-w-0 space-y-10">
+      {!open && err && <p className="mt-3 rounded-xl border border-destructive/40 bg-destructive/5 p-3 text-sm text-destructive" role="alert">{err}</p>}
+      {!open && busy && <p className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin text-primary" aria-hidden />{busy}</p>}
 
       {daily.length > 0 && (
-        <section className="mt-5" aria-label="New games today">
-          <h2 className="flex items-center gap-2 font-serif text-lg font-bold"><Sparkles className="h-5 w-5 text-primary" aria-hidden /> New today</h2>
-          <p className="text-xs text-muted-foreground">Fresh games written by the AI every day. Tap one to open a room and invite a friend.</p>
-          <div className="mt-3 grid gap-3 sm:grid-cols-2">{daily.slice(0, 6).map((d) => (
-            <button key={d.id} type="button" onClick={() => void playDaily(d)} disabled={!!busy} className={`${card} text-left transition-colors hover:border-primary/60 disabled:opacity-60`}>
-              <p className="text-[10px] font-bold uppercase tracking-wider text-primary">{GAMES[d.game]?.label ?? "Quiz"} · {d.questions.length} questions</p>
-              <p className="mt-1 font-serif text-base font-bold leading-snug">{d.title}</p>
-              {d.blurb && <p className="mt-1 text-xs leading-snug text-muted-foreground">{d.blurb}</p>}
+        <section aria-label="New games today">
+          <h2 className="flex items-center gap-2 font-serif text-xl font-bold">New today</h2>
+          <p className="text-xs text-muted-foreground">Choose one to open a room, then send the code to a friend.</p>
+          <div className="mt-3 grid gap-x-10 border-t border-border sm:grid-cols-2">{daily.slice(0, 6).map((d) => (
+            <button key={d.id} type="button" onClick={() => void playDaily(d)} disabled={!!busy} className="group border-b border-border py-4 text-left disabled:opacity-60">
+              <p className="text-sm text-muted-foreground">{GAMES[d.game]?.label ?? "Quiz"} · {d.questions.length} questions</p>
+              <p className="mt-0.5 font-bold leading-snug group-hover:text-primary group-hover:underline">{cleanTopicTitle(d.title.replace(/\s*[—–-]\s*Notes?\s*(?=:|$)/i, ""))}</p>
             </button>))}</div>
         </section>
       )}
 
-      <section id="zone-join" className={`${card} mt-4`} aria-label="Join a room">
-        <h2 className="font-serif text-lg font-bold">Join a room</h2>
-        <div className="mt-3 flex gap-2">
-          <input value={code} onChange={(e) => setCode(e.target.value)} onKeyDown={(e) => e.key === "Enter" && join()} placeholder="ZONE-48K2" aria-label="Room code" autoCapitalize="characters" className={`${field} font-mono tracking-widest`} />
-          <button type="button" onClick={join} className="shrink-0 rounded-xl bg-primary px-5 text-sm font-bold text-primary-foreground hover:opacity-90">Join</button>
-        </div>
-      </section>
-
-      <section id="zone-open" className={`${card} mt-4`} aria-label="Open games">
-        <h2 className="flex items-center gap-2 font-serif text-lg font-bold"><Users className="h-5 w-5 text-primary" aria-hidden /> Open games you can join</h2>
-        {openList.length === 0
-          ? <p className="mt-2 text-sm text-muted-foreground">No open games right now. When you create a room, tick “Let others join” and it appears here for everyone.</p>
-          : <ul className="mt-2 divide-y divide-border">{openList.map((g) => (
-              <li key={g.code} className="flex items-center gap-3 py-2.5 text-sm">
-                <span className="min-w-0 flex-1"><span className="block truncate font-semibold">{g.title}</span><span className="block truncate text-xs text-muted-foreground">{GAMES[g.game as ZoneGame]?.label ?? "Quiz"} · {g.n} questions · hosted by {g.host} · {g.players} in the room</span></span>
-                <Link to={`/zone/${g.code}`} className="shrink-0 rounded-full bg-primary px-4 py-1.5 text-xs font-bold text-primary-foreground hover:opacity-90">Join</Link>
-              </li>))}</ul>}
-      </section>
-
-      <section id="zone-create" className={`${card} mt-4`} aria-label="Create a room">
+      <section id="zone-create" className={`${card}`} aria-label="Create a room">
         <button type="button" onClick={() => setOpen(!open)} className="flex w-full items-center justify-between text-left" aria-expanded={open}>
-          <span className="font-serif text-lg font-bold">Create a room</span><span className="text-xs font-bold text-primary">{open ? "Hide" : "Set one up"}</span>
+          <span className="font-serif text-xl font-bold">Create a room</span><span className="text-xs font-bold text-primary">{open ? "Hide" : "Set one up"}</span>
         </button>
         {open && (!user ? (
           <div className="mt-4 rounded-xl border border-dashed border-border p-5 text-center">
@@ -287,12 +268,58 @@ export default function FriendZone() {
           </div>
         ))}
       </section>
-      {!open && err && <p className="mt-3 rounded-xl border border-destructive/40 bg-destructive/5 p-3 text-sm text-destructive" role="alert">{err}</p>}
-      {!open && busy && <p className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin text-primary" aria-hidden />{busy}</p>}
+
+      <section id="zone-open" className={`${card}`} aria-label="Open games">
+        <h2 className="flex items-center gap-2 font-serif text-xl font-bold"><Users className="h-5 w-5 text-primary" aria-hidden /> Open games you can join</h2>
+        {openList.length === 0
+          ? <p className="mt-2 text-sm text-muted-foreground">No open games right now. When you create a room, tick “Let others join” and it appears here for everyone.</p>
+          : <ul className="mt-2 divide-y divide-border">{openList.map((g) => (
+              <li key={g.code} className="flex items-center gap-3 py-2.5 text-sm">
+                <span className="min-w-0 flex-1"><span className="block truncate font-semibold">{g.title}</span><span className="block truncate text-xs text-muted-foreground">{GAMES[g.game as ZoneGame]?.label ?? "Quiz"} · {g.n} questions · hosted by {g.host} · {g.players} in the room</span></span>
+                <Link to={`/zone/${g.code}`} className="shrink-0 rounded-full bg-primary px-4 py-1.5 text-xs font-bold text-primary-foreground hover:opacity-90">Join</Link>
+              </li>))}</ul>}
+      </section>
+
+      {user && weak.length > 0 && (
+        <section id="zone-weak" className={`${card}`} aria-label="Needs more work">
+          <h2 className="font-serif text-xl font-bold">Needs more work</h2>
+          <p className="text-xs text-muted-foreground">Topics where your answers keep going wrong, from every game you finished.</p>
+          <ul className="mt-2 divide-y divide-border">{weak.map((w) => (
+            <li key={w.topic} className="flex items-center gap-3 py-2.5 text-sm">
+              <span className="flex h-9 w-12 shrink-0 items-center justify-center rounded-lg bg-rose-500/15 text-xs font-bold text-rose-700 dark:text-rose-400">{w.pct}%</span>
+              <span className="min-w-0 flex-1"><span className="block truncate font-semibold capitalize">{w.topic}</span><span className="block text-xs text-muted-foreground">{w.correct} right of {w.answered} in {w.games} {w.games === 1 ? "game" : "games"}</span></span>
+              <button type="button" onClick={() => setGuideFor(guideFor === w.topic ? "" : w.topic)} className="shrink-0 rounded-full border border-border px-3 py-1.5 text-xs font-bold hover:border-primary">Study guide</button>
+              <Link to={`/friend-zone?topic=${encodeURIComponent(w.topic)}&game=catch`} className="shrink-0 rounded-full bg-primary px-3 py-1.5 text-xs font-bold text-primary-foreground">Play it</Link>
+            </li>))}</ul>
+          {guideFor && <StudyGuide key={guideFor} topic={guideFor} year={year} missed={[]} auto />}
+        </section>
+      )}
+      </div>
+      <div className="min-w-0 space-y-10">
+      <section id="zone-join" className={`${card}`} aria-label="Join a room">
+        <h2 className="font-serif text-xl font-bold">Join a room</h2>
+        <div className="mt-3 flex gap-2">
+          <input value={code} onChange={(e) => setCode(e.target.value)} onKeyDown={(e) => e.key === "Enter" && join()} placeholder="ZONE-48K2" aria-label="Room code" autoCapitalize="characters" className={`${field} font-mono tracking-widest`} />
+          <button type="button" onClick={join} className="shrink-0 rounded-xl bg-primary px-5 text-sm font-bold text-primary-foreground hover:opacity-90">Join</button>
+        </div>
+      </section>
+
+      {user && openRooms.length > 0 && (
+        <section className={`${card}`} aria-label="Your open games">
+          <h2 className="font-serif text-xl font-bold">Your open games</h2>
+          <p className="text-xs text-muted-foreground">Games you started that are not finished. Close the ones nobody is playing.</p>
+          <ul className="mt-2 divide-y divide-border">{openRooms.map((r) => (
+            <li key={r.code} className="flex items-center gap-3 py-2.5 text-sm">
+              <span className="min-w-0 flex-1"><span className="block truncate font-semibold">{r.title}</span><span className="block text-xs text-muted-foreground">{r.code} · {r.status === "lobby" ? "waiting to start" : "playing"} · {r.players} in the room</span></span>
+              <Link to={`/zone/${r.code}`} className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-primary">Open</Link>
+              <button type="button" onClick={() => void closeMyRoom(r.code).then(refreshOpen).catch(() => refreshOpen())} className="rounded-full border border-border px-3 py-1 text-xs font-bold text-muted-foreground hover:border-rose-500 hover:text-rose-600">Close</button>
+            </li>))}</ul>
+        </section>
+      )}
 
       {user && (
-        <section id="zone-friends" className={`${card} mt-4`} aria-label="Your friends">
-          <h2 className="flex items-center gap-2 font-serif text-lg font-bold"><Users className="h-5 w-5 text-primary" aria-hidden /> Your friends</h2>
+        <section id="zone-friends" className={`${card}`} aria-label="Your friends">
+          <h2 className="flex items-center gap-2 font-serif text-xl font-bold"><Users className="h-5 w-5 text-primary" aria-hidden /> Your friends</h2>
           {myCode && <p className="mt-1 text-sm text-muted-foreground">Your friend code is <b className="select-all font-mono tracking-widest text-foreground">{myCode}</b>. Give it to a friend and they add you; you appear in each other&apos;s list.</p>}
           <div className="mt-3 flex gap-2">
             <input value={friendInput} onChange={(e) => setFriendInput(e.target.value.toUpperCase())} onKeyDown={(e) => { if (e.key === "Enter") document.getElementById("zone-add-friend")?.click(); }} placeholder="Friend's code, e.g. F4K9Q2" aria-label="Friend code" maxLength={8} className={`${field} font-mono tracking-widest`} />
@@ -310,22 +337,9 @@ export default function FriendZone() {
         </section>
       )}
 
-      {user && openRooms.length > 0 && (
-        <section className={`${card} mt-4`} aria-label="Your open games">
-          <h2 className="font-serif text-lg font-bold">Your open games</h2>
-          <p className="text-xs text-muted-foreground">Games you started that are not finished. Close the ones nobody is playing.</p>
-          <ul className="mt-2 divide-y divide-border">{openRooms.map((r) => (
-            <li key={r.code} className="flex items-center gap-3 py-2.5 text-sm">
-              <span className="min-w-0 flex-1"><span className="block truncate font-semibold">{r.title}</span><span className="block text-xs text-muted-foreground">{r.code} · {r.status === "lobby" ? "waiting to start" : "playing"} · {r.players} in the room</span></span>
-              <Link to={`/zone/${r.code}`} className="rounded-full border border-border px-3 py-1 text-xs font-bold hover:border-primary">Open</Link>
-              <button type="button" onClick={() => void closeMyRoom(r.code).then(refreshOpen).catch(() => refreshOpen())} className="rounded-full border border-border px-3 py-1 text-xs font-bold text-muted-foreground hover:border-rose-500 hover:text-rose-600">Close</button>
-            </li>))}</ul>
-        </section>
-      )}
-
       {user && (
-        <section id="zone-record" className={`${card} mt-4`} aria-label="Your record">
-          <h2 className="flex items-center gap-2 font-serif text-lg font-bold"><Trophy className="h-5 w-5 text-primary" aria-hidden /> Your record</h2>
+        <section id="zone-record" className={`${card}`} aria-label="Your record">
+          <h2 className="flex items-center gap-2 font-serif text-xl font-bold"><Trophy className="h-5 w-5 text-primary" aria-hidden /> Your record</h2>
           {!rec || rec.played === 0 ? <p className="mt-2 text-sm text-muted-foreground">{rec ? "No finished games yet. Every game you finish while signed in is saved here." : "Loading…"}</p> : (
             <>
               <div className="mt-3 grid grid-cols-3 gap-2 text-center"><div className="rounded-xl bg-muted/50 p-2.5"><p className="font-serif text-2xl font-bold">{rec.played}</p><p className="text-[11px] text-muted-foreground">played</p></div><div className="rounded-xl bg-muted/50 p-2.5"><p className="font-serif text-2xl font-bold">{rec.wins}</p><p className="text-[11px] text-muted-foreground">wins</p></div><div className="rounded-xl bg-muted/50 p-2.5"><p className="font-serif text-2xl font-bold">{rec.points}</p><p className="text-[11px] text-muted-foreground">points</p></div></div>
@@ -339,21 +353,9 @@ export default function FriendZone() {
           )}
         </section>
       )}
-      {user && weak.length > 0 && (
-        <section id="zone-weak" className={`${card} mt-4`} aria-label="Needs more work">
-          <h2 className="font-serif text-lg font-bold">Needs more work</h2>
-          <p className="text-xs text-muted-foreground">Topics where your answers keep going wrong, from every game you finished.</p>
-          <ul className="mt-2 divide-y divide-border">{weak.map((w) => (
-            <li key={w.topic} className="flex items-center gap-3 py-2.5 text-sm">
-              <span className="flex h-9 w-12 shrink-0 items-center justify-center rounded-lg bg-rose-500/15 text-xs font-bold text-rose-700 dark:text-rose-400">{w.pct}%</span>
-              <span className="min-w-0 flex-1"><span className="block truncate font-semibold capitalize">{w.topic}</span><span className="block text-xs text-muted-foreground">{w.correct} right of {w.answered} in {w.games} {w.games === 1 ? "game" : "games"}</span></span>
-              <button type="button" onClick={() => setGuideFor(guideFor === w.topic ? "" : w.topic)} className="shrink-0 rounded-full border border-border px-3 py-1.5 text-xs font-bold hover:border-primary">Study guide</button>
-              <Link to={`/friend-zone?topic=${encodeURIComponent(w.topic)}&game=catch`} className="shrink-0 rounded-full bg-primary px-3 py-1.5 text-xs font-bold text-primary-foreground">Play it</Link>
-            </li>))}</ul>
-          {guideFor && <StudyGuide key={guideFor} topic={guideFor} year={year} missed={[]} auto />}
-        </section>
-      )}
-      <p className="mt-6 text-xs text-muted-foreground">Earlier Challenge links still work. <Link to="/smart-practice" className="font-bold text-primary hover:underline">Smart practice</Link> is still there for playing alone.</p>
-    </main>
+      </div>
+      </div>
+      </div>
+    </div>
   );
 }

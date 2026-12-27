@@ -1,5 +1,5 @@
 import { Link, Outlet } from "react-router-dom";
-import { Stethoscope } from "lucide-react";
+import PageBand from "@/components/PageBand";
 import { useMyYear } from "@/hooks/useMyYear";
 import { useAuth } from "@/hooks/useAuth";
 
@@ -12,18 +12,15 @@ export default function ClinicalGate() {
   if (!ready) return <div className="min-h-[40dvh]" />;
   if (year && year < 4 && !preview) {
     return (
-      <main className="mx-auto max-w-xl px-5 py-14 text-center">
-        <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary"><Stethoscope className="h-7 w-7" aria-hidden /></span>
-        <h1 className="mt-4 font-serif text-2xl font-bold sm:text-3xl">Clinical rotations start in Year 4</h1>
-        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Ward-round cases, OSCE stations and the clinical simulator are for Year 4 and above. You are in Year {year}, so here is what is for you.</p>
-        <div className="mt-6 grid gap-2 text-left sm:grid-cols-2">
-          <Link to={`/year/${year}`} className="rounded-xl border border-border bg-card p-3 text-sm font-bold hover:border-primary/50">Year {year} units and notes<span className="block text-xs font-normal text-muted-foreground">Everything for your year</span></Link>
-          <Link to="/mcqs" className="rounded-xl border border-border bg-card p-3 text-sm font-bold hover:border-primary/50">Year {year} MCQs<span className="block text-xs font-normal text-muted-foreground">Practise with explanations</span></Link>
-          <Link to="/daily" className="rounded-xl border border-border bg-card p-3 text-sm font-bold hover:border-primary/50">Daily dose<span className="block text-xs font-normal text-muted-foreground">Five questions from your year</span></Link>
-          <Link to="/friend-zone" className="rounded-xl border border-border bg-card p-3 text-sm font-bold hover:border-primary/50">Challenge a friend<span className="block text-xs font-normal text-muted-foreground">On your year's topics</span></Link>
+      <div>
+        <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Clinical cases" }]} title="Clinical rotations start in Year 4" lead={`Ward cases, OSCE stations and the simulator open then. You are in Year ${year}, so here is what is ready for you.`} />
+        <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+          <ul className="grid gap-x-10 border-t border-border sm:grid-cols-2">
+            {[[`/year/${year}`, `Year ${year} units and notes`, "Everything for your year"], ["/mcqs", `Year ${year} MCQs`, "The explanation opens under each answer"], ["/daily", "Daily dose", "Five questions a day from your year"], ["/friend-zone", "Friend Zone", "Race a friend on your year's topics"]].map(([to, name, text]) => <li key={to} className="border-b border-border"><Link to={to} className="group block py-3.5"><span className="block font-bold group-hover:text-primary group-hover:underline">{name}</span><span className="block text-sm text-muted-foreground">{text}</span></Link></li>)}
+          </ul>
+          <p className="mt-5 text-sm text-muted-foreground">Wrong year? Change it in <Link to="/account" className="font-bold text-primary hover:underline">your account</Link>.{isAdmin && <> Admin: <Link to="/clinical?preview=1" className="font-bold text-primary hover:underline">preview the clinical area</Link>.</>}</p>
         </div>
-        <p className="mt-6 text-xs text-muted-foreground">Wrong year? Pick it with the Y1 to Y6 buttons, or change it in <Link to="/account" className="font-bold text-primary hover:underline">your account</Link>.{isAdmin && <> Admin: <Link to="/clinical?preview=1" className="font-bold text-primary hover:underline">preview the clinical area</Link>.</>}</p>
-      </main>
+      </div>
     );
   }
   return <Outlet />;

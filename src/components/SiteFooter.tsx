@@ -13,7 +13,7 @@ const STUDY = [
   { to: "/mcqs", label: "MCQ banks" },
   { to: "/exams", label: "Timed exams" },
   { to: "/flashcards", label: "Flashcards" },
-  { to: "/review", label: "Daily review" },
+  { to: "/flashcards/today", label: "Today's cards" },
   { to: "/pharmacology", label: "Pharmacology guide" },
   { to: "/books", label: "Books" },
   { to: "/dental", label: "Dental & allied health papers" },

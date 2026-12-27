@@ -80,6 +80,7 @@ export default function Flashcards() {
       <div className="mx-auto max-w-6xl px-5 py-7 sm:py-10">
         <div className="flex flex-wrap items-center gap-x-8 gap-y-3 text-[15px]">
           <Link to="/friend-zone" className="inline-flex items-center gap-2 font-semibold text-primary hover:underline"><Gamepad2 className="h-5 w-5" aria-hidden /> Play the cards as a game</Link>
+          <Link to="/review" className="font-semibold text-primary hover:underline">Cards you made</Link>
           {starred > 0 && <Link to="/flashcards/today?starred=1" className="inline-flex items-center gap-2 font-semibold text-primary hover:underline"><Star className="h-5 w-5" aria-hidden /> Revise {starred} starred</Link>}
         </div>
         {week.some((d) => d.count > 0) && (
