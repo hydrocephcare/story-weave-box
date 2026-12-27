@@ -6,7 +6,7 @@ export default async function handler(req, res) {
     const lines = [
       "# OmpathStudy crawl policy","User-agent: *","Allow: /",
       "Disallow: /contests/*/register","Disallow: /contests/*/lobby","Disallow: /contests/*/round/","Disallow: /contests/*/progress","Disallow: /contests/*/certificate/",
-      "Disallow: /*?file=","Disallow: /*&file=","Disallow: /*?write=","Disallow: /*?tab=","Disallow: /*?trim=",
+      "Disallow: /*?file=","Disallow: /*&file=","Disallow: /*?write=","Disallow: /*?tab=","Disallow: /*?trim=","Disallow: /login","Disallow: /search","Disallow: /auth/",
       "Sitemap: https://www.ompathstudy.com/sitemap.xml","Sitemap: https://www.ompathstudy.com/topics-sitemap.xml","Sitemap: https://www.ompathstudy.com/library-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/stories-sitemap.xml","Sitemap: https://www.ompathstudy.com/news-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/image-sitemap.xml","Sitemap: https://www.ompathstudy.com/dental-sitemap.xml",
@@ -14,7 +14,7 @@ export default async function handler(req, res) {
       "Sitemap: https://www.ompathstudy.com/hospitality-sitemap.xml","Sitemap: https://www.ompathstudy.com/social-sitemap.xml",
       "Sitemap: https://www.ompathstudy.com/science-sitemap.xml","Sitemap: https://www.ompathstudy.com/research-sitemap.xml","Sitemap: https://www.ompathstudy.com/contributed-sitemap.xml",
       "","User-agent: Google-Extended","Disallow: /","",
-      "User-agent: GPTBot","Disallow: /","User-agent: ChatGPT-User","Disallow: /","User-agent: OAI-SearchBot","Disallow: /",
+      "User-agent: GPTBot","Disallow: /",
       "User-agent: CCBot","Disallow: /","User-agent: ClaudeBot","Disallow: /","User-agent: anthropic-ai","Disallow: /",
       "User-agent: Claude-Web","Disallow: /","User-agent: PerplexityBot","Disallow: /","User-agent: Bytespider","Disallow: /",
       "User-agent: Amazonbot","Disallow: /","User-agent: Applebot-Extended","Disallow: /","User-agent: cohere-ai","Disallow: /",

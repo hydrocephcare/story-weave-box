@@ -1303,10 +1303,11 @@ export default async function handler(req: Request): Promise<Response> {
       const topicRes = await fetch(`${origin}/topics/${encodeURIComponent(topicSlug)}.json`, {
         headers: { accept: "application/json" },
       });
-      if (topicRes.ok) {
+      // A topic that was never built is answered with the site's own page (HTML, status 200): that means missing, not broken.
+      if (topicRes.ok && !/text\/html/i.test(topicRes.headers.get("content-type") || "")) {
         const candidate = await topicRes.json() as Record<string, any>;
         if (candidate?.s === topicSlug && candidate?.n) topicData = candidate;
-      } else if (topicRes.status !== 404) {
+      } else if (!topicRes.ok && topicRes.status !== 404) {
         // A temporary asset/CDN failure is not proof that the topic is missing.
         // Let the outer handler return a retryable 503 rather than accidental noindex.
         throw new Error(`Topic metadata source unavailable: HTTP ${topicRes.status}`);
