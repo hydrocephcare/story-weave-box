@@ -14,9 +14,9 @@ const LI = "leading-relaxed text-foreground/90";
 export default function AnkiCardMakerBlog() {
   useEffect(() => {
     updateMetaTags({
-      title: "I got tired of making Anki cards by hand, so I built a tool that does it",
+      title: "OmpathStudy Anki Card Maker: creating cards from lecture materials",
       description:
-        "Why a Year 4 medical student built Anki Card Maker, a free Windows app that turns lectures into Anki flashcards, and how to use it safely.",
+        "Learn how OmpathStudy Anki Card Maker helps prepare Anki flashcards from lecture files, how to set it up, and how to review AI-generated cards safely.",
       url: "https://www.ompathstudy.com/anki-card-maker/blog",
       type: "article",
     });
@@ -24,15 +24,15 @@ export default function AnkiCardMakerBlog() {
 
   return (
     <div className="pb-16">
-      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Anki Card Maker", to: "/anki-card-maker" }, { label: "Why I built it" }]} title="I got tired of making Anki cards by hand, so I built a tool that does it"
-        lead="A free Windows app for medical students who study with Anki." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-card-maker/blog" />
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Anki Card Maker", to: "/anki-card-maker" }, { label: "Why I built it" }]} title="Create Anki cards from lecture materials with OmpathStudy"
+        lead="A free Windows companion app for preparing Anki flashcards from lecture materials." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-card-maker/blog" />
     <article className="mx-auto max-w-6xl px-5 py-6 sm:py-8 [&>*]:max-w-3xl [&>p:first-child]:mt-0">
 
       <p className={P}>
         If you study medicine, you know the problem. You sit through a lecture, you get a 90-slide PowerPoint, and you promise yourself
         you will make flashcards tonight.
       </p>
-      <p className={P}>Then it is midnight. You have made six cards. There are 84 slides left.</p>
+      <p className={P}>OmpathStudy Anki Card Maker is designed to reduce the manual work involved in preparing cards from lecture materials.</p>
       <p className={P}>
         I am a Year 4 medical student, and I hit that wall again and again. Anki works. Spaced repetition works. The part that does not
         scale is <strong>making the cards</strong>. So I built <strong>Anki Card Maker</strong>.
@@ -81,7 +81,7 @@ export default function AnkiCardMakerBlog() {
         identifies a patient.
       </p>
 
-      <h2 className={H2}>Why I built it</h2>
+      <h2 className={H2}>The aim: less manual preparation</h2>
       <p className={P}>
         I use AI every day, and I think a lot about what it does to how we learn. The part I am happy to hand over is the typing. The
         part I am not handing over is the understanding. A tool like this is only worth it if the time you save goes into actually
