@@ -1,4 +1,5 @@
 // Stateless technical AI gateway only: do not persist article bodies, drafts or model responses in Supabase. Persistent content is read/written through Neon Data API.
+import { makeCover } from "../_shared/coverArt.js";
 import { generateReviewedTopicPage, validName, slugOf, askModel, askGroqDirect, askGrokModel, askGeminiDirect, providerKeys } from "./topicAi.js";
 import { generateCheckedDeep } from "./contentCheck.js";
 import { createRemoteJWKSet, jwtVerify } from "npm:jose@5.9.6";
@@ -54,7 +55,8 @@ async function authenticateWorkflow(req:Request) {
     {audience:"ompathstudy-topic-maintenance",refs:new Set([
       "hydrocephcare/story-weave-box/.github/workflows/topics-daily.yml@refs/heads/main",
       "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main",
-      "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main"
+      "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main",
+      "hydrocephcare/story-weave-box/.github/workflows/topic-covers.yml@refs/heads/main"
     ]),events:["push","schedule","workflow_dispatch"]},
     {audience:"ompathstudy-blog-polish",refs:new Set([
       "hydrocephcare/story-weave-box/.github/workflows/blogs-polish.yml@refs/heads/main",
@@ -297,9 +299,14 @@ async function handle(req:Request,onPart?:OnPart):Promise<Response>{
       activeTopicWrites.delete(slug);
     }
   }
-  const workflowAuthenticated=body.task==="provider_call" ? await authenticateWorkflow(req) : false;
+  const workflowAuthenticated=body.task==="provider_call"||body.task==="topic_cover" ? await authenticateWorkflow(req) : false;
   const token=await authenticate(req);
   if(!token&&!workflowAuthenticated)return reply({error:"login_required"},401,origin);
+  if(body.task==="topic_cover") {
+    if(!workflowAuthenticated)return reply({error:"not_allowed"},403,origin);
+    const made=await makeCover(String(body.name||""),{env});
+    return reply(made,made.status==="made"?200:made.status==="resting"?429:422,origin);
+  }
   if(body.task==="provider_call") {
     const workflow=workflowAuthenticated;
     let token=null;

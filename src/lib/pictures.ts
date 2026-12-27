@@ -20,7 +20,7 @@ const load = (kind: PictureKind) => {
 /** Ids are stored short: the first 12 characters of a database id, or the whole slug of a topic. */
 export const pictureKey = (kind: PictureKind, id: string) => (kind === "topic" ? id : id.slice(0, 12));
 
-/** "c:a/ab/Name.jpg" is a Wikimedia Commons file ("C:" when it is wide enough for a hero), "s:2016/10/name.png" a Servier drawing. */
+/** "c:a/ab/Name.jpg" is a Wikimedia Commons file ("C:" when it is wide enough for a hero), "s:2016/10/name.png" a Servier drawing, "a:slug.jpg" an illustration made for the topic. */
 export function readPicture(ref: string): Picture | null {
   const path = ref.slice(2);
   if (/^c:/i.test(ref)) {
@@ -32,6 +32,7 @@ export function readPicture(ref: string): Picture | null {
       page: `https://commons.wikimedia.org/wiki/File:${name}`,
     };
   }
+  if (ref.startsWith("a:")) return { id: ref, url: () => `/pictures/made/${path}`, page: `/pictures/made/${path}` };
   if (ref.startsWith("s:")) return { id: ref, url: () => `https://smart.servier.com/wp-content/uploads/${path}`, page: "https://smart.servier.com/" };
   return null;
 }

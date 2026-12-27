@@ -1,0 +1,35 @@
+name: Topic cover pictures
+
+# Every night, from what is left of the free picture allowance in its last hour (23:00 to 00:00 UTC, 2 to 3 am in Kenya).
+# Timed runs start late on busy days, so there are three chances; the script waits for the hour or leaves.
+on:
+  schedule:
+    - cron: "35 21 * * *"
+    - cron: "20 22 * * *"
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: How many to make now
+        default: "5"
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: topic-covers
+  cancel-in-progress: false
+
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock --ignore-scripts=false --prefix /tmp/sharp sharp@0.33.5 && mkdir -p node_modules && cp -r /tmp/sharp/node_modules/. node_modules/
+      - run: node scripts/pictures/covers.mjs --count=${{ inputs.count || '20' }} ${{ github.event_name == 'workflow_dispatch' && '--now' || '' }}
+      - run: node scripts/git/commit-generated.mjs "New topic cover pictures" public/pictures scripts/pictures/covers-refused.json

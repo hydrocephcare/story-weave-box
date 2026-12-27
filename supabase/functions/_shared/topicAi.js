@@ -353,35 +353,49 @@ export async function askCloudflare(prompt, { env = {}, fetchImpl = fetch, timeo
   return null;
 }
 
-/** Drafting on Cerebras, which writes very fast. It follows Cloudflare; its limits are per minute and per day, so a 429 rests the key for as long as it says. */
-export async function askCerebras(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 30000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
-  const model = String(env.CEREBRAS_MODEL || "gpt-oss-120b").trim();
+/**
+ * Free services that all speak the same protocol. One is used only when its key is saved (NAME_API_KEY), so adding a
+ * service means saving a key. `daily` marks a small daily allowance, which is kept for students until the last hour.
+ */
+export const SPARE_WRITERS = [
+  { name: "ZAI", url: "https://api.z.ai/api/paas/v4/chat/completions", model: "glm-4.7-flash", daily: false, extra: { thinking: { type: "disabled" } } },
+  { name: "CEREBRAS", url: "https://api.cerebras.ai/v1/chat/completions", model: "gpt-oss-120b", daily: true, extra: { reasoning_effort: "low" } },
+  { name: "OPENROUTER", url: "https://openrouter.ai/api/v1/chat/completions", model: "openai/gpt-oss-120b:free", daily: true, extra: { reasoning: { effort: "low" } } },
+  { name: "SAMBANOVA", url: "https://api.sambanova.ai/v1/chat/completions", model: "gpt-oss-120b", daily: true, extra: {} },
+];
+
+export async function askSpareWriters(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 30000, maxTokens = 5000, plain = false, temperature = 0.3, keyRole = "user" } = {}) {
   const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
   const deadline = Date.now() + timeoutMs;
-  for (const key of providerKeys(env, "CEREBRAS")) {
-    if (keyIsCooling("cerebras", key)) continue;
-    const left = deadline - Date.now();
-    if (left < 1000) return null;
-    try {
-      const response = await fetchImpl("https://api.cerebras.ai/v1/chat/completions", {
-        method: "POST",
-        signal: AbortSignal.timeout(left),
-        headers: { "content-type": "application/json", Authorization: "Bearer " + key },
-        body: JSON.stringify({ model, temperature, max_completion_tokens: maxTokens + 800, reasoning_effort: "low", messages: [{ role: "user", content }] }),
-      });
-      if (!response.ok) {
-        const detail = await response.text().catch(() => "");
-        console.warn("Cerebras attempt failed", model, response.status, detail.replace(/\s+/g, " ").slice(0, 160));
-        if (response.status === 429) coolProviderKey("cerebras", key, retryAfterMs(response, detail));
-        else if ([401, 402, 403, 404].includes(response.status)) coolProviderKey("cerebras", key, 30 * 60_000);
-        continue;
+  for (const writer of SPARE_WRITERS) {
+    if (writer.daily && !mayUseDailyAllowance(keyRole)) continue;
+    const id = writer.name.toLowerCase();
+    const model = String(env[writer.name + "_MODEL"] || writer.model).trim();
+    for (const key of providerKeys(env, writer.name)) {
+      if (keyIsCooling(id, key)) continue;
+      const left = deadline - Date.now();
+      if (left < 1000) return null;
+      try {
+        const response = await fetchImpl(writer.url, {
+          method: "POST",
+          signal: AbortSignal.timeout(left),
+          headers: { "content-type": "application/json", Authorization: "Bearer " + key },
+          body: JSON.stringify({ model, temperature, max_tokens: maxTokens + 800, ...writer.extra, messages: [{ role: "user", content }] }),
+        });
+        if (!response.ok) {
+          const detail = await response.text().catch(() => "");
+          console.warn("Spare writer failed", id, model, response.status, detail.replace(/\s+/g, " ").slice(0, 160));
+          if (response.status === 429) coolProviderKey(id, key, retryAfterMs(response, detail));
+          else if ([401, 402, 403, 404].includes(response.status)) coolProviderKey(id, key, 30 * 60_000);
+          continue;
+        }
+        const choice = (await response.json())?.choices?.[0];
+        const reply = String(choice?.message?.content ?? "").trim();
+        const text = plain ? reply : reply.replace(/^```(?:json)?\s*|\s*```$/g, "");
+        if (text && (plain || choice?.finish_reason !== "length")) { console.info("Spare writer wrote", id, model, text.length); return { text, model: id + "/" + model }; }
+      } catch (error) {
+        console.warn("Spare writer failed", id, model, String(error).slice(0, 100));
       }
-      const choice = (await response.json())?.choices?.[0];
-      const reply = String(choice?.message?.content ?? "").trim();
-      const text = plain ? reply : reply.replace(/^```(?:json)?\s*|\s*```$/g, "");
-      if (text && (plain || choice?.finish_reason !== "length")) return { text, model: "cerebras/" + model };
-    } catch (error) {
-      console.warn("Cerebras attempt failed", model, String(error).slice(0, 100));
     }
   }
   return null;
@@ -390,16 +404,15 @@ export async function askCerebras(prompt, { env = {}, fetchImpl = fetch, timeout
 /**
  * Whether a daily allowance may be spent now. Students may always use it. Scheduled bulk work once emptied a whole
  * day's allowance in twenty minutes, so it waits for the last hour before the allowances start again at 00:00 UTC
- * (3 am in Kenya) and then uses only what the day has left over.
+ * (3 am in Kenya) and then uses only what the day has left over. Pictures go first in that hour, text after twenty minutes.
  */
-export const mayUseDailyAllowance = (keyRole, now = new Date()) => keyRole !== "workflow" || now.getUTCHours() === 23;
+export const mayUseDailyAllowance = (keyRole, now = new Date()) => keyRole !== "workflow" || (now.getUTCHours() === 23 && now.getUTCMinutes() >= 20);
 
-/** The first writers, in order: Cloudflare, then Cerebras. Together they may use only part of the caller's time. */
+/** The first writers, in order: Cloudflare, then the spare services. Together they may use only part of the caller's time. */
 async function askFirstWriters(prompt, options) {
-  if (!mayUseDailyAllowance(options.keyRole)) return null;
   const deadline = Date.now() + (options.timeoutMs ?? 50000) * FIRST_SHARE;
-  return await askCloudflare(prompt, { ...options, timeoutMs: deadline - Date.now() })
-    ?? await askCerebras(prompt, { ...options, timeoutMs: Math.max(0, deadline - Date.now()) });
+  const main = mayUseDailyAllowance(options.keyRole) ? await askCloudflare(prompt, { ...options, timeoutMs: deadline - Date.now() }) : null;
+  return main ?? await askSpareWriters(prompt, { ...options, timeoutMs: Math.max(0, deadline - Date.now()) });
 }
 
 /**
@@ -554,7 +567,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   }
 
   // The gateway runtime itself executes provider calls locally inside Supabase.
-  // Cloudflare writes first, then Cerebras. NVIDIA, Groq and Gemini follow when its allowance is used up or it cannot answer.
+  // Cloudflare writes first, then the spare services. NVIDIA, Groq and Gemini follow when its allowance is used up or it cannot answer.
   const main = await askFirstWriters(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature, keyRole });
   if (main) return { ...main, providerUsed: "groq" };
   if (nvidiaFirst(keyRole, maxTokens)) {
