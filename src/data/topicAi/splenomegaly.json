@@ -1,235 +1,509 @@
 {
  "medical": true,
- "clinicalScope": "Splenomegaly in children and adults presenting to low‑resource East African hospitals, focusing on infectious, hemolytic and portal‑hypertensive causes.",
- "title": "Splenomegaly",
+ "clinicalScope": "Splenomegaly in adults and children presenting to low‑resource East African hospitals",
+ "title": "Splenomegaly Overview",
  "subject": "Medicine",
- "summary": "Splenomegaly means an enlarged spleen that can be felt below the left rib cage or seen on imaging. In East Africa it most often signals chronic infections, haemolysis, or portal hypertension, and it may herald serious complications such as rupture or severe cytopenias.",
+ "summary": "Splenomegaly means an enlarged spleen that can be felt below the left rib cage. It reflects increased splenic workload from infection, blood‑cell disorders, or portal hypertension and guides further work‑up.",
  "aka": [
-  "Enlarged spleen",
-  "Splenic enlargement"
+  "Enlarged spleen"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Palpable spleen > 11 cm or > 2 cm below costal margin"
+  },
+  {
+   "a": "Key clue",
+   "b": "Often accompanies anemia, thrombocytopenia, or portal hypertension"
+  },
+  {
+   "a": "Exam sign",
+   "b": "Tender or non‑tender left upper quadrant mass"
+  },
+  {
+   "a": "Urgent cause",
+   "b": "Acute malaria, hemolysis, or lymphoma"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Splenomegaly is defined as a spleen palpable >2 cm below the left costal margin or measured >13 cm on ultrasound. In sub‑Saharan Africa the prevalence among patients with fever or anaemia ranges from 10‑30 %, reflecting the high burden of malaria, schistosomiasis, HIV and chronic liver disease.",
+   "h": "What it means",
+   "p": "An enlarged spleen indicates altered filtration, immune activity, or congestion. Size is measured by percussion or ultrasound.",
    "b": [
-    "Palpable tip >2 cm below costal margin = mild enlargement",
-    "Ultrasound length 13‑15 cm = mild, 15‑20 cm = moderate, >20 cm = severe",
-    "Common in malaria‑endemic zones, schistosomal peri‑portal fibrosis, and HIV‑associated lymphoproliferative disorders",
-    "Incidence rises with age in chronic liver disease but peaks in childhood with malaria"
+    "Palpable spleen > 11 cm on ultrasound confirms splenomegaly",
+    "Enlargement may be mild (2‑5 cm) or massive (>10 cm)",
+    "Can be painful in infection or infarction",
+    "May cause cytopenias by sequestration of blood cells",
+    "Signals underlying systemic disease requiring targeted investigation"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In low‑resource settings the hierarchy of causes is driven by infection, haemolysis and portal hypertension. Recognising the most probable aetiology guides the limited investigations available.",
+   "h": "How it is produced (mechanism)",
+   "p": "Spleen enlarges when its reticulo‑endothelial activity, blood flow, or cellular composition increase.",
    "b": [
-    "Infections: chronic Plasmodium falciparum malaria, Schistosoma mansoni, typhoid fever, brucellosis, tuberculosis, HIV",
-    "Haemolysis: sickle‑cell disease, autoimmune haemolytic anaemia, hereditary spherocytosis, G6PD deficiency",
-    "Portal hypertension: cirrhosis (HBV, alcohol), schistosomal peri‑portal fibrosis, non‑cirrhotic portal hypertension",
-    "Malignancy: lymphoma, chronic myeloid leukaemia, Kaposi sarcoma (HIV)",
-    "Other: sarcoidosis, amyloidosis, storage diseases (e.g., Gaucher) – less common"
+    "Increased phagocytosis of damaged red cells expands white pulp",
+    "Portal hypertension raises splenic venous pressure, causing congestion and capsular stretch",
+    "Proliferation of malignant lymphoid cells fills red and white pulp",
+    "Chronic immune stimulation (e.g., malaria) leads to hyperplasia of macrophages",
+    "Extramedullary hematopoiesis adds hematopoietic tissue to splenic parenchyma"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "The spleen enlarges when its reticulo‑endothelial system is overstimulated or congested. In infection, repeated antigenic stimulation expands white pulp; in haemolysis, increased clearance of damaged red cells expands red pulp; portal hypertension causes passive congestion of the splenic vein.",
+   "h": "Causes, most likely first",
+   "p": "In East African settings the commonest drivers are infectious and hematologic.",
    "b": [
-    "Chronic malaria → sequestration of parasitized erythrocytes, splenic hyperplasia",
-    "Schistosomal fibrosis → increased portal pressure → splenic venous congestion",
-    "Autoimmune haemolysis → Fc‑mediated macrophage activation, red‑pulp expansion",
-    "Lymphoma → neoplastic infiltration of splenic parenchyma"
+    "Chronic malaria with repeated parasitemia and splenic hyperplasia",
+    "Portal hypertension from chronic hepatitis B or C cirrhosis",
+    "Hemolytic anemia such as sickle cell disease or immune hemolysis",
+    "Tropical splenomegaly syndrome due to persistent schistosome exposure",
+    "Acute bacterial infections like typhoid fever"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or report vague left‑upper‑quadrant fullness. The enlarged spleen can cause early satiety, left‑sided pleuritic pain, or cytopenias that manifest as fatigue, bruising or recurrent infections.",
+   "h": "Causes that must not be missed",
+   "p": "Certain etiologies demand urgent treatment or specific referral.",
    "b": [
-    "Visible left‑upper‑quadrant bulge or palpable tip below costal margin",
-    "Anaemia (fatigue, pallor), thrombocytopenia (easy bruising, petechiae), leukopenia (recurrent infections)",
-    "Early satiety or nausea from gastric compression",
-    "Occasional left‑sided pleuritic chest pain when the capsule is stretched"
+    "Acute malaria with high parasitemia requiring rapid antimalarial therapy",
+    "Severe hemolytic crisis (e.g., autoimmune hemolysis) needing steroids or transfusion",
+    "Lymphoma or acute leukemia presenting with rapid spleen growth and cytopenias",
+    "Portal hypertension with variceal bleeding risk necessitating endoscopy",
+    "Tuberculosis involving the spleen in HIV‑positive patients"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history distinguishes infectious, haemolytic and portal‑hypertensive patterns. Examination confirms size, consistency and looks for complications such as ascites or varices.",
+   "h": "Investigations",
+   "p": "Select tests that clarify cause, assess size, and detect complications.",
    "b": [
-    "Ask about recent fever, travel, malaria prophylaxis, HIV status, alcohol use, and family history of sickle cell or storage disease",
-    "Inspect for jaundice, spider naevi, caput medusae (portal hypertension) and bruises (thrombocytopenia)",
-    "Palpate with patient supine, gently push the left costal margin upward; note distance of tip below margin and firmness",
-    "Percuss left flank for dullness (splenic enlargement) and assess for shifting dullness (ascites)"
+    "Abdominal ultrasound with Doppler: measures spleen length, evaluates portal vein diameter (>13 mm suggests hypertension)",
+    "Full blood count with peripheral smear: looks for anemia, thrombocytopenia, blast cells",
+    "Direct antiglobulin test: distinguishes immune from non‑immune hemolysis",
+    "Serology for malaria, hepatitis B/C, HIV, and schistosomiasis as indicated",
+    "Chest X‑ray or CT if lymphoma suspected for mediastinal nodes"
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Splenomegaly must be differentiated from left‑sided hepatic enlargement, renal masses, and abdominal wall tumours. Conditions that mimic splenic enlargement but have distinct management include left‑sided pleural effusion and diaphragmatic hernia.",
+   "h": "Complications",
+   "p": "Enlarged spleen can produce life‑threatening or disabling sequelae.",
    "b": [
-    "Left hepatic lobe hypertrophy – liver edge palpable more medially, abnormal liver function tests",
-    "Renal cell carcinoma with left‑sided mass – flank pain, hematuria, CT shows renal origin",
-    "Diaphragmatic hernia – bowel sounds in left chest, chest X‑ray shows air‑filled loops",
-    "Left‑sided pleural effusion – dullness to percussion, fluid shift with position"
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "In low‑resource settings prioritize bedside tests, basic labs and focused ultrasound. Each test should answer a specific clinical question.",
-   "b": [
-    "If ultrasound unavailable, rely on clinical signs of portal hypertension (ascites, varices) and basic labs",
-    "When a test is not feasible, treat presumptively based on the most likely cause (e.g., antimalarial in febrile patient from endemic area)"
-   ],
-   "t": [
-    {
-     "a": "Full blood count",
-     "b": "Is there cytopenia? – Low Hb suggests haemolysis or sequestration; low platelets indicate hypersplenism; low WBC points to marrow infiltration"
-    },
-    {
-     "a": "Peripheral smear",
-     "b": "What red‑cell morphology is present? – Spherocytes, sickle cells, or malaria parasites guide aetiology"
-    },
-    {
-     "a": "Direct antiglobulin (Coombs) test",
-     "b": "Is anaemia immune mediated? – Positive test confirms autoimmune haemolysis"
-    },
-    {
-     "a": "Liver function tests + viral hepatitis serology",
-     "b": "Is portal hypertension likely? – Elevated AST/ALT, low albumin, positive HBsAg suggest chronic liver disease"
-    },
-    {
-     "a": "Abdominal ultrasound with Doppler (if available)",
-     "b": "Is the spleen enlarged and is there portal hypertension? – Measure spleen length, portal vein diameter, flow direction"
-    },
-    {
-     "a": "Rapid malaria test (RDT) or thick smear",
-     "b": "Is malaria contributing? – Positive test confirms infection"
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Is HIV a predisposing factor? – Positive test prompts ART and opportunistic infection work‑up"
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Staging guides urgency of referral and monitoring for rupture. The most widely used clinical staging is based on palpable distance and ultrasound length.",
-   "b": [
-    "Mild: tip 2–5 cm below costal margin or ultrasound length 13–15 cm – low rupture risk",
-    "Moderate: tip 5–10 cm below or length 15–20 cm – monitor for cytopenias",
-    "Severe: tip >10 cm below or length >20 cm – high risk of rupture, consider surgical consultation",
-    "Any size with acute abdomen, hypotension, or rapid drop in Hb = emergency"
-   ]
-  },
-  {
-   "h": "Complicating and confounding factors",
-   "p": "Several conditions can mask or exaggerate splenomegaly findings, especially in resource‑limited settings where co‑infection is common.",
-   "b": [
-    "Concurrent malaria and HIV can produce both splenomegaly and cytopenias, making the primary driver unclear",
-    "Severe malnutrition may reduce palpable size despite significant pathology",
-    "Pregnancy enlarges the left upper quadrant, potentially mimicking splenic enlargement",
-    "Use of traditional herbal medicines can cause hepatic injury and secondary portal hypertension"
-   ]
-  },
-  {
-   "h": "Management, step by step",
-   "p": "Treatment is cause‑directed, with supportive measures to prevent rupture and manage cytopenias. In low‑resource settings, oral agents and simple monitoring are emphasized.",
-   "b": [
-    "Treat infection: artesunate for malaria, praziquantel for schistosomiasis, ceftriaxone for typhoid/brucellosis, anti‑TB regimen if indicated, ART for HIV",
-    "Address haemolysis: steroids for immune haemolysis, folic acid supplementation, avoid oxidant drugs in G6PD deficiency",
-    "Manage portal hypertension: non‑selective beta‑blocker (e.g., propranolol) if available, endoscopic variceal ligation referral when possible",
-    "Supportive care: transfuse packed RBCs for symptomatic anaemia, platelets if <20 × 10⁹/L with bleeding, vaccinate against encapsulated organisms (pneumococcus, meningococcus, Hib) before splenectomy if ever needed"
-   ]
-  },
-  {
-   "h": "Complications and red flags",
-   "p": "Recognising complications early prevents mortality. The most feared are splenic rupture, severe cytopenias and decompensated portal hypertension.",
-   "b": [
-    "Splenic rupture – sudden left‑upper‑quadrant pain, guarding, hypotension, falling Hb; requires urgent surgical referral",
-    "Severe anaemia (Hb <7 g/dL) or thrombocytopenia (<20 × 10⁹/L) – risk of shock or bleeding, need transfusion",
-    "Variceal bleed – hematemesis/melaena, signs of portal hypertension, treat with vasoactive drugs and endoscopy",
-    "Infection due to hyposplenism – fever, sepsis; give empiric broad‑spectrum antibiotics and consider prophylactic vaccines"
+    "Hypersplenism causing anemia, leukopenia, or thrombocytopenia with bleeding risk",
+    "Spontaneous splenic rupture especially after trauma or in malaria",
+    "Portal hypertension leading to variceal hemorrhage, ascites, or hepatic encephalopathy",
+    "Infection risk due to sequestration of opsonized bacteria (e.g., encapsulated organisms)",
+    "Secondary amyloidosis from chronic inflammatory states"
    ]
   },
   {
    "h": "Special groups",
-   "p": "Children, pregnant women and HIV‑positive patients have unique considerations.",
+   "p": "Consider age, pregnancy, and HIV status when evaluating splenomegaly.",
    "b": [
-    "Children with sickle‑cell disease – monitor for splenic sequestration crises; urgent fluid resuscitation and transfusion",
-    "Pregnant women – avoid splenectomy; manage portal hypertension conservatively, monitor for pre‑eclampsia",
-    "HIV‑positive patients – higher risk of lymphoma; low CD4 counts demand early ART and opportunistic infection prophylaxis",
-    "Patients with hereditary storage diseases – consider enzyme replacement where available"
+    "Children with sickle cell disease often have chronic splenomegaly and functional asplenia",
+    "Pregnant women with portal hypertension need careful fluid management and variceal surveillance",
+    "HIV‑positive patients may have opportunistic splenic infections like histoplasmosis",
+    "Patients with thalassemia major develop massive splenomegaly requiring periodic splenectomy",
+    "Elderly with cirrhosis have higher risk of variceal bleeding and need endoscopic screening"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Prognosis depends on underlying cause. Infectious causes often resolve with treatment, whereas chronic portal hypertension carries long‑term risk of variceal bleed and hepatic decompensation.",
+   "h": "History to take",
+   "p": "For a student: A systematic history distinguishes chronic enlargement from acute causes and screens for underlying infections or malignancy. For the public: We ask about fevers, weight loss, and past illnesses to find the cause of an enlarged spleen.",
    "b": [
-    "Re‑evaluate spleen size every 3‑6 months with exam or ultrasound",
-    "Screen for portal hypertension complications (endoscopy if feasible) in chronic liver disease",
-    "Vaccinate against encapsulated bacteria (pneumococcus, meningococcus, Hib) in all patients with splenic dysfunction",
-    "Primary prevention: malaria prophylaxis, safe water, hepatitis B vaccination, HIV testing and treatment"
+    "Duration of swelling (acute vs chronic) and associated symptoms",
+    "Fever, night sweats, or weight loss suggesting infection or malignancy",
+    "Past travel to rural areas or contact with livestock",
+    "History of blood transfusions, jaundice, or easy bruising",
+    "Abdominal pain radiating to the left shoulder or back",
+    "Family history of blood disorders or lymphomas"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain investigations may give false‑negative or non‑specific results, especially when resources are limited.",
+   "h": "Examination",
+   "p": "For a student: Inspection and palpation define the spleen's size, consistency, and tenderness; exclude concurrent liver disease. For the public: The doctor presses on your abdomen to feel how big the spleen is and if it is tender.",
    "b": [
-    "Rapid malaria test can be negative in low‑parasitaemia chronic infection; confirm with thick smear if suspicion remains",
-    "Ultrasound may underestimate spleen length in obese patients; palpation remains essential",
-    "Coombs test can be negative early in immune haemolysis; repeat after 24‑48 h if clinical picture fits",
-    "Liver enzymes may be normal in early portal hypertension; rely on portal vein diameter and clinical signs"
+    "Palpate the left upper quadrant while the patient takes a deep breath",
+    "Spleen tip felt below the costal margin indicates enlargement",
+    "Assess for tenderness or guarding suggesting rupture risk",
+    "Check for signs of chronic liver disease (spider naevi, palmar erythema)",
+    "Look for caput medusae or ascites suggesting portal hypertension",
+    "Examine lymph nodes and look for signs of chronic infection"
+   ]
+  },
+  {
+   "h": "Red flags",
+   "p": "For a student: Certain findings mandate urgent imaging or specialist referral to exclude rupture, malignancy, or life-threatening cytopenias. For the public: These are warning signs that the spleen may be dangerously large or that a serious problem is present.",
+   "b": [
+    "Sudden severe left upper quadrant pain suggesting possible rupture",
+    "Hemodynamic instability with an abdominal mass",
+    "New-onset pancytopenia or worsening anaemia",
+    "Signs of portal hypertension (ascites, varices, encephalopathy)",
+    "Palpable spleen exceeding 5 cm below the costal margin",
+    "Neurological changes in a patient with known liver disease"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "For a student: Basic labs screen for infection, haemolysis, and liver dysfunction; imaging confirms anatomy and portal hypertension. For the public: These tests help find the cause of the enlarged spleen.",
+   "t": [
+    {
+     "a": "Full blood count",
+     "b": "Answers: Is there anaemia, leucopenia, or thrombocytopenia? Low platelets with splenomegaly suggest hypersplenism; pancytopenia may indicate marrow infiltration or severe portal hypertension."
+    },
+    {
+     "a": "Peripheral blood smear",
+     "b": "Answers: Are there malarial parasites, abnormal cells, or evidence of haemolysis? Detects parasites in malaria; sees target cells in thalassaemia or spherocytes in immune haemolysis."
+    },
+    {
+     "a": "Liver function tests and bilirubin",
+     "b": "Answers: Is there hepatocellular damage or cholestasis? Elevated transaminases suggest viral hepatitis or alcoholic liver disease; conjugated hyperbilirubinaemia with splenomegaly points to chronic liver disease."
+    },
+    {
+     "a": "Abdominal ultrasound (with Doppler)",
+     "b": "Answers: Is the spleen enlarged? Is there portal hypertension, cirrhosis, or a focal lesion? Gold standard non‑invasive imaging; measures splenic length and portal vein diameter."
+    },
+    {
+     "a": "Serology for endemic infections",
+     "b": "Answers: HIV, hepatitis B/C, schistosomiasis, typhoid, or brucellosis? Targeted serology based on travel and exposure history; essential in low‑resource settings."
+    },
+    {
+     "a": "CBC with reticulocyte count and LDH",
+     "b": "Answers: Is there evidence of haemolysis? Elevated LDH and indirect bilirubin with raised reticulocytes confirm haemolytic processes; distinguishes intravascular from extravascular causes."
+    }
+   ]
+  },
+  {
+   "h": "Reaching the diagnosis",
+   "p": "Splenomegaly is an enlarged spleen often found incidentally on exam or imaging. In low-resource settings, it commonly signals chronic infection, malaria, or liver disease. Always compare spleen size to the umbilicus; a spleen below the costal margin in a thin person may be normal, but a palpable spleen in an adult is always abnormal and warrants investigation.",
+   "b": [
+    "Spleen tip palpable below left costal margin in standing position",
+    "Splenomegaly defined as spleen 2 fingerbreadths below costal margin",
+    "Always examine for concurrent hepatomegaly and ascites",
+    "Palpate gently to avoid splenic rupture; feel for smooth vs. stony hardness",
+    "Check for Virchow's node (left supraclavicular lymphadenopathy) suggesting gastric cancer",
+    "Assess for caput medusae, spider naevi, and palmar erythema to screen for portal hypertension"
+   ],
+   "t": [
+    {
+     "a": "Ultrasound spleen size",
+     "b": "Measures true spleen length; normal < 12 cm, splenomegaly > 15-20 cm confirms diagnosis and assesses parenchymal texture"
+    },
+    {
+     "a": "Palpation comparison",
+     "b": "Compare spleen tip to umbilicus; if below umbilicus in standing position, consider splenomegaly regardless of costal margin position"
+    }
+   ]
+  },
+  {
+   "h": "Management",
+   "p": "Management targets the underlying cause rather than the spleen size itself. In low-resource settings, empirical treatment for common infections like malaria or typhoid is often initiated while awaiting investigations. Address portal hypertension complications urgently. Avoid aspirin and NSAIDs which increase bleeding risk.",
+   "b": [
+    "Treat underlying cause: antimalarials for malaria, antibiotics for typhoid/ brucellosis, antiparasitics for schistosomiasis",
+    "Manage portal hypertension: low-salt diet, diuretics (spironolactone), beta-blockers (propranolol) for variceal prophylaxis",
+    "Transfuse if haemoglobin < 70 g/L or symptomatic anaemia from hypersplenism or haemolysis",
+    "Avoid aspirin, ibuprofen and other NSAIDs due to bleeding risk from thrombocytopenia",
+    "Consider splenic embolisation or partial splenectomy for massive splenomegaly with cytopenias unresponsive to cause-specific treatment",
+    "Screen and treat oesophageal varices if portal hypertension present with endoscopy or empirical prophylaxis"
+   ],
+   "t": [
+    {
+     "a": "Full blood count",
+     "b": "Look for pancytopenia (hypersplenism) or anaemia with reticulocytosis (haemolysis); platelets < 100 x10^9/L suggest significant splenic sequestration"
+    },
+    {
+     "a": "Malaria rapid test or microscopy",
+     "b": "If positive, initiate artemisinin-based combination therapy; if negative, investigate other causes of splenomegaly"
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug selection depends on the aetiology. Antimalarials target the parasite lifecycle; antibiotics treat bacterial infections; antiparasitics address helminth causes. All drugs require monitoring for adverse effects, especially in patients with hepatic or renal impairment common in this setting.",
+   "b": [
+    "Artemether-lumefantrine: artemisinin rapidly reduces parasite biomass; lumefantrine eliminates residual parasites; contraindicated in severe quinine allergy",
+    "Artemisinin derivatives: activate parasite proteases via iron activation causing oxidative damage; rapidly schizonticidal; half-life 1-2 hours but post-treatment effect lasts days",
+    "Doxycycline: bacteriostatic; inhibits bacterial protein synthesis by binding 30S ribosomal subunit; good alternative for typhoid if allergy to first-line",
+    "Co-trimoxazole: combination of trimethoprim and sulfamethoxazole blocks sequential steps in folic acid synthesis; first-line for PCP prophylaxis and bacterial infections",
+    "Corticosteroids: potent anti-inflammatory; used in immune thrombocytopenia with splenomegaly to raise platelets but increase infection risk",
+    "Diuretics (spironolactone): aldosterone antagonist; reduces portal pressure by promoting sodium and water excretion; monitor potassium and renal function"
+   ],
+   "t": [
+    {
+     "a": "Liver function tests",
+     "b": "Monitor transaminases and bilirubin before and during antimalarial therapy; adjust dose if severe hepatic impairment (Child-Pugh C)"
+    },
+    {
+     "a": "Renal function",
+     "b": "Check creatinine and electrolytes with spironolactone; contraindicated if creatinine > 265 µmol/L or potassium > 5.5 mmol/L"
+    }
+   ]
+  },
+  {
+   "h": "Children, pregnancy and older people",
+   "p": "Special care is needed in these groups. Children may present with non-specific symptoms; pregnancy alters physiology and drug safety is critical. Older people have higher risk of underlying malignancy and complications from hypersplenism. Always adjust investigation and treatment approaches.",
+   "b": [
+    "Children: splenomegaly often due to malaria or viral infections; monitor for signs of severe anaemia or respiratory distress; dose antimalarials by weight strictly",
+    "Pregnancy: safe antimalarials are quinine (first trimester) or artemisinins (second/third trimester); avoid doxycycline (teratogenic); screen for hepatic causes of splenomegaly",
+    "Older people: higher index of suspicion for lymphoma, myeloproliferative neoplasms, or metastatic disease; assess for B-symptoms (fever, night sweats, weight loss)",
+    "All groups: monitor for splenic rupture signs (left upper quadrant pain, hypotension) especially if spleen > 20 cm or traumatic history",
+    "Children and pregnancy: regular weight-based dosing; avoid NSAIDs due to bleeding risk and foetal risks in pregnancy",
+    "Older people: review medications for causes of splenomegaly (e.g., enzyme deficiencies); consider bone marrow biopsy if cytopenias unexplained"
+   ],
+   "t": [
+    {
+     "a": "Weight-based dosing",
+     "b": "Critical for children and pregnancy; calculate antimalarial dose in mg base per kg body weight; under-dosing leads to resistance, over-dosing increases toxicity"
+    },
+    {
+     "a": "Fetal anomaly scan",
+     "b": "Offer in pregnancy if exposed to doxycycline or if underlying liver disease suspected; monitor growth if maternal splenomegaly from portal hypertension"
+    }
+   ]
+  },
+  {
+   "h": "glance",
+   "p": "Key facts a student must remember about splenomegaly in low‑resource settings.",
+   "b": [
+    "Size: >2 cm below costal margin",
+    "Causes: infection, portal hypertension, haematologic disease",
+    "Exam: left upper quadrant tenderness, splenic edge palpation",
+    "Complication: hypersplenism, rupture risk",
+    "Investigation: ultrasound, CBC, peripheral smear"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe left‑upper‑quadrant pain with hypotension (possible splenic rupture)",
-  "Rapid drop in haemoglobin or platelets causing shock or bleeding",
-  "New onset variceal bleed (hematemesis or melaena) in a patient with splenomegaly",
-  "Fever with neutropenia in a patient with known splenic sequestration"
+  "Sudden severe abdominal pain",
+  "Rapid drop in hemoglobin",
+  "Signs of bleeding (haematemesis, melaena)",
+  "Unexplained fever with splenomegaly",
+  "Severe jaundice or encephalopathy"
  ],
  "faq": [
   {
-   "q": "Why does malaria cause an enlarged spleen?",
-   "a": "Repeated sequestration of parasitized red cells stimulates splenic white‑pulp hyperplasia and red‑pulp congestion, leading to gradual enlargement."
+   "q": "What is the most common cause of splenomegaly in East Africa?",
+   "a": "Malaria, especially chronic infections, is the leading cause."
   },
   {
-   "q": "Can a small spleen be normal?",
-   "a": "Yes; a spleen <11 cm in length or not palpable below the costal margin is considered normal in adults."
+   "q": "How do you differentiate extravascular from intravascular haemolysis?",
+   "a": "Extravascular shows low haptoglobin, high indirect bilirubin, splenomegaly; intravascular shows high LDH, low haptoglobin, no splenomegaly."
   },
   {
-   "q": "When is splenectomy indicated?",
-   "a": "When the spleen ruptures, causes refractory cytopenias, or in certain hereditary storage diseases; it is rarely performed in low‑resource settings due to infection risk."
+   "q": "Which imaging is first line for splenomegaly evaluation?",
+   "a": "Abdominal ultrasound with Doppler to assess size, liver, portal vein diameter and flow."
   }
  ],
  "exam": [
-  "A 12‑year‑old from a malaria‑endemic area presents with left‑upper‑quadrant fullness and anaemia; what is the next most appropriate investigation and why? — Rapid malaria test or thick smear; a positive result confirms malaria‑related splenomegaly and guides antimalarial therapy.",
-  "A patient with chronic hepatitis B has splenomegaly, platelet count 45 × 10⁹/L, and no ascites. How do you stage the splenomegaly and what management step is indicated? — Palpable tip 6 cm below margin = moderate; start non‑selective beta‑blocker and arrange endoscopic screening for varices.",
-  "Explain how you would differentiate immune haemolytic anaemia from sickle‑cell disease in a patient with splenomegaly. — Perform Direct Coombs test (positive in immune); peripheral smear shows sickled cells in sickle‑cell disease; reticulocyte count high in both but sickle‑cell has characteristic sickle cells.",
-  "A pregnant woman with known portal hypertension presents with new splenomegaly; what are the safe management options? — Optimize beta‑blocker dose, avoid splenectomy, monitor for variceal bleed, and arrange obstetric review; treat underlying hepatitis if present.",
-  "What red‑flag symptom would prompt immediate surgical referral in a patient with known splenomegaly? — Sudden severe left‑upper‑quadrant pain with hypotension and falling haemoglobin indicating possible splenic rupture.",
-  "How does schistosomal peri‑portal fibrosis lead to splenomegaly, and what is the key ultrasound finding? — Fibrosis obstructs portal flow, causing congestion; ultrasound shows dilated portal vein >13 mm and reversed flow.",
-  "A patient on artesunate for malaria still has a markedly enlarged spleen after 2 weeks; what should you consider next? — Evaluate for co‑existing infection (e.g., HIV, TB) or haemolytic disorder; repeat full blood count and malaria smear.",
-  "Why is vaccination against encapsulated organisms essential in patients with splenic dysfunction? — The spleen clears encapsulated bacteria; dysfunction increases risk of overwhelming sepsis, preventable by vaccination.",
-  "In a resource‑limited setting without Doppler ultrasound, how can you clinically assess for portal hypertension? — Look for ascites, caput medusae, splenomegaly, and signs of variceal bleed; measure portal vein clinically is not possible, so rely on these signs.",
-  "A child with sickle‑cell disease presents with sudden splenic enlargement and drop in haemoglobin; what is the likely emergency and immediate management? — Splenic sequestration crisis; give rapid IV fluids and packed RBC transfusion, monitor vitals, and arrange specialist referral."
+  "What is the first step in evaluating a patient with splenomegaly? — Obtain history, physical exam, CBC, reticulocyte count, LDH, bilirubin, haptoglobin, Coombs test, and abdominal ultrasound.",
+  "How would you explain the significance of a portal vein diameter >13 mm? — Indicates portal hypertension, correlates with splenomegaly and risk of varices.",
+  "What laboratory findings support immune haemolytic anaemia? — Elevated reticulocytes, indirect bilirubin, LDH, low haptoglobin, positive direct Coombs.",
+  "Why is splenectomy contraindicated in uncontrolled malaria? — Risk of overwhelming post‑splenectomy infection and worsening parasitemia.",
+  "What is the clinical importance of caput medusae? — Sign of portal hypertension and collateral circulation.",
+  "How do you differentiate tropical splenomegaly syndrome from other causes? — Chronic malaria exposure, massive splenomegaly, normal liver function, no significant cytopenias.",
+  "What is the role of Doppler in assessing portal hypertension? — Shows dilated portal vein, reversed or slow flow, correlates with variceal risk.",
+  "When is a CT scan indicated after ultrasound? — Suspicion of focal liver lesions, HCC, or unclear splenic pathology.",
+  "What are the key features of splenic sequestration crisis in sickle cell disease? — Sudden splenomegaly, drop in hemoglobin, high reticulocytes, often in children.",
+  "How would you manage a patient with splenomegaly and thrombocytopenia? — Evaluate for hypersplenism, consider splenectomy if refractory, monitor platelet counts.",
+  "What is the significance of a negative direct Coombs test in a patient with splenomegaly and anemia? — Suggests non‑immune haemolysis or other cytopenias.",
+  "Why should you avoid beta‑blockers in a patient with splenomegaly and portal hypertension? — They can worsen portal venous pressure and precipitate variceal bleeding."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man from Kitui presents with gross splenomegaly, anaemia, and weight loss. Which investigation best differentiates haemolytic anaemia from other causes of splenomegaly?",
+   "o": [
+    "Serum LDH and indirect bilirubin",
+    "Direct Coombs test",
+    "Abdominal ultrasound for liver cirrhosis",
+    "Peripheral blood film for malaria parasites",
+    "HIV rapid test"
+   ],
+   "a": 1,
+   "e": "The Direct Coombs test detects immune haemolysis; elevated LDH, indirect bilirubin, and low haptoglobin with splenomegaly point to haemolysis, but the Coombs test specifically distinguishes immune from non-immune causes."
+  },
+  {
+   "q": "In a patient with splenomegaly and portal hypertension, which finding on abdominal ultrasound confirms portal vein thrombosis?",
+   "o": [
+    "Dilated portal vein (>13 mm) with absent flow",
+    "Splenomegaly with nodular surface",
+    "Ascites with shifting dullness",
+    "Collateral vessels around the umbilicus",
+    "Echogenic liver parenchyma"
+   ],
+   "a": 0,
+   "e": "A dilated portal vein (>13 mm) with absent or reversed flow on Doppler confirms portal vein thrombosis; splenomegaly and collaterals suggest portal hypertension but not specifically thrombosis."
+  },
+  {
+   "q": "A patient with splenomegaly, caput medusae, and ascites has which underlying mechanism?",
+   "o": [
+    "Immune haemolysis",
+    "Portal hypertension due to liver cirrhosis",
+    "Acute appendicitis",
+    "Renal failure with fluid overload",
+    "Myelodysplastic syndrome"
+   ],
+   "a": 1,
+   "e": "Caput medusae, ascites, and splenomegaly are classic signs of portal hypertension, most commonly caused by liver cirrhosis in this setting."
+  },
+  {
+   "q": "Which sign indicates that ascites fluid has shifted to the dependent flank when the patient is examined supine?",
+   "o": [
+    "The dependent flank becomes dull to percussion and the upper flank resonant",
+    "The dependent flank becomes resonant and the upper flank dull",
+    "The umbilicus becomes everted",
+    "The liver edge becomes palpable 3 cm below the costal margin",
+    "The spleen is felt 5 cm below the costal margin"
+   ],
+   "a": 0,
+   "e": "In shifting dullness, fluid gravitates to the dependent flank, making that flank dull to percussion and the upper flank resonant; this sign confirms free intraperitoneal fluid."
+  },
+  {
+   "q": "A 40-year-old woman presents with splenomegaly, fever, and pancytopenia. Which diagnosis is most likely in a low-resource setting?",
+   "o": [
+    "Kala-azar (visceral leishmaniasis)",
+    "Acute viral hepatitis",
+    "Essential thrombocythaemia",
+    "Iron deficiency anaemia",
+    "Simple goitre"
+   ],
+   "a": 0,
+   "e": "Visceral leishmaniasis (kala-azar) classically presents with splenomegaly, fever, and pancytopenia and is endemic in many low-resource settings including East Africa."
+  },
+  {
+   "q": "Which laboratory finding, together with splenomegaly, strongly suggests haemolysis rather than storage disease?",
+   "o": [
+    "Elevated indirect bilirubin and low haptoglobin",
+    "High serum calcium",
+    "Low white blood cell count",
+    "Elevated creatinine",
+    "Positive rheumatoid factor"
+   ],
+   "a": 0,
+   "e": "Elevated indirect bilirubin and low haptoglobin indicate increased red cell breakdown; when combined with splenomegaly, this pattern points to haemolytic anaemia rather than a storage disorder."
+  },
+  {
+   "q": "A 28‑year‑old woman in a rural Kenyan hospital presents with fever, splenomegaly 6 cm below costal margin, and anemia. Which investigation is most useful to confirm the likely cause?",
+   "o": [
+    "Peripheral blood smear",
+    "Serum ferritin",
+    "Serum IgG",
+    "Bone marrow aspirate",
+    "Abdominal CT"
+   ],
+   "a": 0,
+   "e": "A peripheral blood smear will show malaria parasites, the most common cause of fever and splenomegaly in this setting. The other options are less specific for acute malaria."
+  },
+  {
+   "q": "A patient with splenomegaly secondary to portal hypertension is found to have a portal vein diameter of 14 mm on Doppler. What is the next best management step?",
+   "o": [
+    "Start beta‑blocker therapy",
+    "Refer for splenectomy",
+    "Begin anticoagulation",
+    "Prescribe diuretics",
+    "Schedule endoscopy"
+   ],
+   "a": 4,
+   "e": "A portal vein >13 mm indicates portal hypertension; screening endoscopy for varices is indicated. Beta‑blockers are for variceal bleeding prevention, not initial diagnosis. Splenectomy is not first line for portal hypertension."
+  },
+  {
+   "q": "In a child with massive splenomegaly and pancytopenia in a malaria-endemic area, which drug is preferred for treatment?",
+   "o": [
+    "Chloramphenicol",
+    "Artemisinin‑based combination therapy",
+    "Quinine",
+    "Doxycycline",
+    "Azithromycin"
+   ],
+   "a": 1,
+   "e": "Artemisinin‑based combination therapy (ACT) is the first‑line treatment for malaria in children. Chloramphenicol is reserved for severe cases; quinine is less used due to toxicity."
+  },
+  {
+   "q": "A 45‑year‑old man with splenomegaly and splenic sequestration crisis is admitted. Which complication is most likely if splenectomy is delayed?",
+   "o": [
+    "Severe anemia",
+    "Pulmonary embolism",
+    "Renal failure",
+    "Hypotension",
+    "Liver failure"
+   ],
+   "a": 0,
+   "e": "Delayed splenectomy in splenic sequestration leads to worsening anemia and hypovolemia. The other complications are not directly related to delayed splenectomy."
+  },
+  {
+   "q": "Which of the following is a classic sign of hypersplenism in a patient with splenomegaly?",
+   "o": [
+    "Splenic bruit",
+    "Palpable splenic tip",
+    "Spilled blood on percussion",
+    "Dullness over left upper quadrant",
+    "Hardening of the spleen"
+   ],
+   "a": 3,
+   "e": "Dullness over the left upper quadrant on percussion is a classic sign of splenomegaly. The other options are not typical physical findings."
+  },
+  {
+   "q": "A 60‑year‑old HIV‑positive patient in a low‑resource setting has splenomegaly and weight loss. Which opportunistic infection is most likely?",
+   "o": [
+    "Histoplasmosis",
+    "Candidiasis",
+    "Tuberculosis",
+    "Pneumocystis jirovecii",
+    "Herpes zoster"
+   ],
+   "a": 2,
+   "e": "Tuberculosis can cause splenomegaly and weight loss in HIV patients. Histoplasmosis is less common in East Africa; the other infections do not typically present with splenomegaly."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common cause of splenomegaly in a low‑resource East African setting?",
+   "marks": 5,
+   "answer": "Chronic malaria infection is the leading cause of splenomegaly in this setting, due to repeated antigenic stimulation and sequestration of parasitized erythrocytes in the spleen."
+  },
+  {
+   "q": "Which laboratory finding best differentiates extravascular from intravascular haemolysis in a patient with splenomegaly?",
+   "marks": 5,
+   "answer": "A low haptoglobin level indicates intravascular haemolysis, whereas a normal or high haptoglobin with elevated indirect bilirubin suggests extravascular haemolysis."
+  },
+  {
+   "q": "Describe the abdominal examination sign that indicates ascites in a patient with portal hypertension.",
+   "marks": 5,
+   "answer": "Shifting dullness: when the patient lies supine, the flank becomes dull and the opposite flank resonant; when the patient turns, the dullness shifts to the new dependent flank."
+  },
+  {
+   "q": "What Doppler ultrasound finding confirms portal hypertension?",
+   "marks": 5,
+   "answer": "A portal vein diameter of 13 mm or more with reversed or slow flow on Doppler is diagnostic of portal hypertension."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathophysiology, clinical features, investigations, management and complications of splenomegaly due to portal hypertension.",
+   "marks": 20,
+   "answer": "**Pathophysiology (4 marks)** Portal hypertension results from increased resistance to portal flow, commonly due to cirrhosis. The spleen receives portal blood; increased pressure causes congestion, hyperplasia of red pulp, and enlargement. **Clinical features (4 marks)** Patients present with a palpable spleen, often extending 4–6 cm below the left costal margin. Associated features include left upper quadrant fullness, early satiety, and a history of variceal bleeding. Splenic sequestration leads to cytopenias, especially thrombocytopenia. **Investigations (4 marks)** Baseline labs: full blood count, liver function tests, viral hepatitis serology, and coagulation profile. Imaging: abdominal ultrasound with Doppler to assess portal vein diameter (>13 mm) and flow direction. Endoscopy is indicated to screen for oesophageal varices. **Management (4 marks)** Treat the underlying liver disease (antiviral therapy for hepatitis, alcohol cessation). For splenomegaly causing cytopenias, consider splenic artery embolisation or partial splenectomy if feasible. Variceal bleeding is managed with beta‑blockers and endoscopic band ligation. Vaccinations against encapsulated organisms are essential if splenectomy is performed. **Complications (4 marks)** Potential complications include hypersplenism leading to pancytopenia, spontaneous bacterial peritonitis, and increased risk of infections. Splenic rupture, though rare, is a surgical emergency. Long‑term, patients may develop hepatocellular carcinoma or portal vein thrombosis."
+  },
+  {
+   "q": "Outline the differential diagnosis of splenomegaly in a young adult presenting with fever, weight loss and a palpable spleen in a low‑resource setting.",
+   "marks": 20,
+   "answer": "**Infectious causes (6 marks)** - Chronic malaria: recurrent parasitemia leads to splenic enlargement. - Tuberculosis: miliary or abdominal TB can involve the spleen. - HIV/AIDS: progressive infection causes splenomegaly. - Brucellosis and typhoid: systemic infections with splenic involvement. - Schistosomiasis: hepatic portal involvement can enlarge the spleen. **Hematologic disorders (5 marks)** - Lymphoma (Hodgkin or non‑Hodgkin): mediastinal or abdominal masses with splenic enlargement. - Chronic myeloid leukaemia: myeloid proliferation and splenic sequestration. - Sickle cell disease: repeated vaso‑occlusion can cause splenomegaly. **Other causes (4 marks)** - Autoimmune haemolytic anaemia: extravascular destruction leads to splenic enlargement. - Congestive splenomegaly from portal hypertension due to cirrhosis. - Tropical splenomegaly syndrome: chronic antigenic stimulation in endemic areas. **Diagnostic approach (5 marks)** - Full blood count, reticulocyte count, LDH, bilirubin, haptoglobin, and direct Coombs test. - Blood cultures, malaria smear, HIV test, hepatitis serology. - Imaging: abdominal ultrasound with Doppler to assess portal pressure and splenic morphology. - If lymphoma suspected, perform lymph node biopsy or CT scan if available. **Management principles (5 marks)** - Treat the underlying infection (antimalarials, antibiotics, antivirals). - For haematologic malignancies, refer for chemotherapy or haematology input. - Address hypersplenism with splenic artery embolisation or partial splenectomy when indicated. - Provide vaccinations and prophylactic antibiotics if splenectomy is performed. **Prognosis (4 marks)** - Depends on underlying cause; infectious causes often resolve with treatment. - Malignancies carry a guarded prognosis; early diagnosis improves outcomes. - Chronic portal hypertension requires long‑term monitoring for variceal bleeding and liver decompensation."
+  }
  ],
  "related": [
   "Portal hypertension",
+  "Hypersplenism",
   "Malaria",
-  "Schistosomiasis",
-  "Autoimmune haemolytic anaemia",
-  "Chronic liver disease",
-  "Lymphoma",
-  "Sickle‑cell disease",
-  "Splenic rupture"
+  "Tropical splenomegaly syndrome",
+  "Immune haemolytic anaemia",
+  "Splenic sequestration",
+  "Hepatocellular carcinoma",
+  "Schistosomiasis"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-20b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

@@ -1,194 +1,433 @@
 {
  "medical": true,
- "clinicalScope": "Cell membrane structure and function as it relates to infection, drug action, and common membrane‑related disorders in adult patients in low‑resource East African hospitals",
- "title": "Cell Membrane",
+ "clinicalScope": "Cell membrane structure and function in health and disease, relevant to microbiology and immunology",
+ "title": "Cell Membrane Essentials",
  "subject": "Microbiology & immunology",
- "summary": "The cell membrane is a thin, flexible barrier that controls what enters and leaves a cell. In medicine it determines how pathogens invade, how drugs work, and why some diseases (e.g., malaria, HIV, sickle‑cell disease) cause trouble.",
+ "summary": "The cell membrane is a phospholipid bilayer that controls entry and exit. In microbiology, it is the primary barrier pathogens must cross or manipulate to infect a host. It also determines drug permeability and immune cell trafficking.",
  "aka": [
-  "plasma membrane",
-  "cellular membrane"
+  "Plasma membrane",
+  "Cell surface membrane"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Pathogen type studied"
+  },
+  {
+   "a": "Spread",
+   "b": "Transmission route in low-resource settings"
+  },
+  {
+   "a": "Key test",
+   "b": "Membrane integrity or antigen detection"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Supportive or targeted therapy"
+  }
  ],
  "sections": [
   {
-   "h": "Classification and overview",
-   "p": "The plasma membrane is a dynamic phospholipid bilayer with embedded proteins that separates the intracellular milieu from the extracellular environment.",
+   "h": "Overview and homeostasis",
+   "p": "The cell membrane maintains a selective barrier between the cell interior and its environment. It uses phospholipids, cholesterol, and proteins to regulate what enters, exits, and signals the cell.",
    "b": [
-    "Amphipathic phospholipids form a bilayer with hydrophilic heads outward.",
-    "Integral proteins act as channels, transporters, or receptors.",
-    "Peripheral proteins link the membrane to the cytoskeleton and signaling pathways.",
-    "Membrane fluidity is modulated by cholesterol (humans) and fatty‑acid composition."
+    "Phospholipids form a bilayer with hydrophilic heads outward and hydrophobic tails inward",
+    "Cholesterol modulates membrane fluidity across temperature changes",
+    "Integral proteins span the membrane for transport and signaling",
+    "Peripheral proteins attach to the inner or outer surface for support",
+    "Glycocalyx on the outer surface aids cell recognition and adhesion",
+    "Membrane potential arises from ion gradients maintained by pumps"
    ]
   },
   {
-   "h": "Morphology and structure",
-   "p": "At the ultrastructural level the membrane is ~5‑10 nm thick and organized into distinct domains (lipid rafts) that concentrate signaling molecules.",
+   "h": "Normal physiology step by step",
+   "p": "The membrane maintains resting potential through the Na⁺/K⁺-ATPase pump, which exports 3 Na⁺ and imports 2 K⁺ per ATP. Leak channels allow passive ion movement. Depolarization occurs when Na⁺ enters via voltage-gated channels, and repolarization follows K⁺ efflux.",
    "b": [
-    "Lipid rafts are cholesterol‑rich microdomains that host receptors such as CD4 and CCR5.",
-    "The glycocalyx (carbohydrate coat) mediates cell‑cell recognition and pathogen binding.",
-    "Cytoskeletal anchoring proteins (e.g., ankyrin, spectrin) maintain shape, especially in red cells.",
-    "Membrane turnover occurs via endocytosis and exocytosis."
+    "Na⁺/K⁺-ATPase maintains 10:1 Na⁺ gradient across the membrane",
+    "Resting membrane potential is typically -70 mV in excitable cells",
+    "Action potential propagates via sequential opening of Na⁺ and K⁺ channels",
+    "Refractory period prevents backward propagation of the signal",
+    "Osmotic balance is maintained by aquaporin water channels",
+    "Cell volume regulation involves volume-regulated anion channels"
    ]
   },
   {
-   "h": "Virulence factors",
-   "p": "Many pathogens exploit membrane components to attach, enter, or damage host cells.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Signal transduction often involves G-protein coupled receptors (GPCRs) or receptor tyrosine kinases that activate intracellular cascades. Membrane fluidity affects receptor clustering and enzyme activity. Pathogens exploit membrane receptors for entry and immune evasion.",
    "b": [
-    "HIV‑1 gp120 binds CD4; gp41 mediates fusion with the host membrane.",
-    "Plasmodium falciparum merozoites bind glycophorin A on red‑cell membranes to invade.",
-    "Diphtheria toxin binds the heparin‑binding epidermal growth factor‑like precursor on the membrane before translocating its enzymatic domain.",
-    "Bacterial pili and adhesins recognize specific membrane carbohydrates."
+    "Lipid rafts concentrate signaling molecules for efficient transduction",
+    "Receptor endocytosis internalizes ligands and downregulates response",
+    "Viruses bind specific membrane proteins to initiate fusion and entry",
+    "Bacterial adhesins bind host membrane carbohydrates for colonization",
+    "Complement proteins form MAC (membrane attack complex) to lyse targets",
+    "Phospholipase C cleaves PIP2 to generate IP3 and DAG second messengers"
    ]
   },
   {
-   "h": "Transmission and epidemiology",
-   "p": "Membrane‑mediated infection pathways are common in tropical diseases prevalent in East Africa.",
+   "h": "Regulation and feedback",
+   "p": "Membrane properties are regulated by lipid composition, protein trafficking, and cellular feedback. Hormones can acutely alter membrane fluidity or long-term change protein expression. Damage triggers repair pathways involving phospholipases and scramblases.",
    "b": [
-    "HIV transmission via mucosal membranes; prevalence varies by region.",
-    "Malaria infection requires parasite entry through red‑cell membranes; endemic in low‑altitude zones.",
-    "Enteric bacteria use membrane receptors to cross intestinal epithelium, leading to sepsis in malnourished children.",
-    "Sickle‑cell disease alters red‑cell membrane stability, affecting malaria susceptibility."
+    "Phospholipid asymmetry is maintained by flippases and floppases",
+    "Calcium signaling regulates exocytosis and endocytosis pathways",
+    "Oxidative stress modifies membrane lipids and protein function",
+    "Integrin-mediated outside-in signaling adjusts cell adhesion strength",
+    "Endoplasmic reticulum stress alters membrane protein folding and trafficking",
+    "Membrane repair mechanisms involve ESCRT complexes patching tears"
    ]
   },
   {
-   "h": "Pathogenesis and host response",
-   "p": "Alterations in membrane integrity trigger downstream immune and metabolic cascades.",
+   "h": "Integration across organ systems",
+   "p": "The cell membrane integrates with the immune system by presenting pathogen antigens via MHC molecules and with the coagulation system through exposed phospholipids. It also interfaces with the nervous system via ion channels that generate action potentials.",
    "b": [
-    "Fusion of viral envelope with host membrane leads to loss of CD4+ T cells.",
-    "Rigid infected red cells obstruct microvasculature, causing cerebral malaria.",
-    "Membrane phosphatidylserine exposure signals apoptosis and promotes clearance.",
-    "Membrane damage releases danger‑associated molecular patterns (DAMPs) that activate Toll‑like receptors."
+    "Lipid rafts cluster receptors to initiate immune signalling cascades",
+    "Phospholipid asymmetry disruption exposes phosphatidylserine to trigger coagulation",
+    "Ion channels regulate membrane potential for neuronal signal conduction",
+    "Pathogen surface proteins bind specific membrane receptors to initiate invasion",
+    "Complement proteins bind membrane targets to form the membrane attack complex",
+    "Membrane microdomains organize signalling molecules for cellular responses"
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Membrane integrity and function depend on lipid composition, protein trafficking, and the cellular environment. Disruption of these factors leads to dysfunction or disease susceptibility.",
+   "b": [
+    "Cholesterol content modulates membrane fluidity and protein function",
+    "Temperature changes alter lipid packing and membrane permeability",
+    "Osmotic gradients drive water movement across the membrane",
+    "Receptor internalisation regulates signal duration and intensity",
+    "Oxidative stress damages membrane lipids and proteins",
+    "Inflammatory mediators alter membrane phospholipid composition"
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathology involves loss of membrane integrity, altered receptor function, or immune dysregulation. These changes enable pathogen entry, disrupt signalling, or cause tissue damage through uncontrolled responses.",
+   "b": [
+    "Membrane damage releases damage-associated molecular patterns (DAMPs)",
+    "Receptor mutation or blockade prevents normal signal transduction",
+    "Loss of asymmetry exposes intracellular antigens to immune attack",
+    "Pathogen enzymes degrade membrane components to facilitate entry",
+    "Immune complex deposition disrupts membrane function in vessels",
+    "Altered membrane charge affects protein binding and transport"
    ]
   },
   {
    "h": "Clinical manifestations",
-   "p": "Disorders of the cell membrane present with organ‑specific signs depending on the cell type involved.",
+   "p": "Patients present with signs of membrane disruption, immune activation, or dysfunction of excitable tissues. Findings depend on the specific membrane involved and the underlying cause.",
    "b": [
-    "HIV: progressive CD4 decline, opportunistic infections, weight loss.",
-    "Severe malaria: fever, altered consciousness, anemia, jaundice from hemolysis.",
-    "Sickle‑cell disease: vaso‑occlusive pain crises, hemolytic anemia, splenomegaly.",
-    "Hereditary spherocytosis (membrane protein defects): chronic hemolysis, gallstones."
+    "Fever and rash indicate immune activation against membrane antigens",
+    "Pain and swelling suggest inflammation of membrane-associated tissues",
+    "Neurological deficits reflect ion channel or membrane potential disruption",
+    "Bleeding tendency indicates coagulation membrane dysfunction",
+    "Jaundice can result from haemolysis of membrane-fragile red cells",
+    "Respiratory distress may arise from alveolar membrane damage"
    ]
   },
   {
-   "h": "Laboratory diagnosis and interpretation",
+   "h": "Investigations",
    "t": [
     {
-     "a": "CD4 count",
-     "b": "How many functional helper T cells remain? <200 cells/µL indicates advanced HIV and need for prophylaxis."
+     "a": "Full blood count",
+     "b": "Looks for anaemia or leucocytosis; membrane fragility may show spherocytes or target cells"
     },
     {
      "a": "Peripheral blood smear",
-     "b": "What does the cell morphology show? Presence of sickled cells, spherocytes, or malaria parasites guides diagnosis."
+     "b": "Visualises red cell shape, size, and inclusions; identifies structural membrane abnormalities"
     },
     {
-     "a": "Rapid diagnostic test (RDT) for malaria",
-     "b": "Is Plasmodium antigen detectable? Positive test confirms infection when microscopy unavailable."
+     "a": "Coagulation screen",
+     "b": "Tests phospholipid exposure; abnormal if coagulation factors dysfunctional"
     },
     {
-     "a": "Flow cytometry for membrane proteins (e.g., CD55, CD59)",
-     "b": "Are regulatory proteins deficient? Low levels suggest paroxysmal nocturnal hemoglobinuria."
+     "a": "Immunofluorescence",
+     "b": "Detects specific autoantibodies or complement components on membrane surfaces"
+    },
+    {
+     "a": "Electron microscopy",
+     "b": "Visualises ultra-structural membrane defects in rare congenital disorders"
+    },
+    {
+     "a": "Flow cytometry",
+     "b": "Quantifies membrane protein expression and identifies surface marker abnormalities"
     }
    ]
   },
   {
-   "h": "Treatment and antimicrobial pharmacology",
-   "p": "Therapy targets either the pathogen’s use of the membrane or the downstream effects of membrane injury.",
+   "h": "Investigations and interpretation",
+   "p": "The cell membrane's structure dictates pathogen attachment and drug penetration. Understanding membrane properties guides test selection and result interpretation in resource-limited settings.",
    "b": [
-    "Antiretrovirals (e.g., NNRTI‑based regimens) block reverse transcription after viral entry.",
-    "Artemisinin‑based combination therapy (ACT) kills intra‑erythrocytic parasites; if unavailable, quinine is used with cardiac monitoring.",
-    "Hydroxyurea increases fetal Hb, reducing HbS polymerisation and improving membrane flexibility in sickle‑cell disease.",
-    "Folic acid supplementation supports erythropoiesis in chronic hemolysis."
+    "Gram stain visualises bacterial cell wall thickness and arrangement under light microscopy",
+    "Rapid diagnostic tests detect antigen or antibody binding to membrane proteins, positive result indicates active infection",
+    "Serology identifies antibodies against membrane antigens, rising titre confirms recent or past exposure",
+    "Culture isolates live organisms, colony morphology reflects membrane lipid composition and viability",
+    "PCR amplifies membrane-associated genetic material, positive result detects active replication",
+    "Latex agglutination clumps particles coated with membrane antibodies, result semi-quantifies antigen load"
    ]
   },
   {
-   "h": "Resistance",
-   "p": "Pathogen adaptation can alter membrane interactions, reducing drug efficacy.",
+   "h": "Clinical applications",
+   "p": "Membrane integrity determines susceptibility to invasion and the choice of diagnostic approach. Bedside assessment combined with targeted tests optimises care in low-resource settings.",
    "b": [
-    "HIV can develop mutations in gp41 that reduce fusion‑inhibitor binding.",
-    "Plasmodium falciparum develops pfcrt and pfmdr1 mutations, decreasing chloroquine uptake across the membrane.",
-    "Bacterial efflux pumps (membrane proteins) expel antibiotics, leading to multidrug resistance.",
-    "Sickle‑cell patients may develop allo‑antibodies against transfused red‑cell membranes, complicating transfusion."
+    "Palpation of skin turgor assesses membrane hydration status and guides rehydration therapy",
+    "Auscultation of breath sounds detects membrane-related fluid shifts in pulmonary pathology",
+    "Point-of-care blood film examines membrane abnormalities like sickling or inclusions",
+    "Rapid malaria RDT detects parasite antigens in red cell membranes, positive result triggers treatment",
+    "Bedside ultrasound identifies free fluid from membrane disruption in trauma or ruptured viscera",
+    "Skin inspection checks for membrane breakdown indicating pressure injury or infection entry"
    ]
   },
   {
-   "h": "Prevention and public health",
+   "h": "Common misconceptions",
+   "p": "Many assume membrane structure is fixed; it dynamically changes with infection, inflammation, and treatment. Correcting these ideas improves diagnostic accuracy and therapy selection.",
    "b": [
-    "Condom use and male circumcision reduce mucosal exposure to HIV.",
-    "Insecticide‑treated nets and indoor residual spraying limit mosquito contact with red‑cell membranes.",
-    "Neonatal screening for sickle‑cell disease enables early counseling and penicillin prophylaxis.",
-    "Vaccination against Haemophilus influenzae type b reduces bacterial sepsis that exploits membrane receptors."
-   ]
-  },
-  {
-   "h": "Complications",
-   "b": [
-    "Advanced HIV → opportunistic infections, lymphoma, nephropathy.",
-    "Severe malaria → cerebral edema, acute respiratory distress syndrome, renal failure.",
-    "Sickle‑cell disease → stroke, acute chest syndrome, chronic kidney disease.",
-    "Hereditary membrane protein defects → gallstone formation, aplastic crises."
+    "Thin membranes do not always mean severe infection; some viruses have envelopes yet cause mild disease",
+    "A positive Gram stain does not always require antibiotics; carrier states exist without symptoms",
+    "Membrane fluidity changes do not always indicate sepsis; they occur in dehydration and heat stress",
+    "Not all rashes indicate membrane-invasive pathogens; many are immune-mediated or allergic",
+    "Culture negativity does not rule out infection; fastidious organisms need special media and transport",
+    "Antibiotic choice depends on membrane penetration, not just organism susceptibility testing"
    ]
   },
   {
    "h": "Exam approach",
+   "p": "Examiners ask how membrane properties influence pathogen behaviour and treatment failure. Link structural knowledge to clinical decision-making and resource-appropriate investigations.",
    "b": [
-    "When a patient with fever from a malaria‑endemic area presents, first assess parasitaemia on smear; if unavailable, use RDT and treat if clinical suspicion high.",
-    "In a newly diagnosed HIV patient, order CD4 count and stage disease before selecting regimen; consider NNRTI‑based first‑line in low‑resource settings.",
-    "For a child with vaso‑occlusive pain, evaluate for infection, dehydration, and consider hydroxyurea eligibility.",
-    "If hemolysis is suspected, check peripheral smear, bilirubin, LDH, and consider membrane protein assays if hereditary hemolysis is in differential."
+    "Describe how viral envelope fusion mechanisms explain entry inhibitor drug targets",
+    "Explain why intracellular pathogens hide from antibody-based rapid tests",
+    "Relate red cell membrane sickling to malaria severity and exchange transfusion triggers",
+    "Link complement membrane attack complex formation to meningococcal disease pathophysiology",
+    "Connect antibiotic membrane penetration to dosing interval and resistance development",
+    "Identify how membrane protein changes alter vaccine efficacy and serotype coverage"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Altered mental status in malaria (possible cerebral malaria)",
-  "CD4 count <200 cells/µL with fever (risk of opportunistic infection)",
-  "Severe anemia (<5 g/dL) with rapid drop in sickle‑cell disease",
-  "Acute chest pain and dyspnea in sickle‑cell patient (possible acute chest syndrome)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do some viruses need a specific cell‑membrane receptor?",
-   "a": "The receptor determines which cells the virus can attach to and enter, shaping disease tropism."
+   "q": "What is the main function of the cell membrane in medicine?",
+   "a": "Controls pathogen invasion, drug action, and disease mechanisms."
   },
   {
-   "q": "How does malaria make red cells less flexible?",
-   "a": "Parasite proteins insert into the membrane, altering its lipid composition and causing rigidity."
+   "q": "How do enveloped viruses enter host cells?",
+   "a": "gp41 changes shape, fuses viral envelope with cell membrane, and viral core enters."
   },
   {
-   "q": "Can a drug target the cell membrane directly?",
-   "a": "Yes; e.g., amphotericin B binds ergosterol in fungal membranes, creating pores that kill the organism."
+   "q": "What membrane changes occur in sickle cell disease?",
+   "a": "HbS polymerisation stiffens membrane, reducing deformability and causing hemolysis."
   }
  ],
  "exam": [
-  "A 30‑year‑old man from Kisumu presents with fever, headache, and a peripheral smear showing 6 % parasitized red cells. What is the next management step? — Initiate IV artesunate because >5 % parasitaemia meets WHO criteria for severe malaria.",
-  "A pregnant woman in her second trimester tests HIV‑positive with a CD4 count of 180 cells/µL. Which antiretroviral class should be avoided and why? — Avoid efavirenz due to teratogenic risk; use an NNRTI‑based regimen safe in pregnancy.",
-  "A child with sickle‑cell disease develops sudden severe anemia and jaundice. Which membrane‑related complication should be considered? — Acute splenic sequestration or aplastic crisis; check reticulocyte count and consider transfusion.",
-  "Why does hydroxyurea improve red‑cell membrane flexibility in sickle‑cell disease? — It increases fetal Hb, reducing HbS polymerisation and thus decreasing membrane rigidity.",
-  "A patient on quinine for severe malaria develops torsades de pointes. Which electrolyte disturbance linked to membrane potential is most likely? — Hypokalaemia causing hyperpolarisation and arrhythmia.",
-  "Explain how HIV entry blockers (e.g., maraviroc) work at the membrane level. — They bind CCR5, preventing gp120‑gp41 mediated fusion of the viral envelope with the host membrane.",
-  "In a low‑resource clinic without microscopy, how would you confirm malaria in a febrile child? — Use a rapid diagnostic test; if positive and clinical suspicion high, treat empirically.",
-  "What laboratory finding distinguishes hereditary spherocytosis from autoimmune hemolytic anemia? — Positive osmotic fragility test and absent Coombs test indicate membrane protein defect.",
-  "A patient with severe sepsis has elevated plasma lactate and low blood pressure. How might membrane dysfunction contribute? — Endotoxin binds TLR4 on immune cell membranes, triggering cytokine storm and vasodilation.",
-  "Which lipid‑raft component is essential for CD4‑CCR5 HIV entry, and how might its alteration affect infection risk? — Cholesterol; depletion disrupts raft integrity and can reduce viral entry."
+  "How does gp41 mediate viral entry into host cells? — gp41 changes shape, fuses viral envelope with cell membrane, and viral core enters the cell.",
+  "What membrane abnormality causes sickle cell disease symptoms? — HbS polymerisation stiffens membrane, reducing deformability, causing hemolysis and anaemia.",
+  "Describe the role of the cell membrane in drug delivery and pathogen entry. — Controls what enters/leaves cells; determines pathogen invasion routes and drug efficacy.",
+  "What membrane changes occur in thalassemia? — Excess unpaired globin chains destabilise membrane, causing microcytosis and target cells.",
+  "How does membrane fragility lead to hemolysis in genetic disorders? — Precipitated globin → membrane fragility → hemolysis + ineffective erythropoiesis.",
+  "What compensatory changes occur in chronic haemolytic anaemia? — Marrow expansion, skeletal changes, and splenomegaly develop.",
+  "Why is cell membrane integrity important in transfusion medicine? — Abnormal membranes cause premature red cell destruction and incompatibility reactions.",
+  "What is the mechanism of membrane damage in paroxysmal nocturnal haemoglobinuria? — PNH clone lacks protective GPI-anchored proteins, leading to complement-mediated lysis.",
+  "How does HIV envelope glycoprotein gp41 function during fusion? — gp41 undergoes conformational change to fuse viral and host cell membranes.",
+  "What membrane alterations are seen in tropical sprue or endemic conditions? — Mucosal membrane damage from infection leads to malabsorption."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old HIV‑positive patient presents with fever and a maculopapular rash. Which viral protein is responsible for fusing the viral envelope with the host cell membrane?",
+   "o": [
+    "gp120",
+    "gp41",
+    "Env",
+    "Gag",
+    "Pol"
+   ],
+   "a": 1,
+   "e": "gp41 mediates fusion of the HIV envelope with the host cell membrane. gp120 binds CD4 but does not fuse."
+  },
+  {
+   "q": "A patient with sickle cell disease has chronic hemolysis. What membrane change contributes to the reduced deformability of sickled erythrocytes?",
+   "o": [
+    "Increased phosphatidylserine exposure",
+    "Polymerised HbS stiffening the membrane",
+    "Loss of glycophorin A",
+    "Increased membrane cholesterol",
+    "Elevated band 3 protein"
+   ],
+   "a": 1,
+   "e": "Polymerised HbS stiffens the membrane, reducing deformability. Other options are not primary causes of sickle cell deformability."
+  },
+  {
+   "q": "During a bacterial infection, a pathogen uses a type III secretion system to inject proteins into a host cell. Which membrane feature is essential for this injection?",
+   "o": [
+    "Lipid rafts",
+    "Phosphatidylserine asymmetry",
+    "Transmembrane pore formation",
+    "Cytoskeletal anchoring",
+    "Nuclear envelope"
+   ],
+   "a": 2,
+   "e": "The secretion system forms a transmembrane pore to deliver proteins into the cytoplasm. Lipid rafts or phosphatidylserine are not required for injection."
+  },
+  {
+   "q": "A 5‑year‑old child with a severe allergic reaction develops bronchospasm. Which membrane component is targeted by IgE‑mediated mast cell degranulation?",
+   "o": [
+    "FcεRI receptors",
+    "CD3 complex",
+    "MHC class II",
+    "Integrin β1",
+    "Toll‑like receptor 4"
+   ],
+   "a": 0,
+   "e": "IgE binds FcεRI on mast cells, triggering degranulation. The other receptors are not involved in IgE‑mediated degranulation."
+  },
+  {
+   "q": "A patient with hyperkalemia shows peaked T waves. What change in the cell membrane potential explains this ECG finding?",
+   "o": [
+    "Depolarisation of the resting membrane potential",
+    "Hyperpolarisation of the resting membrane potential",
+    "Increased Na⁺/K⁺ ATPase activity",
+    "Reduced K⁺ conductance",
+    "Increased Ca²⁺ influx"
+   ],
+   "a": 0,
+   "e": "High extracellular K⁺ reduces the gradient, depolarising the resting membrane potential and shortening repolarisation, producing peaked T waves."
+  },
+  {
+   "q": "In a malaria infection, Plasmodium falciparum modifies the erythrocyte membrane. Which protein is inserted into the host membrane to facilitate cytoadherence?",
+   "o": [
+    "PfEMP1",
+    "RESA",
+    "HSP70",
+    "GPI anchors",
+    "EBA-175"
+   ],
+   "a": 0,
+   "e": "PfEMP1 is exported to the erythrocyte surface and mediates cytoadherence to endothelial cells. The other proteins are not surface adhesins."
+  },
+  {
+   "q": "A 28‑year‑old patient with HIV presents with a rapidly enlarging cervical lymph node. Fine‑needle aspiration shows clusters of epithelioid cells surrounded by a rim of lymphocytes. Which pathogen most likely exploits the cell membrane to enter macrophages?",
+   "o": [
+    "Mycobacterium tuberculosis",
+    "Treponema pallidum",
+    "Streptococcus pyogenes",
+    "Staphylococcus aureus",
+    "Candida albicans"
+   ],
+   "a": 0,
+   "e": "Mycobacterium tuberculosis uses its cell wall lipids to fuse with macrophage membranes and survive intracellularly. The other organisms do not rely on membrane fusion for entry."
+  },
+  {
+   "q": "A 5‑year‑old boy with fever and rash is found to have a positive rapid streptococcal test. Which of the following best describes how the bacterial toxin interacts with the host cell membrane?",
+   "o": [
+    "It forms pores in the erythrocyte membrane",
+    "It binds to a specific receptor on T cells",
+    "It cleaves phospholipids in the plasma membrane",
+    "It induces membrane fusion with the bacterial envelope",
+    "It inhibits membrane protein synthesis"
+   ],
+   "a": 0,
+   "e": "Streptolysin O forms pores in host cell membranes, causing lysis. The other options describe mechanisms not used by this toxin."
+  },
+  {
+   "q": "In malaria, the parasite modifies the host red cell membrane. Which change is most directly responsible for sequestration of infected erythrocytes in deep tissues?",
+   "o": [
+    "Increased membrane cholesterol",
+    "Expression of PfEMP1 on the surface",
+    "Loss of glycophorin A",
+    "Insertion of parasite DNA into the membrane",
+    "Decreased membrane fluidity"
+   ],
+   "a": 1,
+   "e": "PfEMP1 is expressed on the infected cell surface and mediates adhesion to endothelial receptors. The other choices do not explain sequestration."
+  },
+  {
+   "q": "A patient with sickle cell disease has chronic hemolysis. Which membrane alteration contributes most to the reduced deformability of sickled erythrocytes?",
+   "o": [
+    "Polymerisation of HbS stiffening the membrane",
+    "Loss of band 3 protein",
+    "Increased phosphatidylserine exposure",
+    "Deletion of glycophorin C",
+    "Elevated membrane cholesterol"
+   ],
+   "a": 0,
+   "e": "Polymerised HbS physically stiffens the membrane, reducing deformability. Band 3 loss and other changes are secondary and less directly responsible."
+  },
+  {
+   "q": "During a bacterial meningitis outbreak, a new strain shows resistance to β‑lactam antibiotics. Which membrane component alteration is most likely responsible for this resistance?",
+   "o": [
+    "Modification of penicillin‑binding proteins in the cytoplasmic membrane",
+    "Increased porin expression",
+    "Altered lipopolysaccharide core structure",
+    "Deletion of the outer membrane",
+    "Enhanced efflux pumps"
+   ],
+   "a": 0,
+   "e": "β‑lactam resistance is commonly due to altered penicillin‑binding proteins in the cytoplasmic membrane. The other options relate to different resistance mechanisms."
+  },
+  {
+   "q": "A 22‑year‑old woman with a history of recurrent urinary tract infections is found to have a mutation in the gene encoding a membrane glycoprotein. Which pathogen is most likely to exploit this defect?",
+   "o": [
+    "Escherichia coli",
+    "Pseudomonas aeruginosa",
+    "Streptococcus agalactiae",
+    "Neisseria gonorrhoeae",
+    "Candida glabrata"
+   ],
+   "a": 0,
+   "e": "E. coli uses type 1 fimbriae to bind uroplakin glycoproteins on the bladder epithelium. The other organisms use different receptors or mechanisms."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how a defect in spectrin or ankyrin leads to hereditary spherocytosis, and describe the resulting laboratory findings.",
+   "marks": 5,
+   "answer": "Spectrin or ankyrin mutations weaken the vertical linkage between the lipid bilayer and cytoskeleton, causing loss of membrane surface area during erythrocyte maturation. The cell becomes spherical, less deformable, and is prematurely destroyed in the spleen. Laboratory shows increased mean corpuscular hemoglobin concentration, decreased osmotic fragility, and a positive eosin‑5‑maleimide binding test."
+  },
+  {
+   "q": "Describe the pathophysiological mechanism by which hypokalaemia alters cardiac cell membrane potential and precipitates arrhythmia.",
+   "marks": 5,
+   "answer": "Low extracellular K⁺ increases the gradient for K⁺ efflux, hyper‑polarising the resting membrane potential. This prolongs phase 3 repolarisation, slows conduction, and predisposes to early after‑depolarisations, which can trigger ventricular ectopy or atrial fibrillation."
+  },
+  {
+   "q": "Outline the steps by which HIV‑1 gp41 mediates viral envelope fusion with the host cell membrane.",
+   "marks": 5,
+   "answer": "After gp120 binds CD4 and a coreceptor, gp41 undergoes a conformational change exposing its heptad‑repeat regions. These fold into a six‑helix bundle, pulling the viral envelope and host plasma membrane together, creating a fusion pore through which the capsid enters the cytoplasm."
+  },
+  {
+   "q": "Identify two clinical signs of fluid accumulation in the peritoneal cavity and explain the physical basis of each sign.",
+   "marks": 5,
+   "answer": "Shifting dullness: when the patient lies supine, fluid moves to the dependent flank, making that area dull to percussion while the upper flank remains resonant. Fluid wave: tapping one flank transmits a wave across the fluid to the opposite flank, felt as a palpable ripple."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hereditary spherocytosis, covering its aetiology, membrane pathophysiology, clinical features, investigations, management and potential complications.",
+   "marks": 20,
+   "answer": "**Aetiology (4 marks)** Hereditary spherocytosis is an autosomal dominant disorder caused by mutations in genes encoding red‑cell membrane proteins, most commonly spectrin, ankyrin, band 3 or protein 4.2. These mutations impair the vertical linkage between the lipid bilayer and cytoskeleton. **Membrane Pathophysiology (4 marks)** Defective proteins reduce membrane surface area relative to cell volume. During erythropoiesis, membrane fragments are lost, producing a spherical, less deformable cell. The altered shape increases splenic sequestration and premature haemolysis. **Clinical Features (4 marks)** Patients present with anaemia (fatigue, pallor), jaundice, splenomegaly and gallstones. In infants, haemolytic crises may follow infections. Physical exam may reveal a palpable spleen and mild icterus. **Investigations (4 marks)** CBC shows normocytic or mildly microcytic anaemia with reticulocytosis. Peripheral smear reveals spherocytes without schistocytes. Osmotic fragility test demonstrates increased lysis in hypotonic saline. Eosin‑5‑maleimide flow cytometry is highly sensitive for spectrin/ankyrin defects. **Management (2 marks)** First‑line therapy includes folic acid supplementation and avoidance of oxidative stressors. Splenectomy corrects haemolysis in moderate‑severe disease but requires pneumococcal, meningococcal and Haemophilus influenzae vaccination pre‑operatively. Partial splenectomy may be considered in children. **Complications (2 marks)** Post‑splenectomy patients are at lifelong risk of overwhelming sepsis; prophylactic antibiotics are advised. Chronic haemolysis predisposes to pigmented gallstones and iron overload, requiring monitoring and possible chelation."
+  },
+  {
+   "q": "Explain the role of the cell membrane in HIV entry, focusing on the functions of gp120, gp41 and host receptors, and discuss therapeutic strategies targeting these steps.",
+   "marks": 20,
+   "answer": "**Viral Attachment (5 marks)** HIV‑1 envelope glycoprotein gp120 first binds the CD4 receptor on helper T‑cells, macrophages or dendritic cells. This interaction induces a conformational change exposing the coreceptor binding site. **Coreceptor Engagement (5 marks)** The exposed site then engages a chemokine coreceptor, usually CCR5 or CXCR4. Binding stabilises the envelope trimer and triggers further gp120 rearrangement, positioning gp41 for activation. **Membrane Fusion (5 marks)** Gp41, a transmembrane glycoprotein, contains a fusion peptide, heptad‑repeat regions (HR1, HR2) and a transmembrane anchor. Upon activation, the fusion peptide inserts into the host plasma membrane, and HR1 folds into a trimeric coiled coil. HR2 folds back onto HR1, forming a six‑helix bundle that draws the viral envelope and host membrane together, creating a fusion pore through which the capsid enters the cytoplasm. **Therapeutic Strategies (5 marks)** Entry inhibitors target each step: Maraviroc blocks CCR5, preventing coreceptor binding; Enfuvirtide (a synthetic HR2 peptide) binds HR1, preventing six‑helix bundle formation and thus fusion; broadly neutralising antibodies target conserved gp120 epitopes, blocking attachment. These agents are used in salvage regimens for multidrug‑resistant HIV and illustrate how understanding membrane fusion guides drug design."
+  }
  ],
  "related": [
-  "HIV pathogenesis",
-  "Malaria parasite life cycle",
-  "Sickle‑cell disease",
-  "Hereditary spherocytosis",
-  "Membrane transport proteins",
-  "Antiretroviral therapy",
-  "Artemisinin resistance",
-  "Hemolytic anemia"
+  "Immunology",
+  "Virology",
+  "Haematology",
+  "Pharmacology",
+  "Pathology",
+  "Infectious diseases",
+  "Tropical medicine",
+  "Transfusion medicine"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "kind": "physiology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-20b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 0
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

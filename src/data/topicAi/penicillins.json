@@ -1,521 +1,395 @@
 {
  "medical": true,
+ "clinicalScope": "Penicillins as first-line antibiotics for common bacterial infections in children",
  "title": "Penicillins in Paediatrics",
- "subject": "Paediatrics",
- "summary": "Penicillins are first‑line agents for many childhood infections in low‑resource settings. Clinicians must recognise efficacy, spectrum, and common adverse reactions, and be alert to cross‑reactivity and local resistance patterns.",
+ "subject": "Pharmacology",
+ "summary": "Penicillins are a group of beta-lactam antibiotics derived from Penicillium fungi. They work by stopping bacterial cell wall synthesis and are widely used as first-line treatment for common childhood infections, though allergy is a major limitation.",
  "aka": [
-  "Amoxicillin",
-  "Ampicillin",
-  "Co‑amoxiclav",
-  "Benzylpenicillin"
+  "Beta-lactam antibiotics",
+  "Penam antibiotics"
  ],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "Penicillins are β‑lactam antibiotics that inhibit bacterial cell wall synthesis. In children they are used for a range of infections from otitis media to pneumonia and meningitis. Diagnosis is clinical, supported by simple tests when available.",
+   "p": "Penicillins are beta-lactam antibiotics that inhibit bacterial cell wall synthesis, leading to lysis of susceptible organisms. They are classified by spectrum and stability against beta-lactamase enzymes.",
    "b": [
-    "Broad spectrum against Gram‑positive cocci; limited Gram‑negative activity unless combined with a β‑lactamase inhibitor."
+    "Beta-lactam ring structure essential for antibacterial activity",
+    "Narrow-spectrum penicillins target gram-positive cocci exclusively",
+    "Broad-spectrum penicillins also cover some gram-negative rods",
+    "Beta-lactamase stability varies: amoxicillin unstable, co-amoxiclav inhibitor-protected",
+    "Penicillin allergy involves IgE-mediated hypersensitivity reactions",
+    "Non-allergic rashes (e.g., ampicillin rash in EBV) are not true allergy"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is judged by clinical signs: mild (e.g., uncomplicated otitis media), moderate (community‑acquired pneumonia), severe (sepsis, meningitis).",
+   "p": "Clinical severity determines penicillin choice; mild infections use narrow-spectrum, severe or resistant cases require broader coverage.",
    "b": [
-    "Mild: fever <38.5°C, no respiratory distress. Moderate: tachypnoea, chest indrawing. Severe: lethargy, hypotension, altered consciousness."
+    "Low-severity infections treated with amoxicillin as first-line option",
+    "Moderate to severe infections often require co-amoxiclav combination",
+    "Penicillin-allergy desensitization for mandatory treatment scenarios",
+    "Renal impairment reduces dosing frequency but not total daily dose",
+    "High-level beta-lactamase producers need beta-lactamase inhibitor combinations",
+    "Treatment failure warrants culture-directed antibiotic reassessment"
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "Common pathogens in East Africa include Streptococcus pneumoniae, Haemophilus influenzae (non‑typeable), and Staphylococcus aureus. In malaria‑endemic areas, bacterial sepsis may coexist with parasitemia.",
+   "p": "Penicillins target bacterial infections; the specific cause dictates the choice between narrow and broad-spectrum agents.",
    "b": [
-    "S. pneumoniae – first choice for pneumonia.",
-    "H. influenzae – treat with amoxicillin or co‑amoxiclav if β‑lactamase production suspected."
+    "Streptococcus pneumoniae common cause of pneumonia and otitis media",
+    "Group A Streptococcus causes pharyngitis and skin infections",
+    "Haemophilus influenzae type b prevented by vaccination, treatable with amoxicillin",
+    "Moraxella catarrhalis often beta-lactamase positive, requires co-amoxiclav",
+    "Staphylococcus aureus susceptible to penicillin but resistance common",
+    "Anaerobic organisms covered by penicillin in mixed infections"
    ]
   },
   {
    "h": "How it presents",
-   "p": "Infections treated with penicillins present with typical bacterial signs: fever, local inflammation, purulent drainage. In meningitis, neck stiffness, photophobia, and altered sensorium are key.",
+   "p": "Penicillins treat infections that present with fever, inflammation, or organ-specific symptoms depending on the site.",
    "b": [
-    "Otitis media – ear pain, bulging tympanic membrane.",
-    "Pneumonia – cough, tachypnoea, chest indrawing."
+    "Respiratory infections present with cough, fever, and breathing difficulty",
+    "Skin and soft tissue infections show redness, swelling, and warmth",
+    "Ear infections feature otalgia and possible tympanic membrane inflammation",
+    "Meningitis presents with headache, neck stiffness, and altered consciousness",
+    "Gastrointestinal infections cause diarrhoea and abdominal pain",
+    "Urinary tract infections present with dysuria and frequency"
    ]
   },
   {
    "h": "Investigations",
-   "p": "Lab tests are limited; use what is available.",
+   "p": "Diagnostic tests identify the causative organism and guide penicillin selection; interpretation relies on clinical correlation.",
    "b": [
-    "If cultures unavailable, start empiric penicillin based on local guidelines."
-   ],
-   "t": [
-    {
-     "a": "Rapid antigen test for S. pneumoniae",
-     "b": "Detects pneumococcal antigen in urine; positive supports diagnosis of pneumonia."
-    },
-    {
-     "a": "Blood culture",
-     "b": "Identifies bacteremia; guides antibiotic choice if resistant."
-    },
-    {
-     "a": "C-reactive protein",
-     "b": "Elevated in bacterial infection; helps differentiate from viral."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows infiltrates; confirms pneumonia when available."
-    },
-    {
-     "a": "Lumbar puncture",
-     "b": "Diagnoses bacterial meningitis; opening pressure and CSF Gram stain guide therapy."
-    }
+    "Blood cultures requested for severe infections or sepsis workup",
+    "Throat swabs for streptococcal pharyngitis with rapid antigen testing",
+    "Chest X-ray for pneumonia assessment; not required for simple bronchitis",
+    "Urinalysis and microscopy for urinary tract infection confirmation",
+    "C-reactive protein aids severity assessment but not organism identification",
+    "Allergy testing reserved for documented immediate hypersensitivity reactions"
+   ]
+  },
+  {
+   "h": "Management rationale",
+   "p": "Penicillin choice depends on likely pathogens, local resistance patterns, and patient allergy status; complete the full prescribed course.",
+   "b": [
+    "First-line: amoxicillin for most common childhood bacterial infections",
+    "Co-amoxiclav added when beta-lactamase producing organisms suspected",
+    "Duration typically 5-7 days for uncomplicated infections",
+    "Switch from IV to oral when clinically stable and tolerating feeds",
+    "Allergy documentation crucial; cross-reactivity with cephalosporins low",
+    "Probiotics may reduce antibiotic-associated diarrhoea frequency"
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Watch for signs of severe infection, allergic reaction, or treatment failure.",
+   "p": "Severe allergic reactions and treatment failure must be recognised early. In low‑resource settings, monitoring is limited, so vigilance is key.",
    "b": [
-    "Anaphylaxis – sudden hypotension, urticaria, bronchospasm.",
-    "Severe diarrhoea – possible C. difficile colitis.",
-    "Persistent fever after 48h – consider resistance or alternative diagnosis."
+    "Anaphylaxis: sudden hypotension, bronchospasm, urticaria, requires immediate epinephrine.",
+    "Severe rash: Stevens–Johnson syndrome, toxic epidermal necrolysis, needs urgent dermatology referral.",
+    "Clostridioides difficile colitis: watery diarrhoea, abdominal pain, requires stool PCR and cessation of penicillin.",
+    "Neurotoxicity: seizures in renal failure or high IV doses, monitor mental status.",
+    "Osteomyelitis relapse: persistent fever, pain after therapy, consider imaging.",
+    "Drug‑induced hepatitis: jaundice, elevated transaminases, stop therapy and investigate alternative causes."
+   ],
+   "t": [
+    {
+     "a": "Skin prick test",
+     "b": "Assesses IgE‑mediated allergy; a positive result indicates risk of anaphylaxis."
+    }
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the infection first, then supportive care. Penicillins are chosen for their safety profile, low cost, and local efficacy."
+   "p": "First‑line therapy for uncomplicated infections; adjust for severity and comorbidities. In resource‑limited settings, drug choice balances efficacy and safety.",
+   "b": [
+    "Use amoxicillin for mild community‑acquired pneumonia, 7–10 days.",
+    "Add clavulanate for suspected β‑lactamase producers or mixed flora.",
+    "Switch to ceftriaxone if severe sepsis or allergy history.",
+    "Monitor renal function before high‑dose IV penicillin.",
+    "Provide supportive care: hydration, antipyretics, and symptom control.",
+    "Educate caregivers on adherence and early reporting of adverse signs."
+   ]
   },
   {
    "h": "Follow‑up and prevention",
-   "p": "Ensure completion of therapy, monitor for adverse effects, and counsel on hand hygiene and vaccination.",
+   "p": "Ensure treatment completion and monitor for relapse. Prevention focuses on judicious use and vaccination where applicable.",
    "b": [
-    "Re‑evaluate at 48–72h; if no improvement, switch to broader therapy.",
-    "Vaccinate against S. pneumoniae and H. influenzae type b to reduce incidence."
+    "Re‑evaluate clinical status at day 5; if fever persists, extend therapy.",
+    "Check for drug‑resistant organisms in recurrent infections.",
+    "Encourage hand hygiene and infection control in hospitals.",
+    "Promote pneumococcal and influenza vaccination in children.",
+    "Avoid unnecessary antibiotic prescriptions to reduce resistance.",
+    "Document allergy history accurately to prevent cross‑reactivity."
+   ],
+   "t": [
+    {
+     "a": "Pneumococcal vaccine schedule",
+     "b": "Prevents invasive disease; recommended at 2, 4, 6, and 12–15 months."
+    }
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Other β‑lactams and non‑antibiotic causes of similar symptoms.",
+   "p": "Penicillin reactions are often mistaken for other drug allergies or viral exanthems.",
    "b": [
-    "Cephalosporins – similar spectrum but higher cross‑reactivity risk.",
-    "Viral infections – may mimic bacterial pneumonia but lack purulent drainage."
+    "Maculopapular rash from EBV mimics penicillin allergy; confirm with history and timing.",
+    "Non‑allergic diarrhoea due to antibiotics can be confused with viral gastroenteritis.",
+    "Neurotoxicity from high IV doses mistaken for metabolic encephalopathy.",
+    "Cross‑reactivity with cephalosporins is low; avoid blanket avoidance."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Low sensitivity of rapid tests and delayed culture results can mask resistance.",
+   "p": "Laboratory and clinical findings may be misinterpreted if context is ignored.",
    "b": [
-    "A negative rapid antigen test does not exclude pneumococcal pneumonia.",
-    "Normal CRP can occur in early bacterial infection."
+    "Positive skin test may over‑estimate true allergy; confirm with oral challenge if safe.",
+    "Elevated transaminases can be due to malaria or viral hepatitis, not penicillin.",
+    "CRP can rise in viral infections; use clinical correlation.",
+    "Renal impairment may falsely elevate serum penicillin levels; adjust dose accordingly."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe allergic reaction (anaphylaxis), persistent fever >48h despite therapy, signs of sepsis (tachycardia, hypotension), neurological deterioration (in meningitis)."
+  "Severe anaphylaxis (difficulty breathing, swelling of face or throat, hypotension)",
+  "Uncontrolled seizures from IV penicillin",
+  "Persistent high fever despite therapy",
+  "Signs of severe drug reaction (e.g., Stevens-Johnson)"
  ],
  "faq": [
   {
-   "q": "What is the most common penicillin allergy sign in children?",
-   "a": "A maculopapular rash that may appear 1–2 days after starting the drug."
+   "q": "What is the most common allergic reaction to penicillins?",
+   "a": "Maculopapular rash progressing to urticaria, possibly anaphylaxis"
+  },
+  {
+   "q": "Can a child with EBV mononucleosis safely receive amoxicillin?",
+   "a": "No; rash is non-allergic but indicates EBV; avoid amoxicillin"
+  },
+  {
+   "q": "Is cross‑reactivity with cephalosporins high?",
+   "a": "Low, about 1–2%, but caution in severe penicillin allergy"
+  },
+  {
+   "q": "What is the main side effect of high‑dose IV penicillin?",
+   "a": "Neurotoxicity leading to seizures, especially in renal failure"
   },
   {
    "q": "When is co‑amoxiclav preferred over amoxicillin?",
-   "a": "When β‑lactamase production is suspected, in severe infections, or when covering anaerobes."
-  },
-  {
-   "q": "Can a child with EBV mononucleosis safely receive ampicillin?",
-   "a": "Yes; the rash is a non‑allergic reaction and does not indicate true allergy."
+   "a": "Moderate to severe disease, resistant organisms, or need for β‑lactamase inhibition"
   }
  ],
  "exam": [
-  "A 6‑year‑old with cough and fever presents with chest indrawing. What is the first antibiotic choice? — Amoxicillin, as first‑line for community‑acquired pneumonia in children.",
-  "A child develops a maculopapular rash 48h after starting amoxicillin. What is the next step? — Continue therapy; the rash is likely a benign reaction, not an allergy.",
-  "A 4‑year‑old with suspected meningitis is started on benzylpenicillin. What adjunct therapy is recommended? — Metronidazole to cover anaerobes in the meninges.",
-  "A child with pneumonia does not improve after 48h on amoxicillin. What is the likely cause? — Possible β‑lactamase–producing organism; switch to co‑amoxiclav.",
-  "A child presents with severe diarrhoea after starting amoxicillin. What complication should be considered? — C. difficile colitis, especially if the child has renal impairment.",
-  "A child with a penicillin allergy history is needed for urgent surgery. What is the safest antibiotic? — Cefazolin, given low cross‑reactivity (~1–2%).",
-  "A child in a malaria‑endemic area has fever and purulent sputum. What additional test should you consider? — Rapid malaria test to rule out concurrent malaria.",
-  "A child with suspected bacterial sepsis has a normal CRP but persistent fever. What should you do? — Obtain blood cultures and consider broadening empiric therapy."
+  "What is the first‑line penicillin for low‑severity community‑acquired pneumonia in children? — Amoxicillin",
+  "Why is amoxicillin avoided in a child with infectious mononucleosis? — Rash is non‑allergic, indicates EBV",
+  "What is the most serious hypersensitivity reaction to penicillins? — Anaphylaxis",
+  "When should you consider co‑amoxiclav over amoxicillin? — Moderate to severe disease or β‑lactamase producers",
+  "What is the risk of neurotoxicity with IV penicillin? — Seizures at very high doses, especially with renal failure",
+  "How does a maculopapular rash differ from urticaria in penicillin allergy? — Rash is fixed, urticaria is transient wheals",
+  "What is the recommended action if a child develops a rash after starting amoxicillin? — Stop drug, monitor, consider alternative",
+  "Why is cross‑reactivity with cephalosporins low? — Structural differences reduce IgE binding",
+  "What side effect is common with co‑amoxiclav? — Diarrhoea, possible liver injury",
+  "When is amoxicillin contraindicated in a child with severe renal impairment? — Avoid high IV doses due to neurotoxicity"
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 7‑year‑old boy with low‑severity community‑acquired pneumonia is started on oral amoxicillin. Which adverse effect is most likely to occur?",
+   "o": [
+    "Hypersensitivity rash",
+    "Hepatotoxicity",
+    "Neurotoxicity",
+    "Severe anaemia",
+    "Pulmonary fibrosis"
+   ],
+   "a": 0,
+   "e": "Amoxicillin commonly causes maculopapular rash and diarrhoea. Hepatotoxicity and neurotoxicity are rare and usually at high IV doses. Anaemia and fibrosis are not typical."
+  },
+  {
+   "q": "A child with a purulent chronic bronchitis exacerbation is prescribed amoxicillin. Which statement about its use is correct?",
+   "o": [
+    "It should be given only if the child is systemically unwell",
+    "It is first‑line for all severe exacerbations",
+    "It is contraindicated in renal failure",
+    "It is effective against anaerobes",
+    "It requires a β‑lactamase inhibitor"
+   ],
+   "a": 0,
+   "e": "Amoxicillin is used only when the child is systemically unwell or frail; it is not first‑line for all severe cases and does not cover anaerobes."
+  },
+  {
+   "q": "Which of the following is a true statement about cross‑reactivity between penicillins and cephalosporins?",
+   "o": [
+    "Cross‑reactivity is common, about 50%",
+    "Cross‑reactivity is low, around 1–2%",
+    "Cross‑reactivity is irrelevant in children",
+    "Cross‑reactivity only occurs with third‑generation cephalosporins",
+    "Cross‑reactivity is higher in patients with a history of urticaria"
+   ],
+   "a": 1,
+   "e": "Current evidence shows low cross‑reactivity (~1–2%) between penicillins and cephalosporins. The other options overstate or misstate the risk."
+  },
+  {
+   "q": "A 5‑year‑old child develops a maculopapular rash after starting amoxicillin. Which of the following is the most likely explanation?",
+   "o": [
+    "True penicillin allergy",
+    "Non‑allergic rash associated with EBV infection",
+    "Drug‑induced liver injury",
+    "Hypersensitivity pneumonitis",
+    "Sepsis"
+   ],
+   "a": 1,
+   "e": "In EBV infectious mononucleosis, amoxicillin causes a non‑allergic maculopapular rash. It is not a true allergy."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm a diagnosis of penicillin allergy in a child who has had a rash after amoxicillin?",
+   "o": [
+    "Skin prick test",
+    "Complete blood count",
+    "Liver function tests",
+    "Urine drug screen",
+    "Chest X‑ray"
+   ],
+   "a": 0,
+   "e": "Skin prick testing is the standard method to confirm IgE‑mediated penicillin allergy. The other tests do not diagnose allergy."
+  },
+  {
+   "q": "A child with a severe pneumonia is started on co‑amoxiclav. Which adverse effect is most associated with this combination?",
+   "o": [
+    "Hypersensitivity rash",
+    "Diarrhoea",
+    "Neurotoxicity",
+    "Renal failure",
+    "Pulmonary embolism"
+   ],
+   "a": 1,
+   "e": "Co‑amoxiclav commonly causes diarrhoea and, less frequently, liver injury. Hypersensitivity rash is less common than with amoxicillin alone."
+  },
+  {
+   "q": "A 7‑year‑old boy with low‑severity community‑acquired pneumonia in a rural East African hospital is started on oral amoxicillin. Which adverse effect is most likely to develop?",
+   "o": [
+    "Maculopapular rash",
+    "Severe anaphylaxis",
+    "difficile colitis",
+    "Seizures",
+    "Liver injury"
+   ],
+   "a": 0,
+   "e": "Amoxicillin commonly causes maculopapular rash and diarrhoea. Anaphylaxis is rare; C. difficile colitis is uncommon; seizures and liver injury are associated with high IV doses or β‑lactamase inhibitors."
+  },
+  {
+   "q": "A child with a purulent chronic bronchitis exacerbation is prescribed amoxicillin. Which statement is true regarding its use?",
+   "o": [
+    "It is first‑line for all exacerbations",
+    "It should be given only if the child is systemically unwell",
+    "It is ineffective against Haemophilus influenzae",
+    "It is contraindicated in renal failure",
+    "It requires a β‑lactamase inhibitor"
+   ],
+   "a": 1,
+   "e": "Amoxicillin is used only if the child is systemically unwell, frail or has a purulent exacerbation. It is not first‑line for all cases and does not need a β‑lactamase inhibitor."
+  },
+  {
+   "q": "A 10‑year‑old with a severe pneumonia is treated with intravenous benzylpenicillin plus metronidazole. Which complication must be monitored?",
+   "o": [
+    "Hypersensitivity rash",
+    "Severe diarrhoea",
+    "Neurotoxicity",
+    "Anaphylaxis",
+    "Liver injury"
+   ],
+   "a": 2,
+   "e": "High IV doses of benzylpenicillin can cause neurotoxicity, especially in renal failure. Hypersensitivity rash and anaphylaxis are possible but less common; diarrhoea and liver injury relate to β‑lactamase inhibitors."
+  },
+  {
+   "q": "A child with a suspected meningitis is started on benzylpenicillin. Which statement about dosing is correct?",
+   "o": [
+    "It should be given orally",
+    "It requires a β‑lactamase inhibitor",
+    "It is given once daily",
+    "It is given every 6 hours",
+    "It is given every 4 hours"
+   ],
+   "a": 4,
+   "e": "Benzylpenicillin for meningitis is given every 4 hours to maintain adequate CSF levels. Oral administration is ineffective; a β‑lactamase inhibitor is not required; once daily or every 6 hours would be sub‑therapeutic."
+  },
+  {
+   "q": "A child develops a maculopapular rash after starting amoxicillin. What is the most likely explanation?",
+   "o": [
+    "True penicillin allergy",
+    "Non‑allergic rash due to EBV",
+    "Cross‑reactivity with cephalosporins",
+    "Severe anaphylaxis",
+    "Drug‑induced liver injury"
+   ],
+   "a": 1,
+   "e": "In EBV infectious mononucleosis, amoxicillin causes a non‑allergic maculopapular rash. It is not a true allergy, cross‑reactivity is low, and anaphylaxis or liver injury are unlikely."
+  },
+  {
+   "q": "A child with a severe pneumonia in a low‑resource setting is given co‑amoxiclav. Which adverse effect is most associated with this drug?",
+   "o": [
+    "Severe diarrhoea",
+    "Hypersensitivity rash",
+    "Neurotoxicity",
+    "Anaphylaxis",
+    "Liver injury"
+   ],
+   "a": 4,
+   "e": "Co‑amoxiclav (amoxicillin plus β‑lactamase inhibitor) is associated with liver injury and diarrhoea; severe diarrhoea is common, but liver injury is a notable adverse effect. Hypersensitivity rash and anaphylaxis are less common; neurotoxicity is linked to high IV doses."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 3-year-old develops widespread urticaria within minutes of receiving IV ampicillin for suspected sepsis. List the immediate steps in management.",
+   "marks": 5,
+   "answer": "Stop the ampicillin infusion immediately. Assess airway, breathing and circulation. Give intramuscular adrenaline (epinephrine) into the anterolateral thigh without delay. Lay the child supine with legs elevated. Give high-flow oxygen. Establish intravenous access and give a crystalloid bolus for hypotension. Call for senior help and monitor continuously. Observe for at least six hours because of possible biphasic reaction. Document the allergy prominently in the notes and inform the parents. Never rechallenge with the same drug."
+  },
+  {
+   "q": "Explain why ampicillin causes a rash in children with infectious mononucleosis and state whether this constitutes a true penicillin allergy.",
+   "marks": 5,
+   "answer": "Infectious mononucleosis, usually caused by Epstein-Barr virus, triggers a non-allergic maculopapular rash when ampicillin or amoxicillin is given. The mechanism involves immune complex formation and polyclonal lymphocyte activation rather than IgE-mediated hypersensitivity. This rash is NOT a true penicillin allergy. It does not indicate IgE-mediated sensitisation, and the child may safely receive penicillins in the future once the acute illness has resolved. Distinguishing this from true allergy is essential to avoid unnecessarily labelling a child as penicillin-allergic."
+  },
+  {
+   "q": "State two clinical situations in paediatrics where co-amoxiclav is preferred over amoxicillin alone, and explain the pharmacological reason.",
+   "marks": 5,
+   "answer": "First, moderate to severe community-acquired pneumonia: co-amoxiclav covers beta-lactamase-producing Staphylococcus aureus and Haemophilus influenzae that amoxicillin alone cannot kill. Second, complicated urinary tract infection or bite wounds: these involve mixed flora including beta-lactamase-producing anaerobes. Co-amoxiclav combines amoxicillin with clavulanic acid, which irreversibly inhibits bacterial beta-lactamase enzymes, restoring amoxicillin's ability to bind penicillin-binding proteins and inhibit cell wall synthesis in resistant organisms."
+  },
+  {
+   "q": "A child on high-dose IV benzylpenicillin for meningitis develops myoclonic jerks. Explain the mechanism and state the most important risk factor.",
+   "marks": 5,
+   "answer": "High-dose benzylpenicillin causes neurotoxicity by competitively antagonising GABA-A receptors in the cerebral cortex, reducing inhibitory neurotransmission and lowering the seizure threshold. The most important risk factor is renal impairment, because penicillin is primarily excreted by the kidneys; reduced clearance leads to drug accumulation and toxic CSF concentrations. Management includes stopping or reducing the dose, giving anticonvulsants such as diazepam, and checking renal function. Dose adjustment based on creatinine clearance is essential in renal failure."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the spectrum of hypersensitivity reactions to penicillins in children, how you would classify them, and how each type affects future prescribing decisions.",
+   "marks": 20,
+   "answer": "Penicillin hypersensitivity ranges from mild cutaneous reactions to life-threatening anaphylaxis. Classification guides future prescribing. Immediate IgE-mediated reactions occur within one hour of exposure. Urticaria, angioedema, bronchospasm and anaphylaxis fall into this category. Anaphylaxis presents with hypotension, airway oedema and cardiovascular collapse. Any child with a history of an immediate reaction should avoid all penicillins. Cross-reactivity with cephalosporins is low, approximately 1 to 2 percent, but must still be considered and the lowest-generation cephalosporin avoided in severe cases. Delayed T-cell mediated reactions include maculopapular rash, occurring days after starting treatment. These are not IgE-mediated and do not preclude future penicillin use in most cases. A specific example is the non-allergic maculopapular rash caused by ampicillin in children with Epstein-Barr virus infectious mononucleosis. This is not true allergy and the label should not be applied permanently. Serum sickness-like reactions and Stevens-Johnson syndrome are rare but serious delayed reactions. Stevens-Johnson syndrome requires permanent avoidance of the offending drug and all structurally related agents. In low-resource settings, accurate allergy documentation is often lacking. Clinicians should take a detailed history describing the timing, morphology and severity of any previous reaction. When the history is unclear, penicillin challenge under observation may be appropriate with senior supervision. Over-labelling penicillin allergy leads to use of broader-spectrum, more expensive and more toxic alternatives, contributing to resistance and adverse effects. Always document the reaction type clearly so that future prescribers can make informed decisions."
+  },
+  {
+   "q": "A 5-year-old child presents with a three-day history of fever, fast breathing, and chest indrawing. Discuss the role of penicillins in managing this child, including drug choice, route, expected response, and when to escalate.",
+   "marks": 20,
+   "answer": "This child has signs consistent with pneumonia based on fever, tachypnoea and chest indrawing. In the WHO classification, chest indrawing indicates severe pneumonia requiring hospital-level care or at minimum close follow-up. Penicillins are central to management. For low-severity community-acquired pneumonia without chest indrawing, oral amoxicillin is first-line because it covers Streptococcus pneumoniae, the most common bacterial cause in this age group. For this child with chest indrawing, the disease is more severe. Co-amoxiclav is preferred because it additionally covers beta-lactamase-producing organisms such as non-typeable Haemophilus influenzae and some Staphylococcus aureus strains. If the child cannot take oral medication, is vomiting, or is in respiratory distress, intravenous ampicillin or benzylpenicillin should be used. IV benzylpenicillin is particularly effective against pneumococcus. If Staphylococcus aureus is suspected based on rapid deterioration, pneumatoceles or empyema, flucloxacillin or a cephalosporin should be added. Monitor response over 48 to 72 hours. Expected improvement includes reduced respiratory rate, decreased fever and resolution of chest indrawing. If there is no improvement within 48 hours, consider complications such as empyema, pneumothorax or atypical organisms. In low-resource settings, chest X-ray may not be immediately available; clinical deterioration or persistent fever should prompt reassessment. Consider switching to or adding a third-generation cephalosporin if resistance is suspected. Ensure the child is fully immunised against Haemophilus influenzae type b and pneumococcus. Always check for and document any penicillin allergy before prescribing."
+  }
+ ],
+ "related": [
+  "Amoxicillin",
+  "Co‑amoxiclav",
+  "Penicillin allergy",
+  "Benzylpenicillin",
+  "β‑lactamase inhibitors",
+  "Severe sepsis",
+  "Antibiotic stewardship",
+  "Pediatric dosing guidelines"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect focused history and perform systematic exam to identify bacterial infection and assess severity.",
-    "b": [
-     "History: onset, duration, fever pattern, cough type, ear pain, breathing difficulty, vomiting, diarrhoea, rash, previous antibiotics, allergies, recent travel, vaccination status, HIV status, malnutrition, TB exposure, sick contacts",
-     "Exam: general appearance (lethargy, pallor), temperature, respiratory rate, oxygen saturation, heart rate, blood pressure, capillary refill",
-     "Head and neck: inspect tympanic membrane, look for bulging, otoscopic exam for effusion",
-     "Chest: inspect for chest indrawing, use bell for percussion, auscultate for crackles, wheeze, bronchial breath sounds",
-     "Abdomen: palpate for tenderness, hepatosplenomegaly, check for abdominal distension",
-     "Skin: look for maculopapular rash, petechiae, purpura, signs of sepsis",
-     "Neurologic: assess consciousness, neck stiffness, Kernig/Brudzinski signs for meningitis",
-     "Bedside test limits: cannot confirm pathogen, resistance, or exact severity beyond clinical signs"
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use available tests to confirm diagnosis, assess severity, and guide therapy.",
-    "t": [
-     {
-      "a": "Rapid antigen detection test (RAT) for Streptococcus pneumoniae",
-      "b": "Detects pneumococcal antigen in sputum or nasopharyngeal swab; positive suggests pneumococcal pneumonia, but false negatives occur"
-     },
-     {
-      "a": "Full blood count (FBC)",
-      "b": "Leukocytosis with left shift indicates bacterial infection; thrombocytopenia may suggest sepsis"
-     },
-     {
-      "a": "Blood culture",
-      "b": "Positive culture confirms organism and guides antibiotic choice; negative does not rule out infection"
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Shows consolidation, effusion, or interstitial pattern; helps differentiate bacterial from viral pneumonia"
-     },
-     {
-      "a": "Urine dipstick",
-      "b": "Positive leukocyte esterase or nitrites suggest urinary tract infection"
-     },
-     {
-      "a": "Rapid malaria test",
-      "b": "Rule out malaria in endemic areas; negative does not exclude parasitemia if high suspicion"
-     },
-     {
-      "a": "HIV rapid test",
-      "b": "Positive status alters antibiotic choice and requires prophylaxis"
-     },
-     {
-      "a": "Renal function tests (creatinine, eGFR)",
-      "b": "Adjust penicillin dosing in renal impairment; normal values support standard dosing"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classify infection severity using WHO and local guidelines to guide treatment intensity.",
-    "b": [
-     "Mild: fever <38.5°C, no respiratory distress, no chest indrawing, no lethargy",
-     "Moderate: tachypnoea (>40/min), chest indrawing, mild dehydration, no hypoxaemia",
-     "Severe: hypoxaemia (SpO2 <90%), severe dehydration, lethargy, convulsions, inability to drink",
-     "Critical: shock, multi‑organ failure, need for intensive care"
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differentiate bacterial penicillin‑treated infections from other causes with similar presentations.",
-    "t": [
-     {
-      "a": "Viral pneumonia",
-      "b": "Diffuse interstitial infiltrates on X‑ray, no purulent sputum, often mild fever, improves with supportive care"
-     },
-     {
-      "a": "Mycoplasma pneumoniae",
-      "b": "Young adults, dry cough, no purulent sputum, negative bacterial cultures, responds to macrolides"
-     },
-     {
-      "a": "Tuberculosis",
-      "b": "Cough >2 weeks, weight loss, night sweats, positive sputum AFB, requires longer therapy"
-     },
-     {
-      "a": "Allergic reaction to penicillin",
-      "b": "Urticaria, angioedema, anaphylaxis; requires immediate epinephrine and alternative antibiotics"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Begin with immediate assessment, then give empiric penicillin, monitor, and decide escalation.",
-    "b": [
-     "1. Rapid history: fever, cough, breathing difficulty, previous antibiotics, allergy history.",
-     "2. Physical exam: look for chest indrawing, nasal flaring, grunting, cyanosis, pulse rate, capillary refill, temperature, auscultation for crackles or wheeze.",
-     "3. Immediate resuscitation if danger signs: severe respiratory distress, inability to feed, lethargy, convulsions.",
-     "4. Empiric therapy: oral amoxicillin or amoxicillin‑clavulanate for uncomplicated pneumonia; intramuscular benzylpenicillin for suspected meningitis; adjust for local resistance patterns.",
-     "5. Supportive care: oxygen if SpO2 <92%, hydration, antipyretics, nebulised bronchodilators if wheeze.",
-     "6. Re‑evaluate at 48–72h: clinical improvement, temperature <38°C, no new danger signs.",
-     "7. Escalate: if no improvement, switch to third‑generation cephalosporin or macrolide; refer to higher centre if sepsis, shock, or need for ventilation."
-    ],
-    "t": [
-     {
-      "a": "Avoid",
-      "b": "Avoid clindamycin for pneumonia unless severe sepsis; avoid broad‑spectrum antibiotics unless indicated."
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Penicillins are generally safe but can cause allergic reactions and gut disturbances.",
-    "b": [
-     "1. Immediate hypersensitivity: urticaria, angioedema, anaphylaxis – stop drug, give adrenaline, antihistamine, steroids.",
-     "2. Maculopapular rash after 48–72h – usually benign; continue drug if no systemic signs, otherwise stop and consider alternative.",
-     "3. Diarrhoea or pseudomembranous colitis – stop drug, start oral vancomycin if severe.",
-     "4. Drug interactions: avoid concurrent use with probenecid (increases serum levels), and with certain anticonvulsants (reduce levels).",
-     "5. Renal impairment: reduce dose of amoxicillin; monitor serum creatinine."
-    ],
-    "t": [
-     {
-      "a": "Anaphylaxis",
-      "b": "Immediate epinephrine, airway support, IV fluids."
-     },
-     {
-      "a": "Maculopapular rash",
-      "b": "If no fever or eosinophilia, continue; if systemic signs, stop and switch to macrolide."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise early signs of treatment failure or severe disease to avoid morbidity.",
-    "b": [
-     "1. Persistent fever >48h despite therapy – consider resistance, alternative diagnosis, or add ceftriaxone.",
-     "2. New or worsening chest indrawing, cyanosis, or tachypnoea – refer for possible ventilation.",
-     "3. Seizures or altered consciousness – suspect meningitis or sepsis; start empiric ceftriaxone and dexamethasone.",
-     "4. Severe diarrhoea with blood – evaluate for C. difficile; stop penicillin and treat accordingly.",
-     "5. Allergic reaction with systemic involvement – stop drug, treat, and document allergy."
-    ],
-    "t": [
-     {
-      "a": "Escalation trigger",
-      "b": "Any sign of clinical deterioration or lack of improvement within 48h."
-     },
-     {
-      "a": "Severe diarrhoea",
-      "b": "Stop penicillin, start oral vancomycin if C. difficile suspected."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities alter presentation, diagnostics and drug choice.",
-    "b": [
-     "1. HIV: higher risk of atypical pathogens; consider adding azithromycin or clarithromycin.",
-     "2. TB contact: consider TB screening if cough >2 weeks; treat with isoniazid and rifampicin if confirmed.",
-     "3. Malnutrition: lower drug clearance; monitor for toxicity; consider higher dose of amoxicillin.",
-     "4. Pregnancy: amoxicillin is category B; avoid clindamycin if possible; monitor fetal growth.",
-     "5. Diabetes: increased risk of infection; monitor blood glucose; avoid nephrotoxic drugs.",
-     "6. Herbal remedies: some may inhibit CYP enzymes, altering penicillin levels.",
-     "7. Renal failure: reduce dose; avoid nephrotoxic combinations.",
-     "8. Age extremes: infants <2 yrs need weight‑based dosing; elderly may have reduced renal clearance."
-    ],
-    "t": [
-     {
-      "a": "HIV",
-      "b": "Add macrolide if high risk of atypical infection."
-     },
-     {
-      "a": "Renal failure",
-      "b": "Adjust amoxicillin dose; avoid nephrotoxic drugs."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor therapy to unique needs of vulnerable populations.",
-    "b": [
-     "1. Children: use weight‑based dosing; prefer amoxicillin for uncomplicated infections; monitor for growth suppression.",
-     "2. Pregnancy: amoxicillin safe; avoid penicillin‑G for meningitis if possible; monitor fetal heart rate.",
-     "3. Elderly: consider comorbidities; avoid high doses; monitor renal function.",
-     "4. HIV‑positive: use higher doses of amoxicillin for prophylaxis; monitor for drug interactions with antiretrovirals.",
-     "5. Low‑resource settings: rely on clinical signs; use amoxicillin‑clavulanate if β‑lactamase suspected; use oral formulations; ensure adherence."
-    ],
-    "t": [
-     {
-      "a": "Pregnancy",
-      "b": "Amoxicillin is safe; avoid high‑dose penicillin‑G for meningitis if possible."
-     },
-     {
-      "a": "Low‑resource",
-      "b": "Use oral amoxicillin; rely on WHO IMCI guidelines for severity assessment."
-     }
-    ]
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside, investigations, management and complications.",
-    "b": [
-     "1. A 4‑year‑old with cough and chest indrawing is given amoxicillin. After 48h fever persists. What is the next step?",
-     "2. A child develops a maculopapular rash 48h after starting amoxicillin. What is the appropriate action?",
-     "3. A 2‑year‑old with suspected meningitis is started on benzylpenicillin. What adjunct therapy is recommended?",
-     "4. A child presents with severe diarrhoea after starting amoxicillin. What complication should be considered?",
-     "5. A child with a penicillin allergy history needs urgent surgery. What is the safest antibiotic?",
-     "6. A child in a malaria‑endemic area has fever and purulent sputum. What additional test should you confirm?",
-     "7. A child with suspected bacterial sepsis has a normal CRP but persistent fever. What should you do?",
-     "8. A teenager with persistent cough and bilateral infiltrates is treated with penicillin but fails. What is the likely cause?",
-     "9. A patient with rheumatic fever is prescribed penicillin prophylaxis. What is the primary goal?",
-     "10. A 4‑year‑old with hereditary spherocytosis undergoes splenectomy. How long should prophylactic penicillin be continued?"
-    ]
-   }
-  ],
-  "facts": [
-   "Penicillin V is the oral β‑lactam of choice for uncomplicated streptococcal pharyngitis in children.",
-   "Benzylpenicillin 50 000–100 000 IU/kg/dose q6h is the standard for suspected meningitis in children.",
-   "A 48‑hour persistent fever after amoxicillin suggests β‑lactamase‑producing H. influenzae or resistant S. pneumoniae.",
-   "Anaphylaxis to penicillin presents with hypotension, urticaria, bronchospasm; requires immediate epinephrine and airway support.",
-   "Cross‑reactivity with cephalosporins is <5 % in children with true IgE‑mediated penicillin allergy.",
-   "Post‑splenectomy penicillin prophylaxis is recommended for 5 years or lifelong if splenectomy was for hereditary spherocytosis.",
-   "High penicillin MIC (>2 µg/mL) in S. pneumoniae indicates treatment failure; switch to ceftriaxone or cefotaxime.",
-   "In HIV‑positive children, penicillin G 50 000 IU/kg IV q6h is preferred for meningitis due to higher CSF penetration."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A child develops a maculopapular rash 48 h after starting amoxicillin. What is the next step?",
-    "a": "Discontinue amoxicillin, give antihistamine, and consider a different class (e.g., macrolide) if infection persists; do not assume anaphylaxis.",
-    "hot": true
-   },
-   {
-    "q": "A child with pneumonia does not improve after 48 h on amoxicillin. What is the likely cause?",
-    "a": "Either β‑lactamase‑producing H. influenzae or penicillin‑resistant S. pneumoniae; consider switching to amoxicillin‑clavulanate or a third‑generation cephalosporin.",
-    "hot": true
-   },
-   {
-    "q": "A child presents with severe diarrhoea after starting amoxicillin. What complication should be considered?",
-    "a": "Clostridioides difficile colitis; look for pseudomembranous colitis and treat with metronidazole or vancomycin.",
-    "hot": true
-   },
-   {
-    "q": "A child with a penicillin allergy history is needed for urgent surgery. What is the safest antibiotic?",
-    "a": "Use a non‑β‑lactam such as clindamycin or azithromycin, after confirming allergy type; avoid cephalosporins if IgE‑mediated.",
-    "hot": true
-   },
-   {
-    "q": "A child in a malaria‑endemic area has fever and purulent sputum. What additional test should you confirm?",
-    "a": "Rapid malaria test to rule out malaria, as it can coexist with bacterial pneumonia.",
-    "hot": true
-   },
-   {
-    "q": "A child with suspected bacterial sepsis has a normal CRP but persistent fever. What should you do?",
-    "a": "Obtain repeat cultures, consider alternative pathogens (e.g., viral), and reassess antibiotic coverage; CRP can be normal early.",
-    "hot": true
-   },
-   {
-    "q": "A teenager in a dormitory develops a persistent hacking cough, low‑grade fever, and bilateral patchy infiltrates. Empirical penicillin fails because the causative microbe completely lacks a ___?",
-    "a": "Beta‑lactamase enzyme; the organism is likely a β‑lactamase‑producing gram‑negative bacillus such as Haemophilus influenzae.",
-    "past": true
-   },
-   {
-    "q": "A patient with a history of rheumatic fever is prescribed penicillin prophylaxis. What is the primary goal of this treatment?",
-    "a": "Prevent recurrence of streptococcal pharyngitis and subsequent rheumatic heart disease.",
-    "past": true
-   },
-   {
-    "q": "What is the most common mechanism by which bacteria develop resistance to penicillin‑type drugs?",
-    "a": "Production of β‑lactamase enzymes that hydrolyse the β‑lactam ring.",
-    "past": true
-   },
-   {
-    "q": "A 4‑year‑old child with hereditary spherocytosis undergoes a total splenectomy. For how long should prophylactic penicillin therapy be continued post‑operatively?",
-    "a": "For 5 years or lifelong if the splenectomy was for hereditary spherocytosis.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 5‑year‑old presents with cough, fever, and chest indrawing. Which antibiotic is most appropriate?",
-    "o": [
-     "Amoxicillin",
-     "Azithromycin",
-     "Cefuroxime",
-     "Clindamycin"
-    ],
-    "a": 0,
-    "e": "Amoxicillin covers common pathogens and is first‑line in low‑resource settings."
-   },
-   {
-    "q": "A child with a history of penicillin allergy develops meningitis. Which antibiotic is safest?",
-    "o": [
-     "Benzylpenicillin",
-     "Ceftriaxone",
-     "Azithromycin",
-     "Clindamycin"
-    ],
-    "a": 3,
-    "e": "Clindamycin is a non‑β‑lactam and safe in IgE‑mediated allergy."
-   },
-   {
-    "q": "A 6‑year‑old with pneumonia fails to improve after 48 h on amoxicillin. The most likely explanation is:",
-    "o": [
-     "Drug malabsorption",
-     "β‑lactamase‑producing H. influenzae",
-     "Viral infection",
-     "Allergy to amoxicillin"
-    ],
-    "a": 1,
-    "e": "β‑lactamase production leads to treatment failure."
-   },
-   {
-    "q": "Which of the following is NOT a typical sign of severe sepsis in a child?",
-    "o": [
-     "Tachycardia",
-     "High fever",
-     "Hypotension",
-     "Low capillary refill time"
-    ],
-    "a": 1,
-    "e": "High fever is common but not a sign of severity; low capillary refill indicates shock."
-   },
-   {
-    "q": "A child develops a maculopapular rash 48 h after starting amoxicillin. The next step is to:",
-    "o": [
-     "Continue amoxicillin",
-     "Administer epinephrine",
-     "Give antihistamine and consider alternative",
-     "Order skin prick test"
-    ],
-    "a": 2,
-    "e": "Rash is likely a non‑IgE reaction; continue therapy if infection persists."
-   },
-   {
-    "q": "Post‑splenectomy penicillin prophylaxis is recommended for how long in hereditary spherocytosis?",
-    "o": [
-     "6 months",
-     "1 year",
-     "5 years",
-     "Lifetime"
-    ],
-    "a": 3,
-    "e": "Lifetime prophylaxis is advised due to high risk of sepsis."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 3‑year‑old boy presents with fever 39°C, cough, and chest indrawing. He has no history of chronic illness. On examination, his respiratory rate is 48/min and oxygen saturation is 94% on room air.",
-    "qs": [
-     {
-      "q": "Which bedside sign would you use to assess for possible pleural effusion?",
-      "a": "Look for dullness to percussion over the lower lung fields and a shift in the trachea away from the side of effusion."
-     },
-     {
-      "q": "If the child does not improve after 48 h, what is the next step?",
-      "a": "Obtain a repeat chest X‑ray, consider switching to amoxicillin‑clavulanate or a third‑generation cephalosporin, and re‑evaluate for alternative diagnoses."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all penicillin‑allergic children can take cephalosporins; cross‑reactivity exists.",
-   "Treating viral pneumonia with penicillin and ignoring the need for supportive care.",
-   "Discontinuing penicillin after a maculopapular rash without considering the possibility of a non‑IgE reaction.",
-   "Using high‑dose penicillin for uncomplicated otitis media, leading to unnecessary side effects.",
-   "Failing to give dexamethasone in bacterial meningitis, increasing risk of hearing loss.",
-   "Not re‑evaluating a child with persistent fever and normal CRP, missing a non‑bacterial cause."
-  ],
-  "exam": [
-   "A child develops a maculopapular rash 48 h after starting amoxicillin. What is the next step? — Discontinue amoxicillin, give antihistamine, and consider a different class (e.g., macrolide) if infection persists; do not assume anaphylaxis.",
-   "A child with pneumonia does not improve after 48 h on amoxicillin. What is the likely cause? — Either β‑lactamase‑producing H. influenzae or penicillin‑resistant S. pneumoniae; consider switching to amoxicillin‑clavulanate or a third‑generation cephalosporin.",
-   "A child presents with severe diarrhoea after starting amoxicillin. What complication should be considered? — Clostridioides difficile colitis; look for pseudomembranous colitis and treat with metronidazole or vancomycin.",
-   "A child with a penicillin allergy history is needed for urgent surgery. What is the safest antibiotic? — Use a non‑β‑lactam such as clindamycin or azithromycin, after confirming allergy type; avoid cephalosporins if IgE‑mediated.",
-   "A child in a malaria‑endemic area has fever and purulent sputum. What additional test should you confirm? — Rapid malaria test to rule out malaria, as it can coexist with bacterial pneumonia.",
-   "A child with suspected bacterial sepsis has a normal CRP but persistent fever. What should you do? — Obtain repeat cultures, consider alternative pathogens (e.g., viral), and reassess antibiotic coverage; CRP can be normal early.",
-   "A teenager in a dormitory develops a persistent hacking cough, low‑grade fever, and bilateral patchy infiltrates. Empirical penicillin fails because the causative microbe completely lacks a ___? — Beta‑lactamase enzyme; the organism is likely a β‑lactamase‑producing gram‑negative bacillus such as Haemophilus influenzae.",
-   "A patient with a history of rheumatic fever is prescribed penicillin prophylaxis. What is the primary goal of this treatment? — Prevent recurrence of streptococcal pharyngitis and subsequent rheumatic heart disease.",
-   "What is the most common mechanism by which bacteria develop resistance to penicillin‑type drugs? — Production of β‑lactamase enzymes that hydrolyse the β‑lactam ring.",
-   "A 4‑year‑old child with hereditary spherocytosis undergoes a total splenectomy. For how long should prophylactic penicillin therapy be continued post‑operatively? — For 5 years or lifelong if the splenectomy was for hereditary spherocytosis."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-10-31",
-  "checked": "2026-10-31"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

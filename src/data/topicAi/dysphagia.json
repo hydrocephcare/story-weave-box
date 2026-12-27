@@ -1,463 +1,416 @@
 {
  "medical": true,
- "title": "Dysphagia",
+ "clinicalScope": "Dysphagia in Year 4 medical students preparing for ward rounds and exams in low-resource settings",
+ "title": "Dysphagia Clinical Notes",
  "subject": "Medicine",
- "summary": "Dysphagia is difficulty swallowing that can arise from structural or neuro‑muscular problems. In low‑resource settings, common causes include infections, malignancy, and rheumatic diseases. Prompt assessment, targeted investigations and early treatment prevent aspiration and malnutrition.",
+ "summary": "Dysphagia is difficulty swallowing, ranging from awareness of food sticking to complete inability to swallow. It localises to oropharyngeal or oesophageal based on whether solids or liquids are primarily affected, and may indicate structural, inflammatory or neurogenic disease.",
  "aka": [
-  "Swallowing difficulty",
-  "Oesophageal dysphagia",
-  "Neurogenic dysphagia"
+  "Swallowing difficulty"
  ],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "Dysphagia refers to any impairment in moving food or liquid from the mouth to the stomach. Diagnosis begins with a focused history and bedside examination, followed by selective investigations.",
+   "p": "Dysphagia is defined as difficulty in the oral, pharyngeal or oesophageal phase of swallowing. Diagnosis localises the defect by timing: oropharyngeal dysphagia affects initiation with solids/liquids; oesophageal dysphagia localises to the chest and typically affects solids first unless a stricture is present.",
    "b": [
-    "Ask about onset, progression, solids vs liquids, pain, weight loss, regurgitation, coughing, and associated systemic symptoms.",
-    "Examine oral cavity, cranial nerves, neck, and listen for gurgling or wet voice."
+    "Oropharyngeal dysphagia: difficulty initiating swallow with possible nasal regurgitation and coughing",
+    "Oesophageal dysphagia: sensation of food sticking in the chest after the swallow begins",
+    "Liquid-predominant dysphagia suggests oropharyngeal or severe oesophageal stricture",
+    "Solid-predominant dysphagia suggests structural obstruction or motility disorder",
+    "Ask about associated odynophagia, weight loss or respiratory symptoms to aid localisation",
+    "A normal swallow requires coordinated oral, pharyngeal and upper oesophageal sphincter function"
+   ],
+   "t": [
+    {
+     "a": "Videofluoroscopic swallow study (VFSS)",
+     "b": "Gold standard for oropharyngeal function; shows bolus transit, aspiration and residue"
+    },
+    {
+     "a": "Oesophagography (barium swallow)",
+     "b": "Defines oesophageal calibre, strictures and motility; upright position for suspected achalasia"
+    }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the Functional Oral Intake Scale (FOIS) from 1 (nothing by mouth) to 7 (total oral diet with no restrictions). This guides nutrition and monitoring.",
+   "p": "Severity is graded by the impact on nutrition, airway safety and quality of life; there is no universal cancer staging for dysphagia alone but oesophageal cancer uses TNM classification.",
    "b": [
-    "FOIS 1‑3: tube feeding or nil per os; high aspiration risk.",
-    "FOIS 4‑5: modified diet, need supervision.",
-    "FOIS 6‑7: normal diet, monitor for relapse."
+    "Grade 1: mild symptoms, able to eat normal diet with minor modifications",
+    "Grade 2: moderate symptoms, restricted diet, occasional aspiration events",
+    "Grade 3: severe symptoms, unable to eat orally, reliant on tube feeding",
+    "Grade 4: complete dysphagia, immediate aspiration risk, emergency intervention required",
+    "Staging of underlying oesophageal cancer: T (tumour depth), N (nodes), M (metastases)",
+    "Functional impairment scales (e.g. EAT-10 score) quantify patient-perceived difficulty"
+   ],
+   "t": [
+    {
+     "a": "EAT-10 questionnaire",
+     "b": "10-item self-assessment; score 0-40, higher scores indicate greater disability"
+    }
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "Causes are grouped by location (oropharyngeal vs oesophageal) and by aetiology. In East African low‑resource hospitals, the most frequent are:",
+   "p": "In low-resource settings, infectious and inflammatory aetiologies predominate; in all settings, neurogenic causes must be excluded. Commonest structural causes include malignancy, benign stricture and motility disorders.",
    "b": [
-    "Oesophageal cancer (especially squamous cell carcinoma linked to tobacco, alcohol, and nitrosamine‑rich foods).",
-    "Infectious oesophagitis (Candida, CMV, HSV) in HIV patients.",
-    "Tuberculous mediastinal lymphadenitis causing extrinsic compression.",
-    "Scleroderma (systemic sclerosis) with smooth muscle atrophy.",
-    "Post‑radiation stricture after cancer therapy.",
-    "Neurological stroke or motor neuron disease causing oropharyngeal dysphagia."
+    "Oesophageal carcinoma: insidious onset, progressive dysphagia, weight loss; risk factors include tobacco, alcohol and chronic GORD",
+    "Benign oesophageal stricture: usually post-inflammatory (reflux, caustic ingestion); presents with solid dysphagia",
+    "Achalasia: failure of lower oesophageal sphincter relaxation; liquids more affected than solids",
+    "Oropharyngeal dysphagia: stroke, Parkinson disease, motor neurone disease or myotonic dystrophy",
+    "Eosinophilic oesophagitis: allergic oesophageal inflammation; food impaction common in young adults",
+    "Radiation oesophagitis: delayed sequelae of thoracic radiotherapy"
+   ],
+   "t": [
+    {
+     "a": "Upper GI endoscopy with biopsy",
+     "b": "Definitive diagnosis for malignancy, eosinophilic inflammation and stricture; obtain biopsies of any mass"
+    },
+    {
+     "a": "High-resolution oesophageal manometry",
+     "b": "Assesses motility; used to confirm achalasia, spasm or ineffective motility"
+    }
    ]
   },
   {
    "h": "How it presents",
-   "p": "Presentation varies with the level of obstruction and the type of material swallowed.",
+   "p": "Presentation depends on the phase of swallowing involved and the underlying aetiology; patients may report choking, regurgitation or a sensation of food sticking. Aspiration may occur silently, especially in neurogenic dysphagia.",
    "b": [
-    "Solid foods stuck, progressive to liquids → likely mechanical oesophageal lesion.",
-    "Coughing or choking with liquids, nasal regurgitation → oropharyngeal neurogenic cause.",
-    "Weight loss, early satiety, odynophagia → malignancy or infection.",
-    "Associated Raynaud's, skin thickening → scleroderma."
+    "Oropharyngeal: immediate coughing, choking, nasal regurgitation, drooling and voice change after attempting to swallow",
+    "Oesophageal: retrosternal discomfort, sensation of sticking, regurgitation of undigested food hours later",
+    "Aspiration pneumonia: new-onset fever, cough and consolidation in dependent lung segments",
+    "Odynophagia (painful swallowing) suggests infectious oesophagitis or mucosal injury",
+    "Weight loss and malnutrition indicate chronic dysphagia affecting caloric intake",
+    "Referral red flags: progressive dysphagia, age > 50, unintentional weight loss, anaemia"
+   ],
+   "t": [
+    {
+     "a": "Flexible endoscopic evaluation of swallowing (FEES)",
+     "b": "Bedside assessment using nasal endoscope to visualise pharyngeal swallow and aspiration in real time"
+    },
+    {
+     "a": "CT chest/abdomen",
+     "b": "Staging oesophageal cancer; assesses local invasion, lymphadenopathy and distant metastases"
+    }
    ]
   },
   {
    "h": "Investigations",
+   "p": "Investigation choice depends on whether the problem is oropharyngeal or oesophageal; bedside tools guide the need for specialised imaging or endoscopy.",
+   "b": [
+    "Bedside swallow screen: water swallow test; inability or coughing/choking indicates need for formal assessment",
+    "Barium swallow: outlines oesophageal calibre, detects rings/webs and structural abnormalities",
+    "Oesophageal manometry: measures pressure profiles; essential before anti-reflux surgery or for motility disorders",
+    "Endoscopy with biopsy: gold standard for diagnosing malignancy, inflammation and stricture aetiology",
+    "Videofluoroscopy (VFSS): dynamic assessment of oropharyngeal transit and airway protection",
+    "Laboratory studies: FBC for anaemia, CRP for inflammation, HIV test if risk factors present"
+   ],
    "t": [
     {
-     "a": "Modified barium swallow (videofluoroscopy)",
-     "b": "What phase of swallowing is impaired and does aspiration occur? Shows structural vs functional defects; if unavailable, use bedside fibre‑optic endoscopic evaluation of swallowing (FEES) if a flexible scope is present."
+     "a": "Barium swallow",
+     "b": "Shows oesophageal contour; stricture appears as narrowed filling defect; achalasia shows bird's-beak appearance"
     },
     {
-     "a": "Upper GI endoscopy",
-     "b": "Is there a mucosal lesion, stricture or tumour? Allows biopsy; if endoscope not available, consider contrast oesophagogram."
-    },
-    {
-     "a": "Contrast oesophagogram (barium swallow)",
-     "b": "What is the pattern of narrowing or motility abnormality? Useful when endoscopy is not feasible."
-    },
-    {
-     "a": "HIV test and CD4 count",
-     "b": "Is immunosuppression present that would predispose to infectious oesophagitis? Guides antifungal or antiviral therapy."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Is there mediastinal widening, pleural effusion or aspiration pneumonia? Helps identify TB or mass effect."
+     "a": "Manometry",
+     "b": "Low amplitude peristalsis suggests ineffective motility; absent relaxation at lower oesophagus confirms achalasia"
     }
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Unrecognised dysphagia can lead to life‑threatening events.",
+   "p": "Dysphagia with odynophagia, rapid weight loss, or vomiting suggests possible malignancy or severe obstruction requiring urgent assessment. Aspiration pneumonia is the commonest serious complication, especially in patients with reduced consciousness or poor oral hygiene.",
    "b": [
-    "Aspiration pneumonia – sudden fever, cough, infiltrates on chest X‑ray.",
-    "Severe malnutrition – >10 % weight loss in 1 month.",
-    "Airway obstruction from large oesophageal tumour.",
-    "Electrolyte disturbances from chronic vomiting."
+    "Odynophagia (painful swallowing) with fever may indicate infectious oesophagitis or perforation.",
+    "Unexplained weight loss >5% in 6 months or dysphagia to solids only raises concern for oesophageal cancer.",
+    "Aspiration signs (coughing, fever, new lung infiltrate) within hours of eating indicate high aspiration risk.",
+    "Drooling and hoarse voice suggest upper oesophageal or pharyngeal involvement.",
+    "Rapidly progressive dysphagia in a previously well patient warrants urgent oesophago-gastroscopy.",
+    "Dehydration and malnutrition may develop if oral intake is <50% for >1 week."
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the underlying cause first, then support safe nutrition and prevent aspiration.",
+   "p": "Initial management focuses on safety: nil by mouth if aspiration risk, intravenous fluids, and positioning. Definitive treatment depends on the underlying cause, ranging from dilation for strictures to oncology referral for cancer. In low-resource settings, empirical proton-pump therapy and thickened fluids are often the first step.",
    "b": [
-    "Mechanical obstruction: endoscopic dilatation, stenting, or surgical resection when feasible.",
-    "Infectious oesophagitis: fluconazole for Candida; ganciclovir for CMV (if available).",
-    "Scleroderma: proton‑pump inhibitor to reduce reflux and oesophageal fibrosis; avoid NSAIDs.",
-    "Neurogenic dysphagia: speech‑language therapist‑guided swallowing exercises, consider nasogastric tube if FOIS ≤3.",
-    "Malignancy: refer for oncology; palliative stenting if curative surgery not possible."
+    "Nil per os and semi-recumbent positioning reduce aspiration if consciousness is impaired.",
+    "High-calorie thickened fluids maintain nutrition while reducing aspiration compared to thin liquids.",
+    "Empirical proton-pump inhibitor (e.g., omeprazole) treats suspected GORD-related dysphagia.",
+    "Bougienage or pneumatic dilation is first-line for benign oesophageal stricture or achalasia.",
+    "Urgent oesophago-gastroscopy with biopsy is required for suspected malignancy or food impaction.",
+    "Referral to speech and language therapy for swallowing rehabilitation if available."
    ]
   },
   {
    "h": "Follow-up and prevention",
-   "p": "Regular reassessment of swallowing ability and nutritional status is essential.",
+   "p": "Long-term follow-up ensures symptom resolution, monitors for recurrence, and detects late complications such as stricture formation or recurrent aspiration. Prevention strategies target modifiable risk factors including alcohol cessation, treatment of GORD, and oral hygiene.",
    "b": [
-    "Re‑evaluate FOIS weekly in acute phase, then monthly.",
-    "Screen for aspiration with repeat water swallow test before advancing diet.",
-    "Vaccinate HIV patients against opportunistic infections; treat TB promptly.",
-    "Educate patients on upright feeding, small frequent meals, and oral hygiene."
+    "Outpatient review 2-4 weeks after initial treatment to assess swallowing improvement.",
+    "Barium swallow or oesophagoscopy repeated if symptoms persist or recur to exclude missed pathology.",
+    "Lifelong surveillance endoscopy every 3 years for Barrett's oesophagus with dysplasia.",
+    "Alcohol reduction and smoking cessation halve the risk of oesophageal cancer progression.",
+    "Good oral hygiene and chlorhexidine mouthwash reduce aspiration pneumonia risk in tube-fed patients.",
+    "Patient education on eating slowly, chewing thoroughly, and avoiding talking with food in mouth."
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Conditions that mimic dysphagia but have different pathophysiology.",
+   "p": "Globus pharyngeus presents as a sensation of a lump in the throat without actual swallowing difficulty, whereas true dysphagia involves transfer of material from mouth to stomach. Oesophageal spasm can mimic cardiac chest pain, and achalasia may be misdiagnosed as gastro-oesophageal reflux disease.",
    "b": [
-    "Odynophagia – pain on swallowing, usually due to infection or ulceration.",
-    "Globus sensation – feeling of a lump without true obstruction.",
-    "Gastro‑oesophageal reflux disease – heartburn may be mistaken for dysphagia."
+    "Globus pharyngeus: no liquid or solid swallowing difficulty, often associated with stress or reflux.",
+    "Oesophageal spasm: chest pain triggered by swallowing, may be mistaken for angina.",
+    "Achalasia: progressive dysphagia to both solids and liquids, with regurgitation of undigested food.",
+    "Psychogenic dysphagia: normal oesophageal function on manometry, linked to anxiety disorders.",
+    "Pharyngeal pouch: regurgitation of undigested food, halitosis, and throat clearing.",
+    "Myasthenia gravis: fluctuating weakness, often with ptosis and fatigability on sustained effort."
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Certain investigations may give false reassurance.",
+   "p": "Investigation findings must be correlated with clinical presentation; isolated abnormalities may represent benign variants or unrelated disease. Barium swallow can miss small lesions, and manometry may show non-specific contractility changes in healthy individuals.",
    "b": [
-    "Normal barium swallow does not exclude early mucosal cancer; endoscopy is required if suspicion remains.",
-    "Negative HIV rapid test in acute infection window period – repeat after 4 weeks if risk persists."
+    "Barium swallow may show 'bird's beak' in achalasia but can also show non-specific delayed transit in elderly patients.",
+    "Oesophagoscopy is gold standard but small early cancers or subtle inflammation may be biopsied missed without random biopsies.",
+    "Manometry showing weak peristalsis may occur in systemic sclerosis without clinical dysphagia.",
+    "Pulmonary infiltrate on chest X-ray may be due to aspiration or unrelated infection, requiring clinical correlation.",
+    "Elevated inflammatory markers may reflect reflux oesophagitis rather than malignancy.",
+    "Normal video-fluoroscopy does not exclude functional dysphagia from cricopharyngeal dysfunction."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden inability to swallow any material",
-  "Coughing or choking with every swallow",
-  "Fever, rapid breathing, or new lung infiltrates",
-  "Rapid weight loss (>10 % in 1 month)"
+  "Complete inability to swallow saliva with continuous drooling — risk of aspiration",
+  "Dysphagia with sudden onset and facial droop or limb weakness — possible stroke",
+  "Dysphagia with stridor or respiratory distress — airway compromise or mediastinal mass",
+  "Progressive solid-food dysphagia with weight loss — suspect oesophageal malignancy",
+  "Dysphagia with fever and productive cough — aspiration pneumonia already present",
+  "Dysphagia after caustic substance ingestion — risk of perforation or stricture"
  ],
  "faq": [
   {
-   "q": "Why does dysphagia with liquids suggest a neurogenic cause?",
-   "a": "Neurological impairment affects the coordinated muscle contraction needed for liquid flow, whereas mechanical lesions usually block solids first."
+   "q": "How do I distinguish oropharyngeal from oesophageal dysphagia at the bedside?",
+   "a": "Oropharyngeal dysphagia causes choking on initiation of swallow, nasal regurgitation, drooling, and is worse with liquids. Oesophageal dysphagia causes the patient to localise discomfort at the sternal notch and is typically worse with solids initially."
   },
   {
-   "q": "Can a simple chest X‑ray diagnose oesophageal cancer?",
-   "a": "No; it may show mediastinal widening but definitive diagnosis requires endoscopy with biopsy."
+   "q": "What is the first investigation for suspected achalasia?",
+   "a": "Oesophagogastroduodenoscopy to exclude pseudoachalasia (malignancy), followed by barium swallow showing a bird-beak deformity and oesophageal manometry confirming aperistalsis with incomplete lower sphincter relaxation."
   },
   {
-   "q": "When is a feeding tube preferred over oral diet?",
-   "a": "When FOIS is 1‑3, aspiration risk is high, or the patient cannot maintain adequate calories orally."
+   "q": "Why is dysphagia a feature of scleroderma?",
+   "a": "Oesophageal smooth-muscle atrophy and fibrosis lead to a patulous lower sphincter and absent peristalsis, causing severe gastro-oesophageal reflux and peptic stricture formation."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with HIV presents with painful swallowing of solids and liquids — what is the most likely diagnosis and first investigation? — Consider Candida oesophagitis; order bedside barium swallow or endoscopy if available.",
-  "A patient with scleroderma develops progressive dysphagia to solids then liquids — which part of the oesophagus is affected and why? — Fibrous replacement of smooth muscle in the lower two‑thirds causing motility loss.",
-  "During a ward round you hear a patient coughing after each sip of water; what bedside test do you perform and what does a positive result indicate? — Perform a water swallow test; coughing indicates oropharyngeal dysphagia and risk of aspiration.",
-  "A 60‑year‑old farmer with a 30‑pack‑year smoking history has dysphagia to solids, weight loss, and a palpable cervical node — what is your next step? — Arrange urgent upper GI endoscopy with biopsy to rule out squamous cell carcinoma.",
-  "You suspect tuberculous mediastinal compression causing dysphagia; which imaging modality is most useful in a low‑resource setting? — Chest X‑ray followed by contrast oesophagogram; if CT is unavailable, rely on clinical response to anti‑TB therapy.",
-  "A stroke patient develops dysphagia; why is early speech‑language therapist referral critical? — Early therapy reduces aspiration pneumonia risk and speeds return to oral intake.",
-  "What is the role of proton‑pump inhibitors in scleroderma‑related dysphagia? — They reduce acid reflux that worsens oesophageal fibrosis and prevent ulceration.",
-  "A patient on nasogastric feeding develops nasal regurgitation; what complication should you suspect? — Misplacement of the tube into the oesophagus or co‑existing oropharyngeal dysfunction; reassess tube position and swallowing function."
+  "A patient presents with progressive dysphagia to solids then liquids, weight loss, and anaemia — what is your leading diagnosis and why? — Oesophageal carcinoma; mechanical obstruction begins with solids and progresses to liquids; alarm features include weight loss and iron-deficiency anaemia from local bleeding.",
+  "How would you confirm oropharyngeal dysphagia and what does the test show? — Video fluoroscopy or modified barium swallow; shows impaired bolus transfer, penetration or aspiration of contrast into the airway during the pharyngeal phase.",
+  "A stroke patient develops nasal regurgitation and drooling — which cranial nerves are implicated? — Cranial nerves IX and X (glossopharyngeal and vagus); pharyngeal weakness prevents soft-palate elevation and safe bolus transit.",
+  "Why must you avoid metoclopramide in a patient with achalasia? — It increases lower oesophageal sphincter tone and can worsen obstruction; calcium-channel blockers or nitrates are preferred for smooth-muscle relaxation.",
+  "A patient with scleroderma has severe retrosternal pain and regurgitation — explain the pathophysiology. — Smooth-muscle atrophy and fibrosis of the lower two-thirds of the oesophagus cause aperistalsis and an incompetent lower sphincter, leading to severe reflux and stricture.",
+  "What red flags in dysphagia mandate urgent endoscopy? — Progressive symptoms, weight loss, anaemia, age over 55 with new symptoms, odynophagia, and prior radiotherapy or caustic ingestion.",
+  "A patient with myasthenia gravis worsens dysphagia in the evening — what phenomenon is this and how do you manage acutely? — Fatigable muscle weakness; if crisis develops with respiratory compromise, give intravenous immunoglobulin or plasma exchange and consider ICU ventilation.",
+  "How does a mediastinal mass cause dysphagia and what additional signs might you find? — External compression of the oesophagus; look for tracheal deviation, superior vena cava obstruction (facial swelling, dilated chest veins), and Horner syndrome.",
+  "A diabetic patient has solid-food dysphagia and a history of long-standing diabetes — what complication do you suspect? — Oesophageal motility disorder from autonomic neuropathy; manometry may show disordered peristalsis resembling a spastic disorder.",
+  "What is the significance of dysphagia plus hoarseness in the same patient? — Suggests recurrent laryngeal nerve involvement by oesophageal or lung malignancy, or a structural lesion at the level of the carina.",
+  "How do you differentiate a benign peptic stricture from malignant oesophageal obstruction clinically? — Peptic stricture: long history of reflux, gradual onset, no systemic features. Malignancy: rapid progression, weight loss, cachexia, possible lymphadenopathy.",
+  "A patient with caustic ingestion presents on day 5 — what complication are you watching for and how do you investigate? — Oesophageal stricture or perforation; endoscopy after 24–48 hours to assess mucosal injury; watch for fever, subcutaneous emphysema, and sepsis indicating perforation."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68‑year‑old man presents with progressive difficulty swallowing solids, weight loss, and a harsh, non‑productive cough. Which investigation is most appropriate to confirm the diagnosis?",
+   "o": [
+    "Upper endoscopy",
+    "Barium swallow",
+    "High‑resolution manometry",
+    "CT chest",
+    "Laryngoscopy"
+   ],
+   "a": 0,
+   "e": "Upper endoscopy allows direct visualization of a tumour and biopsy; barium swallow is useful for motility but not definitive for cancer."
+  },
+  {
+   "q": "A 55‑year‑old woman with a history of stroke develops sudden choking and nasal regurgitation when drinking water. Which mechanism best explains her symptoms?",
+   "o": [
+    "Impaired pharyngeal phase of swallow",
+    "Loss of oesophageal peristalsis",
+    "Esophageal sphincter incompetence",
+    "Mechanical obstruction at the gastro‑oesophageal junction",
+    "Neuromuscular weakness of the tongue"
+   ],
+   "a": 0,
+   "e": "Stroke affects the pharyngeal phase, leading to impaired initiation of swallow and nasal regurgitation."
+  },
+  {
+   "q": "During a modified barium swallow, a patient shows a delayed opening of the upper oesophageal sphincter and a corkscrew pattern of the oesophagus. What is the most likely diagnosis?",
+   "o": [
+    "Achalasia",
+    "Diffuse oesophageal spasm",
+    "Scleroderma oesophagus",
+    "Gastro‑oesophageal reflux disease",
+    "Peptic stricture"
+   ],
+   "a": 2,
+   "e": "The corkscrew pattern is characteristic of scleroderma oesophagus; achalasia shows a bird‑beak narrowing."
+  },
+  {
+   "q": "Which of the following is a key feature that distinguishes neurogenic dysphagia from mechanical oesophageal dysphagia?",
+   "o": [
+    "Weight loss",
+    "Choking on solids",
+    "Drooling",
+    "Difficulty swallowing liquids",
+    "Presence of a tumour on imaging"
+   ],
+   "a": 3,
+   "e": "Neurogenic dysphagia worsens with liquids; mechanical causes typically affect solids first."
+  },
+  {
+   "q": "A patient with suspected achalasia is referred for high‑resolution manometry. Which finding confirms the diagnosis?",
+   "o": [
+    "Increased lower oesophageal sphincter pressure with incomplete relaxation",
+    "Normal peristalsis",
+    "Diffuse oesophageal spasm",
+    "Low lower oesophageal sphincter pressure",
+    "Rapid oesophageal clearance"
+   ],
+   "a": 0,
+   "e": "Achalasia shows high LES pressure and failure to relax; normal peristalsis is absent."
+  },
+  {
+   "q": "Which dietary modification is most appropriate for a patient with mild oesophageal dysphagia due to a benign stricture?",
+   "o": [
+    "High‑fat, low‑fiber diet",
+    "Pureed foods",
+    "Liquid diet only",
+    "Chewing food thoroughly and taking small bites",
+    "Avoiding acidic foods"
+   ],
+   "a": 3,
+   "e": "Chewing thoroughly and taking small bites reduce the risk of food impaction; pureed or liquid diets are for severe cases."
+  },
+  {
+   "q": "A 55-year-old man presents with progressive dysphagia to solids and 5kg weight loss over 3 months. What is the most likely diagnosis?",
+   "o": [
+    "Achalasia",
+    "Oesophageal carcinoma",
+    "Globus pharyngeus",
+    "Eosinophilic oesophagitis",
+    "Reflux oesophagitis"
+   ],
+   "a": 1,
+   "e": "Oesophageal carcinoma classically presents with progressive solid-food dysphagia and weight loss. Achalasia typically has regurgitation of undigested food without weight loss."
+  },
+  {
+   "q": "In a patient with stroke and acute dysphagia, what is the immediate priority?",
+   "o": [
+    "Start oral feeding",
+    "Administer proton pump inhibitor",
+    "Nil by mouth and assess aspiration risk",
+    "Perform barium swallow",
+    "Prescribe prokinetic agents"
+   ],
+   "a": 2,
+   "e": "Nil by mouth and aspiration risk assessment is mandatory immediately after stroke to prevent pneumonia. Oral feeding must be avoided until a speech-language therapist clears the patient."
+  },
+  {
+   "q": "Which feature best differentiates neurogenic from mechanical dysphagia?",
+   "o": [
+    "Symptoms worse with liquids",
+    "Symptoms worse with solids",
+    "Associated heartburn",
+    "Pain on swallowing",
+    "Food regurgitation"
+   ],
+   "a": 0,
+   "e": "Neurogenic dysphagia (stroke, MND) is typically worse with liquids due to impaired pharyngeal phase. Mechanical obstruction typically worse with solids."
+  },
+  {
+   "q": "A patient with systemic sclerosis develops dysphagia. What complication is most feared?",
+   "o": [
+    "Oesophageal varices",
+    "Aspiration pneumonia",
+    "Gastric perforation",
+    "Malignant transformation",
+    "Bowel obstruction"
+   ],
+   "a": 1,
+   "e": "Oesophageal dysmotility in systemic sclerosis severely impairs clearance, markedly increasing aspiration pneumonia risk. Oesophageal varices are unrelated to scleroderma."
+  },
+  {
+   "q": "A 45-year-old woman has dysphagia, skin thickening and Raynaud's phenomenon. What is the most likely underlying diagnosis?",
+   "o": [
+    "Oesophageal cancer",
+    "Systemic sclerosis",
+    "Myasthenia gravis",
+    "Parkinson's disease",
+    "Achalasia"
+   ],
+   "a": 1,
+   "e": "Systemic sclerosis (scleroderma) classically presents with dysphagia due to oesophageal dysmotility, skin thickening and Raynaud's phenomenon. Oesophageal cancer does not cause skin changes."
+  },
+  {
+   "q": "Which investigation is gold standard to confirm a diagnosis of achalasia?",
+   "o": [
+    "Barium swallow showing 'bird's beak'",
+    "Oesophagogastroduodenoscopy",
+    "High-resolution oesophageal manometry",
+    "24-hour pH monitoring",
+    "CT chest"
+   ],
+   "a": 2,
+   "e": "High-resolution oesophageal manometry is the gold standard for diagnosing achalasia, demonstrating absent peristalsis and incomplete lower oesophageal sphincter relaxation. Barium swallow supports the diagnosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the key clinical features differentiating oropharyngeal from oesophageal dysphagia?",
+   "marks": 5,
+   "answer": "Oropharyngeal dysphagia involves difficulty initiating a swallow, often with nasal regurgitation, coughing immediately after swallowing, and hoarseness, typically due to stroke or neuromuscular disease. Oesophageal dysphagia is the sensation of food sticking in the chest, occurring seconds after swallowing, and may be associated with weight loss or regurgitation, commonly caused by motility disorders like achalasia or strictures."
+  },
+  {
+   "q": "Describe the diagnostic approach to a patient with progressive dysphagia and unintentional weight loss.",
+   "marks": 5,
+   "answer": "Initial assessment includes a structured history and clinical examination. Urgent upper gastrointestinal endoscopy with biopsy is mandatory to exclude malignancy. Barium swallow or videofluoroscopy assesses motility and structural abnormalities. Oesophageal manometry is reserved for suspected motility disorders after structural causes are excluded."
+  },
+  {
+   "q": "How should dysphagia secondary to stroke be managed in the first 72 hours?",
+   "marks": 5,
+   "answer": "A formal swallowing assessment by a speech and language therapist is required before oral intake. Bedhead elevation to at least 30 degrees and chin-tuck manoeuvre may reduce aspiration risk. If aspiration pneumonia is suspected or oral intake is unsafe, nasogastric tube feeding should be initiated while addressing the underlying neurological deficit."
+  },
+  {
+   "q": "Outline the management of a patient diagnosed with achalasia cardia in a low-resource setting.",
+   "marks": 5,
+   "answer": "First-line treatment is pneumatic dilatation to disrupt the lower oesophageal sphincter. Where unavailable, surgical myotomy is an option. Pharmacological management with calcium channel blockers or nitrates provides symptomatic relief but is less effective. Endoscopic botulinum toxin injection is a temporary measure, particularly where dilatation facilities are limited."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, investigation, and management of dysphagia in a patient suspected of having oesophageal cancer.",
+   "marks": 20,
+   "answer": "Dysphagia in oesophageal cancer typically results from luminal narrowing due to tumour growth, often presenting with progressive solid food dysphagia and weight loss. Investigation begins with a barium swallow to identify the level and nature of the stricture, followed by upper gastrointestinal endoscopy with directed biopsies for histological confirmation. Staging involves computed tomography of the chest and abdomen, and endoscopic ultrasound to assess local invasion and nodal involvement. Management is multidisciplinary; early-stage disease may be treated with endoscopic mucosal resection or radiofrequency ablation. Advanced disease typically requires chemoradiotherapy or surgical resection, depending on tumour location and patient performance status. Palliative options include endoscopic stent placement to relieve obstruction and improve quality of life."
+  },
+  {
+   "q": "Explain the pathophysiology and clinical features of neurogenic dysphagia, and its relevance to stroke management in resource-limited settings.",
+   "marks": 20,
+   "answer": "Neurogenic dysphagia arises from impaired coordination of the oral and pharyngeal phases of swallowing due to neurological injury, such as stroke, motor neurone disease, or myotonic dystrophy. Clinical features include difficulty initiating swallows, coughing or choking during or immediately after swallowing, nasal regurgitation, and dysphonia. In stroke patients, dysphagia is a major risk factor for aspiration pneumonia and malnutrition. In resource-limited settings, early bedside screening using a three-ounce water swallow test or food texture assessment is vital. Patients with positive screens should receive nil by mouth, head-of-bed elevation, and early referral for speech and language therapy and nutritional support to reduce mortality and complications."
+  }
  ],
  "related": [
-  "Oesophageal cancer",
-  "Scleroderma",
-  "HIV‑related opportunistic infections",
-  "Stroke and neurogenic dysphagia",
+  "Oesophageal carcinoma",
+  "Achalasia",
+  "Stroke and oropharyngeal dysphagia",
+  "Systemic sclerosis (scleroderma)",
+  "Motor neurone disease",
+  "Gastro-oesophageal reflux disease",
   "Aspiration pneumonia",
-  "Upper gastrointestinal endoscopy"
+  "Mediastinal masses"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A systematic bedside assessment starts with focused history, followed by a step‑by‑step physical exam that identifies the level and nature of the swallowing problem.",
-    "b": [
-     "• Onset: sudden, gradual, post‑procedural, post‑stroke",
-     "• Progression: solids → liquids, or vice‑versa",
-     "• Pain: odynophagia, retro‑sternal burning",
-     "• Weight loss, early satiety, regurgitation",
-     "• Cough or wet voice on swallowing",
-     "• Associated neurological signs: dysarthria, facial weakness",
-     "• Medication and comorbidity review (HIV, TB, steroids)"
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Choose investigations based on the suspected level of disease and resource availability; interpret results using established thresholds and indices.",
-    "t": [
-     {
-      "a": "Barium swallow",
-      "b": "Shows structural lesions, strictures, or motility defects; a narrowing >2 cm or a ‘bird‑beak’ appearance suggests carcinoma or achalasia"
-     },
-     {
-      "a": "Upper GI endoscopy",
-      "b": "Direct visualization and biopsy; a mucosal ulcer or mass confirms malignancy or infection"
-     },
-     {
-      "a": "Manometry (high‑resolution)",
-      "b": "Absent or severely reduced distal peristalsis with low lower oesophageal sphincter pressure indicates scleroderma oesophageal involvement"
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Look for mediastinal widening, mass effect, or aspiration infiltrates"
-     },
-     {
-      "a": "Laboratory: CBC, CRP, HIV viral load, CD4 count",
-      "b": "Elevated inflammatory markers or low CD4 suggest infectious oesophagitis"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates anatomical level, etiology, and functional impact using validated scales.",
-    "b": [
-     "• Oropharyngeal vs oesophageal dysphagia",
-     "• Etiology: mechanical (tumour, stricture), motility (achalasia, scleroderma), neurogenic (stroke, ALS)",
-     "• Functional Oral Intake Scale (FOIS) 1–7: guides feeding strategy",
-     "• Modified Barium Swallow Study (MBSS) grading for aspiration risk",
-     "• TNM staging for oesophageal cancer; use for prognosis and treatment planning"
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differential diagnosis requires distinguishing features that separate true dysphagia from mimics.",
-    "t": [
-     {
-      "a": "Zenker’s diverticulum",
-      "b": "Painless regurgitation of undigested food, halitosis; imaging shows outpouching at pharyngoesophageal junction"
-     },
-     {
-      "a": "Laryngopharyngeal reflux",
-      "b": "Chronic cough, hoarseness, post‑nasal drip; laryngoscopy shows erythema, not structural obstruction"
-     },
-     {
-      "a": "Myasthenia gravis",
-      "b": "Variable weakness, ptosis, diplopia; positive ice‑pack test; not fixed obstruction"
-     },
-     {
-      "a": "Esophageal varices",
-      "b": "Non‑cardiac chest pain, hematemesis; endoscopy shows dilated veins, not a stricture"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides clinicians from immediate safety measures to definitive therapy, with clear triggers for escalation or referral.",
-    "b": [
-     "1. Airway protection: assess cough, voice, oxygen saturation; if overt aspiration or FOIS 1‑3, keep patient NPO and place head‑of‑bed 30‑45°.",
-     "3. Treat reversible causes: give antifungals for Candida oesophagitis, antiretroviral optimisation for HIV, anti‑TB therapy for tuberculous mediastinal compression.",
-     "4. Pharmacologic reflux control: prescribe a proton‑pump inhibitor (PPI) to reduce acid injury in scleroderma or reflux‑related dysphagia; avoid expecting motility improvement.",
-     "5. Dilatation or stenting: endoscopic bougienage or self‑expanding metal stent for malignant or post‑radiation strictures when obstruction limits oral intake.",
-     "6. Surgical referral: consider oesophagectomy or bypass for resectable oesophageal cancer, or cricopharyngeal myotomy for confirmed Zenker’s diverticulum."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects, drug‑drug interactions and mitigation strategies for medications commonly used in dysphagia management.",
-    "b": [
-     "PPIs may cause hypomagnesemia, increased risk of Clostridioides difficile infection and reduced calcium absorption; monitor electrolytes and supplement magnesium if low.",
-     "Systemic antifungals (fluconazole) can prolong QT interval and interact with antiretrovirals; obtain baseline ECG and review ART regimen.",
-     "Corticosteroids for inflammatory oesophagitis raise blood glucose and risk of gastric ulcer; give concurrent PPI and monitor fasting glucose.",
-     "Chemotherapeutic agents (cisplatin, 5‑FU) cause mucositis worsening dysphagia; provide oral cryotherapy and maintain oral hygiene.",
-     "Opioids for pain may depress cough reflex, increasing silent aspiration risk; use lowest effective dose and consider non‑opioid analgesics."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise life‑threatening sequelae and thresholds that mandate higher‑level care or specialist input.",
-    "b": [
-     "Upper‑airway obstruction from large tumour: stridor, dyspnoea, inability to swallow saliva; urgent ENT or thoracic surgery review.",
-     "Electrolyte disturbance from chronic vomiting (hypokalaemia, metabolic alkalosis); replace potassium and correct acid‑base balance before endoscopic procedures.",
-     "Bleeding from ulcerated tumour or radiation injury; obtain haemoglobin, cross‑match blood and arrange endoscopic haemostasis."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Factors that modify presentation, diagnostic accuracy or therapeutic choices in dysphagia.",
-    "b": [
-     "HIV: predisposes to Candida, CMV, HSV oesophagitis; CD4 < 200 cells/µL increases opportunistic infection risk; treat infections before invasive diagnostics.",
-     "Tuberculosis: mediastinal lymphadenitis may cause extrinsic compression; sputum GeneXpert or CT‑guided biopsy required; start anti‑TB regimen promptly.",
-     "Malnutrition: impairs wound healing and drug metabolism; adjust dosing of renally cleared agents and provide protein‑rich supplements.",
-     "Pregnancy: avoid radiation (barium swallow) – use water‑soluble contrast; PPIs are category B and safe, but avoid systemic steroids unless essential.",
-     "Diabetes: gastroparesis can mimic oropharyngeal dysphagia; check fasting glucose and HbA1c, optimise glycaemic control before pro‑kinetic therapy.",
-     "Herbal remedies (e.g., kava, St. John’s wort) may interact with antifungals or ART; obtain a thorough medication history.",
-     "Alcohol abuse: worsens mucosal injury and increases aspiration risk; counsel cessation and monitor liver function before prescribing hepatotoxic drugs.",
-     "Renal failure: dose‑adjust antifungals and avoid nephrotoxic contrast; use non‑contrast MRI when possible.",
-     "Liver failure: limit azole antifungals and chemotherapeutic agents metabolised hepatically; monitor transaminases."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for vulnerable populations and low‑resource environments.",
-    "b": [
-     "Children: prioritize flexible endoscopy with small‑diameter scopes; for post‑atresia strictures use serial dilatations; avoid radiation – use contrast‑enhanced ultrasound when available.",
-     "Pregnancy: limit endoscopic sedation to agents with established safety (midazolam avoided); use PPI therapy for reflux‑related dysphagia; arrange multidisciplinary obstetric review.",
-     "Elderly: higher aspiration risk; start with bedside swallowing assessment, consider PEG earlier; monitor for polypharmacy interactions.",
-     "People with HIV: screen CD4 count, treat opportunistic oesophagitis first; if CD4 > 200 and symptoms persist, proceed to endoscopy.",
-     "Low‑resource settings: use bedside water‑swallow test to detect overt aspiration; employ barium swallow if fluoroscopy unavailable, interpreting strictures clinically; prioritize oral antibiotics for suspected bacterial oesophagitis and refer for surgical airway if obstruction threatens breathing."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "FOIS 1‑3: nil per os or tube feeding, high aspiration risk",
-   "FOIS 4‑5: modified diet, need supervision",
-   "FOIS 6‑7: normal diet, monitor for relapse",
-   "Scleroderma oesophageal involvement: absent or severely reduced peristalsis with low lower‑esophageal sphincter pressure",
-   "PPIs reduce acid reflux in scleroderma but do not improve motility",
-   "Adenocarcinoma is the common distal oesophageal cancer in Barrett’s oesophagus",
-   "Water swallow test detects overt aspiration (cough, wet voice)",
-   "Silent aspiration requires instrumental assessment such as FEES or VFSS"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "How would you differentiate oropharyngeal from oesophageal dysphagia on history?",
-    "a": "Oropharyngeal: cough/choke with liquids, nasal regurgitation, early satiety; oesophageal: progressive solids to liquids, weight loss, odynophagia.",
-    "hot": true
-   },
-   {
-    "q": "What is the significance of a low lower‑esophageal sphincter pressure on manometry in a scleroderma patient?",
-    "a": "It indicates reflux risk; PPIs are indicated to prevent esophagitis, but motility will not improve.",
-    "hot": true
-   },
-   {
-    "q": "Why is a chest X‑ray not sufficient to diagnose oesophageal cancer?",
-    "a": "It may miss early tumours and cannot assess mucosal detail; endoscopy with biopsy is required.",
-    "hot": true
-   },
-   {
-    "q": "What is the most appropriate nutritional route for a patient with progressive dysphagia requiring >6 weeks of support?",
-    "a": "Percutaneous endoscopic gastrostomy (PEG) is preferred for long‑term enteral feeding.",
-    "hot": true
-   },
-   {
-    "q": "A 45‑year‑old HIV patient has painful swallowing of solids and liquids. What is the most likely diagnosis and first investigation?",
-    "a": "Oesophageal candidiasis; start empirical fluconazole and confirm with oesophagogastroduodenoscopy and biopsy.",
-    "hot": true
-   },
-   {
-    "q": "How would you manage a patient with tuberculous mediastinal lymphadenitis causing dysphagia?",
-    "a": "Start anti‑TB therapy; if compression persists, consider CT‑guided biopsy and possible surgical decompression.",
-    "hot": true
-   },
-   {
-    "q": "What complication should you suspect if a patient on nasogastric feeding develops nasal regurgitation?",
-    "a": "NG tube displacement into the nasopharynx or a nasopharyngeal fistula; reposition the tube and reassess.",
-    "hot": true
-   },
-   {
-    "q": "What is the key historical question to ask about the onset of dysphagia?",
-    "a": "Ask whether solids or liquids are affected first and whether the problem is progressive or sudden."
-   },
-   {
-    "q": "Why is early speech‑language therapist referral critical in post‑stroke dysphagia?",
-    "a": "They assess swallowing safety, prevent aspiration, and design rehabilitation to reduce pneumonia risk."
-   },
-   {
-    "q": "What is the role of proton‑pump inhibitors in scleroderma‑related dysphagia?",
-    "a": "They reduce acid reflux and protect the oesophageal mucosa but do not improve motility."
-   },
-   {
-    "q": "A patient with progressive dysphagia to solids then liquids has a biopsy-proven squamous cell carcinoma of the mid‑oesophagus. Which treatment modality is most appropriate?",
-    "a": "Endoscopic stenting for palliation of malignant dysphagia.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 60‑year‑old farmer with a 30‑pack‑year smoking history presents with dysphagia to solids, weight loss, and a mid‑oesophageal mass on X‑ray. Which is the most likely diagnosis?",
-    "o": [
-     "Peptic ulcer disease",
-     "Adenocarcinoma",
-     "Gastro‑oesophageal reflux disease",
-     "Squamous cell carcinoma"
-    ],
-    "a": 3,
-    "e": "Squamous cell carcinoma is the common oesophageal cancer in smokers with mid‑oesophageal lesions",
-    "past": true
-   },
-   {
-    "q": "A patient with scleroderma presents with dysphagia. Which manometric finding is most characteristic?",
-    "o": [
-     "Normal LES pressure with absent peristalsis",
-     "Low LES pressure with absent peristalsis",
-     "High LES pressure with normal peristalsis",
-     "Normal LES pressure with normal peristalsis"
-    ],
-    "a": 1,
-    "e": "Scleroderma shows low LES pressure and absent or severely reduced peristalsis"
-   },
-   {
-    "q": "Which imaging modality is most useful for diagnosing tuberculous mediastinal lymphadenitis causing dysphagia?",
-    "o": [
-     "CT scan of the chest",
-     "Barium swallow",
-     "Chest X‑ray",
-     "Upper GI endoscopy"
-    ],
-    "a": 0,
-    "e": "CT provides detailed lymph node assessment and extrinsic compression"
-   },
-   {
-    "q": "Which endoscopic device is best suited to relieve malignant oesophageal dysphagia?",
-    "o": [
-     "Balloon dilatation",
-     "Photodynamic therapy",
-     "Endoscopic mucosal resection",
-     "Self‑expanding metal stent"
-    ],
-    "a": 3,
-    "e": "Self‑expanding metal stent provides durable palliation"
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 55‑year‑old man with a history of chronic alcohol use presents with progressive dysphagia to solids, weight loss of 12 kg over 3 months, and a mid‑oesophageal ulcerated mass on endoscopy. Biopsy shows squamous cell carcinoma.",
-    "qs": [
-     {
-      "q": "What is the most appropriate palliative treatment for dysphagia in this patient?",
-      "a": "Endoscopic stenting to relieve obstruction and improve oral intake."
-     },
-     {
-      "q": "What is the next step in staging this tumour?",
-      "a": "CT chest with contrast to assess local invasion and lymphadenopathy."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming normal LES pressure rules out scleroderma oesophageal disease",
-   "Believing PPIs improve motility in scleroderma",
-   "Confusing adenocarcinoma with squamous cell carcinoma in distal oesophagus",
-   "Using water swallow test to rule out silent aspiration",
-   "Overlooking the need for PEG in long‑term dysphagia",
-   "Misinterpreting a low LES pressure as normal",
-   "Failing to consider TB in a patient with mediastinal lymphadenopathy",
-   "Assuming nasogastric feeding is safe without checking tube position"
-  ],
-  "exam": [
-   "How would you differentiate oropharyngeal from oesophageal dysphagia on history? — Oropharyngeal: cough/choke with liquids, nasal regurgitation, early satiety; oesophageal: progressive solids to liquids, weight loss, odynophagia.",
-   "What is the significance of a low lower‑esophageal sphincter pressure on manometry in a scleroderma patient? — It indicates reflux risk; PPIs are indicated to prevent esophagitis, but motility will not improve.",
-   "Why is a chest X‑ray not sufficient to diagnose oesophageal cancer? — It may miss early tumours and cannot assess mucosal detail; endoscopy with biopsy is required.",
-   "What is the most appropriate nutritional route for a patient with progressive dysphagia requiring >6 weeks of support? — Percutaneous endoscopic gastrostomy (PEG) is preferred for long‑term enteral feeding.",
-   "A 45‑year‑old HIV patient has painful swallowing of solids and liquids. What is the most likely diagnosis and first investigation? — Oesophageal candidiasis; start empirical fluconazole and confirm with oesophagogastroduodenoscopy and biopsy.",
-   "How would you manage a patient with tuberculous mediastinal lymphadenitis causing dysphagia? — Start anti‑TB therapy; if compression persists, consider CT‑guided biopsy and possible surgical decompression.",
-   "What complication should you suspect if a patient on nasogastric feeding develops nasal regurgitation? — NG tube displacement into the nasopharynx or a nasopharyngeal fistula; reposition the tube and reassess.",
-   "What is the key historical question to ask about the onset of dysphagia? — Ask whether solids or liquids are affected first and whether the problem is progressive or sudden.",
-   "Why is early speech‑language therapist referral critical in post‑stroke dysphagia? — They assess swallowing safety, prevent aspiration, and design rehabilitation to reduce pneumonia risk.",
-   "What is the role of proton‑pump inhibitors in scleroderma‑related dysphagia? — They reduce acid reflux and protect the oesophageal mucosa but do not improve motility.",
-   "A patient with progressive dysphagia to solids then liquids has a biopsy-proven squamous cell carcinoma of the mid‑oesophagus. Which treatment modality is most appropriate? — Endoscopic stenting for palliation of malignant dysphagia."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-04",
-  "checked": "2026-11-04",
-  "trimmed": 12
- }
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

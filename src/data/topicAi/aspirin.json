@@ -1,455 +1,335 @@
 {
  "medical": true,
- "title": "Aspirin in Clinical Practice",
+ "clinicalScope": "Aspirin use for secondary prevention of arterial thrombosis in adult patients in low‑resource hospitals",
+ "title": "Aspirin for Secondary Prevention",
  "subject": "Medicine",
- "summary": "Aspirin is a low‑dose antiplatelet used for secondary prevention of arterial thrombosis. In low‑resource settings its use must balance bleeding risk, local infections and drug availability.",
+ "summary": "Aspirin is a cheap antiplatelet that helps stop blood clots after heart attacks or stent placement. In clinical terms it irreversibly inhibits platelet cyclo‑oxygenase‑1, reducing thromboxane A2 and preventing arterial thrombosis.",
  "aka": [
   "acetylsalicylic acid"
  ],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "Aspirin is an irreversible COX‑1 inhibitor that blocks thromboxane A2 synthesis, reducing platelet aggregation. Diagnosis of aspirin use is clinical; confirm with medication history or urine acetylsalicylic acid if needed."
+   "p": "Aspirin is an irreversible cyclo‑oxygenase‑1 inhibitor used as a low‑dose antiplatelet. Diagnosis is clinical: prescription for secondary arterial event prevention.",
+   "b": [
+    "It is prescribed when the benefit of preventing arterial clot outweighs bleeding risk.",
+    "Aspirin therapy is confirmed by medication chart review and patient interview.",
+    "No laboratory test confirms use; platelet function assays can show inhibition but are rarely needed.",
+    "In low‑resource settings documentation and patient recall are primary diagnostic tools."
+   ]
   },
   {
    "h": "Severity and staging",
-   "p": "Not applicable – aspirin is a drug, not a disease. Severity refers to bleeding risk, graded by WHO bleeding scale (mild, moderate, severe)."
+   "p": "Bleeding risk determines the severity of aspirin‑related complications and guides monitoring.",
+   "b": [
+    "Minor gastrointestinal irritation is common but usually self‑limited.",
+    "Clinically significant upper GI bleed presents with melena, hematemesis, or drop in hemoglobin >2 g/dL.",
+    "Intracranial hemorrhage is rare but catastrophic; any new severe headache warrants urgent imaging.",
+    "Bleeding severity is staged as minor, moderate, or severe based on hemodynamic impact and need for transfusion.",
+    "Renal impairment can worsen aspirin toxicity; monitor creatinine in patients with chronic kidney disease.",
+    "In low‑resource settings, severity is assessed by bedside exam and simple hemoglobin measurement."
+   ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "Indications: acute coronary syndrome, post‑PCI stenting, ischemic stroke prevention (except AF), osteoarthritis pain, fever. Contraindications: active GI ulcer, haemorrhagic stroke, severe liver disease, pregnancy (3rd trimester)."
+   "p": "The primary reason for aspirin use is secondary prevention of arterial thrombosis; contraindications arise from bleeding risk and hypersensitivity.",
+   "b": [
+    "Atherosclerotic coronary disease with prior myocardial infarction is the most common indication.",
+    "Ischemic stroke or transient ischemic attack in patients without atrial fibrillation warrants aspirin.",
+    "Coronary artery stent placement requires lifelong aspirin to prevent stent thrombosis.",
+    "Active peptic ulcer disease or recent major bleed are the leading contraindications.",
+    "Aspirin‑exacerbated respiratory disease (AERD) is a specific hypersensitivity causing bronchospasm.",
+    "In low‑resource hospitals, lack of alternative antiplatelets makes careful risk assessment essential."
+   ]
   },
   {
    "h": "How it presents",
-   "p": "Patients present with the underlying condition being treated. Aspirin itself has no distinct presentation but may cause dyspepsia, epigastric pain, or bleeding signs (melena, hematemesis, bruising)."
+   "p": "Patients on aspirin may be asymptomatic, but adverse effects have characteristic clinical patterns.",
+   "b": [
+    "Asymptomatic patients benefit from reduced recurrent myocardial infarction risk.",
+    "Gastro‑intestinal discomfort may appear as epigastric burning after meals.",
+    "Upper GI bleed presents with dark tarry stools, vomiting blood, or anemia signs.",
+    "Bleeding gums or easy bruising indicate platelet inhibition complications.",
+    "AERD presents with nasal polyps, asthma worsening after aspirin ingestion, and nasal congestion.",
+    "In patients with chronic kidney disease, aspirin may cause subtle rise in serum creatinine."
+   ]
   },
   {
    "h": "Investigations",
-   "p": "Baseline labs: CBC, platelet count, INR, LFTs, renal function. In low‑resource settings, a simple stool occult blood test can screen for GI bleeding.",
+   "p": "Simple bedside and laboratory tests guide aspirin safety and effectiveness in low‑resource settings.",
+   "b": [
+    "Complete blood count detects anemia from occult GI bleed; hemoglobin drop >2 g/dL signals moderate‑severe bleed.",
+    "Serum creatinine assesses renal function before initiating aspirin in chronic kidney disease.",
+    "Stool guaiac test screens for occult gastrointestinal bleeding when endoscopy unavailable.",
+    "If intracranial bleed suspected, urgent non‑contrast CT head identifies hemorrhage.",
+    "Platelet function testing (e.g., PFA‑100) can confirm inhibition but is rarely accessible.",
+    "Medication review ensures adherence and identifies concurrent NSAIDs that increase bleed risk."
+   ],
    "t": [
     {
      "a": "CBC",
-     "b": "Assess platelet count and haemoglobin; thrombocytopenia or anaemia suggests bleeding."
+     "b": "Answers whether anemia is present; hemoglobin drop >2 g/dL indicates moderate‑severe bleeding."
     },
     {
-     "a": "INR",
-     "b": "Check coagulation status; elevated INR increases bleeding risk with aspirin."
+     "a": "Serum creatinine",
+     "b": "Answers renal safety; elevated creatinine suggests higher bleeding risk and need for dose caution."
     },
     {
-     "a": "Stool occult blood",
-     "b": "Detect occult GI bleeding; a positive result warrants endoscopy if available."
+     "a": "Stool guaiac",
+     "b": "Answers presence of occult GI bleed; positive result prompts further evaluation or cessation."
+    },
+    {
+     "a": "CT head",
+     "b": "Answers presence of intracranial hemorrhage when neurological symptoms arise; positive result mandates urgent management."
     }
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Bleeding (gastrointestinal, intracranial), hypersensitivity (angioedema, bronchospasm), Reye’s syndrome in children, renal impairment.",
+   "p": "Aspirin can cause serious bleeding and rare allergic reactions that require urgent attention. Recognise these signs early to prevent harm.",
    "b": [
-    "GI bleeding: melena, hematemesis, drop in haemoglobin",
-    "Intracranial haemorrhage: sudden headache, vomiting, focal deficit",
-    "Allergic reaction: wheeze, rash, swelling"
+    "Gastrointestinal bleeding presents as melena, hematemesis, or sudden drop in haemoglobin requiring immediate evaluation",
+    "Severe hypersensitivity may cause bronchospasm, urticaria, or anaphylaxis especially in aspirin‑exacerbated respiratory disease",
+    "Intracranial hemorrhage manifests with sudden severe headache, vomiting, or focal neurological deficit and is a medical emergency",
+    "Recurrent peptic ulcer disease after aspirin use signals mucosal injury needing cessation or gastro‑protection",
+    "Renal impairment may worsen with chronic aspirin use, indicated by rising creatinine and reduced urine output"
    ]
   },
   {
    "h": "Management",
+   "p": "Aspirin is used for secondary prevention of arterial thrombosis; balance benefit against bleeding risk, especially in low‑resource settings.",
    "b": [
-    "If GI bleed: hold aspirin, give PPIs, consider endoscopy"
+    "Confirm indication such as recent myocardial infarction, ischemic stroke, or peripheral arterial disease before prescribing",
+    "Assess bleeding risk with history of ulcer disease, anticoagulant use, or thrombocytopenia before initiation",
+    "Provide gastro‑protective strategy, e.g., proton‑pump inhibitor, if patient has prior ulcer or high gastrointestinal risk",
+    "Educate patient to report any black stools, vomiting blood, or sudden severe headache promptly"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Monitor haemoglobin and platelets every 3–6 months in high‑risk patients. Educate on avoiding NSAIDs, alcohol, and smoking. Counsel on early reporting of bleeding symptoms."
+   "h": "Follow‑up and prevention",
+   "p": "Regular review ensures aspirin remains safe and effective, while preventive measures reduce adverse events.",
+   "b": [
+    "Schedule clinic review within 4 weeks to assess adherence, side effects, and blood pressure control",
+    "Check haemoglobin and renal function at baseline and periodically if risk factors for bleeding exist",
+    "Re‑evaluate need for aspirin annually; discontinue if no longer indicated for secondary prevention",
+    "Encourage avoidance of concurrent NSAIDs or herbal products that increase bleeding risk",
+    "Promote smoking cessation, blood pressure control, and lipid management to lower overall cardiovascular risk"
+   ]
   },
   {
    "h": "Often confused with",
-   "p": "Aspirin vs other NSAIDs (ibuprofen, diclofenac) – only aspirin irreversibly inhibits COX‑1. Aspirin vs clopidogrel – different mechanisms and indications."
+   "p": "Aspirin is frequently mixed up with other antiplatelet or anti‑inflammatory agents, leading to dosing errors.",
+   "b": [
+    "Clopidogrel is a P2Y12 inhibitor, not a cyclo‑oxygenase inhibitor like aspirin",
+    "Ibuprofen is a non‑selective NSAID that does not provide durable antiplatelet protection",
+    "Warfarin is an anticoagulant affecting clotting factors, whereas aspirin acts on platelets",
+    "Acetylsalicylic acid is the chemical name; “aspirin” refers to the same drug, not a class",
+    "Low‑dose aspirin differs from high‑dose regimens used for analgesia or anti‑inflammatory purposes"
+   ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Normal platelet count does not exclude aspirin effect; platelet function tests may be unavailable. A normal INR does not guarantee safety if patient has renal impairment."
+   "p": "Laboratory and clinical findings may be misinterpreted, affecting aspirin decisions in resource‑limited environments.",
+   "b": [
+    "Normal platelet count does not exclude aspirin‑induced platelet dysfunction; functional assays are rarely available",
+    "A mild rise in serum creatinine may be attributed to dehydration rather than aspirin nephrotoxicity",
+    "Occult gastrointestinal bleeding can present only as iron‑deficiency anemia, misleading clinicians to overlook aspirin as cause",
+    "Elevated liver enzymes are often linked to viral hepatitis, but chronic aspirin use can contribute to hepatic stress",
+    "Negative stool guaiac does not rule out intermittent bleeding in patients on aspirin, especially with intermittent ulcer disease"
+   ]
   }
  ],
  "whenToSeekHelp": [
-  "Any sudden severe headache or vomiting, unexplained bruising, black tarry stools, haematemesis, or worsening dyspnoea"
+  "Vomiting blood or passing black tarry stool",
+  "Sudden severe chest pain or difficulty breathing",
+  "New confusion, slurred speech, or weakness on one side",
+  "Severe stomach pain or persistent indigestion"
  ],
  "faq": [
   {
-   "q": "Why is aspirin preferred over clopidogrel for ACS?",
-   "a": "Aspirin irreversibly inhibits COX‑1, providing rapid platelet inhibition; clopidogrel requires hepatic activation and has variable response."
+   "q": "Can aspirin prevent a first heart attack?",
+   "a": "No, it is for secondary prevention only after a cardiovascular event."
   },
   {
-   "q": "Can a child take aspirin?",
-   "a": "No, except for Kawasaki disease or viral infection prophylaxis; otherwise risk of Reye’s syndrome."
+   "q": "Why is aspirin avoided in atrial fibrillation alone?",
+   "a": "It does not prevent stroke effectively; an anticoagulant is required instead."
   },
   {
-   "q": "What if a patient has asthma and needs pain relief?",
-   "a": "Use acetaminophen; avoid NSAIDs including aspirin as they can worsen bronchospasm."
+   "q": "What should be checked before starting aspirin?",
+   "a": "History of stomach ulcer, bleeding tendency, or asthma sensitivity."
   }
  ],
  "exam": [
-  "What is the first step if a patient on aspirin presents with melena? — Stop aspirin, give PPIs, consider endoscopy; assess haemodynamic stability.",
-  "How does aspirin differ from ibuprofen in platelet inhibition? — Aspirin irreversibly inhibits COX‑1; ibuprofen reversibly inhibits COX‑1/2 and has less durable effect.",
-  "A 65‑year‑old with stable angina is on aspirin and develops a rash and wheeze. What is the likely diagnosis? — Aspirin‑induced hypersensitivity (aspirin‑exacerbated respiratory disease).",
-  "A patient with atrial fibrillation is on warfarin and is prescribed aspirin for osteoarthritis. What is the risk? — Increased bleeding risk; consider discontinuing aspirin or using acetaminophen instead.",
-  "When is aspirin contraindicated in pregnancy? — Third trimester due to risk of premature ductus arteriosus closure and bleeding.",
-  "A patient with chronic kidney disease stage 4 is on low‑dose aspirin for secondary prevention. What monitoring is required? — Regular CBC, renal function, and assessment for GI bleeding; consider PPIs."
+  "How does aspirin work in the body? — Inhibits cyclooxygenase-1 reducing thromboxane A2 and platelet aggregation",
+  "When is aspirin indicated for secondary prevention? — After myocardial infarction, coronary stenting, or established peripheral arterial disease",
+  "Why is aspirin contraindicated in active peptic ulcer disease? — High risk of upper gastrointestinal bleeding",
+  "How does aspirin differ from anticoagulants in atrial fibrillation? — Antiplatelet is insufficient; anticoagulant needed for stroke prevention",
+  "What are the common side effects of aspirin? — Gastric irritation, increased bleeding risk, tinnitus at high doses",
+  "When should aspirin be stopped before surgery? — At least 7–10 days prior to elective procedures to reduce bleeding",
+  "Why is aspirin avoided in children with viral infections? — Risk of Reye's syndrome, a rare but fatal liver encephalopathy",
+  "What monitoring is needed when a patient is on long-term aspirin? — Watch for signs of bleeding and assess renal function periodically",
+  "How does aspirin interact with other NSAIDs? — Increases gastrointestinal risk and may reduce antiplatelet effect",
+  "What is the role of aspirin in stroke prevention? — Not recommended as sole therapy in non-valvular atrial fibrillation"
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman with asthma presents with wheeze after taking an NSAID. Which statement is correct?",
+   "o": [
+    "Ibuprofen is safe if aspirin is avoided",
+    "All NSAIDs can be used with caution",
+    "Aspirin sensitivity indicates intolerance to all NSAIDs",
+    "Beta-blockers are first-line for symptom control",
+    "She should avoid aspirin and other NSAIDs"
+   ],
+   "a": 4,
+   "e": "Aspirin-sensitive asthma involves cross-reactivity with other NSAIDs including ibuprofen. Beta-blockers are relatively contraindicated due to bronchospasm risk. Avoiding the trigger is the mainstay."
+  },
+  {
+   "q": "A 65-year-old man with atrial fibrillation and a mechanical heart valve requires antithrombotic therapy. Which is most appropriate?",
+   "o": [
+    "Aspirin alone",
+    "Warfarin alone",
+    "Aspirin plus clopidogrel",
+    "Low molecular weight heparin alone",
+    "Aspirin plus warfarin"
+   ],
+   "a": 1,
+   "e": "Aspirin alone is not recommended for stroke prevention in atrial fibrillation. Warfarin is the standard for mechanical heart valves. Combination antiplatelet therapy increases bleeding without clear benefit in this setting."
+  },
+  {
+   "q": "A patient presents with migratory polyarthritis, erythema marginatum and chorea following a sore throat. What is the most likely diagnosis?",
+   "o": [
+    "Rheumatoid arthritis",
+    "Systemic lupus erythematosus",
+    "Acute rheumatic fever",
+    "Gout",
+    "Infectious mononucleosis"
+   ],
+   "a": 2,
+   "e": "The combination of polyarthritis, erythema marginatum and chorea following streptococcal infection is classic for acute rheumatic fever. The Jones criteria require evidence of preceding streptococcal infection plus major criteria."
+  },
+  {
+   "q": "A patient with suspected deep vein thrombosis has a normal D-dimer. What does this indicate?",
+   "o": [
+    "DVT is excluded",
+    "Anticoagulation is mandatory",
+    "Imaging is required regardless",
+    "Cancer is present",
+    "The test is invalid"
+   ],
+   "a": 0,
+   "e": "A high-sensitivity D-dimer has high negative predictive value. In a low-pretest probability patient with a normal result, DVT can be safely excluded without imaging, per current guidelines."
+  },
+  {
+   "q": "A 55-year-old female with asthma requires analgesia. Which analgesic should be avoided due to risk of severe bronchospasm?",
+   "o": [
+    "Paracetamol",
+    "Ibuprofen",
+    "Codeine",
+    "Dexamethasone",
+    "Morphine"
+   ],
+   "a": 1,
+   "e": "Ibuprofen is an NSAID and can trigger severe bronchospasm in aspirin-sensitive asthma. Paracetamol is safe. Codeine and morphine are opioids without significant bronchospasm risk. Dexamethasone is a steroid."
+  },
+  {
+   "q": "A 70-year-old male with atrial fibrillation and a mechanical heart valve is started on aspirin. What is the primary limitation of aspirin monotherapy in this patient?",
+   "o": [
+    "Inadequate stroke prevention",
+    "Immediate platelet inhibition",
+    "Severe renal failure",
+    "Anaphylactic reaction",
+    "Hypertension"
+   ],
+   "a": 0,
+   "e": "Aspirin alone is not recommended for stroke prevention in atrial fibrillation, especially with a mechanical valve, as it provides inadequate protection compared to anticoagulation. The other options are not primary limitations of aspirin in this context."
+  },
+  {
+   "q": "A 45-year-old female with systemic lupus erythematosus presents with a malar rash and joint pain. Which feature would most strongly suggest antiphospholipid syndrome?",
+   "o": [
+    "Positive ANA",
+    "Thrombocytopenia",
+    "livedo reticularis",
+    "Photosensitivity",
+    "Oral ulcers"
+   ],
+   "a": 2,
+   "e": "Livedo reticularis is a cutaneous manifestation strongly associated with antiphospholipid syndrome. Positive ANA is present in most SLE patients but is non-specific for APS. Thrombocytopenia can occur in SLE but is less specific."
+  },
+  {
+   "q": "A 60-year-old male post-elective knee replacement is on aspirin prophylaxis. Which complication requires immediate discontinuation of aspirin?",
+   "o": [
+    "Superficial wound infection",
+    "Urinary retention",
+    "Deep vein thrombosis",
+    "Intracranial haemorrhage",
+    "Nausea"
+   ],
+   "a": 3,
+   "e": "Intracranial haemorrhage is a severe complication requiring immediate aspirin cessation and urgent neuroimaging. Superficial wound infection and nausea do not mandate stopping aspirin. DVT is a risk but not an immediate contraindication to continuing aspirin."
+  },
+  {
+   "q": "A 50-year-old male with stable angina reports new onset dyspepsia started after initiating aspirin. Which intervention is most appropriate?",
+   "o": [
+    "Stop aspirin permanently",
+    "Switch to clopidogrel",
+    "Add a proton pump inhibitor",
+    "Increase aspirin dose",
+    "Switch to ibuprofen"
+   ],
+   "a": 2,
+   "e": "Adding a proton pump inhibitor is the standard approach to manage aspirin-induced dyspepsia while maintaining antiplatelet protection. Stopping aspirin permanently is unnecessary. Switching to clopidogrel is reserved for aspirin intolerance. Increasing the dose worsens symptoms."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the mechanism by which low‑dose aspirin prevents arterial thrombosis in a patient with prior myocardial infarction.",
+   "marks": 5,
+   "answer": "Aspirin irreversibly acetylates cyclo‑oxygenase‑1 in platelets, blocking synthesis of thromboxane A2, a potent platelet activator. Because platelets lack nuclei, they cannot synthesize new enzyme, so the effect lasts for the platelet’s lifespan (~7‑10 days). Reduced thromboxane A2 limits platelet aggregation and fibrin‑rich clot formation on a ruptured atherosclerotic plaque, thereby lowering risk of recurrent arterial occlusion."
+  },
+  {
+   "q": "List three clinical features that suggest aspirin‑exacerbated respiratory disease (AERD) in an asthmatic patient.",
+   "marks": 5,
+   "answer": "Recurrent nasal polyps, chronic sinusitis with mucopurulent discharge, and marked bronchospasm triggered by aspirin or other COX‑1‑inhibiting NSAIDs. Symptoms typically worsen within minutes to hours after drug exposure and may include wheeze, cough, and nasal congestion."
+  },
+  {
+   "q": "Identify two red‑flag signs that would make you reconsider continuing aspirin in a patient with chronic heart failure in a low‑resource setting.",
+   "marks": 5,
+   "answer": "Gastro‑intestinal bleeding manifested as melena or hematemesis, and a sudden drop in haemoglobin >2 g/dL without another source. Both indicate high bleeding risk that outweighs antiplatelet benefit."
+  },
+  {
+   "q": "Describe how you would assess aspirin adherence in a patient discharged after percutaneous coronary intervention where pharmacy supplies are intermittent.",
+   "marks": 5,
+   "answer": "Ask the patient to bring any remaining tablets and count them; inquire about missed doses over the past week; verify refill records if available; explore barriers such as cost, stockouts, or side‑effects; and reinforce the importance of daily intake for stent patency."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline a step‑by‑step management plan for an elderly patient with atrial fibrillation, reduced ejection fraction, and a history of aspirin‑sensitive asthma who presents with acute coronary syndrome in a low‑resource hospital.",
+   "marks": 20,
+   "answer": "1. Confirm ACS with ECG changes and cardiac biomarkers; obtain bedside echocardiogram to assess wall motion. 2. Give immediate oxygen, nitrates, and analgesia avoiding NSAIDs; use acetaminophen for pain. 3. Initiate antiplatelet therapy with a non‑aspirin COX‑1‑sparing agent if available (e.g., clopidogrel) after checking for contraindications; avoid aspirin due to AERD. 4. Start anticoagulation for atrial fibrillation with low‑molecular‑weight heparin if renal function permits, monitoring for bleeding. 5. Optimize heart failure: continue ACE‑inhibitor, beta‑blocker (monitor for bronchospasm), and diuretics; avoid intravenous fluids that may worsen pulmonary congestion. 6. Arrange for reperfusion (thrombolysis if PCI unavailable) while balancing bleeding risk; use weight‑adjusted thrombolytic dose. 7. Educate patient on avoiding aspirin and other COX‑1 inhibitors, and provide an asthma action plan. 8. Plan discharge with clopidogrel, anticoagulant, heart‑failure drugs, and arrange follow‑up for cardiac rehabilitation and asthma specialist review."
+  }
  ],
  "related": [
+  "Anticoagulation",
   "Antiplatelet therapy",
-  "COX‑inhibitors",
-  "GI bleeding",
-  "Asthma and NSAIDs"
+  "Peptic ulcer disease",
+  "Aspirin-exacerbated respiratory disease",
+  "Secondary prevention of cardiovascular disease",
+  "Stroke prevention in atrial fibrillation",
+  "Gastrointestinal bleeding risk management",
+  "Drug interactions in polypharmacy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "When assessing a patient on aspirin, focus on bleeding risk, drug interactions and the underlying indication for therapy.",
-    "b": [
-     "Current aspirin dose, formulation (enteric‑coated or plain) and duration of use.",
-     "History of gastrointestinal symptoms: dyspepsia, melena, hematemesis, recent NSAID or alcohol use.",
-     "Any recent head injury, headache, vomiting, focal neurological deficit or visual change.",
-     "History of asthma, nasal polyps, chronic rhinosinusitis or known aspirin‑exacerbated respiratory disease.",
-     "Renal or hepatic disease, diabetes, HIV status, pregnancy trimester and any herbal or over‑the‑counter medicines.",
-     "Bleeding history: previous peptic ulcer, epistaxis, easy bruising, hematuria or menorrhagia."
-    ],
-    "t": [
-     {
-      "a": "Abdominal examination for occult GI bleed",
-      "b": "Inspect for pallor, auscultate for bowel sounds, percuss for tympany, palpate for tenderness; a positive tender epigastrium suggests ulcer disease but cannot quantify blood loss."
-     },
-     {
-      "a": "Neurological exam for intracranial bleed",
-      "b": "Assess level of consciousness, cranial nerves, motor strength and gait; focal deficit points to intracranial haemorrhage but bedside exam cannot replace CT imaging."
-     },
-     {
-      "a": "Respiratory exam for aspirin‑exacerbated disease",
-      "b": "Listen for wheeze, note nasal polyps; wheeze after aspirin ingestion supports AERD but cannot differentiate from other asthma triggers."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests that answer whether aspirin is causing bleeding, assess platelet function, and identify contraindications.",
-    "b": [
-     "CBC – answers if anaemia is present; haemoglobin drop ≥2 g/dL suggests clinically significant bleed.",
-     "Platelet count – normal count does not exclude aspirin effect; low count indicates additional thrombocytopenia.",
-     "Serum creatinine and eGFR – answers renal safety; eGFR <30 mL/min/1.73 m² increases bleeding risk.",
-     "Liver function tests – answers hepatic impairment; elevated transaminases may alter metabolism of co‑prescribed drugs.",
-     "Stool occult blood – answers presence of GI bleeding when endoscopy unavailable; positive test warrants endoscopic evaluation if possible."
-    ],
-    "t": [
-     {
-      "a": "Platelet function test (e.g., PFA‑100)",
-      "b": "Answers degree of COX‑1 inhibition; prolonged closure time suggests aspirin effect; not required for routine care and often unavailable."
-     },
-     {
-      "a": "Upper GI endoscopy",
-      "b": "Answers source of GI bleed; active ulcer with visible vessel requires endoscopic therapy; if unavailable, treat empirically with PPIs and stop aspirin."
-     },
-     {
-      "a": "CT head (non‑contrast)",
-      "b": "Answers intracranial haemorrhage; hyperdense area confirms bleed; if unavailable, urgent transfer to facility with imaging."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Aspirin‑related adverse events are classified by organ system and bleeding severity.",
-    "b": [
-     "Gastro‑intestinal bleed – classified by WHO bleeding scale: Grade 1 (occult), Grade 2 (visible melena), Grade 3 (hematemesis with haemodynamic change), Grade 4 (life‑threatening).",
-     "Aspirin‑exacerbated respiratory disease – diagnosed by history of asthma, nasal polyps and reaction to aspirin; severity graded by frequency of bronchospasm episodes.",
-     "Reye’s syndrome in children – diagnosis requires encephalopathy plus hepatic dysfunction after aspirin exposure."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic aspirin toxicity; careful history and targeted tests separate them.",
-    "t": [
-     {
-      "a": "NSAID‑induced GI ulcer",
-      "b": "Both cause melena; ask about ibuprofen or diclofenac use, check timing of ingestion; endoscopy shows similar ulcer but stopping aspirin alone will not resolve if NSAID continues."
-     },
-     {
-      "a": "Clopidogrel‑associated bleeding",
-      "b": "Both inhibit platelets; clopidogrel is reversible and does not affect thromboxane; ask about recent PCI and check medication list; platelet function test can differentiate."
-     },
-     {
-      "a": "Helicobacter pylori gastritis",
-      "b": "Causes ulcer bleed independent of aspirin; test with stool antigen or rapid urease; positive result directs eradication therapy."
-     },
-     {
-      "a": "Warfarin‑related intracranial bleed",
-      "b": "Both cause intracranial haemorrhage; check INR; INR >3.0 points to warfarin effect, whereas aspirin bleed occurs with normal INR."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach to patients on aspirin focuses on indication review, bleeding risk mitigation, and prompt response to adverse events.",
-    "b": [
-     "1. Verify indication and dose – continue only if clear secondary prevention or acute coronary syndrome benefit.",
-     "2. Assess bleeding risk – ask about recent GI symptoms, haematuria, bruising, and use a simple bleeding risk checklist.",
-     "3. Hold aspirin immediately if overt GI bleed, intracranial bleed, or severe hypersensitivity reaction.",
-     "4. Initiate gastro‑protection: proton‑pump inhibitor for any patient with prior ulcer or on concurrent NSAID.",
-     "5. If aspirin is essential for cardiovascular protection, consider switching to a reversible P2Y12 inhibitor (e.g., clopidogrel) after cardiology input.",
-     "6. Monitor haemoglobin, platelet count and renal function every 3‑6 months in high‑risk patients; repeat sooner if symptoms evolve.",
-     "7. Escalate to specialist care if haemodynamic instability, drop in haemoglobin >2 g/dL, or neurological deficit suggesting intracranial bleed."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects of aspirin arise from irreversible COX‑1 inhibition and its impact on platelet function and gastric mucosa.",
-    "b": [
-     "Gastro‑intestinal irritation/ulcer – add a proton‑pump inhibitor; avoid concomitant NSAIDs and alcohol.",
-     "Bleeding (GI, intracranial) – stop aspirin, correct coagulopathy, consider tranexamic acid if indicated, arrange urgent imaging.",
-     "Aspirin‑exacerbated respiratory disease – discontinue aspirin, prescribe inhaled corticosteroid and leukotriene‑receptor antagonist; avoid all COX‑1 inhibitors.",
-     "Renal impairment – monitor creatinine; avoid high‑dose aspirin in advanced CKD; consider dose reduction or alternative antiplatelet.",
-     "Drug interactions – avoid ibuprofen within 30 min of aspirin dose (blocks antiplatelet effect); watch for warfarin (increased INR) and methotrexate (enhanced toxicity)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications often present with subtle signs; early recognition triggers escalation.",
-    "b": [
-     "Acute GI bleed – melena, haematemesis, drop in haemoglobin; call surgical team, arrange endoscopy if available.",
-     "Intracranial haemorrhage – sudden severe headache, vomiting, focal neuro deficit; urgent CT scan and neurosurgical referral.",
-     "Severe bronchospasm or angio‑edema – wheeze, stridor, facial swelling; give nebulised bronchodilator, epinephrine, and transfer to higher‑level care.",
-     "Renal function decline – rise in serum creatinine > 30 % from baseline; stop aspirin, optimise hydration, involve nephrology.",
-     "Platelet dysfunction despite normal count – persistent bleeding; consider platelet function test if available, otherwise treat as aspirin effect."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and contextual factors modify presentation, investigations and treatment choices for patients on aspirin.",
-    "b": [
-     "HIV – increased platelet activation; monitor for drug‑drug interactions with protease inhibitors that raise bleeding risk.",
-     "TB treatment (rifampicin) – induces hepatic enzymes, may reduce aspirin effect; consider higher dose or alternative antiplatelet.",
-     "Malnutrition – hypoalbuminaemia alters drug binding; watch for exaggerated bleeding.",
-     "Diabetes – higher cardiovascular risk, but also higher microvascular bleed risk; ensure gastro‑protection.",
-     "Herbal remedies (e.g., garlic, ginkgo) – potentiate bleeding; counsel to stop before surgery.",
-     "Alcohol excess – irritates gastric mucosa, increases bleed risk; advise limitation.",
-     "Advanced renal or hepatic failure – reduced clearance, higher systemic exposure; prefer dose reduction or alternative antiplatelet."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring aspirin therapy to vulnerable populations ensures safety while preserving benefit.",
-    "b": [
-     "Elderly (> 70 years) – higher bleed risk; always pair with proton‑pump inhibitor, review indication annually.",
-     "People with HIV – check for interactions with antiretrovirals; monitor CD4 and viral load if switching antiplatelet.",
-     "Low‑resource settings – if endoscopy unavailable, use clinical scoring (e.g., Glasgow‑Blatchford) to decide transfusion; rely on bedside haemoglobin estimation and stool occult blood."
-    ],
-    "t": [
-     {
-      "a": "Exam question 1",
-      "b": "List three bedside history points to assess aspirin‑related bleed risk."
-     },
-     {
-      "a": "Exam question 2",
-      "b": "Describe how to perform shifting dullness and its interpretation."
-     },
-     {
-      "a": "Exam question 3",
-      "b": "Interpret a haemoglobin drop of 2.5 g/dL in a patient on aspirin with melena."
-     },
-     {
-      "a": "Exam question 4",
-      "b": "Explain why ibuprofen taken within 30 min of aspirin negates antiplatelet effect."
-     },
-     {
-      "a": "Exam question 5",
-      "b": "Outline management of aspirin‑exacerbated respiratory disease in a low‑resource clinic."
-     },
-     {
-      "a": "Exam question 6",
-      "b": "When is low‑dose aspirin contraindicated in pregnancy?"
-     },
-     {
-      "a": "Exam question 7",
-      "b": "What alternative antiplatelet strategy is appropriate for a CKD stage 4 patient who cannot stop aspirin?"
-     },
-     {
-      "a": "Exam question 8",
-      "b": "Identify two herbal agents that increase aspirin‑related bleeding."
-     },
-     {
-      "a": "Exam question 9",
-      "b": "State the first step in a patient on aspirin who presents with acute gout flare."
-     },
-     {
-      "a": "Exam question 10",
-      "b": "Describe the role of proton‑pump inhibitors in aspirin‑treated patients with prior ulcer."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Bleeding risk increases when aspirin is combined with NSAIDs, anticoagulants, or dual antiplatelet therapy.",
-   "Aspirin reduces serum uric acid excretion; low‑dose aspirin may precipitate gout flares.",
-   "Platelet function tests (e.g., bleeding time) are rarely available in low‑resource settings; clinical bleeding is the key monitor."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the mechanism by which low‑dose aspirin prevents cardiovascular events?",
-    "a": "It irreversibly blocks COX‑1 in platelets, decreasing thromboxane A2 and thus platelet aggregation for the platelet’s lifespan.",
-    "hot": true
-   },
-   {
-    "q": "A patient on low‑dose aspirin presents with melena. What is your immediate management?",
-    "a": "Hold aspirin, assess haemodynamic status, order CBC and stool occult blood, start IV proton‑pump inhibitor, arrange urgent endoscopy if unstable.",
-    "hot": true
-   },
-   {
-    "q": "Why is aspirin contraindicated in children with varicella?",
-    "a": "Aspirin can trigger Reye’s syndrome, a fatal hepatic encephalopathy, in children with viral infections.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "How does aspirin differ from ibuprofen regarding platelet inhibition?",
-    "a": "Aspirin irreversibly acetylates COX‑1, lasting the platelet’s life; ibuprofen reversibly inhibits COX, so platelet function recovers within hours.",
-    "hot": true
-   },
-   {
-    "q": "A 65‑year‑old on aspirin develops wheeze and rash. What is the likely diagnosis and next step?",
-    "a": "Aspirin‑exacerbated respiratory disease; stop aspirin, treat with antihistamine and bronchodilator, consider leukotriene receptor antagonist as alternative.",
-    "hot": true
-   },
-   {
-    "q": "A patient with CKD stage 4 is on low‑dose aspirin for secondary prevention. What monitoring is required?",
-    "a": "Check haemoglobin and platelet count every 3‑6 months, monitor renal function, and assess for GI symptoms; adjust dose if severe CKD."
-   },
-   {
-    "q": "Explain why a normal platelet count does not exclude aspirin effect.",
-    "a": "Aspirin impairs platelet function without reducing count; platelet aggregation tests are needed but often unavailable, so clinical bleeding guides assessment."
-   },
-   {
-    "q": "What targeted add‑on therapy is suitable for a patient with aspirin‑sensitive asthma?",
-    "a": "Leukotriene receptor antagonist (e.g., montelukast) reduces bronchospasm in aspirin‑exacerbated respiratory disease.",
-    "past": true
-   },
-   {
-    "q": "A patient on low‑dose aspirin for CAD develops recurrent gout flares. How should aspirin be managed?",
-    "a": "Continue low‑dose aspirin for CAD; treat gout flare with colchicine or steroids; consider switching to a non‑uric‑acid‑affecting antiplatelet if needed.",
-    "past": true
-   },
-   {
-    "q": "In NSTEMI, which class of drug is combined with aspirin in dual antiplatelet therapy?",
-    "a": "A P2Y12 receptor inhibitor (e.g., clopidogrel, ticagrelor, prasugrel).",
-    "past": true
-   },
-   {
-    "q": "Why might a stool occult blood test be useful in low‑resource settings for aspirin users?",
-    "a": "It provides a cheap screening tool for occult GI bleeding when endoscopy is unavailable."
-   },
-   {
-    "q": "What are the key bedside questions when assessing aspirin‑related bleeding risk?",
-    "a": "Ask about recent GI symptoms, melena, haematemesis, bruising, NSAID use, alcohol intake, and prior ulcer history."
-   },
-   {
-    "q": "Describe the physical exam finding of melena.",
-    "a": "Black, tarry stools that are foul‑smelling, indicating upper GI bleeding; confirm with stool guaiac if needed."
-   },
-   {
-    "q": "How does aspirin precipitate gout flares?",
-    "a": "Low‑dose aspirin reduces renal uric acid excretion by competing for tubular secretion, raising serum urate levels.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 32‑year‑old with aspirin‑sensitive asthma needs additional therapy. Which drug is most appropriate?",
-    "o": [
-     "Beta‑2 agonist",
-     "Systemic corticosteroid",
-     "Leukotriene receptor antagonist",
-     "Theophylline"
-    ],
-    "a": 2,
-    "e": "Leukotriene receptor antagonists specifically help aspirin‑exacerbated respiratory disease.",
-    "past": true
-   },
-   {
-    "q": "A 10‑year‑old with chickenpox is given aspirin and becomes lethargic. What is the most likely diagnosis?",
-    "o": [
-     "Reye’s syndrome",
-     "Peptic ulcer",
-     "Hemolytic anemia",
-     "Kawasaki disease"
-    ],
-    "a": 0,
-    "e": "Aspirin in viral illness can cause Reye’s syndrome, presenting with encephalopathy and hepatic dysfunction.",
-    "past": true
-   },
-   {
-    "q": "In a low‑resource clinic, a patient on aspirin reports black stools. Which test is most feasible to confirm GI bleeding?",
-    "o": [
-     "Upper endoscopy",
-     "CT angiography",
-     "Stool guaiac test",
-     "Capsule endoscopy"
-    ],
-    "a": 2,
-    "e": "Stool guaiac (occult blood) is cheap and widely available for detecting occult GI bleeding."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 30‑year‑old woman with chronic rhinosinusitis and asthma reports wheeze after taking her regular low‑dose aspirin for migraine prophylaxis.",
-    "qs": [
-     {
-      "q": "What is the likely diagnosis?",
-      "a": "Aspirin‑exacerbated respiratory disease (Samter’s triad)."
-     },
-     {
-      "q": "What medication can be added to control her respiratory symptoms while avoiding aspirin?",
-      "a": "A leukotriene receptor antagonist such as montelukast."
-     },
-     {
-      "q": "What long‑term strategy should be offered regarding her migraine prophylaxis?",
-      "a": "Switch to a non‑NSAID prophylactic (e.g., beta‑blocker) and avoid all COX‑1 inhibitors."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Stating aspirin is started at any gestational age for pre‑eclampsia prevention; it must begin before 16 weeks.",
-   "Confusing reversible COX inhibition of ibuprofen with irreversible inhibition of aspirin.",
-   "Claiming a normal platelet count rules out aspirin effect; function, not count, is impaired.",
-   "Recommending routine platelet function testing in low‑resource settings where it is unavailable.",
-   "Omitting the need for gastro‑protective therapy when aspirin is combined with NSAIDs."
-  ],
-  "exam": [
-   "What is the mechanism by which low‑dose aspirin prevents cardiovascular events? — It irreversibly blocks COX‑1 in platelets, decreasing thromboxane A2 and thus platelet aggregation for the platelet’s lifespan.",
-   "A patient on low‑dose aspirin presents with melena. What is your immediate management? — Hold aspirin, assess haemodynamic status, order CBC and stool occult blood, start IV proton‑pump inhibitor, arrange urgent endoscopy if unstable.",
-   "Why is aspirin contraindicated in children with varicella? — Aspirin can trigger Reye’s syndrome, a fatal hepatic encephalopathy, in children with viral infections.",
-   "How does aspirin differ from ibuprofen regarding platelet inhibition? — Aspirin irreversibly acetylates COX‑1, lasting the platelet’s life; ibuprofen reversibly inhibits COX, so platelet function recovers within hours.",
-   "A 65‑year‑old on aspirin develops wheeze and rash. What is the likely diagnosis and next step? — Aspirin‑exacerbated respiratory disease; stop aspirin, treat with antihistamine and bronchodilator, consider leukotriene receptor antagonist as alternative.",
-   "A patient with CKD stage 4 is on low‑dose aspirin for secondary prevention. What monitoring is required? — Check haemoglobin and platelet count every 3‑6 months, monitor renal function, and assess for GI symptoms; adjust dose if severe CKD.",
-   "Explain why a normal platelet count does not exclude aspirin effect. — Aspirin impairs platelet function without reducing count; platelet aggregation tests are needed but often unavailable, so clinical bleeding guides assessment.",
-   "What targeted add‑on therapy is suitable for a patient with aspirin‑sensitive asthma? — Leukotriene receptor antagonist (e.g., montelukast) reduces bronchospasm in aspirin‑exacerbated respiratory disease.",
-   "A patient on low‑dose aspirin for CAD develops recurrent gout flares. How should aspirin be managed? — Continue low‑dose aspirin for CAD; treat gout flare with colchicine or steroids; consider switching to a non‑uric‑acid‑affecting antiplatelet if needed.",
-   "In NSTEMI, which class of drug is combined with aspirin in dual antiplatelet therapy? — A P2Y12 receptor inhibitor (e.g., clopidogrel, ticagrelor, prasugrel).",
-   "Why might a stool occult blood test be useful in low‑resource settings for aspirin users? — It provides a cheap screening tool for occult GI bleeding when endoscopy is unavailable.",
-   "What are the key bedside questions when assessing aspirin‑related bleeding risk? — Ask about recent GI symptoms, melena, haematemesis, bruising, NSAID use, alcohol intake, and prior ulcer history.",
-   "Describe the physical exam finding of melena. — Black, tarry stools that are foul‑smelling, indicating upper GI bleeding; confirm with stool guaiac if needed.",
-   "How does aspirin precipitate gout flares? — Low‑dose aspirin reduces renal uric acid excretion by competing for tubular secretion, raising serum urate levels."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-01",
-  "checked": "2026-11-01",
-  "trimmed": 8
- }
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

@@ -1,572 +1,370 @@
 {
  "medical": true,
+ "clinicalScope": "Rheumatoid arthritis in adults presenting to low‑resource East African hospitals",
+ "title": "Rheumatoid Arthritis Overview",
  "subject": "Medicine",
- "summary": "Rheumatoid arthritis is a chronic autoimmune synovitis causing joint damage and systemic inflammation. Diagnosis relies on clinical pattern, serology and imaging; early treatment prevents disability.",
- "aka": [
-  "Felty's syndrome"
- ],
+ "summary": "Rheumatoid arthritis is a chronic autoimmune disease that inflames joint linings and can affect other organs. In technical terms it is a symmetric polyarthritis with serologic markers and radiographic changes requiring early diagnosis.",
+ "aka": [],
  "sections": [
   {
    "h": "Definition and diagnosis",
-   "p": "RA is a symmetric polyarthritis with persistent synovial inflammation. Diagnosis uses the 2010 ACR/EULAR criteria: joint involvement, serology (RF, anti‑CCP), acute‑phase reactants, symptom duration.",
+   "p": "Rheumatoid arthritis (RA) is defined by persistent symmetric synovitis, serology, and imaging findings lasting at least six weeks.",
    "b": [
-    "≥6/10 points confirms RA",
-    "RF or anti‑CCP positivity increases specificity"
-   ],
-   "t": [
-    {
-     "a": "RF/anti‑CCP",
-     "b": "Does the patient have autoantibodies? Positive result supports autoimmune etiology and predicts erosive disease"
-    },
-    {
-     "a": "X‑ray of hands/feet",
-     "b": "Is there erosive change? Joint space narrowing and marginal erosions confirm established disease"
-    },
-    {
-     "a": "Ultrasound/Power Doppler",
-     "b": "Is there active synovitis? Detects early inflammation when X‑ray is normal"
-    }
+    "Symmetric swelling of ≥2 small joints for ≥6 weeks distinguishes RA from transient arthritides.",
+    "Positive rheumatoid factor or anti‑CCP antibodies increase diagnostic specificity, especially when titres are high.",
+    "Radiographs showing marginal erosions or juxta‑articular osteopenia support the diagnosis.",
+    "2010 ACR/EULAR criteria assign ≥6/10 points for classification, integrating joint count, serology, acute‑phase reactants, and symptom duration.",
+    "Exclusion of other causes such as infection, gout, or osteoarthritis is essential before confirming RA."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Disease activity is graded by DAS28 or CDAI; radiographic staging (Sharp/van der Heijde) tracks erosions. Functional status uses HAQ.",
+   "p": "Disease activity and structural damage guide treatment intensity and prognosis.",
    "b": [
-    "DAS28>5.1 = high activity",
-    "Sharp score > 100 = severe radiographic damage"
+    "DAS28 score >5.1 indicates high disease activity and need for aggressive therapy.",
+    "Sharp/van der Heijde radiographic score >100 reflects severe erosive disease.",
+    "Functional class I–IV (HAQ score) grades disability, with class IV indicating dependence.",
+    "Extra‑articular manifestations (e.g., nodules, vasculitis) upstage severity and require specialist input.",
+    "Persistent elevation of CRP or ESR despite therapy signals uncontrolled inflammation."
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "RA is multifactorial: genetic predisposition (HLA‑DRB1), smoking, and mucosal citrullination. In low‑resource settings consider co‑existing infections that can trigger or mimic RA.",
+   "p": "RA results from a combination of genetic susceptibility and environmental triggers.",
    "b": [
-    "HLA‑DRB1 shared epitope",
-    "Smoking amplifies citrullination",
-    "TB or hepatitis B can cause reactive arthritis"
+    "HLA‑DRB1 shared epitope alleles confer the strongest genetic risk for RA.",
+    "Cigarette smoking is the most consistent environmental risk, especially in seropositive disease.",
+    "Silica dust exposure, common in mining, increases RA incidence via immune adjuvant effect.",
+    "Periodontitis with Porphyromonas gingivalis may promote citrullination and autoimmunity.",
+    "Female sex and age 30‑60 years are epidemiologic risk factors, though not causal."
    ]
   },
   {
    "h": "How it presents",
-   "p": "Patients report morning stiffness >30 min, symmetrical small‑joint swelling, fatigue, and systemic features (fever, weight loss). Extra‑articular: rheumatoid nodules, lung disease, vasculitis.",
+   "p": "Patients typically notice joint symptoms that progress in a characteristic pattern.",
    "b": [
-    "Symmetric MCP/PIP swelling",
-    "Morning stiffness improves with activity"
+    "Morning stiffness lasting >30 minutes improves with activity, reflecting inflammatory synovitis.",
+    "Symmetric swelling of metacarpophalangeal and proximal interphalangeal joints is classic early finding.",
+    "Rheumatoid nodules may appear on extensor surfaces, indicating systemic disease.",
+    "Fatigue, low‑grade fever, and weight loss are common systemic features.",
+    "Joint deformities such as ulnar deviation or swan‑neck develop after months of untreated disease."
    ]
   },
   {
    "h": "Investigations",
-   "p": "Combine history, exam, serology and imaging to confirm and monitor disease.",
+   "p": "Laboratory and imaging studies confirm diagnosis, assess activity, and detect complications.",
    "b": [
-    "Serology clarifies autoimmune nature",
-    "Imaging tracks damage"
+    "Anti‑CCP antibody positivity predicts aggressive disease and correlates with radiographic progression.",
+    "Rheumatoid factor IgM, when high‑titer, adds diagnostic weight but is less specific than anti‑CCP.",
+    "Plain radiographs of hands and feet reveal erosions, joint space narrowing, and osteopenia.",
+    "Ultrasound or MRI can detect early synovitis and erosions not visible on X‑ray."
    ],
    "t": [
     {
+     "a": "Anti‑CCP test",
+     "b": "Positive result supports RA diagnosis and predicts severe radiographic damage"
+    },
+    {
+     "a": "Rheumatoid factor",
+     "b": "Positive IgM indicates autoantibody presence; high titres increase specificity"
+    },
+    {
      "a": "CRP/ESR",
-     "b": "Is inflammation active? Elevated levels indicate active disease and guide treatment intensity"
+     "b": "Elevated levels reflect systemic inflammation and guide treatment response"
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Any interstitial lung disease or nodules? Detects Caplan syndrome or RA‑ILD"
+     "a": "Hand X‑ray",
+     "b": "Erosions or juxta‑articular osteopenia confirm structural damage"
     },
     {
-     "a": "HIV test (if risk)",
-     "b": "Could infection mimic RA? Positive test prompts alternative diagnosis"
+     "a": "Joint ultrasound",
+     "b": "Synovial hypertrophy with power‑Doppler signal indicates active synovitis"
     }
    ]
   },
   {
    "h": "Red flags and complications",
-   "p": "Rapid joint destruction, pulmonary nodules (Caplan), interstitial lung disease, vasculitis, amyloidosis, infection from immunosuppression.",
+   "p": "Identify life‑threatening features and organ damage that require urgent action. Early recognition prevents irreversible disability.",
    "b": [
-    "New lung symptoms in a miner → Caplan"
+    "Rapidly progressive joint destruction visible on X‑ray signals aggressive disease needing escalation",
+    "Persistent fever, weight loss, or night sweats may indicate infection or lymphoma masquerading as RA",
+    "New onset dyspnea with crackles suggests interstitial lung disease, often associated with rheumatoid nodules",
+    "Elevated creatinine with hematuria points to renal vasculitis, a rare extra‑articular manifestation",
+    "Severe anemia or thrombocytopenia can reflect Felty syndrome or marrow suppression from therapy"
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the autoimmune process, control inflammation, protect joints and monitor complications.",
+   "p": "Goal is to control inflammation, preserve function, and minimize systemic risk using stepwise therapy.",
    "b": [
-    "Start a csDMARD (e.g., methotrexate) as first‑line",
-    "Add a bDMARD if disease remains active",
-    "Avoid long‑term NSAIDs alone due to GI/renal risk"
+    "Start conventional synthetic DMARDs such as methotrexate, unless contraindicated by renal impairment",
+    "Add low‑dose glucocorticoids for bridging while DMARDs reach effect, taper within 3‑6 months",
+    "If disease activity remains high, introduce a biologic DMARD targeting TNF‑α or IL‑6",
+    "Monitor liver enzymes, blood counts, and infection signs every 4‑6 weeks after therapy initiation",
+    "Educate patient on joint protection, exercise, and smoking cessation to improve outcomes"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular DAS28 assessment every 3‑6 months, X‑ray every 1‑2 years, vaccination, smoking cessation, physiotherapy, osteoporosis prophylaxis.",
+   "h": "Follow‑up and prevention",
+   "p": "Regular monitoring detects flares, drug toxicity, and comorbidities, while preventive measures reduce long‑term damage.",
    "b": [
-    "Vaccinate before biologics",
-    "Bone density scan after 6 months of steroids"
+    "Assess disease activity using DAS28 or CDAI at each visit, aiming for remission or low disease activity",
+    "Screen annually for cardiovascular risk factors; treat hypertension, dyslipidaemia, and encourage exercise",
+    "Vaccinate against influenza, pneumococcus, and hepatitis B before immunosuppression, avoiding live vaccines during therapy",
+    "Bone density testing every 2‑3 years; provide calcium, vitamin D, and bisphosphonate if osteoporosis develops",
+    "Review eye symptoms promptly; refer for cataract or uveitis evaluation if visual changes occur"
    ]
   },
   {
    "h": "Often confused with",
-   "p": "Other inflammatory arthritides and mimics.",
+   "p": "Distinguish rheumatoid arthritis from other arthritides that share similar presentations.",
    "b": [
-    "Psoriatic arthritis (asymmetric, skin lesions)",
-    "Septic arthritis (acute, mono‑articular, fever)",
-    "Gout (urate crystals, podagra)"
+    "Psoriatic arthritis shows skin plaques and nail pitting, unlike symmetric small‑joint involvement of RA",
+    "Osteoarthritis presents with joint space narrowing and osteophytes, without systemic inflammation or seropositivity",
+    "Systemic lupus erythematosus can cause non‑erosive arthritis and positive ANA, differing from erosive RA pattern",
+    "Gout attacks are monoarticular, with urate crystals on microscopy, whereas RA is polyarticular and seropositive",
+    "Ankylosing spondylitis primarily affects the spine and sacroiliac joints, not peripheral small joints typical of RA"
    ]
   },
   {
    "h": "Where results can mislead",
-   "p": "Seronegative RA and normal acute‑phase reactants can occur, especially early disease.",
+   "p": "Interpretation pitfalls in serology and imaging may cause diagnostic errors if not contextualised.",
    "b": [
-    "Negative RF/anti‑CCP does not exclude RA",
-    "CRP may be normal in low‑grade inflammation"
+    "Low‑positive rheumatoid factor can occur in chronic infections; confirm with anti‑CCP for higher specificity",
+    "Anti‑CCP may be negative early in disease; repeat testing after several months if suspicion persists",
+    "Radiographic erosions can be absent in early RA; ultrasound may reveal synovitis before X‑ray changes",
+    "Elevated ESR or CRP are nonspecific; correlate with clinical activity rather than rely solely on values",
+    "Joint aspiration showing inflammatory fluid supports RA but also occurs in septic arthritis; always rule out infection"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe joint swelling with fever",
-  "New onset dyspnoea or cough in a miner (possible Caplan)",
-  "Signs of infection while on immunosuppressants"
+  "Sudden severe joint swelling with fever may indicate septic arthritis",
+  "New shortness of breath or cough may indicate lung involvement",
+  "Sudden inability to walk or severe limb pain requires immediate assessment"
  ],
  "faq": [
   {
-   "q": "Why is early treatment important?",
-   "a": "It halts synovial damage, preserves joint function and reduces systemic complications."
+   "q": "Can rheumatoid arthritis affect organs other than joints?",
+   "a": "Yes, it can cause lung disease, eye inflammation (scleritis), and blood vessel inflammation (vasculitis)."
   },
   {
-   "q": "Can RA be seronegative?",
-   "a": "Yes; up to 20 % lack RF/anti‑CCP but meet clinical criteria."
+   "q": "Is rheumatoid arthritis hereditary?",
+   "a": "Genetics increase risk, but environmental triggers like smoking are usually required to develop the disease."
   },
   {
-   "q": "What is Caplan syndrome?",
-   "a": "RA combined with pneumoconiosis nodules in coal/silica workers, seen on chest imaging."
+   "q": "Can diet cure rheumatoid arthritis?",
+   "a": "No diet can cure it, but anti-inflammatory diets may help manage symptoms alongside medication."
   }
  ],
  "exam": [
-  "Explain the 2010 ACR/EULAR classification criteria for RA.",
-  "Interpret a DAS28 score and its therapeutic implications.",
-  "Differentiate RA from psoriatic arthritis based on clinical and radiographic features."
+  "What is the key serological difference between rheumatoid arthritis and other inflammatory arthritides? — Rheumatoid factor and anti-CCP are specific autoantibodies; their presence supports diagnosis, while other conditions may cause non-specific inflammation markers.",
+  "Which joint distribution is most characteristic of rheumatoid arthritis and how does it help distinguish it from osteoarthritis? — Symmetric small joint involvement of hands and wrists; this pattern contrasts with osteoarthritis which typically affects distal interphalangeal joints and is asymmetric.",
+  "Why are biologic agents such as TNF inhibitors avoided in patients with active infection? — They suppress the immune system, potentially worsening latent infections like tuberculosis and increasing risk of severe bacterial infections.",
+  "What does a positive anti-CCP antibody indicate and how does it influence early rheumatoid arthritis management? — It indicates high specificity for rheumatoid arthritis and predicts more erosive disease, guiding early aggressive treatment.",
+  "How does the DAS28 score guide treatment decisions in rheumatoid arthritis? — A score above 5.1 indicates high disease activity and typically warrants initiation or escalation of disease-modifying antirheumatic therapy.",
+  "What is the significance of morning stiffness duration in assessing rheumatoid arthritis severity? — Stiffness lasting more than 30 minutes is a key diagnostic criterion and reflects inflammatory activity.",
+  "Why is early referral to a rheumatology service important in rheumatoid arthritis? — Early intervention prevents irreversible joint damage and improves long-term functional outcomes.",
+  "Describe the role of imaging in confirming rheumatoid arthritis when clinical features are uncertain. — X-rays may show early erosions; ultrasound and MRI can detect synovitis and erosions before they are radiographically apparent.",
+  "What systemic complications can arise from long-standing uncontrolled rheumatoid arthritis? — Includes rheumatoid nodules, Sjogren's syndrome features, interstitial lung disease, and increased cardiovascular risk.",
+  "How does rheumatoid arthritis differ from gout in terms of joint involvement and crystal findings? — Rheumatoid arthritis involves symmetric synovitis without crystals; gout presents with acute monoarthritis and negatively birefringent urate crystals.",
+  "What lifestyle modifications are recommended alongside pharmacotherapy for rheumatoid arthritis patients? — Smoking cessation, regular low-impact exercise, and balanced nutrition to maintain joint function and overall health."
+ ],
+ "mcqs": [
+  {
+   "q": "A 52‑year‑old woman with symmetrical morning stiffness >2h, swollen MCPs, and positive anti‑CCP antibodies. Which imaging finding best confirms early erosive disease?",
+   "o": [
+    "X‑ray of hands showing joint space narrowing",
+    "MRI of wrist showing bone marrow edema",
+    "Ultrasound of knee showing effusion",
+    "CT of spine showing disc degeneration",
+    "Plain film of feet showing osteophytes"
+   ],
+   "a": 1,
+   "e": "MRI detects bone marrow edema before radiographic changes; X‑ray shows later erosions. Ultrasound and CT are less sensitive for early erosions."
+  },
+  {
+   "q": "A patient with rheumatoid arthritis develops progressive dyspnoea. Chest CT reveals upper‑zone nodules. Which occupational exposure is most likely?",
+   "o": [
+    "Silica dust",
+    "Coal dust",
+    "Asbestos fibres",
+    "Beryllium",
+    "Lead"
+   ],
+   "a": 1,
+   "e": "Coal dust causes Caplan syndrome (RA + upper‑zone nodules). Silica and asbestos can cause nodules but are less classic for RA."
+  },
+  {
+   "q": "Which laboratory test is most specific for rheumatoid arthritis and helps differentiate it from other inflammatory arthritides?",
+   "o": [
+    "Erythrocyte sedimentation rate",
+    "C‑reactive protein",
+    "Anti‑cyclic citrullinated peptide",
+    "Rheumatoid factor",
+    "Antinuclear antibody"
+   ],
+   "a": 2,
+   "e": "Anti‑CCP is highly specific for RA. RF is less specific; ESR, CRP, and ANA are non‑specific."
+  },
+  {
+   "q": "A 45‑year‑old man with RA has a DAS28 score of 5.6. What is the recommended treatment step according to current guidelines?",
+   "o": [
+    "Add low‑dose prednisone",
+    "Switch to hydroxychloroquine",
+    "Add a biologic DMARD",
+    "Increase NSAID dose",
+    "Discontinue all disease‑modifying drugs"
+   ],
+   "a": 2,
+   "e": "DAS28>5.1 indicates high disease activity; guidelines recommend adding a biologic DMARD. Prednisone is short‑term; hydroxychloroquine is inadequate alone."
+  },
+  {
+   "q": "Which radiographic pattern is most characteristic of rheumatoid arthritis in the hands?",
+   "o": [
+    "Sharp corner deformity",
+    "Ulnar deviation of fingers",
+    "Carpal tunnel syndrome",
+    "De Quervain’s tenosynovitis",
+    "Bony ankylosis"
+   ],
+   "a": 1,
+   "e": "Ulnar deviation results from asymmetric joint destruction. Sharp corners are seen in psoriatic arthritis; other options are not specific."
+  },
+  {
+   "q": "A patient with RA develops a new, painless, firm mass over the sternum. Which diagnosis is most likely?",
+   "o": [
+    "Osteosarcoma",
+    "Rheumatoid nodulosis",
+    "Metastatic carcinoma",
+    "Lymphoma",
+    "Ewing sarcoma"
+   ],
+   "a": 1,
+   "e": "Rheumatoid nodulosis presents as firm, painless subcutaneous nodules, often over the sternum. Other malignancies are less common and usually painful."
+  },
+  {
+   "q": "A 45‑year‑old woman with newly diagnosed rheumatoid arthritis presents with morning stiffness >2 hours, symmetric swelling of MCP and PIP joints, and positive anti‑CCP. Which initial disease‑modifying therapy is recommended according to current guidelines?",
+   "o": [
+    "Methotrexate monotherapy",
+    "Sulfasalazine monotherapy",
+    "Hydroxychloroquine monotherapy",
+    "Leflunomide monotherapy",
+    "Prednisone alone"
+   ],
+   "a": 0,
+   "e": "Methotrexate is first‑line DMARD for RA with active disease; it improves symptoms and prevents radiographic progression. Sulfasalazine and hydroxychloroquine are used in combination or milder disease. Leflunomide is an alternative when methotrexate is contraindicated. Prednisone alone does not modify disease course."
+  },
+  {
+   "q": "A 62‑year‑old man with longstanding rheumatoid arthritis develops progressive dyspnoea and dry cough. HRCT shows peripheral, subpleural reticulation with honey‑comb change. Which pattern best describes his lung disease?",
+   "o": [
+    "Nonspecific interstitial pneumonia (NSIP)",
+    "Usual interstitial pneumonia (UIP)",
+    "Organising pneumonia",
+    "Diffuse alveolar damage",
+    "Bronchiolitis obliterans"
+   ],
+   "a": 1,
+   "e": "RA‑associated interstitial lung disease most commonly shows a UIP pattern, characterised by subpleural honey‑comb fibrosis. NSIP is more typical of systemic sclerosis. Organising pneumonia presents with consolidations. Diffuse alveolar damage is acute. Bronchiolitis obliterans is not a usual RA manifestation."
+  },
+  {
+   "q": "A 28‑year‑old pregnant woman (20 weeks) with rheumatoid arthritis requires escalation of therapy due to high disease activity. Which medication is safest to add?",
+   "o": [
+    "Methotrexate",
+    "Leflunomide",
+    "Azathioprine",
+    "Cyclophosphamide",
+    "Mycophenolate mofetil"
+   ],
+   "a": 2,
+   "e": "Azathioprine is category D but has extensive safety data in pregnancy and is considered acceptable when needed. Methotrexate, leflunomide, cyclophosphamide and mycophenolate are teratogenic and contraindicated."
+  },
+  {
+   "q": "A 55‑year‑old man with rheumatoid arthritis on methotrexate presents with new‑onset fever, cough, and diffuse bilateral infiltrates. Which complication should be suspected first?",
+   "o": [
+    "Methotrexate‑induced pulmonary toxicity",
+    "Rheumatoid nodulosis",
+    "Serum sickness‑like reaction",
+    "Drug‑induced lupus",
+    "Pulmonary embolism"
+   ],
+   "a": 0,
+   "e": "Methotrexate can cause an acute, non‑infectious pneumonitis presenting with fever, cough and infiltrates; it is a diagnosis of exclusion. Rheumatoid nodulosis is cutaneous. Serum sickness‑like reaction presents with rash and arthralgia. Drug‑induced lupus has serositis and rash. Pulmonary embolism would show focal infiltrates or perfusion defects."
+  },
+  {
+   "q": "A 70‑year‑old woman with rheumatoid arthritis and osteoporosis is started on a biologic agent. Which drug carries the lowest risk of worsening bone loss?",
+   "o": [
+    "Rituximab",
+    "Abatacept",
+    "Infliximab",
+    "Adalimumab",
+    "Tofacitinib"
+   ],
+   "a": 1,
+   "e": "Abatacept, a selective T‑cell co‑stimulation blocker, does not increase bone resorption and is neutral regarding osteoporosis. TNF inhibitors (infliximab, adalimumab) can modestly increase bone loss. Rituximab and tofacitinib have limited data but are not considered safest for bone health."
+  },
+  {
+   "q": "A 38‑year‑old coal miner with rheumatoid arthritis develops multiple firm, round lung nodules on chest X‑ray. Which syndrome does this presentation represent?",
+   "o": [
+    "Caplan syndrome",
+    "Silicosis‑associated RA",
+    "Rheumatoid lung fibrosis",
+    "Pneumoconiosis‑related vasculitis",
+    "Bronchiectasis secondary to RA"
+   ],
+   "a": 0,
+   "e": "Caplan syndrome is the combination of rheumatoid arthritis and multiple pulmonary nodules in workers exposed to coal dust, silica or asbestos. Silicosis‑associated RA lacks discrete nodules. Rheumatoid lung fibrosis shows reticular patterns, not nodules. Vasculitis and bronchiectasis are unrelated to nodular lesions."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the immunopathogenesis of rheumatoid arthritis, focusing on the role of citrullinated proteins and autoantibodies.",
+   "marks": 5,
+   "answer": "Rheumatoid arthritis is driven by loss of tolerance to citrullinated peptides generated by peptidyl‑arginine deiminase enzymes in inflamed synovium. Anti‑citrullinated protein antibodies (ACPAs) bind these epitopes, forming immune complexes that activate complement and Fcγ receptors on macrophages and neutrophils. This triggers cytokine release (TNF‑α, IL‑6, IL‑1) and fibroblast‑like synoviocyte proliferation, leading to pannus formation and joint erosion."
+  },
+  {
+   "q": "List the 2010 ACR/EULAR classification criteria for rheumatoid arthritis and state the minimum score required for classification.",
+   "marks": 5,
+   "answer": "The criteria include joint involvement (0‑5 points), serology (RF/anti‑CCP negative 0, low‑positive 2, high‑positive 3), acute‑phase reactants (CRP/ESR normal 0, abnormal 1), and symptom duration (<6 weeks 0, ≥6 weeks 1). A total of 6 or more points classifies rheumatoid arthritis."
+  },
+  {
+   "q": "Describe three key clinical features that differentiate rheumatoid arthritis from osteoarthritis in a low‑resource setting.",
+   "marks": 5,
+   "answer": "Symmetrical small‑joint polyarthritis, especially metacarpophalangeal and proximal interphalangeal joints; morning stiffness lasting >30 minutes; presence of rheumatoid nodules or ulnar deviation. Osteoarthritis shows asymmetrical large‑joint involvement, stiffness <30 minutes, and Heberden nodes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the impact of occupational silica exposure on the development and progression of rheumatoid arthritis, and how this influences clinical management in low‑resource hospitals.",
+   "marks": 20,
+   "answer": "Silica particles act as an adjuvant, promoting protein citrullination and breaking immune tolerance, which increases the risk of seropositive rheumatoid arthritis. Epidemiologic studies show higher prevalence of RA among workers with silicosis, and silica exposure accelerates joint damage and pulmonary complications. In low‑resource settings, clinicians should obtain a detailed occupational history and consider chest radiography to detect silicosis. Management includes standard DMARD therapy, but clinicians must monitor pulmonary function closely, avoiding drugs with pulmonary toxicity such as leflunomide. Early referral for physiotherapy and smoking cessation is essential, as smoking synergises with silica to worsen outcomes. When biologic agents are needed, cost‑effective options like biosimilar TNF inhibitors may be prioritized, with vigilance for infections due to compromised lung defenses."
+  },
+  {
+   "q": "Explain how to assess disease activity in rheumatoid arthritis using the DAS28 score, and describe how the result guides treatment decisions in a resource‑limited environment.",
+   "marks": 20,
+   "answer": "DAS28 combines tender joint count (28 joints), swollen joint count (28 joints), patient global assessment (0‑100 mm VAS), and either ESR or CRP. The formula yields a score: ≤2.6 indicates remission, >2.6‑3.2 low activity, >3.2‑5.1 moderate activity, >5.1 high activity. In low‑resource hospitals, DAS28 is calculated manually or with simple calculators. A score >5.1 prompts escalation to combination DMARD therapy or addition of a low‑dose glucocorticoid. Moderate activity (3.2‑5.1) may be managed with methotrexate monotherapy and close monitoring. Low activity or remission supports continuation of current regimen and tapering of steroids. Regular DAS28 assessment every 3 months ensures timely treatment adjustment, optimising outcomes while conserving limited drug supplies."
+  }
  ],
  "related": [
-  "Psoriatic arthritis",
-  "Ankylosing spondylitis",
+  "Osteoarthritis",
+  "Gout",
   "Systemic lupus erythematosus",
-  "Caplan syndrome",
-  "Rheumatoid lung disease",
-  "Methotrexate toxicity"
+  "Ankylosing spondylitis",
+  "Psoriatic arthritis",
+  "Vasculitis",
+  "Interstitial lung disease",
+  "Sjögren's syndrome"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic joint exam reveal the pattern, severity and extra‑articular features of rheumatoid arthritis and guide further testing.",
-    "b": [
-     "Onset: gradual weeks‑months versus acute trauma; ask for first joint involved.",
-     "Morning stiffness duration – >30 min suggests inflammatory arthritis.",
-     "Symmetry: involvement of both hands, wrists, feet; note any asymmetry.",
-     "Number of joints: small joints (MCP/PIP) vs large joints; count swollen/tender joints.",
-     "Systemic symptoms: fatigue, fever, weight loss, sicca symptoms, nodules, pleurisy, vasculitis.",
-     "Medication history: NSAIDs, DMARDs, biologics, steroids, herbal remedies; adherence and side‑effects.",
-     "Risk factors: smoking, family history, occupational exposures, infections (TB, hepatitis)."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for swelling, erythema, deformities (swan‑neck, boutonnière, ulnar deviation); a positive finding confirms visible inflammation but cannot quantify depth."
-     },
-     {
-      "a": "Palpation of joints",
-      "b": "Assess tenderness, warmth, effusion; tenderness >2 kg pressure indicates active synovitis; cannot differentiate rheumatoid from septic effusion."
-     },
-     {
-      "a": "Range of motion (active & passive)",
-      "b": "Limited motion with pain suggests joint inflammation; full passive ROM with pain points to tendon involvement; ROM does not grade radiographic damage."
-     },
-     {
-      "a": "Grip strength (dynamometer)",
-      "b": "Reduced grip correlates with disease activity; does not replace DAS28."
-     },
-     {
-      "a": "Shirley’s test (ulnar deviation)",
-      "b": "Ask patient to extend fingers; ulnar deviation >10° indicates chronic RA deformity; cannot assess early disease."
-     },
-     {
-      "a": "MCP squeeze test",
-      "b": "Squeeze MCP joints; pain indicates synovitis; negative test does not rule out early disease."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and imaging studies answer specific diagnostic, prognostic and monitoring questions; alternatives are provided for low‑resource settings.",
-    "b": [
-     "RF and anti‑CCP: detect autoantibodies; anti‑CCP >20 U/mL highly specific for RA; negative does not exclude disease.",
-     "Complete blood count: anemia of chronic disease common; leukopenia may signal drug toxicity.",
-     "Serum creatinine & LFTs: baseline before DMARDs; elevated values may limit drug choice.",
-     "Radiographs of hands/feet: look for periarticular osteopenia, joint space narrowing, erosions; Sharp/van der Heijde score >100 denotes severe damage.",
-     "Ultrasound: detects synovial hypertrophy and power‑Doppler flow; useful when X‑ray normal; if unavailable, rely on clinical exam.",
-     "MRI (if available): visualises early bone marrow edema; not required for routine care.",
-     "Chest X‑ray: screen for rheumatoid nodules, interstitial lung disease, pleural effusion; if unavailable, focus on respiratory symptoms."
-    ],
-    "t": [
-     {
-      "a": "RF (rheumatoid factor)",
-      "b": "Screening test; positive in ~70 % of established RA; low specificity—positive in infections, hepatitis, older age."
-     },
-     {
-      "a": "Anti‑CCP antibody",
-      "b": "Diagnostic test; >20 U/mL gives >90 % specificity; high titres predict erosive disease."
-     },
-     {
-      "a": "ESR",
-      "b": "Inflammatory marker; >30 mm/h suggests active disease; normal ESR does not rule out early RA."
-     },
-     {
-      "a": "Sharp/van der Heijde score",
-      "b": "Radiographic severity index; score >100 correlates with severe erosive disease; repeat every 1‑2 years."
-     },
-     {
-      "a": "Power‑Doppler ultrasound",
-      "b": "Detects active synovitis; grade 0‑3 flow; grade ≥2 predicts flare; if ultrasound unavailable, use clinical DAS28."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Identifies interstitial lung disease, pleural effusion, rheumatoid nodules; normal film does not exclude early ILD."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification relies on the 2010 ACR/EULAR criteria; staging uses radiographic scores and disease‑activity indices.",
-    "b": [
-     "Score ≥6/10 points from joint involvement, serology, acute‑phase reactants and symptom duration confirms RA.",
-     "Joint involvement: 1 large joint =0, 2–10 small joints =1, >10 small joints (≥1 large) =2.",
-     "Serology: negative RF & anti‑CCP =0; low‑positive RF or anti‑CCP =2; high‑positive RF or anti‑CCP =3.",
-     "Acute‑phase reactants: normal CRP/ESR =0; abnormal CRP/ESR =1.",
-     "Symptom duration: <6 weeks =0; ≥6 weeks =1.",
-     "Staging (radiographic): Stage 0 – normal; Stage I – soft‑tissue swelling; Stage II – early erosions; Stage III – extensive erosions, joint space loss; Stage IV – deformity, ankylosis.",
-     "Severity (activity): DAS28 ≤3.2 = low; 3.2–5.1 = moderate; >5.1 = high; CDAI ≤10 = low, 10–22 = moderate, >22 = high."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic rheumatoid arthritis; key discriminators are listed to avoid misdiagnosis.",
-    "t": [
-     {
-      "a": "Psoriatic arthritis",
-      "b": "Asymmetric oligo‑ or polyarthritis, dactylitis, nail pitting, scalp psoriasis; radiographs show pencil‑in‑cup erosions, not uniform MCP involvement."
-     },
-     {
-      "a": "Systemic lupus erythematosus",
-      "b": "Positive ANA, anti‑dsDNA, malar rash, renal involvement; arthritis is non‑erosive, often migratory, with low RF."
-     },
-     {
-      "a": "Reactive arthritis (post‑infective)",
-      "b": "History of GI or genitourinary infection, asymmetric lower‑limb predominance, sacroiliitis; HLA‑B27 positive, no erosions on early X‑ray."
-     },
-     {
-      "a": "Osteoarthritis",
-      "b": "Joint pain worsens with use, minimal morning stiffness, Heberden’s nodes, joint space narrowing without erosions; radiographs show osteophytes."
-     },
-     {
-      "a": "Infectious (septic) arthritis",
-      "b": "Acute mono‑articular pain, fever, high leukocyte count in synovial fluid (>50 000 cells/µL), positive Gram stain; requires urgent drainage."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A pragmatic ladder for low‑resource settings that starts with rapid symptom control, moves to disease‑modifying therapy, and escalates based on disease activity, organ involvement and treatment safety.",
-    "b": [
-     "1. Confirm diagnosis, assess disease activity (DAS28, CDAI) and screen for infections (TB, hepatitis B/C, HIV).",
-     "2. Begin non‑pharmacologic measures: patient education, joint protection, physiotherapy, smoking cessation, vaccination before immunosuppression.",
-     "3. First‑line csDMARD: methotrexate (unless contraindicated). If contraindicated, use leflunomide or sulfasalazine.",
-     "4. Add short‑course NSAID or low‑dose glucocorticoid for flare control while DMARD takes effect; taper steroids within 6‑12 weeks.",
-     "5. If DAS28 >5.1 after 3‑6 months of optimal csDMARD, add a bDMARD (TNF‑α inhibitor) or a targeted synthetic DMARD (JAK inhibitor) if biologics unavailable.",
-     "6. Monitor labs (CBC, LFT, renal) every 3‑6 months; repeat DAS28; obtain X‑ray of hands/feet every 1‑2 years.",
-     "7. Escalate to combination csDMARDs or switch biologic class if inadequate response or adverse event; refer to rheumatology centre for refractory disease or extra‑articular complications."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects of the main agents and practical steps to mitigate them, especially where laboratory monitoring is limited.",
-    "b": [
-     "Leflunomide – hepatotoxicity, hypertension, alopecia; perform baseline LFT, avoid in pregnancy, use cholestyramine washout if discontinuation needed.",
-     "Sulfasalazine – rash, neutropenia, hepatotoxicity; check CBC and LFT, discontinue if neutrophils <1.0 ×10⁹/L or ALT >3 × ULN.",
-     "TNF‑α inhibitors – reactivation of latent TB, serious infection, demyelinating disease; screen for TB and hepatitis B, hold drug during active infection, avoid in uncontrolled demyelination.",
-     "JAK inhibitors – venous thromboembolism, herpes zoster, lipid rise; screen for VTE risk, vaccinate against shingles, monitor lipids, avoid in active malignancy.",
-     "Glucocorticoids – hyperglycaemia, osteoporosis, infection; give calcium/vitamin D, consider bisphosphonate if >3 months, taper promptly, monitor glucose."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise organ‑specific complications that demand rapid therapeutic intensification or specialist referral.",
-    "b": [
-     "Rapidly progressive erosive disease (Sharp score rise >5 points/yr) → add or switch to a bDMARD.",
-     "New interstitial lung disease or worsening dyspnoea with HRCT fibrosis → stop methotrexate, start cyclophosphamide or mycophenolate, refer to pulmonology.",
-     "Renal amyloidosis (proteinuria >1 g/day, low serum albumin) → intensify DMARDs, consider biologic, involve nephrology.",
-     "Severe anaemia of chronic disease with ferritin >300 µg/L and low iron → treat active inflammation, evaluate for occult infection.",
-     "Vasculitic skin ulcer or neuropathy → add high‑dose steroids and consider cyclophosphamide; urgent rheumatology input.",
-     "Persistent pleural effusion with glucose <30 mg/dL → rule out infection, consider DMARD escalation, chest physiotherapy."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions and exposures that alter presentation, laboratory interpretation, or therapeutic choices in rheumatoid arthritis.",
-    "b": [
-     "HIV – serology may be false‑negative for RF/anti‑CCP; CD4 <200 cells/µL raises infection risk, prefer csDMARDs, avoid TNF‑α blockers until immune reconstitution.",
-     "Active TB – can mimic systemic symptoms; screen with GeneXpert; defer biologics until completion of anti‑TB therapy.",
-     "Malnutrition – low albumin skews acute‑phase reactants; supplement protein, use weight‑based dosing for methotrexate, monitor for cytopenias.",
-     "Pregnancy – methotrexate and leflunomide are teratogenic; switch to sulfasalazine or hydroxychloroquine, avoid biologics unless benefits outweigh risks.",
-     "Diabetes – glucocorticoids worsen glycaemia; use lowest effective dose, monitor glucose, consider early DMARD escalation to limit steroid exposure.",
-     "Herbal remedies (e.g., St. John’s wort) – induce CYP enzymes, lower biologic levels; obtain full medication history, counsel cessation.",
-     "Alcohol – potentiates methotrexate hepatotoxicity; limit intake, monitor LFT more frequently.",
-     "Renal failure – methotrexate contraindicated if eGFR <30 mL/min; use leflunomide or low‑dose sulfasalazine, adjust NSAID dosing."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches for populations with distinct physiological or socioeconomic considerations.",
-    "b": [
-     "Children (juvenile idiopathic arthritis) – use methotrexate as first csDMARD, avoid leflunomide, consider etanercept; monitor growth, vaccinate before biologics.",
-     "Pregnant women – continue sulfasalazine or hydroxychloroquine, stop methotrexate ≥3 months before conception, use certolizumab if biologic needed (minimal placental transfer).",
-     "Elderly – higher infection and renal risk; start methotrexate at low dose, prefer short‑course steroids, avoid JAK inhibitors if VTE risk high.",
-     "People with HIV – prioritize csDMARDs, defer TNF‑α blockers until CD4 >350 cells/µL and viral load suppressed; prophylaxis for opportunistic infections.",
-     "Low‑resource settings – use methotrexate plus affordable NSAID, rely on clinical DAS28 without ESR if unavailable, obtain X‑ray only when progression suspected, use generic biosimilar TNF inhibitors when needed."
-    ],
-    "t": [
-     {
-      "a": "Exam question example",
-      "b": "Describe how you would modify methotrexate therapy in a patient with eGFR 25 mL/min."
-     },
-     {
-      "a": "Bedside test",
-      "b": "Perform the ‘squeeze test’ on MCP joints to detect synovitis; tenderness on compression indicates active inflammation."
-     },
-     {
-      "a": "Complication",
-      "b": "Identify the next step when a patient on infliximab develops new pulmonary infiltrates and cough."
-     },
-     {
-      "a": "Confounding factor",
-      "b": "Explain why a positive RF in a patient with chronic hepatitis B does not confirm RA."
-     },
-     {
-      "a": "Management",
-      "b": "Outline the monitoring schedule for a patient started on leflunomide in a clinic without routine LFT capability."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "2010 ACR/EULAR RA classification requires ≥6/10 points; joint involvement, serology, acute-phase reactants, symptom duration",
-   "DAS28 >5.1 = high disease activity; 3.2‑5.1 = moderate; ≤3.2 = low/remission",
-   "Sharp/van der Heijde score >100 indicates severe radiographic damage",
-   "Anti‑CCP specificity >95% for RA; RF sensitivity ~70%",
-   "Methotrexate is first‑line csDMARD unless contraindicated",
-   "Biologic TNF‑inhibitors added if DAS28 remains >3.2 after 3‑6 months of csDMARD",
-   "Smoking increases risk 2‑fold; cessation improves treatment response",
-   "Screen for latent TB and hepatitis B before initiating biologics"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What are the four domains of the 2010 ACR/EULAR classification criteria and their point allocations?",
-    "a": "Joint involvement (0‑5), serology (0‑3), acute‑phase reactants (0‑1), symptom duration (0‑1). ≥6 points classifies RA.",
-    "hot": true
-   },
-   {
-    "q": "Interpret a DAS28 score of 5.6 in a patient on methotrexate for 4 months.",
-    "a": "Score >5.1 indicates high disease activity; consider adding a biologic or switching csDMARD.",
-    "hot": true
-   },
-   {
-    "q": "Why is long‑term NSAID monotherapy discouraged in RA?",
-    "a": "NSAIDs relieve pain but do not prevent joint damage and increase GI/renal risk, especially in low‑resource settings without protective agents.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate rheumatoid from psoriatic arthritis on hand X‑ray?",
-    "a": "RA shows symmetric marginal erosions and joint space narrowing; PsA shows asymmetric ‘pencil‑in‑cup’ deformities and periostitis.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test helps assess functional hand impairment in RA?",
-    "a": "The grip strength test using a dynamometer; reduced strength correlates with disease activity and joint damage.",
-    "hot": true
-   },
-   {
-    "q": "A patient on methotrexate develops mouth ulcers. Which cellular deficiency is responsible?",
-    "a": "Folate deficiency due to impaired DNA synthesis in rapidly dividing mucosal cells.",
-    "past": true
-   },
-   {
-    "q": "Renal biopsy shows apple‑green birefringence with Congo red stain. What pathology does this confirm?",
-    "a": "Amyloid deposition (AA amyloidosis) secondary to chronic inflammation.",
-    "past": true
-   },
-   {
-    "q": "What is the classic pleural fluid finding in rheumatoid pleuritis?",
-    "a": "Low glucose (<30 mg/dL) with high LDH and neutrophil predominance.",
-    "past": true
-   },
-   {
-    "q": "Explain the mechanism by which NSAIDs and low‑dose aspirin cause a gastric ulcer on the lesser curvature.",
-    "a": "Inhibition of COX‑1 reduces prostaglandin‑mediated mucosal protection, leading to acid‑related erosion, especially on the lesser curvature where blood supply is less robust.",
-    "past": true
-   },
-   {
-    "q": "Which syndrome links neutropenia, splenomegaly and rheumatoid arthritis?",
-    "a": "Felty’s syndrome.",
-    "past": true
-   },
-   {
-    "q": "Identify the interstitial lung disease pattern seen in RA with uniform fibrosis and no honeycombing.",
-    "a": "Usual interstitial pneumonia (UIP) pattern is typical; however RA often shows nonspecific interstitial pneumonia (NSIP) with uniform fibrosis.",
-    "past": true
-   },
-   {
-    "q": "List the three major hand deformities in established RA and their pathophysiology.",
-    "a": "Ulnar deviation (synovitis of MCP), boutonnière (central slip rupture of extensor tendon), swan‑neck (hyperextension of PIP with flexed DIP due to extensor mechanism imbalance)."
-   },
-   {
-    "q": "What are the key extra‑articular vascular manifestations of RA?",
-    "a": "Rheumatoid nodules, vasculitis of small/medium vessels, increased atherosclerotic risk leading to myocardial infarction and stroke."
-   },
-   {
-    "q": "How should you monitor disease activity in a low‑resource setting where DAS28 labs are unavailable?",
-    "a": "Use the Clinical Disease Activity Index (CDAI) which relies on tender/swollen joint counts and patient/physician global assessments."
-   },
-   {
-    "q": "What is the recommended vaccination strategy before starting a biologic DMARD?",
-    "a": "Administer inactivated vaccines (influenza, pneumococcal, hepatitis B) at least 2 weeks prior; avoid live vaccines while on biologics."
-   },
-   {
-    "q": "In a pregnant woman with RA, which DMARD is safest to continue?",
-    "a": "Hydroxychloroquine; methotrexate is teratogenic and must be stopped preconception."
-   },
-   {
-    "q": "How does HIV infection modify the presentation of RA?",
-    "a": "Joint symptoms may be less erosive; serology can be negative; higher infection risk when using biologics necessitates careful screening."
-   },
-   {
-    "q": "What is the first step if a patient on methotrexate presents with elevated liver enzymes?",
-    "a": "Check for other hepatotoxins, counsel alcohol abstinence, repeat LFTs in 4‑6 weeks; consider dose reduction or alternative DMARD if persistent."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 48‑year‑old woman with RA on methotrexate develops painful oral ulcers. Which supplement would most likely prevent this side effect?",
-    "o": [
-     "Vitamin B12",
-     "Folic acid",
-     "Calcium carbonate",
-     "Vitamin D"
-    ],
-    "a": 1,
-    "e": "Folic acid replenishes folate stores depleted by methotrexate, reducing mucosal toxicity.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is the most specific serologic test for early RA?",
-    "o": [
-     "Rheumatoid factor",
-     "ANA",
-     "Anti‑CCP antibodies",
-     "ESR"
-    ],
-    "a": 2,
-    "e": "Anti‑CCP antibodies have >95% specificity for RA, especially early disease."
-   },
-   {
-    "q": "A patient with longstanding RA presents with a painless, firm nodule over the olecranon. This finding indicates:",
-    "o": [
-     "Felty’s syndrome",
-     "Caplan syndrome",
-     "Extra‑articular vasculitis",
-     "Rheumatoid nodulosis"
-    ],
-    "a": 3,
-    "e": "Rheumatoid nodules are common extra‑articular manifestations; olecranon location is classic."
-   },
-   {
-    "q": "Which radiographic feature best distinguishes RA from osteoarthritis?",
-    "o": [
-     "Joint space narrowing",
-     "Osteophyte formation",
-     "Marginal erosions",
-     "Subchondral sclerosis"
-    ],
-    "a": 2,
-    "e": "Marginal erosions at the joint periphery are characteristic of RA, not OA."
-   },
-   {
-    "q": "In a low‑resource clinic without access to anti‑CCP testing, which combination of clinical features most strongly suggests RA?",
-    "o": [
-     "Polyarthritis with skin rash",
-     "Asymmetric large‑joint pain, nocturnal pain, normal ESR",
-     "Monoarthritis, rapid onset, high CRP",
-     "Symmetric small‑joint swelling, morning stiffness >30 min, elevated ESR"
-    ],
-    "a": 3,
-    "e": "Symmetric small‑joint involvement with prolonged morning stiffness and raised acute‑phase reactants is typical of RA."
-   },
-   {
-    "q": "A 62‑year‑old man with RA has a pleural effusion with glucose 22 mg/dL. Which statement is true?",
-    "o": [
-     "It is most likely malignant",
-     "It indicates rheumatoid pleuritis",
-     "It requires immediate thoracentesis for infection control",
-     "It is caused by heart failure"
-    ],
-    "a": 1,
-    "e": "Low glucose pleural fluid is classic for rheumatoid pleuritis due to high metabolic activity of inflammatory cells.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "60‑year‑old man with 10‑year RA, on long‑term NSAIDs and low‑dose aspirin, presents with epigastric pain, melena, and a tender ulcer on the lesser curvature on endoscopy.",
-    "qs": [
-     {
-      "q": "What is the primary pathogenic mechanism of his ulcer?",
-      "a": "COX‑1 inhibition reduces protective prostaglandins, impairing mucosal defense."
-     },
-     {
-      "q": "Which medication should be stopped or replaced?",
-      "a": "Discontinue diclofenac; replace NSAID with selective COX‑2 inhibitor if needed, add proton‑pump inhibitor."
-     },
-     {
-      "q": "What preventive strategy is recommended for RA patients requiring chronic NSAIDs?",
-      "a": "Concurrent use of a proton‑pump inhibitor or misoprostol and testing for H. pylori eradication."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Relying solely on RF positivity without considering anti‑CCP or clinical picture",
-   "Using DAS28 without ESR/CRP when labs are unavailable; CDAI is preferred",
-   "Continuing high‑dose NSAIDs without gastro‑protection in ulcer‑prone patients",
-   "Starting biologics without screening for latent TB or hepatitis B",
-   "Confusing rheumatoid nodules with infectious abscesses; assess for infection first",
-   "Neglecting vaccination before biologic therapy, leading to preventable infections"
-  ],
-  "exam": [
-   "What are the four domains of the 2010 ACR/EULAR classification criteria and their point allocations? — Joint involvement (0‑5), serology (0‑3), acute‑phase reactants (0‑1), symptom duration (0‑1). ≥6 points classifies RA.",
-   "Interpret a DAS28 score of 5.6 in a patient on methotrexate for 4 months. — Score >5.1 indicates high disease activity; consider adding a biologic or switching csDMARD.",
-   "Why is long‑term NSAID monotherapy discouraged in RA? — NSAIDs relieve pain but do not prevent joint damage and increase GI/renal risk, especially in low‑resource settings without protective agents.",
-   "How do you differentiate rheumatoid from psoriatic arthritis on hand X‑ray? — RA shows symmetric marginal erosions and joint space narrowing; PsA shows asymmetric ‘pencil‑in‑cup’ deformities and periostitis.",
-   "What bedside test helps assess functional hand impairment in RA? — The grip strength test using a dynamometer; reduced strength correlates with disease activity and joint damage.",
-   "A patient on methotrexate develops mouth ulcers. Which cellular deficiency is responsible? — Folate deficiency due to impaired DNA synthesis in rapidly dividing mucosal cells.",
-   "Renal biopsy shows apple‑green birefringence with Congo red stain. What pathology does this confirm? — Amyloid deposition (AA amyloidosis) secondary to chronic inflammation.",
-   "What is the classic pleural fluid finding in rheumatoid pleuritis? — Low glucose (<30 mg/dL) with high LDH and neutrophil predominance.",
-   "Explain the mechanism by which NSAIDs and low‑dose aspirin cause a gastric ulcer on the lesser curvature. — Inhibition of COX‑1 reduces prostaglandin‑mediated mucosal protection, leading to acid‑related erosion, especially on the lesser curvature where blood supply is less robust.",
-   "Which syndrome links neutropenia, splenomegaly and rheumatoid arthritis? — Felty’s syndrome.",
-   "Identify the interstitial lung disease pattern seen in RA with uniform fibrosis and no honeycombing. — Usual interstitial pneumonia (UIP) pattern is typical; however RA often shows nonspecific interstitial pneumonia (NSIP) with uniform fibrosis.",
-   "List the three major hand deformities in established RA and their pathophysiology. — Ulnar deviation (synovitis of MCP), boutonnière (central slip rupture of extensor tendon), swan‑neck (hyperextension of PIP with flexed DIP due to extensor mechanism imbalance).",
-   "What are the key extra‑articular vascular manifestations of RA? — Rheumatoid nodules, vasculitis of small/medium vessels, increased atherosclerotic risk leading to myocardial infarction and stroke.",
-   "How should you monitor disease activity in a low‑resource setting where DAS28 labs are unavailable? — Use the Clinical Disease Activity Index (CDAI) which relies on tender/swollen joint counts and patient/physician global assessments."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-03",
-  "checked": "2026-11-03"
- }
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }
