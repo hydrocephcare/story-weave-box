@@ -1,7 +1,7 @@
 name: Health news desk
 on:
   schedule:
-    # Every two hours, up to four reports a run and 24 a day. The goal is at least 12 a day; behind it, smaller stories are taken as well.
+    # Every two hours, up to four reports a run and 24 a day. The goal is 18 a day; behind it, smaller stories are taken as well.
     - cron: "20 */2 * * *"
     # One study or career guide every morning, until the list in guides.json is used up.
     - cron: "50 5 * * *"
