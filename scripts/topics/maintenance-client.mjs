@@ -20,7 +20,7 @@ export async function maintenanceRequest(task, fields = {}) {
   const timeout = task === "generate-publish" ? 110000
     : task === "deep-topic" || task === "deep-static" ? 260000
     : task === "year-unit-note" || task === "check-note" || task === "zone-write" ? 105000
-    : task === "news-draft" || task === "news-check" ? 90000
+    : task === "news-draft" || task === "news-grow" || task === "news-check" ? 90000
     : task === "note-mcqs" || task === "note-flashcards" ? 108000
     : 58000;
   const retryable = new Set([408, 425, 500, 502, 503, 504]);
