@@ -1,32 +1,17 @@
 import { describe, expect, it } from "vitest";
-import { buildPartPrompts, mergeParts, parseJsonReply } from "../../supabase/functions/_shared/topicParts.js";
+import { examLine, withoutDoses } from "../../supabase/functions/_shared/topicAi.js";
 
-const part1 = { medical: true, summary: "Acute leukaemia is a fast-growing cancer of the blood-forming cells in the bone marrow that needs urgent care.", aka: ["AML", "ALL"], sections: [{ h: "Definition", p: "Cancer of blasts." }, { h: "Presentation", b: ["Anaemia, bleeding and infections"] }] };
-const part3 = { medical: true, sections: [{ h: "Management", p: "Treat the cause first.", b: ["Chemotherapy in a specialist unit"] }] };
-const part2 = { medical: true, whenToSeekHelp: ["Fever with very low white cells"], faq: [{ q: "Is it curable in children?", a: "Many children are cured with treatment." }], exam: ["How do you tell AML from ALL?"], related: ["Chronic leukaemia"], sections: [{ h: "Often confused with", b: ["Leukaemoid reaction in severe infection"] }] };
-
-describe("topic page parts (Ompath AI route)", () => {
-  it("asks for three parts for a condition and two for anatomy", () => {
-    expect(buildPartPrompts({ name: "Acute leukaemia", category: "Pathology" })).toHaveLength(3);
-    expect(buildPartPrompts({ name: "Humerus", category: "Anatomy" })).toHaveLength(2);
+describe("page parts are repaired instead of thrown away", () => {
+  it("drops only the sentence that states a dose", () => {
+    expect(withoutDoses("Give intravenous artesunate first. The dose is 2.4 mg/kg at 0, 12 and 24 hours. Switch to oral treatment once the patient can swallow.", 500))
+      .toBe("Give intravenous artesunate first. Switch to oral treatment once the patient can swallow.");
+    expect(withoutDoses("Give 500 mg twice daily.", 500)).toBe("");
+    expect(withoutDoses("Check the glucose often.", 500)).toBe("Check the glucose often.");
   });
-
-  it("joins the parts in order and keeps the questions and warning signs", () => {
-    const page = mergeParts([part1, part3, part2], { name: "Acute leukaemia", category: "Pathology", model: "gemini" });
-    expect(page.sections.map((s: { h: string }) => s.h)).toEqual(["Definition", "Presentation", "Management", "Often confused with"]);
-    expect(page.exam).toHaveLength(1);
-    expect(page.whenToSeekHelp).toHaveLength(1);
-    expect(page.kind).toBe("disease");
-  });
-
-  it("still publishes when the later parts fail, and turns away a non-medical topic", () => {
-    const page = mergeParts([{ ...part1, sections: [...part1.sections, { h: "Causes", b: ["Unknown in most cases"] }] }, null, null], { name: "Acute leukaemia", category: "Pathology", model: "gemini" });
-    expect(page.sections).toHaveLength(3);
-    expect(mergeParts([{ medical: false }, null], { name: "Taylor Swift", category: "", model: "gemini" })).toEqual({ medical: false });
-  });
-
-  it("pulls JSON out of a reply that has extra words around it", () => {
-    expect(parseJsonReply("Here you go: {\"medical\": true} thanks")).toEqual({ medical: true });
-    expect(parseJsonReply("no json here")).toBeNull();
+  it("gives every examiner line the dash the page needs", () => {
+    expect(examLine("Why is quinine second line? It causes hypoglycaemia.")).toBe("Why is quinine second line? — It causes hypoglycaemia.");
+    expect(examLine("Next step - Check the glucose")).toBe("Next step — Check the glucose");
+    expect(examLine({ q: "Next step?", a: "Check the glucose" })).toBe("Next step? — Check the glucose");
+    expect(examLine("Already — right")).toBe("Already — right");
   });
 });
