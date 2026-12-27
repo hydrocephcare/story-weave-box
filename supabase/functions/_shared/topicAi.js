@@ -200,15 +200,18 @@ export function sanitizePage(raw, options = {}) {
 }
 
 /**
- * Which Groq keys a caller may use. The first key is held for students: scheduled
- * workflows never touch it, and students fall back to the others once it is spent.
+ * Which Groq keys a caller may use. A third of the keys (at least one) is held for students: scheduled
+ * workflows never touch them, and students fall back to the others once these are spent.
  */
 export function groqKeysFor(env = {}, keyRole = "user") {
-  const [reserved, ...shared] = providerKeys(env, "GROQ");
-  if (!shared.length) return reserved ? [reserved] : [];
+  const keys = providerKeys(env, "GROQ");
+  if (keys.length < 2) return keys;
+  const held = Math.max(1, Math.floor(keys.length / 3));
+  const reserved = keys.slice(0, held);
+  const shared = keys.slice(held);
   const start = turn++ % shared.length;
   const rotated = [...shared.slice(start), ...shared.slice(0, start)];
-  return keyRole === "workflow" ? rotated : [reserved, ...rotated];
+  return keyRole === "workflow" ? rotated : [...reserved, ...rotated];
 }
 
 /** How long a rate-limited key should rest, from the provider's own answer. A spent daily quota can ask for hours. */
@@ -384,8 +387,16 @@ export async function askCerebras(prompt, { env = {}, fetchImpl = fetch, timeout
   return null;
 }
 
+/**
+ * Whether a daily allowance may be spent now. Students may always use it. Scheduled bulk work once emptied a whole
+ * day's allowance in twenty minutes, so it waits for the last hour before the allowances start again at 00:00 UTC
+ * (3 am in Kenya) and then uses only what the day has left over.
+ */
+export const mayUseDailyAllowance = (keyRole, now = new Date()) => keyRole !== "workflow" || now.getUTCHours() === 23;
+
 /** The first writers, in order: Cloudflare, then Cerebras. Together they may use only part of the caller's time. */
 async function askFirstWriters(prompt, options) {
+  if (!mayUseDailyAllowance(options.keyRole)) return null;
   const deadline = Date.now() + (options.timeoutMs ?? 50000) * FIRST_SHARE;
   return await askCloudflare(prompt, { ...options, timeoutMs: deadline - Date.now() })
     ?? await askCerebras(prompt, { ...options, timeoutMs: Math.max(0, deadline - Date.now()) });
@@ -544,7 +555,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 
   // The gateway runtime itself executes provider calls locally inside Supabase.
   // Cloudflare writes first, then Cerebras. NVIDIA, Groq and Gemini follow when its allowance is used up or it cannot answer.
-  const main = await askFirstWriters(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
+  const main = await askFirstWriters(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature, keyRole });
   if (main) return { ...main, providerUsed: "groq" };
   if (nvidiaFirst(keyRole, maxTokens)) {
     const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs: timeoutMs * NVIDIA_SHARE, maxTokens, plain, temperature });

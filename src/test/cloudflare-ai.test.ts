@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { askCloudflare, askGroqDirect } from "../../supabase/functions/_shared/topicAi.js";
+import { askCloudflare, askGroqDirect, groqKeysFor, mayUseDailyAllowance } from "../../supabase/functions/_shared/topicAi.js";
 
 const reply = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status });
 const good = reply.bind(null, { choices: [{ finish_reason: "stop", message: { content: '{"ok":true}' } }] });
@@ -39,5 +39,20 @@ describe("Cloudflare Workers AI", () => {
     const f = vi.fn(async (url: string) => (url.includes("cloudflare") ? reply({ errors: [{ message: "daily free allocation" }] }, 429) : good()));
     const got = await askGroqDirect("json", { env: { ...envFor("e"), CEREBRAS_API_KEY: "c", GROQ_API_KEY: "g" }, fetchImpl: f as unknown as typeof fetch });
     expect(got.model).toBe("cerebras/gpt-oss-120b");
+  });
+  it("keeps the daily allowances for students until the last hour of the day", async () => {
+    expect(mayUseDailyAllowance("user", new Date("2026-12-27T09:00:00Z"))).toBe(true);
+    expect(mayUseDailyAllowance("workflow", new Date("2026-12-27T22:59:00Z"))).toBe(false);
+    expect(mayUseDailyAllowance("workflow", new Date("2026-12-27T23:10:00Z"))).toBe(true);
+    vi.useFakeTimers({ now: new Date("2026-12-27T09:00:00Z"), toFake: ["Date"] });
+    const f = vi.fn(async () => good());
+    await askGroqDirect("json", { env: { ...envFor("f"), CEREBRAS_API_KEY: "c2", GROQ_API_KEYS: "g1,g2" }, keyRole: "workflow", fetchImpl: f as unknown as typeof fetch });
+    vi.useRealTimers();
+    expect((f.mock.calls as unknown[][]).some(([u]) => /cloudflare|cerebras/.test(String(u)))).toBe(false);
+  });
+  it("holds a third of the Groq keys for students", () => {
+    const env = { GROQ_API_KEYS: "k1,k2,k3,k4,k5,k6,k7,k8,k9" };
+    expect(groqKeysFor(env, "workflow").sort()).toEqual(["k4", "k5", "k6", "k7", "k8", "k9"]);
+    expect(groqKeysFor(env).slice(0, 3)).toEqual(["k1", "k2", "k3"]);
   });
 });
