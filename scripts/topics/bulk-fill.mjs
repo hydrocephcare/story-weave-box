@@ -36,6 +36,10 @@ console.log(`${todo.length} new or thin/unverified topics to write, ${PAR} at a 
 const contextOf = (t, p = {}) => [t.lead?.t, ...(t.sec ?? []).flatMap((s) => [s.h, ...s.b]), ...(t.snip ?? []).map((s) => s.t), p.summary, ...(p.sections ?? []).flatMap((s) => [s.h, ...(s.b ?? [])]), ...(p.exam ?? [])].filter(Boolean).join("\n").slice(0, 5000);
 
 const outcome = stage("New topic pages");
+// A free AI key is often busy for a minute only. The whole queue pauses then, and stops only when the pauses do not help or the site's own daily cap is reached.
+let pauses = 0, resumeAt = 0;
+const PAUSES = Number(process.env.TOPIC_PAUSES || 12);
+const waitTurn = async () => { while (Date.now() < resumeAt) await new Promise((r) => setTimeout(r, 1000)); };
 let done = 0, skipped = 0, failed = 0, next = 0, stopQueue = false;
 async function worker() {
   while (next < todo.length) {
@@ -46,11 +50,13 @@ async function worker() {
       let page = null;
       let lastError = "AI provider returned no page";
       for (let attempt = 0; attempt < 5 && !page; attempt++) {
+        await waitTurn();
+        if (stopQueue) break;
         try {
           if (inGitHubActions) {
             const generated = await maintenanceRequest("generate-publish", { slug: it.s, name: t.n, category: t.c, context: contextOf(t, existing) });
             if (!generated?.ok || !generated.page) throw new Error("Cloudflare generation/publication refused: " + String(generated?.reason || "no reviewed page"));
-            page = generated.page;
+            page = generated.page; pauses = 0;
           } else {
             page = (await generateReviewedTopicPage({ name: t.n, category: t.c, context: contextOf(t, existing) }, { env })).page;
           }
@@ -60,6 +66,11 @@ async function worker() {
           // Someone else is writing this page. Asking again at once cannot help: go to the next topic.
           if (/already_generating/.test(lastError)) break;
           if (/AI_BUSY|\b429\b|provider_unavailable|No working Groq or Gemini provider|Both AI providers are unavailable|daily_cap/i.test(lastError)) {
+            if (!/daily_cap/i.test(lastError) && pauses < PAUSES) {
+              if (Date.now() >= resumeAt) { pauses++; resumeAt = Date.now() + 70_000; console.log(`AI busy, pause ${pauses} of ${PAUSES}: ${lastError.slice(0, 200)}`); }
+              attempt--; continue;
+            }
+            console.log(lastError.slice(0, 300));
             stopQueue = true;
             next = todo.length;
             console.log("AI provider rate limit or Neon daily publishing cap reached; stopping the remaining queue.");

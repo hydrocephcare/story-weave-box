@@ -11,9 +11,9 @@ const page = async (path: string) => {
 
 describe("crawler pages for the Anki app", () => {
   it.each([
-    ["/anki-card-maker", "Anki Card Maker: turn lectures into Anki flashcards"],
-    ["/anki-for-medical-students", "Anki for medical students: how to make flashcards from lectures fast"],
-    ["/anki-card-maker/blog", "I got tired of making Anki cards by hand, so I built a tool that does it"],
+    ["/anki-card-maker", "Anki Card Maker | Create flashcards from lecture materials"],
+    ["/anki-for-medical-students", "Anki for medical students: using flashcards for revision"],
+    ["/anki-card-maker/blog", "OmpathStudy Anki Card Maker: creating cards from lecture materials"],
     ["/exam-revision", "Exam revision by CAT: past papers, MCQs and essays in one place"],
     ["/contribute", "Add a past paper: share exam papers, unlock premium free"],
   ])("gives %s its own title and canonical", async (path, title) => {

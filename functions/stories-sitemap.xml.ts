@@ -25,7 +25,7 @@ export const onRequestGet = async ({ env }: Context): Promise<Response> => {
     const urls = [
       { loc: ORIGIN + "/news" },
       ...wrapYears().map((y) => ({ loc: ORIGIN + "/wrap/" + y, image: ORIGIN + "/wrap/" + y + "-wide.jpg", title: "OmpathStudy Wrap " + y })),
-      ...["kenya", "africa", "world", "training"].map((s) => ({ loc: ORIGIN + "/news?section=" + s })),
+      ...["kenya", "africa", "world", "health", "training"].map((s) => ({ loc: ORIGIN + "/news?section=" + s })),
       { loc: ORIGIN + "/stories" },
       { loc: ORIGIN + "/share-your-story" },
     ];

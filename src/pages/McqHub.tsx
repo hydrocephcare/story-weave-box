@@ -3,6 +3,7 @@ import FriendZoneTeaser from "@/components/FriendZoneTeaser";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, Check, ChevronDown, RotateCcw, Target, Timer } from "lucide-react";
 import { cleanTitle } from "@/components/NoteRow";
+import McqTopicList from "@/components/McqTopicList";
 import PageBand from "@/components/PageBand";
 import { iconFor } from "@/components/UnitTile";
 import { unitLabel } from "@/lib/unitGroups";
@@ -76,6 +77,8 @@ export default function McqHub() {
   };
 
   const all = rows || [];
+  const byTopic = params.get("view") === "topics";
+  const setView = (topics: boolean) => { const p = new URLSearchParams(params); if (topics) p.set("view", "topics"); else p.delete("view"); setParams(p, { replace: true }); };
   const inYear = useMemo(() => (year ? all.filter((r) => catalogRowMatchesYear(r, year)) : all), [all, year]);
   const isCat = (r: CatalogRow) => /\bCAT\b|continuous assessment|class test/i.test(r.title);
   const inUnit = useMemo(() => unit ? inYear.filter((r) => unitLabel(r.category).toLowerCase() === unitLabel(unit).toLowerCase() || sameExamUnit(examUnit(r.category), unit)) : inYear, [inYear, unit]);
@@ -136,7 +139,7 @@ export default function McqHub() {
               </div>
               {attempts.size > 0 && <label className="flex cursor-pointer items-center gap-2 pb-2.5 text-sm font-semibold text-muted-foreground"><input type="checkbox" checked={undoneOnly} onChange={(e) => setUndoneOnly(e.target.checked)} className="h-4 w-4 accent-[hsl(var(--primary))]" /> Not done yet</label>}
             </div>
-            {shown.length === 0 ? <p className="py-14 text-center text-[15px] text-muted-foreground">{undoneOnly && list.length ? "You have done every set here." : "Nothing matches. Try a shorter search or another kind."}</p> : (
+            {kindFilter === "topic" && unit && !needles.length && !undoneOnly && shown.length > 0 ? <McqTopicList key={unit} sets={shown} nameOf={(r) => topicOf(r.title, r.category)} pathOf={setPath} all /> : shown.length === 0 ? <p className="py-14 text-center text-[15px] text-muted-foreground">{undoneOnly && list.length ? "You have done every set here." : "Nothing matches. Try a shorter search or another kind."}</p> : (
               <ul>
                 {shown.slice(0, visible).map((r) => {
                   const a = attempts.get(r.id); const y = examYear(r.category, r.title);
@@ -155,7 +158,7 @@ export default function McqHub() {
                 })}
               </ul>
             )}
-            {shown.length > visible && <LoadMoreButton onMore={() => setVisible((n) => n + PAGE)} className="mt-6 flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-border text-sm font-bold hover:bg-muted">Show more sets <span className="font-normal text-muted-foreground">{shown.length - visible} left</span><ChevronDown className="h-4 w-4" aria-hidden /></LoadMoreButton>}
+            {shown.length > visible && !(kindFilter === "topic" && unit && !needles.length && !undoneOnly) && <LoadMoreButton onMore={() => setVisible((n) => n + PAGE)} className="mt-6 flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-border text-sm font-bold hover:bg-muted">Show more sets <span className="font-normal text-muted-foreground">{shown.length - visible} left</span><ChevronDown className="h-4 w-4" aria-hidden /></LoadMoreButton>}
           </>
         ) : folders.length === 0 ? (
           <div className="py-14 text-center">
@@ -179,8 +182,13 @@ export default function McqHub() {
             )}
 
             <section className="mt-10" aria-labelledby="mcq-units">
-              <h2 id="mcq-units" className="font-serif text-2xl font-bold tracking-tight">Choose a unit</h2>
-              <ul className="mt-2 grid gap-x-12 md:grid-cols-2">
+              <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3 border-b border-border">
+                <h2 id="mcq-units" className="pb-2.5 font-serif text-2xl font-bold tracking-tight">{byTopic ? (year ? `Year ${year} topics` : "Topics by year") : "Choose a unit"}</h2>
+                <div className="flex gap-6" role="group" aria-label="Arrange by">{([[false, "By unit"], [true, "By topic"]] as const).map(([v, label]) => <button key={label} type="button" aria-pressed={byTopic === v} onClick={() => setView(v)} className={cn("-mb-px border-b-[3px] pb-2.5 text-base font-bold", byTopic === v ? "border-primary" : "border-transparent text-muted-foreground hover:text-foreground")}>{label}</button>)}</div>
+              </div>
+              {byTopic && !year && <div className="mt-5"><p className="text-base text-muted-foreground">Each year has its own topics. Choose yours.</p><div className="mt-3 flex flex-wrap gap-3">{YEARS.filter((y) => yearCount(y) > 0).map((y) => <button key={y} type="button" onClick={() => go({ year: y })} className="min-h-11 rounded-xl border border-border px-5 text-base font-bold hover:border-primary hover:text-primary">Year {y}</button>)}</div></div>}
+              {byTopic && year && folders.map(([name]) => { const sets = inYear.filter((r) => unitLabel(r.category) === name && bucketFor(r) === "topic"); return sets.length ? <McqTopicList key={`${year}-${name}`} heading={name} sets={sets} nameOf={(r) => topicOf(r.title, r.category)} pathOf={setPath} /> : null; })}
+              {!byTopic && <ul className="mt-2 grid gap-x-12 md:grid-cols-2">
                 {folders.map(([name, f]) => {
                   const Icon = iconFor(name), pct = Math.round((f.done / f.sets) * 100);
                   return (
@@ -197,7 +205,7 @@ export default function McqHub() {
                     </li>
                   );
                 })}
-              </ul>
+              </ul>}
             </section>
           </>
         )}

@@ -2,7 +2,7 @@
 // (section, key points, sources, event, topics, pictures) is kept in its tags, so no database change is needed.
 
 export const NEWS_CATEGORY = "Health news";
-export const SECTIONS = { kenya: "Kenya", africa: "Africa", world: "World", training: "Medical training" };
+export const SECTIONS = { kenya: "Kenya", africa: "Africa", world: "World", health: "Health guides", training: "Medical training" };
 
 const esc = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const inline = (text) => esc(text)

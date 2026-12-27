@@ -58,7 +58,7 @@ export default function NewsFront() {
   }, []);
   const { lead, side, sections } = useMemo(() => {
     const all = news ?? [];
-    const current = all.filter((n) => n.info.section !== "training");
+    const current = all.filter((n) => n.info.section !== "training" && n.info.section !== "health");
     const lead = current.find((n) => n.info.section === "kenya" && Date.now() - Date.parse(n.created_at) < 3 * 86_400_000) ?? current[0] ?? all[0];
     const side = all.filter((n) => n !== lead).slice(0, 4);
     const shown = new Set([lead, ...side]);
@@ -85,7 +85,7 @@ export default function NewsFront() {
         ) : null}
         {sections.map((s) => (
           <section key={s.key} className="mt-12">
-            <SectionHead title={SECTIONS[s.key]} to={`/news?section=${s.key}`} link="See all" note={s.key === "training" ? "Schools, entry, internship and careers" : undefined} />
+            <SectionHead title={SECTIONS[s.key]} to={`/news?section=${s.key}`} link="See all" note={s.key === "training" ? "Schools, entry, internship and careers" : s.key === "health" ? "Common conditions explained: signs, treatment and prevention" : undefined} />
             <div className={s.list.length === 1 ? "" : `grid gap-x-7 gap-y-9 sm:grid-cols-2 ${s.list.length === 2 ? "" : "lg:grid-cols-3"}`}>
               {s.list.length === 1 ? <NewsRow item={s.list[0]} summary /> : s.list.map((n) => <NewsTile key={n.id} item={n} />)}
             </div>

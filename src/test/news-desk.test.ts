@@ -4,8 +4,8 @@ import { eventKey, pageText, pickEvents, readFeed } from "../../scripts/news/pic
 import { SOURCES } from "../../scripts/news/sources.mjs";
 import { readPictures } from "../../scripts/news/pictures.mjs";
 import { readNewsTags, readReport, toHtml, toStoryRow } from "../../api/_lib/newsHtml.js";
-import { fit, missingParts, numbersIn, problemsWith, repair, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
-import { cleanReport, draftReport, growReport, publishLaunch, saveReport } from "../../api/_lib/newsDesk.js";
+import { closeSentences, fit, missingParts, numbersIn, problemsWith, repair, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
+import { cleanReport, draftReport, growReport, publishLaunch, rewordReport, saveReport } from "../../api/_lib/newsDesk.js";
 import { faq, newsListPage, newsPage, newsSitemap } from "../../functions/_lib/newsPages.js";
 
 const now = Date.parse("2026-12-27T10:00:00Z");
@@ -179,4 +179,24 @@ it("does not write a story again under another name", () => {
   const known = [{ event: "cholera-outbreak-kenya-2026", title: "Cholera in northern Kenya: what is known", time: now - 3_600_000 }];
   expect(pickEvents(feeds(), { now, known, max: 9 }).some((e: { event: string }) => /cholera-(isiolo|kenya)/.test(e.event))).toBe(false);
   expect(pickEvents(feeds(), { now, known: [], max: 9 }).some((e: { event: string }) => /cholera/.test(e.event))).toBe(true);
+});
+
+describe("sentences too close to a source", () => {
+  const text = "The county plans to build a new maternity wing at the main referral hospital before the end of June. " + "More background follows here for length. ".repeat(8);
+  const src = [{ name: "MoH", url: "https://www.health.go.ke/a", title: "Wing", text, official: true }];
+  const copied = "The county plans to build a new maternity wing at the main referral hospital.";
+  const report = { title: "New maternity wing planned for Kwale", summary: "", section: "kenya", key: [], body: `Kwale is growing. ${copied} Mothers will travel less.` };
+  it("finds the sentence, rewords only that one, and drops it on the last try if it stays close", async () => {
+    expect(closeSentences(report, src).map((c: { text: string }) => c.text)).toEqual([copied]);
+    const say = (line: string) => (async () => ({ text: JSON.stringify({ lines: [line] }) })) as never;
+    const ok = await rewordReport({ report, sources: src }, {}, say("Kwale wants more beds for mothers at its largest hospital."));
+    expect((ok.data as { report: { body: string } }).report.body).toBe("Kwale is growing. Kwale wants more beds for mothers at its largest hospital. Mothers will travel less.");
+    const gone = await rewordReport({ report, sources: src, last: true }, {}, say(copied));
+    expect((gone.data as { report: { body: string } }).report.body).toBe("Kwale is growing. Mothers will travel less.");
+  });
+  it("keeps the section and the fuller text when a correction loses them", async () => {
+    const old = { ...report, body: "Long text. ".repeat(200) };
+    const r = await draftReport({ report: old, issues: ["x"], section: "kenya", sources: src }, {}, (async () => ({ text: JSON.stringify({ title: "", body: "Short." }) })) as never);
+    expect((r.data as { report: { section: string; body: string; title: string } }).report).toMatchObject({ section: "kenya", title: old.title });
+  });
 });

@@ -61,8 +61,30 @@ export function repair(report, sources) {
   }).filter((l) => l !== null);
   // a heading or a table head left with nothing under it goes too
   r.body = (lines.join("\n").replace(/^\|[^\n]*\|\n\|[-:| ]+\|\n(?!\|)/gm, "").replace(/^## [^\n]*\n+(?=## |$(?![\s\S]))/gm, "").replace(/\n{3,}/g, "\n\n") + (rest.length ? "\n\n" + rest.join("") : "")).replace(/\n{3,}(?=## )/g, "\n\n").trim();
-  for (const k of [...r.key, ...sentences(r.body.split(/^## /m)[0])]) { if (r.summary.length >= 110) break; if (!r.summary.includes(k.trim())) r.summary = `${r.summary} ${k.trim()}`.trim(); }
+  for (const k of [...r.key, ...sentences(r.body.split("\n").filter((l) => l && !/^\s*(?:#|\||[-*] |\d+\. )/.test(l)).slice(0, 4).join(" "))]) { if (r.summary.length >= 110) break; if (!r.summary.includes(k.trim())) r.summary = `${r.summary} ${k.trim()}`.trim(); }
   r.summary = fit(r.summary, 255, 90);
+  return r;
+}
+
+/** The sentences, points and rows that repeat nine or more words of a source in a row, with the place they stand in. */
+export function closeSentences(report, sources) {
+  const close = (t) => sources.some((s) => sharedRun(t, s.text || "").length >= 9);
+  const out = [];
+  for (const place of ["title", "summary"]) for (const s of place === "title" ? [report.title] : sentences(report.summary)) if (s && close(s)) out.push({ place, text: s.trim() });
+  for (const k of report.key || []) if (close(k)) out.push({ place: "key", text: k });
+  for (const line of String(report.body || "").split("\n")) if (line.trim() && close(line)) for (const s of /^\s*\|/.test(line) ? [line] : sentences(line)) if (close(s)) out.push({ place: "body", text: s.trim() });
+  return out;
+}
+/** Puts new wording in place of the old. A sentence that is still too close is taken out when `drop` is set. */
+export function swapSentences(report, list, words, drop, sources) {
+  const r = { ...report, key: [...report.key] };
+  list.forEach((c, i) => {
+    let text = String(words[i] || "").replace(/\s*\u2014\s*/g, ", ").replace(/\s+/g, " ").trim();
+    if (!text || sources.some((s) => sharedRun(text, s.text || "").length >= 9)) text = drop && c.place !== "title" ? "" : c.text;
+    if (c.place === "key") r.key = r.key.map((k) => (k === c.text ? text : k)).filter(Boolean);
+    else r[c.place] = String(r[c.place]).replace(c.text, () => text).replace(/[ \t]{2,}/g, " ");
+  });
+  r.body = r.body.replace(/^\s*(?:[-*]|\d+\.)\s*$\n?/gm, "").replace(/\n{3,}/g, "\n\n");
   return r;
 }
 
