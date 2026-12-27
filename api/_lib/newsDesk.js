@@ -1,0 +1,136 @@
+// Writes, checks and saves a health report. The runner in GitHub (scripts/news/desk.mjs) finds the event and reads the sources; the
+// steps here are separate requests, so each stays inside the time a request may take.
+import { askGroqDraft, askGeminiReview, extractJson } from "../../supabase/functions/_shared/topicAi.js";
+import { NEWS_CATEGORY, SECTIONS, headingId, readNewsTags, toStoryRow } from "./newsHtml.js";
+import { MIN_WORDS, problemsWith } from "./newsRules.js";
+
+const clip = (v, n) => String(v ?? "").replace(/\s+\n/g, "\n").trim().slice(0, n);
+export function cleanSources(list) {
+  return (Array.isArray(list) ? list : []).slice(0, 5).map((s) => ({ name: clip(s.name, 90), url: clip(s.url, 400), title: clip(s.title, 200), date: clip(s.date, 40), text: clip(s.text, 5200), official: s.official === true }))
+    .filter((s) => /^https:\/\//.test(s.url) && s.text.length > 200);
+}
+
+const VOICE = `HOW TO WRITE
+- Write an original article in your own words. The sources tell you WHAT happened; never copy or lightly reword their sentences, headings or order. Do not quote.
+- Use only figures, names, places and dates that appear in the sources. If the sources disagree, say so. If something is not known, say it is not known.
+- Plain English for a wide audience: short sentences, everyday words, each medical term explained the first time. Calm and factual; no alarm, no politics, no praise of officials.
+- No long dashes, no emoji, no questions as filler, no stock phrases, no mention of AI, of "sources" or of this instruction.
+- Say early who is affected, where and when. Use exact dates, never "today" or "yesterday".`;
+
+export function draftPrompt({ kind = "news", title, sources, date }) {
+  const guide = kind === "guide";
+  return `You write for a medical education site read by health students and the public in Kenya. Today is ${date}.
+${guide ? `Write a practical, complete guide on: ${title}.` : `Write a full news explainer about this event: ${title}.`}
+
+${VOICE}
+
+LENGTH: ${MIN_WORDS + 150} to 1500 words in "body". A short article will be refused.
+
+SHAPE OF "body" (use "## " for headings, "- " for lists, "1. " for steps, "| a | b |" lines for tables, "**bold**" sparingly):
+${guide ? `- Two opening paragraphs that answer the reader's question at once.
+- 6 to 9 headed sections that follow what a reader needs next: who it is for, requirements, steps in order, costs or dates if the sources give them, common mistakes, what to do if it does not work out.
+- At least one table and one list of steps.
+- A last section headed "## Common questions" with four short questions in bold, each followed by its answer.`
+  : `- Two opening paragraphs with the facts that matter most.
+- A headed section with the key figures in a table.
+- Headed sections on what is happening, why it is happening, the response so far, and what is still unknown.
+- "## What this means for Kenya" with practical advice. If the event is far away, say honestly how small the risk is.
+- "## For medical students" with 250 to 350 words of accurate exam-level teaching on the condition or issue: cause, spread, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.
+Choose the wording of the other headings to fit this story, so that no two articles look the same.`}
+
+Reply with ONLY one JSON object:
+{"title":"specific headline, 45 to 95 characters, with the place and the subject a reader would search for","summary":"two sentences, 120 to 240 characters","section":"kenya, africa, world or training","key":["3 to 4 one-sentence points, each with a fact"],"body":"the article"}
+
+SOURCES
+${sources.map((s, i) => `[${i + 1}] ${s.name}${s.date ? `, ${s.date}` : ""}\n${s.title}\n${s.text}`).join("\n\n")}`.slice(0, 25500);
+}
+
+export function fixPrompt({ report, issues, sources, date }) {
+  return `Correct this article. Today is ${date}. Keep everything that is right, keep it at ${MIN_WORDS + 100} words or more, and change only what the list asks for.
+
+PROBLEMS
+${issues.map((p, i) => `${i + 1}. ${p}`).join("\n")}
+
+${VOICE}
+
+Reply with ONLY one JSON object with the same fields: title, summary, section, key, body.
+
+ARTICLE
+${JSON.stringify(report)}
+
+SOURCES
+${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.text.slice(0, 3200)}`).join("\n\n")}`.slice(0, 25500);
+}
+
+export function cleanReport(raw) {
+  const tidy = (v) => String(v ?? "").replace(/\s*\u2014\s*/g, ", ").replace(/\r/g, "").trim();
+  return {
+    title: tidy(raw?.title).replace(/\s+/g, " ").replace(/\.$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
+    section: SECTIONS[raw?.section] ? raw.section : "", key: (Array.isArray(raw?.key) ? raw.key : []).map((k) => tidy(k).slice(0, 220)).filter(Boolean).slice(0, 5),
+    body: tidy(raw?.body).replace(/^# .+\n+/, "").slice(0, 16000),
+  };
+}
+
+export async function draftReport(body, env, ask = askGroqDraft) {
+  const sources = cleanSources(body.sources);
+  if (!sources.length) return { status: 400, data: { error: "No usable source text." } };
+  const date = new Date().toISOString().slice(0, 10);
+  const prompt = body.report && Array.isArray(body.issues) && body.issues.length
+    ? fixPrompt({ report: cleanReport(body.report), issues: body.issues.map((x) => clip(x, 400)).slice(0, 12), sources, date })
+    : draftPrompt({ kind: body.kind === "guide" ? "guide" : "news", title: clip(body.title, 200), sources, date });
+  const answer = await ask(prompt, { env, timeoutMs: 80000, maxTokens: 6500, temperature: 0.45 });
+  const report = cleanReport(extractJson(answer.text));
+  if (body.kind === "guide") report.section = "training";
+  return { status: 200, data: { report, problems: problemsWith(report, sources), model: answer.model } };
+}
+
+export async function checkReport(body, env, ask = askGeminiReview) {
+  const sources = cleanSources(body.sources), report = cleanReport(body.report);
+  const prompt = `You are the medical editor of a health education site in Kenya. Check this article against its sources and against accepted medical knowledge (WHO, Kenya Ministry of Health).
+Flag only real errors: a statement about the event that the sources do not support or that contradicts them; a wrong date, place or figure; wrong or unsafe medical teaching; advice that could harm; alarm that the facts do not justify; a claim about a named person or organisation that the sources do not make.
+Do not comment on style. Reply with ONLY one JSON object: {"important": true or false (is this event of real significance to public health, patients or health students?), "issues": [{"problem": "one sentence", "fix": "one sentence"}]}
+
+ARTICLE
+${JSON.stringify(report)}
+
+SOURCES
+${sources.map((s) => `${s.name}\n${s.text}`).join("\n\n")}`.slice(0, 25500);
+  const answer = await ask(prompt, { env, timeoutMs: 80000, maxTokens: 2500, temperature: 0.1 });
+  const parsed = extractJson(answer.text);
+  if (!parsed || !Array.isArray(parsed.issues)) return { status: 503, data: { error: "The review could not be read; timeout or busy provider." } };
+  const issues = parsed.issues.filter((x) => String(x?.problem || "").length > 8).map((x) => clip(`${x.problem} ${x.fix || ""}`, 400)).slice(0, 12);
+  return { status: 200, data: { important: parsed.important !== false, issues, model: answer.model } };
+}
+
+export async function knownReports(db) {
+  const rows = await db`SELECT id, slug, title, created_at, tags, cover_image_url FROM public.stories WHERE deleted_at IS NULL AND category = ${NEWS_CATEGORY} ORDER BY created_at DESC LIMIT 400`;
+  return rows.map((r) => { const n = readNewsTags(r.tags) || {}; return { slug: r.slug, title: r.title, time: Date.parse(r.created_at), event: n.event || "", pictures: (n.pictures || []).map((p) => p.url) }; });
+}
+
+export async function saveReport(body, db) {
+  const sources = cleanSources(body.sources), report = cleanReport(body.report);
+  const problems = problemsWith(report, sources);
+  if (problems.length) return { status: 422, data: { error: "The report is held: it did not pass the checks.", problems } };
+  const event = headingId(body.event);
+  const known = await knownReports(db);
+  if (event && known.some((k) => k.event === event && Date.now() - k.time < 10 * 86_400_000)) return { status: 200, data: { skipped: "This event already has a recent report." } };
+  const used = new Set(known.flatMap((k) => k.pictures));
+  const pictures = (Array.isArray(body.pictures) ? body.pictures : []).filter((p) => /^https:\/\/upload\.wikimedia\.org\//.test(p?.url || "") && !used.has(p.url)).slice(0, 3)
+    .map((p) => ({ url: p.url, caption: clip(p.caption, 160), credit: clip(p.credit, 100), page: clip(p.page, 300) }));
+  if (!pictures.length) return { status: 422, data: { error: "The report is held: it has no picture of its own yet." } };
+  const base = headingId(report.title);
+  const slug = known.some((k) => k.slug === base) ? `${base}-${new Date().toISOString().slice(0, 10)}` : base;
+  const row = toStoryRow({ ...report, slug, event, sources, pictures, topics: (Array.isArray(body.topics) ? body.topics : []).map((t) => headingId(t)).filter(Boolean).slice(0, 5), auto: true });
+  const saved = await db`INSERT INTO public.stories (title, slug, content, category, published, meta_title, meta_description, cover_image_url, og_image_url, reading_time_minutes, tags)
+    VALUES (${row.title}, ${row.slug}, ${row.content}, ${row.category}, true, ${row.meta_title}, ${row.meta_description}, ${row.cover_image_url}, ${row.og_image_url}, ${row.reading_time_minutes}, ${row.tags})
+    RETURNING id, slug`;
+  return { status: 200, data: { saved: true, slug: saved[0]?.slug || slug } };
+}
+
+export async function newsTask(task, body, { db, env }) {
+  if (task === "news-known") return { status: 200, data: { reports: await knownReports(db()) } };
+  if (task === "news-draft") return draftReport(body, env);
+  if (task === "news-check") return checkReport(body, env);
+  if (task === "news-save") return saveReport(body, db());
+  return null;
+}

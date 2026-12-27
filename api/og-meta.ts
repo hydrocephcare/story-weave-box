@@ -1020,7 +1020,7 @@ function buildHtml(opts: {
     ${opts.ogImageType ? `<meta property="og:image:type" content="${htmlEscape(opts.ogImageType)}" />` : ""}
     ${(opts.ogImageWidth && opts.ogImageHeight) ? `<meta property="og:image:width" content="${opts.ogImageWidth}" /><meta property="og:image:height" content="${opts.ogImageHeight}" />` : (opts.ogImage.includes("/api/note-card?") ? '<meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />' : "")}
     <meta property="og:image:alt" content="${title}" />
-    <meta property="og:site_name" content="${opts.url.startsWith("https://stories.ompathstudy.com") ? "Stories" : "OmpathStudy"}" />
+    <meta property="og:site_name" content="OmpathStudy" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${title}" />
     <meta name="twitter:description" content="${desc}" />
@@ -1097,11 +1097,7 @@ export default async function handler(req: Request): Promise<Response> {
   // Query parameters are deliberately preserved for app behaviour and excluded from canonical URLs.
   const requestedPath = originalPath.split("?")[0];
   const normalizedPath = requestedPath.length > 1 ? requestedPath.replace(/\/+$/, "") : "/";
-  const requestHost = String(req.headers.get("host") || "").split(":")[0].toLowerCase();
-  if (requestHost !== "stories.ompathstudy.com" && (normalizedPath === "/stories" || normalizedPath.startsWith("/stories/") || normalizedPath === "/share-your-story" || normalizedPath.startsWith("/share-your-story/") || normalizedPath === "/finalists")) {
-    return Response.redirect(new URL(originalPath, "https://stories.ompathstudy.com").toString(), 301);
-  }
-  if (isCrawler(ua) && requestHost !== "stories.ompathstudy.com" && !isKnownPath(normalizedPath)) {
+  if (isCrawler(ua) && !isKnownPath(normalizedPath)) {
     // no page answers this address: a copy of the home page here would be indexed as a duplicate
     const missing = buildHtml({ title: "Page not found | Ompath Study", description: "There is no page at this address. Use the links below to find notes, questions and past papers.", url: `https://www.ompathstudy.com${normalizedPath}`, ogImage: OG_FALLBACK_IMAGE });
     return new Response(missing.replace("</title>", '</title><meta name="robots" content="noindex,follow" />'), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex, follow", "cache-control": "public, max-age=300" } });
@@ -1160,9 +1156,7 @@ export default async function handler(req: Request): Promise<Response> {
   }
 
   try {
-    const requestHost = String(req.headers.get("host") || "").split(":")[0].toLowerCase();
-    const isStoriesHost = requestHost === "stories.ompathstudy.com";
-    const origin = isStoriesHost ? "https://stories.ompathstudy.com" : "https://www.ompathstudy.com";
+    const origin = "https://www.ompathstudy.com";
     const absoluteUrl = `${origin}${originalPath.split("?")[0]}`;
     const parts = originalPath.split("?")[0].split("/").filter(Boolean);
     const section = parts[0] || "";
@@ -1183,23 +1177,18 @@ export default async function handler(req: Request): Promise<Response> {
     let bodyExtra = "";
     let thinPage = false;
 
-    if (STATIC_PAGE_META[originalPath.split("?")[0]] || (isStoriesHost && ["/", "/stories"].includes(originalPath.split("?")[0]))) {
+    if (STATIC_PAGE_META[originalPath.split("?")[0]]) {
       const pathKey = originalPath.split("?")[0];
-      const page = isStoriesHost && ["/", "/stories"].includes(pathKey) ? {
-        title: "Stories | Read and Publish Original Stories",
-        description: "Personal experiences, ideas, knowledge and reflections from writers around the world. Read, discover and publish stories on every subject.",
-        image: "",
-        links: ["/stories", "/share-your-story"],
-      } : STATIC_PAGE_META[pathKey];
+      const page = STATIC_PAGE_META[pathKey];
       title = page.title;
       description = page.description;
       if (page.image) ogImage = page.image;
       keywords = `OmpathStudy, medical notes Kenya, MCQs, flashcards, exams, MBChB revision`;
       type = "website";
-      schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "OmpathStudy", url: origin } });
+      schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: "OmpathStudy", url: origin }, publisher: { "@type": "Organization", name: "OmpathStudy", url: origin } });
       bodyExtra = `<section><h2>Study resources</h2><p>OmpathStudy provides structured medical learning resources for MBChB and health students worldwide. The public study library includes concise clinical notes, pathology guides, pharmacology revision, anatomy summaries, physiology explanations, microbiology material, active-recall flashcards, practice MCQs and timed exam-style revision. Content is organised by academic year and unit so students can move directly from a year hub to the relevant articles, question banks, flashcards and exam practice.</p><p>Use these links to navigate to live indexable pages without redirects.</p><nav aria-label="Core pages">${page.links.map((path) => `<a href="${path}">${path === "/" ? "Home" : path.replace(/^\//, "")}</a>`).join(" ")}</nav></section>`;
       if (pathKey === "/papers") bodyExtra += await buildLiveIndexLinks("papers");
-    } else if (PAGE_META[normalizedPath] && !isStoriesHost) {
+    } else if (PAGE_META[normalizedPath]) {
       const known = PAGE_META[normalizedPath];
       title = known.title;
       description = known.description;
@@ -1607,10 +1596,10 @@ ${explanationLine}
       }
       const rawStory = String(story.content || "").replace(/^\s*<p><em>By [^<]*<\/em><\/p>/i, "");
       const plainStory = storyPlainText(rawStory);
-      title = toMetaTitle(String(story.meta_title || ""), story.title + (isStoriesHost ? " | Stories" : " | Story | Ompath Study"));
+      title = toMetaTitle(String(story.meta_title || ""), story.title + (" | Story | Ompath Study"));
       description = toMetaDescription(
         String(story.meta_description || plainStory),
-        isStoriesHost ? "Read an original story on Stories, a publication for personal experiences, ideas and knowledge." : "Read a medical story on OmpathStudy — built for medical and health students to learn, reflect, and grow."
+        "Read a medical story on OmpathStudy — built for medical and health students to learn, reflect, and grow."
       );
       bodyExtra = "<article>" + storyBodyHtml(rawStory) + "</article>";
       const by = String(story.content || "").match(/^\s*<p><em>By\s+([^<]{1,80}?)\s*(?:·|&middot;|&#183;)\s*([^<]{1,20})<\/em><\/p>/i);
@@ -1632,7 +1621,7 @@ ${explanationLine}
       } else {
         ogImage = cardUrl(story.title, lvl ? "Year " + lvl[1] + ": " + (who || "Student story") : who || (by ? by[2].trim() : ""), "Student story", "", photo);
       }
-      keywords = (isStoriesHost ? "Stories, articles, personal stories, " : "OmpathStudy, medical stories, reflective practice, ") + (story.category || "") + (isStoriesHost ? ", community writing" : ", medical students Kenya");
+      keywords = ("OmpathStudy, medical stories, reflective practice, ") + (story.category || "") + (", medical students Kenya");
       type = "article";
       schemaJson = JSON.stringify({
         "@context": "https://schema.org",
@@ -1642,8 +1631,8 @@ ${explanationLine}
         articleBody: plainStory.slice(0, 12000),
         image: ogImage,
         datePublished: story.created_at,
-        author: { "@type": "Person", name: who || (isStoriesHost ? "Community writer" : "Medical student") },
-        publisher: { "@type": "Organization", name: isStoriesHost ? "Stories" : "Ompath Study" },
+        author: { "@type": "Person", name: who || ("Medical student") },
+        publisher: { "@type": "Organization", name: "Ompath Study" },
         mainEntityOfPage: absoluteUrl,
       });
     } else if (section === "year" && param) {

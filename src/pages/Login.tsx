@@ -41,10 +41,9 @@ export default function Login() {
     typeof window !== "undefined"
       ? `${window.location.origin}${location.pathname}${location.search}`
       : location.pathname;
-  const isStoriesSite = typeof window !== "undefined" && window.location.hostname === "stories.ompathstudy.com";
-  const title = isStoriesSite ? "Sign In | Stories" : "Sign In | OmpathStudy";
-  const description = isStoriesSite ? "Sign in to publish stories, manage your writing and join conversations." : "Sign in to OmpathStudy to access your medical education content, subscriptions, and study materials.";
-  const keywords = isStoriesSite ? "Stories, sign in, publish stories, writer account" : "OmpathStudy, login, medical education, student portal, study notes";
+  const title = "Sign In | OmpathStudy";
+  const description = "Sign in to OmpathStudy to access your medical education content, subscriptions, and study materials.";
+  const keywords = "OmpathStudy, login, medical education, student portal, study notes";
 
   const google = async () => {
     setBusy(true);
@@ -139,15 +138,15 @@ export default function Login() {
       <div className="grid min-h-[calc(100vh-73px)] w-full lg:grid-cols-[1.05fr_1fr]">
         <div className="relative hidden overflow-hidden bg-[hsl(var(--ink))] text-white lg:block">
           <div className="relative flex h-full max-w-xl flex-col justify-center px-12 py-16">
-            <h2 className="font-serif text-4xl font-bold leading-[1.15] tracking-tight xl:text-5xl">{isStoriesSite ? "Read, write and share stories with the world." : "Pick up where you stopped."}</h2>
-            <p className="mt-4 text-[17px] leading-relaxed text-white/80">{isStoriesSite ? "One account keeps your writing, saved stories and conversations with you on every device." : "Your scores, mistakes, saved files and revision plan follow you from phone to laptop."}</p>
-            {!isStoriesSite && <ul className="mt-8 border-t border-white/15 text-[15px]">{["Question banks with the explanation under each answer", "Real CATs and past papers, timed or untimed", "Flashcards and a short review every day"].map((t) => <li key={t} className="border-b border-white/15 py-3">{t}</li>)}</ul>}
+            <h2 className="font-serif text-4xl font-bold leading-[1.15] tracking-tight xl:text-5xl">{"Pick up where you stopped."}</h2>
+            <p className="mt-4 text-[17px] leading-relaxed text-white/80">{"Your scores, mistakes, saved files and revision plan follow you from phone to laptop."}</p>
+            {<ul className="mt-8 border-t border-white/15 text-[15px]">{["Question banks with the explanation under each answer", "Real CATs and past papers, timed or untimed", "Flashcards and a short review every day"].map((t) => <li key={t} className="border-b border-white/15 py-3">{t}</li>)}</ul>}
           </div>
         </div>
       <div className="flex min-w-0 items-center justify-center px-5 py-10 sm:px-10">
         <div className="w-full min-w-0 max-w-sm">
           <h1 className="font-serif text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            {resetToken ? "Choose a new password" : sent ? "Check your email" : mode === "signup" ? isStoriesSite ? "Create your writer account" : "Create your account" : "Sign in"}
+            {resetToken ? "Choose a new password" : sent ? "Check your email" : mode === "signup" ? "Create your account" : "Sign in"}
           </h1>
           <p className="mb-7 mt-2 text-[15px] leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">
             {resetToken
@@ -158,7 +157,7 @@ export default function Login() {
               ? "We sent a link to confirm your email. Open it, then sign in here. If your admission number could not be matched, the admin will review your request."
               : new URLSearchParams(location.search).get("mku")
                 ? "Books, timetables and course files are for Mount Kenya University students. Sign in with your student account."
-                : isStoriesSite ? "Continue with Google to create or open your Stories account." : "Free with a Google account. New here? The same button creates your account."}
+                : "Free with a Google account. New here? The same button creates your account."}
           </p>
           {resetToken && (
             <form onSubmit={saveNewPassword}>
@@ -230,7 +229,7 @@ export default function Login() {
           <Button type="button" variant="ghost" className="mt-2 w-full text-xs" onClick={() => setShowEmailAuth(false)}>Back to Google sign-in</Button>
           </>}</>}
           <p className="mt-6 text-[15px]"><Link to="/blog" className="font-semibold text-primary hover:underline">Read the notes without an account</Link></p>
-          {!isStoriesSite && <p className="mt-6 border-t border-border pt-4 text-[13px] leading-relaxed text-muted-foreground">We count visits in total only. Your searches and reading history are not stored in visitor statistics. <Link to="/privacy" className="underline">Privacy</Link></p>}
+          {<p className="mt-6 border-t border-border pt-4 text-[13px] leading-relaxed text-muted-foreground">We count visits in total only. Your searches and reading history are not stored in visitor statistics. <Link to="/privacy" className="underline">Privacy</Link></p>}
         </div>
       </div>
       </div>

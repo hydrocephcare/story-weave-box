@@ -11,12 +11,14 @@ import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js"
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 import { sweepBatch } from "./contentSweep.js";
 import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
+import { newsTask } from "./newsDesk.js";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
 const REPOSITORY = "hydrocephcare/story-weave-box";
 const WORKFLOW_REFS = new Set([
   "hydrocephcare/story-weave-box/.github/workflows/topics-daily.yml@refs/heads/main",
   "hydrocephcare/story-weave-box/.github/workflows/zone-daily.yml@refs/heads/main",
+  "hydrocephcare/story-weave-box/.github/workflows/news-desk.yml@refs/heads/main",
 ]);
 const jwks = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const databaseUrl = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
@@ -169,6 +171,11 @@ export default async function handler(req, res) {
       return res.status(200).json({ ok: true, publishedTopics: Number(rows[0]?.count || 0) });
     }
 
+
+    if (task.startsWith("news-")) {
+      const result = await newsTask(task, body, { db: getDb, env: aiEnv });
+      if (result) return res.status(result.status).json(result.data);
+    }
 
     if (task === "year-coverage") {
       // Canonical unit ownership is authoritative; legacy category labels are a fallback.

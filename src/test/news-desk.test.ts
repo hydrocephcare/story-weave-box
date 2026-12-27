@@ -1,0 +1,143 @@
+import { describe, expect, it } from "vitest";
+import fs from "node:fs";
+import { eventKey, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
+import { SOURCES } from "../../scripts/news/sources.mjs";
+import { readPictures } from "../../scripts/news/pictures.mjs";
+import { readNewsTags, readReport, toHtml, toStoryRow } from "../../api/_lib/newsHtml.js";
+import { numbersIn, problemsWith, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
+import { cleanReport, draftReport, saveReport } from "../../api/_lib/newsDesk.js";
+import { faq, newsListPage, newsPage, newsSitemap } from "../../functions/_lib/newsPages.js";
+
+const now = Date.parse("2026-12-27T10:00:00Z");
+const on = (h: number) => new Date(now - h * 3_600_000).toUTCString();
+const rss = (...items: [string, string, string, number][]) => `<?xml version="1.0"?><rss><channel>${items.map(([t, u, d, h]) => `<item><title><![CDATA[${t}]]></title><link>${u}</link><description>${d}</description><pubDate>${on(h)}</pubDate></item>`).join("")}</channel></rss>`;
+const src = (id: string) => SOURCES.find((s: { id: string }) => s.id === id)!;
+
+const feeds = () => [
+  ...readFeed(src("moh-ke"), rss(["Ministry of Health confirms cholera outbreak in Isiolo County", "https://www.health.go.ke/a", "Forty cases and three deaths have been confirmed in Isiolo after floods.", 5])),
+  ...readFeed(src("nation"), rss(["Cholera kills three in Isiolo as floods cut off villages", "https://nation.africa/b", "Isiolo residents are drinking river water.", 4], ["Ten tips for a great football season", "https://nation.africa/c", "Sport", 2])),
+  ...readFeed(src("bbc"), rss(["New cholera vaccine approved for children in Bangladesh", "https://www.bbc.co.uk/d", "Regulators in Bangladesh approved it.", 6], ["Actor opens up about his health", "https://www.bbc.co.uk/e", "Celebrity news", 3])),
+  ...readFeed(src("citizen"), rss(["Old measles outbreak in Garissa", "https://www.citizen.digital/f", "Measles", 24 * 20])),
+];
+
+describe("finding the news", () => {
+  it("watches at least ten Kenyan and ten other sites", () => {
+    expect(SOURCES.filter((s: { region: string }) => s.region === "kenya").length).toBeGreaterThanOrEqual(10);
+    expect(SOURCES.filter((s: { region: string }) => s.region !== "kenya").length).toBeGreaterThanOrEqual(10);
+    expect(new Set(SOURCES.map((s: { id: string }) => s.id)).size).toBe(SOURCES.length);
+  });
+  it("joins reports of one event and puts Kenya first", () => {
+    const events = pickEvents(feeds(), { now });
+    expect(events[0].event).toBe("cholera-isiolo");
+    expect(events[0].items).toHaveLength(2);
+    expect(events.map((e: { title: string }) => e.title).join(" ")).not.toMatch(/football|Actor|Old measles/);
+  });
+  it("leaves out a story told by one unofficial site only", () => {
+    expect(pickEvents(readFeed(src("nation"), rss(["Cholera outbreak confirmed in Kitui, deaths reported", "https://nation.africa/z", "Kitui", 2])), { now })).toHaveLength(0);
+  });
+  it("does not write about the same event twice in ten days", () => {
+    const known = [{ event: "cholera-isiolo", title: "x", time: now - 3 * 86_400_000 }];
+    expect(pickEvents(feeds(), { now, known }).some((e: { event: string }) => e.event === "cholera-isiolo")).toBe(false);
+    expect(pickEvents(feeds(), { now, known: [{ ...known[0], time: now - 12 * 86_400_000 }] })[0].event).toBe("cholera-isiolo");
+  });
+  it("keeps the same disease in two countries apart", () => {
+    const events = pickEvents([
+      ...readFeed(src("who-news"), rss(["Marburg outbreak declared in Ethiopia", "https://www.who.int/1", "Ethiopia", 3], ["Marburg outbreak declared in Tanzania", "https://www.who.int/2", "Tanzania", 3])),
+    ], { now });
+    expect(events.map((e: { event: string }) => e.event).sort()).toEqual(["marburg-ethiopia", "marburg-tanzania"]);
+  });
+  it("reads Atom and the WHO list", () => {
+    expect(readFeed(src("conversation-africa"), `<feed><entry><title>Why malaria is rising</title><link rel="alternate" type="text/html" href="https://theconversation.com/x"/><published>2026-12-26T08:00:00Z</published><summary>Text</summary></entry></feed>`)[0].url).toBe("https://theconversation.com/x");
+    expect(readFeed(src("who-don"), JSON.stringify({ value: [{ Title: "Nipah virus infection - India", UrlName: "2026-DON634", PublicationDateAndTime: "2026-12-18T10:00:00Z", Summary: "<p>Seven cases</p>" }] }))[0]).toMatchObject({ url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634", text: "Seven cases" });
+  });
+  it("takes the article and leaves the menus", () => expect(pageText("<nav><p>Menu</p></nav><article><h1>Title here</h1><p>First &amp; second.</p></article>")).toBe("Title here\nFirst & second."));
+});
+
+const filler = (n: number) => Array.from({ length: n }, (_, i) => `Health teams in the county visited homes and spoke with families about clean water, part ${"abcdefghij"[i % 10]}.`).join(" ");
+const good = () => cleanReport({ title: "Cholera in Isiolo: what the new outbreak means for families", summary: "Isiolo County has confirmed 40 cases of cholera and three deaths after floods. Here is how it spreads and what to do about it now.", section: "kenya", key: ["There are 40 cases.", "Three people died.", "Boil water."],
+  body: ["What is happening", "Why it is happening", "The response", "What this means for Kenya", "For medical students"].map((h) => `## ${h}\n\n${filler(14)}`).join("\n\n") });
+const sources = [{ name: "Ministry of Health, Kenya", url: "https://www.health.go.ke/a", title: "Cholera", date: "26 Dec 2026", official: true, text: "The ministry has confirmed forty cases, that is 40 patients, and three deaths in Isiolo County following heavy flooding along the river. ".repeat(3) }];
+
+describe("what a report must pass", () => {
+  it("accepts a full report in our own words", () => expect(problemsWith(good(), sources)).toEqual([]));
+  it("refuses short articles", () => expect(problemsWith({ ...good(), body: "## For medical students\n\nShort." }, sources).join()).toMatch(/at least 850/));
+  it("refuses a figure that no source has", () => {
+    expect(unsupportedNumbers({ ...good(), summary: "", key: [], body: "There were 57 cases and 13,392 tests." }, "13 392 tests")).toEqual(["57"]);
+    expect(numbersIn("13 392 and 13,392 and KSh 1,200,000")).toEqual(["13392", "1200000"]);
+  });
+  it("refuses copied sentences", () => {
+    const copied = { ...good(), body: good().body + "\n\nThree deaths in Isiolo County following heavy flooding along the river." };
+    expect(problemsWith(copied, sources).join()).toMatch(/Too close to Ministry of Health/);
+    expect(sharedRun("the cat sat on a mat", "a dog sat on a mat today").words).toBe("sat on a mat");
+  });
+  it("needs an official source or two separate ones", () => {
+    const press = { ...sources[0], official: false, url: "https://nation.africa/b" };
+    expect(problemsWith(good(), [press]).join()).toMatch(/two separate sources/);
+    expect(problemsWith(good(), [press, { ...press, url: "https://www.the-star.co.ke/x" }])).toEqual([]);
+  });
+  it("tells the writer what is wrong with a draft", async () => {
+    const r = await draftReport({ title: "Cholera", sources }, {}, (async () => ({ text: JSON.stringify({ ...good(), body: "Too short" }), model: "test" })) as never);
+    expect(r.data.problems!.length).toBeGreaterThan(1);
+  });
+});
+
+describe("saving a report", () => {
+  const db = (known: unknown[]) => { const calls: unknown[][] = []; const run = (async (s: TemplateStringsArray, ...v: unknown[]) => { calls.push([s.join("?"), ...v]); return /INSERT/.test(s.join("")) ? [{ id: "1", slug: v[1] }] : known; }) as never; return { run, calls }; };
+  it("saves with tags the page can read, and never repeats a picture", async () => {
+    const url = "https://upload.wikimedia.org/a.jpg";
+    const d = db([{ slug: "old", title: "Old", created_at: new Date().toISOString(), tags: toStoryRow({ ...good(), sources: [], pictures: [{ url }] }).tags }]);
+    const r = await saveReport({ report: good(), sources, event: "cholera-isiolo", topics: ["cholera"], pictures: [{ url }, { url: "https://upload.wikimedia.org/b.jpg", caption: "Clean water", credit: "CDC, Public domain", page: "https://commons.wikimedia.org/wiki/File:b.jpg" }] }, d.run);
+    expect(r.data).toMatchObject({ saved: true });
+    const info = readNewsTags(d.calls.at(-1)!.at(-1) as string[])!;
+    expect(info).toMatchObject({ section: "kenya", event: "cholera-isiolo", topics: ["cholera"], auto: true });
+    expect(info.pictures.map((p: { url: string }) => p.url)).toEqual(["https://upload.wikimedia.org/b.jpg"]);
+    expect(info.sources[0].name).toBe("Ministry of Health, Kenya");
+  });
+  it("skips an event that was covered this week and holds a faulty report", async () => {
+    const d = db([{ slug: "old", title: "Old", created_at: new Date().toISOString(), tags: ["news", "event:cholera-isiolo"] }]);
+    expect((await saveReport({ report: good(), sources, event: "cholera-isiolo" }, d.run)).data).toHaveProperty("skipped");
+    expect((await saveReport({ report: { ...good(), body: "x" }, sources }, d.run)).status).toBe(422);
+  });
+});
+
+describe("the first articles", () => {
+  const dir = "scripts/news/launch/";
+  const all = fs.readdirSync(dir).map((f) => [f, readReport(fs.readFileSync(dir + f, "utf8"))] as const);
+  it("there are at least ten, all complete", () => {
+    expect(all.length).toBeGreaterThanOrEqual(10);
+    for (const [f, r] of all) expect([f, problemsWith(r, null)]).toEqual([f, []]);
+    expect(new Set(all.map(([, r]) => (r as { slug: string }).slug)).size).toBe(all.length);
+  });
+  it("each has its own picture for the top and at least one more inside, none used twice", () => {
+    const urls = all.flatMap(([, r]) => r.pictures.map((p: { url: string }) => p.url));
+    expect(new Set(urls).size).toBe(urls.length);
+    for (const [f, r] of all) expect([f, r.pictures.length >= 2]).toEqual([f, true]);
+  });
+  it("links only to topic pages that exist", () => {
+    const have = new Set((JSON.parse(fs.readFileSync("public/topics/index.json", "utf8")) as { s: string }[]).map((t) => t.s));
+    expect(all.flatMap(([, r]) => r.topics).filter((t: string) => !have.has(t))).toEqual([]);
+  });
+});
+
+describe("pages for search engines", () => {
+  const row = { ...toStoryRow({ ...good(), slug: "cholera-isiolo", event: "e", sources: [{ name: "MoH", url: "https://www.health.go.ke/a" }], pictures: [], topics: ["cholera"] }), id: "1", created_at: new Date(now).toISOString() };
+  it("carries the whole article, its sources and NewsArticle data", () => {
+    const p = newsPage(row);
+    expect(p.canonical).toBe("https://www.ompathstudy.com/news/cholera-isiolo");
+    expect(p.body).toContain('<h2 id="the-response">'); expect(p.body).toContain("https://www.health.go.ke/a"); expect(p.body).toContain("/topic/cholera");
+    expect((p.schema[0] as { "@type": string })["@type"]).toBe("NewsArticle");
+  });
+  it("lists a section and only the last two days in the news sitemap", () => {
+    expect(newsListPage([row], "africa").body).not.toContain("/news/cholera-isiolo");
+    expect(newsListPage([row], "kenya").body).toContain("/news/cholera-isiolo");
+    expect(newsSitemap([row], now)).toContain("<news:title>"); expect(newsSitemap([row], now + 3 * 86_400_000)).not.toContain("<news:title>");
+  });
+  it("finds the common questions", () => expect(faq(toHtml("## Common questions\n\n**Is it safe?** Yes, when boiled.\n\n## Next"))).toEqual([{ q: "Is it safe?", a: "Yes, when boiled." }]));
+});
+
+it("chooses open pictures and leaves out maps, portraits and small files", () => {
+  const page = (index: number, title: string, over = {}) => ({ index, title: `File:${title}`, imageinfo: [{ width: 2000, height: 1200, mime: "image/jpeg", url: `https://upload.wikimedia.org/${title}`, thumburl: `https://thumb.wikimedia.org/${title}?x=1`, extmetadata: { LicenseShortName: { value: "CC BY 2.0" }, Artist: { value: "<a>NIAID</a>" }, ImageDescription: { value: "Virus particles seen under an electron microscope." } }, ...over }] });
+  const got = readPictures({ query: { pages: { a: page(1, "Map of cases.png"), b: page(2, "Small.jpg", { width: 400 }), c: page(3, "Virus.jpg") } } });
+  expect(got).toEqual([{ url: "https://upload.wikimedia.org/Virus.jpg", caption: "Virus particles seen under an electron microscope.", credit: "NIAID, CC BY 2.0", page: "https://commons.wikimedia.org/wiki/File%3AVirus.jpg" }]);
+});
+it("names an event by illness and place", () => expect(eventKey([{ diseases: ["mpox"], counties: [], places: ["germany"], kenya: false, bag: new Set() }] as never)).toBe("mpox-germany"));

@@ -93,7 +93,7 @@ export default async function handler(req, res) {
   });
 
   result.storiesSitemap = await check("stories-sitemap", async () => {
-    const response = await fetch("https://stories.ompathstudy.com/stories-sitemap.xml", { signal: AbortSignal.timeout(10000) });
+    const response = await fetch("https://www.ompathstudy.com/stories-sitemap.xml", { signal: AbortSignal.timeout(10000) });
     const xml = await response.text();
     return { ready: response.ok && response.headers.get("content-type")?.includes("xml") === true && xml.includes("<urlset"), status: response.status };
   });
@@ -105,7 +105,7 @@ export default async function handler(req, res) {
       ORDER BY created_at DESC LIMIT 1`);
     const slug = String(rows[0]?.slug || "");
     if (!slug) return { ready: false, reason: "No public story slug found." };
-    const response = await fetch("https://stories.ompathstudy.com/stories/" + encodeURIComponent(slug), {
+    const response = await fetch("https://www.ompathstudy.com/stories/" + encodeURIComponent(slug), {
       headers: { "user-agent": "Googlebot" },
       redirect: "follow",
       signal: AbortSignal.timeout(12000),
@@ -268,7 +268,7 @@ export default async function handler(req, res) {
   });
 
   result.storiesSitemap = await check("stories-sitemap", async () => {
-    const response = await fetch("https://stories.ompathstudy.com/stories-sitemap.xml", { signal: AbortSignal.timeout(10000) });
+    const response = await fetch("https://www.ompathstudy.com/stories-sitemap.xml", { signal: AbortSignal.timeout(10000) });
     return { ready: response.ok && response.headers.get("x-ompath-stories-sitemap") === "neon-v1", status: response.status, migrated: response.headers.get("x-ompath-stories-sitemap") === "neon-v1" };
   });
 

@@ -13,8 +13,11 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-const StoriesStandaloneApp = lazy(() => import("./StoriesStandaloneApp"));
-import StoriesRedirect from "@/components/StoriesRedirect";
+const Stories = lazy(() => import("./pages/Stories"));
+const StoryRead = lazy(() => import("./pages/StoryRead"));
+const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
+const News = lazy(() => import("./pages/News"));
+const NewsRead = lazy(() => import("./pages/NewsRead"));
 import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "@/hooks/useAuth";
@@ -40,7 +43,6 @@ import { AdminRoute, SignedInRoute, StudentRoute } from "@/components/AccessRout
 import AdminShell from "@/components/admin/AdminShell";
 import MaintenanceGate from "@/components/MaintenanceGate";
 
-const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
 /** A short exam link, /exams/<slug>, opens the exam. */
 const ExamLinkRedirect = () => { const { id } = useParams(); return <Navigate to={`/exams/${id}/start`} replace />; };
 const Index = lazy(() => import("./pages/Index"));
@@ -68,8 +70,6 @@ const ExamStart = lazy(() => import("./pages/ExamStart"));
 const McqSet = lazy(() => import("./pages/McqSet"));
 const McqHub = lazy(() => import("./pages/McqHub"));
 const AdminEditor = lazy(() => import("./pages/AdminEditor"));
-const Stories = lazy(() => import("./pages/Stories"));
-const StoryRead = lazy(() => import("./pages/StoryRead"));
 const EssayStudy = lazy(() => import("./pages/EssayStudy"));
 const Login = lazy(() => import("./pages/Login"));
 const AuthCallback = lazy(() => import("./pages/AuthCallback"));
@@ -388,11 +388,13 @@ const AnimatedRoutes = () => {
             <Route path="/admin/contests/operations" element={<AdminPage><ContestOperations /></AdminPage>} />
             <Route path="/admin/contests/rehearsal" element={<AdminPage><ContestRehearsal /></AdminPage>} />
             <Route path="/admin/contests/appeals" element={<AdminPage><ContestAppealsAdmin /></AdminPage>} />
-            <Route path="/stories" element={<StoriesRedirect />} />
-            <Route path="/stories/:id" element={<StoriesRedirect />} />
-            <Route path="/share-your-story" element={<StoriesRedirect />} />
-            <Route path="/finalists" element={<StoriesRedirect />} />
-            <Route path="/share-your-story/:who" element={<StoriesRedirect />} />
+            <Route path="/news" element={<News />} />
+            <Route path="/news/:slug" element={<NewsRead />} />
+            <Route path="/stories" element={<Stories />} />
+            <Route path="/stories/:id" element={<StoryRead />} />
+            <Route path="/share-your-story" element={<ShareYourStory />} />
+            <Route path="/finalists" element={<ShareYourStory audience="finalist" />} />
+            <Route path="/share-your-story/:who" element={<ShareYourStory />} />
             <Route path="/submit-story" element={<Navigate to="/stories?write=1" replace />} />
             <Route path="/essays" element={<Navigate to="/mcqs" replace />} />
             <Route path="/essays/:slug" element={<EssayStudy />} />
@@ -437,7 +439,6 @@ const AIPage = lazy(() => import("@/pages/OmpathAIPage"));
 const AdminPage = ({ children }: { children: React.ReactNode }) => <AdminRoute><AdminShell>{children}</AdminShell></AdminRoute>;
 
 const App = () => {
-  if (typeof window !== "undefined" && window.location.hostname === "stories.ompathstudy.com") return <Suspense fallback={<RouteLoader />}><StoriesStandaloneApp /></Suspense>;
   return (
   <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
     <QueryClientProvider client={queryClient}>

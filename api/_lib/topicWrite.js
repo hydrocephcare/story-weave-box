@@ -42,8 +42,9 @@ async function findTopicVisuals(name) {
       if (!OPEN_IMAGE_LICENCE.test(licence)) continue;
       const title = stripMetadata(image.extmetadata?.ImageDescription?.value) || String(file.title || "").replace(/^File:/, "").replace(/\.[a-z0-9]+$/i, "").replace(/_/g, " ");
       if (!CLINICAL_IMAGE.test(title + " " + file.title) || /army|navy|military|ceremony|building|campus|staff|team|portrait/i.test(title + " " + file.title)) continue;
-      const u = image.thumburl || image.url;
-      const full = image.url;
+      // Commons now hands out thumbnails from thumb.wikimedia.org with tracking parameters; the same file lives on the old address.
+      const u = String(image.thumburl || image.url).replace("https://thumb.wikimedia.org", "https://upload.wikimedia.org").split("?")[0];
+      const full = String(image.url).split("?")[0];
       const page = image.descriptionurl;
       try {
         if (new URL(u).protocol !== "https:" || new URL(u).hostname !== "upload.wikimedia.org" || new URL(full).protocol !== "https:" || new URL(full).hostname !== "upload.wikimedia.org" || new URL(page).protocol !== "https:" || new URL(page).hostname !== "commons.wikimedia.org") continue;

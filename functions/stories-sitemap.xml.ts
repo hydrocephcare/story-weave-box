@@ -3,7 +3,7 @@ import { neon } from "@neondatabase/serverless";
 type Env = { DATABASE_URL?: string };
 type Context = { request: Request; env: Env };
 
-const ORIGIN = "https://stories.ompathstudy.com";
+const ORIGIN = "https://www.ompathstudy.com";
 const escapeXml = (value: unknown) => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export const onRequestGet = async ({ env }: Context): Promise<Response> => {
@@ -15,21 +15,22 @@ export const onRequestGet = async ({ env }: Context): Promise<Response> => {
   }
 
   try {
-    const rows = await neon(env.DATABASE_URL)`SELECT id,title,slug,created_at,cover_image_url
+    const rows = await neon(env.DATABASE_URL)`SELECT id,title,slug,category,created_at,cover_image_url
       FROM public.stories
       WHERE published = true AND deleted_at IS NULL AND password_protected = false
         AND (scheduled_at IS NULL OR scheduled_at <= now())
       ORDER BY created_at DESC LIMIT 10000`;
 
     const urls = [
-      { loc: ORIGIN + "/" },
+      { loc: ORIGIN + "/news" },
+      ...["kenya", "africa", "world", "training"].map((s) => ({ loc: ORIGIN + "/news?section=" + s })),
       { loc: ORIGIN + "/stories" },
       { loc: ORIGIN + "/share-your-story" },
     ];
     for (const story of rows) {
       const slug = String(story.slug || story.id);
       urls.push({
-        loc: ORIGIN + "/stories/" + slug,
+        loc: ORIGIN + (story.category === "Health news" ? "/news/" : "/stories/") + slug,
         lastmod: story.created_at,
         image: story.cover_image_url || "",
         title: story.title || "",

@@ -47,7 +47,7 @@ const REDIRECTED = ["/blog/amebiasis-pathogenic-free-living-amebae-guide","/blog
 async function extraSitemap(req, res, mode, env = {}) {
   const SITE = "https://www.ompathstudy.com";
   if (mode === "stories") {
-    const STORY_SITE = "https://stories.ompathstudy.com";
+    const STORY_SITE = "https://www.ompathstudy.com";
     const databaseUrl = env.DATABASE_URL || process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
     if (!databaseUrl) {
       res.setHeader("Content-Type", "application/xml; charset=utf-8");
@@ -150,7 +150,7 @@ export default async function handler(req, res, env = {}) {
       return body.replace(new RegExp(`\\s*<url>\\s*<loc>${escaped}<\\/loc>[\\s\\S]*?<\\/url>`, "g"), "");
     }, rawXml);
 
-    // Story publishing now lives on stories.ompathstudy.com. Do not list the old OmpathStudy URLs here.
+    // Stories and health news are listed in stories-sitemap.xml.
     // Research pages are served by their dedicated research-sitemap.xml only.
     // Do not repeat them in all.xml, which robots.txt also discovers independently.
 

@@ -1,3 +1,4 @@
+import { NEWS_CATEGORY, newsListPage, newsPage } from "./_lib/newsPages.js";
 import mainOgMeta from "../api/og-meta.ts";
 import { neon } from "@neondatabase/serverless";
 import ensureUser from "../api/_lib/ensureUser.js";
@@ -17,7 +18,8 @@ import { handleDataApiCache } from "./_lib/dataApiCache.ts";
 type StoriesEnv = { DATABASE_URL?: string };
 type PagesContext = { request: Request; env: StoriesEnv; next: (input?: Request) => Promise<Response> };
 type StoryRow = { id:string; title:string; slug:string|null; content:string; category:string; created_at:string; cover_image_url?:string|null; meta_title?:string|null; meta_description?:string|null; tags?:string[]|null; reading_time_minutes?:number|null };
-const ORIGIN = "https://stories.ompathstudy.com";
+const ORIGIN = "https://www.ompathstudy.com";
+const OLD_STORIES_HOST = "stories.ompathstudy.com";
 const escapeHtml = (value:unknown) => String(value ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
 const plainText = (value:string) => String(value || "").replace(/<script[\s\S]*?<\/script>/gi," ").replace(/<style[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/\s+/g," ").trim();
 async function rows(env: StoriesEnv, sqlText: string, params: unknown[] = []): Promise<StoryRow[] | null> {
@@ -33,7 +35,7 @@ function documentHtml(title:string,description:string,canonical:string,body:stri
   const imageTag = image ? '<meta property="og:image" content="'+escapeHtml(image)+'"><meta name="twitter:image" content="'+escapeHtml(image)+'">' : "";
   const schemaJson = schema ? (JSON.stringify(schema) || "{}").replace(/</g,"\\u003c") : "";
   const schemaTag = schema ? '<script type="application/ld+json">'+schemaJson+'</script>' : "";
-  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escapeHtml(title)+'</title><meta name="description" content="'+escapeHtml(description)+'"><meta name="google-site-verification" content="WQ-oZVkclIKT-OInvOJdwY300YAl1L5qb2WVv1aERfw"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+escapeHtml(canonical)+'"><meta property="og:type" content="article"><meta property="og:site_name" content="Stories"><meta property="og:title" content="'+escapeHtml(title)+'"><meta property="og:description" content="'+escapeHtml(description)+'"><meta property="og:url" content="'+escapeHtml(canonical)+'"><meta name="twitter:card" content="summary_large_image">'+imageTag+schemaTag+'<style>body{max-width:850px;margin:40px auto;padding:0 20px;font:18px/1.75 Georgia,serif;color:#263b30}a{color:#315e47}h1{font-size:2.5rem;line-height:1.1}small{color:#64746a;font:13px Arial}</style></head><body><header><a href="/" style="font-weight:bold;font-size:24px;text-decoration:none">Stories.</a></header>'+body+'<footer><p><a href="/stories">Explore more stories</a> · <a href="/share-your-story">Share your story</a></p></footer></body></html>';
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escapeHtml(title)+'</title><meta name="description" content="'+escapeHtml(description)+'"><meta name="google-site-verification" content="WQ-oZVkclIKT-OInvOJdwY300YAl1L5qb2WVv1aERfw"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="'+escapeHtml(canonical)+'"><meta property="og:type" content="article"><meta property="og:site_name" content="OmpathStudy"><meta property="og:title" content="'+escapeHtml(title)+'"><meta property="og:description" content="'+escapeHtml(description)+'"><meta property="og:url" content="'+escapeHtml(canonical)+'"><meta name="twitter:card" content="summary_large_image">'+imageTag+schemaTag+'<style>body{max-width:850px;margin:40px auto;padding:0 20px;font:18px/1.75 Georgia,serif;color:#263b30}a{color:#315e47}h1{font-size:2.5rem;line-height:1.1}small{color:#64746a;font:13px Arial}</style></head><body><header><a href="/" style="font-weight:bold;font-size:24px;text-decoration:none">Stories.</a></header>'+body+'<footer><p><a href="/stories">Explore more stories</a> · <a href="/share-your-story">Share your story</a></p></footer></body></html>';
 }
 const MERGED_PAGES: Record<string, string> = { "/about": "/about-us", "/library": "/books", "/year-4/semester-one-exam-hub": "/exam-revision", "/exam-challenge": "/friend-zone" };
 export function keptAddress(path: string): string | null {
@@ -53,6 +55,12 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   const bot = /(bot|crawl|spider|google|bing|yandex|baidu|facebookexternalhit|whatsapp|telegram|discord|slack|linkedin|twitter|openseo-audit|ompathstudymonitor|inspectiontool)/i.test(ua);
   const host = url.hostname.toLowerCase();
 
+  // News and stories live on the main site since 27 Dec 2026. Every page of the old subdomain moved for good to the same address here.
+  if (host === OLD_STORIES_HOST && (request.method === "GET" || request.method === "HEAD") && !path.startsWith("/api/")) {
+    return new Response(null, { status: 301, headers: { location: ORIGIN + (path === "/" ? "/stories" : path) + url.search, "cache-control": "public, max-age=86400" } });
+  }
+  const storyPath = path === "/news" || path.startsWith("/news/") || path === "/stories" || path.startsWith("/stories/") || path === "/finalists" || path === "/share-your-story" || path.startsWith("/share-your-story/");
+
   // Explicitly dispatch critical application APIs from the root Pages middleware.
   // This keeps POST endpoints reachable even if a Pages route manifest or nested
   // function matcher accidentally omits /api/* routes.
@@ -69,7 +77,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   if (path === "/api/mcp") return publishingMcp(context as any);
 
   // Repeated posts that were taken down on 26 Dec 2026, and pages merged into another, send the reader to the copy that was kept.
-  if (host !== "stories.ompathstudy.com" && (request.method === "GET" || request.method === "HEAD")) {
+  if ((request.method === "GET" || request.method === "HEAD")) {
     const kept = keptAddress(path);
     if (kept) return new Response(null, { status: 301, headers: { location: new URL(kept, request.url).toString(), "cache-control": "public, max-age=3600" } });
   }
@@ -77,7 +85,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   // Browsers that visited before 25 Dec 2026 hold a permanent redirect from /papers to /papers/. The asset server now sends
   // /papers/ back to /papers, which loops for them, so a visitor asking for the slashed address is given the page itself.
   // Crawlers still get the redirect, and the page names the plain address as its canonical.
-  if (!bot && host !== "stories.ompathstudy.com" && (request.method === "GET" || request.method === "HEAD")
+  if (!bot && (request.method === "GET" || request.method === "HEAD")
     && path !== "/" && url.pathname.endsWith("/") && isPrerenderedStaticPath(path)) {
     const plain = new URL(request.url);
     plain.pathname = path;
@@ -86,7 +94,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
 
   // Main-site crawler rendering: keep article, MCQ, flashcard, exam and hub metadata
   // inside Cloudflare Pages Functions, with no external deployment rewrites.
-  if (host !== "stories.ompathstudy.com") {
+  if (!storyPath) {
     // Serve full build-time HTML directly to crawlers on routes that are already prerendered.
     // A page under a prerendered root only counts as prerendered if a built file really exists for it: new topics and papers
     // are created after the build, and the app shell that answers for them names the home page as its canonical.
@@ -125,7 +133,22 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     return rendered;
   }
 
-  if (!bot || (url.searchParams.has("write")) || !["/","/stories","/share-your-story","/finalists"].includes(path) && !path.startsWith("/stories/")) return context.next();
+  if (!bot || url.searchParams.has("write")) return context.next();
+  // health reports and guides
+  if (path === "/news" || path.startsWith("/news/")) {
+    const list = await rows(context.env, `SELECT id,title,slug,category,created_at,meta_description,cover_image_url,tags FROM public.stories WHERE category = $1 AND published = true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 200`, [NEWS_CATEGORY]);
+    if (list === null) return context.next();
+    const send = (page: any, status = 200) => new Response(documentHtml(page.title, page.description, page.canonical, page.body, page.image, page.schema), { status, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=60, s-maxage=300", "x-content-type-options": "nosniff" } });
+    if (path.startsWith("/news/")) {
+      const slug = decodeURIComponent(path.slice("/news/".length));
+      const report = (await rows(context.env, `SELECT id,title,slug,content,category,created_at,cover_image_url,meta_title,meta_description,tags FROM public.stories WHERE slug = $1 AND category = $2 AND published = true AND deleted_at IS NULL LIMIT 1`, [slug, NEWS_CATEGORY]))?.[0];
+      if (!report) return new Response(documentHtml("Article not found | OmpathStudy", "This article could not be found.", ORIGIN + path, "<h1>Article not found</h1><p><a href='/news'>All health news</a></p>"), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex" } });
+      return send(newsPage(report, list.filter((r) => r.slug !== report.slug).slice(0, 6)));
+    }
+    const page = newsListPage(list, url.searchParams.get("section") || "");
+    page.body += "</main>";
+    return send(page);
+  }
   if (path.startsWith("/stories/")) {
     const param = decodeURIComponent(path.slice("/stories/".length));
     const eligible = "published = true AND deleted_at IS NULL AND password_protected = false AND (scheduled_at IS NULL OR scheduled_at <= now())";
@@ -139,23 +162,24 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
       }
     }
     const story = found[0];
-    if (!story) return new Response(documentHtml("Story not found | Stories","This story could not be found.",ORIGIN+path,"<h1>Story not found</h1><p>The story may have been removed or is no longer published.</p>"),{status:404,headers:{"content-type":"text/html; charset=utf-8","x-robots-tag":"noindex"}});
+    if (!story) return new Response(documentHtml("Story not found | OmpathStudy","This story could not be found.",ORIGIN+path,"<h1>Story not found</h1><p>The story may have been removed or is no longer published.</p>"),{status:404,headers:{"content-type":"text/html; charset=utf-8","x-robots-tag":"noindex"}});
+    if (story.category === NEWS_CATEGORY && story.slug) return new Response(null, { status: 301, headers: { location: ORIGIN + "/news/" + story.slug } });
     const text = plainText(story.content || "");
     const description = String(story.meta_description || text.slice(0,160) || "Read an original story on Stories.").slice(0,160);
-    const title = String(story.meta_title || (story.title+" | Stories"));
+    const title = String(story.meta_title || (story.title+" | OmpathStudy"));
     const canonical = ORIGIN+"/stories/"+(story.slug || param);
     const body = "<article><p><small>"+escapeHtml(story.category || "Community story")+" · "+escapeHtml(story.reading_time_minutes || Math.max(1,Math.ceil(text.split(" ").length/220)))+" min read</small></p><h1>"+escapeHtml(story.title)+"</h1><p>"+escapeHtml(description)+"</p><article><p>"+escapeHtml(text.slice(0,100000))+"</p></article></article>";
-    const schema = {"@context":"https://schema.org","@type":"Article","headline":story.title,"description":description,"articleBody":text.slice(0,12000),"image":story.cover_image_url || undefined,"datePublished":story.created_at,"dateModified":story.created_at,"author":{"@type":"Person","name":"Community writer"},"publisher":{"@type":"Organization","name":"Stories","url":ORIGIN},"mainEntityOfPage":canonical};
+    const schema = {"@context":"https://schema.org","@type":"Article","headline":story.title,"description":description,"articleBody":text.slice(0,12000),"image":story.cover_image_url || undefined,"datePublished":story.created_at,"dateModified":story.created_at,"author":{"@type":"Person","name":"Community writer"},"publisher":{"@type":"Organization","name":"OmpathStudy","url":ORIGIN},"mainEntityOfPage":canonical};
     return new Response(documentHtml(title,description,canonical,body,story.cover_image_url || undefined,schema),{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=60, s-maxage=300","x-content-type-options":"nosniff"}});
   }
-  if (path === "/share-your-story" || path === "/finalists") {
-    const title = "Share your story | Stories";
+  if (path.startsWith("/share-your-story") || path === "/finalists") {
+    const title = "Share your story | OmpathStudy";
     const description = "Everyone has a story worth sharing. Publish personal experiences, ideas, knowledge and creative writing. Your name can stay private.";
     const body = "<h1>Your story deserves to be heard</h1><p>"+escapeHtml(description)+"</p><p><a href='/stories?write=1'>Start writing</a></p>";
     return new Response(documentHtml(title,description,ORIGIN+path,body),{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=60"}});
   }
   const recent = await rows(context.env, `SELECT id,title,slug,category,created_at,meta_description,cover_image_url,content FROM public.stories
-    WHERE published = true AND deleted_at IS NULL AND password_protected = false
+    WHERE category <> 'Health news' AND published = true AND deleted_at IS NULL AND password_protected = false
       AND (scheduled_at IS NULL OR scheduled_at <= now())
     ORDER BY created_at DESC LIMIT 20`);
   if (recent === null) return context.next();
@@ -163,9 +187,9 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     const slug = s.slug || s.id;
     return "<article><h2><a href='/stories/"+escapeHtml(slug)+"'>"+escapeHtml(s.title)+"</a></h2><small>"+escapeHtml(s.category || "Community story")+"</small><p>"+escapeHtml(s.meta_description || plainText(s.content || "").slice(0,180))+"</p></article>";
   }).join("");
-  const title = "Stories | Read and Publish Original Stories";
-  const description = "Personal experiences, ideas, knowledge and reflections from writers around the world. Read, discover and publish stories on every subject.";
-  const body = "<main><h1>Stories</h1><p>"+escapeHtml(description)+"</p><p><a href='/share-your-story'>Write for Stories</a></p><h2>Recently published</h2>"+(links || "<p>New stories will appear here soon.</p>")+"</main>";
-  const schema = {"@context":"https://schema.org","@type":"WebSite","name":"Stories","url":ORIGIN,"description":description,"publisher":{"@type":"Organization","name":"Stories"}};
-  return new Response(documentHtml(title,description,ORIGIN+"/",body,undefined,schema),{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=60, s-maxage=300","x-content-type-options":"nosniff"}});
+  const title = "Medical student stories | OmpathStudy";
+  const description = "Real experiences from medical school: clinical rotations, exams, first year and life as a finalist, written by the students who lived them.";
+  const body = "<main><h1>Student stories</h1><p>"+escapeHtml(description)+"</p><p><a href='/share-your-story'>Write for Stories</a></p><h2>Recently published</h2>"+(links || "<p>New stories will appear here soon.</p>")+"</main>";
+  const schema = {"@context":"https://schema.org","@type":"CollectionPage","name":"Student stories","url":ORIGIN+"/stories","description":description,"publisher":{"@type":"Organization","name":"OmpathStudy"}};
+  return new Response(documentHtml(title,description,ORIGIN+"/stories",body,undefined,schema),{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=60, s-maxage=300","x-content-type-options":"nosniff"}});
 };

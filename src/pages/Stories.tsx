@@ -14,6 +14,8 @@ import FinalistBadge from "@/components/FinalistBadge";
 import { authorFromTags, photoFromTags, uniFromTags } from "@/lib/storyAuthor";
 import { readSaved } from "@/lib/storyExtras";
 import { Bookmark } from "lucide-react";
+import { NEWS_CATEGORY } from "@/lib/news";
+import SectionTabs from "@/components/news/SectionTabs";
 
 interface Story {
   id: string;
@@ -140,7 +142,7 @@ export default function Stories() {
   const load = useCallback(() => {
     supabase.from("stories")
       .select("id,title,slug,category,created_at,cover_image_url,meta_description,reading_time_minutes,tags")
-      .eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(300)
+      .neq("category", NEWS_CATEGORY).eq("published", true).is("deleted_at", null).order("created_at", { ascending: false }).limit(300)
       .then(({ data }) => { setStories((data ?? []) as unknown as Story[]); setLoading(false); });
   }, []);
   useEffect(load, [load]);
@@ -189,13 +191,10 @@ export default function Stories() {
   const [first, ...rest] = filtered;
 
   return (
-    <div className="mx-auto max-w-5xl px-4 pb-24 pt-6 sm:px-6 sm:pt-10">
-      {/* Heading: short, so the stories are close to the top */}
+    <div className="mx-auto max-w-6xl px-5 pb-16 pt-7 sm:pt-9">
+      <SectionTabs title="Student stories" here="stories" />
       <section className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h1 className="font-serif text-3xl font-bold sm:text-4xl">Stories</h1>
-          <p className="mt-1 max-w-xl text-sm text-muted-foreground">Real experiences, ideas and perspectives from people everywhere. Read, then share yours. Your name can stay private.</p>
-        </div>
+        <p className="max-w-2xl text-lg text-foreground/75">Real experiences from medical school and beyond. Read, then share yours. Your name can stay private.</p>
         <button type="button" onClick={openWriter} className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-bold text-primary-foreground shadow-sm transition-transform active:scale-95"><PenLine className="h-4 w-4" /> Share your story</button>
       </section>
 

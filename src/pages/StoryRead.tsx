@@ -1,3 +1,4 @@
+import { NEWS_CATEGORY } from "@/lib/news";
 import { useState, useEffect, useRef } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
 import { Loader2, ArrowLeft, Clock, BookOpen, Share2 } from "lucide-react";
@@ -80,6 +81,7 @@ export default function StoryRead() {
     (storyId ? q.eq("id", storyId) : q.eq("slug", String(id)))
       .maybeSingle()
       .then(({ data }) => {
+        if (data?.category === NEWS_CATEGORY && data.slug) { navigate(`/news/${data.slug}`, { replace: true }); return; }
         setStory(data);
         setLoading(false);
         if (data) {
