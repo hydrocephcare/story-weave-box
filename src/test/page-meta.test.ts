@@ -40,4 +40,10 @@ describe("titles of notes and question sets", () => {
     const long = "Chest X-ray Interpretation Guide: ABCDE Approach for Medical Students and Junior Doctors: MCQs";
     for (const k of ["note", "mcqs", "flashcards", "essays"] as const) { const t = searchTitle(long, "Year 3: Introduction to Clinical Techniques", k); expect(t.length).toBeLessThanOrEqual(62); expect(t).not.toMatch(/\b(and|for|of)( MCQs)?$/); }
   });
+  it("keeps the date of a weekly exam, the only thing that tells two weeks apart", () => {
+    const t = (d: string) => searchTitle(`Weekly Year 3: Medical Microbiology II: Virology and Mycology Exam - ${d} (Sections B & C)`, "", "essays");
+    expect(t("November 20, 2026")).toBe("Medical Microbiology II Essays, 20 Nov 2026 | Year 3");
+    expect(t("27 November 2026")).toContain("27 Nov 2026");
+    expect(t("November 20, 2026").length).toBeLessThanOrEqual(62);
+  });
 });
