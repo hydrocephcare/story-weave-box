@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&family=Poppins:wght@700;800&display=block">
+<style>
+*{margin:0;box-sizing:border-box}
+:root{--ink:#0d242c;--soft:#1b3a44;--teal:#1a9c8e;--mint:#5eead4;--sun:#f68e1f;--paper:#fbf7ee;--rule:#d9d0bd}
+body{overflow:hidden;background:var(--ink)}
+#stage{position:relative;overflow:hidden;font-family:"Source Sans 3";color:var(--ink);-webkit-font-smoothing:antialiased}
+.s{position:absolute;inset:0;display:flex;will-change:transform;box-shadow:0 -30px 80px #0005}
+.v .s{flex-direction:column;padding:190px 84px 250px;gap:70px;justify-content:center}
+.h .s{flex-direction:row;padding:100px 130px;gap:100px;align-items:center}
+.h .s>div{flex:1}
+.h .s>.wide{flex:1.35}
+.ink{background:var(--ink);color:#fff}.teal{background:var(--teal);color:#fff}.sun{background:var(--sun)}.paper{background:var(--paper)}
+h1{font:800 150px/1.0 Poppins;letter-spacing:-.035em}
+h2{font:700 92px/1.06 "Source Serif 4";letter-spacing:-.015em;text-wrap:balance}
+.big{font:800 218px/.95 Poppins;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+p{font-size:46px;line-height:1.32;text-wrap:balance}
+.h h2{font-size:84px}.h p{font-size:40px}.h .big{font-size:200px}
+b.brand{font:700 52px/1 Poppins;letter-spacing:-.015em}
+.brand i{font-style:normal;color:var(--mint)}
+.top{position:absolute;top:90px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:36px}
+.h .top{top:58px;left:130px;right:130px;font-size:30px}.h .top .brand{font-size:40px}
+.opt{display:flex;align-items:center;gap:34px;padding:27px 0;border-bottom:3px solid var(--rule);font-weight:600;font-size:60px;position:relative}
+.opt:last-child{border:0}.opt span{font:700 50px Poppins;width:56px;color:#7a7566}
+.h .opt{font-size:54px;padding:22px 0}
+.opt svg{position:absolute;left:-26px;top:50%;width:112px;height:112px;margin-top:-56px;overflow:visible}
+.opt .t{position:absolute;right:0;left:auto;width:90px;height:90px;margin-top:-45px}
+path,ellipse{fill:none;stroke:#d63a2f;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.bars{display:flex;align-items:flex-end;gap:15px;height:640px}.h .bars{height:560px}
+.bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-weight:700;font-size:30px;gap:12px}
+.bars u{display:block;width:100%;background:#ffffff40;text-decoration:none}.bars .m u{background:var(--sun)}
+.note{background:var(--paper);color:var(--ink);padding:66px 60px;position:relative;box-shadow:0 30px 70px #0006}
+.note b{font:700 64px/1.12 "Source Serif 4";display:block}.note hr{border:0;height:14px;background:#e6decb;margin-top:30px;transform-origin:left}
+.wall{position:absolute;inset:-6%;display:grid;gap:18px}.v .wall{grid-template-columns:repeat(3,1fr)}.h .wall{grid-template-columns:repeat(6,1fr)}
+.wall figure{position:relative;overflow:hidden;background:var(--soft)}.v .wall figure{height:330px}.h .wall figure{height:300px}
+.wall img{width:100%;height:100%;object-fit:cover;display:block}
+.shade{position:absolute;inset:0;background:linear-gradient(#0d242c00 25%,#0d242cf5 68%)}
+.h .shade{background:linear-gradient(90deg,#0d242cfa 38%,#0d242c30 80%)}
+.v .s.over{justify-content:flex-end}
+.trio{display:flex;gap:44px;margin-top:44px}.trio div{border-top:6px solid var(--sun);padding-top:18px;flex:1;font-size:36px;line-height:1.2}.trio b{display:block;font:800 74px/1.1 Poppins;letter-spacing:-.03em}
+.mo{display:flex;flex-direction:column;gap:44px}.h .mo{gap:28px}.mo div{display:flex;gap:36px;font-size:46px;line-height:1.2;align-items:baseline}
+.h .mo div{font-size:40px}.mo b{flex:0 0 270px;font-weight:700;color:var(--ink)}.mo span{font-family:"Source Serif 4";font-weight:700;flex:1}
+.sun .opt span,.sun .opt span{color:var(--ink)}.sun path,.sun ellipse{stroke:var(--ink)}
+.v .opt{font-size:68px;padding:32px 0}.v .mo div{font-size:52px}.v .mo b{flex-basis:300px}.v p{font-size:50px}.v .bars{height:740px}.v .bars div{font-size:32px}
+</style></head><body><div id="stage"></div><script>
+const E=x=>1-Math.pow(1-x,3),C=x=>Math.max(0,Math.min(1,x)),IO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,F=n=>Math.round(n).toLocaleString("en-GB");
+const RING='<svg viewBox="0 0 112 112"><ellipse data-draw="AT" cx="54" cy="57" rx="47" ry="41" transform="rotate(-14 54 57)"/></svg>',TICK='<svg class="t" viewBox="0 0 90 90"><path data-draw="AT2" d="M8 50 L34 76 L84 12"/></svg>';
+const IMG="biochemistry anatomy haematology histology immunology medicine microbiology paediatrics parasitology pathology pharmacology physiology genetics surgery virology epidemiology obstetrics psychiatry".split(" ").filter(x=>x!=="anatomy");
+window.build=(d,W,H)=>{
+  const v=H>W,y=d.year,top=(r)=>`<div class="top"><b class="brand">Ompath<i>Study</i></b><span>${r}</span></div>`;
+  const q=(opts,right,at)=>opts.map((o,i)=>`<div class="opt" data-in="${.5+i*.18}">${o===right?RING.replace("AT",at)+TICK.replace("AT2",at+.45):""}<span>${"ABCD"[i]}</span>${o}</div>`).join("");
+  const round=n=>{const p=10**(String(Math.round(n)).length-1);return Math.round(n/p)*p};
+  const best=Object.entries(d.byYear).sort((a,b)=>b[1]-a[1])[0],months=Object.entries(d.months),top1=[...months].sort((a,b)=>b[1]-a[1])[0],mx=top1[1];
+  const full={Jan:"January",Feb:"February",Mar:"March",Apr:"April",May:"May",Jun:"June",Jul:"July",Aug:"August",Sep:"September",Oct:"October",Nov:"November",Dec:"December"};
+  const S=[
+  [0,`<section class="s paper"><div class="top" style="color:var(--ink)"><b class="brand" style="--mint:var(--teal)">Ompath<i>Study</i></b><span>End of year paper</span></div><div><h1 data-in=".1" style="font-size:${v?330:300}px;letter-spacing:-.06em;color:var(--teal)">${y}</h1><h1 data-in=".35">The Wrap</h1></div><div><p data-in=".9" style="border-top:5px solid;padding-top:36px"><b>Time allowed:</b> ${d.seconds} seconds</p><p data-in="1.2"><b>Instructions:</b> answer every question. We will mark it for you.</p></div></section>`],
+  [4.8,`<section class="s ink">${top(d.began.date)}<div><h2 data-in=".2">${d.began.line}</h2><p data-in=".6" style="margin-top:34px;color:#bcd3d6">${d.began.date}${d.began.first?", the day this site began":""}.</p></div><div><div class="note" data-in="1" data-tilt="-2.5"><b>${d.began.note}</b>${[100,92,97,60].map((w,i)=>`<hr data-grow="${1.6+i*.3}" style="width:${w}%">`).join("")}</div></div></section>`],
+  [10.8,`<section class="s teal">${top("Notes")}<div><div class="big" data-count="${d.notes}" data-at=".3">0</div><h2 data-in=".5">notes to read, and ${full[top1[0]]} was the busiest month.</h2></div><div class="bars">${months.map(([m,n],i)=>`<div class="${m===top1[0]?"m":""}"><span data-in="${1+i*.13}">${n}</span><u data-rise="${.8+i*.13}" data-h="${Math.max(1.2,n/mx*82)}"></u>${m}</div>`).join("")}</div></section>`],
+  [18,`<section class="s paper"><div class="top" style="--mint:var(--teal)"><b class="brand">Ompath<i>Study</i></b><span>Question 1</span></div><div><h2 data-in=".1">How many practice questions can you answer on OmpathStudy?</h2></div><div>${q([F(round(d.questions*.03)),F(round(d.questions*.3)),F(d.questions),F(round(d.questions*3))],F(d.questions),3)}<p data-in="4.3" style="margin-top:34px">In ${F(d.sets)} sets, with the answers.</p></div></section>`],
+  [25.2,`<section class="s sun"><div class="top" style="--mint:#fff"><b class="brand">Ompath<i>Study</i></b><span>Question 2</span></div><div><h2 data-in=".1">Which year has the most questions?</h2><p data-in="3.2" style="margin-top:36px;font-weight:600">${best[0]}, with ${F(best[1])}.</p></div><div style="--rule:#0d242c40">${q(Object.keys(d.byYear),best[0],2.3).replace(/color:#7a7566/g,"")}</div></section>`],
+  [31.2,`<section class="s ink over"><div class="wall" data-pan>${Array.from({length:v?24:24},(_,i)=>i<IMG.length?`<figure><img src="${window.BASE}/unit-img/${IMG[i]}.jpg"></figure>`:"").join("")}</div><div class="shade"></div><div class="wide" style="position:relative"><div class="big" data-count="${d.topics}" data-at=".4">0</div><h2 data-in=".6">topics in the library</h2><div class="trio"><div data-in="1.3"><b>${F(d.decks)}</b>flashcard decks</div><div data-in="1.6"><b>${F(d.essays)}</b>essay sets</div></div></div>${v?"":"<div></div>"}</section>`],
+  [37.2,`<section class="s paper"><div class="top" style="--mint:var(--teal)"><b class="brand">Ompath<i>Study</i></b><span>The year in order</span></div><div style="${v?"":"flex:.6"}"><h2 data-in=".1">Dates to remember</h2></div><div class="mo">${d.moments.map(([a,b],i)=>`<div data-in="${.5+i*.55}"><b style="color:var(--teal)">${a}</b><span>${b}</span></div>`).join("")}</div></section>`],
+  [43.2,`<section class="s ink"><div><h2 data-in=".1" style="font-size:${v?120:110}px">Thank you for studying with us.</h2><p data-in=".7" style="margin-top:40px;color:#bcd3d6">See you in ${y+1}.</p></div><div><p data-in="1.2"><b class="brand" style="font-size:${v?120:104}px">Ompath<i>Study</i></b></p><p data-in="1.5" style="margin-top:34px;font-weight:700;color:var(--sun)">www.ompathstudy.com</p></div></section>`]];
+  const st=document.getElementById("stage");st.className=v?"v":"h";st.style.width=W+"px";st.style.height=H+"px";st.innerHTML=S.map(s=>s[1]).join("");
+  const secs=[...st.querySelectorAll(".s")];
+  document.querySelectorAll("[data-draw]").forEach(e=>{e.L=e.getTotalLength()*1.02;e.style.strokeDasharray=e.L});
+  window.seek=t=>secs.forEach((s,i)=>{
+    const a=S[i][0],z=S[i+1]?S[i+1][0]+.7:99,l=t-a;
+    if(t<a||t>z){s.style.visibility="hidden";return}s.style.visibility="visible";
+    const e=i?IO(C(l/.7)):1;s.style.transform=i?`translateY(${(1-e)*102}%) rotate(${(1-e)*(i%2?2.5:-2.5)}deg)`:"";
+    const k=l-(i?.45:0);
+    s.querySelectorAll("[data-in]").forEach(x=>{const p=E(C((k-+x.dataset.in)/.55));x.style.opacity=p;x.style.transform=`translateY(${(1-p)*50}px) rotate(${(x.dataset.tilt||0)*p}deg)`});
+    s.querySelectorAll("[data-count]").forEach(x=>{x.textContent=F(+x.dataset.count*E(C((k-+x.dataset.at)/1.9)))});
+    s.querySelectorAll("[data-rise]").forEach(x=>{x.style.height=E(C((k-+x.dataset.rise)/.7))*+x.dataset.h+"%"});
+    s.querySelectorAll("[data-grow]").forEach(x=>{x.style.transform=`scaleX(${IO(C((k-+x.dataset.grow)/.6))})`});
+    s.querySelectorAll("[data-draw]").forEach(x=>{const p=IO(C((k-+x.dataset.draw)/.4));x.style.strokeDashoffset=x.L*(1-p);x.style.opacity=p>0?1:0});
+    const w=s.querySelector("[data-pan]");if(w)w.style.transform=`translateY(${-l*22}px)`;
+  });
+  return Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode())]).then(()=>1);
+};
+</script></body></html>

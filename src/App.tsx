@@ -16,6 +16,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 const Stories = lazy(() => import("./pages/Stories"));
 const StoryRead = lazy(() => import("./pages/StoryRead"));
 const ShareYourStory = lazy(() => import("./pages/ShareYourStory"));
+const WrapPage = lazy(() => import("./pages/WrapPage"));
 const News = lazy(() => import("./pages/News"));
 const NewsRead = lazy(() => import("./pages/NewsRead"));
 import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
@@ -388,6 +389,8 @@ const AnimatedRoutes = () => {
             <Route path="/admin/contests/operations" element={<AdminPage><ContestOperations /></AdminPage>} />
             <Route path="/admin/contests/rehearsal" element={<AdminPage><ContestRehearsal /></AdminPage>} />
             <Route path="/admin/contests/appeals" element={<AdminPage><ContestAppealsAdmin /></AdminPage>} />
+            <Route path="/wrap" element={<WrapPage />} />
+            <Route path="/wrap/:year" element={<WrapPage />} />
             <Route path="/news" element={<News />} />
             <Route path="/news/:slug" element={<NewsRead />} />
             <Route path="/stories" element={<Stories />} />

@@ -1,3 +1,4 @@
+import { wrapPage } from "./_lib/wrapPage.js";
 import { NEWS_CATEGORY, newsListPage, newsPage } from "./_lib/newsPages.js";
 import mainOgMeta from "../api/og-meta.ts";
 import { neon } from "@neondatabase/serverless";
@@ -59,7 +60,7 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
   if (host === OLD_STORIES_HOST && (request.method === "GET" || request.method === "HEAD") && !path.startsWith("/api/")) {
     return new Response(null, { status: 301, headers: { location: ORIGIN + (path === "/" ? "/stories" : path) + url.search, "cache-control": "public, max-age=86400" } });
   }
-  const storyPath = path === "/news" || path.startsWith("/news/") || path === "/stories" || path.startsWith("/stories/") || path === "/finalists" || path === "/share-your-story" || path.startsWith("/share-your-story/");
+  const storyPath = path === "/wrap" || path.startsWith("/wrap/") || path === "/news" || path.startsWith("/news/") || path === "/stories" || path.startsWith("/stories/") || path === "/finalists" || path === "/share-your-story" || path.startsWith("/share-your-story/");
 
   // Explicitly dispatch critical application APIs from the root Pages middleware.
   // This keeps POST endpoints reachable even if a Pages route manifest or nested
@@ -135,6 +136,11 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
 
   if (!bot || url.searchParams.has("write")) return context.next();
   // health reports and guides
+  if (path === "/wrap" || path.startsWith("/wrap/")) {
+    const page = wrapPage(path);
+    if (!page) return new Response(documentHtml("Page not found | OmpathStudy", "There is no Wrap for this year.", ORIGIN + path, "<h1>Page not found</h1><p><a href='/wrap'>The newest Wrap</a></p>"), { status: 404, headers: { "content-type": "text/html; charset=utf-8", "x-robots-tag": "noindex" } });
+    return new Response(documentHtml(page.title, page.description, page.canonical, page.body, page.image, page.schema), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } });
+  }
   if (path === "/news" || path.startsWith("/news/")) {
     const list = await rows(context.env, `SELECT id,title,slug,category,created_at,meta_description,cover_image_url,tags FROM public.stories WHERE category = $1 AND published = true AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 200`, [NEWS_CATEGORY]);
     if (list === null) return context.next();

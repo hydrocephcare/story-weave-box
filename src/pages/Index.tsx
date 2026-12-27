@@ -21,6 +21,7 @@ const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
 const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
 const DrugOfTheDay = lazy(() => import("@/components/DrugOfTheDay"));
 const HomeLatest = lazy(() => import("@/components/HomeLatest"));
+const HomeWrap = lazy(() => import("@/components/HomeWrap"));
 const HomeNews = lazy(() => import("@/components/HomeNews"));
 const HomeStories = lazy(() => import("@/components/HomeStories"));
 const ContestPromo = lazy(() => import("@/components/ContestPromo"));
@@ -197,6 +198,7 @@ export default function Index() {
         </div>
       </section>
 
+      <DeferredHomeSection minHeight={0}><HomeWrap /></DeferredHomeSection>
       <DeferredHomeSection minHeight={420}><HomeLatest year={year} /></DeferredHomeSection>
       <DeferredHomeSection minHeight={0}><HomeNews /></DeferredHomeSection>
 
