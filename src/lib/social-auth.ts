@@ -1,3 +1,4 @@
+import { inApp } from "@/lib/phoneApp";
 import { supabase } from "@/integrations/supabase/client";
 import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from "@/lib/supabase-config";
 
@@ -23,7 +24,8 @@ export async function signInWithGoogle(): Promise<{ redirected?: boolean; error?
     const { error } = await supabase.auth.signInWithOAuth({
       provider: "google",
       options: {
-        redirectTo: `${canonicalOrigin()}/auth/callback`,
+        // from the Android app, Google opens in the phone's browser and this mark brings the student back into the app
+        redirectTo: `${canonicalOrigin()}/auth/callback${inApp ? "?app_return=1" : ""}`,
         queryParams: { prompt: "select_account" },
       },
     });

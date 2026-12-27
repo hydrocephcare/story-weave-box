@@ -1,5 +1,6 @@
 import { Suspense, lazy, useEffect, useState } from "react";
 import { useVisitCounter } from "@/lib/analytics";
+import { inApp } from "@/lib/phoneApp";
 import RailLayout from "@/components/RailLayout";
 import SearchGate from "@/components/SearchGate";
 import UpdateNotifier from "@/components/UpdateNotifier";
@@ -265,7 +266,10 @@ const AnimatedRoutes = () => {
       <main className="relative isolate min-h-[100svh]">
         <Suspense fallback={<RouteLoader />}>
           <Routes location={location}>
-            <Route path="/" element={<Index />} />
+            <Route path="/" element={inApp ? <AppHome /> : <Index />} />
+            {/* the Android app's own tabs; on the web they lead to the matching pages */}
+            <Route path="/practice" element={inApp ? <AppPractice /> : <Navigate to="/mcqs" replace />} />
+            <Route path="/me" element={inApp ? <AppMe /> : <Navigate to="/account" replace />} />
             <Route path="/timetable-2026" element={<Navigate to="/timetable" replace />} />
             <Route path="/library/:year/*" element={<RailLayout><Library /></RailLayout>} />
             <Route path="/year-1-library" element={<LegacyLibraryRedirect slug="year-1" />} />
@@ -452,6 +456,11 @@ const AnimatedRoutes = () => {
   );
 };
 
+const AppFrame = lazy(() => import("@/app/AppFrame"));
+const AppHome = lazy(() => import("@/app/AppHome"));
+const AppPractice = lazy(() => import("@/app/AppPractice"));
+const AppMe = lazy(() => import("@/app/AppMe"));
+
 const AIPage = lazy(() => import("@/pages/OmpathAIPage"));
 
 const AdminPage = ({ children }: { children: React.ReactNode }) => <AdminRoute><AdminShell>{children}</AdminShell></AdminRoute>;
@@ -469,7 +478,7 @@ const App = () => {
             <ScrollToTop />
             <ReturnToNote />
             <ScrollProgressBar />
-            <BackToTopButton />
+            {!inApp && <BackToTopButton />}
             <ContentProtection />
             <PurchaseResume />
             <LearnerProfileGate />
@@ -489,11 +498,11 @@ const App = () => {
             <AiFailureWatcher />
             <AIGate />
             <AIPill />
-            <Navbar />
-            <DailyReminder />
+            {inApp ? <Suspense fallback={<div className="h-14 bg-[hsl(174,62%,22%)]" />}><AppFrame /></Suspense> : <Navbar />}
+            {!inApp && <DailyReminder />}
             <AnimatedRoutes />
             <AdminCopilotGate />
-            <SiteFooter />
+            {!inApp && <SiteFooter />}
             </MaintenanceGate>
           </BrowserRouter>
         </TooltipProvider>

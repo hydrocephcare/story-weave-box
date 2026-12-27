@@ -12,6 +12,7 @@ import { onRequest as aiHistory } from "./api/ai-history.js";
 import { onRequest as publishingMcp } from "./api/mcp.js";
 import { onRequest as topicWriteRoute } from "./api/topic-write.js";
 import aiHandler from "../api/ai.js";
+import { backToApp } from "./_lib/appReturn.ts";
 import mergedContent from "./_lib/mergedContent.json";
 import mergedTopics from "./_lib/mergedTopics.json";
 import { handleDataApiCache } from "./_lib/dataApiCache.ts";
@@ -61,6 +62,10 @@ export const onRequest = async (context:PagesContext):Promise<Response> => {
     return new Response(null, { status: 301, headers: { location: ORIGIN + (path === "/" ? "/stories" : path) + url.search, "cache-control": "public, max-age=86400" } });
   }
   const storyPath = path === "/wrap" || path.startsWith("/wrap/") || path === "/news" || path.startsWith("/news/") || path === "/stories" || path.startsWith("/stories/") || path === "/finalists" || path === "/share-your-story" || path.startsWith("/share-your-story/");
+
+  // Google sign-in started in the Android app comes back here in the phone's browser. Only the app can finish it, so nothing of the site is loaded:
+  // it would try the one-time key itself and use it up.
+  if (path === "/auth/callback" && url.searchParams.get("app_return") === "1" && !ua.includes("OmpathApp/")) return backToApp(url);
 
   // Explicitly dispatch critical application APIs from the root Pages middleware.
   // This keeps POST endpoints reachable even if a Pages route manifest or nested

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Loader2, CheckCircle2, ArrowRight } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
+import { inApp } from "@/lib/phoneApp";
 import { safePostLoginPath } from "@/lib/social-auth";
 
 /** Public landing page Google/OAuth returns to. Waits for the session, then continues. */
@@ -13,8 +14,8 @@ export default function AuthCallback() {
 
   useEffect(() => {
     const searchParams = new URLSearchParams(window.location.search);
-    const hasAppFlag =
-      searchParams.get("app_return") === "1" || searchParams.get("app") === "true";
+    const hasAppFlag = !inApp && (
+      searchParams.get("app_return") === "1" || searchParams.get("app") === "true");
     const hash = window.location.hash;
     const search = window.location.search;
 
@@ -22,7 +23,7 @@ export default function AuthCallback() {
     setAppDeepLink(deepLink);
 
     // If initiated from mobile app or mobile device callback
-    if (hasAppFlag || (hash && /Android|iPhone|iPad/i.test(navigator.userAgent))) {
+    if (hasAppFlag || (!inApp && hash && /Android|iPhone|iPad/i.test(navigator.userAgent))) {
       setIsAppReturn(true);
       setMessage("Returning to OmpathStudy app…");
 

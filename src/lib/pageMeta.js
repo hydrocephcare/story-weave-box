@@ -50,7 +50,7 @@ export const PAGE_META = {
 /** The student's own pages: real addresses, but with nothing in them for a search engine. */
 export const PRIVATE_PATHS = [
   "/admin", "/login", "/account", "/auth", "/my-revision", "/dashboard", "/performance", "/mistakes", "/smart-practice", "/my-week", "/revise",
-  "/revision-planner", "/revision-index", "/supplementary-revision", "/study-map", "/saved", "/review", "/my-uploads", "/learning", "/daily", "/must-knows",
+  "/revision-planner", "/revision-index", "/supplementary-revision", "/study-map", "/saved", "/review", "/my-uploads", "/learning", "/daily", "/practice", "/me", "/must-knows",
   "/source-library", "/unedited-uploads", "/submit-story", "/search", "/zone", "/challenge", "/exam-challenge", "/generated-flashcards", "/papers/archive",
   "/flashcards/today", "/pharmacology/quiz", "/clinical/mistakes", "/clinical/case", "/brand",
 ];
