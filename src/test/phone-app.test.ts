@@ -24,3 +24,17 @@ describe("the Android app", () => {
     expect(html).not.toContain("evil");
   });
 });
+
+describe("saving the app for use without internet", () => {
+  it("keeps the site's own files and public lists, never sign-in or other sites", async () => {
+    const { worthSaving } = await import("@/app/keepOffline");
+    const o = "https://www.ompathstudy.com";
+    for (const p of ["/assets/Blog-1.js", "/api/data-cache/articles?x=1", "/api/site-data?rpc=category_counts", "/photos/a.webp"]) expect(worthSaving(o + p, o), p).toBe(true);
+    for (const u of [o + "/api/paystack", o + "/api/neon-functions", o + "/login", "https://x.neonauth.aws.neon.tech/neondb/auth/get-session", "https://evil.example/assets/a.js", "nonsense"]) expect(worthSaving(u, o), u).toBe(false);
+  });
+  it("uses the same store name as the service worker", async () => {
+    const fs = await import("node:fs");
+    const name = /CACHE_NAME = "([^"]+)"/.exec(fs.readFileSync("public/sw.js", "utf8"))![1];
+    expect(fs.readFileSync("src/app/keepOffline.ts", "utf8")).toContain(`"${name}"`);
+  });
+});
