@@ -102,18 +102,24 @@ function dedupeNoteMcqs(items, existing=[]) {
 
 // Free AI tiers write about 60 tokens a second and one request may last under a minute, so a long list is
 // asked for in small pieces that run side by side, then merged. Each piece is tried twice.
-async function askInPieces(pieces, ask, parse) {
+export async function askInPieces(pieces, ask, parse) {
+  let answered = false, problem = null;
   const run = async (piece, index) => {
     await new Promise((resolve) => setTimeout(resolve, index * 300));
     for (let attempt = 0; attempt < 2; attempt++) {
-      try { const found = parse((await ask(piece, index)).text); if (found.length) return found; } catch { /* try once more */ }
+      try { const reply = await ask(piece, index); answered = true; const found = parse(reply.text); if (found.length) return found; } catch (error) { problem = error; /* try once more */ }
     }
     return [];
   };
-  return (await Promise.all(pieces.map(run))).flat();
+  const all = (await Promise.all(pieces.map(run))).flat();
+  // no writer answered at all: that is a busy AI, not a poor note, so say what really happened
+  if (!answered && problem) throw problem;
+  return all;
 }
 const MCQ_FOCUS = ["definition, causes and pathophysiology", "clinical features and diagnosis", "investigations and differential diagnosis", "management, pharmacology and complications"];
 const CARD_FOCUS = ["definition, causes and pathophysiology", "clinical features and classification", "investigations and differentials", "management, pharmacology, complications and prognosis"];
+/** The fewest usable questions worth saving: 8 for a new set, fewer when only a few were asked for to fill up an existing set. */
+export const fewestMcqs = (asked) => Math.max(Math.ceil(asked * 0.55), Math.min(8, asked - 2));
 async function generateNoteMcqs(article, env, count=16, avoid=[]) {
   const text=cleanStudyNote(article.content);
   const perPiece=Math.max(3,Math.ceil(count/6)), pieces=Array.from({length:Math.ceil(count/perPiece)},(_,i)=>Math.min(perPiece,count-i*perPiece));
@@ -126,7 +132,7 @@ AVOID REPEATING: ${avoid.slice(0,30).map(q=>String(q).slice(0,120)).join("\n")}
 SOURCE NOTE:
 ${text}`;
   let questions=await askInPieces(pieces,(n,i)=>askGroqDraft(make(n,i),{env,plain:true,timeoutMs:50000,maxTokens:2200}),parseNoteMcqs);
-  if(questions.length<Math.max(8,Math.floor(count*0.55)))throw new Error("MCQ generation returned too few valid questions.");
+  if(questions.length<fewestMcqs(count))throw new Error("MCQ generation returned too few valid questions.");
   const weak=questions.map((q,i)=>weakness(q).some(w=>w!=="recall")?i:-1).filter(i=>i>=0).slice(0,8);
   if(weak.length){try{const fixed=await hardenBatch(env,weak.map(i=>questions[i]),{subject:article.title+" ("+article.category+")"});weak.forEach((i,k)=>{if(fixed[k])questions[i]={...fixed[k]};});}catch{}}
   questions=placeNewQuestions(dedupeNoteMcqs(questions,avoid));
@@ -402,9 +408,16 @@ ${context}`;
         const have=Array.isArray(set.questions)?set.questions:[];
         const needed=Math.max(0,Math.min(20,Math.round(cleanStudyNote(article.content).length/500))-have.length);
         if(needed<4){await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify({topped:true,topup_note:"already enough"})]);return res.status(200).json({success:true,status:"already enough"});}
-        const extra=await generateNoteMcqs(article,aiEnv,Math.min(needed,16),have.map(q=>q.question));
+        let extra;
+        try{extra=await generateNoteMcqs(article,aiEnv,Math.min(needed,16),have.map(q=>q.question));}
+        catch(error){
+          // this set already has its questions: when no good extra ones can be made it is left as it is, so it does not block the sets behind it
+          if(!/too few valid|failed independent/i.test(String(error?.message)))throw error;
+          await getDb().query("UPDATE public.mcq_sets SET original_notes=$2,updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify({topped:true,topup_note:"no good extra questions"})]);
+          return res.status(200).json({success:true,status:"left as it is",title:set.title});
+        }
         const merged=[...have,...placeNewQuestions(dedupeNoteMcqs(extra.questions,have.map(q=>q.question)),{existing:have})];
-        await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,unit_id=COALESCE(unit_id,$5::uuid),updated_at=now()",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,JSON.stringify({topped:true,topup_note:"added "+(merged.length-have.length)}),article.unit_id]);
+        await getDb().query("UPDATE public.mcq_sets SET questions=$2::jsonb,meta_description=$3,original_notes=$4,unit_id=COALESCE(unit_id,$5::uuid),updated_at=now() WHERE id=$1::uuid",[set.id,JSON.stringify(merged),`${merged.length} practice MCQs with explanations on ${String(article.title).slice(0,70)}, written from Ompath Study notes.`,JSON.stringify({topped:true,topup_note:"added "+(merged.length-have.length)}),article.unit_id]);
         return res.status(200).json({success:true,status:"topped up",title:set.title,questions:merged.length});
       }
       const rows=await getDb().query("SELECT id,title,category,content,unit_id FROM public.articles WHERE id=$1::uuid AND published=true AND deleted_at IS NULL LIMIT 1",[candidate[0].id]);
