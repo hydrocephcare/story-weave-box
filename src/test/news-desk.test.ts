@@ -5,7 +5,7 @@ import { SOURCES } from "../../scripts/news/sources.mjs";
 import { readPictures } from "../../scripts/news/pictures.mjs";
 import { readNewsTags, readReport, toHtml, toStoryRow } from "../../api/_lib/newsHtml.js";
 import { numbersIn, problemsWith, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
-import { cleanReport, draftReport, saveReport } from "../../api/_lib/newsDesk.js";
+import { cleanReport, draftReport, publishLaunch, saveReport } from "../../api/_lib/newsDesk.js";
 import { faq, newsListPage, newsPage, newsSitemap } from "../../functions/_lib/newsPages.js";
 
 const now = Date.parse("2026-12-27T10:00:00Z");
@@ -141,3 +141,14 @@ it("chooses open pictures and leaves out maps, portraits and small files", () =>
   expect(got).toEqual([{ url: "https://upload.wikimedia.org/Virus.jpg", caption: "Virus particles seen under an electron microscope.", credit: "NIAID, CC BY 2.0", page: "https://commons.wikimedia.org/wiki/File%3AVirus.jpg" }]);
 });
 it("names an event by illness and place", () => expect(eventKey([{ diseases: ["mpox"], counties: [], places: ["germany"], kenya: false, bag: new Set() }] as never)).toBe("mpox-germany"));
+
+describe("articles written by hand", () => {
+  it("publishes only the ones that are not there yet, and none without a picture", async () => {
+    const row = (slug: string, cover = "https://upload.wikimedia.org/a.jpg") => ({ slug, title: slug, content: "<p>x</p>", cover_image_url: cover });
+    let inserts = 0;
+    const db = (s: TemplateStringsArray) => { if (/INSERT/.test(s[0])) inserts++; return Promise.resolve(/SELECT/.test(s[0]) ? [{ slug: "old" }] : []); };
+    const r = await publishLaunch(db as never, [row("old"), row("new"), row("bare", "")] as never);
+    expect(r.data).toEqual({ saved: ["new"], held: ["bare"], already: 1 });
+    expect(inserts).toBe(1);
+  });
+});

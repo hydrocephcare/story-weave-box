@@ -10,7 +10,7 @@ on:
       what:
         description: What to do
         type: choice
-        options: [news, guide, look]
+        options: [news, guide, look, launch]
         default: news
 permissions:
   contents: read
@@ -31,6 +31,7 @@ jobs:
         run: |
           case "${{ github.event.schedule == '50 5 * * *' && 'guide' || inputs.what || 'news' }}" in
             guide) node scripts/news/desk.mjs --guide ;;
+            launch) node scripts/news/launch.mjs --publish ;;
             look) node scripts/news/desk.mjs --look ;;
             *) node scripts/news/desk.mjs ;;
           esac

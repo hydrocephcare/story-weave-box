@@ -12,6 +12,7 @@ import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
 import { sweepBatch } from "./contentSweep.js";
 import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 import { newsTask } from "./newsDesk.js";
+import launch from "../../src/data/newsLaunch.json";
 
 const AUDIENCE = "ompathstudy-topic-maintenance";
 const REPOSITORY = "hydrocephcare/story-weave-box";
@@ -173,7 +174,7 @@ export default async function handler(req, res) {
 
 
     if (task.startsWith("news-")) {
-      const result = await newsTask(task, body, { db: getDb, env: aiEnv });
+      const result = await newsTask(task, body, { db: getDb, env: aiEnv, launch });
       if (result) return res.status(result.status).json(result.data);
     }
 
