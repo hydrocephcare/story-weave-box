@@ -47,4 +47,18 @@ describe("topic pages", () => {
     expect(loaded.some((topic) => topic.s === "asthma")).toBe(true);
     vi.unstubAllGlobals();
   });
+  it("asks for the topic list once, however many words on the page want it", async () => {
+    vi.resetModules();
+    const asked: string[] = [];
+    vi.stubGlobal("fetch", vi.fn(async (input: RequestInfo | URL) => {
+      if (String(input).includes("/topics/index.json")) asked.push(String(input));
+      await new Promise((done) => setTimeout(done, 5));
+      return { ok: true, json: async () => [{ s: "asthma", n: "Asthma", c: "Medicine", a: [], ai: 1, d: 1 }] } as Response;
+    }));
+    const fresh = await import("@/lib/topics");
+    const lists = await Promise.all(Array.from({ length: 50 }, () => fresh.loadTopicIndex()));
+    expect(asked).toHaveLength(1);
+    expect(lists.every((list) => list.length === 1)).toBe(true);
+    vi.unstubAllGlobals();
+  });
 });

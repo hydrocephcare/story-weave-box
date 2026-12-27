@@ -112,6 +112,8 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
     indexRefreshPromise = null;
   }
   if (!indexPromise) {
+    // Counted from the start of the request: otherwise every highlighted word on the page asks again until the first copy arrives.
+    indexLoadedAt = Date.now();
     let request: Promise<TopicIndexItem[]>;
     request = (async () => {
       const loaded = await getJson<TopicIndexItem[]>("/topics/index.json").catch(() => [] as TopicIndexItem[]);
@@ -151,7 +153,7 @@ export function loadTopicIndex(force = false): Promise<TopicIndexItem[]> {
       return built;
     })().then((list) => {
       indexLoadedAt = Date.now();
-      if (!list.length && !indexRefreshPromise && indexPromise === request) indexPromise = null;
+      if (!list.length) indexLoadedAt -= 5 * 60_000 - 20_000; // it did not arrive: a later reader may try again after 20 seconds
       return list;
     });
     indexPromise = request;

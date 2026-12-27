@@ -1236,7 +1236,7 @@ export default async function handler(req: Request): Promise<Response> {
       description = known.description;
       schemaJson = JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: title, description, url: absoluteUrl, isPartOf: { "@type": "WebSite", name: "Ompath Study", url: origin } });
       const label = (path: string) => (PAGE_META[path]?.title || STATIC_PAGE_META[path]?.title || "Year study materials").replace(/\s*\|.*$/, "");
-      bodyExtra = `<section><h2>Go on to</h2><ul>${known.links.filter((path) => path !== normalizedPath).map((path) => `<li><a href="${path}">${htmlEscape(label(path))}</a></li>`).join("")}</ul></section>`;
+      bodyExtra = (known.text || []).map((t: string) => `<p>${htmlEscape(t)}</p>`).join("") + `<section><h2>Go on to</h2><ul>${known.links.filter((path) => path !== normalizedPath).map((path) => `<li><a href="${path}">${htmlEscape(label(path))}</a></li>`).join("")}</ul></section>`;
       if (["/new-notes", "/recent", "/notes"].includes(normalizedPath)) bodyExtra += (await buildLiveIndexLinks("blog")).split("\n").slice(0, normalizedPath === "/notes" ? 1000 : 80).join("\n").replace(/(<\/li>)$/, "$1</ul></section>");
     } else if (!param && ["blog", "mcqs", "flashcards", "stories", "exams", "papers"].includes(section)) {
       const pages: Record<string, { title: string; description: string; keywords: string }> = {
