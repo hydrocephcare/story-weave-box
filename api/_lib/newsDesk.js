@@ -2,7 +2,7 @@
 // steps here are separate requests, so each stays inside the time a request may take.
 import { askGroqDraft, askGeminiReview, extractJson } from "../../supabase/functions/_shared/topicAi.js";
 import { NEWS_CATEGORY, SECTIONS, headingId, readNewsTags, toStoryRow } from "./newsHtml.js";
-import { MIN_WORDS, missingParts, problemsWith, repair } from "./newsRules.js";
+import { MIN_WORDS, closeSentences, missingParts, problemsWith, repair, swapSentences, wordCount } from "./newsRules.js";
 
 const clip = (v, n) => String(v ?? "").replace(/\s+\n/g, "\n").trim().slice(0, n);
 export function cleanSources(list) {
@@ -18,9 +18,9 @@ const VOICE = `HOW TO WRITE
 - Say early who is affected, where and when. Use exact dates, never "today" or "yesterday".`;
 
 export function draftPrompt({ kind = "news", title, sources, date }) {
-  const guide = kind === "guide";
+  const guide = kind === "guide", health = kind === "health";
   return `You write for a medical education site read by health students and the public in Kenya. Today is ${date}.
-${guide ? `Write a practical, complete guide on: ${title}.` : `Write a full news explainer about this event: ${title}.`}
+${guide ? `Write a practical, complete guide on: ${title}.` : health ? `Write a complete, practical explainer for the public and for students in Kenya: ${title}.` : `Write a full news explainer about this event: ${title}.`}
 
 ${VOICE}
 
@@ -31,6 +31,11 @@ ${guide ? `- Two opening paragraphs that answer the reader's question at once.
 - 6 to 9 headed sections that follow what a reader needs next: who it is for, requirements, steps in order, costs or dates if the sources give them, common mistakes, what to do if it does not work out.
 - At least one table and one list of steps.
 - A last section headed "## Common questions" with four short questions in bold, each followed by its answer.`
+  : health ? `- Two opening paragraphs: what it is, and why it matters to a reader in Kenya.
+- A headed section with the key figures in a table, only from the sources.
+- Headed sections on the causes and who is at risk, the signs to look for, when to go to a health facility at once, how it is found and treated, and how to prevent it.
+- "## What this means for Kenya" with practical advice.
+- "## For medical students" with 250 to 350 words of accurate exam-level teaching: mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.`
   : `- Two opening paragraphs with the facts that matter most.
 - A headed section with the key figures in a table.
 - Headed sections on what is happening, why it is happening, the response so far, and what is still unknown.
@@ -77,12 +82,31 @@ export async function draftReport(body, env, ask = askGroqDraft) {
   const date = new Date().toISOString().slice(0, 10);
   const prompt = body.report && Array.isArray(body.issues) && body.issues.length
     ? fixPrompt({ report: cleanReport(body.report), issues: body.issues.map((x) => clip(x, 400)).slice(0, 12), sources, date })
-    : draftPrompt({ kind: body.kind === "guide" ? "guide" : "news", title: clip(body.title, 200), sources, date });
+    : draftPrompt({ kind: ["guide", "health"].includes(body.kind) ? body.kind : "news", title: clip(body.title, 200), sources, date });
   const answer = await ask(prompt, { env, timeoutMs: 80000, maxTokens: 6500, temperature: 0.45 });
   let report = cleanReport(extractJson(answer.text));
-  if (body.kind === "guide") report.section = "training";
+  if (body.report) {
+    // a correction that forgets a field, or gives back half an article, does not undo what was already there
+    const old = cleanReport(body.report);
+    for (const k of ["title", "summary", "section"]) report[k] ||= old[k];
+    if (report.key.length < 3) report.key = old.key;
+    if (wordCount(report.body) < wordCount(old.body) * 0.8) report.body = old.body;
+  }
+  report.section = body.kind === "guide" ? "training" : body.kind === "health" ? "health" : SECTIONS[body.section] ? body.section : report.section || "world";
   report = repair(report, sources);
   return { status: 200, data: { report, problems: problemsWith(report, sources), model: answer.model } };
+}
+
+/** Gives new wording to only those sentences that follow a source too closely. On the last try, one that stays too close is taken out. */
+export async function rewordReport(body, env, ask = askGroqDraft) {
+  const sources = cleanSources(body.sources), report = cleanReport(body.report), list = closeSentences(report, sources).slice(0, 14);
+  if (!list.length) return { status: 200, data: { report, problems: problemsWith(report, sources) } };
+  const answer = await ask(`Say each numbered text again in your own words for a health education site. Keep every fact, name and figure and add nothing. Change the order of the ideas and the shape of the sentence, so that no more than five words in a row stay the same; a long official name may be split or shortened. Keep a leading "- " or the "| a | b |" shape of a table row. No long dashes.
+Reply with ONLY one JSON object: {"lines":["text 1","text 2"]} with ${list.length} texts in the same order.
+
+${list.map((c, i) => `${i + 1}. ${c.text}`).join("\n")}`, { env, timeoutMs: 60000, maxTokens: 3000, temperature: 0.6 });
+  const whole = repair(swapSentences(report, list, extractJson(answer.text)?.lines || [], body.last === true, sources), sources);
+  return { status: 200, data: { report: whole, problems: problemsWith(whole, sources), model: answer.model } };
 }
 
 /** Writes only the parts that are missing and puts them in their place, because asking for the whole article again rarely makes it longer. */
@@ -179,6 +203,7 @@ export async function publishLaunch(db, rows) {
 export async function newsTask(task, body, { db, env, launch = [] }) {
   if (task === "news-known") return { status: 200, data: { reports: await knownReports(db()) } };
   if (task === "news-draft") return draftReport(body, env);
+  if (task === "news-reword") return rewordReport(body, env);
   if (task === "news-grow") return growReport(body, env);
   if (task === "news-check") return checkReport(body, env);
   if (task === "news-launch") return publishLaunch(db(), launch);

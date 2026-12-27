@@ -4,7 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { NEWS_CATEGORY, SECTIONS, readNewsTags } from "../../api/_lib/newsHtml.js";
 
 export { NEWS_CATEGORY, SECTIONS };
-export type SectionKey = "kenya" | "africa" | "world" | "training";
+export type SectionKey = "kenya" | "africa" | "world" | "health" | "training";
 export type NewsRow = { id: string; title: string; slug: string; content?: string; category: string; created_at: string; cover_image_url: string | null; meta_title?: string | null; meta_description: string | null; reading_time_minutes: number | null; tags: string[] | null };
 export type NewsInfo = { section: SectionKey; event: string; updated: string; key: string[]; sources: { name: string; url: string }[]; pictures: { url: string; caption: string; credit: string; page: string }[]; topics: string[]; auto: boolean };
 export type News = NewsRow & { info: NewsInfo };
