@@ -114,24 +114,24 @@ const ankiFaqSchema = { "@context": "https://schema.org", "@type": "FAQPage", ma
 // Pages whose text lives in React components. Without an entry here crawlers were given the site-wide title.
 Object.assign(STATIC_PAGE_META, {
   "/anki-card-maker": {
-    title: "Anki Card Maker: turn lectures into Anki flashcards",
-    description: "A free Windows app that turns your PDFs, slides and notes into Anki flashcards in minutes. Built by a medical student for medical students.",
+    title: "Anki Card Maker | Create flashcards from lecture materials",
+    description: "Create Anki flashcards from PDF, PowerPoint and Word lecture materials with OmpathStudy Anki Card Maker.",
     links: ["/anki-for-medical-students", "/anki-card-maker/blog", "/flashcards", "/mcqs", "/blog"],
     body: `<h2>Turn your lectures into Anki cards</h2><p>OmpathStudy Anki Card Maker helps you prepare Anki flashcards from PDF, PowerPoint and Word lecture materials. It runs on Windows 10 or 11 and works with the free Anki desktop app.</p><ul><li>Reads PDFs, PowerPoints and Word documents, or whole folders of lectures.</li><li>Makes concept cards with structured questions, plus cloze cards for the key facts.</li><li>Puts the cards in the deck you choose, with tags and the source slide.</li><li>Uses your own free AI key from Groq, Gemini and others, so there is no subscription.</li></ul><h2>Set up in four steps</h2><ol><li>Install Anki and add the AnkiConnect add-on (code 2055492159).</li><li>Download and run the installer.</li><li>Add a free AI key.</li><li>Drop in a lecture and press Generate.</li></ol><p>Always check the cards. AI can make mistakes, especially with drug doses and clinical details.</p>${ankiFaqHtml}`,
     schema: [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Anki Card Maker", applicationCategory: "EducationalApplication", operatingSystem: "Windows 10, Windows 11", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, url: "https://www.ompathstudy.com/anki-card-maker" }, ankiFaqSchema],
   },
   "/anki-for-medical-students": {
-    title: "Anki for medical students: how to make flashcards from lectures fast",
-    description: "What Anki is, why spaced repetition works for medicine, how to write good cards, and a free tool that turns PDFs and slides into Anki cards automatically.",
+    title: "Anki for medical students: using flashcards for revision",
+    description: "A practical guide to Anki, active recall, spaced repetition and creating effective flashcards for medical study.",
     links: ["/anki-card-maker", "/anki-card-maker/blog", "/flashcards", "/mcqs", "/blog"],
     body: `<h2>What Anki is, in one minute</h2><p>Anki is a free flashcard app. You see the question, try to recall the answer from memory, then check. Anki shows the card again soon if it was hard, and much later if it was easy. That schedule is called spaced repetition.</p><h2>How to write a good card</h2><ul><li>One idea per card.</li><li>Ask a real question.</li><li>Use cloze cards for facts you must know cold, such as cut-offs and drug names.</li><li>Tag by unit and lecture.</li></ul><h2>Turn PDFs and slides into Anki cards automatically</h2><p>OmpathStudy Anki Card Maker is a free Windows companion app. Use a PDF, PowerPoint or Word file to prepare flashcards and add them to the Anki deck you select.</p>${ankiFaqHtml}`,
     schema: [ankiFaqSchema],
   },
   "/anki-card-maker/blog": {
-    title: "I got tired of making Anki cards by hand, so I built a tool that does it",
+    title: "OmpathStudy Anki Card Maker: creating cards from lecture materials",
     description: "How OmpathStudy Anki Card Maker prepares flashcards from lecture materials, how to set it up, and how to review generated cards safely.",
     links: ["/anki-card-maker", "/anki-for-medical-students", "/flashcards", "/blog"],
-    body: `<p>If you study medicine, you know the problem. You sit through a lecture, you get a 90-slide PowerPoint, and you promise yourself you will make flashcards tonight. Then it is midnight. You have made six cards.</p><h2>What it does</h2><p>You give it your lecture file: a PDF, a PowerPoint or a Word document. It reads the content and builds cards straight into your own Anki.</p><h2>Be careful with AI cards</h2><p>AI makes mistakes. Treat the cards as a first draft, check anything with a number in it, and fix or delete a card the moment it looks wrong.</p>`,
+    body: `<p>Preparing useful flashcards from lecture slides and notes can take time, especially when several lectures need to be covered. OmpathStudy Anki Card Maker helps reduce the repetitive work of preparing cards while keeping the finished material in your own Anki collection.</p><h2>What it does</h2><p>Select a PDF, PowerPoint presentation or Word document, or choose a folder of lecture files. The app prepares concept question-and-answer cards and cloze cards, then sends them to the Anki deck you select.</p><h2>Review generated cards carefully</h2><p>AI-generated cards can contain errors. Check the content against your lecture notes and trusted references before relying on it.</p>`,
   },
   "/exam-revision": {
     title: "Exam revision by CAT: past papers, MCQs and essays in one place",
