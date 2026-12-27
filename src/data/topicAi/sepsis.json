@@ -479,5 +479,487 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "Sepsis means the body’s response to an infection injures its own organs. Septic shock is sepsis with very low blood pressure that needs medicines to raise it, plus a high blood lactate. Start by finding the likely infection and checking how sick the patient is.",
+    "b": [
+     "Ask about fever, chills, rigors, cough, shortness of breath, pain passing urine, diarrhoea, abdominal pain, recent wounds, burns, line or catheter insertion, recent abortion or childbirth, and recent malaria or TB treatment.",
+     "Ask about diabetes, HIV, malnutrition, chemotherapy, steroids, indwelling devices, recent hospitalisation, and travel to malaria-endemic areas.",
+     "Check responsiveness, speech, and whether the patient knows person, place and time; new confusion may be the first sign of sepsis.",
+     "Measure respiratory rate, heart rate, blood pressure, temperature, oxygen saturation, and capillary refill time; calculate qSOFA from altered mentation, low blood pressure and high respiratory rate.",
+     "Look for a source: examine the throat, chest, abdomen, skin, wounds, line sites, joints, and genital or urinary tract.",
+     "Check jugular venous pressure, heart sounds, lung fields, liver edge, and limb perfusion; warm shock has bounding pulses, cold shock has weak pulses and cool limbs.",
+     "A bedside test cannot identify the organism, confirm the source, or replace blood cultures and lactate."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Tests help confirm infection, find organ failure, guide fluids and antibiotics, and track response. In low-resource settings, treat on clinical suspicion when tests are unavailable.",
+    "t": [
+     {
+      "a": "Blood cultures (two sets before antibiotics)",
+      "b": "Answers whether bacteria or fungi are in the blood. Positive growth supports sepsis; negative does not exclude it. Send before antibiotics, but do not delay treatment."
+     },
+     {
+      "a": "Full blood count",
+      "b": "Answers whether there is infection or marrow stress. High white cells, low white cells, or many immature forms support sepsis; low platelets suggest organ dysfunction."
+     },
+     {
+      "a": "Blood lactate",
+      "b": "Answers whether tissues are poorly perfused. 2 mmol/L or higher with hypotension defines septic shock; higher lactate means greater risk."
+     },
+     {
+      "a": "Urea, creatinine, electrolytes",
+      "b": "Answers whether kidneys are failing. Rising creatinine or falling urine output indicates acute kidney injury."
+     },
+     {
+      "a": "Liver tests and bilirubin",
+      "b": "Answers whether the liver is involved. High bilirubin or transaminases suggest hepatic dysfunction."
+     },
+     {
+      "a": "Arterial blood gas or venous gas",
+      "b": "Answers oxygenation and acid-base status. Low PaO2/FiO2 ratio suggests ARDS; low pH with high lactate suggests metabolic acidosis."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Answers whether pneumonia or fluid in the lungs is present. Consolidation supports a pulmonary source; bilateral infiltrates suggest ARDS."
+     },
+     {
+      "a": "Urine dipstick and microscopy",
+      "b": "Answers whether urinary tract infection is present. Nitrites, leucocytes or bacteria support the diagnosis."
+     },
+     {
+      "a": "Malaria rapid test or blood smear",
+      "b": "Answers whether Plasmodium falciparum is present. Positive result in a febrile patient from an endemic area requires urgent antimalarial treatment."
+     },
+     {
+      "a": "When lactate or blood gas is unavailable",
+      "b": "Use capillary refill, pulse quality, blood pressure, urine output and mental status to judge perfusion and shock."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Sepsis is diagnosed when infection causes new organ dysfunction. Septic shock is the most severe form and needs urgent vasopressors and lactate-guided care.",
+    "b": [
+     "Sepsis: suspected or confirmed infection plus an increase of 2 or more points in the SOFA score.",
+     "Septic shock: sepsis with vasopressors needed to keep mean arterial pressure at 65 mmHg or higher and blood lactate 2 mmol/L or higher despite adequate fluids.",
+     "qSOFA: altered mentation, respiratory rate 22 or more per minute, and systolic blood pressure 100 mmHg or less; 2 or more points suggest higher risk outside intensive care.",
+     "SOFA assesses respiration, coagulation, liver, circulation, central nervous system and kidneys; each organ scores 0 to 4.",
+     "Classify by organ failure count: no organ failure, single organ failure, or multiple organ dysfunction syndrome.",
+     "Hypoperfusion signs include lactate 2 mmol/L or higher, low urine output, altered consciousness, mottled skin, and prolonged capillary refill.",
+     "Reassess after fluids and antibiotics; worsening organ scores mean escalation to intensive care if available."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several illnesses mimic sepsis with fever, low blood pressure and organ dysfunction. Look for distinguishing features before labelling every sick patient as septic.",
+    "t": [
+     {
+      "a": "Severe malaria",
+      "b": "Points to it: endemic area, positive smear or rapid test, anaemia, hypoglycaemia. Separate: treat malaria empirically while sepsis work-up continues."
+     },
+     {
+      "a": "Disseminated TB",
+      "b": "Points to it: chronic fever, weight loss, cough, known TB exposure. Separate: sepsis is acute; TB usually has a subacute course and chest or nodal findings."
+     },
+     {
+      "a": "Acute pancreatitis",
+      "b": "Points to it: severe upper abdominal pain radiating to the back, vomiting, high amylase or lipase. Separate: abdominal source is primary, not infection."
+     },
+     {
+      "a": "Anaphylaxis",
+      "b": "Points to it: sudden collapse after drug, food or sting, urticaria, wheeze, angioedema. Separate: rapid onset after exposure and response to adrenaline."
+     },
+     {
+      "a": "Adrenal crisis",
+      "b": "Points to it: hypotension unresponsive to fluids, known steroid use or Addison disease, hyponatraemia. Separate: history of adrenal insufficiency and rapid response to hydrocortisone."
+     },
+     {
+      "a": "Acute myocardial infarction",
+      "b": "Points to it: chest pain, ECG changes, troponin rise. Separate: cardiac ischaemia rather than infection as the cause of shock."
+     },
+     {
+      "a": "Drug fever or transfusion reaction",
+      "b": "Points to it: fever after new drug or blood transfusion, rash, eosinophilia. Separate: temporal relation to drug or transfusion and no focus of infection."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: sepsis means the body’s reaction to an infection is injuring its own organs. The first goals are to find and treat the infection, support breathing and circulation, and watch closely so the patient can be moved to a higher level of care before organs fail. Technical framing: use Sepsis-3 definitions—sepsis is life-threatening organ dysfunction from a dysregulated host response to infection, shown by an increase in SOFA score of two or more points; septic shock is sepsis with vasopressor requirement to maintain mean arterial pressure and blood lactate greater than 2 mmol/L despite adequate fluid resuscitation. qSOFA is a bedside prompt outside intensive care: altered mentation, systolic blood pressure 100 mmHg or less, or respiratory rate 22 breaths per minute or more; two or more points suggest higher risk and should trigger urgent assessment. Start the sepsis ladder immediately: recognise, obtain cultures if it does not delay treatment, give broad-spectrum intravenous antibiotics within the first hour, begin source control, give intravenous fluids for hypotension or lactate 4 mmol/L or more, start vasopressors if hypotension persists, then admit to the highest-dependency area available and escalate early.",
+    "b": [
+     "Recognise sepsis early using qSOFA at the bedside and SOFA in hospital; do not wait for SIRS criteria.",
+     "Obtain blood cultures and other relevant cultures before antibiotics only if this does not delay treatment by more than 45 minutes.",
+     "Give broad-spectrum intravenous antibiotics within the first hour of recognition; cover likely local pathogens including Gram-negative rods and consider malaria in endemic areas.",
+     "Identify and control the source early: drain abscesses, remove infected lines or catheters, and obtain surgical opinion for perforated viscus or necrotising infection.",
+     "Give intravenous crystalloid fluid boluses for hypotension or lactate 4 mmol/L or more, reassessing after each bolus for fluid overload.",
+     "Start norepinephrine as first-line vasopressor when hypotension persists despite fluids; add vasopressin as second-line if the dose is high.",
+     "Consider hydrocortisone only when septic shock requires high-dose vasopressors and blood pressure remains inadequate.",
+     "Monitor urine output, lactate, consciousness, oxygen saturation and blood pressure frequently; escalate to intensive care or refer early if organ dysfunction worsens."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: the medicines used in sepsis can save lives, but they can also cause harm—antibiotics may trigger allergy or diarrhoea, fluids can flood the lungs, and vasopressors can reduce blood flow to the fingers, toes or gut. Watching for these effects and acting quickly is part of safe care. Technical framing: broad-spectrum antibiotics cover Gram-positive and Gram-negative organisms but may cause hypersensitivity, Clostridioides difficile infection, nephrotoxicity with aminoglycosides or glycopeptides, and neurotoxicity at high concentrations. Intravenous crystalloids can cause dilutional coagulopathy, interstitial oedema and pulmonary oedema if given without reassessment. Norepinephrine causes peripheral and splanchnic vasoconstriction, potentially leading to digital ischaemia and mesenteric hypoperfusion; extravasation can cause local tissue necrosis. Hydrocortisone may cause hyperglycaemia, secondary infection and gastrointestinal bleeding. Vasopressin can cause digital ischaemia and mesenteric ischaemia at high doses.",
+    "b": [
+     "Stop the antibiotic and give urgent treatment if anaphylaxis occurs: airway swelling, wheeze, hypotension or widespread rash.",
+     "Review antibiotic choice when culture results return; narrow therapy to reduce resistance and toxicity.",
+     "Check renal function before and during aminoglycoside or glycopeptide use; avoid if kidney failure is present unless essential and monitored.",
+     "Stop or slow fluids if the patient develops crackles, raised jugular venous pressure, hepatomegaly or worsening oxygenation.",
+     "Check the limb receiving norepinephrine regularly; if the hand or foot becomes cold, pale or painful, seek urgent help and consider central access.",
+     "Monitor blood glucose frequently during hydrocortisone therapy; treat hyperglycaemia and watch for new infection.",
+     "Avoid dopamine as first-line vasopressor because of arrhythmia risk and less reliable outcomes.",
+     "Do not use sodium bicarbonate routinely for lactic acidosis unless there is severe acidemia or hyperkalaemia."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: sepsis can damage the kidneys, lungs, brain, heart and blood-clotting system. Some patients improve quickly with treatment, while others deteriorate despite antibiotics and fluids. Knowing the warning signs helps the team act before damage becomes permanent. Technical framing: sepsis-associated organ dysfunction includes acute kidney injury (oliguria or rising creatinine), acute respiratory distress syndrome (new bilateral infiltrates with PaO2/FiO2 ratio 300 or less and no full explanation by cardiac failure), coagulopathy (low platelets or prolonged clotting times), myocardial depression and altered mental status. Septic shock carries high mortality and requires vasopressors and lactate greater than 2 mmol/L despite fluids. Escalate when lactate remains high, urine output stays low, oxygen requirement rises, consciousness falls, or blood pressure cannot be maintained without increasing vasopressor doses.",
+    "b": [
+     "Suspect acute kidney injury when urine output falls below 0.5 mL/kg/hour or creatinine rises; review fluid balance and drug doses.",
+     "Suspect ARDS when oxygenation worsens with new bilateral chest infiltrates; use lung-protective ventilation and low tidal volumes.",
+     "Watch for disseminated intravascular coagulation when platelets fall, fibrinogen falls or clotting times prolong; treat the underlying sepsis.",
+     "Escalate immediately for altered consciousness, new seizures, or coma; check glucose and exclude meningitis.",
+     "Refer to intensive care or the highest-dependency unit when vasopressor requirements rise, lactate fails to fall, or mechanical ventilation is needed.",
+     "Repeat lactate within two to four hours of initial resuscitation; failure to clear lactate predicts worse outcome.",
+     "Avoid excessive fluid accumulation; cumulative positive fluid balance is associated with pulmonary oedema and worse outcomes.",
+     "Document do-not-escalate limits only after senior review and discussion with the patient or family where possible."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses and habits can make sepsis harder to recognise and treat. HIV, tuberculosis, malnutrition, diabetes, pregnancy, kidney or liver failure, alcohol use, extreme age and some medicines or herbal remedies can change the symptoms, test results and response to treatment. Technical framing: HIV with low CD4 count increases risk of opportunistic infections and atypical presentations; disseminated tuberculosis can mimic sepsis with fever, weight loss and organomegaly. Malnutrition reduces immune response and may blunt fever and white-cell response. Diabetes increases infection risk and worsens outcomes; hyperglycaemia impairs neutrophil function. Pregnancy alters physiology and makes sepsis harder to detect; maternal sepsis can progress rapidly. Kidney or liver failure changes drug clearance and interpretation of creatinine and bilirubin. Alcohol use disorder increases infection risk and can mask sepsis features. Extremes of age have blunted responses and higher mortality. Some herbal remedies interact with antibiotics or vasopressors and may cause liver or kidney injury.",
+    "b": [
+     "In HIV, suspect sepsis even without fever; check CD4 count and consider opportunistic infections such as pneumonia or disseminated TB.",
+     "In disseminated TB, look for prolonged fever, night sweats, weight loss and organomegaly; start TB treatment when suspected while treating sepsis.",
+     "Malnutrition may hide fever and leucocytosis; rely on clinical deterioration, lactate and organ dysfunction.",
+     "Diabetes increases risk of foot, urinary and respiratory infections; control glucose but avoid strict tight control in critical illness.",
+     "Pregnancy causes physiological tachycardia and low blood pressure; sepsis may be missed until late, so act early on any deterioration.",
+     "In kidney failure, adjust antibiotic and vasopressor doses and interpret creatinine trends carefully.",
+     "In liver failure, coagulopathy and encephalopathy may mimic sepsis; check infection markers and source carefully.",
+     "Ask about herbal and traditional remedies; some interact with prescribed medicines or harm the kidney and liver."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: children, pregnant women, older adults and people with HIV need different approaches because their bodies respond differently to infection and medicines. In low-resource hospitals, delays in reaching care, lack of intensive care beds and limited laboratory support mean that early recognition and simple treatments matter even more. Technical framing: neonatal sepsis may present with poor feeding, lethargy, temperature instability or apnoea rather than fever; early-onset sepsis is often from maternal genital tract organisms, while late-onset sepsis is often environmental. Children can compensate well then collapse suddenly; use age-specific vital signs and start fluids and antibiotics without delay. Older adults often have blunted fever and atypical confusion; baseline function and medications matter. People with HIV need CD4-guided differential diagnosis and opportunistic infection coverage. Low-resource settings should prioritise clinical algorithms, early antibiotics, source control, oral or intravenous fluids when intravenous access is difficult, and early referral where transport is available.",
+    "b": [
+     "In neonates, treat suspected sepsis immediately with broad-spectrum antibiotics after cultures; do not wait for confirmatory tests.",
+     "In children, watch for sudden deterioration; use age-normal heart rate and respiratory rate thresholds.",
+     "In older adults, new confusion or falls may be the only sepsis sign; do not rely on fever alone.",
+     "In pregnancy, involve obstetric care early; sepsis after miscarriage or delivery needs urgent source assessment and antibiotics.",
+     "In HIV, stage by CD4 count; cover Pneumocystis, tuberculosis and other opportunistic infections where indicated.",
+     "In low-resource settings, use clinical score algorithms when lactate or blood gases are unavailable.",
+     "Refer early when oxygen, vasopressors or intensive monitoring are not available at the current facility.",
+     "Ensure follow-up after discharge because sepsis survivors may have weakness, cognitive problems or organ dysfunction."
+    ]
+   }
+  ],
+  "facts": [
+   "Sepsis is life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+   "Septic shock is sepsis with vasopressor requirement to maintain mean arterial pressure 65 mmHg or more and lactate 2 mmol/L or more despite adequate fluid resuscitation.",
+   "SOFA score increase of 2 points or more indicates organ dysfunction in suspected or confirmed infection.",
+   "qSOFA uses respiratory rate 22 breaths per minute or more, altered mentation, and systolic blood pressure 100 mmHg or less; 2 or more points suggests poor outcome outside ICU.",
+   "Initial resuscitation uses balanced crystalloid or normal saline in boluses, with frequent reassessment for fluid overload.",
+   "Start broad-spectrum intravenous antibiotics within the first hour after recognition of sepsis or septic shock.",
+   "Obtain blood cultures and other relevant cultures before antibiotics when this does not delay treatment by more than 45 minutes.",
+   "Norepinephrine is the first-line vasopressor for septic shock; add vasopressin as second-line if needed.",
+   "Hydrocortisone is considered only when septic shock requires high vasopressor doses despite fluids and vasopressors.",
+   "Target mean arterial pressure 65 mmHg or more in the initial management of septic shock."
+  ],
+  "mnemonics": [
+   {
+    "n": "SEPSIS",
+    "t": "Screen for infection, Early cultures and antibiotics, Pressure support with fluids then vasopressors, Source control, Investigate organ dysfunction, Support failing organs."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define sepsis and septic shock using Sepsis-3 criteria.",
+    "a": "Sepsis is life-threatening organ dysfunction from a dysregulated host response to infection, indicated by a SOFA score increase of 2 points or more. Septic shock is sepsis with persisting hypotension requiring vasopressors to maintain mean arterial pressure 65 mmHg or more and lactate 2 mmol/L or more despite adequate fluid resuscitation.",
+    "hot": true
+   },
+   {
+    "q": "What is qSOFA and when is it used?",
+    "a": "qSOFA scores altered mentation, respiratory rate 22 breaths per minute or more, and systolic blood pressure 100 mmHg or less. It is used at the bedside outside the ICU to identify patients with suspected infection who are at higher risk of poor outcomes.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why are SIRS criteria no longer required to diagnose sepsis?",
+    "a": "SIRS is nonspecific and common in many noninfectious illnesses, so it poorly identifies organ dysfunction. Sepsis-3 uses SOFA to focus on life-threatening organ dysfunction rather than inflammation alone."
+   },
+   {
+    "q": "Which antibiotic strategy is recommended in the first hour of sepsis?",
+    "a": "Administer broad-spectrum intravenous antibiotics as soon as possible, ideally within one hour of recognition. Obtain cultures first only if this does not materially delay antibiotics.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which intravenous fluid is recommended for initial resuscitation in sepsis?",
+    "a": "Use crystalloid, preferably a balanced solution, in boluses with reassessment after each bolus. Avoid large unmonitored volumes because fluid overload can worsen lung and organ function.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How do you assess fluid responsiveness in a ventilated patient with sepsis?",
+    "a": "Use dynamic indices such as pulse pressure variation or stroke volume variation during controlled ventilation, or perform a passive leg raise with cardiac output measurement. Static measures like central venous pressure do not reliably predict responsiveness.",
+    "past": true
+   },
+   {
+    "q": "A patient on mechanical ventilation has FiO2 0.6, PEEP 12 cm H2O, and PaO2/FiO2 ratio 110. Which rescue strategy is indicated?",
+    "a": "This indicates severe ARDS. Consider prone positioning for at least 12 to 16 hours per day, with lung-protective ventilation and careful PEEP titration.",
+    "past": true
+   },
+   {
+    "q": "When are low-dose corticosteroids used in septic shock?",
+    "a": "Consider intravenous hydrocortisone only when shock is refractory to fluids and vasopressors. They are not routine for all sepsis and do not replace source control or antibiotics.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is early source control important in sepsis?",
+    "a": "Removing or draining the infected focus reduces the bacterial load and toxin source, making antibiotics and hemodynamic support more effective. Delayed source control increases mortality.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How does sepsis cause ARDS?",
+    "a": "Inflammatory cytokines injure the alveolar-capillary membrane, increasing permeability and causing protein-rich pulmonary edema. This reduces lung compliance and impairs oxygenation.",
+    "past": true
+   },
+   {
+    "q": "What are common infection sources causing sepsis in low-resource settings?",
+    "a": "Respiratory infections, urinary tract infections, intra-abdominal infections, skin and soft tissue infections, malaria, and disseminated tuberculosis. Obstetric and neonatal infections are also important.",
+    "past": true
+   },
+   {
+    "q": "How do you tell septic shock from hypovolemic shock clinically?",
+    "a": "Septic shock usually has warm peripheries, bounding pulse, and a clear infection source, whereas hypovolemic shock has cold clammy skin, poor capillary refill, and fluid loss history. Both require urgent resuscitation."
+   },
+   {
+    "q": "A patient with severe sepsis has lactate 3.5 mmol/L and urine output 400 mL/day. What does this show?",
+    "a": "Lactate above 2 mmol/L indicates tissue hypoperfusion or cellular dysfunction. Urine output below 0.5 mL/kg/hour suggests acute kidney injury or inadequate renal perfusion.",
+    "past": true
+   },
+   {
+    "q": "A patient with sepsis has PaO2 80 mmHg, SpO2 97%, and cardiac output 1.5 L/min. What limits oxygen delivery?",
+    "a": "Oxygen delivery depends on cardiac output, hemoglobin, and oxygen saturation. With normal oxygenation but very low cardiac output, low blood flow is the main limitation.",
+    "past": true
+   },
+   {
+    "q": "ABG shows pH 7.40, PaCO2 35 mmHg, bicarbonate 24 mmol/L, lactate 4 mmol/L. What is most likely?",
+    "a": "This is elevated lactate with normal acid-base values, suggesting early compensated lactic acidosis or tissue hypoperfusion before acidosis becomes apparent. Repeat lactate and assess perfusion.",
+    "past": true
+   },
+   {
+    "q": "ABG shows pH 7.38, PaCO2 38 mmHg, bicarbonate 24 mmol/L, lactate 3.5 mmol/L. Why is lactate elevated?",
+    "a": "Lactate can rise from tissue hypoperfusion, adrenergic stimulation, liver dysfunction, or mitochondrial dysfunction, not only from hypoxia. Sepsis itself increases lactate production and reduces clearance.",
+    "past": true
+   },
+   {
+    "q": "What are leading causes of early-onset neonatal sepsis?",
+    "a": "Group B Streptococcus and Escherichia coli are leading causes, acquired from the maternal genital tract during labor or delivery. Prematurity and prolonged rupture of membranes increase risk.",
+    "past": true
+   },
+   {
+    "q": "Which maternal risk factors do not increase early-onset neonatal sepsis?",
+    "a": "Maternal diabetes alone is not a standard independent risk factor for early-onset sepsis. Key risks include maternal GBS colonization, intrapartum fever, and prolonged rupture of membranes.",
+    "past": true
+   },
+   {
+    "q": "Which statement about neonatal sepsis laboratory work-up is inaccurate?",
+    "a": "A normal C-reactive protein at presentation does not exclude neonatal sepsis because CRP may take hours to rise. Repeat testing and clinical assessment are needed.",
+    "past": true
+   },
+   {
+    "q": "How should four cardinal features from a source list be rendered in detailed notes?",
+    "a": "Present them as four clearly labeled points with explanation, rather than compressing them into one paragraph. This helps examiners see each feature separately.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 48-year-old man with severe sepsis is on vasopressor support and mechanical ventilation. Which parameter best guides fluid responsiveness?",
+    "o": [
+     "Central venous pressure",
+     "Passive leg raise with stroke volume measurement",
+     "Static fluid challenge response",
+     "Pulmonary artery occlusion pressure"
+    ],
+    "a": 1,
+    "e": "Passive leg raise with stroke volume measurement is a dynamic test of fluid responsiveness and is appropriate in ventilated patients on vasopressors.",
+    "past": true
+   },
+   {
+    "q": "A 58-year-old man with severe sepsis is mechanically ventilated with FiO2 0.6, PEEP 12 cm H2O, tidal volume 6 mL/kg. His PaO2/FiO2 ratio is 110. Which rescue strategy is indicated?",
+    "o": [
+     "Increase tidal volume to 10 mL/kg",
+     "Prone positioning",
+     "High-dose corticosteroids",
+     "Routine inhaled nitric oxide"
+    ],
+    "a": 1,
+    "e": "A PaO2/FiO2 ratio below 150 indicates severe ARDS, for which prone positioning is a recommended rescue strategy.",
+    "past": true
+   },
+   {
+    "q": "A 60-year-old man with sepsis has an arterial blood gas: pH 7.40, PaCO2 35 mmHg, bicarbonate 24 mmol/L, lactate 4 mmol/L. What is the most likely explanation?",
+    "o": [
+     "Respiratory alkalosis with full compensation",
+     "Normal anion gap metabolic acidosis",
+     "Renal tubular acidosis",
+     "Elevated lactate with normal pH due to early sepsis"
+    ],
+    "a": 3,
+    "e": "Lactate of 4 mmol/L is elevated and indicates tissue hypoperfusion or dysregulated metabolism in sepsis, even when pH is normal.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old man with severe sepsis has an ABG: pH 7.38, PaCO2 38 mmHg, bicarbonate 24 mmol/L, lactate 3.5 mmol/L. What best explains the lactate elevation?",
+    "o": [
+     "Lactic acidosis from tissue hypoperfusion",
+     "Laboratory error",
+     "Normal post-exercise lactate",
+     "Respiratory compensation for alkalosis"
+    ],
+    "a": 0,
+    "e": "A lactate above 2 mmol/L in sepsis suggests inadequate tissue oxygen delivery or cellular utilisation and supports organ dysfunction.",
+    "past": true
+   },
+   {
+    "q": "A diabetic farmer from Thailand presents with upper lobe cavitation and fulminant sepsis. What is the likely cause and treatment?",
+    "o": [
+     "Burkholderia pseudomallei; intensive-phase ceftazidime or meropenem",
+     "Staphylococcus aureus; vancomycin",
+     "Mycobacterium tuberculosis; RIPE therapy",
+     "Klebsiella pneumoniae; third-generation cephalosporin"
+    ],
+    "a": 0,
+    "e": "Diabetic rice farmers in Southeast Asia with cavitating sepsis may have melioidosis, treated initially with ceftazidime or meropenem.",
+    "past": true
+   },
+   {
+    "q": "A 40-year-old man with severe sepsis has PaO2 80 mmHg, SpO2 97%, and cardiac output 1.5 L/min. Which parameter is most likely responsible for low oxygen delivery?",
+    "o": [
+     "Low arterial oxygen content",
+     "High oxygen extraction",
+     "Low cardiac output",
+     "Low haemoglobin affinity"
+    ],
+    "a": 2,
+    "e": "Oxygen delivery equals cardiac output multiplied by arterial oxygen content; with normal saturation and PaO2, the very low cardiac output is the main problem.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old man with severe sepsis has lactate 3.5 mmol/L and urine output 400 mL/day. Which statement best reflects his physiology?",
+    "o": [
+     "Normal tissue perfusion",
+     "Adequate renal perfusion",
+     "Oliguria and hyperlactataemia indicating organ dysfunction",
+     "Compensated shock with no risk"
+    ],
+    "a": 2,
+    "e": "Urine output below 0.5 mL/kg/hour and lactate above 2 mmol/L indicate hypoperfusion and organ dysfunction in sepsis.",
+    "past": true
+   },
+   {
+    "q": "Which intravenous fluid is recommended as initial resuscitation for sepsis?",
+    "o": [
+     "5% dextrose",
+     "Colloid as first-line",
+     "0.45% saline",
+     "Balanced crystalloid"
+    ],
+    "a": 3,
+    "e": "Balanced crystalloids are preferred for initial resuscitation in sepsis because they restore circulating volume with fewer electrolyte disturbances."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 2-day-old newborn born at home to a mother with prolonged rupture of membranes and fever. The baby is lethargic, refuses to breastfeed, has a temperature of 35.5°C, and is grunting.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Early-onset neonatal sepsis, likely acquired from the mother during labour or delivery."
+     },
+     {
+      "q": "Which two bedside actions are most urgent?",
+      "a": "Start broad-spectrum intravenous antibiotics after blood culture and provide warmth and respiratory support if needed."
+     },
+     {
+      "q": "Which laboratory test is most important before antibiotics?",
+      "a": "Blood culture, because it identifies the organism and guides definitive therapy."
+     }
+    ]
+   },
+   {
+    "v": "A 35-year-old man with known HIV presents with fever, productive cough, confusion, blood pressure 82/50 mmHg, respiratory rate 28/min, and oxygen saturation 88% on room air.",
+    "qs": [
+     {
+      "q": "Calculate the qSOFA score and state what it suggests.",
+      "a": "qSOFA is 3 for altered mentation, hypotension, and respiratory rate above 22/min, suggesting high risk of poor outcomes from sepsis."
+     },
+     {
+      "q": "What is the immediate management priority?",
+      "a": "Give oxygen, obtain cultures, start broad-spectrum intravenous antibiotics within the first hour, and begin balanced crystalloid resuscitation if not contraindicated."
+     },
+     {
+      "q": "Why is source control important in this patient?",
+      "a": "Removing or draining the infection focus reduces the bacterial load and improves the chance that antibiotics and supportive care will work."
+     }
+    ]
+   },
+   {
+    "v": "A 60-year-old woman with diabetes has a fever, rigors, and a red, swollen, tender leg wound after a minor cut. Blood pressure is 90/60 mmHg and lactate is 3.2 mmol/L.",
+    "qs": [
+     {
+      "q": "How would you classify her sepsis?",
+      "a": "She has sepsis with suspected septic shock because she has infection, hypotension requiring vasopressor-level support, and lactate above 2 mmol/L."
+     },
+     {
+      "q": "Which initial fluid should be used?",
+      "a": "Balanced crystalloid is recommended for initial resuscitation."
+     },
+     {
+      "q": "When should broad-spectrum antibiotics be given?",
+      "a": "As soon as possible, ideally within the first hour of recognition, after obtaining cultures if this does not delay treatment."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Waiting for blood culture results before starting antibiotics in suspected sepsis.",
+   "Using SIRS criteria alone to diagnose sepsis instead of organ dysfunction such as a SOFA increase of 2 or more points.",
+   "Assuming a normal lactate excludes sepsis; lactate can be normal early or in some patients with organ dysfunction.",
+   "Giving large volumes of fluid to every patient without reassessing for fluid overload or pulmonary oedema.",
+   "Using normal saline as the default resuscitation fluid without considering balanced crystalloids.",
+   "Starting corticosteroids routinely for all sepsis patients instead of considering them only for refractory septic shock.",
+   "Missing neonatal sepsis because newborns may have hypothermia, poor feeding, or lethargy rather than fever.",
+   "Confusing oxygen saturation with oxygen delivery; a normal SpO2 does not exclude low oxygen delivery if cardiac output is very low."
+  ],
+  "exam": [
+   "Define sepsis and septic shock using Sepsis-3 criteria. — Sepsis is life-threatening organ dysfunction from a dysregulated host response to infection, indicated by a SOFA score increase of 2 points or more. Septic shock is sepsis with persisting hypotension requiring vasopressors to maintain mean arterial pressure 65 mmHg or more and lactate 2 mmol/L or more despite adequate fluid resuscitation.",
+   "What is qSOFA and when is it used? — qSOFA scores altered mentation, respiratory rate 22 breaths per minute or more, and systolic blood pressure 100 mmHg or less. It is used at the bedside outside the ICU to identify patients with suspected infection who are at higher risk of poor outcomes.",
+   "Why are SIRS criteria no longer required to diagnose sepsis? — SIRS is nonspecific and common in many noninfectious illnesses, so it poorly identifies organ dysfunction. Sepsis-3 uses SOFA to focus on life-threatening organ dysfunction rather than inflammation alone.",
+   "Which antibiotic strategy is recommended in the first hour of sepsis? — Administer broad-spectrum intravenous antibiotics as soon as possible, ideally within one hour of recognition. Obtain cultures first only if this does not materially delay antibiotics.",
+   "Which intravenous fluid is recommended for initial resuscitation in sepsis? — Use crystalloid, preferably a balanced solution, in boluses with reassessment after each bolus. Avoid large unmonitored volumes because fluid overload can worsen lung and organ function.",
+   "How do you assess fluid responsiveness in a ventilated patient with sepsis? — Use dynamic indices such as pulse pressure variation or stroke volume variation during controlled ventilation, or perform a passive leg raise with cardiac output measurement. Static measures like central venous pressure do not reliably predict responsiveness.",
+   "A patient on mechanical ventilation has FiO2 0.6, PEEP 12 cm H2O, and PaO2/FiO2 ratio 110. Which rescue strategy is indicated? — This indicates severe ARDS. Consider prone positioning for at least 12 to 16 hours per day, with lung-protective ventilation and careful PEEP titration.",
+   "When are low-dose corticosteroids used in septic shock? — Consider intravenous hydrocortisone only when shock is refractory to fluids and vasopressors. They are not routine for all sepsis and do not replace source control or antibiotics.",
+   "Why is early source control important in sepsis? — Removing or draining the infected focus reduces the bacterial load and toxin source, making antibiotics and hemodynamic support more effective. Delayed source control increases mortality.",
+   "How does sepsis cause ARDS? — Inflammatory cytokines injure the alveolar-capillary membrane, increasing permeability and causing protein-rich pulmonary edema. This reduces lung compliance and impairs oxygenation.",
+   "What are common infection sources causing sepsis in low-resource settings? — Respiratory infections, urinary tract infections, intra-abdominal infections, skin and soft tissue infections, malaria, and disseminated tuberculosis. Obstetric and neonatal infections are also important.",
+   "How do you tell septic shock from hypovolemic shock clinically? — Septic shock usually has warm peripheries, bounding pulse, and a clear infection source, whereas hypovolemic shock has cold clammy skin, poor capillary refill, and fluid loss history. Both require urgent resuscitation.",
+   "A patient with severe sepsis has lactate 3.5 mmol/L and urine output 400 mL/day. What does this show? — Lactate above 2 mmol/L indicates tissue hypoperfusion or cellular dysfunction. Urine output below 0.5 mL/kg/hour suggests acute kidney injury or inadequate renal perfusion.",
+   "A patient with sepsis has PaO2 80 mmHg, SpO2 97%, and cardiac output 1.5 L/min. What limits oxygen delivery? — Oxygen delivery depends on cardiac output, hemoglobin, and oxygen saturation. With normal oxygenation but very low cardiac output, low blood flow is the main limitation."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }

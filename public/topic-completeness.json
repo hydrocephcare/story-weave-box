@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T08:58:20.501Z",
+  "generatedAt": "2026-12-27T11:12:18.938Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3121,
-    "complete": 91,
-    "incomplete": 3030,
-    "completenessPercent": 2.9,
+    "complete": 131,
+    "incomplete": 2990,
+    "completenessPercent": 4.2,
     "incompleteExamples": [
       {
         "slug": "acidosis",
@@ -755,6 +755,32 @@
         }
       },
       {
+        "slug": "parasites",
+        "name": "Parasites",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 904,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "sleep",
         "name": "Sleep",
         "publishedReady": false,
@@ -776,32 +802,6 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "parasites",
-        "name": "Parasites",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 904,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -971,32 +971,6 @@
         }
       },
       {
-        "slug": "type-1-diabetes",
-        "name": "Type 1 Diabetes",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 742,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 11,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "constipation",
         "name": "Constipation",
         "publishedReady": false,
@@ -1016,6 +990,32 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "type-1-diabetes",
+        "name": "Type 1 Diabetes",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 742,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 11,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1412,9 +1412,9 @@
   },
   "localGeneratedSources": {
     "total": 3121,
-    "complete": 68,
-    "incomplete": 3053,
-    "completenessPercent": 2.2,
+    "complete": 101,
+    "incomplete": 3020,
+    "completenessPercent": 3.2,
     "incompleteExamples": [
       {
         "slug": "acidosis",
@@ -2187,6 +2187,32 @@
         }
       },
       {
+        "slug": "parasites",
+        "name": "Parasites",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 904,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "sleep",
         "name": "Sleep",
         "publishedReady": false,
@@ -2208,32 +2234,6 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "parasites",
-        "name": "Parasites",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 904,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2425,32 +2425,6 @@
         }
       },
       {
-        "slug": "type-1-diabetes",
-        "name": "Type 1 Diabetes",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 742,
-          "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 11,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "constipation",
         "name": "Constipation",
         "publishedReady": false,
@@ -2470,6 +2444,32 @@
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "type-1-diabetes",
+        "name": "Type 1 Diabetes",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 742,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 11,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2803,60 +2803,11 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 871,
-    "complete": 93,
-    "incomplete": 778,
-    "completenessPercent": 10.7,
+    "total": 906,
+    "complete": 133,
+    "incomplete": 773,
+    "completenessPercent": 14.7,
     "incompleteExamples": [
-      {
-        "slug": "malaria-haemolysis",
-        "name": "Malaria Haemolysis",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:3",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 297,
-          "sections": 8,
-          "weakSections": 3,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "general-surgery",
-        "name": "General Surgery",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "thin_or_unstructured_sections:1",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 1232,
-          "sections": 10,
-          "weakSections": 1,
-          "examPrompts": 7,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
       {
         "slug": "nephrotic-syndrome",
         "name": "Nephrotic Syndrome",
@@ -3853,12 +3804,60 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "extracorporeal-membrane-oxygenation-in-paediatric-respiratory-failure",
+        "name": "Extracorporeal Membrane Oxygenation in Paediatric Respiratory Failure",
+        "complete": false,
+        "issues": [
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 452,
+          "sections": 10,
+          "weakSections": 3,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "umbilical-vein-thrombosis",
+        "name": "Umbilical Vein Thrombosis",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 560,
+          "sections": 7,
+          "weakSections": 3,
+          "examPrompts": 0,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "overall": {
-    "publishedTopicRecords": 3992,
-    "completeRecords": 184,
-    "incompleteRecords": 3808
+    "publishedTopicRecords": 4027,
+    "completeRecords": 264,
+    "incompleteRecords": 3763
   }
 }
