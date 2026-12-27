@@ -1,0 +1,13 @@
+# Keeps the small page pictures of uploaded papers in R2. Called by functions/api/contribute.js with the uploader's own sign-in.
+name = "ompath-paper-pages"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "ompathstudy"
+
+[vars]
+PUBLIC_BASE = "https://cdn.ompathstudy.com"
+NEON_DATA_API_URL = "https://ep-dry-haze-benks3ew.apirest.c-9.us-east-2.aws.neon.tech/neondb/rest/v1"

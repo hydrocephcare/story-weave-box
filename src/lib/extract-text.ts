@@ -98,8 +98,11 @@ export async function extractText(file: File, onProgress?: Progress): Promise<st
   throw new Error("Please upload a PDF, Word (.docx), photo or text file.");
 }
 
-const VIEW_WIDTH = 640;
-const MAX_VIEW_PAGES = 30;
+/** Wide enough to read small print on a phone when zoomed in. */
+const VIEW_WIDTH = 1000;
+export const MAX_VIEW_PAGES = 60;
+/** What one page may weigh. A 23 MB scan of 10 pages ends up as a few hundred KB. */
+const PAGE_BYTES = 70 * 1024;
 
 function stamp(canvas: HTMLCanvasElement) {
   const ctx = canvas.getContext("2d");
@@ -113,57 +116,72 @@ function stamp(canvas: HTMLCanvasElement) {
   ctx.rotate(-Math.PI / 6);
   ctx.fillText("OmpathStudy", 0, 0);
   ctx.restore();
-  ctx.fillStyle = "rgba(15,118,110,0.92)";
-  ctx.fillRect(0, canvas.height - 26, canvas.width, 26);
+  // the strip sits under the page, never over its last line
+  const strip = Math.round(canvas.width * 0.036);
+  ctx.fillStyle = "#0f766e";
+  ctx.fillRect(0, canvas.height - strip, canvas.width, strip);
   ctx.fillStyle = "#fff";
-  ctx.font = "bold 13px sans-serif";
+  ctx.font = `bold ${Math.round(strip * 0.52)}px sans-serif`;
   ctx.textAlign = "center";
-  ctx.fillText("ompathstudy.com · free past papers", canvas.width / 2, canvas.height - 9);
+  ctx.fillText("ompathstudy.com · free past papers", canvas.width / 2, canvas.height - strip * 0.32);
 }
 
-const toWebp = (canvas: HTMLCanvasElement) => {
-  stamp(canvas);
-  const url = canvas.toDataURL("image/webp", 0.35);
-  canvas.width = canvas.height = 0;
-  return url.startsWith("data:image/webp") ? url : "";
-};
+/** The heaviest quality that still fits the page budget. Safari cannot write WebP, so it gives JPEG. */
+export function squeeze(encode: (type: string, quality: number) => string, budget = PAGE_BYTES): string {
+  let best = "";
+  for (const quality of [0.6, 0.45, 0.32, 0.22]) {
+    let url = encode("image/webp", quality);
+    if (!url.startsWith("data:image/webp")) url = encode("image/jpeg", quality);
+    if (!/^data:image\/(webp|jpeg)/.test(url)) return "";
+    best = url;
+    if (url.length * 0.75 <= budget) break;
+  }
+  return best;
+}
 
 const isPdf = (file: File) => file.name.toLowerCase().endsWith(".pdf") || file.type === "application/pdf";
+const isPicture = (file: File) => /\.(png|jpe?g|webp|bmp)$/i.test(file.name) || file.type.startsWith("image/");
 
-/** How many pages the file has (a picture counts as one). */
-export async function pdfPageCount(file: File): Promise<number> {
-  if (!isPdf(file)) return 1;
-  try { return (await openPdf(file)).numPages; } catch { return 1; }
+function sheet(width: number, height: number) {
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.ceil(width); canvas.height = Math.ceil(height) + Math.round(Math.ceil(width) * 0.036);
+  const ctx = canvas.getContext("2d");
+  if (ctx) { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, canvas.width, canvas.height); }
+  return { canvas, ctx };
+}
+function finish(canvas: HTMLCanvasElement) {
+  stamp(canvas);
+  const url = squeeze((type, quality) => canvas.toDataURL(type, quality));
+  canvas.width = canvas.height = 0;
+  return url;
 }
 
-/** Small, watermarked copies of just the pages asked for (never the original file). Pictures give their one page. */
-export async function renderPageImages(file: File, only?: number[]): Promise<{ n: number; image: string }[]> {
-  const name = file.name.toLowerCase();
-  const out: { n: number; image: string }[] = [];
+/**
+ * Goes through the file page by page and hands over a small, watermarked picture of each (never the original file).
+ * A photo counts as one page. Word and text files have no pages to picture. Returns how many pages the file has.
+ */
+export async function eachPageImage(file: File, take: (n: number, total: number, image: string) => Promise<void>, from = 1): Promise<number> {
   if (isPdf(file)) {
     const doc = await openPdf(file);
-    const wanted = (only ?? Array.from({ length: Math.min(doc.numPages, MAX_VIEW_PAGES) }, (_, i) => i + 1)).filter((n) => n >= 1 && n <= doc.numPages);
-    for (const n of wanted) {
+    const last = Math.min(doc.numPages, MAX_VIEW_PAGES);
+    for (let n = from; n <= last; n++) {
       const page = await doc.getPage(n);
-      const base = page.getViewport({ scale: 1 });
-      const viewport = page.getViewport({ scale: VIEW_WIDTH / base.width });
-      const canvas = document.createElement("canvas");
-      canvas.width = Math.ceil(viewport.width); canvas.height = Math.ceil(viewport.height);
-      const context = canvas.getContext("2d");
-      if (!context) break;
-      context.fillStyle = "#fff"; context.fillRect(0, 0, canvas.width, canvas.height);
-      await page.render({ canvasContext: context, viewport } as never).promise;
-      const url = toWebp(canvas);
-      if (url) out.push({ n, image: url });
+      const viewport = page.getViewport({ scale: VIEW_WIDTH / page.getViewport({ scale: 1 }).width });
+      const { canvas, ctx } = sheet(viewport.width, viewport.height);
+      if (!ctx) break;
+      await page.render({ canvasContext: ctx, viewport } as never).promise;
+      const image = finish(canvas);
+      if (image) await take(n, doc.numPages, image);
     }
-  } else if (/\.(png|jpe?g|webp|bmp)$/.test(name) || file.type.startsWith("image/")) {
-    const bitmap = await createImageBitmap(file);
-    const scale = Math.min(1, VIEW_WIDTH / bitmap.width);
-    const canvas = document.createElement("canvas");
-    canvas.width = Math.round(bitmap.width * scale); canvas.height = Math.round(bitmap.height * scale);
-    canvas.getContext("2d")?.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
-    const url = toWebp(canvas);
-    if (url) out.push({ n: 1, image: url });
+    return doc.numPages;
   }
-  return out;
+  if (!isPicture(file)) return 0;
+  if (from > 1) return 1;
+  const bitmap = await createImageBitmap(file);
+  const scale = Math.min(1, VIEW_WIDTH / bitmap.width);
+  const { canvas, ctx } = sheet(bitmap.width * scale, bitmap.height * scale);
+  ctx?.drawImage(bitmap, 0, 0, bitmap.width * scale, bitmap.height * scale);
+  const image = finish(canvas);
+  if (image) await take(1, 1, image);
+  return 1;
 }

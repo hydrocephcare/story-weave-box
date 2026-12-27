@@ -3,9 +3,9 @@ import { Link, useNavigate } from "react-router-dom";
 import { CheckCircle2, CloudUpload, Copy, FileText, Loader2, RotateCcw, ShieldCheck, Trash2, Plus } from "lucide-react";
 import { updateMetaTags } from "@/lib/seo";
 import { UNIVERSITIES, getUniversity } from "@/lib/university";
-import { canonicalUnit } from "@/lib/examMeta";
 import { addFiles, cancelJob, getJobs, initQueue, retryJob, subscribe, type Job } from "@/lib/upload-queue";
 import PageBand from "@/components/PageBand";
+import { useAuth } from "@/hooks/useAuth";
 import UnlockPanel from "@/components/UnlockPanel";
 
 const size = (n: number) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
@@ -32,7 +32,8 @@ export function JobRow({ job }: { job: Job }) {
           <span className="text-xs font-semibold tabular-nums text-muted-foreground">{job.state === "working" ? `Uploading · ${pct}%` : "Waiting"}</span>
         </div>
       )}
-      {!live && <p className={`mt-2 text-xs font-semibold ${tone}`}>{job.state === "uploaded" ? "Uploaded" : job.message || job.stage}</p>}
+      {!live && <p className={`mt-2 text-xs font-semibold ${tone}`}>{job.pages ? `${job.state === "uploaded" ? "Uploaded" : "Already on the site"}. Saving page ${job.pages.sent + 1}${job.pages.total ? ` of ${job.pages.total}` : ""}` : job.state === "uploaded" ? "Uploaded" : job.message || job.stage}</p>}
+      {job.state === "uploaded" && job.slug && <Link to={`/contributed/${job.slug}`} className="mt-1 inline-block text-xs font-bold text-primary underline">See your paper</Link>}
       {job.state === "error" && <button type="button" onClick={() => retryJob(job.id)} className="mt-2 inline-flex w-fit items-center gap-1 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground"><RotateCcw className="h-3 w-3" /> Retry</button>}
       {job.state === "duplicate" && job.slug && <Link to={`/contributed/${job.slug}`} className="mt-1 inline-block text-xs font-bold text-primary underline">See the existing copy</Link>}
     </li>
@@ -40,6 +41,7 @@ export function JobRow({ job }: { job: Job }) {
 }
 
 export default function Contribute() {
+  const { user, loading: checking } = useAuth();
   const input = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
   const [drag, setDrag] = useState(false);
@@ -61,25 +63,29 @@ export default function Contribute() {
     if (mine.length) everQueued.current = true;
     // once the whole batch has gone up, take the person to their uploads
     if (everQueued.current && mine.length && !pending && mine.some((j) => j.state === "uploaded")) {
-      // take the person to the unit's revision page (every CAT and exam for that unit), falling back to their uploads
+      // one paper opens as it was uploaded; several open the list of uploads
       let live = true;
       const slug = mine.find((j) => j.state === "uploaded" && j.slug)?.slug;
-      const t = window.setTimeout(async () => {
-        let to = "/my-uploads";
-        try {
-          const p = slug ? (await (await fetch(`/api/contribute?slug=${encodeURIComponent(slug)}`)).json()).paper : null;
-          if (p?.year && p?.unit) to = `/exam-revision?year=${p.year}&unit=${encodeURIComponent(canonicalUnit(p.unit))}&sem=all`;
-        } catch { /* fall back to uploads */ }
-        if (live) navigate(to);
+      const t = window.setTimeout(() => {
+        if (live) navigate(mine.length === 1 && slug ? `/contributed/${slug}` : "/my-uploads");
       }, 1200);
       return () => { live = false; window.clearTimeout(t); };
     }
   }, [mine, pending, navigate]);
 
-  const pick = (list: FileList | null) => { const files = Array.from(list || []); if (files.length) void addFiles(files, university); };
+  const pick = (list: FileList | null) => { const files = Array.from(list || []); if (files.length && user) void addFiles(files, university); };
   const total = mine.length, done = mine.filter((j) => j.state !== "queued" && j.state !== "working").length;
 
-  const drop = (
+  const drop = !user ? (
+    <div className="flex min-h-56 flex-col items-center justify-center rounded-2xl border-2 border-dashed border-primary/40 bg-primary/5 px-6 py-10 text-center" aria-busy={checking}>
+      {checking ? <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" aria-hidden /> : <>
+        <CloudUpload className="h-10 w-10 text-primary" aria-hidden />
+        <h2 className="mt-3 font-serif text-2xl font-bold">Sign in to add papers</h2>
+        <p className="mx-auto mt-1 max-w-sm text-muted-foreground">It is free, and your papers count towards 14 days of Premium.</p>
+        <Link to="/login?redirect=/contribute" className="mt-5 rounded-xl bg-primary px-6 py-3 font-bold text-primary-foreground hover:opacity-90">Sign in</Link>
+      </>}
+    </div>
+  ) : (
     <div
       onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)}
       onDrop={(e) => { e.preventDefault(); setDrag(false); pick(e.dataTransfer.files); }}
@@ -113,7 +119,7 @@ export default function Contribute() {
               <ul className="grid gap-4 sm:grid-cols-2">{mine.map((j) => <JobRow key={j.id} job={j} />)}</ul>
             </>}
           </section>
-          <p className="mt-4 flex items-start gap-2 text-sm text-muted-foreground"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /> We read the questions and then delete your file. By uploading you confirm you may share these papers.</p>
+          <p className="mt-4 flex items-start gap-2 text-sm text-muted-foreground"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden /> We keep small, watermarked pictures of the pages for everyone to read, and never your original file. By uploading you confirm you may share these papers.</p>
         </div>
         <aside className="min-w-0">
           <UnlockPanel bar />
