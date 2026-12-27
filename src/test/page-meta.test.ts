@@ -9,6 +9,9 @@ describe("search details of fixed pages", () => {
     expect(new Set(all.map((p) => p.description)).size).toBe(all.length);
     for (const p of all) { expect(p.title.length, p.title).toBeLessThanOrEqual(62); expect(p.description.length, p.title).toBeGreaterThan(70); expect(p.description.length, p.description).toBeLessThanOrEqual(155); }
   });
+  it("gives search engines real text on the pages about the site", () => {
+    for (const p of ["/about-us", "/contact", "/privacy", "/partners"]) expect(PAGE_META[p].text.join(" ").split(/\s+/).length, p).toBeGreaterThan(70);
+  });
   it("only links to addresses that exist", () => {
     for (const p of Object.values(PAGE_META)) for (const l of p.links) expect(isKnownPath(l), l).toBe(true);
   });

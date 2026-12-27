@@ -87,7 +87,11 @@ export async function prerenderDental({ fs, path, root, esc, shell, crumbs, writ
     }
     for (const [uslug, ut] of [...new Map(rows.map((x) => [x.unitSlug, x.unitTitle])).entries()]) {
       const r = rows.filter((x) => x.unitSlug === uslug); const f = r[0];
-      hub(`${base}/units/${uslug}`, `${ut} past papers with answers | ${brand}`, `${ut} (${f.unitCode}) past papers from ${f.university}: ${r.length} paper${r.length === 1 ? "" : "s"} for ${[...new Set(r.flatMap((x) => x.programmes))].slice(0, 3).join(", ")}, with model answers and the questions that keep coming back.`.slice(0, 300), `<h1>${esc(ut)}</h1>${list(r)}`, [[sec.name, base], [f.group, `${base}/category/${f.categorySlug}`], [ut, `${base}/units/${uslug}`]], `${ut} past papers`, card(ut, `${r.length} past papers · ${f.unitCode}`));
+      // the questions themselves, so the page says what the unit's exams ask and not only how many papers there are
+      const asked = papers.filter((p) => r.some((x) => x.slug === p.slug)).flatMap((p) => p.pages.flatMap((pg) => pg.items).filter((i) => i.t === "q").map((i) => [i.text, ...(i.parts || []).map((pt) => pt.text)].filter(Boolean).join(" ").replace(/\s+/g, " ").trim()));
+      const questions = [...new Set(asked)].filter((q) => q.length > 12).slice(0, 15).map((q) => `<li>${esc(q.length > 260 ? q.slice(0, q.lastIndexOf(" ", 260)) + "..." : q)}</li>`).join("");
+      const programmes = [...new Set(r.flatMap((x) => x.programmes || []))];
+      hub(`${base}/units/${uslug}`, `${ut} past papers with answers | ${brand}`, `${ut} (${f.unitCode}) past papers from ${f.university}: ${r.length} paper${r.length === 1 ? "" : "s"} for ${[...new Set(r.flatMap((x) => x.programmes))].slice(0, 3).join(", ")}, with model answers and the questions that keep coming back.`.slice(0, 300), `<h1>${esc(ut)}</h1><p>${esc(`${r.length} past paper${r.length === 1 ? "" : "s"} for ${ut} (${f.unitCode}) from ${f.university}${programmes.length ? `, sat by ${programmes.slice(0, 3).join(", ")} students` : ""}. Open a paper to read every question.`)}</p>${list(r)}${questions ? `<h2>Questions asked in ${esc(ut)} exams</h2><ul>${questions}</ul>` : ""}`, [[sec.name, base], [f.group, `${base}/category/${f.categorySlug}`], [ut, `${base}/units/${uslug}`]], `${ut} past papers`, card(ut, `${r.length} past papers · ${f.unitCode}`));
     }
   }
   return n;
