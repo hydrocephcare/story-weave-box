@@ -6,7 +6,6 @@ import {
   Stethoscope, Swords, Target, Timer, Trophy, Users, type LucideIcon,
 } from "lucide-react";
 import { useScopedYear } from "@/hooks/useMyYear";
-import { canonicalUnit, examUnit } from "@/lib/examMeta";
 import { useAuth } from "@/hooks/useAuth";
 import { getAllCategories } from "@/lib/store";
 import { updateMetaTags } from "@/lib/seo";
@@ -21,6 +20,7 @@ const MyDecksCard = lazy(() => import("@/components/MyDecksCard"));
 const QuestionOfTheDay = lazy(() => import("@/components/QuestionOfTheDay"));
 const DrugOfTheDay = lazy(() => import("@/components/DrugOfTheDay"));
 const HomeLatest = lazy(() => import("@/components/HomeLatest"));
+const HomeExams = lazy(() => import("@/components/HomeExams"));
 const HomeWrap = lazy(() => import("@/components/HomeWrap"));
 const HomeNews = lazy(() => import("@/components/HomeNews"));
 const HomeStories = lazy(() => import("@/components/HomeStories"));
@@ -206,13 +206,9 @@ export default function Index() {
         <div className="overflow-hidden rounded-2xl bg-[hsl(var(--ink))] text-white lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
           <div className="p-6 sm:p-9">
             <h2 id="exam-season" className={H2}>Revise for the exam you are about to sit</h2>
-            <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">Real papers laid out as CAT 1, CAT 2, CAT 3 and the end-of-semester exam, with the MCQs and written questions together.</p>
-            <ul className="mt-5 grid gap-x-8 sm:grid-cols-2">
-              {units.slice(0, 6).map((u) => (
-                <li key={u.key}><Link to={"/exam-revision?year=" + year + "&unit=" + encodeURIComponent(canonicalUnit(examUnit(u.category))) + "&sem=all"} className="group flex items-center justify-between gap-3 border-b border-white/15 py-3 text-[15px] font-semibold hover:text-[hsl(var(--highlight))]">{u.name}<ArrowRight className="h-4 w-4 shrink-0 text-white/40 transition-transform group-hover:translate-x-0.5" aria-hidden /></Link></li>
-              ))}
-            </ul>
-            <Link to={"/exam-revision?year=" + year + "&sem=all"} className="mt-6 inline-flex h-11 items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105">Open Year {year} revision</Link>
+            <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">Units whose exams come round soonest are first. Each opens with its CATs and main exams, semester by semester.</p>
+            <DeferredHomeSection minHeight={220}><HomeExams year={year} /></DeferredHomeSection>
+            <Link to={"/exam-revision?year=" + year} className="mt-6 inline-flex h-11 items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-sm font-bold text-slate-900 hover:brightness-105">See all Year {year} exams</Link>
           </div>
           <div className="border-t border-white/10 bg-white/[0.06] p-6 sm:p-9 lg:border-l lg:border-t-0">
             <CloudUpload className="h-8 w-8 text-[hsl(var(--highlight))]" aria-hidden />
