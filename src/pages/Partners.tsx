@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { Building2, GraduationCap, Handshake, Hospital, Mail, MessageCircle, Megaphone, Newspaper, Send } from "lucide-react";
+import PageBand from "@/components/PageBand";
+import { Building2, GraduationCap, Hospital, Mail, MessageCircle, Megaphone, Newspaper } from "lucide-react";
 
 const EMAIL = "ompathstudy@gmail.com";
 const WHATSAPP = "254115475543";
@@ -41,7 +42,7 @@ export default function Partners() {
   const field = "w-full rounded-lg border border-border bg-background px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary/40";
 
   return (
-    <main className="mx-auto max-w-5xl px-5 py-10 sm:py-14">
+    <div>
       <Helmet>
         <title>Partner with Ompath Study | Medical education partnerships</title>
         <meta name="description" content="Universities, societies, publishers, hospitals and sponsors: partner with Ompath Study to reach medical students worldwide with notes, MCQs, past papers and contests." />
@@ -49,24 +50,16 @@ export default function Partners() {
         <script type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@type": "ContactPage", name: "Partner with Ompath Study", url: "https://www.ompathstudy.com/partners", about: { "@type": "Organization", name: "Ompath Study", url: "https://www.ompathstudy.com", email: EMAIL, contactPoint: { "@type": "ContactPoint", contactType: "partnerships", email: EMAIL, availableLanguage: "English" } } })}</script>
       </Helmet>
 
-      <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.2em] text-primary"><Handshake className="h-4 w-4" /> Partnerships</p>
-      <h1 className="mt-1 font-serif text-3xl font-bold leading-tight sm:text-5xl">Partner with Ompath Study</h1>
-      <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">
-        Ompath Study is a free medical study library for students worldwide: notes, MCQs, flashcards, past papers and a study assistant, all in one place and built for phones. If your organisation teaches, trains or supports medical students, we would like to hear from you.
-      </p>
-      <p className="mt-4 flex flex-wrap gap-3 text-sm font-bold">
-        <a href="#enquiry" className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2.5 text-primary-foreground hover:opacity-90"><Send className="h-4 w-4" /> Start a conversation</a>
-        <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-1.5 rounded-lg border border-border px-4 py-2.5 hover:border-primary/50"><Mail className="h-4 w-4" /> {EMAIL}</a>
-      </p>
-
-      <section className="mt-12" aria-labelledby="who">
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Partners" }]} title="Partner with Ompath Study" lead="A free medical study library with notes, questions, past papers and flashcards. If you teach, train or support medical students, we would like to hear from you."
+        aside={<a href="#enquiry" className="rounded-full bg-[hsl(var(--highlight))] px-5 py-2.5 font-bold text-[hsl(var(--ink))] hover:opacity-90">Write to us</a>} />
+      <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
+      <section aria-labelledby="who">
         <h2 id="who" className="font-serif text-2xl font-bold">Who we work with</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-3 grid gap-x-10 border-t border-border sm:grid-cols-2">
           {WHO.map(({ icon: Icon, title, text }) => (
-            <article key={title} className="rounded-2xl border border-border bg-card p-5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary"><Icon className="h-5 w-5" /></span>
-              <h3 className="mt-3 font-serif text-lg font-bold leading-snug">{title}</h3>
-              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{text}</p>
+            <article key={title} className="flex gap-4 border-b border-border py-5">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary"><Icon className="h-5 w-5" /></span>
+              <div><h3 className="font-bold leading-snug">{title}</h3><p className="mt-1 text-sm leading-relaxed text-muted-foreground">{text}</p></div>
             </article>
           ))}
         </div>
@@ -111,6 +104,7 @@ export default function Partners() {
           </div>
         </form>
       </section>
-    </main>
+      </div>
+    </div>
   );
 }
