@@ -118,9 +118,9 @@ function SectionTitle({ title, description }: { title: string; description: stri
 
 const PAGES = [["/research", "Overview"], ["/research/services", "Services"], ["/research/resources", "Free guides"], ["/research/topics", "Topics"], ["/research/pricing", "Prices"], ["/research/process", "How it works"], ["/research/faq", "Questions"], ["/research/universities", "Universities"], ["/research/academic-integrity", "Integrity"]].map(([to, label]) => ({ to, label }));
 
-export default function ResearchHub() {
-  const location = useLocation();
-  const parts = location.pathname.split("/").filter(Boolean);
+/** What one research address is about. Also used by the build, which writes these pages out for search engines. */
+export function researchPage(pathname: string) {
+  const parts = pathname.split("/").filter(Boolean);
   const section = parts[1] || "";
   const slug = parts[2] || "";
   const service = section === "services" ? services.find((item) => item.slug === slug) : undefined;
@@ -138,6 +138,12 @@ export default function ResearchHub() {
   const guide = section === "guides" ? guides.find((item) => item.slug === slug) : undefined;
   const pageTitle = guide?.title || service?.title || (university ? `Research Support for ${university.name} Students` : undefined) || (isHome ? "Research Hub for University Students in Kenya" : isServices ? "Research Support Services" : isUniversities ? "University Research Support Directory" : isTopics ? "Research Topics and Ideas" : isResources ? "Research Learning Resources" : isPricing ? "Research Support Pricing" : isProcess ? "How Research Support Works" : isFaq ? "Research Support FAQs" : isRequest ? "Request Research Support" : isIntegrity ? "Academic Integrity and Responsible Research" : "Research Hub");
   const description = guide?.desc || service?.desc || (university ? `Research help and proposal guidance for ${university.name} students: methodology coaching, questionnaire review, SPSS training, data-analysis education and academic editing. Support for health sciences, nursing, pharmacy, clinical medicine and other university programmes. Students retain authorship of all assessed work.` : (isHome ? "Practical research education, methodology guidance, statistical analysis support and academic editing for university students in Kenya." : isServices ? "Explore research methodology, proposal review, questionnaire, statistical analysis, editing and defence-preparation support." : isUniversities ? "Find research learning and support information for students at universities across Kenya." : isTopics ? "Explore research topic areas and learn how to turn an interest into a focused, feasible research question." : isResources ? "Accessible guides to research methods, sampling, statistics, ethics and academic writing." : isPricing ? "Transparent starting prices for research coaching, methodology guidance, statistics training, editing and defence preparation." : isProcess ? "Understand the steps from your first enquiry to a defined research support plan." : isFaq ? "Answers about research coaching, data analysis, ethics, payments, revisions and academic integrity." : isRequest ? "Tell us your research stage and the support you need. We will assess the request before agreeing scope, fees and timelines." : "Our research support is designed to strengthen student understanding, transparency, responsible conduct and independent academic work."));
+  return { parts, section, slug, service, university, isHome, isServices, isUniversities, isTopics, isResources, isPricing, isProcess, isFaq, isRequest, isIntegrity, guide, pageTitle, description };
+}
+
+export default function ResearchHub() {
+  const location = useLocation();
+  const { section, slug, service, university, isHome, isServices, isUniversities, isTopics, isResources, isPricing, isProcess, isFaq, isRequest, isIntegrity, guide, pageTitle, description } = researchPage(location.pathname);
   const canonical = `${SITE_URL}${location.pathname}`;
 
   useEffect(() => {

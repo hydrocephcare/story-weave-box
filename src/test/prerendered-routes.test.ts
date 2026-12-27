@@ -32,4 +32,7 @@ describe("Cloudflare crawler prerender routing", () => {
   it("normalizes trailing slashes", () => {
     expect(isPrerenderedStaticPath("/library/year-1/")).toBe(true);
   });
+  it("sends the written-out research pages to search engines", () => {
+    expect(isPrerenderedStaticPath("/research/guides/data-cleaning-spss")).toBe(true);
+  });
 });

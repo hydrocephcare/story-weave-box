@@ -37,6 +37,14 @@ export async function prerenderDental({ fs, path, root, esc, shell, crumbs, writ
   const list = (rows) => `<ul>${rows.map((p) => `<li><a href="/${p.section}/papers/${p.slug}">${esc(p.unitTitle)}: ${esc(p.sitting || "Exam")}, ${esc(p.date)}</a> — ${p.questions} questions</li>`).join("")}</ul>`;
   const crumbLd = (items) => ({ "@type": "BreadcrumbList", itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${SITE}${item}` })) });
   let n = 0;
+  // two papers can share a unit name and a date: the later one also names its code, then its number, so no two pages have the same title
+  const usedTitles = new Set();
+  const paperTitle = (p, when) => {
+    const name = `${p.unitTitle}, ${p.sitting || "Exam"} ${when}`;
+    const title = [name, `${name} (${p.unitCode})`, ...[2, 3, 4, 5, 6].map((i) => `${name} (${p.unitCode}, paper ${i})`)].find((t) => !usedTitles.has(t.toLowerCase())) || `${name} (${p.slug})`;
+    usedTitles.add(title.toLowerCase());
+    return `${title}: past paper with answers | ${brand}`;
+  };
 
   // ---- each paper ----
   for (const p of papers) {
@@ -62,7 +70,7 @@ export async function prerenderDental({ fs, path, root, esc, shell, crumbs, writ
     const graph = [crumbLd(trail), { "@type": "LearningResource", name: p.title, description: desc, educationalLevel: (p.programmes || []).join(", "), inLanguage: "en", learningResourceType: "Exam paper", keywords: (sd?.keywords || []).join(", "), isAccessibleForFree: true, publisher: { "@type": "Organization", name: brand, url: SITE }, url: `${SITE}${url}` }];
     if (faq.length) graph.push({ "@type": "FAQPage", mainEntity: faq.slice(0, 10).map((f) => ({ "@type": "Question", name: f.q.slice(0, 300), acceptedAnswer: { "@type": "Answer", text: plain(f.a).slice(0, 700) } })) });
     put(url, render({
-      title: `${p.unitTitle}, ${p.sitting || "Exam"} ${when}: past paper with answers | ${brand}`, description: desc, path: url,
+      title: paperTitle(p, when), description: desc, path: url,
       image: card(p.unitTitle, `${p.sitting || "Exam"} · ${when}`, "Past paper with answers"),
       keywords: sd?.keywords?.length ? sd.keywords : [`${p.unitTitle} past paper`, `${p.unitCode}`, "Mount Kenya University past papers", ...(p.programmes || [])],
       body: shell(crumbs([[sec.name, base], [p.category || "Past papers", `${base}/category/${p.categorySlug}`], [p.unitTitle, `${base}/units/${p.unitSlug}`], [p.sitting || "Exam", null]]) +
@@ -74,16 +82,17 @@ export async function prerenderDental({ fs, path, root, esc, shell, crumbs, writ
 
   // ---- hubs, per section ----
   const hub = (url, title, description, inner, trail, name, img) => { put(url, render({ title, description, path: url, image: img, keywords: ["Mount Kenya University past papers", name], body: shell(crumbs(trail.map(([a, b], i) => [a, i === trail.length - 1 ? null : b])) + inner), jsonLd: { "@context": "https://schema.org", "@graph": [{ "@type": "CollectionPage", name, description, url: `${SITE}${url}`, isPartOf: { "@type": "WebSite", name: brand, url: SITE } }, crumbLd(trail)] } })); n++; };
+  const about = (papers, units) => `${papers} past paper${papers === 1 ? "" : "s"} across ${units} unit${units === 1 ? "" : "s"}. Choose a unit to see its papers by year, then open a paper to read each question in order, with model answers where they have been written.`;
   for (const sec of sections) {
     const rows = index.filter((x) => x.section === sec.slug); if (!rows.length) continue;
     const base = `/${sec.slug}`;
     const cats = [...new Map(rows.map((x) => [x.categorySlug, x.group])).entries()];
     const unitsOf = (slug) => [...new Map(rows.filter((x) => x.categorySlug === slug).map((x) => [x.unitSlug, x.unitTitle])).entries()];
-    hub(base, `${sec.title}: past papers with answers | ${brand}`, sec.blurb, `<h1>${esc(sec.title)}</h1><p>${esc(sec.blurb)}</p>${cats.map(([s, name]) => `<h2><a href="${base}/category/${s}">${esc(name)}</a></h2><ul>${unitsOf(s).map(([us, ut]) => `<li><a href="${base}/units/${us}">${esc(ut)}</a></li>`).join("")}</ul>`).join("")}`, [[sec.name, base]], `${sec.name} past papers`, card(sec.title, `${rows.length} past papers with answers`));
+    hub(base, `${sec.title}: past papers with answers | ${brand}`, sec.blurb, `<h1>${esc(sec.title)}</h1><p>${esc(sec.blurb)}</p><p>${esc(about(rows.length, new Set(rows.map((x) => x.unitSlug)).size))}</p>${cats.map(([s, name]) => `<h2><a href="${base}/category/${s}">${esc(name)}</a></h2><ul>${unitsOf(s).map(([us, ut]) => `<li><a href="${base}/units/${us}">${esc(ut)}</a></li>`).join("")}</ul>`).join("")}`, [[sec.name, base]], `${sec.name} past papers`, card(sec.title, `${rows.length} past papers with answers`));
     hub(`${base}/papers`, `All ${sec.name} past papers | ${brand}`, `${rows.length} Mount Kenya University ${sec.name} past papers by unit and year, with model answers.`, `<h1>Past papers</h1>${cats.map(([s, name]) => `<h2>${esc(name)}</h2>${list(rows.filter((x) => x.categorySlug === s))}`).join("")}`, [[sec.name, base], ["Past papers", `${base}/papers`]], `${sec.name} past papers`, card(`${sec.name} past papers`, `${rows.length} papers with answers`));
     for (const [s, name] of cats) {
       const us = unitsOf(s); const c = rows.filter((x) => x.categorySlug === s).length;
-      hub(`${base}/category/${s}`, `${name} past papers with answers | ${brand}`, `${name}: ${c} Mount Kenya University past papers across ${us.length} unit${us.length === 1 ? "" : "s"} (${us.map((x) => x[1]).slice(0, 8).join(", ")}), with model answers. ${catInfo[s]?.blurb || ""}`.trim().slice(0, 300), `<h1>${esc(name)}</h1><p>${esc(catInfo[s]?.blurb || "")}</p>${us.map(([uslug, ut]) => `<h2><a href="${base}/units/${uslug}">${esc(ut)}</a></h2>${list(rows.filter((x) => x.unitSlug === uslug))}`).join("")}`, [[sec.name, base], [name, `${base}/category/${s}`]], `${name} past papers`, card(name, `${c} past papers with answers`));
+      hub(`${base}/category/${s}`, `${name} past papers with answers | ${brand}`, `${name}: ${c} Mount Kenya University past papers across ${us.length} unit${us.length === 1 ? "" : "s"} (${us.map((x) => x[1]).slice(0, 8).join(", ")}), with model answers. ${catInfo[s]?.blurb || ""}`.trim().slice(0, 300), `<h1>${esc(name)}</h1><p>${esc(catInfo[s]?.blurb || "")}</p><p>${esc(about(c, us.length))}</p>${us.map(([uslug, ut]) => `<h2><a href="${base}/units/${uslug}">${esc(ut)}</a></h2>${list(rows.filter((x) => x.unitSlug === uslug))}`).join("")}`, [[sec.name, base], [name, `${base}/category/${s}`]], `${name} past papers`, card(name, `${c} past papers with answers`));
     }
     for (const [uslug, ut] of [...new Map(rows.map((x) => [x.unitSlug, x.unitTitle])).entries()]) {
       const r = rows.filter((x) => x.unitSlug === uslug); const f = r[0];

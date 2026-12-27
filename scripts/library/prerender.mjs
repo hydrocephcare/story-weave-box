@@ -310,6 +310,14 @@ try {
     write(meta.path, render({ title: meta.title, description: meta.description, path: meta.path, image: meta.ogImage, keywords: meta.keywords, body, jsonLd: { "@context": "https://schema.org", "@type": "Event", name: meta.title, description: meta.description, url: `${site}${meta.path}`, startDate: "2026-09-07", endDate: "2026-12-04", location: { "@type": "VirtualLocation", url: `${site}${meta.path}` }, organizer: { "@type": "Organization", name: "Mount Kenya University" } } }), undefined);
   }
 
+  // ---------------- research hub (listed in research-sitemap.xml) ----------------
+  try {
+    const { prerenderResearch } = await import("../research/prerender-research.mjs");
+    console.log(`research pages: ${await prerenderResearch({ fs, path, root, shell, write, render })}`);
+  } catch (err) {
+    console.warn("[prerender-library] research skipped:", err instanceof Error ? err.message : err);
+  }
+
   // ---------------- dental section (its own sitemaps, not part of library-sitemap.xml) ----------------
   try {
     const { prerenderDental } = await import("../dental/prerender-dental.mjs");
