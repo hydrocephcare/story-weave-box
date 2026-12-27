@@ -1,5 +1,5 @@
 /**
- * The Android app (github.com/2023mkumbchb-source/ompathstudy-mobile) shows this website inside its own frame: Android draws the tabs, the start
+ * The Android app (github.com/hydrocephcare/ompathstudy-app) shows this website inside its own frame: Android draws the tabs, the start
  * screen and the offline page, and this file is the line between the two. The app is recognised by "OmpathApp/2.0.0" in the browser's name.
  */
 type Port = { postMessage: (text: string) => void; onmessage?: ((event: { data: string }) => void) | null };

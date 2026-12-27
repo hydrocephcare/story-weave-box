@@ -3,8 +3,8 @@ import { Download } from "lucide-react";
 import PageBand from "@/components/PageBand";
 import { updateMetaTags } from "@/lib/seo";
 
-const APK_URL = "https://github.com/2023mkumbchb-source/ompathstudy-mobile/releases/latest/download/OmpathStudy.apk";
-const RELEASES_API = "https://api.github.com/repos/2023mkumbchb-source/ompathstudy-mobile/releases/latest";
+const APK_URL = "https://github.com/hydrocephcare/ompathstudy-app/releases/latest/download/OmpathStudy.apk";
+const RELEASES_API = "https://api.github.com/repos/hydrocephcare/ompathstudy-app/releases/latest";
 
 export default function AppDownload() {
   const [started, setStarted] = useState(false);
@@ -71,7 +71,7 @@ export default function AppDownload() {
         <section>
           <h2 className="font-serif text-2xl font-bold">How to install it</h2>
           <ol className="mt-3 border-t border-border">
-            {["Tap Download the app and wait for OmpathStudy.apk to finish.", "Open the file from your notifications or Downloads.", "If Android asks, allow your browser to install apps, then tap Install.", "If you have the old app, the new one replaces it. There is nothing to remove first.", "Sign in with the same account, and your progress follows you."].map((x, i) => <li key={x} className="flex gap-3 border-b border-border py-3"><span className="w-5 shrink-0 font-serif text-lg font-bold leading-6 text-primary">{i + 1}</span><span>{x}</span></li>)}
+            {["Tap Download the app and wait for OmpathStudy.apk to finish.", "Open the file from your notifications or Downloads.", "If Android asks, allow your browser to install apps, then tap Install.", "If you have the old OmpathStudy app, remove it first. Your account is not affected.", "Sign in with the same account, and your progress follows you."].map((x, i) => <li key={x} className="flex gap-3 border-b border-border py-3"><span className="w-5 shrink-0 font-serif text-lg font-bold leading-6 text-primary">{i + 1}</span><span>{x}</span></li>)}
           </ol>
           <h2 className="mt-8 font-serif text-2xl font-bold">On an iPhone or a computer</h2>
           <p className="mt-2 text-muted-foreground">Open this site in Safari or Chrome, then choose Add to Home Screen or Install from the share or browser menu. It opens like an app.</p>
