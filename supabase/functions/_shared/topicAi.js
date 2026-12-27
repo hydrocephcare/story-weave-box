@@ -302,8 +302,8 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
   return null;
 }
 
-// How much of the caller's time Cloudflare may use, so that a slow day still leaves room for the others.
-const CLOUDFLARE_SHARE = 0.65;
+// How much of the caller's time the first writers may use, so that a slow day still leaves room for the others.
+const FIRST_SHARE = 0.65;
 const CLOUDFLARE_DEFAULT_MODELS = "@cf/openai/gpt-oss-120b,@cf/openai/gpt-oss-20b";
 
 /**
@@ -348,6 +348,47 @@ export async function askCloudflare(prompt, { env = {}, fetchImpl = fetch, timeo
     }
   }
   return null;
+}
+
+/** Drafting on Cerebras, which writes very fast. It follows Cloudflare; its limits are per minute and per day, so a 429 rests the key for as long as it says. */
+export async function askCerebras(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 30000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
+  const model = String(env.CEREBRAS_MODEL || "gpt-oss-120b").trim();
+  const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
+  const deadline = Date.now() + timeoutMs;
+  for (const key of providerKeys(env, "CEREBRAS")) {
+    if (keyIsCooling("cerebras", key)) continue;
+    const left = deadline - Date.now();
+    if (left < 1000) return null;
+    try {
+      const response = await fetchImpl("https://api.cerebras.ai/v1/chat/completions", {
+        method: "POST",
+        signal: AbortSignal.timeout(left),
+        headers: { "content-type": "application/json", Authorization: "Bearer " + key },
+        body: JSON.stringify({ model, temperature, max_completion_tokens: maxTokens + 800, reasoning_effort: "low", messages: [{ role: "user", content }] }),
+      });
+      if (!response.ok) {
+        const detail = await response.text().catch(() => "");
+        console.warn("Cerebras attempt failed", model, response.status, detail.replace(/\s+/g, " ").slice(0, 160));
+        if (response.status === 429) coolProviderKey("cerebras", key, retryAfterMs(response, detail));
+        else if ([401, 402, 403, 404].includes(response.status)) coolProviderKey("cerebras", key, 30 * 60_000);
+        continue;
+      }
+      const choice = (await response.json())?.choices?.[0];
+      const reply = String(choice?.message?.content ?? "").trim();
+      const text = plain ? reply : reply.replace(/^```(?:json)?\s*|\s*```$/g, "");
+      if (text && (plain || choice?.finish_reason !== "length")) return { text, model: "cerebras/" + model };
+    } catch (error) {
+      console.warn("Cerebras attempt failed", model, String(error).slice(0, 100));
+    }
+  }
+  return null;
+}
+
+/** The first writers, in order: Cloudflare, then Cerebras. Together they may use only part of the caller's time. */
+async function askFirstWriters(prompt, options) {
+  const deadline = Date.now() + (options.timeoutMs ?? 50000) * FIRST_SHARE;
+  return await askCloudflare(prompt, { ...options, timeoutMs: deadline - Date.now() })
+    ?? await askCerebras(prompt, { ...options, timeoutMs: Math.max(0, deadline - Date.now()) });
 }
 
 /**
@@ -502,8 +543,8 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   }
 
   // The gateway runtime itself executes provider calls locally inside Supabase.
-  // Cloudflare writes first. NVIDIA, Groq and Gemini follow when its allowance is used up or it cannot answer.
-  const main = await askCloudflare(prompt, { env, fetchImpl, timeoutMs: timeoutMs * CLOUDFLARE_SHARE, maxTokens, plain, temperature });
+  // Cloudflare writes first, then Cerebras. NVIDIA, Groq and Gemini follow when its allowance is used up or it cannot answer.
+  const main = await askFirstWriters(prompt, { env, fetchImpl, timeoutMs, maxTokens, plain, temperature });
   if (main) return { ...main, providerUsed: "groq" };
   if (nvidiaFirst(keyRole, maxTokens)) {
     const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs: timeoutMs * NVIDIA_SHARE, maxTokens, plain, temperature });
@@ -659,9 +700,9 @@ export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, tim
  * every configured Groq key has been tried.
  */
 export async function askGroqDirect(prompt, options = {}) {
-  const main = await askCloudflare(prompt, { ...options, timeoutMs: (options.timeoutMs ?? 50000) * CLOUDFLARE_SHARE });
+  const main = await askFirstWriters(prompt, options);
   if (main) return main;
-  // Without Cloudflare, heavy scheduled work goes to NVIDIA, which keeps Groq's daily allowance for students.
+  // Without those two, heavy scheduled work goes to NVIDIA, which keeps Groq's daily allowance for students.
   const bulk = nvidiaFirst(options.keyRole, options.maxTokens ?? 5000);
   if (bulk) {
     // Leave Groq enough of the caller's time if NVIDIA is slow today.

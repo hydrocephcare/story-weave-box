@@ -35,4 +35,9 @@ describe("Cloudflare Workers AI", () => {
     const down = vi.fn(async (url: string) => (url.includes("cloudflare") ? reply({}, 500) : good()));
     expect((await askGroqDirect("json", { env, fetchImpl: down as unknown as typeof fetch })).model).toBe("openai/gpt-oss-120b");
   });
+  it("hands over to Cerebras when Cloudflare is used up", async () => {
+    const f = vi.fn(async (url: string) => (url.includes("cloudflare") ? reply({ errors: [{ message: "daily free allocation" }] }, 429) : good()));
+    const got = await askGroqDirect("json", { env: { ...envFor("e"), CEREBRAS_API_KEY: "c", GROQ_API_KEY: "g" }, fetchImpl: f as unknown as typeof fetch });
+    expect(got.model).toBe("cerebras/gpt-oss-120b");
+  });
 });
