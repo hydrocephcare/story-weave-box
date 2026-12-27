@@ -1,607 +1,557 @@
 {
  "medical": true,
- "title": "Eosinophilia",
+ "clinicalScope": "Eosinophilia in adults and children presenting to East African and other low-resource hospitals",
+ "title": "Eosinophilia in East Africa",
  "subject": "Medicine",
- "summary": "Eosinophilia is an elevated blood eosinophil count (>0.5×10⁹/L) that can signal allergic, infectious, parasitic, drug‑induced, or systemic inflammatory conditions common in low‑resource settings.",
+ "summary": "Eosinophilia means having too many eosinophils, a type of white blood cell that fights parasites and drives allergic inflammation. Technically, it is a peripheral blood eosinophil count of 500 or more per microlitre. Common causes in East Africa include helminth infections, allergies and drugs.",
  "aka": [
-  "Eosinophilic leukocytosis",
-  "Eosinophilic count"
+  "Eosinophilic leukocytosis"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Peripheral blood eosinophil count of 500 or more per microlitre"
+  },
+  {
+   "a": "Common causes",
+   "b": "Helminth infection, allergy, drugs, HIV"
+  },
+  {
+   "a": "Key test",
+   "b": "Full blood count with differential and repeat count"
+  },
+  {
+   "a": "First step",
+   "b": "Treat likely local cause after excluding red-flag organ damage"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Eosinophils are granulocytes that rise in response to helminths, allergies, and certain drugs. A count >0.5×10⁹/L (or 5% of WBCs) defines eosinophilia. Confirm with repeat CBC and review medication history.",
+   "h": "Definition and classification",
+   "p": "Eosinophilia is an increased number of eosinophils in the peripheral blood. Eosinophils are granulocytes that defend against helminths and mediate allergic tissue injury.",
    "b": [
-    "Count >0.5×10⁹/L or 5% of WBCs"
+    "Mild: eosinophil count 500 to 1500 per microlitre",
+    "Moderate: count 1500 to 5000 per microlitre",
+    "Severe: count more than 5000 per microlitre",
+    "Hypereosinophilic syndrome: count more than 1500 per microlitre with organ damage",
+    "Primary causes arise from bone marrow disorders; secondary causes react to infection, allergy or drugs",
+    "Reactive eosinophilia is far commoner than clonal disease in East Africa"
    ],
    "t": [
     {
-     "a": "Complete Blood Count",
-     "b": ">0.5×10⁹/L or 5% indicates eosinophilia"
+     "a": "Full blood count with differential",
+     "b": "Confirms eosinophilia and gives the exact count per microlitre"
     },
     {
-     "a": "Peripheral smear",
-     "b": "Eosinophils show bilobed nucleus and bright granules"
+     "a": "Repeat blood count after two to four weeks",
+     "b": "Distinguishes transient from persistent eosinophilia"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Eosinophilia is common in East Africa because helminth infections are widespread. It affects people of all ages, with children and rural farming communities at highest risk.",
+   "b": [
+    "Soil-transmitted helminths and schistosomiasis are major drivers in Kenya and neighbouring countries",
+    "Agricultural workers and children playing in contaminated soil face repeated exposure",
+    "Urban residents show more drug and allergic causes than rural dwellers",
+    "HIV infection increases risk of helminth-associated eosinophilia",
+    "Allergic disorders such as asthma and atopic dermatitis add to the local burden",
+    "Exact community prevalence figures are not reliably available for Kenya"
+   ],
+   "t": [
+    {
+     "a": "Stool microscopy for ova and parasites",
+     "b": "Identifies helminth eggs; positive result supports parasitic cause"
+    },
+    {
+     "a": "Serology for schistosomiasis and strongyloidiasis",
+     "b": "Detects antibodies when stool tests are negative or unavailable"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are parasitic infection, allergic disease, drugs and, rarely, marrow disorders. Risk is shaped by local exposure, medication use and immune status.",
+   "b": [
+    "Helminths: hookworm, Ascaris, Trichuris, schistosomiasis, strongyloidiasis and filariasis",
+    "Protozoa are less often associated with marked eosinophilia",
+    "Allergy: asthma, allergic rhinitis, atopic dermatitis and drug hypersensitivity",
+    "Medicines: penicillins, sulphonamides, anticonvulsants and NSAIDs",
+    "HIV and other immunosuppression alter parasite control and eosinophil responses",
+    "Rare clonal causes include myeloproliferative neoplasms and lymphoproliferative disorders"
+   ],
+   "t": [
+    {
+     "a": "Drug history review",
+     "b": "Identifies a temporal link between a new medicine and eosinophil rise"
+    },
+    {
+     "a": "Travel and residence history",
+     "b": "Highlights freshwater exposure or endemic parasite zones"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A stimulus such as a helminth or allergen triggers T-helper type 2 cells to release interleukin-5. Interleukin-5 causes bone marrow to produce and release more eosinophils into blood.",
+   "b": [
+    "Eosinophils travel to tissues and release granule proteins that damage host cells",
+    "In helminth infection, eosinophils attack the parasite but may injure gut, lung or liver",
+    "In allergy, eosinophils worsen airway or skin inflammation",
+    "Persistent counts above 1500 per microlitre can infiltrate heart, nerves or kidneys",
+    "Organ infiltration causes breathlessness, neuropathy, proteinuria or heart failure",
+    "Symptoms reflect which organ the eosinophils enter and damage"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Eosinophilia means too many eosinophils in the blood. Eosinophils are white cells that attack parasites and drive allergic tissue inflammation.",
+   "b": [
+    "Blood eosinophil count of 0.5 × 10⁹/L or more defines eosinophilia; severe is 1.5 × 10⁹/L or more.",
+    "Eosinophils contain granules with major basic protein and eosinophil cationic protein that damage host tissue.",
+    "Organs commonly affected include skin, lungs, gut, heart and nervous system.",
+    "Microscopy shows bilobed nuclei and bright red-orange cytoplasmic granules on Romanowsky stains.",
+    "Chronic tissue infiltration can cause fibrosis, especially in heart and lungs.",
+    "In East Africa helminth infection is a leading cause; malaria and HIV can alter counts."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Many patients have no symptoms and the count is found on routine blood tests. Symptoms depend on which organs are inflamed.",
+   "b": [
+    "Itchy rash, hives or swelling suggests allergic or drug-related eosinophilia.",
+    "Wheeze, cough or breathlessness points to lung involvement such as asthma or Loeffler syndrome.",
+    "Abdominal pain and diarrhoea may occur with gut helminths.",
+    "Heart involvement causes fatigue, breathlessness or swelling from restrictive cardiomyopathy.",
+    "Nerve pain or weakness suggests eosinophilic vasculitis affecting nerves.",
+    "Fever and weight loss occur in some systemic causes."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about travel, freshwater exposure, drugs, allergies and symptoms in each organ system. Examine skin, chest, heart, abdomen and nerves.",
+   "b": [
+    "Record recent travel to endemic areas and swimming or wetting in fresh water.",
+    "List all medicines, herbs and supplements started before symptoms began.",
+    "Ask about worm passage in stool, itchy ankles and nocturnal cough.",
+    "Examine the whole skin for rash, purpura or scratch marks.",
+    "Listen for wheeze or crackles and check heart sounds for murmurs or gallop.",
+    "Test limb power, sensation and reflexes for nerve involvement."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Start with a full blood count and blood film, then target tests based on likely exposure and organ clues.",
+   "b": [
+    "Repeat count after two weeks to confirm persistent eosinophilia.",
+    "Check absolute count, not percentage, because total white count may vary.",
+    "Consider HIV testing where prevalence is high.",
+    "Eosinophilia with fever, rash and organ involvement suggests DRESS syndrome.",
+    "Eosinophilia with asthma and mononeuritis multiplex suggests eosinophilic granulomatosis with polyangiitis.",
+    "Refer to specialist if count is 1.5 × 10⁹/L or more with organ damage."
+   ],
+   "t": [
+    {
+     "a": "Full blood count with differential",
+     "b": "Answers whether eosinophils are increased. Absolute count 0.5 × 10⁹/L or more is eosinophilia; 1.5 × 10⁹/L or more is severe."
+    },
+    {
+     "a": "Peripheral blood film",
+     "b": "Confirms eosinophil morphology and may show microfilariae or malarial parasites."
+    },
+    {
+     "a": "Stool microscopy for ova and parasites",
+     "b": "Answers whether gut helminths are present; eggs or larvae support parasitic cause."
+    },
+    {
+     "a": "Total and specific IgE",
+     "b": "High total IgE supports allergy or helminth infection; specific IgE identifies trigger."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows transient infiltrates in Loeffler syndrome or bronchiectasis in allergic bronchopulmonary aspergillosis."
+    },
+    {
+     "a": "Liver and kidney function, urine analysis",
+     "b": "Detects organ involvement such as drug reaction with eosinophilia and systemic symptoms."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Eosinophilia means a raised blood eosinophil count, usually 0.5 × 10⁹/L or more. In East Africa, helminth infection is common, but allergy, drugs and primary eosinophilic disorders must also be considered.",
+   "b": [
+    "Helminths such as hookworm, Ascaris, Strongyloides and schistosomiasis are leading causes in this region.",
+    "Allergic conditions including asthma, atopic dermatitis and allergic rhinitis often cause mild eosinophilia.",
+    "Drug reactions such as DRESS, Stevens-Johnson syndrome and some antibiotics can trigger eosinophilia with rash or organ involvement.",
+    "Primary disorders include hypereosinophilic syndrome and eosinophilic granulomatosis with polyangiitis.",
+    "HIV infection may show eosinophilia during immune reconstitution or with co-infection.",
+    "Malignancies such as Hodgkin lymphoma and some leukaemias can produce eosinophilia."
+   ],
+   "t": [
+    {
+     "a": "Full blood count with differential",
+     "b": "Confirms eosinophilia at 0.5 × 10⁹/L or more and shows associated cytopenias or lymphocytosis."
+    },
+    {
+     "a": "Stool microscopy for ova and parasites",
+     "b": "Detects helminth eggs or larvae; repeated samples improve sensitivity."
+    },
+    {
+     "a": "Serum total IgE",
+     "b": "Often raised in helminth infection, allergy and DRESS; not diagnostic alone."
+    },
+    {
+     "a": "ANCA and autoantibody screen",
+     "b": "Supports eosinophilic granulomatosis with polyangiitis when positive with systemic features."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity guides urgency: mild (0.5–1.5×10⁹/L), moderate (1.5–5×10⁹/L), severe (>5×10⁹/L). Severe counts raise risk of organ damage and require prompt investigation.",
+   "p": "Severity is graded by the absolute eosinophil count and by organ damage rather than by the count alone. Mild, moderate and severe categories help prioritise investigation and treatment.",
    "b": [
-    "Mild 0.5–1.5×10⁹/L",
-    "Moderate 1.5–5×10⁹/L",
-    "Severe >5×10⁹/L"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, the top causes are helminthic infections, malaria, HIV, schistosomiasis, and drug reactions. Allergic diseases and autoimmune vasculitis are less common but important.",
-   "b": [
-    "Helminths (schistosomiasis, filariasis)",
-    "Malaria",
-    "HIV infection",
-    "Drug reactions (antibiotics, antimalarials)",
-    "Allergic asthma",
-    "Autoimmune vasculitis (EGPA)"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms depend on the underlying cause: abdominal pain, diarrhea, cough, wheeze, rash, or asymptomatic. Systemic signs like fever, weight loss, or organ dysfunction suggest severe disease.",
-   "b": [
-    "Abdominal pain/diarrhoea (helminths)",
-    "Cough/wheeze (asthma/ABPA)",
-    "Skin rash (drug reaction)",
-    "Fever/weight loss (infection or vasculitis)"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Choose tests that clarify cause and assess organ involvement. Prioritise those available locally; if unavailable, use clinical judgment and empirical treatment.",
+    "Mild: eosinophil count 0.5 to 1.4 × 10⁹/L, often asymptomatic and discovered on routine blood testing.",
+    "Moderate: count 1.5 to 4.9 × 10⁹/L; assess for symptoms and organ involvement.",
+    "Severe: count 5.0 × 10⁹/L or more; higher risk of tissue damage and hypereosinophilic syndrome.",
+    "Organ involvement may affect heart, lungs, liver, spleen, skin or nervous system.",
+    "Cardiac eosinophilia can cause myocarditis, restrictive cardiomyopathy or heart failure.",
+    "Persistent severe eosinophilia for six months or more defines hypereosinophilic syndrome."
+   ],
    "t": [
     {
-     "a": "Serology for Schistosoma",
-     "b": "Positive IgG suggests schistosomiasis"
+     "a": "Absolute eosinophil count",
+     "b": "Grades mild, moderate or severe eosinophilia and tracks response to treatment."
     },
     {
-     "a": "Stool ova & parasite",
-     "b": "Positive confirms parasitic infection"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Suggests ABPA or pneumonia"
-    },
-    {
-     "a": "Urine analysis",
-     "b": "Positive Hansel stain indicates AIN or GN"
-    },
-    {
-     "a": "IgE level",
-     "b": "Supports ABPA or allergic disease"
-    },
-    {
-     "a": "Autoimmune panel (ANCA)",
-     "b": "Positive p‑ANCA/PR3‑ANCA supports EGPA"
+     "a": "Troponin, ECG and echocardiogram",
+     "b": "Detects cardiac involvement that changes prognosis and management urgency."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe eosinophilia can cause organ damage: myocarditis, neuropathy, nephritis, or pulmonary embolism. Watch for chest pain, dyspnoea, neuropathic pain, or renal dysfunction.",
+   "h": "Management, step by step",
+   "p": "First confirm the count, exclude factitious causes and look for a treatable trigger such as helminths or a drug. Treat the underlying cause before considering eosinophil-directed therapy.",
    "b": [
-    "Chest pain/dyspnoea (myocarditis)",
-    "Neuropathic pain (mononeuritis)",
-    "Oliguria or hematuria (nephritis)",
-    "Sudden breathlessness (PE)"
+    "Repeat full blood count to confirm eosinophilia of 0.5 × 10⁹/L or more and exclude laboratory error.",
+    "Take a careful drug history and stop any suspected culprit drug if a reaction is likely.",
+    "Send stool for ova and parasites and treat confirmed helminth infection with appropriate antihelminthic therapy.",
+    "Check liver and kidney function, creatine kinase and cardiac tests when organ involvement is suspected.",
+    "Use systemic corticosteroids for severe symptomatic eosinophilia or organ-threatening disease after infection is excluded or treated.",
+    "Consider specialist input for hydroxyurea or imatinib in clonal or refractory hypereosinophilic syndrome."
+   ],
+   "t": [
+    {
+     "a": "Stool ova and parasite microscopy",
+     "b": "Guides antihelminthic treatment; negative results do not exclude all helminths."
+    },
+    {
+     "a": "Liver and renal function tests",
+     "b": "Detects organ involvement and establishes baseline before corticosteroids."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first. Supportive care includes hydration, monitoring organ function, and avoiding known triggers. Steroids are first‑line for severe allergic or autoimmune causes.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antihelminthics kill or expel worms; corticosteroids suppress eosinophil production and tissue inflammation. Both require careful use in low-resource settings where monitoring may be limited.",
    "b": [
-    "Hydration and monitor renal function"
+    "Albendazole binds beta-tubulin in helminths, blocking glucose uptake and causing worm death; given orally, widely distributed, metabolised in the liver to active sulfoxide, excreted in bile and urine.",
+    "Adverse effects include abdominal pain, nausea, headache and transient liver enzyme elevation; avoid in first trimester of pregnancy and in known hypersensitivity.",
+    "Monitor liver enzymes and blood count in prolonged courses; watch for hypersensitivity reactions after mass treatment.",
+    "Prednisolone crosses cell membranes, binds glucocorticoid receptors, reduces cytokine production and eosinophil survival; absorbed orally, metabolised in the liver, excreted by kidneys.",
+    "Adverse effects include hyperglycaemia, hypertension, weight gain, mood changes, infection risk and osteoporosis with long-term use.",
+    "Avoid live vaccines during treatment; monitor blood glucose, blood pressure and signs of infection."
+   ],
+   "t": [
+    {
+     "a": "Albendazole",
+     "b": "First-line for many intestinal helminths; mechanism is beta-tubulin binding and energy depletion in the worm."
+    },
+    {
+     "a": "Prednisolone",
+     "b": "Used for severe symptomatic eosinophilia; suppresses eosinophil-mediated inflammation but increases infection risk."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Repeat CBC after treatment to confirm resolution. Prevent re‑infection with sanitation, deworming programmes, and safe water. Educate patients on drug side‑effects.",
+   "h": "Complications and red flags",
+   "p": "Eosinophilia means a higher than normal number of eosinophils in the blood. It can signal allergy, parasitic infection, drug reaction or rare blood disorders.",
    "b": [
-    "Safe water initiatives"
+    "Count of 1.5 × 10⁹/L or more is hypereosinophilia and can damage heart, lung, liver, spleen and nervous system.",
+    "Endomyocardial fibrosis causes restrictive heart failure, especially in parts of East Africa.",
+    "Löffler endocarditis shows thrombus formation on heart valves from eosinophilic infiltration.",
+    "Pulmonary infiltrates with eosinophilia cause cough, breathlessness and low oxygen.",
+    "Neurological red flags include confusion, seizures, limb weakness or cranial nerve palsy.",
+    "Gastrointestinal red flags include severe abdominal pain, bleeding or obstruction.",
+    "Unexplained weight loss, night sweats or lymphadenopathy may indicate malignancy.",
+    "Rapidly rising count with organ dysfunction needs urgent haematology review."
+   ],
+   "t": [
+    {
+     "a": "Absolute eosinophil count",
+     "b": "Multiply total white-cell count by eosinophil percentage; 0.5 × 10⁹/L or more defines eosinophilia, 1.5 × 10⁹/L or more defines hypereosinophilia."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other leukocytosis (neutrophilia), anemia, or thrombocytopenia can mask eosinophilia. Parasite ova may be mistaken for bacterial cultures.",
+   "h": "Special groups",
+   "p": "Physiology and immune status change how eosinophilia presents and how it should be managed.",
    "b": [
-    "Neutrophilic leukocytosis (infection)",
-    "Anemia (iron deficiency)"
+    "Pregnancy: avoid drugs harmful to the fetus; treat parasitic infection only when benefit outweighs risk.",
+    "Breastfeeding: check that any anti-parasitic or anti-inflammatory drug is safe for the infant.",
+    "Newborns and children: common causes are helminth infection and allergy; check growth and development.",
+    "Older people: malignancy and drug reactions are more likely; investigate thoroughly.",
+    "Kidney disease: eosinophilia may occur with acute interstitial nephritis from drugs or infection.",
+    "Liver disease: assess for drug-induced liver injury and parasitic causes such as schistosomiasis.",
+    "HIV: coexisting helminth infection is common; check CD4 count and manage opportunistic disease."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Low eosinophil counts can be falsely normal if sampling is delayed or if the patient is on steroids. Stool tests may miss low‑grade infections.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention depends on the cause, and follow-up checks whether the count and organs recover.",
    "b": [
-    "Intermittent parasite shedding"
+    "Primary prevention: safe water, sanitation, footwear and food hygiene reduce helminth exposure.",
+    "Secondary prevention: repeat stool and blood tests after treatment to confirm response.",
+    "Tertiary prevention: long-term monitoring of heart, lung and organ function in hypereosinophilic syndrome.",
+    "Vaccination: no vaccine specifically prevents eosinophilia; keep routine immunisations up to date.",
+    "Screening: test high-risk groups such as travellers, migrants and people with eosinophilia.",
+    "Public health: mass deworming, health education and vector control lower community burden.",
+    "Prognosis is good when the cause is treated; untreated hypereosinophilia can cause irreversible organ damage.",
+    "Follow-up FBC every few months until the count normalises, then as clinically indicated."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe chest pain or dyspnoea",
-  "Rapidly worsening renal function",
-  "Neuropathic pain with weakness",
-  "Unexplained fever or weight loss"
+  "Fever with rash and organ involvement",
+  "Shortness of breath or wheeze",
+  "Chest pain or palpitations",
+  "Neurological symptoms such as weakness or numbness",
+  "Abdominal pain with vomiting or diarrhoea",
+  "Dark urine or reduced urine output",
+  "Bleeding or bruising"
  ],
  "faq": [
   {
-   "q": "What is the threshold for eosinophilia?",
-   "a": "A count >0.5×10⁹/L or 5% of WBCs."
+   "q": "What is eosinophilia?",
+   "a": "A blood eosinophil count above 0.5 × 10⁹/L."
   },
   {
-   "q": "Can malaria cause eosinophilia?",
-   "a": "Yes, especially in chronic or relapsing infections."
+   "q": "What are common causes in East Africa?",
+   "a": "Helminth infections such as schistosomiasis and hookworm, allergic conditions, and drugs."
   },
   {
-   "q": "When should steroids be started?",
-   "a": "When eosinophilia is severe (>5×10⁹/L) or organ involvement is evident."
+   "q": "When should eosinophilia be investigated urgently?",
+   "a": "When it occurs with fever, rash, breathing difficulty, organ dysfunction, or very high counts."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman presents with cough, wheeze, and eosinophilia 3×10⁹/L. What is the most likely diagnosis? — ABPA; look for fleeting infiltrates and high IgE.",
-  "A patient on amoxicillin develops rash and eosinophilia. What is the next step? — Stop the drug, assess for DRESS, and monitor organ function.",
-  "You find eosinophiluria on Hansel stain. Which organ is most likely affected? — Kidney; consider AIN or GN.",
-  "A child has eosinophilia and abdominal pain after swimming in a lake. What is the first investigation? — Stool ova & parasite; consider schistosomiasis.",
-  "A patient with severe eosinophilia (>5×10⁹/L) has no obvious cause. What drug class should be avoided? — Systemic steroids are first line; avoid NSAIDs if renal involvement suspected.",
-  "You suspect EGPA in a patient with asthma and neuropathy. Which antibody test is most useful? — p‑ANCA/PR3‑ANCA."
+  "How is eosinophilia defined? — Blood eosinophil count above 0.5 × 10⁹/L.",
+  "What is the first test after finding eosinophilia? — Repeat full blood count with differential and a careful drug and travel history.",
+  "Which infections are common causes in East Africa? — Schistosomiasis and hookworm, confirmed by stool, urine, or serology as appropriate.",
+  "How does drug-induced eosinophilia present? — Rash, fever, and organ involvement starting after a new drug, with cultures negative.",
+  "What distinguishes eosinophilic granulomatosis with polyangiitis? — Asthma, eosinophilia, mononeuritis multiplex, and palpable purpura.",
+  "Why are corticosteroids avoided before confirming parasitic infection? — They can worsen helminth burden and obscure diagnosis.",
+  "What stool findings support hookworm? — Hookworm eggs on microscopy, often with iron-deficiency anaemia.",
+  "What urine findings support schistosomiasis? — Eggs on urine microscopy or positive serology in exposed patients.",
+  "What is the role of total IgE? — It is often raised in parasitic and allergic causes but is not diagnostic alone.",
+  "When should a bone marrow biopsy be considered? — Persistent unexplained eosinophilia with cytopenias or splenomegaly to assess for clonal disorders."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old in East Africa has an absolute eosinophil count of 0.6 x 10^9/L. Which statement about this count is correct?",
+   "o": [
+    "It is below the threshold for eosinophilia",
+    "It supports an eosinophilic phenotype",
+    "It requires immediate bone marrow biopsy",
+    "It excludes parasitic infection",
+    "It is diagnostic of hypereosinophilic syndrome"
+   ],
+   "a": 1,
+   "e": "An absolute eosinophil count greater than 0.3 x 10^9/L supports an eosinophilic phenotype. It is not diagnostic of hypereosinophilic syndrome, which requires sustained counts of 1.5 x 10^9/L or more with organ damage."
+  },
+  {
+   "q": "A patient with asthma, fleeting pulmonary infiltrates, eosinophilia and high total IgE is suspected of allergic bronchopulmonary aspergillosis. Which finding best supports the diagnosis?",
+   "o": [
+    "Central bronchiectasis on CT",
+    "Upper lobe cavitation",
+    "Pleural effusion",
+    "Hilar lymphadenopathy",
+    "Pneumothorax"
+   ],
+   "a": 0,
+   "e": "Central bronchiectasis on CT plus immunologic markers supports ABPA. Cavitation, effusion, lymphadenopathy and pneumothorax are not characteristic."
+  },
+  {
+   "q": "A 40-year-old woman with asthma develops asymmetric neuropathy, palpable purpura and eosinophilia. Which diagnosis fits best?",
+   "o": [
+    "Eosinophilic granulomatosis with polyangiitis",
+    "Granulomatosis with polyangiitis",
+    "Microscopic polyangiitis",
+    "Polyarteritis nodosa",
+    "Systemic lupus erythematosus"
+   ],
+   "a": 0,
+   "e": "Asthma, eosinophilia, mononeuritis multiplex and purpura describe eosinophilic granulomatosis with polyangiitis. The others lack this combination."
+  },
+  {
+   "q": "A patient develops fever, rash and eosinophilia two weeks after starting a new drug. Urine shows white-cell casts. Which diagnosis is most likely?",
+   "o": [
+    "Acute interstitial nephritis",
+    "Acute tubular necrosis",
+    "Glomerulonephritis",
+    "Urinary tract infection",
+    "Nephrolithiasis"
+   ],
+   "a": 0,
+   "e": "Recent drug exposure with fever, rash, eosinophilia and white-cell casts suggests acute interstitial nephritis. Eosinophiluria on Hansel stain supports it."
+  },
+  {
+   "q": "A patient with schistosomiasis exposure has eosinophilia and hematuria. Which feature argues against nephrotic syndrome?",
+   "o": [
+    "Proteinuria below 3.5 g/day",
+    "Proteinuria above 3.5 g/day",
+    "Hypertension",
+    "Hematuria",
+    "Eosinophilia"
+   ],
+   "a": 0,
+   "e": "Schistosomiasis-associated glomerulonephritis shows eosinophilia and hematuria without proteinuria above 3.5 g/day. Proteinuria above 3.5 g/day defines nephrotic syndrome."
+  },
+  {
+   "q": "A patient has rash, eosinophilia and organ involvement after a drug, with negative cultures. Which diagnosis fits?",
+   "o": [
+    "DRESS syndrome",
+    "Anaphylaxis",
+    "Serum sickness",
+    "Fixed drug eruption",
+    "Erythema multiforme"
+   ],
+   "a": 0,
+   "e": "DRESS causes rash, eosinophilia and organ involvement after drug exposure with negative cultures. Anaphylaxis is immediate, serum sickness involves immune complexes, and fixed eruption is localized."
+  },
+  {
+   "q": "A patient has an absolute eosinophil count of 0.4 x 10^9/L. What is the most appropriate initial step in management?",
+   "o": [
+    "Start oral prednisolone immediately",
+    "Start albendazole empirically",
+    "Repeat the full blood count and take a focused history for parasites, allergy and drugs",
+    "Refer urgently for bone marrow biopsy",
+    "Start hydroxychloroquine"
+   ],
+   "a": 2,
+   "e": "A count of 0.4 x 10^9/L meets the threshold for eosinophilia but is mild; rechecking and targeted history guide further testing before empiric therapy. Steroids, albendazole and biopsy are not first steps without more data."
+  },
+  {
+   "q": "A patient with eosinophilia and asthma develops fleeting pulmonary infiltrates, high total IgE and Aspergillus-specific IgE. What is the most likely diagnosis?",
+   "o": [
+    "Allergic bronchopulmonary aspergillosis",
+    "Eosinophilic granulomatosis with polyangiitis",
+    "Acute interstitial nephritis",
+    "Schistosomiasis-associated glomerulonephritis",
+    "DRESS syndrome"
+   ],
+   "a": 0,
+   "e": "Asthma, fleeting infiltrates, eosinophilia, high total IgE and Aspergillus-specific IgE define allergic bronchopulmonary aspergillosis. The other entities lack this combination."
+  },
+  {
+   "q": "A patient with asthma, eosinophilia, mononeuritis multiplex and palpable purpura is most consistent with which diagnosis?",
+   "o": [
+    "Eosinophilic granulomatosis with polyangiitis",
+    "Allergic bronchopulmonary aspergillosis",
+    "Acute interstitial nephritis",
+    "Schistosomiasis-associated glomerulonephritis",
+    "DRESS syndrome"
+   ],
+   "a": 0,
+   "e": "Asthma with eosinophilia, mononeuritis multiplex and purpura describes eosinophilic granulomatosis with polyangiitis. The other diagnoses do not include this vasculitic pattern."
+  },
+  {
+   "q": "A patient develops fever, rash and eosinophilia two weeks after starting a new antibiotic, with white-cell casts in the urine. What is the most likely cause?",
+   "o": [
+    "Acute interstitial nephritis",
+    "DRESS syndrome",
+    "Allergic bronchopulmonary aspergillosis",
+    "Eosinophilic granulomatosis with polyangiitis",
+    "Schistosomiasis-associated glomerulonephritis"
+   ],
+   "a": 0,
+   "e": "Drug exposure followed by fever, rash, eosinophilia and white-cell casts indicates acute interstitial nephritis. DRESS involves broader organ involvement without this urinary pattern."
+  },
+  {
+   "q": "A patient with eosinophilia and haematuria after chronic freshwater exposure is being assessed for schistosomiasis-associated glomerulonephritis. Which feature argues against nephrotic syndrome in this setting?",
+   "o": [
+    "Proteinuria of 3.5 g/day or more",
+    "Proteinuria below 3.5 g/day",
+    "Haematuria",
+    "Eosinophilia",
+    "Hypertension"
+   ],
+   "a": 1,
+   "e": "Schistosomiasis-associated glomerulonephritis typically lacks nephrotic-range proteinuria of 3.5 g/day or more; lower proteinuria argues against nephrotic syndrome."
+  },
+  {
+   "q": "A patient with hypereosinophilia has cardiac involvement. Which complication is most directly linked to eosinophilic myocardial infiltration?",
+   "o": [
+    "Restrictive cardiomyopathy",
+    "Dilated cardiomyopathy",
+    "Hypertrophic cardiomyopathy",
+    "Pericardial tamponade",
+    "Myocarditis with normal systolic function"
+   ],
+   "a": 0,
+   "e": "Eosinophilic myocardial infiltration can cause restrictive cardiomyopathy from endomyocardial fibrosis. The other options are not the classic direct complication."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define eosinophilia and state the upper limit of normal peripheral blood eosinophil count in adults.",
+   "marks": 5,
+   "answer": "Eosinophilia is an absolute peripheral blood eosinophil count above the normal adult upper limit of 0.5 × 10⁹ per litre. It reflects increased production, release, or reduced tissue migration of eosinophils and may be primary or secondary to infection, allergy, drugs, or malignancy."
+  },
+  {
+   "q": "A patient in an East African hospital has fever, urticarial rash, peripheral eosinophilia, and elevated IgE after starting a new medication two weeks ago. Name the likely reaction and list three key features supporting the diagnosis.",
+   "marks": 5,
+   "answer": "Likely drug hypersensitivity reaction such as DRESS. Supporting features: temporal relation to drug initiation, peripheral eosinophilia, and systemic organ involvement such as liver or kidney dysfunction with negative infectious cultures."
+  },
+  {
+   "q": "Name two common helminth causes of eosinophilia in East Africa and describe how each is transmitted.",
+   "marks": 5,
+   "answer": "Strongyloides stercoralis: larvae penetrate intact skin from contaminated soil. Schistosoma species: cercariae penetrate skin during contact with infested freshwater. Both can cause marked peripheral eosinophilia, especially during acute or chronic infection."
+  },
+  {
+   "q": "A 30-year-old with asthma, mononeuritis multiplex, palpable purpura, and eosinophilia is suspected of having eosinophilic granulomatosis with polyangiitis. Name two investigations that help confirm the diagnosis.",
+   "marks": 5,
+   "answer": "ANCA testing, often p-ANCA or MPO-ANCA positive, and biopsy of affected tissue showing eosinophil-rich granulomatous inflammation and small-vessel vasculitis. Chest imaging may show fleeting pulmonary infiltrates."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the approach to a patient with eosinophilia in a low-resource East African hospital, including causes, mechanism, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes (8 marks)** Common causes in East Africa include helminth infections such as schistosomiasis, strongyloidiasis, hookworm, and filariasis; allergic conditions including asthma and atopy; drug hypersensitivity reactions such as DRESS; and eosinophilic granulomatosis with polyangiitis. Less common causes are hypereosinophilic syndrome and parasitic tissue invasion. A careful travel, water exposure, footwear, and drug history helps prioritise likely causes. **Mechanism (4 marks)** Cytokines such as interleukin-5 promote eosinophil production in bone marrow, release into blood, and migration into tissues. Tissue eosinophils release granule proteins causing inflammation and damage. In helminth infection, eosinophils participate in anti-parasitic defence but may also cause pathology. **Features (4 marks)** Many patients are asymptomatic. Possible symptoms include itching, rash, wheeze, abdominal pain, diarrhoea, cough, or features of organ involvement such as neuropathy, purpura, or kidney dysfunction. Examination may reveal rash, wheeze, hepatomegaly, or signs related to the underlying disease. **Investigations (4 marks)** Repeat full blood count with differential to confirm absolute eosinophil count above 0.5 × 10⁹ per litre. Blood film, stool microscopy for ova and parasites, strongyloides serology, schistosoma serology or urine/stool examination, total IgE, and specific IgE where available. Chest X-ray, urinalysis, kidney and liver tests, and ANCA testing if vasculitis is suspected. **Management (4 marks)** Treat the underlying cause. Use appropriate antihelminthic therapy for confirmed parasitic infection. Stop the offending drug in drug hypersensitivity. Consider corticosteroids for severe symptomatic eosinophilia or organ-threatening disease after excluding treatable infection. Monitor blood counts and organ function. **Complications (4 marks)** Untreated eosinophilia can lead to tissue damage, including myocarditis, endomyocardial fibrosis, lung infiltrates, neuropathy, or kidney injury. Severe helminth infection may cause anaemia, malnutrition, or obstruction. Drug reactions can progress to multi-organ failure."
+  }
  ],
  "related": [
   "Parasitic infections",
-  "Allergic bronchopulmonary aspergillosis",
-  "Eosinophilic granulomatosis with polyangiitis",
-  "Drug‑induced hypersensitivity",
-  "Acute interstitial nephritis"
+  "Allergic disorders",
+  "Drug hypersensitivity",
+  "Vasculitis",
+  "Hypereosinophilic syndrome",
+  "Asthma",
+  "Eosinophilic pneumonia",
+  "Full blood count interpretation"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic exam uncover the trigger, organ involvement and severity of eosinophilia, while recognising red‑flags that demand urgent referral.",
-    "b": [
-     "Recent travel or freshwater exposure (schistosomiasis, filariasis, strongyloides).",
-     "Animal contact or raw meat ingestion (trichinellosis, toxocariasis).",
-     "Drug exposure in the past 4 weeks (antibiotics, antimalarials, herbal remedies).",
-     "History of asthma, allergic rhinitis, atopic dermatitis or previous drug reactions.",
-     "HIV status, TB exposure, malaria episodes, and any immunosuppressive therapy.",
-     "Constitutional symptoms: fever, weight loss, night sweats, malaise.",
-     "Gastro‑intestinal complaints: abdominal pain, diarrhoea, vomiting, eosinophilic colitis signs.",
-     "Respiratory symptoms: cough, wheeze, dyspnoea, fleeting infiltrates."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for skin rash, urticaria, digital clubbing, or peripheral oedema; positive findings suggest allergic/drug reaction or organ infiltration, but cannot quantify eosinophil load."
-     },
-     {
-      "a": "Cardiovascular exam (jugular venous pressure, heart sounds, peripheral pulses)",
-      "b": "Detect signs of myocarditis or heart failure (elevated JVP, S3, muffled heart sounds). Positive findings indicate possible cardiac eosinophilic involvement; bedside exam cannot differentiate cause."
-     },
-     {
-      "a": "Pulmonary auscultation",
-      "b": "Wheezes, crackles or reduced breath sounds point to pulmonary eosinophilia; a normal exam does not exclude early infiltrates."
-     },
-     {
-      "a": "Abdominal palpation",
-      "b": "Tenderness, hepatomegaly or splenomegaly suggest visceral involvement (e.g., helminths, eosinophilic hepatitis). Absence of findings does not rule out microscopic organ disease."
-     },
-     {
-      "a": "Neurological exam (strength, sensation, reflexes)",
-      "b": "Mononeuritis multiplex or peripheral neuropathy hints at EGPA or hypereosinophilic syndrome; bedside testing cannot locate deep nerve damage."
-     },
-     {
-      "a": "Skin scratch test (prick test for common allergens)",
-      "b": "Positive wheal indicates atopic trigger; negative test does not exclude drug‑induced eosinophilia."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests that answer a specific clinical question, interpret them against validated cut‑offs, and have contingency plans when resources are limited.",
-    "b": [
-     "Full blood count with differential – confirms eosinophil count; >0.5 ×10⁹/L is eosinophilia, >5 ×10⁹/L is severe and mandates urgent organ assessment.",
-     "Peripheral smear – looks for parasites, blasts, or toxic granulation; presence of larvae confirms helminthic infection.",
-     "Stool ova and parasite microscopy – answers “intestinal helminth?”; at least three specimens increase yield.",
-     "Serum IgE – elevated (>100 IU/mL) supports allergic or parasitic cause but is non‑specific.",
-     "Chest X‑ray – screens for transient infiltrates (Löffler syndrome) or cardiac silhouette changes; normal film does not exclude early eosinophilic pneumonia.",
-     "Echocardiography – evaluates eosinophilic myocarditis; reduced ejection fraction or endomyocardial thickening is positive.",
-     "Urine microscopy for eosinophils (Hansel stain) – indicates renal involvement; positive result suggests eosinophilic nephritis.",
-     "ANCA (p‑ANCA/MPO) – positive in EGPA; a negative result does not exclude drug‑induced vasculitis.",
-     "Serum IL‑5 level – research tool; markedly raised supports hypereosinophilic syndrome when other causes excluded."
-    ],
-    "t": [
-     {
-      "a": "Full blood count",
-      "b": "Confirms eosinophil count; >0.5 ×10⁹/L = eosinophilia, 0.5–1.5 ×10⁹/L mild, 1.5–5 ×10⁹/L moderate, >5 ×10⁹/L severe. Guides urgency of further work‑up."
-     },
-     {
-      "a": "Stool microscopy (3 samples)",
-      "b": "Detects ova or larvae; positive identifies helminthic cause. If unavailable, empirical albendazole may be considered in high‑risk exposure."
-     },
-     {
-      "a": "Chest radiograph",
-      "b": "Shows fleeting infiltrates in Löffler syndrome or cardiomegaly in myocarditis. Normal film does not rule out early disease."
-     },
-     {
-      "a": "Echocardiography",
-      "b": "Assesses ventricular function and endocardial thickening; reduced EF or apical thrombus indicates eosinophilic myocarditis, prompting steroids and cardiology referral."
-     },
-     {
-      "a": "ANCA (MPO/p‑ANCA)",
-      "b": "Positive supports EGPA; a titre >1:40 is considered significant. Negative result shifts focus to drug reaction or infection."
-     },
-     {
-      "a": "Serum IgE",
-      "b": "Elevated (>100 IU/mL) suggests allergic or parasitic driver; normal level makes atopy less likely."
-     },
-     {
-      "a": "Urine eosinophils (Hansel stain)",
-      "b": "Presence indicates eosinophilic interstitial nephritis; absent does not exclude renal involvement."
-     },
-     {
-      "a": "Bone‑marrow aspirate (if severe, unexplained)",
-      "b": "Looks for clonal eosinophilia or myeloproliferative disease; >20 % eosinophils with FIP1L1‑PDGFRA fusion confirms HES, guiding tyrosine‑kinase inhibitor therapy."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates eosinophil count, organ involvement and aetiology, allowing targeted therapy and prognostication.",
-    "b": [
-     "Eosinophilia defined as absolute eosinophil count >0.5 ×10⁹/L.",
-     "Mild: 0.5–1.5 ×10⁹/L, no organ dysfunction; moderate: 1.5–5 ×10⁹/L, assess for tissue involvement; severe: >5 ×10⁹/L, urgent organ evaluation required.",
-     "Primary (clonal) eosinophilia: evidence of FIP1L1‑PDGFRA or other myeloid mutation.",
-     "Secondary eosinophilia: identifiable trigger (parasite, drug, allergy, HIV, malignancy).",
-     "Hypereosinophilic syndrome (HES): persistent eosinophilia >1.5 ×10⁹/L for ≥6 months or earlier with organ damage, after exclusion of secondary causes.",
-     "Organ‑specific staging: cardiac (ejection fraction <50 % or thrombus), pulmonary (diffuse infiltrates), neurologic (mononeuritis), renal (eosinophiluria, rising creatinine)."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic eosinophilia or share overlapping features; systematic comparison prevents misdiagnosis.",
-    "t": [
-     {
-      "a": "Parasitic infection vs. drug‑induced eosinophilia",
-      "b": "Travel, stool ova, and eosinophiluria point to parasites; temporal relation to new drug and normal stool favour drug reaction."
-     },
-     {
-      "a": "EGPA vs. simple asthma with eosinophilia",
-      "b": "Presence of neuropathy, palpable purpura, p‑ANCA positivity, and systemic vasculitis signs favour EGPA; isolated wheeze without systemic signs suggests asthma."
-     },
-     {
-      "a": "Löffler syndrome vs. pulmonary eosinophilic pneumonia",
-      "b": "Transient infiltrates, mild eosinophilia, and recent helminth exposure indicate Löffler; persistent infiltrates, higher eosinophil count (>2 ×10⁹/L) and lack of exposure suggest eosinophilic pneumonia."
-     },
-     {
-      "a": "Hypereosinophilic syndrome vs. chronic helminthiasis",
-      "b": "HES shows organ damage without identifiable parasite; repeated negative stool exams and presence of clonal markers support HES."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Begin with a rapid assessment of severity, identify cause, and start definitive therapy while monitoring for organ damage. Escalate to specialist care if organ involvement or failure develops.",
-    "b": [
-     "1. Confirm eosinophil count and rule out life‑threatening causes (e.g., drug reaction, parasitic infection).",
-     "2. If count >5×10⁹/L or organ dysfunction, start high‑dose corticosteroids (prednisolone or equivalent) to halt tissue damage.",
-     "3. Treat underlying cause: anti‑helminthics (praziquantel for schistosomiasis, albendazole for filariasis), antimalarials, or discontinue offending drug.",
-     "4. Monitor CBC, eosinophil count, renal function, liver enzymes, ECG, and chest X‑ray at baseline and repeat 48–72 h after therapy starts.",
-     "5. If no response or eosinophil count remains >5×10⁹/L after 48 h, consider second‑line agents (e.g., mepolizumab or cyclosporine) and refer to a specialist.",
-     "6. Avoid drugs that raise eosinophils (e.g., certain antibiotics, antimalarials, and herbal remedies) until resolution.",
-     "7. Educate patient on signs of relapse or new organ involvement and arrange follow‑up every 2–4 weeks until counts normalize."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Corticosteroids are the mainstay but carry significant adverse effects; monitor and manage accordingly.",
-    "b": [
-     "1. Hyperglycaemia – check fasting glucose; start insulin or oral hypoglycaemics if >10 mmol/L.",
-     "2. Hypertension – monitor BP; initiate antihypertensives if >140/90 mmHg.",
-     "3. Osteoporosis – give calcium and vitamin D; consider bisphosphonates if high risk.",
-     "4. Infections – counsel on infection risk; treat promptly; consider prophylaxis in high‑risk patients.",
-     "5. Cushingoid features – taper steroids gradually; avoid abrupt cessation.",
-     "6. Drug interactions – avoid CYP3A4 inhibitors with steroids; monitor for increased levels of concomitant drugs.",
-     "7. Anthelminthics – watch for eosinophiluria and mild GI upset; advise hydration."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Early recognition of organ damage dictates urgent escalation.",
-    "b": [
-     "1. Myocarditis – chest pain, dyspnoea, ECG changes; refer to cardiology and start high‑dose steroids immediately.",
-     "2. Pulmonary infiltrates – sudden cough, hypoxia; obtain chest X‑ray; start steroids and consider antifungals if fungal infection suspected.",
-     "3. Nephritis – oliguria, rising creatinine, eosinophiluria; start steroids and nephrology referral.",
-     "4. Neuropathy – mononeuritis multiplex; refer to neurology; consider immunosuppressants if refractory.",
-     "5. Severe allergic reaction to drug – anaphylaxis; treat with epinephrine and discontinue drug.",
-     "6. Persistent eosinophilia >5×10⁹/L after 48 h of steroids – consider biologics or referral to tertiary centre."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Multiple comorbidities alter presentation, investigations, and treatment choices.",
-    "b": [
-     "1. HIV – may mask eosinophilia; use antiretroviral therapy; avoid drugs that interact with protease inhibitors.",
-     "2. TB – co‑infection can mimic pulmonary infiltrates; treat TB first before steroids.",
-     "3. Malnutrition – reduces drug metabolism; adjust doses cautiously and monitor liver function.",
-     "4. Pregnancy – avoid teratogenic drugs; steroids are preferred; use lowest effective dose.",
-     "5. Diabetes – steroids worsen glycaemia; monitor glucose closely.",
-     "6. Herbal remedies – many contain anti‑inflammatory compounds that may raise eosinophils; ask about all supplements.",
-     "7. Alcohol – impairs liver function; avoid hepatotoxic drugs and monitor enzymes.",
-     "8. Renal or liver failure – adjust drug clearance; avoid nephrotoxic or hepatotoxic agents.",
-     "9. Age extremes – children need weight‑based dosing; elderly may have reduced drug clearance and higher infection risk."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor management to physiological and resource constraints in vulnerable populations.",
-    "b": [
-     "1. Children – use age‑appropriate dosing of steroids and anti‑helminthics; monitor growth and bone health.",
-     "2. Pregnancy – steroids are safe; avoid mepolizumab; use praziquantel only if benefit outweighs risk.",
-     "3. Elderly – monitor for frailty, polypharmacy, and atypical infection signs; prefer oral steroids over IV if possible.",
-     "4. HIV patients – coordinate with ART; avoid drugs that increase viral load; monitor for opportunistic infections.",
-     "5. Low‑resource settings – prioritize affordable anti‑helminthics, use pulse steroids, and rely on clinical assessment when labs are unavailable."
-    ]
-   }
-  ],
-  "facts": [
-   "Eosinophilia: absolute eosinophil count >0.5×10⁹/L or >5% of total leukocytes.",
-   "Mild eosinophilia: 0.5–1.5×10⁹/L; moderate: 1.5–5×10⁹/L; severe: >5×10⁹/L.",
-   "IL‑5 is the key cytokine driving eosinophil growth, differentiation and activation.",
-   "In East Africa, top causes: helminths (schistosomiasis, filariasis), malaria, HIV, drug reactions, allergic asthma, EGPA.",
-   "Peripheral eosinophilia with transient pulmonary infiltrates = Löffler (simple pulmonary eosinophilia).",
-   "Organ damage risk rises markedly when eosinophil count >5×10⁹/L or >30% of leukocytes.",
-   "First‑line investigation for helminths: stool microscopy with concentration; if unavailable, serology or empirical albendazole.",
-   "Drug‑induced eosinophilia: stop the offending drug, consider systemic corticosteroids if organ involvement.",
-   "Screen for tissue involvement: chest X‑ray, ECG, troponin, urinalysis for eosinophiluria, nerve conduction if neuropathy suspected.",
-   "Follow‑up: repeat CBC in 2‑4 weeks; if count persists >1.5×10⁹/L, reassess cause and consider referral."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define eosinophilia and give the laboratory cut‑offs for mild, moderate and severe disease.",
-    "a": "Eosinophilia is an absolute eosinophil count >0.5×10⁹/L. Mild 0.5–1.5×10⁹/L, moderate 1.5–5×10⁹/L, severe >5×10⁹/L.",
-    "hot": true
-   },
-   {
-    "q": "Which interleukin is most responsible for eosinophil proliferation and activation?",
-    "a": "Interleukin‑5 (IL‑5).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient on amoxicillin develops rash and eosinophilia. What is the next step?",
-    "a": "Discontinue amoxicillin; assess for drug reaction severity; if organ involvement, start systemic steroids.",
-    "hot": true
-   },
-   {
-    "q": "What bedside history questions help differentiate helminthic infection from allergic asthma?",
-    "a": "Ask about recent travel, freshwater exposure, stool changes, pet contact (helminths) versus seasonal wheeze, triggers, atopy (asthma)."
-   },
-   {
-    "q": "Describe the physical examination steps to look for cardiac involvement in severe eosinophilia.",
-    "a": "Inspect for peripheral edema, palpate PMI, auscultate for gallops or murmurs, check for JVD; ECG and troponin are needed for confirmation."
-   },
-   {
-    "q": "Interpret a peripheral smear showing eosinophiluria on Hansel stain.",
-    "a": "Eosinophiluria suggests renal involvement, often seen in eosinophilic interstitial nephritis or drug reactions.",
-    "past": true
-   },
-   {
-    "q": "Which parasite can be ruled out when operculated eggs are seen on stool microscopy?",
-    "a": "Operculated eggs exclude Ascaris lumbricoides, which has non‑operated, thick‑shelled eggs.",
-    "past": true
-   },
-   {
-    "q": "During acute fascioliasis, which life‑cycle stage causes the marked eosinophilia and right upper quadrant pain?",
-    "a": "The migratory (tissue‑invasive) juvenile fluke stage.",
-    "past": true
-   },
-   {
-    "q": "What is the most likely diagnosis for transient pulmonary infiltrates, eosinophilia and a benign course?",
-    "a": "Löffler syndrome (simple pulmonary eosinophilia).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Name the cytokine central to pulmonary eosinophilia and its main effect.",
-    "a": "IL‑5; it drives eosinophil recruitment to the lung and promotes degranulation.",
-    "past": true
-   },
-   {
-    "q": "Why should imatinib be avoided in a patient with severe eosinophilia of unknown cause?",
-    "a": "Imatinib can cause severe neutropenia and does not treat eosinophilic disorders; steroids are preferred."
-   },
-   {
-    "q": "How do you differentiate EGPA from simple asthma with eosinophilia?",
-    "a": "Look for systemic features: neuropathy, palpable purpura, sinusitis, elevated MPO‑ANCA; asthma alone lacks these."
-   },
-   {
-    "q": "What is the first investigation for a child with eosinophilia after swimming in a lake?",
-    "a": "Stool microscopy with concentration technique for schistosome eggs; if unavailable, give praziquantel empirically."
-   },
-   {
-    "q": "When is referral to a specialist indicated in eosinophilia?",
-    "a": "If count >5×10⁹/L, organ dysfunction, unexplained persistent eosinophilia >1.5×10⁹/L, or suspicion of vasculitis."
-   },
-   {
-    "q": "What are the key complications of severe eosinophilia to monitor?",
-    "a": "Myocarditis, thromboembolism, neuropathy, renal interstitial nephritis, and pulmonary infiltrates."
-   },
-   {
-    "q": "Explain why HIV infection can mask eosinophilia and how to interpret counts.",
-    "a": "HIV can cause leukopenia; a relative eosinophil percentage may be misleading—always use absolute count."
-   },
-   {
-    "q": "What bedside test cannot reliably differentiate drug‑induced eosinophilia from parasitic infection?",
-    "a": "Peripheral eosinophil count alone; clinical context and exposure history are required."
-   },
-   {
-    "q": "In a pregnant woman with moderate eosinophilia, what is the safest initial management?",
-    "a": "Identify and treat the underlying cause; avoid systemic steroids unless organ involvement, and use albendazole only after first trimester if helminthic."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old farmer presents with cough, wheeze, eosinophil count 3×10⁹/L and normal chest X‑ray. Which is the most appropriate next step?",
-    "o": [
-     "Start inhaled corticosteroid",
-     "Begin oral prednisolone",
-     "Order stool microscopy for helminths",
-     "Refer for bone‑marrow biopsy"
-    ],
-    "a": 2,
-    "e": "Helminth infection is common in this setting and must be ruled out before steroids."
-   },
-   {
-    "q": "Which of the following drugs is most likely to cause eosinophilic lung disease?",
-    "o": [
-     "Isoniazid",
-     "Carbamazepine",
-     "Ceftriaxone",
-     "Metformin"
-    ],
-    "a": 1,
-    "e": "Carbamazepine is a known cause of drug‑induced eosinophilic lung disease."
-   },
-   {
-    "q": "A patient with severe eosinophilia (>6×10⁹/L) has normal ECG and no symptoms. Which investigation is essential to exclude cardiac involvement?",
-    "o": [
-     "Peripheral smear for blasts",
-     "Serum IgE",
-     "Chest CT",
-     "Echocardiography"
-    ],
-    "a": 3,
-    "e": "Echocardiography can detect early eosinophilic myocarditis even when ECG is normal."
-   },
-   {
-    "q": "Which cytokine assay, if available, would most directly support a diagnosis of allergic asthma with eosinophilia?",
-    "o": [
-     "IL‑2",
-     "IL‑4",
-     "IL‑10",
-     "IL‑5"
-    ],
-    "a": 3,
-    "e": "IL‑5 drives eosinophil recruitment in allergic asthma."
-   },
-   {
-    "q": "A child with eosinophilia after lake exposure has a stool exam showing operculated eggs with a terminal spine. Which parasite is this?",
-    "o": [
-     "Schistosoma mansoni",
-     "Fasciola hepatica",
-     "Clonorchis sinensis",
-     "Paragonimus westermani"
-    ],
-    "a": 0,
-    "e": "Operculated eggs with terminal spine are characteristic of Schistosoma mansoni."
-   },
-   {
-    "q": "Which of the following is NOT a typical feature of Löffler syndrome?",
-    "o": [
-     "Chronic cough lasting months",
-     "Transient pulmonary infiltrates",
-     "Peripheral eosinophilia",
-     "Spontaneous resolution within weeks"
-    ],
-    "a": 0,
-    "e": "Löffler syndrome is self‑limiting; chronic cough is uncommon."
-   },
-   {
-    "q": "In EGPA, which antibody is most frequently positive?",
-    "o": [
-     "ANA",
-     "c‑ANCA (PR3)",
-     "p‑ANCA (MPO)",
-     "Anti‑CCP"
-    ],
-    "a": 2,
-    "e": "p‑ANCA (MPO) is associated with EGPA."
-   },
-   {
-    "q": "A patient on antimalarial therapy develops eosinophilia and rash. Which step is essential?",
-    "o": [
-     "Continue drug, add antihistamine",
-     "Stop drug, start systemic steroids",
-     "Stop drug, observe",
-     "Switch to another antimalarial"
-    ],
-    "a": 1,
-    "e": "Organ involvement warrants drug cessation and steroids."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 24‑year‑old male farmer presents with 2‑week history of abdominal pain, diarrhoea, weight loss and eosinophil count 4×10⁹/L. He reports recent irrigation of rice fields with untreated water.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Intestinal helminth infection, most likely Schistosoma mansoni."
-     },
-     {
-      "q": "Which first‑line investigation should you order?",
-      "a": "Stool microscopy with concentration technique for ova; if unavailable, serology for schistosomiasis."
-     }
-    ]
-   },
-   {
-    "v": "A 58‑year‑old woman with known asthma presents with new onset peripheral neuropathy, palpable purpura and eosinophil count 6×10⁹/L. Chest X‑ray shows fleeting infiltrates.",
-    "qs": [
-     {
-      "q": "What syndrome should be suspected?",
-      "a": "Eosinophilic granulomatosis with polyangiitis (EGPA)."
-     },
-     {
-      "q": "Which laboratory test helps confirm the diagnosis?",
-      "a": "p‑ANCA (MPO) assay; elevated IgE may also support."
-     },
-     {
-      "q": "What is the first‑line treatment for organ‑threatening EGPA?",
-      "a": "Systemic glucocorticoids; add cyclophosphamide if severe or refractory."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Relying on percentage eosinophils without calculating absolute count, especially in leukopenia.",
-   "Starting steroids before excluding helminth infection in endemic areas.",
-   "Assuming eosinophiluria always means renal involvement; it can be transient after diuretics.",
-   "Missing cardiac assessment in severe eosinophilia; myocarditis can be silent.",
-   "Confusing operculated eggs of Schistosoma with those of Fasciola; morphology differs.",
-   "Prescribing albendazole in the first trimester of pregnancy without weighing risks.",
-   "Neglecting to repeat CBC after treatment to confirm resolution.",
-   "Over‑interpreting a single normal chest X‑ray to rule out pulmonary eosinophilia."
-  ],
-  "exam": [
-   "Define eosinophilia and give the laboratory cut‑offs for mild, moderate and severe disease. — Eosinophilia is an absolute eosinophil count >0.5×10⁹/L. Mild 0.5–1.5×10⁹/L, moderate 1.5–5×10⁹/L, severe >5×10⁹/L.",
-   "Which interleukin is most responsible for eosinophil proliferation and activation? — Interleukin‑5 (IL‑5).",
-   "A patient on amoxicillin develops rash and eosinophilia. What is the next step? — Discontinue amoxicillin; assess for drug reaction severity; if organ involvement, start systemic steroids.",
-   "What bedside history questions help differentiate helminthic infection from allergic asthma? — Ask about recent travel, freshwater exposure, stool changes, pet contact (helminths) versus seasonal wheeze, triggers, atopy (asthma).",
-   "Describe the physical examination steps to look for cardiac involvement in severe eosinophilia. — Inspect for peripheral edema, palpate PMI, auscultate for gallops or murmurs, check for JVD; ECG and troponin are needed for confirmation.",
-   "Interpret a peripheral smear showing eosinophiluria on Hansel stain. — Eosinophiluria suggests renal involvement, often seen in eosinophilic interstitial nephritis or drug reactions.",
-   "Which parasite can be ruled out when operculated eggs are seen on stool microscopy? — Operculated eggs exclude Ascaris lumbricoides, which has non‑operated, thick‑shelled eggs.",
-   "During acute fascioliasis, which life‑cycle stage causes the marked eosinophilia and right upper quadrant pain? — The migratory (tissue‑invasive) juvenile fluke stage.",
-   "What is the most likely diagnosis for transient pulmonary infiltrates, eosinophilia and a benign course? — Löffler syndrome (simple pulmonary eosinophilia).",
-   "Name the cytokine central to pulmonary eosinophilia and its main effect. — IL‑5; it drives eosinophil recruitment to the lung and promotes degranulation.",
-   "Why should imatinib be avoided in a patient with severe eosinophilia of unknown cause? — Imatinib can cause severe neutropenia and does not treat eosinophilic disorders; steroids are preferred.",
-   "How do you differentiate EGPA from simple asthma with eosinophilia? — Look for systemic features: neuropathy, palpable purpura, sinusitis, elevated MPO‑ANCA; asthma alone lacks these.",
-   "What is the first investigation for a child with eosinophilia after swimming in a lake? — Stool microscopy with concentration technique for schistosome eggs; if unavailable, give praziquantel empirically.",
-   "When is referral to a specialist indicated in eosinophilia? — If count >5×10⁹/L, organ dysfunction, unexplained persistent eosinophilia >1.5×10⁹/L, or suspicion of vasculitis."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-07",
-  "checked": "2026-11-07"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

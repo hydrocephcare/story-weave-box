@@ -1,0 +1,532 @@
+{
+ "medical": true,
+ "clinicalScope": "Acute ascending cholangitis — biliary sepsis in any age group with biliary obstruction, most commonly from gallstones, seen frequently in East African hospitals where presentation is late and organisms are resistant.",
+ "title": "Acute Ascending Cholangitis",
+ "subject": "Medicine",
+ "summary": "A bile duct becomes blocked, usually by a gallstone, and bacteria from the gut climb up the blocked duct causing a life-threatening bloodstream infection. Acute ascending cholangitis is inflammation of the biliary tree driven by bacterial infection above an obstruction, presenting classically with Charcot's triad of fever, jaundice and right upper quadrant pain.",
+ "aka": [
+  "Acute cholangitis",
+  "Biliary sepsis",
+  "Ascending cholangitis"
+ ],
+ "glance": [
+  {
+   "a": "Triad",
+   "b": "Charcot's triad: fever, jaundice, right upper quadrant pain; Reynolds' pentad adds hypotension and confusion."
+  },
+  {
+   "a": "Organisms",
+   "b": "E. coli, Klebsiella, Enterococcus; anaerobes when biliary-enteric anastomosis exists."
+  },
+  {
+   "a": "Key action",
+   "b": "IV antibiotics plus urgent biliary decompression by ERCP or percutaneous drainage."
+  },
+  {
+   "a": "Red flag",
+   "b": "Hypotension with confusion signals septic shock; mortality rises sharply without drainage."
+  }
+ ],
+ "sections": [
+  {
+   "h": "Definition and classification",
+   "p": "Acute ascending cholangitis is bacterial infection of the biliary tree occurring above an obstruction. Tokyo Guidelines classify it into three severity grades that guide urgency of intervention.",
+   "b": [
+    "Biliary obstruction allows bacterial ascent from the duodenum, causing inflammation, oedema and pus under pressure within the bile ducts.",
+    "Tokyo Guidelines grade severity: Grade I (mild) responds to antibiotics; Grade II (moderate) needs early drainage; Grade III (severe) has organ dysfunction and demands emergency decompression.",
+    "Charcot's triad — fever, jaundice, right upper quadrant pain — is present in roughly half of cases; adding hypotension and altered mental state gives Reynolds' pentad indicating septic shock.",
+    "Classification also considers anatomical cause: calculous (gallstone) versus acalculous (stricture, tumour, or post-surgical such as after hepaticojejunostomy).",
+    "In low-resource settings, delayed presentation means many patients arrive already in Grade II or III, with established sepsis or biliary cirrhosis from recurrent episodes.",
+    "Any patient with biliary obstruction and systemic inflammation should be assumed to have cholangitis until proven otherwise, because untreated mortality approaches 100 percent."
+   ],
+   "t": [
+    {
+     "a": "Tokyo Guidelines Grade I",
+     "b": "No organ dysfunction; antibiotics alone may suffice; monitor closely for deterioration."
+    },
+    {
+     "a": "Tokyo Guidelines Grade II",
+     "b": "High white cell count, high fever, age over 75, or major comorbidity; early biliary drainage indicated."
+    },
+    {
+     "a": "Tokyo Guidelines Grade III",
+     "b": "Cardiovascular, neurological, respiratory, renal, hepatic or haematological dysfunction; emergency drainage plus ICU support."
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Acute cholangitis is more common in patients with gallstone disease and peaks in older adults, though any age is affected. East African data are limited but suggest late presentation worsens outcomes.",
+   "b": [
+    "Peak incidence is in the seventh to eighth decades; women are slightly more affected, mirroring the higher prevalence of gallstones in women.",
+    "In Kenya and East Africa, rheumatic heart disease and advanced liver disease (including hepatitis B and schistosomiasis) add acalculous causes not commonly seen in high-income settings.",
+    "Patients with prior biliary instrumentation — ERCP, percutaneous drainage, or biliary-enteric anastomosis — carry lifelong risk because the sphincter of Oddi barrier is lost.",
+    "Hospital-based series from East Africa report a high proportion of Grade III presentations, reflecting delayed access to imaging and endoscopic decompression.",
+    "Mortality in resource-limited settings is substantially higher than the 5 to 10 percent reported in high-income countries with prompt ERCP availability.",
+    "Recurrent pyogenic cholangitis, characterised by intrahepatic pigment stones and strictures, is more prevalent in East Asian populations but also seen in parts of sub-Saharan Africa."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most cases arise from gallstones obstructing the common bile duct, but any cause of biliary stasis can predispose to infection. Identifying the underlying cause guides definitive management after acute sepsis is controlled.",
+   "b": [
+    "Choledocholithiasis (common bile duct stones) accounts for the majority of cases; stones ascend from the gallbladder or form primarily within the duct.",
+    "Biliary stricture — post-surgical, post-ERCP, or from chronic pancreatitis — causes stasis and predisposes to recurrent cholangitis.",
+    "Malignancy of the head of pancreas, cholangiocarcinoma, or ampullary carcinoma obstructs the distal duct and is a common cause in older patients without stones.",
+    "Prior biliary-enteric anastomosis (e.g. choledochojejunostomy, hepaticojejunostomy) allows direct bacterial colonisation of the biliary tree; anaerobes become prominent.",
+    "Biliary parasites — Ascaris lumbricoides and Clonorchis sinensis — are important causes in tropical regions and can obstruct or inflame ducts.",
+    "Sclerosing cholangitis (primary and secondary) causes multifocal strictures and recurrent cholangitis; HIV-related cholangiopathy (CMV, Cryptosporidium) is seen in advanced AIDS."
+   ],
+   "t": [
+    {
+     "a": "Calculous cause",
+     "b": "Gallstones, most often secondary choledocholithiasis; confirmed by ultrasound or MRCP showing duct stones."
+    },
+    {
+     "a": "Acalculous cause",
+     "b": "Strictures, tumours, parasites, post-surgical anatomy; requires different imaging and may need percutaneous rather than endoscopic drainage."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The sequence begins with biliary obstruction leading to increased intraductal pressure, bacterial ascent, and systemic sepsis. Each step correlates with a clinical or laboratory finding.",
+   "b": [
+    "Obstruction (usually a stone) raises intraductal pressure, impairing bile flow and causing conjugated bilirubin retention — producing jaundice and dark urine.",
+    "Bacteria ascend from the duodenum (E. coli, Klebsiella, Enterococcus) and multiply in stagnant bile, triggering local inflammation and right upper quadrant pain from duct distension.",
+    "Increased intraductal pressure forces bacteria and endotoxin into hepatic sinusoids (cholangiovenous reflux), causing bacteraemia and fever — blood cultures are often positive.",
+    "Cytokine release (TNF-alpha, IL-6) from Kupffer cells and systemic inflammatory response produces tachycardia, hypotension, and if severe, confusion — completing Reynolds' pentad.",
+    "Hepatocellular injury from cholestasis and sepsis elevates alkaline phosphatase, gamma-glutamyl transferase, and transaminases; prolonged obstruction raises INR through vitamin K malabsorption.",
+    "Without decompression, rising intrabiliary pressure causes hepatic abscess formation, septic shock, and multi-organ failure — the rationale for urgent ERCP or percutaneous drainage."
+   ],
+   "t": [
+    {
+     "a": "Serum bilirubin",
+     "b": "Conjugated hyperbilirubinaemia reflects obstruction; conjugated fraction predominates in obstructive jaundice."
+    },
+    {
+     "a": "Alkaline phosphatase and GGT",
+     "b": "Markedly elevated in biliary obstruction; disproportionate rise compared to transaminases suggests cholestatic pattern."
+    },
+    {
+     "a": "Blood cultures",
+     "b": "Positive in up to 50 percent of cases due to cholangiovenous reflux; guides antibiotic choice once sensitivities return."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acute ascending cholangitis is an infection of the biliary tree causing inflammation and obstruction. Grossly, the gallbladder and bile ducts are dilated, congested, and contain purulent material. Microscopically, there is neutrophilic infiltration, endothelial swelling, and fibrin deposition within the ductal epithelium, often with bacterial colonies visible on culture.",
+   "b": [
+    "Gallbladder and bile ducts become dilated and distended with pus",
+    "Wall thickening due to acute inflammation and edema",
+    "Mucosal ulceration and necrosis from bacterial toxins",
+    "Portal triad inflammation with surrounding hepatic congestion",
+    "Potential progression to liver abscess if infection spreads",
+    "Microscopic findings show neutrophilic infiltrate and ductal necrosis"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The classic presentation is Charcot's triad: right upper quadrant pain, fever, and jaundice. This indicates biliary obstruction with infection. Patients are often systemically unwell and may progress to septic shock if not treated promptly.",
+   "b": [
+    "Right upper quadrant pain that is constant and severe",
+    "Fever with rigors and shaking chills",
+    "Jaundice due to conjugated hyperbilirubinemia",
+    "Pruritus from bile salt deposition in skin",
+    "Nausea and vomiting from duodenal irritation",
+    "Hypotension and altered mental status in severe sepsis"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed history should elicit risk factors such as biliary disease, recent instrumentation, or travel to endemic areas. Examination focuses on the abdomen and systemic signs of infection. In low-resource settings, a high index of suspicion is needed as imaging may be limited.",
+   "b": [
+    "History of prior biliary surgery or stone disease",
+    "Assess for Charcot's triad: pain, fever, jaundice",
+    "Examine for Murphy's sign: inspiratory arrest on RUQ pressure",
+    "Check for systemic sepsis: tachycardia, hypotension",
+    "Look for stigmata of chronic liver disease if relevant",
+    "Assess mental status for encephalopathy in severe cases"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging studies confirm the diagnosis and assess severity. Key tests include liver function tests, inflammatory markers, and biliary imaging. Interpretation relies on identifying patterns of obstruction and infection.",
+   "t": [
+    {
+     "a": "Liver function tests (bilirubin, ALP, AST/ALT)",
+     "b": "Answers: Is there biliary obstruction and liver cell damage? Elevated conjugated bilirubin and ALP indicate obstruction; AST/ALT may be mildly elevated in inflammation"
+    },
+    {
+     "a": "CBC with leukocyte count",
+     "b": "Answers: Is there evidence of infection and sepsis? Leukocytosis with left shift indicates bacterial infection; neutropenia may suggest severe sepsis"
+    },
+    {
+     "a": "Blood cultures",
+     "b": "Answers: What bacteria are causing the infection? Positive cultures confirm bacteremia and guide antibiotic therapy"
+    },
+    {
+     "a": "RUQ ultrasound",
+     "b": "Answers: Is there biliary dilation and what is the cause? Ultrasound can visualize dilated ducts, stones, and sludge; bedside available in low-resource settings"
+    },
+    {
+     "a": "C-reactive protein",
+     "b": "Answers: What is the severity of inflammation? CRP correlates with disease severity and response to treatment"
+    },
+    {
+     "a": "Coagulation profile (INR)",
+     "b": "Answers: Is there liver dysfunction affecting coagulation? Elevated INR indicates synthetic dysfunction and worse prognosis"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Right upper quadrant pain with jaundice suggests hepatobiliary pathology. In low-resource settings, consider infection, inflammation, or obstruction. Always exclude surgical emergencies.",
+   "b": [
+    "Cholelithiasis: stones in gallbladder causing obstruction",
+    "Acute cholecystitis: inflamed gallbladder, often with stones",
+    "Ascending cholangitis: bacterial infection of dilated biliary tree",
+    "Hepatitis: viral or alcoholic inflammation of liver",
+    "Liver abscess: pyogenic or amebic collection within liver",
+    "Pancreatitis: epigastric pain radiating to back"
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity is assessed by clinical signs, lab values, and organ dysfunction. Mild cases tolerate oral intake; severe cases require urgent intervention. Staging helps guide escalation of care.",
+   "b": [
+    "Charcot's triad: fever, jaundice, RUQ pain indicates severe cholangitis",
+    "Reynolds' pentad: Charcot's triad plus hypotension and altered mental status",
+    "Tokyo guidelines grade: Grade I (mild), II (moderate), III (severe)",
+    "Lab markers: bilirubin, ALP, transaminases, WBC count",
+    "Hemodynamic stability: hypotension or shock mandates ICU care",
+    "Imaging: ultrasound shows gallstones, dilated ducts, wall thickening"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management depends on severity and underlying cause. Initial resuscitation stabilizes the patient. Definitive treatment addresses the biliary pathology. Low-resource settings may use antibiotics and delayed surgery.",
+   "b": [
+    "Resuscitate: IV fluids, correct dehydration and shock",
+    "Antibiotics: cover gram-negative and anaerobic organisms",
+    "Imaging: bedside ultrasound first, then MRCP if available",
+    "Biliary drainage: ERCP or percutaneous drainage in severe cases",
+    "Cholecystectomy: definitive surgery, often delayed until inflammation subsides",
+    "Supportive care: analgesia, antiemetics, nutritional support"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs target infection, inflammation, and symptom control. Each has a specific mechanism, absorption, and side-effect profile. Monitor liver function and renal function during treatment.",
+   "b": [
+    "Ciprofloxacin: inhibits DNA gyrase; good gram-negative coverage; avoid in pregnancy; monitor tendinopathy risk",
+    "Ceftriaxone: third-generation cephalosporin; broad-spectrum; inhibits cell wall synthesis; caution with biliary sludge",
+    "Metronidazole: anaerobic coverage; disrupts DNA; metallic taste, neurotoxicity with alcohol",
+    "Analgesics: paracetamol for pain; avoid overdose hepatotoxicity; NSAIDs if no contraindication",
+    "Antiemetics: ondansetron 5-HT3 antagonist; controls vomiting; monitor QTc prolongation",
+    "Steroids: rarely used; reserved for severe immune-mediated cholangitis"
+   ],
+   "t": [
+    {
+     "a": "Liver function tests",
+     "b": "Rise in bilirubin and ALP confirms biliary obstruction; transaminases indicate hepatocellular injury"
+    },
+    {
+     "a": "Serum creatinine",
+     "b": "Renal function before IV contrast or nephrotoxic antibiotics"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Acute ascending cholangitis with sepsis is a surgical emergency. Without prompt drainage and antibiotics, mortality exceeds 10% and multi-organ failure ensues.",
+   "b": [
+    "Charcot's triad: right upper quadrant pain, jaundice, and fever indicates biliary obstruction with infection",
+    "Reynolds' pentad adds hypotension and altered mental status, signalling severe sepsis and high mortality",
+    "RUQ tenderness with guarding or rebound suggests peritonitis from biliary perforation",
+    "Persistent fever beyond 48 hours on antibiotics indicates treatment failure or abscess formation",
+    "Liver function tests rising after initial improvement suggests ongoing biliary obstruction",
+    "Hypotension requiring vasopressors defines septic shock, mandating ICU transfer"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, elderly, and immunocompromised patients require modified approaches due to altered physiology and baseline comorbidities.",
+   "b": [
+    "Pregnancy: ultrasound first-line; avoid radiation; ERCP safe in second trimester with fetal protection",
+    "Elderly: present with atypical symptoms like confusion or falls rather than classic pain; higher complication risk",
+    "Newborns/children: rare; consider congenital biliary anomalies if jaundice presents in first month of life",
+    "HIV/AIDS: increased risk of opportunistic infections; CD4 count guides prophylaxis strategy",
+    "Liver cirrhosis: heightened risk of variceal bleeding; Child-Pugh score guides intervention urgency",
+    "Renal impairment: adjust antibiotic dosing; avoid nephrotoxins like high-dose aminoglycosides"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Addressing underlying gallstone disease and biliary stasis prevents recurrence. Long-term surveillance detects complications early.",
+   "b": [
+    "Primary prevention: maintain healthy weight; rapid weight loss increases gallstone risk; dietary fat moderation",
+    "Secondary prevention: treat symptomatic gallstones electively before complications; cholecystectomy reduces recurrence",
+    "Tertiary prevention: post-cholecystectomy monitor for post-cholecystectomy syndrome; imaging if symptoms recur",
+    "Vaccination: hepatitis A and B vaccination for at-risk groups prevents infectious mimics of cholangitis",
+    "Screening: abdominal ultrasound for asymptomatic gallstones not routinely recommended; case-by-case decision",
+    "Prognosis: early treated simple cholangitis excellent recovery; delayed treatment mortality up to 30% with septic shock"
+   ],
+   "t": [
+    {
+     "a": "Liver function tests (bilirubin, ALP, AST/ALT)",
+     "b": "Rise confirms biliary obstruction; pattern helps differentiate obstruction from hepatitis"
+    },
+    {
+     "a": "Blood cultures",
+     "b": "Positive in >50% of cases; identifies organism; guides targeted antibiotic therapy"
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "First-line imaging; detects gallstones, ductal dilation >8mm, and common bile duct stones"
+    },
+    {
+     "a": "CT abdomen",
+     "b": "Used if ultrasound non-diagnostic or suspect complications like abscess; shows biliary tree and surrounding structures"
+    },
+    {
+     "a": "ERCP with sphincterotomy",
+     "b": "Definitive treatment; removes obstructing stones and decompresses dilated biliary tree; therapeutic and diagnostic"
+    }
+   ]
+  }
+ ],
+ "whenToSeekHelp": [
+  "Worsening pain, fever >39C, confusion, low blood pressure, yellow skin getting worse"
+ ],
+ "faq": [
+  {
+   "q": "What causes right upper quadrant pain in this setting?",
+   "a": "Gallstones blocking the common bile duct with infection"
+  },
+  {
+   "q": "Why is Murphy's sign important?",
+   "a": "It indicates gallbladder inflammation and is positive when inspiration stops on palpation"
+  },
+  {
+   "q": "Can liver disease cause these symptoms?",
+   "a": "Yes, hepatomegaly and jaundice suggest hepatic involvement from alcohol or viral hepatitis"
+  }
+ ],
+ "exam": [
+  "What is the first investigation — Right upper quadrant ultrasound showing gallstones and dilated common bile duct?",
+  "How do you distinguish cholangitis from simple cholecystitis — Charcot's triad plus fever and hypotension suggests ascending infection",
+  "Why is morphine contraindicated — It can cause spasm of the sphincter of Oddi worsening obstruction",
+  "What indicates severe disease — Reynolds' pentad (Charcot's triad plus hypotension and altered consciousness)",
+  "Which antibiotic covers typical organisms — Co-amoxiclav or a third-generation cephalosporin plus metronidazole",
+  "When is ERCP indicated — In patients with persistent obstruction, rising bilirubin, or failed conservative management",
+  "How do you assess severity — Using Tokyo guidelines assessing grade I-II mild/moderate versus grade III severe",
+  "What is the role of liver function tests — To assess bilirubin, ALP and transaminases guiding obstruction level",
+  "How do you manage pain — Analgesia with caution, avoiding opioids that increase sphincter tone",
+  "What follow-up is needed — Outpatient ERCP or cholecystectomy after acute episode resolution",
+  "How do you prevent recurrence — Address gallstones, dietary modification, treat underlying risk factors"
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man presents with fever, jaundice, right upper quadrant pain and hypotension. Which diagnosis is most likely?",
+   "o": [
+    "Acute cholecystitis",
+    "Acute ascending cholangitis",
+    "Acute hepatitis",
+    "Acute pancreatitis",
+    "Acute appendicitis"
+   ],
+   "a": 1,
+   "e": "Acute ascending cholangitis presents with Charcot’s triad and hypotension. Other options lack the combination of fever, jaundice and hypotension."
+  },
+  {
+   "q": "Which laboratory finding best supports acute cholangitis over acute cholecystitis?",
+   "o": [
+    "Elevated amylase",
+    "Elevated alkaline phosphatase",
+    "Elevated platelet count",
+    "Elevated serum creatinine",
+    "Elevated serum sodium"
+   ],
+   "a": 1,
+   "e": "Alkaline phosphatase rises in biliary obstruction; it is higher in cholangitis than in uncomplicated cholecystitis."
+  },
+  {
+   "q": "A patient with right upper quadrant pain and a positive Murphy’s sign is most likely to have which condition?",
+   "o": [
+    "Acute cholecystitis",
+    "Acute hepatitis",
+    "Acute pancreatitis",
+    "Acute appendicitis",
+    "Acute cholangitis"
+   ],
+   "a": 0,
+   "e": "A positive Murphy’s sign indicates gallbladder inflammation, typical of acute cholecystitis."
+  },
+  {
+   "q": "Which imaging modality is first line for suspected acute cholangitis in a low‑resource setting?",
+   "o": [
+    "Abdominal ultrasound",
+    "CT abdomen",
+    "MRI cholangiopancreatography",
+    "ERCP",
+    "Plain abdominal X‑ray"
+   ],
+   "a": 0,
+   "e": "Ultrasound is inexpensive, readily available and detects biliary dilation and stones."
+  },
+  {
+   "q": "In a patient with suspected acute cholangitis, which of the following is a key clinical sign of sepsis?",
+   "o": [
+    "Positive Murphy’s sign",
+    "Right upper quadrant tenderness",
+    "Scleral icterus",
+    "Hypotension",
+    "Pale stools"
+   ],
+   "a": 3,
+   "e": "Sepsis is indicated by hypotension; the other signs relate to biliary disease but not sepsis."
+  },
+  {
+   "q": "A 3‑year‑old girl has fever, vomiting, abdominal pain and right upper quadrant tenderness with hepatomegaly. What is the most likely diagnosis?",
+   "o": [
+    "Acute appendicitis",
+    "Acute cholecystitis",
+    "Acute hepatitis",
+    "Acute pancreatitis",
+    "Acute cholangitis"
+   ],
+   "a": 2,
+   "e": "In children, hepatomegaly with RUQ pain and systemic signs points to acute hepatitis, not biliary obstruction."
+  },
+  {
+   "q": "A 35‑year‑old man presents with fever, jaundice, right upper quadrant pain and hypotension. Which is the most appropriate initial management step?",
+   "o": [
+    "Immediate laparotomy",
+    "Start broad‑spectrum IV antibiotics",
+    "Perform ERCP",
+    "Administer oral antipyretics",
+    "Observe and repeat labs"
+   ],
+   "a": 1,
+   "e": "Broad‑spectrum IV antibiotics are indicated for acute ascending cholangitis with sepsis. Laparotomy is unnecessary, ERCP is definitive but not first line, antipyretics alone do not treat sepsis, observation risks deterioration."
+  },
+  {
+   "q": "In a patient with acute cholangitis, which laboratory value best predicts severe disease?",
+   "o": [
+    "White cell count >15,000",
+    "Bilirubin >10 mg/dL",
+    "Alkaline phosphatase >400 IU/L",
+    "AST >500 IU/L",
+    "Platelet count <100,000"
+   ],
+   "a": 1,
+   "e": "Bilirubin >10 mg/dL is the most reliable marker of severe cholangitis. White cell count, ALP, AST, and platelets are less specific."
+  },
+  {
+   "q": "A 48‑year‑old woman with cholangitis requires urgent biliary drainage. What is the preferred modality in a low‑resource setting?",
+   "o": [
+    "Percutaneous transhepatic cholangiography",
+    "Endoscopic retrograde cholangiopancreatography",
+    "Surgical choledochotomy",
+    "Intravenous cholestyramine",
+    "Oral ursodeoxycholic acid"
+   ],
+   "a": 1,
+   "e": "ERCP is the standard for urgent drainage. Percutaneous drainage is reserved for failed ERCP or inaccessible ducts. Surgery is invasive, cholestyramine and ursodeoxycholic acid are not acute interventions."
+  },
+  {
+   "q": "Which complication is most likely if acute cholangitis is untreated?",
+   "o": [
+    "Acute pancreatitis",
+    "Hepatic encephalopathy",
+    "Sepsis with multi‑organ failure",
+    "Portal hypertension",
+    "Gallstone ileus"
+   ],
+   "a": 2,
+   "e": "Untreated cholangitis can progress to sepsis and multi‑organ failure. Acute pancreatitis is a separate entity, hepatic encephalopathy and portal hypertension are late complications, gallstone ileus is unrelated."
+  },
+  {
+   "q": "A 60‑year‑old diabetic patient with cholangitis is at risk for which specific infection?",
+   "o": [
+    "Candida albicans",
+    "Klebsiella pneumoniae",
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa",
+    "Escherichia coli"
+   ],
+   "a": 3,
+   "e": "Pseudomonas aeruginosa is a common pathogen in diabetic patients with biliary tract infections. Candida, Staph, Klebsiella, and E. coli are less characteristic."
+  },
+  {
+   "q": "After successful ERCP in a patient with cholangitis, what is the next best step to prevent recurrence?",
+   "o": [
+    "Prescribe oral antibiotics for 7 days",
+    "Schedule repeat ERCP in 6 months",
+    "Perform cholecystectomy",
+    "Initiate bile acid sequestrants",
+    "No further intervention needed"
+   ],
+   "a": 2,
+   "e": "Cholecystectomy removes the gallbladder source of stones and prevents recurrence. Antibiotics alone do not address the underlying stone, repeat ERCP is unnecessary, bile acid sequestrants do not prevent stones, and no intervention risks recurrence."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the cardinal features of acute ascending cholangitis in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Fever, jaundice, right upper quadrant pain (Charcot’s triad) with hypotension indicating sepsis. Additional signs: tachycardia, scleral icterus, positive Murphy’s sign, no peritonism."
+  },
+  {
+   "q": "Which laboratory pattern suggests acute alcoholic hepatitis?",
+   "marks": 5,
+   "answer": "AST >2000 IU/L, ALP ~100 IU/L, bilirubin ~50 µmol/L, dark urine, pale stools, vomiting, diarrhoea."
+  },
+  {
+   "q": "How is right upper quadrant tenderness differentiated from peritonitis on examination?",
+   "marks": 5,
+   "answer": "In RUQ tenderness, pain is localized to the right upper quadrant, often with a positive Murphy’s sign; peritonitis shows diffuse abdominal pain, guarding, and rebound tenderness."
+  },
+  {
+   "q": "What is the significance of a positive Murphy’s sign in a patient with RUQ pain?",
+   "marks": 5,
+   "answer": "It indicates acute cholecystitis; the patient stops inhaling when the examiner presses the right upper quadrant during inspiration."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the clinical approach to a patient presenting with right upper quadrant pain, jaundice, and fever in a low‑resource hospital.",
+   "marks": 20,
+   "answer": "**History (5 marks)** Ask about onset, duration, character of pain, associated nausea, vomiting, changes in stool/urine colour, alcohol use, travel, and previous biliary disease. Note fever, chills, and any weight loss. **Examination (5 marks)** Inspect for scleral icterus and skin jaundice. Palpate for RUQ tenderness, hepatomegaly, and Murphy’s sign. Check for hypotension, tachycardia, and signs of sepsis. Observe for peritonism; its absence favours biliary pathology. **Investigations (5 marks)** Baseline labs: full blood count, liver function tests (AST, ALT, ALP, bilirubin), renal profile, and CRP. In low‑resource settings, a bedside ultrasound can identify gallstones, biliary dilatation, or hepatic lesions. If available, a plain abdominal X‑ray may show porcelain gallbladder or calcified stones. **Management (5 marks)** Start broad‑spectrum IV antibiotics covering gram‑negative and anaerobic organisms (e.g., ceftriaxone + metronidazole). Provide IV fluids to maintain perfusion. If cholangitis is confirmed, urgent biliary drainage (ERCP or percutaneous transhepatic cholangiography) is essential. In resource‑limited settings, early surgical consultation for cholecystectomy is considered once the patient stabilises. **Complications (5 marks)** Potential complications include sepsis, multi‑organ failure, gallbladder perforation, hepatic abscess, and biliary sepsis. Early recognition and prompt drainage reduce mortality. Monitoring for organ dysfunction and adjusting antibiotics based on culture results are critical. **Summary (5 marks)** A systematic approach—history, focused exam, targeted investigations, early antibiotics, and timely biliary drainage—optimises outcomes for patients with RUQ pain, jaundice, and fever in low‑resource settings."
+  },
+  {
+   "q": "Discuss the differential diagnosis of right upper quadrant pain with jaundice in a young adult without alcohol history.",
+   "marks": 20,
+   "answer": "**Gallstone disease (5 marks)** Common in young adults; presents with episodic RUQ pain, nausea, and possible jaundice if choledocholithiasis occurs. Ultrasound shows stones and ductal dilatation. **Acute viral hepatitis (5 marks)** Causes RUQ discomfort and jaundice. History of recent illness, contact with infected individuals, or travel. Labs reveal elevated transaminases, often >1000 IU/L, with normal ALP. **Cholangitis (5 marks)** Charcot’s triad: fever, jaundice, RUQ pain. Often secondary to a stone obstructing the common bile duct. Requires urgent drainage. **Autoimmune hepatitis (5 marks)** Occurs in young adults, especially females. Presents with fatigue, jaundice, and RUQ discomfort. Positive ANA or SMA antibodies and elevated IgG support diagnosis. **Other causes (5 marks)** Include pancreatic head tumours, hepatic abscess, or parasitic infections (e.g., Fasciola hepatica). Each has distinct features: weight loss, fever spikes, or travel history. Imaging and serology guide differentiation. **Conclusion (5 marks)** A structured history, focused exam, and targeted investigations (labs, ultrasound, serology) are essential to distinguish these entities and initiate appropriate management in low‑resource settings."
+  }
+ ],
+ "related": [
+  "Acute cholecystitis",
+  "Gallstone disease",
+  "Acute hepatitis",
+  "Liver cirrhosis",
+  "Pancreatitis",
+  "Perforated peptic ulcer",
+  "Pyelonephritis",
+  "Peritonitis"
+ ],
+ "kind": "disease",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
+}

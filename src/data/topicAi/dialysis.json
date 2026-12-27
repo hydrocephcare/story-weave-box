@@ -1,514 +1,429 @@
 {
  "medical": true,
+ "clinicalScope": "Dialysis for adults and children with acute kidney injury or chronic kidney disease in East African and low-resource hospitals.",
+ "title": "Dialysis in Low-Resource Hospitals",
  "subject": "Medicine",
- "summary": "Dialysis replaces kidney clearance when renal function fails. In low‑resource hospitals clinicians must recognise indications, choose the feasible modality, and manage complications without advanced labs.",
+ "summary": "Dialysis cleans the blood and removes extra fluid when the kidneys stop working well enough. It replaces kidney clearance of waste, salts and water in acute kidney injury or advanced chronic kidney disease.",
  "aka": [
-  "Renal replacement therapy"
+  "Renal replacement therapy",
+  "Haemodialysis",
+  "Peritoneal dialysis"
+ ],
+ "glance": [
+  {
+   "a": "Purpose",
+   "b": "Removes waste, salts and fluid when kidneys fail."
+  },
+  {
+   "a": "Key indication",
+   "b": "Life-threatening uraemia or refractory fluid overload."
+  },
+  {
+   "a": "Main modalities",
+   "b": "Haemodialysis and peritoneal dialysis."
+  },
+  {
+   "a": "Low-resource priority",
+   "b": "Start early when facilities allow; monitor closely."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Dialysis is the extracorporeal (hemodialysis) or intraperitoneal (peritoneal dialysis) removal of excess fluid, electrolytes, and metabolic waste when the kidneys cannot perform these tasks.",
+   "h": "What it is and why it is done",
+   "p": "Dialysis is the removal of excess fluid, electrolytes and metabolic waste from blood or peritoneal cavity when kidney clearance is inadequate. It supports patients until kidney function recovers or as long-term treatment for kidney failure.",
    "b": [
-    "Uraemic symptoms (nausea, encephalopathy, pericarditis) indicate need for therapy",
-    "Rapid rise in serum creatinine with oliguria suggests acute indication"
+    "Haemodialysis filters blood across a semipermeable membrane using diffusion and convection.",
+    "Peritoneal dialysis uses the peritoneal membrane as a natural filter with dialysate exchanges.",
+    "It corrects hyperkalaemia, acidosis, uraemic symptoms and fluid overload.",
+    "It does not replace endocrine kidney functions such as erythropoietin production.",
+    "Dialysis may be temporary in acute kidney injury or lifelong in chronic kidney disease.",
+    "Early initiation can prevent complications when definitive care is available."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Kidney disease is staged by eGFR; dialysis is usually considered when eGFR <15 mL/min/1.73 m² with any uraemic complication.",
+   "h": "Indications",
+   "p": "Start dialysis when kidney failure causes dangerous biochemical or clinical problems that cannot be controlled with medicines alone.",
    "b": [
-    "Stage 5 CKD (eGFR < 15) plus hyperkalaemia, volume overload, or pericarditis",
-    "Acute Kidney Injury (AKI) stage 3 (KDIGO) with refractory metabolic derangements"
+    "Refractory hyperkalaemia, especially with ECG changes such as peaked T waves.",
+    "Severe metabolic acidosis unresponsive to medical treatment.",
+    "Symptomatic uraemia including nausea, vomiting, pericarditis or encephalopathy.",
+    "Refractory fluid overload with pulmonary oedema despite diuretics.",
+    "Uraemic bleeding or pericardial effusion suggesting uraemic pericarditis.",
+    "Toxin or drug poisoning where dialysable removal may help."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa the most common precipitants of dialysis‑requiring renal failure are:",
+   "h": "Contraindications and risks to weigh",
+   "p": "Absolute contraindications are rare; decisions weigh patient stability, access and expected benefit against burden.",
    "b": [
-    "Severe malaria or falciparum infection causing ATN",
-    "HIV‑associated nephropathy and opportunistic infections (TB, CMV)",
-    "Sepsis from urinary or gastrointestinal sources",
-    "Post‑obstructive uropathy from schistosomiasis or stones",
-    "Nephrotoxic herbal remedies or NSAIDs"
+    "Unstable shock or severe hypotension may make haemodialysis poorly tolerated.",
+    "Severe abdominal adhesions or peritonitis can preclude peritoneal dialysis.",
+    "Anticoulcerant bleeding risk increases haemorrhage during heparinised haemodialysis.",
+    "Disequilibrium syndrome can cause headache, nausea, seizures or coma after rapid solute removal.",
+    "Hypotension, muscle cramps and arrhythmias are common intradialytic complications.",
+    "Infection risk is high at vascular access sites and peritoneal catheter exit sites."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients arrive with a constellation of uraemic, volume‑related, and electrolyte signs.",
+   "h": "Anatomy you must know first",
+   "p": "Vascular access depends on understanding arm vessels, while peritoneal dialysis depends on peritoneal cavity anatomy.",
    "b": [
-    "Nausea, vomiting, anorexia, pruritus – uraemia",
-    "Pulmonary crackles, peripheral oedema, hypertension – fluid overload",
-    "Muscle weakness, ECG peaked T waves – hyperkalaemia",
-    "Pericardial friction rub – uraemic pericarditis"
+    "The radial artery and cephalic vein at the wrist are common sites for arteriovenous fistula.",
+    "The brachial artery and basilic vein at the elbow are used for upper-arm access.",
+    "The peritoneal cavity contains visceral and parietal peritoneum with dialysate in the potential space.",
+    "The rectovesical or rectouterine pouch is the most dependent peritoneal site in supine patients.",
+    "The femoral vein and artery lie medial to the femoral nerve in the femoral triangle.",
+    "The internal jugular vein lies deep to the sternocleidomastoid near the carotid artery."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Preparing the patient and consent",
+   "p": "Dialysis clears fluid, salts and waste when kidneys fail. Explain the procedure, risks and alternatives in plain language before obtaining informed consent.",
+   "b": [
+    "Confirm dialysis indication such as refractory hyperkalaemia, severe acidosis, fluid overload or uraemic symptoms.",
+    "Check weight, blood pressure, pulse, respiratory rate and oxygen saturation before starting.",
+    "Review recent potassium, creatinine, urea, bicarbonate and haemoglobin results where available.",
+    "Assess vascular access for haemodialysis or peritoneal catheter for peritoneal dialysis.",
+    "Explain bleeding, hypotension, infection and cramp risks and obtain documented consent.",
+    "Ensure emergency resuscitation equipment and trained staff are present before starting."
+   ]
+  },
+  {
+   "h": "Equipment and anaesthesia",
+   "p": "Haemodialysis needs a machine, dialyser, tubing and blood access; peritoneal dialysis needs dialysis fluid and a peritoneal catheter. Local anaesthesia numbs the skin for catheter or needle insertion.",
+   "b": [
+    "Verify dialysis machine, power supply, water quality and dialyser before connecting the patient.",
+    "Use sterile gloves, masks and antiseptic skin preparation for all access procedures.",
+    "Inject local anaesthetic under the skin before inserting a peritoneal catheter or dialysis needles.",
+    "Have blood pressure cuff, ECG monitor and oxygen available during the session.",
+    "Keep emergency drugs and airway equipment immediately accessible in low-resource settings.",
+    "Check dialysis fluid expiry, volume and electrolyte composition before use."
+   ]
+  },
+  {
+   "h": "Steps in order",
+   "p": "Establish access, connect to the circuit, set ultrafiltration and dialysate settings, then monitor closely throughout.",
+   "b": [
+    "Clean the access site with antiseptic and insert needles or connect the peritoneal catheter aseptically.",
+    "Prime the circuit and remove air before connecting to the patient.",
+    "Start blood or fluid flow slowly and record baseline observations.",
+    "Adjust ultrafiltration to remove the prescribed fluid excess without causing hypotension.",
+    "Monitor blood pressure, pulse and symptoms every 15 to 30 minutes during dialysis.",
+    "Clamp and disconnect access only after completing the prescribed session and checking haemostasis."
+   ]
+  },
+  {
+   "h": "Care afterwards",
+   "p": "Assess the access site, fluid balance and symptoms after dialysis and plan the next session.",
+   "b": [
+    "Inspect the access site for bleeding, swelling or infection before discharge.",
+    "Record post-dialysis weight, blood pressure and symptoms such as cramps or dizziness.",
+    "Check potassium and bicarbonate after the session if laboratory testing is available.",
+    "Advise on fluid intake, salt restriction and medications between dialysis sessions.",
+    "Schedule the next dialysis before clinical deterioration recurs.",
+    "Teach the patient to report fever, cloudy dialysis fluid, access pain or reduced urine output."
+   ]
+  },
+  {
+   "h": "Complications and what to do",
+   "p": "Dialysis can harm the patient if problems are not recognised early. Staff must act quickly to prevent death or permanent damage.",
+   "b": [
+    "Hypotension during dialysis: stop ultrafiltration, lie the patient flat, give saline if available, then slow fluid removal.",
+    "Disequilibrium syndrome: headache, nausea, confusion or seizures after the first sessions; shorten and slow initial dialysis.",
+    "Infection at the catheter or fistula site: redness, pain, pus or fever; send cultures and start antibiotics.",
+    "Bleeding from the vascular access: apply firm pressure, elevate the limb, and seek urgent surgical review.",
+    "Air embolism: sudden breathlessness, chest pain or collapse; clamp the line, place the patient on the left side, give oxygen.",
+    "Muscle cramps: common during fluid removal; assess dry weight and adjust ultrafiltration rate."
+   ]
+  },
+  {
+   "h": "Reading the result",
+   "p": "Interpret pre- and post-dialysis biochemistry together with the patient's symptoms and weight change. Trends matter more than single values.",
+   "b": [
+    "Potassium falling too fast may cause weakness or arrhythmia; check ECG and slow correction if needed.",
+    "Sodium falling too quickly can cause confusion or seizures; review dialysate sodium and ultrafiltration.",
+    "Weight loss equals fluid removed; compare with estimated dry weight to avoid under- or over-dialysis.",
+    "Rising urea or creatinine between sessions suggests inadequate dialysis or missed treatments.",
+    "Persistent acidosis after dialysis may mean poor perfusion, sepsis or inadequate dialysate bicarbonate.",
+    "Falling haemoglobin over weeks suggests blood loss at access, poor nutrition or inflammation."
+   ],
    "t": [
     {
-     "a": "Serum creatinine & eGFR",
-     "b": "Is kidney clearance adequate? eGFR < 15 mL/min/1.73 m² suggests need for dialysis"
+     "a": "Pre- and post-dialysis urea and creatinine",
+     "b": "Shows solute clearance; a large fall indicates adequate dialysis, a small fall suggests under-dialysis or access problems."
     },
     {
-     "a": "Serum potassium",
-     "b": "Is hyperkalaemia life‑threatening? >6.5 mmol/L with ECG changes mandates urgent dialysis"
+     "a": "Serum potassium before and after",
+     "b": "Guides cardiac safety; a high pre-dialysis value with ECG changes needs urgent treatment before dialysis."
     },
     {
-     "a": "Blood gas (if available)",
-     "b": "Is metabolic acidosis severe? pH < 7.1 or HCO₃⁻ < 12 mmol/L supports dialysis"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Is there pulmonary oedema or pleural effusion from volume overload?"
-    },
-    {
-     "a": "Urine output chart",
-     "b": "Is oliguria (<400 mL/24 h) persisting despite fluids? Indicates AKI progression"
-    },
-    {
-     "a": "If labs unavailable: bedside fluid balance and clinical signs",
-     "b": "Use weight change, oedema, and mental status to judge need for dialysis"
+     "a": "Blood pressure and weight each session",
+     "b": "Determines fluid removal; falling pressure with large weight loss means ultrafiltration is too aggressive."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be rapid and fatal if missed.",
+   "h": "Alternatives",
+   "p": "When dialysis is unavailable or not suitable, other treatments can buy time or manage symptoms. Choose based on the cause and reversibility of kidney failure.",
    "b": [
-    "Refractory hyperkalaemia with ECG changes",
-    "Severe metabolic acidosis (pH < 7.1)",
-    "Uraemic encephalopathy or seizures",
-    "Pulmonary oedema unresponsive to diuretics",
-    "Pericardial tamponade from uraemia"
+    "Conservative care: symptom control, diet and fluid restriction for patients who cannot tolerate dialysis.",
+    "Treat the cause: stop nephrotoxic drugs, relieve urinary obstruction, treat sepsis or volume depletion.",
+    "Diuretics: remove fluid in early kidney failure if the kidneys still produce urine.",
+    "Dietary potassium and phosphate restriction: lowers risk of arrhythmia and bone disease between sessions.",
+    "Peritoneal dialysis: uses the peritoneal membrane and can be done where haemodialysis machines are scarce.",
+    "Kidney transplant: definitive treatment for suitable patients after full assessment and immunosuppression planning."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, then provide renal replacement therapy appropriate to resources.",
+   "h": "Exam approach",
+   "p": "Ask about urine output, missed sessions, cramps, breathlessness and access-site problems. Examine the access, chest, heart and fluid status.",
    "b": [
-    "Hemodialysis (HD) – preferred where a functional dialysis machine and water treatment exist; 3‑4 h sessions, 2‑3 times/week",
-    "Peritoneal dialysis (PD) – low‑tech alternative; continuous ambulatory PD or automated PD if cycler available",
-    "Urgent HD for hyperkalaemia, severe acidosis, or pulmonary oedema",
-    "Avoid nephrotoxic drugs (aminoglycosides, NSAIDs) and adjust doses of renally cleared meds",
-    "Correct hyperkalaemia while arranging dialysis: IV calcium (if ECG changes), insulin‑glucose, nebulised salbutamol"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "After stabilisation, plan long‑term renal replacement and address reversible causes.",
-   "b": [
-    "Vaccinate against hepatitis B and pneumococcus",
-    "Treat HIV, TB, malaria aggressively to prevent recurrence",
-    "Educate on safe herbal use and avoid nephrotoxins",
-    "Arrange regular eGFR monitoring; refer for transplant evaluation when feasible"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic dialysis indications but are managed differently.",
-   "b": [
-    "Fluid overload from heart failure – treat with diuretics, not dialysis unless refractory",
-    "Severe hyponatraemia – correct slowly, dialysis rarely needed",
-    "Acute liver failure – hepatic encephalopathy, not renal replacement"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Laboratory or bedside findings may be deceptive in low‑resource settings.",
-   "b": [
-    "Serum creatinine may be normal in low muscle mass; rely on urine output and clinical uraemia",
-    "Potassium can be falsely low if haemolysis occurs during sample handling",
-    "Peritoneal dialysate effluent may appear clear despite infection – watch for fever and abdominal pain"
+    "Inspect and palpate the fistula or catheter for thrill, bruit, redness, swelling or discharge.",
+    "Listen for a bruit and feel for a thrill over the access; absence suggests thrombosis.",
+    "Check jugular venous pressure, lung bases for crackles, and lower limbs for oedema.",
+    "Ask for exact dialysis dates, duration, ultrafiltration volume and last blood results.",
+    "Review potassium, calcium, phosphate, bicarbonate, haemoglobin and recent ECG.",
+    "Ask what the patient eats and drinks, and whether they take all prescribed binders and supplements."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of consciousness with hyperkalaemia ECG changes",
-  "Severe dyspnoea from pulmonary oedema not responding to diuretics",
-  "New pericardial rub with chest pain – possible uraemic pericarditis"
+  "Chest pain or new irregular heartbeat",
+  "Severe shortness of breath",
+  "Confusion or reduced consciousness",
+  "Severe nausea with repeated vomiting",
+  "Muscle twitching or seizures",
+  "No urine output for a day",
+  "Swelling that worsens quickly"
  ],
  "faq": [
   {
-   "q": "Can peritoneal dialysis be used in acute kidney injury?",
-   "a": "Yes, PD is a viable option for AKI when HD is unavailable, especially in children or when vascular access is difficult."
+   "q": "What is dialysis?",
+   "a": "Removal of excess fluid, electrolytes, and metabolic waste when the kidneys can no longer perform these functions adequately."
   },
   {
-   "q": "Why is a GFR of 20 mL/min/1.73 m² alone not an indication for dialysis?",
-   "a": "Dialysis is triggered by complications (hyperkalaemia, acidosis, fluid overload, uraemia), not by GFR alone."
+   "q": "What are the main types?",
+   "a": "Haemodialysis filters blood outside the body; peritoneal dialysis uses the peritoneal membrane inside the abdomen."
   },
   {
-   "q": "What is the first step for a patient with hyperkalaemia and peaked T waves?",
-   "a": "Give IV calcium gluconate to stabilise the myocardium, then arrange urgent dialysis."
+   "q": "When is dialysis started?",
+   "a": "For severe uraemic complications such as refractory fluid overload, dangerous hyperkalaemia, severe acidosis, or uraemic encephalopathy, not for a low GFR alone."
   }
  ],
  "exam": [
-  "A 28‑year‑old man with falciparum malaria presents with oliguria, K⁺ 7.2 mmol/L and peaked T waves – what immediate therapy do you give and why? — Give IV calcium gluconate to protect the heart, then start emergency haemodialysis; insulin‑glucose and salbutamol are adjuncts.",
-  "A patient on chronic peritoneal dialysis develops left‑sided pleural effusion – what is the most likely mechanism and next investigation? — Think pleuro‑peritoneal leak; obtain chest X‑ray and check dialysate for glucose to confirm.",
-  "You have only a manual peritoneal dialysis set; a child with AKI needs renal replacement – how do you initiate therapy? — Insert a Tenckhoff catheter, use sterile dialysis fluid, perform exchanges every 4‑6 h, monitor for infection and adequacy by clinical improvement.",
-  "A patient with CKD stage 5 has a serum bicarbonate of 10 mmol/L but no respiratory distress – what does this tell you and what is the treatment? — Severe metabolic acidosis; start dialysis urgently because bicarbonate infusion alone is insufficient.",
-  "Why is haemodialysis preferred over peritoneal dialysis for severe hyperkalaemia? — HD provides rapid clearance of potassium; PD clearance is slower and may not correct life‑threatening levels quickly.",
-  "A patient on HD develops sudden chest pain and a pericardial rub – what complication should you suspect and how do you manage it? — Uraemic pericarditis; intensify dialysis frequency and consider colchicine if available.",
-  "What are the contraindications to using loop diuretics as a bridge before dialysis? — Hypovolaemia, severe hypotension, or acute tubular necrosis where diuretics will not improve GFR.",
-  "Explain how you would differentiate volume overload from heart failure in a patient with CKD when echocardiography is unavailable. — Use clinical signs: jugular venous distension, hepato‑jugular reflux, and response to a trial of low‑dose furosemide; lack of improvement suggests cardiac dysfunction."
+  "What are the urgent indications for dialysis? — Refractory pulmonary oedema, life-threatening hyperkalaemia with ECG changes, severe metabolic acidosis, uraemic encephalopathy, pericarditis, and bleeding from uraemic platelet dysfunction.",
+  "How do you protect the heart in hyperkalaemia before dialysis? — Give intravenous calcium when ECG changes are present to stabilise the cardiac membrane.",
+  "How does insulin with dextrose lower potassium? — Insulin drives potassium into cells; dextrose prevents hypoglycaemia.",
+  "What distinguishes haemodialysis from peritoneal dialysis? — Haemodialysis uses an extracorporeal circuit and vascular access; peritoneal dialysis uses the peritoneal membrane and a catheter in the abdomen.",
+  "Why might peritoneal dialysis be preferred in low-resource settings? — It needs less infrastructure and no dedicated dialysis machine or treated water supply.",
+  "What complication should be suspected in a peritoneal dialysis patient with a new pleural effusion? — Pleuroperitoneal leak allowing dialysate to pass from the abdomen into the pleural space.",
+  "Why are red cell casts important? — They indicate glomerular disease rather than a prerenal or postrenal cause of kidney injury.",
+  "Why avoid non-steroidal anti-inflammatory drugs in chronic kidney disease? — They reduce renal blood flow and can worsen kidney injury.",
+  "What is the role of diuretics in hyperkalaemia? — They increase urinary potassium excretion when kidney function and urine output remain adequate.",
+  "When should dialysis not be started based on GFR alone? — A low GFR without symptoms or complications is not an indication; treatment targets uraemic complications.",
+  "What does uraemic encephalopathy look like? — Progressive confusion, drowsiness, asterixis, and possible coma from toxin accumulation.",
+  "How is fluid overload managed if dialysis is unavailable? — Salt and fluid restriction, upright positioning, oxygen, and diuretics if the patient still passes urine."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with acute kidney injury has nausea, confusion, and a serum potassium of 7.0 mmol/L with peaked T waves on ECG. What is the first priority treatment?",
+   "o": [
+    "Start haemodialysis immediately",
+    "Give intravenous calcium",
+    "Administer oral sodium bicarbonate",
+    "Insert a urinary catheter",
+    "Give intravenous furosemide"
+   ],
+   "a": 1,
+   "e": "IV calcium stabilises the cardiac membrane first when ECG changes are present. Dialysis removes potassium but takes time to arrange. Furosemide and bicarbonate are later measures and do not protect the heart immediately."
+  },
+  {
+   "q": "Which finding best supports starting dialysis in a patient with chronic kidney disease?",
+   "o": [
+    "GFR of 20 mL/min/1.73m2 alone",
+    "Uraemic pericarditis",
+    "Mild ankle swelling",
+    "Haemoglobin of 100 g/L",
+    "Serum creatinine of 300 micromol/L"
+   ],
+   "a": 1,
+   "e": "Dialysis is indicated for uraemic complications such as pericarditis, not by GFR or creatinine alone. Mild oedema and anaemia are managed without urgent dialysis."
+  },
+  {
+   "q": "A patient on peritoneal dialysis develops breathlessness and a left-sided pleural effusion. What is the most likely mechanism?",
+   "o": [
+    "Diaphragmatic irritation causing referred pain",
+    "Transudative fluid tracking across the diaphragm",
+    "Pulmonary embolism from dialysis catheter",
+    "Left ventricular failure from fluid overload",
+    "Spontaneous pneumothorax"
+   ],
+   "a": 1,
+   "e": "Peritoneal fluid can pass as a transudate across the diaphragm, causing a left-sided pleural effusion. This is not primarily due to embolism, pneumothorax, or isolated left heart failure."
+  },
+  {
+   "q": "Which modality is most appropriate when haemodialysis is unavailable in a low-resource hospital?",
+   "o": [
+    "Peritoneal dialysis using peritoneal catheter",
+    "Continued observation until creatinine falls",
+    "Oral potassium binders alone",
+    "Intravenous fluids to force diuresis",
+    "Antibiotics for presumed infection"
+   ],
+   "a": 0,
+   "e": "Peritoneal dialysis can remove fluid and solutes without a haemodialysis machine. Observation, binders, fluids, or antibiotics do not replace kidney clearance."
+  },
+  {
+   "q": "A patient with acute kidney injury has refractory hypervolaemia and pulmonary oedema despite diuretics. What is the strongest indication for dialysis?",
+   "o": [
+    "Mild anaemia",
+    "Refractory fluid overload",
+    "Asymptomatic hypertension",
+    "Urinary sodium of 20 mmol/L",
+    "GFR of 50 mL/min/1.73m2"
+   ],
+   "a": 1,
+   "e": "Refractory pulmonary oedema from fluid overload is a standard dialysis indication. Anaemia, asymptomatic hypertension, urinary sodium, and a GFR of 50 do not by themselves indicate dialysis."
+  },
+  {
+   "q": "Which urine sediment finding suggests glomerular disease rather than a prerenal cause of acute kidney injury?",
+   "o": [
+    "Hyaline casts",
+    "Red cell casts",
+    "Broad waxy casts",
+    "Crystals",
+    "Mucus threads"
+   ],
+   "a": 1,
+   "e": "Red cell casts indicate glomerular bleeding and glomerular disease. Hyaline casts are common in prerenal states, while crystals and mucus do not point to glomerulonephritis."
+  },
+  {
+   "q": "A patient with acute kidney injury has potassium 6.8 mmol/L and peaked T waves. What is the first treatment to protect the heart?",
+   "o": [
+    "IV calcium",
+    "IV insulin and dextrose",
+    "Nebulised salbutamol",
+    "Furosemide",
+    "Urgent haemodialysis"
+   ],
+   "a": 0,
+   "e": "IV calcium stabilises the cardiac membrane immediately when ECG changes are present. Insulin, salbutamol and diuretics shift or remove potassium more slowly, and dialysis takes time to arrange."
+  },
+  {
+   "q": "A patient with chronic kidney disease and uraemic pericarditis is started on dialysis. Which finding is an accepted indication for starting dialysis?",
+   "o": [
+    "GFR 20 alone",
+    "Uraemic pericarditis",
+    "Mild ankle swelling",
+    "Haemoglobin 100 g/L",
+    "Serum creatinine 200 micromol/L"
+   ],
+   "a": 1,
+   "e": "Dialysis is indicated for uraemic complications such as pericarditis, not for a GFR or creatinine value alone. Mild oedema and anaemia do not by themselves require dialysis."
+  },
+  {
+   "q": "A patient on peritoneal dialysis develops fever, abdominal pain and cloudy dialysate fluid. What is the most likely complication?",
+   "o": [
+    "Peritonitis",
+    "Hernia",
+    "Hyperglycaemia",
+    "Hypotension",
+    "Catheter leak"
+   ],
+   "a": 0,
+   "e": "Cloudy dialysate with abdominal pain and fever indicates peritoneal dialysis-associated peritonitis. Hernia causes a lump, hyperglycaemia comes from glucose absorption, hypotension occurs during ultrafiltration, and leak causes fluid around the catheter."
+  },
+  {
+   "q": "A patient on peritoneal dialysis develops a left-sided pleural effusion. What type of fluid is expected?",
+   "o": [
+    "Transudate",
+    "Exudate",
+    "Blood",
+    "Pus",
+    "Chyle"
+   ],
+   "a": 0,
+   "e": "Fluid passing from the peritoneal cavity into the pleural space in peritoneal dialysis is a transudate. Exudate suggests infection or inflammation, blood suggests trauma or malignancy, pus suggests empyema, and chyle suggests lymphatic leak."
+  },
+  {
+   "q": "Which patient is a special group for whom peritoneal dialysis may be preferred over haemodialysis?",
+   "o": [
+    "Severe unstable angina",
+    "Recent abdominal surgery",
+    "Major abdominal wall defect",
+    "Poor vascular access with preserved peritoneal membrane",
+    "Refractory hypervolaemia needing rapid ultrafiltration"
+   ],
+   "a": 3,
+   "e": "Peritoneal dialysis avoids the need for vascular access and causes gentler fluid shifts, suiting patients with poor vascular access. Recent abdominal surgery, major abdominal defects and unstable angina are relative contraindications, and haemodialysis removes fluid faster."
+  },
+  {
+   "q": "A patient on haemodialysis has a fall in blood pressure during the session with nausea and cramps. What is the most likely cause?",
+   "o": [
+    "Excessive ultrafiltration",
+    "Hyperkalaemia",
+    "Air embolism",
+    "Dialysate contamination",
+    "Access infection"
+   ],
+   "a": 0,
+   "e": "Intradialytic hypotension commonly results from removing too much fluid too quickly. Hyperkalaemia causes arrhythmia, air embolism causes sudden neurological or respiratory collapse, contamination causes fever, and access infection causes local signs."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four urgent indications for starting dialysis in a patient with acute kidney injury.",
+   "marks": 5,
+   "answer": "1. Severe hyperkalaemia with ECG changes. 2. Refractory metabolic acidosis. 3. Uraemic pericarditis or encephalopathy. 4. Fluid overload with pulmonary oedema not responding to diuretics."
+  },
+  {
+   "q": "State three differences between haemodialysis and peritoneal dialysis relevant to a low-resource hospital.",
+   "marks": 5,
+   "answer": "1. Haemodialysis needs vascular access, a machine, electricity and treated water; peritoneal dialysis needs a peritoneal catheter and dialysis fluid. 2. Haemodialysis is usually done in a centre several times weekly; peritoneal dialysis can be done at home daily. 3. Haemodialysis rapidly clears solutes and fluid; peritoneal dialysis provides slower continuous clearance."
+  },
+  {
+   "q": "A patient on peritoneal dialysis develops fever, abdominal pain and cloudy dialysate. What is the likely diagnosis and what are two key complications if untreated?",
+   "marks": 5,
+   "answer": "Likely diagnosis is peritonitis. Untreated complications include peritoneal membrane damage and loss of ultrafiltration, and progression to sepsis."
+  },
+  {
+   "q": "A patient with chronic kidney disease has nausea, vomiting and reduced consciousness with a GFR of 20 ml/min per 1.73 m2. Why might dialysis be indicated despite GFR alone not being an absolute trigger?",
+   "marks": 5,
+   "answer": "Dialysis is indicated because of uraemic complications such as encephalopathy, not GFR alone. Symptoms show the kidneys can no longer clear toxins adequately, so renal replacement therapy is needed to remove waste and prevent deterioration."
+  },
+  {
+   "q": "Describe the immediate steps for managing hyperkalaemia with ECG changes before dialysis can be arranged.",
+   "marks": 5,
+   "answer": "Give intravenous calcium to stabilise the cardiac membrane. Shift potassium intracellularly with insulin and dextrose; nebulised salbutamol may also help. Remove potassium using a diuretic if urine output is present, or arrange urgent dialysis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the indications, modalities, monitoring and complications of dialysis in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Indications (4 marks)** Dialysis is started when kidney failure causes life-threatening problems that cannot be controlled medically. Urgent indications include severe hyperkalaemia with ECG changes, refractory metabolic acidosis, uraemic encephalopathy or pericarditis, and fluid overload with pulmonary oedema unresponsive to diuretics. In chronic kidney disease, a low GFR alone is not an absolute trigger; symptomatic uraemia guides the decision. **Modalities (4 marks)** Haemodialysis removes blood through a vascular access, passes it across a dialyser, and returns it. It requires reliable electricity, treated water, trained staff and vascular access. Peritoneal dialysis installs dialysis fluid into the peritoneal cavity through a catheter; the peritoneum acts as the membrane and fluid is drained after a dwell time. It needs a catheter, sterile technique and dialysis fluid, and can be performed at home, making it more feasible where machines and water treatment are unavailable. **Monitoring (4 marks)** Assess weight, blood pressure, fluid status and symptoms before and after each session. Check electrolytes, especially potassium, bicarbonate, calcium and phosphate, and monitor haemoglobin and nutrition. For peritoneal dialysis, examine dialysate for cloudiness and send cell count and culture if infection is suspected. Look for access-site infection, bleeding or malfunction. **Complications (4 marks)** Haemodialysis may cause hypotension, muscle cramps, disequilibrium syndrome, access infection, thrombosis and bleeding. Peritoneal dialysis may cause peritonitis, catheter-site infection, hernia, fluid leakage and loss of ultrafiltration from membrane damage. Repeated dialysis can contribute to anaemia, mineral bone disorder and cardiovascular disease. **Application in low-resource settings (4 marks)** Choose the modality available locally and sustainable over time. Train staff in aseptic technique, recognise peritonitis early, reuse or conserve consumables only where safe, and have a clear pathway for urgent dialysis when potassium is dangerously high or the patient is fluid overloaded."
+  }
  ],
  "related": [
-  "Acute Kidney Injury",
-  "Chronic Kidney Disease",
+  "Chronic kidney disease",
+  "Acute kidney injury",
   "Hyperkalaemia",
-  "Uraemic Pericarditis",
-  "Peritoneal Dialysis Complications",
-  "Hemodialysis Access"
+  "Metabolic acidosis",
+  "Fluid overload",
+  "Peritoneal dialysis",
+  "Haemodialysis",
+  "Uraemic pericarditis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic exam identify uraemic, volume‑related and electrolyte emergencies that trigger dialysis in low‑resource settings.",
-    "b": [
-     "Onset and duration of oliguria or anuria; ask about recent malaria, sepsis, HIV opportunistic infection, herbal/NSAID use, obstetric complications, or obstructive symptoms (flank pain, dysuria).",
-     "Recent changes in weight, swelling, shortness of breath, or chest discomfort – quantify fluid gain (kg) and timing.",
-     "Dietary potassium intake, vomiting, diarrhoea, and use of potassium‑sparing drugs – estimate risk of hyperkalaemia.",
-     "Neurological symptoms (confusion, seizures, asterixis) – screen for uraemic encephalopathy.",
-     "Medication list, especially ACE‑I/ARB, diuretics, bicarbonate, and dialysis prescriptions – identify bridge options."
-    ],
-    "t": [
-     {
-      "a": "Inspection for edema",
-      "b": "Does the patient have pitting edema? Presence of grade 2+ or more in both lower limbs suggests volume overload; absent edema does not exclude pulmonary congestion."
-     },
-     {
-      "a": "Blood pressure and pulse assessment",
-      "b": "Systolic >160 mmHg or hypotension <90 mmHg indicates uncontrolled hypertension or intravascular depletion; both affect dialysis timing."
-     },
-     {
-      "a": "Auscultation of lungs",
-      "b": "Crackles at bases imply pulmonary oedema; wheeze may mask fluid; absence of crackles does not rule out early fluid overload."
-     },
-     {
-      "a": "Cardiac exam for pericardial rub",
-      "b": "Friction rub heard best with patient leaning forward suggests uraemic pericarditis; a rub may be intermittent, so repeat if suspicion high."
-     },
-     {
-      "a": "Abdominal exam for ascites",
-      "b": "Shifting dullness confirms moderate ascites, indicating severe volume overload; bedside fluid wave cannot quantify volume status."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Interpretation of key labs and imaging guides the decision to start renal replacement therapy when bedside findings are equivocal.",
-    "b": [
-     "Serum potassium: >6.5 mmol/L or any ECG change (peaked T, widened QRS) is an absolute dialysis trigger.",
-     "Serum bicarbonate: <10 mmol/L with arterial pH <7.1 indicates severe metabolic acidosis – start dialysis.",
-     "Serum creatinine rise >3 mg/dL (≥265 µmol/L) over 48 h with oliguria suggests AKI stage 3 requiring RRT.",
-     "Urea (BUN) >100 mg/dL (≈35 mmol/L) alone is not a trigger but supports need when combined with symptoms.",
-     "Chest X‑ray: bilateral infiltrates with cardiothoracic ratio >0.5 indicates pulmonary oedema; if unavailable, rely on clinical signs."
-    ],
-    "t": [
-     {
-      "a": "Arterial blood gas",
-      "b": "Answers severity of acidosis; pH <7.1 or HCO₃⁻ <10 mmol/L mandates dialysis; if ABG unavailable, use venous pH <7.15 as a proxy but confirm when possible."
-     },
-     {
-      "a": "Serum electrolytes panel",
-      "b": "Detects hyperkalaemia, hyperphosphataemia, calcium derangements; K⁺ ≥6.5 mmol/L with ECG changes is an absolute indication."
-     },
-     {
-      "a": "Urine output measurement",
-      "b": "Quantifies oliguria; <200 mL/24 h signals AKI stage 3; if catheter unavailable, estimate by bedside bladder scan."
-     },
-     {
-      "a": "Ultrasound kidney‑bladder",
-      "b": "Distinguishes obstructive hydronephrosis from intrinsic AKI; if not available, consider post‑renal causes from history."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates eGFR, clinical uraemia, and metabolic derangements to decide on renal replacement therapy.",
-    "b": [
-     "eGFR <15 mL/min/1.73 m² with any uraemic symptom (nausea, pruritus, encephalopathy) = stage 5 CKD – dialysis indicated.",
-     "AKI stage 3 (KDIGO): serum creatinine ↑≥3 times baseline or ≥4 mg/dL (≥354 µmol/L) plus urine <0.3 mL/kg/h for ≥24 h – dialysis indicated when refractory metabolic abnormalities present.",
-     "Absolute triggers: refractory hyperkalaemia >6.5 mmol/L with ECG changes; severe metabolic acidosis pH <7.1 or HCO₃⁻ <10 mmol/L; pulmonary oedema unresponsive to diuretics; uraemic pericarditis or tamponade; symptomatic uremic encephalopathy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several non‑renal pathologies mimic dialysis‑requiring presentations; systematic comparison prevents misdiagnosis.",
-    "b": [
-     "Acute decompensated heart failure – presents with dyspnoea, crackles, peripheral edema; differentiate by elevated BNP, echocardiographic reduced EF, and absence of rising creatinine.",
-     "Severe hepatic failure with ascites – may cause encephalopathy and edema; distinguish by low bilirubin, coagulopathy, and high AST/ALT; renal labs show modest creatinine rise."
-    ],
-    "t": [
-     {
-      "a": "Cardiac failure vs volume overload from renal failure",
-      "b": "Key points: JVP elevation, S3 gallop, and BNP >400 pg/mL favour heart failure; rapid creatinine rise and oliguria favour renal cause; bedside ultrasound of IVC collapsibility helps separate."
-     },
-     {
-      "a": "Septic shock with acute kidney injury vs primary AKI",
-      "b": "Sepsis signs (fever, leukocytosis, source infection) plus lactate >2 mmol/L suggest systemic cause; treat infection first; dialysis indicated only if metabolic triggers persist."
-     },
-     {
-      "a": "Pericardial effusion from tuberculosis vs uraemic pericarditis",
-      "b": "TB pericarditis often has fever, night sweats, and lymphocytic fluid; ADA >40 U/L in pericardial fluid supports TB; uraemic pericarditis lacks systemic infection and improves after dialysis."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides acute and chronic dialysis decisions, beginning with stabilisation, then definitive renal replacement, continuous monitoring, and criteria for escalation or referral.",
-    "b": [
-     "1. Immediate stabilisation: secure airway, breathing, circulation; give high‑flow oxygen; obtain two large‑bore IV lines.",
-     "2. Correct life‑threatening electrolyte/acid‑base derangements: give IV calcium gluconate for K⁺ >6.5 mmol/L with ECG changes, give insulin‑glucose drip, consider nebulised β‑agonist; start bicarbonate infusion only if pH <7.1 and ABG unavailable.",
-     "3. Fluid management: restrict oral fluids, give loop diuretic (furosemide) if urine output >200 mL/day and no contraindication; avoid aggressive ultrafiltration before dialysis in hypotension.",
-     "4. Choose renal replacement modality based on resources and indication: haemodialysis for severe hyperkalaemia, pulmonary oedema, or refractory acidosis; peritoneal dialysis (manual exchanges) for haemodynamic instability or when HD unavailable.",
-     "5. Initiate dialysis: set blood flow 200–250 mL/min for HD, use low‑potassium dialysate; for PD use 2‑L exchanges every 2–4 h with dextrose 1.5–2.5 % solution.",
-     "6. Ongoing monitoring: hourly vitals, strict input‑output chart, serial electrolytes, ABG or venous bicarbonate, weight change, and dialysis adequacy (urea reduction ratio >65 %).",
-     "7. Escalate or refer when: persistent K⁺ >6.0 mmol/L after 2 h, pH remains <7.1, refractory fluid overload, dialysis circuit clotting, or need for intensive‑care support."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key medicines used around dialysis have predictable adverse effects and interactions that must be recognised promptly.",
-    "b": [
-     "Loop diuretics may cause ototoxicity at high doses and precipitate hypovolaemia; monitor hearing and volume status, reduce dose if dizziness or tinnitus appear.",
-     "IV calcium gluconate can cause hypercalcaemia; re‑check serum calcium after administration and avoid repeat dosing within 6 h unless ECG persists.",
-     "Insulin‑glucose therapy may induce hypoglycaemia; check capillary glucose every 30 min and give dextrose bolus if <4 mmol/L.",
-     "Sodium bicarbonate infusion can raise serum sodium and cause volume overload; limit total Na⁺ load and monitor Na⁺ and fluid balance.",
-     "Potassium‑binding resins (e.g., sodium polystyrene sulfonate) carry risk of colonic necrosis, especially with sorbitol; use only as bridge when bowel motility is normal and avoid in ileus or recent surgery."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Dialysis itself can generate acute problems; early recognition triggers escalation to higher‑level care.",
-    "b": [
-     "Hypotension during HD: treat with rapid saline bolus, reduce ultrafiltration rate, consider switching to PD if recurrent.",
-     "Dialysis disequilibrium syndrome: present with headache, nausea, seizures; stop or slow treatment, give hypertonic saline, obtain neurology consult.",
-     "Peritonitis in PD: cloudy effluent, abdominal pain, fever; stop exchanges, start intraperitoneal cefazolin plus gentamicin, consider temporary HD.",
-     "Access infection or thrombosis: erythema, purulence, loss of thrill; obtain cultures, start broad‑spectrum IV antibiotics, arrange surgical revision.",
-     "Hyperkalaemia rebound after dialysis: repeat K⁺ measurement 2 h post‑session; if >6.0 mmol/L, consider additional short HD or intensified PD."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions common in low‑resource settings modify presentation, laboratory interpretation, and therapeutic choices.",
-    "b": [
-     "HIV infection: may cause HIV‑associated nephropathy, opportunistic infections, and drug interactions (e.g., protease inhibitors increase cyclosporine levels). Use efavirenz‑based regimens when possible; monitor CD4 and viral load.",
-     "Tuberculosis: can cause obstructive uropathy and granulomatous interstitial nephritis; anti‑TB drugs (rifampicin) induce hepatic enzymes, lowering levels of immunosuppressants used post‑transplant.",
-     "Malnutrition: low serum albumin skews fluid status assessment; rely more on clinical signs than weight change; give protein‑rich nutrition after dialysis sessions.",
-     "Pregnancy: physiological GFR rise masks CKD; avoid nephrotoxic drugs, use low‑potassium dialysate, monitor fetal growth with ultrasound.",
-     "Diabetes: risk of rapid glucose shifts during HD; use glucose‑containing dialysate, monitor capillary glucose every hour.",
-     "Herbal/NSAID use: may cause acute tubular necrosis; obtain thorough medication history, counsel cessation, and consider N‑acetylcysteine if acetaminophen toxicity suspected.",
-     "Alcohol excess: can precipitate alcoholic ketoacidosis, confounding metabolic acidosis; obtain serum β‑hydroxybutyrate, treat with thiamine and dextrose."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches are required for children, pregnant women, the elderly, HIV‑positive patients, and settings with limited equipment.",
-    "b": [
-     "Children with AKI: prefer peritoneal dialysis using manual exchanges; limit dwell volume to 30 mL/kg; avoid large‑volume ultrafiltration that can cause hypotension.",
-     "Pregnant patients: aim for target K⁺ 4–5 mmol/L, avoid high‑flux membranes that may remove fetal proteins; schedule dialysis 4–5 h daily to control volume and uremia.",
-     "Elderly: start with low‑flux HD, use gentle ultrafiltration (<10 mL/kg/h), monitor for intradialytic cramps and cognitive decline; consider assisted PD if vascular access problematic.",
-     "HIV‑positive: screen for opportunistic infections before catheter placement; use antimicrobial prophylaxis; adjust dosing of antiretrovirals cleared renally.",
-     "Low‑resource settings: when HD machines unavailable, use continuous ambulatory peritoneal dialysis (CAPD) with locally prepared glucose solutions; prioritize sterile technique, use bedside ultrasound for catheter placement if possible."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam style questions",
-    "p": "Sample questions to test mastery of the deep notes.",
-    "b": [
-     "1. A 35‑year‑old man with falciparum malaria presents with oliguria, K⁺ 7.2 mmol/L and peaked T waves. List the immediate bedside actions and the dialysis modality of choice.",
-     "2. Explain how to differentiate volume overload from congestive heart failure in a CKD patient using physical exam and bedside ultrasound.",
-     "3. A child with AKI requires renal replacement but only a manual PD set is available. Describe the exchange regimen and how to monitor adequacy.",
-     "4. Identify three adverse effects of loop diuretics in the pre‑dialysis phase and the corrective steps for each.",
-     "5. A patient on chronic HD develops sudden chest pain and a pericardial rub. What complication should be suspected and what immediate investigation is required?",
-     "6. When is serum bicarbonate <10 mmol/L an absolute trigger for dialysis in AKI, and how should you proceed if ABG is unavailable?",
-     "7. Discuss how HIV infection alters the interpretation of serum creatinine and the choice of dialysis access.",
-     "8. Outline the management of peritonitis in a patient on continuous ambulatory peritoneal dialysis.",
-     "9. A pregnant woman with CKD stage 5 presents with hyperkalaemia 6.4 mmol/L. What dialysis prescription adjustments are needed?",
-     "10. List the confounding effect of severe malnutrition on fluid status assessment and how you would adjust your clinical evaluation."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "eGFR <15 mL/min/1.73 m² with any uraemic symptom triggers dialysis",
-   "KDIGO AKI stage 3 (SCr ≥4 mg/dL or ≥3× baseline) with refractory metabolic derangements is an absolute dialysis trigger",
-   "Serum bicarbonate <10 mmol/L with no respiratory compensation indicates severe metabolic acidosis – absolute dialysis trigger",
-   "Hyperkalaemia >6.5 mmol/L with ECG changes (peaked T waves, widened QRS) requires urgent dialysis",
-   "Volume overload with pulmonary crackles, peripheral oedema, hypertension and oliguria is an indication for dialysis",
-   "Uraemic pericarditis (friction rub, chest pain) mandates dialysis",
-   "Severe malaria (falciparum) causing ATN is the most common dialysis‑requiring AKI in East Africa",
-   "HIV‑associated nephropathy and opportunistic infections (TB, CMV) are frequent dialysis precipitants in the region"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the absolute indication for dialysis in a patient with AKI and hyperkalaemia?",
-    "a": "Hyperkalaemia >6.5 mmol/L with ECG changes (peaked T waves, widened QRS) – urgent dialysis is required.",
-    "hot": true
-   },
-   {
-    "q": "A 28‑year‑old with falciparum malaria has oliguria, K⁺ 7.2 mmol/L and peaked T waves. What is the next step?",
-    "a": "Arrange urgent haemodialysis; meanwhile give loop diuretic if urine >200 mL/day and consider insulin‑glucose to shift K⁺ intracellularly.",
-    "hot": true
-   },
-   {
-    "q": "Why is haemodialysis preferred over peritoneal dialysis for severe hyperkalaemia?",
-    "a": "Haemodialysis removes potassium rapidly and predictably; peritoneal dialysis is slower and less reliable for life‑threatening hyperkalaemia.",
-    "hot": true
-   },
-   {
-    "q": "A patient on chronic peritoneal dialysis develops a left pleural effusion. What is the most likely cause?",
-    "a": "Dialysis‑related pleuroperitoneal leak; check for fluid in the pleural space and consider switching to haemodialysis or repairing the leak.",
-    "hot": true
-   },
-   {
-    "q": "A patient with CKD stage 5 has serum bicarbonate 10 mmol/L but no respiratory distress. What is the management?",
-    "a": "This is an absolute dialysis trigger; arrange dialysis promptly even without respiratory symptoms."
-   },
-   {
-    "q": "What is the most common primary renal tumour in a dialysis patient with acquired renal cysts?",
-    "a": "Renal cell carcinoma, often clear cell type, arises from the epithelial lining of cysts.",
-    "past": true
-   },
-   {
-    "q": "Which bone disease is associated with PTH oversuppression, hypercalcaemia, and low alkaline phosphatase in paediatric dialysis patients?",
-    "a": "Adynamic bone disease – low bone turnover due to suppressed PTH.",
-    "past": true
-   },
-   {
-    "q": "What is the approximate 5‑year survival rate for a diabetic patient on chronic dialysis?",
-    "a": "Around 30–35 % in low‑resource settings; higher in high‑income countries.",
-    "past": true
-   },
-   {
-    "q": "An accumulation of beta‑2‑microglobulin in long‑term dialysis patients manifests as?",
-    "a": "Dialysis‑related amyloidosis, presenting with carpal tunnel syndrome and bone pain.",
-    "past": true
-   },
-   {
-    "q": "Outline the indications for dialysis in AKI.",
-    "a": "Absolute: refractory hyperkalaemia, metabolic acidosis (pH < 7.1), volume overload unresponsive to diuretics, uraemic pericarditis, severe uremia (encephalopathy, bleeding).",
-    "past": true
-   },
-   {
-    "q": "Discuss the utility and types of chronic peritoneal dialysis (CPD).",
-    "a": "CPD provides continuous fluid removal, preserves residual renal function, and is cost‑effective; options include continuous ambulatory PD and automated PD.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 70‑year‑old on long‑term dialysis develops multiple renal cysts and a solid tumour. Which histological origin is most likely?",
-    "o": [
-     "Epithelial",
-     "Mesenchymal",
-     "Lymphoid",
-     "Glandular"
-    ],
-    "a": 0,
-    "e": "Renal cell carcinoma arises from epithelial cells lining cysts.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is an absolute clinical trigger for initiating dialysis in AKI?",
-    "o": [
-     "Serum creatinine 2 mg/dL",
-     "Oliguria <200 mL/day",
-     "Hypertension 180/100 mmHg",
-     "Hyperkalaemia 6.0 mmol/L with peaked T waves"
-    ],
-    "a": 3,
-    "e": "K⁺ > 6.0 mmol/L with ECG changes is an absolute trigger.",
-    "past": true
-   },
-   {
-    "q": "A patient with CKD stage 5 has serum bicarbonate 10 mmol/L but no respiratory distress. What is the next step?",
-    "o": [
-     "Start bicarbonate tablets",
-     "Arrange dialysis",
-     "Give insulin‑glucose",
-     "Give loop diuretic"
-    ],
-    "a": 1,
-    "e": "Bicarbonate <10 mmol/L without compensation is an absolute dialysis trigger."
-   },
-   {
-    "q": "Which bone disease predominates as the primary lesion in patients on chronic peritoneal dialysis?",
-    "o": [
-     "Osteitis fibrosa cystica",
-     "Osteoporosis",
-     "Osteomalacia",
-     "Adynamic bone disease"
-    ],
-    "a": 3,
-    "e": "Adynamic bone disease is common in PD patients."
-   },
-   {
-    "q": "What is the most likely cause of a left pleural effusion in a patient on chronic peritoneal dialysis?",
-    "o": [
-     "Heart failure",
-     "Pneumonia",
-     "Dialysis‑related pleuroperitoneal leak",
-     "Malignancy"
-    ],
-    "a": 2,
-    "e": "Leak of dialysis fluid into pleural space is common."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 35‑year‑old woman with HIV on antiretroviral therapy presents with fever, oliguria, and K⁺ 7.0 mmol/L. She has mild hypertension and peripheral oedema.",
-    "qs": [
-     {
-      "q": "What is the most urgent management step?",
-      "a": "Arrange urgent haemodialysis; give insulin‑glucose to shift potassium and consider loop diuretic if urine >200 mL/day."
-     },
-     {
-      "q": "Which investigation will confirm the cause of her AKI?",
-      "a": "Urine microscopy for casts, serum creatinine trend, and malaria smear; consider HIV‑associated nephropathy."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming sodium polystyrene sulfonate is safe for all hyperkalaemia cases; ignoring risk of colonic necrosis",
-   "Using venous bicarbonate alone to diagnose severe acidosis; must confirm with arterial pH <7.1",
-   "Calculating base excess from venous sample when serum bicarbonate is missing; not standard practice",
-   "Overlooking that loop diuretics are ineffective in oliguria <200 mL/day",
-   "Misinterpreting pleural effusion in PD as heart failure without checking for pleuroperitoneal leak",
-   "Failing to recognise that hyperkalaemia >6.5 mmol/L with ECG changes is an absolute dialysis trigger",
-   "Not recognising that serum bicarbonate <10 mmol/L without respiratory compensation requires dialysis",
-   "Confusing adynamic bone disease with osteomalacia in paediatric dialysis patients"
-  ],
-  "exam": [
-   "What is the absolute indication for dialysis in a patient with AKI and hyperkalaemia? — Hyperkalaemia >6.5 mmol/L with ECG changes (peaked T waves, widened QRS) – urgent dialysis is required.",
-   "A 28‑year‑old with falciparum malaria has oliguria, K⁺ 7.2 mmol/L and peaked T waves. What is the next step? — Arrange urgent haemodialysis; meanwhile give loop diuretic if urine >200 mL/day and consider insulin‑glucose to shift K⁺ intracellularly.",
-   "Why is haemodialysis preferred over peritoneal dialysis for severe hyperkalaemia? — Haemodialysis removes potassium rapidly and predictably; peritoneal dialysis is slower and less reliable for life‑threatening hyperkalaemia.",
-   "A patient on chronic peritoneal dialysis develops a left pleural effusion. What is the most likely cause? — Dialysis‑related pleuroperitoneal leak; check for fluid in the pleural space and consider switching to haemodialysis or repairing the leak.",
-   "A patient with CKD stage 5 has serum bicarbonate 10 mmol/L but no respiratory distress. What is the management? — This is an absolute dialysis trigger; arrange dialysis promptly even without respiratory symptoms.",
-   "What is the most common primary renal tumour in a dialysis patient with acquired renal cysts? — Renal cell carcinoma, often clear cell type, arises from the epithelial lining of cysts.",
-   "Which bone disease is associated with PTH oversuppression, hypercalcaemia, and low alkaline phosphatase in paediatric dialysis patients? — Adynamic bone disease – low bone turnover due to suppressed PTH.",
-   "What is the approximate 5‑year survival rate for a diabetic patient on chronic dialysis? — Around 30–35 % in low‑resource settings; higher in high‑income countries.",
-   "An accumulation of beta‑2‑microglobulin in long‑term dialysis patients manifests as? — Dialysis‑related amyloidosis, presenting with carpal tunnel syndrome and bone pain.",
-   "Outline the indications for dialysis in AKI. — Absolute: refractory hyperkalaemia, metabolic acidosis (pH < 7.1), volume overload unresponsive to diuretics, uraemic pericarditis, severe uremia (encephalopathy, bleeding).",
-   "Discuss the utility and types of chronic peritoneal dialysis (CPD). — CPD provides continuous fluid removal, preserves residual renal function, and is cost‑effective; options include continuous ambulatory PD and automated PD."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-08",
-  "checked": "2026-11-08",
-  "trimmed": 4
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

@@ -1,658 +1,453 @@
 {
  "medical": true,
+ "clinicalScope": "Emphysema in adults in East African low-resource hospitals.",
  "title": "Emphysema",
- "subject": "Pathology",
- "summary": "Permanent enlargement of airspaces distal to terminal bronchioles with wall destruction, leading to loss of elastic recoil and air trapping. In low‑resource settings, smoking, biomass smoke, and alpha‑1 antitrypsin deficiency are common causes.",
+ "subject": "Medicine",
+ "summary": "Emphysema means permanent enlargement of the air spaces beyond the smallest breathing tubes, with destruction of their walls and little scarring. Technically, it is a form of chronic obstructive pulmonary disease caused by protease-antiprotease imbalance and oxidative lung injury.",
  "aka": [
-  "Chronic obstructive pulmonary disease – emphysematous type",
-  "Panacinar emphysema",
-  "Centrilobular emphysema"
+  "Pulmonary emphysema",
+  "COPD with emphysema"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Permanent air-space enlargement distal to terminal bronchioles with wall destruction and minimal fibrosis."
+  },
+  {
+   "a": "Main cause",
+   "b": "Cigarette smoking; biomass smoke is key in East Africa."
+  },
+  {
+   "a": "Key test",
+   "b": "Spirometry showing post-bronchodilator FEV1/FVC below 0.70."
+  },
+  {
+   "a": "First-line care",
+   "b": "Stop all smoke exposure and give bronchodilator therapy."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Emphysema is defined by irreversible enlargement of alveolar spaces and destruction of their walls, without significant fibrosis. Diagnosis is clinical plus imaging, with high‑resolution CT (HRCT) the gold standard. In settings without CT, a chest X‑ray showing hyperinflation and a spirometry showing a reduced FEV1/FVC ratio (<0.70) supports the diagnosis.",
+   "h": "Definition and classification",
+   "p": "Emphysema is permanent enlargement of air spaces distal to terminal bronchioles with destruction of their walls and no significant fibrosis. It is classified by anatomic distribution within the acinus.",
    "b": [
-    "Permanent airspace enlargement",
-    "Loss of elastic recoil",
-    "Air trapping"
-   ],
+    "Centriacinar emphysema affects respiratory bronchioles and is about twenty times more common than panacinar emphysema.",
+    "Panacinar emphysema involves the whole acinus and is typical of alpha-1 antitrypsin deficiency.",
+    "Paraseptal emphysema lies along pleural septa and may cause spontaneous pneumothorax.",
+    "Only centriacinar and panacinar types cause significant airflow obstruction.",
+    "Emphysema is one pathological component of chronic obstructive pulmonary disease."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Emphysema occurs mainly in adults with long exposure to inhaled irritants. It is common worldwide and increasingly seen in low-resource settings.",
+   "b": [
+    "Cigarette smokers are the main group affected globally.",
+    "In East Africa, long-term biomass cooking smoke is a major risk, especially for women.",
+    "Age over forty years and male sex increase risk in most series.",
+    "Occupational dust and fumes add risk in mines, quarries and factories.",
+    "Childhood pneumonia and poor lung growth may predispose to later disease."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The dominant cause is chronic inhalation of smoke or particles that injure the lung parenchyma. Genetic deficiency can cause disease without heavy exposure.",
+   "b": [
+    "Cigarette smoking is the leading cause worldwide.",
+    "Biomass smoke from wood, dung or charcoal is important in East African households.",
+    "Alpha-1 antitrypsin deficiency removes protease inhibition and causes panacinar emphysema.",
+    "Occupational exposure to coal dust, silica, fumes and cadmium increases risk.",
+    "Recurrent severe childhood respiratory infections may reduce adult lung reserve."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Inhaled irritants attract inflammatory cells that release proteases and oxidants, destroying alveolar walls. Loss of elastic recoil causes small airways to close during expiration, trapping air.",
+   "b": [
+    "Neutrophils and macrophages release elastase that digests alveolar wall connective tissue.",
+    "Alpha-1 antitrypsin normally neutralises elastase; deficiency or oxidant inactivation tips the balance toward destruction.",
+    "Destroyed alveolar septa reduce surface area for gas exchange, causing low oxygen and high carbon dioxide.",
+    "Loss of radial traction on bronchioles leads to expiratory collapse and air trapping.",
+    "Clinically this produces exertional breathlessness, pursed-lip breathing and a barrel chest."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Emphysema means permanent enlargement of air spaces beyond the terminal bronchioles, with destruction of their walls and little or no fibrosis. The lungs are mainly affected, causing loss of elastic recoil and air trapping.",
+   "b": [
+    "Gross: lungs are pale, large, and fail to collapse; bullae may form, especially in upper lobes.",
+    "Microscopic: alveolar septa are destroyed, merging air spaces into larger permanent spaces.",
+    "Organs affected: lungs primarily; severe disease can strain the right side of the heart.",
+    "Centriacinar emphysema centres on respiratory bronchioles and is common in smokers.",
+    "Panacinar emphysema involves the whole acinus and is typical of alpha-1 antitrypsin deficiency.",
+    "Only centriacinar and panacinar types cause significant airflow obstruction."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients develop slowly worsening breathlessness, especially on exertion, often with a chronic cough. In advanced disease, breathlessness occurs even at rest.",
+   "b": [
+    "Progressive exertional dyspnoea over years is the earliest and main symptom.",
+    "Chronic cough with little sputum may be present if chronic bronchitis coexists.",
+    "Wheeze and chest tightness can occur but are less dominant than in asthma.",
+    "Barrel chest from hyperinflation and pursed-lip breathing are common in advanced disease.",
+    "Weight loss and muscle wasting may develop in severe emphysema.",
+    "Cor pulmonale signs such as ankle swelling appear only in very advanced disease."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about smoking duration, biomass or occupational dust exposure, childhood infections, and family history of early lung disease. Examine for hyperinflation, reduced breath sounds, and signs of right heart failure.",
+   "b": [
+    "Pack-years quantify cigarette exposure; biomass smoke is a key risk in low-resource settings.",
+    "Inspection may show barrel chest, pursed-lip breathing, and use of accessory muscles.",
+    "Palpation shows reduced chest expansion and a low, flat diaphragm.",
+    "Percussion is hyperresonant because of air trapping.",
+    "Auscultation reveals reduced breath sounds and sometimes expiratory wheeze.",
+    "Look for raised jugular venous pressure and ankle oedema if cor pulmonale is suspected."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Spirometry confirms airflow obstruction; HRCT shows the pattern and distribution of emphysema. Alpha-1 antitrypsin testing is considered in young patients or those with little smoking history.",
    "t": [
     {
      "a": "Spirometry",
-     "b": "Measures airflow limitation – a reduced FEV1/FVC <0.70 indicates obstruction; a low FEV1 (<50% predicted) suggests severe disease."
+     "b": "Answers whether airflow obstruction is present. Post-bronchodilator FEV1/FVC below 0.70 confirms obstruction."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Shows hyperinflation, flattened diaphragms, and increased lung volumes; absence of infiltrates helps rule out infection."
+     "a": "HRCT chest",
+     "b": "Shows distribution of low-attenuation areas without visible walls; centrilobular upper lobe suggests smoking, panacinar lower lobe suggests alpha-1 antitrypsin deficiency."
     },
     {
-     "a": "HRCT",
-     "b": "Reveals centrilobular or panacinar patterns, mosaic attenuation, and air trapping; confirms diagnosis when available."
+     "a": "Chest X-ray",
+     "b": "May show hyperinflation, flattened diaphragms, and bullae, but can be normal in mild disease."
+    },
+    {
+     "a": "Alpha-1 antitrypsin level",
+     "b": "Low level supports genetic emphysema, especially in non-smokers or early-onset disease."
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Checks oxygen and carbon dioxide in advanced disease; low oxygen or high carbon dioxide indicates respiratory failure."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Emphysema means permanent enlargement of air spaces beyond the terminal bronchioles with wall destruction and little fibrosis. It causes airflow limitation and must be separated from other diseases that produce chronic breathlessness, cough or wheeze.",
+   "b": [
+    "Chronic bronchitis: productive cough for at least three months in two consecutive years, often with emphysema but defined by symptoms rather than air-space destruction.",
+    "Bronchiectasis: persistent wet cough with copious purulent sputum and recurrent chest infections; HRCT shows dilated, thick-walled bronchi.",
+    "Pulmonary tuberculosis: chronic cough, fever, night sweats and weight loss; sputum smear or GeneXpert confirms acid-fast bacilli.",
+    "Bronchial asthma: episodic wheeze and breathlessness with variable airflow obstruction that improves substantially after bronchodilator.",
+    "Congestive heart failure: breathlessness worse when lying flat, leg swelling and raised jugular venous pressure; echocardiogram shows reduced cardiac function.",
+    "Interstitial lung disease: restrictive pattern on spirometry with fine crackles and fibrotic changes on HRCT, unlike obstructive emphysema."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by the Global Initiative for Chronic Obstructive Lung Disease (GOLD) using FEV1 % predicted and symptom burden. In low‑resource settings, a simplified staging uses FEV1 % and dyspnoea grade.",
+   "p": "Severity is based on symptoms, exacerbation history and post-bronchodilator spirometry. The FEV1/FVC ratio confirms obstruction, while FEV1 percent predicted grades airflow limitation.",
    "b": [
-    "GOLD 1 (FEV1 ≥80%)",
-    "GOLD 2 (50–79%)",
-    "GOLD 3 (30–49%)",
-    "GOLD 4 (<30%)"
-   ],
-   "t": [
-    {
-     "a": "FEV1 % predicted",
-     "b": "Quantifies airflow limitation; lower values indicate more severe emphysema."
-    },
-    {
-     "a": "MRC dyspnoea scale",
-     "b": "Grades breathlessness from 1 (no dyspnoea) to 5 (too breathless to leave house)."
-    }
+    "Post-bronchodilator FEV1/FVC below 0.70 confirms persistent airflow obstruction after inhaler therapy.",
+    "GOLD grade 1: FEV1 80 percent predicted or more; grade 2: 50 to 79 percent; grade 3: 30 to 49 percent; grade 4: below 30 percent.",
+    "Symptom burden is assessed with breathlessness score and exacerbations in the past year.",
+    "A or B indicates fewer exacerbations; C or D indicates two or more moderate exacerbations or one leading to hospital admission.",
+    "Body-mass index, airflow obstruction, dyspnoea and exercise capacity index combines prognosis beyond FEV1 alone.",
+    "Low oxygen saturation on pulse oximetry or arterial blood gas suggests severe disease and possible respiratory failure."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The leading causes in East Africa and similar settings are tobacco smoking, indoor biomass smoke exposure, and alpha‑1 antitrypsin deficiency. Other contributors include chronic infections (TB, HIV), occupational dust, and viral pneumonias.",
+   "h": "Management, step by step",
+   "p": "Management removes exposures, relieves symptoms, prevents exacerbations and treats complications. Oxygen is reserved for documented hypoxaemia and must be used safely.",
    "b": [
-    "Tobacco smoking",
-    "Biomass smoke (wood, dung, kerosene)",
-    "Alpha‑1 antitrypsin deficiency",
-    "Chronic TB",
-    "HIV infection"
-   ],
-   "t": [
-    {
-     "a": "Alpha‑1 antitrypsin level",
-     "b": "Detects deficiency; a level <0.5 g/L suggests disease."
-    },
-    {
-     "a": "Spirometry with bronchodilator",
-     "b": "Differentiates reversible obstruction (asthma) from irreversible emphysema."
-    }
+    "Stop smoking and avoid biomass smoke, dust and occupational fumes; this is the only intervention that slows progression.",
+    "Give influenza and pneumococcal vaccines and encourage pulmonary rehabilitation with exercise and breathing techniques.",
+    "Use short-acting bronchodilator as needed in mild disease; add long-acting bronchodilator or inhaled corticosteroid based on symptoms and exacerbations.",
+    "Treat exacerbations with bronchodilators, antibiotics if purulent sputum or signs of infection, and short systemic corticosteroid when indicated.",
+    "Start long-term oxygen therapy only if resting oxygen saturation is persistently 88 percent or below, or arterial oxygen below threshold.",
+    "Refer for surgical or bronchoscopic lung-volume reduction only in selected severe upper-lobe emphysema after multidisciplinary assessment."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with progressive dyspnoea on exertion, chronic cough, and wheeze. In advanced disease, barrel chest, pursed‑lip breathing, and cyanosis may appear. Exacerbations are triggered by infections.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Bronchodilators relax airway smooth muscle, while corticosteroids reduce airway inflammation. Drugs are chosen by symptom severity and exacerbation risk.",
    "b": [
-    "Gradual onset dyspnoea",
-    "Chronic productive cough",
-    "Wheeze and chest tightness",
-    "Barrel chest in severe cases"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Look for hyperresonance on percussion, reduced breath sounds, and prolonged expiratory phase."
-    },
-    {
-     "a": "Pulse oximetry",
-     "b": "Shows resting SpO2 <90% in severe disease; hypoxia worsens with activity."
-    }
+    "Salbutamol: short-acting beta2 agonist; relaxes airway smooth muscle; inhaled with rapid onset and short duration; causes tremor, tachycardia and hypokalaemia; avoid in severe unstable tachycardia; monitor heart rate and potassium.",
+    "Tiotropium: long-acting muscarinic antagonist; blocks muscarinic receptors causing bronchodilation; inhaled with minimal systemic absorption; causes dry mouth and urinary retention; caution in bladder outflow obstruction; monitor renal function.",
+    "Beclometasone: inhaled corticosteroid; reduces airway inflammation and exacerbations; inhaled with local action and low systemic exposure; causes oral candidiasis and dysphonia; avoid in untreated active tuberculosis; rinse mouth after use and monitor for adrenal suppression.",
+    "Salmeterol: long-acting beta2 agonist; regular bronchodilation, not for acute relief; inhaled with long duration; causes tremor, palpitations and hypokalaemia; avoid as monotherapy in asthma; monitor cardiovascular status.",
+    "Theophylline: phosphodiesterase inhibitor with weak bronchodilation; oral, hepatically metabolised and renally eliminated; causes nausea, tremor, tachycardia and seizures; contraindicated in seizure disorder; monitor serum levels where available."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm airflow limitation, assess severity, and rule out mimics. In low‑resource settings, spirometry and pulse oximetry are essential; chest X‑ray is a useful adjunct.",
-   "t": [
-    {
-     "a": "Spirometry",
-     "b": "FEV1/FVC <0.70 indicates obstruction; FEV1 <50% predicted = severe."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Hyperinflated lungs, flattened diaphragms, and increased retrosternal airspace."
-    },
-    {
-     "a": "Pulse oximetry",
-     "b": "SpO2 <90% at rest or <88% on exertion signals need for supplemental O2."
-    },
-    {
-     "a": "Alpha‑1 antitrypsin level",
-     "b": "Level <0.5 g/L confirms deficiency."
-    }
+   "h": "Complications and red flags",
+   "p": "Emphysema means permanent enlargement of air spaces beyond the terminal bronchioles with destruction of their walls and no significant fibrosis. It causes airflow obstruction, breathlessness and reduced exercise tolerance.",
+   "b": [
+    "Severe breathlessness at rest, inability to speak in full sentences, drowsiness or confusion suggest respiratory failure and need urgent care.",
+    "Chest pain with sudden worsening breathlessness and absent breath sounds may indicate pneumothorax.",
+    "Fever, productive cough and increased sputum purulence suggest infective exacerbation.",
+    "Chronic hypoxaemia can cause pulmonary hypertension and right heart failure with leg swelling and raised jugular pressure.",
+    "Weight loss, muscle wasting and fatigue are common in advanced disease.",
+    "Bullae may rupture or become infected, causing sudden clinical deterioration."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent red flags include sudden chest pain, severe dyspnoea, haemoptysis, or hypoxia. Complications are pneumothorax, respiratory failure, cor pulmonale, and infections.",
+   "h": "Special groups",
+   "p": "Pregnancy increases oxygen demand and may worsen maternal breathlessness; fetal hypoxia must be avoided. Breastfeeding is generally possible if the mother is stable and oxygen saturation is adequate.",
    "b": [
-    "Pneumothorax",
-    "Respiratory failure",
-    "Cor pulmonale",
-    "Severe infection"
-   ],
-   "t": [
-    {
-     "a": "Chest pain with dyspnoea",
-     "b": "Look for collapsed lung and mediastinal shift."
-    },
-    {
-     "a": "Hypoxia (SpO2 <88%)",
-     "b": "Oxygen to maintain SpO2 >92%."
-    }
+    "Pregnancy: avoid hypoxia, review inhaler safety, plan delivery with obstetric and respiratory input.",
+    "Breastfeeding: continue if clinically stable; discuss medication compatibility with a clinician.",
+    "Newborns and children: emphysema is rare; alpha-1 antitrypsin deficiency can present early with liver or lung disease.",
+    "Older people: more comorbidities, greater risk of pneumonia, falls and respiratory failure.",
+    "Kidney disease: fluid overload worsens breathlessness; some inhaler precautions may apply.",
+    "Liver disease: alpha-1 antitrypsin deficiency may cause cirrhosis; avoid alcohol and hepatotoxins.",
+    "HIV: higher risk of infections and faster lung decline; treat HIV and prevent opportunistic lung disease."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management follows a stepwise approach: treat the underlying cause, provide bronchodilators, consider oxygen, and address complications. In low‑resource settings, inhaled short‑acting beta‑agonists and anticholinergics are first line; steroids are used for exacerbations.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention stops disease before it starts; secondary prevention detects it early and limits progression; tertiary prevention reduces complications and disability. Smoking cessation is the most effective measure.",
    "b": [
-    "Smoking cessation",
-    "Inhaled bronchodilators (SABA, LABA, anticholinergic)",
-    "Long‑term oxygen if SpO2 <90%"
-   ],
-   "t": [
-    {
-     "a": "Smoking cessation",
-     "b": "Counselling, nicotine replacement, or varenicline if available."
-    },
-    {
-     "a": "Inhaled bronchodilators",
-     "b": "SABA for acute relief; LABA or anticholinergic for maintenance."
-    },
-    {
-     "a": "Long‑term oxygen",
-     "b": "Maintain SpO2 >92%."
-    },
-    {
-     "a": "Vaccinations",
-     "b": "Influenza and pneumococcal vaccines."
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review of spirometry, symptom scores, and adherence is essential. Prevention focuses on avoiding smoke exposure, improving indoor air quality, and early detection of infections.",
-   "b": [
-    "Spirometry every 12–24 months",
-    "Vaccination schedule",
-    "Smoking cessation support"
-   ],
-   "t": [
-    {
-     "a": "Spirometry",
-     "b": "Repeat annually or sooner if symptoms worsen."
-    },
-    {
-     "a": "Vaccination",
-     "b": "Annual influenza and 2‑dose pneumococcal series."
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Emphysema is often mistaken for chronic bronchitis, asthma, or pulmonary tuberculosis. Key distinguishing features are the pattern of airflow limitation, imaging findings, and response to bronchodilators.",
-   "b": [
-    "Chronic bronchitis – productive cough >3 months",
-    "Asthma – reversible obstruction",
-    "TB – weight loss, night sweats, cavitation on X‑ray"
-   ],
-   "t": [
-    {
-     "a": "Bronchodilator response",
-     "b": "Stable FEV1 after bronchodilator indicates irreversible emphysema."
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Spirometry can be falsely normal in early disease; chest X‑ray may miss centrilobular emphysema. Alpha‑1 antitrypsin levels can be low in acute inflammation, leading to misinterpretation.",
-   "b": [
-    "Early disease – normal spirometry",
-    "Chest X‑ray – subtle hyperinflation",
-    "Acute infection – low A1AT"
-   ],
-   "t": [
-    {
-     "a": "Spirometry in early disease",
-     "b": "Consider repeat testing if clinical suspicion remains high."
-    },
-    {
-     "a": "Alpha‑1 antitrypsin level during infection",
-     "b": "Avoid diagnosing deficiency based on a single low reading during infection."
-    }
+    "Primary prevention: avoid tobacco smoke, biomass fuel and occupational dusts; improve kitchen ventilation.",
+    "Secondary prevention: spirometry in symptomatic or high-risk people; post-bronchodilator FEV1/FVC below 0.70 confirms obstruction.",
+    "Tertiary prevention: pulmonary rehabilitation, vaccinations, inhaler adherence, oxygen when indicated and prompt exacerbation treatment.",
+    "Vaccination: influenza and pneumococcal vaccines reduce exacerbation risk; COVID-19 vaccination as recommended.",
+    "Public health: smoke-free policies, cleaner cooking fuels, dust control in workplaces and early detection programmes.",
+    "Follow-up: review symptoms, inhaler technique, exacerbation frequency, oxygen needs and prognosis at regular visits; prognosis worsens with continued smoking, low BMI and severe airflow limitation."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden chest pain with dyspnoea (possible pneumothorax), severe hypoxia (SpO2 <88%), haemoptysis, or rapid worsening of breathlessness."
+  "Severe shortness of breath at rest",
+  "Blue lips or fingernails",
+  "Confusion or drowsiness",
+  "Chest pain",
+  "Coughing up blood",
+  "Wheezing not relieved by usual inhaler",
+  "Swelling of ankles with breathlessness"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of emphysema in East Africa?",
-   "a": "Tobacco smoking and indoor biomass smoke exposure are the leading causes."
+   "q": "What is emphysema?",
+   "a": "Permanent enlargement of air spaces beyond the terminal bronchioles with destruction of their walls and little fibrosis."
   },
   {
-   "q": "Can emphysema be reversed?",
-   "a": "The structural changes are irreversible, but symptoms can be managed and progression slowed."
+   "q": "What causes it?",
+   "a": "Long-term exposure to inhaled irritants, especially tobacco smoke, biomass fuel smoke, and occupational dusts; alpha-1 antitrypsin deficiency is a genetic cause."
   },
   {
-   "q": "When is long‑term oxygen indicated?",
-   "a": "When resting SpO2 is <90% or <88% on exertion, long‑term oxygen improves survival."
+   "q": "How is it diagnosed?",
+   "a": "Spirometry showing post-bronchodilator FEV1/FVC below 0.70, supported by symptoms, exposure history, and chest imaging."
   }
  ],
  "exam": [
-  "A 45‑year‑old smoker presents with progressive dyspnoea; spirometry shows FEV1 55% predicted and FEV1/FVC 0.65. What is the next best step? — Start inhaled LABA/anticholinergic and advise smoking cessation.",
-  "A patient with emphysema develops sudden chest pain and breathlessness. What is the first investigation? — Immediate chest X‑ray to rule out pneumothorax.",
-  "When should alpha‑1 antitrypsin testing be considered? — In patients <45 years, with lower‑zone emphysema, or a family history of liver disease.",
-  "What is the rationale for using long‑term oxygen in chronic hypoxia? — It improves survival by maintaining SpO2 >92% and reducing cor pulmonale.",
-  "Which complication of emphysema is most likely to cause sudden death in a low‑resource setting? — Pneumothorax due to ruptured bleb."
+  "What is the definition of emphysema? — Permanent enlargement of air spaces distal to terminal bronchioles with wall destruction without significant fibrosis.",
+  "Which two anatomic types cause significant airway obstruction? — Centriacinar and panacinar emphysema.",
+  "Which type is more common? — Centriacinar emphysema, about twenty times more common than panacinar.",
+  "What spirometric finding confirms airflow obstruction? — Post-bronchodilator FEV1/FVC ratio below 0.70.",
+  "Why is HRCT useful? — It shows centrilobular or panacinar low attenuation areas and excludes other lung disease.",
+  "Why avoid high concentrations of oxygen in a patient with chronic hypercapnia? — It can blunt hypoxic drive and worsen carbon dioxide retention.",
+  "What is the most important intervention to slow progression? — Stopping smoking and avoiding biomass and occupational smoke.",
+  "How does emphysema differ from chronic bronchitis? — Emphysema is alveolar wall destruction; chronic bronchitis is productive cough for three months in two consecutive years.",
+  "What physical signs suggest severe disease? — Barrel chest, reduced breath sounds, prolonged expiration, and use of accessory muscles.",
+  "Which complication should be suspected with sudden one-sided chest pain and breathlessness? — Spontaneous pneumothorax due to rupture of a bulla."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 60-year-old man with longstanding tobacco exposure has progressive exertional dyspnoea, barrel chest, pursed-lip breathing and hyperresonant percussion. Which pathological definition best fits emphysema?",
+   "o": [
+    "Permanent enlargement of air spaces distal to terminal bronchioles with wall destruction without significant fibrosis",
+    "Reversible airway narrowing due to bronchial smooth muscle spasm",
+    "Diffuse interstitial fibrosis with honeycombing on HRCT",
+    "Granulomatous inflammation of small airways and alveoli",
+    "Excess mucus production with chronic productive cough for three months in two consecutive years"
+   ],
+   "a": 0,
+   "e": "Emphysema is defined by permanent distal airspace enlargement with wall destruction and no significant fibrosis. Bronchospasm describes asthma, fibrosis describes interstitial lung disease, granulomas suggest sarcoidosis or hypersensitivity pneumonitis, and chronic mucus hypersecretion defines chronic bronchitis."
+  },
+  {
+   "q": "Which pattern of emphysema is most strongly associated with alpha-1 antitrypsin deficiency?",
+   "o": [
+    "Panacinar",
+    "Centriacinar",
+    "Paraseptal",
+    "Irregular",
+    "Cicatricial"
+   ],
+   "a": 0,
+   "e": "Alpha-1 antitrypsin deficiency classically causes panacinar emphysema, often basal predominant. Centriacinar emphysema is strongly smoking-related and upper-lobe predominant. Paraseptal, irregular and cicatricial patterns are not the classic deficiency pattern."
+  },
+  {
+   "q": "A patient with severe emphysema has prolonged expiration and reduced breath sounds. Which spirometric finding confirms persistent airflow limitation?",
+   "o": [
+    "Post-bronchodilator FEV1/FVC ratio below 0.70",
+    "FEV1 above 80 percent predicted with normal FVC",
+    "FEV1/FVC ratio above 0.80 after bronchodilator",
+    "Isolated reduction in total lung capacity with normal FEV1",
+    "Normal spirometry with reduced diffusion capacity alone"
+   ],
+   "a": 0,
+   "e": "Airflow limitation is confirmed by a post-bronchodilator FEV1/FVC ratio below 0.70. Normal or high ratios exclude obstruction. Isolated lung volume reduction or diffusion impairment does not define airflow limitation."
+  },
+  {
+   "q": "Which HRCT finding best supports a diagnosis of emphysema?",
+   "o": [
+    "Low attenuation areas with absent vessel markings in involved lung regions",
+    "Centrilobular nodules with upper-lobe fibrosis",
+    "Subpleural honeycombing with reticulation",
+    "Diffuse ground-glass opacities with mosaic attenuation",
+    "Consolidation with air bronchograms"
+   ],
+   "a": 0,
+   "e": "HRCT shows low-attenuation areas without vessel markings in emphysema. Centrilobular nodules suggest coal dust disease, subpleural honeycombing suggests asbestosis or usual interstitial pneumonia, ground-glass with mosaic attenuation suggests hypersensitivity pneumonitis, and consolidation suggests pneumonia."
+  },
+  {
+   "q": "Which mechanism is central to emphysema pathogenesis?",
+   "o": [
+    "Protease-antiprotease imbalance with oxidative stress causing alveolar wall destruction",
+    "Excessive surfactant production leading to alveolar collapse",
+    "Autoimmune destruction of bronchial cartilage",
+    "Recurrent pulmonary embolism causing vascular pruning",
+    "Primary ciliary dyskinesia causing chronic infection"
+   ],
+   "a": 0,
+   "e": "Emphysema results from protease-antiprotease imbalance and oxidative stress, destroying alveolar walls. Surplus surfactant, cartilage autoimmunity, embolism and ciliary dyskinesia are not central mechanisms."
+  },
+  {
+   "q": "A patient with emphysema develops acute severe dyspnoea, unilateral absent breath sounds, hyperresonance and tracheal deviation. What is the most likely complication?",
+   "o": [
+    "Tension pneumothorax",
+    "Pleural effusion",
+    "Pulmonary embolism",
+    "Acute bronchospasm",
+    "Lobar pneumonia"
+   ],
+   "a": 0,
+   "e": "Tension pneumothorax causes absent breath sounds, hyperresonance and tracheal deviation away from the affected side. Pleural effusion is dull to percussion, embolism does not cause unilateral absent breath sounds, bronchospasm is bilateral, and pneumonia causes consolidation signs."
+  },
+  {
+   "q": "A patient with severe emphysema has increasing shortness of breath, purulent sputum and fever. Which management is most appropriate?",
+   "o": [
+    "Start oral antibiotics",
+    "Start inhaled bronchodilators only",
+    "Observe without treatment",
+    "Start systemic corticosteroids alone",
+    "Start oxygen only"
+   ],
+   "a": 0,
+   "e": "Purulent sputum with fever suggests bacterial exacerbation, so antibiotics are indicated. Bronchodilators and corticosteroids may be added but do not treat infection alone. Oxygen alone does not address the likely bacterial cause."
+  },
+  {
+   "q": "A patient with emphysema and severe airflow limitation is very breathless at rest. Which long-term therapy most reduces mortality?",
+   "o": [
+    "Long-term oxygen therapy",
+    "Short-acting bronchodilator as needed",
+    "Oral antibiotics continuously",
+    "High-dose inhaled corticosteroids alone",
+    "Chest physiotherapy daily"
+   ],
+   "a": 0,
+   "e": "Long-term oxygen therapy improves survival in severe chronic hypoxaemia. Bronchodilators relieve symptoms but do not confer the same mortality benefit. Antibiotics and corticosteroids are not continuous long-term mortality therapies."
+  },
+  {
+   "q": "A patient with emphysema develops sudden one-sided chest pain and breathlessness with absent breath sounds on that side. What is the most likely complication?",
+   "o": [
+    "Pneumothorax",
+    "Pleural effusion",
+    "Pulmonary embolism",
+    "Acute bronchitis",
+    "Heart failure"
+   ],
+   "a": 0,
+   "e": "Sudden pleuritic pain, breathlessness and absent breath sounds indicate pneumothorax, a known complication of emphysema. Pleural effusion usually causes dullness, not absent breath sounds from air in the pleural space."
+  },
+  {
+   "q": "A patient with alpha-1 antitrypsin deficiency and panacinar emphysema asks about specific treatment. Which option targets the underlying deficiency?",
+   "o": [
+    "Augmentation therapy with alpha-1 antitrypsin",
+    "Bronchodilators",
+    "Oxygen therapy",
+    "Antibiotics",
+    "Diuretics"
+   ],
+   "a": 0,
+   "e": "Augmentation therapy replaces the deficient protein in selected patients. Bronchodilators, oxygen and antibiotics treat symptoms or complications but not the deficiency itself. Diuretics are not a treatment for emphysema."
+  },
+  {
+   "q": "A patient with emphysema has cor pulmonale. Which finding supports this diagnosis?",
+   "o": [
+    "Raised jugular venous pressure",
+    "Wheeze on expiration",
+    "Barrel chest",
+    "Crackles at both bases",
+    "Finger clubbing"
+   ],
+   "a": 0,
+   "e": "Cor pulmonale is right heart failure from lung disease, shown by raised jugular venous pressure. Wheeze and barrel chest reflect airflow obstruction. Crackles suggest left heart failure or infection."
+  },
+  {
+   "q": "A patient with emphysema is planned for major surgery. Which preoperative measure most reduces pulmonary complications?",
+   "o": [
+    "Smoking cessation",
+    "Broad-spectrum antibiotics",
+    "Routine chest drain",
+    "High-dose corticosteroids",
+    "Bed rest before surgery"
+   ],
+   "a": 0,
+   "e": "Stopping smoking before surgery reduces pulmonary complications. Antibiotics, steroids and chest drains are not routine preventive measures. Bed rest increases the risk of atelectasis and thrombosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define emphysema and state the two main anatomic types that cause airflow obstruction.",
+   "marks": 5,
+   "answer": "Emphysema is permanent enlargement of air spaces distal to the terminal bronchioles with destruction of their walls and without significant fibrosis. The two main types causing significant obstruction are centriacinar emphysema and panacinar emphysema. Centriacinar emphysema is about twenty times more common than panacinar emphysema."
+  },
+  {
+   "q": "Name two causes of emphysema.",
+   "marks": 5,
+   "answer": "Cigarette smoking and alpha-1 antitrypsin deficiency. Other causes include long-term exposure to biomass smoke and occupational dusts."
+  },
+  {
+   "q": "Describe the pathophysiology of emphysema.",
+   "marks": 5,
+   "answer": "Protease-antiprotease imbalance and oxidative stress destroy alveolar walls. Loss of elastic recoil causes small airways to collapse during expiration, air trapping, hyperinflation and reduced gas exchange surface area."
+  },
+  {
+   "q": "List four clinical features of emphysema.",
+   "marks": 5,
+   "answer": "Progressive exertional breathlessness, chronic cough, barrel-shaped chest, pursed-lip breathing, reduced breath sounds, wheeze and weight loss in advanced disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of emphysema in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** The commonest cause is cigarette smoking. Alpha-1 antitrypsin deficiency causes panacinar emphysema, often with basal predominance. Long-term biomass fuel smoke and occupational dusts are important in low-resource settings. Rare causes include intravenous drug use and congenital alpha-1 antitrypsin deficiency. **Pathophysiology (4 marks)** Protease-antiprotease imbalance and oxidative stress destroy alveolar walls distal to the terminal bronchioles. Loss of elastic recoil leads to expiratory airway collapse, air trapping and hyperinflation. The gas-exchange surface area falls, causing ventilation-perfusion mismatch and, in severe disease, hypoxaemia. **Clinical features (4 marks)** Patients have progressive exertional breathlessness, chronic cough and sputum production. Examination may show a barrel-shaped chest, pursed-lip breathing, use of accessory muscles, reduced breath sounds, wheeze and distant heart sounds. Severe disease causes weight loss, cyanosis and signs of cor pulmonale such as raised jugular venous pressure and ankle oedema. **Investigations (4 marks)** Spirometry shows post-bronchodilator airflow obstruction with a reduced FEV1 to FVC ratio. Chest X-ray may show hyperinflation, flattened diaphragms and bullae. High-resolution CT confirms emphysema and excludes other lung disease. Pulse oximetry and arterial blood gases assess oxygenation and carbon dioxide retention. Alpha-1 antitrypsin level is checked in young patients or those with basal disease and no smoking history. **Management (4 marks)** Smoking cessation is the most important intervention. Bronchodilators relieve symptoms; inhaled corticosteroids are added in selected patients with frequent exacerbations. Pulmonary rehabilitation, oxygen therapy for severe resting hypoxaemia, nutrition support and vaccination reduce morbidity. Treat exacerbations with bronchodilators, corticosteroids and antibiotics when infection is present. Refer for surgical or endoscopic lung-volume reduction in selected severe cases. **Complications (4 marks)** Complications include recurrent chest infections, respiratory failure, cor pulmonale, pneumothorax, pulmonary hypertension and severe weight loss. Acute exacerbations may require hospitalisation and ventilatory support."
+  }
+ ],
+ "related": [
+  "Chronic obstructive pulmonary disease",
+  "Chronic bronchitis",
+  "Alpha-1 antitrypsin deficiency",
+  "Bronchiectasis",
+  "Pneumothorax",
+  "Pulmonary hypertension",
+  "Cor pulmonale",
+  "Respiratory failure"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-26",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: History and How to Examine",
-    "p": "A focused history and systematic exam reveal the chronic nature of emphysema, its triggers and complications while ruling out mimics.",
-    "b": [
-     "Duration and progression of dyspnoea (gradual vs acute change).",
-     "Smoking history (pack‑years), biomass fuel exposure, occupational dust, prior TB or HIV infection.",
-     "Frequency and character of cough (dry vs productive) and sputum colour.",
-     "Exertional limitation (walking distance, stairs, mMRC dyspnoea grade).",
-     "History of recent chest pain, sudden breathlessness, haemoptysis (red‑flag clues).",
-     "Weight loss, appetite, and signs of systemic illness (fever, night sweats).",
-     "Family history of early‑onset emphysema (suggesting α‑1 antitrypsin deficiency)."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for barrel chest (visibly increased AP diameter), use of accessory muscles, pursed‑lip breathing; a positive finding suggests hyperinflation but cannot quantify lung volumes."
-     },
-     {
-      "a": "Palpation",
-      "b": "Assess tactile fremitus (usually decreased over hyperinflated areas); reduced fremitus supports emphysema but does not differentiate from asthma."
-     },
-     {
-      "a": "Percussion",
-      "b": "Hyperresonance over lung fields indicates air trapping; a normal percussion does not exclude early disease."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Listen for diminished breath sounds, prolonged expiratory phase, wheeze, and crackles; wheeze suggests airway collapse, crackles may point to coexistent infection."
-     },
-     {
-      "a": "Chest wall expansion measurement",
-      "b": "Measure chest circumference at the level of the nipples during full inspiration; >1 cm increase suggests hyperinflation but cannot replace spirometry."
-     },
-     {
-      "a": "Digital clubbing assessment",
-      "b": "Check nail beds; absence of clubbing is typical for uncomplicated emphysema, presence suggests alternative or additional pathology."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and How to Read Them",
-    "p": "Select investigations that answer key clinical questions; interpret each according to GOLD and local resource constraints.",
-    "b": [
-     "Spirometry – confirms airflow limitation and grades severity.",
-     "Arterial blood gas – determines chronic hypoxaemia and hypercapnia.",
-     "Chest X‑ray – shows hyperlucent lungs, flattened diaphragms, and possible bullae.",
-     "CT thorax (if available) – delineates emphysema pattern and bullae.",
-     "α‑1 antitrypsin level – indicated in early‑onset disease or family history."
-    ],
-    "t": [
-     {
-      "a": "Spirometry (pre‑ and post‑bronchodilator)",
-      "b": "Answers: Is there irreversible obstruction? FEV1/FVC < 0.70 confirms COPD; FEV1 % predicted stages severity (≥80 % GOLD 1, 50‑79 % GOLD 2, 30‑49 % GOLD 3, <30 % GOLD 4)."
-     },
-     {
-      "a": "Arterial blood gas on room air",
-      "b": "Answers: Is chronic hypoxaemia present? PaO2 ≤ 55 mmHg or SpO2 ≤ 88 % indicates need for long‑term oxygen. PaCO2 > 45 mmHg signals hypercapnic respiratory failure and may require ventilatory support."
-     },
-     {
-      "a": "Chest radiograph (PA & lateral)",
-      "b": "Answers: Are there radiographic signs of emphysema? Look for increased radiolucency, flattened diaphragms, increased retro‑sternal airspace. Cannot quantify severity."
-     },
-     {
-      "a": "High‑resolution CT (HRCT) – if available",
-      "b": "Answers: What is the emphysema distribution? Centri‑acinar (upper lobes, smoking), pan‑acinar (lower lobes, α‑1 deficiency), paraseptal (subpleural bullae, pneumothorax risk)."
-     },
-     {
-      "a": "Serum α‑1 antitrypsin level and phenotype",
-      "b": "Answers: Is there a deficiency? Level < 100 mg/dL warrants phenotyping; confirms pan‑acinar emphysema etiology."
-     },
-     {
-      "a": "Complete blood count and CRP",
-      "b": "Answers: Is there an acute infection or exacerbation? Elevated WBC or CRP supports bacterial trigger."
-     },
-     {
-      "a": "If CT unavailable – bedside lung ultrasound",
-      "b": "Answers: Detects pleural line abnormalities and subpleural bullae; can identify pneumothorax but not emphysema pattern."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, Staging and Severity",
-    "p": "Combine clinical, functional and radiologic data to place the patient within GOLD categories and identify phenotypic patterns.",
-    "b": [
-     "Diagnosis: Irreversible airflow obstruction (FEV1/FVC < 0.70) with radiologic evidence of alveolar wall destruction.",
-     "Stage severity by post‑bronchodilator FEV1 % predicted: GOLD 1 ≥ 80 %, GOLD 2 50‑79 %, GOLD 3 30‑49 %, GOLD 4 < 30 %.",
-     "Phenotype classification: centri‑acinar (smoking), pan‑acinar (α‑1 deficiency), paraseptal (subpleural bullae, pneumothorax risk).",
-     "Identify chronic hypoxaemia: PaO2 ≤ 55 mmHg or SpO2 ≤ 88 % on room air → long‑term oxygen indication.",
-     "Identify hypercapnia: PaCO2 > 45 mmHg with pH < 7.35 → consider non‑invasive ventilation or admission."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike Conditions",
-    "p": "Several diseases mimic emphysema clinically or radiographically; targeted questions and investigations separate them.",
-    "t": [
-     {
-      "a": "Chronic bronchitis",
-      "b": "Points to it: Productive cough ≥ 3 months for ≥ 2 years, normal or mildly reduced DLCO. Separate by sputum volume and absence of marked hyperinflation on imaging."
-     },
-     {
-      "a": "Bronchiectasis",
-      "b": "Points to it: Recurrent purulent sputum, digital clubbing, HRCT shows dilated airways with signet ring sign. Distinguish by CT pattern and frequent infections."
-     },
-     {
-      "a": "Pulmonary fibrosis (UIP)",
-      "b": "Points to it: Dry cough, fine crackles, restrictive pattern (reduced TLC). HRCT shows reticulation and honey‑comb; not hyperlucent."
-     },
-     {
-      "a": "Post‑TB sequelae (fibrotic scarring)",
-      "b": "Points to it: Prior TB, localized fibrotic bands, volume loss rather than hyperinflation. Sputum may be positive for acid‑fast bacilli."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides acute and chronic care, beginning with symptom relief, then disease modification, monitoring, and escalation when thresholds are crossed.",
-    "b": [
-     "1. Immediate relief: short‑acting bronchodilator (SABA) via inhaler or nebuliser to reduce air‑trapping and dyspnoea.",
-     "2. Add long‑acting bronchodilator (LABA or LAMA) once daily; choose LAMA first in patients with frequent exacerbations, LABA if tachycardia is a concern.",
-     "3. If dyspnoea persists despite optimal bronchodilation, assess for chronic hypoxaemia; start long‑term oxygen therapy when PaO2 ≤55 mmHg or SpO2 ≤88 % on room air.",
-     "4. Vaccinate against influenza annually and pneumococcus (PCV13 then PPSV23) to prevent infectious exacerbations.",
-     "5. Pulmonary rehabilitation referral for all symptomatic patients to improve exercise capacity and quality of life.",
-     "6. Consider surgical options (lung volume reduction surgery or bullectomy) in selected GOLD 3‑4 patients with upper‑lobe predominant disease and severe hyperinflation.",
-     "7. Escalate to specialist referral if: FEV1 <30 % predicted, frequent exacerbations (≥2/year), persistent hypoxaemia despite therapy, or development of complications such as pneumothorax."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions prevents iatrogenic harm and guides prompt management.",
-    "b": [
-     "SABA: tachycardia, tremor, hypokalaemia – treat severe tachycardia with beta‑blocker only if asthma excluded; replace potassium if low.",
-     "LABA: possible paradoxical bronchospasm – discontinue if worsening dyspnoea and switch to LAMA.",
-     "LAMA: dry mouth, urinary retention – advise frequent sips of water; consider dose reduction in severe renal impairment.",
-     "Inhaled corticosteroid (if added for frequent exacerbations): oral thrush, hoarse voice – advise spacer use and mouth rinse after inhalation.",
-     "Systemic steroids for exacerbation: hyperglycaemia, gastritis – give proton‑pump inhibitor prophylaxis and monitor glucose.",
-     "Antibiotics for infective exacerbation: C. difficile risk – use narrow‑spectrum agents guided by sputum culture when available."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications often herald rapid deterioration and require urgent intervention.",
-    "b": [
-     "Pneumothorax: sudden pleuritic chest pain, unilateral absent breath sounds – insert chest tube; if persistent air leak >48 h, refer for surgical repair.",
-     "Acute hypercapnic respiratory failure: PaCO2 >45 mmHg with pH <7.35 – start non‑invasive ventilation; if no improvement, intubate and admit to ICU.",
-     "Cor pulmonale: peripheral oedema, raised JVP, right‑sided S3 – optimise oxygenation, diuretics, and consider referral for echocardiography.",
-     "Severe exacerbation requiring hospitalisation: SpO2 <90 % on room air, respiratory rate >30/min, or altered mental status – admit, start systemic steroids, antibiotics, and bronchodilators.",
-     "Weight loss/malnutrition: BMI <21 kg/m² – refer to dietitian, consider high‑calorie supplements and monitor serum albumin."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions modify presentation, test interpretation and therapeutic choices.",
-    "b": [
-     "HIV: increased risk of opportunistic infections and TB; CD4 count influences steroid use – avoid high‑dose steroids if CD4 <200 cells/µL without prophylaxis.",
-     "Active TB: overlapping cough and weight loss – obtain sputum GeneXpert before steroids; treat TB first, then manage emphysema.",
-     "Malnutrition: low serum albumin may falsely lower calculated PaO2/FiO2 ratios – correct with nutritional support before making ventilatory decisions.",
-     "Pregnancy: physiological dyspnoea may mask disease; avoid systemic steroids >2 weeks; use inhaled bronchodilators; monitor fetal growth.",
-     "Diabetes: systemic steroids raise glucose – check fasting glucose daily, adjust oral hypoglycaemic agents or insulin.",
-     "Alcohol abuse: may worsen liver function, affecting metabolism of LAMA; monitor liver enzymes.",
-     "Renal failure: LAMA clearance reduced – use dose‑adjusted formulations; avoid nephrotoxic NSAIDs for pain.",
-     "Extreme ages: children have different lung mechanics; elderly have reduced reserve and higher fall risk – tailor rehabilitation intensity."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored strategies ensure equity of care in diverse populations and resource‑limited environments.",
-    "b": [
-     "Children (rare emphysema): focus on underlying cystic fibrosis or alpha‑1 antitrypsin deficiency; use age‑appropriate inhaler devices; avoid radiation‑heavy imaging.",
-     "Pregnancy: prioritize inhaled bronchodilators, limit systemic steroids, maintain SpO2 ≥92 % to protect fetal oxygenation; arrange multidisciplinary obstetric‑pulmonary care.",
-     "Elderly: start with low‑dose LAMA, monitor for anticholinergic side effects, assess fall risk, and provide home‑based pulmonary rehab if transport limited.",
-     "People with HIV: screen for TB and PCP before escalating steroids; use prophylactic cotrimoxazole; monitor CD4 and viral load.",
-     "Low‑resource settings: use peak flow meters for monitoring, prioritize oral bronchodilators if inhalers unavailable, employ community health workers for education, and use oxygen concentrators rather than cylinders."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Emphysema: irreversible enlargement of airspaces distal to terminal bronchioles with wall destruction.",
-   "GOLD staging: FEV1 ≥80% (GOLD 1), 50‑79% (GOLD 2), 30‑49% (GOLD 3), <30% (GOLD 4).",
-   "Long‑term oxygen therapy indication: PaO2 ≤55 mmHg or SpO2 ≤88% on room air (or PaO2 56‑59 mmHg with cor pulmonale/polycythaemia).",
-   "Target SaO2 for supplemental O2 in COPD: 88‑92%.",
-   "Paraseptal emphysema is most associated with primary spontaneous pneumothorax in young adults.",
-   "Alpha‑1 antitrypsin deficiency: pan‑acinar emphysema, predominates in lower lobes.",
-   "Hypercapnic respiratory failure: PaCO2 >45 mmHg with pH <7.35; does not itself trigger O2 therapy.",
-   "Digital clubbing is not a typical feature of uncomplicated emphysema."
-  ],
-  "mnemonics": [
-   {
-    "n": "COPD",
-    "t": "C = Chronic cough, O = Obstruction (FEV1/FVC <0.7), P = Progressive dyspnoea, D = Destruction of alveolar walls."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define emphysema in pathological terms.",
-    "a": "Irreversible enlargement of distal airspaces with loss of alveolar walls and elastic recoil, without significant fibrosis.",
-    "hot": true
-   },
-   {
-    "q": "What is the first bedside step in a patient with suspected emphysema exacerbation?",
-    "a": "Assess airway, breathing and oxygen saturation; give supplemental O2 to maintain SaO2 88‑92% and obtain a focused history of dyspnoea onset and triggers.",
-    "hot": true
-   },
-   {
-    "q": "Interpret a spirometry report: FEV1 55% predicted, FEV1/FVC 0.62.",
-    "a": "Moderate airflow limitation (GOLD 2); confirms COPD, likely emphysema component.",
-    "hot": true
-   },
-   {
-    "q": "Why should inhaled corticosteroids not be given as routine monotherapy in emphysema?",
-    "a": "ICS increase pneumonia risk and have no mortality benefit; they are reserved for frequent exacerbators on LABA/LAMA."
-   },
-   {
-    "q": "How do you differentiate centri‑acinar from pan‑acinar emphysema on CT?",
-    "a": "Centri‑acinar shows upper‑lobe predominant focal lesions around respiratory bronchioles; pan‑acinar shows uniform low‑attenuation throughout all lobes, especially lower lobes."
-   },
-   {
-    "q": "When is alpha‑1 antitrypsin testing indicated?",
-    "a": "In patients with emphysema onset before age 45, a family history, or pan‑acinar pattern on imaging, regardless of smoking status.",
-    "past": true
-   },
-   {
-    "q": "What is the rationale for long‑term oxygen therapy in chronic hypoxaemia?",
-    "a": "It improves survival, reduces pulmonary hypertension, and decreases dyspnoea when PaO2 ≤55 mmHg or SpO2 ≤88% on room air.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which complication of emphysema most often causes sudden death in low‑resource settings?",
-    "a": "Tension pneumothorax from ruptured subpleural bullae.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 52‑year‑old smoker has absent α‑1 band on electrophoresis. Which biochemical property of normal α‑1 antitrypsin is lost?",
-    "a": "Serine protease inhibition of neutrophil elastase, protecting alveolar walls.",
-    "past": true
-   },
-   {
-    "q": "What eponym describes spontaneous pneumomediastinum after violent retching?",
-    "a": "Macklin effect (air dissecting along bronchovascular sheaths).",
-    "past": true
-   },
-   {
-    "q": "A trauma patient has hoarseness, subcutaneous emphysema of neck. Most likely diagnosis?",
-    "a": "Traumatic laryngeal fracture with airway breach.",
-    "past": true
-   },
-   {
-    "q": "During primary survey, surgical emphysema over upper chest suggests injury to which structure?",
-    "a": "Rupture of the trachea or main bronchi.",
-    "past": true
-   },
-   {
-    "q": "Massive air leak, surgical emphysema, lung fails to re‑expand after chest drain. Diagnosis?",
-    "a": "Bronchopleural fistula.",
-    "past": true
-   },
-   {
-    "q": "Crunching sound synchronous with heartbeat after oesophageal trauma is called?",
-    "a": "Hamman’s sign (mediastinal crepitus).",
-    "past": true
-   },
-   {
-    "q": "Which type of emphysema is most likely in a 30‑year‑old with primary spontaneous pneumothorax?",
-    "a": "Paraseptal emphysema.",
-    "past": true
-   },
-   {
-    "q": "In alpha‑1 antitrypsin deficiency, which lung zones are most affected?",
-    "a": "Lower lobes with pan‑acinar distribution.",
-    "past": true
-   },
-   {
-    "q": "Contrast the pathological features of emphysema and chronic bronchitis.",
-    "a": "Emphysema: alveolar wall loss, enlarged airspaces, reduced recoil. Chronic bronchitis: mucous gland hyperplasia, Reid index >0.5, productive cough >3 months."
-   },
-   {
-    "q": "Compare centri‑acinar and pan‑acinar emphysema regarding structure and associations.",
-    "a": "Centri‑acinar: upper lobes, smoking, focal destruction around respiratory bronchioles. Pan‑acinar: uniform across acinus, lower lobes, α‑1 antitrypsin deficiency."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following is NOT a typical cause of emphysema in East African low‑resource settings?",
-    "o": [
-     "Tobacco smoking",
-     "Indoor biomass smoke",
-     "Alpha‑1 antitrypsin deficiency",
-     "Chronic exposure to silica dust"
-    ],
-    "a": 3,
-    "e": "Silica causes pneumoconiosis, not emphysema."
-   },
-   {
-    "q": "A 55‑year‑old woman with COPD has SpO2 86% on room air. What is the target SaO2 when you start supplemental oxygen?",
-    "o": [
-     "88‑92%",
-     "≥90%",
-     "94‑98%",
-     "≤85%"
-    ],
-    "a": 0,
-    "e": "COPD patients are titrated to 88‑92% to avoid suppressing respiratory drive."
-   },
-   {
-    "q": "Which CT pattern best predicts risk of spontaneous pneumothorax in a young adult?",
-    "o": [
-     "Centri‑acinar emphysema",
-     "Pan‑acinar emphysema",
-     "Paraseptal emphysema with subpleural bullae",
-     "Diffuse ground‑glass opacity"
-    ],
-    "a": 2,
-    "e": "Paraseptal emphysema creates peripheral bullae that can rupture."
-   },
-   {
-    "q": "During assessment of a COPD patient, you note digital clubbing. What is the most appropriate interpretation?",
-    "o": [
-     "Typical of advanced emphysema",
-     "Suggests coexistent bronchiectasis or malignancy",
-     "Indicates severe hypoxaemia",
-     "A normal variant in African populations"
-    ],
-    "a": 1,
-    "e": "Clubbing is not typical of uncomplicated emphysema; it warrants evaluation for other disease."
-   },
-   {
-    "q": "A patient with COPD presents with PaCO2 48 mmHg and pH 7.33. What does this indicate?",
-    "o": [
-     "Acute on chronic respiratory acidosis needing ventilatory support evaluation",
-     "Mild hypercapnic respiratory failure requiring immediate intubation",
-     "Isolated hypoxaemia only",
-     "Normal compensation"
-    ],
-    "a": 0,
-    "e": "PaCO2 >45 mmHg with acidosis denotes acute‑on‑chronic respiratory failure; assess need for ventilation."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 58‑year‑old male, lifelong smoker (40 pack‑years), presents with progressive dyspnoea on exertion, chronic dry cough, and barrel chest. SpO2 87% on room air, FEV1 45% predicted, FEV1/FVC 0.60. No fever or chest pain.",
-    "qs": [
-     {
-      "q": "What is the most appropriate pharmacologic regimen?",
-      "a": "Start a LABA/LAMA combination; add inhaled corticosteroid only if ≥2 exacerbations/year."
-     },
-     {
-      "q": "When should long‑term oxygen therapy be considered?",
-      "a": "If arterial PaO2 ≤55 mmHg or SpO2 ≤88% on room air, or PaO2 56‑59 mmHg with cor pulmonale/polycythaemia."
-     },
-     {
-      "q": "What lifestyle advice is essential in this setting?",
-      "a": "Complete smoking cessation, avoid indoor biomass smoke, encourage nutrition rich in protein, and vaccinate against influenza and pneumococcus."
-     }
-    ]
-   },
-   {
-    "v": "A 30‑year‑old woman, non‑smoker, presents with sudden left‑sided chest pain and breathlessness after a vigorous yoga session. Physical exam shows hyperresonance, absent breath sounds left, and subcutaneous emphysema over the neck. Chest X‑ray confirms left pneumothorax.",
-    "qs": [
-     {
-      "q": "Which type of emphysema is most likely underlying this presentation?",
-      "a": "Paraseptal emphysema with subpleural bullae."
-     },
-     {
-      "q": "What follow‑up investigation is indicated after stabilization?",
-      "a": "High‑resolution CT to assess for underlying emphysematous changes and bullae."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing the PaCO2 threshold for oxygen therapy; hypercapnia alone does not trigger O2, it signals need for ventilation.",
-   "Using SpO2 ≥90% as the target in COPD; the correct target is 88‑92% to avoid CO2 retention.",
-   "Assuming centri‑acinar emphysema is the common cause of spontaneous pneumothorax in young adults; paraseptal is the correct association.",
-   "Prescribing inhaled corticosteroid monotherapy for all emphysema patients; ICS are reserved for frequent exacerbators on LABA/LAMA.",
-   "Neglecting to consider α‑1 antitrypsin deficiency in patients <45 years or with pan‑acinar pattern.",
-   "Interpreting digital clubbing as a sign of emphysema severity; it suggests another pathology and should prompt further work‑up.",
-   "Starting long‑term oxygen therapy solely because PaO2 >55 mmHg; must also consider SpO2 ≤88% or evidence of cor pulmonale.",
-   "Failing to adjust oxygen delivery in COPD patients with acute hypercapnia, risking worsening CO2 retention."
-  ],
-  "exam": [
-   "Define emphysema in pathological terms. — Irreversible enlargement of distal airspaces with loss of alveolar walls and elastic recoil, without significant fibrosis.",
-   "What is the first bedside step in a patient with suspected emphysema exacerbation? — Assess airway, breathing and oxygen saturation; give supplemental O2 to maintain SaO2 88‑92% and obtain a focused history of dyspnoea onset and triggers.",
-   "Interpret a spirometry report: FEV1 55% predicted, FEV1/FVC 0.62. — Moderate airflow limitation (GOLD 2); confirms COPD, likely emphysema component.",
-   "Why should inhaled corticosteroids not be given as routine monotherapy in emphysema? — ICS increase pneumonia risk and have no mortality benefit; they are reserved for frequent exacerbators on LABA/LAMA.",
-   "How do you differentiate centri‑acinar from pan‑acinar emphysema on CT? — Centri‑acinar shows upper‑lobe predominant focal lesions around respiratory bronchioles; pan‑acinar shows uniform low‑attenuation throughout all lobes, especially lower lobes.",
-   "When is alpha‑1 antitrypsin testing indicated? — In patients with emphysema onset before age 45, a family history, or pan‑acinar pattern on imaging, regardless of smoking status.",
-   "What is the rationale for long‑term oxygen therapy in chronic hypoxaemia? — It improves survival, reduces pulmonary hypertension, and decreases dyspnoea when PaO2 ≤55 mmHg or SpO2 ≤88% on room air.",
-   "Which complication of emphysema most often causes sudden death in low‑resource settings? — Tension pneumothorax from ruptured subpleural bullae.",
-   "A 52‑year‑old smoker has absent α‑1 band on electrophoresis. Which biochemical property of normal α‑1 antitrypsin is lost? — Serine protease inhibition of neutrophil elastase, protecting alveolar walls.",
-   "What eponym describes spontaneous pneumomediastinum after violent retching? — Macklin effect (air dissecting along bronchovascular sheaths).",
-   "A trauma patient has hoarseness, subcutaneous emphysema of neck. Most likely diagnosis? — Traumatic laryngeal fracture with airway breach.",
-   "During primary survey, surgical emphysema over upper chest suggests injury to which structure? — Rupture of the trachea or main bronchi.",
-   "Massive air leak, surgical emphysema, lung fails to re‑expand after chest drain. Diagnosis? — Bronchopleural fistula.",
-   "Crunching sound synchronous with heartbeat after oesophageal trauma is called? — Hamman’s sign (mediastinal crepitus)."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-06",
-  "checked": "2026-11-06",
-  "trimmed": 4
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

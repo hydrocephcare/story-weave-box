@@ -1,586 +1,481 @@
 {
  "medical": true,
+ "clinicalScope": "Cardiomyopathy affecting heart muscle pump function in adults and children",
+ "title": "Cardiomyopathy Essentials",
  "subject": "Medicine",
- "summary": "Cardiomyopathy is a disease of the heart muscle that impairs its ability to pump blood. It can be dilated, hypertrophic, restrictive or arrhythmogenic, each with distinct patterns of dysfunction and causes.",
+ "summary": "In plain language: cardiomyopathy is a disease of the heart muscle that makes it weak or stiff, so it cannot pump blood well. Technically: a group of diseases where the heart muscle becomes abnormal, leading to dilation, thickening, or stiffness, impairing filling or ejection.",
  "aka": [
-  "cardiac muscle disease"
+  "Heart muscle disease"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Dilated, hypertrophic, restrictive, or arrhythmogenic"
+  },
+  {
+   "a": "Cause",
+   "b": "Genetic, viral, metabolic, or unknown"
+  },
+  {
+   "a": "Sign",
+   "b": "Breathlessness, swelling, fainting, or sudden death"
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiography showing wall motion or size change"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cardiomyopathy describes structural and functional abnormalities of the myocardium not explained by coronary artery disease, hypertension, valvular disease, or congenital heart disease.",
+   "h": "Definition and classification",
+   "p": "Cardiomyopathy is a primary disease of the heart muscle causing mechanical or electrical dysfunction. It is classified into four main types based on structural and functional changes: dilated, hypertrophic, restrictive, and arrhythmogenic right ventricular cardiomyopathy.",
    "b": [
-    "Diagnostic criteria: ventricular dilation or wall thickness abnormality + reduced ejection fraction or diastolic dysfunction on echo/MRI.",
-    "Exclude ischemia (stress test, coronary angiography) and valve disease (echo)."
+    "Dilated cardiomyopathy: ventricles enlarge and pump poorly",
+    "Hypertrophic cardiomyopathy: muscle thickens, obstructs flow",
+    "Restrictive cardiomyopathy: walls stiffen, filling impaired",
+    "Arrhythmogenic RV cardiomyopathy: fibrofatty replacement of RV muscle"
    ],
    "t": [
     {
-     "a": "Transthoracic echocardiography",
-     "b": "What is the ventricular size, wall thickness and EF? Shows dilated chambers in DCM, asymmetric septal hypertrophy in HCM, restrictive filling in RCM."
-    },
+     "a": "Echocardiography",
+     "b": "Shows chamber size, wall thickness, ejection fraction, and valve function"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Cardiomyopathy occurs worldwide but patterns differ by region. In East Africa, dilated and restrictive forms are common, often linked to infectious, metabolic, or unknown causes. Hypertrophic cardiomyopathy is under-recognized but present across all populations.",
+   "b": [
+    "Dilated cardiomyopathy more common in sub-Saharan Africa",
+    "Restrictive cardiomyopathy linked to endemic infections",
+    "Hypertrophic cardiomyopathy prevalence similar to global estimates",
+    "Peripartum cardiomyopathy occurs in late pregnancy or postpartum"
+   ],
+   "t": [
+    {
+     "a": "Echocardiography screening",
+     "b": "Used in family members of affected patients to identify early disease"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are grouped by type. Dilated cardiomyopathy often has genetic, viral, or idiopathic origins. Hypertrophic cardiomyopathy is usually genetic. Restrictive cardiomyopathy may result from infiltration or fibrosis. Arrhythmogenic is linked to genetic mutations.",
+   "b": [
+    "Genetic mutations in sarcomere genes cause hypertrophic cardiomyopathy",
+    "Viral myocarditis can trigger dilated cardiomyopathy",
+    "Alcohol, toxins, and metabolic disease cause acquired forms",
+    "Peripartum cardiomyopathy linked to pregnancy and delivery"
+   ],
+   "t": [
+    {
+     "a": "Genetic testing",
+     "b": "Offered to families when a pathogenic mutation is identified"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The sequence from cause to heart failure varies by type but follows a common pathway of muscle damage, remodelling, and pump failure. Genetic triggers initiate molecular changes that alter structure and function over time.",
+   "b": [
+    "Initial injury: genetic mutation or viral infection triggers muscle stress",
+    "Remodelling: heart muscle fibres change shape and size",
+    "Fibrosis: scar tissue replaces healthy muscle",
+    "Pump failure: ventricles dilate or stiffen, EF drops",
+    "Symptoms: breathlessness, swelling, reduced exercise tolerance"
+   ],
+   "t": [
     {
      "a": "Cardiac MRI",
-     "b": "What is tissue characterization? Detects fibrosis, inflammation, and helps differentiate infiltrative causes when echo is limited."
+     "b": "Shows fibrosis, tissue character, and chamber geometry in detail"
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Cardiomyopathy is a primary disease of the myocardium with structural and functional impairment. Grossly, the heart may show chamber dilation, wall thinning, or hypertrophy. Microscopically, findings include myocyte disarray, fibrosis, inflammation, or fatty infiltration depending on subtype.",
+   "b": [
+    "Dilated cardiomyopathy shows ventricular chamber enlargement and thin walls",
+    "Hypertrophic cardiomyopathy displays asymmetric septal hypertrophy",
+    "Restrictive cardiomyopathy features stiff ventricles with normal size",
+    "Arrhythmogenic right ventricular cardiomyopathy replaces myocardium with fibrofatty tissue",
+    "Endomyocardial fibrosis commonly affects the apex and inflow tracts",
+    "Eosinophilic myocarditis shows eosinophil infiltration and necrosis"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with signs of heart failure or arrhythmia, varying by subtype. Dilated types cause biventricular failure; hypertrophic types cause outflow obstruction and sudden death; restrictive types cause rapid filling pressures.",
+   "b": [
+    "Dyspnoea on exertion progressing to orthopnoea and paroxysmal nocturnal dyspnoea",
+    "Bilateral pitting oedema of dependent limbs and sacral areas",
+    "Jugular venous distension with elevated central venous pressure",
+    "S3 gallop or opening snap depending on physiology",
+    "Pulmonary crackles indicating interstitial or alveolar congestion",
+    "Syncope or palpitations suggesting arrhythmia or outflow obstruction"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history identifies aetiology and chronology. Examination differentiates physiology and severity. In low-resource settings, rheumatic heart disease and endemic infections must be excluded.",
+   "b": [
+    "Ask for family history of sudden death or genetic heart disease",
+    "Document alcohol intake, antiretroviral use, or peri-partum complications",
+    "Examine for stigmata of chronic disease: pallor, wasting, or cyanosis",
+    "Check blood pressure for hypertension or coarctation clues",
+    "Listen for murmurs: HOCM systolic crescendo, MR holosystolic, AR diastolic",
+    "Assess for hepatomegaly, ascites, or peripheral oedema grade"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm diagnosis, assess severity, and guide prognosis. Interpretation relies on thresholds and pattern recognition across modalities.",
+   "b": [
+    "Chest X-ray: cardiomegaly,eroded vascular pedicle,erupted cephalisation",
+    "ECG: voltage criteria, conduction delay, or arrhythmia pattern",
+    "Echocardiography: chamber size, wall thickness, ejection fraction, and valve function",
+    "Cardiac MRI: tissue characterisation, fibrosis extent, and viable myocardium",
+    "Troponin: myocardial injury; BNP/NT-proBNP: wall stretch and failure severity",
+    "Genetic testing: confirmed for inherited subtypes; not routine in acute setting"
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Answers: chamber size, wall thickness, ejection fraction; Result: reduced EF <40% indicates systolic dysfunction, preserved EF >50% with symptoms suggests diastolic dysfunction"
     },
     {
-     "a": "Genetic testing (when available)",
-     "b": "What is the underlying mutation? Identifies familial HCM or ARVC; guides screening of relatives."
+     "a": "ECG",
+     "b": "Answers: rhythm and voltage; Result: low voltage suggests pericardial effusion or obesity; ST changes indicate ischaemia or myocarditis"
+    },
+    {
+     "a": "Cardiac biomarkers",
+     "b": "Answers: severity and prognosis; Result: BNP >400 pg/mL or NT-proBNP >2000 pg/mL indicates severe heart failure"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Cardiomyopathy presents with heart failure symptoms; the specific subtype guides the differential. In low-resource settings, common mimics include anaemia, thyrotoxicosis, and chronic rheumatic heart disease.",
+   "b": [
+    "Dilated: consider ischaemia, alcohol, viral, peripartum, HIV",
+    "Hypertrophic: assess for obstruction, systolic murmur",
+    "Restrictive: suspect constrictive pericarditis or amyloidosis",
+    "Arrhythmogenic: evaluate for VT, family sudden death",
+    "Tachycardia-induced: rapid atrial fibrillation or sinus tachycardia",
+    "Infiltrative: ask about occupational or dietary exposure"
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Confirms diagnosis; LVEF <40% suggests dilated; asymmetric septal hypertrophy suggests hypertrophic"
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by symptoms (NYHA class) and by left‑ventricular ejection fraction (LVEF).",
+   "p": "Heart failure severity is classified by symptoms and objective measures; staging incorporates aetiology and chronicity. NYHA class and ejection fraction guide prognosis and treatment intensity.",
    "b": [
-    "Mild: NYHA I‑II, LVEF ≥ 45 %.",
-    "Moderate: NYHA III, LVEF 30‑44 %.",
-    "Severe: NYHA IV, LVEF < 30 % or rapid decline (>10 % in 6 mo)."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Identify reversible triggers before labeling idiopathic.",
-   "b": [
-    "Tachycardia‑induced (e.g., uncontrolled atrial fibrillation).",
-    "Alcohol excess, chemotherapy (anthracyclines).",
-    "Infections: viral myocarditis, HIV, TB pericardial involvement.",
-    "Metabolic: thiamine deficiency, thyroid disease, sickle‑cell anemia.",
-    "Genetic/familial HCM or ARVC."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms reflect reduced cardiac output or congestion.",
-   "b": [
-    "Dyspnoea on exertion, orthopnoea, peripheral oedema.",
-    "Palpitations or syncope from arrhythmias.",
-    "Chest pain is uncommon unless ischemia co‑exists."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Targeted tests answer specific clinical questions.",
+    "NYHA I: no limitation, ordinary activity",
+    "NYHA II: slight limitation, comfortable at rest",
+    "NYHA III: marked limitation, less than ordinary activity",
+    "NYHA IV: symptoms at rest",
+    "Stage A: at risk but no structural disease",
+    "Stage B: structural disease but no symptoms",
+    "Stage C: structural disease with prior or current symptoms",
+    "Stage D: refractory symptoms despite maximal therapy"
+   ],
    "t": [
     {
-     "a": "ECG",
-     "b": "Is there arrhythmia or voltage criteria? May show atrial fibrillation, low voltage, or LVH patterns."
-    },
-    {
-     "a": "BNP/NT‑proBNP",
-     "b": "Is there heart‑failure decompensation? Elevated levels support volume overload."
-    },
-    {
-     "a": "Chest X‑ray (if echo unavailable)",
-     "b": "Is there cardiomegaly or pulmonary congestion? Provides quick bedside assessment."
+     "a": "BNP or NT-proBNP",
+     "b": "Levels rise with wall stretch; >400 pg/mL suggests heart failure, trend guides therapy"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognise features that demand urgent care.",
+   "h": "Management, step by step",
+   "p": "Management follows a pathway: stabilise acute haemodynamics, treat aetiology where possible, then initiate disease-modifying therapy. In low-resource settings, prioritise cheap, effective generic agents.",
    "b": [
-    "Rapid EF decline (<30 % in weeks).",
-    "Sustained ventricular tachycardia or ventricular fibrillation.",
-    "Pulmonary oedema or cardiogenic shock."
+    "Correct reversible causes: treat anaemia, thyrotoxicosis, stop alcohol/drugs",
+    "Diuresis: loop diuretic for fluid overload, monitor urine output",
+    "Afterload reduction: ACE inhibitor or ARB if tolerated",
+    "Beta-blocker: initiate once euvolaemic, target heart rate",
+    "Device therapy: consider ICD for secondary prevention if EF <35%",
+    "Refer for advanced care: transplant or LVAD if end-stage"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, then provide standard heart‑failure therapy.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Core drug classes act on the renin-angiotensin system, sympathetic tone, and fluid balance. Understanding mechanism and monitoring prevents harm in resource-limited settings.",
    "b": [
-    "Control tachyarrhythmia: rate control or rhythm restoration (e.g., cardioversion, ablation).",
-    "ACE‑inhibitor or ARB to reduce afterload; beta‑blocker for remodeling; mineralocorticoid antagonist for volume control.",
-    "Avoid drugs that worsen contractility (e.g., calcium‑channel blockers in HCM).",
-    "Consider anticoagulation if atrial fibrillation or severe LV dysfunction."
+    "ACE inhibitor: blocks angiotensin I to II conversion; monitor creatinine and potassium within weeks of start",
+    "ARB: alternative if ACE inhibitor causes cough; similar monitoring profile",
+    "Beta-blocker: reduces sympathetic drive; start low, titrate slowly, avoid in acute decompensated HF",
+    "Mineralocorticoid antagonist: potassium-sparing; check K+ and creatinine regularly",
+    "Loop diuretic: acts on ascending loop; monitor electrolytes and volume status",
+    "Digoxin: increases contractility; monitor digoxin level and heart rate; avoid in atrial fibrillation with rapid ventricular response without rate control first"
+   ],
+   "t": [
+    {
+     "a": "Renal function",
+     "b": "ACEi/ARB may raise creatinine by up to 30% initially; persistent rise or K+ >5.5 mmol/L warrants review"
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring prevents progression and detects complications early.",
+   "h": "Complications and red flags",
+   "p": "Cardiomyopathy can progress to severe pump failure, arrhythmias, or sudden death. Recognise red flags that require urgent action.",
    "b": [
-    "Echo every 6‑12 months or sooner if symptoms change.",
-    "Screen first‑degree relatives when a genetic cause is suspected.",
-    "Lifestyle: limit alcohol, treat infections promptly, avoid cardiotoxic drugs."
+    "Acute pulmonary oedema with severe dyspnoea and crackles",
+    "Systemic embolism causing stroke or limb ischaemia",
+    "Sustained ventricular tachycardia or fibrillation",
+    "Hemodynamic collapse with low blood pressure and cold extremities",
+    "Sudden cardiac death in a patient with known cardiomyopathy",
+    "Rapid decline in exercise tolerance or new orthopnoea"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic cardiomyopathy on presentation or imaging.",
+   "h": "Special groups",
+   "p": "Management must be tailored to the patient's physiological state and comorbidities. Certain groups require extra caution with drugs and monitoring.",
    "b": [
-    "Ischaemic heart disease (regional wall‑motion abnormality).",
-    "Pericardial constriction (elevated JVP, Kussmaul sign).",
-    "Pulmonary hypertension (right‑sided overload)."
+    "Pregnancy: cardiomyopathy worsens haemodynamics; avoid ACE inhibitors and ARBs",
+    "Breastfeeding: most heart failure drugs are compatible but require infant monitoring",
+    "Newborns and children: rare genetic forms present with failure to thrive and cardiomegaly",
+    "Older people: increased sensitivity to diuretics; higher fall risk from orthostatic hypotension",
+    "Kidney disease: adjust diuretic and ACE inhibitor doses; monitor creatinine and potassium",
+    "Liver disease: risk of fluid overload and altered drug metabolism; avoid excessive diuretics",
+    "HIV: cardiomyopathy common; ART must continue; watch for drug interactions with heart drugs"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Beware of false‑negative or misleading findings.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term care focuses on stopping progression, preventing events, and maintaining quality of life. Staging guides intensity of follow-up.",
    "b": [
-    "Normal ECG does not exclude cardiomyopathy; early disease may be silent.",
-    "BNP may be modestly raised in obese patients despite severe dysfunction.",
-    "Echo windows poor in obesity or COPD – consider MRI."
+    "Primary prevention: treat hypertension, stop alcohol, control viral infections, avoid toxins",
+    "Secondary prevention: beta-blocker and ACE inhibitor/ARB for all reduced EF cardiomyopathy",
+    "Tertiary prevention: ICD for secondary prevention of sudden death in high-risk patients",
+    "Vaccination: annual influenza and pneumococcal polysaccharide vaccine recommended",
+    "Screening: family screening for hypertrophic and arrhythmogenic cardiomyopathy genotypes",
+    "Prognosis: depends on EF, symptom class, and aetiology; dilated may stabilize with therapy; restrictive has poor survival"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening breathlessness with pink frothy sputum",
-  "Chest pain with diaphoresis suggesting myocardial infarction",
-  "Syncope or sustained ventricular tachycardia"
+  "New inability to lie flat",
+  "Sudden severe breathlessness at rest",
+  "Chest pain with sweating",
+  "Fainting or near-fainting",
+  "Rapid irregular pulse with shortness of breath"
  ],
  "faq": [
   {
-   "q": "Can cardiomyopathy be reversed?",
-   "a": "Yes, especially tachycardia‑induced or alcohol‑related forms if the trigger is removed early."
+   "q": "Can cardiomyopathy be cured?",
+   "a": "Some types like tachycardia-induced or peripartum may improve or reverse if the cause is treated early; others require lifelong management."
   },
   {
-   "q": "Why is family screening important?",
-   "a": "Many forms are genetic; early detection in relatives allows preventive therapy and lifestyle advice."
+   "q": "Is exercise safe with cardiomyopathy?",
+   "a": "Yes, but start slowly and avoid heavy strain; consult your doctor for a safe activity plan."
   },
   {
-   "q": "Is a low EF always due to cardiomyopathy?",
-   "a": "No; acute ischemia, severe valvular disease, or high‑output states can also lower EF."
+   "q": "Can alcohol cause cardiomyopathy?",
+   "a": "Yes, heavy long-term use can damage the heart muscle; stopping may improve function."
   }
  ],
  "exam": [
-  "Explain how you would differentiate dilated from hypertrophic cardiomyopathy on echo.",
-  "List three reversible causes of cardiomyopathy and the specific management for each.",
-  "Describe the NYHA classification and its relevance to treatment decisions."
+  "What is the most common cause of dilated cardiomyopathy in this setting? — Metabolic, viral, ischaemic, and unknown causes are standard; anaemia and thyroid disease must be excluded.",
+  "How does hypertrophic cardiomyopathy differ from dilated on auscultation? — Murmurs get louder with Valsalva and are less likely to radiate to the carotids.",
+  "Why is amiodarone often avoided as first-line in cardiomyopathy-related arrhythmias? — It has significant pulmonary and thyroid toxicity requiring monitoring.",
+  "What ECG finding suggests tachycardia-induced cardiomyopathy? — New rapid rate with low voltage QRS and low EF, reversible if sinus rhythm restored.",
+  "How do you differentiate constrictive pericarditis from restrictive cardiomyopathy clinically? — Constriction has equalized diastolic pressures and Kussmaul's sign; restriction hasersistently elevated filling pressures.",
+  "What is the significance of a third heart sound (S3) in cardiomyopathy? — Indicates ventricular dysfunction and volume overload, common in dilated cardiomyopathy.",
+  "Which drug class is contraindicated in patients with low ejection fraction and severe asthma? — Non-selective beta-blockers like propranolol.",
+  "What imaging study best assesses ventricular shape and wall motion? — Echocardiography with strain imaging to differentiate types.",
+  "Why is spironolactone added to standard heart failure therapy in cardiomyopathy? — Reduces mortality by blocking aldosterone-induced fibrosis.",
+  "What family history finding suggests a genetic cardiomyopathy? — First-degree relatives with early heart failure or sudden cardiac death.",
+  "How does peripartum cardiomyopathy present and what is the initial investigation? — Presents in last month of pregnancy or months postpartum with acute heart failure; ECG and echo to assess EF."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32‑year‑old woman with a 3‑month history of palpitations and progressive dyspnoea has an EF of 20% and a normal coronary angiogram. Which mechanism is most likely responsible for her cardiomyopathy?",
+   "o": [
+    "Tachycardia‑induced remodeling",
+    "Alcoholic myopathy",
+    "Hypertrophic obstructive cardiomyopathy",
+    "Ischaemic scarring",
+    "Myocarditis"
+   ],
+   "a": 0,
+   "e": "Rapid heart rate causes myocardial energy depletion and apoptosis leading to dilated cardiomyopathy. Other options are less likely given normal coronaries and lack of alcohol or hypertrophic features."
+  },
+  {
+   "q": "In a patient with suspected dilated cardiomyopathy, which imaging modality is first‑line for assessing ventricular size and function?",
+   "o": [
+    "Transthoracic echocardiography",
+    "Cardiac MRI",
+    "CT angiography",
+    "Right‑heart catheterisation",
+    "Exercise ECG"
+   ],
+   "a": 0,
+   "e": "Echocardiography is the standard initial test for ventricular dimensions and EF. MRI is reserved for further tissue characterization."
+  },
+  {
+   "q": "A 45‑year‑old man with dilated cardiomyopathy has a resting heart rate of 110 bpm. Which pharmacologic intervention is most appropriate to reduce tachycardia‑induced myocardial stress?",
+   "o": [
+    "Amiodarone",
+    "Metoprolol",
+    "Digoxin",
+    "Spironolactone",
+    "Furosemide"
+   ],
+   "a": 1,
+   "e": "Beta‑blocker (metoprolol) lowers heart rate and improves remodeling. Amiodarone is for arrhythmia control but not first‑line for rate reduction. Digoxin, spironolactone, and furosemide address volume, not rate."
+  },
+  {
+   "q": "Which laboratory test is essential to rule out thyroid‑related cardiomyopathy in a patient with new‑onset heart failure?",
+   "o": [
+    "Serum TSH and free T4",
+    "Serum troponin I",
+    "BNP",
+    "CK‑MB",
+    "LDH"
+   ],
+   "a": 0,
+   "e": "TSH and free T4 identify hyper‑ or hypothyroidism, both of which can mimic or cause cardiomyopathy. Troponin, BNP, CK‑MB, and LDH are not specific for thyroid disease."
+  },
+  {
+   "q": "A patient with dilated cardiomyopathy shows a left ventricular end‑diastolic diameter of 6.5 cm on echo. According to the American Society of Echocardiography, what is the severity of ventricular dilatation?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Very severe",
+    "Normal"
+   ],
+   "a": 2,
+   "e": "An LV end‑diastolic diameter >6.0 cm is classified as severe dilatation. Mild is <5.5 cm, moderate 5.5‑6.0 cm."
+  },
+  {
+   "q": "Which of the following is a characteristic auscultatory finding in hypertrophic cardiomyopathy that helps differentiate it from dilated cardiomyopathy?",
+   "o": [
+    "S4 gallop",
+    "S3 gallop",
+    "Murmur louder with Valsalva",
+    "Murmur louder with squatting",
+    "Murmur radiates to carotids"
+   ],
+   "a": 2,
+   "e": "In hypertrophic obstructive cardiomyopathy, the murmur increases with Valsalva due to reduced preload. Dilated cardiomyopathy typically has S3, not Valsalva‑dependent murmur."
+  },
+  {
+   "q": "A 35-year-old woman presents with breathlessness, ankle swelling and palpitations. Echocardiography shows dilated ventricles and reduced systolic function. Which investigation is most appropriate to identify the likely cause in this low-resource setting?",
+   "o": [
+    "Chest X-ray",
+    "ECG",
+    "HIV test",
+    "Thyroid function tests",
+    "Cardiac MRI"
+   ],
+   "a": 2,
+   "e": "HIV is a common cause of dilated cardiomyopathy in East Africa; other options help assess rhythm, pump function or non-cardiac causes but do not target the most likely endemic etiology."
+  },
+  {
+   "q": "A 50-year-old man with known dilated cardiomyopathy presents with sudden chest pain and dyspnoea. Which finding on examination most strongly suggests an acute complication?",
+   "o": [
+    "Pulmonary crackles at both lung bases",
+    "Newly audible holosystolic murmur at the apex",
+    "Tachycardia with collapsing pulse",
+    "Elevated JVP with prominent a-wave",
+    "Pericardial friction rub"
+   ],
+   "a": 3,
+   "e": "Elevated JVP with prominent a-wave suggests acute right heart failure or pulmonary hypertension complication; other options describe chronic HF features or unrelated signs."
+  },
+  {
+   "q": "Which clinical feature best distinguishes constrictive pericarditis from dilated cardiomyopathy in a patient with heart failure symptoms?",
+   "o": [
+    "Pedal oedema that worsens with inspiration",
+    "Kussmaul's sign (neck vein rise on inspiration)",
+    "Basal crepitations on lung auscultation",
+    "Hepatomegaly with tender liver",
+    "Reduced exercise tolerance on walking test"
+   ],
+   "a": 1,
+   "e": "Kussmaul's sign (neck vein rise on inspiration) is characteristic of constrictive pericarditis; other options occur in both conditions or are non-specific."
+  },
+  {
+   "q": "In a patient with suspected arrhythmogenic right ventricular cardiomyopathy, which finding is most useful for diagnosis?",
+   "o": [
+    "Elevated troponin levels",
+    "Epsilon wave on ECG",
+    "Severe mitral regurgitation",
+    "Left atrial enlargement",
+    "Pericardial effusion"
+   ],
+   "a": 1,
+   "e": "Epsilon wave is a late ECG sign of ARVC representing delayed depolarization; other options are non-specific or seen in other cardiomyopathies."
+  },
+  {
+   "q": "A 60-year-old man on long-term alcohol presents with heart failure. Which statement regarding management in this setting is correct?",
+   "o": [
+    "Complete alcohol abstinence may improve ventricular function",
+    "Beta-blockers are contraindicated indefinitely",
+    "Diuretics should be avoided in alcohol-related cardiomyopathy",
+    "ACE inhibitors worsen outcomes in this group",
+    "Device therapy is first-line regardless of EF"
+   ],
+   "a": 0,
+   "e": "Abstinence can lead to partial or complete recovery of function; other options incorrectly restrict proven therapies or overstate risks."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four common causes of dilated cardiomyopathy in low-resource settings.",
+   "marks": 5,
+   "answer": "Ischaemic heart disease, hypertension, HIV-associated cardiomyopathy, and alcoholic cardiomyopathy. Anaemia and thyroid disease may contribute or mimic features."
+  },
+  {
+   "q": "What bedside sign suggests significant pericardial effusion in a patient with cardiomyopathy?",
+   "marks": 5,
+   "answer": "Paradoxical pulse (pulsus paradoxus) where systolic blood pressure drops more than 10 mmHg during inspiration."
+  },
+  {
+   "q": "Describe the ECG finding that differentiates tachycardia-induced cardiomyopathy from other causes of dilated cardiomyopathy.",
+   "marks": 5,
+   "answer": "New-onset atrial fibrillation or atrial flutter with rapid ventricular response in a patient without structural heart disease prior to the tachycardia."
+  },
+  {
+   "q": "What is the key echocardiographic feature distinguishing constrictive pericarditis from restrictive cardiomyopathy?",
+   "marks": 5,
+   "answer": "Respiratory variation in mitral inflow velocities:ersus >25% change in early diastolic velocity (e-wave) with respiration in constrictive pericarditis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology, clinical features, and management of dilated cardiomyopathy in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Definition and Epidemiology** (5 marks) Cardiomyopathy is a disease of the heart muscle impairing pumping ability. In low-resource settings, the commonest forms are dilated cardiomyopathy (DCM) from ischaemic heart disease, hypertension, HIV, and alcohol, plus anaemia and thyroid disease as contributors. **Mechanism** (5 marks) The myocardium stretches and thins, chambers dilate, systolic function falls, and the heart fails to maintain output. Compensatory tachycardia and ventricular remodelling worsen failure. **Clinical Features** (5 marks) Patients present with exertional dyspnoea, orthopnoea, peripheral oedema, and fatigue. Signs include elevated JVP, basal crepitations, and hepatomegaly. Tachycardia is common. **Investigations** (5 marks) ECG may show non-specific ST changes or arrhythmias. Chest X-ray shows cardiomegaly anderfulungs. Echocardiography confirms dilation, reduced ejection fraction (<40%), and wall motion abnormalities. Bloods: BNP, troponin, HIV test, thyroid function, and anaemia workup. **Management** (5 marks) Treat the cause: address anaemia, optimise thyroid, stop alcohol, manage HIV. Standard heart failure drugs: ACE-inhibitor (or ARB), beta-blocker, mineralocorticoid antagonist, and diuretics for symptoms. Device therapy if available. **Complications** (5 marks) Progressive heart failure, arrhythmias (atrial fibrillation, ventricular tachycardia), thromboembolism, and sudden cardiac death. Liver congestion and renal impairment may develop in advanced disease."
+  }
  ],
  "related": [
-  "Heart failure",
+  "Dilated cardiomyopathy",
+  "Hypertrophic cardiomyopathy",
+  "Restrictive cardiomyopathy",
   "Arrhythmogenic right ventricular cardiomyopathy",
-  "Hypertrophic obstructive cardiomyopathy",
-  "Pericardial disease",
+  "Peripartum cardiomyopathy",
   "Ischaemic heart disease",
-  "Valvular heart disease"
+  "Hypertension",
+  "Rheumatic heart disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Key history questions: onset and progression of dyspnoea (exertional, orthopnoea, PND), peripheral oedema, palpitations, syncope, chest pain (and its character), fatigue, recent viral illness, alcohol intake, family history of heart disease, drug history (including chemotherapy, illicit drugs), relevant past medical history (e.g., hypertension, diabetes, HIV, sickle cell diseas",
-     "Examination: General inspection: cachexia, cyanosis, distress, jugular venous pressure (JVP).",
-     "JVP: Assess for elevated JVP (e.g., hepatojugular reflux) indicating raised right atrial pressure.",
-     "Palpation: Apex beat (displaced and diffuse in dilated cardiomyopathy), thrills.",
-     "Auscultation: S3 gallop (volume overload, common in dilated cardiomyopathy), S4 gallop (stiff ventricle, common in hypertrophic cardiomyopathy), murmurs (regurgitant valves, e.g., mitral regurgitation due to annular dilation).",
-     "Abdomen: Ascites (shifting dullness, flank dullness), hepatomegaly (pulsatile in tricuspid regurgitation).",
-     "Extremities: Peripheral oedema (pitting oedema), cool peripheries, capillary refill time.",
-     "What bedside tests cannot tell you: The specific type of cardiomyopathy, ejection fraction, presence and severity of myocardial fibrosis, precise valve function, or the underlying cause."
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Electrocardiogram (ECG)",
-      "b": "Screens for arrhythmias (e.g., atrial fibrillation, ventricular tachycardia), conduction abnormalities (e.g., bundle branch blocks), and evidence of chamber enlargement or myocardial damage (e.g., Q waves, ST-T changes). In dilated cardiomyopathy, non-specific ST-T wave abnormalities and low voltage QRS complexes are c"
-     },
-     {
-      "a": "Echocardiogram (Transthoracic)",
-      "b": "The cornerstone investigation. Assesses left ventricular (LV) size and systolic function (ejection fraction - EF), LV wall thickness, diastolic function, right ventricular size and function, valvular function, and chamber pressures. Dilated cardiomyopathy shows LV dilation and reduced EF (typically <40%). Hypertrophic "
-     },
-     {
-      "a": "Cardiac MRI",
-      "b": "Provides detailed anatomical and functional assessment, superior to echo for quantifying volumes and EF, and assessing myocardial tissue characterization (e.g., fibrosis, oedema, fat infiltration). Late gadolinium enhancement (LGE) patterns can help differentiate causes (e.g., non-ischaemic fibrosis in ARVC, HCM, or my"
-     },
-     {
-      "a": "Blood tests",
-      "b": "General screen: FBC (anaemia), U&Es (renal function, electrolytes), LFTs (liver congestion), TSH (thyroid disease), BNP/NT-proBNP (heart failure severity and prognosis). Specific tests: Troponin (myocardial injury), CK (muscle damage), iron studies (haemochromatosis), viral serology (e.g., Coxsackie, EBV, CMV, HIV), au"
-     },
-     {
-      "a": "Coronary angiography",
-      "b": "Performed to exclude significant coronary artery disease as a cause of LV dysfunction, especially in patients with risk factors for ischaemic heart disease or atypical chest pain. Not routinely done for all cardiomyopathies."
-     },
-     {
-      "a": "Endomyocardial biopsy",
-      "b": "Rarely indicated, reserved for specific situations like suspected active myocarditis, infiltrative diseases (e.g., amyloidosis, sarcoidosis), or to confirm diagnosis when other investigations are inconclusive. Histopathology can reveal inflammatory infiltrates, fibrosis, or specific cellular abnormalities."
-     },
-     {
-      "a": "Genetic testing",
-      "b": "Considered for suspected inherited cardiomyopathies (e.g., HCM, ARVC, some forms of DCM) to identify specific gene mutations, aid family screening, and inform prognosis and management. Particularly useful if a clear family history or characteristic phenotype is present."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Diagnosis requires evidence of structural and/or functional abnormality of the myocardium not attributable to other cardiac or pulmonary diseases. This typically involves: ventricular dilation or hypertrophy, impaired systolic or diastolic function, and exclusion of ischaemic heart disease and significant valvular disease.",
-     "Echocardiographic criteria are key: Dilated cardiomyopathy (DCM) defined by LV dilation and systolic dysfunction (reduced EF). Hypertrophic cardiomyopathy (HCM) defined by unexplained LV hypertrophy (wall thickness >15mm in at least one segment in adults, or >13mm in first-degree relatives of affected individuals).",
-     "Restrictive cardiomyopathy (RCM) characterized by impaired ventricular filling with normal or near-normal LV size and systolic function, and often bi-atrial enlargement.",
-     "Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC) characterized by fibrofatty replacement of the right ventricular myocardium, leading to RV dilation, dysfunction, and arrhythmias.",
-     "Severity is often graded using NYHA functional class (I-IV) based on symptoms and physical limitations, and by left ventricular ejection fraction (LVEF).",
-     "Mild: NYHA I-II, LVEF ≥ 45%. Moderate: NYHA III, LVEF 30-44%. Severe: NYHA IV, LVEF < 30% or rapid decline (>10% in 6 months).",
-     "Specific diagnostic criteria for ARVC include major and minor clinical criteria based on ECG, Holter, signal-averaged ECG, RV angiography/echo, and endomyocardial biopsy, with a composite score determining definite, borderline, or possible ARVC.",
-     "For HCM, genetic testing can confirm diagnosis in the absence of clear hypertrophy, especially in at-risk relatives."
-    ]
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Ischaemic Heart Disease",
-      "b": "Points to it: History of angina, risk factors (diabetes, hypertension, smoking, hyperlipidaemia), ECG changes (Q waves, ST depression/elevation), regional wall motion abnormalities on echo. How to separate: Coronary angiography is definitive. Stress testing can also help. Ischaemic cardiomyopathy typically shows region"
-     },
-     {
-      "a": "Valvular Heart Disease (e.g., severe aortic stenosis or regurgitation, mitral regurgitation)",
-      "b": "Points to it: Murmurs on auscultation, LV dilation and dysfunction on echo. How to separate: Echocardiography is crucial for assessing valve morphology and function. Severe valve disease can cause secondary LV dysfunction that mimics dilated cardiomyopathy. Treatment of the valve lesion may improve LV function."
-     },
-     {
-      "a": "Hypertensive Heart Disease",
-      "b": "Points to it: Long-standing, poorly controlled hypertension, LV hypertrophy on echo, diastolic dysfunction. How to separate: History of hypertension, absence of other causes of hypertrophy. Hypertensive heart disease typically presents with concentric LV hypertrophy and diastolic dysfunction, whereas DCM is primarily c"
-     },
-     {
-      "a": "Peripartum Cardiomyopathy",
-      "b": "Points to it: New onset heart failure in the last month of pregnancy or within five months of delivery, with no other identifiable cause. How to separate: Temporal relationship to pregnancy. Echo findings are similar to other forms of dilated cardiomyopathy. Recovery is possible, especially with subsequent pregnancies."
-     },
-     {
-      "a": "Tachycardia-Induced Cardiomyopathy",
-      "b": "Points to it: Persistent supraventricular or ventricular tachycardia, LV dilation and reduced EF on echo. How to separate: Documented sustained tachycardia. Reversal of LV dysfunction after effective rate or rhythm control of the tachycardia. Echocardiogram before and during treatment of the arrhythmia."
-     },
-     {
-      "a": "Thyrotoxic Cardiomyopathy",
-      "b": "Points to it: Symptoms of hyperthyroidism (palpitations, tremor, weight loss), sinus tachycardia or atrial fibrillation, sometimes LV dysfunction. How to separate: Thyroid function tests (TSH, FT4). Improvement of cardiac function after treatment of hyperthyroidism."
-     },
-     {
-      "a": "Alcoholic Cardiomyopathy",
-      "b": "Points to it: History of heavy, prolonged alcohol intake, LV dilation and systolic dysfunction. How to separate: Detailed alcohol history. Cessation of alcohol can lead to improvement in LV function. Other causes of cardiomyopathy must be excluded."
-     },
-     {
-      "a": "Amyloidosis",
-      "b": "Points to it: Restrictive physiology on echo (thickened walls, impaired diastolic filling, bi-atrial enlargement), often with a 'speckled' appearance of the myocardium. May have other systemic features (e.g., nephrotic syndrome, peripheral neuropathy, carpal tunnel syndrome). How to separate: Echocardiogram findings, p"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Management of cardiomyopathy focuses on addressing the underlying cause, if identifiable, and mitigating symptoms of heart failure, preventing disease progression, and reducing mortality. This involves a structured approach from initial stabilization to long-term maintenance and escalation.",
-    "b": [
-     "Initial stabilization: For acute decompensated heart failure, manage fluid overload with loop diuretics (e.g., furosemide) to reduce pulmonary and systemic congestion. Administer oxygen if hypoxic. Consider vasodilators (e.g., nitrates) for symptomatic relief of dyspnoea and to reduce cardiac preload and afterload.",
-     "Address reversible causes: Identify and treat specific underlying causes such as uncontrolled hypertension, thyroid dysfunction, severe anaemia, thiamine deficiency, alcohol abuse, or tachyarrhythmias. For example, discontinue alcohol for alcoholic cardiomyopathy, or initiate anti-thyroid medication for hyperthyroidism.",
-     "Guideline-directed medical therapy (GDMT) for heart failure with reduced ejection fraction (HFrEF): Initiate a combination of medications including an Angiotensin-Converting Enzyme (ACE) inhibitor or Angiotensin Receptor Blocker (ARB), a beta-blocker (e.g., carvedilol, metoprolol succinate, bisoprolol), and a Mineralocorticoid Receptor Antagonist (MRA, e.g., spironolactone, epl",
-     "Second-line GDMT: If symptoms persist despite optimal titration of ACEi/ARB, beta-blocker, and MRA, consider adding an Angiotensin Receptor-Neprilysin Inhibitor (ARNI, e.g., sacubitril/valsartan) in place of the ACEi/ARB, or a Sodium-Glucose Co-transporter 2 (SGLT2) inhibitor (e.g., dapagliflozin, empagliflozin). Hydralazine and isosorbide dinitrate may be added for African pat",
-     "Arrhythmia management: Treat symptomatic or life-threatening arrhythmias. Beta-blockers are often first-line. For persistent atrial fibrillation, consider rate control (e.g., beta-blockers, digoxin) or rhythm control (e.g., amiodarone, cardioversion). For ventricular arrhythmias, an implantable cardioverter-defibrillator (ICD) may be indicated for primary or secondary preventio",
-     "Monitoring: Regularly assess symptoms, fluid status, blood pressure, heart rate, and renal function (creatinine, electrolytes). Monitor LVEF periodically with echocardiography to assess disease progression and response to therapy. Adjust medication doses based on clinical response and tolerability.",
-     "When to escalate or refer: Refer patients with refractory symptoms, progressive decline in LVEF despite optimal GDMT, recurrent arrhythmias, or those who meet criteria for advanced therapies (e.g., cardiac resynchronization therapy (CRT), ICD, mechanical circulatory support, heart transplantation) to a specialist cardiology centre."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Pharmacological management of cardiomyopathy involves several drug classes, each with specific adverse effects and interactions that require careful monitoring and management.",
-    "b": [
-     "ACE inhibitors/ARBs: Can cause hypotension, hyperkalemia, and renal dysfunction. Monitor blood pressure, potassium, and creatinine regularly. If angioedema occurs, discontinue immediately and do not re-challenge with any ACEi.",
-     "Beta-blockers: May cause bradycardia, hypotension, fatigue, and worsening heart failure symptoms initially. Start at low doses and titrate slowly. Avoid in acute decompensated heart failure until stabilized. Monitor heart rate and blood pressure.",
-     "Mineralocorticoid Receptor Antagonists (MRAs): Risk of hyperkalemia and renal dysfunction. Spironolactone can cause gynecomastia. Monitor potassium and creatinine, especially when combined with ACEi/ARBs.",
-     "Loop Diuretics: Can lead to hypokalemia, hyponatremia, dehydration, and renal dysfunction. Monitor electrolytes and renal function. Adjust dose based on fluid status and weight changes.",
-     "ARNIs (Sacubitril/Valsartan): Similar to ACEi/ARBs, can cause hypotension, hyperkalemia, and renal dysfunction. There is a higher risk of angioedema if used within 36 hours of an ACE inhibitor; ensure a washout period.",
-     "SGLT2 Inhibitors: Generally well-tolerated but can cause genitourinary infections, hypotension, and rarely diabetic ketoacidosis (in diabetic patients). Monitor for symptoms of infection and hydration status.",
-     "Digoxin: Risk of toxicity (nausea, vomiting, visual disturbances, arrhythmias), especially with hypokalemia or renal impairment. Monitor digoxin levels and electrolytes. Avoid in patients with significant bradycardia or certain conduction blocks."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Cardiomyopathy can lead to various severe complications requiring prompt recognition and escalation of care to prevent adverse outcomes.",
-    "b": [
-     "Acute Decompensated Heart Failure: Characterized by rapid worsening of dyspnoea, orthopnoea, and peripheral oedema. Escalate to intravenous diuretics, oxygen, and potentially vasodilators. Requires hospital admission for stabilization.",
-     "Life-threatening Arrhythmias: Ventricular tachycardia (VT) or ventricular fibrillation (VF) can cause syncope, cardiac arrest, or sudden cardiac death. Requires immediate defibrillation or cardioversion. Long-term management may involve antiarrhythmic drugs or ICD implantation.",
-     "Cardiogenic Shock: Severe hypotension, signs of end-organ hypoperfusion (e.g., altered mental status, oliguria, cool extremities) due to profound cardiac dysfunction. Requires immediate intensive care, inotropes, and potentially mechanical circulatory support.",
-     "Thromboembolic Events: Due to stasis of blood in dilated cardiac chambers, particularly the left ventricle or left atrium (in atrial fibrillation). Can lead to stroke, pulmonary embolism, or systemic emboli. Consider anticoagulation, especially in patients with atrial fibrillation or documented intracardiac thrombus.",
-     "Progressive Renal Dysfunction: Worsening heart failure can lead to cardiorenal syndrome. Monitor renal function closely. Adjust doses of renally excreted medications. May require ultrafiltration in severe cases.",
-     "Pulmonary Hypertension: Chronic left-sided heart failure can lead to reactive pulmonary hypertension. Monitor for signs of right heart failure. Management focuses on optimizing left ventricular function.",
-     "Sudden Cardiac Death: A significant risk in cardiomyopathy, often due to ventricular arrhythmias. Escalation involves considering ICD implantation for primary or secondary prevention based on LVEF and clinical risk factors."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Various co-existing conditions and external factors can significantly alter the presentation, diagnosis, and management of cardiomyopathy, particularly in low-resource settings.",
-    "b": [
-     "HIV: HIV infection itself can cause cardiomyopathy (HIV-associated cardiomyopathy) or exacerbate pre-existing heart disease. Antiretroviral therapy (ART) can also have cardiotoxic effects (e.g., some NRTIs). Close monitoring of cardiac function and careful selection of ART are crucial.",
-     "Tuberculosis (TB): TB pericarditis can lead to constrictive pericarditis, mimicking restrictive cardiomyopathy. TB can also cause myocarditis. Differentiating these requires careful imaging and sometimes biopsy. Anti-TB treatment is essential, but some drugs can be cardiotoxic.",
-     "Malnutrition: Severe malnutrition, particularly thiamine deficiency (beriberi heart disease), can cause dilated cardiomyopathy. This is reversible with thiamine supplementation. Protein-energy malnutrition can also weaken the myocardium and worsen outcomes.",
-     "Pregnancy: Cardiomyopathy can develop during or after pregnancy (peripartum cardiomyopathy). Management requires careful consideration of fetal safety for medications. Fluid overload and arrhythmias are common. Close monitoring and multidisciplinary care are essential.",
-     "Diabetes: Diabetic cardiomyopathy is a distinct entity, often coexisting with ischemic heart disease. Diabetes also increases the risk of heart failure and complicates its management due to renal impairment and increased cardiovascular risk. SGLT2 inhibitors are beneficial in this group.",
-     "Drugs and Herbal Remedies: Many traditional and herbal remedies, as well as prescribed medications (e.g., some chemotherapy agents like anthracyclines, tricyclic antidepressants), can be cardiotoxic. A detailed medication history is vital. Illicit drugs like cocaine can cause acute cardiomyopathy.",
-     "Alcohol: Chronic heavy alcohol intake is a common cause of dilated cardiomyopathy (alcoholic cardiomyopathy), which can be reversible with abstinence. Continued alcohol use worsens prognosis and complicates management.",
-     "Kidney or Liver Failure: These conditions complicate fluid balance, electrolyte management, and drug metabolism. Many heart failure medications require dose adjustment in renal or hepatic impairment. Cardiorenal and hepatorenal syndromes can develop, making management challenging.",
-     "Age Extremes: In children, congenital heart disease or genetic syndromes are more common causes of cardiomyopathy. Management requires specialized pediatric cardiology expertise. In the elderly, comorbidities, polypharmacy, and frailty influence treatment decisions and prognosis."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Cardiomyopathy presents unique challenges and considerations in specific patient populations, necessitating tailored diagnostic and management approaches.",
-    "b": [
-     "Children: Cardiomyopathy in children is often genetic, metabolic, or secondary to congenital heart disease or viral myocarditis. Diagnosis can be challenging due to non-specific symptoms. Management requires specialized pediatric cardiology input, focusing on growth, development, and age-appropriate therapies. Genetic counseling is important.",
-     "Pregnancy: Peripartum cardiomyopathy (PPCM) is a diagnosis of exclusion. Management involves careful fluid balance, avoiding ACE inhibitors/ARBs (teratogenic), and considering bromocriptine in some cases for PPCM. Close monitoring for arrhythmias and thromboembolism is crucial. Future pregnancies carry a risk of recurrence.",
-     "The Elderly: Older patients often have multiple comorbidities, polypharmacy, and altered pharmacokinetics. Start heart failure medications at lower doses and titrate slowly. Prioritize symptom relief and quality of life. Assess for frailty and cognitive impairment, which can impact adherence and prognosis.",
-     "People with HIV: HIV-associated cardiomyopathy can be due to the virus itself, opportunistic infections, or antiretroviral therapy. Regular cardiac screening is important. Optimize ART while considering potential cardiotoxic effects. Co-management with infectious disease specialists is essential.",
-     "Low-resource settings: Diagnosis is often delayed due to limited access to echocardiography and advanced investigations. Focus on clinical diagnosis, basic investigations (ECG, chest X-ray), and affordable, essential medications (diuretics, ACE inhibitors, beta-blockers). Address reversible causes like malnutrition (thiamine deficiency) and infections (TB, Chagas disease). Comm"
-    ]
-   }
-  ],
-  "facts": [
-   "Dilated cardiomyopathy: LV end-diastolic diameter > 2.7 cm/m² (men) or > 2.5 cm/m² (women).",
-   "Hypertrophic cardiomyopathy: Max wall thickness > 15 mm in adults, or > 13 mm in first-degree relatives of affected individuals.",
-   "Restrictive cardiomyopathy: Diastolic dysfunction with normal or near-normal LV size and systolic function, often with bi-atrial enlargement.",
-   "Ejection fraction < 40% for reduced ejection fraction (HFrEF) cardiomyopathy.",
-   "Ejection fraction 40-49% for mildly reduced ejection fraction (HFmrEF) cardiomyopathy.",
-   "Ejection fraction >= 50% for preserved ejection fraction (HFpEF) cardiomyopathy.",
-   "Tachycardia-induced cardiomyopathy: Heart rate > 100 bpm for > 3 months, reversible with rate control.",
-   "Anthracyclines (doxorubicin, daunorubicin) are cardiotoxic chemotherapy agents.",
-   "Chagas disease (Trypanosoma cruzi) is a cause of South American trypanosomiasis-related cardiomyopathy.",
-   "Thyroid disease: Hyperthyroidism can cause high-output heart failure; hypothyroidism can cause diastolic dysfunction.",
-   "Sarcomere addition in eccentric hypertrophy occurs in series, lengthening the myofibrils."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "How would you differentiate dilated cardiomyopathy (DCM) from hypertrophic cardiomyopathy (HCM) on echocardiography?",
-    "a": "DCM shows LV dilation and reduced ejection fraction with normal or thinned walls. HCM shows LV hypertrophy (thickened walls, typically >15mm) with a normal or small LV cavity and often preserved ejection fraction.",
-    "hot": true
-   },
-   {
-    "q": "List three reversible causes of cardiomyopathy and their specific management.",
-    "a": "1. Tachycardia-induced: Rate control (beta-blockers, calcium channel blockers, digoxin, AV nodal ablation) or rhythm control. 2. Alcohol: Complete abstinence from alcohol. 3. Chemotherapy-induced (e.g., anthracyclines): Stop offending agent if possible; consider cardioprotective agents like dexrazoxane.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Describe the NYHA classification and its relevance to treatment decisions.",
-    "a": "NYHA I: No symptoms with ordinary activity. NYHA II: Symptoms with moderate exertion. NYHA III: Symptoms with minimal exertion. NYHA IV: Symptoms at rest. It guides symptom management and risk stratification, influencing decisions on device therapy (ICD/CRT) and transplant referral.",
-    "past": true
-   },
-   {
-    "q": "What is the vector responsible for transmitting Trypanosoma cruzi, and what is its feeding habit?",
-    "a": "The vector is the triatomine bug, commonly known as the 'kissing bug'. It feeds on blood, typically around the face (hence 'kissing bug'), and defecates near the bite site, allowing the parasite to enter the host.",
-    "past": true
-   },
-   {
-    "q": "Which chemotherapy agents are specifically noted to require an echo before and during treatment due to their association with drug-induced cardiomyopathy?",
-    "a": "Anthracyclines, such as doxorubicin and daunorubicin, are well-known for their cardiotoxicity. Trastuzumab (Herceptin) is another agent that can cause cardiac dysfunction.",
-    "past": true
-   },
-   {
-    "q": "A 54-year-old man with new-onset heart failure and severely reduced ejection fraction is diagnosed with idiopathic dilated cardiomyopathy. Which demographic or baseline patient factor is known to confer a higher overall risk?",
-    "a": "Male sex and African ancestry are associated with a higher risk and prevalence of dilated cardiomyopathy.",
-    "past": true
-   },
-   {
-    "q": "A patient presents with a chronic history of heavy substance intake leading to dilated cardiomyopathy. Which specific toxin is most commonly implicated?",
-    "a": "Chronic excessive alcohol consumption is the most common toxin implicated in alcoholic cardiomyopathy.",
-    "past": true
-   },
-   {
-    "q": "Which protozoal infection is identified as a secondary infectious cause of inflammatory myocarditis leading to dilated cardiomyopathy?",
-    "a": "Chagas disease, caused by the protozoan Trypanosoma cruzi, is a significant cause of inflammatory myocarditis leading to dilated cardiomyopathy, particularly in endemic regions of South America.",
-    "past": true
-   },
-   {
-    "q": "During the compensatory remodeling phase of dilated cardiomyopathy, how are sarcomeres added to cause eccentric hypertrophy?",
-    "a": "Sarcomeres are added in series, meaning they are placed end-to-end. This lengthening of the sarcomeres leads to the characteristic dilation and increased chamber dimensions seen in eccentric hypertrophy.",
-    "past": true
-   },
-   {
-    "q": "A patient with dilated cardiomyopathy is evaluated for physical signs of volume overload and heart failure. Which specific cardiac auscultation finding is typically expected?",
-    "a": "An S3 gallop (a low-pitched sound heard after the normal S2) is commonly heard, indicating rapid ventricular filling into a non-compliant or volume-overloaded ventricle.",
-    "past": true
-   },
-   {
-    "q": "An ECG is performed on a patient suspected of having dilated cardiomyopathy. Which baseline electrical abnormality or rhythm is characteristically found?",
-    "a": "Left bundle branch block (LBBB) is common, often with a QRS duration >120ms. Atrial fibrillation is also frequently seen due to atrial enlargement and electrical instability.",
-    "past": true
-   },
-   {
-    "q": "Discuss the primary and secondary causes of dilated cardiomyopathy.",
-    "a": "Primary (idiopathic) DCM is a diagnosis of exclusion. Secondary causes include genetic/familial forms, toxins (alcohol, chemotherapy), infections (viral, Chagas, HIV, TB), metabolic disorders (thyroid, thiamine deficiency), autoimmune diseases, and peripartum cardiomyopathy.",
-    "past": true
-   },
-   {
-    "q": "List and explain the neuro-hormonal compensatory mechanisms in dilated cardiomyopathy.",
-    "a": "Initially, the sympathetic nervous system is activated (increased heart rate, contractility, vasoconstriction) and the Renin-Angiotensin-Aldosterone System (RAAS) is stimulated (sodium/water retention, vasoconstriction). These aim to maintain cardiac output but become detrimental long-term, causing remodeling and worsening failure.",
-    "past": true
-   },
-   {
-    "q": "Outline the clinical features and investigations used to diagnose dilated cardiomyopathy.",
-    "a": "Features: Dyspnoea, fatigue, oedema, orthopnoea, palpitations. Investigations: ECG (LBBB, AF), Chest X-ray (cardiomegaly, pulmonary oedema), Echocardiogram (LV dilation, reduced EF, wall motion abnormalities), Cardiac MRI (tissue characterization), blood tests (BNP, troponin, thyroid, iron studies, HIV).",
-    "past": true
-   },
-   {
-    "q": "Discuss the management options for dilated cardiomyopathy, including pharmacological and surgical interventions.",
-    "a": "Pharmacological: Guideline-directed medical therapy (GDMT) for HFrEF (ACEi/ARB/ARNI, beta-blockers, MRA, SGLT2i). Treat reversible causes. Manage arrhythmias and congestion. Surgical/Device: ICD for primary prevention of sudden cardiac death if EF <35%, CRT for dyssynchrony, LVAD, heart transplant.",
-    "past": true
-   },
-   {
-    "q": "What is the key bedside finding suggesting significant fluid overload in a patient with cardiomyopathy?",
-    "a": "Bilateral pitting peripheral oedema, particularly in the lower extremities, and jugular venous distension (JVD) are key signs of fluid overload.",
-    "hot": true
-   },
-   {
-    "q": "How would you assess for ascites in a patient with suspected right-sided heart failure due to cardiomyopathy?",
-    "a": "Inspection for abdominal distension, auscultation for bowel sounds, percussion for flank dullness (shifting dullness with patient position change), and palpation for fluid thrill."
-   },
-   {
-    "q": "What is the role of BNP or NT-proBNP in the workup of suspected cardiomyopathy?",
-    "a": "Elevated levels strongly support a diagnosis of heart failure and can help differentiate cardiac from pulmonary causes of dyspnoea. High levels correlate with severity and prognosis."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45-year-old woman presents with progressive dyspnoea and fatigue. Echocardiography shows a severely dilated left ventricle with an ejection fraction of 25%. Her history is significant for heavy alcohol intake for 10 years. Which is the most appropriate initial management step?",
-    "o": [
-     "Advise complete and permanent abstinence from alcohol",
-     "Initiate guideline-directed medical therapy for heart failure",
-     "Refer for urgent cardiac MRI",
-     "Schedule for ICD implantation"
-    ],
-    "a": 0,
-    "e": "Addressing the reversible cause (alcohol) is paramount before or alongside standard heart failure therapy."
-   },
-   {
-    "q": "Which of the following is NOT a typical feature of hypertrophic cardiomyopathy on echocardiography?",
-    "o": [
-     "Asymmetric septal hypertrophy",
-     "Left ventricular hypertrophy",
-     "Dilated left ventricular cavity",
-     "Preserved or hyperdynamic ejection fraction"
-    ],
-    "a": 2,
-    "e": "Dilated left ventricle is characteristic of dilated cardiomyopathy, not hypertrophic cardiomyopathy."
-   },
-   {
-    "q": "A patient with known dilated cardiomyopathy and an LVEF of 30% experiences recurrent episodes of ventricular tachycardia. What is the primary indication for an implantable cardioverter-defibrillator (ICD) in this scenario?",
-    "o": [
-     "Symptomatic bradycardia",
-     "Cardiac resynchronization therapy",
-     "Management of atrial fibrillation",
-     "Prevention of sudden cardiac death"
-    ],
-    "a": 3,
-    "e": "An LVEF < 35% in symptomatic heart failure patients is a strong indication for ICD implantation for primary prevention of sudden cardiac death."
-   },
-   {
-    "q": "Which of the following investigations is most crucial for diagnosing and assessing the severity of cardiomyopathy?",
-    "o": [
-     "Echocardiogram",
-     "Chest X-ray",
-     "Electrocardiogram (ECG)",
-     "Complete blood count (CBC)"
-    ],
-    "a": 0,
-    "e": "Echocardiography provides direct visualization of cardiac structure, function, and wall thickness, essential for diagnosing and staging cardiomyopathy."
-   },
-   {
-    "q": "A young patient presents with heart failure symptoms and is found to have biventricular dilation and reduced ejection fraction. A family history of sudden cardiac death is noted. Which of the following is a likely diagnosis?",
-    "o": [
-     "Restrictive cardiomyopathy",
-     "Dilated cardiomyopathy (genetic/familial)",
-     "Hypertrophic cardiomyopathy",
-     "Arrhythmogenic right ventricular cardiomyopathy (ARVC)"
-    ],
-    "a": 1,
-    "e": "Genetic forms of dilated cardiomyopathy can present in young individuals with biventricular dysfunction and a family history."
-   },
-   {
-    "q": "In a low-resource setting where advanced echocardiography is unavailable, what bedside assessment is most critical for evaluating fluid overload in a patient with suspected cardiomyopathy?",
-    "o": [
-     "Measuring serum electrolytes",
-     "Performing a 12-lead ECG",
-     "Assessing for jugular venous distension (JVD) and peripheral oedema",
-     "Checking capillary refill time"
-    ],
-    "a": 2,
-    "e": "JVD and peripheral oedema are direct clinical signs of fluid overload and right-sided heart failure, assessable at the bedside."
-   },
-   {
-    "q": "Which of the following is a characteristic ECG finding in dilated cardiomyopathy?",
-    "o": [
-     "ST elevation",
-     "Complete heart block",
-     "Sinus bradycardia",
-     "Left bundle branch block (LBBB)"
-    ],
-    "a": 3,
-    "e": "Left bundle branch block (LBBB) is a common finding in dilated cardiomyopathy, often associated with increased QRS duration."
-   },
-   {
-    "q": "A patient with HIV is diagnosed with dilated cardiomyopathy. Which opportunistic infection is a known cause of myocarditis leading to this condition?",
-    "o": [
-     "Pneumocystis jirovecii pneumonia (PJP)",
-     "Cytomegalovirus (CMV) or Tuberculosis (TB)",
-     "Toxoplasmosis",
-     "Cryptococcosis"
-    ],
-    "a": 1,
-    "e": "CMV and TB can cause inflammatory myocarditis in immunocompromised individuals, leading to dilated cardiomyopathy."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 60-year-old man presents with increasing shortness of breath on exertion over 3 months, orthopnoea, and bilateral ankle swelling. He has a 20-year history of heavy alcohol consumption (approx. 100g/day). On examination, he has elevated JVP, bibasal crackles, and pitting oedema to his knees. An ECG shows sinus rhythm with a QRS duration of 140ms.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis and the key reversible factor?",
-      "a": "Alcoholic dilated cardiomyopathy. The key reversible factor is heavy alcohol consumption."
-     },
-     {
-      "q": "What bedside test would you perform to assess for ascites?",
-      "a": "Percussion for shifting dullness: percuss the abdomen with the patient supine, noting dullness in the flanks. Then, turn the patient to the lateral decubitus position and percuss again. If dullness shifts to the dependent flank and resonance appears in the upper flank, it indicates free fluid (ascites)."
-     },
-     {
-      "q": "Besides stopping alcohol, what are the main classes of drugs you would initiate for his heart failure?",
-      "a": "Guideline-directed medical therapy (GDMT) for HFrEF, including an ACE inhibitor (or ARB/ARNI), a beta-blocker, a mineralocorticoid receptor antagonist (MRA), and potentially an SGLT2 inhibitor."
-     }
-    ]
-   },
-   {
-    "v": "A 30-year-old woman from rural Bolivia presents with a 1-year history of progressive dyspnoea, palpitations, and abdominal swelling. She reports a childhood illness with fever and swelling around her eyes. Examination reveals tachycardia, a distended abdomen with shifting dullness, and pitting oedema. An echocardiogram shows a severely dilated left ventricle with thin walls and an ejection fraction of 20%.",
-    "qs": [
-     {
-      "q": "What is the most likely cause of her cardiomyopathy, given her history and origin?",
-      "a": "Chagas disease, caused by Trypanosoma cruzi infection, endemic in parts of South America. Her childhood illness and current presentation are highly suggestive."
-     },
-     {
-      "q": "What specific cardiac complication is she at high risk for, and what investigation would help detect it?",
-      "a": "She is at high risk for life-threatening arrhythmias (ventricular tachycardia, fibrillation) and sudden cardiac death due to the chronic inflammatory and fibrotic changes in the myocardium. An ECG may show conduction abnormalities, but Holter monitoring or an electrophysiology study might be considered."
-     },
-     {
-      "q": "If an echocardiogram was unavailable, what bedside findings would strongly suggest biventricular failure?",
-      "a": "Elevated jugular venous pressure (JVP), bibasal crackles on lung auscultation (pulmonary oedema), peripheral pitting oedema, and ascites (indicating right-sided heart failure)."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing dilated cardiomyopathy (DCM) with hypertrophic cardiomyopathy (HCM) on echo findings (dilation/thinning vs. hypertrophy/normal cavity).",
-   "Forgetting to ask about or address reversible causes like alcohol, drugs, or tachycardia before focusing solely on standard heart failure medications.",
-   "Not differentiating between HFrEF, HFmrEF, and HFpEF when discussing management, as treatment strategies differ significantly.",
-   "Overlooking the importance of ECG findings like LBBB or AF in the initial assessment of cardiomyopathy.",
-   "Failing to mention the role of ICDs for primary prevention of sudden cardiac death in patients with significantly reduced LVEF (<35%).",
-   "Not considering infectious causes of cardiomyopathy, especially in endemic areas (e.g., Chagas disease) or in immunocompromised patients (e.g., HIV-related myocarditis).",
-   "Inability to describe the mechanism of sarcomere addition in eccentric hypertrophy (series vs. parallel).",
-   "Not recognizing that chest pain is uncommon in isolated cardiomyopathy and usually suggests co-existing ischaemic heart disease."
-  ],
-  "exam": [
-   "How would you differentiate dilated cardiomyopathy (DCM) from hypertrophic cardiomyopathy (HCM) on echocardiography? — DCM shows LV dilation and reduced ejection fraction with normal or thinned walls. HCM shows LV hypertrophy (thickened walls, typically >15mm) with a normal or small LV cavity and often preserved ejection fraction.",
-   "List three reversible causes of cardiomyopathy and their specific management. — 1. Tachycardia-induced: Rate control (beta-blockers, calcium channel blockers, digoxin, AV nodal ablation) or rhythm control. 2. Alcohol: Complete abstinence from alcohol. 3. Chemotherapy-induced (e.g., anthracyclines): Stop offending agent if possible; consider cardioprotective agents like dexrazoxane.",
-   "Describe the NYHA classification and its relevance to treatment decisions. — NYHA I: No symptoms with ordinary activity. NYHA II: Symptoms with moderate exertion. NYHA III: Symptoms with minimal exertion. NYHA IV: Symptoms at rest. It guides symptom management and risk stratification, influencing decisions on device therapy (ICD/CRT) and transplant referral.",
-   "What is the vector responsible for transmitting Trypanosoma cruzi, and what is its feeding habit? — The vector is the triatomine bug, commonly known as the 'kissing bug'. It feeds on blood, typically around the face (hence 'kissing bug'), and defecates near the bite site, allowing the parasite to enter the host.",
-   "Which chemotherapy agents are specifically noted to require an echo before and during treatment due to their association with drug-induced cardiomyopathy? — Anthracyclines, such as doxorubicin and daunorubicin, are well-known for their cardiotoxicity. Trastuzumab (Herceptin) is another agent that can cause cardiac dysfunction.",
-   "A 54-year-old man with new-onset heart failure and severely reduced ejection fraction is diagnosed with idiopathic dilated cardiomyopathy. Which demographic or baseline patient factor is known to confer a higher overall risk? — Male sex and African ancestry are associated with a higher risk and prevalence of dilated cardiomyopathy.",
-   "A patient presents with a chronic history of heavy substance intake leading to dilated cardiomyopathy. Which specific toxin is most commonly implicated? — Chronic excessive alcohol consumption is the most common toxin implicated in alcoholic cardiomyopathy.",
-   "Which protozoal infection is identified as a secondary infectious cause of inflammatory myocarditis leading to dilated cardiomyopathy? — Chagas disease, caused by the protozoan Trypanosoma cruzi, is a significant cause of inflammatory myocarditis leading to dilated cardiomyopathy, particularly in endemic regions of South America.",
-   "During the compensatory remodeling phase of dilated cardiomyopathy, how are sarcomeres added to cause eccentric hypertrophy? — Sarcomeres are added in series, meaning they are placed end-to-end. This lengthening of the sarcomeres leads to the characteristic dilation and increased chamber dimensions seen in eccentric hypertrophy.",
-   "A patient with dilated cardiomyopathy is evaluated for physical signs of volume overload and heart failure. Which specific cardiac auscultation finding is typically expected? — An S3 gallop (a low-pitched sound heard after the normal S2) is commonly heard, indicating rapid ventricular filling into a non-compliant or volume-overloaded ventricle.",
-   "An ECG is performed on a patient suspected of having dilated cardiomyopathy. Which baseline electrical abnormality or rhythm is characteristically found? — Left bundle branch block (LBBB) is common, often with a QRS duration >120ms. Atrial fibrillation is also frequently seen due to atrial enlargement and electrical instability.",
-   "Discuss the primary and secondary causes of dilated cardiomyopathy. — Primary (idiopathic) DCM is a diagnosis of exclusion. Secondary causes include genetic/familial forms, toxins (alcohol, chemotherapy), infections (viral, Chagas, HIV, TB), metabolic disorders (thyroid, thiamine deficiency), autoimmune diseases, and peripartum cardiomyopathy.",
-   "List and explain the neuro-hormonal compensatory mechanisms in dilated cardiomyopathy. — Initially, the sympathetic nervous system is activated (increased heart rate, contractility, vasoconstriction) and the Renin-Angiotensin-Aldosterone System (RAAS) is stimulated (sodium/water retention, vasoconstriction). These aim to maintain cardiac output but become detrimental long-term, causing remodeling and worsening failure.",
-   "Outline the clinical features and investigations used to diagnose dilated cardiomyopathy. — Features: Dyspnoea, fatigue, oedema, orthopnoea, palpitations. Investigations: ECG (LBBB, AF), Chest X-ray (cardiomegaly, pulmonary oedema), Echocardiogram (LV dilation, reduced EF, wall motion abnormalities), Cardiac MRI (tissue characterization), blood tests (BNP, troponin, thyroid, iron studies, HIV)."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-11-07",
-  "checked": "2026-11-07"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

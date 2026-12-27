@@ -1,588 +1,504 @@
 {
  "medical": true,
- "title": "Basement Membrane Pathology",
+ "clinicalScope": "The glomerular basement membrane as a structure and disease target, relevant to students on renal and general medical wards in East African hospitals where glomerulonephritis and anti-GBM disease are encountered.",
+ "title": "Glomerular Basement Membrane",
  "subject": "Pathology",
- "summary": "The basement membrane (BM) is a thin extracellular sheet that supports epithelia and endothelium. Damage or thickening of BM underlies key lung and kidney diseases, altering gas exchange and filtration. Recognising BM involvement guides diagnosis and targeted therapy.",
+ "summary": "The basement membrane is a thin filter layer in the kidney that stops blood proteins from leaking into urine. In pathology, damage to this membrane — whether by the body's own antibodies or by immune complex deposition — causes glomerulonephritis, presenting with blood in the urine, proteinuria and rising creatinine.",
  "aka": [
-  "basal lamina"
+  "glomerular capillary wall",
+  "renal basement membrane"
+ ],
+ "glance": [
+  {
+   "a": "Structure",
+   "b": "Three-layer filter: fenestrated endothelium, GBM, podocyte foot processes with slit diaphragms."
+  },
+  {
+   "a": "Key layers",
+   "b": "GBM has lamina rara interna, lamina densa, lamina rara externa; type IV collagen is central."
+  },
+  {
+   "a": "Red flag",
+   "b": "Linear IgG along GBM on immunofluorescence confirms anti-GBM antibody disease."
+  },
+  {
+   "a": "Key test",
+   "b": "Serum anti-GBM antibody assay plus renal biopsy with light and immunofluorescence microscopy."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "The basement membrane is a specialised extracellular matrix composed of type IV collagen, laminin, nidogen and proteoglycans. It separates epithelial or endothelial cells from underlying connective tissue and provides structural support and selective permeability.",
+   "h": "Definition and classification",
+   "p": "The glomerular basement membrane (GBM) is the specialised extracellular matrix between fenestrated capillary endothelium and podocytes, forming the central layer of the filtration barrier. Disease of the GBM is classified by the immunofluorescence pattern of immune deposit deposition.",
    "b": [
-    "In the lung it forms the alveolar‑capillary barrier with type I pneumocytes and capillary endothelium.",
-    "In the kidney it is the middle layer of the glomerular filtration barrier."
+    "Normal GBM is approximately 300 to 400 nanometres thick in adults, composed mainly of type IV collagen, laminin, nidogen and heparan sulfate proteoglycans.",
+    "Anti-GBM disease shows linear IgG deposition along the GBM on immunofluorescence, distinguishing it from granular immune-complex patterns seen in post-streptococcal and membranous nephropathy.",
+    "Thin basement membrane nephropathy (benign familial haematuric haematuria) is the commonest cause of persistent microscopic haematuria, with GBM thickness often under 250 nanometres on electron microscopy.",
+    "Alport syndrome results from mutations in type IV collagen alpha chains (COL4A3, COL4A4, COL4A5), producing lamellation and splitting of the GBM on electron microscopy.",
+    "Diabetic nephropathy causes GBM thickening exceeding 500 nanometres, an early structural change detectable before clinical proteinuria appears.",
+    "Classification by immunofluorescence pattern — linear versus granular — directly guides diagnosis and prognosis in glomerular disease."
    ],
    "t": [
     {
-     "a": "Histology (light or electron microscopy)",
-     "b": "Confirms BM thickening or disruption; essential for diagnosing pulmonary fibrosis, Goodpasture syndrome, membranous nephropathy."
+     "a": "Immunofluorescence pattern",
+     "b": "Linear IgG along GBM indicates anti-GBM disease; granular deposits indicate immune-complex mediated glomerulonephritis."
     },
     {
-     "a": "Anti‑GBM antibody test",
-     "b": "Detects circulating antibodies that target the glomerular BM; a positive result supports anti‑GBM disease."
+     "a": "Electron microscopy GBM thickness",
+     "b": "Thin under 250 nm suggests thin basement membrane nephropathy; thickened over 500 nm suggests diabetic nephropathy or membranous disease."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "BM injury is staged by the extent of structural change and functional loss, often using disease‑specific criteria.",
+   "h": "Aetiology and risk factors",
+   "p": "GBM injury arises through autoimmune attack, genetic defects in matrix proteins, metabolic damage, or infection-related immune complex deposition. In East African settings, delayed diagnosis and infections such as hepatitis B and HIV add significant burden.",
    "b": [
-    "Pulmonary fibrosis: mild (≤10 % of lung volume), moderate (10‑30 %), severe (>30 %).",
-    "Anti‑GBM disease: renal involvement graded by eGFR (≥30 ml/min/1.73 m² mild, 15‑29 moderate, <15 severe)."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, infectious and immune‑mediated processes dominate BM damage.",
-   "b": [
-    "Autoimmune anti‑GBM disease (Goodpasture syndrome).",
-    "Infectious pulmonary fibrosis (post‑TB, post‑parasitic).",
-    "Chronic exposure to silica or asbestos (occupational).",
-    "Malaria‑associated renal microvascular injury.",
-    "HIV‑associated collapsing glomerulopathy."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Clinical features reflect the organ involved and the degree of barrier disruption.",
-   "b": [
-    "Lung: progressive dyspnoea on exertion, dry cough, hypoxaemia, reduced DLCO.",
-    "Kidney: hematuria (microscopic or gross), proteinuria, rising creatinine, oliguria in severe cases."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Targeted tests confirm BM pathology and assess functional impact.",
+    "Anti-GBM disease is caused by autoantibodies directed against the non-collagenous domain of the alpha-3 chain of type IV collagen (Goodpasture antigen).",
+    "Alport syndrome is inherited, most commonly X-linked via COL4A5 mutations, leading to defective type IV collagen assembly and progressive GBM splitting.",
+    "Diabetes mellitus causes non-enzymatic glycation of GBM collagen and matrix expansion, the principal driver of GBM thickening worldwide.",
+    "Hepatitis B and C, common in sub-Saharan Africa, trigger immune-complex glomerulonephritis with granular deposits along the GBM.",
+    "HIV-associated nephropathy (HIVAN) causes collapsing focal segmental glomerulosclerosis with podocyte injury and GBM abnormalities, linked to APOL1 high-risk genotypes.",
+    "Malignant hypertension mechanically disrupts the GBM, producing fibrinoid necrosis and haematuria from barrier breakdown."
+   ],
    "t": [
     {
-     "a": "Chest X‑ray / CT scan",
-     "b": "Shows interstitial infiltrates or honey‑comb pattern; thickened BM appears as reticular opacities."
+     "a": "Serum anti-GBM antibody",
+     "b": "Positive result confirms anti-GBM disease; sensitivity about 90 percent, specificity high when clinical context fits."
     },
     {
-     "a": "DLCO measurement",
-     "b": "Quantifies diffusion impairment; a low DLCO indicates BM thickening in the alveolar‑capillary membrane."
+     "a": "Hepatitis B surface antigen",
+     "b": "Positive in membranous or membranoproliferative glomerulonephritis secondary to chronic hepatitis B infection."
     },
     {
-     "a": "Urinalysis with microscopy",
-     "b": "Detects dysmorphic red cells and protein; suggests glomerular BM injury."
-    },
-    {
-     "a": "Serum creatinine & eGFR",
-     "b": "Assesses renal filtration loss; falling eGFR signals worsening BM damage."
-    },
-    {
-     "a": "Renal biopsy (if available)",
-     "b": "Directly visualises BM thickening, immune deposits; guides specific therapy."
-    },
-    {
-     "a": "Anti‑GBM antibody ELISA (if unavailable)",
-     "b": "Use clinical picture (rapidly progressive glomerulonephritis + pulmonary haemorrhage) to start empiric therapy."
+     "a": "HIV serology and genotype",
+     "b": "Identifies HIVAN risk, especially with APOL1 high-risk variants common in people of West and Central African ancestry."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition prevents irreversible organ loss.",
+   "h": "Pathogenesis step by step",
+   "p": "Regardless of the initiating cause, GBM injury follows a common sequence: barrier disruption leads to red cell passage, protein leak, inflammatory activation and progressive loss of filtration. Each step correlates with a clinical or laboratory finding.",
    "b": [
-    "Rapid rise in creatinine >30 % within 48 h.",
-    "Severe hypoxaemia (SpO₂ <85 %) despite oxygen.",
-    "Pulmonary haemorrhage (hemoptysis with anemia).",
-    "Progressive dyspnoea limiting daily activities."
+    "Step 1 — Autoantibody or immune complex binds GBM antigen: anti-GBM antibodies bind the alpha-3 chain of type IV collagen, localising linearly along the membrane.",
+    "Step 2 — Complement activation and neutrophil influx: C3a and C5a recruit inflammatory cells, releasing proteolytic enzymes that breach the GBM, seen as crescents on biopsy.",
+    "Step 3 — GBM disruption allows red cell passage: erythrocytes squeeze through gaps, producing dysmorphic red cells and red cell casts in urine — the hallmark of glomerular haematuria.",
+    "Step 4 — Loss of charge and size selectivity permits albumin leak: proteinuria develops, detectable by dipstick; nephrotic-range proteinuria exceeds 3.5 grams per 24 hours.",
+    "Step 5 — Tubular injury from filtered proteins and haem: protein reabsorption overload causes tubular epithelial damage, granular casts and progressive tubulointerstitial fibrosis.",
+    "Step 6 — Nephron loss reduces GFR: creatinine rises, urea accumulates, and oliguria may develop in rapidly progressive glomerulonephritis, a medical emergency."
+   ],
+   "t": [
+    {
+     "a": "Urine microscopy",
+     "b": "Dysmorphic red cells and red cell casts confirm glomerular origin of haematuria, distinguishing it from lower urinary tract bleeding."
+    },
+    {
+     "a": "Serum creatinine trend",
+     "b": "Rising creatinine over days to weeks indicates rapidly progressive loss of filtration requiring urgent biopsy and immunosuppression."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, protect the BM, and support organ function.",
+   "h": "Gross morphology",
+   "p": "The gross appearance of kidneys affected by GBM disease varies with the tempo of injury. Acute anti-GBM disease and chronic Alport syndrome produce distinctly different macroscopic patterns.",
    "b": [
-    "Anti‑GBM disease: high‑dose IV methylprednisolone, cyclophosphamide, and plasma exchange to remove antibodies.",
-    "Pulmonary fibrosis: antifibrotic agents (pirfenidone or nintedanib) where available; otherwise optimise oxygen and treat infections.",
-    "TB‑related fibrosis: complete anti‑TB regimen plus steroids if active inflammation persists.",
-    "Supportive renal care: avoid nephrotoxins, manage fluid balance, consider dialysis when eGFR <15 ml/min/1.73 m²."
+    "In rapidly progressive anti-GBM glomerulonephritis, kidneys are enlarged, oedematous and pale, with petechial subcapsular haemorrhages giving a flea-bitten or large speckled red surface.",
+    "In chronic Alport syndrome, kidneys progressively shrink to small, firm, granular surfaces consistent with end-stage scarring and global glomerulosclerosis.",
+    "Diabetic nephropathy produces symmetrically enlarged, heavy kidneys with a smooth capsule that strips easily, reflecting diffuse mesangial expansion and GBM thickening.",
+    "On section, acute GBM disease shows cortical widening with preserved corticomedullary differentiation early, later replaced by coarse scarring.",
+    "In thin basement membrane nephropathy, kidneys appear grossly normal; diagnosis requires electron microscopy as no macroscopic change occurs.",
+    "HIVAN characteristically produces large, echogenic kidneys on ultrasound despite advanced renal impairment, a useful diagnostic clue in endemic regions."
+   ],
+   "t": [
+    {
+     "a": "Renal ultrasound",
+     "b": "Small echogenic kidneys suggest chronic glomerulosclerosis; large echogenic kidneys in HIV-positive patients suggest HIVAN."
+    },
+    {
+     "a": "Kidney weight at autopsy",
+     "b": "Normal 120 to 150 grams; heavy kidneys over 200 grams suggest diabetic nephropathy or HIVAN; small under 90 grams suggest chronic scarring."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring detects progression early.",
+   "h": "Microscopic morphology",
+   "p": "The glomerular basement membrane (GBM) is a specialised extracellular matrix layer between fenestrated endothelium and podocytes. Its disruption is the hallmark of anti-GBM disease, producing characteristic linear antibody deposition.",
    "b": [
-    "Lung: repeat DLCO and imaging every 6‑12 months.",
-    "Kidney: monthly creatinine/eGFR, urine protein quantification.",
-    "Vaccinate against influenza and pneumococcus to reduce secondary infections.",
-    "Educate patients on avoiding silica, asbestos, and nephrotoxic drugs."
+    "Light microscopy shows crescentic glomerulonephritis: cellular or fibrocellular crescents filling Bowser's space, compressing the capillary tuft.",
+    "Immunofluorescence is diagnostic: smooth, continuous linear IgG deposition along the GBM, unlike the granular pattern of immune-complex disease.",
+    "Electron microscopy shows GBM fragmentation and breaches but no electron-dense immune-complex deposits within the membrane itself.",
+    "Tubulointerstitial fibrosis and tubular atrophy correlate strongly with irreversible loss of renal function on biopsy.",
+    "Crescents form when fibrinogen leaks through damaged GBM into Bowman's space, triggering fibrin-driven proliferation of parietal epithelial cells and macrophages.",
+    "Fibrinoid necrosis of capillary loops may be seen in severe active lesions, indicating rapidly progressive glomerular damage."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Clinical manifestations",
+   "p": "Anti-GBM disease typically presents as rapidly progressive glomerulonephritis over days to weeks, often with concurrent alveolar haemorrhage in Goodpasture syndrome.",
    "b": [
-    "Pulmonary oedema – both cause dyspnoea but oedema shows rapid fluid shift, crackles, and normal DLCO.",
-    "IgA nephropathy – presents with hematuria but lacks anti‑GBM antibodies and BM thickening on biopsy."
+    "Young men aged 20 to 30 commonly present with isolated renal disease; older patients with comorbidities have worse renal outcomes.",
+    "Haematuria, often macroscopic, and proteinuria develop alongside rising creatinine over two to twelve weeks.",
+    "Haemoptysis and hypoxaemia indicate pulmonary haemorrhage when alveolar basement membrane is also targeted by the same antibodies.",
+    "Chest radiograph may show bilateral alveolar infiltrates that resolve and reappear, distinguishing it from fixed fibrotic lung disease.",
+    "Anaemia disproportionate to renal failure duration suggests ongoing alveolar blood loss and pulmonary haemorrhage.",
+    "Constitutional symptoms including malaise, weight loss and low-grade fever accompany the rapidly declining glomerular filtration rate."
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis requires demonstrating circulating anti-GBM antibodies and confirming linear IgG deposition on renal biopsy. Serology guides urgency; biopsy confirms and guides prognosis.",
    "b": [
-    "Normal chest X‑ray early in pulmonary fibrosis; rely on DLCO and CT if suspicion high.",
-    "Negative anti‑GBM ELISA early in disease; repeat if clinical picture fits."
+    "Serum anti-GBM antibody assay by ELISA is the key initial test; a positive result in the right clinical context mandates urgent treatment.",
+    "Renal biopsy with immunofluorescence showing linear IgG along GBM confirms the diagnosis and assesses activity versus chronicity.",
+    "Light microscopy crescent percentage guides treatment intensity; more than 80 percent crescents indicates very poor renal recovery.",
+    "Light microscopy interstitial fibrosis greater than 50 percent of the cortex predicts irreversible kidney failure regardless of immunosuppression.",
+    "Chest radiograph and bronchoalveolar lavage showing progressively bloodier aliquots confirm diffuse alveolar haemorrhage.",
+    "ANCA may be positive in 20 to 30 percent of patients with anti-GBM disease, indicating a double-positive variant with relapse risk."
+   ],
+   "t": [
+    {
+     "a": "Serum anti-GBM antibody (ELISA)",
+     "b": "Answers: Are circulating pathogenic antibodies present? Positive result confirms diagnosis; negative result makes anti-GBM disease very unlikely."
+    },
+    {
+     "a": "Renal biopsy – immunofluorescence",
+     "b": "Answers: Is antibody deposition linear along GBM? Smooth linear IgG confirms anti-GBM disease versus granular immune-complex patterns."
+    },
+    {
+     "a": "Renal biopsy – light microscopy",
+     "b": "Answers: How much active versus chronic damage? Crescent percentage and interstitial fibrosis determine treatment aggressiveness and renal prognosis."
+    },
+    {
+     "a": "Bronchoalveolar lavage",
+     "b": "Answers: Is there active alveolar haemorrhage? Progressively bloodier sequential aliquots with haemosiderin-laden macrophages confirm pulmonary bleeding."
+    },
+    {
+     "a": "ANCA serology",
+     "b": "Answers: Is there overlapping vasculitis? Double-positive patients have relapsing disease requiring prolonged immunosuppression after acute treatment."
+    },
+    {
+     "a": "Chest radiograph",
+     "b": "Answers: Are there alveolar infiltrates suggesting pulmonary haemorrhage? Bilateral patchy opacities that migrate support Goodpasture syndrome."
+    }
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "Anti-GBM disease is graded by renal biopsy findings rather than a formal TNM system. The Oxford (Berden) classification stratifies crescentic glomerulonephritis and directly guides immunosuppression intensity and plasmapheresis decisions.",
+   "b": [
+    "Category I (Oxford): normal or near-normal glomeruli with anti-GBM antibodies; rare, may represent very early or treated disease.",
+    "Category II: cellular or fibrocellular crescents involving less than 80 percent of glomeruli; treat with steroids, cyclophosphamide and plasmapheresis.",
+    "Category III: crescents involving 80 percent or more of glomeruli; add plasmapheresis aggressively, prognosis for renal recovery is poor.",
+    "Category IV: advanced crescents with global glomerulosclerosis and severe interstitial fibrosis; immunosuppression is unlikely to restore function.",
+    "Category V: 100 percent normal glomeruli with interstitial fibrosis exceeding 26 percent; indicates end-stage disease, plan renal replacement therapy.",
+    "Treatment changes at Category III and above: plasmapheresis is added to immunosuppression, and dialysis planning begins if creatinine remains elevated."
+   ],
+   "t": [
+    {
+     "a": "Oxford Classification Category I",
+     "b": "Normal glomeruli; early or treated disease; immunosuppression may prevent progression."
+    },
+    {
+     "a": "Oxford Classification Category II",
+     "b": "Crescents in under 80 percent; steroids plus cyclophosphamide; plasmapheresis if pulmonary haemorrhage present."
+    },
+    {
+     "a": "Oxford Classification Category III",
+     "b": "Crescents 80 percent or more; aggressive plasmapheresis plus immunosuppression; guarded renal prognosis."
+    },
+    {
+     "a": "Oxford Classification Category IV",
+     "b": "Advanced sclerosis and fibrosis; immunosuppression futile; transition to dialysis or transplant."
+    },
+    {
+     "a": "Oxford Classification Category V",
+     "b": "Normal glomeruli but extensive interstitial fibrosis; chronic irreversible damage; renal replacement therapy."
+    }
+   ]
+  },
+  {
+   "h": "Complications and prognosis",
+   "p": "Basement membrane injury can cause progressive organ failure. Early recognition limits damage.",
+   "b": [
+    "Anti-GBM disease causes rapidly progressive glomerulonephritis and pulmonary haemorrhage.",
+    "Goodpasture syndrome combines kidney failure with lung bleeding and carries high mortality.",
+    "Alport syndrome leads to chronic kidney disease and sensorineural hearing loss.",
+    "Diabetic nephropathy thickens glomerular basement membrane and progresses to end-stage renal disease.",
+    "Membranous nephropathy causes nephrotic syndrome and thromboembolic risk.",
+    "Persistent basement membrane damage may require dialysis or transplantation."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Treatment targets antibody production and removes circulating antibodies. Supportive care protects organs.",
+   "b": [
+    "Use plasmapheresis to remove anti-GBM antibodies from plasma.",
+    "Give corticosteroids to suppress severe inflammation.",
+    "Use cyclophosphamide for B-cell and antibody suppression.",
+    "Control blood pressure with ACE inhibitors to reduce proteinuria.",
+    "Manage haemoptysis with oxygen and respiratory support.",
+    "Treat end-stage renal disease with dialysis or transplant."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "Linear IgG deposition along the basement membrane confirms anti-GBM disease. Granular deposits suggest immune complex disease.",
+   "b": [
+    "Anti-GBM antibodies bind collagen IV in glomerular and alveolar basement membranes.",
+    "Linear immunofluorescence distinguishes anti-GBM from granular immune-complex patterns.",
+    "Crescentic glomerulonephritis shows severe glomerular scarring on biopsy.",
+    "Pulmonary capillaritis causes alveolar haemorrhage and haemoptysis.",
+    "Thickened basement membrane with nodular sclerosis indicates diabetic nephropathy.",
+    "Podocyte foot-process effacement appears in nephrotic syndrome."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about haematuria, haemoptysis, hearing loss and systemic illness. Examine for oedema, hypertension and lung bleeding.",
+   "b": [
+    "Test urine for blood and protein; measure serum creatinine and eGFR.",
+    "Send anti-GBM antibody titre and ANCA to confirm or exclude disease.",
+    "Perform renal biopsy with immunofluorescence for linear IgG deposition.",
+    "Order chest X-ray to detect pulmonary haemorrhage or infiltrates.",
+    "Check audiometry in suspected Alport syndrome.",
+    "Assess volume status, blood pressure and respiratory effort at the bedside."
+   ],
+   "t": [
+    {
+     "a": "Anti-GBM antibody test",
+     "b": "Positive result confirms anti-GBM disease; negative makes it unlikely."
+    },
+    {
+     "a": "Renal biopsy with immunofluorescence",
+     "b": "Linear IgG along basement membrane confirms anti-GBM disease."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows diffuse alveolar opacities in pulmonary haemorrhage."
+    },
+    {
+     "a": "Urine dipstick and microscopy",
+     "b": "Detects haematuria and proteinuria suggesting glomerular injury."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly falling renal function, pulmonary haemorrhage, or severe hypoxaemia requiring high‑flow oxygen."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does a low DLCO suggest basement membrane disease?",
-   "a": "DLCO measures gas diffusion across the alveolar‑capillary membrane; thickening of the BM reduces diffusion, lowering DLCO."
+   "q": "What are the three layers of the glomerular filtration barrier?",
+   "a": "Fenestrated endothelium, glomerular basement membrane, and podocyte foot processes with filtration slits. Together they prevent protein loss while allowing free water and solute filtration."
   },
   {
-   "q": "Can anti‑GBM disease present without lung involvement?",
-   "a": "Yes; isolated renal anti‑GBM disease occurs, but clinicians should still assess for subclinical pulmonary injury."
+   "q": "How does basement membrane thickening affect gas exchange in the lung?",
+   "a": "Inflammation or fibrosis thickens the alveolar-capillary basement membrane, reducing diffusion capacity (low DLCO) and causing exertional hypoxaemia and dyspnoea."
   },
   {
-   "q": "What is the role of plasma exchange in anti‑GBM disease?",
-   "a": "It rapidly removes circulating antibodies, limiting further BM damage while immunosuppression takes effect."
+   "q": "What does a positive anti-GBM antibody test indicate clinically?",
+   "a": "It indicates anti-glomerular basement membrane disease (Goodpasture's), where autoantibodies target type IV collagen, causing rapidly progressive glomerulonephritis and often pulmonary haemorrhage."
   }
  ],
  "exam": [
-  "A patient with rapidly rising creatinine and hemoptysis – what is the next immediate investigation and why? — Order anti‑GBM antibody test and chest imaging; they confirm Goodpasture syndrome, guiding urgent plasma exchange.",
-  "How does thickening of the alveolar‑capillary basement membrane affect DLCO? — It increases diffusion distance, reducing DLCO and causing exertional hypoxaemia.",
-  "What distinguishes pulmonary fibrosis from pulmonary oedema on bedside examination? — Fibrosis shows fine bibasal crackles and a low DLCO; oedema shows rapid fluid shift, egophony, and normal DLCO.",
-  "Why is cyclophosphamide preferred over azathioprine in acute anti‑GBM disease? — Cyclophosphamide provides stronger immunosuppression needed for rapid antibody suppression; azathioprine is slower acting.",
-  "In a low‑resource setting without CT, how would you suspect BM‑related pulmonary fibrosis? — Rely on progressive dyspnoea, reduced DLCO, and characteristic reticular pattern on chest X‑ray.",
-  "What are the red‑flag renal values indicating need for dialysis in BM injury? — eGFR <15 ml/min/1.73 m² or creatinine >500 µmol/L with oliguria.",
-  "Explain why anti‑GBM antibodies are pathogenic rather than merely a marker. — They bind directly to the glomerular and alveolar BM, activating complement and causing necrotising inflammation.",
-  "How would you counsel a patient with occupational silica exposure to prevent BM damage? — Use protective masks, improve ventilation, and undergo regular lung function testing to detect early fibrosis."
+  "Describe the structure and function of the glomerular basement membrane — Type IV collagen, laminin, nidogen, heparan sulfate proteoglycans; provides size and charge-selective barrier preventing albumin passage",
+  "A patient has haematuria, proteinuria and anti-GBM antibodies — diagnosis is anti-GBM disease (Goodpasture's); confirm with renal biopsy showing linear IgG deposition along GBM; check for pulmonary haemorrhage",
+  "How does basement membrane damage lead to proteinuria — loss of charge and size selectivity allows albumin to pass; podocyte foot process effacement often accompanies GBM injury",
+  "What distinguishes Goodpasture's syndrome from other causes of rapidly progressive glomerulonephritis — linear (not granular) immunofluorescence for IgG along GBM; anti-GBM antibodies in serum; may have haemoptysis",
+  "Why is DLCO reduced in interstitial lung disease — thickened alveolar-capillary basement membrane from fibrosis or inflammation increases diffusion distance, reducing gas transfer",
+  "What is the role of the alveolar basement membrane in gas exchange — it fuses with capillary basement membrane to form a barrier less than 1 micrometre thick, minimising diffusion distance",
+  "Name conditions that primarily damage the glomerular basement membrane — anti-GBM disease, membranoproliferative glomerulonephritis (type II with dense deposits within GBM), Alport syndrome (type IV collagen mutation)",
+  "How does Alport syndrome affect the basement membrane — mutation in type IV collagen alpha chain causes split-lamellation and basket-weave appearance of GBM on electron microscopy",
+  "A patient with silicosis has exertional dyspnoea and low DLCO — explain the mechanism — silica causes interstitial fibrosis thickening the alveolar-capillary basement membrane, increasing diffusion distance and impairing oxygen transfer",
+  "What histological pattern on renal biopsy distinguishes membranous nephropathy from minimal change disease — membranous shows subepithelial immune complex deposits with GBM spike-and-dome formation; minimal change shows normal light microscopy with podocyte foot process effacement only",
+  "Why does diabetic nephropathy cause progressive GBM thickening — non-enzymatic glycation of type IV collagen and mesangial matrix expansion thicken the GBM, leading to albuminuria and progressive glomerulosclerosis",
+  "Describe the clinical presentation of anti-GBM disease — rapidly rising creatinine over weeks, nephritic urine (haematuria with red cell casts), possible haemoptysis; pulmonary-renal syndrome if both lungs and kidneys involved"
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman presents with haemoptysis and rapidly rising creatinine. Renal biopsy shows linear IgG deposition along the glomerular basement membrane. Serum anti-GBM antibodies are positive. Which mechanism best explains the glomerular injury?",
+   "o": [
+    "Immune-complex deposition in the subepithelial space",
+    "Autoantibodies directed against the alpha-3 chain of type IV collagen in the basement membrane",
+    "Podocyte foot-process effacement with cytokine-mediated injury",
+    "Complement-mediated endothelial microthrombi within glomerular capillaries",
+    "Transglutaminase-mediated epithelial antigen exposure forming in-situ immune complexes"
+   ],
+   "a": 1,
+   "e": "Anti-GBM disease involves autoantibodies against the alpha-3 chain of type IV collagen in the GBM, producing linear IgG deposition on immunofluorescence. Subepithelial immune complexes characterise membranous nephropathy. Podocyte effacement occurs in minimal change disease. Endothelial microthrombi occur in thrombotic microangiopathy."
+  },
+  {
+   "q": "A 55-year-old man with idiopathic pulmonary fibrosis has a markedly reduced DLCO. Which structural change at the alveolar-capillary membrane best explains this finding?",
+   "o": [
+    "Bronchoconstriction increasing airway resistance",
+    "Thickening of the basement membrane and interstitial fibrosis increasing diffusion distance",
+    "Destruction of alveolar septa reducing total surface area",
+    "Pulmonary vasoconstriction reducing capillary blood volume",
+    "Airway filling with exudate reducing ventilation"
+   ],
+   "a": 1,
+   "e": "In pulmonary fibrosis, collagen deposition thickens the alveolar-capillary basement membrane, increasing the diffusion distance and reducing DLCO per Fick's law. Emphysema reduces surface area but is not the scenario here. Bronchoconstriction and airway filling affect ventilation, not diffusion directly."
+  },
+  {
+   "q": "A 6-year-old boy presents with periorbital oedema, heavy proteinuria, hypoalbuminaemia and normal serum complement. Renal biopsy shows diffuse podocyte foot-process effacement on electron microscopy with a normal-appearing glomerular basement membrane. What is the most likely diagnosis?",
+   "o": [
+    "Membranous nephropathy",
+    "IgA nephropathy",
+    "Minimal change disease",
+    "Focal segmental glomerulosclerosis",
+    "Post-infectious glomerulonephritis"
+   ],
+   "a": 2,
+   "e": "Minimal change disease shows normal light microscopy, normal GBM, and diffuse podocyte foot-process effacement on electron microscopy. Membranous nephropathy shows subepithelial immune-complex deposits with GBM thickening. FSGS shows segmental sclerosis. IgA nephropathy shows mesangial IgA deposits."
+  },
+  {
+   "q": "A 30-year-old woman presents with upper respiratory tract symptoms followed by massive haemoptysis. Chest X-ray shows bilateral infiltrates. Renal biopsy shows crescentic glomerulonephritis and immunofluorescence reveals granular deposits at the mesangial area. Nasal biopsy is positive for c-ANCA. Which basement membrane component is NOT the target in this condition?",
+   "o": [
+    "Type IV collagen alpha-3 chain",
+    "None – the basement membrane is not directly targeted",
+    "Laminin beta-2 chain",
+    "Type I collagen alpha-1 chain",
+    "Heparan sulfate proteoglycan core protein"
+   ],
+   "a": 1,
+   "e": "This vignette describes granulomatosis with polyangiitis (GPA), an ANCA-associated vasculitis affecting small vessels. It does not target the basement membrane directly; injury is via neutrophil activation against proteinase 3. Anti-GBM disease targets type IV collagen. GPA does not attack any basement membrane component."
+  },
+  {
+   "q": "A patient with diabetic nephropathy has progressive albuminuria. Which basement membrane change is the earliest structural abnormality detectable on electron microscopy?",
+   "o": [
+    "Mesangial matrix expansion",
+    "Thickening of the glomerular basement membrane",
+    "Kimmelstiel-Wilson nodule formation",
+    "Hyaline arteriolar thickening",
+    "Podocyte hyperplasia"
+   ],
+   "a": 1,
+   "e": "The earliest structural change in diabetic nephropathy is thickening of the glomerular basement membrane due to non-enzymatic glycation and accumulation of matrix proteins. Mesangial expansion and Kimmelstiel-Wilson nodules occur later. Hyaline arteriolar change affects afferent arterioles, not the GBM directly."
+  },
+  {
+   "q": "A 24-year-old man presents with nephrotic syndrome. Light microscopy shows normal glomeruli. Immunofluorescence is negative. Electron microscopy shows diffuse effacement of podocyte foot processes with an intact, normal-thickness glomerular basement membrane. Which protein, when mutated, most directly causes this ultrastructural finding?",
+   "o": [
+    "Nephrin (encoded by NPHS1)",
+    "Type IV collagen alpha-5 (encoded by COL4A5)",
+    "Laminin beta-2 (encoded by LAMB2)",
+    "Percollin (encoded by PLNS2)",
+    "Alpha-actinin-4 (encoded by ACTN4)"
+   ],
+   "a": 0,
+   "e": "Nephrin is a key podocyte slit-diaphragm protein; its mutation (NPHS1) causes congenital nephrotic syndrome with foot-process effacement and a structurally normal GBM. COL4A5 mutations cause Alport syndrome with GBM splitting. Laminin mutations cause Pierson syndrome with GBM abnormalities. Alpha-actinin-4 mutations cause FSGS."
+  },
+  {
+   "q": "A 28-year-old woman presents with rapid rise in creatinine, haemoptysis, and pulmonary infiltrates on chest X-ray. Anti-GBM antibody titre is strongly positive. Which of the following is the most appropriate initial management alongside plasmapheresis?",
+   "o": [
+    "Oral prednisolone alone",
+    "Cyclophosphamide and corticosteroids",
+    "IV immunoglobulin only",
+    "Rituximab monotherapy",
+    "Hemodialysis alone"
+   ],
+   "a": 1,
+   "e": "Anti-GBM disease (Goodpasture's) requires aggressive immunosuppression: cyclophosphamide plus corticosteroids alongside plasmapheresis to remove circulating antibodies. Prednisolone alone is insufficient. IVIG and rituximab are not first-line. Dialysis alone does not address the immune process."
+  },
+  {
+   "q": "A 30-year-old woman presents with nephrotic syndrome. Renal biopsy shows subepithelial immune complex deposits and diffuse GBM thickening giving a 'spike and dome' appearance on silver stain. She is anti-PLA2R antibody positive. What is the most common presenting complication requiring immediate management?",
+   "o": [
+    "Hyperkalaemic cardiac arrest",
+    "Renal vein thrombosis",
+    "Acute pulmonary oedema",
+    "Accelerated hypertension with encephalopathy",
+    "Uremic pericarditis"
+   ],
+   "a": 1,
+   "e": "Membranous nephropathy carries the highest thrombotic risk among nephrotic syndromes, especially renal vein thrombosis, due to urinary loss of antithrombin III and procoagulant factors. Hyperkalaemia, pulmonary oedema, hypertensive encephalopathy, and uraemic pericarditis are less characteristic initial complications of this specific entity."
+  },
+  {
+   "q": "A 6-year-old boy presents with gross haematuria following an upper respiratory infection. Blood pressure is normal, complement C3 is low, and biopsy shows subepithelial 'hump' deposits with GBM irregularity. Which complication must be monitored for in the acute phase?",
+   "o": [
+    "Bilateral renal cortical necrosis",
+    "Post-streptococcal glomerulonephritis-associated hypertensive encephalopathy",
+    "Progressive podocyte foot process fusion",
+    "Rapidly progressive crescentic transformation requiring plasma exchange",
+    "Membranous transformation of the GBM"
+   ],
+   "a": 1,
+   "e": "Post-infectious (post-streptococcal) glomerulonephritis commonly causes acute hypertensive encephalopathy due to salt and water retention. Cortical necrosis is seen in obstetric catastrophes. Podocyte fusion describes minimal change disease. Crescents are rare in typical childhood PSGN. Membranous transformation is not a feature."
+  },
+  {
+   "q": "A 45-year-old man on long-term dialysis for end-stage renal disease develops recurrent nasal septal perforations and haemoptysis. He is c-ANCA positive with anti-PRAP antibodies. Which structure is primarily targeted in this disease?",
+   "o": [
+    "Thickened glomerular basement membrane by anti-GBM antibodies",
+    "Small vessel walls with fibrinoid necrosis and palisading granulomas involving capillaries and arterioles",
+    "Podocyte filtration slits with immune complex deposition",
+    "Subepithelial dense deposit disease complements",
+    "Alveolar type I pneumocyte basement membrane only"
+   ],
+   "a": 1,
+   "e": "Granulomatosis with polyangiitis (Wegener's) causes necrotising granulomatous inflammation of small vessels—capillaries, arterioles, and venules—with fibrinoid necrosis and palisading granulomas. It is c-ANCA/PR3 associated. Anti-GBM targets the GBM directly. Podocyte diseases and dense deposit disease are unrelated entities."
+  },
+  {
+   "q": "A 22-year-old woman with systemic lupus erythematosus develops proteinuria and haematuria. Renal biopsy shows subendothelial immune complex deposits, GBM wire-looping, and mesangial proliferation. Which additional immunofluorescence finding is most characteristic of this lupus nephritis class?",
+   "o": [
+    "Linear IgG deposition along the GBM",
+    "Full-house staining with IgG, IgA, IgM, C3, and C1q",
+    "Only C3 deposition without immunoglobulins",
+    "Negative immunofluorescence with electron-dense deposits only",
+    "Dominant kappa light-chain restriction"
+   ],
+   "a": 1,
+   "e": "Class IV (diffuse proliferative) lupus nephritis shows 'full-house' immunofluorescence: IgG, IgA, IgM, C3, and C1q. Linear IgG along GBM indicates anti-GBM disease. C3-only suggests C3 glomerulopathy. Negative IF with deposits is seen in some podocytopathies. Light-chain restriction indicates monoclonal disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the three layers of the glomerular filtration barrier and state which layer is targeted by anti-glomerular basement membrane antibodies.",
+   "marks": 5,
+   "answer": "1. Fenestrated capillary endothelium. 2. Glomerular basement membrane. 3. Podocyte foot processes with filtration slits. Anti-GBM antibodies target the glomerular basement membrane."
+  },
+  {
+   "q": "A patient with Goodpasture syndrome has haemoptysis and haematuria. Name the antibody and the two organs affected.",
+   "marks": 5,
+   "answer": "Anti-glomerular basement membrane antibody. Lungs and kidneys."
+  },
+  {
+   "q": "Explain how thickening of the alveolar-capillary basement membrane causes exertional hypoxaemia.",
+   "marks": 5,
+   "answer": "Inflammation or fibrosis thickens the basement membrane, increasing diffusion distance. Oxygen transfer falls, causing low DLCO and hypoxaemia that worsens on exertion."
+  },
+  {
+   "q": "A 28-year-old man has macroscopic haematuria after an upper respiratory tract infection. Name the likely glomerular disease and the basement membrane finding on immunofluorescence.",
+   "marks": 5,
+   "answer": "IgA nephropathy. Granular IgA and complement deposits in the glomerular basement membrane and mesangium."
+  },
+  {
+   "q": "Describe the pathophysiology of anti-GBM disease and why both lung and kidney are involved.",
+   "marks": 5,
+   "answer": "Autoantibodies bind the alpha-3 chain of type IV collagen in basement membranes. Lung and kidney basement membranes share this antigen, causing antibody-mediated inflammation, haemorrhage in alveoli and glomerulonephritis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the structure and clinical importance of basement membranes in the lung and kidney.",
+   "marks": 20,
+   "answer": "**Structure (5 marks)** Basement membranes are thin extracellular sheets made mainly of type IV collagen, laminin, nidogen and heparan sulphate proteoglycans. They sit beneath epithelial and endothelial cells and provide structural support and selective filtration. In the lung, the alveolar-capillary membrane consists of thin type I pneumocytes, a fused basement membrane and capillary endothelium. In the kidney, the glomerular filtration barrier has fenestrated endothelium, the glomerular basement membrane and podocyte foot processes with filtration slits. **Mechanism of disease (5 marks)** Injury to basement membranes increases permeability or thickens the barrier. In the lung, inflammation or fibrosis thickens the alveolar-capillary membrane, reducing diffusion capacity and causing exertional hypoxaemia. In the kidney, antibodies or immune complexes damage the glomerular basement membrane or podocytes, allowing red cells and protein to pass into the urine. **Clinical features (5 marks)** Lung disease causes breathlessness, dry cough and low oxygen saturation on exercise. Kidney disease causes haematuria, proteinuria, oedema and, in severe cases, reduced urine output and raised creatinine. Anti-GBM disease can cause both lung haemorrhage and rapidly progressive glomerulonephritis. **Investigations (5 marks)** Lung: chest X-ray, high-resolution CT, spirometry and transfer factor measurement showing low DLCO. Kidney: urinalysis for blood and protein, serum creatinine, estimated glomerular filtration rate and anti-GBM antibody testing. Renal biopsy shows linear IgG deposition along the basement membrane in anti-GBM disease. **Management and complications (5 marks)** Treat the underlying cause where possible. Anti-GBM disease is managed with plasma exchange, corticosteroids and cyclophosphamide. Supportive care includes oxygen and treatment of kidney failure. Complications include respiratory failure from alveolar haemorrhage, chronic kidney disease and end-stage renal disease requiring dialysis or transplantation."
+  }
  ],
  "related": [
-  "Alveolar‑capillary membrane",
   "Glomerular filtration barrier",
-  "Pulmonary fibrosis",
-  "Anti‑GBM disease",
+  "Anti-GBM disease (Goodpasture's syndrome)",
+  "Alveolar-capillary membrane",
   "Nephrotic syndrome",
-  "Silicosis"
+  "Alport syndrome",
+  "Diffusion capacity (DLCO)",
+  "Rapidly progressive glomerulonephritis",
+  "Membranous nephropathy"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-17",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and a systematic physical exam can identify basement‑membrane (BM) injury in the lung or kidney even when imaging is unavailable.",
-    "b": [
-     "Onset and progression of dyspnoea or cough; ask for exertional limits and orthopnoea.",
-     "Hemoptysis – quantity, timing, relation to infection or trauma.",
-     "Exposure history: silica, asbestos, farming dust, TB contacts, recent malaria or HIV infection.",
-     "Medication and herbal use (e.g., NSAIDs, gold salts, traditional remedies).",
-     "Renal symptoms: hematuria (visible or microscopic), proteinuria, oliguria, swelling, flank pain.",
-     "Systemic features: fever, weight loss, arthralgia, skin rash, recent pregnancy.",
-     "Family history of autoimmune disease (SLE, Goodpasture) or hereditary nephropathies."
-    ],
-    "t": [
-     {
-      "a": "Inspection for respiratory distress",
-      "b": "Detects use of accessory muscles, cyanosis, or clubbing; a positive sign suggests chronic hypoxaemia but cannot quantify diffusion impairment."
-     },
-     {
-      "a": "Auscultation – fine crackles (rales)",
-      "b": "Fine end‑inspiratory crackles over bases indicate interstitial involvement; they do not differentiate fibrosis from pulmonary oedema."
-     },
-     {
-      "a": "Percussion of lung fields",
-      "b": "Dullness may indicate consolidation or pleural effusion; normal resonance does not exclude early interstitial disease."
-     },
-     {
-      "a": "Palpation for peripheral oedema",
-      "b": "Pitting oedema suggests volume overload or nephrotic syndrome; its absence does not rule out renal BM injury."
-     },
-     {
-      "a": "Abdominal exam for ascites",
-      "b": "Shifting dullness confirms fluid but cannot tell whether caused by hypoalbuminaemia from nephrotic loss or portal hypertension."
-     },
-     {
-      "a": "Kidney size assessment (palpation)",
-      "b": "Enlarged kidneys may indicate active inflammation; small kidneys suggest chronic scarring, but size alone is not diagnostic."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests answer specific clinical questions; when a test is unavailable, use the next best alternative and interpret with local disease prevalence in mind.",
-    "b": [
-     "Serum creatinine and eGFR – assess renal filtration; a rise >30 % in 48 h signals acute injury requiring urgent review.",
-     "Urinalysis with microscopy – look for dysmorphic RBCs, RBC casts, and protein; >3 g/day protein suggests nephrotic range, casts point to glomerular BM damage.",
-     "Anti‑GBM antibody ELISA – positive result confirms Goodpasture; a negative result does not exclude other BM diseases.",
-     "Chest X‑ray – shows reticular pattern, honey‑comb, or alveolar infiltrates; cannot differentiate fibrosis from oedema without CT.",
-     "Point‑of‑care ultrasound (POCUS) lung – B‑lines indicate interstitial fluid; multiple diffuse B‑lines with normal cardiac function favour fibrosis.",
-     "GeneXpert MTB/RIF on sputum – first‑line test for active TB; a positive result explains post‑TB fibrosis.",
-     "Serum complement C3/C4 – usually normal in anti‑GBM disease; low C3 suggests immune‑complex disease.",
-     "Renal biopsy (if feasible) – light microscopy for crescents, immunofluorescence for linear IgG, EM for BM thickness; unavailable → rely on serology and clinical picture."
-    ],
-    "t": [
-     {
-      "a": "DLCO measurement",
-      "b": "Answers: extent of alveolar‑capillary BM thickening; a reduction >20 % of predicted supports interstitial fibrosis, but cannot specify cause."
-     },
-     {
-      "a": "Serum albumin",
-      "b": "Helps calculate serum‑ascites albumin gradient if ascites present; gradient >1.1 g/dL indicates portal hypertension, not directly BM injury."
-     },
-     {
-      "a": "Complete blood count",
-      "b": "Detects anaemia from chronic disease or haemoptysis; neutrophil <0.5 ×10⁹/L may prompt growth‑factor support during cyclophosphamide."
-     },
-     {
-      "a": "Urine protein‑creatinine ratio (UPCR)",
-      "b": "Quantifies proteinuria when 24‑h collection unavailable; UPCR >3 g/g indicates nephrotic range, guiding immunosuppression intensity."
-     },
-     {
-      "a": "Chest CT (if available)",
-      "b": "Quantifies % lung involvement: ≤10 % mild, >10‑30 % moderate, >30 % severe. In low‑resource settings, estimate severity by clinical dyspnoea grade."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical, serologic and (when possible) histologic data to classify BM disease and decide urgency of therapy.",
-    "b": [
-     "Goodpasture syndrome: hemoptysis + rapidly rising creatinine + positive anti‑GBM antibodies + linear IgG on renal biopsy.",
-     "Pulmonary fibrosis secondary to infection or exposure: chronic dyspnoea, HRCT pattern of reticulation, no anti‑GBM antibodies, history of TB, silica or asbestos.",
-     "Post‑TB fibrosis: prior microbiologically confirmed TB, persistent radiographic changes, normal anti‑GBM, DLCO reduction.",
-     "Renal BM injury staging (anti‑GBM): eGFR ≥30 ml/min/1.73 m² mild; 15‑29 moderate; <15 severe.",
-     "Pulmonary fibrosis severity by HRCT % lung involvement: ≤10 % mild, >10‑30 % moderate, >30 % severe."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic BM injury; careful attention to exposure, serology and histology separates them.",
-    "t": [
-     {
-      "a": "Idiopathic pulmonary hemosiderosis",
-      "b": "Presents with recurrent hemoptysis and anaemia but no renal involvement and negative anti‑GBM; bronchoalveolar lavage shows hemosiderin‑laden macrophages."
-     },
-     {
-      "a": "Pulmonary oedema (cardiac)",
-      "b": "Acute dyspnoea with crackles and B‑lines; BNP elevated, cardiomegaly on X‑ray, rapid response to diuretics distinguishes it from fibrosis."
-     },
-     {
-      "a": "Lupus nephritis",
-      "b": "Renal dysfunction with low complement C3/C4, positive ANA/dsDNA, granular “full‑house” IF pattern; anti‑GBM negative."
-     },
-     {
-      "a": "Membranous nephropathy",
-      "b": "Nephrotic proteinuria with spike‑and‑dome EM pattern; anti‑PLA2R antibodies may be present; no pulmonary haemorrhage."
-     },
-     {
-      "a": "Silicosis‑related fibrosis",
-      "b": "History of silica exposure, nodular upper‑lobe opacities on X‑ray, restrictive spirometry; anti‑GBM negative."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides clinicians from stabilisation to definitive therapy, ensuring organ protection while accounting for resource constraints.",
-    "b": [
-     "1. Stabilise airway, breathing and circulation; give supplemental O₂ to keep SpO₂ ≥ 90 % and correct severe metabolic acidosis.",
-     "2. Obtain urgent serology (anti‑GBM antibodies) and bedside urine microscopy; start high‑dose IV methylprednisolone while awaiting results.",
-     "4. Add cyclophosphamide (IV or oral) for induction; switch to azathioprine or mycophenolate for maintenance after remission.",
-     "5. For pulmonary fibrosis without anti‑GBM, start antifibrotic therapy where available; otherwise optimise oxygen, pulmonary rehab and treat underlying infection.",
-     "6. Monitor renal function (serum creatinine, urine output) and pulmonary status (DLCO, chest X‑ray) daily; adjust immunosuppression if infections emerge.",
-     "7. Escalate to renal replacement therapy if creatinine >7 mg/dL, oliguria <400 mL/day with hyperkalaemia or refractory acidosis; refer to tertiary centre for lung transplant evaluation if progressive fibrosis despite therapy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse events of the main agents and practical steps to mitigate them, especially where laboratory monitoring is limited.",
-    "b": [
-     "Cyclophosphamide – bone‑marrow suppression, haemorrhagic cystitis, alopecia; obtain CBC twice weekly, hydrate aggressively, give mesna if IV, hold drug if neutrophils <0.5 ×10⁹/L.",
-     "Azathioprine – hepatotoxicity, myelosuppression; check liver enzymes weekly, stop if ALT >3 × ULN, monitor CBC, avoid in TPMT deficiency (if testing unavailable, start at low dose and watch counts).",
-     "Mycophenolate – diarrhoea, cytopenia; ensure adequate hydration, treat diarrhoea with loperamide, hold if neutrophils <0.5 ×10⁹/L.",
-     "Plasma exchange – citrate‑induced hypocalcaemia, line infection; give calcium gluconate prophylactically, use aseptic technique, monitor for bleeding.",
-     "Antifibrotics (pirfenidone, nintedanib) – photosensitivity, GI upset, liver enzyme rise; advise sun protection, give anti‑emetics, check ALT/AST monthly."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise life‑threatening sequelae that demand rapid escalation or referral.",
-    "b": [
-     "Severe hypoxaemia (SpO₂ <85 % on 15 L O₂) or worsening pulmonary haemorrhage → transfer to ICU, consider additional plasma exchange.",
-     "Infection during immunosuppression (fever >38 °C, new infiltrates) → stop cyclophosphamide, start broad‑spectrum antibiotics, reassess need for steroids.",
-     "Progressive fibrosis on serial chest X‑ray/ultrasound with DLCO fall >15 % → discuss referral for lung transplant or enrolment in clinical trial.",
-     "Thrombotic microangiopathy (schistocytes, platelets <100 ×10⁹/L) → add plasma exchange and consider complement inhibitor if available."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and local conditions that modify presentation, investigations and therapy.",
-    "b": [
-     "Active TB – GeneXpert positive sputum requires anti‑TB therapy before high‑dose steroids; avoid plasma exchange if uncontrolled sepsis.",
-     "Malnutrition – low albumin reduces drug binding; monitor free drug levels where possible, give nutritional support before cyclophosphamide.",
-     "Pregnancy – avoid cyclophosphamide; use steroids and plasma exchange; azathioprine is relatively safe for maintenance after first trimester.",
-     "Diabetes – steroids exacerbate hyperglycaemia; intensify insulin regimen, check capillary glucose q4h.",
-     "Alcohol use – potentiates liver toxicity of azathioprine; counsel abstinence, monitor LFTs."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for vulnerable populations and low‑resource environments.",
-    "b": [
-     "Children – weight‑based dosing of steroids and cyclophosphamide; use plasma exchange only in centres with paediatric expertise; monitor growth parameters.",
-     "Pregnancy – prioritize steroids and plasma exchange; defer cyclophosphamide until postpartum; counsel on fetal monitoring.",
-     "Elderly – higher risk of steroid‑induced delirium and infection; start with lower steroid dose, use azathioprine for maintenance, watch for cytopenias.",
-     "People with HIV – combine antiretroviral therapy with anti‑GBM treatment; prophylactic cotrimoxazole and fluconazole; monitor for drug‑drug interactions (e.g., ritonavir with azathioprine).",
-     "Low‑resource settings – use GeneXpert for TB rule‑out, bedside ultrasound for pleural effusion, point‑of‑care creatinine; if plasma exchange unavailable, give high‑dose steroids and consider immunoadsorption if locally feasible."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam‑style questions",
-    "p": "Sample questions covering bedside assessment, interpretation of investigations, management decisions and special‑population nuances.",
-    "b": [
-     "2. A patient with suspected anti‑GBM disease has normal complement levels. How does this influence your diagnosis? (Answer: it supports but does not confirm; continue work‑up).",
-     "3. When anti‑GBM antibodies are unavailable, which renal biopsy finding is diagnostic? (Answer: linear IgG deposition along the glomerular basement membrane).",
-     "4. In a malaria‑endemic area, a child presents with haematuria and rising creatinine; what confounder must you consider before starting cyclophosphamide? (Answer: possible concurrent malaria‑induced renal injury).",
-     "5. How would you modify the induction regimen for a pregnant woman with Goodpasture syndrome? (Answer: give high‑dose IV methylprednisolone and plasma exchange; defer cyclophosphamide until after delivery).",
-     "6. A patient on cyclophosphamide develops neutrophils of 0.4 ×10⁹/L. What is the next step? (Answer: hold cyclophosphamide, give growth‑factor support, monitor CBC).",
-     "7. Which laboratory threshold prompts urgent dialysis in anti‑GBM renal disease? (Answer: creatinine >7 mg/dL with oliguria <400 mL/day or refractory metabolic acidosis).",
-     "9. What is the primary reason to avoid azathioprine in the acute phase of anti‑GBM disease? (Answer: it is slower acting; cyclophosphamide provides rapid immunosuppression).",
-     "10. A patient with silica exposure develops progressive dyspnoea; what preventive advice reduces further basement‑membrane damage? (Answer: cessation of exposure, use of respirators, smoking cessation)."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Anti‑GBM disease: linear IgG deposition on glomerular basement membrane by immunofluorescence.",
-   "Pulmonary fibrosis staging by HRCT: mild ≤10 % lung involvement, moderate >10‑30 %, severe >30 %.",
-   "Anti‑GBM renal severity: eGFR ≥30 ml/min/1.73 m² mild, 15‑29 moderate, <15 severe.",
-   "Rapid renal deterioration in anti‑GBM: rise in creatinine >30 % in 48 h with metabolic acidosis or hyperkalaemia warrants plasma exchange.",
-   "Goodpasture syndrome treatment induction: high‑dose IV methylprednisolone, cyclophosphamide, and plasma exchange.",
-   "First‑line TB test in Kenya: sputum GeneXpert MTB/RIF, not smear microscopy.",
-   "DLCO reduction correlates with thickness of alveolar‑capillary basement membrane; >20 % drop suggests significant fibrosis.",
-   "Cyclophosphamide bone‑marrow monitoring: CBC twice weekly; consider G‑CSF if neutrophils <0.5 ×10⁹/L.",
-   "Normal complement levels are typical but not diagnostic for anti‑GBM disease."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define anti‑GBM disease and its pathognomonic histology.",
-    "a": "Autoimmune attack on type IV collagen of glomerular and alveolar basement membranes; linear IgG staining on immunofluorescence.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test helps differentiate pulmonary fibrosis from pulmonary oedema?",
-    "a": "Fine inspiratory crackles that are bibasal and persist after sitting upright suggest fibrosis; rapid fluid‑wet rales that change with position suggest oedema.",
-    "hot": true
-   },
-   {
-    "q": "Why is cyclophosphamide preferred over azathioprine for induction in acute anti‑GBM disease?",
-    "a": "Cyclophosphamide provides rapid, potent immunosuppression needed to halt antibody production; azathioprine is slower and used for maintenance.",
-    "hot": true
-   },
-   {
-    "q": "In a low‑resource setting without CT, how would you suspect BM‑related pulmonary fibrosis?",
-    "a": "History of progressive dyspnoea, dry cough, reduced DLCO on simple spirometry, and fine bibasal crackles; exclude active infection with GeneXpert.",
-    "hot": true
-   },
-   {
-    "q": "What are the red‑flag renal values indicating need for dialysis in BM injury?",
-    "a": "Creatinine >5 mg/dL, oliguria <400 mL/day, rising creatinine >30 % in 48 h with acidosis or hyperkalaemia.",
-    "hot": true
-   },
-   {
-    "q": "Explain why anti‑GBM antibodies are pathogenic rather than merely a marker.",
-    "a": "They bind directly to type IV collagen, fixing complement and recruiting neutrophils, causing basement membrane rupture and haemorrhage."
-   },
-   {
-    "q": "How would you counsel a patient with occupational silica exposure to prevent BM damage?",
-    "a": "Use water‑spray and respirators, limit exposure time, regular health surveillance with chest X‑ray and renal function tests."
-   },
-   {
-    "q": "A middle‑aged patient presents with chronic skin lesions and a biopsy shows band‑like lymphohistiocytic infiltrate at the dermo‑epidermal junction with basal vacuolisation. Direct immunofluorescence demonstrates IgG and C3 at the basement membrane. What is the diagnosis?",
-    "a": "Lupus erythematosus (discoid or systemic) – interface dermatitis with lupus band test positive.",
-    "past": true
-   },
-   {
-    "q": "Renal biopsy shows diffuse GBM thickening with spike‑and‑dome on silver stain. Which pathology underlies this?",
-    "a": "Membranous nephropathy – immune complex deposition on the subepithelial side.",
-    "past": true
-   },
-   {
-    "q": "A 25‑year‑old woman with malar rash, arthralgia, anti‑dsDNA positivity develops diffuse proliferative GN. What immunofluorescence pattern is expected?",
-    "a": "Full‑house pattern: IgG, IgA, IgM, C3 and C1q granular deposits.",
-    "past": true
-   },
-   {
-    "q": "Patient with hemoptysis, iron‑deficiency anaemia, normal renal function and negative anti‑GBM antibodies – likely diagnosis?",
-    "a": "Idiopathic pulmonary hemosiderosis – pulmonary bleeding without renal involvement.",
-    "past": true
-   },
-   {
-    "q": "Nasal polyp histology shows oedematous stroma, eosinophils, thickened basement membrane and which epithelium?",
-    "a": "Respiratory (pseudostratified ciliated) epithelium.",
-    "past": true
-   },
-   {
-    "q": "Acute kidney injury with nephritic sediment and pulmonary haemorrhage; renal biopsy shows linear IgG along GBM. Which diagnosis?",
-    "a": "Goodpasture syndrome (anti‑GBM disease).",
-    "past": true
-   },
-   {
-    "q": "Renal biopsy shows duplicated basement membrane subendothelial on EM. What does this represent?",
-    "a": "Organising (healing) phase of membranoproliferative GN – “tram‑track” appearance.",
-    "past": true
-   },
-   {
-    "q": "Low C3 with normal C1q and C4 and EM dense ribbon‑like deposits – which disease?",
-    "a": "Post‑infectious glomerulonephritis (type III MPGN).",
-    "past": true
-   },
-   {
-    "q": "Key differences between idiopathic pulmonary hemosiderosis and Goodpasture syndrome?",
-    "a": "IPH lacks renal disease and anti‑GBM antibodies; Goodpasture has both lung and renal involvement with circulating anti‑GBM antibodies.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old man with rapidly rising creatinine (35 % in 48 h) and hemoptysis. Which is the most appropriate immediate therapy?",
-    "o": [
-     "High‑dose oral prednisone alone",
-     "Plasma exchange plus cyclophosphamide and steroids",
-     "Cyclophosphamide alone",
-     "Supportive dialysis only"
-    ],
-    "a": 1,
-    "e": "Plasma exchange removes pathogenic antibodies; combined with cyclophosphamide and steroids for induction."
-   },
-   {
-    "q": "Which test best quantifies the functional impact of alveolar‑capillary basement membrane thickening?",
-    "o": [
-     "Chest X‑ray",
-     "Spirometry",
-     "Arterial blood gas at rest",
-     "DLCO measurement"
-    ],
-    "a": 3,
-    "e": "DLCO directly reflects gas transfer across the alveolar‑capillary membrane."
-   },
-   {
-    "q": "In a patient with suspected membranous nephropathy, which biopsy finding is diagnostic?",
-    "o": [
-     "Linear IgG on IF",
-     "Spike‑and‑dome on silver stain",
-     "Subendothelial humps",
-     "Crescents in Bowman's space"
-    ],
-    "a": 1,
-    "e": "Spike‑and‑dome pattern reflects epithelial reaction to subepithelial immune deposits."
-   },
-   {
-    "q": "Which of the following is NOT a typical feature of Goodpasture syndrome?",
-    "o": [
-     "Granular IgA deposits",
-     "Normal complement levels",
-     "Linear IgG on GBM",
-     "Pulmonary haemorrhage"
-    ],
-    "a": 0,
-    "e": "Granular IgA deposits are not seen; Goodpasture shows linear IgG."
-   },
-   {
-    "q": "A patient with chronic cough, dyspnoea, and HRCT showing 25 % lung involvement. What stage of pulmonary fibrosis is this?",
-    "o": [
-     "Mild",
-     "Severe",
-     "Moderate",
-     "Indeterminate"
-    ],
-    "a": 2,
-    "e": ">10‑30 % involvement corresponds to moderate disease."
-   },
-   {
-    "q": "Which bedside maneuver helps differentiate pleural effusion from pulmonary fibrosis?",
-    "o": [
-     "Percussion dullness over lower zones",
-     "Fine bibasal crackles on auscultation",
-     "Tactile fremitus increased",
-     "Egophony present"
-    ],
-    "a": 0,
-    "e": "Dullness on percussion suggests fluid; fibrosis usually yields resonant percussion."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old male farmer presents with 3 months of progressive dyspnoea on exertion, dry cough, and recent haemoptysis. He reports recent silica dust exposure. SpO₂ 88 % on room air, fine bibasal crackles, and creatinine 1.2 mg/dL. GeneXpert negative. Chest X‑ray shows reticular infiltrates.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Silica‑related pulmonary fibrosis with possible anti‑GBM overlap; however, absence of renal dysfunction makes isolated silica fibrosis most likely."
-     },
-     {
-      "q": "Which investigation would confirm basement membrane involvement?",
-      "a": "DLCO measurement (marked reduction) and, if available, HRCT quantifying fibrosis; renal biopsy is not indicated without renal impairment."
-     },
-     {
-      "q": "Outline the initial management steps in this low‑resource setting.",
-      "a": "Stop further silica exposure, provide supplemental oxygen, start oral corticosteroids if rapid progression, consider referral for antifibrotic therapy if available; monitor renal function and DLCO."
-     }
-    ]
-   },
-   {
-    "v": "A 45‑year‑old woman presents with sudden onset haemoptysis, anaemia (Hb 8 g/dL), and rising creatinine from 1.0 to 1.8 mg/dL over 24 h. Anti‑GBM antibodies are positive. Chest X‑ray shows diffuse alveolar infiltrates.",
-    "qs": [
-     {
-      "q": "What is the definitive diagnosis?",
-      "a": "Anti‑GBM disease (Goodpasture syndrome) with pulmonary‑renal involvement."
-     },
-     {
-      "q": "What is the first‑line treatment regimen?",
-      "a": "Plasma exchange daily (or every other day) plus high‑dose IV methylprednisolone and cyclophosphamide."
-     },
-     {
-      "q": "What red‑flag indicates need for emergent dialysis?",
-      "a": "Creatinine >5 mg/dL, oliguria <400 mL/day, or rising creatinine >30 % in 48 h with metabolic acidosis or hyperkalaemia."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing sputum smear microscopy with GeneXpert as the first TB test in Kenya.",
-   "Using a 30 % creatinine rise alone to trigger plasma exchange without accompanying acidosis or hyperkalaemia.",
-   "Stating crackles are specific for interstitial fibrosis; they also occur in pulmonary oedema.",
-   "Claiming normal complement levels definitively diagnose anti‑GBM disease.",
-   "Mis‑staging pulmonary fibrosis by placing 30 % involvement in both moderate and severe categories.",
-   "Suggesting azathioprine replaces cyclophosphamide in acute anti‑GBM induction.",
-   "Starting growth‑factor support for neutrophils <1.0 ×10⁹/L instead of the correct <0.5 ×10⁹/L threshold.",
-   "Initiating dialysis solely on oliguria without considering hyperkalaemia, acidosis, or creatinine level."
-  ],
-  "exam": [
-   "Define anti‑GBM disease and its pathognomonic histology. — Autoimmune attack on type IV collagen of glomerular and alveolar basement membranes; linear IgG staining on immunofluorescence.",
-   "What bedside test helps differentiate pulmonary fibrosis from pulmonary oedema? — Fine inspiratory crackles that are bibasal and persist after sitting upright suggest fibrosis; rapid fluid‑wet rales that change with position suggest oedema.",
-   "Why is cyclophosphamide preferred over azathioprine for induction in acute anti‑GBM disease? — Cyclophosphamide provides rapid, potent immunosuppression needed to halt antibody production; azathioprine is slower and used for maintenance.",
-   "In a low‑resource setting without CT, how would you suspect BM‑related pulmonary fibrosis? — History of progressive dyspnoea, dry cough, reduced DLCO on simple spirometry, and fine bibasal crackles; exclude active infection with GeneXpert.",
-   "What are the red‑flag renal values indicating need for dialysis in BM injury? — Creatinine >5 mg/dL, oliguria <400 mL/day, rising creatinine >30 % in 48 h with acidosis or hyperkalaemia.",
-   "Explain why anti‑GBM antibodies are pathogenic rather than merely a marker. — They bind directly to type IV collagen, fixing complement and recruiting neutrophils, causing basement membrane rupture and haemorrhage.",
-   "How would you counsel a patient with occupational silica exposure to prevent BM damage? — Use water‑spray and respirators, limit exposure time, regular health surveillance with chest X‑ray and renal function tests.",
-   "A middle‑aged patient presents with chronic skin lesions and a biopsy shows band‑like lymphohistiocytic infiltrate at the dermo‑epidermal junction with basal vacuolisation. Direct immunofluorescence demonstrates IgG and C3 at the basement membrane. What is the diagnosis? — Lupus erythematosus (discoid or systemic) – interface dermatitis with lupus band test positive.",
-   "Renal biopsy shows diffuse GBM thickening with spike‑and‑dome on silver stain. Which pathology underlies this? — Membranous nephropathy – immune complex deposition on the subepithelial side.",
-   "A 25‑year‑old woman with malar rash, arthralgia, anti‑dsDNA positivity develops diffuse proliferative GN. What immunofluorescence pattern is expected? — Full‑house pattern: IgG, IgA, IgM, C3 and C1q granular deposits.",
-   "Patient with hemoptysis, iron‑deficiency anaemia, normal renal function and negative anti‑GBM antibodies – likely diagnosis? — Idiopathic pulmonary hemosiderosis – pulmonary bleeding without renal involvement.",
-   "Nasal polyp histology shows oedematous stroma, eosinophils, thickened basement membrane and which epithelium? — Respiratory (pseudostratified ciliated) epithelium.",
-   "Acute kidney injury with nephritic sediment and pulmonary haemorrhage; renal biopsy shows linear IgG along GBM. Which diagnosis? — Goodpasture syndrome (anti‑GBM disease).",
-   "Renal biopsy shows duplicated basement membrane subendothelial on EM. What does this represent? — Organising (healing) phase of membranoproliferative GN – “tram‑track” appearance."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-02",
-  "checked": "2026-11-02",
-  "trimmed": 9
- }
+ "kind": "pathology",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

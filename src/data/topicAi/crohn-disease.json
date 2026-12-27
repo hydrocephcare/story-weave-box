@@ -1,656 +1,546 @@
 {
  "medical": true,
+ "clinicalScope": "Crohn disease in adults and children presenting to East African and low-resource hospitals.",
+ "title": "Crohn Disease Overview",
  "subject": "Medicine",
- "summary": "Crohn disease is a chronic, transmural inflammatory disorder that can affect any part of the gastrointestinal tract, most often the terminal ileum and colon. It presents with abdominal pain, diarrhoea, weight loss, and extra‑intestinal features, and is diagnosed by a combination of clinical, endoscopic, radiologic and histologic findings.",
+ "summary": "Crohn disease is a long-term bowel inflammation that can affect any part of the gut from mouth to anus. It causes abdominal pain, diarrhoea, weight loss and sometimes fever. In medicine it is a chronic relapsing transmural inflammatory bowel disease with skip lesions and possible fistulae or strictures.",
  "aka": [
-  "Regional enteritis"
+  "Crohn's disease",
+  "regional enteritis",
+  "terminal ileitis"
+ ],
+ "glance": [
+  {
+   "a": "Pattern",
+   "b": "Chronic relapsing transmural gut inflammation with skip lesions."
+  },
+  {
+   "a": "Key sites",
+   "b": "Terminal ileum and colon most often; mouth to anus possible."
+  },
+  {
+   "a": "Key tests",
+   "b": "Stool calprotectin, blood tests, ileocolonoscopy with biopsies."
+  },
+  {
+   "a": "First step",
+   "b": "Induce remission, then maintain with step-up therapy and nutrition support."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Crohn disease is a relapsing‑remitting, transmural granulomatous inflammation of the GI tract. Diagnosis requires compatible symptoms plus at least two of: endoscopic ulceration with skip lesions, radiologic bowel wall thickening, or non‑caseating granulomas on biopsy.",
+   "h": "Definition and classification",
+   "p": "Crohn disease is a chronic relapsing inflammatory bowel disease causing transmural inflammation anywhere from mouth to anus. It is classified by disease location and behaviour.",
    "b": [
-    "Transmural inflammation → fistulae, strictures",
-    "Skip lesions differentiate from ulcerative colitis",
-    "Granulomas are supportive but not mandatory"
+    "Transmural inflammation means all layers of the bowel wall are inflamed.",
+    "Skip lesions are inflamed areas separated by normal-looking bowel.",
+    "Non-caseating granulomas are characteristic but found in only some cases.",
+    "Montreal location classes: ileal, colonic, ileocolonic, upper gastrointestinal.",
+    "Montreal behaviour classes: inflammatory, stricturing, penetrating.",
+    "Growth failure and mouth ulcers are more typical of Crohn than ulcerative colitis."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Crohn disease occurs worldwide and affects people of both sexes, often beginning in young adulthood. Exact figures for Kenya and East Africa are not certain.",
+   "b": [
+    "Most often diagnosed between ages 15 and 35 years.",
+    "More common in high-income countries, but increasingly reported in East Africa.",
+    "Family history increases risk.",
+    "Urban residence and higher socioeconomic status are associated with higher reported rates.",
+    "Presentation may mimic acute appendicitis in low-resource settings.",
+    "No person-to-person spread occurs."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause is unknown, but genes, immune response, microbes and environment interact to trigger disease. Smoking is a major modifiable risk factor.",
+   "b": [
+    "Genetic susceptibility includes NOD2 gene variants.",
+    "Abnormal immune response to gut microbes in genetically prone people.",
+    "Smoking increases risk and worsens disease course.",
+    "Non-steroidal anti-inflammatory drugs may trigger flares.",
+    "Appendicectomy may alter risk, but evidence is mixed.",
+    "Diet and breastfeeding have uncertain roles."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Genetic susceptibility plus environmental triggers leads to loss of tolerance to gut microbes and chronic inflammation. This inflammation damages the bowel wall and produces symptoms.",
+   "b": [
+    "Genetic variants impair bacterial sensing in the intestinal lining.",
+    "Immune cells release cytokines such as tumour necrosis factor.",
+    "Transmural inflammation causes pain, fever and weight loss.",
+    "Ulcers deepen and may form fistulae to skin, bladder, vagina or other bowel.",
+    "Fibrotic strictures narrow the lumen and cause obstruction.",
+    "Terminal ileal disease reduces vitamin B12 absorption and causes bile salt diarrhoea."
+   ]
+  },
+  {
+   "h": "Immunology and autoantibodies",
+   "p": "Crohn disease is a chronic relapsing inflammatory bowel disease driven by an abnormal immune response to gut microbes in genetically susceptible people. This causes ongoing intestinal inflammation and tissue injury.",
+   "b": [
+    "T helper 1 and 17 cells release interferon-gamma and interleukin-17, recruiting neutrophils and macrophages to the bowel wall.",
+    "Anti-Saccharomyces cerevisiae antibodies are more common in Crohn disease than ulcerative colitis and support the diagnosis.",
+    "Perinuclear anti-neutrophil cytoplasmic antibodies are usually negative in Crohn disease and more typical of ulcerative colitis.",
+    "Anti-outer membrane porin C antibodies associate with colonic disease and stricturing or penetrating behaviour.",
+    "NOD2 gene variants impair bacterial sensing and increase risk of ileal disease and surgery.",
+    "Family history raises risk, showing genetic predisposition alongside environmental triggers."
    ],
    "t": [
     {
-     "a": "Colonoscopy with ileoscopy",
-     "b": "Does the mucosa show ulceration, skip lesions, or granulomas? Positive findings confirm disease location and severity."
+     "a": "Anti-Saccharomyces cerevisiae antibody",
+     "b": "Positive result supports Crohn disease rather than ulcerative colitis."
     },
     {
-     "a": "Magnetic resonance enterography (MRE)",
-     "b": "Is there bowel wall thickening, mesenteric fat stranding, or fistulae? Detects disease beyond reach of endoscopy."
-    },
-    {
-     "a": "Stool culture/PCR for pathogens",
-     "b": "Are infectious causes (e.g., TB, Salmonella) excluded? Positive result redirects treatment to infection."
+     "a": "Perinuclear anti-neutrophil cytoplasmic antibody",
+     "b": "Negative result favours Crohn disease; positive result suggests ulcerative colitis."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by clinical activity indices (e.g., CDAI) and by endoscopic/radiologic extent. The Montreal classification stages disease by location (L1‑L4) and behavior (B1‑B3).",
+   "h": "Pathology and organ changes",
+   "p": "Crohn disease causes patchy transmural inflammation that can involve any part of the gastrointestinal tract from mouth to anus, most often the terminal ileum and colon. Inflamed areas are separated by normal bowel, creating skip lesions.",
    "b": [
-    "B1: non‑stricturing, non‑penetrating",
-    "B2: stricturing disease",
-    "B3: penetrating/fistulising disease",
-    "L1‑L4: ileal, colonic, ileocolonic, upper GI"
+    "Gross: thickened bowel wall, fat wrapping around the intestine, narrow lumen, fissures, ulcers and cobblestone mucosa.",
+    "Microscope: non-caseating granulomas, chronic inflammation in all layers, ulceration and fibrosis.",
+    "Terminal ileum and colon are most commonly affected; mouth, oesophagus, stomach and perianal skin may also be involved.",
+    "Skip lesions mean normal-looking bowel lies between diseased segments.",
+    "Transmural inflammation can form strictures, fistulae and abscesses.",
+    "Mesenteric fat may extend over the serous surface in creeping fat."
    ],
    "t": [
     {
-     "a": "CDAI score",
-     "b": "What is the activity level? >220 indicates moderate‑to‑severe disease needing systemic therapy."
-    },
-    {
-     "a": "CT enterography (if MRE unavailable)",
-     "b": "Does it show strictures or abscesses? Guides need for surgery or drainage."
+     "a": "Non-caseating granuloma",
+     "b": "Supports Crohn disease but is absent in many patients, so it is not required for diagnosis."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Exact cause is unknown; a complex interplay of genetics (NOD2), dysregulated immunity, and environmental triggers drives inflammation.",
+   "h": "Clinical features",
+   "p": "Patients commonly have cramping abdominal pain, chronic diarrhoea, weight loss, tiredness and low-grade fever. Blood in stool suggests colonic involvement, and children may show growth failure.",
    "b": [
-    "Genetic susceptibility (NOD2, IL23R)",
-    "Microbial dysbiosis",
-    "Smoking (worsens disease)",
-    "Infections that mimic Crohn (TB, schistosomiasis) – consider in low‑resource settings"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often have chronic abdominal pain, diarrhoea (may be bloody), weight loss, and growth failure in children. Extra‑intestinal manifestations include oral ulcers, arthritis, and skin lesions.",
-   "b": [
-    "Right‑lower‑quadrant pain → ileal disease",
-    "Perianal fistulae → penetrating behavior",
-    "Growth failure → pediatric red flag"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Combine endoscopy, cross‑sectional imaging, laboratory tests, and histology to confirm diagnosis, assess severity, and exclude mimics.",
-   "b": [
-    "CBC for anemia, ESR/CRP for inflammation",
-    "Fecal calprotectin to screen for active inflammation",
-    "Serology (ASCA) supportive but not diagnostic"
+    "Right iliac fossa colicky pain is common and may mimic appendicitis.",
+    "Diarrhoea is often non-bloody unless the colon is inflamed.",
+    "Mouth ulcers, perianal skin tags, fissures or fistulae may be present.",
+    "Weight loss and malnutrition occur from reduced intake, inflammation and malabsorption.",
+    "Terminal ileal disease can cause vitamin B12 deficiency and bile salt diarrhoea.",
+    "Fever and malaise reflect active systemic inflammation."
    ],
    "t": [
     {
-     "a": "Fecal calprotectin",
-     "b": "Is intestinal inflammation present? Elevated >200 µg/g suggests active disease; normal level makes IBD less likely."
+     "a": "Abdominal pain pattern",
+     "b": "Colicky right iliac fossa pain suggests terminal ileal Crohn disease."
     },
     {
-     "a": "Serum anti‑Saccharomyces cerevisiae antibodies (ASCA)",
-     "b": "Is ASCA positive? Supports Crohn but low specificity; a negative result does not exclude disease."
+     "a": "Rectal bleeding",
+     "b": "Blood in stool points to colonic rather than isolated small-bowel disease."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from transmural inflammation and chronic disease activity.",
+   "h": "History and examination",
+   "p": "Ask about diarrhoea duration, abdominal pain, weight loss, blood, mouth ulcers, perianal symptoms, extra-intestinal features, medications and smoking. Examine for malnutrition, abdominal masses, tenderness and perianal disease.",
    "b": [
-    "Intestinal obstruction from strictures",
-    "Fistulae to bladder, vagina, skin",
-    "Abscess formation",
-    "Nutritional deficiency and growth failure",
-    "Increased colorectal cancer risk after long‑standing colonic disease"
+    "Growth delay in children and delayed puberty suggest long-standing Crohn disease.",
+    "A palpable right iliac fossa mass may indicate an inflamed segment or phlegmon.",
+    "Perianal tags, fissures or fistulae strongly support Crohn disease.",
+    "Mouth ulcers and skin changes may be the only clues in some patients.",
+    "Joint pain, red painful eyes and tender skin nodules are extra-intestinal manifestations.",
+    "Smoking worsens disease and increases relapse and surgery risk."
+   ],
+   "t": [
+    {
+     "a": "Abdominal examination",
+     "b": "Local tenderness or a mass localises disease; general peritonism suggests perforation or severe inflammation."
+    },
+    {
+     "a": "Perianal inspection",
+     "b": "Fistulae or ulcers indicate penetrating Crohn disease and affect management."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat inflammation, maintain remission, and address complications. Therapy is step‑wise, starting with steroids for induction, then immunomodulators or biologics for maintenance.",
+   "h": "Investigations and how to read them",
+   "p": "Crohn disease is a chronic transmural inflammation of any part of the gut, most often the terminal ileum and colon. Tests confirm inflammation, locate disease, and exclude infection before treatment.",
    "b": [
-    "Corticosteroids (e.g., prednisone) for rapid induction – avoid long‑term due to toxicity",
-    "Azathioprine/6‑mercaptopurine for steroid‑sparing maintenance – monitor blood counts",
-    "Anti‑TNF agents (infliximab, adalimumab) for moderate‑to‑severe or fistulising disease – avoid if active infection",
-    "Nutritional support (enteral feeds) for malnutrition",
-    "Surgery for strictures, fistulae, or refractory disease"
+    "Full blood count: anaemia or raised platelets suggest chronic inflammation or iron loss.",
+    "C-reactive protein or erythrocyte sedimentation rate: raised levels support active inflammation but are not specific.",
+    "Stool culture and microscopy: must exclude bacterial, parasitic or tuberculosis infection before steroids.",
+    "Serum vitamin B12 and folate: low levels occur with terminal ileal disease and malabsorption.",
+    "Abdominal ultrasound: shows thickened bowel wall, abscess or fistula in low-resource settings.",
+    "Ileocolonoscopy with biopsies: patchy ulcers, skip lesions and non-caseating granulomas support Crohn disease."
+   ],
+   "t": [
+    {
+     "a": "Full blood count",
+     "b": "Answers whether anaemia or inflammation is present; low haemoglobin or high platelets support chronic gut inflammation."
+    },
+    {
+     "a": "C-reactive protein",
+     "b": "Answers whether systemic inflammation is active; raised levels fit flare but do not prove Crohn disease."
+    },
+    {
+     "a": "Stool tests",
+     "b": "Answers whether infection explains diarrhoea; negative culture is required before immunosuppression."
+    },
+    {
+     "a": "Vitamin B12",
+     "b": "Answers whether terminal ileal absorption is impaired; low levels occur with ileal Crohn disease."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Answers whether bowel wall is thickened or an abscess is present; useful where endoscopy is unavailable."
+    },
+    {
+     "a": "Ileocolonoscopy with biopsy",
+     "b": "Answers whether mucosal pattern fits Crohn disease; patchy ulcers, skip lesions and granulomas support it."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of symptoms, labs, and imaging prevents complications and guides therapy adjustments.",
+   "h": "Differential diagnosis",
+   "p": "Several conditions cause chronic diarrhoea, abdominal pain and weight loss. Infection and tuberculosis must be excluded before labelling Crohn disease, especially in East Africa.",
    "b": [
-    "Clinic review every 3–6 months; more often after therapy change",
-    "Annual colonoscopic surveillance after 8‑10 years of colonic disease",
-    "Vaccinations (influenza, pneumococcal, hepatitis B) before immunosuppression"
+    "Intestinal tuberculosis: causes similar pain and weight loss; look for exposure history and test sputum or tissue.",
+    "Ulcerative colitis: bloody diarrhoea is more continuous and limited to the colon, without skip lesions.",
+    "Coeliac disease: chronic diarrhoea and weight loss improve on gluten-free diet; serology helps.",
+    "Acute appendicitis: right iliac fossa pain can mimic Crohn ileitis but is sudden and localised.",
+    "Intestinal lymphoma: consider in weight loss with a mass, especially in HIV infection.",
+    "Ischemic colitis: sudden pain and bleeding in older patients with vascular disease."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that cause chronic diarrhoea and abdominal pain can mimic Crohn disease.",
+   "h": "Classification criteria and disease activity",
+   "p": "Montreal classification records where disease lies and how it behaves. Activity guides whether treatment aims to induce or maintain remission.",
    "b": [
-    "Ulcerative colitis – continuous colonic lesions, no skip lesions, mucosal only",
-    "Intestinal tuberculosis – ileocecal ulceration, caseating granulomas, positive TB tests",
-    "Irritable bowel syndrome – functional pain, normal labs and imaging"
+    "Location: terminal ileum, colon, or both plus upper gastrointestinal tract.",
+    "Behaviour: inflammatory, stricturing, or penetrating disease with fistula or abscess.",
+    "Activity: use frequency of pain, diarrhoea, weight, fever and examination findings at each review.",
+    "Endoscopic scoring: ulcer extent and severity grade mucosal inflammation when available.",
+    "Cross-sectional imaging: assesses strictures, fistulae and abscesses not seen on endoscopy.",
+    "Nutritional status: weight, height in adolescents and albumin help judge severity."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal or misinterpreted.",
+   "h": "Management, step by step",
+   "p": "Treatment depends on location, behaviour and severity. Start with infection exclusion, then induce remission and maintain it while preventing complications.",
    "b": [
-    "Normal CRP does not exclude active disease in some patients",
-    "Absence of granulomas on biopsy does not rule out Crohn",
-    "Negative stool cultures may miss low‑level TB in endemic areas"
+    "Exclude enteric infection and tuberculosis before starting steroids or immunosuppression.",
+    "Correct dehydration, anaemia and nutritional deficits; give vitamin B12 if low.",
+    "Use corticosteroids for short-term induction of remission in moderate to severe flares.",
+    "Start steroid-sparing immunosuppression such as azathioprine to maintain remission.",
+    "Refer for surgery for strictures causing obstruction, fistulae, abscess or perforation.",
+    "Avoid long-term corticosteroids; monitor blood counts and liver tests during immunosuppression."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Crohn disease drugs reduce intestinal inflammation or suppress immune activity. Choices depend on disease location, severity and prior response.",
+   "b": [
+    "Aminosalicylates act topically on colonic mucosa to inhibit inflammatory mediators; used mainly for mild colonic disease.",
+    "Corticosteroids bind glucocorticoid receptors to suppress cytokine production; used for flares, not maintenance.",
+    "Thiopurines inhibit purine synthesis in lymphocytes; slow onset, used for steroid-sparing maintenance.",
+    "Anti-TNF agents neutralise tumour necrosis factor alpha; used for moderate to severe or fistulising disease.",
+    "Metronidazole reduces anaerobic bacteria and has immunomodulatory effects; sometimes used for perianal disease.",
+    "Monitor blood counts, liver tests, infection signs and drug-specific toxicity such as pancreatitis or infusion reactions."
+   ],
+   "t": [
+    {
+     "a": "Thiopurine methyltransferase activity",
+     "b": "Low activity predicts severe myelosuppression from azathioprine or mercaptopurine."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Crohn disease can cause local bowel damage and systemic problems. Some complications need urgent hospital care.",
+   "b": [
+    "Fibrotic strictures cause obstructive colicky pain, vomiting and inability to pass stool or flatus.",
+    "Penetrating disease forms abscesses or fistulae to skin, bladder, vagina or other bowel loops.",
+    "Persistent fever, severe abdominal pain and peritonism suggest perforation or intra-abdominal abscess.",
+    "High output diarrhoea with dehydration and electrolyte disturbance requires urgent assessment.",
+    "Colon involvement raises long-term colorectal cancer risk after prolonged disease.",
+    "Terminal ileal disease causes vitamin B12 deficiency and bile salt diarrhoea."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Disease activity and drug safety matter in pregnancy, children and people with infections or organ disease.",
+   "b": [
+    "Keep disease quiescent during pregnancy; most maintenance drugs are continued unless specifically contraindicated.",
+    "Avoid live vaccines in patients on biologics or strong immunosuppression.",
+    "Children may present with growth failure and delayed puberty before bowel symptoms.",
+    "Older patients have higher infection and steroid complication risk.",
+    "Severe liver disease limits use of drugs metabolised hepatically.",
+    "HIV can mimic Crohn disease and increases opportunistic infection risk during immunosuppression."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Crohn disease is chronic and relapsing; follow-up aims to detect flares and complications early.",
+   "b": [
+    "Primary prevention is not established because the exact cause is unknown.",
+    "Secondary prevention includes early treatment of flares and avoidance of smoking.",
+    "Tertiary prevention treats strictures, fistulae, malnutrition and deficiency states.",
+    "Check vaccination status before starting immunosuppression.",
+    "Surveillance colonoscopy is considered after long-standing colonic disease.",
+    "Prognosis varies; many patients need step-up therapy and some require surgery."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain with guarding",
-  "Persistent vomiting or inability to tolerate fluids",
-  "High fever >38.5 °C",
-  "Visible blood per rectum with hemodynamic instability",
-  "Rapid weight loss or growth failure in a child"
+  "High fever with severe abdominal pain",
+  "Persistent vomiting with inability to keep fluids down",
+  "Blood in stool or black tarry stools",
+  "Sudden severe abdominal pain with a rigid abdomen",
+  "Signs of dehydration such as very little urine, dizziness or confusion",
+  "Rapid weight loss or failure to gain weight in children",
+  "Painful red eyes or painful mouth ulcers that prevent eating"
  ],
  "faq": [
   {
-   "q": "Why are skip lesions important?",
-   "a": "They show that diseased segments are separated by normal bowel, a hallmark that distinguishes Crohn from ulcerative colitis."
+   "q": "What is Crohn disease?",
+   "a": "A chronic relapsing inflammatory bowel disease that can affect any part of the gut from mouth to anus, most often the terminal ileum and colon."
   },
   {
-   "q": "Can Crohn disease be cured with surgery?",
-   "a": "Surgery removes diseased segments but does not cure the underlying immune disorder; disease often recurs elsewhere."
+   "q": "How does Crohn disease differ from ulcerative colitis?",
+   "a": "Crohn disease causes patchy transmural inflammation with skip lesions anywhere in the gut, while ulcerative colitis causes continuous mucosal inflammation limited to the colon."
   },
   {
-   "q": "What lifestyle change improves outcomes?",
-   "a": "Smoking cessation reduces relapse rates and the need for surgery."
+   "q": "Can Crohn disease be cured?",
+   "a": "No, but treatment can control inflammation, heal the bowel, prevent complications and maintain long periods without symptoms."
   }
  ],
  "exam": [
-  "Describe the diagnostic criteria for Crohn disease and how they differ from ulcerative colitis.",
-  "Explain the Montreal classification and its relevance to treatment decisions.",
-  "Outline the step‑wise medical management of moderate‑to‑severe Crohn disease, including when to consider biologic therapy."
+  "What is the most common site of Crohn disease? — Terminal ileum and colon, though any part of the gastrointestinal tract from mouth to anus may be involved.",
+  "What are the typical symptoms? — Right iliac fossa colicky pain, non-bloody diarrhoea more often than ulcerative colitis, weight loss, malaise, fever and blood in stool if the colon is involved.",
+  "What does transmural inflammation mean? — Inflammation extends through all layers of the bowel wall, which can lead to strictures, fistulae and abscesses.",
+  "What are skip lesions? — Areas of inflamed bowel separated by segments of normal bowel.",
+  "What histological feature is characteristic but not always present? — Non-caseating granulomas.",
+  "What does the Montreal behaviour classification B1, B2 and B3 mean? — B1 inflammatory, B2 stricturing, B3 penetrating.",
+  "What complication may mimic acute appendicitis? — Terminal ileal Crohn disease causing right iliac fossa pain and inflammation.",
+  "What are the main fistula types? — Enterocutaneous, enteroenteric, enterovesical and enterovaginal fistulae.",
+  "Why does terminal ileal disease cause vitamin B12 deficiency and bile salt diarrhoea? — The terminal ileum absorbs vitamin B12 and bile salts, so disease there impairs both.",
+  "Which investigation shows patchy mucosal inflammation and ulceration? — Endoscopy with biopsies.",
+  "Why are strictures dangerous? — They can cause intestinal obstruction.",
+  "When should surgery be considered? — For obstruction, fistulae, abscesses, perforation or disease not responding to medical treatment."
+ ],
+ "mcqs": [
+  {
+   "q": "A 22-year-old has recurrent right iliac fossa pain, non-bloody diarrhoea, weight loss and mouth ulcers. Colonoscopy shows patchy inflammation with normal mucosa between affected areas. Which feature best supports Crohn disease rather than ulcerative colitis?",
+   "o": [
+    "Continuous inflammation from the rectum",
+    "Transmural inflammation with skip lesions",
+    "Crypt abscesses only",
+    "Bloody diarrhoea as the main symptom",
+    "Inflammation limited to the mucosa"
+   ],
+   "a": 1,
+   "e": "Transmural inflammation with skip lesions is typical of Crohn disease; ulcerative colitis shows continuous mucosal inflammation starting in the rectum."
+  },
+  {
+   "q": "A patient with Crohn disease has a tender mass in the right iliac fossa and a history of similar episodes. Which complication is most likely?",
+   "o": [
+    "Enterovesical fistula",
+    "Intra-abdominal phlegmon",
+    "Toxic megacolon",
+    "Primary sclerosing cholangitis",
+    "Gastric outlet obstruction"
+   ],
+   "a": 1,
+   "e": "Recurrent inflammation can form a phlegmon or abscess; toxic megacolon and primary sclerosing cholangitis are more typical of ulcerative colitis."
+  },
+  {
+   "q": "Which investigation is most useful to assess small-bowel Crohn disease and complications such as fistula or abscess?",
+   "o": [
+    "Plain chest X-ray",
+    "Colonoscopy only",
+    "Cross-sectional enterography or MRI enteroscopy",
+    "Barium swallow",
+    "Stool culture alone"
+   ],
+   "a": 2,
+   "e": "Cross-sectional enterography or MRI enteroscopy shows transmural disease, strictures, fistulae and abscesses beyond the reach of colonoscopy."
+  },
+  {
+   "q": "A patient with terminal ileal Crohn disease develops fatigue and anaemia. Which deficiency is most likely?",
+   "o": [
+    "Folate",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin K",
+    "Iron only"
+   ],
+   "a": 1,
+   "e": "The terminal ileum absorbs vitamin B12; disease there commonly causes B12 deficiency and anaemia."
+  },
+  {
+   "q": "Which pattern of disease behaviour in the Montreal classification indicates a penetrating complication?",
+   "o": [
+    "B1 inflammatory",
+    "B2 stricturing",
+    "B3 penetrating",
+    "A1 age under 16",
+    "L1 ileal"
+   ],
+   "a": 2,
+   "e": "B3 denotes penetrating behaviour such as fistula or abscess; B1 is inflammatory and B2 is stricturing."
+  },
+  {
+   "q": "A young patient has growth failure, mouth ulcers and recurrent abdominal pain. Which condition is most consistent?",
+   "o": [
+    "Ulcerative colitis",
+    "Crohn disease",
+    "Irritable bowel syndrome",
+    "Coeliac disease",
+    "Acute appendicitis"
+   ],
+   "a": 1,
+   "e": "Growth failure and mouth ulcers are more typical of Crohn disease than ulcerative colitis or irritable bowel syndrome."
+  },
+  {
+   "q": "A 28‑year‑old woman in a low‑resource East African hospital presents with right iliac fossa pain, weight loss and intermittent non‑bloody diarrhoea. Colonoscopy shows skip lesions and non‑caseating granulomas. What is the first‑line medical therapy?",
+   "o": [
+    "Azathioprine",
+    "Prednisolone",
+    "Mesalazine",
+    "Anti‑TNF agent",
+    "Surgery"
+   ],
+   "a": 1,
+   "e": "Prednisolone is the standard first‑line steroid for inducing remission in Crohn disease. Azathioprine is a steroid‑sparing agent, mesalazine is less effective for ileal disease, anti‑TNF is reserved for steroid‑refractory cases, and surgery is not first line."
+  },
+  {
+   "q": "A 35‑year‑old man with Crohn disease develops a perianal abscess that does not respond to incision and drainage. Which complication is most likely?",
+   "o": [
+    "Enterovesical fistula",
+    "Enterocutaneous fistula",
+    "Intestinal obstruction",
+    "Perforation",
+    "Malabsorption"
+   ],
+   "a": 1,
+   "e": "An unresponsive perianal abscess suggests an enterocutaneous fistula, a common penetrating complication. Enterovesical fistula presents with pneumaturia, not an abscess. Obstruction, perforation, and malabsorption are unrelated to this presentation."
+  },
+  {
+   "q": "In a resource‑limited setting, which laboratory test is essential to rule out a common infection that mimics Crohn disease before starting immunosuppression?",
+   "o": [
+    "Serum albumin",
+    "Fecal calprotectin",
+    "Stool ova and parasite",
+    "C‑reactive protein",
+    "HIV antibody"
+   ],
+   "a": 2,
+   "e": "Stool ova and parasite screening is essential to exclude helminthic infections that can mimic Crohn disease, especially before immunosuppression. Albumin, calprotectin, CRP, and HIV are useful but not mandatory first‑line."
+  },
+  {
+   "q": "A 22‑year‑old pregnant woman with Crohn disease is in her second trimester and requires maintenance therapy. Which drug is considered safest?",
+   "o": [
+    "Azathioprine",
+    "Prednisolone",
+    "Mesalazine",
+    "Anti‑TNF agent",
+    "Methotrexate"
+   ],
+   "a": 2,
+   "e": "Mesalazine is considered safe in pregnancy for maintenance. Azathioprine and prednisolone are also acceptable, but mesalazine is preferred due to minimal placental transfer. Anti‑TNF is used if needed; methotrexate is teratogenic."
+  },
+  {
+   "q": "A patient with Crohn disease presents with iron deficiency anaemia and low vitamin B12 levels. Which segment of the bowel is most likely involved?",
+   "o": [
+    "Proximal jejunum",
+    "Terminal ileum",
+    "Ascending colon",
+    "Rectum",
+    "Stomach"
+   ],
+   "a": 1,
+   "e": "Low B12 and iron deficiency suggest terminal ileal disease, where B12 absorption and iron reabsorption occur. Proximal jejunum affects fat absorption, ascending colon and rectum are less associated with B12 loss, and stomach is not typical."
+  },
+  {
+   "q": "During a ward round, a nurse notes a patient with Crohn disease has a palpable mass in the right lower quadrant that becomes softer after a bowel movement. What is the most likely diagnosis?",
+   "o": [
+    "Acute appendicitis",
+    "Intestinal obstruction",
+    "Fistulising abscess",
+    "Perforated ulcer",
+    "Pseudomembranous colitis"
+   ],
+   "a": 0,
+   "e": "A mass that softens after defecation is classic for acute appendicitis. Intestinal obstruction presents with a hard mass, a fistulising abscess is usually fluctuant, perforation causes diffuse tenderness, and pseudomembranous colitis presents with diarrhoea and abdominal pain."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 17-year-old has right iliac fossa pain, non-bloody diarrhoea, weight loss and mouth ulcers for 4 months. Name two features that favour Crohn disease over ulcerative colitis.",
+   "marks": 5,
+   "answer": "1. Transmural inflammation with skip lesions and normal intervening bowel. 2. Non-caseating granulomas may be present. 3. Any part of the gastrointestinal tract from mouth to anus can be involved, unlike ulcerative colitis which is limited to the colon and rectum. 4. Growth failure and mouth ulcers are more typical of Crohn disease."
+  },
+  {
+   "q": "List four complications of Crohn disease.",
+   "marks": 5,
+   "answer": "1. Fibrotic stricture causing intestinal obstruction. 2. Enterocutaneous fistula. 3. Enteroenteric fistula. 4. Enterovesical or enterovaginal fistula. 5. Intra-abdominal abscess or phlegmon. 6. Perforation. 7. Malabsorption with low vitamin B12 or bile salt diarrhoea from terminal ileal disease."
+  },
+  {
+   "q": "Name two extra-intestinal manifestations of Crohn disease.",
+   "marks": 5,
+   "answer": "1. Peripheral arthritis. 2. Erythema nodosum. 3. Pyoderma gangrenosum. 4. Uveitis or episcleritis. 5. Primary sclerosing cholangitis."
+  },
+  {
+   "q": "A patient with long-standing Crohn disease develops fever and a tender right iliac fossa mass. What is the likely complication and what is the initial management principle?",
+   "marks": 5,
+   "answer": "Likely intra-abdominal abscess or phlegmon. Initial management is broad-spectrum antibiotics and bowel rest; percutaneous drainage if accessible. Surgery is reserved for failure of medical treatment, perforation, or obstruction. Avoid operating in the acute inflammatory phase when possible."
+  },
+  {
+   "q": "Describe the Montreal behaviour classification for Crohn disease.",
+   "marks": 5,
+   "answer": "B1 inflammatory disease without strictures or fistulae. B2 stricturing disease with luminal narrowing. B3 penetrating disease with fistulae or abscesses. A patient may have more than one behaviour pattern over time."
+  },
+  {
+   "q": "Name two investigations used to assess small bowel Crohn disease.",
+   "marks": 5,
+   "answer": "1. Magnetic resonance enterography. 2. Computed tomography enterography. 3. Ileocolonoscopy with biopsy. 4. Capsule endoscopy when small bowel disease is suspected and cross-sectional imaging is negative."
+  },
+  {
+   "q": "A patient with Crohn disease has a perianal fistula. What examination finding supports the diagnosis and what is a key associated feature?",
+   "marks": 5,
+   "answer": "A visible external opening near the anus with discharge. Digital rectal examination may reveal a tract or induration. Perianal disease often accompanies rectal or anal involvement and may precede intestinal symptoms."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Crohn disease under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Crohn disease is a chronic relapsing inflammatory bowel disease caused by a complex interplay of genetic susceptibility, immune dysregulation and environmental factors. Family history increases risk. Smoking is an important modifiable risk factor. No single infectious agent has been proven as the cause. **Mechanism (4 marks)** There is an abnormal immune response to intestinal microbes in genetically susceptible people, leading to chronic transmural inflammation. Non-caseating granulomas may be seen but are not always present. Inflammation produces skip lesions with normal bowel between affected segments. Any part of the gastrointestinal tract from mouth to anus can be involved, most often the terminal ileum and colon. **Clinical features (4 marks)** Common features are abdominal pain, often right iliac fossa and colicky, chronic non-bloody diarrhoea, weight loss, malaise and fever. Blood in the stool occurs when the colon is involved. Mouth ulcers, perianal disease and growth failure are more typical of Crohn disease. Presentation can mimic acute appendicitis. **Investigations (4 marks)** Blood tests may show anaemia, raised inflammatory markers and low albumin. Stool tests exclude infection. Ileocolonoscopy with biopsy shows patchy inflammation, ulceration and skip lesions. Magnetic resonance or computed tomography enterography assesses small bowel disease and complications. Capsule endoscopy may be used when small bowel disease is suspected. **Management (4 marks)** Management depends on behaviour and severity. Acute flares are treated with anti-inflammatory therapy and nutritional support. Stricturing disease causing obstruction may need surgery. Penetrating disease with abscess or fistula requires antibiotics and drainage or surgery as appropriate. Smoking cessation is advised. Long-term follow-up monitors for relapse and complications. **Complications (4 marks)** Fibrotic stricture causes intestinal obstruction. Fistulae may be enterocutaneous, enteroenteric, enterovesical or enterovaginal. Intra-abdominal abscess or phlegmon and perforation can occur. Terminal ileal disease causes malabsorption, low vitamin B12 and bile salt diarrhoea. Colonic involvement increases colorectal cancer risk over time."
+  },
+  {
+   "q": "A 22-year-old presents with right iliac fossa pain, weight loss and diarrhoea. Discuss the differential diagnosis, diagnostic approach and initial management in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Differential diagnosis (4 marks)** Crohn disease is likely given chronic right iliac fossa pain, weight loss and diarrhoea. Intestinal tuberculosis is an important alternative in East Africa and may cause similar pain, weight loss and a right iliac fossa mass. Acute appendicitis causes pain but is usually short-lived. Typhoid fever causes fever and abdominal symptoms but is acute. Intestinal lymphoma and severe helminth infection are other considerations. **Diagnostic approach (4 marks)** Take a full history including duration, blood in stool, mouth ulcers, perianal disease, family history and smoking. Examine for abdominal tenderness, mass, perianal lesions, mouth ulcers and signs of malnutrition. Check haemoglobin, inflammatory markers, albumin and stool microscopy. Test for tuberculosis where available. Use ultrasound if accessible to look for thickened bowel, abscess or lymph nodes. Ileocolonoscopy with biopsy is the key test when available. **Initial management (4 marks)** Exclude and treat infection first, especially intestinal tuberculosis and typhoid, before starting immunosuppressive treatment. Provide oral rehydration and nutritional support. Correct anaemia and electrolyte disturbances. Avoid anti-diarrhoeal drugs in acute infection. Refer for surgical assessment if there is obstruction, perforation, abscess or failure to improve. **Application to low-resource setting (4 marks)** Prioritise history, examination and basic blood and stool tests. Use ultrasound where available because it is relatively inexpensive and does not require ionising radiation. Treat tuberculosis empirically when tests are unavailable but suspicion is high. Involve surgical colleagues early for strictures, abscesses or fistulae. Counsel the patient on adherence, smoking cessation and return symptoms such as worsening pain, fever or vomiting."
+  }
  ],
  "related": [
   "Ulcerative colitis",
   "Intestinal tuberculosis",
-  "Fistula formation",
-  "Malabsorption and nutritional deficiencies",
-  "Biologic therapy in IBD",
-  "IBD-associated colorectal cancer"
+  "Celiac disease",
+  "Irritable bowel syndrome",
+  "Small bowel lymphoma",
+  "Enterocutaneous fistula",
+  "Vitamin B12 deficiency",
+  "Short bowel syndrome"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A thorough history in Crohn disease focuses on the chronicity and character of symptoms, identifying complications, and assessing the impact on daily life. Physical examination aims to localize inflammation, detect complications like strictures or fistulae, and assess nutritional status.",
-    "b": [
-     "Duration and pattern of abdominal pain: Is it constant, colicky, or related to meals? Does it localize (e.g., right lower quadrant for ileal disease)?",
-     "Diarrhoea characteristics: Frequency, consistency, presence of blood, mucus, or urgency. Is it nocturnal?",
-     "Weight loss and appetite changes: Quantify weight loss and inquire about anorexia or early satiety.",
-     "Extra-intestinal manifestations: Joint pain (arthralgia/arthritis), skin lesions (erythema nodosum, pyoderma gangrenosum), eye symptoms (uveitis, episcleritis), or oral aphthous ulcers.",
-     "Perianal symptoms: Pain, discharge, swelling, or bleeding suggestive of fistulae, abscesses, or fissures.",
-     "Surgical history: Previous resections, stricturoplasties, or fistula surgeries, as these impact current presentation and management.",
-     "Medication history: Current and past treatments for Crohn's, including adherence, response, and side effects.",
-     "Smoking status: Quantify smoking history, as it is a significant risk factor for disease exacerbation and complications.",
-     "Travel history and exposure: Especially relevant in low-resource settings to rule out infectious causes mimicking Crohn's (e.g., TB, schistosomiasis).",
-     "Family history: Presence of IBD in first-degree relatives."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Assess for signs of chronic illness: cachexia, pallor (anemia), clubbing, growth retardation in children. Note any skin lesions (e.g., erythema nodosum on shins, pyoderma gangrenosum)."
-     },
-     {
-      "a": "Abdominal palpation",
-      "b": "Systematically palpate all quadrants. Tenderness, guarding, or rebound tenderness suggests inflammation or peritonitis. A palpable mass in the right lower quadrant may indicate an inflamed ileal loop, abscess, or stricture. A bedside exam cannot precisely differentiate between these."
-     },
-     {
-      "a": "Perianal examination",
-      "b": "Inspect for skin tags, fissures, excoriations, external openings of fistulae, or signs of abscess (redness, swelling, tenderness). Digital rectal examination (DRE) assesses for internal fistula openings, induration, or tenderness. This cannot fully map complex fistula tracts."
-     },
-     {
-      "a": "Auscultation of abdomen",
-      "b": "Listen for bowel sounds. Hyperactive bowel sounds may indicate obstruction or inflammation. Absent bowel sounds suggest paralytic ileus. This is not specific for Crohn's."
-     },
-     {
-      "a": "Joint examination",
-      "b": "Inspect and palpate peripheral joints for swelling, warmth, tenderness, and range of motion, looking for evidence of arthralgia or arthritis."
-     },
-     {
-      "a": "Eye examination",
-      "b": "Inspect conjunctiva and sclera for redness or injection, suggestive of episcleritis or uveitis. Direct ophthalmoscopy is not typically part of a routine bedside exam for IBD but would be indicated if uveitis is suspected."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Investigations for Crohn disease aim to confirm diagnosis, assess disease activity and extent, identify complications, and rule out mimics. In low-resource settings, availability of advanced imaging or endoscopy may be limited, necessitating reliance on clinical judgment and basic laboratory tests.",
-    "t": [
-     {
-      "a": "Complete Blood Count (CBC)",
-      "b": "Answers: Is there anemia, leukocytosis, or thrombocytosis? How to read: Anemia (low hemoglobin) is common due to chronic inflammation, blood loss, or malabsorption (iron, B12, folate). Leukocytosis and thrombocytosis indicate active inflammation. What to do if unavailable: Clinical assessment of pallor and fatigue can "
-     },
-     {
-      "a": "Fecal Calprotectin",
-      "b": "Answers: Is there intestinal inflammation? How to read: A level >250 mcg/g strongly suggests active intestinal inflammation. Levels between 50-250 mcg/g are equivocal and may require repeat testing. A level <50 mcg/g makes active inflammation unlikely. What to do if unavailable: Clinical symptoms and other inflammatory"
-     },
-     {
-      "a": "Serum Albumin",
-      "b": "Answers: Is there nutritional compromise or severe inflammation? How to read: Low albumin (<35 g/L) indicates malnutrition, protein-losing enteropathy, or severe chronic inflammation. What to do if unavailable: Clinical signs of malnutrition (weight loss, muscle wasting) are less precise."
-     },
-     {
-      "a": "Electrolytes, Urea, Creatinine",
-      "b": "Answers: Are there electrolyte imbalances or renal complications? How to read: Abnormalities can result from severe diarrhea, vomiting, or dehydration. Renal stones are a known complication. What to do if unavailable: Monitor urine output and clinical signs of dehydration."
-     },
-     {
-      "a": "Liver Function Tests (LFTs)",
-      "b": "Answers: Are there hepatobiliary complications? How to read: Abnormalities may indicate primary sclerosing cholangitis (PSC) (more common in UC but can occur in Crohn's), gallstones, or drug-induced liver injury. What to do if unavailable: Clinical signs like jaundice or right upper quadrant pain should prompt further "
-     },
-     {
-      "a": "Vitamin B12 and Folate levels",
-      "b": "Answers: Is there malabsorption? How to read: Low B12 (<200 pg/mL) suggests terminal ileal disease or resection, as this is the primary site of absorption. Folate deficiency can also occur due to malabsorption or drug side effects (e.g., methotrexate). What to do if unavailable: Macrocytic anemia on CBC can be a clue, "
-     },
-     {
-      "a": "Upper Endoscopy with Biopsy",
-      "b": "Answers: Is there upper GI involvement? How to read: Visualizes inflammation, ulcerations, or strictures in the esophagus, stomach, and duodenum. Biopsies confirm granulomas or chronic inflammation. What to do if unavailable: Barium swallow or clinical suspicion based on symptoms (dysphagia, epigastric pain) may guide "
-     },
-     {
-      "a": "Colonoscopy with Ileoscopy and Biopsy",
-      "b": "Answers: What is the extent and severity of colonic and terminal ileal disease? How to read: Direct visualization of inflammation, ulcerations, strictures, and pseudopolyps. Biopsies confirm chronic inflammation, crypt architectural distortion, and granulomas (though not always present). Essential for differentiating f"
-     },
-     {
-      "a": "Cross-sectional Imaging (CT Enterography/MRI Enterography)",
-      "b": "Answers: What is the extent of small bowel involvement, are there strictures, fistulae, or abscesses? How to read: CT/MRI enterography provides detailed images of the small bowel wall, lumen, and surrounding mesentery. Shows wall thickening, strictures, pre-stenotic dilation, fistulae (enteroenteric, enterocutaneous), "
-     },
-     {
-      "a": "Stool culture, microscopy, and sensitivity (MC&S)",
-      "b": "Answers: Are there infectious causes of diarrhea mimicking Crohn's? How to read: Identifies bacterial pathogens (e.g., Salmonella, Shigella, Campylobacter, C. difficile), ova, cysts, and parasites (e.g., amoebiasis, giardiasis, schistosomiasis). Essential in low-resource settings. What to do if unavailable: Empirical t"
-     },
-     {
-      "a": "HIV serology",
-      "b": "Answers: Is there co-existing HIV infection? How to read: Positive HIV status can complicate diagnosis (e.g., opportunistic infections mimicking IBD) and management (drug interactions, immunosuppression). What to do if unavailable: Clinical suspicion based on risk factors or opportunistic infections should prompt refer"
-     },
-     {
-      "a": "Tuberculosis (TB) screening (e.g., TST, IGRA, CXR)",
-      "b": "Answers: Is there latent or active TB, especially intestinal TB, which mimics Crohn's? How to read: Positive TST (>5mm induration in immunocompromised, >10mm in others) or IGRA suggests exposure. Chest X-ray for active pulmonary disease. Biopsy for intestinal TB shows caseating granulomas. Essential in endemic areas. W"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "The diagnosis of Crohn disease is based on a combination of clinical, endoscopic, radiological, and histological findings. There is no single pathognomonic test. Staging and severity assessment guide treatment decisions and predict prognosis.",
-    "b": [
-     "Clinical features: Chronic abdominal pain, diarrhea (often non-bloody, but can be), weight loss, fatigue, and extra-intestinal manifestations.",
-     "Endoscopic findings: Discontinuous inflammation (skip lesions), aphthous ulcers, linear ulcers, cobblestoning of the mucosa, strictures, and fistulae. The terminal ileum is a common site of involvement.",
-     "Histological findings: Transmural inflammation, focal cryptitis, non-caseating granulomas (present in 30-60% of cases, supportive but not mandatory for diagnosis), lymphoid aggregates, and architectural distortion.",
-     "Radiological findings (CT/MRI Enterography): Segmental wall thickening, mural hyperenhancement, pre-stenotic dilation, fat wrapping (creeping fat), fistulae, and abscesses.",
-     "Laboratory markers: Elevated ESR, CRP, fecal calprotectin, and often anemia or hypoalbuminemia, indicating inflammation and nutritional compromise.",
-     "Montreal Classification: This system classifies Crohn's disease based on age at diagnosis (A1: <16 years, A2: 17-40 years, A3: >40 years), location of disease (L1: ileal, L2: colonic, L3: ileocolonic, L4: upper GI), and disease behavior (B1: non-stricturing, non-penetrating; B2: stricturing; B3: penetrating/fistulizing). The presence of perianal disease is denoted by 'p'.",
-     "Crohn's Disease Activity Index (CDAI): A clinical index used to quantify disease activity, incorporating symptoms (abdominal pain, number of liquid stools), general well-being, presence of abdominal mass, extra-intestinal manifestations, and use of anti-diarrheal drugs. A CDAI score >150 indicates active disease, with >450 indicating severe disease. It is primarily a research t",
-     "Harvey-Bradshaw Index (HBI): A simpler clinical activity index, often used at the bedside, based on general well-being, abdominal pain, number of liquid stools, presence of abdominal mass, and complications. A score >4 indicates active disease.",
-     "Endoscopic Severity Scores (e.g., Crohn's Disease Endoscopic Index of Severity - CDEIS, Simple Endoscopic Score for Crohn's Disease - SES-CD): These scores quantify endoscopic findings (ulcer size, extent of ulcerated surface, presence of strictures) to assess mucosal healing and disease activity. They are crucial for monitoring treatment response but require endoscopy."
-    ]
-   },
-   {
-    "h": "Look-alike conditions",
-    "p": "Differentiating Crohn disease from other conditions, especially in low-resource settings where infectious diseases are prevalent, is critical for appropriate management. Intestinal tuberculosis is a particularly challenging mimic.",
-    "t": [
-     {
-      "a": "Intestinal Tuberculosis (TB)",
-      "b": "What points to it: Endemic area, positive TB screening (TST/IGRA), pulmonary TB, caseating granulomas on biopsy, involvement of ileocecal region. How to separate it: Biopsy showing caseating granulomas with acid-fast bacilli (AFB) on staining or culture. Response to anti-tubercular treatment. PCR for M. tuberculosis. C"
-     },
-     {
-      "a": "Ulcerative Colitis (UC)",
-      "b": "What points to it: Continuous inflammation starting from the rectum, limited to the colon, bloody diarrhea, tenesmus. How to separate it: UC has continuous mucosal inflammation, no skip lesions, no transmural inflammation, no granulomas, and typically no perianal disease or fistulae. Crohn's has skip lesions, transmura"
-     },
-     {
-      "a": "Infectious Colitis (e.g., Amoebiasis, Shigellosis, Campylobacter, C. difficile)",
-      "b": "What points to it: Acute onset, recent travel, contaminated food/water, fever, severe bloody diarrhea. How to separate it: Stool culture, microscopy, and sensitivity (MC&S) will identify the pathogen. Symptoms typically resolve with appropriate antimicrobial therapy. Crohn's is chronic and relapsing-remitting."
-     },
-     {
-      "a": "Irritable Bowel Syndrome (IBS)",
-      "b": "What points to it: Chronic abdominal pain, altered bowel habits (constipation/diarrhea), no weight loss, no nocturnal symptoms, normal inflammatory markers (ESR, CRP, fecal calprotectin). How to separate it: IBS is a functional disorder with no structural or inflammatory changes on endoscopy, imaging, or histology. Inf"
-     },
-     {
-      "a": "Appendicitis",
-      "b": "What points to it: Acute onset right lower quadrant pain, fever, leukocytosis, localized tenderness. How to separate it: Appendicitis is an acute inflammatory process of the appendix. Imaging (ultrasound, CT) shows an inflamed appendix. Crohn's can mimic appendicitis if the terminal ileum is inflamed, but the chronicit"
-     },
-     {
-      "a": "Lymphoma (GI)",
-      "b": "What points to it: Weight loss, abdominal pain, palpable mass, B symptoms (fever, night sweats), often in immunocompromised patients (e.g., HIV). How to separate it: Biopsy showing malignant lymphoid cells. Imaging may show bulky lymphadenopathy. Crohn's biopsies show chronic inflammation, not malignancy."
-     },
-     {
-      "a": "Ischemic Colitis",
-      "b": "What points to it: Acute onset abdominal pain, bloody diarrhea, often in elderly patients with cardiovascular risk factors. How to separate it: Endoscopy shows segmental mucosal ischemia, often with a 'thumbprinting' appearance. Angiography may show vascular occlusion. Histology shows ischemic changes rather than chron"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Management of Crohn disease is individualized, aiming to induce and maintain remission, prevent complications, and improve quality of life. It involves a step-wise approach, starting with symptom control and progressing to more potent immunomodulation as needed.",
-    "b": [
-     "1. Induce remission for active disease: For mild-to-moderate ileal or ileocolonic disease, oral budesonide (a locally acting corticosteroid) is often preferred due to fewer systemic side effects compared to prednisone.",
-     "For moderate-to-severe disease, systemic corticosteroids (e.g., prednisone, methylprednisolone) are used to rapidly induce remission, but they are not for long-term maintenance due to significant side effects.",
-     "Immunomodulators like azathioprine or mercaptopurine are often introduced concurrently with corticosteroids or shortly after to maintain remission and allow for corticosteroid tapering.",
-     "Biologic therapies (e.g., anti-TNF agents like infliximab, adalimumab; anti-integrins like vedolizumab; anti-IL-12/23 like ustekinumab) are reserved for moderate-to-severe disease unresponsive to conventional therapy, or for patients with fistulizing disease.",
-     "Antibiotics (e.g., metronidazole, ciprofloxacin) may be used for perianal disease, abscesses, or bacterial overgrowth, but not as primary therapy for luminal inflammation.",
-     "2. Maintain remission: Immunomodulators (azathioprine, mercaptopurine) are crucial for long-term maintenance, reducing the need for corticosteroids and preventing relapse.",
-     "Biologic agents are continued for maintenance in patients who achieved remission with them, especially in those with moderate-to-severe or complicated disease.",
-     "Smoking cessation is critical as smoking significantly worsens disease course and increases relapse rates.",
-     "Nutritional support, including enteral nutrition or parenteral nutrition in severe cases, is vital to correct malnutrition and promote healing, especially in children with growth failure.",
-     "3. Monitoring: Regular clinical assessment, inflammatory markers (ESR, CRP, fecal calprotectin), and endoscopic evaluation are essential to monitor disease activity and treatment response.",
-     "Colonoscopy with biopsies is performed periodically to assess mucosal healing, which is a key treatment target, and to screen for dysplasia in long-standing colonic Crohn disease.",
-     "Cross-sectional imaging (MRI enterography, CT enterography) is used to assess transmural disease, strictures, fistulae, and abscesses, especially when endoscopic access is limited.",
-     "4. When to escalate or refer: Failure to achieve remission or loss of response to current therapy warrants escalation to a different class of medication or switching within the same class.",
-     "Development of complications such as strictures causing obstruction, fistulae with sepsis, or abscesses often requires surgical consultation and intervention.",
-     "Referral to a specialized IBD center is appropriate for complex cases, refractory disease, or when advanced therapies are being considered.",
-     "Avoid NSAIDs as they can exacerbate Crohn disease and induce flares; use acetaminophen or opioids cautiously for pain management."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Medications used in Crohn disease have various side effects and interactions that require careful monitoring and management to ensure patient safety and treatment efficacy.",
-    "t": [
-     {
-      "a": "Corticosteroids (e.g., Prednisone, Budesonide)",
-      "b": "Short-term: Insomnia, mood changes, hyperglycemia, hypertension. Long-term: Osteoporosis, cataracts, glaucoma, adrenal suppression, increased infection risk. Action: Monitor blood pressure, glucose; consider calcium/vitamin D supplementation; taper slowly to prevent adrenal crisis."
-     },
-     {
-      "a": "Thiopurines (Azathioprine, Mercaptopurine)",
-      "b": "Bone marrow suppression (leukopenia, thrombocytopenia), pancreatitis, hepatotoxicity, increased risk of non-melanoma skin cancer and lymphoma. Action: Monitor CBC, liver function tests (LFTs) regularly; screen for TPMT deficiency before initiation; advise sun protection."
-     },
-     {
-      "a": "Methotrexate",
-      "b": "Hepatotoxicity, bone marrow suppression, pneumonitis, teratogenicity. Action: Monitor LFTs, CBC; administer folic acid to reduce side effects; absolutely contraindicated in pregnancy."
-     },
-     {
-      "a": "Anti-TNF agents (Infliximab, Adalimumab)",
-      "b": "Infusion reactions, increased risk of serious infections (e.g., TB, hepatitis B reactivation), demyelinating disorders, heart failure exacerbation, lymphoma. Action: Screen for latent TB and hepatitis B before initiation; monitor for signs of infection; avoid live vaccines."
-     },
-     {
-      "a": "Anti-integrins (Vedolizumab)",
-      "b": "Infusion reactions, nasopharyngitis, headache, arthralgia. Generally lower risk of systemic infections compared to anti-TNF agents. Action: Monitor for infusion reactions; less concern for opportunistic infections."
-     },
-     {
-      "a": "Anti-IL-12/23 (Ustekinumab)",
-      "b": "Nasopharyngitis, headache, fatigue, injection site reactions, increased risk of infections. Action: Monitor for infections; generally well-tolerated."
-     },
-     {
-      "a": "Antibiotics (Metronidazole, Ciprofloxacin)",
-      "b": "Metronidazole: Peripheral neuropathy (with prolonged use), metallic taste, disulfiram-like reaction with alcohol. Ciprofloxacin: Tendon rupture, QT prolongation. Action: Limit duration of metronidazole; advise against alcohol with metronidazole; monitor for tendon pain."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Crohn disease can lead to a range of severe complications due to chronic inflammation, transmural involvement, and systemic effects. Early recognition and escalation of care are crucial to prevent morbidity and mortality.",
-    "b": [
-     "Intestinal obstruction: Caused by strictures from chronic inflammation and fibrosis. Presents with crampy abdominal pain, vomiting, obstipation. Escalation: Imaging (CT enterography) to confirm, surgical consultation for stricturoplasty or resection if refractory to medical management.",
-     "Fistulae: Abnormal connections between bowel loops, or between bowel and other organs (bladder, vagina, skin). Presents with pain, discharge, recurrent infections. Escalation: Imaging (MRI, fistulography) to map, antibiotics for infection, surgical intervention for complex or symptomatic fistulae, or biologic therapy.",
-     "Abscesses: Localized collections of pus, often associated with fistulae or perforations. Presents with fever, localized pain, tender mass. Escalation: Imaging (CT scan) for diagnosis, percutaneous drainage, antibiotics, and often surgical resection of the affected bowel segment.",
-     "Perianal disease: Fistulae, abscesses, skin tags, fissures around the anus. Presents with pain, swelling, discharge, itching. Escalation: Examination under anesthesia, seton placement for complex fistulae to preserve continence, antibiotics, and biologic therapy.",
-     "Malnutrition and micronutrient deficiencies: Due to malabsorption (especially with ileal disease or resection), reduced intake, and increased metabolic demands. Presents with weight loss, anemia, vitamin deficiencies. Escalation: Nutritional assessment, dietary counseling, vitamin supplementation (B12, D, iron), enteral or parenteral nutrition.",
-     "Toxic megacolon: Rare but life-threatening complication of severe colitis, characterized by colonic dilation and systemic toxicity. Presents with severe abdominal pain, distension, fever, tachycardia. Escalation: Emergency medical and surgical consultation, aggressive supportive care, broad-spectrum antibiotics, urgent colectomy if no improvement.",
-     "Increased risk of colorectal cancer: In patients with long-standing colonic Crohn disease. Escalation: Regular surveillance colonoscopies with biopsies, starting 8-10 years after diagnosis of colonic involvement.",
-     "Extraintestinal manifestations: Arthritis, uveitis, erythema nodosum, primary sclerosing cholangitis. Escalation: Referral to relevant specialists (rheumatologist, ophthalmologist) for management alongside IBD treatment."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Several factors can complicate the diagnosis, presentation, and management of Crohn disease, particularly in low-resource settings, requiring careful consideration and adaptation of standard protocols.",
-    "b": [
-     "HIV: Immunosuppression from HIV can alter the immune response in Crohn disease, making diagnosis challenging and increasing the risk of opportunistic infections. Treatment choices must consider potential drug interactions and further immunosuppression. HIV enteropathy can mimic Crohn disease.",
-     "Tuberculosis (TB): In endemic areas, intestinal TB can closely mimic Crohn disease, both clinically and pathologically (granulomas). Differentiating between the two is critical as anti-TNF therapy for Crohn disease can reactivate latent TB. Action: Thorough screening for latent and active TB (CXR, TST/IGRA, biopsy for AFB) is mandatory before starting biologics.",
-     "Malnutrition: Prevalent in Crohn disease due to malabsorption, reduced intake, and inflammation. Worsens disease course, impairs wound healing, and increases surgical risk. Action: Aggressive nutritional support (enteral or parenteral), vitamin and mineral supplementation.",
-     "Pregnancy: Management requires careful balancing of maternal disease control and fetal safety. Many IBD medications have pregnancy safety data, but some (e.g., methotrexate, thalidomide) are contraindicated. Active disease during pregnancy increases adverse outcomes. Action: Optimize disease control before conception, choose safe medications, close monitoring.",
-     "Diabetes: Steroid use can exacerbate hyperglycemia, requiring closer glucose monitoring and adjustment of diabetic medications. Diabetes itself can complicate surgical recovery and increase infection risk.",
-     "Drugs and herbal remedies: NSAIDs can trigger flares. Some herbal remedies may interact with prescribed medications or have unknown effects. Action: Counsel patients to avoid NSAIDs and disclose all concomitant medications/supplements.",
-     "Alcohol: Can irritate the GI tract and worsen symptoms in some patients. Chronic alcohol use can also lead to liver disease, complicating drug metabolism.",
-     "Kidney or liver failure: Impairs metabolism and excretion of many IBD medications, necessitating dose adjustments or selection of alternative therapies. Increases risk of drug-induced toxicity. Action: Careful monitoring of renal and liver function, dose modification.",
-     "Age extremes (children and elderly): Children often present with growth failure and have unique psychosocial needs. Elderly patients may have more comorbidities, polypharmacy, and atypical presentations, requiring careful medication selection to minimize side effects."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Management of Crohn disease in specific populations requires tailored approaches due to unique physiological, social, or resource-related considerations.",
-    "b": [
-     "Children: Growth failure is a significant concern. Nutritional therapy (exclusive enteral nutrition) is often a first-line treatment to induce remission and promote catch-up growth, avoiding steroids when possible. Psychosocial support for children and families is essential. Monitoring for bone health and pubertal development is crucial.",
-     "Pregnancy: The goal is to maintain remission throughout pregnancy. Most aminosalicylates, corticosteroids (prednisone, budesonide), thiopurines (azathioprine, mercaptopurine), and anti-TNF biologics (infliximab, adalimumab, certolizumab) are generally considered safe. Methotrexate and thalidomide are absolutely contraindicated. Close collaboration between gastroenterologist and",
-     "The elderly: Often present with less typical symptoms and have more comorbidities and polypharmacy, increasing the risk of drug interactions and side effects. Careful consideration of medication choices, starting with lower doses and titrating slowly, is important. Increased risk of osteoporosis and infections with immunosuppressants.",
-     "People with HIV: Differentiating between HIV enteropathy and Crohn disease can be challenging. Immunosuppression from HIV and its treatment can complicate Crohn management, increasing infection risk. Treatment choices must be carefully weighed, considering potential drug interactions with antiretroviral therapy. Close monitoring for opportunistic infections is paramount.",
-     "Low-resource settings: Diagnostic limitations (e.g., lack of endoscopy, advanced imaging, or specialized pathology) can delay diagnosis or lead to misdiagnosis (e.g., confusing with intestinal TB, schistosomiasis). Access to expensive biologics is often limited. Emphasis shifts to corticosteroids, thiopurines, and surgical management for complications. TB screening is critical "
-    ]
-   }
-  ],
-  "facts": [
-   "CDAI score > 150 indicates active disease",
-   "Fecal calprotectin > 250 µg/g suggests active inflammation",
-   "ASCA (anti-Saccharomyces cerevisiae antibodies) positive in 60-70% of Crohn's patients",
-   "Cobalamin (Vitamin B12) deficiency due to terminal ileal involvement",
-   "Stricture length > 5 cm often requires surgical intervention",
-   "Perianal disease affects up to 50% of Crohn's patients",
-   "Granulomas are present in 30-60% of Crohn's biopsies",
-   "Smoking cessation is crucial; it doubles the risk of relapse",
-   "Methotrexate is a second-line immunomodulator for Crohn's",
-   "Anti-TNF agents (e.g., infliximab, adalimumab) are biologics for moderate-to-severe disease"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A patient with Crohn disease and terminal ileal resection develops macrocytic anemia and neurological deficits. Which specialized gastric and intestinal transport mechanism has been permanently lost?",
-    "a": "The specialized transport mechanism for Vitamin B12 (cobalamin) absorption, which occurs primarily in the terminal ileum, has been lost. This absorption requires intrinsic factor secreted by gastric parietal cells, forming a complex that is then absorbed in the ileum.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 40-year-old woman with Crohn's disease presents with a tender mass in the right lower quadrant and is scheduled for an ileocolic resection. Which pathological finding differentiates Crohn's disease from ulcerative colitis?",
-    "a": "Transmural inflammation, skip lesions, and non-caseating granulomas are key pathological findings that differentiate Crohn's disease from ulcerative colitis. Ulcerative colitis typically involves superficial mucosal inflammation, is continuous, and lacks granulomas.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 38-year-old woman with a history of Crohn disease presents with crampy abdominal pain, persistent vomiting, and obstipation. Which diagnostic finding best distinguishes a mechanical small bowel obstruction from an acute flare of Crohn's disease?",
-    "a": "Imaging findings, particularly on abdominal X-ray or CT scan, showing dilated loops of small bowel with air-fluid levels proximal to a transition point, are highly suggestive of mechanical obstruction. An acute flare might show bowel wall thickening and inflammation but typically without the clear obstructive pattern.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient with fat malabsorption secondary to Crohn's disease exhibits areflexia and hemolytic anemia. Which fat-soluble vitamin acts primarily as an intracellular antioxidant?",
-    "a": "Vitamin E (tocopherol) acts primarily as an intracellular antioxidant. Its deficiency can lead to neurological symptoms like areflexia and hemolytic anemia due to increased oxidative stress on red blood cell membranes.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 45-year-old man develops a high-output enterocutaneous fistula following small bowel resection for Crohn's disease. Despite aggressive parenteral nutrition, the fistula fails to close spontaneously after six weeks. Which factor is most likely contributing to the failure of spontaneous closure?",
-    "a": "Factors contributing to fistula non-closure include active Crohn's disease, distal obstruction, foreign body, radiation, infection/abscess, epithelialization of the tract, and malignancy (FRIEND mnemonic). Active inflammation and distal obstruction are very common in Crohn's.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 29-year-old woman with Crohn's disease presents with an internal fistula communicating between the ileum and colon, accompanied by a localized intra-abdominal abscess. What is the characteristic pathological origin of such fistulas in Crohn's disease?",
-    "a": "The characteristic pathological origin of fistulas in Crohn's disease is transmural inflammation. This inflammation extends through all layers of the bowel wall, leading to ulceration, perforation, and subsequent communication with adjacent organs or skin.",
-    "past": true
-   },
-   {
-    "q": "A 40-year-old man with a known history of Crohn's disease presents with symptoms of small-bowel obstruction due to abnormal narrowing of the intestinal lumen caused by chronic inflammation. What is the term for this abnormal narrowing?",
-    "a": "The term for this abnormal narrowing of the intestinal lumen caused by chronic inflammation is a stricture. Strictures are a common complication of Crohn's disease, resulting from fibrosis and muscular hypertrophy in response to chronic inflammation.",
-    "past": true
-   },
-   {
-    "q": "A 45-year-old woman with Crohn's disease presents with a high transsphincteric fistula-in-ano. To preserve continence, which initial surgical intervention is most appropriate?",
-    "a": "For a high transsphincteric fistula-in-ano in Crohn's disease, a seton placement is often the initial surgical intervention. This allows for drainage, prevents abscess formation, and promotes healing while minimizing damage to the sphincter muscles, thus preserving continence.",
-    "past": true
-   },
-   {
-    "q": "List and explain the main macroscopic and microscopic pathological differences between Ulcerative Colitis and Crohn's Disease.",
-    "a": "Macroscopic differences: Crohn's has skip lesions (discontinuous involvement), transmural inflammation, cobblestoning, and creeping fat. UC has continuous involvement, superficial mucosal inflammation, and pseudopolyps. Microscopic differences: Crohn's has non-caseating granulomas, transmural inflammation, and lymphoid aggregates. UC has crypt abscesses, goblet cell depletion, and basal plasmacytosis.",
-    "past": true
-   },
-   {
-    "q": "Discuss the comprehensive approach to the investigation, clinical presentation, complications, and medical management of Inflammatory Bowel Disease, differentiating between Ulcerative Colitis and Crohn's Disease where appropriate.",
-    "a": "This is a broad question. Investigations involve endoscopy with biopsy, cross-sectional imaging (CT/MRI enterography), lab tests (CBC, ESR, CRP, fecal calprotectin). Clinical presentation varies but includes abdominal pain, diarrhea, weight loss, and extraintestinal manifestations. Complications include strictures, fistulas, toxic megacolon (more UC), and malignancy. Medical management involves 5-ASAs (more UC), corticosteroids, immunomodulators (azathioprine, methotrexate), and biologics (anti-TNF, anti-integrin).",
-    "past": true
-   },
-   {
-    "q": "Describe the typical clinical features of Crohn’s disease.",
-    "a": "Typical clinical features include chronic, often colicky, abdominal pain (especially right lower quadrant), chronic diarrhea (may or may not be bloody), weight loss, fatigue, and fever. Extraintestinal manifestations like arthritis, skin lesions (erythema nodosum, pyoderma gangrenosum), and ocular symptoms (uveitis, episcleritis) are also common.",
-    "past": true
-   },
-   {
-    "q": "Discuss the differences between ulcerative colitis and Crohn’s disease, covering pathology, clinical presentation, distribution, and management (medical and surgical).",
-    "a": "Pathology: Crohn's is transmural, skip lesions, granulomas; UC is mucosal, continuous, no granulomas. Clinical presentation: Crohn's often RLQ pain, perianal disease, fistulas; UC often bloody diarrhea, tenesmus. Distribution: Crohn's any part of GI tract (mouth to anus), often terminal ileum; UC colon only, starting rectum. Management: Crohn's often requires immunomodulators/biologics, surgery for complications (strictures, fistulas); UC often responds to 5-ASAs, colectomy is curative.",
-    "past": true
-   },
-   {
-    "q": "What are the key history questions to ask a patient suspected of having Crohn's disease?",
-    "a": "Key questions include detailed characterization of abdominal pain (location, quality, timing, relation to meals), bowel habits (frequency, consistency, presence of blood/mucus, nocturnal diarrhea), weight changes, fever, fatigue, and any perianal symptoms (pain, discharge, swelling). Also inquire about extraintestinal symptoms and family history of IBD."
-   },
-   {
-    "q": "Describe the abdominal examination for a patient with suspected Crohn's disease.",
-    "a": "Inspection for distension, scars, or perianal skin tags/fissures. Palpation for tenderness (especially RLQ), masses (e.g., inflammatory phlegmon), or guarding. Percussion for tympany or dullness. Auscultation for bowel sounds (hyperactive in obstruction, diminished in peritonitis). A digital rectal examination is crucial to assess for perianal fistulas, abscesses, or strictures."
-   },
-   {
-    "q": "How does HIV infection complicate the diagnosis and management of Crohn's disease in a low-resource setting?",
-    "a": "HIV can complicate diagnosis by causing chronic diarrhea, weight loss, and opportunistic infections that mimic IBD (e.g., TB, CMV colitis). Management is complicated by potential drug interactions between IBD medications and antiretrovirals, increased risk of opportunistic infections with immunosuppressants, and difficulty distinguishing disease flares from HIV-related enteropathy."
-   },
-   {
-    "q": "What is the role of fecal calprotectin in Crohn's disease management?",
-    "a": "Fecal calprotectin is a non-invasive biomarker that correlates with intestinal inflammation. It is useful for screening for active inflammation, monitoring disease activity, and predicting relapse in quiescent disease. A high level suggests active inflammation, while a normal level can rule out significant inflammation, reducing the need for endoscopy."
-   },
-   {
-    "q": "When is surgery indicated in Crohn's disease?",
-    "a": "Surgery is indicated for complications such as refractory strictures causing obstruction, fistulas (especially those with abscesses or causing significant symptoms), intractable bleeding, perforation, toxic megacolon (rare in Crohn's), or disease refractory to maximal medical therapy. Unlike UC, surgery is not curative for Crohn's."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 25-year-old man with a history of Crohn's disease presents with acute onset of severe abdominal pain, fever, and guarding. On examination, he has rebound tenderness in the right lower quadrant. Which of the following is the most likely acute complication?",
-    "o": [
-     "Perforation with peritonitis",
-     "Toxic megacolon",
-     "Intestinal obstruction",
-     "Fistula formation"
-    ],
-    "a": 0,
-    "e": "Acute severe abdominal pain with guarding and rebound tenderness suggests peritonitis, most likely due to intestinal perforation, a serious complication of transmural inflammation in Crohn's disease."
-   },
-   {
-    "q": "A 30-year-old woman with Crohn's disease is being managed with azathioprine. She develops persistent fever, sore throat, and mouth ulcers. Her recent complete blood count shows a leukocyte count of 1.5 x 10^9/L. What is the most appropriate immediate action?",
-    "o": [
-     "Increase the dose of azathioprine",
-     "Add a course of oral antibiotics",
-     "Order a fecal calprotectin test",
-     "Discontinue azathioprine immediately"
-    ],
-    "a": 3,
-    "e": "Azathioprine can cause bone marrow suppression, leading to leukopenia and increased risk of infection. A low leukocyte count with fever and sore throat necessitates immediate discontinuation of the drug to prevent severe opportunistic infections."
-   },
-   {
-    "q": "A 42-year-old patient with Crohn's disease has a long-standing ileocolic stricture causing recurrent obstructive symptoms. Endoscopy shows severe narrowing that cannot be dilated. What is the most appropriate next step in management?",
-    "o": [
-     "Initiate anti-TNF therapy",
-     "Surgical resection of the stricture",
-     "Increase corticosteroid dose",
-     "Start a course of metronidazole"
-    ],
-    "a": 1,
-    "e": "A symptomatic, non-dilatable stricture causing recurrent obstruction is a clear indication for surgical intervention, typically resection of the affected segment, as medical therapy is unlikely to resolve fibrotic strictures."
-   },
-   {
-    "q": "Which of the following extraintestinal manifestations is most commonly associated with active Crohn's disease and typically resolves with successful treatment of the bowel inflammation?",
-    "o": [
-     "Erythema nodosum",
-     "Primary sclerosing cholangitis",
-     "Ankylosing spondylitis",
-     "Uveitis"
-    ],
-    "a": 0,
-    "e": "Erythema nodosum is a common extraintestinal manifestation of Crohn's disease that typically correlates with disease activity and improves with effective treatment of the underlying bowel inflammation. Ankylosing spondylitis and primary sclerosing cholangitis are often independent of bowel disease activity, and uveitis can be either."
-   },
-   {
-    "q": "A 28-year-old pregnant woman with quiescent Crohn's disease experiences a flare-up in her second trimester. She is currently on mesalazine. Which medication is generally considered safe and effective for inducing remission in this scenario?",
-    "o": [
-     "Methotrexate",
-     "Thalidomide",
-     "Ciprofloxacin",
-     "Prednisolone"
-    ],
-    "a": 3,
-    "e": "Prednisolone is generally considered safe for use during the second and third trimesters of pregnancy to induce remission in Crohn's disease flares. Methotrexate and thalidomide are contraindicated, and ciprofloxacin is not a primary agent for inducing remission in Crohn's."
-   },
-   {
-    "q": "A 50-year-old man with Crohn's disease develops chronic diarrhea, steatorrhea, and weight loss despite being on optimal medical therapy. Investigations reveal extensive small bowel disease. Which nutritional deficiency is he most at risk of developing due to malabsorption of fat-soluble vitamins?",
-    "o": [
-     "Vitamin C deficiency",
-     "Vitamin K deficiency",
-     "Vitamin B1 deficiency",
-     "Folic acid deficiency"
-    ],
-    "a": 1,
-    "e": "Extensive small bowel disease, particularly involving the ileum, can impair fat absorption, leading to steatorrhea and deficiency of fat-soluble vitamins (A, D, E, K). Vitamin K deficiency can manifest as coagulopathy."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 35-year-old male presents with a 6-month history of intermittent right lower quadrant abdominal pain, non-bloody diarrhea 4-5 times daily, and a 5 kg weight loss. He also reports chronic perianal discomfort with occasional purulent discharge. On examination, he is thin, has mild right lower quadrant tenderness, and a palpable tender mass in the right iliac fossa. Digital rectal examination reveals a complex perianal fistula.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis and what investigations would you order to confirm it?",
-      "a": "The most likely diagnosis is Crohn's disease, given the chronic abdominal pain, diarrhea, weight loss, right lower quadrant mass, and perianal fistula. Investigations to confirm include: colonoscopy with ileoscopy and biopsies (to look for skip lesions, transmural inflammation, granulomas), CT enterography or MRI enterography (to assess small bowel involvement, strictures, fistulas, and abscesses), fecal calprotectin (for inflammation), CBC, ESR, CRP (for systemic inflammation and anemia)."
-     },
-     {
-      "q": "Given the perianal fistula, what specific management considerations are important in this low-resource setting?",
-      "a": "Management of perianal fistulas in a low-resource setting requires careful consideration. Initial steps include antibiotics (e.g., metronidazole, ciprofloxacin) for infection control and drainage of any associated abscesses. Seton placement is often preferred over fistulotomy to preserve continence, especially for complex fistulas. Access to biologics (anti-TNF agents) may be limited, making immunomodulators (azathioprine) or surgery more prominent. Nutritional support is crucial."
-     },
-     {
-      "q": "The patient's symptoms worsen, and he develops signs of small bowel obstruction. What is the immediate management, and what is the likely cause?",
-      "a": "The likely cause of small bowel obstruction in Crohn's disease is a stricture, either inflammatory or fibrotic. Immediate management involves NPO (nil per os), nasogastric tube decompression, intravenous fluids for rehydration, and pain control. Imaging (abdominal X-ray, CT scan) will confirm the obstruction. If conservative measures fail or there are signs of ischemia/perforation, surgical intervention (stricturoplasty or resection) will be necessary."
-     }
-    ]
-   },
-   {
-    "v": "A 12-year-old girl from a rural area presents with a 9-month history of intermittent abdominal pain, chronic diarrhea, and significant growth failure. Her parents report she has lost interest in school and is often tired. On examination, she is visibly underweight for her age, has pallor, and mild diffuse abdominal tenderness. There is no organomegaly or perianal disease.",
-    "qs": [
-     {
-      "q": "What are the differential diagnoses in this child, especially considering the low-resource setting?",
-      "a": "In a low-resource setting, differential diagnoses for chronic diarrhea, abdominal pain, and growth failure in a child include: Crohn's disease, intestinal tuberculosis, celiac disease, chronic giardiasis or other parasitic infections, HIV enteropathy, and malnutrition with secondary malabsorption. It is crucial to rule out infectious causes first."
-     },
-     {
-      "q": "What initial investigations would you prioritize, and why?",
-      "a": "Initial investigations should prioritize ruling out common and treatable causes in a low-resource setting. These include: stool microscopy for ova, cysts, and parasites; stool culture; HIV testing; full blood count (for anemia, inflammation); ESR/CRP (for inflammation); and a tuberculin skin test or GeneXpert for TB. Fecal calprotectin would be useful if available. If these are negative, then endoscopy with biopsies would be considered for Crohn's or celiac disease."
-     },
-     {
-      "q": "If Crohn's disease is confirmed, what are the specific considerations for medical management in a child with growth failure?",
-      "a": "In a child with Crohn's disease and growth failure, aggressive nutritional support, often with exclusive enteral nutrition (EEN), is a cornerstone of management to promote catch-up growth and induce remission. Corticosteroids are used for induction but should be tapered quickly due to growth-suppressing side effects. Immunomodulators (azathioprine) and biologics (anti-TNF) are often used for maintenance. Close monitoring of growth parameters and bone health is essential."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Failing to consider infectious mimics of Crohn's disease, especially TB and schistosomiasis, in endemic areas.",
-   "Confusing the pathological features of Crohn's (transmural, skip lesions, granulomas) with Ulcerative Colitis (mucosal, continuous, no granulomas).",
-   "Underestimating the importance of nutritional support, especially in pediatric patients with growth failure.",
-   "Not performing a thorough perianal examination in all Crohn's patients, missing significant perianal disease.",
-   "Prescribing corticosteroids for long-term maintenance therapy, leading to significant side effects.",
-   "Failing to recognize and manage extraintestinal manifestations of Crohn's disease.",
-   "Not considering surgical intervention for fibrotic strictures or complex fistulas that are refractory to medical therapy.",
-   "Ignoring the impact of smoking on disease activity and relapse rates in Crohn's patients."
-  ],
-  "exam": [
-   "A patient with Crohn disease and terminal ileal resection develops macrocytic anemia and neurological deficits. Which specialized gastric and intestinal transport mechanism has been permanently lost? — The specialized transport mechanism for Vitamin B12 (cobalamin) absorption, which occurs primarily in the terminal ileum, has been lost. This absorption requires intrinsic factor secreted by gastric parietal cells, forming a complex that is then absorbed in the ileum.",
-   "A 40-year-old woman with Crohn's disease presents with a tender mass in the right lower quadrant and is scheduled for an ileocolic resection. Which pathological finding differentiates Crohn's disease from ulcerative colitis? — Transmural inflammation, skip lesions, and non-caseating granulomas are key pathological findings that differentiate Crohn's disease from ulcerative colitis. Ulcerative colitis typically involves superficial mucosal inflammation, is continuous, and lacks granulomas.",
-   "A 38-year-old woman with a history of Crohn disease presents with crampy abdominal pain, persistent vomiting, and obstipation. Which diagnostic finding best distinguishes a mechanical small bowel obstruction from an acute flare of Crohn's disease? — Imaging findings, particularly on abdominal X-ray or CT scan, showing dilated loops of small bowel with air-fluid levels proximal to a transition point, are highly suggestive of mechanical obstruction. An acute flare might show bowel wall thickening and inflammation but typically without the clear obstructive pattern.",
-   "A patient with fat malabsorption secondary to Crohn's disease exhibits areflexia and hemolytic anemia. Which fat-soluble vitamin acts primarily as an intracellular antioxidant? — Vitamin E (tocopherol) acts primarily as an intracellular antioxidant. Its deficiency can lead to neurological symptoms like areflexia and hemolytic anemia due to increased oxidative stress on red blood cell membranes.",
-   "A 45-year-old man develops a high-output enterocutaneous fistula following small bowel resection for Crohn's disease. Despite aggressive parenteral nutrition, the fistula fails to close spontaneously after six weeks. Which factor is most likely contributing to the failure of spontaneous closure? — Factors contributing to fistula non-closure include active Crohn's disease, distal obstruction, foreign body, radiation, infection/abscess, epithelialization of the tract, and malignancy (FRIEND mnemonic). Active inflammation and distal obstruction are very common in Crohn's.",
-   "A 29-year-old woman with Crohn's disease presents with an internal fistula communicating between the ileum and colon, accompanied by a localized intra-abdominal abscess. What is the characteristic pathological origin of such fistulas in Crohn's disease? — The characteristic pathological origin of fistulas in Crohn's disease is transmural inflammation. This inflammation extends through all layers of the bowel wall, leading to ulceration, perforation, and subsequent communication with adjacent organs or skin.",
-   "A 40-year-old man with a known history of Crohn's disease presents with symptoms of small-bowel obstruction due to abnormal narrowing of the intestinal lumen caused by chronic inflammation. What is the term for this abnormal narrowing? — The term for this abnormal narrowing of the intestinal lumen caused by chronic inflammation is a stricture. Strictures are a common complication of Crohn's disease, resulting from fibrosis and muscular hypertrophy in response to chronic inflammation.",
-   "A 45-year-old woman with Crohn's disease presents with a high transsphincteric fistula-in-ano. To preserve continence, which initial surgical intervention is most appropriate? — For a high transsphincteric fistula-in-ano in Crohn's disease, a seton placement is often the initial surgical intervention. This allows for drainage, prevents abscess formation, and promotes healing while minimizing damage to the sphincter muscles, thus preserving continence.",
-   "List and explain the main macroscopic and microscopic pathological differences between Ulcerative Colitis and Crohn's Disease. — Macroscopic differences: Crohn's has skip lesions (discontinuous involvement), transmural inflammation, cobblestoning, and creeping fat. UC has continuous involvement, superficial mucosal inflammation, and pseudopolyps. Microscopic differences: Crohn's has non-caseating granulomas, transmural inflammation, and lymphoid aggregates. UC has crypt abscesses, goblet cell depletion, and basal plasmacytosis.",
-   "Discuss the comprehensive approach to the investigation, clinical presentation, complications, and medical management of Inflammatory Bowel Disease, differentiating between Ulcerative Colitis and Crohn's Disease where appropriate. — This is a broad question. Investigations involve endoscopy with biopsy, cross-sectional imaging (CT/MRI enterography), lab tests (CBC, ESR, CRP, fecal calprotectin). Clinical presentation varies but includes abdominal pain, diarrhea, weight loss, and extraintestinal manifestations. Complications include strictures, fistulas, toxic megacolon (more UC), and malignancy. Medical management involves 5-ASAs (more UC), corticosteroids, immunomodulators (azathioprine, methotrexate), and biologics (anti-TNF, anti-integrin).",
-   "Describe the typical clinical features of Crohn’s disease. — Typical clinical features include chronic, often colicky, abdominal pain (especially right lower quadrant), chronic diarrhea (may or may not be bloody), weight loss, fatigue, and fever. Extraintestinal manifestations like arthritis, skin lesions (erythema nodosum, pyoderma gangrenosum), and ocular symptoms (uveitis, episcleritis) are also common.",
-   "Discuss the differences between ulcerative colitis and Crohn’s disease, covering pathology, clinical presentation, distribution, and management (medical and surgical). — Pathology: Crohn's is transmural, skip lesions, granulomas; UC is mucosal, continuous, no granulomas. Clinical presentation: Crohn's often RLQ pain, perianal disease, fistulas; UC often bloody diarrhea, tenesmus. Distribution: Crohn's any part of GI tract (mouth to anus), often terminal ileum; UC colon only, starting rectum. Management: Crohn's often requires immunomodulators/biologics, surgery for complications (strictures, fistulas); UC often responds to 5-ASAs, colectomy is curative.",
-   "What are the key history questions to ask a patient suspected of having Crohn's disease? — Key questions include detailed characterization of abdominal pain (location, quality, timing, relation to meals), bowel habits (frequency, consistency, presence of blood/mucus, nocturnal diarrhea), weight changes, fever, fatigue, and any perianal symptoms (pain, discharge, swelling). Also inquire about extraintestinal symptoms and family history of IBD.",
-   "Describe the abdominal examination for a patient with suspected Crohn's disease. — Inspection for distension, scars, or perianal skin tags/fissures. Palpation for tenderness (especially RLQ), masses (e.g., inflammatory phlegmon), or guarding. Percussion for tympany or dullness. Auscultation for bowel sounds (hyperactive in obstruction, diminished in peritonitis). A digital rectal examination is crucial to assess for perianal fistulas, abscesses, or strictures."
-  ],
-  "model": "gemini-2.5-flash",
-  "generatedAt": "2026-11-11",
-  "checked": "2026-11-11"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

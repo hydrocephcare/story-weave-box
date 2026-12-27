@@ -1,612 +1,427 @@
 {
  "medical": true,
+ "clinicalScope": "Normal hearing physiology in adults and children in East African and low-resource hospitals",
+ "title": "Physiology of Hearing",
  "subject": "Physiology",
- "summary": "Hearing converts sound waves into neural signals that the brain interprets as sound. It relies on outer, middle and inner ear structures and precise neural pathways. Disruption at any level can cause hearing loss or auditory hallucinations.",
+ "summary": "Hearing lets a person detect speech and sounds around them. Sound waves travel through the ear and are turned into nerve signals that the brain interprets as sound.",
  "aka": [
-  "Auditory perception",
-  "Acoustic sense"
+  "Auditory physiology",
+  "Sense of hearing"
+ ],
+ "glance": [
+  {
+   "a": "Sound path",
+   "b": "Outer ear to middle ear to cochlea to auditory nerve to brain"
+  },
+  {
+   "a": "Transduction",
+   "b": "Hair cells turn mechanical movement into electrical signals"
+  },
+  {
+   "a": "Rinne normal",
+   "b": "Air conduction greater than bone conduction"
+  },
+  {
+   "a": "Weber lateralises",
+   "b": "Sound heard better in the affected ear in conductive loss"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Hearing is a sensory modality that allows detection of vibrations in the air and their translation into electrical impulses for the brain.",
+   "h": "Overview and homeostasis",
+   "p": "Hearing detects sound and helps maintain awareness of the environment. The ear converts sound pressure into neural signals without changing body chemistry.",
    "b": [
-    "Essential for communication, safety and learning",
-    "Impaired hearing affects language development and quality of life"
+    "Sound enters the pinna and travels through the external auditory canal to the tympanic membrane",
+    "The tympanic membrane vibrates and moves the ossicular chain in the middle ear",
+    "The stapes footplate moves the oval window and creates waves in the cochlear fluid",
+    "The cochlea converts fluid waves into electrical signals in the auditory nerve",
+    "The brainstem and auditory cortex interpret pitch, loudness and location",
+    "Both ears work together to localise sound and separate speech from noise"
    ]
   },
   {
-   "h": "How it works",
-   "p": "Sound enters the external auditory canal, vibrates the tympanic membrane, is amplified by the ossicles, and moves fluid in the cochlea where hair cells transduce motion into nerve impulses.",
+   "h": "Normal physiology step by step",
+   "p": "Sound is collected, amplified, converted and perceived in a fixed sequence. Each stage depends on the previous one working normally.",
    "b": [
-    "Outer ear: pinna & canal collect sound",
-    "Middle ear: ossicles (malleus, incus, stapes) amplify",
-    "Inner ear: scala vestibuli, scala tympani, basilar membrane, hair cells",
-    "Auditory nerve carries signals to brainstem and auditory cortex"
+    "The pinna funnels sound into the external auditory canal toward the tympanic membrane",
+    "Sound waves make the tympanic membrane vibrate at the same frequency as the sound",
+    "The malleus, incus and stapes amplify vibrations and transmit them to the oval window",
+    "Oval window movement creates pressure waves in the perilymph of the scala vestibuli",
+    "The basilar membrane moves and deflects the stereocilia of the organ of Corti hair cells",
+    "Deflection opens mechanotransduction channels and generates receptor potentials in hair cells"
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Hair cells are the sensory receptors of the cochlea. Mechanical deflection is converted into an electrical signal by ion channel opening.",
+   "b": [
+    "Endolymph in the scala media is rich in potassium and low in sodium",
+    "Stereocilia deflection toward the tallest row opens non-selective cation channels",
+    "Potassium enters hair cells from endolymph and depolarises the cell",
+    "Depolarisation opens voltage-gated calcium channels at the basolateral membrane",
+    "Calcium entry triggers glutamate release onto afferent auditory nerve fibres",
+    "Inner hair cells provide the main afferent signal; outer hair cells amplify the basilar membrane response"
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "The cochlea adjusts its sensitivity through outer hair cell activity and efferent control. The brain can suppress or enhance signals from the ear.",
+   "b": [
+    "Outer hair cells change length in response to electrical signals and amplify basilar membrane movement",
+    "The medial olivocochlear efferent system reduces outer hair cell amplification when activated",
+    "The stria vascularis maintains the endocochlear potential and potassium-rich endolymph",
+    "The tensor tympani and stapedius muscles contract in response to loud sound",
+    "The acoustic reflex protects the inner ear from intense sound and improves signal detection",
+    "Efferent feedback helps focus attention on relevant sounds in noisy environments"
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Sound waves travel through air, then through the ear structures, and finally as nerve signals to the brain. The nervous system interprets these signals as meaningful sound.",
+   "b": [
+    "Outer ear collects sound and funnels it to the tympanic membrane, which vibrates in response to pressure changes.",
+    "Middle ear ossicles amplify vibrations and transfer them from the tympanic membrane to the oval window of the cochlea.",
+    "Inner ear cochlea contains the organ of Corti, where hair cells convert mechanical movement into electrical nerve impulses.",
+    "Vestibulocochlear nerve (cranial nerve VIII) carries auditory signals from the cochlea to the brainstem auditory nuclei.",
+    "Auditory cortex in the temporal lobe perceives and localises sound; damage here can cause cortical deafness despite intact ears.",
+    "Eustachian tube links middle ear to nasopharynx and equalises pressure so the tympanic membrane moves normally."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal hearing depends on intact sound conduction, hair-cell function, and neural transmission. Obstruction, infection, noise, ageing, and certain medicines can impair this process.",
+   "b": [
+    "Cerumen or foreign body in the external auditory canal blocks sound and causes conductive hearing loss.",
+    "Otitis media with effusion dampens ossicular movement and is common in children in crowded, low-resource settings.",
+    "Presbycusis is age-related loss of high-frequency hearing due to degeneration of cochlear hair cells and stria vascularis.",
+    "Chronic noise exposure damages outer hair cells in the organ of Corti, often causing a permanent high-frequency notch.",
+    "Ototoxic medicines such as aminoglycosides and loop diuretics can damage cochlear hair cells and the eighth nerve.",
+    "Conductive hearing loss improves when the blockage is removed; sensorineural loss is usually permanent."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Hearing loss occurs when sound cannot reach the cochlea or when the cochlea or nerve cannot convert sound into neural signals. The pattern of loss helps localise the site of dysfunction.",
+   "b": [
+    "Conductive hearing loss results from impaired transmission through the external or middle ear, with bone conduction better than air conduction.",
+    "Sensorineural hearing loss results from cochlear hair-cell or eighth-nerve damage, with air and bone conduction equally reduced.",
+    "Mixed hearing loss combines conductive and sensorineural mechanisms, for example chronic otitis media with presbycusis.",
+    "Otosclerosis fixes the stapes at the oval window, preventing efficient transfer of vibrations to the cochlear fluid.",
+    "Ménière disease involves endolymphatic hydrops, causing fluctuating hearing loss, tinnitus, and vertigo.",
+    "Acoustic neuroma compresses the vestibulocochlear nerve, often causing unilateral sensorineural loss and tinnitus."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Patients may report difficulty following conversations, needing louder volumes, or ringing in the ears. Onset may be sudden or gradual, and one or both ears may be affected.",
+   "b": [
+    "Conductive loss presents with muffled sound, ear fullness, and often improvement when background noise is reduced.",
+    "Sensorineural loss presents with difficulty understanding speech, especially in noise, and may include high-pitched tinnitus.",
+    "Sudden unilateral sensorineural hearing loss over hours to three days is an emergency requiring prompt assessment.",
+    "Rinne test: air conduction greater than bone conduction is normal; bone conduction greater than air conduction suggests conductive loss.",
+    "Weber test lateralises to the affected ear in conductive loss and to the unaffected ear in sensorineural loss.",
+    "Tuning-fork tests screen hearing but audiometry quantifies thresholds and distinguishes conductive from sensorineural loss."
    ],
    "t": [
     {
-     "a": "Pure‑tone audiometry",
-     "b": "What is the patient’s hearing threshold across frequencies? → Determines degree (mild‑profound) and type (conductive vs sensorineural) of loss"
+     "a": "Rinne and Weber tuning-fork tests",
+     "b": "Distinguish conductive from sensorineural hearing loss at the bedside without equipment."
     },
     {
-     "a": "Tympanometry",
-     "b": "Is middle‑ear pressure normal? → Detects middle‑ear effusion, eustachian tube dysfunction, or ossicular discontinuity"
-    },
-    {
-     "a": "Otoacoustic emissions (OAEs)",
-     "b": "Are outer hair cells functioning? → Absent OAEs suggest sensorineural loss; useful when audiometry unavailable"
+     "a": "Pure-tone audiometry",
+     "b": "Measures hearing thresholds across frequencies and confirms the type and degree of hearing loss."
     }
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The auditory system adapts via the acoustic reflex and central gain control, protecting the inner ear from loud sounds and maintaining sensitivity.",
+   "h": "Investigations and interpretation",
+   "p": "Hearing is tested at the bedside with conversation or whisper, then with tuning-fork tests if impairment is suspected. Results distinguish conductive from sensorineural loss and localise the problem.",
    "b": [
-    "Stapedial reflex reduces ossicular movement for loud sounds",
-    "Cochlear hair cells have active amplification via outer hair cell motility"
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Hearing loss can be conductive, sensorineural, or mixed, each with distinct pathophysiology and common causes, especially in low‑resource settings.",
-   "b": [
-    "Conductive: otitis media, cholesteatoma, tympanic perforation",
-    "Sensorineural: presbycusis, noise exposure, ototoxic drugs, meningitis, HIV‑related opportunistic infections, TB meningitis, malaria‑related cerebral involvement",
-    "Mixed: combination of above"
+    "Whisper test: stand behind patient, mask one ear, whisper numbers; correct repeat means hearing is adequate at that level.",
+    "Rinne test: place vibrating tuning fork on mastoid then near ear; air conduction normally exceeds bone conduction.",
+    "Weber test: place vibrating fork on forehead; sound lateralises to the affected ear in conductive loss and to the better ear in sensorineural loss.",
+    "Rinne negative means bone conduction is equal to or greater than air conduction and suggests conductive hearing loss.",
+    "Rinne positive with Weber lateralising to the opposite ear suggests sensorineural hearing loss in the tested ear.",
+    "Pure-tone audiometry measures hearing thresholds by frequency and confirms the type and degree of hearing loss."
    ],
    "t": [
     {
-     "a": "Serology for HIV/TB",
-     "b": "Is an infectious cause present? → Positive results guide antimicrobial therapy, crucial in endemic areas"
+     "a": "Whisper or conversation test",
+     "b": "Answers whether bedside hearing is impaired; failure to repeat whispered words suggests hearing loss."
     },
     {
-     "a": "MRI brain with inner‑ear protocol",
-     "b": "Is there retrocochlear pathology (e.g., acoustic neuroma, TB granuloma)? → Abnormalities require neurosurgical or medical referral"
+     "a": "Rinne test",
+     "b": "Answers whether air conduction exceeds bone conduction; normal is air conduction greater than bone conduction."
+    },
+    {
+     "a": "Weber test",
+     "b": "Answers whether sound lateralises; lateralises to affected ear in conductive loss, to better ear in sensorineural loss."
+    },
+    {
+     "a": "Pure-tone audiometry",
+     "b": "Answers exact thresholds by frequency; confirms conductive, sensorineural or mixed hearing loss."
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Early identification of hearing impairment prevents developmental delays, improves treatment adherence, and reduces morbidity from associated infections.",
+   "h": "Clinical applications",
+   "p": "Use bedside hearing tests on ward rounds to detect impairment early and decide whether referral is needed. Document which ear is affected and whether onset was sudden or gradual.",
    "b": [
-    "Unaddressed hearing loss in children → language delay, poor school performance",
-    "Adults with sudden sensorineural loss → risk of permanent deafness if untreated within 72 h"
-   ],
-   "t": [
-    {
-     "a": "Urgent oral steroids (e.g., prednisolone)",
-     "b": "Should steroids be started? → Indicated for idiopathic sudden sensorineural loss; improves recovery if given early"
-    },
-    {
-     "a": "Antibiotics for otitis media",
-     "b": "Is bacterial infection likely? → Amoxicillin first‑line; prevents chronic perforation and mastoiditis"
-    }
+    "Test both ears separately during routine examination, especially in older patients and those with ear discharge.",
+    "Sudden sensorineural hearing loss is an emergency; refer urgently for assessment and possible treatment.",
+    "Conductive loss may follow otitis media, wax impaction or tympanic membrane perforation; inspect the ear canal.",
+    "Sensorineural loss may result from noise exposure, ageing, ototoxic medicines or inner-ear disease.",
+    "Avoid labelling culturally normal experiences, such as hearing a deceased relative, as pathological hearing symptoms.",
+    "Use trained interpreters and local language expressions when assessing hearing in diverse communities."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on differentiating conductive vs sensorineural loss, recognizing red‑flag symptoms, and knowing first‑line investigations.",
+   "h": "Common misconceptions",
+   "p": "Not every patient who appears inattentive has hearing loss, and hearing voices is not the same as reduced hearing ability.",
    "b": [
-    "Rinne test: bone > air = conductive loss",
-    "Weber test: lateralizes to affected ear in conductive loss, to better ear in sensorineural loss",
-    "Sudden unilateral loss → treat as emergency"
+    "Hearing loss is a sensory disorder, not a behavioural or psychosocial problem.",
+    "Repeated gestures or answering unseen voices may reflect hallucinations rather than impaired hearing.",
+    "A normal whisper test does not exclude mild high-frequency hearing loss detected by audiometry.",
+    "Bone conduction greater than air conduction is abnormal and indicates conductive loss, not better hearing.",
+    "Weber lateralisation alone cannot diagnose the cause; combine with Rinne and ear examination.",
+    "Hearing a deceased relative after bereavement may be culturally normal and is not automatically a symptom."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Begin with history: onset, laterality, discharge, pain, noise exposure and ototoxic drug use. Then examine ears and perform hearing and tuning-fork tests.",
+   "b": [
+    "Ask about ear discharge, pain, tinnitus, vertigo, recent upper respiratory infection and head trauma.",
+    "Inspect pinna and ear canal for wax, discharge, perforation or inflammation using an otoscope if available.",
+    "Perform whisper test in each ear separately with the other ear masked by the examiner.",
+    "Use a 512 Hz tuning fork for Rinne and Weber; record air versus bone conduction and lateralisation.",
+    "Document results as right and left ear findings, not simply “hearing intact.”",
+    "Refer to audiology or ENT when tests are abnormal or sudden sensorineural loss is suspected."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden unilateral hearing loss",
-  "Persistent otorrhea with fever",
-  "Severe otalgia with facial nerve palsy"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the difference between conductive and sensorineural hearing loss?",
-   "a": "Conductive loss stems from problems in the outer/middle ear; sensorineural loss originates in the inner ear or auditory nerve."
+   "q": "How is hearing tested at the bedside?",
+   "a": "Test hearing by conversation or whisper. If impaired, perform Rinne and Weber tests using a tuning fork."
   },
   {
-   "q": "Why is pure‑tone audiometry essential?",
-   "a": "It quantifies hearing thresholds across frequencies, allowing classification of loss severity and type."
+   "q": "What does a normal Rinne test show?",
+   "a": "Air conduction is greater than bone conduction in both ears."
   },
   {
-   "q": "Can infections cause permanent hearing loss?",
-   "a": "Yes; meningitis, TB, and severe otitis media can damage hair cells or the auditory nerve irreversibly."
+   "q": "What does Rinne show in conductive hearing loss?",
+   "a": "Bone conduction exceeds air conduction in the affected ear."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of sensorineural hearing loss and list two common causes in low‑resource settings.",
-  "Interpret Rinne and Weber test results in a patient with unilateral ear pain.",
-  "Outline the urgent management steps for sudden sensorineural hearing loss."
+  "Describe how to test hearing at the bedside — Start with conversation or whisper; if impaired, use Rinne and Weber tests with a tuning fork.",
+  "How do you perform the Rinne test — Place the tuning fork on the mastoid bone until sound fades, then hold it near the ear canal; compare bone conduction with air conduction.",
+  "What is a normal Rinne result — Air conduction is greater than bone conduction in both ears.",
+  "What does Rinne indicate in conductive hearing loss — Bone conduction exceeds air conduction in the affected ear.",
+  "What does Weber test show in conductive hearing loss — Sound lateralizes to the affected ear.",
+  "What does Weber test show in sensorineural hearing loss — Sound lateralizes to the unaffected ear.",
+  "How do you distinguish conductive from sensorineural hearing loss — Use Rinne and Weber together; conductive loss has bone conduction greater than air conduction and sound lateralizes to the affected ear.",
+  "Why avoid ototoxic medicines when hearing is already impaired — They can worsen permanent sensorineural hearing loss.",
+  "Which medicines are associated with hearing loss — Aminoglycosides and loop diuretics can cause ototoxicity; azithromycin is also associated with hearing loss.",
+  "How should culturally normal hearing experiences be assessed — Use interpreters, learn local expressions, and do not label experiences such as hearing a deceased relative after a death as symptoms."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old farmer complains of muffled sounds when walking into a wind‑filled field. On examination, the Weber test lateralises to the right ear and the Rinne test is negative in the right ear. What is the most likely diagnosis?",
+   "o": [
+    "Sensorineural hearing loss",
+    "Conductive hearing loss",
+    "Mixed hearing loss",
+    "Central auditory processing disorder",
+    "Tinnitus"
+   ],
+   "a": 1,
+   "e": "Negative Rinne (BC > AC) and lateralising Weber indicate conductive loss in the right ear. Sensorineural loss would give positive Rinne and non‑lateralising Weber."
+  },
+  {
+   "q": "During a routine ward round, a nurse asks a patient to repeat the digits 1 to 5. The patient repeats 1, 3, 5 correctly but mishears 2 and 4. Which part of the auditory pathway is most likely affected?",
+   "o": [
+    "Outer ear",
+    "Middle ear",
+    "Inner ear hair cells",
+    "Auditory nerve",
+    "Central auditory cortex"
+   ],
+   "a": 3,
+   "e": "Difficulty repeating digits suggests a central auditory processing problem, not a peripheral hearing loss."
+  },
+  {
+   "q": "A patient with chronic otitis media has a Rinne test that is positive in the left ear but negative in the right ear. Which of the following investigations would best confirm the underlying cause?",
+   "o": [
+    "Pure‑tone audiometry",
+    "Tympanometry",
+    "MRI of the temporal bone",
+    "CT scan of the temporal bone",
+    "Audiologic speech discrimination test"
+   ],
+   "a": 0,
+   "e": "Pure‑tone audiometry quantifies hearing thresholds and distinguishes conductive from sensorineural loss. Tympanometry is useful but does not give threshold levels."
+  },
+  {
+   "q": "Which of the following best explains why bone conduction can be heard through a tuning fork placed on the mastoid?",
+   "o": [
+    "It bypasses the outer ear and middle ear, stimulating the cochlea directly",
+    "It stimulates the auditory nerve directly",
+    "It amplifies sound via the ossicular chain",
+    "It increases the air pressure in the ear canal",
+    "It reduces the effect of ambient noise"
+   ],
+   "a": 0,
+   "e": "Bone conduction vibrates the skull, directly stimulating the cochlea, bypassing the outer and middle ear."
+  },
+  {
+   "q": "A 30‑year‑old woman presents with sudden, unilateral hearing loss after a viral upper respiratory infection. Which of the following is the most appropriate initial management step?",
+   "o": [
+    "Start oral prednisone immediately",
+    "Refer for cochlear implant",
+    "Order a CT scan of the temporal bone",
+    "Begin antiviral therapy",
+    "Schedule a hearing aid fitting"
+   ],
+   "a": 0,
+   "e": "High‑dose oral steroids are first‑line for sudden sensorineural hearing loss. Imaging and implants are not first steps."
+  },
+  {
+   "q": "In a low‑resource setting, a clinician uses a tuning fork to assess hearing. Which statement best describes the interpretation of a negative Rinne test?",
+   "o": [
+    "Air conduction is better than bone conduction",
+    "Bone conduction is better than air conduction",
+    "Both conductances are equal",
+    "The patient has no hearing loss",
+    "The test is inconclusive"
+   ],
+   "a": 1,
+   "e": "Negative Rinne means BC > AC, indicating conductive hearing loss. Positive Rinne means AC > BC, normal or sensorineural loss."
+  },
+  {
+   "q": "A patient has reduced hearing. On testing, bone conduction is heard longer than air conduction in the affected ear. What type of hearing loss is this?",
+   "o": [
+    "Sensorineural",
+    "Conductive",
+    "Mixed",
+    "Central",
+    "Functional"
+   ],
+   "a": 1,
+   "e": "Bone conduction exceeding air conduction indicates conductive hearing loss. Sensorineural loss shows air conduction greater than bone conduction but both reduced."
+  },
+  {
+   "q": "A patient has reduced hearing. Air conduction is greater than bone conduction in both ears, but both are diminished. What type of hearing loss is this?",
+   "o": [
+    "Conductive",
+    "Sensorineural",
+    "Mixed",
+    "Central",
+    "Normal"
+   ],
+   "a": 1,
+   "e": "Air conduction greater than bone conduction with both reduced indicates sensorineural hearing loss. Conductive loss shows bone conduction greater than air conduction."
+  },
+  {
+   "q": "A patient reports hearing loss after starting long-term azithromycin for frequent exacerbations. What adverse effect is associated with this drug?",
+   "o": [
+    "QT prolongation and hearing loss",
+    "Hepatotoxicity",
+    "Renal failure",
+    "Hyperglycaemia",
+    "Hypertension"
+   ],
+   "a": 0,
+   "e": "Azithromycin can cause QT prolongation and hearing loss. The other options are not characteristic adverse effects of this macrolide."
+  },
+  {
+   "q": "A patient with long-term azithromycin prophylaxis develops hearing loss. What should be checked before continuing therapy?",
+   "o": [
+    "Non-tuberculous mycobacteria",
+    "Blood glucose",
+    "Liver enzymes",
+    "Serum creatinine",
+    "Thyroid function"
+   ],
+   "a": 0,
+   "e": "Non-tuberculous mycobacteria should be excluded before long-term azithromycin prophylaxis. The other tests are not required specifically for this indication."
+  },
+  {
+   "q": "A patient reports hearing a deceased relative after a bereavement. How should this be interpreted clinically?",
+   "o": [
+    "Always a psychotic symptom",
+    "May be culturally normal and not a symptom",
+    "Requires immediate antipsychotics",
+    "Indicates dementia",
+    "Requires EEG"
+   ],
+   "a": 1,
+   "e": "Hearing a deceased relative after bereavement can be a culturally normal experience and should not automatically be labelled a symptom. Antipsychotics are not indicated solely for this."
+  },
+  {
+   "q": "A patient with hearing loss is seen in a low-resource setting. What is the first bedside assessment?",
+   "o": [
+    "Conversation or whisper hearing test",
+    "Pure tone audiometry",
+    "CT scan",
+    "MRI",
+    "Referral only"
+   ],
+   "a": 0,
+   "e": "Bedside hearing assessment begins with conversation or whisper testing. Formal audiometry and imaging are reserved for cases where initial testing confirms impairment or suggests specific pathology."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe how to perform the Rinne test and state the normal result.",
+   "marks": 5,
+   "answer": "Place a vibrating tuning fork on the mastoid bone until the patient no longer hears it, then move it next to the external auditory canal. Ask when the sound stops. In a normal ear air conduction is greater than bone conduction, so the sound is heard again after it is no longer heard through bone."
+  },
+  {
+   "q": "Explain the difference between conductive and sensorineural hearing loss using Rinne and Weber findings.",
+   "marks": 5,
+   "answer": "Conductive loss: bone conduction exceeds air conduction in the affected ear on Rinne; Weber lateralises to the affected ear. Sensorineural loss: air conduction remains greater than bone conduction on Rinne; Weber lateralises to the unaffected ear."
+  },
+  {
+   "q": "List four common causes of hearing loss in a low-resource East African hospital.",
+   "marks": 5,
+   "answer": "Impacted wax, chronic suppurative otitis media, ototoxic medicines such as aminoglycosides, noise-induced hearing loss, presbycusis, and meningitis complications."
+  },
+  {
+   "q": "Outline bedside assessment of a patient who reports reduced hearing.",
+   "marks": 5,
+   "answer": "Ask about onset, laterality, discharge, pain, tinnitus, vertigo and medication exposure. Inspect the ear canal, test hearing by conversation or whisper, then perform Rinne and Weber tests with a tuning fork if impairment is found."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the physiology of hearing and the clinical approach to a patient with hearing loss.",
+   "marks": 20,
+   "answer": "**Sound conduction and transduction (5 marks)** Sound waves enter the external auditory canal and vibrate the tympanic membrane. The ossicles amplify and transmit these vibrations to the oval window of the cochlea. Movement of the basilar membrane deflects hair cells in the organ of Corti, generating nerve impulses carried by the cochlear nerve to the auditory cortex. **Causes of hearing loss (5 marks)** Conductive causes include impacted wax, otitis externa, tympanic membrane perforation, otitis media and ossicular fixation. Sensorineural causes include presbycusis, noise exposure, ototoxic medicines, meningitis, Ménière disease and acoustic neuroma. Mixed loss combines both mechanisms. **Clinical features and examination (5 marks)** Patients may report difficulty following conversation, turning one ear toward the speaker, social withdrawal or tinnitus. Examination includes otoscopy and bedside hearing testing by conversation or whisper. If impaired, perform Rinne and Weber tests with a tuning fork to distinguish conductive from sensorineural loss. **Investigations and management (5 marks)** Audiometry confirms the type and degree of loss. Tympanometry assesses middle-ear function. Management depends on cause: wax removal, treatment of ear disease, avoidance of ototoxins, hearing aids or cochlear implantation where available. **Complications (5 marks)** Untreated hearing loss can cause impaired communication, reduced school or work performance, social isolation, depression and reduced quality of life. In children it may delay speech and language development."
+  }
  ],
  "related": [
-  "Ear anatomy",
-  "Otitis media",
-  "Presbycusis",
-  "Acoustic neuroma",
+  "Rinne test",
+  "Weber test",
+  "Conductive hearing loss",
+  "Sensorineural hearing loss",
   "Ototoxicity",
-  "Audiology"
+  "Tuning fork examination",
+  "Cultural safety in clinical assessment",
+  "Auditory physiology"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic otologic exam differentiate conductive from sensorineural loss and identify red‑flag pathology.",
-    "b": [
-     "Onset (sudden vs gradual) and duration of hearing change.",
-     "Unilateral vs bilateral involvement; any associated otalgia, otorrhea, vertigo, tinnitus or aural fullness.",
-     "Exposure history: loud noise, ototoxic drugs (aminoglycosides, loop diuretics, chemotherapy), HIV status, TB treatment, pregnancy, head trauma.",
-     "Developmental milestones in children; language acquisition; school performance.",
-     "Family history of early‑onset hearing loss or genetic syndromes.",
-     "Previous ear surgery, tympanostomy tubes, or chronic ear discharge.",
-     "Systemic symptoms: fever, rash, weight loss (suggesting infection or malignancy)."
-    ],
-    "t": [
-     {
-      "a": "Inspection of external ear and canal",
-      "b": "Detects deformities, discharge, or cerumen blockage; a normal appearance does not exclude middle‑ear disease."
-     },
-     {
-      "a": "Otoscopic examination",
-      "b": "Assesses tympanic membrane mobility, color, perforation, retraction pocket, cholesteatoma; cannot quantify degree of conductive loss."
-     },
-     {
-      "a": "Tuning‑fork Rinne test (512 Hz)",
-      "b": "Compares air‑ vs bone‑conduction; air > bone (positive) = normal or sensorineural; bone > air (negative) = conductive. Does not grade severity."
-     },
-     {
-      "a": "Tuning‑fork Weber test (512 Hz)",
-      "b": "Places fork on forehead; lateralisation to affected ear suggests conductive loss, to better ear suggests sensorineural loss. Cannot differentiate mixed loss."
-     },
-     {
-      "a": "Weber with bone‑conduction masking (if available)",
-      "b": "Helps confirm unilateral sensorineural loss when Weber lateralises to the better ear; not feasible at bedside without equipment."
-     },
-     {
-      "a": "Tympanometry (if portable device present)",
-      "b": "Classifies middle‑ear pressure: Type A (normal), Type B (fluid or perforation), Type C (negative pressure). Absence of equipment limits assessment."
-     },
-     {
-      "a": "Speech discrimination test (simple word list)",
-      "b": "Patient repeats words at comfortable level; percentage correct estimates functional hearing. Not a precise audiometric measure."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations based on bedside findings; each test answers a specific diagnostic question.",
-    "b": [
-     "When conductive loss is suspected, confirm middle‑ear status and rule out ossicular fixation.",
-     "When sensorineural loss is suspected, evaluate cochlear vs retrocochlear pathology.",
-     "In children or pregnant women, prioritize non‑invasive, radiation‑free tests."
-    ],
-    "t": [
-     {
-      "a": "Pure‑tone audiometry (PTA)",
-      "b": "Quantifies air‑ and bone‑conduction thresholds across frequencies; conductive loss shows air‑bone gap ≥10 dB, sensorineural loss shows parallel elevation. If unavailable, use bedside tuning‑fork comparison."
-     },
-     {
-      "a": "Otoacoustic emissions (OAEs)",
-      "b": "Detects outer‑hair‑cell function; absent OAEs indicate cochlear (sensorineural) loss. Normal OAEs with hearing loss suggest retrocochlear lesion."
-     },
-     {
-      "a": "Auditory brainstem response (ABR)",
-      "b": "Assesses neural conduction time; prolonged latencies point to retrocochlear (e.g., vestibular schwannoma) pathology. Normal ABR does not exclude cochlear loss."
-     },
-     {
-      "a": "CT temporal bone",
-      "b": "Shows ossicular chain integrity, cholesteatoma, otosclerosis, or mastoid disease; indicated when conductive loss persists despite normal tympanometry."
-     },
-     {
-      "a": "MRI brain with internal auditory canal protocol",
-      "b": "Detects vestibular schwannoma, demyelinating lesions, or central lesions causing sensorineural loss. Use when ABR abnormal or sudden unilateral loss with no middle‑ear cause."
-     },
-     {
-      "a": "Serum PCR for congenital CMV (urine or saliva within first 3 weeks)",
-      "b": "Definitive test for CMV‑related sensorineural loss in infants with microcephaly and periventricular calcifications. If unavailable, rely on clinical picture and consider referral."
-     },
-     {
-      "a": "Serology for syphilis (RPR/VDRL) and HIV testing",
-      "b": "Identifies infectious causes of sensorineural loss; positive result prompts antimicrobial therapy. If tests not on site, send to reference lab."
-     },
-     {
-      "a": "Blood glucose and HbA1c",
-      "b": "Screen for diabetic microvascular disease contributing to sensorineural loss. Manage hyperglycaemia if abnormal."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates audiometric thresholds, laterality, and aetiology to guide management.",
-    "b": [
-     "Conductive hearing loss: air‑bone gap ≥10 dB on PTA; bone‑conduction thresholds normal (<25 dB).",
-     "Sensorineural hearing loss: air‑ and bone‑conduction thresholds parallel, both ≥25 dB.",
-     "Mixed hearing loss: air‑bone gap ≥10 dB with elevated bone thresholds.",
-     "Mild loss: 26‑40 dB; moderate: 41‑55 dB; moderately severe: 56‑70 dB; severe: 71‑90 dB; profound: >90 dB.",
-     "Sudden sensorineural loss: ≥30 dB drop in ≥3 contiguous frequencies within ≤72 h.",
-     "Presbycusis: bilateral, high‑frequency (>2 kHz) loss, gradual onset after age 60."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Certain pathologies mimic conductive or sensorineural loss; targeted questions and tests separate them.",
-    "t": [
-     {
-      "a": "Otitis media with effusion vs otosclerosis",
-      "b": "Both give conductive loss; tympanometry Type B (fluid) suggests effusion, Type A with stapedial reflex absent suggests otosclerosis."
-     },
-     {
-      "a": "Menière’s disease vs vestibular migraine",
-      "b": "Fluctuating low‑frequency loss, tinnitus, aural fullness point to Menière’s; vestibular migraine may have normal audiogram. MRI helps exclude retrocochlear lesions."
-     },
-     {
-      "a": "Retrocochlear tumour (vestibular schwannoma) vs severe sensorineural loss",
-      "b": "ABR prolonged inter‑peak latencies or absent waves suggest tumour; normal OAEs with poor speech discrimination raise suspicion."
-     },
-     {
-      "a": "Congenital CMV vs congenital rubella",
-      "b": "Both cause sensorineural loss and calcifications; CMV PCR from urine is definitive; rubella IgM may be supportive but less specific."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures rapid treatment of acute loss and long‑term care of chronic impairment.",
-    "b": [
-     "1. Confirm type of loss with tuning‑fork (Rinne, Weber) and bedside otoscopy; differentiate conductive vs sensorineural.",
-     "2. For sudden unilateral sensorineural loss (<72 h), start high‑dose oral prednisone; add oral antiviral if viral aetiology suspected.",
-     "3. If no improvement after 5‑7 days, consider intratympanic dexamethasone or methylprednisolone injection.",
-     "4. Conduct audiometry to document baseline thresholds; repeat at 1 month and then annually for chronic cases.",
-     "5. For chronic conductive loss, treat underlying cause (e.g., antibiotics for otitis media, surgical repair of perforation, ossiculoplasty).",
-     "6. Refer to otolaryngology if: persistent conductive loss >30 dB, cholesteatoma suspected, facial nerve palsy, or failed medical therapy.",
-     "7. Provide hearing rehabilitation: hearing aids for moderate‑severe sensorineural loss, bone‑anchored devices for conductive loss when surgery not feasible.",
-     "8. Counsel on ototoxic drug avoidance, noise protection, and regular follow‑up."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Steroids are first‑line for sudden sensorineural loss but have important adverse profiles.",
-    "b": [
-     "Systemic prednisone: may cause hyperglycaemia, hypertension, gastric irritation; monitor blood glucose in diabetics and give proton‑pump inhibitor if ulcer risk.",
-     "Intratympanic dexamethasone: rare tympanic membrane perforation; if perforation occurs, apply topical antibiotic and refer for repair.",
-     "Aminoglycoside antibiotics (e.g., gentamicin) used for severe otitis media: risk of irreversible sensorineural loss; avoid in patients with existing hearing impairment.",
-     "Loop diuretics (e.g., furosemide) can precipitate acute cochlear toxicity; ensure serum electrolytes are normal and use lowest effective dose.",
-     "Antiretroviral drugs (e.g., didanosine) have reported ototoxicity; monitor audiogram annually in HIV patients on these agents."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise red‑flag features that demand urgent specialist input.",
-    "b": [
-     "Progressive conductive loss with foul‑smelling otorrhoea and retraction pocket → suspect cholesteatoma; arrange CT temporal bone and urgent ENT review.",
-     "Sudden sensorineural loss >30 dB across three frequencies persisting >7 days despite steroids → consider retrocochlear pathology; order MRI brain with contrast.",
-     "Persistent vertigo, facial nerve weakness, or severe tinnitus with hearing loss → possible labyrinthine fistula; avoid Valsalva, refer immediately.",
-     "Rapidly worsening hearing in pregnancy with negative Rinne bilaterally → suspect otosclerosis; arrange audiometry and consider referral for stapedectomy after delivery.",
-     "Uncontrolled HIV with opportunistic ear infections leading to mixed loss → start appropriate antimicrobial therapy and refer for audiologic rehabilitation."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Various systemic conditions modify presentation, investigations, and treatment choices.",
-    "b": [
-     "HIV: higher rates of chronic otitis media, CMV‑related sensorineural loss; PCR from urine or saliva is definitive for congenital CMV, not IgM alone.",
-     "TB meningitis can cause bilateral sensorineural loss; CSF analysis and GeneXpert guide anti‑TB therapy.",
-     "Malnutrition lowers serum albumin, affecting middle‑ear pressure regulation; treat nutritional deficiency alongside infection.",
-     "Pregnancy increases vascularity of the stapes footplate, worsening otosclerosis; avoid ototoxic drugs and defer surgery until postpartum.",
-     "Diabetes: hyperglycaemia worsens steroid‑induced glucose spikes; monitor glucose closely when prescribing oral prednisone.",
-     "Herbal remedies containing aristolochic acid or high‑dose quinine can be ototoxic; obtain a thorough medication history.",
-     "Renal failure impairs clearance of aminoglycosides; dose‑adjust or avoid these agents.",
-     "Advanced age: presbycusis common; differentiate from treatable conductive components before fitting hearing aids."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor assessment and therapy to the patient’s context and resources.",
-    "b": [
-     "Children: use age‑appropriate audiometry (visual reinforcement audiometry, ABR); avoid ototoxic antibiotics; schedule hearing aid fitting before language milestones are missed.",
-     "Pregnancy: prioritize oral steroids over intratympanic injections; counsel on noise avoidance; defer elective middle‑ear surgery until after delivery.",
-     "Elderly: screen for presbycusis with pure‑tone audiometry; consider cognitive status before hearing‑aid training; monitor for steroid‑induced hypertension.",
-     "People with HIV: perform PCR for CMV in congenital cases; screen for opportunistic ear infections; coordinate with infectious disease team for drug interactions.",
-     "Low‑resource settings: use portable audiometer or smartphone‑based hearing test; treat otitis media with oral amoxicillin; refer for hearing aid donation programmes when needed."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions to test mastery of the deep notes.",
-    "t": [
-     {
-      "a": "Describe the step‑by‑step bedside technique for Rinne and Weber tests and interpret a negative Rinne with Weber laterali",
-      "b": "Rinne: place 512 Hz fork on mastoid, wait for fade, then near canal; compare air vs bone. Negative Rinne means bone > air → conductive loss. Weber lateralising to right indicates conductive loss in right ear."
-     },
-     {
-      "a": "A pregnant woman has bilateral conductive loss and a stiff ‘As’ tympanogram. What is the most likely structural abnormal",
-      "b": "Stapes footplate fixation (otosclerosis) causing reduced compliance; confirmed by absent stapedial reflex."
-     },
-     {
-      "a": "List two common causes of sensorineural loss in low‑resource hospitals and the pathophysiologic mechanism for each.",
-      "b": "Presbycusis – age‑related loss of hair‑cell function; Noise exposure – mechanical damage to outer hair cells and synaptic loss."
-     },
-     {
-      "a": "What is the definitive laboratory test for congenital CMV infection causing microcephaly and hearing loss?",
-      "b": "PCR detection of CMV DNA from urine or saliva collected within the first three weeks of life."
-     },
-     {
-      "a": "Outline the monitoring schedule for a patient with chronic sensorineural loss after initial treatment.",
-      "b": "Audiogram at 1 month, then annually; review ototoxic drug exposure and renal function each visit."
-     },
-     {
-      "a": "A patient on gentamicin develops new tinnitus and high‑frequency loss. What immediate action is required?",
-      "b": "Stop gentamicin, obtain baseline audiogram, consider alternative antibiotic, and monitor renal function."
-     },
-     {
-      "a": "Explain why ABR latency alone does not differentiate conductive from sensorineural loss.",
-      "b": "ABR latency may be normal in cochlear loss but prolonged in retrocochlear lesions; it does not reflect middle‑ear conduction."
-     },
-     {
-      "a": "When should intratympanic steroids be considered for sudden sensorineural loss?",
-      "b": "If oral steroids fail to improve hearing after 5‑7 days, or if contraindications to systemic steroids exist."
-     },
-     {
-      "a": "Identify the histopathological hallmark of Ménière’s disease.",
-      "b": "Endolymphatic hydrops – distended scala media with ruptured Reissner’s membrane."
-     },
-     {
-      "a": "What screening protocol is recommended for hearing in well‑child visits up to age 5?",
-      "b": "Otoacoustic emissions or automated ABR at newborn, then age‑appropriate pure‑tone screening at 9 months, 18 months, and annually thereafter."
-     }
-    ],
-    "b": []
-   }
-  ],
-  "facts": [
-   "Normal air‑bone gap ≤10 dB across frequencies indicates no conductive loss.",
-   "Sensorineural loss: air‑ and bone‑conduction thresholds parallel, both ≥30 dB.",
-   "Conductive loss: bone‑conduction better than air‑conduction by ≥15 dB (positive Rinne).",
-   "Presbycusis typically begins >60 years with high‑frequency loss >2 kHz.",
-   "Sudden sensorineural hearing loss is defined as ≥30 dB loss in ≥3 contiguous frequencies within 72 h.",
-   "Intratympanic steroids are considered if oral therapy fails after 7‑10 days.",
-   "Annual audiometry is recommended for chronic sensorineural loss monitoring.",
-   "Weber lateralises to the side of conductive loss, to the better ear in sensorineural loss.",
-   "Acoustic reflex threshold >100 dB SPL suggests severe cochlear damage."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define conductive hearing loss and give two common low‑resource causes.",
-    "a": "Conductive loss is reduced air‑conduction with normal bone‑conduction; common causes are chronic otitis media with effusion and tympanic membrane perforation.",
-    "hot": true
-   },
-   {
-    "q": "What bedside steps are required for a Rinne test and how do you interpret a negative result?",
-    "a": "Place 512 Hz fork on mastoid until sound fades, then near the ear canal; if bone > air (negative Rinne) it indicates conductive loss on that side.",
-    "hot": true
-   },
-   {
-    "q": "Explain why the Weber test lateralises to the affected ear in conductive loss.",
-    "a": "The conductive ear conducts bone vibration more efficiently, so the patient perceives the tone louder on that side.",
-    "hot": true
-   },
-   {
-    "q": "A pregnant woman has bilateral conductive loss with negative Rinne bilaterally. What structural abnormality explains this?",
-    "a": "Hormone‑induced mucosal edema of the Eustachian tube leading to middle‑ear effusion (otitis media with effusion).",
-    "past": true
-   },
-   {
-    "q": "What is the most definitive laboratory test for congenital CMV causing microcephaly and sensorineural loss?",
-    "a": "PCR detection of CMV DNA from urine or saliva collected within the first three weeks of life.",
-    "past": true
-   },
-   {
-    "q": "List the urgent management steps for sudden unilateral sensorineural hearing loss.",
-    "a": "Start high‑dose oral prednisone within 2 weeks, counsel on avoiding ototoxic drugs, arrange audiometry, consider intratympanic steroids if no improvement after 7‑10 days.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Why is ABR latency not a reliable sole marker of sensorineural loss?",
-    "a": "ABR may be normal in cochlear loss but prolonged or absent in retrocochlear pathology; thresholds and OAEs give a fuller picture."
-   },
-   {
-    "q": "Describe the acoustic reflex and its clinical relevance.",
-    "a": "Stapedial muscle contracts in response to loud sounds, reducing ossicular movement; absent reflex suggests severe cochlear loss or facial nerve lesion."
-   },
-   {
-    "q": "What histopathology characterises Menière’s disease?",
-    "a": "Endolymphatic hydrops – distended Reissner’s membrane with excess endolymph in the scala media.",
-    "past": true
-   },
-   {
-    "q": "A patient with chronic suppurative otitis media shows a deep retraction pocket. What pathology is expected on microscopy?",
-    "a": "Squamous epithelium with keratin debris and possible cholesteatoma formation.",
-    "past": true
-   },
-   {
-    "q": "How does HIV infection modify the presentation of sensorineural hearing loss?",
-    "a": "HIV can cause opportunistic infections (CMV, syphilis) and ototoxic antiretrovirals, leading to rapid, bilateral loss often at higher frequencies."
-   },
-   {
-    "q": "When tympanometry shows a stiff ‘As’ curve and absent stapedial reflex, what diagnosis is most likely?",
-    "a": "Otospongiosis (otosclerosis) causing stapes fixation.",
-    "past": true
-   },
-   {
-    "q": "What are the key history questions for a child with suspected hearing loss?",
-    "a": "Ask about delayed speech, noisy environment, recurrent otitis media, family history of deafness, exposure to ototoxic drugs, and maternal infections during pregnancy."
-   },
-   {
-    "q": "Why should intratympanic steroids not be given within the first 48 h of sudden loss?",
-    "a": "Early oral steroids are more effective; premature intratympanic injection adds procedural risk without proven benefit."
-   },
-   {
-    "q": "What is the recommended frequency of audiometric monitoring for chronic sensorineural loss?",
-    "a": "Annually, unless there is a change in symptoms or exposure to ototoxic agents."
-   },
-   {
-    "q": "Explain the difference between OAEs and ABR in evaluating hearing loss.",
-    "a": "OAEs assess outer‑hair‑cell function and are absent in cochlear loss; ABR evaluates neural conduction and can detect retrocochlear lesions."
-   },
-   {
-    "q": "What bedside test cannot differentiate between sensorineural and central auditory pathway lesions?",
-    "a": "Weber test alone; it lateralises but does not identify retrocochlear versus central pathology."
-   },
-   {
-    "q": "In a low‑resource setting without audiometry, how can you screen for conductive loss?",
-    "a": "Use tuning‑fork tests (Rinne and Weber) and otoscopic inspection for tympanic membrane abnormalities."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 28‑year‑old woman in her third trimester reports progressive hearing loss. Tuning‑fork testing shows a negative Rinne bilaterally. Which is the most likely cause?",
-    "o": [
-     "Presbycusis",
-     "Otospongiosis",
-     "Noise‑induced SNHL",
-     "Hormone‑induced middle‑ear effusion"
-    ],
-    "a": 3,
-    "e": "Pregnancy hormones cause Eustachian tube edema leading to conductive loss.",
-    "past": true
-   },
-   {
-    "q": "Which test is definitive for confirming congenital CMV infection in a newborn with microcephaly and hearing loss?",
-    "o": [
-     "PCR of urine within 3 weeks",
-     "Serum IgM ELISA",
-     "Chest X‑ray",
-     "Auditory brainstem response"
-    ],
-    "a": 0,
-    "e": "PCR of urine or saliva is the gold standard for congenital CMV.",
-    "past": true
-   },
-   {
-    "q": "A patient presents with unilateral sudden SNHL, tinnitus and aural fullness. Which management step is first?",
-    "o": [
-     "Intratympanic steroids immediately",
-     "High‑dose oral prednisone",
-     "Observation for 2 weeks",
-     "Referral for cochlear implant"
-    ],
-    "a": 1,
-    "e": "Oral prednisone started within 2 weeks is first‑line.",
-    "past": true
-   },
-   {
-    "q": "Tympanometry shows a shallow ‘Ad’ curve. What does this indicate?",
-    "o": [
-     "Stapes fixation",
-     "Middle‑ear effusion",
-     "Hypermobile tympanic membrane",
-     "Normal middle ear"
-    ],
-    "a": 2,
-    "e": "‘Ad’ denotes a highly compliant system, typical of ossicular discontinuity or tympanic membrane perforation."
-   },
-   {
-    "q": "Which histopathological finding is characteristic of Menière’s disease?",
-    "o": [
-     "Endolymphatic hydrops",
-     "Ossicular erosion",
-     "Granulomatous inflammation",
-     "Squamous metaplasia"
-    ],
-    "a": 0,
-    "e": "Distended Reissner’s membrane reflects endolymphatic hydrops.",
-    "past": true
-   },
-   {
-    "q": "A child with chronic otitis media has a deep retraction pocket. What is the most likely complication?",
-    "o": [
-     "Otospongiosis",
-     "Presbycusis",
-     "Acoustic neuroma",
-     "Cholesteatoma formation"
-    ],
-    "a": 3,
-    "e": "Retraction pockets can accumulate keratin and evolve into cholesteatoma.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is NOT a typical cause of sensorineural hearing loss in low‑resource settings?",
-    "o": [
-     "Presbycusis",
-     "Ototoxic antibiotics",
-     "Cerumen impaction",
-     "Meningitis"
-    ],
-    "a": 2,
-    "e": "Cerumen impaction causes conductive, not sensorineural loss."
-   },
-   {
-    "q": "During a Weber test, the tone is heard louder in the left ear. The Rinne test is positive on the left and negative on the right. What is the diagnosis?",
-    "o": [
-     "Left conductive loss",
-     "Right conductive loss",
-     "Left sensorineural loss",
-     "Bilateral sensorineural loss"
-    ],
-    "a": 1,
-    "e": "Weber lateralises to the right (conductive ear); right Rinne negative confirms right conductive loss."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 5‑year‑old boy is brought by his mother because he does not respond to her name and repeats words slowly. No history of ear discharge. Otoscopy shows a normal tympanic membrane. Tuning‑fork testing: Rinne positive bilaterally, Weber lateralises to the right.",
-    "qs": [
-     {
-      "q": "What type of hearing loss is most likely?",
-      "a": "Sensorineural loss in the right ear (Weber lateralises to the better ear)."
-     },
-     {
-      "q": "Which investigation should be arranged first?",
-      "a": "Pure‑tone audiometry with bone‑conduction thresholds, followed by OAE to assess outer‑hair‑cell function."
-     },
-     {
-      "q": "What is the initial management step?",
-      "a": "Refer for audiological rehabilitation and speech therapy; screen for possible congenital infections and ototoxic drug exposure."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing a negative Rinne (bone > air) as sensorineural rather than conductive.",
-   "Assuming ABR latency normality rules out sensorineural loss; retrocochlear lesions alter ABR.",
-   "Giving intratympanic steroids within 48 h of sudden loss instead of starting oral steroids first.",
-   "Monitoring chronic sensorineural loss every 4‑6 weeks; guidelines recommend annual review.",
-   "Using IgM serology alone to diagnose congenital CMV; PCR from urine/saliva is definitive.",
-   "Interpreting a Weber lateralising to the affected ear as sensorineural rather than conductive.",
-   "Failing to consider pregnancy‑related middle‑ear effusion as a cause of conductive loss.",
-   "Neglecting to screen for ototoxic drug exposure when evaluating progressive SNHL."
-  ],
-  "exam": [
-   "Define conductive hearing loss and give two common low‑resource causes. — Conductive loss is reduced air‑conduction with normal bone‑conduction; common causes are chronic otitis media with effusion and tympanic membrane perforation.",
-   "What bedside steps are required for a Rinne test and how do you interpret a negative result? — Place 512 Hz fork on mastoid until sound fades, then near the ear canal; if bone > air (negative Rinne) it indicates conductive loss on that side.",
-   "Explain why the Weber test lateralises to the affected ear in conductive loss. — The conductive ear conducts bone vibration more efficiently, so the patient perceives the tone louder on that side.",
-   "A pregnant woman has bilateral conductive loss with negative Rinne bilaterally. What structural abnormality explains this? — Hormone‑induced mucosal edema of the Eustachian tube leading to middle‑ear effusion (otitis media with effusion).",
-   "What is the most definitive laboratory test for congenital CMV causing microcephaly and sensorineural loss? — PCR detection of CMV DNA from urine or saliva collected within the first three weeks of life.",
-   "List the urgent management steps for sudden unilateral sensorineural hearing loss. — Start high‑dose oral prednisone within 2 weeks, counsel on avoiding ototoxic drugs, arrange audiometry, consider intratympanic steroids if no improvement after 7‑10 days.",
-   "Why is ABR latency not a reliable sole marker of sensorineural loss? — ABR may be normal in cochlear loss but prolonged or absent in retrocochlear pathology; thresholds and OAEs give a fuller picture.",
-   "Describe the acoustic reflex and its clinical relevance. — Stapedial muscle contracts in response to loud sounds, reducing ossicular movement; absent reflex suggests severe cochlear loss or facial nerve lesion.",
-   "What histopathology characterises Menière’s disease? — Endolymphatic hydrops – distended Reissner’s membrane with excess endolymph in the scala media.",
-   "A patient with chronic suppurative otitis media shows a deep retraction pocket. What pathology is expected on microscopy? — Squamous epithelium with keratin debris and possible cholesteatoma formation.",
-   "How does HIV infection modify the presentation of sensorineural hearing loss? — HIV can cause opportunistic infections (CMV, syphilis) and ototoxic antiretrovirals, leading to rapid, bilateral loss often at higher frequencies.",
-   "When tympanometry shows a stiff ‘As’ curve and absent stapedial reflex, what diagnosis is most likely? — Otospongiosis (otosclerosis) causing stapes fixation.",
-   "What are the key history questions for a child with suspected hearing loss? — Ask about delayed speech, noisy environment, recurrent otitis media, family history of deafness, exposure to ototoxic drugs, and maternal infections during pregnancy.",
-   "Why should intratympanic steroids not be given within the first 48 h of sudden loss? — Early oral steroids are more effective; premature intratympanic injection adds procedural risk without proven benefit."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-08",
-  "checked": "2026-11-08",
-  "trimmed": 1
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

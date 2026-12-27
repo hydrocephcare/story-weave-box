@@ -1,630 +1,503 @@
 {
  "medical": true,
+ "clinicalScope": "Gastritis in adults and older children presenting to East African and low-resource hospitals",
+ "title": "Gastritis: clinical overview",
  "subject": "Medicine",
- "summary": "Gastritis is inflammation of the gastric mucosa that can be acute or chronic. In East Africa, infections, medications, and nutritional factors dominate. Clinical reasoning focuses on history, bedside signs, and pragmatic investigations.",
+ "summary": "Gastritis means inflammation of the stomach lining. It may be acute, with sudden irritation and possible bleeding, or chronic, with long-term inflammation that can thin the lining and change its cells.",
  "aka": [
-  "Acute gastritis",
-  "Chronic gastritis",
-  "Erosive gastropathy"
+  "acute gastritis",
+  "chronic gastritis",
+  "erosive gastropathy"
+ ],
+ "glance": [
+  {
+   "a": "Main cause",
+   "b": "Helicobacter pylori infection or NSAID use"
+  },
+  {
+   "a": "Key test",
+   "b": "Urea breath test or stool antigen test"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Eradicate H. pylori; stop NSAIDs"
+  },
+  {
+   "a": "Red flag",
+   "b": "Vomiting blood or passing black stools"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Gastritis is mucosal inflammation of the stomach lining. Diagnosis is clinical, supported by simple tests when available. In low‑resource settings, a focused history and bedside examination guide management.",
+   "h": "Definition and classification",
+   "p": "Gastritis is inflammation of the gastric mucosa. It is classified by duration and by whether the mucosa is eroded.",
    "b": [
-    "Acute: sudden epigastric pain, nausea, vomiting, possible haematemesis or melena",
-    "Chronic: dull epigastric discomfort, early satiety, weight loss"
+    "Acute gastritis: sudden mucosal inflammation, often with erosions and possible bleeding",
+    "Chronic gastritis: long-standing inflammation, may progress to atrophy and intestinal metaplasia",
+    "Non-erosive gastritis: inflammation without visible breaks in the mucosa",
+    "Erosive gastritis: mucosal surface breaks, may cause acute upper gastrointestinal bleeding",
+    "Chronic gastritis subtypes: Helicobacter pylori, autoimmune, reactive, lymphocytic"
    ],
    "t": [
     {
-     "a": "Hemoglobin",
-     "b": "Is anaemia present? Low Hb suggests chronic blood loss or malnutrition"
+     "a": "Upper gastrointestinal endoscopy",
+     "b": "Shows redness, erosions, atrophy or biopsy sites"
     },
     {
-     "a": "Platelet count",
-     "b": "Is thrombocytopenia present? May indicate portal hypertension or bone marrow suppression"
-    },
-    {
-     "a": "Rapid urease test (RUT)",
-     "b": "Detects H. pylori. Positive suggests chronic gastritis; negative does not rule it out if symptoms persist"
-    },
-    {
-     "a": "Endoscopy",
-     "b": "Gold standard for ulcer, malignancy, or severe erosions; used when available and patient is unstable"
+     "a": "Gastric biopsy histology",
+     "b": "Confirms inflammation, H. pylori, atrophy or metaplasia"
     }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Gastritis is common worldwide and frequent in East African outpatient and inpatient settings. H. pylori infection is usually acquired in childhood.",
+   "b": [
+    "H. pylori-associated chronic gastritis is the commonest form globally",
+    "Infection spreads person-to-person, often within households in childhood",
+    "Risk is higher where crowding and limited clean water or sanitation exist",
+    "NSAID-related gastritis is common where these drugs are used without acid protection",
+    "In Kenya and East Africa, H. pylori prevalence is high, though exact local figures vary"
+   ],
+   "t": [
+    {
+     "a": "Stool antigen test",
+     "b": "Detects current H. pylori infection; positive supports H. pylori gastritis"
+    },
+    {
+     "a": "Urea breath test",
+     "b": "Detects active urease-producing H. pylori in the stomach"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are H. pylori infection and irritant drugs, especially NSAIDs. Other causes are less common but important.",
+   "b": [
+    "Helicobacter pylori: chronic infection acquired early in life, strongest cause of chronic gastritis",
+    "NSAIDs: reduce protective prostaglandins and cause acute or chronic erosive gastritis",
+    "Alcohol: directly irritates the mucosa, especially with heavy or binge use",
+    "Severe illness or major burns: stress-related mucosal injury in critically ill patients",
+    "Autoimmune gastritis: antibodies against parietal cells and intrinsic factor, body and fundus predominance",
+    "Other risks: older age, smoking, bile reflux, immune suppression"
+   ],
+   "t": [
+    {
+     "a": "Anti-parietal cell antibody",
+     "b": "Supports autoimmune gastritis when positive"
+    },
+    {
+     "a": "Anti-intrinsic factor antibody",
+     "b": "More specific for autoimmune gastritis and pernicious anaemia"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "An insult damages the mucosal barrier, allowing acid and pepsin to injure the lining and trigger inflammation.",
+   "b": [
+    "H. pylori colonises the antrum and urease neutralises local acid, enabling survival",
+    "Bacterial toxins and host immune response cause chronic mucosal inflammation",
+    "Persistent inflammation can reduce acid-producing cells and cause atrophy",
+    "Atrophy with intestinal metaplasia raises later risk of gastric adenocarcinoma",
+    "NSAIDs block prostaglandins, reducing mucus and bicarbonate secretion and blood flow",
+    "Loss of mucosal defence lets acid and pepsin create erosions and possible bleeding"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Gastritis is inflammation of the stomach lining. It may be acute or chronic and can involve the antrum, body or fundus.",
+   "b": [
+    "Gross: acute shows redness, swelling and sometimes erosions or bleeding; chronic shows thinning, pallor or nodularity of the gastric mucosa.",
+    "Microscope: acute has neutrophils in the lamina propria; chronic has lymphocytes, plasma cells and sometimes gland loss or intestinal metaplasia.",
+    "Organs affected: stomach mucosa, especially antrum in H. pylori disease and body/fundus in autoimmune gastritis.",
+    "Acute erosive gastritis: surface epithelial damage with blood or fibrin, often from NSAIDs, alcohol or severe stress.",
+    "Chronic H. pylori gastritis: long-standing inflammation starting in the antrum, may progress to atrophy and ulcers.",
+    "Autoimmune gastritis: parietal cell loss in body and fundus, causing achlorhydria and vitamin B12 malabsorption."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Many patients have no symptoms. When present, pain is usually in the upper abdomen and may relate to meals.",
+   "b": [
+    "Epigastric pain or burning, often dull or gnawing, sometimes worse after food or at night.",
+    "Nausea, vomiting, early fullness, bloating and loss of appetite are common.",
+    "Severe acute gastritis may cause vomiting blood or passing black tarry stools from upper gastrointestinal bleeding.",
+    "Chronic atrophic or autoimmune disease may cause anaemia, fatigue, glossitis or neurological symptoms from B12 deficiency.",
+    "Many cases are found only during investigation for dyspepsia or anaemia.",
+    "Alarm features include weight loss, persistent vomiting, anaemia, difficulty swallowing or bleeding."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about NSAIDs, alcohol, smoking, H. pylori risk, diet and alarm symptoms. Examine the abdomen and look for signs of anaemia or bleeding.",
+   "b": [
+    "History: onset, duration, site and character of pain, relation to food, NSAID or alcohol use, previous ulcers, weight loss and black stools.",
+    "Examination: epigastric tenderness is common; guarding or rebound suggests perforation or severe disease.",
+    "Look for pallor, koilonychia, glossitis or angular stomatitis suggesting chronic blood loss or B12 deficiency.",
+    "Check for signs of chronic liver disease if alcohol use is significant.",
+    "Digital rectal examination may confirm melena or fresh blood if lower bleeding is unclear.",
+    "Differentiate from myocardial infarction, biliary disease, pancreatitis and peptic ulcer complications."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm H. pylori, assess bleeding and exclude complications. Endoscopy with biopsy is the most direct way to diagnose gastritis.",
+   "b": [
+    "Endoscopy is preferred when alarm features, age over 40, anaemia or failed treatment are present.",
+    "Test for H. pylori before starting eradication in most patients with chronic dyspepsia.",
+    "A positive urea breath test or stool antigen confirms active infection; serology alone cannot distinguish past from current infection.",
+    "Biopsy from antrum and body increases diagnostic yield for H. pylori and atrophy.",
+    "Avoid routine barium studies; they cannot diagnose gastritis reliably."
+   ],
+   "t": [
+    {
+     "a": "Urea breath test or stool antigen",
+     "b": "Answers whether active H. pylori infection is present; positive means current infection and guides eradication therapy."
+    },
+    {
+     "a": "Upper gastrointestinal endoscopy with biopsy",
+     "b": "Shows mucosal redness, erosions or atrophy; histology confirms H. pylori, autoimmune changes or malignancy."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Detects anaemia from chronic blood loss or B12 deficiency; low haemoglobin with high MCV suggests B12 or folate deficiency."
+    },
+    {
+     "a": "Serum gastrin, anti-parietal cell and anti-intrinsic factor antibodies",
+     "b": "Supports autoimmune gastritis when high gastrin and antibodies are present with body/fundus atrophy."
+    },
+    {
+     "a": "Haemoglobin or haematocrit",
+     "b": "Low values indicate blood loss or nutritional anaemia; repeat after treatment to check recovery."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Gastritis means inflammation of the stomach lining. It must be distinguished from other causes of upper abdominal pain, nausea and vomiting, especially conditions that can bleed or perforate.",
+   "b": [
+    "Peptic ulcer disease: localised mucosal break, often burning epigastric pain related to meals, may bleed or perforate.",
+    "Gastro-oesophageal reflux disease: retrosternal burning after meals or lying flat, without mucosal inflammation on endoscopy.",
+    "Functional dyspepsia: chronic upper abdominal discomfort with normal endoscopy and no alarm features.",
+    "Acute cholecystitis: right upper quadrant pain, fever and Murphy sign, pain worsens on deep inspiration during palpation.",
+    "Acute pancreatitis: severe epigastric pain radiating to the back, raised serum lipase, often with gallstones or alcohol use.",
+    "Inferior myocardial infarction: epigastric pain with sweating, nausea or shortness of breath, consider ECG in all at-risk adults."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by clinical features and endoscopic findings. In practice, we use a simple three‑tier system: mild, moderate, severe.",
+   "p": "Gastritis is described as acute or chronic and by whether the mucosa is merely inflamed or has erosions or ulcers. Severity depends on bleeding, perforation and underlying cause.",
    "b": [
-    "Mild: pain only, no bleeding, normal vitals",
-    "Moderate: pain with vomiting, mild tachycardia, possible occult blood",
-    "Severe: haematemesis, melena, hypotension, tachycardia, or shock"
-   ],
-   "t": [
-    {
-     "a": "Vital signs",
-     "b": "Assess haemodynamic stability; hypotension or tachycardia indicates severe bleeding"
-    }
+    "Acute gastritis: sudden mucosal inflammation, often from alcohol, NSAIDs, ischemia or severe illness, may cause erosions.",
+    "Chronic gastritis: long-standing inflammation, commonly H. pylori or autoimmune, may progress to atrophy and metaplasia.",
+    "Erosive gastritis: superficial breaks in the mucosa seen on endoscopy, may cause occult or overt gastrointestinal bleeding.",
+    "Non-erosive gastritis: inflammation without visible breaks, common in early H. pylori infection.",
+    "Atrophic gastritis: loss of gastric glands, reduced acid and intrinsic factor, risk of vitamin B12 deficiency and gastric cancer.",
+    "Alarm features: weight loss, persistent vomiting, anaemia, melena, dysphagia or a palpable mass require urgent endoscopy."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Etiology is grouped by exposure, infection, medication, and systemic disease. In East Africa, infections and herbal remedies are common.",
+   "h": "Management, step by step",
+   "p": "Management starts with removing the cause, then treating H. pylori when present and protecting or reducing acid in the mucosa. In low-resource settings, test-and-treat avoids endoscopy where unavailable.",
    "b": [
-    "Infections: H. pylori (most common chronic), malaria (stress gastritis), HIV (immune dysregulation)",
-    "Medications: NSAIDs, aspirin, antimalarials, antiretrovirals, psychotropics",
-    "Alcohol and tobacco",
-    "Herbal preparations (e.g., Kigelia, miso), over‑the‑counter remedies",
-    "Stress in critical illness (ICU, burns)",
-    "Autoimmune (rare)"
-   ],
-   "t": [
-    {
-     "a": "H. pylori stool antigen",
-     "b": "Non‑invasive detection of infection; positive supports chronic gastritis"
-    },
-    {
-     "a": "Serum gastrin",
-     "b": "Elevated in autoimmune gastritis; low in H. pylori"
-    }
+    "Stop NSAIDs, alcohol and tobacco where possible; review all medicines that can injure the gastric mucosa.",
+    "Test for H. pylori using urea breath test, stool antigen or endoscopic biopsy with rapid urease test.",
+    "Treat confirmed H. pylori with combination therapy including acid suppression and antibiotics according to local resistance patterns.",
+    "Use acid suppression for symptomatic erosive or NSAID-related gastritis until symptoms settle and the cause is removed.",
+    "Check haemoglobin and treat iron or vitamin B12 deficiency if bleeding or autoimmune gastritis is found.",
+    "Refer for urgent endoscopy when alarm features, bleeding, weight loss or failure to respond to treatment occur."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation varies with acuity. Bedside clues guide urgency.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in gastritis reduce gastric acid, eradicate H. pylori or replace deficiencies caused by chronic gastric inflammation.",
    "b": [
-    "Chronic: dull epigastric discomfort, early satiety, weight loss, occasional nausea"
-   ],
-   "t": [
-    {
-     "a": "Abdominal examination",
-     "b": "Look for epigastric tenderness, guarding, rebound; absence of peritonitis suggests non‑perforated gastritis"
-    }
+    "Proton pump inhibitors: irreversibly block the H+/K+ ATPase in parietal cells, profoundly reducing gastric acid secretion.",
+    "Absorption is variable orally; metabolism mainly hepatic; eliminated renally and faecally; monitor for low magnesium, B12 and fracture risk with long use.",
+    "H2 receptor antagonists: competitively block histamine at parietal cell H2 receptors, reducing acid secretion.",
+    "Well absorbed orally, partly renally eliminated; caution in renal impairment; monitor headache, dizziness and rare confusion.",
+    "Amoxicillin: inhibits bacterial cell-wall synthesis; used in H. pylori combination regimens.",
+    "Avoid in penicillin allergy; monitor rash, diarrhoea and superinfection; interacts with methotrexate and oral anticoagulants.",
+    "Clarithromycin: inhibits bacterial 50S ribosomal protein synthesis; used in H. pylori regimens where local resistance permits.",
+    "Hepatic metabolism, significant CYP3A interactions; monitor taste disturbance, hepatitis and QT prolongation.",
+    "Metronidazole: damages anaerobic bacterial DNA; alternative H. pylori antibiotic.",
+    "Avoid alcohol; monitor metallic taste, neuropathy and blood counts; interacts with warfarin and disulfiram-like reactions.",
+    "Oral iron: treats iron deficiency from chronic gastric bleeding; absorbed in duodenum, may cause constipation and black stools.",
+    "Vitamin B12: replaces deficiency in autoimmune atrophic gastritis; given orally or parenterally depending on severity and absorption."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use tests that are affordable and available. Prioritise those that change management.",
+   "h": "Complications and red flags",
+   "p": "Gastritis is inflammation of the stomach lining. It can bleed, cause anaemia, or progress to ulcers and cancer.",
    "b": [
-    "Stool occult blood",
-    "Basic metabolic panel"
-   ],
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Detects anaemia or leukocytosis; anaemia suggests chronic bleeding or malnutrition"
-    },
-    {
-     "a": "RUT",
-     "b": "Positive indicates H. pylori; treat with antibiotics"
-    },
-    {
-     "a": "Stool occult blood",
-     "b": "Positive supports bleeding; negative does not exclude intermittent bleeding"
-    },
-    {
-     "a": "Basic metabolic panel",
-     "b": "Assess electrolytes; hypokalaemia may worsen arrhythmias in severe vomiting"
-    }
+    "Bleeding may show as vomiting blood or black tarry stools; seek urgent care if this occurs.",
+    "Severe blood loss can cause dizziness, fainting, pale skin, and a fast heartbeat.",
+    "Repeated H. pylori inflammation can lead to peptic ulcer disease.",
+    "Long-standing H. pylori gastritis raises the risk of gastric adenocarcinoma and MALT lymphoma.",
+    "Autoimmune gastritis can cause vitamin B12 deficiency and pernicious anaemia.",
+    "Red flags include weight loss, difficulty swallowing, persistent vomiting, anaemia, or onset after age 55."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain signs warrant immediate transfer or intervention.",
+   "h": "Special groups",
+   "p": "Some groups need different assessment because gastritis may be missed or complications are more serious.",
    "b": [
-    "Melena with hypotension",
-    "Persistent vomiting > 48 h",
-    "Severe epigastric pain with guarding",
-    "Signs of shock (tachycardia >120, capillary refill >2 s)"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure",
-     "b": "Hypotension indicates significant blood loss"
-    },
-    {
-     "a": "Heart rate",
-     "b": "Tachycardia >120 suggests haemorrhage"
-    }
+    "Pregnancy: test for H. pylori only if symptoms are significant; avoid unnecessary medicines in the first trimester.",
+    "Breastfeeding: choose medicines known to be compatible with nursing and avoid high-dose NSAIDs.",
+    "Newborns and children: look for poor feeding, irritability, or blood in stool; dehydration worsens quickly.",
+    "Older people: pain may be absent; bleeding and anaemia are common and can be life-threatening.",
+    "Kidney disease: avoid NSAIDs because they can reduce kidney function and worsen disease.",
+    "Liver disease: variceal bleeding can mimic gastritis bleeding; check for signs of portal hypertension.",
+    "HIV: consider infections such as CMV or herpes when ulcers do not respond to usual treatment."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care, and monitor closely.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most acute gastritis settles after removing the cause. Chronic H. pylori gastritis needs treatment and follow-up to prevent cancer.",
    "b": [
-    "Refer to higher centre if perforation or uncontrolled bleeding suspected"
-   ],
-   "t": [
-    {
-     "a": "PPI",
-     "b": "Reduces acid, promotes healing, and decreases bleeding risk"
-    },
-    {
-     "a": "Tranexamic acid",
-     "b": "Stabilises clots; used when bleeding is uncontrolled and no contraindication"
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "After acute episode, reassess and prevent recurrence.",
-   "b": [
-    "Counsel on safe herbal practices"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several conditions mimic gastritis; differentiate by history and signs.",
-   "b": [
-    "Gastric cancer – weight loss, early satiety, persistent pain"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some investigations may be falsely normal or abnormal in low‑resource settings.",
-   "b": [
-    "Platelet count may be low due to malaria or HIV"
+    "Primary prevention: hand hygiene, safe water, and food hygiene reduce H. pylori spread.",
+    "Secondary prevention: test and treat H. pylori in people with ulcer symptoms or a family history of gastric cancer.",
+    "Tertiary prevention: treat complications such as bleeding or anaemia and monitor for recurrence.",
+    "Vaccination: no vaccine is currently available for H. pylori.",
+    "Screening: endoscopy with biopsy is used for alarm symptoms or suspected cancer, not for routine screening.",
+    "Public health: improve sanitation, clean water, and rational NSAID use in low-resource hospitals.",
+    "Prognosis is good when the cause is removed; untreated H. pylori gastritis can persist for years."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Melena with hypotension",
-  "Persistent vomiting > 48 h",
-  "Severe epigastric pain with guarding",
-  "Signs of shock"
+  "Vomiting blood or material that looks like coffee grounds",
+  "Black tarry stools or visible blood in stool",
+  "Severe or worsening upper abdominal pain",
+  "Fainting, dizziness, or rapid heartbeat",
+  "Inability to keep fluids down with signs of dehydration",
+  "Unexplained weight loss with persistent indigestion",
+  "Difficulty swallowing or feeling full after very small meals"
  ],
  "faq": [
   {
-   "q": "What is the first step in managing a patient with suspected acute gastritis?",
-   "a": "Stop any offending drugs, give a proton pump inhibitor, and assess haemodynamic stability."
+   "q": "What is gastritis?",
+   "a": "Inflammation of the stomach lining, which may be acute or chronic and can result from infection, medicines, alcohol, stress, or autoimmune disease."
   },
   {
-   "q": "Why is a proton pump inhibitor preferred over H2 blockers in acute gastritis?",
-   "a": "PPIs provide stronger acid suppression and faster symptom relief, reducing bleeding risk."
+   "q": "What is the most common cause of chronic gastritis?",
+   "a": "Helicobacter pylori infection, which mainly affects the antrum and can lead to peptic ulcer disease, MALT lymphoma, or gastric adenocarcinoma."
   },
   {
-   "q": "How do you treat H. pylori in a setting without culture facilities?",
-   "a": "Use a standard triple therapy regimen (PPI + clarithromycin + amoxicillin) if local resistance is low, otherwise use bismuth quadruple therapy."
+   "q": "How is autoimmune gastritis different?",
+   "a": "It affects the body and fundus, involves anti-parietal cell and anti-intrinsic factor antibodies, causes achlorhydria and hypergastrinemia, and can lead to pernicious anaemia."
   }
  ],
  "exam": [
-  "What is the most likely cause of acute epigastric pain with haematemesis in a patient on NSAIDs? — NSAID‑induced erosive gastritis; explain pathophysiology and immediate management steps.",
-  "A patient presents with dull epigastric discomfort, early satiety, and weight loss. What is the most likely diagnosis and first investigation? — Chronic gastritis, likely H. pylori; first test is rapid urease test.",
-  "During a ward round you find a patient with melena and hypotension. What is the next step? — Immediate resuscitation with IV fluids, blood transfusion if needed, and urgent endoscopy if available.",
-  "Why is tranexamic acid contraindicated in a patient with a history of thromboembolism? — It stabilises clots and increases risk of thrombosis.",
-  "A patient on chronic antipsychotics develops epigastric pain. Which drug class should be avoided and why? — NSAIDs/aspirin; they increase gastric mucosal damage.",
-  "Explain how autoimmune gastritis leads to pernicious anaemia. — Loss of parietal cells → achlorhydria → impaired B12 absorption → macrocytic anaemia.",
-  "In a resource‑limited setting, how would you differentiate gastritis from peptic ulcer disease based on bedside findings? — Look for pain relief with food (PUD) vs pain with NSAIDs/alcohol (gastritis)."
+  "What are the common causes of acute gastritis? — NSAIDs, alcohol, severe stress, and critical illness causing mucosal injury or erosion.",
+  "How does H. pylori gastritis usually present? — Chronic antral inflammation, often with dyspepsia, and risk of peptic ulcer disease, MALT lymphoma, or adenocarcinoma.",
+  "Which areas are affected in autoimmune gastritis? — Body and fundus, with loss of parietal cells, achlorhydria, hypergastrinemia, and possible pernicious anaemia.",
+  "What antibodies are associated with autoimmune gastritis? — Anti-parietal cell antibodies and anti-intrinsic factor antibodies.",
+  "Why is NSAID use important in acute gastritis? — NSAIDs reduce protective prostaglandins and can cause acute haemorrhagic erosive gastropathy.",
+  "What warning signs suggest complicated gastritis or ulcer bleeding? — Haematemesis, melena, anaemia, severe pain, haemodynamic instability, or weight loss.",
+  "What initial test is used to detect H. pylori? — Urea breath test, stool antigen test, or endoscopic biopsy with histology or rapid urease testing.",
+  "When is endoscopy indicated? — Alarm features, age over 55 with new dyspepsia, failed treatment, suspected bleeding, or unexplained weight loss.",
+  "Why avoid NSAIDs in a patient with active gastritis? — They worsen mucosal injury and increase bleeding risk.",
+  "What complication is linked to autoimmune gastritis? — Pernicious anaemia due to vitamin B12 malabsorption from intrinsic factor deficiency.",
+  "What is a key difference between acute and chronic gastritis? — Acute involves short-term inflammation often without deep injury; chronic involves ongoing inflammation with possible atrophy and metaplasia.",
+  "Which serious conditions must be excluded in upper abdominal pain? — Perforated or bleeding peptic ulcer, acute cholecystitis, appendicitis, mesenteric ischaemia, bowel obstruction, and inferior myocardial infarction."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man has epigastric burning for 3 months. Which feature most strongly supports chronic H. pylori gastritis rather than NSAID-induced acute gastritis?",
+   "o": [
+    "Antral-predominant chronic inflammation",
+    "Acute mucosal erosions",
+    "Achlorhydria with anti-parietal antibodies",
+    "Body and fundus atrophy",
+    "Pain relieved by food"
+   ],
+   "a": 0,
+   "e": "H. pylori chronic gastritis mainly affects the antrum. Erosions suggest NSAID injury. Antibodies and body/fundus atrophy indicate autoimmune gastritis."
+  },
+  {
+   "q": "A patient with long-standing gastritis has macrocytic anaemia and glossitis. Which mechanism explains this in autoimmune gastritis?",
+   "o": [
+    "Anti-intrinsic factor antibodies impair vitamin B12 absorption",
+    "Chronic blood loss causes iron deficiency",
+    "H. pylori consumes dietary folate",
+    "NSAIDs inhibit folate metabolism",
+    "Increased acid destroys vitamin B12"
+   ],
+   "a": 0,
+   "e": "Autoimmune gastritis targets parietal cells and intrinsic factor, reducing B12 absorption and causing pernicious anaemia. Blood loss causes iron deficiency, not macrocytosis."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm active H. pylori infection in a patient with chronic gastritis?",
+   "o": [
+    "Urea breath test",
+    "Abdominal ultrasound",
+    "Barium meal",
+    "Liver function tests",
+    "Stool culture"
+   ],
+   "a": 0,
+   "e": "The urea breath test detects active urease-producing H. pylori infection. Ultrasound and barium meal do not diagnose H. pylori."
+  },
+  {
+   "q": "A patient with chronic gastritis and weight loss undergoes endoscopy showing an antral ulcer. Which complication is most specifically linked to long-standing H. pylori gastritis?",
+   "o": [
+    "Gastric adenocarcinoma",
+    "Mallory-Weiss tear",
+    "Dieulafoy lesion",
+    "Volvulus",
+    "Intussusception"
+   ],
+   "a": 0,
+   "e": "Chronic H. pylori gastritis is a recognized risk factor for gastric adenocarcinoma and MALT lymphoma. The other lesions are not specific complications of gastritis."
+  },
+  {
+   "q": "Which clinical feature should prompt urgent assessment for a condition that can mimic gastritis?",
+   "o": [
+    "Sudden severe tearing chest pain radiating to the back",
+    "Mild postprandial bloating",
+    "Intermittent heartburn",
+    "Morning nausea",
+    "Food-triggered belching"
+   ],
+   "a": 0,
+   "e": "Tearing chest pain may indicate aortic dissection or inferior myocardial infarction, both important mimics of upper abdominal pain. The other symptoms are typical of benign dyspepsia."
+  },
+  {
+   "q": "A patient with autoimmune gastritis is found to have achlorhydria. Which laboratory abnormality is expected?",
+   "o": [
+    "Hypergastrinemia",
+    "Hypokalemia",
+    "Hypercalcemia",
+    "Hypoglycemia",
+    "Hyponatremia"
+   ],
+   "a": 0,
+   "e": "Loss of acid secretion removes negative feedback on gastrin, causing hypergastrinemia. The other electrolytes are not directly affected by achlorhydria."
+  },
+  {
+   "q": "A 45-year-old with dyspepsia and a positive urea breath test is diagnosed with Helicobacter pylori gastritis. Which management step is most appropriate before starting eradication therapy?",
+   "o": [
+    "Start triple therapy immediately",
+    "Test for anaemia and vitamin B12 deficiency",
+    "Check anti-parietal cell antibodies",
+    "Perform urgent endoscopy",
+    "Begin acid suppression alone for four weeks"
+   ],
+   "a": 1,
+   "e": "H. pylori eradication is the priority; checking for anaemia and B12 deficiency identifies chronic blood loss or malabsorption that may need treatment. Antibodies suggest autoimmune gastritis, endoscopy is not routine before therapy, and acid suppression alone does not eradicate infection."
+  },
+  {
+   "q": "A patient with chronic gastritis has severe epigastric pain, haematemesis, and shock. Which complication is most likely?",
+   "o": [
+    "MALT lymphoma",
+    "Gastric adenocarcinoma",
+    "Acute haemorrhagic erosive gastropathy",
+    "Pernicious anaemia",
+    "Gastric outlet obstruction"
+   ],
+   "a": 2,
+   "e": "Haematemesis with shock indicates acute bleeding from erosive gastropathy. MALT lymphoma and adenocarcinoma present more insidiously, pernicious anaemia causes macrocytosis not acute bleeding, and obstruction causes vomiting without haematemesis."
+  },
+  {
+   "q": "A 60-year-old with autoimmune gastritis develops fatigue and pallor. Which deficiency explains the anaemia?",
+   "o": [
+    "Iron",
+    "Folate",
+    "Vitamin B12",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "a": 2,
+   "e": "Autoimmune gastritis reduces intrinsic factor, impairing vitamin B12 absorption and causing pernicious anaemia. Iron deficiency follows chronic blood loss, folate deficiency relates to poor intake or increased demand, and vitamins D and K do not cause this anaemia."
+  },
+  {
+   "q": "A pregnant woman has dyspepsia from gastritis. Which management principle applies?",
+   "o": [
+    "Avoid all acid suppression",
+    "Use eradication therapy only if H. pylori is confirmed",
+    "Start routine triple therapy",
+    "Delay treatment until after delivery",
+    "Use NSAIDs for pain"
+   ],
+   "a": 1,
+   "e": "H. pylori eradication in pregnancy is reserved for confirmed infection after weighing risks and benefits. Routine triple therapy is not indicated, treatment need not be delayed, and NSAIDs can worsen gastritis."
+  },
+  {
+   "q": "A patient on long-term NSAIDs develops epigastric pain and melena. Which measure reduces recurrence risk?",
+   "o": [
+    "Continue NSAID with antacid only",
+    "Stop NSAID if possible and test for H. pylori",
+    "Switch to a different psychotropic drug",
+    "Start corticosteroids",
+    "Increase NSAID dose"
+   ],
+   "a": 1,
+   "e": "Stopping the NSAID removes the mucosal insult, and testing for H. pylori treats a coexisting cause of ulceration. Antacids alone are insufficient, psychotropics are unrelated, corticosteroids worsen injury, and increasing the dose is harmful."
+  },
+  {
+   "q": "A patient with epigastric pain, haematemesis, and sweating could have bleeding gastritis or another emergency. Which condition must be excluded immediately?",
+   "o": [
+    "Acute cholecystitis",
+    "Inferior myocardial infarction",
+    "MALT lymphoma",
+    "Pernicious anaemia",
+    "Chronic gastritis"
+   ],
+   "a": 1,
+   "e": "Inferior myocardial infarction can present as epigastric pain with sweating and must be excluded in any patient with upper abdominal pain and cardiovascular signs. Cholecystitis causes right upper quadrant pain, lymphoma and pernicious anaemia are not acute emergencies, and chronic gastritis does not explain collapse."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name three causes of acute gastritis and two causes of chronic gastritis.",
+   "marks": 5,
+   "answer": "Acute: NSAIDs, alcohol, severe physiological stress. Chronic: Helicobacter pylori infection, autoimmune gastritis."
+  },
+  {
+   "q": "Describe the typical abdominal pain of gastritis and one red-flag feature suggesting bleeding.",
+   "marks": 5,
+   "answer": "Epigastric burning or gnawing pain, often related to meals. Red flag: vomiting blood or passing black tarry stools."
+  },
+  {
+   "q": "List three non-invasive tests used to detect Helicobacter pylori.",
+   "marks": 5,
+   "answer": "Urea breath test, stool antigen test, serology for specific antibodies."
+  },
+  {
+   "q": "State two indications for urgent endoscopy in a patient with suspected gastritis.",
+   "marks": 5,
+   "answer": "Suspected upper gastrointestinal bleeding and alarm features such as weight loss, anaemia, or persistent vomiting."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management and complications of gastritis.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Acute gastritis is caused by NSAIDs, alcohol, bile reflux, severe physiological stress, infection and corrosive ingestion. Chronic gastritis is most often due to Helicobacter pylori infection; autoimmune gastritis affects the body and fundus and is linked to anti-parietal cell and anti-intrinsic factor antibodies. Other causes include bile reflux and rare immune or infectious disorders. **Mechanism (5 marks)** Irritants damage the mucosal barrier, allowing acid and pepsin to injure the epithelium. Helicobacter pylori produces urease and cytotoxins, provokes chronic inflammation and may increase acid in antral-predominant disease. Autoimmune destruction of parietal cells causes achlorhydria, hypergastrinaemia and impaired intrinsic factor production. **Features (5 marks)** Patients report epigastric burning or gnawing pain, nausea, early satiety and bloating. Severe acute disease may cause haematemesis or melena. Autoimmune gastritis may be asymptomatic until anaemia from vitamin B12 deficiency develops, causing fatigue, pallor and neurological signs. **Investigations (5 marks)** Test for Helicobacter pylori using urea breath test, stool antigen test or biopsy-based histology and rapid urease testing. Endoscopy with biopsy is used for alarm symptoms, suspected bleeding or failure of treatment. Check full blood count and consider iron, vitamin B12 and folate levels when anaemia is present. **Management (10 marks)** Remove NSAIDs, alcohol and other irritants. Eradicate confirmed Helicobacter pylori with guideline-based combination acid suppression and antibacterial therapy. Use acid suppression for symptomatic or erosive disease. Treat autoimmune gastritis with vitamin B12 replacement and monitor for gastric neoplasia. Endoscopic or medical therapy is used for active bleeding. **Complications (5 marks)** Chronic Helicobacter pylori gastritis can progress to peptic ulcer disease, atrophic gastritis, intestinal metaplasia, gastric adenocarcinoma and MALT lymphoma. Autoimmune gastritis increases risk of pernicious anaemia and gastric cancer. Erosive gastritis may cause acute or chronic gastrointestinal bleeding with anaemia."
+  }
  ],
  "related": [
-  "Helicobacter pylori infection",
   "Peptic ulcer disease",
-  "Gastro‑oesophageal reflux disease",
-  "Gastric cancer",
-  "Autoimmune gastritis",
-  "Stress‑related mucosal injury",
-  "Herbal medicine toxicity",
-  "HIV‑associated gastrointestinal disease"
+  "Helicobacter pylori infection",
+  "Gastro-oesophageal reflux disease",
+  "Functional dyspepsia",
+  "Gastric adenocarcinoma",
+  "MALT lymphoma",
+  "Pernicious anaemia",
+  "Iron deficiency anaemia"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-17",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and a systematic abdominal exam allow rapid risk stratification of gastritis in low‑resource settings. Use open‑ended questions, then targeted probes, and examine for signs of bleeding, irritation and systemic illness.",
-    "b": [
-     "Onset, duration and pattern of epigastric pain (sudden vs gradual, relation to meals, nocturnal).",
-     "Associated symptoms: nausea, vomiting (frequency, presence of coffee‑ground material), melena, haematemesis, early satiety, weight loss.",
-     "Medication history: NSAIDs, aspirin, antiplatelet agents, steroids, antiretrovirals, psychotropics, herbal remedies (e.g., Kigelia).",
-     "Infection risk: recent malaria, HIV status, TB exposure, recent antibiotics.",
-     "Alcohol and tobacco use, dietary irritants, stressors (critical illness, burns).",
-     "Pregnancy status, age extremes, comorbid renal or liver disease."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for abdominal distension, visible vomiting, pallor or jaundice; cannot diagnose gastritis but may suggest bleeding or chronic disease."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Listen for bowel sounds; hyperactive sounds may accompany irritation, absent sounds suggest ileus; does not differentiate gastritis from ulcer."
-     },
-     {
-      "a": "Palpation – epigastric tenderness",
-      "b": "Gentle pressure over the epigastrium; pain reproducible suggests mucosal irritation; guarding or rigidity points to perforation, not simple gastritis."
-     },
-     {
-      "a": "Percussion – tympany",
-      "b": "Assess for gastric distension; tympanic note may indicate retained gastric contents in acute gastritis; cannot confirm inflammation."
-     },
-     {
-      "a": "Tenderness with deep inspiration (Murphy’s sign)",
-      "b": "Negative in gastritis; a positive sign suggests hepatobiliary disease, helping exclude mimics."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Prioritise tests that change immediate management and are affordable. When a test is unavailable, use clinical algorithms or substitute bedside alternatives.",
-    "b": [
-     "Stool occult blood – detects occult GI bleeding; positive → consider upper GI endoscopy or treat as bleeding gastritis."
-    ],
-    "t": [
-     {
-      "a": "Rapid urease test (RUT) on endoscopic biopsy",
-      "b": "Answers: Is H. pylori present? Positive if colour change within 30 min; high specificity. If unavailable, use stool antigen test."
-     },
-     {
-      "a": "H. pylori stool antigen",
-      "b": "Answers: Active infection? Positive indicates need for eradication therapy; negative makes H. pylori‑related gastritis unlikely."
-     },
-     {
-      "a": "Serum gastrin",
-      "b": "Answers: Is hypergastrinemia present? >100 pg/mL suggests autoimmune gastritis; >1000 pg/mL with normal pH suggests Zollinger‑Ellison syndrome."
-     },
-     {
-      "a": "Complete blood count",
-      "b": "Answers: Is anaemia present? Macrocytic anaemia with low B12 points to autoimmune gastritis; microcytic suggests chronic blood loss."
-     },
-     {
-      "a": "Serum vitamin B12",
-      "b": "Answers: Is B12 deficiency present? Low level confirms pernicious anaemia secondary to autoimmune gastritis."
-     },
-     {
-      "a": "Basic metabolic panel",
-      "b": "Answers: Are electrolytes deranged from vomiting? Low potassium or chloride guides rehydration."
-     },
-     {
-      "a": "Upper GI endoscopy (if available)",
-      "b": "Answers: Visualise mucosal inflammation, bleeding, ulceration; biopsy for H. pylori, atrophy, MALT lymphoma. If not available, manage based on clinical severity."
-     },
-     {
-      "a": "Abdominal ultrasound (when endoscopy unavailable)",
-      "b": "Answers: Detects free fluid, thickened gastric wall, or perforation; cannot diagnose gastritis but helps rule out complications."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine history, exam and available investigations to classify gastritis for treatment and referral decisions.",
-    "b": [
-     "Acute gastritis – sudden epigastric pain, vomiting, possible haematemesis; usually triggered by NSAIDs, alcohol, infection; endoscopic erythema if visualised.",
-     "Chronic gastritis – dull epigastric discomfort, early satiety, weight loss; often H. pylori‑related or autoimmune; may show atrophic mucosa.",
-     "Severity grading (clinical): Mild – pain only, vitals stable, no bleeding; Moderate – vomiting, tachycardia > 100 bpm, occult blood; Severe – haematemesis, melena, SBP < 90 mmHg, tachycardia > 120 bpm, shock.",
-     "Staging (endoscopic when possible): Non‑erosive gastritis, erosive gastritis, ulcerated gastritis; each higher stage predicts bleeding risk.",
-     "Complication flags: perforation (rigid abdomen, free air on X‑ray), massive bleeding (requiring transfusion), gastric outlet obstruction (persistent vomiting, palpable mass)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic gastritis clinically or endoscopically; key discriminators are distribution, associated labs and response to therapy.",
-    "t": [
-     {
-      "a": "Peptic ulcer disease",
-      "b": "Pain often improves with food or antacids; endoscopy shows discrete ulcer crater; positive occult blood common. Differentiate by ulcer base on endoscopy."
-     },
-     {
-      "a": "Gastro‑esophageal reflux disease (GERD)",
-      "b": "Heartburn and regurgitation predominate; symptoms worsen lying down; endoscopy shows oesophagitis, not gastric mucosal inflammation."
-     },
-     {
-      "a": "Pancreatitis",
-      "b": "Epigastric pain radiates to back, associated with elevated amylase/lipase; bedside exam may show guarding; labs differentiate."
-     },
-     {
-      "a": "Gastric carcinoma",
-      "b": "Weight loss, early satiety, palpable mass, anemia; endoscopy shows mass lesion, not diffuse erythema; biopsy confirms."
-     },
-     {
-      "a": "Tuberculous gastritis",
-      "b": "Rare; history of TB, systemic symptoms; endoscopy may show ulcerated lesions with caseating granulomas; acid‑fast stain needed."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "Treat acute gastritis by stabilising the patient, eradicating infection if present, and protecting the mucosa. Escalate to endoscopy or surgery if bleeding persists or complications develop.",
-    "b": [
-     "1. Resuscitate: IV fluids, monitor vitals, give oxygen if needed.",
-     "2. Stop offending agents: NSAIDs, antimalarials, antiretrovirals, alcohol, herbal remedies.",
-     "3. Start mucosal protection: proton‑pump inhibitor (e.g., omeprazole) or H2‑blocker (famotidine) for at least 7–14 days.",
-     "4. Eradicate H. pylori if suspected: triple therapy (PPI, amoxicillin, clarithromycin) or bismuth‑based regimen if resistance high.",
-     "5. Treat underlying causes: manage HIV with ART, treat TB with ATT, correct malnutrition, stop stressors.",
-     "6. Monitor: repeat haemoglobin, repeat vitals, watch for melena, hematemesis, hypotension.",
-     "7. Escalate: urgent endoscopy if ongoing bleeding, haemodynamic instability, or suspicion of ulcer perforation.",
-     "8. Refer: surgical consultation for perforation or uncontrolled bleeding; transplant team if severe liver failure; infectious disease for complex TB/HIV cases."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Mucosal protectants and antibiotics have specific adverse effects and interactions that must be recognised and managed.",
-    "b": [
-     "1. PPIs: risk of hypomagnesemia, vitamin B12 deficiency, Clostridioides difficile infection; monitor electrolytes and B12 in long‑term users.",
-     "2. H2‑blockers: tachyphylaxis, constipation; switch to PPI if ineffective.",
-     "3. Clarithromycin: QT prolongation, drug interactions with protease inhibitors; avoid in patients on ritonavir or cobicistat.",
-     "4. Amoxicillin: rash, GI upset; monitor for allergic reaction.",
-     "5. Metronidazole: neurotoxicity, disulfiram‑like reaction with alcohol; counsel patient to avoid alcohol.",
-     "6. Antiretrovirals: CYP3A4 induction or inhibition with PPIs; adjust doses or choose alternative antacid.",
-     "7. NSAIDs: avoid in active gastritis; if needed, co‑prescribe PPI and use lowest effective dose."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Early recognition of complications prevents morbidity and mortality. Escalation is required when signs of severe disease or failure of medical therapy appear.",
-    "b": [
-     "1. Active upper GI bleeding: persistent haematemesis, melena, tachycardia >100 bpm, SBP <90 mmHg, or drop in haemoglobin >2 g/dL within 24 h – urgent endoscopy and transfusion.",
-     "2. Perforation: sudden severe epigastric pain, rigidity, rebound tenderness, free air on X‑ray – emergency surgery.",
-     "3. Gastric outlet obstruction: vomiting of undigested food, weight loss, dehydration – endoscopic dilation or surgical bypass if refractory.",
-     "4. Severe gastritis with shock: hypotension, oliguria, altered mental status – ICU admission, vasopressors, broad‑spectrum antibiotics if infection suspected.",
-     "5. Recurrent bleeding after initial control: repeat endoscopy, consider angiographic embolisation or surgery."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "These conditions alter presentation, investigation, or treatment of gastritis and must be considered in every patient.",
-    "b": [
-     "1. HIV: increases risk of H. pylori, opportunistic infections, drug interactions with ART; screen for CD4 and viral load.",
-     "2. TB: can cause gastric ulceration, may require ATT which interacts with PPIs; monitor for hepatotoxicity.",
-     "3. Malnutrition: reduces mucosal healing, increases bleeding risk; provide protein‑rich diet and vitamin supplementation.",
-     "4. Pregnancy: avoid high‑dose PPIs and clarithromycin; use amoxicillin + metronidazole after first trimester; use H2‑blocker for symptom control.",
-     "5. Diabetes: gastroparesis may mimic gastritis; monitor blood glucose as steroids or PPIs can raise glucose.",
-     "6. Herbal remedies (e.g., Kigelia, miso): may contain alkaloids that irritate mucosa; ask about all supplements.",
-     "7. Alcohol: chronic use causes erosive gastritis; counsel abstinence and provide NPO if bleeding.",
-     "8. Renal or liver failure: dose adjust PPIs, avoid nephrotoxic antibiotics, monitor for hepatic encephalopathy if using antiretrovirals.",
-     "9. Age extremes: children have different drug tolerances; elderly have higher bleeding risk and polypharmacy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored management is essential for vulnerable populations to optimise outcomes and minimise harm.",
-    "b": [
-     "1. Children: use age‑appropriate formulations of PPIs; avoid NSAIDs; consider H. pylori testing if recurrent pain.",
-     "2. Pregnancy: use H2‑blocker or low‑dose PPI; treat H. pylori with amoxicillin + metronidazole after first trimester; avoid tetracyclines.",
-     "3. Elderly: monitor for drug interactions, renal clearance; use lowest effective dose of PPIs; watch for confusion or falls from hypomagnesemia.",
-     "4. People with HIV: monitor drug interactions with ART, screen for opportunistic infections, consider prophylactic PPIs only if indicated.",
-     "5. Low‑resource settings: rely on stool occult blood, basic metabolic panel, and bedside assessment; use affordable empiric therapy; refer only if bleeding or perforation suspected."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside, investigations, management, complications and special factors.",
-    "t": [
-     {
-      "a": "A 45‑year‑old man on long‑term ibuprofen presents with haematemesis. What is the first step in management?",
-      "b": "Resuscitate with IV fluids, stop ibuprofen, start a PPI, and arrange urgent endoscopy if bleeding persists."
-     },
-     {
-      "a": "A patient with chronic gastritis has a serum gastrin of 150 pg/mL and normal pH. What does this suggest?",
-      "b": "Autoimmune gastritis with loss of negative feedback; consider pernicious anaemia."
-     },
-     {
-      "a": "Which drug interaction should be avoided when treating H. pylori in a patient on ritonavir?",
-      "b": "Clarithromycin – it prolongs QT and is metabolised by CYP3A4, leading to toxicity."
-     },
-     {
-      "a": "A pregnant woman in her second trimester has epigastric pain and melena. What is the safest H. pylori regimen?",
-      "b": "Amoxicillin plus metronidazole; avoid clarithromycin and tetracyclines."
-     },
-     {
-      "a": "A 70‑year‑old woman with known cirrhosis develops sudden epigastric pain and hypotension. What is the most likely compli",
-      "b": "Gastric ulcer perforation – urgent surgical consultation."
-     },
-     {
-      "a": "In a resource‑limited setting, which test is most useful to confirm H. pylori?",
-      "b": "Stool antigen test or rapid urease test if endoscopy unavailable."
-     },
-     {
-      "a": "What is the threshold for severe gastritis on tachycardia?",
-      "b": "Tachycardia >100 bpm with hypotension or haemoglobin drop >2 g/dL."
-     },
-     {
-      "a": "A child presents with vomiting and epigastric pain. Which drug class should be avoided?",
-      "b": "NSAIDs – they increase risk of erosive gastritis in children."
-     }
-    ],
-    "b": []
-   }
-  ],
-  "facts": [
-   "Acute gastritis severity: mild pain only; moderate vomiting, tachycardia >100 bpm; severe haematemesis, melena, SBP <90 mmHg or HR >120 bpm",
-   "H. pylori gastritis: most common chronic gastritis in East Africa",
-   "Autoimmune gastritis: gastrin >100 pg/mL, anti‑parietal cell antibodies present",
-   "Zollinger‑Ellison syndrome: gastrin >1000 pg/mL in normal pH",
-   "Pregnancy H. pylori therapy: amoxicillin + metronidazole after first trimester",
-   "Herbal preparations (e.g., Kigelia) can cause gastritis; avoid high‑dose antimalarials",
-   "Stool occult blood: positive indicates upper GI bleeding; negative does not exclude gastritis"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the most likely cause of acute epigastric pain with haematemesis in a patient on NSAIDs?",
-    "a": "NSAID‑induced erosive gastritis; NSAIDs inhibit prostaglandin synthesis, reducing mucosal protection.",
-    "hot": true
-   },
-   {
-    "q": "A patient presents with dull epigastric discomfort, early satiety, and weight loss. What is the most likely diagnosis?",
-    "a": "Chronic gastritis, likely H. pylori‑related with NSAID contribution; consider autoimmune gastritis if anaemia present.",
-    "hot": true
-   },
-   {
-    "q": "During a ward round you find a patient with melena and hypotension. What is the next step?",
-    "a": "Stabilise with IV fluids, give a proton pump inhibitor, and arrange urgent endoscopy for source control.",
-    "hot": true
-   },
-   {
-    "q": "Why is tranexamic acid contraindicated in a patient with a history of thromboembolism?",
-    "a": "It promotes clot stability and can precipitate new thrombotic events.",
-    "hot": true
-   },
-   {
-    "q": "A patient on chronic antipsychotics develops epigastric pain. Which drug class should be avoided and why?",
-    "a": "Antipsychotics with anticholinergic properties (e.g., clozapine) worsen gastric motility and increase ulcer risk.",
-    "hot": true
-   },
-   {
-    "q": "Explain how autoimmune gastritis leads to pernicious anaemia.",
-    "a": "Loss of parietal cells reduces intrinsic factor, impairing B12 absorption, causing macrocytic anaemia.",
-    "hot": true
-   },
-   {
-    "q": "In a resource‑limited setting, how would you differentiate gastritis from peptic ulcer disease?",
-    "a": "Use bedside signs: ulcer pain often radiates to back, may have visible peristaltic waves; gastritis pain is diffuse. Endoscopy confirms.",
-    "hot": true
-   },
-   {
-    "q": "What is the deepest layer of the gastric wall involved in true gastritis?",
-    "a": "The mucosa, including the epithelium, lamina propria, and muscularis mucosae.",
-    "past": true
-   },
-   {
-    "q": "Which form of chronic gastritis specifically involves the fundus and body of the stomach and is primarily autoimmune-mediated?",
-    "a": "Type A (autoimmune) gastritis.",
-    "past": true
-   },
-   {
-    "q": "Describe the histological features of acute gastritis.",
-    "a": "Neutrophilic infiltration of the mucosa, erosions, and possible ulceration.",
-    "past": true
-   },
-   {
-    "q": "Describe the histological features of chronic gastritis.",
-    "a": "Lymphoid aggregates, plasmacytosis, atrophy of glands, intestinal metaplasia.",
-    "past": true
-   },
-   {
-    "q": "Differentiate between Type A and Type B chronic gastritis based on distribution and etiology.",
-    "a": "Type A: autoimmune, body/fundus; Type B: H. pylori, antrum.",
-    "past": true
-   },
-   {
-    "q": "Describe the role of prostaglandins in the pathogenesis of gastritis and peptic ulcer disease.",
-    "a": "Prostaglandins stimulate mucus and bicarbonate, maintain mucosal blood flow; NSAIDs inhibit them, leading to mucosal injury.",
-    "past": true
-   },
-   {
-    "q": "Differentiate H. pylori‑associated chronic gastritis and autoimmune gastritis in terms of location of inflammation, acid secretion, gastrin levels, associated antibodies, and risk of pernicious anaemia.",
-    "a": "H. pylori: antrum, normal acid, gastrin normal, no antibodies, low anaemia risk; autoimmune: body/fundus, hypochlorhydria, gastrin >100 pg/mL, anti‑parietal cell antibodies, high anaemia risk.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old woman with chronic epigastric pain and early satiety has a gastric biopsy showing lymphoid aggregates and intestinal metaplasia. Which antibody is most likely present?",
-    "o": [
-     "Anti‑intrinsic factor",
-     "Anti‑parietal cell",
-     "Anti‑H. pylori",
-     "Anti‑gastrin"
-    ],
-    "a": 1,
-    "e": "Autoimmune gastritis shows anti‑parietal cell antibodies.",
-    "past": true
-   },
-   {
-    "q": "Which drug is contraindicated in pregnancy for H. pylori eradication?",
-    "o": [
-     "Amoxicillin",
-     "Metronidazole",
-     "Tetracycline",
-     "Clarithromycin"
-    ],
-    "a": 2,
-    "e": "Tetracycline is teratogenic."
-   },
-   {
-    "q": "A patient on antiretroviral therapy develops gastritis. Which PPI interaction should be monitored?",
-    "o": [
-     "PPI increases antiretroviral levels",
-     "PPI has no effect",
-     "PPI decreases antiretroviral levels",
-     "PPI increases gastric pH only"
-    ],
-    "a": 2,
-    "e": "PPIs can reduce antiretroviral absorption."
-   },
-   {
-    "q": "Which of the following is NOT a typical cause of acute gastritis in East Africa?",
-    "o": [
-     "H. pylori",
-     "Malaria",
-     "Herbal preparations",
-     "Beta‑blockers"
-    ],
-    "a": 3,
-    "e": "Beta‑blockers are not a common cause."
-   },
-   {
-    "q": "A 60‑year‑old man with chronic NSAID use has a gastritis score of 3. What does this indicate?",
-    "o": [
-     "Moderate gastritis",
-     "Mild gastritis",
-     "Severe gastritis",
-     "No gastritis"
-    ],
-    "a": 0,
-    "e": "Score 3 corresponds to moderate severity."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 52‑year‑old male presents with dull epigastric pain, early satiety, weight loss, and mild anemia. He is a chronic NSAID user. Vitals: HR 90, BP 110/70. Labs: CBC shows Hb 11.5 g/dL, MCV 105 fL. Stool occult blood negative.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Chronic gastritis, likely H. pylori‑related with NSAID contribution; consider autoimmune gastritis due to macrocytosis."
-     },
-     {
-      "q": "Which investigation would you order next?",
-      "a": "Urea breath test or stool antigen for H. pylori; if unavailable, serology. Also consider endoscopy if alarm features."
-     },
-     {
-      "q": "What is the first step in management?",
-      "a": "Stop NSAIDs, start a proton pump inhibitor, and treat H. pylori if confirmed."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all haematemesis in NSAID users is due to ulcers; gastritis can also bleed",
-   "Ignoring the need for urgent endoscopy in any upper GI bleed",
-   "Treating H. pylori with clarithromycin in pregnancy",
-   "Overlooking macrocytic anaemia as a sign of autoimmune gastritis",
-   "Using high‑dose PPIs prophylactically in all HIV patients on protease inhibitors",
-   "Misreading stool occult blood as negative when bleeding is intermittent",
-   "Failing to differentiate gastritis from peptic ulcer disease based on pain location",
-   "Assuming all chronic gastritis is H. pylori‑related without considering autoimmune causes"
-  ],
-  "exam": [
-   "What is the most likely cause of acute epigastric pain with haematemesis in a patient on NSAIDs? — NSAID‑induced erosive gastritis; NSAIDs inhibit prostaglandin synthesis, reducing mucosal protection.",
-   "A patient presents with dull epigastric discomfort, early satiety, and weight loss. What is the most likely diagnosis? — Chronic gastritis, likely H. pylori‑related with NSAID contribution; consider autoimmune gastritis if anaemia present.",
-   "During a ward round you find a patient with melena and hypotension. What is the next step? — Stabilise with IV fluids, give a proton pump inhibitor, and arrange urgent endoscopy for source control.",
-   "Why is tranexamic acid contraindicated in a patient with a history of thromboembolism? — It promotes clot stability and can precipitate new thrombotic events.",
-   "A patient on chronic antipsychotics develops epigastric pain. Which drug class should be avoided and why? — Antipsychotics with anticholinergic properties (e.g., clozapine) worsen gastric motility and increase ulcer risk.",
-   "Explain how autoimmune gastritis leads to pernicious anaemia. — Loss of parietal cells reduces intrinsic factor, impairing B12 absorption, causing macrocytic anaemia.",
-   "In a resource‑limited setting, how would you differentiate gastritis from peptic ulcer disease? — Use bedside signs: ulcer pain often radiates to back, may have visible peristaltic waves; gastritis pain is diffuse. Endoscopy confirms.",
-   "What is the deepest layer of the gastric wall involved in true gastritis? — The mucosa, including the epithelium, lamina propria, and muscularis mucosae.",
-   "Which form of chronic gastritis specifically involves the fundus and body of the stomach and is primarily autoimmune-mediated? — Type A (autoimmune) gastritis.",
-   "Describe the histological features of acute gastritis. — Neutrophilic infiltration of the mucosa, erosions, and possible ulceration.",
-   "Describe the histological features of chronic gastritis. — Lymphoid aggregates, plasmacytosis, atrophy of glands, intestinal metaplasia.",
-   "Differentiate between Type A and Type B chronic gastritis based on distribution and etiology. — Type A: autoimmune, body/fundus; Type B: H. pylori, antrum.",
-   "Describe the role of prostaglandins in the pathogenesis of gastritis and peptic ulcer disease. — Prostaglandins stimulate mucus and bicarbonate, maintain mucosal blood flow; NSAIDs inhibit them, leading to mucosal injury.",
-   "Differentiate H. pylori‑associated chronic gastritis and autoimmune gastritis in terms of location of inflammation, acid secretion, gastrin levels, associated antibodies, and risk of pernicious anaemia. — H. pylori: antrum, normal acid, gastrin normal, no antibodies, low anaemia risk; autoimmune: body/fundus, hypochlorhydria, gastrin >100 pg/mL, anti‑parietal cell antibodies, high anaemia risk."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-12",
-  "checked": "2026-11-12",
-  "trimmed": 4
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

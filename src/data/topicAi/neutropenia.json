@@ -1,640 +1,487 @@
 {
  "medical": true,
- "title": "Neutropenia",
+ "clinicalScope": "Neutropenia in adult patients in East African low-resource hospitals.",
+ "title": "Neutropenia: Definition and Causes",
  "subject": "Medicine",
- "summary": "Neutropenia is a low absolute neutrophil count that raises infection risk. Diagnose with a CBC, stage severity, identify reversible causes, and manage promptly, especially in low‑resource settings.",
+ "summary": "Neutropenia means too few neutrophils, the white blood cells that fight bacterial infections. It raises the risk of serious infection. It is defined by a low absolute neutrophil count on a full blood count.",
  "aka": [
   "Low neutrophil count",
-  "ANC < 1500/µL"
+  "Neutrophil deficiency"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Absolute neutrophil count below 1500 per microlitre."
+  },
+  {
+   "a": "Key test",
+   "b": "Full blood count with differential to calculate ANC."
+  },
+  {
+   "a": "Main risk",
+   "b": "Bacterial sepsis and life-threatening infection."
+  },
+  {
+   "a": "First step",
+   "b": "Find and treat reversible causes such as drugs or infection."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Neutropenia is defined by an absolute neutrophil count (ANC) < 1500/µL on a peripheral blood smear. Severe neutropenia is ANC < 500/µL; profound < 100/µL.",
+   "h": "Definition and classification",
+   "p": "Neutropenia is an absolute neutrophil count below 1500 per microlitre. Neutrophils are white blood cells that defend against bacteria and fungi.",
    "b": [
-    "ANC = total WBC × (% neutrophils + % bands) / 100",
-    "Confirm with repeat CBC if patient is stable"
+    "Calculate ANC as total white cells multiplied by the percentage of neutrophils and band cells.",
+    "Mild neutropenia is an ANC of 1000 to 1499 per microlitre.",
+    "Moderate neutropenia is an ANC of 500 to 999 per microlitre.",
+    "Severe neutropenia is an ANC below 500 per microlitre.",
+    "Agranolocytosis is an ANC below 100 per microlitre with very high infection risk."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Neutropenia occurs in people with infections, nutritional deficiencies, drug reactions, or marrow failure. It is common where malaria, HIV, and tuberculosis are widespread.",
+   "b": [
+    "Severe infections such as sepsis can consume neutrophils faster than marrow replaces them.",
+    "HIV disease is common in Kenya and East Africa and may cause neutropenia.",
+    "Malaria can suppress marrow production or increase peripheral destruction.",
+    "Folate and vitamin B12 deficiency from poor diet reduces neutrophil production.",
+    "Drug-induced neutropenia follows use of co-trimoxazole, zidovudine, or antithyroid medicines."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes fall into decreased production, increased destruction, or peripheral pooling. Recent chemotherapy and advanced HIV are major risks.",
+   "b": [
+    "Viral infections such as HIV and hepatitis can suppress bone marrow.",
+    "Sepsis causes neutrophil consumption and marrow suppression.",
+    "Drugs including zidovudine, co-trimoxazole, and antithyroid agents damage neutrophils.",
+    "Nutritional deficiency of folate or vitamin B12 impairs cell division.",
+    "Autoimmune disease can destroy neutrophils through antibodies.",
+    "Splenomegaly may trap neutrophils and lower the circulating count."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A trigger reduces neutrophil production, increases destruction, or traps cells in the spleen. The blood count falls and bacterial defence weakens.",
+   "b": [
+    "Bone marrow injury lowers neutrophil production, seen as a low ANC on full blood count.",
+    "Sepsis uses neutrophils at the infection site faster than marrow releases new cells.",
+    "Drug toxicity stops myeloid precursors from maturing into neutrophils.",
+    "Antibody-mediated destruction removes circulating neutrophils from the blood.",
+    "Splenic sequestration traps neutrophils in an enlarged spleen.",
+    "Low neutrophil numbers allow bacteria to spread and cause fever or sepsis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Neutropenia means an absolute neutrophil count below 1500 per microlitre. Neutrophils are white blood cells that engulf and kill bacteria and fungi.",
+   "b": [
+    "Bone marrow shows reduced or absent neutrophil precursors with normal red cells and platelets in isolated neutropenia.",
+    "Peripheral blood smear shows fewer neutrophils; toxic granulation may appear during severe infection.",
+    "Spleen may enlarge in infections or autoimmune causes; lymph nodes may enlarge in lymphoma or HIV.",
+    "Liver and kidneys are usually normal unless sepsis or drug toxicity develops.",
+    "Severe neutropenia allows bacteria and fungi to invade skin, mucosa, lungs and bloodstream.",
+    "Organs affected: bone marrow, blood, spleen, lymph nodes, and any site infected because of low neutrophil defence."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Many patients feel well until an infection develops. Fever is often the first and sometimes only sign of serious infection.",
+   "b": [
+    "Fever without an obvious source is common and may be the only warning of sepsis.",
+    "Sore throat, mouth ulcers and gum swelling suggest oral or pharyngeal infection.",
+    "Skin abscesses, cellulitis and infected wounds heal slowly and may spread rapidly.",
+    "Pneumonia causes cough, fast breathing, low oxygen and chest pain.",
+    "Sepsis causes fast heart rate, low blood pressure, confusion and organ failure.",
+    "Patients with advanced HIV, tuberculosis or recent chemotherapy are at highest risk."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about fever, infections, drugs, chemotherapy, radiation, HIV risk and family history. Examine for infection sites, lymph nodes and spleen size.",
+   "b": [
+    "Record temperature, pulse, blood pressure, breathing rate and oxygen saturation at every review.",
+    "Inspect mouth, throat, skin, wounds, catheter sites and perianal area for infection.",
+    "Palpate cervical, axillary and inguinal lymph nodes and check for splenomegaly.",
+    "Ask about cotrimoxazole, zidovudine, cancer drugs and recent hospital admission.",
+    "Check HIV status and tuberculosis exposure where available.",
+    "Look for signs of sepsis: confusion, fast breathing, low blood pressure and cold extremities."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "A full blood count confirms neutropenia and guides severity. Repeat testing and targeted studies find the cause.",
+   "b": [
+    "Calculate ANC as total white cells times neutrophil and band percentage divided by 100.",
+    "Mild neutropenia is ANC 1000 to 1499 per microlitre.",
+    "Moderate neutropenia is ANC 500 to 999 per microlitre.",
+    "Severe neutropenia is ANC below 500 per microlitre.",
+    "Febrile neutropenia is fever with ANC below 500 and is a medical emergency.",
+    "White cells under 5 or over 20 per microlitre, immature-to-total neutrophil ratio over 0.2, or thrombocytopenia suggest serious marrow disease."
    ],
    "t": [
     {
-     "a": "Full blood count (CBC)",
-     "b": "What is the neutrophil count? – Confirms neutropenia and assesses other cytopenias"
+     "a": "Full blood count with differential",
+     "b": "Answers whether neutrophils are low. ANC below 1500 per microlitre confirms neutropenia; below 500 is severe."
+    },
+    {
+     "a": "Repeat full blood count",
+     "b": "Confirms a persistent low count if the first result is unexpected and the patient is stable."
+    },
+    {
+     "a": "Peripheral blood smear",
+     "b": "Shows neutrophil morphology, toxic granulation in infection, or abnormal cells suggesting marrow disease."
+    },
+    {
+     "a": "HIV test",
+     "b": "Identifies advanced HIV as a cause of neutropenia and immune suppression."
+    },
+    {
+     "a": "Blood culture",
+     "b": "Detects bacteraemia in febrile neutropenia; positive culture guides antibiotic choice."
+    },
+    {
+     "a": "Bone marrow aspirate or biopsy",
+     "b": "Used when cause is unclear; shows aplasia, infiltration, or maturation arrest."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Neutropenia means an absolute neutrophil count below 1000 per microlitre and raises the risk of bacterial infection. It results from decreased production, increased destruction, sequestration, or dilution of neutrophils.",
+   "b": [
+    "Drug-induced neutropenia: medicines such as zidovudine, cotrimoxazole, antithyroid drugs, or chemotherapy suppress marrow production.",
+    "Infections: HIV, tuberculosis, malaria, sepsis, and viral infections can lower neutrophil counts through marrow suppression or destruction.",
+    "Bone marrow failure: aplastic anaemia, myelodysplastic syndromes, leukaemia, or marrow infiltration reduce neutrophil production.",
+    "Autoimmune neutropenia: antibodies destroy neutrophils, often in systemic lupus erythematosus or after transfusion reactions.",
+    "Nutritional deficiency: severe vitamin B12 or folate deficiency causes megaloblastic marrow changes and cytopenias.",
+    "Splenic sequestration: marked splenomegaly traps neutrophils and lowers the circulating count."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Stage guides infection risk and urgency of intervention.",
+   "p": "Severity is based on the absolute neutrophil count calculated from the full blood count differential. Lower counts carry higher risk of severe bacterial sepsis.",
    "b": [
-    "Mild: ANC 1000‑1499/µL",
-    "Moderate: ANC 500‑999/µL",
-    "Severe: ANC < 500/µL",
-    "Profound: ANC < 100/µL"
+    "Mild neutropenia: ANC 1000 to 1499 per microlitre; infection risk is modest.",
+    "Moderate neutropenia: ANC 500 to 999 per microlitre; infection risk increases.",
+    "Severe neutropenia: ANC below 500 per microlitre; high risk of life-threatening bacterial sepsis.",
+    "Febrile neutropenia: temperature 38 degrees Celsius or higher with ANC below 500 per microlitre; treat as a medical emergency.",
+    "Profound neutropenia: ANC below 100 per microlitre; very high risk of overwhelming sepsis.",
+    "Persistent neutropenia: low ANC on repeat testing over weeks suggests marrow or immune disease rather than transient viral suppression."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African low‑resource hospitals, think of infections, drugs, and marrow infiltration.",
+   "h": "Management, step by step",
+   "p": "First confirm the count, assess for fever and infection, and look for reversible causes such as medicines or nutritional deficiency. Manage fever in severe neutropenia as an emergency even if the patient looks well.",
    "b": [
-    "HIV infection (especially with opportunistic TB or cryptococcus)",
-    "Tuberculosis (bone marrow involvement or drug‑induced)",
-    "Malaria (splenic sequestration, drug toxicity)",
-    "Severe bacterial sepsis",
-    "Antiretroviral drugs (e.g., zidovudine)",
-    "Chemotherapy or anti‑TB drugs (e.g., rifampicin, isoniazid)",
-    "Herbal remedies containing bone‑marrow suppressants"
+    "Confirm neutropenia with a repeat full blood count if the patient is clinically stable and the result is unexpected.",
+    "Check temperature, pulse, blood pressure, and oxygen saturation; examine for sepsis, mouth ulcers, and skin or soft-tissue infection.",
+    "Send blood cultures, malaria smear, tuberculosis testing where indicated, and assess HIV status in line with local protocols.",
+    "Stop suspected offending medicines such as zidovudine or cotrimoxazole after senior review.",
+    "Treat febrile neutropenia promptly with broad-spectrum intravenous antibiotics guided by local antibiograms, including anti-pseudomonal cover where appropriate.",
+    "Consider granulocyte colony-stimulating factor for severe or prolonged neutropenia, especially after chemotherapy or in marrow failure.",
+    "Treat nutritional deficiency with vitamin B12 or folate, and manage underlying HIV or malaria according to national guidelines."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic until infection occurs; look for fever, oral ulcers, skin pustules, or rapid deterioration.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Granulocyte colony-stimulating factor stimulates neutrophil production and release from bone marrow. Broad-spectrum antibiotics cover likely bacterial pathogens while marrow recovery occurs.",
    "b": [
-    "Fever without source",
-    "Mucosal ulceration",
-    "Recurrent skin abscesses",
-    "Unexplained fatigue"
+    "Filgrastim: recombinant granulocyte colony-stimulating factor that binds marrow receptors to increase neutrophil production, maturation, and release.",
+    "Filgrastim pharmacokinetics: given by injection, absorbed well subcutaneously, not significantly metabolised by the liver, eliminated mainly by the kidneys.",
+    "Filgrastim adverse effects: bone pain, injection-site reactions, fever, and rarely spleen rupture or acute respiratory distress.",
+    "Filgrastim contraindications: avoid in myeloid malignancies unless benefit outweighs risk; caution in severe bone marrow disorders.",
+    "Filgrastim interactions: lithium may increase neutrophil release; chemotherapy timing affects efficacy and toxicity.",
+    "Filgrastim monitoring: repeat full blood count to track absolute neutrophil count and watch for rising counts or spleen symptoms.",
+    "Broad-spectrum antibiotics: anti-pseudomonal beta-lactam or carbapenem for febrile neutropenia, selected using local resistance patterns.",
+    "Antibiotic monitoring: review clinical response, temperature, cultures, kidney function, and signs of superinfection or Clostridioides difficile."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Targeted tests identify reversible causes and assess infection risk.",
+   "h": "Complications and red flags",
+   "p": "Neutropenia means a low absolute neutrophil count, which weakens the body's ability to fight bacterial infections. Even minor infections can progress quickly to sepsis and death if not treated early.",
+   "b": [
+    "Fever in neutropenia is a medical emergency and may be the only sign of serious infection.",
+    "Severe neutropenia is ANC below 500 per microlitre and carries the highest risk of sepsis.",
+    "Look for rigors, hypotension, confusion, fast breathing, or new oxygen requirement as red flags.",
+    "Oral ulcers, sore throat, or skin abscesses may be the first localising clues.",
+    "Bacterial sepsis can develop without pus or localising signs because neutrophils are absent.",
+    "Repeat full blood count confirms persistent neutropenia and guides urgency of referral."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Neutropenia affects people differently depending on age, pregnancy, immune status, and organ function. Management must be adjusted for each group to avoid harm to mother, baby, or the patient.",
+   "b": [
+    "Pregnancy: fever with neutropenia needs urgent assessment because sepsis can threaten both mother and fetus.",
+    "Breastfeeding: continue unless the mother is too unwell or receiving medicines unsafe for the infant.",
+    "Newborns and children: fever with ANC below 500 per microlitre requires immediate broad-spectrum antibiotics.",
+    "Older people: infection may present without fever, so watch for confusion, falls, or functional decline.",
+    "Kidney disease: antibiotic doses must be adjusted according to renal function and local guidance.",
+    "Liver disease: avoid hepatotoxic medicines and check baseline liver tests before starting treatment.",
+    "HIV: advanced HIV with neutropenia has high risk of bacterial sepsis and needs urgent review."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing infection and monitoring blood counts reduce complications and improve outcomes. Public health measures focus on vaccination, hygiene, and early treatment of fever in at-risk patients.",
+   "b": [
+    "Primary prevention: hand hygiene, safe water, food hygiene, and avoiding crowded places during outbreaks.",
+    "Secondary prevention: educate patients to report fever immediately and repeat CBC to track recovery.",
+    "Tertiary prevention: treat infections early, review causative medicines, and use G-CSF when indicated.",
+    "Vaccination: give recommended inactivated vaccines when the patient is stable and not severely immunosuppressed.",
+    "Screening: check CBC before starting medicines known to cause marrow suppression and monitor during treatment.",
+    "Public health: isolate infectious patients, trace contacts where relevant, and ensure antibiotic stewardship in hospital.",
+    "Prognosis depends on the cause, severity, and how quickly infection is recognised and treated."
+   ],
    "t": [
     {
-     "a": "HIV rapid test",
-     "b": "Is HIV present? – Positive test prompts ART review and prophylaxis"
+     "a": "Full blood count with differential",
+     "b": "Calculates ANC from total white cell count and neutrophil percentage; repeat to confirm persistent neutropenia."
     },
     {
-     "a": "Sputum GeneXpert or smear",
-     "b": "Is active TB present? – Positive result directs anti‑TB therapy, which may affect marrow"
+     "a": "Blood culture",
+     "b": "Taken before antibiotics in febrile neutropenia; positive result confirms bacteraemia and guides therapy."
     },
     {
-     "a": "Peripheral blood smear",
-     "b": "Are there immature cells or dysplasia? – Suggests marrow infiltration or drug effect"
-    },
-    {
-     "a": "Serum ferritin / B12 / folate",
-     "b": "Is there a nutritional deficiency? – Low levels guide supplementation"
+     "a": "Clinical review for fever",
+     "b": "Determines whether neutropenic fever requires urgent admission and broad-spectrum antibiotics."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Severe neutropenia predisposes to life‑threatening infections.",
-   "b": [
-    "Fever > 38°C lasting > 1 h",
-    "Rapidly expanding cellulitis or necrotizing fasciitis",
-    "Septic shock signs (hypotension, altered mental status)",
-    "Unexplained bleeding (possible marrow failure)"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, protect against infection, and consider growth‑factor support when resources allow.",
-   "b": [
-    "Stop offending drugs (e.g., zidovudine) and switch to safer alternatives",
-    "Start empiric broad‑spectrum antibiotics covering Pseudomonas for ANC < 500/µL with fever",
-    "Give G‑CSF (filgrastim) if available for profound neutropenia or anticipated chemotherapy‑induced drop",
-    "Implement strict hand hygiene, protective isolation if possible, and prophylactic cotrimoxazole for HIV‑positive patients"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor ANC twice weekly until recovery; educate on infection avoidance.",
-   "b": [
-    "Repeat CBC every 3‑5 days in severe cases",
-    "Vaccinate against pneumococcus and influenza when counts recover",
-    "Counsel on safe herbal use and nutrition"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic low neutrophils on routine labs.",
-   "b": [
-    "Leukopenia due to lymphopenia (different infection risk)",
-    "Laboratory artifact from clotted sample (pseudo‑neutropenia)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls in low‑resource labs.",
-   "b": [
-    "Automated counters may misclassify immature cells as lymphocytes, under‑estimating neutropenia",
-    "Severe anemia can falsely lower calculated ANC; verify with manual differential"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever > 38°C with ANC < 500/µL",
-  "Rapidly spreading skin infection",
-  "Signs of septic shock",
-  "Unexplained bleeding or bruising"
+  "Fever of 38 degrees Celsius or higher",
+  "Shaking chills",
+  "New cough or shortness of breath",
+  "Mouth ulcers or painful swallowing",
+  "Redness, swelling, or pus at a wound or IV site",
+  "Confusion or new drowsiness",
+  "Low blood pressure or fast heart rate"
  ],
  "faq": [
   {
-   "q": "Why is neutropenia more dangerous in HIV patients?",
-   "a": "HIV impairs cell‑mediated immunity; low neutrophils further reduce bacterial defence, raising sepsis risk."
+   "q": "What is neutropenia?",
+   "a": "A low absolute neutrophil count, which raises the risk of bacterial infection."
   },
   {
-   "q": "Can malaria cause neutropenia?",
-   "a": "Yes, severe malaria can suppress marrow and cause drug‑induced neutropenia from antimalarials."
+   "q": "How is neutropenia diagnosed?",
+   "a": "By calculating the absolute neutrophil count from a full blood count and repeating the count if the patient is stable."
   },
   {
-   "q": "When is G‑CSF indicated?",
-   "a": "For profound neutropenia (<100/µL) with fever, or when chemotherapy is expected to cause a severe drop and supportive care is possible."
+   "q": "Why is fever urgent in neutropenia?",
+   "a": "Infection can progress quickly to sepsis because neutrophil defences are low."
   }
  ],
  "exam": [
-  "A 35‑year‑old HIV‑positive man presents with fever and ANC 400/µL – what is your immediate management? — Start empiric anti‑pseudomonal β‑lactam, assess for source, consider G‑CSF if available.",
-  "How does severe neutropenia change your interpretation of a normal chest X‑ray? — Recognise that infection may be present despite a clear film; rely on clinical signs and early cultures.",
-  "Which drug commonly used in East Africa can cause neutropenia and should be stopped? — Zidovudine; replace with a less myelotoxic regimen.",
-  "What laboratory finding would suggest bone‑marrow infiltration rather than drug effect? — Presence of immature granulocytes >20% of total neutrophils or pancytopenia on CBC.",
-  "Why is prophylactic cotrimoxazole recommended in neutropenic HIV patients? — It prevents Pneumocystis jirovecii and bacterial infections, reducing mortality.",
-  "A patient on anti‑TB therapy develops neutropenia; what is the next step? — Review for isoniazid or rifampicin toxicity, consider temporary drug hold, and monitor ANC closely.",
-  "Explain why a low ANC does not always require G‑CSF in low‑resource settings. — Cost, limited availability, and modest benefit unless ANC <100/µL with infection.",
-  "What red‑flag symptom would prompt urgent referral to a tertiary centre? — Fever with hypotension or rapidly progressing cellulitis despite antibiotics."
+  "How do you calculate the absolute neutrophil count? — Total white cell count multiplied by the sum of neutrophil and band percentages divided by 100",
+  "What are the severity stages? — Mild: ANC 1000-1499 per microlitre; Moderate: ANC 500-999 per microlitre",
+  "What is the immediate concern in a neutropenic patient with fever? — Treat as possible neutropenic sepsis and seek urgent care",
+  "Which medication can cause neutropenia? — Zidovudine",
+  "Which antiretroviral is associated with liver toxicity and rash? — Nevirapine",
+  "Which antiretroviral causes neuropsychiatric effects? — Efavirenz",
+  "Which antiretroviral causes diarrhoea? — Nelfinavir",
+  "Why avoid hydroxyurea in active infection with neutropenia? — It can further lower neutrophil counts and worsen infection risk",
+  "What initial broad cover is used for hospital-acquired sepsis in neutropenia? — An anti-pseudomonal beta-lactam or a carbapenem, guided by local antibiograms",
+  "What full blood count features suggest serious marrow suppression? — White cells under 5 or over 20, neutropenia, immature-to-total neutrophil ratio over 0.2, thrombocytopenia",
+  "What reversible causes should be sought? — Drugs, nutritional deficiency, infection, and marrow disease"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has total WBC 3000 per microlitre, 40 percent neutrophils and 10 percent bands. What is the absolute neutrophil count?",
+   "o": [
+    "1500 per microlitre",
+    "1200 per microlitre",
+    "900 per microlitre",
+    "600 per microlitre",
+    "300 per microlitre"
+   ],
+   "a": 1,
+   "e": "ANC equals total WBC multiplied by neutrophils plus bands divided by 100: 3000 times 50 divided by 100 is 1500, which is mild neutropenia. The other options use incorrect percentages or arithmetic."
+  },
+  {
+   "q": "Which finding on a full blood count supports neutropenia as part of marrow suppression rather than isolated peripheral destruction?",
+   "o": [
+    "Thrombocytopenia only",
+    "Isolated lymphocytosis",
+    "Raised platelet count",
+    "Normal immature-to-total ratio",
+    "Eosinophilia only"
+   ],
+   "a": 0,
+   "e": "Marrow suppression often lowers several lineages, so neutropenia with thrombocytopenia suggests reduced production. A normal immature-to-total ratio or isolated lymphocytosis does not indicate marrow suppression, and eosinophilia or raised platelets point elsewhere."
+  },
+  {
+   "q": "A stable patient has ANC 400 per microlitre on one count. What is the next appropriate step before labelling severe neutropenia?",
+   "o": [
+    "Start broad-spectrum antibiotics immediately",
+    "Repeat the full blood count",
+    "Transfuse platelets",
+    "Start G-CSF",
+    "Admit to intensive care"
+   ],
+   "a": 1,
+   "e": "A single low count should be confirmed with a repeat CBC when the patient is stable. Severe neutropenia is ANC under 500 per microlitre, but treatment decisions should not rest on one result unless the patient is unstable or febrile."
+  },
+  {
+   "q": "Which antiretroviral drug is most associated with neutropenia and anaemia?",
+   "o": [
+    "Zidovudine",
+    "Nevirapine",
+    "Efavirenz",
+    "Nelfinavir",
+    "Tenofovir"
+   ],
+   "a": 0,
+   "e": "Zidovudine commonly causes bone marrow suppression with neutropenia and anaemia. Nevirapine is linked to rash and liver toxicity, efavirenz to neuropsychiatric effects, and nelfinavir to diarrhoea."
+  },
+  {
+   "q": "A febrile patient with ANC 200 per microlitre needs empiric therapy in a low-resource hospital. Which regimen principle fits neutropenic sepsis?",
+   "o": [
+    "Oral amoxicillin alone",
+    "Broad-spectrum cover including anti-pseudomonal activity",
+    "Wait for culture results before any antibiotic",
+    "Antifungal monotherapy",
+    "Topical antiseptics only"
+   ],
+   "a": 1,
+   "e": "Neutropenic sepsis requires prompt broad-spectrum antibiotics, typically an anti-pseudomonal beta-lactam or carbapenem guided by local antibiograms. Delaying treatment or using narrow oral therapy is unsafe in profound neutropenia."
+  },
+  {
+   "q": "Which patient has the highest risk of bacterial sepsis from neutropenia?",
+   "o": [
+    "Mild neutropenia with well-controlled HIV",
+    "Advanced HIV with neutropenia",
+    "Neutropenia with normal CD4 count",
+    "Recent travel without illness",
+    "Mild anaemia with normal neutrophils"
+   ],
+   "a": 1,
+   "e": "Advanced HIV with neutropenia combines immune impairment and low neutrophils, markedly increasing bacterial sepsis risk. Well-controlled HIV, normal CD4, travel alone, or isolated anaemia carry less risk."
+  },
+  {
+   "q": "A patient with fever and an absolute neutrophil count of 300 per microlitre is admitted. Which statement best defines this severity of neutropenia?",
+   "o": [
+    "Mild neutropenia",
+    "Moderate neutropenia",
+    "Severe neutropenia",
+    "Agranulocytosis",
+    "Neutrophilia"
+   ],
+   "a": 2,
+   "e": "ANC below 500 per microlitre is severe neutropenia. Mild is 1000 to 1499 per microlitre and moderate is 500 to 999 per microlitre. Agranulocytosis is not the standard staging term used here."
+  },
+  {
+   "q": "A patient receiving zidovudine develops a low absolute neutrophil count. Which adverse effect of zidovudine explains this finding?",
+   "o": [
+    "Neutropenia and anaemia",
+    "Liver toxicity and rash",
+    "Neuropsychiatric effects",
+    "Diarrhoea",
+    "Pancreatitis"
+   ],
+   "a": 0,
+   "e": "Zidovudine commonly causes bone marrow suppression with neutropenia and anaemia. Nevirapine causes liver toxicity and rash, efavir neuropsychiatric effects, and nelfinavir diarrhoea."
+  },
+  {
+   "q": "A febrile patient with severe neutropenia requires empiric inpatient antibiotics. Which regimen is most appropriate?",
+   "o": [
+    "Amoxicillin alone",
+    "An anti-pseudomonal beta-lactam or carbapenem",
+    "Oral metronidazole alone",
+    "Topical antiseptic only",
+    "No antibiotics unless cultures positive"
+   ],
+   "a": 1,
+   "e": "Hospital-acquired sepsis in neutropenia needs broader cover such as an anti-pseudomonal beta-lactam or carbapenem, guided by local antibiograms. Delaying antibiotics until culture results is unsafe."
+  },
+  {
+   "q": "A patient with severe neutropenia has fever but no obvious infection focus. What is the immediate priority?",
+   "o": [
+    "Observe for 24 hours",
+    "Start broad-spectrum antibiotics promptly",
+    "Give only antipyretics",
+    "Await blood culture results before treatment",
+    "Discharge with oral antibiotics"
+   ],
+   "a": 1,
+   "e": "Febrile neutropenia can progress rapidly to sepsis, so early broad-spectrum antibiotics are essential even without a focus. Observation or waiting for cultures delays treatment."
+  },
+  {
+   "q": "Which patient group requires extra caution before starting hydroxyurea?",
+   "o": [
+    "Pregnancy",
+    "Mild hypertension",
+    "Older age alone",
+    "Vegetarian diet",
+    "Remote travel history"
+   ],
+   "a": 0,
+   "e": "Hydroxyurea should be avoided in pregnancy and in severe renal or hepatic impairment or active infection with neutropenia. The other listed factors are not specific contraindications."
+  },
+  {
+   "q": "A stable patient has a borderline low neutrophil count on one full blood count. What should be done next?",
+   "o": [
+    "Repeat the full blood count when stable",
+    "Start G-CSF immediately",
+    "Admit for isolation",
+    "Begin broad-spectrum antibiotics",
+    "Ignore the result"
+   ],
+   "a": 0,
+   "e": "Confirm neutropenia with a repeat CBC when the patient is stable before labelling or treating. G-CSF and antibiotics are reserved for confirmed significant or febrile neutropenia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define neutropenia and state the absolute neutrophil count cut-offs for mild, moderate and severe disease.",
+   "marks": 5,
+   "answer": "Neutropenia is an absolute neutrophil count below 1500 per microlitre. Mild is 1000 to 1499 per microlitre. Moderate is 500 to 999 per microlitre. Severe is below 500 per microlitre."
+  },
+  {
+   "q": "List four causes of neutropenia relevant to East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "HIV infection, tuberculosis, malaria, sepsis, folate or vitamin B12 deficiency, copper deficiency, hypersplenism, drugs such as zidovudine, chemotherapy, and autoimmune neutropenia."
+  },
+  {
+   "q": "A patient with fever and ANC below 500 per microlitre is neutropenic. What immediate management principle applies?",
+   "marks": 5,
+   "answer": "Treat as neutropenic sepsis. Start broad-spectrum empirical antibiotics promptly after cultures, cover likely local pathogens including Gram-negative organisms, reassess daily, and investigate for source."
+  },
+  {
+   "q": "Name three clinical features that should prompt urgent assessment in a neutropenic patient.",
+   "marks": 5,
+   "answer": "Fever, rigors, hypotension, new confusion, tachycardia, tachypnoea, painful mouth ulcers, or a new skin or soft-tissue infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management and complications of neutropenia in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Neutropenia results from decreased production, increased destruction, sequestration or abnormal distribution of neutrophils. Common causes in this setting include HIV infection, tuberculosis, malaria, overwhelming sepsis, folate or vitamin B12 deficiency, copper deficiency, hypersplenism, drugs such as zidovudine, chemotherapy, and autoimmune neutropenia. **Mechanism (4 marks)** Neutrophils are the main defence against bacteria and fungi. A low absolute neutrophil count impairs migration to infection sites, phagocytosis and microbial killing, so even minor infections can progress rapidly to sepsis. **Features (4 marks)** Many patients are asymptomatic until infection develops. Typical features include fever, rigors, sore throat, painful mouth ulcers, painful gums, skin abscesses, cellulitis, pneumonia, urinary infection, and hypotension or confusion in severe sepsis. **Investigations (4 marks)** Confirm with a full blood count and calculate the absolute neutrophil count as total white-cell count multiplied by the percentage of neutrophils plus band forms divided by 100. Repeat the count if the patient is stable. Check HIV status, malaria smear, tuberculosis assessment, blood cultures, liver and kidney tests, vitamin B12 and folate where available, and review medicines. **Management (4 marks)** Treat fever with ANC below 500 per microlitre as neutropenic sepsis. Obtain cultures, then start prompt broad-spectrum empirical antibiotics guided by local antibiograms, including cover for Gram-negative organisms. Manage the underlying cause, stop offending drugs, correct nutritional deficiencies, and consider granulocyte colony-stimulating factor in selected severe cases. **Complications (4 marks)** The major complication is bacterial sepsis, which can progress to septic shock, respiratory failure, multi-organ failure and death. Infection may also delay treatment of the underlying illness and prolong hospital stay."
+  }
  ],
  "related": [
-  "Leukopenia",
-  "HIV infection",
-  "Tuberculosis",
+  "Febrile neutropenia",
+  "Full blood count",
+  "Bone marrow suppression",
+  "HIV-associated neutropenia",
   "Sepsis",
-  "Bone‑marrow failure",
-  "Antiretroviral drug toxicity"
+  "Antiretroviral therapy",
+  "G-CSF",
+  "Local antibiogram guidance"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam identify reversible causes, infection risk and clues to marrow infiltration in low‑resource settings.",
-    "b": [
-     "Recent or current infections (TB, malaria, bacterial sepsis); fever pattern and source; HIV status and CD4 count; recent chemotherapy, anti‑TB drugs, antiretrovirals, antibiotics, herbal remedies; drug start dates and any dose changes; nutritional status and recent weight loss; exposure to radiation or chemicals; family history of hematologic disease; pregnancy status; recent v"
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for pallor, jaundice, bruising, petechiae, oral ulcers, skin pustules or necrotic lesions; presence suggests infection, marrow failure or peripheral destruction."
-     },
-     {
-      "a": "Temperature measurement",
-      "b": "Document fever (>38 °C) or hypothermia; fever in neutropenia mandates urgent antibiotics."
-     },
-     {
-      "a": "Mucosal examination",
-      "b": "Inspect oral cavity for ulcers, thrush, gingival bleeding; positive findings raise suspicion for opportunistic infection or severe neutropenia."
-     },
-     {
-      "a": "Lymph node palpation",
-      "b": "Enlarged nodes may indicate infection, lymphoma or TB; a negative exam does not exclude marrow disease."
-     },
-     {
-      "a": "Abdominal exam (palpation & percussion)",
-      "b": "Tenderness, hepatosplenomegaly suggest infiltration or sepsis; splenomegaly points toward hypersplenism or infection."
-     },
-     {
-      "a": "Peripheral pulse and capillary refill",
-      "b": "Assess perfusion; delayed refill may reflect sepsis despite low ANC."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests that answer a specific clinical question; when a test is unavailable, use the next best alternative or clinical judgment.",
-    "b": [
-     "Complete blood count with differential – confirms ANC, assesses anemia and thrombocytopenia; repeat after 12‑24 h if stable."
-    ],
-    "t": [
-     {
-      "a": "ANC calculation",
-      "b": "ANC = total WBC × (% neutrophils + % bands)/100; guides severity staging and infection risk."
-     },
-     {
-      "a": "Peripheral blood smear",
-      "b": "Look for dysplastic granules, blasts, parasites; presence of blasts suggests leukemia, parasites suggest malaria."
-     },
-     {
-      "a": "HIV rapid test or viral load",
-      "b": "Positive test confirms HIV‑related neutropenia; low CD4 (<200) increases infection risk."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Rule out pneumonia; a normal film does not exclude early infection in neutropenia."
-     },
-     {
-      "a": "Blood cultures (2 sets)",
-      "b": "Detect bacteremia; positive culture directs targeted antibiotics."
-     },
-     {
-      "a": "Serum electrolytes, renal & liver function",
-      "b": "Identify organ dysfunction that may modify drug choice; elevated bilirubin limits certain antibiotics."
-     },
-     {
-      "a": "C‑reactive protein or procalcitonin",
-      "b": "Elevated levels support bacterial infection; low levels do not rule out fungal infection in ANC < 500."
-     },
-     {
-      "a": "Urine microscopy and culture",
-      "b": "Detect urinary source; leukocyte‑negative urine in neutropenia may still harbor infection."
-     },
-     {
-      "a": "TB GeneXpert (if available)",
-      "b": "Rapid detection of Mycobacterium tuberculosis; positive result guides anti‑TB regimen."
-     },
-     {
-      "a": "Fungal biomarkers (β‑D‑glucan, galactomannan)",
-      "b": "If ANC < 500 and fever persists >4 days, positive test suggests invasive fungal infection; unavailable tests → empirical antifungal therapy."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification is based on ANC and clinical context; it directs urgency of antimicrobial therapy and need for growth‑factor support.",
-    "b": [
-     "Mild neutropenia: ANC 1000‑1499 µL – monitor, treat underlying cause, no routine prophylaxis.",
-     "Moderate neutropenia: ANC 500‑999 µL – increased infection vigilance, consider prophylaxis only if additional risk factors (e.g., HIV CD4 < 200).",
-     "Severe neutropenia: ANC <500 µL – high infection risk, start empiric broad‑spectrum antibiotics promptly; evaluate for G‑CSF if febrile or deteriorating."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic neutropenia or share overlapping signs; careful history, targeted tests and bedside clues separate them.",
-    "t": [
-     {
-      "a": "Aplastic anemia",
-      "b": "Pancytopenia, hypocellular marrow, no blasts; history of drug exposure, viral hepatitis; bone‑marrow biopsy shows empty marrow."
-     },
-     {
-      "a": "Hypersplenism",
-      "b": "Splenomegaly with cytopenias; peripheral smear may show target cells; ultrasound confirms enlarged spleen; ANC low due to sequestration."
-     },
-     {
-      "a": "Severe bacterial sepsis with neutrophil margination",
-      "b": "Transient ANC drop, often normal marrow; rapid rise after infection control; blood cultures positive."
-     },
-     {
-      "a": "Drug‑induced agranulocytosis (e.g., chlorpromazine, sulfonamides)",
-      "b": "Sudden ANC <500 after drug start; no marrow dysplasia; improvement after drug withdrawal."
-     },
-     {
-      "a": "Acute leukemia",
-      "b": "Blasts >20 % on smear, anemia, thrombocytopenia; bone‑marrow aspirate hypercellular with blasts; requires oncology referral."
-     },
-     {
-      "a": "Infection‑related neutropenia in malaria",
-      "b": "History of recent malaria, splenomegaly, parasites on smear; ANC may be low but recovers after antimalarial therapy."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic ladder guides safe care from immediate stabilisation to definitive therapy, monitoring, and timely escalation or referral.",
-    "b": [
-     "1. Assess airway, breathing, circulation; give supplemental O₂ if SpO₂ < 94 %.",
-     "2. Obtain two sets of blood cultures before any antibiotics; draw CBC with differential and basic metabolic panel.",
-     "3. Start empiric broad‑spectrum IV anti‑pseudomonal β‑lactam (e.g., cefepime or meropenem) immediately in any febrile patient (ANC < 500 µL).",
-     "4. Add oral/IV fluoroquinolone or aminoglycoside only if local resistance patterns dictate or if patient is unstable.",
-     "5. Discontinue any suspected offending drug (e.g., zidovudine, anti‑TB agents) as soon as neutropenia is recognised and alternative therapy is available.",
-     "6. Consider G‑CSF (filgrastim) for ANC < 500 µL with persistent fever, clinical deterioration, or when rapid marrow recovery is essential (e.g., pending chemotherapy)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse drug reactions and interactions prevents worsening neutropenia and guides corrective actions.",
-    "b": [
-     "Zidovudine: bone‑marrow suppression; stop drug, switch to alternative NRTI, monitor ANC weekly.",
-     "Chemotherapy agents (e.g., cyclophosphamide): dose‑dependent marrow toxicity; use G‑CSF prophylactically when cumulative dose high.",
-     "Trimethoprim‑sulfamethoxazole: can cause agranulocytosis; discontinue, treat with supportive antibiotics, avoid re‑exposure.",
-     "Herbal remedies containing aristolochic acid or heavy metals: may suppress marrow; obtain detailed medication history, advise cessation, consider toxicology screen.",
-     "Concurrent nephrotoxic drugs (e.g., aminoglycosides) with G‑CSF: increase risk of renal injury; monitor creatinine, adjust dosing."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Neutropenia predisposes to rapid infection spread; early recognition of complications triggers higher‑level care.",
-    "b": [
-     "Ecthyma gangrenosum or necrotizing skin lesions → urgent surgical consult, broaden antibiotics to include anti‑pseudomonal coverage.",
-     "Severe mucositis with oral ulcers causing inability to ingest → consider IV hydration, analgesia, and antifungal prophylaxis.",
-     "Signs of sepsis (hypotension, lactate > 2 mmol/L, altered mental status) → activate sepsis bundle, transfer to ICU.",
-     "Development of organ dysfunction (renal failure, respiratory distress) while neutropenic → immediate escalation to higher‑level facility."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and local exposures modify presentation, laboratory interpretation, and therapeutic choices.",
-    "b": [
-     "HIV: CD4 < 200 cells/µL amplifies infection risk; cotrimoxazole prophylaxis mandatory, consider opportunistic pathogens (Cryptococcus, CMV).",
-     "Active TB: marrow infiltration or drug toxicity; obtain sputum GeneXpert, consider bone‑marrow biopsy if cytopenias persist.",
-     "Malnutrition: low albumin may mask infection severity; give high‑protein nutrition, monitor electrolytes.",
-     "Pregnancy: avoid teratogenic drugs (e.g., certain fluoroquinolones); use β‑lactam plus macrolide if needed, adjust G‑CSF dosing cautiously.",
-     "Diabetes mellitus: hyperglycaemia impairs neutrophil function; optimise glucose, watch for fungal infections.",
-     "Renal or hepatic failure: dose‑adjust antibiotics, avoid nephrotoxic agents, monitor drug levels where possible.",
-     "Age extremes: infants have higher baseline ANC; elderly may have blunted febrile response; use lower thresholds for escalation."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches address physiological differences and resource constraints.",
-    "b": [
-     "Children: use age‑adjusted ANC cut‑offs (e.g., <1500 µL still neutropenic); prioritize oral antibiotics for low‑risk fever, avoid radiation exposure in imaging.",
-     "Pregnant women: choose category B antibiotics, defer G‑CSF unless life‑threatening infection, monitor fetal growth.",
-     "Elderly: higher prevalence of polypharmacy; review all meds for marrow toxicity, start empiric therapy early due to atypical presentation.",
-     "People with HIV in low‑resource settings: prioritize cotrimoxazole prophylaxis, use generic ceftriaxone if β‑lactam unavailable, rely on clinical sepsis scores.",
-     "Low‑resource hospitals: if CBC unavailable, use total white‑cell count and differential smear; if cultures not possible, treat empirically based on local antibiogram and add antifungal if fever >7 days."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam‑style questions",
-    "p": "Practice items covering history, examination, investigations, management, complications and special‑population considerations.",
-    "b": [
-     "1. Which bedside question best identifies drug‑induced neutropenia? (Answer: recent start or dose change of known marrow‑suppressive agents).",
-     "2. How do you perform a focused skin exam for ecthyma gangrenosum? (Inspect for painless black eschar with surrounding erythema; palpate for induration; positive sign suggests Pseudomonas sepsis).",
-     "4. When should G‑CSF be initiated in a febrile neutropenic patient? (ANC < 500 µL with persistent fever >48 h or clinical deterioration).",
-     "5. How does severe malnutrition alter ANC interpretation? (Low baseline ANC may be physiologic; use clinical infection signs rather than strict cut‑offs).",
-     "6. Which antibiotic regimen is recommended for empiric therapy in a HIV‑positive patient with ANC = 400 µL and fever? (IV anti‑pseudomonal β‑lactam plus oral cotrimoxazole prophylaxis).",
-     "7. What is the next step if a patient on rifampicin develops ANC = 80 µL? (Stop rifampicin, substitute with alternative TB drug, consider G‑CSF if febrile).",
-     "8. Define febrile neutropenia and its significance in oncology patients. (Temperature ≥ 38.3 °C or ≥ 38.0 °C sustained for 1 h with ANC < 500 µL; indicates high risk of rapid sepsis).",
-     "9. How would you manage a low‑risk febrile neutropenic adult in a district hospital without inpatient beds? (Oral fluoroquinolone, close outpatient follow‑up, educate on return precautions).",
-     "10. In a pre‑term neonate with NEC suspicion, does neutropenia affect Bell’s staging? (No; Bell’s staging relies on clinical, radiologic, and laboratory signs of intestinal injury, not ANC)."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "ANC = total WBC × (% neutrophils + % bands) / 100",
-   "Mild neutropenia: ANC 1000‑1499/µL",
-   "Moderate neutropenia: ANC 500‑999/µL",
-   "Severe neutropenia: ANC <500/µL",
-   "Febrile neutropenia: single oral temperature ≥38.3°C or ≥38.0°C sustained for ≥1 h",
-   "Common drug causes in East Africa: zidovudine, rifampicin, isoniazid, anti‑malarial agents, herbal bone‑marrow suppressants",
-   "HIV‑related neutropenia risk rises when CD4 <200 cells/µL",
-   "G‑CSF indicated for ANC <500/µL with fever or clinical deterioration",
-   "Prophylactic cotrimoxazole reduces bacterial and Pneumocystis infection in HIV neutropenia"
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – first‑line TB drugs, each can cause marrow suppression"
-   },
-   {
-    "n": "ZID",
-    "t": "Zidovudine, Isoniazid, Dapsone – antiretroviral and anti‑TB agents frequently implicated in neutropenia"
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define neutropenia and give the formula to calculate ANC.",
-    "a": "Neutropenia is ANC <1500/µL; ANC = total WBC × (% neutrophils + % bands) / 100.",
-    "hot": true
-   },
-   {
-    "q": "What is the immediate management of a febrile HIV‑positive patient with ANC 400/µL?",
-    "a": "Start empiric IV anti‑pseudomonal antibiotics (e.g., cefepime), obtain blood cultures, give G‑CSF, and admit for monitoring.",
-    "hot": true
-   },
-   {
-    "q": "Why does a normal chest X‑ray carry less reassurance in severe neutropenia?",
-    "a": "Neutropenic patients may have early invasive bacterial infection without radiographic changes; a normal film does not exclude pneumonia.",
-    "hot": true
-   },
-   {
-    "q": "Which anti‑TB drug most commonly causes neutropenia and should be stopped first?",
-    "a": "Rifampicin – it suppresses marrow; discontinue and substitute with alternative regimen.",
-    "hot": true
-   },
-   {
-    "q": "What laboratory finding suggests bone‑marrow infiltration rather than drug effect?",
-    "a": "A leuko‑erythroblastic picture with circulating nucleated red cells and immature myeloid forms.",
-    "hot": true
-   },
-   {
-    "q": "Why is prophylactic cotrimoxazole recommended in neutropenic HIV patients?",
-    "a": "It prevents bacterial sepsis and Pneumocystis jirovecii pneumonia, both common when neutrophils are low."
-   },
-   {
-    "q": "A patient on anti‑TB therapy develops neutropenia; what is the next step?",
-    "a": "Stop the suspected drug (usually rifampicin), start G‑CSF if ANC <500/µL with fever, and switch to a non‑myelotoxic regimen."
-   },
-   {
-    "q": "Explain why G‑CSF is not always given in low‑resource settings for neutropenia.",
-    "a": "Cost and limited supply restrict use; focus on infection control, antibiotics, and removing offending drugs first."
-   },
-   {
-    "q": "What red‑flag symptom mandates urgent referral to a tertiary centre?",
-    "a": "Persistent high‑grade fever (>38.5°C) despite 48 h of appropriate antibiotics or signs of sepsis (hypotension, tachypnea)."
-   },
-   {
-    "q": "A patient with neutropenia develops ecthyma gangrenosum; which organism and toxin are responsible?",
-    "a": "Pseudomonas aeruginosa producing exotoxin A, which inhibits protein synthesis.",
-    "past": true
-   },
-   {
-    "q": "Which Candida albicans transition enhances endothelial invasion?",
-    "a": "Yeast‑to‑hyphal transition, allowing tissue penetration and biofilm formation.",
-    "past": true
-   },
-   {
-    "q": "How is a preterm neonate with neutropenia and left shift classified under Bell’s staging?",
-    "a": "Bell’s staging does not use neutropenia; classification is based on clinical, radiologic, and laboratory signs of intestinal injury.",
-    "past": true
-   },
-   {
-    "q": "What syndrome links rheumatoid arthritis, neutropenia, and splenomegaly?",
-    "a": "Felty’s syndrome – RA with neutropenia and splenomegaly.",
-    "past": true
-   },
-   {
-    "q": "Which intervention specifically stimulates bone‑marrow neutrophil production?",
-    "a": "Granulocyte‑colony stimulating factor (G‑CSF).",
-    "past": true
-   },
-   {
-    "q": "How can overwhelming bacterial infection cause peripheral neutropenia?",
-    "a": "Neutrophils marginate and migrate into infected tissues, and cytokine‑mediated sequestration reduces circulating count.",
-    "past": true
-   },
-   {
-    "q": "What marrow finding distinguishes ineffective granulopoiesis from drug‑induced suppression?",
-    "a": "Hypercellular marrow with maturation arrest (ineffective) versus hypocellular marrow with reduced precursors (drug‑induced).",
-    "past": true
-   },
-   {
-    "q": "Classify an ANC of 0.7 × 10⁹/L.",
-    "a": "Moderate neutropenia (ANC 500‑999/µL).",
-    "past": true
-   },
-   {
-    "q": "List the ANC severity categories and their typical management implications.",
-    "a": "Mild (1000‑1499): monitor; Moderate (500‑999): monitor, consider infection work‑up; Severe (<500): start antibiotics, consider G‑CSF; Profound (<100): urgent broad‑spectrum antibiotics, G‑CSF, possible isolation.",
-    "past": true
-   },
-   {
-    "q": "Define febrile neutropenia and its significance in cancer patients.",
-    "a": "Fever ≥38.3°C or ≥38.0°C sustained ≥1 h with ANC <500/µL; indicates high risk of rapid sepsis and mandates immediate broad‑spectrum antibiotics.",
-    "past": true
-   },
-   {
-    "q": "When a neutropenic patient remains febrile after ANC recovery, what should be considered?",
-    "a": "Persistent infection, drug‑resistant organisms, fungal infection, or non‑infectious causes such as drug fever; broaden antimicrobial coverage and obtain further cultures.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 28‑year‑old HIV patient on zidovudine presents with ANC 450/µL and fever 38.5°C. Which is the best next step?",
-    "o": [
-     "Continue zidovudine and start oral amoxicillin",
-     "Observe and repeat CBC in 48 h",
-     "Add prophylactic cotrimoxazole only",
-     "Stop zidovudine, start IV anti‑pseudomonal antibiotics and give G‑CSF"
-    ],
-    "a": 3,
-    "e": "Severe neutropenia with fever requires drug withdrawal, IV broad‑spectrum antibiotics, and G‑CSF."
-   },
-   {
-    "q": "Which of the following is NOT a typical cause of neutropenia in East African low‑resource hospitals?",
-    "o": [
-     "Rifampicin",
-     "Ivermectin",
-     "Zidovudine",
-     "Herbal bone‑marrow suppressants"
-    ],
-    "a": 1,
-    "e": "Ivermectin is not commonly associated with neutropenia."
-   },
-   {
-    "q": "A patient on chemotherapy has ANC 80/µL but is afebrile. What is the first action?",
-    "o": [
-     "Start G‑CSF immediately",
-     "Give prophylactic fluoroquinolone",
-     "Add high‑dose steroids",
-     "Hold chemotherapy and monitor; no G‑CSF needed if stable"
-    ],
-    "a": 3,
-    "e": "In afebrile stable patients, stop the myelotoxic agent and monitor; G‑CSF is reserved for fever or clinical decline."
-   },
-   {
-    "q": "Which sign is most reliable for detecting ascites at the bedside?",
-    "o": [
-     "Fluid thrill",
-     "Percussion of liver span",
-     "Shifting dullness",
-     "Abdominal girth measurement"
-    ],
-    "a": 2,
-    "e": "Shifting dullness demonstrates fluid movement with patient position change."
-   },
-   {
-    "q": "In a neutropenic patient, a leuko‑erythroblastic smear suggests:",
-    "o": [
-     "Bone‑marrow infiltration",
-     "Drug‑induced marrow suppression",
-     "Acute viral infection",
-     "Nutritional deficiency"
-    ],
-    "a": 0,
-    "e": "Presence of nucleated RBCs and immature myeloid cells points to infiltration."
-   },
-   {
-    "q": "Which of the following is the recommended prophylaxis for Pneumocystis jirovecii in HIV patients with neutropenia?",
-    "o": [
-     "Azithromycin",
-     "Fluconazole",
-     "Cotrimoxazole",
-     "Rifampicin"
-    ],
-    "a": 2,
-    "e": "Cotrimoxazole provides coverage for PCP and many bacterial pathogens."
-   },
-   {
-    "q": "A neonate with left shift and neutropenia is being staged for NEC. Which factor is NOT part of Bell’s staging?",
-    "o": [
-     "Abdominal distension",
-     "Neutrophil count",
-     "Radiographic pneumatosis intestinalis",
-     "Systemic signs (temperature, apnea)"
-    ],
-    "a": 1,
-    "e": "Bell’s staging does not incorporate neutrophil count."
-   },
-   {
-    "q": "Which drug class directly stimulates neutrophil production?",
-    "o": [
-     "Granulocyte‑colony stimulating factor",
-     "Corticosteroids",
-     "Macrolides",
-     "Antifungals"
-    ],
-    "a": 0,
-    "e": "G‑CSF is the specific agent that drives neutrophil maturation."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 42‑year‑old man with known HIV (CD4 150) presents with fever 38.7°C, oral ulcers, and ANC 380/µL. Blood cultures pending.",
-    "qs": [
-     {
-      "q": "Which bedside examination finding would raise suspicion for a fungal infection?",
-      "a": "Persistent oral thrush with white plaques that cannot be scraped off, or new skin nodules with necrotic centers."
-     },
-     {
-      "q": "If cultures later grow Pseudomonas aeruginosa, what additional therapy is indicated?",
-      "a": "Add an anti‑pseudomonal beta‑lactam (e.g., cefepime) if not already given; consider combination with an aminoglycoside for severe sepsis."
-     }
-    ]
-   },
-   {
-    "v": "A 30‑week gestation pregnant woman on rifampicin‑based TB therapy develops ANC 420/µL and mild cough, no fever.",
-    "qs": [
-     {
-      "q": "What is the first step in management?",
-      "a": "Stop rifampicin, substitute with an alternative TB drug (e.g., streptomycin or fluoroquinolone if safe), and monitor ANC."
-     },
-     {
-      "q": "Which investigation helps differentiate drug effect from marrow infiltration?",
-      "a": "Bone‑marrow aspirate showing cellularity; a hypocellular marrow suggests drug effect, while infiltrative cells suggest disease."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming a normal chest X‑ray rules out pneumonia in severe neutropenia.",
-   "Starting G‑CSF for any neutropenia without considering fever or clinical deterioration.",
-   "Classifying ANC 0.7 × 10⁹/L as severe rather than moderate.",
-   "Continuing a suspected myelotoxic drug while adding G‑CSF in an afebrile patient.",
-   "Using neutropenia as a criterion for Bell’s NEC staging.",
-   "Prescribing prophylactic antibiotics for all moderate neutropenia without risk assessment.",
-   "Failing to stop the offending drug before initiating other interventions.",
-   "Confusing the ANC threshold for fungal infection concern (it is <500/µL, not >500/µL)."
-  ],
-  "exam": [
-   "Define neutropenia and give the formula to calculate ANC. — Neutropenia is ANC <1500/µL; ANC = total WBC × (% neutrophils + % bands) / 100.",
-   "What is the immediate management of a febrile HIV‑positive patient with ANC 400/µL? — Start empiric IV anti‑pseudomonal antibiotics (e.g., cefepime), obtain blood cultures, give G‑CSF, and admit for monitoring.",
-   "Why does a normal chest X‑ray carry less reassurance in severe neutropenia? — Neutropenic patients may have early invasive bacterial infection without radiographic changes; a normal film does not exclude pneumonia.",
-   "Which anti‑TB drug most commonly causes neutropenia and should be stopped first? — Rifampicin – it suppresses marrow; discontinue and substitute with alternative regimen.",
-   "What laboratory finding suggests bone‑marrow infiltration rather than drug effect? — A leuko‑erythroblastic picture with circulating nucleated red cells and immature myeloid forms.",
-   "Why is prophylactic cotrimoxazole recommended in neutropenic HIV patients? — It prevents bacterial sepsis and Pneumocystis jirovecii pneumonia, both common when neutrophils are low.",
-   "A patient on anti‑TB therapy develops neutropenia; what is the next step? — Stop the suspected drug (usually rifampicin), start G‑CSF if ANC <500/µL with fever, and switch to a non‑myelotoxic regimen.",
-   "Explain why G‑CSF is not always given in low‑resource settings for neutropenia. — Cost and limited supply restrict use; focus on infection control, antibiotics, and removing offending drugs first.",
-   "What red‑flag symptom mandates urgent referral to a tertiary centre? — Persistent high‑grade fever (>38.5°C) despite 48 h of appropriate antibiotics or signs of sepsis (hypotension, tachypnea).",
-   "A patient with neutropenia develops ecthyma gangrenosum; which organism and toxin are responsible? — Pseudomonas aeruginosa producing exotoxin A, which inhibits protein synthesis.",
-   "Which Candida albicans transition enhances endothelial invasion? — Yeast‑to‑hyphal transition, allowing tissue penetration and biofilm formation.",
-   "How is a preterm neonate with neutropenia and left shift classified under Bell’s staging? — Bell’s staging does not use neutropenia; classification is based on clinical, radiologic, and laboratory signs of intestinal injury.",
-   "What syndrome links rheumatoid arthritis, neutropenia, and splenomegaly? — Felty’s syndrome – RA with neutropenia and splenomegaly.",
-   "Which intervention specifically stimulates bone‑marrow neutrophil production? — Granulocyte‑colony stimulating factor (G‑CSF)."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-09",
-  "checked": "2026-11-09",
-  "trimmed": 12
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

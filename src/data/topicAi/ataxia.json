@@ -1,669 +1,468 @@
 {
  "medical": true,
- "title": "Clinical Approach to Ataxia",
+ "clinicalScope": "Ataxia as impaired coordination of voluntary movement in adult patients in East African low-resource hospitals.",
+ "title": "Ataxia clinical reasoning",
  "subject": "Medicine",
- "summary": "Ataxia is a neurological sign characterized by impaired coordination of voluntary movements, not due to weakness or sensory loss. It can affect gait, limbs, speech, and eye movements. A systematic clinical approach is crucial to identify the underlying cause, which can range from treatable deficiencies to progressive neurodegenerative conditions.",
+ "summary": "Ataxia means clumsy, unsteady movement caused by poor coordination, not muscle weakness. It usually signals disease of the cerebellum or its connections and can affect walking, limb use, speech and eye movements.",
  "aka": [
-  "Dyssynergia",
-  "Incoordination"
+  "cerebellar ataxia",
+  "coordination disorder"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Impaired coordination without weakness or sensory loss."
+  },
+  {
+   "a": "Main site",
+   "b": "Cerebellum or its afferent and efferent pathways."
+  },
+  {
+   "a": "Key bedside test",
+   "b": "Observe gait, finger-to-nose and heel-to-shin for dysmetria."
+  },
+  {
+   "a": "East Africa priority",
+   "b": "Exclude treatable causes such as thiamine or B12 deficiency."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Ataxia refers to a lack of voluntary coordination of muscle movements that includes gait abnormality, speech changes, and abnormalities in eye movements. It is a sign, not a disease itself, indicating dysfunction in parts of the nervous system that control movement, primarily the cerebellum, its pathways, or sensory input from the proprioceptive system. Diagnosis is clinical, based on observation of characteristic signs during neurological examination.",
+   "h": "Definition and classification",
+   "p": "Ataxia is impaired coordination of voluntary movement not explained by weakness or sensory loss. It is classified by anatomical site and by onset.",
    "b": [
-    "Clinical diagnosis based on observation of uncoordinated movements.",
-    "Differentiate from weakness, spasticity, or sensory loss as primary cause of motor impairment.",
-    "Key features include dysmetria (inaccurate movements), dysdiadochokinesia (impaired rapid alternating movements), and intention tremor."
+    "Cerebellar ataxia arises from the cerebellum or its output pathways.",
+    "Sensory ataxia results from loss of joint position and vibration sense.",
+    "Vestibular ataxia comes from inner ear or vestibular nerve dysfunction.",
+    "Acute ataxia develops over minutes to days; chronic ataxia evolves over weeks to years.",
+    "Episodic ataxia occurs in attacks with normal function between episodes.",
+    "Progressive ataxia worsens steadily and suggests degenerative or genetic disease."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Ataxia severity is typically assessed clinically, often using standardized scales to track progression or response to treatment. While no universal staging system exists like for cancer, functional scales help categorize impact on daily life. For example, the Scale for the Assessment and Rating of Ataxia (SARA) is commonly used in research and some clinical settings.",
+   "h": "Epidemiology",
+   "p": "Ataxia affects adults and children and is common in settings with malnutrition and limited neurology services. Exact East African incidence is uncertain.",
    "b": [
-    "Mild ataxia: subtle gait unsteadiness, mild dysmetria, minimal impact on daily activities.",
-    "Moderate ataxia: noticeable gait disturbance requiring support, significant dysmetria, dysarthria, affecting fine motor tasks.",
-    "Severe ataxia: inability to walk independently, profound dysarthria, severe limb incoordination, significant disability."
+    "Anyone can develop ataxia; risk rises with alcohol misuse and poor diet.",
+    "It does not spread from person to person.",
+    "In Kenya and East Africa, nutritional and infectious causes are important.",
+    "Stroke and head injury contribute where hypertension and road traffic trauma are common.",
+    "Hereditary ataxias are rarer but present in families across the region.",
+    "Low-resource hospitals often lack MRI, delaying definitive classification."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The causes of ataxia are diverse, ranging from acute and treatable conditions to chronic and progressive disorders. In low-resource settings, infectious, nutritional, and toxic causes are particularly important to consider due to their prevalence and potential for reversibility.",
+   "h": "Aetiology and risk factors",
+   "p": "Causes include stroke, trauma, infection, toxins, nutritional deficiency and inherited disease. Treatable causes must be sought first in low-resource settings.",
    "b": [
-    "Acute/Subacute onset:",
-    "Infections: Cerebellitis (viral, e.g., post-varicella), HIV-associated ataxia, cerebral malaria, neurosyphilis, tuberculosis (tuberculoma, meningitis).",
-    "Toxins: Alcohol intoxication, certain medications (e.g., phenytoin, lithium, sedatives), heavy metals, herbal remedies.",
-    "Nutritional deficiencies: Vitamin B12 deficiency (subacute combined degeneration), Wernicke's encephalopathy (thiamine deficiency), vitamin E deficiency.",
-    "Vascular: Cerebellar stroke (infarct or haemorrhage), transient ischaemic attack (TIA).",
-    "Chronic/Progressive onset:",
-    "Hereditary ataxias: Spinocerebellar ataxias (SCAs), Friedreich's ataxia, Ataxia-telangiectasia.",
-    "Neurodegenerative disorders: Multiple system atrophy (MSA), sporadic adult-onset ataxia.",
-    "Autoimmune: Multiple sclerosis, paraneoplastic cerebellar degeneration.",
-    "Structural lesions: Tumours (cerebellar or brainstem), hydrocephalus."
+    "Stroke or haemorrhage affecting the cerebellum or brainstem.",
+    "Head injury from road traffic crashes or falls.",
+    "Chronic alcohol use causing cerebellar degeneration or Wernicke encephalopathy.",
+    "Thiamine deficiency from poor diet or prolonged vomiting.",
+    "Vitamin B12 deficiency damaging dorsal columns and causing sensory ataxia.",
+    "HIV-related opportunistic infection or medication toxicity."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Ataxia presents with a characteristic set of signs affecting various motor functions. The specific presentation can help localize the lesion (e.g., cerebellar vs. sensory) and narrow down the differential diagnosis.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Injury to cerebellar circuits disrupts timing and coordination of movement. Sensory pathway injury removes position feedback needed for balance.",
    "b": [
-    "Gait ataxia: Broad-based, unsteady, staggering gait, often described as 'drunken'.",
-    "Limb ataxia: Dysmetria (past-pointing or overshooting targets), dysdiadochokinesia (difficulty with rapid alternating movements), intention tremor (tremor worsening on movement).",
-    "Speech ataxia (dysarthria): Slurred, scanning, or explosive speech.",
-    "Ocular ataxia: Nystagmus (involuntary eye movements), saccadic dysmetria (overshooting or undershooting visual targets).",
-    "Truncal ataxia: Difficulty maintaining upright posture, titubation (head or body swaying).",
-    "Sensory ataxia: Positive Romberg sign (worsening of balance with eyes closed), impaired proprioception and vibration sense, often associated with dorsal column pathology (e.g., B12 deficiency)."
+    "Cerebellar lesion impairs error correction, producing limb dysmetria and gait imbalance.",
+    "Dorsal column damage removes position sense, causing a positive Romberg test.",
+    "Vestibular injury creates vertigo with nausea and unsteady stance.",
+    "Thiamine deficiency injures cerebellar and brainstem neurons, causing ataxia and eye signs.",
+    "B12 deficiency demyelinates posterior columns, producing loss of vibration and position sense.",
+    "Toxic or metabolic injury slows neuronal signalling, producing coarse tremor and slurred speech."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to identify the underlying cause of ataxia. The choice of tests depends on the clinical presentation, suspected etiology, and availability of resources. Prioritize reversible and treatable causes.",
+   "h": "Pathology and organ changes",
+   "p": "Ataxia is impaired coordination of voluntary movement caused by dysfunction of the cerebellum or its connections, not by weakness or sensory loss. The cerebellum and its pathways are affected; gross atrophy may be seen in chronic disease, with Purkinje cell loss microscopically.",
+   "b": [
+    "Cerebellar hemispheres control limb coordination; vermis controls trunk and gait balance.",
+    "Spinocerebellar tracts carry proprioceptive input to the cerebellum.",
+    "Gross: cerebellar atrophy in chronic degenerative or alcoholic disease.",
+    "Microscopic: Purkinje cell loss, granule cell reduction, gliosis.",
+    "Organs affected: cerebellum, brainstem, spinal cord, vestibular system."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Ataxia presents as clumsy, unsteady movement that worsens with purposeful action and may affect walking, speech, or eye movements. It is a sign, not a diagnosis, and localizes to cerebellar or proprioceptive pathways.",
+   "b": [
+    "Broad-based, unsteady gait with tendency to veer or fall.",
+    "Limb ataxia: overshoot on finger-to-nose and heel-to-shin tests.",
+    "Dysarthria: slurred, scanning speech with irregular rhythm.",
+    "Nystagmus: jerk eye movements on lateral gaze.",
+    "Intention tremor worsens as the finger approaches the target.",
+    "Positive Romberg suggests sensory ataxia rather than cerebellar disease."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about onset, progression, alcohol use, medications, infections, head injury, and family history. Examine cranial nerves, limb coordination, gait, tone, power, reflexes, and sensation.",
+   "b": [
+    "Sudden onset suggests stroke; gradual onset suggests degeneration or deficiency.",
+    "Ask about lithium, anticonvulsants, alcohol, and nutritional intake.",
+    "Test finger-to-nose, rapid alternating movements, and heel-to-shin on each side.",
+    "Observe gait tandem walking and Romberg with eyes open and closed.",
+    "Check vibration and joint position sense at toes and ankles.",
+    "Look for nystagmus, dysarthria, and signs of underlying systemic illness."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Bedside tests localize the problem; further tests depend on suspected cause and available resources. In low-resource settings, prioritize treatable and reversible causes.",
    "t": [
     {
-     "a": "Full blood count (FBC), electrolytes, renal and liver function tests",
-     "b": "To screen for systemic illness, metabolic derangements, or organ dysfunction that could contribute to ataxia or guide drug choice. Abnormal results may point to nutritional deficiencies or organ failure."
+     "a": "Finger-to-nose and heel-to-shin",
+     "b": "Answers whether limb coordination is impaired; overshoot or deviation indicates cerebellar dysfunction."
+    },
+    {
+     "a": "Romberg test",
+     "b": "Answers whether imbalance is sensory; marked worsening with eyes closed indicates proprioceptive loss."
     },
     {
      "a": "Blood glucose",
-     "b": "To rule out hypoglycaemia or hyperglycaemia as a cause of acute neurological symptoms. Extreme values can cause neurological dysfunction."
+     "b": "Answers whether hypoglycaemia causes acute ataxia; low whole-blood glucose confirms it."
     },
     {
-     "a": "Vitamin B12 levels",
-     "b": "To diagnose vitamin B12 deficiency, a treatable cause of subacute combined degeneration and ataxia. Low levels indicate deficiency."
+     "a": "Haemoglobin and blood film",
+     "b": "Answers whether anaemia or macrocytosis suggests B12 or folate deficiency."
     },
     {
-     "a": "Thyroid function tests (TSH, free T4)",
-     "b": "To screen for hypothyroidism, which can cause ataxia and other neurological symptoms. Elevated TSH and low T4 suggest hypothyroidism."
+     "a": "Liver function tests",
+     "b": "Answers whether chronic liver disease or alcohol-related injury contributes."
     },
     {
-     "a": "Syphilis serology (VDRL/RPR, TPPA/FTA-ABS)",
-     "b": "To diagnose neurosyphilis, a treatable infection that can cause tabes dorsalis and ataxia. Positive tests indicate infection."
-    },
-    {
-     "a": "HIV serology",
-     "b": "To diagnose HIV infection, which can cause direct neurological complications or opportunistic infections leading to ataxia. Positive test indicates infection."
-    },
-    {
-     "a": "Lumbar puncture (CSF analysis)",
-     "b": "To investigate for infections (e.g., meningitis, encephalitis, neurosyphilis, cryptococcal meningitis) or inflammatory conditions. Elevated white cells, protein, or specific pathogens indicate infection/inflammation. If unavailable, empirical treatment for common infections may be considered in acute settings."
-    },
-    {
-     "a": "Brain imaging (CT scan, if MRI unavailable)",
-     "b": "To identify structural lesions such as cerebellar stroke, haemorrhage, tumour, hydrocephalus, or atrophy. CT is more readily available and can detect acute haemorrhage or large lesions. If unavailable, clinical suspicion and close monitoring are crucial."
-    },
-    {
-     "a": "Drug levels (e.g., phenytoin, lithium)",
-     "b": "To check for therapeutic range or toxicity of medications known to cause ataxia. Elevated levels indicate toxicity."
+     "a": "MRI brain",
+     "b": "Answers whether stroke, tumour, demyelination, or cerebellar atrophy is present."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain presentations of ataxia warrant urgent attention due to potential for rapid deterioration, severe disability, or life-threatening complications. Recognizing these 'red flags' is critical for timely intervention.",
+   "h": "Differential diagnosis",
+   "p": "Ataxia means impaired coordination of voluntary movement without weakness or sensory loss. It localises to the cerebellum, vestibular system, sensory pathways or their connections.",
    "b": [
-    "Acute onset ataxia with headache, vomiting, altered consciousness: Suggests cerebellar stroke (haemorrhage or large infarct), tumour, or acute hydrocephalus.",
-    "Rapidly progressive ataxia over days to weeks: Consider acute cerebellitis, Wernicke's encephalopathy, paraneoplastic syndrome, or acute demyelinating disease.",
-    "Ataxia with fever and neck stiffness: Points to meningoencephalitis.",
-    "Ataxia with signs of systemic toxicity (e.g., vomiting, diarrhoea, confusion): Suggests drug toxicity or severe metabolic derangement.",
-    "Risk of falls and injury due to impaired balance and coordination.",
-    "Aspiration pneumonia due to dysphagia and dysarthria.",
-    "Malnutrition due to difficulty feeding or underlying systemic illness."
+    "Cerebellar stroke or tumour: acute onset, ipsilateral limb dysmetria, scanning speech, nystagmus.",
+    "Vitamin B12 deficiency: subacute combined degeneration, gait ataxia, loss of vibration and position sense, positive Romberg.",
+    "Wernicke encephalopathy: alcohol misuse or malnutrition, ophthalmoplegia, confusion, ataxia, thalamic MRI changes.",
+    "Multiple sclerosis: young adult, relapsing remitting symptoms, internuclear ophthalmoplegia, MRI white matter plaques.",
+    "Friedreich ataxia: childhood onset, gait ataxia, absent reflexes, scoliosis, cardiomyopathy, autosomal recessive inheritance.",
+    "Alcohol-related cerebellar degeneration: chronic heavy use, broad-based gait, upper limb sparing, MRI vermian atrophy."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of ataxia focuses on treating the underlying cause, if identifiable and treatable, and providing supportive care to improve function and prevent complications. In low-resource settings, prioritizing treatable conditions is paramount.",
+   "h": "Severity and staging",
+   "p": "Severity is judged by how much ataxia limits walking, speech and daily tasks. No universal numeric stage exists; bedside functional grading is used.",
    "b": [
-    "Treat the underlying cause:",
-    "Infections: Administer appropriate antibiotics, antivirals, or antituberculous drugs (e.g., ceftriaxone for bacterial meningitis, acyclovir for viral encephalitis, anti-TB regimen for tuberculoma).",
-    "Nutritional deficiencies: Supplement with high-dose thiamine for Wernicke's encephalopathy, vitamin B12 for deficiency, vitamin E for deficiency.",
-    "Toxicity: Discontinue offending medication or remove toxin; consider supportive measures.",
-    "Vascular: Manage stroke risk factors, consider antiplatelets or anticoagulants as indicated.",
-    "Supportive care:",
-    "Physiotherapy: To improve balance, coordination, and gait; prevent falls; maintain mobility.",
-    "Occupational therapy: To adapt daily activities and provide assistive devices (e.g., walking aids, modified utensils).",
-    "Speech therapy: For dysarthria and dysphagia to improve communication and prevent aspiration.",
-    "Nutritional support: Ensure adequate caloric intake, consider feeding assistance or modified diets if dysphagia is severe.",
-    "Psychological support: For patients and families coping with chronic or progressive ataxia."
+    "Mild: slight limb incoordination or slurred speech, walks independently, normal daily activities.",
+    "Moderate: broad-based gait, frequent stumbling, needs walking aid or assistance for some tasks.",
+    "Severe: unable to walk or stand without help, severe dysarthria, dependent for personal care.",
+    "Progressive ataxia worsens over months to years; acute ataxia reaches maximum within hours to days.",
+    "Falls and injury risk rise as gait ataxia becomes moderate to severe.",
+    "Document gait distance, speech clarity and need for assistance at each review."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up is essential to monitor disease progression, assess treatment response, manage complications, and provide ongoing support. Prevention strategies depend on the specific cause of ataxia.",
+   "h": "Management, step by step",
+   "p": "Treat the cause where possible and prevent injury while arranging neurology input. Thiamine is urgent in suspected Wernicke encephalopathy.",
    "b": [
-    "Regular clinical reviews to assess neurological status, functional abilities, and adjust supportive therapies.",
-    "Monitor for complications such as falls, aspiration, and depression.",
-    "For treatable causes (e.g., B12 deficiency, Wernicke's), ensure adherence to supplementation and address underlying risk factors (e.g., alcohol misuse).",
-    "Genetic counselling for hereditary ataxias where appropriate and available.",
-    "Prevention of infectious causes through vaccination (where available) and public health measures.",
-    "Education on medication adherence and avoiding known neurotoxins."
+    "Check airway, breathing, circulation and blood glucose; treat hypoglycaemia immediately.",
+    "Obtain urgent CT or MRI brain to exclude haemorrhage, stroke, mass or demyelination.",
+    "Review medicines; stop alcohol and any drug that can cause cerebellar toxicity.",
+    "Give parenteral thiamine before glucose in suspected Wernicke encephalopathy.",
+    "Correct vitamin B12 deficiency with replacement and investigate the underlying cause.",
+    "Refer to neurology; provide falls prevention, physiotherapy and walking aids as needed."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Ataxia can be confused with other conditions that cause motor impairment. Careful neurological examination helps distinguish these, as management and prognosis differ significantly.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Thiamine and vitamin B12 are the main treatments for deficiency-related ataxia. No drug reverses most degenerative cerebellar ataxias.",
    "b": [
-    "Weakness (paresis/paralysis): Ataxia is uncoordinated movement, not lack of strength. A weak patient may be unsteady but can perform movements, just with less force.",
-    "Spasticity/Rigidity: Increased muscle tone causing stiffness and difficulty with movement. Ataxia is characterized by hypotonia or normal tone with incoordination.",
-    "Sensory loss: Severe proprioceptive loss can mimic ataxia (sensory ataxia), but motor coordination is intact when visual cues are available (negative Romberg with eyes open).",
-    "Vestibular dysfunction: Vertigo, nystagmus, and imbalance can occur, but typically without limb dysmetria or dysdiadochokinesia unless there is central vestibular involvement.",
-    "Parkinsonism: Bradykinesia, rigidity, and resting tremor are characteristic, distinct from the intention tremor and dysmetria of cerebellar ataxia."
+    "Thiamine: coenzyme in carbohydrate metabolism; given parenterally in acute deficiency; adverse effects rare, anaphylaxis possible; monitor clinical response.",
+    "Vitamin B12: cofactor for DNA synthesis and myelin maintenance; given parenterally in severe deficiency; adverse effects rare; monitor blood counts and neurological signs.",
+    "Avoid sedatives and anticonvulsants that worsen cerebellar function unless clearly indicated.",
+    "Treat underlying conditions such as epilepsy or thyroid disease according to standard guidelines."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting investigation results requires clinical correlation, as some findings can be misleading or require careful consideration in the context of the patient's presentation.",
+   "h": "Complications and red flags",
+   "p": "Ataxia means poor coordination of movement not caused by muscle weakness or sensory loss. It can lead to injury and may signal a serious brain disorder.",
    "b": [
-    "Normal brain imaging: Does not rule out functional or metabolic causes of ataxia, or early neurodegenerative conditions.",
-    "Normal vitamin B12 levels: Can occur in functional B12 deficiency (e.g., due to nitrous oxide exposure) or if recent supplementation has occurred. Clinical picture is key.",
-    "Negative HIV test: Does not exclude opportunistic infections in early seroconversion or if the patient is on antiretroviral therapy and has immune reconstitution inflammatory syndrome (IRIS).",
-    "CSF findings: Can be non-specific in early stages of infection or inflammation. Repeat lumbar puncture or further specialized tests may be needed.",
-    "Drug levels: May be within 'therapeutic' range but still cause toxicity in susceptible individuals or with drug interactions (e.g., lithium and NSAIDs)."
+    "Falls cause fractures and head injury; assess gait and home safety at every review.",
+    "Worsening unsteadiness, slurred speech, double vision, or limb weakness needs urgent review.",
+    "Headache, vomiting, or altered consciousness with ataxia suggests raised intracranial pressure.",
+    "New ataxia after head injury, stroke symptoms, or toxin exposure requires emergency assessment.",
+    "Rapidly progressive ataxia with fever or neck stiffness may indicate infection or inflammation.",
+    "Loss of bladder or bowel control with ataxia and leg weakness suggests spinal cord compression."
+   ],
+   "t": [
+    {
+     "a": "Glasgow Coma Scale",
+     "b": "Quantifies consciousness; falling score with ataxia indicates deterioration."
+    },
+    {
+     "a": "Romberg test",
+     "b": "Positive if balance worsens with eyes closed, suggesting sensory rather than cerebellar ataxia."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Ataxia risk and management vary by age, pregnancy, immune status, and organ function. Some causes are treatable and must not be missed.",
+   "b": [
+    "Pregnancy: avoid teratogenic drugs; check thiamine and B12 in hyperemesis or poor diet.",
+    "Breastfeeding: choose medicines compatible with infant safety; review neurological symptoms.",
+    "Newborns and children: assess birth history, milestones, and metabolic or genetic causes.",
+    "Older people: review medicines, alcohol, stroke, and treatable causes such as B12 deficiency.",
+    "Kidney disease: drug accumulation can worsen ataxia; adjust doses by renal function.",
+    "Liver disease: hepatic encephalopathy causes confusion and asterixis; check ammonia and liver tests.",
+    "HIV: test where available; opportunistic infections and vitamin deficiencies can cause ataxia."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets treatable causes; follow-up tracks progression and complications. Prognosis depends on the underlying disease and reversibility.",
+   "b": [
+    "Primary prevention: limit alcohol, wear helmets, control hypertension and diabetes to prevent stroke.",
+    "Secondary prevention: treat B12, thiamine, or thyroid deficiency early to stop progression.",
+    "Tertiary prevention: physiotherapy, walking aids, and home modifications reduce falls and disability.",
+    "Vaccination: measles and other childhood vaccines prevent post-infectious cerebellar syndromes.",
+    "Screening: check gait, speech, and coordination in high-risk groups at clinic visits.",
+    "Public health: improve nutrition, safe water, and access to vaccines and essential medicines.",
+    "Follow-up: repeat neurological examination every 3 to 6 months or sooner if symptoms worsen.",
+    "Prognosis: reversible causes improve with treatment; degenerative ataxia leads to progressive disability."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of severe unsteadiness, especially with headache, vomiting, or altered consciousness",
-  "Rapid worsening of ataxia over hours or days",
-  "Ataxia accompanied by fever, neck stiffness, or seizures",
-  "New onset of ataxia in a patient on medications known to cause neurological side effects",
-  "Difficulty swallowing or speaking, leading to choking or aspiration"
+  "Sudden worsening of gait or inability to stand",
+  "New dysarthria or facial weakness",
+  "Severe vomiting, diarrhoea or confusion suggesting toxicity",
+  "Fever >38°C with neck stiffness",
+  "Rapidly progressive ataxia over hours"
  ],
  "faq": [
   {
-   "q": "Can ataxia be cured?",
-   "a": "Yes, if the underlying cause is treatable, such as vitamin deficiencies, infections, or drug toxicity. For many progressive neurodegenerative ataxias, there is no cure, but supportive care can manage symptoms."
+   "q": "What is the most common reversible cause of acute ataxia in low‑resource settings?",
+   "a": "Alcohol‑related thiamine deficiency (Wernicke’s encephalopathy)."
   },
   {
-   "q": "Is ataxia always a sign of a serious condition?",
-   "a": "Not always, but it warrants thorough investigation. While some causes are benign (e.g., transient post-viral cerebellitis), many can be serious, including stroke, tumours, or progressive neurodegenerative diseases."
+   "q": "Which bedside test helps differentiate cerebellar from sensory ataxia?",
+   "a": "Positive Romberg sign indicates sensory ataxia; cerebellar ataxia shows dysmetria despite eyes closed."
   },
   {
-   "q": "How does alcohol cause ataxia?",
-   "a": "Alcohol directly depresses cerebellar function, leading to acute ataxia. Chronic alcohol misuse can also cause cerebellar degeneration and Wernicke's encephalopathy due to thiamine deficiency, both leading to persistent ataxia."
+   "q": "Why should ibuprofen be avoided in patients on lithium who develop ataxia?",
+   "a": "Ibuprofen reduces renal lithium clearance, precipitating lithium toxicity with ataxia and tremor."
   }
  ],
  "exam": [
-  "A 35-year-old male presents with a 2-week history of progressive unsteadiness, slurred speech, and difficulty writing. He has a history of chronic alcohol misuse. What is your immediate diagnostic consideration and what is the most critical intervention? — Wernicke's encephalopathy due to thiamine deficiency. Immediate high-dose intravenous thiamine administration before glucose, to prevent worsening of neurological symptoms.",
-  "You are on a ward round in a rural hospital. A 60-year-old patient develops acute onset ataxia, vomiting, and severe headache. No CT scan is available. What are your immediate management steps and what life-threatening condition are you most concerned about? — Concern for cerebellar haemorrhage or large infarct with mass effect. Immediate steps: secure airway, breathing, circulation; elevate head of bed; consider osmotic agents if signs of raised ICP (e.g., mannitol if availa",
-  "A patient with known HIV infection presents with progressive gait ataxia and lower limb weakness over several months. What are the key differential diagnoses in this setting, and how would your initial investigations differ from a non-HIV patient? — Differentials: HIV-associated vacuolar myelopathy (B12 deficiency), neurosyphilis, cryptococcal meningitis, toxoplasmosis, progressive multifocal leukoencephalopathy (PML), or even a primary CNS lymphoma. Initial investigations wo",
-  "Describe the key clinical features that distinguish sensory ataxia from cerebellar ataxia. — Sensory ataxia: positive Romberg sign (worsens with eyes closed), impaired proprioception and vibration sense, often a 'stamping' gait. Cerebellar ataxia: present with eyes open or closed, dysmetria, dysdiadochokinesia, intention tremor, nystagmus, dysarthria, broad-based staggering gait.",
-  "A patient on lithium for bipolar disorder develops coarse tremor, vomiting, diarrhoea, and ataxia after starting ibuprofen for back pain. Explain the likely mechanism and your management. — Likely lithium toxicity. Ibuprofen (an NSAID) reduces renal lithium clearance, leading to increased serum lithium levels. Management: Stop ibuprofen and lithium immediately, check serum lithium levels, assess hydration status, consider IV fluids, and in severe cases, haemodialysis.",
-  "What are the long-term complications of untreated vitamin B12 deficiency, particularly regarding neurological function? — Untreated B12 deficiency leads to subacute combined degeneration of the spinal cord, causing progressive loss of vibration and position sense, gait ataxia, positive Romberg sign, and pyramidal tract signs (spasticity, hyperreflexia). Cognitive impairment and neuropathy can also occur, leading to long-term disability if not corrected early."
+  "What immediate investigation is indicated in a patient with ataxia, ophthalmoplegia and confusion? — Order urgent thiamine and MRI; thiamine before imaging to treat possible Wernicke’s.",
+  "How does a positive Romberg test help localise ataxia? — Indicates loss of proprioception, pointing to dorsal column or peripheral neuropathy rather than cerebellar lesion.",
+  "Which feature distinguishes cerebellar from vestibular ataxia on examination? — Cerebellar ataxia shows dysmetria and intention tremor; vestibular ataxia shows nystagmus and vertigo.",
+  "Why is high‑dose vitamin B12 given in subacute combined degeneration? — To replenish deficient cobalamin, allowing remyelination of dorsal columns and corticospinal tracts.",
+  "What laboratory test confirms lithium toxicity in a patient with ataxia? — Serum lithium level; >1.5 mmol/L in chronic therapy suggests toxicity.",
+  "How does chronic alcohol misuse lead to ataxia? — Causes thiamine deficiency, resulting in cerebellar vermis degeneration and Wernicke’s triad.",
+  "What is the key management step for a patient with ataxia due to acute cerebellar stroke? — Initiate rapid neuro‑imaging and consider thrombolysis if within window.",
+  "Why should anticholinergic drugs be avoided in patients with ataxia from antipsychotic side‑effects? — They worsen cognitive slowing and may exacerbate gait instability.",
+  "What distinguishes ataxia telangiectasia from other causes in a child? — Presence of conjunctival telangiectasia, immunodeficiency, and progressive cerebellar degeneration."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old woman in Nairobi presents with sudden onset gait ataxia and vomiting after a recent fever. Which investigation is most urgent?",
+   "o": [
+    "CBC",
+    "Serum B12",
+    "CT head",
+    "MRI brain",
+    "Lumbar puncture"
+   ],
+   "a": 2,
+   "e": "CT head is urgent to rule out hemorrhagic stroke; MRI is less available and slower. CBC and B12 are not urgent; LP is contraindicated if increased ICP."
+  },
+  {
+   "q": "A child with chronic ataxia and developmental delay has low serum B12. Which neurological sign is most likely?",
+   "o": [
+    "Loss of vibration sense",
+    "Hyperreflexia",
+    "Seizures",
+    "Visual loss",
+    "Cognitive decline"
+   ],
+   "a": 0,
+   "e": "B12 deficiency causes dorsal column demyelination, leading to loss of vibration and position sense. Hyperreflexia and seizures are less specific; visual loss is not typical."
+  },
+  {
+   "q": "A 45‑year‑old farmer develops ataxia after prolonged exposure to a pesticide. Which laboratory test confirms the diagnosis?",
+   "o": [
+    "Serum lead",
+    "Serum copper",
+    "Serum zinc",
+    "Serum arsenic",
+    "Serum mercury"
+   ],
+   "a": 0,
+   "e": "Lead poisoning is common in agricultural settings; serum lead is the confirmatory test. Other metals are less likely causes of ataxia."
+  },
+  {
+   "q": "Which of the following is a classic sign of cerebellar vermis involvement?",
+   "o": [
+    "Nystagmus",
+    "Dysdiadochokinesia",
+    "Heel‑to‑toe walk difficulty",
+    "Wide‑based gait",
+    "Saccadic eye movements"
+   ],
+   "a": 3,
+   "e": "Wide‑based gait is characteristic of vermian lesions. Nystagmus and saccades are more cortical; dysdiadochokinesia indicates hemispheric involvement."
+  },
+  {
+   "q": "A patient on lithium develops vomiting, diarrhoea, and ataxia after starting ibuprofen. What is the most likely mechanism?",
+   "o": [
+    "Drug‑drug interaction increasing lithium levels",
+    "Direct cerebellar toxicity of ibuprofen",
+    "Lead poisoning",
+    "B12 deficiency",
+    "Alcohol withdrawal"
+   ],
+   "a": 0,
+   "e": "Ibuprofen inhibits renal lithium excretion, raising serum lithium and causing toxicity. Direct ibuprofen cerebellar toxicity is not recognised."
+  },
+  {
+   "q": "Which imaging modality is preferred for detecting acute cerebellar infarct in a resource‑limited hospital?",
+   "o": [
+    "CT head",
+    "MRI brain",
+    "Ultrasound",
+    "PET scan",
+    "X‑ray"
+   ],
+   "a": 0,
+   "e": "CT head is the first‑line modality in low‑resource settings; MRI is often unavailable. Ultrasound and PET are not useful for cerebellar infarct."
+  },
+  {
+   "q": "A patient on lithium develops vomiting, diarrhoea, coarse tremor and ataxia after starting ibuprofen for back pain. What is the most likely cause of the ataxia?",
+   "o": [
+    "Lithium toxicity",
+    "Cerebellar stroke",
+    "Alcohol withdrawal",
+    "Vitamin B12 deficiency",
+    "Multiple sclerosis"
+   ],
+   "a": 0,
+   "e": "Ibuprofen can reduce lithium clearance and precipitate lithium toxicity, which causes coarse tremor, vomiting, diarrhoea, ataxia, dysarthria, confusion and seizures. The other options do not fit the temporal link to lithium and ibuprofen."
+  },
+  {
+   "q": "A malnourished patient with alcohol misuse presents with ophthalmoplegia, ataxia and confusion. Which vitamin deficiency explains this triad?",
+   "o": [
+    "Thiamine",
+    "Vitamin B12",
+    "Folate",
+    "Vitamin D",
+    "Vitamin A"
+   ],
+   "a": 0,
+   "e": "Thiamine deficiency causes Wernicke encephalopathy, classically with ophthalmoplegia, ataxia and confusion. B12 deficiency causes dorsal column signs and subacute combined degeneration, not this triad."
+  },
+  {
+   "q": "A patient with B12 deficiency has loss of vibration and position sense, gait ataxia and a positive Romberg test. Which pathway is primarily affected?",
+   "o": [
+    "Dorsal columns",
+    "Corticospinal tracts",
+    "Cerebellar hemispheres",
+    "Vestibular nuclei",
+    "Peripheral motor nerves"
+   ],
+   "a": 0,
+   "e": "B12 deficiency causes demyelination of the dorsal columns, leading to impaired vibration and position sense, sensory ataxia and a positive Romberg test. Corticospinal tract involvement causes weakness and spasticity, not sensory loss."
+  },
+  {
+   "q": "A child with severe hypoxia develops impaired neurodevelopment and ataxia. Which long-term sequela is most directly linked to this hypoxic brain injury?",
+   "o": [
+    "Learning difficulties",
+    "Wilms tumour",
+    "Aniridia",
+    "Telangiectasia",
+    "Polycythaemia"
+   ],
+   "a": 0,
+   "e": "Severe hypoxia in children can cause impaired neurodevelopment and long-term disability, including learning difficulties and ataxia. Wilms tumour, aniridia and telangiectasia are features of other genetic syndromes, not hypoxic injury."
+  },
+  {
+   "q": "A patient with ataxia telangiectasia presents with progressive cerebellar ataxia. Which associated feature helps confirm the diagnosis?",
+   "o": [
+    "Conjunctival telangiectasia",
+    "Wilms tumour",
+    "Aniridia",
+    "Hypercalcaemia",
+    "Hypoglycaemia"
+   ],
+   "a": 0,
+   "e": "Ataxia telangiectasia is characterised by progressive cerebellar ataxia with conjunctival and cutaneous telangiectasia, often with immunodeficiency and increased malignancy risk. Wilms tumour and aniridia are associated with other syndromes."
+  },
+  {
+   "q": "In a low-resource hospital, a patient presents with acute ataxia, vomiting and diarrhoea while taking lithium. What is the first priority in management?",
+   "o": [
+    "Check lithium concentration and assess renal function",
+    "Start an anticonvulsant",
+    "Give high-dose thiamine",
+    "Administer vitamin B12 injection",
+    "Perform lumbar puncture"
+   ],
+   "a": 0,
+   "e": "Lithium has a narrow therapeutic index and toxicity causes vomiting, diarrhoea, coarse tremor, ataxia, confusion and seizures. Measuring lithium concentration and renal function guides urgency of treatment; the other options do not address lithium toxicity."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 55-year-old man with chronic alcohol misuse presents with unsteady gait, slurred speech and horizontal nystagmus. He has no limb weakness. Name the likely cerebellar sign and the most likely diagnosis.",
+   "marks": 5,
+   "answer": "Likely cerebellar sign: gait ataxia with limb ataxia and dysarthria. Most likely diagnosis: Wernicke encephalopathy due to thiamine deficiency. Confirm with ophthalmoplegia, confusion and ataxia triad; treat urgently with parenteral thiamine before glucose."
+  },
+  {
+   "q": "A child on phenytoin develops unsteady gait and nystagmus. Explain the mechanism and list two other drug causes of ataxia.",
+   "marks": 5,
+   "answer": "Phenytoin toxicity impairs cerebellar Purkinje cell function, causing dose-related cerebellar ataxia and nystagmus. Other causes: lithium toxicity and carbamazepine toxicity. Check serum drug levels and review interacting medicines such as NSAIDs."
+  },
+  {
+   "q": "A 60-year-old diabetic has unsteady gait worse in the dark, loss of vibration sense and a positive Romberg test. Name the likely type of ataxia and one likely cause.",
+   "marks": 5,
+   "answer": "Sensory ataxia from impaired proprioception. Likely cause: vitamin B12 deficiency causing subacute combined degeneration. Check B12, methylmalonic acid and homocysteine; replace B12 early to prevent permanent disability."
+  },
+  {
+   "q": "A patient has acute vertigo, vomiting, unilateral limb ataxia and Horner syndrome. Name the likely vascular territory and one key investigation.",
+   "marks": 5,
+   "answer": "Likely posterior circulation stroke, especially lateral medullary or cerebellar infarction. Key investigation: urgent non-contrast CT head to exclude haemorrhage, followed by MRI diffusion-weighted imaging and vascular imaging."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, clinical features, investigation and management of ataxia in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (8 marks)** Ataxia is impaired coordination of voluntary movement without weakness or sensory loss. Causes include stroke, tumour, multiple sclerosis, alcohol misuse, Wernicke encephalopathy, vitamin B12 deficiency, hypothyroidism, cerebellar degeneration, paraneoplastic disease and inherited disorders such as Friedreich ataxia and ataxia telangiectasia. Drugs such as phenytoin, carbamazepine and lithium can cause cerebellar ataxia, especially with toxicity or interactions. Acute causes include posterior circulation stroke, haemorrhage, infection and head injury. **Mechanism and features (6 marks)** Cerebellar ataxia causes broad-based unsteady gait, limb dysmetria, intention tremor, scanning speech and nystagmus. Sensory ataxia from dorsal column or peripheral nerve disease causes gait unsteadiness worse in the dark, loss of vibration and position sense and a positive Romberg test. Vestibular ataxia causes vertigo, nausea, vomiting and balance loss, often with nystagmus. Examine cranial nerves, power, tone, reflexes, sensation, coordination and gait. **Investigations (4 marks)** Check full blood count, glucose, electrolytes, renal and liver function, thyroid function, vitamin B12, folate and HIV testing where available. Measure drug levels for phenytoin, carbamazepine or lithium when indicated. Use non-contrast CT head urgently for suspected acute stroke or haemorrhage; MRI brain and diffusion-weighted imaging are preferred when available. Consider genetic testing for inherited ataxias only where services exist. **Management (2 marks)** Treat the underlying cause: give urgent parenteral thiamine for Wernicke encephalopathy before glucose, replace B12 for deficiency, stop or adjust offending drugs and manage stroke with stroke-unit care where available. Provide physiotherapy, walking aids, fall prevention and nutritional support. Refer for rehabilitation and genetic counselling when appropriate. **Complications (0 marks)** Falls and injuries, progressive disability, loss of independence, dysphagia, aspiration pneumonia and social withdrawal may occur. Inherited ataxias can cause cardiomyopathy, scoliosis, diabetes and premature death depending on subtype."
+  }
  ],
  "related": [
-  "Wernicke's Encephalopathy",
-  "Cerebellar Stroke",
-  "Vitamin B12 Deficiency",
-  "Multiple Sclerosis",
-  "HIV Neurological Complications",
-  "Spinocerebellar Ataxias",
-  "Neurological Examination",
-  "Gait Disorders"
+  "Wernicke’s encephalopathy",
+  "Vitamin B12 deficiency – subacute combined degeneration",
+  "Lithium toxicity",
+  "Cerebellar stroke",
+  "Alcohol‑related cerebellar degeneration",
+  "Peripheral neuropathy causing sensory ataxia",
+  "Ataxia‑telangiectasia",
+  "Drug‑induced cerebellar toxicity"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and a step‑by‑step neurological exam differentiate cerebellar, sensory and vestibular ataxia and identify red‑flags in low‑resource settings.",
-    "b": [
-     "Onset: acute, sub‑acute or chronic; precipitating infection, toxin, trauma or new medication",
-     "Progression: steady, stepwise or relapsing‑remitting pattern",
-     "Associated symptoms: vertigo, headache, fever, visual changes, dysarthria, weakness, numbness, seizures",
-     "Alcohol use, nutritional status, HIV status, pregnancy, recent travel, exposure to heavy metals or herbal remedies",
-     "Family history of hereditary ataxia or consanguinity",
-     "Medication list: especially lithium, phenytoin, chemotherapy, antitubercular drugs"
-    ],
-    "t": [
-     {
-      "a": "Romberg test",
-      "b": "Does sway increase when eyes close? Positive (significant sway or falling) indicates sensory ataxia; a negative test with obvious gait instability suggests cerebellar ataxia; cannot quantify proprioceptive loss"
-     },
-     {
-      "a": "Finger‑nose test",
-      "b": "Patient touches own nose repeatedly; overshoot or dysmetria indicates cerebellar limb ataxia; a normal test does not exclude sensory ataxia"
-     },
-     {
-      "a": "Heel‑shin slide",
-      "b": "Patient slides heel down opposite shin; irregular, wide steps indicate cerebellar gait ataxia; cannot differentiate vestibular from cerebellar origin"
-     },
-     {
-      "a": "Rapid alternating movements (RDA)",
-      "b": "Patient pronates and supinates hands quickly; slowness or irregularity denotes dysdiadochokinesia, a cerebellar sign; does not assess strength"
-     },
-     {
-      "a": "Speech assessment",
-      "b": "Listen for scanning, slurred or explosive dysarthria; presence supports cerebellar involvement; cannot distinguish central from peripheral speech disorders"
-     },
-     {
-      "a": "Nystagmus examination",
-      "b": "Observe eye movements in primary and eccentric gaze; direction‑changing or gaze‑evoked nystagmus suggests cerebellar or vestibular pathology; does not quantify severity"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer a specific diagnostic question; include interpretation thresholds and alternatives when resources are limited.",
-    "b": [
-     "Basic labs: CBC, electrolytes, renal & liver function, fasting glucose, vitamin B12, folate, thiamine level if available",
-     "Serum ammonia if hepatic encephalopathy suspected",
-     "Serology for HIV, syphilis, malaria rapid test",
-     "CSF analysis if infection or inflammatory disease suspected",
-     "MRI brain (preferred) or CT head when MRI unavailable",
-     "Autoimmune panel: ANA, anti‑GAD, anti‑Hu if paraneoplastic suspicion",
-     "Genetic testing for Friedreich’s ataxia or SCA when hereditary pattern suspected"
-    ],
-    "t": [
-     {
-      "a": "CBC with peripheral smear",
-      "b": "Detect anemia, leukopenia or macrocytosis suggesting B12 deficiency or chronic infection; macrocytosis (>100 fL) supports megaloblastic anemia"
-     },
-     {
-      "a": "Serum vitamin B12",
-      "b": "<150 pmol/L indicates deficiency; borderline 150‑220 pmol/L warrants methylmalonic acid testing if possible"
-     },
-     {
-      "a": "MRI brain (T2/FLAIR)",
-      "b": "Cerebellar infarct: diffusion restriction; cerebellar atrophy: diffuse volume loss; tumor: enhancing mass; cerebellar demyelination: hyperintense lesions; if MRI unavailable, CT can identify hemorrhage, large infarct or mass"
-     },
-     {
-      "a": "CT head without contrast",
-      "b": "Detect acute hemorrhage, large infarct, hydrocephalus or mass effect; limited for posterior fossa lesions but useful when MRI not feasible"
-     },
-     {
-      "a": "CSF cell count, protein, glucose, VDRL, PCR for HSV, TB PCR",
-      "b": "Pleocytosis with high protein suggests infection; VDRL positive indicates neurosyphilis; PCR positive for HSV confirms viral cerebellitis; normal CSF does not exclude autoimmune ataxia"
-     },
-     {
-      "a": "Autoimmune panel (ANA, anti‑GAD, anti‑Hu)",
-      "b": "Positive anti‑Hu supports paraneoplastic cerebellar degeneration; anti‑GAD suggests stiff‑person spectrum with cerebellar signs; negative panel does not rule out MS or MSA"
-     },
-     {
-      "a": "Genetic test for FXN GAA repeat expansion",
-      "b": ">66 repeats diagnostic for Friedreich’s ataxia; unavailable tests → refer to regional genetics centre"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates clinical pattern, aetiology and functional impact; severity guides monitoring and referral.",
-    "b": [
-     "Cerebellar ataxia: dysmetria, dysdiadochokinesia, gait instability with normal strength and sensation",
-     "Sensory ataxia: positive Romberg, loss of proprioception, normal limb coordination",
-     "Vestibular ataxia: vertigo, nystagmus, worsening with head movement, often transient"
-    ],
-    "t": [
-     {
-      "a": "Severity scales",
-      "b": "Scale for Assessment and Rating of Ataxia (SARA): 0‑40; 0‑4 mild, 5‑14 moderate, ≥15 severe; use when possible, otherwise grade as mild (unsteady on uneven surface), moderate (needs support), severe (wheelchair bound)"
-     }
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Conditions that mimic ataxia must be considered; key discriminators are history, specific signs and targeted investigations.",
-    "b": [
-     "Sensory neuropathy (e.g., B12 deficiency) – worsens with eyes closed, loss of vibration, absent ankle reflexes",
-     "Myelopathy – spasticity, hyperreflexia, Babinski sign, sensory level",
-     "Parkinsonian gait – narrow base, shuffling, bradykinesia, resting tremor",
-     "Peripheral vestibulopathy – acute vertigo, nausea, positional nystagmus, normal limb coordination"
-    ],
-    "t": [
-     {
-      "a": "Distinguishing sensory ataxia vs cerebellar",
-      "b": "Positive Romberg with loss of joint position sense points to sensory ataxia; normal proprioception with dysmetria points to cerebellar ataxia"
-     },
-     {
-      "a": "Myelopathy vs cerebellar ataxia",
-      "b": "Presence of UMN signs (spasticity, hyperreflexia) and a sensory level favors myelopathy; cerebellar signs (dysdiadochokinesia) absent in pure myelopathy"
-     },
-     {
-      "a": "Parkinsonian gait vs cerebellar gait",
-      "b": "Narrow base, reduced arm swing, festination suggest Parkinsonism; wide‑based, staggering gait suggests cerebellar ataxia"
-     },
-     {
-      "a": "Acute vestibular syndrome vs cerebellar stroke",
-      "b": "Head‑impulse test positive, nausea, positional nystagmus favor vestibular; focal neurological deficits, abnormal MRI DWI favor cerebellar infarct"
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures rapid stabilisation, targeted therapy and timely referral while avoiding harmful interventions.",
-    "b": [
-     "1. Immediate safety: protect airway, ensure adequate breathing, place patient in safe environment to prevent falls.",
-     "2. Identify reversible cause: check glucose, electrolytes, toxic screen, infection markers; treat hypoglycaemia, correct electrolyte disturbances, start empiric antimalarial (artesunate) or antibiotics if infection likely.",
-     "3. Specific therapy for identified aetiology – e.g., high‑dose thiamine for Wernicke’s, vitamin B12 replacement for subacute combined degeneration, steroids for autoimmune cerebellitis, antiretroviral optimisation for HIV‑related ataxia.",
-     "4. Symptomatic support: physiotherapy for gait training, speech therapy for dysarthria, occupational therapy for ADL assistance.",
-     "5. Escalation/referral: if rapid deterioration, unexplained coma, new focal deficits, or imaging shows mass/hemorrhage, arrange urgent neuro‑imaging and neurosurgical review.",
-     "6. Ongoing monitoring: serial neurological exams, repeat labs (vitamin levels, inflammatory markers), and assess response to therapy; adjust treatment if no improvement within 48‑72 h."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse reactions and interactions prevents iatrogenic worsening of ataxia.",
-    "b": [
-     "Thiamine: rare allergic reaction; stop and give antihistamine if rash develops.",
-     "High‑dose vitamin B12: monitor for transient headache; treat with analgesia.",
-     "Corticosteroids: can cause hyperglycaemia and mood change; check blood glucose and provide glucose‑lowering measures if needed.",
-     "Antiretrovirals (e.g., zidovudine): may cause peripheral neuropathy mimicking sensory ataxia; consider switching regimen if neuropathy worsens.",
-     "Lithium: toxicity produces tremor and ataxia; obtain serum lithium, hold drug, hydrate, and consider dialysis if level >2.5 mmol/L."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications often signal treatment failure or a new pathology and require urgent action.",
-    "b": [
-     "Progressive loss of ambulation despite therapy – obtain repeat MRI to rule out expanding lesion.",
-     "Development of dysphagia or aspiration – involve speech‑language therapist, consider nasogastric feeding, and start broad‑spectrum antibiotics if pneumonia suspected.",
-     "New focal neurological signs (e.g., hemiparesis) – urgent CT/MRI and possible neurosurgical intervention.",
-     "Severe electrolyte disturbance (e.g., hyponatraemia <125 mmol/L) – correct slowly, monitor neurologic status.",
-     "Persistent positive Romberg with worsening proprioceptive loss – evaluate for vitamin B12 deficiency, spinal cord compression, or peripheral neuropathy."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "These conditions modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV: opportunistic infections (CMV, cryptococcal meningitis) can cause cerebellar lesions; CD4 count guides empiric therapy.",
-     "TB meningitis: may present with ataxia; CSF shows lymphocytic pleocytosis, low glucose; start anti‑TB drugs promptly.",
-     "Malnutrition: multiple vitamin deficiencies; replace thiamine, B12, folate before glucose infusion to avoid precipitating Wernicke’s.",
-     "Pregnancy: avoid teratogenic drugs (e.g., high‑dose steroids without fetal benefit); use thiamine and B12 safely.",
-     "Diabetes: hyperglycaemia worsens osmotic demyelination risk; monitor glucose when correcting hyponatraemia.",
-     "Alcohol: chronic use masks cerebellar degeneration; abstinence and nutritional rehab are essential.",
-     "Renal failure: dose‑adjust renally cleared drugs (e.g., metronidazole); avoid accumulation causing neurotoxicity.",
-     "Liver failure: limit hepatotoxic agents; use thiamine and B12 which are safe."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and treatment to vulnerable populations improves outcomes in low‑resource settings.",
-    "b": [
-     "Children: consider medulloblastoma or cerebellar astrocytoma; obtain MRI; refer for surgical resection; avoid radiation when possible.",
-     "Elderly: polypharmacy risk; review meds for cerebellar toxic agents (e.g., benzodiazepines); start low‑intensity physiotherapy; monitor renal function for drug dosing.",
-     "People with HIV: optimise antiretroviral therapy, screen for opportunistic cerebellar infections, give prophylactic TMP‑SMX if CD4 <200 cells/µL.",
-     "Low‑resource settings: use bedside Romberg, heel‑to‑shin, finger‑to‑nose tests; if imaging unavailable, base treatment on clinical syndrome and treat reversible causes first (thiamine, antimalarials, antibiotics)."
-    ],
-    "t": [
-     {
-      "a": "Exam question 1",
-      "b": "Describe how to elicit the finger‑to‑nose test and interpret a dysmetria result."
-     },
-     {
-      "a": "Exam question 2",
-      "b": "Explain why a positive Romberg indicates sensory ataxia and how it guides further work‑up."
-     },
-     {
-      "a": "Exam question 3",
-      "b": "List the laboratory panel needed for an acute ataxic patient in a rural hospital."
-     },
-     {
-      "a": "Exam question 4",
-      "b": "When should a patient with ataxia be referred for neuro‑imaging?"
-     },
-     {
-      "a": "Exam question 5",
-      "b": "Identify three reversible causes of ataxia and the immediate treatment for each."
-     },
-     {
-      "a": "Exam question 6",
-      "b": "Discuss how chronic alcohol use alters vitamin replacement strategy."
-     },
-     {
-      "a": "Exam question 7",
-      "b": "Outline the management of lithium toxicity presenting with ataxia."
-     },
-     {
-      "a": "Exam question 8",
-      "b": "What are the key features of ataxia‑telangiectasia and the genetic defect involved?"
-     },
-     {
-      "a": "Exam question 9",
-      "b": "Interpret a CSF showing lymphocytic pleocytosis, low glucose and high protein in an ataxic patient."
-     },
-     {
-      "a": "Exam question 10",
-      "b": "Describe physiotherapy goals for a patient with moderate cerebellar ataxia."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Romberg test: positive when patient sways markedly or falls with eyes closed, indicating sensory ataxia",
-   "Fisher’s exact score for cerebellar ataxia (SARA) ≤10 = mild, 11‑20 = moderate, >20 = severe",
-   "Artesunate is first‑line for cerebral malaria; ceftriaxone + metronidazole is not",
-   "Thiamine (vit B1) is a cofactor for pyruvate dehydrogenase, α‑ketoglutarate dehydrogenase and transketolase",
-   "Friedreich’s ataxia: autosomal recessive GAA repeat expansion, onset <25 y, cardiomyopathy common",
-   "Spinocerebellar ataxia (SCA) types often present after 30 y with gait disturbance and dysarthria",
-   "Paraneoplastic cerebellar degeneration: anti‑Yo, anti‑Hu antibodies, subacute cerebellar syndrome",
-   "MRI cerebellar infarct shows restricted diffusion on DWI within 24 h",
-   "SARA components: gait, stance, sitting, speech, finger‑nose, heel‑shin, fast alternating movements, dysmetria"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define cerebellar ataxia and how it differs from sensory ataxia.",
-    "a": "Cerebellar ataxia is loss of coordination due to cerebellar dysfunction; limb dysmetria, dysdiadochokinesia, gait wide‑based, and Romberg negative. Sensory ataxia results from proprioceptive loss, worsens with eyes closed, Romberg positive.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test distinguishes cerebellar from sensory ataxia?",
-    "a": "Romberg test: cerebellar ataxia shows no worsening with eyes closed; sensory ataxia shows marked sway or falling when eyes are closed.",
-    "hot": true
-   },
-   {
-    "q": "List three key history questions for a patient with new‑onset ataxia.",
-    "a": "Onset and progression, alcohol or toxin exposure, recent infections, medication changes, HIV or TB risk, family history of ataxia, pregnancy, and nutritional status.",
-    "hot": true
-   },
-   {
-    "q": "How do you perform the finger‑nose test and what is a positive finding?",
-    "a": "Ask patient to touch tip of nose then examiner’s finger repeatedly; overshoot or undershoot (past‑pointing) indicates dysmetria, a cerebellar sign.",
-    "hot": true
-   },
-   {
-    "q": "Explain why a positive Romberg sign points to sensory ataxia, not cerebellar.",
-    "a": "Loss of proprioceptive input forces reliance on vision; closing eyes removes this, causing instability. Cerebellar pathways are independent of visual input, so sway does not change.",
-    "hot": true
-   },
-   {
-    "q": "A patient with HIV presents with subacute cerebellar ataxia. What investigations are essential?",
-    "a": "MRI brain with contrast to look for opportunistic lesions, CSF PCR for JC virus, VDRL, CD4 count, and serum vitamin B12.",
-    "past": true
-   },
-   {
-    "q": "Why is artesunate preferred over quinine for cerebral malaria?",
-    "a": "Artesunate reduces mortality, works faster, has fewer cardiac and hypoglycaemic side‑effects, and is recommended by WHO.",
-    "past": true
-   },
-   {
-    "q": "Describe the SARA scoring system and its clinical use.",
-    "a": "SARA rates 0‑8 items (0‑4 each); total 0‑40. Scores ≤10 mild, 11‑20 moderate, >20 severe; used to track progression and response to therapy."
-   },
-   {
-    "q": "What MRI finding confirms a cerebellar infarct within the first 24 h?",
-    "a": "Diffusion‑weighted imaging shows restricted diffusion in the cerebellar territory, correlating with clinical deficit."
-   },
-   {
-    "q": "How does chronic alcohol use cause ataxia beyond Wernicke’s?",
-    "a": "Alcoholic cerebellar degeneration produces irreversible Purkinje cell loss, leading to gait ataxia without ophthalmoplegia, often with normal thiamine levels."
-   },
-   {
-    "q": "When should you refer a patient with ataxia to a neurologist?",
-    "a": "If the cause is unclear after basic labs and MRI, if symptoms progress despite treatment, or if there are red‑flag features such as rapid deterioration, seizures, or brainstem signs."
-   },
-   {
-    "q": "What is the significance of anti‑Yo antibodies?",
-    "a": "They are associated with paraneoplastic cerebellar degeneration, especially breast and ovarian cancer; their presence prompts cancer screening."
-   },
-   {
-    "q": "How do you differentiate cerebellar tumour from cerebellar stroke on imaging?",
-    "a": "Tumour shows mass effect, heterogeneous enhancement, possible cystic components; stroke shows diffusion restriction, vascular territory distribution, no mass effect after 48 h."
-   },
-   {
-    "q": "Explain why thiamine must be given before glucose in suspected Wernicke’s.",
-    "a": "Glucose metabolism increases demand for thiamine; giving glucose first can precipitate or worsen encephalopathy if thiamine is deficient."
-   },
-   {
-    "q": "What are the long‑term complications of untreated vitamin B12 deficiency relevant to ataxia?",
-    "a": "Irreversible dorsal column loss causing sensory ataxia, subacute combined degeneration, peripheral neuropathy, and neurocognitive decline."
-   },
-   {
-    "q": "How does pregnancy affect the work‑up of ataxia?",
-    "a": "Avoid ionising radiation; use MRI without gadolinium if needed, limit lumbar puncture unless essential, and consider eclampsia‑related cerebellar edema."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old chronic alcoholic presents with gait instability, nystagmus and confusion. Which drug is essential before any dextrose infusion?",
-    "o": [
-     "Riboflavin",
-     "Thiamine",
-     "Vitamin D",
-     "Folic acid"
-    ],
-    "a": 1,
-    "e": "Thiamine prevents precipitating Wernicke’s encephalopathy when glucose is given.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is the most appropriate empiric therapy for a patient with suspected cerebral malaria in a low‑resource setting?",
-    "o": [
-     "Mefloquine",
-     "Quinine",
-     "Ceftriaxone + Metronidazole",
-     "Artesunate"
-    ],
-    "a": 3,
-    "e": "Artesunate is WHO‑recommended first‑line for cerebral malaria.",
-    "past": true
-   },
-   {
-    "q": "A child with a midline cerebellar tumour shows truncal ataxia. Which structure’s compression produces this sign?",
-    "o": [
-     "Vermis",
-     "Dentate nucleus",
-     "Flocculus",
-     "Fastigial nucleus"
-    ],
-    "a": 0,
-    "e": "The vermis controls trunk coordination; its involvement causes truncal ataxia.",
-    "past": true
-   },
-   {
-    "q": "Which enzyme requires thiamine as a cofactor and is impaired in Wernicke’s?",
-    "o": [
-     "Glucose‑6‑phosphatase",
-     "Aldolase B",
-     "Pyruvate dehydrogenase",
-     "Acetyl‑CoA carboxylase"
-    ],
-    "a": 2,
-    "e": "Thiamine is a cofactor for pyruvate dehydrogenase, linking glycolysis to the TCA cycle."
-   },
-   {
-    "q": "A 60‑year‑old presents with acute cerebellar stroke. Which MRI sequence is most sensitive within the first 12 h?",
-    "o": [
-     "FLAIR",
-     "T1‑weighted with contrast",
-     "Diffusion‑weighted imaging",
-     "T2‑weighted"
-    ],
-    "a": 2,
-    "e": "DWI detects restricted diffusion early in ischemic stroke."
-   },
-   {
-    "q": "Which antibody is most strongly associated with paraneoplastic cerebellar degeneration?",
-    "o": [
-     "Anti‑MPO",
-     "Anti‑Yo",
-     "Anti‑CCP",
-     "Anti‑ENA"
-    ],
-    "a": 1,
-    "e": "Anti‑Yo antibodies are classic for paraneoplastic cerebellar degeneration."
-   },
-   {
-    "q": "In Friedreich’s ataxia, which cardiac abnormality is most common?",
-    "o": [
-     "Hypertrophic cardiomyopathy",
-     "Dilated cardiomyopathy",
-     "Restrictive cardiomyopathy",
-     "Pericardial effusion"
-    ],
-    "a": 0,
-    "e": "Hypertrophic cardiomyopathy occurs in up to 60 % of patients."
-   },
-   {
-    "q": "Which sign is absent in cerebellar ataxia but present in sensory ataxia?",
-    "o": [
-     "Intention tremor",
-     "Dysdiadochokinesia",
-     "Nystagmus",
-     "Positive Romberg"
-    ],
-    "a": 3,
-    "e": "Sensory ataxia shows a positive Romberg; cerebellar ataxia does not."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old male, HIV‑positive (CD4 150), presents with 3‑week progressive gait unsteadess, dysarthria and limb dysmetria. MRI shows a solitary cerebellar lesion, hyperintense on T2, no enhancement. CSF PCR is negative for JC virus.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "HIV‑related cerebellar opportunistic infection, most likely progressive multifocal leukoencephalopathy (PML) despite negative PCR, or HIV‑associated cerebellar degeneration; further testing needed."
-     },
-     {
-      "q": "What immediate management steps should be taken?",
-      "a": "Start high‑dose IV thiamine, optimize antiretroviral therapy, obtain repeat CSF PCR, consider empirical anti‑toxoplasma therapy if lesions enhance, and arrange neurology referral."
-     },
-     {
-      "q": "Which investigation would you order if MRI contrast is unavailable?",
-      "a": "CT brain to assess for mass effect and calcification; bedside fundus exam for papilledema; serum toxoplasma IgG."
-     }
-    ]
-   },
-   {
-    "v": "A 6‑year‑old girl presents with truncal ataxia, morning headache and vomiting. MRI reveals a highly cellular midline cerebellar tumour arising from the inferior medullary velum. No metastases are seen.",
-    "qs": [
-     {
-      "q": "What is the most likely tumour?",
-      "a": "Medulloblastoma, the common malignant paediatric midline cerebellar tumour."
-     },
-     {
-      "q": "What is the next step in management?",
-      "a": "Refer urgently for neurosurgical resection followed by craniospinal irradiation and chemotherapy as per protocol."
-     },
-     {
-      "q": "What long‑term complication should be monitored after treatment?",
-      "a": "Neurocognitive deficits and endocrine dysfunction from craniospinal irradiation, plus risk of secondary malignancies."
-     }
-    ]
-   }
-  ],
-  "mistakes": [],
-  "exam": [
-   "Define cerebellar ataxia and how it differs from sensory ataxia. — Cerebellar ataxia is loss of coordination due to cerebellar dysfunction; limb dysmetria, dysdiadochokinesia, gait wide‑based, and Romberg negative. Sensory ataxia results from proprioceptive loss, worsens with eyes closed, Romberg positive.",
-   "What bedside test distinguishes cerebellar from sensory ataxia? — Romberg test: cerebellar ataxia shows no worsening with eyes closed; sensory ataxia shows marked sway or falling when eyes are closed.",
-   "List three key history questions for a patient with new‑onset ataxia. — Onset and progression, alcohol or toxin exposure, recent infections, medication changes, HIV or TB risk, family history of ataxia, pregnancy, and nutritional status.",
-   "How do you perform the finger‑nose test and what is a positive finding? — Ask patient to touch tip of nose then examiner’s finger repeatedly; overshoot or undershoot (past‑pointing) indicates dysmetria, a cerebellar sign.",
-   "Explain why a positive Romberg sign points to sensory ataxia, not cerebellar. — Loss of proprioceptive input forces reliance on vision; closing eyes removes this, causing instability. Cerebellar pathways are independent of visual input, so sway does not change.",
-   "A patient with HIV presents with subacute cerebellar ataxia. What investigations are essential? — MRI brain with contrast to look for opportunistic lesions, CSF PCR for JC virus, VDRL, CD4 count, and serum vitamin B12.",
-   "Why is artesunate preferred over quinine for cerebral malaria? — Artesunate reduces mortality, works faster, has fewer cardiac and hypoglycaemic side‑effects, and is recommended by WHO.",
-   "Describe the SARA scoring system and its clinical use. — SARA rates 0‑8 items (0‑4 each); total 0‑40. Scores ≤10 mild, 11‑20 moderate, >20 severe; used to track progression and response to therapy.",
-   "What MRI finding confirms a cerebellar infarct within the first 24 h? — Diffusion‑weighted imaging shows restricted diffusion in the cerebellar territory, correlating with clinical deficit.",
-   "How does chronic alcohol use cause ataxia beyond Wernicke’s? — Alcoholic cerebellar degeneration produces irreversible Purkinje cell loss, leading to gait ataxia without ophthalmoplegia, often with normal thiamine levels.",
-   "When should you refer a patient with ataxia to a neurologist? — If the cause is unclear after basic labs and MRI, if symptoms progress despite treatment, or if there are red‑flag features such as rapid deterioration, seizures, or brainstem signs.",
-   "What is the significance of anti‑Yo antibodies? — They are associated with paraneoplastic cerebellar degeneration, especially breast and ovarian cancer; their presence prompts cancer screening.",
-   "How do you differentiate cerebellar tumour from cerebellar stroke on imaging? — Tumour shows mass effect, heterogeneous enhancement, possible cystic components; stroke shows diffusion restriction, vascular territory distribution, no mass effect after 48 h.",
-   "Explain why thiamine must be given before glucose in suspected Wernicke’s. — Glucose metabolism increases demand for thiamine; giving glucose first can precipitate or worsen encephalopathy if thiamine is deficient."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-12",
-  "checked": "2026-11-12"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }
