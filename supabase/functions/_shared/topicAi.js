@@ -54,6 +54,12 @@ const chunkSize = () => 4;
 
 // a drug dose (500 mg, 5 mL, 2 units) is dropped, but a lab value or threshold (26.5 µmol/L, 0.3 mg/dL, 20,000 IU/mL, 6.5 mmol/L) is kept
 const DOSE = /\b\d+(\.\d+)?\s?(?:mg|mcg|µg|ug|g|ml|mL|iu|IU|units?|mmol|mEq)(?![A-Za-z\/])|\bmg\/kg\b|\b\d+(\.\d+)?\s?mg\/(?!d)/;
+/** Long text without the sentences that state a dose. The rest of a good answer is kept instead of losing the whole answer, and with it the page. */
+export const withoutDoses = (s, n) => {
+  const whole = String(s ?? "").replace(/\s+/g, " ").trim();
+  if (!DOSE.test(whole)) return whole.slice(0, n);
+  return whole.split(/(?<=[.;!?])\s+/).filter((x) => !DOSE.test(x)).join(" ").slice(0, n).trim();
+};
 const clip = (s, n) => String(s ?? "").replace(/\s+/g, " ").trim().slice(0, n);
 
 /** What the reader chose before the page was written: { level, angles, setting, depth }. Anything missing means the full, deep page. */
@@ -104,11 +110,13 @@ export function buildPrompt({ name, category, context = "", choices, fixes = [],
     const ctx = context ? `\nLibrary notes (main source):\n${clip(context, 1500)}\n` : "";
     const fx = fixes.length ? `\nFix these problems from the previous draft:\n- ${fixes.map((x) => clip(x, 300)).join("\n- ")}\n` : "";
     if (sectionPart) {
+      // Every heading is written out in the shape. With only "[...]" there, a model often stopped after the first section.
+      const slots = `[${headings.map((h) => `{"h": ${JSON.stringify(h)}, "p": "...", "b": ["...", "...", "...", "...", "..."]}`).join(", ")}]`;
       const keys = chunk === 0
-        ? `{"medical": true, "clinicalScope": "one sentence naming the entity and population", "title": "textbook title, 2-8 words", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences under 60 words, starting in plain language then the precise meaning", "aka": ["other names"], "glance": [{"a": "label", "b": "fact under 16 words"}, {"a": "...", "b": "..."}, {"a": "...", "b": "..."}, {"a": "...", "b": "..."}], "sections": [...]}`
-        : `{"sections": [...]}`;
+        ? `{"medical": true, "clinicalScope": "one sentence naming the entity and population", "title": "textbook title, 2-8 words", "subject": "ONE of: Anatomy, Physiology, Biochemistry & genetics, Pharmacology, Microbiology & immunology, Pathology, Psychiatry, Paediatrics, Obstetrics & gynaecology, Surgery, Public health, Medicine", "summary": "2-3 plain sentences under 60 words, starting in plain language then the precise meaning", "aka": ["other names"], "glance": [{"a": "label", "b": "fact under 16 words"}, {"a": "...", "b": "..."}, {"a": "...", "b": "..."}, {"a": "...", "b": "..."}], "sections": ${slots}}`
+        : `{"sections": ${slots}}`;
       const notMedical = chunk === 0 ? ` If the query is clearly not about medicine or health even after typo correction, reply {"medical": false}.` : "";
-      return `${head}${notMedical}\n\nWrite ONLY these sections, in order: ${headings.map((h) => `"${h}"`).join(", ")}. ${sectionBrief(headings)}\nShape: ${keys}\nEach section is {"h": "exact heading", "p": "lead paragraph of at most two sentences", "b": ["5-6 specific bullets of 12-25 words each"], "t": [{"a": "test or item", "b": "what it answers and what the result means"}]}. Use "b" for every section; add "t" only for investigations or comparisons. Each section needs 5-6 substantive bullets of 15-25 words, about 90 words per section in total.${deep ? DEEP_RULES : ""}${ctx}${fx}`;
+      return `${head}${notMedical}\n\nWrite ONLY these sections, in order: ${headings.map((h) => `"${h}"`).join(", ")}. ${sectionBrief(headings)}\nShape: ${keys}\nEach section is {"h": "exact heading", "p": "lead paragraph of at most two sentences", "b": ["5-6 specific bullets of 12-25 words each"], "t": [{"a": "test or item", "b": "what it answers and what the result means"}]}. The "sections" list must hold all ${headings.length} sections before you finish. Use "b" for every section; add "t" only for investigations or comparisons. Each section needs 5-6 substantive bullets of 15-25 words, about 90 words per section in total.${deep ? DEEP_RULES : ""}${ctx}${fx}`;
     }
     if (part === "T") return `${head}\n\nWrite the closing material.${kind === "disease" ? "" : " This topic is not a disease, so whenToSeekHelp must be an empty list []."} Shape: {"whenToSeekHelp": [${kind === "disease" ? '"warning signs needing urgent medical care"' : ""}], "faq": [{"q": "question", "a": "short answer"}, {"q": "...", "a": "..."}, {"q": "...", "a": "..."}], "exam": ["question — key points of a good answer"], "related": ["4-8 related topic names"]}\n"exam" needs ${deep ? "10-12" : "8"} strategic examiner questions (what to do next, what distinguishes it, why a drug is avoided), each written as the question, then the EM DASH character " — ", then the key points of a good answer. Every exam item MUST contain " — ". "faq" needs exactly 3 items.${ctx}${fx}`;
     if (part === "Q1" || part === "Q1b") return `${head}\n\nWrite exactly 6 single-best-answer MCQs${part === "Q1" ? " on mechanisms, diagnosis, investigations and interpretation" : " on management, drug choice, complications, special groups and clinical application"}. Shape: {"mcqs": [{"q": "clinical vignette question", "o": ["A","B","C","D","E"], "a": 0, "e": "why the answer is right and why key distractors are wrong"}]}. Each has exactly five options and a zero-based answer index (a number 0-4). Vary the answer position; no duplicate stems.${ctx}${fx}`;
@@ -148,8 +156,8 @@ export function sanitizePage(raw, options = {}) {
   const okText = (s, max) => { const t = clip(s, max); return t && !DOSE.test(t) ? t : ""; };
   const sections = (Array.isArray(raw.sections) ? raw.sections : []).slice(0, 16).map((s) => {
     const h = clip(s?.h, 60);
-    const p = okText(s?.p, 1500);
-    const b = (Array.isArray(s?.b) ? s.b : []).map((x) => okText(x, 380)).filter((x) => x.length >= 6).slice(0, 16);
+    const p = withoutDoses(s?.p, 1500);
+    const b = (Array.isArray(s?.b) ? s.b : []).map((x) => withoutDoses(x, 380)).filter((x) => x.length >= 6).slice(0, 16);
     const t = (Array.isArray(s?.t) ? s.t : []).map((r) => ({ a: okText(r?.a, 120), b: okText(r?.b, 320) })).filter((r) => r.a.length >= 2 && r.b.length >= 6).slice(0, 18);
     return h && (p || b.length || t.length) ? { h, ...(p ? { p } : {}), ...(b.length ? { b } : {}), ...(t.length ? { t } : {}) } : null;
   }).filter(Boolean);
@@ -179,11 +187,11 @@ export function sanitizePage(raw, options = {}) {
   const faq = (Array.isArray(raw.faq) ? raw.faq : []).map((f) => ({ q: clip(f?.q, 200), a: okText(f?.a, 500) })).filter((f) => f.q.length >= 8 && f.a.length >= 8).slice(0, 6);
   const mcqs = (Array.isArray(raw.mcqs) ? raw.mcqs : []).map((q) => ({
     q: okText(q?.q, 500), o: (Array.isArray(q?.o) ? q.o : []).map((x) => okText(x, 240)).filter(Boolean).slice(0, 5),
-    a: Number.isInteger(q?.a) ? q.a : -1, e: okText(q?.e, 900),
+    a: Number.isInteger(q?.a) ? q.a : -1, e: withoutDoses(q?.e, 900),
   })).filter((q) => q.q.length >= 12 && q.o.length === 5 && q.a >= 0 && q.a < 5 && q.e.length >= 20).slice(0, 12);
   const written = (items) => (Array.isArray(items) ? items : []).map((q) => ({
     q: okText(q?.q, 500), marks: Number.isFinite(Number(q?.marks)) ? Math.max(1, Math.min(30, Number(q.marks))) : null,
-    answer: okText(q?.answer, 3500),
+    answer: withoutDoses(q?.answer, 3500),
   })).filter((q) => q.q.length >= 12 && q.answer.length >= 60).slice(0, 8);
   const saqs = written(raw.saqs), essays = written(raw.essays);
   if (full && (mcqs.length < 8 || saqs.length < 3 || essays.length < 1)) throw new Error("complete topic page requires at least 8 MCQs, 3 SAQs and 1 essay with model answers");
@@ -224,8 +232,8 @@ function quotaSpent(provider, keys, models) {
 const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens <= 3500;
 // How much of the caller's time scheduled work may spend here before Groq gets its turn.
 const NVIDIA_SHARE = 0.75;
-// The large model writes fuller pages and is the faster of the two; the small one stands in when it is busy.
-const NVIDIA_DEFAULT_MODELS = "nvidia/nemotron-3.5-super-vl-120b-a12b,nvidia/nemotron-3.5-lightning-30b-a3b";
+// Qwen writes the fullest page parts (1000 to 2600 tokens against 600 to 1000), so fewer are sent back; the large Nemotron stands in when it is busy.
+const NVIDIA_DEFAULT_MODELS = "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-super-vl-120b-a12b";
 
 /**
  * Drafting on NVIDIA's hosted models: first choice for scheduled workflows, backup
@@ -743,6 +751,12 @@ export async function askGeminiModel(prompt, options = {}) {
 }
 
 /** Generates and sanitizes a topic page with Groq-only drafting; Gemini is reserved for independent review. */
+/** "Question? - points", "Question: Points" and {q, a} all become "Question — points", the form the page shows. */
+export const examLine = (x) => {
+  const line = x && typeof x === "object" ? `${x.q ?? x.question ?? ""} — ${x.a ?? x.answer ?? ""}` : String(x ?? "");
+  return line.includes("—") ? line : line.replace(/\s[–-]{1,2}\s|\s?:\s(?=[A-Z])|(?<=\?)\s+(?=\S)/, " — ");
+};
+
 export async function generateGroqTopicPage({ name, category, context, choices, fixes = [], env, fetchImpl = fetch, timeoutMs, partCache, onPart }) {
   const deep = cleanChoices(choices).depth === "full";
   // One request cannot hold a whole page inside the gateway's time limit, so several small requests run side by side.
@@ -756,6 +770,8 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
   // Each part is checked on its own, so only a weak part is written again instead of the whole page.
   const weak = (part, json) => {
     if (part[0] === "S") {
+      // one section sent without its list is still a section
+      if (!json.sections && json.h && (json.b || json.t)) json.sections = [json];
       const list = Array.isArray(json.sections) ? json.sections : [];
       if (!list.length) return "no sections; top-level keys were " + Object.keys(json).join(",");
       // Every area planned for this topic must come back. One that is left out is asked for by name.
@@ -772,12 +788,12 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       const total = words(list.flatMap((x) => [x?.p, ...(x?.b ?? []), ...(x?.t ?? []).flatMap((r) => [r?.a, r?.b])]).join(" "));
       if (total < 75 * list.length) return `the sections hold only ${total} words; write about 90 words per section (5-6 bullets of 15-25 words)`;
     } else if (part === "T") {
-      if ((json.exam ?? []).filter((x) => String(x).includes("—")).length < 8) return "need at least 8 exam items each containing ' — '";
+      if ((json.exam ?? []).map(examLine).filter((x) => x.includes("—")).length < 8) return "need at least 8 exam items each containing ' — '";
       if ((json.faq ?? []).length < 3) return "need 3 faq items";
     } else if (part === "Q1" || part === "Q1b") {
-      if ((json.mcqs ?? []).filter((q) => Array.isArray(q?.o) && q.o.length === 5 && Number.isInteger(q.a) && q.a >= 0 && q.a < 5 && String(q.e ?? "").length >= 20).length < 4) return "need 6 complete MCQs with five options each";
+      if ((json.mcqs ?? []).filter((q) => Array.isArray(q?.o) && q.o.length === 5 && Number.isInteger(q.a) && q.a >= 0 && q.a < 5 && ![q.q, ...q.o].some((x) => DOSE.test(String(x))) && withoutDoses(q.e, 900).length >= 20).length < 4) return "need 6 complete MCQs with five options each, none of them stating a drug dose";
     } else if (part === "Q2") {
-      if ((json.saqs ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 3 || (json.essays ?? []).filter((q) => String(q?.answer ?? "").length >= 60).length < 1) return "need 4 SAQs and 2 essays with full model answers";
+      if ((json.saqs ?? []).filter((q) => !DOSE.test(String(q?.q)) && withoutDoses(q?.answer, 3500).length >= 60).length < 3 || (json.essays ?? []).filter((q) => !DOSE.test(String(q?.q)) && withoutDoses(q?.answer, 3500).length >= 60).length < 1) return "need 4 SAQs and 2 essays with full model answers and no drug doses";
       if (Math.max(...json.essays.map((q) => words(q?.answer))) < 180) return "the essay answers are too short for 20 marks; write 350 to 450 words each, with a bold heading and the marks for every part";
     }
     return "";
@@ -793,7 +809,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       if (remaining < (attempt ? 16000 : 4000)) { if (last) return last; throw new Error("Topic drafting ran out of time."); }
       const { text, model } = await askGroqDraft(buildPrompt({ name, category, context, choices, fixes: note ? [...fixes, note] : fixes, part }), {
         // A part one model wrote too thinly is rewritten by another.
-        env: attempt && !env?.NVIDIA_MODELS ? { ...env, NVIDIA_MODELS: "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-super-vl-120b-a12b" } : env, fetchImpl, timeoutMs: remaining, maxTokens,
+        env: attempt && !env?.NVIDIA_MODELS ? { ...env, NVIDIA_MODELS: "nvidia/nemotron-3.5-super-vl-120b-a12b,qwen/qwen4-35b-a3b" } : env, fetchImpl, timeoutMs: remaining, maxTokens,
       });
       const json = extractJson(text);
       if (!json) {
@@ -820,7 +836,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       console.warn("[topic-part]", name, part, "attempt", attempt + 1, problem.slice(0, 160));
       note = "Your last reply was too thin: " + problem + ".";
       // With no time left for a rewrite, keep what was written; the page checks decide whether it is enough.
-      if (attempt >= 1 || budget - (Date.now() - startedAt) < 16000) return { json, model };
+      if (attempt >= 2 || budget - (Date.now() - startedAt) < 16000) return { json, model };
     }
   };
   const askKept = async (part, maxTokens) => {
@@ -874,7 +890,7 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
     sections: sectionResults.flatMap((r) => (Array.isArray(r.json.sections) ? r.json.sections : []))
       .filter((section, i, all) => all.findIndex((x) => String(x?.h).toLowerCase() === String(section?.h).toLowerCase()) === i),
     whenToSeekHelp: tail.json.whenToSeekHelp, faq: tail.json.faq,
-    exam: (Array.isArray(tail.json.exam) ? tail.json.exam : []).map((x) => String(x).replace(/\s[–-]{1,2}\s|\s?:\s(?=[A-Z])/, (m, i, whole) => (whole.includes("—") ? m : " — "))), related: tail.json.related,
+    exam: (Array.isArray(tail.json.exam) ? tail.json.exam : []).map(examLine), related: tail.json.related,
     mcqs: [...(Array.isArray(q1.json.mcqs) ? q1.json.mcqs : []), ...(Array.isArray(q1b.json.mcqs) ? q1b.json.mcqs : [])], saqs: q2.json.saqs, essays: q2.json.essays,
   };
   const page = sanitizePage(merged, { name, category, choices });
