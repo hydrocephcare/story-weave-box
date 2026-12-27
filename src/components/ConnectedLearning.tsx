@@ -68,7 +68,7 @@ export default function ConnectedLearning({ target, compact = false, className =
 
       {rel.topic.length > 0 && (
         <div className="mb-2">
-          <p className="px-2 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Same topic — notes, files &amp; quizzes</p>
+          <p className="px-2 pb-0.5 text-[10px] font-boldr text-muted-foreground">Same topic — notes, files &amp; quizzes</p>
           {rel.topic.slice(0, compact ? 4 : 6).map((n) => <NodeRow key={n.id} n={n} onNavigate={onNavigate} />)}
         </div>
       )}
@@ -77,7 +77,7 @@ export default function ConnectedLearning({ target, compact = false, className =
         const d = disciplineById(l.discipline);
         return (
           <div key={l.discipline} className="mb-2">
-            <p className="px-2 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Study with {d.label} <span className="font-semibold normal-case tracking-normal">— {d.question}</span></p>
+            <p className="px-2 pb-0.5 text-[10px] font-boldr text-muted-foreground">Study with {d.label} <span className="font-semibold normal-case tracking-normal">— {d.question}</span></p>
             {l.items.map((n) => <NodeRow key={n.id} n={n} onNavigate={onNavigate} />)}
           </div>
         );
@@ -87,7 +87,7 @@ export default function ConnectedLearning({ target, compact = false, className =
         const d = disciplineById(l.discipline);
         return (
           <div key={l.discipline} className="mb-2">
-            <p className="px-2 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Goes hand in hand with {d.label}</p>
+            <p className="px-2 pb-0.5 text-[10px] font-boldr text-muted-foreground">Goes hand in hand with {d.label}</p>
             {l.items.map((n) => <NodeRow key={n.id} n={n} onNavigate={onNavigate} />)}
           </div>
         );

@@ -7,7 +7,7 @@ import { SECTIONS } from "@/lib/sections";
 export default function CoursePicker() {
   return (
     <section className="mx-auto max-w-6xl px-5 pt-10 sm:pt-12" aria-label="Choose your course">
-      <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">Pick your course</p>
+      <p className="text-xs font-bold text-primary">Pick your course</p>
       <div className="mt-3 grid gap-x-10 gap-y-6 border-y border-border py-6 sm:grid-cols-2">
         <div className="flex items-start gap-4">
           <Stethoscope className="mt-1 h-6 w-6 shrink-0 text-primary" aria-hidden />

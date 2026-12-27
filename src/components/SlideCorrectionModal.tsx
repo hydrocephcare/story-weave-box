@@ -61,7 +61,7 @@ export function SlideCorrectionModal({
       <div className="w-full max-w-md rounded-2xl border border-border bg-card p-5 shadow-xl" onClick={(e) => e.stopPropagation()}>
         <div className="mb-4 flex items-start justify-between gap-3">
           <div>
-            <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Suggest a correction</p>
+            <p className="text-[11px] font-boldr text-primary">Suggest a correction</p>
             <h2 className="mt-1 font-serif text-lg font-bold leading-snug text-foreground">
               Plate {slideNumber}
             </h2>

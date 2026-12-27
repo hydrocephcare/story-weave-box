@@ -156,7 +156,7 @@ export default function TopicPeekHost() {
             <Suspense fallback={<div className="h-40 animate-pulse rounded-2xl bg-muted" />}><DrugPeekBody id={drugId} /></Suspense>
           ) : peek ? (
             <>
-              <p className="pr-8 text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{peek.category || "Quick read"}</p>
+              <p className="pr-8 text-[11px] font-bold text-primary">{peek.category || "Quick read"}</p>
               <SheetTitle className="mt-1 pr-8 font-serif text-3xl font-bold leading-tight text-foreground">{peek.name}</SheetTitle>
               <SheetDescription className="sr-only">A short summary of {peek.name}</SheetDescription>
               {peek.image && <img src={peek.image.u} alt={peek.image.title} className="mt-4 max-h-44 w-full rounded-2xl border border-border bg-white object-contain" loading="lazy" />}
@@ -216,7 +216,7 @@ function PeekNotes({ name, onPick }: { name: string; onPick: (path: string) => v
   if (!rows.length) return null;
   return (
     <div className="mt-5">
-      <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">Notes on this site</p>
+      <p className="text-[11px] font-bold text-primary">Notes on this site</p>
       <ul className="mt-1 divide-y divide-border border-y border-border">
         {rows.map((r) => <li key={r.id}><button type="button" onClick={() => onPick(buildBlogPath(r))} className="block w-full py-3 text-left text-[15px] font-semibold text-foreground hover:text-primary">{r.title}<span className="block text-xs font-normal text-muted-foreground">{r.category}</span></button></li>)}
       </ul>

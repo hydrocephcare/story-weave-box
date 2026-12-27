@@ -25,7 +25,7 @@ export default function DentalAnswer({ text, label = "Model answer", onAsk }: { 
   const btn = "inline-flex items-center gap-1 text-xs font-bold text-muted-foreground hover:text-primary";
   return (
     <div className="mt-2 space-y-1.5 border-l-2 border-emerald-500/60 pl-4 text-[15.5px] leading-relaxed">
-      <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-emerald-600 dark:text-emerald-400">{label}</p>
+      <p className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">{label}</p>
       {text.replace(/\\n/g, "\n").split("\n").filter((l) => l.trim()).map((l, i) => (bullet.test(l) ? <p key={i} className="flex gap-2"><span className="text-primary">•</span><span>{bold(l.replace(bullet, ""))}</span></p> : <p key={i} className="font-semibold">{bold(l)}</p>))}
       <p className="flex flex-wrap items-center gap-x-4 gap-y-1 pt-1 print:hidden">
         <button type="button" onClick={listen} className={btn}>{speaking ? <VolumeX className="h-3.5 w-3.5" aria-hidden /> : <Volume2 className="h-3.5 w-3.5" aria-hidden />}{speaking ? "Stop" : "Listen"}</button>

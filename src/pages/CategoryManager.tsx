@@ -185,7 +185,7 @@ export default function CategoryManager() {
             <div className="space-y-4">
               {Object.entries(grouped).sort(([a], [b]) => a.localeCompare(b)).map(([year, cats]) => (
                 <div key={year} className="space-y-1">
-                  <h3 className="text-xs font-bold text-muted-foreground uppercase tracking-wider">{year}</h3>
+                  <h3 className="text-xs font-bold text-muted-foregroundr">{year}</h3>
                   <div className="flex flex-wrap gap-1.5">
                     {cats.sort((a, b) => a.name.localeCompare(b.name)).map(cat => (
                       <span key={cat.id} className="rounded-lg border border-border bg-muted/50 px-2.5 py-1 text-xs flex items-center gap-1.5">

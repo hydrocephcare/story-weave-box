@@ -72,7 +72,7 @@ export default function StudySystemAdmin() {
         <span className="text-foreground">Study System</span>
       </nav>
 
-      <p className="text-xs font-bold uppercase tracking-widest text-primary">Administration</p>
+      <p className="text-xs font-boldst text-primary">Administration</p>
       <h1 className="mt-1 font-serif text-3xl font-bold">Study System</h1>
       <p className="mt-2 text-sm text-muted-foreground">
         Academic structure, student feedback, search demand and relationship quality.

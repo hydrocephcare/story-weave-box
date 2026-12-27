@@ -78,17 +78,17 @@ export default function StoryImageDialog({ open, onClose, context, onInsert, onU
             <>
               <div>
                 <div className="mb-1 flex items-center justify-between gap-2">
-                  <label htmlFor="img-caption" className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Caption <span className="font-medium normal-case tracking-normal">(optional)</span></label>
+                  <label htmlFor="img-caption" className="text-xs font-bold text-muted-foreground">Caption <span className="font-medium normal-case tracking-normal">(optional)</span></label>
                   <button type="button" onClick={() => void suggest()} disabled={aiBusy} className="inline-flex items-center gap-1 whitespace-nowrap text-xs font-bold text-primary disabled:opacity-50">{aiBusy ? <Loader2 className="h-3 w-3 animate-spin" /> : <Sparkles className="h-3 w-3" />} Suggest from my story</button>
                 </div>
                 <input id="img-caption" value={caption} onChange={(e) => setCaption(e.target.value.slice(0, 160))} placeholder="One line under the picture" className="w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary" />
               </div>
               <div>
-                <label htmlFor="img-alt" className="mb-1 block text-xs font-bold uppercase tracking-wide text-muted-foreground">Describe it <span className="font-medium normal-case tracking-normal">(for screen readers and search)</span></label>
+                <label htmlFor="img-alt" className="mb-1 block text-xs font-bold text-muted-foreground">Describe it <span className="font-medium normal-case tracking-normal">(for screen readers and search)</span></label>
                 <input id="img-alt" value={alt} onChange={(e) => setAlt(e.target.value.slice(0, 160))} placeholder="What is in the picture?" className="w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary" />
               </div>
               <div>
-                <p className="mb-1.5 text-xs font-bold uppercase tracking-wide text-muted-foreground">Size</p>
+                <p className="mb-1.5 text-xs font-bold text-muted-foreground">Size</p>
                 <div className="flex gap-1.5">{SIZES.map((s) => <button key={s.id} type="button" onClick={() => setSize(s.id)} aria-pressed={size === s.id} className={cn("flex-1 rounded-full border px-3 py-2 text-sm font-bold transition-colors", size === s.id ? "border-primary bg-primary text-primary-foreground" : "border-border")}>{s.label}</button>)}</div>
               </div>
               {onUseCover && <button type="button" onClick={() => { onUseCover(src); toast({ title: "Set as your cover picture" }); }} className="inline-flex items-center gap-1.5 text-sm font-bold text-primary"><Star className="h-4 w-4" /> Also use it as my cover picture</button>}

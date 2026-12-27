@@ -59,14 +59,14 @@ export default function ContestBriefing() {
         <Link to="/contests" className="inline-flex items-center gap-2 text-sm text-white/50 hover:text-white"><ArrowLeft className="h-4 w-4" /> Contest overview</Link>
 
         <div className="mt-8 overflow-hidden rounded-2xl border border-teal-300/20 bg-[#071315] shadow-2xl shadow-teal-950/30">
-          <div className="flex items-center justify-between border-b border-white/10 px-5 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-teal-300/75">
+          <div className="flex items-center justify-between border-b border-white/10 px-5 py-3 font-mono text-[11px] text-teal-300/75">
             <span>{typed}<span className="ml-1 animate-pulse">▌</span></span>
             <span className="hidden capitalize sm:inline">Stage: {contest.stage}</span>
           </div>
 
           <div className="p-6 sm:p-10">
             <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-teal-300/20 bg-teal-300/10"><ShieldCheck className="h-7 w-7 text-teal-300" /></div>
-            <p className="mt-7 text-xs font-bold uppercase tracking-[0.2em] text-teal-300">Participant briefing</p>
+            <p className="mt-7 text-xs font-bold text-teal-300">Participant briefing</p>
             <h1 className="mt-3 max-w-3xl font-serif text-3xl font-bold sm:text-5xl">{contest.title}</h1>
             <p className="mt-4 max-w-2xl leading-relaxed text-white/55">{contest.subtitle || "Review the contest requirements before registration and entry."}</p>
             {contest.shareImageUrl && <img src={contest.shareImageUrl} alt={`${contest.title} poster`} className="mt-6 max-h-80 w-full rounded-xl border border-white/10 object-cover" />}
@@ -84,7 +84,7 @@ export default function ContestBriefing() {
             </div>
 
             <div className="mt-9 border-t border-white/10 pt-8">
-              <h2 className="text-sm font-bold uppercase tracking-[0.15em] text-white/70">Contest instructions</h2>
+              <h2 className="text-sm font-bold text-white/70">Contest instructions</h2>
               <ol className="mt-5 space-y-4">
                 {CONTEST_RULES.map((rule, index) => (
                   <li key={rule} className="flex gap-4 text-sm leading-relaxed text-white/55"><span className="font-mono text-teal-300">{String(index + 1).padStart(2, "0")}</span><span>{rule}</span></li>

@@ -128,7 +128,7 @@ export default function ShareButtons({ url, title, description, variant = "full"
   // Full variant — displayed as a row
   return (
     <div className={`flex flex-wrap items-center gap-2 ${className}`}>
-      <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground mr-1">Share</span>
+      <span className="text-xs font-semiboldr text-muted-foreground mr-1">Share</span>
       {shareLinks.map((s) => (
         <a
           key={s.label}

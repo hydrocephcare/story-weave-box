@@ -107,7 +107,7 @@ function Lobby({ s, code, token, reload }: { s: ZoneState; code: string; token: 
   return (
     <div>
       <div className="rounded-2xl border border-primary/30 bg-primary/5 p-5 text-center">
-        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-primary">{host ? "Your room" : `${s.room.host}'s room`}</p>
+        <p className="text-[11px] font-bold text-primary">{host ? "Your room" : `${s.room.host}'s room`}</p>
         <p className="mt-1 font-mono text-4xl font-bold tracking-[0.18em] sm:text-5xl" aria-label={`Room code ${code}`}>{code}</p>
         <p className="mt-2 text-sm text-muted-foreground">{s.room.title}: {rules.join(" · ")}</p>
         {host && <div className="mt-4 flex justify-center"><ShareBar code={code} title={s.room.title} host={s.room.host} /></div>}
@@ -143,7 +143,7 @@ function Countdown({ s, serverNow }: { s: ZoneState; serverNow: () => number }) 
   const st = s.room.settings;
   return (
     <div className="flex min-h-[60vh] flex-col items-center justify-center text-center">
-      <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-primary">{st.game && st.game !== "quiz" ? GAMES[st.game].label : MODES[s.room.mode].label}</p>
+      <p className="text-[11px] font-bold text-primary">{st.game && st.game !== "quiz" ? GAMES[st.game].label : MODES[s.room.mode].label}</p>
       <h1 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">{s.room.title}</h1>
       <p key={n} className="mt-6 animate-in zoom-in-50 font-serif text-[120px] font-bold leading-none text-primary duration-300 sm:text-[160px]" aria-live="assertive">{n > 0 ? n : "GO"}</p>
       <p className="mt-6 text-sm text-muted-foreground">{s.players.map((p) => p.nick).slice(0, 6).join("  vs  ")}</p>
@@ -168,8 +168,8 @@ function QuestionCard({ q, picked, correct, locked, onPick, wasAi }: { q: PlayQu
   return (
     <div className={`rounded-2xl border border-border bg-card p-4 sm:p-6 ${kind === "catch" ? `animate-in fade-in duration-300 transition-opacity ${picked !== null ? "opacity-60" : ""}` : ""}`}>
       <div className="mb-3 flex flex-wrap items-center gap-2">
-        {label[kind] && <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-primary">{label[kind]}</span>}
-        {wasAi && <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-700 dark:text-amber-400">AI-made</span>}
+        {label[kind] && <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-[10px] font-bold text-primary">{label[kind]}</span>}
+        {wasAi && <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-400">AI-made</span>}
       </div>
       {q.image && <div className="mb-4 flex justify-center rounded-xl bg-muted/40 p-2"><img src={q.image} alt="The picture this question is about" loading="eager" className="max-h-64 w-auto max-w-full rounded-lg object-contain sm:max-h-80" /></div>}
       {tiles ? (
@@ -183,7 +183,7 @@ function QuestionCard({ q, picked, correct, locked, onPick, wasAi }: { q: PlayQu
           {rest && <p className="mt-3 rounded-xl border-l-4 border-primary bg-primary/5 px-4 py-3 text-[15px] font-medium leading-snug">{rest}</p>}
         </div>
       ) : kind === "nameit" || kind === "catch" ? (
-        <div><p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{head}</p><p className="mt-2 rounded-xl bg-muted/50 px-4 py-3 text-[16px] leading-snug">{rest}</p></div>
+        <div><p className="text-xs font-boldr text-muted-foreground">{head}</p><p className="mt-2 rounded-xl bg-muted/50 px-4 py-3 text-[16px] leading-snug">{rest}</p></div>
       ) : (
         <p className="whitespace-pre-line text-[17px] font-semibold leading-snug sm:text-lg">{q.q}</p>
       )}
@@ -220,7 +220,7 @@ function LivePanels({ s }: { s: ZoneState }) {
   return (
     <>
       <details className="mt-4 rounded-2xl border border-border bg-card p-3 sm:hidden"><summary className="cursor-pointer text-sm font-bold">Live scoreboard</summary><div className="mt-2"><Scoreboard players={s.players} /></div></details>
-      <section className="mt-4 hidden rounded-2xl border border-border bg-card p-3 sm:block" aria-label="Live scoreboard"><h2 className="mb-1 px-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">Live scoreboard</h2><Scoreboard players={s.players} /></section>
+      <section className="mt-4 hidden rounded-2xl border border-border bg-card p-3 sm:block" aria-label="Live scoreboard"><h2 className="mb-1 px-2 text-xs font-boldr text-muted-foreground">Live scoreboard</h2><Scoreboard players={s.players} /></section>
     </>
   );
 }
@@ -491,7 +491,7 @@ function JoinGate({ code, s, onJoined }: { code: string; s: ZoneState; onJoined:
   return (
     <div className="mx-auto max-w-md rounded-2xl border border-border bg-card p-6 text-center">
       <Gamepad2 className="mx-auto h-8 w-8 text-primary" aria-hidden />
-      <p className="mt-2 text-xs font-bold uppercase tracking-[0.18em] text-primary">{s.room.host} invites you</p>
+      <p className="mt-2 text-xs font-bold text-primary">{s.room.host} invites you</p>
       <h1 className="mt-1 font-serif text-2xl font-bold">{s.room.title}</h1>
       <p className="mt-1 text-sm text-muted-foreground">{st.game && st.game !== "quiz" ? GAMES[st.game].label : MODES[s.room.mode].label} · {s.room.n} questions · {s.players.length} in the room</p>
       <p className="mt-2 font-mono text-lg tracking-widest">{code}</p>
@@ -544,7 +544,7 @@ export default function ZoneRoom() {
     <main className="mx-auto max-w-2xl px-4 py-6 sm:px-6 sm:py-10">
       <Helmet><title>{state ? `${host} invites you to ${state.room.title} | Friend Zone` : "Friend Zone"}</title><meta name="robots" content="noindex" /></Helmet>
       <div className="mb-4 flex items-center justify-between gap-3">
-        <Link to="/friend-zone" className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-primary"><Gamepad2 className="h-4 w-4" aria-hidden /> Friend Zone</Link>
+        <Link to="/friend-zone" className="flex items-center gap-2 text-xs font-bold text-primary"><Gamepad2 className="h-4 w-4" aria-hidden /> Friend Zone</Link>
         {state && <span className="flex items-center gap-1.5 rounded-full bg-muted px-3 py-1 text-[11px] font-bold">{state.room.settings.game && state.room.settings.game !== "quiz" ? `${GAMES[state.room.settings.game].label} · ` : ""}{state.room.mode === "speed" ? <Zap className="h-3.5 w-3.5" aria-hidden /> : state.room.mode === "marathon" ? <Timer className="h-3.5 w-3.5" aria-hidden /> : <Skull className="h-3.5 w-3.5" aria-hidden />}{MODES[state.room.mode].label}{state.room.live ? " · live" : ""}</span>}
       </div>
       {body}

@@ -25,7 +25,7 @@ export default function PageSummary({ id, minutes, className = "" }: { id: strin
     <div className={className}>
       {entry && (
         <>
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">In a nutshell{minutes ? ` · ${minutes} min read` : ""}</p>
+          <p className="text-sm font-bold text-primary">In a nutshell{minutes ? ` · ${minutes} min read` : ""}</p>
           <p className="mt-1.5 max-w-[68ch] text-[17px] leading-[1.65] text-foreground/85">{plainSummary(entry.s)}</p>
           {entry.t.length > 0 && (
             <p className="mt-3 flex flex-wrap gap-x-2 gap-y-1.5 text-sm">

@@ -64,7 +64,7 @@ function AdCard({ ad, state, fluid }: { ad: Ad; state: "in" | "show" | "out"; fl
   const inner = (
     <>
       <span className="blob b1" aria-hidden /><span className="blob b2" aria-hidden /><span className="shine" aria-hidden /><Icon className="glyph" aria-hidden />
-      <span className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.2em] text-white/80"><Icon className="h-3.5 w-3.5" aria-hidden /> {ad.tag}</span>
+      <span className="flex items-center gap-1.5 text-[10px] font-bold text-white/80"><Icon className="h-3.5 w-3.5" aria-hidden /> {ad.tag}</span>
       <span className="mt-2 block font-serif text-[1.45rem] font-bold leading-[1.1] text-white drop-shadow-sm">{ad.head}</span>
       <span className="mt-1.5 block text-[14px] leading-snug text-white/90">{ad.line}</span>
       <span className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[13px] font-bold text-slate-900 shadow-sm">{ad.cta} <ArrowRight className="h-3.5 w-3.5" aria-hidden /></span>

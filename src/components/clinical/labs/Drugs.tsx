@@ -19,7 +19,7 @@ export function DrugsList() {
         {list.map((d) => { const a = [...prog.attempts].reverse().find((x) => x.caseId === `x-drug-${d.id}`); return (
           <li key={d.id}>
             <Link to={`/clinical/drugs/${d.id}`} className="group flex h-full min-w-0 flex-col rounded-2xl border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:border-primary/50">
-              <span className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-muted-foreground"><Pill className="h-3 w-3" /> {d.cls}</span>
+              <span className="flex items-center gap-1.5 text-[10px] font-boldr text-muted-foreground"><Pill className="h-3 w-3" /> {d.cls}</span>
               <span className="mt-1 font-serif text-base font-bold leading-snug text-foreground">{d.name}</span>
               <span className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted-foreground">{d.why}</span>
               <span className="mt-2 flex items-center justify-between text-[11px] font-bold"><span className={a ? (a.score >= 75 ? "text-emerald-700" : "text-amber-700") : "text-muted-foreground"}>{a ? `Last: ${a.score}%` : "Not tried"}</span><ArrowRight className="h-4 w-4 text-primary transition-transform group-hover:translate-x-0.5" /></span>
@@ -41,7 +41,7 @@ export function DrugRunner() {
   const next = DRUGS[Math.floor(Math.random() * DRUGS.length)];
   return (
     <div className="space-y-4" key={`${d.id}-${round}`}>
-      <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-4 sm:p-5"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Drug reasoning</p><p className="mt-1 font-serif text-2xl font-bold text-foreground">{d.name}</p><p className="mt-1 text-xs text-muted-foreground">Answer from memory first; the drug card appears at the end.</p></div>
+      <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-4 sm:p-5"><p className="text-[10px] font-boldr text-primary">Drug reasoning</p><p className="mt-1 font-serif text-2xl font-bold text-foreground">{d.name}</p><p className="mt-1 text-xs text-muted-foreground">Answer from memory first; the drug card appears at the end.</p></div>
       {!res ? <McqSeries qs={qs} onFinish={(r) => { setRes(r); saveDrill(`drug-${d.id}`, "drug", "pharmacology", r); }} finishLabel="Show the drug card" /> : (
         <>
           <ResultCard title="Drug drill complete" pct={res.pct} />

@@ -43,7 +43,7 @@ function useNearScreen<T extends HTMLElement>() {
 }
 
 const Label = ({ icon: Icon, children }: { icon: typeof Layers; children: string }) => (
-  <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-primary"><Icon className="h-3.5 w-3.5" aria-hidden />{children}</p>
+  <p className="flex items-center gap-1.5 text-[11px] font-bold text-primary"><Icon className="h-3.5 w-3.5" aria-hidden />{children}</p>
 );
 
 function Quiz({ questions }: { questions: Mcq[] }) {

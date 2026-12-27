@@ -33,7 +33,7 @@ export function TrapsLab() {
       <p className="text-xs font-bold text-muted-foreground">Trap {i + 1} of {deck.length}</p>
       <div key={`${cur.id}-${round}`} className="space-y-3">
         <div className="rounded-2xl border-2 border-amber-500/50 bg-amber-500/10 p-4">
-          <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-amber-700"><ShieldAlert className="h-4 w-4" /> On the ward round</p>
+          <p className="flex items-center gap-2 text-[11px] font-boldr text-amber-700"><ShieldAlert className="h-4 w-4" /> On the ward round</p>
           <p className="mt-1 text-sm leading-relaxed text-foreground sm:text-base">{cur.scenario}</p>
         </div>
         <McqCard q={cur.q} label="What is the trap?" onDone={(r, h) => { setScore((s) => [...s, r.earned]); setDone(true); recordDrill(cur.q.id, r.allRight && h < 2); logStudy(1); }} />

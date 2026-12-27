@@ -71,7 +71,7 @@ export default function ArticleCompletionQuiz({ articleId, title, category }: { 
       <DialogContent className="max-h-[85vh] overflow-y-auto sm:max-w-xl">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="text-xs font-bold uppercase tracking-wider text-primary">Reading completed</p>
+            <p className="text-xs font-boldr text-primary">Reading completed</p>
             <DialogTitle className="mt-1 font-serif text-xl">Test what you learned</DialogTitle>
           </div>
           <CheckCircle2 className="h-6 w-6 shrink-0 text-emerald-600" />

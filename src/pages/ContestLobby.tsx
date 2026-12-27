@@ -46,7 +46,7 @@ export default function ContestLobby() {
     <div className="mx-auto max-w-4xl">
       <nav className="flex items-center justify-between gap-3"><Link to="/contests" className="inline-flex items-center gap-2 text-sm text-white/50 hover:text-white"><ArrowLeft className="h-4 w-4" /> Contests</Link>{registration && <Link to={`/contests/${slug}/progress`} className="inline-flex text-sm font-bold text-teal-300 hover:text-teal-200">My progress</Link>}</nav>
       <header className="mt-5 rounded-2xl border border-white/10 bg-[radial-gradient(circle_at_80%_0%,rgba(45,212,191,0.13),transparent_35%),rgba(255,255,255,0.035)] p-5 sm:mt-7 sm:p-8">
-        <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-300">Secure participant lobby</p>
+        <p className="text-xs font-bold text-teal-300">Secure participant lobby</p>
         <h1 className="mt-3 break-words font-serif text-2xl font-bold leading-tight sm:text-4xl">{contest.title}</h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/55">Admission, round timing and system readiness appear here. Monitoring does not begin in the lobby, and microphone access is not requested.</p>
       </header>

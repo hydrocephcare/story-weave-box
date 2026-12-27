@@ -122,7 +122,7 @@ export default function StudyTools({ title, path, text, className = "", pictures
           <ol className="space-y-8">
             {(essays ?? []).map((e, i) => (
               <li key={i}>
-                <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Essay {i + 1} · {e.marks} marks</p>
+                <p className="text-xs font-boldr text-muted-foreground">Essay {i + 1} · {e.marks} marks</p>
                 <p className="mt-1 font-serif text-xl font-bold leading-snug">{e.q}</p>
                 <button type="button" onClick={() => setOpenEssay(openEssay === i ? null : i)} aria-expanded={openEssay === i} className="mt-3 inline-flex h-10 items-center rounded-full border border-border px-5 text-sm font-bold hover:border-primary/60">{openEssay === i ? "Hide the model answer" : "Show the model answer"}</button>
                 {openEssay === i && (

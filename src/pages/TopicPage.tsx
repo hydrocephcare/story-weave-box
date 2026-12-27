@@ -114,7 +114,7 @@ function Mcq({ q, n, topic }: { q: TopicQuestion; n: number; topic?: string }) {
   const done = pick !== null;
   return (
     <article className="py-1">
-      <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Question {n}</p>
+      <p className="text-xs font-boldr text-muted-foreground">Question {n}</p>
       <h3 className="mt-1.5 text-[17px] font-semibold leading-snug text-foreground">{q.q}</h3>
       <ul className="mt-4 grid gap-2">
         {q.o.map((o, i) => {
@@ -159,7 +159,7 @@ function Written({ q, m, k, u, s }: { q: string; m: string; k: number | null; u:
   const [open, setOpen] = useState(false);
   return (
     <article className="py-1">
-      <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Written question{k ? ` · ${k} marks` : ""}</p>
+      <p className="text-xs font-boldr text-muted-foreground">Written question{k ? ` · ${k} marks` : ""}</p>
       <h3 className="mt-1.5 text-[17px] font-semibold leading-snug">{tidyQuestion(q)}</h3>
       <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-border px-4 py-1.5 text-sm font-bold hover:border-primary/60">{open ? "Hide model answer" : "Show model answer"}</button>
       {open && <div className="mt-3 text-[16px] leading-relaxed text-foreground/85"><Answer text={prettyAnswer(m) + (m.length >= 699 ? "…" : "")} /><Link to={u} className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline">Full answer: {s} <ChevronRight className="h-3.5 w-3.5" /></Link></div>}
@@ -192,7 +192,7 @@ function DrillMode({ slug, items, onClose }: { slug: string; items: { q: string;
   return (
     <section aria-label="Drill mode" className="no-print mb-8 rounded-3xl border border-primary/30 bg-primary/5 p-5 sm:p-7">
       <div className="flex items-center justify-between gap-3">
-        <p className="text-xs font-bold uppercase tracking-wider text-primary">Drill · {Math.min(pos + 1, pile.length)} of {pile.length} · {again.length} to revise</p>
+        <p className="text-xs font-boldr text-primary">Drill · {Math.min(pos + 1, pile.length)} of {pile.length} · {again.length} to revise</p>
         <button type="button" onClick={onClose} className="rounded-full p-1.5 text-muted-foreground hover:bg-muted" aria-label="Close drill"><X className="h-4 w-4" /></button>
       </div>
       {!done && item ? (
@@ -231,7 +231,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
   if (!deepReady && !canRead) {
     return (
       <section id="deep-start" data-deep="1" className={DEEP_BAND}>
-        <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-primary"><Lock className="h-3.5 w-3.5" aria-hidden /> Pro · Deep exam notes</p>
+        <p className="inline-flex items-center gap-1.5 text-xs font-boldr text-primary"><Lock className="h-3.5 w-3.5" aria-hidden /> Pro · Deep exam notes</p>
         <h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">Go deeper on {name}</h2>
         <p className="mt-2 max-w-[60ch] text-[17px] leading-relaxed text-foreground/80">The revision notes stay free. Pro adds the exam layer: the bedside examination step by step, how to read each test, a management ladder, numbers to memorise, 15+ viva questions with answers (the most likely ones marked), MCQs and two cases.</p>
         <button type="button" onClick={unlock} className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-base font-bold text-primary-foreground shadow-sm hover:opacity-95"><Sparkles className="h-4 w-4" aria-hidden /> See Pro</button>
@@ -241,7 +241,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
   if (!deep || !deepReady) {
     return (
       <section id="deep-start" data-deep="1" className={DEEP_BAND}>
-        <p className="text-xs font-bold uppercase tracking-wider text-primary">Deep exam notes</p>
+        <p className="text-xs font-boldr text-primary">Deep exam notes</p>
         <h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">Comprehensive notes for {name} are being prepared</h2>
         <p className="mt-2 max-w-[60ch] text-[17px] leading-relaxed text-foreground/80">The complete exam layer covers mechanisms, clinical reasoning, investigations and interpretation, management and pharmacology, complications, applied questions, MCQs and cases. Each draft undergoes an independent medical-content quality check before publication. Material that does not pass remains in the review queue for correction.</p>
         <p className="mt-3 text-sm text-muted-foreground">Use current Kenyan guidance and local protocols when applying clinical recommendations.</p>
@@ -302,7 +302,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
               <div className="space-y-8">
                 {deep.cases!.map((c, k) => (
                   <article key={k} className="rounded-2xl border border-border bg-card p-5">
-                    <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Case {k + 1}</p>
+                    <p className="text-xs font-boldr text-muted-foreground">Case {k + 1}</p>
                     <p className="mt-1.5 text-[17px] leading-relaxed text-foreground">{c.v}</p>
                     <ol className="mt-4 space-y-5">{c.qs.map((x, i) => <ExaminerQuestion key={x.q} n={i + 1} q={x.q} a={x.a} />)}</ol>
                   </article>
@@ -319,7 +319,7 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
         </>
       ) : (
         <section id="deep-locked" data-deep="1" className={`${DEEP_BAND} mt-10`}>
-          <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-primary"><Lock className="h-3.5 w-3.5" aria-hidden /> Pro</p>
+          <p className="inline-flex items-center gap-1.5 text-xs font-boldr text-primary"><Lock className="h-3.5 w-3.5" aria-hidden /> Pro</p>
           <h2 className="mt-1 font-serif text-2xl font-bold">The rest of the deep notes</h2>
           <ul className="mt-3 space-y-1.5 text-[17px] text-foreground/80">
             {deep.sections.slice(1).map((x) => <li key={x.h} className="flex items-start gap-2"><Lock className="mt-1.5 h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-hidden />{x.h}</li>)}
@@ -396,8 +396,8 @@ function ExaminerQuestion({ n, text, q, a, hot, past }: { n: number; text?: stri
       <div className="min-w-0 flex-1">
         {(hot || past) && (
           <p className="mb-1 flex flex-wrap gap-1.5">
-            {hot && <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wide text-amber-700 dark:text-amber-300">Most likely</span>}
-            {past && <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wide text-emerald-700 dark:text-emerald-300">Asked in a past paper</span>}
+            {hot && <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-700 dark:text-amber-300">Most likely</span>}
+            {past && <span className="rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-extrabold text-emerald-700 dark:text-emerald-300">Asked in a past paper</span>}
           </p>
         )}
         <p className="text-[19px] font-semibold leading-[1.6] text-foreground">{question}</p>
@@ -418,7 +418,7 @@ function TopicRail({ toc }: { toc: { id: string; t: string }[] }) {
   return (
     <aside className="hidden lg:block">
       <nav aria-label="On this page" className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto border-l border-border text-[15px]">
-        <p className="pl-4 text-xs font-bold uppercase tracking-wider text-muted-foreground">On this page</p>
+        <p className="pl-4 text-xs font-boldr text-muted-foreground">On this page</p>
         <ul className="mt-3 space-y-0.5">{toc.map((t) => <li key={t.id}><a href={`#${t.id}`} aria-current={spy.active === t.id ? "location" : undefined} className={`-ml-px block border-l-2 py-1.5 pl-4 font-medium transition-colors hover:border-primary hover:text-foreground ${spy.active === t.id ? "border-primary font-bold text-primary" : "border-transparent text-muted-foreground"}`}>{t.t}</a></li>)}</ul>
         <div className="mt-5 pl-4 pr-1">
           <div className="flex items-center justify-between text-xs font-bold text-muted-foreground"><span>Reading</span><span>{spy.progress}%</span></div>
@@ -747,7 +747,7 @@ export default function TopicPage() {
                   {(page?.mcqs ?? []).map((q, i) => <Mcq key={`generated-${i}-${q.q}`} n={qs.length + i + 1} topic={name} q={{ q: q.q, o: q.o, a: q.a, e: q.e, u: "", s: "OmpathStudy topic revision" }} />)}
                   {[...(page?.saqs ?? []), ...(page?.essays ?? [])].map((q, i) => (
                     <article key={`written-${i}-${q.q}`} className="py-1">
-                      <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">{i < (page?.saqs?.length ?? 0) ? "Short-answer question" : "Essay question"}{q.marks ? ` · ${q.marks} marks` : ""}</p>
+                      <p className="text-xs font-boldr text-muted-foreground">{i < (page?.saqs?.length ?? 0) ? "Short-answer question" : "Essay question"}{q.marks ? ` · ${q.marks} marks` : ""}</p>
                       <h3 className="mt-1.5 text-[17px] font-semibold leading-snug">{q.q}</h3>
                       <details className="mt-3">
                         <summary className="inline-flex cursor-pointer list-none rounded-full border border-border px-4 py-1.5 text-sm font-bold hover:border-primary/60">Show model answer</summary>

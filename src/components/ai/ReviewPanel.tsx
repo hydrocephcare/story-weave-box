@@ -21,7 +21,7 @@ function useTick() {
 
 const Block = ({ icon: Icon, title, children }: { icon: typeof Bell; title: string; children: React.ReactNode }) => (
   <section className="rounded-2xl border border-border bg-card p-3.5">
-    <h3 className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-muted-foreground"><Icon className="h-3.5 w-3.5 text-primary" /> {title}</h3>
+    <h3 className="mb-2 flex items-center gap-2 text-[11px] font-bold text-muted-foreground"><Icon className="h-3.5 w-3.5 text-primary" /> {title}</h3>
     {children}
   </section>
 );

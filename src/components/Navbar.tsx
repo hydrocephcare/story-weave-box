@@ -118,7 +118,7 @@ function MegaMenu({ groups, isActive }: { groups: Group[]; isActive: (to: string
           <div role="menu" className="grid w-[min(860px,92vw)] grid-cols-4 gap-x-6 gap-y-5 rounded-2xl border border-white/10 bg-[hsl(174,62%,16%)] p-6 shadow-2xl">
             {groups.map((g) => (
               <div key={g.label}>
-                <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.16em] text-[#5eead4]">{g.label}</p>
+                <p className="mb-2 text-[11px] font-bold text-[#5eead4]">{g.label}</p>
                 <ul className="space-y-0.5">
                   {g.items.filter((i) => !PRIMARY.some((p) => p.to === i.to) && i.to !== "/contribute").map((i) => (
                     <li key={i.to + i.label}>

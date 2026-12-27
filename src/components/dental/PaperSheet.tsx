@@ -19,7 +19,7 @@ function Parts({ parts }: { parts?: PaperPart[] }) {
 }
 
 function Item({ it }: { it: PaperItem }) {
-  if (it.t === "h") return <p className="mt-5 text-[15px] font-bold uppercase tracking-wide text-neutral-900">{it.text}{it.marks ? ` (${it.marks} MARKS)` : ""}</p>;
+  if (it.t === "h") return <p className="mt-5 text-[15px] font-bold text-neutral-900">{it.text}{it.marks ? ` (${it.marks} MARKS)` : ""}</p>;
   if (it.t === "p") return <p className="mt-2 text-[14.5px] leading-relaxed text-neutral-800">{it.text}</p>;
   return (
     <div className="mt-3 text-[14.5px] leading-relaxed text-neutral-900">

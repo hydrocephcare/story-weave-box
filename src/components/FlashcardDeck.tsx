@@ -297,7 +297,7 @@ export default function FlashcardDeck({ cards: base, title, category, mode = "de
       <div className="flex min-h-[calc(100dvh-9rem)] flex-col">
         {header}{bar}
         <div className="flex flex-1 flex-col items-center justify-center px-4 py-10 text-center">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{stats.done ? "Session complete" : "All caught up"}</p>
+          <p className="text-[11px] font-bold text-primary">{stats.done ? "Session complete" : "All caught up"}</p>
           <p className="mt-1 text-xs font-semibold text-muted-foreground">{doneToday()} of {DAILY_GOAL} cards today{streak() > 0 ? ` · ${streak()} day streak` : ""}</p>
           {stats.done > 0 ? <p className="mt-2 font-serif text-5xl font-bold tabular-nums">{stats.done}<span className="text-2xl text-muted-foreground"> cards</span></p> : <p className="mt-2 font-serif text-3xl font-bold">Nothing due right now</p>}
           <p className="mt-2 max-w-xs text-[15px] text-muted-foreground">
@@ -327,12 +327,12 @@ export default function FlashcardDeck({ cards: base, title, category, mode = "de
           <div className="relative h-full w-full cursor-pointer" style={{ ...style, minHeight: (recall === "think" || flipped) ? "min(58dvh, 30rem)" : "min(40dvh, 21rem)" }} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} role="button" tabIndex={0} aria-label={flipped ? "Answer. Tap to see the question." : "Question. Tap to see the answer."}>
             <div className="absolute inset-0 transition-transform duration-500 [transform-style:preserve-3d]" style={{ transform: flipped ? "rotateY(180deg)" : "none" }}>
               <div className={face} style={{ backfaceVisibility: "hidden" }}>
-                <div className="flex items-center justify-between"><p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">Question · {learningNote}</p>{card && <button type="button" aria-label={stars.has(cardKey(card.setId, card.idx)) ? "Remove star" : "Star this card to revise it again"} onPointerDown={(e) => e.stopPropagation()} onPointerUp={(e) => e.stopPropagation()} onClick={(e) => { e.stopPropagation(); const k = cardKey(card.setId, card.idx); toggleStar(k); setStars(starredKeys()); }} className="-mr-1 rounded-full p-1.5"><Star className={`h-5 w-5 ${stars.has(cardKey(card.setId, card.idx)) ? "fill-amber-400 text-amber-400" : "text-muted-foreground"}`} /></button>}</div>
+                <div className="flex items-center justify-between"><p className="text-xs font-bold text-primary">Question · {learningNote}</p>{card && <button type="button" aria-label={stars.has(cardKey(card.setId, card.idx)) ? "Remove star" : "Star this card to revise it again"} onPointerDown={(e) => e.stopPropagation()} onPointerUp={(e) => e.stopPropagation()} onClick={(e) => { e.stopPropagation(); const k = cardKey(card.setId, card.idx); toggleStar(k); setStars(starredKeys()); }} className="-mr-1 rounded-full p-1.5"><Star className={`h-5 w-5 ${stars.has(cardKey(card.setId, card.idx)) ? "fill-amber-400 text-amber-400" : "text-muted-foreground"}`} /></button>}</div>
                 <div style={{ zoom: scale }} className="flex flex-1 flex-col items-center justify-center gap-3 overflow-y-auto py-4 text-center font-serif text-[26px] font-semibold leading-snug text-foreground sm:text-[28px] [&_img]:mx-auto [&_img]:max-h-[40dvh] [&_img]:rounded-xl [&_p]:text-center [&_p]:leading-snug">{renderFlashcardMarkdown(card?.question || "", ctx)}</div>
                 <p className="text-center text-xs text-muted-foreground">Tap to flip · swipe left to skip · swipe right to undo · keys 1–4 rate</p>
               </div>
               <div className={`${face} border-primary/30`} style={{ backfaceVisibility: "hidden", transform: "rotateY(180deg)" }}>
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">Answer</p>
+                <p className="text-xs font-bold text-primary">Answer</p>
                 <div ref={ansRef} className="mt-2 flex flex-1 flex-col gap-2 overflow-hidden pr-1 text-left [&>*:first-child]:mt-auto [&>*:last-child]:mb-auto text-[18px] leading-relaxed text-foreground sm:text-[19px] [&_strong]:font-bold [&_strong]:text-primary [&_img]:mx-auto [&_img]:my-2 [&_img]:max-h-[40dvh] [&_img]:rounded-xl [&_li]:my-1 [&_li]:text-[17px] [&_li]:leading-snug [&_p]:text-[17px] [&_p]:leading-snug">{renderFlashcardMarkdown(card?.answer || "", ctx)}</div>
               </div>
             </div>

@@ -60,7 +60,7 @@ export default function DentalHomeExtras() {
     <>
       {daily && (
         <section className="mt-10" aria-label="Question of the day">
-          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Question of the day</p>
+          <p className="text-[11px] font-bold text-primary">Question of the day</p>
           <p className="mt-1 font-serif text-xl font-bold leading-snug">{show(daily.question)}</p>
           <button type="button" onClick={() => setDailyOpen((v) => !v)} aria-expanded={dailyOpen} className="mt-2 inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline">{dailyOpen ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}{dailyOpen ? "Hide answer" : "Show answer"}</button>
           {dailyOpen && <DentalAnswer text={daily.answer} />}

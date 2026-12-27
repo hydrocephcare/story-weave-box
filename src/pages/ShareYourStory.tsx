@@ -97,7 +97,7 @@ export default function ShareYourStory({ audience }: { audience?: Who | "finalis
       </Helmet>
       <div className="text-center">
         {finalists ? <FinalistBadge className="mx-auto h-16 w-16" /> : <Sparkles className="mx-auto h-12 w-12 text-primary" aria-hidden />}
-        <p className="mt-3 text-[11px] font-extrabold uppercase tracking-[0.2em] text-amber-600 dark:text-amber-400">{c.eyebrow}</p>
+        <p className="mt-3 text-[11px] font-extrabold text-amber-600 dark:text-amber-400">{c.eyebrow}</p>
         <h1 className="mt-2 font-serif text-3xl font-bold leading-tight sm:text-4xl">{c.heading}</h1>
         <p className="mt-4 font-serif text-lg leading-relaxed text-muted-foreground">{c.lead}</p>
       </div>
@@ -131,7 +131,7 @@ export default function ShareYourStory({ audience }: { audience?: Who | "finalis
       </div>
 
       <div className="mt-8 text-center">
-        <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Share a link made for</p>
+        <p className="text-xs font-bold text-muted-foreground">Share a link made for</p>
         <div className="mt-2 flex flex-wrap justify-center gap-1.5">
           {CHOICES.map((o) => <Link key={o.who} to={`/${o.who === "finalist" ? "finalists" : `share-your-story/${o.who}`}`} className={`rounded-full border px-3 py-1 text-xs font-bold transition-colors ${o.who === who ? "border-primary bg-primary text-primary-foreground" : "border-border hover:border-primary/50"}`}>{o.label}</Link>)}
         </div>

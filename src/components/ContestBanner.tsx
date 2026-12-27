@@ -44,14 +44,14 @@ export default function ContestBanner({ contest, universities, className = "" }:
         <div className="relative my-auto flex items-center justify-center gap-3 self-center sm:gap-5">
           {shown.map((u, i) => (
             <div key={u.id} className="flex items-center gap-3 sm:gap-5">
-              {i > 0 && <span className="text-xs font-black uppercase tracking-[0.3em] text-white/50">vs</span>}
-              <div className="flex flex-col items-center gap-2"><UniBadge u={u} size={64} /><span className="text-[11px] font-bold uppercase tracking-wider text-white/80">{short(u)}</span></div>
+              {i > 0 && <span className="text-xs font-black text-white/50">vs</span>}
+              <div className="flex flex-col items-center gap-2"><UniBadge u={u} size={64} /><span className="text-[11px] font-boldr text-white/80">{short(u)}</span></div>
             </div>
           ))}
         </div>
       ) : (
         <div className="relative my-auto w-full max-w-[92%] self-center text-center">
-          <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-white/55">{chosen.length ? "Head to head" : "Open to every university"}</p>
+          <p className="text-[10px] font-bold text-white/55">{chosen.length ? "Head to head" : "Open to every university"}</p>
           <p className={`mt-1.5 line-clamp-3 font-serif font-bold leading-tight text-white ${contest.title.length > 40 ? "text-base sm:text-lg" : contest.title.length > 22 ? "text-lg sm:text-xl" : "text-xl sm:text-2xl"}`}>{contest.title}</p>
         </div>
       )}

@@ -1,3 +1,4 @@
+import PageBand from "@/components/PageBand";
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Download } from "lucide-react";
@@ -22,14 +23,10 @@ export default function AnkiCardMakerBlog() {
   }, []);
 
   return (
-    <article className="mx-auto max-w-2xl px-5 py-12 sm:py-16">
-      <Link to="/anki-card-maker" className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
-        <ArrowLeft className="h-4 w-4" /> Anki Card Maker
-      </Link>
-      <h1 className="mt-4 font-serif text-3xl font-bold leading-tight text-foreground sm:text-4xl">
-        I got tired of making Anki cards by hand, so I built a tool that does it
-      </h1>
-      <p className="mt-2 text-sm italic text-muted-foreground">A free Windows app for medical students who study with Anki.</p>
+    <div className="pb-16">
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Anki Card Maker", to: "/anki-card-maker" }, { label: "Why I built it" }]} title="I got tired of making Anki cards by hand, so I built a tool that does it"
+        lead="A free Windows app for medical students who study with Anki." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-card-maker/blog" />
+    <article className="mx-auto max-w-6xl px-5 py-6 sm:py-8 [&>*]:max-w-3xl [&>p:first-child]:mt-0">
 
       <p className={P}>
         If you study medicine, you know the problem. You sit through a lecture, you get a 90-slide PowerPoint, and you promise yourself
@@ -112,5 +109,6 @@ export default function AnkiCardMakerBlog() {
         Anki Card Maker is a study aid. It is not medical advice.
       </p>
     </article>
+    </div>
   );
 }

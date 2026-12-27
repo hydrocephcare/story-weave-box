@@ -44,7 +44,7 @@ function useLoaded<T>(load: () => Promise<T>): T | null {
 function Panel({ title, icon: Icon, to, toLabel, children }: { title: string; icon: typeof FileQuestion; to?: string; toLabel?: string; children: React.ReactNode }) {
   return (
     <section className="rounded-xl border border-border bg-card p-3.5">
-      <h3 className="mb-2 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground"><Icon className="h-3.5 w-3.5 text-primary" /> {title}</h3>
+      <h3 className="mb-2 flex items-center gap-1.5 text-[11px] font-boldr text-muted-foreground"><Icon className="h-3.5 w-3.5 text-primary" /> {title}</h3>
       {children}
       {to && <Link to={to} className="mt-2 inline-block text-[11px] font-bold text-primary hover:underline">{toLabel ?? "See all"} →</Link>}
     </section>
@@ -64,7 +64,7 @@ export function YearExamsCard({ year, limit = 5 }: { year: number; limit?: numbe
       <ul className="space-y-0.5">
         {shown.slice(0, limit).map((e) => {
           const y = getYearFromCategory(e.category);
-          return <li key={e.id}><Link to={buildMcqPath(e)} className="block rounded-md px-1.5 py-1 text-xs font-medium text-foreground hover:bg-muted hover:text-primary"><span className="line-clamp-2">{e.title}</span>{!list.length && y && <span className="text-[10px] uppercase tracking-wide text-muted-foreground">{y}</span>}</Link></li>;
+          return <li key={e.id}><Link to={buildMcqPath(e)} className="block rounded-md px-1.5 py-1 text-xs font-medium text-foreground hover:bg-muted hover:text-primary"><span className="line-clamp-2">{e.title}</span>{!list.length && y && <span className="text-[10px] text-muted-foreground">{y}</span>}</Link></li>;
         })}
       </ul>
     </Panel>
@@ -98,7 +98,7 @@ export function ContestsCard({ limit = 3 }: { limit?: number }) {
   return (
     <Panel title="Contests" icon={Trophy} to="/contests">
       {live.length === 0 ? <p className="text-[11px] text-muted-foreground">No contest is open right now. Check back soon.</p> : (
-        <ul className="space-y-0.5">{live.map((c) => <li key={c.id}><Link to={`/contests/${c.slug}`} className="block rounded-md px-1.5 py-1 text-xs font-medium text-foreground hover:bg-muted hover:text-primary"><span className="line-clamp-2">{c.title}</span><span className="text-[10px] uppercase tracking-wide text-muted-foreground">{c.stage.replace(/_/g, " ")}{c.startsAt ? ` · ${new Date(c.startsAt).toLocaleDateString(undefined, { day: "numeric", month: "short" })}` : ""}</span></Link></li>)}</ul>
+        <ul className="space-y-0.5">{live.map((c) => <li key={c.id}><Link to={`/contests/${c.slug}`} className="block rounded-md px-1.5 py-1 text-xs font-medium text-foreground hover:bg-muted hover:text-primary"><span className="line-clamp-2">{c.title}</span><span className="text-[10px] text-muted-foreground">{c.stage.replace(/_/g, " ")}{c.startsAt ? ` · ${new Date(c.startsAt).toLocaleDateString(undefined, { day: "numeric", month: "short" })}` : ""}</span></Link></li>)}</ul>
       )}
     </Panel>
   );
@@ -111,7 +111,7 @@ export function AnnouncementCard() {
   const body = <span className="text-xs font-semibold leading-snug text-foreground">{a.text}</span>;
   return (
     <section className="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3">
-      <h3 className="mb-1 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-700"><Megaphone className="h-3.5 w-3.5" /> Notice</h3>
+      <h3 className="mb-1 flex items-center gap-1.5 text-[11px] font-boldr text-amber-700"><Megaphone className="h-3.5 w-3.5" /> Notice</h3>
       {a.link ? <Link to={a.link} className="block hover:underline">{body}</Link> : body}
     </section>
   );
@@ -124,8 +124,8 @@ export default function YearHubPanel({ year }: { year: number }) {
     <div className="grid gap-3 lg:grid-cols-2">
       {notes.length > 0 && (
         <section className="rounded-xl border border-primary/30 bg-primary/5 p-3.5 lg:col-span-2">
-          <h3 className="mb-2 flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground"><BookMarked className="h-3.5 w-3.5 text-primary" /> Study notes for Year {year}</h3>
-          <ul className="grid gap-2 sm:grid-cols-2">{notes.slice(0, 6).map((n) => <li key={n.slug}><Link to={`/notes/${n.slug}`} className="block rounded-lg border border-border bg-card p-3 hover:border-primary/50"><span className="text-[10px] font-bold uppercase tracking-wide text-primary">{n.unit}{n.group ? ` · ${n.group}` : ""}</span><span className="block text-sm font-bold text-foreground">{n.title}</span></Link></li>)}</ul>
+          <h3 className="mb-2 flex items-center gap-1.5 text-[11px] font-boldr text-muted-foreground"><BookMarked className="h-3.5 w-3.5 text-primary" /> Study notes for Year {year}</h3>
+          <ul className="grid gap-2 sm:grid-cols-2">{notes.slice(0, 6).map((n) => <li key={n.slug}><Link to={`/notes/${n.slug}`} className="block rounded-lg border border-border bg-card p-3 hover:border-primary/50"><span className="text-[10px] font-bold text-primary">{n.unit}{n.group ? ` · ${n.group}` : ""}</span><span className="block text-sm font-bold text-foreground">{n.title}</span></Link></li>)}</ul>
           {notes.length > 6 && <Link to="/notes" className="mt-2 inline-block text-xs font-bold text-primary hover:underline">All {notes.length} notes →</Link>}
         </section>
       )}
@@ -140,7 +140,7 @@ export function EmptyStateHub({ year }: { year?: number | null }) {
   const [mine] = useMyYear(year);
   return (
     <div className="mt-8 text-left">
-      <p className="mb-3 text-center text-xs font-bold uppercase tracking-widest text-muted-foreground">Try these for Year {mine}</p>
+      <p className="mb-3 text-center text-xs font-boldst text-muted-foreground">Try these for Year {mine}</p>
       <YearHubPanel year={mine} />
     </div>
   );

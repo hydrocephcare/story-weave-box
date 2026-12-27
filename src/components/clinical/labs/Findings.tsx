@@ -36,7 +36,7 @@ export function FindingsLab() {
       </div>
       <p className="text-xs font-bold text-muted-foreground">Finding {i + 1} of {items.length} · {right} right</p>
       <div className="rounded-2xl border-2 border-primary/30 bg-card p-5">
-        <p className="text-[10px] font-bold uppercase tracking-wider text-primary">You examine: {cur.label}</p>
+        <p className="text-[10px] font-boldr text-primary">You examine: {cur.label}</p>
         <p className="mt-2 font-serif text-lg font-bold leading-snug text-foreground sm:text-xl">“{cur.text}”</p>
         <p className="mt-2 text-xs text-muted-foreground">Is this normal or abnormal? Then say how you would report it.</p>
         <div className="mt-4 grid grid-cols-2 gap-2">

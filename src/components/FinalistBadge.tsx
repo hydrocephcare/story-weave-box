@@ -15,7 +15,7 @@ export default function FinalistBadge({ className = "h-6 w-6", label }: { classN
         <path d="M11 15.600v3.400c0 1.200 2.200 2.400 5 2.400s5-1.200 5-2.400v-3.400l-5 2.400z" fill="#f8d56b" opacity=".85" />
         <path d="M24.200 13.600v5" stroke="#f8d56b" strokeWidth="1.100" strokeLinecap="round" />
       </svg>
-      {label && <span className="text-[11px] font-extrabold uppercase tracking-wider text-amber-600 dark:text-amber-400">Finalist</span>}
+      {label && <span className="text-[11px] font-extraboldr text-amber-600 dark:text-amber-400">Finalist</span>}
     </span>
   );
 }

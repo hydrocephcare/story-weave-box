@@ -25,7 +25,7 @@ export default function TaughtThisWeek({ year, className = "" }: { year: number;
   if (!items.length) return null;
   return (
     <section aria-label="Taught this week" className={className}>
-      <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Year {year} · this week</p>
+      <p className="text-xs font-bold text-primary">Year {year} · this week</p>
       <h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">Taught this week</h2>
       <ul className="mt-4 space-y-3">
         {items.map((i) => {

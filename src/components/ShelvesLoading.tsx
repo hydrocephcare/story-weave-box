@@ -18,7 +18,7 @@ export default function ShelvesLoading() {
     <div className="min-h-[65vh] bg-background" role="status" aria-live="polite" aria-label="Loading the shelves">
       <section className="border-b border-border bg-gradient-to-br from-primary/8 via-background to-background">
         <div className="mx-auto max-w-6xl space-y-3 px-4 py-6 sm:px-5 sm:py-8">
-          <p className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.18em] text-primary"><BookOpen className="h-3.5 w-3.5" /> Reference books</p>
+          <p className="flex items-center gap-2 text-[10px] font-bold text-primary"><BookOpen className="h-3.5 w-3.5" /> Reference books</p>
           <div className="h-8 w-2/3 max-w-md animate-pulse rounded-lg bg-muted" />
           <div className="h-4 w-1/2 max-w-sm animate-pulse rounded bg-muted/70" />
           <div className="h-11 max-w-xl animate-pulse rounded-lg bg-muted/70" />

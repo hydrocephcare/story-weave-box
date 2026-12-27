@@ -156,7 +156,7 @@ function Runner({ c, mode, limit, circuit }: { c: CaseDef; mode: string; limit: 
       <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-5 sm:py-7">
           <Link to="/clinical" className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-bold text-foreground hover:border-primary/50"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> All cases</Link>
-          <p className="flex flex-wrap items-center gap-x-2 text-[11px] font-bold uppercase tracking-[0.14em] text-primary">Clinical simulator › {rot.emoji} {rot.label} <span className="rounded-full bg-primary/10 px-2 py-0.5">{MODE_INFO[mode].label}</span> {limit > 0 && stage !== "summary" && <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 ${expired ? "bg-rose-500/15 text-rose-700" : left < 30 ? "bg-amber-500/20 text-amber-700" : "bg-muted text-foreground"}`}><Clock className="h-3 w-3" /> {expired ? "Time up" : clock}</span>} {c.emergency && mode !== "cold" && <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/15 px-2 py-0.5 text-rose-700"><Siren className="h-3 w-3" /> Emergency</span>}</p>
+          <p className="flex flex-wrap items-center gap-x-2 text-[11px] font-bold text-primary">Clinical simulator › {rot.emoji} {rot.label} <span className="rounded-full bg-primary/10 px-2 py-0.5">{MODE_INFO[mode].label}</span> {limit > 0 && stage !== "summary" && <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 ${expired ? "bg-rose-500/15 text-rose-700" : left < 30 ? "bg-amber-500/20 text-amber-700" : "bg-muted text-foreground"}`}><Clock className="h-3 w-3" /> {expired ? "Time up" : clock}</span>} {c.emergency && mode !== "cold" && <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/15 px-2 py-0.5 text-rose-700"><Siren className="h-3 w-3" /> Emergency</span>}</p>
           <h1 className="mt-1 font-serif text-xl font-bold leading-tight text-foreground sm:text-3xl">{deep || stage === "summary" ? c.title : "Case " + c.id.split("-").pop()?.toUpperCase()}</h1>
           <div className="mt-3 flex items-center justify-between gap-3 text-xs font-bold text-foreground">
             <span>Step {si + 1} of {stages.length}<span className="font-semibold text-muted-foreground"> · {mode === "cold" && si < stages.length - 1 ? "Keep going" : STAGE_LABEL[stages[si]]}</span></span>
@@ -176,7 +176,7 @@ function Runner({ c, mode, limit, circuit }: { c: CaseDef; mode: string; limit: 
           {stage === "intro" && (
             <>
               <Card>
-                <p className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground"><Stethoscope className="h-4 w-4 text-primary" /> {c.setting}</p>
+                <p className="mb-2 flex items-center gap-2 text-[11px] font-boldr text-muted-foreground"><Stethoscope className="h-4 w-4 text-primary" /> {c.setting}</p>
                 <Greeting emergency={c.emergency && mode !== "cold"} />
                 <div className="flex items-start gap-3 sm:gap-4">
                   <PatientPortrait id={c.id} vignette={c.vignette} />
@@ -399,7 +399,7 @@ function Runner({ c, mode, limit, circuit }: { c: CaseDef; mode: string; limit: 
 function Group({ title, children, defaultOpen = false }: { title: string; children: React.ReactNode; defaultOpen?: boolean }) {
   return (
     <details open={defaultOpen} className="group rounded-xl border border-border bg-background">
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3 py-2.5 text-xs font-bold uppercase tracking-wider text-muted-foreground"><span>{title}</span><ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" /></summary>
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3 py-2.5 text-xs font-boldr text-muted-foreground"><span>{title}</span><ChevronDown className="h-4 w-4 transition-transform group-open:rotate-180" /></summary>
       <div className="space-y-1.5 px-2 pb-2">{children}</div>
     </details>
   );
@@ -519,15 +519,15 @@ function Summary({ c, tally, total, hints, mode, circuit }: { c: CaseDef; tally:
     <>
       {inRound && round && (
         <Card className="border-primary/40 bg-primary/5">
-          <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Ward round: {round.title}</p>
+          <p className="text-[11px] font-boldr text-primary">Ward round: {round.title}</p>
           <p className="mt-1 text-sm font-bold text-foreground">Patient {round.i + 1} of {round.ids.length} done: {Math.round(total * 100)}%</p>
           <button type="button" onClick={() => { const next = advanceRound(); navigate(next ?? "/clinical?tab=round"); }} className="mt-3 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground">{lastPatient ? "Finish the round and see my score" : `Next patient (${round.i + 2} of ${round.ids.length})`} <ArrowRight className="h-4 w-4" /></button>
         </Card>
       )}
       <Card className="border-primary/30">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div><p className="text-[11px] font-bold uppercase tracking-wider text-primary">Case complete</p><h2 className="font-serif text-2xl font-bold text-foreground">{c.title}</h2><p className="text-xs text-muted-foreground">{hints} hint{hints === 1 ? "" : "s"} used</p></div>
-          <div className="text-center"><p className="font-serif text-4xl font-bold text-primary">{Math.round(total * 100)}%</p><p className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">overall</p></div>
+          <div><p className="text-[11px] font-boldr text-primary">Case complete</p><h2 className="font-serif text-2xl font-bold text-foreground">{c.title}</h2><p className="text-xs text-muted-foreground">{hints} hint{hints === 1 ? "" : "s"} used</p></div>
+          <div className="text-center"><p className="font-serif text-4xl font-bold text-primary">{Math.round(total * 100)}%</p><p className="text-[10px] font-boldr text-muted-foreground">overall</p></div>
         </div>
         <ul className="mt-4 space-y-2">
           {rows.map((s) => { const [e, t] = tally[s.id] as [number, number]; const p = pct(e, t); return <li key={s.id}><div className="flex justify-between text-xs font-bold"><span>{s.label}</span><span className={p >= 75 ? "text-emerald-700" : p >= 50 ? "text-amber-700" : "text-rose-700"}>{p}%</span></div><div className="mt-1 h-1.5 overflow-hidden rounded-full bg-muted"><div className={`h-full rounded-full ${p >= 75 ? "bg-emerald-500" : p >= 50 ? "bg-amber-500" : "bg-rose-500"}`} style={{ width: `${p}%` }} /></div></li>; })}
@@ -538,7 +538,7 @@ function Summary({ c, tally, total, hints, mode, circuit }: { c: CaseDef; tally:
         <h3 className="font-serif text-lg font-bold text-foreground">Clinical connection map</h3>
         <ol className="mt-3 space-y-0">
           {([["Risk factors", c.chain.risk], ["Pathophysiology", c.chain.patho], ["Symptoms", c.chain.symptoms], ["Signs", c.chain.signs], ["Investigations", c.chain.ix], ["Diagnosis", c.chain.dx], ["Management", c.chain.mx], ["Complications", c.chain.comp]] as [string, string][]).map(([k, v], i, a) => (
-            <li key={k}><div className="rounded-xl border border-border bg-background p-3"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">{k}</p><p className="mt-0.5 text-xs leading-relaxed text-foreground">{v}</p></div>{i < a.length - 1 && <p className="py-0.5 text-center text-primary" aria-hidden="true">↓</p>}</li>
+            <li key={k}><div className="rounded-xl border border-border bg-background p-3"><p className="text-[10px] font-boldr text-primary">{k}</p><p className="mt-0.5 text-xs leading-relaxed text-foreground">{v}</p></div>{i < a.length - 1 && <p className="py-0.5 text-center text-primary" aria-hidden="true">↓</p>}</li>
           ))}
         </ol>
       </Card>

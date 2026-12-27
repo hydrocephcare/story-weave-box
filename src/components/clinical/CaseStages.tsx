@@ -56,14 +56,14 @@ export function ColdStage({ c, onScore, onNext, onVitals }: { c: CaseDef; onScor
   return (
     <>
       <div className="rounded-2xl border-2 border-primary/40 bg-primary/5 p-4 sm:p-5">
-        <p className="mb-1 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-primary"><Siren className="h-4 w-4" /> Cold patient · {c.setting}</p>
+        <p className="mb-1 flex items-center gap-2 text-[11px] font-boldr text-primary"><Siren className="h-4 w-4" /> Cold patient · {c.setting}</p>
         <p className="text-base font-semibold leading-relaxed text-foreground sm:text-lg">{COLD[c.id] ?? "You have been asked to review a patient. Proceed."}</p>
         <p className="mt-2 text-xs text-muted-foreground">No history, examination or results are given. Only what you ask for or would reasonably find will be revealed — and you will not be rescued if you forget something.</p>
       </div>
       <McqCard q={first} label="Step 1" onDone={(r, h) => { onScore("emergency", r.earned); setStep(1); onVitals(); void h; }} />
       {step >= 1 && (
         <>
-          <Card className="border-primary/30"><p className="text-[11px] font-bold uppercase tracking-wider text-primary">Bedside observations</p><p className="mt-1 text-sm leading-relaxed text-foreground">{c.ex.vit ?? "Observations recorded."}</p></Card>
+          <Card className="border-primary/30"><p className="text-[11px] font-boldr text-primary">Bedside observations</p><p className="mt-1 text-sm leading-relaxed text-foreground">{c.ex.vit ?? "Observations recorded."}</p></Card>
           <McqCard q={stable} label="Step 2" onDone={(r) => { onScore("emergency", r.earned); setStep(2); }} />
         </>
       )}
@@ -157,7 +157,7 @@ export function WhyStage({ c, onScore, onNext, nextLabel }: { c: CaseDef; onScor
       <Card><h2 className="font-serif text-lg font-bold text-foreground">The “why?” ladder</h2><p className="mt-0.5 text-xs text-muted-foreground">Answer in your own words, then compare. Keep asking why until you reach the physiology — that is what makes a diagnosis stick.</p></Card>
       {rungs.slice(0, shown + 1).map((r, i) => (
         <Card key={i} className={i < shown ? "border-primary/30" : ""}>
-          <p className="text-[10px] font-bold uppercase tracking-wider text-primary">Why? · step {i + 1} of {rungs.length}</p>
+          <p className="text-[10px] font-boldr text-primary">Why? · step {i + 1} of {rungs.length}</p>
           <p className="mt-1 text-sm font-bold leading-relaxed text-foreground">{r.q}</p>
           <textarea value={ans[i]} disabled={i < shown} onChange={(e) => setAns((a) => a.map((x, k) => (k === i ? e.target.value : x)))} rows={3} placeholder="Type your reasoning…" className="mt-2 w-full rounded-lg border border-border bg-background p-3 text-sm outline-none focus:ring-2 focus:ring-primary/30 disabled:opacity-70" />
           {i >= shown ? <div className="mt-2"><Btn onClick={() => check(i)} disabled={wordCount(ans[i]) < 3}>Compare with the model</Btn></div> : (

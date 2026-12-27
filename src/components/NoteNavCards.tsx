@@ -67,7 +67,7 @@ export function NoteNav({ prev, next }: { prev: NavTarget | null; next: NavTarge
     <Link to={t.to} className={`group flex items-center gap-3 py-4 ${dir === "next" ? "flex-row-reverse text-right" : ""}`}>
       {dir === "prev" ? <ArrowLeft className="h-5 w-5 shrink-0 text-primary" aria-hidden /> : <ArrowRight className="h-5 w-5 shrink-0 text-primary" aria-hidden />}
       <span className="min-w-0 flex-1">
-        <span className="block text-[11px] font-bold uppercase tracking-[0.16em] text-primary">{dir === "prev" ? "Previous" : "Next"}</span>
+        <span className="block text-[11px] font-bold text-primary">{dir === "prev" ? "Previous" : "Next"}</span>
         <span className="mt-0.5 line-clamp-2 block font-serif text-[17px] font-bold leading-snug group-hover:text-primary">{t.title}</span>
         {t.sub && <span className="mt-0.5 block truncate text-xs text-muted-foreground">{t.sub}</span>}
       </span>

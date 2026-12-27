@@ -78,7 +78,7 @@ export function CounselRunner() {
   return (
     <div className="space-y-4">
       <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-4 sm:p-5">
-        <div className="flex items-start justify-between gap-3"><p className="text-[10px] font-bold uppercase tracking-wider text-primary">Counselling station · {ROTATIONS.find((r) => r.id === c.rotation)?.short}</p>{limit > 0 && !res && <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-bold ${left <= 0 ? "bg-rose-500/15 text-rose-700" : left < 30 ? "bg-amber-500/20 text-amber-700" : "bg-muted"}`}><Clock className="h-3 w-3" /> {left <= 0 ? "Time up" : clock}</span>}</div>
+        <div className="flex items-start justify-between gap-3"><p className="text-[10px] font-boldr text-primary">Counselling station · {ROTATIONS.find((r) => r.id === c.rotation)?.short}</p>{limit > 0 && !res && <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-bold ${left <= 0 ? "bg-rose-500/15 text-rose-700" : left < 30 ? "bg-amber-500/20 text-amber-700" : "bg-muted"}`}><Clock className="h-3 w-3" /> {left <= 0 ? "Time up" : clock}</span>}</div>
         <p className="mt-1 font-serif text-lg font-bold text-foreground">{c.title}</p>
         <p className="mt-1 text-sm leading-relaxed text-foreground">{c.task}</p>
       </div>
@@ -104,7 +104,7 @@ export function CounselRunner() {
 export function CounselList() {
   return (
     <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-      {COUNSEL.map((c) => <li key={c.id}><Link to={`/clinical/counsel/${c.id}`} className="block h-full min-w-0 rounded-2xl border border-border bg-card p-4 hover:border-primary/50"><span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">{ROTATIONS.find((r) => r.id === c.rotation)?.emoji} {ROTATIONS.find((r) => r.id === c.rotation)?.short}</span><span className="mt-1 block font-serif text-base font-bold leading-snug text-foreground">{c.title}</span><span className="mt-1 line-clamp-2 block text-xs text-muted-foreground">{c.task}</span></Link></li>)}
+      {COUNSEL.map((c) => <li key={c.id}><Link to={`/clinical/counsel/${c.id}`} className="block h-full min-w-0 rounded-2xl border border-border bg-card p-4 hover:border-primary/50"><span className="text-[10px] font-boldr text-muted-foreground">{ROTATIONS.find((r) => r.id === c.rotation)?.emoji} {ROTATIONS.find((r) => r.id === c.rotation)?.short}</span><span className="mt-1 block font-serif text-base font-bold leading-snug text-foreground">{c.title}</span><span className="mt-1 line-clamp-2 block text-xs text-muted-foreground">{c.task}</span></Link></li>)}
     </ul>
   );
 }

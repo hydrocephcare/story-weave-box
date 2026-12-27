@@ -29,7 +29,7 @@ function PaperCard({ p }: { p: PaperNote }) {
   return (
     <li>
       <Link to={`/notes/${p.slug}`} className="block rounded-xl border border-border bg-card p-3.5 transition-colors hover:border-primary/50">
-        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-boldr text-muted-foreground">
           <span className="text-primary">{p.paper.satLabel}</span><span>·</span><span>{p.paper.code}</span><span>·</span><span>{p.paper.kind}</span>
           {!p.paper.complete && <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] text-amber-700 dark:text-amber-300">Pages missing</span>}
         </p>
@@ -53,7 +53,7 @@ function ScanLibrary({ year }: { year: number }) {
   if (!scans.length) return null;
   return (
     <section className="mt-5 rounded-xl border border-border bg-card p-4">
-      <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground"><ScanLine className="h-4 w-4 text-primary" /> Scanned papers (PDF)</p>
+      <p className="flex items-center gap-2 text-[11px] font-boldr text-muted-foreground"><ScanLine className="h-4 w-4 text-primary" /> Scanned papers (PDF)</p>
       <p className="mt-1 text-xs text-muted-foreground">The original scanned pages each paper was typed up from. Read them here, or download.</p>
       <ul className="mt-2 grid gap-1.5">
         {scans.map((s, i) => (
@@ -128,7 +128,7 @@ export default function PastPapers() {
       {fullPapers.length > 0 && (
         <section className="mt-6 rounded-2xl border border-primary/20 bg-primary/[0.03] p-4 sm:p-5">
           <div className="flex flex-wrap items-end justify-between gap-2">
-            <div><p className="text-[11px] font-bold uppercase tracking-widest text-primary">Complete examination papers</p><h2 className="mt-1 font-serif text-xl font-bold text-foreground">Full papers with all question types</h2><p className="mt-1 text-xs text-muted-foreground">MCQs, essays, SAQs and LAQs in one paper.</p></div>
+            <div><p className="text-[11px] font-boldst text-primary">Complete examination papers</p><h2 className="mt-1 font-serif text-xl font-bold text-foreground">Full papers with all question types</h2><p className="mt-1 text-xs text-muted-foreground">MCQs, essays, SAQs and LAQs in one paper.</p></div>
             <span className="text-xs font-semibold text-muted-foreground">{visibleFullPapers.length} matching · {fullPapers.length} published</span>
           </div>
           <div className="mt-4 grid gap-2 sm:grid-cols-[1fr_180px_220px]">
@@ -143,7 +143,7 @@ export default function PastPapers() {
           {visibleFullPapers.length ? <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {visibleFullPapers.map((p) => (
               <li key={p.id}><Link to={`/papers/${p.slug}`} className="block h-full rounded-xl border border-border bg-card p-4 transition-colors hover:border-primary/50">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{[p.academic_year ? `Year ${p.academic_year}` : null, p.category, p.exam_type, p.exam_year, p.university].filter(Boolean).join(" · ")}</p>
+                <p className="text-[11px] font-boldr text-primary">{[p.academic_year ? `Year ${p.academic_year}` : null, p.category, p.exam_type, p.exam_year, p.university].filter(Boolean).join(" · ")}</p>
                 <h3 className="mt-1 text-[15px] font-bold leading-snug text-foreground">{p.title}</h3>
                 <p className="mt-2 text-xs text-muted-foreground">{p.mcqs?.length || 0} MCQs · {p.essay_questions?.length || 0} essays · {p.short_answer_questions?.length || 0} SAQs · {p.long_answer_questions?.length || 0} LAQs</p>
               </Link></li>
@@ -176,16 +176,16 @@ export default function PastPapers() {
       {view === "papers" ? (
         <>
           <div className="mt-5 space-y-3 rounded-xl border border-border bg-card p-4">
-            <div className="flex flex-wrap items-center gap-2"><span className="w-20 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Trimester</span>
+            <div className="flex flex-wrap items-center gap-2"><span className="w-20 text-[11px] font-boldr text-muted-foreground">Trimester</span>
               <button className={chip(!trim)} onClick={() => set({ trim: "all" })}>All</button>
               {[1, 2, 3].map((t) => <button key={t} className={chip(trim === t)} onClick={() => set({ trim: String(t) })}>{t}{t === now ? " (now)" : ""}</button>)}
             </div>
-            <div className="flex flex-wrap items-center gap-2"><span className="w-20 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Month</span>
+            <div className="flex flex-wrap items-center gap-2"><span className="w-20 text-[11px] font-boldr text-muted-foreground">Month</span>
               <button className={chip(!month)} onClick={() => set({ month: null })}>Any</button>
               {months.map((m) => <button key={m} className={chip(month === m)} onClick={() => set({ month: String(m) })}>{MONTHS[m - 1].slice(0, 3)}</button>)}
             </div>
             {units.length > 1 && (
-              <div className="flex flex-wrap items-center gap-2"><span className="w-20 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Unit</span>
+              <div className="flex flex-wrap items-center gap-2"><span className="w-20 text-[11px] font-boldr text-muted-foreground">Unit</span>
                 <button className={chip(!unit)} onClick={() => set({ unit: null })}>All</button>
                 {units.map((u) => <button key={u} className={chip(unit === u)} onClick={() => set({ unit: u })}>{outlineName(u)}</button>)}
               </div>
@@ -198,10 +198,10 @@ export default function PastPapers() {
             if (!inT.length) return null;
             return (
               <section key={t} className="mt-8">
-                <h2 className="font-serif text-xl font-bold text-foreground">{TRIMESTER_LABEL[t]}{t === now && <span className="ml-2 rounded-full bg-primary/15 px-2 py-0.5 align-middle font-sans text-[10px] font-bold uppercase tracking-wider text-primary">Now</span>}</h2>
+                <h2 className="font-serif text-xl font-bold text-foreground">{TRIMESTER_LABEL[t]}{t === now && <span className="ml-2 rounded-full bg-primary/15 px-2 py-0.5 align-middle font-sans text-[10px] font-boldr text-primary">Now</span>}</h2>
                 {[...new Set(inT.map((p) => p.paper.outline))].map((o) => (
                   <div key={o} className="mt-3">
-                    <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">{outlineName(o)}</p>
+                    <p className="text-[11px] font-bold text-primary">{outlineName(o)}</p>
                     <ul className="mt-1.5 grid gap-2 sm:grid-cols-2">{inT.filter((p) => p.paper.outline === o).map((p) => <PaperCard key={p.slug} p={p} />)}</ul>
                   </div>
                 ))}
@@ -264,11 +264,11 @@ function BlogPaperCards({ year }: { year: number }) {
       <div className="mt-4 space-y-6">
         {groups.map(([unit, list]) => (
           <div key={unit}>
-            <div className="mb-2 flex items-center gap-3"><h3 className="text-sm font-bold uppercase tracking-wider text-primary">{unit}</h3><div className="h-px flex-1 bg-border" /></div>
+            <div className="mb-2 flex items-center gap-3"><h3 className="text-sm font-boldr text-primary">{unit}</h3><div className="h-px flex-1 bg-border" /></div>
             <div className="grid gap-2.5 sm:grid-cols-2">
               {list.map((p) => (
                 <Link key={p.id} to={p.href} className="group flex items-start gap-3 rounded-xl border border-border bg-card p-3.5 transition-colors hover:border-primary/50">
-                  <span className={`mt-0.5 shrink-0 rounded-md px-2 py-1 text-[10px] font-bold uppercase tracking-wide ${p.source === "mcq" ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : p.content_type === "CAT" ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : "bg-primary/10 text-primary"}`}>{p.source === "mcq" ? "Past paper" : p.content_type === "CAT" ? "CAT" : "Exam"}</span>
+                  <span className={`mt-0.5 shrink-0 rounded-md px-2 py-1 text-[10px] font-bold ${p.source === "mcq" ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : p.content_type === "CAT" ? "bg-amber-500/15 text-amber-700 dark:text-amber-400" : "bg-primary/10 text-primary"}`}>{p.source === "mcq" ? "Past paper" : p.content_type === "CAT" ? "CAT" : "Exam"}</span>
                   <span className="min-w-0 flex-1"><span className="block text-sm font-semibold leading-snug text-foreground group-hover:text-primary">{p.title}</span><span className="mt-0.5 block text-xs text-muted-foreground">{[p.exam_year, p.question_count ? `${p.question_count} MCQs` : ""].filter(Boolean).join(" · ")}</span></span>
                 </Link>
               ))}
@@ -293,7 +293,7 @@ function BlogPapers({ year }: { year: number }) {
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
           {[1, 2, 3].map((sem) => (
             <div key={sem} className={tile}>
-              <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Semester {sem}</p>
+              <p className="text-[11px] font-boldr text-primary">Semester {sem}</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 <Link to={`/blog?year=${y}&sem=${sem}&resource=exam`} className="rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground hover:bg-primary/90">Past papers</Link>
                 <Link to={`/blog?year=${y}&sem=${sem}&resource=cat`} className="rounded-full border border-primary/40 bg-primary/5 px-3 py-1 text-xs font-bold text-primary hover:bg-primary/10">CATs</Link>

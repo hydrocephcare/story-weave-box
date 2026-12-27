@@ -38,7 +38,7 @@ export default function MaintenanceGate({ children }: { children: ReactNode }) {
         <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border border-border bg-card shadow-sm">
           <Wrench className="h-7 w-7 text-primary" />
         </div>
-        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">OmpathStudy</p>
+        <p className="mb-2 text-xs font-semibold text-muted-foreground">OmpathStudy</p>
         <h1 className="font-serif text-3xl font-bold tracking-tight">We’ll be back shortly</h1>
         <p className="mt-4 text-sm leading-6 text-muted-foreground">
           OmpathStudy is temporarily undergoing maintenance. Access is currently restricted while we complete important platform updates.

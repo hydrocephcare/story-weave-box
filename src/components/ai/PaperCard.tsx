@@ -43,7 +43,7 @@ export default function PaperCard({ topic, year, latest, onOpen }: { topic: stri
       </button>
       {others.length > 0 && (
         <div>
-          <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wide text-muted-foreground">Similar papers</p>
+          <p className="mb-1.5 text-[11px] font-bold text-muted-foreground">Similar papers</p>
           <div className="grid gap-1.5">{others.map((o) => <button key={o.slug} type="button" onClick={() => onOpen(paperHit(o))} className="rounded-xl border border-border bg-card px-3 py-2 text-left text-sm hover:border-primary/50"><span className="block font-semibold leading-snug">{o.title}</span><span className="block text-xs text-muted-foreground">Year {o.year} · {o.paper.satLabel}</span></button>)}</div>
         </div>
       )}

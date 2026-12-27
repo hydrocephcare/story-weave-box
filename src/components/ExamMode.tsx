@@ -513,13 +513,13 @@ export default function ExamMode({
                 <span className="absolute inset-0 flex flex-col items-center justify-center"><span className="text-4xl font-bold tabular-nums">{pct}%</span><span className="text-xs font-semibold text-muted-foreground">{correctCount} / {total}</span></span>
               </div>
               <div className="w-full min-w-0 flex-1">
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Your result</p>
+                <p className="text-xs font-bold text-primary">Your result</p>
                 <h2 className="mt-1 font-serif text-3xl font-bold">{verdict}</h2>
                 <p className="mt-1 text-sm text-muted-foreground">{shortTitle(title, unitName ? `Weekly Exam: ${unitName}` : "")}</p>
                 {studentInfo && <p className="mt-1 text-xs text-muted-foreground">{studentInfo.name} · {studentInfo.university}</p>}
                 <div className="mt-4 grid grid-cols-4 gap-2 text-center">
                   {([[correctCount, "Correct", "text-emerald-600 dark:text-emerald-300"], [wrongIdx.length, "Wrong", "text-rose-600 dark:text-rose-300"], [skippedIdx.length, "Skipped", "text-amber-600 dark:text-amber-300"], [formatTime(elapsed), "Time", "text-foreground"]] as const).map(([n, l, c]) => (
-                    <div key={l} className="rounded-xl bg-muted/60 px-2 py-2"><p className={`text-lg font-bold tabular-nums ${c}`}>{n}</p><p className="text-[10px] font-semibold uppercase tracking-wide text-muted-foreground">{l}</p></div>
+                    <div key={l} className="rounded-xl bg-muted/60 px-2 py-2"><p className={`text-lg font-bold tabular-nums ${c}`}>{n}</p><p className="text-[10px] font-semibold text-muted-foreground">{l}</p></div>
                   ))}
                 </div>
               </div>
@@ -558,8 +558,8 @@ export default function ExamMode({
                     <p className="pt-0.5 text-[15px] font-semibold leading-relaxed break-words">{q.question}</p>
                   </div>
                   {q.image_url && <img src={q.image_url} alt="Medical spot examination image" loading="lazy" className="ml-11 mt-3 max-h-[420px] w-auto max-w-[min(100%,720px)] rounded-xl border border-border object-contain" />}
-                  {q.discipline && <p className="ml-11 mt-2 text-xs font-semibold uppercase tracking-wide text-primary">{q.discipline}</p>}
-                  {selected === undefined && <p className="ml-11 mt-2 text-xs font-bold uppercase tracking-wide text-amber-600 dark:text-amber-300">Skipped</p>}
+                  {q.discipline && <p className="ml-11 mt-2 text-xs font-semibold text-primary">{q.discipline}</p>}
+                  {selected === undefined && <p className="ml-11 mt-2 text-xs font-bold text-amber-600 dark:text-amber-300">Skipped</p>}
                   <div className="ml-0 mt-3 space-y-1.5 sm:ml-11">
                     {q.options.map((opt, oi) => {
                       const right = oi === q.correct_answer, mine = selected === oi;
@@ -567,7 +567,7 @@ export default function ExamMode({
                         <div key={oi} className={`flex items-start gap-2.5 rounded-xl border px-3 py-2.5 text-sm ${right ? "border-emerald-500 bg-emerald-500/10" : mine ? "border-rose-500 bg-rose-500/10" : "border-border bg-card/60"}`}>
                           <span className={`mt-px flex h-5 w-5 shrink-0 items-center justify-center rounded-full border text-[10px] font-bold ${right ? "border-emerald-500 bg-emerald-500 text-white" : mine ? "border-rose-500 bg-rose-500 text-white" : "border-border text-muted-foreground"}`}>{right ? <Check className="h-3 w-3" /> : mine ? <X className="h-3 w-3" /> : String.fromCharCode(65 + oi)}</span>
                           <span className="flex-1 break-words leading-snug">{opt}</span>
-                          {mine && <span className="shrink-0 text-[10px] font-bold uppercase tracking-wide text-muted-foreground">Your answer</span>}
+                          {mine && <span className="shrink-0 text-[10px] font-bold text-muted-foreground">Your answer</span>}
                         </div>
                       );
                     })}
@@ -631,7 +631,7 @@ export default function ExamMode({
         <main className="min-w-0 flex-1 overflow-y-auto py-6 pb-32">
           <div className="mx-auto max-w-3xl">
             <div className="flex items-center justify-between">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Question {cur + 1} of {total}</p>
+              <p className="text-xs font-bold text-primary">Question {cur + 1} of {total}</p>
               <button type="button" onClick={() => toggleFlag(cur)} aria-pressed={flags.has(cur)} className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-bold transition-colors ${flags.has(cur) ? "border-amber-500 bg-amber-500/15 text-amber-700 dark:text-amber-300" : "border-border text-muted-foreground hover:text-foreground"}`}><Flag className={`h-3.5 w-3.5 ${flags.has(cur) ? "fill-amber-500" : ""}`} aria-hidden /> {flags.has(cur) ? "Flagged" : "Flag for review"}</button>
             </div>
 
@@ -658,7 +658,7 @@ export default function ExamMode({
               <>
                 <h1 className="mt-4 font-serif text-xl font-bold leading-snug sm:text-2xl">{q.question}</h1>
                 {q.image_url && <img src={q.image_url} alt="Medical spot examination image" loading="lazy" className="mt-4 max-h-[460px] w-full rounded-xl border border-border bg-muted/20 object-contain" />}
-                {q.discipline && <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-primary">{q.discipline}</p>}
+                {q.discipline && <p className="mt-2 text-xs font-semibold text-primary">{q.discipline}</p>}
                 <div className="mt-6 space-y-3" role="radiogroup" aria-label="Answer options">
                   {q.options.map((opt, oi) => {
                     const on = selected === oi;
@@ -678,7 +678,7 @@ export default function ExamMode({
 
         <aside className="hidden w-[260px] shrink-0 overflow-y-auto py-6 lg:block">
           <div className="rounded-2xl border border-border bg-card p-4">
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-muted-foreground">Questions</p>
+            <p className="mb-3 text-xs font-bold text-muted-foreground">Questions</p>
             {palette}
             <div className="mt-4 space-y-1.5 text-[11px] text-muted-foreground">
               <p className="flex items-center gap-2"><span className="h-3 w-3 rounded border border-primary/40 bg-primary/15" /> Answered ({answered})</p>

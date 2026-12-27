@@ -341,7 +341,7 @@ export default function StoryRead() {
         {isOwner && <StoryComposer open={editing} editing={story} onClose={() => setEditing(false)} onPublished={() => setReloadKey((k) => k + 1)} />}
         <header className="mb-8">
           {story.category && story.category !== "Uncategorized" && (
-            <span className="mb-4 inline-block rounded-full bg-primary/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-widest text-primary">
+            <span className="mb-4 inline-block rounded-full bg-primary/10 px-3.5 py-1 text-[11px] font-boldst text-primary">
               {story.category}
             </span>
           )}

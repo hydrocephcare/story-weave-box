@@ -24,7 +24,7 @@ export default function StoryMore({ id, category }: { id: string; category?: str
   if (!rows.length) return null;
   return (
     <section className="not-prose mt-12" aria-label="Keep reading">
-      <p className="text-[11px] font-extrabold uppercase tracking-[0.2em] text-primary">Keep reading</p>
+      <p className="text-[11px] font-extrabold text-primary">Keep reading</p>
       <div className="mt-3 grid gap-3 sm:grid-cols-3">
         {rows.map((r) => (
           <Link key={r.id} to={buildStoryPath(r)} className="group overflow-hidden rounded-2xl border border-border bg-card transition-all hover:border-primary/40 hover:shadow-md">

@@ -82,7 +82,7 @@ export function DentalUnit() {
     <main className="mx-auto max-w-3xl px-5 pb-24 pt-8 sm:px-6 sm:pt-12">
       <Helmet><title>{`${first.unitTitle} past papers with answers | Ompath Study`}</title><meta name="description" content={desc.slice(0, 300)} /><link rel="canonical" href={url} /><meta property="og:title" content={`${first.unitTitle} past papers`} /><meta property="og:description" content={desc.slice(0, 200)} /><meta property="og:url" content={url} /><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>
       <nav className="flex flex-wrap items-center gap-1 text-xs text-muted-foreground" aria-label="Breadcrumb"><Link to={`/${sec.slug}`} className="hover:text-foreground">{sec.name}</Link><ChevronRight className="h-3 w-3" /><Link to={`/${sec.slug}/category/${first.categorySlug}`} className="hover:text-foreground">{cat?.name ?? first.group}</Link><ChevronRight className="h-3 w-3" /><span className="text-foreground">{first.unitTitle}</span></nav>
-      <p className="mt-5 text-xs font-bold uppercase tracking-[0.2em] text-primary">{first.unitCode}</p>
+      <p className="mt-5 text-xs font-bold text-primary">{first.unitCode}</p>
       <h1 className="mt-1 font-serif text-3xl font-bold sm:text-4xl">{first.unitTitle}</h1>
       <p className="mt-2 text-[15px] text-muted-foreground">{rows.length} past paper{rows.length === 1 ? "" : "s"}{years.length ? ` · ${years[0]}${years.length > 1 ? ` to ${years[years.length - 1]}` : ""}` : ""} · {programmes.join(" · ")}</p>
 
