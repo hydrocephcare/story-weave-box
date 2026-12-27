@@ -9,7 +9,7 @@ type Mcq = { n: number | null; q: string; options: string[]; correct: number; ex
 type Written = { n: number | null; q: string; marks: number | null; explanation: string; repaired?: boolean };
 type Paper = {
   slug: string; title: string; unit: string; year: number | null; university: string | null; assessment: string; exam_year: string; kind: string; question_count: number;
-  content: string; page_count?: number; mcq_path?: string | null; tidy?: { mcqs: Mcq[]; written: Written[]; repaired: number; essayPath?: string | null } | null;
+  content: string; page_count?: number; pages?: { n: number; src: string }[]; created_at?: string; mcq_path?: string | null; tidy?: { mcqs: Mcq[]; written: Written[]; repaired: number; essayPath?: string | null } | null;
 };
 
 export default function ContributedPaper() {
@@ -48,14 +48,14 @@ export default function ContributedPaper() {
   }, [state, paper]);
 
   useEffect(() => {
-    if (state !== "ok" || !paper || paper.tidy) return;
+    if (state !== "ok" || !paper || (paper.tidy && !arriving(paper))) return;
     const timer = window.setInterval(async () => {
       const fresh = await load().catch(() => "error" as const);
-      if (typeof fresh !== "string" && fresh.paper.tidy) setPaper(fresh.paper);
+      if (typeof fresh !== "string" && (fresh.paper.tidy || (fresh.paper.pages?.length ?? 0) !== (paper.pages?.length ?? 0))) setPaper(fresh.paper);
     }, 8000);
     return () => window.clearInterval(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [state, paper?.tidy]);
+  }, [state, paper?.tidy, paper?.pages?.length]);
 
   const tidy = async () => {
     setTidying(true); setTidyError("");
@@ -99,6 +99,7 @@ export default function ContributedPaper() {
       />
       <div className="mx-auto grid max-w-6xl gap-x-12 gap-y-10 px-5 py-6 sm:py-8 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <article className="min-w-0">
+          <PaperPages paper={paper} />
           {!t && (
             <section aria-live="polite" className="mb-8">
               <h2 className="font-serif text-2xl font-bold">The practice version is being prepared</h2>
@@ -112,7 +113,7 @@ export default function ContributedPaper() {
           {!!t?.mcqs.length && <QuestionList title="Questions in this paper" items={t.mcqs.map((m) => m.q)} to={paper.mcq_path} />}
           {!!t?.written.length && <QuestionList title="Written questions" items={t.written.map((w) => w.q)} to={t.essayPath} />}
           {t && <p className="text-sm text-muted-foreground">Tidied automatically from a student's upload. {t.repaired ? `${t.repaired} question${t.repaired === 1 ? "" : "s"} could not be read fully and ${t.repaired === 1 ? "was" : "were"} rewritten on the same topic. ` : ""}Answers are suggestions, so check them against your notes.</p>}
-          {!t && paper.content && <details className="border-y border-border py-3.5">
+          {(!t || !paper.pages?.length) && paper.content && <details className="border-y border-border py-3.5">
             <summary className="cursor-pointer font-semibold">Text as read from the file</summary>
             <div className="mt-3 max-h-96 overflow-auto whitespace-pre-wrap text-sm leading-6 text-muted-foreground">{paper.content}</div>
           </details>}
@@ -128,6 +129,34 @@ export default function ContributedPaper() {
         </aside>
       </div>
     </main>
+  );
+}
+
+/** Pages of a paper added in the last few minutes may still be on their way. */
+const arriving = (p: Paper) => !!p.created_at && Date.now() - Date.parse(p.created_at) < 10 * 60_000 && (p.pages?.length ?? 0) < Math.min(60, p.page_count || 1);
+
+/** The paper as it was uploaded, page by page. A tap opens a page full screen (ImageLightbox). */
+function PaperPages({ paper }: { paper: Paper }) {
+  const [all, setAll] = useState(false);
+  const pages = paper.pages ?? [];
+  const total = Math.max(paper.page_count || 0, pages.length);
+  if (!pages.length) return arriving(paper) ? <p className="mb-8 flex items-center gap-2 text-muted-foreground" aria-live="polite"><Loader2 className="h-4 w-4 animate-spin" aria-hidden /> The pages of this paper are being saved.</p>
+    : <p className="mb-8 text-muted-foreground">Pictures of this paper's pages were not kept. If you have the file, <Link to="/contribute" className="font-semibold text-primary underline-offset-4 hover:underline">add it again</Link> and its pages will show here.</p>;
+  const shown = all ? pages : pages.slice(0, 3);
+  return (
+    <section className="mb-10">
+      <h2 className="font-serif text-2xl font-bold">The paper <span className="font-normal text-muted-foreground">{total === 1 ? "1 page" : pages.length < total ? `${pages.length} of ${total} pages` : `${total} pages`}</span></h2>
+      <p className="mb-4 mt-1 text-sm text-muted-foreground">As it was uploaded. Tap a page to enlarge it.</p>
+      <div className="space-y-5">
+        {shown.map(({ n, src }, i) => (
+          <figure key={n} className="m-0">
+            <img src={src} alt={`Page ${n} of ${tidyTitle(paper.title)}`} loading={i ? "lazy" : "eager"} decoding="async" onLoad={(e) => { e.currentTarget.style.aspectRatio = "auto"; }} style={{ aspectRatio: "1 / 1.45" }} className="w-full cursor-zoom-in rounded-lg border border-border bg-white" />
+            <figcaption className="mt-1.5 text-center text-sm text-muted-foreground">Page {n}{total > 1 ? ` of ${total}` : ""}</figcaption>
+          </figure>
+        ))}
+      </div>
+      {pages.length > 3 && <button type="button" onClick={() => setAll(!all)} className="mt-5 w-full rounded-xl border border-border px-5 py-3 font-bold hover:border-primary/60">{all ? "Show fewer pages" : `Show all ${pages.length} pages`}</button>}
+    </section>
   );
 }
 

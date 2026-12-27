@@ -1,5 +1,6 @@
 import { cleanMcqs } from "../../api/_lib/paperQuality.js";
 import { neon } from "@neondatabase/serverless";
+import { createRemoteJWKSet, jwtVerify } from "jose";
 import { tidyPaper } from "../../api/_lib/paperTidy.js";
 import { guessUnit, assessContribution, sketchOf, similarity, textHash, slugify } from "../../api/_lib/paperIngest.js";
 import { estimateFigures } from "../../api/_lib/paperFigures.js";
@@ -39,8 +40,9 @@ async function ensureTable(sql) {
       submitter_hash text,
       created_at timestamptz NOT NULL DEFAULT now()
     )`;
-    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS tidy_tries integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text`;
+    await sql`ALTER TABLE public.contributed_papers ADD COLUMN IF NOT EXISTS tidy_tries integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS page_token text, ADD COLUMN IF NOT EXISTS tidy_started_at timestamptz, ADD COLUMN IF NOT EXISTS unlock_used boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS page_count integer NOT NULL DEFAULT 0, ADD COLUMN IF NOT EXISTS tidy jsonb, ADD COLUMN IF NOT EXISTS mcq_set_id uuid, ADD COLUMN IF NOT EXISTS mcq_path text, ADD COLUMN IF NOT EXISTS restore_token text, ADD COLUMN IF NOT EXISTS user_id uuid`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_pages (slug text NOT NULL, n integer NOT NULL, image_b64 text NOT NULL, PRIMARY KEY (slug, n))`;
+    await sql`ALTER TABLE public.contributed_pages ADD COLUMN IF NOT EXISTS url text`;
     await sql`CREATE TABLE IF NOT EXISTS public.contributed_unlocks (ip_hash text NOT NULL, code text NOT NULL, created_at timestamptz NOT NULL DEFAULT now())`;
     await sql`CREATE INDEX IF NOT EXISTS contributed_papers_listing ON public.contributed_papers (status, year, unit)`;
   })().catch((error) => { ready = null; throw error; });
@@ -61,8 +63,9 @@ export async function onRequest({ request }) {
 
   if (request.method === "GET" && url.searchParams.get("page")) {
     try {
-      const rows = await sql`SELECT image_b64 FROM public.contributed_pages WHERE slug = ${url.searchParams.get("page")} AND n = ${Number(url.searchParams.get("n")) || 1} LIMIT 1`;
+      const rows = await sql`SELECT image_b64,url FROM public.contributed_pages WHERE slug = ${url.searchParams.get("page")} AND n = ${Number(url.searchParams.get("n")) || 1} LIMIT 1`;
       if (!rows[0]) return new Response("Not found", { status: 404 });
+      if (rows[0].url) return new Response(null, { status: 302, headers: { Location: rows[0].url, "Cache-Control": "public, max-age=86400" } });
       const bytes = Uint8Array.from(atob(rows[0].image_b64), (c) => c.charCodeAt(0));
       return new Response(bytes, { headers: { "Content-Type": "image/webp", "Cache-Control": "public, max-age=31536000, immutable" } });
     } catch { return new Response("Unavailable", { status: 503 }); }
@@ -91,7 +94,8 @@ export async function onRequest({ request }) {
       if (slug) {
         const rows = await sql`SELECT slug,title,unit,year,university,assessment,exam_year,kind,question_count,created_at,content,tidy,mcq_path,page_count FROM public.contributed_papers WHERE slug = ${slug} AND status = 'published' LIMIT 1`;
         if (!rows[0]) return json({ error: "Paper not found." }, 404);
-        return json({ paper: rows[0] }, 200, { "Cache-Control": "public, max-age=60, s-maxage=300" });
+        const pages = (await sql`SELECT n,url FROM public.contributed_pages WHERE slug = ${slug} ORDER BY n`).map((x) => ({ n: Number(x.n), src: x.url || `/api/contribute?page=${encodeURIComponent(slug)}&n=${x.n}` }));
+        return json({ paper: { ...rows[0], pages } }, 200, { "Cache-Control": "public, max-age=30" });
       }
       const year = Number(url.searchParams.get("year")) || null;
       const rows = year
@@ -110,13 +114,13 @@ export async function onRequest({ request }) {
   } catch { return json({ error: "Please send the paper text as JSON." }, 400); }
 
   if (body?.action === "tidy") return tidyAction(sql, body, request);
-  if (body?.action === "page") return pageAction(sql, body);
-  // safe for anyone to call: it only removes pictures no question needs
-  if (body?.action === "sweep") { await sweepPages(sql, 60); return json({ ok: true }); }
+  if (body?.action === "page") return pageAction(sql, body, request);
   if (body?.action === "refile") return refileAction(sql, body);
   if (body?.action === "unlock") return unlockAction(sql, body, request);
   if (body?.action === "retidy") return tidyAction(sql, body, request, true);
 
+  const user = await signedIn(request);
+  if (!user && body?.dryRun !== true) return json({ status: "sign-in", error: SIGN_IN }, 401);
   const decision = assessContribution({ text: body?.text, fileName: String(body?.fileName || "").slice(0, 160) });
   if (!decision.ok) return json({ status: "declined", error: decision.reason }, 422);
   const chosen = String(body?.university || "").trim().slice(0, 80);
@@ -130,10 +134,10 @@ export async function onRequest({ request }) {
     const hash = textHash(decision.content);
     const sketch = sketchOf(decision.content);
     const same = await sql`SELECT slug,title FROM public.contributed_papers WHERE text_hash = ${hash} LIMIT 1`;
-    if (same[0]) return json({ status: "duplicate", error: "This paper is already on the site.", existing: { slug: same[0].slug, title: same[0].title } }, 409);
+    if (same[0]) return json({ status: "duplicate", error: "This paper is already on the site.", existing: { slug: same[0].slug, title: same[0].title }, restoreToken: await restoreToken(sql, same[0].slug) }, 409);
     const others = await sql`SELECT slug,title,sketch FROM public.contributed_papers ORDER BY created_at DESC LIMIT 3000`;
     const near = others.find((row) => similarity(sketch, Array.isArray(row.sketch) ? row.sketch : []) >= 0.55);
-    if (near) return json({ status: "duplicate", error: "A paper with almost the same questions is already on the site.", existing: { slug: near.slug, title: near.title } }, 409);
+    if (near) return json({ status: "duplicate", error: "A paper with almost the same questions is already on the site.", existing: { slug: near.slug, title: near.title }, restoreToken: similarity(sketch, near.sketch) >= 0.85 ? await restoreToken(sql, near.slug) : undefined }, 409);
 
     const slug = `${slugify(decision.title)}-${hash.slice(0, 6)}`;
     if (body?.dryRun === true) {
@@ -143,8 +147,8 @@ export async function onRequest({ request }) {
       return json({ status: "dry-run-ok", slug, filedAs: { unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions } });
     }
     const pageToken = crypto.randomUUID();
-    await sql`INSERT INTO public.contributed_papers (slug,title,unit,year,university,assessment,exam_year,kind,question_count,content,text_hash,sketch,status,submitter_hash,page_token)
-      VALUES (${slug},${decision.title},${decision.unit},${decision.year},${decision.university},${decision.assessment},${decision.examYear},${decision.kind},${decision.questions},${decision.content},${hash},${JSON.stringify(sketch)}::jsonb,'published',${who},${pageToken})`;
+    await sql`INSERT INTO public.contributed_papers (slug,title,unit,year,university,assessment,exam_year,kind,question_count,content,text_hash,sketch,status,submitter_hash,page_token,user_id)
+      VALUES (${slug},${decision.title},${decision.unit},${decision.year},${decision.university},${decision.assessment},${decision.examYear},${decision.kind},${decision.questions},${decision.content},${hash},${JSON.stringify(sketch)}::jsonb,'published',${who},${pageToken},${user})`;
     return json({
       status: "published", slug, pageToken, title: decision.title, filedAs: { unit: decision.unit, year: decision.year, assessment: decision.assessment, examYear: decision.examYear, university: decision.university, kind: decision.kind, questions: decision.questions },
     }, 201);
@@ -214,40 +218,58 @@ async function tidyAction(sql, body, request, again = false) {
     if (!updated.length) await sql`INSERT INTO public.essays (title,slug,category,short_answer_questions,long_answer_questions,published,updated_at) VALUES (${`${label} · written questions`},${essaySlug},${category},${JSON.stringify(shortQ)}::jsonb,${JSON.stringify(longQ)}::jsonb,true,now()) ON CONFLICT DO NOTHING`.catch(() => []);
   }
   await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify(out)}::jsonb, mcq_set_id = ${setId}, mcq_path = ${path}, unit = ${unit}, university = ${university}, year = ${year}, kind = ${tidy.mcqs.length ? "mcq" : paper.kind}, question_count = ${tidy.mcqs.length + tidy.written.length} WHERE slug = ${slug}`;
-  await sweepPages(sql).catch(() => undefined);
   return json({ status: rebuild ? "retidied" : "tidied", path, tidy: out });
 }
 
-const PAGE_BUDGET_BYTES = 30 * 1024 * 1024;
+// Readers see the paper as it was uploaded, so its page pictures are kept for good, in the picture store and not in the database.
+const PAGE_STORE = "https://ompath-paper-pages.hydrocephcare.workers.dev";
+const JWKS_URL = "https://ep-dry-haze-benks3ew.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/.well-known/jwks.json";
+let jwks = null;
 
-/** Keeps storage small without anyone deleting anything: once a paper is converted to text and questions, only the
- * pictures its figure questions need are kept, and the oldest pictures go first if the budget is ever passed. */
-async function sweepPages(sql, batch = 6) {
-  const papers = await sql`SELECT p.slug, p.content, p.tidy, p.page_count FROM public.contributed_papers p
-    WHERE p.tidy IS NOT NULL AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = p.slug) ORDER BY p.created_at LIMIT ${batch}`;
-  for (const p of papers) {
-    const figures = estimateFigures(p.content, p.tidy?.mcqs, p.page_count);
-    const keep = [...new Set(figures.flatMap((f) => [f.page, f.page + 1]))].slice(0, 6);
-    await sql`DELETE FROM public.contributed_pages WHERE slug = ${p.slug} AND NOT (n = ANY(${keep}::int[]))`;
-  }
-  const size = await sql`SELECT pg_total_relation_size('public.contributed_pages')::bigint AS bytes`;
-  if (Number(size[0]?.bytes) > PAGE_BUDGET_BYTES) {
-    await sql`DELETE FROM public.contributed_pages WHERE slug IN (SELECT slug FROM public.contributed_papers WHERE status = 'published' AND EXISTS (SELECT 1 FROM public.contributed_pages g WHERE g.slug = contributed_papers.slug) ORDER BY created_at LIMIT 3)`;
-  }
+/** The signed-in account that sent the request, or null. Adding papers needs one; reading them does not. */
+async function signedIn(request) {
+  const token = String(request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "").trim();
+  if (!token) return null;
+  try {
+    jwks ||= createRemoteJWKSet(new URL(process.env.NEON_AUTH_JWKS_URL || JWKS_URL));
+    const { payload } = await jwtVerify(token, jwks);
+    return /^[0-9a-f-]{36}$/i.test(String(payload.sub)) ? String(payload.sub) : null;
+  } catch { return null; }
 }
+const SIGN_IN = "Please sign in to add papers.";
 
-/** Stores one small watermarked page image. Only the browser that added the paper holds the token. */
-async function pageAction(sql, body) {
+/** Stores one small watermarked page picture. Only the browser that added the paper holds the token. */
+async function pageAction(sql, body, request) {
+  if (!(await signedIn(request))) return json({ error: SIGN_IN }, 401);
   const slug = String(body?.slug || "").slice(0, 120);
   const n = Math.floor(Number(body?.n));
-  const image = String(body?.image || "").replace(/^data:image\/webp;base64,/, "");
+  const image = String(body?.image || "").replace(/^data:image\/(?:webp|jpeg);base64,/, "");
   const total = Math.min(200, Math.max(n || 1, Math.floor(Number(body?.total)) || n || 1));
-  if (!(n >= 1 && n <= 200) || image.length < 200 || image.length > 260_000 || !/^[A-Za-z0-9+/=]+$/.test(image)) return json({ error: "Bad page." }, 400);
-  const rows = await sql`SELECT page_token FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
-  if (!rows[0] || !rows[0].page_token || rows[0].page_token !== body?.token) return json({ error: "Not allowed." }, 403);
-  await sql`INSERT INTO public.contributed_pages (slug,n,image_b64) VALUES (${slug},${n},${image}) ON CONFLICT (slug,n) DO UPDATE SET image_b64 = EXCLUDED.image_b64`;
+  // WebP starts with RIFF ("UklGR") and JPEG with "/9j/": anything else is not a picture of a page
+  if (!(n >= 1 && n <= 60) || image.length < 200 || image.length > 260_000 || !/^(?:UklGR|\/9j\/)[A-Za-z0-9+/]+={0,2}$/.test(image)) return json({ error: "Bad page." }, 400);
+  const rows = await sql`SELECT page_token, restore_token FROM public.contributed_papers WHERE slug = ${slug} LIMIT 1`;
+  const token = String(body?.token || "");
+  const owner = !!token && rows[0]?.page_token === token;
+  if (!owner && !(token && rows[0]?.restore_token === token)) return json({ error: "Not allowed." }, 403);
+  const stored = await fetch(PAGE_STORE, { method: "POST", headers: { Authorization: request.headers.get("authorization") || "", "Content-Type": "application/octet-stream" }, body: Uint8Array.from(atob(image), (c) => c.charCodeAt(0)) }).catch(() => null);
+  const url = stored?.ok ? (await stored.json().catch(() => ({}))).url : "";
+  if (!url) { console.error("[contribute] page picture not stored:", stored?.status || "no answer"); return json({ error: "The picture could not be saved. Please try again." }, 503); }
+  if (owner) await sql`INSERT INTO public.contributed_pages (slug,n,image_b64,url) VALUES (${slug},${n},'',${url}) ON CONFLICT (slug,n) DO UPDATE SET image_b64 = '', url = EXCLUDED.url`;
+  // someone who adds the same paper again may fill in missing pages, never replace the ones that are there
+  else await sql`INSERT INTO public.contributed_pages (slug,n,image_b64,url) VALUES (${slug},${n},'',${url}) ON CONFLICT (slug,n) DO NOTHING`;
   await sql`UPDATE public.contributed_papers SET page_count = GREATEST(page_count, ${total}) WHERE slug = ${slug}`;
   return json({ ok: true });
+}
+
+/** The same paper added again: when its pages were not kept, a one-purpose token lets this browser fill them in. */
+async function restoreToken(sql, slug) {
+  const rows = await sql`SELECT p.page_count, p.restore_token, (SELECT count(*)::int FROM public.contributed_pages g WHERE g.slug = p.slug) AS have FROM public.contributed_papers p WHERE p.slug = ${slug} AND p.status = 'published' LIMIT 1`;
+  const r = rows[0];
+  if (!r || (r.have > 0 && r.have >= Math.min(60, r.page_count || 0))) return undefined;
+  if (r.restore_token) return r.restore_token;
+  const token = crypto.randomUUID();
+  await sql`UPDATE public.contributed_papers SET restore_token = ${token} WHERE slug = ${slug}`;
+  return token;
 }
 
 // At MKU these units are always taught in Year 4, so a wrong guess from the paper header is corrected from the unit.

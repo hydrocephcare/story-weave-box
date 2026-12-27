@@ -75,7 +75,7 @@ const UNIT_HINTS = [
   [/chemical pathology|clinical chemistry|chem(?:ical)? path/i, "Chemical Pathology"], [/haematolog|hematolog/i, "Haematology"],
   [/\bsurg(?:ery|ical)\b(?!\s+(?:degree|\())|\bmbsg\b/i, "General Surgery"], [/obstet|gynae?cology|\bmbog\b|labou?r|pregnan/i, "Obstetrics and Gynaecology"],
   [/paediatric|pediatric|\bpaeds?\b|\bpeds\b|\bmbpe\b|child health/i, "Paediatrics and Child Health"], [/psychiatr|\bmbps\b|mental health/i, "Psychiatry"],
-  [/internal medicine|\bmbim\b|\bimed\b/i, "Internal Medicine"], [/pharmacolog|\bmbpl\b|drug/i, "Clinical Pharmacology"],
+  [/internal medicine|\bmbim\b|\bi ?med\b/i, "Internal Medicine"], [/pharmacolog|\bmbpl\b|drug/i, "Clinical Pharmacology"],
   [/radiolog|imaging|x-ray/i, "Radiology"], [/anatom|\bmbha\b|histolog|embryolog/i, "Anatomy"], [/physiolog|\bmbmp\b/i, "Physiology"],
   [/biochem/i, "Biochemistry"], [/microbiolog|\bmbmb\b|virolog|bacteriolog|parasitolog/i, "Microbiology"], [/patholog|haematolog/i, "Pathology"],
   [/community health|epidemiolog|public health/i, "Community Health"], [/orthop|\bent\b|ophthalm|dermatolog/i, "Surgical Subspecialties"],

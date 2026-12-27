@@ -63,7 +63,7 @@ export default function MyUploads() {
       />
       <div className="mx-auto max-w-6xl px-5 py-6 sm:py-8">
         {active.length > 0 && <ul className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{active.map((j) => <JobRow key={j.id} job={j} />)}</ul>}
-        {!uploaded.length && !active.length && <section className="py-8 text-center"><h2 className="font-serif text-2xl font-bold">You have not added a paper yet</h2><p className="mx-auto mt-1 max-w-md text-muted-foreground">Add a photo, PDF or Word file. We read the questions and delete your file afterwards.</p><Link to="/contribute" className="mt-5 inline-block rounded-xl bg-primary px-6 py-3 font-bold text-primary-foreground hover:opacity-90">Add your first paper</Link></section>}
+        {!uploaded.length && !active.length && <section className="py-8 text-center"><h2 className="font-serif text-2xl font-bold">You have not added a paper yet</h2><p className="mx-auto mt-1 max-w-md text-muted-foreground">Add a photo, PDF or Word file. Its pages show here, small and watermarked, with practice questions beside them.</p><Link to="/contribute" className="mt-5 inline-block rounded-xl bg-primary px-6 py-3 font-bold text-primary-foreground hover:opacity-90">Add your first paper</Link></section>}
         {groups.map((g) => (
           <section key={`${g.year}|${g.unit}`} className="mb-10">
             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
