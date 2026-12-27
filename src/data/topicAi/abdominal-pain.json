@@ -500,5 +500,401 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused bedside assessment localises the pain and detects surgical emergencies. In low-resource settings, a systematic history and exam often provide the diagnosis without immediate investigations.",
+    "b": [
+     "Onset and timing: Note if pain is sudden (suggesting perforation or ischaemia) or gradual (suggesting obstruction or inflammation). Intermittent colicky pain suggests obstruction.",
+     "Location: Ask the patient to point with one finger. Periumbilical pain may localise to the right lower quadrant (appendicitis); epigastric pain may suggest peptic ulcer or pancreatitis.",
+     "Character: Visceral pain is dull and poorly localised; somatic pain is sharp and well-localised. Referred pain is felt at a distance from the source (e.g., shoulder tip in diaphragmatic irritation).",
+     "Aggravating and relieving factors: Pain worsened by movement or coughing suggests peritonitis. Pain relieved by passing stool or flatus suggests constipation.",
+     "Associated symptoms: Vomiting, diarrhoea, or dysuria localise the cause. Jaundice with epigastric pain suggests biliary disease. Fever suggests infection or inflammation.",
+     "Examination: Inspection for distension or scars; auscultation for bowel sounds (absent in obstruction, hyperactive in early inflammation); percussion for tenderness or masses; palpation starting away from the pain, then assessing tenderness, guarding, and rigidity.",
+     "Red flags: Ask specifically for vomiting of blood, melena, inability to pass urine, or pain that moves. These indicate conditions requiring immediate action."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Investigations support the clinical diagnosis. In low-resource settings, prioritise tests available at the hospital; clinical acumen remains the primary tool.",
+    "t": [
+     {
+      "a": "WBC count",
+      "b": "Question: Is there systemic bacterial infection? Result: >11,000/mm³ (or >8%) suggests bacterial inflammation; left shift (bands) indicates severe infection."
+     },
+     {
+      "a": "Urine dipstick and microscopy",
+      "b": "Question: Is there a urinary tract infection or renal colic? Result: Positive leukocyte esterase and nitrites suggest UTI; blood without infection may suggest stone. Microscopy: >5 WBCs/HPF supports UTI."
+     },
+     {
+      "a": "Plain abdominal X-ray",
+      "b": "Question: Is there obstruction, perforation, or ileus? Result: Air-fluid levels suggest obstruction; free subdiaphragmatic air suggests perforation; non-specific ileus in gastroenteritis."
+     },
+     {
+      "a": "Ultrasound (US)",
+      "b": "Question: Is there gallbladder disease, appendicitis, or ovarian pathology? Result: Non-compressible gallbladder wall >3mm with sludge; non-compressible appendix >6mm with wall thickening; free fluid in pelvis."
+     },
+     {
+      "a": "Bedside ultrasound for free fluid",
+      "b": "Question: Is there haemoperitoneum (e.g., ruptured ectopic, trauma)? Result: Positive if fluid tracks dependent (pouch of Douglas); negative does not completely exclude solid organ injury."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Diagnosis is based on clinical criteria, supported by investigations. Severity is assessed by physiological derangement and risk of progression.",
+    "b": [
+     "Appendicitis: Migratory pain from periumbilical to right iliac fossa; anorexia; tenderness at McBurney's point; rebound pain (peritoneal irritation).",
+     "Intussusception: Infant with paroxysmal crying, drawing up of legs; sausage-shaped mass in abdomen; \"currant jelly\" stool (blood and mucus).",
+     "Gastroenteritis: Diarrhoea + vomiting + abdominal pain; usually viral; no blood or mucus (unless bacterial); dehydration signs (dry mouth, sunken eyes).",
+     "Peptic ulcer disease / Perforation: Sudden severe epigastric pain, board-like rigidity (peritonitis); history of NSAID use or H. pylori. Free air under diaphragm on X-ray confirms perforation.",
+     "Urinary colic: Flank pain radiating to groin; haematuria; restless patient unable to find a comfortable position; ultrasound shows ureteric dilatation and stone.",
+     "PID: Lower abdominal pain; cervical motion tenderness; adnexal tenderness or mass; often sexually active young women.",
+     "Mesenteric ischaemia: Severe out-of-proportion pain in elderly with atrial fibrillation or vascular disease; may have normal abdomen early; lactate may be elevated.",
+     "Cholecystitis: Right upper quadrant pain; Murphy's sign (inspiratory arrest on palpation); ultrasound shows gallstones and wall thickening."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "t": [
+     {
+      "a": "Mesenteric lymphadenitis",
+      "b": "Points to it: Young patient; low-grade fever; right iliac fossa pain mimicking appendicitis. Separate it: Often preceded by upper respiratory infection; WBC may be mildly elevated; ultrasound shows enlarged nodes without appendiceal mass."
+     },
+     {
+      "a": "Renal colic (ureteric stone)",
+      "b": "Points to it: Colicky flank pain radiating to groin; haematuria; patient restless. Separate it: Pain does not localise to one point; ultrasound shows dilated ureter and stone; pain between episodes may resolve."
+     },
+     {
+      "a": "Gynaecological pathology (ovarian cyst/torsion)",
+      "b": "Points to it: Women of reproductive age; lower abdominal pain; may have missed periods. Separate it: Ultrasound visualises adnexal mass or cystic structure; torsion presents with nausea/vomiting and acute pain."
+     },
+     {
+      "a": "Gastroenteritis vs. early appendicitis",
+      "b": "Points to it: Diffuse abdominal pain; diarrhoea/vomiting. Separate it: Appendicitis pain typically localises to RLQ; loss of appetite is key feature; pain worsens with coughing."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A systematic approach ensures no critical diagnosis is missed and resources are used efficiently in low-resource settings.",
+    "b": [
+     "Assess airway, breathing, and circulation (ABCs); establish IV access and give rapid fluid bolus if signs of shock (hypotension, tachycardia, cold clammy skin) are present.",
+     "Perform focused history and examination; document pain character, location, onset, radiation, associated symptoms (vomiting, fever, dysuria), and red flags (guarding, rigidity, absent bowel sounds).",
+     "Order targeted investigations: urine dipstick/MCR, blood CBC, CRP or ESR, and bedside ultrasound where available; request plain X-ray if obstruction or perforation is suspected.",
+     "Initiate empirical treatment based on likely cause: antibiotics for suspected bacterial peritonitis or severe UTI; antispasmodics for colicky pain; rehydration for gastroenteritis.",
+     "Monitor response clinically (pain reduction, vital signs, bowel sounds) and investigate further if no improvement within 4-6 hours or if condition deteriorates.",
+     "Definitive treatment: surgical referral for suspected appendicitis, perforated ulcer, bowel obstruction, or ruptured ectopic pregnancy; medical management for uncomplicated pancreatitis or simple cystitis.",
+     "Escalate to higher-level care if the patient develops peritonitis, hemodynamic instability, failure to respond to initial treatment, or requires imaging/intervention not available on site."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacotherapy targets the underlying cause and symptom relief; awareness of adverse effects prevents harm, especially in patients with comorbidities.",
+    "b": [
+     "Antibiotics (e.g., ceftriaxzole, metronidazole): kill bacteria; common adverse effects include allergic reaction, C. difficile colitis, and nephrotoxicity; avoid in known hypersensitivity.",
+     "Analgesics (e.g., paracetamol, NSAIDs): reduce pain and inflammation; NSAIDs can cause gastritis, renal impairment, and increase bleeding risk; use paracetamol as first line in most abdominal pain.",
+     "Antispasmodics (e.g., hyoscine butylbromide): relax smooth muscle; used for colicky pain from obstruction or renal colic; caution in elderly and patients with glaucoma or prostatic hypertrophy.",
+     "Antiemetics (e.g., ondansetron): block serotonin receptors; effective for vomiting in gastroenteritis or postoperative nausea; avoid in patients with prolonged QT interval or severe liver failure.",
+     "Antidiarrhoeals (e.g., loperamide): decrease gut motility; use with caution in infectious diarrhea (may prolong infection) and avoid in infants under 2 months.",
+     "What to do: Always ask about allergies and current medications; check for drug interactions (e.g., NSAIDs with warfarin or ACE inhibitors); stop any drug if severe adverse reaction occurs and seek specialist advice."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Abdominal pain can rapidly progress to life-threatening conditions; early recognition of complications saves lives.",
+    "b": [
+     "Peritonitis: inflammation of the peritoneal cavity causing board-like abdomen, fever, and sepsis; requires urgent surgical exploration and broad-spectrum antibiotics.",
+     "Bowel obstruction: distension, vomiting, constipation; may lead to ischemia or perforation if not relieved; manage with NG tube, fluids, and surgical review.",
+     "Ruptured ectopic pregnancy: maternal hemorrhage, shock; diagnose with pregnancy test and ultrasound; immediate surgical or medical intervention needed.",
+     "Acute pancreatitis: fluid sequestration, necrosis, organ failure; manage with IV fluids, pain control, and NPO status; escalate if amylase/lipase >3x upper limit or signs of severe disease.",
+     "Mesenteric ischemia: pain out of proportion to examination; high mortality; requires urgent revascularization or surgical resection.",
+     "When to escalate: any patient with hemodynamic instability, worsening peritonitis signs, failure to improve after 6-12 hours of appropriate management, or need for imaging/intervention beyond facility capacity."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter the presentation, investigation results, and treatment choices for abdominal pain.",
+    "b": [
+     "HIV: immunosuppression increases risk of atypical infections (e.g., CMV colitis, TB peritonitis); CD4 count guides prophylaxis; ART must be continued.",
+     "TB: can cause abdominal lymphadenitis, peritoneal TB with ascites and low-grade fever; diagnose with Xpert MTB/RIF on ascitic fluid or biopsy if available.",
+     "Malnutrition: low BMI or kwashiorkor reduces physiological reserve; may mask signs of peritonitis (less guarding) and prolong recovery; provide nutritional support.",
+     "Pregnancy: ectopic pregnancy, miscarriage, or obstetric complications must be excluded in women of childbearing age; use pregnancy test and ultrasound; avoid radiation if possible.",
+     "Diabetes: autonomic neuropathy can cause gastroparesis or painless diabetic abdomen; monitor blood glucose; consider ketoacidosis or infection as triggers.",
+     "Drugs and herbal remedies: many traditional medicines cause hepatotoxicity or GI irritation; always ask about recent drug use including over-the-counter and herbal products.",
+     "Alcohol: chronic use predisposes to pancreatitis, gastritis, and liver disease; acute intoxication can mask surgical abdomen; assess for withdrawal if relevant.",
+     "Kidney or liver failure: alters drug dosing and clearance; adjust antibiotics and analgesics; liver failure may cause coagulopathy and encephalopathy.",
+     "Age extremes: infants and young children may present with non-specific signs (lethargy, poor feeding); elderly may have atypical presentations (confusion, hypothermia) and higher risk of surgical emergencies."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailoring assessment and management to the specific needs of children, pregnant women, the elderly, and people with HIV ensures safe and effective care.",
+    "b": [
+     "Children: focus on dehydration status, weight-based fluid calculations (where safe), and looking for signs of serious illness (lethargy, refusal to feed, bulging fontanelle); common causes include gastroenteritis, intussusception, and appendicitis.",
+     "Pregnancy: always rule out ectopic pregnancy and miscarriage; urinary tract infections are common and require safe antibiotics (e.g., nitrofurantoin avoidance in first trimester); obstetric emergencies need prompt obstetric referral.",
+     "Elderly: maintain high index of suspicion for surgical emergencies (e.g., perforated ulcer, mesenteric ischemia); presentations may be subtle (confusion, falls); assess mobility and baseline function.",
+     "People with HIV: maintain ART; be aware of increased risk of opportunistic infections; investigate abdominal pain with consideration of HIV-related conditions (lymphoma, CMV); avoid drug interactions with antiretrovirals.",
+     "Low-resource settings: prioritize history, examination, and simple investigations (urine dipstick, blood smear, bedside ultrasound); rely on clinical algorithms; refer early when red flags or uncertainty exist; consider community health worker support for follow-up."
+    ]
+   }
+  ],
+  "facts": [
+   "Visceral pain is dull, poorly localised, and midline; Somatic pain is sharp, well-localised, and near the body surface.",
+   "Guarding indicates peritoneal irritation or peritonitis; Rigidity is involuntary guarding.",
+   "Referred pain: pain perceived at a site different from the source due to convergent spinal cord pathways.",
+   "Ischaemic pain: triggered by metabolic waste and nerve sensitisation; often out of proportion to exam findings.",
+   "Inflammation releases prostaglandins and other mediators that sensitise nerves.",
+   "Obstruction causes distension and increased intra-luminal pressure; distension is the primary mechanism of colicky pain.",
+   "Gastroenteritis: most common cause of acute abdominal pain in low-resource settings; typically watery diarrhoea and vomiting.",
+   "UTI: often causes suprapubic pain and dysuria; pyelonephritis adds fever and flank pain.",
+   "Appendicitis: classically starts periumbilical then localises to the right lower quadrant (RLQ).",
+   "PID: presents with lower abdominal pain and cervical motion tenderness; often sexually transmitted."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen for tuberculosis treatment."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A patient presents with sudden-onset, severe epigastric pain radiating to the back. What is the most likely diagnosis and the key associated sign?",
+    "a": "The most likely diagnosis is acute pancreatitis. The key associated sign is epigastric tenderness with possible Grey Turner's or Cullen's sign if there is haemorrhage.",
+    "hot": true
+   },
+   {
+    "q": "What is the hallmark feature of ureteric colic pain, and how does the patient typically present?",
+    "a": "The hallmark is colicky, severe flank pain that radiates to the groin. The patient is often restless and unable to find a comfortable position.",
+    "hot": true
+   },
+   {
+    "q": "A patient has periumbilical pain that localises to the right lower quadrant (RLQ) over 24 hours. What clinical sign are you assessing, and what does it suggest?",
+    "a": "You are assessing for migration of pain, which is the classic feature suggesting acute appendicitis starting with visceral pain and progressing to somatic pain localising to the RLQ.",
+    "hot": true
+   },
+   {
+    "q": "A febrile child has a palpable sausage-shaped mass in the abdomen and currant-jelly stools. What is the likely diagnosis and the most important associated finding?",
+    "a": "The likely diagnosis is intussusception. The most important associated finding is the palpable mass and the pathognomonic currant-jelly stool indicating bowel ischaemia.",
+    "hot": true
+   },
+   {
+    "q": "A woman presents with lower abdominal pain, cervical motion tenderness, and vaginal discharge. What is the most likely diagnosis and the significance of the cervical sign?",
+    "a": "The most likely diagnosis is pelvic inflammatory disease (PID). Cervical motion tenderness indicates inflammation and peritoneal irritation involving the upper reproductive tract.",
+    "hot": true
+   },
+   {
+    "q": "A patient with suspected peritonitis has generalised abdominal rigidity and guarding. What is the next immediate step in management?",
+    "a": "The next step is urgent surgical assessment, as generalised peritonitis often indicates a perforated viscus requiring emergency intervention.",
+    "hot": true
+   },
+   {
+    "q": "A patient with acute cholecystitis typically presents with pain in which area, and what sign may be present?",
+    "a": "Pain is typically in the right upper quadrant (RUQ) and may be associated with Murphy's sign, where inspiration arrest occurs on palpation of the RUQ.",
+    "hot": true
+   },
+   {
+    "q": "A patient has a 3-day history of abdominal pain, nausea, and vomiting. On examination, there is distension and absent bowel sounds. What condition are you considering?",
+    "a": "You are considering mechanical small bowel obstruction. Distension and absent bowel sounds suggest a complete or high-level obstruction.",
+    "hot": true
+   },
+   {
+    "q": "A patient with acute pancreatitis has elevated serum amylase and lipase. What is the typical threshold for amylase to be considered elevated?",
+    "a": "Serum amylase is typically considered elevated if it is greater than 3 times the upper limit of normal (often >100 U/L, but 3x ULN is the clinical threshold).",
+    "hot": true
+   },
+   {
+    "q": "A patient with a perforated peptic ulcer has sudden severe abdominal pain and board-like rigidity. What is the immediate radiological finding?",
+    "a": "The immediate finding is free air under the diaphragm on an upright chest X-ray or supine abdominal X-ray, indicating perforation.",
+    "hot": true
+   },
+   {
+    "q": "A patient with mesenteric ischaemia presents with severe abdominal pain out of proportion to physical examination findings. What is the key diagnostic investigation?",
+    "a": "The key investigation is a CT angiography of the abdomen to identify bowel wall ischaemia and vascular occlusion.",
+    "hot": true
+   },
+   {
+    "q": "A child has periumbilical pain, vomiting, and a sausage-shaped mass in the right upper quadrant. What condition does this suggest?",
+    "a": "This suggests pyloric stenosis, typically presenting in infants with projectile vomiting and an olive-sized mass felt in the epigastrium.",
+    "hot": true
+   },
+   {
+    "q": "A patient with suspected appendicitis has a normal white blood cell count. What does this make you consider?",
+    "a": "A normal WBC makes the diagnosis less likely; you should consider alternative diagnoses or early appendicitis, and rely more on clinical examination and imaging.",
+    "hot": true
+   },
+   {
+    "q": "A patient with suspected small bowel obstruction has visible loops of bowel on an abdominal X-ray. What is the key measurement taken?",
+    "a": "The key measurement is the diameter of the bowel loops; dilated loops (e.g., >3 cm for small bowel) suggest obstruction.",
+    "hot": true
+   },
+   {
+    "q": "A patient with suspected renal colic has haematuria. What does the presence or absence of haematuria indicate?",
+    "a": "Macroscopic haematuria is present in most patients with ureteric stones; however, absence does not exclude the diagnosis, as not all stones cause bleeding.",
+    "hot": true
+   },
+   {
+    "q": "A patient presents with right lower quadrant pain and a history of inflammatory bowel disease. What condition must be excluded?",
+    "a": "You must exclude an inflammatory bowel disease (IBD) flare or complications such as abscess or fistula formation in the RLQ.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 5-year-old child presents with periumbilical pain that localises to the right lower quadrant over 24 hours. What is the most likely diagnosis?",
+    "o": [
+     "A. Intussusception",
+     "B. Appendicitis",
+     "C. Gastroenteritis",
+     "D. Mesenteric lymphadenitis"
+    ],
+    "a": 1,
+    "e": "Pain starting periumbilical and localising to RLQ is the classic presentation of appendicitis."
+   },
+   {
+    "q": "A 10-month-old infant presents with paroxysmal crying, drawing up of legs, and a palpable sausage-shaped mass in the right upper quadrant. What is the most likely diagnosis?",
+    "o": [
+     "A. Appendicitis",
+     "B. Intussusception",
+     "C. Pyloric stenosis",
+     "D. Hirschsprung disease"
+    ],
+    "a": 1,
+    "e": "Sausage-shaped mass and paroxysmal pain are characteristic of intussusception in infants."
+   },
+   {
+    "q": "A 35-year-old woman presents with sudden severe epigastric pain, vomiting, and board-like abdominal rigidity. What is the most likely diagnosis?",
+    "o": [
+     "A. Acute cholecystitis",
+     "B. Perforated peptic ulcer",
+     "C. Acute pancreatitis",
+     "D. Ruptured ectopic pregnancy"
+    ],
+    "a": 1,
+    "e": "Sudden severe pain with board-like rigidity is the hallmark of a perforated peptic ulcer."
+   },
+   {
+    "q": "A 68-year-old man with atrial fibrillation on warfarin presents with acute abdominal pain. CT shows a 5 cm splenic infarct. What is the most likely underlying mechanism?",
+    "o": [
+     "A. Portal vein thrombosis",
+     "B. Embolism from the heart",
+     "C. Mesenteric ischaemia",
+     "D. Splenic artery aneurysm"
+    ],
+    "a": 1,
+    "e": "In a patient on warfarin with atrial fibrillation, the most likely mechanism is cardiac embolism to the spleen."
+   },
+   {
+    "q": "A 10-month-old girl presents with abdominal pain, diarrhoea with pink staining, and a firm, curved mass in the right iliac fossa. What is the most likely diagnosis?",
+    "o": [
+     "A. Appendicitis",
+     "B. Intussusception",
+     "C. Gastroenteritis",
+     "D. Urinary tract infection"
+    ],
+    "a": 1,
+    "e": "The classic presentation of intussusception includes currant jelly stools (pink staining) and a palpable mass."
+   },
+   {
+    "q": "A 3-year-old girl presents with fever, vomiting, and right upper quadrant tenderness. Liver transaminases are markedly elevated, but bilirubin is only slightly above normal. Which condition is most likely?",
+    "o": [
+     "A. Acute viral hepatitis",
+     "B. Biliary atresia",
+     "C. Reye syndrome",
+     "D. Acute fatty liver of pregnancy"
+    ],
+    "a": 0,
+    "e": "Marked transaminase elevation with only mild bilirubin elevation is typical of acute viral hepatitis in children."
+   },
+   {
+    "q": "A 5-year-old boy presents with abdominal pain. Which of the following is NOT a potential cause of his abdominal pain?",
+    "o": [
+     "A. Constipation",
+     "B. Urinary tract infection",
+     "C. Appendicitis",
+     "D. Diabetic ketoacidosis"
+    ],
+    "a": 0,
+    "e": "Diabetic ketoacidosis can present with abdominal pain; constipation, UTI, and appendicitis are all common causes."
+   },
+   {
+    "q": "A 35-year-old woman presents with abdominal pain and vaginal bleeding. Her last menstrual period was 6 weeks ago and pregnancy test is positive. She is tachycardic and hypotensive. What is the most likely diagnosis?",
+    "o": [
+     "A. Missed abortion",
+     "B. Ectopic pregnancy",
+     "C. Miscarriage",
+     "D. Ovarian cyst torsion"
+    ],
+    "a": 1,
+    "e": "The combination of abdominal pain, vaginal bleeding, positive pregnancy test, and hemodynamic instability is classic for ruptured ectopic pregnancy."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 5-year-old boy presents with a 1-day history of abdominal pain, diarrhoea, and vomiting. He has dry mucous membranes and a capillary refill time of 4 seconds. Temperature is 38.2°C. Abdomen is soft with mild diffuse tenderness.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Acute gastroenteritis with dehydration."
+     },
+     {
+      "q": "What is the most important immediate management step?",
+      "a": "Oral rehydration therapy (ORT) with continued feeding, assessing for severe dehydration requiring IV fluids."
+     },
+     {
+      "q": "Which stool finding would suggest a bacterial cause requiring antibiotics?",
+      "a": "Blood or mucus in the stool suggests invasive bacterial gastroenteritis; however, most cases are viral and do not require antibiotics."
+     }
+    ]
+   },
+   {
+    "v": "A 35-year-old woman presents with a 6-hour history of sudden severe epigastric pain, vomiting, and abdominal distension. She is tachycardic and has board-like abdominal rigidity. A diagnosis of perforated peptic ulcer is made.",
+    "qs": [
+     {
+      "q": "What is the immediate management priority?",
+      "a": "Resuscitation with IV fluids and antibiotics, followed by urgent surgical referral for exploratory laparotomy."
+     },
+     {
+      "q": "What finding on examination would support the diagnosis?",
+      "a": "Board-like rigidity and absent bowel sounds indicate peritonitis from perforation."
+     },
+     {
+      "q": "Which finding would suggest a contained perforation rather than free perforation?",
+      "a": "Less marked rigidity and the presence of guarding without generalised peritonitis may suggest a contained perforation or retroperitoneal leak."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming severity of pain correlates with seriousness; small ulcers can cause severe pain, while some cancers are painless.",
+   "Ruling out appendicitis because the pain has moved or changed location; migrating pain is classic for appendicitis.",
+   "Ignoring urinary symptoms in abdominal pain; UTI is a common mimic and must be excluded.",
+   "Failing to ask about menstrual history in women of reproductive age; ectopic pregnancy must be ruled out.",
+   "Misinterpreting guarding as voluntary tensing; true guarding is involuntary and indicates peritonitis.",
+   "Over-reliance on white blood cell count; it is non-specific and may be normal in early appendicitis or viral infections.",
+   "Discharging a patient with epigastric pain without ruling out surgical causes; perforation or pancreatitis must be excluded.",
+   "Assuming a palpable mass in the abdomen is always benign; it could represent an abscess, tumour, or intussusception."
+  ],
+  "exam": [
+   "A patient presents with sudden-onset, severe epigastric pain radiating to the back. What is the most likely diagnosis and the key associated sign? — The most likely diagnosis is acute pancreatitis. The key associated sign is epigastric tenderness with possible Grey Turner's or Cullen's sign if there is haemorrhage.",
+   "What is the hallmark feature of ureteric colic pain, and how does the patient typically present? — The hallmark is colicky, severe flank pain that radiates to the groin. The patient is often restless and unable to find a comfortable position.",
+   "A patient has periumbilical pain that localises to the right lower quadrant (RLQ) over 24 hours. What clinical sign are you assessing, and what does it suggest? — You are assessing for migration of pain, which is the classic feature suggesting acute appendicitis starting with visceral pain and progressing to somatic pain localising to the RLQ.",
+   "A febrile child has a palpable sausage-shaped mass in the abdomen and currant-jelly stools. What is the likely diagnosis and the most important associated finding? — The likely diagnosis is intussusception. The most important associated finding is the palpable mass and the pathognomonic currant-jelly stool indicating bowel ischaemia.",
+   "A woman presents with lower abdominal pain, cervical motion tenderness, and vaginal discharge. What is the most likely diagnosis and the significance of the cervical sign? — The most likely diagnosis is pelvic inflammatory disease (PID). Cervical motion tenderness indicates inflammation and peritoneal irritation involving the upper reproductive tract.",
+   "A patient with suspected peritonitis has generalised abdominal rigidity and guarding. What is the next immediate step in management? — The next step is urgent surgical assessment, as generalised peritonitis often indicates a perforated viscus requiring emergency intervention.",
+   "A patient with acute cholecystitis typically presents with pain in which area, and what sign may be present? — Pain is typically in the right upper quadrant (RUQ) and may be associated with Murphy's sign, where inspiration arrest occurs on palpation of the RUQ.",
+   "A patient has a 3-day history of abdominal pain, nausea, and vomiting. On examination, there is distension and absent bowel sounds. What condition are you considering? — You are considering mechanical small bowel obstruction. Distension and absent bowel sounds suggest a complete or high-level obstruction.",
+   "A patient with acute pancreatitis has elevated serum amylase and lipase. What is the typical threshold for amylase to be considered elevated? — Serum amylase is typically considered elevated if it is greater than 3 times the upper limit of normal (often >100 U/L, but 3x ULN is the clinical threshold).",
+   "A patient with a perforated peptic ulcer has sudden severe abdominal pain and board-like rigidity. What is the immediate radiological finding? — The immediate finding is free air under the diaphragm on an upright chest X-ray or supine abdominal X-ray, indicating perforation.",
+   "A patient with mesenteric ischaemia presents with severe abdominal pain out of proportion to physical examination findings. What is the key diagnostic investigation? — The key investigation is a CT angiography of the abdomen to identify bowel wall ischaemia and vascular occlusion.",
+   "A child has periumbilical pain, vomiting, and a sausage-shaped mass in the right upper quadrant. What condition does this suggest? — This suggests pyloric stenosis, typically presenting in infants with projectile vomiting and an olive-sized mass felt in the epigastrium.",
+   "A patient with suspected appendicitis has a normal white blood cell count. What does this make you consider? — A normal WBC makes the diagnosis less likely; you should consider alternative diagnoses or early appendicitis, and rely more on clinical examination and imaging.",
+   "A patient with suspected small bowel obstruction has visible loops of bowel on an abdominal X-ray. What is the key measurement taken? — The key measurement is the diameter of the bowel loops; dilated loops (e.g., >3 cm for small bowel) suggest obstruction."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }
