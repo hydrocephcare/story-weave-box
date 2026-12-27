@@ -418,5 +418,412 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "Lymphadenopathy is a common presentation in low-resource settings where infections predominate. A focused history and systematic examination can narrow the differential before investigations.",
+    "b": [
+     "Onset and duration: Acute (days) suggests infection or inflammation; subacute (weeks) suggests TB or viral; chronic (months) raises suspicion for lymphoma or granulomatous disease.",
+     "Distribution: Ask about localized (one region) vs generalized (two or more regions above and below the diaphragm) lymphadenopathy; generalized is a red flag for malignancy or HIV.",
+     "Pain: Tender nodes point to acute inflammation/infection; painless nodes raise suspicion for malignancy or granulomatous disease (e.g. TB).",
+     "Associated symptoms: Night sweats, unexplained fever, weight loss (>10% body weight in 6 months) are B-symptoms suggesting lymphoma or TB.",
+     "Skin breach or nearby infection: Ask about recent wounds, boils, or sore throat to identify bacterial lymphadenitis.",
+     "HIV risk factors: Ask about status, as HIV predisposes to atypical infections and lymphomas.",
+     "Examination step-by-step: Inspect nodes for size, shape, skin changes; palpate for consistency (soft, firm, hard), mobility (mobile vs fixed/ matted), tenderness, and warmth. Document short-axis long-axis ratio.",
+     "Supraclavicular node (Virchow's node): Palpate left supraclavicular fossa; a firm, fixed node here may signal upper GI or thoracic malignancy (metastasis).",
+     "Mediastinal nodes: If palpable or suspected, note tracheal deviation, dyspnea, or stridor which may indicate compression."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "In low-resource settings, investigations must be targeted and interpreted in the clinical context. When advanced tests are unavailable, clinical clues guide empirical treatment.",
+    "t": [
+     {
+      "a": "CBC with differential",
+      "b": "Look for lymphocytosis (viral), eosinophilia ( parasitic or drug reaction), or anaemia/chronic disease. ESR/CRP non-specifically markers inflammation; very high ESR suggests TB or lymphoma."
+     },
+     {
+      "a": "HIV test",
+      "b": "Essential baseline in all unexplained lymphadenopathy. Positive result changes differential to HIV-associated conditions; negative excludes HIV as cause."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Look for hilar/mediastinal lymphadenopathy, cavitation (TB), or mass lesions (lymphoma). In sarcoidosis, bilateral hilar lymphadenopathy is classic."
+     },
+     {
+      "a": "Fine Needle Aspiration Cytology (FNAC)",
+      "b": "Rapid bedside test; smears stained with H&E or Giemsa. Cells seen: reactive lymphocytes (viral), macrophages with granules (TB), Hodgkin/Reed-Sternberg cells (lymphoma)."
+     },
+     {
+      "a": "GeneXpert MTB/RIF (or Line Probe Assay)",
+      "b": "Gold standard for TB lymphadenopathy in resource-limited settings. Detects Mycobacterium DNA and rifampicin resistance."
+     },
+     {
+      "a": "Excisional Lymph Node Biopsy",
+      "b": "Definitive diagnostic test. Excise entire node with capsule intact; histology shows architecture, necrosis, and cell types."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Diagnosis rests on histology and microbiology. Staging determines extent of disease and guides prognosis and treatment.",
+    "b": [
+     "Ann Arbor Staging (Hodgkin lymphoma): Stage I: Single lymph node region (e.g. unilateral cervical). Stage II: Two or more regions on same side of diaphragm. Stage III: Regions on both sides of diaphragm. Stage IV: Extranodal involvement.",
+     "Note: Bilateral cervical nodes = at least Stage II, not Stage I.",
+     "Clinical B-symptoms: Fever (>38°C night sweats), drenching night sweats, unintentional weight loss >10% in 6 months. Presence of B-symptoms upstages (e.g. IIA -> IIB).",
+     "Tuberculosis lymphadenopathy: Diagnosed by histology (caseating granuloma) or GeneXpert/Culture. Stage based on number of involved nodes and organ involvement (e.g. pulmonary TB stage).",
+     "Reactive lymphadenopathy: Diagnosis of exclusion after negative infections and malignancy; histology shows preserved architecture with follicular hyperplasia.",
+     "Severity scoring: Ann Arbor + B-symptoms + extranodal sites; high-risk features include bulky disease (>10cm) or mediastinal mass >1/3 thoracic diameter."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Many conditions mimic lymphadenopathy. A structured differential prevents misdiagnosis, especially where TB and lymphoma can present similarly.",
+    "t": [
+     {
+      "a": "Sarcoidosis",
+      "b": "Presents with bilateral hilar lymphadenopathy, often asymptomatic. Skin lesions (erythema nodosum), uveitis, and hypercalcaemia may occur. ACE level supportive but not diagnostic."
+     },
+     {
+      "a": "Reactive/Inflammatory lymphadenopathy",
+      "b": "Soft, tender, mobile nodes; recent infection history; resolves over weeks. Histology: preserved architecture, follicular hyperplasia."
+     },
+     {
+      "a": "Metastatic carcinoma",
+      "b": "Firm, fixed, matted nodes; often supraclavicular (Virchow's). Primary may be occult (e.g. gastric, lung, breast)."
+     },
+     {
+      "a": "Kawasaki disease (children)",
+      "b": "Subacute febrile illness with cervical lymphadenopathy >1.5cm, conjunctivitis, oral mucosal changes, rash. Can cause coronary artery aneurysms if untreated."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Lymphadenopathy management begins with assessment of urgency and underlying cause before initiating specific therapy.",
+    "b": [
+     "Assess urgency: Determine if nodes are painful, rapidly growing, fixed, or associated with systemic symptoms like weight loss or night sweats to prioritize investigation.",
+     "Treat underlying infection: Antibiotics for bacterial lymphadenitis; antituberculosis therapy (Rifampicin, Isoniazid, Pyrazinamide, Ethambutol) for TB lymphadenopathy; antiretrovirals for HIV-associated lymphadenopathy.",
+     "Address malignancy: Chemotherapy, radiotherapy, or targeted therapy depending on lymphoma type (e.g., Hodgkin vs non-Hodgkin) or resectable metastatic disease; biopsy-proven lymphoma requires staging before treatment.",
+     "Supportive care: Analgesics for pain, anti-inflammatories, and observation for reactive/infectious causes that resolve with treatment of the primary focus.",
+     "Surgical intervention: Excisional biopsy for diagnostic uncertainty; fine-needle aspiration (FNA) for accessible nodes; avoid core needle biopsy if TB is suspected to prevent seeding.",
+     "Refer urgently: Any node fixed to surrounding structures, rapidly enlarging, >5 cm, or with suspected malignancy should be referred to a oncology or surgical service within 2 weeks."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Pharmacotherapy targets the aetiology; adverse effects and interactions must be monitored, especially in resource-limited settings where polypharmacy is common.",
+    "b": [
+     "Antibiotics (e.g., Co-trimoxazole, Amoxicillin-clavulanate): Kill bacteria; avoid in viral infections and watch for rash, diarrhea, or C. difficile colitis.",
+     "Antituberculosis drugs: Rifampicin induces CYP450 enzymes and interacts with antiretrovirals, oral contraceptives, and anticoagulants; monitor liver function and treatment response at 2 months.",
+     "Antiretrovirals (ART): Restore immune function; immune reconstitution inflammatory syndrome (IRIS) may cause paradoxical lymph node enlargement after starting ART; continue ART and treat inflammation.",
+     "Corticosteroids: Reduce inflammation and node size in severe sarcoidosis or TB IRIS; avoid in active untreated infection as they mask symptoms and worsen outcome.",
+     "Chemotherapy agents (e.g., CHOP regimens for lymphoma): Myelosuppression, nausea, alopecia, and risk of secondary infections; monitor blood counts and liver enzymes regularly.",
+     "Stop and seek help: Any high fever, worsening node pain, respiratory distress, or new neurological symptoms while on treatment require immediate review for drug toxicity or disease progression."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Untreated or poorly managed lymphadenopathy can lead to local tissue damage, systemic spread, or life-threatening organ failure.",
+    "b": [
+     "Airway compromise: Large anterior mediastinal nodes or nodes compressing the trachea require urgent imaging and possible radiotherapy or surgery.",
+     "Erysipelas or cellulitis: Superficial bacterial infection overlying inflamed nodes needs prompt antibiotics; keep the area clean and elevated.",
+     "Fistula formation: Chronic suppurative nodes may erode through skin or into adjacent organs (e.g., esophagus, trachea); manage with antibiotics and surgical drainage if needed.",
+     "Lymphoma transformation or relapse: Painless recurrence after initial treatment or \"B\" symptoms (fever, night sweats, weight loss) warrant restaging scans and biopsy.",
+     "Hepatosplenic involvement: Generalized lymphadenopathy with hepatosplenomegaly suggests systemic disease (e.g., lymphoma, Kala-azar); assess organ function and consider specialized referral.",
+     "Nerve compression: Nodes in the neck or axilla may compress brachial plexus or cervical sympathetic chain; present as arm weakness or Horner's syndrome—refer for neurology/surgical opinion.",
+     "Escalation trigger: Any patient developing high spiking fever, confusion, or hemodynamic instability while on treatment should be escalated to intensive care for sepsis workup."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Patient-specific factors alter the presentation, investigation results, and choice of therapy for lymphadenopathy.",
+    "b": [
+     "HIV infection: Profoundly immunosuppressed patients (CD4 <200 cells/µL) are prone to atypical infections (toxoplasmosis, CMV, fungal) and AIDS-related lymphomas; ART initiation must be timed carefully to avoid IRIS.",
+     "Tuberculosis: Extrapulmonary TB including lymph node TB can mimic lymphoma; GeneXpert Ultra on node aspirate has high sensitivity; treat with 6-month ATT regimen regardless of HIV status.",
+     "Malnutrition: Low albumin and micronutrient deficiency impair immune response; nodes may be smaller or slower to resolve; address diet and treat underlying cause aggressively.",
+     "Pregnancy: Physiological lymph node enlargement can occur; any new or progressive node requires exclusion of malignancy (lymphoma staging is modified for pregnancy); avoid radiation if possible.",
+     "Diabetes mellitus: Poor glycemic control increases risk of bacterial lymphadenitis and poor wound healing; optimize HbA1c before elective procedures or long-term antibiotic therapy.",
+     "Drugs and herbal remedies: Some herbal supplements (e.g., Echinacea, ginseng) may modulate immunity; certain drugs (phenytoin, carbamazepine) cause lymphadenopathy as a side effect—review medication history.",
+     "Alcohol excess: Can mask symptoms, impair liver metabolism of drugs (increasing toxicity), and predispose to secondary infections; counsel on reduction during treatment.",
+     "Kidney or liver failure: Dose-adjust antibiotics (e.g., macrolides, co-trimoxazole) and antituberculosis drugs; monitor renal function tests and LFTs regularly as accumulation increases adverse risk.",
+     "Age extremes: Children have more reactive/hyperplastic nodes; elderly have higher baseline lymph node size and higher incidence of malignancy—lower threshold for biopsy in both groups."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Management must be tailored to the biological and social context of the patient to ensure safety and efficacy.",
+    "b": [
+     "Children: Reactive lymphadenopathy is common; watchful waiting is appropriate for tender, mobile nodes with upper respiratory symptoms. Biopsy is reserved for persistent, painless, or fixed nodes to exclude lymphoma or metastasis.",
+     "Pregnancy: Clinical examination is safe; imaging with ultrasound is first-line. Staging laparotomy or mediastinoscopy is avoided unless essential; use lead shielding and limit radiation dose. Chemotherapy can be given in 2nd trimester with specialist care.",
+     "Elderly: Age-related lymph node enlargement is common; differentiate from malignancy by assessing consistency, fixation, and associated symptoms. Comorbidities (heart failure, diabetes) may mimic or mask lymphadenopathy; review medications for drug-induced causes.",
+     "People with HIV: All new lymphadenopathy should prompt HIV testing if status unknown. If CD4 <200, investigate for opportunistic infections. Initiate ART; if lymphadenopathy persists after 6 months of ART and immune recovery, evaluate for lymphoma.",
+     "Low-resource settings: Infections (TB, HIV, bacterial) are the commonest causes. Clinical diagnosis is often empiric—respond to treatment confirms the cause. GeneXpert Ultra on FNA/cervical nodes is the recommended initial test. Referral for histopathology may be limited; rely on treatment response and follow-up.",
+     "Travelers and migrants: Consider tropical infections (e.g., visceral leishmaniasis, malaria, dengue) if exposure history fits. Serology and rapid tests should be used alongside standard investigations. Malaria can present with generalized lymphadenopathy and should be excluded with RDT or microscopy.",
+     "Immunocompromised (post-transplant, on biologics): Higher risk for atypical infections (fungal, viral) and post-transplant lymphoproliferative disorder (PTLD). Maintain lower threshold for imaging and biopsy; coordinate with transplant infectious disease team."
+    ]
+   }
+  ],
+  "facts": [
+   "Lymphadenopathy is defined as lymph node enlargement >1 cm in the short axis.",
+   "Nodes >1 cm short axis are considered pathologically enlarged.",
+   "Localized lymphadenopathy affects one body region; generalized involves two or more regions.",
+   "Tender nodes suggest acute inflammation or infection; painless nodes raise suspicion for malignancy or granulomatous disease.",
+   "Fixed or matted nodes indicate local invasion or metastasis.",
+   "In low-resource settings, infections are the commonest cause of lymphadenopathy, including TB and HIV-related conditions.",
+   "Tuberculosis is the leading cause of chronic lymphadenopathy in East Africa.",
+   "HIV infection predisposes to atypical infections and lymphomas."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used for all active TB including lymph node TB."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define lymphadenopathy and state the size threshold used to define pathological enlargement.",
+    "a": "Lymphadenopathy is defined as lymph node enlargement >1 cm in the short axis, typically palpable and sometimes visible on imaging. Nodes >1 cm short axis are considered pathologically enlarged.",
+    "hot": true
+   },
+   {
+    "q": "A 25-year-old woman presents with painless cervical lymphadenopathy and night sweats. Excisional biopsy shows large binucleated cells expressing CD15 and CD30. What is the most likely diagnosis?",
+    "a": "Classic Hodgkin lymphoma. The large binucleated cells (Reed-Sternberg cells) expressing CD15 and CD30 are pathognomonic.",
+    "hot": true
+   },
+   {
+    "q": "A 7-year-old boy with a mediastinal mass >1/3 thoracic diameter and painful supraclavicular lymphadenopathy. What is the most likely diagnosis?",
+    "a": "Pediatric acute lymphoblastic leukemia (ALL) or lymphoma. Bronchogenic carcinoma is rare in this age group; the combination suggests a primary hematological malignancy.",
+    "hot": true
+   },
+   {
+    "q": "A 15-year-old adolescent presents with exudative pharyngitis, generalized lymphadenopathy, and splenomegaly. Heterophile antibody test is positive. Which viral family is responsible?",
+    "a": "Herpesviridae, specifically Epstein-Barr virus (EBV). The heterophile antibody test detects antibodies produced in response to EBV infection.",
+    "hot": true
+   },
+   {
+    "q": "A young adult presents with fever, severe fatigue, generalized lymphadenopathy, and splenomegaly. Paul-Bunnell heterophile test is negative. Which viral infection is most likely?",
+    "a": "Primary HIV infection or other viral infections such as cytomegalovirus (CMV) or parvovirus B19. Negative heterophile suggests non-EBV cause.",
+    "hot": true
+   },
+   {
+    "q": "A 6-year-old child presents with high fever, pharyngitis, conjunctivitis, and cervical lymphadenopathy after swimming in a public pool. Which structural characteristic explains resistance to chlorine?",
+    "a": "The causative agent is likely adenovirus. Adenoviruses are non-enveloped, icosahedral viruses with a hard protein capsid that confers environmental resistance, including to chlorine.",
+    "hot": true
+   },
+   {
+    "q": "An immunocompetent adult presents with severe pharyngitis, exudative tonsillitis, generalized lymphadenopathy, and atypical lymphocytes on peripheral blood smear. Which cellular receptor does the causative agent utilize for entry?",
+    "a": "CD21 (complement receptor 2). The causative agent is Epstein-Barr virus (EBV), which binds CD21 on B-cells to gain entry.",
+    "hot": true
+   },
+   {
+    "q": "A sexually active adult presents with painful genital vesicular lesions, tender inguinal lymphadenopathy, and systemic fever. Which viral replication feature accounts for lifelong persistence?",
+    "a": "Latency in neuronal ganglia. Herpes simplex virus (HSV) establishes lifelong persistence by establishing latency in sensory nerve ganglia after primary infection.",
+    "hot": true
+   },
+   {
+    "q": "A 2-year-old child has three weeks of unremitting daily fever, erythematous maculopapular rash, cervical lymphadenopathy, and cracked lips. What complication is echocardiography primarily looking for?",
+    "a": "Kawasaki disease coronary artery aneurysms. The classic presentation (fever, rash, lymphadenopathy, cracked lips/eyes) warrants echocardiography to detect coronary complications.",
+    "hot": true
+   },
+   {
+    "q": "A 11-year-old boy presents with bilateral cervical lymphadenopathy. Biopsy shows nodular sclerosing Hodgkin disease. Which feature indicates a poorer prognosis?",
+    "a": "Advanced Ann Arbor stage (e.g., Stage III/IV) or bulky disease. Bilateral cervical nodes indicate at least Stage II disease; advanced stage and bulky tumor are adverse prognostic factors.",
+    "hot": true
+   },
+   {
+    "q": "A 25-year-old woman presents with painless cervical lymphadenopathy. Chest X-ray shows bilateral hilar lymphadenopathy. What is the most common cause in young adults?",
+    "a": "Sarcoidosis. Bilateral hilar lymphadenopathy is the most common radiographic pattern of sarcoidosis, especially in young adults.",
+    "hot": true
+   },
+   {
+    "q": "How does lymph node TB differ from sarcoidosis on clinical examination?",
+    "a": "TB lymphadenopathy often presents as matted, fixed, tender nodes with sinus formation; sarcoidosis nodes are typically bilateral hilar, firm, non-tender, and lack caseous necrosis or sinus tracts.",
+    "hot": true
+   },
+   {
+    "q": "Why is GeneXpert mandatory in suspected TB lymphadenopathy in low-resource settings?",
+    "a": "GeneXpert detects Mycobacterium tuberculosis DNA and rifampicin resistance rapidly from fine-needle aspirate or node tissue, guiding appropriate early therapy.",
+    "hot": true
+   },
+   {
+    "q": "A patient with suspected sarcoidosis has an elevated ACE level. Why is ACE useful?",
+    "a": "Angiotensin-converting enzyme (ACE) is produced by granuloma-forming macrophages; elevated serum ACE supports sarcoidosis diagnosis but is non-specific and can be elevated in other granulomatous diseases.",
+    "hot": true
+   },
+   {
+    "q": "What chest X-ray finding suggests TB rather than sarcoidosis in a patient with bilateral hilar lymphadenopathy?",
+    "a": "Upper lobe predominance and presence of cavitary lesions or calcifications favor TB; diffuse bilateral hilar and mediastinal adenopathy without cavitation favors sarcoidosis.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "An 11-year-old boy presents with bilateral cervical lymphadenopathy; biopsy shows nodular sclerosing Hodgkin’s disease. Which of the following features indicates a poorer prognosis?",
+    "o": [
+     "A. Unilateral involvement",
+     "B. Nodular sclerosing histology",
+     "C. Advanced Ann Arbor stage",
+     "D. Young age at diagnosis"
+    ],
+    "a": 2,
+    "e": "Advanced Ann Arbor stage (III/IV) is an independent poor prognostic factor in Hodgkin lymphoma."
+   },
+   {
+    "q": "A 25-year-old woman presents with painless cervical lymphadenopathy and night sweats. Excisional lymph node biopsy shows large binucleated cells expressing CD15 and CD30. What is the most likely diagnosis?",
+    "o": [
+     "A. Diffuse large B-cell lymphoma",
+     "B. Classical Hodgkin lymphoma",
+     "C. Anaplastic large cell lymphoma",
+     "D. Burkitt lymphoma"
+    ],
+    "a": 1,
+    "e": "Large binucleated cells with CD15 and CD30 expression are characteristic of classical Hodgkin lymphoma."
+   },
+   {
+    "q": "In the context of the reticuloendothelial system, what is a key histological feature of reactive lymphadenopathy?",
+    "o": [
+     "A. Effacement of nodal architecture by sheets of neoplastic cells",
+     "B. Preservation of nodal architecture with expanded germinal centers",
+     "C. Caseous necrosis within follicles",
+     "D. Fibrosis and scarring without cellular infiltrate"
+    ],
+    "a": 1,
+    "e": "Reactive lymphadenopathy shows preserved architecture with expanded germinal centers due to antigenic stimulation."
+   },
+   {
+    "q": "A 7-year-old boy weighing 24 kg presents with painless right supraclavicular lymphadenopathy. Chest radiograph reveals a mediastinal mass measuring more than one-third of the thoracic diameter. Biopsy of the lymph node reveals malignant cells. What is the most likely diagnosis?",
+    "o": [
+     "A. Pediatric acute lymphoblastic leukemia",
+     "B. Bronchogenic carcinoma",
+     "C. Pediatric lymphoma or acute leukemia",
+     "D. Metastatic neuroblastoma"
+    ],
+    "a": 2,
+    "e": "The most likely diagnosis is pediatric lymphoma or acute leukemia; bronchogenic carcinoma is rare in this age group."
+   },
+   {
+    "q": "A 15-year-old adolescent presents with exudative pharyngitis, generalized lymphadenopathy, and splenomegaly. Heterophile antibody tests confirm the clinical diagnosis. The underlying agent belongs to a viral family characteristic of which feature?",
+    "o": [
+     "A. Double-stranded DNA genome",
+     "B. Icosahedral capsid without envelope",
+     "C. Enveloped virus with glycoproteins",
+     "D. Non-enveloped RNA virus"
+    ],
+    "a": 2,
+    "e": "The causative agent (Epstein-Barr virus) is an enveloped virus with glycoproteins facilitating host cell entry."
+   },
+   {
+    "q": "A 15-year-old presents with fatigue, exudative pharyngitis, and posterior cervical lymphadenopathy. A heterophile antibody test is positive. The viral genome driving this condition is characterized by:",
+    "o": [
+     "A. Linear double-stranded DNA",
+     "B. Circular single-stranded DNA",
+     "C. Linear single-stranded RNA",
+     "D. Inverted repeat structures"
+    ],
+    "a": 0,
+    "e": "Epstein-Barr virus has a linear double-stranded DNA genome that persists latently in B-cells."
+   },
+   {
+    "q": "A 2-year-old child is brought with a three-week history of unremitting daily fever, erythematous maculopapular rash, cervical lymphadenopathy, and cracked lips. Echocardiography is ordered primarily to detect which complication?",
+    "o": [
+     "A. Coronary artery aneurysms",
+     "B. Pulmonary hypertension",
+     "C. Pericardial effusion",
+     "D. Myocardial infarction"
+    ],
+    "a": 0,
+    "e": "Echocardiography is ordered primarily to detect coronary artery aneurysms, the most life-threatening complication of Kawasaki disease."
+   },
+   {
+    "q": "A 6-year-old child presents with high fever, pharyngitis, conjunctivitis, and cervical lymphadenopathy after swimming in a public pool. Which structural characteristic of the causative agent explains its resistance to chlorinated water?",
+    "o": [
+     "A. Capsid composed of viral protein 1 (VP1)",
+     "B. Non-enveloped icosahedral structure",
+     "C. Ability to form spores",
+     "D. High mutation rate in surface antigens"
+    ],
+    "a": 1,
+    "e": "Adenovirus is non-enveloped with an icosahedral structure, making it resistant to chlorine and common disinfectants."
+   },
+   {
+    "q": "A young adult presents with fever, severe fatigue, generalized lymphadenopathy, and splenomegaly. A Paul-Bunnell heterophile antibody test is negative. Which underlying viral infection is most likely responsible?",
+    "o": [
+     "A. Cytomegalovirus (CMV) infection",
+     "B. Hepatitis A virus",
+     "C. Influenza virus",
+     "D. Rhinovirus"
+    ],
+    "a": 0,
+    "e": "CMV infection can cause infectious mononucleosis-like syndrome with a negative heterophile antibody test."
+   }
+  ],
+  "cases": [
+   {
+    "v": "An 11-year-old boy presents with a painless, progressively enlarging right cervical lymph node of 3 months duration. There is no fever, weight loss, or night sweats. Examination reveals a firm, mobile node >2 cm. What is the most likely diagnosis and next step in management?",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Nodular sclerosing Hodgkin lymphoma is the most likely diagnosis given the painless lymphadenopathy in an adolescent."
+     },
+     {
+      "q": "Which investigation is essential to confirm the diagnosis?",
+      "a": "Excisional lymph node biopsy is essential for histopathological diagnosis and staging."
+     },
+     {
+      "q": "What Ann Arbor stage would this patient likely have?",
+      "a": "Stage I (single lymph node region involved)."
+     }
+    ]
+   },
+   {
+    "v": "A 25-year-old woman presents with painless generalized lymphadenopathy for 6 months, night sweats, and a 5 kg weight loss. Examination reveals matted, firm nodes in the cervical and axillary regions. Temperature is 37.8°C. What is the most likely diagnosis and red flag finding on examination?",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "The most likely diagnosis is lymphoma (Hodgkin or non-Hodgkin), given painless generalized lymphadenopathy with B symptoms."
+     },
+     {
+      "q": "What examination finding is a red flag suggesting local invasion or metastasis?",
+      "a": "Fixed or matted nodes on examination suggest local invasion or metastasis and worsen prognosis."
+     },
+     {
+      "q": "Which investigation would help differentiate between Hodgkin and non-Hodgkin lymphoma?",
+      "a": "Immunophenotyping (CD15/CD30 for Hodgkin, surface immunoglobulin for non-Hodgkin) on biopsy helps differentiate subtypes."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Stating bilateral cervical nodes are Stage I; they involve multiple regions and are at least Stage II.",
+   "Assuming all painless lymphadenopathy is malignancy; granulomatous disease (e.g., TB) is also painless.",
+   "Fixed nodes always indicate metastasis; they can also occur in chronic tuberculosis or lymphoma.",
+   "Ignoring HIV status in a patient with persistent lymphadenopathy; HIV predisposes to atypical infections and lymphomas.",
+   "Misinterpreting tender nodes as always bacterial; viral infections (e.g., EBV) can also cause tender nodes.",
+   "Omitting Ann Arbor staging in lymphoma; stage dictates prognosis and treatment intensity.",
+   "Failing to request GeneXpert MTB/RIF in suspected TB lymphadenopathy in high-prevalence settings.",
+   "Assuming supraclavicular nodes in a child are always bronchogenic carcinoma; paediatric lymphoma or leukemia must be excluded."
+  ],
+  "exam": [
+   "Define lymphadenopathy and state the size threshold used to define pathological enlargement. — Lymphadenopathy is defined as lymph node enlargement >1 cm in the short axis, typically palpable and sometimes visible on imaging. Nodes >1 cm short axis are considered pathologically enlarged.",
+   "A 25-year-old woman presents with painless cervical lymphadenopathy and night sweats. Excisional biopsy shows large binucleated cells expressing CD15 and CD30. What is the most likely diagnosis? — Classic Hodgkin lymphoma. The large binucleated cells (Reed-Sternberg cells) expressing CD15 and CD30 are pathognomonic.",
+   "A 7-year-old boy with a mediastinal mass >1/3 thoracic diameter and painful supraclavicular lymphadenopathy. What is the most likely diagnosis? — Pediatric acute lymphoblastic leukemia (ALL) or lymphoma. Bronchogenic carcinoma is rare in this age group; the combination suggests a primary hematological malignancy.",
+   "A 15-year-old adolescent presents with exudative pharyngitis, generalized lymphadenopathy, and splenomegaly. Heterophile antibody test is positive. Which viral family is responsible? — Herpesviridae, specifically Epstein-Barr virus (EBV). The heterophile antibody test detects antibodies produced in response to EBV infection.",
+   "A young adult presents with fever, severe fatigue, generalized lymphadenopathy, and splenomegaly. Paul-Bunnell heterophile test is negative. Which viral infection is most likely? — Primary HIV infection or other viral infections such as cytomegalovirus (CMV) or parvovirus B19. Negative heterophile suggests non-EBV cause.",
+   "A 6-year-old child presents with high fever, pharyngitis, conjunctivitis, and cervical lymphadenopathy after swimming in a public pool. Which structural characteristic explains resistance to chlorine? — The causative agent is likely adenovirus. Adenoviruses are non-enveloped, icosahedral viruses with a hard protein capsid that confers environmental resistance, including to chlorine.",
+   "An immunocompetent adult presents with severe pharyngitis, exudative tonsillitis, generalized lymphadenopathy, and atypical lymphocytes on peripheral blood smear. Which cellular receptor does the causative agent utilize for entry? — CD21 (complement receptor 2). The causative agent is Epstein-Barr virus (EBV), which binds CD21 on B-cells to gain entry.",
+   "A sexually active adult presents with painful genital vesicular lesions, tender inguinal lymphadenopathy, and systemic fever. Which viral replication feature accounts for lifelong persistence? — Latency in neuronal ganglia. Herpes simplex virus (HSV) establishes lifelong persistence by establishing latency in sensory nerve ganglia after primary infection.",
+   "A 2-year-old child has three weeks of unremitting daily fever, erythematous maculopapular rash, cervical lymphadenopathy, and cracked lips. What complication is echocardiography primarily looking for? — Kawasaki disease coronary artery aneurysms. The classic presentation (fever, rash, lymphadenopathy, cracked lips/eyes) warrants echocardiography to detect coronary complications.",
+   "A 11-year-old boy presents with bilateral cervical lymphadenopathy. Biopsy shows nodular sclerosing Hodgkin disease. Which feature indicates a poorer prognosis? — Advanced Ann Arbor stage (e.g., Stage III/IV) or bulky disease. Bilateral cervical nodes indicate at least Stage II disease; advanced stage and bulky tumor are adverse prognostic factors.",
+   "A 25-year-old woman presents with painless cervical lymphadenopathy. Chest X-ray shows bilateral hilar lymphadenopathy. What is the most common cause in young adults? — Sarcoidosis. Bilateral hilar lymphadenopathy is the most common radiographic pattern of sarcoidosis, especially in young adults.",
+   "How does lymph node TB differ from sarcoidosis on clinical examination? — TB lymphadenopathy often presents as matted, fixed, tender nodes with sinus formation; sarcoidosis nodes are typically bilateral hilar, firm, non-tender, and lack caseous necrosis or sinus tracts.",
+   "Why is GeneXpert mandatory in suspected TB lymphadenopathy in low-resource settings? — GeneXpert detects Mycobacterium tuberculosis DNA and rifampicin resistance rapidly from fine-needle aspirate or node tissue, guiding appropriate early therapy.",
+   "A patient with suspected sarcoidosis has an elevated ACE level. Why is ACE useful? — Angiotensin-converting enzyme (ACE) is produced by granuloma-forming macrophages; elevated serum ACE supports sarcoidosis diagnosis but is non-specific and can be elevated in other granulomatous diseases."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }

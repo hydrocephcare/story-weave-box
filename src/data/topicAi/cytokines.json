@@ -351,5 +351,406 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: History and Examination",
+    "p": "A focused clinical assessment helps characterise the systemic inflammatory response and distinguish infection-driven cytokine release from other mimics. In low-resource settings, rely on history, vital signs, and simple bedside tests before investing in expensive assays.",
+    "b": [
+     "Ask about the onset and character of fever: note if it is continuous, remitting, or intermittent; rigors suggest bacterial sepsis; night sweats suggest TB or malignancy.",
+     "Document the duration of symptoms: acute onset (<7 days) often signals sepsis or severe infection; subacute/chronic (>2 weeks) suggests autoimmune disease, TB, or malignancy.",
+     "Identify risk factors: recent surgery, trauma, travel to malaria-endemic areas, HIV status, or chronic illnesses like diabetes.",
+     "Review medication history: new biologics, antibiotics, or antimalarials can trigger drug-induced cytokine storms.",
+     "Examine for vital sign abnormalities: record temperature, heart rate, respiratory rate, and blood pressure; tachycardia and tachypnoea are early markers of severity.",
+     "Look for specific signs of end-organ damage: pallor (anaemia), jaundice (liver involvement), peripheral oedema (cardiac failure or nephrotic syndrome), and cyanosis (hypoxia).",
+     "Inspect the skin and mucous membranes: a maculopapular rash may suggest viral exanthem or Kawasaki disease; oral ulcers may suggest autoimmune conditions; petechiae or purpura may indicate DIC or severe sepsis.",
+     "Assess fluid status: look for signs of capillary leak (distant heart sounds, jugular venous distension without obvious cardiac disease) versus hypovolemia (dry mucous membranes, poor skin turgor)."
+    ]
+   },
+   {
+    "h": "Investigations and How to Read Them",
+    "p": "Laboratory investigations in low-resource hospitals must be interpreted dynamically; a single static value rarely changes management without clinical context. Prioritise tests that are available and affordable.",
+    "b": [
+     "[object Object]",
+     "[object Object]",
+     "[object Object]",
+     "[object Object]",
+     "[object Object]",
+     "[object Object]",
+     "[object Object]",
+     "[object Object]"
+    ]
+   },
+   {
+    "h": "Diagnosis, Staging and Severity",
+    "p": "Cytokine-driven syndromes are diagnosed clinically by recognising patterns of organ dysfunction and response to triggers. There is no single diagnostic test; criteria integrate history, examination, and available labs.",
+    "b": [
+     "Sepsis-3 definition: Life-threatening organ dysfunction caused by a dysregulated host response to infection. Suspect sepsis if a patient has an infection AND acute change in SOFA score >=2 (altered mentation, SBP<=100, RR>=22, or platelet count<=100).",
+     "Systemic inflammatory response syndrome (SIRS) criteria (historical): Fever >38°C or <36°C, HR >90, RR >20 or PaCO2<32, WBC >12k or <4k. Note: SIRS is sensitive but non-specific; sepsis is the preferred modern framework.",
+     "Cytokine storm: Extreme elevation of IL-6, TNF-α, and IFN-γ, typically with rapid clinical deterioration, multi-organ failure, and very high ferritin (>500 µg/L). Often triggered by sepsis, CAR-T therapy, or severe COVID-19.",
+     "Macrophage activation syndrome (MAS): A complication of autoimmune diseases (especially Still's disease) or HLH. Criteria: Fever, splenomegaly, cytopenias (>=2 lineages), hyperferritinemia (>500 µg/L), elevated triglycerides, low fibrinogen, and neurological symptoms.",
+     "Severe malaria: Define by presence of any danger signs (altered consciousness, severe anaemia Hb<5g/dL, respiratory distress, acidosis, hyperparasitaemia >5%). Cytokine profile: High TNF-α and IFN-γ drive pathology.",
+     "Staging sepsis-associated ARDS: Mild (PaO2/FiO2 200-300), Moderate (100-200), Severe (<100). Prone positioning and low tidal volume ventilation are cornerstones."
+    ]
+   },
+   {
+    "h": "Look-alike Conditions",
+    "p": "Many conditions mimic cytokine-driven syndromes. A structured differential prevents misdiagnosis and unnecessary interventions, especially when lab support is limited.",
+    "b": [
+     "[object Object]",
+     "[object Object]",
+     "[object Object]",
+     "[object Object]",
+     "[object Object]"
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Begin with rapid assessment and supportive care, then target the underlying trigger. In low‑resource settings, use clinical judgment and simple tests to guide escalation.",
+    "b": [
+     "1. Immediate airway, breathing, circulation; give oxygen if SpO2 <94%",
+     "2. Start broad‑spectrum IV antibiotics if bacterial sepsis suspected; avoid monotherapy",
+     "3. Administer IV fluids cautiously—30 mL/kg over 1 h, reassess haemodynamics",
+     "5. Consider IL‑6 blockade (tocilizumab) in cytokine storm with high IL‑6 and organ failure",
+     "6. Monitor lactate, urine output, and mental status every 4 h",
+     "7. Escalate to ICU or refer when hypotension >30 mmHg despite fluids, or organ dysfunction (renal, hepatic, respiratory) develops",
+     "8. Discontinue unnecessary antibiotics once culture results negative and patient stabilises"
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Know the main adverse effects of cytokine‑targeted therapies and how to manage them.",
+    "b": [
+     "Corticosteroids: hyperglycaemia, hypertension, GI bleeding—check glucose, BP, and give proton pump inhibitor",
+     "Tocilizumab: neutropenia, transaminitis—monitor CBC and LFTs weekly",
+     "IV antibiotics: nephrotoxicity, ototoxicity—adjust dose in renal failure, monitor creatinine",
+     "Fluid overload: pulmonary oedema—use diuretics if pulmonary infiltrates worsen",
+     "Allergic reactions: rash, anaphylaxis—have epinephrine ready"
+    ],
+    "t": [
+     {
+      "a": "Neutropenia",
+      "b": "Hold IL‑6 blocker, start G‑CSF if ANC <500"
+     },
+     {
+      "a": "Transaminitis",
+      "b": "Pause IL‑6 blocker, repeat LFTs; resume if <2× ULN"
+     },
+     {
+      "a": "Hyperglycaemia",
+      "b": "Insulin sliding scale; avoid high‑dose steroids if possible"
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escal",
+    "p": "Recognise early warning signs that require higher care or specialist input.",
+    "b": [
+     "Severe hypoxaemia (SpO2 <88%) despite high‑flow O2—intubate",
+     "Refractory hypotension after fluids—start vasopressors, consider adrenal insufficiency",
+     "Acute kidney injury (creatinine rise >50% from baseline)—nephrology consult",
+     "Thromboembolic events—screen for DVT/PE, start anticoagulation if safe",
+     "Cytokine‑driven haemophagocytic lymphohistiocytosis—refer to haematology"
+    ],
+    "t": [
+     {
+      "a": "ARDS",
+      "b": "Prone positioning and low tidal volume ventilation"
+     },
+     {
+      "a": "Coagulopathy",
+      "b": "LMWH prophylaxis unless active bleeding"
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Co‑morbidities and external factors alter presentation, labs and treatment choices.",
+    "b": [
+     "HIV: may blunt cytokine response; use ART and consider opportunistic infections",
+     "TB: co‑infection can mimic cytokine storm; start anti‑TB before immunosuppression",
+     "Malnutrition: low albumin affects drug binding; adjust doses",
+     "Pregnancy: avoid teratogenic drugs; use steroids cautiously",
+     "Diabetes: steroids worsen glucose; monitor closely",
+     "Herbal remedies: some have anti‑inflammatory effects—ask patient",
+     "Alcohol: hepatotoxicity limits use of hepatically metabolised drugs",
+     "Kidney failure: dose adjust antibiotics and IL‑6 blockers",
+     "Liver failure: avoid hepatotoxic agents",
+     "Elderly: higher sensitivity to fluids and steroids; monitor for delirium"
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Tailor management for vulnerable populations where resources may be limited.",
+    "b": [
+     "Children: use weight‑based dosing; prefer hydrocortisone over methylprednisolone",
+     "Pregnancy: avoid tocilizumab after 20 weeks; use steroids and antibiotics with safety record",
+     "Elderly: start lower fluid volumes; monitor for falls and delirium",
+     "HIV patients: ensure ART adherence; consider drug–drug interactions with antiretrovirals",
+     "Low‑resource settings: use clinical scoring (qSOFA) to triage; rely on CRP and procalcitonin if available; use generic antibiotics",
+     "Vaccination status: ensure influenza and pneumococcal vaccines to reduce trigger risk"
+    ]
+   }
+  ],
+  "facts": [
+   "Cytokines are glycoproteins or peptides produced mainly by leukocytes, endothelial cells, and fibroblasts",
+   "Proteins released by immune cells to signal other cells",
+   "Act via cell surface receptors with associated JAK-STAT pathways",
+   "Include interleukins, interferons, and tumor necrosis factors",
+   "Induce fever, acute-phase proteins, and leukocyte recruitment",
+   "Elevated in sepsis, autoimmune disease, and malignancy",
+   "Measured in pg/mL; rapid point-of-care assays limited in low-resource settings",
+   "Cytokine levels correlate with disease severity but are non-specific; patterns rather than single values guide",
+   "Cytokine storm: extreme IL-6, TNF-α surge in sepsis or COVID-19",
+   "Procalcitonin helps distinguish bacterial vs viral triggers"
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen for active tuberculosis."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define cytokines and give three examples of their sources in the body.",
+    "a": "Cytokines are glycoproteins or peptides secreted by immune cells, endothelial cells, and fibroblasts to mediate cell signaling. Three sources: leukocytes (e.g., macrophages, T cells), endothelial cells, and fibroblasts.",
+    "hot": true
+   },
+   {
+    "q": "A patient with sepsis has a procalcitonin of 8 ng/mL. What does this suggest and what would you do next?",
+    "a": "A procalcitonin >0.5 ng/mL strongly suggests a bacterial trigger. The next step is to obtain blood cultures and start empiric broad-spectrum antibiotics after cultures are taken.",
+    "hot": true
+   },
+   {
+    "q": "Why are fluid boluses given cautiously in sepsis?",
+    "a": "Sepsis causes capillary leak and endothelial activation; aggressive fluid resuscitation can worsen tissue edema and organ dysfunction, particularly in the lungs (fluid-overload ARDS).",
+    "hot": true
+   },
+   {
+    "q": "What distinguishes a cytokine storm from a simple infection?",
+    "a": "A cytokine storm is an extreme, dysregulated surge of multiple cytokines (e.g., IL-6, TNF-α) causing multi-organ failure, whereas a simple infection is controlled by the immune system without this massive systemic spill-over.",
+    "hot": true
+   },
+   {
+    "q": "Which acute-phase reactant is most useful to monitor inflammation severity in a low-resource hospital?",
+    "a": "C-reactive protein (CRP) is the most practical acute-phase reactant; it rises within 6–8 hours of inflammation and correlates with severity, unlike procalcitonin which requires more expensive assays.",
+    "hot": true
+   },
+   {
+    "q": "Why are corticosteroids reserved for specific cytokine-driven syndromes rather than used routinely in sepsis?",
+    "a": "Corticosteroids are reserved for conditions like macrophage activation syndrome (MAS) or severe COVID-19 ARDS where the cytokine cascade is hyperinflammatory; in routine sepsis, they may impair bacterial clearance and increase mortality.",
+    "hot": true
+   },
+   {
+    "q": "A febrile child has ferritin 620 µg/L. What syndrome must be excluded?",
+    "a": "Ferritin >500 µg/L in a febrile patient suggests macrophage activation syndrome (MAS) or secondary haemophagocytic lymphohistiocytosis (HLH), requiring urgent specialist referral.",
+    "hot": true
+   },
+   {
+    "q": "Why is high-flow oxygen or prone positioning used in severe cytokine-mediated ARDS?",
+    "a": "Cytokine-mediated ARDS involves diffuse alveolar damage and shunt; high-flow oxygen and prone positioning improve ventilation-perfusion matching and recruit collapsed lung units.",
+    "hot": true
+   },
+   {
+    "q": "Which cytokine is most implicated in fibrotic lung disease with honey-combing on biopsy?",
+    "a": "Transforming growth factor-beta (TGF-β) is the key cytokine driving fibroblast proliferation and extracellular matrix deposition in pulmonary fibrosis."
+   },
+   {
+    "q": "A 70-year-old smoker has a painless firm cervical lymph node; biopsy shows Reed-Sternberg cells CD15/CD30 positive. Which cytokine is most responsible for the characteristic lymph node microenvironment?",
+    "a": "IL-13 is the cytokine most associated with the characteristic microenvironment of classical Hodgkin lymphoma, supporting Reed-Sternberg cell survival."
+   },
+   {
+    "q": "Which cytokine is NOT part of the initial pro-inflammatory response?",
+    "a": "IL-10 is an anti-inflammatory cytokine that suppresses the pro-inflammatory response; it is not part of the initial inflammatory burst."
+   },
+   {
+    "q": "A 25-year-old male has a deficiency affecting the common gamma chain shared by several cytokine receptors. Which cytokine signaling pathway will remain completely functional?",
+    "a": "Signaling pathways using receptors that do not share the common gamma chain (e.g., TGF-β, IL-1 family) will remain functional; the common gamma chain is essential for IL-2, IL-4, IL-7, IL-9, and IL-15."
+   },
+   {
+    "q": "A researcher measures cytokine profiles in a patient with helminth infection. Which cytokine set is characteristically secreted by polarized Th2 cells to combat this parasite?",
+    "a": "Th2 cells secrete IL-4, IL-5, and IL-13; IL-5 eosinophil activation and IL-13 mucus production are key for helminth expulsion."
+   },
+   {
+    "q": "A patient infected with an intracellular bacterium has activated NK cells. Which primary cytokine secreted by macrophages activates NK cells?",
+    "a": "Interferon-gamma (IFN-γ) secreted by activated macrophages is the primary cytokine that activates and enhances NK cell cytotoxicity against intracellular pathogens."
+   },
+   {
+    "q": "A 67-year-old man presents with progressive fatigue, pallor, and hepatosplenomegaly; bone marrow shows hypercellularity with panmyelosis and megakaryocytic atypia. Which cytokine dysregulation is most likely?",
+    "a": "This presentation is consistent with essential thrombocythaemia; JAK2 V617F mutation leads to constitutive activation of the JAK-STAT pathway, driving excessive megakaryopoiesis."
+   },
+   {
+    "q": "In a delayed-type hypersensitivity reaction, macrophages are activated by cytokines released from T cells. Which cytokine is primarily responsible?",
+    "a": "Interferon-gamma (IFN-γ) released by Th1 cells is the primary cytokine that activates macrophages in delayed-type hypersensitivity and intracellular killing."
+   },
+   {
+    "q": "A patient with severe combined immunodeficiency (SCID) due to a defect in the common gamma chain lacks functional T and NK cells. Which cytokine signaling pathway is primarily disrupted?",
+    "a": "The common gamma chain (γc) is shared by receptors for IL-2, IL-4, IL-7, IL-9, and IL-15; its disruption abrogates signaling for these cytokines, blocking T and NK cell development and function."
+   },
+   {
+    "q": "Which skin sign suggests macrophage activation syndrome (MAS)?",
+    "a": "Generalized petechiae or purpuric rash due to coagulopathy and endothelial damage; skin findings are non-specific but may accompany cytopenias in MAS."
+   },
+   {
+    "q": "Why is empiric antifungal therapy sometimes added in severe cytokine syndromes?",
+    "a": "In severe cytokine-driven critical illness (e.g., MAS, COVID-19 ARDS), mucosal barrier breakdown and immune dysregulation increase the risk of invasive fungal infection; empiric coverage is added if risk factors are present."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 45-year-old male presents with fever, hypotension, and rash 3 days after surgery. Which cytokine is most likely driving the initial septic shock?",
+    "o": [
+     "A. IL-10",
+     "B. IL-1β",
+     "C. TGF-β",
+     "D. IL-4"
+    ],
+    "a": 1,
+    "e": "IL-1β and TNF-α are the principal pyrogenic cytokines released early in bacterial sepsis"
+   },
+   {
+    "q": "A patient with suspected bacterial sepsis has a procalcitonin level of 8.2 ng/mL. What does this most likely indicate?",
+    "o": [
+     "A. Viral infection",
+     "B. Non-infectious sterile inflammation",
+     "C. Bacterial infection",
+     "D. Fungal infection"
+    ],
+    "a": 2,
+    "e": "Procalcitonin is markedly elevated in bacterial sepsis and helps distinguish it from viral infections"
+   },
+   {
+    "q": "In a patient with severe malaria, which cytokine is most strongly associated with increased mortality?",
+    "o": [
+     "A. IL-4",
+     "B. IL-10",
+     "C. High IL-6",
+     "D. IFN-γ"
+    ],
+    "a": 2,
+    "e": "High IL-6 predicts mortality in severe malaria due to its role in hyperinflammation"
+   },
+   {
+    "q": "Ferritin > 500 µg/L in a febrile patient suggests which condition?",
+    "o": [
+     "A. Simple viral fever",
+     "B. Iron deficiency anemia",
+     "C. Macrophage activation syndrome",
+     "D. Thalassemia"
+    ],
+    "a": 2,
+    "e": "Ferritin > 500 µg/L is a key marker for macrophage activation syndrome (MAS)"
+   },
+   {
+    "q": "A patient presents with fever, rigors, and capillary leak. Which cytokine pair is predominantly responsible for these early septic signs?",
+    "o": [
+     "A. IL-4 and IL-5",
+     "B. TNF-α and IL-1β",
+     "C. IL-10 and TGF-β",
+     "D. IFN-α and IFN-β"
+    ],
+    "a": 1,
+    "e": "TNF-α and IL-1β are the principal pyrogenic cytokines causing fever and capillary leak in sepsis"
+   },
+   {
+    "q": "Which cytokine is primarily responsible for driving Th17 differentiation and neutrophil recruitment?",
+    "o": [
+     "A. IL-12",
+     "B. IL-23",
+     "C. IL-17",
+     "D. IL-1β"
+    ],
+    "a": 1,
+    "e": "IL-23 stabilizes and maintains the Th17 phenotype, promoting neutrophil recruitment"
+   },
+   {
+    "q": "A researcher studying helminth infection expects which cytokine profile from polarized Th2 cells?",
+    "o": [
+     "A. IFN-γ and IL-12",
+     "B. IL-4 and IL-5",
+     "C. TNF-α and IL-1β",
+     "D. IL-17 and IL-22"
+    ],
+    "a": 1,
+    "e": "Th2 cells characteristically secrete IL-4, IL-5, and IL-13 to combat helminths"
+   },
+   {
+    "q": "A patient with suspected cytokine release syndrome from CAR-T therapy has high IL-6. Which single-agent blockade is most established?",
+    "o": [
+     "A. Anti-TNF-α",
+     "B. Anti-IL-6 receptor",
+     "C. Anti-IFN-γ",
+     "D. Anti-IL-17"
+    ],
+    "a": 1,
+    "e": "Anti-IL-6 receptor (e.g., tocilizumab) is the established blockade for severe CAR-T cytokine syndrome"
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28-year-old male develops high fever, rigors, and hypotension 6 hours after a motorbike accident requiring surgery. He has been in the high-dependency unit.",
+    "qs": [
+     {
+      "q": "Which cytokine pair is most likely responsible for his fever and capillary leak?",
+      "a": "TNF-α and IL-1β are the principal pyrogenic cytokines released in response to tissue injury and bacterial endotoxin, acting on the hypothalamus and endothelium."
+     },
+     {
+      "q": "Why should fluid boluses be given cautiously in this setting?",
+      "a": "Endothelial activation causes capillary leak; aggressive fluids may worsen tissue edema and pulmonary oedema in sepsis."
+     },
+     {
+      "q": "Which acute-phase reactant would you request to help distinguish bacterial from viral cause?",
+      "a": "Procalcitonin; a markedly elevated level supports a bacterial trigger, whereas viral infections typically show lower values."
+     }
+    ]
+   },
+   {
+    "v": "A 67-year-old man presents with progressive fatigue, pallor, and hepatosplenomegaly. Examination reveals pallor and a palpable spleen 4 cm below the costal margin. Labs show Hb 9.2 g/dL, platelets 85×10⁹/L, WBC 4.1×10⁹/L. Reticulocyte count is low. Bone marrow biopsy shows hypercellular marrow with marked panmyelosis and megakaryocytic atypia.",
+    "qs": [
+     {
+      "q": "Which cytokine is most implicated in the bone marrow fibrosis and megakaryocytic atypia seen here?",
+      "a": "High IL-6 and TNF-α drive the fibrotic and dysplastic changes in the marrow; ferritin > 500 µg/L would suggest secondary macrophage activation syndrome."
+     },
+     {
+      "q": "What is the most likely underlying diagnosis?",
+      "a": "This presentation is consistent with primary myelofibrosis or a myeloproliferative neoplasm with fibrosis, where dysregulated cytokines cause marrow scarring."
+     },
+     {
+      "q": "Which acute-phase reactant would help assess disease severity and guide monitoring?",
+      "a": "Ferritin and CRP; ferritin > 500 µg/L raises suspicion for macrophage activation syndrome complicating the marrow failure."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming a single cytokine level can diagnose the specific infection; cytokine patterns are more informative than isolated values",
+   "Ignoring that procalcitonin is more reliable than cytokine panels for distinguishing bacterial vs viral triggers in routine practice",
+   "Failing to recognise that ferritin > 500 µg/L in a febrile patient warrants exclusion of macrophage activation syndrome",
+   "Overtreating simple viral fevers with anti-cytokine biologics without investigating the underlying trigger",
+   "Misinterpreting a rising cytokine trend as progression when it may reflect resolving inflammation or assay variability",
+   "Using cytokine measurements to guide fluid resuscitation in sepsis without considering capillary leak and organ dysfunction",
+   "Assuming cytokine storm is identical across all contexts; sepsis, CAR-T, and COVID-19 have distinct cytokine profiles",
+   "Neglecting to correlate cytokine data with clinical findings; laboratory results must always be interpreted in the context of the patient"
+  ],
+  "exam": [
+   "Define cytokines and give three examples of their sources in the body. — Cytokines are glycoproteins or peptides secreted by immune cells, endothelial cells, and fibroblasts to mediate cell signaling. Three sources: leukocytes (e.g., macrophages, T cells), endothelial cells, and fibroblasts.",
+   "A patient with sepsis has a procalcitonin of 8 ng/mL. What does this suggest and what would you do next? — A procalcitonin >0.5 ng/mL strongly suggests a bacterial trigger. The next step is to obtain blood cultures and start empiric broad-spectrum antibiotics after cultures are taken.",
+   "Why are fluid boluses given cautiously in sepsis? — Sepsis causes capillary leak and endothelial activation; aggressive fluid resuscitation can worsen tissue edema and organ dysfunction, particularly in the lungs (fluid-overload ARDS).",
+   "What distinguishes a cytokine storm from a simple infection? — A cytokine storm is an extreme, dysregulated surge of multiple cytokines (e.g., IL-6, TNF-α) causing multi-organ failure, whereas a simple infection is controlled by the immune system without this massive systemic spill-over.",
+   "Which acute-phase reactant is most useful to monitor inflammation severity in a low-resource hospital? — C-reactive protein (CRP) is the most practical acute-phase reactant; it rises within 6–8 hours of inflammation and correlates with severity, unlike procalcitonin which requires more expensive assays.",
+   "Why are corticosteroids reserved for specific cytokine-driven syndromes rather than used routinely in sepsis? — Corticosteroids are reserved for conditions like macrophage activation syndrome (MAS) or severe COVID-19 ARDS where the cytokine cascade is hyperinflammatory; in routine sepsis, they may impair bacterial clearance and increase mortality.",
+   "A febrile child has ferritin 620 µg/L. What syndrome must be excluded? — Ferritin >500 µg/L in a febrile patient suggests macrophage activation syndrome (MAS) or secondary haemophagocytic lymphohistiocytosis (HLH), requiring urgent specialist referral.",
+   "Why is high-flow oxygen or prone positioning used in severe cytokine-mediated ARDS? — Cytokine-mediated ARDS involves diffuse alveolar damage and shunt; high-flow oxygen and prone positioning improve ventilation-perfusion matching and recruit collapsed lung units.",
+   "Which cytokine is most implicated in fibrotic lung disease with honey-combing on biopsy? — Transforming growth factor-beta (TGF-β) is the key cytokine driving fibroblast proliferation and extracellular matrix deposition in pulmonary fibrosis.",
+   "A 70-year-old smoker has a painless firm cervical lymph node; biopsy shows Reed-Sternberg cells CD15/CD30 positive. Which cytokine is most responsible for the characteristic lymph node microenvironment? — IL-13 is the cytokine most associated with the characteristic microenvironment of classical Hodgkin lymphoma, supporting Reed-Sternberg cell survival.",
+   "Which cytokine is NOT part of the initial pro-inflammatory response? — IL-10 is an anti-inflammatory cytokine that suppresses the pro-inflammatory response; it is not part of the initial inflammatory burst.",
+   "A 25-year-old male has a deficiency affecting the common gamma chain shared by several cytokine receptors. Which cytokine signaling pathway will remain completely functional? — Signaling pathways using receptors that do not share the common gamma chain (e.g., TGF-β, IL-1 family) will remain functional; the common gamma chain is essential for IL-2, IL-4, IL-7, IL-9, and IL-15.",
+   "A researcher measures cytokine profiles in a patient with helminth infection. Which cytokine set is characteristically secreted by polarized Th2 cells to combat this parasite? — Th2 cells secrete IL-4, IL-5, and IL-13; IL-5 eosinophil activation and IL-13 mucus production are key for helminth expulsion.",
+   "A patient infected with an intracellular bacterium has activated NK cells. Which primary cytokine secreted by macrophages activates NK cells? — Interferon-gamma (IFN-γ) secreted by activated macrophages is the primary cytokine that activates and enhances NK cell cytotoxicity against intracellular pathogens."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }
