@@ -8,6 +8,7 @@ import { createClient, SupabaseAuthAdapter } from "@neondatabase/neon-js";
 import type { Database } from "./types";
 import { NEON_AUTH_URL, NEON_DATA_API_URL } from "@/lib/neon-config";
 import { readPlan } from "@/lib/edge-cache-rules";
+import { isGuest } from "@/lib/signedInFlag";
 import { fallbackKey, freshRead, recallRead, rememberRead } from "@/lib/read-fallback";
 
 // Cloudflare Pages evaluates server bundles in a restricted global scope.
@@ -126,6 +127,19 @@ const retryTransientRead: typeof fetch = async (input, init) => {
     if (inflightReads.get(key) === request) inflightReads.delete(key);
   }
 };
+/** Public lists are the same for every guest, so they are asked for at once instead of after the sign-in check. */
+const guestFirst = (withToken: typeof fetch): typeof fetch => async (input, init) => {
+  const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
+  const method = String(init?.method || (typeof Request !== "undefined" && input instanceof Request ? input.method : "GET")).toUpperCase();
+  if (method === "GET" && typeof location !== "undefined" && /^https?:/.test(location.origin) && url.startsWith(NEON_DATA_API_URL + "/") && isGuest()) {
+    const parsed = new URL(url);
+    if (readPlan(parsed.pathname.split("/rest/v1/")[1] || "", parsed.searchParams, "")?.scope === "shared") {
+      const response = await retryTransientRead(input, init);
+      if (response.status !== 401 && response.status !== 403) return response;
+    }
+  }
+  return withToken(input, init);
+};
 let neonClient: NeonClient | undefined;
 const getNeonClient = (): NeonClient => {
   if (!neonClient) {
@@ -133,6 +147,8 @@ const getNeonClient = (): NeonClient => {
       auth: { adapter: SupabaseAuthAdapter(), url: NEON_AUTH_URL, allowAnonymous: true },
       dataApi: { url: NEON_DATA_API_URL, options: { global: { fetch: retryTransientRead } } },
     });
+    const rest = neonClient as unknown as { fetch?: typeof fetch };
+    if (rest.fetch) rest.fetch = guestFirst(rest.fetch);
   }
   return neonClient;
 };

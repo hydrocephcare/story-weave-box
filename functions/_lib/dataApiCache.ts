@@ -10,6 +10,20 @@ import { readPlan } from "../../src/lib/edge-cache-rules.ts";
 
 const UPSTREAM = "https://ep-dry-haze-benks3ew.apirest.c-9.us-east-2.aws.neon.tech/neondb/rest/v1";
 const KEEP_SECONDS = 7 * 24 * 60 * 60;
+const GUEST_TOKEN = "https://ep-dry-haze-benks3ew.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/token/anonymous";
+
+// Guests ask without a token, so a page need not wait for one. The same read-only guest token any browser can get is fetched here once and reused until it is about to run out.
+let guest: { token: string; until: number } | null = null;
+async function guestAuthorization(): Promise<string> {
+  if (guest && Date.now() < guest.until) return guest.token;
+  const answer = await fetch(GUEST_TOKEN, { headers: { origin: "https://www.ompathstudy.com" }, signal: AbortSignal.timeout(8000) });
+  const token = String(((await answer.json()) as { token?: string })?.token || "");
+  if (!token) throw new Error("No guest token.");
+  let until = Date.now() + 60_000;
+  try { until = Number(JSON.parse(atob(token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).exp) * 1000 - 60_000 || until; } catch { /* a token we cannot read is kept for a minute */ }
+  guest = { token: `Bearer ${token}`, until };
+  return guest.token;
+}
 
 const json = (status: number, body: unknown) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
@@ -46,6 +60,7 @@ export async function handleDataApiCache(request: Request, waitUntil?: (work: Pr
       const value = request.headers.get(name);
       if (value) headers.set(name, value);
     }
+    if (!authorization) headers.set("authorization", await guestAuthorization());
     const upstream = await fetch(`${UPSTREAM}/${table}${url.search}`, { headers, signal: AbortSignal.timeout(9000) });
     if (upstream.ok) {
       const body = await upstream.text();

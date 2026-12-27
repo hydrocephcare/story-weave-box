@@ -1,5 +1,6 @@
 import { useState, useEffect, createContext, useContext, useCallback } from "react";
 import { supabase } from "@/integrations/supabase/client";
+import { rememberSignedIn } from "@/lib/signedInFlag";
 import type { User, Session } from "@supabase/supabase-js";
 import { syncLocalProgress } from "@/lib/study";
 import { syncTrailToAccount } from "@/lib/readingTrail";
@@ -50,6 +51,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       if (!active) return;
       const hadBefore = hadUser;
       hadUser = Boolean(nextSession?.user);
+      rememberSignedIn(hadUser);
       activeUserId = nextSession?.user.id ?? null;
       setSession(nextSession);
       setUser(nextSession?.user ?? null);
