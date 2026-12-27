@@ -1,159 +1,571 @@
 {
  "medical": true,
+ "clinicalScope": "Metabolic alkalosis in adult and paediatric patients presenting to East African hospitals, commonly from vomiting, diuretic use, or mineralocorticoid excess.",
+ "title": "Metabolic Alkalosis",
  "subject": "Medicine",
- "summary": "Metabolic alkalosis is a primary increase in plasma bicarbonate that raises pH, usually from loss of gastric acid or excess alkali. The body compensates by hypoventilation, raising CO₂.",
+ "summary": "The blood becomes too alkaline because too much bicarbonate builds up or acid is lost, especially from the stomach. Formally, metabolic alkalosis is a primary elevation of plasma bicarbonate above 28 mmol/L with arterial pH above 7.45, usually accompanied by hypochloraemia and hypokalaemia.",
  "aka": [
-  "Metabolic alkalosis",
-  "High bicarbonate alkalosis"
+  "Alkalotic alkalosis",
+  "Hypochloraemic alkalosis",
+  "Contraction alkalosis"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "pH above 7.45 with bicarbonate above 28 mmol/L, usually low chloride and potassium."
+  },
+  {
+   "a": "Key causes",
+   "b": "Vomiting, nasogastric suction, diuretics, mineralocorticoid excess, alkali load."
+  },
+  {
+   "a": "Urine chloride",
+   "b": "Below 20 mmol/L means chloride-responsive (vomiting, post-hypercapnia); above 20 means chloride-resistant (hyperaldosteronism)."
+  },
+  {
+   "a": "Treatment principle",
+   "b": "Correct the cause; give normal saline with potassium chloride for chloride-responsive types."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A primary metabolic alkalosis is defined by pH > 7.45, HCO₃⁻ > 28 mmol/L and an elevated PCO₂ that matches the expected respiratory compensation (PCO₂ ≈ 0.7 × HCO₃⁻ + 20).",
+   "h": "Definition and classification",
+   "p": "Metabolic alkalosis is a primary rise in plasma bicarbonate causing alkalaemia. It is classified by chloride response and by whether it is saline-responsive or saline-resistant.",
    "b": [
-    "Diagnostic criteria: pH > 7.45, HCO₃⁻ > 28 mmol/L, PCO₂ appropriate to HCO₃⁻."
+    "Diagnostic criteria: arterial pH above 7.45, plasma bicarbonate above 28 mmol/L, and compensatory rise in PCO2.",
+    "Chloride-responsive (saline-responsive): urine chloride below 20 mmol/L; seen in vomiting, nasogastric suction, diuretic use after stopping.",
+    "Chloride-resistant (saline-resistant): urine chloride above 20 mmol/L; seen in primary hyperaldosteronism, Cushing syndrome, Bartter syndrome.",
+    "Mild alkalosis: bicarbonate 28 to 34 mmol/L; severe: bicarbonate above 40 mmol/L with pH above 7.55.",
+    "Acute respiratory alkalosis causes a mild secondary metabolic alkalosis; chronic respiratory alkalosis causes a larger bicarbonate rise.",
+    "Compensation is hypoventilation raising PCO2 by about 0.7 mmHg for each 1 mmol/L rise in bicarbonate."
    ],
    "t": [
     {
      "a": "Arterial blood gas",
-     "b": "Is the alkalosis metabolic or respiratory? Shows pH, HCO₃⁻, PCO₂; appropriate compensation confirms primary metabolic alkalosis."
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Are chloride and potassium low? Low Cl⁻ and K⁺ suggest chloride‑responsive (vomiting, diuretics) versus chloride‑resistant causes."
+     "b": "Confirms alkalaemia (pH above 7.45) and shows compensatory high PCO2."
     },
     {
      "a": "Urine chloride",
-     "b": "Is the alkalosis chloride‑responsive? Urine Cl⁻ < 20 mmol/L indicates volume depletion; ≥20 mmol/L suggests renal loss or alkali ingestion. If unavailable, infer from clinical volume status."
+     "b": "Below 20 mmol/L indicates chloride-responsive cause; above 20 mmol/L indicates chloride-resistant cause."
+    },
+    {
+     "a": "Serum potassium",
+     "b": "Usually low; helps distinguish renal losses from gastric losses and guides replacement."
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Metabolic alkalosis is common in hospital settings worldwide, especially among patients with gastrointestinal losses, diuretic use, or endocrine disorders.",
+   "b": [
+    "Most frequently encountered in surgical wards with intestinal obstruction, persistent vomiting, or prolonged nasogastric suction.",
+    "Diuretic therapy for hypertension or heart failure is a leading cause in high-income and increasingly in low-resource settings.",
+    "Primary hyperaldosteronism should be suspected in any patient with resistant hypertension, hypokalaemia, and unexplained metabolic alkalosis.",
+    "In East Africa, gastric outlet obstruction from prolonged untreated peptic ulcer disease remains a notable cause of alkalosis.",
+    "Bartter syndrome, a rare inherited tubulopathy, presents in infancy with polyuria, hypokalaemia, and metabolic alkalosis.",
+    "No reliable population prevalence figures exist for East Africa; alkalosis is under-recognised without routine blood gas measurement."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are grouped by mechanism: gastric acid loss, renal acid loss, mineralocorticoid excess, alkali administration, and contraction of extracellular fluid.",
+   "b": [
+    "Gastric acid loss: vomiting, nasogastric suction, or congenital pyloric stenosis in infants remove hydrochloric acid and chloride.",
+    "Diuretics: loop and thiazide diuretics increase renal hydrogen and potassium excretion, causing chloride-responsive alkalosis after the drug effect persists.",
+    "Mineralocorticoid excess: primary hyperaldosteronism, Cushing syndrome, or licorice ingestion cause sodium retention, potassium loss, and alkalosis.",
+    "Alkali load: excessive sodium bicarbonate, antacid overuse, or blood transfusion (citrate metabolised to bicarbonate) can overwhelm buffering.",
+    "Post-hypercapnic alkalosis: rapid correction of chronic respiratory acidosis leaves elevated bicarbonate without the high PCO2 that was previously masking it.",
+    "Contraction alkalosis: loss of chloride-rich fluid (e.g., sweating, cystic fibrosis) concentrates extracellular bicarbonate and stimulates aldosterone."
+   ],
+   "t": [
+    {
+     "a": "Plasma aldosterone and renin",
+     "b": "High aldosterone with suppressed renin suggests primary hyperaldosteronism; both high suggests secondary hyperaldosteronism."
+    },
+    {
+     "a": "Medication history",
+     "b": "Identifies diuretics, laxative abuse, antacid overuse, or licorice as precipitants."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Every cause of metabolic alkalosis involves either generation of new bicarbonate or loss of hydrogen ions, followed by impaired renal excretion of the excess bicarbonate.",
+   "b": [
+    "Generation step: vomiting removes H+ and Cl- from gastric parietal cells; each H+ secreted generates one HCO3- entering the blood.",
+    "Maintenance step: volume depletion activates renin-angiotensin-aldosterone, increasing proximal HCO3- reabsorption and perpetuating alkalosis.",
+    "Hypokalaemia develops from renal potassium wasting under aldosterone and from vomiting; low potassium shifts H+ into cells, worsening alkalosis.",
+    "Hypochloraemia reduces bicarbonate excretion because the chloride-bicarbonate exchanger in the collecting duct needs luminal chloride to secrete bicarbonate.",
+    "Paradoxical aciduria: in severe hypokalaemia and chloride depletion, the kidney excretes H+ despite alkalaemia, worsening hypokalaemia.",
+    "Respiratory compensation: chemoreceptors reduce ventilation, raising PCO2 by about 0.7 mmHg per 1 mmol/L bicarbonate rise, partially normalising pH."
+   ],
+   "t": [
+    {
+     "a": "Urine potassium",
+     "b": "Above 20 mmol/L in alkalosis suggests renal potassium wasting (diuretics, hyperaldosteronism); low suggests extrarenal loss."
+    },
+    {
+     "a": "Urine chloride",
+     "b": "Below 20 mmol/L confirms chloride depletion and saline-responsiveness; guides fluid and electrolyte replacement."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Metabolic alkalosis is a primary rise in plasma bicarbonate that raises blood pH; it is a biochemical disturbance rather than a primary tissue disease. The kidneys and gastrointestinal tract are the organs most directly involved in generating and maintaining the alkalosis.",
+   "b": [
+    "No specific gross pathology; kidneys may show compensatory medullary changes in chronic volume depletion with persistent alkalosis.",
+    "On microscopy, renal tubular cells may show hypokalaemic vacuolisation, especially in the proximal convoluted tubule.",
+    "Chronic vomiting produces oesophageal mucosal erosions or tears from repeated acid exposure; Mallory-Weiss tears may occur at the gastro-oesophageal junction.",
+    "In mineralocorticoid excess, the adrenal cortex may show an adenoma or hyperplasia as the underlying gross lesion.",
+    "Pulmonary oedema can develop secondary to severe alkalosis-driven hypoxaemia, though this is a complication rather than a primary change.",
+    "Brain shows no structural damage; cerebral vasoconstriction from alkalosis causes ischaemic symptoms without histological lesions."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms arise mainly from the neuromuscular irritability of alkalosis, the consequences of hypokalaemia, and the underlying cause such as vomiting or diuretic use.",
+   "b": [
+    "Perioral paraesthesia and tingling in fingers are classic early signs caused by reduced ionised calcium in alkalotic blood.",
+    "Carpopedal spasm, muscle cramps and tetany occur when alkalosis increases calcium binding to albumin, lowering free calcium.",
+    "Patients may present with weakness, fatigue and ileus from concurrent hypokalaemia, which is almost always present.",
+    "In severe alkalosis, Drowsiness and confusion occur due to cerebral vasoconstriction reducing cerebral blood flow.",
+    "Respiratory compensation produces shallow, slow breathing to retain carbon dioxide and partially lower the pH.",
+    "Tetany may be provoked by cuff inflation (Trousseau sign) or facial nerve tapping (Chvostek sign) in alkalotic patients."
+   ],
+   "t": [
+    {
+     "a": "Trousseau sign",
+     "b": "Cuff inflated to 200 mmHg for 3 minutes; carpal spasm indicates latent tetany from reduced ionised calcium in alkalosis."
+    },
+    {
+     "a": "Chvostek sign",
+     "b": "Tapping over the facial nerve anterior to the ear triggers ipsilateral facial muscle twitching, indicating neuromuscular irritability."
+    }
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "The history should identify the cause of acid loss or alkali gain, and the examination should confirm volume status and detect neuromuscular irritability.",
+   "b": [
+    "Ask about vomiting frequency, duration, and whether nasogastric suction has been used; gastric acid loss is the commonest cause.",
+    "Ask about diuretic use, laxative abuse, and licorice ingestion, which causes mineralocorticoid excess and hypokalaemic alkalosis.",
+    "Ask about alkali ingestion such as antacid overuse or bicarbonate administration, especially in patients with renal impairment.",
+    "Examine for signs of dehydration: delayed skin pinch, dry mucous membranes, and postural hypotension indicating volume contraction.",
+    "Check for carpopedal spasm, muscle twitching, and test Trousseau and Chvostek signs to assess neuromuscular irritability.",
+    "Aim to measure blood pressure; resistant hypertension with hypokalaemia should raise suspicion of primary hyperaldosteronism."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Arterial blood gas confirms alkalosis and guides severity; electrolytes and urine chloride classify the alkalosis into chloride-responsive or chloride-resistant subtypes.",
+   "b": [
+    "Arterial blood gas: pH above 7.45 with bicarbonate above 28 mmol/L confirms metabolic alkalosis; expected compensatory rise in PCO2.",
+    "Serum chloride is low in chloride-responsive causes such as vomiting or diuretic use, guiding fluid and salt replacement.",
+    "Serum potassium is usually low; hypokalaemia perpetuates alkalosis by promoting renal bicarbonate reabsorption and hydrogen ion secretion.",
+    "Urine chloride below 20 mmol/L indicates chloride-responsive alkalosis (vomiting, diuretics, post-hypercapnia); above 20 mmol/L suggests chloride-resistant causes.",
+    "Urine potassium above 20 mmol/L in the presence of hypokalaemia indicates renal potassium loss, as in diuretic use or hyperaldosteronism.",
+    "In suspected hyperaldosteronism, an aldosterone-to-renin ratio above 20 supports the diagnosis and warrants confirmatory testing."
+   ],
+   "t": [
+    {
+     "a": "Arterial blood gas",
+     "b": "Confirms alkalosis: pH above 7.45, HCO3 above 28 mmol/L; assesses respiratory compensation via PCO2."
+    },
+    {
+     "a": "Serum electrolytes",
+     "b": "Low chloride and potassium support chloride-responsive alkalosis; helps guide saline and potassium replacement."
+    },
+    {
+     "a": "Urine chloride",
+     "b": "Below 20 mmol/L means chloride-responsive (saline correctable); above 20 mmol/L means chloride-resistant (saline will not fix it)."
+    },
+    {
+     "a": "Urine potassium",
+     "b": "Above 20 mmol/L with hypokalaemia indicates ongoing renal potassium wasting, as in diuretic use or aldosterone excess."
+    },
+    {
+     "a": "Aldosterone-to-renin ratio",
+     "b": "Ratio above 20 screens for primary hyperaldosteronism, a cause of chloride-resistant hypokalaemic metabolic alkalosis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Metabolic alkalosis is a primary rise in plasma bicarbonate with pH above 7.45, usually from acid loss or excess alkali. Compensation is hypoventilation, raising PCO₂.",
+   "b": [
+    "Vomiting or nasogastric suction causing gastric acid loss with hypokalaemia and hypochloraemia.",
+    "Loop or thiazide diuretics causing renal bicarbonate retention and volume contraction.",
+    "Primary hyperaldosteronism causing hypertension, hypokalaemia and metabolic alkalosis.",
+    "Severe vomiting with dehydration and low urine chloride suggesting chloride-responsive alkalosis.",
+    "Persistent alkalosis after volume repletion suggesting chloride-resistant alkalosis.",
+    "Endocrine causes such as Cushing syndrome or congenital adrenal hyperplasia."
+   ],
+   "t": [
+    {
+     "a": "Urine chloride",
+     "b": "Less than 20 mmol/L suggests chloride-responsive alkalosis; 20 or more suggests chloride-resistant."
+    },
+    {
+     "a": "Blood pressure",
+     "b": "Hypertension points to mineralocorticoid excess; normal or low points to volume loss."
+    },
+    {
+     "a": "Aldosterone-to-renin ratio",
+     "b": "Greater than 20 screens for primary hyperaldosteronism."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by bicarbonate level and symptom burden: mild (28‑34 mmol/L, asymptomatic), moderate (35‑44 mmol/L, mild neuromuscular signs), severe (≥45 mmol/L, marked weakness, arrhythmia).",
+   "p": "Severity is graded by bicarbonate level and clinical effects. Compensation raises PCO₂ predictably.",
    "b": [
-    "Mild: HCO₃⁻ 28‑34 mmol/L; moderate: 35‑44 mmol/L; severe: ≥45 mmol/L."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped by loss of acid, gain of alkali, or renal retention. In most settings, vomiting and diuretic use are top, but tropical infections and herbal remedies also matter.",
-   "b": [
-    "Vomiting or nasogastric suction – loss of HCl (most common).",
-    "Loop or thiazide diuretics – chloride‑responsive renal loss.",
-    "Excess alkali ingestion (antacids, milk‑alkali).",
-    "Hyperaldosteronism, Cushing’s, licorice – renal H⁺ retention.",
-    "Tubulopathies (Bartter, Gitelman) – especially in low‑resource areas.",
-    "Severe volume depletion from diarrhoea with concurrent alkali therapy."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often have nausea, vomiting, or a history of diuretic use, plus neuromuscular irritability (tetany, cramps) and cardiac arrhythmias from hypokalaemia.",
-   "b": [
-    "Dry mucous membranes, orthostatic hypotension (volume depletion).",
-    "Muscle weakness, paresthesias, carpopedal spasm (hypokalaemia).",
-    "Palpitations, prolonged QT or arrhythmias."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Focused labs and bedside tests clarify the aetiology and severity, guiding therapy.",
+    "Mild: bicarbonate 28 to 34 mmol/L, usually asymptomatic.",
+    "Moderate: bicarbonate 35 to 44 mmol/L with confusion or muscle weakness.",
+    "Severe: bicarbonate 45 or more with seizures, arrhythmias or reduced consciousness.",
+    "Expected compensation: PCO₂ rises by 0.7 mmHg for each 1 mmol/L rise in bicarbonate.",
+    "Check expected PCO₂ using Winter’s formula adapted for alkalosis.",
+    "Symptoms may include tetany, cramps and poor respiratory effort."
+   ],
    "t": [
     {
-     "a": "Serum potassium",
-     "b": "Is hypokalaemia present? Low K⁺ worsens alkalosis and predisposes to arrhythmia; replacement is essential."
-    },
-    {
-     "a": "Urine potassium",
-     "b": "Is renal K⁺ loss ongoing? High urine K⁺ (>20 mmol/L) indicates renal wasting (diuretics, hyperaldosteronism)."
-    },
-    {
-     "a": "Chest X‑ray (if respiratory compensation unclear)",
-     "b": "Is there pulmonary disease limiting hypoventilation? Absence of lung pathology supports primary metabolic alkalosis."
+     "a": "Arterial blood gas",
+     "b": "Confirms pH above 7.45, bicarbonate above 28 and appropriate PCO₂ compensation."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe alkalosis can precipitate life‑threatening cardiac events and central nervous system depression.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause and replace potassium and chloride. Give intravenous fluids cautiously in low-resource settings.",
    "b": [
-    "Severe hypokalaemia (<2.5 mmol/L) → ventricular arrhythmias.",
-    "Very high bicarbonate (>45 mmol/L) → decreased cerebral blood flow, seizures.",
-    "Concurrent metabolic acidosis (mixed disorder) → masked pH changes."
+    "Stop vomiting or gastric suction and correct the cause.",
+    "Give intravenous normal saline for volume depletion if chloride-responsive.",
+    "Replace potassium orally or intravenously while monitoring cardiac rhythm.",
+    "Give potassium chloride rather than potassium citrate in hypochloraemic alkalosis.",
+    "Treat diuretic-induced alkalosis by stopping the diuretic and replacing electrolytes.",
+    "Consider acetazolamide only for severe chloride-resistant alkalosis with specialist advice."
+   ],
+   "t": [
+    {
+     "a": "Serum potassium",
+     "b": "Monitor frequently during replacement to avoid hyperkalaemia and arrhythmias."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Detects U waves, ST depression or arrhythmias from hypokalaemia."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then correct volume, chloride, and potassium deficits while monitoring electrolytes and pH.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Normal saline expands volume and supplies chloride. Potassium chloride replaces intracellular and extracellular potassium. Acetazolamide increases renal bicarbonate excretion.",
    "b": [
-    "Stop vomiting source; treat obstruction or give anti‑emetics.",
-    "Discontinue offending diuretics; switch to potassium‑sparing agents if needed.",
-    "IV isotonic saline restores volume and chloride, promoting renal bicarbonate excretion.",
-    "IV potassium chloride (or oral KCl) replaces K⁺; avoid rapid IV K⁺ without ECG monitoring.",
-    "If chloride‑resistant (e.g., hyperaldosteronism), give amiloride or spironolactone to block distal H⁺/K⁺ exchange."
+    "Normal saline: mechanism is volume expansion and chloride provision; pharmacokinetics are rapid distribution and renal elimination; adverse effects include fluid overload and hyperchloraemic acidosis; contraindicated in severe heart failure; monitor fluid status and electrolytes.",
+    "Potassium chloride: mechanism is potassium replacement for cellular and membrane stability; absorbed from the gut, eliminated renally; adverse effects include hyperkalaemia, gastrointestinal irritation and cardiac arrhythmia; contraindicated in severe renal failure or untreated Addison disease; interacts with ACE inhibitors and potassium-sparing diuretics; monitor serum potassi",
+    "Acetazolamide: mechanism is carbonic anhydrase inhibition causing bicarbonate diuresis; absorbed orally, partly metabolised, eliminated renally; adverse effects include hypokalaemia, metabolic acidosis, paresthesia and kidney stones; contraindicated in severe liver or kidney disease and sulfonamide allergy; interacts with high-dose aspirin and lithium; monitor electrolytes and "
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Re‑check electrolytes after each intervention, educate on medication use, and address chronic causes.",
+   "h": "Complications and red flags",
+   "p": "Alkalosis shifts electrolytes and reduces cerebral blood flow, producing dangerous neuromuscular and cardiac effects. Recognising red flags early prevents arrest in low-resource settings where monitoring is limited.",
    "b": [
-    "Daily serum electrolytes until stable.",
-    "Educate patients on proper diuretic dosing and need for potassium‑rich diet.",
-    "Screen for endocrine causes if alkalosis recurs."
+    "Severe hypokalaemia (potassium below 2.5 mmol/L) causes life-threatening arrhythmias, muscle paralysis, and respiratory failure requiring urgent replacement.",
+    "Alkalosis reduces ionised calcium, precipitating tetany, carpopedal spasm, perioral paraesthesia, and positive Chvostek and Trousseau signs.",
+    "Compensatory hypoventilation may cause hypoxaemia, especially in patients with pre-existing lung disease or chest wall deformity.",
+    "Cerebral vasoconstriction from alkalosis can cause confusion, seizures, and reduced consciousness mimicking neurological disease.",
+    "Alkalosis shifts the oxyhaemoglobin dissociation curve left, impairing tissue oxygen delivery despite normal arterial oxygen content.",
+    "In nasogastric suction patients, delayed recognition of ongoing chloride and potassium losses leads to refractory alkalosis and refeeding syndrome risk."
+   ],
+   "t": [
+    {
+     "a": "Serum potassium",
+     "b": "Below 2.5 mmol/L indicates severe hypokalaemia with arrhythmia risk; guides urgent intravenous replacement rate."
+    },
+    {
+     "a": "Ionised calcium",
+     "b": "Low ionised calcium in alkalosis explains tetany; total calcium may appear normal, so ionised measurement is preferred."
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Confirms pH above 7.45, elevated bicarbonate, and appropriate compensatory PCO2 rise; identifies mixed disorders."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that also raise pH but have different mechanisms.",
+   "h": "Special groups",
+   "p": "Metabolic alkalosis presents differently and carries higher risk in certain populations. Physiological adaptations and comorbidities alter both presentation and management thresholds.",
    "b": [
-    "Respiratory alkalosis – primary low PCO₂, not high HCO₃⁻.",
-    "Mixed metabolic acidosis + respiratory alkalosis – may show normal pH despite severe disorders."
+    "Pregnancy: progesterone-driven hyperventilation causes mild respiratory alkalosis; superimposed hyperemesis gravidarum produces hypochloraemic hypokalaemic metabolic alkalosis.",
+    "Breastfeeding: increased metabolic demand and poor maternal intake can worsen alkalosis; correct electrolytes before lactation suppression decisions.",
+    "Newborns and children: pyloric stenosis classically presents at 3-6 weeks with projectile vomiting, hypochloraemic alkalosis, and visible gastric peristalsis.",
+    "Older people: diuretic use, poor oral intake, and renal impairment increase susceptibility; alkalosis may present only as confusion or falls.",
+    "Kidney disease: impaired bicarbonate excretion worsens alkalosis; dialysis patients may develop alkalosis from dialysate bicarbonate content.",
+    "HIV: AIDS-related vomiting, diarrhoea, and nephrotoxic antiretrovirals can cause mixed acid-base disorders; always check electrolytes before starting therapy."
+   ],
+   "t": [
+    {
+     "a": "Pyloric stenosis ultrasound",
+     "b": "Thickened pyloric muscle confirms hypertrophic pyloric stenosis in infants with metabolic alkalosis and projectile vomiting."
+    },
+    {
+     "a": "Serum chloride",
+     "b": "Low chloride distinguishes chloride-responsive (urine chloride below 20 mmol/L) from chloride-resistant metabolic alkalosis."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal despite serious disturbance.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most metabolic alkalosis is preventable by addressing underlying causes and monitoring high-risk patients. Prognosis is excellent when the cause is corrected promptly.",
    "b": [
-    "Urine chloride can be low in early volume depletion, falsely suggesting renal cause.",
-    "Serum bicarbonate may be normal if a mixed disorder masks the alkalosis; always interpret with pH and PCO₂."
+    "Primary prevention: cautious diuretic prescribing with regular electrolyte monitoring prevents iatrogenic hypochloraemic hypokalaemic metabolic alkalosis.",
+    "Secondary prevention: early antiemetic use and oral rehydration in gastroenteritis and hyperemesis prevent progression to severe alkalosis.",
+    "Tertiary prevention: in chronic vomiting or diuretic dependence, potassium and chloride supplementation plus potassium-sparing diuretics reduce recurrence.",
+    "Screening high-risk outpatients (diuretic users, chronic vomiters) with basic metabolic panel detects alkalosis before hospitalisation.",
+    "No specific vaccination prevents metabolic alkalosis, but preventing infectious diarrhoea and improving sanitation reduce dehydration-related electrolyte losses.",
+    "Prognosis is excellent with cause correction; persistent alkalosis suggests occult mineralocorticoid excess or chloride-losing nephropathy requiring further workup."
+   ],
+   "t": [
+    {
+     "a": "Urine chloride",
+     "b": "Below 20 mmol/L indicates chloride-responsive alkalosis (vomiting, diuretics); above 20 mmol/L suggests mineralocorticoid excess or Bartter syndrome."
+    },
+    {
+     "a": "Serum potassium after correction",
+     "b": "Failure to correct hypokalaemia despite replacement suggests ongoing renal losses or mineralocorticoid excess requiring imaging."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe weakness with arrhythmia or syncope",
-  "Persistent vomiting with inability to retain fluids",
-  "Sudden onset of seizures or altered mental status"
+  "Severe muscle weakness or paralysis preventing movement",
+  "Cardiac arrhythmia or palpitations with altered consciousness",
+  "Persistent vomiting preventing any oral intake for more than 24 hours",
+  "Tetany, carpopedal spasm, or seizures suggesting severe alkalosis",
+  "Respiratory depression with very slow breathing in a compensated patient"
  ],
  "faq": [
   {
-   "q": "Why does vomiting cause metabolic alkalosis?",
-   "a": "Stomach acid (HCl) is lost, removing H⁺ and Cl⁻, leaving a relative excess of bicarbonate."
+   "q": "Why does vomiting cause metabolic alkalosis rather than acidosis?",
+   "a": "Vomiting removes gastric hydrochloric acid, so hydrogen ions are lost. The kidney retains bicarbonate, raising plasma pH and producing a hypochloraemic hypokalaemic metabolic alkalosis."
   },
   {
-   "q": "How does hypokalaemia worsen alkalosis?",
-   "a": "Low K⁺ drives H⁺ into cells, raising extracellular pH; kidneys also retain bicarbonate to conserve K⁺."
+   "q": "How do you distinguish metabolic alkalosis from compensated respiratory acidosis?",
+   "a": "In metabolic alkalosis the primary disturbance is a high bicarbonate with compensatory hypoventilation. In respiratory acidosis the primary disturbance is a high PCO2 with compensatory high bicarbonate. Clinical history and ABG pattern clarify the primary problem."
   },
   {
-   "q": "When is saline preferred over bicarbonate therapy?",
-   "a": "In chloride‑responsive alkalosis, saline restores volume and chloride, allowing kidneys to excrete excess bicarbonate."
+   "q": "Why is chloride replacement essential in treating metabolic alkalosis?",
+   "a": "Without chloride the kidney cannot excrete excess bicarbonate. Sodium bicarbonate reabsorption continues because the kidney prioritises sodium reclamation over bicarbonate excretion when chloride is depleted."
   }
  ],
  "exam": [
-  "Explain the physiological basis of respiratory compensation in metabolic alkalosis and calculate expected PCO₂ for a given HCO₃⁻.",
-  "List the three most common causes of metabolic alkalosis in a low‑resource setting and describe how you would differentiate them.",
-  "Describe the step‑wise management of a patient with hypokalaemic, hypochloraemic metabolic alkalosis due to loop diuretics."
+  "A patient with intestinal obstruction and repeated vomiting presents with shallow breathing. What is the expected acid-base disturbance? — Metabolic alkalosis from loss of gastric HCl; compensatory hypoventilation raises PCO2; expect hypokalaemia and hypochloraemia.",
+  "How do you classify metabolic alkalosis by urine chloride? — Urine chloride below 20 mmol/L suggests saline-responsive (vomiting, post-hypercapnia, diuretic remote use); above 20 mmol/L suggests saline-resistant (hyperaldosteronism, Cushing's, current diuretic use).",
+  "A patient on loop diuretics has metabolic alkalosis. Why are thiazide diuretics also implicated? — Both increase distal sodium delivery, enhancing potassium and hydrogen ion secretion in exchange for sodium reabsorption, worsening alkalosis and hypokalaemia.",
+  "Why might a patient with primary hyperaldosteronism have resistant hypertension and metabolic alkalosis? — Excess aldosterone increases sodium reabsorption (raising blood pressure) while promoting potassium and hydrogen ion excretion, causing hypokalaemia and alkalosis.",
+  "What clinical features suggest metabolic alkalosis rather than metabolic acidosis on examination? — Tachypnoea is absent (instead hypoventilation); neuromuscular irritability, tetany, or carpopedal spasm may occur; no Kussmaul breathing.",
+  "A diabetic patient presents with very high glucose and metabolic alkalosis. What is the likely explanation? — This is unusual; diabetic ketoacidosis causes metabolic acidosis. Alkalosis here suggests concurrent vomiting losing gastric acid on top of the illness.",
+  "How does hypokalaemia perpetuate metabolic alkalosis? — Low intracellular potassium causes hydrogen ions to shift into cells in exchange for potassium, worsening extracellular alkalosis; the kidney also increases hydrogen ion secretion to conserve potassium.",
+  "Why is acetazolamide sometimes used in metabolic alkalosis? — It inhibits proximal tubular carbonic anhydrase, promoting bicarbonate excretion in urine, which lowers plasma bicarbonate; useful in saline-overload states where normal saline is contraindicated.",
+  "What differentiates saline-responsive from saline-resistant metabolic alkalosis clinically? — Saline-responsive: urine chloride below 20 mmol/L, corrects with normal saline (vomiting, diuretic remote use). Saline-resistant: urine chloride above 20 mmol/L, persists despite saline (mineralocorticoid excess).",
+  "A post-hypercapnic patient develops metabolic alkalosis after rapid correction of respiratory acidosis. Why? — Chronic respiratory acidosis causes renal bicarbonate retention; if ventilation is corrected quickly, the elevated bicarbonate persists, producing a metabolic alkalosis until kidneys excrete excess bicarbonate.",
+  "Why must you correct hypokalaemia before giving bicarbonate-losing diuretics in alkalosis? — Potassium depletion impairs hydrogen ion retention; further potassium loss worsens alkalosis and can precipitate severe muscle weakness or arrhythmia.",
+  "What is the role of hydrochloric acid infusion in severe metabolic alkalosis? — Directly replaces the lost hydrogen and chloride ions; reserved for severe alkalosis (pH above 7.55) with renal failure or volume overload preventing saline use."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with persistent vomiting develops metabolic alkalosis. Which mechanism best explains the rise in plasma bicarbonate?",
+   "o": [
+    "Loss of gastric hydrogen ions",
+    "Gain of bicarbonate from stomach",
+    "Renal bicarbonate excretion",
+    "Respiratory alkalosis",
+    "Intracellular acidosis"
+   ],
+   "a": 0,
+   "e": "Gastric fluid contains hydrochloric acid; vomiting removes hydrogen ions, leaving excess bicarbonate in plasma. The stomach does not secrete bicarbonate into blood, renal bicarbonate excretion would lower bicarbonate, respiratory alkalosis is a separate primary process, and alkalosis shifts potassium into cells rather than causing acidosis."
+  },
+  {
+   "q": "A patient on furosemide has pH 7.50, bicarbonate 32 mmol/L, and potassium 2.8 mmol/L. Which finding supports renal potassium loss as the cause?",
+   "o": [
+    "Urine potassium 30 mmol/L",
+    "Urine potassium 10 mmol/L",
+    "Serum chloride 105 mmol/L",
+    "Blood pressure 90/60 mmHg",
+    "Serum bicarbonate 24 mmol/L"
+   ],
+   "a": 0,
+   "e": "In hypokalaemic metabolic alkalosis, urine potassium above 20 mmol/L indicates renal potassium wasting, typical of loop diuretics. Low urine potassium suggests extrarenal loss such as vomiting. High chloride, hypotension, and normal bicarbonate do not support renal potassium loss."
+  },
+  {
+   "q": "Which clinical feature is most characteristic of primary hyperaldosteronism causing metabolic alkalosis?",
+   "o": [
+    "Resistant hypertension with hypokalaemia",
+    "Watery diarrhoea",
+    "Jaundice",
+    "Bradycardia",
+    "Hyperglycaemia"
+   ],
+   "a": 0,
+   "e": "Primary hyperaldosteronism causes sodium retention, resistant hypertension, potassium wasting, and metabolic alkalosis. Diarrhoea usually causes metabolic acidosis, jaundice is unrelated, bradycardia is not typical, and hyperglycaemia is not a defining feature."
+  },
+  {
+   "q": "A patient with metabolic alkalosis has pH 7.48 and PCO₂ 52 mmHg. What does this indicate?",
+   "o": [
+    "Appropriate respiratory compensation",
+    "Primary respiratory acidosis",
+    "Inadequate compensation",
+    "Mixed metabolic and respiratory alkalosis",
+    "Primary metabolic acidosis"
+   ],
+   "a": 0,
+   "e": "In metabolic alkalosis, compensation is hypoventilation with raised PCO₂. A PCO₂ of 52 mmHg fits expected compensation. Primary respiratory acidosis would have low pH, inadequate compensation would show PCO₂ too low, mixed alkalosis would show disproportionately high PCO₂, and metabolic acidosis would show low bicarbonate."
+  },
+  {
+   "q": "Which investigation is the recommended initial screen for primary hyperaldosteronism?",
+   "o": [
+    "Aldosterone-to-renin ratio",
+    "24-hour urinary cortisol",
+    "Serum renin alone",
+    "Thyroid function tests",
+    "Arterial blood gas"
+   ],
+   "a": 0,
+   "e": "The aldosterone-to-renin ratio is the standard screening test for primary hyperaldosteronism. Urinary cortisol screens for Cushing syndrome, renin alone is less informative, thyroid tests assess thyroid disease, and blood gas confirms alkalosis but not its endocrine cause."
+  },
+  {
+   "q": "A patient with severe vomiting has metabolic alkalosis and hypokalaemia. Which initial fluid is most appropriate?",
+   "o": [
+    "0.9% sodium chloride",
+    "5% dextrose",
+    "0.45% sodium chloride",
+    "Hartmann's solution",
+    "8.4% sodium bicarbonate"
+   ],
+   "a": 0,
+   "e": "Isotonic sodium chloride restores volume and chloride, allowing the kidneys to excrete excess bicarbonate and correct alkalosis. Dextrose lacks sodium and chloride, half-normal saline provides less chloride, Hartmann's contains lactate, and bicarbonate would worsen alkalosis."
+  },
+  {
+   "q": "A patient has persistent vomiting for three days. Arterial blood gas shows pH 7.50 and bicarbonate 32 mmol/L. Potassium is 2.8 mmol/L and chloride is 85 mmol/L. Which is the most likely cause of this metabolic alkalosis?",
+   "o": [
+    "Loss of gastric hydrochloric acid",
+    "Renal tubular acidosis",
+    "Diarrhoea",
+    "Lactic acidosis",
+    "Respiratory acidosis"
+   ],
+   "a": 0,
+   "e": "Vomiting loses hydrogen and chloride ions, causing hypochloraemic hypokalaemic metabolic alkalosis. Diarrhoea causes bicarbonate loss and acidosis. Renal tubular acidosis causes acidosis. Lactic and respiratory acidosis lower pH."
+  },
+  {
+   "q": "A patient with vomiting-induced metabolic alkalosis has potassium 2.6 mmol/L. Which initial fluid is most appropriate?",
+   "o": [
+    "0.9% sodium chloride",
+    "5% dextrose",
+    "Hartmann's solution",
+    "0.45% sodium chloride",
+    "8.4% sodium bicarbonate"
+   ],
+   "a": 0,
+   "e": "Isotonic saline expands volume and supplies chloride, helping the kidneys excrete excess bicarbonate. Dextrose lacks electrolytes. Hartmann's has less chloride. Half-normal saline has less sodium and chloride. Bicarbonate worsens alkalosis."
+  },
+  {
+   "q": "A patient with severe hypokalaemia and metabolic alkalosis develops muscle weakness and reduced deep tendon reflexes. What is the most important next step?",
+   "o": [
+    "Correct potassium before giving large amounts of glucose",
+    "Give intravenous calcium gluconate",
+    "Start insulin infusion",
+    "Administer sodium bicarbonate",
+    "Restrict oral fluids"
+   ],
+   "a": 0,
+   "e": "Hypokalaemia causes weakness and reflex loss. Glucose can drive potassium into cells and worsen hypokalaemia, so potassium should be corrected first. Calcium is for hyperkalaemia. Insulin lowers potassium. Bicarbonate worsens alkalosis."
+  },
+  {
+   "q": "A patient with primary hyperaldosteronism has hypertension, hypokalaemia and metabolic alkalosis. Which test is the recommended initial screen?",
+   "o": [
+    "Aldosterone-to-renin ratio",
+    "24-hour urinary free cortisol",
+    "Plasma renin activity alone",
+    "Serum aldosterone alone",
+    "CT abdomen"
+   ],
+   "a": 0,
+   "e": "The aldosterone-to-renin ratio is the standard screening test for primary hyperaldosteronism. Cortisol testing is for Cushing syndrome. Renin or aldosterone alone is less reliable. CT is for localisation after biochemical confirmation."
+  },
+  {
+   "q": "A patient with vomiting and metabolic alkalosis has urine chloride less than 20 mmol/L. What does this indicate?",
+   "o": [
+    "Chloride-responsive alkalosis",
+    "Chloride-resistant alkalosis",
+    "Renal potassium wasting",
+    "Respiratory acidosis",
+    "Diuretic abuse"
+   ],
+   "a": 0,
+   "e": "Low urine chloride indicates volume contraction and chloride depletion, typical of vomiting, and the alkalosis usually responds to saline. High urine chloride suggests diuretic use. Renal potassium wasting does not define chloride responsiveness."
+  },
+  {
+   "q": "A patient with cirrhosis and ascites develops vomiting and metabolic alkalosis after large-volume paracentesis without albumin. Which complication is most important to monitor?",
+   "o": [
+    "Hepatic encephalopathy",
+    "Hyperglycaemia",
+    "Hypocalcaemia",
+    "Hyperkalaemia",
+    "Respiratory acidosis"
+   ],
+   "a": 0,
+   "e": "Alkalosis increases the fraction of unbound ammonia, raising the risk of hepatic encephalopathy in cirrhosis. Paracentesis without albumin can cause circulatory dysfunction. Hyperglycaemia, hypocalcaemia, hyperkalaemia and respiratory acidosis are not the key expected complications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 34-year-old woman with a small bowel obstruction presents with repeated vomiting for 5 days. Describe the mechanism by which vomiting of gastric contents produces metabolic alkalosis.",
+   "marks": 5,
+   "answer": "Vomiting removes hydrogen ions and chloride from the body as hydrochloric acid. Loss of hydrogen ions leaves bicarbonate unopposed, raising plasma bicarbonate. Chloride depletion reduces bicarbonate excretion in the kidney because the chloride-bicarbonate exchanger in the collecting duct cannot function without adequate chloride. Volume depletion activates the renin-angiotensin-aldosterone system. Aldosterone increases sodium reabsorption in exchange for potassium and hydrogen secretion, worsening hypokalaemia and perpetuating alkalosis. Hypokalaemia itself shifts hydrogen ions into cells, further maintaining extracellular alkalosis. The combined loss of acid, chloride, potassium and volume makes the alkalosis chloride-responsive and self-perpetuating until chloride and volume are restored."
+  },
+  {
+   "q": "List four causes of metabolic alkalosis other than vomiting or nasogastric suction.",
+   "marks": 4,
+   "answer": "1. Loop or thiazide diuretic use, which increase distal sodium delivery, promoting potassium and hydrogen ion loss. 2. Primary hyperaldosteronism, causing excess renal hydrogen and potassium secretion with bicarbonate retention. 3. Excess alkali ingestion or administration, such as sodium bicarbonate in resuscitation or antacid overuse. 4. Post-hypercapnic alkalosis, where rapid correction of chronic respiratory acidosis leaves the elevated bicarbonate unopposed. Other causes include Cushing syndrome and severe hypokalaemia from any source."
+  },
+  {
+   "q": "A patient with pyloric stenosis has pH 7.55, bicarbonate 42 mmol/L, potassium 2.6 mmol/L, chloride 88 mmol/L and urine chloride 10 mmol/L. Classify the alkalosis and state the first-line treatment.",
+   "marks": 5,
+   "answer": "This is a chloride-responsive (saline-responsive) metabolic alkalosis. The low urine chloride (below 20 mmol/L) indicates chloride depletion and volume contraction as the maintaining factors. First-line treatment is intravenous normal saline (0.9% sodium chloride) with potassium chloride supplementation. Saline provides chloride to allow the kidney to excrete excess bicarbonate, while potassium corrects hypokalaemia which otherwise perpetuates alkalosis through continued hydrogen ion secretion. Oral potassium can be added once the patient is stable and tolerating oral intake."
+  },
+  {
+   "q": "Explain why a patient with primary hyperaldosteronism may have metabolic alkalosis despite having normal or high total body chloride.",
+   "marks": 5,
+   "answer": "In primary hyperaldosteronism, excess aldosterone acts on the collecting duct principal and alpha-intercalated cells. Aldosterone stimulates the hydrogen ATPase, increasing hydrogen ion secretion independent of chloride availability. It also enhances sodium reabsorption in exchange for potassium, causing hypokalaemia. Hypokalaemia shifts hydrogen ions intracellularly, raising extracellular pH. Unlike chloride-responsive alkalosis, the alkalosis here is chloride-resistant because the driving force is hormonal, not chloride depletion. The kidney continues to secrete hydrogen and retain bicarbonate as long as aldosterone remains elevated, regardless of chloride status. Treatment requires addressing the aldosterone excess, typically with spironolactone or surgery."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, clinical features, investigations and management of metabolic alkalosis.",
+   "marks": 20,
+   "answer": "**Definition and Classification (3 marks)** Metabolic alkalosis is a primary elevation of plasma bicarbonate above 28 mmol/L with arterial pH above 7.45. It is classified by urine chloride into chloride-responsive (urine chloride below 20 mmol/L) and chloride-resistant (urine chloride above 20 mmol/L). This classification guides treatment. **Causes (5 marks)** Chloride-responsive causes include vomiting, nasogastric suction, diuretic use (after the diuretic effect has worn off), post-hypercapnic state, and chloride-wasting diarrhoea. Chloride-resistant causes include primary hyperaldosteronism, Cushing syndrome, severe hypokalaemia, and licorice ingestion. Alkali administration such as sodium bicarbonate or massive transfusion (citrate converted to bicarbonate) can also cause metabolic alkalosis. **Mechanism (3 marks)** Generation occurs through loss of hydrogen ions (gastric), gain of bicarbonate, or renal hydrogen secretion. Maintenance requires impaired renal excretion of bicarbonate, usually from volume depletion, chloride depletion, hypokalaemia, or mineralocorticoid excess. Each of these reduces glomerular filtration of bicarbonate or enhances proximal bicarbonate reabsorption. **Clinical Features (3 marks)** Features include compensatory hypoventilation (raising PCO2 by approximately 0.7 mmHg per 1 mmol/L rise in bicarbonate), neuromuscular irritability (tetany, Chvostek sign, Trousseau sign) due to reduced ionised calcium, and weakness from hypokalaemia. Cardiac arrhythmias may occur. Severe alkalosis may cause confusion and seizures. The underlying cause provides additional clues such as signs of dehydration or hypertension. **Investigations (3 marks)** Arterial blood gas confirms pH, bicarbonate and compensatory PCO2. Serum electrolytes show hypokalaemia and hypochloraemia. Urine chloride distinguishes chloride-responsive (below 20 mmol/L) from chloride-resistant (above 20 mmol/L) causes. Urine potassium helps identify renal potassium wasting. In resistant cases, plasma aldosterone and renin levels distinguish primary hyperaldosteronism. **Management (3 marks)** Treat the underlying cause. For chloride-responsive alkalosis, give intravenous normal saline with potassium chloride. Correct hypokalaemia aggressively as it perpetuates alkalosis. For chloride-resistant alkalosis, use spironolactone or address the mineralocorticoid source. In severe alkalosis (pH above 7.55) with cardiac instability, acetazolamide or rarely hydrochloric acid infusion via central line may be considered. Ensure adequate renal function before potassium replacement."
+  }
  ],
  "related": [
-  "Metabolic acidosis",
   "Hypokalaemia",
+  "Respiratory acidosis",
+  "Primary hyperaldosteronism",
   "Diuretic therapy",
-  "Gastrointestinal losses",
-  "Hyperaldosteronism",
-  "Renal tubular acidosis"
+  "Vomiting and gastric acid loss",
+  "Potassium balance disorders",
+  "Arterial blood gas interpretation",
+  "Saline-responsive metabolic alkalosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

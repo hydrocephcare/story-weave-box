@@ -1,156 +1,460 @@
 {
  "medical": true,
+ "clinicalScope": "Acute viral bronchiolitis in infants under two years in East African low-resource hospitals.",
+ "title": "Bronchiolitis in infants",
  "subject": "Paediatrics",
- "summary": "Bronchiolitis is an acute viral infection of the small airways in infants, usually caused by RSV. It presents with cough, wheeze, and tachypnea, and can progress to respiratory distress.",
+ "summary": "Bronchiolitis is a common chest illness in babies under two years. It means a virus has infected and swollen the smallest breathing tubes, causing cough, fast breathing and wheeze.",
  "aka": [
-  "Bronchiolitis",
+  "Acute viral bronchiolitis",
   "RSV bronchiolitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Respiratory syncytial virus is the usual cause."
+  },
+  {
+   "a": "Spread",
+   "b": "Droplets and contaminated hands or surfaces."
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical diagnosis; viral PCR confirms when available."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Supportive oxygen, hydration and feeding support."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Bronchiolitis is inflammation of the bronchioles, most often in children under 2 years. Diagnosis is clinical, supported by history of viral prodrome and typical respiratory signs.",
+   "h": "Definition and classification",
+   "p": "Bronchiolitis is an acute viral infection of the bronchioles in infants under two years. It causes airway swelling, mucus plugging and wheeze.",
    "b": [
-    "Age <2 years",
-    "Cough, wheeze, tachypnea",
-    "History of viral URI"
+    "Affects infants under two years, most severely under six months.",
+    "Usually caused by respiratory syncytial virus.",
+    "Classified clinically as mild, moderate, severe or critical by oxygen saturation and distress.",
+    "Not asthma, though wheeze may look similar.",
+    "Bacterial infection is uncommon and not the main cause.",
+    "Distinct from bronchitis, which affects larger airways."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the WHO/CDC criteria: mild, moderate, severe, and critical. Key indicators are oxygen saturation, respiratory effort, and feeding ability.",
+   "h": "Epidemiology",
+   "p": "Bronchiolitis is common worldwide and a leading reason for infant hospital admission in East Africa. It spreads easily in crowded wards and homes.",
    "b": [
-    "Mild: SpO2 >94%, no distress",
-    "Moderate: SpO2 90‑93%, mild distress",
-    "Severe: SpO2 <90%, marked distress",
-    "Critical: apnea, cyanosis, shock"
+    "Most common in infants under two years, especially under six months.",
+    "Spreads by respiratory droplets and contaminated hands or surfaces.",
+    "Peaks during rainy seasons in Kenya and nearby East African countries.",
+    "Crowding, indoor smoke and limited ventilation increase transmission.",
+    "Hospital outbreaks can occur when infection control is weak.",
+    "A major cause of paediatric ward admissions in low-resource settings."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The leading cause is respiratory syncytial virus (RSV). Other viruses and, rarely, bacterial superinfection can contribute.",
+   "h": "Aetiology and risk factors",
+   "p": "Respiratory syncytial virus causes most cases; other viruses are less common. Prematurity and underlying heart or lung disease raise the risk of severe illness.",
    "b": [
-    "RSV (most common)",
-    "Human metapneumovirus",
-    "Parainfluenza",
-    "Influenza",
-    "Bacterial superinfection (rare)"
+    "Respiratory syncytial virus is the commonest identified cause.",
+    "Human metapneumovirus, parainfluenza and influenza also cause it.",
+    "Age under six months increases risk of severe disease.",
+    "Prematurity, chronic lung disease and congenital heart disease are key risks.",
+    "Not breastfeeding and exposure to indoor smoke increase severity.",
+    "Malnutrition and HIV exposure may worsen outcomes in this region."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Infants develop a cold, then sudden wheeze, cough, and tachypnea. Fever may be low or absent. Feeding may be impaired.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The virus enters the small airways, injures airway cells and triggers mucus and inflammation. Narrowed bronchioles trap air and make breathing difficult.",
    "b": [
-    "Coryza → wheeze",
-    "Rapid breathing, nasal flaring",
-    "Cyanosis in severe cases",
-    "Poor feeding in infants"
+    "Virus infects epithelial cells of the bronchioles, causing cell death.",
+    "Airway oedema and mucus narrow the small airways.",
+    "Air trapping produces hyperinflation and a wheeze on examination.",
+    "Poor ventilation lowers oxygen saturation, detectable with pulse oximetry.",
+    "Increased work of breathing causes nasal flaring and chest indrawing.",
+    "Severe disease can lead to apnoea, cyanosis or shock."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are limited; they confirm severity and rule out complications.",
+   "h": "Pathology and organ changes",
+   "p": "Bronchiolitis inflames the bronchioles, the smallest airways in the lungs. The main organs affected are the lower respiratory tract and, indirectly, the whole body through hypoxia and feeding failure.",
+   "b": [
+    "Grossly, bronchioles are narrowed by oedematous walls, mucus plugs, and sloughed epithelial cells blocking the airway lumen.",
+    "Microscopically, bronchiolar epithelial necrosis, peribronchiolar lymphocytic infiltration, and mucosal oedema narrow the lumen and increase resistance.",
+    "Bronchiolar obstruction causes air trapping and hyperinflation; atelectasis and patchy consolidation may also be seen on gross pathology.",
+    "Viral cytoplasmic inclusions may be visible in bronchiolar epithelial cells on histology, especially with respiratory syncytial virus infection.",
+    "In severe cases, mucus plugging and small-airway collapse cause significant ventilation-perfusion mismatch and hypoxaemia.",
+    "The primary pathology is confined to the lower airways; pneumonia and upper-airway structures are usually spared in uncomplicated bronchiolitis."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Bronchiolitis typically follows a few days of coryzal symptoms and progresses to lower-airway obstruction in an infant. The classic pattern is a viral prodrome followed by wheeze, tachypnoea, and feeding difficulty.",
+   "b": [
+    "Onset is usually 2 to 3 days after coryza, with rhinorrhoea progressing to persistent cough, wheeze, and tachypnoea over days.",
+    "Tachypnoea is the earliest sign of lower-airway involvement; respiratory rate rises before overt retractions or grunting appear.",
+    "Expiratory wheeze and diffuse crackles are heard because inflamed bronchioles narrow and mucus partially obstructs airflow.",
+    "Poor feeding occurs because nasal congestion and tachypnoea make sucking and breathing difficult simultaneously in young infants.",
+    "Apnoea, especially in neonates and ex-premature infants, may be the first or most prominent severe feature rather than classic wheeze.",
+    "The illness typically peaks at days 3 to 5 and resolves over 1 to 2 weeks, with cough sometimes persisting longer."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History focuses on age, viral prodrome, feeding, and breathing pattern. Examination assesses severity through respiratory rate, oxygen saturation, and signs of increased work of breathing.",
+   "b": [
+    "Ask about age under 2 years, preceding coryza, worsening cough, wheeze, feeding volume, and any previous similar episodes or apnoea.",
+    "Count respiratory rate for a full minute; sustained tachypnoea above 60 per minute suggests significant bronchiolar obstruction and distress.",
+    "Look for nasal flaring, intercostal and subcostal retractions, grunting, and head bobbing as signs of increased work of breathing.",
+    "Check oxygen saturation with pulse oximetry; saturation below 90 percent indicates severe disease requiring supplemental oxygen.",
+    "Assess hydration by checking skin turgor, mucous membranes, fontanelle, and urine output; dehydration may require intravenous fluids.",
+    "Listen for diffuse expiratory wheeze and fine crackles bilaterally; focal signs suggest pneumonia rather than uncomplicated bronchiolitis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Bronchiolitis is primarily a clinical diagnosis. Investigations are reserved for atypical presentations, severe disease, or diagnostic uncertainty, and should not be routine.",
+   "b": [
+    "Pulse oximetry is the most important bedside test; saturation 92 percent or above is reassuring, below 90 percent is severe.",
+    "Nasal swab for respiratory syncytial virus PCR or rapid antigen confirms the aetiology but rarely changes acute management.",
+    "Chest radiograph, if done, shows hyperinflation, flattened diaphragms, and peribronchial thickening without lobar consolidation.",
+    "Complete blood count is not routine; marked leukocytosis with left shift may suggest bacterial superinfection rather than pure viral illness.",
+    "Arterial blood gas in severe cases assesses PaCO2; rising carbon dioxide indicates respiratory fatigue and impending failure.",
+    "Viral antigen testing helps during outbreaks for cohorting decisions but does not alter the supportive management approach."
+   ],
    "t": [
     {
      "a": "Pulse oximetry",
-     "b": "Measures oxygen saturation; SpO2 <90% indicates severe disease"
+     "b": "Answers: is oxygenation adequate? Saturation 92 percent or above is acceptable; below 90 percent is severe and needs oxygen."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Shows hyperinflation and peribronchial cuffing; normal in mild cases"
+     "a": "RSV PCR or antigen test",
+     "b": "Answers: which virus is causing the illness? A positive result confirms RSV but does not change supportive management."
     },
     {
-     "a": "Blood gas",
-     "b": "Detects hypoxia and hypercapnia; indicates need for ventilation"
+     "a": "Chest radiograph",
+     "b": "Answers: is there an alternative diagnosis? Hyperinflation and peribronchial thickening support bronchiolitis; lobar shadowing suggests pneumonia."
     },
     {
-     "a": "Nasopharyngeal swab PCR",
-     "b": "Confirms RSV or other viruses when available; not needed for routine management"
+     "a": "Full blood count",
+     "b": "Answers: is bacterial superinfection likely? High white cell count with neutrophilia may indicate secondary bacterial infection."
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Answers: is the child tiring? Rising PaCO2 with acidosis signals respiratory failure and need for escalation."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening. Watch for apnea, shock, or secondary bacterial pneumonia.",
+   "h": "Differential diagnosis",
+   "p": "Bronchiolitis is a viral infection of the small airways in infants under two years. It causes cough, wheeze, fast breathing and low oxygen after a runny nose.",
    "b": [
-    "Apnea or bradycardia",
-    "Severe hypoxia",
-    "Secondary bacterial pneumonia"
+    "Asthma: recurrent wheeze without viral prodrome, often family history of atopy, older child.",
+    "Foreign body aspiration: sudden choking episode, unilateral wheeze, no fever or coryza.",
+    "Pneumonia: fever with lobar crackles and consolidation on chest X-ray, not diffuse hyperinflation.",
+    "Congenital heart disease: wheeze with poor feeding, sweating, failure to thrive and cardiac murmur.",
+    "Gastro-oesophageal reflux: recurrent wheeze after feeds, no respiratory distress between episodes.",
+    "Tuberculosis: chronic cough, weight loss, contact history and abnormal chest X-ray in endemic areas."
    ]
   },
   {
-   "h": "Management",
-   "p": "Supportive care is the cornerstone. Treat the underlying viral infection and maintain oxygenation.",
+   "h": "Severity and staging",
+   "p": "Severity is based on oxygen saturation, respiratory distress and ability to feed. It guides admission and need for oxygen support.",
    "b": [
-    "Hydration (oral or IV)",
-    "Oxygen therapy to keep SpO2 >94%",
-    "Nebulised hypertonic saline for mucus clearance",
-    "Avoid bronchodilators unless severe wheeze",
-    "Corticosteroids not routinely used",
-    "Antibiotics only if bacterial infection suspected"
+    "Mild: oxygen saturation 94 percent or more, no distress, feeds normally.",
+    "Moderate: oxygen saturation 90 to 93 percent, mild distress, reduced feeds.",
+    "Severe: oxygen saturation below 90 percent, marked distress, grunting or nasal flaring.",
+    "Critical: apnoea, cyanosis, shock or altered consciousness requiring urgent resuscitation.",
+    "Reassess after each intervention because infants can deteriorate quickly."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Most recover in 7–10 days. Prevention focuses on hand hygiene and limiting exposure during RSV season.",
+   "h": "Management, step by step",
+   "p": "Most care is supportive. Oxygen is given when saturation is low. Antibiotics and bronchodilators are not routine.",
    "b": [
-    "Hand washing",
-    "Avoiding crowded places",
-    "Breastfeeding for immunity",
-    "Palivizumab for high‑risk infants (not routine)"
+    "Assess airway, breathing, circulation, oxygen saturation and hydration at first contact.",
+    "Give supplemental oxygen if saturation is below 90 percent and monitor continuously.",
+    "Encourage breastfeeding or give fluids by nasogastric tube if the infant cannot feed.",
+    "Clear nasal secretions before feeds to improve breathing and feeding.",
+    "Do not give salbutamol, adrenaline, antibiotics, steroids or hypertonic saline routinely.",
+    "Admit infants with severe disease, apnoea, shock or failure to feed for close monitoring."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other causes of wheeze in infants include asthma, pertussis, and bacterial pneumonia.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug treats the virus itself. Oxygen is the main treatment when saturation is low. Other drugs are used only for specific complications.",
    "b": [
-    "Asthma (usually older child)",
-    "Pertussis (whooping cough)",
-    "Bacterial pneumonia (fever, consolidation)"
+    "Oxygen: increases inspired oxygen fraction, corrects hypoxaemia, supports tissue oxygen delivery.",
+    "Absorption: inhaled and absorbed across the alveolar-capillary membrane into blood.",
+    "Elimination: exhaled through the lungs; no hepatic metabolism or renal excretion.",
+    "Adverse effects: oxygen toxicity with prolonged high concentrations, absorption atelectasis.",
+    "Contraindications: none in acute hypoxaemia; use target saturation to avoid hyperoxia.",
+    "Monitor: continuous pulse oximetry, work of breathing, carbon dioxide retention in severe disease."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Normal chest X‑ray does not exclude severe disease; SpO2 may be normal early but deteriorate.",
+   "h": "Complications and red flags",
+   "p": "Bronchiolitis is a viral infection of the small airways in infants under two years, usually caused by respiratory syncytial virus. It can progress from mild wheeze to severe breathing difficulty and low oxygen.",
    "b": [
-    "Chest X‑ray can be normal in mild cases",
-    "Pulse oximetry may be falsely normal if poor perfusion"
+    "Apnoea is a red flag, especially in young infants born prematurely.",
+    "Central cyanosis or marked chest recession indicates severe disease.",
+    "Poor feeding with dehydration may require hospital admission.",
+    "Bacterial superinfection is rare but consider pneumonia if fever persists.",
+    "Most recover within one to two weeks without lasting lung damage."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Bronchiolitis mainly affects infants under two years. Severity depends on age, prematurity and underlying heart, lung or immune problems.",
+   "b": [
+    "Premature infants have higher risk of apnoea and severe respiratory distress.",
+    "Congenital heart disease increases risk of heart failure and oxygen need.",
+    "Chronic lung disease of prematurity worsens wheeze and prolongs illness.",
+    "Immunodeficiency including HIV can cause severe or prolonged infection.",
+    "Newborns may present with apnoea or poor feeding rather than obvious wheeze.",
+    "Breastfeeding may reduce severity through passive antibody transfer."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most infants recover fully within two weeks. Prevention focuses on reducing viral spread and protecting high-risk babies.",
+   "b": [
+    "Primary prevention: hand hygiene and avoiding sick contacts reduce viral spread.",
+    "Secondary prevention: early recognition of red flags allows timely oxygen and care.",
+    "Tertiary prevention: supportive care and oxygen prevent progression to respiratory failure.",
+    "No routine vaccine is widely available for respiratory syncytial virus in this setting.",
+    "Follow-up is unnecessary after full recovery unless wheeze recurs.",
+    "Prognosis is excellent for most previously healthy infants."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe respiratory distress, apnea, cyanosis, inability to feed, persistent fever >38.5°C with chest indrawing"
+  "Breathing difficulty with chest indrawing",
+  "Nasal flaring or grunting",
+  "Blue lips or tongue",
+  "Apnea or pauses in breathing",
+  "Poor feeding or fewer wet diapers",
+  "Lethargy or decreased responsiveness",
+  "Fever in an infant under 3 months"
  ],
  "faq": [
   {
-   "q": "Is bronchiolitis contagious?",
-   "a": "Yes, RSV spreads via droplets and fomites; hand hygiene reduces transmission."
+   "q": "What is bronchiolitis?",
+   "a": "A viral infection of the small airways in infants under 2 years, most often caused by respiratory syncytial virus."
+  },
+  {
+   "q": "How does it usually start?",
+   "a": "It begins like a common cold with runny nose and cough, then wheeze and fast breathing develop over a few days."
   },
   {
    "q": "Do antibiotics help?",
-   "a": "Only if a bacterial infection is suspected; otherwise they are ineffective."
-  },
-  {
-   "q": "Can bronchiolitis cause long‑term asthma?",
-   "a": "Early bronchiolitis is a risk factor for later wheezing and asthma, but not all infants develop it."
+   "a": "No, bronchiolitis is viral, so antibiotics do not help unless there is clear evidence of bacterial infection."
   }
  ],
  "exam": [
-  "Explain the WHO severity criteria for bronchiolitis and how you would triage a patient.",
-  "Describe the rationale for using hypertonic saline nebulisation in bronchiolitis.",
-  "Outline the key red flags that would prompt transfer to a higher level of care."
+  "What age defines bronchiolitis? — Infants under 2 years, most commonly under 1 year.",
+  "Which virus causes most cases? — Respiratory syncytial virus.",
+  "What is the typical sequence of symptoms? — Coryza and cough followed by wheeze, tachypnea, and possible respiratory distress.",
+  "What examination finding supports the diagnosis? — Wheeze on auscultation with hyperinflated chest and no lobar consolidation.",
+  "How is severity classified by oxygen saturation? — Mild above 94 percent, moderate 90 to 93 percent, severe below 90 percent.",
+  "Why are bronchodilators not routinely recommended? — They provide little consistent benefit and may cause side effects.",
+  "Why are corticosteroids not routinely recommended? — They do not shorten hospital stay or improve outcomes in typical viral bronchiolitis.",
+  "Why are antibiotics avoided? — The illness is viral and antibiotics are only for proven bacterial superinfection.",
+  "What is the mainstay of supportive care? — Oxygen for low saturation, hydration support, and nasal suctioning.",
+  "When should a baby be admitted? — Persistent oxygen requirement, severe distress, apnea, poor feeding, or inability to maintain hydration.",
+  "What complication suggests bacterial infection? — Lobar consolidation on chest imaging or persistent high fever.",
+  "What is the usual course? — Symptoms peak around day 3 to 5 and improve over 7 to 14 days."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-month-old infant has a 2-day runny nose followed by cough, wheeze and fast breathing during an RSV outbreak. There is no lobar consolidation. What is the most likely diagnosis?",
+   "o": [
+    "Bronchiolitis",
+    "Community-acquired pneumonia",
+    "Foreign body aspiration",
+    "Asthma",
+    "Congestive cardiac failure"
+   ],
+   "a": 0,
+   "e": "Bronchiolitis is an acute viral illness under 2 years with coryza then wheeze and hyperinflation, usually RSV. Pneumonia suggests lobar consolidation, asthma is uncommon under 1 year, and foreign body or cardiac failure lack the viral prodrome."
+  },
+  {
+   "q": "Which virus is the most common cause of bronchiolitis?",
+   "o": [
+    "Respiratory syncytial virus",
+    "Human metapneumovirus",
+    "Parainfluenza virus",
+    "Influenza virus",
+    "Adenovirus"
+   ],
+   "a": 0,
+   "e": "RSV is the usual and most common pathogen in bronchiolitis. The others are less frequent causes."
+  },
+  {
+   "q": "A 9-month-old has wheeze and tachypnea with oxygen saturation 92% in air and mild respiratory distress. How is severity classified?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Normal"
+   ],
+   "a": 1,
+   "e": "Moderate disease is SpO2 90-93% with mild distress. Mild is SpO2 above 94% without distress; severe is below 90%; critical includes apnea, cyanosis or shock."
+  },
+  {
+   "q": "A 4-month-old with bronchiolitis has nasal flaring, grunting and oxygen saturation 86% in air. Which finding indicates severe disease?",
+   "o": [
+    "Oxygen saturation below 90%",
+    "Wheeze",
+    "Cough",
+    "Fever",
+    "Poor feeding"
+   ],
+   "a": 0,
+   "e": "Severe bronchiolitis is defined by SpO2 below 90% with marked distress. Wheeze, cough, fever and poor feeding may occur but do not define severity."
+  },
+  {
+   "q": "Which chest X-ray pattern supports bronchiolitis rather than lobar pneumonia?",
+   "o": [
+    "Diffuse hyperinflation without lobar consolidation",
+    "Lobar consolidation",
+    "Pleural effusion",
+    "Cardiomegaly",
+    "Normal chest X-ray"
+   ],
+   "a": 0,
+   "e": "Bronchiolitis typically shows diffuse hyperinflation and no lobar consolidation. Lobar consolidation suggests bacterial pneumonia."
+  },
+  {
+   "q": "A 7-month-old infant with bronchiolitis has apnea. How is this classified?",
+   "o": [
+    "Critical",
+    "Severe",
+    "Moderate",
+    "Mild",
+    "Recovering"
+   ],
+   "a": 0,
+   "e": "Critical bronchiolitis includes apnea, cyanosis or shock. Apnea indicates imminent respiratory failure and needs urgent support."
+  },
+  {
+   "q": "A 5-month-old infant presents with 3 days of coryza, now with rapid breathing, subcostal retractions, and expiratory wheeze. SpO2 is 95% in room air. The parents ask what treatment will shorten the illness. Which is the most appropriate management?",
+   "o": [
+    "Prescribe oral salbutamol for 5 days",
+    "Prescribe a 3-day course of oral amoxicillin",
+    "Provide nasal suctioning, monitoring, and supportive care",
+    "Start nebulised hypertonic saline twice daily for 7 days",
+    "Administer a single dose of oral dexamethasone"
+   ],
+   "a": 2,
+   "e": "Bronchiolitis is viral (usually RSV); management is supportive with nasal suction, hydration monitoring, and oxygen if needed. Salbutamol, antibiotics, and steroids are not recommended routinely. Hypertonic saline has limited evidence and is not standard first-line in all guidelines."
+  },
+  {
+   "q": "A 3-month-old infant with bronchiolitis has SpO2 of 87% in room air and respiratory rate of 78 per minute. The nearest hospital has pulse oximetry but no CPAP. What is the most appropriate immediate step?",
+   "o": [
+    "Refer urgently to a facility with oxygen therapy and higher-level respiratory support",
+    "Give oral salbutamol and reassess in 30 minutes",
+    "Start oral prednisolone and arrange transport next morning",
+    "Administer nebulised adrenaline and observe for 2 hours before referral",
+    "Discharge with close follow-up in 24 hours as saturation may improve"
+   ],
+   "a": 0,
+   "e": "SpO2 below 90% with marked distress defines severe bronchiolitis requiring supplemental oxygen and possibly higher respiratory support. Delaying referral or giving bronchodilators/steroids is inappropriate. This infant needs urgent transfer to a facility that can provide oxygen and monitoring."
+  },
+  {
+   "q": "A 4-month-old infant with confirmed RSV bronchiolitis develops an episode of apnea lasting 20 seconds with associated bradycardia and desaturation to 78%. Which complication of bronchiolitis does this represent?",
+   "o": [
+    "Bacterial superinfection causing sepsis",
+    "Air trapping leading to pneumothorax",
+    "Apnea as a manifestation of severe RSV bronchiolitis in young infants",
+    "Aspiration of feeds causing laryngospasm",
+    "Acute laryngeal oedema (croup)"
+   ],
+   "a": 2,
+   "e": "Apnea is a recognised complication of severe RSV bronchiolitis, especially in infants under 3 months. It can be the first sign of severe disease. Croup involves the larynx, not small airways. Pneumothorax would show unilateral absent air entry, not episodic apnea."
+  },
+  {
+   "q": "A 7-month-old infant born at 28 weeks gestation, now discharged home at corrected age 38 weeks, presents with bronchiolitis. Which additional risk factor makes this infant higher risk for severe disease?",
+   "o": [
+    "Male sex",
+    "Prematurity with corrected age under 2 years",
+    "Exclusive breastfeeding",
+    "Birth weight above 2500 grams",
+    "Maternal age over 35 years"
+   ],
+   "a": 1,
+   "e": "Prematurity and young corrected age are major risk factors for severe RSV bronchiolitis. These infants have narrower airways, less collateral ventilation, and weaker respiratory muscles. Male sex confers slightly higher risk but is far less significant than prematurity. Exclusive breastfeeding is protective."
+  },
+  {
+   "q": "A 6-month-old infant with moderate bronchiolitis (SpO2 92% in room air, mild subcostal recession, feeding poorly) is being assessed on a ward with limited oxygen supplies. Which finding would indicate the need to escalate to supplemental oxygen?",
+   "o": [
+    "Nasal discharge increasing in volume",
+    "Respiratory rate rising above 60 per minute with SpO2 falling below 90%",
+    "Wheeze becoming louder on auscultation",
+    "Temperature rising to 38.5 degrees Celsius",
+    "Cough frequency increasing at night"
+   ],
+   "a": 1,
+   "e": "SpO2 below 90% with worsening tachypnea indicates severe disease requiring oxygen. Increased nasal discharge, louder wheeze, fever, and nocturnal cough alone do not mandate oxygen escalation. Wheeze intensity does not correlate with severity; airway obstruction and gas exchange are what matter."
+  },
+  {
+   "q": "A 2-year-old child recovers from bronchiolitis but continues to have recurrent wheezing episodes triggered by viral infections over the following year. A mother asks whether this means her child has developed asthma and will need long-term inhaled corticosteroids. Which is the most appropriate explanation?",
+   "o": [
+    "Recurrent wheezing after bronchiolitis confirms asthma requiring daily inhaled corticosteroids",
+    "Post-bronchiolitis wheeze is common; many children outgrow it and long-term steroids are not automatically indicated",
+    "All children wheezing after age 2 will need nebulised treatment until age 6",
+    "Bronchiolitis causes permanent airway damage requiring lifelong bronchodilators",
+    "Recurrent wheeze after bronchiolitis indicates cystic fibrosis and needs sweat testing immediately"
+   ],
+   "a": 1,
+   "e": "Recurrent wheezing after bronchiolitis is common due to viral-induced airway reactivity in young airways. Many children improve with age. Guidelines do not recommend automatic long-term inhaled corticosteroids. Cystic fibrosis is a differential but recurrent post-viral wheeze alone does not mandate immediate sweat testing without other features."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 6-month-old infant has a 2-day coryzal illness followed by cough, wheeze and fast breathing. Oxygen saturation is 92% in room air. What is the diagnosis and severity?",
+   "marks": 5,
+   "answer": "Acute viral bronchiolitis, most commonly due to respiratory syncytial virus. Moderate disease because oxygen saturation is 90-93% with mild respiratory distress."
+  },
+  {
+   "q": "Which infants with bronchiolitis should receive supplemental oxygen?",
+   "marks": 5,
+   "answer": "Infants with oxygen saturation below 90% or marked respiratory distress should receive oxygen."
+  },
+  {
+   "q": "List two indications for hospital admission in bronchiolitis.",
+   "marks": 5,
+   "answer": "Oxygen saturation below 90% and inability to feed because of respiratory distress."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe bronchiolitis in an infant under 2 years in an East African low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Bronchiolitis is an acute viral infection of the small airways. Respiratory syncytial virus is the most common cause. Other viruses include human metapneumovirus, parainfluenza and influenza. Bacterial superinfection is rare. **Mechanism (5 marks)** Viral infection inflames and oedematous the bronchiolar epithelium, increases mucus and causes cellular debris. Small airways narrow, producing air trapping, hyperinflation and wheeze. Infants have small airways and are more easily obstructed. **Features (5 marks)** It begins with coryza and low-grade fever, then cough, wheeze and tachypnea develop. Examination shows nasal flaring, chest indrawing, widespread wheeze and hyperinflation. Severe disease has cyanosis, grunting, poor feeding, apnoea or shock. **Investigations (5 marks)** Diagnosis is clinical. Pulse oximetry measures oxygen saturation. Chest X-ray may show hyperinflation but is not routinely needed. Viral testing may identify respiratory syncytial virus where available. **Management (10 marks)** Supportive care is the main treatment. Keep the airway clear, encourage feeding or give fluids if intake is poor, and monitor breathing and oxygen saturation. Give oxygen when saturation is below 90% or distress is marked. Antibiotics are not indicated unless bacterial superinfection is suspected. Bronchodilators and corticosteroids are not routinely recommended. **Complications (5 marks)** Complications include severe hypoxaemia, apnoea, respiratory failure, dehydration from poor feeding, secondary bacterial pneumonia and rarely death. High-risk infants include those younger than 2 months, born prematurely, or with cardiac or lung disease."
+  }
  ],
  "related": [
-  "Respiratory syncytial virus",
-  "Asthma in infants",
-  "Pertussis",
-  "Bacterial pneumonia in children",
-  "Palivizumab prophylaxis",
-  "Hand hygiene in pediatrics",
-  "Low‑resource respiratory care"
+  "Respiratory syncytial virus infection",
+  "Pneumonia in children",
+  "Asthma in children",
+  "Foreign body aspiration",
+  "Croup",
+  "Acute respiratory distress in infants",
+  "Oxygen therapy in children",
+  "Nasogastric feeding in infants"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

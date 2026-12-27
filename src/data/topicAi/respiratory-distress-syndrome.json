@@ -1,579 +1,522 @@
 {
  "medical": true,
- "title": "Respiratory Distress Syndrome in Newborns",
+ "clinicalScope": "Respiratory distress syndrome in preterm newborns in East African hospitals",
+ "title": "Respiratory Distress Syndrome",
  "subject": "Paediatrics",
- "summary": "A life‑threatening condition of premature infants caused by surfactant deficiency, leading to alveolar collapse and hypoxaemia. Rapid recognition and supportive care are essential.",
+ "summary": "A baby born too early has trouble breathing because the lungs lack surfactant. Surfactant deficiency raises alveolar surface tension, causing collapse and type 1 respiratory failure.",
  "aka": [
-  "Neonatal Respiratory Distress",
-  "Hyaline Membrane Disease"
+  "Hyaline membrane disease",
+  "Neonatal respiratory distress syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Surfactant deficiency in immature lungs"
+  },
+  {
+   "a": "Key group",
+   "b": "Preterm infants, especially very low birth weight"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical signs plus chest X-ray showing ground-glass appearance"
+  },
+  {
+   "a": "First-line support",
+   "b": "Warmth, oxygen, CPAP and referral to neonatal care"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "RDS is a diffuse alveolar injury due to insufficient surfactant, most common in babies <34 weeks gestation. Diagnosis is clinical plus chest radiograph showing ground‑glass opacity, air bronchograms and reticulogranular pattern.",
+   "h": "Definition and classification",
+   "p": "Respiratory distress syndrome is respiratory failure in a newborn caused mainly by surfactant deficiency in an immature lung. It is classified by gestational age and severity of respiratory failure.",
    "b": [
-    "Prematurity <34 weeks",
-    "Early onset cyanosis",
-    "Grunting, tachypnoea, nasal flaring"
+    "Respiratory failure due mainly to surfactant deficiency in an immature lung, especially in preterm infants.",
+    "Also called hyaline membrane disease because of eosinophilic membranes lining alveoli.",
+    "A form of type 1 respiratory failure with low oxygen and normal or low carbon dioxide.",
+    "Surfactant is a phospholipid-protein mix made by type II pneumocytes that lowers alveolar surface tension.",
+    "Classification ranges from mild to severe based on oxygen need and respiratory support required.",
+    "Distinct from neonatal pneumonia, sepsis, meconium aspiration and congenital heart disease."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It mainly affects preterm infants, with risk rising as gestational age and birth weight fall. It is common where preterm delivery is frequent and neonatal intensive care is limited.",
+   "b": [
+    "Most common in babies born before 34 weeks, especially before 28 weeks.",
+    "Very low birth weight infants under 1500 grams have the highest risk.",
+    "Incidence increases as gestational age decreases across all populations.",
+    "Common in Kenyan and East African referral hospitals admitting preterm newborns.",
+    "Limited access to CPAP and surfactant increases mortality in low-resource settings.",
+    "Antenatal corticosteroid use is often low, raising the burden of disease."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The primary cause is immature type II pneumocytes producing too little surfactant. Other factors increase risk or severity.",
+   "b": [
+    "Prematurity is the main cause because surfactant production begins late in fetal life.",
+    "Very low birth weight strongly predicts surfactant deficiency and RDS.",
+    "Respiratory distress syndrome is rare after 37 weeks unless lung immaturity exists.",
+    "Maternal diabetes can delay fetal lung maturation and surfactant production.",
+    "Cesarean delivery before labor reduces catecholamine surge that clears lung fluid.",
+    "Multiple pregnancy, perinatal asphyxia and male sex are additional risk factors."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Lack of surfactant raises alveolar surface tension, causing end-expiratory collapse. This reduces compliance, increases work of breathing and impairs gas exchange.",
+   "b": [
+    "Type II pneumocytes make insufficient surfactant in the immature lung.",
+    "Low surfactant raises alveolar surface tension during expiration.",
+    "Alveoli collapse at end expiration, causing atelectasis and reduced lung volume.",
+    "Lung compliance falls, so the baby must work harder to inflate the lungs.",
+    "Ventilation-perfusion mismatch causes hypoxemia and type 1 respiratory failure.",
+    "Clinical signs include grunting, nasal flare, chest indrawing and rapid breathing."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Surfactant deficiency in the immature preterm lung causes progressive alveolar collapse and loss of functional residual capacity. The primary organ affected is the lung, but secondary systemic effects follow from hypoxia and acidosis.",
+   "b": [
+    "Gross appearance: lungs are solid, heavy, red-blue, airless, and do not float in water due to absent aeration.",
+    "Microscopic: hyaline membranes line alveolar ducts and alveoli, composed of fibrin, cellular debris, and leaked plasma proteins.",
+    "Type II pneumocytes are sparse or immature, reducing surfactant synthesis despite demand from increasing alveolar surface area.",
+    "Lung compliance falls dramatically; alveoli collapse at end-expiration causing atelectasis and intrapulmonary right-to-left shunting.",
+    "Secondary changes include pulmonary vasoconstriction, persistent pulmonary hypertension, and capillary leakage promoting further protein-rich oedema.",
+    "Extrapulmonary effects of severe hypoxia include hypoxic-ischaemic brain injury, renal tubular necrosis, and gut mucosal ischaemia."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "RDS presents within minutes to hours of birth in preterm infants with progressive respiratory distress driven by surfactant deficiency and cyclical alveolar collapse.",
+   "b": [
+    "Onset typically within 6 hours of birth, with symptoms worsening progressively over the first 24 to 72 hours.",
+    "Tachypnoea exceeding 60 breaths per minute, nasal flaring, and expiratory grunting are the earliest compensatory signs.",
+    "Subcostal, intercostal, and sternal retractions develop as the infant recruits accessory muscles to overcome stiff lungs.",
+    "Cyanosis persists despite supplemental oxygen when intrapulmonary shunting is significant and atelectasis is widespread.",
+    "Expiratory groaning results from partial glottic closure, generating positive end-expiratory pressure to stent open collapsing alveoli.",
+    "Severity increases with decreasing gestational age; infants below 28 weeks are at highest risk of severe disease."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Key historical risk factors and a focused respiratory examination confirm the diagnosis and grade severity at the bedside.",
+   "b": [
+    "Maternal risk factors: prematurity, diabetes, caesarean without labour, antenatal steroids not given, male sex, multiple birth.",
+    "Examine respiratory rate, oxygen requirement, chest wall movement pattern, air entry, and presence of crepitations late in disease.",
+    "Auscultation may reveal fine end-inspiratory crackles but early on breath sounds may simply be reduced bilaterally.",
+    "Assess for grunting, head bobbing, and nasal flaring as markers of significant distress requiring intervention.",
+    "Heart rate, perfusion, and urine output indicate systemic compensation and early haemodynamic compromise from hypoxia.",
+    "Distinguish from transient tachypnoea of the newborn by noting onset timing, severity trajectory, and gestational age."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Chest radiography is the cornerstone investigation; blood gases and selected blood tests assess severity and guide management decisions.",
+   "b": [
+    "Chest X-ray: diffuse ground-glass opacity with air bronchograms and low volumes; classic reticulogranular pattern confirms RDS.",
+    "Arterial blood gas: low PaO2, high PaCO2 in severe disease, metabolic acidosis with respiratory component.",
+    "Blood glucose: screen for hypoglycaemia as preterm infants have limited glycogen stores and high metabolic demand.",
+    "Full blood count: helps exclude sepsis as a co-existing or alternative cause of respiratory distress.",
+    "Blood culture: obtain before antibiotics if clinical suspicion of infection co-exists with surfactant deficiency features.",
+    "Response to CPAP or surfactant: clinical improvement within minutes supports RDS over structural or infectious causes."
    ],
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "Shows diffuse reticulogranular pattern and air bronchograms – confirms alveolar collapse"
+     "a": "Chest X-ray",
+     "b": "Answers: is there characteristic surfactant-deficient lung pattern? White-out with air bronchograms and low lung volumes confirms RDS."
     },
     {
-     "a": "Blood gas",
-     "b": "PaO2 <50 mmHg on room air – indicates hypoxaemia"
+     "a": "Arterial blood gas",
+     "b": "Answers: is there hypoxaemia and acidosis? Low PaO2 with mixed respiratory-metabolic acidosis indicates severity."
     },
     {
-     "a": "Lung ultrasound",
-     "b": "B‑lines >3 per zone – suggests interstitial fluid from surfactant deficiency"
+     "a": "Blood glucose",
+     "b": "Answers: is hypoglycaemia present? Low glucose requires treatment to prevent neurological injury in the preterm infant."
+    },
+    {
+     "a": "Full blood count and culture",
+     "b": "Answers: is infection contributing? Elevated white cells or positive culture prompts antibiotics alongside respiratory support."
+    },
+    {
+     "a": "Pulse oximetry pre- and post-ductal",
+     "b": "Answers: is there differential cyanosis suggesting persistent pulmonary hypertension? A difference of 5% or more warrants echocardiography."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Neonatal respiratory distress is a syndrome with multiple causes; surfactant deficiency (true RDS or hyaline membrane disease) is the leading cause in preterm infants but must be distinguished from other entities.",
+   "b": [
+    "Transient tachypnea of the newborn (TTN): retained fetal lung fluid; term or late preterm, resolves within 24 hours, transient crackles on exam.",
+    "Congenital pneumonia: may mimic RDS exactly; risk factors include prolonged rupture of membranes, maternal fever, and GBS colonisation; requires antibiotic cover.",
+    "Meconium aspiration syndrome: term or post-term infant with meconium-stained amniotic fluid; patchy X-ray with hyperinflation and atelectasis.",
+    "Congenital diaphragmatic hernia: scaphoid abdomen, absent breath sounds on affected side, bowel gas in chest; requires urgent surgical referral.",
+    "Persistent pulmonary hypertension of the newborn (PPHN): severe hypoxaemia out of proportion to radiographic findings; differential cyanosis if pre-ductal saturation exceeds post-ductal.",
+    "Structural airway obstruction (choanal atresia, laryngeal web, vascular ring): stridor or wheeze localized to upper airway; feeding difficulty prominent."
+   ],
+   "t": [
+    {
+     "a": "Chest radiograph",
+     "b": "RDS shows ground-glass opacity with air bronchograms; TTN shows fluid in fissures; CDH shows bowel loops in thorax; MAS shows patchy infiltrates with hyperinflation."
+    },
+    {
+     "a": "Early-onset sepsis screen",
+     "b": "Sepsis can be indistinguishable from RDS clinically; blood culture, FBC, CRP guide antibiotic use when pneumonia is suspected."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the Oxygenation Index (OI) and the need for respiratory support. The INSURE protocol (Intubate, Surfactant, Extubate) is used for moderate cases.",
+   "p": "Severity is assessed clinically using the Silverman-Andersen retraction score and the Downes score, supplemented by oxygen requirement and blood gas findings.",
    "b": [
-    "OI <10 – mild, OI 10–20 – moderate, OI >20 – severe"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is surfactant deficiency in preterm lungs. Secondary contributors include maternal diabetes, chorioamnionitis, and perinatal asphyxia.",
-   "b": [
-    "Surfactant deficiency",
-    "Maternal diabetes",
-    "Intrauterine infection",
-    "Perinatal hypoxia"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Within minutes of birth, the infant shows tachypnoea, nasal flaring, grunting, cyanosis, and retractions. Oxygen requirement rises quickly.",
-   "b": [
-    "Grunting >30 breaths/min",
-    "Nasal flaring",
-    "Retractions of intercostal spaces",
-    "Cyanosis at rest"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm diagnosis and rule out mimics. In low‑resource settings, clinical assessment and chest X‑ray are key.",
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Detects classic RDS pattern – absence of cardiomegaly rules out cardiac failure"
-    },
-    {
-     "a": "Blood gas",
-     "b": "Shows hypoxaemia and respiratory acidosis – guides oxygen titration"
-    },
-    {
-     "a": "Lung ultrasound",
-     "b": "Rapid bedside tool; B‑lines indicate interstitial fluid; absence of pleural effusion excludes effusion"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Severe hypoxaemia, persistent high OI, or sudden deterioration suggest complications such as pneumothorax, pulmonary haemorrhage, or infection.",
-   "b": [
-    "Pneumothorax – sudden worsening of breath sounds and hypoxia",
-    "Pulmonary haemorrhage – frothy secretions",
-    "Sepsis – fever, lethargy, rising CRP"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying surfactant deficiency with exogenous surfactant, provide gentle ventilation, and monitor oxygenation. Avoid high tidal volumes and excessive oxygen.",
-   "b": [
-    "Give surfactant within 2 hours of birth – improves compliance"
+    "Silverman-Andersen score (0-10): grades upper chest retraction, nasal flaring, expiratory grunting, intercostal retractions, and xiphoid retraction.",
+    "Score 0-2: mild distress, often managed with nasal CPAP alone; score 3-5: moderate, CPAP likely needed; score 6-10: severe, prepare for intubation.",
+    "Downes score adds cyanosis and respiratory rate to the Silverman-Andersen criteria; total 9 or less suggests mild disease.",
+    "Oxygen requirement: FiO2 above 0.30 to maintain SpO2 90-94% indicates significant surfactant deficiency.",
+    "Blood gas: PaO2 below 50 mmHg on FiO2 above 0.6 with PaCO2 above 60 mmHg indicates severe disease needing escalation.",
+    "Radiographic grading: Stage I (linear striations), Stage II (ground-glass with air bronchogram), Stage III (white-out with air bronchogram), Stage IV (complete white-out)."
    ],
    "t": [
     {
-     "a": "Surfactant",
-     "b": "Restores surface tension, prevents alveolar collapse – chosen for rapid effect"
+     "a": "Silverman-Andersen score",
+     "b": "bedside severity; each of five signs scored 0-2; reassess hourly or after any intervention change."
     },
     {
-     "a": "Continuous Positive Airway Pressure (CPAP)",
-     "b": "Maintains alveolar recruitment – preferred over intubation when feasible"
-    },
-    {
-     "a": "Avoid high FiO2 >0.6",
-     "b": "Prevents oxygen toxicity and retinopathy of prematurity"
+     "a": "Pulse oximetry pre-ductal SpO2",
+     "b": "Target 90-94% in RDS; right hand reading reflects pre-ductal oxygenation and guides supplemental oxygen titration."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Post‑discharge monitoring for feeding, growth, and neurodevelopment is essential. Prevention focuses on antenatal steroids and delaying delivery when possible.",
+   "h": "Management, step by step",
+   "p": "Management follows a stepwise approach from thermal care and CPAP to surfactant therapy and mechanical ventilation, guided by severity and response.",
    "b": [
-    "Antenatal steroids 24–48h before birth – reduces RDS incidence"
+    "Step 1: Thermal protection—dry, wrap, hat, and maintain ambient temperature 36.5-37.5°C to reduce oxygen consumption.",
+    "Step 2: Early nasal CPAP (5-8 cmH2O) for any baby with respiratory distress; improves functional residual capacity and reduces intubation need.",
+    "Step 3: Supplemental oxygen titrated to pre-ductal SpO2 90-94%; avoid hyperoxia to reduce retinopathy and oxidative injury risk.",
+    "Step 4: Surfactant administration (intratracheal instillation) if FiO2 remains above 0.30 on CPAP or if baby is less than 30 weeks.",
+    "Step 5: If CPAP fails or baby deteriorates, intubate and initiate mechanical ventilation with volume-targeted strategy and permissive hypercapnia.",
+    "Step 6: Supportive care—minimal handling, cautious IV fluids (avoid overload), early parenteral nutrition, antibiotics if sepsis cannot be excluded."
+   ],
+   "t": [
+    {
+     "a": "CPAP failure criteria",
+     "b": "FiO2 above 0.40 on CPAP 8 cmH2O, rising PaCO2, apnoeas, or exhaustion; triggers intubation and surfactant."
+    },
+    {
+     "a": "Extubation readiness",
+     "b": "FiO2 below 0.30, CPAP below 6 cmH2O, adequate tidal volumes, and stable SpO2 suggest readiness for non-invasive weaning."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Pneumonia, congenital diaphragmatic hernia, and meconium aspiration can mimic RDS but have distinct features.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Surfactant is the main disease-specific drug; caffeine, antibiotics, and sedatives are commonly used adjuncts in RDS management.",
    "b": [
-    "Pneumonia – fever, leukocytosis, lobar consolidation"
+    "Natural surfactant (poractant alfa, beractant): reduces alveolar surface tension by supplying dipalmitoylphosphatidylcholine; given intratracheally; adverse effects include transient desaturation, airway obstruction, and pulmonary haemorrhage.",
+    "Caffeine citrate: methylxanthine that blocks adenosine receptors, stimulates respiratory centre, and reduces apnoea; half-life approximately 100 hours in neonates; monitor heart rate and feeding tolerance.",
+    "Ampicillin plus gentamicin: empirical cover for early-onset sepsis; ampicillin inhibits cell wall synthesis; gentamicin binds 30S ribosomal subunit; monitor renal function and gentamicin levels if available.",
+    "Caffeine adverse effects: tachycardia, irritability, feeding intolerance; contraindicated in unstable cardiac arrhythmias; no significant interactions with surfactant.",
+    "Gentamicin pharmacokinetics: renally eliminated; half-life prolonged in preterm infants (up to 10 hours); avoid in renal impairment; ototoxicity and nephrotoxicity are dose-limiting.",
+    "Morphine or fentanyl (if ventilation required): opioid analgosedation reduces ventilator dyssynchrony; morphine is renally cleared; fentanyl has rapid onset and shorter duration; monitor for chest wall rigidity and hypotension."
+   ],
+   "t": [
+    {
+     "a": "Surfactant route and timing",
+     "b": "Given via endotracheal tube or via less-invasive INSURE/LISA methods; earlier administration reduces pneumothorax and death in extremely preterm infants."
+    },
+    {
+     "a": "Caffeine monitoring",
+     "b": "Check heart rate before each dose; hold if sustained tachycardia above 180-200 bpm or significant feeding intolerance develops."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Chest X‑ray may appear normal in very early RDS; lung ultrasound may miss small pneumothoraces.",
+   "h": "Complications and red flags",
+   "p": "Surfactant deficiency causes progressive alveolar collapse; without adequate respiratory support, multi-organ failure follows. In low-resource settings, delayed CPAP initiation is a common preventable cause of death.",
    "b": [
-    "Early RDS – chest X‑ray may be clear for first 30 min"
+    "Pneumothorax: sudden deterioration with asymmetric chest movement, hyperresonance on one side, and falling oxygen saturation despite unchanged support.",
+    "Air leak complications include pneumomediastinum and subcutaneous emphysema; suspect when ventilated babies suddenly worsen with chest wall crepitus.",
+    "Bronchopulmonary dysplasia (BPD): oxygen dependency beyond 28 days with characteristic fibrotic changes on chest radiograph.",
+    "Retinopathy of prematurity: abnormal retinal vascular proliferation in very preterm infants; screen by postnatal age and weight thresholds.",
+    "Intraventricular haemorrhage: risk highest in first 72 hours; presents with bulging fontanelle, apnoea, or sudden anaemia.",
+    "Haemodynamic compromise: patent ductus arteriosus may shunt left-to-right worsening pulmonary oedema and systemic hypoperfusion."
+   ],
+   "t": [
+    {
+     "a": "Chest radiograph",
+     "b": "Shows ground-glass opacity, air bronchograms, and low lung volumes; confirms RDS and detects pneumothorax or complications."
+    },
+    {
+     "a": "Transillumination",
+     "b": "Positive light translucency of chest suggests pneumothorax; useful bedside tool when radiograph unavailable in low-resource settings."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "RDS is exclusively a newborn disease driven by lung immaturity; maternal risk factors and special populations determine prevention and prognosis.",
+   "b": [
+    "Pregnancy: antenatal corticosteroids (betamethasone or dexamethasone) given 24-48 hours before preterm delivery accelerate fetal surfactant production significantly.",
+    "Multiple pregnancy, polyhydramnios, and emergency caesarean without labour increase RDS risk due to earlier delivery and absent labour hormones.",
+    "Breastfeeding: human milk reduces severity of RDS and necrotising enterocolitis; supports immune function and optimal nutrition during recovery.",
+    "HIV-positive mothers: higher rates of preterm delivery increase RDS incidence; infants of HIV-positive mothers need enhanced newborn monitoring.",
+    "Older children and adults do not develop neonatal RDS; distinguish from adult ARDS which has different aetiology and management.",
+    "Kidney or liver disease in mother may trigger iatrogenic preterm delivery, compounding surfactant deficiency risk in the preterm newborn."
+   ],
+   "t": [
+    {
+     "a": "Antenatal corticosteroid timing",
+     "b": "Given when preterm birth is anticipated between 24 and 34 weeks; reduces RDS incidence, mortality, and intraventricular haemorrhage."
+    },
+    {
+     "a": "Maternal HIV status",
+     "b": "Determines preterm birth risk and infant monitoring intensity; does not change neonatal RDS management once established."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention spans antenatal steroids, clean delivery, and postnatal CPAP; follow-up addresses long-term neurodevelopmental and pulmonary outcomes in survivors.",
+   "b": [
+    "Primary prevention: antenatal corticosteroids are the single most effective intervention; delay delivery 48 hours if safe to complete steroid course.",
+    "Secondary prevention: early CPAP (continuous positive airway pressure) via mask or nasal prongs reduces need for mechanical ventilation.",
+    "Tertiary prevention: caffeine citrate reduces apnoea and extubation failure; structured follow-up monitors BPD and neurodevelopmental milestones.",
+    "Vaccination: RSV prophylaxis with palivizumab and routine immunisations (pertussis, pneumococcus) protect high-risk survivors from respiratory infection.",
+    "Screening: retinal screening for retinopathy of prematurity before hospital discharge or at 31 weeks post-menstrual age, whichever later.",
+    "Public health: improving maternal nutrition, spacing pregnancies, and treating infections like syphilis and malaria reduce preterm birth and RDS incidence."
+   ],
+   "t": [
+    {
+     "a": "Discharge follow-up assessment",
+     "b": "Evaluates weight gain, respiratory symptoms, hearing, vision, and neurodevelopment; identifies BPD, ROP, and developmental delay early."
+    },
+    {
+     "a": "Pulse oximetry screening pre-discharge",
+     "b": "Detects haemodynamically significant patent ductus arteriosus and desaturation episodes; guides safe discharge timing in low-resource units."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of respiratory effort",
-  "Persistent OI >20 despite support",
-  "New onset of pneumothorax signs"
+  "Grunting, nasal flaring, or severe chest indrawing worsening despite oxygen therapy",
+  "Central cyanosis not improving with supplemental oxygen",
+  "Apnoea episodes or heart rate falling below 100 beats per minute",
+  "Inability to feed due to severe tachypnoea or respiratory distress",
+  "Progressive lethargy, hypotonia, or mottled extremities suggesting shock"
  ],
  "faq": [
   {
-   "q": "Why is antenatal steroid therapy recommended for preterm labour?",
-   "a": "It accelerates fetal lung maturation and reduces surfactant deficiency, lowering RDS risk."
+   "q": "How does RDS differ from transient tachypnoea of the newborn?",
+   "a": "RDS is caused by surfactant deficiency in preterm infants with progressive distress; TTN is due to retained lung fluid in term or near-term infants and usually resolves within 24 to 72 hours."
   },
   {
-   "q": "What is the main difference between RDS and pneumonia in a newborn?",
-   "a": "RDS shows diffuse ground‑glass pattern without focal consolidation; pneumonia has lobar consolidation and often fever."
+   "q": "Why are preterm infants at highest risk of RDS?",
+   "a": "Surfactant production by type II pneumocytes begins around 24 weeks but matures significantly after 34 weeks; extreme prematurity means insufficient surfactant for alveolar stability."
   },
   {
-   "q": "When is intubation unavoidable in RDS?",
-   "a": "When FiO2 >0.6 or OI >20 despite CPAP, indicating severe hypoxaemia."
+   "q": "What antenatal measure reduces RDS incidence?",
+   "a": "Administration of antenatal corticosteroids to the mother between 24 and 34 weeks gestation accelerates fetal lung maturity and surfactant production."
   }
  ],
  "exam": [
-  "What is the first step in managing a preterm infant with suspected RDS? — Give antenatal steroids if possible; start CPAP and monitor OI.",
-  "How would you differentiate RDS from congenital diaphragmatic hernia on bedside exam? — Look for bowel sounds in the chest and asymmetry of breath sounds.",
-  "Why is high tidal volume ventilation avoided in RDS? — It causes volutrauma and worsens alveolar collapse.",
-  "What is the rationale for early surfactant administration? — It restores surface tension, improves compliance, and reduces mortality.",
-  "When should you consider a pneumothorax in a baby with RDS? — Sudden drop in oxygenation, hyperresonance, absent breath sounds on one side.",
-  "Why is oxygen toxicity a concern in preterm infants? — Excessive FiO2 can damage retinal and pulmonary tissues, leading to retinopathy and bronchopulmonary dysplasia."
+  "A 29-week preterm infant develops grunting and chest indrawing within one hour of birth. What is the most likely diagnosis? — Preterm age, early onset within minutes to hours, surfactant deficiency signs (grunting, indrawing, tachypnoea) point to RDS.",
+  "How do you confirm RDS clinically before radiology is available? — Progressive tachypnoea, expiratory grunting, nasal flaring, subcostal and intercostal retraction, decreased air entry, and a ground-glass pattern on chest X-ray with air bronchograms.",
+  "What is the role of antenatal corticosteroids in preventing RDS? — They accelerate surfactant production by maturing type II pneumocytes; given to mother at risk of preterm delivery between 24 and 34 weeks gestation.",
+  "A baby on CPAP for RDS develops sudden worsening and absent breath sounds on the left. What complication do you suspect? — Tension pneumothorax; CPAP increases risk of air leak; confirm with lucency on X-ray and insert needle thoracocentesis immediately.",
+  "Why is surfactant administration preferred over prophylactic intubation in preterm RDS? — Surfactant replaces the deficient protein, reduces pneumothorax and mortality; avoids ventilator-induced lung injury associated with routine intubation.",
+  "What distinguishes RDS from meconium aspiration syndrome on presentation? — RDS occurs in preterm infants with surfactant deficiency; MAS occurs in term or post-term infants with meconium-stained fluid, focal consolidation, and possible persistent pulmonary hypertension.",
+  "A 28-week infant with RDS has SpO2 of 94% on 30% oxygen. What is your target and why? — Target SpO2 90 to 94% to avoid both hypoxia and oxygen toxicity (retinopathy of prematurity, bronchopulmonary dysplasia).",
+  "What chest X-ray findings confirm RDS? — Diffuse ground-glass (reticulogranular) opacity, air bronchograms, and low lung volumes reflecting widespread atelectasis.",
+  "What is the significance of a lecithin to sphingomyelin ratio in RDS? — A ratio below 2 indicates lung immaturity and surfactant deficiency; ratio of 2 or more suggests adequate lung maturity.",
+  "An infant with RDS deteriorates on day 3 with oxygen requirement increasing and new infiltrate. What do you consider? — Ventilator-associated pneumonia, pulmonary haemorrhage, or haemodynamically significant patent ductus arteriosus; each requires different management.",
+  "How does RDS lead to respiratory failure? — Surfactant deficiency causes progressive alveolar collapse, reduced compliance, ventilation-perfusion mismatch, hypoxaemia, and eventually type 1 respiratory failure if untreated."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A term newborn at 36 weeks gestation develops grunting, nasal flaring and chest indrawing within one hour of birth. Which mechanism best explains these findings?",
+   "o": [
+    "Surfactant deficiency increases alveolar surface tension causing expiratory alveolar collapse",
+    "Excess surfactant causes alveolar overdistension and air trapping",
+    "Primary pulmonary vascular constriction causes right-to-left shunting",
+    "Diaphragmatic paralysis reduces tidal volume and causes hypercapnia",
+    "Airway mucus plugs cause complete obstruction of large bronchi"
+   ],
+   "a": 0,
+   "e": "Surfactant deficiency raises alveolar surface tension, causing atelectasis, reduced compliance and increased work of breathing. The other options describe unrelated mechanisms not typical of RDS."
+  },
+  {
+   "q": "A preterm infant with RDS has marked chest indrawing and grunting. Which physical finding is most characteristic of reduced lung compliance?",
+   "o": [
+    "Increased respiratory effort with poor chest expansion on inspiration",
+    "Widespread wheeze on expiration",
+    "Continuous machinery murmur at the upper left sternal border",
+    "Bounding pulses with wide pulse pressure",
+    "Generalised petechial rash over the trunk"
+   ],
+   "a": 0,
+   "e": "Low compliance means stiff lungs requiring greater effort for limited expansion. Wheeze suggests airway narrowing; the murmur and rash are unrelated to RDS mechanics."
+  },
+  {
+   "q": "Which investigation best supports the diagnosis of RDS in a preterm newborn?",
+   "o": [
+    "Chest X-ray showing diffuse ground-glass appearance with air bronchograms",
+    "Blood culture growing Gram-positive cocci",
+    "Echocardiogram showing a large patent ductus arteriosus",
+    "Serum glucose of 1.2 mmol/L",
+    "Stool reducing substances positive"
+   ],
+   "a": 0,
+   "e": "The classic RDS chest X-ray shows diffuse haziness with air bronchograms due to atelectatic alveoli. Culture, echo, glucose and stool tests assess other conditions."
+  },
+  {
+   "q": "A preterm baby on CPAP has rising oxygen requirement and increasing respiratory distress. Which complication should be suspected first?",
+   "o": [
+    "Pneumothorax",
+    "Congenital diaphragmatic hernia",
+    "Pyloric stenosis",
+    "Urinary tract infection",
+    "Physiological jaundice"
+   ],
+   "a": 0,
+   "e": "Positive pressure ventilation increases the risk of air leak and pneumothorax, causing sudden deterioration. The other options do not typically cause acute respiratory deterioration in this setting."
+  },
+  {
+   "q": "Which antenatal intervention reduces the incidence and severity of RDS in preterm labour?",
+   "o": [
+    "Antenatal corticosteroids given to the mother before delivery",
+    "Postnatal antibiotics started after birth",
+    "Delayed cord clamping at term",
+    "Oral glucose given to the mother",
+    "Routine suctioning at delivery"
+   ],
+   "a": 0,
+   "e": "Antenatal corticosteroids accelerate fetal surfactant production and lung maturation. The other options do not prevent surfactant deficiency."
+  },
+  {
+   "q": "A preterm infant with RDS has persistent hypoxaemia despite increasing inspired oxygen. Which blood gas pattern is expected?",
+   "o": [
+    "Low PaO2 with low or normal PaCO2 initially",
+    "High PaO2 with low PaCO2",
+    "Normal PaO2 with high PaCO2",
+    "High PaO2 with high PaCO2",
+    "Low PaO2 with very high bicarbonate only"
+   ],
+   "a": 0,
+   "e": "RDS causes type 1 respiratory failure with hypoxaemia; carbon dioxide retention occurs later as fatigue develops. The other patterns do not match early RDS."
+  },
+  {
+   "q": "A 29-week preterm infant develops grunting, nasal flaring and subcostal recession 30 minutes after birth. Chest X-ray shows a ground-glass pattern with air bronchograms. The most appropriate initial respiratory support in this resource-limited setting is:",
+   "o": [
+    "Immediate intubation and mechanical ventilation",
+    "High-flow nasal cannula at 5 litres per minute",
+    "Continuous positive airway pressure (CPAP) via bubble or T-piece circuit",
+    "Observation with supplemental oxygen via face mask only",
+    "Administer surfactant via endotracheal tube before any non-invasive support"
+   ],
+   "a": 2,
+   "e": "CPAP is the recommended first-line respiratory support for RDS in preterm infants, especially in low-resource settings where surfactant therapy may be unavailable. It recruits collapsed alveoli and reduces work of breathing without requiring intubation. Intubation should be reserved for CPAP failure. High-flow nasal cannula alone is insufficient for established RDS. Surfactant without prior CPAP is not standard practice."
+  },
+  {
+   "q": "A 32-week infant on CPAP for RDS develops a sudden deterioration with rapid rise in oxygen requirement, absent breath sounds on the left side, and hyperresonance on left chest percussion. The most likely complication is:",
+   "o": [
+    "Pneumonia",
+    "Pneumothorax",
+    "Pulmonary haemorrhage",
+    "Congenital diaphragmatic hernia",
+    "Mucus plugging of the right main bronchus"
+   ],
+   "a": 1,
+   "e": "Sudden deterioration with asymmetric absent breath sounds and hyperresonance on one side in a ventilated or CPAP-supported preterm infant is classic for pneumothorax, a well-recognised complication of RDS due to alveolar over-distension and rupture. Pneumonia would not cause sudden hyperresonance. Pulmonary haemorrhage produces crackles or bloody secretions. Diaphragmatic hernia would have been present from birth."
+  },
+  {
+   "q": "A 27-week preterm infant with severe RDS is failing CPAP with persistent FiO2 requirement above 0.6 and apnoeic episodes. Surfactant is available. Which of the following is the most important contraindication to surfactant administration?",
+   "o": [
+    "Birth weight of 900 grams",
+    "Congenital diaphragmatic hernia",
+    "Gestational age of 27 weeks",
+    "Use of CPAP prior to administration",
+    "Father's blood type is O positive"
+   ],
+   "a": 1,
+   "e": "Congenital diaphragmatic hernia is a contraindication to surfactant because the lung pathology is structural (absent surfactant is not the primary problem) and surfactant will not be effective. Low birth weight and very early gestational age are indications, not contraindications. Prior CPAP use does not contraindicate surfactant. Paternal blood type is irrelevant to surfactant use."
+  },
+  {
+   "q": "A preterm infant with RDS is receiving supplemental oxygen. Which complication are you most concerned about monitoring for if FiO2 remains high for several days?",
+   "o": [
+    "Sepsis",
+    "Retinopathy of prematurity",
+    "Necrotising enterocolitis",
+    "Intraventricular haemorrhage",
+    "Patent ductus arteriosus"
+   ],
+   "a": 1,
+   "e": "Prolonged high oxygen exposure in preterm infants is a major risk factor for retinopathy of prematurity (ROP), which can cause retinal detachment and blindness. While all listed complications occur in preterm infants, ROP is specifically linked to oxygen toxicity and prematurity. Necrotising enterocolitis relates to feeding and ischaemia. Intraventricular haemorrhage relates to blood pressure fluctuations and prematurity."
+  },
+  {
+   "q": "A 28-week preterm infant with RDS develops oliguria, hypotension, mottled skin and a falling platelet count on day 2 of life. Which of the following is the most likely underlying diagnosis?",
+   "o": [
+    "Retinopathy of prematurity",
+    "Sepsis leading to multiple organ dysfunction syndrome",
+    "Congenital hypothyroidism",
+    "Transient tachypnoea of the newborn",
+    "Meconium aspiration syndrome"
+   ],
+   "a": 1,
+   "e": "Oliguria, hypotension, mottled skin and thrombocytopenia in a preterm infant with RDS point to sepsis causing multiple organ dysfunction syndrome (MODS). Preterm infants are at high risk of sepsis, and RDS predisposes to infection. Retinopathy of prematurity does not cause acute organ failure. Transient tachypnoea and meconium aspiration are conditions of term or late preterm infants."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define neonatal respiratory distress syndrome and name the main underlying defect.",
+   "marks": 5,
+   "answer": "Respiratory distress syndrome is respiratory failure in a newborn due mainly to surfactant deficiency in an immature lung, most often in preterm infants. Low surfactant raises alveolar surface tension, causing alveolar collapse during expiration, reduced lung compliance and increased work of breathing."
+  },
+  {
+   "q": "List four clinical features of neonatal respiratory distress syndrome.",
+   "marks": 5,
+   "answer": "Grunting with each breath, nasal flaring, marked chest indrawing, and rapid breathing. Central cyanosis may be present. A harsh breath sound or decreased air entry can occur. The baby often shows respiratory distress immediately or soon after birth."
+  },
+  {
+   "q": "Name two investigations that support the diagnosis and one key differential diagnosis.",
+   "marks": 5,
+   "answer": "Chest X-ray shows a ground-glass appearance with air bronchograms and low lung volumes. Blood gas analysis shows low oxygen with low or normal carbon dioxide. Transient tachypnoea of the newborn is an important differential diagnosis."
+  },
+  {
+   "q": "Outline initial supportive management for a preterm baby with respiratory distress syndrome in a low-resource setting.",
+   "marks": 5,
+   "answer": "Keep the baby warm and nursed in a neutral thermal environment. Give oxygen to maintain target saturation and provide continuous positive airway pressure if available. Support feeding by nasogastric tube or intravenous fluids and monitor for apnoea and infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management and complications of neonatal respiratory distress syndrome in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** The main cause is surfactant deficiency in an immature lung, most often in preterm babies. Risk factors include very low gestational age, low birth weight, maternal diabetes, caesarean delivery before labour, and perinatal asphyxia. Surfactant production begins late in fetal life, so the earlier the birth, the greater the risk. **Mechanism (4 marks)** Without enough surfactant, alveolar surface tension rises. Alveoli collapse at the end of expiration, causing widespread atelectasis. Lung compliance falls and the work of breathing increases. This produces intrapulmonary shunting and type 1 respiratory failure with low oxygen and often low or normal carbon dioxide. **Features (4 marks)** The baby shows respiratory distress soon after birth. Typical signs are grunting, nasal flaring, chest indrawing, and rapid breathing. Central cyanosis may develop. Breath sounds may be reduced or harsh. Severe cases have apnoea, lethargy, and signs of shock. **Investigations (4 marks)** Chest X-ray shows low lung volumes, a ground-glass appearance, and air bronchograms. Pulse oximetry guides oxygen therapy. Blood gas analysis shows hypoxaemia with low or normal carbon dioxide. Sepsis screen and blood culture may be done because infection can look similar. **Management (4 marks)** Keep the baby warm in a neutral thermal environment and handle gently. Give oxygen to maintain target saturation and use continuous positive airway pressure when available. Support breathing with ventilation if the baby fails to improve. Give intravenous fluids or nasogastric feeds, monitor blood glucose, and treat infection if suspected. **Complications (4 marks)** Air leaks such as pneumothorax may occur. Bronchopulmonary dysplasia can develop after prolonged oxygen or ventilation. Retinopathy of prematurity is linked to oxygen use. Other risks include apnoea, feeding problems, necrotising enterocolitis, and neurodevelopmental impairment."
+  }
+ ],
+ "related": [
+  "Antenatal corticosteroids for fetal lung maturity",
+  "Surfactant replacement therapy",
+  "Non-invasive ventilation in neonates (CPAP)",
+  "Bronchopulmonary dysplasia",
+  "Transient tachypnoea of the newborn",
+  "Meconium aspiration syndrome",
+  "Patent ductus arteriosus in preterm infants",
+  "Retinopathy of prematurity"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-17",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam allow rapid identification of neonatal RDS and differentiation from mimics in low‑resource settings.",
-    "b": [
-     "Maternal diabetes, hypertension or chorioamnionitis; gestational age and antenatal steroids; mode of delivery; time of onset of respiratory distress; presence of meconium or foul‑smelling fluid; any resuscitation required at birth; feeding tolerance; family history of lung disease."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for tachypnoea (>60 breaths/min), nasal flaring, chest retractions (intercostal, subcostal, supraclavicular) and cyanosis; presence indicates increased work of breathing and hypoxaemia."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Listen bilaterally for fine crackles and reduced breath sounds; diffuse crackles support surfactant deficiency, while unilateral absent sounds suggest pneumothorax or pleural effusion."
-     },
-     {
-      "a": "Palpation of chest wall",
-      "b": "Feel for increased tactile fremitus; increased fremitus accompanies consolidation, not typical of RDS, helping to rule out pneumonia."
-     },
-     {
-      "a": "Percussion",
-      "b": "Resonant over lung fields; hyperresonance may indicate air‑trapping from pneumothorax, which is not a feature of pure RDS."
-     },
-     {
-      "a": "Oxygen saturation monitoring",
-      "b": "SpO2 <90 % despite supplemental O₂ suggests severe RDS; bedside pulse oximetry cannot quantify oxygenation index, only trend."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer key diagnostic questions; adapt when equipment is lacking.",
-    "b": [
-     "Chest radiograph – confirms ground‑glass appearance with air‑bronchograms; absence of air‑filled bowel loops in thorax rules out diaphragmatic hernia."
-    ],
-    "t": [
-     {
-      "a": "Chest X‑ray",
-      "b": "Question: Does the infant have classic RDS pattern? Look for low‑density, reticulogranular ‘ground‑glass’ fields and air bronchograms; a normal film makes RDS less likely."
-     },
-     {
-      "a": "Blood gas (arterial)",
-      "b": "Question: Is there respiratory acidosis? pH < 7.25 with PaCO₂ > 60 mmHg indicates inadequate ventilation; guides need for CPAP or mechanical ventilation."
-     },
-     {
-      "a": "Oxygenation Index (OI)",
-      "b": "Question: How severe is hypoxaemia? OI = (FiO₂ × Mean Airway Pressure × 100)/PaO₂; OI < 10 = mild, 10‑20 = moderate, >20 = severe. If ventilator unavailable, use SpO₂/FiO₂ ratio as surrogate."
-     },
-     {
-      "a": "Complete blood count",
-      "b": "Question: Is infection contributing? Leukocytosis > 20 × 10⁹/L or left shift raises suspicion of sepsis, prompting antibiotics."
-     },
-     {
-      "a": "Blood glucose",
-      "b": "Question: Is hypoglycaemia present, especially in infants of diabetic mothers? Glucose < 2.5 mmol/L requires correction before surfactant."
-     },
-     {
-      "a": "Surfactant availability check",
-      "b": "Question: Is exogenous surfactant on hand? If not, prioritize CPAP and gentle ventilation while arranging transfer."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Diagnosis rests on clinical picture plus radiographic confirmation; severity is quantified by oxygenation indices.",
-    "b": [
-     "RDS diagnosed when preterm infant (<34 weeks) develops respiratory distress within 6 h of birth, with characteristic chest X‑ray and no alternative cause.",
-     "Severity staging uses Oxygenation Index: OI < 10 = mild, 10‑20 = moderate, >20 = severe; if OI cannot be calculated, use SpO₂/FiO₂ < 200 for severe disease.",
-     "Need for respiratory support escalates from nasal CPAP (≤5 cm H₂O) to invasive ventilation with PEEP ≥ 5 cm H₂O for moderate‑severe cases.",
-     "Failure of CPAP after 2 h (persistent OI > 10) prompts early surfactant (INSURE) administration."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several neonatal conditions mimic RDS; careful history, exam and targeted tests separate them.",
-    "t": [
-     {
-      "a": "Transient tachypnoea of the newborn (TTN)",
-      "b": "Usually term infants, onset >2 h, mild retractions, chest X‑ray shows fluid in fissures and hyperinflation; resolves within 72 h, unlike persistent RDS."
-     },
-     {
-      "a": "Pneumothorax",
-      "b": "Sudden unilateral chest hyperresonance, absent breath sounds, rapid desaturation; chest X‑ray shows absent lung markings; not present at birth in pure RDS."
-     },
-     {
-      "a": "Congenital diaphragmatic hernia",
-      "b": "Bowel loops visible in thorax on X‑ray, scaphoid abdomen, severe respiratory distress at birth; RDS lacks abdominal signs."
-     },
-     {
-      "a": "Neonatal pneumonia",
-      "b": "Often associated with maternal infection, fever, leukocytosis; chest X‑ray shows lobar consolidation rather than diffuse ground‑glass."
-     },
-     {
-      "a": "Pulmonary hypoplasia (e.g., oligohydramnios)",
-      "b": "History of low amniotic fluid, small thoracic cage, poor lung expansion on X‑ray; RDS improves with surfactant, hypoplasia does not."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides the clinician from immediate stabilisation to definitive surfactant therapy, careful ventilation, and escalation if the infant deteriorates.",
-    "b": [
-     "1. Warm, dry, and provide continuous positive airway pressure (CPAP) with 5‑7 cm H₂O; aim for FiO₂ <0.40 while maintaining SpO₂ 90‑95 %.",
-     "2. If FiO₂ requirement exceeds 0.40 or OI ≥10, give early minimally invasive surfactant therapy (MIST) via thin catheter while on CPAP.",
-     "3. After surfactant, continue CPAP; if respiratory effort remains inadequate, transition to synchronized nasal intermittent positive pressure ventilation (SNIPPV).",
-     "4. Monitor OI, blood gases, and work of breathing every 30 min for the first 2 h, then hourly; watch for rising OI >20, persistent acidosis, or worsening retractions.",
-     "5. Escalate to invasive mechanical ventilation with lung‑protective settings (tidal volume 4‑6 mL/kg, PEEP 5‑7 cm H₂O) if CPAP/SNIPPV fails or severe pneumothorax suspected.",
-     "6. Consider high‑frequency oscillatory ventilation or ECMO only in tertiary centres when conventional ventilation cannot maintain OI <20.",
-     "7. Refer to a neonatal intensive care unit promptly if severe pneumothorax, pulmonary haemorrhage, or refractory hypoxaemia develops."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Pharmacologic adjuncts are used sparingly; awareness of adverse effects prevents iatrogenic harm.",
-    "b": [
-     "Caffeine citrate – improves diaphragmatic contractility; watch for tachycardia and feeding intolerance; reduce dose if heart rate >180 bpm.",
-     "Gentamicin (if sepsis suspected) – nephro‑ and ototoxic; ensure therapeutic drug monitoring and avoid concurrent loop diuretics.",
-     "Dexamethasone (late rescue) – may reduce chronic lung disease; risk of hyperglycaemia, hypertension, and infection; reserve for infants failing to wean from ventilation after 2 weeks.",
-     "Inhaled nitric oxide – not routinely indicated in RDS; can cause methemoglobinaemia; use only if severe pulmonary hypertension is documented."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Early recognition of life‑threatening events guides timely escalation to higher‑level care.",
-    "b": [
-     "Pneumothorax – sudden increase in respiratory rate, unilateral absent breath sounds, rapid desaturation; obtain bedside lung ultrasound; insert needle thoracostomy if tension physiology, then chest tube.",
-     "Pulmonary haemorrhage – copious pink frothy secretions, rapid fall in haemoglobin, worsening hypoxaemia; give tranexamic acid if not contraindicated, increase PEEP cautiously, consider high‑frequency ventilation.",
-     "Sepsis – temperature instability, rising CRP, leukocytosis; start broad‑spectrum antibiotics after cultures, optimise fluid status, and reassess OI.",
-     "Bronchopulmonary dysplasia – need for supplemental O₂ >28 days; minimise oxygen exposure, use caffeine, and plan for long‑term follow‑up.",
-     "Retinopathy of prematurity – O₂ >30 % for >2 weeks; maintain SpO₂ target 90‑95 % and arrange ophthalmology screening."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions modify presentation, laboratory interpretation, and therapeutic choices.",
-    "b": [
-     "Maternal diabetes – accelerates fetal lung maturity but increases surfactant inhibition; infants may present with higher glucose and require tighter glycaemic control.",
-     "HIV‑exposed infants – higher risk of opportunistic infections; interpret CRP with caution and avoid prolonged steroid courses.",
-     "Tuberculosis exposure – may cause chronic lung inflammation; chest X‑ray may show miliary pattern that mimics RDS; obtain GeneXpert if suspicion.",
-     "Severe malnutrition – reduces albumin, worsening pulmonary oedema; fluid boluses should be limited to 10 mL/kg and guided by urine output.",
-     "Renal failure – impaired clearance of aminoglycosides; monitor serum creatinine and adjust dosing; avoid fluid overload.",
-     "Liver dysfunction – impaired metabolism of steroids; use lower steroid doses and monitor bilirubin.",
-     "Alcohol or herbal toxin exposure in mother – may cause fetal adrenal suppression; watch for hypotension and treat with stress‑dose steroids if needed."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring care to vulnerable populations ensures equity and safety, especially where resources are limited.",
-    "b": [
-     "Low‑resource settings – rely on bubble CPAP, early MIST, and bedside lung ultrasound; avoid expensive surfactant delivery devices; use locally prepared surfactant if available.",
-     "Very preterm (<28 weeks) – higher surfactant dose, stricter OI thresholds (escalate at OI >15), and earlier caffeine to prevent apnea.",
-     "Pregnant mother with RDS infant – coordinate maternal‑fetal care; avoid drugs that cross placenta in high doses (e.g., high‑dose steroids).",
-     "Elderly caregivers – provide clear written instructions on CPAP maintenance, signs of deterioration, and when to seek urgent care.",
-     "HIV‑positive mothers – ensure infant receives prophylactic antiretroviral therapy; monitor for drug‑drug interactions with gentamicin or steroids."
-    ]
-   },
-   {
-    "h": "Exam style questions",
-    "p": "Use these prompts to test knowledge of bedside assessment, investigations, management, and special considerations.",
-    "b": [
-     "What three historical clues point toward RDS in a preterm infant?",
-     "Describe how to perform a lung ultrasound to detect pneumothorax and what a ‘lung sliding’ sign indicates.",
-     "When should you move from CPAP to MIST surfactant administration?",
-     "Interpret an Oxygenation Index of 22 in a 30‑week infant; what is the next step?",
-     "List two adverse effects of caffeine citrate and how you would respond.",
-     "How does maternal diabetes alter surfactant production and neonatal glucose management?",
-     "Explain why high tidal volumes are avoided in RDS and the target tidal volume range.",
-     "Identify the bedside sign that distinguishes pulmonary haemorrhage from severe RDS.",
-     "What modifications are needed for surfactant therapy in a neonate with renal failure?",
-     "Outline the monitoring schedule for OI and blood gases during the first 6 hours after surfactant.",
-     "When is referral to a tertiary centre mandatory for a baby with RDS?",
-     "How would you adapt RDS management in a setting without mechanical ventilators?"
-    ]
-   }
-  ],
-  "facts": [
-   "Gestational age <34 weeks is the primary risk factor for neonatal RDS.",
-   "Surfactant deficiency manifests within minutes of birth with respiratory rate >60/min.",
-   "Oxygenation Index (OI) = (FiO2 × Mean Airway Pressure × 100) / PaO2; mild <10, moderate 10‑20, severe >20.",
-   "INSURE protocol: Intubate, Surfactant, Extubate to CPAP within 2 h of birth.",
-   "Maternal diabetes increases fetal insulin, delaying surfactant synthesis.",
-   "Chest X‑ray classic: ground‑glass appearance with air bronchograms.",
-   "Peak inspiratory pressure >30 cmH₂O raises risk of barotrauma in preterms.",
-   "Late‑onset sepsis is the commonest complication after the first 72 h.",
-   "Antenatal corticosteroids given >24 h before delivery reduce RDS incidence by ~50%.",
-   "Continuous positive airway pressure (CPAP) ≥5 cmH₂O improves functional residual capacity."
-  ],
-  "mnemonics": [
-   {
-    "n": "SURF",
-    "t": "Surfactant deficiency, Uterine prematurity, Respiratory distress, Flared nares – core features of neonatal RDS."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define neonatal respiratory distress syndrome and its pathophysiology.",
-    "a": "RDS is a diffuse alveolar collapse due to surfactant deficiency in preterm lungs, leading to reduced compliance and impaired gas exchange.",
-    "hot": true
-   },
-   {
-    "q": "What is the first bedside step when a preterm infant shows grunting and tachypnoea?",
-    "a": "Provide gentle CPAP (≥5 cmH₂O) while arranging for surfactant administration within the next hour.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate RDS from transient tachypnoea of the newborn (TTN) on exam and CXR?",
-    "a": "RDS shows ground‑glass opacity with air bronchograms; TTN shows prominent vascular markings and fluid in fissures. Clinically, RDS has earlier onset and more severe retractions.",
-    "hot": true
-   },
-   {
-    "q": "Why is high tidal volume ventilation avoided in RDS?",
-    "a": "It over‑distends fragile alveoli, causing barotrauma and volutrauma, worsening lung injury and increasing pneumothorax risk.",
-    "hot": true
-   },
-   {
-    "q": "When should you suspect a pneumothorax in a baby with RDS?",
-    "a": "Sudden increase in respiratory distress, unilateral absent breath sounds, hyperresonance, and rapid desaturation despite stable ventilator settings.",
-    "hot": true
-   },
-   {
-    "q": "Which maternal condition directly increases the risk of neonatal RDS?",
-    "a": "Maternal diabetes mellitus.",
-    "past": true
-   },
-   {
-    "q": "Why is lung compliance reduced in RDS?",
-    "a": "Lack of surfactant raises surface tension, causing alveolar collapse and stiff lungs.",
-    "past": true
-   },
-   {
-    "q": "What is the recommended target tidal volume for adult ARDS ventilation?",
-    "a": "6 mL/kg of predicted body weight.",
-    "past": true
-   },
-   {
-    "q": "In severe ARDS, which ventilator parameter must be strictly limited?",
-    "a": "Plateau pressure should be kept ≤30 cmH₂O.",
-    "past": true
-   },
-   {
-    "q": "What drives massive alveolar damage in the hyperinflammatory phase of COVID‑19 ARDS?",
-    "a": "Cytokine storm with IL‑6, TNF‑α, and neutrophil activation causing endothelial injury.",
-    "past": true
-   },
-   {
-    "q": "What microscopic hallmark characterises the acute phase of ARDS?",
-    "a": "Diffuse alveolar damage with hyaline membrane formation.",
-    "past": true
-   },
-   {
-    "q": "Which finding on lung histology is typical of the early ARDS phase?",
-    "a": "Hyaline membranes lining collapsed alveoli.",
-    "past": true
-   },
-   {
-    "q": "What is the primary mechanism of alveolar injury in early ARDS?",
-    "a": "Increased alveolar-capillary permeability due to inflammatory cytokines.",
-    "past": true
-   },
-   {
-    "q": "List three risk groups for neonatal RDS.",
-    "a": "Preterm <34 weeks, infants of diabetic mothers, and those not receiving antenatal steroids."
-   },
-   {
-    "q": "Describe the bedside signs of severe RDS.",
-    "a": "Marked nasal flaring, intercostal retractions, grunting, cyanosis at rest, and tachypnoea >60/min."
-   },
-   {
-    "q": "What is the role of antenatal steroids in preventing RDS?",
-    "a": "They accelerate surfactant production and lung maturation, reducing RDS incidence and severity."
-   },
-   {
-    "q": "How would you manage a preterm infant with RDS who fails CPAP after 2 h?",
-    "a": "Intubate, give surfactant via endotracheal tube, then continue gentle ventilation with low PIP and target OI <10."
-   },
-   {
-    "q": "What complication should prompt immediate chest decompression?",
-    "a": "Tension pneumothorax evidenced by sudden hypotension, unilateral absent breath sounds, and tracheal deviation."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 28‑week gestation infant develops grunting and a chest X‑ray shows ground‑glass opacity. Which intervention is most appropriate first?",
-    "o": [
-     "High‑flow nasal cannula",
-     "Gentle CPAP with FiO2 0.21",
-     "Immediate surfactant via endotracheal tube",
-     "Inhaled nitric oxide"
-    ],
-    "a": 1,
-    "e": "Gentle CPAP is the first step; surfactant follows if oxygen requirement remains high."
-   },
-   {
-    "q": "Which of the following is NOT a typical risk factor for neonatal RDS?",
-    "o": [
-     "Maternal diabetes",
-     "Maternal hypertension",
-     "Gestational age 30 weeks",
-     "Absence of antenatal steroids"
-    ],
-    "a": 1,
-    "e": "Maternal hypertension is not directly linked to surfactant deficiency."
-   },
-   {
-    "q": "An infant on CPAP suddenly shows unilateral absent breath sounds and desaturation. What is the most likely diagnosis?",
-    "o": [
-     "Pulmonary hemorrhage",
-     "Sepsis",
-     "Pneumothorax",
-     "Bronchopulmonary dysplasia"
-    ],
-    "a": 2,
-    "e": "Sudden unilateral findings point to pneumothorax."
-   },
-   {
-    "q": "In adult ARDS, the lung‑protective ventilation strategy limits plateau pressure to:",
-    "o": [
-     "20 cmH₂O",
-     "30 cmH₂O",
-     "40 cmH₂O",
-     "50 cmH₂O"
-    ],
-    "a": 1,
-    "e": "Guidelines recommend ≤30 cmH₂O to avoid volutrauma."
-   },
-   {
-    "q": "Which histologic feature distinguishes ARDS from pulmonary edema of cardiac origin?",
-    "o": [
-     "Hyaline membranes",
-     "Alveolar macrophages",
-     "Pleural effusion",
-     "Pulmonary fibrosis"
-    ],
-    "a": 0,
-    "e": "Hyaline membranes are characteristic of diffuse alveolar damage in ARDS."
-   },
-   {
-    "q": "A 65‑year‑old with aspiration pneumonia develops severe ARDS. Which cytokine is most implicated in the hyperinflammatory phase?",
-    "o": [
-     "IL‑1",
-     "IL‑10",
-     "IL‑6",
-     "TGF‑β"
-    ],
-    "a": 2,
-    "e": "IL‑6 drives the cytokine storm in severe COVID‑19 and aspiration‑related ARDS."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 30‑week gestation male, birth weight 1.2 kg, develops tachypnoea 70/min, nasal flaring, and grunting within 5 min of birth. Chest X‑ray shows diffuse ground‑glass opacity with air bronchograms.",
-    "qs": [
-     {
-      "q": "What is the immediate management?",
-      "a": "Start CPAP ≥5 cmH₂O, give FiO2 to maintain SpO2 90‑95%, and arrange INSURE surfactant within 2 h."
-     },
-     {
-      "q": "Which bedside sign would indicate worsening and need for intubation?",
-      "a": "Progressive retractions with rising FiO2 >0.6 to maintain target SpO2."
-     },
-     {
-      "q": "If a sudden unilateral decrease in breath sounds occurs, what is the next step?",
-      "a": "Suspect pneumothorax; obtain bedside ultrasound and decompress if tension physiology is present."
-     }
-    ]
-   },
-   {
-    "v": "A 2‑day‑old preterm infant (32 weeks) on CPAP now shows fever, rising CRP, and worsening oxygenation (OI 22).",
-    "qs": [
-     {
-      "q": "What complication is most likely?",
-      "a": "Late‑onset neonatal sepsis complicating RDS."
-     },
-     {
-      "q": "What investigation should be performed urgently?",
-      "a": "Blood culture, full sepsis screen, and repeat chest X‑ray to rule out pneumothorax."
-     },
-     {
-      "q": "Outline the next management steps.",
-      "a": "Start broad‑spectrum antibiotics, increase ventilatory support (consider gentle ventilation), and monitor OI; treat any identified pneumothorax promptly."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Delaying surfactant beyond 2 h of life, assuming CPAP alone will suffice.",
-   "Using high tidal volumes (>8 mL/kg) in preterm ventilation, increasing barotrauma risk.",
-   "Confusing RDS with TTN and missing the need for surfactant.",
-   "Neglecting to monitor OI; missing the point at which escalation is required.",
-   "Failing to consider pneumothorax when sudden desaturation occurs on stable settings.",
-   "Over‑reliance on chest X‑ray when radiology is unavailable; not using clinical scoring.",
-   "Ignoring maternal diabetes as a risk factor, leading to under‑recognition of RDS risk.",
-   "Not providing antenatal steroids when preterm delivery is anticipated."
-  ],
-  "exam": [
-   "Define neonatal respiratory distress syndrome and its pathophysiology. — RDS is a diffuse alveolar collapse due to surfactant deficiency in preterm lungs, leading to reduced compliance and impaired gas exchange.",
-   "What is the first bedside step when a preterm infant shows grunting and tachypnoea? — Provide gentle CPAP (≥5 cmH₂O) while arranging for surfactant administration within the next hour.",
-   "How do you differentiate RDS from transient tachypnoea of the newborn (TTN) on exam and CXR? — RDS shows ground‑glass opacity with air bronchograms; TTN shows prominent vascular markings and fluid in fissures. Clinically, RDS has earlier onset and more severe retractions.",
-   "Why is high tidal volume ventilation avoided in RDS? — It over‑distends fragile alveoli, causing barotrauma and volutrauma, worsening lung injury and increasing pneumothorax risk.",
-   "When should you suspect a pneumothorax in a baby with RDS? — Sudden increase in respiratory distress, unilateral absent breath sounds, hyperresonance, and rapid desaturation despite stable ventilator settings.",
-   "Which maternal condition directly increases the risk of neonatal RDS? — Maternal diabetes mellitus.",
-   "Why is lung compliance reduced in RDS? — Lack of surfactant raises surface tension, causing alveolar collapse and stiff lungs.",
-   "What is the recommended target tidal volume for adult ARDS ventilation? — 6 mL/kg of predicted body weight.",
-   "In severe ARDS, which ventilator parameter must be strictly limited? — Plateau pressure should be kept ≤30 cmH₂O.",
-   "What drives massive alveolar damage in the hyperinflammatory phase of COVID‑19 ARDS? — Cytokine storm with IL‑6, TNF‑α, and neutrophil activation causing endothelial injury.",
-   "What microscopic hallmark characterises the acute phase of ARDS? — Diffuse alveolar damage with hyaline membrane formation.",
-   "Which finding on lung histology is typical of the early ARDS phase? — Hyaline membranes lining collapsed alveoli.",
-   "What is the primary mechanism of alveolar injury in early ARDS? — Increased alveolar-capillary permeability due to inflammatory cytokines.",
-   "List three risk groups for neonatal RDS. — Preterm <34 weeks, infants of diabetic mothers, and those not receiving antenatal steroids."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-10",
-  "checked": "2026-11-10"
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

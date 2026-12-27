@@ -1,163 +1,533 @@
 {
  "medical": true,
+ "clinicalScope": "Ulcerative colitis in adults and adolescents in East African and low-resource hospitals",
+ "title": "Ulcerative Colitis",
  "subject": "Medicine",
- "summary": "Ulcerative colitis is a chronic inflammatory disease limited to the colon and rectum, causing continuous mucosal ulceration and bloody diarrhoea. Diagnosis relies on endoscopy and histology; severity guides treatment and surveillance for cancer.",
+ "summary": "Ulcerative colitis is a long-term bowel problem that causes bloody diarrhoea and tummy cramps. It is inflammation limited to the inner lining of the colon and rectum, starting in the rectum and spreading upward without skipping areas.",
  "aka": [
-  "Ulcerative colitis"
+  "Ulcerative proctitis when only the rectum is involved",
+  "Proctosigmoiditis when the rectum and sigmoid colon are invo"
+ ],
+ "glance": [
+  {
+   "a": "Disease",
+   "b": "Chronic mucosal inflammation of colon and rectum"
+  },
+  {
+   "a": "Hallmark",
+   "b": "Bloody diarrhoea with mucus and urgency"
+  },
+  {
+   "a": "Key test",
+   "b": "Flexible sigmoidoscopy or colonoscopy with biopsies"
+  },
+  {
+   "a": "First-line",
+   "b": "Aminosalicylates for mild to moderate disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "UC is a continuous inflammation of the colonic mucosa starting in the rectum and extending proximally. Diagnosis requires colonoscopy with biopsies showing crypt architectural distortion and inflammatory infiltrates.",
+   "h": "Definition and classification",
+   "p": "Ulcerative colitis is chronic inflammation limited to the mucosa and submucosa of the colon and rectum. It always involves the rectum and extends proximally in a continuous pattern without skip areas.",
    "b": [
-    "Continuous colonic involvement, never skips segments",
-    "Biopsies rule out infection and confirm chronic inflammation"
+    "Always starts in the rectum and extends proximally in a continuous fashion",
+    "Limited to mucosa and submucosa, unlike transmural Crohn disease",
+    "No skip lesions; inflammation is continuous",
+    "Classified by extent: proctitis, left-sided colitis, extensive colitis",
+    "Backwash ileitis may involve terminal ileum mildly in extensive disease",
+    "Distinct from Crohn disease, which can affect any gut segment and skip areas"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Ulcerative colitis occurs worldwide and affects men and women about equally. It most often begins in late adolescence or early adulthood, with a second smaller peak in older adults.",
+   "b": [
+    "More common in high-income countries than in East Africa",
+    "Rising reported frequency in Kenya and East Africa as diagnosis improves",
+    "Peak onset between fifteen and thirty years",
+    "Second smaller peak after fifty years",
+    "Men and women are affected about equally",
+    "Family history increases risk but most cases are sporadic"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause is unknown, but genetic susceptibility, abnormal immune response to gut microbes, and environmental factors interact. Smoking appears protective for ulcerative colitis, unlike Crohn disease.",
+   "b": [
+    "Genetic predisposition with family history as a risk factor",
+    "Abnormal mucosal immune response to commensal intestinal bacteria",
+    "Former or never smoking increases risk compared with current smoking",
+    "Appendectomy may reduce risk, especially when done young",
+    "Urban living and higher socioeconomic status are associated with increased risk",
+    "Diet and breastfeeding have uncertain roles and are not proven causes"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Genetic susceptibility leads to defective epithelial barrier and inappropriate immune activation against normal gut flora. Continuous mucosal inflammation causes ulceration, bleeding, and diarrhoea.",
+   "b": [
+    "Defective epithelial barrier allows bacterial antigens to enter mucosa",
+    "T-cell mediated immune response causes chronic inflammation",
+    "Mucosal ulceration produces blood and mucus in stool",
+    "Rectal involvement causes urgency, tenesmus and cramps before defecation",
+    "Severe inflammation can cause fever, anaemia and raised inflammatory markers",
+    "Toxic megacolon results from severe inflammation with colonic dilation over six centimetres"
+   ]
+  },
+  {
+   "h": "Immunology and autoantibodies",
+   "p": "Ulcerative colitis is chronic inflammation of the colon and rectum caused by an abnormal immune response to gut microbes in genetically susceptible people. It is limited to mucosa and submucosa.",
+   "b": [
+    "Mucosal immune system overreacts to normal intestinal bacteria, causing ongoing colonic inflammation.",
+    "pANCA is often positive and helps distinguish ulcerative colitis from Crohn disease.",
+    "ASCA is usually negative in ulcerative colitis and positive in Crohn disease.",
+    "Anti-CBir1 and anti-OmpC antibodies are more typical of Crohn disease than ulcerative colitis.",
+    "Autoantibodies support classification but do not alone establish the diagnosis."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Inflammation begins in the rectum and extends continuously proximal through the colon, sparing the terminal ileum except backwash ileitis. Only the colon and rectum are affected.",
+   "b": [
+    "Gross mucosa looks red, granular, friable and easily bleeding, with loss of normal vascular pattern.",
+    "Microscopy shows crypt abscesses, crypt distortion, goblet cell depletion and mucosal ulcers.",
+    "Inflammation is continuous without skip lesions, unlike Crohn disease.",
+    "Backwash ileitis is mild inflammation of the terminal ileum adjacent to severe cecal disease.",
+    "Toxic megacolon shows marked colonic dilation with systemic toxicity and risk of perforation."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients pass frequent bloody mucoid diarrhea with urgency and tenesmus, often with lower abdominal cramps before defecation. Severe disease causes fever, anemia and weight loss.",
+   "b": [
+    "Bloody diarrhea with mucus is the hallmark; stool frequency reflects disease severity.",
+    "Tenesmus is rectal urgency with incomplete evacuation, common in distal disease.",
+    "Proctitis may cause constipation with rectal bleeding rather than diarrhea.",
+    "Nocturnal stools suggest more extensive or severe inflammation.",
+    "Extraintestinal features include joint pain, erythema nodosum, pyoderma gangrenosum and primary sclerosing cholangitis.",
+    "Fulminant colitis causes fever, tachycardia, anemia, marked leukocytosis and possible shock."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about stool frequency, blood, mucus, urgency, tenesmus, nocturnal stools, weight loss and systemic symptoms. Examine abdomen, perineum and signs of dehydration, anemia and extraintestinal disease.",
+   "b": [
+    "Record number of bloody stools per day to assess severity using validated criteria.",
+    "Palpate for abdominal tenderness, distension and peritonism suggesting severe colitis or perforation.",
+    "Check pulse, blood pressure, temperature and weight at every assessment.",
+    "Look for pallor, mouth ulcers, skin lesions and joint swelling.",
+    "Perform digital rectal examination only when clinically indicated and safe.",
+    "Assess extraintestinal manifestations including eyes, skin, joints and liver symptoms."
    ],
    "t": [
     {
-     "a": "Colonoscopy with biopsies",
-     "b": "Does the colon show continuous mucosal ulceration and histologic features of chronic colitis? Positive findings confirm UC; normal mucosa makes diagnosis unlikely."
+     "a": "Stool frequency and blood",
+     "b": "Six or more bloody stools daily with systemic toxicity indicates severe disease."
     },
     {
-     "a": "Stool culture/PCR for pathogens",
-     "b": "Is an infectious cause present? Positive results redirect treatment to antibiotics, not immunosuppression."
+     "a": "C-reactive protein and erythrocyte sedimentation rate",
+     "b": "Elevated markers support active inflammation but are not specific."
+    },
+    {
+     "a": "Stool culture and tests for infection",
+     "b": "Required to exclude infectious colitis before attributing symptoms to ulcerative colitis."
+    },
+    {
+     "a": "Colonoscopy with biopsies",
+     "b": "Shows continuous mucosal inflammation from rectum and confirms histology."
+    },
+    {
+     "a": "Abdominal X-ray",
+     "b": "Transverse colon over 6 cm or cecum over 9 cm suggests toxic megacolon."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "To diagnose and monitor ulcerative colitis, doctors use a combination of tests to confirm the disease, assess its severity, and rule out other causes. A stool sample is the first test to check for infection, while blood tests reveal inflammation and anemia. A colonoscopy with biopsy is the gold standard for diagnosis and to assess the extent of the disease.",
+   "b": [
+    "Stool culture detects bacterial infections that can mimic UC, such as Salmonella or Shigella.",
+    "Fecal calprotectin is a non-invasive test that measures inflammation in the gut and helps distinguish UC from IBS.",
+    "Full blood count shows anemia from chronic blood loss and a high white blood cell count in severe flares.",
+    "Colonoscopy with biopsy is the definitive test, showing continuous inflammation starting from the rectum.",
+    "Biopsy reveals crypt abscesses and diffuse inflammation, confirming the diagnosis of ulcerative colitis."
+   ],
+   "t": [
+    {
+     "a": "Colonoscopy",
+     "b": "Shows continuous inflammation from the rectum; biopsies confirm the diagnosis."
     },
     {
      "a": "Fecal calprotectin",
-     "b": "Is there intestinal inflammation? Elevated levels support IBD; low levels suggest functional disease."
+     "b": "A high level (>50 µg/g) suggests inflammatory bowel disease rather than IBS."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the Mayo Clinic score (stool frequency, rectal bleeding, endoscopic appearance, physician’s global assessment) and by extent (proctitis, left‑sided, extensive).",
+   "h": "Differential diagnosis",
+   "p": "Bloody diarrhea can have many causes, and it is crucial to distinguish ulcerative colitis from other conditions that affect the colon. Infectious gastroenteritis is a common mimic, as is Crohn's disease, which can also affect the colon. Other important differentials include ischemic colitis, diverticulitis, and colorectal cancer.",
    "b": [
-    "Mild: <4 stools/day, no systemic signs",
-    "Moderate: >4 stools/day, some bleeding, anemia",
-    "Severe: >6 stools/day, fever, tachycardia, anemia"
+    "Infectious gastroenteritis is a common cause of bloody diarrhea, but it is usually self-limiting.",
+    "Crohn's disease can affect the colon and presents with non-continuous inflammation and skip lesions.",
+    "Ischemic colitis is a sudden loss of blood flow to the colon, often in older patients with vascular disease.",
+    "Diverticulitis causes inflammation of small pouches in the colon, typically in the sigmoid colon.",
+    "Colorectal cancer presents with weight loss, change in bowel habits, and may be occultly bleeding."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Exact cause is unknown; a dysregulated immune response to gut flora in genetically susceptible individuals is primary. In low‑resource settings, consider co‑existing infections that can mimic or trigger flares.",
+   "h": "Classification criteria and disease activity",
+   "p": "The severity of ulcerative colitis is classified using established clinical scores, which guide treatment decisions. The Mayo Clinic score is the most widely used, while the Truelove and Witts criteria are used to identify patients with fulminant colitis requiring urgent surgery.",
    "b": [
-    "Genetic susceptibility (e.g., HLA‑DRB1*01)",
-    "Abnormal mucosal immune response to microbiota",
-    "Environmental triggers: smoking cessation, diet, antibiotics",
-    "Infections that can aggravate disease: CMV, C. difficile, TB colitis"
+    "The Mayo Clinic score ranges from 0 to 12 and assesses stool frequency, rectal bleeding, and endoscopic findings.",
+    "A Mayo score of 2 to 4 indicates moderate disease, while a score of 5 or more indicates severe disease.",
+    "The Truelove and Witts criteria classify patients as having mild, moderate, or severe colitis based on stool frequency and blood loss.",
+    "Fulminant colitis is a life-threatening complication defined by severe bloody diarrhea, high fever, and systemic toxicity.",
+    "Toxic megacolon is a severe complication of fulminant colitis, characterized by marked colonic dilatation and systemic toxicity."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with bloody diarrhoea, urgency, tenesmus, and abdominal cramping. Systemic features (weight loss, fatigue) appear with moderate‑severe disease.",
+   "h": "Management, step by step",
+   "p": "The management of ulcerative colitis involves a step-up approach, starting with mild medications and escalating to stronger therapies if needed. The first-line treatment for mild to moderate disease is aminosalicylates, while severe disease often requires systemic corticosteroids. In refractory cases, immunomodulators or biologics may be used.",
    "b": [
-    "Bloody, mucus‑laden stools",
-    "Rectal urgency and tenesmus",
-    "Abdominal pain, usually left‑sided"
+    "Aminosalicylates (5-ASA) are the first-line treatment for mild to moderate ulcerative colitis.",
+    "Systemic corticosteroids (e.g., prednisolone) are used for moderate to severe flares to induce remission.",
+    "Immunomodulators like azathioprine are used for maintenance therapy and to prevent steroid dependence.",
+    "Biologics such as infliximab or vedolizumab are used for moderate to severe disease or steroid-refractory cases.",
+    "Surgery (proctocolectomy with ileal pouch-anal anastomosis) is the definitive treatment for severe, refractory disease or complications like toxic megacolon."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm diagnosis, assess severity, and exclude mimics. When a test is unavailable, use clinical scoring and basic labs.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs reduce colonic inflammation to induce and maintain remission. Aminosalicylates act locally on the mucosa; corticosteroids suppress immune activity broadly; biologics target tumour necrosis factor.",
    "b": [
-    "Baseline CBC, CRP, ESR for inflammation",
-    "Liver function tests before thiopurines"
+    "Aminosalicylates: inhibit prostaglandin and leukotriene production in colonic mucosa; topical and oral forms; adverse effects include nausea, headache, rash and rare kidney or lung inflammation; contraindicated in salicylate allergy; monitor kidney function and blood count."
    ],
    "t": [
     {
-     "a": "CBC",
-     "b": "Is there anemia or leukocytosis? Anemia supports chronic blood loss; leukocytosis may indicate severe inflammation."
+     "a": "Aminosalicylates",
+     "b": "Local anti-inflammatory effect on colonic mucosa; used for mild to moderate disease and maintenance."
     },
     {
-     "a": "CRP/ESR",
-     "b": "Is systemic inflammation present? Elevated values correlate with disease activity."
+     "a": "Corticosteroids",
+     "b": "Broad immune suppression; used for acute flares, not maintenance; monitor blood glucose, blood pressure and bone health."
     },
     {
-     "a": "Abdominal X‑ray",
-     "b": "Is there colonic dilation suggesting toxic megacolon? Dilatation >6 cm warrants urgent surgery."
+     "a": "Biologics",
+     "b": "Tumour necrosis factor blockade; used for moderate to severe refractory disease; screen for tuberculosis before starting; monitor for serious infections."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications include toxic megacolon, severe hemorrhage, perforation, and colorectal cancer. Recognize early to prevent mortality.",
+   "h": "Complications and red flags",
+   "p": "Severe inflammation can damage the bowel wall and increase cancer risk. Toxic megacolon is a surgical emergency.",
    "b": [
-    "Toxic megacolon: distended abdomen, fever, tachycardia",
-    "Massive rectal bleeding",
-    "Perforation with peritonitis"
+    "Toxic megacolon: colonic dilatation over six centimetres with fever, tachycardia and abdominal distension; requires urgent surgery."
+   ],
+   "t": [
+    {
+     "a": "Bloody diarrhoea frequency",
+     "b": "More than six bloody stools daily indicates severe disease."
+    },
+    {
+     "a": "Colonoscopy with biopsies",
+     "b": "Confirms continuous mucosal inflammation and screens for dysplasia after eight to ten years of extensive disease."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat active inflammation, maintain remission, and monitor for cancer. Choose drugs based on severity and safety profile; avoid unnecessary steroids in mild disease.",
+   "h": "Special groups",
+   "p": "Disease activity and drug safety matter in pregnancy, children and people with organ disease.",
    "b": [
-    "5‑ASA (mesalamine) for mild‑moderate disease – topical for proctitis, oral for extensive disease",
-    "Corticosteroids for moderate‑severe flares – rapid control, taper quickly",
-    "Immunomodulators (azathioprine, 6‑MP) for steroid‑sparing maintenance",
-    "Biologics (anti‑TNF, vedolizumab, ustekinumab) for refractory disease"
+    "Pregnancy: keep disease in remission; most aminosalicylates and biologics are compatible; avoid methotrexate."
+   ],
+   "t": [
+    {
+     "a": "Pregnancy disease control",
+     "b": "Active ulcerative colitis increases miscarriage and preterm risk; controlled disease improves outcomes."
+    },
+    {
+     "a": "Children",
+     "b": "Growth failure may occur; monitor height and weight regularly."
+    },
+    {
+     "a": "Older adults",
+     "b": "Higher risk of steroid side effects and infections; use lowest effective dose."
+    },
+    {
+     "a": "Kidney disease",
+     "b": "Aminosalicylates can worsen kidney function; check creatinine before and during treatment."
+    },
+    {
+     "a": "Liver disease",
+     "b": "Primary sclerosing cholangitis may coexist; check liver enzymes and ultrasound if alkaline phosphatase rises."
+    },
+    {
+     "a": "HIV",
+     "b": "Immune suppression increases infection risk with biologics; screen for opportunistic infections before treatment."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular colonoscopic surveillance begins 8‑10 years after diagnosis to detect dysplasia. Vaccinate against hepatitis B and pneumococcus; counsel on smoking cessation and nutrition.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Relapse is common; regular review detects complications early. Cancer surveillance starts after longstanding extensive disease.",
    "b": [
-    "Surveillance colonoscopy every 1–3 years after 8 years of disease",
-    "Bone density monitoring if long‑term steroids used"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that can mimic UC include infectious colitis, Crohn’s disease, ischemic colitis, and radiation proctitis.",
-   "b": [
-    "Crohn’s disease – skip lesions, transmural inflammation",
-    "Infectious colitis – acute onset, pathogen identified",
-    "Ischemic colitis – segmental, often in elderly"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal fecal calprotectin does not exclude mild UC; histology may appear normal in early disease; C. difficile toxin can be false‑negative.",
-   "b": [
-    "Low calprotectin in early or mild disease",
-    "Biopsies taken from healed segments may miss active inflammation",
-    "Negative stool PCR does not rule out CMV colitis in immunosuppressed patients"
+    "Primary prevention: no proven way to prevent onset; avoid smoking and non-steroidal anti-inflammatory drugs where possible."
+   ],
+   "t": [
+    {
+     "a": "Colonoscopy surveillance",
+     "b": "Every one to three years after eight to ten years of extensive colitis to detect dysplasia early."
+    },
+    {
+     "a": "Vaccination",
+     "b": "Give influenza, pneumococcal and COVID vaccines before immunosuppression; avoid live vaccines during biologics."
+    },
+    {
+     "a": "Follow-up",
+     "b": "Review every three to six months in remission; more often during flares or steroid use."
+    },
+    {
+     "a": "Prognosis",
+     "b": "Chronic relapsing course; most patients manage with outpatient care; colectomy cures disease but is reserved for complications or refractory disease."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain with distension",
-  "Persistent fever >38.5 °C",
-  "Profuse rectal bleeding or drop in hemoglobin"
+  "Bloody diarrhoea with fever, severe abdominal pain, or signs of shock",
+  "More than six bloody stools per day with systemic illness",
+  "Inability to pass stool or gas with abdominal distension",
+  "Dizziness, fainting, or rapid heart rate suggesting dehydration or blood loss",
+  "No improvement after starting prescribed treatment"
  ],
  "faq": [
   {
-   "q": "Why does UC always involve the rectum?",
-   "a": "The rectal mucosa is the first site exposed to fecal antigens, and the disease spreads proximally in a continuous pattern."
+   "q": "What is ulcerative colitis?",
+   "a": "A chronic inflammatory disease of the colon and rectum that starts in the rectum and spreads continuously upward, affecting only the mucosa and submucosa."
   },
   {
-   "q": "Can UC become a full‑thickness disease?",
-   "a": "UC is limited to mucosa and submucosa; transmural involvement suggests Crohn’s disease or complications like toxic megacolon."
+   "q": "How does it differ from Crohn disease?",
+   "a": "Ulcerative colitis is limited to the colon and rectum, is continuous, and affects only the mucosa and submucosa; Crohn disease can affect any part of the gut, is patchy, and is transmural."
   },
   {
-   "q": "Is colon cancer common in UC?",
-   "a": "Risk rises after 8–10 years of extensive disease; regular surveillance colonoscopy reduces mortality."
+   "q": "What are the main symptoms?",
+   "a": "Bloody diarrhoea with mucus, urgency, tenesmus, lower abdominal cramps before defecation, and sometimes fever, weight loss, or anaemia."
   }
  ],
  "exam": [
-  "Describe the endoscopic and histologic criteria that differentiate ulcerative colitis from Crohn’s disease.",
-  "Explain how the Mayo Clinic score is used to grade disease severity and guide therapy.",
-  "List the surveillance strategy for colorectal cancer in a patient with 12 years of extensive ulcerative colitis."
+  "What defines mild, moderate, and severe ulcerative colitis? — Stool frequency, blood in stool, pulse rate, temperature, haemoglobin, and erythrocyte sedimentation rate are used to grade severity.",
+  "How is severe ulcerative colitis distinguished from fulminant colitis? — Fulminant colitis involves more than ten bloody stools daily plus systemic toxicity such as fever, tachycardia, anaemia, and marked elevation of inflammatory markers.",
+  "What imaging finding suggests toxic megacolon? — Colonic dilatation with transverse colon over 6 cm or caecum over 9 cm together with systemic toxicity.",
+  "Which medications should be avoided during an acute severe attack? — Opioids, anticholinergics, and antidiarrhoeal agents because they increase the risk of toxic megacolon.",
+  "What is the role of colonoscopy in diagnosis? — It shows continuous mucosal inflammation starting from the rectum with granular, friable, often haemorrhagic mucosa and allows biopsy to exclude infection and cancer.",
+  "Why must infectious colitis be excluded before confirming ulcerative colitis? — Stool cultures and microscopy rule out bacterial, parasitic, or other infectious causes that mimic bloody diarrhoea.",
+  "What are the indications for surgery in ulcerative colitis? — Failure of medical therapy, toxic megacolon, perforation, severe bleeding, or high-grade dysplasia or cancer.",
+  "How is backwash ileitis relevant to diagnosis? — Mild inflammation of the terminal ileum can occur adjacent to severe colonic inflammation but does not make the disease Crohn disease.",
+  "What long-term complication requires surveillance colonoscopy? — Colorectal cancer risk rises with longer disease duration and greater extent of colonic involvement.",
+  "What extra-intestinal manifestations may occur? — Joint inflammation, skin lesions, eye inflammation, and liver or bile duct disease can accompany bowel symptoms.",
+  "What is the initial treatment for acute severe ulcerative colitis? — Hospitalisation, intravenous corticosteroids, correction of electrolyte disturbances, and close monitoring for deterioration."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman presents with 3 weeks of bloody diarrhoea with mucus, tenesmus and nocturnal stools. Colonoscopy shows continuous circumferential inflammation starting from the anal margin and extending to the splenic flexure. The terminal ileum appears normal. Biopsies show crypt abscesses and goblet cell depletion. Which feature of the pathology most reliably distinguishes this condition from Crohn's disease?",
+   "o": [
+    "Transmural inflammation with skip lesions",
+    "Non-caseating granulomas on histology",
+    "Inflammation limited to mucosa and submucosa in a continuous pattern",
+    "Fistulae and strictures on imaging",
+    "Cobblestone mucosa on endoscopy"
+   ],
+   "a": 2,
+   "e": "Ulcerative colitis is limited to the mucosa and submucosa and extends continuously from the rectum. Transmural inflammation, granulomas, fistulae, strictures and cobblestoning are features of Crohn's disease, not UC."
+  },
+  {
+   "q": "A 35-year-old man with known ulcerative colitis is admitted with severe colitis. On examination his abdomen is distended and tender. An abdominal radiograph shows transverse colon dilatation of 7 cm. He has a temperature of 39.2°C, heart rate 130 bpm, and white cell count of 18×10⁹/L. Which of the following medications should be avoided immediately?",
+   "o": [
+    "Intravenous corticosteroids",
+    "Intravenous fluids and electrolyte correction",
+    "Loperamide",
+    "Broad-spectrum antibiotics",
+    "Serial abdominal radiographs"
+   ],
+   "a": 2,
+   "e": "Antimotility agents like loperamide can precipitate or worsen toxic megacolon by reducing colonic motility and promoting further dilatation. They are contraindicated in severe colitis with suspected or confirmed megacolon. Corticosteroids, fluids, antibiotics and monitoring are appropriate."
+  },
+  {
+   "q": "A 40-year-old woman with pancolitis presents with profuse bloody diarrhoea (8 stools per day), fever, tachycardia and anaemia. Which set of criteria is specifically used to classify the severity of acute ulcerative colitis and guide management decisions?",
+   "o": [
+    "Rochester criteria",
+    "Truelove and Witts' criteria",
+    "Child-Pugh score",
+    "Rockall score",
+    "MELD score"
+   ],
+   "a": 1,
+   "e": "Truelove and Witts' criteria classify ulcerative colitis severity using stool frequency, temperature, heart rate, haemoglobin, ESR and CRP. Child-Pugh and MELD assess liver disease. Rockall assesses upper GI bleeding. Rochester is not a standard UC severity tool."
+  },
+  {
+   "q": "A patient with extensive ulcerative colitis undergoes colonoscopy. The endoscopist notes inflammation extending beyond the splenic flexure into the caecum, with mild inflammatory changes in the distal 5 cm of the terminal ileum. The rectum is severely inflamed. What is the most likely explanation for the terminal ileal changes?",
+   "o": [
+    "Crohn's disease with colonic involvement",
+    "Backwash ileitis secondary to pancolitis",
+    "Cytomegalovirus colitis",
+    "Intestinal tuberculosis",
+    "Actinomycosis"
+   ],
+   "a": 1,
+   "e": "Backwash ileitis refers to mild inflammation of the distal ileum seen in pancolitis due to reflux of inflamed colonic content. It is a feature of UC, not evidence of Crohn's disease. TB and CMV have different endoscopic and histological patterns."
+  },
+  {
+   "q": "A 22-year-old man with newly diagnosed ulcerative colitis asks about the depth of tissue involvement in his disease. Which of the following best describes the histological extent of inflammation in ulcerative colitis?",
+   "o": [
+    "Full-thickness transmural inflammation",
+    "Mucosal and submucosal inflammation only",
+    "Serosal inflammation with pericolic fat involvement",
+    "Muscularis propria inflammation with hypertrophy",
+    "Mucosal inflammation with granuloma formation"
+   ],
+   "a": 1,
+   "e": "Ulcerative colitis affects the mucosa and submucosa only. Transmural inflammation, muscularis hypertrophy, serosal involvement and granulomas are features of Crohn's disease. This distinction is fundamental to understanding disease behaviour and surgical options."
+  },
+  {
+   "q": "A 30-year-old woman with known ulcerative colitis presents with 10 bloody stools per day, temperature 38.8°C, heart rate 110 bpm, haemoglobin 9 g/dL and ESR 50 mm/h. She is started on intravenous corticosteroids. After 72 hours she shows no improvement. Which additional agent is recommended for severe steroid-refractory colitis according to standard guidelines?",
+   "o": [
+    "Oral mesalazine",
+    "Infliximab or ciclosporin",
+    "Oral prednisolone taper",
+    "Subcutaneous interferon-beta",
+    "Methotrexate as monotherapy"
+   ],
+   "a": 1,
+   "e": "In severe steroid-refractory ulcerative colitis, rescue therapy with infliximab or ciclosporin is recommended to avoid emergency colectomy. Oral mesalazine is insufficient for severe disease. Interferon-beta is used in Crohn's disease. Methotrexate monotherapy is not standard rescue therapy in acute severe UC."
+  },
+  {
+   "q": "A patient with ulcerative colitis passes eight bloody stools daily, has fever 38.5°C, pulse 110/min, haemoglobin 90 g/L and ESR 40 mm/hour. According to Truelove and Witts criteria, how is this attack classified?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Fulminant",
+    "Remission"
+   ],
+   "a": 2,
+   "e": "Six or more bloody stools daily plus fever, tachycardia, anaemia and raised ESR indicate severe disease; mild has fewer than four stools and no systemic features, moderate lies between, and fulminant requires more than ten stools daily with toxicity."
+  },
+  {
+   "q": "A patient with severe ulcerative colitis is admitted. Which intravenous drug is the preferred initial induction therapy?",
+   "o": [
+    "Oral mesalazine",
+    "Intravenous corticosteroids",
+    "Oral prednisolone",
+    "Intravenous cyclosporine",
+    "Subcutaneous tumour necrosis factor inhibitor"
+   ],
+   "a": 1,
+   "e": "Intravenous corticosteroids are standard initial treatment for severe attacks; oral preparations are less reliable during severe diarrhoea, and immunosuppressants or biologics are reserved for selected refractory cases."
+  },
+  {
+   "q": "A patient on long-term oral corticosteroids for ulcerative colitis develops fever and malaise. What is the most important immediate consideration?",
+   "o": [
+    "Colorectal cancer",
+    "Adrenal insufficiency",
+    "Primary sclerosing cholangitis",
+    "Toxic megacolon",
+    "Iron deficiency anaemia"
+   ],
+   "a": 1,
+   "e": "Long-term corticosteroids suppress the hypothalamic-pituitary-adrenal axis, so fever may signal adrenal crisis or occult infection; toxic megacolon presents with abdominal distension and systemic toxicity, while cancer and cholangitis are chronic complications."
+  },
+  {
+   "q": "A patient with pancolitis for fifteen years is being reviewed. What surveillance is recommended?",
+   "o": [
+    "No surveillance needed",
+    "Annual stool culture",
+    "Regular colonoscopy with biopsies",
+    "Annual barium enema",
+    "Serial serum carcinoembryonic antigen"
+   ],
+   "a": 2,
+   "e": "Long-standing extensive ulcerative colitis increases colorectal cancer risk, so regular colonoscopic surveillance with biopsies is advised; stool culture, barium enema and carcinoembryonic antigen are not appropriate surveillance tools."
+  },
+  {
+   "q": "A pregnant woman with ulcerative colitis has active disease. Which principle guides management?",
+   "o": [
+    "Stop all drugs until delivery",
+    "Use corticosteroids only in the third trimester",
+    "Maintain disease control with pregnancy-compatible therapy",
+    "Avoid mesalazine throughout pregnancy",
+    "Terminate the pregnancy"
+   ],
+   "a": 2,
+   "e": "Active ulcerative colitis poses greater risk to mother and fetus than most pregnancy-compatible treatments; disease should be controlled with appropriate therapy rather than stopping all drugs or avoiding mesalazine without indication."
+  },
+  {
+   "q": "A patient with ulcerative colitis develops abdominal distension, tachycardia, fever and a transverse colon diameter of seven centimetres on imaging. What complication is most likely?",
+   "o": [
+    "Backwash ileitis",
+    "Toxic megacolon",
+    "Primary sclerosing cholangitis",
+    "Anal fistula",
+    "Diverticulitis"
+   ],
+   "a": 1,
+   "e": "Colonic dilatation over six centimetres in the transverse colon with systemic toxicity indicates toxic megacolon; fistulae and transmural disease suggest Crohn disease, while cholangitis causes cholestatic liver features rather than acute colonic dilatation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the typical clinical features of ulcerative colitis.",
+   "marks": 5,
+   "answer": "Continuous inflammation starting in the rectum causes bloody diarrhoea with mucus, urgency and tenesmus. Lower abdominal cramps occur before defecation. Proctitis may cause constipation with rectal bleeding. Systemic features include fever, weight loss and fatigue. Stool frequency reflects disease severity."
+  },
+  {
+   "q": "List the Truelove and Witts criteria used to grade ulcerative colitis severity.",
+   "marks": 5,
+   "answer": "Severity is graded by stool frequency, presence of blood, pulse rate, temperature, haemoglobin and erythrocyte sedimentation rate. These features distinguish mild, moderate and severe attacks and guide admission and treatment intensity."
+  },
+  {
+   "q": "Define toxic megacolon and list its clinical features.",
+   "marks": 5,
+   "answer": "Toxic megacolon is severe colonic dilatation with systemic toxicity. The transverse colon measures over 6 cm and the caecum over 9 cm. Features include fever, tachycardia, leucocytosis, hypotension, abdominal distension and peritoneal signs."
+  },
+  {
+   "q": "Name two extra-intestinal manifestations of ulcerative colitis.",
+   "marks": 5,
+   "answer": "Primary sclerosing cholangitis affects the bile ducts. Peripheral arthropathy causes joint pain and swelling. Other recognised manifestations include erythema nodosum, pyoderma gangrenosum and uveitis."
+  },
+  {
+   "q": "Outline the initial management of a severe acute attack of ulcerative colitis.",
+   "marks": 5,
+   "answer": "Admit the patient, assess hydration and correct electrolyte abnormalities. Avoid opioids, anticholinergics and antidiarrhoeals because they increase the risk of toxic megacolon. Start intravenous corticosteroids and monitor stool frequency, temperature, pulse and abdominal examination regularly."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathogenesis, clinical features, investigations, management and complications of ulcerative colitis.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Ulcerative colitis is a chronic inflammatory bowel disease limited to the colon and rectum. The exact cause is unknown. Genetic susceptibility, abnormal immune responses to intestinal microbes and environmental factors contribute. It is not caused by infection alone, diet or stress, although these may influence symptoms. **Mechanism (4 marks)** Inflammation begins in the rectum and extends proximally in a continuous pattern. It is confined to the mucosa and submucosa. The mucosa becomes granular, friable and haemorrhagic with superficial ulceration. Backwash ileitis may occasionally affect the terminal ileum but does not make the disease transmural. **Features (4 marks)** The hallmark is bloody diarrhoea with mucus. Urgency, tenesmus and lower abdominal cramps before defecation are common. Proctitis may cause constipation with rectal bleeding. Systemic features include fever, weight loss, fatigue and anaemia. Stool frequency reflects severity. **Investigations (4 marks)** Stool tests exclude infection. Blood tests assess anaemia, inflammation and electrolytes. Flexible sigmoidoscopy or colonoscopy shows continuous mucosal inflammation from the rectum. Biopsy confirms chronic colitis. Abdominal imaging may detect dilatation or toxic megacolon. **Management (4 marks)** Mild distal disease is treated with topical aminosalicylates. Extensive or moderate disease requires oral aminosalicylates. Acute severe attacks need hospital admission, intravenous corticosteroids, fluid and electrolyte correction and close monitoring. Avoid opioids, anticholinergics and antidiarrhoeals. Refractory or complicated disease may require surgery, usually proctocolectomy with ileal pouch-anal anastomosis or ileostomy. **Complications (4 marks)** Complications include toxic megacolon, severe bleeding, perforation and colorectal cancer, with risk increasing with disease duration and extent. Primary sclerosing cholangitis may develop. Extra-intestinal manifestations include peripheral arthropathy, erythema nodosum, pyoderma gangrenosum and uveitis."
+  }
  ],
  "related": [
-  "Crohn’s disease",
-  "Microscopic colitis",
+  "Crohn disease",
+  "Infectious colitis",
+  "Irritable bowel syndrome",
+  "Colorectal cancer",
+  "Primary sclerosing cholangitis",
   "Toxic megacolon",
-  "C. difficile infection",
-  "Colorectal cancer surveillance",
-  "Inflammatory bowel disease genetics"
+  "Anaemia",
+  "Corticosteroid therapy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

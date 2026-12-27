@@ -1,172 +1,599 @@
 {
  "medical": true,
+ "clinicalScope": "Cushing syndrome in adults presenting to East African hospitals, covering both exogenous glucocorticoid excess and endogenous hypercortisolism from pituitary, adrenal, or ectopic sources.",
+ "title": "Cushing Syndrome Overview",
  "subject": "Medicine",
- "summary": "Cushing syndrome is chronic cortisol excess from endogenous overproduction or exogenous steroids. It causes characteristic cushingoid features and metabolic disturbances, and diagnosis hinges on demonstrating unsuppressed cortisol.",
+ "summary": "Cushing syndrome is what happens when the body has too much of the stress hormone cortisol for too long. It causes characteristic body changes like a rounded face, central weight gain, purple stretch marks, and muscle weakness. It can be caused by long-term steroid medication or by tumours that make too much cortisol or the hormone that drives cortisol production.",
  "aka": [
-  "Hypercortisolism"
+  "Hypercortisolism",
+  "Cushing's syndrome (eponym)",
+  "Glucocorticoid excess state"
+ ],
+ "glance": [
+  {
+   "a": "Commonest cause",
+   "b": "Exogenous glucocorticoid therapy; most endogenous cause is pituitary ACTH adenoma (Cushing's disease)."
+  },
+  {
+   "a": "Key sign",
+   "b": "Wide purple abdominal striae with proximal myopathy and moon face are highly suggestive."
+  },
+  {
+   "a": "Localise cause",
+   "b": "Plasma ACTH: low means adrenal; high or normal means pituitary or ectopic source."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cushing syndrome is chronic cortisol excess, either from external steroids or internal over‑production. Diagnosis requires biochemical proof of hypercortisolism.",
+   "h": "Definition and classification",
+   "p": "Cushing syndrome is the clinical and biochemical state of chronic glucocorticoid excess, regardless of cause. It is classified by aetiology into exogenous and endogenous forms, and endogenous causes are further divided by ACTH dependence.",
    "b": [
-    "24‑h urinary free cortisol > 2× upper limit or loss of diurnal variation"
+    "Exogenous glucocorticoid excess is the most common cause overall, producing iatrogenic Cushing syndrome with suppressed plasma ACTH and bilateral adrenal atrophy.",
+    "Cushing's disease specifically refers to a pituitary corticotroph adenoma secreting ACTH, accounting for roughly 70 percent of endogenous cases.",
+    "Ectopic ACTH syndrome arises from non-pituitary tumours, most commonly small cell lung carcinoma, bronchial carcinoids, or thymic carcinoids.",
+    "Adrenal causes include cortisol-secreting adenomas and adrenocortical carcinomas, both producing ACTH-independent Cushing syndrome with suppressed ACTH.",
+    "Cyclic Cushing syndrome involves intermittent cortisol hypersecretion, making diagnosis difficult because random cortisol may be normal between episodes.",
+    "Pseudo-Cushing states such as alcoholism, severe obesity, and major depression can mimic biochemical features and must be excluded."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Cushing syndrome is rare, with endogenous incidence estimated at roughly 2 to 5 per million per year. Exogenous cases are far more common due to widespread steroid prescribing.",
+   "b": [
+    "Endogenous Cushing syndrome affects all age groups but peaks between 25 and 45 years, with a female predominance of about 3 to 1 ratio.",
+    "In Kenya and East Africa, delayed diagnosis is common; many patients present with advanced features or adrenal carcinoma rather than benign adenoma.",
+    "Small cell lung carcinoma as an ectopic ACTH source is less common in East Africa than in Western countries due to lower smoking prevalence.",
+    "Tuberculosis-related adrenal insufficiency (Addison's disease) is more frequent, and clinicians must distinguish it from Cushing syndrome.",
+    "Exogenous steroid use is increasing with broader prescribing of prednisolone for autoimmune, respiratory, and post-transplant indications.",
+    "Adrenal incidentalomas detected on CT scanning are increasingly found, and some may be cortisol-secreting, requiring biochemical evaluation."
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "The hypothalamic-pituitary-adrenal (HPA) axis regulates cortisol through a negative feedback loop. Understanding this axis is essential for interpreting the abnormal results seen in Cushing syndrome.",
+   "b": [
+    "The hypothalamus secretes corticotrophin-releasing hormone (CRH), which stimulates the anterior pituitary to release adrenocorticotropic hormone (ACTH).",
+    "ACTH travels to the adrenal cortex zona fasciculata and stimulates synthesis and secretion of cortisol from cholesterol.",
+    "Cortisol exerts negative feedback at both the pituitary and hypothalamus, suppressing further CRH and ACTH release.",
+    "Cortisol secretion follows a diurnal rhythm, peaking in the early morning (around 6 to 8 AM) and reaching a nadir around midnight.",
+    "Cortisol increases blood glucose via gluconeogenesis, has permissive effects on catecholamines maintaining blood pressure, and suppresses inflammation and immune function.",
+    "Dexamethasone, a potent synthetic glucocorticoid, mimics cortisol feedback and suppresses ACTH; failure to suppress indicates autonomous cortisol production."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Identifying the cause of cortisol excess guides management. Causes are grouped by ACTH dependence, and certain risk factors increase likelihood of specific aetiologies.",
+   "b": [
+    "Long-term prednisolone, dexamethasone, or high-dose inhaled or topical steroids are the leading cause of Cushing syndrome worldwide.",
+    "Pituitary corticotroph adenomas causing Cushing's disease are usually microadenomas less than 10 mm in diameter.",
+    "Bilateral adrenal hyperplasia can occur as a consequence of sustained ACTH stimulation from any ACTH-secreting source.",
+    "Adrenocortical carcinoma is more likely when cortisol excess is severe, rapid in onset, and accompanied by virilisation from co-secreted androgens.",
+    "Ectopic ACTH should be suspected in patients with rapid onset, severe hypokalaemic metabolic alkalosis, and very high plasma ACTH levels.",
+    "Risk factors for adrenal tumours include prior chest or abdominal radiation exposure and rare familial syndromes such as Carney complex or multiple endocrine neoplasia type 1."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Cushing syndrome means chronic excess cortisol from any source. Exogenous glucocorticoids suppress the hypothalamic-pituitary-adrenal axis and shrink both adrenal glands. Endogenous causes include pituitary ACTH-secreting adenoma, adrenal cortisol-producing tumour, or ectopic ACTH secretion. High cortisol causes central fat deposition, proximal muscle wasting, hypertension, hyperglycaemia, thin skin and osteoporosis. Cortisol fails to suppress after dexamethasone, confirming loss of normal feedback.",
+   "b": [
+    "Exogenous steroid use suppresses CRH and ACTH, causing bilateral adrenal atrophy and steroid-induced Cushing syndrome.",
+    "Pituitary corticotroph adenoma secretes excess ACTH, driving bilateral adrenal hyperplasia and cortisol overproduction.",
+    "Adrenal adenoma or carcinoma secretes cortisol independently, suppressing ACTH and shrinking the opposite adrenal gland.",
+    "Ectopic ACTH from lung or other tumours causes high cortisol with very high ACTH and often severe hypokalaemia.",
+    "Excess cortisol increases gluconeogenesis, causing hyperglycaemia, and promotes sodium retention, causing hypertension.",
+    "Cortisol breaks down muscle and redistributes fat, producing proximal weakness, moon face, central obesity and buffalo hump."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Pituitary lesions are small basophilic ACTH-positive adenomas causing bilateral adrenal cortical hyperplasia. Adrenal adenomas are yellow, well-circumscribed tumours of uniform clear cells; carcinomas are large, invasive, necrotic and pleomorphic. Long-term cortisol excess thins skin, weakens bone and causes proximal myopathy.",
+   "b": [
+    "Pituitary adenoma: small basophilic corticotroph tumour, ACTH positive on immunohistochemistry, with bilateral adrenal hyperplasia.",
+    "Adrenal adenoma: yellow encapsulated tumour of uniform clear cells, usually unilateral, with contralateral adrenal atrophy.",
+    "Adrenal carcinoma: large invasive tumour with necrosis, haemorrhage and pleomorphic cells, often secreting multiple steroids.",
+    "Skin: thinning, easy bruising and wide purple striae from collagen loss and impaired repair.",
+    "Bone: osteoporosis from reduced bone formation and increased resorption, predisposing to vertebral fractures.",
+    "Muscle: type II fibre atrophy causing proximal myopathy and difficulty rising from a chair or climbing stairs."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients develop central obesity with a round face and fat pad over the upper back. Proximal weakness, hypertension, hyperglycaemia, easy bruising and purple striae are common. Women may have hirsutism and irregular periods; mood changes and osteoporosis also occur.",
+   "b": [
+    "Central obesity with truncal fat accumulation and relative wasting of the limbs.",
+    "Moon face and buffalo hump from characteristic fat redistribution.",
+    "Wide purple striae over abdomen, thighs and breasts from thin skin and connective tissue weakness.",
+    "Proximal muscle weakness causing difficulty rising from a chair, climbing stairs or lifting arms.",
+    "Hypertension from cortisol-mediated sodium retention and increased vascular sensitivity.",
+    "Hyperglycaemia or diabetes from increased hepatic glucose output and insulin resistance.",
+    "Easy bruising, poor wound healing, hirsutism, amenorrhoea, osteoporosis and depressive symptoms."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about steroid use, weight gain, weakness, bruising, menstrual change and mood. Measure blood pressure, look for fat distribution, striae, bruising and test proximal power. Check for signs of cortisol excess and complications such as infection or fracture.",
+   "b": [
+    "History: duration and dose of oral, inhaled or topical glucocorticoids, including traditional or herbal preparations.",
+    "Ask about rapid weight gain, facial fullness, easy bruising, poor wound healing and new hypertension or diabetes.",
+    "Ask women about hirsutism, acne and menstrual irregularity; ask all patients about mood, sleep and libido.",
+    "Examine for central obesity, moon face, supraclavicular fat pads and buffalo hump.",
+    "Inspect skin for wide purple striae, thin skin, facial plethora, acne and bruising.",
+    "Test proximal power by asking the patient to rise from a chair without using arms and to squat.",
+    "Measure blood pressure in both arms and look for fundoscopic signs of hypertensive retinopathy.",
+    "Check height, weight and look for kyphosis or tenderness suggesting osteoporotic vertebral fracture."
    ],
    "t": [
     {
-     "a": "24‑h urinary free cortisol",
-     "b": "Does the patient have excess cortisol? Elevated values confirm hypercortisolism."
+     "a": "24-hour urinary free cortisol",
+     "b": "Confirms cortisol excess; elevated result supports Cushing syndrome."
     },
     {
-     "a": "Late‑night salivary cortisol",
-     "b": "Is the normal diurnal drop absent? Elevated late‑night levels support diagnosis, useful when urine collection is impractical."
+     "a": "Plasma ACTH",
+     "b": "High or normal ACTH suggests pituitary or ectopic source; suppressed ACTH suggests adrenal tumour."
+    },
+    {
+     "a": "Pituitary MRI",
+     "b": "Localises corticotroph adenoma; may be normal in up to half of Cushing disease."
+    },
+    {
+     "a": "Adrenal CT or MRI",
+     "b": "Identifies adrenal adenoma or carcinoma when ACTH is suppressed."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Confirm hypercortisolism first, then determine ACTH dependence, then localise the source. In low-resource settings, rely on clinical features and the dexamethasone suppression test when specialised tests are unavailable.",
+   "b": [
+    "Always exclude exogenous steroid use first by asking about prednisolone, dexamethasone, or steroid injections for asthma, eczema, or joint pain.",
+    "normal suppression is below 50 nmol/L.",
+    "Twenty-four-hour urinary free cortisol: collect three times; two elevated results confirm hypercortisolism; normal reference varies by assay and laboratory.",
+    "Late-night salivary cortisol: loss of diurnal rhythm supports Cushing syndrome; two abnormal midnight samples increase diagnostic confidence.",
+    "Plasma ACTH: low or suppressed ACTH indicates adrenal cause; normal or high ACTH indicates ACTH-dependent Cushing syndrome requiring further localisation.",
+    "High-dose dexamethasone suppression test: cortisol suppression suggests pituitary source; no suppression suggests ectopic ACTH secretion."
+   ],
+   "t": [
+    {
+     "a": "24-hour urinary free cortisol",
+     "b": "Quantifies total cortisol output; two elevated collections confirm pathological hypercortisolism."
+    },
+    {
+     "a": "Late-night salivary cortisol",
+     "b": "Detects loss of circadian rhythm; elevated midnight cortisol supports Cushing syndrome."
+    },
+    {
+     "a": "Plasma ACTH",
+     "b": "Low ACTH means adrenal tumour; high ACTH means pituitary or ectopic source."
+    },
+    {
+     "a": "Petro-sellar MRI or CT pituitary",
+     "b": "Identifies pituitary adenoma; a microadenoma under 6 mm supports Cushing disease."
+    },
+    {
+     "a": "CT chest, abdomen, and adrenals",
+     "b": "Localises ectopic tumour or adrenal mass; adrenal imaging shows adenoma or carcinoma."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Several conditions mimic Cushing features or cause hypertension and obesity without true hypercortisolism. Pseudo-Cushing states must be excluded before committing to extensive investigation.",
+   "b": [
+    "Pseudo-Cushing states: alcohol excess, severe depression, poorly controlled diabetes, obesity, and pregnancy can cause mild cortisol elevation without true Cushing syndrome.",
+    "Pseudohypertension with moon face and truncal obesity in simple obesity: striae are narrow and pink, not wide and purple.",
+    "Bilateral adrenal hyperplasia from congenital adrenal hyperplasia: presents earlier in life with virilisation rather than classic Cushing features.",
+    "Metabolic syndrome: shares central obesity, hypertension, and hyperglycaemia but lacks proximal myopathy, purple striae, and thin skin.",
+    "Exogenous steroid use: the most common cause overall; patient looks Cushingoid but ACTH is suppressed and adrenals are atrophic.",
+    "Phaeochromocytoma: causes paroxysmal hypertension and sweating but not the body habitus, striae, or proximal weakness of Cushing syndrome."
+   ],
+   "t": [
+    {
+     "a": "Simple obesity",
+     "b": "No purple striae, no proximal weakness; cortisol suppresses normally on dexamethasone testing."
+    },
+    {
+     "a": "Alcohol-induced pseudo-Cushing",
+     "b": "Mild cortisol elevation; dexamethasone may not suppress but cortisol normalises after alcohol cessation."
+    },
+    {
+     "a": "Severe depression",
+     "b": "Can raise urinary free cortisol; CRH stimulation test helps differentiate from true Cushing disease."
+    },
+    {
+     "a": "Pregnancy",
+     "b": "Raises cortisol-binding globulin and urinary free cortisol; resolves after delivery."
+    },
+    {
+     "a": "Exogenous steroid use",
+     "b": "Suppressed ACTH, atrophic adrenals on CT; history of steroid prescriptions or injections is key."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by clinical impact and cortisol level; the most common system uses mild, moderate, severe based on blood pressure, glucose, and bone loss.",
+   "p": "Cushing syndrome severity reflects cortisol excess burden, tumour type, and complications. Staging guides urgency of intervention and predicts outcomes.",
    "b": [
-    "Mild: BMI < 30, BP < 140/90, fasting glucose < 126 mg/dL",
-    "Moderate: BMI 30‑35, BP 140‑159/90‑99, glucose 126‑200 mg/dL",
-    "Severe: BMI > 35, resistant hypertension, diabetes >200 mg/dL, osteoporosis, or severe hypokalaemia"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Identify whether cortisol excess is exogenous or endogenous, then whether it is ACTH‑dependent or adrenal.",
-   "b": [
-    "Exogenous glucocorticoids – most common worldwide",
-    "Pituitary ACTH‑secreting adenoma (Cushing’s disease) – 70 % of endogenous cases",
-    "Ectopic ACTH production – small‑cell lung carcinoma, bronchial carcinoid, thymic tumour",
-    "Adrenal adenoma – unilateral, cortisol‑producing",
-    "Adrenal carcinoma – rapid, large, often with virilisation"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Cortisol excess produces a recognizable constellation of signs that develop gradually, except ectopic ACTH which may present abruptly.",
-   "b": [
-    "Central obesity, moon face, buffalo hump",
-    "Wide purple striae on abdomen or thighs",
-    "Proximal muscle weakness, easy bruising",
-    "Hypertension, hyperglycaemia, new‑onset diabetes",
-    "Osteoporosis, fractures, hirsutism, menstrual irregularities"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "After confirming hypercortisolism, determine ACTH status and locate the source.",
-   "b": [
-    "Plasma ACTH: high → ACTH‑dependent; low → adrenal",
-    "Pituitary MRI if ACTH high and pituitary source suspected",
-    "CT adrenal if ACTH low or ectopic source suspected",
-    "Inferior petrosal sinus sampling when MRI inconclusive"
+    "Mild autonomous cortisol secretion: cortisol slightly elevated but no classic Cushing phenotype; common in incidental adrenal masses on CT.",
+    "Overt Cushing syndrome: full clinical features including purple striae, proximal myopathy, and significant metabolic complications.",
+    "Adrenal carcinoma suspicion: large tumour above 4 cm, heterogeneous on imaging, rapid onset, very high cortisol and androgen excess.",
+    "Cushing disease with apoplexy: sudden severe headache, ophthalmoplegia, and collapse; a neurosurgical emergency requiring immediate steroid cover.",
+    "Ectopic ACTH syndrome: rapid progression, severe hypokalaemia, and pigmentary changes; often carries poorest prognosis due to underlying malignancy.",
+    "Paediatric Cushing syndrome: most commonly caused by pituitary adenoma; growth arrest with weight gain is a key distinguishing feature."
    ],
    "t": [
     {
-     "a": "Plasma ACTH",
-     "b": "Is the excess ACTH‑driven? High ACTH points to pituitary or ectopic source."
+     "a": "Mild autonomous cortisol secretion",
+     "b": "Subclinical hypercortisolism; low-dose dexamethasone shows non-suppression but clinical Cushing features are absent."
     },
     {
-     "a": "Pituitary MRI (contrast)",
-     "b": "Is there a microadenoma? Detects lesions > 2 mm; negative MRI prompts sampling."
+     "a": "Overt Cushing syndrome",
+     "b": "Classic clinical features present; requires full biochemical confirmation and source localisation."
     },
     {
-     "a": "CT adrenal (non‑contrast)",
-     "b": "Is there a unilateral adrenal mass? Helps identify adenoma vs carcinoma."
+     "a": "Suspected adrenocortical carcinoma",
+     "b": "Tumour above 4 cm, irregular margins, necrosis on imaging; high cortisol and androgen levels."
     },
     {
-     "a": "Inferior petrosal sinus sampling",
-     "b": "Does ACTH originate from pituitary vs ectopic? Central‑to‑peripheral gradient > 2 confirms pituitary."
+     "a": "Cushing disease with apoplexy",
+     "b": "Pituitary haemorrhage or infarction; acute headache, visual loss, and acute hypocortisolism requiring emergency treatment."
+    },
+    {
+     "a": "Ectopic ACTH syndrome",
+     "b": "Rapid onset, severe hypokalaemic alkalosis, very high ACTH; poor prognosis linked to underlying malignancy."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled cortisol leads to life‑threatening problems.",
+   "h": "Management, step by step",
+   "p": "Treatment depends on the cause: stop exogenous steroids gradually, remove the source, or use medical therapy when surgery is not possible or fails.",
    "b": [
-    "Severe hypertension with hypertensive emergency",
-    "Hyperglycaemic crisis (DKA or HHS)",
-    "Severe hypokalaemic metabolic alkalosis (especially ectopic ACTH)",
-    "Infections: opportunistic, wound healing failure",
-    "Thromboembolic events from hypercoagulability"
+    "Exogenous cause: taper steroids gradually to avoid adrenal crisis; suppressed adrenals need months to recover; provide sick-day steroid education.",
+    "Cushing disease: first-line is transsphenoidal selective adenomectomy; postoperative cortisol replacement until the HPA axis recovers.",
+    "Adrenal adenoma: laparoscopic adrenalectomy; give perioperative glucocorticoid cover and taper after surgery as contralateral adrenal is suppressed.",
+    "Adrenocortical carcinoma: open adrenalectomy with mitotane adjuvant therapy; mitotane replaces glucocorticoids at higher doses due to steroid-binding.",
+    "Ectopic ACTH: resect the tumour if identified; otherwise bilateral adrenalectomy controls cortisol excess but requires lifelong steroid replacement.",
+    "Medical therapy: ketoconazole, metyrapone, or osilodrostat reduce cortisol; use when surgery is delayed, contraindicated, or has failed."
+   ],
+   "t": [
+    {
+     "a": "Transsphenoidal adenomectomy",
+     "b": "First-line for Cushing disease; remission rate depends on adenoma size and surgeon experience."
+    },
+    {
+     "a": "Laparoscopic adrenalectomy",
+     "b": "Treatment of choice for adrenal adenoma; perioperative steroid cover essential to prevent adrenal crisis."
+    },
+    {
+     "a": "Open adrenalectomy with mitotane",
+     "b": "For adrenocortical carcinoma; mitotane is adrenolytic and requires glucocorticoid and mineralocorticoid replacement."
+    },
+    {
+     "a": "Bilateral adrenalectomy",
+     "b": "Controls hypercortisolism in ectopic ACTH or failed pituitary surgery; mandates lifelong steroid replacement."
+    },
+    {
+     "a": "Ketoconazole",
+     "b": "Inhibits adrenal steroidogenesis; monitor liver function; hepatotoxicity is the main adverse effect."
+    },
+    {
+     "a": "Metyrapone",
+     "b": "Blocks 11-beta-hydroxylase; rapid cortisol reduction; side effects include hirsutism and hypokalaemia."
+    },
+    {
+     "a": "Steroid replacement after adrenalectomy",
+     "b": "Give hydrocortisone perioperatively and taper; educate patient on sick-day rules and emergency injection."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then control cortisol and its effects.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug treatment lowers cortisol production or blocks its effects when surgery is not possible or while awaiting definitive treatment. These drugs are adjuncts, not replacements for removing the source of excess cortisol.",
    "b": [
-    "Stop exogenous steroids, taper slowly to avoid adrenal crisis",
-    "Transsphenoidal surgery for pituitary adenoma – first‑line",
-    "Adrenalectomy for unilateral adrenal tumour",
-    "Medical adrenal blockade (ketoconazole, metyrapone, osilodrostat) when surgery not possible",
-    "Control hypertension, diabetes, bone loss, and infection risk"
+    "Ketoconazole blocks adrenal steroid enzymes, lowering cortisol synthesis; given orally, metabolised by the liver, eliminated mainly in bile.",
+    "Adverse effects include hepatotoxicity, nausea, gynaecomastia and QT prolongation; contraindicated in active liver disease.",
+    "It interacts with many drugs through CYP3A4 inhibition; monitor liver enzymes and cortisol regularly.",
+    "Metyrapone inhibits 11-beta-hydroxylase, reducing cortisol; given orally and metabolised in the liver.",
+    "Adverse effects include hirsutism, acne, hypokalaemia and hypertension from precursor steroid build-up.",
+    "Monitor cortisol, electrolytes and blood pressure; avoid in severe adrenal insufficiency unless glucocorticoid cover is given."
+   ],
+   "t": [
+    {
+     "a": "Liver function tests",
+     "b": "Detect drug-induced hepatotoxicity before it becomes severe."
+    },
+    {
+     "a": "Serum cortisol",
+     "b": "Shows whether drug treatment is adequately suppressing excess cortisol."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term monitoring prevents relapse and treats sequelae.",
+   "h": "Complications and red flags",
+   "p": "Untreated cortisol excess causes progressive metabolic, cardiovascular and skeletal damage. Sudden withdrawal of long-term steroids can precipitate life-threatening adrenal crisis.",
    "b": [
-    "Serial cortisol testing (urine or salivary) every 6‑12 months after treatment",
-    "Blood pressure, fasting glucose, and bone density annually",
-    "Vaccinations and prophylactic antibiotics if immunosuppressed",
-    "Patient education on stress‑dose steroids if adrenal insufficiency develops"
+    "Severe hypertension increases risk of stroke, heart failure and kidney damage over time.",
+    "Hyperglycaemia may progress to diabetes with microvascular and macrovascular complications.",
+    "Osteoporosis causes vertebral and hip fractures, especially after minor trauma.",
+    "Infection risk rises because cortisol suppresses immune responses; fever may be masked.",
+    "Psychiatric features include depression, mania and psychosis and need urgent review.",
+    "Adrenal crisis presents with hypotension, vomiting, abdominal pain and confusion and is a medical emergency."
+   ],
+   "t": [
+    {
+     "a": "Blood pressure",
+     "b": "Persistent severe hypertension signals uncontrolled cortisol excess and cardiovascular risk."
+    },
+    {
+     "a": "Random blood glucose",
+     "b": "Marked hyperglycaemia indicates steroid-induced diabetes needing treatment."
+    }
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Special groups",
+   "p": "Physiological changes alter drug handling and disease risk in pregnancy, extremes of age, organ failure and HIV. Glucocorticoid replacement must never be stopped abruptly in anyone on long-term steroids.",
    "b": [
-    "Metabolic syndrome – shares obesity, hypertension, glucose intolerance but lacks cortisol excess",
-    "Polycystic ovary syndrome – hirsutism and menstrual changes without cushingoid features",
-    "Hyperthyroidism – weight loss, tachycardia, not central obesity"
+    "Pregnancy: diagnosis is difficult because cortisol naturally rises; treatment decisions need specialist input.",
+    "Breastfeeding: some cortisol-lowering drugs may pass into milk; weigh benefit against infant risk.",
+    "Newborns and children: excess cortisol causes poor growth and weight gain despite obesity.",
+    "Older people: hypertension, diabetes, fractures and cognitive changes are more common and severe.",
+    "Kidney disease: drug accumulation and electrolyte disturbance are more likely; monitor closely.",
+    "Liver disease: hepatotoxic drugs such as ketoconazole should be avoided or used with extreme caution.",
+    "HIV: immune suppression from cortisol excess increases risk of opportunistic infections."
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention means avoiding unnecessary long-term glucocorticoids. Secondary prevention detects recurrence early after treatment. Tertiary prevention limits complications such as fractures and cardiovascular disease.",
    "b": [
-    "Mild cortisol excess may have normal 24‑h urinary cortisol; use late‑night salivary test",
-    "Exogenous steroid use can suppress ACTH, making adrenal imaging misleading",
-    "Ectopic ACTH may show normal midnight cortisol if sampling is early"
+    "Use the lowest steroid dose for the shortest time and never stop long-term steroids suddenly.",
+    "After curative surgery, monitor cortisol and ACTH to detect recurrence early.",
+    "Check bone density regularly and treat osteoporosis to prevent fractures.",
+    "Measure blood pressure and blood glucose at every follow-up visit.",
+    "Screen for depression and other psychiatric effects during recovery.",
+    "Vaccination follows the national schedule; live vaccines are avoided during high-dose immunosuppression.",
+    "Most patients improve after tumour removal, but lifelong follow-up is needed because recurrence can occur."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe hypertension (> 180/120 mmHg)",
-  "Rapidly worsening hyperglycaemia or diabetic ketoacidosis",
-  "Severe muscle weakness with difficulty breathing",
-  "Signs of infection that spread quickly"
+  "Severe hypertension with headache, visual loss, or confusion — possible hypertensive crisis or pituitary apoplexy",
+  "Fever with abdominal pain and hypotension — adrenal crisis, especially after steroid withdrawal",
+  "Severe psychiatric symptoms including psychosis or suicidal ideation",
+  "Uncontrolled hyperglycaemia with vomiting or dehydration",
+  "Wound dehiscence or signs of infection — impaired healing from cortisol excess",
+  "Sudden severe back or abdominal pain — pathological fracture or adrenal haemorrhage"
  ],
  "faq": [
   {
-   "q": "Why does cortisol cause high blood sugar?",
-   "a": "Cortisol stimulates gluconeogenesis and blocks insulin action, leading to insulin resistance."
+   "q": "Can a patient on long-term steroids stop them suddenly if they feel well?",
+   "a": "No. Abrupt withdrawal risks fatal adrenal crisis because the suppressed HPA axis cannot mount a cortisol response. Taper gradually and monitor for withdrawal symptoms."
   },
   {
-   "q": "Can Cushing syndrome be cured?",
-   "a": "Yes, if the source (exogenous steroids, pituitary tumour, adrenal tumour) is removed or controlled."
+   "q": "How do you distinguish Cushing's disease from adrenal tumour at the bedside?",
+   "a": "Cushing's disease has high or inappropriately normal ACTH with bilateral adrenal hyperplasia on imaging. Adrenal tumour suppresses ACTH and shows a unilateral adrenal mass with contralateral atrophy."
   },
   {
-   "q": "What is the difference between Cushing disease and Cushing syndrome?",
-   "a": "Cushing disease is the specific pituitary ACTH‑adenoma cause of Cushing syndrome; the latter describes the clinical state of excess cortisol."
+   "q": "Why is ectopic ACTH secretion often harder to diagnose than pituitary Cushing's?",
+   "a": "Rapid onset with severe hypokalaemic alkalosis, very high ACTH, and poor response to high-dose dexamethasone. Small tumours like bronchial carcinoids may be hard to localise."
   }
  ],
  "exam": [
-  "Explain the step‑wise diagnostic algorithm for a patient with suspected Cushing syndrome.",
-  "Differentiate the clinical clues that suggest ectopic ACTH production versus pituitary Cushing disease.",
-  "Describe the first‑line treatment for each major cause of endogenous Cushing syndrome."
+  "A patient on chronic prednisolone presents with features of Cushing syndrome. What is your first consideration? — Most likely exogenous (iatrogenic). Check steroid history, expect low ACTH, and plan gradual taper rather than stopping abruptly.",
+  "A patient has high cortisol and low plasma ACTH. What is the next investigation? — Adrenal CT to identify unilateral adenoma or carcinoma. Contralateral adrenal atrophy supports an adrenal source.",
+  "Describe the biochemical differences between Cushing's disease and ectopic ACTH syndrome. — Both have high ACTH. Cushing's disease suppresses cortisol with high-dose dexamethasone; ectopic ACTH does not. CRH stimulation raises ACTH in Cushing's disease but not ectopic sources.",
+  "Why is hypokalaemia more prominent in ectopic ACTH than in pituitary Cushing's? — Very high cortisol overwhelms renal 11β-HSD2, activating mineralocorticoid receptors, causing potassium wasting and metabolic alkalosis.",
+  "A 14-year-old girl has Cushing's features. What aetiology should you suspect most? — Pituitary ACTH adenoma (Cushing's disease) is the most common endogenous cause in children. Adrenal tumours are less common but must be excluded.",
+  "What imaging finding distinguishes a pituitary microadenoma from normal pituitary on MRI? — A small (<10 mm) lesion that is hypointense on T1-weighted images and enhances less than normal pituitary tissue on dynamic contrast studies.",
+  "Why must adrenal carcinoma be distinguished from adrenal adenoma before surgery? — Carcinoma shows large size, irregular margins, necrosis, and local invasion. Open resection with wide margins is needed; laparoscopic adrenalectomy risks tumour spillage.",
+  "What is the perioperative steroid requirement for a patient with Cushing's disease after transsphenoidal surgery? — Intravenous hydrocortisone cover until the HPA axis recovers. Monitor morning cortisol; resume physiological replacement and taper over months.",
+  "A patient with Cushing syndrome develops severe back pain. What complication do you suspect? — Osteoporotic vertebral compression fracture. Cortisol excess reduces bone formation and increases resorption. Order spinal imaging and start bone-protective therapy.",
+  "How do you differentiate pseudo-Cushing's state from true Cushing's syndrome? — Causes include alcohol excess, severe depression, obesity, and poorly controlled diabetes. Inferior petrosal sinus sampling or CRH testing helps resolve the distinction.",
+  "What is the role of inferior petrosal sinus sampling (IPSS)? — Distinguishes pituitary from ectopic ACTH when MRI is negative or equivocal. An inter-sinus to peripheral ACTH ratio of 2 or more at baseline (or 3 or more after CRH) localises to the pituitary."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has central obesity, wide purple striae and proximal weakness. Which test best confirms endogenous Cushing syndrome?",
+   "o": [
+    "Random serum cortisol",
+    "24-hour urinary free cortisol",
+    "TSH",
+    "ACTH stimulation test",
+    "Serum aldosterone"
+   ],
+   "a": 1,
+   "e": "Urinary free cortisol confirms chronic cortisol excess. Random cortisol varies diurnally. TSH assesses thyroid. ACTH stimulation tests adrenal reserve, not excess. Aldosterone assesses primary hyperaldosteronism."
+  },
+  {
+   "q": "A confirmed Cushing syndrome patient has undetectable plasma ACTH. What is the most likely cause?",
+   "o": [
+    "Pituitary adenoma",
+    "Ectopic ACTH tumour",
+    "Adrenal adenoma",
+    "Primary hypothyroidism",
+    "Renal failure"
+   ],
+   "a": 2,
+   "e": "Low ACTH indicates an adrenal source suppressing the pituitary. Pituitary and ectopic causes raise ACTH. Hypothyroidism and renal failure do not cause this pattern."
+  },
+  {
+   "q": "Which feature most strongly suggests ectopic ACTH rather than Cushing disease?",
+   "o": [
+    "Slow weight gain over years",
+    "Mild hypertension",
+    "Rapid onset with severe hypokalaemia",
+    "Regular menstrual cycles",
+    "Small pituitary lesion on MRI"
+   ],
+   "a": 2,
+   "e": "Ectopic ACTH often causes rapid onset, marked hypokalaemia and alkalosis. Cushing disease is usually slower and less biochemically severe. Regular menses and a small pituitary lesion argue against ectopic ACTH."
+  },
+  {
+   "q": "After confirming Cushing syndrome, what is the next step to distinguish ACTH-dependent from adrenal causes?",
+   "o": [
+    "Repeat overnight dexamethasone test",
+    "Measure plasma ACTH",
+    "Start ketoconazole",
+    "Perform adrenal biopsy",
+    "Check serum TSH"
+   ],
+   "a": 1,
+   "e": "Plasma ACTH separates ACTH-dependent causes (high or normal) from adrenal causes (suppressed). Repeat testing does not classify cause. Treatment should follow localisation. Biopsy is not routine. TSH is unrelated."
+  },
+  {
+   "q": "A patient with Cushing syndrome has high ACTH and a normal pituitary MRI. Which investigation best localises ectopic ACTH?",
+   "o": [
+    "Chest CT",
+    "24-hour urine protein",
+    "Liver biopsy",
+    "Serum calcium",
+    "Repeat dexamethasone test"
+   ],
+   "a": 0,
+   "e": "Ectopic ACTH commonly arises from thoracic tumours, so chest CT is a key localisation test. Urine protein, liver biopsy and calcium do not localise ACTH. Repeat dexamethasone testing does not find the tumour."
+  },
+  {
+   "q": "Which clinical sign is most characteristic of Cushing syndrome?",
+   "o": [
+    "Central obesity with proximal muscle weakness",
+    "Pitting oedema of the ankles",
+    "Joint swelling with morning stiffness",
+    "Weight loss with diarrhoea",
+    "Bradycardia with hypotension"
+   ],
+   "a": 0,
+   "e": "Central obesity and proximal weakness are classic cortisol excess features. Ankle oedema, joint stiffness, weight loss and bradycardia are not characteristic."
+  },
+  {
+   "q": "A patient with Cushing syndrome from long-term oral glucocorticoids develops fever and productive cough. Which management principle is most important?",
+   "o": [
+    "Stop the steroid immediately",
+    "Continue the same dose",
+    "Give a stress dose of steroid",
+    "Start broad-spectrum antibiotics only",
+    "Refer for adrenalectomy"
+   ],
+   "a": 2,
+   "e": "Exogenous steroids suppress the hypothalamic-pituitary-adrenal axis, so acute illness requires stress-dose steroids; abrupt stopping can precipitate adrenal crisis. Antibiotics treat infection but do not replace steroid cover."
+  },
+  {
+   "q": "A patient with Cushing disease has persistent hypercortisolism after transsphenoidal surgery. Which drug class reduces adrenal cortisol synthesis?",
+   "o": [
+    "Somatostatin analogues",
+    "Dopamine agonists",
+    "Adrenal steroidogenesis inhibitors",
+    "Thyroid hormone replacement",
+    "Insulin sensitizers"
+   ],
+   "a": 2,
+   "e": "Steroidogenesis inhibitors lower cortisol production from the adrenal glands. Somatostatin and dopamine agents target hormone secretion in other pituitary tumours and are not primary cortisol-lowering drugs here."
+  },
+  {
+   "q": "Which complication is most specifically associated with ectopic ACTH syndrome?",
+   "o": [
+    "Hypoglycaemia",
+    "Hyperkalaemia",
+    "Severe hypokalaemic alkalosis",
+    "Hypotension",
+    "Hypercalcaemia"
+   ],
+   "a": 2,
+   "e": "Very high ACTH drives mineralocorticoid effects causing severe hypokalaemia with metabolic alkalosis. Hypoglycaemia and hypotension are not typical; hypercalcaemia is not the defining complication."
+  },
+  {
+   "q": "A patient with an adrenal adenoma causing Cushing syndrome is being prepared for adrenalectomy. Which preoperative measure reduces perioperative risk?",
+   "o": [
+    "Start high-dose thyroxine",
+    "Control blood pressure and blood glucose",
+    "Give routine prophylactic antibiotics for one week",
+    "Stop all antihypertensives",
+    "Perform pituitary irradiation"
+   ],
+   "a": 1,
+   "e": "Cortisol excess causes hypertension and hyperglycaemia, so optimizing these before surgery lowers cardiovascular and metabolic risk. Pituitary irradiation is for Cushing disease, not adrenal adenoma."
+  },
+  {
+   "q": "After bilateral adrenalectomy for Cushing syndrome, which lifelong treatment is required?",
+   "o": [
+    "Thyroxine only",
+    "Glucocorticoid and mineralocorticoid replacement",
+    "Oral contraceptive pills",
+    "Insulin only",
+    "No replacement needed"
+   ],
+   "a": 1,
+   "e": "Removing both adrenals causes primary adrenal insufficiency, requiring lifelong glucocorticoid and mineralocorticoid replacement. Insulin or thyroxine alone does not replace adrenal hormones."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient on long-term oral steroids develops central obesity, moon face, proximal weakness and hypertension. What is the most likely cause of Cushing syndrome?",
+   "marks": 5,
+   "answer": "Exogenous glucocorticoid administration is the most common cause overall. Excess cortisol suppresses hypothalamic CRH and pituitary ACTH, causing bilateral adrenal atrophy. Confirmation is by history of steroid use and failure of cortisol suppression on dexamethasone testing."
+  },
+  {
+   "q": "Name three clinical features of Cushing syndrome.",
+   "marks": 5,
+   "answer": "Central obesity with moon face and buffalo hump, wide purple abdominal striae, proximal muscle weakness, hypertension, hyperglycaemia, osteoporosis, hirsutism, amenorrhoea, easy bruising or depression."
+  },
+  {
+   "q": "Which first-line tests confirm hypercortisolism?",
+   "marks": 5,
+   "answer": "In Cushing syndrome cortisol is not suppressed after dexamethasone. Elevated urinary free cortisol supports the diagnosis."
+  },
+  {
+   "q": "A patient has confirmed Cushing syndrome and a suppressed plasma ACTH. What does this indicate and what is the likely cause?",
+   "marks": 5,
+   "answer": "Suppressed ACTH indicates an ACTH-independent cause, most likely an adrenal adenoma or carcinoma producing cortisol autonomously. Adrenal imaging is required for localisation."
+  },
+  {
+   "q": "A patient has confirmed Cushing syndrome and a high plasma ACTH. What are the two main causes and how are they distinguished?",
+   "marks": 5,
+   "answer": "Cushing's disease from a pituitary ACTH adenoma or ectopic ACTH secretion from a tumour such as small cell lung carcinoma. High-dose dexamethasone suppression and pituitary MRI help distinguish them."
+  },
+  {
+   "q": "How is Cushing's disease treated first line?",
+   "marks": 5,
+   "answer": "Transsphenoidal pituitary adenomectomy is first-line treatment. It removes the ACTH-secreting adenoma and allows cortisol secretion to normalise. Radiotherapy or medical therapy may follow if surgery fails."
+  },
+  {
+   "q": "Name two complications of untreated Cushing syndrome.",
+   "marks": 5,
+   "answer": "Osteoporosis with fracture risk and cardiovascular complications from hypertension and hyperglycaemia. Immunosuppression causing infections and psychiatric illness may also occur."
+  },
+  {
+   "q": "Why does exogenous steroid use cause adrenal atrophy?",
+   "marks": 5,
+   "answer": "Excess glucocorticoid suppresses CRH and ACTH secretion. Without ACTH stimulation the adrenal cortex atrophies and cannot produce cortisol, risking adrenal crisis if steroids are stopped abruptly."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Cushing syndrome under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Cushing syndrome is chronic excess cortisol, exogenous or endogenous. Exogenous glucocorticoid therapy is the most common cause overall and causes bilateral adrenal atrophy. Endogenous causes are ACTH-dependent or ACTH-independent. Cushing's disease from a pituitary ACTH-secreting adenoma causes most endogenous cases. Ectopic ACTH secretion may arise from tumours such as small cell lung carcinoma. Adrenal adenoma or carcinoma produces cortisol independently of ACTH. **Mechanism (4 marks)** Excess cortisol acts on glucocorticoid receptors throughout the body. It promotes central fat deposition and protein breakdown in muscle and skin. It causes sodium retention, hypertension, insulin resistance and hyperglycaemia. It inhibits bone formation and calcium absorption, causing osteoporosis. It suppresses the hypothalamic-pituitary-adrenal axis, lowering ACTH and causing adrenal atrophy in exogenous disease. **Clinical features (4 marks)** Central obesity with moon face and buffalo hump. Wide purple striae on the abdomen, proximal muscle weakness, hypertension and hyperglycaemia. Easy bruising, thin skin, hirsutism, amenorrhoea, osteoporosis, depression and impaired wound healing. Ectopic ACTH may present with rapid onset, severe hypokalaemia, alkalosis and marked hyperpigmentation. cortisol is not suppressed. Measure plasma ACTH: suppressed suggests adrenal cause, elevated suggests ACTH-dependent cause. Localise with pituitary MRI for Cushing's disease or adrenal CT/MRI for adrenal tumours. High-dose dexamethasone testing may distinguish pituitary from ectopic ACTH. **Management (4 marks)** Exogenous disease: withdraw steroids gradually under supervision to avoid adrenal crisis. Cushing's disease: transsphenoidal adenomectomy is first line. Adrenal tumour: surgical removal. Ectopic ACTH: treat or remove the source tumour. Medical steroidogenesis inhibitors may be used when surgery is not possible or while awaiting effect. Monitor cortisol, ACTH, glucose, blood pressure and bone density. **Complications (4 marks)** Osteoporosis and fractures, hypertension, stroke and ischaemic heart disease. Diabetes mellitus and metabolic syndrome. Increased infection risk from immunosuppression. Psychiatric illness including depression and psychosis. Adrenal insufficiency after treatment, especially abrupt steroid withdrawal or bilateral adrenalectomy."
+  }
  ],
  "related": [
-  "Adrenal insufficiency",
+  "Addison's disease",
   "Pituitary adenoma",
-  "Small‑cell lung carcinoma",
-  "Metabolic syndrome",
-  "Hyperglycaemia",
-  "Hypertension",
-  "Osteoporosis"
+  "Adrenal incidentaloma",
+  "Congenital adrenal hyperplasia",
+  "Multiple endocrine neoplasia type 1",
+  "Adrenal crisis",
+  "Osteoporosis",
+  "Hypertension"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

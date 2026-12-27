@@ -1,197 +1,534 @@
 {
  "medical": true,
+ "clinicalScope": "Rheumatic heart disease in children, adolescents and young adults, particularly in low-resource settings such as East Africa, following untreated group A streptococcal pharyngitis.",
+ "title": "Rheumatic Heart Disease",
  "subject": "Medicine",
- "summary": "Rheumatic heart disease is an autoimmune sequela of group A streptococcal pharyngitis that damages heart valves, especially the mitral and aortic. It presents with murmurs, heart failure, and systemic features of acute rheumatic fever. Early recognition and secondary prophylaxis prevent progression.",
- "aka": [],
+ "summary": "Rheumatic heart disease is permanent heart valve damage that follows repeated untreated strep throat infections, mainly affecting poor children in developing countries. Technically, it is an immune-mediated sequela of group A streptococcal pharyngitis characterised by molecular mimicry, Aschoff bodies, and chronic valvular deformity, most commonly mitral stenosis.",
+ "aka": [
+  "Chronic rheumatic valvular heart disease"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Group A Streptococcus (Streptococcus pyogenes) pharyngitis, inadequately treated."
+  },
+  {
+   "a": "Key lesion",
+   "b": "Aschoff bodies with Anitschkow cells are pathognomonic granulomatous foci in cardiac tissue."
+  },
+  {
+   "a": "Valve affected",
+   "b": "Mitral valve most common; combined mitral and aortic disease is typical in chronic RHD."
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiography confirms valve thickening, restricted motion, and regurgitation or stenosis."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Rheumatic heart disease (RHD) is chronic valve damage following acute rheumatic fever (ARF), an autoimmune reaction to group A streptococcal infection. Diagnosis combines clinical criteria (Jones) with echocardiographic evidence of valve lesions.",
+   "h": "Definition and classification",
+   "p": "Rheumatic heart disease is chronic valvular damage resulting from acute rheumatic fever, which itself is a delayed immune sequela of group A streptococcal pharyngitis. It encompasses both acute carditis and chronic permanent valve deformity.",
    "b": [
-    "ARF per Jones criteria; echo shows regurgitation or stenosis"
+    "Acute rheumatic fever involves pancarditis (endocarditis, myocarditis, pericarditis) diagnosed by modified Jones Criteria.",
+    "Chronic RHD refers to established valve scarring, commissural fusion, and chordal shortening causing stenosis or regurgitation.",
+    "The World Heart Federation echocardiographic criteria classify RHD as latent (subclinical) or chronic (clinical) based on valve lesion severity.",
+    "Mitral stenosis alone is almost always rheumatic in origin; mitral regurgitation may be rheumatic or from other causes.",
+    "Combined mitral and aortic valve disease strongly suggests rheumatic aetiology over degenerative or infective causes.",
+    "Tricuspid and pulmonary valve involvement is rare but occurs in advanced chronic RHD, usually secondary to left-sided disease."
    ],
    "t": [
     {
-     "a": "Echocardiogram",
-     "b": "Normal valves rule out RHD; abnormal valves with history of ARF confirm diagnosis"
+     "a": "Modified Jones Criteria",
+     "b": "Diagnoses acute rheumatic fever; major features are carditis, polyarthritis, chorea, erythema marginatum, subcutaneous nodules; minor features include fever, arthralgia, raised ESR/CRP, prolonged PR interval."
+    },
+    {
+     "a": "World Heart Federation echo criteria",
+     "b": "Classifies RHD severity on echocardiography; mitral stenosis defined as diastolic flow velocity 2 m/s or more with valve thickening."
     }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Rheumatic heart disease is the leading cause of valvular heart disease in children and young adults across sub-Saharan Africa, Asia, and Indigenous populations. It disproportionately affects overcrowded, impoverished communities with limited access to antibiotics.",
+   "b": [
+    "Peak incidence is between ages 5 and 15 years for acute rheumatic fever; chronic RHD presents in the third to fifth decades.",
+    "In Kenya and East Africa, RHD is the commonest cause of valvular heart disease in young people, often presenting with decompensation in their twenties.",
+    "Risk increases with overcrowding, poor sanitation, low socioeconomic status, and lack of timely treatment of streptococcal pharyngitis.",
+    "Recurrence of acute rheumatic fever with repeat streptococcal infections drives progressive valve damage in endemic communities.",
+    "RHD is rare in high-income countries due to prompt antibiotic treatment of strep throat and improved housing conditions.",
+    "Female predominance is noted in many African series, partly related to earlier age at first rheumatic fever episode."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Group A Streptococcus (Streptococcus pyogenes) pharyngitis is the necessary cause; without prior streptococcal infection, rheumatic heart disease does not develop. Host genetic susceptibility and environmental factors determine which infected individuals develop the disease.",
+   "b": [
+    "M protein of group A streptococcus shares epitopes with cardiac myosin, laminin, and valvular endothelium (molecular mimicry).",
+    "Only a small proportion of children with strep pharyngitis develop acute rheumatic fever, indicating host genetic predisposition.",
+    "HLA class II alleles (particularly certain DR and DQ subtypes) are associated with heightened immune cross-reactivity.",
+    "Recurrent untreated or inadequately treated streptococcal pharyngitis is the strongest modifiable risk factor for disease progression.",
+    "Family clustering suggests both shared environmental exposure and inherited immune susceptibility contribute to disease risk.",
+    "Scarlet fever and impetigo caused by nephritogenic strains do not lead to rheumatic fever; only pharyngeal strains do."
+   ],
+   "t": [
+    {
+     "a": "Anti-streptolysin O (ASO) titre",
+     "b": "Confirms recent streptococcal infection; elevated or rising titre supports preceding strep pharyngitis but does not confirm rheumatic fever alone."
+    },
+    {
+     "a": "Throat swab culture",
+     "b": "Identifies carrier state; may be negative if antibiotics already given, so a negative culture does not exclude prior infection."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The sequence begins with group A streptococcal pharyngitis, followed by molecular mimicry-driven autoimmune attack on cardiac tissue, leading to acute valvulitis and eventually chronic fibrotic valve deformity over years.",
+   "b": [
+    "Streptococcal M protein epitopes cross-react with cardiac myosin, producing anti-streptococcal antibodies that bind valvular endothelium.",
+    "T-cell and antibody-mediated inflammation causes Aschoff bodies — granulomas containing Anitschkow (caterpillar) cells — pathognomonic of rheumatic carditis.",
+    "Acute valvulitis produces vegetations along closure lines, causing mitral or aortic regurgitation detectable as a new murmur.",
+    "Healing causes fibrosis, commissural fusion, chordal thickening, and leaflet retraction, progressively narrowing the valve orifice.",
+    "Chronic mitral stenosis produces a loud S1, opening snap, and low-pitched mid-diastolic rumble at the apex.",
+    "Left atrial pressure rises, leading to atrial dilatation, atrial fibrillation, pulmonary congestion, and eventually right heart failure."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography in chronic RHD",
+     "b": "Shows leaflet thickening, restricted mobility, commissural fusion, and 'hockey-stick' or 'doming' of mitral leaflets in stenosis."
+    },
+    {
+     "a": "Chest radiograph",
+     "b": "In advanced mitral stenosis shows straightening of left heart border, double density sign, and Kerley B lines from pulmonary oedema."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Rheumatic heart disease is chronic valve damage caused by an abnormal immune response to untreated Group A streptococcal pharyngitis. Molecular mimicry between streptococcal M protein and cardiac myosin drives the autoimmune attack.",
+   "b": [
+    "Acute rheumatic carditis causes pancarditis—inflammation of endocardium, myocardium, and pericardium simultaneously—with fibrinous vegetations along closure lines.",
+    "Aschoff bodies are pathognomonic granulomas containing Anitschkow cells (caterpillar cells) with central ribbon-like chromatin and clear cytoplasm.",
+    "Chronic scarring causes leaflet thickening, chordal shortening, and commissural fusion producing the classic fish-mouth or buttonhole mitral orifice.",
+    "Mitral valve is most commonly affected, followed by combined mitral and aortic disease; isolated tricuspid involvement is rare.",
+    "Left atrial enlargement from chronic mitral stenosis predisposes to atrial fibrillation and mural thrombus formation in the left atrial appendage.",
+    "Pulmonary veins become congested with chronic left atrial pressure elevation, leading to haemosiderosis cells and eventually pulmonary hypertension with right ventricular hypertrophy."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Rheumatic heart disease typically presents in older children and young adults in low-resource settings, often years after the initial acute rheumatic fever episode. Symptoms reflect valve dysfunction and consequent haemodynamic compromise.",
+   "b": [
+    "Exertional dyspnoea is the earliest symptom of mitral stenosis, progressing to orthopnoea, paroxaysmal nocturnal dyspnoea, and frank pulmonary oedema.",
+    "Haemoptysis occurs from rupture of bronchial veins under pressure or from pulmonary infarction due to embolism.",
+    "Palpitations suggest atrial fibrillation developing from progressive left atrial stretch and fibrosis.",
+    "A hoarse voice from left atrial compression of the left recurrent laryngeal nerve is called Ortner syndrome or cardiovocal syndrome.",
+    "Systemic embolisation—stroke, limb ischaemia, renal infarction—arises from left atrial thrombus in the setting of atrial fibrillation.",
+    "Right heart failure signs—raised jugular venous pressure, hepatomegaly, pedal oedema, ascites—indicate advanced disease with pulmonary hypertension."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History should focus on previous sore throat or rheumatic fever episodes, symptom progression, and embolic events. Examination findings depend on which valves are affected and disease severity.",
+   "b": [
+    "A slow, low-pitched diastolic rumble at the apex with an opening snap confirms mitral stenosis; louder snap means milder stenosis.",
+    "S1 is loud and slashing in pliable mitral stenosis; becomes soft when leaflets calcify severely.",
+    "A tapping apex beat reflects palpable first heart sound; the thrust is localised rather than displaced until right ventricular enlargement occurs.",
+    "Facial flushing (mitral facies) with malar purplish hue indicates low cardiac output and pulmonary hypertension in chronic mitral stenosis.",
+    "The Austin Flint murmur is a mid-diastolic rumble at the apex caused by aortic regurgitation jet impinging on the anterior mitral leaflet.",
+    "A hand-clap test helps distinguish opening snap from ejection click: the opening snap follows S2 more closely in severe stenosis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Echocardiography is the gold standard for diagnosis and severity grading. Other investigations assess aetiology, complications, and suitability for intervention.",
+   "b": [
+    "Transthoracic echocardiography confirms diagnosis, quantifies mitral valve area by pressure half-time and planimetry, and assesses leaflet morphology.",
+    "Wilkins score assesses mitral valve suitability for percutaneous balloon valvotomy: score of 8 or less favours valvotomy over surgery.",
+    "Electrocardiogram shows P mitrale (broad notched P wave in lead II) indicating left atrial enlargement, and may show atrial fibrillation.",
+    "Chest radiograph shows straightening of the left heart border, double density behind the right atrium, and later Kerley B lines.",
+    "Anti-streptolysin O titre rises after streptococcal infection confirming recent exposure but does not confirm rheumatic heart disease itself.",
+    "Throat swab and ASO titre together help identify active streptococcal carriage requiring secondary prophylaxis with benzathine penicillin."
+   ],
+   "t": [
+    {
+     "a": "Transthoracic echocardiography",
+     "b": "Confirms valve morphology, measures mitral valve area (normal 4–6 cm²; severe stenosis when 1 cm² or less), estimates pulmonary artery pressure, and detects left atrial thrombus."
+    },
+    {
+     "a": "Wilkins score",
+     "b": "Assesses leaflet mobility, thickening, calcification, and subvalvular disease each scored 1–25; total of 8 or less predicts good outcome from balloon valvotomy."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Identifies P mitrale (left atrial enlargement), right ventricular hypertrophy, and atrial fibrillation guiding anticoagulation decisions."
+    },
+    {
+     "a": "Chest radiograph",
+     "b": "Shows left atrial enlargement, pulmonary congestion, Kerley B lines, and calcified leaflets supporting diagnosis and severity assessment."
+    },
+    {
+     "a": "Anti-streptolysin O titre",
+     "b": "Elevated titre indicates recent Group A streptococcal infection; useful for diagnosing acute rheumatic fever and confirming need for secondary prophylaxis."
+    },
+    {
+     "a": "Throat swab culture",
+     "b": "Identifies ongoing streptococcal carriage; positive result mandates continued antibiotic prophylaxis to prevent recurrent rheumatic fever episodes."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "In East Africa, a young patient with a murmur is most likely rheumatic, but other causes must be considered, especially in HIV-positive adults.",
+   "b": [
+    "Infective endocarditis: acute fever, positive blood cultures, new regurgitant murmur, splinter haemorrhages, and Janeway lesions distinguish it from chronic rheumatic disease.",
+    "Congenital valve disease: bicuspid aortic valve or coarctation present earlier, without antecedent sore throat or migratory polyarthritis history.",
+    "Non-rheumatic mitral valve prolapse: mid-systolic click with late systolic murmur, no stenosis, no commissural fusion on echocardiography.",
+    "Decompensated dilated cardiomyopathy: functional mitral regurgitation with global ventricular dilatation rather than primary leaflet thickening and restriction.",
+    "Constrictive pericarditis (commonly tuberculous in East Africa): pericardial knock, raised JVP, Kussmaul sign, and pericardial calcification on imaging.",
+    "Systemic lupus erythematosus with Libman-Sacks endocarditis: sterile vegetations, positive ANA, multi-system features, and rash."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "RHD is staged by valve involvement and functional class. The World Heart Federation (WHF) echo criteria classify mild, moderate, and severe lesions, guiding treatment urgency.",
+   "p": "The World Heart Federation 2012 echocardiographic criteria classify RHD into latent and chronic stages, guiding treatment and surveillance.",
    "b": [
-    "Mild: single valve regurgitation",
-    "Moderate: two valves or significant stenosis",
-    "Severe: critical stenosis or heart failure"
-   ],
-   "t": [
-    {
-     "a": "WHO functional class",
-     "b": "Class I: no limitation; Class IV: symptoms at rest"
-    }
+    "Latent RHD: morphological valve changes meeting criteria but no haemodynamic disturbance; no symptoms, no valve-related morbidity.",
+    "Mild RHD: measurable haemodynamic lesion below severe thresholds; still asymptomatic with normal functional capacity.",
+    "Moderate RHD: haemodynamic criteria met but patient remains asymptomatic (WHO functional class I or II).",
+    "Severe RHD: meeting severe echocardiographic criteria for stenosis or regurgitation, with or without symptoms (WHO class III or IV).",
+    "Modified Duke criteria separate definite infective endocarditis (two major, or one major plus three minor criteria) from possible endocarditis.",
+    "NYHA functional class grades symptoms: I (no limitation) through IV (dyspnoea at rest), guiding surgical urgency."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary trigger is untreated or inadequately treated group A streptococcal pharyngitis. In low‑resource settings, recurrent infections, poor access to antibiotics, and malnutrition heighten risk.",
+   "h": "Management, step by step",
+   "p": "Management combines secondary penicillin prophylaxis, rheumatic fever treatment during acute episodes, complication management, and surgical valve repair or replacement.",
    "b": [
-    "Group A strep pharyngitis",
-    "Recurrent streptococcal infections",
-    "Malnutrition",
-    "Low socioeconomic status"
-   ],
-   "t": [
-    {
-     "a": "ASO titer",
-     "b": "Elevated ASO supports ARF diagnosis"
-    }
+    "Confirm diagnosis with echocardiography showing leaflet thickening, restricted motion, commissural fusion, and measure valve gradients and regurgitant volume.",
+    "Treat acute rheumatic fever with full-course benzathine penicillin G intramuscularly, then anti-inflammatory therapy: aspirin for arthritis or corticosteroids for carditis.",
+    "Start long-term secondary prophylaxis with intramuscular benzathine penicillin G every three to four weeks to prevent new streptococcal infections.",
+    "Manage heart failure with diuretics, ACE inhibitors, and anticoagulation for atrial fibrillation or left atrial thrombus.",
+    "Refer for percutaneous balloon valvotomy when mitral valve area is 1.5 square centimetres or less with favourable morphology.",
+    "Refer for valve repair or replacement in severe symptomatic disease, severe regurgitation with left ventricular dilatation, or failed valvotomy."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may have a history of ARF with migratory arthritis, chorea, or carditis. Chronic RHD presents with a systolic murmur, dyspnea, edema, and signs of heart failure.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Benzathine penicillin G is the cornerstone drug; other agents treat acute inflammation, heart failure, and thromboembolism prevention.",
    "b": [
-    "Systolic murmur at apex (mitral regurgitation) or pulmonic area (aortic stenosis)",
-    "Dyspnea on exertion",
-    "Peripheral edema"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Presence of a harsh systolic murmur suggests stenosis"
-    }
+    "Benzathine penicillin G: depot intramuscular preparation slowly releasing penicillin; prevents group A streptococcal pharyngitis; monitor for hypersensitivity reaction.",
+    "Penicillin V (oral): bactericidal beta-lactam inhibiting cell-wall synthesis; used when intramuscular injection is refused; requires strict adherence for efficacy.",
+    "Aspirin: anti-inflammatory prostaglandin synthetase inhibitor; relieves arthritis and carditis in acute rheumatic fever; monitor for gastric bleeding and Reye syndrome risk.",
+    "Furosemide: loop diuretic inhibiting Na-K-2Cl cotransporter in thick ascending limb; reduces preload in heart failure; monitor electrolytes and renal function.",
+    "ACE inhibitors (e.g. enalapril): block angiotensin-converting enzyme reducing afterload; monitor renal function and potassium; contraindicated in pregnancy.",
+    "Warfarin: vitamin K antagonist inhibiting clotting factors II, VII, IX, X; monitor INR target two to three; contraindicated in pregnancy and heavy menstrual bleeding."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Echocardiography is the cornerstone. Blood tests for ASO and CRP support recent infection. In resource‑poor settings, a focused echo or portable device may suffice.",
+   "h": "Complications and red flags",
+   "p": "Rheumatic heart disease damages heart valves over years, but acute decompensation can occur suddenly. Recognising red flags early saves lives in settings where surgery is delayed.",
    "b": [
-    "Echocardiogram",
-    "ASO titer"
+    "Atrial fibrillation is the most common arrhythmia in mitral stenosis; loss of atrial kick worsens pulmonary congestion and precipitates acute oedema.",
+    "Left atrial thrombus forms in dilated, fibrillating chambers; embolisation causes stroke, renal infarction or limb ischaemia requiring urgent anticoagulation.",
+    "Pulmonary oedema is the leading acute presentation; orthopnoea, pink frothy sputum and bibasal crackles demand immediate sit-up, oxygen and diuresis.",
+    "Infective endocarditis on already damaged rheumatic valves presents with persistent fever, new regurgitant murmur, splinter haemorrhages and anaemia.",
+    "Systemic embolism to brain, kidneys or peripheral arteries should prompt urgent echocardiography and anticoagulation if no contraindication exists.",
+    "Right heart failure signs—raised jugular venous pressure, hepatomegaly, dependent oedema and ascites—indicate advanced pulmonary hypertension from chronic mitral stenosis."
    ],
    "t": [
     {
-     "a": "Echocardiogram",
-     "b": "Thickened leaflets with regurgitation confirm RHD"
+     "a": "Electrocardiogram",
+     "b": "Detects atrial fibrillation (irregularly irregular rhythm, absent P waves) and right ventricular hypertrophy suggesting pulmonary hypertension."
     },
     {
-     "a": "ASO titer",
-     "b": "High titers support ARF diagnosis"
+     "a": "Transthoracic echocardiography",
+     "b": "Confirms valve morphology, mitral valve area, pressure gradient, left atrial size and thrombus; guides intervention timing."
     },
     {
-     "a": "CRP",
-     "b": "Elevated CRP suggests active carditis"
+     "a": "Chest radiograph",
+     "b": "Shows straight left heart border, double density (left atrial enlargement), Kerley B lines and pulmonary venous congestion."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Acute heart failure, arrhythmias, embolic events, and sudden death are life‑threatening complications. Watch for rapid symptom worsening or new murmurs.",
+   "h": "Special groups",
+   "p": "Pregnancy, childhood, HIV and organ failure each modify the presentation and management of rheumatic heart disease significantly.",
    "b": [
-    "Acute pulmonary edema",
-    "Atrial fibrillation",
-    "Systemic emboli"
+    "Pregnancy increases cardiac output by 30–50 percent; mitral stenosis tolerates poorly and may cause pulmonary oedema in the third trimester or during labour.",
+    "Breastfeeding is generally safe; warfarin is compatible but direct oral anticoagulants are not recommended during lactation.",
+    "Children may present with acute rheumatic fever before fixed valve damage; prophylactic benzathine penicillin prevents progression to chronic rheumatic heart disease.",
+    "Older patients often have coexisting atrial fibrillation, heart failure and renal impairment complicating diuretic and anticoagulant dosing.",
+    "HIV-positive patients with rheumatic heart disease have higher infective endocarditis risk; antiretroviral therapy and immune monitoring are essential adjuncts.",
+    "Chronic kidney disease alters diuretic response and increases digoxin toxicity risk; monitor renal function when adjusting rheumatic heart disease medications."
    ],
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "Increased vascular markings indicate heart failure"
-    }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying streptococcal infection, provide secondary prophylaxis with benzathine penicillin, and manage heart failure with diuretics, ACE inhibitors, and beta‑blockers. Surgical valve repair or replacement is reserved for severe cases.",
-   "b": [
-    "Benzathine penicillin G",
-    "Diuretics",
-    "ACE inhibitors",
-    "Beta‑blockers",
-    "Valve surgery"
-   ],
-   "t": [
-    {
-     "a": "Benzathine penicillin",
-     "b": "Long‑acting formulation reduces relapse"
+     "a": "WHO maternal cardiovascular risk classification",
+     "b": "Severe mitral stenosis is WHO class IV; pregnancy is contraindicated and termination should be discussed if pregnancy occurs."
     },
     {
-     "a": "Diuretics",
-     "b": "Improves dyspnea and edema"
+     "a": "CD4 count in HIV",
+     "b": "Lower counts increase infective endocarditis susceptibility; initiate prophylaxis against opportunistic infections per national guidelines."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular clinical review, echocardiography every 1–2 years, and adherence to monthly penicillin injections are essential. Public health measures include improving sanitation and early treatment of sore throats.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention is the single most impactful strategy against rheumatic heart disease, especially in low-resource East African communities where access to surgery is limited.",
    "b": [
-    "Monthly penicillin injections",
-    "Annual echo in endemic areas"
+    "Primary prevention: prompt treatment of group A streptococcal pharyngitis with oral or injectable penicillin prevents the first rheumatic fever episode.",
+    "Secondary prevention: intramuscular benzathine penicillin G every three to four weeks lifelong prevents recurrent rheumatic fever and slows valve progression.",
+    "Tertiary prevention: regular echocardiographic surveillance, anticoagulation for atrial fibrillation, diuretic optimisation and timely referral for valve repair or replacement.",
+    "Vaccination against rheumatic heart disease does not yet exist; group A streptococcal vaccine research is ongoing but not widely available.",
+    "School-based screening with portable echocardiography detects subclinical rheumatic heart disease in children and enables early prophylaxis initiation.",
+    "Prognosis depends on valve severity, adherence to prophylaxis and access to intervention; untreated severe mitral stenosis carries high mortality."
    ],
    "t": [
     {
-     "a": "Patient education",
-     "b": "Reduces recurrence of ARF"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Mitral valve prolapse, infective endocarditis, and congenital valve disease can mimic RHD murmurs.",
-   "b": [
-    "Mitral valve prolapse – mid‑systolic click",
-    "Infective endocarditis – fever, emboli",
-    "Congenital valve disease – early onset"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low ASO titers may occur in chronic infections; normal CRP does not exclude carditis; echo may miss mild lesions in inexperienced hands.",
-   "b": [
-    "ASO may be low after prolonged infection",
-    "CRP can be normal in chronic inflammation"
-   ],
-   "t": [
+     "a": "Echocardiographic surveillance interval",
+     "b": "Annual review for mild disease; every six months for moderate or severe valve lesions to detect haemodynamic deterioration early."
+    },
     {
-     "a": "Echo quality",
-     "b": "Use experienced sonographer when possible"
+     "a": "Jones Criteria follow-up",
+     "b": "Confirms recurrent acute rheumatic fever; ongoing secondary prophylaxis duration depends on presence and severity of established valve disease."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening dyspnea",
-  "New onset atrial fibrillation",
-  "Severe chest pain or syncope"
+  "Sudden worsening breathlessness at rest or inability to lie flat",
+  "Coughing pink frothy sputum (acute pulmonary oedema)",
+  "New irregular pulse or palpitations with dizziness (possible atrial fibrillation)",
+  "Fever with new murmur or changing murmur (suspected infective endocarditis)",
+  "Syncope or fainting episodes",
+  "Swelling of legs with rapid abdominal distension (right heart failure decompensation)",
+  "Haemoptysis (coughing blood) — may indicate pulmonary haemorrhage or pulmonary infarction"
  ],
  "faq": [
   {
-   "q": "Can RHD be cured?",
-   "a": "Valve damage is irreversible; treatment focuses on preventing progression and managing complications."
+   "q": "Can rheumatic heart disease be cured?",
+   "a": "No. Valve damage is permanent. Treatment controls symptoms, prevents worsening, and prevents recurrence of acute rheumatic fever with long-term penicillin."
   },
   {
-   "q": "Is penicillin safe for all?",
-   "a": "It is generally safe; monitor for hypersensitivity reactions."
+   "q": "Why is penicillin given indefinitely to some patients?",
+   "a": "Secondary prophylaxis prevents further streptococcal infections that would trigger more rheumatic fever episodes and accelerate valve destruction. Duration depends on severity and age."
   },
   {
-   "q": "How often should I get an echo?",
-   "a": "Every 1–2 years in endemic areas; sooner if symptoms change."
+   "q": "How does rheumatic heart disease differ from degenerative valve disease?",
+   "a": "Rheumatic heart disease affects younger patients, causes commissural fusion and chordal thickening, and most commonly involves the mitral valve. Degenerative disease affects the elderly and involves calcification without inflammation."
   }
  ],
  "exam": [
-  "Explain how group A strep leads to valve damage in RHD.",
-  "Describe the Jones criteria and their application in low‑resource settings.",
-  "Outline the management plan for a patient with severe mitral regurgitation due to RHD."
+  "A 14-year-old presents with breathlessness, a diastolic rumbling murmur at the apex, and a history of recurrent sore throats. What is your most likely diagnosis and why? — Rheumatic mitral stenosis. Age, history of streptococcal pharyngitis, apical diastolic rumble with opening snap, and loud S1 are characteristic.",
+  "How do you confirm the diagnosis of rheumatic mitral stenosis at the bedside before echocardiography? — Identify the apical mid-diastolic rumbling murmur, loud first heart sound, opening snap, and signs of left atrial enlargement such as atrial fibrillation and malar flush.",
+  "What echocardiographic features distinguish rheumatic mitral stenosis from other causes? — Commissural fusion, chordal thickening, doming of leaflets (hockey-stick appearance), and calcification of the mitral apparatus.",
+  "A patient with severe rheumatic mitral stenosis develops rapid atrial fibrillation. What are your immediate management priorities? — Rate control to prolong diastolic filling, anticoagulation to prevent thromboembolism, and consider urgent valvuloplasty if decompensated.",
+  "Why is atrial fibrillation particularly dangerous in rheumatic mitral stenosis? — Loss of atrial kick reduces ventricular filling across the already narrowed valve, and stasis in the dilated left atrium promotes thrombus formation and systemic embolism.",
+  "What is the role of secondary prophylaxis in rheumatic heart disease and which drug is used? — Benzathine penicillin G intramuscular injections prevent recurrent streptococcal infection and further rheumatic fever episodes that worsen valve damage.",
+  "A young patient with known rheumatic heart disease presents with fever and a new regurgitant murmur. What do you suspect and how do you investigate? — Infective endocarditis. Obtain multiple blood cultures, perform echocardiography looking for vegetations, and apply modified Duke criteria.",
+  "What clinical signs indicate advanced mitral stenosis with pulmonary hypertension? — Loud pulmonary component of the second heart sound, right ventricular heave, parasternal impulse, elevated jugular venous pressure, and peripheral oedema.",
+  "How does rheumatic aortic valve disease present differently from rheumatic mitral disease? — Aortic involvement produces an early diastolic decrescendo murmur (regurgitation) or ejection systolic murmur (stenosis), with signs of left ventricular volume or pressure overload.",
+  "Why must penicillin be avoided or used cautiously in a patient with a documented severe penicillin allergy who needs secondary prophylaxis? — Cross-reactivity with oral penicillin is unacceptable; oral erythromycin or sulfadiazine are alternatives, but adherence is harder, so desensitisation may be considered.",
+  "A pregnant woman with severe rheumatic mitral stenosis is in pulmonary oedema at 32 weeks. What are your management considerations? — Oxygen, sit upright, cautious diuretics, rate control, consider urgent balloon valvuloplasty; avoid excessive volume loading as pregnancy increases cardiac output and heart rate.",
+  "What differentiates acute rheumatic carditis from chronic rheumatic heart disease? — Acute carditis presents with valvulitis (new regurgitant murmurs), fever, raised inflammatory markers, and responds to anti-inflammatory treatment; chronic disease shows fixed valve deformity without active inflammation."
+ ],
+ "mcqs": [
+  {
+   "q": "A 14-year-old with sore throat three weeks ago now has migratory joint pain and fever. Which finding is a major Jones criterion?",
+   "o": [
+    "Erythema marginatum",
+    "Prolonged PR interval",
+    "Elevated C-reactive protein",
+    "Previous rheumatic fever",
+    "Throat culture positive for Group A Streptococcus"
+   ],
+   "a": 0,
+   "e": "Erythema marginatum is a major Jones criterion. Prolonged PR interval, elevated acute-phase reactants, prior rheumatic fever, and supportive streptococcal evidence are minor or supporting criteria, not major."
+  },
+  {
+   "q": "Which valve is most commonly affected in rheumatic heart disease?",
+   "o": [
+    "Mitral",
+    "Aortic",
+    "Tricuspid",
+    "Pulmonary",
+    "Multiple equally"
+   ],
+   "a": 0,
+   "e": "The mitral valve is the most commonly affected valve in rheumatic heart disease. Aortic and tricuspid involvement occur less often; pulmonary valve involvement is rare."
+  },
+  {
+   "q": "A patient with rheumatic mitral stenosis has a mid-diastolic murmur at the apex that increases in intensity with expiration. What is this sign called?",
+   "o": [
+    "Austin Flint murmur",
+    "Carey Coombs murmur",
+    "Graham Steell murmur",
+    "Holosystolic murmur",
+    "Continuous murmur"
+   ],
+   "a": 1,
+   "e": "The Carey Coombs murmur is a mid-diastolic apical murmur due to mitral valvulitis in acute rheumatic fever. Austin Flint and Graham Steell murmurs relate to aortic regurgitation and pulmonary hypertension respectively."
+  },
+  {
+   "q": "Which antibody test supports recent Group A Streptococcal infection in suspected rheumatic fever?",
+   "o": [
+    "Anti-streptolysin O titre",
+    "Rheumatoid factor",
+    "Antinuclear antibody",
+    "Anti-double-stranded DNA",
+    "C-reactive protein alone"
+   ],
+   "a": 0,
+   "e": "Anti-streptolysin O titre indicates recent streptococcal infection. Rheumatoid factor, antinuclear antibody and anti-double-stranded DNA are not specific for streptococcal infection; C-reactive protein is a non-specific acute-phase reactant."
+  },
+  {
+   "q": "Which histological finding is pathognomonic of rheumatic carditis?",
+   "o": [
+    "Aschoff bodies",
+    "Non-caseating granulomas",
+    "Fibrinoid necrosis of vessels",
+    "Neutrophilic infiltrates",
+    "Amyloid deposits"
+   ],
+   "a": 0,
+   "e": "Aschoff bodies with Anitschkow cells are pathognomonic of rheumatic carditis. Non-caseating granulomas suggest sarcoidosis, fibrinoid necrosis suggests vasculitis, and amyloid deposits suggest amyloidosis."
+  },
+  {
+   "q": "A 16-year-old with known rheumatic heart disease presents with fever and a new murmur. Which major complication should be suspected?",
+   "o": [
+    "Infective endocarditis",
+    "Acute myocardial infarction",
+    "Pulmonary embolism",
+    "Aortic dissection",
+    "Pericardial tamponade"
+   ],
+   "a": 0,
+   "e": "Pre-existing rheumatic valve disease predisposes to infective endocarditis, classically presenting with fever and a new or changing murmur. The other options are not characteristic complications of rheumatic heart disease."
+  },
+  {
+   "q": "A 14-year-old with sore throat three weeks ago now has migratory joint pain and a new apical pansystolic murmur. Which investigation best supports acute rheumatic fever?",
+   "o": [
+    "Throat culture",
+    "Anti-streptolysin O titre",
+    "Blood culture",
+    "Echocardiogram",
+    "Chest X-ray"
+   ],
+   "a": 1,
+   "e": "Anti-streptolysin O titre indicates recent Group A streptococcal infection. Throat culture is often negative by this stage. Blood culture is for endocarditis. Echocardiogram shows valve damage but does not prove recent streptococcal infection. Chest X-ray is nonspecific."
+  },
+  {
+   "q": "A patient with severe rheumatic mitral stenosis and atrial fibrillation develops sudden left hemiplegia. What is the most likely mechanism?",
+   "o": [
+    "Infective endocarditis",
+    "Systemic embolus from left atrium",
+    "Ruptured chordae",
+    "Aortic dissection",
+    "Hypertensive bleed"
+   ],
+   "a": 1,
+   "e": "Atrial fibrillation with mitral stenosis promotes left atrial stasis and thrombus, which can embolise to the brain. Infective endocarditis causes fever and emboli but is not the most likely here. Ruptured chordae causes acute pulmonary oedema. Aortic dissection and hypertensive bleed are unrelated."
+  },
+  {
+   "q": "Which valve is most commonly affected in rheumatic heart disease?",
+   "o": [
+    "Mitral",
+    "Aortic",
+    "Tricuspid",
+    "Pulmonary",
+    "Multiple equally"
+   ],
+   "a": 0,
+   "e": "The mitral valve is the most commonly affected valve in rheumatic heart disease. Aortic involvement occurs less often. Tricuspid and pulmonary valves are rarely affected alone."
+  },
+  {
+   "q": "A pregnant woman with rheumatic mitral stenosis has mild symptoms. Which management is preferred?",
+   "o": [
+    "Surgical valve replacement now",
+    "Anticoagulation with warfarin",
+    "Close monitoring and treatment of symptoms",
+    "Diuretics only",
+    "Termination of pregnancy"
+   ],
+   "a": 2,
+   "e": "Asymptomatic or mildly symptomatic pregnant women are managed with close monitoring and symptom treatment. Intervention is reserved for severe symptoms. Warfarin is teratogenic. Diuretics alone are not definitive. Pregnancy termination is not indicated solely for mild disease."
+  },
+  {
+   "q": "A patient with known rheumatic heart disease is having a dental extraction. What is the key preventive measure?",
+   "o": [
+    "No prophylaxis needed",
+    "Antibiotic prophylaxis",
+    "Anticoagulation",
+    "Valve surgery before extraction",
+    "Antifungal prophylaxis"
+   ],
+   "a": 1,
+   "e": "Antibiotic prophylaxis before dental extraction reduces infective endocarditis risk in high-risk valve disease. No prophylaxis leaves the patient unprotected. Anticoagulation does not prevent endocarditis. Surgery before extraction is unnecessary. Antifungals are not used."
+  },
+  {
+   "q": "A child with acute rheumatic fever has carditis. What is the recommended duration of secondary prophylaxis after the last episode?",
+   "o": [
+    "Five years",
+    "Ten years or until age 21, whichever is longer",
+    "Lifelong",
+    "One year",
+    "Until arthritis resolves"
+   ],
+   "a": 1,
+   "e": "Secondary prophylaxis with regular penicillin is given for ten years or until age 21, whichever is longer, after rheumatic fever with carditis. Shorter courses risk recurrence. Lifelong prophylaxis is reserved for established rheumatic heart disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the primary trigger for rheumatic heart disease in children?",
+   "marks": 5,
+   "answer": "Group A Streptococcal pharyngitis initiates an autoimmune response via molecular mimicry, leading to cardiac inflammation."
+  },
+  {
+   "q": "Name the classic histological finding in rheumatic carditis.",
+   "marks": 5,
+   "answer": "Aschoff bodies containing Anitschkow (caterpillar) cells are pathognomonic for rheumatic carditis."
+  },
+  {
+   "q": "Which valve is most commonly affected in rheumatic heart disease?",
+   "marks": 5,
+   "answer": "The mitral valve is most frequently involved, followed by the aortic valve."
+  },
+  {
+   "q": "List two major Jones criteria for diagnosing rheumatic fever.",
+   "marks": 5,
+   "answer": "Carditis and polyarthritis are two major Jones criteria used in diagnosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathogenesis, clinical features, investigations, management and complications of rheumatic heart disease in low‑resource settings.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Rheumatic heart disease follows Group A Streptococcal pharyngitis. An autoimmune cross‑reaction via molecular mimicry (type II/III hypersensitivity) produces anti‑streptolysin O antibodies that target cardiac myosin, leading to inflammation of the endocardium, myocardium and valves. Granulomatous Aschoff bodies with Anitschkow cells develop, causing fibrosis and valve distortion. **Clinical features (5 marks)** The disease presents in older children and young adults with chronic mitral regurgitation, aortic regurgitation or combined lesions. Symptoms include exertional dyspnoea, orthopnoea, palpitations, and signs of left‑sided heart failure. Auscultation reveals a mid‑systolic murmur (mitral regurgitation) or a diastolic murmur (aortic regurgitation). Peripheral signs such as peripheral oedema or pulmonary crackles may be present. **Investigations (5 marks)** Echocardiography is the cornerstone, showing leaflet thickening, chordal rupture, and regurgitant jets. ECG may show atrial enlargement or arrhythmias. Blood tests include a positive ASO titre and elevated acute‑phase reactants. In low‑resource settings, a focused clinical exam combined with a portable echo is often sufficient. **Management (5 marks)** Primary prevention involves prompt antibiotic treatment of streptococcal pharyngitis and secondary prophylaxis with intramuscular benzathine penicillin G every 3–4 weeks for 10–20 years, depending on risk. Symptomatic treatment of heart failure uses diuretics, ACE inhibitors, and digoxin as tolerated. Surgical intervention (valve repair or replacement) is reserved for severe regurgitation or refractory heart failure, but access is limited in many East African centres. **Complications (5 marks)** Chronic rheumatic heart disease predisposes to infective endocarditis, atrial fibrillation, pulmonary hypertension, and sudden cardiac death. Recurrent rheumatic fever can accelerate valve damage. Early recognition and adherence to secondary prophylaxis are essential to prevent these outcomes."
+  }
  ],
  "related": [
   "Acute rheumatic fever",
-  "Mitral valve prolapse",
   "Infective endocarditis",
-  "Congenital heart disease",
-  "Secondary prophylaxis"
+  "Mitral stenosis",
+  "Aortic regurgitation",
+  "Secondary prophylaxis with penicillin",
+  "Pulmonary hypertension",
+  "Atrial fibrillation and anticoagulation",
+  "Valvotomy and valve replacement surgery"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

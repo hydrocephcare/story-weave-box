@@ -1,565 +1,434 @@
 {
  "medical": true,
+ "clinicalScope": "Core physiological principles of homeostasis—sensors, effectors, and feedback loops maintaining internal stability—in all patients, with emphasis on East African clinical contexts.",
+ "title": "Homeostasis: Principles and Regulation",
  "subject": "Physiology",
- "summary": "Homeostasis is the body’s ability to keep internal conditions stable despite external changes. It relies on sensors, effectors, and feedback loops to maintain variables like temperature, pH, and electrolytes.",
+ "summary": "The body constantly adjusts its internal environment—temperature, pH, glucose, electrolytes—to keep conditions stable enough for cells to function. Homeostasis is the dynamic steady state achieved through sensors detecting deviations, integrating centres comparing to set points, and effectors restoring balance via negative or positive feedback loops.",
  "aka": [
-  "Internal equilibrium",
-  "Physiologic balance"
+  "Dynamic equilibrium",
+  "Steady state regulation",
+  "Internal environment constancy"
+ ],
+ "glance": [
+  {
+   "a": "Core concept",
+   "b": "Dynamic steady state maintained by sensors, integrators, and effectors via feedback loops."
+  },
+  {
+   "a": "Dominant loop",
+   "b": "Negative feedback reverses any deviation; positive feedback amplifies change until an endpoint."
+  },
+  {
+   "a": "Key variables",
+   "b": "Temperature, pH, glucose, osmolality, electrolytes, blood pressure, and blood volume."
+  },
+  {
+   "a": "Clinical link",
+   "b": "Failure of homeostasis underlies shock, dehydration, electrolyte emergencies, and multi-organ dysfunction."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Homeostasis ensures that vital parameters stay within narrow limits, allowing cells to function and the organism to survive. It is a dynamic, continuous process.",
+   "h": "Overview and homeostasis",
+   "p": "Homeostasis is the body's ability to maintain a relatively constant internal environment despite external and internal changes. It is not a fixed state but a dynamic equilibrium continuously adjusted by coordinated organ systems.",
    "b": [
-    "Maintains life‑supporting conditions",
-    "Requires constant monitoring and adjustment"
+    "Claude Bernard described the 'milieu interieur'—the stable internal environment—and established that free-living organisms must regulate it independently of external conditions.",
+    "Walter Cannon coined the term 'homeostasis' and emphasised that it is maintained by coordinated neural, endocrine, and paracrine mechanisms acting together.",
+    "Key regulated variables include core temperature, arterial pH, plasma glucose, serum osmolality, electrolyte concentrations, and arterial blood pressure.",
+    "Homeostasis requires three components: a sensor (receptor) detecting the change, an integrator (usually in the CNS) comparing to a set point, and an effector producing the corrective response.",
+    "Negative feedback is the dominant mechanism—it reverses any deviation from the set point, restoring balance and preventing extremes.",
+    "Positive feedback amplifies the initial stimulus and is rarer; it drives processes to completion, such as oxytocin release during labour or the sodium channel opening during an action potential."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Sensors detect deviations, transmit signals to control centers, which activate effectors to correct the change. Negative feedback dominates, but positive feedback occurs in specific events.",
+   "h": "Normal physiology step by step",
+   "p": "Homeostatic control follows a predictable sequence: stimulus, detection, integration, effector activation, and return to baseline. Understanding this sequence allows systematic clinical reasoning when any variable is disturbed.",
    "b": [
-    "Sensors: receptors, chemoreceptors, baroreceptors",
-    "Control centers: CNS, endocrine glands",
-    "Effectors: muscles, glands, organs"
+    "A stimulus changes the internal or external environment—for example, dehydration raises plasma osmolality and reduces blood volume after diarrhoea in a child.",
+    "Sensors (osmoreceptors in the hypothalamus, baroreceptors in carotid sinus, chemoreceptors in aortic and carotid bodies) detect the change and send afferent signals to the CNS.",
+    "The integrator—primarily the hypothalamus, medulla, or endocrine glands—compares the sensed value against the physiological set point and determines the appropriate response.",
+    "Efferent signals activate effectors: hypothalamic osmoreceptors trigger ADH release from the posterior pituitary, causing renal water reabsorption and thirst.",
+    "The effector response restores the variable toward the set point—for example, ADH increases collecting-duct water permeability, lowering plasma osmolality back toward 285 mOsm/kg.",
+    "Anticipatory (feedforward) control prepares the body before a deviation occurs, such as increased salivation and gastric acid secretion at the sight of food."
+   ]
+  },
+  {
+   "h": "Cellular and molecular mechanisms",
+   "p": "Homeostasis ultimately depends on cellular processes: membrane transport, enzyme activity, receptor signalling, and gene expression maintain the internal environment at the most fundamental level.",
+   "b": [
+    "The sodium-potassium ATPase pump maintains the steep sodium and potassium gradients across cell membranes, essential for resting membrane potential and cell volume regulation.",
+    "Aquaporin water channels in the renal collecting duct, inserted under ADH (vasopressin) control via aquaporin-2, allow rapid osmotic water reabsorption.",
+    "Buffer systems—bicarbonate, phosphate, and protein buffers—act within seconds to minimise pH changes; the bicarbonate system is extracellular and regenerable via the lungs.",
+    "Glucose homeostasis relies on insulin promoting GLUT4 transporter insertion in muscle and fat cells, while glucagon activates hepatic glycogenolysis and gluconeogenesis.",
+    "Heat-stress proteins and unfolded-protein responses protect cells when homeostatic stress (hypoxia, hyperthermia) denatures proteins or disrupts organelle function.",
+    "Cell-surface and intracellular receptors (e.g., mineralocorticoid receptors) sense hormone levels and alter gene transcription to produce slow, sustained homeostatic adjustments."
+   ]
+  },
+  {
+   "h": "Regulation and feedback",
+   "p": "Feedback loops are the logical architecture of homeostatic control. Negative feedback predominates in physiology, while positive feedback serves specific, self-limiting functions.",
+   "b": [
+    "In negative feedback, the response counteracts the original stimulus: rising blood glucose triggers insulin secretion, which lowers glucose, reducing the stimulus for further insulin release.",
+    "The hypothalamic-pituitary-adrenal axis illustrates hierarchical negative feedback—cortisol inhibits CRH and ACTH release, preventing excessive glucocorticoid exposure.",
+    "Positive feedback examples include the Ferguson reflex in labour (cervical stretch → oxytocin → stronger contractions → more stretch) and the sodium-channel positive feedback loop of the action potential upstroke.",
+    "Gain of a control system determines how closely the variable is held to the set point; high-gain systems (e.g., arterial pH) correct small deviations efficiently.",
+    "Feedforward (anticipatory) regulation, such as cephalic-phase insulin release, reduces the error signal before it occurs, improving homeostatic precision.",
+    "Set-point shifts occur in fever—pyrogens raise the hypothalamic temperature set point via prostaglandin E2, so the body actively generates heat until the pyrogen is cleared."
    ],
    "t": [
     {
-     "a": "Blood gas analysis",
-     "b": "Assesses CO2, O2, pH to evaluate respiratory and metabolic balance; abnormal values indicate acid–base disorders."
+     "a": "Negative vs positive feedback",
+     "b": "Negative feedback reverses deviation (most homeostatic control); positive feedback amplifies deviation until a defined endpoint terminates the loop."
     },
     {
-     "a": "Serum electrolytes",
-     "b": "Detects shifts in Na+, K+, Ca2+, Mg2+, phosphate; informs on renal, endocrine, or dietary causes."
+     "a": "Short-loop vs long-loop feedback",
+     "b": "Short-loop: effector hormone feeds back to the pituitary. Long-loop: end-product hormone feeds back to both pituitary and hypothalamus (e.g., cortisol inhibiting CRH and ACTH)."
+    },
+    {
+     "a": "Intrinsic vs extrinsic regulation",
+     "b": "Intrinsic: local tissue autoregulation (e.g., renal autoregulation of GFR). Extrinsic: neural or hormonal control affecting multiple organs (e.g., sympathetic baroreflex)."
+    }
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "Homeostasis is the body's ability to keep its internal environment stable despite external changes. It depends on sensors detecting deviations, integrators comparing to set-points, and effectors restoring balance through negative feedback loops.",
+   "b": [
+    "Hypothalamus acts as the main integrator for temperature, osmolality, glucose, and circadian rhythms via autonomic and endocrine output pathways.",
+    "The kidneys regulate fluid volume, electrolyte composition, and acid-base balance by adjusting tubular reabsorption and secretion in response to hormonal signals.",
+    "Insulin and glucagon from the pancreas provide opposing hormonal control of blood glucose, illustrating classic negative feedback with antagonistic effectors.",
+    "The renin-angiotensin-aldosterone system integrates blood pressure, volume status, and sodium balance through kidney-lung-endocrine interactions to restore perfusion.",
+    "Antidiuretic hormone released from the posterior pituitary responds to osmoreceptor input to adjust water reabsorption in the collecting duct.",
+    "Parathyroid hormone, calcitonin, and vitamin D coordinate calcium homeostasis across bone, kidney, and intestine through receptor-mediated feedback loops."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Homeostatic mechanisms can be overwhelmed or impaired by physiological stress, disease states, and environmental conditions common in low-resource settings.",
+   "b": [
+    "Age extremes: neonates have immature renal concentrating ability; elderly patients have reduced baroreceptor sensitivity and diminished thirst perception.",
+    "Dehydration and diarrhoeal illness in endemic areas directly challenge fluid and electrolyte homeostasis, especially in children.",
+    "Malnutrition depletes glycogen stores and impairs gluconeogenic substrate availability, reducing the body's capacity to maintain glucose homeostasis.",
+    "Sepsis triggers widespread inflammatory mediator release that disrupts vasomotor tone, capillary permeability, and cellular metabolism simultaneously.",
+    "High ambient temperature and physical labour increase thermoregulatory demand, risking heat exhaustion when hydration or cooling is limited.",
+    "Chronic altitude exposure alters renal bicarbonate handling and ventilatory drive as the body adjusts to lower oxygen tension."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "When homeostatic mechanisms fail, positive feedback loops replace negative feedback, and compensatory reserves are exhausted, leading to progressive organ dysfunction.",
+   "b": [
+    "Failure of negative feedback: in diabetic ketoacidosis, absent insulin prevents glucose uptake, creating positive feedback through osmotic diuresis and dehydration.",
+    "Hypothalamic dysfunction impairs thermoregulation, producing either hyperthermia in sepsis or hypothermia in prolonged exposure when shivering fails.",
+    "Renal failure eliminates the organ's ability to excrete potassium, retain bicarbonate, and activate vitamin D, disrupting multiple homeostatic variables simultaneously.",
+    "Decompensated shock represents global homeostatic collapse: tissue hypoperfusion forces anaerobic metabolism, producing lactic acidosis and further vasodilation.",
+    "Cytokine storm in severe malaria or sepsis overwhelms endothelial integrity, causing distributive shock and multi-organ homeostatic failure.",
+    "Positive feedback in DIC: tissue factor release triggers coagulation, consuming clotting factors and worsening bleeding, which releases more tissue factor."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Loss of homeostasis produces predictable clinical signs reflecting the specific variable that has deviated beyond compensatory capacity.",
+   "b": [
+    "Hyperglycaemia causes polyuria, polydipsia, and dehydration; severe cases progress to Kussmaul respiration as the body attempts respiratory compensation.",
+    "Hypokalaemia presents with muscle weakness, diminished reflexes, and potentially fatal cardiac arrhythmias visible as flattened T waves on ECG.",
+    "Metabolic acidosis manifests as deep rapid breathing (Kussmaul pattern), lethargy, and reduced cardiac responsiveness to catecholamines.",
+    "Hyponatraemia below 125 mmol/L causes cerebral oedema presenting as headache, confusion, seizures, and potentially coma.",
+    "Hypocalcaemia produces neuromuscular irritability: Trousseau's sign (carpal spasm with cuff inflation) and Chvostek's sign (facial twitch on tapping facial nerve).",
+    "Thermoregulatory failure: core temperature below 35 degrees Celsius causes shivering cessation, bradycardia, and decreasing consciousness level progressively."
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Homeostasis keeps internal conditions such as temperature, pH, glucose and electrolytes stable despite outside changes. Sensors detect deviations, control centres compare them with set points, and effectors correct them using negative feedback loops.",
+   "b": [
+    "Measure core temperature to detect fever or hypothermia and guide warming or cooling.",
+    "Check blood glucose to identify hypoglycaemia or hyperglycaemia and direct treatment.",
+    "Test serum sodium and potassium to find electrolyte imbalance affecting nerves and muscles.",
+    "Assess arterial pH and bicarbonate to diagnose acidaemia or alkalaemia and its cause.",
+    "Monitor urine output to judge kidney fluid balance and perfusion status."
+   ],
+   "t": [
+    {
+     "a": "Core temperature",
+     "b": "Answers whether temperature is normal. High means fever or hyperthermia; low means hypothermia."
     },
     {
      "a": "Blood glucose",
-     "b": "Monitors glucose levels; hypoglycaemia or hyperglycaemia signals endocrine dysfunction."
-    }
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Multiple systems collaborate: nervous, endocrine, renal, respiratory, and local tissue mechanisms. Hormones like insulin, glucagon, aldosterone, and PTH fine‑tune long‑term set points.",
-   "b": [
-    "Neural reflexes for rapid changes",
-    "Hormonal cascades for sustained adjustments"
-   ],
-   "t": [
+     "b": "Answers whether glucose is within normal range. Low means hypoglycaemia; high means hyperglycaemia."
+    },
     {
-     "a": "Serum calcium",
-     "b": "Low calcium triggers PTH release; high calcium suppresses PTH. PTH increases bone resorption, renal reabsorption, and vitamin D activation."
+     "a": "Serum sodium",
+     "b": "Answers whether sodium is normal. Low means hyponatraemia; high means hypernatraemia."
     },
     {
      "a": "Serum potassium",
-     "b": "High potassium stimulates aldosterone; low potassium reduces aldosterone. Aldosterone promotes renal potassium excretion and sodium retention."
-    }
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Disruption of any component can lead to dysregulation. Common causes include infections, toxins, genetic defects, and resource limitations.",
-   "b": [
-    "Infections: sepsis, malaria, TB",
-    "Toxins: snake venom, herbal remedies",
-    "Genetic: cystic fibrosis, G6PD deficiency"
-   ],
-   "t": [
-    {
-     "a": "CRP",
-     "b": "Elevated in infection; indicates systemic inflammation that can alter fluid balance."
-    },
-    {
-     "a": "Serum lactate",
-     "b": "High lactate suggests tissue hypoxia or impaired perfusion, common in sepsis."
-    }
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "Recognizing patterns of dysregulation guides diagnosis and management. Low resources demand reliance on clinical signs and basic labs.",
-   "b": [
-    "Temperature, pulse, blood pressure as bedside indicators",
-    "Use of point‑of‑care glucose and urine dipstick"
-   ],
-   "t": [
-    {
-     "a": "Urine dipstick",
-     "b": "Detects proteinuria, ketones, glucose; informs on renal function and metabolic status."
-    },
-    {
-     "a": "Pulse oximetry",
-     "b": "Measures oxygen saturation; low values prompt oxygen therapy."
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember that homeostatic disturbances often present with compensatory signs. Ask about triggers, history of infections, and medication use.",
-   "b": [
-    "Ask about recent infections or travel",
-    "Check for signs of dehydration or fluid overload"
-   ],
-   "t": [
-    {
-     "a": "Serum bicarbonate",
-     "b": "Low in metabolic acidosis; high in metabolic alkalosis."
+     "b": "Answers whether potassium is normal. Low means hypokalaemia; high means hyperkalaemia."
     },
     {
      "a": "Arterial blood gas",
-     "b": "Differentiates respiratory vs metabolic causes of pH change."
+     "b": "Answers whether pH and bicarbonate are normal. Low pH means acidaemia; high pH means alkalaemia."
+    },
+    {
+     "a": "Urine output",
+     "b": "Answers whether kidney fluid balance is adequate. Low output suggests dehydration or kidney injury."
     }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Apply homeostasis principles when assessing acutely ill patients on ward rounds. Use findings to prioritise fluids, glucose correction, temperature control and electrolyte replacement.",
+   "b": [
+    "Give oral or intravenous fluids for dehydration while watching urine output and electrolytes.",
+    "Treat hypoglycaemia with fast-acting carbohydrate or intravenous glucose as appropriate.",
+    "Correct hyperkalaemia urgently when ECG changes or potassium is dangerously high.",
+    "Use antipyretics and cooling for hyperthermia; warm the patient for hypothermia.",
+    "Treat acidaemia by addressing the underlying cause such as shock or kidney failure."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Homeostasis is not a fixed value but a dynamic range maintained by continuous adjustment. Negative feedback reverses a change; positive feedback amplifies it and is usually abnormal.",
+   "b": [
+    "Normal body temperature varies slightly by person, site and time of day.",
+    "Thirst is a late sign of dehydration, especially in older adults.",
+    "Fever is a regulated rise in temperature, not simply overheating.",
+    "Positive feedback in childbirth is normal; in shock it worsens deterioration.",
+    "Homeostasis failure can occur even when individual tests look nearly normal."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Structure answers around sensor, control centre, effector and feedback loop. Name the variable, the normal range and what happens when control fails.",
+   "b": [
+    "Identify the controlled variable such as temperature, pH or glucose.",
+    "Describe the sensor, integrating centre and effector for that variable.",
+    "Explain how negative feedback returns the variable toward the set point.",
+    "Give one clinical example such as diabetes mellitus or hypothermia.",
+    "State the likely investigation and first clinical response for each scenario."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe hypoglycaemia (confusion, seizures), hyperkalaemia (arrhythmia), severe hyponatraemia (seizures), metabolic acidosis with lactate >4 mmol/L, uncontrolled sepsis with organ failure"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the difference between negative and positive feedback?",
-   "a": "Negative feedback restores a variable to its set point; positive feedback amplifies a change, used in limited situations like childbirth."
+   "q": "What is homeostasis?",
+   "a": "The body keeps internal conditions such as temperature, pH, glucose and electrolytes stable despite external changes."
   },
   {
-   "q": "Why is pH so tightly regulated?",
-   "a": "Enzymes and cellular processes are pH sensitive; small shifts can impair metabolism and organ function."
+   "q": "How does homeostasis work?",
+   "a": "Sensors detect changes, effectors respond, and feedback loops adjust variables to keep them within normal ranges."
   },
   {
-   "q": "Can homeostasis fail in a healthy person?",
-   "a": "Yes, acute insults like trauma or infection can overwhelm homeostatic mechanisms, leading to shock or organ failure."
+   "q": "Why does homeostasis matter in acutely ill patients?",
+   "a": "Failure of two or more organ systems means homeostasis cannot be maintained without intervention."
   }
  ],
  "exam": [
-  "Explain how the body compensates for a sudden drop in blood glucose.",
-  "Describe the hormonal cascade that restores calcium balance after hypocalcaemia.",
-  "Identify the clinical signs that suggest a patient is developing metabolic acidosis in a low‑resource setting."
+  "Define homeostasis — Sensors detect change, effectors respond, feedback loops keep temperature, pH and electrolytes stable.",
+  "Name variables controlled by homeostasis — Temperature, blood pH, blood glucose, sodium, potassium and calcium.",
+  "Explain negative feedback — A response reverses the original stimulus to return the variable to its set point.",
+  "Describe positive feedback — A response amplifies the original stimulus, useful in childbirth and blood clotting.",
+  "How does the kidney support glucose homeostasis — It performs gluconeogenesis, especially in prolonged fasting when liver capacity is exhausted.",
+  "How is calcium homeostasis regulated — Parathyroid hormone, vitamin D, calcitonin and renal tubular reabsorption in the proximal tubule, thick ascending limb and distal tubule.",
+  "What is multiple organ dysfunction syndrome — Progressive dysfunction of two or more organ systems in an acutely ill patient such that homeostasis cannot be maintained without intervention.",
+  "Why is homeostasis important for blood pressure — Stable perfusion pressure keeps vital organs supplied despite changes in posture or blood volume.",
+  "How does dehydration threaten homeostasis — It reduces circulating volume, disturbs electrolytes and impairs the body's ability to respond to infection.",
+  "What happens when homeostasis fails — Blood pressure, glucose and electrolytes become unstable, making the patient vulnerable to stressors."
+ ],
+ "mcqs": [
+  {
+   "q": "A 54-year-old woman with a large ovarian mass presents with confusion, polyuria and constipation. Serum calcium is 3.1 mmol/L. Which investigation best distinguishes primary hyperparathyroidism from malignancy-associated hypercalcaemia?",
+   "o": [
+    "Serum phosphate level",
+    "Serum intact parathyroid hormone (PTH) level",
+    "24-hour urinary calcium collection",
+    "Serum alkaline phosphatase level",
+    "Spot urinary sodium-to-creatinine ratio"
+   ],
+   "a": 1,
+   "e": "In primary hyperparathyroidism, PTH is inappropriately normal or elevated despite high calcium. In malignancy-associated hypercalcaemia, PTH is suppressed because PTHrP drives calcium release independently of the parathyroid glands. Serum phosphate tends to be low in hyperparathyroidism but is not as definitive as PTH. Alkaline phosphatase reflects bone turnover, not the aetiology. Urinary sodium-to-creatinine ratio does not differentiate these causes."
+  },
+  {
+   "q": "A 62-year-old man with a prolonged history of alcohol misuse presents with tremor, ataxia and diplopia. He has not eaten for several days. Which combination of metabolic derangements is most expected?",
+   "o": [
+    "Hypoglycaemia, hypomagnesaemia and thiamine deficiency",
+    "Hyperglycaemia, hypercalcaemia and folate deficiency",
+    "Metabolic alkalosis, hyperkalaemia and niacin deficiency",
+    "Respiratory acidosis, hypophosphataemia and pyridoxine excess",
+    "Lactic acidosis, hypernatraemia and biotin deficiency"
+   ],
+   "a": 0,
+   "e": "Chronic alcohol misuse depletes thiamine (Wernicke's risk), impairs magnesium homeostasis, and blunts gluconeogenesis leading to hypoglycaemia, especially when fasting. The tremor and ataxia fit Wernicke's or alcohol withdrawal. Hyperglycaemia and hypercalcaemia are not typical. Metabolic alkalosis with hyperkalaemia does not fit. Respiratory acidosis is unrelated."
+  },
+  {
+   "q": "A 48-year-old woman with chronic kidney disease stage 4 presents with bone pain and pathological fractures. Blood tests show low calcium, high phosphate and elevated parathyroid hormone. Which mechanism best explains the elevated PTH?",
+   "o": [
+    "Autonomous parathyroid adenoma secretion",
+    "Elevated serum calcium stimulating the calcium-sensing receptor",
+    "Loss of renal 1,25-dihydroxyvitamin D production causing reduced intestinal calcium absorption",
+    "Increased calcitonin secretion suppressing osteoclast activity",
+    "Excess fibroblast growth factor 23 directly stimulating PTH gene transcription"
+   ],
+   "a": 2,
+   "e": "In CKD, failing kidneys cannot convert 25-hydroxyvitamin D to its active form (1,25-dihydroxyvitamin D). Low active vitamin D reduces intestinal calcium absorption, causing hypocalcaemia that secondarily stimulates PTH (secondary hyperparathyroidism). An adenoma would cause primary hyperparathyroidism with high calcium. Elevated calcium would suppress PTH, not raise it. Calcitonin deficiency is not a mechanism here. FGF23 is elevated in CKD but does not directly stimulate PTH transcription."
+  },
+  {
+   "q": "A 30-year-old man with prolonged vomiting for gastric outlet obstruction has a pH of 7.55, bicarbonate of 42 mmol/L, potassium of 2.8 mmol/L and chloride of 88 mmol/L. Which additional finding is most expected on urinalysis?",
+   "o": [
+    "Chloride-rich alkaline urine",
+    "Chloride-poor acidic urine with high ammonium",
+    "Chloride-poor alkaline urine with paradoxical aciduria",
+    "Neutral urine with high sodium excretion",
+    "Acidic urine with high potassium excretion"
+   ],
+   "a": 2,
+   "e": "Vomiting causes loss of HCl, producing metabolic alkalosis. Volume depletion activates aldosterone, which promotes potassium and hydrogen ion excretion in exchange for sodium reabsorption. Despite systemic alkalosis, the kidney paradoxically excretes acidic urine (paradoxical aciduria) to conserve sodium and hydrogen ions. Chloride is low, so urine chloride is low (chloride-poor). Chloride-rich alkaline urine would suggest a different mechanism such as loop diuretic use in the remote phase."
+  },
+  {
+   "q": "A 22-year-old woman with a known eating disorder presents with heart rate of 38 bpm, temperature of 35.2°C, potassium of 2.7 mmol/L and bicarbonate of 34 mmol/L. Which mechanism explains the bicarbonate elevation?",
+   "o": [
+    "Renal retention of bicarbonate due to respiratory acidosis",
+    "Starvation ketosis generating excess fixed acid",
+    "Loss of gastric acid through self-induced vomiting",
+    "Excessive renal ammoniagenesis with chloride wasting",
+    "Hyperventilation-induced respiratory alkalosis with renal compensation"
+   ],
+   "a": 2,
+   "e": "Self-induced vomiting causes loss of gastric HCl, generating metabolic alkalosis (high bicarbonate). Volume depletion and secondary hyperaldosteronism worsen potassium wasting. The bradycardia and hypothermia reflect starvation-induced metabolic slowing. Respiratory acidosis would not cause compensatory bicarbonate retention this rapidly. Starvation ketosis causes metabolic acidosis, not alkalosis. Hyperventilation causes respiratory alkalosis with low bicarbonate, not high."
+  },
+  {
+   "q": "A 55-year-old man with sepsis develops oliguria, glucose of 22 mmol/L without prior diabetes, and rising lactate. Which single mechanism most directly explains the hyperglycaemia in this context?",
+   "o": [
+    "Decreased peripheral insulin receptor density only",
+    "Impaired hepatic gluconeogenesis reducing glucose output",
+    "Cytokine-driven hepatic insulin resistance with increased gluconeogenesis and glycogenolysis",
+    "Autoimmune destruction of pancreatic beta cells",
+    "Excess secretion of calcitonin stimulating hepatic glucose release"
+   ],
+   "a": 2,
+   "e": "In sepsis, inflammatory cytokines (TNF-alpha, IL-1, IL-6) induce hepatic insulin resistance, impair glucose uptake, and simultaneously stimulate gluconeogenesis and glycogenolysis via counter-regulatory hormones (cortisol, glucagon, catecholamines). Decreased receptor density alone is an oversimplification. Impaired gluconeogenesis would lower glucose, not raise it. Autoimmune beta-cell destruction is type 1 diabetes, not stress hyperglycaemia. Calcitonin lowers calcium and does not regulate glucose."
+  },
+  {
+   "q": "A 55-year-old man with prolonged vomiting from pyloric stenosis has pH 7.55, bicarbonate 42 mmol/L, potassium 2.8 mmol/L, and chloride 88 mmol/L. Which intervention directly corrects the underlying disturbance maintaining the alkalosis?",
+   "o": [
+    "IV potassium chloride",
+    "IV ammonium chloride",
+    "Acetazolamide infusion",
+    "IV hydrochloric acid",
+    "Oral calcium gluconate"
+   ],
+   "a": 0,
+   "e": "This is hypochloraemic, hypokalaemic metabolic alkalosis. Replacing potassium chloride corrects both the potassium deficit and the chloride deficit, allowing the kidney to excrete bicarbonate. Ammonium chloride and hydrochloric acid are reserved for severe refractory cases. Acetazolamide works but is second-line. Calcium gluconate is irrelevant here."
+  },
+  {
+   "q": "A 40-year-old woman with chronic kidney disease stage 4 has corrected calcium 1.85 mmol/L, phosphate 2.8 mmol/L, and PTH 180 pmol/L. She has perioral paraesthesiae and positive Chvostek sign. Which acute management is most appropriate?",
+   "o": [
+    "IV calcium gluconate",
+    "Oral calcium carbonate",
+    "IV calcitriol",
+    "Oral cinacalcet",
+    "IV magnesium sulfate"
+   ],
+   "a": 0,
+   "e": "Symptomatic hypocalcaemia with neuromuscular irritability requires immediate IV calcium gluconate to stabilise the myocardium and nerves. Oral calcium carbonate is too slow for acute symptoms. Calcitriol addresses vitamin D deficiency long-term but not acutely. Cinacalcet lowers PTH and is used in hyperparathyroidism, not hypocalcaemia. Magnesium is only indicated if hypomagnesaemia coexists."
+  },
+  {
+   "q": "A 30-year-old man with sepsis from a perforated viscus develops oliguria, bilateral peripheral oedema, and rising creatinine. He is warm and well-perfused with BP 110/65 mmHg. Which mechanism best explains his failure to maintain fluid homeostasis?",
+   "o": [
+    "Systemic vasodilation reducing effective circulating volume",
+    "Direct nephrotoxicity of inflammatory mediators on tubular cells",
+    "Loss of plasma protein causing reduced oncotic pressure",
+    "Obstruction at the level of the renal tubules",
+    "Primary adrenal insufficiency causing sodium loss"
+   ],
+   "a": 0,
+   "e": "Early septic AKI is largely haemodynamic: vasodilation and capillary leak reduce effective circulating volume, activating the renin-angiotensin-aldosterone system and causing sodium and water retention with oliguria. Direct tubular injury occurs later. Hypoalbuminaemia contributes but is not the primary mechanism here. No obstruction or adrenal insufficiency is described."
+  },
+  {
+   "q": "A 62-year-old woman on digoxin and furosemide presents with nausea, confusion, and visual disturbance. ECG shows regularised rhythm at 50 bpm. Serum potassium is 6.2 mmol/L. Which intervention is most urgently indicated?",
+   "o": [
+    "IV calcium gluconate",
+    "IV normal saline with dextrose",
+    "Oral calcium carbonate",
+    "IV sodium bicarbonate",
+    "Digoxin-specific antibody fragments"
+   ],
+   "a": 4,
+   "e": "Life-threatening digoxin toxicity with hyperkalaemia and bradyarrhythmia requires digoxin-specific antibody fragments (Digibind). IV calcium is controversial in digoxin toxicity as it may precipitate ventricular arrhythmias. Saline and dextrose do not address the toxin. Bicarbonate shifts potassium but does not treat the underlying toxicity."
+  },
+  {
+   "q": "A 45-year-old man with Addison's disease presents with vomiting, BP 80/50 mmHg, sodium 125 mmol/L, and potassium 6.0 mmol/L. Which combination best restores homeostasis acutely?",
+   "o": [
+    "IV hydrocortisone plus IV normal saline with glucose",
+    "Oral fludrocortisone plus oral sodium chloride tablets",
+    "IV dexamethasone plus IV 0.45% saline",
+    "IV aldosterone plus IV potassium chloride",
+    "IV hydrocortisone plus IV 5% dextrose alone"
+   ],
+   "a": 0,
+   "e": "Acute adrenal crisis requires IV hydrocortisone for glucocorticoid replacement and IV normal saline with glucose to correct hypovolaemia, hyponatraemia, and hypoglycaemia. Oral fludrocortisone is too slow and inappropriate in shock. Dexamethasone lacks mineralocorticoid activity. 5% dextrose alone does not correct hypovolaemia or hyperkalaemia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define homeostasis and name its three essential components with one example of each.",
+   "marks": 5,
+   "answer": "Homeostasis is the body’s ability to keep internal conditions stable despite external changes. Components: sensor detects change, such as baroreceptors sensing blood pressure; control centre compares input with set point, such as the hypothalamus regulating temperature; effector produces response, such as sweat glands cooling the skin or kidneys adjusting water excretion."
+  },
+  {
+   "q": "Explain how negative feedback maintains blood glucose after a meal.",
+   "marks": 5,
+   "answer": "Rising blood glucose is sensed by pancreatic beta cells. Insulin is secreted and promotes glucose uptake by muscle and adipose tissue and storage as glycogen in liver and muscle. Blood glucose falls, reducing insulin secretion. This negative feedback loop returns glucose toward the normal range."
+  },
+  {
+   "q": "Describe the role of the kidney in glucose homeostasis during prolonged fasting.",
+   "marks": 5,
+   "answer": "During prolonged fasting the kidney performs gluconeogenesis, producing glucose from non-carbohydrate precursors. This supports blood glucose when hepatic glycogen stores are depleted and liver capacity is exhausted, helping maintain glucose supply to the brain and red blood cells."
+  },
+  {
+   "q": "Outline how parathyroid hormone, vitamin D and calcitonin participate in calcium homeostasis.",
+   "marks": 5,
+   "answer": "Parathyroid hormone raises blood calcium by increasing bone resorption, renal calcium reabsorption and activation of vitamin D. Active vitamin D increases intestinal calcium absorption. Calcitonin lowers blood calcium by inhibiting bone resorption. Renal tubular reabsorption occurs in the proximal tubule, thick ascending limb and distal tubule."
+  },
+  {
+   "q": "Define multiple organ dysfunction syndrome and explain why homeostasis fails.",
+   "marks": 5,
+   "answer": "Multiple organ dysfunction syndrome is progressive dysfunction of two or more organ systems in an acutely ill patient such that homeostasis cannot be maintained without intervention. Organ failure disrupts control of blood pressure, glucose, electrolytes and oxygen delivery, making the patient vulnerable to stressors such as infection and dehydration."
+  },
+  {
+   "q": "List four internal variables controlled by homeostasis and state one clinical consequence if each is disturbed.",
+   "marks": 5,
+   "answer": "Temperature: disturbance causes hypothermia or hyperthermia. pH: disturbance causes acidosis or alkalosis. Electrolytes: disturbance causes arrhythmia or muscle weakness. Blood glucose: disturbance causes hypoglycaemia or hyperglycaemia. Blood pressure: disturbance causes shock or hypertension."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss calcium homeostasis: its regulation, causes and clinical features of disturbance, investigations, management principles and complications.",
+   "marks": 20,
+   "answer": "**Regulation (5 marks)** Calcium homeostasis keeps extracellular calcium stable through parathyroid hormone, active vitamin D, calcitonin and renal tubular reabsorption. Parathyroid hormone increases bone resorption, renal calcium reabsorption and renal activation of vitamin D. Active vitamin D increases intestinal calcium absorption. Calcitonin inhibits bone resorption and lowers calcium. Reabsorption occurs in the proximal tubule, thick ascending limb and distal tubule. **Causes and features of disturbance (5 marks)** Hypercalcaemia may result from primary hyperparathyroidism or malignancy. Features include fatigue, nausea, constipation, polyuria, confusion and cardiac arrhythmia. Hypocalcaemia may result from vitamin D deficiency, hypoparathyroidism or renal failure. Features include perioral tingling, muscle cramps, carpopedal spasm, seizures and prolonged QT interval. **Investigations (5 measures)** Measure serum total calcium, albumin-adjusted calcium, phosphate, parathyroid hormone, vitamin D, creatinine and electrocardiogram. Urinary calcium excretion may help in selected cases. Interpret results using local laboratory reference ranges. **Management principles (5 marks)** Treat the underlying cause. For symptomatic hypercalcaemia, give intravenous fluids and consider drugs that lower calcium under specialist guidance. For symptomatic hypocalcaemia, give calcium replacement under monitoring, with vitamin D or magnesium replacement if deficient. Avoid unsupervised rapid correction. **Complications (5 marks)** Chronic hypercalcaemia causes renal stones, nephrocalcinosis, bone pain and fractures. Chronic hypocalcaemia causes cataracts, basal ganglia calcification, seizures and cardiac arrhythmia. Rapid correction can cause dangerous electrolyte shifts."
+  }
  ],
  "related": [
-  "Acid–base balance",
-  "Electrolyte disorders",
-  "Endocrine regulation",
-  "Renal physiology",
-  "Sepsis management"
+  "Temperature regulation",
+  "Acid-base balance",
+  "Glucose homeostasis",
+  "Sodium and water balance",
+  "Potassium balance",
+  "Calcium homeostasis",
+  "Multiple organ dysfunction syndrome",
+  "Shock"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam reveal the pattern of homeostatic disturbance and its compensations, even when laboratory support is limited.",
-    "b": [
-     "Onset and duration of symptoms (acute vs chronic).",
-     "Recent infections, malaria, TB, or sepsis (possible cytokine‑mediated dysregulation).",
-     "Medication or herbal use (e.g., diuretics, snake‑venom antivenom, glucocorticoids).",
-     "Dietary intake of calcium, magnesium, iron, vitamin D, and fluids.",
-     "Pregnancy, lactation, or recent childbirth (altered calcium‑phosphate balance).",
-     "History of renal, hepatic, or cardiac disease (affects fluid‑electrolyte handling).",
-     "Alcohol use, smoking, and exposure to heavy metals (magnesium loss).",
-     "Family history of genetic disorders (cystic fibrosis, G6PD deficiency)."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for pallor, jaundice, edema, or dehydration; indicates anemia, liver disease, or fluid overload but cannot quantify electrolyte status."
-     },
-     {
-      "a": "Vital signs (temperature, pulse, blood pressure, respiratory rate)",
-      "b": "Tachycardia or hypotension suggests volume depletion; fever may point to infection; respiratory rate hints at metabolic acidosis compensation."
-     },
-     {
-      "a": "Capillary refill and skin turgor",
-      "b": "Delayed refill or poor turgor supports hypovolemia; does not differentiate cause (renal vs GI loss)."
-     },
-     {
-      "a": "Peripheral edema grading",
-      "b": "Pitting edema indicates fluid overload; cannot distinguish cardiac from renal origin without further tests."
-     },
-     {
-      "a": "Abdominal examination (shifting dullness, fluid thrill)",
-      "b": "Detects ascites, a sign of hypoalbuminaemia or portal hypertension; cannot identify the underlying electrolyte disturbance."
-     },
-     {
-      "a": "Urine dipstick (glucose, ketones, pH, protein)",
-      "b": "Positive glucose/ketones point to uncontrolled diabetes; acidic urine supports metabolic acidosis; dipstick cannot quantify serum bicarbonate."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Prioritise point‑of‑care tests; when unavailable, use clinical surrogates and simple calculations.",
-    "b": [
-     "Serum electrolytes (Na, K, Cl, HCO3‑, Ca, Mg, PO4).",
-     "Serum creatinine and urea (renal function).",
-     "Serum 25‑OH vitamin D and 1,25‑dihydroxy vitamin D (vitamin D status).",
-     "Serum PTH (parathyroid response).",
-     "Serum ferritin, iron, TIBC (iron stores).",
-     "Arterial blood gas (ABG) with lactate.",
-     "Urine electrolytes and urine anion gap."
-    ],
-    "t": [
-     {
-      "a": "Serum calcium (total)",
-      "b": "Normal 2.1‑2.6 mmol/L; <2.1 mmol/L = hypocalcaemia (look for tetany); >2.6 mmol/L = hypercalcaemia (consider malignancy). If unavailable, use ionised calcium or clinical signs."
-     },
-     {
-      "a": "Serum ionised calcium",
-      "b": "Normal 1.12‑1.30 mmol/L; more accurate for active calcium; low value confirms true hypocalcaemia despite albumin changes."
-     },
-     {
-      "a": "Serum phosphate",
-      "b": "Normal 0.8‑1.45 mmol/L; high in renal failure or hypoparathyroidism; low in hyperparathyroidism or vitamin D deficiency."
-     },
-     {
-      "a": "Serum 25‑OH vitamin D",
-      "b": "Deficient <50 nmol/L (<20 ng/mL); sufficient >50 nmol/L; guides supplementation."
-     },
-     {
-      "a": "Serum 1,25‑dihydroxy vitamin D",
-      "b": "Active form; low in chronic kidney disease; helps explain refractory hypocalcaemia."
-     },
-     {
-      "a": "Serum magnesium",
-      "b": "Normal 0.7‑1.0 mmol/L; <0.7 mmol/L impairs PTH release and calcium reabsorption, causing refractory hypocalcaemia."
-     },
-     {
-      "a": "Serum anion gap",
-      "b": "Calculated Na‑(Cl+HCO3‑); normal 8‑12 mEq/L; >12 mEq/L signals high‑gap acidosis (e.g., ketoacidosis, renal failure)."
-     },
-     {
-      "a": "Urine anion gap",
-      "b": "Na+K‑Cl in urine; positive suggests impaired NH4+ excretion (renal RTA); negative indicates gastrointestinal loss."
-     },
-     {
-      "a": "Ferritin, serum iron, TIBC",
-      "b": "Low ferritin confirms iron deficiency; high TIBC supports it; if ferritin normal but iron low, consider anemia of chronic disease."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical pattern with key investigations to classify the dominant homeostatic disturbance and its severity.",
-    "b": [
-     "Electrolyte disturbance confirmed when serum level falls outside the normal range defined above.",
-     "Acute severe hypocalcaemia: total Ca <2.0 mmol/L with tetany or seizures.",
-     "Chronic moderate hypocalcaemia: total Ca 2.0‑2.1 mmol/L, asymptomatic or mild paresthesiae.",
-     "Metabolic acidosis severity: pH <7.30 (moderate), <7.20 (severe); bicarbonate <18 mmol/L (moderate), <12 mmol/L (severe).",
-     "Renal osteodystrophy classification (CKD‑MBD): based on PTH, calcium, phosphate, and vitamin D levels per KDIGO 2023 guidelines.",
-     "Magnesium deficiency severity: serum Mg <0.5 mmol/L (severe), 0.5‑0.7 mmol/L (moderate)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic primary homeostatic disturbances; careful history, targeted tests, and awareness of confounders separate them.",
-    "t": [
-     {
-      "a": "Renal tubular acidosis vs diarrhoeal metabolic acidosis",
-      "b": "Both give normal anion gap; positive urine anion gap indicates renal cause; stool loss history and low urine NH4+ suggest diarrhoea."
-     },
-     {
-      "a": "Secondary hyperparathyroidism vs primary hyperparathyroidism",
-      "b": "Both have high PTH; secondary shows low/normal calcium and high phosphate (CKD); primary shows high calcium and low phosphate."
-     },
-     {
-      "a": "Hypomagnesemia‑induced hypocalcaemia vs primary hypoparathyroidism",
-      "b": "Low magnesium with low/normal PTH suggests magnesium‑driven hypocalcaemia; low calcium with low PTH and normal magnesium points to hypoparathyroidism."
-     },
-     {
-      "a": "Sepsis‑related vasoplegia vs adrenal insufficiency",
-      "b": "Both cause hypotension; cortisol measurement or ACTH stimulation test differentiates adrenal failure; sepsis shows high lactate and neutrophilia."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "Treat the underlying disturbance first, then correct the biochemical derangement, monitor response, and refer if failure to respond or complications arise.",
-    "b": [
-     "1. Confirm diagnosis with bedside history and basic labs (CBC, electrolytes, calcium, phosphate, PTH, 25‑OH vitamin D).",
-     "2. If hypocalcaemia: give oral calcium carbonate or calcium citrate; if severe or symptomatic, give IV calcium gluconate. Avoid calcium salts with phosphate binders that precipitate.",
-     "3. Address vitamin D deficiency with oral cholecalciferol; avoid high‑dose vitamin D in renal failure.",
-     "4. Treat secondary hyperparathyroidism: give active vitamin D (calcitriol) if kidney function permits; avoid if hyperphosphataemia.",
-     "5. Correct phosphate excess with dietary restriction or sevelamer; avoid calcium‑based binders in hypercalcaemic patients.",
-     "6. Monitor serum calcium, phosphate, PTH, and renal function weekly until stable.",
-     "7. Escalate to specialist if calcium remains <2.1 mmol/L after 48 h, or if symptomatic arrhythmia, seizures, or cardiac arrest."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognise adverse effects and interactions to prevent iatrogenic harm.",
-    "b": [
-     "1. Calcium gluconate: extravasation → tissue necrosis; use central line if possible.",
-     "2. Calcifediol: hypercalcaemia, hyperphosphataemia; monitor electrolytes.",
-     "3. Sevelamer: constipation, GI upset; advise adequate fluid intake.",
-     "4. Vitamin D analogues: interact with steroids and anticonvulsants, reducing efficacy; adjust doses."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Identify signs of worsening homeostasis and act promptly.",
-    "b": [
-     "1. Persistent hypocalcaemia with seizures or cardiac arrhythmia → urgent IV calcium and endocrine review.",
-     "2. Hyperphosphataemia with soft tissue calcification → start phosphate binders and consider dialysis.",
-     "4. Renal failure progression → nephrology referral and consider dialysis."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Adjust assessment and treatment in the presence of comorbidities and local constraints.",
-    "b": [
-     "1. HIV: ART can alter vitamin D metabolism; monitor 25‑OH vitamin D and adjust supplementation.",
-     "2. TB: chronic inflammation raises hepcidin, reducing iron absorption; treat TB first to improve iron status.",
-     "3. Malnutrition: low albumin reduces calcium binding; use ionised calcium measurement if available.",
-     "4. Pregnancy: increased calcium demand; use lower calcium doses and monitor fetal growth.",
-     "6. Herbal remedies: some contain calcium or phosphate; inquire about use and adjust therapy.",
-     "7. Alcohol: chronic use impairs vitamin D synthesis; increase supplementation.",
-     "8. Renal or liver failure: avoid nephrotoxic drugs and adjust vitamin D analogues."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor management to age, pregnancy, and resource settings.",
-    "b": [
-     "2. Pregnancy: prefer vitamin D3 over D2; monitor fetal bone health.",
-     "3. Elderly: higher risk of falls; use calcium with vitamin D and consider bisphosphonates for osteoporosis.",
-     "4. HIV patients: monitor for drug‑drug interactions with antiretrovirals.",
-     "5. Low‑resource settings: use bedside urine dipsticks for phosphate; rely on clinical signs when labs unavailable."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside, investigations, management and complications.",
-    "b": [
-     "1. A 28‑year‑old woman presents with tetany; what bedside sign confirms hypocalcaemia?",
-     "2. How would you interpret a serum calcium of 2.0 mmol/L with ionised calcium 1.05 mmol/L?",
-     "3. What is the first drug to give for symptomatic hypocalcaemia in a patient with renal impairment?",
-     "4. Which vitamin D analogue is contraindicated in hyperphosphataemic patients?",
-     "5. A patient with chronic kidney disease has calcium 2.2 mmol/L, phosphate 1.8 mmol/L, PTH 80 pg/mL. What is the most likely diagnosis?",
-     "6. How does sepsis alter iron studies and what is the clinical implication?",
-     "7. What bedside test cannot differentiate between hypercalcaemia and hypocalcaemia?",
-     "8. In a patient with HIV on zidovudine, why might you avoid calcium carbonate?",
-     "9. When should you refer a patient with hypocalcaemia to a specialist?",
-     "10. What is the significance of an anion gap >12 mEq/L in a patient with diarrhoea?"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Serum total calcium normal 2.1‑2.6 mmol/L (8.5‑10.5 mg/dL); ionized Ca 1.12‑1.30 mmol/L.",
-   "Serum phosphate normal 0.8‑1.45 mmol/L (2.5‑4.5 mg/dL).",
-   "Serum 25‑OH vitamin D sufficient ≥50 nmol/L (≥20 ng/mL); deficient <50 nmol/L.",
-   "Anion gap normal 8‑12 mEq/L; high gap >12 mEq/L suggests metabolic acidosis.",
-   "Serum ferritin <15 µg/L confirms iron deficiency; TIBC usually >400 µg/dL unless inflammation.",
-   "Renal threshold for bicarbonate reabsorption ~24 mmol/L; kidneys excrete NH4+ to compensate acidosis.",
-   "Magnesium normal 0.7‑1.0 mmol/L; <0.5 mmol/L impairs PTH secretion and target‑organ response."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What hormone regulates systemic iron homeostasis and how does it act?",
-    "a": "Hepcidin; it binds ferroportin on enterocytes and macrophages, causing its internalisation and reducing iron export.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Describe the direct molecular mechanism of 1,25‑dihydroxyvitamin D3 on intestinal calcium absorption.",
-    "a": "It binds the nuclear vitamin D receptor, forming a heterodimer with RXR, which binds vitamin D response elements to up‑regulate calbindin and TRPV6 transcription.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which active hormone must the kidneys hydroxylate for calcium‑phosphate balance, and what happens when they fail?",
-    "a": "Calcitriol (1,25‑OH2 vitamin D3); renal failure reduces its production, leading to hypocalcaemia, secondary hyperparathyroidism and renal osteodystrophy.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Why does severe hypomagnesemia cause refractory hypocalcaemia?",
-    "a": "Magnesium is required for PTH release and for PTH‑mediated target‑organ signalling; deficiency blunts both, so calcium cannot be corrected.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What structural feature characterises the mature form of insulin?",
-    "a": "Two peptide chains (A‑chain 21 aa, B‑chain 30 aa) linked by two disulfide bonds, with a third intra‑A‑chain bond.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the primary role of Th17 cells in intestinal homeostasis?",
-    "a": "They produce IL‑17 and IL‑22, promoting epithelial barrier integrity and antimicrobial peptide secretion.",
-    "past": true
-   },
-   {
-    "q": "Which systemic change is the major direct stimulus for parathyroid hormone release?",
-    "a": "A fall in ionised calcium sensed by calcium‑sensing receptors on parathyroid chief cells.",
-    "past": true
-   },
-   {
-    "q": "How do the kidneys maintain blood pH around 7.4?",
-    "a": "By reabsorbing filtered bicarbonate, generating new bicarbonate via glutamine metabolism, and excreting hydrogen ions as NH4+ and titratable acid.",
-    "past": true
-   },
-   {
-    "q": "At the bedside, how would you assess for hypovolaemia in a low‑resource setting?",
-    "a": "Check capillary refill <2 s, orthostatic pulse rise >20 bpm, flat neck veins, and skin turgor; these suggest reduced intravascular volume."
-   },
-   {
-    "q": "What bedside test distinguishes metabolic acidosis from respiratory acidosis?",
-    "a": "Measure arterial or capillary pH and PaCO2; a low pH with low PaCO2 indicates metabolic acidosis with respiratory compensation."
-   },
-   {
-    "q": "Why is a high anion‑gap metabolic acidosis concerning in a malaria patient?",
-    "a": "It suggests accumulation of lactate from tissue hypoxia; prompt fluid resuscitation and antimalarial therapy are required."
-   },
-   {
-    "q": "What history points should you ask when suspecting a disorder of calcium homeostasis?",
-    "a": "Recent neck surgery, thyroidectomy, symptoms of tetany, medication use (bisphosphonates, diuretics), renal disease, and vitamin D intake."
-   },
-   {
-    "q": "What is the first step in managing acute severe hypercalcaemia in a resource‑limited hospital?",
-    "a": "Aggressive isotonic saline hydration to promote renal calcium excretion, followed by monitoring urine output."
-   },
-   {
-    "q": "How does chronic kidney disease alter the interpretation of serum phosphate?",
-    "a": "Phosphate tends to rise early due to reduced excretion; values >1.45 mmol/L are abnormal and signal need for phosphate binders."
-   },
-   {
-    "q": "Why should you avoid giving calcium supplements alone in severe hypomagnesemia?",
-    "a": "Without correcting magnesium, PTH remains suppressed and calcium cannot be retained, leading to persistent hypocalcaemia."
-   },
-   {
-    "q": "What is the significance of a normal anion gap metabolic acidosis with diarrhoea?",
-    "a": "Loss of bicarbonate-rich intestinal fluid; kidneys compensate by increasing chloride reabsorption, keeping the gap normal."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "Which of the following is the most direct stimulus for PTH secretion?",
-    "o": [
-     "Low serum phosphate",
-     "High serum 1,25‑OH2 vitamin D",
-     "Low ionised calcium",
-     "High serum magnesium"
-    ],
-    "a": 2,
-    "e": "Calcium‑sensing receptors detect low ionised calcium and trigger PTH release.",
-    "past": true
-   },
-   {
-    "q": "A patient with chronic diarrhea presents with metabolic acidosis. Which lab pattern is expected?",
-    "o": [
-     "High anion gap, low Cl‑",
-     "Normal anion gap, low Cl‑",
-     "High anion gap, high Cl‑",
-     "Normal anion gap, high Cl‑"
-    ],
-    "a": 3,
-    "e": "Bicarbonate loss is replaced by chloride, giving a normal anion gap with hyperchloraemia."
-   },
-   {
-    "q": "Which test is unavailable in many low‑resource settings but is the gold standard for assessing renal acid‑base handling?",
-    "o": [
-     "Serum bicarbonate",
-     "Serum anion gap",
-     "Arterial blood gas",
-     "Urine ammonium excretion"
-    ],
-    "a": 3,
-    "e": "Urine NH4+ measurement directly reflects renal acid excretion."
-   },
-   {
-    "q": "In a patient with suspected iron deficiency, which combination of iron studies is most typical?",
-    "o": [
-     "Low ferritin, low TIBC, high serum iron",
-     "Low ferritin, high TIBC, low serum iron",
-     "High ferritin, low TIBC, high serum iron",
-     "Normal ferritin, normal TIBC, low serum iron"
-    ],
-    "a": 1,
-    "e": "Iron deficiency shows low ferritin, high TIBC, and low serum iron.",
-    "past": true
-   },
-   {
-    "q": "Which of the following best describes the effect of thiazide diuretics on calcium balance?",
-    "o": [
-     "Increase distal tubular calcium reabsorption",
-     "Decrease renal calcium reabsorption",
-     "Increase renal calcium excretion",
-     "No effect on calcium"
-    ],
-    "a": 0,
-    "e": "Thiazides enhance distal calcium reabsorption, reducing urinary calcium loss."
-   },
-   {
-    "q": "A 45‑year‑old man with severe hypomagnesemia has persistent hypocalcaemia despite calcium gluconate. Which mechanism explains this?",
-    "o": [
-     "Magnesium blocks intestinal calcium absorption",
-     "Magnesium deficiency impairs PTH secretion and target‑organ response",
-     "Magnesium is required for vitamin D activation",
-     "Magnesium excess causes calcium sequestration"
-    ],
-    "a": 1,
-    "e": "Low magnesium blunts PTH release and its action, preventing calcium correction.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 32‑year‑old male farmer presents with fatigue, weight loss, and occasional muscle cramps. Labs: Hb 10 g/dL, MCV 72 fL, serum ferritin 8 µg/L, TIBC 460 µg/dL, serum calcium 2.4 mmol/L, phosphate 1.0 mmol/L, PTH 12 pg/mL.",
-    "qs": [
-     {
-      "q": "What is the primary regulator responsible for the iron deficiency pattern?",
-      "a": "Hepcidin is suppressed, allowing increased iron absorption; low ferritin confirms deficiency."
-     },
-     {
-      "q": "Is the calcium‑phosphate profile normal, and what does it indicate?",
-      "a": "Calcium and phosphate are within normal limits; PTH is low‑normal, consistent with no primary calcium disorder."
-     },
-     {
-      "q": "What is the next bedside step in management?",
-      "a": "Obtain dietary history, assess for blood loss, start oral iron therapy, and monitor response with repeat ferritin in 4‑6 weeks."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing the normal total calcium range (2.1‑2.6 mmol/L) with an overly broad 2.1‑4.2 mmol/L range.",
-   "Using <30 nmol/L as the vitamin D deficiency cut‑off instead of the correct <50 nmol/L (<20 ng/mL).",
-   "Assuming high TIBC is always present in iron deficiency; inflammation can lower TIBC.",
-   "Interpreting a normal anion gap as always indicating diarrhoea; renal tubular acidosis can also give a normal gap.",
-   "Giving calcium alone in hypomagnesemia, which fails to correct hypocalcaemia.",
-   "Mistaking secondary hyperparathyroidism (high PTH) for primary when calcium is low and phosphate high.",
-   "Neglecting to consider renal failure when evaluating a high phosphate level.",
-   "Relying on serum bicarbonate alone without checking urine ammonium when assessing renal acid‑base compensation."
-  ],
-  "exam": [
-   "What hormone regulates systemic iron homeostasis and how does it act? — Hepcidin; it binds ferroportin on enterocytes and macrophages, causing its internalisation and reducing iron export.",
-   "Describe the direct molecular mechanism of 1,25‑dihydroxyvitamin D3 on intestinal calcium absorption. — It binds the nuclear vitamin D receptor, forming a heterodimer with RXR, which binds vitamin D response elements to up‑regulate calbindin and TRPV6 transcription.",
-   "Which active hormone must the kidneys hydroxylate for calcium‑phosphate balance, and what happens when they fail? — Calcitriol (1,25‑OH2 vitamin D3); renal failure reduces its production, leading to hypocalcaemia, secondary hyperparathyroidism and renal osteodystrophy.",
-   "Why does severe hypomagnesemia cause refractory hypocalcaemia? — Magnesium is required for PTH release and for PTH‑mediated target‑organ signalling; deficiency blunts both, so calcium cannot be corrected.",
-   "What structural feature characterises the mature form of insulin? — Two peptide chains (A‑chain 21 aa, B‑chain 30 aa) linked by two disulfide bonds, with a third intra‑A‑chain bond.",
-   "What is the primary role of Th17 cells in intestinal homeostasis? — They produce IL‑17 and IL‑22, promoting epithelial barrier integrity and antimicrobial peptide secretion.",
-   "Which systemic change is the major direct stimulus for parathyroid hormone release? — A fall in ionised calcium sensed by calcium‑sensing receptors on parathyroid chief cells.",
-   "How do the kidneys maintain blood pH around 7.4? — By reabsorbing filtered bicarbonate, generating new bicarbonate via glutamine metabolism, and excreting hydrogen ions as NH4+ and titratable acid.",
-   "At the bedside, how would you assess for hypovolaemia in a low‑resource setting? — Check capillary refill <2 s, orthostatic pulse rise >20 bpm, flat neck veins, and skin turgor; these suggest reduced intravascular volume.",
-   "What bedside test distinguishes metabolic acidosis from respiratory acidosis? — Measure arterial or capillary pH and PaCO2; a low pH with low PaCO2 indicates metabolic acidosis with respiratory compensation.",
-   "Why is a high anion‑gap metabolic acidosis concerning in a malaria patient? — It suggests accumulation of lactate from tissue hypoxia; prompt fluid resuscitation and antimalarial therapy are required.",
-   "What history points should you ask when suspecting a disorder of calcium homeostasis? — Recent neck surgery, thyroidectomy, symptoms of tetany, medication use (bisphosphonates, diuretics), renal disease, and vitamin D intake.",
-   "What is the first step in managing acute severe hypercalcaemia in a resource‑limited hospital? — Aggressive isotonic saline hydration to promote renal calcium excretion, followed by monitoring urine output.",
-   "How does chronic kidney disease alter the interpretation of serum phosphate? — Phosphate tends to rise early due to reduced excretion; values >1.45 mmol/L are abnormal and signal need for phosphate binders."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-11",
-  "checked": "2026-11-11",
-  "trimmed": 14
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

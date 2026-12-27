@@ -1,192 +1,507 @@
 {
  "medical": true,
- "title": "Conjunctivitis",
- "subject": "Medicine",
- "summary": "Conjunctivitis is inflammation of the conjunctiva, usually infectious or allergic. Rapid bedside assessment and simple tests guide treatment, especially in low‑resource settings where advanced labs may be unavailable.",
+ "clinicalScope": "Acute infectious conjunctivitis in all age groups, with emphasis on bacterial and viral forms common in East African paediatric and community settings.",
+ "title": "Acute Infectious Conjunctivitis",
+ "subject": "Microbiology & immunology",
+ "summary": "Conjunctivitis is inflammation of the transparent membrane covering the eye white and inner eyelids, causing redness and discharge. It is most often caused by bacteria or viruses and spreads easily through direct contact. In low-resource settings, rapid clinical assessment distinguishes the common causes and guides simple treatment.",
  "aka": [
-  "Eye inflammation",
-  "Pink eye"
+  "Pink eye",
+  "Ophthalmia neonatorum (when neonatal)"
+ ],
+ "glance": [
+  {
+   "a": "Commonest cause",
+   "b": "Bacterial in children; adenovirus in adults and epidemic settings"
+  },
+  {
+   "a": "Spread",
+   "b": "Direct contact with discharge or contaminated towels, hands, and surfaces"
+  },
+  {
+   "a": "Key sign",
+   "b": "Purulent discharge opening lids shut suggests bacterial; watery suggests viral"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Topical broad-spectrum antibiotic drops or ointment for bacterial conjunctivitis"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Conjunctivitis is inflammation of the conjunctival mucosa. Diagnosis is mainly clinical, supported by simple tests when available.",
+   "h": "Definition and classification",
+   "p": "Conjunctivitis is inflammation of the conjunctiva, the thin mucous membrane lining the eyelids and reflecting onto the globe. Acute infectious conjunctivitis is classified by causative organism into bacterial, viral, and chlamydial forms, each with distinct discharge character and epidemiology.",
    "b": [
-    "Redness, tearing, discharge, itching or pain",
-    "History of contact, travel, or recent illness"
+    "Bacterial conjunctivitis: purulent or mucopurulent discharge, lids stuck on waking, commonly caused by Haemophilus influenzae, Staphylococcus aureus, or Streptococcus pneumoniae.",
+    "Viral conjunctivitis: watery discharge, often starts in one eye then becomes bilateral, commonly caused by adenovirus serotypes.",
+    "Chlamydial conjunctivitis: includes neonatal ophthalmia neonatorum (days 5–14) and adult inclusion conjunctivitis caused by Chlamydia trachomatis serovars.",
+    "Hyperacute bacterial conjunctivitis: copious purulent discharge caused by Neisseria gonorrhoeae, an ophthalmic emergency requiring systemic treatment.",
+    "Allergic conjunctivitis is non-infectious but included in differentials; it is bilateral, intensely itchy, and lacks purulent discharge.",
+    "Haemorrhagic conjunctivitis: caused by enterovirus 70 or coxsackievirus A24, with subconjunctival haemorrhage and rapid spread in epidemics."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Acute infectious conjunctivitis is one of the most common reasons for eye presentations worldwide, with particularly high burden in hot, dusty, and overcrowded East African communities.",
+   "b": [
+    "Bacterial conjunctivitis is the commonest type in children under five in East Africa, linked to poor water supply and overcrowded living conditions.",
+    "Adenoviral outbreaks occur in schools, refugee camps, and dry-season dust storms across Kenya and the wider Sahel region.",
+    "Ophthalmia neonatorum remains a leading preventable cause of neonatal blindness in low-resource settings, especially where prophylaxis is not routinely given.",
+    "Trachoma caused by Chlamydia trachomatis serovars A–C is endemic in parts of Kenya and causes follicular conjunctivitis leading to eventual blindness.",
+    "Spread is by direct hand-to-eye contact, shared towels, and contaminated water; incidence rises sharply in dry, dusty seasons.",
+    "Healthcare workers and eye attendants are at occupational risk; adenovirus can survive on surfaces for extended periods."
    ],
    "t": [
     {
-     "a": "Fluorescein staining",
-     "b": "Detects corneal ulceration – a white spot on the cornea indicates ulcer"
+     "a": "Seasonal pattern",
+     "b": "Bacterial cases peak in dry dusty seasons; adenoviral outbreaks follow crowding and rainy-season contact spread."
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main pathogens are bacterial and viral, with Chlamydia trachomatis causing a distinct subacute form. Risk factors relate to hygiene, environment, and host susceptibility.",
+   "b": [
+    "Bacterial causes: Haemophilus influenzae (commonest in children), Staphylococcus aureus, Streptococcus pneumoniae, and Moraxella catarrhalis.",
+    "Viral causes: adenovirus (pharyngoconjunctival and epidemic keratoconjunctivitis), enterovirus 70, and coxsackievirus A24.",
+    "Chlamydial causes: serovars A–C cause trachoma; serovars D–K cause inclusion conjunctivitis and ophthalmia neonatorum.",
+    "Neonatal risk: maternal genital Chlamydia or gonorrhoea transmitted during passage through the birth canal.",
+    "Risk factors include poor hand hygiene, sharing of towels and facecloths, dusty environment, and delayed medical help-seeking.",
+    "Immunocompromised patients and malnourished children have more severe and prolonged bacterial and viral conjunctivitis."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Infectious organisms colonise conjunctival epithelium, trigger an inflammatory cascade, and produce the characteristic discharge and redness recognised clinically.",
+   "b": [
+    "Adherence: organisms attach to conjunctival epithelial cells via adhesins or pili, establishing local colonisation within hours.",
+    "Invasion and inflammation: bacterial invasion activates epithelial cells to release IL-1 and TNF-alpha, causing vasodilation and conjunctival hyperaemia (red eye).",
+    "Purulent discharge in bacterial disease: neutrophil influx and bacterial debris produce thick yellow-green discharge that dries and glues lids shut on waking.",
+    "Watery discharge in viral disease: adenovirus triggers a predominantly lymphocytic response, producing serous or watery tearing with follicular reaction on the tarsal plate.",
+    "Preauricular lymphadenopathy in viral and chlamydial conjunctivitis reflects drainage from conjunctival lymphatics to regional nodes, palpable anterior to the ear.",
+    "In trachoma, repeated Chlamydia infection causes follicular hypertrophy, conjunctival scarring, tarsal contraction, and eventual trichiasis with corneal damage and blindness."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Conjunctivitis is inflammation of the conjunctiva, the thin transparent mucous membrane lining the eyelids and covering the anterior sclera. The type of discharge and cellular infiltrate depend on the causative organism or allergen.",
+   "b": [
+    "Bacterial conjunctivitis: neutrophilic exudate produces mucopurulent or purulent discharge; lids may stick together on waking (gonococcal causes hyperacute profuse pus).",
+    "Viral conjunctivitis: lymphocytic infiltrate with serous or watery discharge; follicular reaction on tarsal conjunctiva reflects lymphoid aggregation.",
+    "Chronic conjunctivitis: goblet cell loss, squamous metaplasia, papillary hypertrophy; trachoma shows Herbert's pits and Arlt's lines from scarring.",
+    "Allergic conjunctivitis: eosinophil-rich infiltrate, mast cell degranulation, oedematous chemosis; giant papillae in vernal form.",
+    "Trachoma (Chlamydia trachomatis serovars A–C): limbal follicles (Trachoma follicles), superior tarsal scarring, entropion, trichiasis, corneal opacity and blindness.",
+    "Measles conjunctivitis: photophobia, oedema, and in severe cases keratitis with Bitot's spots from vitamin A deficiency and corneal xerosis."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation varies by aetiology; discharge character, onset speed, and associated features guide the diagnosis at the bedside without laboratory support.",
+   "b": [
+    "Bacterial: unilateral onset, mucopurulent or purulent discharge, conjunctival injection, lids stuck on waking; vision unaffected.",
+    "Viral: often starts in one eye then spreads to the other; watery discharge, gritty sensation, preauricular lymph node tenderness (adenoviral).",
+    "Gonococcal: hyperacute purulent discharge within 12–24 hours, marked chemosis, corneal risk; common in neonates (ophthalmia neonatorum).",
+    "Neonatal chlamydial conjunctivitis: presents 5–14 days after birth with watery then mucopurulent discharge, often with concurrent pneumonitis.",
+    "Allergic: bilateral intense itching, ropy stringy discharge, upper tarsal papillae; seasonal or perennial pattern; no preauricular node enlargement.",
+    "Trachoma: insidious onset in endemic areas; follicles on upper tarsal plate, progressing to scarring, trichiasis and corneal blindness."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and bedside examination reliably distinguish the common types of conjunctivitis and identify sight-threatening causes requiring referral.",
+   "b": [
+    "Ask about discharge type (purulent vs watery vs ropy), duration, one or both eyes, itching, contact history, and neonatal exposure.",
+    "Check visual acuity in each eye; reduced acuity suggests corneal involvement (keratitis) and demands urgent referral.",
+    "Examine lids, conjunctival injection pattern (limbal vs tarsal), follicles versus papillae, discharge character, and preauricular lymph nodes.",
+    "Evert upper lid to inspect tarsal plate for follicles (trachoma) or giant papillae (vernal conjunctivitis); use cotton bud technique.",
+    "In neonates, examine for ophthalmia neonatorum; note onset timing—chemical (first 24 hours), gonococcal (2–5 days), chlamydial (5–14 days).",
+    "Assess for measles features (fever, cough, coryza, Koplik spots) in endemic settings; conjunctivitis may be part of systemic infection."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Most conjunctivitis is diagnosed clinically; investigations are reserved for atypical, severe, or non-resolving cases and for public health surveillance.",
+   "b": [
+    "Conjunctival swab for Gram stain: identifies gram-negative intracellular diplococci (gonococcus) requiring systemic antibiotics and urgent referral.",
+    "Giemsa stain of discharge: intracytoplasmic inclusions suggest chlamydial infection; eosinophils suggest allergic aetiology.",
+    "Fluorescein staining with cobalt blue light: detects corneal epithelial defects (ulcer or abrasion) indicating sight-threatening keratitis.",
+    "Vitamin A assessment: Bitot's spots (foamy triangular plaques on temporal bulbar conjunctiva) indicate deficiency and measles-related risk.",
+    "Public health trachoma survey: graded by WHO FTF, FFI, and TRC criteria based on number of follicles per upper tarsal plate.",
+    "Conjunctival biopsy (rarely needed): shows goblet cell loss and squamous metaplasia in chronic scarring conjunctivitis such as trachoma."
+   ],
+   "t": [
+    {
+     "a": "Gram stain of purulent discharge",
+     "b": "Identifies gonococcus (gram-negative intracellular diplococci); positive result mandates systemic ceftriaxone and ophthalmology referral."
     },
     {
-     "a": "Gram stain of discharge",
-     "b": "Distinguishes bacterial (Gram‑positive cocci or Gram‑negative rods) from viral or allergic causes; a positive Gram stain suggests bacterial conjunctivitis"
+     "a": "Giemsa stain",
+     "b": "Detects intracytoplasmic inclusions in chlamydial conjunctivitis; eosinophils indicate allergic aetiology."
+    },
+    {
+     "a": "Fluorescein plus cobalt blue light",
+     "b": "Corneal epithelial defect glows green; any uptake means keratitis—urgent ophthalmology referral required."
+    },
+    {
+     "a": "WHO trachoma grading (FTF)",
+     "b": "Counts follicles ≥0.5 mm on upper tarsal plate; 5 or more per central strip indicates endemic trachoma (TF)."
+    },
+    {
+     "a": "WHO trachoma grading (TRIC)",
+     "b": "Assesses Trachoma Trichiasis (intertarsal follicular scarring); TRC+ means at least 6 lashes touching the eye."
+    },
+    {
+     "a": "Vitamin A status (clinical)",
+     "b": "Bitot's spots confirm deficiency; urgent high-dose vitamin A indicated, especially with measles conjunctivitis."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Conjunctivitis means inflammation of the conjunctiva, the transparent membrane lining the eyelid and covering the sclera. In East Africa the main forms are bacterial, viral and allergic; distinguishing them at the bedside guides safe treatment.",
+   "b": [
+    "Bacterial conjunctivitis produces thick purulent discharge that glues lids shut on waking; commonly caused by Staphylococcus aureus, Streptococcus pneumoniae, Haemophilus influenzae.",
+    "Viral conjunctivitis causes watery discharge, often starts in one eye then spreads, and may follow upper respiratory infection; adenovirus is the commonest cause.",
+    "Allergic conjunctivitis causes intense itching, bilateral stringy discharge, and upper-tarsal papillae; common in children exposed to dust and grass pollen.",
+    "Measles conjunctivitis is part of the three Cs (cough, coryza, conjunctivitis) with fever, Koplik spots, then descending maculopapular rash.",
+    "Neonatal ophthalmia neonatorum within 28 days of birth: chemical (silver nitrate prophylaxis), chlamydial (1-2 weeks), or gonococcal (2-5 days, hyperacute purulent).",
+    "Periorbital or orbital cellulitis must be excluded: proptosis, restricted or painful eye movements, and chemosis indicate post-septal spread requiring urgent referral."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the extent of ocular involvement and systemic signs.",
+   "p": "Most conjunctivitis is self-limiting, but certain features signal complications or alternative diagnoses requiring escalation. Severity guides whether home care, outpatient antibiotics, or hospital referral is appropriate.",
    "b": [
-    "Mild: unilateral, non‑painful, clear discharge",
-    "Moderate: bilateral, purulent discharge, mild pain",
-    "Severe: bilateral pain, corneal involvement, vision loss"
-   ],
-   "t": [
-    {
-     "a": "Visual acuity",
-     "b": "Assesses corneal involvement – loss of vision suggests keratitis"
-    }
+    "Simple conjunctivitis: red eye with discharge, no visual impairment, no corneal involvement, no significant pain—manage at home or outpatient.",
+    "Warning signs for referral: pain deep in the eye, photophobia, blurred vision, corneal opacity, proptosis, or restricted extraocular movements.",
+    "Epidemic keratoconjunctivitis (adenovirus 8, 19, 37) causes subepithelial corneal infiltrates and prolonged visual disturbance lasting weeks to months.",
+    "Gonococcal conjunctivitis is hyperacute with copious purulent discharge, rapid corneal perforation risk, and requires systemic plus local treatment urgently.",
+    "In neonates, any purulent eye discharge is sight-threatening until proven otherwise; gonococcal infection can perforate the cornea within 24-48 hours.",
+    "Immunocompromised patients (e.g., HIV with low CD4) may have severe, necrotising, or chronic conjunctivitis that progresses despite standard therapy."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Etiology is grouped by infectious, allergic, irritant, and systemic causes.",
+   "h": "Management, step by step",
+   "p": "Management depends on the likely cause identified by discharge character, onset, and associated features. In low-resource settings, clinical diagnosis without culture is the norm.",
    "b": [
-    "Bacterial (Staph aureus, Strep pneumoniae, Haemophilus influenzae)",
-    "Viral (adenovirus, HSV, VZV)",
-    "Allergic (atopy, pollen, dust)",
-    "Irritant (chemical, smoke, contact lenses)",
-    "Systemic (HIV, TB, syphilis, autoimmune)"
+    "Step 1: Assess visual acuity in each eye; any reduction mandates referral before assuming simple conjunctivitis.",
+    "Step 2: Classify discharge—purulent suggests bacterial, watery suggests viral, stringy and itchy suggests allergic.",
+    "Step 3: Bacterial conjunctivitis—prescribe broad-spectrum topical antibiotic (chloramphenicol 0.5% drops or tetracycline ointment) every 4-6 hours.",
+    "Step 4: Viral conjunctivitis—reassure, use cold compresses, artificial tears; antibiotics are not indicated unless secondary infection suspected.",
+    "Step 5: Allergic conjunctivitis—avoid trigger, use topical antihistamine/mast-cell stabiliser (olopatadine); avoid prolonged steroid use without ophthalmology review.",
+    "Step 6: Counsel on hygiene—hand washing, separate towels, avoid sharing; discharge usually resolves in 7-14 days for bacterial, 10-14 days for viral."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Topical antibiotics are first-line for bacterial conjunctivitis. Antihistamine/mast-cell stabilisers and lubricants are used for allergic and viral forms respectively.",
+   "b": [
+    "Chloramphenicol 0.5% eye drops: binds 50S ribosomal subunit, inhibits peptidyl transferase; poorly absorbed systemically topically; rare bone marrow suppression with prolonged use; avoid in porphyria; monitor for local stinging and sensitisation.",
+    "Tetracycline 1% ophthalmic ointment: binds 30S subunit, blocks aminoacyl-tRNA attachment; contraindicated in pregnancy and children under 8 years due to tooth and bone deposition; causes transient blurred vision.",
+    "Ciprofloxacin 0.3% drops: inhibits DNA gyrase and topoisomerase IV; broad gram-negative cover including Pseudomonas; avoid in known quinolone allergy; watch for tendon effects if prolonged use.",
+    "Olopatadine eye drops: dual antihistamine (H1 receptor antagonism) and mast-cell stabiliser (inhibits histamine release); onset within 15 minutes; main side effect is bitter taste and mild local irritation.",
+    "Artificial tears (carboxymethylcellulose or hypromellose): lubricate and dilute inflammatory mediators; no systemic absorption; safe in pregnancy; monitor for blurred vision immediately after instillation.",
+    "Gentamicin drops (when chloramphenicol unavailable): binds 30S subunit causing misreading of mRNA; aminoglycoside class—ototoxic and nephrotoxic if systemically absorbed, but risk is minimal topically; avoid in myasthenia gravis."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Most bacterial conjunctivitis resolves without sequelae, but certain complications demand urgent action. Corneal involvement is the main threat to vision in any cause of conjunctivitis.",
+   "b": [
+    "Corneal ulceration from severe bacterial or viral disease can cause permanent scarring and vision loss if untreated.",
+    "Hyperacute gonococcal conjunctivitis causes copious purulent discharge and can perforate the cornea within twenty-four to forty-eight hours.",
+    "Measles-related conjunctivitis increases risk of corneal xerosis, keratomalacia and permanent blindness, especially in vitamin-A-deficient children.",
+    "Adhesive (membranous) conjunctivitis from Stevens-Johnson syndrome or severe diphtheria causes symblepharon, where the eyelid adheres to the globe.",
+    "Reactive arthritis triad of urethritis, conjunctivitis and arthritis follows gastrointestinal or genitourinary infection and requires rheumatology referral.",
+    "Chronic conjunctivitis in HIV-positive patients may progress to sclerosing keratoconjunctivitis with cicatricial lid changes and severe dry eye."
    ],
    "t": [
     {
-     "a": "Rapid antigen test for adenovirus",
-     "b": "Positive indicates viral conjunctivitis; negative does not exclude other viral causes"
+     "a": "Fluorescein corneal staining",
+     "b": "Applies if corneal epithelial defect exists; green-staining under cobalt blue light indicates ulceration requiring urgent ophthalmology referral."
     },
     {
-     "a": "HIV rapid test",
-     "b": "Positive suggests HIV‑associated keratoconjunctivitis"
+     "a": "Anterior uveitis signs",
+     "b": "Ciliary flush, photophobia and irregular pupil suggest intraocular extension; needs slit-lamp assessment and urgent referral."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "History and examination reveal characteristic patterns.",
+   "h": "Special groups",
+   "p": "Certain populations are at higher risk of severe or atypical conjunctivitis and require modified management approaches.",
    "b": [
-    "Bacterial: purulent discharge, eyelid edema, pain, possible eyelash involvement",
-    "Viral: watery discharge, follicular conjunctivitis, preceding URI",
-    "Allergic: itching, bilateral, associated with seasonal allergens, pale conjunctiva"
+    "Newborns: ophthalmia neonatorum within the first week suggests Chlamydia trachomatis; within the first month suggests Neisseria gonorrhoeae, an emergency.",
+    "Pregnancy: tetracycline eye ointment is contraindicated; use erythromycin or azithromycin instead for any bacterial conjunctivitis.",
+    "Breastfeeding: topical chloramphenicol is generally safe; avoid prolonged use in premature infants due to grey syndrome risk.",
+    "HIV-positive patients: severe follicular or pseudomembranous conjunctivitis suggests advanced immunosuppression; consider Chlamydia and microsporidial causes.",
+    "Children: adenoviral epidemic keratoconjunctivitis is highly contagious; isolate affected children and avoid sharing towels or eye drops.",
+    "Older people: consider dry eye as a contributing factor; steroid use requires caution due to increased infection and cataract risk."
    ],
    "t": [
     {
-     "a": "Tear film osmolarity",
-     "b": "High osmolarity suggests dry eye or allergic conjunctivitis"
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "In low‑resource settings, investigations are limited but targeted.",
-   "b": [
-    "Gram stain",
-    "Rapid viral antigen test",
-    "HIV rapid test",
-    "Syphilis serology if risk factors"
-   ],
-   "t": [
-    {
-     "a": "Gram stain",
-     "b": "Identifies bacterial species; guides antibiotic choice"
+     "a": "Ophthalmia neonatorum timing",
+     "b": "Onset within two to five days suggests gonococcal; five to fourteen days suggests chlamydial; guides different antibiotic choice."
     },
     {
-     "a": "Rapid viral antigen",
-     "b": "Positive confirms adenoviral infection; negative does not rule out viral"
-    },
-    {
-     "a": "HIV rapid test",
-     "b": "Positive indicates need for systemic evaluation and possible HIV‑associated ocular disease"
+     "a": "HIV CD4 threshold",
+     "b": "Below 200 cells per microlitre, chlamydial inclusion conjunctivitis and microsporidial keratoconjunctivitis become significantly more likely."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain features warrant urgent referral.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Conjunctivitis is largely preventable through hygiene, vaccination and neonatal prophylaxis; most cases are self-limiting with appropriate treatment.",
    "b": [
-    "Vision loss",
-    "Corneal ulceration",
-    "Severe pain",
-    "Periorbital cellulitis",
-    "Signs of systemic infection (fever, malaise)"
+    "Primary prevention: hand hygiene, avoiding eye rubbing, and separating towels prevent spread of bacterial and viral conjunctivitis.",
+    "Neonatal prophylaxis: 1 percent tetracycline eye ointment applied within one hour of birth prevents gonococcal ophthalmia neonatorum.",
+    "Measles vaccination (MCV) prevents measles-associated conjunctivitis and its blinding corneal complications in endemic settings.",
+    "Vitamin A supplementation reduces severity and duration of measles-related ocular disease in children under five years.",
+    "Secondary prevention: educate patients to return if pain, visual loss or photophobia develops, indicating corneal or intraocular involvement.",
+    "Prognosis: most bacterial cases resolve in seven to fourteen days; adenoviral cases may last two to three weeks with contagion throughout."
    ],
    "t": [
     {
-     "a": "Corneal ulcer",
-     "b": "Requires urgent ophthalmology referral; can lead to perforation"
+     "a": "Contagion period – adenoviral",
+     "b": "Patient remains infectious from symptom onset until all conjunctival injection resolves; typically ten to fourteen days."
+    },
+    {
+     "a": "Contagion period – bacterial",
+     "b": "Generally non-contagious after twenty-four hours of appropriate topical antibiotic therapy started."
     }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide symptomatic relief, and monitor for complications.",
-   "b": [
-    "Monitoring: re‑evaluate if vision changes or discharge worsens"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Re‑assessment within 48–72 hours; educate on hygiene and avoidance of contact lenses.",
-   "b": [
-    "Vaccination against measles reduces viral conjunctivitis"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several conditions mimic conjunctivitis.",
-   "b": [
-    "Trachoma – follicular conjunctivitis with scarring"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some tests may give false negatives or positives.",
-   "b": [
-    "HIV rapid test requires confirmatory ELISA to avoid false positives"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Vision loss",
-  "Severe pain",
-  "Periorbital swelling",
-  "Signs of systemic infection"
+  "Severe eye pain",
+  "Marked photophobia",
+  "Reduced vision",
+  "Corneal opacity or haze",
+  "Purulent discharge with lid swelling",
+  "Chemical splash to the eye",
+  "Penetrating eye injury"
  ],
  "faq": [
   {
-   "q": "What is the first step in managing a child with purulent eye discharge?",
-   "a": "Apply a topical antibiotic drop (e.g., ciprofloxacin) and advise hand hygiene."
+   "q": "What is conjunctivitis?",
+   "a": "Inflammation of the conjunctiva, the thin membrane covering the white of the eye and inner eyelids."
   },
   {
-   "q": "When is a corneal scrape indicated?",
-   "a": "When there is corneal ulceration or loss of vision."
+   "q": "What are the common causes?",
+   "a": "Viral infection, bacterial infection, allergy, or irritation from smoke, dust, or chemicals."
   },
   {
-   "q": "Can allergic conjunctivitis be treated with steroids?",
-   "a": "Only if severe and after antihistamines; avoid in viral or bacterial cases."
+   "q": "How is it spread?",
+   "a": "By touching infected discharge then the eyes, or by sharing towels, pillows, or eye cosmetics."
   }
  ],
  "exam": [
-  "A 5‑year‑old presents with red, watery eyes and a preceding cough. What is the most likely cause? — Adenoviral conjunctivitis; look for follicular conjunctiva and consider measles if rash appears.",
-  "A patient with purulent discharge and eyelid edema is started on erythromycin ointment. What is the next step if symptoms persist after 48 hours? — Re‑evaluate for bacterial resistance; consider switching to fluoroquinolone drops.",
-  "A 30‑year‑old with HIV presents with eye pain and vision loss. What complication should you suspect? — HIV‑associated keratoconjunctivitis or opportunistic infection like CMV retinitis.",
-  "You suspect trachoma in a rural child. What clinical sign confirms it? — Follicular conjunctivitis with scarring and trichiasis.",
-  "A patient reports itching and bilateral redness after a pollen season. What first‑line therapy is appropriate? — Antihistamine eye drops and mast cell stabilisers.",
-  "A child has red eye and a fever of 38.5°C. Which test should you perform first? — Rapid viral antigen test for adenovirus; if negative, consider bacterial culture.",
-  "A patient with conjunctivitis refuses to use eye drops. What non‑pharmacologic advice can you give? — Warm compresses, frequent hand washing, and avoiding contact lenses."
+  "What distinguishes bacterial conjunctivitis from viral conjunctivitis? — Bacterial: purulent discharge, often bilateral, sticky lids on waking. Viral: watery discharge, often starts in one eye, may follow upper respiratory infection.",
+  "Why avoid topical corticosteroids in undiagnosed red eye? — They can worsen herpes simplex keratitis and increase risk of corneal perforation or glaucoma.",
+  "What is the key sign of allergic conjunctivitis? — Intense itching with watery discharge and seasonal or allergen exposure pattern.",
+  "What should be done for a newborn with purulent eye discharge? — Urgent referral; possible gonococcal or chlamydial ophthalmia neonatorum requiring immediate treatment and evaluation.",
+  "How is a chemical eye splash managed initially? — Immediate copious irrigation with clean water or saline, then urgent assessment.",
+  "What finding suggests keratitis rather than simple conjunctivitis? — Severe pain, marked photophobia, reduced vision, or a visible corneal opacity.",
+  "Why is hand hygiene emphasized in conjunctivitis? — Viral and bacterial conjunctivitis spread easily by contact with discharge and contaminated hands or fomites.",
+  "What is the typical course of uncomplicated viral conjunctivitis? — Self-limited over one to two weeks, supportive care with lubricants and cold compresses.",
+  "When should a contact lens wearer with red eye be referred urgently? — Risk of Pseudomonas keratitis; any pain, photophobia, or vision change warrants same-day assessment.",
+  "What is the main danger of untreated ophthalmia neonatorum? — Corneal ulceration, perforation, and permanent blindness.",
+  "How can allergic conjunctivitis be differentiated from infective conjunctivitis on history? — Prominent itching, bilateral symptoms, and clear association with allergen exposure rather than infectious contact.",
+  "What bedside test helps distinguish purulent from watery discharge? — Direct inspection of the eye and lids; purulent discharge is thick and yellow-green, watery discharge is clear and thin."
+ ],
+ "mcqs": [
+  {
+   "q": "A 4-year-old presents with fever, cough, coryza, and non-purulent conjunctivitis. On examination you note tiny bluish-white spots on the buccal mucosa opposite the lower molars. Which organism is the most likely cause?",
+   "o": [
+    "Adenovirus",
+    "Measles virus (rubeola)",
+    "Streptococcus pneumoniae",
+    "Haemophilus influenzae type b",
+    "Moraxella catarrhalis"
+   ],
+   "a": 1,
+   "e": "Koplik spots (bluish-white buccal spots) with the three Cs (cough, coryza, conjunctivitis) and fever are diagnostic of measles. Adenovirus causes pharyngoconjunctival fever but not Koplik spots. Bacterial causes do not produce this pathognomonic oral sign."
+  },
+  {
+   "q": "A 25-year-old man presents with right knee swelling, urethral discharge, and unilateral red eye with mucopurulent discharge. He reports an episode of diarrhoea two weeks ago. Synovial fluid is sterile. Which HLA type is most strongly associated with this condition?",
+   "o": [
+    "HLA-DR4",
+    "HLA-B27",
+    "HLA-A1",
+    "HLA-DQ2",
+    "HLA-DR5"
+   ],
+   "a": 1,
+   "e": "Reactive arthritis (Reiter's syndrome) presents with the classic triad of arthritis, urethritis, and conjunctivitis following GI or GU infection. It is strongly associated with HLA-B27. Synovial fluid is sterile, distinguishing it from septic arthritis. HLA-DR4 associates with rheumatoid arthritis; HLA-DQ2 with coeliac disease."
+  },
+  {
+   "q": "A 6-year-old girl presents with watery discharge from both eyes, preauricular lymph node tenderness, and fever of 39°C. She is non-tender on examination of the cornea. Which investigation is most useful for confirming the likely diagnosis in a district hospital?",
+   "o": [
+    "Conjunctival swab for bacterial culture",
+    "Rapid antigen detection test for adenovirus",
+    "Serum adenovirus IgM",
+    "Wet mount and Gram stain of discharge",
+    "Tzanck smear from conjunctiva"
+   ],
+   "a": 1,
+   "e": "Watery discharge, preauricular lymphadenopathy, and fever suggest epidemic keratoconjunctivitis from adenovirus. Rapid antigen detection (immunochromatographic) is practical in low-resource settings. Bacterial culture would be negative. Gram stain and wet mount are for bacterial or fungal causes. Tzanck smear is for herpes."
+  },
+  {
+   "q": "A 30-year-old woman on anti-tuberculosis therapy (rifampicin, isoniazid, pyrazinamide, ethambutol) develops orange-red discolouration of her tears and conjunctiva. Which drug is responsible?",
+   "o": [
+    "Isoniazid",
+    "Pyrazinamide",
+    "Ethambutol",
+    "Rifampicin",
+    "Streptomycin"
+   ],
+   "a": 3,
+   "e": "Rifampicin causes harmless orange-red discolouration of body fluids including tears, urine, and sweat. This is a well-known side effect and does not indicate toxicity. Isoniazid causes peripheral neuropathy and hepatotoxicity. Ethambutol causes optic neuritis. Pyrazinamide causes hyperuricaemia and hepatotoxicity."
+  },
+  {
+   "q": "A 5-year-old boy presents with bilateral red eyes, copious purulent discharge, eyelids stuck together on waking, and preauricular lymphadenopathy. His mother has similar symptoms. In a low-resource setting with no laboratory access, which feature most reliably distinguishes bacterial from viral conjunctivitis at the bedside?",
+   "o": [
+    "Unilateral versus bilateral involvement",
+    "Copious purulent discharge with eyelids glued shut",
+    "Itching of the eyes",
+    "Seasonal occurrence",
+    "History of recent upper respiratory infection"
+   ],
+   "a": 1,
+   "e": "Copious purulent discharge causing eyelids to stick together is characteristic of bacterial conjunctivitis (especially Haemophilus influenzae or Streptococcus pneumoniae). Viral conjunctivitis typically produces watery discharge. Bilateral involvement occurs in both. Itching suggests allergic. Preceding URTI is common in viral conjunctivitis."
+  },
+  {
+   "q": "A 7-year-old with measles develops severe eye pain, photophobia, and blurred vision eight days after rash onset. On slit-lamp examination you note a linear corneal epithelial defect with fluorescein uptake. Which complication of measles is this?",
+   "o": [
+    "Vernal keratoconjunctivitis",
+    "Xerophthalmia with Bitot's spots and corneal ulceration",
+    "Phlyctenular keratoconjunctivitis",
+    "Trachomatous follicular disease",
+    "Chlamydial keratitis"
+   ],
+   "a": 1,
+   "e": "Measles depletes vitamin A, causing xerophthalmia. Bitot's spots (foamy conjunctival patches) progress to corneal xerosis, ulceration, and keratomalacia. This is a leading cause of childhood blindness in low-resource settings. Vitamin A supplementation is the key intervention. Vernal keratoconjunctivitis is allergic. Phlyctenular disease relates to tuberculosis."
+  },
+  {
+   "q": "A 5-year-old in rural Kenya presents with a 2-day history of watery discharge, redness and itching in both eyes. There is a fever of 38.5°C, cough, coryza, and 3 small bluish-white spots on the buccal mucosa. What is the most appropriate immediate management?",
+   "o": [
+    "Prescribe topical chloramphenicol eye drops and review in 5 days",
+    "Initiate supportive care, vitamin A supplementation, and airborne precautions",
+    "Start oral amoxicillin for 7 days and isolate the patient",
+    "Refer urgently for slit-lamp examination and corneal scraping",
+    "Prescribe topical dexamethasone drops twice daily"
+   ],
+   "a": 1,
+   "e": "Koplik spots, fever, cough, coryza and conjunctivitis indicate measles. Vitamin A reduces measles complications and mortality in children. Airborne precautions prevent spread. Topical antibiotics do not treat measles conjunctivitis, which is part of a systemic viral illness."
+  },
+  {
+   "q": "A 28-year-old man presents with right eye redness and thick purulent discharge that re-accumulates rapidly after wiping. His eyelids are stuck together on waking. He has no fever or preauricular lymphadenopathy. What is the most likely diagnosis?",
+   "o": [
+    "Viral conjunctivitis",
+    "Allergic conjunctivitis",
+    "Bacterial conjunctivitis",
+    "Measles conjunctivitis",
+    "Chlamydial conjunctivitis"
+   ],
+   "a": 2,
+   "e": "Thick purulent discharge that re-accumulates rapidly with eyelids stuck on waking is classic bacterial conjunctivitis. Viral conjunctivitis typically produces watery discharge. Allergic conjunctivitis causes itching with stringy discharge. Measles causes non-purulent conjunctivitis with systemic features."
+  },
+  {
+   "q": "A 30-year-old man presents 2 weeks after an episode of diarrhoea with right knee swelling, right eye redness and pain, and dysuria. He has tenderness over the sacroiliac joints. Synovial fluid is sterile. Which HLA type is most strongly associated?",
+   "o": [
+    "HLA-DR4",
+    "HLA-B27",
+    "HLA-A1",
+    "HLA-DR3",
+    "HLA-B15"
+   ],
+   "a": 1,
+   "e": "Reactive arthritis (Reiter's syndrome) classically presents with the triad of arthritis, urethritis and conjunctivitis following GI or GU infection. It is strongly associated with HLA-B27. Synovial fluid is sterile, distinguishing it from septic arthritis."
+  },
+  {
+   "q": "A 3-year-old child with measles develops eye pain, photophobia, and inability to open the eye. On examination there is a central corneal opacity. Which complication of measles is most likely responsible?",
+   "o": [
+    "Measles inclusion body conjunctivitis",
+    "Vitamin A deficiency causing keratomalacia",
+    "Acute bacterial conjunctivitis with corneal ulceration",
+    "Trachomatous corneal scarring",
+    "Phlyctenular keratoconjunctivitis"
+   ],
+   "a": 1,
+   "e": "Vitamin A deficiency in measles causes corneal xerosis, keratomalacia (corneal liquefaction and opacity), and can lead to permanent blindness. Measles depletes vitamin A stores. This is a leading cause of childhood blindness in low-resource settings."
+  },
+  {
+   "q": "A 6-year-old presents with unilateral red eye, watery discharge, and a swollen, tender preauricular lymph node. There is a history of a similar episode in his classmate last week. What is the most likely organism?",
+   "o": [
+    "Staphylococcus aureus",
+    "Haemophilus influenzae",
+    "Adenovirus",
+    "Streptococcus pneumoniae",
+    "Chlamydial trachomatis"
+   ],
+   "a": 2,
+   "e": "Epidemic keratoconjunctivitis caused by adenovirus presents with watery discharge, follicular reaction, and preauricular lymphadenopathy. It is highly contagious in schools. Bacterial causes produce purulent discharge. Chlamydial disease has a more chronic course."
+  },
+  {
+   "q": "A 45-year-old woman with bilateral chronic follicular conjunctivitis, superior limbal scarring, and trachomatous pannus has been treated with repeated courses of topical antibiotics without improvement. What is the most appropriate next step in management?",
+   "o": [
+    "Topical corticosteroid drops indefinitely",
+    "Oral azithromycin for 3 months with health education",
+    "Topical chloramphenicol for an extended 6-week course",
+    "Refer for surgical trachomatous entropion repair only",
+    "Oral metronidazole for 14 days"
+   ],
+   "a": 1,
+   "e": "Trachoma is caused by Chlamydial trachomatis. WHO SAFE strategy includes surgery, antibiotics, facial cleanliness, and environmental improvement. Oral azithromycin in mass drug administration is the antibiotic of choice. Topical antibiotics have poor efficacy against intracellular Chlamydia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 6-year-old child presents with red eyes, watery discharge, itching and a gritty sensation for 3 days. There is no purulent discharge or lid swelling. What is the most likely cause and how would you distinguish allergic from bacterial conjunctivitis at the bedside?",
+   "marks": 5,
+   "answer": "Most likely allergic conjunctivitis. Allergic conjunctivitis causes bilateral redness, watery discharge and marked itching without purulent discharge. Bacterial conjunctivitis typically causes purulent discharge, lid crusting and matted eyelids, often unilateral initially. Viral conjunctivitis causes watery discharge and may follow an upper respiratory infection. Check for itching, discharge type, laterality and associated allergy history."
+  },
+  {
+   "q": "A contact lens wearer presents with a painful red eye, photophobia and reduced vision. Conjunctival injection is present with a corneal infiltrate. What is the key diagnosis to exclude and what immediate advice should be given?",
+   "marks": 5,
+   "answer": "Exclude microbial keratitis, a sight-threatening corneal infection associated with contact lens use. Advise immediate removal of contact lenses and urgent ophthalmology review. Do not start topical steroids without specialist assessment. Conjunctivitis alone does not cause significant pain or vision loss; these features suggest corneal involvement."
+  },
+  {
+   "q": "A newborn develops purulent eye discharge and eyelid swelling on day 3 of life. What is the likely organism and why is this an emergency?",
+   "marks": 5,
+   "answer": "Likely Neisseria gonorrhoeae causing ophthalmia neonatorum. It can rapidly progress to corneal ulceration, perforation and blindness if untreated. Early treatment and same-day referral are essential. Other causes include Chlamydia trachomatis, which usually presents later, around day 5 to 14."
+  },
+  {
+   "q": "A patient with red eyes and watery discharge also has coryza, cough, fever and Koplik spots. What is the diagnosis and what public health action is required in an East African setting?",
+   "marks": 5,
+   "answer": "Measles. Koplik spots with cough, coryza, conjunctivitis and a descending maculopapular rash are diagnostic. Notify public health authorities, isolate the patient, provide vitamin A and supportive care, and check or offer measles vaccination to contacts to prevent outbreaks."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss conjunctivitis under microbiology and immunology, including causes, mechanisms, clinical features, bedside investigation, management and complications in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Definition and causes (5 marks)** Conjunctivitis is inflammation of the conjunctiva, the thin membrane covering the sclera and inner eyelids. It may be infectious or allergic. Infectious causes include bacteria such as Staphylococcus aureus, Streptococcus pneumoniae, Haemophilus influenzae and Neisseria gonorrhoeae, viruses such as adenovirus, and Chlamydia trachomatis. Allergic conjunctivitis results from a hypersensitivity reaction to pollen, dust or other allergens. In newborns, ophthalmia neonatorum is commonly caused by Neisseria gonorrhoeae or Chlamydia trachomatis acquired during delivery. **Mechanism (5 marks)** Microbial invasion or allergen exposure triggers conjunctival inflammation, vasodilatation and increased vascular permeability. This produces redness, tearing and discharge. Bacterial infection causes purulent exudate from neutrophil recruitment. Viral infection produces a watery discharge and may be associated with follicular reaction. Allergic disease is driven by mast-cell degranulation and histamine release, causing itching and watering. **Clinical features (5 marks)** Patients report red eyes, tearing, discharge, itching, pain or a gritty sensation. Bacterial conjunctivitis often has purulent discharge and lid crusting. Viral conjunctivitis has watery discharge and may follow an upper respiratory infection. Allergic conjunctivitis is usually bilateral with intense itching. Gonococcal conjunctivitis causes severe purulent discharge, lid swelling and risk of corneal perforation. Chlamydial conjunctivitis may be chronic with follicular changes. **Investigations (5 marks)** Diagnosis is mainly clinical. In low-resource settings, use bedside assessment of discharge type, laterality, itching, pain and vision. Corneal staining with fluorescein helps exclude keratitis if pain, photophobia or reduced vision is present. Gram stain and culture may be available in some hospitals but are not required for routine cases. Swabs are useful for severe, recurrent or neonatal disease. **Management (10 marks)** Bacterial conjunctivitis is treated with topical antibiotics according to local policy and availability. Viral conjunctivitis is supportive with ocular lubricants and hand hygiene. Allergic conjunctivitis is managed by allergen avoidance and topical antihistamines or mast-cell stabilisers where available. Gonococcal conjunctivitis requires urgent systemic and topical treatment and ophthalmology referral. Newborns with purulent discharge need same-day assessment. Advise hand hygiene, separate towels and avoidance of contact lenses until recovery. **Complications (5 marks)** Most cases resolve without sequelae. Complications include corneal ulceration, scarring and vision loss, especially in gonococcal or chlamydial disease and in microbial keratitis. Severe neonatal conjunctivitis can cause blindness. Chronic follicular conjunctivitis may occur with chlamydial infection. Allergic conjunctivitis can cause persistent discomfort but rarely causes permanent vision loss."
+  }
  ],
  "related": [
-  "Bacterial keratitis",
-  "Viral keratitis",
-  "Allergic eye disease",
-  "Trachoma",
-  "Dry eye syndrome",
-  "Scleritis",
-  "HIV‑associated ocular disease"
+  "Viral conjunctivitis",
+  "Bacterial conjunctivitis",
+  "Allergic conjunctivitis",
+  "Ophthalmia neonatorum",
+  "Keratitis",
+  "Uveitis",
+  "Measles",
+  "Reactive arthritis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-28",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

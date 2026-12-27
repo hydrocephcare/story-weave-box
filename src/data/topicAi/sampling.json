@@ -1,522 +1,479 @@
 {
  "medical": true,
+ "clinicalScope": "Sampling as a core public health and clinical method across patient specimen collection, environmental monitoring, and population health surveys in East African and low-resource hospital settings.",
+ "title": "Sampling in Public Health Practice",
  "subject": "Public health",
- "summary": "Sampling is the process of selecting a subset of a population to infer characteristics of the whole. It underpins surveillance, research, and policy decisions, especially where resources are limited.",
+ "summary": "Sampling means selecting a representative part from a larger group or specimen to learn about the whole, whether that is a blood culture, a water quality test, or a population health survey. In clinical and public health practice, correct sampling determines whether diagnoses, surveillance data, and interventions are reliable or misleading.",
  "aka": [
-  "Sampling methods",
-  "Sample selection"
+  "Specimen collection",
+  "Sampling technique",
+  "Sampling methods"
+ ],
+ "glance": [
+  {
+   "a": "Purpose",
+   "b": "A representative sample allows valid inference about the whole population or specimen."
+  },
+  {
+   "a": "Key risk",
+   "b": "Contaminated or mislabelled specimens give false results regardless of laboratory quality."
+  },
+  {
+   "a": "Bedside rule",
+   "b": "Label every specimen at the bedside with patient name, site, date, and reason."
+  },
+  {
+   "a": "Public health",
+   "b": "Sampling design determines whether surveillance data reflect true disease burden or bias."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Sampling refers to the systematic selection of individuals, households, or events from a larger group to estimate health indicators.",
+   "h": "Definition and scope",
+   "p": "Sampling is the process of selecting a subset—of patients, specimens, environmental samples, or population members—to represent a larger group. In clinical medicine and public health it underpins diagnosis, surveillance, research, and quality assurance.",
    "b": [
-    "Random, systematic, stratified, cluster, convenience"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Biases arise from poor sampling design, leading to inaccurate prevalence or risk estimates.",
-   "b": [
-    "Selection bias, non‑response bias, measurement bias"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "In practice, sampling shows up as study protocols, surveillance reports, or audit data that guide clinical decisions.",
-   "b": [
-    "Sample size, sampling frame, inclusion criteria"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Choosing the right sampling strategy depends on the research question, population heterogeneity, and resources.",
+    "Clinical sampling includes blood, urine, swabs, CSF, tissue biopsies, and sputum collected for laboratory analysis.",
+    "Environmental sampling includes water quality testing, air sampling in occupational settings, and food safety monitoring.",
+    "Population sampling selects individuals from a community to estimate disease prevalence, vaccine coverage, or nutritional status.",
+    "A representative sample must reflect the diversity of the source population to allow valid generalisation of results.",
+    "Sampling frames, sampling units, and sampling intervals are core concepts in designing any survey or surveillance activity.",
+    "Bias in sample selection—such as convenience sampling—limits the reliability of conclusions drawn from the data."
+   ],
    "t": [
     {
-     "a": "Sample size calculation",
-     "b": "What is the minimum number needed to detect a true effect? → Ensures adequate power; if unavailable, use rule‑of‑thumb (e.g., 30 per group)."
+     "a": "Probability sampling",
+     "b": "Every member has a known, non-zero chance of selection; includes simple random, systematic, and stratified methods."
     },
     {
-     "a": "Pilot study",
-     "b": "Does the sampling frame capture the target population? → Identifies feasibility issues before full study."
-    },
-    {
-     "a": "Sensitivity analysis",
-     "b": "How robust are results to different sampling assumptions? → Highlights potential bias when full data are missing."
+     "a": "Non-probability sampling",
+     "b": "Selection is not random; convenience and purposive sampling are common but limit generalisability."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Mis‑sampling can mislead public‑health policies, causing over‑ or under‑treatment of diseases.",
+   "h": "Epidemiology and burden",
+   "p": "Sampling errors contribute to misclassification of disease burden across all settings, but the impact is greatest in low-resource hospitals where laboratory capacity is limited and specimen quality is often compromised.",
    "b": [
-    "Unexpectedly low disease prevalence in high‑risk area",
-    "Wide confidence intervals despite large sample"
+    "In Kenya and East Africa, specimen transport delays of hours to days are common in rural facilities, degrading culture and molecular results.",
+    "Incomplete specimen collection in HIV programmes leads to underestimation of viral load failure and drug resistance prevalence.",
+    "Water and sanitation sampling is often irregular, so outbreaks of cholera or typhoid may be detected late in peri-urban settlements.",
+    "Occupational exposure sampling in agricultural and industrial workers is rarely performed, masking long-term respiratory and dermatological disease.",
+    "Population-based surveys like the Kenya Demographic and Health Survey rely on cluster sampling to reach geographically dispersed households.",
+    "Under-sampling of key populations—such as sex workers and men who have sex with men—skews HIV epidemiological estimates."
+   ],
+   "t": [
+    {
+     "a": "Cluster sampling",
+     "b": "Groups rather than individuals are selected; used in national surveys like KDHS for logistical feasibility."
+    },
+    {
+     "a": "Sentinel surveillance",
+     "b": "Selected sites report data regularly; used for influenza, AFP, and measles monitoring in East Africa."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Correct sampling errors by revising the design, increasing sample size, or using weighting adjustments.",
+   "h": "Determinants and risk factors",
+   "p": "The quality and validity of any sample depend on correct technique, timely processing, adequate training of collectors, and functioning transport and storage systems.",
    "b": [
-    "Use probability sampling whenever possible",
-    "Apply post‑stratification weights",
-    "Document limitations transparently"
+    "Inadequate aseptic technique during swab collection introduces contaminating organisms, leading to false-positive culture results.",
+    "Delay in transporting specimens without appropriate temperature control degrades fastidious organisms such as Haemophilus influenzae.",
+    "Mislabelling at the bedside—one of the most common pre-analytical errors—can lead to wrong treatment decisions.",
+    "Insufficient sample volume in blood cultures reduces sensitivity, especially in partially treated or low-inoculum infections.",
+    "Poor cold-chain maintenance for vaccine potency testing and reagent storage compromises laboratory reliability in rural facilities.",
+    "Staff workload and task-shifting without adequate supervision increase the rate of pre-analytical sampling errors."
+   ],
+   "t": [
+    {
+     "a": "Pre-analytical error",
+     "b": "Errors before analysis—mislabelling, wrong container, delayed transport—are the commonest cause of unreliable results."
+    },
+    {
+     "a": "Analytical error",
+     "b": "Errors within the laboratory—reagent failure, calibration drift—detected by internal and external quality control."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Repeat surveys at regular intervals and train staff in standardized data collection to maintain data quality.",
+   "h": "Surveillance and data interpretation",
+   "p": "Surveillance relies on systematic sampling of health events, laboratory results, and population indicators to detect trends, outbreaks, and intervention impact over time.",
    "b": [
-    "Standard operating procedures",
-    "Quality‑control checks",
-    "Community engagement"
+    "Routine health information systems in Kenya use notifiable disease reporting combined with periodic population surveys for surveillance.",
+    "External quality assessment (EQA) panels test laboratory performance by sending blind samples to facilities for analysis.",
+    "In outbreak investigation, case-finding through systematic sampling of contacts helps estimate the true attack rate.",
+    "Denominator data—such as catchment population—are essential for converting raw case counts into interpretable incidence rates.",
+    "Sampling bias in hospital-based surveillance means facility data reflect referral patterns, not true community disease burden.",
+    "Regular sample size calculations ensure that survey results have sufficient statistical power to detect meaningful differences."
+   ],
+   "t": [
+    {
+     "a": "Sensitivity of surveillance",
+     "b": "Proportion of true cases detected; low sensitivity means many cases go unreported and trends are misleading."
+    },
+    {
+     "a": "Representativeness check",
+     "b": "Compares sample demographics with census data to assess whether findings can be generalised to the population."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Sampling is not the same as testing or measurement; it is the method of choosing *who* to test.",
+   "h": "Screening and prevention",
+   "p": "Screening means testing people who have no symptoms to find disease early, while prevention aims to stop disease before it starts. In public health, sampling underpins both: you cannot screen a population without collecting and testing specimens from individuals.",
    "b": [
-    "Surveillance vs. sampling",
-    "Screening vs. sampling"
+    "Primary prevention removes or reduces exposure before disease occurs, such as clean water supply, vaccination, or health education on handwashing.",
+    "Secondary prevention uses screening tests on asymptomatic populations to detect disease at an earlier, more treatable stage.",
+    "A screening programme requires a recognisable latent or early symptomatic stage; without this, early detection adds nothing to outcome.",
+    "Individual sampling for screening differs from diagnostic sampling: screening tests healthy-appearing people, while diagnostic tests confirm illness in symptomatic patients.",
+    "Opportunistic screening tests people who present for unrelated reasons, such as measuring blood pressure during a diabetes visit.",
+    "Mass screening applies tests to all persons in a defined age or risk group regardless of healthcare contact, such as cervical cytology campaigns."
+   ],
+   "t": [
+    {
+     "a": "Sensitivity",
+     "b": "Proportion of true positives correctly identified by the screening test; high sensitivity minimises missed cases."
+    },
+    {
+     "a": "Specificity",
+     "b": "Proportion of true negatives correctly identified; high specificity minimises false positives and unnecessary follow-up."
+    },
+    {
+     "a": "Positive predictive value",
+     "b": "Probability that a person with a positive result truly has the disease; depends on prevalence."
+    },
+    {
+     "a": "Negative predictive value",
+     "b": "Probability that a person with a negative result truly does not have the disease; also prevalence-dependent."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Small or non‑representative samples may produce statistically significant but clinically irrelevant findings.",
+   "h": "Interventions and implementation",
+   "p": "Implementing a screening or prevention programme requires translating evidence into structured, reproducible steps within real health systems. Sampling logistics, quality assurance, and linkage to treatment are common failure points in low-resource settings.",
    "b": [
-    "Confidence intervals that exclude null due to over‑precision",
-    "Spurious associations from cluster effects"
+    "Define the target population clearly by age, sex, geography, or risk factor before any sampling begins to avoid wasteful over-testing.",
+    "Collect specimens using standardised protocols: correct container, adequate volume, proper labelling, and documented chain of custody.",
+    "Quality assurance includes regular calibration of equipment, proficiency testing for lab staff, and external quality assessment schemes.",
+    "Linkage to care is essential: a positive screening result must connect to confirmatory diagnosis and treatment, not remain isolated.",
+    "Pilot testing before scale-up identifies practical barriers such as transport delays, specimen degradation, or patient refusal in the field.",
+    "Monitor coverage rates, positivity rates, and loss-to-follow-up to detect implementation gaps early and adjust strategies accordingly."
+   ],
+   "t": [
+    {
+     "a": "Coverage rate",
+     "b": "Proportion of the eligible population actually screened; low coverage indicates access, awareness, or logistics barriers."
+    },
+    {
+     "a": "Loss to follow-up",
+     "b": "Proportion of screen-positive individuals who do not return for confirmatory diagnosis or treatment; high rates signal system weaknesses."
+    }
+   ]
+  },
+  {
+   "h": "Health systems and policy",
+   "p": "Strong health systems are the backbone of effective population screening and prevention. Policy frameworks, workforce capacity, supply chains, and financing determine whether sampling-based programmes succeed or fail at scale.",
+   "b": [
+    "National screening policies must specify target conditions, eligible age groups, screening intervals, and referral pathways for positive results.",
+    "Laboratory networks must have sufficient capacity, reliable transport, and cold-chain infrastructure to handle specimens from remote facilities.",
+    "Health information systems must track individual results and aggregate data to monitor programme performance and guide resource allocation.",
+    "Ethical review boards govern screening programmes to ensure informed consent, confidentiality, and protection from stigma or discrimination.",
+    "Sustainable financing requires budget lines for reagents, equipment maintenance, staff training, and data management, not just test kits.",
+    "Integration with existing services such as antenatal care or tuberculosis programmes reduces marginal costs and improves reach in low-resource settings."
+   ],
+   "t": [
+    {
+     "a": "Cost-effectiveness analysis",
+     "b": "Compares programme cost per quality-adjusted life year gained against accepted thresholds to guide funding decisions."
+    },
+    {
+     "a": "SWOT analysis",
+     "b": "Assesses strengths, weaknesses, opportunities, and threats to guide strategic planning for screening programme sustainability."
+    }
+   ]
+  },
+  {
+   "h": "Equity and community engagement",
+   "p": "Equity ensures that the benefits of screening and prevention reach the most disadvantaged groups, not only those already accessing care. Community engagement builds trust, improves participation, and reduces stigma associated with sampling and diagnosis.",
+   "b": [
+    "Identify barriers to access for marginalised groups: distance, cost, language, literacy, disability, or cultural beliefs about blood or specimens.",
+    "Involve community leaders and health workers in designing messaging to ensure cultural appropriateness and reduce fear around sampling.",
+    "Collect stratified data by sex, age, wealth quintile, and geography to detect and correct inequitable coverage gaps.",
+    "Use participatory approaches such as focus group discussions to understand community priorities and adapt sampling logistics accordingly.",
+    "Train community health workers to perform simple screening tasks and refer positive cases, extending reach beyond facility-based staff.",
+    "Address stigma explicitly: for example, frame HIV screening as routine health maintenance rather than a test implying high-risk behaviour."
+   ]
+  },
+  {
+   "h": "Monitoring and evaluation",
+   "p": "Sampling means choosing a small group from a larger population to estimate health measures. It lets health workers track disease trends and programme results without testing everyone.",
+   "b": [
+    "Define the target population before selecting any sample frame or list.",
+    "Use random selection so every eligible person has an equal chance of inclusion.",
+    "Record age, sex, location and date for every sampled person.",
+    "Compare sampled results with routine facility registers to check representativeness.",
+    "Repeat sampling at fixed intervals to monitor changes over time.",
+    "Document non-response and missing data in the monitoring report."
+   ]
+  },
+  {
+   "h": "Clinical relevance",
+   "p": "Good sampling produces estimates that reflect the true burden of illness in the community. Poor sampling can mislead clinicians and waste limited resources.",
+   "b": [
+    "Prevalence estimates guide drug stock and staffing at district hospitals.",
+    "Outbreak investigations use sampling to identify the source and spread.",
+    "Screening programmes depend on representative samples to estimate yield.",
+    "Research findings apply only to populations similar to the sampled group.",
+    "Biased samples may overestimate or underestimate disease burden.",
+    "Results from a referral hospital may not apply to rural health centres."
+   ]
+  },
+  {
+   "h": "Common limitations",
+   "p": "Sampling errors arise from chance or flawed selection and reduce the usefulness of findings. Recognising them helps students interpret data critically.",
+   "b": [
+    "Selection bias occurs when some groups are systematically excluded from the sample.",
+    "Non-response bias happens when those who decline differ from participants.",
+    "Small samples produce wide confidence intervals and imprecise estimates.",
+    "Convenience sampling from one ward may not represent the whole population.",
+    "Missing records and misclassified sites weaken data quality.",
+    "Cluster effects can make results look more precise than they are."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask how a sample was chosen and whether results can be generalised. Students should name the method and state its main limitation.",
+   "b": [
+    "State whether sampling was random, systematic, stratified or convenience.",
+    "Identify the sampling frame and the target population clearly.",
+    "Calculate a simple proportion or percentage from sample data.",
+    "Name one likely bias and explain how it affects the estimate.",
+    "Distinguish prevalence from incidence when interpreting results.",
+    "Suggest a larger or repeat sample if precision is inadequate."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is random sampling preferred?",
-   "a": "It minimizes selection bias, giving each individual an equal chance to be chosen, which improves generalizability."
+   "q": "What is the difference between screening and diagnostic sampling?",
+   "a": "Screening collects samples from asymptomatic people in a defined population to detect early disease. Diagnostic sampling investigates specific symptoms or signs in a symptomatic patient to confirm or exclude a diagnosis."
   },
   {
-   "q": "What if I cannot get a true random sample?",
-   "a": "Use stratified or cluster sampling to approximate randomness and apply weighting to adjust for known differences."
+   "q": "Why is correct labelling of specimens critical in low-resource settings?",
+   "a": "Mislabelled specimens lead to wrong diagnosis and wrong treatment for the wrong patient. Always label at the bedside with patient name, identifier, sample site, and date before the sample leaves your sight."
   },
   {
-   "q": "How many participants are enough?",
-   "a": "Calculate based on expected prevalence, desired precision, confidence level, and design effect; larger samples reduce random error."
+   "q": "What is fetal blood sampling and when is it used?",
+   "a": "Fetal blood sampling obtains fetal scalp blood during labour to assess acid-base status. It is used when electronic fetal monitoring shows non-reassuring features and the cervix is dilated with ruptured membranes."
   }
  ],
  "exam": [
-  "Explain how sampling bias can affect disease prevalence estimates and give an example relevant to low‑resource settings.",
-  "Describe the steps to calculate sample size for a community survey estimating hypertension prevalence.",
-  "Compare stratified and cluster sampling, noting advantages in a tropical rural population."
+  "A midwife brings you a cervical screening result reported as high-grade squamous intraepithelial lesion. What do you do next? — Refer for colposcopy with biopsy according to national protocol. Explain that screening is not diagnostic; histological confirmation is needed before treatment.",
+  "A patient presents with postmenopausal bleeding. A junior suggests routine endometrial sampling for every such patient. How do you respond? — Endometrial sampling is indicated in postmenopausal bleeding to exclude hyperplasia or carcinoma. Select according to age, risk factors, and persistence of symptoms rather than as an indiscriminate routine.",
+  "You need to perform a lumbar puncture but the CSF is a traumatic tap. How does this affect interpretation? — Red blood cells from a traumatic tap decrease proportionally across tubes. Xanthochromia and a constant RBC count across tubes suggest true subarachnoid haemorrhage instead.",
+  "A wound swab grows Staphylococcus aureus in a patient with a clean surgical incision. What do you consider before prescribing antibiotics? — Consider whether this represents contamination or colonization rather than true infection. Assess clinical signs of infection; do not treat a positive swab in the absence of clinical features.",
+  "What is the role of nodal sampling in operable breast cancer? — Axillary nodal sampling or dissection provides staging information and guides adjuvant treatment decisions. It helps determine prognosis and whether radiotherapy fields are needed.",
+  "You are asked to perform fetal blood sampling during the third stage of the second stage of labour. What prerequisites must be met? — Cervix must be fully dilated, membranes ruptured, vertex engaged, and the mother must not have known HIV, hepatitis B or C. Gestation should be at or beyond 34 weeks for reliable interpretation.",
+  "A patient's urine dipstick is positive for leucocytes and nitrites. Should you send a urine culture? — Send a midstream clean-catch urine culture before starting antibiotics. Dipstick has limited sensitivity and specificity; culture confirms the organism and guides susceptibility in resistant settings.",
+  "What is the difference between a cervical screening sample and a diagnostic cervical swab? — Screening samples (e.g., liquid-based cytology) detect pre-invasive changes in asymptomatic women. Diagnostic swabs target specific infections (e.g., Chlamydia, gonorrhoea) in symptomatic patients and use different media.",
+  "Why is it important to document the site, date, and clinical reason for every specimen you send? — Documentation ensures correct correlation of results with clinical context, prevents repeat sampling, and supports audit and quality improvement in the laboratory.",
+  "A blood culture bottle flags positive after 8 hours. What are your next steps? — Gram stain the positive bottle, start empirical antibiotics based on likely organisms and local sensitivity patterns, then adjust once sensitivities are available. Consider whether it is a true pathogen or contaminant based on number of positive bottles and clinical picture.",
+  "In a patient with suspected meningococcal meningitis, you cannot perform a lumbar puncture immediately. What do you do? — Take blood cultures, start empirical antibiotics immediately without delay, and perform lumbar puncture when safe. Do not withhold treatment waiting for CSF confirmation."
+ ],
+ "mcqs": [
+  {
+   "q": "A 52-year-old woman with postmenopausal bleeding has an endometrial biopsy that shows proliferative endometrium. She continues to bleed two weeks later. What is the most appropriate next step in investigating her endometrium?",
+   "o": [
+    "Repeat office endometrial biopsy immediately",
+    "Refer for hysteroscopy with directed biopsy",
+    "Start empirical progestogen and review in six weeks",
+    "Perform transvaginal ultrasound and measure endometrial thickness",
+    "Reassure and discharge with safety-netting advice"
+   ],
+   "a": 1,
+   "e": "Persistent bleeding with a benign biopsy requires hysteroscopy with directed biopsy to exclude focal lesions such as polyps that blind sampling may miss. Repeating office biopsy may again miss a focal lesion. Ultrasound alone is insufficient when bleeding persists despite a benign result."
+  },
+  {
+   "q": "A 45-year-old woman presents with a 3 cm breast lump. Core needle biopsy confirms invasive ductal carcinoma. The surgical team plans axillary surgery. Which procedure provides the most accurate staging of the axilla?",
+   "o": [
+    "Sentinel lymph node biopsy",
+    "Level I axillary clearance only",
+    "Fine needle aspiration of palpable nodes",
+    "Axillary ultrasound-guided sampling of suspicious nodes",
+    "Complete level I–III axillary dissection"
+   ],
+   "a": 0,
+   "e": "Sentinel lymph node biopsy identifies the first draining node and, if negative, avoids full axillary dissection and its morbidity. Complete dissection is more morbid and is not first-line when the axilla is clinically negative. FNA of palpable nodes has poor sensitivity for micrometastases."
+  },
+  {
+   "q": "A 38-year-old woman from rural Kenya presents with a painless neck mass present for three months. Fine needle aspiration shows malignant cells. CT of the neck and chest reveals a 2 cm thyroid nodule with mediastinal lymphadenopathy. Which investigation is most likely to establish the primary diagnosis?",
+   "o": [
+    "Open thyroid biopsy with histology",
+    "Radioiodine whole-body scan",
+    "Measurement of serum thyroglobulin",
+    "Ultrasound-guided fine needle aspiration of the thyroid nodule",
+    "Measurement of serum calcitonin"
+   ],
+   "a": 3,
+   "e": "Ultrasound-guided FNA of the thyroid nodule is the standard first-line investigation to characterise a thyroid nodule and obtain cytology. It is accurate, minimally invasive, and widely available. Open biopsy is more invasive and reserved for indeterminate cytology. Calcitonin is relevant only for medullary carcinoma suspicion."
+  },
+  {
+   "q": "A 29-year-old pregnant woman at 34 weeks gestation has a screening ultrasound that shows polyhydramnios and a fetal abdominal wall defect with bowel herniating outside the abdomen without a covering membrane. Which diagnostic procedure would best confirm fetal chromosomal abnormality if present?",
+   "o": [
+    "Cord blood sampling for karyotype",
+    "Amniocentesis for karyotype and AFP",
+    "Maternal serum screening",
+    "Percutaneous umbilical blood sampling",
+    "Non-invasive prenatal testing via maternal plasma"
+   ],
+   "a": 1,
+   "e": "Amniocentesis allows both karyotyping and amniotic fluid AFP measurement, which is elevated in open neural tube defects. Cord blood sampling is an alternative but amniocentesis is the standard antenatal diagnostic test at this gestation. Maternal serum screening is a screening, not diagnostic, test."
+  },
+  {
+   "q": "A 60-year-old man with a long history of smoking presents with haemoptysis. Bronchoscopy reveals an endobronchial lesion. Which sampling technique is most likely to provide a definitive tissue diagnosis of the type of lung cancer?",
+   "o": [
+    "Bronchial washings for cytology",
+    "Endobronchial biopsy with forceps",
+    "Bronchoalveolar lavage",
+    "Transbronchial needle aspiration of mediastinal nodes",
+    "Sputum cytology on three consecutive mornings"
+   ],
+   "a": 1,
+   "e": "Endobronchial biopsy with forceps provides histological tissue from a visible endobronchial lesion, allowing definitive subtyping. Bronchial washings and BAL provide cytology but less tissue architecture. Transbronchial needle aspiration samples nodes, not the primary endobronchial lesion."
+  },
+  {
+   "q": "A 34-year-old woman with a 5 cm ovarian mass undergoes surgical staging. The tumour appears confined to the ovary. Which of the following is an essential component of surgical staging for apparent early-stage ovarian cancer?",
+   "o": [
+    "Peritoneal washings and omental biopsy",
+    "Bilateral salpingo-oophorectomy alone",
+    "Pelvic lymph node dissection only",
+    "Appendicectomy in all patients",
+    "Intraoperative frozen section of the contralateral ovary"
+   ],
+   "a": 0,
+   "e": "Peritoneal washings for cytology and omental biopsy are essential components of comprehensive surgical staging for ovarian cancer, even when disease appears confined. Omitting these can understage the disease. Appendicectomy is indicated only when the appendix appears abnormal or in mucinous histology."
+  },
+  {
+   "q": "A 32-year-old woman with postcoital bleeding requests cervical screening. She has no symptoms other than bleeding after intercourse. Which is the most appropriate next step?",
+   "o": [
+    "Take a cervical screening sample today",
+    "Perform speculum examination and take an endocervical swab",
+    "Refer urgently for colposcopy",
+    "Prescribe empirical antibiotics",
+    "Reassure and repeat screening in three years"
+   ],
+   "a": 1,
+   "e": "Postcoital bleeding is a symptom requiring speculum examination and investigation of the cervix and possible infection, not routine screening. Screening samples are for asymptomatic people in a national programme. Empirical treatment without examination and urgent colposcopy without assessment are not first steps."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 20 weeks asks whether cervical screening replaces investigation of her intermenstrual bleeding. What should you explain?",
+   "o": [
+    "Screening and symptom investigation are the same",
+    "Screening is only for asymptomatic people; symptomatic bleeding needs assessment",
+    "Screening should be delayed until after pregnancy",
+    "Intermenstrual bleeding in pregnancy is always normal",
+    "She needs a screening sample before any other test"
+   ],
+   "a": 1,
+   "e": "Cervical screening detects risk in people without symptoms. Intermenstrual bleeding, especially in pregnancy, requires clinical assessment and appropriate sampling rather than a screening test. Screening is not a substitute for investigating symptoms."
+  },
+  {
+   "q": "A nurse collects a vaginal swab at the bedside but forgets to label it before leaving the ward. The laboratory later receives an unlabelled specimen. What is the best action?",
+   "o": [
+    "Process it using the patient's name from the request form",
+    "Discard it and collect a new labelled specimen",
+    "Label it retrospectively from memory",
+    "Ask the laboratory to store it until the patient returns",
+    "Use it for screening only"
+   ],
+   "a": 1,
+   "e": "Specimens must be labelled at the bedside with correct patient identifiers and source or site. An unlabelled specimen cannot be reliably matched to the patient and should not be processed; a new labelled sample should be collected."
+  },
+  {
+   "q": "A 45-year-old woman has persistent intermenstrual bleeding. She is young and has no high-risk features. Which statement about endometrial sampling is correct?",
+   "o": [
+    "It is routine for every young patient with bleeding",
+    "It should be selected according to age, risk factors and persistence of symptoms",
+    "It should be performed only after hysterectomy",
+    "It is contraindicated in all women under 50",
+    "It replaces cervical screening"
+   ],
+   "a": 1,
+   "e": "Endometrial sampling is not routine for every young patient; use depends on age, risk factors and whether symptoms persist. It assesses the endometrium and does not replace cervical screening or require hysterectomy first."
+  },
+  {
+   "q": "A construction worker complains of cough and breathlessness. Occupational health arranges air sampling and personal dosimetry. What is the purpose?",
+   "o": [
+    "To diagnose asthma definitively",
+    "To measure the quantitative level of hazardous particles",
+    "To replace clinical examination",
+    "To determine compensation automatically",
+    "To treat the exposure"
+   ],
+   "a": 1,
+   "e": "Air sampling and personal dosimetry measure hazardous particle levels to check whether permissible exposure limits are exceeded and to guide further action. They do not diagnose disease, replace examination, automatically award compensation, or treat exposure."
+  },
+  {
+   "q": "A 60-year-old with suspected early-stage non-small-cell lung cancer is fit for surgery. Which management is standard?",
+   "o": [
+    "Palliative radiotherapy only",
+    "Lobectomy with nodal sampling",
+    "Chemotherapy alone without tissue diagnosis",
+    "Observation with repeat imaging in one year",
+    "Endometrial sampling"
+   ],
+   "a": 1,
+   "e": "Stage I-II operable non-small-cell lung cancer is managed with lobectomy and nodal sampling, or stereotactic radiotherapy if unfit for surgery. Endometrial sampling is unrelated, and chemotherapy alone or observation is not standard for operable early disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define probability sampling and give one example suitable for a low‑resource hospital outbreak investigation",
+   "marks": 5,
+   "answer": "Probability sampling selects participants by known chance, allowing unbiased prevalence estimates. In a low‑resource hospital outbreak, simple random sampling of admitted patients using a numbered list ensures each patient has an equal chance of selection, facilitating accurate infection rate calculation."
+  },
+  {
+   "q": "What is the main advantage of cluster sampling over simple random sampling in community health surveys in East Africa",
+   "marks": 5,
+   "answer": "Cluster sampling reduces travel time and costs by selecting whole villages or health‑facility catchment areas, then sampling individuals within those clusters, making large‑scale surveys feasible where resources are limited."
+  },
+  {
+   "q": "Explain how a non‑probability convenience sample can bias prevalence data for malaria in a rural district",
+   "marks": 5,
+   "answer": "Convenience sampling selects readily available individuals, such as those attending a clinic. This group may have higher or lower malaria rates than the general population, leading to over‑ or under‑estimation of true prevalence and limiting generalisability."
+  },
+  {
+   "q": "When is systematic sampling preferred for a hospital audit of surgical site infections and what is a key precaution",
+   "marks": 5,
+   "answer": "Systematic sampling is preferred when a complete list of surgeries exists; select every nth case after a random start. Ensure the sampling interval does not coincide with any periodic pattern in case scheduling to avoid bias."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of sampling methods in public‑health surveillance of infectious diseases in low‑resource settings, covering types, selection, advantages, limitations and impact on control measures",
+   "marks": 20,
+   "answer": "**Introduction (2 marks)** Sampling provides a practical way to estimate disease frequency when full enumeration is impossible, especially in low‑resource settings. **Types of sampling (4 marks)** Probability methods include simple random, systematic, stratified and cluster sampling; each gives a known selection probability. Non‑probability methods include convenience, purposive and snowball sampling, useful for hard‑to‑reach groups but without statistical generalisability. **Selection of method (4 marks)** Choose based on study objective, population size, logistics and available data. For national disease trends, multi‑stage cluster sampling of villages is efficient. For hospital‑based outbreak, simple random or systematic sampling of admitted patients yields unbiased incidence. **Advantages (3 marks)** Probability sampling yields unbiased prevalence, allows confidence intervals and supports extrapolation. Cluster sampling reduces travel costs and staff time, essential where transport is limited. **Limitations (3 marks)** Cluster sampling inflates design effect, requiring larger sample size. Non‑probability sampling cannot produce prevalence estimates and may miss asymptomatic carriers. Inadequate sampling frames lead to selection bias. **Impact on control measures (4 marks)** Accurate sampling informs resource allocation, target vaccination zones and outbreak containment strategies. Over‑ or under‑estimation from biased samples can misdirect limited supplies, prolonging transmission. **Conclusion (2 marks)** Appropriate sampling balances methodological rigour with feasibility; selecting the right method enhances surveillance quality and improves public‑health response in low‑resource environments."
+  }
  ],
  "related": [
-  "Epidemiology",
-  "Surveillance",
-  "Bias",
-  "Study design",
-  "Statistical power",
-  "Data quality",
-  "Health informatics"
+  "Cervical cancer screening",
+  "Tuberculosis diagnosis",
+  "Sepsis investigation",
+  "Obstetric ultrasound",
+  "Wound infection management",
+  "Antimicrobial stewardship",
+  "Breast cancer staging",
+  "Malaria diagnosis"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A systematic history and focused physical exam reveal the sampling context, population characteristics and potential sources of bias that affect prevalence estimates.",
-    "b": [
-     "What is the target population (age, sex, occupation, geographic area)?",
-     "How was the sampling frame constructed (census, registry, clinic list)?",
-     "What inclusion and exclusion criteria were applied?",
-     "Was the sampling method probability‑based or convenience?",
-     "Any recent events that could alter disease frequency (outbreak, migration, disaster)?",
-     "What is the response rate and reasons for non‑response?",
-     "Are there known barriers to participation (language, transport, cultural beliefs)?"
-    ],
-    "t": [
-     {
-      "a": "Inspection for selection bias cues",
-      "b": "Ask whether participants differ visibly from the source population; a homogeneous group suggests convenience sampling and limits external validity."
-     },
-     {
-      "a": "Rapid “sampling” checklist at bedside",
-      "b": "Verify that consent, eligibility check, and randomisation (if used) are documented; missing steps indicate procedural bias."
-     },
-     {
-      "a": "What bedside test cannot tell you",
-      "b": "Physical signs cannot quantify sampling error, confidence intervals or weighting; they only identify individual disease presence."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Sampling quality is assessed with statistical tools that compare the sample to the target population and detect bias.",
-    "b": [
-     "Response‑rate calculation = (completed interviews ÷ eligible persons) × 100%; < 70 % signals non‑response bias.",
-     "Design effect (DEFF) = 1 + (average cluster size – 1) × intracluster correlation; DEFF > 2 indicates loss of precision in cluster sampling.",
-     "Weighting factor = inverse of selection probability; apply to each record to restore representativeness.",
-     "Post‑stratification adjustment aligns sample margins (age, sex) with known population totals."
-    ],
-    "t": [
-     {
-      "a": "Chi‑square test for homogeneity",
-      "b": "Compares sample demographics with census data; a significant p‑value (<0.05) suggests selection bias."
-     },
-     {
-      "a": "Confidence interval for prevalence",
-      "b": "Prevalence ± 1.96 × √[p(1‑p)/n]; wide interval (>10 %) despite large n indicates design flaw or clustering."
-     },
-     {
-      "a": "Survey‑weighted logistic regression",
-      "b": "Provides unbiased odds ratios when sampling weights are applied; ignore weights and results are distorted."
-     },
-     {
-      "a": "When a test is unavailable",
-      "b": "Use proxy variables (e.g., household asset index for socioeconomic status) and acknowledge limitation in the report."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Sampling quality is classified using established epidemiologic criteria that guide reporting and interpretation.",
-    "b": [
-     "Probability sampling (simple random, systematic, stratified, cluster) – highest internal validity.",
-     "Non‑probability sampling (convenience, quota, snowball) – lower validity, requires explicit bias discussion.",
-     "Adequate sample size – calculated to achieve desired precision (margin of error ≤ 5 %) for the primary outcome.",
-     "Low design effect (DEFF ≤ 2) – indicates efficient sampling structure.",
-     "High response rate (≥ 80 %) – reduces non‑response bias.",
-     "Appropriate weighting – restores population representativeness.",
-     "Transparent reporting of limitations – essential for grading evidence (GRADE)."
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Certain study designs mimic probability sampling but harbour hidden bias; distinguishing them prevents misinterpretation of prevalence data.",
-    "t": [
-     {
-      "a": "Convenience survey vs. systematic random sample",
-      "b": "Convenience surveys often over‑represent accessible groups; systematic random sampling uses a fixed interval from a complete list, reducing selection bias."
-     },
-     {
-      "a": "Quota sampling vs. stratified sampling",
-      "b": "Quota sampling fills pre‑set numbers without random selection, risking hidden bias; stratified sampling randomly selects within each stratum, preserving representativeness."
-     },
-     {
-      "a": "Snowball sampling vs. cluster sampling",
-      "b": "Snowball relies on participant referral, leading to homogenous networks; cluster sampling selects entire groups (e.g., villages) randomly, allowing weighting for intra‑cluster correlation."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach to sampling‑related problems ensures data quality, minimizes bias and protects participants.",
-    "b": [
-     "First: verify sampling frame completeness and eligibility criteria; document any missing units.",
-     "Second: choose a probability method that matches study aim (stratified for heterogeneity, cluster for logistics).",
-     "Third: calculate required sample size using expected prevalence, desired precision (usually 5 %), confidence level 95 % and design effect for clusters.",
-     "Fourth: train data collectors on standardized selection procedures and obtain informed consent.",
-     "Fifth: implement real‑time monitoring (checklists, random audits) to detect selection or non‑response bias early.",
-     "Sixth: apply weighting or post‑stratification during analysis to correct unequal selection probabilities.",
-     "Seventh: if response rate falls below 80 %, conduct follow‑up visits or phone calls; consider imputation only after sensitivity analysis.",
-     "Escalate: involve senior epidemiologist or ethics board when bias threatens validity or when adverse events occur among participants."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "When pharmacologic agents are used to treat conditions identified through sampling (e.g., antihypertensives in a prevalence survey), anticipate common adverse effects and interactions.",
-    "b": [
-     "ACE inhibitors – may cause cough or hyperkalaemia; avoid in pregnancy and severe renal failure; monitor serum potassium and creatinine.",
-     "Calcium‑channel blockers – can produce peripheral oedema; watch for drug‑drug interaction with CYP3A4 inhibitors such as macrolides.",
-     "Thiazide diuretics – risk hyponatraemia and gout; avoid in gouty arthritis and severe hyponatraemia; check electrolytes after 2 weeks.",
-     "Beta‑blockers – may mask hypoglycaemia; contraindicated in severe asthma; monitor heart rate and blood glucose in diabetics."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Sampling errors can generate misleading public‑health decisions; recognise when corrective action is required.",
-    "b": [
-     "Selection bias identified by over‑representation of urban clinics – re‑sample rural sites before publishing.",
-     "Non‑response bias >20 % with systematic differences – conduct non‑responder analysis; if bias persists, expand recruitment or use weighting.",
-     "Cluster effect inflates variance – calculate design effect; if >2, increase sample size or use mixed‑effects models.",
-     "Data entry errors >5 % of records – pause analysis, retrain staff, and perform double data entry.",
-     "Unexpectedly low prevalence in a known high‑risk area – verify sampling frame, repeat field visits, and consider misclassification of outcome."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Several patient‑ and context‑specific variables can distort prevalence estimates or the interpretation of sampled data.",
-    "b": [
-     "HIV infection – alters immune‑related disease prevalence; include HIV status as a stratification variable.",
-     "Tuberculosis – may cause chronic cough that mimics other respiratory surveys; use sputum microscopy to differentiate.",
-     "Malnutrition – affects anthropometric measurements; apply WHO growth standards and adjust for oedema.",
-     "Pregnancy – changes haemoglobin and blood pressure baselines; analyse pregnant participants separately or adjust cut‑offs.",
-     "Diabetes – influences biochemical markers (e.g., glucose, lipids); record fasting status and medication use.",
-     "Herbal remedies – can interfere with laboratory assays (e.g., St. John’s wort induces CYP enzymes); ask detailed medication history.",
-     "Alcohol use – raises liver enzymes and blood pressure; use AUDIT questionnaire to quantify exposure.",
-     "Renal or liver failure – modifies drug pharmacokinetics and laboratory reference ranges; exclude or adjust analyses accordingly.",
-     "Age extremes – children have different normal ranges; elderly have higher comorbidity burden; apply age‑specific criteria."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor sampling design and subsequent management to vulnerable populations and resource‑limited settings.",
-    "b": [
-     "Children – use age‑appropriate consent, weight‑based dosing, and growth‑chart reference values; prefer school‑based cluster sampling.",
-     "Pregnancy – avoid invasive sampling unless clinically indicated; use non‑invasive questionnaires and maternal‑fetal safety weighting.",
-     "Elderly – account for polypharmacy and frailty; oversample to achieve adequate power for age‑specific outcomes.",
-     "People with HIV – incorporate viral load and CD4 count as covariates; ensure confidentiality to reduce non‑response.",
-     "Low‑resource settings – rely on simple random or systematic sampling with paper‑based tools; use portable point‑of‑care tests when laboratory capacity is limited."
-    ]
-   }
-  ],
-  "facts": [
-   "Probability sampling reduces selection bias compared with convenience sampling.",
-   "Stratified sampling divides the population into homogeneous sub‑groups and samples each proportionally.",
-   "Cluster sampling selects groups (e.g., hospitals) then samples all members within selected clusters.",
-   "Design effect (DEFF) for cluster sampling is usually 1.5–2.0 and inflates required sample size.",
-   "Non‑response bias occurs when participants differ systematically from non‑participants.",
-   "Post‑stratification weighting adjusts for unequal probabilities of selection.",
-   "Sample size for prevalence = (Z^2 * p * (1‑p)) / d^2, where Z=1.96 for 95% CI.",
-   "A 95% confidence interval that excludes the null does not guarantee clinical relevance."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define sampling bias and give a low‑resource example.",
-    "a": "Sampling bias is systematic error from non‑representative selection; e.g., surveying only clinic attendees in a rural district misses home‑bound patients, under‑estimating disease prevalence.",
-    "hot": true
-   },
-   {
-    "q": "What is the primary factor that determines sample size for evaluating medical officers and residents across departments?",
-    "a": "The expected proportion (p) of the attribute of interest (e.g., satisfactory performance) drives the calculation; the more precise the estimate required, the larger the sample.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which sampling method best achieves proportional representation of physicians from internal medicine, surgery and paediatrics?",
-    "a": "Stratified random sampling, using department as the stratum and drawing proportional samples from each.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which characteristic is NOT typical of convenience sampling?",
-    "a": "It provides known probabilities of selection; convenience samples have unknown probabilities.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "When using cluster sampling of physicians across hospitals, what analytical adjustment is essential?",
-    "a": "Use a design effect or multilevel modelling to adjust standard errors for intra‑cluster correlation.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Name the term for a placental‑confined chromosomal abnormality found after CVS that does not match the fetus.",
-    "a": "Confined placental mosaicism.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which sampling method is reported to give negative results about one‑third of the time compared with more aggressive techniques?",
-    "a": "Fine‑needle aspiration cytology of lymph nodes has a false‑negative rate near 30 % when performed without ultrasound guidance."
-   },
-   {
-    "q": "In a 70‑year‑old woman with post‑menopausal bleeding, what does endometrial sampling showing small tufts and papillae with high atypia in atrophic background suggest?",
-    "a": "Endometrial serous carcinoma (type II) – aggressive histology requiring staging and oncologic management."
-   },
-   {
-    "q": "Compare the main risks of CVS versus amniocentesis.",
-    "a": "CVS carries a 0.5‑1 % risk of miscarriage, higher early‑pregnancy loss, and risk of confined placental mosaicism; amniocentesis has a 0.1‑0.3 % miscarriage risk but later timing (15‑20 weeks) and lower mosaicism risk."
-   },
-   {
-    "q": "Outline the immediate pre‑transfusion responsibilities regarding sampling.",
-    "a": "Verify patient identity, obtain two‑sample blood for ABO/Rh and antibody screen, label correctly, and document any previous transfusion reactions."
-   },
-   {
-    "q": "Why is post‑stratification weighting applied after probability sampling?",
-    "a": "To correct for differential selection probabilities and non‑response, ensuring the sample reflects the target population distribution."
-   },
-   {
-    "q": "How would you distinguish selection bias from measurement bias in a community survey?",
-    "a": "Selection bias arises from who is chosen; measurement bias stems from how data are collected (e.g., faulty questionnaire). Review recruitment versus data‑collection methods."
-   },
-   {
-    "q": "What bedside question helps assess potential non‑response bias in a household survey?",
-    "a": "Ask why some households declined participation; reasons like work patterns or distrust may indicate systematic differences."
-   },
-   {
-    "q": "When a prevalence estimate has a very narrow confidence interval despite a small sample, what is likely wrong?",
-    "a": "The design effect was not accounted for, or the sample was not truly random, leading to over‑precision."
-   },
-   {
-    "q": "Explain why cluster sampling may be preferred in a low‑resource rural setting.",
-    "a": "It reduces travel costs and logistical burden by sampling whole villages or health‑facility clusters, though it requires statistical adjustment for intra‑cluster correlation."
-   },
-   {
-    "q": "What is the effect of HIV prevalence on sampling for a TB prevalence survey?",
-    "a": "Higher HIV rates increase TB incidence; stratifying by HIV status avoids under‑estimating TB prevalence in co‑infected groups."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A researcher wants a sample that mirrors the proportion of physicians in three specialties. Which method should be used?",
-    "o": [
-     "Simple random sampling",
-     "Stratified random sampling",
-     "Systematic sampling",
-     "Convenience sampling"
-    ],
-    "a": 1,
-    "e": "Stratified sampling ensures each specialty is represented proportionally.",
-    "past": true
-   },
-   {
-    "q": "During a community hypertension survey, the calculated design effect is 1.8. How should the original sample size be adjusted?",
-    "o": [
-     "Multiply by 1.8",
-     "Multiply by 1.0",
-     "Multiply by 0.8",
-     "Divide by 1.8"
-    ],
-    "a": 0,
-    "e": "Design effect inflates required sample size; multiply the simple random sample size by 1.8."
-   },
-   {
-    "q": "Which of the following is NOT a typical source of selection bias?",
-    "o": [
-     "Sampling only patients who attend a clinic",
-     "Excluding non‑respondents",
-     "Random digit dialing of households",
-     "Using a non‑representative sampling frame"
-    ],
-    "a": 2,
-    "e": "Random digit dialing yields a probability sample, minimizing selection bias.",
-    "past": true
-   },
-   {
-    "q": "A study uses cluster sampling of health centres and reports a prevalence of 12 % with 95 % CI 10‑14 %. Which statistical adjustment is missing?",
-    "o": [
-     "Adjustment for design effect",
-     "Weighting for age",
-     "Bonferroni correction",
-     "Log‑transformation of data"
-    ],
-    "a": 0,
-    "e": "Cluster designs need a design‑effect adjustment to widen confidence intervals appropriately."
-   },
-   {
-    "q": "Which sampling error can be corrected by post‑stratification weighting?",
-    "o": [
-     "Measurement bias",
-     "Recall bias",
-     "Selection bias due to unequal probabilities",
-     "Observer bias"
-    ],
-    "a": 2,
-    "e": "Weighting corrects for unequal selection probabilities and non‑response."
-   },
-   {
-    "q": "In a low‑resource setting, which sampling method is most feasible for a rapid outbreak assessment?",
-    "o": [
-     "Stratified random",
-     "Convenience",
-     "Systematic",
-     "Cluster"
-    ],
-    "a": 3,
-    "e": "Cluster sampling limits travel and resource use while still providing a probability framework."
-   },
-   {
-    "q": "After CVS at 12 weeks, a placenta‑only trisomy 21 result is found. What is the most appropriate next step?",
-    "o": [
-     "Terminate pregnancy",
-     "Offer amniocentesis for fetal karyotype",
-     "Reassure and discharge",
-     "Repeat CVS at 16 weeks"
-    ],
-    "a": 1,
-    "e": "Amniocentesis can determine whether the fetus is affected, as confined placental mosaicism may give a false‑positive CVS.",
-    "past": true
-   },
-   {
-    "q": "Which of the following statements about convenience sampling is true?",
-    "o": [
-     "It provides known selection probabilities",
-     "It yields the smallest confidence intervals",
-     "It eliminates non‑response bias",
-     "It minimizes cost and time"
-    ],
-    "a": 3,
-    "e": "Convenience sampling is cheap and quick but does not provide known probabilities."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 45‑year‑old male farmer is surveyed for hypertension. The team uses simple random sampling from a village register of 800 households, selects 80 households, and measures blood pressure in one adult per household.",
-    "qs": [
-     {
-      "q": "What is the main limitation of this sampling approach?",
-      "a": "Only one adult per household may miss intra‑household variation, leading to selection bias if the chosen adult is not random."
-     },
-     {
-      "q": "How could the design be improved without greatly increasing cost?",
-      "a": "Use stratified sampling by age‑group within households or select two adults per household to capture variability."
-     },
-     {
-      "q": "If the observed prevalence is 22 % with 95 % CI 18‑26 %, what does the confidence interval indicate?",
-      "a": "We are 95 % confident the true population prevalence lies between 18 % and 26 %; the interval width reflects sample size and design effect."
-     }
-    ]
-   },
-   {
-    "v": "A 28‑week pregnant woman undergoes CVS. The procedure is uneventful, but two hours later she reports mild abdominal cramping and a small amount of vaginal spotting.",
-    "qs": [
-     {
-      "q": "What immediate complication should be most vigilantly observed?",
-      "a": "Early miscarriage due to procedure‑related placental disruption; monitor for increasing bleeding or loss of fetal cardiac activity."
-     },
-     {
-      "q": "Which follow‑up test confirms fetal well‑being after CVS?",
-      "a": "Repeat ultrasound for fetal heartbeat and growth; consider amniocentesis if chromosomal results are discordant."
-     },
-     {
-      "q": "How does confined placental mosaicism affect interpretation of CVS results?",
-      "a": "It can produce abnormal chromosomal findings confined to placenta, so a normal amniocentesis is required to rule out fetal involvement."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming convenience samples are representative and quoting prevalence without caveats.",
-   "Failing to apply the design effect when calculating sample size for cluster surveys.",
-   "Using the same sample size formula for rare outcomes without adjusting the expected proportion (p).",
-   "Neglecting post‑stratification weighting, leading to biased prevalence estimates.",
-   "Confusing selection bias with measurement bias and attributing errors to the wrong source.",
-   "Reporting overly narrow confidence intervals because intra‑cluster correlation was ignored.",
-   "Over‑relying on a single household respondent to represent the entire family.",
-   "Not documenting non‑response rates, which limits assessment of bias."
-  ],
-  "exam": [
-   "Define sampling bias and give a low‑resource example. — Sampling bias is systematic error from non‑representative selection; e.g., surveying only clinic attendees in a rural district misses home‑bound patients, under‑estimating disease prevalence.",
-   "What is the primary factor that determines sample size for evaluating medical officers and residents across departments? — The expected proportion (p) of the attribute of interest (e.g., satisfactory performance) drives the calculation; the more precise the estimate required, the larger the sample.",
-   "Which sampling method best achieves proportional representation of physicians from internal medicine, surgery and paediatrics? — Stratified random sampling, using department as the stratum and drawing proportional samples from each.",
-   "Which characteristic is NOT typical of convenience sampling? — It provides known probabilities of selection; convenience samples have unknown probabilities.",
-   "When using cluster sampling of physicians across hospitals, what analytical adjustment is essential? — Use a design effect or multilevel modelling to adjust standard errors for intra‑cluster correlation.",
-   "Name the term for a placental‑confined chromosomal abnormality found after CVS that does not match the fetus. — Confined placental mosaicism.",
-   "Which sampling method is reported to give negative results about one‑third of the time compared with more aggressive techniques? — Fine‑needle aspiration cytology of lymph nodes has a false‑negative rate near 30 % when performed without ultrasound guidance.",
-   "In a 70‑year‑old woman with post‑menopausal bleeding, what does endometrial sampling showing small tufts and papillae with high atypia in atrophic background suggest? — Endometrial serous carcinoma (type II) – aggressive histology requiring staging and oncologic management.",
-   "Compare the main risks of CVS versus amniocentesis. — CVS carries a 0.5‑1 % risk of miscarriage, higher early‑pregnancy loss, and risk of confined placental mosaicism; amniocentesis has a 0.1‑0.3 % miscarriage risk but later timing (15‑20 weeks) and lower mosaicism risk.",
-   "Outline the immediate pre‑transfusion responsibilities regarding sampling. — Verify patient identity, obtain two‑sample blood for ABO/Rh and antibody screen, label correctly, and document any previous transfusion reactions.",
-   "Why is post‑stratification weighting applied after probability sampling? — To correct for differential selection probabilities and non‑response, ensuring the sample reflects the target population distribution.",
-   "How would you distinguish selection bias from measurement bias in a community survey? — Selection bias arises from who is chosen; measurement bias stems from how data are collected (e.g., faulty questionnaire). Review recruitment versus data‑collection methods.",
-   "What bedside question helps assess potential non‑response bias in a household survey? — Ask why some households declined participation; reasons like work patterns or distrust may indicate systematic differences.",
-   "When a prevalence estimate has a very narrow confidence interval despite a small sample, what is likely wrong? — The design effect was not accounted for, or the sample was not truly random, leading to over‑precision."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-14",
-  "checked": "2026-11-14"
- }
+ "kind": "publicHealth",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

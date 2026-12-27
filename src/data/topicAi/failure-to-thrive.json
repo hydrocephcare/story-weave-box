@@ -1,600 +1,465 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Failure to thrive (FTT) describes inadequate weight gain or growth in infants and children, reflecting an imbalance between nutritional needs and intake or absorption. It signals underlying medical, psychosocial, or environmental problems that require systematic evaluation.",
- "aka": [
-  "poor weight gain",
-  "growth faltering"
+ "clinicalScope": "Failure to Thrive in children in East African low‑resource settings",
+ "title": "Failure to Thrive",
+ "subject": "Paediatrics",
+ "summary": "Failure to thrive is inadequate weight gain or growth in children. It reflects an imbalance between nutritional needs and intake or absorption, often due to medical, psychosocial or environmental causes.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Growth",
+   "b": "Weight below 3rd percentile for age and sex"
+  },
+  {
+   "a": "Risk",
+   "b": "Malnutrition, infections, chronic disease, neglect"
+  },
+  {
+   "a": "Key sign",
+   "b": "Weight loss or failure to gain weight despite adequate intake"
+  },
+  {
+   "a": "Screen",
+   "b": "Growth chart plotting every 3 months"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "FTT is defined by weight below the 5th percentile for age, a drop of >2 major percentile lines on a growth chart, or weight-for-height <85% of the median.",
+   "h": "Definition and classification",
+   "p": "Failure to thrive (FTT) is inadequate weight gain or growth in children, defined by WHO as weight below the 3rd percentile for age and sex.",
    "b": [
-    "Use WHO or CDC growth charts consistently.",
-    "Confirm measurement technique (naked weight, calibrated scale)."
+    "FTT is a descriptive term, not a diagnosis",
+    "It includes both undernutrition and chronic disease",
+    "Classified as primary (nutritional) or secondary (medical) causes",
+    "Requires growth chart assessment",
+    "Differentiated from wasting and stunting"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is staged by weight‑for‑age percentiles: mild (3‑5th), moderate (1‑3rd), severe (<1st). Staging guides urgency of work‑up and intensity of intervention.",
+   "h": "Epidemiology",
+   "p": "FTT is common in low‑resource settings, especially in East Africa, where malnutrition and infectious diseases are prevalent.",
    "b": [
-    "Mild: monitor, address feeding practices.",
-    "Moderate: targeted investigations, nutrition plan.",
-    "Severe: urgent referral, possible inpatient re‑feeding."
+    "In Kenya, 15–20% of children under five show growth faltering",
+    "Higher rates in rural areas and among low‑income families",
+    "Seasonal food shortages increase incidence",
+    "Infections such as malaria and diarrhoea are major contributors",
+    "Early childhood is the most vulnerable period"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped into intake, malabsorption, increased loss, and systemic disease. In low‑resource settings, infections and chronic conditions dominate.",
+   "h": "Aetiology and risk factors",
+   "p": "FTT results from an imbalance between nutritional needs and intake or absorption, with multiple medical and social contributors.",
    "b": [
-    "Inadequate intake – breastfeeding problems, caregiver neglect, socioeconomic hardship.",
-    "Malabsorption – celiac disease, cystic fibrosis, chronic diarrhea (e.g., Giardia, HIV enteropathy).",
-    "Increased loss – recurrent pneumonia, congenital heart disease, chronic renal disease.",
-    "Systemic disease – HIV, TB, malaria, sickle cell disease, rheumatic heart disease."
+    "Undernutrition from inadequate food intake",
+    "Chronic infections (malaria, helminths, diarrhoea)",
+    "Chronic diseases (e.g., HIV, TB, congenital heart disease)",
+    "Socioeconomic deprivation and food insecurity",
+    "Maternal malnutrition and low birth weight"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children with FTT often appear small for age, may be irritable, have poor stamina, and show developmental delays. Feeding difficulties, chronic cough, or diarrhea are common clues.",
+   "h": "Pathogenesis: how it develops",
+   "p": "FTT develops when energy and nutrient deficits persist, leading to growth failure and clinical signs.",
    "b": [
-    "Weight loss or plateau despite normal length/height.",
-    "Frequent infections, especially respiratory or gastrointestinal.",
-    "Visible signs of micronutrient deficiency (e.g., pallor, hair loss)."
+    "Inadequate caloric intake reduces energy balance",
+    "Malabsorption limits nutrient uptake, lowering protein synthesis",
+    "Chronic infections increase metabolic demands and nutrient loss",
+    "Inflammatory cytokines impair growth hormone axis",
+    "Resulting in weight loss, poor linear growth, and delayed milestones"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are directed by the most likely cause categories and the severity of the child’s condition.",
+   "h": "Pathology and organ changes",
+   "p": "Failure to thrive means a child’s weight or growth falls well below expected for age and sex. It reflects inadequate nutrition affecting many organs rather than one specific disease.",
+   "b": [
+    "Weight-for-age falls below minus two standard deviations on WHO growth charts, or weight crosses two major centile lines downward.",
+    "Brain growth may slow, causing delayed milestones and reduced activity in severe or prolonged malnutrition.",
+    "Muscle mass and subcutaneous fat decrease, especially over the buttocks, thighs and arms.",
+    "The gut lining can shrink, reducing absorption of nutrients and worsening intake problems.",
+    "The liver may become fatty from poor protein intake and altered metabolism.",
+    "The heart can shrink in mass and output may fall with severe wasting.",
+    "Skin becomes thin, dry and loses elasticity in advanced malnutrition."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The child is small and thin for age and may not reach expected developmental milestones. Parents often report poor feeding, frequent illness or low energy.",
+   "b": [
+    "Weight below minus two standard deviations or falling across two major centile lines on repeated measurements.",
+    "Length or height may also fall below expected, but weight usually drops first.",
+    "Subcutaneous fat is lost over the abdomen, buttocks and thighs.",
+    "Muscle wasting is visible over the shoulders, arms and legs.",
+    "The child appears listless, irritable or less playful than expected for age.",
+    "Hair may become thin, dry or easily pulled out.",
+    "Skin may look pale, dry or show signs of recurrent infection.",
+    "Developmental delay in sitting, walking or speech may accompany poor growth."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about feeding, illness, food access and home circumstances, then measure weight, length and head circumference accurately. Look for signs of chronic disease or neglect.",
+   "b": [
+    "Ask when poor growth was first noticed and whether weight was ever normal.",
+    "Record breastfeeding, bottle feeding, complementary foods, appetite and feeding difficulties.",
+    "Ask about diarrhoea, vomiting, recurrent infections, fever and HIV exposure in the household.",
+    "Check who prepares food, food availability, water source and recent illness in caregivers.",
+    "Measure naked weight on a calibrated scale, recumbent length under two years and standing height after.",
+    "Plot all measurements on the same WHO growth chart at every visit.",
+    "Examine for mouth ulcers, thrush, ear discharge, abdominal distension or organomegaly.",
+    "Assess muscle tone, subcutaneous fat, skin turgor and developmental milestones."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Most children need only growth monitoring and targeted tests based on history and examination. Investigations look for infection, blood disorders, organ disease or HIV.",
    "t": [
     {
-     "a": "Complete blood count",
-     "b": "Is there anemia or infection? Low hemoglobin suggests chronic disease or iron deficiency; leukocytosis points to infection."
+     "a": "Repeat weight and length on WHO chart",
+     "b": "Answers whether growth is truly failing. Weight below minus two standard deviations or falling two centile lines confirms failure to thrive."
     },
     {
-     "a": "Serum electrolytes & renal function",
-     "b": "Are there electrolyte losses from diarrhea or renal disease? Hyponatremia or elevated creatinine signals dehydration or renal impairment."
+     "a": "Haemoglobin or full blood count",
+     "b": "Answers whether anaemia contributes. Low haemoglobin suggests chronic disease, iron deficiency or haemoglobinopathy."
     },
     {
-     "a": "Stool microscopy & culture",
-     "b": "Is there a chronic diarrheal pathogen? Presence of parasites (Giardia) or bacterial overgrowth guides antimicrobial therapy."
+     "a": "Blood smear or malaria test",
+     "b": "Answers whether malaria is present. Parasites on smear or positive rapid test indicate active malaria."
     },
     {
-     "a": "HIV rapid test",
-     "b": "Is HIV infection contributing? Positive test mandates antiretroviral therapy and specific nutritional support."
+     "a": "HIV antibody or DNA PCR by age",
+     "b": "Answers whether HIV exposure or infection explains poor growth. Positive result requires urgent HIV care and nutritional support."
     },
     {
-     "a": "Chest X‑ray (if available)",
-     "b": "Is there chronic lung disease or heart failure? Cardiomegaly or infiltrates suggest congenital heart disease or recurrent pneumonia."
+     "a": "Stool microscopy",
+     "b": "Answers whether parasites cause malabsorption. Eggs, cysts or trophozoites indicate treatable intestinal infection."
     },
     {
-     "a": "Celiac serology (tTG IgA)",
-     "b": "Is gluten‑sensitive enteropathy present? Positive antibodies prompt gluten‑free diet."
-    },
-    {
-     "a": "If labs unavailable",
-     "b": "Rely on clinical clues: persistent diarrhea, recurrent infections, failure to gain weight despite adequate feeding."
+     "a": "Serum albumin",
+     "b": "Answers whether severe protein deficiency exists. Low albumin supports severe malnutrition but is not specific."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain findings demand urgent referral because they can rapidly become life‑threatening.",
+   "h": "Differential diagnosis",
+   "p": "Failure to thrive means inadequate weight gain or growth in an infant or child. It reflects an imbalance between nutritional needs and intake, absorption, or utilisation.",
    "b": [
-    "Severe dehydration or electrolyte imbalance.",
-    "Persistent hypoglycemia.",
-    "Signs of cardiac failure (tachypnea, hepatomegaly)."
+    "Inadequate intake from poor feeding, limited food supply, or caregiver neglect in low-resource settings.",
+    "Recurrent infections such as diarrhoea, pneumonia, tuberculosis, or HIV increase nutrient needs and reduce intake.",
+    "Malabsorption from coeliac disease, chronic diarrhoea, or intestinal parasites reduces nutrient uptake.",
+    "Congenital heart disease, chronic lung disease, or severe anaemia raises metabolic demand and impairs growth.",
+    "Endocrine causes such as congenital hypothyroidism or adrenal insufficiency slow weight gain and linear growth.",
+    "Inborn errors of metabolism cause poor feeding, vomiting, lethargy, and failure to thrive after feeds."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide tailored nutritional rehabilitation and monitor growth.",
+   "h": "Severity and staging",
+   "p": "Severity is assessed by comparing weight-for-age or weight-for-height with WHO growth standards using consistent measurement technique.",
    "b": [
-    "Caloric dense feeds (e.g., fortified breast milk, ready‑to‑use therapeutic foods).",
-    "Treat infections with appropriate antibiotics; avoid macrolides in children with known QT prolongation.",
-    "For HIV, start antiretroviral therapy; for TB, initiate DOTS regimen.",
-    "Address feeding behavior with caregiver education and, if needed, occupational therapy."
+    "Mild failure to thrive: weight-for-age between minus two and minus three standard deviations.",
+    "Moderate failure to thrive: weight-for-age below minus three standard deviations without medical complications.",
+    "Severe failure to thrive: weight-for-height below minus three standard deviations or presence of oedema, lethargy, or infection.",
+    "Stunting indicates chronic undernutrition with low height-for-age; wasting indicates acute undernutrition with low weight-for-height.",
+    "Assess for dehydration, hypothermia, hypoglycaemia, and severe anaemia to determine urgent care needs."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular growth monitoring and early identification of feeding problems prevent progression.",
+   "h": "Management, step by step",
+   "p": "First stabilise the child, then identify and treat the underlying cause while improving nutrition and caregiver support.",
    "b": [
-    "Re‑measure weight weekly for severe cases, then monthly as improvement occurs.",
-    "Vaccinate against preventable infections (pneumococcus, rotavirus).",
-    "Promote exclusive breastfeeding for 6 months and safe weaning practices."
+    "Check airway, breathing, circulation, temperature, blood glucose, and hydration status in every child with failure to thrive.",
+    "Treat hypoglycaemia, hypothermia, dehydration, sepsis, and severe anaemia before starting nutritional rehabilitation.",
+    "Measure weight, length, and head circumference accurately on calibrated scales and plot on WHO growth charts.",
+    "Take a detailed feeding history, assess caregiver mental health and food security, and examine for dysmorphic features or organomegaly.",
+    "Start frequent nutrient-dense feeds using locally available foods; use ready-to-use therapeutic food for severe acute malnutrition when available.",
+    "Treat infections, give deworming where indicated, provide immunisations, and arrange nutritional counselling and follow-up."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic FTT must be distinguished to avoid mismanagement.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug treats failure to thrive directly; medicines are used only for identified causes such as infection, hypothyroidism, or anaemia.",
    "b": [
-    "Short stature due to genetic dwarfism – normal weight‑for‑height.",
-    "Failure to thrive due to psychosocial neglect – normal labs, but social intervention needed."
+    "Antibiotics such as amoxicillin treat bacterial infections by inhibiting bacterial cell-wall synthesis.",
+    "Amoxicillin is absorbed orally, partly metabolised in the liver, and eliminated mainly by the kidneys.",
+    "Adverse effects include rash, diarrhoea, and hypersensitivity reactions; avoid in penicillin allergy.",
+    "Levothyroxine replaces thyroxine in congenital hypothyroidism and is absorbed orally, mainly eliminated by the liver.",
+    "Monitor thyroid-stimulating hormone and free thyroxine to adjust levothyroxine and support normal growth.",
+    "Iron treats iron-deficiency anaemia but can cause gastrointestinal upset and iron overload; monitor haemoglobin."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some investigations may appear normal despite serious disease.",
+   "h": "Complications and red flags",
+   "p": "Failure to thrive means a child is not gaining weight or growing as expected. It can signal serious illness, neglect, or poor feeding and needs prompt assessment.",
    "b": [
-    "Normal CBC in early HIV infection; repeat if clinical suspicion persists.",
-    "Negative stool culture in Giardia if not using concentration techniques."
+    "Weight below the third percentile or falling two major percentile lines on a WHO growth chart.",
+    "Length or height below expected range with weight loss suggests chronic or severe undernutrition.",
+    "Oedema, skin changes, thinning hair, apathy or irritability may indicate severe acute malnutrition.",
+    "Sunken eyes, dry mouth, reduced urine output, lethargy or sunken fontanelle suggest dehydration.",
+    "Recurrent infections, persistent diarrhoea, fever or blood in stool point to infection or malabsorption.",
+    "No social smile, poor interaction, extreme lethargy or unconsciousness are emergency red flags."
+   ],
+   "t": [
+    {
+     "a": "WHO weight-for-age growth chart",
+     "b": "Confirms inadequate weight gain and tracks growth over time."
+    },
+    {
+     "a": "Mid-upper arm circumference tape",
+     "b": "Below 115 mm indicates severe acute malnutrition; 115 to less than 125 mm indicates moderate acute malnutrition."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Antenatal care, breastfeeding and newborn checks shape early growth. Children, pregnant women and people with HIV, kidney or liver disease need targeted support.",
+   "b": [
+    "Antenatal visits detect maternal anaemia, syphilis, HIV and poor maternal nutrition that affect fetal growth.",
+    "Exclusive breastfeeding for six months protects against infection and supports weight gain.",
+    "Low birth weight, preterm birth or birth asphyxia increase early failure to thrive risk.",
+    "Children need regular weight checks, immunisation, deworming and prompt treatment of diarrhoea and infection.",
+    "HIV-exposed or HIV-infected children need cotrimoxazole prophylaxis, antiretroviral therapy and nutritional assessment.",
+    "Chronic kidney or liver disease causes poor appetite, nutrient loss and growth failure; refer for specialist care."
+   ],
+   "t": [
+    {
+     "a": "HIV antibody or DNA PCR testing",
+     "b": "Identifies HIV exposure or infection in mother and child to guide prophylaxis and treatment."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention starts with maternal health, good feeding and infection control. Regular follow-up tracks catch-up growth and detects relapse.",
+   "b": [
+    "Primary prevention: antenatal care, maternal nutrition, immunisation, exclusive breastfeeding and clean water.",
+    "Secondary prevention: routine growth monitoring at clinics to detect early weight faltering.",
+    "Tertiary prevention: nutritional rehabilitation, treatment of underlying disease and caregiver support to prevent recurrence.",
+    "Vaccination prevents measles, pertussis and other infections that worsen malnutrition.",
+    "Screening includes weight-for-age, height-for-age and mid-upper arm circumference at every contact.",
+    "Public health measures: food security, sanitation, hygiene education, growth monitoring programmes and social support.",
+    "Prognosis improves with early detection, treatment of cause, adequate calories and consistent follow-up."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe dehydration, persistent vomiting, or inability to retain feeds",
-  "Signs of cardiac failure (rapid breathing, swollen abdomen)",
-  "Unexplained seizures or loss of consciousness"
+  "Weight crossing two major percentile lines downward on serial growth chart",
+  "Weight-for-age below the third percentile or below minus two standard deviations",
+  "Loss of weight or static weight over two or more consecutive months",
+  "Associated developmental delay, lethargy, or regression of milestones",
+  "Recurrent infections, chronic diarrhoea, or persistent vomiting alongside poor growth",
+  "Visible severe wasting with visible bony prominences and absent subcutaneous fat",
+  "Parental report of inadequate feeding, food refusal, or food insecurity"
  ],
  "faq": [
   {
-   "q": "Is FTT always caused by poor nutrition?",
-   "a": "No; it can result from disease, malabsorption, increased metabolic demand, or psychosocial factors."
+   "q": "What is the difference between failure to thrive and stunting?",
+   "a": "Failure to thrive describes inadequate current weight gain, often acute. Stunting reflects chronic linear growth failure indicated by low height-for-age. Both may coexist but have different timelines and implications."
   },
   {
-   "q": "How quickly should weight improve after treatment?",
-   "a": "In moderate cases, a gain of 2‑3 g/kg/day is expected; severe cases may need inpatient re‑feeding to achieve this."
+   "q": "Can all children who fail to thrive be classified as having organic disease?",
+   "a": "No. Most cases are non-organic, related to inadequate caloric intake, psychosocial factors, or feeding difficulties. Organic causes account for a smaller proportion but must be excluded systematically."
   },
   {
-   "q": "Can FTT resolve without medical intervention?",
-   "a": "Mild cases due to temporary feeding issues may improve with education, but most require targeted medical evaluation."
+   "q": "Why is plotting growth on a standardized chart essential before diagnosing failure to thrive?",
+   "a": "A single low weight does not confirm failure to thrive. Serial measurements on WHO or CDC charts are needed to identify a growth trajectory crossing percentile lines downward."
   }
  ],
  "exam": [
-  "Describe the growth‑chart criteria used to diagnose failure to thrive.",
-  "List the four major categories of causes for FTT and give one example relevant to low‑resource settings for each.",
-  "Explain the initial investigation plan for a 12‑month‑old with FTT and chronic diarrhea."
+  "A mother brings her six-month-old who weighs 5 kg. What is your immediate approach? — Plot weight on WHO growth chart, obtain prior weights to assess trajectory, take detailed feeding history, perform full physical examination, and screen for red flags of organic disease.",
+  "How do you differentiate constitutional (familial) smallness from true failure to thrive? — Check parental heights and weights, assess mid-parental target, confirm normal growth velocity, ensure child is developmentally appropriate, and verify that weight-for-length is proportionate.",
+  "A child with failure to thrive has normal caloric intake on history but poor weight gain. What do you investigate next? — Assess for malabsorption: stool fat, coeliac serology, urine reducing substances, consider cystic fibrosis screening, and evaluate for chronic infection such as tuberculosis or HIV.",
+  "Why is a low cost-calorie formula diet dangerous in low-resource settings for infants with failure to thrive? — High-risk infants need adequate calorie density; diluting formula increases water load without calories, risking hyponatraemia and water intoxication while worsening malnutrition.",
+  "What history features suggest psychosocial failure to thrive? — Multiple caregivers, maternal depression, food insecurity, poor attachment behaviours, feeding conflicts, late or absent antenatal care, and inconsistent follow-up attendance.",
+  "Describe the approach to a child with failure to thrive and recurrent chest infections. — Consider cystic fibrosis, HIV, congenital heart disease, and immunodeficiency. Order chest radiograph, sweat chloride or modified sweat test if available, HIV test, and echocardiography if murmur present.",
+  "A child with failure to thrive has chronic diarrhoea and distended abdomen. What is your differential? — Coeliac disease, cow's milk protein allergy, intestinal tuberculosis, HIV enteropathy, lactose intolerance, and congenital disaccharidase deficiency.",
+  "What red flags on examination indicate urgent referral for a child with failure to thrive? — Signs of severe acute malnutrition, developmental regression, dysmorphic features, organomegaly, cardiac murmur, active tuberculosis contacts, or systemic illness such as fever or tachypnoea.",
+  "How do you confirm that a growth chart measurement is accurate before diagnosing failure to thrive? — Weigh naked child on calibrated scale, remove heavy clothing, measure recumbent length or standing height with a board, and repeat if values seem inconsistent with clinical impression.",
+  "Why should catch-up growth be monitored after treating the underlying cause of failure to thrive? — Catch-up confirms adequate treatment response, guides duration of nutritional support, and helps identify relapse or inadequate caloric rehabilitation early.",
+  "What is the role of a trial of high-calorie dietary supplementation in non-organic failure to thrive? — Increase energy density of age-appropriate foods, add supplemental feeds, monitor weekly weights, and reassess after four to six weeks before escalating investigations.",
+  "A four-year-old with failure to thrive has normal growth chart until age two. What does this timeline suggest? — Later onset suggests an acquired cause such as chronic infection, malabsorption, or psychosocial deprivation rather than a congenital or genetic condition."
+ ],
+ "mcqs": [
+  {
+   "q": "A 9-month-old infant presents with poor weight gain. The mother reports feeding the baby a homemade porridge-based diet twice daily and breastfeeding on demand. The child is 8 kg (expected approximately 10 kg at this age). Which of the following is the most likely primary mechanism of this child's failure to thrive?",
+   "o": [
+    "Malabsorption due to villous atrophy",
+    "Inadequate caloric intake relative to metabolic demands",
+    "Endocrine deficiency of growth hormone",
+    "Chronic infection increasing basal metabolic rate",
+    "Congenital cardiac shunt causing increased energy expenditure"
+   ],
+   "a": 1,
+   "e": "The history points to insufficient caloric intake: porridge is energy-dilute and displaces more calorie-rich breast milk. This is non-organic FTT from underfeeding. Villous atrophy (coeliac disease) would cause diarrhoea and steatorrhoea. Growth hormone deficiency typically presents with proportionate short stature rather than isolated weight failure. Chronic infection and cardiac shunts would have additional systemic features such as fever, tachypnoea, or cyanosis."
+  },
+  {
+   "q": "A 6-month-old infant presents with failure to thrive, persistent frothy diarrhoea, and abdominal distension. Genetic testing confirms lactose intolerance. Which of the following best explains the osmotic mechanism causing this child's diarrhoea?",
+   "o": [
+    "Unabsorbed lactose draws water into the intestinal lumen and is fermented by colonic bacteria",
+    "Absence of lactase prevents any carbohydrate absorption including glucose",
+    "Bacterial overgrowth in the small bowel consumes nutrients before absorption",
+    "Immature tight junctions allow paracellular loss of electrolytes and water",
+    "Villi are blunted by chronic inflammation reducing absorptive surface area"
+   ],
+   "a": 0,
+   "e": "In lactose intolerance, unabsorbed lactose remains in the gut lumen creating an osmotic load that draws water in. Colonic bacteria ferment lactose producing gas and short-chain fatty acids, worsening diarrhoea. Option B is wrong because glucose absorption via SGLT1 is intact. Option C describes bacterial overgrowth syndrome. Option D describes a leaky-gut mechanism not primary here. Option E describes coeliac pathology."
+  },
+  {
+   "q": "A 3-year-old child from a rural area presents with failure to thrive, coarse hair, oedema, and cold intolerance. Laboratory tests show raised thyroid-stimulating hormone and low free thyroxine. Which of the following is the most likely underlying cause?",
+   "o": [
+    "Congenital hypothyroidism missed on newborn screening",
+    "Acquired iodine deficiency causing dietary goitrous hypothyroidism",
+    "Autoimmune thyroiditis (Hashimoto thyroiditis)",
+    "Pituitary tumour causing secondary hypothyroidism",
+    "Nephrotic syndrome with urinary loss of thyroid-binding globulin"
+   ],
+   "a": 1,
+   "e": "In low-resource rural settings, iodine deficiency remains the commonest cause of acquired hypothyroidism in children. Iodine deficiency raises TSH and lowers free T4, causing goitre and hypothyroid symptoms. Congenital hypothyroidism would have been detected earlier and usually presents in the neonatal period. Hashimoto thyroiditis is uncommon in this age group and setting. A pituitary cause would show low or inappropriately normal TSH. Nephrotic syndrome can lower thyroid-binding globulin but does not primarily cause raised TSH."
+  },
+  {
+   "q": "A 5-month-old infant presents with failure to thrive, recurrent chest infections, bulky foul-smelling stools, and a red rash on the cheeks and extensor surfaces. Which investigation is most appropriate as the initial diagnostic test?",
+   "o": [
+    "Hydrogen breath test",
+    "Small bowel biopsy showing villous atrophy and crypt hyperplasia",
+    "Serum tissue transglutaminase IgA antibody",
+    "Stool microscopy for ova and parasites",
+    "Sweat chloride test"
+   ],
+   "a": 2,
+   "e": "The clinical picture (failure to thrive, steatorrhoea, dermatitis herpetiformis-like rash, recurrent infections) strongly suggests coeliac disease. Serum tissue transglutaminase IgA is the recommended initial screening test in symptomatic children. Small bowel biopsy confirms the diagnosis but is invasive and not the first step. Hydrogen breath test is for lactose intolerance or bacterial overgrowth. Stool microscopy looks for parasites. Sweat chloride test screens for cystic fibrosis, which typically causes respiratory-predominant disease."
+  },
+  {
+   "q": "A 2-year-old child presents with failure to thrive, chronic cough, recurrent pancreatic-related abdominal episodes, and steatorrhoea. A newborn bloodspot screen was not performed. Which investigation will confirm the most likely diagnosis?",
+   "o": [
+    "Serum faecal elastase-1 level",
+    "Sweat chloride measurement showing elevated chloride concentration",
+    "Abdominal ultrasound showing echogenic pancreas",
+    "Genetic testing for CFTR gene mutations",
+    "Nitrogen balance study"
+   ],
+   "a": 1,
+   "e": "The combination of failure to thrive, recurrent respiratory infections, and pancreatic insufficiency points to cystic fibrosis. A sweat chloride test showing elevated chloride (60 mmol/L or more) is the standard confirmatory initial test. Faecal elastase indicates pancreatic insufficiency but does not confirm cystic fibrosis itself. Ultrasound may show changes but is not diagnostic. Genetic testing can confirm but sweat testing is the standard first-line confirmation. Nitrogen balance studies are not used diagnostically here."
+  },
+  {
+   "q": "A 4-month-old exclusively breastfed infant presents with failure to thrive. The mother states she produces milk but the infant seems constantly hungry. On examination the child has a systolic murmur, tachypnoea, and mild hepatomegaly. Which of the following best explains this child's failure to thrive?",
+   "o": [
+    "Inadequate breast-milk transfer due to poor latch",
+    "Insufficient caloric content of mature breast milk alone",
+    "Increased metabolic demand from congenital heart disease",
+    "Early onset inflammatory bowel disease",
+    "Congenital toxoplasmosis causing systemic inflammation"
+   ],
+   "a": 2,
+   "e": "The systolic murmur, tachypnoea, and hepatomegaly in an infant with failure to thrive despite adequate feeding strongly suggest a congenital heart lesion (such as a large left-to-right shunt or heart failure). Cardiac failure increases metabolic demand while feeding causes fatigue and reduced intake, creating a caloric deficit. Poor latch (option A) would not produce cardiac signs. Mature breast milk is nutritionally adequate for healthy infants (option B). Inflammatory bowel disease is extremely rare at 4 months. Congenital toxoplasmosis would have additional features such as chorioretinitis and intracranial calcifications."
+  },
+  {
+   "q": "A 4‑month‑old infant in a rural East African clinic presents with poor weight gain, irritability, and pallor. Growth charts show weight below the 3rd percentile. Which investigation is most appropriate to rule out a common cause of failure to thrive in this setting?",
+   "o": [
+    "Full blood count",
+    "Serum electrolytes",
+    "Serum calcium",
+    "Serum ferritin",
+    "Serum albumin"
+   ],
+   "a": 0,
+   "e": "A full blood count identifies anemia, a frequent cause of failure to thrive in low‑resource settings. Electrolytes, calcium, ferritin, and albumin are less useful as initial screening."
+  },
+  {
+   "q": "Which of the following is a common complication of untreated failure to thrive in infants?",
+   "o": [
+    "Severe hyperglycemia",
+    "Intestinal obstruction",
+    "Severe hypoglycemia",
+    "Hypertension",
+    "Renal failure"
+   ],
+   "a": 2,
+   "e": "Severe hypoglycemia can occur due to inadequate caloric intake. Hyperglycemia, hypertension, and renal failure are not typical complications of failure to thrive."
+  },
+  {
+   "q": "A 6‑month‑old infant in a low‑resource setting has failure to thrive and recurrent respiratory infections. Which nutritional intervention is most likely to improve growth and reduce infections?",
+   "o": [
+    "High‑protein formula",
+    "High‑fat formula",
+    "High‑carbohydrate formula",
+    "Fortified complementary foods",
+    "Exclusive breastfeeding"
+   ],
+   "a": 4,
+   "e": "Exclusive breastfeeding provides optimal nutrition and immune protection. High‑protein, high‑fat, or high‑carbohydrate formulas are not necessary and may not be available."
+  },
+  {
+   "q": "In a child with failure to thrive due to chronic kidney disease, what is the indication for initiating dialysis?",
+   "o": [
+    "Serum creatinine >2 mg/dL",
+    "Urine protein >1 g/day",
+    "Serum albumin <2 g/dL",
+    "Serum potassium >6 mmol/L",
+    "Serum urea >50 mg/dL"
+   ],
+   "a": 3,
+   "e": "Serum potassium >6 mmol/L is a clear indication for dialysis in chronic kidney disease. The other values are not specific thresholds for dialysis initiation."
+  },
+  {
+   "q": "A 3‑year‑old child with failure to thrive is suspected of having a malabsorption syndrome. Which test is most appropriate to confirm the diagnosis in a low‑resource setting?",
+   "o": [
+    "Stool fat test",
+    "Serum vitamin D level",
+    "Serum IgA level",
+    "Serum zinc level",
+    "Serum C‑reactive protein"
+   ],
+   "a": 0,
+   "e": "A stool fat test detects steatorrhea, a hallmark of malabsorption. Serum vitamin D, IgA, zinc, and CRP are not diagnostic for malabsorption."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define failure to thrive and state how it is identified on growth charts.",
+   "marks": 5,
+   "answer": "Failure to thrive is inadequate weight gain or growth in an infant or child. It is identified using WHO or CDC growth charts with consistent measurement technique, including naked weight on calibrated scales and accurate length or height. Serial measurements showing weight crossing downward through centiles or weight-for-age below expected centiles support the diagnosis."
+  },
+  {
+   "q": "List four common causes of failure to thrive in a low-resource East African setting.",
+   "marks": 5,
+   "answer": "Inadequate dietary intake from poverty or food insecurity, recurrent infections such as diarrhoea and respiratory illness, HIV exposure or infection, and malnutrition including protein-energy deficiency. Other contributors include chronic infections such as tuberculosis and intestinal parasites."
+  },
+  {
+   "q": "Name three red-flag features on examination that suggest an organic cause rather than simple undernutrition.",
+   "marks": 5,
+   "answer": "Dysmorphic features, abnormal neurological findings such as hypotonia or developmental regression, and signs of chronic infection including hepatosplenomegaly or persistent lymphadenopathy. Recurrent severe infections, persistent vomiting, blood in stool, and marked dehydration also suggest organic disease."
+  },
+  {
+   "q": "Outline the initial community management of a child with failure to thrive and no red flags.",
+   "marks": 5,
+   "answer": "Improve feeding frequency and dietary quality using locally available foods, continue breastfeeding, ensure immunisations and deworming, treat concurrent infections, and provide psychosocial support to the caregiver. Arrange weekly weight monitoring and review growth charts at each visit."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management and complications of failure to thrive in children in East African low-resource hospitals.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Failure to thrive results from inadequate intake, poor absorption, increased losses, or increased metabolic demand. Common causes in East African low-resource settings include food insecurity, poor breastfeeding or complementary feeding, recurrent diarrhoea and respiratory infections, HIV exposure or infection, tuberculosis, intestinal parasites, and congenital or chronic disease. Psychosocial factors such as maternal depression, large family size, and caregiver neglect may contribute. **Mechanism (4 marks)** Energy intake falls below requirements for growth and maintenance, or nutrients are lost through diarrhoea, vomiting, or malabsorption. Chronic infection raises metabolic demand and causes anorexia. The result is weight loss or failure to gain weight, followed by reduced length and head circumference if prolonged. **Features (4 marks)** The child appears underweight for age, with loss of subcutaneous fat, muscle wasting, and poor weight gain on serial charts. Length may be preserved early but becomes stunted in chronic cases. Associated signs include irritability, lethargy, delayed milestones, recurrent infections, oedema, and signs of the underlying disease such as hepatosplenomegaly. **Investigations (3 marks)** Measure weight, length or height, and head circumference accurately and plot on WHO growth charts. Check haemoglobin, blood smear or rapid test for malaria, HIV testing where available, stool microscopy for parasites, and sputum or clinical assessment for tuberculosis. Further tests depend on suspected organ disease. **Management (2 marks)** Treat infections, provide nutritional rehabilitation with locally available energy-dense foods, support breastfeeding, immunise, deworm, and address psychosocial needs. Admit children with severe wasting, oedema, shock, or failure to respond to community care. **Complications (2 marks)** Complications include severe acute malnutrition, increased infection risk, developmental delay, cognitive impairment, stunting, and higher mortality if untreated."
+  }
  ],
  "related": [
-  "Malnutrition",
-  "Celiac disease",
-  "HIV infection in children",
-  "Congenital heart disease",
-  "Chronic diarrhea",
-  "Pediatric gastro‑esophageal reflux"
+  "Severe acute malnutrition management",
+  "Coeliac disease in children",
+  "Congenital heart disease and poor growth",
+  "HIV and paediatric growth monitoring",
+  "Chronic kidney disease in children",
+  "Cow's milk protein allergy",
+  "Cystic fibrosis diagnosis in low-resource settings",
+  "Developmental delay and growth assessment"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Key history questions include: feeding history (type, volume, frequency, duration, caregiver's perception of adequacy), recent illnesses (diarrhoea, vomiting, cough, fever), changes in family circumstances (stress, financial hardship, new caregiver), developmental milestones, and previous growth patterns.",
-     "Inquire about maternal health and nutrition during pregnancy, and birth weight. Ask about any known congenital conditions or chronic diseases.",
-     "Assess caregiver's understanding of feeding needs and their own nutritional status, as this can impact infant feeding.",
-     "Observe the child's general appearance: alert, irritable, lethargic, well-nourished or wasted. Look for signs of dehydration or pallor.",
-     "Measure weight, length/height, and head circumference accurately using calibrated equipment. Plot these on appropriate WHO or CDC growth charts.",
-     "Perform a thorough physical examination, including assessment for dysmorphic features, signs of chronic illness (e.g., pallor, jaundice, hepatosplenomegaly, lymphadenopathy), and specific system examination (cardiac, respiratory, abdominal).",
-     "Bedside tests like urine dipstick for infection or glucose can be helpful. A bedside glucose check is crucial if hypoglycemia is suspected.",
-     "Bedside assessments cannot definitively diagnose the underlying cause of FTT or quantify malabsorption or increased metabolic demands."
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Growth Charts (WHO/CDC)",
-      "b": "Plots weight-for-age, length/height-for-age, and head circumference-for-age. FTT is suggested by weight below the 5th percentile, or a drop of two or more major percentile lines. Consistent use of one chart type is vital."
-     },
-     {
-      "a": "Complete Blood Count (CBC)",
-      "b": "Assesses for anemia (hemoglobin, hematocrit) which can be due to iron deficiency or chronic disease. Elevated white cell count may suggest infection."
-     },
-     {
-      "a": "Urine Analysis (including microscopy and culture)",
-      "b": "Screens for urinary tract infection, renal tubular acidosis, and glycosuria. Proteinuria may indicate renal disease or nephrotic syndrome."
-     },
-     {
-      "a": "Stool Microscopy and Culture",
-      "b": "Identifies parasitic infections (e.g., Giardia, Entamoeba histolytica) or bacterial pathogens causing chronic diarrhea and malabsorption. Ova and parasites (O&P) are key."
-     },
-     {
-      "a": "Electrolytes, Urea, Creatinine",
-      "b": "Assesses hydration status and renal function. Imbalances can indicate underlying renal disease or severe dehydration from vomiting/diarrhea."
-     },
-     {
-      "a": "Liver Function Tests (LFTs)",
-      "b": "Evaluates for chronic liver disease, which can impair nutrient absorption and metabolism. Elevated transaminases may suggest hepatitis."
-     },
-     {
-      "a": "Thyroid Function Tests (TFTs)",
-      "b": "Screens for hyperthyroidism, which increases metabolic rate and can lead to weight loss despite adequate intake. Hypothyroidism can cause poor growth."
-     },
-     {
-      "a": "Celiac Serology (Anti-TTG, EMA)",
-      "b": "Detects antibodies associated with celiac disease, a common cause of malabsorption and FTT. Positive results require confirmation with biopsy."
-     },
-     {
-      "a": "HIV Serology",
-      "b": "Essential in endemic areas or if risk factors are present, as HIV can cause malabsorption, increased catabolism, and opportunistic infections leading to FTT."
-     },
-     {
-      "a": "Chest X-ray (CXR)",
-      "b": "Screens for chronic lung disease, recurrent pneumonia, or signs of TB, common causes of increased energy expenditure and FTT in low-resource settings."
-     },
-     {
-      "a": "Sweat Chloride Test",
-      "b": "Diagnostic for cystic fibrosis. Elevated levels (typically >60 mmol/L) indicate impaired chloride transport."
-     },
-     {
-      "a": "Echocardiogram",
-      "b": "Assesses for congenital heart disease, which can cause increased metabolic demand and poor feeding due to respiratory distress or cardiac failure."
-     },
-     {
-      "a": "Nutrient Levels (e.g., Vitamin D, Zinc, Iron)",
-      "b": "Assesses for specific micronutrient deficiencies contributing to poor growth or symptoms. Iron studies are crucial if anemia is present."
-     },
-     {
-      "a": "What to do when a test is unavailable:",
-      "b": "Prioritize clinical assessment and bedside tests. For stool analysis, consider empirical treatment for common parasites if suspicion is high and diagnosis is impossible. For serological tests, focus on clinical signs and symptoms suggestive of the condition and manage accordingly, or refer if possible."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Diagnosis is primarily based on serial growth measurements plotted on standardized growth charts (e.g., WHO or CDC).",
-     "Key criteria include weight below the 3rd or 5th percentile for age, or a significant drop (≥2 major percentile lines) in weight, length, or head circumference over time.",
-     "Severity staging is often based on weight-for-age percentiles:",
-     "- Mild: Weight between 3rd and 5th percentile.",
-     "- Moderate: Weight between 1st and 3rd percentile.",
-     "- Severe: Weight below the 1st percentile.",
-     "Consider 'catch-down' growth (normal weight-for-length but low weight-for-age) and 'catch-up' growth (normal weight-for-age but low length-for-age) when interpreting charts.",
-     "A thorough history and physical examination are crucial to identify potential underlying causes and guide further investigations."
-    ]
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Constitutional Delay of Growth and Development",
-      "b": "Child appears healthy, has normal proportions, and a family history of late bloomers. Growth velocity is normal but shifted downwards. No underlying pathology. Differentiated by consistent growth pattern on charts and absence of other signs."
-     },
-     {
-      "a": "Intrauterine Growth Restriction (IUGR) / Small for Gestational Age (SGA)",
-      "b": "Infants are small at birth and may remain so for the first 1-2 years. If they achieve 'catch-up' growth, it's not FTT. Differentiated by birth weight and subsequent growth trajectory."
-     },
-     {
-      "a": "Malnutrition (Severe Acute Malnutrition - SAM)",
-      "b": "Often presents with FTT but is characterized by visible severe wasting (low weight-for-height) or edema. FTT is a growth deficit, SAM is a state of acute nutritional deficiency. Differentiated by anthropometric measures and presence of edema."
-     },
-     {
-      "a": "Chronic Illness without Malabsorption",
-      "b": "Conditions like chronic renal disease or congenital heart disease can increase metabolic demand, leading to poor weight gain. Differentiated by specific signs and investigations pointing to the primary organ system dysfunction."
-     },
-     {
-      "a": "Endocrine Disorders (e.g., Hypothyroidism, Growth Hormone Deficiency)",
-      "b": "Can cause poor linear growth and weight gain. Often associated with specific clinical features (e.g., coarse facies in hypothyroidism). Differentiated by hormonal assays and specific clinical signs."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Management of FTT is a multi-faceted approach, prioritizing stabilization, addressing the underlying cause, and ensuring adequate nutritional rehabilitation. It requires close monitoring and a structured escalation plan.",
-    "b": [
-     "**Initial Stabilization (First Things First):** Address immediate life-threatening conditions such as severe dehydration, electrolyte imbalances (e.g., hypokalemia, hyponatremia), hypoglycemia, or severe infections. Intravenous fluids may be necessary for dehydration, and broad-spectrum antibiotics should be initiated for suspected sepsis after obtaining cultures.",
-     "**Nutritional Rehabilitation (Definitive Treatment):** This is central to FTT management. For infants, optimize breastfeeding technique and frequency; if inadequate, consider fortified breast milk or appropriate infant formula. For older children, introduce energy-dense, nutrient-rich foods in small, frequent meals. Ready-to-Use Therapeutic Foods (RUTFs) are highly effective in",
-     "**Treating Underlying Causes:** Once stabilized, definitive treatment targets the identified etiology. For infections, appropriate antimicrobial agents (e.g., anti-tuberculosis drugs for TB, anti-malarials for malaria, antiretrovirals for HIV) are crucial. For congenital heart disease, medical management (e.g., diuretics, ACE inhibitors) or surgical correction may be indicated.",
-     "**Monitoring and Follow-up:** Regular anthropometric measurements (weight, length/height, head circumference) are essential to track growth velocity. Monitor feeding tolerance, stool patterns, and overall clinical status. Biochemical parameters (e.g., electrolytes, albumin, micronutrient levels) should be re-checked as indicated. Frequent clinic visits are necessary, gradually ",
-     "**When to Escalate or Refer:** Persistent weight loss despite intervention, development of new red flags (e.g., severe edema, new neurological signs), or failure to achieve catch-up growth after a defined period (e.g., 2-4 weeks) warrants re-evaluation and escalation. Referral to a tertiary center, a pediatric gastroenterologist, nutritionist, or social worker may be necessary "
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Many medications used in FTT management target underlying causes, and their adverse effects or interactions must be carefully considered, especially in a vulnerable, malnourished child.",
-    "b": [
-     "**Antibiotics (e.g., Amoxicillin, Ceftriaxone, Metronidazole):** Can cause gastrointestinal upset (diarrhea, vomiting), leading to further nutrient loss or poor absorption. Monitor for rash, allergic reactions, or C. difficile-associated diarrhea. If severe diarrhea occurs, consider probiotics and re-evaluate antibiotic choice.",
-     "**Antiretroviral Therapy (ART) for HIV:** Can cause nausea, vomiting, diarrhea, lipodystrophy, and hepatotoxicity. Adherence is critical, so counseling on side effects and strategies to manage them (e.g., taking with food, antiemetics) is vital. Regular monitoring of liver function tests is essential.",
-     "**Anti-tuberculosis Drugs (e.g., Isoniazid, Rifampicin, Pyrazinamide, Ethambutol):** Known for hepatotoxicity, gastrointestinal upset, and peripheral neuropathy (Isoniazid). Baseline and regular monitoring of liver enzymes is crucial. Pyridoxine (Vitamin B6) supplementation is recommended with Isoniazid to prevent neuropathy.",
-     "**Diuretics (e.g., Furosemide) for Congenital Heart Disease:** Can cause electrolyte imbalances (hypokalemia, hyponatremia) and dehydration, which can exacerbate FTT. Monitor electrolytes closely and supplement potassium if needed. Use the lowest effective dose.",
-     "**Herbal Remedies and Traditional Medicines:** Often used in low-resource settings, these can interact with prescribed medications, cause direct toxicity (e.g., hepatotoxicity, nephrotoxicity), or lead to delayed presentation for conventional care. Always inquire about their use and advise against unproven remedies, emphasizing potential harm."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Failure to thrive, if not effectively managed, can lead to severe and irreversible complications affecting physical and neurodevelopmental outcomes. Escalation is critical when these arise or persist.",
-    "b": [
-     "**Severe Malnutrition (Marasmus, Kwashiorkor):** Characterized by severe wasting, edema, or both. This is a direct complication of prolonged FTT and requires urgent inpatient management following WHO guidelines for severe acute malnutrition, including therapeutic feeding and treatment of infections.",
-     "**Developmental Delay and Cognitive Impairment:** Chronic undernutrition, especially during critical periods of brain development, can lead to irreversible cognitive deficits, poor school performance, and behavioral problems. Regular developmental assessments are crucial, and persistent delays warrant referral to a developmental pediatrician or early intervention programs.",
-     "**Recurrent Infections:** Malnourished children have impaired immune function, making them highly susceptible to severe and recurrent infections (e.g., pneumonia, diarrhea, sepsis). This creates a vicious cycle where infections worsen malnutrition, and malnutrition worsens infection susceptibility. Persistent or severe infections require aggressive treatment and investigation f",
-     "**Micronutrient Deficiencies:** Chronic FTT often leads to deficiencies in essential vitamins and minerals (e.g., iron-deficiency anemia, Vitamin A deficiency, zinc deficiency). These can manifest with specific signs (e.g., pallor, night blindness, dermatological changes) and further impair growth and development. Supplementation should be guided by clinical assessment and loca",
-     "**Electrolyte Imbalances and Metabolic Derangements:** Severe FTT can lead to life-threatening electrolyte disturbances (e.g., hypokalemia, hypophosphatemia during refeeding), hypoglycemia, and metabolic acidosis. Persistent vomiting or diarrhea can exacerbate these. Any signs of lethargy, altered consciousness, or cardiac arrhythmias necessitate urgent laboratory assessment an",
-     "**When to Escalate:** Failure to gain weight despite adequate caloric intake for 2-4 weeks, persistent vomiting or diarrhea, new onset of edema, severe pallor, respiratory distress, or neurological changes (e.g., seizures, altered mental status) are all indications for immediate re-evaluation, potential inpatient admission, and specialist consultation."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Several factors can complicate the presentation, diagnosis, and management of FTT, particularly in low-resource settings, requiring careful consideration.",
-    "b": [
-     "**HIV Infection:** Children with HIV are at high risk for FTT due to chronic infections, malabsorption (HIV enteropathy), increased metabolic demands, and side effects of ART. FTT may be the presenting symptom. Diagnosis requires HIV testing. Management involves ART, nutritional support, and prophylaxis against opportunistic infections.",
-     "**Tuberculosis (TB):** Chronic TB, especially disseminated or miliary forms, can cause significant weight loss, fever, night sweats, and FTT. Diagnosis can be challenging in children. A positive tuberculin skin test (TST), chest X-ray findings (e.g., miliary pattern), or contact history should raise suspicion. Treatment with anti-TB drugs is essential.",
-     "**Severe Acute Malnutrition (SAM):** FTT can progress to SAM (marasmus or kwashiorkor). SAM itself is a confounding factor, as its physiological changes (e.g., impaired immunity, electrolyte imbalances) can mask or alter the presentation of underlying diseases and complicate treatment. Management follows specific SAM protocols.",
-     "**Chronic Diarrhea:** Persistent diarrhea, common in low-resource settings, leads to nutrient malabsorption and loss, directly contributing to FTT. Causes range from infectious (e.g., Giardia, Cryptosporidium) to non-infectious (e.g., celiac disease, HIV enteropathy). Stool studies and targeted treatment are necessary.",
-     "**Congenital Heart Disease (CHD):** Conditions like large VSDs or patent ductus arteriosus (PDA) lead to increased metabolic demands, poor feeding due to fatigue, and recurrent respiratory infections, all contributing to FTT. Clinical signs (tachypnea, tachycardia, hepatomegaly, murmurs) should prompt echocardiography. Medical or surgical management is often required.",
-     "**Chronic Kidney Disease (CKD):** Impaired renal function can cause FTT due to anorexia, metabolic acidosis, electrolyte imbalances, and renal osteodystrophy. Elevated creatinine and urea, along with abnormal urinalysis, suggest CKD. Management involves dietary modifications, correction of acidosis, and sometimes renal replacement therapy.",
-     "**Socioeconomic Hardship and Caregiver Neglect:** Poverty, food insecurity, lack of education, and inadequate caregiver capacity are major drivers of FTT in low-resource settings. These factors complicate nutritional rehabilitation and require social support, education, and sometimes child protection interventions. Addressing these is fundamental to successful long-term outcome"
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "The approach to FTT needs to be tailored for specific populations, particularly in low-resource settings, where unique challenges and vulnerabilities exist.",
-    "b": [
-     "**Infants and Young Children:** This group is most vulnerable to FTT due to rapid growth rates, complete dependence on caregivers for feeding, and immature immune systems. Breastfeeding support, appropriate complementary feeding, and timely vaccination are paramount. Close monitoring of growth charts is critical, as early intervention can prevent severe complications.",
-     "**Children with HIV:** FTT is a common and serious manifestation of HIV in children. Management requires early diagnosis, initiation of age-appropriate ART, aggressive nutritional support, and prophylaxis against opportunistic infections (e.g., Cotrimoxazole). Regular monitoring of viral load and CD4 counts is essential.",
-     "**Children with Tuberculosis:** TB in children often presents atypically, and FTT can be the main symptom. Diagnosis can be challenging, relying on contact history, TST, chest X-ray, and sometimes gastric aspirates. Prolonged anti-TB treatment is necessary, often with nutritional supplementation.",
-     "**Low-Resource Settings:** FTT is highly prevalent due to poverty, food insecurity, poor sanitation, limited access to healthcare, and high burden of infectious diseases. Management emphasizes community-based approaches, promotion of optimal infant and young child feeding practices, provision of RUTFs, and integration of FTT management into primary healthcare services. Addressi",
-     "**Children with Congenital Anomalies:** Conditions like cleft lip/palate, esophageal atresia, or congenital heart disease directly impair feeding or increase metabolic demands, leading to FTT. Surgical correction or specialized feeding techniques (e.g., nasogastric tube feeding) may be required, alongside nutritional support tailored to their specific needs."
-    ]
-   }
-  ],
-  "facts": [
-   "Weight below 5th percentile for age on WHO/CDC growth charts.",
-   "Drop of >2 major percentile lines on a growth chart.",
-   "Mild FTT: 3-5th percentile.",
-   "Moderate FTT: 1-3rd percentile.",
-   "Severe FTT: <1st percentile.",
-   "Caloric density for refeeding: 150 kcal/kg/day.",
-   "Target weight gain: 10-20g/kg/day.",
-   "Serum albumin < 2.5 g/dL in severe hypoalbuminemia.",
-   "Sweat chloride > 60 mmol/L for cystic fibrosis.",
-   "HIV viral load > 1000 copies/mL in children."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "How do you define Failure to Thrive (FTT) using growth charts?",
-    "a": "FTT is defined by a weight-for-age that falls below the 5th percentile for the child's age on standardized WHO or CDC growth charts. Alternatively, it can be diagnosed by a sustained drop of more than two major percentile lines (e.g., from the 50th to the 20th percentile) over time.",
-    "hot": true
-   },
-   {
-    "q": "What are the key bedside questions to ask a caregiver about a child with suspected FTT?",
-    "a": "Key questions include: 'How much is the child eating?', 'Are there any problems with feeding or breastfeeding?', 'How many wet and dirty diapers per day?', 'Has the child had any recent illnesses, vomiting, or diarrhea?', and 'Are there any concerns about the child's development or energy levels?'",
-    "hot": true
-   },
-   {
-    "q": "Describe the physical examination steps for a child with FTT.",
-    "a": "Start with general appearance (alertness, distress, dysmorphic features). Measure weight, length/height, and head circumference accurately. Assess for signs of dehydration, pallor, edema, and micronutrient deficiencies. Examine for signs of chronic illness (e.g., cardiac murmurs, hepatosplenomegaly, respiratory distress, rickets)."
-   },
-   {
-    "q": "A 4-year-old girl has recurrent sinopulmonary infections and FTT, with markedly elevated sweat chloride. What cellular transport system is defective?",
-    "a": "This describes Cystic Fibrosis, caused by a defect in the CFTR protein, which is an ion channel responsible for chloride and bicarbonate transport across epithelial cells.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 2-year-old has recurrent wheezing, cough, and FTT, with markedly elevated sweat chloride. Which transport protein is impaired?",
-    "a": "The Cystic Fibrosis Transmembrane Conductance Regulator (CFTR) protein is functionally impaired. This protein is an ion channel crucial for electrolyte and water transport across epithelial surfaces.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 6-month-old infant has vomiting, lethargy, and FTT, with hypochloremic metabolic alkalosis. Which electrolyte disturbance is key?",
-    "a": "This presentation is suggestive of pyloric stenosis, characterized by significant chloride loss through vomiting, leading to hypochloremic metabolic alkalosis. Paradoxical aciduria occurs as the kidneys try to conserve hydrogen ions.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 6-month-old infant has recurrent LRTI and FTT, with a large VSD. What is the predominant hemodynamic problem?",
-    "a": "The predominant hemodynamic problem in a large VSD is a left-to-right shunt, leading to increased pulmonary blood flow. This causes pulmonary congestion, tachypnea, and can lead to pulmonary hypertension and heart failure, contributing to FTT.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "An 18-month-old has wheezing, cough, FTT, and a barium swallow shows an abnormal vascular structure compressing the esophagus/trachea. What is this likely?",
-    "a": "This suggests a vascular ring or sling anomaly. These congenital vascular abnormalities can compress the airway and esophagus, leading to respiratory symptoms, feeding difficulties, and FTT.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 3-year-old has fever, night sweats, FTT, hepatosplenomegaly, and punctate nodularities on CXR. What is the likely diagnosis?",
-    "a": "This constellation of symptoms and radiographic findings is highly suggestive of disseminated tuberculosis (miliary TB), particularly in a low-resource setting.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 5-year-old with FTT and recurrent infections has edema and hypoalbuminemia with 4+ proteinuria. What is the likely diagnosis?",
-    "a": "This presentation is classic for nephrotic syndrome, characterized by heavy proteinuria leading to hypoalbuminemia, edema, and increased susceptibility to infections.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What are the main categories of mechanisms for faltering growth driven by inadequate energy intake or loss?",
-    "a": "The main categories are: 1. Inadequate intake (e.g., poor feeding, insufficient quantity/frequency, food insecurity). 2. Malabsorption (e.g., celiac disease, giardiasis, HIV enteropathy). 3. Increased metabolic demand/loss (e.g., chronic infections like TB/HIV, congenital heart disease, hyperthyroidism).",
-    "past": true
-   },
-   {
-    "q": "Discuss the comprehensive assessment for a child with faltering growth.",
-    "a": "Assessment involves detailed history (feeding, development, illness, family), accurate anthropometry (weight, height, head circumference, plotting on charts), thorough physical exam, and targeted investigations based on clinical suspicion (e.g., CBC, electrolytes, LFTs, renal function, stool studies, HIV test, TST/IGRA for TB, celiac screen, echocardiogram).",
-    "past": true
-   },
-   {
-    "q": "What are the key initial investigations for FTT in a low-resource setting?",
-    "a": "Start with accurate anthropometry and plotting on growth charts. Basic investigations include a complete blood count (for anemia, infection), urinalysis (for infection, proteinuria), stool microscopy (for parasites), and a tuberculin skin test (TST) or Interferon-Gamma Release Assay (IGRA) if TB is suspected."
-   },
-   {
-    "q": "How do you differentiate FTT from constitutional short stature?",
-    "a": "Constitutional short stature typically shows a normal growth velocity along a lower percentile, a normal head circumference, and normal development. FTT involves inadequate weight gain or weight loss, often with a drop in percentile, and may be associated with developmental delay or signs of illness."
-   },
-   {
-    "q": "What are the potential complications of severe FTT?",
-    "a": "Severe FTT can lead to profound malnutrition, impaired cognitive development, weakened immune system increasing susceptibility to infections, electrolyte imbalances, cardiac dysfunction, and in extreme cases, death."
-   },
-   {
-    "q": "When should you suspect and investigate for celiac disease in a child with FTT?",
-    "a": "Suspect celiac disease in a child with FTT, chronic diarrhea, abdominal distension, vomiting, or anemia. Initial investigations include IgA anti-tissue transglutaminase (anti-tTG) antibodies and total IgA level. A small bowel biopsy confirms the diagnosis."
-   },
-   {
-    "q": "What is the role of micronutrient assessment in FTT?",
-    "a": "Micronutrient deficiencies (e.g., iron, zinc, vitamin A) are common in FTT and can exacerbate growth failure and impair immunity. Assessment may involve clinical signs (pallor, hair changes) and biochemical tests if available (e.g., serum ferritin)."
-   },
-   {
-    "q": "How is nutritional rehabilitation managed for a child with severe FTT?",
-    "a": "Start with careful refeeding, often with high-calorie, nutrient-dense formulas or fortified foods. Gradual advancement is crucial to avoid refeeding syndrome. Monitor electrolytes, glucose, and fluid balance closely. Oral or nasogastric feeding is preferred; parenteral nutrition is reserved for severe cases."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 6-month-old infant presents with persistent vomiting, lethargy, and failure to thrive. Laboratory evaluation reveals hypochloremic metabolic alkalosis with paradoxical aciduria. Which electrolyte disturbance is most characteristic of the underlying condition?",
-    "o": [
-     "Hyponatremia",
-     "Hyperkalemia",
-     "Hypochloremia",
-     "Hypercalcemia"
-    ],
-    "a": 2,
-    "e": "Persistent vomiting leads to significant loss of gastric acid (hydrochloric acid) and electrolytes, resulting in hypochloremia and metabolic alkalosis.",
-    "past": true
-   },
-   {
-    "q": "A 5-year-old child is evaluated for recurrent infections and failure to thrive. The child is found to have generalized edema and profound hypoalbuminemia. Urinalysis reveals 4+ proteinuria without hematuria or red blood cell casts. What is the most likely diagnosis?",
-    "o": [
-     "Focal segmental glomerulosclerosis",
-     "Post-streptococcal glomerulonephritis",
-     "IgA nephropathy",
-     "Minimal change disease"
-    ],
-    "a": 3,
-    "e": "The combination of edema, hypoalbuminemia, and heavy proteinuria in a child with FTT and recurrent infections is classic for nephrotic syndrome, with minimal change disease being the most common cause in children.",
-    "past": true
-   },
-   {
-    "q": "A 4-year-old girl is evaluated for recurrent sinopulmonary infections and failure to thrive. Sweat chloride testing is markedly elevated. This condition arises from a defect in which cellular transport system?",
-    "o": [
-     "Chloride channel",
-     "Sodium-potassium ATPase pump",
-     "Calcium channel",
-     "Bicarbonate transporter"
-    ],
-    "a": 0,
-    "e": "Elevated sweat chloride in the context of FTT and recurrent infections points to Cystic Fibrosis, caused by a defective chloride channel (CFTR protein).",
-    "past": true
-   },
-   {
-    "q": "A 6-month-old infant is brought to the clinic with persistent vomiting, lethargy, and failure to thrive. Laboratory evaluation reveals hypochloremic metabolic alkalosis with paradoxical aciduria. Which electrolyte disturbance is most characteristic of the underlying condition?",
-    "o": [
-     "Hyponatremia",
-     "Hyperkalemia",
-     "Hypercalcemia",
-     "Hypochloremia"
-    ],
-    "a": 3,
-    "e": "Persistent vomiting leads to significant loss of gastric acid (hydrochloric acid) and electrolytes, resulting in hypochloremia and metabolic alkalosis.",
-    "past": true
-   },
-   {
-    "q": "A 3-year-old child presents with a 4-week history of remittent fever, night sweats, failure to thrive, and hepatosplenomegaly. Chest radiography reveals fine, uniform, widespread punctate nodularities. Which of the following is the most likely diagnosis?",
-    "o": [
-     "Disseminated tuberculosis (miliary TB)",
-     "Pneumocystis jirovecii pneumonia (PCP)",
-     "Viral pneumonia",
-     "Fungal pneumonia"
-    ],
-    "a": 0,
-    "e": "The combination of fever, night sweats, FTT, hepatosplenomegaly, and diffuse punctate nodularities on CXR is highly suggestive of miliary tuberculosis.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is the most common cause of FTT in a low-resource setting due to inadequate energy intake?",
-    "o": [
-     "Celiac disease",
-     "Breastfeeding difficulties and socioeconomic hardship",
-     "HIV infection",
-     "Congenital heart disease"
-    ],
-    "a": 1,
-    "e": "Inadequate intake, often stemming from breastfeeding challenges, poor feeding practices, and socioeconomic factors affecting food availability, is the most prevalent cause of FTT in resource-limited environments."
-   },
-   {
-    "q": "A 12-month-old infant presents with chronic diarrhea and failure to thrive. Which of the following investigations should be prioritized to rule out a common parasitic cause?",
-    "o": [
-     "Serum IgA anti-tissue transglutaminase antibodies",
-     "Stool microscopy for ova and parasites",
-     "HIV viral load",
-     "Sweat chloride test"
-    ],
-    "a": 1,
-    "e": "Chronic diarrhea in a child with FTT warrants stool microscopy to identify parasitic infections like Giardia, which are common causes of malabsorption and growth failure."
-   },
-   {
-    "q": "What is the primary goal of nutritional rehabilitation in a child with severe FTT?",
-    "o": [
-     "Rapid weight gain to reach the 50th percentile within one week",
-     "Introduction of solid foods as soon as possible",
-     "Correction of electrolyte imbalances and gradual caloric increase",
-     "Supplementation with high-dose vitamins only"
-    ],
-    "a": 2,
-    "e": "The primary goal is safe and effective nutritional rehabilitation, which involves correcting any electrolyte abnormalities and gradually increasing caloric intake to prevent refeeding syndrome, aiming for appropriate weight gain."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 9-month-old infant is brought to the clinic by her mother, who is concerned that the baby is not growing. The baby was born at term, weighing 3.2 kg. She has had recurrent coughs and colds. On examination, the infant appears thin, with poor muscle tone and some pallor. Weight is 6.5 kg, length 68 cm, and head circumference 43 cm. Growth charts show her weight has dropped from the 50th percentile at birth to below the 3rd percentile.",
-    "qs": [
-     {
-      "q": "What are the key immediate steps in assessing this infant?",
-      "a": "Accurate measurement of weight, length, and head circumference and plotting them on WHO/CDC growth charts to confirm FTT and its severity. A thorough history focusing on feeding, maternal health, birth history, developmental milestones, and recent illnesses is crucial. A complete physical examination looking for signs of malnutrition, infection, or congenital anomalies is essential."
-     },
-     {
-      "q": "List three potential causes for this infant's failure to thrive, considering the low-resource setting.",
-      "a": "1. Inadequate intake: breastfeeding difficulties, insufficient formula, poor complementary feeding practices, food insecurity. 2. Recurrent infections: particularly respiratory infections (pneumonia) or gastrointestinal infections (diarrhea), which increase metabolic demand and reduce nutrient absorption. 3. Underlying chronic illness: undiagnosed congenital heart disease, HIV, or tuberculosis."
-     },
-     {
-      "q": "What initial investigations would you consider for this infant?",
-      "a": "Complete blood count (CBC) to assess for anemia and signs of infection. Urinalysis to check for urinary tract infection or proteinuria. Stool microscopy for ova and parasites to rule out gastrointestinal infections. Tuberculin skin test (TST) or IGRA if TB is suspected based on history or clinical signs. Consider HIV testing if risk factors are present."
-     }
-    ]
-   },
-   {
-    "v": "A 2-year-old boy is brought in with a history of intermittent vomiting, abdominal distension, and poor weight gain over the last year. His mother reports frequent loose stools, sometimes greasy. He has had several episodes of wheezing. On examination, he is pale, has a distended abdomen, and appears lethargic. Weight is 9 kg (below 3rd percentile), length 80 cm (below 3rd percentile).",
-    "qs": [
-     {
-      "q": "What are the most likely differential diagnoses for this child's presentation?",
-      "a": "Celiac disease (due to vomiting, diarrhea, abdominal distension, FTT, and malabsorption). Cystic fibrosis (due to FTT, chronic diarrhea, greasy stools, and recurrent respiratory symptoms/wheezing). Chronic giardiasis or other parasitic infections causing malabsorption. Cow's milk protein intolerance or other food allergies."
-     },
-     {
-      "q": "What specific investigations would you perform to differentiate these diagnoses?",
-      "a": "For celiac disease: IgA anti-tissue transglutaminase (anti-tTG) antibodies and total IgA level. For cystic fibrosis: Sweat chloride test. For parasitic infections: Stool microscopy for ova and parasites, possibly repeated. Consider allergy testing or elimination diet trials for food intolerances."
-     },
-     {
-      "q": "If the child is diagnosed with celiac disease, what is the cornerstone of management?",
-      "a": "The cornerstone of management is a strict, lifelong gluten-free diet. This involves eliminating wheat, barley, and rye from the child's diet. Nutritional support to correct deficiencies and monitor catch-up growth is also essential."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing FTT with constitutional short stature; failing to plot measurements on growth charts.",
-   "Inaccurate anthropometric measurements (e.g., not using a calibrated scale, child not naked for weight).",
-   "Over-reliance on laboratory investigations without a thorough history and physical examination.",
-   "Failing to consider common infections like TB and HIV as causes of FTT in low-resource settings.",
-   "Initiating aggressive refeeding without assessing for and correcting electrolyte imbalances, risking refeeding syndrome.",
-   "Not considering malabsorption syndromes like celiac disease or chronic parasitic infections in children with chronic diarrhea and FTT.",
-   "Discharging a child with moderate or severe FTT without a clear follow-up plan and nutritional support.",
-   "Assuming FTT is solely due to parental neglect without investigating underlying medical causes."
-  ],
-  "exam": [
-   "How do you define Failure to Thrive (FTT) using growth charts? — FTT is defined by a weight-for-age that falls below the 5th percentile for the child's age on standardized WHO or CDC growth charts. Alternatively, it can be diagnosed by a sustained drop of more than two major percentile lines (e.g., from the 50th to the 20th percentile) over time.",
-   "What are the key bedside questions to ask a caregiver about a child with suspected FTT? — Key questions include: 'How much is the child eating?', 'Are there any problems with feeding or breastfeeding?', 'How many wet and dirty diapers per day?', 'Has the child had any recent illnesses, vomiting, or diarrhea?', and 'Are there any concerns about the child's development or energy levels?'",
-   "Describe the physical examination steps for a child with FTT. — Start with general appearance (alertness, distress, dysmorphic features). Measure weight, length/height, and head circumference accurately. Assess for signs of dehydration, pallor, edema, and micronutrient deficiencies. Examine for signs of chronic illness (e.g., cardiac murmurs, hepatosplenomegaly, respiratory distress, rickets).",
-   "A 4-year-old girl has recurrent sinopulmonary infections and FTT, with markedly elevated sweat chloride. What cellular transport system is defective? — This describes Cystic Fibrosis, caused by a defect in the CFTR protein, which is an ion channel responsible for chloride and bicarbonate transport across epithelial cells.",
-   "A 2-year-old has recurrent wheezing, cough, and FTT, with markedly elevated sweat chloride. Which transport protein is impaired? — The Cystic Fibrosis Transmembrane Conductance Regulator (CFTR) protein is functionally impaired. This protein is an ion channel crucial for electrolyte and water transport across epithelial surfaces.",
-   "A 6-month-old infant has vomiting, lethargy, and FTT, with hypochloremic metabolic alkalosis. Which electrolyte disturbance is key? — This presentation is suggestive of pyloric stenosis, characterized by significant chloride loss through vomiting, leading to hypochloremic metabolic alkalosis. Paradoxical aciduria occurs as the kidneys try to conserve hydrogen ions.",
-   "A 6-month-old infant has recurrent LRTI and FTT, with a large VSD. What is the predominant hemodynamic problem? — The predominant hemodynamic problem in a large VSD is a left-to-right shunt, leading to increased pulmonary blood flow. This causes pulmonary congestion, tachypnea, and can lead to pulmonary hypertension and heart failure, contributing to FTT.",
-   "An 18-month-old has wheezing, cough, FTT, and a barium swallow shows an abnormal vascular structure compressing the esophagus/trachea. What is this likely? — This suggests a vascular ring or sling anomaly. These congenital vascular abnormalities can compress the airway and esophagus, leading to respiratory symptoms, feeding difficulties, and FTT.",
-   "A 3-year-old has fever, night sweats, FTT, hepatosplenomegaly, and punctate nodularities on CXR. What is the likely diagnosis? — This constellation of symptoms and radiographic findings is highly suggestive of disseminated tuberculosis (miliary TB), particularly in a low-resource setting.",
-   "A 5-year-old with FTT and recurrent infections has edema and hypoalbuminemia with 4+ proteinuria. What is the likely diagnosis? — This presentation is classic for nephrotic syndrome, characterized by heavy proteinuria leading to hypoalbuminemia, edema, and increased susceptibility to infections.",
-   "What are the main categories of mechanisms for faltering growth driven by inadequate energy intake or loss? — The main categories are: 1. Inadequate intake (e.g., poor feeding, insufficient quantity/frequency, food insecurity). 2. Malabsorption (e.g., celiac disease, giardiasis, HIV enteropathy). 3. Increased metabolic demand/loss (e.g., chronic infections like TB/HIV, congenital heart disease, hyperthyroidism).",
-   "Discuss the comprehensive assessment for a child with faltering growth. — Assessment involves detailed history (feeding, development, illness, family), accurate anthropometry (weight, height, head circumference, plotting on charts), thorough physical exam, and targeted investigations based on clinical suspicion (e.g., CBC, electrolytes, LFTs, renal function, stool studies, HIV test, TST/IGRA for TB, celiac screen, echocardiogram).",
-   "What are the key initial investigations for FTT in a low-resource setting? — Start with accurate anthropometry and plotting on growth charts. Basic investigations include a complete blood count (for anemia, infection), urinalysis (for infection, proteinuria), stool microscopy (for parasites), and a tuberculin skin test (TST) or Interferon-Gamma Release Assay (IGRA) if TB is suspected.",
-   "How do you differentiate FTT from constitutional short stature? — Constitutional short stature typically shows a normal growth velocity along a lower percentile, a normal head circumference, and normal development. FTT involves inadequate weight gain or weight loss, often with a drop in percentile, and may be associated with developmental delay or signs of illness."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-11-15",
-  "checked": "2026-11-15"
- }
+ "model": "openai/gpt-oss-20b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

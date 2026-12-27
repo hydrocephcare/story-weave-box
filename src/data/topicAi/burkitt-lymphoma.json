@@ -1,175 +1,491 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Burkitt lymphoma is a highly aggressive B-cell non-Hodgkin lymphoma, primarily affecting children and young adults. It is one of the fastest-growing human neoplasms but is often curable with intensive chemotherapy. Endemic forms are strongly associated with Epstein-Barr virus and chronic malaria.",
- "aka": [],
+ "clinicalScope": "Burkitt lymphoma is a highly aggressive B-cell non-Hodgkin lymphoma affecting children and young adults, with endemic and sporadic forms recognised worldwide and the endemic form prominent in equatorial Africa.",
+ "title": "Burkitt Lymphoma",
+ "subject": "Pathology",
+ "summary": "Burkitt lymphoma is one of the fastest-growing cancers in humans, forming rapid tumours mainly in the jaw or abdomen of children. It is a high-grade B-cell non-Hodgkin lymphoma driven by MYC translocation, strongly linked to Epstein-Barr virus in the endemic African form and classified into endemic, sporadic, and immunodeficiency-associated subtypes.",
+ "aka": [
+  "Burkitt's lymphoma",
+  "Burkitt's tumour",
+  "Endemic jaw tumour"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Germinal-centre B cells with t(8;14) MYC-IGH translocation driving uncontrolled proliferation."
+  },
+  {
+   "a": "Red flag",
+   "b": "Rapidly growing jaw or facial bone mass in an equatorial African child is endemic Burkitt lymphoma until proven otherwise."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Biopsy showing starry-sky histology, Ki-67 near 100%, and FISH for MYC translocation."
+  },
+  {
+   "a": "Treatment",
+   "b": "Highly aggressive multi-agent chemotherapy cures the majority; distinguish from ALL before starting regimen."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Burkitt lymphoma is a high-grade B-cell non-Hodgkin lymphoma characterized by rapid proliferation. Diagnosis requires tissue biopsy demonstrating characteristic histopathology and immunophenotype, often with genetic confirmation.",
+   "h": "Definition and classification",
+   "p": "Burkitt lymphoma is a mature B-cell non-Hodgkin lymphoma with one of the shortest doubling times of any human malignancy, classified into three clinical subtypes.",
    "b": [
-    "Histology shows a 'starry sky' pattern due to macrophages engulfing apoptotic tumor cells amidst sheets of lymphocytes.",
-    "Immunophenotyping confirms B-cell origin (CD19+, CD20+) and high proliferation (Ki-67 >95%).",
-    "Genetic analysis often reveals a t(8;14) translocation, leading to c-MYC oncogene overexpression."
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Staging determines the extent of disease spread, guiding treatment intensity and prognosis. The Ann Arbor staging system, adapted for non-Hodgkin lymphoma, is commonly used.",
-   "b": [
-    "Stage I: Involvement of a single lymph node region or a single extralymphatic organ.",
-    "Stage II: Involvement of two or more lymph node regions on the same side of the diaphragm, or localized involvement of an extralymphatic organ and one or more lymph node regions on the same side of the diaphragm.",
-    "Stage III: Involvement of lymph node regions on both sides of the diaphragm, or localized involvement of an extralymphatic organ with lymph node involvement on both sides of the diaphragm, or splenic involvement.",
-    "Stage IV: Diffuse or disseminated involvement of one or more extralymphatic organs, with or without associated lymph node involvement."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Burkitt lymphoma has distinct epidemiological forms with varying etiologies, though all involve B-cell dysregulation.",
-   "b": [
-    "Endemic (African) form: Strongly associated with Epstein-Barr virus (EBV) infection (nearly 100% of cases) and chronic malaria, which impairs immune surveillance.",
-    "Sporadic form: Less consistently associated with EBV (around 15-30% of cases); exact triggers are less clear.",
-    "Immunodeficiency-associated form: Occurs in individuals with compromised immune systems, such as HIV/AIDS patients or transplant recipients, often linked to EBV."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation varies by form, but rapid growth is a hallmark feature, demanding urgent clinical attention.",
-   "b": [
-    "Endemic form: Classically presents as rapidly growing jaw or facial bone masses, common in children from equatorial Africa.",
-    "Sporadic form: Often presents as abdominal tumors involving the bowel, retroperitoneum, or ovaries.",
-    "Leukaemic presentation: Can occur, mimicking acute lymphoblastic leukemia (ALL), requiring careful differentiation.",
-    "Other sites: Central nervous system (CNS) involvement is common, requiring assessment."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "A comprehensive diagnostic workup is essential to confirm the diagnosis, determine the subtype, and stage the disease.",
+    "Endemic form accounts for approximately half of childhood lymphomas in equatorial Africa and classically presents with maxillary or mandibular jaw masses in children.",
+    "Sporadic form occurs worldwide, most often presenting with abdominal disease involving the ileocaecum, retroperitoneum, ovaries, or kidneys rather than jaw bones.",
+    "Immunodeficiency-associated form occurs in HIV-infected patients and shares the same morphology and immunophenotype as endemic and sporadic variants.",
+    "The WHO classification places Burkitt lymphoma under mature B-cell neoplasms as a distinct entity with near 100% Ki-67 proliferation index.",
+    "Leukaemic presentation (Burkitt leukaemia) exists but must be distinguished from acute lymphoblastic leukaemia because treatment regimens differ significantly.",
+    "Despite being among the fastest-growing human neoplasms, short-course intensive chemotherapy cures the majority of patients when treatment is available."
+   ],
    "t": [
     {
-     "a": "Biopsy (excisional or incisional) of affected tissue",
-     "b": "Answers: Is this lymphoma? What type? What are its characteristics? Result: Histology showing 'starry sky' pattern and immunophenotype consistent with Burkitt lymphoma confirms diagnosis. If unavailable, fine needle aspiration with flow cytometry can provide preliminary information, but a definitive biopsy is crucial."
+     "a": "Endemic vs sporadic",
+     "b": "Endemic: jaw/facial bones, near 100% EBV, holoendemic malaria region. Sporadic: abdomen/pelvis, about 30% EBV, worldwide distribution."
     },
     {
-     "a": "Immunohistochemistry (IHC) on biopsy specimen",
-     "b": "Answers: What is the cell lineage and proliferation rate? Result: Positive for B-cell markers (CD19, CD20), high Ki-67 (>95%), and often negative for TdT, helping distinguish from ALL."
-    },
-    {
-     "a": "Cytogenetics/FISH (Fluorescence In Situ Hybridization)",
-     "b": "Answers: Are there characteristic genetic translocations? Result: Detection of t(8;14) or variants confirms c-MYC rearrangement, highly specific for Burkitt lymphoma. If unavailable, diagnosis relies heavily on morphology and immunophenotype."
-    },
-    {
-     "a": "Bone marrow aspirate and trephine biopsy",
-     "b": "Answers: Is there bone marrow involvement? Result: Presence of lymphoma cells indicates disseminated disease (Stage IV). Essential for staging."
-    },
-    {
-     "a": "Lumbar puncture with CSF cytology",
-     "b": "Answers: Is there central nervous system (CNS) involvement? Result: Detection of lymphoma cells in CSF indicates CNS disease, common in Burkitt lymphoma and requiring specific treatment. If unavailable, empirical CNS prophylaxis may be considered in high-risk cases."
-    },
-    {
-     "a": "Imaging (CT scan of chest, abdomen, pelvis; PET-CT if available)",
-     "b": "Answers: What is the extent of disease (staging)? Result: Identifies tumor sites, organ involvement, and lymphadenopathy, crucial for accurate staging. If advanced imaging is unavailable, ultrasound can assess abdominal masses, and plain radiographs can evaluate jaw lesions."
-    },
-    {
-     "a": "Blood tests (Full blood count, LDH, Uric acid, Electrolytes, Liver/Renal function)",
-     "b": "Answers: What is the patient's general health status? Are there signs of tumor lysis syndrome? Result: Elevated LDH and uric acid are common due to rapid cell turnover. Electrolyte imbalances can indicate tumor lysis syndrome. Baseline organ function is vital for chemotherapy planning."
-    },
-    {
-     "a": "HIV and Hepatitis B/C serology",
-     "b": "Answers: Are there underlying immunodeficiencies or co-infections? Result: Positive results impact treatment choices and prognosis, especially in endemic regions where HIV is prevalent."
+     "a": "Burkitt vs ALL",
+     "b": "Burkitt has mature surface immunoglobulin and Ki-67 near 100%; ALL is lymphoblastic with TdT positivity and lower proliferation index."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Given its aggressive nature, Burkitt lymphoma can lead to life-threatening complications if not promptly recognized and managed.",
+   "h": "Epidemiology and risk factors",
+   "p": "Burkitt lymphoma peaks in young children in equatorial Eastern Africa and is the commonest childhood malignancy in that region, strongly linked to Epstein-Barr virus and holoendemic malaria.",
    "b": [
-    "Rapidly enlarging mass: Any quickly growing mass, especially in children, warrants urgent investigation.",
-    "Airway obstruction: Large jaw or neck masses can compromise breathing, requiring immediate intervention.",
-    "Bowel obstruction/perforation: Abdominal tumors can cause acute surgical emergencies.",
-    "Tumor lysis syndrome: Rapid breakdown of tumor cells after chemotherapy can cause severe electrolyte imbalances (hyperkalemia, hyperphosphatemia, hypocalcemia) and acute kidney injury.",
-    "CNS involvement: Can lead to neurological deficits, requiring prompt diagnosis and intrathecal chemotherapy."
+    "In Kenya and East Africa, endemic Burkitt lymphoma typically affects children aged 4 to 7 years, with a male predominance of about 2:1.",
+    "The geographic distribution overlaps with holoendemic malaria zones across equatorial Africa, Papua New Guinea, and parts of South America.",
+    "Epstein-Barr virus is detected in nearly 100% of endemic Burkitt lymphoma tumour cells, indicating a near-universal causal association in this form.",
+    "Chronic Plasmodium falciparum malaria acts as a cofactor by driving polyclonal B-cell expansion, increasing the chance of MYC translocation during repeated germinal-centre reactions.",
+    "In Kenya, Burkitt lymphoma represents a significant proportion of paediatric oncology admissions at national referral hospitals such as Kenyatta National Hospital.",
+    "The sporadic form has no strong geographic restriction and affects older children and young adults worldwide, with a weaker but present EBV association."
+   ],
+   "t": [
+    {
+     "a": "Malaria cofactor role",
+     "b": "Holoendemic malaria causes repeated B-cell stimulation; combined with EBV-infected cells this raises risk of AID-mediated MYC translocation."
+    },
+    {
+     "a": "HIV association",
+     "b": "Immunodeficiency increases Burkitt lymphoma incidence; HIV-associated cases may present with nodal or marrow disease rather than classic jaw tumours."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Burkitt lymphoma is highly responsive to intensive, multi-agent chemotherapy, often leading to cure. Treatment protocols are complex and require specialized care.",
+   "h": "Cell of origin, markers and cytogenetics",
+   "p": "Burkitt lymphoma arises from germinal-centre B cells that have undergone a pathogenic translocation involving the MYC oncogene on chromosome 8, most commonly with the immunoglobulin heavy chain locus.",
    "b": [
-    "Chemotherapy: High-dose, multi-agent regimens (e.g., CODOX-M/IVAC, R-Hyper-CVAD) are the cornerstone of treatment, chosen for their ability to penetrate the CNS.",
-    "CNS prophylaxis/treatment: Intrathecal chemotherapy (e.g., methotrexate, cytarabine) is crucial due to the high risk of CNS involvement.",
-    "Supportive care: Includes aggressive hydration and allopurinol/rasburicase to prevent tumor lysis syndrome, antiemetics, and infection prophylaxis.",
-    "Surgery: Rarely curative alone, but may be used for biopsy, debulking of large masses causing obstruction, or managing complications like bowel perforation.",
-    "Rituximab: A monoclonal antibody targeting CD20, often added to chemotherapy regimens to improve outcomes."
+    "The hallmark translocation is t(8;14)(q24;q32), placing MYC under control of the IGH enhancer; variant translocations t(2;8) and t(8;22) also occur.",
+    "Immunophenotype: CD19, CD20, CD10, and BCL6 positive; BCL2 negative or weak; surface immunoglobulin M with light-chain restriction present.",
+    "Ki-67 proliferation index approaches 100%, reflecting the extremely short doubling time of approximately 24 hours.",
+    "Morphology shows medium-sized monomorphic B cells with round nuclei, two to four basophilic nucleoli, and scattered tangible-body macrophages creating the starry-sky pattern.",
+    "Activation-induced cytidine deaminase (AID) mediates off-target double-strand breaks at MYC and immunoglobulin loci during aberrant germinal-centre reactions.",
+    "MYC translocation leads to constitutive overexpression of the MYC transcription factor, driving uncontrolled cell growth and blocking differentiation."
+   ],
+   "t": [
+    {
+     "a": "FISH for MYC",
+     "b": "Confirms translocation by detecting rearrangement of the 8q24 region; essential when morphology is suggestive but not definitive."
+    },
+    {
+     "a": "Starry-sky pattern",
+     "b": "Rapidly proliferating tumour cells are phagocytosed by tingible-body macrophages, creating pale macrophage spaces among dark lymphoma cells."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term follow-up is essential to monitor for recurrence and manage late effects of treatment. Prevention strategies focus on addressing underlying risk factors.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Pathogenesis involves a multi-step process where EBV-infected B cells undergo malaria-driven proliferation, acquiring a MYC translocation through AID-mediated DNA damage, leading to uncontrolled clonal expansion.",
    "b": [
-    "Regular clinical examinations and imaging: To detect any signs of recurrence.",
-    "Monitoring for late effects: Including cardiac toxicity, secondary malignancies, and neurocognitive impairment from chemotherapy.",
-    "EBV vaccination: Currently unavailable, but research is ongoing for a vaccine that could potentially reduce endemic Burkitt lymphoma incidence.",
-    "Malaria control: Effective malaria prevention and treatment in endemic regions may reduce the incidence of endemic Burkitt lymphoma."
+    "EBV infects B cells and immortalises them by expressing latent membrane proteins, providing survival signals that mimic germinal-centre help.",
+    "Chronic malaria stimulates repeated polyclonal B-cell activation and expansion, increasing the number of dividing B cells exposed to AID enzyme activity.",
+    "AID, normally involved in somatic hypermutation and class-switch recombination, makes off-target double-strand breaks at the MYC locus and immunoglobulin loci.",
+    "Misrepair joins MYC (chromosome 8) to an active immunoglobulin enhancer, causing constitutive MYC overexpression and loss of cell-cycle control.",
+    "MYC-driven cells proliferate with a doubling time of about 24 hours, producing rapidly enlarging masses such as jaw tumours within weeks.",
+    "Tumour infiltration of bone causes facial deformity and tooth loosening; abdominal deposits cause obstruction, intussusception, or renal failure depending on site."
+   ],
+   "t": [
+    {
+     "a": "EBV-malaria synergy",
+     "b": "EBV provides immortalised B cells; malaria provides the proliferative stimulus; together they maximise the chance of AID-mediated translocation occurring."
+    },
+    {
+     "a": "Clinical correlation",
+     "b": "Rapid jaw growth reflects 24-hour doubling time; LDH is markedly elevated reflecting high cell turnover and tumour burden."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguishing Burkitt lymphoma from other rapidly growing tumors is critical due to differing treatment approaches.",
+   "h": "Pathology: blood film, marrow and node",
+   "p": "Burkitt lymphoma is a very fast-growing B-cell non-Hodgkin lymphoma. In endemic East Africa it usually forms jaw or facial bone masses in children and is strongly linked to Epstein-Barr virus and chronic malaria.",
    "b": [
-    "Acute lymphoblastic leukemia (ALL): Can have a similar leukaemic presentation, but immunophenotyping and genetic studies differentiate the two, as treatment regimens differ.",
-    "Diffuse large B-cell lymphoma (DLBCL): Another aggressive B-cell lymphoma, but Burkitt lymphoma has specific genetic translocations and a distinct 'starry sky' morphology.",
-    "Rhabdomyosarcoma: A soft tissue sarcoma that can present as a rapidly growing mass in children, requiring biopsy for differentiation.",
-    "Osteosarcoma/Ewing sarcoma: Bone tumors that can mimic jaw masses, differentiated by imaging and biopsy."
+    "Node shows a starry-sky pattern: sheets of medium-sized lymphoid cells with scattered tingible-body macrophages.",
+    "Cells are monotonous, medium-sized, with squared-off nuclei, deep-blue cytoplasm and multiple nucleoli.",
+    "Blood film may show leukaemic cells; marrow is often infiltrated and can cause cytopenias.",
+    "Gross nodes are soft, grey-white, rapidly enlarging and often involve jaw, bowel or ovaries.",
+    "Defining genetic event is MYC translocation, classically t(8;14), placing MYC next to immunoglobulin enhancers."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain clinical or laboratory findings can be misleading, requiring careful interpretation in the context of Burkitt lymphoma.",
+   "h": "Clinical features: marrow failure and infiltration",
+   "p": "The tumour grows extremely quickly, often doubling within days. Marrow infiltration reduces normal blood production and causes anaemia, bleeding and infection.",
    "b": [
-    "Negative EBV serology: While highly associated with endemic form, a negative result does not rule out sporadic Burkitt lymphoma.",
-    "Normal CSF cytology: A single negative lumbar puncture does not definitively exclude CNS involvement, especially if performed early or with low tumor burden.",
-    "Absence of t(8;14): While classic, variants exist, and diagnosis can still be made based on morphology and immunophenotype.",
-    "Rapid response to initial therapy: While positive, it can lead to severe tumor lysis syndrome if not anticipated and managed proactively."
+    "Rapidly enlarging, painless jaw or facial mass in a child from equatorial Africa is classic.",
+    "Abdominal disease can cause bowel obstruction, intussusception or ascites.",
+    "Marrow failure presents as pallor, fatigue, petechiae, bruising or recurrent fever.",
+    "Infiltration may cause lymphadenopathy, hepatosplenomegaly or central nervous system involvement.",
+    "Tumour lysis can occur after treatment starts, with high phosphate, high uric acid, low calcium and acute kidney injury."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis rests on histology and cytogenetics; staging uses imaging and marrow assessment. Results guide whether disease is limited or disseminated.",
+   "t": [
+    {
+     "a": "Excisional lymph node biopsy",
+     "b": "Confirms starry-sky morphology and MYC rearrangement by FISH or cytogenetics."
+    },
+    {
+     "a": "Bone marrow aspirate and trephine",
+     "b": "Shows lymphomatous infiltration; more than 25 percent marrow blasts indicates leukaemic phase rather than limited disease."
+    },
+    {
+     "a": "LDH and uric acid",
+     "b": "Markedly raised LDH indicates high tumour burden; raised uric acid warns of tumour lysis risk."
+    },
+    {
+     "a": "Ultrasound or CT of abdomen and pelvis",
+     "b": "Identifies nodal, bowel, ovarian or retroperitoneal disease and extent of spread."
+    },
+    {
+     "a": "Lumbar puncture with cytology",
+     "b": "Detects central nervous system involvement, which changes treatment intensity."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Other causes of jaw swelling or abdominal masses in children must be excluded before committing to lymphoma treatment.",
+   "b": [
+    "Osteomyelitis causes jaw swelling with pain, fever and tooth tenderness, unlike painless rapid lymphoma growth.",
+    "Dental abscess is localised to one tooth with fluctuance and dental infection signs.",
+    "Acute lymphoblastic leukaemia presents with marrow failure and blasts but usually lacks a discrete jaw mass.",
+    "Wilms tumour and neuroblastoma cause abdominal masses in younger children, typically without jaw disease.",
+    "Hodgkin lymphoma causes painless lymphadenopathy but grows more slowly and lacks starry-sky cells."
+   ]
+  },
+  {
+   "h": "Staging and risk groups",
+   "p": "Burkitt lymphoma is staged using the St Jude system, which divides disease into four stages based on tumour sites and spread. Stage determines how intensive chemotherapy must be.",
+   "b": [
+    "Stage I: single tumour outside abdomen or chest, no bone marrow or central nervous system disease.",
+    "Stage II: single tumour with nearby node spread, or two or more tumours on one side of diaphragm, completely resectable.",
+    "Stage III: tumours on both sides of diaphragm, or unresectable chest or abdomen tumour, or extensive disease.",
+    "Stage IV: any bone marrow or central nervous system involvement, including leukaemic phase.",
+    "Risk groups: low risk is stage I or II; high risk is stage III or IV.",
+    "Bone marrow with less than twenty-five percent blasts is lymphoma; twenty-five percent or more blasts is treated as acute lymphoblastic leukaemia."
+   ]
+  },
+  {
+   "h": "Management by risk group",
+   "p": "Treatment is combination chemotherapy given in short, intense cycles because Burkitt cells divide very quickly. Central nervous system prophylaxis is given to prevent sanctuary-site relapse.",
+   "b": [
+    "Low-risk disease: shorter, less intensive multi-agent chemotherapy, often curative.",
+    "High-risk disease: longer, more intensive multi-agent chemotherapy with close monitoring.",
+    "Intrathecal chemotherapy is given to prevent central nervous system relapse.",
+    "Tumour lysis syndrome prophylaxis includes hydration and uric acid lowering before and during treatment.",
+    "Supportive care includes blood product support and infection prevention during neutropenia.",
+    "Response is assessed by clinical examination, imaging and bone marrow or cerebrospinal fluid testing when indicated."
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Main drugs include cyclophosphamide, vincristine, doxorubicin, methotrexate and cytarabine. Each has distinct mechanisms, toxicities and monitoring needs.",
+   "b": [
+    "Cyclophosphamide: alkylating agent that cross-links DNA and stops tumour cell replication.",
+    "Vincristine: binds tubulin, stops microtubule formation and arrests cells in metaphase.",
+    "Doxorubicin: intercalates DNA and generates free radicals that damage DNA and cell membranes.",
+    "Methotrexate: inhibits dihydrofolate reductase, reducing folate needed for DNA synthesis.",
+    "Cytarabine: pyrimidine analogue incorporated into DNA, halting replication during S phase.",
+    "Monitor for bone marrow suppression, infection, bleeding, organ toxicity and tumour lysis syndrome."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Rapid tumour growth and treatment can cause life-threatening metabolic and organ complications. Early recognition and escalation improve survival.",
+   "b": [
+    "Tumour lysis syndrome: rapid cell death releases potassium, phosphate and uric acid, causing kidney injury and cardiac arrhythmia.",
+    "Hypercalcaemia may occur from bone involvement and causes nausea, confusion, polyuria and cardiac changes.",
+    "Superior vena cava obstruction from chest tumours causes facial swelling, distended neck veins and breathlessness.",
+    "Spinal cord compression from epidural disease causes back pain, limb weakness and bladder or bowel dysfunction.",
+    "Febrile neutropenia during chemotherapy requires urgent broad-spectrum antibiotics.",
+    "Central nervous system involvement causes cranial nerve palsies, raised intracranial pressure or leukaemic meningitis."
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "Burkitt lymphoma can be cured with prompt intensive chemotherapy. Without treatment it progresses rapidly and is fatal within weeks to months.",
+   "b": [
+    "No routine screening exists; suspect in any child with a rapidly growing jaw or abdominal mass in endemic areas.",
+    "Confirm diagnosis with biopsy showing starry-sky appearance and MYC translocation before starting treatment.",
+    "Stage using Ann Arbor staging; central nervous system and bone marrow involvement worsen prognosis.",
+    "Cure rates are high in children when treatment starts early; adults and advanced disease do worse.",
+    "Follow for relapse for at least two years, mainly in the first year when most recurrences occur.",
+    "Check cerebrospinal fluid at diagnosis and during treatment because central nervous system relapse is common."
+   ],
+   "t": [
+    {
+     "a": "Biopsy with immunohistochemistry and cytogenetics",
+     "b": "Confirms Burkitt lymphoma and distinguishes it from diffuse large B-cell lymphoma and acute lymphoblastic leukaemia."
+    },
+    {
+     "a": "Bone marrow aspirate and trephine",
+     "b": "Detects marrow involvement; more than 25 percent marrow involvement defines leukaemic stage IV disease."
+    },
+    {
+     "a": "Lumbar puncture with cerebrospinal fluid cytology",
+     "b": "Detects central nervous system involvement and guides intrathecal prophylaxis."
+    },
+    {
+     "a": "Ann Arbor staging",
+     "b": "Assigns stage I to IV based on nodal and extranodal disease; stage and central nervous system status determine prognosis."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Any rapidly growing lump or mass, especially in the jaw, abdomen, or neck of a child or young adult.",
-  "Unexplained abdominal pain, swelling, or changes in bowel habits.",
-  "Sudden onset of neurological symptoms like weakness, numbness, or confusion.",
-  "Difficulty breathing or swallowing due to a mass."
+  "Rapidly growing jaw or facial mass",
+  "Abdominal swelling with pain",
+  "Unexplained fever and night sweats",
+  "Rapid weight loss",
+  "Breathing difficulty",
+  "Bleeding or easy bruising",
+  "Severe fatigue or pallor"
  ],
  "faq": [
   {
-   "q": "Why is Burkitt lymphoma considered one of the fastest-growing cancers?",
-   "a": "It has an extremely high proliferation rate, meaning its cells divide and multiply very quickly, leading to rapid tumor growth."
+   "q": "What is Burkitt lymphoma?",
+   "a": "A fast-growing B-cell non-Hodgkin lymphoma common in children in equatorial Africa, often presenting as a jaw mass."
   },
   {
-   "q": "What is the 'starry sky' appearance in Burkitt lymphoma?",
-   "a": "It's a characteristic histological pattern seen under the microscope, where pale macrophages (the 'stars') are scattered among a dense background of dark lymphoma cells (the 'sky'). The macrophages are engulfing apoptotic (dying) tumor cells."
+   "q": "What causes endemic Burkitt lymphoma?",
+   "a": "Strongly linked to Epstein-Barr virus infection and chronic malaria exposure."
   },
   {
-   "q": "Is Burkitt lymphoma curable?",
-   "a": "Yes, despite its aggressive nature, a majority of patients, especially children, can be cured with intensive, multi-agent chemotherapy."
+   "q": "Can it be cured?",
+   "a": "Yes, many children are cured with prompt intensive chemotherapy, but treatment must start quickly."
   }
  ],
  "exam": [
-  "A 6-year-old child from Kenya presents with a rapidly growing jaw mass. Discuss the most likely diagnosis, its primary infectious cause, and the key investigations required for diagnosis and staging.",
-  "Outline the characteristic histological and genetic features of Burkitt lymphoma. Explain why CNS prophylaxis is a critical component of its management.",
-  "Compare and contrast the endemic and sporadic forms of Burkitt lymphoma, focusing on their typical presentations and associated risk factors."
+  "Most likely diagnosis in a 6-year-old Kenyan child with a rapidly growing jaw mass — Endemic Burkitt lymphoma, an aggressive B-cell non-Hodgkin lymphoma",
+  "Key clinical feature — Rapidly growing painless jaw or facial bone mass, sometimes with loose teeth",
+  "Distinguishing endemic from sporadic Burkitt lymphoma — Endemic typically involves the jaw and face; sporadic usually involves the abdomen, ovaries, or retroperitoneum",
+  "Primary infectious association — Epstein-Barr virus is present in nearly all endemic cases",
+  "Role of chronic malaria — Repeated malaria stimulates germinal-centre B-cell activation and AID, promoting MYC translocation",
+  "Cytogenetic hallmark — t(8;14) translocation placing MYC next to immunoglobulin heavy chain genes",
+  "Why leukaemic presentation must be distinguished from acute lymphoblastic leukaemia — Different chemotherapy regimens are used",
+  "Why treatment must begin immediately — Tumour doubling time is among the shortest of human cancers",
+  "Typical sites outside the jaw — Bowel, ovaries, retroperitoneum, central nervous system, bone marrow",
+  "Staging investigations — Biopsy, immunohistochemistry, bone marrow aspirate, cerebrospinal fluid examination, ultrasound or CT",
+  "Immunophenotype — CD20 positive, CD10 positive, BCL6 positive, BCL2 negative, Ki-67 near 100 percent",
+  "Danger of tumour lysis syndrome — Rapid cell breakdown after chemotherapy can cause high potassium, high phosphate, low calcium, and acute kidney injury"
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-year-old child in equatorial Africa presents with a rapidly growing painless mandibular mass. Which tumour is most likely?",
+   "o": [
+    "Burkitt lymphoma",
+    "Acute lymphoblastic leukaemia",
+    "Osteosarcoma",
+    "Hodgkin lymphoma",
+    "Dental abscess"
+   ],
+   "a": 0,
+   "e": "Endemic Burkitt lymphoma classically causes a rapidly growing jaw mass in children from equatorial Africa and is strongly linked to EBV and malaria. Acute lymphoblastic leukaemia usually causes marrow failure rather than a solitary jaw mass. Osteosarcoma grows more slowly and is less EBV-linked. Hodgkin lymphoma rarely presents this way in this age group. A dental abscess is painful and associated with tooth disease."
+  },
+  {
+   "q": "Which chromosomal translocation is characteristic of endemic Burkitt lymphoma?",
+   "o": [
+    "t(8;14) MYC-IGH",
+    "t(9;22) BCR-ABL",
+    "t(15;17) PML-RARA",
+    "t(14;18) IGH-BCL2",
+    "t(11;14) CCND1-IGH"
+   ],
+   "a": 0,
+   "e": "Burkitt lymphoma is defined by MYC translocation, most often t(8;14) placing MYC next to the immunoglobulin heavy chain locus. t(9;22) is seen in chronic myeloid leukaemia and some acute leukaemias. t(15;17) defines acute promyelocytic leukaemia. t(14;18) is typical of follicular lymphoma. t(11;14) is typical of mantle cell lymphoma."
+  },
+  {
+   "q": "A biopsy shows a monotonous infiltrate of medium-sized cells with a starry-sky appearance. Which immunophenotype supports Burkitt lymphoma?",
+   "o": [
+    "CD20 positive, CD10 positive, BCL6 positive, Ki-67 near 100 percent",
+    "CD3 positive, CD5 positive, CD23 positive",
+    "CD30 positive, CD15 positive",
+    "CD13 positive, CD33 positive, MPO positive",
+    "CD19 negative, CD79a negative, MPO positive"
+   ],
+   "a": 0,
+   "e": "Burkitt lymphoma cells are mature B cells expressing CD20, CD10 and BCL6 with a very high Ki-67 proliferation index near 100 percent and a starry-sky histology. CD3 marks T cells. CD30 and CD15 suggest classical Hodgkin lymphoma. CD13, CD33 and MPO are myeloid markers."
+  },
+  {
+   "q": "Which feature most strongly distinguishes Burkitt leukaemia from acute lymphoblastic leukaemia?",
+   "o": [
+    "Mature B-cell immunophenotype with MYC translocation",
+    "T-cell receptor rearrangement",
+    "Terminal deoxynucleotidyl transferase positivity",
+    "CD10 negativity",
+    "Myeloperoxidase positivity"
+   ],
+   "a": 0,
+   "e": "Burkitt leukaemia shows a mature B-cell phenotype with MYC translocation and requires different treatment from acute lymphoblastic leukaemia. Terminal deoxynucleotidyl transferase is typical of lymphoblastic lymphomas. Myeloperoxidase indicates myeloid lineage."
+  },
+  {
+   "q": "A child with suspected Burkitt lymphoma develops marked fatigue and dark urine after starting chemotherapy. Which complication should be suspected?",
+   "o": [
+    "Tumour lysis syndrome",
+    "Hepatic veno-occlusive disease",
+    "Immune thrombocytopenia",
+    "Disseminated intravascular coagulation",
+    "Syndrome of inappropriate antidiuretic hormone secretion"
+   ],
+   "a": 0,
+   "e": "Rapidly proliferating Burkitt cells can lyse after chemotherapy, causing tumour lysis syndrome with electrolyte disturbance and dark urine from uric acid. Hepatic veno-occlusive disease is not a typical early chemotherapy complication. Immune thrombocytopenia causes bleeding rather than dark urine. Disseminated intravascular coagulation causes bleeding and thrombosis. Syndrome of inappropriate antidiuretic hormone secretion causes hyponatraemia without this pattern."
+  },
+  {
+   "q": "Which investigation is essential to confirm the diagnosis of Burkitt lymphoma?",
+   "o": [
+    "Excisional or core biopsy with histopathology and MYC studies",
+    "Full blood count alone",
+    "Chest X-ray alone",
+    "Ultrasound alone",
+    "C-reactive protein alone"
+   ],
+   "a": 0,
+   "e": "Diagnosis requires tissue biopsy with histopathology and confirmation of MYC translocation. Blood count, chest X-ray, ultrasound and C-reactive protein may support assessment but cannot confirm Burkitt lymphoma."
+  },
+  {
+   "q": "A 6-year-old child in equatorial Africa presents with a rapidly growing painless mandibular mass. Which management is most appropriate?",
+   "o": [
+    "Start empiric antibiotics and review in one week",
+    "Refer urgently for biopsy and Burkitt lymphoma chemotherapy",
+    "Observe for spontaneous regression",
+    "Treat malaria alone",
+    "Perform immediate jaw resection"
+   ],
+   "a": 1,
+   "e": "Rapidly growing jaw mass in this setting is endemic Burkitt lymphoma and needs urgent biopsy plus intensive chemotherapy. Antibiotics, observation, malaria treatment alone, or surgery delay definitive treatment."
+  },
+  {
+   "q": "Which chemotherapy drug class is central to Burkitt lymphoma regimens?",
+   "o": [
+    "Antimetabolites such as methotrexate",
+    "High-dose cyclophosphamide, methotrexate, cytarabine",
+    "Anthracyclines alone",
+    "Radiotherapy alone",
+    "Antiviral therapy alone"
+   ],
+   "a": 1,
+   "e": "Burkitt lymphoma is treated with intensive combination chemotherapy including cyclophosphamide, methotrexate and cytarabine. Anthracyclines, radiotherapy or antivirals alone are not standard curative management."
+  },
+  {
+   "q": "A patient on intensive Burkitt chemotherapy develops oliguria, nausea and ECG changes. Which complication is most likely?",
+   "o": [
+    "Tumour lysis syndrome",
+    "Hepatitis B reactivation",
+    "Typhoid fever",
+    "Iron deficiency",
+    "Hypertension"
+   ],
+   "a": 0,
+   "e": "Rapid tumour breakdown after chemotherapy can cause tumour lysis syndrome with renal injury and electrolyte disturbance. The other options do not fit this post-chemotherapy pattern."
+  },
+  {
+   "q": "Which feature most supports Burkitt lymphoma rather than acute lymphoblastic leukaemia?",
+   "o": [
+    "Rapidly growing jaw mass with marrow sparing",
+    "Diffuse lymphadenopathy only",
+    "Chronic cough and weight loss",
+    "Painless testicular swelling",
+    "Bone pain with bleeding"
+   ],
+   "a": 0,
+   "e": "Burkitt lymphoma commonly presents as a rapidly growing jaw mass with limited marrow involvement, whereas ALL typically causes marrow failure with bleeding, infections and bone pain."
+  },
+  {
+   "q": "Which patient group requires special consideration for Burkitt lymphoma management?",
+   "o": [
+    "Children and young adults",
+    "Elderly patients only",
+    "Pregnant patients only",
+    "Patients with hypertension",
+    "Patients with diabetes"
+   ],
+   "a": 0,
+   "e": "Burkitt lymphoma primarily affects children and young adults, so regimens and supportive care must be adapted for age and tolerance. The other groups are not the primary affected population."
+  },
+  {
+   "q": "A child with a suspected abdominal Burkitt tumour presents with abdominal distension and vomiting. What is the key next step?",
+   "o": [
+    "Urgent surgical assessment for possible obstruction or perforation",
+    "Antibiotics alone",
+    "Dietary modification",
+    "Observation",
+    "Analgesia only"
+   ],
+   "a": 0,
+   "e": "Abdominal Burkitt disease can cause intussusception, obstruction or perforation, so urgent surgical assessment is needed alongside oncology referral. The other options delay care."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 7‑year‑old child from rural Kenya presents with a rapidly enlarging mandibular mass. What is the most likely diagnosis and which infectious agent is most strongly associated?",
+   "marks": 5,
+   "answer": "The likely diagnosis is endemic Burkitt lymphoma, a high‑grade B‑cell non‑Hodgkin lymphoma. It is strongly associated with Epstein‑Barr virus infection, present in nearly all endemic cases."
+  },
+  {
+   "q": "Describe the characteristic cytogenetic abnormality of Burkitt lymphoma and its pathogenetic consequence.",
+   "marks": 5,
+   "answer": "Burkitt lymphoma typically harbours the t(8;14)(q24;q32) translocation, moving MYC next to the immunoglobulin heavy‑chain enhancer. This leads to constitutive MYC over‑expression, driving uncontrolled proliferation of germinal‑centre B cells."
+  },
+  {
+   "q": "List three key clinical features that help differentiate endemic Burkitt lymphoma from the sporadic form.",
+   "marks": 5,
+   "answer": "1. Jaw or facial bone tumour is common in the endemic form. 2. Occurs in children under 10 in malaria‑endemic regions. 3. Nearly universal EBV positivity, whereas the sporadic form shows lower EBV association."
+  },
+  {
+   "q": "What are the essential components of the initial diagnostic work‑up for a suspected case of Burkitt lymphoma in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Obtain a tissue biopsy for histology and immunophenotype (CD20+, CD10+, BCL6+, Ki‑67≈100%). Perform basic blood count, LDH, and uric acid. Use ultrasound or plain X‑ray to assess tumour extent; if available, request a CT scan for staging."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the pathogenesis, clinical presentation, diagnostic approach, treatment principles and common complications of endemic Burkitt lymphoma in East African children.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Endemic Burkitt lymphoma arises from germinal‑centre B cells. Chronic Plasmodium falciparum malaria induces intense germinal‑centre activity, up‑regulating activation‑induced cytidine deaminase. Concurrent Epstein‑Barr virus infection provides latent oncogenic proteins (EBNA‑1, LMP‑1) that cooperate with malaria‑driven AID to generate the MYC‑IGH translocation t(8;14). MYC over‑expression drives rapid cell division, explaining the tumour’s extreme growth rate. **Clinical Presentation (5 marks)** Children aged 3‑10 present with a painless, rapidly enlarging jaw or facial bone mass, often causing facial asymmetry. Oral ulceration may develop. Systemic B‑symptoms (fever, night sweats, weight loss) can occur. In advanced disease, abdominal masses, bone marrow infiltration or central nervous system involvement may be seen. **Diagnostic Approach (4 marks)** First, perform a fine‑needle or excisional biopsy of the mass. Histology shows a “starry‑sky” pattern with numerous macrophages. Immunophenotype: CD20+, CD10+, BCL6+, Ki‑67≈100%, negative for BCL2. Cytogenetics or FISH confirms MYC rearrangement. Baseline labs include full blood count, LDH, uric acid, renal function, and HIV test. Staging uses ultrasound or plain radiography for tumour spread; CT or MRI if available. Bone‑marrow aspirate and CSF cytology assess dissemination. **Treatment Principles (4 marks)** Curative intent requires intensive short‑course chemotherapy (e.g., cyclophosphamide, vincristine, methotrexate, doxorubicin, and intrathecal methotrexate). In low‑resource settings, the modified LMB or CODOX‑M/IVAC protocols are used, emphasizing rapid tumour lysis control with hydration and allopurinol. Early supportive care reduces mortality. **Complications (2 marks)** Tumour‑lysis syndrome (hyperuricaemia, renal failure, electrolyte disturbances) is common due to high proliferative index. Myelosuppression leads to infection risk. Long‑term sequelae include infertility and secondary malignancies from alkylating agents. Prompt recognition and management of these complications are essential for cure."
+  }
  ],
  "related": [
-  "Non-Hodgkin Lymphoma",
-  "Epstein-Barr Virus (EBV)",
+  "Diffuse large B-cell lymphoma",
+  "Acute lymphoblastic leukaemia",
+  "Epstein-Barr virus infection",
   "Malaria",
-  "Acute Lymphoblastic Leukemia (ALL)",
-  "Tumor Lysis Syndrome",
-  "Chemotherapy principles",
-  "Immunophenotyping",
-  "c-MYC oncogene"
+  "Tumour lysis syndrome",
+  "Immunohistochemistry",
+  "Bone marrow aspiration",
+  "Lumbar puncture"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

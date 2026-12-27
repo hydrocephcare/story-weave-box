@@ -1,97 +1,436 @@
 {
  "medical": true,
- "subject": "Obstetrics & gynaecology",
- "summary": "The menstrual cycle is a hormonally driven cycle of follicular growth, ovulation, and luteal function that prepares the endometrium for implantation. Clinicians use cycle patterns to diagnose disorders, guide contraception, and assess fertility.",
+ "clinicalScope": "The menstrual cycle in women of reproductive age in East African and low-resource hospitals.",
+ "title": "Menstrual Cycle Physiology",
+ "subject": "Physiology",
+ "summary": "The menstrual cycle is the monthly series of changes in the ovaries and uterus that prepares the body for possible pregnancy. It is driven by hormones from the brain and ovaries and ends in a period if pregnancy does not occur.",
  "aka": [
-  "Menstrual cycle",
-  "Cycle"
+  "Ovarian cycle",
+  "Uterine cycle"
+ ],
+ "glance": [
+  {
+   "a": "Control",
+   "b": "Hypothalamus-pituitary-ovarian axis"
+  },
+  {
+   "a": "Phases",
+   "b": "Follicular, ovulation, luteal, menstruation"
+  },
+  {
+   "a": "Key hormones",
+   "b": "GnRH, FSH, LH, estrogen, progesterone"
+  },
+  {
+   "a": "Length",
+   "b": "21 to 35 days, counted day 1 of bleeding to next day 1"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The menstrual cycle is a 28‑day rhythm of hormonal changes that synchronise ovarian follicle development, ovulation, and endometrial preparation. It is the clinical foundation for diagnosing reproductive disorders and planning contraception.",
+   "h": "Overview and homeostasis",
+   "p": "The menstrual cycle maintains reproductive readiness through coordinated ovarian and endometrial changes. It repeats roughly every month unless pregnancy occurs.",
    "b": [
-    "28‑day average, varies 21‑35 days",
-    "Follicular, ovulatory, luteal phases"
+    "Cycle length is counted from day 1 of one menstrual bleed to day 1 of the next bleed.",
+    "Typical cycle length ranges from 21 to 35 days in adults.",
+    "The cycle has three main phases: follicular, ovulatory, and luteal.",
+    "Menstruation is shedding of the functional endometrial layer when no pregnancy occurs.",
+    "Homeostasis depends on timed hormone pulses from the hypothalamus, pituitary, and ovaries."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Follicular growth is driven by rising FSH, leading to estrogen secretion. Estrogen triggers LH surge, causing ovulation. The corpus luteum secretes progesterone to maintain the endometrium. If fertilisation fails, hormone drop triggers menstruation.",
+   "h": "Normal physiology step by step",
+   "p": "The cycle begins with menstrual bleeding and progresses through follicular development, ovulation, and luteal support of the endometrium.",
    "b": [
-    "FSH ↑ → follicle growth",
-    "Estrogen ↑ → LH surge → ovulation",
-    "Progesterone ↑ → endometrial thickening"
+    "Day 1 marks the start of menstrual bleeding from shedding of the functional endometrium.",
+    "FSH stimulates several ovarian follicles to grow, with one becoming dominant.",
+    "The growing follicle produces estrogen, which rebuilds and thickens the endometrium.",
+    "A mid-cycle LH surge triggers rupture of the dominant follicle and release of the oocyte.",
+    "After ovulation, the ruptured follicle becomes the corpus luteum and secretes progesterone.",
+    "If no implantation occurs, the corpus luteum regresses, hormone levels fall, and menstruation begins."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The hypothalamic GnRH pulse generator controls pituitary release of FSH and LH. Estrogen provides negative feedback early, then positive feedback for the LH surge. Progesterone maintains negative feedback during luteal phase.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Gonadotrophins act on ovarian cells to drive follicle growth, steroid production, and ovulation. Steroid hormones act on endometrial cells to prepare for implantation.",
    "b": [
-    "GnRH pulse frequency ↑ → LH surge",
-    "Estrogen negative feedback early, positive late"
+    "GnRH is released from the hypothalamus in pulses that stimulate anterior pituitary gonadotrophs.",
+    "FSH binds receptors on granulosa cells to promote follicle growth and estrogen synthesis.",
+    "LH binds receptors on theca cells to produce androgens that granulosa cells convert to estrogen.",
+    "Rising estrogen thickens the endometrium by increasing stromal and glandular cell proliferation.",
+    "The LH surge causes follicular rupture through enzymatic breakdown of the follicular wall.",
+    "Progesterone from the corpus luteum converts the proliferative endometrium into a secretory endometrium."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Disorders arise from hormonal dysregulation, structural ovarian or uterine pathology, or systemic disease. Common causes include PCOS, thyroid dysfunction, stress, and infections such as chlamydia.",
+   "h": "Regulation and feedback",
+   "p": "The hypothalamus-pituitary-ovarian axis uses negative and positive feedback to time follicle growth, ovulation, and menstruation.",
    "b": [
-    "Anemia, HIV, malaria – menstrual irregularity"
+    "Low estrogen and progesterone early in the cycle remove negative feedback on the hypothalamus and pituitary.",
+    "FSH and LH rise and stimulate follicular development and estrogen production.",
+    "High estrogen from the mature follicle triggers a positive feedback LH surge that causes ovulation.",
+    "After ovulation, progesterone and estrogen provide negative feedback to suppress FSH and LH.",
+    "Falling progesterone and estrogen at the end of the luteal phase trigger endometrial shedding.",
+    "This feedback loop repeats each cycle unless pregnancy or contraception alters hormone levels."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Clinicians assess cycle regularity, cycle length, and associated symptoms to guide diagnosis, contraception, and fertility treatment. Menstrual disorders can signal systemic disease or reproductive pathology.",
+   "h": "Integration across organ systems",
+   "p": "The menstrual cycle links the brain, ovaries and uterus through hormones. The hypothalamus and pituitary control ovarian activity, while ovarian hormones rebuild and shed the endometrium each month.",
    "b": [
-    "Irregular cycles → PCOS, thyroid disease"
+    "Hypothalamus releases gonadotrophin-releasing hormone in pulses to start the cycle.",
+    "Pituitary releases follicle-stimulating hormone and luteinising hormone into the blood.",
+    "Ovaries make oestradiol and progesterone that act on the endometrium.",
+    "Endometrium thickens under oestrogen, then matures under progesterone.",
+    "Falling progesterone triggers endometrial shedding as menstrual bleeding.",
+    "Cycle length is counted from day 1 of one period to day 1 of the next."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the hormonal sequence: FSH rise → follicle → estrogen rise → LH surge → ovulation → progesterone rise. Use this to interpret lab patterns and explain menstrual disorders.",
+   "h": "Factors affecting normal function",
+   "p": "Normal cycling depends on intact hypothalamic-pituitary-ovarian signalling and adequate energy stores. Stress, weight change, illness and some medicines can disrupt this axis.",
    "b": [
-    "Progesterone <3 ng/mL luteal phase → luteal phase defect"
+    "Body mass index below normal can reduce GnRH pulses and stop ovulation.",
+    "High body mass index can raise oestrogen and cause irregular bleeding.",
+    "Thyroid disease changes cycle frequency and bleeding pattern.",
+    "Prolactin excess suppresses GnRH and may cause amenorrhoea.",
+    "Polycystic ovary syndrome causes oligo-ovulation and irregular cycles.",
+    "Excessive exercise or severe stress can delay or stop periods."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat underlying cause first: lifestyle for PCOS, thyroid hormone for hypothyroidism, antibiotics for infections. Supportive care includes iron for anemia and NSAIDs for dysmenorrhoea. Contraception or fertility treatment follows.",
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Disordered cycling results from failed follicular development, absent ovulation, or abnormal hormone feedback. Without ovulation, progesterone is low and the endometrium may shed irregularly or heavily.",
    "b": [
-    "Combined oral contraceptives for cycle regularity"
+    "Anovulation means no egg is released and progesterone remains low.",
+    "Unopposed oestrogen makes the endometrium thicken without shedding predictably.",
+    "Luteal phase defect gives low progesterone and short or irregular cycles.",
+    "Hypothalamic failure lowers GnRH, follicle-stimulating hormone and luteinising hormone.",
+    "Ovarian failure raises follicle-stimulating hormone and lowers oestradiol.",
+    "Pituitary tumour can raise prolactin and suppress the cycle."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Anovulatory cycles mimic early pregnancy; heavy bleeding can be mistaken for menorrhagia. Distinguish with pregnancy test and bleeding pattern.",
+   "h": "Clinical manifestations",
+   "p": "Patients may report absent, infrequent, heavy or painful bleeding. Cycle pattern helps localise the problem to the hypothalamus, pituitary, ovary or uterus.",
    "b": [
-    "Menorrhagia vs heavy menstrual bleeding – flow assessment"
+    "Amenorrhoea means no periods by age 15 or stopping for three to six months.",
+    "Oligomenorrhoea means cycles longer than 35 days or very few periods yearly.",
+    "Heavy menstrual bleeding interferes with physical, social or work life.",
+    "Dysmenorrhoea is painful cramping during menstruation.",
+    "Intermenstrual bleeding occurs between expected periods.",
+    "Premenstrual symptoms include mood change, bloating and breast tenderness before bleeding."
+   ],
+   "t": [
+    {
+     "a": "Serum follicle-stimulating hormone, luteinising hormone, oestradiol, prolactin and thyroid-stimulating hormone",
+     "b": "Distinguishes hypothalamic, pituitary, ovarian or thyroid causes of cycle disturbance."
+    },
+    {
+     "a": "Transvaginal or abdominal pelvic ultrasound",
+     "b": "Checks endometrial thickness, ovarian follicles and uterine structure."
+    },
+    {
+     "a": "Mid-luteal serum progesterone",
+     "b": "Confirms ovulation when measured about seven days before the expected period."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Low progesterone in luteal phase may be normal in early luteal phase; high estradiol can be seen in ovarian cysts. Clinical context is essential.",
+   "h": "Investigations and interpretation",
+   "p": "The menstrual cycle is counted from day 1 of one period to day 1 of the next and has follicular, ovulatory and luteal phases. FSH rises to grow follicles, estrogen rises, then an LH surge triggers ovulation; progesterone rises after ovulation and falls if no pregnancy occurs.",
    "b": [
-    "Estradiol 200–300 pg/mL can be seen in cystic follicles"
+    "Track cycle length from first day of bleeding to first day of next bleeding; normal range is 21 to 35 days.",
+    "Day 21 progesterone above 30 nanomoles per litre suggests ovulation; low value suggests anovulation.",
+    "Mid-cycle LH surge predicts ovulation within 24 to 36 hours.",
+    "Rising estradiol during follicular phase shows follicular development; fall after ovulation is expected.",
+    "Prolactin or thyroid tests if cycles are irregular or absent to exclude hormonal causes.",
+    "Pregnancy test first in any woman of reproductive age with missed or abnormal bleeding."
+   ],
+   "t": [
+    {
+     "a": "Cycle length",
+     "b": "Answers whether cycles are regular; 21 to 35 days is normal; outside this range needs assessment."
+    },
+    {
+     "a": "Day 21 progesterone",
+     "b": "Answers ovulation; 30 nanomoles per litre or more supports ovulation; lower suggests anovulation."
+    },
+    {
+     "a": "Urinary LH",
+     "b": "Answers timing of ovulation; surge means ovulation likely within 24 to 36 hours."
+    },
+    {
+     "a": "Pregnancy test",
+     "b": "Answers whether missed bleeding is due to pregnancy; positive means pregnant until proven otherwise."
+    }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use targeted tests based on clinical suspicion. In low‑resource settings, prioritize pregnancy test, CBC, and thyroid function. Ultrasound is essential if structural disease is suspected."
+   "h": "Clinical applications",
+   "p": "Cycle patterns help diagnose abnormal uterine bleeding, assess fertility and explain how hormonal contraception works. A missed period with positive pregnancy test indicates pregnancy; irregular cycles may signal anovulation.",
+   "b": [
+    "Use cycle history to distinguish ovulatory from anovulatory abnormal uterine bleeding.",
+    "Anovulation causes irregular, often heavy bleeding due to unopposed estrogen.",
+    "Luteal phase defect may contribute to infertility or early pregnancy loss.",
+    "Hormonal contraception suppresses the LH surge to prevent ovulation.",
+    "Cycle tracking identifies the fertile window for conception or avoidance.",
+    "Recent fever, head injury, missed medication, alcohol binge, sleep deprivation or new medication can disrupt cycles."
+   ]
   },
   {
-   "h": "When to seek help",
-   "p": "Seek urgent care for severe bleeding, fever, severe pelvic pain, or signs of infection.",
+   "h": "Common misconceptions",
+   "p": "Not every 28-day cycle is normal, and bleeding does not always mean ovulation occurred. Cycle length varies between individuals and across life stages.",
    "b": [
-    "Signs of sepsis – tachycardia, hypotension"
+    "A 28-day cycle is an average, not a requirement; 21 to 35 days is normal.",
+    "Regular bleeding can still be anovulatory, especially in adolescence and perimenopause.",
+    "Missing one pill can break contraceptive cover and cause breakthrough bleeding.",
+    "Painful periods are not always normal; severe dysmenorrhoea needs evaluation.",
+    "Bleeding between periods or after sex is not always hormonal; exclude cervical or endometrial pathology."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about cycle length, regularity, flow, pain and bleeding between periods or after sex. Check pregnancy status in all women of reproductive age with abnormal bleeding.",
+   "b": [
+    "Define menarche age, cycle length, duration of flow and number of pads or cloths used per day.",
+    "Ask about intermenstrual bleeding, postcoital bleeding and postmenopausal bleeding separately.",
+    "Examine abdomen and pelvis only with consent and chaperone where available.",
+    "Look for signs of androgen excess such as hirsutism or acne in suspected polycystic ovary syndrome.",
+    "Check weight, blood pressure and thyroid signs as part of hormonal assessment.",
+    "Present findings using day 1 to day 1 cycle length and ovulation status where known."
    ]
   }
  ],
  "whenToSeekHelp": [],
- "faq": [],
- "exam": [],
- "related": [],
+ "faq": [
+  {
+   "q": "How is cycle day 1 defined?",
+   "a": "Cycle day 1 is the first day of visible menstrual bleeding, not spotting or brown discharge."
+  },
+  {
+   "q": "What is the difference between the follicular and luteal phases?",
+   "a": "The follicular phase runs from day 1 to ovulation and is variable in length. The luteal phase runs from ovulation to the next period and is relatively fixed at about 14 days."
+  },
+  {
+   "q": "Why is the menstrual cycle important for contraception counselling?",
+   "a": "Cycle knowledge helps identify the fertile window, guide timing of hormonal contraceptive use, and distinguish normal variation from drug-induced irregular bleeding."
+  }
+ ],
+ "exam": [
+  "Describe the hormonal events of a normal 28-day menstrual cycle — Pulsatile GnRH from hypothalamus stimulates anterior pituitary FSH and LH. FSH drives follicular growth and estrogen production. A sustained estrogen peak triggers the LH surge around day 14 causing ovulation. The corpus luteum secretes progesterone. If no implantation occurs, progesterone and estrogen fall, causing endometrial shedding.",
+  "A 24-year-old has cycles every 45 days. What is the term and what are common causes? — Oligomenorrhoea. Common causes include polycystic ovary syndrome, hypothalamic dysfunction (stress, low weight, excessive exercise), thyroid disease, hyperprolactinaemia, and premature ovarian insufficiency.",
+  "How does ovulation timing affect basal body temperature chart interpretation? — Progesterone from the corpus luteum raises basal body temperature by about 0.3–0.5 degrees Celsius after ovulation. A sustained temperature shift confirms ovulation has occurred.",
+  "Explain the positive feedback mechanism of the LH surge — Rising estrogen from the dominant follicle switches from negative to positive feedback on the hypothalamus and pituitary when it exceeds a threshold and is sustained for about 48 hours, triggering the LH surge.",
+  "What is the role of progesterone in the secretory endometrium? — Progesterone converts the proliferative endometrium to a secretory one by inducing glycogen-rich glandular secretion and stromal oedema, preparing for implantation.",
+  "A patient has heavy menstrual bleeding with regular cycles and no ovulatory pain. What phase abnormality might you suspect? — Luteal phase deficiency or anovulatory cycles can cause heavy bleeding. However, regular cycles with heavy flow often point to structural causes (polyps, fibroids) or coagulopathy rather than hormonal dysfunction.",
+  "How does the menstrual cycle affect interpretation of haemoglobin in anaemic patients? — Menstruating women lose iron monthly. A woman with heavy menstrual bleeding may have iron deficiency anaemia even with adequate dietary intake. Always correlate cycle pattern with haemoglobin trends.",
+  "What distinguishes primary from secondary amenorrhoea and why does it matter clinically? — Primary amenorrhoea means no menses by age 15 (or 13 with no secondary sexual characteristics). Secondary means cessation of menses for 3 or more cycles or 6 months. The distinction guides investigation priority — primary suggests anatomical or genetic causes, secondary suggests acquired endocrine or hypothalamic causes.",
+  "Why is day 3 FSH used to assess ovarian reserve? — At the start of a new cycle, FSH reflects the pituitary's attempt to recruit a follicle. Elevated basal FSH indicates diminished ovarian reserve because fewer follicles produce less estrogen negative feedback.",
+  "Describe the menstrual cycle changes in pregnancy and why they occur — Menstruation ceases because the corpus luteum is maintained by human chorionic gonadotropin from the trophoblast. Sustained progesterone and estrogen prevent endometrial shedding and support the gestation until the placenta takes over steroid production.",
+  "A 30-year-old has intermenstrual bleeding mid-cycle. What cycle-related cause should you consider? — Mid-cycle spotting may reflect ovulatory bleeding due to a transient estrogen drop just before the LH surge, or it may indicate a ruptured follicular cyst or cervical pathology requiring further evaluation.",
+  "How does cycle irregularity in adolescents differ from that in reproductive-age women? — In the first 1–2 years after menarche, anovulatory cycles are common due to immature hypothalamic-pituitary-ovarian axis feedback. By reproductive age, persistent irregularity suggests pathology such as PCOS or thyroid disease."
+ ],
+ "mcqs": [
+  {
+   "q": "A 26-year-old woman has regular periods every 28 days. On which day after day 1 of her last period does ovulation most commonly occur?",
+   "o": [
+    "Day 7",
+    "Day 14",
+    "Day 21",
+    "Day 25",
+    "Day 28"
+   ],
+   "a": 1,
+   "e": "Ovulation usually occurs about 14 days before the next period; in a 28-day cycle this is day 14. The other days do not match the typical interval from ovulation to the next menses."
+  },
+  {
+   "q": "A 22-year-old woman has periods every 45 days with normal bleeding when they occur. Which term best describes this pattern?",
+   "o": [
+    "Amenorrhoea",
+    "Oligomenorrhoea",
+    "Menorrhagia",
+    "Dysmenorrhoea",
+    "Intermenstrual bleeding"
+   ],
+   "a": 1,
+   "e": "Cycle intervals longer than 35 days with infrequent periods are oligomenorrhoea. Amenorrhoea means absent periods, dysmenorrhoea means painful periods, and the other options describe bleeding amount or timing rather than cycle length."
+  },
+  {
+   "q": "A 19-year-old woman has never had a period and has normal breast and pubic hair development. Which investigation is most appropriate first?",
+   "o": [
+    "Pelvic ultrasound",
+    "Serum prolactin",
+    "Karyotype",
+    "Progesterone challenge",
+    "Thyroid function tests"
+   ],
+   "a": 0,
+   "e": "Primary amenorrhoea with normal secondary sexual characteristics first warrants pelvic ultrasound to assess for outflow tract or uterine abnormalities. Karyotype and endocrine tests come later based on findings."
+  },
+  {
+   "q": "A 30-year-old woman has heavy regular periods and a haemoglobin of 98 g/L. Which initial investigation best confirms the cause of blood loss?",
+   "o": [
+    "Endometrial biopsy",
+    "Pelvic ultrasound",
+    "Coagulation profile",
+    "Hysteroscopy",
+    "Pap smear"
+   ],
+   "a": 1,
+   "e": "Pelvic ultrasound is the first-line investigation to identify structural causes such as fibroids or polyps in heavy menstrual bleeding. Biopsy and hysteroscopy are reserved for selected cases or abnormal ultrasound findings."
+  },
+  {
+   "q": "A 28-year-old woman has not menstruated for 9 months after previously regular cycles. She is not pregnant. Which hormone pattern suggests hypothalamic amenorrhoea?",
+   "o": [
+    "High FSH, high LH",
+    "Low FSH, low LH",
+    "High prolactin, low LH",
+    "High testosterone, high LH",
+    "High TSH, low prolactin"
+   ],
+   "a": 1,
+   "e": "Hypothalamic amenorrhoea shows low or inappropriately normal gonadotrophins with low oestrogen. High FSH suggests ovarian failure, high prolactin suggests prolactin excess, and high testosterone with high LH suggests polycystic ovary syndrome."
+  },
+  {
+   "q": "A 24-year-old woman has severe crampy lower abdominal pain starting just before menses and lasting two days. Which mechanism best explains primary dysmenorrhoea?",
+   "o": [
+    "Endometriosis implants",
+    "Increased prostaglandin release",
+    "Uterine fibroids",
+    "Pelvic inflammatory disease",
+    "Cervical stenosis"
+   ],
+   "a": 1,
+   "e": "Primary dysmenorrhoea is caused by prostaglandin-mediated uterine contractions in ovulatory cycles without pelvic disease. The other options are causes of secondary dysmenorrhoea."
+  },
+  {
+   "q": "A 24-year-old woman with primary dysmenorrhoea has no red-flag features on examination. She needs first-line pharmacological management. What is the most appropriate initial drug?",
+   "o": [
+    "Metformin",
+    "Combined oral contraceptive pill",
+    "Diazepam",
+    "Norethisterone",
+    "Mifepristone"
+   ],
+   "a": 1,
+   "e": "Combined oral contraceptive pill suppresses ovulation and endometrial prostaglandin production, making it first-line for primary dysmenorrhoea. Metformin is for PCOS-related metabolic issues. Diazepam has no role. Norethisterone is a progestogen-only option if combined pills are contraindicated. Mifepristone is for medical abortion or Cushing's syndrome."
+  },
+  {
+   "q": "A 32-year-old woman at 28 weeks' gestation presents with heavy vaginal bleeding, painless, without contractions. The placenta is not palpable and the presenting part is high. She is haemodynamically stable. What is the most appropriate immediate management step?",
+   "o": [
+    "Immediate caesarean section",
+    "Artificial rupture of membranes",
+    "Abdominal ultrasound examination",
+    "Vaginal examination under anaesthesia",
+    "Ergometrine intramuscular injection"
+   ],
+   "a": 2,
+   "e": "Suspected placenta praevia requires ultrasound before any intervention. Vaginal examination is contraindicated as it may disrupt the placenta and cause catastrophic haemorrhage. Caesarean section may be needed but only after confirmation. Ergometrine is for postpartum haemorrhage, not antepartum bleeding."
+  },
+  {
+   "q": "A 29-year-old woman with secondary amenorrhoea for 9 months has a positive pregnancy test excluded. She has galactorrhoea and a visual field defect on formal testing. Which investigation is most appropriate?",
+   "o": [
+    "Serum FSH",
+    "Thyroid function tests",
+    "Pelvic ultrasound",
+    "MRI of the pituitary fossa",
+    "Prolactin level alone"
+   ],
+   "a": 3,
+   "e": "Galactorrhoea with visual field loss (bitemporal hemianopia) suggests a pituitary macroadenoma compressing the optic chiasm. MRI is the imaging of choice. Prolactin should also be measured but imaging is the critical step given neurological signs. FSH and thyroid tests do not explain the visual defect."
+  },
+  {
+   "q": "A 16-year-old girl has had only one menstrual bleed at age 15 and no further periods in the last 6 months. She has normal growth and development, normal Tanner staging, and no symptoms of androgen excess. What is the most appropriate next step?",
+   "o": [
+    "Immediate laparoscopy",
+    "Karyotype and pelvic ultrasound",
+    "Reassurance and review in 12 months",
+    "GnRH stimulation test",
+    "Combined oral contraceptive pill"
+   ],
+   "a": 1,
+   "e": "Primary amenorrhoea is defined as no menarche by age 15 or within 3 years of breast development. Evaluation requires pelvic ultrasound (to assess uterine and ovarian anatomy) and karyotype (to exclude Turner syndrome or gonadal dysgenesis). Reassurance is inappropriate without investigation. Laparoscopy is not first-line. GnRH testing is not the initial step."
+  },
+  {
+   "q": "A 35-year-old woman presents with heavy menstrual bleeding for 6 months, causing iron-deficiency anaemia. She has a 4-cm intramural uterine fibroid confirmed on ultrasound. She wishes to preserve fertility. Which management is most appropriate?",
+   "o": [
+    "Hysterectomy",
+    "Uterine artery embolisation",
+    "Myomectomy",
+    "Endometrial ablation",
+    "Total abdominal hysterectomy with bilateral salpingectomy"
+   ],
+   "a": 2,
+   "e": "Myomectomy removes the fibroid while preserving the uterus and fertility, making it ideal for a woman desiring future pregnancy. Hysterectomy and endometrial ablation eliminate fertility. Uterine artery embolisation is an alternative but evidence for fertility preservation is less robust than myomectomy."
+  },
+  {
+   "q": "A 45-year-old para 3 woman presents with heavy menstrual bleeding and an enlarged uterus consistent with a 12-week size. She has completed her family and requests definitive treatment. Hysteroscopy shows a cavity length of 14 cm. Which is the most appropriate definitive management?",
+   "o": [
+    "Levonorgestrel intrauterine system",
+    "Endometrial ablation",
+    "Hysterectomy",
+    "Myomectomy",
+    "Uterine artery embolisation"
+   ],
+   "a": 2,
+   "e": "Hysterectomy is definitive treatment for heavy menstrual bleeding in a woman who has completed her family. A large cavity (14 cm) and enlarged uterus make endometrial ablation less effective and the LNG-IUS may expel. Myomectomy is for fibroids specifically and is not definitive. Uterine artery embolisation is an alternative but hysterectomy remains the most definitive option."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the hormonal events of a normal 28-day menstrual cycle.",
+   "marks": 5,
+   "answer": "Day 1: menstruation begins as progesterone and estrogen fall. FSH rises, recruiting follicles; growing follicles secrete estrogen. Rising estrogen thickens the endometrium and, once sustained, triggers the mid-cycle LH surge. LH causes ovulation around day 14. The ruptured follicle becomes the corpus luteum, secreting progesterone and some estrogen. Progesterone matures the endometrium. If no pregnancy occurs, the corpus luteum regresses around day 24-26, hormone levels fall, and menstruation starts again."
+  },
+  {
+   "q": "List four common menstrual disorders and one typical feature of each.",
+   "marks": 5,
+   "answer": "1. Amenorrhoea: absence of periods (primary if never menstruated by age 15, secondary if periods stop for 3-6 months). 2. Oligomenorrhoea: infrequent periods, cycles longer than 35 days. 3. Dysmenorrhoea: painful cramps during menstruation. 4. Heavy menstrual bleeding: excessive regular bleeding affecting quality of life. 5. Intermenstrual bleeding: bleeding between expected periods."
+  },
+  {
+   "q": "Explain how the fertile window is estimated from menstrual-cycle length.",
+   "marks": 5,
+   "answer": "Ovulation usually occurs about 14 days before the next period. Subtract 14 from the shortest and longest recent cycle lengths to estimate the first and last fertile days. For a 28-day cycle, ovulation is around day 14, with the fertile window spanning roughly days 10-17 because sperm can survive several days and the ovum about one day."
+  },
+  {
+   "q": "State how the corpus luteum affects the endometrium if pregnancy does not occur.",
+   "marks": 5,
+   "answer": "After ovulation the corpus luteum secretes progesterone and estrogen. Progesterone converts the proliferative endometrium into a secretory endometrium suitable for implantation. Without hCG from a pregnancy, the corpus luteum regresses after about 10-14 days. Progesterone and estrogen fall, spiral arteries constrict, the functional layer breaks down, and menstruation occurs."
+  },
+  {
+   "q": "Outline how hormonal contraception alters the normal cycle.",
+   "marks": 5,
+   "answer": "Combined hormonal contraceptives provide steady estrogen and progestin, suppressing hypothalamic GnRH and pituitary FSH and LH. This prevents follicular development and ovulation. The endometrium remains thin and cervical mucus thickens. Withdrawal bleeding occurs during the hormone-free interval when levels fall, but this is not a true ovulatory menstrual period."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the physiology of the menstrual cycle and its clinical relevance.",
+   "marks": 20,
+   "answer": "**Normal cycle and phases (4 marks)** The menstrual cycle is counted from day 1 of one period to day 1 of the next and averages 28 days, with a normal range of 21 to 35 days. It has three phases: follicular, ovulatory, and luteal. Day 1 is the first day of menstrual bleeding. **Hormonal control (6 marks)** The hypothalamus releases gonadotrophin-releasing hormone in pulses, stimulating the anterior pituitary to secrete FSH and LH. FSH recruits ovarian follicles, which grow and secrete estrogen. Rising estrogen thickens the endometrium during the follicular phase. Sustained high estrogen triggers the mid-cycle LH surge, causing ovulation around day 14 in a 28-day cycle. The ruptured follicle forms the corpus luteum, which secretes progesterone and estrogen during the luteal phase. Progesterone converts the endometrium to a secretory state. If pregnancy does not occur, the corpus luteum regresses after about 10 to 14 days, hormone levels fall, and menstruation begins. **Endometrial changes (4 marks)** Under estrogen, the endometrium proliferates. After ovulation, progesterone induces glandular secretion and stromal maturation, preparing the endometrium for implantation. Without pregnancy, falling progesterone causes spiral artery constriction, breakdown of the functional layer, and menstrual bleeding. **Clinical relevance (6 marks)** Cycle patterns help diagnose amenorrhoea, oligomenorrhoea, dysmenorrhoea, heavy menstrual bleeding, and intermenstrual bleeding. Anovulation or oligo-ovulation causes irregular cycles and infertility. Understanding the cycle guides hormonal contraception, which suppresses ovulation through steady hormone levels. It also helps estimate the fertile window and interpret abnormal uterine bleeding in low-resource settings where hormonal assays may be unavailable."
+  }
+ ],
+ "related": [
+  "Abnormal uterine bleeding",
+  "Polycystic ovary syndrome",
+  "Amenorrhoea",
+  "Dysmenorrhoea",
+  "Hormonal contraception",
+  "Infertility evaluation",
+  "Premature ovarian insufficiency",
+  "Hyperprolactinaemia"
+ ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

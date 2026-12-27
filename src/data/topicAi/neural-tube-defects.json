@@ -1,163 +1,491 @@
 {
  "medical": true,
- "title": "Neural Tube Defects",
- "subject": "Paediatrics",
- "summary": "Neural tube defects are congenital malformations of the CNS caused by failure of neural tube closure. They present with a spectrum from spina bifida to anencephaly, requiring early diagnosis, multidisciplinary care and prevention with folic acid.",
+ "clinicalScope": "Neural tube defects are congenital CNS malformations caused by failure of neural tube closure in the embryo, detected prenatally or presenting at birth in any population.",
+ "title": "Neural Tube Defects Overview",
+ "subject": "Obstetrics & gynaecology",
+ "summary": "Neural tube defects are birth problems where the baby's brain or spinal cord does not close properly during early pregnancy. Technically, they are midline CNS malformations resulting from failure of neural tube closure in weeks 3–4 of embryogenesis, encompassing anencephaly, spina bifida occulta, meningocele, and myelomeningocele.",
  "aka": [
   "NTDs",
-  "Spina Bifida",
-  "Anencephaly"
+  "Spina bifida and anencephaly spectrum",
+  "Closed neural tube defects"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Failure of neural tube closure by day 28 of embryogenesis"
+  },
+  {
+   "a": "Prevention",
+   "b": "Periconceptional folic acid reduces risk of recurrence and first occurrence"
+  },
+  {
+   "a": "Key test",
+   "b": "Maternal serum AFP and ultrasound detect open NTDs in pregnancy"
+  },
+  {
+   "a": "Worst type",
+   "b": "Myelomeningocele: neural tissue in sac, causing paralysis and hydrocephalus"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Neural tube defects (NTDs) are structural CNS malformations arising from incomplete neural tube closure before 28 days of gestation. Diagnosis is mainly antenatal, but post‑natal signs guide further work‑up.",
+   "h": "Definition and classification",
+   "p": "Neural tube defects are congenital midline CNS malformations arising from incomplete closure of the neural tube during early embryogenesis. They range from occult vertebral defects to incompatible-with-life anencephaly.",
    "b": [
-    "Spina bifida occulta – no visible defect",
-    "Spina bifida with meningocele or myelomeningocele – visible sac",
-    "Anencephaly – absence of calvarium"
+    "Anencephaly: complete absence of the cranial vault and cerebral hemispheres above the optic chiasm; uniformly fatal within hours of birth.",
+    "Spina bifida occulta: vertebral arch defect with intact overlying skin; often asymptomatic, may have a tuft of hair or dimple as a skin marker.",
+    "Meningocele: meninges and CSF herniate through a vertebral defect in a skin-covered sac; neurological deficits are usually absent.",
+    "Myelomeningocele: meninges, CSF, and neural tissue protrude through the defect; causes lower-limb paralysis, bladder and bowel dysfunction, and hydrocephalus.",
+    "Encephalocele: herniation of brain and meninges through a defect in the skull, most commonly occipital; may have variable neurological outcome.",
+    "Open versus closed: open NTDs have exposed neural tissue with elevated AFP; closed (occult) defects have intact skin and normal AFP."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Neural tube defects are among the most common congenital malformations worldwide, with wide geographic variation reflecting folate status, genetics, and environmental exposures.",
+   "b": [
+    "Global prevalence varies widely; rates are highest in Ireland, Wales, and parts of Central Africa, and lowest in Asian populations.",
+    "In Kenya and East Africa, spina bifida is reported more frequently than anencephaly, unlike Europe where anencephaly predominates.",
+    "Risk factors include low maternal folate status, previous affected pregnancy, diabetes, obesity, and valproic acid use in early pregnancy.",
+    "Most NTDs occur in unplanned pregnancies where periconceptional folic acid has not been taken.",
+    "Male predominance is seen in anencephaly; female predominance in some series of spina bifida.",
+    "NTDs account for a significant proportion of stillbirths and perinatal mortality in low-resource settings."
    ],
    "t": [
     {
-     "a": "Maternal serum alpha‑fetoprotein (MSAFP)",
-     "b": "Elevated MSAFP suggests open NTD; normal in occulta"
+     "a": "Maternal serum AFP",
+     "b": "Elevated in open NTDs; screens for open neural tube defects and abdominal wall defects at 15–20 weeks."
     },
     {
-     "a": "Ultrasound anomaly scan",
-     "b": "Detects skull vault defects, spinal defects, and associated anomalies"
-    },
-    {
-     "a": "Amniotic fluid acetylcholinesterase",
-     "b": "Positive in open NTDs; helps confirm diagnosis when MSAFP is equivocal"
+     "a": "Ultrasound",
+     "b": "Detects cranial signs (lemon sign, banana sign) and spinal defects; diagnostic at 18–20 weeks anomaly scan."
     }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Neural tube defects are multifactorial, resulting from interactions between genetic susceptibility and environmental factors, primarily folate deficiency.",
+   "b": [
+    "Folate deficiency is the most important modifiable risk factor; periconceptional folic acid supplementation prevents NTDs.",
+    "Previous affected pregnancy increases recurrence risk approximately ten-fold over the general population risk.",
+    "Valproic acid and other antiepileptics (carbamazepine) are teratogenic and increase NTD risk significantly.",
+    "Poorly controlled maternal diabetes mellitus and maternal obesity independently increase the risk of NTDs.",
+    "First-degree relatives with NTDs increase risk; multifactorial threshold model applies with ethnic and geographic clustering.",
+    "Hyperthermia (fever, saunas) in early pregnancy and certain medications (aminopterin, methotrexate) are associated risk factors."
+   ],
+   "t": [
+    {
+     "a": "Folic acid supplementation",
+     "b": "Reduces risk of first occurrence and recurrence of NTDs; started before conception through 12 weeks gestation."
+    },
+    {
+     "a": "Serum/red cell folate",
+     "b": "Low levels confirm folate deficiency; red cell folate reflects tissue stores better than serum folate alone."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The neural tube normally closes between days 21 and 28 of embryogenesis; failure at any point along its length produces a specific defect depending on the site and timing.",
+   "b": [
+    "Neuropore closure: anterior neuropore closes by day 25; failure causes acrania and anencephaly with absent forebrain derivation.",
+    "Posterior neuropore closes by day 27–28; failure results in lumbosacral spina bifida with exposed or skin-covered meninges and neural tissue.",
+    "In myelomeningocele, exposed neural placode suffers mechanical trauma and infection, worsening neurological deficit beyond the structural defect alone.",
+    "Chiari II malformation (hindbrain herniation) occurs in almost all myelomeningocele cases, causing hydrocephalus by CSF flow obstruction.",
+    "Elevated AFP in open defects results from direct leakage of fetal serum AFP through exposed neural tissue into amniotic fluid, then across placenta.",
+    "Folate is essential for methylation reactions in cell proliferation; deficiency impairs neural fold elevation and fusion, explaining the prevention window."
+   ],
+   "t": [
+    {
+     "a": "Amniotic fluid AFP and acetylcholinesterase",
+     "b": "Confirmed elevated in open NTDs; acetylcholinesterase presence distinguishes open NTD from other causes of raised AFP."
+    },
+    {
+     "a": "Ultrasound cranial signs",
+     "b": "Lemon sign (scalloping of frontal bones) and banana sign (curved cerebellum) indicate Chiari II and myelomeningocele."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Neural tube defects arise from failed neural tube closure during weeks 3-4 of gestation, affecting CNS and surrounding structures.",
+   "b": [
+    "Grossly, anencephaly shows absent cranial vault and cerebral hemispheres; spina bifida occulta shows intact skin over vertebral defect.",
+    "Meningocele presents with meninges protruding through a vertebral opening, covered by skin.",
+    "Myelomeningocele has meninges and neural tissue protruding, often with exposed cord and skin ulceration.",
+    "Affected organs: brain (anencephaly), spinal cord (myelomeningocele), meninges, vertebral column, and sometimes limb buds.",
+    "Microscopically, neural tissue is disorganized, with loss of normal lamination and presence of ectopic neural elements."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation varies with defect type, ranging from fatal to mild neurological deficits.",
+   "b": [
+    "Anencephaly leads to early neonatal death, absent cranial sutures, and no brain activity.",
+    "Spina bifida occulta is often asymptomatic, detected by a tuft of hair or dimple.",
+    "Meningocele may cause localized swelling, but usually no neurological deficit.",
+    "Myelomeningocele presents with visible sac, possible paralysis, bladder dysfunction, and lower limb weakness.",
+    "Severe cases show hydrocephalus, Chiari II malformation, and respiratory compromise."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History focuses on prenatal care, folic acid intake, and family history; examination seeks visible defects and neurological assessment.",
+   "b": [
+    "Ask about folic acid supplementation before conception and during first trimester.",
+    "Inquire about family history of neural tube defects or epilepsy.",
+    "Inspect for cutaneous markers: dimple, tuft of hair, or visible sac along spine.",
+    "Palpate spine for midline defects and assess for sensory loss below the lesion.",
+    "Perform reflex testing and motor strength evaluation to detect myelomeningocele sequelae."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and laboratory tests confirm diagnosis, assess severity, and guide management.",
+   "b": [
+    "Ultrasound (antenatal) detects spinal defects and hydrocephalus; normal if no sac or brain abnormality.",
+    "MRI (postnatal) defines extent of myelomeningocele, spinal cord position, and Chiari II malformation.",
+    "Serum alpha‑fetoprotein (AFP) is elevated in open spina bifida and anencephaly.",
+    "Neurophysiological studies (EMG/NCV) assess nerve function in myelomeningocele.",
+    "Renal ultrasound evaluates bladder dysfunction and associated renal anomalies."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Neural tube defects are midline CNS malformations from failed neural tube closure. In a low-resource setting, distinguish them from other causes of a spinal swelling or cranial abnormality at birth.",
+   "b": [
+    "Spinal dysraphism: lipomyelomeningocele, dermal sinus tract, and tight filum terminale all cause a midline lump without a visible open defect.",
+    "Cystic hygroma or lymphangioma: lateral neck or upper back swelling that transilluminates, unlike a meningocele which does not transilluminate.",
+    "Encephalocele: brain and meninges herniate through a skull defect, usually occipital; differentiate from a large caput or scalp oedema.",
+    "Anencephaly can mimic a severely malformed anasarca fetus on ultrasound; confirm by absent cranial vault above the orbits on coronal view.",
+    "Sacrococcygeal teratoma: a heterogeneous mass with solid and cystic areas arising from the coccyx, distinct from the purely cystic meningocele.",
+    "Spina bifida occulta: no visible swelling; a tuft of hair, dimple, or haemangioma over the lumbosacral region is the only clue."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the extent of neural tissue involvement and associated anomalies. The Shapiro classification for myelomeningocele is commonly used.",
+   "p": "Severity of neural tube defects depends on the level of the lesion, extent of neural involvement, and presence of hydrocephalus. These factors guide prognosis and surgical planning.",
    "b": [
-    "Grade I – small meningocele, no neurological deficit",
-    "Grade II – myelomeningocele with mild deficit",
-    "Grade III – large myelomeningocele, significant deficit"
+    "Anencephaly is universally fatal; survival beyond the first day is extremely rare, making this a diagnosis for counselling and termination decisions.",
+    "Myelomeningocele level determines motor loss: thoracic lesions spare upper limbs but cause paraplegia; lumbar lesions affect bladder, bowel, and lower limbs.",
+    "Hydrocephalus develops in most myelomeningocele cases due to Chiari II malformation; head circumference crossing centiles signals need for ventricular shunting.",
+    "Leopold's manoeuvre may reveal a fetal presenting part that is difficult to apply because of the large spinal sac.",
+    "Spina bifida occulta is the mildest form; only a tethered cord with progressive neurological deficit warrants surgical release.",
+    "A lesion above L2 carries worse prognosis for ambulation; knee-extension function indicates at least L3 involvement and better walking potential."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "NTDs result from a multifactorial interaction of genetics and environment. The most common modifiable risk factor is folate deficiency.",
+   "h": "Management, step by step",
+   "p": "Management spans antenatal diagnosis, counselling, delivery planning, neonatal surgical protection, and long-term multidisciplinary care adapted to resource-limited settings.",
    "b": [
-    "Folate deficiency – preventable with 0.4 mg/day before conception and during first trimester",
-    "Valproic acid exposure – teratogenic, avoid in women of childbearing age",
-    "Maternal diabetes – poorly controlled increases risk",
-    "Infections – malaria, HIV, TB can contribute via inflammation"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Presentation varies with type. Spina bifida may be silent until infancy; anencephaly presents immediately with absent cranial vault. Key signs include visible sac, limb deformities, and neurological deficits.",
-   "b": [
-    "Visible sac or swelling over spine",
-    "Weakness or paralysis of lower limbs",
-    "Hydrocephalus – bulging fontanelle, vomiting"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations confirm diagnosis, assess associated anomalies and guide management. In low‑resource settings, focus on clinical exam, basic imaging and serum AFP.",
-   "t": [
-    {
-     "a": "Plain X‑ray",
-     "b": "A normal spine rules out large bony defects"
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Normal scan reduces likelihood of major NTD"
-    },
-    {
-     "a": "Serum AFP",
-     "b": "High AFP (>250 µg/L) strongly suggests open defect"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Early recognition of complications such as hydrocephalus, infection and tethered cord is vital. Red flags include rapid increase in head circumference, vomiting and new neurological deficits.",
-   "b": [
-    "Hydrocephalus – requires shunt",
-    "Infection – meningitis, wound infection"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Management is multidisciplinary: surgical repair, infection prophylaxis, and long‑term neuro‑rehabilitation. Folic acid supplementation is essential for prevention.",
-   "b": [
-    "Surgical closure within 24–48 hrs of birth for myelomeningocele"
+    "Prenatal ultrasound at 18-20 weeks detects open NTDs: anencephaly shows absent calvarium; spina bifida shows lemon and banana signs.",
+    "Elevated maternal serum alpha-fetoprotein and amniotic fluid AFP with acetylcholinesterase confirm open neural tube defects prenatally.",
+    "Counsel parents non-directively after diagnosis; discuss options including termination where legally permitted and expected functional outcomes.",
+    "At delivery, protect the open myelomeningocele sac with sterile saline-dressed plastic wrap to prevent rupture and infection.",
+    "Surgical closure within 24-48 hours of birth reduces infection risk; in low-resource settings delay may be unavoidable.",
+    "Long-term care includes shunt management for hydrocephalus, orthopaedic review, urological programmes for neurogenic bladder, and special school support."
    ],
    "t": [
     {
-     "a": "Prophylactic antibiotics",
-     "b": "Avoid broad‑spectrum agents to reduce resistance"
+     "a": "Maternal serum AFP",
+     "b": "Elevated in open NTDs; a low result makes open NTD unlikely but does not exclude closed lesions."
     },
     {
-     "a": "Folic acid 5 mg/day",
-     "b": "Reduces recurrence risk in future pregnancies"
+     "a": "Amniotic fluid acetylcholinesterase",
+     "b": "Positive result confirms open neural tube defect; negative result suggests closed lesion or wrong gestational age."
+    },
+    {
+     "a": "Ultrasound lemon sign",
+     "b": "Scalloping of frontal bones; suggests open spina bifida with Chiari II malformation and hydrocephalus."
+    },
+    {
+     "a": "Ultrasound banana sign",
+     "b": "Curved cerebellar hemispheres pushed downward; indicates Chiari II hindbrain herniation."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular neuro‑developmental assessment, bladder and bowel management, and early intervention services are key. Prevention hinges on periconceptional folic acid and avoidance of teratogens.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Folic acid is the cornerstone pharmacological intervention for neural tube defect prevention. Perioperative antibiotics and hydrocephalus-related drugs are used in management.",
    "b": [
-    "Annual neuro‑psychological testing"
+    "Folic acid: water-soluble B vitamin; acts as coenzyme in one-carbon transfer for DNA synthesis and neural tube closure; started pre-conception through 12 weeks; adverse effects rare at standard dose; monitor compliance and adherence.",
+    "Fumaric acid and folic acid combination is used in high-dose prevention protocols; high-dose folic acid does not mask vitamin B12 deficiency in mothers of affected infants.",
+    "Antibiotics such as cefazolin or ampicillin plus gentamicin are given perioperatively for surgical closure; monitor renal function with gentamicin use.",
+    "Acetazolamide reduces cerebrospinal fluid production by inhibiting carbonic anhydrase in choroid plexus; used temporarily in hydrocephalus; contraindicated in sulfonamide allergy; monitor electrolytes.",
+    "Furosemide inhibits Na-K-2Cl cotransporter in loop of Henle; adjunct to acetazolamide for CSF reduction; monitor potassium and dehydration in neonates.",
+    "Paracetamol is the preferred analgesic for postoperative pain; avoid NSAIDs that impair platelet function before surgical closure of the defect."
+   ],
+   "t": [
+    {
+     "a": "Folic acid mechanism",
+     "b": "One-carbon transfer cofactor essential for methylation reactions during neural tube closure days 21-28 post-conception."
+    },
+    {
+     "a": "Acetazolamide monitoring",
+     "b": "Serum bicarbonate, potassium, and renal function; metabolic acidosis is a key adverse effect in neonates."
+    },
+    {
+     "a": "Gentamicin monitoring",
+     "b": "Renal function and hearing; ototoxicity and nephrotoxicity are dose-limiting adverse effects in neonates."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Spina bifida occulta may be mistaken for simple back pain; meningitis can mimic early hydrocephalus signs.",
+   "h": "Complications and red flags",
+   "p": "Neural tube defects are birth defects of the brain and spine caused by failure of the neural tube to close in early pregnancy. They can cause severe disability or death depending on the type and location.",
    "b": [
-    "Spina bifida occulta – no visible sac, often asymptomatic"
+    "Anencephaly means most of the brain and skull are missing and the baby usually dies soon after birth.",
+    "Meningocele is a sac of meninges and fluid through the spine, usually without nerve damage.",
+    "Myelomeningocele contains meninges and spinal cord tissue and often causes leg weakness, bladder and bowel problems.",
+    "A skin dimple, hair tuft or lump over the spine may mark spina bifida occulta or a hidden defect.",
+    "Hydrocephalus can develop after myelomeningocele repair when cerebrospinal fluid builds up in the brain.",
+    "Chiari malformation may pull the brainstem downward and cause breathing or swallowing difficulty in newborns."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Serum AFP can be falsely normal in late‑presenting open NTDs or in occulta. Ultrasound may miss small defects if performed after 20 weeks."
+   "h": "Mother, baby and child",
+   "p": "Pregnancy does not usually harm the mother from the defect itself, but delivery planning is important. The baby may need surgery and lifelong support depending on severity.",
+   "b": [
+    "Pregnancy: antenatal ultrasound may detect an open spinal defect or absent cranial vault.",
+    "Breastfeeding: possible after recovery unless the baby is too unwell to suckle.",
+    "Newborn: cover any exposed sac with a moist sterile dressing and handle gently to prevent infection and trauma.",
+    "Children: monitor growth, mobility, bladder emptying and school progress as they get older.",
+    "Older people: long-term problems may include pressure sores, kidney damage and scoliosis.",
+    "Kidney and liver disease: bladder dysfunction from spinal defects can damage the kidneys over time.",
+    "HIV: antiretroviral treatment in pregnancy is important and does not change neural tube defect surgery planning."
+   ]
   },
   {
-   "h": "When to seek help",
-   "p": "Urgent referral if signs of increased intracranial pressure, wound infection, or new neurological deficits develop.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Folic acid before and in early pregnancy lowers the chance of neural tube defects. Children with spina bifida need lifelong follow-up to prevent complications.",
    "b": [
-    "Bulging fontanelle",
-    "Rapidly increasing head circumference",
-    "Severe vomiting",
-    "New weakness or paralysis"
+    "Primary prevention: folic acid before conception and through the first 12 weeks of pregnancy for all women planning pregnancy.",
+    "Secondary prevention: antenatal ultrasound screening to detect open neural tube defects and counsel parents.",
+    "Tertiary prevention: early surgery, bladder and bowel care, physiotherapy and shunt care to limit disability.",
+    "Vaccination: routine childhood vaccines protect against infections but do not prevent neural tube defects.",
+    "Public health: folic acid fortification of staple foods and community education reduce neural tube defect rates.",
+    "Prognosis: anencephaly is fatal; myelomeningocele prognosis depends on lesion level, hydrocephalus and access to care."
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Rupture of membranes in a woman with known open neural tube defect — urgent referral for assessment",
+  "Sudden neurological deterioration below the level of a myelomeningocele lesion — suggests tethered cord or hydrocephalus",
+  "New-onset headache, vomiting, or bulging fontanelle in an infant with spina bifida — signs of raised intracranial pressure",
+  "Fever, lethargy, or leaking clear fluid from a myelomeningocele sac — risk of meningitis, emergency",
+  "Progressive limb weakness or increasing bladder distension in a child with spina bifida — urgent surgical review needed"
+ ],
  "faq": [
   {
-   "q": "Why is folic acid so important for NTD prevention?",
-   "a": "Folate is essential for DNA synthesis and cell division; deficiency disrupts neural tube closure."
+   "q": "Can spina bifida occulta cause neurological problems?",
+   "a": "Most cases are asymptomatic and discovered incidentally on X-ray. However, a deep sacral dimple, tuft of hair, or skin tag may occasionally be associated with tethered cord, so neurological examination of the lower limbs is essential."
   },
   {
-   "q": "Can an infant with anencephaly survive?",
-   "a": "No; anencephaly is incompatible with life beyond a few hours to days."
+   "q": "Why is folic acid recommended before conception rather than at the first antenatal visit?",
+   "a": "The neural tube closes by day 28 after conception, often before a woman knows she is pregnant. Adequate folate stores must therefore be established before conception for effective prevention."
   },
   {
-   "q": "What is the most common teratogenic drug causing NTDs?",
-   "a": "Valproic acid is the most widely recognized teratogen linked to NTDs."
+   "q": "What is the difference between meningocele and myelomeningocele?",
+   "a": "In meningocele, only meninges protrude through the vertebral defect and the neural tissue remains in the canal. In myelomeningocele, both meninges and neural tissue herniate, causing significant neurological deficits in the lower limbs, bladder, and bowel."
   }
  ],
  "exam": [
-  "A 28‑day‑old infant presents with a visible sac over the lumbar spine. What is the next best step? — Immediate surgical referral for myelomeningocele repair and prophylactic antibiotics.",
-  "A mother on valproic acid reports a pregnancy. What advice should you give? — Discontinue valproic acid, start high‑dose folic acid 5 mg/day, and refer for early anomaly scan.",
-  "A child with spina bifida has a sudden increase in head circumference. What is the likely complication? — Hydrocephalus; urgent neuro‑imaging and neurosurgical evaluation.",
-  "A 2‑year‑old with spina bifida develops urinary urgency. What is the most likely cause? — Neurogenic bladder; refer to urology for clean intermittent catheterisation.",
-  "A newborn with a small sac over the spine has normal neuro exam. What is the likely diagnosis? — Spina bifida occulta; no immediate surgery needed.",
-  "A mother with poorly controlled diabetes has a baby with a neural tube defect. What is the main preventive measure? — Tight glycaemic control before conception and during pregnancy."
+  "A 24-year-old woman with epilepsy on valproic acid requests planning for pregnancy — what do you advise? — Switch to a safer anticonvulsant such as lamotrigine before conception; start high-dose folic acid at least one month (ideally three) before conception; continue until 12 weeks gestation; counsel on residual risk despite folate.",
+  "How does anencephaly differ clinically from spina bifida? — Anencephaly involves absence of the cranial vault and cerebral hemispheres, incompatible with survival; spina bifida involves a vertebral arch defect with or without sac protrusion and is compatible with life with multidisciplinary care.",
+  "A newborn has a fluid-filled sac over the lumbosacral region with visible neural tissue — what is the diagnosis and immediate management? — Myelomeningocele; cover the sac with sterile saline-soaked gauze and plastic wrap to prevent desiccation; position prone or lateral; arrange urgent neurosurgical closure; start prophylactic antibiotics if indicated.",
+  "Why is valproic acid teratogenic for the neural tube? — It is a folate antagonist and histone deacetylase inhibitor that disrupts neural tube closure; it carries a higher risk of neural tube defects than other antiepileptics, so it should be avoided in women of childbearing potential.",
+  "What antenatal findings suggest an open neural tube defect? — Elevated maternal serum alpha-fetoprotein; elevated amniotic fluid alpha-fetoprotein and acetylcholinesterase; ultrasound showing skull defects (anencephaly) or spinal defect with splayed vertebrae or lemon/banana signs.",
+  "A baby with myelomeningocele develops progressive ventriculomegaly — what do you suspect and what is the next step? — Hydrocephalus, present in most myelomeningocele cases due to Chiari II malformation; arrange cranial ultrasound or MRI and refer for ventriculoperitoneal shunt placement.",
+  "What skin markers over the lumbosacral region suggest an underlying occult spinal dysraphism? — Deep sacral dimple beyond the gluteal fold, atypical or hairy patch, lipoma, haemangioma, or skin tag; these warrant ultrasound or MRI to exclude tethered cord.",
+  "How does spina bifida occulta differ from meningocele on examination? — Spina bifida occulta has intact skin with no visible sac, sometimes only a hair patch or dimple; meningocele shows a soft cystic swelling filled with meninges and cerebrospinal fluid but no neural tissue.",
+  "What are the components of the multifactorial aetiology of neural tube defects? — Genetic susceptibility combined with environmental factors including folate deficiency, maternal diabetes, obesity, hyperthermia, and certain medications such as valproic acid.",
+  "A woman with poorly controlled pre-gestational diabetes presents wanting pregnancy — what counselling about neural tube defects do you give? — Diabetes increases neural tube defect risk; optimise glycaemic control before conception; prescribe high-dose folic acid; offer detailed ultrasound screening and serum alpha-fetoprotein at 15 to 20 weeks.",
+  "What is the role of ultrasound in detecting neural tube defects and at what gestation? — Detailed fetal anomaly ultrasound at 18 to 20 weeks can detect anencephaly (absent cranium) and most spinal defects; direct visualization of the sac or splayed posterior ossification centres is diagnostic.",
+  "Why must the sac of a myelomeningocele be kept moist before surgery? — Exposure causes the neural tissue to dry, inflame, and become irreversibly damaged; sterile saline-dressed gauze and occlusive plastic wrap maintain moisture until surgical closure."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman with poorly controlled epilepsy on anticonvulsant therapy asks about preventing neural tube defects in a future pregnancy. Which drug is the most likely teratogenic cause of her current medication's risk?",
+   "o": [
+    "Carbamazepine",
+    "Sodium valproate",
+    "Phenytoin",
+    "Lamotrigine",
+    "Levetiracetam"
+   ],
+   "a": 1,
+   "e": "Sodium valproate is a well-established teratogen causing neural tube defects by interfering with folate metabolism. Carbamazepine also carries some risk but valproate has the strongest association. Phenytoin, lamotrigine, and levetiracetam have lower neural tube defect risk compared to valproate."
+  },
+  {
+   "q": "A primigravida at 18 weeks gestation is found to have an elevated alpha-fetoprotein on triple screening. Which of the following is the most appropriate next investigation to confirm the diagnosis?",
+   "o": [
+    "Amniocentesis for amniotic fluid AFP and acetylcholinesterase",
+    "Percutaneous umbilical blood sampling",
+    "Maternal serum AFP level repeated in one week",
+    "Non-stress test",
+    "Indirect Coombs test"
+   ],
+   "a": 0,
+   "e": "Amniocentesis with amniotic fluid AFP and acetylcholinesterase confirms open neural tube defects. Elevated amniotic fluid AFP with positive acetylcholinesterase distinguishes neural tube defects from abdominal wall defects. Maternal serum levels are a screening test, not confirmatory. Percutaneous umbilical blood sampling is for fetal blood disorders."
+  },
+  {
+   "q": "A newborn is noted to have a small tuft of hair and a dimple over the lumbosacral region. The infant has no neurological deficits. Which of the following best describes this finding?",
+   "o": [
+    "Myelomeningocele",
+    "Meningocele",
+    "Spina bifida occulta",
+    "Encephalocele",
+    "Anencephaly"
+   ],
+   "a": 2,
+   "e": "Spina bifida occulta is a vertebral arch defect with intact overlying skin, often marked by a tuft of hair, dimple, or haemangioma over the lumbosacral area. It is usually asymptomatic. Myelomeningocele and meningocele involve visible protrusions through the defect. Encephalocele and anencephaly are cranial defects."
+  },
+  {
+   "q": "A fetus is diagnosed with an open spinal defect at 24 weeks where both meninges and neural tissue protrude through a vertebral defect. Which combination of deficits is most expected?",
+   "o": [
+    "Lower limb paralysis, bladder and bowel dysfunction, and hydrocephalus",
+    "Isolated cranial nerve palsy",
+    "Severe intellectual disability without motor deficits",
+    "Bilateral club feet only",
+    "Respiratory distress at birth with normal limbs"
+   ],
+   "a": 0,
+   "e": "Myelomeningocele involves protrusion of meninges and neural tissue, causing lower limb paralysis depending on the level, neurogenic bladder and bowel, and frequently associated hydrocephalus (Chiari II malformation). Isolated cranial nerve palsy does not fit. Intellectual disability without motor deficits is not the primary pattern."
+  },
+  {
+   "q": "A pregnant woman at 16 weeks gestation is found to have maternal serum AFP levels of 3.5 multiples of the median. An ultrasound shows no abdominal wall defect. Which of the following is the most likely explanation?",
+   "o": [
+    "Open neural tube defect",
+    "Down syndrome",
+    "Omphalocele",
+    "Gastroschisis",
+    "Molar pregnancy"
+   ],
+   "a": 0,
+   "e": "Elevated maternal serum AFP with no abdominal wall defect on ultrasound suggests an open neural tube defect, as AFP leaks from exposed neural tissue. Down syndrome is associated with low, not high, AFP. Omphalocele and gastroschisis would show abdominal wall defects on ultrasound. Molar pregnancy causes elevated hCG, not primarily AFP."
+  },
+  {
+   "q": "A woman with epilepsy on valproic acid plans pregnancy. Which intervention most reduces neural tube defect risk?",
+   "o": [
+    "Stop valproic acid immediately",
+    "Switch to lamotrigine before conception",
+    "Give high-dose folic acid before conception",
+    "Start folic acid at first antenatal visit",
+    "Continue valproic acid unchanged"
+   ],
+   "a": 2,
+   "e": "High-dose folic acid started before conception reduces neural tube defect risk in women on anticonvulsants. Stopping antiepileptics abruptly risks seizures. Lamotrigine is not the named alternative here. Folic acid after conception is too late. Continuing unchanged does not reduce risk."
+  },
+  {
+   "q": "A newborn has a sacral swelling containing meninges and spinal cord with leg weakness. What is the diagnosis?",
+   "o": [
+    "Anencephaly",
+    "Spina bifida occulta",
+    "Meningocele",
+    "Myelomeningocele",
+    "Encephalocele"
+   ],
+   "a": 3,
+   "e": "Protrusion of meninges and neural tissue with neurological deficits defines myelomeningocele. Anencephaly lacks cranial vault. Occulta has intact skin and usually no deficit. Meningocele contains meninges only. Encephalocele is cranial."
+  },
+  {
+   "q": "Which periconceptional vitamin prevents neural tube defects?",
+   "o": [
+    "Vitamin B12",
+    "Vitamin D",
+    "Folic acid",
+    "Iron",
+    "Calcium"
+   ],
+   "a": 2,
+   "e": "Folic acid before conception and in early pregnancy prevents neural tube defects. B12, D, iron and calcium are not established primary preventives for neural tube closure defects."
+  },
+  {
+   "q": "A baby with anencephaly is born alive. What is the expected survival?",
+   "o": [
+    "Normal life expectancy",
+    "Days to weeks",
+    "Years",
+    "Only if surgery is done",
+    "Only with shunt placement"
+   ],
+   "a": 1,
+   "e": "Anencephaly is incompatible with long survival; most infants die within days to weeks. Surgery or shunting does not change the fatal outcome."
+  },
+  {
+   "q": "Which woman needs a higher preconception folic acid dose?",
+   "o": [
+    "First pregnancy, no illness",
+    "Previous neural tube defect pregnancy",
+    "Mild anemia",
+    "Vegetarian diet",
+    "Age over 35 alone"
+   ],
+   "a": 1,
+   "e": "A previous neural tube defect pregnancy is a standard indication for higher-dose folic acid. First pregnancy, mild anemia, vegetarian diet, or age over 35 alone are not listed indications."
+  },
+  {
+   "q": "A pregnant woman takes valproic acid. What fetal risk is most important?",
+   "o": [
+    "Neural tube defects",
+    "Limb reduction",
+    "Congenital heart block",
+    "Neonatal jaundice",
+    "Maternal hypertension"
+   ],
+   "a": 0,
+   "e": "Valproic acid is teratogenic and is associated with neural tube defects. Limb reduction, heart block, neonatal jaundice and maternal hypertension are not the key fetal risk named here."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A newborn has a midline lumbosacral swelling containing meninges and neural tissue. Name the defect and list three likely deficits.",
+   "marks": 5,
+   "answer": "Myelomeningocele. Likely deficits: lower limb weakness or paralysis, urinary incontinence or retention, faecal incontinence or constipation."
+  },
+  {
+   "q": "Name two modifiable maternal risk factors for neural tube defects.",
+   "marks": 5,
+   "answer": "Valproic acid use around conception; folate deficiency or no folic acid supplementation before conception."
+  },
+  {
+   "q": "How does folic acid prevent neural tube defects and when should it be taken?",
+   "marks": 5,
+   "answer": "Folic acid supports neural tube closure during early embryogenesis. Start at least one month, ideally three months, before conception and continue to 12 weeks of gestation."
+  },
+  {
+   "q": "A baby with anencephaly is born alive. What is the expected survival and immediate care focus?",
+   "marks": 5,
+   "answer": "Most die within days. Care focuses on warmth, comfort, feeding support and family counselling; aggressive resuscitation is not indicated."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss neural tube defects in a low-resource obstetric setting.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Neural tube defects result from failure of neural tube closure during early embryogenesis. Causes are multifactorial, involving genes and environment. Maternal folate deficiency is a key preventable factor. Valproic acid is teratogenic and increases risk. Other risks include previous affected pregnancy, epilepsy on anticonvulsants, diabetes and obesity. **Mechanism (4 marks)** The neural plate fails to fold and fuse completely, leaving a midline defect involving neural tissue, meninges, bone or soft tissue. Closure occurs in the first weeks of gestation, often before a woman knows she is pregnant, which is why preconception folic acid is essential. **Features (4 marks)** Anencephaly shows major absence of the cranial vault and cerebral hemispheres and is incompatible with long survival. Spina bifida occulta is a vertebral arch defect with intact skin, sometimes marked by a dimple or hair tuft. Meningocele shows a sac of meninges through a vertebral defect. Myelomeningocele shows meninges and neural tissue protruding, often with lower limb weakness, bladder and bowel dysfunction. **Investigations (4 marks)** Antenatal ultrasound may detect the defect. Maternal serum alpha-fetoprotein can be raised where available. After birth, examine the spine and nervous system. Assess limb movement, bladder emptying and bowel control. Check for associated anomalies. **Management (4 marks)** Give perineal care and cover the defect with a sterile moist dressing. Handle gently to avoid trauma. Prevent infection. Refer for surgical closure when available. Manage bladder and bowel with clean techniques. Provide nutrition and developmental support. Counsel parents on prognosis and recurrence risk. **Complications (4 marks)** Infection including meningitis is common if the sac ruptures or is not protected. Hydrocephalus may develop after myelomeningocele. Permanent paralysis, urinary retention, incontinence and constipation can occur. Anencephaly usually leads to neonatal death. Recurrence risk is increased in future pregnancies."
+  }
+ ],
+ "related": [
+  "Folic acid supplementation in pregnancy",
+  "Spina bifida",
+  "Anencephaly",
+  "Maternal serum alpha-fetoprotein screening",
+  "Antiepileptic drugs in pregnancy",
+  "Neural tube defect prevention",
+  "Hydrocephalus in children",
+  "Chiari II malformation"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-29",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

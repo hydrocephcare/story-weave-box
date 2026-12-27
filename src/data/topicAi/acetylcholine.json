@@ -1,502 +1,434 @@
 {
  "medical": true,
- "title": "Acetylcholine Physiology and Clinical Relevance",
+ "clinicalScope": "Acetylcholine physiology in adult patients in East African and other low-resource hospitals.",
+ "title": "Acetylcholine Physiology",
  "subject": "Physiology",
- "summary": "Acetylcholine is a crucial neurotransmitter involved in neuromuscular transmission, autonomic function, and cognition. It acts on both nicotinic (ion channel) and muscarinic (G-protein coupled) receptors. Imbalances or disruptions in acetylcholine signaling can lead to significant clinical conditions.",
+ "summary": "Acetylcholine is a chemical messenger that carries signals between nerves and muscles and within the autonomic nervous system. It binds to nicotinic ion channels or muscarinic G-protein-coupled receptors to trigger muscle contraction, gland secretion, heart slowing, and attention.",
  "aka": [],
+ "glance": [
+  {
+   "a": "Synthesis",
+   "b": "Choline plus acetyl-CoA by choline acetyltransferase."
+  },
+  {
+   "a": "Receptors",
+   "b": "Nicotinic ion channels and muscarinic G-protein-coupled receptors."
+  },
+  {
+   "a": "Breakdown",
+   "b": "Acetylcholinesterase splits acetylcholine into choline and acetate."
+  },
+  {
+   "a": "Roles",
+   "b": "Neuromuscular transmission, autonomic control, attention and memory."
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Acetylcholine (ACh) is a primary neurotransmitter in the peripheral and central nervous systems. It is synthesized from choline and acetyl-CoA by the enzyme choline acetyltransferase and broken down by acetylcholinesterase. Its diverse roles make it vital for many bodily functions.",
+   "h": "Overview and homeostasis",
+   "p": "Acetylcholine is made in cholinergic neurons and released at synapses to signal target cells. Its actions are brief because acetylcholinesterase rapidly destroys it.",
    "b": [
-    "Primary neurotransmitter of the parasympathetic nervous system (both preganglionic and postganglionic synapses).",
-    "Neurotransmitter at sympathetic preganglionic synapses.",
-    "Essential for neuromuscular transmission at the skeletal muscle motor end plate.",
-    "Plays a significant role in memory, attention, and other cognitive functions in the central nervous system."
+    "Choline enters the neuron through a high-affinity transporter, the rate-limiting step for acetylcholine synthesis.",
+    "Choline acetyltransferase combines choline with acetyl-CoA inside the presynaptic terminal.",
+    "Acetylcholine is packaged into synaptic vesicles by the vesicular acetylcholine transporter.",
+    "Nerve depolarization opens voltage-gated calcium channels, triggering vesicle fusion and acetylcholine release.",
+    "Acetylcholine diffuses across the synaptic cleft to bind nicotinic or muscarinic receptors on the target cell.",
+    "Acetylcholinesterase in the cleft hydrolyzes acetylcholine, ending the signal and recycling choline."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Acetylcholine exerts its effects by binding to two main types of receptors: nicotinic and muscarinic. The type of receptor determines the cellular response, which can be excitatory or inhibitory depending on the specific receptor subtype and tissue.",
+   "h": "Normal physiology step by step",
+   "p": "A cholinergic signal begins with synthesis and ends with rapid enzymatic breakdown. Each step determines signal strength and duration.",
    "b": [
-    "Nicotinic receptors: Ligand-gated ion channels found at the neuromuscular junction, autonomic ganglia, and in the central nervous system. Binding of ACh causes rapid depolarization.",
-    "Muscarinic receptors: G-protein coupled receptors found in the central nervous system and on effector organs of the parasympathetic nervous system (e.g., heart, smooth muscle, glands). Their effects are slower and can be excitatory or inhibitory.",
-    "At the neuromuscular junction, ACh released from motor nerve terminals binds to nicotinic receptors on muscle fibers, initiating muscle contraction.",
-    "In the autonomic nervous system, ACh mediates communication between preganglionic and postganglionic neurons, and between postganglionic parasympathetic neurons and their target organs."
+    "Presynaptic mitochondria produce acetyl-CoA from glucose-derived pyruvate.",
+    "Choline acetyltransferase activity sets the maximum rate of acetylcholine production.",
+    "Action potentials open calcium channels at the active zone of the nerve terminal.",
+    "Synaptic vesicles fuse with the presynaptic membrane and release acetylcholine by exocytosis.",
+    "Acetylcholine binds postsynaptic receptors and opens ion channels or activates second messengers.",
+    "Acetylcholinesterase terminates signaling within milliseconds, preventing continuous stimulation."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The precise regulation of acetylcholine synthesis, release, and degradation is critical for normal physiological function. Acetylcholinesterase (AChE) rapidly breaks down ACh in the synaptic cleft, ensuring transient signaling and allowing for precise control of neuronal and muscular activity.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Nicotinic receptors are ligand-gated ion channels; muscarinic receptors are G-protein-coupled receptors. Their different structures produce fast or slow cellular responses.",
    "b": [
-    "Synthesis: Choline acetyltransferase combines choline and acetyl-CoA.",
-    "Release: Calcium-dependent exocytosis from presynaptic terminals.",
-    "Degradation: Acetylcholinesterase hydrolyzes ACh into choline and acetate, terminating its action.",
-    "Reuptake: Choline is transported back into the presynaptic neuron for recycling."
+    "Nicotinic receptors at the neuromuscular junction allow sodium influx and potassium efflux, causing muscle depolarization.",
+    "Nicotinic receptors in autonomic ganglia transmit signals from preganglionic to postganglionic neurons.",
+    "Muscarinic M2 receptors in the heart slow atrial firing through Gi protein and reduced cyclic AMP.",
+    "Muscarinic M3 receptors in glands and smooth muscle increase intracellular calcium via Gq and phospholipase C.",
+    "Neuronal nicotinic receptors in the brain modulate attention, arousal and memory circuits.",
+    "Receptor desensitization limits prolonged responses even when acetylcholine remains present."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Dysregulation of acetylcholine signaling is implicated in several neurological and neuromuscular disorders. Both excess and deficiency of ACh can lead to significant clinical manifestations, affecting motor control, autonomic function, and cognition.",
+   "h": "Regulation and feedback",
+   "p": "Acetylcholine signaling is controlled by precursor availability, receptor density and breakdown rate. Feedback keeps autonomic tone and cognition within normal limits.",
    "b": [
-    "Myasthenia Gravis: Auto-antibodies target and destroy nicotinic acetylcholine receptors at the neuromuscular junction, leading to fluctuating muscle weakness that worsens with activity and improves with rest.",
-    "Alzheimer's Disease: Characterized by significant loss of cholinergic neurons in the brain, contributing to cognitive decline, memory loss, and attention deficits. Amyloid-β deposition and tau tangles are also key features.",
-    "Delirium: Often associated with an imbalance of neurotransmitters, including acetylcholine deficiency and relative dopaminergic excess, leading to acute confusion and altered consciousness.",
-    "Parkinson's Disease: While primarily a dopamine deficiency, there is a relative excess of acetylcholine due to the dopamine loss, contributing to rigidity and tremor.",
-    "Organophosphate Poisoning: Irreversible inhibition of acetylcholinesterase leads to excessive accumulation of ACh, causing overstimulation of both muscarinic and nicotinic receptors (cholinergic crisis)."
+    "High-affinity choline uptake increases when neuronal firing rises, supporting sustained synthesis.",
+    "Acetylcholinesterase activity determines how long acetylcholine remains in the synaptic cleft.",
+    "Parasympathetic activation increases acetylcholine release at heart, smooth muscle and exocrine glands.",
+    "Sympathetic preganglionic neurons release acetylcholine onto nicotinic receptors in ganglia.",
+    "Presynaptic muscarinic autoreceptors reduce further acetylcholine release when activated.",
+    "Chronic receptor blockade causes up-regulation, while excess agonist exposure causes down-regulation."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Understanding acetylcholine's role is crucial for diagnosing and managing various conditions. Pharmacological interventions often target acetylcholine synthesis, release, degradation, or its receptors to restore balance.",
+   "h": "Integration across organ systems",
+   "p": "Acetylcholine links the nervous system to muscles, glands, heart, lungs and brain. It supports movement, autonomic control, attention and memory.",
    "b": [
-    "Bronchial smooth muscle: Innervated by parasympathetic nerves releasing ACh, causing bronchoconstriction. This pathway is targeted by bronchodilators in conditions like asthma.",
-    "Pupillary constriction: Mediated by muscarinic receptors in the iris sphincter muscle, a target for drugs like pilocarpine.",
-    "Heart rate: Parasympathetic stimulation via ACh slows heart rate by acting on muscarinic receptors in the SA and AV nodes.",
-    "Gastrointestinal motility: ACh increases gut motility and secretions via muscarinic receptors.",
-    "Anticholinergic drugs: Block ACh receptors, used to treat conditions like overactive bladder, motion sickness, and Parkinson's disease (to reduce tremor and rigidity)."
+    "Somatic motor neurons release acetylcholine at the neuromuscular junction to trigger skeletal muscle contraction.",
+    "Nicotinic receptors are ligand-gated ion channels at autonomic ganglia and skeletal muscle end-plates.",
+    "Muscarinic receptors are G-protein coupled and mediate parasympathetic effects on heart, smooth muscle and glands.",
+    "In the brain, acetylcholine supports attention, learning, arousal and short-term memory.",
+    "Parasympathetic acetylcholine slows heart rate, constricts bronchi and increases gastrointestinal secretion.",
+    "Sympathetic ganglia use acetylcholine preganglionically, while most postganglionic sympathetic fibres use noradrenaline."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Synthesis, release, receptor availability and breakdown determine acetylcholine activity at synapses. Age, disease, toxins and drugs alter this balance.",
+   "b": [
+    "Choline acetyltransferase makes acetylcholine from choline and acetyl-coenzyme A in the presynaptic terminal.",
+    "Acetylcholinesterase rapidly breaks down acetylcholine in the synaptic cleft to stop signalling.",
+    "Ageing reduces cholinergic neuron number and receptor density, contributing to cognitive slowing.",
+    "Autoantibodies against muscle nicotinic receptors reduce neuromuscular transmission in myasthenia gravis.",
+    "Organophosphate and nerve-agent poisoning inhibit acetylcholinesterase, causing acetylcholine excess.",
+    "Anticholinergic drugs block muscarinic receptors and can cause dry mouth, blurred vision and confusion."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Too little acetylcholine at receptors causes weakness and cognitive impairment; too much causes cholinergic overstimulation. Receptor loss or enzyme failure disrupts normal signalling.",
+   "b": [
+    "Myasthenia gravis involves autoantibody loss of postsynaptic nicotinic receptors, causing fatigable weakness that improves with rest.",
+    "Lambert-Eaton syndrome reduces presynaptic acetylcholine release, producing proximal weakness that may improve after brief activity.",
+    "Alzheimer dementia features loss of basal forebrain cholinergic neurons and reduced cortical acetylcholine.",
+    "Delirium may reflect acetylcholine deficiency with relative dopaminergic excess, causing acute confusion and inattention.",
+    "Acetylcholinesterase inhibition causes acetylcholine accumulation, leading to bronchorrhoea, bradycardia, miosis, fasciculations and weakness.",
+    "Botulinum toxin prevents acetylcholine release at the neuromuscular junction, causing descending flaccid paralysis."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Signs depend on whether acetylcholine action is reduced or excessive and which organ system is affected. Fatigue, pupil size, secretions and power help localise the problem.",
+   "b": [
+    "Myasthenia gravis causes ptosis, diplopia, dysphagia and limb weakness that worsens with use and improves after rest.",
+    "Repetitive nerve stimulation shows a decremental response in myasthenia gravis; single-fibre electromyography shows increased jitter.",
+    "Tensilon or edrophonium challenge transiently improves strength in myasthenia gravis by briefly raising acetylcholine.",
+    "Cholinergic excess causes miosis, salivation, lacrimation, sweating, bradycardia, bronchospasm, vomiting and diarrhoea.",
+    "Anticholinergic toxicity causes dilated pupils, dry mouth, urinary retention, tachycardia, agitation and delirium.",
+    "Alzheimer dementia presents with progressive short-term memory loss, apraxia and loss of executive function."
    ],
    "t": [
     {
-     "a": "Tensilon (Edrophonium) test",
-     "b": "Distinguishes myasthenia gravis from cholinergic crisis. Improvement in muscle strength after administration suggests myasthenia gravis; worsening suggests cholinergic crisis."
+     "a": "Acetylcholinesterase inhibitor challenge",
+     "b": "Transient improvement in fatigable weakness supports postsynaptic neuromuscular junction disease such as myasthenia gravis."
     },
     {
-     "a": "Anti-acetylcholine receptor antibody test",
-     "b": "Confirms diagnosis of myasthenia gravis. Presence of these auto-antibodies is highly specific for the condition. If unavailable, clinical suspicion and response to anticholinesterase inhibitors guide management."
+     "a": "Repetitive nerve stimulation",
+     "b": "A decremental compound muscle action potential response indicates impaired neuromuscular transmission."
     },
     {
-     "a": "Cerebrospinal fluid (CSF) analysis for biomarkers",
-     "b": "Evaluates for amyloid-β and tau protein levels in suspected Alzheimer's disease. Reduced amyloid-β and increased tau support the diagnosis. Often unavailable in low-resource settings, so clinical assessment and cognitive tests are paramount."
+     "a": "Anti-acetylcholine receptor antibody",
+     "b": "Positive titre supports autoimmune myasthenia gravis; negative does not exclude disease."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "When considering acetylcholine, think about its diverse roles across different systems and how disruptions manifest clinically. Focus on the receptor types and the consequences of their activation or blockade."
+   "h": "Investigations and interpretation",
+   "p": "Acetylcholine acts at nicotinic ion-channel receptors and muscarinic G-protein-coupled receptors to control neuromuscular transmission, autonomic function, memory and attention. Testing targets receptor function or downstream effects rather than measuring acetylcholine directly.",
+   "b": [
+    "Serum anti-acetylcholine receptor antibody: positive supports autoimmune neuromuscular junction disease; negative does not exclude it.",
+    "Repetitive nerve stimulation: low-frequency decrement indicates impaired neuromuscular transmission.",
+    "Single-fibre electromyography: increased jitter is sensitive for neuromuscular junction dysfunction.",
+    "Tensilon or edrophonium challenge: transient improvement in strength supports acetylcholine-receptor antibody disease.",
+    "Pupillary light response: muscarinic blockade causes fixed dilated pupils; cholinergic excess causes miosis.",
+    "Salivation and sweating: excess acetylcholine causes increased secretions; deficiency causes dry mouth and reduced sweating."
+   ],
+   "t": [
+    {
+     "a": "Anti-acetylcholine receptor antibody",
+     "b": "Answers whether autoimmune receptor loss is present; positive supports disease, negative does not exclude it."
+    },
+    {
+     "a": "Repetitive nerve stimulation",
+     "b": "Answers neuromuscular transmission integrity; low-frequency decrement means impaired transmission."
+    },
+    {
+     "a": "Single-fibre electromyography",
+     "b": "Answers junctional stability; increased jitter indicates neuromuscular junction dysfunction."
+    },
+    {
+     "a": "Short-acting cholinesterase inhibitor challenge",
+     "b": "Answers whether weakness is due to receptor loss; transient improvement supports the diagnosis."
+    },
+    {
+     "a": "Pupil examination",
+     "b": "Answers autonomic cholinergic tone; fixed dilated pupil suggests blockade, miosis suggests excess."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Acetylcholine links nerve signals to muscle contraction and regulates heart rate, gut motility, bronchial tone, secretions, attention and memory. Its balance with dopamine affects movement and alertness.",
+   "b": [
+    "Myasthenia gravis: autoantibodies reduce acetylcholine receptors, causing fatigable weakness that worsens with use.",
+    "Alzheimer dementia: loss of cholinergic neurons contributes to memory impairment and attention deficit.",
+    "Parkinson disease: dopamine loss creates relative acetylcholine excess, causing rigidity and tremor.",
+    "Delirium: acetylcholine deficiency with dopaminergic excess contributes to acute confusion and altered attention.",
+    "Bronchoconstriction: parasympathetic acetylcholine narrows airways and triggers cough reflex.",
+    "Urinary retention: anticholinergic drugs reduce bladder contraction and may precipitate retention."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Acetylcholine is not measured routinely in blood because levels do not reflect synaptic or receptor activity. Nicotinic and muscarinic receptors have different structures and clinical effects.",
+   "b": [
+    "Normal blood acetylcholine does not exclude disease; diagnosis relies on clinical and electrophysiological findings.",
+    "Nicotinic receptors are ion channels at muscle and autonomic ganglia; muscarinic receptors are G-protein coupled.",
+    "Not all memory loss is cholinergic; Alzheimer pathology also involves amyloid and tau.",
+    "Weakness improving with rest suggests neuromuscular junction disorder, not primary muscle disease.",
+    "Anticholinergic toxicity causes dry mouth, urinary retention, constipation and confusion, not increased secretions.",
+    "Cholinergic excess causes miosis, sweating, salivation, bronchoconstriction and bradycardia."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about fatigable weakness, fluctuating symptoms, memory changes, autonomic symptoms and drug exposure. Examine pupils, power, bulk, tone, reflexes and cranial nerves.",
+   "b": [
+    "Ask whether weakness worsens through the day and improves after rest to suggest myasthenia gravis.",
+    "Test ocular movements, ptosis, facial weakness, neck flexion and proximal limb power.",
+    "Check pupillary size and light response to assess muscarinic autonomic function.",
+    "Ask about dry mouth, urinary retention, constipation and confusion from anticholinergic burden.",
+    "Distinguish upper motor neuron signs from neuromuscular junction fatigue by distribution and fatigability.",
+    "Review all medicines, including over-the-counter antihistamines, for anticholinergic effects."
+   ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden onset of severe muscle weakness, especially affecting breathing or swallowing",
-  "Acute confusion or altered mental status",
-  "Excessive salivation, lacrimation, urination, defecation, or muscle twitching"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the difference between nicotinic and muscarinic receptors?",
-   "a": "Nicotinic receptors are ligand-gated ion channels that cause rapid depolarization, found at the neuromuscular junction and autonomic ganglia. Muscarinic receptors are G-protein coupled receptors with slower, more varied effects, found on parasympathetic target organs and in the brain."
+   "q": "What is acetylcholine?",
+   "a": "A neurotransmitter that acts at neuromuscular junctions, autonomic ganglia and organs, and in the brain."
   },
   {
-   "q": "Why is acetylcholine important for memory?",
-   "a": "Acetylcholine plays a crucial role in learning, memory, and attention in the brain. Loss of cholinergic neurons is a hallmark of Alzheimer's disease, contributing to cognitive decline."
+   "q": "What are its two receptor types?",
+   "a": "Nicotinic receptors are ion channels; muscarinic receptors are G-protein coupled."
   },
   {
-   "q": "Can diet affect acetylcholine levels?",
-   "a": "Choline, a precursor to acetylcholine, is an essential nutrient found in foods like eggs, meat, and legumes. Adequate dietary choline is necessary for acetylcholine synthesis, though severe deficiencies are rare."
+   "q": "Where does acetylcholine act in the body?",
+   "a": "Skeletal muscle, heart, smooth muscle, glands, autonomic ganglia and the central nervous system."
   }
  ],
- "exam": [],
+ "exam": [
+  "Describe acetylcholine synthesis and breakdown — choline and acetyl-CoA combine via choline acetyltransferase; acetylcholinesterase breaks it down into choline and acetate.",
+  "Compare nicotinic and muscarinic receptors — nicotinic are ligand-gated ion channels at ganglia and neuromuscular junctions; muscarinic are G-protein coupled at effector organs and in the brain.",
+  "Explain autonomic effects — parasympathetic muscarinic activation slows the heart, constricts bronchi and pupils, and increases gut and bladder activity; sympathetic ganglia use nicotinic transmission.",
+  "Describe neuromuscular transmission — motor nerve releases acetylcholine into the synaptic cleft; it binds nicotinic receptors on the motor end plate to trigger muscle contraction.",
+  "Why does anticholinesterase toxicity cause muscarinic signs — excess acetylcholine overstimulates muscarinic receptors causing bradycardia, bronchorrhoea, miosis, salivation, sweating and diarrhoea.",
+  "Why does anticholinesterase toxicity cause nicotinic signs — excess acetylcholine at neuromuscular junctions causes fasciculations followed by weakness and paralysis.",
+  "Distinguish central from peripheral acetylcholine roles — central acetylcholine supports attention and memory; peripheral acetylcholine controls muscle and autonomic organ function.",
+  "What happens in myasthenia gravis — antibodies attack nicotinic acetylcholine receptors at the neuromuscular junction, causing fatigable weakness that worsens with use.",
+  "What happens in Alzheimer’s dementia — loss of cholinergic neurons and reduced acetylcholine contribute to memory and attention impairment.",
+  "Why is acetylcholine not given systemically — it is rapidly broken down by acetylcholinesterase and has non-selective effects across nicotinic and muscarinic sites.",
+  "How do anticholinergic drugs act — they block muscarinic receptors, causing dry mouth, blurred vision, urinary retention, constipation and confusion.",
+  "How do neuromuscular blockers act — they block nicotinic receptors at the neuromuscular junction, producing paralysis."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has weakness of eye closure and limb muscles that worsens after walking and improves after rest. Which receptor at the neuromuscular junction is targeted by autoantibodies in this condition?",
+   "o": [
+    "Muscarinic M2",
+    "Nicotinic N1",
+    "Nicotinic N2",
+    "Alpha-1 adrenergic",
+    "Beta-2 adrenergic"
+   ],
+   "a": 2,
+   "e": "Autoantibodies against muscle nicotinic N2 acetylcholine receptors reduce receptor number and impair neuromuscular transmission, causing fatigable weakness that improves with rest. Muscarinic receptors are not the main target at skeletal muscle end-plates."
+  },
+  {
+   "q": "A patient with Alzheimer dementia shows progressive memory loss. Which central change best explains cholinergic deficit in this disease?",
+   "o": [
+    "Excess acetylcholine at synapses",
+    "Loss of cholinergic neurons in basal forebrain",
+    "Dopamine receptor upregulation",
+    "Increased nicotinic receptor density",
+    "Muscarinic receptor overstimulation"
+   ],
+   "a": 1,
+   "e": "Alzheimer disease involves loss of basal forebrain cholinergic neurons, reducing acetylcholine and contributing to memory impairment. Amyloid and tau pathology accompany this, but the key cholinergic mechanism is neuronal loss."
+  },
+  {
+   "q": "A patient with Parkinson disease develops rigidity and tremor. Which neurotransmitter imbalance best explains relative cholinergic overactivity?",
+   "o": [
+    "Acetylcholine excess with dopamine excess",
+    "Dopamine loss with relative acetylcholine excess",
+    "Serotonin loss with acetylcholine deficiency",
+    "GABA excess with glutamate deficiency",
+    "Norepinephrine excess with acetylcholine deficiency"
+   ],
+   "a": 1,
+   "e": "Nigrostriatal dopamine loss removes inhibition of cholinergic interneurons, creating relative acetylcholine excess that contributes to rigidity and tremor. This is not due to primary acetylcholine overproduction."
+  },
+  {
+   "q": "A patient has bronchoconstriction and cough after viral infection. Which autonomic input to bronchial smooth muscle causes constriction via acetylcholine?",
+   "o": [
+    "Sympathetic",
+    "Parasympathetic",
+    "Somatic motor",
+    "Enteric",
+    "Adrenergic"
+   ],
+   "a": 1,
+   "e": "Parasympathetic vagal input releases acetylcholine at bronchial smooth muscle muscarinic receptors, causing bronchoconstriction and promoting cough reflexes. Sympathetic input generally causes bronchodilation."
+  },
+  {
+   "q": "A patient with delirium has acute confusion and fluctuating attention. Which neurotransmitter pattern supports acetylcholine deficiency in delirium?",
+   "o": [
+    "Acetylcholine deficiency with dopaminergic excess",
+    "Acetylcholine excess with dopamine deficiency",
+    "GABA deficiency with glutamate excess",
+    "Serotonin excess with acetylcholine excess",
+    "Norepinephrine deficiency alone"
+   ],
+   "a": 0,
+   "e": "Delirium is associated with reduced cholinergic activity and relative dopaminergic excess, contributing to inattention and fluctuating cognition. This pattern differs from dementia, which is more chronic and structural."
+  },
+  {
+   "q": "A patient has muscle weakness that improves after edrophonium test. Which receptor subtype mediates skeletal muscle contraction at the neuromuscular junction?",
+   "o": [
+    "Muscarinic M1",
+    "Muscarinic M2",
+    "Nicotinic N1",
+    "Nicotinic N2",
+    "Alpha-1 adrenergic"
+   ],
+   "a": 3,
+   "e": "Skeletal muscle nicotinic N2 receptors are ligand-gated ion channels that depolarise the end-plate when acetylcholine binds, triggering contraction. Muscarinic receptors mediate autonomic effects, not skeletal muscle contraction."
+  },
+  {
+   "q": "A patient with myasthenia gravis develops progressive ptosis and diplopia that worsen in the evening. Which receptor at the neuromuscular junction is targeted by autoantibodies in this condition?",
+   "o": [
+    "Nicotinic acetylcholine receptor",
+    "Muscarinic acetylcholine receptor",
+    "GABA-A receptor",
+    "NMDA receptor",
+    "Voltage-gated calcium channel"
+   ],
+   "a": 0,
+   "e": "Autoantibodies bind nicotinic acetylcholine receptors at the postsynaptic membrane, reducing receptor number and causing fatigable weakness. Muscarinic receptors mediate parasympathetic effects, not neuromuscular transmission."
+  },
+  {
+   "q": "A patient with Alzheimer’s dementia has marked memory impairment. Which central cholinergic change best explains the cognitive deficit?",
+   "o": [
+    "Loss of cholinergic neurons and reduced acetylcholine",
+    "Excess acetylcholine at muscarinic receptors",
+    "Amyloid plaques directly destroy nicotinic receptors",
+    "Dopamine deficiency in the substantia nigra",
+    "Increased GABAergic inhibition in the cortex"
+   ],
+   "a": 0,
+   "e": "Alzheimer’s dementia involves cholinergic neuron loss and reduced acetylcholine, contributing to memory and attention impairment. Dopamine loss is central to Parkinson’s disease, not Alzheimer’s."
+  },
+  {
+   "q": "A patient with Parkinson’s disease develops rigidity and tremor. Which neurotransmitter imbalance underlies these motor features?",
+   "o": [
+    "Dopamine loss with relative acetylcholine excess",
+    "Acetylcholine deficiency with dopamine excess",
+    "Serotonin excess with GABA deficiency",
+    "Glutamate deficiency alone",
+    "Histamine excess in the basal ganglia"
+   ],
+   "a": 0,
+   "e": "Nigrostriatal dopamine loss creates relative acetylcholine excess in the striatum, producing rigidity and tremor. Acetylcholine deficiency is not the primary driver of Parkinsonian motor signs."
+  },
+  {
+   "q": "A patient with bronchospasm has cough and wheeze after a viral illness. Which autonomic input causes bronchial smooth muscle constriction via acetylcholine?",
+   "o": [
+    "Parasympathetic stimulation",
+    "Sympathetic stimulation",
+    "Somatic motor stimulation",
+    "Adrenergic receptor activation",
+    "Histamine-mediated relaxation"
+   ],
+   "a": 0,
+   "e": "Parasympathetic nerves release acetylcholine at bronchial smooth muscle, causing constriction and cough reflex activation. Sympathetic input generally promotes bronchodilation."
+  },
+  {
+   "q": "A patient with delirium has acute confusion and fluctuating attention. Which neurotransmitter pattern is most consistent with delirium?",
+   "o": [
+    "Acetylcholine deficiency with relative dopaminergic excess",
+    "Isolated serotonin excess",
+    "Pure GABA deficiency",
+    "Acetylcholine excess with dopamine deficiency",
+    "Isolated glutamate deficiency"
+   ],
+   "a": 0,
+   "e": "Delirium is associated with acetylcholine deficiency and relative dopaminergic excess, contributing to acute attention and cognition disturbance. This differs from the chronic cholinergic loss of dementia."
+  },
+  {
+   "q": "A patient receives a drug that blocks muscarinic receptors. Which clinical effect is expected?",
+   "o": [
+    "Dry mouth and reduced sweating",
+    "Increased salivation and bronchoconstriction",
+    "Bradycardia and miosis",
+    "Increased gastrointestinal motility",
+    "Muscle fasciculations at the neuromuscular junction"
+   ],
+   "a": 0,
+   "e": "Muscarinic blockade reduces parasympathetic secretions, causing dry mouth and reduced sweating. Increased salivation and bronchoconstriction reflect muscarinic activation, not blockade."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the two main receptor types for acetylcholine and give one physiological effect of each.",
+   "marks": 5,
+   "answer": "Nicotinic receptors are ligand-gated ion channels at the neuromuscular junction and autonomic ganglia; activation causes skeletal muscle contraction and ganglionic transmission. Muscarinic receptors are G-protein coupled in effector organs; activation slows heart rate via M2 receptors in the sinoatrial node."
+  },
+  {
+   "q": "Explain why acetylcholine deficiency contributes to delirium.",
+   "marks": 5,
+   "answer": "Acetylcholine supports attention, memory and cortical arousal. Deficiency reduces cholinergic transmission in the basal forebrain and cortex, impairing sensory processing and attention, which produces the fluctuating consciousness and disorganisation seen in delirium."
+  },
+  {
+   "q": "How does loss of acetylcholine receptors cause the weakness of myasthenia gravis?",
+   "marks": 5,
+   "answer": "Auto-antibodies bind and reduce acetylcholine receptors at the postsynaptic muscle membrane. Fewer receptors mean less end-plate potential after nerve stimulation, so repeated use causes progressive weakness that improves with rest."
+  },
+  {
+   "q": "State the autonomic effects of acetylcholine on the heart and bronchioles.",
+   "marks": 5,
+   "answer": "Via muscarinic M2 receptors acetylcholine slows sinoatrial node firing and reduces heart rate. Via muscarinic M3 receptors it contracts bronchial smooth muscle, causing bronchoconstriction and increased airway secretions."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss acetylcholine in neuromuscular transmission, autonomic function and cognition, including receptor types, clinical relevance and application to low-resource care.",
+   "marks": 20,
+   "answer": "**Synthesis and receptors (5 marks)** Acetylcholine is released from presynaptic nerve terminals into the synaptic cleft and binds nicotinic or muscarinic receptors. Nicotinic receptors are ligand-gated ion channels found at the neuromuscular junction and autonomic ganglia; muscarinic receptors are G-protein coupled receptors found in cardiac muscle, smooth muscle, glands and the central nervous system. **Neuromuscular transmission (5 marks)** At the motor end plate, acetylcholine opens nicotinic channels, producing depolarisation and muscle contraction. Acetylcholinesterase rapidly breaks it down to prevent continuous stimulation. Auto-antibody loss of receptors causes fluctuating weakness worsened by use, while excess acetylcholine at the junction causes fasciculations then paralysis. **Autonomic function (5 marks)** Parasympathetic postganglionic fibres release acetylcholine at muscarinic receptors to slow heart rate, constrict bronchioles, increase gastrointestinal motility and stimulate secretions. Sympathetic preganglionic fibres use acetylcholine at nicotinic ganglia, but most sympathetic postganglionic effectors use noradrenaline except sweat glands. **Cognition (5 marks)** Central cholinergic pathways from the basal forebrain support attention, memory and arousal. Acetylcholine deficiency is implicated in delirium, and cholinergic neuron loss with amyloid and tau pathology contributes to Alzheimer dementia. **Application in low-resource hospitals (5 marks)** Recognition of cholinergic toxicity relies on observing excessive secretions, bronchoconstriction, bradycardia and muscle fasciculations without needing laboratory confirmation. Airway clearance, oxygen and atropine where available are key. Neuromuscular blockade from snake envenomation or organophosphate exposure requires assisted ventilation when available, and careful monitoring of respiratory effort."
+  }
+ ],
  "related": [
-  "Myasthenia Gravis",
-  "Alzheimer's Disease",
-  "Parasympathetic Nervous System",
-  "Neuromuscular Junction",
-  "Cholinergic Crisis",
-  "Anticholinergic Syndrome",
-  "Organophosphate Poisoning",
-  "Parkinson's Disease"
+  "Neuromuscular junction",
+  "Autonomic nervous system",
+  "Parasympathetic nervous system",
+  "Sympathetic nervous system",
+  "Myasthenia gravis",
+  "Alzheimer’s dementia",
+  "Anticholinergic syndrome",
+  "Cholinergic crisis"
  ],
  "kind": "physiology",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-27",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic exam to identify acetylcholine‑related neuromuscular dysfunction, autonomic imbalance or cholinergic toxicity.",
-    "b": [
-     "Ask about fluctuating muscle weakness, ptosis, diplopia, fatigue worsening with activity, and respiratory difficulty.",
-     "Inquire about dry mouth, dry eyes, constipation, urinary urgency, sweating, bradycardia, and bronchospasm.",
-     "Check for exposure to organophosphates, pesticides, or nerve agents.",
-     "Ask about recent infections, thymic surgery, or autoimmune disease history.",
-     "Review medications that inhibit acetylcholinesterase or block nicotinic receptors.",
-     "Examine cranial nerves for ptosis, extraocular movement restriction, and facial weakness.",
-     "Test for fatigable weakness by repeated finger‑to‑thumb or sustained isometric contraction.",
-     "Assess autonomic function: heart rate variability, blood pressure response to standing, pupil size and reactivity.",
-     "Perform a bedside edrophonium test if MG is suspected (observe rapid improvement).",
-     "Check for signs of cholinergic crisis: salivation, lacrimation, urination, defecation, emesis, and muscle fasciculations."
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use laboratory, electrophysiological and imaging tests to confirm diagnosis, gauge severity and guide therapy.",
-    "t": [
-     {
-      "a": "Serum anti‑acetylcholine‑receptor antibodies",
-      "b": "Positive >0.4 nmol/L confirms MG; higher titres correlate with generalized disease."
-     },
-     {
-      "a": "Single‑fiber EMG (SFEMG) jitter",
-      "b": "Jitter >50 µs or blocking >10% is highly sensitive for MG; normal in healthy controls."
-     },
-     {
-      "a": "Repetitive nerve stimulation (RNS)",
-      "b": "Low‑frequency RNS shows decremental response; high‑frequency may reveal incremental response in Lambert‑Eaton."
-     },
-     {
-      "a": "Acetylcholinesterase activity (plasma cholinesterase)",
-      "b": "Level <2000 U/L suggests organophosphate exposure; normal values >3000 U/L."
-     },
-     {
-      "a": "Serum cholinesterase (pseudocholinesterase)",
-      "b": "Low activity indicates susceptibility to succinylcholine or organophosphate poisoning."
-     },
-     {
-      "a": "Chest CT or MRI",
-      "b": "Detect thymic hyperplasia or thymoma; essential for surgical planning."
-     },
-     {
-      "a": "Pulmonary function tests (PFTs)",
-      "b": "Reduced vital capacity or maximal inspiratory pressure indicates respiratory involvement."
-     },
-     {
-      "a": "Serum electrolytes, renal and liver function",
-      "b": "Abnormalities can mimic or worsen cholinergic symptoms; correct before therapy."
-     },
-     {
-      "a": "Urine organophosphate metabolites (if available)",
-      "b": "Confirm exposure when clinical suspicion is high."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply established criteria to classify disease and plan treatment.",
-    "b": [
-     "Generalised MG: anti‑AChR antibodies positive or SFEMG abnormal; ocular MG: antibodies negative, ocular symptoms only.",
-     "Severity grading (MGFA): I (ocular) to V (intubation required).",
-     "Thymic status: normal, hyperplasia, or thymoma – influences surgical decision.",
-     "Acetylcholinesterase inhibitor responsiveness: improvement after pyridostigmine indicates functional receptors.",
-     "Organophosphate poisoning: clinical triad plus low cholinesterase confirms diagnosis."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differentiate from other neuromuscular or autonomic disorders.",
-    "t": [
-     {
-      "a": "Lambert‑Eaton Myasthenic Syndrome",
-      "b": "Autonomic symptoms, proximal weakness, incremental response on high‑frequency RNS; antibodies against P/Q‑type Ca²⁺ channels."
-     },
-     {
-      "a": "Botulism",
-      "b": "Descending paralysis, cranial nerve involvement, preserved reflexes, no fatigability; toxin blocks ACh release."
-     },
-     {
-      "a": "Myopathy (e.g., polymyositis)",
-      "b": "Proximal weakness, elevated CK, no fatigability, normal EMG."
-     },
-     {
-      "a": "Peripheral neuropathy",
-      "b": "Sensory loss, distal weakness, absent reflexes, nerve conduction studies abnormal."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach helps treat disorders of acetylcholine transmission such as myasthenia gravis, organophosphate poisoning and cholinergic crisis.",
-    "b": [
-     "1. Stabilise airway, breathing, circulation – give high‑flow O₂ and secure airway if respiratory muscles are weak.",
-     "2. Identify the underlying aetiology (autoimmune, toxic, drug‑induced) with history, exam and targeted tests.",
-     "3. Initiate symptomatic therapy: anticholinesterase (e.g., pyridostigmine) for myasthenia gravis; atropine for cholinergic excess; pralidoxime for organophosphate poisoning.",
-     "4. Start disease‑modifying treatment where appropriate: immunosuppressants (azathioprine, mycophenolate) or thymectomy for generalized myasthenia gravis; decontamination and supportive care for poisoning.",
-     "5. Monitor neuromuscular strength (e.g., quantitative MG score), pupil size, heart rate and secretions; repeat labs (acetylcholinesterase activity, antibody titres) as indicated.",
-     "6. Escalate to intensive care if vital capacity falls below 15 mL/kg, if there is worsening bradycardia, or if refractory cholinergic crisis persists despite anticholinergic therapy.",
-     "7. Refer for specialist input (neurology, toxicology) when diagnosis is uncertain, when thymic imaging shows mass, or when resources for plasma exchange are needed."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions of cholinergic and anticholinergic agents prevents iatrogenic complications.",
-    "b": [
-     "Anticholinesterases may cause muscarinic excess: bradycardia, bronchospasm, diarrhoea, increased salivation – treat with atropine if severe.",
-     "Excessive nicotinic blockade (e.g., curare‑type agents) leads to muscle weakness and respiratory failure – provide ventilatory support and reverse with cholinesterase inhibitor if appropriate.",
-     "Atropine and other antimuscarinics can precipitate tachycardia, urinary retention, dry mouth – avoid in patients with glaucoma or prostatic obstruction.",
-     "Beta‑blockers potentiate bradycardia when combined with cholinergic drugs – monitor heart rate and consider dose reduction.",
-     "Quinidine and other class Ia anti‑arrhythmics increase acetylcholinesterase inhibitor toxicity – avoid co‑administration.",
-     "Herbal cholinesterase inhibitors (e.g., galantamine‑containing extracts) may augment pyridostigmine effects – inquire about traditional medicines.",
-     "Renal or hepatic impairment reduces clearance of pyridostigmine and atropine – adjust frequency and watch for accumulation."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications arise from both disease progression and therapy; early recognition triggers escalation.",
-    "b": [
-     "Myasthenic crisis: rapid decline in muscle strength, bulbar weakness, respiratory compromise – move to ICU, start plasma exchange or IVIG, and increase anticholinesterase dose cautiously.",
-     "Cholinergic crisis: excessive salivation, diaphoresis, bradycardia, fasciculations – give atropine, reduce anticholinesterase dose, consider pralidoxime if toxin exposure suspected.",
-     "Thymoma‑related paraneoplastic syndromes (e.g., pure red cell aplasia) – obtain CT chest, refer to thoracic surgery; treat underlying tumour.",
-     "Organophosphate poisoning delayed neuropathy – monitor for peripheral neuropathy weeks after exposure; provide physiotherapy and supportive care.",
-     "Long‑term anticholinesterase therapy may cause cholinergic side‑effects limiting dose – consider immunosuppression or thymectomy as definitive options."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions and environmental factors modify presentation, test results and therapeutic choices.",
-    "b": [
-     "HIV infection can cause opportunistic neuropathies that mimic neuromuscular weakness; CD4 count guides need for prophylactic antibiotics.",
-     "Active tuberculosis may require rifampicin, which induces hepatic enzymes and lowers plasma levels of pyridostigmine – monitor clinical response.",
-     "Severe malnutrition reduces choline stores, potentially lowering acetylcholine synthesis; supplement dietary choline when possible.",
-     "Pregnancy increases plasma volume and renal clearance, possibly reducing anticholinesterase effectiveness – monitor strength more frequently.",
-     "Diabetes mellitus can cause autonomic neuropathy with baseline tachycardia; avoid high‑dose anticholinergics that may worsen orthostatic hypotension.",
-     "Alcohol use potentiates central depressant effects of cholinergic excess – counsel abstinence during crisis periods.",
-     "Renal failure prolongs atropine half‑life; use lower frequency and watch for anticholinergic toxicity.",
-     "Liver failure impairs metabolism of many anticholinesterases; dose adjustments and close monitoring are required."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring management to vulnerable populations ensures safety and efficacy in low‑resource settings.",
-    "b": [
-     "Children: use weight‑adjusted anticholinesterase dosing; avoid drugs with prolonged QT; monitor growth‑related changes in muscle strength.",
-     "Pregnancy: pyridostigmine is category B and generally safe; avoid high‑dose atropine unless life‑threatening cholinergic crisis.",
-     "Elderly: increased sensitivity to anticholinergic side‑effects; start with low‑dose anticholinesterase and titrate slowly.",
-     "People with HIV: screen for opportunistic infections that can cause weakness; consider drug‑drug interactions with antiretrovirals.",
-     "Low‑resource settings: when acetylcholinesterase assays are unavailable, rely on clinical triad (SLUD) for organophosphate poisoning; use readily available atropine and pralidoxime kits; for myasthenia gravis, use bedside single‑fiber EMG if possible, otherwise base diagnosis on antibody titre (>0.4 nmol/L) and clinical pattern."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Anti‑acetylcholine‑receptor antibody titre >0.4 nmol/L supports diagnosis of generalized myasthenia gravis.",
-   "Single‑fiber EMG jitter >50 µs (or blocking >10 %) is the most sensitive electrophysiologic marker for myasthenia gravis.",
-   "Serum cholinesterase <2000 U/L strongly suggests organophosphate poisoning in low‑resource settings.",
-   "Parietal cells express M₃ muscarinic receptors; ACh binding stimulates H⁺/K⁺‑ATPase and gastric acid secretion.",
-   "Nicotinic receptors at the neuromuscular junction are ligand‑gated Na⁺/K⁺ channels; blockade causes a rapid fall in end‑plate potential.",
-   "Muscarinic M₂ receptors dominate in the heart; ACh activation opens K⁺ channels, hyperpolarising SA node and slowing rate.",
-   "Pyridostigmine is a reversible acetylcholinesterase inhibitor used to improve neuromuscular transmission in myasthenia gravis.",
-   "Organophosphate exposure is treated with atropine (muscarinic antagonist) plus pralidoxime (AChE reactivator).",
-   "In Sjögren’s syndrome, pilocarpine (muscarinic agonist) increases salivary and lacrimal secretion.",
-   "ACh synthesis requires choline acetyltransferase and acetyl‑CoA; deficiency of this enzyme is rare but causes congenital myasthenic syndrome."
-  ],
-  "mnemonics": [
-   {
-    "n": "SAME",
-    "t": "Symptoms of ACh excess: Salivation, Abdominal cramps, Miosis, Bradycardia, Bronchospasm – helps recall organophosphate toxicity."
-   },
-   {
-    "n": "M3",
-    "t": "M3 receptors mediate Muscarinic stimulation of gastric acid, smooth muscle contraction, and glandular secretion."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define the primary physiological effect of anti‑acetylcholine‑receptor antibodies at the neuromuscular junction.",
-    "a": "They reduce the number of functional nicotinic receptors, decreasing end‑plate potentials and causing fatigable weakness.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Explain how acetylcholine decreases heart rate when applied to pacemaker cells.",
-    "a": "ACh activates M₂ receptors, opening G‑protein‑gated K⁺ channels, hyperpolarising SA‑node cells and slowing diastolic depolarisation.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What immediate physiological change occurs after a competitive nicotinic blocker is given at the NMJ?",
-    "a": "It prevents ACh from opening the nicotinic channel, causing a rapid fall in end‑plate potential and transient muscle weakness.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which drug increases acetylcholine to treat glandular symptoms of Sjögren’s syndrome?",
-    "a": "Pilocarpine, a muscarinic agonist, stimulates salivary and lacrimal secretion.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What proportion of myasthenia gravis patients have thymic abnormalities?",
-    "a": "Approximately 70 % have thymic hyperplasia or thymoma; thymectomy is considered in many cases.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Identify the receptor subtype on parietal cells that mediates ACh‑induced acid secretion.",
-    "a": "M₃ muscarinic receptors; binding triggers intracellular Ca²⁺ rise and activation of H⁺/K⁺‑ATPase.",
-    "past": true
-   },
-   {
-    "q": "Name the type of receptor that opens a central ion pore upon ACh binding.",
-    "a": "Nicotinic ligand‑gated ion channel receptors.",
-    "past": true
-   },
-   {
-    "q": "State the false statement among typical ACh facts.",
-    "a": "The false statement is that ACh primarily binds M₂ receptors on parietal cells; the correct receptor is M₃.",
-    "past": true
-   },
-   {
-    "q": "What bedside test assesses neuromuscular transmission in suspected myasthenia gravis?",
-    "a": "Repeated‑stimulation EMG showing decremental response; single‑fiber EMG jitter >50 µs is more sensitive."
-   },
-   {
-    "q": "Why is atropine contraindicated in patients with severe bradycardia due to beta‑blocker overdose?",
-    "a": "Atropine blocks vagal tone but does not address beta‑blockade; high‑dose glucagon is preferred."
-   },
-   {
-    "q": "In a patient with organophosphate poisoning, what is the role of pralidoxime?",
-    "a": "It reactivates phosphorylated acetylcholinesterase if given before ‘aging’, restoring ACh breakdown."
-   },
-   {
-    "q": "List three confounding factors that may alter serum cholinesterase levels.",
-    "a": "Liver disease, malnutrition, and chronic exposure to carbamate pesticides can lower levels."
-   },
-   {
-    "q": "What is the first‑line management of myasthenic crisis in a low‑resource hospital?",
-    "a": "Plasma exchange or intravenous immunoglobulin if available; otherwise high‑dose pyridostigmine and supportive ventilation."
-   },
-   {
-    "q": "How does pregnancy affect acetylcholinesterase activity and drug choice?",
-    "a": "Physiologic increase in plasma cholinesterase may reduce efficacy of anticholinesterases; dose adjustment and monitoring are required."
-   },
-   {
-    "q": "Why must anticholinesterase drugs be avoided in patients with asthma?",
-    "a": "Excess ACh can cause bronchoconstriction via muscarinic receptors, worsening airway obstruction."
-   },
-   {
-    "q": "What is the significance of a positive Tensilon test?",
-    "a": "Transient improvement in muscle strength after edrophonium indicates functional ACh receptors, supporting myasthenia gravis."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old man with organophosphate exposure is given atropine. Which of the following best explains its effect?",
-    "o": [
-     "It reactivates acetylcholinesterase.",
-     "It blocks muscarinic receptors, reducing bronchorrhea and bradycardia.",
-     "It inhibits nicotinic receptors at the NMJ.",
-     "It increases renal excretion of the toxin."
-    ],
-    "a": 1,
-    "e": "Atropine is a muscarinic antagonist, relieving muscarinic signs of poisoning."
-   },
-   {
-    "q": "Which drug would you prescribe to improve dry mouth in a patient with Sjögren’s syndrome?",
-    "o": [
-     "Neostigmine",
-     "Pilocarpine",
-     "Physostigmine",
-     "Bethanechol"
-    ],
-    "a": 1,
-    "e": "Pilocarpine is a muscarinic agonist that stimulates salivary secretion."
-   },
-   {
-    "q": "A patient with myasthenia gravis is started on pyridostigmine. Which adverse effect is most likely?",
-    "o": [
-     "Hypertension",
-     "Bronchospasm",
-     "Diarrhoea",
-     "Tachycardia"
-    ],
-    "a": 2,
-    "e": "Reversible AChE inhibition increases GI motility, causing diarrhoea."
-   },
-   {
-    "q": "During cardiac electrophysiology study, ACh is infused and heart rate falls. The primary ionic mechanism is:",
-    "o": [
-     "Opening of K⁺ channels via M₂ receptors",
-     "Increased Na⁺ influx",
-     "Blockade of L‑type Ca²⁺ channels",
-     "Inhibition of funny current (If)"
-    ],
-    "a": 0,
-    "e": "M₂ activation opens G‑protein‑gated K⁺ channels, hyperpolarising SA node."
-   },
-   {
-    "q": "Which receptor subtype mediates ACh‑induced gastric acid secretion?",
-    "o": [
-     "M₃",
-     "M₂",
-     "M₁",
-     "M₄"
-    ],
-    "a": 0,
-    "e": "Parietal cells express M₃ receptors that stimulate acid secretion."
-   },
-   {
-    "q": "A 30‑year‑old woman with fluctuating ptosis is tested with edrophonium. She improves. Which statement is FALSE?",
-    "o": [
-     "The test confirms myasthenia gravis.",
-     "Edrophonium is a reversible AChE inhibitor.",
-     "Improvement rules out cholinergic crisis.",
-     "The drug has a rapid onset of action."
-    ],
-    "a": 2,
-    "e": "Improvement does not differentiate myasthenic from cholinergic crisis; both may respond."
-   },
-   {
-    "q": "Which of the following is a contraindication to using neostigmine in a postoperative patient?",
-    "o": [
-     "Hyperglycaemia",
-     "Hypertension",
-     "Hypokalaemia",
-     "Bradycardia"
-    ],
-    "a": 3,
-    "e": "Neostigmine increases muscarinic tone and can worsen bradycardia."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 27‑year‑old male farmer presents with sweating, salivation, miosis, and muscle fasciculations after spraying his field with an organophosphate pesticide. Pulse 58/min, BP 100/60 mmHg, respiratory rate 22/min, SpO₂ 94% on room air.",
-    "qs": [
-     {
-      "q": "What is the most appropriate immediate pharmacologic intervention?",
-      "a": "Administer atropine intravenously to antagonise muscarinic effects, followed by pralidoxime if available."
-     },
-     {
-      "q": "If respiratory failure develops, what supportive measure is required?",
-      "a": "Endotracheal intubation and mechanical ventilation until neuromuscular function recovers."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing M₂ with M₃ receptors on parietal cells; the correct subtype for acid secretion is M₃.",
-   "Using >0.5 nmol/L as the positive cut‑off for anti‑AChR antibodies; the validated threshold is >0.4 nmol/L.",
-   "Stating single‑fiber EMG jitter >55 µs as abnormal; the accepted limit is >50 µs.",
-   "Assuming atropine alone reverses organophosphate toxicity; pralidoxime is required for AChE reactivation.",
-   "Prescribing anticholinesterases in uncontrolled asthma; excess ACh can precipitate bronchospasm.",
-   "Neglecting to consider thymic imaging in all myasthenia gravis patients; thymoma detection guides surgical decision."
-  ],
-  "exam": [
-   "Define the primary physiological effect of anti‑acetylcholine‑receptor antibodies at the neuromuscular junction. — They reduce the number of functional nicotinic receptors, decreasing end‑plate potentials and causing fatigable weakness.",
-   "Explain how acetylcholine decreases heart rate when applied to pacemaker cells. — ACh activates M₂ receptors, opening G‑protein‑gated K⁺ channels, hyperpolarising SA‑node cells and slowing diastolic depolarisation.",
-   "What immediate physiological change occurs after a competitive nicotinic blocker is given at the NMJ? — It prevents ACh from opening the nicotinic channel, causing a rapid fall in end‑plate potential and transient muscle weakness.",
-   "Which drug increases acetylcholine to treat glandular symptoms of Sjögren’s syndrome? — Pilocarpine, a muscarinic agonist, stimulates salivary and lacrimal secretion.",
-   "What proportion of myasthenia gravis patients have thymic abnormalities? — Approximately 70 % have thymic hyperplasia or thymoma; thymectomy is considered in many cases.",
-   "Identify the receptor subtype on parietal cells that mediates ACh‑induced acid secretion. — M₃ muscarinic receptors; binding triggers intracellular Ca²⁺ rise and activation of H⁺/K⁺‑ATPase.",
-   "Name the type of receptor that opens a central ion pore upon ACh binding. — Nicotinic ligand‑gated ion channel receptors.",
-   "State the false statement among typical ACh facts. — The false statement is that ACh primarily binds M₂ receptors on parietal cells; the correct receptor is M₃.",
-   "What bedside test assesses neuromuscular transmission in suspected myasthenia gravis? — Repeated‑stimulation EMG showing decremental response; single‑fiber EMG jitter >50 µs is more sensitive.",
-   "Why is atropine contraindicated in patients with severe bradycardia due to beta‑blocker overdose? — Atropine blocks vagal tone but does not address beta‑blockade; high‑dose glucagon is preferred.",
-   "In a patient with organophosphate poisoning, what is the role of pralidoxime? — It reactivates phosphorylated acetylcholinesterase if given before ‘aging’, restoring ACh breakdown.",
-   "List three confounding factors that may alter serum cholinesterase levels. — Liver disease, malnutrition, and chronic exposure to carbamate pesticides can lower levels.",
-   "What is the first‑line management of myasthenic crisis in a low‑resource hospital? — Plasma exchange or intravenous immunoglobulin if available; otherwise high‑dose pyridostigmine and supportive ventilation.",
-   "How does pregnancy affect acetylcholinesterase activity and drug choice? — Physiologic increase in plasma cholinesterase may reduce efficacy of anticholinesterases; dose adjustment and monitoring are required."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-15",
-  "checked": "2026-11-15",
-  "trimmed": 3
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

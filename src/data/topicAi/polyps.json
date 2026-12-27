@@ -1,528 +1,491 @@
 {
  "medical": true,
- "title": "Polyps in Gastrointestinal and Gallbladder Tract",
+ "clinicalScope": "Mucosal polyps across all organ systems in adult and paediatric patients presenting in East African and other low-resource hospital settings.",
+ "title": "Polyps: General Pathology Overview",
  "subject": "Pathology",
- "summary": "Polyps are localized mucosal overgrowths that can be benign or premalignant. Recognising their type, size and location guides urgency of removal and surveillance, especially where resources are limited.",
+ "summary": "Polyps are abnormal growths that project outward from a mucosal lining into an adjacent body cavity or lumen. In pathology, they are defined as localised overgrowths of mucosal tissue, which may be inflammatory, hyperplastic, adenomatous, or neoplastic, and their classification determines malignant potential and clinical management.",
  "aka": [
-  "adenomatous polyp",
-  "hyperplastic polyp",
-  "gallbladder polyp"
+  "Mucosal polypi",
+  "Polypoid lesions",
+  "Papillary projections"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Localised mucosal overgrowth projecting into a lumen or body cavity on a stalk or broad base."
+  },
+  {
+   "a": "Key risk",
+   "b": "Adenomatous polyps carry malignant potential; risk depends on histological type, size, and dysplasia grade."
+  },
+  {
+   "a": "Diagnosis",
+   "b": "Endoscopy with biopsy and histological examination is the definitive diagnostic method for all polyp types."
+  },
+  {
+   "a": "Treatment",
+   "b": "Polypectomy is both diagnostic and therapeutic; complete excision with clear margins is essential for premalignant lesions."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A polyp is a focal projection of mucosa that may be pedunculated or sessile. Diagnosis is usually made by endoscopy, imaging or histology after removal.",
+   "h": "Definition and classification",
+   "p": "A polyp is a discrete mucosal lesion that projects above the surrounding mucosal surface into a lumen or body cavity. Classification is based on histological type, which directly predicts malignant potential and guides management.",
    "b": [
-    "Endoscopic visualisation (colonoscopy, sigmoidoscopy)",
-    "Ultrasound for gallbladder polyps",
-    "Histopathology to determine adenomatous vs hyperplastic"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Colonic polyps are staged by size, histology and dysplasia grade; gallbladder polyps use size (>1 cm) and imaging features.",
-   "b": [
-    "Colonic: <5 mm (low risk), 5‑9 mm (intermediate), ≥10 mm (high risk)",
-    "Gallbladder: ≤5 mm benign, 6‑9 mm watchful, ≥10 mm → cholecystectomy"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Most gastrointestinal polyps arise from the adenoma‑carcinoma sequence; inflammatory and infectious conditions are common in low‑resource settings.",
-   "b": [
-    "Adenomatous change (diet low in fibre, smoking)",
-    "Inflammatory bowel disease (UC, Crohn’s)",
-    "Infections: schistosomiasis (colonic), H. pylori (gastric)",
-    "Chronic irritation: gallstones, haemolysis (sickle cell) for gallbladder"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Polyps are often asymptomatic; when symptoms occur they reflect size, location or bleeding.",
-   "b": [
-    "Occult or overt GI bleeding → anaemia",
-    "Change in bowel habit (large colonic polyps)",
-    "Right upper‑quadrant pain or palpable gallbladder mass",
-    "Pelvic bleeding or discharge for cervical polyps"
-   ]
-  },
-  {
-   "h": "Investigations",
+    "Hyperplastic polyps result from mucosal regeneration; they are the most common colorectal polyps and generally carry no malignant potential when small and confined to the rectosigmoid.",
+    "Adenomatous polyps (tubular, villous, or tubulovillous) are true neoplasms with dysplastic epithelium and are considered premalignant precursors of colorectal carcinoma via the adenoma-carcinoma sequence.",
+    "Inflammatory polyps (pseudopolyps) arise in chronic mucosal inflammation such as ulcerative colitis; they consist of oedematous granulation tissue covered by regenerating epithelium without dysplasia.",
+    "Hamartomatous polyps are disorganised overgrowths of native tissue; Juvenile polyps are the commonest paediatric type, while Peutz-Jeghers polyps carry syndromic and malignant associations.",
+    "Cervical polyps arise from the endocervical canal or ectopic squamous epithelium; they are usually benign but must be distinguished from cervical carcinoma on histology.",
+    "Nasopharyngeal and nasal polyps are classified as inflammatory (allergic, infectious) or neoplastic; unilateral lesions in adults raise concern for malignancy or inverted papilloma."
+   ],
    "t": [
     {
-     "a": "Colonoscopy",
-     "b": "What is the visual appearance and can the lesion be removed? → Direct diagnosis, size measurement, polypectomy if feasible"
+     "a": "Histological type",
+     "b": "Determines malignant potential: hyperplastic and inflammatory polyps are benign; adenomatous and some hamartomatous types are premalignant."
     },
     {
-     "a": "Abdominal ultrasound",
-     "b": "Is there a gallbladder lesion and what is its size? → Detects polyps; ≥10 mm prompts surgery"
-    },
-    {
-     "a": "Histopathology of removed polyp",
-     "b": "What is the histologic type and dysplasia grade? → Determines surveillance interval"
-    },
-    {
-     "a": "Stool occult blood test (if endoscopy unavailable)",
-     "b": "Is there hidden bleeding suggesting a lesion? → Positive test prompts referral for endoscopy"
+     "a": "Size and number",
+     "b": "Polyps larger than 10 millimetres or more than three adenomas significantly increase colorectal cancer risk and warrant closer surveillance."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unrecognised high‑risk polyps can progress to invasive cancer; large gallbladder polyps may harbour carcinoma.",
+   "h": "Aetiology and risk factors",
+   "p": "Polyp aetiology varies by type and site, but shared risk factors include chronic mucosal injury, genetic mutations in epithelial proliferation pathways, and inflammatory stimuli. Low-resource settings often present with larger, later-stage lesions due to limited screening access.",
    "b": [
-    "Rapid growth or size ≥10 mm",
-    "Presence of dysplasia on histology",
-    "New onset jaundice or weight loss with gallbladder lesion"
+    "Age is a major risk factor for colorectal adenomas; incidence increases substantially after 45 years, and adenomatous polyps are rare before 30 years of age in sporadic cases.",
+    "Diet high in red and processed meat, low in fibre, and obesity promote colorectal adenoma formation through bile acid metabolism, insulin resistance, and chronic mucosal inflammation.",
+    "Chronic ulcerative colitis and Crohn's colitis drive inflammatory pseudopolyp formation; long-standing colitis also increases dysplasia and adenocarcinoma risk independent of polyp presence.",
+    "Human papillomavirus infection is strongly associated with certain nasopharyngeal and anogenital polypoid lesions; Epstein-Barr virus is linked to endemic nasopharyngeal carcinoma presenting as a polypoid mass.",
+    "Familial adenomatous polyposis causes hundreds of colorectal adenomatous polyps due to germline APC gene mutation, with near-certain malignant transformation if untreated.",
+    "Smoking and heavy alcohol use are established risk factors for adenomatous colorectal polyps and increase recurrence after polypectomy."
+   ],
+   "t": [
+    {
+     "a": "Family history",
+     "b": "First-degree relative with colorectal polyp or cancer doubles risk; syndromic features suggest hereditary polyposis requiring genetic counselling."
+    },
+    {
+     "a": "HPV testing",
+     "b": "Identifies viral aetiology in anogenital and some head-and-neck polypoid lesions, guiding surveillance and treatment."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Removal of the polyp is the definitive treatment; surveillance follows based on risk. In low‑resource settings, prioritize high‑risk lesions.",
+   "h": "Pathogenesis step by step",
+   "p": "Polyp formation follows a sequence from mucosal insult to clonal epithelial proliferation, with molecular and histological changes that correlate with clinical presentation and endoscopic appearance.",
    "b": [
-    "Endoscopic polypectomy for pedunculated or sessile colonic polyps",
-    "Cold snare for ≤5 mm lesions; hot snare for larger lesions",
-    "Cholecystectomy for gallbladder polyps ≥1 cm or symptomatic",
-    "Treat underlying infection (e.g., praziquantel for schistosomiasis) before endoscopy if possible"
+    "Step 1: Chronic mucosal injury or genetic insult initiates altered epithelial proliferation; in colorectal adenomas, APC gene mutation causes beta-catenin accumulation and constitutive Wnt signalling activation.",
+    "Step 2: Clonal expansion produces a dysplastic epithelial focus; KRAS mutation follows, driving autonomous growth and producing a small tubular adenoma visible endoscopically as a smooth sessile lesion.",
+    "Step 3: Progression to high-grade dysplasia involves TP53 mutation and loss of tumour suppressor function; the polyp becomes larger, villous, and histologically indistinguishable from early carcinoma.",
+    "Step 4: Malignant transformation occurs when basement membrane invasion happens; this converts a premalignant adenoma into invasive adenocarcinoma, presenting with bleeding, anaemia, or obstructive symptoms.",
+    "Step 5: In inflammatory polyps, cycles of ulceration and healing produce exuberant granulation tissue; the polypoid shape results from mucosal oedema and fibrosis rather than neoplastic mutation.",
+    "Step 6: In hamartomatous polyps, disordered but non-dystrophic proliferation of native stromal and glandular elements produces a lobulated arborising smooth muscle core on histology."
+   ],
+   "t": [
+    {
+     "a": "Faecal occult blood test",
+     "b": "Detects microscopic bleeding from ulcerated or friable polyp surfaces; a positive result indicates a lesion requiring endoscopic evaluation."
+    },
+    {
+     "a": "Histological grading",
+     "b": "Low-grade versus high-grade dysplasia determines malignant potential; high-grade dysplasia in a polyp mandates complete excision with clear margins."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Surveillance colonoscopy is scheduled according to size and histology; lifestyle modification reduces new adenoma formation.",
+   "h": "Gross morphology",
+   "p": "Gross appearance of polyps varies by histological type, size, and site, but key morphological features guide endoscopic diagnosis and predict malignant potential before histology is available.",
    "b": [
-    "Adenoma <5 mm: repeat colonoscopy in 10 years",
-    "Adenoma 5‑9 mm: repeat in 5 years",
-    "Adenoma ≥10 mm or high‑grade dysplasia: repeat in 3 years",
-    "Low‑fat, high‑fibre diet, stop smoking, limit alcohol"
+    "Pedunculated polyps attach to the mucosa by a stalk containing a fibrovascular core; this morphology facilitates snare polypectomy and reduces submucosal invasion risk if the stalk is clear.",
+    "Sessile polyps sit flat on the mucosal surface without a stalk; they are harder to completely excise and carry higher risk of incomplete removal and deep submucosal invasion.",
+    "Villous adenomas have a frond-like, cauliflower surface with a velvety texture; larger villous components correlate strongly with higher-grade dysplasia and malignant transformation risk.",
+    "Tubular adenomas are small, smooth, dome-shaped lesions with a glandular cut surface; they are the least likely morphology to harbour invasive carcinoma among adenomatous types.",
+    "Inflammatory pseudopolyps are multiple, irregular, oedematous projections seen during active colitis; they lack a true neoplastic stalk and are often indistinguishable from dysplastic lesions endoscopically.",
+    "Juvenile retention polyps are smooth, spherical, cystic lesions that may prolapse through the anus; on sectioning they show dilated mucus-filled glands in a inflamed stroma."
+   ],
+   "t": [
+    {
+     "a": "Paris classification",
+     "b": "Standardises endoscopic description of sessile polyp size, shape, and border pattern; helps predict histology and guide resection strategy."
+    },
+    {
+     "a": "Morphology-to-histology correlation",
+     "b": "Villous surface on endoscopy predicts villous histology on biopsy; smooth tubular appearance suggests lower malignant potential."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several lesions mimic polyps on imaging or exam.",
+   "h": "Microscopic morphology",
+   "p": "Polyps are localized mucosal overgrowths projecting from an epithelial surface into a lumen or cavity. Histological type determines malignant potential and guides management.",
    "b": [
-    "Gallbladder sludge or cholesterol polyps vs true neoplastic polyps",
-    "Cervical ectopy vs cervical polyp",
-    "Diverticulum or ulcerated mucosa mistaken for colonic polyp"
+    "Colonic adenomatous polyps show dysplastic glandular epithelium with stratified, hyperchromatic nuclei and loss of normal maturation.",
+    "Tubular adenoma: glands are tube-shaped; villous adenoma has finger-like fronds; tubulovillous has both patterns.",
+    "Villous architecture, larger size and high-grade dysplasia increase malignant potential via the adenoma-carcinoma sequence.",
+    "Hyperplastic polyps have sawtooth surface epithelium without dysplasia and carry negligible malignant risk.",
+    "Inflammatory polyps show granulation tissue, inflamed stroma and ulcerated surface without true dysplastic epithelium.",
+    "Endometrial polyps contain glands and stroma within a fibrous stroma covered by endometrium; cystic gland dilatation is common."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may give false reassurance.",
+   "h": "Clinical manifestations",
+   "p": "Most polyps are asymptomatic and found incidentally. Symptoms depend on size, site and whether the polyp bleeds or obstructs.",
    "b": [
-    "Ultrasound may miss small (<5 mm) gallbladder polyps",
-    "Stool occult blood can be negative despite a bleeding polyp",
-    "Biopsy sampling error may underestimate dysplasia"
+    "Colonic polyps cause painless rectal bleeding, altered bowel habit, mucus discharge or iron-deficiency anaemia from chronic occult blood loss.",
+    "Large villous adenomas may cause secretory diarrhoea with hypokalaemia and dehydration (McKittrick-Wheelock syndrome, rare).",
+    "Endometrial polyps cause intermenstrual bleeding, postcoital bleeding or postmenopausal bleeding; often detected on pelvic ultrasound.",
+    "Cervical polyps bleed on contact, appear as a smooth red protrusion through the external os on speculum examination.",
+    "A prolapsed pedunculated submucosal fibroid or polyp may be felt or seen at the vaginal introitus during straining.",
+    "Right-sided colon polyps more often present with anaemia; left-sided lesions more often cause obstructive symptoms and haatochezia."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis requires visualisation of the polyp and histological confirmation after removal. The choice of investigation depends on suspected site.",
+   "b": [
+    "Colonoscopy allows direct visualisation, biopsy and polypectomy in one procedure; it is the gold standard for colonic polyps.",
+    "CT colonography is an alternative when colonoscopy is incomplete; it detects polyps 10 mm or larger but cannot remove them.",
+    "Flexible sigmoidoscopy examines the rectum and left colon; useful in low-resource settings for symptomatic patients.",
+    "Transvaginal ultrasound is first-line for suspected endometrial polyps; saline infusion improves detection of intracavitary lesions.",
+    "Hysteroscopy allows direct visualisation of the uterine cavity and targeted polypectomy with histological diagnosis.",
+    "Histology after polypectomy is the definitive diagnostic criterion; it classifies type, grade of dysplasia and depth of invasion."
+   ],
+   "t": [
+    {
+     "a": "Colonoscopy",
+     "b": "Detects and removes colonic polyps; polyp is sent for histological classification and grading"
+    },
+    {
+     "a": "Transvaginal ultrasound",
+     "b": "Assesses endometrial thickness and identifies intracavitary polyps; polyp appears as a hyperechoic mass within the cavity"
+    },
+    {
+     "a": "Hysteroscopy",
+     "b": "Directly visualises endometrial cavity; confirms polyp and allows targeted resection for histology"
+    },
+    {
+     "a": "Histopathology",
+     "b": "Confirms polyp type (adenomatous, hyperplastic, inflammatory), grade of dysplasia, and presence or absence of invasive carcinoma"
+    },
+    {
+     "a": "Faecal occult blood test",
+     "b": "Screening tool; positive result indicates need for colonoscopy but does not localise or characterise the polyp"
+    }
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "Colonic polyps are graded by histological type and degree of dysplasia. When invasive carcinoma is found, the Dukes classification (modified Astler-Coller) or TNM staging applies.",
+   "b": [
+    "Vienna classification grades polyps: low-grade intraepithelial neoplasia, high-grade intraepithelial neoplasia, intramucosal carcinoma, and submucosal invasion.",
+    "High-grade dysplasia or intramucosal carcinoma in a pedunculated polyp with clear margins may be cured by polypectomy alone.",
+    "Dukes A: cancer confined to bowel wall; Dukes B: through wall into pericolic fat; Dukes C: lymph node involvement; Dukes D: distant metastasis.",
+    "Submucosal invasion with poor differentiation, lymphovascular invasion, or positive resection margin mandates formal oncological bowel resection.",
+    "sessile polyps 20 mm or larger, villous histology and high-grade dysplasia are high-risk features requiring complete excision and surveillance.",
+    "Endometrial polyps are not staged; management depends on histology (atypical hyperplasia warrants hysterectomy if fertility is not desired)."
+   ],
+   "t": [
+    {
+     "a": "Vienna Classification",
+     "b": "Grades colonic polyp dysplasia from low-grade to submucosal invasion; guides need for further surgery"
+    },
+    {
+     "a": "Dukes / TNM Staging",
+     "b": "Stages invasive carcinoma found in a polyp; stage determines need for oncological resection and adjuvant therapy"
+    },
+    {
+     "a": "Resection margin status",
+     "b": "Positive margin after polypectomy indicates incomplete excision; mandates repeat resection or formal surgery"
+    }
+   ]
+  },
+  {
+   "h": "Complications and prognosis",
+   "p": "Polyps are localized mucosal overgrowths that may bleed, obstruct, or become cancerous. Most are benign, but adenomatous colorectal polyps can progress to carcinoma.",
+   "b": [
+    "Colorectal adenomas may progress to invasive carcinoma over years if not removed.",
+    "Large polyps can cause obstruction, intussusception, or significant bleeding.",
+    "Cervical polyps may cause postcoital or intermenstrual bleeding and rarely harbour malignancy.",
+    "Endometrial polyps cause abnormal uterine bleeding and may impair fertility.",
+    "Nasal polyps cause obstruction, anosmia, and recurrent sinusitis.",
+    "Complete removal lowers recurrence and cancer risk; surveillance depends on histology."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Treatment is removal of the polyp and histology to exclude malignancy. Approach depends on site, size, and patient fitness.",
+   "b": [
+    "Colonoscopic polypectomy removes most colorectal polyps during endoscopy.",
+    "Snare polypectomy with diathermy is standard for pedunculated lesions.",
+    "Cervical polyps are removed by avulsion or twisting at the base in clinic.",
+    "Endometrial polyps are treated by hysteroscopic polypectomy.",
+    "Nasal polyps may need topical steroids or endoscopic sinus surgery.",
+    "Send all removed polyps for histology to guide further management."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "Histology determines whether a polyp is hyperplastic, inflammatory, adenomatous, or malignant. Architecture and dysplasia guide surveillance intervals.",
+   "b": [
+    "Adenomatous polyps show glandular dysplasia and are premalignant.",
+    "Hyperplastic polyps are usually benign with low malignant potential.",
+    "Sessile serrated lesions may progress through the serrated pathway to cancer.",
+    "Malignant polyps require assessment of invasion depth and margin status.",
+    "Cervical polyps are typically endocervical mucosa with chronic inflammation.",
+    "Endometrial polyps show glands and stroma, sometimes with hyperplasia."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about bleeding, obstruction, and change in bowel or nasal habits. Examine the relevant site and arrange histology after removal.",
+   "b": [
+    "Inspect per rectum and perform digital rectal examination for distal lesions.",
+    "Speculum examination identifies cervical polyps and source of bleeding.",
+    "Abdominal examination may reveal distension or a mass in obstruction.",
+    "Nasal endoscopy or anterior rhinoscopy visualizes nasal polyps.",
+    "Colonoscopy is the key investigation for colorectal polyps with biopsy.",
+    "Ask examiners about histology, margin clearance, and surveillance interval."
+   ],
+   "t": [
+    {
+     "a": "Colonoscopy with polypectomy",
+     "b": "Confirms polyp type, grade of dysplasia, and whether complete excision was achieved."
+    },
+    {
+     "a": "Histopathology",
+     "b": "Distinguishes hyperplastic from adenomatous tissue and detects invasive carcinoma."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden massive rectal bleeding",
-  "Persistent jaundice with gallbladder mass",
-  "Severe abdominal pain with signs of peritonitis"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Do all polyps become cancer?",
-   "a": "No; only adenomatous polyps with dysplasia have malignant potential, especially when large."
+   "q": "What is a polyp?",
+   "a": "A localized mucosal overgrowth that may be benign or premalignant."
   },
   {
-   "q": "Why is size the main factor for gallbladder polyps?",
-   "a": "Polyps ≥1 cm have a markedly higher risk of carcinoma, and imaging cannot reliably differentiate benign from malignant tissue."
+   "q": "Where do polyps commonly occur?",
+   "a": "Colon, rectum, stomach, nose, sinuses, cervix, endometrium, and vocal cords."
   },
   {
-   "q": "Can a polyp be left untreated in a remote clinic?",
-   "a": "Small, asymptomatic polyps (<5 mm) can be observed; larger or symptomatic lesions should be referred for removal as soon as feasible."
+   "q": "How are colonic polyps removed?",
+   "a": "Polypectomy during colonoscopy."
   }
  ],
  "exam": [
-  "A 55‑year‑old farmer presents with iron‑deficiency anaemia; colonoscopy shows a 12‑mm sessile polyp. — Discuss management, surveillance interval and why histology is critical.",
-  "A pregnant woman in a rural hospital has a 9‑mm gallbladder polyp on ultrasound. — Explain whether to operate now or defer, and what factors influence the decision.",
-  "During a colon cancer screening program, a 6‑mm hyperplastic polyp is found. — State the appropriate follow‑up and why it differs from an adenomatous polyp.",
-  "A patient with sickle‑cell disease lives far from a tertiary centre and is found to have a 1.2‑cm gallbladder polyp. — Outline the prophylactic strategy and its justification.",
-  "You have no endoscopy suite; a patient with melena and a positive stool occult blood test is suspected of having a colonic polyp. — Describe the next steps and how to triage urgency.",
-  "A 40‑year‑old with ulcerative colitis develops a 8‑mm colonic polyp. — Discuss how inflammatory disease alters surveillance recommendations.",
-  "A woman presents with vaginal bleeding; exam shows a small cervical growth. — Differentiate a cervical polyp from ectopy and outline immediate management.",
-  "After polypectomy, histology reports low‑grade dysplasia. — What is the recommended interval for repeat colonoscopy and why?"
+  "What is a polyp? — A localized mucosal overgrowth that may be benign or premalignant.",
+  "How are colonic polyps removed? — Polypectomy during colonoscopy.",
+  "What features guide urgency? — Type, size, and location of the polyp.",
+  "What can a prolapsed cervical polyp mimic? — Uterine prolapse.",
+  "What can look like prolapse besides cervical polyp? — Vaginal cyst and elongated cervix.",
+  "What structural lesions cause menorrhagia? — Polyps and submucosal fibroids distorting the cavity.",
+  "What should speculum inspection identify? — Source of bleeding, cervical trauma, lesions, polyps, cervicitis, malignancy.",
+  "What can cause abnormal bleeding without a large irregular uterine mass? — Endometrial polyp or hyperplasia.",
+  "What uterine anomalies are anatomical causes of pregnancy loss? — Septate, bicornuate, and double uterus.",
+  "What should be considered if fibroids or polyps cause heavy bleeding? — Pelvic ultrasound and endometrial sampling if indicated."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old patient has a colorectal polyp with malignant change confined to the polyp head, well-differentiated tumour, no lymphovascular invasion, and clear margins after complete polypectomy. What is the most appropriate management?",
+   "o": [
+    "Watchful waiting only",
+    "Repeat polypectomy in six months",
+    "No further treatment if completely excised",
+    "Radical colectomy",
+    "Chemotherapy alone"
+   ],
+   "a": 2,
+   "e": "Complete excision of a well-differentiated intramucosal or submucosal invasive carcinoma without lymphovascular invasion and with clear margins can be curative; colectomy is reserved for unfavourable histology or incomplete excision."
+  },
+  {
+   "q": "Which feature most strongly suggests an endometrial polyp in a perimenopausal woman with heavy menstrual bleeding?",
+   "o": [
+    "Painful menstruation",
+    "Intermenstrual bleeding",
+    "Vaginal discharge",
+    "Dyspareunia",
+    "Postcoital bleeding only"
+   ],
+   "a": 1,
+   "e": "Endometrial polyps commonly present with irregular or intermenstrual bleeding; the other symptoms are less specific and may occur with infection or structural lesions."
+  },
+  {
+   "q": "A cervical polyp is found on speculum examination in a woman with postcoital bleeding. What is the next best step?",
+   "o": [
+    "Ignore it as normal",
+    "Remove it and send for histology",
+    "Start antibiotics",
+    "Perform hysterectomy",
+    "Refer for radiotherapy"
+   ],
+   "a": 1,
+   "e": "Cervical polyps should be removed and examined histologically to exclude malignancy, although most are benign."
+  },
+  {
+   "q": "Which investigation is best for detecting an endometrial polyp causing abnormal uterine bleeding?",
+   "o": [
+    "Chest X-ray",
+    "Transvaginal ultrasound with saline infusion",
+    "Sputum culture",
+    "Stool occult blood",
+    "Skin biopsy"
+   ],
+   "a": 1,
+   "e": "Saline infusion sonography outlines the endometrial cavity and improves detection of intracavitary polyps compared with unenhanced ultrasound."
+  },
+  {
+   "q": "A gastric polyp is found during endoscopy for dyspepsia. Which statement is correct?",
+   "o": [
+    "All gastric polyps are malignant",
+    "Gastric polyps are always removed surgically",
+    "Histology determines malignant potential",
+    "Gastric polyps never bleed",
+    "Endoscopy is not useful"
+   ],
+   "a": 2,
+   "e": "Gastric polyps vary in malignant potential by type, size and histology; endoscopic biopsy guides management."
+  },
+  {
+   "q": "A nasal polyp is suspected in a patient with chronic nasal obstruction and reduced sense of smell. Which finding supports the diagnosis?",
+   "o": [
+    "Pale, grape-like masses in the nasal cavity",
+    "High fever with rash",
+    "Severe unilateral facial pain",
+    "Hearing loss",
+    "Skin vesicles"
+   ],
+   "a": 0,
+   "e": "Nasal polyps appear as pale, edematous, grape-like masses causing obstruction and hyposmia; fever, vesicles or unilateral pain suggest other pathology."
+  },
+  {
+   "q": "A 58-year-old man has a 12 mm pedunculated sigmoid colon polyp removed at colonoscopy. Histology shows well differentiated adenocarcinoma confined to the polyp head, no lymphovascular invasion, and clear margins. What is the most appropriate management?",
+   "o": [
+    "Repeat colonoscopy in 3 years",
+    "Surgical colectomy",
+    "Polypectomy alone with surveillance",
+    "Chemotherapy alone",
+    "Radiotherapy alone"
+   ],
+   "a": 2,
+   "e": "Polypectomy alone is appropriate for early polyp cancer that is well or moderately differentiated, without lymphovascular invasion, and with clear margins. Colectomy is reserved for adverse histology or incomplete excision. Adjuvant therapy is not indicated."
+  },
+  {
+   "q": "A 45-year-old woman has heavy menstrual bleeding. Ultrasound shows a 15 mm endometrial polyp distorting the cavity. What is the most appropriate next step?",
+   "o": [
+    "Observation only",
+    "Combined oral contraceptive",
+    "Hysteroscopic polypectomy",
+    "Hysterectomy",
+    "Endometrial ablation"
+   ],
+   "a": 2,
+   "e": "Structural lesions such as endometrial polyps increase or disrupt the endometrial bleeding surface and are treated by hysteroscopic polypectomy. Observation, hormones, ablation or hysterectomy do not remove the polyp."
+  },
+  {
+   "q": "A 62-year-old man has a rectal polyp found on flexible sigmoidoscopy. Which feature most strongly suggests neoplastic rather than hyperplastic polyp?",
+   "o": [
+    "Size less than 5 mm",
+    "Location in the rectum",
+    "Sessile serrated morphology",
+    "Age over 40 years",
+    "Presence of dysplasia on biopsy"
+   ],
+   "a": 4,
+   "e": "Dysplasia on biopsy indicates neoplastic potential. Size, rectal location, age and serrated morphology alone do not establish neoplasia without histology."
+  },
+  {
+   "q": "A 30-year-old pregnant woman at 14 weeks has a cervical polyp causing postcoital spotting. What is the most appropriate management?",
+   "o": [
+    "Immediate polypectomy",
+    "Expectant management until after delivery",
+    "Hysterectomy",
+    "Cervical cerclage",
+    "Systemic chemotherapy"
+   ],
+   "a": 1,
+   "e": "Cervical polyps in pregnancy are usually managed expectantly unless bleeding is heavy or malignancy is suspected. Immediate polypectomy, hysterectomy, cerclage or chemotherapy are not indicated."
+  },
+  {
+   "q": "A 50-year-old woman has postmenopausal bleeding. Speculum shows a polyp protruding from the cervical os. What is the most important next step?",
+   "o": [
+    "Reassurance and discharge",
+    "Cervical polypectomy with histology",
+    "Repeat speculum in 6 months",
+    "Topical estrogen",
+    "Vaginal pessary"
+   ],
+   "a": 1,
+   "e": "Postmenopausal bleeding requires exclusion of malignancy; cervical polypectomy with histology is appropriate. Observation, estrogen or pessary delays diagnosis."
+  },
+  {
+   "q": "A 65-year-old man has a 20 mm sessile colonic polyp removed piecemeal. Histology shows adenocarcinoma at the deep margin. What is the next step?",
+   "o": [
+    "No further treatment",
+    "Repeat polypectomy in 3 months",
+    "Surgical resection",
+    "Chemotherapy alone",
+    "Radiotherapy alone"
+   ],
+   "a": 2,
+   "e": "A positive deep margin after piecemeal removal of a polyp containing cancer requires surgical resection. Observation or repeat polypectomy is inadequate; adjuvant therapy alone is not standard."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common site for colorectal polyps in adults?",
+   "marks": 5,
+   "answer": "The rectosigmoid colon is the most common site for colorectal polyps in adults, accounting for about 50% of all polyps."
+  },
+  {
+   "q": "Which histological type of colonic polyp carries the highest risk of progression to cancer?",
+   "marks": 5,
+   "answer": "A tubular adenoma with villous features and high-grade dysplasia carries the highest risk of progression to colorectal cancer."
+  },
+  {
+   "q": "During colonoscopy, what is the recommended technique for removing a pedunculated polyp?",
+   "marks": 5,
+   "answer": "The standard technique is snare polypectomy: place a detachable snare around the stalk, apply electrocautery, and resect the polyp, ensuring the base is fully removed."
+  },
+  {
+   "q": "What is the key clinical feature that distinguishes a cervical polyp from a cervical cancer on speculum examination?",
+   "marks": 5,
+   "answer": "A cervical polyp is a smooth, mobile, pedunculated lesion that bleeds minimally, whereas cervical cancer appears as a fixed, irregular mass with ulceration and may bleed profusely."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathogenesis, clinical features, diagnosis, management and complications of colorectal polyps.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Colorectal polyps arise from mucosal epithelial proliferation, often driven by APC gene mutations and Wnt signalling. Environmental factors such as diet, smoking and chronic inflammation contribute. **Clinical Features (5 marks)** Most polyps are asymptomatic; when symptomatic they cause painless rectal bleeding, altered bowel habits or anemia. Large pedunculated polyps may prolapse. **Diagnosis (5 marks)** Colonoscopy is the gold standard, allowing direct visualization and biopsy. Biopsies are examined for dysplasia. **Management (5 marks)** Polypectomy during colonoscopy removes the lesion; larger or sessile polyps may require endoscopic mucosal resection or surgical excision. Surveillance colonoscopy is scheduled based on polyp size, number and dysplasia. **Complications (5 marks)** Potential complications include post-polypectomy bleeding, perforation, and, if dysplastic, progression to colorectal cancer. Early detection and removal reduce cancer risk."
+  },
+  {
+   "q": "Describe the evaluation and treatment of a cervical polyp in a low-resource setting.",
+   "marks": 20,
+   "answer": "**History and Examination (5 marks)** Ask about postcoital bleeding, dysuria and pelvic pain. Inspect the cervix with a speculum; a cervical polyp appears as a smooth, mobile, pedunculated mass that bleeds minimally. **Diagnosis (5 marks)** Visual inspection and, if available, a cervical smear to rule out dysplasia. In low-resource settings, a clinical diagnosis is often sufficient. **Management (5 marks)** Local excision with a scalpel or cryotherapy; if the polyp is large, a cervical loop electrosurgical excision procedure (LEEP) can be performed. Post-excision, monitor for bleeding and infection. **Follow-up (5 marks)** Reassess in 4–6 weeks; repeat cervical screening in 12 months to detect any missed dysplasia. **Complications (5 marks)** Bleeding, infection, cervical stenosis and, rarely, malignant transformation if dysplasia was present. Prompt removal reduces morbidity and prevents progression.**"
+  }
  ],
  "related": [
-  "Colorectal cancer",
-  "Adenoma‑carcinoma sequence",
-  "Gallbladder carcinoma",
-  "Inflammatory bowel disease",
-  "Schistosomiasis of the colon",
-  "Sickle‑cell disease and biliary disease"
+  "Colorectal polyp",
+  "Endometrial polyp",
+  "Cervical polyp",
+  "Nasal polyp",
+  "Gastric polyp",
+  "Vocal cord polyp",
+  "Uterine fibroid",
+  "Endometrial hyperplasia"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-28",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic examination allow you to differentiate colonic, gallbladder and extra‑intestinal polyps, assess size‑related risk and identify red‑flag features that demand urgent referral.",
-    "b": [
-     "Age, sex and ethnicity – African descent increases schistosomal colonic polyps; FAP presents in teens.",
-     "Duration and change of symptoms – new anaemia, fresh rectal bleeding, or RUQ pain suggests recent growth.",
-     "Bleeding pattern – melena or occult blood points to upper GI or colonic source; bright red blood suggests distal colon.",
-     "Bowel habit change – new constipation or diarrhoea, especially with mucus, raises suspicion for large colonic lesions.",
-     "Weight loss, appetite loss or jaundice – possible malignant transformation or obstructing gallbladder polyp.",
-     "Personal or family history of polyposis syndromes, inflammatory bowel disease, gallstones, sickle‑cell disease or schistosomiasis.",
-     "Medication use – NSAIDs, aspirin, anticoagulants, hormonal contraceptives; note that stopping anticoagulants depends on drug and thrombotic risk.",
-     "Pregnancy status – influences imaging choice and timing of polypectomy."
-    ],
-    "t": [
-     {
-      "a": "Abdominal inspection",
-      "b": "Looks for visible masses, distension or scars; a palpable RUQ mass may suggest a large gallbladder polyp but cannot determine size."
-     },
-     {
-      "a": "Palpation of the abdomen",
-      "b": "Tenderness localises pain; a firm, non‑tender RUQ mass warrants ultrasound; palpation cannot differentiate benign from malignant gallbladder polyps."
-     },
-     {
-      "a": "Digital rectal examination (DRE)",
-      "b": "Detects palpable rectal lesions or blood; a positive DRE indicates lower GI source but cannot measure polyp size."
-     },
-     {
-      "a": "Percussion for shifting dullness",
-      "b": "Assesses ascites which may accompany advanced colorectal cancer; does not detect polyps."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Bowel sounds help identify obstruction; hyperactive sounds suggest partial blockage from a large colonic polyp."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations based on the suspected organ, resource availability and the clinical question. When a test is unavailable, use the next best alternative and refer if needed.",
-    "b": [
-     "Colonoscopy – gold standard for colonic polyps; size measured with open biopsy forceps, morphology (pedunculated vs sessile) and visual classification (Paris). Biopsy required for histology.",
-     "Flexible sigmoidoscopy – useful when full colonoscopy unavailable; evaluates distal colon and rectum.",
-     "Ultrasound of the gallbladder – first‑line for gallbladder polyps; size measured in millimetres, echogenicity, mobility, and presence of stones. ≤5 mm benign, 6‑9 mm watchful, ≥10 mm → cholecystectomy.",
-     "CT abdomen (contrast) – delineates large sessile colonic lesions, assesses extramural spread, and evaluates gallbladder wall invasion when ultrasound equivocal.",
-     "MRI/MRCP – alternative to CT for gallbladder polyps in pregnancy or renal failure; shows polyp morphology and biliary anatomy.",
-     "Stool occult blood test – screens for bleeding; a positive result supports endoscopic evaluation but does not locate the source.",
-     "Serum tumour markers (CEA, CA‑19‑9) – not diagnostic; rising CEA may suggest malignant transformation in known adenomatous polyps.",
-     "Histopathology – determines adenomatous vs hyperplastic, villous component, dysplasia grade, and carcinoma invasion."
-    ],
-    "t": [
-     {
-      "a": "Colonoscopy size measurement",
-      "b": "Answers: What is the polyp size? Size ≥10 mm or villous histology mandates removal and surveillance; <5 mm low risk, 5‑9 mm intermediate."
-     },
-     {
-      "a": "Ultrasound polyp size",
-      "b": "Answers: Is the gallbladder polyp ≥10 mm? ≥10 mm indicates cholecystectomy; 6‑9 mm requires repeat ultrasound in 6‑12 months; ≤5 mm benign."
-     },
-     {
-      "a": "Histology dysplasia grade",
-      "b": "Answers: Is there low‑grade, high‑grade dysplasia or carcinoma? High‑grade dysplasia or carcinoma requires oncologic resection; low‑grade adenoma follows surveillance interval."
-     },
-     {
-      "a": "CT for extramural spread",
-      "b": "Answers: Has the lesion invaded beyond the mucosa? Presence of serosal breach or lymphadenopathy upstages cancer and changes management."
-     },
-     {
-      "a": "Stool occult blood",
-      "b": "Answers: Is there occult GI bleeding? Positive test prompts endoscopic evaluation; negative test does not exclude polyps."
-     },
-     {
-      "a": "When ultrasound unavailable",
-      "b": "Use: Clinical assessment and referral for imaging; if not possible, treat as high‑risk based on size estimation and consider surgical exploration."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates size, morphology and histology for colonic polyps, and size plus imaging features for gallbladder polyps. Staging follows TNM for invasive cancer.",
-    "b": [
-     "Colonic polyp risk categories: <5 mm low risk; 5‑9 mm intermediate; ≥10 mm high risk.",
-     "Histologic risk: hyperplastic (low risk), tubular adenoma (moderate), tubulovillous (higher), villous (>25 % villous) highest malignant potential.",
-     "Dysplasia grade: low‑grade dysplasia – surveillance; high‑grade dysplasia – consider en‑bloc resection or surgery.",
-     "Gallbladder polyp risk: ≤5 mm benign; 6‑9 mm watchful with repeat US 6 months; ≥10 mm or rapid growth → laparoscopic cholecystectomy.",
-     "TNM for colorectal cancer: T1–T4 based on depth of invasion; N0–N2 based on nodal involvement; M0/M1 for distant spread.",
-     "FAP diagnostic criteria: >100 adenomas, usually before age 30, APC gene mutation; cancer risk approaches 100 % by age 40‑50 if untreated.",
-     "Serrated polyposis syndrome: ≥5 serrated polyps proximal to the sigmoid, each ≥5 mm, with at least two ≥10 mm."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several entities mimic polyps clinically or radiologically. Distinguishing features guide appropriate management.",
-    "t": [
-     {
-      "a": "Gallbladder sludge",
-      "b": "Appears as low‑level echogenic material without a discrete mass; moves with patient repositioning, unlike a fixed polyp."
-     },
-     {
-      "a": "Choledochal cyst",
-      "b": "Cystic dilatation of the bile duct seen on US/CT; communicates with biliary tree, whereas polyps are intraluminal protrusions."
-     },
-     {
-      "a": "Inflammatory pseudopolyp (IBD)",
-      "b": "Multiple small sessile lesions in ulcerative colitis; histology shows inflammatory infiltrate without dysplasia, unlike adenomatous polyps."
-     },
-     {
-      "a": "Schistosomal colonic polyp",
-      "b": "Often submucosal, associated with a history of freshwater exposure; biopsy shows granulomas with ova, not dysplastic epithelium."
-     },
-     {
-      "a": "Cervical endocervical polyp",
-      "b": "Presents with vaginal bleeding; visualised on speculum exam, not via GI endoscopy; histology shows endocervical glands."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides clinicians from initial assessment to definitive therapy, surveillance and timely referral, with drug choices tailored to polyp type and patient context.",
-    "b": [
-     "1. Confirm polyp type and risk: size, morphology, histology (adenomatous, villous, hyperplastic) and location (colon, gallbladder, cervix, nasal).",
-     "2. Stabilise the patient: treat anaemia, correct coagulopathy, optimise nutrition and control infection before any procedure.",
-     "3. Endoscopic removal for colonic polyps: cold snare for ≤5 mm sessile or pedunculated lesions; hot snare or EMR for 6‑9 mm lesions; consider piecemeal EMR for ≥10 mm or villous lesions.",
-     "4. Gallbladder polyps ≥10 mm, rapid growth, or symptomatic: laparoscopic cholecystectomy; 6‑9 mm lesions in low‑risk patients may be observed with repeat ultrasound in 6 months.",
-     "5. Cervical polyps: office‑based excision with forceps or loop; send for histology if >1 cm or atypical appearance.",
-     "6. Nasal polyps causing obstruction: intranasal corticosteroid spray; consider short course oral steroids for severe inflammation; surgery (FESS) if refractory.",
-     "7. Post‑procedure monitoring: observe for bleeding, perforation, infection; check haemoglobin 6‑12 h after colonic polypectomy; wound assessment after cholecystectomy.",
-     "8. Escalate/Refer: uncontrolled bleeding, perforation, suspicion of invasive carcinoma, or inability to complete resection in low‑resource setting – refer to tertiary centre."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Pharmacologic adjuncts are used for symptom control, prophylaxis and treatment of complications; awareness of adverse effects prevents harm.",
-    "b": [
-     "Intravenous cefazolin (or ampicillin‑sulbactam) peri‑operative for cholecystectomy – watch for allergic reactions; switch to clindamycin if penicillin allergy.",
-     "Oral ciprofloxacin plus metronidazole after complicated colonic polypectomy with perforation risk – avoid in patients with QT prolongation or severe renal impairment.",
-     "Topical intranasal corticosteroid spray (e.g., fluticasone) – may cause epistaxis; advise gentle technique and humidification.",
-     "Short‑course oral prednisolone for severe nasal polyposis – monitor blood glucose in diabetics and taper to avoid adrenal suppression.",
-     "Iron sucrose IV for iron‑deficiency anaemia pre‑polypectomy – watch for hypotension; give slowly and monitor vitals.",
-     "Proton‑pump inhibitor after gastric polypectomy – reduces ulcer risk; avoid long‑term use in patients with osteoporosis risk."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognising early signs of bleeding, perforation, infection or malignant transformation guides timely escalation.",
-    "b": [
-     "Post‑polypectomy bleeding: fresh rectal bleeding or drop in haemoglobin >2 g/dL within 24 h – apply endoscopic clips or thermal coagulation; if uncontrolled, arrange urgent surgical review.",
-     "Perforation: severe abdominal pain, guarding, tachycardia, peritoneal signs – obtain erect chest X‑ray for free air; immediate surgical consultation for laparoscopic repair.",
-     "Cholecystectomy wound infection: erythema, purulent discharge, fever – start broad‑spectrum antibiotics, culture wound, consider drainage.",
-     "Histology showing high‑grade dysplasia or invasive carcinoma in a resected polyp – refer for oncologic staging (CT abdomen/pelvis, tumour markers) and multidisciplinary team review.",
-     "Persistent nasal obstruction despite steroids, with facial pain or visual changes – suspect sinusitis or fungal infection; obtain CT sinus and refer to ENT."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and contextual factors modify presentation, investigations and therapeutic choices.",
-    "b": [
-     "HIV infection: lower CD4 may impair wound healing; consider prophylactic antibiotics and delay elective polypectomy until CD4 >200 cells/µL if possible.",
-     "Tuberculosis endemic area: granulomatous inflammation can mimic polyps on imaging; obtain tissue biopsy for acid‑fast stain when atypical.",
-     "Severe malnutrition: hypoalbuminaemia increases bleeding risk; correct with oral/IV nutrition before invasive procedures.",
-     "Pregnancy: avoid ionising radiation; use ultrasound for gallbladder polyps, postpone colonoscopy unless urgent, and use cold snare polypectomy if needed in second trimester.",
-     "Diabetes mellitus: steroids for nasal polyps raise glucose; monitor capillary glucose and adjust insulin.",
-     "Herbal remedies (e.g., garlic, ginkgo): may potentiate bleeding; ask patients to stop 1 week before polypectomy.",
-     "Alcohol use disorder: liver dysfunction alters drug metabolism; avoid acetaminophen overdose and adjust antibiotic dosing.",
-     "Renal failure: dose‑adjust cefazolin and avoid NSAIDs for pain control; use renal‑safe contrast if CT needed.",
-     "Elderly frailty: higher perforation risk; favour cold snare for small lesions and consider limited sedation."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches ensure safety and efficacy for vulnerable populations.",
-    "b": [
-     "Children: nasal polyps often associated with cystic fibrosis – obtain sweat test; use low‑dose intranasal steroids; avoid radiation; colonoscopic polypectomy only for symptomatic or large adenomas.",
-     "Pregnancy: gallbladder polyps >10 mm still warrant cholecystectomy in second trimester; use laparoscopic approach with low insufflation pressure; avoid teratogenic drugs.",
-     "Elderly: prioritize minimally invasive techniques; assess frailty (e.g., Clinical Frailty Scale) before anesthesia; use cold snare for ≤5 mm colonic polyps to reduce thermal injury.",
-     "People with HIV: ensure viral suppression; prophylactic antibiotics for invasive procedures; monitor for opportunistic infections that may present as polypoid lesions.",
-     "Low‑resource settings: when endoscopy unavailable, use flexible sigmoidoscopy for distal lesions, refer large or suspicious polyps; rely on ultrasound for gallbladder polyps and repeat at 6‑month intervals if <10 mm."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Colonic polyp size risk: <5 mm low, 5–9 mm intermediate, ≥10 mm high",
-   "Gallbladder polyp: ≤5 mm benign, 6–9 mm watchful, ≥10 mm cholecystectomy",
-   "Adenomatous polyps: 1–2 % malignant, villous >20 %",
-   "Villous histology: 30–40 % dysplasia risk",
-   "Cold snare polypectomy recommended for ≤5 mm sessile lesions",
-   "Hot snare for pedunculated >5 mm",
-   "Endoscopic mucosal resection for large sessile lesions",
-   "FAP: >100 adenomas, nearly 100 % cancer risk by age 40–50",
-   "APC gene mutation in FAP",
-   "MSI-high colorectal cancers linked to Lynch syndrome"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A 55‑year‑old farmer has iron‑deficiency anaemia and a 12‑mm sessile colonic polyp. What is the next step?",
-    "a": "Refer for polypectomy and histology; a 12‑mm polyp is high risk and requires removal.",
-    "hot": true
-   },
-   {
-    "q": "A pregnant woman has a 9‑mm gallbladder polyp on ultrasound. What is the management?",
-    "a": "Observe with serial ultrasounds; 9 mm is below the 10 mm threshold for cholecystectomy.",
-    "hot": true
-   },
-   {
-    "q": "During a colon cancer screening, a 6‑mm hyperplastic polyp is found. What is the follow‑up?",
-    "a": "No surveillance needed; hyperplastic polyps <10 mm have negligible cancer risk.",
-    "hot": true
-   },
-   {
-    "q": "A patient presents with melena and positive occult blood. Endoscopy is unavailable. What is the immediate management?",
-    "a": "Stabilise with fluids and blood transfusion, give tranexamic acid if bleeding is brisk, and arrange transfer to a centre with endoscopy.",
-    "hot": true
-   },
-   {
-    "q": "A 40‑year‑old with ulcerative colitis develops an 8‑mm colonic polyp. What is the surveillance interval?",
-    "a": "Endoscopic surveillance every 1–2 years; polyp size <10 mm but in IBD warrants closer follow‑up.",
-    "hot": true
-   },
-   {
-    "q": "A woman has vaginal bleeding and a small cervical growth. How do you differentiate a polyp from a cervical carcinoma?",
-    "a": "Polyp is soft, mobile, covered by normal epithelium; carcinoma is firm, fixed, may ulcerate. Biopsy confirms.",
-    "hot": true
-   },
-   {
-    "q": "After polypectomy, histology shows low‑grade dysplasia. What is the next step?",
-    "a": "Repeat colonoscopy in 3–5 years; low‑grade dysplasia warrants surveillance but not immediate re‑section.",
-    "hot": true
-   },
-   {
-    "q": "A 60‑year‑old man has a gastric polyp with fundic gland cysts lined by oxyntic cells. What is the most common associated condition?",
-    "a": "Gastric fundic gland polyps are most frequently associated with long‑term proton pump inhibitor use.",
-    "past": true
-   },
-   {
-    "q": "A 38‑year‑old with chronic rhinosinusitis and nasal polyps has severe wheezing after ibuprofen. What is the diagnosis?",
-    "a": "Aspirin‑exacerbated respiratory disease (AERD); NSAIDs trigger bronchospasm in patients with nasal polyps.",
-    "past": true
-   },
-   {
-    "q": "A 28‑year‑old with recurrent wheeze and nasal polyps worsens with pain medication. What is the likely drug to avoid?",
-    "a": "NSAIDs, especially aspirin, should be avoided in patients with AERD.",
-    "past": true
-   },
-   {
-    "q": "A 55‑year‑old has a pedunculated polyp removed; histology shows well‑differentiated adenocarcinoma confined to the stalk. What is the prognosis?",
-    "a": "Excellent; clear margins and no vascular invasion mean low recurrence risk.",
-    "past": true
-   },
-   {
-    "q": "A 65‑year‑old has a large sessile villous polyp in the sigmoid colon. What is the key clinical feature?",
-    "a": "High malignant potential; villous architecture and size ≥10 mm increase cancer risk.",
-    "past": true
-   },
-   {
-    "q": "A 25‑year‑old male with >150 adenomatous polyps and family history of early colon cancer. What syndrome?",
-    "a": "Familial adenomatous polyposis; APC gene mutation.",
-    "past": true
-   },
-   {
-    "q": "A 40‑year‑old with colorectal adenocarcinoma has MSI‑high tumour. What hereditary syndrome?",
-    "a": "Lynch syndrome (hereditary non‑polyposis colorectal cancer).",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 55‑year‑old farmer has a 12‑mm sessile colonic polyp. Which is the most appropriate next step?",
-    "o": [
-     "Observe for 6 months",
-     "Start aspirin prophylaxis",
-     "Schedule CT colonography",
-     "Refer for polypectomy"
-    ],
-    "a": 3,
-    "e": "Polyp >10 mm requires removal"
-   },
-   {
-    "q": "A 9‑mm gallbladder polyp is found in a pregnant woman. What is the recommended management?",
-    "o": [
-     "Observation with serial US",
-     "Cholecystectomy",
-     "Immediate ERCP",
-     "Start anticoagulation"
-    ],
-    "a": 0,
-    "e": "<10 mm polyp can be observed"
-   },
-   {
-    "q": "Which histology is most associated with malignant transformation in colonic polyps?",
-    "o": [
-     "Hyperplastic",
-     "Adenomatous",
-     "Inflammatory",
-     "Granulomatous"
-    ],
-    "a": 1,
-    "e": "Adenomatous polyps have dysplasia risk"
-   },
-   {
-    "q": "Which of the following is NOT a risk factor for colorectal adenoma?",
-    "o": [
-     "High protein diet",
-     "Smoking",
-     "Inflammatory bowel disease",
-     "Low fibre diet"
-    ],
-    "a": 0,
-    "e": "High protein diet not established risk"
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 45‑year‑old man presents with painless rectal bleeding and a 7‑mm sessile polyp found on colonoscopy. He has a history of ulcerative colitis.",
-    "qs": [
-     {
-      "q": "What is the surveillance interval for this patient?",
-      "a": "Endoscopic surveillance every 1–2 years due to UC and polyp size <10 mm."
-     },
-     {
-      "q": "Which histology would change management?",
-      "a": "Villous or high‑grade dysplasia would prompt earlier surveillance or re‑section."
-     },
-     {
-      "q": "What lifestyle modification could reduce polyp risk?",
-      "a": "Increase dietary fibre, stop smoking, and maintain a healthy weight."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming all polyps <10 mm are benign; villous histology raises risk",
-   "Treating 9‑mm gallbladder polyp with cholecystectomy unnecessarily",
-   "Using hot snare for all ≤5 mm sessile lesions",
-   "Ignoring NSAID avoidance in patients with nasal polyps",
-   "Overlooking the need for surveillance in IBD patients with small polyps",
-   "Misreading ultrasound size due to caliper error",
-   "Failing to differentiate hyperplastic from adenomatous polyps",
-   "Not recognising that FAP patients need annual colonoscopy"
-  ],
-  "exam": [
-   "A 55‑year‑old farmer has iron‑deficiency anaemia and a 12‑mm sessile colonic polyp. What is the next step? — Refer for polypectomy and histology; a 12‑mm polyp is high risk and requires removal.",
-   "A pregnant woman has a 9‑mm gallbladder polyp on ultrasound. What is the management? — Observe with serial ultrasounds; 9 mm is below the 10 mm threshold for cholecystectomy.",
-   "During a colon cancer screening, a 6‑mm hyperplastic polyp is found. What is the follow‑up? — No surveillance needed; hyperplastic polyps <10 mm have negligible cancer risk.",
-   "A patient presents with melena and positive occult blood. Endoscopy is unavailable. What is the immediate management? — Stabilise with fluids and blood transfusion, give tranexamic acid if bleeding is brisk, and arrange transfer to a centre with endoscopy.",
-   "A 40‑year‑old with ulcerative colitis develops an 8‑mm colonic polyp. What is the surveillance interval? — Endoscopic surveillance every 1–2 years; polyp size <10 mm but in IBD warrants closer follow‑up.",
-   "A woman has vaginal bleeding and a small cervical growth. How do you differentiate a polyp from a cervical carcinoma? — Polyp is soft, mobile, covered by normal epithelium; carcinoma is firm, fixed, may ulcerate. Biopsy confirms.",
-   "After polypectomy, histology shows low‑grade dysplasia. What is the next step? — Repeat colonoscopy in 3–5 years; low‑grade dysplasia warrants surveillance but not immediate re‑section.",
-   "A 60‑year‑old man has a gastric polyp with fundic gland cysts lined by oxyntic cells. What is the most common associated condition? — Gastric fundic gland polyps are most frequently associated with long‑term proton pump inhibitor use.",
-   "A 38‑year‑old with chronic rhinosinusitis and nasal polyps has severe wheezing after ibuprofen. What is the diagnosis? — Aspirin‑exacerbated respiratory disease (AERD); NSAIDs trigger bronchospasm in patients with nasal polyps.",
-   "A 28‑year‑old with recurrent wheeze and nasal polyps worsens with pain medication. What is the likely drug to avoid? — NSAIDs, especially aspirin, should be avoided in patients with AERD.",
-   "A 55‑year‑old has a pedunculated polyp removed; histology shows well‑differentiated adenocarcinoma confined to the stalk. What is the prognosis? — Excellent; clear margins and no vascular invasion mean low recurrence risk.",
-   "A 65‑year‑old has a large sessile villous polyp in the sigmoid colon. What is the key clinical feature? — High malignant potential; villous architecture and size ≥10 mm increase cancer risk.",
-   "A 25‑year‑old male with >150 adenomatous polyps and family history of early colon cancer. What syndrome? — Familial adenomatous polyposis; APC gene mutation.",
-   "A 40‑year‑old with colorectal adenocarcinoma has MSI‑high tumour. What hereditary syndrome? — Lynch syndrome (hereditary non‑polyposis colorectal cancer)."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-15",
-  "checked": "2026-11-15",
-  "trimmed": 5
- }
+ "kind": "pathology",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

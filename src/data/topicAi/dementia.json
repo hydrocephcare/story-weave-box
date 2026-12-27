@@ -1,142 +1,526 @@
 {
  "medical": true,
+ "clinicalScope": "Dementia in adults, typically over 60, presenting with progressive cognitive decline impairing daily function, commonly seen in East African hospital settings.",
+ "title": "Dementia",
  "subject": "Medicine",
- "summary": "Dementia is a progressive decline in cognition that interferes with daily life. It is diagnosed by history, exam, and supported by imaging and biomarkers, and managed by treating reversible causes and providing supportive care.",
+ "summary": "Dementia is a gradual loss of memory and thinking skills so severe that it affects daily life. Technically, it is acquired neurocognitive decline in multiple domains—memory, language, executive function, and visuospatial ability—occurring in clear consciousness and persisting at least six months, interfering with independence.",
  "aka": [
   "Major neurocognitive disorder",
-  "Alzheimer’s disease (most common type)"
+  "Senile dementia (archaic)",
+  "Chronic brain syndrome (archaic)"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Progressive cognitive decline in 2+ domains impairing function, with clear consciousness."
+  },
+  {
+   "a": "Commonest cause",
+   "b": "Alzheimer disease accounts for 60–70% worldwide; vascular dementia is second."
+  },
+  {
+   "a": "Key bedside test",
+   "b": "MMSE or MoCA screens cognition; Mini-Cog is useful in low-resource settings."
+  },
+  {
+   "a": "Reversible causes",
+   "b": "Always exclude B12 deficiency, hypothyroidism, neurosyphilis, depression, and subdural haematoma."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Dementia is a persistent, progressive impairment of memory and other cognitive domains that causes functional decline. Diagnosis follows DSM‑5 criteria: cognitive decline >3 months, impairment in at least two domains, and functional loss.",
+   "h": "Definition and classification",
+   "p": "Dementia is a clinical syndrome of acquired, progressive cognitive decline sufficient to impair social or occupational function, occurring in a clear sensorium. The DSM-5 term is major neurocognitive disorder.",
    "b": [
-    "History of gradual decline",
-    "Cognitive testing (MMSE, MoCA)",
-    "Functional assessment (ADLs)"
+    "Alzheimer disease is the commonest cause, characterised by early episodic memory loss and progressive cortical atrophy, especially hippocampal and temporal.",
+    "Vascular dementia follows stepwise decline linked to cerebrovascular disease; multi-infarct pattern on imaging supports the diagnosis.",
+    "Lewy body dementia features fluctuating cognition, visual hallucinations, and parkinsonism; patients show marked neuroleptic sensitivity.",
+    "Frontotemporal dementia presents earlier (age 45–65) with behavioural disinhibition or language decline rather than prominent memory loss.",
+    "Dementia with Parkinson disease: parkinsonism precedes cognitive decline by at least one year, distinguishing it from Lewy body dementia.",
+    "Mixed dementia (Alzheimer plus vascular pathology) is common in elderly patients with cardiovascular risk factors."
    ],
    "t": [
     {
+     "a": "CDR (Clinical Dementia Rating)",
+     "b": "Stages severity: 0.5 very mild, 1 mild, 2 moderate, 3 severe; guides care planning and prognosis."
+    },
+    {
      "a": "MMSE",
-     "b": "Screen for global cognition; score <24 suggests dementia"
-    },
-    {
-     "a": "MoCA",
-     "b": "Detect mild cognitive impairment; score <26 indicates impairment"
-    },
-    {
-     "a": "Brain MRI",
-     "b": "Rule out structural lesions, vascular disease, or hydrocephalus"
-    },
-    {
-     "a": "CSF Aβ42, total tau, p-tau",
-     "b": "Support Alzheimer’s pathology; low Aβ42 and high tau suggest AD"
-    },
-    {
-     "a": "Serum B12, TSH, RPR, HIV, hepatitis B/C",
-     "b": "Identify reversible causes"
+     "b": "Scores 0–30; below 24 suggests dementia but education and language affect cutoffs."
     }
    ]
   },
   {
+   "h": "Epidemiology",
+   "p": "Dementia prevalence rises sharply with age, doubling approximately every five years after 60. Low-resource settings bear a disproportionate burden with limited diagnostic and care infrastructure.",
+   "b": [
+    "Globally, an estimated 55 million people live with dementia; two-thirds reside in low-income and middle-income countries.",
+    "In Kenya and East Africa, prevalence estimates are limited but hospital-based studies suggest substantial underdiagnosis due to stigma and lack of screening tools.",
+    "Age is the strongest risk factor; prevalence exceeds 10% in those aged 75 and above in many populations.",
+    "Education level inversely correlates with dementia risk; low literacy confounds cognitive screening and delays diagnosis.",
+    "HIV-associated neurocognitive disorder remains relevant in sub-Saharan Africa, particularly in untreated or late-presenting patients.",
+    "Modifiable risk factors include hypertension, diabetes, smoking, hearing loss, depression, and traumatic brain injury."
+   ],
+   "t": [
+    {
+     "a": "WHO risk factor project",
+     "b": "Identifies 12 modifiable risk factors accounting for approximately 40% of dementia cases globally."
+    }
+   ]
+  },
+  {
+   "h": "Biological, psychological and social causes",
+   "p": "Dementia arises from diverse neuropathologies that converge on cortical and subcortical neuronal loss. Social and psychological factors modify risk and presentation.",
+   "b": [
+    "Alzheimer disease: extracellular amy-beta plaques and intracellular neurofibrillary tangles of hyperphosphorylated tau cause progressive cortical atrophy.",
+    "Vascular dementia: strategic infarcts or white matter ischaemia disrupt cortical-subcortical circuits, producing stepwise executive dysfunction.",
+    "Lewy body dementia: intracellular alpha-synuclein (Lewy bodies) in cortex cause fluctuating attention and visual hallucinations.",
+    "Neurosyphilis, common in resource-limited settings, causes meningovascular dementia treatable with penicillin if caught early.",
+    "HIV encephalopathy: untreated HIV leads to subcortical cognitive impairment via viral-mediated neuroinflammation and macrophage activation.",
+    "Depression (pseudodementia) mimics dementia with poor concentration and psychomotor retardation but is reversible with treatment."
+   ],
+   "t": [
+    {
+     "a": "RPR/VDRL and CSF",
+     "b": "Screens for neurosyphilis; reactive CSF VDRL confirms; treatable cause of dementia."
+    },
+    {
+     "a": "Thyroid function tests",
+     "b": "Hypothyroidism causes reversible cognitive slowing; check TSH in all dementia workups."
+    }
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Dementia presents insidiously with memory loss and functional decline. Core cognitive domains affected include episodic memory, executive function, language, and visuospatial ability.",
+   "b": [
+    "Early Alzheimer disease: impaired episodic memory—repeating questions, misplacing items, forgetting recent conversations while retaining remote memories.",
+    "Vascular dementia: executive dysfunction predominates—poor planning, apathy, gait disturbance, and stepwise worsening after strokes.",
+    "Lewy body dementia: fluctuating alertness, well-formed visual hallucinations, REM sleep behaviour disorder, and parkinsonian rigidity.",
+    "Frontotemporal dementia: early disinhibition, loss of empathy, compulsive behaviours, or progressive non-fluent aphasia.",
+    "Late features across all types: incontinence, weight loss, inability to manage finances, wandering, and speech mutism.",
+    "Neuropsychiatric symptoms include agitation, sundowning (worsening confusion in evening), delusions of theft, and sleep-wake cycle disruption."
+   ],
+   "t": [
+    {
+     "a": "Mini-Cog",
+     "b": "Three-word recall plus clock draw; score 0–5; screens dementia in 3 minutes, validated in low-literacy settings."
+    },
+    {
+     "a": "ADL/IADL assessment",
+     "b": "Confirms functional impairment distinguishing dementia from mild cognitive impairment; guides severity staging."
+    }
+   ]
+  },
+  {
+   "h": "Mental state examination and risk assessment",
+   "p": "A structured mental state examination confirms cognitive decline and identifies reversible contributors such as depression or delirium.",
+   "b": [
+    "Screen cognition with MMSE or MoCA; MMSE below 27 suggests impairment, though education level must be considered.",
+    "Assess orientation, registration, attention, recall, language, praxis, and executive function systematically during the examination.",
+    "Distinguish delirium (acute onset, fluctuating attention) from dementia (gradual progressive decline over months to years).",
+    "Screen for depression using PHQ-9 or similar tool; pseudodementia from severe depression can mimic and reverse with treatment.",
+    "Assess activities of daily living (ADLs) and instrumental ADLs to quantify functional impact and guide care planning.",
+    "Evaluate risk: wandering, self-neglect, falls, aggression, elopement, and carer burnout or safety concerns at home."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations identify reversible causes, support the diagnosis, and help differentiate dementia subtypes when imaging is available.",
+   "b": [
+    "Full blood count, urea, electrolytes, glucose, liver function, thyroid function, and syphilis serology exclude reversible metabolic causes.",
+    "Vitamin B12 and folate deficiency are treatable causes of cognitive impairment; always measure before attributing decline to dementia.",
+    "Neuroimaging (CT or MRI) identifies structural lesions, normal pressure hydrocephalus, strokes, or patterns of atrophy.",
+    "HIV testing is essential in high-prevalence settings as HIV-associated neurocognitive disorder is a treatable cause.",
+    "MMSE below 27 suggests cognitive impairment; MoCA above 26 is normal, adjusting for education and language.",
+    "Clinical Dementia Rating (CDR) stages severity: 0.5 very mild, 1 mild, 2 moderate, 3 severe dementia."
+   ],
+   "t": [
+    {
+     "a": "Full blood count and metabolic panel",
+     "b": "Excludes anaemia, uraemia, hypoglycaemia, hepatic failure as reversible causes of confusion."
+    },
+    {
+     "a": "Thyroid function tests",
+     "b": "Hypothyroidism and hyperthyroidism can both cause cognitive decline; abnormal results indicate treatable cause."
+    },
+    {
+     "a": "Vitamin B12 and folate",
+     "b": "Low levels confirm deficiency-related cognitive impairment reversible with replacement therapy."
+    },
+    {
+     "a": "HIV serology and CD4 count",
+     "b": "Identifies HIV-associated neurocognitive disorder, especially when CD4 is low or viral suppression absent."
+    },
+    {
+     "a": "Syphilis serology (VDRL/TPHA)",
+     "b": "Positive result suggests neurosyphilis as a treatable cause of dementia in endemic areas."
+    },
+    {
+     "a": "CT or MRI brain",
+     "b": "Shows atrophy patterns, infarcts, hydrocephalus, space-occupying lesions, or normal pressure hydrocephalus."
+    },
+    {
+     "a": "MMSE or MoCA",
+     "b": "Quantifies cognitive impairment severity and tracks progression over time when repeated."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Cognitive decline has many causes; distinguishing reversible from irreversible conditions is the critical first step in management.",
+   "b": [
+    "Alzheimer disease: insidious memory-predominant decline, most common cause; hippocampal atrophy on imaging supports diagnosis.",
+    "Vascular dementia: stepwise decline, focal neurological signs, evidence of cerebrovascular disease on imaging.",
+    "Normal pressure hydrocephalus: gait apraxia, urinary incontinence, and cognitive decline; may respond to shunting.",
+    "Depression (pseudodementia): patient reports deficits, gives 'don't know' answers, mood low; reverses with antidepressants.",
+    "Delirium: acute fluctuating consciousness and inattention; always look for infection, metabolic disturbance, or drug causes.",
+    "HIV-associated neurocognitive disorder: subcortical pattern with psychomotor slowing; requires antiretroviral therapy."
+   ]
+  },
+  {
    "h": "Severity and staging",
-   "p": "The Clinical Dementia Rating (CDR) stages dementia from 0 (no impairment) to 3 (severe). Staging guides prognosis and care planning.",
+   "p": "Staging guides management, care planning, and prognosis; the Clinical Dementia Rating is the standard clinical tool.",
    "b": [
-    "CDR 0: Normal",
-    "CDR 0.5: Very mild",
-    "CDR 1: Mild",
-    "CDR 2: Moderate",
-    "CDR 3: Severe"
+    "CDR 0.5 (questionable/very mild): subtle memory complaints, intact independence, normal or borderline cognitive testing.",
+    "CDR 1 (mild): clear cognitive deficits on testing, early work or social difficulties, still independently living.",
+    "CDR 2 (moderate): needs supervision for complex tasks, impaired ADLs such as managing finances or transport.",
+    "CDR 3 (severe): requires constant supervision, loss of language, incontinence, total dependence for all ADLs.",
+    "Functional staging complements CDR: ability to cook, manage money, bathe, dress, and toilet independently.",
+    "Track progression by repeating cognitive scores and CDR every 6 to 12 months to monitor decline rate."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, treatable causes must be excluded first. The most common causes are Alzheimer’s disease, vascular dementia, and infectious or metabolic disorders.",
+   "h": "Management, step by step",
+   "p": "Dementia management in low-resource settings follows a stepwise approach: identify reversible causes, start symptomatic drugs, then layer on non-pharmacological support and caregiver education.",
    "b": [
-    "Sickle cell disease complications"
+    "Step one: confirm dementia with history from informant, cognitive testing (MMSE or MoCA), and functional assessment of activities of daily living.",
+    "Step two: screen for reversible causes — check full blood count, thyroid function, syphilis serology, vitamin B12, malaria rapid test, and brain imaging if available.",
+    "Step three: start cholinesterase inhibitor (donepezil preferred where formulary access is limited) for Alzheimer-type dementia once reversible causes are excluded.",
+    "Step four: add memantine for moderate to severe Alzheimer disease or mixed dementia; can be combined with donepezil in later stages.",
+    "Step five: manage behavioural and psychological symptoms with non-drug approaches first — structured routines, music therapy, caregiver re-education, and environmental modification.",
+    "Step six: arrange regular review every three to six months, reassess cognition and function, and update the care plan with family and community support structures."
+   ],
+   "t": [
+    {
+     "a": "MMSE",
+     "b": "Screens cognitive domains; score 24 or more suggests normal, 18 to 23 mild, 10 to 17 moderate, less than 10 severe dementia"
+    },
+    {
+     "a": "MoCA",
+     "b": "More sensitive for mild cognitive impairment; score below 26 is abnormal after adjusting for education and age"
+    },
+    {
+     "a": "CDR (Clinical Dementia Rating)",
+     "b": "Stages severity: 0 normal, 0.5 very mild, 1 mild, 2 moderate, 3 severe; guides management intensity"
+    }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report memory loss, confusion, and difficulty with familiar tasks. Early signs include word-finding difficulty and impaired executive function.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Two classes treat cognitive symptoms: cholinesterase inhibitors for mild to moderate disease and memantine for moderate to severe disease. Antipsychotics are reserved for severe behavioural disturbance.",
    "b": [
-    "Behavioral changes (apathy, agitation)"
+    "Donepezil: acetylcholinesterase inhibitor; once-daily dosing; half-life about 70 hours; metabolised by CYP3A4 and CYP2D6; monitor heart rate and weight.",
+    "Rivastigmine: inhibits both acetylcholinesterase and butyrylcholinesterase; available as patch reducing GI side effects; metabolised by carboxylesterase, not CYP enzymes.",
+    "Galantamine: acetylcholinesterase inhibitor with allosteric nicotinic receptor modulation; metabolised by CYP2D6 and CYP3A4; monitor for bradycardia and gastrointestinal intolerance.",
+    "Memantine: NMDA receptor antagonist; blocks excess glutamate excitotoxicity; renally excreted; half-life 60 to 80 hours; monitor for dizziness and hallucination.",
+    "Adverse effects of cholinesterase inhibitors: bradycardia, syncope, gastrointestinal upset, weight loss, vivid dreams, and urinary urgency; contraindicated in asthma, cardiac conduction defects.",
+    "Antipsychotics (risperidone, haloperidol): reserved for aggression or psychosis; increased stroke and mortality risk in dementia; use lowest effective duration; monitor QT interval."
+   ],
+   "t": [
+    {
+     "a": "Cholinesterase inhibitors",
+     "b": "Increase synaptic acetylcholine by blocking its breakdown; benefit cognition modestly for 6 to 12 months before plateau"
+    },
+    {
+     "a": "Memantine",
+     "b": "Reduces glutamate excitotoxicity by partial NMDA blockade; tolerated in moderate-severe disease where cholinesterase inhibitors lose efficacy"
+    }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use a stepwise approach: basic labs, imaging, and specific biomarkers when available. When tests are unavailable, rely on clinical judgment and simple tools.",
+   "h": "Complications and red flags",
+   "p": "Dementia carries medical, psychiatric, and social complications. Recognising red flags prevents avoidable admissions and guides urgent action in resource-limited settings.",
    "b": [
-    "Functional assessment tools"
+    "Falls and fractures: due to gait apraxia, poor lighting, and sedating medications; assess home environment and review polypharmacy at every visit.",
+    "Malnutrition and dehydration: apraxia of eating, forgetting meals, or inability to prepare food; monitor weight and offer supervised meals.",
+    "Aspiration pneumonia: late-stage dysphagia increases risk; position upright during meals and consider texture-modified diet where available.",
+    "Wandering and elopement: patient leaves home and gets lost; register with community leaders and use identification bracelets.",
+    "Delirium superimposed on dementia: acute confusion, fluctuating attention, and inattention signal infection, dehydration, or drug toxicity — investigate urgently.",
+    "Caregiver burnout and depression: family carbers develop anxiety and depression; arrange respite, support groups, and educate about realistic expectations."
+   ],
+   "t": [
+    {
+     "a": "Acute confusion in dementia",
+     "b": "Sudden worsening with fluctuating consciousness suggests delirium; look for infection, electrolyte disturbance, or medication side effects as precipitants"
+    }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Red flags suggest urgent evaluation or alternative diagnosis. Complications include falls, malnutrition, and delirium.",
+   "h": "Special groups",
+   "p": "Certain populations require modified approaches to dementia diagnosis and management due to different aetiologies, drug metabolism, or competing comorbidities.",
    "b": [
-    "Weight loss"
+    "HIV-associated neurocognitive disorder: occurs in advanced HIV; start or optimise antiretroviral therapy; cognitive profile is subcortical with slowed processing and executive dysfunction.",
+    "Older people: higher risk of bradycardia and syncope from cholinesterase inhibitors; start low, titrate slowly, and monitor pulse at each visit.",
+    "Kidney disease: memantine accumulates when creatinine clearance is below 30; reduce frequency; cholinesterase inhibitors are safer as hepatic metabolism predominates.",
+    "Liver disease: avoid or use caution with donepezil and galantamine due to hepatic CYP metabolism; rivastigmine patch may be preferable.",
+    "Pregnancy and breastfeeding: dementia is rare in young women; cholinesterase inhibitors and memantine are not established as safe — avoid unless clearly life-saving.",
+    "Youth-onset dementia: consider HIV, neurosyphilis, Wilson disease, or Huntington disease; investigations must target these specific reversible or genetic causes."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat reversible causes first, then provide disease‑specific therapy and supportive care. Pharmacologic options target cholinergic deficits and glutamatergic excess.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Dementia is a progressive decline in memory and thinking that interferes with daily life. Some causes can be treated or slowed, while others require long-term supportive care.",
    "b": [
-    "Regular monitoring for side effects (GI, bradycardia)"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular reassessment of cognition, function, and caregiver burden is essential. Prevention focuses on vascular risk control and early treatment of reversible causes.",
-   "b": [
-    "Screen for depression and anxiety"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several conditions mimic dementia; distinguishing them is critical for appropriate treatment.",
-   "b": [
-    "Thyroid dysfunction"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some investigations may be falsely normal or abnormal, especially in low‑resource settings.",
-   "b": [
-    "HIV serology may be negative in early infection"
+    "Primary prevention: control blood pressure, diabetes, cholesterol; avoid head injury; stay physically and socially active.",
+    "Secondary prevention: treat depression, hearing loss, vitamin B12 deficiency and thyroid disease early to protect cognition.",
+    "Tertiary prevention: support carers, maintain mobility, prevent falls, pressure injuries, malnutrition and aspiration pneumonia.",
+    "Vaccination: influenza and pneumococcal vaccines reduce infections that worsen confusion in older adults.",
+    "Screening: use MMSE or MoCA when memory decline is reported; repeat testing tracks progression over time.",
+    "Public health: community education reduces stigma and helps families seek assessment earlier in low-resource settings."
+   ],
+   "t": [
+    {
+     "a": "MMSE",
+     "b": "Screening test; score 24 or more is normal, lower scores suggest cognitive impairment but do not diagnose dementia alone."
+    },
+    {
+     "a": "MoCA",
+     "b": "More sensitive for mild impairment; score 26 or more is normal, lower scores suggest possible dementia."
+    },
+    {
+     "a": "CDR",
+     "b": "Clinical Dementia Rating stages severity from 0 normal to 3 severe based on cognition and function."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid cognitive decline, new focal neurological signs, severe agitation, unexplained weight loss, or sudden worsening of symptoms"
+  "Sudden confusion or rapid decline",
+  "New weakness or speech difficulty",
+  "Falls with injury",
+  "Inability to eat or drink",
+  "Severe agitation or aggression",
+  "Thoughts of self-harm",
+  "Fever with new confusion"
  ],
  "faq": [
   {
-   "q": "Can dementia be cured?",
-   "a": "No, but reversible causes can be treated and disease‑specific drugs can slow progression."
+   "q": "What is dementia?",
+   "a": "A progressive decline in memory and thinking that interferes with daily life and independence."
   },
   {
-   "q": "What is pseudodementia?",
-   "a": "Cognitive decline from severe mood disorder that improves with psychiatric treatment."
+   "q": "Is dementia the same as delirium?",
+   "a": "No. Delirium starts suddenly and fluctuates; dementia develops gradually over months to years."
   },
   {
-   "q": "Is normal pressure hydrocephalus a type of dementia?",
-   "a": "It presents with dementia, gait disturbance, and urinary incontinence; it is treatable with shunting."
+   "q": "Can dementia be reversed?",
+   "a": "Only when caused by a treatable condition such as depression, vitamin deficiency, thyroid disease, or normal pressure hydrocephalus; most degenerative dementias are not reversible."
+  },
+  {
+   "q": "What tests are used?",
+   "a": "Cognitive testing such as MMSE or MoCA, functional assessment of daily activities, blood tests, and brain imaging when available."
+  },
+  {
+   "q": "What is normal pressure hydrocephalus?",
+   "a": "A treatable cause of dementia with the triad of gait disturbance, urinary incontinence, and cognitive decline."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for dementia and how you would differentiate it from pseudodementia.",
-  "List the first‑line pharmacologic treatments for Alzheimer’s disease and justify their use.",
-  "Describe the work‑up you would perform for a patient with suspected vascular dementia in a low‑resource setting."
+  "How do you distinguish dementia from delirium? — Dementia has gradual onset and stable course; delirium has acute onset, fluctuating attention, and often a reversible trigger.",
+  "What is pseudodementia? — Cognitive impairment caused by severe mood disorder that mimics dementia and may improve with treatment of the mood disorder.",
+  "Which clinical triad suggests normal pressure hydrocephalus? — Gait disturbance, urinary incontinence, and dementia.",
+  "What is the CDR scale used for? — Staging dementia severity from normal to severe using cognition and function.",
+  "Why is it important to assess activities of daily living? — To determine functional impact and severity of cognitive decline.",
+  "Which reversible causes should be sought before diagnosing degenerative dementia? — Depression, vitamin deficiency, thyroid disease, normal pressure hydrocephalus, and medication effects.",
+  "How does vascular dementia differ from Alzheimer disease? — Vascular dementia often follows stroke or stepwise decline with focal signs; Alzheimer disease has gradual progressive memory loss.",
+  "What does MMSE or MoCA measure? — Brief cognitive screening across memory, orientation, language, attention, and visuospatial function.",
+  "Why avoid anticholinergic medicines in dementia? — They can worsen cognition and delirium.",
+  "What should be included in a dementia work-up in a low-resource setting? — History from patient and informant, cognitive testing, functional assessment, basic blood tests, and imaging if available."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68-year-old woman presents with progressive memory loss over 18 months. She has atrial fibrillation, poorly controlled hypertension, and stepwise cognitive decline with focal neurological signs on examination. Which mechanism best explains her dementia?",
+   "o": [
+    "Accumulation of extracellular amyloid-beta plaques",
+    "Chronic cerebral hypoperfusion causing strategic infarcts",
+    "Lewy body deposition in the cortex and limbic system",
+    "Tau protein neurofibrillary tangles spreading through the entorhinal cortex",
+    "Deficiency of acetylcholine in the nucleus basalis of Meynert"
+   ],
+   "a": 1,
+   "e": "Stepwise decline with focal signs and vascular risk factors indicates vascular dementia from strategic infarcts. Amyloid plaques indicate Alzheimer disease. Lewy bodies indicate dementia with Lewy bodies. Tau tangles occur in Alzheimer disease. Cholinergic deficiency is a feature of Alzheimer disease but is not the primary mechanism here."
+  },
+  {
+   "q": "A 72-year-old man with known dementia presents with acute confusion, visual hallucinations, fluctuating attention, and parkinsonism that began over two weeks. Which investigation is most useful to confirm the suspected diagnosis?",
+   "o": [
+    "MRI brain showing medial temporal lobe atrophy",
+    "Single-photon emission CT showing reduced dopamine transporter uptake in the basal ganglia",
+    "Lumbar puncture showing elevated opening pressure",
+    "Thyroid function tests and vitamin B12 level",
+    "CT head showing communicating hydrocephalus"
+   ],
+   "a": 1,
+   "e": "Fluctuating cognition, visual hallucinations, and parkinsonism suggest dementia with Lewy bodies. SPECT or DaTscan shows reduced dopaminergic uptake in the striatum, supporting the diagnosis. Medial temporal atrophy suggests Alzheimer disease. Elevated opening pressure suggests normal pressure hydrocephalus. Thyroid and B12 screen reversible causes but do not confirm Lewy body disease."
+  },
+  {
+   "q": "A 65-year-old woman with advanced dementia is started on an oral cholinesterase inhibitor. After two weeks she develops bradycardia, syncope, and worsening urinary incontinence. Which mechanism explains these adverse effects?",
+   "o": [
+    "Excess dopaminergic activity in the mesolimbic pathway",
+    "Anticholinergic effects blocking muscarinic receptors in the bladder",
+    "Increased parasympathetic tone causing excessive muscarinic stimulation",
+    "Serotonin syndrome affecting autonomic control",
+    "Histamine H1 receptor blockade causing sedation and hypotension"
+   ],
+   "a": 2,
+   "e": "Cholinesterase inhibitors increase acetylcholine at all muscarinic receptors, causing excess parasympathetic tone: bradycardia, syncope, and worsened urinary incontinence. Anticholinergic effects would cause the opposite. Dopaminergic excess and serotonin syndrome do not fit the drug class. H1 blockade is not the primary mechanism of cholinesterase inhibitors."
+  },
+  {
+   "q": "A 60-year-old man from rural Kenya presents with progressive memory loss, personality change, and new-onset seizures over 4 months. He has a history of a skin rash 3 months ago that resolved spontaneously. Serum testing reveals positive VDR IgM antibodies and CSF PCR is positive for the target virus. Which investigation finding confirms the diagnosis?",
+   "o": [
+    "CSF showing lymphocytic pleocytosis with elevated protein",
+    "Positive herpes simplex virus PCR in cerebrospinal fluid",
+    "Positive Varicella Zoster Virus IgM in serum with compatible CSF PCR",
+    "Positive Toxoplasma gondii IgG in serum",
+    "Brain biopsy showing Cowdry type A intranuclear inclusions"
+   ],
+   "a": 2,
+   "e": "Rash preceding encephalitis with positive VZV IgM and CSF PCR confirms Varicella Zoster Virus encephalitis, a treatable cause of cognitive decline. HSV encephalitis typically presents more acutely with temporal lobe involvement. Toxoplasmosis is more common in immunocompromised patients. Cowdry type A inclusions are characteristic of HSV, not VZV, though both are herpesviruses."
+  },
+  {
+   "q": "A 74-year-old woman with moderate Alzheimer disease has a Mini-Mental State Examination score of 14 out of 30. She is independent with eating but needs help with bathing, dressing, and medication management. According to the Clinical Dementia Rating scale, which stage best describes her condition?",
+   "o": [
+    "CDR 0.5 – very mild dementia",
+    "CDR 1 – mild dementia",
+    "CDR 2 – moderate dementia",
+    "CDR 3 – severe dementia",
+    "CDR 0 – no cognitive impairment"
+   ],
+   "a": 1,
+   "e": "A CDR of 1 (mild) corresponds to MMSE scores typically in the mild range with some functional impairment in complex tasks. CDR 0.5 is very mild with minimal functional impact. CDR 2 (moderate) involves greater dependence in basic ADLs. CDR 3 (severe) involves total dependence. An MMSE of 14 with partial ADL dependence fits mild dementia (CDR 1) on the boundary, but the preserved independence with eating supports CDR 1 rather than CDR 2."
+  },
+  {
+   "q": "A 78-year-old has gradual memory decline over two years with impaired daily function. Which is the most appropriate initial management step?",
+   "o": [
+    "Start donepezil immediately",
+    "Assess reversible causes and functional status",
+    "Order brain biopsy",
+    "Begin antipsychotic therapy",
+    "Advise admission to long-term care"
+   ],
+   "a": 1,
+   "e": "Dementia management begins with identifying treatable causes and assessing activities of daily living before considering drugs or placement."
+  },
+  {
+   "q": "A patient with dementia develops visual hallucinations, parkinsonism and fluctuating alertness. Which drug class should be avoided?",
+   "o": [
+    "Cholinesterase inhibitors",
+    "Typical antipsychotics",
+    "Antidepressants",
+    "Memantine",
+    "Vitamin supplements"
+   ],
+   "a": 1,
+   "e": "Typical antipsychotics can cause severe sensitivity reactions in Lewy body dementia; cholinesterase inhibitors may help cognition and neuropsychiatric symptoms."
+  },
+  {
+   "q": "An older person with dementia has reduced oral intake and recurrent chest infections. What is the key management priority?",
+   "o": [
+    "Insert a feeding tube",
+    "Start antibiotics for every infection",
+    "Assess swallowing and provide comfort-focused feeding",
+    "Restrict fluids to prevent aspiration",
+    "Admit to intensive care"
+   ],
+   "a": 2,
+   "e": "Swallowing assessment and individualized feeding reduce aspiration risk; tube feeding is not routinely beneficial in advanced dementia."
+  },
+  {
+   "q": "A caregiver reports night-time wandering and agitation in a patient with dementia. What should be done first?",
+   "o": [
+    "Prescribe a benzodiazepine at bedtime",
+    "Start a low-dose antipsychotic",
+    "Review sleep hygiene and environmental triggers",
+    "Restrain the patient at night",
+    "Admit to hospital"
+   ],
+   "a": 2,
+   "e": "Non-pharmacological measures such as routine, lighting and safety are first-line; drugs are reserved for severe risk after review."
+  },
+  {
+   "q": "A patient with dementia and chronic kidney disease needs treatment for cognitive symptoms. Which factor is most important before drug choice?",
+   "o": [
+    "Renal function and drug interactions",
+    "Patient age alone",
+    "Family preference",
+    "Hospital location",
+    "Time of day"
+   ],
+   "a": 0,
+   "e": "Renal impairment affects drug clearance and interactions; cognitive drugs must be selected and monitored with safety in mind."
+  },
+  {
+   "q": "A person with dementia becomes acutely confused over one day with a urinary infection. What is the most likely diagnosis?",
+   "o": [
+    "Progression of dementia",
+    "Delirium superimposed on dementia",
+    "Normal pressure hydrocephalus",
+    "Pseudodementia",
+    "Frontotemporal dementia"
+   ],
+   "a": 1,
+   "e": "Acute fluctuating confusion with infection indicates delirium; dementia is chronic and gradual, while pseudodementia relates to mood disorder."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define dementia and list four cognitive domains commonly affected.",
+   "marks": 5,
+   "answer": "Dementia is a progressive decline in cognition that interferes with daily life. Commonly affected domains include memory, language, executive function, and visuospatial ability."
+  },
+  {
+   "q": "List four potentially reversible causes of cognitive impairment.",
+   "marks": 5,
+   "answer": "Reversible causes include severe depression, vitamin B12 deficiency, hypothyroidism, and normal pressure hydrocephalus."
+  },
+  {
+   "q": "Name two bedside cognitive tests used to assess dementia.",
+   "marks": 5,
+   "answer": "Bedside cognitive tests include the Mini-Mental State Examination and the Montreal Cognitive Assessment."
+  },
+  {
+   "q": "Describe the Clinical Dementia Rating scale for mild dementia.",
+   "marks": 5,
+   "answer": "The Clinical Dementia Rating scale grades dementia severity; a score of 1 indicates mild dementia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, management and complications of dementia.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Dementia results from neurodegenerative, vascular, mixed, infectious, toxic, metabolic, and structural brain disease. Common causes include Alzheimer disease, vascular dementia, Lewy body dementia, and frontotemporal dementia. Reversible contributors include severe depression, vitamin B12 deficiency, hypothyroidism, and normal pressure hydrocephalus. **Mechanism and features (5 marks)** Progressive neuronal loss and synaptic dysfunction impair cognition. Patients show gradual decline in memory, language, executive function, and visuospatial skills, with behavioural changes such as apathy or agitation. Functional impairment in activities of daily living defines the syndrome. **Investigations (5 marks)** Assessment uses history from patient and collateral informant, cognitive testing such as MMSE or MoCA, functional assessment, basic blood tests to exclude reversible causes, and brain imaging such as CT or MRI when available. **Management (5 marks)** Treat reversible causes, provide supportive care, optimise safety and nutrition, support caregivers, and manage behavioural symptoms non-pharmacologically first. Refer to specialist services where accessible. **Complications (5 marks)** Complications include progressive disability, immobility, falls, malnutrition, incontinence, recurrent infections, carer strain, and loss of independence."
+  }
  ],
  "related": [
-  "Alzheimer’s disease",
-  "Vascular dementia",
+  "Delirium",
+  "Major neurocognitive disorder",
+  "Depression",
   "Normal pressure hydrocephalus",
-  "Pseudodementia",
-  "HIV‑associated neurocognitive disorder"
+  "Vascular dementia",
+  "Alzheimer disease",
+  "MMSE",
+  "MoCA"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

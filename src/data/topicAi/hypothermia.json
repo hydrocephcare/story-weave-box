@@ -1,605 +1,492 @@
 {
  "medical": true,
- "title": "Paediatric Hypothermia",
+ "clinicalScope": "Accidental hypothermia (core temperature below 35 degrees Celsius) in neonates and young infants, particularly in low-resource settings in East Africa.",
+ "title": "Neonatal Hypothermia in Paediatrics",
  "subject": "Paediatrics",
- "summary": "Hypothermia in children, especially neonates, is a critical condition where the body loses heat faster than it can produce it. It is a significant cause of morbidity and mortality in low-resource settings, often linked with infection and hypoglycaemia. Prompt recognition and management are crucial for survival.",
+ "summary": "When a newborn or young baby loses body heat faster than it can make it, the core temperature drops below 35 degrees Celsius. This is called hypothermia and is common in low-resource settings. It triggers a cascade of problems including low blood sugar, acidosis, and breathing difficulty, and can be fatal if not recognised and treated early.",
  "aka": [
   "Cold stress",
-  "Neonatal hypothermia"
+  "Cold injury syndrome",
+  "Hypothermia neonatorum"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Core temperature below 35 degrees Celsius in a neonate or young infant."
+  },
+  {
+   "a": "Key risk",
+   "b": "Hypoglycaemia, metabolic acidosis, and sepsis are the major linked dangers."
+  },
+  {
+   "a": "First step",
+   "b": "Rewarm gradually with skin-to-skin care, kangaroo mother care, or radiant warmer."
+  },
+  {
+   "a": "Exam point",
+   "b": "Cold stress increases oxygen consumption and glucose use, causing acidosis and hypoglycaemia."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hypothermia in paediatrics is defined as a core body temperature below 36.5°C. This is particularly dangerous in neonates and young infants due to their immature thermoregulatory systems and limited energy reserves. Diagnosis is made by measuring core body temperature, ideally rectally, though axillary temperatures are commonly used in low-resource settings.",
+   "h": "Definition and classification",
+   "p": "Hypothermia in paediatrics means a core body temperature below 35 degrees Celsius, measured rectally or by a low-reading digital thermometer. Classification guides both management and prognosis.",
    "b": [
-    "Normal body temperature for neonates and infants is 36.5°C to 37.5°C.",
-    "Temperature instability, including hypothermia, is a key sign of serious illness in young infants."
+    "WHO classifies neonatal hypothermia as mild (32 to 34.9 degrees Celsius), moderate (28 to 31.9 degrees Celsius), or severe (below 28 degrees Celsius).",
+    "Normal neonatal axillary temperature is 36.5 to 37.5 degrees Celsius; any reading below 36.5 degrees Celsius warrants warming action.",
+    "A preterm infant below 32 weeks or weighing under 1500 grams is at highest risk due to thin skin, large surface-area-to-weight ratio, and minimal brown fat.",
+    "Hypothermia is classified as 'cold stress' when temperature is 36 to 36.5 degrees Celsius, where oxygen consumption rises but shivering or active cooling has not yet occurred.",
+    "Severe hypothermia below 28 degrees Celsius causes cardiac arrhythmias, coagulopathy, and near-apnoea, representing a true medical emergency.",
+    "In low-resource settings, most neonatal hypothermia presents as mild or moderate because families lack access to incubators or consistent radiant warmers."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Hypothermia is staged based on the degree of temperature drop, guiding the urgency and intensity of intervention. Even mild hypothermia can increase metabolic demand and oxygen consumption, especially in vulnerable infants.",
+   "h": "Epidemiology",
+   "p": "Hypothermia is one of the most common and preventable causes of neonatal morbidity and mortality in East Africa and other low-resource settings. It disproportionately affects preterm and low-birth-weight infants born outside health facilities.",
    "b": [
-    "Mild hypothermia: 36.0°C to 36.4°C (cold stress)",
-    "Moderate hypothermia: 32.0°C to 35.9°C",
-    "Severe hypothermia: below 32.0°C"
+    "Approximately one-third of neonatal deaths in low-income countries are linked to preterm birth complications, of which hypothermia is a major contributor.",
+    "In Kenya and East Africa, home deliveries in poorly heated homes, especially at night or during rainy seasons, markedly increase risk.",
+    "Preterm and low-birth-weight infants account for the majority of hypothermia cases; term infants in warm climates are less commonly affected.",
+    "Hypothermia is more common in rural areas where electricity is unreliable and kangaroo mother care is not consistently practised.",
+    "Cold-chain gaps, lack of warm blankets, and delayed initiation of skin-to-skin contact after birth are key modifiable risk factors in East Africa.",
+    "Neonatal hypothermia remains a WHO-priority condition in sub-Saharan Africa due to its preventability and high contribution to neonatal mortality."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Paediatric hypothermia, particularly in neonates, often results from a combination of environmental factors, physiological vulnerabilities, and underlying medical conditions. In low-resource settings, infection and inadequate thermal care are leading causes.",
+   "h": "Aetiology and risk factors",
+   "p": "Hypothermia results from heat loss exceeding heat production. In neonates, the main mechanisms are evaporation, conduction, convection, and radiation, compounded by limited ability to generate heat.",
    "b": [
-    "Infection (e.g., sepsis, pneumonia, meningitis) is a common cause, especially in neonates and young infants.",
-    "Prematurity and low birth weight: Limited brown fat, large surface area to body mass ratio, immature skin.",
-    "Environmental exposure: Cold delivery rooms, inadequate clothing, open windows, lack of heating.",
-    "Hypoglycaemia: Depletes energy stores needed for heat production; often co-exists with hypothermia.",
-    "Perinatal asphyxia: Impaired metabolic function and reduced heat production.",
-    "Congenital anomalies: Conditions affecting thermoregulation or increasing heat loss.",
-    "Malnutrition: Reduced fat and muscle mass for insulation and energy reserves."
+    "Immature thermoregulation: preterm infants have minimal brown adipose tissue, the primary heat-producing fat depot in neonates.",
+    "Large body surface area to weight ratio increases radiative and convective heat loss compared to older children.",
+    "Wet skin at birth from amniotic fluid causes rapid evaporative heat loss if the infant is not dried immediately.",
+    "Exposure to cold ambient temperature in unheated homes, especially during night-time deliveries in rural East Africa.",
+    "Absence of immediate skin-to-skin contact or kangaroo mother care after birth deprives the infant of the mother's radiant warmth.",
+    "Sepsis can also cause hypothermia instead of fever in neonates, so infection must always be considered and ruled out."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The presentation of hypothermia can be subtle, especially in neonates, and often overlaps with signs of other serious illnesses like sepsis or hypoglycaemia. Clinicians must maintain a high index of suspicion.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Cold exposure triggers a predictable cascade of metabolic and physiological derangements. Understanding this sequence is essential for anticipating complications and guiding management.",
    "b": [
-    "Temperature instability (hypothermia or fever).",
-    "Lethargy or irritability, reduced movement.",
-    "Poor feeding or suckling.",
-    "Mottled skin, pallor, or cyanosis.",
-    "Tachypnoea, grunting, apnoea.",
-    "Tachycardia or bradycardia (severe hypothermia).",
-    "Hypoglycaemia (often co-occurs).",
-    "Abdominal distension, vomiting.",
-    "Seizures (in severe cases or with associated complications).",
-    "Jaundice (can be exacerbated by cold stress)."
+    "Cold stress activates brown fat thermogenesis, consuming oxygen and glucose rapidly, which can cause hypoglycaemia and tissue hypoxia.",
+    "If rewarming fails, anaerobic metabolism leads to metabolic acidosis, presenting as tachypnoea, grunting, or apnoea on examination.",
+    "Hypothermia causes peripheral vasoconstriction, producing mottled, cool skin and delayed capillary refill as blood shunts to core organs.",
+    "Reduced hepatic glucose production and depleted glycogen stores worsen hypoglycaemia, which may cause jitteriness, lethargy, or seizures.",
+    "Cold-induced pulmonary vasoconstriction can worsen respiratory distress and, in severe cases, contribute to persistent pulmonary hypertension.",
+    "Hypothermia impairs immune function and coagulation, increasing susceptibility to sepsis and bleeding, creating a dangerous vicious cycle."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm hypothermia, assess its severity, and identify underlying causes, particularly infection and metabolic derangements. In low-resource settings, bedside assessments are crucial when advanced labs are unavailable.",
+   "h": "Pathology and organ changes",
+   "p": "In neonates, heat loss outpaces production because of large surface-area-to-weight ratio, thin skin, and minimal brown fat. Cold stress triggers brown fat metabolism, raising oxygen and glucose consumption, which can cascade into hypoglycaemia, metabolic acidosis, and organ dysfunction.",
+   "b": [
+    "Brown adipose tissue, the main neonatal heat source, is sparse in preterm and low-birth-weight infants, limiting thermogenic reserve.",
+    "Cold stress increases oxygen consumption and glucose utilisation via brown fat metabolism, depleting limited glycogen stores rapidly.",
+    "Pulmonary vasoconstriction from cold can worsen persistent pulmonary hypertension of the newborn and contribute to respiratory distress.",
+    "Hypothermia impairs hepatic glucose production and glycogenolysis, compounding hypoglycaemia already common in small-for-gestational-age and preterm neonates.",
+    "Skin shows mottling (cutis marmorata becoming pathological when extending to lower legs), coolness to touch, and in severe cases sclerema (hard, oedematous, cold subcutaneous fat).",
+    "Cerebral oedema and reduced mesenteric perfusion occur in prolonged severe hypothermia, contributing to seizures and feeding intolerance respectively."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Hypothermic neonates present with non-specific signs that overlap with sepsis. The combination of low temperature, poor feeding, and respiratory distress in a neonate must always prompt evaluation for both cold stress and infection.",
+   "b": [
+    "Axillary temperature below 36.5 degrees Celsius defines hypothermia in neonates; below 32 degrees Celsius is classified as severe hypothermia.",
+    "Respiratory distress with tachypnoea, grunting, and chest wall recession occurs as cold stress increases oxygen demand and pulmonary vasoconstriction develops.",
+    "Lethargy, weak suck, and poor feeding are early signs; untreated hypothermia progresses to unresponsiveness and apnoea.",
+    "Hypoglycaemia manifests as jitteriness, seizures, or apnoea and must be excluded by bedside glucose testing in every hypothermic neonate.",
+    "Mottled skin, cool extremities, and absent or reduced brown fat palpation (especially in preterm infants) support the clinical diagnosis.",
+    "Jaundice, abdominal distension, and haemodynamic instability appear in prolonged or severe hypothermia and overlap with septic shock presentations."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History should identify the cause of heat loss and risk factors. Examination follows a systematic approach to grade severity and detect associated complications such as hypoglycaemia or sepsis.",
+   "b": [
+    "Ask about birth conditions: unattended delivery, exposure at birth, delayed bathing initiation, and whether skin-to-skin contact or kangaroo mother care was started promptly.",
+    "Ask about home temperature, wrapping practices, feeding adequacy (breastfeeding success), and maternal risk factors such as prolonged rupture of membranes or maternal fever.",
+    "Measure axillary temperature with a calibrated thermometer; confirm with a digital thermometer if available, as low-reading mercury thermometers may miss moderate hypothermia.",
+    "Assess for hypoglycaemia clinically (jitteriness, cyanosis, apnoea) and confirm with bedside glucose meter;",
+    "Examine for signs of sepsis: bulging fontanelle, abdominal distension, umbilical redness, jaundice, and haemodynamic instability, as infection and hypothermia frequently coexist.",
+    "Grade severity by temperature: moderate hypothermia is 32 to 36.5 degrees Celsius; severe hypothermia is below 32 degrees Celsius, guiding rewarming method selection."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm hypothermia severity, identify complications, and exclude coexisting sepsis. In resource-limited settings, prioritise bedside glucose and clinical assessment while awaiting confirmatory laboratory results.",
    "t": [
     {
-     "a": "Rectal temperature",
-     "b": "Confirms core body temperature and severity of hypothermia. A reading below 36.5°C confirms hypothermia. If unavailable, axillary temperature can be used but may be less accurate."
-    },
-    {
-     "a": "Blood glucose (bedside glucometer)",
-     "b": "Checks for hypoglycaemia, a common co-morbidity and risk factor. A reading below 2.6 mmol/L (45 mg/dL) indicates hypoglycaemia, requiring urgent treatment."
-    },
-    {
-     "a": "Full blood count (FBC)",
-     "b": "Screens for signs of infection (leukopenia, thrombocytopenia) or anaemia. Leukopenia (white blood cell count below 4.0 x 10^9/L) is a minor criterion for severe infection."
-    },
-    {
-     "a": "C-reactive protein (CRP)",
-     "b": "Indicates inflammation, suggesting possible infection. Elevated levels support a diagnosis of infection, though may be unavailable."
+     "a": "Full blood count",
+     "b": "Answers: Is there infection or polycythaemia? Leucocytosis or leucopenia with low neutrophils suggests sepsis; high haematocrit suggests polycythaemia increasing hyperviscosity risk."
     },
     {
      "a": "Blood culture",
-     "b": "Identifies specific bacterial pathogens causing sepsis. Positive culture confirms infection and guides antibiotic choice. If unavailable, empirical antibiotics are started."
+     "b": "Answers: Is bacteraemia present? A positive culture confirms sepsis, which commonly coexists with hypothermia and mandates antibiotic therapy alongside rewarming."
     },
     {
-     "a": "Urine microscopy and culture",
-     "b": "Screens for urinary tract infection, especially in older infants. Pyuria and positive culture indicate UTI. If unavailable, empirical treatment for UTI may be considered if suspected."
+     "a": "Serum electrolytes and calcium",
+     "b": "Answers: Are there metabolic derangements? Hypocalcaemia and hyponatraemia worsen apnoea and seizures; hyperglycaemia from stress may mask depleted glycogen."
     },
     {
-     "a": "Chest X-ray (CXR)",
-     "b": "Evaluates for pneumonia or other respiratory pathology, especially with respiratory symptoms. Multilobar infiltrates are a minor criterion for severe infection."
+     "a": "Arterial blood gas or capillary gas",
+     "b": "Answers: Is there acidosis or hypoxia? Metabolic acidosis with low pH indicates prolonged cold stress and poor tissue perfusion requiring urgent intervention."
+    },
+    {
+     "a": "Bilirubin",
+     "b": "Answers: Is jaundice significant? Hypothermia reduces albumin binding and hepatic conjugation, raising unconjugated bilirubin and kernicterus risk in severe cases."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Hypothermia itself is a red flag, indicating a serious underlying issue or leading to severe complications. Rapid recognition and intervention are vital to prevent adverse outcomes.",
+   "h": "Differential diagnosis",
+   "p": "Hypothermia means core temperature below normal, usually from cold exposure or impaired heat production. In neonates it may also signal serious infection.",
    "b": [
-    "Apnoea and respiratory distress (tachypnoea, grunting).",
-    "Severe hypoglycaemia (blood glucose below 2.6 mmol/L).",
-    "Metabolic acidosis.",
-    "Cardiac arrhythmias (especially with severe hypothermia).",
-    "Coagulopathy and bleeding diathesis.",
-    "Renal failure.",
-    "Necrotizing enterocolitis (in neonates).",
-    "Increased susceptibility to infection.",
-    "Increased mortality, particularly in preterm or low birth weight infants."
+    "Sepsis: hypothermia with poor feeding, lethargy, respiratory distress or shock in a young infant.",
+    "Hypoglycaemia: low glucose causing lethargy, jitteriness, seizures or hypothermia.",
+    "Prematurity or low birth weight: little fat and glycogen, poor temperature control.",
+    "Cold exposure: inadequate clothing, wet skin or cool room without rewarming.",
+    "Endocrine or metabolic disease: adrenal insufficiency or inborn error causing hypothermia.",
+    "Neurological injury: hypoxic-ischaemic encephalopathy with abnormal temperature control."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on rapid rewarming, treating underlying causes, and providing supportive care. The WHO guidelines for managing severe malnutrition and serious infection in children often include specific steps for hypothermia.",
+   "h": "Severity and staging",
+   "p": "Staging guides rewarming speed and monitoring. Mild hypothermia is 36.0 to 36.4 °C; moderate is 32.0 to 35.9 °C; severe is below 32.0 °C.",
    "b": [
-    "Rewarming: Skin-to-skin contact (Kangaroo Mother Care), warm blankets, radiant warmer, incubator. Avoid rapid rewarming in severe cases to prevent 'rewarming shock'.",
-    "Treat hypoglycaemia: Administer intravenous dextrose (e.g., 10% dextrose) or oral glucose if the infant is alert and able to feed. Follow with regular feeding.",
-    "Treat infection: Start broad-spectrum antibiotics empirically if infection is suspected (e.g., ampicillin and gentamicin in neonates). Adjust based on culture results.",
-    "Feeding: Initiate feeding as per WHO guidelines, starting with F-75 formula for stabilisation in malnourished children, then F-100 or ready-to-use therapeutic food for rehabilitation.",
-    "Fluid and electrolyte balance: Correct dehydration and electrolyte imbalances.",
-    "Oxygen support: Provide oxygen if there are signs of respiratory distress or hypoxemia.",
-    "Monitoring: Continuously monitor temperature, heart rate, respiratory rate, blood glucose, and clinical status."
+    "Mild: 36.0 to 36.4 °C, cold skin, shivering may be present, usually alert.",
+    "Moderate: 32.0 to 35.9 °C, shivering stops, lethargy, weak cry, poor feeding.",
+    "Severe: below 32.0 °C, unconscious, weak pulse, slow breathing, apnoea possible.",
+    "Neonatal cold stress: 36.0 to 36.4 °C with hypoglycaemia, acidosis or respiratory distress.",
+    "Measure rectal or axillary temperature with a low-reading thermometer.",
+    "Recheck temperature every 30 minutes during rewarming until stable."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Prevention is paramount, especially in vulnerable populations. Education for caregivers and appropriate thermal care practices are essential. Follow-up ensures complete recovery and addresses any lingering issues.",
+   "h": "Management, step by step",
+   "p": "First stabilise airway, breathing and circulation, check glucose, then rewarm according to severity. Treat sepsis if any sign of infection.",
    "b": [
-    "Educate caregivers on maintaining a warm environment, appropriate clothing, and early recognition of hypothermia signs.",
-    "Promote Kangaroo Mother Care for preterm and low birth weight infants.",
-    "Ensure warm delivery rooms and immediate drying and wrapping of newborns.",
-    "Adequate feeding and nutrition to prevent hypoglycaemia.",
-    "Prompt treatment of infections.",
-    "Regular temperature monitoring in at-risk infants.",
-    "Follow-up to assess growth, development, and address any long-term complications from severe hypothermia or underlying conditions."
+    "Check airway, breathing, circulation, temperature and blood glucose immediately.",
+    "Give breast milk or feeds if able to suck; treat hypoglycaemia per protocol.",
+    "Mild hypothermia: skin-to-skin kangaroo care, warm clothing and hat, warm room.",
+    "Moderate hypothermia: radiant warmer or incubator, monitor temperature and glucose.",
+    "Severe hypothermia: rewarm slowly, avoid rapid rewarming, monitor closely.",
+    "Start antibiotics if fever, hypothermia, poor feeding or other sepsis signs."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Hypothermia can mimic or co-exist with other serious conditions, making accurate diagnosis challenging. Distinguishing features are crucial for appropriate management.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug rewarms the child; medicines treat complications such as hypoglycaemia or suspected sepsis.",
    "b": [
-    "Sepsis: Both cause temperature instability (fever or hypothermia), lethargy, poor feeding, and respiratory distress. Hypothermia itself can be a sign of sepsis.",
-    "Hypoglycaemia: Shares symptoms like lethargy, poor feeding, and seizures. Hypoglycaemia often precipitates or worsens hypothermia.",
-    "Perinatal asphyxia: Can lead to hypothermia due to impaired metabolic function. Both cause neurological depression and organ dysfunction."
+    "Glucose: raises blood sugar, given intravenously or by feeding, watch for hyperglycaemia.",
+    "Broad-spectrum antibiotics: cover likely neonatal sepsis pathogens, watch for rash or diarrhoea.",
+    "Antibiotics are contraindicated without indication; avoid unnecessary use.",
+    "Check glucose before and after treatment; monitor for antibiotic allergy or toxicity."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain clinical signs and investigation results can be misleading in the context of hypothermia, requiring careful interpretation.",
+   "h": "Complications and red flags",
+   "p": "Hypothermia in children triggers a dangerous cascade: cold stress burns glycogen stores, causing hypoglycaemia and metabolic acidosis. In low-resource settings, delayed recognition worsens outcomes.",
    "b": [
-    "Axillary temperature: May underestimate core body temperature, especially in moderate to severe hypothermia, leading to delayed intervention.",
-    "White blood cell count: Can be normal or even low in severe neonatal sepsis with hypothermia, not reliably ruling out infection.",
-    "Blood glucose: A normal reading does not exclude prior hypoglycaemic episodes or the risk of future ones, especially if feeding is poor.",
-    "Lack of fever: A child with a serious infection may present with hypothermia instead of fever, especially neonates and immunocompromised individuals."
+    "Cold stress increases oxygen and glucose consumption, rapidly depleting limited neonatal glycogen and fat stores.",
+    "Hypoglycaemia is a direct complication; it causes seizures, lethargy and apnoea if not detected and corrected promptly.",
+    "Metabolic acidosis develops from anaerobic metabolism during cold stress and worsens tissue perfusion.",
+    "Hypothermia impairs immune function and masks sepsis signs, increasing risk of overwhelming infection.",
+    "Respiratory distress, tachypnoea, grunting and apnoea may follow due to cold-induced surfactant dysfunction and increased oxygen demand.",
+    "Avoid uncontrolled rapid rewarming in severe hypothermia; peripheral vasodilation can cause cardiovascular collapse and shock."
+   ],
+   "t": [
+    {
+     "a": "Blood glucose",
+     "b": "Hypoglycaemia below 2.6 mmol/L in neonates requires immediate treatment; repeated checks guide rewarming success."
+    },
+    {
+     "a": "Axillary temperature",
+     "b": "Below 36.5 degrees Celsius confirms hypothermia; below 32 degrees Celsius indicates severe hypothermia with organ failure risk."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Neonates and young infants are most vulnerable due to thin subcutaneous fat, large surface area and immature thermoregulation. Preterm babies face even greater heat loss.",
+   "b": [
+    "Newborns, especially preterm or low birth weight infants, have minimal brown fat and cannot shiver, relying entirely on non-shivering thermogenesis.",
+    "Breastfeeding mothers should practise kangaroo mother care immediately after birth to maintain infant body temperature through direct skin contact.",
+    "Children aged one to five years lose heat rapidly in cold, wet environments; ensure dry clothing and warm shelter during illness.",
+    "Older children with malnutrition or chronic illness have depleted glycogen reserves, making them prone to hypothermia during infections or prolonged exposure.",
+    "HIV-infected children are at higher risk of hypothermia due to impaired metabolism, sepsis susceptibility and frequent malnutrition in resource-limited settings.",
+    "Children with kidney or liver disease may have impaired gluconeogenesis and drug metabolism, worsening hypothermia-related hypoglycaemia and acidosis."
+   ],
+   "t": [
+    {
+     "a": "Kangaroo mother care",
+     "b": "Skin-to-skin contact with mother maintains neonatal temperature; essential when incubators or radiant warmers are unavailable."
+    },
+    {
+     "a": "Gestational age assessment",
+     "b": "Preterm infants need higher ambient temperature and closer monitoring; classify as very preterm if born before 32 weeks."
+    }
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on maintaining neonatal warmth at birth and during illness. Prognosis depends on speed of recognition, underlying causes and resource availability for rewarming.",
+   "b": [
+    "Primary prevention: immediate drying, skin-to-skin contact and early kangaroo mother care at birth prevent neonatal hypothermia in delivery settings.",
+    "Secondary prevention: monitor temperature in all sick children; rewarm gradually using KMC, warm blankets or radiant warmers based on severity.",
+    "Tertiary prevention: treat complications such as hypoglycaemia, sepsis and respiratory failure; educate caregivers on danger signs and thermal protection.",
+    "Vaccination against vaccine-preventable infections reduces febrile illness that can lead to hypothermia in malnourished or immunocompromised children.",
+    "Screening high-risk neonates preterm, low birth weight, septic, malnourished for temperature instability at every contact improves early detection.",
+    "Public health measures include training birth attendants in thermal care, promoting KMC and ensuring warm, dry spaces in overcrowded hospitals."
+   ],
+   "t": [
+    {
+     "a": "Temperature monitoring schedule",
+     "b": "Check axillary temperature every 30 minutes during active rewarming; once stable above 36.5 degrees Celsius, extend intervals."
+    },
+    {
+     "a": "WHO hypothermia classification",
+     "b": "Mild 32 to 36 degrees Celsius, moderate 28 to 32 degrees Celsius, severe below 28 degrees Celsius guides rewarming method."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Body temperature below 36.5°C",
-  "Lethargy or unresponsiveness",
-  "Poor feeding or inability to suckle",
-  "Difficulty breathing (fast breathing, grunting, apnoea)",
-  "Mottled or pale skin",
-  "Seizures"
+  "Temperature below 36.0 °C",
+  "Temperature above 37.5 °C",
+  "Poor feeding or unable to breastfeed",
+  "Lethargy or reduced movement",
+  "Fast breathing, grunting or apnoea",
+  "Seizures",
+  "Cold mottled skin"
  ],
  "faq": [
   {
-   "q": "Why are babies more prone to hypothermia than adults?",
-   "a": "Babies, especially preterm ones, have a larger surface area to body mass ratio, less subcutaneous fat for insulation, and an immature thermoregulatory system, making them lose heat more easily and struggle to produce it."
+   "q": "What is hypothermia in a newborn?",
+   "a": "A body temperature below 36.0 °C caused by heat loss exceeding heat production."
   },
   {
-   "q": "Can hypothermia be a sign of infection?",
-   "a": "Yes, hypothermia is a common and often serious sign of infection, particularly sepsis, in neonates and young infants. It indicates a severe systemic response to infection."
+   "q": "Why are newborns at high risk?",
+   "a": "They have little glycogen and fat, so they lose heat quickly and can develop hypoglycaemia."
   },
   {
-   "q": "What is the most immediate danger of hypothermia in a baby?",
-   "a": "The most immediate dangers are metabolic acidosis, hypoglycaemia, respiratory distress, and cardiac arrhythmias, all of which can rapidly lead to organ failure and death if not corrected."
+   "q": "How is mild hypothermia managed?",
+   "a": "Skin-to-skin care, warm clothing, feeding and frequent temperature and glucose checks."
+  },
+  {
+   "q": "When is urgent care needed?",
+   "a": "If temperature remains low, the baby is lethargic, not feeding, breathing fast or has signs of infection."
   }
  ],
  "exam": [
-  "A 3-day-old neonate presents with poor feeding, lethargy, and a rectal temperature of 35.8°C. What are your immediate priorities in management, and what underlying conditions would you consider? — Immediate priorities include rewarming (Kangaroo Mother Care, warm blankets), checking blood glucose and treating hypoglycaemia if present, and initiating empirical broad-spectrum antibiotics for suspected sepsis. Underlying conditions to consider are sepsis, hypoglycaemia, and peri",
-  "You are on a ward round in a rural hospital with limited resources. A preterm infant is noted to be hypothermic. What bedside interventions can you implement to rewarm the baby, and what are the potential pitfalls of rapid rewarming? — Bedside interventions include skin-to-skin contact (KMC), wrapping in warm blankets, using a radiant warmer if available, and ensuring a warm room. Rapid rewarming, especially in severe hypothermia, can cause 'rewarming shock' due to vasodilati",
-  "A mother asks why her baby, who was born prematurely, is always cold despite being bundled up. Explain the physiological reasons for increased heat loss in preterm infants. — Preterm infants have a larger surface area to body weight ratio, less subcutaneous fat for insulation, immature skin allowing more evaporative heat loss, and an underdeveloped thermoregulatory center in the brain, making them highly susceptible to heat loss.",
-  "What investigations would you prioritise for a hypothermic infant in a setting where laboratory tests are limited, and what information would each provide? — Prioritise bedside blood glucose (to check for hypoglycaemia), and if available, a full blood count (for signs of infection like leukopenia) and C-reactive protein (for inflammation). If blood culture is unavailable, empirical antibiotics are crucial.",
-  "Discuss the relationship between hypothermia and hypoglycaemia in neonates. How do they influence each other, and why is it critical to address both simultaneously? — Hypothermia increases metabolic rate and glucose consumption to generate heat, predisposing to hypoglycaemia. Conversely, hypoglycaemia impairs heat production, worsening hypothermia. Both are critical signs of severe illness and addressing one without the other can lead to treatment failure and increased mortal",
-  "A 6-month-old infant presents with hypothermia, tachypnoea, and mottled skin. What are the 'red flags' in this presentation, and what serious complications should you be immediately concerned about? — Red flags include hypothermia itself, tachypnoea (respiratory distress), and mottled skin (poor perfusion). Immediate concerns are severe sepsis, metabolic acidosis, respiratory failure, and potential cardiac compromise.",
-  "Outline the key components of the WHO's approach to managing a severely malnourished child who also presents with hypothermia. — The WHO approach includes stabilisation with F-75 formula, treating hypoglycaemia, rewarming for hypothermia, treating infection with appropriate antibiotics, and correcting electrolyte imbalances, followed by rehabilitation with F-100 or ready-to-use therapeutic food."
+  "Define neonatal hypothermia — body temperature below 36.0 °C in a newborn.",
+  "List causes of heat loss — evaporation, conduction, convection and radiation after birth.",
+  "Why does hypothermia cause hypoglycaemia — increased glucose and oxygen use to generate heat.",
+  "List clinical features — cold mottled skin, lethargy, poor feeding, tachypnoea, apnoea, tachycardia and seizures.",
+  "How do you measure temperature accurately — axillary or rectal digital thermometer in a neutral environment.",
+  "Classify severity — mild 36.0 to 36.4 °C, moderate 32.0 to 35.9 °C, severe below 32.0 °C.",
+  "How do you rewarm a stable newborn — skin-to-skin care, warm clothing, hat and cover.",
+  "When is a radiant warmer or incubator used — moderate or severe hypothermia or instability.",
+  "Why avoid rapid rewarming in severe hypothermia — risk of cardiovascular instability and metabolic complications.",
+  "Which complications must be checked — hypoglycaemia, acidosis, respiratory distress and sepsis.",
+  "What is the link with sepsis — hypothermia can be the only sign of serious neonatal infection.",
+  "How do you prevent hypothermia — dry immediately, delay bathing, keep warm, skin-to-skin and early feeding."
+ ],
+ "mcqs": [
+  {
+   "q": "A 3-day-old neonate born at term weighs 2.8 kg and is brought to a rural hospital in East Africa. The room temperature is 20°C and the infant was undressed for a bath. Axillary temperature is 35.4°C. Which mechanism best explains why this neonate develops hypothermia most readily?",
+   "o": [
+    "Increased subcutaneous fat provides insulation that is lost when wet",
+    "Brown adipose tissue is absent at birth and cannot generate heat",
+    "Neonates have a large surface-area-to-body-mass ratio and limited fat stores for thermogenesis",
+    "The neonatal liver produces excess glycogen that is rapidly consumed, generating cold",
+    "Immature kidneys cause heat loss through dilute urine production"
+   ],
+   "a": 2,
+   "e": "Neonates, especially low-birth-weight or preterm infants, have a large body-surface-area-to-mass ratio and minimal subcutaneous fat, making them lose heat rapidly to the environment. Brown fat is present at birth (eliminates B). Glycogen stores are limited, not excessive (eliminates D). Renal function does not primarily drive heat loss (eliminates E). Fat provides insulation, not a source of heat loss (eliminates A)."
+  },
+  {
+   "q": "A 2-day-old neonate in a district hospital has an axillary temperature of 34.0°C, is lethargic, and has poor feeding. Which of the following metabolic complications should be most immediately suspected and investigated?",
+   "o": [
+    "Hypercalcaemia",
+    "Hypernatraemia",
+    "Hypoglycaemia",
+    "Respiratory alkalosis",
+    "Hyperbilirubinaemia"
+   ],
+   "a": 2,
+   "e": "Cold stress increases glucose consumption through shivering and brown-fat thermogenesis. Neonates have limited glycogen reserves, so hypothermia rapidly depletes glucose, causing hypoglycaemia. This is a well-recognised and immediately life-threatening complication. Hypercalcaemia, hypernatraemia, respiratory alkalosis, and hyperbilirubinaemia are not the primary acute metabolic consequence of hypothermia in neonates."
+  },
+  {
+   "q": "A 5-day-old neonate with a temperature of 35.0°C is being managed in a low-resource hospital. Which of the following is the most appropriate initial rewarming method?",
+   "o": [
+    "Immediate immersion in hot water at 42°C",
+    "Application of hot-water bottles directly to the axilla and groin",
+    "Skin-to-skin contact (kangaroo mother care) with pre-warmed blankets and hat",
+    "Placement under a high-intensity radiant warmer set to maximum for 30 minutes",
+    "Intravenous warmed normal saline bolus"
+   ],
+   "a": 2,
+   "e": "Skin-to-skin contact (kangaroo mother care) is the recommended initial method for mild-to-moderate neonatal hypothermia, especially in low-resource settings. It is safe, effective, and does not require electricity. Rapid uncontrolled rewarming (hot water, hot bottles, maximum radiant warmer) can cause peripheral vasodilation, hypotension, and seizures. IV warmed fluids are not a primary rewarming strategy."
+  },
+  {
+   "q": "A 4-day-old neonate with hypothermia (axillary temperature 34.5°C) is being rewarmed. Which finding on examination would most strongly suggest sepsis as a concurrent cause rather than hypothermia alone?",
+   "o": [
+    "Mottled skin with a mottling score extending to the knees",
+    "Poor feeding and lethargy",
+    "Inability to maintain temperature despite adequate external warming, with abdominal distension",
+    "Cool extremities with warm trunk",
+    "Axillary temperature that rises to 36.5°C within one hour of kangaroo mother care"
+   ],
+   "a": 2,
+   "e": "Hypothermia that is refractory to appropriate external warming, combined with abdominal distension and other signs, suggests sepsis as the underlying cause. Simple environmental hypothermia should respond to adequate rewarming. Mottling and poor feeding can occur in both conditions. Temperature rising with KMC suggests a purely environmental cause rather than sepsis."
+  },
+  {
+   "q": "A 3-day-old neonate with hypothermia (temperature 35.2°C) has a blood glucose measured by reagent strip that reads 'low'. Which of the following best describes the expected physiological response to hypothermia that contributes to this finding?",
+   "o": [
+    "Decreased metabolic rate reduces glucose utilisation, causing rebound hyperglycaemia",
+    "Cold-induced peripheral vasoconstriction shunts glucose to the brain, depleting peripheral stores",
+    "Increased oxygen and glucose consumption for thermogenesis depletes limited glycogen reserves",
+    "Hypothermia suppresses insulin secretion, leading to unregulated glucose consumption by muscles",
+    "Cold stress stimulates cortisol release, which directly inhibits hepatic gluconeogenesis"
+   ],
+   "a": 2,
+   "e": "Cold stress triggers increased metabolic activity, particularly brown-fat thermogenesis, which consumes glucose and oxygen. Neonates have minimal glycogen and fat stores, so this increased demand rapidly depletes glucose, causing hypoglycaemia. Hypothermia does not decrease metabolic rate (eliminates A). Cortisol actually promotes gluconeogenesis, not inhibits it (eliminates E). Insulin suppression would raise, not lower, glucose (eliminates D)."
+  },
+  {
+   "q": "A 2-day-old neonate born at 34 weeks' gestation weighs 1.8 kg. On admission the axillary temperature is 36.0°C and the infant is irritable with tachypnoea. Which additional finding would most specifically indicate that the tachypnoea is related to cold stress rather than sepsis or respiratory distress syndrome?",
+   "o": [
+    "Presence of grunting and nasal flaring",
+    "Chest radiograph showing multilobar infiltrates",
+    "Resolution of tachypnoea as temperature normalises with rewarming",
+    "Requirement for supplemental oxygen via nasal prongs",
+    "Positive blood culture result"
+   ],
+   "a": 2,
+   "e": "Cold stress increases oxygen consumption and can cause tachypnoea and respiratory distress. If the tachypnoea resolves with rewarming, it supports cold stress as the cause. Grunting, nasal flaring, multilobar infiltrates, and positive blood cultures would suggest sepsis or RDS instead. The resolution with rewarming is the key differentiating feature pointing to cold stress as the primary mechanism."
+  },
+  {
+   "q": "A 2-day-old newborn has axillary temperature 35.0°C, is lethargic and feeds poorly. What is the first rewarming method?",
+   "o": [
+    "Place in an incubator immediately",
+    "Skin-to-skin contact with mother",
+    "Give a warm bath",
+    "Start intravenous fluids",
+    "Administer broad-spectrum antibiotics"
+   ],
+   "a": 1,
+   "e": "Skin-to-skin contact or kangaroo mother care is first-line rewarming for mild neonatal hypothermia while monitoring temperature and glucose. Incubators are used when skin-to-skin is unavailable or the infant is more severely ill. Antibiotics treat possible sepsis but do not replace rewarming."
+  },
+  {
+   "q": "A preterm neonate with temperature 32.0°C, weak cry and poor feeding is being rewarmed. Which complication should be most closely anticipated?",
+   "o": [
+    "Hyperglycaemia",
+    "Hypoglycaemia",
+    "Hyperthermia",
+    "Polycythaemia",
+    "Hypertension"
+   ],
+   "a": 1,
+   "e": "Hypothermia increases glucose consumption and neonates have limited glycogen stores, so hypoglycaemia commonly develops and must be monitored and treated. Hyperglycaemia is not the expected complication of rewarming."
+  },
+  {
+   "q": "A 3-month-old with bronchiolitis has axillary temperature 35.4°C, respiratory rate 60 per minute and oxygen saturation 88% in air. Which finding most strongly suggests severe pneumonia rather than simple hypothermia?",
+   "o": [
+    "Lower chest wall indrawing",
+    "Temperature below 36.0°C",
+    "Poor feeding",
+    "Mottled skin",
+    "Tachycardia"
+   ],
+   "a": 0,
+   "e": "Lower chest wall indrawing indicates increased work of breathing and is a key sign of severe pneumonia in young infants. Hypothermia, poor feeding, mottled skin and tachycardia can occur with hypothermia or sepsis and are less specific for severe pneumonia."
+  },
+  {
+   "q": "A severely malnourished 18-month-old has temperature 34.8°C and lethargy. What is the initial feed during stabilisation?",
+   "o": [
+    "Ready-to-use therapeutic food",
+    "F-100",
+    "F-75",
+    "Ordinary cow's milk",
+    "Intravenous glucose only"
+   ],
+   "a": 2,
+   "e": "F-75 is used during initial stabilisation of severe acute malnutrition because it is low in protein and sodium and safer while circulation and metabolism recover. F-100 and ready-to-use therapeutic food are introduced in rehabilitation."
+  },
+  {
+   "q": "A newborn has temperature 34.0°C, respiratory rate 55 per minute, grunting and oxygen saturation 85% in air. Which is the priority intervention?",
+   "o": [
+    "Start phototherapy",
+    "Begin rewarming and assess for sepsis",
+    "Give oral glucose water",
+    "Observe for one hour",
+    "Administer vitamin K"
+   ],
+   "a": 1,
+   "e": "Hypothermia with respiratory distress in a newborn may indicate sepsis; begin rewarming, check glucose, support breathing and start antibiotics after cultures if indicated. Observation delays treatment in a sick infant."
+  },
+  {
+   "q": "A term newborn has axillary temperature 36.4°C in a cool delivery room. What is the best immediate action to prevent heat loss?",
+   "o": [
+    "Bathe the baby immediately",
+    "Dry and place skin-to-skin with mother",
+    "Wrap only in a cotton sheet",
+    "Leave under a fan",
+    "Give formula feed"
+   ],
+   "a": 1,
+   "e": "Immediate drying and skin-to-skin contact reduce evaporative and convective heat loss and support breastfeeding. Delayed bathing preserves temperature; wrapping alone is less effective than skin-to-skin contact."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Why are newborn infants especially vulnerable to hypothermia?",
+   "marks": 5,
+   "answer": "They have little subcutaneous fat and glycogen, a high surface-area-to-volume ratio, and limited ability to shiver or generate heat. Cold stress raises oxygen and glucose consumption, which can cause hypoglycaemia, acidosis and respiratory distress."
+  },
+  {
+   "q": "List four clinical features of hypothermia in a newborn.",
+   "marks": 5,
+   "answer": "Poor feeding, lethargy, mottled skin and hypoglycaemia. Other accepted features include apnoea, grunting, tachycardia and temperature instability."
+  },
+  {
+   "q": "Name three methods used to rewarm a hypothermic newborn.",
+   "marks": 5,
+   "answer": "Skin-to-skin care or kangaroo mother care, warm clothing, and a radiant warmer or incubator according to severity."
+  },
+  {
+   "q": "What should be monitored and assessed during management of hypothermia?",
+   "marks": 5,
+   "answer": "Monitor body temperature and blood glucose. Assess for sepsis and other causes of illness. Avoid uncontrolled rapid rewarming in severe cases."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe hypothermia in the newborn under the headings causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Prematurity and low birth weight increase risk because of little subcutaneous fat and glycogen. Exposure to a cold delivery room, wet skin, inadequate wrapping and delayed breastfeeding promote heat loss. Maternal hypothermia and cold transport also contribute. **Mechanism (4 marks)** Infants have a high surface-area-to-volume ratio and limited shivering. They generate heat mainly through non-shivering thermogenesis in brown fat, which consumes oxygen and glucose. When heat loss exceeds production, core temperature falls. **Clinical features (4 marks)** Features include temperature instability, poor feeding, lethargy, mottled skin, tachypnoea, grunting, apnoea, tachycardia, hypoglycaemia and respiratory distress. Severe cases may show seizures, abdominal distension and hypotension. **Investigations (4 marks)** Measure core temperature accurately. Check blood glucose because hypoglycaemia is common. Assess for sepsis with appropriate cultures and blood tests when infection is suspected. **Management (4 marks)** Begin rewarming with skin-to-skin care, warm clothing, or a radiant warmer or incubator according to severity. Monitor temperature and glucose. Treat hypoglycaemia and manage infection if present. Avoid uncontrolled rapid rewarming in severe hypothermia. **Complications (4 marks)** Hypothermia can cause hypoglycaemia, metabolic acidosis, respiratory distress, apnoea, poor feeding, lethargy, seizures and death. It is an important contributor to neonatal morbidity and mortality in low-resource settings."
+  }
  ],
  "related": [
-  "Neonatal Sepsis",
-  "Neonatal Hypoglycaemia",
-  "Kangaroo Mother Care",
-  "Malnutrition in Children",
-  "Respiratory Distress Syndrome",
-  "Perinatal Asphyxia",
-  "Fluid and Electrolyte Imbalance"
+  "Neonatal sepsis",
+  "Neonatal hypoglycaemia",
+  "Kangaroo mother care",
+  "Newborn resuscitation",
+  "Preterm birth",
+  "Respiratory distress syndrome",
+  "Warm chain",
+  "Infection prevention in neonates"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-29",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam are essential to recognise paediatric hypothermia and its underlying causes, especially in low‑resource settings.",
-    "b": [
-     "Ask about recent exposure to cold, clothing, bedding, and ambient temperature.",
-     "Inquire about feeding pattern, lethargy, irritability, and any recent illness or infection.",
-     "Check for signs of sepsis: fever or temperature instability, tachypnoea, grunting, or apnea.",
-     "Ask about birth history: prematurity, low birth weight, perinatal asphyxia, or congenital anomalies.",
-     "Look for maternal factors: HIV, malaria, malnutrition, or drug use that may predispose to infection or metabolic derangements.",
-     "Ask about recent vaccinations or antibiotic use that could mask infection.",
-     "Check for recent trauma or surgery that might cause blood loss or fluid shifts.",
-     "Ask about family history of metabolic or endocrine disorders that affect thermoregulation.",
-     "Examine skin colour, mottling, cyanosis, and peripheral perfusion; note any pallor or flushing.",
-     "Assess respiratory effort, chest wall movement, and presence of grunting or retractions."
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and bedside tests guide diagnosis, severity assessment, and management, but resource constraints may require prioritisation.",
-    "t": [
-     {
-      "a": "Rectal temperature",
-      "b": "Measures core temperature; <36.5°C = mild hypothermia, 32.0–35.9°C = moderate, <32.0°C = severe."
-     },
-     {
-      "a": "Blood glucose (capillary or venous)",
-      "b": "Detects hypoglycaemia; <2.5 mmol/L (45 mg/dL) in neonates/infants warrants immediate dextrose."
-     },
-     {
-      "a": "Full blood count",
-      "b": "Identifies infection (leukocytosis or left shift), anaemia, or thrombocytopenia."
-     },
-     {
-      "a": "C-reactive protein or procalcitonin",
-      "b": "Supports diagnosis of bacterial infection; high values suggest sepsis."
-     },
-     {
-      "a": "Blood culture",
-      "b": "Gold standard for bacteremia; guides antibiotic choice when available."
-     },
-     {
-      "a": "Serum electrolytes, urea, creatinine",
-      "b": "Assesses renal function and electrolyte disturbances that can worsen hypothermia."
-     },
-     {
-      "a": "Serum lactate",
-      "b": "Elevated lactate indicates hypoperfusion or sepsis; >4 mmol/L suggests severe compromise."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Rules out pneumonia or pleural effusion; look for infiltrates or consolidation."
-     },
-     {
-      "a": "Neonatal sepsis screen (if available)",
-      "b": "Includes CRP, procalcitonin, and CBC to stratify risk."
-     },
-     {
-      "a": "Point‑of‑care glucose meter",
-      "b": "Rapid assessment when laboratory glucose unavailable; repeat if <2.5 mmol/L."
-     },
-     {
-      "a": "Temperature probe in incubator or radiant warmer",
-      "b": "Continuous monitoring to guide rewarming rate; avoid rapid rise >0.5°C per hour."
-     },
-     {
-      "a": "If therapeutic hypothermia indicated",
-      "b": "Target 33.0–34.0°C for 72 h, then rewarm 0.2–0.5°C per hour; monitor ECG, glucose, and electrolytes."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification is based on core temperature and clinical context, guiding urgency of intervention.",
-    "b": [
-     "Exclude congenital anomalies incompatible with life before initiating therapeutic hypothermia."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differential diagnosis includes other causes of temperature instability and systemic illness.",
-    "t": [
-     {
-      "a": "Fever",
-      "b": "High core temperature >38°C; rule out by temperature measurement and look for infection signs."
-     },
-     {
-      "a": "Hypoglycaemia without hypothermia",
-      "b": "Low glucose <2.5 mmol/L but normal temperature; treat with dextrose, investigate metabolic disorders."
-     },
-     {
-      "a": "Sepsis with hyperthermia",
-      "b": "Often presents with fever; hypothermia may coexist in severe sepsis."
-     },
-     {
-      "a": "Hypovolemia or shock",
-      "b": "Cold, clammy skin, tachycardia, weak pulses; differentiate by capillary refill and blood pressure."
-     },
-     {
-      "a": "Congenital hypothyroidism",
-      "b": "Cold intolerance, poor feeding, lethargy; confirm with TSH and free T4."
-     },
-     {
-      "a": "Adrenal insufficiency",
-      "b": "Hypotension, hyponatraemia, hyperkalaemia, hypoglycaemia; check cortisol and ACTH."
-     },
-     {
-      "a": "Drug or toxin exposure (e.g., chloramphenicol toxicity)",
-      "b": "Look for ashen skin, cardiovascular collapse, and metabolic acidosis."
-     },
-     {
-      "a": "Malnutrition (Kwashiorkor)",
-      "b": "Edema, skin changes, poor thermoregulation; assess MUAC and weight‑for‑height."
-     },
-     {
-      "a": "Environmental hypothermia in adults",
-      "b": "Similar signs but consider different management priorities and comorbidities."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "Treat hypothermia in a structured ladder, starting with immediate rewarming, then definitive care, continuous monitoring, and escalation criteria.",
-    "b": [
-     "1. Secure airway, breathing, circulation; give oxygen if SpO2<94%.",
-     "2. Rapid external rewarming: radiant warmer, heated blanket, warm room, avoid cold fluids.",
-     "3. If moderate/severe, use incubator or warm water bath (40°C) with careful monitoring of core temperature.",
-     "4. Treat underlying cause: sepsis work‑up, antibiotics if infection suspected, glucose if hypoglycaemic.",
-     "5. Monitor core temperature, heart rate, capillary refill, urine output, capillary glucose every 30‑60 min.",
-     "6. Avoid rapid rewarming (>0.5°C per hour) to prevent arrhythmia and cerebral oedema.",
-     "7. Escalate to higher level care if temperature <32°C, bradycardia <80 bpm, or seizures appear.",
-     "8. Refer to tertiary centre if severe hypothermia, persistent infection, or need for therapeutic hypothermia for HIE."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key pharmacologic interventions and their adverse effects, with actions to mitigate risks.",
-    "b": [
-     "1. Intravenous dextrose 10% for hypoglycaemia: monitor for hyperglycaemia, avoid if renal failure.",
-     "2. Broad‑spectrum antibiotics (e.g., ampicillin + gentamicin): watch for nephro‑toxicity, adjust dose in renal impairment.",
-     "3. Antipyretics (acetaminophen) not indicated in hypothermia; avoid as they may lower core temperature further.",
-     "4. Avoid cold intravenous fluids; use warmed crystalloids (37°C).",
-     "5. If therapeutic hypothermia for HIE: maintain 33.0‑34.0°C, monitor for arrhythmia, bradycardia, hypotension.",
-     "6. Monitor electrolytes; correct hypokalaemia or hypocalcaemia which can worsen cardiac conduction.",
-     "7. Avoid vasopressors unless haemodynamic instability; if used, titrate slowly to avoid further cooling."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalat",
-    "p": "Recognise early signs of deterioration and decide when higher care is required.",
-    "b": [
-     "1. Persistent core temperature <32°C despite rewarming: refer urgently.",
-     "2. Bradycardia <80 bpm or tachycardia >140 bpm: consider cardiac arrhythmia, refer to cardiology.",
-     "3. Seizures or altered consciousness: immediate EEG, consider therapeutic hypothermia or anticonvulsants.",
-     "4. Hypoglycaemia <2.5 mmol/L: repeat glucose, give dextrose, monitor until stable.",
-     "5. Signs of infection (fever, tachypnoea, purulent secretions): start antibiotics, obtain cultures.",
-     "6. Hypotension or oliguria: assess volume status, consider fluid bolus, refer if unresponsive.",
-     "7. Coagulopathy (INR >1.5, prolonged PT/INR): give vitamin K, consider fresh frozen plasma if bleeding."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Factors that alter presentation, investigation, or treatment of paediatric hypothermia.",
-    "b": [
-     "1. HIV: increased risk of sepsis, altered immune response, may mask infection signs.",
-     "2. TB: chronic illness can cause malnutrition and impaired thermogenesis.",
-     "3. Malnutrition: low fat stores reduce insulation, increase heat loss.",
-     "4. Pregnancy: maternal fever or infection can transmit to fetus, affecting neonatal thermoregulation.",
-     "5. Diabetes: maternal hyperglycaemia can lead to neonatal hypoglycaemia, complicating temperature management.",
-     "6. Herbal remedies or alcohol exposure: can cause CNS depression, masking lethargy.",
-     "7. Renal or liver failure: impair drug clearance, increase risk of electrolyte imbalance.",
-     "8. Age extremes: neonates have higher surface area to mass ratio; infants <6 months have immature brown fat."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for vulnerable populations in low‑resource settings.",
-    "b": [
-     "1. Children <6 months: use axillary or rectal temperature, avoid invasive monitoring if unavailable.",
-     "2. Pregnancy: monitor maternal temperature, provide warm blankets, avoid cold exposure during labour.",
-     "3. Elderly: higher risk of hypothermia from impaired thermoregulation, monitor for delirium.",
-     "4. People with HIV: ensure ART adherence, screen for opportunistic infections, adjust antibiotics for drug interactions.",
-     "5. Low‑resource settings: prioritize non‑invasive warming devices, use community health workers for early detection, rely on clinical signs when labs are unavailable."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside, investigations, management, complications and special factors.",
-    "b": [
-     "1. What is the first step in managing a 2‑day‑old infant with a rectal temperature of 35.2°C and poor feeding?",
-     "2. How would you interpret a capillary glucose of 2.3 mmol/L in this infant?",
-     "3. Which sign on examination would indicate severe hypothermia?",
-     "4. If the infant’s core temperature remains 31.5°C after 30 minutes of radiant warming, what is the next step?",
-     "5. What laboratory test would you order to rule out sepsis and what threshold would prompt antibiotic initiation?",
-     "6. Why should cold intravenous fluids be avoided in hypothermic infants?",
-     "7. In a setting without a thermometer, how can you clinically assess for hypothermia?",
-     "8. What is the target temperature range for therapeutic hypothermia in neonatal HIE?",
-     "9. How does malnutrition alter the management of hypothermia?",
-     "10. What are the red flags that would necessitate referral to a tertiary centre?"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Core body temperature <36.5°C = mild hypothermia (cold stress) in neonates and infants",
-   "Moderate hypothermia: 32.0°C–35.9°C",
-   "Severe hypothermia: <32.0°C",
-   "Hypoglycaemia threshold in neonates: <2.5 mmol/L (45 mg/dL)",
-   "Hypoglycaemia threshold in infants >1 month: <2.8 mmol/L (50 mg/dL)",
-   "Therapeutic hypothermia for HIE: target 33.0–34.0°C maintained for 72 hours",
-   "Rewarming after therapeutic hypothermia: 0.2–0.5°C per hour",
-   "Radiant warmers, incubators or warmed blankets are first‑line for moderate/severe hypothermia",
-   "Avoid rapid rewarming in moderate/severe cases to prevent arrhythmias and hypotension",
-   "Use 10% dextrose IV for hypoglycaemia <2.5 mmol/L in neonates"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define paediatric hypothermia and its staging.",
-    "a": "Paediatric hypothermia is a core temperature <36.5°C. Mild (cold stress) 36.0–36.4°C, moderate 32.0–35.9°C, severe <32.0°C.",
-    "hot": true
-   },
-   {
-    "q": "What is the first step in managing a 3‑day‑old neonate with rectal temperature 35.8°C and poor feeding?",
-    "a": "Immediate rewarming with a radiant warmer or incubator, monitor temperature, give 10% dextrose IV if glucose <2.5 mmol/L, and investigate for sepsis.",
-    "hot": true
-   },
-   {
-    "q": "Why must rewarming be gradual in moderate/severe hypothermia?",
-    "a": "Rapid rewarming can cause arrhythmias, hypotension, and cerebral vasodilation leading to intracranial haemorrhage.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate hypothermia from fever in a neonate?",
-    "a": "Check core temperature; hypothermia <36.5°C, fever >38°C. Look for mottling, pallor, and cold extremities versus flushed skin and warmth in fever.",
-    "hot": true
-   },
-   {
-    "q": "What bedside sign indicates severe hypothermia in an infant?",
-    "a": "Bradycardia <100 bpm, lethargy, hypoventilation, and mottled skin. Apnoea or cyanosis may also be present.",
-    "hot": true
-   },
-   {
-    "q": "When is therapeutic hypothermia contraindicated in HIE?",
-    "a": "If major congenital anomalies incompatible with life, onset of HIE symptoms >6 hours after birth, or severe metabolic acidosis uncorrected.",
-    "hot": true
-   },
-   {
-    "q": "What is the target core temperature for therapeutic hypothermia in HIE?",
-    "a": "33.0–34.0°C maintained for 72 hours, then rewarm at 0.2–0.5°C per hour.",
-    "hot": true
-   },
-   {
-    "q": "What monitoring is essential during therapeutic hypothermia?",
-    "a": "Continuous ECG, pulse oximetry, capnography, core temperature, and blood glucose to detect arrhythmias, hypoglycaemia, and seizures.",
-    "hot": true
-   },
-   {
-    "q": "Why is 10% dextrose preferred for neonatal hypoglycaemia?",
-    "a": "It provides rapid glucose rise, is isotonic, and avoids fluid overload seen with 5% dextrose.",
-    "hot": true
-   },
-   {
-    "q": "What is the most common cause of hypothermia in a preterm infant in a low‑resource setting?",
-    "a": "Environmental exposure: cold delivery rooms, inadequate clothing, and lack of heating.",
-    "hot": true
-   },
-   {
-    "q": "Explain the relationship between hypothermia and hypoglycaemia in neonates.",
-    "a": "Hypothermia reduces metabolic rate and energy expenditure, while hypoglycaemia limits glucose available for heat production; both worsen each other.",
-    "hot": true
-   },
-   {
-    "q": "What red flag signs would prompt immediate referral of a hypothermic infant?",
-    "a": "Bradycardia <100 bpm, apnea, severe lethargy, mottled skin, or hypoglycaemia <2.5 mmol/L.",
-    "hot": true
-   },
-   {
-    "q": "How does sepsis present differently in a hypothermic neonate compared to a febrile one?",
-    "a": "Sepsis may present with hypothermia, lethargy, poor feeding, and mottling rather than fever and tachycardia.",
-    "hot": true
-   },
-   {
-    "q": "What is the first-line investigation for a hypothermic infant when labs are unavailable?",
-    "a": "Clinical assessment, temperature trend, and bedside glucose measurement; if possible, capillary blood gas for pH and lactate.",
-    "hot": true
-   },
-   {
-    "q": "Why is a rectal temperature preferred over axillary in neonates?",
-    "a": "Rectal gives a more accurate core temperature, reducing misclassification of hypothermia.",
-    "hot": true
-   },
-   {
-    "q": "What is the significance of mottled skin in a hypothermic infant?",
-    "a": "It indicates peripheral vasoconstriction and impaired perfusion, a marker of severe hypothermia.",
-    "hot": true
-   },
-   {
-    "q": "How would you manage a 6‑month‑old infant with hypothermia, tachypnoea, and mottled skin?",
-    "a": "Rewarm, give 10% dextrose if glucose <2.8 mmol/L, start broad‑spectrum antibiotics for possible sepsis, and monitor vitals closely.",
-    "hot": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 2‑day‑old neonate has a rectal temperature of 35.2°C and a capillary glucose of 2.4 mmol/L. Which is the priority?",
-    "o": [
-     "Start antibiotics",
-     "Apply a warm blanket",
-     "Give 10% dextrose IV",
-     "Order a full blood count"
-    ],
-    "a": 2,
-    "e": "Hypoglycaemia is life‑threatening and must be corrected immediately."
-   },
-   {
-    "q": "A preterm infant in a rural clinic is 32°C core temperature. Which rewarming method is most appropriate?",
-    "o": [
-     "Radiant warmer",
-     "Rapid infusion of 0.9% saline",
-     "Ice packs",
-     "High‑flow oxygen"
-    ],
-    "a": 0,
-    "e": "Radiant warmers provide controlled, gradual rewarming."
-   },
-   {
-    "q": "Which of the following is NOT a contraindication for therapeutic hypothermia in HIE?",
-    "o": [
-     "Severe metabolic acidosis",
-     "Onset of HIE symptoms >6 hours after birth",
-     "Major congenital anomalies incompatible with life",
-     "Severe hypoglycaemia"
-    ],
-    "a": 0,
-    "e": "Metabolic acidosis can be corrected before cooling."
-   },
-   {
-    "q": "Which investigation is most useful when laboratory services are limited?",
-    "o": [
-     "Serum lactate",
-     "Chest X‑ray",
-     "Urine dipstick",
-     "Capillary blood gas"
-    ],
-    "a": 3,
-    "e": "Capillary blood gas gives pH and lactate quickly."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 4‑day‑old preterm infant (28 weeks GA) is admitted to a rural hospital. He is lethargic, has a rectal temperature of 34.5°C, and a capillary glucose of 2.3 mmol/L. He is not feeding well.",
-    "qs": [
-     {
-      "q": "What is the first immediate intervention?",
-      "a": "Rewarm with a radiant warmer and give 10% dextrose IV to correct hypoglycaemia."
-     },
-     {
-      "q": "What bedside sign would you look for to assess severity?",
-      "a": "Check for mottled skin, bradycardia (<100 bpm), and apnea."
-     },
-     {
-      "q": "If the infant remains hypothermic after 1 hour, what is the next step?",
-      "a": "Consider transfer to a higher‑level facility for possible therapeutic hypothermia and advanced support."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming 36.0°C is hypothermia; it is normal cold stress",
-   "Using 2.6 mmol/L as hypoglycaemia threshold in all infants",
-   "Rewarming too quickly in moderate hypothermia",
-   "Forgetting to monitor glucose during therapeutic hypothermia",
-   "Treating mild hypothermia with aggressive fluid boluses",
-   "Misclassifying 35.0°C as moderate when it is mild",
-   "Not recognizing mottled skin as a red flag",
-   "Ignoring the 6‑hour window for initiating therapeutic hypothermia"
-  ],
-  "exam": [
-   "Define paediatric hypothermia and its staging. — Paediatric hypothermia is a core temperature <36.5°C. Mild (cold stress) 36.0–36.4°C, moderate 32.0–35.9°C, severe <32.0°C.",
-   "What is the first step in managing a 3‑day‑old neonate with rectal temperature 35.8°C and poor feeding? — Immediate rewarming with a radiant warmer or incubator, monitor temperature, give 10% dextrose IV if glucose <2.5 mmol/L, and investigate for sepsis.",
-   "Why must rewarming be gradual in moderate/severe hypothermia? — Rapid rewarming can cause arrhythmias, hypotension, and cerebral vasodilation leading to intracranial haemorrhage.",
-   "How do you differentiate hypothermia from fever in a neonate? — Check core temperature; hypothermia <36.5°C, fever >38°C. Look for mottling, pallor, and cold extremities versus flushed skin and warmth in fever.",
-   "What bedside sign indicates severe hypothermia in an infant? — Bradycardia <100 bpm, lethargy, hypoventilation, and mottled skin. Apnoea or cyanosis may also be present.",
-   "When is therapeutic hypothermia contraindicated in HIE? — If major congenital anomalies incompatible with life, onset of HIE symptoms >6 hours after birth, or severe metabolic acidosis uncorrected.",
-   "What is the target core temperature for therapeutic hypothermia in HIE? — 33.0–34.0°C maintained for 72 hours, then rewarm at 0.2–0.5°C per hour.",
-   "What monitoring is essential during therapeutic hypothermia? — Continuous ECG, pulse oximetry, capnography, core temperature, and blood glucose to detect arrhythmias, hypoglycaemia, and seizures.",
-   "Why is 10% dextrose preferred for neonatal hypoglycaemia? — It provides rapid glucose rise, is isotonic, and avoids fluid overload seen with 5% dextrose.",
-   "What is the most common cause of hypothermia in a preterm infant in a low‑resource setting? — Environmental exposure: cold delivery rooms, inadequate clothing, and lack of heating.",
-   "Explain the relationship between hypothermia and hypoglycaemia in neonates. — Hypothermia reduces metabolic rate and energy expenditure, while hypoglycaemia limits glucose available for heat production; both worsen each other.",
-   "What red flag signs would prompt immediate referral of a hypothermic infant? — Bradycardia <100 bpm, apnea, severe lethargy, mottled skin, or hypoglycaemia <2.5 mmol/L.",
-   "How does sepsis present differently in a hypothermic neonate compared to a febrile one? — Sepsis may present with hypothermia, lethargy, poor feeding, and mottling rather than fever and tachycardia.",
-   "What is the first-line investigation for a hypothermic infant when labs are unavailable? — Clinical assessment, temperature trend, and bedside glucose measurement; if possible, capillary blood gas for pH and lactate."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-16",
-  "checked": "2026-11-16",
-  "trimmed": 2
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

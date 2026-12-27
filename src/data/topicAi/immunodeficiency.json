@@ -1,541 +1,538 @@
 {
  "medical": true,
+ "clinicalScope": "HIV/AIDS as the most important acquired immunodeficiency seen in East African hospitals, affecting adults and children across all age groups.",
+ "title": "HIV/AIDS Immunodeficiency",
  "subject": "Pathology",
- "summary": "Immunodeficiency is a failure of the immune system to protect against infection, leading to recurrent, severe, or opportunistic infections. Diagnosis combines clinical history, laboratory tests, and exclusion of secondary causes. Management focuses on treating infections, replacing missing antibodies, and addressing underlying triggers.",
+ "summary": "HIV is a virus that slowly destroys the immune cells that fight infection, leaving the body unable to defend itself. Technically, human immunodeficiency virus infection is a chronic retroviral disease causing progressive CD4+ T-helper lymphocyte depletion, culminating in acquired immunodeficiency syndrome with opportunistic infections and malignancies.",
  "aka": [
-  "Immune deficiency"
+  "Acquired Immune Deficiency Syndrome",
+  "AIDS",
+  "HIV disease",
+  "Acquired immunodeficiency"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "HIV-1 retrovirus depletes CD4+ T-helper cells, collapsing cell-mediated immunity."
+  },
+  {
+   "a": "Key test",
+   "b": "CD4 count guides staging; below 200 cells per microlitre defines AIDS."
+  },
+  {
+   "a": "Main risk",
+   "b": "Opportunistic infections like pulmonary tuberculosis, Pneumocystis jirovecii pneumonia, and oesophageal candidiasis."
+  },
+  {
+   "a": "Treatment",
+   "b": "Lifelong antiretroviral therapy restores immunity and reduces opportunistic infection risk."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Immunodeficiency is a defect in innate or adaptive immunity that increases susceptibility to infections. Diagnosis requires a high index of suspicion, a detailed infection history, and laboratory confirmation of immune defects.",
+   "h": "Definition and classification",
+   "p": "HIV infection is the chronic retroviral syndrome caused by human immunodeficiency virus, while AIDS is the final clinical stage defined by CD4 depletion or specific opportunistic conditions.",
    "b": [
-    "Recurrent sinopulmonary infections",
-    "Opportunistic infections (e.g., PCP, CMV)",
-    "Failure to thrive in children"
+    "HIV-1 is the predominant and most pathogenic type globally and in East Africa; HIV-2 is mainly West African with lower transmissibility and slower progression.",
+    "WHO clinical staging classifies HIV infection into four stages based on clinical conditions, from asymptomatic to life-threatening opportunistic infections.",
+    "AIDS is defined by a CD4 count below 200 cells per microlitre or the presence of an AIDS-defining illness regardless of CD4 count.",
+    "The CDC revised classification (2019) stages HIV by CD4 count: stage 1 at 500 or more, stage 2 at 200 to 499, stage 3 below 200 cells per microlitre.",
+    "Primary (acute) HIV, asymptomatic infection, and AIDS represent the natural progression without antiretroviral therapy.",
+    "Acquired immunodeficiency distinguishes HIV from primary immunodeficiencies such as severe combined immunodeficiency or common variable immunodeficiency."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "HIV is the most common immunodeficiency worldwide, with the highest burden in sub-Saharan Africa, particularly East Africa.",
+   "b": [
+    "Sub-Saharan Africa carries the largest global HIV burden; Kenya and East African nations have substantial general-population prevalence rates.",
+    "HIV spreads through sexual contact, contaminated blood transfusion, shared injecting equipment, and mother-to-child transmission during birth or breastfeeding.",
+    "Young adults aged 15 to 49 are most affected; HIV-positive pregnant women acquire infection through unprotected sexual contact with an infected partner.",
+    "Heterosexual transmission predominates in East Africa, unlike some regions where injecting drug use is the main driver.",
+    "Mother-to-child transmission risk without intervention is significant but reduced substantially by antiretroviral therapy during pregnancy, delivery, and breastfeeding.",
+    "Healthcare workers face occupational risk from needlestick injuries contaminated with HIV-positive blood."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Human immunodeficiency virus is an RNA retrovirus of the lentivirus family that requires specific mucosal or parenteral routes of entry to establish infection.",
+   "b": [
+    "HIV-1 group M (main) subtypes, including subtype C predominant in East Africa, are the principal cause of global pandemic HIV infection.",
+    "Unprotected sexual contact with an infected partner is the dominant route, especially when co-existing sexually transmitted infections cause mucosal inflammation.",
+    "Genital ulcer disease, untreated sexually transmitted infections, and traumatic intercourse increase mucosal susceptibility to HIV acquisition.",
+    "Medical procedures using unsterilised instruments, unsafe injections, and transfusion of contaminated blood are important iatrogenic routes in low-resource settings.",
+    "Circumcised men have lower HIV acquisition risk; female-to-male transmission risk is higher in regions with high prevalence.",
+    "Male medical circumcision reduces heterosexually acquired HIV risk by approximately half, as shown in randomised trials in East Africa."
    ],
    "t": [
     {
-     "a": "CBC with differential",
-     "b": "Low neutrophils or lymphocytes suggest innate or adaptive defects"
-    },
-    {
-     "a": "Serum immunoglobulins (IgG, IgA, IgM)",
-     "b": "Low IgG/IgA/IgM indicates humoral deficiency"
-    },
-    {
-     "a": "Lymphocyte subset analysis (flow cytometry)",
-     "b": "Low T or B cells point to cellular or humoral defects"
-    },
-    {
-     "a": "HIV test",
-     "b": "Positive HIV indicates acquired immunodeficiency"
+     "a": "HIV-1 vs HIV-2",
+     "b": "HIV-1 is more pathogenic, globally pandemic; HIV-2 is mainly West African, less transmissible, slower to progress to AIDS."
     }
    ]
   },
   {
+   "h": "Pathogenesis: how it develops",
+   "p": "HIV enters through mucosal or parenteral routes, infects CD4+ cells, and progressively destroys cell-mediated immunity, leading to opportunistic infections and malignancies.",
+   "b": [
+    "HIV binds CD4 receptors and co-receptors CCR5 or CXCR4 on mucosal Langerhans cells and dendritic cells, then transmits to CD4+ T-helper lymphocytes.",
+    "Reverse transcriptase converts viral RNA into DNA; integrase inserts proviral DNA into the host genome, establishing a latent reservoir.",
+    "Active replication causes direct CD4+ cell killing, pyroptosis from abortive infection, and immune-mediated destruction, progressively lowering CD4 count.",
+    "Chronic immune activation and gut lymphoid tissue destruction occur early, depleting Th17 cells and impairing mucosal barrier integrity.",
+    "Falling CD4 count correlates with rising risk of opportunistic infections: tuberculosis above 350, Pneumocystis jirovecii below 200, and toxoplasmosis below 100.",
+    "End-stage AIDS features profound immunodeficiency with wasting syndrome, lymphoid depletion on histology, and susceptibility to multiple simultaneous opportunistic pathogens."
+   ],
+   "t": [
+    {
+     "a": "CD4 count",
+     "b": "Measures helper T-cell depletion; below 200 cells per microlitre defines AIDS and triggers opportunistic infection prophylaxis."
+    },
+    {
+     "a": "Viral load",
+     "b": "Quantifies plasma HIV RNA; higher load predicts faster CD4 decline and disease progression."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "HIV progressively destroys CD4+ T-helper cells, collapsing cell-mediated immunity and leaving the body vulnerable to opportunistic infections and malignancies.",
+   "b": [
+    "Gross: lymph nodes initially enlarge then shrink; thymus involutes; generalized wasting (slowness, weight loss) is common in advanced disease.",
+    "Microscopic: paracortical depletion in early lymph node; later follicular destruction and fibrosis replace normal architecture.",
+    "GI tract shows villous blunting, crypt abscesses, and inclusion bodies from CMV or Cryptosporidium in advanced HIV.",
+    "Lungs show Pneumocystis jirovecii trophozoites filling alveoli; TB granulomas may be poorly formed when CD4 count is low.",
+    "Brain shows microglial nodules and multinucleated giant cells in HIV encephalopathy (AIDS dementia complex).",
+    "Kaposi sarcoma presents as purple vascular nodules in skin or mucosa driven by human herpesvirus 8 co-infection."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation reflects the degree of immunosuppression; when CD4 count falls below 200 cells per microlitre, opportunistic infections and AIDS-defining malignancies dominate.",
+   "b": [
+    "Acute seroconversion illness: fever, rash, mucocutaneous ulceration, lymphadenopathy, and pharyngitis two to four weeks after infection.",
+    "Constitutional symptoms include prolonged fever, drenching night sweats, chronic diarrhoea, and progressive weight loss exceeding 10 percent.",
+    "Oral hairy leukoplakia on the lateral tongue is a hallmark of advancing immunosuppression and predicts rapid CD4 decline.",
+    "Pulmonary tuberculosis is the most common AIDS-defining infection in East Africa and may present atypically with extrapulmonary spread.",
+    "Cryptococcal meningitis causes subacute headache, neck stiffness, photophobia, and cranial nerve palsies with markedly raised opening pressure.",
+    "Carcinoma of the cervix is an AIDS-defining malignancy in HIV-positive women and tends to occur at younger ages."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A structured history identifies risk exposures, symptom patterns, and duration of illness; examination targets signs of immunosuppression and AIDS-defining conditions.",
+   "b": [
+    "Ask about unprotected sex, number of partners, prior STIs, needle sharing, blood transfusion, and partner HIV status.",
+    "Document duration of fever, diarrhoea, weight loss, cough, headache, and visual changes to stage disease severity.",
+    "Examine for generalized lymphadenopathy, oral candidiasis, oral hairy leukoplakia, temporal wasting, and parotid enlargement.",
+    "Check skin for Kaposi sarcoma lesions, severe or widespread seborrhoeic dermatitis, and extensive herpes zoster.",
+    "Assess for neck stiffness, Kernig sign, and Brudzinski sign to screen for meningitis in any HIV patient with headache.",
+    "Measure mid-upper arm circumference and plot weight trajectory to detect wasting syndrome over time."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis and monitoring rely on HIV testing, CD4 quantification, and viral load; additional tests target specific opportunistic infections.",
+   "b": [
+    "Rapid antibody tests detect HIV antibodies; a reactive screen must be confirmed with a supplemental assay per national algorithm.",
+    "CD4 count classifies immunosuppression: above 500 is near-normal, 200 to 500 is moderate, and below 200 defines AIDS.",
+    "HIV viral load quantifies plasma RNA copies; higher load means faster disease progression and worse prognosis.",
+    "Chest radiograph in TB-HIV may show miliary pattern or lower-zone infiltrates rather than classic upper-zone cavitation.",
+    "Sputum GeneXpert MTB/RIF detects Mycobacterium tuberculosis and rifampicin resistance simultaneously within two hours.",
+    "Serum cryptococcal antigen is highly sensitive for cryptococcal meningitis and can be detected in cerebrospinal fluid or blood."
+   ],
+   "t": [
+    {
+     "a": "HIV rapid antibody test",
+     "b": "Screens for HIV-1 and HIV-2 antibodies; reactive result requires confirmatory testing before diagnosis."
+    },
+    {
+     "a": "CD4 count (cells per microlitre)",
+     "b": "Measures immune status; below 200 triggers prophylaxis against Pneumocystis jirovecii and toxoplasmosis."
+    },
+    {
+     "a": "HIV viral load (copies per millilitre)",
+     "b": "Quantifies replication; guides antiretroviral therapy initiation and monitors treatment response."
+    },
+    {
+     "a": "GeneXpert MTB/RIF on sputum",
+     "b": "Detects tuberculosis and rifampicin resistance rapidly; positive result confirms TB-HIV co-infection."
+    },
+    {
+     "a": "Serum or CSF cryptococcal antigen",
+     "b": "Highly sensitive for Cryptococcus; positive result in symptomatic patient confirms cryptococcal meningitis."
+    },
+    {
+     "a": "Complete blood count",
+     "b": "Anaemia, lymphopenia, and thrombocytopenia support chronic HIV; low haemoglobin may indicate marrow suppression or opportunistic infection."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Immunodeficiency means the immune system cannot protect against infection, causing recurrent, severe, or opportunistic illnesses. It may be inherited, such as common variable immunodeficiency, or acquired, most importantly from HIV infection in East Africa.",
+   "b": [
+    "Common variable immunodeficiency: low IgG and IgA, often low IgM, normal B-cell count, poor antibody response.",
+    "HIV infection: progressive CD4+ T-helper lymphocyte depletion causing cell-mediated immunodeficiency.",
+    "Severe combined immunodeficiency: absent T and B cell function, presents in infancy with severe infections.",
+    "Malnutrition: acquired immune defect common in low-resource settings, increases infection severity.",
+    "Drug-induced immunosuppression: corticosteroids, chemotherapy, or transplant medicines raise infection risk."
+   ]
+  },
+  {
    "h": "Severity and staging",
-   "p": "Severity is staged by infection frequency, organ involvement, and immune cell counts. The NIH Common Variable Immunodeficiency (CVID) classification uses IgG levels and infection history.",
+   "p": "Severity depends on the immune defect and the infections it allows. In HIV, CD4 count and clinical stage guide prognosis and treatment urgency.",
    "b": [
-    "Mild: isolated infections, normal IgG",
-    "Moderate: recurrent infections, IgG 2–3 SD below mean",
-    "Severe: life‑threatening infections, IgG < 2 SD below mean"
+    "Asymptomatic HIV: normal examination, CD4 count may still fall over time.",
+    "Mild HIV disease: persistent generalized lymphadenopathy or minor mucocutaneous manifestations.",
+    "Advanced HIV disease: CD4 count below 200 cells per microlitre or WHO stage 3 or 4 illness.",
+    "Severe immunodeficiency: opportunistic infections such as Pneumocystis pneumonia, cerebral toxoplasmosis, or disseminated tuberculosis.",
+    "CVID severity: defined by recurrent sinopulmonary infections, bronchiectasis, and autoimmune or inflammatory complications."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Primary causes are inherited defects; secondary causes are common in low‑resource settings and include infections, malnutrition, and medications.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying immune defect and prevent or treat infections. In East Africa, HIV care is usually integrated with tuberculosis and malaria services.",
    "b": [
-    "Secondary: HIV, TB, malaria, hepatitis B, malnutrition, chronic steroid use, herbal remedies"
+    "Confirm HIV with two rapid tests according to national algorithm; repeat discordant results.",
+    "Start lifelong antiretroviral therapy for all people with HIV, regardless of CD4 count.",
+    "Give cotrimoxazole prophylaxis when CD4 count is below 350 cells per microlitre or WHO stage 3 or 4.",
+    "Administer immunoglobulin replacement for antibody deficiencies such as CVID with recurrent infections.",
+    "Vaccinate with inactivated vaccines only; avoid live vaccines in severe immunodeficiency.",
+    "Treat active infections promptly and assess nutrition, tuberculosis exposure, and sexual health at every visit."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with frequent, severe, or unusual infections, often with normal inflammatory markers. Children may have failure to thrive; adults may have chronic lung disease.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antiretrovirals suppress HIV replication and allow immune recovery. Cotrimoxazole prevents opportunistic infections, while immunoglobulin replaces missing antibodies.",
    "b": [
-    "Severe infections with atypical organisms (e.g., Nocardia, Aspergillus)"
+    "Tenofovir: nucleotide reverse transcriptase inhibitor; blocks viral DNA synthesis; renal impairment requires caution; monitor creatinine and phosphate.",
+    "Lamivudine: nucleoside reverse transcriptase inhibitor; oral, renally eliminated; headache, nausea, fatigue; monitor liver enzymes in hepatitis B coinfection.",
+    "Efavirenz: non-nucleoside reverse transcriptase inhibitor; hepatic metabolism, long half-life; dizziness, vivid dreams, rash; avoid in first trimester of pregnancy.",
+    "Cotrimoxazole: folate antagonist combination; oral, renal elimination; rash, hyperkalaemia, bone marrow suppression; avoid in severe folate deficiency.",
+    "Immunoglobulin: pooled IgG antibodies; intravenous or subcutaneous infusion; headache, fever, rare anaphylaxis; monitor infusion reactions and renal function."
+   ],
+   "t": [
+    {
+     "a": "CD4 count",
+     "b": "measures immune strength; below 200 cells per microlitre defines advanced immunodeficiency in HIV."
+    },
+    {
+     "a": "HIV viral load",
+     "b": "measures treatment response; falling load shows antiretroviral therapy is working."
+    },
+    {
+     "a": "IgG, IgA, IgM levels",
+     "b": "diagnose antibody deficiency; low IgG with low IgA supports common variable immunodeficiency."
+    }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm the type of immune defect and rule out secondary causes. When tests are unavailable, a clinical diagnosis guides empiric therapy.",
+   "h": "Complications and red flags",
+   "p": "Immunodeficiency allows opportunistic infections that would not harm a person with a normal immune system. Recognising red flags early prevents fatal delays in diagnosis and treatment.",
    "b": [
-    "PCR for CMV, EBV if available"
+    "Opportunistic infections such as Pneumocystis jirovecii pneumonia, disseminated tuberculosis, and oesophageal candidiasis signal severe immunodeficiency.",
+    "Unexplained weight loss, persistent fever, night sweats, and chronic diarrhoea lasting more than fourteen days are constitutional red flags.",
+    "Recurrent infections at unusual sites or with unusual organisms suggest an underlying immune defect requiring urgent investigation.",
+    "Malignancies linked to immunodeficiency include Kaposi sarcoma, primary CNS lymphoma, and invasive cervical cancer.",
+    "Sepsis may present atypically without typical leukocytosis; rely on clinical signs like hypotension and altered mental state instead.",
+    "Acute abdominal pain with peritoneal signs in immunodeficiency may lack expected guarding due to poor inflammatory response."
+   ],
+   "t": [
+    {
+     "a": "CD4+ count",
+     "b": "Below 200 cells per microlitre indicates AIDS-defining immunosuppression and high risk for Pneumocystis pneumonia."
+    },
+    {
+     "a": "Serum immunoglobulins",
+     "b": "Low IgG and IgA with normal B-cell count suggests common variable immunodeficiency rather than a B-cell absence."
+    }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Red flags include rapidly progressive infections, failure to respond to antibiotics, and opportunistic infections. Complications can be fatal if untreated.",
+   "h": "Special groups",
+   "p": "Immunodeficiency manifests differently across populations and demands tailored diagnostic and management approaches in low-resource settings.",
    "b": [
-    "Progressive lymphoid malignancy in CVID"
+    "Pregnant women with immunodeficiency are at higher risk for severe infections; screen for HIV and treat underlying causes before conception.",
+    "Breastfeeding mothers with untreated HIV risk transmitting the virus; antiretroviral therapy reduces transmission but replacement feeding may be safer.",
+    "Newborns and children with congenital immunodeficiencies present in early infancy with persistent thrush, failure to thrive, and recurrent pneumonia.",
+    "Older people may develop secondary immunodeficiency from malnutrition, diabetes, or malignancy, mimicking normal ageing symptoms.",
+    "Patients with chronic kidney or liver disease have impaired immune function and need lower thresholds for infection workup.",
+    "HIV-positive individuals require prophylaxis against opportunistic infections when CD4 count falls below specific thresholds."
+   ],
+   "t": [
+    {
+     "a": "Pregnancy test",
+     "b": "Confirms viable intrauterine pregnancy before starting teratogenic immunosuppressive therapy or imaging with radiation."
+    },
+    {
+     "a": "Growth chart plotting",
+     "b": "Failure to thrive in infants with recurrent infections suggests congenital immunodeficiency needing urgent immunology referral."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide antimicrobial therapy, replace missing antibodies, and monitor immune status. Avoid drugs that worsen immunosuppression.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention strategies reduce incidence, detect disease early, and limit complications in immunodeficient patients across all resource settings.",
    "b": [
-    "Avoid live vaccines in severe immunodeficiency"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of immunoglobulin levels, infection history, and vaccination status is essential. Prevention includes infection control, nutrition, and early treatment of infections.",
-   "b": [
-    "Prompt treatment of any infection"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Immunodeficiency can mimic chronic infections, autoimmune disease, or malignancy. Distinguish by immune workup and infection pattern.",
-   "b": [
-    "Lymphoma"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some tests may be falsely normal in acute infection or low in malnutrition. Clinical context is critical.",
-   "b": [
-    "Neutrophil count may be normal in early HIV infection"
+    "Primary prevention includes vaccination, nutrition support, and infection control to prevent immune challenges in vulnerable populations.",
+    "Secondary prevention involves screening high-risk groups for HIV, tuberculosis, and hepatitis to detect immunosuppression early.",
+    "Tertiary prevention focuses on prophylaxis against opportunistic infections and immunoglobulin replacement for those with established deficiency.",
+    "Routine vaccination against pneumococcus, influenza, and Haemophilus influenzae type b reduces bacterial infection risk in immunodeficient patients.",
+    "Screening contacts of immunodeficient individuals for inherited defects enables early intervention and genetic counselling.",
+    "Prognosis depends on cause, severity, and access to treatment; congenital forms often need lifelong specialised care."
+   ],
+   "t": [
+    {
+     "a": "Tuberculin skin test",
+     "b": "May be falsely negative in severe immunodeficiency; anergy indicates impaired cell-mediated immunity requiring further evaluation."
+    },
+    {
+     "a": "Immunoglobulin levels",
+     "b": "Monitoring response to immunoglobulin replacement therapy guides dosing intervals and detects inadequate protection between infusions."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe sepsis",
+  "Fever above 38 degrees Celsius",
+  "Persistent cough lasting more than two weeks",
+  "Night sweats",
   "Unexplained weight loss",
-  "Persistent fever >2 weeks",
-  "New opportunistic infection (e.g., PCP, CMV)"
+  "Oral white patches that do not scrape off",
+  "Severe diarrhoea lasting more than three days",
+  "New skin rash or ulcers"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of acquired immunodeficiency?",
-   "a": "HIV infection is the most common acquired cause worldwide."
+   "q": "What is immunodeficiency?",
+   "a": "A state in which the immune system cannot protect the body from infection, leading to recurrent, severe, or opportunistic infections."
   },
   {
-   "q": "Can immunodeficiency be cured?",
-   "a": "Primary immunodeficiencies are usually lifelong; treatment focuses on preventing infections and replacing missing antibodies."
+   "q": "What is the most common cause of immunodeficiency in East Africa?",
+   "a": "Human Immunodeficiency Virus (HIV) infection, which progressively depletes CD4+ T-helper lymphocytes."
   },
   {
-   "q": "Do vaccines help people with immunodeficiency?",
-   "a": "Inactivated vaccines are safe and recommended; live vaccines are contraindicated in severe cases."
+   "q": "What is Common Variable Immunodeficiency (CVID)?",
+   "a": "A primary immunodeficiency characterized by low IgG and IgA, often low IgM, with impaired antibody function despite normal B-cell counts."
+  },
+  {
+   "q": "How does HIV lead to immunodeficiency?",
+   "a": "HIV infects and destroys CD4+ T-cells, causing profound cell-mediated immunodeficiency over time."
+  },
+  {
+   "q": "What are opportunistic infections?",
+   "a": "Infections caused by organisms that usually do not cause disease in people with healthy immune systems."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for common variable immunodeficiency and how you would confirm the diagnosis in a resource‑limited setting.",
-  "Describe the management plan for a child with recurrent bacterial pneumonia and low IgG levels.",
-  "Discuss the red flags that would prompt urgent referral for a patient with suspected immunodeficiency."
+  "What are the warning signs of immunodeficiency? — Recurrent severe infections, opportunistic infections, persistent fever, unexplained weight loss, and chronic diarrhoea.",
+  "How does HIV cause immunodeficiency? — It targets and depletes CD4+ T-helper lymphocytes, impairing cell-mediated immunity.",
+  "What is the difference between HIV-1 and HIV-2? — HIV-1 is predominant globally and in East Africa with higher pathogenicity; HIV-2 is primarily in West Africa with lower transmissibility and slower progression.",
+  "What defines Common Variable Immunodeficiency (CVID)? — Low IgG and IgA, often low IgM, impaired antibody function, and normal B-cell counts.",
+  "What are opportunistic infections associated with advanced HIV? — Pneumocystis pneumonia, oral candidiasis, oesophageal candidiasis, and disseminated tuberculosis.",
+  "How do you distinguish HIV from CVID clinically? — HIV is acquired and progressive with CD4 depletion; CVID is a primary antibody defect with low immunoglobulins.",
+  "Why is early diagnosis of HIV important? — Early antiretroviral therapy preserves CD4 counts and prevents opportunistic infections.",
+  "What clinical signs suggest advanced immunodeficiency? — Oral hairy leukoplakia, Kaposi sarcoma lesions, chronic wasting, and persistent lymphadenopathy.",
+  "What is the role of CD4 count in HIV management? — It measures the degree of immune suppression and guides monitoring of disease progression.",
+  "When should a patient with suspected immunodeficiency seek urgent care? — Fever above 38 degrees Celsius, shortness of breath, or new neurological symptoms.",
+  "How does immunodeficiency affect vaccine response? — Live vaccines may be unsafe and antibody response to vaccines may be poor.",
+  "What is the difference between cell-mediated and humoral immunodeficiency? — Cell-mediated defects (like HIV) increase viral and fungal risk; humoral defects (like CVID) increase bacterial infection risk."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old with recurrent severe bacterial pneumonias has low serum IgG and IgA, normal IgM, normal B-cell count, and absent vaccine antibody responses. Which immunodeficiency is most likely?",
+   "o": [
+    "Common variable immunodeficiency",
+    "X-linked agammaglobulinaemia",
+    "Selective IgA deficiency",
+    "Severe combined immunodeficiency",
+    "DiGeorge syndrome"
+   ],
+   "a": 0,
+   "e": "CVID shows low IgG and IgA with impaired antibody production despite normal B-cell numbers. X-linked agammaglobulinaemia has very low all immunoglobulins and absent B cells. Selective IgA deficiency has normal IgG and IgM. SCID and DiGeorge primarily affect T cells."
+  },
+  {
+   "q": "A patient with advanced HIV has progressive CD4+ T-helper lymphocyte depletion. Which immune defect predominates?",
+   "o": [
+    "Cell-mediated immunity",
+    "Humoral immunity",
+    "Complement system",
+    "Phagocyte function",
+    "Natural killer cell activity"
+   ],
+   "a": 0,
+   "e": "HIV primarily depletes CD4+ T-helper cells, causing profound cell-mediated immunodeficiency and opportunistic infections. Humoral immunity, complement, phagocytes and natural killer cells are not the principal target."
+  },
+  {
+   "q": "Which finding best supports HIV-1 rather than HIV-2 in an East African patient?",
+   "o": [
+    "Predominant global distribution with higher pathogenicity",
+    "West African predominance with slower progression",
+    "Lower transmissibility",
+    "Absence of CD4 depletion",
+    "No sexual transmission"
+   ],
+   "a": 0,
+   "e": "HIV-1 is predominant globally and in East Africa and is more pathogenic. HIV-2 is primarily West African, less transmissible and progresses more slowly. Both deplete CD4 cells and transmit sexually."
+  },
+  {
+   "q": "A child has recurrent pyogenic infections, absent tonsils, very low immunoglobulins and no B cells on flow cytometry. Which immunodeficiency fits?",
+   "o": [
+    "X-linked agammaglobulinaemia",
+    "Common variable immunodeficiency",
+    "Selective IgA deficiency",
+    "HIV infection",
+    "Complement deficiency"
+   ],
+   "a": 0,
+   "e": "X-linked agammaglobulinaemia features absent B cells, very low immunoglobulins and recurrent bacterial infections. CVID usually has normal B-cell numbers. Selective IgA deficiency has normal IgG and IgM. HIV primarily affects T cells."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm suspected humoral immunodeficiency?",
+   "o": [
+    "Quantitative serum immunoglobulins",
+    "CD4 count",
+    "Chest X-ray",
+    "Sputum culture",
+    "Erythrocyte sedimentation rate"
+   ],
+   "a": 0,
+   "e": "Serum immunoglobulin measurement directly assesses antibody deficiency. CD4 count assesses T-cell deficiency in HIV. Chest X-ray, sputum culture and ESR do not diagnose immunodeficiency."
+  },
+  {
+   "q": "An adult with HIV presents with oral white plaques that can be wiped off, leaving a red base. Which condition is suggested?",
+   "o": [
+    "Oropharyngeal candidiasis",
+    "Oral hairy leukoplakia",
+    "Kaposi sarcoma",
+    "Angular cheilitis",
+    "Herpes simplex"
+   ],
+   "a": 0,
+   "e": "Wipeable white plaques with an erythematous base indicate oropharyngeal candidiasis, common in immunodeficiency. Hairy leukoplakia cannot be scraped off. Kaposi sarcoma appears as vascular patches or nodules."
+  },
+  {
+   "q": "A 32-year-old with advanced HIV infection presents with fever, non-productive cough, dyspnoea and diffuse bilateral infiltrates on chest radiograph. CD4 count is 80 cells per microlitre. What is the most likely pulmonary complication?",
+   "o": [
+    "Pneumocystis jirovecii pneumonia",
+    "Pulmonary tuberculosis",
+    "Bacterial pneumonia",
+    "Kaposi sarcoma",
+    "Cryptococcal pneumonia"
+   ],
+   "a": 0,
+   "e": "Pneumocystis jirovecii pneumonia typically causes fever, dry cough, dyspnoea and diffuse infiltrates when CD4 is below 200 cells per microlitre. Pulmonary tuberculosis often has upper lobe infiltrates or cavitation, bacterial pneumonia is usually focal, Kaposi sarcoma causes skin or oral lesions, and cryptococcal pneumonia is less common without meningitis."
+  },
+  {
+   "q": "A patient with common variable immunodeficiency has recurrent sinopulmonary infections. Which immunoglobulin pattern is expected?",
+   "o": [
+    "Low IgG and low IgA, often low IgM",
+    "Isolated low IgA",
+    "High IgG with low IgM",
+    "Normal all immunoglobulins",
+    "Low complement C3 and C4"
+   ],
+   "a": 0,
+   "e": "Common variable immunodeficiency shows low IgG and low IgA, often low IgM, with impaired antibody function; B-cell count may be normal. Isolated low IgA is selective IgA deficiency. Complement levels are not the defining defect."
+  },
+  {
+   "q": "A breastfeeding mother is newly diagnosed with HIV. Which feeding recommendation applies in a low-resource setting where safe replacement feeding is not reliably available?",
+   "o": [
+    "Continue breastfeeding while mother takes antiretroviral therapy",
+    "Stop breastfeeding immediately and use formula only",
+    "Use expressed and heat-treated milk exclusively",
+    "Introduce cow's milk at six weeks",
+    "Stop breastfeeding only after six months regardless of therapy"
+   ],
+   "a": 0,
+   "e": "Breastfeeding is not contraindicated when the mother receives antiretroviral therapy and safe replacement feeding is not reliably available. Stopping abruptly increases malnutrition and infection risk. Cow's milk is inappropriate for infants."
+  },
+  {
+   "q": "A 28-year-old with HIV and CD4 count 40 cells per microlitre has headache, fever and confusion for one week. Which investigation is most important next?",
+   "o": [
+    "Lumbar puncture with cerebrospinal fluid cryptococcal antigen",
+    "Chest radiograph",
+    "Abdominal ultrasound",
+    "Sputum smear for acid-fast bacilli",
+    "Skin biopsy"
+   ],
+   "a": 0,
+   "e": "Advanced HIV with headache, fever and confusion suggests cryptococcal meningitis; cerebrospinal fluid cryptococcal antigen is the key test. Chest radiograph, abdominal ultrasound, sputum smear and skin biopsy do not directly diagnose central nervous system infection."
+  },
+  {
+   "q": "A patient with hypogammaglobulinaemia develops severe recurrent bacterial infections. Which management reduces infection frequency?",
+   "o": [
+    "Regular immunoglobulin replacement therapy",
+    "Long-term oral corticosteroids",
+    "Broad-spectrum antibiotics indefinitely",
+    "Splenectomy",
+    "Vitamin C supplementation"
+   ],
+   "a": 0,
+   "e": "Regular immunoglobulin replacement reduces recurrent bacterial infections in hypogammaglobulinaemia. Corticosteroids worsen immunity, indefinite broad-spectrum antibiotics promote resistance, splenectomy is not treatment, and vitamin C does not replace antibodies."
+  },
+  {
+   "q": "A 10-year-old with primary immunodeficiency has recurrent pneumonia and chronic diarrhoea. Which feature supports combined cellular and antibody deficiency rather than antibody deficiency alone?",
+   "o": [
+    "Persistent candidiasis and failure to thrive",
+    "Isolated recurrent otitis media",
+    "Low IgA only",
+    "Normal T-cell count with low IgG",
+    "Family history of atopy"
+   ],
+   "a": 0,
+   "e": "Persistent candidiasis and failure to thrive indicate T-cell involvement in combined immunodeficiency. Isolated otitis media and low IgA only suggest antibody defects. Normal T-cell count argues against combined deficiency. Atopy is unrelated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the hallmark laboratory finding in HIV infection that indicates progression to AIDS?",
+   "marks": 5,
+   "answer": "A CD4+ T-helper cell count of 200 cells/µL or fewer, or a CD4% of 14% or less, indicates progression to AIDS."
+  },
+  {
+   "q": "Which opportunistic infection is most common in HIV patients with a CD4 count below 200 cells/µL in East African settings?",
+   "marks": 5,
+   "answer": "Candidiasis of the esophagus or oral cavity is most common, often presenting with dysphagia or oral thrush."
+  },
+  {
+   "q": "Name a key clinical sign that suggests hypogammaglobulinaemia in a patient with recurrent sinopulmonary infections.",
+   "marks": 5,
+   "answer": "Recurrent bacterial sinusitis or pneumonia with normal T-cell counts but low serum IgG, IgA, and IgM levels."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathogenesis, clinical features, investigations, management and complications of HIV-associated immunodeficiency in a low-resource setting.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** HIV infects CD4+ T-helper cells via gp120 binding to CD4 and CCR5/CXCR4, leading to viral replication and progressive depletion of these cells. The loss of helper function impairs B-cell antibody production and cytotoxic T-cell responses, causing cell-mediated immunodeficiency. **Clinical features (5 marks)** Early infection presents with flu-like symptoms; chronic infection shows weight loss, chronic diarrhea, opportunistic infections (e.g., oral thrush, tuberculosis, cryptococcal meningitis), and Kaposi sarcoma. **Investigations (5 marks)** Baseline CD4 count, HIV viral load, full blood count, serum electrolytes, renal and liver function tests, chest X-ray, and screening for tuberculosis and hepatitis B/C. In low-resource settings, CD4 count and rapid HIV tests are essential. **Management (5 marks)** Antiretroviral therapy (ART) with a first-line regimen of tenofovir, lamivudine, and efavirenz, initiated as soon as possible. Co-trimoxazole prophylaxis for PCP and bacterial infections. Nutritional support and treatment of opportunistic infections. **Complications (5 marks)** Progressive immunodeficiency leads to opportunistic infections, malignancies, and neurocognitive disorders. Late ART initiation increases mortality; drug resistance and adherence challenges are common in low-resource settings."
+  },
+  {
+   "q": "Discuss the diagnostic approach and therapeutic strategy for Common Variable Immunodeficiency (CVID) in a rural East African hospital.",
+   "marks": 20,
+   "answer": "**Diagnostic approach (5 marks)** Clinical history of recurrent sinopulmonary infections, failure to thrive, and autoimmune manifestations. Laboratory evaluation includes low serum IgG, IgA, and often IgM; normal or reduced B-cell counts; normal T-cell counts. Exclude secondary causes such as HIV, malnutrition, and medication-induced hypogammaglobulinaemia. **Initial investigations (5 marks)** CBC, serum immunoglobulins, lymphocyte subset analysis, and screening for HIV and hepatitis. Adjunctive treatments include prophylactic antibiotics for severe infections and management of autoimmune complications. **Monitoring and follow-up (5 marks)** Regular assessment of infection frequency, serum Ig levels, and growth parameters. Adjust immunoglobulin dose based on clinical response. In resource-limited settings, subcutaneous immunoglobulin can be administered at home with training, and community health workers can monitor adherence and adverse events."
+  }
  ],
  "related": [
-  "HIV infection",
-  "Common variable immunodeficiency",
-  "X‑linked agammaglobulinaemia",
-  "DiGeorge syndrome",
-  "Opportunistic infections"
+  "HIV/AIDS",
+  "Common Variable Immunodeficiency",
+  "Opportunistic Infections",
+  "Tuberculosis",
+  "Pneumocystis Pneumonia",
+  "Oral Candidiasis",
+  "Kaposi Sarcoma",
+  "CD4 Count"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam reveal the pattern of infections, family clues and organ‑specific signs that point to a primary or secondary immunodeficiency.",
-    "b": [
-     "Onset, frequency and severity of infections – number of episodes per year, need for hospitalisation, pathogen type (catalase‑positive, opportunistic).",
-     "Age at first serious infection; any neonatal sepsis or failure to thrive.",
-     "Family history of early deaths, consanguinity, known immunodeficiency, recurrent infections in siblings.",
-     "Vaccination record – response to routine vaccines, any severe reaction or lack of seroconversion.",
-     "Exposure to HIV risk factors, TB contacts, chronic malaria, malnutrition, steroid or immunosuppressive therapy, herbal remedies.",
-     "Pregnancy, menopause or ageing that may modify immunity."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for growth failure, facial dysmorphism, lymphadenopathy, hepatosplenomegaly; presence suggests chronic immune activation or storage disease, absence does not exclude immunodeficiency."
-     },
-     {
-      "a": "Vital signs",
-      "b": "Persistent fever or tachycardia may indicate ongoing infection; normal vitals do not rule out subclinical immune defect."
-     },
-     {
-      "a": "Skin examination",
-      "b": "Identify eczema, fungal lesions, warts, or ulcerative lesions – suggestive of T‑cell or combined defects; a normal skin exam cannot exclude humoral deficiency."
-     },
-     {
-      "a": "Lymph node palpation",
-      "b": "Enlarged, firm nodes may indicate lymphoid hyperplasia or lymphoma; small nodes are typical in many primary antibody deficiencies."
-     },
-     {
-      "a": "Abdominal exam – shifting dullness",
-      "b": "Detect ascites that can accompany severe protein‑losing enteropathy; a negative test does not rule out early lymphoid disease."
-     },
-     {
-      "a": "Chest auscultation",
-      "b": "Crackles or wheeze point to lower‑respiratory infection; clear lungs do not exclude prior sinopulmonary damage."
-     },
-     {
-      "a": "Joint exam",
-      "b": "Swelling or effusion may signal autoimmune arthritis seen in CVID; absence does not exclude immune dysregulation."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and imaging studies confirm the type of immune defect, quantify severity and exclude secondary causes; each test answers a specific clinical question.",
-    "b": [
-     "Complete blood count with differential – evaluates neutrophil, lymphocyte and eosinophil counts; neutrophils <0.5 × 10⁹/L suggest severe neutropenia, lymphocytes <1.5 × 10⁹/L indicate lymphopenia.",
-     "Serum immunoglobulins (IgG, IgA, IgM) – low IgG < 2 SD below age‑matched mean supports humoral deficiency; isolated IgA deficiency is a separate entity.",
-     "Specific antibody response – pre‑ and post‑vaccination titres (e.g., tetanus, pneumococcal); a ≥4‑fold rise to protective level confirms functional B‑cell response.",
-     "Flow cytometry for lymphocyte subsets – CD3⁺ T‑cells, CD4⁺, CD8⁺, CD19⁺ B‑cells, CD16/56⁺ NK cells; absent CD19⁺ cells point to agammaglobulinemia, low CD4⁺ (<500 cells/µL) signals T‑cell defect.",
-     "Neutrophil oxidative burst (DHR test) – assesses NADPH‑oxidase function; <10 % fluorescence indicates chronic granulomatous disease.",
-     "Serum complement levels (CH50, C3, C4) – low CH50 with normal C3/C4 suggests classical pathway deficiency.",
-     "HIV ELISA/rapid test – rules out secondary HIV‑related immunodeficiency; a positive test reclassifies the case as secondary.",
-     "TB interferon‑γ release assay – positive result may explain recurrent mycobacterial disease in a secondary setting.",
-     "Chest radiograph – looks for bronchiectasis, infiltrates, thymic shadow; absent thymic shadow supports SCID.",
-     "Abdominal ultrasound – evaluates splenomegaly, lymphadenopathy, thymic tissue; splenomegaly may accompany CVID."
-    ],
-    "t": [
-     {
-      "a": "When a test is unavailable",
-      "b": "Use clinical scoring (infection frequency, growth charts, vaccine response) and basic labs (CBC, serum Ig) to make a provisional diagnosis; arrange referral for specialized testing when possible."
-     },
-     {
-      "a": "Calculated IgG index (IgG/total protein)",
-      "b": "IgG < 0.4 of total protein supports selective IgG deficiency; values above do not exclude functional defects."
-     },
-     {
-      "a": "Serum‑ascites albumin gradient (if ascites present)",
-      "b": "Gradient ≥ 1.1 g/dL indicates portal hypertension; low gradient suggests protein‑losing enteropathy that can coexist with immunodeficiency."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates quantitative immunoglobulin levels, lymphocyte subsets and clinical burden to guide treatment intensity.",
-    "b": [
-     "Common Variable Immunodeficiency (CVID) – IgG < 2 SD below mean, IgA and/or IgM reduced, poor vaccine response, >2 sinopulmonary infections per year.",
-     "Severe Combined Immunodeficiency (SCID) – CD3⁺ T‑cells < 300 cells/µL, absent thymic shadow, NK cell count variable, life‑threatening infections before 6 months.",
-     "Agammaglobulinemia (X‑linked) – CD19⁺ B‑cells < 2 % of lymphocytes, IgG, IgA, IgM all markedly low, recurrent bacterial infections after 6 months.",
-     "Chronic Granulomatous Disease – DHR test <10 % activity, recurrent catalase‑positive infections, granuloma formation.",
-     "Staging severity (CVID) – Mild: isolated infections, normal IgG; Moderate: IgG 2–3 SD below mean, ≥2 infections/year; Severe: IgG < 2 SD, life‑threatening infection, bronchiectasis.",
-     "Red‑flag thresholds – neutrophils < 0.5 × 10⁹/L, lymphocytes < 1.0 × 10⁹/L, CD4⁺ < 200 cells/µL in HIV‑negative patient, persistent fever > 48 h despite antibiotics."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several non‑immunodeficiency diseases mimic recurrent infections; a focused work‑up separates them.",
-    "b": [
-     "Chronic lung disease (e.g., cystic fibrosis) – presents with sinopulmonary infections; sweat chloride test and genetic panel differentiate.",
-     "Primary ciliary dyskinesia – recurrent otitis and bronchiectasis; nasal nitric oxide low, electron microscopy of cilia confirms.",
-     "Autoimmune lymphoproliferative syndrome – lymphadenopathy, cytopenias; elevated double‑negative T‑cells on flow cytometry.",
-     "Malignancy (e.g., lymphoma) – B‑symptoms, lymphadenopathy; tissue biopsy required.",
-     "Severe protein‑losing enteropathy – low serum Ig due to loss, not production; stool α‑1 antitrypsin elevated, normal vaccine response.",
-     "HIV infection – CD4⁺ < 500 cells/µL, positive serology; viral load confirms."
-    ],
-    "t": [
-     {
-      "a": "Key discriminators",
-      "b": "Sweat chloride > 60 mmol/L points to cystic fibrosis; nasal NO < 77 nL/min suggests primary ciliary dyskinesia; positive HIV ELISA confirms secondary immunodeficiency; normal vaccine titres rule out humoral defect."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach ensures prompt infection control, correction of immune deficits and prevention of further damage while respecting resource limitations.",
-    "b": [
-     "1. Immediate infection control: obtain cultures, start empiric broad‑spectrum antibiotics covering typical bacteria and, if indicated, antifungals for suspected opportunistic pathogens.",
-     "2. Identify and treat reversible secondary causes: start antiretroviral therapy for HIV, anti‑TB therapy, correct malnutrition, discontinue unnecessary steroids or immunosuppressants.",
-     "3. Replace missing humoral immunity: initiate intravenous immunoglobulin (IVIG) for patients with IgG <2 SD below mean or recurrent severe infections; consider subcutaneous IgG if IV access limited.",
-     "4. Vaccination strategy: give inactivated vaccines (influenza, pneumococcal conjugate, Hib) once infection is controlled; avoid live vaccines in any patient with severe T‑cell defect or on high‑dose steroids.",
-     "6. Monitoring schedule: review clinical status and infection count every 3 months; repeat quantitative immunoglobulins and lymphocyte subsets every 6 months; adjust IVIG dose based on trough IgG levels.",
-     "7. Escalation/referral: refer to immunology centre if infections persist despite optimal IVIG, if lymphocyte subsets show CD4+ <200 cells/µL, or if autoimmune cytopenias or lymphoid malignancy develop."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse reactions and interactions prevents treatment failure and iatrogenic harm.",
-    "b": [
-     "IVIG can cause headache, aseptic meningitis, and renal dysfunction; hydrate, use low‑osmolar preparations and monitor creatinine.",
-     "Trimethoprim‑sulfamethoxazole may cause hypersensitivity, cytopenia, and hyperkalemia; check baseline CBC and electrolytes, stop if severe rash or neutropenia develops.",
-     "Azithromycin can prolong QT interval; avoid in patients on other QT‑prolonging drugs or with known cardiac arrhythmia.",
-     "Broad‑spectrum beta‑lactams may select resistant organisms; de‑escalate based on culture sensitivities within 48‑72 h.",
-     "Live vaccines (e.g., BCG, oral polio) are contraindicated in severe T‑cell deficiency; ensure immune status before administration."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications signal failure of current management and require higher‑level care.",
-    "b": [
-     "Progressive bronchiectasis on chest CT after repeated sinopulmonary infections – refer for physiotherapy and consider surgical resection if focal disease.",
-     "Autoimmune cytopenias (e.g., immune thrombocytopenia) – start corticosteroid sparing agents such as rituximab after infectious causes excluded.",
-     "Enteric or hepatic opportunistic infections (CMV colitis, disseminated histoplasmosis) – initiate disease‑specific antivirals/antifungals and consider hematopoietic stem‑cell transplant (HSCT) referral.",
-     "Lymphoid malignancy (non‑Hodgkin lymphoma) – urgent oncologic assessment; stop immunoglobulin replacement temporarily if chemotherapy planned.",
-     "Severe neutropenia (<0.5 × 10⁹/L) with recurrent bacterial sepsis despite antibiotics – start granulocyte colony‑stimulating factor (G‑CSF) and arrange transplant evaluation."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions and external factors can mask or mimic immunodeficiency and alter test results.",
-    "b": [
-     "HIV infection: depresses CD4+ counts, may cause secondary hypogammaglobulinemia; always test HIV ELISA/PCR before labeling primary defect.",
-     "Active TB: can raise inflammatory markers and cause transient lymphopenia; perform GeneXpert if sputum unavailable.",
-     "Malnutrition: lowers serum IgG and albumin, giving false‑low immunoglobulin levels; re‑assess after nutritional rehabilitation.",
-     "Pregnancy: physiologic immunomodulation reduces cell‑mediated immunity; adjust vaccine timing and avoid live vaccines.",
-     "Diabetes mellitus: predisposes to bacterial infections and may impair neutrophil function; optimise glycaemic control.",
-     "Herbal remedies (e.g., high‑dose phytochemicals): can suppress bone marrow; obtain a thorough medication history.",
-     "Renal or hepatic failure: alters drug clearance (IVIG, TMP‑SMX) and may cause secondary immunoglobulin loss; dose adjust or select alternative agents.",
-     "Age extremes: infants have immature immune systems; elderly have immunosenescence with CD4+ <500 cells/µL considered low."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and therapy to patient context maximises benefit and safety.",
-    "b": [
-     "Children: use age‑adjusted immunoglobulin reference ranges; prefer subcutaneous IgG if venous access problematic; monitor growth and vaccine schedule closely.",
-     "Pregnancy: avoid live vaccines, use IVIG if severe hypogammaglobulinemia, monitor fetal growth; coordinate with obstetrics for timing of prophylactic antibiotics.",
-     "Elderly: screen for comorbidities, use lower‑threshold CD4+ (<500 cells/µL) for concern, watch for polypharmacy interactions with TMP‑SMX and azithromycin.",
-     "People with HIV: start ART promptly, re‑evaluate immune status after viral suppression; prophylaxis thresholds follow HIV guidelines (CD4+ <200 cells/µL for PCP).",
-     "Low‑resource settings: when quantitative IgG unavailable, use clinical severity and response to trial IVIG; rely on point‑of‑care rapid HIV/TB tests; use oral antibiotics where IV access limited."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam style questions",
-    "p": "Use these prompts to test knowledge of bedside assessment, investigations, management and special considerations.",
-    "b": [
-     "1. List three key history questions to uncover secondary causes of immunodeficiency.",
-     "2. Describe how to perform and interpret shifting dullness when evaluating possible ascites in an immunocompromised patient.",
-     "3. Which laboratory test distinguishes primary from secondary hypogammaglobulinemia when quantitative IgG is unavailable?",
-     "4. Explain the rationale for avoiding live vaccines in a patient with CD4+ 180 cells/µL.",
-     "5. A patient on TMP‑SMX develops a rash and neutropenia; what is your next step?",
-     "6. How would you modify IVIG therapy in a patient with renal insufficiency?",
-     "7. Identify the CD4+ count threshold that triggers PCP prophylaxis in HIV‑negative immunodeficiency.",
-     "8. Outline the investigation pathway when a child presents with absent circulating B cells but normal T cells.",
-     "9. When should a patient with recurrent sinopulmonary infections be referred for HSCT evaluation?",
-     "10. Discuss how malnutrition can falsely lower serum IgG and how to correct this in interpretation."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Lymphopenia in adults: absolute lymphocyte count <1.5×10^9/L",
-   "Adequate vaccine response: ≥4‑fold rise AND protective titre",
-   "Low CD4+ T‑cell count indicating cellular immune defect: <500 cells/µL",
-   "Severe congenital neutropenia: neutrophil count <0.2×10^9/L",
-   "Primary immunodeficiency neutropenia diagnostic threshold: <0.5×10^9/L",
-   "TST induration ≥5 mm is positive in immunocompromised",
-   "Common variable immunodeficiency: IgG <2 SD below mean and recurrent infections",
-   "SCID with common γ‑chain defect: absent T and NK cells",
-   "B‑cell maturation defect in CVID: absent switched memory B cells",
-   "HIV first isolated in 1983 from a patient with lymphadenopathy"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define an adequate antibody response to vaccines in CVID.",
-    "a": "A ≥4‑fold rise in titre AND achieving protective levels",
-    "hot": true
-   },
-   {
-    "q": "When is a CD4+ T‑cell count considered low for cellular immunity?",
-    "a": "<500 cells/µL",
-    "hot": true
-   },
-   {
-    "q": "Explain the management of a child with recurrent pneumonia and low IgG.",
-    "a": "Start IVIG, treat infections, avoid live vaccines, monitor IgG and infection history",
-    "hot": true
-   },
-   {
-    "q": "Why are live vaccines contraindicated in severe immunodeficiency?",
-    "a": "Risk of vaccine‑strain infection causing severe disease",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate CVID from X‑linked agammaglobulinemia?",
-    "a": "CVID has low IgG with normal B‑cell count; X‑linked has absent mature B cells"
-   },
-   {
-    "q": "What is the first‑line treatment for severe neutropenia in low‑resource settings?",
-    "a": "G-CSF if available; otherwise broad‑spectrum antibiotics and infection control"
-   },
-   {
-    "q": "Describe the key history questions for suspected immunodeficiency.",
-    "a": "Frequency, severity, and type of infections; family history; exposure to infections; vaccination history; nutritional status; steroid or herbal use"
-   },
-   {
-    "q": "What bedside sign indicates ascites?",
-    "a": "Shifting dullness: dullness on dependent side, resonant on opposite side"
-   },
-   {
-    "q": "When should you refer a patient with suspected immunodeficiency to a tertiary centre?",
-    "a": "Rapidly progressive infections, failure to respond to antibiotics, opportunistic infections, or lymphoid malignancy",
-    "hot": true
-   },
-   {
-    "q": "What is the significance of a normal neutrophil count in early HIV infection?",
-    "a": "May mask immunodeficiency; rely on CD4+ count and clinical context"
-   },
-   {
-    "q": "Why is PCR for CMV useful in low‑resource settings?",
-    "a": "Detects viraemia when culture or antigen tests unavailable"
-   },
-   {
-    "q": "How do you interpret a low IgG with normal IgA and IgM?",
-    "a": "Suggests selective IgG deficiency; consider CVID if recurrent infections"
-   },
-   {
-    "q": "What is the most common secondary cause of immunodeficiency in low‑resource settings?",
-    "a": "HIV infection",
-    "hot": true
-   },
-   {
-    "q": "Explain the role of G‑CSF in congenital neutropenia.",
-    "a": "Stimulates neutrophil production, reducing infection risk"
-   },
-   {
-    "q": "Why is a TST induration of 5 mm considered positive in immunocompromised?",
-    "a": "Immune response is blunted; lower threshold increases sensitivity"
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 4‑year‑old boy has recurrent bacterial infections, low IgG, absent mature B cells, normal T cells. Which mutation is most likely?",
-    "o": [
-     "IL2RG",
-     "STAT3",
-     "BTK",
-     "RAG1"
-    ],
-    "a": 2,
-    "e": "BTK mutation causes X‑linked agammaglobulinemia",
-    "past": true
-   },
-   {
-    "q": "A patient with SCID due to common γ‑chain defect lacks functional T and NK cells. Which cytokine pathway is disrupted?",
-    "o": [
-     "IL‑2 signalling",
-     "IL‑4 signalling",
-     "IL‑10 signalling",
-     "IL‑12 signalling"
-    ],
-    "a": 0,
-    "e": "Common γ‑chain is shared by IL‑2, IL‑4, IL‑7, IL‑9, IL‑15, IL‑21 pathways",
-    "past": true
-   },
-   {
-    "q": "Which congenital immunodeficiency presents with recurrent pyogenic infections and marked deficit in mature B cells?",
-    "o": [
-     "DiGeorge syndrome",
-     "Common variable immunodeficiency",
-     "Severe combined immunodeficiency",
-     "X‑linked agammaglobulinemia"
-    ],
-    "a": 3,
-    "e": "X‑linked agammaglobulinemia shows absent mature B cells",
-    "past": true
-   },
-   {
-    "q": "A patient has absent thymic shadow, hypocalcaemia, and outflow tract heart defects. Which syndrome is this?",
-    "o": [
-     "Chédiak–Higashi",
-     "Wiskott‑Aldrich syndrome",
-     "Chediak‑Higashi syndrome",
-     "DiGeorge syndrome"
-    ],
-    "a": 3,
-    "e": "DiGeorge syndrome (22q11.2 deletion) presents with these features",
-    "past": true
-   },
-   {
-    "q": "Which species of HIV are most common worldwide?",
-    "o": [
-     "HIV‑2 only",
-     "HIV‑1 only",
-     "HIV‑1 and HIV‑2",
-     "HIV‑3"
-    ],
-    "a": 2,
-    "e": "HIV‑1 and HIV‑2 are the two species",
-    "past": true
-   },
-   {
-    "q": "What is the first‑line treatment for severe neutropenia in a child with congenital neutropenia?",
-    "o": [
-     "Broad‑spectrum antibiotics",
-     "G‑CSF",
-     "IVIG",
-     "Antifungals"
-    ],
-    "a": 1,
-    "e": "G‑CSF stimulates neutrophil production"
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 6‑year‑old girl presents with 4 episodes of pneumonia in the last 6 months, failure to thrive, and low IgG (0.8 g/L). CBC shows neutrophils 2.5×10^9/L, lymphocytes 1.2×10^9/L.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Common variable immunodeficiency"
-     },
-     {
-      "q": "What is the first step in management?",
-      "a": "Start IVIG and treat current infection with broad‑spectrum antibiotics"
-     },
-     {
-      "q": "Which vaccine should be avoided?",
-      "a": "Live attenuated vaccines such as MMR and varicella"
-     }
-    ]
-   },
-   {
-    "v": "A 3‑month‑old infant has recurrent skin abscesses and a marked deficit in mature B cells. CBC shows neutrophils 1.8×10^9/L.",
-    "qs": [
-     {
-      "q": "What congenital immunodeficiency is most likely?",
-      "a": "X‑linked agammaglobulinemia"
-     },
-     {
-      "q": "What laboratory test confirms the diagnosis?",
-      "a": "Absent circulating mature B cells (CD19+CD20+) with normal T cells"
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Claiming adequate vaccine response is only a fold rise",
-   "Interpreting TST induration <5 mm as negative in immunocompromised",
-   "Confusing CVID with X‑linked agammaglobulinemia based on B‑cell count alone",
-   "Ignoring the need for protective titres in vaccine response",
-   "Failing to note that live vaccines are contraindicated in severe immunodeficiency",
-   "Mislabeling HIV species as HIV‑3",
-   "Assuming early HIV infection always shows neutropenia"
-  ],
-  "exam": [
-   "Define an adequate antibody response to vaccines in CVID. — A ≥4‑fold rise in titre AND achieving protective levels",
-   "When is a CD4+ T‑cell count considered low for cellular immunity? — <500 cells/µL",
-   "Explain the management of a child with recurrent pneumonia and low IgG. — Start IVIG, treat infections, avoid live vaccines, monitor IgG and infection history",
-   "Why are live vaccines contraindicated in severe immunodeficiency? — Risk of vaccine‑strain infection causing severe disease",
-   "How do you differentiate CVID from X‑linked agammaglobulinemia? — CVID has low IgG with normal B‑cell count; X‑linked has absent mature B cells",
-   "What is the first‑line treatment for severe neutropenia in low‑resource settings? — G-CSF if available; otherwise broad‑spectrum antibiotics and infection control",
-   "Describe the key history questions for suspected immunodeficiency. — Frequency, severity, and type of infections; family history; exposure to infections; vaccination history; nutritional status; steroid or herbal use",
-   "What bedside sign indicates ascites? — Shifting dullness: dullness on dependent side, resonant on opposite side",
-   "When should you refer a patient with suspected immunodeficiency to a tertiary centre? — Rapidly progressive infections, failure to respond to antibiotics, opportunistic infections, or lymphoid malignancy",
-   "What is the significance of a normal neutrophil count in early HIV infection? — May mask immunodeficiency; rely on CD4+ count and clinical context",
-   "Why is PCR for CMV useful in low‑resource settings? — Detects viraemia when culture or antigen tests unavailable",
-   "How do you interpret a low IgG with normal IgA and IgM? — Suggests selective IgG deficiency; consider CVID if recurrent infections",
-   "What is the most common secondary cause of immunodeficiency in low‑resource settings? — HIV infection",
-   "Explain the role of G‑CSF in congenital neutropenia. — Stimulates neutrophil production, reducing infection risk"
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-15",
-  "checked": "2026-11-15",
-  "trimmed": 6
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

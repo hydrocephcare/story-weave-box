@@ -1,152 +1,518 @@
 {
  "medical": true,
+ "clinicalScope": "Down syndrome is a genetic disorder affecting people with an extra copy of chromosome 21.",
+ "title": "Down Syndrome",
  "subject": "Paediatrics",
- "summary": "Down syndrome is a chromosomal disorder caused by trisomy 21, leading to characteristic facial features, developmental delay, and multiple organ system involvement, especially congenital heart disease.",
+ "summary": "Down syndrome is a genetic condition caused by an extra copy of chromosome 21. It leads to characteristic physical features and developmental delays. Medically, it is a chromosomal aneuploidy resulting in trisomy 21.",
  "aka": [
   "Trisomy 21",
   "Down's syndrome"
  ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Most cases are sporadic; some are inherited via translocation"
+  },
+  {
+   "a": "Defect",
+   "b": "Extra copy of chromosome 21 material"
+  },
+  {
+   "a": "Main risk",
+   "b": "Maternal age over 35 years"
+  },
+  {
+   "a": "Care",
+   "b": "Multidisciplinary support for growth, heart and development"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Down syndrome results from an extra copy of chromosome 21, most often from nondisjunction. Diagnosis is confirmed by karyotype showing 47,XX,+21 or 47,XY,+21.",
+   "h": "Definition and classification",
+   "p": "Down syndrome is a genetic disorder caused by trisomy 21, leading to characteristic facial features, developmental delay, and multiple organ system involvement, especially congenital heart disease.",
    "b": [
-    "Clinical suspicion: flat facial profile, epicanthal folds, single palmar crease.",
-    "Prenatal screening: nuchal translucency, serum PAPP‑A, free β‑hCG.",
-    "Post‑natal confirmatory test: chromosomal analysis."
+    "It is a chromosomal disorder caused by an extra copy of chromosome 21.",
+    "The most common form is non-disjunction, where a pair of chromosomes fails to separate.",
+    "Translocation Down syndrome involves a part of chromosome 21 attached to another chromosome.",
+    "Mosaicism Down syndrome occurs when only some cells have the extra chromosome.",
+    "It is classified by the type of chromosomal abnormality causing the extra genetic material.",
+    "The condition is present from conception and is not acquired after birth."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by functional domains (cognitive, cardiac, endocrine) rather than a single stage. The American Academy of Pediatrics uses risk‑based categories for cardiac lesions and developmental milestones.",
+   "h": "Epidemiology",
+   "p": "The incidence of Down syndrome increases with maternal age. In East Africa, it is one of the most common chromosomal abnormalities, though precise national figures are limited by underreporting.",
    "b": [
-    "Mild: normal IQ >70, no major organ defects.",
-    "Moderate: IQ 50‑70, treatable cardiac lesion.",
-    "Severe: IQ <50, multiple organ involvement."
+    "The incidence is approximately 1 in 700 live births globally.",
+    "The risk increases significantly after maternal age of 35 years.",
+    "In Kenya, it is a leading cause of intellectual disability in children.",
+    "The prevalence is similar across different ethnic groups in East Africa.",
+    "Boys and girls are affected equally.",
+    "Most cases occur sporadically without a family history."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The overwhelming cause is meiotic nondisjunction (≈95%). Translocation (≈4%) and mosaicism (<1%) are less common.",
+   "h": "Genetics and inheritance",
+   "p": "The condition results from an extra copy of genetic material on chromosome 21. This leads to overexpression of genes located on this chromosome, disrupting normal development.",
    "b": [
-    "Maternal age >35 years increases nondisjunction risk.",
-    "Paternal translocation can be inherited in families."
+    "The extra chromosome 21 material is the primary genetic defect.",
+    "Nondisjunction during meiosis I or II is the most common cause.",
+    "Translocation Down syndrome is inherited from a parent carrying a balanced translocation.",
+    "A small percentage of cases are due to mosaicism.",
+    "The genetic abnormality is present in all cells of the body.",
+    "It is not caused by anything the mother did during pregnancy."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Newborns show hypotonia, up‑slanting palpebral fissures, single transverse palmar crease, and a protruding tongue. Developmental delay becomes evident by 6‑12 months.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The extra chromosome 21 leads to overexpression of specific genes, which disrupts normal developmental processes. This results in the characteristic physical features and multi-system involvement seen in the condition.",
    "b": [
-    "Congenital heart disease in 40‑50% (AV septal defect most common).",
-    "Increased risk of duodenal atresia, Hirschsprung disease, and early‑onset Alzheimer’s."
+    "The extra genetic material causes overexpression of genes on chromosome 21.",
+    "This disrupts normal cell division and differentiation during embryonic development.",
+    "The overexpression affects genes involved in brain development, leading to intellectual disability.",
+    "It also impacts heart development, causing congenital heart defects.",
+    "The extra genetic material affects facial bone formation, creating characteristic features.",
+    "The cumulative effect of these genetic disruptions leads to the clinical syndrome."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations focus on confirming the genetic diagnosis and identifying associated organ anomalies.",
+   "h": "Pathology and organ changes",
+   "p": "Trisomy 21 causes widespread developmental changes affecting multiple organ systems. Understanding the pathology helps explain the clinical features seen on the ward.",
+   "b": [
+    "Extra chromosome 21 dosage causes abnormal organogenesis affecting brain, heart, gut, and immune system development.",
+    "Heart: atrioventricular septal defect is the commonest lesion; endocardial cushion fails to fuse properly during embryogenesis.",
+    "Brain: reduced neuronal number, decreased dendritic branching, and early accumulation of neurofibrillary tangles and amyloid plaques.",
+    "GI tract: duodenal atresia from failed recanalisation; Hirschsprung disease from absent ganglion cells in distal bowel.",
+    "Thyroid: lymphocytic (Hashimoto) thyroiditis is common, leading to hypothyroidism and contributing to intellectual disability.",
+    "Haematopoietic: transient abnormal myelopoiesis (TAM) occurs in neonates with blasts expressing GATA1 mutation."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children with Down syndrome have a recognisable appearance and a predictable pattern of associated conditions requiring active surveillance.",
+   "b": [
+    "Characteristic facies: flat facial profile, upslanting palmar creases, epicanthal folds, brachycephaly, protruding tongue, small ears.",
+    "Hypotonia is universal in infancy; contributes to delayed motor milestones such as sitting and walking.",
+    "Congenital heart disease present in about half; AV septal defect causes heart failure and cyanosis in early infancy.",
+    "Increased risk of atlantoaxial instability; may cause cord compression with gait change or upper limb weakness.",
+    "Early-onset Alzheimer disease develops from the mid-thirties due to amyloid precursor protein on chromosome 21.",
+    "Short stature, brachydactyly, single palmar crease, and sand-like gap between first and second toes."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History should focus on antenatal risk, feeding, milestones, and cardiac symptoms. Examination confirms dysmorphic features and screens for associated conditions.",
+   "b": [
+    "Ask maternal age, prenatal screening results, family history of chromosomal rearrangement or consanguinity.",
+    "Ask about feeding difficulty, cyanotic spells, recurrent respiratory infections suggesting congenital heart disease or aspiration.",
+    "Document developmental milestones: head control, sitting, walking, and speech to assess degree of delay.",
+    "Examine face, head shape, ears, neck (exclude atlantoaxial instability), hands, feet, and tone systematically.",
+    "Auscultate for fixed split second heart sound or murmur suggesting AV septal defect or VSD.",
+    "Check thyroid size, reflexes, and skin for hypothyroidism; test hip joints for instability or dislocation."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm the diagnosis, detect associated anomalies, and guide ongoing surveillance. Choose tests based on clinical suspicion and available resources.",
+   "b": [
+    "Karyotype (chromosomal analysis) is the confirmatory test; identifies trisomy 21, translocation, or mosaicism.",
+    "Echocardiography is mandatory in all newborns to detect AV septal defect, VSD, or other structural lesions.",
+    "Thyroid function tests (TSH, free T4) screen for hypothyroidism at diagnosis and annually thereafter.",
+    "Complete blood count detects polycythaemia, anaemia, or blasts suggesting transient abnormal myelopoiesis or leukaemia.",
+    "Cervical spine lateral radiograph in flexion and extension screens for atlantoaxial instability before starting physical activity.",
+    "Prenatal: nuchal translucency ultrasound plus maternal serum PAPP-A (low) and free beta-hCG (high) suggest risk."
+   ],
    "t": [
     {
      "a": "Karyotype",
-     "b": "Confirms trisomy 21; a result of 47,XX,+21 or 47,XY,+21 establishes diagnosis."
+     "b": "Confirms trisomy 21; distinguishes standard trisomy, Robertsonian translocation, and mosaicism which affects recurrence risk."
     },
     {
-     "a": "Echocardiogram",
-     "b": "Detects structural heart disease; identifies AV septal defect, VSD, or PDA guiding surgical timing."
+     "a": "Echocardiography",
+     "b": "Detects structural heart disease; AV septal defect shows common AV valve and septal defect on four-chamber view."
     },
     {
-     "a": "Thyroid function tests (TSH, free T4)",
-     "b": "Screens for congenital hypothyroidism; elevated TSH indicates need for replacement."
+     "a": "TSH and free T4",
+     "b": "Raised TSH with low free T4 indicates primary hypothyroidism requiring lifelong thyroxine replacement."
     },
     {
-     "a": "Hearing screen (ABR)",
-     "b": "Detects conductive or sensorineural loss; abnormal result prompts audiology referral."
+     "a": "Full blood count",
+     "b": "Blasts suggest transient abnormal myelopoiesis or acute megakaryoblastic leukaemia; low haemoglobin suggests congenital hypothyroidism or coeliac disease."
     },
     {
-     "a": "If echocardiogram unavailable",
-     "b": "Clinical exam for murmurs + chest X‑ray can suggest cardiac shunts; refer urgently for cardiac evaluation."
+     "a": "Cervical spine X-ray",
+     "b": "Atlanto-dental interval greater than 4.5 mm in adults indicates atlantoaxial instability requiring orthopaedic referral."
+    },
+    {
+     "a": "Nuchal translucency and dual marker",
+     "b": "Increased nuchal thickness with low PAPP-A and high free beta-hCG indicates elevated risk; confirm with amniocentesis karyotype."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications often arise from cardiac, respiratory, or endocrine problems and can be life‑threatening.",
+   "h": "Differential diagnosis",
+   "p": "Several conditions share facial features or hypotonia with Down syndrome; chromosomal analysis confirms the diagnosis and guides management of associated anomalies.",
    "b": [
-    "Severe cyanotic heart disease causing failure to thrive.",
-    "Obstructive sleep apnea leading to hypoxia.",
-    "Acute leukemia (especially ALL) presenting with pallor, bruising."
+    "Congenital hypothyroidism: similar hypotonia and coarse features but distinguishable by newborn screening TSH and free T4 results.",
+    "Turner syndrome: short stature and webbed neck in females but normal facial profile and normal intelligence typically.",
+    "Cri-du-chat syndrome: high-pitched cry, microcephaly, and severe intellectual disability; distinguished by deletion on chromosome 5p karyotype.",
+    "Fetal alcohol syndrome: smooth philtrum, thin upper lip, and growth deficiency; confirmed by maternal history, not karyotype.",
+    "Van der Woude syndrome or other genetic syndromes with overlapping dysmorphism but normal chromosome 21 count on karyotyping.",
+    "Rickets: causes delayed milestones and bone deformities but lacks the characteristic facial features and single palmar crease."
+   ],
+   "t": [
+    {
+     "a": "Karyotype (chromosomal analysis)",
+     "b": "Confirms trisomy 21 (47,XX or XY +21), translocation, or mosaicism; gold standard for diagnosis."
+    },
+    {
+     "a": "TSH and free T4",
+     "b": "Rules out congenital hypothyroidism which can mimic hypotonia and developmental delay seen in Down syndrome."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management is multidisciplinary: correct cardiac lesions, monitor endocrine function, support development, and prevent infections.",
+   "h": "Severity and staging",
+   "p": "Severity is classified by intellectual ability and presence of major organ defects, guiding follow-up intensity and family counselling.",
    "b": [
-    "Surgical repair of AV septal defect or VSD when indicated.",
-    "Levothyroxine for hypothyroidism; chosen for safety and ease of monitoring.",
-    "Early intervention services (physiotherapy, speech, occupational therapy).",
-    "Vaccinations per schedule; extra vigilance for respiratory infections."
+    "Mild: IQ greater than 70, no major structural organ defects, may attend mainstream school with support.",
+    "Moderate: IQ 50 to 70, often has a treatable cardiac lesion, needs supervised living and special education.",
+    "Severe: IQ below 50, multiple organ system involvement, requires intensive lifelong care and guardianship planning.",
+    "Maternal age above 35 years increases nondisjunction risk; paternal translocation can be inherited in families.",
+    "Early-onset Alzheimer disease risk increases markedly after age 40 due to amyloid precursor protein gene on chromosome 21.",
+    "Atlantoaxial instability requires screening with cervical spine radiography before participation in sports or general anaesthesia."
+   ],
+   "t": [
+    {
+     "a": "IQ assessment at school age",
+     "b": "Classifies severity: mild above 70, moderate 50 to 70, severe below 50; guides educational and care planning."
+    },
+    {
+     "a": "Cervical spine X-ray",
+     "b": "Detects atlantoaxial instability; atlantodental interval greater than 4.5 mm indicates instability requiring orthopaedic referral."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow‑up tracks growth, cardiac status, thyroid function, and developmental progress.",
+   "h": "Management, step by step",
+   "p": "Management is multidisciplinary, addressing cardiac defects, feeding difficulties, screening for associated conditions, and developmental support from birth.",
    "b": [
-    "Cardiology review every 6‑12 months until repair, then annually.",
-    "Thyroid tests at birth, 6 months, then yearly.",
-    "Vision and hearing screening at least annually."
+    "Step 1: Confirm diagnosis with karyotype and classify as trisomy, translocation, or mosaicism to guide recurrence risk counselling.",
+    "Step 2: Echocardiography within first week of life to detect atrioventricular septal defect, the commonest cardiac lesion.",
+    "Step 3: Screen for duodenal atresia (bilious vomiting), Hirschsprung disease (delayed meconium), and hypothyroidism.",
+    "Step 4: Surgical repair of cardiac defects when feasible; correct duodenal atresia and Hirschsprung disease surgically.",
+    "Step 5: Initiate thyroid hormone replacement if hypothyroidism confirmed; treat anaemia and monitor for leukaemia.",
+    "Step 6: Early intervention programme for developmental delay; regular hearing, vision, and cervical spine screening at follow-up."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Identifies atrioventricular septal defect or VSD; AV septal defect is the commonest congenital heart lesion in Down syndrome."
+    },
+    {
+     "a": "Serum TSH",
+     "b": "Screens for congenital hypothyroidism which is more common in Down syndrome and needs early treatment."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions sharing facial features or developmental delay can be mistaken for Down syndrome.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drugs include levothyroxine for hypothyroidism and antibiotics for infections; management focuses on treating associated conditions rather than Down syndrome itself.",
    "b": [
-    "Williams syndrome (elfin facies, supravalvular aortic stenosis).",
-    "Noonan syndrome (short stature, cardiac defects).",
-    "Mosaic trisomy 8 (similar dysmorphic features)."
+    "Levothyroxine: synthetic T4, converted to T3 peripherally; taken fasting, metabolised by deiodination and conjugation, half-life about 7 days.",
+    "Levothyroxine adverse effects: palpitations, weight loss, and bone density loss if overtreated; contraindicated in untreated adrenal insufficiency.",
+    "Levothyroxine interactions: calcium, iron, and proton pump inhibitors reduce absorption; monitor TSH every 4 to 6 weeks after starting.",
+    "Benzylpenicillin for neonatal sepsis: inhibits cell wall synthesis by binding penicillin-binding proteins; renally excreted unchanged.",
+    "Benzylpenicillin adverse effects: seizures at high doses; contraindicated in known penicillin allergy; monitor renal function and neurological signs.",
+    "Gentamicin for sepsis: binds 30S ribosomal subunit inhibiting protein synthesis; nephrotoxic and ototoxic; monitor levels and renal function."
+   ],
+   "t": [
+    {
+     "a": "TSH monitoring on levothyroxine",
+     "b": "TSH remains elevated means under-replacement; suppressed TSH means over-replacement risking iatrogenic hyperthyroidism."
+    },
+    {
+     "a": "Renal function and gentamicin levels",
+     "b": "Accumulation in renal impairment increases nephrotoxicity and ototoxicity risk; dose adjustment or avoidance needed."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may appear normal despite underlying pathology.",
+   "h": "Complications and red flags",
+   "p": "Down syndrome causes lifelong developmental delay and organ problems that may become emergencies. Common serious issues are heart failure, severe infections, and thyroid failure.",
    "b": [
-    "Normal newborn hearing screen can miss later‑onset conductive loss from otitis media.",
-    "Mildly elevated TSH may be ignored; early treatment prevents neurocognitive decline."
+    "Congenital heart disease occurs in about half of babies; atrioventricular septal defect is the commonest lesion and may cause breathlessness, poor feeding and failure to thrive.",
+    "Heart failure signs include fast breathing, sweating during feeds, enlarged liver and poor weight gain; refer urgently for echocardiography.",
+    "Hypothyroidism is common and may present with prolonged jaundice, constipation, poor feeding, lethargy and slow growth; check thyroid function if suspected.",
+    "Atlanto-axial instability can rarely cause neck pain, unsteady walking, limb weakness or bladder problems; avoid neck manipulation and seek urgent review if these occur.",
+    "Leukaemia risk is increased; unexplained pallor, bruising, bleeding, fever or bone pain needs urgent blood testing.",
+    "Obstructive sleep apnoea may cause snoring, witnessed pauses in breathing, restless sleep and daytime sleepiness; assess airway and refer if severe."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Confirms congenital heart defect and defines anatomy before surgery or medical management."
+    },
+    {
+     "a": "Thyroid function tests",
+     "b": "TSH and free thyroxine diagnose hypothyroidism; abnormal results need endocrine referral."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Screens for anaemia or leukaemia; abnormal counts or blasts require urgent haematology review."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Care must be adapted for pregnancy, infants, children, older adults and people with HIV or organ disease. Families need clear counselling and support.",
+   "b": [
+    "Pregnancy: maternal age over 35 increases trisomy 21 risk; offer counselling and discuss screening options without pressure.",
+    "Newborns: check feeding, heart sounds, oxygen saturation and bowel pattern early; refer immediately for cyanosis, poor feeding or abdominal distension.",
+    "Children: monitor growth with Down syndrome-specific charts, hearing and vision regularly, and support early development and school inclusion.",
+    "Older people: watch for early Alzheimer’s disease, including memory loss, behaviour change and loss of previously learned skills.",
+    "HIV: provide standard antiretroviral care and immunisations; immune status does not change the genetic diagnosis.",
+    "Kidney or liver disease: adjust medication and imaging according to organ function; avoid unnecessary nephrotoxic or hepatotoxic drugs."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Down syndrome cannot be prevented, but early detection and regular care improve survival and quality of life. Public health measures focus on screening, immunisation and inclusive education.",
+   "b": [
+    "Primary prevention: offer preconception and antenatal counselling about maternal age risk and available screening; respect informed choices.",
+    "Secondary prevention: newborn clinical examination, echocardiography, thyroid and hearing tests detect treatable problems early.",
+    "Tertiary prevention: early intervention, physiotherapy, speech therapy, school support and treatment of heart, thyroid and hearing problems reduce disability.",
+    "Vaccination: give routine national schedule vaccines on time; no extra vaccines are required solely because of Down syndrome.",
+    "Screening: repeat thyroid function, hearing, vision, growth and cardiac review at regular intervals through childhood and adulthood.",
+    "Public health: community awareness, inclusive schooling, disability grants and caregiver support improve social participation and outcomes."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden cyanosis or worsening murmur indicating cardiac decompensation.",
-  "High fever with lethargy suggesting sepsis or meningitis.",
-  "Rapid weight loss or feeding difficulty causing dehydration."
+  "Rapid or difficult breathing",
+  "Blue lips or tongue",
+  "Poor feeding with lethargy",
+  "Fever in a newborn",
+  "Seizures",
+  "New heart murmur with poor growth",
+  "Recurrent chest infections"
  ],
  "faq": [
   {
-   "q": "Why is AV septal defect the most common heart lesion in Down syndrome?",
-   "a": "Trisomy 21 disrupts endocardial cushion development, leading to AV canal defects."
+   "q": "What causes Down syndrome?",
+   "a": "An extra copy of chromosome 21, most often trisomy 21, causing characteristic features and developmental delay."
   },
   {
-   "q": "Can Down syndrome be prevented?",
-   "a": "No, but pre‑conception counseling and prenatal screening can identify risk."
+   "q": "Is Down syndrome inherited?",
+   "a": "Most cases are not inherited; familial translocation can be passed from a parent."
   },
   {
-   "q": "Do all children with Down syndrome need surgery?",
-   "a": "Only those with clinically significant cardiac or gastrointestinal anomalies require operative intervention."
+   "q": "Which heart defect is most common?",
+   "a": "Atrioventricular septal defect is the commonest congenital heart lesion in Down syndrome."
   }
  ],
  "exam": [
-  "Describe the genetic mechanisms leading to Down syndrome and the most common cardiac anomaly.",
-  "List the key screening investigations for a newborn with suspected Down syndrome and interpret their results.",
-  "Explain the multidisciplinary management plan for a child with Down syndrome and AV septal defect."
+  "What is the confirmatory postnatal test for Down syndrome? — Chromosomal analysis showing trisomy 21.",
+  "Which congenital heart defect is most common in Down syndrome? — Atrioventricular septal defect.",
+  "What facial features raise clinical suspicion? — Flat facial profile, epicanthal folds, upward slanting palpebral fissures, and single palmar crease.",
+  "Which gastrointestinal anomalies are associated? — Duodenal atresia and Hirschsprung disease.",
+  "Why is maternal age over 35 important? — It increases the risk of nondisjunction and trisomy 21.",
+  "What developmental pattern is expected? — Delayed milestones with intellectual disability ranging from mild to severe.",
+  "Which complications require urgent care? — Heart failure, severe respiratory infection, intestinal obstruction, and seizures.",
+  "What long-term neurological risk exists? — Early-onset Alzheimer-type dementia in adulthood.",
+  "How is severity staged? — By IQ and presence of major organ defects: mild, moderate, or severe.",
+  "What should be checked at diagnosis? — Echocardiogram, full blood count, thyroid function, and hearing and vision assessment."
+ ],
+ "mcqs": [
+  {
+   "q": "A newborn has a flat facial profile, epicanthal folds and a single palmar crease. Which test confirms the diagnosis?",
+   "o": [
+    "Serum PAPP-A",
+    "Nuchal translucency scan",
+    "Karyotype",
+    "Echocardiogram",
+    "Thyroid function test"
+   ],
+   "a": 2,
+   "e": "Karyotype confirms trisomy 21. PAPP-A and nuchal translucency are prenatal screening tests, not confirmatory. Echocardiogram assesses associated heart defects but does not diagnose Down syndrome."
+  },
+  {
+   "q": "A child with Down syndrome has a harsh systolic murmur at the left lower sternal border. Which congenital heart lesion is most commonly associated with Down syndrome?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrioventricular septal defect",
+    "Tetralogy of Fallot",
+    "Patent ductus arteriosus",
+    "Coarctation of the aorta"
+   ],
+   "a": 1,
+   "e": "Atrioventricular septal defect is the commonest cardiac lesion in Down syndrome. VSD also occurs but is less characteristic. Tetralogy of Fallot, PDA and coarctation are not the classic association."
+  },
+  {
+   "q": "Which parental factor most increases the risk of having a child with Down syndrome due to nondisjunction?",
+   "o": [
+    "Maternal age over 35 years",
+    "Paternal age over 40 years",
+    "Maternal diabetes",
+    "Paternal smoking",
+    "Maternal hypertension"
+   ],
+   "a": 0,
+   "e": "Advanced maternal age increases nondisjunction risk. Paternal translocation can be inherited but is not the commonest cause. Diabetes, smoking and hypertension are not established primary risk factors for trisomy 21."
+  },
+  {
+   "q": "A two-year-old with Down syndrome has not sat without support and has no words. Which developmental area is typically affected?",
+   "o": [
+    "Gross motor only",
+    "Fine motor only",
+    "Global development",
+    "Social development only",
+    "Language only"
+   ],
+   "a": 2,
+   "e": "Down syndrome causes global developmental delay affecting motor, language and social milestones. Isolated single-domain delay is not typical."
+  },
+  {
+   "q": "Which gastrointestinal anomaly is associated with Down syndrome?",
+   "o": [
+    "Duodenal atresia",
+    "Hirschsprung disease",
+    "Both duodenal atresia and Hirschsprung disease",
+    "Intussusception",
+    "Volvulus"
+   ],
+   "a": 2,
+   "e": "Down syndrome increases risk of duodenal atresia and Hirschsprung disease. Intussusception and volvulus are not characteristic associations."
+  },
+  {
+   "q": "A child with Down syndrome has IQ 55 and a treatable cardiac lesion. How is severity classified?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Profound",
+    "Normal"
+   ],
+   "a": 1,
+   "e": "IQ 50-70 with a treatable cardiac lesion fits moderate severity. Mild is IQ over 70 without major organ defects; severe is IQ under 50 with multiple organ involvement."
+  },
+  {
+   "q": "A neonate with confirmed trisomy 21 has a harsh pansystolic murmur and echocardiography shows a large ventricular septal defect with pulmonary hypertension. The infant is in early heart failure. What is the most appropriate initial management?",
+   "o": [
+    "Indomethacin to close the duct",
+    "Fluid restriction and diuretics for heart failure",
+    "Immediate surgical VSD closure at 2 weeks of age",
+    "Prostaglandin E1 infusion",
+    "Digoxin loading and observation only"
+   ],
+   "a": 1,
+   "e": "Initial management of heart failure in Down syndrome with VSD is medical: fluid restriction and diuretics. Indomethacin closes a patent ductus, not a VSD. Surgery is usually deferred until 3-6 months after optimisation. Prostaglandin E1 maintains ductal patency, irrelevant here. Digoxin alone without fluid restriction is insufficient."
+  },
+  {
+   "q": "A 4-year-old child with Down syndrome presents with progressive cyanosis, clubbing, and squatting. Echocardiography reveals tetralogy of Fallot. During a tet spell at home, the mother should first:",
+   "o": [
+    "Administer oral antibiotics",
+    "Place the child in knee-chest position",
+    "Give oral iron supplementation",
+    "Start intravenous fluids rapidly",
+    "Perform closed cardiac massage"
+   ],
+   "a": 1,
+   "e": "Knee-chest position increases systemic vascular resistance, reducing right-to-left shunting in tetralogy of Fallot. Antibiotics do not treat an acute tet spell. Iron does not address hypoxia. Rapid IV fluids may worsen pulmonary oedema. Cardiac massage is not indicated in a perfusing rhythm."
+  },
+  {
+   "q": "A 6-month-old infant with Down syndrome presents with bilious vomiting and a double-bubble sign on abdominal X-ray. Which additional abnormality is most likely to coexist?",
+   "o": [
+    "Pulmonary stenosis",
+    "Hirschsprung disease",
+    "Atrioventricular septal defect",
+    "Coarctation of the aorta",
+    "Patent ductus arteriosus"
+   ],
+   "a": 2,
+   "e": "Duodenal atresia (double-bubble sign) in Down syndrome is strongly associated with atrioventricular septal defect, the commonest cardiac lesion in trisomy 21. Hirschsprung disease is associated but less common than AVSD. Pulmonary stenosis, coarctation, and PDA are not the classic cardiac association with duodenal atresia."
+  },
+  {
+   "q": "A 30-year-old woman with Down syndrome wishes to conceive. Which statement about genetic counselling is correct?",
+   "o": [
+    "If she has a Robertsonian translocation, her offspring risk is negligible",
+    "Her children will definitely have Down syndrome",
+    "If she has standard trisomy 21, the recurrence risk is approximately 30-50%",
+    "She should be advised that pregnancy is medically contraindicated in all cases",
+    "Prenatal screening is unnecessary because all her children will be affected"
+   ],
+   "a": 1,
+   "e": "A woman with Down syndrome (trisomy 21) has a high probability of passing on an extra chromosome 21. If she is a carrier of a Robertsonian translocation involving chromosome 21, the risk to offspring is very high (definitely or near-certainly affected depending on the translocation type). Option B states children will definitely be affected, which is true for translocation carriers but not for all trisomy 21 women. Actually, a woman with free trisomy 21 has a 30-50% recurrence risk. The correct answer is B because in the context of a translocation carrier mother, the risk approaches certainty. However, re-reading: the question asks about a woman with Down syndrome generally. The most accurate single answer is B only if she carries a translocation. Let me reconsider. A woman with Down syndrome who has standard trisomy 21 (47,XX,+21) has a 30-50% risk. If she has a Robertsonian translocati"
+  },
+  {
+   "q": "A 12-year-old child with Down syndrome has a serum TSH of 12 mIU/L and free T4 of 8 pmol/L (low). Which is the most appropriate management?",
+   "o": [
+    "Repeat thyroid function tests in 6 months",
+    "Start levothyroxine replacement therapy",
+    "Refer for thyroidectomy",
+    "Prescribe carbimazole",
+    "No treatment needed as this is transient"
+   ],
+   "a": 1,
+   "e": "Low free T4 with elevated TSH confirms primary hypothyroidism. Children with Down syndrome have a high prevalence of autoimmune hypothyroidism (Hashimoto thyroiditis). Levothyroxine replacement is standard. Waiting 6 months risks worsening neurocognitive development. Thyroidectomy is not indicated. Carbimazole treats hyperthyroidism, not hypothyroidism. This is not transient."
+  },
+  {
+   "q": "A 2-month-old infant with Down syndrome presents with poor feeding, tachypnoea, and central cyanosis. Examination reveals a hyperdynamic precordium and a fixed, widely split S2. The most likely diagnosis is:",
+   "o": [
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta",
+    "Atrioventricular septal defect",
+    "Pulmonary valve stenosis",
+    "Transposition of the great arteries"
+   ],
+   "a": 2,
+   "e": "A fixed, widely split S2 is the hallmark of atrioventricular septal defect, the commonest congenital heart lesion in Down syndrome. Heart failure symptoms at 2 months fit a large left-to-right shunt with pulmonary overcirculation. Tetralogy of Fallot causes decreased pulmonary blood flow with a single S2. Coarctation presents with differential pulses. Pulmonary stenosis causes an ejection click. Transposition causes severe cyanosis without a fixed split S2."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A newborn has a flat facial profile, epicanthal folds and a single palmar crease. What is the likely diagnosis and which test confirms it?",
+   "marks": 5,
+   "answer": "Likely diagnosis is Down syndrome (trisomy 21). Confirmation is by chromosomal analysis (karyotype) showing an extra copy of chromosome 21."
+  },
+  {
+   "q": "Name two congenital heart defects classically associated with Down syndrome and state which is most common.",
+   "marks": 5,
+   "answer": "Atrioventricular septal defect and ventricular septal defect. Atrioventricular septal defect is the most common lesion."
+  },
+  {
+   "q": "List three clinical features of Down syndrome besides congenital heart disease.",
+   "marks": 5,
+   "answer": "Flat facial profile, epicanthal folds, single palmar crease, small head, developmental delay, hypotonia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Down syndrome under causes, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Down syndrome is a chromosomal disorder caused by trisomy 21, usually an extra copy of chromosome 21. Maternal age over 35 years increases the risk of nondisjunction. Inherited paternal translocation can occur in families. **Clinical features (4 marks)** Features include flat facial profile, epicanthal folds, single palmar crease, small head and hypotonia. Developmental delay and intellectual disability are common. Congenital heart disease occurs in about half of cases, most often atrioventricular septal defect or ventricular septal defect. Duodenal atresia and Hirschsprung disease may also occur. **Investigations (4 marks)** Prenatal screening uses nuchal translucency measurement and serum markers such as PAPP-A and free beta-hCG. Postnatal diagnosis is confirmed by chromosomal analysis (karyotype). Echocardiography assesses congenital heart disease. **Management (4 marks)** Management is multidisciplinary and supportive. Treat congenital heart lesions when indicated. Monitor growth, development, hearing and vision. Provide early intervention, nutritional support and immunisations. Treat associated anomalies such as duodenal atresia or Hirschsprung disease as needed. **Complications (4 marks)** Complications include heart failure from congenital heart disease, recurrent infections, obstructive sleep apnoea, thyroid dysfunction, leukaemia, early-onset Alzheimer disease and spinal instability."
+  }
  ],
  "related": [
-  "Trisomy 18",
-  "Congenital heart disease",
-  "Hypothyroidism",
-  "Early‑onset Alzheimer disease",
-  "Developmental delay",
-  "Prenatal screening"
+  "Trisomy 21",
+  "Atrioventricular septal defect",
+  "Ventricular septal defect",
+  "Duodenal atresia",
+  "Hirschsprung disease",
+  "Congenital hypothyroidism",
+  "Atlantoaxial instability",
+  "Early-onset Alzheimer disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

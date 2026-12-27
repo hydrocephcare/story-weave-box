@@ -1,117 +1,489 @@
 {
  "medical": true,
+ "clinicalScope": "Normal taste (gustation) physiology in adults and children, including clinical correlations relevant to low-resource settings such as zinc deficiency and drug-induced taste changes.",
+ "title": "Taste Physiology",
  "subject": "Physiology",
- "summary": "Taste is a chemosensory system that detects five basic modalities—sweet, sour, salty, bitter, and umami—through taste buds on the tongue and oral cavity. Signals travel via cranial nerves to the brainstem and cortex, influencing appetite, safety, and digestion. Clinicians use taste disturbances to uncover systemic or local disease.",
+ "summary": "Taste is the sense that lets you detect chemicals dissolved in saliva, protecting you from poisons and helping you choose nutritious food. Physiologically, taste buds on the tongue and pharynx transduce five basic modalities—sweet, sour, salty, bitter, and umami—into neural signals carried by cranial nerves IX, VII, and X to the brainstem and cortex.",
  "aka": [
-  "gustation"
+  "Gustation",
+  "Gustatory sense"
+ ],
+ "glance": [
+  {
+   "a": "Modalities",
+   "b": "Five basic tastes: sweet, sour, salty, bitter, umami, each with distinct receptor mechanisms."
+  },
+  {
+   "a": "Nerves",
+   "b": "CN VII (anterior tongue), IX (posterior tongue), X (epiglottis/pharynx) carry taste afferents."
+  },
+  {
+   "a": "Key mineral",
+   "b": "Zinc is essential for taste bud turnover; deficiency causes ageusia or dysgeusia."
+  },
+  {
+   "a": "Clinical clue",
+   "b": "Metallic taste suggests metronidazole use, zinc deficiency, or uremia."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Taste is mediated by taste receptor cells in papillae that transduce chemical stimuli into neural signals. The information is relayed by cranial nerves VII, IX, and X to the nucleus tractus solitarius and higher cortical areas, shaping feeding behavior and safety reflexes.",
+   "h": "Overview and homeostasis",
+   "p": "Taste (gustation) is a chemosensory system that monitors chemical composition of food and oral contents, triggering protective reflexes and appetite regulation.",
    "b": [
-    "Five basic tastes: sweet, sour, salty, bitter, umami"
+    "Taste detects five basic modalities: sweet (energy), umami (protein), salty (electrolytes), sour (acidity), and bitter (potential toxins).",
+    "Taste buds reside mainly on the tongue but also on the soft palate, epiglottis, and pharynx, containing 50–100 cells each.",
+    "Each taste bud houses gustatory receptor cells, supporting cells, and basal stem cells that renew the bud every 10–14 days.",
+    "Taste works alongside olfaction (smell) to produce flavour; loss of smell is the commonest cause of reported 'loss of taste'.",
+    "Saliva is essential—taste chemicals must dissolve in saliva to reach receptor sites; xerostomia markedly impairs taste perception.",
+    "In low-resource settings, zinc deficiency, malnutrition, and medications such as metronidazole are common reversible causes of taste disturbance."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Taste buds contain Type I, II, and III cells. Type II cells detect sweet, bitter, and umami via G-protein coupled receptors; Type III cells sense sour via ion channels; Type I cells modulate and support. Activation triggers neurotransmitter release onto afferent fibers.",
+   "h": "Normal physiology step by step",
+   "p": "Taste signal transduction proceeds from chemical dissolution in saliva through receptor activation, depolarisation, neurotransmitter release, and central processing to cortical perception.",
    "b": [
-    "Signal transduction via G-protein pathways for sweet/bitter/umami"
-   ]
-  },
-  {
-   "h": "Regulation",
-   "p": "Taste perception is modulated by hormonal signals (e.g., leptin, ghrelin), circadian rhythms, and local inflammation. Age, smoking, and medications can blunt sensitivity. Central processing integrates taste with smell and texture to produce flavor.",
-   "b": [
-    "Hormones influence taste thresholds"
-   ]
-  },
-  {
-   "h": "What goes wrong",
-   "p": "Dysgeusia (distorted taste) and ageusia (loss of taste) arise from peripheral lesions (e.g., viral neuropathies, trauma), central lesions (stroke, neurodegeneration), systemic illnesses (diabetes, renal failure), or drug effects. In low-resource settings, infections like HIV, TB, and malnutrition are common culprits.",
+    "Step 1: Tastants dissolve in saliva and penetrate taste-pore channels to reach microvilli of gustatory receptor cells.",
+    "Step 2: Receptor activation occurs via ion channels (salty, sour) or G-protein-coupled receptors (sweet, bitter, umami).",
+    "Step 3: Depolarisation opens voltage-gated calcium channels, triggering release of serotonin (5-HT) as the main neurotransmitter.",
+    "Step 4: Serotonin activates afferent fibres of CN VII (chorda tympani), CN IX (glossopharyngeal), and CN X (vagus).",
+    "Step 5: Afferents synapse in the solitary tract nucleus (nucleus of the solitary tract) in the medulla oblongata.",
+    "Step 6: Signals relay via the thalamus (VPM nucleus) to the primary gustatory cortex in the insula and frontal operculum."
+   ],
    "t": [
     {
-     "a": "Serum zinc",
-     "b": "Low zinc suggests zinc deficiency causing taste loss; normal zinc rules out deficiency."
+     "a": "CN VII lesion",
+     "b": "Loss of taste on anterior two-thirds of tongue on the affected side; chorda tympani carries both taste and parasympathetic fibres."
     },
     {
-     "a": "Blood glucose",
-     "b": "Hyperglycemia can impair taste; normal glucose excludes diabetes as cause."
+     "a": "CN IX lesion",
+     "b": "Loss of taste on posterior one-third of tongue; may also impair gag reflex."
     },
     {
-     "a": "Renal function tests",
-     "b": "Elevated creatinine indicates uremic taste; normal values reduce suspicion of renal failure."
+     "a": "Bilateral CN VII + IX + X loss",
+     "b": "Complete ageusia; distinguish from pseudageusia where patient perceives no change but testing shows deficit."
     }
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Taste disturbances can herald serious conditions such as head and neck cancers, stroke, or metabolic derangements. They affect nutrition, leading to weight loss or malnutrition, especially in vulnerable populations.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Each taste modality uses a distinct molecular transduction pathway, from direct ion-channel gating to complex G-protein cascades involving second messengers.",
    "b": [
-    "Assess for underlying systemic disease"
+    "Salty taste: sodium ions enter directly through amiloride-sensitive epithelial sodium channels (ENaC), depolarising the cell.",
+    "Sour taste: protons (H+) block potassium exit channels (OTOP1) and may enter through ENaC-like channels, causing depolarisation.",
+    "Sweet taste: T1R2 + T1R3 heterodimeric GPCR activates gustducin → phospholipase C β2 → IP3 → calcium release.",
+    "Bitter taste: at least 25 T2R receptors couple to gustducin → PLCβ2 → IP3 → TRPM5 channel opening → depolarisation.",
+    "Umami taste: T1R1 + T1R3 heterodimer detects L-glutamate; same gustducin–PLCβ2–IP3 cascade as sweet.",
+    "TRPM5 is a calcium-activated non-selective cation channel common to sweet, bitter, and umami pathways, amplifying depolarisation."
+   ],
+   "t": [
+    {
+     "a": "Amiloride",
+     "b": "Blocks ENaC and selectively reduces salty taste perception, confirming the ion-channel mechanism."
+    },
+    {
+     "a": "Zinc role",
+     "b": "Zinc modulates carbonic anhydrase VI in taste buds; deficiency impairs signal transduction and causes taste bud atrophy."
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the five basic tastes and their receptors. In exam questions, link taste loss to common causes: viral infections, chemotherapy, radiation, and metabolic disorders. Use the mnemonic \"SALT\" (Stroke, Alcohol, Low zinc, Thyroid) to recall key etiologies.",
+   "h": "Regulation and feedback",
+   "p": "Taste perception is modulated by central and peripheral mechanisms including adaptation, cross-modal influences, and nutrient-driven feedback loops that regulate intake.",
    "b": [
-    "SALT mnemonic"
+    "Taste adaptation: continuous exposure to a tastant reduces receptor sensitivity, allowing detection of new stimuli between meals.",
+    "Cross-modal modulation: fat content, texture, temperature, and trigeminal stimulation (e.g., capsaicin burn) alter perceived taste intensity.",
+    "Olfactory-gustatory integration: retronasal olfaction contributes most of flavour; the orbitofrontal cortex combines both inputs.",
+    "Appetite feedback: umami and sweet taste stimulate cephalic-phase insulin release, preparing the gut for nutrient absorption.",
+    "Aversion learning: illness after eating a food creates conditioned taste aversion via the amygdala and area postrema.",
+    "Hormonal influences: pregnancy hormones and thyroid status alter taste bud turnover rate, explaining transient dysgeusia in these states."
+   ],
+   "t": [
+    {
+     "a": "Conditioned taste aversion",
+     "b": "Single episode of nausea after a novel food produces lasting avoidance; mediated by area postrema and insular cortex."
+    },
+    {
+     "a": "Cephalic phase response",
+     "b": "Taste stimuli alone trigger salivation, gastric acid secretion, and insulin release before nutrients reach the gut."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause: correct infections, manage metabolic derangements, discontinue offending drugs, and provide nutritional support. Symptomatic care includes zinc supplementation for deficiency, saline rinses for oral dryness, and counseling for dietary adjustments.",
+   "h": "Integration across organ systems",
+   "p": "Taste perception is a chemosensory process that detects five basic modalities—sweet, sour, salty, bitter, and umami—through taste buds on the tongue and oral cavity. Signals travel via cranial nerves to the brainstem and cortex, influencing appetite, nutrition, and safety.",
    "b": [
-    "Address underlying disease first"
+    "Taste buds on the tongue detect five basic modalities: sweet, sour, salty, bitter, and umami.",
+    "Taste signals travel via cranial nerves VII, IX, and X to the brainstem and cortex.",
+    "Taste perception influences appetite, food selection, and safety by detecting toxins or spoilage.",
+    "Taste buds are located on the tongue, soft palate, epiglottis, and upper esophagus.",
+    "The gustatory cortex processes taste information alongside smell for flavor perception.",
+    "Taste is closely linked to the gastrointestinal system, stimulating saliva and gastric secretions."
+   ],
+   "t": [
+    {
+     "a": "Cranial nerves involved",
+     "b": "Facial nerve (VII) for anterior tongue, Glossopharyngeal nerve (IX) for posterior tongue, Vagus nerve (X) for epiglottis and pharynx."
+    },
+    {
+     "a": "Taste bud location",
+     "b": "Found on the tongue's papillae (fungiform, circumvallate, foliate) and on the palate, epiglottis, and upper esophagus."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Ageusia (complete loss) vs. dysgeusia (distorted taste). Metallic taste can be drug-induced or due to systemic disease. Loss of flavor often attributed to taste loss but is primarily olfactory.",
+   "h": "Factors affecting normal function",
+   "p": "Normal taste function can be impaired by aging, nutritional deficiencies, infections, and systemic diseases. Local factors like dry mouth or smoking also play a significant role in altering taste perception.",
    "b": [
-    "Taste vs. smell disorders"
+    "Aging is the most common cause of taste loss, with a gradual decline in function.",
+    "Zinc deficiency is a well-known cause of taste impairment and is common in malnutrition.",
+    "Dry mouth (xerostomia) reduces saliva flow, which is essential for dissolving and tasting food.",
+    "Smoking and alcohol use damage taste buds and reduce the ability to detect flavors.",
+    "Upper respiratory infections can temporarily numb taste buds due to congestion and inflammation.",
+    "Medications like antibiotics, antihypertensives, and antidepressants can cause taste disturbances."
+   ],
+   "t": [
+    {
+     "a": "Zinc deficiency",
+     "b": "A common cause of taste loss, often seen in malnutrition, chronic diarrhea, or alcoholism."
+    },
+    {
+     "a": "Dry mouth (xerostomia)",
+     "b": "Reduces saliva flow, which is essential for dissolving and tasting food, leading to dysgeusia."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Serum zinc may be normal in early deficiency; renal function can be normal in early uremia. Clinical context is essential to interpret tests correctly.",
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Pathophysiological changes in taste involve damage to taste buds, their supporting cells, or the neural pathways. This can result from direct toxicity, inflammation, or metabolic disturbances that disrupt the chemosensory mechanism.",
    "b": [
-    "Normal labs do not exclude early disease"
+    "Direct damage to taste buds from toxins or radiation causes loss of receptor cells.",
+    "Inflammation of the oral mucosa, as seen in stomatitis, can impair taste bud function.",
+    "Metabolic disturbances like uremia alter the chemical environment, leading to dysgeusia.",
+    "Neural pathway damage, such as from Bell's palsy, can disrupt taste signal transmission.",
+    "Chronic exposure to irritants like tobacco or alcohol leads to irreversible taste bud atrophy.",
+    "Systemic diseases like diabetes or autoimmune disorders can affect taste through vascular or inflammatory mechanisms."
+   ],
+   "t": [
+    {
+     "a": "Uremic dysgeusia",
+     "b": "A common symptom in chronic kidney disease, caused by the accumulation of nitrogenous waste products."
+    },
+    {
+     "a": "Radiation-induced taste loss",
+     "b": "Occurs due to direct damage to taste buds and salivary glands in the head and neck area."
+    }
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Clinical manifestations of taste disorders include dysgeusia (distorted taste), ageusia (complete loss of taste), and hypogeusia (reduced taste). Patients may report altered food preferences, loss of appetite, or a metallic taste.",
+   "b": [
+    "Dysgeusia is the most common complaint, described as a persistent metallic or bitter taste.",
+    "Ageusia is the complete loss of taste, which can severely impact nutrition and quality of life.",
+    "Hypogeusia is a reduced ability to taste, often leading to poor appetite and weight loss.",
+    "Patients with dysgeusia may avoid eating, leading to malnutrition and dehydration.",
+    "A metallic taste is a classic symptom of certain medications like metronidazole.",
+    "Loss of taste can be a red flag for serious conditions like zinc deficiency or uremia."
+   ],
+   "t": [
+    {
+     "a": "Dysgeusia",
+     "b": "A distorted or altered sense of taste, often described as metallic, bitter, or foul."
+    },
+    {
+     "a": "Ageusia",
+     "b": "A complete loss of the ability to taste, which can be temporary or permanent."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "Taste assessment relies on bedside testing, targeted blood work, and awareness of drug and nutrient causes. In low-resource settings, simple bedside methods often suffice before specialised testing.",
+   "b": [
+    "Serum zinc: low zinc causes taste distortion (dysgeusia) and ageusia; common in malnutrition, sickle cell disease, and chronic infections.",
+    "Complete blood count: macrocytic anaemia suggests B12 or folate deficiency, both of which impair taste bud turnover and cause glossitis.",
+    "Serum creatinine and urea: elevated levels indicate uraemia, which produces a metallic taste and anorexia through accumulated nitrogenous waste products.",
+    "Thyroid-stimulating hormone: hypothyroidism can cause taste dulling; check TSH when taste loss accompanies fatigue, weight gain, and cold intolerance.",
+    "Blood glucose or HbA1c: diabetes causes xerostomia reducing taste solvent availability and may damage cranial nerves carrying taste afferents.",
+    "Medication review: metronidazole, certain antihypertensives, and antithyroid drugs commonly cause metallic or bitter taste; always review the drug chart first."
+   ],
+   "t": [
+    {
+     "a": "Serum zinc",
+     "b": "Answers whether zinc deficiency is causing dysgeusia; low result supports supplementation trial in malnourished patients"
+    },
+    {
+     "a": "Serum creatinine and urea",
+     "b": "Assesses renal function; elevated levels suggest uraemic taste disturbance from nitrogenous waste accumulation"
+    },
+    {
+     "a": "Full blood count",
+     "b": "Detects anaemia; macrocytic pattern points to B12 or folate deficiency impairing taste bud regeneration"
+    },
+    {
+     "a": "TSH",
+     "b": "Screens for hypothyroidism as a reversible cause of taste dulling when clinical features coexist"
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Identifies diabetes-related xerostomia and neuropathy that secondarily reduce taste perception"
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Taste physiology is applied at the bedside when patients report altered taste, metallic mouth, or loss of appetite. Understanding the five modalities and their cranial nerve pathways guides focused examination.",
+   "b": [
+    "Five basic taste modalities—sweet, sour, salty, bitter, umami—are detected by taste buds containing Type I, II, and III taste receptor cells.",
+    "Anterior two-thirds tongue taste travels via chorda tympani (cranial nerve VII); posterior one-third via glossopharyngeal nerve (cranial nerve IX).",
+    "Type II taste cells use G-protein-coupled receptors for sweet, umami, and bitter; Type I and III cells use ion channels for salty and sour.",
+    "A patient on metronidazole with metallic taste: explain this is expected, resolves after completion, and does not require stopping the drug.",
+    "Zinc deficiency taste restoration: empirical supplementation trial is reasonable when dietary history suggests poor intake and no other cause identified.",
+    "Uraemic taste changes improve with dialysis; document timing relative to dialysis sessions to correlate symptoms with toxin clearance."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Several persistent errors about taste physiology appear in student exams and clinical reasoning. Correcting them early prevents diagnostic mistakes on the ward.",
+   "b": [
+    "Taste map of the tongue is a myth: all regions detect all five modalities, though sensitivity thresholds differ slightly between regions.",
+    "Loss of taste (ageusia) is not the same as loss of smell (anosmia); most 'taste loss' complaints actually involve olfactory impairment.",
+    "Cranial nerve VII carries both taste and general sensation from different tongue regions; isolated taste loss without touch loss suggests chorda tympani involvement.",
+    "Zinc deficiency taste disturbance is reversible with supplementation; it is not permanent nerve damage once identified and treated promptly.",
+    "Metronidazole-induced metallic taste is pharmacological, not allergic; patients should not permanently avoid a needed antibiotic because of this side effect.",
+    "Ageusia is rare and usually follows cranial trauma or specific neurotoxicity; most reported taste loss is actually smell loss from nasal disease."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "When examining a taste-related case, structure your answer around anatomy, mechanism, reversible causes, and bedside testing. Examiners expect integration of physiology with clinical correlation.",
+   "b": [
+    "Always localise taste loss by tongue region: anterior two-thirds suggests chorda tympani or facial nerve lesion; posterior suggests glossopharyngeal involvement.",
+    "Differentiate taste from smell at the bedside: ask patient to identify familiar substances with eyes closed and nose pinched to isolate olfaction.",
+    "List reversible causes systematically: drugs (metronidazole), nutrients (zinc, B12), uraemia, hypothyroidism, and local oral candidiasis altering taste buds.",
+    "Explain the receptor mechanism: Type II cells use T1R and T2R G-protein-coupled receptors; Type III cells use synapse-mediated serotonin release for sour.",
+    "Link taste to appetite clinically: uraemic patients lose appetite gradually as GFR falls, affecting both taste and gastrointestinal motility.",
+    "In OSCEs, demonstrate taste testing with safe substances (salt, sugar, citric acid) applied to defined tongue regions using cotton-tipped swabs."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe dysgeusia with weight loss, persistent metallic taste, or sudden loss of taste after head injury or stroke"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can medications cause taste changes?",
-   "a": "Yes, many drugs (antibiotics, antihypertensives, chemotherapeutics) can alter taste perception."
+   "q": "What are the five basic tastes?",
+   "a": "Sweet, sour, salty, bitter, and umami."
   },
   {
-   "q": "Is a metallic taste a sign of poisoning?",
-   "a": "It can indicate heavy metal exposure, but also occurs with infections, medications, or metabolic disorders."
+   "q": "Which cranial nerves carry taste signals?",
+   "a": "Facial, glossopharyngeal, and vagus nerves."
   },
   {
-   "q": "How does smoking affect taste?",
-   "a": "Smoking reduces taste sensitivity, especially for sweet and bitter, and can cause chronic dysgeusia."
+   "q": "Can uremia change taste?",
+   "a": "Yes, uremic toxins can cause taste changes."
+  },
+  {
+   "q": "Does metronidazole cause a metallic taste?",
+   "a": "Yes, metallic taste is a common adverse effect."
   }
  ],
  "exam": [
-  "Explain the neural pathway of taste from taste buds to the cortex.",
-  "Describe how zinc deficiency leads to ageusia and how you would investigate it.",
-  "List common causes of dysgeusia in a patient with HIV infection."
+  "Describe the physiology of taste — Taste buds detect five modalities: sweet, sour, salty, bitter, and umami.",
+  "Which cranial nerves transmit taste — Facial nerve for anterior two-thirds of tongue, glossopharyngeal for posterior one-third, and vagus for pharynx and epiglottis.",
+  "Where do taste signals travel — From taste buds via cranial nerves to the brainstem and then to the cortex.",
+  "How does uremia affect taste — Accumulation of nitrogenous waste alters taste and may cause anorexia.",
+  "What is a common taste-related adverse effect of metronidazole — Metallic taste.",
+  "Why avoid alcohol with metronidazole — Risk of a disulfiram-like reaction.",
+  "What role does zinc play in taste — Zinc is important for normal taste function.",
+  "How does taste influence appetite — Taste signals influence appetite and food intake.",
+  "Where are taste buds located — On the tongue and throughout the oral cavity.",
+  "What is the pathway for taste from the tongue — Cranial nerves carry signals to the brainstem and cortex.",
+  "How do uremic toxins affect gastrointestinal function — They affect motility and taste as GFR falls.",
+  "What are the basic taste modalities detected by chemosensory receptors — Sweet, sour, salty, bitter, and umami."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with advanced chronic kidney disease reports food tasting metallic and has nausea and anorexia. Which mechanism best explains this taste disturbance?",
+   "o": [
+    "Accumulation of uremic toxins altering taste perception",
+    "Zinc excess from renal replacement",
+    "Increased salivary production masking taste buds",
+    "Direct fungal infection of taste buds",
+    "Reduced cranial nerve V conduction velocity"
+   ],
+   "a": 0,
+   "e": "Uremic toxins accumulate as GFR falls and can alter taste, causing metallic taste, anorexia and nausea. Zinc deficiency, not excess, can impair taste. Fungal infection is not the usual cause in uremia. Cranial nerve V is mainly sensory for touch, not taste."
+  },
+  {
+   "q": "Which cranial nerves carry taste sensations from the anterior two-thirds, posterior one-third and epiglottis respectively?",
+   "o": [
+    "Facial, glossopharyngeal, vagal",
+    "Trigeminal, facial, glossopharyngeal",
+    "Glossopharyngeal, facial, vagal",
+    "Facial, trigeminal, vagal",
+    "Vagal, facial, glossopharyngeal"
+   ],
+   "a": 0,
+   "e": "Taste from the anterior two-thirds travels in the facial nerve, from the posterior one-third in the glossopharyngeal nerve, and from the epiglottis in the vagal nerve. Trigeminal carries general sensation, not taste."
+  },
+  {
+   "q": "A patient receiving metronidazole for anaerobic infection complains of a metallic taste. What is the key safety instruction?",
+   "o": [
+    "Avoid alcohol during and after treatment",
+    "Take with grapefruit juice",
+    "Stop immediately if neuropathy occurs",
+    "Increase zinc supplementation",
+    "Switch to a penicillin"
+   ],
+   "a": 0,
+   "e": "Metronidazole can cause a disulfiram-like reaction with alcohol, so alcohol must be avoided during and after treatment. Metallic taste is a common adverse effect. Neuropathy is linked to prolonged courses but is not the key instruction here."
+  },
+  {
+   "q": "A patient with chronic kidney disease has gradual loss of appetite, early satiety, nausea and altered taste. What is the most likely cause?",
+   "o": [
+    "Uremic toxin accumulation as GFR falls",
+    "Vitamin C deficiency",
+    "Excess gastric acid production",
+    "Increased taste bud regeneration",
+    "Hypercalcaemia"
+   ],
+   "a": 0,
+   "e": "Falling GFR allows uremic toxins to accumulate, affecting gastrointestinal motility and taste, producing anorexia, early satiety, nausea and taste changes. The other options are not the typical cause in this setting."
+  },
+  {
+   "q": "Which trace element is important for normal taste and wound healing?",
+   "o": [
+    "Zinc",
+    "Iron",
+    "Calcium",
+    "Sodium",
+    "Magnesium"
+   ],
+   "a": 0,
+   "e": "Zinc is required for normal taste, growth, immunity and wound healing. Deficiency can cause taste disturbance. Iron, calcium, sodium and magnesium are not the trace element classically linked to taste."
+  },
+  {
+   "q": "A patient reports altered taste and increased thirst during pregnancy. Which associated symptom and practical measure fit this hormonal change?",
+   "o": [
+    "Ptyalism; small frequent snacks",
+    "Severe epigastric pain; fasting",
+    "Jaundice; alcohol avoidance",
+    "Haematuria; fluid restriction",
+    "Rash; topical steroids"
+   ],
+   "a": 0,
+   "e": "Hormonal changes in pregnancy can cause ptyalism, altered taste, increased appetite and thirst. Small frequent snacks may help. The other options describe unrelated conditions or inappropriate measures."
+  },
+  {
+   "q": "A 58-year-old woman with chronic kidney disease (GFR 18 mL/min) presents with persistent metallic taste, anorexia, nausea, and early satiety for two weeks. She has no fever. Which of the following is the most appropriate next step in management?",
+   "o": [
+    "Prescribe metronidazole for dysbiosis",
+    "Initiate renal replacement therapy evaluation",
+    "Start oral zinc supplementation empirically",
+    "Refer for gustatory nerve biopsy",
+    "Prescribe a topical oral steroid rinse"
+   ],
+   "a": 1,
+   "e": "Metallic taste, anorexia, nausea, and early satiety in advanced CKD indicate uremic syndrome from nitrogenous waste accumulation. Neuro-cognitive or systemic uremic features are red flags for dialysis. Metronidazole itself causes metallic taste and is not indicated. Zinc deficiency can alter taste but does not explain the full uremic picture. Biopsy and topical steroids have no role here."
+  },
+  {
+   "q": "A 26-year-old woman in her second trimester of pregnancy presents with altered taste (dysgeusia), increased appetite, thirst, and mild excessive salivation (ptyalism). She has no oral lesions. Which is the most likely explanation?",
+   "o": [
+    "Early oral carcinoma",
+    "Pregnancy-related hormonal changes",
+    "Acute HIV seroconversion",
+    "Zinc-deficiency anaemia",
+    "Metronidazole side effect"
+   ],
+   "a": 1,
+   "e": "Ptyalism, altered taste, increased appetite, and thirst are recognised hormonal changes of pregnancy, especially in the first trimester. No oral lesions argue against carcinoma. Acute HIV can cause taste changes but typically with fever and rash. Zinc deficiency causes taste loss rather than this symptom cluster. She is not on metronidazole."
+  },
+  {
+   "q": "A 45-year-old man with poor dietary intake presents with bilateral taste loss, angular cheilitis, and a slow-healing leg ulcer. Serum zinc is low. After zinc replacement, which taste function is expected to recover first?",
+   "o": [
+    "All five taste modalities recover simultaneously",
+    "Taste does not recover with zinc replacement",
+    "Sweet and umami perception",
+    "Salty and sour perception",
+    "Bitter perception only"
+   ],
+   "a": 0,
+   "e": "Zinc is essential for taste bud function and regeneration. With adequate zinc replacement, taste function generally recovers as taste bud epithelium regenerates; recovery is not limited to a single modality. Zinc deficiency typically causes a broad taste disturbance rather than selective loss of one modality. The key point is that taste disturbance from zinc deficiency is reversible with supplementation."
+  },
+  {
+   "q": "A 62-year-old man with end-stage renal disease on haemodialysis three times weekly reports that his metallic taste and nausea have worsened despite adequate dialysis. He also has pruritus and occasional pericardial rub. Which feature most urgently indicates the need to intensify dialysis?",
+   "o": [
+    "Metallic taste worsening",
+    "Pruritus",
+    "Pericardial rub",
+    "Nausea",
+    "Early satiety"
+   ],
+   "a": 2,
+   "e": "A pericardial rub in a dialysis patient indicates uraemic pericarditis, a serious complication of inadequate dialysis that can progress to tamponade. This is an urgent indication to intensify renal replacement therapy. Taste changes, pruritus, nausea, and early satiety are all uraemic symptoms but are not immediately life-threatening compared to pericarditis."
+  },
+  {
+   "q": "A 19-year-old man with newly diagnosed pulmonary tuberculosis is started on a standard regimen that includes rifampicin, isoniazid, pyrazinamide, and ethambutol. After two weeks he reports bitter taste distortion and reduced appetite. Which of the following is the most appropriate initial management?",
+   "o": [
+    "Stop all anti-tuberculosis drugs immediately",
+    "Add oral zinc and continue all drugs",
+    "Reassure, provide nutritional support, and monitor; taste disturbance often improves",
+    "Switch to a second-line regimen for drug-induced taste loss",
+    "Perform a taste biopsy to assess receptor damage"
+   ],
+   "a": 2,
+   "e": "Taste disturbances are a known, usually self-limiting side effect of some anti-tuberculosis drugs, particularly rifampicin and pyrazinamide. Stopping all drugs risks resistance. Switching to second-line agents is premature for a reversible, non-dangerous side effect. Taste biopsy has no clinical role. Nutritional support and reassurance with monitoring is the standard approach; most patients improve with continued treatment."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how uremia leads to altered taste perception in chronic kidney disease patients",
+   "marks": 5,
+   "answer": "Uremic toxins accumulate as GFR falls, depositing in saliva and affecting taste bud receptors. Nitrogenous waste alters neuronal signaling via the chorda tympani and glossopharyngeal nerves, reducing sensitivity to sweet and salty modalities and causing a metallic taste."
+  },
+  {
+   "q": "List the five basic taste modalities and the cranial nerves that convey each to the brain",
+   "marks": 5,
+   "answer": "Sweet, sour, salty, bitter, umami. Anterior two‑thirds of tongue (sweet, salty, sour, umami) travel via CN VII (chorda tympani); posterior one‑third (bitter, some umami) travel via CN IX (glossopharyngeal). All converge in the nucleus of the solitary tract."
+  },
+  {
+   "q": "Describe the bedside test to assess taste function in a low‑resource setting",
+   "marks": 5,
+   "answer": "Use prepared solutions: sugar water (sweet), saline (salty), lemon juice (sour), coffee or quinine (bitter), MSG solution (umami). Apply a drop to each tongue region, ask patient to identify the taste; record correct/incorrect."
+  },
+  {
+   "q": "What nutritional supplement can improve taste disturbances in malnourished patients and why?",
+   "marks": 5,
+   "answer": "Zinc supplementation improves taste because zinc is a co‑factor for carbonic anhydrase in taste bud cells; deficiency leads to dysgeusia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the clinical significance of taste disturbances in patients with chronic kidney disease, including pathophysiology, assessment, impact on nutrition, and management strategies",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Uremic toxins such as urea, creatinine, and guanidines accumulate as renal function declines. These solutes diffuse into saliva, altering its composition and pH. They bind to taste‑bud receptors, especially those for sweet and salty, reducing receptor sensitivity. Neuro‑toxic effects on the chorda tympani and glossopharyngeal nerves further impair signal transmission, producing a metallic or bitter taste. **Clinical Assessment (5 marks)** History should include onset, description (metallic, bitter, loss of taste), and effect on appetite. bedside taste testing uses simple solutions (sugar, saline, lemon, coffee, MSG) applied to specific tongue zones; patient identification is recorded. Salivary urea concentration can be measured if laboratory capacity exists. Exclude medication‑induced dysgeusia (e.g., metronidazole, antihypertensives). **Nutritional Impact (5 marks)** Altered taste reduces intake of protein‑rich and energy‑dense foods, leading to protein‑energy wasting, weight loss, and hypoalbuminaemia. Patients may preferentially consume sweet or salty foods, increasing cardiovascular risk. Monitoring weight, BMI, and serum albumin is essential. **Management (5 marks)** 1. Optimize dialysis adequacy (Kt/V ≥ 1.2) to lower uremic toxin load. 2. 3. Use flavour enhancers: citrus, herbs, or MSG to compensate for lost taste. 4. Encourage small, frequent meals and oral nutritional supplements. 5. Review medications for dysgeusia and substitute when possible. Effective management improves appetite, stabilises weight, and may delay the need for dialysis initiation."
+  }
  ],
  "related": [
-  "Olfaction",
-  "Salivation",
-  "Gastrointestinal motility",
-  "Metabolic disorders",
-  "Head and neck oncology"
+  "Cranial nerves",
+  "Oral cavity",
+  "Uremia",
+  "Zinc deficiency",
+  "Metronidazole",
+  "Appetite regulation",
+  "Brainstem",
+  "Gustatory cortex"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

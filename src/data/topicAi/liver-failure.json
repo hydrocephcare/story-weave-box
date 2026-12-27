@@ -1,246 +1,532 @@
 {
  "medical": true,
- "title": "Acute and Chronic Liver Failure",
+ "clinicalScope": "Liver failure in adults and children presenting to hospitals in East Africa and other low-resource settings, covering acute and chronic presentations.",
+ "title": "Liver Failure",
  "subject": "Medicine",
- "summary": "Liver failure is the loss of hepatocellular function, presenting with jaundice, coagulopathy, encephalopathy and ascites. In low‑resource settings, infections (HBV, malaria, schistosomiasis) and herbal toxins are common triggers. Rapid recognition and supportive care are essential.",
+ "summary": "Liver failure means the liver has lost its ability to do its essential jobs — clearing toxins, making clotting factors, processing bilirubin. It can happen suddenly over days (acute) or develop slowly on a background of long-standing liver damage (chronic). In East Africa, hepatitis viruses, herbal remedies, and alcohol are leading causes.",
  "aka": [
-  "hepatic failure"
+  "Hepatic failure",
+  "Acute liver failure",
+  "Acute-on-chronic liver failure"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Loss of hepatocellular function: jaundice, coagulopathy (INR ≥ 1.5), encephalopathy."
+  },
+  {
+   "a": "Key distinction",
+   "b": "Acute liver failure has no pre-existing liver disease; chronic liver failure occurs on cirrhosis."
+  },
+  {
+   "a": "Local cause",
+   "b": "Hepatitis B and herbal or traditional medicine toxicity are common in East Africa."
+  },
+  {
+   "a": "Emergency",
+   "b": "Any encephalopathy with jaundice and coagulopathy demands urgent specialist referral."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Acute liver failure (ALF) is hepatic injury with encephalopathy and INR ≥ 1.5 within 26 weeks of onset. Chronic liver failure (CLF) is cirrhosis with complications such as ascites, variceal bleeding or hepatic encephalopathy.",
+   "h": "Definition and classification",
+   "p": "Liver failure is the impaired ability of the liver to perform synthetic, metabolic, and excretory functions. It is classified by speed of onset and presence of pre-existing liver disease.",
    "b": [
-    "Jaundice, coagulopathy, encephalopathy, ascites"
+    "Acute liver failure (ALF): severe liver injury with encephalopathy and coagulopathy (INR ≥ 1.5) within 26 weeks, without pre-existing cirrhosis.",
+    "Subacute liver failure: similar features but encephalopathy develops between 26 weeks and 12 months of the initial illness.",
+    "Chronic liver failure (decompensated cirrhosis): irreversible loss of function on a background of established fibrosis or cirrhosis.",
+    "Acute-on-chronic liver failure (ACLF): acute decompensation in a patient with pre-existing chronic liver disease, often triggered by infection or alcohol.",
+    "Hyperacute liver failure: encephalopathy within 7 days of symptom onset; best prognosis if the cause is reversed (e.g., paracetamol).",
+    "Key diagnostic triad for ALF: jaundice, coagulopathy (INR ≥ 1.5), and hepatic encephalopathy with no prior liver disease."
+   ],
+   "t": [
+    {
+     "a": "Classification by timing",
+     "b": "Hyperacute (within 7 days), acute (8–28 days), subacute (5–12 weeks), late acute (>12 weeks) — prognosis varies by category."
+    },
+    {
+     "a": "ALF vs ACLF",
+     "b": "ALF has no pre-existing liver disease; ACLF occurs on chronic liver disease with a new acute insult."
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Liver failure is common in sub-Saharan Africa due to high hepatitis virus prevalence, widespread use of hepatotoxic herbal remedies, and limited access to specialist care.",
+   "b": [
+    "Chronic hepatitis B virus infection is highly endemic in sub-Saharan Africa, with carrier rates historically reported around 8–20% in some East African populations.",
+    "Acute liver failure in East Africa is frequently caused by herbal and traditional medicines, hepatitis E in pregnancy, and viral hepatitis B.",
+    "Hepatocellular carcinoma and decompensated cirrhosis are common late presentations because early detection is limited in low-resource settings.",
+    "Alcohol-related liver disease is an increasing cause of chronic liver failure among men in urban East African centres.",
+    "Pregnancy-related acute liver failure, especially fulminant hepatic failure due to hepatitis E, carries high maternal mortality in East Africa.",
+    "Children in low-resource settings develop acute liver failure from infectious triggers (malaria, sepsis) and inborn metabolic errors."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes of liver failure vary between acute and chronic forms. In East Africa, infectious, toxic, and metabolic factors dominate.",
+   "b": [
+    "Paracetamol (acetaminophen) overdose is the most common cause of acute liver failure in high-income countries but less so in East Africa.",
+    "Hepatitis B virus is the leading viral cause of both acute liver failure and chronic liver failure in East Africa.",
+    "Herbal and traditional medicines containing hepatotoxins (e.g., aristolochic acid, heavy metal contamination) are frequently implicated in East African ALF.",
+    "Hepatitis E virus infection can cause fulminant hepatic failure in pregnant women, with reported mortality up to 20–25%.",
+    "Chronic alcohol use is the most common cause of cirrhosis worldwide and an increasing contributor to liver failure in African cities.",
+    "Other causes include Wilson's disease, autoimmune hepatitis, aflatoxin exposure, and ischaemic hepatitis ('shock liver') from severe hypotension."
+   ],
+   "t": [
+    {
+     "a": "Acute liver failure causes",
+     "b": "Paracetamol, hepatitis B and E, herbal toxins, Wilson's disease, vascular (Budd-Chiari), and malignant infiltration."
+    },
+    {
+     "a": "Chronic liver failure causes",
+     "b": "Chronic hepatitis B or C, alcohol, non-alcoholic fatty liver disease, autoimmune hepatitis, haemochromatosis, and schistosomiasis."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Regardless of cause, liver failure follows a pathway from hepatocyte injury to loss of synthetic, detoxifying, and excretory functions, producing characteristic clinical and laboratory findings.",
+   "b": [
+    "Hepatocyte necrosis or apoptosis releases aminotransferases (ALT, AST) into blood, producing markedly elevated transaminases on liver function tests.",
+    "Loss of synthetic function reduces clotting factor production, prolonging prothrombin time and raising INR — a key diagnostic criterion for liver failure.",
+    "Impaired bilirubin conjugation and excretion causes conjugated hyperbilirubinaemia, producing jaundice, dark urine, and pale stools.",
+    "Failing detoxification allows ammonia and other neurotoxins to accumulate, crossing the blood-brain barrier and causing hepatic encephalopathy (asterixis, confusion, coma).",
+    "Portal hypertension from fibrosis or necrosis leads to ascites (shifting dullness), oesophageal varices, and splenomegaly from congestion.",
+    "Reduced albumin synthesis lowers oncotic pressure, worsening oedema and ascites, while immune dysfunction predisposes to sepsis and impaired infection clearance."
    ],
    "t": [
     {
      "a": "INR",
-     "b": "Coagulation status; INR ≥ 1.5 indicates significant synthetic dysfunction"
+     "b": "Reflects loss of clotting factor synthesis; INR ≥ 1.5 with encephalopathy defines liver failure."
     },
     {
-     "a": "Serum bilirubin",
-     "b": "Total bilirubin ≥ 5 mg/dL suggests cholestasis or hepatocellular injury"
-    },
-    {
-     "a": "AST/ALT",
-     "b": "AST > ALT or both > 500 U/L points to acute injury; very high ALT (>1000) favours viral or toxic causes"
-    },
-    {
-     "a": "Platelet count",
-     "b": "Thrombocytopenia (<100 × 10⁹/L) indicates portal hypertension"
+     "a": "Ammonia level",
+     "b": "Elevated ammonia correlates with hepatic encephalopathy severity but does not guide treatment alone."
     },
     {
      "a": "Albumin",
-     "b": "Low (<2.5 g/dL) reflects impaired synthesis and chronic disease"
+     "b": "Low serum albumin reflects impaired synthetic function and contributes to ascites and oedema."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Liver failure means widespread loss of liver cell function, often with necrosis and loss of normal architecture. The liver shrinks in chronic failure, while the brain, kidneys, blood-clotting system and gut are also affected.",
+   "b": [
+    "Gross: shrunken, nodular surface in chronic failure; pale, soft liver in acute failure.",
+    "Microscopy: hepatocyte dropout, collapse of liver plates, regenerative nodules and fibrosis.",
+    "Organs affected: liver, brain, kidneys, bone marrow and gastrointestinal tract.",
+    "Portal hypertension causes splenomegaly and collateral vessels around the oesophagus and umbilicus.",
+    "Reduced synthesis of clotting factors leads to coagulopathy.",
+    "Ammonia and other toxins cross the blood-brain barrier and cause encephalopathy."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients may look well at first but can deteriorate quickly. Jaundice is not always present, especially in metabolic or toxic causes.",
+   "b": [
+    "Jaundice: yellow skin and sclera from bilirubin buildup.",
+    "Coagulopathy: easy bruising, bleeding gums, nosebleeds or gastrointestinal bleeding.",
+    "Encephalopathy: confusion, drowsiness, reversed sleep pattern or coma.",
+    "Ascites: tense abdominal swelling from portal hypertension and low albumin.",
+    "Hepatic fetor: sweet musty breath from sulfur compounds.",
+    "Asterixis: flapping tremor of outstretched hands when the wrist is extended."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about hepatitis, alcohol, herbal medicines, mushrooms, paracetamol, malaria and recent travel. Examine for stigmata of chronic liver disease and neurological signs.",
+   "b": [
+    "History: duration of jaundice, bleeding, confusion, alcohol use, medications and toxin exposure.",
+    "Examination: jaundice, spider naevi, gynaecomastia, testicular atrophy and palmar erythema.",
+    "Abdomen: shifting dullness means fluid moves to the dependent flank, making it dull while the upper flank stays resonant.",
+    "Neurology: asterixis, altered consciousness, speech changes and hyperreflexia.",
+    "Look for signs of variceal bleeding: vomiting blood or passing black tarry stools.",
+    "Assess hydration, temperature and signs of infection such as fever or abdominal tenderness."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm liver failure, identify the cause and detect complications. Interpret results together with the clinical picture.",
+   "b": [
+    "INR 1.5 or more plus encephalopathy within 26 weeks defines acute liver failure without prior liver disease.",
+    "King's College criteria: INR greater than 6.5 or creatinine greater than 3 with encephalopathy suggests poor prognosis.",
+    "Ultrasound shows liver size, nodularity, ascites and portal vein flow.",
+    "Screen for hepatitis B surface antigen and hepatitis C antibody where available.",
+    "Check creatinine and electrolytes to detect hepatorenal syndrome and electrolyte imbalance.",
+    "Blood culture if fever or suspected infection; low ascitic protein with kidney or liver failure raises infection risk."
+   ],
+   "t": [
+    {
+     "a": "Bilirubin",
+     "b": "Answers whether jaundice is due to liver failure. Raised conjugated and unconjugated bilirubin supports hepatocellular injury."
+    },
+    {
+     "a": "INR",
+     "b": "Answers clotting function. INR 1.5 or more with liver disease indicates significant synthetic failure."
+    },
+    {
+     "a": "Albumin",
+     "b": "Answers chronic synthetic function. Low albumin supports chronic liver disease rather than acute injury."
+    },
+    {
+     "a": "Alanine aminotransferase",
+     "b": "Answers hepatocellular injury. Very high levels suggest acute insult such as viral hepatitis or toxin."
+    },
+    {
+     "a": "Ascitic fluid tap",
+     "b": "Answers cause of ascites and infection. Neutrophils 250 or more per cubic millimetre indicates spontaneous bacterial peritonitis."
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Answers hypoglycaemia risk. Low glucose reflects impaired glycogen storage and gluconeogenesis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Liver failure means loss of hepatocellular function with jaundice, coagulopathy, encephalopathy and ascites. It must be separated from other causes of jaundice and abdominal swelling common in East African low-resource hospitals.",
+   "b": [
+    "Acute viral hepatitis: jaundice with high transaminases but usually no encephalopathy or coagulopathy.",
+    "Cirrhosis: chronic liver disease with portal hypertension, ascites and varices, often without acute encephalopathy.",
+    "Obstructive jaundice: dilated bile ducts on ultrasound, raised alkaline phosphatase, no synthetic failure.",
+    "Severe malaria: fever, haemolysis and jaundice, but coagulopathy and encephalopathy suggest liver failure.",
+    "Septic shock: hypotension and multi-organ failure with jaundice, but infection source and cultures guide diagnosis.",
+    "Wilson disease: young patient with haemolysis, jaundice, neurological tremor and Kayser-Fleischer rings."
+   ],
+   "t": [
+    {
+     "a": "Liver ultrasound",
+     "b": "Shows cirrhosis, ascites, biliary dilation or mass; helps separate obstructive from hepatocellular causes."
+    },
+    {
+     "a": "INR and bilirubin",
+     "b": "Raised INR with jaundice indicates synthetic failure; isolated bilirubin rise suggests obstruction or haemolysis."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "ALF is staged by the King's College criteria; CLF uses the Child‑Pugh and MELD scores. These guide prognosis and transplant urgency.",
+   "p": "Acute liver failure is encephalopathy within 26 weeks of symptom onset in a patient without prior liver disease. Chronic liver failure develops from cirrhosis over months to years.",
    "b": [
-    "King’s College: INR > 6.5 or creatinine > 3.4 mg/dL in viral ALF; or any of INR > 6.5, bilirubin > 17.5 mg/dL, creatinine > 3.4 mg/dL in non‑viral ALF"
+    "Hyperacute: encephalopathy within 7 days of jaundice; better spontaneous survival than later presentations.",
+    "Acute: encephalopathy 8 to 28 days after jaundice; intermediate prognosis.",
+    "Subacute: encephalopathy 5 to 26 weeks after jaundice; higher risk of cerebral oedema and death.",
+    "Chronic liver failure: jaundice, ascites, variceal bleeding and encephalopathy from established cirrhosis.",
+    "King's College criteria: INR 6.5 or more, or INR 3.5 or more with creatinine 300 or more and grade 3 or 4 encephalopathy.",
+    "MELD score uses bilirubin, INR and creatinine to predict 90-day mortality and prioritise transplant referral."
    ],
    "t": [
     {
-     "a": "MELD",
-     "b": "Predicts 90‑day mortality; MELD > 15 warrants transplant consideration"
+     "a": "INR",
+     "b": "Coagulopathy from reduced clotting factor synthesis; INR 1.5 or more supports liver failure severity."
     },
     {
-     "a": "Child‑Pugh",
-     "b": "Classifies cirrhosis severity; Class C has poor prognosis"
+     "a": "Creatinine",
+     "b": "Renal impairment from hepatorenal syndrome worsens prognosis and affects King's College criteria."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, the top causes are viral hepatitis B, malaria‑induced hepatic injury, schistosomiasis, and herbal remedies containing pyrrolizidine alkaloids.",
+   "h": "Management, step by step",
+   "p": "Treat as an emergency with airway protection, glucose correction and early specialist referral. Manage complications and identify reversible causes where possible.",
    "b": [
-    "HBV infection (acute or reactivation)",
-    "Malaria (especially P. falciparum)",
-    "Schistosoma mansoni",
-    "Herbal hepatotoxins (e.g., senna, kava)",
-    "Alcoholic hepatitis (in migrant workers)",
-    "Autoimmune hepatitis (rare)"
+    "Airway: intubate if airway unsafe, Glasgow Coma Scale 8 or less, or severe encephalopathy with vomiting risk.",
+    "Breathing: give oxygen if saturation below 94 percent; watch for rapid shallow breathing from metabolic acidosis or sepsis.",
+    "Circulation: insert wide-bore cannula, give crystalloid cautiously, avoid fluid overload in ascites and renal failure.",
+    "Glucose: check bedside glucose and treat hypoglycaemia immediately; recheck frequently because hepatic glycogen stores are low.",
+    "Coagulopathy: correct only before invasive procedures or active bleeding; routine correction is not recommended.",
+    "Encephalopathy: lactulose for constipation, avoid sedatives, treat infection, constipation and gastrointestinal bleeding as triggers."
    ],
    "t": [
     {
-     "a": "HBV DNA",
-     "b": "Detects active viral replication; high levels suggest acute flare"
+     "a": "Blood glucose",
+     "b": "Hypoglycaemia is common and dangerous; treat immediately and monitor hourly until stable."
     },
     {
-     "a": "Malaria smear",
-     "b": "Confirms parasitemia; severe malaria can precipitate ALF"
+     "a": "INR",
+     "b": "Guides need for correction before procedures; rising INR indicates worsening synthetic function."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs are chosen to treat encephalopathy, prevent variceal bleeding and manage infection. Avoid hepatotoxic drugs and adjust for renal impairment.",
+   "b": [
+    "Lactulose: osmotic laxase that acidifies colon, traps ammonia as ammonium and reduces absorption; poorly absorbed orally, excreted unchanged in faeces.",
+    "Adverse effects: diarrhoea, abdominal cramp, electrolyte disturbance; contraindicated in galactosaemia and bowel obstruction.",
+    "Interactions: antacids reduce effect; other laxatives increase diarrhoea risk; monitor stool frequency and electrolytes.",
+    "Non-selective beta blocker: reduces portal pressure by blocking beta-1 cardiac and beta-2 splanchnic receptors; metabolised in liver, caution in cirrhosis.",
+    "Adverse effects: bradycardia, hypotension, fatigue, bronchospasm; contraindicated in asthma, heart block and shock.",
+    "Interactions: verapamil and diltiazem increase bradycardia; monitor heart rate and blood pressure."
+   ],
+   "t": [
+    {
+     "a": "Lactulose",
+     "b": "Treats hepatic encephalopathy by lowering colonic ammonia absorption; effect measured by stool frequency and mental state."
     },
     {
-     "a": "Schistosoma antibody",
-     "b": "Positive indicates chronic infection; can cause portal hypertension"
+     "a": "Non-selective beta blocker",
+     "b": "Prevents variceal bleeding by lowering portal pressure; effect measured by heart rate and blood pressure."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or have vague abdominal pain. Classic triad: jaundice, coagulopathy, encephalopathy. Ascites and variceal bleeding are common in CLF.",
+   "h": "Complications and red flags",
+   "p": "Liver failure means the liver can no longer clear toxins, make clotting proteins or control fluid. This causes confusion, bleeding, infection and kidney injury.",
    "b": [
-    "Yellow sclera and skin",
-    "Confusion or lethargy progressing to coma",
-    "Abdominal distension with shifting dullness",
-    "Palpable tender hepatomegaly (acute) or splenomegaly (chronic)"
-   ],
-   "t": [
-    {
-     "a": "Glasgow Coma Scale",
-     "b": "Assesses encephalopathy severity; GCS < 8 requires ICU"
-    }
+    "Hepatic encephalopathy: confusion, drowsiness or coma from toxins the failing liver cannot clear.",
+    "Ascites: fluid collects in the abdomen; low protein fluid with kidney or liver failure raises spontaneous bacterial peritonitis risk.",
+    "Variceal bleed: enlarged oesophageal veins rupture; give antibiotics to anyone with a variceal bleed.",
+    "Coagulopathy: low clotting factors cause easy bruising and bleeding; INR is a key severity marker.",
+    "Hepatorenal syndrome: kidney failure in severe liver disease without intrinsic kidney damage.",
+    "Red flags: new confusion, vomiting blood, black stools, fever with ascites, rapid jaundice worsening."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Prioritise bedside tests; send samples for basic biochemistry and coagulation. In resource‑poor settings, point‑of‑care INR and ultrasound are invaluable.",
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older people and people with HIV or kidney disease need tailored assessment because liver failure presents and progresses differently.",
    "b": [
-    "Point‑of‑care INR",
-    "Liver ultrasound for cirrhosis or focal lesions",
-    "Bedside ascitic fluid analysis (cell count, protein)"
-   ],
-   "t": [
-    {
-     "a": "Ascitic fluid protein",
-     "b": "Protein < 1.5 g/dL suggests spontaneous bacterial peritonitis; treat with antibiotics"
-    },
-    {
-     "a": "Liver ultrasound",
-     "b": "Detects cirrhosis, portal vein thrombosis, or focal lesions"
-    }
+    "Pregnancy: acute fatty liver of pregnancy and HELLP cause jaundice, coagulopathy and encephalopathy; deliver after stabilisation.",
+    "Breastfeeding: assess drug safety for the infant before starting treatment for the mother.",
+    "Newborns and children: metabolic liver failure may present at ten days with vomiting, jaundice, hepatomegaly and encephalopathy without a prodrome.",
+    "Older people: infection and medicines are common triggers; encephalopathy may be mistaken for dementia.",
+    "Kidney and liver disease: ascitic protein low with kidney or liver failure raises spontaneous bacterial peritonitis risk.",
+    "HIV: well-controlled HIV is not a contraindication to specialist care; uncontrolled infection and advanced liver failure worsen prognosis."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid deterioration, refractory ascites, variceal bleeding, hepatic encephalopathy grade III/IV, and renal failure are emergencies.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing liver failure means avoiding toxins and infections, vaccinating where available, and early detection of worsening disease.",
    "b": [
-    "Sudden drop in consciousness",
-    "Uncontrolled bleeding from esophageal varices",
-    "Oliguria or rising creatinine",
-    "Severe coagulopathy (INR > 3)"
-   ],
-   "t": [
-    {
-     "a": "Platelet count",
-     "b": "<50 × 10⁹/L increases bleeding risk"
-    },
-    {
-     "a": "Serum creatinine",
-     "b": ">1.5 mg/dL indicates hepatorenal syndrome"
-    }
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care, and monitor organ function. Avoid hepatotoxic drugs and correct coagulopathy before invasive procedures.",
-   "b": [
-    "Antiviral therapy for HBV (e.g., tenofovir)",
-    "Antimalarial treatment (artemether‑lumefantrine)",
-    "Broad‑spectrum antibiotics for SBP (ceftriaxone)",
-    "Vitamin K for INR > 2",
-    "Albumin infusion for hepatorenal syndrome"
-   ],
-   "t": [
-    {
-     "a": "Vitamin K",
-     "b": "Corrects coagulopathy; avoid in massive bleeding"
-    },
-    {
-     "a": "Albumin",
-     "b": "Improves oncotic pressure and renal perfusion"
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of liver function, vaccination against HBV, malaria prophylaxis, safe herbal use, and education on alcohol limits.",
-   "b": [
-    "HBV vaccination schedule",
-    "Malaria chemoprophylaxis for travelers",
-    "Screening for schistosomiasis in endemic areas"
-   ],
-   "t": [
-    {
-     "a": "HBV surface antigen",
-     "b": "Detects chronic infection; positive warrants antiviral therapy"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Hepatic encephalopathy can mimic metabolic encephalopathies; ascites may be mistaken for heart failure.",
-   "b": [
-    "Alcoholic hepatitis vs. viral hepatitis",
-    "Acute fatty liver of pregnancy vs. ALF"
-   ],
-   "t": [
-    {
-     "a": "Serum ammonia",
-     "b": "Elevated in hepatic encephalopathy; not specific"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low albumin may be due to malnutrition; normal INR may mask early synthetic failure if only one sample is taken.",
-   "b": [
-    "Serum bilirubin can be normal in early ALF"
-   ],
-   "t": [
-    {
-     "a": "Serum bilirubin",
-     "b": "May remain <5 mg/dL in early viral ALF; repeat testing recommended"
-    }
+    "Primary prevention: safe water, food hygiene, sterile injections and avoiding herbal hepatotoxins reduce viral and toxic liver injury.",
+    "Secondary prevention: screen people with chronic liver disease for varices and hepatocellular carcinoma at regular intervals.",
+    "Tertiary prevention: treat ascites, encephalopathy and variceal bleeding early to prevent organ failure and death.",
+    "Vaccination: hepatitis B vaccination prevents a major cause of acute and chronic liver failure in this region.",
+    "Screening: ultrasound and alpha-fetoprotein surveillance in cirrhosis detects hepatocellular carcinoma early.",
+    "Public health: hepatitis surveillance, blood safety and community education on toxic herbs lower liver failure burden."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of consciousness",
-  "Uncontrolled variceal bleeding",
-  "Oliguria or rising creatinine",
-  "Severe coagulopathy (INR > 3)",
-  "Refractory ascites"
+  "Confusion or drowsiness",
+  "Vomiting blood or black stools",
+  "Yellow skin and eyes with abdominal swelling",
+  "Breathlessness or reduced urine output",
+  "Fever with abdominal pain"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of acute liver failure in East Africa?",
-   "a": "Acute hepatitis B infection or reactivation, often precipitated by malaria or herbal toxins."
+   "q": "What is liver failure?",
+   "a": "Loss of liver function causing jaundice, coagulopathy, encephalopathy and ascites."
   },
   {
-   "q": "Why is vitamin K given in liver failure?",
-   "a": "It corrects vitamin K‑dependent clotting factor deficiency, reducing bleeding risk before procedures."
+   "q": "What are common causes in East Africa?",
+   "a": "Hepatitis B, malaria, schistosomiasis, herbal toxins and uncontrolled HIV."
   },
   {
-   "q": "Can malaria cause liver failure?",
-   "a": "Yes, severe P. falciparum malaria can lead to hepatic injury and precipitate ALF."
+   "q": "Is liver failure an emergency?",
+   "a": "Yes, especially acute liver failure; it needs urgent specialist care."
   }
  ],
  "exam": [
-  "1. A 28‑year‑old man presents with jaundice and confusion. His INR is 2.8. What is the next best step? — Give vitamin K and monitor INR; consider urgent imaging for varices.",
-  "2. A patient with chronic hepatitis B develops sudden encephalopathy. Which antiviral should be started? — Tenofovir; avoid drugs that are hepatotoxic.",
-  "3. A child with acute liver failure has a serum ammonia of 120 µmol/L. What does this indicate? — Elevated ammonia suggests hepatic encephalopathy; treat with lactulose.",
-  "4. In a resource‑poor setting, which bedside test is most useful to assess synthetic function? — Point‑of‑care INR.",
-  "5. A patient with ascites has an ascitic fluid protein of 1.0 g/dL. What is the likely diagnosis? — Spontaneous bacterial peritonitis; start ceftriaxone.",
-  "6. Why is albumin avoided in patients with massive ascites? — It can worsen fluid shifts and precipitate renal failure.",
-  "7. A patient with cirrhosis develops sudden oliguria. What complication should you suspect? — Hepatorenal syndrome; start albumin and vasoconstrictors.",
-  "8. What is the threshold INR that indicates a high risk of variceal bleeding? — INR > 2.5 increases bleeding risk."
+  "What defines acute liver failure? — Jaundice, coagulopathy and encephalopathy within 26 weeks of symptom onset in a patient without prior liver disease.",
+  "How does chronic liver failure differ? — Develops over months to years, usually with cirrhosis, portal hypertension and ascites.",
+  "What does King’s College criteria assess? — Prognosis in acute liver failure using INR greater than 6.5 or creatinine greater than 300 micromoles per litre.",
+  "Why avoid sedatives in hepatic encephalopathy? — They can deepen coma and mask neurological deterioration.",
+  "What does asterixis show? — A brief loss of posture causing a flapping movement of the outstretched hand.",
+  "Why is paracentesis done in new ascites? — To test ascitic fluid and detect spontaneous bacterial peritonitis when neutrophil count is 250 or more per cubic millimetre.",
+  "When should antibiotics be given in upper gastrointestinal bleeding? — In all patients with cirrhosis and variceal bleed to prevent bacterial infection.",
+  "Why is HBV common in this setting? — Vertical and horizontal transmission in childhood, often progressing to cirrhosis and hepatocellular carcinoma.",
+  "What does shifting dullness indicate? — Free peritoneal fluid; the dependent flank is dull and the upper flank is resonant when the patient is turned.",
+  "Why avoid non-selective beta-blockers in refractory ascites? — They may reduce renal perfusion and worsen kidney function.",
+  "What is the role of N-acetylcysteine? — Antidote for paracetamol toxicity and may help in non-paracetamol acute liver failure.",
+  "When is liver transplantation considered? — When medical therapy fails and the patient meets transplant centre criteria."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old woman presents with 2 weeks of jaundice, ascites and confusion. She has been taking an herbal preparation for 3 months. Which mechanism best explains her liver failure?",
+   "o": [
+    "Autoimmune destruction of bile ducts",
+    "Direct hepatocyte injury from a toxic metabolite",
+    "Viral replication causing immune-mediated hepatocyte lysis",
+    "Autoimmune attack on hepatocyte nuclear antigens",
+    "Genetic defect in bilirubin conjugation"
+   ],
+   "a": 1,
+   "e": "Herbal preparations can contain hepatotoxins (e.g. pyrrolizidine alkaloids) metabolised by the liver into reactive compounds causing direct hepatocyte necrosis. Options C and D describe viral and autoimmune hepatitis respectively, not toxin-mediated injury. Option A describes primary biliary cholangitis. Option E describes Crigler-Najjar or Gilbert syndrome."
+  },
+  {
+   "q": "A 50-year-old man with known cirrhosis presents with melaena and confusion. His pulse is 110, BP 85/55. Which immediate intervention is most appropriate?",
+   "o": [
+    "IV vitamin K alone",
+    "Oral lactulose only",
+    "IV octreotide plus prophylactic antibiotics",
+    "Emergency oesophageal banding before resuscitation",
+    "Fresh frozen plasma as first-line therapy"
+   ],
+   "a": 2,
+   "e": "In acute variceal bleeding, vasoactive drugs (octreotide/terlipressin) reduce portal pressure and prophylactic antibiotics (e.g. ceftriaxone) reduce bacterial infection and rebleeding. Banding follows resuscitation, not before it. Vitamin K and FFP alone do not control variceal haemorrhage. Lactulose treats encephalopathy but does not stop bleeding."
+  },
+  {
+   "q": "A patient with decompensated cirrhosis has fever and abdominal pain. Ascitic tap shows 450 neutrophils per cubic millimetre. What is the most likely diagnosis?",
+   "o": [
+    "Malignant ascites",
+    "Sterile chemical peritonitis",
+    "Spontaneous bacterial peritonitis",
+    "Tuberculous peritonitis",
+    "Bowel perforation"
+   ],
+   "a": 2,
+   "e": "An ascitic neutrophil count of 250 or more per cubic millimetre defines spontaneous bacterial peritonitis (SBP). Malignant ascites is typically lymphocyte-predominant. Tuberculous peritonitis also shows lymphocytic predominance. Bowel perforation would show polymorphs with very high counts and multiple organisms on Gram stain. SBP is the most common infected ascites in cirrhosis."
+  },
+  {
+   "q": "A 28-year-old man with no prior liver disease presents with 3 days of jaundice, encephalopathy (Grade III) and an INR of 3.8. ALT is 2500. Which feature most strongly indicates poor prognosis requiring transplant referral?",
+   "o": [
+    "Serum ALT of 2500",
+    "Grade III encephalopathy with INR greater than 4",
+    "Bilirubin of 120 micromol per litre",
+    "Age under 30 years",
+    "Male sex"
+   ],
+   "a": 1,
+   "e": "In acute liver failure, the combination of high-grade encephalopathy and severe coagulopathy (INR greater than 4 in non-acetaminophen causes, or INR greater than 6.5 in all causes per King's College criteria) predicts poor spontaneous survival and mandates transplant referral. High ALT indicates hepatocyte injury but does not predict prognosis. Bilirubin alone is less predictive. Young age and male sex are not poor prognostic factors in King's College criteria."
+  },
+  {
+   "q": "A 40-year-old woman with fulminant hepatic failure develops a rapid fall in haemoglobin, falling platelets and rising D-dimer. Which complication should be most suspected?",
+   "o": [
+    "Disseminated intravascular coagulation",
+    "Acute haemolytic anaemia",
+    "Gastrointestinal bleeding from portal hypertension",
+    "Bone marrow suppression from viral infection",
+    "Hypersplenism"
+   ],
+   "a": 0,
+   "e": "The combination of falling haemoglobin, thrombocytopenia and elevated D-dimer in the context of severe liver failure suggests disseminated intravascular coagulation (DIC), a recognised complication. The liver normally clears activated clotting factors; in failure, consumption coagulopathy develops. GI bleeding would show blood loss history. Haemolytic anaemia would show raised indirect bilirubin and reticulocytes. Hypersplenism causes stable cytopenias, not acute deterioration."
+  },
+  {
+   "q": "A patient with acute liver failure develops confusion and asterixis. What is the most appropriate immediate management step?",
+   "o": [
+    "Start broad-spectrum antibiotics",
+    "Arrange urgent specialist referral",
+    "Give oral lactulose only",
+    "Observe overnight",
+    "Perform liver biopsy"
+   ],
+   "a": 1,
+   "e": "Acute liver failure with encephalopathy is an emergency needing specialist care; antibiotics are not first-line unless infection is suspected, lactulose alone is insufficient, observation delays care, and biopsy is unsafe in coagulopathy."
+  },
+  {
+   "q": "A patient with cirrhosis presents with haematemesis. What should be given to all such patients in addition to endoscopic therapy?",
+   "o": [
+    "Antibiotics",
+    "Vitamin K only",
+    "Diuretics",
+    "Steroids",
+    "Antacids"
+   ],
+   "a": 0,
+   "e": "Antibiotics are given to anyone with a variceal bleed to prevent infection; vitamin K alone does not cover bacterial prophylaxis, and diuretics, steroids, or antacids are not standard."
+  },
+  {
+   "q": "A patient with acute liver failure has an INR of 7.0 and creatinine of 2.5 mg/dL. Which criterion supports poor prognosis?",
+   "o": [
+    "King's College criteria",
+    "Child-Pugh score",
+    "MELD score",
+    "APACHE II",
+    "Glasgow coma scale"
+   ],
+   "a": 0,
+   "e": "King's College criteria use INR greater than 6.5 or creatinine above threshold to indicate poor prognosis; the others are not the specified acute liver failure criterion."
+  },
+  {
+   "q": "A pregnant woman presents with acute liver failure and coagulopathy. What is a key consideration before listing for transplant?",
+   "o": [
+    "Well-controlled HIV is not a contraindication",
+    "Pregnancy always contraindicates transplant",
+    "Transplant only after delivery",
+    "Avoid all antibiotics",
+    "Use herbal therapy"
+   ],
+   "a": 0,
+   "e": "Well-controlled HIV is not a contraindication to transplant; uncontrolled infection and advanced liver failure are concerns, while pregnancy does not automatically prohibit transplant."
+  },
+  {
+   "q": "A newborn presents with vomiting, jaundice, hepatomegaly and liver failure at 10 days. What should be considered?",
+   "o": [
+    "Metabolic liver disease",
+    "Physiological jaundice",
+    "Breast milk jaundice",
+    "Gastroenteritis",
+    "Urinary tract infection"
+   ],
+   "a": 0,
+   "e": "Neonatal liver failure with these features suggests a metabolic condition; physiological and breast milk jaundice do not cause hepatomegaly with failure, and infection does not explain the full picture."
+  },
+  {
+   "q": "A patient with decompensated liver failure has abdominal distension and shifting dullness. What complication is most likely?",
+   "o": [
+    "Ascites",
+    "Hepatic encephalopathy",
+    "Variceal bleed",
+    "Hepatorenal syndrome",
+    "Spontaneous bacterial peritonitis"
+   ],
+   "a": 0,
+   "e": "Shifting dullness occurs because fluid moves to the dependent flank, indicating ascites; encephalopathy causes altered sensorium, variceal bleed causes haematemesis, and the others are not directly shown by this sign."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define acute liver failure and list four causes common in East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "Acute liver failure is rapid loss of hepatocellular function with coagulopathy and encephalopathy in a patient without prior liver disease. Causes include hepatitis B, malaria, schistosomiasis, and herbal toxins."
+  },
+  {
+   "q": "A patient with liver failure has jaundice, ascites and confusion. Name three clinical features of hepatic encephalopathy.",
+   "marks": 5,
+   "answer": "Altered sensorium, asterixis (flapping tremor), and fetor hepaticus."
+  },
+  {
+   "q": "Describe how to elicit shifting dullness in a patient with ascites.",
+   "marks": 5,
+   "answer": "Percuss the abdomen; the dependent flank is dull because fluid settles there, while the upper flank is resonant. Ask the patient to turn, then percuss again; dullness shifts to the new dependent side."
+  },
+  {
+   "q": "Name two indications for antibiotics in a patient with liver failure and ascites.",
+   "marks": 5,
+   "answer": "Low ascitic protein with kidney or liver failure, and any variceal bleed."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss acute liver failure under the headings: causes, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** In East African low-resource hospitals common triggers include hepatitis B, malaria, schistosomiasis, and herbal or traditional-medicine toxins. Metabolic causes may present without jaundice, especially in children. **Pathophysiology (4 marks)** Massive hepatocellular necrosis reduces synthetic function, causing coagulopathy and hypoalbuminaemia. Portal hypertension leads to ascites and portosystemic shunting allows gut-derived toxins, especially ammonia, to reach the brain and cause encephalopathy. **Clinical features (4 marks)** Features include jaundice, coagulopathy, altered sensorium, ascites, and sometimes fetor hepaticus or asterixis. Encephalopathy may be the first sign in children. Massive variceal bleeding can precipitate encephalopathy or worsen coagulopathy. **Investigations (4 marks)** Check liver tests, INR, creatinine, bilirubin, blood glucose, hepatitis serology, malaria testing, and ultrasound. Paracentesis with ascitic protein and cell count helps exclude spontaneous bacterial peritonitis. **Management (4 marks)** This is an emergency needing specialist care. Give supportive care, correct hypoglycaemia, manage coagulopathy, restrict sedatives, treat infection, and give antibiotics for variceal bleeding or suspected spontaneous bacterial peritonitis. Consider transfer for transplant assessment when criteria are met. **Complications (4 marks)** Complications include hepatic encephalopathy, variceal haemorrhage, sepsis, kidney injury, cerebral oedema, and multi-organ failure. Prognosis is poor; 30-day mortality exceeds 30 percent once encephalopathy develops."
+  }
  ],
  "related": [
-  "Hepatitis B infection",
-  "Malaria‑induced hepatic injury",
-  "Schistosomiasis",
-  "Herbal hepatotoxicity",
+  "Hepatitis B",
+  "Cirrhosis",
+  "Portal hypertension",
+  "Hepatic encephalopathy",
+  "Ascites",
   "Spontaneous bacterial peritonitis",
-  "Hepatorenal syndrome",
-  "Liver transplantation",
-  "Acute fatty liver of pregnancy"
+  "Variceal bleeding",
+  "Hepatocellular carcinoma"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-28",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

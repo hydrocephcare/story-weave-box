@@ -1,159 +1,510 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Congenital heart disease (CHD) comprises structural heart defects present at birth that alter normal blood flow. Early recognition, appropriate imaging, and staged management are essential to prevent heart failure and death.",
+ "clinicalScope": "Structural cardiac and great-vessel abnormalities present at birth, affecting neonates, infants, children and sometimes adults, with particular relevance in low-resource East African settings.",
+ "title": "Congenital Heart Disease Overview",
+ "subject": "Paediatrics",
+ "summary": "Some babies are born with hearts or blood vessels that did not form correctly, which can make them look blue, breathe fast, or fail to grow. Congenital heart disease (CHD) refers to structural cardiac or great-vessel abnormalities present at birth, classified broadly as acyanotic (left-to-right shunts, obstructive lesions) or cyanotic (right-to-left shunts).",
  "aka": [
-  "congenital cardiac anomaly"
+  "Congenital cardiac anomaly",
+  "Congenital heart malformation"
+ ],
+ "glance": [
+  {
+   "a": "Commonest lesion",
+   "b": "Ventricular septal defect accounts for about 30 percent of all CHD."
+  },
+  {
+   "a": "Cyanotic mnemonic",
+   "b": "The 5 T's: TGA, TOF, Truncus, TAPVC, Tetralogy — plus Tricuspid atresia."
+  },
+  {
+   "a": "Key investigation",
+   "b": "Echocardiography confirms diagnosis, shunt direction, and pulmonary pressures non-invasively."
+  },
+  {
+   "a": "Ductal management",
+   "b": "Prostaglandin E1 keeps the ductus open; indomethacin closes it in duct-dependent lesions."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "CHD is any anatomical defect of the heart or great vessels present at birth that disrupts normal circulation.",
+   "h": "Definition and classification",
+   "p": "Congenital heart disease encompasses all structural anomalies of the heart and great vessels present from birth. Classification guides clinical presentation, urgency, and management.",
    "b": [
-    "Diagnosis relies on clinical exam (murmurs, cyanosis) and imaging (echocardiography).",
-    "Screening with pulse oximetry at birth detects many critical lesions."
+    "Acyanotic left-to-right shunts: VSD (commonest, holosystolic murmur), ASD (fixed split S2, ostium secundum type), PDA (continuous machine-like murmer).",
+    "Cyanotic right-to-left shunts remembered as the 5 T's: Transposition of great arteries, Tetralogy of Fallot, Truncus arteriosus, Total anomalous pulmonary venous connection, Tricuspid atresia.",
+    "Obstructive lesions include coarctation of the aorta (upper-limb hypertension, delayed femoral pulses) and pulmonary stenosis (ejection click, systolic murmur).",
+    "Duct-dependent lesions require patent ductus arteriosus for survival; prostaglandin E1 maintains ductal patency until intervention.",
+    "Complex lesions such as hypoplastic left heart syndrome and single ventricle physiology need staged surgical palliation.",
+    "Mixed lesions may present acyanotic initially and become cyanotic as pulmonary vascular resistance rises (Eisenmenger physiology)."
    ],
    "t": [
     {
-     "a": "Pulse oximetry",
-     "b": "Does the newborn have hypoxemia? Low saturation (<95%) suggests right‑to‑left shunt or severe left‑to‑right lesion."
+     "a": "Acyanotic vs cyanotic",
+     "b": "Acyanotic lesions shunt left-to-right (pink until pulmonary hypertension develops); cyanotic lesions shunt right-to-left causing early central cyanosis."
     },
     {
-     "a": "Echocardiography",
-     "b": "What is the anatomy? Defines defect type, size, and hemodynamic impact; essential for surgical planning."
+     "a": "Duct-dependent vs non-duct-dependent",
+     "b": "Duct-dependent lesions cause shock when the ductus closes; non-duct-dependent lesions present with murmur, heart failure, or cyanosis."
     }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "CHD is the most common congenital abnormality worldwide, affecting approximately 1 percent of all live births. Data from low-resource settings likely underestimate true burden due to limited diagnostic capacity.",
+   "b": [
+    "Rheumatic heart disease remains the dominant acquired cardiac disease in East Africa, but CHD is the commonest congenital cardiac condition in children.",
+    "In Kenya, paediatric cardiology services are concentrated in national referral and university hospitals, leaving many lesions undiagnosed in peripheral facilities.",
+    "Risk factors include maternal rubella in the first trimester, maternal diabetes, advanced maternal age, and consanguineous unions.",
+    "Low-resource settings face late presentation: many children arrive with established heart failure or Eisenmenger physiology rather than early repair candidates.",
+    "Prenatal ultrasound detection of CHD is improving in urban East African centres but remains very limited in rural areas.",
+    "Survival to adulthood for critical CHD is poor where surgical intervention is unavailable or unaffordable."
+   ]
+  },
+  {
+   "h": "Genetics and inheritance",
+   "p": "Most CHD is multifactorial, arising from interactions between genetic susceptibility and environmental teratogens during early cardiac morphogenesis in weeks 3 to 8 of gestation.",
+   "b": [
+    "Chromosomal causes: Trisomy 21 is strongly associated with atrioventricular septal defect and ventricular septal defect.",
+    "Turner syndrome (45,X) is linked to coarctation of the aorta and bicuspid aortic valve.",
+    "DiGeorge syndrome (22q11.2 deletion) commonly causes conotruncal anomalies including tetralogy of Fallot and truncus arteriosus.",
+    "Familial left-to-right shunts (VSD, ASD, PDA) show clustering suggesting polygenic inheritance with incomplete penetrance.",
+    "Maternal diabetes increases risk of transposition and hypertrophic cardiomyopathy; maternal rubella causes PDA and peripheral pulmonary stenosis.",
+    "Most cases remain sporadic with no identifiable single-gene cause even after genetic evaluation."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Cardiac development occurs between weeks 3 and 8 of gestation; disruption during this window produces structural defects whose haemodynamic consequences determine clinical presentation.",
+   "b": [
+    "Failure of conotruncal septation leads to overriding aorta and VSD (as in tetralogy); right-to-left shunting causes central cyanosis and low oxygen saturation.",
+    "Large left-to-right shunt (e.g., VSD) increases pulmonary blood flow, causing tachypnoea, sweating during feeds, and failure to thrive from caloric deficit.",
+    "Chronic left-to-right shunt raises pulmonary vascular resistance over years, eventually reversing shunt direction to produce Eisenmenger cyanosis and clubbing.",
+    "Pulmonary stenosis causes right ventricular pressure overload, visible as right ventricular heave and ejection click on examination.",
+    "Coarctation reduces lower-body perfusion, producing weak or delayed femoral pulses and upper-limb hypertension detected by four-limb blood pressures.",
+    "Duct-dependent systemic or pulmonary circulation means ductus closure causes rapid shock; prostaglandin E1 infusion prevents this by maintaining ductal patency."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Congenital heart disease (CHD) means structural heart or great-vessel abnormalities present at birth. Lesions are grouped as cyanotic (right-to-left shunt) or acyanotic (left-to-right shunt or obstruction).",
+   "b": [
+    "Left-to-right shunts (VSD, ASD, PDA) cause pulmonary overcirculation, leading to pulmonary hypertension and eventually Eisenmenger syndrome with shunt reversal.",
+    "Ventricular septal defect: most common CHD; gross defect in interventricular septum allows left-to-right shunting during systole.",
+    "Tetralogy of Fallot: four features — VSD, overriding aorta, right ventricular hypertrophy, pulmonary stenosis; the classic cyanotic lesion.",
+    "Transposition of great arteries: aorta arises from right ventricle, pulmonary artery from left ventricle; parallel circulations are incompatible with life without a shunt.",
+    "Coarctation of the aorta: narrowing near the ligamentum arteriosum; post-stenotic aorta dilates producing rib notching from collateral intercostal arteries.",
+    "Chamber hypertrophy or dilatation occurs downstream of the lesion; chronic cyanosis causes secondary polycythaemia and iron-depletion in the bone marrow."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation depends on lesion type: cyanotic lesions cause blue discoloration early; acyanotic shunts cause heart failure as pulmonary resistance falls after birth.",
+   "b": [
+    "Central cyanosis present from birth in right-to-left shunts; worsens with crying or feeding (tet spells in Tetralogy of Fallot).",
+    "Tachypnoea, sweating and fatigue during feeds with poor weight gain suggest heart failure from a large left-to-right shunt.",
+    "Continuous machine-like murmur of PDA is best heard in the left infraclavicular area; bounding pulses present.",
+    "Fixed split S2 with a soft pulmonary flow murmur suggests atrial septal defect (ostium secundum type).",
+    "Coarctation: weak or delayed femoral pulses, arm-leg blood pressure difference (upper limb hypertension), radiofemoral delay on palpation.",
+    "Squatting in older children with cyanotic disease increases systemic vascular resistance, reducing right-to-left shunt and improving oxygenation."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Maternal history, feeding pattern and cyanosis timing guide diagnosis. Bedside examination focuses on colour, pulses, murmurs and signs of heart failure.",
+   "b": [
+    "Ask about maternal rubella, diabetes, drug exposure, and family history of CHD as risk factors in pregnancy.",
+    "Document site of cyanosis: central (tongue, mucosa) indicates CHD; acral suggests peripheral vasoconstriction rather than a shunt.",
+    "Pre-ductal (right hand) and post-ductal (foot) oxygen saturations: difference greater than 3% suggests coarctation or PDA-dependent lesion.",
+    "Palpate femoral pulses bilaterally; absent or delayed femoral pulses with upper limb hypertension indicate coarctation of the aorta.",
+    "A hyperdynamic precordium, hepatomegaly and tachypnoea over 60 per minute in infancy indicate congestive cardiac failure.",
+    "Listen for murmur timing: holosystolic at left sternal edge suggests VSD; continuous murmur suggests PDA; ejection systolic suggests pulmonary stenosis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Echocardiography is the primary diagnostic tool. Hyperoxia test and chest radiograph provide rapid bedside clues before imaging.",
+   "b": [
+    "Echocardiography: confirms diagnosis, defines anatomy, estimates pulmonary pressure, and determines shunt direction and size.",
+    "Chest X-ray: boot-shaped heart with oligemic lungs suggests Tetralogy; cardiomegaly with plethoric lungs suggests large left-to-right shunt.",
+    "Hyperoxia test: give 100% oxygen for 10 minutes; if PaO2 remains below 150 mmHg, a fixed right-to-left shunt is likely.",
+    "ECG: right ventricular hypertrophy suggests Tetralogy or pulmonary stenosis; left axis deviation with biventricular hypertrophy suggests AV canal defect.",
+    "Pulse oximetry screening: pre-ductal saturation below 95% at 24-48 hours of life warrants urgent echocardiography.",
+    "Complete blood count: haemoglobin above 200 g/L with high haematocrit in a cyanotic child indicates secondary polycythaemia from chronic hypoxia."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Confirms structural defect, shunt direction, ventricular function, and pulmonary artery pressure; gold standard for CHD diagnosis"
+    },
+    {
+     "a": "Chest radiograph",
+     "b": "Assesses heart size, shape, and pulmonary vascularity; boot-shaped heart with oligemic fields suggests Tetralogy of Fallot"
+    },
+    {
+     "a": "Hyperoxia test",
+     "b": "Distinguishes cyanotic CHD from pulmonary disease; PaO2 below 150 mmHg on 100% oxygen indicates fixed right-to-left shunt"
+    },
+    {
+     "a": "ECG",
+     "b": "Identifies chamber hypertrophy, axis deviation, and arrhythmias; axis deviation helps localise the specific defect"
+    },
+    {
+     "a": "Pulse oximetry",
+     "b": "Screens for critical CHD; pre-ductal saturation below 95% at 24-48 hours requires urgent echocardiographic evaluation"
+    },
+    {
+     "a": "Full blood count",
+     "b": "Detects secondary polycythaemia in chronic cyanosis; haematocrit above 65% increases thrombosis risk and warrants phlebotomy"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Cyanosis and respiratory distress in a neonate or infant may reflect cardiac or non-cardiac disease. A hyperoxia test and pre-ductal versus post-ductal saturation comparison help distinguish cyanotic CHD from pulmonary causes.",
+   "b": [
+    "Cyanotic CHD: the 5 T's — TGA, TOF, tricuspid atresia, TAPVR (obstructed), and truncus arteriosus — each causing right-to-left shunting and central cyanosis.",
+    "Persistent pulmonary hypertension of the newborn: differential cyanosis with differential pre- and post-ductal saturations; no structural defect on echocardiography.",
+    "Severe pneumonia or sepsis: respiratory distress with cyanosis but normal cardiac examination; chest radiograph and sepsis screen differentiate from CHD.",
+    "Bronchiolitis or meconium aspiration: tachypnoea and hypoxia without a murmur; history of prematurity or perinatal distress supports these diagnoses.",
+    "Diaphragmatic hernia: scaphoid abdomen, bowel sounds in the chest, and mediastinal shift on chest radiograph distinguish this from primary cardiac disease.",
+    "Metabolic causes of shock with poor perfusion: septic or hypovolaemic shock mimics critical coarctation or shock from duct-dependent lesions."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by hemodynamic impact and need for intervention, often using the Ross or NYHA functional classification for older children.",
+   "p": "Severity depends on shunt direction, degree of obstruction, and whether the lesion is duct-dependent. Staging guides urgency of referral and surgical planning.",
    "b": [
-    "Mild: small VSD/ASD, no symptoms, normal growth.",
-    "Moderate: moderate shunt, may need medical therapy.",
-    "Severe: cyanotic lesions or large shunts causing heart failure, require surgery."
+    "Duct-dependent lesions (critical coarctation, critical pulmonary stenosis, TGA): shock and death occur as the ductus closes in the first days of life.",
+    "Left-to-right shunts (VSD, ASD, PDA) are initially acyanotic; Eisenmenger syndrome develops when pulmonary hypertension reverses the shunt to right-to-left.",
+    "Eisenmenger physiology: differential cyanosis (toes blue, fingers pink in PDA-related disease), clubbing, polycythaemia, and haemoptysis indicate inoperability.",
+    "Single-ventricle physiology is staged palliation: Norwood (neonatal), Glenn (around 3-6 months), Fontan (around 2-4 years) for functionally single ventricle.",
+    "NYHA functional classification adapted for paediatrics guides heart failure severity and medical management intensity in chronic CHD.",
+    "Pre-ductal and post-ductal oxygen saturation difference of 10% or more suggests a ductal source or coarctation of the aorta."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most CHDs are sporadic, but risk factors include genetic syndromes, maternal infections, and environmental exposures.",
+   "h": "Management, step by step",
+   "p": "Management follows a stepwise approach: stabilise, diagnose, treat the physiology, then correct the anatomy. In low-resource settings, early recognition and referral are critical.",
    "b": [
-    "Genetic: Down syndrome, 22q11 deletion (DiGeorge).",
-    "Maternal infections: Rubella, CMV, HIV (increased risk of PDA).",
-    "Maternal diabetes, teratogens (e.g., alcohol, certain meds).",
-    "In low‑resource settings: untreated maternal malaria or schistosomiasis may increase risk."
+    "Step 1 — Stabilise airway, breathing, and circulation; start prostaglandin E1 infusion immediately if a duct-dependent lesion is suspected clinically.",
+    "Step 2 — Confirm diagnosis with echocardiography; where unavailable, pulse oximetry screening (pre- and post-ductal) and chest radiograph guide referral.",
+    "Step 3 — Manage heart failure: fluid restriction, diuretics, and afterload reduction; avoid excess oxygen in tet spells to reduce pulmonary vascular resistance.",
+    "Step 4 — Treat tet spells: knee-chest position, oxygen, morphine, fluid bolus, and beta-blocker (propranolol or esmolol) to break the spasm.",
+    "Step 5 — Surgical or catheter-based correction: VSD closure, PDA ligation or device, arterial switch for TGA, or coarctation repair depending on lesion.",
+    "Step 6 — Long-term follow-up: monitor for residual lesions, endocarditis prophylaxis in high-risk lesions, growth, and neurodevelopmental outcomes."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation varies with lesion type and shunt direction.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drug classes in CHD include prostaglandins, diuretics, afterload reducers, and agents for tet spells. Understanding their mechanisms is essential for safe use in neonates and children.",
    "b": [
-    "Cyanotic lesions (e.g., Tetralogy of Fallot) → early cyanosis, clubbing.",
-    "Acyanotic left‑to‑right shunts (VSD, ASD, PDA) → murmur, tachypnea, failure to thrive, pulmonary over‑circulation.",
-    "Heart failure signs: hepatomegaly, edema, poor feeding."
+    "Prostaglandin E1 (alprostadil): maintains ductal patency via EP receptor-mediated smooth muscle relaxation; given by continuous infusion; adverse effects include apnoea, fever, and hypotension.",
+    "Diuretics (furosemide, spironolactone): reduce pulmonary congestion in heart failure; furosemide inhibits NKCC2 in the loop of Henle; monitor electrolytes and renal function.",
+    "Digoxin: inhibits Na-K-ATPase increasing contractility; renally excreted with a narrow therapeutic index; monitor for toxicity (arrhythmias, vomiting) especially in neonates.",
+    "Beta-blockers (propranolol, esmolol): relieve tet spells by reducing infundibular spasm and heart rate; esmolol is ultra-short-acting; contraindicated in severe bradycardia or heart block.",
+    "Morphine: reduces respiratory drive and agitation during tet spells; monitor for respiratory depression; naloxone available for reversal if needed.",
+    "Indomethacin or ibuprofen: close a patent ductus arteriosus by inhibiting prostaglandin synthesis; contraindicated in renal impairment, active bleeding, or sepsis; monitor urine output and platelet count."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Imaging and functional tests clarify anatomy, pressure gradients, and oxygenation.",
+   "h": "Complications and red flags",
+   "p": "Congenital heart disease can deteriorate rapidly when shunts reverse, pulmonary vascular resistance rises, or heart failure develops. Recognising red flags early is critical in low-resource settings where surgical backup may be limited.",
+   "b": [
+    "Eisenmenger syndrome: long-standing left-to-right shunt reverses to right-to-left due to irreversible pulmonary vascular remodelling, causing cyanosis.",
+    "Paradoxical embolism through right-to-left shunts can cause stroke or cerebral abscess, especially in cyanotic patients with polycythaemia.",
+    "Cyanotic tet spells: acute hyperpnoea and deepening cyanosis in tetralogy of Fallot due to infundibular spasm reducing pulmonary blood flow.",
+    "Infective endocarditis risk is elevated in all uncorrected CHD; persistent fever with a new or changing murmur demands urgent blood cultures.",
+    "Heart failure from large left-to-right shunts presents with tachypnoea, hepatomegaly, poor feeding and failure to thrive in infancy.",
+    "Squatting polycythaemia and digital clubbing develop in chronic cyanotic lesions; hyperviscosity increases thrombosis risk and may cause epistaxis or visual disturbance."
+   ],
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "What is cardiac size and pulmonary vascularity? Cardiomegaly or increased pulmonary markings suggest left‑to‑right shunt."
+     "a": "Pre- and post-ductal saturations",
+     "b": "Differentiate ductal-dependent from intracardiac cyanosis; difference of 10% or more suggests right-to-left shunt through the ductus."
     },
     {
-     "a": "ECG",
-     "b": "Is there chamber enlargement or arrhythmia? Right‑axis deviation may point to right‑sided overload."
-    },
-    {
-     "a": "Cardiac MRI/CT",
-     "b": "What is complex anatomy when echo is limited? Provides 3‑D detail for surgical planning; use if echo unavailable."
+     "a": "Hyperoxia test",
+     "b": "PaO2 remaining below 100 mmHg on 100% oxygen suggests cyanotic CHD rather than pulmonary parenchymal disease."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from chronic volume overload, cyanosis, or obstruction.",
+   "h": "Special groups",
+   "p": "Each special group with congenital heart disease faces unique physiological stresses that alter management. Pregnancy, renal disease and HIV amplify haemodynamic burden or complicate surgical candidacy.",
    "b": [
-    "Pulmonary hypertension leading to Eisenmenger reversal.",
-    "Endocarditis, especially in PDA or VSD.",
-    "Growth failure, neurodevelopmental delay.",
-    "Sudden cardiac death in severe cyanotic lesions."
+    "Pregnancy: Eisenmenger patients have very high maternal mortality; oestrogen-like effects increase thrombosis risk; termination is discussed in severe pulmonary hypertension.",
+    "Newborns: duct-dependent lesions need prostaglandin E1 to maintain ductal patency until intervention; stop infusion causes rapid deterioration if duct closes.",
+    "Children: rapid growth increases oxygen demand; large VSDs cause heart failure at 4-8 weeks as pulmonary resistance falls postnatally.",
+    "Older adults: undiagnosed small ASDs may present with atrial fibrillation or right heart failure decades later; exercise tolerance declines gradually.",
+    "Kidney disease: fluid overload worsens heart failure; contrast angiography risks nephrotoxicity; diuretic dosing must balance renal perfusion.",
+    "HIV: pulmonary hypertension is amplified by HIV itself; antiretroviral interactions with warfarin require monitoring; surgical risk is increased with low CD4 count."
+   ],
+   "t": [
+    {
+     "a": "WHO maternal cardiovascular risk classification",
+     "b": "Grades pregnancy risk from low (small unrepaired defects) to very high (Eisenmenger physiology); guides counselling and timing of delivery."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment follows a stepwise approach: stabilize, treat heart failure, then correct the defect.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets reduce incidence and mitigate complications. Structured follow-up bridges the gap between limited surgical resources and lifelong disease management in East African settings.",
    "b": [
-    "Prostaglandin E1 to keep ductus open in duct‑dependent lesions.",
-    "Diuretics and ACE inhibitors for volume overload; avoid NSAIDs that close PDA unintentionally.",
-    "Indomethacin or ibuprofen to close PDA when appropriate.",
-    "Surgical repair or catheter‑based closure for VSD, ASD, PDA; timing based on size and symptoms.",
-    "Antibiotic prophylaxis for high‑risk lesions to prevent endocarditis."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Lifelong cardiology follow‑up is needed, even after repair.",
-   "b": [
-    "Regular echo to monitor residual lesions or ventricular function.",
-    "Vaccinations (influenza, pneumococcal) to reduce respiratory infections.",
-    "Genetic counseling for families with recurrent CHD."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic CHD signs.",
-   "b": [
-    "Bronchopulmonary dysplasia – causes tachypnea but no murmur.",
-    "Septicemia – can produce cyanosis and shock without structural heart disease.",
-    "Pulmonary hypertension from chronic lung disease – similar echo findings but no septal defect."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
-   "b": [
-    "Normal oxygen saturation in a newborn with a large PDA may be misleading if the shunt is left‑to‑right; watch for heart failure signs.",
-    "A small VSD may produce a loud murmur but be hemodynamically insignificant; avoid unnecessary surgery."
+    "Primary prevention: folic acid supplementation before and during pregnancy reduces risk of conotruncal defects such as tetralogy of Fallot.",
+    "Rubella immunisation prevents congenital rubella heart disease including patent ductus arteriosus and peripheral pulmonary stenosis.",
+    "Secondary prevention: antibiotic prophylaxis before dental procedures in uncorrected CHD, prosthetic valves and previous endocarditis per local guidelines.",
+    "Tertiary prevention: pulse oximetry screening at 24-48 hours detects critical CHD in asymptomatic newborns before discharge from maternity units.",
+    "Follow-up: echocardiography intervals depend on lesion severity; unrepaired VSD with pulmonary hypertension needs review every 6-12 months.",
+    "Prognosis: many simple lesions like small VSDs close spontaneously; complex lesions survival depends on access to timely surgical repair."
+   ],
+   "t": [
+    {
+     "a": "Pulse oximetry screening protocol",
+     "b": "Pre-ductal and post-ductal SpO2 measured at 24-48 hours; reading below 90% or difference of 3% or more between limbs refers for echocardiography."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent cyanosis or blue lips",
-  "Severe rapid breathing with poor feeding",
-  "Sudden drop in oxygen saturation below 85%",
-  "Signs of heart failure: swelling, liver enlargement, lethargy"
+  "Central cyanosis",
+  "Severe breathing difficulty",
+  "Poor feeding with sweating",
+  "Cold or mottled limbs",
+  "Weak or absent pulses",
+  "Loss of consciousness",
+  "Rapid worsening of symptoms"
  ],
  "faq": [
   {
-   "q": "Why does a PDA cause a continuous murmur?",
-   "a": "Blood flows from the high‑pressure aorta to the low‑pressure pulmonary artery throughout systole and diastole, creating a machine‑like sound."
+   "q": "What is congenital heart disease?",
+   "a": "Structural abnormalities of the heart or great vessels present at birth."
   },
   {
-   "q": "Can a small VSD close on its own?",
-   "a": "Yes, many small VSDs close spontaneously within the first years of life without intervention."
+   "q": "What are common cyanotic lesions?",
+   "a": "Tetralogy of Fallot, transposition of the great arteries, tricuspid atresia, total anomalous pulmonary venous return, truncus arteriosus."
   },
   {
-   "q": "When is prostaglandin E1 indicated?",
-   "a": "When systemic or pulmonary blood flow depends on a patent ductus, such as in severe Tetralogy of Fallot or transposition of the great arteries."
+   "q": "What are common acyanotic lesions?",
+   "a": "Ventricular septal defect, atrial septal defect, patent ductus arteriosus."
+  },
+  {
+   "q": "How is congenital heart disease diagnosed?",
+   "a": "Clinical assessment, pulse oximetry, chest X-ray, ECG and echocardiography."
+  },
+  {
+   "q": "When should urgent care be sought?",
+   "a": "For cyanosis, breathing difficulty, poor feeding, weak pulses or signs of shock."
   }
  ],
  "exam": [
-  "Describe the clinical differences between left‑to‑right and right‑to‑left shunts and give an example of each.",
-  "Explain the role of prostaglandin E1 in the management of duct‑dependent lesions.",
-  "Outline the indications for surgical versus catheter‑based closure of an atrial septal defect."
+  "What is the most common congenital heart defect? — Ventricular septal defect, accounting for about 30% of cases, with a holosystolic murmur at the lower left sternal border.",
+  "What distinguishes atrial septal defect on examination? — Fixed split second heart sound and a soft ejection systolic murmur at the upper left sternal border.",
+  "What murmur suggests patent ductus arteriosus? — Continuous machine-like murmur at the upper left sternal border, often with bounding pulses.",
+  "What are the five cyanotic congenital heart lesions known as the 5 Ts? — Tetralogy of Fallot, transposition of the great arteries, tricuspid atresia, total anomalous pulmonary venous return, truncus arteriosus.",
+  "Why is prostaglandin E1 used in duct-dependent lesions? — It keeps the ductus arteriosus open until definitive treatment can be arranged.",
+  "Why is indomethacin used for patent ductus arteriosus? — It promotes closure of the ductus arteriosus in selected preterm infants.",
+  "What does pre- and post-ductal saturation difference suggest? — Right-to-left shunting or duct-dependent circulation requiring urgent assessment.",
+  "What does absence of a murmur mean? — It does not exclude congenital heart disease, especially duct-dependent or cyanotic lesions.",
+  "What are signs of heart failure in an infant with congenital heart disease? — Tachypnoea, sweating during feeds, poor weight gain, hepatomegaly and murmur.",
+  "What is the key investigation to confirm congenital heart disease? — Echocardiography to define anatomy, shunt direction and pulmonary pressures.",
+  "When should a cyanotic newborn be treated as having serious congenital heart disease? — Until proven otherwise, with urgent paediatric cardiology involvement and prostaglandin E1 if duct-dependent."
+ ],
+ "mcqs": [
+  {
+   "q": "A newborn has central cyanosis that improves after prostaglandin E1 infusion. Which duct-dependent lesion is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta"
+   ],
+   "a": 3,
+   "e": "Prostaglandin E1 keeps the ductus open, supporting pulmonary or systemic blood flow in duct-dependent lesions. Tetralogy of Fallot can be duct-dependent for pulmonary blood flow. VSD and ASD are usually acyanotic; PDA and coarctation are not the classic cyanotic duct-dependent lesion here."
+  },
+  {
+   "q": "A child has a harsh holosystolic murmur at the lower left sternal border with a thrill. Which lesion is most likely?",
+   "o": [
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Ventricular septal defect",
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta"
+   ],
+   "a": 2,
+   "e": "VSD is the most common congenital heart defect and causes a holosystolic murmur at the lower left sternal border. ASD gives a fixed split S2 and soft ejection murmur, PDA gives a continuous murmur, and TOF is cyanotic with a different murmur."
+  },
+  {
+   "q": "An infant has a continuous machine-like murmur at the upper left sternal border. Which lesion is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot",
+    "Aortic stenosis"
+   ],
+   "a": 2,
+   "e": "PDA classically produces a continuous machine-like murmur due to flow from aorta to pulmonary artery throughout systole and diastole. VSD is holosystolic, ASD is soft systolic, TOF is cyanotic, and aortic stenosis is an ejection systolic murmur."
+  },
+  {
+   "q": "A child has a fixed split second heart sound and a soft ejection systolic murmur at the upper left sternal border. Which lesion is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta"
+   ],
+   "a": 1,
+   "e": "ASD causes increased right ventricular flow, producing a fixed split S2 and soft ejection systolic murmur. VSD is holosystolic, PDA is continuous, TOF is cyanotic, and coarctation causes upper limb hypertension with weak femoral pulses."
+  },
+  {
+   "q": "A newborn has severe cyanosis and a boot-shaped heart on chest radiograph. Which lesion is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot",
+    "Transposition of the great arteries"
+   ],
+   "a": 3,
+   "e": "Tetralogy of Fallot causes cyanosis and classically a boot-shaped heart due to right ventricular hypertrophy and concave pulmonary artery segment. VSD, ASD and PDA are usually acyanotic; TGA gives an egg-on-side appearance."
+  },
+  {
+   "q": "A newborn has differential cyanosis with cyanosis of the lower body but pink upper body. Which lesion is most likely?",
+   "o": [
+    "Tetralogy of Fallot",
+    "Transposition of the great arteries",
+    "Patent ductus arteriosus with pulmonary hypertension",
+    "Ventricular septal defect",
+    "Atrial septal defect"
+   ],
+   "a": 2,
+   "e": "Right-to-left shunt through a PDA with pulmonary hypertension causes lower-body cyanosis because desaturated blood enters the descending aorta. TOF causes generalized cyanosis, TGA causes severe central cyanosis, and VSD/ASD are usually acyanotic."
+  },
+  {
+   "q": "A 2-day-old term newborn has central cyanosis that does not improve with oxygen. Which lesion is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta"
+   ],
+   "a": 3,
+   "e": "Right-to-left shunt lesions cause early cyanosis; Tetralogy of Fallot is a cyanotic congenital heart disease. VSD, ASD and PDA are usually acyanotic left-to-right shunts; coarctation typically presents with weak femoral pulses rather than cyanosis."
+  },
+  {
+   "q": "A newborn has a continuous machine-like murmur at the upper left sternal edge with bounding pulses. Which lesion fits best?",
+   "o": [
+    "VSD",
+    "ASD",
+    "PDA",
+    "Tetralogy of Fallot",
+    "Coarctation"
+   ],
+   "a": 2,
+   "e": "A continuous machine-like murmur is classic for patent ductus arteriosus. VSD is holosystolic, ASD has fixed split S2, Tetralogy causes cyanosis, and coarctation causes differential pulses."
+  },
+  {
+   "q": "A term newborn with duct-dependent systemic circulation becomes critically ill as the ductus closes. Which management is appropriate while awaiting definitive care?",
+   "o": [
+    "Stop all fluids",
+    "Start an infusion to keep the ductus open",
+    "Give high-flow oxygen only",
+    "Observe without treatment",
+    "Start digoxin"
+   ],
+   "a": 1,
+   "e": "Prostaglandin E1 maintains ductal patency in duct-dependent lesions until specialist care. Oxygen alone does not reopen a closing duct, and observation risks shock."
+  },
+  {
+   "q": "A premature infant with a large PDA and respiratory distress is being considered for medical closure. Which drug is used?",
+   "o": [
+    "Indomethacin",
+    "Prostaglandin E1",
+    "Digoxin",
+    "Furosemide",
+    "Atenolol"
+   ],
+   "a": 0,
+   "e": "Indomethacin promotes ductal closure in premature infants. Prostaglandin E1 keeps the duct open; digoxin and furosemide treat symptoms but do not close the duct."
+  },
+  {
+   "q": "A child with unrepaired ventricular septal defect develops severe cyanosis and clubbing. What complication has occurred?",
+   "o": [
+    "Eisenmenger syndrome",
+    "Myocarditis",
+    "Rheumatic fever",
+    "Endocarditis",
+    "Hyperoxia"
+   ],
+   "a": 0,
+   "e": "Long-standing left-to-right shunt can cause pulmonary vascular disease and shunt reversal, producing cyanosis. This is Eisenmenger syndrome, not myocarditis, rheumatic fever or isolated endocarditis."
+  },
+  {
+   "q": "A pregnant woman with known congenital heart disease asks about risk. Which statement is correct?",
+   "o": [
+    "Pregnancy is always safe",
+    "Maternal cardiac disease increases fetal and maternal risk",
+    "Only cyanotic lesions matter",
+    "Fetal echocardiography is never needed",
+    "Delivery must always be by caesarean"
+   ],
+   "a": 1,
+   "e": "Congenital heart disease in the mother increases risk to both mother and fetus and requires specialist assessment. Mode of delivery is individualised, and fetal echocardiography may be indicated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A newborn has central cyanosis that does not improve with oxygen. Name three cyanotic congenital heart lesions and state the initial treatment to maintain ductal patency.",
+   "marks": 5,
+   "answer": "Tetralogy of Fallot, transposition of the great arteries, tricuspid atresia. Start prostaglandin E1 to keep the ductus arteriosus open and arrange urgent paediatric cardiology review."
+  },
+  {
+   "q": "Describe the murmur and typical examination findings of a ventricular septal defect.",
+   "marks": 5,
+   "answer": "Holosystolic murmur at the lower left sternal edge. May have a thrill, bounding pulses, hepatomegaly and signs of heart failure such as tachypnoea and poor feeding."
+  },
+  {
+   "q": "List four clinical features that suggest congenital heart disease in an infant.",
+   "marks": 5,
+   "answer": "Central cyanosis, tachypnoea or sweating during feeds, poor weight gain, hepatomegaly, weak or unequal pulses, delayed femoral pulses or a cardiac murmur."
+  },
+  {
+   "q": "A term newborn develops severe cyanosis as the ductus arteriosus closes. Name the emergency treatment and one lesion that causes this presentation.",
+   "marks": 5,
+   "answer": "Give prostaglandin E1 to reopen the ductus and seek urgent specialist care. Example: transposition of the great arteries."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss congenital heart disease in the newborn, including causes, mechanisms, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Congenital heart disease means structural heart or great-vessel abnormalities present at birth. Causes include chromosomal abnormalities such as Down syndrome, maternal diabetes, maternal rubella infection and some medications in pregnancy. Many cases have no identified cause. **Mechanism (4 marks)** Lesions are divided into left-to-right shunts, right-to-left shunts and obstructive lesions. Left-to-right shunts such as ventricular septal defect, atrial septal defect and patent ductus arteriosus increase pulmonary blood flow and are usually acyanotic at first. Right-to-left shunts such as tetralogy of Fallot, transposition of the great arteries and tricuspid atresia reduce pulmonary blood flow and cause early cyanosis. Obstructive lesions such as coarctation of the aorta or critical aortic stenosis reduce systemic output as the ductus closes. **Features (4 marks)** Central cyanosis, tachypnoea, sweating or fatigue during feeds, poor growth, hepatomegaly, weak or unequal pulses, delayed femoral pulses and a murmur. Severe lesions may present with shock or collapse as ductal-dependent circulation fails. **Investigations (4 marks)** Pulse oximetry with pre- and post-ductal saturations, chest X-ray, electrocardiography and echocardiography to define anatomy, shunt direction and pulmonary pressures. Blood gas and sepsis screening may be needed in a sick newborn. **Management (4 marks)** Prostaglandin E1 for ductal-dependent lesions, oxygen and respiratory support, treatment of heart failure, nutritional support and urgent referral for cardiac surgery or catheter intervention when available. **Complications (4 marks)** Heart failure, pulmonary hypertension, infective endocarditis, poor growth, arrhythmias, sudden deterioration and death if a ductal-dependent lesion is not treated promptly."
+  }
  ],
  "related": [
   "Tetralogy of Fallot",
-  "Atrial septal defect",
+  "Transposition of the great arteries",
   "Ventricular septal defect",
+  "Atrial septal defect",
   "Patent ductus arteriosus",
   "Pulmonary hypertension",
-  "Endocarditis prophylaxis",
-  "Neonatal screening"
+  "Rheumatic heart disease",
+  "Neonatal cyanosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

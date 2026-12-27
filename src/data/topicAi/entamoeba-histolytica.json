@@ -1,127 +1,447 @@
 {
  "medical": true,
+ "clinicalScope": "Entamoeba histolytica infection (amoebiasis) in humans worldwide, with highest burden in tropical and low-resource settings including East Africa.",
+ "title": "Entamoeba Histolytica",
  "subject": "Microbiology & immunology",
- "summary": "Entamoeba histolytica is a protozoan causing amoebic dysentery and liver abscess. Infection follows fecal‑oral spread, often in low‑resource settings. Prompt diagnosis and treatment prevent severe morbidity and death.",
+ "summary": "A microscopic parasite lives in the gut and can eat through the bowel wall, causing bloody diarrhoea or liver abscess. Entamoeba histolytica is an invasive enteric protozoan transmitted by faecal-oral ingestion of mature cysts; the trophozoite form invades colonic mucosa and may disseminate extraintestinally, most commonly to the liver.",
  "aka": [
-  "E. histolytica",
-  "Amoeba histolytica"
+  "Amoeba histolytica",
+  "Amoebiasis",
+  "Amoebic dysentery"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Flagellated protozoan; trophozoite invades colon, cyst is the infectious form"
+  },
+  {
+   "a": "Spread",
+   "b": "Faecal-oral via mature cysts in contaminated water, food, or fingers"
+  },
+  {
+   "a": "Key test",
+   "b": "Stool microscopy for ingested red blood cells inside trophozoites; PCR confirms species"
+  },
+  {
+   "a": "First-line",
+   "b": "Tissue amebicide (metronidazole) followed by luminal amebicide to clear cysts"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "A single‑celled anaerobic parasite that colonises the colon and can invade the mucosa, reaching the liver via the portal system.",
+   "h": "Classification and overview",
+   "p": "Entamoeba histolytica is a protozoan parasite classified within the Amoebozoa; it is the only common human intestinal amoeba that is genuinely pathogenic and invasive.",
    "b": [
-    "Found worldwide, highest burden in tropical, low‑sanitation regions",
-    "Transmission: ingestion of cysts in contaminated water or food"
-   ]
-  },
-  {
-   "h": "Features of the organism",
-   "p": "Trophozoites are motile, contain a single nucleus with a central karyosome, and ingest erythrocytes; cysts are spherical, 4–12 µm, with up to four nuclei.",
-   "b": [
-    "Trophozoite: invasive, causes tissue damage",
-    "Cyst: environmentally resistant, infectious form"
-   ]
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "Ingested cysts excyst in the duodenum, releasing trophozoites that multiply in the colon. Some trophozoites encyst and are shed in stool; others invade the mucosa and may reach the liver.",
-   "b": [
-    "Fecal‑oral route; poor hygiene, contaminated water/food",
-    "Asymptomatic carriers spread cysts"
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "Two clinical spectrums: intestinal amoebiasis (dysentery) and extra‑intestinal disease, most commonly a hepatic abscess.",
-   "b": [
-    "Intestinal: bloody diarrhea, abdominal cramps, mucus, possible colitis",
-    "Liver abscess: right‑upper‑quadrant pain, fever, tender hepatomegaly, often solitary"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Combine clinical suspicion with laboratory and imaging studies; consider local prevalence and risk factors.",
-   "b": [
-    "Stool microscopy: trophozoites with ingested RBCs (specific but low sensitivity)",
-    "Stool antigen ELISA or PCR: high sensitivity/specificity, preferred if available",
-    "Serology: detects antibodies, useful for liver abscess, may stay positive long after infection",
-    "Abdominal ultrasound/CT: identifies hypoechoic liver lesion, guides drainage"
+    "Kingdom Protozoa, subphylum Sarcomastigophora; moves by lobopodia, not flagella despite old name.",
+    "Three clinical forms exist: asymptomatic cyst passer, amoebic dysentery (colitis), and extraintestinal amoebiasis (liver abscess most common).",
+    "Distinguished from the non-pathogenic Entamoeba dispar by isoenzyme analysis or PCR; microscopy alone cannot reliably separate them.",
+    "Distinguished from Entamoeba coli, a non-pathogenic commensal with larger cysts and more nuclear fragments.",
+    "In East African hospitals, amoebic liver abscess must be considered in any patient with fever, right upper quadrant pain, and no jaundice.",
+    "Co-infection with bacteria or malnutrition worsens outcomes; the organism is not a defining opportunistic pathogen in HIV."
    ],
    "t": [
     {
-     "a": "Stool microscopy",
-     "b": "Is there direct evidence of E. histolytica in stool? Positive shows active intestinal infection; negative does not rule out disease"
+     "a": "E. histolytica vs E. dispar",
+     "b": "PCR or isoenzymes confirm true pathogen; microscopy alone is unreliable for species separation"
     },
     {
-     "a": "Stool antigen ELISA/PCR",
-     "b": "Does the patient have E. histolytica DNA or antigen? Positive confirms infection; if unavailable, treat empirically in high‑risk settings"
-    },
-    {
-     "a": "Serology",
-     "b": "Are antibodies present? Positive supports extra‑intestinal disease; negative early in infection does not exclude it"
-    },
-    {
-     "a": "Abdominal imaging",
-     "b": "Is there a liver lesion consistent with an abscess? Presence directs need for drainage and systemic therapy"
+     "a": "E. histolytica vs E. coli",
+     "b": "E. coli cysts have 8 nuclei and eccentric karyosome; E. histolytica cysts have up to 4 nuclei with central karyosome"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Eradicate the parasite and manage complications; public‑health measures reduce transmission.",
+   "h": "Morphology and structure",
+   "p": "The organism has two forms: the active trophozoite (vegetative, fragile) and the dormant cyst (resistant, infectious).",
    "b": [
-    "Tissue‑active drug (metronidazole or tinidazole) to kill trophozoites in colon and liver",
-    "Luminal agent (paromomycin or iodoquinol) to eliminate cysts and prevent relapse",
-    "Supportive care: rehydration, analgesia, monitor for perforation or sepsis",
-    "Drainage of large liver abscesses when >5 cm or not responding"
+    "Trophozoite measures 10-40 micrometres; motile by broad lobopodia; contains a single nucleus with fine peripheral chromatin and central karyosome.",
+    "Trophozoites ingesting red blood cells (erythrophagocytosis) are diagnostic of invasive disease, not merely carriage.",
+    "Cysts measure 10-20 micrometres; round, with a resistant wall; mature cysts contain up to 4 nuclei and are infective.",
+    "Precystic form (immature cyst with 1-2 nuclei) is non-infective; only the mature quadrinucleate cyst transmits disease after ingestion.",
+    "Trophozoites are rapidly killed outside the body by oxygen and desiccation; cysts survive weeks in moist soil and water.",
+    "Glycogen vacuole and chromatoid bodies (bar-shaped with rounded ends) are seen in trophozoites and immature cysts on wet mount."
+   ],
+   "t": [
+    {
+     "a": "Wet stool prep (saline)",
+     "b": "Detects motile trophozoites and cysts; erythrophagocytosis confirms pathogenicity"
+    },
+    {
+     "a": "Formol-ether concentration",
+     "b": "Concentrates cysts for better detection in formed stools"
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points that frequently appear in exams.",
+   "h": "Virulence factors",
+   "p": "Several molecules and cellular mechanisms allow E. histolytica to adhere to, kill, and invade colonic epithelium and evade immune responses.",
    "b": [
-    "Bloody diarrhea with mucus + ingested RBCs on microscopy → E. histolytica",
-    "Right‑upper‑quadrant pain + solitary liver lesion + positive serology → amoebic liver abscess",
-    "Treat with metronidazole followed by a luminal agent; avoid alcohol during metronidazole therapy"
+    "Gal/N-acetylgalactosamine-specific lectin (Gal/GALNA lectin) mediates adherence to colonic epithelium and is the primary virulence determinant.",
+    "Amebapores (pore-forming proteins) create membrane lesions causing cytolysis of epithelial cells and immune cells at concentrations as low as nanomolar.",
+    "Cysteine proteinases degrade extracellular matrix, fibronectin, and IgA, facilitating tissue penetration and immune evasion.",
+    "Contact-dependent killing: trophozoites bind target cells and release granules containing perforin-like proteins inducing apoptosis.",
+    "Resistance to phagocytosis and ability to ingest and kill neutrophils while remaining viable aids survival within inflammatory sites.",
+    "Biofilm formation in the colon and induction of a Th2-skewed response may promote persistent infection and asymptomatic carriage."
+   ],
+   "t": [
+    {
+     "a": "Gal/GALNA lectin",
+     "b": "Mediates adherence; target for vaccine development; absent in non-pathogenic E. dispar"
+    },
+    {
+     "a": "Amebapore (E. histolytica lytic factor)",
+     "b": "Pore-forming cytolysin; kills macrophages and epithelial cells; key virulence factor tested in research"
+    }
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "Infection occurs by ingestion of mature cysts from faecally contaminated sources; person-to-person spread dominates in crowded, low-sanitation settings.",
+   "b": [
+    "Infective dose may be as low as 10-100 mature cysts; cysts resist chlorination levels used in municipal water supplies.",
+    "Transmission routes: contaminated drinking water, food washed in unsafe water, raw vegetables, flies as mechanical vectors, and oral-anal contact.",
+    "Cysts are environmentally resistant in cool moist soil for weeks but are destroyed by drying, heat, and strong disinfectants.",
+    "Highest prevalence in tropical regions with poor sanitation; East African studies report significant carriage in school-age children.",
+    "Asymptomatic cyst passers are the main reservoir; a single carrier can silently contaminate water sources for communities.",
+    "Extraintestinal disease risk is higher in males aged 20-50, suggesting a role for hormones or immune modulation."
+   ],
+   "t": [
+    {
+     "a": "Public health significance",
+     "b": "One asymptomatic carrier can contaminate water supply; mass screening impractical, so sanitation and safe water are key prevention"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "A person swallows cysts from contaminated food or water. Cysts release trophozoites in the colon, which invade the mucosa and can reach the liver through the portal vein.",
+   "b": [
+    "Mature cysts pass through stomach acid and excyst in the small intestine to release trophozoites.",
+    "Trophozoites attach to colonic mucus and secrete enzymes that digest tissue and kill host cells.",
+    "Flask-shaped ulcers form in the caecum and ascending colon, causing bloody diarrhoea.",
+    "Trophozoites enter mesenteric veins and travel to the liver through portal blood flow.",
+    "In the liver they form an abscess filled with liquefied necrotic tissue, often described as anchovy sauce pus.",
+    "Neutrophils and macrophages surround the lesion while antibodies develop in the blood."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Most infections cause no symptoms. Symptomatic disease presents as bloody diarrhoea or fever with right upper quadrant pain from a liver abscess.",
+   "b": [
+    "Asymptomatic cyst passage is common and may still spread infection to others.",
+    "Amoebic dysentery causes gradual bloody diarrhoea with mucus and abdominal cramps, usually without high fever.",
+    "A liver abscess causes fever, right upper quadrant pain, tender hepatomegaly and weight loss over days to weeks.",
+    "Rupture into the pleural space causes chest pain, cough and respiratory distress.",
+    "Rare spread to the brain causes headache, confusion and focal neurological signs.",
+    "Physical examination may show right upper quadrant tenderness and an enlarged, tender liver."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Stool microscopy looks for trophozoites containing ingested red blood cells. Serology detects antibodies and supports invasive disease.",
+   "b": [
+    "Fresh warm stool shows motile trophozoites; ingested red blood cells confirm E. histolytica rather than E. dispar.",
+    "Formed stool may contain only cysts, which cannot distinguish E. histolytica from non-pathogenic species by microscopy alone.",
+    "Antigen detection in stool is specific for E. histolytica and is useful when microscopy is unavailable.",
+    "Antibody serology is positive in most liver abscess cases but may remain negative in acute intestinal infection.",
+    "Stool white cells and red blood cells support invasive colitis but are not specific to amoebiasis.",
+    "Ultrasound shows a round hypoechoic liver lesion; computed tomography shows its size and relation to nearby structures."
+   ],
+   "t": [
+    {
+     "a": "Stool microscopy",
+     "b": "Identifies motile trophozoites with ingested red blood cells; cysts alone do not prove invasive disease."
+    },
+    {
+     "a": "Stool antigen test",
+     "b": "Detects E. histolytica specifically; positive result supports active infection."
+    },
+    {
+     "a": "Antibody serology",
+     "b": "Positive in most invasive disease and liver abscess; does not distinguish current from past infection."
+    },
+    {
+     "a": "Liver ultrasound",
+     "b": "Shows a round hypoechoic abscess; guides aspiration if needed."
+    }
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Tissue-active metronidazole kills invading trophozoites. A luminal agent such as paromomycin removes cysts from the colon to prevent relapse and spread.",
+   "b": [
+    "Metronidazole is first-line for dysentery and liver abscess because it reaches high tissue concentrations.",
+    "Tinidazole is an alternative nitroimidazole with similar activity and a comparable adverse-effect profile.",
+    "Paromomycin is poorly absorbed and acts in the bowel lumen to eradicate cysts after tissue therapy.",
+    "Asymptomatic cyst passers receive a luminal agent only to reduce transmission.",
+    "Nitroimidazoles may cause metallic taste, nausea and dark urine; avoid alcohol during treatment.",
+    "Pregnancy requires specialist advice because safety data vary by trimester and drug."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Entamoeba histolytica is a protozoan parasite that causes amoebic dysentery and liver abscess. It survives outside the host as a cyst and resists chlorine levels used in routine water treatment.",
+   "b": [
+    "Cysts survive weeks in moist soil and water, resisting standard chlorination used in low-resource supplies.",
+    "Boiling or filtration removes cysts; chlorine alone may not reliably kill them.",
+    "No reliable drug resistance is reported to metronidazole or tinidazole in routine practice.",
+    "Trophozoites are fragile and do not survive well outside the body.",
+    "Reinfection is common where sanitation remains poor despite treatment.",
+    "Cyst walls protect the parasite from gastric acid and environmental drying."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention stops cysts entering the mouth through safe water, food and hygiene. Public health measures reduce community transmission in endemic areas.",
+   "b": [
+    "Primary: boil drinking water or use certified filtration; cook food and peel fruit personally.",
+    "Primary: wash hands with soap after toilet and before handling food.",
+    "Secondary: test and treat symptomatic carriers and close contacts to stop spread.",
+    "Tertiary: complete treatment and follow-up to prevent relapse and liver abscess.",
+    "Vaccination: no licensed vaccine exists for Entamoeba histolytica.",
+    "Screening: stool antigen or PCR in outbreaks and in food handlers with diarrhoea.",
+    "Public health: improve latrine coverage, protect water sources and promote food hygiene."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Invasion of the colon causes flask-shaped ulcers and bloody diarrhoea. Parasites may reach the liver through the portal vein and form an abscess.",
+   "b": [
+    "Amoebic colitis causes bloody mucoid diarrhoea, abdominal pain and tenesmus.",
+    "Toxic megacolon may follow severe colonic inflammation and perforation.",
+    "Amoebic liver abscess presents with fever, right upper quadrant pain and tender hepatomegaly.",
+    "Abscess rupture into the peritoneum or pleural cavity causes peritonitis or empyema.",
+    "Rare spread to lung, brain or spleen causes distant suppurative lesions.",
+    "Fulminant colitis has high mortality if treatment is delayed."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about travel, water exposure and bloody diarrhoea; examine for fever, abdominal tenderness and liver enlargement. Confirm with stool antigen, microscopy or PCR and treat with tissue and luminal amoebicides.",
+   "b": [
+    "History: recent travel, unsafe water, bloody diarrhoea, fever and right upper quadrant pain.",
+    "Examination: check for fever, abdominal guarding, tenderness and an enlarged tender liver.",
+    "Stool microscopy: look for trophozoites with ingested red blood cells in fresh warm samples.",
+    "Stool antigen test detects E. histolytica specifically and distinguishes it from E. dispar.",
+    "PCR confirms species and is useful when microscopy is negative or unavailable.",
+    "Ultrasound shows a round hypoechoic liver abscess; CT defines size and complications.",
+    "Treatment: metronidazole or tinidazole for tissue invasion plus paromomycin to clear luminal cysts."
+   ],
+   "t": [
+    {
+     "a": "Stool microscopy",
+     "b": "Fresh warm stool shows motile trophozoites with ingested red blood cells; cysts are non-infective looking and need concentration."
+    },
+    {
+     "a": "Stool antigen",
+     "b": "Detects E. histolytica specifically; positive result supports invasive amoebiasis rather than E. dispar colonisation."
+    },
+    {
+     "a": "PCR",
+     "b": "Confirms species and guides treatment when microscopy or antigen testing is unavailable or negative."
+    },
+    {
+     "a": "Ultrasound",
+     "b": "Shows hypoechoic round liver lesion; supports amoebic liver abscess in a patient with fever and right upper quadrant pain."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe dehydration from profuse bloody diarrhea",
-  "High fever, jaundice, or signs of sepsis",
-  "Rapidly enlarging liver abscess causing respiratory compromise"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "How is amoebic dysentery different from bacterial dysentery?",
-   "a": "Amoebic dysentery shows trophozoites with ingested RBCs on stool microscopy, while bacterial causes lack parasites and often have fecal leukocytes."
+   "q": "How do I distinguish amoebic from bacillary dysentery at the bedside?",
+   "a": "Both cause bloody diarrhoea. Clues favouring amoebic dysentery: subacute onset over days to weeks, tenesmus less prominent, stool with fewer pus cells but many red blood cells, and absence of Shigella on culture. Definitive distinction requires stool antigen or PCR, or serology for liver abscess."
   },
   {
-   "q": "Why give a second drug after metronidazole?",
-   "a": "Metronidazole kills invasive trophozoites but not cysts; a luminal agent clears intestinal cysts to prevent recurrence."
+   "q": "Can a patient with amoebic liver abscess also have dysentery?",
+   "a": "Yes, but only about half of liver abscess patients have concurrent diarrhoea at presentation. The two can occur at different times; dysentery may have resolved months before abscess appears."
   },
   {
-   "q": "Can a liver abscess be caused by something else?",
-   "a": "Yes, pyogenic bacteria and Entamoeba histolytica; serology and imaging help differentiate."
+   "q": "Is Entamoeba histolytica an AIDS-defining illness?",
+   "a": "No. It is not on the WHO AIDS-defining conditions list. However, HIV co-infection can worsen outcomes, increase risk of fulminant colitis, and complicate treatment decisions."
   }
  ],
  "exam": [
-  "Describe the life cycle of Entamoeba histolytica and how it relates to transmission.",
-  "List the diagnostic steps for a patient with suspected amoebic liver abscess.",
-  "Explain why metronidazole must be followed by a luminal agent in treatment."
+  "A 28-year-old man from rural Uganda presents with three weeks of bloody mucoid diarrhoea, low-grade fever, and right upper quadrant pain. Ultrasound shows a 5 cm liver lesion. What is your next investigation and why? — Stool microscopy for cysts/trophozoites, amoebic serology (anti-amoebic antibodies), and consider aspiration if diagnosis uncertain. Serology is positive in over 90% of amoebic liver abscess cases. Stool microscopy alone is insufficient because cyst passage is ",
+  "You are asked why metronidazole alone is not adequate treatment for amoebic liver abscess. Explain. — Metronidazole (or tinidazole) kills trophozoites in tissue but does not reliably eliminate cysts in the bowel lumen. A luminal amoebicide such as diloxanide furoate or paromomycin must follow to prevent relapse and onward transmission.",
+  "A 12-year-old girl with confirmed amoebic dysentery improves on metronidazole but relapses two weeks later. What went wrong and what should have been added? — The luminal cyst form was not eradicated. A luminal amoebicide (diloxanide furoate or paromomycin) must be given after the tissue amoebicide to clear intraluminal organisms and prevent relapse.",
+  "How would you differentiate an amoebic liver abscess from a pyogenic liver abscess in a resource-limited setting? — Amoebic abscess: single right-lobe lesion, subacute fever, anchovy-sauce aspirate if tapped, positive serology, often no biliary pathology. Pyogenic abscess: multiple lesions, higher fever with rigors, biliary source common, polymicrobial culture growth. Ultrasound and serology are key discriminators.",
+  "A patient with severe amoebic dysentery develops abdominal distension and absent bowel sounds. What complication do you suspect and how do you manage it? — Fulminant amoebic colitis with toxic megacolon or perforation risk. Manage with intravenous metronidazole, bowel rest, surgical consultation, and imaging to exclude perforation. Mortality is high without timely intervention.",
+  "Why is stool microscopy unreliable for ruling out invasive amoebiasis? — Cyst passage is intermittent; trophozoites degenerate quickly in unformed stool. Sensitivity of single-sample microscopy is low. Antigen detection, PCR, or serology (for extraintestinal disease) are more reliable.",
+  "Explain the role of corticosteroids in amoebic colitis and when they might be considered. — Corticosteroids are generally avoided because they may worsen infection and precipitate perforation. They are considered only in severe amoebic colitis with stricture or after adequate amoebicide cover if obstruction persists, under specialist guidance.",
+  "A pregnant woman in the second trimester has confirmed amoebic dysentery. Which drugs are safe? — Metronidazole is generally considered acceptable in the second trimester per WHO. Luminal agents like diloxanide furoate have limited pregnancy data; paromomycin is poorly absorbed and therefore considered safer as it acts only in the gut lumen.",
+  "What epidemiological features make Entamoeba histolytica more prevalent in East Africa? — Poor sanitation, faecal-oral contamination of water, overcrowding, low socioeconomic status, and warm climate favouring cyst survival in the environment. These factors sustain transmission cycles.",
+  "Describe the pathogenesis from ingestion of cysts to liver abscess formation. — Cysts are ingested, excyst in the small intestine releasing trophozoites that colonise the colon, invade mucosa via contact-dependent cytotoxicity, spread via portal venous circulation to the liver, and cause abscess formation through proteolytic enzymes and oxidative damage.",
+  "A laboratory reports 'Entamoeba coli' cysts in a stool sample. A junior doctor wants to treat. What do you advise? — Entamoeba coli is a non-pathogenic commensal. Treatment is unnecessary. Distinguishing E. coli from E. histolytica cysts requires careful morphology (nuclear structure, glycogen vacuoles) or antigen/PCR testing. Misidentification leads to unnecessary drug exposure.",
+  "Why might a patient with amoebic liver abscess have normal liver function tests? — The abscess is a space-occupying lesion that does not necessarily destroy enough functional parenchyma to alter transaminases or bilirubin. Mild alkaline phosphatase elevation is more common. Normal LFTs do not exclude the diagnosis."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient in a low-resource hospital passes frequent stools containing blood and mucus with tenesmus. Stool microscopy shows trophozoites ingesting red blood cells. Which organism is most likely?",
+   "o": [
+    "Giardia intestinalis",
+    "Cryptosporidium parvum",
+    "Entamoeba histolytica",
+    "Entamoeba dispar",
+    "Shigella flexneri"
+   ],
+   "a": 2,
+   "e": "Entamoeba histolytica trophozoites that ingest red blood cells indicate invasive amoebiasis causing dysentery. Giardia and Cryptosporidium do not typically cause bloody stools with RBC-containing trophozoites. Entamoeba dispar is morphologically identical but non-invasive and does not ingest RBCs. Shigella causes dysentery but is a bacterium, not a trophozoite."
+  },
+  {
+   "q": "Which stage of Entamoeba histolytica is infective when ingested in contaminated water or food?",
+   "o": [
+    "Trophozoite",
+    "Cyst",
+    "Oocyst",
+    "Sporozoite",
+    "Tachyzoite"
+   ],
+   "a": 1,
+   "e": "The cyst is the environmentally resistant, infective form transmitted by the fecal-oral route. Trophozoites are the invasive form in tissue but are not the standard infective stage ingested from the environment. Oocysts, sporozoites and tachyzoites belong to other parasites."
+  },
+  {
+   "q": "A patient has fever, right upper quadrant pain and tender hepatomegaly. Ultrasound shows a round hypoechoic liver lesion. Which complication of Entamoeba histolytica infection is this?",
+   "o": [
+    "Amoebic colitis",
+    "Amoebic liver abscess",
+    "Amoebic pneumonia",
+    "Amoebic brain abscess",
+    "Amoebic pericarditis"
+   ],
+   "a": 1,
+   "e": "Fever with right upper quadrant pain, tender hepatomegaly and a hypoechoic liver lesion are typical of amoebic liver abscess, a known extraintestinal complication. Amoebic colitis causes dysentery rather than a focal liver lesion. Lung, brain and pericardial involvement are rare and not suggested by this vignette."
+  },
+  {
+   "q": "Which stool finding best supports invasive intestinal amoebiasis?",
+   "o": [
+    "Trophozoites without ingested red blood cells",
+    "Trophozoites containing ingested red blood cells",
+    "Only cysts in formed stool",
+    "Only trophozoites in formed stool",
+    "No parasites seen"
+   ],
+   "a": 1,
+   "e": "Trophozoites containing ingested red blood cells indicate tissue invasion by Entamoeba histolytica. Trophozoites without ingested RBCs may be Entamoeba dispar, which is non-invasive. Cysts alone or trophozoites in formed stool do not establish invasive disease."
+  },
+  {
+   "q": "Which clinical feature is typical of amoebic dysentery?",
+   "o": [
+    "Watery diarrhea without blood",
+    "Bloody mucoid stools with tenesmus",
+    "Projectile vomiting",
+    "Painless jaundice",
+    "Rash with joint pain"
+   ],
+   "a": 1,
+   "e": "Amoebic dysentery classically presents with bloody mucoid stools and tenesmus due to colonic invasion. Watery diarrhea without blood is more typical of non-invasive protozoa. Projectile vomiting, painless jaundice and rash with joint pain are not characteristic."
+  },
+  {
+   "q": "A patient with suspected amoebic liver abscess has no organisms seen on repeated stool microscopy. What does this finding mean?",
+   "o": [
+    "Confirms amoebic liver abscess",
+    "Excludes amoebic liver abscess",
+    "Does not exclude amoebic liver abscess",
+    "Proves bacterial abscess",
+    "Proves malignancy"
+   ],
+   "a": 2,
+   "e": "Stool microscopy may be negative in amoebic liver abscess because the intestine is not always actively shedding organisms. A negative stool test therefore does not exclude liver abscess. It does not confirm amoebic, bacterial or malignant disease."
+  },
+  {
+   "q": "A 40-year-old man with a confirmed amoebic liver abscess is started on metronidazole. On day 3 of treatment he develops peripheral neuropathy and dizziness. Which is the most appropriate next step?",
+   "o": [
+    "Continue metronidazole and add pyridoxine",
+    "Stop metronidazole and switch to tinidazole at the same total duration",
+    "Stop metronidazole and switch to chloroquine for the full course, then add a luminal agent",
+    "Add an antiepileptic and continue metronidazole",
+    "Stop all treatment and observe"
+   ],
+   "a": 2,
+   "e": "Metronidazole neurotoxicity (peripheral neuropathy, dizziness, rarely cerebellar dysfunction) warrants discontinuation. Continuing metronidazole risks permanent neurological damage. Tinidazole shares the same nitroimidazole toxicity profile."
+  },
+  {
+   "q": "A 50-year-old man from South Sudan presents with amoebic dysentery. After treatment with metronidazole and diloxanide furoate, his symptoms resolve. Six months later he returns with recurrent bloody diarrhoea. Stool microscopy again shows trophozoites with ingested erythrocytes. What is the most likely explanation?",
+   "o": [
+    "Re-infection from the same environment with a new cyst load",
+    "True relapse due to inadequate initial luminal clearance or persistent intraluminal cysts",
+    "Transformation of Entamoeba coli into pathogenic E. histolytica",
+    "Development of metronidazole-resistant Entamoeba histolytica in all patients",
+    "Superinfection with Giardia lamblia"
+   ],
+   "a": 1,
+   "e": "Relapse of invasive amoebiasis typically reflects persistent encysted organisms in the colon wall or lumen that were not fully eradicated. Re-infection is possible but relapse with identical symptomatic presentation shortly after treatment suggests inadequate clearance. Metronidazole resistance is not universal. E. coli does not transform into E. histolytica."
+  },
+  {
+   "q": "A 22-year-old woman presents with chronic bloody diarrhoea for 4 months. Colonoscopy shows flask-shaped ulcers. Biopsy shows trophozoites with engulfed red blood cells. She is diagnosed with amoebic colitis. After metronidazole and diloxanide furoate, she remains mildly symptomatic. Which complication should you most suspect?",
+   "o": [
+    "Toxic megacolon requiring emergency colectomy",
+    "Post-treatment irritable bowel syndrome or concurrent bacterial superinfection",
+    "Progression to hepatocellular carcinoma",
+    "Intestinal schistosomiasis co-infection only",
+    "Kaposi sarcoma of the colon"
+   ],
+   "a": 1,
+   "e": "After adequate anti-amebic therapy, persistent mild symptoms may reflect post-infectious irritable bowel syndrome or co-existing bacterial overgrowth. Toxic megacolon is a rare acute complication, not a chronic post-treatment issue. Amoebiasis does not cause hepatocellular carcinoma. Schistosomiasis is a separate diagnosis. Kaposi sarcoma is HIV-related, not a direct amoebic complication."
+  },
+  {
+   "q": "A 6-year-old child in a rural Ethiopian clinic presents with acute bloody diarrhoea. A rapid stool antigen test for Entamoeba histolytica is positive. The child also has severe dehydration with a capillary refill time of 3 seconds. What is the FIRST priority in management?",
+   "o": [
+    "Immediate IV metronidazole",
+    "Oral rehydration with WHO low-osmolarity ORS or IV Ringer lactate if shocked, then anti-amebic therapy",
+    "Immediate blood transfusion",
+    "Emergency laparotomy for suspected perforation",
+    "Single dose of albendazole"
+   ],
+   "a": 1,
+   "e": "In any dehydrated child, rehydration is the immediate priority before specific antimicrobial therapy. WHO protocols recommend low-osmolarity ORS for some dehydration and IV fluids for severe dehydration or shock. Anti-amebic treatment follows once the patient is haemodynamically stable. Albendazole treats helminths, not amoeba."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name three morphological features that distinguish the pathogenic Entamoeba histolytica trophozoite from the non-pathogenic Entamoeba dispar trophozoite on microscopy.",
+   "marks": 5,
+   "answer": "Both species produce motile trophozoites of similar size, but E. histolytica is distinguished by three features. First, erythrophagocytosis: E. histolytica trophozoites actively ingest red blood cells, a feature absent in E. dispar. Second, on histological sections from tissue, E. histolytica trophozoites are found within ulcer margins and are smaller and more compact. Third, E. histolytica shows progressive anterior-directed motility with a single direction of movement, whereas E. dispar shows erratic, non-directional motility. Definitive differentiation, however, requires antigen detection (EIA for galactose-N-acetylgalactosamine-specific lectin) or PCR, because light microscopy alone cannot reliably separate the two species in all cases."
+  },
+  {
+   "q": "A 28-year-old man from rural Uganda presents with three weeks of bloody diarrhoea, tenesmus, and right upper quadrant pain. List four investigations you would request and state what each is expected to show.",
+   "marks": 5,
+   "answer": "1. Stool microscopy for cysts and trophozoites: may show E. histolytica trophozoites containing ingested red blood cells, though sensitivity is low on a single specimen. 2. Stool antigen EIA or PCR: distinguishes E. histolytica from E. dispar and has higher sensitivity than microscopy. 3. Abdominal ultrasound: expected to show a hypoechoic or anechoic lesion in the right lobe of the liver consistent with amoebic liver abscess. 4. Serum amoebic antibody (indirect haemagglutination or EIA): positive in over 90% of cases of extraintestinal amoebiasis, confirming the diagnosis when combined with imaging. Additional useful tests include full blood count (leucocytosis) and liver function tests (mildly elevated alkaline phosphatase)."
+  },
+  {
+   "q": "Describe the pathogenesis of amoebic liver abscess from ingestion of the organism to formation of the hepatic cavity.",
+   "marks": 5,
+   "answer": "Ingestion of mature cysts releases trophozoites in the intestine. Trophozoites adhere to colonic epithelium via galactose/N-acetylgalactosamine-specific lectins, then secrete cysteine proteases and amoebapores that lyse epithelial cells and produce flask-shaped ulcers. From the colonic wall, trophozoites invade the mesenteric venous drainage and travel via the portal vein to the liver. In the hepatic sinusoids they cause localised necrosis and liquefaction. The resulting abscess cavity contains liquefied necrotic debris classically described as 'anchovy sauce' material. The right lobe is preferentially involved because the superior mesenteric vein drains predominantly into it. The abscess wall is a sterile zone of necrotic tissue surrounded by granulation tissue and fibroblasts, not a true pyogenic membrane."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write a detailed essay on amoebiasis caused by Entamoeba histolytica, covering epidemiology, organism features, pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Epidemiology and Transmission (3 marks)** Entamoeba histolytica is found worldwide but causes the greatest burden in tropical regions with poor sanitation, including sub-Saharan Africa and South Asia. Transmission is faecal-oral through ingestion of mature cysts in contaminated water or food. Asymptomatic cyst passers serve as the main reservoir. Crowding, inadequate sanitation, and low hygiene practices sustain transmission cycles. **Organism and Life Cycle (3 marks)** The organism exists in two forms. The cyst is the environmentally resistant, infectious form containing up to four nuclei when mature. The trophozoite is the active, invasive form that causes tissue damage. After ingestion, cysts excyst in the small intestine releasing trophozoites that colonise the large bowel. Trophozoites may encyst and be passed in stool or invade the mucosa. E. histolytica must be distinguished from the non-pathogenic E. dispar, which is morphologically identical but does not cause disease. **Pathogenesis (4 marks)** Trophozoites adhere to colonic epithelial cells via specific lectin receptors for galactose and N-acetylgalactosamine. They then secrete cysteine proteases, amoebapores (pore-forming peptides), and other cytolytic factors that kill epithelial cells and immune cells. This produces the characteristic flask-shaped ulcers: narrow at the mucosal surface and broadening into the submucosa. Trophozoites invade the mesenteric venous circulation, travel via the portal vein to the liver, and cause liquefactive necrosis producing amoebic liver abscess. Extraintestinal spread to lungs, brain, and skin is rare but documented. **Clinical Features (4 marks)** Infection ranges from asymptomatic cyst passage to fulminant colitis. Intestinal amoebiasis presents with cramping abdominal pain, diarrhoea that may be bloody and mucousy (amoebic dysentery), and tenesmus. Fulminant colitis causes profuse bloody stools, dehydration, and may progress to toxic megacolon or colonic perforation. Extraintestinal disease most commonly manifests as amoebic liver abscess: fever, right upper quadrant pain, hepatomegaly, and tenderness. Pleuropulmonary amoebiasis occurs when a liver abscess ruptures upward through the diaphragm. Cutaneous amoebiasis is rare. **Investigations (3 marks)** Stool microscopy may reveal trophozoites containing ingested red blood cells, which suggests pathogenicity, but sensitivity is low on a single sample. Stool antigen detection by EIA or PCR is more sensitive and distinguishes E. histolytica from E. dispar. Serology (indirect haemagglutination or EIA for anti-amoebic antibodies) is positive in over 90% of extraintestinal cases but may remain negative in isolated intestinal disease. Abdominal ultrasound is the primary imaging modality for liver abscess, typically showing a single lesion in the right lobe. CT scanning provides better detail when ultrasound is inconclusive. **Management (3 marks)** Treatment requires two phases. First, a tissue amoebicide: metronidazole or tinidazole kills invasive trophozoites in the bowel wall and liver. Second, a luminal amoebicide: diloxanide furoate or paromomycin eradicates intraluminal cysts to prevent relapse and interrupt transmission. Untreated luminal carriage persists in up to 10% of patients after metronidazole alone. In resource-limited settings, metronidazole is widely available and effective. Large abscesses may require ultrasound-guided aspiration, particularly when there is risk of rupture or"
+  }
  ],
  "related": [
-  "Giardia lamblia",
-  "Cryptosporidium parvum",
-  "Entamoeba dispar",
-  "Amebic colitis",
-  "Hepatic abscess (pyogenic)",
-  "Water‑borne diarrheal diseases",
-  "Sanitation and hygiene interventions"
+  "Amoebic liver abscess",
+  "Bacillary dysentery (Shigella)",
+  "Giardia intestinalis infection",
+  "Cryptosporidium diarrhoea",
+  "Pyogenic liver abscess",
+  "Inflammatory bowel disease differential",
+  "Metronidazole pharmacology",
+  "Fulminant colitis management"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

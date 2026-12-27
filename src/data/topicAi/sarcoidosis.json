@@ -1,615 +1,573 @@
 {
  "medical": true,
+ "clinicalScope": "Sarcoidosis as a multisystem granulomatous disease affecting young adults, with particular relevance to East African populations where it is more common and often more severe.",
+ "title": "Sarcoidosis Overview",
  "subject": "Medicine",
- "summary": "Sarcoidosis is a multisystem inflammatory disease of unknown cause, characterized by noncaseating granulomas in various organs. It commonly affects the lungs and lymph nodes, presenting often in young adults. Diagnosis is made by exclusion after ruling out other granulomatous conditions.",
- "aka": [],
+ "summary": "Sarcoidosis is a condition where clusters of inflammatory cells (granulomas) form in organs, most often the lungs and lymph nodes, without infection. Technically it is a multisystem granulomatous disease of unknown aetiology characterised by non-caseating granulomas, commonly presenting with bilateral hilar lymphadenopathy in adults under 40 years.",
+ "aka": [
+  "Besnier-Boeck-Schaumann disease",
+  "Sarcoid",
+  "Boeck sarcoidosis"
+ ],
+ "glance": [
+  {
+   "a": "Hallmark",
+   "b": "Non-caseating granulomas on biopsy after excluding infection and other causes"
+  },
+  {
+   "a": "Key sign",
+   "b": "Bilateral hilar lymphadenopathy on chest radiograph"
+  },
+  {
+   "a": "Danger",
+   "b": "Hypercalcaemia from macrophage 1-alpha-hydroxylase producing active vitamin D"
+  },
+  {
+   "a": "Prognosis",
+   "b": "Lofgren syndrome (hilar lymphadenopathy, erythema nodosum, ankle arthritis) usually resolves spontaneously"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Sarcoidosis is a multisystem inflammatory disorder of unknown etiology, defined by the presence of noncaseating granulomas in affected tissues. Diagnosis is one of exclusion, meaning other causes of granulomatous inflammation must be ruled out.",
+   "h": "Definition and classification",
+   "p": "Sarcoidosis is a multisystem granulomatous disorder of unknown cause, diagnosed only after excluding other granulomatous diseases such as tuberculosis and fungal infection.",
    "b": [
-    "Noncaseating granulomas are hallmark histological findings.",
-    "Commonly affects adults younger than 40 years.",
-    "Higher incidence in African Americans in the USA, and in Danish and Swedish populations."
+    "Characterised histologically by non-caseating granulomas: tight collections of epithelioid histiocytes without central necrosis.",
+    "A diagnosis of exclusion: mycobacterial infection, fungal infection, berylliosis and foreign-body reaction must be ruled out first.",
+    "CXR Stage I: bilateral hilar lymphadenopathy alone, with clear lung fields.",
+    "CXR Stage II: bilateral hilar lymphadenopathy plus pulmonary parenchymal infiltrates.",
+    "CXR Stage III: parenchymal infiltrates without hilar lymphadenopathy.",
+    "CXR Stage IV: pulmonary fibrosis, volume loss, honeycombing and architectural distortion.",
+    "Lofgren syndrome is a distinct acute presentation with bilateral hilar lymphadenopathy, erythema nodosum and ankle arthritis, carrying a good prognosis."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Sarcoidosis severity varies widely, from asymptomatic to severe, life-threatening organ dysfunction. Lung involvement is often staged radiographically.",
+   "h": "Epidemiology",
+   "p": "Sarcoidosis affects adults predominantly under 40 years and shows marked variation by geography, ethnicity and socioeconomic status.",
    "b": [
-    "Stage 0: Normal chest X-ray.",
-    "Stage I: Bilateral hilar lymphadenopathy only.",
-    "Stage II: Bilateral hilar lymphadenopathy with pulmonary infiltrates.",
-    "Stage III: Pulmonary infiltrates without hilar lymphadenopathy.",
-    "Stage IV: Pulmonary fibrosis."
+    "Highest incidence reported in Scandinavian populations; in the USA African Americans are affected at about ten times the rate of whites.",
+    "In East Africa, sarcoidosis is relatively common and tends to present at a younger age with more severe, extrapulmonary disease.",
+    "Kenyan series report frequent involvement of the skin, eyes, liver and spleen alongside thoracic lymphadenopathy.",
+    "Slightly more common in females than males in most African cohorts.",
+    "No person-to-person transmission occurs; it is not infectious.",
+    "Possible clustering in families suggests a genetic predisposition interacting with environmental triggers."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The exact cause of sarcoidosis is unknown, but it is thought to involve a combination of genetic predisposition and environmental triggers, leading to an exaggerated immune response.",
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause remains unknown, but evidence points to an exaggerated immune response to an unidentified antigen in a genetically susceptible host.",
    "b": [
-    "No specific infectious agent has been consistently identified.",
-    "Genetic factors play a role, as evidenced by ethnic and familial clustering.",
-    "Environmental exposures are suspected but not definitively proven."
+    "Proposed triggers include mycobacterial cell-wall components, fungal antigens, occupational dusts and unknown environmental agents.",
+    "Genetic susceptibility: HLA-DRB1 alleles (particularly DRB1*03 and DRB1*15 in some populations) are associated with increased risk.",
+    "African ancestry is a strong risk factor, with earlier onset and higher rates of lupus pernio and hypercalcaemia reported.",
+    "Co-infection with HIV in East Africa may modify presentation, though sarcoidosis remains a diagnosis of exclusion in HIV-positive patients.",
+    "Beryllium exposure causes a clinically identical granulomatous disease (chronic berylliosis) distinguished only by lymphocyte proliferation testing.",
+    "Silica and certain organic antigens are suspected environmental triggers but causal proof is lacking."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Sarcoidosis can present with a wide array of symptoms depending on the organs involved. Respiratory symptoms and skin changes are common, but many patients are asymptomatic.",
+   "h": "Pathogenesis: how it develops",
+   "p": "An inappropriate Th1 immune response to an unknown antigen in a susceptible individual drives granuloma formation, which can then cause organ damage and systemic metabolic effects.",
    "b": [
-    "Bilateral hilar lymphadenopathy is a major finding, often with a normal physical examination.",
-    "Pulmonary symptoms include cough, dyspnea, and chest pain.",
-    "Skin manifestations like erythema nodosum are common, especially in acute sarcoidosis.",
-    "Ocular involvement (uveitis) and joint pain (arthralgia) can occur.",
-    "Löfgren syndrome is an acute presentation with bilateral hilar nodes, erythema nodosum, and arthralgia, typically with a good prognosis.",
-    "Hypercalcemia can occur due to increased vitamin D activation by granulomas.",
-    "Hepatic involvement can lead to presinusoidal portal hypertension."
+    "Step 1: Antigen-presenting cells present an unknown trigger to CD4+ T-helper cells, which polarise toward a Th1/Th17 profile.",
+    "Step 2: Activated T-cells release interleukin-2 and interferon-gamma, recruiting and activating macrophages at the site.",
+    "Step 3: Macrophages fuse into epithelioid histiocytes and may form multinucleate giant cells, creating a non-caseating granuloma.",
+    "Step 4: Granulomas in hilar lymph nodes produce bilateral hilar lymphadenopathy visible on chest radiograph (Stage I).",
+    "Step 5: Granulomatous lung infiltration appears as parenchymal opacities on imaging (Stage II) and causes restrictive physiology.",
+    "Step 6: Activated macrophages express 1-alpha-hydroxylase, converting 25-hydroxyvitamin D to calcitriol independently of parathyroid hormone, causing hypercalcaemia and hypercalciuria.",
+    "Step 7: Fibroblast activation and collagen deposition within granulomas lead to irreversible pulmonary fibrosis (Stage IV) with restrictive lung disease and hypoxia."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the presence of granulomas, assess organ involvement, and exclude other causes of granulomatous disease.",
+   "h": "Pathology and organ changes",
+   "p": "Sarcoidosis is a multisystem granulomatous disease of unknown cause characterised by non-caseating granulomas that can affect virtually any organ.",
+   "b": [
+    "Grossly, affected lungs show grey-red firm nodules; lymph nodes are enlarged, rubbery, and typically do not caseate on cut section.",
+    "Microscopically, tight non-caseating granulomas composed of epithelioid histiocytes, multinucleate giant cells, and a peripheral lymphocyte cuff are seen.",
+    "Asteroid bodies (round eosinophilic inclusions) and Schaumann bodies (laminated calcium-conesins) may appear within giant cells.",
+    "Lungs and intrathoracic lymph nodes are most commonly involved; skin, eyes, liver, spleen, heart, and nervous system are frequent extrapulmonary sites.",
+    "Granuloma formation is driven by CD4-positive T-helper 1 cells releasing interleukin-2 and interferon-gamma, activating macrophages within affected tissues.",
+    "Caseation must be absent; its presence suggests tuberculosis or fungal infection rather than sarcoidosis, making biopsy interpretation critical."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Presentation ranges from asymptomatic radiographic findings to severe multi-organ failure; symptoms depend on organs involved and disease activity.",
+   "b": [
+    "Constitutional symptoms include fever, fatigue, weight loss, and night sweats, which overlap with tuberculosis and require careful differentiation.",
+    "Respiratory features include dry cough, progressive dyspnoea, and occasionally chest discomfort; haemoptysis is uncommon but may occur with fibrosis.",
+    "Löfgren syndrome presents acutely with bilateral hilar lymphadenopathy, erythema nodosum, ankle arthritis, and often fever; prognosis is usually favourable.",
+    "Lupus pernio causes violaceous indurated plaques on nose, cheeks, ears, and fingers, and signals chronic upper-airway and skeletal sarcoidosis.",
+    "Cardiac sarcoidosis may cause heart block, ventricular arrhythmias, or cardiomyopathy, sometimes as the first manifestation of disease.",
+    "Neurosarcoidosis can present with facial nerve palsy (often bilateral), aseptic meningitis, hypothalamic dysfunction, or peripheral neuropathy."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A structured history and targeted examination help identify organ involvement, distinguish sarcoidosis from tuberculosis, and guide biopsy site selection.",
+   "b": [
+    "Ask about insidious breathlessness, dry cough, skin rashes, eye redness or blurring, and prior TB contact, especially in high-burden settings.",
+    "Examine for erythema nodosum (tender red shin nodules), lupus pernio plaques, and peripheral or intrathoracic lymphadenopathy.",
+    "Check for uveitis signs: red eye, photophobia, blurred vision; slit-lamp examination is needed for confirmation when suspicion exists.",
+    "Assess for hepatosplenomegaly, parotid enlargement, and neurological signs including cranial nerve VII palsy and proximal myopathy.",
+    "Look for Heerfordt syndrome: the triad of uveitis, parotid enlargement, and facial nerve palsy indicates sarcoidosis.",
+    "In low-resource settings, always document TB exposure history and prior treatment, as coexistence or misdiagnosis is common."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "No single test confirms sarcoidosis; diagnosis requires compatible clinical and radiological features, histological non-caseating granulomas, and exclusion of alternative causes.",
+   "b": [
+    "Chest X-ray staging: Stage I is bilateral hilar lymphadenopathy alone; Stage II adds parenchymal infiltrates; Stage III shows infiltrates without adenopathy; Stage IV shows fibrosis.",
+    "Serum ACE (angiotensin-converting enzyme) is elevated in active sarcoidosis but is neither sensitive nor specific; use alongside clinical context.",
+    "Serum calcium and 24-hour urine calcium must be checked; hypercalcaemia results from macrophage 1-alpha-hydroxylase producing excess active vitamin D.",
+    "Bronchoalveolar lavage showing a CD4-to-CD8 ratio of 4 or more strongly supports sarcoidosis when infection is excluded.",
+    "Tuberculin skin test or interferon-gamma release assay is typically negative or weakly positive in sarcoidosis, helping exclude tuberculosis.",
+    "Biopsy (preferably endobronchial ultrasound-guided node sampling or transbronchial lung biopsy) showing non-caseating granulomas confirms the diagnosis after excluding fungi and mycobacteria."
+   ],
    "t": [
     {
-     "a": "Chest X-ray (CXR)",
-     "b": "To assess for hilar lymphadenopathy and pulmonary infiltrates. Bilateral hilar lymphadenopathy is typical."
+     "a": "Chest X-ray",
+     "b": "Stages pulmonary sarcoidosis; bilateral hilar lymphadenopathy with or without infiltrates is characteristic."
     },
     {
-     "a": "Computed Tomography (CT) scan of the chest",
-     "b": "Provides more detailed imaging of lung parenchyma and lymph nodes. Helps stage lung involvement and identify subtle changes."
+     "a": "Serum ACE",
+     "b": "Elevated in active disease; supports diagnosis but normal levels do not exclude sarcoidosis."
     },
     {
-     "a": "Biopsy of affected tissue (e.g., lung, lymph node, skin)",
-     "b": "To confirm the presence of noncaseating granulomas. Essential for definitive diagnosis and exclusion of other conditions."
+     "a": "Serum and urine calcium",
+     "b": "Detects hypercalcaemia and hypercalciuria from unregulated vitamin D activation by granuloma macrophages."
     },
     {
-     "a": "Angiotensin-converting enzyme (ACE) level",
-     "b": "Often elevated in sarcoidosis, reflecting granuloma burden. Not specific enough for diagnosis but can be used for monitoring disease activity."
+     "a": "Bronchoalveolar lavage",
+     "b": "CD4-to-CD8 ratio of 4 or more supports sarcoidosis; low ratio suggests alternative diagnoses like hypersensitivity pneumonitis."
     },
     {
-     "a": "Serum calcium and 24-hour urine calcium",
-     "b": "To detect hypercalcemia and hypercalciuria, which can occur due to granuloma-mediated vitamin D activation."
+     "a": "Tuberculin test / IGRA",
+     "b": "Usually negative or weakly reactive in sarcoidosis; strongly positive result suggests tuberculosis instead."
     },
     {
-     "a": "Pulmonary function tests (PFTs)",
-     "b": "To assess the extent of lung involvement and monitor disease progression. Often shows restrictive pattern or reduced diffusion capacity."
-    },
-    {
-     "a": "Tuberculin skin test (TST) or Interferon-gamma release assay (IGRA)",
-     "b": "To rule out tuberculosis, a common cause of granulomatous disease, especially in low-resource settings. A positive result necessitates further investigation for TB."
-    },
-    {
-     "a": "Fungal cultures and serology",
-     "b": "To exclude fungal infections, another cause of granulomatous inflammation, particularly relevant in endemic areas."
+     "a": "Tissue biopsy",
+     "b": "Non-caseating granulomas with exclusion of infectious causes is the histological gold standard for diagnosis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "While many cases are mild, sarcoidosis can lead to severe organ damage and life-threatening complications if not managed appropriately.",
+   "h": "Differential diagnosis",
+   "p": "Sarcoidosis is a diagnosis of exclusion: other causes of non-caseating granulomas or bilateral hilar lymphadenopathy must be ruled out first, especially in resource-limited settings where tuberculosis is endemic.",
    "b": [
-    "Progressive pulmonary fibrosis can lead to respiratory failure.",
-    "Cardiac sarcoidosis can cause arrhythmias, heart block, and sudden cardiac death.",
-    "Neurosarcoidosis can manifest with cranial nerve palsies, seizures, or meningitis.",
-    "Severe hypercalcemia can lead to renal stones and kidney damage.",
-    "Ocular sarcoidosis (uveitis) can cause vision loss if untreated."
+    "Tuberculosis is the most important mimic; caseating granulomas, positive GeneXpert or culture distinguish it from sarcoidosis.",
+    "Lymphoma can cause mediastinal and hilar lymphadenopathy; biopsy showing atypical lymphoid cells rather than granulomas confirms it.",
+    "Fungal infections such as histoplasmosis and coccidioidomycosis produce granulomas; special stains and cultures identify the organism.",
+    "Berylliosis causes non-caseating granulomas identical to sarcoidosis; distinguished only by occupational exposure history and beryllium lymphocyte proliferation test.",
+    "Lung malignancy or metastatic disease may mimic Stage II chest radiograph; cytology or biopsy is needed for differentiation.",
+    "Hypersensitivity pneumonitis causes interstitial lung disease but lacks hilar lymphadenopathy and shows upper-zone centrilobular ground-glass opacities on CT."
+   ],
+   "t": [
+    {
+     "a": "Ziehl-Neelsen stain and mycobacterial culture",
+     "b": "Excludes tuberculosis; positive result rules out sarcoidosis as the cause of granulomas."
+    },
+    {
+     "a": "GeneXpert MTB/RIF on sputum or BAL",
+     "b": "Rapid detection of Mycobacterium tuberculosis and rifampicin resistance; essential before diagnosing sarcoidosis in endemic areas."
+    },
+    {
+     "a": "Fungal stains and cultures",
+     "b": "Identify Histoplasma or other fungi causing granulomatous disease mimicking sarcoidosis."
+    },
+    {
+     "a": "Histopathology of biopsy",
+     "b": "Non-caseating granulomas with asteroid bodies or Schaumann bodies support sarcoidosis; caseation indicates tuberculosis."
+    },
+    {
+     "a": "Serum ACE level",
+     "b": "Elevated in about 60 percent of active sarcoidosis but non-specific; low sensitivity and specificity limit diagnostic value."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management depends on the severity and extent of organ involvement. Many patients with asymptomatic disease or Löfgren syndrome may not require treatment.",
+   "h": "Severity and staging",
+   "p": "Chest radiograph staging correlates with prognosis: most Stage I patients remit spontaneously, while Stage IV indicates irreversible fibrosis requiring immunosuppression.",
    "b": [
-    "Corticosteroids (e.g., prednisone) are the mainstay of treatment for symptomatic or progressive disease, reducing inflammation.",
-    "Immunosuppressants (e.g., methotrexate, azathioprine) are used as steroid-sparing agents or for refractory disease.",
-    "Anti-TNF agents (e.g., infliximab) may be considered for severe or refractory cases.",
-    "Calcium and vitamin D intake may need to be restricted in patients with hypercalcemia.",
-    "Regular monitoring of organ function is crucial to detect progression or complications."
+    "Stage I: bilateral hilar lymphadenopathy alone with normal lung parenchyma; over 90 percent remit without treatment.",
+    "Stage II: bilateral hilar lymphadenopathy plus pulmonary parenchymal infiltrates; prognosis intermediate, about 70 percent spontaneous remission.",
+    "Stage III: pulmonary infiltrates without hilar lymphadenopathy; spontaneous resolution uncommon, treatment often needed.",
+    "Stage IV: pulmonary fibrosis with volume loss, bullae and architectural distortion; irreversible and requires long-term immunosuppression.",
+    "Scadding classification is based on chest radiograph only; high-resolution CT provides more sensitive detection of parenchymal and fibrotic changes.",
+    "Extrapulmonary severity markers include cardiac involvement, neurosarcoidosis, hypercalcaemia and progressive vision loss from uveitis."
+   ],
+   "t": [
+    {
+     "a": "Chest radiograph (PA and lateral)",
+     "b": "Assigns Scadding stage; Stage I has best prognosis, Stage IV worst; guides need for treatment."
+    },
+    {
+     "a": "Pulmonary function tests with DLCO",
+     "b": "Restrictive pattern with reduced diffusion capacity indicates parenchymal involvement and severity of lung dysfunction."
+    },
+    {
+     "a": "Serum and urine calcium",
+     "b": "Hypercalcaemia from macrophage 1-alpha-hydroxylase activity indicates active disease and risk of renal stones."
+    },
+    {
+     "a": "ECG and echocardiography",
+     "b": "Detect cardiac conduction blocks or pulmonary hypertension; cardiac sarcoidosis is a major cause of sudden death."
+    },
+    {
+     "a": "6-minute walk test with desaturation",
+     "b": "Assesses functional limitation and exercise-induced hypoxia common in Stage II to IV disease."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Long-term follow-up is essential to monitor disease activity, detect complications, and adjust treatment. There is no known way to prevent sarcoidosis.",
+   "h": "Management, step by step",
+   "p": "Treatment is guided by organ involvement, severity and response; many patients with Stage I or Löfgren syndrome need only observation and symptomatic relief.",
    "b": [
-    "Regular clinical assessments, imaging, and laboratory tests are needed.",
-    "Patients with cardiac or neurological involvement require specialized follow-up.",
-    "Education about symptoms and potential complications empowers patients in their care."
+    "Step 1: Confirm diagnosis by excluding infection and malignancy; obtain biopsy showing non-caseating granulomas with negative stains.",
+    "Step 2: Asymptomatic Stage I with normal lung function requires observation only; repeat chest radiograph and calcium every three to six months.",
+    "Step 3: Löfgren syndrome treated with NSAIDs for arthritis and erythema nodosum; prognosis excellent, corticosteroids rarely needed.",
+    "Step 4: Symptomatic Stage II or III, or any cardiac, neurological or ocular involvement, requires oral corticosteroids as first-line therapy.",
+    "Step 5: If steroids fail or cannot be tapered, add a steroid-sparing agent such as methotrexate or azathioprine.",
+    "Step 6: Refractory disease may require anti-TNF therapy with infliximab; monitor closely for infection and tuberculosis reactivation."
+   ],
+   "t": [
+    {
+     "a": "Indication for corticosteroids",
+     "b": "Symptomatic pulmonary disease Stage II-III, cardiac, neurological, ocular or renal involvement, or hypercalcaemia unresponsive to hydration."
+    },
+    {
+     "a": "Indication for observation only",
+     "b": "Asymptomatic Stage I, isolated erythema nodosum, or mild arthralgia without organ-threatening disease."
+    },
+    {
+     "a": "When to suspect cardiac sarcoidosis",
+     "b": "Syncope, ventricular arrhythmia, heart block or unexplained cardiomyopathy warrants cardiac MRI or PET scanning."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Due to its varied presentation and the need for exclusion, sarcoidosis can be mistaken for several other conditions that cause granulomatous inflammation or similar symptoms.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Corticosteroids are first-line; methotrexate and azathioprine are main steroid-sparing agents; infliximab is reserved for refractory disease.",
    "b": [
-    "Tuberculosis: Both cause granulomas, but TB granulomas are typically caseating.",
-    "Fungal infections (e.g., histoplasmosis, coccidioidomycosis): Can cause granulomas and lung involvement.",
-    "Berylliosis: An occupational lung disease causing granulomas, requiring exposure history.",
-    "Lymphoma: Can present with lymphadenopathy, mimicking sarcoidosis.",
-    "Crohn's disease: Also a granulomatous disease, but primarily affects the gastrointestinal tract."
+    "Prednisolone: binds glucocorticoid receptor, suppresses granuloma formation and inflammation; oral, hepatic metabolism, half-life 3-4 hours; adverse effects include diabetes, osteoporosis, weight gain, adrenal suppression; monitor glucose, blood pressure, bone density.",
+    "Methotrexate: inhibits dihydrofolate reductase, reducing lymphocyte proliferation; oral or subcutaneous, renal elimination, half-life 3-10 hours; causes hepatotoxicity, mucositis, pneumonitis; contraindicated in liver disease, pregnancy; monitor FBC, LFTs, renal function.",
+    "Azathioprine: converted to 6-mercaptopurine, inhibits purine synthesis in lymphocytes; oral, hepatic and renal elimination; causes bone marrow suppression, hepatotoxicity; check TPMT before starting; monitor FBC and LFTs regularly.",
+    "Hydroxychloroquine: raises lysosomal pH, inhibits antigen presentation and reduces calcium release from bone; oral, long half-life; causes retinopathy; contraindicated in macular disease; monitor annual ophthalmology review and calcium levels.",
+    "Infliximab: chimeric monoclonal antibody against TNF-alpha, induces granuloma disassembly; intravenous infusion; adverse effects include infusion reactions, tuberculosis reactivation, lupus-like syndrome; contraindicated in active infection or heart failure; screen for latent TB first."
+   ],
+   "t": [
+    {
+     "a": "TPMT genotype or enzyme activity before azathioprine",
+     "b": "Identifies patients at risk of severe myelosuppression; deficient individuals need dose reduction or alternative agent."
+    },
+    {
+     "a": "FBC and LFTs on methotrexate and azathioprine",
+     "b": "Detects bone marrow suppression and hepatotoxicity early; monitor every two to four weeks initially then monthly."
+    },
+    {
+     "a": "Fasting glucose and bone density on prednisolone",
+     "b": "Steroids cause diabetes and osteoporosis; regular monitoring allows early intervention with bisphosphonates or glucose-lowering drugs."
+    },
+    {
+     "a": "Interferon-gamma release assay before infliximab",
+     "b": "Screens for latent tuberculosis; anti-TNF therapy can reactivate TB, so prophylactic treatment is needed if positive."
+    },
+    {
+     "a": "Ophthalmology review on hydroxychloroquine",
+     "b": "Detects early retinal toxicity; baseline and annual screening after five years or sooner if renal impairment present."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain test results or clinical findings can be misleading, requiring careful interpretation in the context of the overall clinical picture.",
+   "h": "Complications and red flags",
+   "p": "Sarcoidosis is an inflammatory disease that forms tiny cell clumps called granulomas in organs. Most patients recover, but some develop lasting organ damage or dangerous symptoms needing urgent care.",
    "b": [
-    "Normal ACE levels do not rule out sarcoidosis, as it is not elevated in all patients.",
-    "A negative biopsy does not definitively exclude sarcoidosis, especially if the biopsied tissue is not representative.",
-    "Bilateral hilar lymphadenopathy can be seen in other conditions, so it's not pathognomonic for sarcoidosis alone.",
-    "Hypercalcemia can also be caused by other conditions like malignancy or primary hyperparathyroidism."
+    "Pulmonary fibrosis causes permanent breathlessness and low oxygen from scarred lung tissue.",
+    "Cardiac granulomas may cause heart block, dangerous arrhythmias or sudden collapse.",
+    "Neurosarcoidosis can cause facial weakness, meningitis, seizures or cranial nerve palsies.",
+    "Hypercalcaemia from excess active vitamin D causes thirst, confusion, constipation and kidney stones.",
+    "Uveitis presents with red painful eye, blurred vision and light sensitivity and can cause blindness.",
+    "Liver or spleen granulomas rarely cause portal hypertension or significant cytopenias."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray stage IV",
+     "b": "Shows pulmonary fibrosis and indicates advanced irreversible lung disease."
+    },
+    {
+     "a": "ECG",
+     "b": "Detects heart block or arrhythmia suggesting cardiac sarcoidosis."
+    },
+    {
+     "a": "Serum calcium",
+     "b": "High calcium or urine calcium supports granuloma-related vitamin D excess."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Sarcoidosis behaves differently in pregnancy, children, older adults and people with HIV or organ disease. Treatment and monitoring must be adjusted for each situation.",
+   "b": [
+    "Pregnancy often improves sarcoidosis, but flare can occur after delivery; avoid methotrexate and mycophenolate.",
+    "Breastfeeding is usually compatible with prednisolone; discuss other drugs with a specialist.",
+    "Newborns rarely have sarcoidosis; monitor only if mother has active severe disease.",
+    "Children present with cough, weight loss, skin rashes or uveitis; diagnosis excludes tuberculosis first.",
+    "Older adults more often have late-onset disease with cardiac or neurological involvement.",
+    "Kidney disease may result from hypercalcaemia or granulomatous interstitial nephritis; adjust drug doses.",
+    "Liver disease from granulomas is usually asymptomatic but severe cases need specialist care.",
+    "HIV can mimic sarcoidosis with lymphadenopathy; exclude opportunistic infections before diagnosing sarcoidosis."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "There is no known way to prevent sarcoidosis because its cause is unknown. Regular follow-up detects organ damage early, and most patients have a good outcome.",
+   "b": [
+    "Primary prevention is not possible; avoid occupational dusts and fumes as a general lung health measure.",
+    "Secondary prevention uses symptom review, chest imaging, lung tests and calcium checks to detect progression.",
+    "Tertiary prevention treats organ involvement early to prevent fibrosis, blindness or heart rhythm problems.",
+    "Vaccination follows national schedules; live vaccines are avoided during high-dose immunosuppression.",
+    "Screening includes annual respiratory review, eye examination and calcium measurement in active disease.",
+    "Public health measures raise awareness and ensure tuberculosis and fungal infections are excluded first.",
+    "Prognosis is good in Löfgren syndrome; stage IV or cardiac disease has higher risk of disability or death."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of breathing difficulties or chest pain",
-  "New onset of severe headaches, seizures, or weakness",
-  "Vision changes or eye pain",
-  "Irregular heartbeat or fainting spells",
-  "Signs of severe hypercalcemia like confusion, excessive thirst, or frequent urination"
+  "New palpitations, syncope, or near-syncope — possible cardiac sarcoidosis with conduction block or ventricular arrhythmia",
+  "Rapid visual loss, eye pain, or photophobia — active uveitis requiring urgent ophthalmology referral",
+  "Progressive breathlessness at rest or new oxygen desaturation — advancing pulmonary fibrosis or acute alveolar sarcoidosis",
+  "Confusion, severe constipation, bone pain, or renal colic — symptomatic hypercalcaemia from macrophage 1-alpha-hydroxylase activity",
+  "Facial nerve palsy with parotid enlargement and uveitis — Heerfordt syndrome, needs prompt treatment"
  ],
  "faq": [
   {
-   "q": "Is sarcoidosis contagious?",
-   "a": "No, sarcoidosis is not contagious. It is an inflammatory disease and cannot be spread from person to person."
+   "q": "Can sarcoidosis resolve without treatment?",
+   "a": "Yes, especially Löfgren syndrome and Stage I disease; spontaneous remission is common, but organ-threatening disease still requires treatment."
   },
   {
-   "q": "Can sarcoidosis be cured?",
-   "a": "Some people experience spontaneous remission, especially with acute forms like Löfgren syndrome. For others, it can be a chronic condition requiring long-term management, but it is often controllable."
+   "q": "How is sarcoidosis diagnosed when biopsy is unavailable?",
+   "a": "Compatible clinical picture, bilateral hilar lymphadenopathy on CXR, exclusion of TB and fungal infection, and supportive laboratory findings can justify a working diagnosis."
   },
   {
-   "q": "Does sarcoidosis always affect the lungs?",
-   "a": "While lung involvement is very common (over 90% of cases), sarcoidosis can affect almost any organ in the body, and some patients may have disease primarily in other organs."
+   "q": "Why must tuberculosis be excluded before treating sarcoidosis?",
+   "a": "Corticosteroids worsen tuberculosis; in high-TB-burden settings, sputum AFB, GeneXpert, and tuberculin testing are essential before starting immunosuppression."
   }
  ],
  "exam": [
-  "A 30-year-old African American woman presents with erythema nodosum, arthralgia, and a cough. Her chest X-ray shows bilateral hilar lymphadenopathy. What is the most likely diagnosis, and what initial investigations would you order to confi",
-  "Describe the key diagnostic criteria for sarcoidosis and explain why it is considered a diagnosis of exclusion. List three conditions that must be ruled out and how you would differentiate them.",
-  "Outline the management principles for a patient with symptomatic pulmonary sarcoidosis, including the rationale for your chosen treatments and how you would monitor their response."
+  "A young African woman presents with bilateral hilar lymphadenopathy, erythema nodosum, and ankle arthralgia — name the syndrome (Löfgren), note favourable prognosis, and state that NSAIDs suffice if no organ threat",
+  "What three criteria are needed to diagnose sarcoidosis? — compatible clinical/radiological picture, histological non-caseating granulomas, and exclusion of alternative causes such as TB, fungal infection, and lymphoma",
+  "How do you distinguish sarcoidosis from pulmonary tuberculosis on chest X-ray in a high-burden setting? — TB more often causes unilateral or asymmetric hilar nodes, upper-lobe cavitation, and constitutional symptoms; confirm with sputum GeneXpert and culture",
+  "A sarcoidosis patient develops renal stones and confusion — identify the mechanism (macrophage 1-alpha-hydroxylase producing excess 1,25-dihydroxyvitamin D causing hypercalcaemia) and state management (hydration, corticosteroids)",
+  "Why is serum ACE not reliable as a sole diagnostic test? — low sensitivity and specificity; elevated in TB, fungal disease, and other granulomatous conditions; normal in some sarcoidosis patients",
+  "What is Heerfordt syndrome and how do you manage it? — uveitis, parotid enlargement, facial nerve palsy, and fever; indicates extrapulmonary disease needing systemic corticosteroids",
+  "A patient with Stage IV sarcoidosis has resting dyspnoea and restrictive PFTs — explain the lung function pattern (reduced TLC, reduced FEV1/FVC preserved or increased, reduced DLCO) and discuss lung transplant referral",
+  "Which investigations are mandatory before starting corticosteroids for suspected sarcoidosis? — sputum for AFB and GeneXpert, HIV test, serum calcium, renal function, liver function, and ophthalmological screening",
+  "Why is cardiac sarcoidosis dangerous and how is it screened? — granulomas cause heart block and ventricular arrhythmia leading to sudden death; screen with ECG, echocardiography, and cardiac MRI if available",
+  "A patient with bilateral hilar lymphadenopathy has negative biopsy — what next steps confirm or exclude sarcoidosis? — repeat bronchoscopy with transbronchial biopsy, consider endobronchial ultrasound-guided node sampling, or biopsy an accessible extrapulmonary site such as skin or parotid",
+  "What distinguishes lupus pernio from erythema nodosum clinically and prognostically? — lupus pernio is chronic violaceous plaques on nose/cheeks indicating upper airway and chronic disease; erythema nodosum is tender shin nodules linked to acute Löfgren syndrome with good prognosis",
+  "When is steroid-sparing therapy indicated in sarcoidosis? — steroid dependence, relapse on tapering, need for prolonged treatment, or steroid toxicity; methotrexate or azathioprine are first-line steroid-sparing agents"
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old woman has bilateral hilar lymphadenopathy, tender red nodules on both shins and painful ankle swelling. Chest examination is normal. Which diagnosis best fits this presentation?",
+   "o": [
+    "Löfgren syndrome",
+    "Stage IV sarcoidosis",
+    "Tuberculous lymphadenitis",
+    "Sjögren syndrome",
+    "Berylliosis"
+   ],
+   "a": 0,
+   "e": "Löfgren syndrome combines bilateral hilar lymphadenopathy, erythema nodosum and ankle arthritis or arthralgia and often has a favourable prognosis. Stage IV means pulmonary fibrosis, which is not described. Tuberculous lymphadenitis, Sjögren syndrome and berylliosis are alternative causes of granulomatous disease and must be excluded before diagnosing sarcoidosis."
+  },
+  {
+   "q": "A 28-year-old man has non-caseating granulomas on lung biopsy. Which feature most strongly supports sarcoidosis rather than another granulomatous disease?",
+   "o": [
+    "Bilateral hilar lymphadenopathy on chest radiograph",
+    "Caseating necrosis on biopsy",
+    "Positive acid-fast smear",
+    "History of beryllium exposure",
+    "Cavitary lung lesions"
+   ],
+   "a": 0,
+   "e": "Bilateral hilar lymphadenopathy is a common presentation of sarcoidosis. Caseating necrosis suggests infection such as tuberculosis. A positive acid-fast smear supports mycobacterial infection. Beryllium exposure points to berylliosis. Cavitary lesions are not typical of sarcoidosis."
+  },
+  {
+   "q": "Which CXR stage describes parenchymal infiltrates without hilar lymphadenopathy?",
+   "o": [
+    "Stage III",
+    "Stage II",
+    "Stage I",
+    "Stage IV",
+    "Stage 0"
+   ],
+   "a": 0,
+   "e": "Stage III sarcoidosis shows parenchymal infiltrates without hilar lymphadenopathy. Stage I is bilateral hilar lymphadenopathy alone. Stage II combines hilar lymphadenopathy with infiltrates. Stage IV is pulmonary fibrosis. Stage 0 is not a standard sarcoidosis CXR stage."
+  },
+  {
+   "q": "A patient with sarcoidosis has nausea, polyuria and a raised corrected calcium. Which mechanism best explains this?",
+   "o": [
+    "Macrophage 1-alpha-hydroxylase increases active vitamin D production",
+    "Granulomas destroy parathyroid tissue",
+    "Renal tubular calcium wasting alone",
+    "Excess dietary calcium intake",
+    "Primary hyperparathyroidism"
+   ],
+   "a": 0,
+   "e": "Activated macrophages in sarcoid granulomas express 1-alpha-hydroxylase, raising active vitamin D and increasing intestinal calcium absorption, which can cause hypercalcaemia and hypercalciuria. Granulomas do not typically destroy parathyroid tissue. Renal wasting alone would not explain raised corrected calcium. Dietary intake and primary hyperparathyroidism are separate causes."
+  },
+  {
+   "q": "A 35-year-old woman with sarcoidosis has a new facial droop affecting the forehead and lower face. Which finding is most consistent?",
+   "o": [
+    "Facial nerve palsy",
+    "Bell palsy due to herpes simplex",
+    "Trigeminal nerve lesion",
+    "Facial muscle weakness from myasthenia gravis",
+    "Stroke with arm weakness"
+   ],
+   "a": 0,
+   "e": "Sarcoidosis can cause cranial nerve involvement, including facial nerve palsy. Bell palsy is an idiopathic diagnosis and sarcoidosis is a known alternative cause. Trigeminal lesions cause facial sensory loss or jaw weakness, not this pattern. Myasthenia causes fatigable weakness, not a unilateral lower motor neuron facial palsy. Stroke usually causes additional limb signs."
+  },
+  {
+   "q": "Which statement about sarcoidosis epidemiology is correct?",
+   "o": [
+    "It predominantly affects adults younger than 40 years",
+    "It mainly affects children under 10 years",
+    "It only occurs in Scandinavian populations",
+    "It is more common in older men than younger adults",
+    "It is caused by tuberculosis"
+   ],
+   "a": 0,
+   "e": "Sarcoidosis predominantly affects adults younger than 40 years, although it can occur at other ages. It is not limited to children or Scandinavian populations. It is not more common in older men as a rule. Sarcoidosis is not caused by tuberculosis and must be distinguished from it."
+  },
+  {
+   "q": "A 28-year-old woman has bilateral hilar lymphadenopathy, tender red nodules on both shins and painful ankle swelling for two weeks. Chest examination is normal. Which feature best supports Löfgren syndrome rather than chronic sarcoidosis?",
+   "o": [
+    "Erythema nodosum",
+    "Ankle arthritis",
+    "Normal chest examination",
+    "Bilateral hilar lymphadenopathy",
+    "Acute onset with favourable prognosis"
+   ],
+   "a": 4,
+   "e": "Löfgren syndrome is the acute triad of bilateral hilar lymphadenopathy, erythema nodosum and ankle arthritis/arthralgia, and it usually has a favourable prognosis. The other options are individual components that can also occur in chronic sarcoidosis."
+  },
+  {
+   "q": "A patient with stage II sarcoidosis has persistent cough, dyspnoea and reduced exercise tolerance despite observation. Which treatment is first-line for symptomatic pulmonary disease?",
+   "o": [
+    "Oral prednisolone",
+    "Methotrexate",
+    "Infliximab",
+    "Hydroxychloroquine",
+    "Azathioprine"
+   ],
+   "a": 0,
+   "e": "Oral glucocorticoids are first-line for symptomatic or progressive pulmonary sarcoidosis. Steroid-sparing agents such as methotrexate are reserved for refractory disease, intolerance or need for long-term therapy."
+  },
+  {
+   "q": "A patient with sarcoidosis develops complete heart block with syncope. Which complication of cardiac sarcoidosis does this illustrate?",
+   "o": [
+    "Myocardial granulomas causing conduction disease",
+    "Pulmonary hypertension",
+    "Left ventricular failure",
+    "Pericardial effusion",
+    "Coronary arteritis"
+   ],
+   "a": 0,
+   "e": "Cardiac sarcoidosis can form granulomas in the conduction system, causing heart block and arrhythmias. The other choices are not the typical mechanism of complete heart block in this setting."
+  },
+  {
+   "q": "A woman with sarcoidosis has nausea, polyuria and a corrected calcium of 2.8 mmol/L. Which mechanism best explains hypercalcaemia in sarcoidosis?",
+   "o": [
+    "Activated macrophages produce 1,25-dihydroxyvitamin D",
+    "Excess parathyroid hormone secretion",
+    "Increased intestinal calcium absorption from dietary intake",
+    "Bone resorption from lytic lesions",
+    "Renal failure reducing calcium excretion"
+   ],
+   "a": 0,
+   "e": "Sarcoid macrophages express 1-alpha-hydroxylase, increasing active vitamin D and intestinal calcium absorption. Parathyroid hormone is usually suppressed, and lytic bone lesions or renal failure are not characteristic."
+  },
+  {
+   "q": "A pregnant woman with symptomatic sarcoidosis requires treatment. Which drug is generally avoided because of teratogenicity?",
+   "o": [
+    "Methotrexate",
+    "Oral prednisolone",
+    "Hydroxychloroquine",
+    "Azathioprine",
+    "Mycophenolate mofetil"
+   ],
+   "a": 0,
+   "e": "Methotrexate is teratogenic and should be avoided in pregnancy. Oral prednisolone is commonly used when treatment is required; other agents need specialist risk-benefit assessment."
+  },
+  {
+   "q": "A patient with suspected sarcoidosis has bilateral hilar lymphadenopathy on chest X-ray. Which investigation is most important before confirming the diagnosis?",
+   "o": [
+    "Exclude tuberculosis and other granulomatous infections",
+    "Measure serum angiotensin-converting enzyme",
+    "Perform bronchoscopy with biopsy",
+    "Obtain a PET scan",
+    "Start empirical corticosteroids"
+   ],
+   "a": 0,
+   "e": "Sarcoidosis is a diagnosis of exclusion; tuberculosis and fungal infections must be excluded because they also cause non-caseating granulomas and hilar lymphadenopathy. ACE is supportive but not diagnostic, and steroids should not begin before exclusion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four investigations that support a diagnosis of sarcoidosis and explain what each shows.",
+   "marks": 5,
+   "answer": "1. Chest X-ray: identifies bilateral hilar lymphadenopathy, parenchymal infiltrates, or fibrosis and allows staging. 2. Serum ACE: elevated in active granulomatous disease due to production by epithelioid cells, though sensitivity is imperfect. 3. Serum calcium: raised in some patients because macrophages within granulomas produce 1-alpha-hydroxylase, increasing active vitamin D. 4. Bronchoalveolar lavage: shows a raised CD4/CD8 ratio, supporting sarcoidosis when biopsy is not feasible. 5. Transbronchial biopsy: demonstrates non-caseating granulomas, confirming the diagnosis when infection is excluded."
+  },
+  {
+   "q": "A 32-year-old woman presents with bilateral ankle swelling, painful red nodules on both shins, and bilateral hilar lymphadenopathy on chest X-ray. Name the syndrome, state its prognosis, and list two other features that may accompany it.",
+   "marks": 5,
+   "answer": "This is Löfgren syndrome, characterised by the triad of bilateral hilar lymphadenopathy, erythema nodosum, and ankle arthritis or arthralgia. Prognosis is generally favourable, with most patients remitting spontaneously without specific treatment. Other features that may accompany it include fever, uveitis, and malaise. Elevated serum ACE may also be present. The condition is more common in women and often self-limiting within months."
+  },
+  {
+   "q": "Explain the mechanism of hypercalcaemia in sarcoidosis and state one clinical consequence.",
+   "marks": 5,
+   "answer": "In sarcoidosis, activated macrophages within non-caseating granulomas express 1-alpha-hydroxylase, which converts 25-hydroxyvitamin D to its active form, 1,25-dihydroxyvitamin D. This leads to increased intestinal calcium absorption and bone resorption, causing hypercalcaemia. Clinical consequences include nephrolithiasis, renal impairment, polyuria, dehydration, and in severe cases cardiac arrhythmias or neurological symptoms such as confusion."
+  },
+  {
+   "q": "State three conditions that must be excluded before diagnosing sarcoidosis and explain why each is important.",
+   "marks": 5,
+   "answer": "1. Tuberculosis: the most important differential in high-burden settings; caseating granulomas and positive culture or GeneXpert distinguish it from sarcoidosis. 2. Berylliosis: produces identical non-caseating granulomas; requires occupational history and beryllium lymphocyte proliferation testing. 3. Fungal infections such as histoplasmosis or coccidioidomycosis: can cause granulomatous inflammation; identified by fungal stains or cultures on tissue. Failure to exclude these leads to inappropriate immunosuppression."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the aetiology, pathogenesis, clinical features, investigations, management, and complications of sarcoidosis.",
+   "marks": 20,
+   "answer": "**Aetiology and Pathogenesis (4 marks)** Sarcoidosis is a multisystem granulomatous disease of unknown cause. Proposed triggers include infectious agents, environmental antigens, and genetic susceptibility acting on an exaggerated Th1 and Th17 immune response. Activated macrophages and T lymphocytes accumulate in lungs and lymph nodes, forming non-caseating granulomas. These granulomas can produce ACE and 1-alpha-hydroxylase, contributing to biochemical abnormalities. **Clinical Features (4 marks)** Most patients present between 20 and 40 years. Respiratory features include dry cough, dyspnoea, and chest discomfort. Extrapulmonary manifestations are wide: erythema nodosum, lupus pernio, anterior uveitis, parotid enlargement, hepatosplenomegaly, peripheral and cranial nerve involvement (especially facial nerve palsy), cardiac conduction defects, and hypercalcaemia. Löfgren syndrome is an acute presentation with a favourable prognosis. **Investigations (4 marks)** Chest X-ray is the initial test and allows staging: Stage I (bilateral hilar lymphadenopathy), Stage II (hilar lymphadenopathy plus parenchymal infiltrates), Stage III (infiltrates without lymphadenopathy), Stage IV (pulmonary fibrosis). Serum ACE, calcium, and liver function tests support the diagnosis. Pulmonary function tests show a restrictive pattern with reduced diffusion capacity. Bronchoalveolar lavage typically shows a raised CD4/CD8 ratio. Tissue biopsy demonstrating non-caseating granulomas, after excluding infection, confirms the diagnosis. **Management (4 marks)** Many patients, especially those with Löfgren syndrome or Stage I disease, remit spontaneously and need only observation. Corticosteroids are first-line for progressive or symptomatic pulmonary disease, cardiac involvement, neurological disease, hypercalcaemia, and eye disease. Steroid-sparing agents such as methotrexate or azathioprine are used for maintenance. Hydroxychloroquine may be used for hypercalcaemia and skin lesions. In refractory cases, infliximab or other TNF-alpha inhibitors may be considered. **Complications (4 marks)** Pulmonary fibrosis with irreversible respiratory failure is the most serious long-term complication. Other complications include cor pulmonale, secondary bacterial infection, renal stones from hypercalcaemia, permanent cardiac conduction defects, and chronic uveitis leading to vision loss. Neurological sequelae may include persistent facial palsy or chronic encephalopathy. Early detection and treatment of high-risk organ involvement reduce long-term morbidity."
+  },
+  {
+   "q": "Discuss the diagnosis and management of suspected pulmonary sarcoidosis in a low-resource hospital setting, highlighting key differentials and practical limitations.",
+   "marks": 20,
+   "answer": "**Clinical Suspicion and Initial Assessment (4 marks)** Pulmonary sarcoidosis should be suspected in a young adult presenting with progressive dyspnoea, dry cough, and bilateral hilar lymphadenopathy on chest X-ray, especially when tuberculosis has been excluded. In East African settings, tuberculosis is the most critical differential and must be actively ruled out with sputum GeneXpert, culture, and clinical assessment. Other differentials include lymphoma, fungal infections, and berylliosis, though the latter is rare without occupational exposure. **Key Investigations and Their Limitations (5 marks)** Chest X-ray is widely available and essential for staging. Serum ACE may not be available in many district hospitals and has imperfect sensitivity. Pulmonary function tests are often unavailable. Bronchoscopy with transbronchial biopsy is the gold standard but requires specialised equipment and expertise not present in most low-resource facilities. In practice, diagnosis often relies on clinical-radiological correlation after excluding tuberculosis. Bronchoalveolar lavage with CD4/CD8 ratio may be available in tertiary centres. **Excluding Tuberculosis (4 marks)** In high-burden settings, failure to exclude tuberculosis before diagnosing sarcoidosis can lead to catastrophic outcomes if immunosuppression is given. Sputum for GeneXpert MTB/RIF and mycobacterial culture should be obtained in all suspected cases. If there is any diagnostic uncertainty, a course of anti-tuberculosis treatment with reassessment may be the safest approach. HIV testing is also essential, as HIV-tuberculosis coinfection complicates the clinical picture. **Management Principles (4 marks)** Observation alone is appropriate for asymptomatic Stage I disease. Oral corticosteroids are first-line for symptomatic Stage II and III disease, cardiac or neurological involvement, and hypercalcaemia. In resource-limited settings, prednisolone is usually the only affordable systemic agent. Monitoring for steroid side effects (diabetes, infections) is critical when laboratory support is limited. Referral to a tertiary centre should be considered for cardiac sarcoidosis, neurological disease, or treatment-resistant cases. **Prognosis and Follow-up (3 marks)** Spontaneous remission occurs in many patients, particularly those with Stage I disease and Löfgren syndrome. Long-term follow-up with serial chest X-rays and clinical assessment is essential. Pulmonary fibrosis (Stage IV) carries the worst prognosis and is difficult to manage without specialist input. Patient education about warning symptoms such as worsening breathlessness, visual changes, or palpitations enables timely re-presentation."
+  }
  ],
  "related": [
-  "Granulomatous inflammation",
-  "Tuberculosis",
-  "Interstitial lung disease",
-  "Erythema nodosum",
-  "Uveitis",
-  "Hypercalcemia",
   "Löfgren syndrome",
-  "Crohn's disease"
+  "Heerfordt syndrome",
+  "Hypercalcaemia of granulomatous disease",
+  "Cardiac sarcoidosis",
+  "Pulmonary tuberculosis",
+  "Bronchoscopy and transbronchial biopsy",
+  "Corticosteroid therapy",
+  "Differential diagnosis of bilateral hilar lymphadenopathy"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Collect a focused history and perform a systematic exam to identify organ involvement and red‑flags.",
-    "b": [
-     "History: onset, duration and pattern of cough, dyspnoea, chest pain; skin lesions (erythema nodosum, plaques); ocular symptoms (redness, vision loss); joint pain; fever; constitutional symptoms; exposure to dust, travel, TB contacts; drug and herbal use; pregnancy status; HIV status; renal or liver disease; alcohol use.",
-     "Exam: inspect chest for clubbing, cyanosis; auscultate for crackles, wheeze; palpate for lymphadenopathy (supraclavicular, axillary, inguinal); inspect skin for erythema nodosum, lupus pernio; assess ocularly for redness, photophobia, visual acuity; perform simple joint exam for swelling; check for abdominal tenderness, hepatosplenomegaly; evaluate for peripheral neuropathy. Be"
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a tiered approach; interpret each test in context and act when thresholds are crossed.",
-    "t": [
-     {
-      "a": "Chest X‑ray",
-      "b": "Detects hilar adenopathy, interstitial infiltrates, fibrosis. Normal = Stage 0; bilateral hilar nodes = Stage I; nodes + infiltrates = Stage II; infiltrates alone = Stage III; fibrosis = Stage IV."
-     },
-     {
-      "a": "High‑resolution CT",
-      "b": "Defines extent of interstitial disease, nodules, fibrosis. Quantifies ground‑glass vs. reticulation; guides staging and prognosis."
-     },
-     {
-      "a": "Pulmonary function tests (PFTs)",
-      "b": "Restrictive pattern (↓FVC, ↓DLCO). DLCO <60% predicted suggests moderate‑to‑severe impairment; guides need for steroids."
-     },
-     {
-      "a": "Serum ACE",
-      "b": "Elevated in ~60‑70% of active disease; not specific. Supports diagnosis when combined with imaging."
-     },
-     {
-      "a": "Serum calcium",
-      "b": "Hypercalcaemia >2.5 mmol/L (≈10 mg/dL) common; >2.87 mmol/L (11.5 mg/dL) persistent despite steroids warrants bisphosphonate or hydroxychloroquine."
-     },
-     {
-      "a": "Serum 25‑OH vitamin D",
-      "b": "Elevated in sarcoidosis due to increased 1α‑hydroxylase activity; correlates with hypercalcaemia."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum lysozyme",
-      "b": "May be raised; supportive but non‑specific."
-     },
-     {
-      "a": "Serum ferritin",
-      "b": "Can be elevated; non‑specific."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     },
-     {
-      "a": "Serum angiotensin‑converting enzyme (ACE)",
-      "b": "Same as ACE above."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Apply established criteria and staging to guide treatment and prognosis.",
-    "b": [
-     "Diagnostic criteria: (1) compatible clinical picture; (2) noncaseating granulomas on biopsy; (3) exclusion of other causes (TB, fungal, malignancy).",
-     "Staging (radiographic): Stage 0 (normal CXR); Stage I (bilateral hilar nodes); Stage II (nodes + infiltrates); Stage III (infiltrates only); Stage IV (fibrosis).",
-     "Severity: Mild (asymptomatic, Stage I); Moderate (symptomatic pulmonary, Stage II–III); Severe (fibrosis, organ failure, Stage IV).",
-     "High‑risk features: DLCO <60% predicted, persistent hypercalcaemia, extrapulmonary organ involvement, rapid progression."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Differentiate sarcoidosis from mimickers using key clinical and investigative clues.",
-    "t": [
-     {
-      "a": "Tuberculosis",
-      "b": "Cavitary lesions, positive sputum AFB, caseating granulomas, strong epidemiologic link."
-     },
-     {
-      "a": "Lymphoma",
-      "b": "Massive lymphadenopathy, B symptoms, malignant cells on cytology, PET avidity."
-     },
-     {
-      "a": "Silicosis",
-      "b": "History of silica exposure, upper‑lobe nodules, progressive massive fibrosis, no hypercalcaemia."
-     },
-     {
-      "a": "Granulomatosis with polyangiitis",
-      "b": "ANCA positivity, necrotizing vasculitis, upper airway involvement, renal disease."
-     },
-     {
-      "a": "Foreign‑body granuloma",
-      "b": "Localized granuloma at site of implantation, history of trauma or surgery."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides treatment from observation to systemic therapy, escalation, and referral, always tailoring to organ involvement and resource availability.",
-    "b": [
-     "1. Confirm diagnosis, exclude TB, HIV, and drug reactions; obtain baseline labs (CBC, calcium, renal, liver, ACE, vitamin D).",
-     "2. Asymptomatic stage I–II with normal pulmonary function: observe, counsel smoking cessation, ensure adequate hydration and sunlight protection.",
-     "3. Symptomatic pulmonary disease (cough, dyspnea) or progressive radiographic change: start oral glucocorticoid (prednisone equivalent) to reduce granulomatous inflammation.",
-     "4. Steroid‑sparing agents when steroids required >3 months, contraindicated, or cause adverse effects: methotrexate, azathioprine, or mycophenolate mofetil.",
-     "5. Refractory disease or severe extrapulmonary organ damage (ocular, cardiac, neurosarcoidosis): add tumour necrosis factor‑α inhibitor (infliximab) after screening for latent infections.",
-     "6. Monitor response every 3 months with symptom review, chest imaging, pulmonary function (FVC, DLCO), calcium, and ACE; taper steroids when stable.",
-     "7. Escalate or refer to specialist centre if: DLCO <60 % predicted, FVC decline >10 % in 6 months, cardiac arrhythmia, severe uveitis, or hypercalcaemia >2.5 mmol/L despite therapy."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Awareness of adverse profiles prevents morbidity and guides prompt management.",
-    "b": [
-     "Glucocorticoids: hyperglycaemia, hypertension, infection risk, osteoporosis – add calcium/vitamin D, consider bisphosphonate, monitor blood pressure and glucose.",
-     "Methotrexate: hepatic transaminase rise, cytopenia, pulmonary toxicity – obtain baseline LFTs, monitor CBC and LFTs every 4–8 weeks, stop if ALT >2 × ULN.",
-     "Azathioprine: myelosuppression, hepatotoxicity – check TPMT activity before start, monitor CBC and LFTs regularly.",
-     "Mycophenolate mofetil: diarrhoea, leukopenia – monitor CBC, adjust dose if WBC <3 × 10⁹/L.",
-     "Infliximab: infusion reactions, reactivation of latent TB or hepatitis B – screen for TB and hepatitis B before infusion, give prophylaxis if needed.",
-     "Hydroxychloroquine (for skin or hypercalcaemia): retinal toxicity – baseline eye exam, repeat annually, stop if visual changes."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications dictate urgent intervention and specialist input.",
-    "b": [
-     "Progressive pulmonary fibrosis (stage IV): consider antifibrotic therapy (nintedanib) where available, refer for lung transplant evaluation.",
-     "Cardiac sarcoidosis: conduction block, ventricular arrhythmia, heart failure – start high‑dose steroids, add methotrexate or infliximab, refer to cardiology for device implantation.",
-     "Severe ocular disease (granulomatous uveitis): topical steroids insufficient – start systemic steroids plus steroid‑sparing agent, urgent ophthalmology referral.",
-     "Hypercalcaemia >2.5 mmol/L refractory to steroids: hydrate, stop vitamin D supplements, add bisphosphonate, consider hydroxychloroquine.",
-     "Neurologic involvement (cranial neuropathy, meningitis): high‑dose IV methylprednisolone followed by oral taper, add methotrexate or infliximab, neurology referral."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions can mimic sarcoidosis, alter investigations, or limit therapeutic choices.",
-    "b": [
-     "HIV infection: CD4 count <200 cells/µL raises TB risk; granulomas may be atypical – prioritize TB exclusion, avoid high‑dose steroids without prophylaxis.",
-     "Active tuberculosis: granulomas are caseating; steroids worsen infection – treat TB first, then consider sarcoid‑specific therapy if disease persists.",
-     "Malnutrition: low albumin may falsely lower ACE; vitamin D deficiency can mask hypercalcaemia – correct nutrition before interpreting calcium.",
-     "Pregnancy: avoid teratogenic agents (methotrexate, mycophenolate); steroids are first line, use lowest effective dose, monitor fetal growth.",
-     "Diabetes mellitus: steroids exacerbate hyperglycaemia – intensify glucose monitoring, consider early steroid‑sparing agent.",
-     "Renal failure: reduced clearance of methotrexate and azathioprine – dose adjust, prefer mycophenolate or low‑dose steroids.",
-     "Liver disease: methotrexate and azathioprine hepatotoxic – use mycophenolate or hydroxychloroquine instead.",
-     "Alcohol use: worsens liver toxicity of methotrexate – counsel abstinence, monitor LFTs closely."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring to age, pregnancy, HIV status, and resource constraints ensures safe and effective care.",
-    "b": [
-     "Children: disease often presents as Löfgren syndrome; use low‑dose steroids, avoid methotrexate until growth plates are assessed, monitor growth velocity.",
-     "Pregnant women: steroids are safe; hydroxychloroquine can be used for skin or calcium control; avoid teratogenic immunosuppressants.",
-     "Elderly: higher infection risk, comorbid osteoporosis – start steroids with calcium/vitamin D, consider early steroid‑sparing agent, monitor renal function.",
-     "People with HIV: prioritize ruling out opportunistic infections; if steroids needed, use lowest dose, add prophylactic TMP‑SMX for Pneumocystis.",
-     "Low‑resource settings: rely on chest X‑ray, basic spirometry, serum calcium and ACE; use oral prednisone as first line, reserve methotrexate if affordable, refer only for severe organ disease."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Serum ACE elevated in ~60-70% of active sarcoidosis, supportive not diagnostic.",
-   "DLCO <60% predicted indicates moderate to severe pulmonary involvement.",
-   "Hypercalcaemia >2.5 mmol/L (≈10 mg/dL) suggests granulomatous vitamin D activation.",
-   "Stage I chest X‑ray: bilateral hilar lymphadenopathy only.",
-   "Stage II: hilar nodes + pulmonary infiltrates.",
-   "Stage III: infiltrates without hilar nodes.",
-   "Stage IV: pulmonary fibrosis.",
-   "Löfgren syndrome triad: erythema nodosum, bilateral hilar adenopathy, arthralgia.",
-   "Hydroxychloroquine useful for hypercalcaemia and skin disease."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define sarcoidosis and its pathological hallmark.",
-    "a": "A multisystem granulomatous disease of unknown cause, characterised by non‑caseating epithelioid cell granulomas without necrosis.",
-    "hot": true
-   },
-   {
-    "q": "What is the diagnostic triad of Löfgren syndrome?",
-    "a": "Erythema nodosum, bilateral hilar lymphadenopathy, and acute polyarthritis/arthralgia; predicts good prognosis.",
-    "hot": true
-   },
-   {
-    "q": "Which pulmonary function pattern is typical in early sarcoidosis?",
-    "a": "Restrictive pattern with reduced FVC and a disproportionally low DLCO.",
-    "hot": true
-   },
-   {
-    "q": "Interpret a chest X‑ray showing bilateral hilar nodes but normal lung fields.",
-    "a": "Stage I sarcoidosis; often asymptomatic and may resolve spontaneously.",
-    "hot": true
-   },
-   {
-    "q": "What bedside test helps differentiate sarcoid uveitis from infectious uveitis?",
-    "a": "Look for granulomatous keratic precipitates and lack of hypopyon; infectious causes often have vitritis and pain.",
-    "hot": true
-   },
-   {
-    "q": "How do you distinguish non‑caseating from caseating granulomas histologically?",
-    "a": "Non‑caseating lack central necrosis; caseating show eosinophilic necrotic centre."
-   },
-   {
-    "q": "What is the first step in managing sarcoid‑related hypercalcaemia?",
-    "a": "Stop vitamin D supplements, ensure adequate hydration, then consider steroids if calcium remains high."
-   },
-   {
-    "q": "Which medication is specifically indicated for severe ocular sarcoidosis?",
-    "a": "Systemic prednisone is first‑line; add methotrexate or azathioprine if steroid‑sparing needed.",
-    "past": true
-   },
-   {
-    "q": "Name a skin manifestation unique to sarcoidosis and its histology.",
-    "a": "Papular or plaque sarcoid lesions; biopsy shows non‑caseating granulomas in dermis.",
-    "past": true
-   },
-   {
-    "q": "What is the typical natural history of stage I sarcoidosis?",
-    "a": "Often self‑limited; >70% resolve within 2‑3 years without treatment.",
-    "past": true
-   },
-   {
-    "q": "Which pneumoconiosis mimics sarcoidosis histologically?",
-    "a": "Silicosis; both show non‑caseating granulomas but silicosis has silica particles and upper‑lobe nodules.",
-    "past": true
-   },
-   {
-    "q": "What pathological pattern predominates in sarcoid lungs?",
-    "a": "Non‑caseating granulomatous inflammation with interstitial fibrosis in chronic disease.",
-    "past": true
-   },
-   {
-    "q": "Which drug class is used as adjunct for sarcoid hypercalcaemia?",
-    "a": "Calcitonin or bisphosphonates; they lower calcium independent of vitamin D metabolism.",
-    "past": true
-   },
-   {
-    "q": "Why is methotrexate dose adjustment needed in renal impairment?",
-    "a": "It is renally excreted; accumulation increases toxicity, so dose is reduced rather than contraindicated.",
-    "past": true
-   },
-   {
-    "q": "How would you assess for pulmonary hypertension in sarcoidosis?",
-    "a": "Echocardiography estimating right‑ventricular systolic pressure; confirm with right‑heart catheter if high suspicion."
-   },
-   {
-    "q": "What are key history questions for suspected sarcoidosis?",
-    "a": "Onset/duration of cough, dyspnoea, skin lesions, eye symptoms, joint pain, constitutional symptoms, occupational exposures, travel, TB history."
-   },
-   {
-    "q": "Describe the step‑wise management of symptomatic pulmonary sarcoidosis.",
-    "a": "1) Confirm diagnosis, 2) Start oral prednisone, 3) Monitor symptoms, PFTs, calcium, 4) Add steroid‑sparing agent if >3 months or side‑effects, 5) Refer for fibrosis if progressive."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 28‑year‑old African woman presents with erythema nodosum, arthralgia and dry cough. CXR shows bilateral hilar lymphadenopathy, normal lung fields. What is the most appropriate next step?",
-    "o": [
-     "Start high‑dose steroids immediately",
-     "Observe and repeat CXR in 3 months",
-     "Obtain mediastinal lymph node biopsy",
-     "Order serum ACE level"
-    ],
-    "a": 1,
-    "e": "Stage I disease often resolves; observation is first line unless severe symptoms.",
-    "past": true
-   },
-   {
-    "q": "Which of the following is the most specific laboratory abnormality for active sarcoidosis?",
-    "o": [
-     "Elevated ESR",
-     "Hypercalcaemia",
-     "Elevated serum ACE",
-     "Elevated CRP"
-    ],
-    "a": 2,
-    "e": "Serum ACE is elevated in ~60‑70% of active disease and is the most disease‑specific marker."
-   },
-   {
-    "q": "A patient with sarcoidosis develops persistent calcium of 2.8 mmol/L despite hydration. Which adjunct therapy is appropriate?",
-    "o": [
-     "Start bisphosphonate",
-     "Add hydroxychloroquine",
-     "Increase prednisone dose",
-     "Begin calcitonin"
-    ],
-    "a": 0,
-    "e": "Bisphosphonates are used when hypercalcaemia persists despite steroids and hydration.",
-    "past": true
-   },
-   {
-    "q": "Which pneumoconiosis most closely mimics sarcoidosis histologically?",
-    "o": [
-     "Silicosis",
-     "Asbestosis",
-     "Coal workers’ pneumoconiosis",
-     "Berylliosis"
-    ],
-    "a": 0,
-    "e": "Silicosis produces non‑caseating granulomas similar to sarcoidosis.",
-    "past": true
-   },
-   {
-    "q": "In sarcoid patients, a DLCO of 55% predicted most strongly suggests:",
-    "o": [
-     "Mild disease",
-     "Obstructive airway disease",
-     "Normal lung function",
-     "Moderate to severe pulmonary involvement"
-    ],
-    "a": 3,
-    "e": "DLCO <60% predicts moderate‑severe involvement and may guide treatment escalation."
-   },
-   {
-    "q": "Which medication is first‑line for severe ocular sarcoidosis?",
-    "o": [
-     "Hydroxychloroquine",
-     "Prednisone",
-     "Methotrexate",
-     "Azathioprine"
-    ],
-    "a": 1,
-    "e": "Systemic prednisone is the initial therapy for sight‑threatening ocular disease.",
-    "past": true
-   },
-   {
-    "q": "Which of the following findings would argue against sarcoidosis and favour tuberculosis?",
-    "o": [
-     "Bilateral hilar lymphadenopathy",
-     "Non‑caseating granulomas",
-     "Positive interferon‑gamma release assay",
-     "Elevated serum ACE"
-    ],
-    "a": 2,
-    "e": "A positive IGRA suggests TB, which typically has caseating granulomas."
-   }
-  ],
-  "cases": [
-   {
-    "v": "30‑year‑old male farmer presents with 3 weeks of dry cough, dyspnoea on exertion, and painful red nodules on shins. Exam: bilateral hilar adenopathy on CXR, normal auscultation. Labs: calcium 2.6 mmol/L, ACE 85 U/L (high).",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Löfgren syndrome, an acute presentation of sarcoidosis."
-     },
-     {
-      "q": "What is the initial management plan?",
-      "a": "Observe as disease often self‑limits; ensure hydration, monitor calcium, repeat CXR in 6‑8 weeks; treat pain with NSAIDs."
-     }
-    ]
-   },
-   {
-    "v": "45‑year‑old woman with known stage III sarcoidosis presents with blurred vision, photophobia, and eye redness. Fundoscopy shows granulomatous uveitis. Calcium 2.4 mmol/L, normal renal function.",
-    "qs": [
-     {
-      "q": "Which organ involvement is now life‑threatening?",
-      "a": "Ocular involvement can lead to permanent vision loss; requires systemic therapy."
-     },
-     {
-      "q": "What is the first‑line systemic treatment?",
-      "a": "Oral prednisone; consider adding methotrexate if prolonged therapy needed."
-     },
-     {
-      "q": "How should hypercalcaemia be managed concurrently?",
-      "a": "Hydrate, stop vitamin D supplements, and if calcium rises >2.5 mmol/L despite steroids, add hydroxychloroquine or bisphosphonate."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Assuming an elevated ACE confirms sarcoidosis; it is only supportive and can be normal.",
-   "Starting high‑dose steroids for all stage I patients; many resolve without treatment.",
-   "Using methotrexate without adjusting dose in renal impairment; dose reduction is required.",
-   "Confusing caseating with non‑caseating granulomas; the presence of necrosis points to TB or fungal infection.",
-   "Treating hypercalcaemia first with steroids before hydration and stopping vitamin D; hydration is first step.",
-   "Ignoring DLCO values; a low DLCO may indicate need for therapy even with mild symptoms.",
-   "Not considering occupational pneumoconioses that mimic sarcoidosis, leading to misdiagnosis.",
-   "Prescribing bisphosphonates without checking renal function; they are contraindicated in severe renal failure."
-  ],
-  "exam": [
-   "Define sarcoidosis and its pathological hallmark. — A multisystem granulomatous disease of unknown cause, characterised by non‑caseating epithelioid cell granulomas without necrosis.",
-   "What is the diagnostic triad of Löfgren syndrome? — Erythema nodosum, bilateral hilar lymphadenopathy, and acute polyarthritis/arthralgia; predicts good prognosis.",
-   "Which pulmonary function pattern is typical in early sarcoidosis? — Restrictive pattern with reduced FVC and a disproportionally low DLCO.",
-   "Interpret a chest X‑ray showing bilateral hilar nodes but normal lung fields. — Stage I sarcoidosis; often asymptomatic and may resolve spontaneously.",
-   "What bedside test helps differentiate sarcoid uveitis from infectious uveitis? — Look for granulomatous keratic precipitates and lack of hypopyon; infectious causes often have vitritis and pain.",
-   "How do you distinguish non‑caseating from caseating granulomas histologically? — Non‑caseating lack central necrosis; caseating show eosinophilic necrotic centre.",
-   "What is the first step in managing sarcoid‑related hypercalcaemia? — Stop vitamin D supplements, ensure adequate hydration, then consider steroids if calcium remains high.",
-   "Which medication is specifically indicated for severe ocular sarcoidosis? — Systemic prednisone is first‑line; add methotrexate or azathioprine if steroid‑sparing needed.",
-   "Name a skin manifestation unique to sarcoidosis and its histology. — Papular or plaque sarcoid lesions; biopsy shows non‑caseating granulomas in dermis.",
-   "What is the typical natural history of stage I sarcoidosis? — Often self‑limited; >70% resolve within 2‑3 years without treatment.",
-   "Which pneumoconiosis mimics sarcoidosis histologically? — Silicosis; both show non‑caseating granulomas but silicosis has silica particles and upper‑lobe nodules.",
-   "What pathological pattern predominates in sarcoid lungs? — Non‑caseating granulomatous inflammation with interstitial fibrosis in chronic disease.",
-   "Which drug class is used as adjunct for sarcoid hypercalcaemia? — Calcitonin or bisphosphonates; they lower calcium independent of vitamin D metabolism.",
-   "Why is methotrexate dose adjustment needed in renal impairment? — It is renally excreted; accumulation increases toxicity, so dose is reduced rather than contraindicated."
-  ],
-  "model": "openai/gpt-oss-20b",
-  "generatedAt": "2026-11-05",
-  "checked": "2026-11-05",
-  "trimmed": 1
- }
+ "model": "nvidia/qwen/qwen4-35b-a3b",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }
