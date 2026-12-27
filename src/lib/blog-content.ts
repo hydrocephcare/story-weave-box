@@ -742,7 +742,7 @@ export function preprocessContent(raw: string): string {
       // split "RBCs" / "NSAIDs" / "ATPase" into "RB Cs" / "NSAI Ds" / "AT Pase", and turned "2:1" into "2: 1".)
       .replace(/(\S)\*{4}(?=\S)/g, "$1** **")                                   // "**Label****Next**" -> two bold pieces
       .replace(/\*{4}/g, "**")
-      .replace(/([^\s*([“"':;,—–/-])\*\*(?=[A-Za-z0-9])/g, "$1** ")              // a closing ** glued to the next word: "**Label**Text"
+      .replace(/([^\s*([“"':;,—–/-])\*\*(?=[A-Za-z0-9])/g, (m, c, at, all) => (all.slice(at - 2, at) === "**" && /^[A-Z]$/.test(c) && /[a-z]/.test(all[at + 3] ?? "") ? m : `${c}** `))              // a closing ** glued to the next word: "**Label**Text"
       .replace(/([A-Za-z)\]][:;!?])(?=[A-Z][a-z])/g, "$1 ")                      // "Definition:Collection"
       .replace(/([a-z)])\.(?=[A-Z][a-z])/g, "$1. ")                              // "done.Next sentence"
       .replace(/([a-z]{3,})(?=[A-Z][a-z]{2,})/g, "$1 ")                          // "CollectionPatient"

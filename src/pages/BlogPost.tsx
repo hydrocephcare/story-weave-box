@@ -75,7 +75,7 @@ import {
   mergeAnswerKeys, looksLikeUpcomingMcqOptions,
   groupQuestionSections,
 } from "@/lib/blog-content";
-import { cleanNote, cleanNoteTitle } from "@/lib/noteClean";
+import { cleanNote, cleanNoteTitle, htmlToMarkdown } from "@/lib/noteClean";
 
 /**
  * Mounts the subscription prompt for articles that carry MCQs: guests read the
@@ -346,6 +346,33 @@ function EssayQuestion({ number, question, answer }: { number: string; question:
 }
 
 
+/** A written answer, laid out as it was written: labels, points, steps and tables, never one long paragraph. */
+function AnswerLines({ lines }: { lines: string[] }) {
+  const size = "max-w-[46rem] text-base leading-[1.7] text-foreground/85";
+  const out: JSX.Element[] = [];
+  for (let i = 0; i < lines.length; i++) {
+    const t = lines[i].trim();
+    if (!t) continue;
+    if (t.startsWith("|")) {
+      const rows: string[][] = [];
+      for (; i < lines.length && lines[i].trim().startsWith("|"); i++) {
+        const cells = lines[i].trim().replace(/^\||\|$/g, "").split("|").map(cleanDisplayText);
+        if (!cells.every((c) => /^:?-*:?$/.test(c))) rows.push(cells);
+      }
+      i--;
+      out.push(<div key={i} className="overflow-x-auto"><table className="w-full text-sm">{<tbody>{rows.map((r, n) => <tr key={n} className="border-b border-border">{r.map((c, k) => <td key={k} className={`py-2 pr-4 align-top ${n ? "text-foreground/85" : "font-semibold text-foreground"}`}><Inline text={c} /></td>)}</tr>)}</tbody>}</table></div>);
+      continue;
+    }
+    const point = t.match(/^(?:[-*•]|(\d{1,2})[.)])\s+(.+)$/);
+    const text = cleanDisplayText(point ? point[2] : t);
+    if (!text) continue;
+    if (point) out.push(<p key={i} className={`${size} flex gap-3`}><span className="w-4 shrink-0 font-semibold text-primary" aria-hidden={!point[1]}>{point[1] ? `${point[1]}.` : "•"}</span><span className="min-w-0 flex-1"><Inline text={text} /></span></p>);
+    else if (/^\*\*[^*]+\*\*:?$/.test(t) || (text.length < 70 && /:$/.test(text))) out.push(<p key={i} className="pt-2 font-semibold text-foreground"><Inline text={text.replace(/:$/, "")} /></p>);
+    else out.push(<p key={i} className={size}><Inline text={text} /></p>);
+  }
+  return <>{out}</>;
+}
+
 /** Paragraph renderer: strips OCR orphan punctuation and hides leaked answers. */
 function renderProse(t: string, key: string) {
   const cleaned = t.replace(/^#+\s*/, "").replace(/^[.·•,;:]+\s*/, "").trim();
@@ -396,6 +423,7 @@ function McqAnswerBlock({ raw, articleId, questionKey, questionText, category, t
   const explanationRaw = explanationAt >= 0
     ? normalized.slice(explanationAt).replace(/^\s*(?:Explanation|Rationale)\s*[:：]\s*/i, "")
     : "";
+  const written = explanationAt < 0 && answerRaw.split("\n").filter((l) => l.trim()).length > 2;
   const answerLine = formatSequence(cleanDisplayText(answerRaw));
   const explanation = formatSequence(cleanDisplayText(explanationRaw));
   if (!answerLine && !explanation) return null;
@@ -415,10 +443,10 @@ function McqAnswerBlock({ raw, articleId, questionKey, questionText, category, t
         {open && !locked && (
           <motion.div key="ans" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.18 }} className="overflow-hidden">
             <div className="mt-2 space-y-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3">
-              <p className="text-[15px] font-semibold text-foreground">
+              {written ? <AnswerLines lines={raw.split("\n").map((l, n) => (n ? l : l.replace(/^[\s*✅]*(?:Answer|Model answer|Correct answer)\s*[:：]?[\s*]*/i, "")))} /> : <p className="text-[15px] font-semibold text-foreground">
                 <span className="text-emerald-600 dark:text-emerald-400">Answer:</span>{" "}
                 <Inline text={answerLine} />
-              </p>
+              </p>}
               {explanation && (
                 <div className="text-[14px] leading-7 text-foreground/85 whitespace-pre-line">
                   <Inline text={explanation} />
@@ -451,8 +479,8 @@ function InlineAnswerBlock({ raw }: { raw: string }) {
   const locked = !access.canReveal;
   const cleaned = raw
     .split("\n")
-    .map((line) => cleanDisplayText(line.replace(/^✅\s*/, "").replace(/^(?:Answer|Model answer|Explanation|Correct answer)\s*[:：]\s*/i, "")))
-    .filter(Boolean);
+    .map((line) => line.replace(/^✅\s*/, "").replace(/^(?:Answer|Model answer|Explanation|Correct answer)\s*[:：]\s*/i, ""))
+    .filter((line) => cleanDisplayText(line));
   if (!cleaned.length) return null;
   return (
     <div className="not-prose my-2">
@@ -461,9 +489,7 @@ function InlineAnswerBlock({ raw }: { raw: string }) {
         {!locked && <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} />}
       </button>
       {open && !locked && <div className="mt-2 space-y-2 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3">
-        {cleaned.map((line, i) => (
-          <p key={i} className="max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={line} /></p>
-        ))}
+        <AnswerLines lines={cleaned} />
       </div>}
     </div>
   );
@@ -553,7 +579,7 @@ function ClassicHeroInner({
           <h1 id={slugify(title)} className={cn("mt-2 scroll-mt-20 font-serif font-bold leading-[1.12] tracking-tight [overflow-wrap:anywhere]", title.length > 55 || paperLine ? "text-[1.75rem] sm:text-4xl" : "text-4xl sm:text-5xl")}>{title}</h1>
           {description && <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-white/85">{description}</p>}
           <p className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-white/65">
-            <span>Updated {date}</span>
+            {date && <span>Updated {date}</span>}
             {minutes ? <span>{minutes} min read</span> : null}
             {aiReviewStatus === "passed" && Number(aiReviewCount || 0) > 0 ? <span>Content checked</span> : null}
             {aiReviewStatus === "held" && Number(aiReviewCount || 0) > 0 ? <span className="text-amber-300">Correction pending</span> : null}
@@ -739,25 +765,18 @@ function LockedSection({ lines }: { lines: string[] }) {
  * Regular study-note HTML continues through the sanitised HTML renderer.
  */
 function structuredExamHtmlToText(html: string): string {
-  return decodeEntities(
-    String(html || "")
-      .replace(/<!--[\s\S]*?-->/g, "")
-      .replace(/<img\b[^>]*alt=["']([^"']*)["'][^>]*>/gi, " [Image: $1] ")
-      .replace(/<(?:strong|b)\b[^>]*>/gi, "**")
-      .replace(/<\/(?:strong|b)>/gi, "**")
-      .replace(/<(?:em|i)\b[^>]*>/gi, "*")
-      .replace(/<\/(?:em|i)>/gi, "*")
-      .replace(/<code\b[^>]*>/gi, "`")
-      .replace(/<\/code>/gi, "`")
-      .replace(/<h([1-6])\b[^>]*>/gi, (_m, level) => "\n" + "#".repeat(Number(level)) + " ")
-      .replace(/<br\s*\/?\s*>|<hr\b[^>]*>/gi, "\n")
-      .replace(/<li\b[^>]*>/gi, "- ")
-      .replace(/<\/(?:p|div|section|article|h[1-6]|li|tr|blockquote|ul|ol|table)>/gi, "\n")
-      .replace(/<\/(?:td|th)>/gi, " | ")
-      .replace(/<[^>]+>/g, "")
-      .replace(/&nbsp;/gi, " ")
-  ).replace(/[ \t]+\n/g, "\n").replace(/\n[ \t]+/g, "\n")
-    .replace(/\n{3,}/g, "\n\n").trim();
+  return decodeEntities(htmlToMarkdown(html));
+}
+
+/** A small heading that still belongs to the answer above it: the next thing after it is another "Question N", with no new part of the paper in between. */
+function labelInsideAnswer(lines: string[], at: number): boolean {
+  const newPart = /^(?:section|part|paper|saqs?|laqs?|mcqs?|essays?|short|long|multiple|q(?:uestion)?\s*\d|\d+[.)])/i;
+  for (let j = at; j < lines.length; j++) {
+    const t = lines[j].trim().replace(/^[*_]+/, "");
+    if (j > at && /^(?:#{1,6}\s+)?(?:Question|Q)\s*\d+/i.test(t)) return true;
+    if (/^#{1,2}\s/.test(t) || (/^#{3,6}\s/.test(t) && newPart.test(t.replace(/^#+\s+\**/, "")))) return false;
+  }
+  return false;
 }
 
 type ArticleContentProps = { content: string; articleId: string; category: string; title?: string; contentKind?: string };
@@ -825,6 +844,11 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
   // Short-answer / SAQ papers have no multiple-choice options at all: their
   // A, B, C lines are answer points, so they must read as bullet points.
   const layoutKind = inferArticleLayout(title, contentKind, content);
+  const numberedAt = (at: number) => /^\*{0,2}\s*\d+[.)]\s+\S/.test(lines[at]?.trim() ?? "");
+  const questionList = (at: number) => {
+    const near = (step: number) => { let j = at + step; while (j >= 0 && j < lines.length && !lines[j].trim()) j += step; return numberedAt(j); };
+    return numberedAt(at) && (near(1) || near(-1));
+  };
   let examMode: "mcq" | "essay" | null =
     layoutKind === "essay" ? "essay" : layoutKind === "mcq" ? "mcq" : null;
   const pqs: { number: string; question: string; answer: string }[] = [];
@@ -943,7 +967,13 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
         if (/^(MCQ|Question|Q)\s*\d+/i.test(ntStripped)) break;
         // Bold-wrapped question stems that end with **: "**Q2. text?**" / "**2. text?**"
         if (/^\*\*(?:Q(?:uestion)?\s*)?\d+[.)]/i.test(nt)) break;
-        if (/^#{1,6}\s/.test(nt)) break;
+        if (/^#{1,6}\s/.test(nt)) {
+          // "Median nerve" inside the answer to question 2 is part of that answer, up to question 3
+          if (!labelInsideAnswer(lines, j)) break;
+          buf.push(`**${nt.replace(/^#+\s+/, "").replace(/\*+/g, "")}**`);
+          j++;
+          continue;
+        }
         const isAnswerHdr = /^\*{0,2}\s*(✅\s*)?(?:Answer|Model answer|Correct answer)\s*[:：]/i.test(nt);
         const isExpHdr = /^\*{0,2}\s*(✅\s*)?(?:Explanation|Rationale)\s*[:：]/i.test(nt);
         // Merge a following Explanation/Rationale block into the SAME reveal button
@@ -1021,7 +1051,7 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       continue;
     }
 
-    const explicitQMatch = t.match(/^(QUESTION|Question|Q)\s*(\d+)[:\s-]*(.*)/i);
+    const explicitQMatch = t.match(/^(QUESTION|Question|Q)\s*(\d+)(?:\.\d+)?[:*\s-]*(.*)/i);
     // Some source papers number questions plainly ("### 3. …", "1. **…**")
     // instead of writing out "Question N" -- only treat that as a question
     // start when it's actually followed by MCQ-style options, so an ordinary
@@ -1121,13 +1151,14 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       continue;
     }
 
-    if (/^\*{0,2}\s*(?:Question\s*)?\d+[a-z]?[.)]\s+.{4,}/i.test(t) && examMode === "essay" && t.length <= 150) {
+    // questions one after another with no answers between them are a plain numbered list, in every section
+    if (/^\*{0,2}\s*(?:Question\s*)?\d+[a-z]?[.)]\s+.{4,}/i.test(t) && examMode === "essay" && !questionList(i) && t.length <= 150) {
       flushList(); underSubheading = false;
       els.push(<p key={`essay-q-${i}`} className="mb-4 font-serif text-xl font-bold leading-snug text-foreground"><Inline text={cleanDisplayText(t)} /></p>);
       continue;
     }
     // A long numbered stem is prose, not a display heading — keep it readable.
-    if (/^\*{0,2}\s*(?:Question\s*)?\d+[a-z]?[.)]\s+.{4,}/i.test(t) && examMode === "essay") {
+    if (/^\*{0,2}\s*(?:Question\s*)?\d+[a-z]?[.)]\s+.{4,}/i.test(t) && examMode === "essay" && !questionList(i)) {
       flushList(); underSubheading = false;
       els.push(<p key={`essay-q-long-${i}`} className="mb-4 max-w-[46rem] text-[1.0625rem] leading-[1.75] text-foreground/85 sm:text-[1.1875rem]"><Inline text={cleanDisplayText(t)} /></p>);
       continue;
@@ -1174,7 +1205,8 @@ const ArticleLines = memo(function ArticleLines({ content, articleId, category, 
       // A long lettered line is prose (an answer point), never an MCQ choice.
       // Parts of a written question ("(a) Explain ... (6 marks)") are sub-questions, not answer choices.
       const isSubQuestion = /\(\s*\d+\s*marks?\s*\)/i.test(optText) || /^(explain|describe|discuss|outline|list|define|state|give|compare|name|what|how|why|differentiate|enumerate|suspected|diagnostic)\b/i.test(optText);
-      if (examMode === "essay" || optText.length > 110 || isSubQuestion) {
+      const besideChoice = [lines[i - 1], lines[i + 1]].some((l) => /^\s*\*{0,2}[A-E][.)]\s*\S/.test(l ?? ""));
+      if (examMode === "essay" || optText.length > (besideChoice ? 260 : 110) || isSubQuestion) {
         pendingChoicesLabel = false;
         if (isSubQuestion) {
           const marks = /\(\s*(\d+)\s*marks?\s*\)/i.exec(optText)?.[1];
@@ -2083,7 +2115,7 @@ export default function BlogPost() {
     );
   }
 
-  const date = new Date(article.created_at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  const date = Number.isNaN(Date.parse(article.created_at)) ? "" : new Date(article.created_at).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
   const unitName = getCategoryDisplayName(article.category);
   const yearName = getYearFromCategory(article.category);
   // a past paper gets a one-line summary instead of a long description: how many questions and whether answers are in

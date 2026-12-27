@@ -473,11 +473,11 @@ export function SlideDeckView({
     <div className="not-prose">
       {intro.length > 0 && null}
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-y border-border py-3">
-        <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        <p className="inline-flex items-center gap-2 text-sm text-muted-foreground">
           <Images className="h-3.5 w-3.5 text-primary" />
-          {site.showCounts ? `${deck.slides.length} plates · ` : ""}tap Reveal for the answer key
+          {site.showCounts ? `${deck.slides.length} plates, tap` : "Tap"} Reveal for the answer key
         </p>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {!locked && access.settings.downloadEnabled && (
             <>
               {onPreview && (
@@ -498,7 +498,7 @@ export function SlideDeckView({
               />
             </>
           )}
-          <div className="inline-flex overflow-hidden rounded-full border border-border">
+          <div className="hidden overflow-hidden rounded-full border border-border sm:inline-flex">
             <button
               type="button"
               onClick={() => setCols(1)}

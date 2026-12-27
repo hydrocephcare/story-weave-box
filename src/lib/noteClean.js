@@ -30,6 +30,9 @@ export function calmCaps(text, known) {
   if (/^DEFN?\.?$/.test(text.trim())) return "Definition";
   if (/\bDEFN\b/.test(text)) text = text.replace(/\bDEFN\b/g, "DEFINITION");
   if (letters.length < 5) return text;
+  // "SECTION B: GROWTH SIGNALS (8 Questions)": the bracket is written normally, the title still shouts
+  const tail = text.match(/^([^()]*[A-Z][^()a-z]{9,}?)(\s*\([^()]*[a-z][^()]*\))$/);
+  if (tail && !/[a-z]/.test(tail[1])) return calmCaps(tail[1], known) + tail[2];
   // small words in brackets do not make a shouted title calm: "SIRS(systemic inflammatory response)" is left alone, "MITRAL STENOSIS cont" is not a case here
   if (letters !== letters.toUpperCase() && !(letters.length >= 10 && (letters.match(/[a-z]/g) ?? []).length <= 1)) return text;
   let first = true;
@@ -101,7 +104,9 @@ function cleanCharacters(raw) {
     if (frac) return `${frac[1]}${frac[2]} = ${plainFormula(frac[3].replace(/\{\{/g, "{").replace(/\}\}/g, "}").replace(/\\,/g, " "))}`;
     return l.replace(/^([^\\]*=[^\\]*)\\text\{.*$/, "$1");
   });
-  let t = String(raw ?? "").replace(/\r\n?/g, "\n");
+  let t = String(raw ?? "").replace(/\r\n?/g, "\n").replace(DOUBLED, "$1'")
+    // a short form cut in two: "Lamivudine (3T / C) **"
+    .replace(/(\([A-Z0-9]{2,3})\n{2,}([A-Z]\))/g, "$1$2").replace(/(\| \*\*[^*|\n]+?)[ \t]+\*\*(?=[ \t]*\|)/g, "$1**");
   // one PDF font wrote every letter 29 places too low and the space as code 3: "'RVHV\x03DUH" is "Doses are"
   // eslint-disable-next-line no-control-regex
   if (t.includes("\u0003")) t = t.replace(/[\u0003!-~]*\u0003[\u0003!-~]*/g, (run) => run.replace(/\\n/g, "\n").replace(/[\u0003-b]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 29)));
@@ -435,9 +440,41 @@ function settleHeadings(lines) {
   return out;
 }
 
+/** True when nearly every word of the first text is in the second one too. */
+function saysAgain(first, second) {
+  const have = new Set(second.toLowerCase().match(/[a-z0-9]{3,}/g) ?? []), asked = first.toLowerCase().match(/[a-z0-9]{3,}/g) ?? [];
+  return asked.filter((w) => !have.has(w)).length <= asked.length * 0.01;
+}
+
+/** A heading saved on one line with its whole list: "### Causes 1. Haemolysis 2. Cholestasis 3. …" or "### Pathway - Haem - Biliverdin". */
+function unrollHeading(l) {
+  const m = l.match(/^(#{1,6}\s+)(.*)$/);
+  if (!m || m[2].length < 40) return l;
+  const lead = m[2].match(/^(Summary|Key Points|Overview|Introduction)\s+(?:- )?(?=[A-Z][^\n]{60,})/);
+  if (lead && !/ - (?=\S)/.test(m[2].slice(lead[0].length))) return `${m[1]}${lead[1]}\n\n${m[2].slice(lead[0].length)}`;
+  const dashed = m[2].split(/\s+-\s+(?=\S)/);
+  if (dashed.length > 2 && dashed[0].length <= 90) return `${m[1]}${dashed[0]}\n\n${dashed.slice(1).map((x) => `- ${x}`).join("\n")}`;
+  const parts = [];
+  let rest = m[2];
+  for (let n = 1; ; n++) {
+    const at = rest.search(new RegExp(`\\s${n}\\.\\s+\\S`));
+    if (at < 0) break;
+    parts.push(rest.slice(0, at).trim());
+    rest = rest.slice(at + 1);
+  }
+  parts.push(rest.trim());
+  return parts.length > 3 && parts[0].length > 2 && parts[0].length <= 90 ? `${m[1]}${parts[0]}\n\n${parts.slice(1).join("\n")}` : l;
+}
+
 /** Headings an old generator glued to the text around them. */
 function splitHeadings(t) {
   return t
+    .replace(/^([ \t]*[-*][ \t]+)[-*•][ \t]+(?=\S)/gm, "$1")
+    // "### Types| Feature | HSV-1 |": the heading, then the first row of its table
+    .replace(/^(#{1,6}[ \t]+[^|\n]+?)[ \t]*\|[ \t]*([^\n]*\|)[ \t]*\n(?=[ \t]*\|)/gm, (_, head, row) => `${head.replace(/([a-z]{3})(?=[A-Z][a-z]+ )/, "$1\n\n")}\n\n| ${row}\n`)
+    .replace(/^(#{1,6}[ \t]+)([^#\n]{3,60})\n+(?=#{1,6}[ \t]+\2(?:[ \t][^\n]*)?$)/gm, "")
+    // several points on one line: "- **A**: … - **B**: …"
+    .replace(/^- [^\n]* - \*\*[^\n]*$/gm, (l) => l.replace(/[ \t]+- (?=\*\*[^*\n]+\*\*)/g, "\n- "))
     .replace(/^(#{1,6}[ \t]+[^\n]*?\S)[ \t]*(#{2,6}[ \t]+\S)/gm, "$1\n\n$2")
     .replace(/^(#{1,6}[ \t]+[^\n]*?\S)[ \t]*(#{2,6}[ \t]+\S)/gm, "$1\n\n$2")
     .replace(/^\s*[-*]\s+(#{2,4}\s+\S)/gm, "$1")
@@ -446,7 +483,8 @@ function splitHeadings(t) {
     .replace(/^(#{1,6}[ \t]+[^\n]{3,80}?[a-z)*])[-–][ \t]+(?=[A-Z*])/gm, "$1\n- ")
     .replace(/^(#{1,6}[ \t]+[^\n]{2,90}?(?:[a-z)?]|[a-z)]\*\*))(["“]?[A-Z][a-z]*[ ,'’][^\n]{40,})$/gm, "$1\n\n$2")
     .replace(/^(#{1,6}[ \t]+[^\n*]{3,90}?[A-Za-z)])(\*\*[A-Z0-9][^\n]*)$/gm, "$1\n\n$2")
-    .replace(/^(#{1,6}[ \t]+[^\n]{6,90}?)[ \t]*(\*\([^\n]{12,}\)\*)[ \t]*$/gm, "$1\n\n$2");
+    .replace(/^(#{1,6}[ \t]+[^\n]{6,90}?)[ \t]*(\*\([^\n]{12,}\)\*)[ \t]*$/gm, "$1\n\n$2")
+    .split("\n").map(unrollHeading).join("\n");
 }
 
 const QUESTION_KIND = /mcq|essay|paper|exam|question|bank|quiz|osce|spot/i;
@@ -518,6 +556,32 @@ function unrollTable(l) {
   return `${from > 0 && l.slice(0, from).trim() ? `${l.slice(0, from).trim()}\n\n` : ""}${rows.join("\n").replace(/\u0001/g, "\\|")}${tail ? `\n\n${tail}` : ""}`;
 }
 
+/** Choices saved on one line without spaces ("a) Bone marrowb) Thymusc) Spleen") get a line each. The words are not touched. */
+function splitChoices(l) {
+  if (isFixed(l) || isHeading(l) || !/b\)/.test(l)) return [l];
+  const cuts = [];
+  let from = 0;
+  for (const letter of "abcdefgh") {
+    let at = from, found = -1;
+    while ((at = l.indexOf(`${letter})`, at)) >= 0) {
+      const before = l.slice(cuts.length ? cuts[cuts.length - 1] : 0, at);
+      // "(ice)" closes a bracket and "(b)" names a part: neither starts a choice
+      if (!openBracket(before) && (cuts.length || at === 0 || /[^A-Za-z(]$/.test(before))) { found = at; break; }
+      at++;
+    }
+    if (found < 0) break;
+    cuts.push(found);
+    from = found + 2;
+  }
+  if (cuts.length < 3) return [l];
+  const parts = [l.slice(0, cuts[0]), ...cuts.map((c, i) => l.slice(c, cuts[i + 1]))];
+  // a "**" at the end of one part opens the bold of the next
+  for (let i = 0; i < parts.length - 1; i++) if (/\*\*\s*$/.test(parts[i]) && (parts[i].match(/\*\*/g) ?? []).length % 2) { parts[i] = parts[i].replace(/\*\*\s*$/, ""); parts[i + 1] = `**${parts[i + 1]}`; }
+  const last = parts.pop(), end = last.search(/\*{0,2}\s*(?:Correct |Model )?Answers?\s*[:：]/i);
+  parts.push(...(end > 0 ? [last.slice(0, end), last.slice(end)] : [last]));
+  return parts.map((x) => x.trim()).filter(Boolean).map((x) => x.replace(/^(\**)([a-h])\)\s*/, (_, b, c) => `${b}${c.toUpperCase()}. `));
+}
+
 /** Give a note real headings when it only has bold labels or very small ones, and break walls of text at the end of a sentence. */
 function layOut(lines) {
   // a whole passage stored as a heading is a passage
@@ -549,6 +613,46 @@ function layOut(lines) {
   });
 }
 
+/** A page written as HTML, in the plain layout every other note uses. */
+export function htmlToMarkdown(html) {
+  return String(html || "")
+      .replace(/<!--[\s\S]*?-->/g, "")
+      // the pictures of the paper stay pictures
+      .replace(/<figure\b[^>]*>([\s\S]*?)<\/figure>/gi, (m, inner) => {
+        const url = inner.match(/<img\b[^>]*?\ssrc=["'](https?:[^"'\s]+)["']/i)?.[1];
+        const caption = (inner.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1] ?? inner.match(/\salt=["']([^"']*)/i)?.[1] ?? "").replace(/<[^>]+>/g, " ").replace(/[[\]]/g, "").replace(/\s+/g, " ").trim();
+        return url ? `\n\n![${caption}](${url})\n\n` : m;
+      })
+      .replace(/<img\b([^>]*)>/gi, (_m, inner) => {
+        const url = inner.match(/\ssrc=["'](https?:[^"'\s]+)["']/i)?.[1];
+        return url ? `\n\n![${(inner.match(/\salt=["']([^"']*)/i)?.[1] ?? "").replace(/[[\]]/g, "")}](${url})\n\n` : " ";
+      })
+      // a table keeps its rows and its heading row
+      .replace(/<table\b[^>]*>([\s\S]*?)<\/table>/gi, (_m, inner) => {
+        const rows = [...inner.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((r) => [...r[1].matchAll(/<t[hd]\b[^>]*>([\s\S]*?)<\/t[hd]>/gi)].map((c) => c[1].replace(/<br\s*\/?>/gi, "; ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").replace(/\|/g, "/").trim())).filter((r) => r.length);
+        if (!rows.length) return "\n";
+        return `\n\n${[rows[0], rows[0].map(() => "---"), ...rows.slice(1)].map((r) => `| ${r.join(" | ")} |`).join("\n")}\n\n`;
+      })
+      .replace(/<ol\b[^>]*>([\s\S]*?)<\/ol>/gi, (m, inner) => { if (/<[ou]l\b/i.test(inner)) return m; let n = 0; return `\n${inner.replace(/<li\b[^>]*>\s*/gi, () => `${++n}. `)}\n`; })
+      .replace(/<(?:strong|b)\b[^>]*>/gi, "**")
+      .replace(/<\/(?:strong|b)>/gi, "**")
+      .replace(/<(?:em|i)\b[^>]*>/gi, "*")
+      .replace(/<\/(?:em|i)>/gi, "*")
+      .replace(/<code\b[^>]*>/gi, "`")
+      .replace(/<\/code>/gi, "`")
+      .replace(/<h([1-6])\b[^>]*>/gi, (_m, level) => "\n" + "#".repeat(Number(level)) + " ")
+      .replace(/<br\s*\/?\s*>|<hr\b[^>]*>/gi, "\n")
+      .replace(/<li\b[^>]*>/gi, "- ")
+      .replace(/<\/(?:p|div|section|article|h[1-6]|li|tr|blockquote|ul|ol|table)>/gi, "\n")
+      .replace(/<[^>]+>/g, "")
+      .replace(/&nbsp;/gi, " ")
+    .replace(/[ \t]+\n/g, "\n").replace(/\n[ \t]+/g, "\n")
+    .replace(/\n{3,}/g, "\n\n").trim();
+}
+
+/** An apostrophe that was saved twice: "the infant''s heart rate". */
+const DOUBLED = /([A-Za-z])''(?=(?:s|t|re|ll|ve|d|m)\b)/g;
+
 export function cleanNote(content, about = {}) {
   const src = String(content ?? "");
   if (!src.trim()) return src;
@@ -559,21 +663,32 @@ export function cleanNote(content, about = {}) {
     const caption = tag(inner.match(/<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1] ?? inner.match(/\salt=["']([^"']*)/i)?.[1] ?? "").replace(/[\[\]]/g, "");
     return url ? `\n\n![${caption}](${url})\n\n` : `\n${tag(inner)}\n`;
   }).replace(/<\/?figure[^>]*>/gi, "\n"), about);
-  if (/<\/(?:p|h[1-6]|table|section)>/i.test(src)) return src;
+  if (/<\/(?:p|h[1-6]|table|section)>/i.test(src)) {
+    // half a web page, half plain text with ## marks: one layout for both, or the marks show on the page
+    const text = src.replace(DOUBLED, "$1'");
+    return /^#{2,4}\s+\S/m.test(text) ? cleanNote(htmlToMarkdown(text), about) : text;
+  }
   const { kind = "" } = about, title = cleanNoteTitle(about.title);
   const paper = isQuestionPage(src, kind), raw = isRawSlides(src);
   let t = cleanCharacters(src.replace(/<\/?div[^>]*>/gi, "\n").replace(/<br\s*\/?>/gi, (_, at) => (/^\s*\|/.test(src.slice(src.lastIndexOf("\n", at) + 1, at)) ? "; " : "\n")));
   t = t.replace(/^(\s*)(https?:\/\/\S+\.(?:jpe?g|png|webp))\s*$/gim, "$1![Page of the original paper]($2)");
 
-  if (!paper) {
+  {
     // an old generator printed the whole note twice: once broken under "Key Points", once properly under "Detailed Notes"
     const cut = t.search(/^#{1,3}\s*Detailed Notes\s*(?:$|#)/im);
-    if (cut > 0 && /^\s*-\s+#{1,4}\s/m.test(t.slice(0, cut))) t = t.slice(cut).replace(/^#{1,3}\s*Detailed Notes\s*/i, "");
+    if (cut > 0 && /^\s*-\s+#{1,4}\s/m.test(t.slice(0, cut))) {
+      const first = t.slice(0, cut), rest = t.slice(cut).replace(/^#{1,3}\s*Detailed Notes\s*/i, ""), points = first.search(/^#{1,3}\s*Key Points\s*$/im);
+      if (!paper || saysAgain(first, rest)) t = rest;
+      else if (points > 0 && saysAgain(first.slice(points), first.slice(0, points) + rest)) t = first.slice(0, points) + rest; // the summary was said once only
+    }
   }
   t = splitHeadings(t.split("\n").map(unrollTable).join("\n"));
   if (/[\uf000-\uf0ff]/.test(t)) t = t.replace(/[\uf000-\uf0ff]/g, (c, at) => (/(?:^|\n)\s*$/.test(t.slice(Math.max(0, at - 12), at)) ? c : SYMBOL_FONT[c] ?? " "));
 
   let lines = t.split("\n").map((l) => l.replace(/[ \t]+$/, "")).filter((l) => /^#{1,4}\s*slide\s+\d+/i.test(l) || !isJunkLine(l, paper));
+  lines = lines.flatMap(splitChoices);
+  // choices and answers typed as bullets are still choices and answers
+  if (paper || lines.filter((l) => /^\s*- [a-e]\)\s/.test(l)).length >= 20) lines = lines.filter((l) => !/^\W*choices\W*$/i.test(l)).map((l) => l.replace(/^\s*- \**([a-e])\)\s+(?=\S)/, (_, c) => `${c.toUpperCase()}. `).replace(/^\s*- \*\*((?:Correct |Model )?Answer)\*\*\s*:/i, "**$1:**").replace(/^\s*- \*\*(Explanation|Evaluation|Rationale)\*\*\s*:/i, "Explanation:"));
   const known = knownWords(t);
   // the cover of an exam names the school, not the subject
   let seenLines = 0;
@@ -633,6 +748,8 @@ function finish(lines, known, paper) {
     .replace(/([a-zA-Z)])((?:Location|Site|Function|Purpose|Product|Definition): )/g, (m, a, b) => (a === "\n" ? m : `${a}\n\n${b}`))
     .replace(/(\*\*[^*\n]+?\*\*:|\*\*[^*\n]+?:\*\*)(?=[A-Za-z0-9(])/g, "$1 ")
     .replace(/[ \t]+([,;])(?=\s)/g, "$1")
+    // a colon inside a web address is written so that no later step takes it for punctuation
+    .replace(/(!?\[[^\]\n]*\]\()(https?:\/\/)([^)\s]+)\)/g, (m, name, a, b) => (name[0] === "!" ? m : `${name}${a}${b.replace(/:/g, "%3A")})`))
     .replace(/\([ \t]+(?=\S)/g, "(").replace(/([^\s|])[ \t]+\)/g, "$1)")
     .replace(/^([ ]*- .*)\n\n+(?=[ ]*- )/gm, "$1\n")
     .replace(/^(#{1,6}\s.*)\n(?=\S)/gm, "$1\n\n")
@@ -657,7 +774,7 @@ export function leadSentence(cleaned, max = 230) {
     if (h) { skip = /objectives?|outline|contents|references|key words|abbreviations/i.test(h[1]); if (!skip && /^##\s/.test(l)) topics.push(h[1].replace(/^\d+[.)]\s*/, "")); continue; }
     if (skip || isBlank(l) || isFixed(l) || /^\s*>|^\s*\*\*[^*]+\*\*:?\s*$/.test(l)) continue;
     const item = isItem(l), t = l.replace(/^\s*(?:[-*+]|\d{1,2}[.)])\s+/, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*+/g, "").replace(/\s+/g, " ").trim();
-    if (t.length < 50 || !/^[A-Z“"]/.test(t) || /[?:]$/.test(t) || isOption(t) || /^(?:by the end|at the end|describe|define|discuss|explain|list|outline|to (?:know|understand|describe)|answer|explanation|note|instructions|question|part \d|continuing|full guide|source|reference)\b/i.test(t) || numbersOf(t) > 6) continue;
+    if (t.length < 50 || !/^[A-Z“"]/.test(t) || /[?:]$/.test(t) || isOption(t) || /^(?:by the end|at the end|describe|define|discuss|explain|list|outline|to (?:know|understand|describe)|answer|explanation|note|instructions|question|part \d|continuing|full guide|source|reference)\b/i.test(t) || numbersOf(t) > 6 || / - .* - /.test(t)) continue;
     let out = t.replace(/^(?:definition|introduction|overview|summary)\s*:\s*(?=[A-Z])/i, "");
     if (t.length > max) { const cut = t.slice(0, max), end = cut.lastIndexOf(". "); out = end > 50 ? cut.slice(0, end + 1) : `${cut.replace(/[\s,;:(–-]+\S*$/, "")}…`; }
     if (!/[.!…)”"]$/.test(out)) out += ".";
