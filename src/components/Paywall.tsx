@@ -6,7 +6,7 @@ import { AccessPass, AccessPlan, PaymentSettings, issuePassForPayment, normalize
 import { useAuth } from "@/hooks/useAuth";
 import { signInWithGoogle } from "@/lib/social-auth";
 import { savePurchaseIntent } from "@/lib/purchase-intent";
-import { getSetting } from "@/lib/store";
+import { getSetting } from "@/lib/appSettings";
 
 /**
  * Paywall shown where the free portion of a page ends. Two ways in:

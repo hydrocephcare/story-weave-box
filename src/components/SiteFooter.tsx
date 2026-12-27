@@ -3,7 +3,6 @@ import { useEffect, useState, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, Mail, MessageCircle, Phone } from "lucide-react";
 import { useScopedYear } from "@/hooks/useMyYear";
-import { loadPublishedResources } from "@/components/RecentlyPublished";
 import { useTrack } from "@/lib/courseTrack";
 
 const STUDY = [
@@ -55,7 +54,7 @@ export default function SiteFooter() {
   useEffect(() => {
     if (!near) return;
     let on = true;
-    void loadPublishedResources().then((rows) => {
+    void import("@/components/RecentlyPublished").then((m) => m.loadPublishedResources()).then((rows) => {
       if (!on) return;
       const live = rows.filter((row) => row.year && row.year >= 1 && row.year <= 6)
         .map((row) => ({ slug: row.key, year: row.year as number, title: row.title, to: row.to, at: row.at }));

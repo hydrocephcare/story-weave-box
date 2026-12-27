@@ -1,7 +1,7 @@
 // Course outlines that the admin drops in (src/pages/AdminOutlineSync.tsx). The site reads them and tells every note, blog and topic
 // where it sits: "Year 4 · Semester 2 · Week 5 · Pancreatitis · Dr X". Stored in app_settings under "outline_sync".
 import { useEffect, useState } from "react";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 
 export interface OutlineRow { id: string; week: string; topic: string; lecturer: string; detail: string }
 export interface OutlineDoc { id: string; year: number; semester: string; unit: string; startDate: string; rows: OutlineRow[] }

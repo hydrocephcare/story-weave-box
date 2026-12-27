@@ -14,7 +14,7 @@ import { openAI } from "@/lib/aiEvents";
 import { isExamLike, resolveMcqSet, shuffleOptions, type McqSetRow } from "@/lib/mcqSet";
 import { examUnit, examYear, shortTitle } from "@/lib/examMeta";
 import { resourceSeoTitle } from "@/lib/resourceSeoTitle";
-import { getSetting } from "@/lib/store";
+import { getSetting } from "@/lib/appSettings";
 import { useAccess } from "@/lib/access";
 import { Paywall } from "@/components/Paywall";
 import { supabase } from "@/integrations/supabase/client";

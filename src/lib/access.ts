@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
-import { getSetting } from "@/lib/store";
+import { getSetting } from "@/lib/appSettings";
 import { useAuth } from "@/hooks/useAuth";
 import { loadSubscriptionMode, subscriptionsOn, useSubscriptionMode } from "@/lib/subscriptionMode";
 

@@ -1,6 +1,6 @@
 import { supabase } from "@/integrations/supabase/client";
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
-import { getSetting } from "@/lib/store";
+import { getSetting } from "@/lib/appSettings";
 
 async function getGeminiKeys(): Promise<{ geminiKey: string; geminiKeys: string[] }> {
   const [multiRaw, singleKey] = await Promise.all([

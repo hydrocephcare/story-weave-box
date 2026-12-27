@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Check, Copy, KeyRound, RefreshCw, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 import { useToast } from "@/hooks/use-toast";
 
 const SETTING = "mcp_publishing_token_hash";

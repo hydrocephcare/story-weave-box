@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Loader2, Save, ShieldCheck, Trash2, Plus, X } from "lucide-react";
-import { getSetting, saveSetting } from "@/lib/store";
+import { getSetting, saveSetting } from "@/lib/appSettings";
 import { supabase } from "@/integrations/supabase/client";
 import { AccessPlan, DEFAULT_PLANS, loadPaymentSettings } from "@/lib/access";
 import { DEFAULT_SITE_SETTINGS, loadSiteSettings } from "@/lib/site-settings";

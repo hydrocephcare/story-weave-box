@@ -74,7 +74,7 @@ export async function handleDataApiCache(request: Request, waitUntil?: (work: Pr
   };
 
   // a public list that is a little old is sent at once and renewed behind the reader; a signed-in copy is always read again
-  if (saved && waitUntil && plan.scope === "shared" && ageSeconds < 24 * 3600) {
+  if (saved && waitUntil && plan.scope === "shared" && ageSeconds < (table === "stories" ? 600 : 24 * 3600)) {
     waitUntil(read().catch(() => undefined));
     return serve(saved.clone(), "stale");
   }
