@@ -65,7 +65,9 @@ async function verifyWorkflow(req) {
     return payload.repository === REPOSITORY
       && payload.ref === "refs/heads/main"
       && WORKFLOW_REFS.has(String(payload.workflow_ref || ""))
-      && ["push", "schedule", "workflow_dispatch"].includes(String(payload.event_name));
+      && (["push", "schedule", "workflow_dispatch"].includes(String(payload.event_name))
+        // only the news desk also starts when another job on main ends
+        || (payload.event_name === "workflow_run" && String(payload.workflow_ref).includes("/news-desk.yml@")));
   } catch {
     return false;
   }

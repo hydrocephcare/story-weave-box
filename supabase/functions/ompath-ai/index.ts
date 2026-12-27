@@ -67,7 +67,7 @@ async function authenticateWorkflow(req:Request) {
   for(const workflow of workflows) {
     try {
       const {payload}=await jwtVerify(token,githubJwks,{issuer:"https://token.actions.githubusercontent.com",audience:workflow.audience});
-      if(payload.repository==="hydrocephcare/story-weave-box"&&payload.ref==="refs/heads/main"&&workflow.refs.has(String(payload.workflow_ref||""))&&workflow.events.includes(String(payload.event_name||"")))return true;
+      if(payload.repository==="hydrocephcare/story-weave-box"&&payload.ref==="refs/heads/main"&&workflow.refs.has(String(payload.workflow_ref||""))&&(workflow.events.includes(String(payload.event_name||""))||(payload.event_name==="workflow_run"&&String(payload.workflow_ref).includes("/news-desk.yml@"))))return true;
     } catch { /* try the other exact workflow audience */ }
   }
   return false;
