@@ -51,21 +51,17 @@ export default function UnlockPanel({ compact = false, bar = false }: { compact?
   const active = saved && new Date(saved.expires_at).getTime() > Date.now();
   if (bar) {
     return (
-      <div className="fixed inset-x-0 bottom-0 z-30 px-3 pb-3 sm:px-6" aria-label="Upload to unlock">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-3 rounded-2xl border border-border bg-card/95 p-3 shadow-[0_8px_30px_rgba(0,0,0,0.12)] backdrop-blur sm:flex-nowrap sm:p-4">
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground">{active ? <LockOpen className="h-5 w-5" aria-hidden /> : <Gift className="h-5 w-5" aria-hidden />}</span>
-          <div className="min-w-0 flex-1">
-            <p className="text-xl font-bold leading-none text-foreground">{active ? `Premium until ${new Date(saved!.expires_at).toLocaleDateString(undefined, { day: "numeric", month: "short" })}` : have >= NEEDED ? "14 days ready" : "0 days"}</p>
-            <div className="mt-1.5 flex items-center gap-2">
-              <span className="flex w-16 gap-1" aria-label={`${have} of ${NEEDED} papers accepted`}>{Array.from({ length: NEEDED }, (_, i) => <span key={i} className={`h-1.5 flex-1 rounded-full ${i < have || active ? "bg-primary" : "bg-muted"}`} />)}</span>
-              <span className="truncate rounded-full border border-border px-2.5 py-0.5 text-xs text-muted-foreground">Upload {NEEDED} papers for 14 days of Premium</span>
-            </div>
-            {!!status?.processing && <p className="mt-1 text-xs text-muted-foreground">Checking {status.processing} paper{status.processing > 1 ? "s" : ""}…</p>}
-            {message && <p role="status" className="mt-1 text-xs text-foreground">{message}</p>}
-          </div>
-          {have >= NEEDED && !active && <button type="button" onClick={claim} disabled={busy} className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground disabled:opacity-60">{busy ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : <LockOpen className="h-4 w-4" aria-hidden />} Unlock premium</button>}
+      <section aria-label="Upload to unlock">
+        <h2 className="font-serif text-2xl font-bold">{active ? "Premium is on" : have >= NEEDED ? "Your 14 days are ready" : "14 days of Premium"}</h2>
+        <p className="mt-1 text-sm text-muted-foreground">{active ? `Unlocked until ${new Date(saved!.expires_at).toLocaleDateString(undefined, { day: "numeric", month: "long" })}. Thank you for sharing.` : `Free, for ${NEEDED} new papers. Copies of papers already on the site do not count.`}</p>
+        <div className="mt-3 flex items-center gap-1.5" aria-label={`${have} of ${NEEDED} papers accepted`}>
+          {Array.from({ length: NEEDED }, (_, i) => <span key={i} className={`h-2 flex-1 rounded-full ${i < have || active ? "bg-primary" : "bg-muted"}`} />)}
+          {!active && <span className="ml-1.5 text-sm font-semibold tabular-nums">{have} of {NEEDED}</span>}
         </div>
-      </div>
+        {!!status?.processing && <p className="mt-2 text-sm text-muted-foreground">Checking {status.processing} paper{status.processing > 1 ? "s" : ""}…</p>}
+        {message && <p role="status" className="mt-2 text-sm text-foreground">{message}</p>}
+        {have >= NEEDED && !active && <button type="button" onClick={claim} disabled={busy} className="mt-3 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground disabled:opacity-60">{busy ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden /> : <LockOpen className="h-4 w-4" aria-hidden />} Unlock Premium</button>}
+      </section>
     );
   }
   return (

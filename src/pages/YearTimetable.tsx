@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import { BadgeCheck, CalendarDays, ChevronLeft, ChevronRight, ExternalLink, FolderOpen, Hospital, ZoomIn } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
 import registry from "@/data/libraries.json";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import PageBand from "@/components/PageBand";
 import ShareButton from "@/components/ShareButton";
 import { timetableMeta } from "@/lib/libraryMeta";
 import { updateMetaTags, SITE_URL } from "@/lib/seo";
@@ -34,73 +35,54 @@ export default function YearTimetable() {
   const hasLibrary = registry.libraries.some((l) => l.year === tt.year);
 
   return (
-    <div className="min-h-dvh bg-muted/20">
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-5xl px-5 py-10 sm:py-14">
-          <div className="flex flex-wrap items-start justify-between gap-4">
-            <div className="min-w-0 flex-1">
-              <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-primary"><CalendarDays className="h-4 w-4" /> {t.term} · {t.period}</p>
-              <h1 className="mt-2 font-serif text-3xl font-bold text-foreground sm:text-4xl">{meta.h1}</h1>
-              <p className="mt-2 text-sm text-muted-foreground">{tt.intake} · School of Medicine</p>
-            </div>
-            <ShareButton url={`${SITE_URL}${meta.path}`} title={meta.title} text={meta.shareText} />
-          </div>
-
-          <div className="mt-6 grid gap-3 sm:grid-cols-3">
-            {t.dates.map((d) => (
-              <div key={d.label} className="rounded-2xl border border-border bg-card px-4 py-3">
-                <p className="text-[10px] font-bold uppercase tracking-wider text-primary">{d.label}</p>
-                <p className="mt-0.5 font-serif text-lg font-bold text-foreground">{d.value}</p>
-              </div>
-            ))}
-          </div>
-
-          <nav aria-label="Choose a year" className="mt-6 flex flex-wrap gap-2">
-            {t.years.map((y) => (
-              <Link key={y.slug} to={`/timetable/${y.slug}`} aria-current={y.slug === tt.slug ? "page" : undefined} className={`rounded-full border px-4 py-1.5 text-sm font-bold transition-colors ${y.slug === tt.slug ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card text-foreground hover:border-primary/50"}`}>Year {y.year}</Link>
-            ))}
-          </nav>
-        </div>
-      </section>
-
-      <div className="mx-auto max-w-5xl space-y-8 px-5 py-8">
+    <div className="pb-16">
+      <PageBand
+        crumbs={[{ label: "Home", to: "/" }, { label: `Year ${tt.year}`, to: `/year/${tt.year}` }, { label: "Timetable" }]}
+        title={meta.h1} lead={`${t.term}, ${t.period}. ${tt.intake}, School of Medicine.`}
+        aside={<ShareButton url={`${SITE_URL}${meta.path}`} title={meta.title} text={meta.shareText} />}
+        links={t.years.map((y) => ({ to: `/timetable/${y.slug}`, label: `Year ${y.year}` }))} here={`/timetable/${tt.slug}`}
+      />
+      <div className="mx-auto max-w-6xl space-y-10 px-5 py-6 sm:py-8">
+        <dl className="grid border-t border-border sm:grid-cols-3 sm:gap-x-10">
+          {t.dates.map((d) => <div key={d.label} className="flex items-baseline justify-between gap-3 border-b border-border py-3 sm:block"><dt className="text-sm text-muted-foreground">{d.label}</dt><dd className="font-serif text-lg font-bold sm:text-xl">{d.value}</dd></div>)}
+        </dl>
         <section aria-labelledby="official-pages">
-          <h2 id="official-pages" className="font-serif text-xl font-bold text-foreground">The official timetable</h2>
-          <p className="mt-1 text-sm text-muted-foreground">Tap a page to enlarge it. {tt.year >= 4 ? "Clinical years rotate in groups — find your group and rotation in the grids." : "Find your group (A, B or C) in each grid."}</p>
+          <h2 id="official-pages" className="font-serif text-2xl font-bold">The official timetable</h2>
+          <p className="mt-1 text-sm text-muted-foreground">Tap a page to enlarge it. {tt.year >= 4 ? "Clinical years rotate in groups, so find your group and rotation in the grids." : "Find your group (A, B or C) in each grid."}</p>
           <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {tt.pages.map((p, i) => (
               <button key={p} type="button" onClick={() => setZoom(i)} className="group relative overflow-hidden rounded-xl border border-border bg-card text-left transition-all hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-[var(--shadow-elevated)]" aria-label={`Open page ${i + 1} of ${tt.pages.length}`}>
                 <img src={pageUrl(p)} alt={`Year ${tt.year} timetable, page ${i + 1} of ${tt.pages.length}`} loading={i < 4 ? "eager" : "lazy"} decoding="async" className="aspect-[22/17] w-full bg-white object-cover object-top" />
                 <span className="absolute right-2 top-2 inline-flex items-center gap-1 rounded-full bg-black/60 px-2 py-1 text-[10px] font-bold text-white opacity-0 transition-opacity group-hover:opacity-100"><ZoomIn className="h-3 w-3" /> Enlarge</span>
-                <span className="block px-3 py-2 text-[11px] font-semibold text-muted-foreground">Page {i + 1} of {tt.pages.length}</span>
+                <span className="block px-3 py-2 text-sm font-semibold text-muted-foreground">Page {i + 1} of {tt.pages.length}</span>
               </button>
             ))}
           </div>
-          <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground">Source: {t.source}. Lecturers’ personal phone numbers are left out. Timetables can change, so confirm with your department or the notice board.</p>
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Source: {t.source}. Lecturers’ personal phone numbers are left out. Timetables can change, so confirm with your department or the notice board.</p>
         </section>
 
         {yearPapers.length > 0 && (
-          <section aria-labelledby="papers-for-trimester" className="rounded-2xl border border-primary/30 bg-primary/5 p-4">
-            <h2 id="papers-for-trimester" className="font-serif text-xl font-bold text-foreground">Past papers for this trimester</h2>
+          <section aria-labelledby="papers-for-trimester">
+            <h2 id="papers-for-trimester" className="font-serif text-2xl font-bold">Past papers for this trimester</h2>
             <p className="mt-1 text-sm text-muted-foreground">{TRIMESTER_LABEL[nowTrimester]}. {yearPapers.length} Year {tt.year} past paper{yearPapers.length === 1 ? "" : "s"} from this part of the year, with answers, so you can practise what this trimester's units have asked.</p>
-            <ul className="mt-3 grid gap-1.5 sm:grid-cols-2">
-              {yearPapers.map((p) => <li key={p.slug}><Link to={`/notes/${p.slug}`} className="block rounded-lg border border-border bg-card px-3 py-2 text-sm font-semibold text-foreground hover:border-primary/50 hover:text-primary">{p.title}<span className="block text-[11px] font-medium text-muted-foreground">{p.paper.satLabel} · {p.unit}</span></Link></li>)}
+            <ul className="mt-3 grid border-t border-border sm:grid-cols-2 sm:gap-x-10">
+              {yearPapers.map((p) => <li key={p.slug} className="border-b border-border"><Link to={`/notes/${p.slug}`} className="block py-3 text-[15px] font-semibold hover:text-primary">{p.title}<span className="block text-sm font-normal text-muted-foreground">{p.paper.satLabel} · {p.unit}</span></Link></li>)}
             </ul>
-            <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs font-bold"><Link to={`/papers?trim=${nowTrimester}`} className="text-primary hover:underline">All trimester {nowTrimester} papers</Link><Link to="/papers?view=coverage" className="text-primary hover:underline">Topics asked and not yet asked</Link></p>
+            <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold"><Link to={`/papers?trim=${nowTrimester}`} className="text-primary hover:underline">All trimester {nowTrimester} papers</Link><Link to="/papers?view=coverage" className="text-primary hover:underline">Topics asked and not yet asked</Link></p>
           </section>
         )}
 
         {schedules.length > 0 && (
           <section aria-labelledby="text-timetable">
-            <h2 id="text-timetable" className="font-serif text-xl font-bold text-foreground">Text version</h2>
+            <h2 id="text-timetable" className="font-serif text-2xl font-bold">Text version</h2>
             <p className="mt-1 text-sm text-muted-foreground">Easy to read on a phone and to search. Entries follow the order of the official grid.</p>
-            {tt.year === 4 && <p className="mt-2 flex items-center gap-2 rounded-xl bg-primary/5 p-3 text-xs text-muted-foreground"><Hospital className="h-4 w-4 shrink-0 text-primary" /> Year 4 clinical rotations take place at Thika Level 5 Hospital.</p>}
+            {tt.year === 4 && <p className="mt-1 text-sm text-muted-foreground">Year 4 clinical rotations take place at Thika Level 5 Hospital.</p>}
             <div className="mt-4 space-y-3">
               {schedules.map((table) => (
                 <details key={table.label} className="overflow-hidden rounded-2xl border border-border bg-card" open={schedules.length === 1}>
                   <summary className="cursor-pointer px-4 py-3 text-sm font-bold text-foreground">{table.label}</summary>
                   <div className="overflow-x-auto border-t border-border">
-                    <table className="w-full min-w-[640px] border-collapse text-xs">
+                    <table className="w-full min-w-[640px] border-collapse text-sm">
                       <thead><tr className="bg-muted/50 text-left"><th className="p-2">Day</th><th className="p-2">Group</th><th className="p-2">Sessions (in time order)</th></tr></thead>
                       <tbody>
                         {table.rows.map((row, i) => (
@@ -121,32 +103,25 @@ export default function YearTimetable() {
 
         {staff.length > 0 && (
           <section aria-labelledby="teaching-staff">
-            <h2 id="teaching-staff" className="font-serif text-xl font-bold text-foreground">Teaching staff this trimester</h2>
-            <div className="mt-3 flex flex-wrap gap-2">{staff.map((n) => <span key={n} className="rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium">{n}</span>)}</div>
+            <h2 id="teaching-staff" className="font-serif text-2xl font-bold">Teaching staff this trimester</h2>
+            <p className="mt-2 leading-relaxed text-muted-foreground">{staff.join(", ")}.</p>
           </section>
         )}
 
-        <section className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {hasLibrary && (
-            <Link to={`/library/year-${tt.year}`} className="group flex items-center gap-3 rounded-2xl border-2 border-primary/30 bg-primary/5 p-4 transition-colors hover:bg-primary/10">
-              <FolderOpen className="h-6 w-6 text-primary" />
-              <span><span className="block font-serif text-lg font-bold text-foreground">Year {tt.year} notes &amp; past papers</span><span className="block text-xs text-muted-foreground">Slides, textbooks and past papers, sorted by subject</span></span>
-            </Link>
-          )}
-          {tt.year <= 4 && (
-            <Link to={`/course-outlines/year-${tt.year}`} className="group flex items-center gap-3 rounded-2xl border-2 border-primary/30 bg-primary/5 p-4 transition-colors hover:bg-primary/10">
-              <ExternalLink className="h-6 w-6 text-primary" />
-              <span><span className="block font-serif text-lg font-bold text-foreground">Course outlines &amp; tracker</span><span className="block text-xs text-muted-foreground">Tick off topics as you revise</span></span>
-            </Link>
-          )}
+        <section>
+          <h2 className="font-serif text-2xl font-bold">For Year {tt.year}</h2>
+          <ul className="mt-3 grid border-t border-border sm:grid-cols-2 sm:gap-x-10">
+            {[hasLibrary && { to: `/library/year-${tt.year}`, title: "Notes and past papers", text: "Slides, textbooks and past papers, sorted by subject" }, tt.year <= 4 && { to: `/course-outlines/year-${tt.year}`, title: "Course outlines", text: "Tick off topics as you revise" }, { to: `/year/${tt.year}`, title: `Everything for Year ${tt.year}`, text: "Units, MCQs, cards and exams" }].map((l) => l && (
+              <li key={l.to} className="border-b border-border"><Link to={l.to} className="group flex items-center justify-between gap-3 py-3.5"><span><span className="block font-semibold group-hover:text-primary">{l.title}</span><span className="block text-sm text-muted-foreground">{l.text}</span></span><ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-primary" aria-hidden /></Link></li>
+            ))}
+          </ul>
         </section>
-
-        <p className="flex items-center justify-center gap-1.5 pb-4 text-center text-xs font-bold text-primary"><BadgeCheck className="h-3.5 w-3.5" /> {registry.credit} · {registry.brand}</p>
+        <p className="text-sm text-muted-foreground">{registry.credit}</p>
       </div>
 
       <Dialog open={zoom !== null} onOpenChange={(o) => { if (!o) setZoom(null); }}>
         <DialogContent className="flex max-h-[94dvh] w-[96vw] max-w-6xl flex-col gap-2 overflow-hidden p-3 sm:p-4">
-          <DialogTitle className="pr-8 text-sm font-bold">Year {tt.year} timetable — page {(zoom ?? 0) + 1} of {tt.pages.length}</DialogTitle>
+          <DialogTitle className="pr-8 text-sm font-bold">Year {tt.year} timetable, page {(zoom ?? 0) + 1} of {tt.pages.length}</DialogTitle>
           <DialogDescription className="sr-only">Enlarged page of the official timetable</DialogDescription>
           {zoom !== null && (
             <div className="min-h-0 flex-1 overflow-auto rounded-lg border border-border bg-white">
