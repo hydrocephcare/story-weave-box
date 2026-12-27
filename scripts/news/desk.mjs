@@ -9,7 +9,7 @@ import { stage } from "../workflows/outcome.mjs";
 
 const look = process.argv.includes("--look");
 const guideRun = process.argv.includes("--guide");
-const MOST = Number(process.env.NEWS_PER_RUN || 4), DAY_LIMIT = Number(process.env.NEWS_PER_DAY || 24), DAY_GOAL = Number(process.env.NEWS_DAY_GOAL || 12);
+const MOST = Number(process.env.NEWS_PER_RUN || 4), DAY_LIMIT = Number(process.env.NEWS_PER_DAY || 24), DAY_GOAL = Number(process.env.NEWS_DAY_GOAL || 18);
 const AGENT = { "User-Agent": "Mozilla/5.0 (compatible; OmpathStudyNews/1.0; +https://www.ompathstudy.com)", Accept: "application/rss+xml, application/atom+xml, application/xml, application/json, text/html;q=0.8, */*;q=0.5" };
 // Used when nothing fits the story itself, so that every report has a picture of its own.
 const ALWAYS = ["hospital ward Africa", "medical laboratory scientist microscope", "health clinic Kenya", "vaccination clinic", "blood sample laboratory", "stethoscope doctor patient"];
