@@ -27,10 +27,25 @@ const sourceKind = () => {
   } catch { return "direct"; }
 };
 
+/** A page is counted once its reader does something. Robots open a page and leave without touching it, and they had swollen the visitor count to thousands a week. */
+let touched = false;
+const waiting: (() => void)[] = [];
+const whenTouched = (work: () => void) => { if (touched) work(); else if (waiting.length < 20) waiting.push(work); };
+if (typeof window !== "undefined") {
+  const signs = ["pointerdown", "pointermove", "touchstart", "keydown", "wheel"] as const;
+  const first = (event: Event) => {
+    if (!event.isTrusted) return;
+    touched = true;
+    signs.forEach((name) => window.removeEventListener(name, first));
+    waiting.splice(0).forEach((work) => work());
+  };
+  signs.forEach((name) => window.addEventListener(name, first, { passive: true }));
+}
+
 let off = false;
 let lastHeartbeatAt = 0;
 async function send(beat: boolean, path: string) {
-  if (off || isBot() || document.visibilityState === "hidden") return;
+  if (off || !touched || isBot() || document.visibilityState === "hidden") return;
   const now = Date.now();
   if (beat && now - lastHeartbeatAt < 20_000) return;
   if (beat) lastHeartbeatAt = now;
@@ -71,11 +86,11 @@ export function useVisitCounter() {
     const now = Date.now();
     if (last.current.path === pathname && now - last.current.at < 20_000) return;
     last.current = { path: pathname, at: now };
-    void send(false, pathname);
+    whenTouched(() => void send(false, pathname));
     if (pathname.startsWith("/year/") || pathname.startsWith("/library/") || pathname.startsWith("/course-outlines") || pathname.startsWith("/dental/")) {
-      void trackEngagement("course_open");
+      whenTouched(() => void trackEngagement("course_open"));
     } else if (pathname.startsWith("/blog/") || pathname.startsWith("/topic/") || pathname.startsWith("/notes/") || pathname.startsWith("/mcqs/") || pathname.startsWith("/flashcards/") || pathname.startsWith("/papers/") || pathname.startsWith("/books/")) {
-      void trackEngagement("resource_open");
+      whenTouched(() => void trackEngagement("resource_open"));
     }
   }, [pathname]);
   useEffect(() => {

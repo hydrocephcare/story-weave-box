@@ -33,7 +33,7 @@ export default async function handler(req, res) {
   if (name === "mcq-quality-fix") return mcqQualityFix(req, res);
 
   // api/sitemap.js fetches this endpoint with GET; browser-side function calls use POST.
-  if (["initiate-paystack", "check-payment", "access-code"].includes(name)) {
+  if (["initiate-paystack", "check-payment", "access-code", "payment-health"].includes(name)) {
     return paystackHandler(req, res, name);
   }
 

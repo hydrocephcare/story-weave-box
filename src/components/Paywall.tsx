@@ -210,7 +210,8 @@ export function Paywall({
       : ""; 
     if (!internationalPhone) { setState("error"); setMessage("Use an international number starting with +country code."); return; }
     if (user && internationalPhone) {
-      await supabase.auth.updateUser({ data: { payment_phone: internationalPhone, payment_country: resolvedCountry } });
+      // Only remembers the number for next time: a failure here must never stop the payment.
+      try { await supabase.auth.updateUser({ data: { payment_phone: internationalPhone, payment_country: resolvedCountry } }); } catch { /* not saved */ }
     }
     setState("sending"); setMessage("");
     const { data, error } = await supabase.functions.invoke("initiate-paystack", {
@@ -230,7 +231,7 @@ export function Paywall({
       setMessage(data?.error || error?.message || "We could not start your payment. Please try again.");
       return;
     }
-    if (hostedCheckout || selectedMethod === "card") {
+    if (data.checkout_url || hostedCheckout || selectedMethod === "card") {
       if (!data.checkout_url) { setState("error"); setMessage("A secure checkout link was not returned. Please try again."); return; }
       window.location.assign(data.checkout_url);
       return;

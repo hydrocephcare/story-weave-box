@@ -1,0 +1,19 @@
+name: Payment check
+
+on:
+  schedule:
+    - cron: "30 5 * * 1"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask for a checkout page the way a student would
+        env:
+          OLI_CRON_SECRET: ${{ secrets.OLI_CRON_SECRET }}
+        run: |
+          answer=$(curl -sS --max-time 60 -X POST "https://www.ompathstudy.com/api/neon-functions?name=payment-health" \
+            -H "Authorization: Bearer $OLI_CRON_SECRET" -H "Content-Type: application/json" -d '{}')
+          echo "$answer"
+          echo "$answer" | jq -e '.ok == true' > /dev/null || { echo "::error::Students cannot pay right now. See the line above."; exit 1; }

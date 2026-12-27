@@ -66,7 +66,7 @@ export default async function handler(req,res) {
     }
     const status=String(txn.status||"").toLowerCase();
     if(status==="success") {
-      await sql.query("UPDATE public.payments SET payment_status='completed',updated_at=now() WHERE id=$1 AND payment_status='pending'",[payment.id]);
+      await sql.query("UPDATE public.payments SET payment_status='completed',failure_reason=NULL,updated_at=now() WHERE id=$1 AND payment_status<>'completed'",[payment.id]);
       const issued=await issueGrant();
       return send(res,200,{success:true,status:"completed",reference,grant_issued:issued});
     }

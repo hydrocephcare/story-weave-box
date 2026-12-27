@@ -65,6 +65,16 @@ async function verifyWithPaystack(reference, secret) {
   const body = await response.json().catch(() => ({}));
   return response.ok && body.status === true ? body.data : null;
 }
+const markFailed = (sql, reference, reason) => sql.query("UPDATE public.payments SET payment_status='failed',failure_reason=$2,updated_at=now() WHERE transaction_id=$1 AND payment_status='pending'", [reference, String(reason || "").slice(0, 240)]);
+async function askPaystack(path, secret, payload) {
+  const response = await fetch("https://api.paystack.co/" + path, {
+    method: payload ? "POST" : "GET",
+    headers: { Authorization: "Bearer " + secret, "Content-Type": "application/json", Accept: "application/json" },
+    ...(payload ? { body: JSON.stringify(payload) } : {}),
+  });
+  const result = await response.json().catch(() => ({}));
+  return { ok: response.ok && result.status === true, data: result.data, message: String(result.message || `Paystack answered ${response.status}`).slice(0, 240) };
+}
 async function initiate(req, res) {
   const user = await userFromRequest(req);
   if (!user) return out(res, 401, { success: false, error: "Sign in again before paying." });
@@ -97,7 +107,7 @@ async function initiate(req, res) {
 
   const enabled = await sql.query("SELECT value FROM public.app_settings WHERE key = 'paystack_enabled' LIMIT 1");
   if (String(enabled[0]?.value || "").toLowerCase() !== "true") return out(res, 503, { success: false, error: "Online payments are temporarily unavailable." });
-  const reference = "OMP-" + randomBytes(16).toString("hex").toUpperCase();
+  let reference = "OMP-" + randomBytes(16).toString("hex").toUpperCase();
   let callback = "https://www.ompathstudy.com/";
   try {
     const u = new URL(String(b.return_url || ""));
@@ -122,20 +132,30 @@ async function initiate(req, res) {
       ? { ...(method === "card" ? { channels: ["card"] } : {}), callback_url: callbackUrl.toString() }
       : { mobile_money: { phone, provider: method === "mpesa" ? "mpesa" : "atl" } })
   };
-  const response = await fetch("https://api.paystack.co/" + (method === "card" || method === "paystack" ? "transaction/initialize" : "charge"), {
-    method: "POST",
-    headers: { Authorization: "Bearer " + secret, "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(payload)
-  });
-  const result = await response.json().catch(() => ({}));
-  if (!response.ok || result.status !== true) {
-    await sql.query("UPDATE public.payments SET payment_status='failed',updated_at=now() WHERE transaction_id=$1 AND payment_status='pending'", [reference]);
-    return out(res, 502, { success: false, error: String(result.message || "Paystack could not start the payment.").slice(0, 240) });
+  const hosted = method === "card" || method === "paystack";
+  let result = await askPaystack(hosted ? "transaction/initialize" : "charge", secret, payload);
+  let onPage = hosted;
+  if (!result.ok && !hosted) {
+    // The direct phone prompt was refused. The same payment can still be made on Paystack's own page, so open that instead of giving up.
+    // The refused reference may be used up, so the row moves to a fresh one.
+    console.error("Paystack phone prompt refused:", result.message);
+    const next = "OMP-" + randomBytes(16).toString("hex").toUpperCase();
+    await sql.query("UPDATE public.payments SET transaction_id=$2,provider_txn_id=$3,failure_reason=$4,updated_at=now() WHERE transaction_id=$1", [reference, next, "paystack:" + next, ("Phone prompt refused: " + result.message).slice(0, 240)]);
+    reference = next;
+    callbackUrl.searchParams.set("paystack_ref", next);
+    const { mobile_money: _phonePrompt, ...rest } = payload;
+    result = await askPaystack("transaction/initialize", secret, { ...rest, reference: next, callback_url: callbackUrl.toString(), metadata: { ...payload.metadata, cancel_action: callbackUrl.toString() + "&paystack_cancel=1" } });
+    onPage = true;
   }
-  if (method === "card" || method === "paystack") {
+  if (!result.ok) {
+    console.error("Paystack refused to start a payment:", result.message);
+    await markFailed(sql, reference, result.message);
+    return out(res, 502, { success: false, error: result.message });
+  }
+  if (onPage) {
     const url = String(result.data?.authorization_url || "");
     if (!/^https:\/\/checkout\.paystack\.com\//i.test(url)) {
-      await sql.query("UPDATE public.payments SET payment_status='failed',updated_at=now() WHERE transaction_id=$1 AND payment_status='pending'", [reference]);
+      await markFailed(sql, reference, "No checkout address returned");
       return out(res, 502, { success: false, error: "Paystack did not return a valid secure checkout URL." });
     }
     return out(res, 200, { success: true, method, currency, amount, pricing_country: detectedCountry, transaction_id: reference, checkout_url: url });
@@ -151,19 +171,19 @@ async function checkPayment(req, res) {
   const rows = await sql.query("SELECT id,amount,currency,payment_status,transaction_id,provider_txn_id,mpesa_code FROM public.payments WHERE transaction_id=$1 AND user_id=$2 LIMIT 1", [reference, user.id]);
   const payment = rows[0];
   if (!payment || !String(payment.provider_txn_id || "").startsWith("paystack:")) return out(res, 404, { success: false, error: "Payment not found.", status: "not_found" });
-  if (payment.payment_status !== "pending") return out(res, 200, { success: true, status: payment.payment_status, mpesa_code: payment.mpesa_code || null });
+  if (payment.payment_status === "completed") return out(res, 200, { success: true, status: "completed", mpesa_code: payment.mpesa_code || null });
   const secret = process.env.PAYSTACK_SECRET_KEY || "";
   if (!secret) return out(res, 503, { success: false, error: "Paystack verification is not configured." });
   const txn = await verifyWithPaystack(reference, secret);
-  if (!txn || String(txn.reference || "") !== reference) return out(res, 200, { success: true, status: "pending" });
+  if (!txn || String(txn.reference || "") !== reference) return out(res, 200, { success: true, status: payment.payment_status });
   if (Number(txn.amount) !== Math.round(Number(payment.amount) * 100) || String(txn.currency || "").toUpperCase() !== String(payment.currency || "KES").toUpperCase()) {
     return out(res, 409, { success: false, error: "The verified payment amount or currency does not match the recorded checkout." });
   }
   const status = String(txn.status || "").toLowerCase();
   if (status === "success" || status === "failed") {
     const updated = await sql.query(
-      "UPDATE public.payments SET payment_status=$1,mpesa_code=COALESCE($2,mpesa_code),updated_at=now() WHERE id=$3 AND payment_status='pending' RETURNING payment_status,mpesa_code",
-      [status === "success" ? "completed" : "failed", txn.reference || null, payment.id]
+      "UPDATE public.payments SET payment_status=$1,mpesa_code=COALESCE($2,mpesa_code),failure_reason=$4,updated_at=now() WHERE id=$3 AND payment_status<>'completed' RETURNING payment_status,mpesa_code",
+      [status === "success" ? "completed" : "failed", status === "success" ? txn.receipt_number || null : null, payment.id, status === "success" ? null : String(txn.gateway_response || "Payment failed").slice(0, 240)]
     );
     return out(res, 200, { success: true, status: updated[0]?.payment_status || (status === "success" ? "completed" : "failed"), mpesa_code: updated[0]?.mpesa_code || null });
   }
@@ -174,6 +194,67 @@ async function findGrant(sql, code) {
   if (!key) return null;
   const rows = await sql.query("SELECT * FROM public.access_grants WHERE regexp_replace(upper(code),'[^A-Z0-9]','','g')=$1 LIMIT 1", [key]);
   return rows[0] || null;
+}
+async function issueGrant(sql, payment, user) {
+  const find = async () => (await sql.query("SELECT * FROM public.access_grants WHERE payment_id=$1 LIMIT 1", [payment.id]))[0] || null;
+  const existing = await find();
+  if (existing) return existing;
+  const setting = await sql.query("SELECT value FROM public.app_settings WHERE key='access_plans' LIMIT 1");
+  let plans = [];
+  try { plans = JSON.parse(String(setting[0]?.value || "[]")); } catch {}
+  // Only the plan that was paid for counts, never one named by the browser.
+  const plan = plans.find((p) => p && p.id === String(payment.package_type || "annual"));
+  if (!plan) return null;
+  const inserted = await sql.query(
+    "INSERT INTO public.access_grants(code,plan,scope,expires_at,payment_id,phone_number,amount,allow_download,redeem_count,email,user_id,currency) VALUES($1,$2,'all',$3,$4,$5,$6,$7,0,$8,$9,$10) ON CONFLICT (payment_id) WHERE payment_id IS NOT NULL DO NOTHING RETURNING *",
+    [newCode(), plan.id, addPlanDuration(plan), payment.id, payment.phone_number, Number(payment.amount || 0), plan.download !== false, user.email, user.id, String(payment.currency || "KES").toUpperCase()]
+  );
+  return inserted[0] || await find();
+}
+/** Someone paid but closed the page before it was confirmed: ask Paystack again when they come back, and give them their pass. */
+async function recoverPaid(sql, user) {
+  const secret = process.env.PAYSTACK_SECRET_KEY || "";
+  if (!secret) return null;
+  const rows = await sql.query("SELECT * FROM public.payments WHERE user_id=$1 AND provider_txn_id LIKE 'paystack:%' AND created_at>now()-interval '3 days' AND (payment_status='pending' OR (payment_status='completed' AND NOT EXISTS (SELECT 1 FROM public.access_grants g WHERE g.payment_id=payments.id))) ORDER BY created_at DESC LIMIT 3", [user.id]);
+  for (const payment of rows) {
+    try {
+      if (payment.payment_status !== "completed") {
+        const txn = await verifyWithPaystack(payment.transaction_id, secret);
+        if (!txn || String(txn.reference || "") !== payment.transaction_id || String(txn.status || "").toLowerCase() !== "success") continue;
+        if (Number(txn.amount) !== Math.round(Number(payment.amount) * 100) || String(txn.currency || "").toUpperCase() !== String(payment.currency || "KES").toUpperCase()) continue;
+        await sql.query("UPDATE public.payments SET payment_status='completed',failure_reason=NULL,updated_at=now() WHERE id=$1", [payment.id]);
+      }
+      const grant = await issueGrant(sql, payment, user);
+      if (grant) return grant;
+    } catch (error) { console.error("Payment recovery failed:", error); }
+  }
+  return null;
+}
+/** Asks Paystack for a checkout page the way a student would. Nobody is charged: the page is never opened. */
+async function health(req, res) {
+  const want = process.env.OLI_CRON_SECRET || "";
+  const got = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "").trim();
+  if (!want || got !== want) return out(res, 401, { error: "Unauthorized." });
+  const secret = process.env.PAYSTACK_SECRET_KEY || "";
+  const sql = db();
+  const rows = await sql.query("SELECT key,value FROM public.app_settings WHERE key IN ('paystack_enabled','subscriptions_enabled','access_plans')");
+  const setting = Object.fromEntries(rows.map((r) => [r.key, r.value]));
+  let plan = null;
+  try { plan = JSON.parse(String(setting.access_plans || "[]"))[0]; } catch {}
+  const ask = async (channels, currency, amount) => {
+    const r = await askPaystack("transaction/initialize", secret, { email: "payment-check@ompathstudy.com", amount: String(Math.round(amount * 100)), currency, metadata: { source: "ompathstudy-check" }, ...(channels ? { channels } : {}) });
+    return { ok: r.ok && /^https:\/\/checkout\.paystack\.com\//i.test(String(r.data?.authorization_url || "")), message: r.message };
+  };
+  const price = Number(plan?.price) || 0, usd = Number(plan?.internationalPrice) || 21;
+  const checks = secret ? {
+    any: await ask(null, "KES", price),
+    phone: await ask(["mobile_money"], "KES", price),
+    card: await ask(["card"], "KES", price),
+    international: await ask(["card"], "USD", usd),
+  } : {};
+  const switchedOn = String(setting.paystack_enabled || "") === "true", subscriptions = String(setting.subscriptions_enabled || "") === "true";
+  const ready = !!checks.any?.ok;
+  return out(res, 200, { ready, switched_on: switchedOn, subscriptions, live_key: secret.startsWith("sk_live_"), ok: ready && (!subscriptions || switchedOn), checks });
 }
 async function accessCode(req, res) {
   const sql = db();
@@ -205,6 +286,7 @@ async function accessCode(req, res) {
       const rows = await sql.query("SELECT * FROM public.access_grants WHERE lower(email)=lower($1) ORDER BY expires_at DESC LIMIT 1", [user.email]);
       grant = rows[0] || null;
     }
+    if (user && (!grant || new Date(grant.expires_at).getTime() <= Date.now())) grant = (await recoverPaid(sql, user)) || grant;
     if (!grant && body.code) {
       const candidate = await findGrant(sql, body.code);
       if (candidate && (!candidate.user_id || candidate.user_id === user?.id) && (!candidate.email || candidate.email.toLowerCase() === user?.email)) grant = candidate;
@@ -233,32 +315,9 @@ async function accessCode(req, res) {
     const payment = payments[0];
     if (!payment) return out(res, 404, { success: false, error: "Payment not found." });
     if (payment.payment_status !== "completed") return out(res, 200, { success: false, error: "Payment not completed.", status: payment.payment_status });
-    const existingRows = await sql.query("SELECT code,plan,expires_at,allow_download FROM public.access_grants WHERE payment_id=$1 LIMIT 1", [payment.id]);
-    if (existingRows[0]) {
-      const g = existingRows[0];
-      return out(res, 200, { success: true, code: g.code, plan: g.plan, expires_at: g.expires_at, allow_download: g.allow_download !== false });
-    }
-    const setting = await sql.query("SELECT value FROM public.app_settings WHERE key='access_plans' LIMIT 1");
-    let plans = [];
-    try { plans = JSON.parse(String(setting[0]?.value || "[]")); } catch {}
-    const planId = String(body.plan || payment.package_type || "annual");
-    const plan = plans.find((p) => p && p.id === planId);
-    if (!plan) return out(res, 400, { success: false, error: "The purchased plan is no longer configured. Contact support." });
-    const code = newCode();
-    const inserted = await sql.query(
-      "INSERT INTO public.access_grants(code,plan,scope,expires_at,payment_id,phone_number,amount,allow_download,redeem_count,email,user_id,currency) VALUES($1,$2,'all',$3,$4,$5,$6,$7,0,$8,$9,$10) ON CONFLICT (payment_id) WHERE payment_id IS NOT NULL DO NOTHING RETURNING code,plan,expires_at,allow_download",
-      [code, plan.id, addPlanDuration(plan), payment.id, payment.phone_number, Number(payment.amount || 0), plan.download !== false, user.email, user.id, String(payment.currency || "KES").toUpperCase()]
-    );
-    if (inserted[0]) {
-      const g = inserted[0];
-      return out(res, 200, { success: true, code: g.code, plan: g.plan, expires_at: g.expires_at, allow_download: g.allow_download !== false });
-    }
-    const raced = await sql.query("SELECT code,plan,expires_at,allow_download FROM public.access_grants WHERE payment_id=$1 LIMIT 1", [payment.id]);
-    if (raced[0]) {
-      const g = raced[0];
-      return out(res, 200, { success: true, code: g.code, plan: g.plan, expires_at: g.expires_at, allow_download: g.allow_download !== false });
-    }
-    return out(res, 500, { success: false, error: "Could not issue a subscription pass." });
+    const g = await issueGrant(sql, payment, user);
+    if (!g) return out(res, 500, { success: false, error: "Could not issue a subscription pass. Contact support." });
+    return out(res, 200, { success: true, code: g.code, plan: g.plan, expires_at: g.expires_at, allow_download: g.allow_download !== false });
   }
   return out(res, 400, { error: "Unknown access-code action." });
 }
@@ -269,6 +328,7 @@ export default async function handler(req, res, name = "") {
   if (req.method !== "POST") return out(res, 405, { error: "Method not allowed." });
   try {
     if (action === "initiate-paystack") return await initiate(req, res);
+    if (action === "payment-health") return await health(req, res);
     if (action === "check-payment") return await checkPayment(req, res);
     if (action === "access-code") return await accessCode(req, res);
     return out(res, 404, { error: "Unknown payment action." });
