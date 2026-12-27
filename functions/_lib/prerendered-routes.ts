@@ -13,6 +13,8 @@ const PRERENDERED_ROOTS = [
   "/hospitality",
   "/social",
   "/science",
+  // the research hub, written out by scripts/research/prerender-research.mjs
+  "/research",
 ] as const;
 
 /**
