@@ -285,7 +285,7 @@ export function useAccess() {
 
   // Restore a subscription from the signed-in account on every browser and account change.
   useEffect(() => {
-    if (authLoading || !user) return;
+    if (authLoading || !user || navigator.onLine === false) return; // without internet the pass on this phone counts until it ends
     let active = true;
     const accountKey = `${user.id}:${user.email || ""}`;
     linkedAccountCache = null;

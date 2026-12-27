@@ -3,6 +3,10 @@ import { supabase } from "@/integrations/supabase/client";
 
 const SETTINGS_CACHE_TTL_MS = 5 * 60_000;
 const settingsCache = new Map<string, { value: string; expiresAt: number }>();
+/** The last answer for each setting, for when the internet does not answer: prices and locks must not change because a phone is offline. */
+const KEPT = "ompath_settings_kept";
+const kept = (): Record<string, string> => { try { return JSON.parse(localStorage.getItem(KEPT) || "{}") ?? {}; } catch { return {}; } };
+const keepSetting = (key: string, value: string) => { try { const all = kept(); if (all[key] !== value && value.length < 5000) localStorage.setItem(KEPT, JSON.stringify({ ...all, [key]: value })); } catch { /* storage blocked */ } };
 const settingsInflight = new Map<string, Promise<string>>();
 
 export async function getSetting(key: string): Promise<string> {
@@ -22,14 +26,16 @@ export async function getSetting(key: string): Promise<string> {
     if (result.error) {
       const stale = settingsCache.get(key);
       console.warn(`Setting "${key}" could not be refreshed (HTTP ${status || "network"}); ${stale ? "using the last known value" : "will retry on the next read"}.`);
-      return stale?.value || "";
+      return stale?.value || kept()[key] || "";
     }
     const value = result.data?.value || "";
     settingsCache.set(key, { value, expiresAt: Date.now() + SETTINGS_CACHE_TTL_MS });
+    keepSetting(key, value);
     return value;
   })();
   settingsInflight.set(key, request);
   try { return await request; }
+  catch (error) { const last = kept()[key]; if (last !== undefined) return last; throw error; }
   finally { if (settingsInflight.get(key) === request) settingsInflight.delete(key); }
 }
 

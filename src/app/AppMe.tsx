@@ -6,6 +6,8 @@ import AppList from "./AppList";
 import { Switch } from "@/components/ui/switch";
 import { openReadingTools } from "@/components/AccessibilityTools";
 import { useAuth } from "@/hooks/useAuth";
+import SavedYearRow from "@/app/SavedYearRow";
+import { forget } from "@/lib/savedYear";
 import { useMyYear } from "@/hooks/useMyYear";
 import { appOutdated, appVersion, onApp, tellApp } from "@/lib/phoneApp";
 
@@ -51,6 +53,7 @@ export default function AppMe() {
         { to: year ? `/timetable/year-${year}` : "/timetable", label: "Timetable", icon: CalendarDays },
         { to: "/account", label: "Subscription", icon: CreditCard },
       ]} />
+      <SavedYearRow year={year ?? 1} />
       <AppList title="App settings" rows={[
         { label: "Daily reminder", detail: note || (reminder ? `Every day at ${reminder}` : "Off"), icon: BellRing, end: (
           <select aria-label="Reminder time" value={reminder} onChange={(e) => tellApp("reminder-set", { time: e.target.value })} className="h-11 rounded-lg border border-border bg-background px-2 text-[15px] font-semibold">
@@ -59,7 +62,7 @@ export default function AppMe() {
           </select>) },
         { label: "Dark mode", icon: Moon, end: <Switch checked={dark} onCheckedChange={(on) => setTheme(on ? "dark" : "light")} aria-label="Dark mode" /> },
         { label: "Reading tools", detail: "Text size, contrast, read aloud", icon: Accessibility, onClick: openReadingTools },
-        { label: "Clear saved pages", detail: "Frees space. Your account keeps your progress.", icon: Trash2, onClick: () => tellApp("clear") },
+        { label: "Clear saved pages", detail: "Frees space. Your account keeps your progress.", icon: Trash2, onClick: () => { void forget(""); window.dispatchEvent(new Event("ompath:saved-year")); tellApp("clear"); } },
       ]} />
       <AppList title="More" rows={[
         { to: "/news", label: "Health news", icon: Newspaper },

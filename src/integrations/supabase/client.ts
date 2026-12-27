@@ -65,7 +65,8 @@ const retryTransientRead: typeof fetch = async (input, init) => {
   if (fresh) return fresh;
 
   // While the data API is confirmed sick, fail fast instead of adding more load.
-  if (Date.now() < cooldownUntil) return lastGood() ?? coolingDownResponse();
+  const offline = typeof navigator !== "undefined" && navigator.onLine === false; // the service worker may still hold the answer
+  if (!offline && Date.now() < cooldownUntil) return lastGood() ?? coolingDownResponse();
 
   const key = `${url}|${headerOf(input, init, "authorization")}|${headerOf(input, init, "apikey")}`;
   const inflight = inflightReads.get(key);
@@ -89,7 +90,7 @@ const retryTransientRead: typeof fetch = async (input, init) => {
 
   const request = (async (): Promise<Response> => {
     let response: Response | null = null;
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for (let attempt = offline ? 2 : 0; attempt < 3; attempt++) {
       try {
         response = await send();
       } catch (error) {
@@ -112,6 +113,7 @@ const retryTransientRead: typeof fetch = async (input, init) => {
       if (attempt === 2) break;
       await sleep(400 * (attempt + 1));
     }
+    if (offline) transientFailures = 0;
     if (transientFailures >= 3) {
       cooldownUntil = Date.now() + cooldownMs;
       cooldownMs = Math.min(cooldownMs * 2, 120_000);
@@ -131,7 +133,7 @@ const retryTransientRead: typeof fetch = async (input, init) => {
 const guestFirst = (withToken: typeof fetch): typeof fetch => async (input, init) => {
   const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
   const method = String(init?.method || (typeof Request !== "undefined" && input instanceof Request ? input.method : "GET")).toUpperCase();
-  if (method === "GET" && typeof location !== "undefined" && /^https?:/.test(location.origin) && url.startsWith(NEON_DATA_API_URL + "/") && isGuest()) {
+  if (method === "GET" && typeof location !== "undefined" && /^https?:/.test(location.origin) && url.startsWith(NEON_DATA_API_URL + "/") && (isGuest() || navigator.onLine === false)) {
     const parsed = new URL(url);
     if (readPlan(parsed.pathname.split("/rest/v1/")[1] || "", parsed.searchParams, "")?.scope === "shared") {
       const response = await retryTransientRead(input, init);

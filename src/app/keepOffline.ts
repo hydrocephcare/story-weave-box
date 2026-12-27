@@ -1,3 +1,7 @@
+import { siteRows, siteRpc } from "@/lib/site-data";
+import { getPublishedArticleSummaries } from "@/lib/store";
+import { saveYear, savedInfo, type SavedInfo } from "@/lib/savedYear";
+
 /** Makes the app open without internet: the screens a student uses most are saved on the phone after the first start, with whatever this first page loaded. */
 const SCREENS = [
   () => import("@/app/AppHome"), () => import("@/app/AppPractice"), () => import("@/app/AppMe"), () => import("@/pages/Blog"), () => import("@/pages/BlogPost"),
@@ -8,10 +12,31 @@ const SAVE = /^\/(assets\/|api\/(data-cache|site-data))|\.(webp|png|jpe?g|svg|wo
 
 export const worthSaving = (href: string, origin: string) => { try { const u = new URL(href); return u.origin === origin && SAVE.test(u.pathname); } catch { return false; } };
 
+/** The lists behind the tabs, so a saved year can be found and not only opened from a link. Asked for in exactly the way the pages ask. */
+const lists = (year: number) => Promise.allSettled([
+  siteRpc("exam_catalog"), siteRpc("category_counts"), siteRows("flashcard_sets", "id,title,slug,category,created_at,cards__len"),
+  getPublishedArticleSummaries(), getPublishedArticleSummaries(`Year ${year}`),
+]);
+
+export async function saveForStudy(year: number, progress?: (percent: number) => void): Promise<SavedInfo> {
+  const info = await saveYear(year, progress);
+  void lists(year).then(keepOffline);
+  return info;
+}
+
+/** On Wi-Fi the student's year is saved, and renewed twice a week, without asking. On mobile data they decide in the Me tab. */
+export async function saveYearQuietly(year: number | null): Promise<void> {
+  const line = (navigator as Navigator & { connection?: { type?: string; saveData?: boolean } }).connection;
+  if (!year || !navigator.onLine || line?.type !== "wifi" || line.saveData) return;
+  const info = await savedInfo();
+  if (info?.year === year && Date.now() - info.at < 3 * 86_400_000) return;
+  await saveForStudy(year).catch(() => undefined);
+}
+
 export async function keepOffline(): Promise<void> {
   if (!("serviceWorker" in navigator) || !("caches" in window) || !navigator.onLine) return;
   try {
-    await navigator.serviceWorker.ready;
+    await Promise.race([navigator.serviceWorker.ready, new Promise((_, stop) => window.setTimeout(() => stop(new Error("no service worker")), 15000))]);
     await Promise.allSettled(SCREENS.map((load) => load()));
     const cache = await caches.open(CACHE);
     const saved = await cache.keys();

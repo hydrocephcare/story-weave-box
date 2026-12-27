@@ -38,18 +38,18 @@ export default function LearnerProfileGate() {
   const [country, setCountry] = useState("");
 
   useEffect(() => {
-    if (authLoading || !user || isAdmin) { setOpen(false); return; }
+    if (authLoading || !user || isAdmin || navigator.onLine === false) { setOpen(false); return; }
     let alive = true;
     setChecking(true);
     (supabase as any).from("profiles").select("display_name,university,course,study_year,onboarding_completed").eq("user_id", user.id).maybeSingle()
-      .then(({ data }) => {
+      .then(({ data, error }) => {
         if (!alive) return;
         setName(data?.display_name || String(user.user_metadata?.full_name || ""));
         setUniversity((data as any)?.university || "");
         setCourse((data as any)?.course || "MBChB / MBBS / MD — Medicine & Surgery");
         setYear((data as any)?.study_year ? String((data as any).study_year) : "");
         const snoozed = Date.now() - Number(localStorage.getItem("ompath_profile_gate_snoozed_at") || 0) < 86400000;
-        setOpen(!(data as any)?.onboarding_completed && !snoozed);
+        setOpen(!error && !(data as any)?.onboarding_completed && !snoozed); // no answer is not an empty profile
       })
       .finally(() => { if (alive) setChecking(false); });
     return () => { alive = false; };
