@@ -219,9 +219,13 @@ function quotaSpent(provider, keys, models) {
   return Object.assign(new Error(provider + " quota is used up on every key."), { status: 429, retryAfterMs: Math.min(...waits) });
 }
 
-// NVIDIA answers short jobs quickly but often runs out of time on a long draft, so only
-// short scheduled work starts there. Long drafts use the shared Groq keys first.
-const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens <= 2500;
+// Measured on 27 Dec 2026: these models write 45 to 80 tokens a second, so a page part of up to 3500 tokens is
+// done in under a minute. Scheduled work of that size starts here; longer drafts use the shared Groq keys first.
+const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens <= 3500;
+// How much of the caller's time scheduled work may spend here before Groq gets its turn.
+const NVIDIA_SHARE = 0.75;
+// The large model writes fuller pages and is the faster of the two; the small one stands in when it is busy.
+const NVIDIA_DEFAULT_MODELS = "nvidia/nemotron-3.5-super-vl-120b-a12b,nvidia/nemotron-3.5-lightning-30b-a3b";
 
 /**
  * Drafting on NVIDIA's hosted models: first choice for scheduled workflows, backup
@@ -241,7 +245,7 @@ function noteNvidiaTimeout(model) {
 
 export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 5000, plain = false, temperature = 0.3 } = {}) {
   const keys = providerKeys(env, "NVIDIA");
-  const models = String(env.NVIDIA_MODELS ?? "nvidia/nemotron-3.5-lightning-30b-a3b,qwen/qwen4-35b-a3b").split(",").map((m) => m.trim()).filter(Boolean);
+  const models = String(env.NVIDIA_MODELS ?? NVIDIA_DEFAULT_MODELS).split(",").map((m) => m.trim()).filter(Boolean);
   const content = plain || /\bjson\b/i.test(prompt) ? String(prompt) : prompt + "\n\nReturn the response as valid JSON.";
   const start = keys.length ? turn++ % keys.length : 0;
   const deadline = Date.now() + timeoutMs;
@@ -253,8 +257,10 @@ export async function askNvidia(prompt, { env = {}, fetchImpl = fetch, timeoutMs
       const left = deadline - Date.now();
       if (left <= 0) return null;
       const controller = new AbortController();
-      // each model gets its own slice, so a slow first model cannot use up the time the second one needs
-      const timer = setTimeout(() => controller.abort(), Math.min(left, Math.max(8000, Math.ceil(timeoutMs / models.length))));
+      // The first model gets most of the time, enough to finish a page part. An equal split was too short for either
+      // of them: nearly every attempt was cut off. What is left is for the next model.
+      const share = model === models[models.length - 1] ? left : left * 0.7;
+      const timer = setTimeout(() => controller.abort(), Math.min(left, Math.max(8000, Math.ceil(share))));
       try {
         // These are "thinking" models: left alone they can spend the whole token budget
         // reasoning and return no page at all, so thinking is switched off for drafting.
@@ -441,7 +447,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
 
   // The gateway runtime itself executes provider calls locally inside Supabase.
   if (nvidiaFirst(keyRole, maxTokens)) {
-    const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs: timeoutMs * 0.4, maxTokens, plain, temperature });
+    const drafted = await askNvidia(prompt, { env, fetchImpl, timeoutMs: timeoutMs * NVIDIA_SHARE, maxTokens, plain, temperature });
     if (drafted) return { ...drafted, providerUsed: "groq" };
   }
   let lastErr = new Error("No working Groq or Gemini provider is configured.");
@@ -598,7 +604,7 @@ export async function askGroqDirect(prompt, options = {}) {
   const bulk = nvidiaFirst(options.keyRole, options.maxTokens ?? 5000);
   if (bulk) {
     // Leave Groq enough of the caller's time if NVIDIA is slow today.
-    const drafted = await askNvidia(prompt, { ...options, timeoutMs: (options.timeoutMs ?? 50000) * 0.4 });
+    const drafted = await askNvidia(prompt, { ...options, timeoutMs: (options.timeoutMs ?? 50000) * NVIDIA_SHARE });
     if (drafted) return drafted;
   }
   // A long page written by the small model comes out thin and is rejected, wasting the call.
@@ -786,8 +792,8 @@ export async function generateGroqTopicPage({ name, category, context, choices, 
       const remaining = budget - (Date.now() - startedAt);
       if (remaining < (attempt ? 16000 : 4000)) { if (last) return last; throw new Error("Topic drafting ran out of time."); }
       const { text, model } = await askGroqDraft(buildPrompt({ name, category, context, choices, fixes: note ? [...fixes, note] : fixes, part }), {
-        // The fast model is tried first; a part it wrote too thinly is rewritten by the larger one.
-        env: attempt && !env?.NVIDIA_MODELS ? { ...env, NVIDIA_MODELS: "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-lightning-30b-a3b" } : env, fetchImpl, timeoutMs: remaining, maxTokens,
+        // A part one model wrote too thinly is rewritten by another.
+        env: attempt && !env?.NVIDIA_MODELS ? { ...env, NVIDIA_MODELS: "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-super-vl-120b-a12b" } : env, fetchImpl, timeoutMs: remaining, maxTokens,
       });
       const json = extractJson(text);
       if (!json) {
