@@ -1,162 +1,499 @@
 {
  "medical": true,
- "title": "Labour and Its Complications",
+ "clinicalScope": "Labour in women presenting to low‑resource obstetric units in East Africa",
  "subject": "Obstetrics & gynaecology",
- "summary": "Labour is the physiological process of uterine contractions leading to delivery. In low‑resource settings, abnormal patterns, obstructed labour and fetal compromise are common and require prompt recognition and management.",
+ "summary": "Labour is the physiological process of uterine contractions that lead to delivery of the baby and placenta. In East African hospitals the focus is on recognising normal progress and identifying abnormal patterns such as prolonged first stage, obstructed labour, and fetal compromise.",
  "aka": [
-  "Parturition",
-  "Delivery"
+  "Parturition"
+ ],
+ "glance": [
+  {
+   "a": "Stages",
+   "b": "Three stages: dilation, delivery, placental expulsion"
+  },
+  {
+   "a": "Key sign",
+   "b": "Regular painful contractions with cervical dilatation ≥4 cm"
+  },
+  {
+   "a": "Abnormal pattern",
+   "b": "Prolonged first stage >20 h nulliparous, >14 h multiparous"
+  },
+  {
+   "a": "Management tool",
+   "b": "Partograph to plot cervical change and contraction intensity"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Labour is defined as regular uterine contractions causing progressive cervical dilatation and effacement, culminating in birth of the fetus and placenta.",
+   "h": "Definition and classification",
+   "p": "Labour is the coordinated uterine activity that results in cervical dilatation, fetal descent and delivery. It is classified by stage and by pattern of progress.",
    "b": [
-    "Cervical dilatation ≥ 4 cm with regular contractions",
-    "Effacement ≥ 80 % and descent of presenting part"
+    "Stage 1: from regular contractions to full cervical dilatation (10 cm); stage 2: delivery of fetus; stage 3: delivery of placenta",
+    "Active phase of stage 1 begins at ≥4 cm dilatation with contraction intensity >200 mU/min",
+    "Normal labour follows a predictable curve of cervical change plotted on a partograph",
+    "Abnormal labour includes prolonged, arrested, obstructed or dysfunctional patterns",
+    "Classification distinguishes spontaneous labour from induced labour, but management principles are similar"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The first stage is divided into latent (0‑3 cm) and active (≥4 cm) phases; the second stage ends with delivery of the infant; the third stage ends with placental delivery.",
+   "h": "Epidemiology",
+   "p": "In Kenya and neighbouring East African countries, most deliveries occur in health facilities, yet obstructed and prolonged labour remain common causes of maternal morbidity.",
    "b": [
-    "Active first stage: ≥4 cm dilatation, > 200 mU/min contraction intensity",
-    "Prolonged first stage: > 20 h nulliparous, > 14 h multiparous",
-    "Prolonged second stage: > 3 h nulliparous, > 2 h multiparous"
+    "Maternal mortality from obstructed labour accounts for ~10 % of all obstetric deaths in Kenya",
+    "Rural districts report higher rates of prolonged first stage due to delayed presentation",
+    "Primigravidae are most at risk for prolonged first stage, multiparous women for obstructed labour",
+    "Malpresentation (breech, transverse) occurs in 3–5 % of births, increasing risk of labour abnormality",
+    "Seasonal spikes in labour complications coincide with malaria transmission, which can cause anaemia and uterine fatigue"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Abnormal labour patterns arise from uterine, fetal or maternal factors. In East Africa, obstructed labour from malpresentation and pelvic mismatch is most frequent.",
+   "h": "Aetiology and risk factors",
+   "p": "Abnormal labour results from uterine, fetal or pelvic factors that impede the normal progression of cervical dilatation and fetal descent.",
    "b": [
-    "Uterine inertia (hypotonic or hypertonic)",
-    "Malpresentation/malposition (breech, transverse)",
-    "Pelvic disproportion (small pelvis, large baby)",
-    "Maternal infection (e.g., chorioamnionitis, malaria)",
-    "Maternal medical disease (e.g., severe anaemia, sickle cell)",
-    "Previous uterine scar (risk of rupture)"
+    "Uterine inertia: weak or uncoordinated contractions often after prolonged oxytocin use",
+    "Cephalopelvic disproportion: fetal head size > maternal pelvic inlet, common with maternal malnutrition",
+    "Malpresentation: breech, face or transverse lie limits descent and increases arrest risk",
+    "Maternal fatigue, severe anaemia or dehydration reduces effective contraction strength",
+    "Obstructing lesions such as fibroids, uterine scar or pelvic mass impede fetal passage"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Women report regular painful contractions, progressive cervical change, and fetal descent. In abnormal labour, contractions may be weak, absent, or overly intense, and progress stalls.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The cascade from a precipitating factor to clinical signs links uterine activity, cervical change and fetal wellbeing.",
    "b": [
-    "Weak, infrequent contractions → hypotonic uterine inertia",
-    "Very strong, frequent contractions → hypertonic uterine inertia",
-    "No cervical change after 2 h of adequate contractions → arrest of dilatation",
-    "Fetal distress signs: abnormal heart rate, meconium‑stained fluid"
+    "Weak contractions lower intra‑uterine pressure; cervical dilatation progresses slowly, seen as <1 cm/hour on partograph",
+    "Reduced dilatation leads to prolonged labour, causing maternal exhaustion and rising heart rate",
+    "Fetal head remains high; ultrasound shows absent descent, and fetal heart rate may develop late decelerations",
+    "Maternal dehydration lowers plasma volume, further weakening contractions and creating a vicious cycle",
+    "Persistent obstruction raises intra‑uterine pressure, causing uterine rupture risk and maternal abdominal pain"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Assess labour progress clinically; adjunct tests help when resources allow.",
+   "h": "Pathology and organ changes",
+   "p": "Labour is uterine contractions that dilate the cervix and deliver the baby and placenta. The uterus contracts, the cervix effaces and dilates, and the vagina and birth canal stretch.",
+   "b": [
+    "Uterine myometrium contracts rhythmically to push the fetus downward and dilate the cervix.",
+    "Cervix thins (effacement) and opens (dilatation) under contraction pressure and fetal head pressure.",
+    "Lower uterine segment forms and thins as the upper segment contracts and retracts after each contraction.",
+    "Placenta separates from the uterine wall after birth and is delivered as the afterbirth.",
+    "Vagina and perineum stretch and may tear during delivery of the baby.",
+    "Uterus contracts after delivery to compress placental site vessels and limit bleeding."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Normal labour begins with regular painful contractions and a show, then progresses through cervical dilatation and fetal descent. The patient may feel pelvic pressure and an urge to push in the second stage.",
+   "b": [
+    "Regular painful uterine contractions that become stronger, longer and closer together over time.",
+    "Blood-stained mucus discharge called a show as the cervical plug is expelled.",
+    "Rupture of membranes with clear or meconium-stained liquor leaking from the vagina.",
+    "Progressive cervical dilatation and effacement with descent of the presenting part.",
+    "Strong urge to bear down and push once the cervix is fully dilated.",
+    "Placental separation with a gush of blood and lengthening of the umbilical cord."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about contraction pattern, membrane rupture, bleeding, fetal movements and previous births. Examine general condition, abdomen, contractions, fetal heart and perform a sterile vaginal assessment when indicated.",
+   "b": [
+    "Record contraction frequency, duration and strength in every ten minutes.",
+    "Ask whether membranes ruptured and note liquor colour, amount and time.",
+    "Check for vaginal bleeding, fever, foul discharge and reduced fetal movements.",
+    "Palpate abdomen to identify lie, presentation, position, engagement and estimated size.",
+    "Auscultate fetal heart rate regularly during contractions and between contractions.",
+    "Perform sterile vaginal examination to assess cervical dilatation, effacement, station and caput."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm labour progress, fetal wellbeing and maternal condition. Results guide whether labour can continue or needs intervention.",
    "t": [
     {
      "a": "Partograph",
-     "b": "Is labour progressing within normal limits? → Plotting cervical dilatation, fetal heart, and maternal vitals; alerts when action line crossed"
+     "b": "Plots cervical dilatation against time; alerts if dilatation crosses the alert line or fails to move."
     },
     {
-     "a": "Fetal heart rate monitoring (pinard or Doppler)",
-     "b": "Is the fetus tolerating labour? → Baseline 110‑160 bpm, variability, decelerations; abnormal patterns trigger intra‑uterine resuscitation or delivery"
+     "a": "Vaginal examination",
+     "b": "Answers how many centimetres the cervix is dilated and whether the head is descending."
     },
     {
-     "a": "Maternal vitals (BP, temperature, pulse)",
-     "b": "Is there maternal compromise? → Hypertension, fever, tachycardia guide urgent interventions"
+     "a": "Fetal heart auscultation",
+     "b": "A normal fetal heart rate reassures; decelerations or bradycardia suggest fetal compromise."
     },
     {
-     "a": "Urine dipstick for protein/ketones",
-     "b": "Is pre‑eclampsia or dehydration present? → +protein suggests pre‑eclampsia; ketones indicate inadequate intake"
+     "a": "Liquor inspection",
+     "b": "Clear liquor is reassuring; meconium-stained or foul liquor suggests fetal distress or infection."
     },
     {
-     "a": "Ultrasound (if available)",
-     "b": "Is fetal presentation or placental location abnormal? → Confirms breech, transverse lie, placenta previa"
+     "a": "Maternal pulse, blood pressure and temperature",
+     "b": "Detects maternal distress, sepsis or hypertensive problems during labour."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition prevents maternal and fetal mortality.",
+   "h": "Differential diagnosis",
+   "p": "Labour is uterine contractions causing cervical change and delivery. Abnormal labour may arise from uterine, cervical, fetal or maternal mechanical problems.",
    "b": [
-    "Uterine rupture: sudden severe pain, loss of fetal station, abnormal fetal heart rate",
-    "Obstructed labour: prolonged second stage, maternal exhaustion, fetal distress",
-    "Severe postpartum haemorrhage after delivery of placenta",
-    "Maternal sepsis: fever, tachycardia, foul‑smelling amniotic fluid"
+    "Prolonged latent phase: contractions without cervical progress beyond expected time limits.",
+    "Arrest of dilatation: cervix stops dilating despite adequate contractions over a set period.",
+    "Arrest of descent: presenting part stops moving down despite adequate contractions and pushing.",
+    "Obstructed labour: strong contractions with no progress due to cephalopelvic disproportion or malpresentation.",
+    "Malpresentation or malposition: breech, transverse lie, occiput posterior or face presentation causing difficult descent.",
+    "Uterine hypertonicity or tachysystole: too frequent or overly strong contractions risking fetal compromise.",
+    "Uterine inertia: weak or infrequent contractions causing slow cervical change.",
+    "Cervical dystocia: cervix fails to efface or dilate despite adequate contractions."
+   ],
+   "t": [
+    {
+     "a": "Partograph",
+     "b": "Plots cervical dilatation, descent, contractions and fetal heart against time to identify abnormal labour."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, support the mother and fetus, and monitor closely.",
+   "h": "Severity and staging",
+   "p": "Labour is staged by cervical dilatation, descent and contraction pattern. Abnormal labour is classified by duration and progress.",
    "b": [
-    "Hypotonic inertia: augment with oxytocin infusion, ensure adequate hydration, treat infection",
-    "Obstructed labour: reposition, manual rotation, or operative delivery (forceps/vacuum) if skilled; otherwise emergency caesarean section"
+    "Latent phase: onset of regular contractions to 4 cm dilatation.",
+    "Active first stage: 4 cm to full dilatation, expected rate at least 1 cm per hour in nulliparous women.",
+    "Prolonged first stage: more than 20 hours in nulliparous or more than 14 hours in multiparous women.",
+    "Prolonged second stage: more than 2 hours without epidural or more than 3 hours with epidural in nulliparous women.",
+    "Arrest disorders: no cervical change or descent for a defined period despite adequate contractions.",
+    "Obstructed labour: no progress despite strong contractions, often with maternal exhaustion, dehydration and fetal distress."
+   ],
+   "t": [
+    {
+     "a": "Partograph alert line",
+     "b": "Indicates expected normal progress; crossing it signals need for reassessment and possible intervention."
+    },
+    {
+     "a": "Partograph action line",
+     "b": "Four hours to the right of alert line; requires specific management decision such as transfer, augmentation or caesarean section."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After delivery, assess for complications and counsel on future pregnancies.",
+   "h": "Management, step by step",
+   "p": "Assess mother and fetus, plot progress on a partograph, and treat the cause of abnormal labour.",
    "b": [
-    "Monitor uterine tone and bleeding for 2 h postpartum",
-    "Screen for anaemia, treat with iron and folic acid",
-    "Educate on birth spacing, nutrition, and antenatal care attendance",
-    "Identify women with previous obstructed labour for elective caesarean in future"
+    "Monitor maternal pulse, blood pressure, temperature, urine output and contractions every 30 minutes.",
+    "Monitor fetal heart rate every 30 minutes in the first stage and every 5 minutes in the second stage.",
+    "Ensure hydration and empty bladder regularly to improve contractions and fetal descent.",
+    "Correct anaemia, dehydration and infection before considering augmentation or delivery.",
+    "Augment labour with oxytocin if contractions are inadequate and there is no obstruction or fetal distress.",
+    "Perform caesarean section for obstructed labour, failed induction, fetal distress or failed progress despite adequate contractions.",
+    "Prepare for neonatal resuscitation if fetal compromise or prolonged obstructed labour is present."
+   ],
+   "t": [
+    {
+     "a": "Vaginal examination",
+     "b": "Assesses cervical dilatation, effacement, station, caput, moulding and position of presenting part."
+    },
+    {
+     "a": "Contractions by palpation",
+     "b": "Assesses frequency, duration and strength to decide whether labour is hypotonic, normal or hypertonic."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguish labour from pre‑term labour, false labour (Braxton‑Hicks), and prodromal labour.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Oxytocin is the main drug for labour augmentation. Ergometrine is used after delivery to control bleeding.",
    "b": [
-    "Braxton‑Hicks: irregular, non‑progressive contractions, no cervical change",
-    "Pre‑term labour: contractions before 37 weeks gestation",
-    "Prodromal labour: early cervical effacement without true dilatation"
+    "Oxytocin acts on uterine oxytocin receptors to increase intracellular calcium and cause rhythmic myometrial contraction.",
+    "It is given intravenously because oral oxytocin is destroyed in the gut and has no useful effect.",
+    "Oxytocin is metabolised in the liver and kidneys and has a half-life of only a few minutes.",
+    "Adverse effects include uterine hyperstimulation, fetal distress, water retention and hyponatremia at high infusion rates.",
+    "Contraindications include obstructed labour, fetal distress, malpresentation and previous uterine scar where augmentation is unsafe.",
+    "Oxytocin may interact with anaesthetics and other uterotonics, increasing risk of hypotension or uterine rupture.",
+    "Monitor contraction frequency, duration, intensity, fetal heart rate and maternal fluid balance during infusion."
+   ],
+   "t": [
+    {
+     "a": "Oxytocin",
+     "b": "First-line uterotonic for labour augmentation; requires continuous fetal and contraction monitoring."
+    },
+    {
+     "a": "Ergometrine",
+     "b": "Used after delivery for uterine atony; contraindicated in hypertension and pre-eclampsia."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Be aware of limitations of bedside tools in low‑resource settings.",
+   "h": "Complications and red flags",
+   "p": "Labour is uterine contractions that open the cervix and deliver the baby. Abnormal labour means slow progress, obstruction, or distress to mother or baby.",
    "b": [
-    "Partograph may appear normal if cervical checks are missed; always re‑measure",
-    "Fetal heart auscultation can miss late decelerations; consider intermittent Doppler if possible",
-    "Urine dipstick protein can be false‑negative in dilute urine; repeat if suspicion remains"
+    "Prolonged first stage: more than 20 hours in first birth or more than 14 hours in later births.",
+    "Prolonged second stage: more than 2 hours without epidural or more than 3 hours with epidural.",
+    "Obstructed labour: contractions continue but the baby cannot descend despite adequate contractions.",
+    "Fetal distress: abnormal fetal heart rate or meconium-stained liquor suggesting hypoxia.",
+    "Uterine rupture: sudden severe abdominal pain, loss of contractions, fetal heart disappears, shock.",
+    "Postpartum haemorrhage: heavy bleeding after delivery due to uterine atony or trauma."
+   ],
+   "t": [
+    {
+     "a": "Partograph",
+     "b": "Plots cervical dilatation, contractions, fetal heart and maternal vital signs; alerts when labour crosses the action line."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Pregnancy places extra demands on the heart, kidneys and liver. Labour complications can affect the mother, newborn and future children.",
+   "b": [
+    "Mother: obstructed labour can cause uterine rupture, sepsis, fistula and postpartum haemorrhage.",
+    "Baby: prolonged labour causes birth asphyxia, meconium aspiration, trauma and neonatal death.",
+    "Breastfeeding: start within one hour after birth if mother and baby are stable.",
+    "Newborns: dry, warm, assess breathing and Apgar score at one and five minutes.",
+    "Children: birth asphyxia may cause cerebral palsy or developmental delay later.",
+    "Older people: not directly relevant to labour.",
+    "Kidney disease: pre-existing renal disease raises risk of pre-eclampsia and acute kidney injury.",
+    "Liver disease: liver dysfunction affects clotting and raises bleeding risk during labour.",
+    "HIV: antiretroviral treatment and safe delivery reduce mother-to-child transmission."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early detection of abnormal labour and timely referral prevent death and disability. Follow-up checks recovery and future pregnancy risk.",
+   "b": [
+    "Primary prevention: antenatal care, skilled birth attendance and birth preparedness reduce obstructed labour.",
+    "Secondary prevention: partograph use detects slow progress early and triggers timely intervention.",
+    "Tertiary prevention: repair of fistula, treatment of sepsis and rehabilitation after birth injury.",
+    "Vaccination: tetanus toxoid in pregnancy prevents neonatal tetanus.",
+    "Screening: syphilis, HIV, anaemia and blood pressure checks in antenatal visits.",
+    "Public health: emergency transport, referral hospitals and trained midwives improve outcomes.",
+    "Follow-up: check uterine involution, lochia, blood pressure and wound healing at six weeks.",
+    "Prognosis: good with timely care; obstructed labour without treatment causes high maternal and perinatal death."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Uterine rupture or sudden loss of fetal heart activity",
-  "Maternal BP > 180/110 with headache or visual changes"
+  "Vaginal bleeding",
+  "Severe abdominal pain",
+  "Regular strong contractions before term",
+  "Reduced fetal movement",
+  "Severe headache with visual changes",
+  "Leaking fluid",
+  "Fever"
  ],
  "faq": [
   {
-   "q": "What is the action line on a partograph?",
-   "a": "A diagonal line that indicates when labour is progressing too slowly; crossing it triggers active intervention."
+   "q": "What is normal labour?",
+   "a": "Uterine contractions causing cervical dilatation and descent of the presenting part leading to delivery."
   },
   {
-   "q": "When should oxytocin be stopped during labour?",
-   "a": "If uterine hyperstimulation occurs (more than 5 contractions in 10 min) or fetal distress develops."
+   "q": "When is the first stage prolonged?",
+   "a": "More than 20 hours in a nulliparous woman or more than 14 hours in a multiparous woman."
   },
   {
-   "q": "Why avoid prolonged use of terbutaline in labour?",
-   "a": "It can cause maternal tachycardia, pulmonary oedema, and fetal tachycardia; short‑acting doses are safer."
+   "q": "What is obstructed labour?",
+   "a": "Contractions continue but the presenting part cannot descend despite a normally contracting uterus."
   }
  ],
  "exam": [
-  "A nulliparous woman in active labour has 3 cm dilatation after 6 h of regular contractions. What is the next step — Plot on the partograph and consider augmentation with oxytocin if the action line is crossed.",
-  "During the second stage, the fetal heart rate shows recurrent late decelerations. What should you do — Initiate intra‑uterine resuscitation, reposition mother, give oxygen, and prepare for operative delivery.",
-  "You suspect obstructed labour due to a transverse lie. What is the immediate management — Attempt manual rotation if skilled; otherwise arrange emergency caesarean section.",
-  "A patient develops uterine hypertonus after oxytocin infusion. How do you treat — Stop oxytocin, give a short‑acting β‑agonist (e.g., terbutaline) and monitor fetal heart rate.",
-  "Explain why active management of the third stage reduces postpartum haemorrhage — Oxytocin contracts the uterus, controlled cord traction removes the placenta, and uterine massage prevents atony.",
-  "What red flag on the partograph indicates impending uterine rupture — Sudden loss of progress with increasing pain and abnormal fetal heart rate, especially in a scarred uterus.",
-  "How would you manage a woman with prolonged first stage when oxytocin is unavailable — Ensure adequate hydration, treat infection, consider herbal uterine stimulants only if evidence exists; arrange transfer for caesarean if no progress."
+  "What defines the active first stage of labour? — Cervical dilatation of 4 cm or more with regular contractions and effacement of 80 percent or more.",
+  "How do you diagnose prolonged first stage? — Labour lasting more than 20 hours in a nulliparous woman or more than 14 hours in a multiparous woman.",
+  "What causes obstructed labour? — Mechanical blockage such as cephalopelvic disproportion, malpresentation or malposition despite adequate contractions.",
+  "What does a partograph monitor? — Cervical dilatation, descent, contractions, fetal heart rate, maternal vital signs and drugs given.",
+  "What is the alert line on a partograph? — A line starting at 4 cm dilatation that predicts expected progress; crossing it signals possible delay.",
+  "What is the action line on a partograph? — A line four hours to the right of the alert line; crossing it requires reassessment and possible intervention.",
+  "What is cord prolapse? — The umbilical cord descends below or alongside the presenting part after membrane rupture.",
+  "What is the immediate management of cord prolapse? — Elevate the presenting part off the cord, give oxygen, prepare for urgent delivery and avoid handling the cord.",
+  "What is malpresentation? — Any presentation other than vertex, including breech, face, brow, shoulder or transverse lie.",
+  "Why is oxytocin avoided in obstructed labour? — Stronger contractions against a fixed obstruction can cause uterine rupture and fetal injury.",
+  "What are complications of prolonged obstructed labour? — Uterine rupture, postpartum haemorrhage, infection, obstetric fistula and fetal death.",
+  "What indicates fetal compromise during labour? — Abnormal fetal heart rate, meconium-stained liquor or fetal scalp pH abnormalities."
+ ],
+ "mcqs": [
+  {
+   "q": "A nulliparous woman at term has regular contractions and cervical dilatation of 4 cm. How is this stage of labour classified?",
+   "o": [
+    "Latent first stage",
+    "Active first stage",
+    "Second stage",
+    "Third stage",
+    "Fourth stage"
+   ],
+   "a": 1,
+   "e": "Active first stage begins at 4 cm dilatation with regular contractions. Latent first stage is before 4 cm. The second stage is from full dilatation to birth. The third stage is delivery of the placenta. The fourth stage is the first hour after birth."
+  },
+  {
+   "q": "A multiparous woman has been in active labour for 15 hours with no progress. How is this duration classified?",
+   "o": [
+    "Normal",
+    "Prolonged first stage",
+    "Prolonged second stage",
+    "Arrest of dilatation",
+    "Obstructed labour"
+   ],
+   "a": 1,
+   "e": "Prolonged first stage is more than 14 hours in a multiparous woman. Prolonged second stage concerns pushing duration. Arrest means no cervical change over a defined period. Obstructed labour requires a mechanical block despite good contractions."
+  },
+  {
+   "q": "During labour the fetal head remains high and the cervix does not dilate despite strong, frequent contractions. What is the most likely cause?",
+   "o": [
+    "Uterine inertia",
+    "Cephalopelvic disproportion",
+    "Placental abruption",
+    "Cervical scar",
+    "Fetal distress"
+   ],
+   "a": 1,
+   "e": "Failure of descent and dilatation with strong contractions suggests mechanical obstruction such as cephalopelvic disproportion. Uterine inertia means weak or infrequent contractions. Abruption causes pain and bleeding. Cervical scar and fetal distress do not primarily block descent."
+  },
+  {
+   "q": "A woman in obstructed labour develops continuous leaking of urine through the vagina three weeks after delivery. What is the most likely diagnosis?",
+   "o": [
+    "Stress incontinence",
+    "Vesicovaginal fistula",
+    "Uterine prolapse",
+    "Cystocele",
+    "Urinary tract infection"
+   ],
+   "a": 1,
+   "e": "A vesicovaginal fistula can follow obstructed labour and causes continuous urinary leakage. Stress incontinence leaks with effort. Uterine prolapse and cystocele are pelvic support problems. Infection causes frequency, dysuria or fever, not continuous leakage."
+  },
+  {
+   "q": "Which finding on partograph review indicates prolonged labour in a nulliparous woman?",
+   "o": [
+    "Cervix 5 cm after 6 hours",
+    "Cervix 6 cm after 18 hours",
+    "Cervix 8 cm after 10 hours",
+    "Cervix 10 cm after 8 hours",
+    "Cervix 4 cm after 12 hours"
+   ],
+   "a": 1,
+   "e": "Prolonged first stage in a nulliparous woman is more than 20 hours, but slow progress such as 6 cm after 18 hours alerts to abnormal labour. The other options represent normal or faster progress. Partograph action lines guide referral or intervention."
+  },
+  {
+   "q": "A fetus in breech presentation at term is most associated with which uterine anomaly?",
+   "o": [
+    "Bicornuate uterus",
+    "Septate uterus",
+    "Unicornuate uterus",
+    "Uterus didelphys",
+    "Normal uterus"
+   ],
+   "a": 0,
+   "e": "A bicornuate uterus is associated with malpresentation, including breech, as well as miscarriage and preterm labour. The other anomalies have different associated risks. Breech can also occur without any uterine anomaly."
+  },
+  {
+   "q": "A primigravida at term has been in active labour for 22 hours with cervical dilatation 6 cm and regular contractions. Fetal heart rate is normal. What is the most appropriate classification?",
+   "o": [
+    "Normal labour",
+    "Prolonged first stage",
+    "Obstructed labour",
+    "Second stage arrest",
+    "Cephalopelvic disproportion"
+   ],
+   "a": 1,
+   "e": "Active labour beyond 20 hours in a nullipara meets the definition of prolonged first stage. Obstructed labour requires evidence of mechanical blockage despite good contractions, which is not given."
+  },
+  {
+   "q": "A multipara has been pushing for 2 hours with the fetal head at the ischial spines and no descent. Contractions are adequate. What is the diagnosis?",
+   "o": [
+    "Prolonged first stage",
+    "Prolonged second stage",
+    "Obstructed labour",
+    "Uterine rupture",
+    "Cervical dystocia"
+   ],
+   "a": 1,
+   "e": "In a multipara, second stage beyond 2 hours is prolonged second stage. Obstructed labour is not diagnosed unless descent is prevented by a mechanical cause despite adequate contractions."
+  },
+  {
+   "q": "A woman in labour has a fixed, high presenting part, a Bandl's ring, and a foul-smelling vaginal discharge after prolonged obstructed labour. What is the most likely complication?",
+   "o": [
+    "Uterine rupture",
+    "Vesicovaginal fistula",
+    "Placental abruption",
+    "Uterine inversion",
+    "Postpartum haemorrhage"
+   ],
+   "a": 0,
+   "e": "Bandl's ring with a high fixed presenting part and prolonged obstruction suggests impending or actual uterine rupture. Fistula usually presents later with continuous urine leakage, not acute intrapartum findings."
+  },
+  {
+   "q": "A term breech in labour has a footling presentation and the umbilical cord is palpable below the presenting part. What is the immediate priority?",
+   "o": [
+    "Vaginal examination",
+    "Elevate the presenting part and prepare for emergency caesarean",
+    "Administer tocolytics",
+    "Wait for spontaneous delivery",
+    "Perform episiotomy"
+   ],
+   "a": 1,
+   "e": "Cord prolapse with a footling breech is an obstetric emergency; elevate the presenting part off the cord and arrange immediate delivery, usually by caesarean."
+  },
+  {
+   "q": "A woman with severe pre-eclampsia at 34 weeks is in established labour. Which drug is used for seizure prophylaxis?",
+   "o": [
+    "Hydralazine",
+    "Magnesium sulfate",
+    "Dexamethasone",
+    "Oxytocin",
+    "Ergometrine"
+   ],
+   "a": 1,
+   "e": "Magnesium sulfate prevents eclamptic seizures in severe pre-eclampsia. Hydralazine treats hypertension, dexamethasone aids fetal lung maturity, and oxytocin is for labour augmentation."
+  },
+  {
+   "q": "A woman with a known bicornuate uterus presents in preterm labour with a malpresentation. What is the key associated risk?",
+   "o": [
+    "Post-term pregnancy",
+    "Retained placenta",
+    "Fetal macrosomia",
+    "Cervical incompetence",
+    "Placenta accreta"
+   ],
+   "a": 1,
+   "e": "A bicornuate uterus is associated with malpresentation, preterm labour, miscarriage and retained placenta. Retained placenta is the listed option."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define active first stage of labour and state the duration cut-offs for prolonged first stage in nulliparous and multiparous women.",
+   "marks": 5,
+   "answer": "Active first stage: cervical dilatation 4 cm or more with regular contractions. Prolonged first stage: more than 20 hours in nulliparous women and more than 14 hours in multiparous women."
+  },
+  {
+   "q": "List four causes of obstructed labour.",
+   "marks": 5,
+   "answer": "Cephalopelvic disproportion, malpresentation or malposition, pelvic tumours or malformations, and cervical or vaginal obstruction."
+  },
+  {
+   "q": "State two essential components of initial management of obstructed labour.",
+   "marks": 5,
+   "answer": "Insert an indwelling urinary catheter and give intravenous fluids; arrange urgent caesarean section while preparing for possible blood transfusion."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe normal labour and the recognition and management of abnormal labour in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Definition and normal mechanism (4 marks)** Labour is the physiological process of regular uterine contractions causing cervical dilatation and descent of the presenting part, leading to delivery of the fetus and placenta. Normal labour includes effacement, dilatation, descent, internal rotation, extension, external rotation and expulsion. **Stages and normal progress (4 marks)** First stage begins with regular contractions and ends at full cervical dilatation; active phase is from 4 cm dilatation. Second stage is from full dilatation to birth. Third stage is from birth to delivery of the placenta. Normal progress involves steady cervical dilatation and fetal descent with good uterine tone and fetal wellbeing. **Causes of abnormal labour (4 marks)** Abnormal labour results from abnormal uterine activity, abnormal cervical dilatation or descent, or maternal or fetal mechanical problems. Examples are prolonged or arrested labour, obstructed labour, malpresentation or malposition, and fetal compromise. **Clinical features and investigations (4 marks)** Features include contractions that are too weak or too frequent, failure to dilate or descend, severe pain, maternal exhaustion, fetal tachycardia or bradycardia, and meconium-stained liquor. Use a partograph to plot cervical dilatation, descent, contractions, fetal heart rate and maternal vital signs. **Management (4 marks)** Manage abnormal labour by treating the cause: correct dehydration, empty the bladder, augment contractions when appropriate, correct malposition if possible, and deliver by caesarean section for obstructed labour or unresolved fetal compromise. Provide antibiotics when indicated and prepare for haemorrhage. **Complications (4 marks)** Maternal complications include uterine rupture, postpartum haemorrhage, sepsis and vesicovaginal or ureterovaginal fistula. Fetal complications include hypoxia, birth asphyxia, intracranial injury and intrauterine fetal death."
+  }
  ],
  "related": [
+  "Normal labour",
+  "Abnormal uterine action",
   "Obstructed labour",
-  "Fetal distress",
-  "Pre‑eclampsia",
-  "Caesarean section",
-  "Post‑partum haemorrhage",
-  "Partograph"
+  "Partograph",
+  "Cord prolapse",
+  "Breech presentation",
+  "Uterine rupture",
+  "Obstetric fistula"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-28",
+ "generatedAt": "2026-12-27",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
