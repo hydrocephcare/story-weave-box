@@ -1,198 +1,497 @@
 {
  "medical": true,
- "clinicalScope": "Hypertrophy – increase in cell size of an organ or tissue, covering cardiac and airway smooth‑muscle hypertrophy in adults and children seen in low‑resource East African hospitals",
- "title": "Hypertrophy",
+ "clinicalScope": "Hypertrophy of organs in adult patients, especially heart and airways, seen in low‑resource East African hospitals",
+ "title": "Organ Hypertrophy Overview",
  "subject": "Pathology",
- "summary": "Hypertrophy is when cells grow larger, making an organ bigger. In the clinic it can be a useful adaptation, like a heart that works harder, or a harmful change, such as thickened airway walls that worsen breathing.",
+ "summary": "Hypertrophy means cells enlarge, making the whole organ bigger. In pathology this enlargement is a response to chronic stress and can impair function, especially in the heart and lungs.",
  "aka": [
-  "Cellular hypertrophy",
-  "Organ hypertrophy"
+  "Organ enlargement",
+  "Cellular hypertrophy"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Physiological vs pathological"
+  },
+  {
+   "a": "Pattern",
+   "b": "Concentric thickening or eccentric dilation"
+  },
+  {
+   "a": "Key organ",
+   "b": "Heart and bronchial walls"
+  },
+  {
+   "a": "Exam sign",
+   "b": "S4 gallop in cardiac hypertrophy"
+  }
  ],
  "sections": [
   {
    "h": "Definition and classification",
-   "p": "Hypertrophy is an increase in the size of individual cells, leading to enlargement of the whole organ or tissue without an increase in cell number. It is classified as physiological (e.g., athlete’s heart, pregnancy‑related uterine growth) or pathological (e.g., pressure overload‑induced cardiac hypertrophy, chronic bronchial smooth‑muscle hypertrophy). The distinction guides management: adaptive changes may be monitored, whereas maladaptive hypertrophy requires treatment of the underlying stimulus.",
+   "p": "Hypertrophy is an increase in cell size, not number, leading to organ enlargement. It is classified by cause and morphology.",
    "b": [
-    "Physiological hypertrophy: reversible, driven by hormones or growth factors, maintains normal architecture.",
-    "Pathological hypertrophy: driven by chronic stress, often accompanied by fibrosis and functional decline.",
-    "Organ‑specific patterns: concentric (wall thickening) vs eccentric (chamber dilation) in the heart; smooth‑muscle vs glandular hypertrophy in the airways.",
-    "Often confused with hyperplasia (increase in cell number) and edema (fluid accumulation)."
+    "Physiological hypertrophy occurs with exercise or pregnancy and retains normal tissue architecture",
+    "Pathological hypertrophy results from chronic pressure or volume overload and often shows fibrosis",
+    "Concentric hypertrophy describes wall thickening from pressure overload, seen in hypertension",
+    "Eccentric hypertrophy describes chamber dilation from volume overload, seen in valvular regurgitation",
+    "Organ‑specific patterns include left ventricular, right ventricular, and airway smooth‑muscle hypertrophy"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Hypertrophy prevalence follows the distribution of its underlying stresses, which are common in East Africa.",
+   "b": [
+    "Left ventricular hypertrophy affects roughly 20 % of hypertensive adults in Kenya",
+    "Right ventricular hypertrophy is frequent in patients with chronic lung disease from biomass fuel exposure",
+    "Airway smooth‑muscle hypertrophy underlies chronic bronchitis, prevalent in smokers and indoor‑pollution exposed households",
+    "Incidence rises with age, peaking in the fifth decade for cardiac forms",
+    "Rural districts report higher airway hypertrophy due to indoor cooking smoke"
    ]
   },
   {
    "h": "Aetiology and risk factors",
-   "p": "The stimulus for hypertrophy varies by organ. In the heart, chronic pressure (systemic hypertension, aortic stenosis) or volume overload (regurgitant lesions, anemia) are common triggers. In the airways, long‑standing irritants such as tobacco smoke, biomass fuel exposure, and recurrent infections drive smooth‑muscle and glandular hypertrophy. Genetic predisposition (e.g., familial hypertrophic cardiomyopathy) and endocrine factors (thyroid hormone excess) also contribute.",
+   "p": "Chronic mechanical or hormonal stresses drive pathological hypertrophy.",
    "b": [
-    "Cardiac pressure overload – hypertension, aortic stenosis, coarctation.",
-    "Cardiac volume overload – mitral regurgitation, anemia, high‑output states.",
-    "Airway irritants – biomass smoke, tobacco, chronic bronchitis, asthma.",
-    "Endocrine/hormonal – thyrotoxicosis, growth hormone excess."
+    "Systemic hypertension creates sustained afterload, prompting concentric left ventricular hypertrophy",
+    "Chronic obstructive pulmonary disease causes hypoxic pulmonary vasoconstriction, leading to right ventricular hypertrophy",
+    "Endurance training induces physiological cardiac enlargement without fibrosis",
+    "Long‑term exposure to wood smoke stimulates bronchial gland and smooth‑muscle hypertrophy",
+    "Genetic predisposition influences individual hypertrophic response to stress"
    ]
   },
   {
-   "h": "Pathogenesis step by step",
-   "p": "Cellular hypertrophy begins when mechanical or hormonal signals activate intracellular pathways that increase protein synthesis and organelle biogenesis. In cardiomyocytes, stretch‑activated receptors trigger the MAPK and PI3K‑Akt pathways, leading to sarcomere addition and wall thickening. In airway smooth muscle, chronic inflammation releases growth factors (EGF, TGF‑β) that stimulate actin‑myosin assembly and mucous gland enlargement, raising the Reid index above 0.5. Persistent activation also promotes fibrosis, reducing compliance.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Repeated stress activates signaling pathways that enlarge cells and remodel extracellular matrix, producing clinical signs.",
    "b": [
-    "Mechanical stretch → activation of integrins and stretch‑activated ion channels.",
-    "Growth‑factor binding (e.g., IGF‑1, TGF‑β) → PI3K‑Akt/mTOR signaling.",
-    "Up‑regulation of transcription factors (NFAT, GATA4) → increased contractile protein synthesis.",
-    "Concurrent extracellular matrix deposition → stiffening and functional impairment."
+    "Pressure overload activates angiotensin‑II and endothelin‑1, stimulating cardiomyocyte protein synthesis and wall thickening, producing a sustained S4 gallop",
+    "Volume overload increases stretch‑activated channels, leading to eccentric dilation and a displaced apical impulse",
+    "Hypoxia in lung disease up‑regulates HIF‑1α, causing pulmonary arterial smooth‑muscle hypertrophy and elevated jugular venous pressure",
+    "Chronic airway irritation releases TGF‑β, causing subepithelial fibrosis and increased airway resistance, heard as wheeze on auscultation",
+    "Fibrotic matrix deposition reduces compliance, so echocardiography shows reduced diastolic filling and spirometry shows reduced FEV₁/FVC"
    ]
   },
   {
-   "h": "Gross morphology",
-   "p": "On macroscopic examination, hypertrophied organs appear enlarged with thickened walls. The left ventricle may show concentric thickening, reducing cavity size, while the right ventricle can become markedly hypertrophied in pulmonary hypertension. In the bronchi, the mucosal layer is visibly thickened, and the lumen may be narrowed. In low‑resource settings, gross findings are often inferred from bedside imaging rather than direct observation.",
+   "h": "Pathology and organ changes",
+   "p": "Hypertrophy is an increase in cell size (not number) so the affected organ enlarges. It occurs whenever cells cannot divide enough to match demand, so each cell synthesises more structural proteins and organelles.",
    "b": [
-    "Cardiac: concentric left‑ventricular wall thickening, possible papillary‑muscle enlargement.",
-    "Pulmonary artery: muscular hypertrophy of the medial layer in chronic hypoxia.",
-    "Bronchi: increased wall thickness, Reid index >0.5 indicating gland hypertrophy.",
-    "Skeletal muscle: enlarged muscle bellies in athletes or chronic overload."
-   ]
-  },
-  {
-   "h": "Microscopic morphology",
-   "p": "Histology reveals enlarged cells with increased cytoplasmic volume, prominent nuclei, and abundant sarcoplasmic reticulum in cardiac muscle. In airway tissue, there is smooth‑muscle bundle expansion, mucous gland hyperplasia, and subepithelial fibrosis. The key diagnostic clue is that cell number remains unchanged; mitotic figures are absent, distinguishing hypertrophy from hyperplasia.",
-   "b": [
-    "Cardiomyocytes: increased cell diameter, disorganized sarcomeres, interstitial fibrosis.",
-    "Airway smooth muscle: thickened muscle bundles, goblet‑cell hyperplasia, Reid index >0.5.",
-    "Absence of mitoses or Ki‑67 labeling, confirming growth by size not number.",
-    "Potential coexistence of fibrosis, which worsens functional reserve."
-   ]
-  },
-  {
-   "h": "Clinical manifestations",
-   "p": "Symptoms reflect the organ involved and the degree of functional compromise. Cardiac hypertrophy may present with exertional dyspnea, chest discomfort, or syncope due to reduced diastolic filling. Airway hypertrophy manifests as chronic cough, sputum production, and progressive dyspnea, often misdiagnosed as simple asthma. In low‑resource settings, patients may report “hard breathing” after cooking with firewood, a clue to biomass‑related airway hypertrophy.",
-   "b": [
-    "Exertional dyspnea and reduced exercise tolerance (cardiac).",
-    "Chest pain or presyncope from diastolic dysfunction.",
-    "Chronic productive cough, wheeze, and breathlessness (airway).",
-    "Physical signs: displaced apical impulse, sustained left‑ventricular lift, or prolonged expiratory phase."
-   ]
-  },
-  {
-   "h": "Investigations and diagnostic criteria",
-   "p": "Diagnosis relies on imaging, functional testing, and, when available, histology. In cardiac hypertrophy, echocardiography measures wall thickness (>11 mm for LV in adults) and calculates mass index. ECG may show voltage criteria (Sokolow‑Lyon) but can be normal. In airway disease, spirometry shows reduced FEV₁/FVC with a normal or reduced total lung capacity; chest X‑ray may reveal increased bronchial wall thickness. When tests are unavailable, bedside ultrasound or peak flow measurement can guide decisions.",
+    "Gross appearance: heart weight increases, walls thicken proportionally; in concentric hypertrophy the lumen may narrow.",
+    "Microscopic: enlarged, box-car nuclei; more myofibrils packed in parallel; increased mitochondria and sarcoplasmic reticulum.",
+    "Concentric pattern: sarcomeres added in parallel, wall thickens around a normal or small chamber – typical of pressure overload.",
+    "Eccentric pattern: sarcomeres added in series, chamber dilates with proportional wall thickening – typical of volume overload.",
+    "Organs affected: heart (most examined), skeletal muscle (weight-training), uterus (pregnancy), prostate (BPH), left ventricle in hypertension.",
+    "Pathological hypertrophy often coexists with interstitial fibrosis, impaired relaxation, and eventual transition to failure."
+   ],
    "t": [
     {
-     "a": "Echocardiography",
-     "b": "What is the ventricular wall thickness? – Thickness > 11 mm confirms hypertrophy; assess concentric vs eccentric pattern."
+     "a": "Hyperplasia vs hypertrophy",
+     "b": "Hyperplasia increases cell number (e.g. endometrium in pregnancy); hypertrophy increases cell size only (e.g. cardiac myocytes)."
     },
     {
-     "a": "ECG (Sokolow‑Lyon criteria)",
-     "b": "Does voltage suggest LV hypertrophy? – S V1 + R V5/V6 ≥ 35 mm supports diagnosis; normal ECG does not exclude it."
-    },
-    {
-     "a": "Spirometry",
-     "b": "Is there airflow limitation? – FEV₁/FVC < 0.70 with reduced FEV₁ indicates obstructive pattern; Reid index >0.5 on CT or bronchoscopy confirms gland hypertrophy."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Are bronchial walls thickened? – Prominent peribronchial markings suggest airway hypertrophy; absent in early disease."
+     "a": "Physiological vs pathological",
+     "b": "Physiological (athlete's heart, pregnancy uterus) maintains function; pathological (pressure-overload LVH) leads to fibrosis and diastolic dysfunction."
     }
    ]
   },
   {
-   "h": "Grading and staging",
-   "p": "Cardiac hypertrophy is staged by left‑ventricular mass index (LVMI): mild (115–149 g/m² in men, 95–115 g/m² in women), moderate (150–199 g/m²), severe ≥ 200 g/m². Functional grading uses NYHA class. Airway hypertrophy is graded by GOLD stage of COPD (based on post‑bronchodilator FEV₁) and by Reid index severity (0.5–0.6 mild, >0.6 moderate‑severe). Staging guides urgency of intervention and follow‑up frequency.",
+   "h": "Clinical features",
+   "p": "Hypertrophy itself may be asymptomatic until diastolic filling is impaired or oxygen demand outstrips supply. Symptoms reflect the underlying cause and the degree of functional compromise.",
    "b": [
-    "Cardiac LVMI thresholds: mild 115–149 g/m² (men), 95–115 g/m² (women).",
-    "NYHA functional class I–IV reflects symptom burden.",
-    "Airway GOLD 1–4 based on FEV₁ % predicted.",
-    "Reid index >0.5 indicates pathological gland hypertrophy."
+    "Exertional dyspnoea: earliest symptom of LV diastolic dysfunction due to a stiff, non-compliant ventricle.",
+    "Angina without coronary occlusion: thickened muscle outgrows capillary supply, causing subendocardial ischaemia.",
+    "Syncope or near-syncope: may occur during exertion in hypertrophic cardiomyopathy due to outflow obstruction or arrhythmia.",
+    "Palpitations: atrial fibrillation is common once atrial pressure rises and the atrium dilates.",
+    "In right ventricular hypertrophy (e.g. cor pulmonale): raised JVP, hepatomegaly, and peripheral oedema from right heart failure.",
+    "Skeletal muscle hypertrophy is usually asymptomatic but may cause compartment syndrome if extreme."
+   ],
+   "t": [
+    {
+     "a": "Concentric LVH symptom trigger",
+     "b": "Pressure overload (hypertension, aortic stenosis) – symptoms arise from diastolic failure and supply–demand mismatch."
+    },
+    {
+     "a": "Eccentric LVH symptom trigger",
+     "b": "Volume overload (aortic regurgitation) – symptoms arise from progressive chamber dilation and eventual systolic failure."
+    }
    ]
   },
   {
-   "h": "Complications and prognosis",
-   "p": "Uncontrolled pathological hypertrophy leads to organ failure. Cardiac hypertrophy predisposes to heart failure with preserved ejection fraction, arrhythmias, and sudden cardiac death. Airway smooth‑muscle hypertrophy contributes to chronic obstructive pulmonary disease, frequent exacerbations, and respiratory failure. In low‑resource settings, limited access to advanced imaging and inhaled therapies worsens outcomes, making early identification crucial.",
+   "h": "History and examination",
+   "p": "History should identify the cause of increased workload and duration of symptoms. Examination confirms the haemodynamic burden and detects complications.",
    "b": [
-    "Heart failure, atrial fibrillation, ventricular arrhythmias.",
-    "Ischemic heart disease risk rises with myocardial thickening.",
-    "COPD exacerbations, respiratory infections, cor pulmonale.",
-    "Higher mortality when hypertrophy coexists with uncontrolled hypertension or ongoing smoke exposure."
+    "Ask about hypertension duration and control, valvular disease symptoms, occupational physical demand, and anabolic steroid use.",
+    "In aortic stenosis: crescendo–decrescendo ejection systolic murmur radiating to carotids, slow-rising pulse (pulsus parvus et tardus).",
+    "In aortic regurgitation: wide pulse pressure, collapsing (water-hammer) pulse, early diastolic decrescendo murmur at left sternal edge.",
+    "Displaced, hyperdynamic apex beat suggests eccentric hypertrophy with chamber dilation; non-displaced forceful apex suggests concentric.",
+    "Signs of right ventricular hypertrophy: parasternal heave, loud P2, raised JVP with prominent a-wave in pulmonary hypertension.",
+    "Look for syndromic features (e.g. acromegaly causing visceral hypertrophy, coarsened features, large hands and jaw)."
+   ],
+   "t": [
+    {
+     "a": "Apex beat location",
+     "b": "Fifth intercostal space at mid-clavicular line is normal; lateral displacement indicates chamber dilation (eccentric hypertrophy)."
+    },
+    {
+     "a": "Pulse character",
+     "b": "Slow-rising suggests outflow obstruction (aortic stenosis); collapsing pulse suggests run-off (aortic regurgitation)."
+    }
    ]
   },
   {
-   "h": "Treatment principles",
-   "p": "Management targets the underlying stimulus and mitigates functional impact. For pressure‑overload cardiac hypertrophy, control blood pressure with ACE inhibitors or calcium‑channel blockers (avoid high‑dose diuretics that may worsen renal function). In volume overload, treat anemia or valve disease surgically when feasible. Airway hypertrophy requires smoking/biomass cessation, bronchodilators, and inhaled corticosteroids; where inhalers are scarce, oral steroids and low‑dose theophylline are alternatives. Rehabilitation and nutrition support improve outcomes.",
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm hypertrophy, identify the cause, and assess functional impact. The ECG and echocardiogram are the two most important bedside-to-lab tools.",
    "b": [
-    "Control hypertension (ACE‑I/ARB, thiazide‑type diuretic).",
-    "Treat valve lesions surgically or percutaneously when possible.",
-    "Smoking/biomass cessation counseling; provide clean‑cook stoves.",
-    "Bronchodilators (β₂‑agonists) and inhaled steroids; oral steroids if inhalers unavailable."
+    "ECG in LVH: Sokolow-Lyon index – S in V1 plus R in V5 or V6 exceeds 35 mm suggests LVH.",
+    "ECG strain pattern: ST depression and T-wave inversion in lateral leads indicate repolarisation abnormality from severe hypertrophy.",
+    "Echocardiogram measures wall thickness; septal or posterior wall 12 mm or more in adults confirms hypertrophy on imaging.",
+    "Doppler echocardiography assesses pressure gradients across valves to identify obstructive causes driving the hypertrophy.",
+    "Cardiac MRI with late gadolinium enhancement identifies replacement fibrosis – a prognostic marker for arrhythmic risk.",
+    "BNP or NT-proBNP elevated in decompensation; helps distinguish cardiac dyspnoea from pulmonary causes in low-resource settings."
+   ],
+   "t": [
+    {
+     "a": "Sokolow-Lyon index",
+     "b": "Answers: is LVH present on ECG? S-wave V1 + R-wave V5/V6 greater than 35 mm is positive."
+    },
+    {
+     "a": "Cornell voltage",
+     "b": "Answers: is LVH present? R-wave aVL + S-wave V3 greater than 28 mm (men) or 20 mm (women)."
+    },
+    {
+     "a": "Echocardiographic wall thickness",
+     "b": "Answers: confirm and quantify hypertrophy. 12 mm or more (any segment) in adults indicates LVH."
+    },
+    {
+     "a": "Ejection fraction",
+     "b": "Answers: is systolic function preserved? Reduced EF indicates transition from hypertrophy to systolic failure."
+    },
+    {
+     "a": "Late gadolinium enhancement on MRI",
+     "b": "Answers: is fibrosis present? Mid-wall patchy enhancement typical of hypertensive heart disease or HCM."
+    }
    ]
   },
   {
-   "h": "Clinical‑pathological correlations",
-   "p": "The size of hypertrophied cells correlates with functional decline. In the heart, increased wall thickness reduces compliance, raising filling pressures and causing diastolic dysfunction—reflected in elevated E/e’ on echocardiography. In the airways, gland hypertrophy raises mucus production, explaining chronic productive cough and the Reid index >0.5. Recognizing these links helps clinicians interpret imaging and functional tests in context.",
+   "h": "Differential diagnosis",
+   "p": "Hypertrophy of cardiac muscle can result from several distinct conditions; distinguishing them guides appropriate management.",
    "b": [
-    "Thickened LV wall → elevated left‑atrial pressure → pulmonary edema.",
-    "Reid index >0.5 → sputum hypersecretion, frequent infections.",
-    "Fibrosis accompanying hypertrophy worsens reversibility of dysfunction.",
-    "Functional tests (E/e’, FEV₁) often change before gross size does."
+    "Pressure overload causing concentric left ventricular hypertrophy, typical of systemic hypertension",
+    "Volume overload leading to eccentric left ventricular hypertrophy, seen in aortic regurgitation",
+    "Right ventricular hypertrophy from chronic pulmonary hypertension or Tetralogy of Fallot",
+    "Athlete’s heart presenting with balanced symmetrical hypertrophy without symptoms",
+    "Infiltrative diseases such as amyloidosis causing pseudo‑hypertrophy with restrictive physiology"
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Shows wall thickness, chamber size and pattern (concentric vs eccentric); differentiates pressure versus volume overload"
+    }
    ]
   },
   {
-   "h": "Exam approach",
-   "p": "When faced with a patient suspected of hypertrophy, first elicit exposure history (smoking, biomass, hypertension, anemia). Perform focused cardiovascular or respiratory exam (e.g., sustained LV impulse, prolonged expiratory phase). Order bedside ultrasound or spirometry if available; interpret results using the thresholds above. Prioritize treatment of reversible causes and arrange referral for imaging or surgery if indicated.",
+   "h": "Severity and staging",
+   "p": "Severity is graded by wall thickness, functional impact and presence of complications, using echo and clinical criteria.",
    "b": [
-    "History: hypertension, valve disease, smoke exposure, anemia.",
-    "Exam: LV lift, S4 gallop, wheeze, prolonged expiration.",
-    "Bedside echo: measure wall thickness; spirometry: assess FEV₁/FVC.",
-    "Immediate action: start antihypertensives or bronchodilator, arrange definitive imaging."
+    "Mild: wall thickness 11‑12 mm, normal systolic function, no symptoms",
+    "Moderate: thickness 13‑15 mm, diastolic dysfunction, exertional dyspnea",
+    "Severe: thickness >15 mm, reduced ejection fraction, heart failure signs",
+    "Stage A: risk factors present, no structural change",
+    "Stage B: structural hypertrophy present, asymptomatic",
+    "Stage C: symptomatic heart failure, may need device therapy"
+   ],
+   "t": [
+    {
+     "a": "Left ventricular mass index",
+     "b": ">115 g/m² in men or >95 g/m² in women indicates clinically significant hypertrophy"
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause, control hemodynamics, and monitor for progression; interventions are tailored to resource settings.",
+   "b": [
+    "Identify and treat pressure overload: optimize antihypertensive regimen, aim for blood pressure <130/80 mmHg",
+    "Address volume overload: correct valvular regurgitation surgically or via percutaneous closure when feasible",
+    "Manage pulmonary hypertension: use oxygen therapy, diuretics and refer for advanced therapies if available",
+    "Encourage lifestyle modification: low‑salt diet, regular aerobic activity within tolerance, weight control",
+    "Schedule serial echocardiography every 6‑12 months to track wall thickness and function",
+    "Refer to cardiology for device implantation (e.g., ICD) when arrhythmia risk is high"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Key drug classes target neurohormonal activation, afterload reduction and symptom relief in hypertrophic heart disease.",
+   "b": [
+    "ACE inhibitors: block angiotensin‑II formation, reduce afterload; monitor creatinine, potassium; contraindicated in pregnancy",
+    "Angiotensin‑II receptor blockers: similar effect to ACE inhibitors; watch for hyperkalemia; avoid in bilateral renal artery stenosis",
+    "Beta‑blockers: decrease heart rate and myocardial oxygen demand; monitor bradycardia, bronchospasm; contraindicated in severe asthma",
+    "Calcium‑channel blockers (non‑dihydropyridine): reduce contractility and improve diastolic filling; monitor AV block; avoid in severe heart block",
+    "Diuretics: promote natriuresis, relieve congestion; monitor electrolytes, renal function; avoid excessive volume depletion"
+   ],
+   "t": [
+    {
+     "a": "Drug interaction",
+     "b": "ACE inhibitors + potassium‑sparing diuretics increase hyperkalemia risk; monitor serum potassium"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Hypertrophy often adapts to chronic stress but can decompensate; recognise signs of failure early to prevent adverse outcomes.",
+   "b": [
+    "Cardiac hypertrophy may progress to heart failure with reduced ejection fraction",
+    "Airway wall hypertrophy can cause fixed airflow obstruction and chronic dyspnoea",
+    "Uterine smooth muscle hypertrophy may lead to dysfunctional labour and postpartum haemorrhage",
+    "Hypertrophic cardiomyopathy carries risk of sudden cardiac death from arrhythmias",
+    "Renal tubular hypertrophy can progress to chronic kidney disease if underlying cause untreated",
+    "Severe metabolic hypertrophy (e.g., glycogen storage) may cause organ failure and hypoglycaemia"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Physiological and pathological hypertrophy respond differently across the lifespan and in chronic disease; tailor assessment and management.",
+   "b": [
+    "Pregnancy: physiological cardiac and uterine hypertrophy; monitor for pathological worsening",
+    "Breastfeeding: mammary gland hypertrophy normal; pathological galactorrhoea requires exclusion of prolactinoma",
+    "Newborns and children: cardiac hypertrophy may be physiological (athlete's heart) or pathological (coarctation, cardiomyopathy)",
+    "Older people: age-related cardiac and skeletal muscle hypertrophy increases fall and frailty risk",
+    "Kidney disease: tubular hypertrophy compensates early but accelerates fibrosis; monitor GFR closely",
+    "Liver disease: regenerative hypertrophy may occur with chronic injury; decompensation signals cirrhosis"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Modifying chronic stress, regular monitoring and treating underlying disease can halt progression; prognosis depends on type and severity.",
+   "b": [
+    "Primary prevention: avoid chronic noxious stimuli (smoking, untreated hypertension, excessive alcohol)",
+    "Secondary prevention: early detection and treatment of hypertension, valvular disease or occupational exposures",
+    "Tertiary prevention: cardiac rehabilitation, physiotherapy, smoking cessation in established hypertrophy",
+    "Vaccination: influenza and pneumococcal vaccines reduce cardiac workload in at-risk hypertrophied patients",
+    "Screening: echocardiogram in symptomatic athletes; blood pressure checks in all adults; renal ultrasound in chronic kidney disease",
+    "Prognosis: physiological hypertrophy has excellent prognosis; pathological hypertrophy prognosis depends on functional impairment and comorbidity burden"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden chest pain or syncope suggesting acute cardiac decompensation.",
-  "Rapidly worsening dyspnea with cyanosis or altered mental status.",
-  "Severe wheeze unresponsive to bronchodilators indicating impending respiratory failure."
+  "Severe chest pain or pressure",
+  "Sudden shortness of breath at rest",
+  "Fainting or near-fainting episodes",
+  "Rapid or irregular heartbeat",
+  "Swelling of ankles or feet"
  ],
  "faq": [
   {
-   "q": "How is hypertrophy different from hyperplasia?",
-   "a": "Hypertrophy enlarges existing cells; hyperplasia increases cell number. Histology shows larger cells without mitoses in hypertrophy."
+   "q": "What is the Reid index and what does it indicate?",
+   "a": "The Reid index measures mucous gland size in airways; >0.5 indicates chronic bronchitis from chronic irritation."
   },
   {
-   "q": "Can hypertrophy be reversed?",
-   "a": "Physiological hypertrophy regresses when the stimulus stops; pathological hypertrophy can partially regress with optimal control of pressure or irritant exposure, but fibrosis may remain."
+   "q": "Can physiological hypertrophy become pathological?",
+   "a": "Yes, prolonged stress can transform reversible physiological hypertrophy into permanent pathological hypertrophy with fibrosis and functional decline."
   },
   {
-   "q": "Why is the Reid index important in chronic bronchitis?",
-   "a": "It quantifies mucous‑gland thickness; a value >0.5 confirms gland hypertrophy, distinguishing chronic bronchitis from simple cough."
+   "q": "What is the key difference between concentric and eccentric hypertrophy?",
+   "a": "Concentric hypertrophy involves wall thickening without chamber dilation; eccentric hypertrophy involves chamber dilation, often with wall thinning."
   }
  ],
  "exam": [
-  "A 55‑year‑old farmer with uncontrolled hypertension presents with exertional dyspnea. Echo shows LV wall thickness 14 mm. What is the next best step? — Optimize antihypertensive regimen (ACE‑I/ARB) and schedule repeat echo in 6 months.",
-  "A 40‑year‑old woman uses firewood for cooking and has chronic productive cough. Spirometry shows FEV₁/FVC = 0.62, FEV₁ = 55 % predicted. Which finding on CT would confirm airway hypertrophy? — Reid index >0.5 indicating mucous‑gland hypertrophy.",
-  "Which ECG criterion is most specific for left‑ventricular hypertrophy? — Sokolow‑Lyon voltage (S V1 + R V5/V6 ≥ 35 mm).",
-  "A patient with severe aortic stenosis develops concentric LV hypertrophy. Why might diastolic dysfunction occur before systolic failure? — Thickened walls reduce compliance, raising filling pressures while contractility remains preserved.",
-  "In a low‑resource clinic without spirometry, how can you suspect airway hypertrophy clinically? — Chronic cough with sputum, wheeze, history of biomass exposure, and reduced peak expiratory flow.",
-  "What is the primary mechanism by which chronic hypertension leads to cardiac hypertrophy? — Mechanical stretch activates MAPK and PI3K‑Akt pathways, increasing protein synthesis in cardiomyocytes.",
-  "Why are β‑blockers generally avoided as first‑line therapy in patients with COPD‑related airway hypertrophy? — They can cause bronchoconstriction by blocking β₂ receptors, worsening airflow limitation.",
-  "A 30‑year‑old athlete has an LV wall thickness of 12 mm but no symptoms. How do you classify this finding? — Physiological (athlete’s) hypertrophy; monitor and reassure.",
-  "What complication distinguishes right‑ventricular hypertrophy due to pulmonary hypertension from left‑ventricular hypertrophy? — Development of right‑sided heart failure (peripheral edema, hepatomegaly).",
-  "During a ward round, a patient with chronic bronchitis has a Reid index of 0.48 on biopsy. How should this influence management? — Hypertrophy not yet pathological; focus on smoking cessation and bronchodilators rather than aggressive anti‑inflammatory therapy.",
-  "A patient with hypertrophic cardiomyopathy presents with syncope. Which medication is contraindicated and why? — Calcium channel blockers (e.g., verapamil) may worsen outflow obstruction; consider β‑blockers instead.",
-  "How does chronic anemia contribute to cardiac hypertrophy and what is the expected echocardiographic pattern? — Volume overload leads to eccentric hypertrophy with increased LV end‑diastolic dimension and normal wall thickness."
+  "What is the hallmark pathological change in chronic bronchitis airways? — Reid index >0.5 with mucous gland hypertrophy and fibrosis",
+  "How does chronic irritation lead to airway obstruction? — Gland hypertrophy and fibrosis narrow the airway lumen, causing fixed airflow limitation",
+  "Why is 'physiologic' hypertrophy considered adaptive? — It maintains normal architecture and function under increased demand without fibrosis",
+  "What distinguishes pathological from physiological cardiac hypertrophy? — Pathological involves fibrosis, functional decline, and often concentric remodeling; physiological maintains normal architecture",
+  "Which cardiac condition features right ventricular hypertrophy as a primary sign? — Pulmonary stenosis with pressure overload on the right ventricle",
+  "What is the signature ECG and clinical finding in tricuspid atresia? — Cyanosis with left axis deviation and left ventricular hypertrophy",
+  "Why is Reid index >0.5 the diagnostic criterion for chronic bronchitis? — It quantifies mucous gland hypertrophy from chronic irritation as the hallmark pathological change",
+  "How do growth factors contribute to airway wall thickening? — EGF and TGF‑β release drives mucous gland and smooth muscle hypertrophy, worsening obstruction",
+  "What is the Reid index normal value and its pathological threshold? — Normal ≈0.4; pathological is >0.5 indicating chronic bronchitis",
+  "Which structural change in airways is the primary cause of persistent mucus hypersecretion? — Submucosal mucous gland hypertrophy (Reid index >0.5) due to chronic irritation",
+  "What is the key pathological feature of long-term airway remodelling in chronic obstruction? — Airway wall thickening from smooth muscle hypertrophy and subepithelial fibrosis, partly fixing airway caliber"
  ],
- "related": [
-  "Cardiac remodeling",
-  "Chronic obstructive pulmonary disease",
-  "Hypertensive heart disease",
-  "Pulmonary hypertension",
-  "Hyperplasia",
-  "Heart failure with preserved ejection fraction",
-  "Biomass fuel exposure"
+ "mcqs": [
+  {
+   "q": "A 3‑year‑old boy presents with a harsh holosystolic murmur best heard at the left lower sternal border and a palpable thrill. Which congenital defect is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta"
+   ],
+   "a": 0,
+   "e": "A harsh holosystolic murmur with thrill at the left lower sternal border is classic for a ventricular septal defect. The other options produce different murmur characteristics."
+  },
+  {
+   "q": "A 5‑year‑old girl has a systolic ejection murmur that increases with handgrip manoeuvre. What is the most likely diagnosis?",
+   "o": [
+    "Pulmonary stenosis",
+    "Aortic stenosis",
+    "Hypertrophic cardiomyopathy",
+    "Ventricular septal defect",
+    "Atrial septal defect"
+   ],
+   "a": 1,
+   "e": "Handgrip increases afterload, accentuating aortic stenosis murmurs. Pulmonary stenosis murmurs are not affected by handgrip. The other defects produce different murmur patterns."
+  },
+  {
+   "q": "Which of the following is a hallmark of right ventricular hypertrophy on ECG?",
+   "o": [
+    "Right axis deviation",
+    "Left axis deviation",
+    "QRS voltage > 12 mm in V1",
+    "ST elevation in V1",
+    "T wave inversion in V4"
+   ],
+   "a": 0,
+   "e": "Right ventricular hypertrophy produces right axis deviation. Left axis deviation is seen in left ventricular hypertrophy. The other ECG changes are not specific to RVH."
+  },
+  {
+   "q": "A 6‑month‑old infant has a harsh systolic murmur at the left upper sternal border that radiates to the apex. Which anomaly is most likely?",
+   "o": [
+    "Ventricular septal defect",
+    "Pulmonary stenosis",
+    "Aortic stenosis",
+    "Coarctation of the aorta",
+    "Tetralogy of Fallot"
+   ],
+   "a": 1,
+   "e": "A harsh systolic ejection murmur at the left upper sternal border radiating to the apex is typical of pulmonary stenosis. The other defects produce different murmurs."
+  },
+  {
+   "q": "Which of the following best describes the pathophysiology of airway remodeling in chronic bronchitis?",
+   "o": [
+    "Smooth muscle hypertrophy and subepithelial fibrosis",
+    "Goblet cell hyperplasia only",
+    "Bronchial wall thinning",
+    "Alveolar septal thickening",
+    "Pulmonary capillary dilation"
+   ],
+   "a": 0,
+   "e": "Chronic bronchitis involves smooth muscle hypertrophy and subepithelial fibrosis, leading to fixed airway obstruction. Goblet cell hyperplasia alone is not sufficient."
+  },
+  {
+   "q": "A 4‑year‑old child with a harsh holosystolic murmur has a normal ECG. Which of the following is the least likely diagnosis?",
+   "o": [
+    "Ventricular septal defect",
+    "Atrial septal defect",
+    "Patent ductus arteriosus",
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta"
+   ],
+   "a": 4,
+   "e": "Coarctation of the aorta typically presents with a systolic murmur and hypertension, not a harsh holosystolic murmur. The other defects can produce such a murmur."
+  },
+  {
+   "q": "A 28‑year‑old woman in a rural East African hospital presents with exertional dyspnea and a harsh systolic ejection murmur best heard at the left upper sternal border. Chest X‑ray shows a prominent pulmonary artery. Which is the most appropriate next step in management?",
+   "o": [
+    "Order a transthoracic echocardiogram",
+    "Start diuretics",
+    "Refer for immediate cardiac surgery",
+    "Prescribe a beta‑blocker",
+    "Begin anticoagulation"
+   ],
+   "a": 0,
+   "e": "Echocardiography confirms a large pulmonary stenosis; it is the definitive diagnostic test. Diuretics, beta‑blockers, anticoagulation are not first‑line for isolated pulmonary stenosis. Surgery is considered only if severe, not immediately for all cases."
+  },
+  {
+   "q": "A 12‑year‑old boy with a history of a ventricular septal defect (VSD) repaired at age 4 now has a new holosystolic murmur and signs of heart failure. Which complication is most likely?",
+   "o": [
+    "Aortic regurgitation",
+    "Right ventricular hypertrophy",
+    "Pulmonary hypertension",
+    "Left ventricular dilation",
+    "Mitral valve prolapse"
+   ],
+   "a": 2,
+   "e": "Unrepaired or residual VSD can lead to pulmonary hypertension. Aortic regurgitation and mitral prolapse are unrelated; right ventricular hypertrophy is a response to pulmonary hypertension but not the primary complication. Left ventricular dilation is less common in this context."
+  },
+  {
+   "q": "In a low‑resource setting, a patient with chronic bronchitis shows Reid index >0.5 on bronchial biopsy. What does this indicate?",
+   "o": [
+    "Bronchial obstruction due to smooth muscle hypertrophy",
+    "Mucous gland hypertrophy and goblet cell hyperplasia",
+    "Fibrosis of the alveolar walls",
+    "Pulmonary arterial hypertension",
+    "Bronchial carcinoma"
+   ],
+   "a": 1,
+   "e": "Reid index >0.5 reflects mucous gland hypertrophy and goblet cell hyperplasia, hallmark of chronic bronchitis. Smooth muscle hypertrophy causes airway narrowing but is not measured by Reid index. The other options are unrelated."
+  },
+  {
+   "q": "A 45‑year‑old man with a history of untreated hypertension develops a sudden, severe headache and a new systolic murmur. Imaging shows a dissecting aneurysm of the ascending aorta. Which type of hypertrophy is most likely contributing to the aortic wall failure?",
+   "o": [
+    "Concentric left ventricular hypertrophy",
+    "Eccentric left ventricular hypertrophy",
+    "Concentric aortic wall hypertrophy",
+    "Eccentric aortic wall hypertrophy",
+    "Right ventricular hypertrophy"
+   ],
+   "a": 2,
+   "e": "Chronic hypertension causes concentric hypertrophy of the aortic wall, increasing wall stress and risk of dissection. Left ventricular hypertrophy is a cardiac response, not directly causing the aortic wall failure."
+  },
+  {
+   "q": "A 6‑month‑old infant in a community clinic has a harsh systolic murmur at the left upper sternal border and a palpable thrill. Which of the following is the most appropriate initial pharmacologic therapy?",
+   "o": [
+    "Aspirin",
+    "Digoxin",
+    "Metoprolol",
+    "Enalapril",
+    "Hydrochlorothiazide"
+   ],
+   "a": 0,
+   "e": "Low‑dose aspirin is used to prevent thromboembolism in large VSDs. Digoxin, beta‑blockers, ACE inhibitors, and diuretics are not first‑line for a VSD with a thrill."
+  },
+  {
+   "q": "A 30‑year‑old woman with a repaired ventricular septal defect presents with a new systolic murmur and right ventricular hypertrophy on ECG. Which complication is most likely?",
+   "o": [
+    "Pulmonary valve stenosis",
+    "Aortic regurgitation",
+    "Mitral valve prolapse",
+    "Tricuspid regurgitation",
+    "Left ventricular hypertrophy"
+   ],
+   "a": 0,
+   "e": "Residual or recurrent VSD can cause pulmonary valve stenosis and right ventricular hypertrophy. Aortic regurgitation and mitral prolapse are unrelated; tricuspid regurgitation is less common in this setting. Left ventricular hypertrophy is not the primary complication."
+  }
  ],
- "kind": "pathology",
+ "saqs": [
+  {
+   "q": "Define physiological and pathological cardiac hypertrophy, giving one example of each.",
+   "marks": 5,
+   "answer": "Physiological hypertrophy is reversible, hormone-driven, and maintains normal architecture; example: athlete's heart. Pathological hypertrophy is stress-driven, often accompanied by fibrosis and functional decline; example: hypertensive left ventricular hypertrophy."
+  },
+  {
+   "q": "Describe the Reid index and its significance in chronic bronchitis.",
+   "marks": 5,
+   "answer": "The Reid index measures the ratio of mucous gland area to bronchial wall area on microscopy; normal is ≈0.4. In chronic bronchitis, chronic irritation causes gland hypertrophy and fibrosis, raising the index to >0.5, which is the histological hallmark explaining persistent mucus hypersecretion."
+  },
+  {
+   "q": "List four anatomical features of Tetralogy of Fallot and explain the role of right ventricular hypertrophy in its pathophysiology.",
+   "marks": 5,
+   "answer": "The four features are ventricular septal defect, pulmonary stenosis, overriding aorta, and right ventricular hypertrophy. RV hypertrophy develops as a compensatory response to outflow obstruction, generating the pressure load that shapes the ventricular morphology seen in this cyanotic congenital heart disease."
+  },
+  {
+   "q": "Outline the mechanism, features, and first-line management of hypertensive cardiac hypertrophy.",
+   "marks": 5,
+   "answer": "Chronic pressure overload from hypertension stimulates cardiomyocyte growth and fibroblast activation, leading to concentric wall thickening. Features include dyspnoea, angina, and systolic dysfunction. First-line management is blood pressure control with ACE inhibitors or ARBs to reverse remodelling and reduce morbidity."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, management, and complications of cardiac hypertrophy.",
+   "marks": 20,
+   "answer": "**Definition and Classification (4 marks):** Cardiac hypertrophy denotes ventricular wall thickening; physiological is reversible and adaptive, while pathological is stress-induced with fibrosis and functional impairment. **Etiology and Mechanism (4 marks):** Pressure overload (hypertension, aortic stenosis) causes concentric hypertrophy; volume overload (regurgitation, shunts) causes eccentric dilation. Sustained stretch activates mechanosensitive pathways, promoting cardiomyocyte hypertrophy and fibroblast-mediated collagen deposition. **Clinical Features (4 marks):** Asymptomatic in early stages; progressive dyspnoea on exertion, angina (due to subendocardial ischemia), syncope, and signs of heart failure (pedal oedema, basal crepitations). Physical findings may include a sustained heave and displaced apex beat. **Investigations (4 marks):** Electrocardiogram shows voltage criteria and strain patterns; chest X-ray reveals enlarged cardiac silhouette; echocardiography confirms wall thickness, systolic function, and diastolic dysfunction. Cardiac MRI provides tissue characterisation. **Management and Complications (4 marks):** Primary therapy targets the underlying cause: antihypertensives (ACEi/ARB/CCB) for pressure overload; valve intervention for stenosis/regurgitation. Complications include heart failure, atrial fibrillation, sudden cardiac death, and progressive systolic dysfunction despite regression of wall thickness in some treated patients."
+  }
+ ],
+ "related": [],
+ "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
-  "model": "openai/gpt-oss-120b",
-  "provider": "groq",
-  "reviewedAt": "2026-12-01",
-  "fixRounds": 1
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

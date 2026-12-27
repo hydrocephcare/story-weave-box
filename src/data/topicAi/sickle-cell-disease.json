@@ -1,241 +1,491 @@
 {
  "medical": true,
- "clinicalScope": "Sickle Cell Disease (HbSS genotype) in children and adults presenting to low‑resource East African hospitals",
+ "clinicalScope": "Sickle cell disease presenting with painful crises and anaemia in East African children and adults",
  "title": "Sickle Cell Disease",
  "subject": "Medicine",
- "summary": "Sickle cell disease is an inherited blood disorder where red cells become rigid and sickle‑shaped, causing painful crises, anemia and organ damage. In East Africa it is common, often presents with hand‑foot swelling in toddlers, and carries high infection risk because the spleen stops working.",
+ "summary": "Sickle cell disease is an inherited haemoglobin disorder where red blood cells become rigid and sickle-shaped under stress. This causes blocked blood flow, pain crises, chronic anaemia, and organ damage, particularly in malaria-endemic regions like East Africa.",
  "aka": [
   "Sickle cell anaemia",
   "HbSS disease"
  ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal recessive; both parents carriers"
+  },
+  {
+   "a": "Main risk",
+   "b": "Functional asplenia and overwhelming sepsis"
+  },
+  {
+   "a": "Key test",
+   "b": "Blood smear showing sickle cells"
+  },
+  {
+   "a": "First-line",
+   "b": "Hydroxycarbamide for prevention"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Sickle cell disease (SCD) is a group of autosomal recessive hemoglobinopathies, the most severe being homozygous HbSS. Prevalence in sub‑Saharan Africa reaches 1‑2 % of newborns, making it a leading cause of childhood morbidity and mortality.",
+   "h": "Definition and classification",
+   "p": "Sickle cell disease is a group of inherited disorders where haemoglobin S polymerises under low oxygen, distorting red cells into a sickle shape. The most severe form, HbSS (sickle cell anaemia), presents with severe symptoms; milder compound heterozygous forms exist.",
    "b": [
-    "Autosomal recessive inheritance; not X‑linked.",
-    "HbSS accounts for ~70 % of cases in East Africa.",
-    "Carrier frequency (HbAS) up to 20 % in some regions.",
-    "High mortality without newborn screening and prophylaxis."
+    "HbSS homozygotes have the most severe phenotype",
+    "HbSC and HbSβ-thalassaemia are compound heterozygous states",
+    "Sickle trait (AS) is usually asymptomatic with mild anaemia",
+    "Sickling occurs when oxygen tension falls below 5 kPa",
+    "Sickled cells block microcirculation causing vaso-occlusive crisis",
+    "Chronic anaemia results from premature red cell destruction"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "The primary cause is inheritance of two sickle β‑globin genes (HbS). Modifiers and triggers influence severity.",
+   "h": "Epidemiology",
+   "p": "Sickle cell disease is highly prevalent in sub-Saharan Africa, with Kenya reporting high carrier rates. It affects millions globally, but the burden is greatest in low-resource settings where healthcare access limits survival beyond childhood.",
    "b": [
-    "HbSS genotype – two sickle alleles.",
-    "Co‑inherited α‑thalassaemia – reduces HbS concentration, milder disease.",
-    "Dehydration, hypoxia, acidosis, extreme temperature – precipitate vaso‑occlusion.",
-    "Infections (malaria, pneumococcus, HIV, TB) increase sickling risk.",
-    "Low socioeconomic status → poor nutrition, limited access to care."
+    "Kenya has one of the highest global sickle cell burdens",
+    "Approximately 18,000 babies born annually with the disease in Kenya",
+    "Carrier frequency in some Kenyan regions exceeds 20%",
+    "Peak incidence in Western and Coastal provinces",
+    "Global distribution correlates with historical malaria endemicity"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Polymerisation of deoxygenated HbS distorts red cells, leading to hemolysis and vaso‑occlusion.",
+   "h": "Genetics and inheritance",
+   "p": "The disease results from a point mutation in the beta-globin gene on chromosome 11, substituting valine for glutamic acid. Inheritance is autosomal recessive; unaffected carriers have one normal and one sickle allele.",
    "b": [
-    "HbS polymerises when O₂ tension falls → rigid, sickle‑shaped RBCs.",
-    "Rigid cells obstruct microvasculature → ischemia, pain crises.",
-    "Chronic hemolysis releases free hemoglobin, scavenges nitric oxide → vasoconstriction, pulmonary hypertension.",
-    "Repeated splenic infarction → functional asplenia, Howell‑Jolly bodies on smear.",
-    "End‑organ damage from cumulative ischemia (kidney, brain, bone)."
+    "Mutation is a single nucleotide change (GAG>GTG) in HBB gene",
+    "Autosomal recessive inheritance requires two sickle alleles",
+    "Carriers (AS) are heterozygotes with sickle trait",
+    "Genetic counselling is essential for family planning",
+    "Prenatal testing available via chorionic villus sampling"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical manifestations evolve with age; early signs are characteristic, later complications dominate.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Deoxygenated haemoglobin S polymerises, forming long rods that distort red cell shape. Sickled cells adhere to endothelium, obstruct capillaries, and trigger inflammation, causing the clinical features of the disease.",
    "b": [
-    "Dactylitis (painful swelling of hands/feet) before age 2 – most common first presentation.",
-    "Recurrent vaso‑occlusive pain crises in long bones, chest, back.",
-    "Chronic hemolytic anemia → fatigue, pallor, jaundice, gallstones.",
-    "Functional asplenia → fever is an emergency (risk of encapsulated sepsis).",
-    "Growth retardation, delayed puberty, priapism in males."
+    "Deoxygenation triggers HbS polymerisation in sickle cells",
+    "Sickled cells adhere to vascular endothelium",
+    "Microvascular obstruction causes vaso-occlusive crisis",
+    "Obstruction leads to tissue ischemia and pain",
+    "Hemolysis releases free haemoglobin causing anaemia",
+    "Chronic vasculopathy damages organs over time"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and exam quickly identify crisis type and red‑flag complications.",
+   "h": "Pathology and organ changes",
+   "p": "Sickling begins at the molecular level and cascades into widespread tissue injury through repeated vaso-occlusion and chronic haemolysis.",
    "b": [
-    "Ask about pain pattern, triggers (cold, dehydration, infection), frequency of crises per year.",
-    "Enquire about recent fever, respiratory symptoms, urinary changes, neurologic deficits.",
-    "Examine for tenderness over long bones, swelling of hands/feet, splenomegaly (early) or absent spleen (later).",
-    "Check for jaundice, hepatomegaly, signs of heart failure, and respiratory distress.",
-    "Measure vitals; note tachypnea, hypoxia, or hypotension indicating severe crisis."
+    "Haemoglobin S polymerises into rigid fibres when deoxygenated, distorting the red cell into a characteristic crescent or sickle shape.",
+    "Sickled cells are rigid and adhesive, obstructing small vessels and causing ischaemic pain crises (vaso-occlusive crises) in bones, organs, and limbs.",
+    "Repeated splenic infarction leads to autosplenectomy by childhood, producing functional asplenia and susceptibility to encapsulated bacterial infection.",
+    "Chronic haemolysis shortens red cell survival, causing normocytic anaemia, jaundice, pigment gallstones, and high-output cardiac strain.",
+    "Bone marrow is hypercellular with erythroid hyperplasia; iron overload may develop from chronic transfusion or increased intestinal absorption.",
+    "Microscopic kidney changes include loss of concentrating ability (hyposthenuria) and later glomerular enlargement causing proteinuria and renal failure."
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Consider other causes of anemia, bone pain and fever common in low‑resource settings.",
+   "h": "Clinical features",
+   "p": "Sickle cell disease produces a predictable pattern of acute and chronic complications that vary with age and genotype severity.",
    "b": [
-    "Acute osteomyelitis (often Staph aureus) – localized warmth, pus, elevated CRP.",
-    "Septic arthritis – joint effusion, limited range of motion.",
-    "Thalassaemia major – microcytic anemia, absent sickle cells on smear.",
-    "Malaria – episodic fever, parasites on thick smear.",
-    "Acute leukemia – pancytopenia, blasts on peripheral smear."
+    "Dactylitis: painful symmetrical swelling of hands and feet in infants and toddlers, often the earliest presenting sign.",
+    "Vaso-occlusive pain crises: severe bone and joint pain triggered by infection, dehydration, cold, or stress.",
+    "Acute chest syndrome: fever, chest pain, hypoxia, and new pulmonary infiltrates; a leading cause of death.",
+    "Functional asplenia increases risk of overwhelming sepsis from Streptococcus pneumoniae, Haemophilus influenzae, and other encapsulated organisms.",
+    "Stroke occurs from large-vessel vasculopathy; children may present with hemiparesis or altered consciousness.",
+    "Chronic complications include leg ulcers, avascular necrosis of femoral heads, retinopathy, priapism, and renal papillary necrosis."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focused history identifies crisis triggers and complications; examination confirms anaemia, detects organ damage, and screens for acute emergencies.",
+   "b": [
+    "Ask about pain site, duration, triggers (fever, dehydration, cold), prior crises, and frequency of hospital admissions.",
+    "Screen for fever (emergency in sickle cell disease), chest symptoms, neurological deficits, priapism, and dark urine.",
+    "Examine for pallor, jaundice, splenomegaly (may still be palpable in young children), and leg ulcers.",
+    "Check vital signs including oxygen saturation; hypoxia triggers sickling and may indicate acute chest syndrome.",
+    "Examine the CNS for focal deficits suggesting stroke; examine fundi for proliferative sickle retinopathy.",
+    "In a low-resource setting, assess hydration status, temperature, and respiratory rate as markers of acute deterioration."
    ]
   },
   {
    "h": "Investigations and how to read them",
-   "p": "Prioritise tests that are available; interpret results in the context of limited resources.",
+   "p": "Investigations confirm the diagnosis, classify the genotype, assess anaemia severity, and detect acute complications early.",
+   "b": [
+    "Full blood count shows normocytic anaemia; reticulocyte count is elevated reflecting haemolysis; white count may be high.",
+    "Blood film shows sickle cells, target cells, Howell-Jolly bodies (confirming functional asplenia), and polychromasia.",
+    "Hb electrophoresis or HPLC identifies HbS percentage, distinguishes HbSS from HbSC or HbAS, and guides prognosis.",
+    "Sickling solubility test is a rapid screen; a positive result requires confirmation by electrophoresis.",
+    "Blood culture and chest radiograph are mandatory in any febrile patient to exclude sepsis and acute chest syndrome.",
+    "Serum bilirubin, LDH, and haptoglobin confirm haemolysis; creatinine and urinalysis screen for renal involvement."
+   ],
    "t": [
     {
-     "a": "Complete blood count (CBC) with reticulocyte count",
-     "b": "Quantifies anemia severity and marrow response; Hb < 8 g/dL with retic > 5 % suggests hemolysis."
+     "a": "Full blood count and reticulocytes",
+     "b": "Confirms anaemia and assesses bone marrow response; high reticulocytes indicate active haemolysis."
     },
     {
-     "a": "Peripheral blood smear",
-     "b": "Shows sickle‑shaped RBCs, target cells, Howell‑Jolly bodies; confirms diagnosis when electrophoresis unavailable."
+     "a": "Blood film",
+     "b": "Shows sickle cells, target cells, and Howell-Jolly bodies; Howell-Jolly bodies confirm functional asplenia."
     },
     {
-     "a": "Hemoglobin electrophoresis or HPLC",
-     "b": "Gold standard; HbS ≥ 50 % confirms SCD. If unavailable, rely on smear + clinical picture."
+     "a": "Hb electrophoresis / HPLC",
+     "b": "Confirms diagnosis and genotype; HbS homozygosity (HbSS) is the most severe common form."
     },
     {
-     "a": "Serum LDH, indirect bilirubin, haptoglobin",
-     "b": "Elevated LDH and indirect bilirubin with low haptoglobin indicate active hemolysis."
+     "a": "Sickling solubility test",
+     "b": "Rapid point-of-care screen; positive means sickle haemoglobin present but does not distinguish trait from disease."
     },
     {
-     "a": "Chest X‑ray (if respiratory symptoms)",
-     "b": "Detects infiltrates or pleural effusion in acute chest syndrome; if X‑ray not available, use clinical criteria (fever + new cough + hypoxia)."
+     "a": "Blood culture",
+     "b": "Identifies bacteraemia; essential in any febrile sickle cell patient because functional asplenia predisposes to encapsulated sepsis."
     },
     {
-     "a": "Urinalysis",
-     "b": "Detects hemoglobinuria during vaso‑occlusive crisis; proteinuria signals early renal involvement."
+     "a": "Chest radiograph",
+     "b": "Detects new pulmonary infiltrates indicating acute chest syndrome, a life-threatening complication requiring urgent intervention."
+    },
+    {
+     "a": "Serum bilirubin, LDH, haptoglobin",
+     "b": "Elevated bilirubin and LDH with low haptoglobin confirm ongoing haemolysis and help gauge severity."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Sickle cell disease must be distinguished from other causes of painful crises and anaemia in endemic regions. A systematic differential ensures no treatable mimic is missed.",
+   "b": [
+    "Differentiate vaso-occlusive crisis from osteomyelitis by absence of fever and normal WBC",
+    "Rule out thalassaemia trait in microcytic anaemia with normal Hb electrophoresis",
+    "Exclude simple iron deficiency by checking ferritin and RBC morphology",
+    "Distinguish acute chest syndrome from pneumonia by sickling on X-ray and pain predominance",
+    "Consider leukaemia in persistent unexplained cytopenias with abnormal blood film",
+    "Differentiate gout from dactylitis by joint distribution and urate crystal findings"
+   ],
+   "t": [
+    {
+     "a": "Hb electrophoresis",
+     "b": "Confirm sickle genotype (SS, SC, or S-beta thalassaemia); HbS peak on chromatography"
+    },
+    {
+     "a": "Blood film",
+     "b": "Sickle cells, target cells, Howell-Jolly bodies; absence of sickle cells excludes disease"
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity guides intensity of disease‑modifying therapy and follow‑up.",
+   "p": "Clinical severity is stratified by frequency of crises, organ involvement, and transfusion requirements. Staging guides prophylaxis and monitoring intensity.",
    "b": [
-    "Mild: ≤2 pain crises/year, no organ damage, Hb ≥ 8 g/dL.",
-    "Moderate: 3‑5 crises/year or early organ changes (splenomegaly, mild renal dysfunction).",
-    "Severe: >5 crises/year, stroke, pulmonary hypertension, renal failure, or Hb < 6 g/dL.",
-    "Use the WHO SCD severity classification adapted for low‑resource settings."
-   ]
-  },
-  {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑morbidities common in East Africa can mask or worsen SCD.",
-   "b": [
-    "Malaria infection – increases hemolysis, may mimic crisis.",
-    "HIV – immunosuppression raises sepsis risk; drug interactions with hydroxyurea.",
-    "Tuberculosis – chronic cough may be confused with acute chest syndrome.",
-    "Nutritional deficiencies (iron, folate) – exacerbate anemia.",
-    "Traditional herbal remedies – can cause nephrotoxicity or interfere with hydroxyurea."
+    "Mild: infrequent crises (<3/year), no organ damage, baseline Hb >80 g/L",
+    "Moderate: 3-4 crises/year, occasional acute chest, baseline Hb 60-80 g/L",
+    "Severe: >=5 crises/year, chronic organ damage, baseline Hb <60 g/L or transfusion-dependent",
+    "Strokes: history of prior stroke or transcranial Doppler >200 cm/s defines high risk",
+    "Splenic function: palpable spleen indicates function; absent = functional asplenia risk",
+    "Pain score: VAS >=7/10 or opioid requirement defines severe crisis needing admission"
+   ],
+   "t": [
+    {
+     "a": "Transcranial Doppler ultrasound",
+     "b": "Peak systolic velocity >200 cm/s indicates stroke risk; repeat annually from age 2 years"
+    },
+    {
+     "a": "Baseline Hb",
+     "b": "Below 80 g/L predicts increased morbidity; track trend over months"
+    }
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "Treat acute crises, prevent complications, and modify disease course.",
+   "p": "Management escalates from supportive care to disease-modifying therapies. Each step addresses the immediate threat and long-term prevention.",
    "b": [
-    "Acute pain crisis: aggressive oral/IV analgesia (opioids if needed), hydration 1.5‑2 L/m²/day, oxygen if SpO₂ < 94 %.",
-    "Fever in SCD: treat as emergency – give parenteral ceftriaxone (or ampicillin‑gentamicin if unavailable) after cultures, give IV fluids, monitor vitals.",
-    "Acute chest syndrome: broad‑spectrum antibiotics, oxygen, incentive spirometry, consider blood transfusion if Hb < 7 g/dL.",
-    "Hydroxyurea (if available): increases HbF, reduces crises; start after baseline CBC, monitor for cytopenia.",
-    "Vaccination & prophylaxis: pneumococcal conjugate vaccine, Hib, meningococcal vaccine, penicillin prophylaxis until age 5.",
-    "Transfusion therapy: simple transfusion for severe anemia or stroke; exchange transfusion if resources allow.",
-    "Education: hydration, temperature avoidance, prompt fever evaluation."
+    "Hydration: oral fluids first; IV if vomiting, severe pain, or unable to tolerate oral",
+    "Analgesia: step-wise ladder; NSAIDs for mild, weak opioids for moderate, strong opioids for severe",
+    "Transfusion: simple for acute anaemia <50 g/L or exchange for stroke, severe chest syndrome, or pre-op",
+    "Hydroxyurea: offered to all >=9 months to reduce crisis frequency and need for transfusion",
+    "Penicillin V prophylaxis: lifelong from 2 months until age 5 years, then assess risk persistence",
+    "Fever >38°C: immediate hospital admission, blood cultures, empiric ceftriaxone, and exchange if septic"
+   ],
+   "t": [
+    {
+     "a": "Reticulocyte count",
+     "b": "Rises during crisis indicating marrow compensation; falls if sequestration or transfusion occurring"
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Monitor hydroxyurea toxicity; baseline and quarterly if on therapy"
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in sickle cell disease target crisis pain, reduce sickling, or prevent complications. Each has a distinct action and safety profile.",
+   "b": [
+    "Hydroxyurea: increases HbF production, reduces sickling; taken orally, half-life ~3-4 hours",
+    "Adverse: myelosuppression, ulcer risk; monitor CBC monthly, stop if ANC <2.0 x10^9/L",
+    "Contraindication: pregnancy, severe renal impairment, active infection without specialist review",
+    "Interactions: hydroxyurea + radiotherapy increases toxicity; avoid with bone marrow suppressants",
+    "Monitor: CBC, fetal monitoring if childbearing age, adherence, and hydroxyurea dose adjustments",
+    "Simple transfusion: raises Hb quickly; risks include iron overload, alloimmunisation, and viral transmission",
+    "Exchange transfusion: removes sickled cells; indicated for stroke, acute chest, or multi-organ failure",
+    "Analgesics: NSAIDs reduce inflammation; opioids act on central mu-receptors; monitor respiratory rate",
+    "Penicillin V: penicillin VK; good oral absorption, half-life 0.5-1 hour; stops if penicillin allergy confirmed"
+   ],
+   "t": [
+    {
+     "a": "HbF induction",
+     "b": "Hydroxyurea shifts globin chain synthesis from beta to gamma; increases HbF percentage over weeks"
+    },
+    {
+     "a": "Transfusion thresholds",
+     "b": "Simple transfusion when Hb <50 g/L; exchange when HbS >50% or stroke risk high"
+    }
    ]
   },
   {
    "h": "Complications and red flags",
-   "p": "Recognise life‑threatening events early.",
+   "p": "Sickle cell disease causes chronic hemolysis, vaso-occlusive crises, and progressive organ damage. Fever in a patient with sickle cell disease is a medical emergency until proven otherwise.",
    "b": [
-    "Acute chest syndrome – fever, chest pain, hypoxia; mortality high without ICU.",
-    "Splenic sequestration – sudden abdominal fullness, Hb drop > 2 g/dL, tachycardia.",
-    "Stroke – focal neurologic deficit, seizures; urgent neuro‑imaging if possible.",
-    "Severe sepsis – fever, hypotension, altered mental status; start empiric antibiotics immediately.",
-    "Renal failure – oliguria, rising creatinine; consider dialysis if available."
+    "Splenic sequestration causes sudden left upper quadrant pain and rapid Hb drop, often in children under 5",
+    "Acute chest syndrome presents with fever, cough, and new pulmonary infiltrate, a leading cause of death",
+    "Stroke risk is high; sudden weakness, speech difficulty, or seizures require immediate imaging",
+    "Priapism lasting >2 hours is an urological emergency to preserve erectile function",
+    "Chronic dactylitis or bone pain may signal osteomyelitis, especially with fever and raised inflammatory markers",
+    "Silent cerebral infarcts may present only with declining school performance or attention deficits"
    ]
   },
   {
    "h": "Special groups",
-   "p": "Pregnant women, infants, and adults have distinct needs.",
+   "p": "Management differs by age, physiological state, and comorbidities. All patients with sickle cell disease need individualized care plans.",
    "b": [
-    "Infants (<6 months): start penicillin prophylaxis after newborn screen; avoid aspirin.",
-    "Pregnancy: increased vaso‑occlusive risk; monitor for pre‑eclampsia, fetal growth restriction; transfuse if Hb < 7 g/dL.",
-    "Adults: higher risk of pulmonary hypertension and leg ulcers; screen with echocardiogram if symptomatic.",
-    "Patients with HIV: adjust hydroxyurea dose, monitor CD4 count.",
-    "Travelers to malaria endemic areas: strict chemoprophylaxis and insect protection."
+    "Pregnancy increases risk of vaso-occlusive crisis, preterm delivery, and maternal mortality; specialist antenatal care is essential",
+    "Breastfeeding is encouraged; maternal sickling does not contraindicate nursing, but drug choices must be reviewed",
+    "Newborns with sickle cell disease need penicillin prophylaxis from 2 months of age and lifelong pneumococcal vaccination",
+    "Children require monthly penicillin prophylaxis, transcranial Doppler screening from age 2, and annual eye exams for retinopathy",
+    "Older adults have higher baseline pain burden, increased risk of multi-organ failure, and may present with atypical symptoms",
+    "Kidney disease (proteinuria, concentrating defect) and liver disease (jaundice, hepatomegaly) are common chronic complications requiring monitoring",
+    "HIV co-infection accelerates disease severity; antiretroviral therapy must be carefully selected to avoid sickle cell drug interactions"
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Regular care dramatically improves survival; most deaths in low‑resource settings are preventable.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early intervention and chronic disease management improve survival and quality of life. Public health measures reduce preventable complications.",
    "b": [
-    "Annual review: CBC, renal & liver function, blood pressure, growth parameters.",
-    "Transcranial Doppler ultrasound (if available) for stroke risk in children.",
-    "Vaccination schedule adherence reduces sepsis mortality.",
-    "Hydroxyurea use cuts crisis frequency by ~50 % and improves survival.",
-    "Community education on hydration, fever management, and early clinic presentation."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain labs may be falsely normal or abnormal in SCD.",
-   "b": [
-    "Serum bilirubin may be mildly elevated chronically; a sudden rise suggests hemolytic crisis.",
-    "LDH can be high at baseline; trend rather than single value guides decisions.",
-    "Reticulocyte count may be low during aplastic crisis (parvovirus B19) despite chronic high counts.",
-    "Chest X‑ray may be normal early in acute chest syndrome; rely on clinical criteria.",
-    "Peripheral smear may miss sickle cells if patient is on hydroxyurea and HbF is high."
+    "Primary prevention: newborn screening, maternal education on fever as emergency, and pneumococcal vaccination at recommended ages",
+    "Secondary prevention: transcranial Doppler ultrasound screening children 2-16 years, regular ophthalmology review, and penicillin prophylaxis to prevent sepsis",
+    "Tertiary prevention: chronic transfusion programs for secondary stroke prevention, hydroxyurea to reduce crisis frequency and need for transfusion",
+    "Vaccination: lifelong pneumococcal, meningococcal, and annual influenza vaccines are mandatory; hepatitis B vaccination is also recommended",
+    "Screening: annual urine albumin-to-creatinine ratio for kidney disease, liver function tests, and ophthalmology screening for retinopathy",
+    "Prognosis: with modern care, median survival exceeds 50 years; death most commonly results from acute chest syndrome, stroke, or multi-organ failure"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever > 38.5 °C in any child with SCD",
-  "Sudden drop in hemoglobin > 2 g/dL",
-  "New onset chest pain with shortness of breath or hypoxia",
-  "Severe abdominal distension with rapid heart rate",
-  "Neurologic deficit or seizure"
+  "Fever in a child with sickle cell disease — treat as emergency, go immediately",
+  "Sudden severe pain in chest, abdomen or limbs — risk of acute chest syndrome or crisis",
+  "Rapid breathing, chest pain or cough — possible acute chest syndrome",
+  "Sudden weakness on one side or difficulty speaking — possible stroke",
+  "Pale conjunctivae, rapid heartbeat, or refusal to feed — possible severe anaemia or splenic sequestration",
+  "Priapism lasting more than a few hours in a male child",
+  "Swelling of hands and feet with fever — dactylitis with possible infection"
  ],
  "faq": [
   {
-   "q": "Why does splenic function disappear in SCD?",
-   "a": "Repeated micro‑infarctions cause fibrosis and loss of splenic tissue, leaving the patient functionally asplenic."
+   "q": "Is sickle cell disease inherited in an autosomal recessive pattern?",
+   "a": "Yes, sickle cell disease is autosomal recessive. Two carrier parents (sickle cell trait) have a 25% chance of an affected child with each pregnancy."
   },
   {
-   "q": "Can hydroxyurea cure SCD?",
-   "a": "No; it increases fetal hemoglobin and reduces crises but does not eradicate the sickle gene."
+   "q": "Why is fever an emergency in sickle cell disease?",
+   "a": "Children become functionally asplenic early, making them vulnerable to overwhelming sepsis from encapsulated organisms such as Streptococcus pneumoniae and Haemophilus influenzae."
   },
   {
-   "q": "What is the first step when a child with SCD presents with fever?",
-   "a": "Treat as sepsis: obtain cultures, start parenteral antibiotics, give IV fluids, and admit for observation."
+   "q": "Can a person with sickle cell trait develop symptoms?",
+   "a": "Sickle cell trait carriers are usually asymptomatic but may develop symptoms under extreme conditions such as severe dehydration, high altitude, or intense exertion."
   }
  ],
  "exam": [
-  "A 3‑year‑old with SCD presents with hand swelling and fever. What is the most likely diagnosis and immediate management? — Dactylitis; give analgesia, hydration, and start empiric antibiotics because fever in SCD is an emergency.",
-  "Explain how dehydration precipitates a vaso‑occlusive crisis. — Low plasma volume increases blood viscosity; sickled cells have less space to flow, promoting polymerisation and microvascular blockage.",
-  "Interpret a peripheral smear showing sickle cells, target cells, and Howell‑Jolly bodies. — Confirms SCD with functional asplenia; Howell‑Jolly bodies indicate absent splenic filtration.",
-  "A patient has Hb 6 g/dL, retic 12 %, LDH 800 U/L. What does this pattern indicate? — Severe hemolytic anemia with high marrow response; likely acute crisis or splenic sequestration.",
-  "How does hydroxyurea reduce pain crises? — Increases HbF production, which inhibits HbS polymerisation, decreasing sickling and vaso‑occlusion.",
-  "What are the red‑flag features of acute chest syndrome? — Fever, new pulmonary infiltrate, chest pain, hypoxia (SpO₂ < 94 %), and tachypnea.",
-  "A child with SCD develops sudden abdominal fullness and a drop in Hb from 9 to 6 g/dL. What is the likely complication and next step? — Splenic sequestration; give rapid IV fluids and consider blood transfusion.",
-  "Why is pneumococcal vaccination critical in SCD? — Functional asplenia impairs clearance of encapsulated organisms; pneumococcus is a leading cause of fatal sepsis.",
-  "Describe how you would differentiate an SCD vaso‑occlusive pain crisis from osteomyelitis in a low‑resource setting. — Pain crisis: diffuse bone pain, no localized warmth, normal CRP; osteomyelitis: focal tenderness, swelling, high CRP, possible sinus tract.",
-  "A patient on hydroxyurea has a CBC showing WBC 2 × 10⁹/L. What does this mean for therapy? — Possible myelosuppression; hold hydroxyurea and monitor counts before restarting.",
-  "What screening test predicts stroke risk in children with SCD? — Transcranial Doppler ultrasound; velocities > 200 cm/s indicate high risk.",
-  "Explain why a normal LDH does not rule out a hemolytic crisis in SCD. — Baseline LDH is often elevated; trends and accompanying clinical signs are more informative."
+  "A 4-year-old with sickle cell disease presents with bilateral hand and foot swelling. What is the diagnosis and mechanism? — Dactylitis (hand-foot syndrome) caused by vaso-occlusion in small bones of hands and feet; common first presentation in young children",
+  "How do you distinguish a vaso-occlusive pain crisis from acute chest syndrome in a sickle cell patient? — Acute chest syndrome requires a new pulmonary infiltrate on chest X-ray plus fever, chest pain, or respiratory symptoms; pain crisis alone has no new infiltrate",
+  "Why must fever in a child with sickle cell disease be treated as an emergency? — Functional asplenia leads to high risk of overwhelming sepsis from encapsulated organisms; rapid deterioration can occur within hours",
+  "What are the long-term complications of sickle cell disease affecting the spleen? — Repeated infarction causes autosplenectomy leading to functional asplenia, increasing susceptibility to encapsulated bacterial infections",
+  "A patient with sickle cell disease has a haemoglobin drop and rapidly enlarging spleen. What is happening? — Splenic sequestration crisis; sickled cells trap blood in the spleen causing rapid splenic enlargement and life-threatening anaemia",
+  "Why are children with sickle cell disease given prophylactic penicillin? — To prevent pneumococcal infection due to functional asplenia; standard in young children until at least age 5",
+  "What investigations confirm sickle cell disease? — Sickling test, haemoglobin electrophoresis showing HbS, and full blood count showing anaemia with sickled cells on blood film",
+  "A pregnant woman with sickle cell disease presents at 30 weeks with abdominal pain and fever. What are the concerns? — Pregnancy increases risk of vaso-occlusive crises, infection, anaemia, preterm labour, and acute chest syndrome; requires close monitoring and multidisciplinary care",
+  "Why should pethidine be avoided or used cautiously in sickle cell pain crises? — Pethidine (meperidine) has a toxic metabolite norpethidine that can accumulate and cause seizures, especially with repeated dosing or renal impairment",
+  "What is the role of hydroxyurea in sickle cell disease? — Hydroxyurea increases fetal haemoglobin (HbF), reducing sickling, frequency of pain crises, and incidence of acute chest syndrome",
+  "How does sickle cell disease cause stroke and how is it managed acutely? — Large vessel vasculopathy or intimal hyperplasia causes ischaemic stroke; acute management includes simple or exchange transfusion to reduce HbS below 30%",
+  "A child with sickle cell disease presents with knee pain, fever, and inability to weight-bear. What is the differential? — Vaso-occlusive crisis, osteomyelitis (Salmonella or Staphylococcus), and septic arthritis; requires blood cultures, imaging, and possibly aspiration to differentiate"
  ],
- "related": [
-  "Acute chest syndrome",
-  "Splenic sequestration",
-  "Stroke in sickle cell disease",
-  "Hydroxyurea therapy",
-  "Functional asplenia",
-  "Hemoglobin electrophoresis",
-  "Malaria in sickle cell disease",
-  "Pneumococcal prophylaxis"
+ "mcqs": [
+  {
+   "q": "A 5-year-old with sickle cell disease presents with fever. What is the most critical immediate action?",
+   "o": [
+    "Administer antipyretics",
+    "Obtain blood cultures",
+    "Start IV fluids",
+    "Give broad-spectrum antibiotics",
+    "Request chest X-ray"
+   ],
+   "a": 3,
+   "e": "Children with sickle cell disease are functionally asplenic and at high risk of overwhelming sepsis from encapsulated organisms; fever is an emergency requiring immediate antibiotics after cultures."
+  },
+  {
+   "q": "A 10-year-old with sickle cell disease has painful swelling of the right foot. What is the most likely diagnosis?",
+   "o": [
+    "Acute chest syndrome",
+    "Osteomyelitis",
+    "Dactylitis",
+    "Vaso-occlusive crisis",
+    "Septic arthritis"
+   ],
+   "a": 2,
+   "e": "Dactylitis, painful hand and foot swelling, is a classic early presentation of sickle cell disease; vaso-occlusive crisis typically involves long bones and joints."
+  },
+  {
+   "q": "A 6-year-old with sickle cell disease has a chest X-ray showing consolidation. What complication should be ruled out first?",
+   "o": [
+    "Pulmonary embolism",
+    "Acute chest syndrome",
+    "Empyema",
+    "Pneumothorax",
+    "Bronchiolitis"
+   ],
+   "a": 1,
+   "e": "Acute chest syndrome, defined by new pulmonary infiltrate and fever or respiratory symptoms, is the leading cause of death in sickle cell disease and must be excluded in any chest X-ray abnormality."
+  },
+  {
+   "q": "Laboratory findings in a sickle cell crisis show which of the following?",
+   "o": [
+    "Increased reticulocyte count",
+    "Decreased white blood cells",
+    "Normal platelet count",
+    "Elevated fibrinogen",
+    "Low serum iron"
+   ],
+   "a": 0,
+   "e": "Reticulocyte count is elevated as the bone marrow compensates for chronic hemolysis; white cell and platelet counts may be variable but are not characteristically decreased."
+  },
+  {
+   "q": "A 4-year-old with sickle cell disease has dactylitis and HbS on newborn screening. What is the most important next step in management?",
+   "o": [
+    "Start penicillin prophylaxis",
+    "Begin hydroxyurea",
+    "Schedule splenectomy",
+    "Perform transcranial Doppler",
+    "Initiate transfusion therapy"
+   ],
+   "a": 0,
+   "e": "Penicillin prophylaxis is recommended from age 2 months to prevent overwhelming sepsis in asplenic children with sickle cell disease."
+  },
+  {
+   "q": "Transcranial Doppler ultrasound in a sickle cell patient shows a time-averaged mean velocity of 200 cm/s. What does this indicate?",
+   "o": [
+    "Normal flow",
+    "Conditional blood transfusion range",
+    "High risk of stroke, exchange transfusion considered",
+    "Iron overload",
+    "Renal dysfunction"
+   ],
+   "a": 2,
+   "e": "A velocity of 200 cm/s meets the conditional transfusion threshold; values 200-300 cm/s indicate increased stroke risk where chronic transfusion is considered."
+  },
+  {
+   "q": "A 10‑year‑old boy with known sickle cell disease presents with fever and a new cough. Chest X‑ray shows lobar consolidation. Which of the following is the most appropriate first‑line antibiotic in a low‑resource East African hospital?",
+   "o": [
+    "Amoxicillin",
+    "Azithromycin",
+    "Ceftriaxone",
+    "Clindamycin",
+    "Metronidazole"
+   ],
+   "a": 2,
+   "e": "Ceftriaxone is recommended as first‑line empiric therapy for community‑acquired pneumonia in sickle cell patients, providing broad coverage including Streptococcus pneumoniae. Amoxicillin is inadequate for pneumococcal coverage; azithromycin lacks adequate coverage; clindamycin and metronidazole are not first‑line for pneumonia."
+  },
+  {
+   "q": "A 6‑year‑old girl with sickle cell disease develops sudden swelling of both hands and feet. Which laboratory finding is most characteristic of this episode?",
+   "o": [
+    "Elevated white cell count",
+    "Low reticulocyte count",
+    "High reticulocyte count",
+    "Normal hemoglobin",
+    "Elevated platelets"
+   ],
+   "a": 2,
+   "e": "Dactylitis is a vaso‑occlusive crisis; reticulocyte count rises as marrow responds to anemia. Low reticulocyte count would suggest aplastic crisis, not dactylitis. White cell and platelet counts may be normal or mildly elevated."
+  },
+  {
+   "q": "Which of the following is a major cause of death in children with sickle cell disease in low‑resource settings?",
+   "o": [
+    "Severe malaria",
+    "Acute chest syndrome",
+    "Pulmonary embolism",
+    "Renal failure",
+    "Stroke"
+   ],
+   "a": 1,
+   "e": "Acute chest syndrome is the leading cause of mortality in children with sickle cell disease, especially where supportive care is limited. Malaria, pulmonary embolism, renal failure and stroke are important but less common causes of death."
+  },
+  {
+   "q": "A 3‑year‑old child with sickle cell disease presents with fever and a sudden drop in hemoglobin. Which complication is most likely?",
+   "o": [
+    "Vaso‑occlusive crisis",
+    "Aplastic crisis",
+    "Severe anemia due to hemolysis",
+    "Splenic sequestration",
+    "Iron overload"
+   ],
+   "a": 1,
+   "e": "A sudden drop in hemoglobin with fever in a sickle cell child is classic for aplastic crisis, often due to parvovirus B19 infection. Vaso‑occlusive crisis does not cause a rapid hemoglobin fall; hemolysis is chronic; splenic sequestration causes splenomegaly; iron overload is unrelated."
+  },
+  {
+   "q": "Which of the following is the most appropriate first‑step management for a sickle cell patient with acute chest syndrome in a low‑resource setting?",
+   "o": [
+    "Immediate exchange transfusion",
+    "High‑flow oxygen and analgesia",
+    "Hydroxyurea initiation",
+    "Blood transfusion only",
+    "IV fluids only"
+   ],
+   "a": 1,
+   "e": "High‑flow oxygen and analgesia are the first steps to relieve hypoxia and pain. Exchange transfusion is reserved for severe cases and may not be available. Hydroxyurea is long‑term therapy; blood transfusion and fluids are supportive but not first‑line."
+  }
  ],
+ "saqs": [
+  {
+   "q": "Describe the blood smear findings in sickle cell disease.",
+   "marks": 5,
+   "answer": "Numerous red blood cells with crescent or sickle shape. Contrast with normal biconcave disc-shaped cells."
+  },
+  {
+   "q": "Why are children with sickle cell disease at high risk of sepsis?",
+   "marks": 5,
+   "answer": "Sickle cell disease causes functional asplenia. This leads to high risk of overwhelming sepsis from encapsulated organisms such as pneumococcus."
+  },
+  {
+   "q": "What is the inheritance pattern of sickle cell disease?",
+   "marks": 5,
+   "answer": "Sickle cell disease is inherited in an autosomal recessive pattern."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, features, investigations, management and complications of sickle cell disease.",
+   "marks": 20,
+   "answer": "Causes and Mechanism: Sickle cell disease is an inherited autosomal recessive blood disorder. A homozygous mutation in the beta-globin gene produces haemoglobin S. Under low oxygen tension, HbS polymerises, causing red cells to become rigid and sickle-shaped. These cells occlude microvasculature, causing ischemia and painful crises. Features: Anaemia, dactylitis, hand-foot swelling, and organ damage. Investigations: Blood smear shows sickled red cells; haemoglobin electrophoresis confirms HbS. Baseline investigations include CBC, reticulocyte count, and transcranial Doppler ultrasound in children. Management: Analgesia for painful crises; hydroxycarbamide to increase fetal haemoglobin and reduce crises; penicillin prophylaxis in children; pneumococcal vaccination. Transfusions for severe anaemia or stroke. Complications: Stroke, acute chest syndrome, organ damage (splenic, renal, hepatic), priapism, and increased infection risk due to functional asplenia."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-27",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-27",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-27",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-27",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }
