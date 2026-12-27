@@ -28,6 +28,7 @@ export default function Flashcards() {
   const due = useDueCount();
   const pictures = usePictures("flashcard");
   const [rows, setRows] = useState<Row[] | null>(null);
+  const [failed, setFailed] = useState(false);
   const [unit, setUnit] = useState("");
   const [q, setQ] = useState("");
   const [shown, setShown] = useState(40);
@@ -35,7 +36,7 @@ export default function Flashcards() {
   useEffect(() => {
     updateMetaTags({ title: "Flashcards", description: "Flashcards made from the Ompath Study notes: flip, swipe and revise by unit. A deck is made for every note you read." });
     let on = true;
-    void siteRows("flashcard_sets", "id,title,slug,category,created_at,cards__len").then((data) => { if (on) setRows((data ?? []).map((r) => ({ ...r, category: r.category || "Uncategorized", card_count: Number(r.cards__len) || 0 }))); });
+    void siteRows("flashcard_sets", "id,title,slug,category,created_at,cards__len").then((data) => { if (!on) return; setFailed(!data?.length); setRows((data ?? []).map((r) => ({ ...r, category: r.category || "Uncategorized", card_count: Number(r.cards__len) || 0 }))); });
     return () => { on = false; };
   }, []);
 
@@ -101,6 +102,7 @@ export default function Flashcards() {
             {units.length > 1 && <select value={unit} onChange={(e) => { setUnit(e.target.value); setShown(40); }} aria-label="Unit" className="h-10 w-full rounded-lg border border-input bg-background px-3 text-sm sm:w-72"><option value="">All units</option>{units.map((u) => <option key={u} value={u}>{u}</option>)}</select>}
           </div>
           {rows === null ? <div className={`mt-4 ${rowGrid}`} aria-busy="true">{Array.from({ length: 8 }, (_, i) => <div key={i} className="flex items-center gap-3.5 border-b border-border py-3"><span className="h-14 w-14 animate-pulse rounded-lg bg-muted" /><span className="h-4 flex-1 animate-pulse rounded bg-muted" /></div>)}</div>
+            : failed ? <p role="alert" className="mt-10">The decks could not be loaded. <button type="button" onClick={() => window.location.reload()} className="font-bold text-primary underline">Try again</button></p>
             : list.length === 0 ? <p className="mt-10 text-center text-muted-foreground">No deck matches that. Try a shorter word, or open a note: a deck is made from every note you read.</p>
             : groups.map(([u, items]) => (
               <div key={u} className="mt-7">

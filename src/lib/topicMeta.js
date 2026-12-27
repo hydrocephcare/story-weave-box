@@ -13,6 +13,8 @@ export function isJunkTopic(name) {
   if (/\b(of|and|the|in|to|for|with|on|by)$/i.test(n)) return true;           // cut off mid-phrase
   if (/^(of|and|the|in|to|for|with|on|by)\b/i.test(n)) return true;
   if (/\b\d+\s*(of|\/)\s*\d+\b/i.test(n) || /^part\s*\d+/i.test(n)) return true;      // "Part 4 of 4"
+  if (/\b20[012]\d\b|\bend\W+of\W+year\b|\bsemester\b|\bcourse( outline)?$|\b(crash|crush) course\b|\bcontinuous assessment\b|\bpaper\b|\bspotters\b|\(sections?\b|^M[A-Z]{3} ?\d{4}\b/i.test(n)) return true; // an exam, a course or a dated file
+  if (/^(follow.?up|a focus on .*|clinical (syndromes|diseases|uses|applications?|clarifications|endocrinology cases)|general concepts|types uses .*|presentation on .*)$/i.test(n)) return true; // a heading, not a subject
   if (/\bwith ans(wers?)?\b|\b(pat|cat)\s*\d+\b|\bend (of )?year\b|\bpast papers?\b|\.(pdf|docx?|pptx?)\b/i.test(n)) return true; // named after an exam file
   const words = n.toLowerCase().replace(/[^a-z0-9\s-]/g, " ").split(/[\s-]+/).filter(Boolean);
   return words.length > 0 && words.every((w) => GENERIC.has(w) || /^\d+$/.test(w));

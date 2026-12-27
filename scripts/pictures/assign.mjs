@@ -33,7 +33,7 @@ const has = (it) => reg[KINDS[it.k]][key(it)]?.length ?? 0;
 function subjectPicture(it, extra = []) {
   const o = { used, usedSeries, pathology: pathology(it), parts: partsOf(`${it.title} ${it.subs.join(" ")}`) };
   // one everyday word ("sites", "growth") says nothing: a lone word has to be a rare one
-  const telling = (s, least) => { const ws = words(s).filter((w) => ix.post.has(w)); return ws.reduce((n, w) => n + ix.idf(w), 0) >= least; };
+  const telling = (s, least) => { const ws = words(s).filter((w) => ix.post.has(w)); return ws.reduce((n, w) => n + ix.idf(w), 0) >= least || (it.k === "t" && (s === it.subs[0] || ALSO[it.id]?.includes(s))) || words(it.title).every((w) => ws.includes(w)); };
   for (const s of it.subs) { if (!telling(s, 5)) continue; const h = find(ix, s, o)[0]; if (h) return h.p; }
   for (const s of it.subs.slice(0, 2)) { // a long name: its two or its one most specific word
     const ws = words(s).filter((w) => ix.post.has(w)).sort((a, b) => ix.idf(b) - ix.idf(a));
@@ -53,8 +53,11 @@ function themePicture(it) {
   for (let i = 0; i < list.length; i++) { const at = (start + i) % list.length; const h = find(ix, list[at], { used, usedSeries, pathology: pathology(it), strict: true })[0]; if (h) { cursor.set(t, at + 1); return h.p; } }
   return null;
 }
+// the topics most people open choose before anything else; some are known by another name in a picture library
+const ALSO = { hypertension: ["Blood pressure", "Sphygmomanometer"], anaemia: ["Iron deficiency anemia", "Red blood cells"], epilepsy: ["Seizure", "EEG"], sepsis: ["Septic shock", "Bacteremia"], jaundice: ["Bilirubin", "Neonatal jaundice"], preeclampsia: ["Pre eclampsia", "Eclampsia"], hiv: ["HIV virus", "HIV replication"], "hiv-and-aids": ["HIV virion", "HIV"] };
+for (const it of items) if (it.k === "t" && ALSO[it.id]) it.subs = [...it.subs, ...ALSO[it.id]];
 const order = { a: 0, m: 1, t: 2, f: 3, e: 4 };
-const queue = items.filter((i) => !has(i)).sort((x, y) => (x.k === "t" && (x.d ?? 0) >= 25 ? 0.5 : order[x.k]) - (y.k === "t" && (y.d ?? 0) >= 25 ? 0.5 : order[y.k]) || (y.d ?? 0) - (x.d ?? 0));
+const queue = items.filter((i) => !has(i)).sort((x, y) => Number(y.k === "t" && y.d >= 60) - Number(x.k === "t" && x.d >= 60) || (x.k === "t" && (x.d ?? 0) >= 25 ? 0.5 : order[x.k]) - (y.k === "t" && (y.d ?? 0) >= 25 ? 0.5 : order[y.k]) || (y.d ?? 0) - (x.d ?? 0));
 const why = {};
 for (const pass of ["subject", "theme"]) for (const it of queue) {
   if (has(it)) continue;
