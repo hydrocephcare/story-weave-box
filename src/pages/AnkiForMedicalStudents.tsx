@@ -13,8 +13,8 @@ const LI = "leading-relaxed text-foreground/90";
 export default function AnkiForMedicalStudents() {
   useEffect(() => {
     updateMetaTags({
-      title: "Anki for medical students: how to make flashcards from lectures fast",
-      description: "What Anki is, why spaced repetition works for medicine, how to write good cards, and a free tool that turns PDFs and slides into Anki cards automatically.",
+      title: "Anki for medical students: using flashcards for revision",
+      description: "A practical guide to Anki, active recall, spaced repetition and creating effective flashcards for medical study.",
       url: "https://www.ompathstudy.com/anki-for-medical-students",
       type: "article",
       keywords: ["Anki for medical students", "make Anki cards from PDF", "Anki card generator", "AI flashcard maker free", "spaced repetition medicine", "Anki cards from lecture slides", "Anki MBChB", "Anki Kenya medical students"],
@@ -27,8 +27,8 @@ export default function AnkiForMedicalStudents() {
 
   return (
     <div className="pb-16">
-      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Flashcards", to: "/flashcards" }, { label: "Anki guide" }]} title="Anki for medical students: make flashcards from your lectures, fast"
-        lead="Reading your notes again feels productive, but it is one of the weakest ways to learn. Anki fixes that. This guide explains what Anki is, how to write cards that work, and how to stop losing your evenings to card making." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-for-medical-students" />
+      <PageBand crumbs={[{ label: "Home", to: "/" }, { label: "Flashcards", to: "/flashcards" }, { label: "Anki guide" }]} title="Anki for medical students: a guide to effective revision"
+        lead="Learn how Anki, active recall and spaced repetition can support consistent medical revision, and how to create focused cards from your study materials." links={[{ to: "/flashcards", label: "Flashcards" }, { to: "/anki-for-medical-students", label: "Anki guide" }, { to: "/anki-card-maker", label: "Anki Card Maker" }, { to: "/anki-card-maker/blog", label: "Why I built it" }]} here="/anki-for-medical-students" />
     <article className="mx-auto max-w-6xl px-5 py-6 sm:py-8 [&>*]:max-w-3xl [&>h2:first-child]:mt-0">
 
       <h2 className={H2}>What Anki is, in one minute</h2>
@@ -50,10 +50,10 @@ export default function AnkiForMedicalStudents() {
       </ul>
 
       <h2 className={H2}>The real problem is making the cards</h2>
-      <p className={P}>A single lecture can have 90 slides. Turning them into good cards by hand takes hours, and most students give up by week three. This is where a card maker helps.</p>
+      <p className={P}>Preparing cards from lecture materials can take considerable time. A card-making tool can help organise that process while leaving you in control of what you study.</p>
 
       <h2 className={H2}>Turn PDFs and slides into Anki cards automatically</h2>
-      <p className={P}><strong>Anki Card Maker</strong> is a free Windows app built by a Year 4 medical student. Give it a PDF, PowerPoint or Word file, or a whole folder, and it builds concept cards and cloze cards straight into your own Anki, tagged and with the source slide. You use your own free AI key, so there is no subscription.</p>
+      <p className={P}><strong>OmpathStudy Anki Card Maker</strong> is a free Windows companion app for preparing Anki cards from PDF, PowerPoint and Word lecture files, including batches of files in a folder. It can generate concept question-and-answer cards and cloze cards, then add them to the Anki deck you select with tags and source-slide references. It uses an AI provider key that you supply.</p>
       <div className="mt-5 flex flex-wrap gap-3">
         <Button asChild><Link to="/anki-card-maker"><Download className="mr-2 h-4 w-4" /> Get Anki Card Maker</Link></Button>
         <Button asChild variant="outline"><Link to="/anki-card-maker/blog">Why I built it</Link></Button>
