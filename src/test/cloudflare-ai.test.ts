@@ -43,7 +43,8 @@ describe("Cloudflare Workers AI", () => {
   it("keeps the daily allowances for students until the last hour of the day", async () => {
     expect(mayUseDailyAllowance("user", new Date("2026-12-27T09:00:00Z"))).toBe(true);
     expect(mayUseDailyAllowance("workflow", new Date("2026-12-27T22:59:00Z"))).toBe(false);
-    expect(mayUseDailyAllowance("workflow", new Date("2026-12-27T23:10:00Z"))).toBe(true);
+    expect(mayUseDailyAllowance("workflow", new Date("2026-12-27T23:10:00Z"))).toBe(false);
+    expect(mayUseDailyAllowance("workflow", new Date("2026-12-27T23:25:00Z"))).toBe(true);
     vi.useFakeTimers({ now: new Date("2026-12-27T09:00:00Z"), toFake: ["Date"] });
     const f = vi.fn(async () => good());
     await askGroqDirect("json", { env: { ...envFor("f"), CEREBRAS_API_KEY: "c2", GROQ_API_KEYS: "g1,g2" }, keyRole: "workflow", fetchImpl: f as unknown as typeof fetch });
