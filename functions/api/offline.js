@@ -19,14 +19,14 @@ export async function onRequestGet({ request }) {
   const kind = searchParams.get("kind") || "", year = searchParams.get("year") || "", page = searchParams.get("page") || "0";
   if (!Object.hasOwn(KINDS, kind) || !/^[1-6]$/.test(year) || !/^\d{1,2}$/.test(page)) return json({ error: "Bad request." }, 400, "no-store");
   const cache = caches.default;
-  const key = new Request(`https://offline.ompathstudy.invalid/v1/${year}/${kind}/${Number(page)}`);
+  const key = new Request(`https://offline.ompathstudy.invalid/v2/${year}/${kind}/${Number(page)}`);
   const saved = await cache.match(key);
   if (saved) return saved;
   try {
     const url = process.env.DATABASE_URL || process.env.NEON_DATABASE_URL;
     if (!url) throw new Error("Database is not configured.");
     const { columns, where } = KINDS[kind];
-    const rows = await neon(url).query(`SELECT ${columns} FROM public.${kind} WHERE published AND deleted_at IS NULL AND category LIKE $1 ${where} ORDER BY id LIMIT ${PAGE + 1} OFFSET ${Number(page) * PAGE}`, [`Year ${year}%`]);
+    const rows = await neon(url).query(`SELECT ${columns} FROM public.${kind} WHERE published AND deleted_at IS NULL AND category LIKE $1 ${where} ORDER BY id LIMIT ${PAGE + 1} OFFSET ${Number(page) * PAGE}`, [`%Year ${year}%`]);
     const answer = json({ rows: rows.slice(0, PAGE), more: rows.length > PAGE }, 200, `public, max-age=${FRESH}`);
     await cache.put(key, answer.clone());
     return answer;
