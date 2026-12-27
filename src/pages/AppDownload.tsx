@@ -63,7 +63,7 @@ export default function AppDownload() {
         <section>
           <h2 className="font-serif text-2xl font-bold">Android app</h2>
           <dl className="mt-3 border-t border-border">
-            {[["Version", version], ["Released", releaseDate], ["Works on", "Android phones and tablets"]].filter(([, v]) => v).map(([k, v]) => <div key={k} className="flex justify-between gap-4 border-b border-border py-2.5"><dt className="text-muted-foreground">{k}</dt><dd className="text-right font-semibold">{v}</dd></div>)}
+            {[["Version", version], ["Released", releaseDate], ["Works on", "Android 7 or newer"], ["Size", "Under 1 MB"]].filter(([, v]) => v).map(([k, v]) => <div key={k} className="flex justify-between gap-4 border-b border-border py-2.5"><dt className="text-muted-foreground">{k}</dt><dd className="text-right font-semibold">{v}</dd></div>)}
           </dl>
           <button type="button" onClick={downloadApk} className="mt-5 inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 font-bold text-primary-foreground hover:opacity-90"><Download className="h-5 w-5" aria-hidden /> Download the app</button>
           {started && <p role="status" className="mt-3 text-sm text-primary">Download started. Open the file when it finishes.</p>}
@@ -71,7 +71,7 @@ export default function AppDownload() {
         <section>
           <h2 className="font-serif text-2xl font-bold">How to install it</h2>
           <ol className="mt-3 border-t border-border">
-            {["Tap Download the app and wait for OmpathStudy.apk to finish.", "Open the file from your notifications or Downloads.", "If Android asks, allow your browser to install apps, then tap Install.", "Sign in with the same account, and your progress follows you."].map((x, i) => <li key={x} className="flex gap-3 border-b border-border py-3"><span className="w-5 shrink-0 font-serif text-lg font-bold leading-6 text-primary">{i + 1}</span><span>{x}</span></li>)}
+            {["Tap Download the app and wait for OmpathStudy.apk to finish.", "Open the file from your notifications or Downloads.", "If Android asks, allow your browser to install apps, then tap Install.", "If you have the old app, the new one replaces it. There is nothing to remove first.", "Sign in with the same account, and your progress follows you."].map((x, i) => <li key={x} className="flex gap-3 border-b border-border py-3"><span className="w-5 shrink-0 font-serif text-lg font-bold leading-6 text-primary">{i + 1}</span><span>{x}</span></li>)}
           </ol>
           <h2 className="mt-8 font-serif text-2xl font-bold">On an iPhone or a computer</h2>
           <p className="mt-2 text-muted-foreground">Open this site in Safari or Chrome, then choose Add to Home Screen or Install from the share or browser menu. It opens like an app.</p>

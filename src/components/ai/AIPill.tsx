@@ -1,3 +1,4 @@
+import { inApp } from "@/lib/phoneApp";
 import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { ChevronLeft, X } from "lucide-react";
@@ -39,7 +40,7 @@ export default function AIPill() {
     return () => { window.removeEventListener(AI_STATE_EVENT, onState); window.clearTimeout(sleep.current); };
   }, []);
 
-  if (panelOpen || pathname === "/ai" || pathname.startsWith("/admin")) return null;
+  if (panelOpen || pathname === "/ai" || pathname.startsWith("/admin") || (inApp && /^\/(|blog|practice|papers|me)$/.test(pathname))) return null;
 
   const onDown = (e: React.PointerEvent) => {
     const d = drag.current;
