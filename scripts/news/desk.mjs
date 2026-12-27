@@ -9,7 +9,7 @@ import { stage } from "../workflows/outcome.mjs";
 
 const look = process.argv.includes("--look");
 const guideRun = process.argv.includes("--guide");
-const MOST = Number(process.env.NEWS_PER_RUN || 3), DAY_LIMIT = Number(process.env.NEWS_PER_DAY || 16);
+const MOST = Number(process.env.NEWS_PER_RUN || 4), DAY_LIMIT = Number(process.env.NEWS_PER_DAY || 24), DAY_GOAL = Number(process.env.NEWS_DAY_GOAL || 12);
 const AGENT = { "User-Agent": "Mozilla/5.0 (compatible; OmpathStudyNews/1.0; +https://www.ompathstudy.com)", Accept: "application/rss+xml, application/atom+xml, application/xml, application/json, text/html;q=0.8, */*;q=0.5" };
 // Used when nothing fits the story itself, so that every report has a picture of its own.
 const ALWAYS = ["hospital ward Africa", "medical laboratory scientist microscope", "health clinic Kenya", "vaccination clinic", "blood sample laboratory", "stethoscope doctor patient"];
@@ -39,7 +39,7 @@ async function publish(job, used) {
   for (let round = 0; problems.length && round < 2; round++) ({ report, problems } = await maintenanceRequest("news-draft", { kind: job.kind, report, issues: problems, sources }));
   if (problems.length) throw new Error(`held: ${problems[0]}`);
   let review = await maintenanceRequest("news-check", { report, sources });
-  if (!review.important && job.kind !== "guide") throw new Error("held: the reviewer judged it not significant enough");
+  if (!review.important && job.kind !== "guide" && !relaxed) throw new Error("held: the reviewer judged it not significant enough");
   if (review.issues.length) {
     ({ report, problems } = await maintenanceRequest("news-draft", { kind: job.kind, report, issues: review.issues, sources }));
     if (problems.length) throw new Error(`held: ${problems[0]}`);
@@ -54,7 +54,7 @@ async function publish(job, used) {
 const run = stage(guideRun ? "Study and career guides" : "Health news desk");
 const { reports: known = [] } = look && !process.env.GITHUB_ACTIONS ? {} : await maintenanceRequest("news-known");
 const used = new Set(known.flatMap((k) => k.pictures || []));
-let jobs = [];
+let jobs = [], room = 1, relaxed = false;
 
 if (guideRun) {
   const plan = JSON.parse(fs.readFileSync(new URL("./guides.json", import.meta.url), "utf8")).filter((g) => !known.some((k) => k.event === g.event));
@@ -72,7 +72,13 @@ if (guideRun) {
   note(`Read ${items.length} items from ${working} of ${SOURCES.length} sites.`);
   if (working < 5) { console.error("Too few sites answered."); process.exit(1); }
   const today = known.filter((k) => Date.now() - k.time < 86_400_000).length;
-  const events = pickEvents(items, { known, max: look ? 12 : Math.max(0, Math.min(MOST, DAY_LIMIT - today)) });
+  // Behind the day's goal, smaller stories are taken too. They still need an official source or two separate sites, and pass every other check.
+  const behind = today < DAY_GOAL;
+  relaxed = behind;
+  room = Math.max(0, Math.min(MOST, DAY_LIMIT - today));
+  note(`${today} reports in the last 24 hours, goal ${DAY_GOAL}${behind ? ": taking smaller stories as well" : ""}.`);
+  // Spare stories are kept ready, because some are held back by the checks.
+  const events = pickEvents(items, { known, max: look ? 12 : room * 3, ...(behind ? { least: 28, days: 7 } : {}) });
   for (const e of events) {
     note(`- ${e.score} ${e.event}: ${e.title} (${e.items.map((i) => i.name).join(", ")})`);
     if (look) continue;
@@ -84,8 +90,10 @@ if (guideRun) {
 }
 
 if (!look) {
+  let published = 0;
   for (const job of jobs) {
-    try { const r = await publish(job, used); run.done(); note(r.saved ? `Published https://www.ompathstudy.com/news/${r.slug}` : `Skipped: ${r.skipped}`); }
+    if (published >= room) break;
+    try { const r = await publish(job, used); run.done(); if (r.saved) published++; note(r.saved ? `Published https://www.ompathstudy.com/news/${r.slug}` : `Skipped: ${r.skipped}`); }
     catch (error) { note(`Not published, ${job.title}: ${String(error.message).slice(0, 200)} [${run.miss(error)}]`); }
   }
   run.finish();
