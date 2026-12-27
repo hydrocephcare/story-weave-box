@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from "react-router-dom";
-import { Baby, AlertTriangle, ArrowLeft, ArrowRight, BookOpen, CheckCircle2, ChevronDown, ClipboardList, Clock, FolderOpen, MessageSquare, Plus, RotateCcw, Search, Siren, Stethoscope, Trash2, Zap } from "lucide-react";
+import { Baby, AlertTriangle, ArrowLeft, ArrowRight, BookOpen, CheckCircle2, ChevronDown, ChevronRight, ClipboardList, Clock, FolderOpen, MessageSquare, Plus, RotateCcw, Search, Siren, Stethoscope, Trash2, Zap } from "lucide-react";
 import { getCase, ROTATIONS, BODY_SYSTEMS, useGeneratedCases } from "@/clinical";
 import { avatarUrl, patientLine } from "@/clinical/patientAvatar";
 import { advanceRound, readRound, recordRoundScore } from "@/clinical/wardRound";
@@ -42,7 +42,7 @@ function PatientPortrait({ id, vignette }: { id: string; vignette: string }) {
       {url && !failed
         ? <img src={url} alt="" width={96} height={96} loading="lazy" onError={() => setFailed(true)} className="h-[72px] w-[72px] rounded-full border border-border bg-primary/5 sm:h-24 sm:w-24" />
         : <span className="mx-auto flex h-[72px] w-[72px] items-center justify-center rounded-full border border-border bg-primary/5 text-primary sm:h-24 sm:w-24"><Baby className="h-8 w-8" aria-hidden /></span>}
-      <figcaption className="mt-1 text-[10px] font-semibold leading-tight text-muted-foreground">{patientLine(vignette)}<span className="block font-normal opacity-80">Illustration</span></figcaption>
+      <figcaption className="mt-1 text-[13px] font-semibold leading-tight text-muted-foreground">{patientLine(vignette)}<span className="block font-normal opacity-80">Illustration</span></figcaption>
     </figure>
   );
 }
@@ -152,31 +152,42 @@ function Runner({ c, mode, limit, circuit }: { c: CaseDef; mode: string; limit: 
   const rot = ROTATIONS.find((r) => r.id === c.rotation)!;
 
   return (
-    <div className="min-h-dvh bg-muted/20" ref={top}>
-      <section className="border-b border-border bg-gradient-to-br from-primary/10 via-background to-background">
-        <div className="mx-auto max-w-6xl px-4 py-5 sm:px-5 sm:py-7">
-          <Link to="/clinical" className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-bold text-foreground hover:border-primary/50"><ArrowLeft className="h-3.5 w-3.5" aria-hidden /> All cases</Link>
-          <p className="flex flex-wrap items-center gap-x-2 text-[11px] font-bold text-primary">Clinical simulator › {rot.emoji} {rot.label} <span className="rounded-full bg-primary/10 px-2 py-0.5">{MODE_INFO[mode].label}</span> {limit > 0 && stage !== "summary" && <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 ${expired ? "bg-rose-500/15 text-rose-700" : left < 30 ? "bg-amber-500/20 text-amber-700" : "bg-muted text-foreground"}`}><Clock className="h-3 w-3" /> {expired ? "Time up" : clock}</span>} {c.emergency && mode !== "cold" && <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/15 px-2 py-0.5 text-rose-700"><Siren className="h-3 w-3" /> Emergency</span>}</p>
-          <h1 className="mt-1 font-serif text-xl font-bold leading-tight text-foreground sm:text-3xl">{deep || stage === "summary" ? c.title : "Case " + c.id.split("-").pop()?.toUpperCase()}</h1>
-          <div className="mt-3 flex items-center justify-between gap-3 text-xs font-bold text-foreground">
-            <span>Step {si + 1} of {stages.length}<span className="font-semibold text-muted-foreground"> · {mode === "cold" && si < stages.length - 1 ? "Keep going" : STAGE_LABEL[stages[si]]}</span></span>
-            {si > 0 && stage !== "summary" && <button type="button" onClick={() => setSi((i) => Math.max(0, i - 1))} className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-3 py-1 text-[11px] font-bold hover:border-primary/50"><ArrowLeft className="h-3 w-3" aria-hidden /> Previous step</button>}
+    <div ref={top}>
+      <header className="bg-[hsl(var(--ink))] text-white">
+        <div className="mx-auto max-w-6xl px-5 pt-6 sm:pt-8">
+          <nav aria-label="Breadcrumb" className="mb-2 flex flex-wrap items-center gap-1 text-sm text-white/70">
+            <Link to="/" className="hover:text-white hover:underline">Home</Link><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden />
+            <Link to="/clinical" className="hover:text-white hover:underline">Clinical cases</Link><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden />
+            <span className="text-white">{rot.label}</span>
+          </nav>
+          <h1 className="max-w-3xl font-serif text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{deep || stage === "summary" ? c.title : "Case " + c.id.split("-").pop()?.toUpperCase()}</h1>
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-[15px] text-white/75">
+            <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span>{MODE_INFO[mode].label}</span><span>Step {si + 1} of {stages.length}</span>
+              {c.emergency && mode !== "cold" && <span className="inline-flex items-center gap-1.5 font-bold text-[hsl(var(--highlight))]"><Siren className="h-4 w-4" aria-hidden /> Emergency</span>}
+              {limit > 0 && stage !== "summary" && <span className={`inline-flex items-center gap-1.5 font-bold tabular-nums ${expired || left < 30 ? "text-[hsl(var(--highlight))]" : "text-white"}`}><Clock className="h-4 w-4" aria-hidden /> {expired ? "Time up" : clock}</span>}
+            </p>
+            {si > 0 && stage !== "summary" && <button type="button" onClick={() => setSi((i) => Math.max(0, i - 1))} className="inline-flex items-center gap-1.5 rounded-full border border-white/30 px-4 py-1.5 text-sm font-semibold text-white hover:border-white hover:bg-white/10"><ArrowLeft className="h-4 w-4" aria-hidden /> Previous step</button>}
           </div>
-          <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-muted" role="progressbar" aria-valuemin={1} aria-valuemax={stages.length} aria-valuenow={si + 1}><div className="h-full rounded-full bg-primary transition-all" style={{ width: `${Math.round(((si + 1) / stages.length) * 100)}%` }} /></div>
-          <ol className="mt-2 flex gap-1.5 overflow-x-auto pb-1" style={{ scrollbarWidth: "none" }} aria-label="Case progress">
-            {stages.map((s, i) => <li key={s} data-step={i === si ? "current" : undefined} className="shrink-0">{i < si ? <button type="button" onClick={() => setSi(i)} className="rounded-full bg-primary/15 px-3 py-1 text-[11px] font-bold text-primary hover:bg-primary/25">{i + 1}. {STAGE_LABEL[s]}</button> : <span className={`block rounded-full px-3 py-1 text-[11px] font-bold ${i === si ? "bg-primary text-primary-foreground" : "bg-muted text-muted-foreground"}`}>{i + 1}. {mode === "cold" && i > si ? "•••" : STAGE_LABEL[s]}</span>}</li>)}
+          <div className="sr-only" role="progressbar" aria-label="Case progress" aria-valuemin={1} aria-valuemax={stages.length} aria-valuenow={si + 1} />
+          <ol className="-mx-5 mt-4 flex overflow-x-auto px-5 sm:mx-0 sm:px-0" style={{ scrollbarWidth: "none" }} aria-label="Steps in this case">
+            {stages.map((s, i) => {
+              const name = mode === "cold" && i > si ? `Step ${i + 1}` : STAGE_LABEL[s];
+              const tab = "block whitespace-nowrap border-b-[3px] px-3 pb-2.5 pt-2 text-sm font-semibold";
+              return <li key={s} data-step={i === si ? "current" : undefined} aria-current={i === si ? "step" : undefined} className="shrink-0">{i < si ? <button type="button" onClick={() => setSi(i)} className={`${tab} border-primary text-white/85 hover:text-white`}>{name}</button> : <span className={`${tab} ${i === si ? "border-[hsl(var(--highlight))] text-white" : "border-transparent text-white/50"}`}>{name}</span>}</li>;
+            })}
           </ol>
         </div>
-      </section>
+      </header>
 
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 px-4 py-6 sm:px-5 lg:grid-cols-[minmax(0,1fr)_320px]">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-5 py-6 sm:py-8 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0 space-y-4">
           {stage === "cold" && <ColdStage c={c} onScore={add} onNext={next} onVitals={() => setExamined((a) => (a.includes("vit") ? a : [...a, "vit"]))} />}
 
           {stage === "intro" && (
             <>
               <Card>
-                <p className="mb-2 flex items-center gap-2 text-[11px] font-bold text-muted-foreground"><Stethoscope className="h-4 w-4 text-primary" /> {c.setting}</p>
+                <p className="mb-2 flex items-center gap-2 text-[13px] font-bold text-muted-foreground"><Stethoscope className="h-4 w-4 text-primary" /> {c.setting}</p>
                 <Greeting emergency={c.emergency && mode !== "cold"} />
                 <div className="flex items-start gap-3 sm:gap-4">
                   <PatientPortrait id={c.id} vignette={c.vignette} />
@@ -258,7 +269,7 @@ function Runner({ c, mode, limit, circuit }: { c: CaseDef; mode: string; limit: 
                 <div className="mt-3 space-y-2">
                   {dd.map((t, i) => (
                     <div key={i} className="flex items-center gap-2">
-                      <button type="button" disabled={ddChecked || !t.trim()} onClick={() => setMost(i)} aria-pressed={most === i} aria-label="Mark as most likely" title="Most likely" className={`shrink-0 rounded-full border px-2 py-1 text-[10px] font-bold ${most === i ? "border-primary bg-primary text-primary-foreground" : "border-border text-muted-foreground"}`}>#1</button>
+                      <button type="button" disabled={ddChecked || !t.trim()} onClick={() => setMost(i)} aria-pressed={most === i} aria-label="Mark as most likely" title="Most likely" className={`shrink-0 rounded-full border px-2 py-1 text-[13px] font-bold ${most === i ? "border-primary bg-primary text-primary-foreground" : "border-border text-muted-foreground"}`}>#1</button>
                       <input value={t} disabled={ddChecked} onChange={(e) => setDd((a) => a.map((x, k) => (k === i ? e.target.value : x)))} placeholder={`Differential ${i + 1}…`} className="h-10 min-w-0 flex-1 rounded-lg border border-border bg-background px-3 text-sm outline-none focus:ring-2 focus:ring-primary/30" />
                       {!ddChecked && dd.length > 3 && <button type="button" onClick={() => setDd((a) => a.filter((_, k) => k !== i))} aria-label="Remove" className="text-muted-foreground hover:text-rose-600"><Trash2 className="h-4 w-4" /></button>}
                       {ddChecked && ddEntered[i] !== undefined && ddMatches[dd.map((x) => x.trim()).filter(Boolean).indexOf(t.trim())] >= 0 && <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />}
@@ -269,7 +280,7 @@ function Runner({ c, mode, limit, circuit }: { c: CaseDef; mode: string; limit: 
                   <div className="mt-3 flex flex-wrap gap-2">
                     {dd.length < 6 && <button type="button" onClick={() => setDd((a) => [...a, ""])} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 text-xs font-bold hover:border-primary/50"><Plus className="h-3.5 w-3.5" /> Add another</button>}
                     <button type="button" disabled={ddEntered.length < 3 || most < 0} onClick={checkDdx} className="rounded-full bg-primary px-5 py-2 text-xs font-bold text-primary-foreground disabled:opacity-40">Check my reasoning</button>
-                    {(ddEntered.length < 3 || most < 0) && <span className="self-center text-[11px] text-muted-foreground">{ddEntered.length < 3 ? "At least three differentials needed." : "Mark your #1."}</span>}
+                    {(ddEntered.length < 3 || most < 0) && <span className="self-center text-[13px] text-muted-foreground">{ddEntered.length < 3 ? "At least three differentials needed." : "Mark your #1."}</span>}
                   </div>
                 )}
               </Card>
@@ -287,7 +298,7 @@ function Runner({ c, mode, limit, circuit }: { c: CaseDef; mode: string; limit: 
                   <h3 className="px-1 font-serif text-lg font-bold text-foreground">Why each differential is possible — and how to separate them</h3>
                   {c.ddx.map((d) => (
                     <Card key={d.name}>
-                      <div className="flex flex-wrap items-center gap-2"><h4 className="font-bold text-foreground">{d.name}</h4><span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${TIER[d.tier].cls}`}>{TIER[d.tier].label}</span></div>
+                      <div className="flex flex-wrap items-center gap-2"><h4 className="font-bold text-foreground">{d.name}</h4><span className={`rounded-full px-2 py-0.5 text-[13px] font-bold ${TIER[d.tier].cls}`}>{TIER[d.tier].label}</span></div>
                       <p className="mt-1 text-sm leading-relaxed text-foreground"><b>Why possible:</b> {d.why}</p>
                       <div className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2">
                         <div className="rounded-lg bg-emerald-500/10 p-3 text-xs"><b className="text-emerald-700">Supports</b><ul className="mt-1 list-disc space-y-0.5 pl-4">{d.for.map((x) => <li key={x}>{x}</li>)}</ul></div>
@@ -427,7 +438,7 @@ function HistoryList({ items, asked, answer, onAsk, locked, keys, hideList }: { 
           <label className="block text-xs font-bold text-foreground" htmlFor="ask-own">Ask the patient in your own words</label>
           <div className="mt-1.5 flex gap-2"><input id="ask-own" value={say} onChange={(e) => setSay(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") ask(); }} placeholder="e.g. Do you sleep on extra pillows?" className="h-10 min-w-0 flex-1 rounded-lg border border-border bg-background px-3 text-sm outline-none focus:ring-2 focus:ring-primary/30" /><button type="button" onClick={ask} disabled={!say.trim()} className="shrink-0 rounded-lg bg-primary px-4 text-xs font-bold text-primary-foreground disabled:opacity-40">Ask</button></div>
           {reply && <p className="mt-2 rounded-lg bg-muted/60 px-3 py-2 text-xs italic text-foreground">{reply}</p>}
-          {hideList && <button type="button" onClick={() => setShowList((v) => !v)} className="mt-2 text-[11px] font-bold text-primary hover:underline">{showList ? "Hide the question list (harder)" : "Need prompts? Show the question list"}</button>}
+          {hideList && <button type="button" onClick={() => setShowList((v) => !v)} className="mt-2 text-[13px] font-bold text-primary hover:underline">{showList ? "Hide the question list (harder)" : "Need prompts? Show the question list"}</button>}
         </div>
       )}
       {!listVisible && asked.length > 0 && (
@@ -461,7 +472,7 @@ function ExamList({ items, done, finding, onDo, locked, keys }: { items: ExItem[
           {list.map((e) => (
             <div key={e.id}>
               <button type="button" onClick={() => onDo(e.id)} disabled={done.includes(e.id) || locked} className={`w-full rounded-lg border px-3 py-2 text-left text-xs font-semibold ${done.includes(e.id) ? "border-primary/30 bg-primary/5" : "border-border hover:border-primary/50"}`}>{e.label} {locked && keys.includes(e.id) && !done.includes(e.id) && <span className="ml-1 text-amber-600">★ key</span>}</button>
-              {done.includes(e.id) && <div className="mt-1 rounded-lg bg-muted/60 px-3 py-2 text-xs leading-relaxed"><p><b className="text-primary">Finding:</b> {finding(e)}</p>{e.img && <figure className="mt-2"><img src={e.img} alt={e.imgAlt || e.label} loading="lazy" className="max-h-72 w-full rounded-lg border border-border bg-background object-contain" />{e.imgCredit && <figcaption className="mt-1 text-[10px] text-muted-foreground">{e.imgLink ? <a href={e.imgLink} target="_blank" rel="noopener noreferrer" className="hover:underline">{e.imgCredit}</a> : e.imgCredit}</figcaption>}</figure>}<p className="mt-1 text-muted-foreground"><b>Looking for:</b> {e.looking}</p></div>}
+              {done.includes(e.id) && <div className="mt-1 rounded-lg bg-muted/60 px-3 py-2 text-xs leading-relaxed"><p><b className="text-primary">Finding:</b> {finding(e)}</p>{e.img && <figure className="mt-2"><img src={e.img} alt={e.imgAlt || e.label} loading="lazy" className="max-h-72 w-full rounded-lg border border-border bg-background object-contain" />{e.imgCredit && <figcaption className="mt-1 text-[13px] text-muted-foreground">{e.imgLink ? <a href={e.imgLink} target="_blank" rel="noopener noreferrer" className="hover:underline">{e.imgCredit}</a> : e.imgCredit}</figcaption>}</figure>}<p className="mt-1 text-muted-foreground"><b>Looking for:</b> {e.looking}</p></div>}
             </div>
           ))}
         </Group>
@@ -481,7 +492,7 @@ function IxList({ c, ordered, onOrder, locked }: { c: CaseDef; ordered: string[]
               <button type="button" onClick={() => onOrder(x.id)} disabled={ordered.includes(x.id) || locked} className={`w-full rounded-lg border px-3 py-2 text-left text-xs font-semibold ${ordered.includes(x.id) ? "border-primary/30 bg-primary/5" : "border-border hover:border-primary/50"}`}>{x.label}</button>
               {ordered.includes(x.id) && (x.use === "low"
                 ? <p className="mt-1 rounded-lg bg-rose-500/10 px-3 py-2 text-xs leading-relaxed"><b className="text-rose-700">Not helpful here:</b> {x.note}</p>
-                : <div className="mt-1 rounded-lg bg-muted/60 px-3 py-2 text-xs leading-relaxed"><p><b className="text-primary">Result:</b> {x.result}</p>{x.img && <figure className="mt-2"><img src={x.img} alt={x.imgAlt || x.label} loading="lazy" className="max-h-80 w-full rounded-lg border border-border bg-background object-contain" />{x.imgCredit && <figcaption className="mt-1 text-[10px] text-muted-foreground">{x.imgLink ? <a href={x.imgLink} target="_blank" rel="noopener noreferrer" className="hover:underline">{x.imgCredit}</a> : x.imgCredit}</figcaption>}</figure>}<details className="mt-1"><summary className="cursor-pointer font-bold text-primary">What does it mean?</summary><p className="mt-1 text-muted-foreground">{x.meaning}</p></details></div>)}
+                : <div className="mt-1 rounded-lg bg-muted/60 px-3 py-2 text-xs leading-relaxed"><p><b className="text-primary">Result:</b> {x.result}</p>{x.img && <figure className="mt-2"><img src={x.img} alt={x.imgAlt || x.label} loading="lazy" className="max-h-80 w-full rounded-lg border border-border bg-background object-contain" />{x.imgCredit && <figcaption className="mt-1 text-[13px] text-muted-foreground">{x.imgLink ? <a href={x.imgLink} target="_blank" rel="noopener noreferrer" className="hover:underline">{x.imgCredit}</a> : x.imgCredit}</figcaption>}</figure>}<details className="mt-1"><summary className="cursor-pointer font-bold text-primary">What does it mean?</summary><p className="mt-1 text-muted-foreground">{x.meaning}</p></details></div>)}
             </div>
           ))}
         </Group>
@@ -495,10 +506,10 @@ function Notebook({ c, vignette, hx, ex, hxItems, exItems, hxAnswer, exFinding, 
   const [open, setOpen] = useState(() => typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches);
   return (
     <details open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)} className="rounded-2xl border border-border bg-card">
-      <summary className="flex cursor-pointer list-none items-center gap-2 px-4 py-3 text-sm font-bold text-foreground"><BookOpen className="h-4 w-4 text-primary" /> Case notebook <span className="ml-auto text-[11px] font-semibold text-muted-foreground">{facts.length + ix.length} findings</span></summary>
+      <summary className="flex cursor-pointer list-none items-center gap-2 px-4 py-3 text-sm font-bold text-foreground"><BookOpen className="h-4 w-4 text-primary" /> Case notebook <span className="ml-auto text-[13px] font-semibold text-muted-foreground">{facts.length + ix.length} findings</span></summary>
       <div className="max-h-[70vh] space-y-3 overflow-y-auto px-4 pb-4 text-xs leading-relaxed">
         <p className="rounded-lg bg-primary/5 p-2.5 text-foreground">{vignette}</p>
-        {facts.length === 0 && <p className="text-muted-foreground">Nothing yet — what you learn will be written here.</p>}
+        {facts.length === 0 && <p className="text-muted-foreground">What you find out is written here.</p>}
         {facts.map((f) => <p key={f.k}><b className="text-foreground">{f.label}:</b> <span className="text-muted-foreground">{f.text}</span></p>)}
         {ix.filter((x) => x.use !== "low").length > 0 && <div><p className="mb-1 font-bold text-foreground">Results</p>{ix.filter((x) => x.use !== "low").map((x) => <p key={x.id}><b className="text-foreground">{x.label}:</b> <span className="text-muted-foreground">{x.result}</span></p>)}</div>}
         {ddx.length > 0 && <div><p className="mb-1 font-bold text-foreground">Your differentials</p><ul className="list-disc pl-4 text-muted-foreground">{ddx.map((d) => <li key={d}>{d}</li>)}</ul></div>}
@@ -519,15 +530,15 @@ function Summary({ c, tally, total, hints, mode, circuit }: { c: CaseDef; tally:
     <>
       {inRound && round && (
         <Card className="border-primary/40 bg-primary/5">
-          <p className="text-[11px] font-bold text-primary">Ward round: {round.title}</p>
+          <p className="text-[13px] font-bold text-primary">Ward round: {round.title}</p>
           <p className="mt-1 text-sm font-bold text-foreground">Patient {round.i + 1} of {round.ids.length} done: {Math.round(total * 100)}%</p>
           <button type="button" onClick={() => { const next = advanceRound(); navigate(next ?? "/clinical?tab=round"); }} className="mt-3 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground">{lastPatient ? "Finish the round and see my score" : `Next patient (${round.i + 2} of ${round.ids.length})`} <ArrowRight className="h-4 w-4" /></button>
         </Card>
       )}
       <Card className="border-primary/30">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div><p className="text-[11px] font-bold text-primary">Case complete</p><h2 className="font-serif text-2xl font-bold text-foreground">{c.title}</h2><p className="text-xs text-muted-foreground">{hints} hint{hints === 1 ? "" : "s"} used</p></div>
-          <div className="text-center"><p className="font-serif text-4xl font-bold text-primary">{Math.round(total * 100)}%</p><p className="text-[10px] font-bold text-muted-foreground">overall</p></div>
+          <div><p className="text-[13px] font-bold text-primary">Case complete</p><h2 className="font-serif text-2xl font-bold text-foreground">{c.title}</h2><p className="text-xs text-muted-foreground">{hints} hint{hints === 1 ? "" : "s"} used</p></div>
+          <div className="text-center"><p className="font-serif text-4xl font-bold text-primary">{Math.round(total * 100)}%</p><p className="text-[13px] font-bold text-muted-foreground">overall</p></div>
         </div>
         <ul className="mt-4 space-y-2">
           {rows.map((s) => { const [e, t] = tally[s.id] as [number, number]; const p = pct(e, t); return <li key={s.id}><div className="flex justify-between text-xs font-bold"><span>{s.label}</span><span className={p >= 75 ? "text-emerald-700" : p >= 50 ? "text-amber-700" : "text-rose-700"}>{p}%</span></div><div className="mt-1 h-1.5 overflow-hidden rounded-full bg-muted"><div className={`h-full rounded-full ${p >= 75 ? "bg-emerald-500" : p >= 50 ? "bg-amber-500" : "bg-rose-500"}`} style={{ width: `${p}%` }} /></div></li>; })}
@@ -538,7 +549,7 @@ function Summary({ c, tally, total, hints, mode, circuit }: { c: CaseDef; tally:
         <h3 className="font-serif text-lg font-bold text-foreground">Clinical connection map</h3>
         <ol className="mt-3 space-y-0">
           {([["Risk factors", c.chain.risk], ["Pathophysiology", c.chain.patho], ["Symptoms", c.chain.symptoms], ["Signs", c.chain.signs], ["Investigations", c.chain.ix], ["Diagnosis", c.chain.dx], ["Management", c.chain.mx], ["Complications", c.chain.comp]] as [string, string][]).map(([k, v], i, a) => (
-            <li key={k}><div className="rounded-xl border border-border bg-background p-3"><p className="text-[10px] font-bold text-primary">{k}</p><p className="mt-0.5 text-xs leading-relaxed text-foreground">{v}</p></div>{i < a.length - 1 && <p className="py-0.5 text-center text-primary" aria-hidden="true">↓</p>}</li>
+            <li key={k}><div className="rounded-xl border border-border bg-background p-3"><p className="text-[13px] font-bold text-primary">{k}</p><p className="mt-0.5 text-xs leading-relaxed text-foreground">{v}</p></div>{i < a.length - 1 && <p className="py-0.5 text-center text-primary" aria-hidden="true">↓</p>}</li>
           ))}
         </ol>
       </Card>
@@ -567,7 +578,7 @@ function Summary({ c, tally, total, hints, mode, circuit }: { c: CaseDef; tally:
         <Link to={`/search?q=${encodeURIComponent(c.revise)}`} className="inline-flex items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-bold hover:border-primary/50"><FolderOpen className="h-4 w-4" /> Revise “{c.revise}” on the site</Link>
         <Link to="/clinical" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground">Next case <ArrowRight className="h-4 w-4" /></Link>
       </div>
-      <p className="flex items-start gap-2 text-[11px] text-muted-foreground"><AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" /> Teaching cases for revision. Doses and protocols vary between hospitals — always follow your local guidelines and your consultant.</p>
+      <p className="flex items-start gap-2 text-[13px] text-muted-foreground"><AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" /> Teaching cases for revision. Doses and protocols vary between hospitals — always follow your local guidelines and your consultant.</p>
     </>
   );
 }

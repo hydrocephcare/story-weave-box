@@ -10,7 +10,7 @@ const outcome = stage("Weak page sweep");
 const all = [];
 let checked = 0;
 try {
-  sweep: for (const kind of ["articles", "mcq_sets", "flashcard_sets", "essays", "topic_pages"]) {
+  sweep: for (const kind of ["articles", "mcq_sets", "flashcard_sets", "essays", "contributed_papers", "topic_pages"]) {
     let after = "";
     for (let i = 0; i < 80; i++) {
       const batch = await maintenanceRequest("content-sweep", { kind, after, dryRun, room: MAX - all.length });

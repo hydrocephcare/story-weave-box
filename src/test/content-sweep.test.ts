@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { sweepBatch, weakNote, weakSet } from "../../api/_lib/contentSweep.js";
+import { sweepBatch, weakNote, weakPaper, weakSet } from "../../api/_lib/contentSweep.js";
 import { isJunkTopic } from "@/lib/topicMeta";
 
 const long = "## Causes\n\n" + "Rheumatic fever follows an untreated throat infection with group A streptococcus. ".repeat(40);
@@ -15,6 +15,24 @@ describe("nightly sweep", () => {
     expect(weakSet("mcq_sets", { questions: Array(10).fill(q) })).toEqual([]);
     expect(weakSet("mcq_sets", { questions: Array(3).fill(q) })).toEqual(["only 3 usable questions"]);
     expect(weakSet("essays", { short_answer_questions: [], long_answer_questions: "[]" })).toEqual(["no questions"]);
+  });
+  it("hides question papers and essay sets that have no answers", () => {
+    const paper = long + "\nThe source does not include an answer key, so answers have not been invented.";
+    expect(weakNote({ title: "Micro paper 2006", content: paper })).toContain("questions without answers");
+    const question = "Describe the life cycle of the hard tick.";
+    expect(weakSet("essays", { short_answer_questions: [{ question }], long_answer_questions: [] })).toEqual(["no answers"]);
+    expect(weakSet("essays", { short_answer_questions: [{ question, model_answer: "Egg, larva, nymph and adult, with three hosts." }] })).toEqual([]);
+  });
+  it("hides shared course outlines and failed scans, and keeps real papers", () => {
+    expect(weakPaper({ title: "DEPARTMENT OF PAEDIATRICS COURSE OUTLINE", content: long, question_count: 6 })).toHaveLength(1);
+    expect(weakPaper({ title: "Paeds 4", content: "~~ 1 ~~ } P LL Be Hp, 4g", question_count: 2 })).toHaveLength(1);
+    expect(weakPaper({ title: "Paeds 2022", content: long, question_count: 40 })).toEqual([]);
+  });
+  it("keeps five essay sets of one title and hides the rest", async () => {
+    const rows = [{ id: id(1), title: "Liver", slug: "liver", short_answer_questions: [{ question: "What is zone three of the liver?", answer: "The part around the central vein." }] }];
+    const query = vi.fn(async (text: string) => /^SELECT id FROM \(SELECT/.test(text) ? [{ id: id(1) }] : /^SELECT id/.test(text) ? rows : []);
+    const out = await sweepBatch({ query }, { kind: "essays", dryRun: true });
+    expect(out.hidden[0].reasons).toEqual(["repeats a set with the same title"]);
   });
   it("never hides a page a person brought back, and writes nothing on a dry run", async () => {
     const rows = [{ id: id(1), title: "Thin", slug: "thin", content: "Too short." }, { id: id(2), title: "Restored", slug: "restored", content: "Also short." }];

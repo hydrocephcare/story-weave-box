@@ -19,3 +19,11 @@ Question set titles only; the questions and web addresses did not change. Old ti
 ## Stories hidden the same day (set `published = true` to bring one back)
 
 Three copies of a software write-up called "Victory School Club Membership System", which is not a story: ids starting `afe8356c`, `ebc30d0d` and `da7ef52a`.
+
+## Database scan of everything published (hidden, not erased)
+
+- 176 repeated essay sets: "Liver Histology, Physiology and Pathology", "Respiratory System Pathology 1A" and "Non-Hodgkin Lymphoma". Five sets stay for each page. They came from an old job that ran the same three notes again and again.
+- Essays with nothing in them: `d14af270`, `ecd5d82c`, `35055702`. Essays with one question and no real answer: `11a98bb8`, `3cd27fc6`.
+- Question papers with no answers: `bc420dd2`, `a0a61db2`, `bd4b1954`, `2180c5c4`.
+- Shared papers (`status = 'hidden'`, set back to `'published'` to restore): `4ab877d3` unreadable scan, `82af5698` and `12b1bc76` course outlines.
+- Repaired: 221 essay sets whose answers were stored as `model_answer` and showed as "No model answer".

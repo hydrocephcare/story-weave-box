@@ -13,8 +13,8 @@ interface Essay {
   slug: string;
   title: string;
   category: string;
-  short_answer_questions: { question: string; answer: string; marks?: number | null }[];
-  long_answer_questions: { question: string; answer: string; marks?: number | null }[];
+  short_answer_questions: { question: string; answer: string; model_answer?: string; marks?: number | null }[];
+  long_answer_questions: { question: string; answer: string; model_answer?: string; marks?: number | null }[];
   article_id: string | null;
 }
 
@@ -182,6 +182,8 @@ export default function EssayStudy() {
         for (const item of Array.isArray(row[field]) ? row[field] : []) {
           const question = String(item?.question || "").replace(/\s+/g, " ").trim();
           if (!question) continue;
+          // older sets keep the answer under "model_answer"
+          if (item && !item.answer && item.model_answer) item.answer = item.model_answer;
           const answer = String(item?.answer || "").replace(/\s+/g, " ").trim();
           const key = `${question.toLowerCase()}|${answer.toLowerCase()}`;
           if (seen.has(key)) continue;

@@ -826,6 +826,7 @@ async function fetchEssayBySlugOrId(param: string) {
         const item = question as Record<string, unknown>;
         const stem = String(item.question || "").replace(/\s+/g, " ").trim();
         if (!stem) continue;
+        if (!item.answer && item.model_answer) item.answer = item.model_answer;
         const answer = String(item.answer || "").replace(/\s+/g, " ").trim();
         const key = `${stem.toLowerCase()}|${answer.toLowerCase()}`;
         if (seen.has(key)) continue;
