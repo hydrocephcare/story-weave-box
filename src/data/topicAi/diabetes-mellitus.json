@@ -231,5 +231,519 @@
   "reviewedAt": "2026-11-22",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "In plain language: the doctor asks about thirst, passing urine often, weight change, infections, and medicines, then checks the whole body for signs of diabetes complications such as poor foot sensation or vision changes. For the student: a focused history identifies symptom duration, hyperglycaemic emergencies, and risk factors; examination looks for dehydration, acidosis, neuropathy, retinopathy clues, and foot disease. A bedside test cannot tell you the exact glucose level or type of diabetes without laboratory confirmation.",
+    "b": [
+     "Ask about polyuria, polydipsia, nocturia, unexplained weight loss or gain, fatigue, blurred vision, recurrent skin or urinary infections, slow-healing wounds, and previous high glucose readings.",
+     "Ask about type of diabetes, insulin or tablets, missed doses, recent illness, vomiting, abdominal pain, fast breathing, fruity breath, confusion, and hypoglycaemic episodes.",
+     "Ask about duration of diabetes, hypertension, cholesterol, smoking, alcohol, diet, physical activity, foot care, eye screening, and family history of diabetes.",
+     "Check general appearance for dehydration: dry mucous membranes, reduced skin turgor, sunken eyes, and rapid weak pulse.",
+     "Measure blood pressure lying and standing if dehydration is suspected; a drop suggests volume loss.",
+     "Look for acanthosis nigricans: dark velvety skin in neck or armpits, suggesting insulin resistance.",
+     "Examine feet step by step: inspect for ulcers, callus, deformity, colour change, and gangrene; palpate foot pulses; test light touch with a monofilament and vibration with a tuning fork; loss of sensation means protective sensation is absent.",
+     "Check abdomen for tenderness or distension, which may occur in DKA or HHS.",
+     "Assess conscious level, breathing pattern, and breath odour; deep fast breathing with fruity breath suggests ketoacidosis.",
+     "Bedside urine dipstick can show glucose and ketones but cannot give an exact blood glucose or diagnose diabetes type."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In plain language: blood and urine tests show how high the sugar is, whether the blood is acidic, and whether the kidneys are coping. For the student: use plasma glucose with WHO criteria, HbA1c when reliable, ketones and electrolytes in emergencies, and renal function to guide therapy; when a test is missing, treat based on clinical severity and repeat testing when available.",
+    "t": [
+     {
+      "a": "Random plasma glucose",
+      "b": "Answers: is hyperglycaemia present now? 11.1 mmol/L or more with symptoms suggests diabetes; confirm with a second test on another day unless symptoms are clear."
+     },
+     {
+      "a": "Fasting plasma glucose",
+      "b": "Answers: is baseline glucose abnormal after at least 8 hours without calories? 7.0 mmol/L or more suggests diabetes; below 6.1 is normal; 6.1 to 6.9 is impaired fasting glucose."
+     },
+     {
+      "a": "Oral glucose tolerance test",
+      "b": "Answers: how does the body handle a standard glucose load? 2-hour value 11.1 mmol/L or more suggests diabetes; 7.8 to 11.0 is impaired glucose tolerance."
+     },
+     {
+      "a": "HbA1c",
+      "b": "Answers: what has average glucose been over roughly 2 to 3 months? 48 mmol/mol (6.5%) or more suggests diabetes; confirm unless clinical diagnosis is obvious. Do not rely on it in acute illness, haemolysis, severe anaemia, recent transfusion, or haemoglobin variants."
+     },
+     {
+      "a": "Urine dipstick glucose and ketones",
+      "b": "Answers: is glucose spilling into urine and are ketones present? Positive ketones with hyperglycaemia and acidosis suggest DKA; dipstick is a screen, not a diagnostic test."
+     },
+     {
+      "a": "Blood ketones or serum bicarbonate",
+      "b": "Answers: is there ketoacidosis? Raised blood ketones with low bicarbonate support DKA; arterial pH below 7.3 with bicarbonate below 18 mmol/L indicates metabolic acidosis."
+     },
+     {
+      "a": "Urea and electrolytes",
+      "b": "Answers: are kidneys affected and are salts disturbed? High potassium may occur in DKA despite total body depletion; falling potassium during insulin therapy needs monitoring; raised creatinine suggests renal impairment."
+     },
+     {
+      "a": "Venous blood gas or pH",
+      "b": "Answers: how severe is the acidosis? Low pH and low bicarbonate confirm metabolic acidosis; use when arterial gas is unavailable."
+     },
+     {
+      "a": "When a test is unavailable",
+      "b": "Treat suspected DKA or HHS as an emergency based on history and examination; check glucose with a bedside meter if possible; send samples when facilities allow and do not delay fluids or insulin while waiting."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "In plain language: diabetes is diagnosed when blood sugar is clearly above normal on more than one occasion, or once if symptoms are severe. Doctors do not stage diabetes like cancer, but they classify it by type and judge how severe the current illness is, especially in emergencies.",
+    "b": [
+     "Diagnose diabetes with fasting plasma glucose 7.0 mmol/L or more, random plasma glucose 11.1 mmol/L or more with symptoms, 2-hour oral glucose tolerance test 11.1 mmol/L or more, or HbA1c 48 mmol/mol (6.5%) or more.",
+     "Confirm a positive result with a repeat test on another day unless the patient has clear symptoms and untreated hyperglycaemia.",
+     "Classify as type 1 diabetes when there is absolute insulin deficiency, often younger onset, lean body, ketosis-prone, and positive autoimmune markers where available.",
+     "Classify as type 2 diabetes when there is insulin resistance with relative insulin deficiency, often older age, central obesity, and metabolic features.",
+     "Consider gestational diabetes in pregnancy when glucose first rises in pregnancy; use local pregnancy screening criteria.",
+     "Severity in an emergency is judged by consciousness, dehydration, acidosis, potassium, and glucose, not by glucose alone.",
+     "Long-term severity is estimated by duration of diabetes, HbA1c trend, blood pressure, kidney function, and presence of complications."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "In plain language: several illnesses can cause thirst, passing urine often, weight loss, or high sugar readings, so the doctor must check whether another disease is responsible before labelling a patient as diabetic. For the student: stress hyperglycaemia, steroid-induced diabetes, pancreatitis-related diabetes, and other secondary causes can mimic type 1 or type 2 diabetes; history, timing, and tests help separate them.",
+    "t": [
+     {
+      "a": "Stress hyperglycaemia",
+      "b": "Points to it: high glucose during acute illness such as pneumonia, sepsis, or myocardial infarction, with normal values after recovery. Separate by repeating glucose when the patient is well and checking HbA1c if available."
+     },
+     {
+      "a": "Steroid-induced hyperglycaemia",
+      "b": "Points to it: glucose rises after starting corticosteroids, often postprandial. Separate by reviewing medication history and seeing whether glucose improves when steroids are reduced or stopped."
+     },
+     {
+      "a": "Diabetes due to chronic pancreatitis",
+      "b": "Points to it: abdominal pain, steatorrhoea, weight loss, and pancreatic calcifications on imaging. Separate by history of recurrent pancreatitis and imaging showing pancreatic damage."
+     },
+     {
+      "a": "Type 1 diabetes in adults",
+      "b": "Points to it: rapid weight loss, ketosis, lean body, and insulin requirement soon after diagnosis. Separate by age of onset, speed of insulin dependence, and autoimmune markers if available."
+     },
+     {
+      "a": "MODY",
+      "b": "Points to it: diabetes diagnosed young, non-insulin dependent, strong autosomal dominant family history, and no obesity or autoantibodies. Separate by family pattern and genetic testing where available."
+     },
+     {
+      "a": "Renal glycosuria",
+      "b": "Points to it: glucose in urine with normal blood glucose. Separate by normal plasma glucose and absence of hyperglycaemia."
+     }
+    ]
+   },
+   {
+    "h": "Examiner-style application questions",
+    "p": "These questions test reasoning rather than recall. They are hypothetical examples for exam preparation.",
+    "b": [
+     "A child presents with polyuria, weight loss, and blood glucose 20 mmol/L. What is the most likely diagnosis and what immediate assessment is needed?",
+     "An obese adult with newly diagnosed type 2 diabetes asks about family risk. How should the genetic contribution be described?",
+     "A patient with type 2 diabetes and persistent microalbuminuria has blood pressure 145/95 mmHg. Which renal haemodynamic change accelerates kidney damage?",
+     "A patient with type 1 diabetes has deep fast breathing, glucose 28 mmol/L, pH 7.1, and bicarbonate 10 mmol/L. What is the diagnosis and what are the first management priorities?",
+     "A patient with diabetes and progressive proteinuria has biopsy showing nodular glomerulosclerosis. What is the main biochemical driver of this lesion?",
+     "A patient with diabetes, hyperpigmentation, weakness, and high serum iron with low iron-binding capacity is found. What condition explains the diabetes?",
+     "Why might severe anaemia give a falsely low HbA1c, and how would you confirm the diagnosis?",
+     "A patient on metformin has fasting glucose 8 mmol/L and HbA1c 70 mmol/mol. Is treatment adequate and what should you check next?",
+     "Why is metformin avoided when eGFR is below 30 mL/min/1.73 m²?",
+     "A patient with hyperosmolar hyperglycaemic state is admitted. List the three most important electrolyte or fluid considerations."
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: treatment starts with checking how sick the person is, giving fluids and insulin if needed, then choosing tablets or insulin for long-term control, with regular checks of blood sugar, kidneys, eyes and feet. Technical framing: management follows severity—emergency resuscitation for DKA or HHS, then glycaemic targets, lifestyle support, metformin first-line unless contraindicated, add-on agents, and insulin when required, with escalation for failure or complications.",
+    "b": [
+     "First things first: check airway, breathing, circulation, consciousness and capillary blood glucose; test urine or blood ketones if available; start IV fluids and insulin infusion for DKA or HHS while treating the trigger such as infection.",
+     "Definitive treatment: begin metformin for most adults with type 2 diabetes because it lowers hepatic glucose output and improves insulin sensitivity without causing hypoglycaemia; add a second class such as a sulfonylurea or SGLT2 inhibitor only if targets are not met; use insulin for type 1 diabetes, severe hyperglycaemia, pregnancy, surgery or critical illness.",
+     "Monitoring: check capillary glucose before meals and at bedtime while unstable, then at intervals suited to treatment; measure HbA1c every three to six months to reflect average glucose over the previous two to three months; test urine albumin and creatinine annually and examine feet at every visit.",
+     "Escalate or refer when glucose remains above target despite maximum tolerated oral therapy, when ketones are present with illness, when foot ulcer, visual loss, renal impairment or recurrent hypoglycaemia occurs, or when the patient is pregnant or acutely unwell.",
+     "Avoid routine use of medicines that worsen glycaemia such as thiazides or high-dose steroids unless essential; avoid metformin in advanced kidney failure because of lactic acidosis risk; avoid sulfonylureas in people prone to frequent hypoglycaemia or irregular meals."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: diabetes medicines can cause low sugar, stomach upset, weight gain or rare but serious problems; knowing the warning signs lets you stop or change treatment early. Technical framing: adverse effects are predictable from mechanism—sulfonylureas raise insulin and cause hypoglycaemia, metformin causes gastrointestinal upset and rarely lactic acidosis, insulin causes hypoglycaemia and weight gain, SGLT2 inhibitors increase genital infections and ketoacidosis risk, thiazolidinediones cause fluid retention.",
+    "b": [
+     "Hypoglycaemia from insulin or sulfonylureas: give fast-acting carbohydrate if conscious, glucagon or IV glucose if unconscious, then review dose, meal timing and renal function.",
+     "Metformin gastrointestinal upset: start low, take with food, stop temporarily during acute illness, dehydration or sepsis, and avoid if eGFR is below 30 mL/min/1.73 m² because of lactic acidosis risk.",
+     "Insulin or sulfonylurea weight gain and hypoglycaemia: adjust dose, educate on regular meals and recognition of low glucose, and consider switching class if recurrent.",
+     "SGLT2 inhibitor genital infection or euglycaemic ketoacidosis: advise hygiene, stop during fasting or acute illness, check ketones if unwell even when glucose is not very high, and discontinue if ketoacidosis develops.",
+     "Thiazolidinedione fluid retention or heart failure: avoid in symptomatic heart failure, monitor for oedema, and stop if heart failure worsens."
+    ],
+    "t": [
+     {
+      "a": "Metformin",
+      "b": "First-line for type 2 diabetes; lowers hepatic glucose production; avoid in advanced renal failure or acute illness."
+     },
+     {
+      "a": "Sulfonylurea",
+      "b": "Stimulates insulin secretion; useful when metformin is not enough, but causes hypoglycaemia and weight gain."
+     },
+     {
+      "a": "Insulin",
+      "b": "Essential for type 1 diabetes and severe hyperglycaemia; requires glucose monitoring and dose adjustment for food and illness."
+     },
+     {
+      "a": "SGLT2 inhibitor",
+      "b": "Increases urinary glucose excretion; useful with heart failure or kidney disease, but watch for genital infection and ketoacidosis."
+     },
+     {
+      "a": "Thiazolidinedione",
+      "b": "Improves peripheral insulin sensitivity; avoid in heart failure because of fluid retention."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: high sugar over years damages small and large blood vessels, affecting eyes, kidneys, nerves, heart and feet; sudden problems such as very high sugar with acid or dehydration need urgent treatment. Technical framing: complications are microvascular (retinopathy, nephropathy, neuropathy) and macrovascular (coronary, cerebrovascular, peripheral arterial disease); acute complications include DKA, HHS, hypoglycaemia and infections; escalate when there is altered consciousness, ketosis, severe dehydration, foot infection, vision change or rising creatinine.",
+    "b": [
+     "Diabetic ketoacidosis: insulin deficiency causes ketosis and acidosis; escalate immediately for IV fluids, insulin infusion, potassium monitoring and treatment of the precipitant.",
+     "Hyperosmolar hyperglycaemic state: severe dehydration and very high glucose without major ketosis; escalate for cautious rehydration and electrolyte replacement.",
+     "Retinopathy: damage to retinal vessels causes vision loss; refer for eye examination at diagnosis and annually, sooner if blurred vision.",
+     "Nephropathy: persistent albuminuria and falling eGFR indicate kidney damage; escalate to renal care when proteinuria progresses or kidney function falls.",
+     "Neuropathy and foot ulcer: loss of sensation plus trauma leads to ulceration and possible amputation; refer urgently for infected, deep or non-healing foot wounds."
+    ],
+    "t": [
+     {
+      "a": "Microvascular",
+      "b": "Retinopathy, nephropathy, neuropathy; caused by chronic hyperglycaemia damaging small vessels."
+     },
+     {
+      "a": "Macrovascular",
+      "b": "Heart attack, stroke, peripheral arterial disease; accelerated by hypertension, dyslipidaemia and smoking."
+     },
+     {
+      "a": "Acute",
+      "b": "DKA, HHS, hypoglycaemia, severe infection; require immediate hospital-level care."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses, medicines, food shortages and alcohol can make diabetes harder to recognise or treat, and can make blood sugar results misleading. Technical framing: HIV and TB increase insulin resistance and infection risk; malnutrition and starvation alter glucose and ketone interpretation; pregnancy changes targets and drug safety; steroids, diuretics and some herbal preparations raise glucose; alcohol causes delayed hypoglycaemia; kidney and liver failure change drug clearance and hypoglycaemia risk; age extremes affect symptoms and targets.",
+    "b": [
+     "HIV: antiretrovirals, especially older protease inhibitors and some nucleoside reverse transcriptase inhibitors, can cause insulin resistance and lipodystrophy; treat diabetes normally but review interacting medicines and expect higher cardiovascular risk.",
+     "TB: infection raises blood glucose and rifampicin may interact with some oral agents; treat TB and diabetes together and recheck glucose after treatment.",
+     "Malnutrition: low intake can cause falsely low HbA1c through anaemia or reduced red-cell lifespan, and ketosis may occur with modest hyperglycaemia; confirm diagnosis with glucose testing rather than HbA1c alone.",
+     "Pregnancy: hyperglycaemia harms mother and fetus; use insulin as first-line when medication is needed, avoid most oral agents, and aim for tighter glucose targets with specialist care.",
+     "Steroids and thiazides: raise blood glucose and may unmask diabetes; expect higher readings during treatment and adjust diabetes therapy temporarily.",
+     "Alcohol: blocks glucose production and can cause delayed hypoglycaemia, especially after insulin or sulfonylureas; advise food with alcohol and warn of night-time low glucose.",
+     "Kidney or liver failure: reduces clearance of insulin and sulfonylureas, increasing hypoglycaemia, and limits metformin use; choose agents with renal dosing and monitor closely.",
+     "Age extremes: children may present with DKA and need weight-based insulin supervision; older adults may have few symptoms, high hypoglycaemia risk and comorbidity, so avoid overly tight targets."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: children, pregnant women, older people and people with HIV need different targets, medicines and monitoring, especially where laboratories and medicines are scarce. Technical framing: management must be individualised by age, pregnancy status, comorbidity and local resources; type 1 diabetes requires insulin from diagnosis; gestational diabetes affects mother and baby; older adults need hypoglycaemia avoidance; low-resource settings rely on clinical signs and glucose strips rather than HbA1c.",
+    "b": [
+     "Children: almost always type 1 diabetes; start insulin immediately, educate caregivers on hypoglycaemia and sick-day rules, and review growth and school attendance.",
+     "Pregnancy: screen for gestational diabetes, treat with diet first and insulin if targets are missed, avoid oral agents unless specialist advises, and plan delivery with glucose control.",
+     "Elderly: avoid strict targets because hypoglycaemia can cause falls and confusion; simplify regimens and check kidney function before choosing medicines.",
+     "People with HIV: screen for diabetes because of antiretroviral-related metabolic effects, manage cardiovascular risk, and coordinate HIV and diabetes clinics.",
+     "Low-resource settings: use capillary glucose and urine strips where HbA1c is unavailable, prioritise metformin and insulin, teach foot care and sick-day rules, and establish referral pathways for emergencies."
+    ]
+   }
+  ],
+  "facts": [
+   "Diagnosis: fasting plasma glucose 7.0 mmol/L or more, or random glucose 11.1 mmol/L or more with symptoms, or 2-hour oral glucose tolerance test 11.1 mmol/L or more, or HbA1c 48 mmol/mol (6.5%) or mor",
+   "HbA1c target for most adults: below 53 mmol/mol (7.0%).",
+   "DKA blood glucose: usually 14 mmol/L or more with ketones and acidosis.",
+   "HHS blood glucose: often 30 mmol/L or more with marked dehydration and little or no ketosis.",
+   "Metformin first-line for type 2 diabetes unless contraindicated.",
+   "Avoid metformin if eGFR below 30 mL/min/1.73 m² because of lactic acidosis risk.",
+   "ACE inhibitor or ARB first-line for hypertension with urine albumin.",
+   "Annual foot examination for all people with diabetes.",
+   "Screen for retinopathy at diagnosis and regularly thereafter.",
+   "Sick-day rules: do not stop insulin; check glucose and ketones frequently."
+  ],
+  "mnemonics": [
+   {
+    "n": "3Ps",
+    "t": "Polyuria, polydipsia, polyphagia—the classic hyperglycaemia triad."
+   },
+   {
+    "n": "DKA",
+    "t": "Diabetic ketoacidosis: insulin deficiency, ketones, metabolic acidosis."
+   },
+   {
+    "n": "HHS",
+    "t": "Hyperosmolar hyperglycaemic state: severe dehydration, very high glucose, little ketosis."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define diabetes mellitus.",
+    "a": "A chronic metabolic disorder with persistent hyperglycaemia caused by absolute or relative insulin deficiency, or insulin resistance, leading to disturbed carbohydrate, fat and protein metabolism.",
+    "hot": true
+   },
+   {
+    "q": "What are the diagnostic thresholds for diabetes?",
+    "a": "Fasting plasma glucose 7.0 mmol/L or more, random glucose 11.1 mmol/L or more with symptoms, 2-hour oral glucose tolerance test 11.1 mmol/L or more, or HbA1c 48 mmol/mol (6.5%) or more.",
+    "hot": true
+   },
+   {
+    "q": "How does type 1 diabetes differ from type 2 diabetes?",
+    "a": "Type 1 is autoimmune beta-cell destruction causing absolute insulin deficiency, often presenting in childhood with DKA. Type 2 is insulin resistance with relative insulin deficiency, usually in adults and associated with obesity.",
+    "hot": true
+   },
+   {
+    "q": "A 7-year-old girl has polyuria, polydipsia, blood glucose 20 mmol/L and marked glycosuria. Which type is most likely?",
+    "a": "Type 1 diabetes mellitus, because of the young age, acute classic symptoms and marked hyperglycaemia with glycosuria.",
+    "past": true
+   },
+   {
+    "q": "How is the genetic contribution to type 2 diabetes best characterized?",
+    "a": "Polygenic and multifactorial, with many common variants each conferring small risk, modified by lifestyle and environment; it is not a single-gene Mendelian disorder.",
+    "past": true
+   },
+   {
+    "q": "An elderly patient with adult-onset diabetes is admitted with severe pneumonia. Which complication would NOT be expected?",
+    "a": "Diabetic ketoacidosis is not expected as a direct complication of pneumonia in type 2 diabetes; infection more often causes hyperglycaemia or hyperosmolar state.",
+    "past": true
+   },
+   {
+    "q": "What is the expected effect of high blood glucose on glycosylated haemoglobin?",
+    "a": "HbA1c rises because glucose non-enzymatically attaches to haemoglobin and reflects average glycaemia over the previous 8 to 12 weeks.",
+    "past": true
+   },
+   {
+    "q": "A renal biopsy shows diffuse mesangial matrix expansion and nodular glomerulosclerosis in a patient with diabetes. What is the primary biochemical driver?",
+    "a": "Chronic hyperglycaemia causing non-enzymatic glycation of proteins, advanced glycation end-products, and glomerular haemodynamic stress.",
+    "past": true
+   },
+   {
+    "q": "A 42-year-old man has weakness, hyperpigmentation, new diabetes, high serum iron and ferritin with low total iron-binding capacity. What is the likely cause of diabetes?",
+    "a": "Haemochromatosis causing iron deposition in the pancreas and subsequent beta-cell damage, known as bronze diabetes.",
+    "past": true
+   },
+   {
+    "q": "Which histological feature is specific to type 2 diabetes?",
+    "a": "None is specific; both types can show hyaline arteriosclerosis and glomerular changes, so histology alone cannot reliably distinguish type 1 from type 2.",
+    "past": true
+   },
+   {
+    "q": "What immediate steps would you take for suspected DKA with no arterial blood gas available?",
+    "a": "Assess airway, breathing and circulation; start intravenous fluids and insulin protocol; check capillary glucose, ketones, electrolytes and venous bicarbonate; use venous pH and bicarbonate as a surrogate for acidosis.",
+    "hot": true
+   },
+   {
+    "q": "How does chronic HIV infection alter presentation of type 2 diabetes?",
+    "a": "HIV and some antiretrovirals increase insulin resistance and central fat redistribution, so diabetes may appear earlier, with less obesity, and may be accompanied by lipodystrophy.",
+    "hot": true
+   },
+   {
+    "q": "A patient on metformin has fasting glucose 8 mmol/L and HbA1c 70 mmol/mol (8.6%). What does this indicate?",
+    "a": "Suboptimal glycaemic control; HbA1c is above the usual target of below 53 mmol/mol (7.0%), suggesting the need to review adherence, lifestyle and consider treatment intensification."
+   },
+   {
+    "q": "Why might severe anaemia cause a falsely low HbA1c, and how would you confirm diabetes?",
+    "a": "Red cell turnover is shortened in haemolysis or blood loss, reducing glucose exposure time on haemoglobin. Confirm with fasting plasma glucose or oral glucose tolerance test."
+   },
+   {
+    "q": "A patient has polyuria, weight loss and random glucose 12 mmol/L. What is your next step?",
+    "a": "Repeat testing on another day unless symptoms are unequivocal; check fasting glucose or HbA1c, test urine for glucose and ketones, and assess for DKA or dehydration."
+   },
+   {
+    "q": "What are the key components of a diabetic foot examination in a rural clinic?",
+    "a": "Inspect for ulcers, deformity and footwear trauma; palpate pulses; test sensation with a monofilament or vibration; check for infection, callus and temperature differences."
+   },
+   {
+    "q": "Why is metformin avoided if eGFR is below 30 mL/min/1.73 m²?",
+    "a": "Renal clearance falls, metformin accumulates, and the risk of lactic acidosis rises, especially during hypoxia, sepsis or dehydration."
+   },
+   {
+    "q": "A patient presents with hyperosmolar hyperglycaemic state. List the three most important electrolytes to monitor.",
+    "a": "Sodium, potassium and chloride; glucose-driven osmotic shifts alter sodium, insulin therapy drives potassium into cells, and chloride helps assess acid–base status."
+   },
+   {
+    "q": "How do you tell DKA from HHS at the bedside?",
+    "a": "DKA usually has lower glucose, ketonaemia, acidotic breathing and vomiting; HHS has very high glucose, marked dehydration, altered consciousness and little or no ketosis or acidosis."
+   },
+   {
+    "q": "What are the major microvascular complications of diabetes?",
+    "a": "Retinopathy, nephropathy and neuropathy, caused by chronic hyperglycaemia damaging small vessels and nerves."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 7-year-old girl presents with polyuria, polydipsia, weight loss, blood glucose 20 mmol/L and marked glycosuria. Which statement is most likely true?",
+    "o": [
+     "She has type 2 diabetes caused by obesity",
+     "She has type 1 diabetes due to autoimmune beta-cell destruction",
+     "Her glycosuria is due to a normal renal threshold",
+     "She will respond well to metformin alone"
+    ],
+    "a": 1,
+    "e": "A child with acute hyperglycaemia, ketosis-prone symptoms and absolute insulin deficiency is most consistent with type 1 diabetes.",
+    "past": true
+   },
+   {
+    "q": "An elderly patient with adult-onset diabetes is admitted with severe pneumonia. Which complication would NOT be expected?",
+    "o": [
+     "Hyperglycaemia from stress response",
+     "Increased risk of infection",
+     "Diabetic ketoacidosis",
+     "Improved insulin sensitivity during acute illness"
+    ],
+    "a": 3,
+    "e": "Severe infection causes a counter-regulatory stress response that raises blood glucose and insulin resistance, not improved insulin sensitivity.",
+    "past": true
+   },
+   {
+    "q": "Ellie, a 7-year-old girl, is newly diagnosed with diabetes mellitus. She drinks lots of fluid, passes urine frequently, blood glucose is 20 mmol/L and she has heavy glycosuria. Which statement is correct?",
+    "o": [
+     "She has type 1 diabetes",
+     "She has type 2 diabetes",
+     "Glycosuria means her renal threshold is normal",
+     "She does not need insulin"
+    ],
+    "a": 0,
+    "e": "A young child with classic hyperglycaemic symptoms and glycosuria most likely has type 1 diabetes from absolute insulin deficiency.",
+    "past": true
+   },
+   {
+    "q": "A 52-year-old obese man is diagnosed with type 2 diabetes after routine screening. How is the genetic architecture of this common metabolic disorder best characterized?",
+    "o": [
+     "Single-gene autosomal dominant inheritance",
+     "Mitochondrial inheritance only",
+     "Polygenic inheritance with environmental interaction",
+     "X-linked recessive inheritance"
+    ],
+    "a": 2,
+    "e": "Type 2 diabetes is a polygenic disorder influenced by multiple genes together with lifestyle and environmental factors.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old male with type 2 diabetes and chronic kidney disease has persistent microalbuminuria. Which structural change in the glomerular filtration barrier accounts for this?",
+    "o": [
+     "Acute tubular necrosis",
+     "Diffuse mesangial matrix expansion and nodular glomerulosclerosis",
+     "Glomerular crescent formation",
+     "Renal artery thrombosis"
+    ],
+    "a": 1,
+    "e": "Diabetic nephropathy is characterised by mesangial expansion and Kimmelstiel-Wilson nodules that increase glomerular permeability to albumin.",
+    "past": true
+   },
+   {
+    "q": "A patient with diabetes mellitus has high blood glucose. What is the expected effect on glycosylated haemoglobin?",
+    "o": [
+     "It decreases",
+     "It remains unchanged",
+     "It becomes undetectable",
+     "It increases"
+    ],
+    "a": 3,
+    "e": "Chronic hyperglycaemia increases non-enzymatic glycation of haemoglobin, raising HbA1c.",
+    "past": true
+   },
+   {
+    "q": "A 55-year-old woman with type 2 diabetes shows progressive proteinuria. Renal biopsy reveals diffuse mesangial matrix expansion and nodular glomerulosclerosis. What is the primary biochemical driver of this glomerular injury?",
+    "o": [
+     "Immune complex deposition",
+     "Autoimmune anti-glomerular basement membrane antibodies",
+     "Chronic hyperglycaemia causing advanced glycation end-products and haemodynamic stress",
+     "Amyloid deposition"
+    ],
+    "a": 2,
+    "e": "Sustained hyperglycaemia drives advanced glycation end-product formation, protein kinase C activation and intraglomerular hypertension, producing diabetic nephropathy.",
+    "past": true
+   },
+   {
+    "q": "A 42-year-old man presents with progressive weakness, hyperpigmentation and new-onset diabetes. Serum iron and ferritin are elevated with low total iron-binding capacity. Which condition is most likely?",
+    "o": [
+     "Hereditary haemochromatosis causing bronze diabetes",
+     "Addison disease",
+     "Cushing syndrome",
+     "Thyrotoxicosis"
+    ],
+    "a": 0,
+    "e": "Iron overload deposits in the pancreas and skin, causing diabetes and hyperpigmentation known as bronze diabetes."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 45-year-old woman with type 2 diabetes on metformin presents with fasting glucose 8 mmol/L and HbA1c 70 mmol/mol (8.6%). She has no symptoms of hyperglycaemia.",
+    "qs": [
+     {
+      "q": "Is the HbA1c result reliable in this patient?",
+      "a": "Not necessarily. Conditions that shorten red-cell survival, such as haemolysis or severe anaemia, can falsely lower HbA1c, so discordance with glucose should prompt confirmation with fasting glucose or repeat testing."
+     },
+     {
+      "q": "What is the next step in management if the result is confirmed?",
+      "a": "Reinforce lifestyle measures, review adherence, and consider intensifying therapy according to local guidelines, while checking renal function before continuing metformin."
+     },
+     {
+      "q": "Why might fasting glucose and HbA1c disagree?",
+      "a": "Fasting glucose reflects current glycaemia, whereas HbA1c reflects average glucose over approximately 8 to 12 weeks and is affected by red-cell lifespan and haemoglobin variants."
+     }
+    ]
+   },
+   {
+    "v": "An 8-year-old boy with known type 1 diabetes is brought in with deep, labored breathing, lethargy, blood glucose 28 mmol/L, pH 7.1 and bicarbonate 10 mmol/L.",
+    "qs": [
+     {
+      "q": "What is the diagnosis?",
+      "a": "Diabetic ketoacidosis, characterised by hyperglycaemia, metabolic acidosis and ketonaemia from absolute insulin deficiency."
+     },
+     {
+      "q": "What are the immediate priorities?",
+      "a": "Assess airway, breathing and circulation, start intravenous fluids and insulin infusion, monitor potassium closely, and treat any precipitating infection."
+     },
+     {
+      "q": "Why is potassium monitoring essential during treatment?",
+      "a": "Insulin drives potassium into cells and can cause hypokalaemia even when the initial serum potassium is normal or high, risking fatal arrhythmias."
+     }
+    ]
+   },
+   {
+    "v": "A 60-year-old man with long-standing type 2 diabetes presents with a painless plantar foot ulcer and reduced sensation to a monofilament.",
+    "qs": [
+     {
+      "q": "What is the most likely underlying complication?",
+      "a": "Peripheral diabetic neuropathy causing loss of protective sensation, with unrecognised trauma leading to a neuropathic foot ulcer."
+     },
+     {
+      "q": "What are three key elements of the foot examination?",
+      "a": "Inspect for ulcers, deformity and infection; test sensation with a monofilament or vibration; and palpate foot pulses to assess peripheral perfusion."
+     },
+     {
+      "q": "Why is the ulcer painless?",
+      "a": "Sensory neuropathy impairs pain perception, so the patient does not feel pressure injury or tissue breakdown."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming a normal random glucose excludes diabetes; symptomatic patients need fasting glucose, HbA1c or an oral glucose tolerance test for confirmation.",
+   "Treating HbA1c as reliable in severe anaemia, haemolysis, recent transfusion or haemoglobinopathy without checking red-cell survival.",
+   "Using metformin in severe renal impairment without checking estimated glomerular filtration rate because of lactic acidosis risk.",
+   "Forgetting to measure and replace potassium in DKA, even when the initial value is normal, because insulin drives potassium intracellularly.",
+   "Calling every foot ulcer neuropathic without checking pulses; ischaemia changes management and referral urgency.",
+   "Missing infection, myocardial infarction or stroke as the trigger for DKA or hyperosmolar hyperglycaemic state.",
+   "Assuming type 2 diabetes only occurs in adults; obesity and family history are making it increasingly common in adolescents.",
+   "Relying on urine glucose alone for diagnosis or monitoring because the renal threshold varies and urine tests do not reflect current blood glucose accurately."
+  ],
+  "exam": [
+   "Define diabetes mellitus. — A chronic metabolic disorder with persistent hyperglycaemia caused by absolute or relative insulin deficiency, or insulin resistance, leading to disturbed carbohydrate, fat and protein metabolism.",
+   "What are the diagnostic thresholds for diabetes? — Fasting plasma glucose 7.0 mmol/L or more, random glucose 11.1 mmol/L or more with symptoms, 2-hour oral glucose tolerance test 11.1 mmol/L or more, or HbA1c 48 mmol/mol (6.5%) or more.",
+   "How does type 1 diabetes differ from type 2 diabetes? — Type 1 is autoimmune beta-cell destruction causing absolute insulin deficiency, often presenting in childhood with DKA. Type 2 is insulin resistance with relative insulin deficiency, usually in adults and associated with obesity.",
+   "A 7-year-old girl has polyuria, polydipsia, blood glucose 20 mmol/L and marked glycosuria. Which type is most likely? — Type 1 diabetes mellitus, because of the young age, acute classic symptoms and marked hyperglycaemia with glycosuria.",
+   "How is the genetic contribution to type 2 diabetes best characterized? — Polygenic and multifactorial, with many common variants each conferring small risk, modified by lifestyle and environment; it is not a single-gene Mendelian disorder.",
+   "An elderly patient with adult-onset diabetes is admitted with severe pneumonia. Which complication would NOT be expected? — Diabetic ketoacidosis is not expected as a direct complication of pneumonia in type 2 diabetes; infection more often causes hyperglycaemia or hyperosmolar state.",
+   "What is the expected effect of high blood glucose on glycosylated haemoglobin? — HbA1c rises because glucose non-enzymatically attaches to haemoglobin and reflects average glycaemia over the previous 8 to 12 weeks.",
+   "A renal biopsy shows diffuse mesangial matrix expansion and nodular glomerulosclerosis in a patient with diabetes. What is the primary biochemical driver? — Chronic hyperglycaemia causing non-enzymatic glycation of proteins, advanced glycation end-products, and glomerular haemodynamic stress.",
+   "A 42-year-old man has weakness, hyperpigmentation, new diabetes, high serum iron and ferritin with low total iron-binding capacity. What is the likely cause of diabetes? — Haemochromatosis causing iron deposition in the pancreas and subsequent beta-cell damage, known as bronze diabetes.",
+   "Which histological feature is specific to type 2 diabetes? — None is specific; both types can show hyaline arteriosclerosis and glomerular changes, so histology alone cannot reliably distinguish type 1 from type 2.",
+   "What immediate steps would you take for suspected DKA with no arterial blood gas available? — Assess airway, breathing and circulation; start intravenous fluids and insulin protocol; check capillary glucose, ketones, electrolytes and venous bicarbonate; use venous pH and bicarbonate as a surrogate for acidosis.",
+   "How does chronic HIV infection alter presentation of type 2 diabetes? — HIV and some antiretrovirals increase insulin resistance and central fat redistribution, so diabetes may appear earlier, with less obesity, and may be accompanied by lipodystrophy.",
+   "A patient on metformin has fasting glucose 8 mmol/L and HbA1c 70 mmol/mol (8.6%). What does this indicate? — Suboptimal glycaemic control; HbA1c is above the usual target of below 53 mmol/mol (7.0%), suggesting the need to review adherence, lifestyle and consider treatment intensification.",
+   "Why might severe anaemia cause a falsely low HbA1c, and how would you confirm diabetes? — Red cell turnover is shortened in haemolysis or blood loss, reducing glucose exposure time on haemoglobin. Confirm with fasting plasma glucose or oral glucose tolerance test."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }

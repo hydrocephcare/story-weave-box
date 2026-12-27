@@ -224,5 +224,467 @@
   "reviewedAt": "2026-11-26",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A steroid history asks what drug was taken, how much, for how long, and whether it was stopped suddenly. The examination looks for effects of too much steroid and for signs that the body’s own steroid production has shut down.",
+    "b": [
+     "Ask about current and recent oral, inhaled, topical, injected, or traditional medicines containing steroids.",
+     "Record indication, starting dose, highest dose, current dose, total duration, and any missed doses or abrupt stops.",
+     "Ask about new thirst, passing urine often, mood change, poor sleep, easy bruising, or muscle weakness.",
+     "Ask about fever, cough, or recent infection because steroids can hide fever and worsen infection.",
+     "Ask women if they are pregnant or breastfeeding and whether periods have changed.",
+     "Inspect the face for rounding, the neck and upper back for fat padding, and the abdomen, thighs, and breasts for purple striae.",
+     "Check blood pressure in both arms while seated and again after standing for one to three minutes.",
+     "Look for proximal muscle weakness by asking the patient to rise from a chair without using their arms.",
+     "Inspect the skin for thinning, easy bruising, poor wound healing, and acne.",
+     "Check the mouth and throat for white plaques that suggest oral candidiasis.",
+     "A bedside exam can suggest steroid effect but cannot measure bone density, blood glucose, or cortisol levels."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Tests check blood sugar, electrolytes, infection, bone strength, and whether the adrenal glands can still make cortisol. In low-resource settings, some tests may not be available, so treatment decisions may rely on history, examination, and response to therapy.",
+    "t": [
+     {
+      "a": "Random or fasting blood glucose",
+      "b": "Answers whether steroids are causing hyperglycaemia. Read against local laboratory reference range; repeat if abnormal."
+     },
+     {
+      "a": "Serum sodium and potassium",
+      "b": "Answers whether mineralocorticoid activity is causing sodium retention or potassium loss. Low potassium or high sodium supports excess steroid effect."
+     },
+     {
+      "a": "Morning serum cortisol",
+      "b": "Answers whether the adrenal cortex is producing cortisol. A low result suggests adrenal suppression but must be interpreted with clinical context."
+     },
+     {
+      "a": "Short Synacthen test (250 microgram intravenous or intramuscular tetracosactide)",
+      "b": "Answers whether the adrenal glands can respond to stimulation. Cortisol is measured before and 30 and 60 minutes after injection; failure to rise adequately indicates adrenal insufficiency."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Answers whether there is pneumonia, tuberculosis, or another lung problem that steroids might worsen or hide."
+     },
+     {
+      "a": "Sputum smear and culture or GeneXpert",
+      "b": "Answers whether tuberculosis or another infection is present before starting or continuing steroids."
+     },
+     {
+      "a": "Dual-energy X-ray absorptiometry (DEXA) scan",
+      "b": "Answers whether long-term steroids have caused osteoporosis. Results are reported as T-score; not available in many district hospitals."
+     },
+     {
+      "a": "CRP or ESR",
+      "b": "Answers whether inflammation is present, but steroids can suppress these markers so a normal result does not exclude infection or flare."
+     },
+     {
+      "a": "Urine dipstick for glucose",
+      "b": "Answers whether glucose is spilling into urine; less reliable than blood glucose for diagnosis."
+     },
+     {
+      "a": "When a test is unavailable",
+      "b": "Treat based on history, examination, and clinical response; refer for glucose, electrolyte, or cortisol testing when the patient is unwell or the diagnosis is uncertain."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Steroid-related problems are graded by how long the drug has been used, the daily dose, and whether organs such as bone, glucose metabolism, or the adrenal axis are affected.",
+    "b": [
+     "Short-term use: less than three weeks; usually lower risk of serious long-term effects.",
+     "Long-term use: three months or more; risk of osteoporosis, adrenal suppression, cataract, and diabetes rises.",
+     "generally lower risk.",
+     "higher risk of metabolic and skeletal complications.",
+     "Adrenal insufficiency: suspected when a patient on long-term steroids feels dizzy, weak, nauseated, or has low blood pressure, especially after missing doses or during illness.",
+     "Cushingoid features: facial rounding, fat pad, striae, hypertension, and proximal weakness suggest excess glucocorticoid effect.",
+     "Steroid-induced diabetes: new hyperglycaemia during steroid treatment, confirmed by repeated blood glucose measurements."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions can mimic steroid side effects such as weight gain, high blood pressure, high blood sugar, or weak muscles, so the timing of symptoms in relation to steroid use is important.",
+    "t": [
+     {
+      "a": "Cushing’s disease",
+      "b": "Points to it: similar body shape and high blood pressure, but caused by a pituitary tumour making excess ACTH; separate by measuring ACTH and cortisol and by imaging."
+     },
+     {
+      "a": "Hypothyroidism",
+      "b": "Points to it: weight gain, tiredness, and swelling; separate by thyroid function tests and absence of steroid exposure."
+     },
+     {
+      "a": "Type 2 diabetes mellitus",
+      "b": "Points to it: hyperglycaemia and thirst; separate by checking whether glucose rose after starting steroids and whether it improves when steroids are reduced."
+     },
+     {
+      "a": "Primary adrenal insufficiency",
+      "b": "Points to it: low blood pressure, tiredness, and pigmentation; separate by cortisol and ACTH testing and response to stimulation."
+     },
+     {
+      "a": "Steroid-induced myopathy",
+      "b": "Points to it: proximal weakness without pain; separate from inflammatory myopathy by creatine kinase, which is usually normal in steroid myopathy."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Plain language: corticosteroids calm an overactive immune system or replace missing adrenal hormone. The right choice depends on whether the problem is inflammation, allergy, or adrenal failure, and whether the patient can take medicines by mouth. Medical framing: management follows indication, route, and speed of effect. Systemic steroids treat severe inflammation or adrenal insufficiency; inhaled or topical steroids treat local disease with less whole-body exposure.",
+    "b": [
+     "First things first: check airway, breathing, circulation, blood glucose, blood pressure, and infection status before starting systemic steroids.",
+     "Definitive treatment: match drug to indication—hydrocortisone for adrenal crisis because it has both glucocorticoid and mineralocorticoid activity; prednisolone for most oral systemic indications; dexamethasone for cerebral oedema or TB meningitis adjunct because of potency and central penetration; inhaled beclometasone or budesonide for asthma maintenance.",
+     "Avoid high-dose systemic steroids in active untreated infection unless the benefit clearly outweighs risk; avoid abrupt withdrawal after prolonged use because of adrenal crisis risk.",
+     "Monitor clinical response, blood glucose, blood pressure, electrolytes, mood, and signs of infection at each review.",
+     "Escalate or refer if there is adrenal crisis, severe hyperglycaemia, new psychosis, vision change, suspected infection, or failure to respond to maximum available therapy."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Plain language: steroids can raise blood sugar, raise blood pressure, thin the skin, weaken bones, and make infections harder to notice. Some medicines make steroids stronger or weaker. Medical framing: adverse effects are dose- and duration-dependent; interactions occur through cytochrome P450 induction or inhibition and through additive metabolic effects.",
+    "b": [
+     "Hyperglycaemia: check glucose regularly; treat with diet, exercise, and glucose-lowering therapy if needed; steroids may unmask diabetes.",
+     "Hypertension and fluid retention: measure blood pressure; reduce salt intake; use antihypertensive therapy if persistent.",
+     "Infection risk: fever may be blunted; investigate any new fever promptly; avoid live vaccines during high-dose therapy.",
+     "Osteoporosis risk: encourage weight-bearing activity, adequate calcium and vitamin D; assess fracture risk with long-term use.",
+     "Gastrointestinal irritation: take with food; avoid concurrent NSAIDs where possible.",
+     "Interactions: enzyme inducers such as rifampicin and carbamazepine can lower steroid effect; ketoconazole and some protease inhibitors can increase steroid levels.",
+     "Vaccines: avoid live vaccines while on high-dose systemic steroids; inactivated vaccines may be given but response can be reduced."
+    ],
+    "t": [
+     {
+      "a": "Hydrocortisone",
+      "b": "Glucocorticoid plus mineralocorticoid activity; used for adrenal replacement and adrenal crisis."
+     },
+     {
+      "a": "Prednisolone",
+      "b": "Intermediate potency glucocorticoid; main oral systemic agent in district hospitals."
+     },
+     {
+      "a": "Dexamethasone",
+      "b": "High potency, long-acting; used for cerebral oedema, TB meningitis adjunct, severe inflammation."
+     },
+     {
+      "a": "Inhaled beclometasone/budesonide",
+      "b": "Low systemic absorption; controller therapy for asthma and COPD with eosinophilic inflammation."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Plain language: serious problems include adrenal collapse, very high blood sugar, severe infection, weak bones breaking easily, and eye problems. Medical framing: complications arise from excess glucocorticoid effect, HPA-axis suppression, mineralocorticoid excess, or immunosuppression.",
+    "b": [
+     "Adrenal crisis: hypotension, shock, vomiting, abdominal pain, confusion; treat immediately with IV hydrocortisone and fluids; do not wait for test results.",
+     "Severe hyperglycaemia or hyperosmolar state: marked thirst, polyuria, dehydration, altered consciousness; check glucose and ketones, give fluids and insulin as indicated.",
+     "Masked infection: fever and pain may be absent; any new sepsis features require urgent assessment and antibiotics.",
+     "Osteoporotic fracture: back pain, loss of height, or fracture after minor trauma; review bone protection and steroid necessity.",
+     "Cataract or glaucoma: gradual visual loss, halos, or eye pain; refer for ophthalmology assessment.",
+     "Psychiatric effects: mood swings, insomnia, psychosis; reduce dose if possible and seek mental health support.",
+     "Escalate to hospital care for adrenal crisis, uncontrolled hyperglycaemia, severe infection, or significant visual or neurological symptoms."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Plain language: other illnesses and habits change how steroids work and how dangerous they are. HIV, TB, poor nutrition, pregnancy, diabetes, other medicines, alcohol, organ failure, and age all matter. Medical framing: these conditions alter steroid pharmacokinetics, infection risk, metabolic control, and fetal or developmental safety.",
+    "b": [
+     "HIV: immune suppression is additive; screen for TB and other opportunistic infections before prolonged steroids.",
+     "TB: never give systemic steroids for TB without concurrent effective anti-TB therapy; dexamethasone is adjunct in TB meningitis only with treatment.",
+     "Malnutrition: increases infection and poor wound healing risk; assess nutrition before long-term steroids.",
+     "Pregnancy: use the lowest effective dose; prednisolone is preferred because placental enzyme limits fetal exposure; uncontrolled severe disease may harm mother and fetus.",
+     "Diabetes: steroids worsen glycaemic control; adjust glucose-lowering therapy and monitor frequently.",
+     "Drugs and herbal remedies: rifampicin, phenytoin, carbamazepine, and St John’s wort reduce steroid levels; some herbal products contain undeclared steroids.",
+     "Alcohol: increases gastrointestinal irritation and may worsen blood pressure and glucose control.",
+     "Kidney or liver failure: altered drug clearance and fluid balance; monitor closely and individualise therapy.",
+     "Age extremes: children risk growth suppression; elderly risk falls, fracture, infection, and delirium."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Plain language: children, pregnant women, older adults, people with HIV, and patients in low-resource hospitals need extra care with steroids. Medical framing: dosing, monitoring, and drug choice must be adapted to physiology, drug availability, and safety infrastructure.",
+    "b": [
+     "Children: use shortest effective course; monitor growth, blood pressure, and glucose; avoid long-term systemic therapy unless essential.",
+     "Pregnancy: prednisolone is preferred; dexamethasone crosses the placenta more readily and is reserved for fetal lung maturity or severe maternal indications.",
+     "Elderly: start low, monitor for delirium, falls, hyperglycaemia, hypertension, and fracture; review need regularly.",
+     "People with HIV: check CD4 count and treat active opportunistic infections; steroids may be needed for TB meningitis or immune reconstitution inflammation.",
+     "Low-resource settings: oral prednisolone is often the only available systemic steroid; IV hydrocortisone may be scarce; check for over-the-counter misuse and educate patients not to share or stop abruptly.",
+     "Follow-up: review indication, dose, adverse effects, and need for continued therapy at every visit; taper gradually after prolonged use to allow HPA-axis recovery."
+    ]
+   }
+  ],
+  "facts": [
+   "Hydrocortisone relative glucocorticoid potency is 1.",
+   "Prednisolone relative glucocorticoid potency is about 4.",
+   "Dexamethasone relative glucocorticoid potency is about 25.",
+   "Hydrocortisone has significant mineralocorticoid activity.",
+   "Prednisolone has minimal mineralocorticoid activity.",
+   "Dexamethasone has negligible mineralocorticoid activity.",
+   "Adrenal crisis requires immediate parenteral hydrocortisone before confirmatory tests.",
+   "TB meningitis adjunctive dexamethasone reduces mortality and severe disability.",
+   "Inhaled corticosteroids can cause oral candidiasis and hoarseness.",
+   "Long-term systemic corticosteroids suppress the hypothalamic-pituitary-adrenal axis."
+  ],
+  "mnemonics": [
+   {
+    "n": "CUSHINGOID",
+    "t": "Common systemic steroid adverse effects: Central obesity, moon face, hypertension, striae, immunosuppression, osteoporosis, hyperglycaemia, poor wound healing."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What are corticosteroids and what is their main clinical effect?",
+    "a": "Corticosteroids are synthetic analogues of hormones made by the adrenal cortex. Their main clinical effect is to reduce inflammation and suppress immune responses.",
+    "hot": true
+   },
+   {
+    "q": "How do glucocorticoid potencies compare among hydrocortisone, prednisolone and dexamethasone?",
+    "a": "Hydrocortisone is the reference with potency 1. Prednisolone is about 4 times as potent, and dexamethasone is about 25 times as potent.",
+    "hot": true
+   },
+   {
+    "q": "Which systemic corticosteroid is most available in district hospitals in East Africa?",
+    "a": "Oral prednisolone is the most available systemic corticosteroid in district hospitals."
+   },
+   {
+    "q": "Why is dexamethasone used as adjunctive treatment in tuberculous meningitis?",
+    "a": "It reduces harmful inflammation around the brain and spinal cord, lowering death and severe disability when given with standard anti-tuberculosis treatment.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What is the immediate treatment for suspected adrenal crisis?",
+    "a": "Give parenteral hydrocortisone immediately after taking blood for cortisol and glucose; do not wait for results before starting treatment.",
+    "hot": true
+   },
+   {
+    "q": "How do glucocorticoids reduce inflammation at the molecular level?",
+    "a": "They enter cells, bind intracellular receptors, and move into the nucleus to switch off pro-inflammatory genes such as NF-kappa B and AP-1, reducing cytokines like IL-1, IL-6 and TNF-alpha."
+   },
+   {
+    "q": "Why does mineralocorticoid activity matter when choosing hydrocortisone for adrenal insufficiency?",
+    "a": "Hydrocortisone causes sodium retention and potassium loss, so it replaces both glucocorticoid and mineralocorticoid functions; prednisolone and dexamethasone do not provide meaningful mineralocorticoid activity.",
+    "past": true
+   },
+   {
+    "q": "What early adverse effects can appear within days of starting systemic corticosteroids?",
+    "a": "Raised blood glucose, mood changes, fluid retention, and increased blood pressure can appear within days."
+   },
+   {
+    "q": "What late adverse effects appear after weeks to months of systemic corticosteroids?",
+    "a": "Skin thinning, easy bruising, proximal muscle weakness, cataracts, osteoporosis, and adrenal suppression can develop with prolonged use."
+   },
+   {
+    "q": "Why is C-reactive protein unreliable in a patient receiving high-dose corticosteroids?",
+    "a": "Corticosteroids suppress the liver's production of C-reactive protein, so inflammation may be present even when the measured level is low.",
+    "past": true
+   },
+   {
+    "q": "Which COPD patient most benefits from adding an inhaled corticosteroid?",
+    "a": "Patients with frequent exacerbations, blood eosinophils of 300 or more cells per microlitre, or an asthma-COPD overlap phenotype benefit most.",
+    "past": true
+   },
+   {
+    "q": "A patient on inhaled corticosteroids develops a white curd-like tongue coating. What is the diagnosis and initial management?",
+    "a": "This is oral candidiasis. Advise rinsing the mouth and spitting after each inhaler use and start an antifungal such as nystatin or miconazole gel.",
+    "past": true
+   },
+   {
+    "q": "A patient on long-term corticosteroids for rheumatoid arthritis has gradual visual decline and optic disc cupping disproportionate to intraocular pressure. What is the likely diagnosis?",
+    "a": "Corticosteroid-induced glaucoma causing optic nerve damage.",
+    "past": true
+   },
+   {
+    "q": "Which biologic is indicated for severe eosinophilic asthma uncontrolled on high-dose inhaled corticosteroid and long-acting beta-agonist?",
+    "a": "An anti-interleukin-5 biologic such as mepolizumab is indicated for severe eosinophilic asthma.",
+    "past": true
+   },
+   {
+    "q": "What measure best prevents recurrence of oral candidiasis in a patient using daily inhaled corticosteroids?",
+    "a": "Rinse the mouth with water and spit after every inhaler dose.",
+    "past": true
+   },
+   {
+    "q": "A child with nephrotic syndrome becomes urine-protein negative after two weeks of high-dose oral prednisolone. Which physiological effect is most directly responsible?",
+    "a": "Corticosteroids reduce glomerular protein leakage by decreasing inflammation and increasing albumin synthesis in the liver.",
+    "past": true
+   },
+   {
+    "q": "What is the current consensus on high-dose corticosteroids for acute spinal cord injury?",
+    "a": "Routine high-dose methylprednisolone is not recommended because evidence shows no clear benefit and increased risks such as infection.",
+    "past": true
+   },
+   {
+    "q": "How should you assess a patient who feels dizzy on standing after three weeks of oral steroids for vasculitis?",
+    "a": "Check lying and standing blood pressure and pulse, ask about nausea, vomiting and weight loss, and consider secondary adrenal insufficiency from HPA-axis suppression."
+   },
+   {
+    "q": "A child under 12 on oral steroids for pneumonia develops hyperglycaemia. What is the correct approach?",
+    "a": "Monitor blood glucose, continue the steroid course if clinically indicated, manage hyperglycaemia according to local paediatric guidance, and do not stop steroids abruptly without specialist advice.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 70-year-old man with COPD uses inhaled corticosteroids and has a white curd-like coating on his tongue with mild discomfort. What is the most appropriate initial management?",
+    "o": [
+     "Continue inhaled corticosteroid and start topical antifungal therapy",
+     "Stop inhaled corticosteroid immediately",
+     "Switch to oral corticosteroids",
+     "Add a long-acting muscarinic antagonist only"
+    ],
+    "a": 0,
+    "e": "This is oral candidiasis, a known adverse effect of inhaled corticosteroids; treat with topical antifungal while continuing the inhaler and advise mouth rinsing after use.",
+    "past": true
+   },
+   {
+    "q": "A 60-year-old woman with rheumatoid arthritis on long-term corticosteroids has gradual visual decline and optic disc cupping disproportionate to intraocular pressure. What is the most likely diagnosis?",
+    "o": [
+     "Cataract",
+     "Retinal detachment",
+     "Glaucoma",
+     "Macular degeneration"
+    ],
+    "a": 2,
+    "e": "Long-term corticosteroid use can raise intraocular pressure and cause steroid-induced glaucoma, presenting with optic disc cupping and visual field loss.",
+    "past": true
+   },
+   {
+    "q": "A 35-year-old woman with severe eosinophilic asthma uncontrolled on high-dose inhaled corticosteroid and LABA. Which biologic agent is indicated?",
+    "o": [
+     "Omalizumab",
+     "Rituximab",
+     "Tocilizumab",
+     "Mepolizumab"
+    ],
+    "a": 3,
+    "e": "Mepolizumab targets interleukin-5 and is indicated for severe eosinophilic asthma with frequent exacerbations despite standard therapy.",
+    "past": true
+   },
+   {
+    "q": "A 29-year-old woman with asthma using daily inhaled corticosteroid now has oral candidiasis. Which measure best prevents recurrence?",
+    "o": [
+     "Stop inhaled corticosteroid",
+     "Take systemic antifungal prophylaxis",
+     "Rinse mouth with water after each inhaler use",
+     "Use a spacer only at night"
+    ],
+    "a": 2,
+    "e": "Rinsing the mouth after inhalation reduces local steroid deposition and lowers the risk of oral candidiasis.",
+    "past": true
+   },
+   {
+    "q": "A 4-year-old child with nephrotic syndrome starts high-dose oral prednisolone; urine protein becomes negative after two weeks. Which physiological effect is most directly responsible?",
+    "o": [
+     "Increased glomerular filtration rate",
+     "Reduced glomerular capillary permeability to protein",
+     "Increased tubular reabsorption of protein",
+     "Systemic vasodilation"
+    ],
+    "a": 1,
+    "e": "Corticosteroids reduce inflammation and increase glomerular capillary selectivity, decreasing urinary protein loss.",
+    "past": true
+   },
+   {
+    "q": "Why are corticosteroids used as adjunctive treatment in TB meningitis?",
+    "o": [
+     "They reduce inflammatory cerebral oedema and prevent complications",
+     "They kill Mycobacterium tuberculosis directly",
+     "They replace adrenal hormones",
+     "They prevent drug resistance"
+    ],
+    "a": 0,
+    "e": "Dexamethasone dampens the intense inflammatory response in the subarachnoid space, reducing raised intracranial pressure, hearing loss and death.",
+    "past": true
+   },
+   {
+    "q": "An obese 60-year-old woman has frequent asthma exacerbations despite inhaled corticosteroids. Which risk factor most contributes to poor control?",
+    "o": [
+     "Allergic rhinitis",
+     "Obesity",
+     "Gastro-oesophageal reflux",
+     "Occupational exposure"
+    ],
+    "a": 1,
+    "e": "Obesity is associated with worse asthma control, more exacerbations and reduced response to inhaled corticosteroids.",
+    "past": true
+   },
+   {
+    "q": "A trauma patient is undergoing acute resuscitation for acute spinal cord injury. What is the current consensus on high-dose corticosteroids?",
+    "o": [
+     "Routine high-dose methylprednisolone is recommended",
+     "They improve long-term neurological recovery",
+     "They should be given only within 1 hour",
+     "High-dose corticosteroids are not routinely recommended due to harm"
+    ],
+    "a": 3,
+    "e": "Current evidence does not support routine high-dose corticosteroids in acute spinal cord injury because of increased infection and other harms.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 45-year-old woman with systemic lupus erythematosus has taken oral prednisolone for 8 months. She presents with increasing shortness of breath, weight gain, facial rounding and blood pressure 160/100 mmHg. Random blood glucose is 11 mmol/L.",
+    "qs": [
+     {
+      "q": "What is the most likely cause of her hypertension and hyperglycaemia?",
+      "a": "Long-term corticosteroid exposure causing sodium retention, increased blood pressure and insulin resistance with hyperglycaemia."
+     },
+     {
+      "q": "What bedside checks should be done before deciding on further steroid management?",
+      "a": "Measure blood pressure, check random blood glucose, look for Cushingoid features, oedema, skin thinning and assess infection risk."
+     },
+     {
+      "q": "What is the key principle if the steroid dose needs to be reduced after prolonged use?",
+      "a": "Reduce the dose gradually to allow the hypothalamic-pituitary-adrenal axis to recover and avoid adrenal crisis."
+     }
+    ]
+   },
+   {
+    "v": "A 30-year-old man with asthma uses a beclometasone inhaler twice daily. He reports a sore throat and white patches in his mouth. He has not been rinsing his mouth after use.",
+    "qs": [
+     {
+      "q": "What is the likely diagnosis?",
+      "a": "Oral candidiasis caused by local corticosteroid deposition in the oropharynx."
+     },
+     {
+      "q": "What is the best initial management?",
+      "a": "Start topical antifungal treatment and counsel the patient to rinse the mouth after every inhaler use."
+     },
+     {
+      "q": "Should the inhaled corticosteroid be stopped?",
+      "a": "No, continue the inhaled corticosteroid for asthma control while treating the candidiasis and improving inhaler technique."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Stopping oral corticosteroids abruptly after weeks of use without tapering, risking adrenal crisis.",
+   "Assuming a normal C-reactive protein excludes serious infection in a patient receiving high-dose steroids.",
+   "Using high-dose corticosteroids routinely in acute spinal cord injury, which is not supported and may cause harm.",
+   "Forgetting to screen for latent tuberculosis before starting long-term corticosteroids in high-prevalence settings.",
+   "Prescribing systemic corticosteroids as first-line treatment for simple viral upper respiratory tract infections.",
+   "Neglecting mouth rinsing after inhaled corticosteroids, leading to preventable oral candidiasis.",
+   "Missing steroid-induced hyperglycaemia because random glucose is not checked during long-term therapy.",
+   "Using dexamethasone instead of hydrocortisone in suspected adrenal crisis without checking mineralocorticoid needs."
+  ],
+  "exam": [
+   "What are corticosteroids and what is their main clinical effect? — Corticosteroids are synthetic analogues of hormones made by the adrenal cortex. Their main clinical effect is to reduce inflammation and suppress immune responses.",
+   "How do glucocorticoid potencies compare among hydrocortisone, prednisolone and dexamethasone? — Hydrocortisone is the reference with potency 1. Prednisolone is about 4 times as potent, and dexamethasone is about 25 times as potent.",
+   "Which systemic corticosteroid is most available in district hospitals in East Africa? — Oral prednisolone is the most available systemic corticosteroid in district hospitals.",
+   "Why is dexamethasone used as adjunctive treatment in tuberculous meningitis? — It reduces harmful inflammation around the brain and spinal cord, lowering death and severe disability when given with standard anti-tuberculosis treatment.",
+   "What is the immediate treatment for suspected adrenal crisis? — Give parenteral hydrocortisone immediately after taking blood for cortisol and glucose; do not wait for results before starting treatment.",
+   "How do glucocorticoids reduce inflammation at the molecular level? — They enter cells, bind intracellular receptors, and move into the nucleus to switch off pro-inflammatory genes such as NF-kappa B and AP-1, reducing cytokines like IL-1, IL-6 and TNF-alpha.",
+   "Why does mineralocorticoid activity matter when choosing hydrocortisone for adrenal insufficiency? — Hydrocortisone causes sodium retention and potassium loss, so it replaces both glucocorticoid and mineralocorticoid functions; prednisolone and dexamethasone do not provide meaningful mineralocorticoid activity.",
+   "What early adverse effects can appear within days of starting systemic corticosteroids? — Raised blood glucose, mood changes, fluid retention, and increased blood pressure can appear within days.",
+   "What late adverse effects appear after weeks to months of systemic corticosteroids? — Skin thinning, easy bruising, proximal muscle weakness, cataracts, osteoporosis, and adrenal suppression can develop with prolonged use.",
+   "Why is C-reactive protein unreliable in a patient receiving high-dose corticosteroids? — Corticosteroids suppress the liver's production of C-reactive protein, so inflammation may be present even when the measured level is low.",
+   "Which COPD patient most benefits from adding an inhaled corticosteroid? — Patients with frequent exacerbations, blood eosinophils of 300 or more cells per microlitre, or an asthma-COPD overlap phenotype benefit most.",
+   "A patient on inhaled corticosteroids develops a white curd-like tongue coating. What is the diagnosis and initial management? — This is oral candidiasis. Advise rinsing the mouth and spitting after each inhaler use and start an antifungal such as nystatin or miconazole gel.",
+   "A patient on long-term corticosteroids for rheumatoid arthritis has gradual visual decline and optic disc cupping disproportionate to intraocular pressure. What is the likely diagnosis? — Corticosteroid-induced glaucoma causing optic nerve damage.",
+   "Which biologic is indicated for severe eosinophilic asthma uncontrolled on high-dose inhaled corticosteroid and long-acting beta-agonist? — An anti-interleukin-5 biologic such as mepolizumab is indicated for severe eosinophilic asthma."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }

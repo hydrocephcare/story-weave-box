@@ -214,5 +214,459 @@
   "reviewedAt": "2026-11-21",
   "fixRounds": 0
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A good history finds the pattern of breathing difficulty and what makes it worse. The examination looks for airway narrowing, how hard the patient is working to breathe, and signs of severity or complications.",
+    "b": [
+     "Ask about wheeze, cough, chest tightness, and shortness of breath; note when they occur, how long they last, and whether they wake the patient at night.",
+     "Identify triggers such as smoke, dust, pollen, cold air, exercise, infections, or certain medicines.",
+     "Ask how often reliever inhalers are used and whether symptoms limit school, work, or sleep.",
+     "Ask about previous severe attacks, hospital admissions, intensive care, or intubation.",
+     "Ask about atopy: eczema, allergic rhinitis, or family history of asthma or allergy.",
+     "Ask about occupational exposures, biomass fuel use, smoking, and second-hand smoke.",
+     "Look for nasal polyps, allergic shiners, or atopic skin.",
+     "Watch breathing rate, use of neck and chest muscles, ability to speak in full sentences, and position such as tripod or leaning forward.",
+     "Listen for expiratory wheeze and check its loudness, location, and whether it changes after a reliever inhaler.",
+     "Check pulse rate, respiratory rate, oxygen saturation if available, and look for pulsus paradoxus if trained.",
+     "A normal chest examination does not exclude asthma; symptoms may be intermittent and the chest can be clear between attacks."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Tests support the diagnosis, assess severity, and look for other causes. In low-resource settings, many tests may not be available, so history and examination remain central.",
+    "b": [
+     "Spirometry measures forced expiratory volume in one second (FEV1) and forced vital capacity (FVC). An FEV1/FVC ratio below 0.70 suggests airflow obstruction.",
+     "A positive bronchodilator response is an increase in FEV1 of 12 percent or more and at least 200 millilitres after a short-acting beta-agonist, supporting reversible airflow limitation.",
+     "Peak expiratory flow (PEF) variability of more than 20 percent over two weeks supports asthma; compare morning and evening readings.",
+     "Fractional exhaled nitric oxide (FeNO) is raised in eosinophilic airway inflammation, but availability is limited.",
+     "Blood eosinophil count of 250 or more cells per microlitre may support type 2 inflammation.",
+     "Total serum IgE may be raised in atopic asthma but is not diagnostic by itself.",
+     "Chest X-ray is usually normal in asthma; use it to exclude pneumonia, pneumothorax, or other causes of wheeze.",
+     "Sputum eosinophils can guide treatment in specialist centres but are rarely available.",
+     "If spirometry is unavailable, diagnose asthma from characteristic symptoms, variable airflow limitation, and response to treatment."
+    ],
+    "t": [
+     {
+      "a": "Spirometry",
+      "b": "Answers whether airflow obstruction is present and reversible. Read FEV1/FVC ratio and post-bronchodilator FEV1 change."
+     },
+     {
+      "a": "Peak expiratory flow",
+      "b": "Answers day-to-day variability in airflow. Read morning and evening PEF; variability above 20 percent supports asthma."
+     },
+     {
+      "a": "Chest X-ray",
+      "b": "Answers whether another condition explains symptoms. A normal film does not exclude asthma."
+     },
+     {
+      "a": "Blood eosinophil count",
+      "b": "Answers whether eosinophilic inflammation is likely. A count of 250 or more cells per microlitre supports type 2 asthma."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Asthma is diagnosed clinically when there is a characteristic pattern of variable respiratory symptoms and evidence of reversible airflow limitation. Severity is based on symptom control and future risk, not only on lung function.",
+    "b": [
+     "Diagnose asthma when there are recurrent episodes of wheeze, breathlessness, chest tightness, or cough, especially at night or early morning.",
+     "Confirm with variable expiratory airflow limitation shown by spirometry, PEF diary, or bronchodilator reversibility.",
+     "Exclude alternative diagnoses before labelling chronic cough or wheeze as asthma.",
+     "Classify symptom control as well controlled, partly controlled, or uncontrolled based on daytime symptoms, night waking, reliever use, and activity limitation.",
+     "Assess future risk from exacerbation history, lung function, inhaler technique, adherence, and exposure to triggers.",
+     "Distinguish intermittent asthma from persistent asthma, and mild, moderate, or severe disease by treatment step required to maintain control.",
+     "Severe asthma is defined as symptoms or exacerbations despite high-dose controller therapy and correct inhaler technique, or requiring oral corticosteroids to remain controlled.",
+     "Step down treatment only when control has been maintained for at least three months."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions cause wheeze, cough, or breathlessness and can be mistaken for asthma. Key differences help avoid misdiagnosis and inappropriate treatment.",
+    "t": [
+     {
+      "a": "Viral wheeze in young children",
+      "b": "Wheeze occurs only with colds and is symptom-free between infections; asthma has symptoms between infections and a personal or family atopic history."
+     },
+     {
+      "a": "COPD",
+      "b": "Chronic productive cough in a long-term smoker older than 40 years, with fixed airflow obstruction and little bronchodilator reversibility."
+     },
+     {
+      "a": "Bronchiectasis",
+      "b": "Daily purulent sputum and recurrent chest infections; high-resolution CT shows dilated bronchi."
+     },
+     {
+      "a": "Foreign body aspiration",
+      "b": "Sudden onset choking or coughing, often in a toddler, with unilateral wheeze or reduced breath sounds."
+     },
+     {
+      "a": "Left heart failure",
+      "b": "Orthopnoea, paroxysmal nocturnal dyspnoea, leg swelling, and lung crackles; echocardiogram shows cardiac dysfunction."
+     },
+     {
+      "a": "Vocal cord dysfunction",
+      "b": "Inspiratory stridor rather than expiratory wheeze, normal oxygen saturation, and flat inspiratory loop on flow-volume testing."
+     },
+     {
+      "a": "Tuberculosis",
+      "b": "Chronic cough, weight loss, night sweats, and possible haemoptysis; sputum testing and chest imaging are needed in high-prevalence areas."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "For the public: asthma treatment means avoiding triggers, using a reliever inhaler when symptoms start, and using a daily controller inhaler to keep the airways calm. For students: management follows a stepwise ladder based on symptom control and future risk. Start with reliever plus low-dose inhaled corticosteroid (ICS) for most patients; add long-acting beta-agonist (LABA) or leukotriene receptor antagonist (LTRA) if uncontrolled; escalate to higher-dose ICS or add-on therapies for severe disease. In an acute attack, give oxygen if hypoxaemic, repeated inhaled short-acting beta-agonist (SABA), early systemic corticosteroids, and consider ipratropium in severe cases. Avoid SABA-only long-term treatment because it masks inflammation without treating it. Refer when there is life-threatening features, poor response to initial therapy, diagnostic uncertainty, or need for biologics.",
+    "b": [
+     "First things first: assess airway, breathing, circulation, speech ability, and oxygen saturation; remove triggers and give reliever therapy promptly.",
+     "Definitive treatment: regular low-dose inhaled corticosteroid for persistent symptoms; add LABA or LTRA if control remains inadequate.",
+     "Monitoring: symptom diary, reliever use frequency, peak expiratory flow trend, inhaler technique check at every visit.",
+     "Escalate or refer: life-threatening attack, silent chest, exhaustion, rising PaCO2, or failure to respond to initial bronchodilator and steroid therapy.",
+     "Avoid long-term SABA monotherapy: it treats bronchoconstriction but not underlying airway inflammation and increases risk of severe attacks."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "For the public: inhalers are usually safe, but some can cause shakiness, a fast heartbeat, or mouth thrush; rinsing the mouth after steroid inhalers helps. For students: know the major adverse effects and interactions of asthma medicines. SABA can cause tremor, tachycardia, and hypokalaemia. ICS can cause oral candidiasis and dysphonia; high doses may suppress the hypothalamic-pituitary-adrenal axis. Systemic corticosteroids cause hyperglycaemia, mood change, insomnia, and increased infection risk. LABAs must not be used without an ICS in asthma because of increased severe exacerbation risk. Beta-blockers can worsen bronchospasm. Aspirin and NSAIDs can trigger bronchospasm in aspirin-exacerbated respiratory disease. Theophylline interacts with many drugs and has a narrow therapeutic range.",
+    "b": [
+     "SABA: tremor, tachycardia, hypokalaemia; reduce frequency or switch delivery device if troublesome.",
+     "ICS: oral candidiasis and hoarseness; rinse mouth after use and use a spacer where available.",
+     "Systemic steroids: hyperglycaemia, mood disturbance, insomnia; monitor blood sugar in diabetes and taper when appropriate.",
+     "LABA without ICS: increased risk of severe exacerbations; always combine with controller therapy in asthma.",
+     "Beta-blockers: may precipitate bronchospasm; avoid non-selective beta-blockers unless compelling indication and specialist advice.",
+     "Aspirin/NSAIDs: can trigger bronchospasm in sensitive patients; avoid if prior reaction and consider leukotriene pathway modifier instead.",
+     "Theophylline: nausea, vomiting, arrhythmias, seizures; check interacting medicines such as macrolides and fluoroquinolones."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "For the public: most asthma is manageable, but a severe attack can make breathing dangerously difficult and needs urgent hospital care. For students: complications include status asthmaticus, respiratory failure, pneumothorax, and medication side effects. Escalate immediately if the patient cannot complete sentences, has silent chest, cyanosis, exhaustion, altered consciousness, or rising carbon dioxide. Persistent uncontrolled asthma leads to airway remodelling and fixed airflow limitation. Frequent reliever use (more than two canisters per year) signals poor control and higher mortality risk.",
+    "b": [
+     "Status asthmaticus: severe attack unresponsive to initial bronchodilator therapy; requires intensive monitoring and repeated nebulised therapy.",
+     "Respiratory failure: exhaustion, silent chest, cyanosis, altered consciousness; prepare for airway support and intensive care.",
+     "Pneumothorax: sudden unilateral chest pain and breathlessness during severe attack; obtain chest imaging and urgent drainage if large.",
+     "Airway remodelling: chronic inflammation causes fixed airflow limitation; prevent with regular controller therapy.",
+     "Medication complications: systemic steroid side effects and over-reliance on SABA; review at every visit and step down only when stable.",
+     "Escalation triggers: inability to speak in full sentences, PEF below 50 percent of predicted or personal best, poor response to initial treatment."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "For the public: other illnesses such as HIV, tuberculosis, pregnancy, diabetes, or kidney and liver disease can make asthma harder to control or change which medicines are safe. For students: HIV and TB increase respiratory symptoms and may mimic or worsen asthma; malnutrition impairs recovery and vaccine response. Pregnancy requires continued asthma control because uncontrolled asthma harms mother and fetus; most inhaled therapies are safe. Diabetes needs glucose monitoring during systemic steroid courses. Alcohol rarely interacts directly but may trigger symptoms in some. Herbal remedies may contain unlisted steroids or interact with prescribed drugs. Kidney or liver failure alters drug clearance and increases toxicity risk. Age extremes: children may present with cough only; elderly patients often have comorbidities and are more sensitive to side effects.",
+    "b": [
+     "HIV and TB: chronic cough and wheeze may overlap with asthma; treat underlying infection and reassess asthma diagnosis.",
+     "Malnutrition: poor growth and slower recovery; ensure nutritional support and immunisation.",
+     "Pregnancy: uncontrolled asthma increases maternal and fetal risk; continue controller therapy and monitor closely.",
+     "Diabetes: systemic steroids raise blood glucose; check glucose and adjust diabetes treatment during courses.",
+     "Kidney or liver failure: reduced drug clearance increases toxicity; choose inhaled over systemic therapy where possible and monitor closely.",
+     "Drugs and herbal remedies: beta-blockers and aspirin may worsen asthma; herbal products may contain hidden steroids or interact with treatment.",
+     "Alcohol: may trigger bronchospasm in sensitive individuals; ask about symptom timing after drinking.",
+     "Age extremes: children may cough without wheeze; elderly patients have more comorbidities and higher adverse-effect risk."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "For the public: children, pregnant women, older adults, people with HIV, and those in rural or low-resource areas need extra attention because standard tests and medicines may not be easily available. For students: in children, diagnosis is often clinical because spirometry is difficult under age five; use symptom pattern and response to treatment. In pregnancy, maintain controller therapy; poor control is riskier than inhaled medicines. In older adults, distinguish asthma from COPD and heart failure; avoid polypharmacy and beta-blockers. In people with HIV, immune status and opportunistic infections affect presentation and treatment. In low-resource settings, spacers made from bottles can replace commercial spacers, oral steroids may be more available than inhaled ones, and peak flow meters may be absent; rely on clinical signs and symptom history.",
+    "b": [
+     "Children under five: diagnose from recurrent wheeze, cough, and trigger pattern; trial of controller therapy supports diagnosis.",
+     "Pregnancy: continue inhaled corticosteroids; uncontrolled asthma poses greater risk to mother and baby than most medicines.",
+     "Elderly: exclude COPD, heart failure, and medication-induced bronchospasm; simplify inhaler devices and check technique.",
+     "People with HIV: assess CD4 status and opportunistic lung disease; asthma symptoms may overlap with infections.",
+     "Low-resource settings: use improvised spacers, oral steroids when inhaled unavailable, and clinical severity scoring when peak flow is not possible.",
+     "All groups: check inhaler technique at every visit, provide a written action plan, and ensure access to reliever therapy."
+    ]
+   }
+  ],
+  "facts": [
+   "Asthma: chronic inflammatory airway disease with variable wheeze, cough, chest tightness and breathlessness.",
+   "Global prevalence about 4-5%; under-diagnosis common where spirometry is scarce.",
+   "Common triggers: indoor biomass smoke, tobacco smoke, viral infections, pollen, dust, cold air, aspirin in sensitive adults.",
+   "Atopy means genetic tendency to produce IgE against common allergens; includes eczema and allergic rhinitis.",
+   "Bronchial hyper-responsiveness: airways narrow excessively in response to stimuli that cause little or no reaction in healthy people.",
+   "Eosinophils are white blood cells involved in allergic airway inflammation; raised counts support allergic asthma.",
+   "SABA: short-acting beta2-agonist reliever, for symptom relief only.",
+   "ICS: inhaled corticosteroid controller, reduces airway inflammation and exacerbations.",
+   "LABA: long-acting beta2-agonist, never used alone without an ICS because of increased risk of severe attacks.",
+   "Life-threatening asthma signs: unable to complete sentences, silent chest, exhaustion, altered consciousness, cyanosis."
+  ],
+  "mnemonics": [
+   {
+    "n": "SABA",
+    "t": "Short-acting beta2-agonist: reliever inhaler used as needed for acute symptoms."
+   },
+   {
+    "n": "ICS",
+    "t": "Inhaled corticosteroid: controller inhaler used regularly to prevent attacks."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define asthma in plain words and then in clinical terms.",
+    "a": "Plain: asthma is a long-term lung condition where the airways swell and tighten on and off, causing wheeze, cough, chest tightness and breathlessness that come and go. Clinical: a heterogeneous chronic inflammatory airway disease characterised by variable respiratory symptoms and expiratory airflow limitation that is often reversible, either spontaneously or with treatment.",
+    "hot": true
+   },
+   {
+    "q": "What are the most important risk factors for asthma in an East African setting?",
+    "a": "Atopy in childhood, indoor biomass-fuel smoke, tobacco smoke, respiratory infections including RSV and rhinovirus, TB exposure, HIV, occupational dusts and cold air. Obesity and sedentary lifestyle can increase severity.",
+    "hot": true
+   },
+   {
+    "q": "How does asthma develop at the cellular level?",
+    "a": "Allergen or irritant exposure activates Th2 lymphocytes, causing eosinophilic airway inflammation. IgE-mediated mast-cell degranulation releases histamine and leukotrienes, while eosinophil major basic protein damages the epithelium. Repeated inflammation leads to remodelling: sub-epithelial fibrosis, more mucus glands and increased smooth-muscle mass, producing bronchial hyper-responsiveness.",
+    "hot": true
+   },
+   {
+    "q": "What are the classic symptoms and when do they typically worsen?",
+    "a": "Wheeze (high-pitched, expiratory), breathlessness, chest tightness and cough. Symptoms are often worse at night or in the early morning and may be triggered by exercise, allergens, smoke or infection. In children, cough may be the only symptom."
+   },
+   {
+    "q": "How would you take a focused asthma history at the bedside?",
+    "a": "Ask about symptom pattern (time of day, season, exercise, allergen exposure), triggers such as smoke or infections, night waking, limitation of activity, inhaler use and adherence, previous severe attacks or hospitalisations, and family history of atopy."
+   },
+   {
+    "q": "What key findings do you look for on respiratory examination in asthma?",
+    "a": "Expiratory wheeze, prolonged expiration, use of accessory muscles, tracheal tug in severe attacks, hyperinflated chest, and reduced breath sounds or a silent chest in life-threatening attacks. Look for allergic signs such as eczema or nasal allergy."
+   },
+   {
+    "q": "How do you distinguish asthma from COPD in a 55-year-old smoker?",
+    "a": "Asthma usually starts younger, has variable symptoms, night or early-morning worsening, triggers and often atopy, with airflow limitation that improves after bronchodilator. COPD is usually progressive, strongly linked to long-term smoking, with persistent breathlessness and less reversibility.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A child wheezes only at night with a normal chest X-ray. Which test supports the diagnosis?",
+    "a": "Spirometry showing reversible airflow limitation, or serial peak expiratory flow showing diurnal variation. In young children where spirometry is not possible, a documented response to a trial of controller therapy supports the diagnosis.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why is a short-acting beta2-agonist not sufficient as sole long-term therapy?",
+    "a": "A SABA relieves bronchoconstriction but does not treat underlying airway inflammation. Regular use without an inhaled corticosteroid leaves the patient at risk of exacerbations and does not reduce airway remodelling.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "When is a leukotriene receptor antagonist added in stepwise asthma management?",
+    "a": "It is added when asthma remains uncontrolled on low-dose inhaled corticosteroid therapy, particularly if there is allergic rhinitis or exercise-triggered symptoms, or as an alternative controller in selected patients.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A patient uses three SABA inhalations in 15 minutes during an attack with no relief. What do you do next?",
+    "a": "Treat as an acute severe attack: give repeated bronchodilator therapy, add early systemic corticosteroids, assess oxygen saturation and PEF if available, and arrange urgent transfer to a facility able to give oxygen and close monitoring.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "How does indoor biomass smoke affect asthma severity in rural East Africa?",
+    "a": "Biomass smoke irritates and inflames the airways, increases exacerbation frequency, worsens symptoms and contributes to under-diagnosis because spirometry is rarely available. Reducing exposure improves outcomes.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A patient with HIV on efavirenz develops worsening asthma. Which interaction should you consider?",
+    "a": "Efavirenz is a cytochrome P450 inducer and can reduce levels of some medications, but the key clinical point is to review all medicines for interactions before changing asthma therapy and to check adherence and inhaler technique.",
+    "past": true
+   },
+   {
+    "q": "What red-flag examination sign indicates impending respiratory failure in asthma?",
+    "a": "A silent chest with very little air entry, exhaustion, inability to speak, altered consciousness, or cyanosis indicates life-threatening asthma and requires immediate emergency treatment.",
+    "past": true
+   },
+   {
+    "q": "A 40-year-old woman with asthma has limb numbness, asymmetric neuropathy, palpable purpura and eosinophilia. What is the likely diagnosis?",
+    "a": "Eosinophilic granulomatosis with polyangiitis (Churg-Strauss syndrome), a systemic vasculitis associated with asthma, eosinophilia and multi-organ involvement.",
+    "past": true
+   },
+   {
+    "q": "A 10-year-old girl with asthma is anxious, upright, has tracheal tug and cannot complete a sentence. How do you classify this attack?",
+    "a": "This is an acute severe or life-threatening asthma attack; inability to complete sentences and tracheal tug indicate severe respiratory distress requiring immediate emergency management.",
+    "past": true
+   },
+   {
+    "q": "Which drug therapy should be available to all asthma patients, intermittent and persistent?",
+    "a": "A short-acting beta2-agonist reliever inhaler should be available to every patient with asthma for immediate symptom relief.",
+    "past": true
+   },
+   {
+    "q": "A 7-year-old boy with acute severe asthma has PEF below 50% of predicted. What is the immediate therapy?",
+    "a": "Immediate inhaled short-acting beta2-agonist bronchodilator therapy, with early systemic corticosteroids and oxygen if saturation is low; arrange urgent escalation of care.",
+    "past": true
+   },
+   {
+    "q": "A patient with severe asthma receives bronchoscopy under sedation. Which drug prevents bronchospasm without causing hypotension?",
+    "a": "An inhaled short-acting beta2-agonist before the procedure can prevent bronchospasm without the systemic hypotension associated with some other agents.",
+    "past": true
+   },
+   {
+    "q": "A patient on omalizumab develops a mild rash after three months. What is the likely mechanism?",
+    "a": "Omalizumab is a monoclonal antibody against IgE; a mild rash is most likely a hypersensitivity or injection-site reaction to the biologic drug rather than worsening asthma.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 40-year-old woman with asthma develops numbness in both arms and legs, palpable purpura on the legs, and eosinophilia. What is the most likely diagnosis?",
+    "o": [
+     "Tuberculosis",
+     "Sarcoidosis",
+     "Churg-Strauss syndrome",
+     "Idiopathic pulmonary fibrosis"
+    ],
+    "a": 2,
+    "e": "Eosinophilic granulomatosis with polyangiitis presents with asthma, peripheral neuropathy, purpura, and eosinophilia.",
+    "past": true
+   },
+   {
+    "q": "A 10-year-old girl with asthma is anxious, sitting upright, has tracheal tug, and cannot complete a sentence. What is this severity?",
+    "o": [
+     "Severe asthma",
+     "Moderate asthma",
+     "Mild asthma",
+     "Life-threatening asthma"
+    ],
+    "a": 0,
+    "e": "Inability to complete sentences in one breath indicates severe asthma.",
+    "past": true
+   },
+   {
+    "q": "Devices that can deliver medication to a child with asthma include all except?",
+    "o": [
+     "Metered-dose inhaler with spacer",
+     "Intravenous infusion",
+     "Nebuliser",
+     "Dry powder inhaler"
+    ],
+    "a": 1,
+    "e": "Intravenous infusion is not an inhaled device for asthma medication delivery.",
+    "past": true
+   },
+   {
+    "q": "Which drug therapy should be available to all asthma patients, intermittent and persistent?",
+    "o": [
+     "Daily oral prednisolone",
+     "Oral theophylline",
+     "Short-acting beta-agonist inhaler",
+     "Long-acting muscarinic antagonist"
+    ],
+    "a": 2,
+    "e": "A reliever inhaler is recommended for all asthma patients to treat acute symptoms.",
+    "past": true
+   },
+   {
+    "q": "A 7-year-old boy with acute severe asthma has PEFR less than 50 percent of predicted. What is the most appropriate immediate therapy?",
+    "o": [
+     "Observation only",
+     "Oral antibiotic",
+     "Chest physiotherapy",
+     "Oxygen and repeated inhaled short-acting beta-agonist"
+    ],
+    "a": 3,
+    "e": "Severe asthma requires oxygen and repeated bronchodilator therapy immediately.",
+    "past": true
+   },
+   {
+    "q": "A 40-year-old man with severe asthma receives bronchoscopy under sedation. Which drug best prevents bronchospasm without causing hypotension?",
+    "o": [
+     "Intravenous adrenaline",
+     "Inhaled short-acting beta-agonist before procedure",
+     "Intravenous furosemide",
+     "Oral antibiotic"
+    ],
+    "a": 1,
+    "e": "A short-acting beta-agonist before bronchoscopy prevents procedure-induced bronchospasm without lowering blood pressure.",
+    "past": true
+   },
+   {
+    "q": "A 48-year-old man with severe asthma on omalizumab develops a mild rash after 3 months. What is the most likely mechanism?",
+    "o": [
+     "Hypersensitivity reaction to the monoclonal antibody",
+     "Worsening asthma",
+     "Viral infection",
+     "Drug-induced lupus"
+    ],
+    "a": 0,
+    "e": "Omalizumab is a monoclonal antibody and can cause hypersensitivity reactions including rash.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old woman with asthma has acute severe dyspnea, wheeze, and peak flow 20 percent predicted despite high-dose inhaled steroids. Which medication should be given next?",
+    "o": [
+     "Observation",
+     "Oral antibiotic",
+     "Inhaled anticholinergic alone",
+     "Systemic corticosteroid"
+    ],
+    "a": 3,
+    "e": "Systemic corticosteroids are indicated for severe exacerbations not responding to inhaled therapy.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 35-year-old woman has wheeze, chest tightness, and nocturnal cough for 6 months. Symptoms worsen with dust and cold air. She uses a reliever inhaler three times weekly. Examination shows expiratory wheeze and normal oxygen saturation.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Asthma, based on variable respiratory symptoms, wheeze, and trigger exposure."
+     },
+     {
+      "q": "Which controller treatment should be started?",
+      "a": "Low-dose inhaled corticosteroid because she has regular symptoms and reliever use."
+     },
+     {
+      "q": "What should you advise about reliever-only treatment?",
+      "a": "Reliever alone does not treat airway inflammation and increases exacerbation risk."
+     }
+    ]
+   },
+   {
+    "v": "A 50-year-old man with asthma presents with severe breathlessness, cannot speak in full sentences, has tracheal tug, and oxygen saturation 88 percent on air.",
+    "qs": [
+     {
+      "q": "How would you classify this exacerbation?",
+      "a": "Life-threatening asthma because of inability to complete sentences and low oxygen saturation."
+     },
+     {
+      "q": "What are the immediate treatments?",
+      "a": "High-flow oxygen, repeated inhaled short-acting beta-agonist, and systemic corticosteroid."
+     },
+     {
+      "q": "Which examination finding would indicate impending respiratory failure?",
+      "a": "Silent chest, exhaustion, altered consciousness, or cyanosis."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Using a short-acting beta-agonist alone as long-term therapy without an inhaled corticosteroid.",
+   "Assuming a normal chest X-ray excludes asthma.",
+   "Labeling every wheeze in a child as asthma without considering infection or foreign body.",
+   "Stopping inhaled corticosteroids when symptoms improve.",
+   "Missing occupational asthma by not asking about work-related symptom improvement.",
+   "Confusing asthma with COPD solely based on age or smoking history.",
+   "Forgetting to check inhaler technique before stepping up treatment.",
+   "Overlooking red flags such as silent chest, exhaustion, or altered consciousness in severe asthma."
+  ],
+  "exam": [
+   "Define asthma in plain words and then in clinical terms. — Plain: asthma is a long-term lung condition where the airways swell and tighten on and off, causing wheeze, cough, chest tightness and breathlessness that come and go. Clinical: a heterogeneous chronic inflammatory airway disease characterised by variable respiratory symptoms and expiratory airflow limitation that is often reversible, either spontaneously or with treatment.",
+   "What are the most important risk factors for asthma in an East African setting? — Atopy in childhood, indoor biomass-fuel smoke, tobacco smoke, respiratory infections including RSV and rhinovirus, TB exposure, HIV, occupational dusts and cold air. Obesity and sedentary lifestyle can increase severity.",
+   "How does asthma develop at the cellular level? — Allergen or irritant exposure activates Th2 lymphocytes, causing eosinophilic airway inflammation. IgE-mediated mast-cell degranulation releases histamine and leukotrienes, while eosinophil major basic protein damages the epithelium. Repeated inflammation leads to remodelling: sub-epithelial fibrosis, more mucus glands and increased smooth-muscle mass, producing bronchial hyper-responsiveness.",
+   "What are the classic symptoms and when do they typically worsen? — Wheeze (high-pitched, expiratory), breathlessness, chest tightness and cough. Symptoms are often worse at night or in the early morning and may be triggered by exercise, allergens, smoke or infection. In children, cough may be the only symptom.",
+   "How would you take a focused asthma history at the bedside? — Ask about symptom pattern (time of day, season, exercise, allergen exposure), triggers such as smoke or infections, night waking, limitation of activity, inhaler use and adherence, previous severe attacks or hospitalisations, and family history of atopy.",
+   "What key findings do you look for on respiratory examination in asthma? — Expiratory wheeze, prolonged expiration, use of accessory muscles, tracheal tug in severe attacks, hyperinflated chest, and reduced breath sounds or a silent chest in life-threatening attacks. Look for allergic signs such as eczema or nasal allergy.",
+   "How do you distinguish asthma from COPD in a 55-year-old smoker? — Asthma usually starts younger, has variable symptoms, night or early-morning worsening, triggers and often atopy, with airflow limitation that improves after bronchodilator. COPD is usually progressive, strongly linked to long-term smoking, with persistent breathlessness and less reversibility.",
+   "A child wheezes only at night with a normal chest X-ray. Which test supports the diagnosis? — Spirometry showing reversible airflow limitation, or serial peak expiratory flow showing diurnal variation. In young children where spirometry is not possible, a documented response to a trial of controller therapy supports the diagnosis.",
+   "Why is a short-acting beta2-agonist not sufficient as sole long-term therapy? — A SABA relieves bronchoconstriction but does not treat underlying airway inflammation. Regular use without an inhaled corticosteroid leaves the patient at risk of exacerbations and does not reduce airway remodelling.",
+   "When is a leukotriene receptor antagonist added in stepwise asthma management? — It is added when asthma remains uncontrolled on low-dose inhaled corticosteroid therapy, particularly if there is allergic rhinitis or exercise-triggered symptoms, or as an alternative controller in selected patients.",
+   "A patient uses three SABA inhalations in 15 minutes during an attack with no relief. What do you do next? — Treat as an acute severe attack: give repeated bronchodilator therapy, add early systemic corticosteroids, assess oxygen saturation and PEF if available, and arrange urgent transfer to a facility able to give oxygen and close monitoring.",
+   "How does indoor biomass smoke affect asthma severity in rural East Africa? — Biomass smoke irritates and inflames the airways, increases exacerbation frequency, worsens symptoms and contributes to under-diagnosis because spirometry is rarely available. Reducing exposure improves outcomes.",
+   "A patient with HIV on efavirenz develops worsening asthma. Which interaction should you consider? — Efavirenz is a cytochrome P450 inducer and can reduce levels of some medications, but the key clinical point is to review all medicines for interactions before changing asthma therapy and to check adherence and inhaler technique.",
+   "What red-flag examination sign indicates impending respiratory failure in asthma? — A silent chest with very little air entry, exhaustion, inability to speak, altered consciousness, or cyanosis indicates life-threatening asthma and requires immediate emergency treatment."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-27",
+  "checked": "2026-12-27"
+ }
 }
