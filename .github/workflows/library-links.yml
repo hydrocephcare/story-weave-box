@@ -1,0 +1,27 @@
+name: Library link check
+
+# Asks Google Drive whether every library file and book is still there, and saves the dead ones so the site says
+# "unavailable" instead of opening a blank page. Every Sunday and on demand.
+on:
+  schedule:
+    - cron: "40 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: library-links
+  cancel-in-progress: false
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/library/check-links.mjs
+      - run: node scripts/git/commit-generated.mjs "Library link check" public/data/broken-links.json

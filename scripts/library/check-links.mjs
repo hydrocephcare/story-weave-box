@@ -21,6 +21,11 @@ for (const lib of registry.libraries) {
     }
   })(data.d, []);
 }
+// the book shelves and the notes that were filed straight from Drive
+const books = JSON.parse(fs.readFileSync(path.join(root, "public/data/books.json"), "utf8")).books ?? [];
+for (const [id, title] of books) if (!ids.has(id)) ids.set(id, `Books > ${title}`);
+const driveNotes = JSON.parse(fs.readFileSync(path.join(root, "public/data/drive-notes-index.json"), "utf8")).files ?? {};
+for (const [id, f] of Object.entries(driveNotes)) if (!ids.has(id)) ids.set(id, `Notes > ${f.title}`);
 let list = [...ids.keys()];
 if (SAMPLE) list = list.filter((_, i) => i % Math.max(1, Math.floor(list.length / SAMPLE)) === 0).slice(0, SAMPLE);
 
@@ -54,7 +59,12 @@ await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
 console.log(`checked ${list.length} files in ${Math.round((Date.now() - started) / 1000)}s: ok ${result.ok}, broken ${result.broken.length}, could not tell ${result.unknown}`);
 result.broken.slice(0, 10).forEach((id) => console.log("  broken:", ids.get(id)));
-if (!SAMPLE) {
+// Google turning the checker away looks like hundreds of dead files at once: believe the old list then, not this one
+const refused = result.unknown > list.length * 0.1 || result.broken.length > Math.max(20, list.length * 0.1);
+if (refused) {
+  console.error("Too many files failed at once, so Google is probably refusing the checks. The saved list was left as it was.");
+  process.exitCode = 1;
+} else if (!SAMPLE) {
   fs.writeFileSync(path.join(root, "public/data/broken-links.json"), JSON.stringify({ checked: new Date().toISOString().slice(0, 10), total: list.length, broken: result.broken }));
   console.log("wrote public/data/broken-links.json");
 }

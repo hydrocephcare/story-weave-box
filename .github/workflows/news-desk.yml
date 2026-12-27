@@ -5,6 +5,11 @@ on:
     - cron: "20 */2 * * *"
     # One study or career guide every morning, until the list in guides.json is used up.
     - cron: "50 5 * * *"
+  # GitHub starts timed runs hours late or skips them on busy days, so the desk also runs whenever another regular job ends. The day's limit still holds.
+  workflow_run:
+    workflows: ["SiteFixer", "Polish and verify published articles", "Daily topic pages and AI overviews", "Site health check", "Tell search engines about new pages"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       what:

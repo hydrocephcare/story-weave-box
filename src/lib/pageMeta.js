@@ -102,10 +102,21 @@ const yearUnit = (category) => {
   return m ? { year: `Year ${m[1]}`, unit: m[2].trim() } : { year: "", unit: "" };
 };
 
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+/** "Weekly Year 3: Medical Virology Exam - November 20, 2026 (Sections B & C)": the date is all that tells two weeks apart, so it is never cut off. */
+function weeklyTitle(raw, what) {
+  const m = String(raw ?? "").match(/^Weekly\s+(?:(Year\s*[1-6])\s*:\s*)?(.+?)\s+Exam\s*[-–—]\s*(?:(\d{1,2})\s+([A-Z][a-z]+)|([A-Z][a-z]+)\s+(\d{1,2})),?\s+(20\d\d)\b/);
+  if (!m || !MONTHS.includes(m[4] ?? m[5])) return "";
+  const end = `${what || " Exam"}, ${m[3] ?? m[6]} ${(m[4] ?? m[5]).slice(0, 3)} ${m[7]}`, year = m[1] ? ` | ${m[1]}` : "";
+  return cutAtWord(m[2], MAX_TITLE - end.length - year.length) + end + year;
+}
+
 /** Picks the fullest title that still fits in a search result. kind: "note", "mcqs", "flashcards" or "essays". */
 export function searchTitle(raw, category, kind = "note") {
   let what = { note: "", mcqs: " MCQs with Answers", flashcards: " Flashcards", essays: " Essay Questions" }[kind] ?? "";
   let short = { note: "", mcqs: " MCQs", flashcards: " Flashcards", essays: " Essays" }[kind] ?? "";
+  const weekly = weeklyTitle(raw, short);
+  if (weekly) return weekly;
   let base = plainTitle(raw) || "Medical Revision";
   // "Part 2" and "Set 3" tell two pages apart, so they survive when a long name is shortened
   const part = base.match(/\b(?:part|set|paper|section)\s+(?:\d+|[A-D]|I{1,3})\b(?=\W*$)/i)?.[0] ?? "";
