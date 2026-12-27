@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T13:15:05.886Z",
+  "generatedAt": "2026-12-27T14:35:58.695Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3121,
-    "complete": 234,
-    "incomplete": 2887,
-    "completenessPercent": 7.5,
+    "complete": 284,
+    "incomplete": 2837,
+    "completenessPercent": 9.1,
     "incompleteExamples": [
       {
         "slug": "acidosis",
@@ -32,32 +32,6 @@
           "sections": 12,
           "weakSections": 1,
           "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "corticosteroids",
-        "name": "Corticosteroids",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 811,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 8,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -103,8 +77,8 @@
         }
       },
       {
-        "slug": "obesity",
-        "name": "Obesity",
+        "slug": "corticosteroids",
+        "name": "Corticosteroids",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -118,10 +92,10 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 989,
+          "teachingWords": 811,
           "sections": 14,
           "weakSections": 0,
-          "examPrompts": 12,
+          "examPrompts": 8,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -155,8 +129,8 @@
         }
       },
       {
-        "slug": "nsaids",
-        "name": "NSAIDs",
+        "slug": "obesity",
+        "name": "Obesity",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -170,10 +144,10 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 1002,
+          "teachingWords": 989,
           "sections": 14,
           "weakSections": 0,
-          "examPrompts": 10,
+          "examPrompts": 12,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -211,32 +185,6 @@
         }
       },
       {
-        "slug": "stroke",
-        "name": "Stroke",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 848,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "diabetes-mellitus",
         "name": "Diabetes Mellitus",
         "publishedReady": false,
@@ -263,24 +211,74 @@
         }
       },
       {
-        "slug": "blood-count",
-        "name": "Blood Count",
+        "slug": "nsaids",
+        "name": "NSAIDs",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
-          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
-          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 657,
+          "teachingWords": 1002,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "stroke",
+        "name": "Stroke",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 848,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "asthma",
+        "name": "Asthma",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 811,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -317,22 +315,24 @@
         }
       },
       {
-        "slug": "asthma",
-        "name": "Asthma",
+        "slug": "blood-count",
+        "name": "Blood Count",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 811,
+          "teachingWords": 657,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -386,32 +386,6 @@
         "metrics": {
           "teachingWords": 896,
           "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "bile",
-        "name": "Bile",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 765,
-          "sections": 12,
           "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
@@ -481,6 +455,32 @@
         }
       },
       {
+        "slug": "bile",
+        "name": "Bile",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 765,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "thrombosis",
         "name": "Thrombosis",
         "publishedReady": false,
@@ -530,32 +530,6 @@
           "sections": 14,
           "weakSections": 1,
           "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "depression",
-        "name": "Depression",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 934,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -649,27 +623,25 @@
         }
       },
       {
-        "slug": "epidemiology",
-        "name": "Epidemiology",
+        "slug": "depression",
+        "name": "Depression",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
-          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
-          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 700,
-          "sections": 12,
-          "weakSections": 1,
-          "examPrompts": 10,
+          "teachingWords": 934,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -757,27 +729,27 @@
         }
       },
       {
-        "slug": "sleep",
-        "name": "Sleep",
+        "slug": "epidemiology",
+        "name": "Epidemiology",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
-          "fewer_than_700_teaching_words",
+          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
-          "fewer_than_700_teaching_words",
+          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 694,
+          "teachingWords": 700,
           "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 12,
+          "weakSections": 1,
+          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -858,6 +830,34 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "sleep",
+        "name": "Sleep",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 694,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 12,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1083,6 +1083,34 @@
         }
       },
       {
+        "slug": "arrhythmias",
+        "name": "Arrhythmias",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 626,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "thrombocytopenia",
         "name": "Thrombocytopenia",
         "publishedReady": false,
@@ -1145,62 +1173,6 @@
         }
       },
       {
-        "slug": "arrhythmias",
-        "name": "Arrhythmias",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 626,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "internal-medicine",
-        "name": "Internal Medicine",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 570,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "malabsorption",
         "name": "Malabsorption",
         "publishedReady": false,
@@ -1220,6 +1192,44 @@
           "sections": 15,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "urinalysis",
+        "name": "Urinalysis",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 224,
+          "sections": 4,
+          "weakSections": 3,
+          "examPrompts": 6,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1274,44 +1284,6 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "urinalysis",
-        "name": "Urinalysis",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:3",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:3",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 224,
-          "sections": 4,
-          "weakSections": 3,
-          "examPrompts": 6,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1379,6 +1351,32 @@
         }
       },
       {
+        "slug": "granuloma",
+        "name": "Granuloma",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 802,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "adenocarcinoma",
         "name": "Adenocarcinoma",
         "publishedReady": false,
@@ -1408,9 +1406,9 @@
   },
   "localGeneratedSources": {
     "total": 3121,
-    "complete": 200,
-    "incomplete": 2921,
-    "completenessPercent": 6.4,
+    "complete": 250,
+    "incomplete": 2871,
+    "completenessPercent": 8,
     "incompleteExamples": [
       {
         "slug": "acidosis",
@@ -1436,32 +1434,6 @@
           "sections": 12,
           "weakSections": 1,
           "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "corticosteroids",
-        "name": "Corticosteroids",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 811,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 8,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1507,8 +1479,8 @@
         }
       },
       {
-        "slug": "obesity",
-        "name": "Obesity",
+        "slug": "corticosteroids",
+        "name": "Corticosteroids",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -1522,10 +1494,10 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 989,
+          "teachingWords": 811,
           "sections": 14,
           "weakSections": 0,
-          "examPrompts": 12,
+          "examPrompts": 8,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1559,8 +1531,8 @@
         }
       },
       {
-        "slug": "nsaids",
-        "name": "NSAIDs",
+        "slug": "obesity",
+        "name": "Obesity",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
@@ -1574,10 +1546,10 @@
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 1002,
+          "teachingWords": 989,
           "sections": 14,
           "weakSections": 0,
-          "examPrompts": 10,
+          "examPrompts": 12,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -1615,32 +1587,6 @@
         }
       },
       {
-        "slug": "stroke",
-        "name": "Stroke",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 848,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "diabetes-mellitus",
         "name": "Diabetes Mellitus",
         "publishedReady": false,
@@ -1667,24 +1613,74 @@
         }
       },
       {
-        "slug": "blood-count",
-        "name": "Blood Count",
+        "slug": "nsaids",
+        "name": "NSAIDs",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
-          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
-          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 657,
+          "teachingWords": 1002,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "stroke",
+        "name": "Stroke",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 848,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "asthma",
+        "name": "Asthma",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 811,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1721,22 +1717,24 @@
         }
       },
       {
-        "slug": "asthma",
-        "name": "Asthma",
+        "slug": "blood-count",
+        "name": "Blood Count",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
+          "fewer_than_700_teaching_words",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 811,
+          "teachingWords": 657,
           "sections": 14,
           "weakSections": 0,
           "examPrompts": 10,
@@ -1790,32 +1788,6 @@
         "metrics": {
           "teachingWords": 896,
           "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "bile",
-        "name": "Bile",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 765,
-          "sections": 12,
           "weakSections": 0,
           "examPrompts": 10,
           "faqs": 3,
@@ -1885,6 +1857,32 @@
         }
       },
       {
+        "slug": "bile",
+        "name": "Bile",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 765,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "thrombosis",
         "name": "Thrombosis",
         "publishedReady": false,
@@ -1934,32 +1932,6 @@
           "sections": 14,
           "weakSections": 1,
           "examPrompts": 12,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "depression",
-        "name": "Depression",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 934,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2053,27 +2025,25 @@
         }
       },
       {
-        "slug": "epidemiology",
-        "name": "Epidemiology",
+        "slug": "depression",
+        "name": "Depression",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
-          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
-          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 700,
-          "sections": 12,
-          "weakSections": 1,
-          "examPrompts": 10,
+          "teachingWords": 934,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2161,27 +2131,27 @@
         }
       },
       {
-        "slug": "sleep",
-        "name": "Sleep",
+        "slug": "epidemiology",
+        "name": "Epidemiology",
         "publishedReady": false,
         "sourceReady": false,
         "issues": [
-          "fewer_than_700_teaching_words",
+          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "sourceIssues": [
-          "fewer_than_700_teaching_words",
+          "thin_or_unstructured_sections:1",
           "fewer_than_8_valid_mcqs",
           "fewer_than_3_model_answer_saqs",
           "missing_model_answer_essay"
         ],
         "metrics": {
-          "teachingWords": 694,
+          "teachingWords": 700,
           "sections": 12,
-          "weakSections": 0,
-          "examPrompts": 12,
+          "weakSections": 1,
+          "examPrompts": 10,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2262,6 +2232,34 @@
           "sections": 12,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "sleep",
+        "name": "Sleep",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 694,
+          "sections": 12,
+          "weakSections": 0,
+          "examPrompts": 12,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2509,6 +2507,34 @@
         }
       },
       {
+        "slug": "arrhythmias",
+        "name": "Arrhythmias",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 626,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 9,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
         "slug": "thrombocytopenia",
         "name": "Thrombocytopenia",
         "publishedReady": false,
@@ -2571,62 +2597,6 @@
         }
       },
       {
-        "slug": "arrhythmias",
-        "name": "Arrhythmias",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 626,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 9,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "internal-medicine",
-        "name": "Internal Medicine",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 570,
-          "sections": 14,
-          "weakSections": 0,
-          "examPrompts": 10,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "transcription",
         "name": "Transcription",
         "publishedReady": true,
@@ -2670,6 +2640,44 @@
           "sections": 15,
           "weakSections": 0,
           "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "urinalysis",
+        "name": "Urinalysis",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:3",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 224,
+          "sections": 4,
+          "weakSections": 3,
+          "examPrompts": 6,
           "faqs": 3,
           "mcqs": 0,
           "saqs": 0,
@@ -2731,44 +2739,6 @@
         }
       },
       {
-        "slug": "urinalysis",
-        "name": "Urinalysis",
-        "publishedReady": false,
-        "sourceReady": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:3",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "sourceIssues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:3",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_answered_exam_prompts",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 224,
-          "sections": 4,
-          "weakSections": 3,
-          "examPrompts": 6,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
         "slug": "pleural-effusion",
         "name": "Pleural Effusion",
         "publishedReady": false,
@@ -2801,14 +2771,40 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "myocardial-infarction",
+        "name": "Myocardial Infarction",
+        "publishedReady": false,
+        "sourceReady": false,
+        "issues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "sourceIssues": [
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 1014,
+          "sections": 14,
+          "weakSections": 0,
+          "examPrompts": 10,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "neonPublishedTopics": {
-    "total": 990,
-    "complete": 238,
-    "incomplete": 752,
-    "completenessPercent": 24,
+    "total": 1039,
+    "complete": 288,
+    "incomplete": 751,
+    "completenessPercent": 27.7,
     "incompleteExamples": [
       {
         "slug": "initial-management",
@@ -3926,8 +3922,8 @@
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4111,
-    "completeRecords": 472,
-    "incompleteRecords": 3639
+    "publishedTopicRecords": 4160,
+    "completeRecords": 572,
+    "incompleteRecords": 3588
   }
 }
