@@ -1,6 +1,7 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
+import { pageCode } from "./scripts/vite/pageCode.mjs";
 
 export default defineConfig(({ command }) => ({
   // Vercel, the Lovable preview and the local dev server all serve from the root; only the
@@ -13,7 +14,7 @@ export default defineConfig(({ command }) => ({
       overlay: false,
     },
   },
-  plugins: [react()],
+  plugins: [react(), pageCode()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
