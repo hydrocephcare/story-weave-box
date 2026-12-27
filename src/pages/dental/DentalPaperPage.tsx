@@ -196,7 +196,7 @@ export default function DentalPaperPage() {
       </header>
       <main id="paper-body" className="mx-auto max-w-3xl px-5 pb-28 pt-8 sm:px-6 print:hidden" onCopy={(e) => e.preventDefault()} onContextMenu={(e) => e.preventDefault()}>
         <dl className="grid grid-cols-2 gap-x-6 gap-y-3 border-y border-border py-4 text-sm sm:grid-cols-4">
-          {[["Unit code", paper.unitCode], ["Sitting", paper.sitting], ["Time", paper.duration], ["Questions", `${q}${marks ? ` · ${marks} marks` : ""}`]].filter(([, v]) => v).map(([k, v]) => <div key={k}><dt className="text-[11px] font-boldr text-muted-foreground">{k}</dt><dd className="mt-0.5 font-semibold">{v}</dd></div>)}
+          {[["Unit code", paper.unitCode], ["Sitting", paper.sitting], ["Time", paper.duration], ["Questions", `${q}${marks ? ` · ${marks} marks` : ""}`]].filter(([, v]) => v).map(([k, v]) => <div key={k}><dt className="text-[11px] font-bold text-muted-foreground">{k}</dt><dd className="mt-0.5 font-semibold">{v}</dd></div>)}
         </dl>
         {paper.instructions && <p className="mt-5 text-[14px] font-semibold uppercase leading-snug text-muted-foreground">Instructions: {paper.instructions}</p>}
         {!paper.complete && <p className="mt-4 text-sm text-amber-600 dark:text-amber-400">{paper.note || "Part of this paper was not readable in the scan, so some questions may be missing."}</p>}
@@ -222,14 +222,14 @@ export default function DentalPaperPage() {
             : <span className={`inline-flex items-center gap-1.5 font-bold ${left === 0 ? "text-rose-600" : "text-foreground"}`}><Timer className="h-4 w-4" aria-hidden />{left === 0 ? "Time is up" : clock(left)}<button type="button" onClick={() => setLeft(null)} className="ml-1 text-xs font-bold text-muted-foreground hover:text-foreground">stop</button></span>)}
           {test && rated.length > 0 && <span className="text-muted-foreground">Self-check: {rated.filter((r) => r === "got").length} got it · {rated.filter((r) => r === "missed").length} missed</span>}
         </div>
-        {nav.length > 3 && <nav aria-label="In this paper" className="mt-6"><p className="text-[11px] font-boldr text-muted-foreground">In this paper</p><ol className="mt-2 space-y-1 text-[15px]">{nav.map((it, k) => <li key={k}><a href={`#${it.id ?? `q${it.n}`}`} className="text-muted-foreground hover:text-primary"><span className="mr-2 font-bold text-primary">{it.n}.</span>{clip((it.text || it.parts?.[0]?.text || "").split("\n")[0])}</a></li>)}</ol></nav>}
+        {nav.length > 3 && <nav aria-label="In this paper" className="mt-6"><p className="text-[11px] font-bold text-muted-foreground">In this paper</p><ol className="mt-2 space-y-1 text-[15px]">{nav.map((it, k) => <li key={k}><a href={`#${it.id ?? `q${it.n}`}`} className="text-muted-foreground hover:text-primary"><span className="mr-2 font-bold text-primary">{it.n}.</span>{clip((it.text || it.parts?.[0]?.text || "").split("\n")[0])}</a></li>)}</ol></nav>}
 
         <div style={{ zoom }}>
           <ul className="mt-2">{items.map((it, i) => it.t === "h" ? <h2 key={i} className="mt-10 border-b border-border pb-1 text-[13px] font-bold text-primary">{it.text}{it.marks ? ` · ${it.marks} marks` : ""}</h2> : it.t === "p" ? <p key={i} className="mt-3 text-[15px] italic text-muted-foreground">{it.text}</p> : QuestionRow(it, i))}</ul>
         </div>
         {ready < units.length && <p className="mt-10 text-sm text-muted-foreground">The remaining answers are being written and will appear here as they are ready.</p>}
 
-        {seo?.keywords?.length ? <section className="mt-10 print:hidden"><h2 className="text-[11px] font-boldr text-muted-foreground">Related searches</h2><p className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-sm">{seo.keywords.slice(0, 8).map((k) => <Link key={k} to={`/${S}/papers?q=${encodeURIComponent(k)}`} className="font-semibold text-primary hover:underline">{k}</Link>)}</p></section> : null}
+        {seo?.keywords?.length ? <section className="mt-10 print:hidden"><h2 className="text-[11px] font-bold text-muted-foreground">Related searches</h2><p className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-sm">{seo.keywords.slice(0, 8).map((k) => <Link key={k} to={`/${S}/papers?q=${encodeURIComponent(k)}`} className="font-semibold text-primary hover:underline">{k}</Link>)}</p></section> : null}
 
         <section className="mt-12 border-t border-border pt-6">
           <h2 className="font-serif text-xl font-bold">More {paper.unitTitle}</h2>
@@ -241,7 +241,7 @@ export default function DentalPaperPage() {
       </main>
 
       <button type="button" onClick={() => setView(true)} aria-label="See this paper as it was printed" className="fixed right-0 top-1/2 z-40 flex -translate-y-1/2 flex-col items-center gap-1 rounded-l-2xl bg-primary px-2.5 py-3 text-primary-foreground shadow-lg print:hidden">
-        <Menu className="h-5 w-5" /><span className="text-[10px] font-boldr [writing-mode:vertical-rl]">Paper view</span>
+        <Menu className="h-5 w-5" /><span className="text-[10px] font-bold [writing-mode:vertical-rl]">Paper view</span>
       </button>
       <DentalCards open={cardsOpen} onOpenChange={setCardsOpen} cards={units.filter((u) => answers[u.key]).map((u) => ({ key: u.key, front: u.text, back: answers[u.key] }))} ratings={ratings as Record<string, Rating>} rate={rate} />
       <DentalSimilar open={simOpen} onOpenChange={setSimOpen} slug={paper.slug} unit={paper.unitTitle} />
@@ -250,13 +250,13 @@ export default function DentalPaperPage() {
           <SheetTitle className="sr-only">{paper.title} as printed</SheetTitle>
           <SheetDescription className="sr-only">The paper laid out the way it was printed: letterhead, details, instructions and questions, page by page.</SheetDescription>
           <div className="flex shrink-0 items-center gap-2 px-5 pb-2 pt-5 pr-14"><FileText className="h-4 w-4 text-primary" /><p className="truncate text-sm font-bold">{paper.unitTitle} · as printed</p></div>
-          <div className="relative min-h-0 flex-1 select-none overflow-y-auto px-2 pb-10 sm:px-6" onCopy={(e) => e.preventDefault()} onContextMenu={(e) => e.preventDefault()} onDragStart={(e) => e.preventDefault()}><div aria-hidden className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center overflow-hidden"><span className="-rotate-[30deg] select-none whitespace-nowrap text-[64px] font-blackst text-black/[0.06] dark:text-white/[0.07]">Ompath Study</span></div><PaperSheet paper={paper} /></div>
+          <div className="relative min-h-0 flex-1 select-none overflow-y-auto px-2 pb-10 sm:px-6" onCopy={(e) => e.preventDefault()} onContextMenu={(e) => e.preventDefault()} onDragStart={(e) => e.preventDefault()}><div aria-hidden className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center overflow-hidden"><span className="-rotate-[30deg] select-none whitespace-nowrap text-[64px] font-black text-black/[0.06] dark:text-white/[0.07]">Ompath Study</span></div><PaperSheet paper={paper} /></div>
         </SheetContent>
       </Sheet>
 
       {/* what Print gives: the paper as it was printed, with the Ompath Study watermark on every page */}
       <div className="hidden print:block [-webkit-print-color-adjust:exact] [print-color-adjust:exact]">
-        <div aria-hidden className="pointer-events-none fixed inset-0 z-0 flex items-center justify-center"><span className="-rotate-[30deg] select-none whitespace-nowrap text-[88px] font-blackst text-black/[0.07]">Ompath Study</span></div>
+        <div aria-hidden className="pointer-events-none fixed inset-0 z-0 flex items-center justify-center"><span className="-rotate-[30deg] select-none whitespace-nowrap text-[88px] font-black text-black/[0.07]">Ompath Study</span></div>
         <div className="relative z-10"><PaperSheet paper={paper} /><p className="mt-6 text-center text-[11px] text-neutral-500">ompathstudy.com · past papers with model answers</p></div>
       </div>
       <SearchHighlightBar term={find.trim().length > 1 ? find.trim() : null} ready={Boolean(paper)} selector="#paper-body" />

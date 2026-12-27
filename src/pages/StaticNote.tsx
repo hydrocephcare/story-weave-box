@@ -276,7 +276,7 @@ function StaticNoteView() {
 
       {note.paper && (
         <aside aria-label="Past paper" className="mt-4 rounded-xl border border-primary/30 bg-primary/5 p-4 text-sm print:hidden">
-          <p className="text-[11px] font-boldr text-primary">Past paper · {note.paper.satLabel} · {note.paper.trimester ? TRIMESTER_LABEL[note.paper.trimester] : "Undated"}</p>
+          <p className="text-[11px] font-bold text-primary">Past paper · {note.paper.satLabel} · {note.paper.trimester ? TRIMESTER_LABEL[note.paper.trimester] : "Undated"}</p>
           {!note.paper.complete && note.paper.missing && <p className="mt-1.5 text-xs font-semibold text-amber-700 dark:text-amber-300">Not the whole paper: {note.paper.missing}</p>}
           <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-bold">
             <Link to={`/papers${note.paper.trimester ? `?trim=${note.paper.trimester}` : ""}`} className="text-primary hover:underline">All past papers{note.paper.trimester ? ` for trimester ${note.paper.trimester}` : ""}</Link>
@@ -302,7 +302,7 @@ function StaticNoteView() {
         <>
           {parsed.headings.length > 2 && (
             <nav aria-label="In this note" className="mt-6 py-2 print:hidden lg:hidden">
-              <p className="text-[11px] font-boldr text-muted-foreground">In this note</p>
+              <p className="text-[11px] font-bold text-muted-foreground">In this note</p>
               <ol className="no-scrollbar mt-2 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2">
                 {parsed.headings.map((h) => <li key={h.id}><a href={`#${h.id}`} className="text-foreground hover:text-primary">{h.text}</a></li>)}
               </ol>
@@ -330,7 +330,7 @@ function StaticNoteView() {
 
           {isStrokeSeizureSeries && (
             <nav aria-label="Continue the stroke and seizures series" className="mt-10 rounded-2xl border border-primary/25 bg-primary/5 p-5 print:hidden">
-              <p className="text-[11px] font-boldr text-primary">Continue this neurology series</p>
+              <p className="text-[11px] font-bold text-primary">Continue this neurology series</p>
               <p className="mt-1 font-serif text-lg font-bold text-foreground">{seriesNext ? "Part 1 complete? Continue to Part 2" : "You are reading Part 2 of 2"}</p>
               <p className="mt-1 text-sm text-muted-foreground">{seriesNext ? "Next: Seizures, Epilepsy and Status Epilepticus — classification, assessment and emergency management." : "This is the final part. You can return to the stroke notes at any time."}</p>
               <div className="mt-4 flex flex-wrap gap-2">
@@ -342,7 +342,7 @@ function StaticNoteView() {
 
           {siblings.length > 0 && (
             <nav aria-label="More notes" className="mt-10 rounded-xl border border-border bg-card p-4 print:hidden">
-              <p className="text-[11px] font-boldr text-muted-foreground">More in {note.group ?? note.unit}</p>
+              <p className="text-[11px] font-bold text-muted-foreground">More in {note.group ?? note.unit}</p>
               <ul className="mt-2 grid gap-1.5 sm:grid-cols-2">{siblings.map((n) => <li key={n.slug}><Link to={`/notes/${n.slug}`} className="block rounded-lg px-2 py-1.5 text-sm font-semibold text-foreground hover:bg-muted hover:text-primary">{n.title}</Link></li>)}</ul>
               <Link to="/notes" className="mt-2 inline-block text-xs font-bold text-primary hover:underline">All study notes →</Link>
             </nav>

@@ -157,10 +157,22 @@ export function relatedTo(g: Graph, draft: Draft): Related {
   return { discipline, systems, topic, lenses, companions };
 }
 
+/** A readable title for a list: no lecture number in front, a space after each comma, no "Study Notes" at the end. */
+export function nodeTitle(raw: string) {
+  const t = raw.replace(/^\d{1,3}\s*[.)_-]?\s*(?=[A-Za-z]{3})/, "").replace(/([A-Za-z]),(?=[A-Za-z])/g, "$1, ").replace(/\s*[|–—:-]\s*(?:study\s+)?notes?\s*$/i, "").replace(/([A-Za-z])- (?=[A-Z])/g, "$1: ").trim();
+  return t || raw;
+}
+
+/** The same lecture is often filed twice; it is listed once. */
+function once(items: GNode[]) {
+  const seen = new Set<string>();
+  return items.filter((n) => { const k = `${n.type}|${n.label}|${n.year}|${n.discipline}|${nodeTitle(n.title).toLowerCase()}`; return !seen.has(k) && !!seen.add(k); });
+}
+
 /** Everything about one body system, grouped by discipline, for the Study map hub pages. */
 export function bySystem(g: Graph, system: SystemId, year: number | null) {
   return DISCIPLINES.map((d) => {
-    const all = g.nodes.filter((n) => n.systems.includes(system) && n.discipline === d.id && (!year || n.year === year));
+    const all = once(g.nodes.filter((n) => n.systems.includes(system) && n.discipline === d.id && (!year || n.year === year)));
     all.sort((a, b) => TYPE_RANK[a.type] - TYPE_RANK[b.type] || a.title.localeCompare(b.title));
     return { discipline: d, items: all };
   }).filter((x) => x.items.length);
@@ -168,7 +180,7 @@ export function bySystem(g: Graph, system: SystemId, year: number | null) {
 
 export function systemCounts(g: Graph, year: number | null) {
   return SYSTEMS.map((s) => {
-    const items = g.nodes.filter((n) => n.systems.includes(s.id) && (!year || n.year === year));
+    const items = once(g.nodes.filter((n) => n.systems.includes(s.id) && (!year || n.year === year)));
     return { system: s, total: items.length, disciplines: new Set(items.map((n) => n.discipline)).size };
   });
 }

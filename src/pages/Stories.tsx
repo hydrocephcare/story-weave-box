@@ -82,7 +82,7 @@ function FeaturedCard({ story }: { story: Story }) {
       <Link to={buildStoryPath(story)} className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card transition-all hover:border-primary/40 hover:shadow-lg sm:flex-row">
         <div className="relative shrink-0 overflow-hidden sm:w-80">
           <Cover story={story} className="aspect-[16/9] w-full transition-transform duration-700 group-hover:scale-105 sm:aspect-auto sm:h-full" />
-          <span className="absolute left-3 top-3 rounded-full bg-primary px-2.5 py-0.5 text-[10px] font-boldr text-primary-foreground shadow">Latest</span>
+          <span className="absolute left-3 top-3 rounded-full bg-primary px-2.5 py-0.5 text-[10px] font-bold text-primary-foreground shadow">Latest</span>
         </div>
         <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
           <div>
@@ -264,7 +264,7 @@ export default function Stories() {
           </div>
         ) : (
           <div className="space-y-6">
-            {browsing && <p className="text-xs font-semiboldr text-muted-foreground">{filtered.length} stor{filtered.length === 1 ? "y" : "ies"}</p>}
+            {browsing && <p className="text-xs font-semibold text-muted-foreground">{filtered.length} stor{filtered.length === 1 ? "y" : "ies"}</p>}
             {!browsing && first && <FeaturedCard story={first} />}
             {!browsing && rest.length > 0 && <div className="flex items-center gap-3"><h2 className="font-serif text-2xl font-bold">More stories</h2></div>}
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

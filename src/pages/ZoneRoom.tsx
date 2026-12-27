@@ -183,7 +183,7 @@ function QuestionCard({ q, picked, correct, locked, onPick, wasAi }: { q: PlayQu
           {rest && <p className="mt-3 rounded-xl border-l-4 border-primary bg-primary/5 px-4 py-3 text-[15px] font-medium leading-snug">{rest}</p>}
         </div>
       ) : kind === "nameit" || kind === "catch" ? (
-        <div><p className="text-xs font-boldr text-muted-foreground">{head}</p><p className="mt-2 rounded-xl bg-muted/50 px-4 py-3 text-[16px] leading-snug">{rest}</p></div>
+        <div><p className="text-xs font-bold text-muted-foreground">{head}</p><p className="mt-2 rounded-xl bg-muted/50 px-4 py-3 text-[16px] leading-snug">{rest}</p></div>
       ) : (
         <p className="whitespace-pre-line text-[17px] font-semibold leading-snug sm:text-lg">{q.q}</p>
       )}
@@ -220,7 +220,7 @@ function LivePanels({ s }: { s: ZoneState }) {
   return (
     <>
       <details className="mt-4 rounded-2xl border border-border bg-card p-3 sm:hidden"><summary className="cursor-pointer text-sm font-bold">Live scoreboard</summary><div className="mt-2"><Scoreboard players={s.players} /></div></details>
-      <section className="mt-4 hidden rounded-2xl border border-border bg-card p-3 sm:block" aria-label="Live scoreboard"><h2 className="mb-1 px-2 text-xs font-boldr text-muted-foreground">Live scoreboard</h2><Scoreboard players={s.players} /></section>
+      <section className="mt-4 hidden rounded-2xl border border-border bg-card p-3 sm:block" aria-label="Live scoreboard"><h2 className="mb-1 px-2 text-xs font-bold text-muted-foreground">Live scoreboard</h2><Scoreboard players={s.players} /></section>
     </>
   );
 }

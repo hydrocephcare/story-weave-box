@@ -77,8 +77,8 @@ function Picker() {
       <p className="mt-2 text-sm text-muted-foreground">Pick a unit and a topic. You both answer the same questions, full screen and against the clock, then compare scores. {year ? `Year ${year} and the years below.` : ""}</p>
 
       <div className="mt-4 grid gap-3 rounded-2xl border border-border bg-card p-3 sm:grid-cols-2">
-        <div><p className="mb-1.5 text-[11px] font-boldr text-muted-foreground">Questions</p><div className="flex flex-wrap gap-1.5">{QUESTION_CHOICES.map((c) => <button key={c} type="button" aria-pressed={n === c} onClick={() => setN(c)} className={chip(n === c)}>{c}</button>)}</div></div>
-        <div><p className="mb-1.5 text-[11px] font-boldr text-muted-foreground">Timer</p><div className="flex flex-wrap gap-1.5">{TIME_CHOICES.map((c) => <button key={c} type="button" aria-pressed={mins === c} onClick={() => setMins(c)} className={chip(mins === c)}>{c ? `${c} min` : "None"}</button>)}</div></div>
+        <div><p className="mb-1.5 text-[11px] font-bold text-muted-foreground">Questions</p><div className="flex flex-wrap gap-1.5">{QUESTION_CHOICES.map((c) => <button key={c} type="button" aria-pressed={n === c} onClick={() => setN(c)} className={chip(n === c)}>{c}</button>)}</div></div>
+        <div><p className="mb-1.5 text-[11px] font-bold text-muted-foreground">Timer</p><div className="flex flex-wrap gap-1.5">{TIME_CHOICES.map((c) => <button key={c} type="button" aria-pressed={mins === c} onClick={() => setMins(c)} className={chip(mins === c)}>{c ? `${c} min` : "None"}</button>)}</div></div>
       </div>
 
       <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search a topic, e.g. thyroid, malaria, ECG" aria-label="Search question sets" className="mt-4 w-full rounded-xl border border-border bg-background px-4 py-3 text-sm outline-none focus:border-primary" />
@@ -92,7 +92,7 @@ function Picker() {
         </ul>
       ) : rows && (
         <>
-          <p className="mt-5 text-[11px] font-boldr text-muted-foreground">1. Choose a unit</p>
+          <p className="mt-5 text-[11px] font-bold text-muted-foreground">1. Choose a unit</p>
           <div className="mt-2 flex flex-wrap gap-1.5">
             {[...new Set(units.map(([c]) => yearOf(c)))].map((y) => (
               <div key={y} className="w-full"><p className="mb-1 mt-2 text-[11px] font-semibold text-muted-foreground">{y ? `Year ${y}${y === year ? " (yours)" : ""}` : "Other"}</p><div className="flex flex-wrap gap-1.5">{units.filter(([c]) => yearOf(c) === y).map(([c, k]) => <button key={c} type="button" aria-pressed={unit === c} onClick={() => setUnit(unit === c ? null : c)} className={chip(unit === c)}>{getCategoryDisplayName(c)} <span className="opacity-70">{k}</span></button>)}</div></div>
@@ -103,7 +103,7 @@ function Picker() {
           {unit && (
             <div className="mt-5">
               <button type="button" onClick={() => start(inUnit.map((r) => r.id))} className="flex w-full items-center gap-3 rounded-xl border border-primary/40 bg-primary/5 p-3 text-left hover:border-primary"><span className="min-w-0 flex-1"><span className="block text-sm font-bold">Mixed challenge: all of {getCategoryDisplayName(unit)}</span><span className="block text-xs text-muted-foreground">{n} questions drawn from every set in the unit</span></span><span className="shrink-0 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">Start</span></button>
-              <p className="mt-5 text-[11px] font-boldr text-muted-foreground">2. Or one topic</p>
+              <p className="mt-5 text-[11px] font-bold text-muted-foreground">2. Or one topic</p>
               <div className="mt-2 space-y-5">
                 {groups.map((g) => (
                   <section key={g.id} aria-label={g.title}>

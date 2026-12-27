@@ -162,12 +162,12 @@ export default function SearchPalette() {
             <div className="space-y-4 px-4 py-3">
               {recent.length > 0 && (
                 <div>
-                  <p className="mb-1.5 text-[10px] font-boldr text-muted-foreground">Recent searches</p>
+                  <p className="mb-1.5 text-[10px] font-bold text-muted-foreground">Recent searches</p>
                   <div className="flex flex-wrap gap-1.5">{recent.map((r) => <button key={r} type="button" onClick={() => setQ(r)} className="rounded-full border border-border px-3 py-1 text-xs font-semibold hover:border-primary/50 hover:text-primary">{r}</button>)}</div>
                 </div>
               )}
               <div>
-                <p className="mb-1.5 text-[10px] font-boldr text-muted-foreground">Jump to</p>
+                <p className="mb-1.5 text-[10px] font-bold text-muted-foreground">Jump to</p>
                 <div className="grid gap-1.5 sm:grid-cols-2">
                   {SUGGESTED.map((s) => <button key={s.href} type="button" onClick={() => { setOpen(false); navigate(s.href); }} className="flex items-center gap-2 rounded-lg border border-border px-3 py-2 text-left text-sm font-semibold hover:border-primary/50 hover:bg-primary/5"><s.icon className="h-4 w-4 text-primary" /> {s.label}</button>)}
                 </div>
@@ -198,7 +198,7 @@ export default function SearchPalette() {
           )}
           {topicHits.length > 0 && (
             <div className="mx-3 mb-2">
-              <p className="px-1 pb-1 text-[10px] font-boldr text-muted-foreground">Topic page</p>
+              <p className="px-1 pb-1 text-[10px] font-bold text-muted-foreground">Topic page</p>
               {topicHits.map((t) => (
                 <VisualTopicResult
                   key={t.s}
@@ -219,7 +219,7 @@ export default function SearchPalette() {
           ) : (
             groups.map((g) => (
               <div key={g.group} className="mb-1">
-                <p className="px-4 pb-1 pt-2 text-[10px] font-boldr text-muted-foreground">{g.group}</p>
+                <p className="px-4 pb-1 pt-2 text-[10px] font-bold text-muted-foreground">{g.group}</p>
                 {g.rows.map((h) => {
                   idx += 1;
                   const i = idx;

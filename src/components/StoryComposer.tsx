@@ -264,7 +264,7 @@ export default function StoryComposer({ open, onClose, onPublished, editing, sta
             <div className="flex min-h-0 flex-1 lg:divide-x lg:divide-border">
             <div className={tab === "preview" ? "min-h-0 min-w-0 flex-1 overflow-y-auto bg-muted/30 px-4 py-5 lg:order-2 lg:basis-1/2" : "hidden min-h-0 min-w-0 overflow-y-auto bg-muted/30 px-4 py-5 lg:order-2 lg:block lg:flex-1 lg:basis-1/2"}>
               <article className="mx-auto max-w-2xl rounded-2xl border border-border bg-background p-5 shadow-sm sm:p-8">
-                <p className="mb-3 text-[11px] font-boldst text-primary">Preview: this is how it will look</p>
+                <p className="mb-3 text-[11px] font-bold text-primary">Preview: this is how it will look</p>
                 <img src={cover || storyThumb(category)} alt="" className="mb-5 w-full rounded-xl border border-border" />
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-[11px] font-semibold text-primary">{category}</span>

@@ -40,7 +40,7 @@ export default function NoteCard({ article }: { article: Article }) {
       state={{ from: `${location.pathname}${location.search}` }}
       className="group flex h-full flex-col rounded-lg border border-border bg-card p-4 transition-colors hover:border-primary/50 hover:bg-muted/30"
     >
-      <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[10.5px] font-semiboldr text-muted-foreground">
+      <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[10.5px] font-semibold text-muted-foreground">
         {trail.slice(0, -1).map((part, i) => (
           <span key={`${part}-${i}`} className="flex items-center gap-1.5">
             {i > 0 && <span className="text-muted-foreground/40">·</span>}

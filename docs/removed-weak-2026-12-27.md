@@ -15,3 +15,7 @@ Question set titles only; the questions and web addresses did not change. Old ti
 - `d9bfe307-d785-4260-94dc-562f5e4b8c21` Head-to-Toe Clinical Assessment Guide: an unreadable copy of someone else's copyrighted form.
 - `6a67ce32-ae83-4a51-be27-3ff09406784d` 17-Infective Endocarditis: garbled; forwards to "Infective Endocarditis".
 - `c8ff9556-c6ef-4126-a1cb-aaf7d93fed98` L23-Chronic Diarrhea: garbled; forwards to "Chronic Diarrhea and Malabsorption".
+
+## Stories hidden the same day (set `published = true` to bring one back)
+
+Three copies of a software write-up called "Victory School Club Membership System", which is not a story: ids starting `afe8356c`, `ebc30d0d` and `da7ef52a`.

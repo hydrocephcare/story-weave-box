@@ -99,7 +99,7 @@ export default function YearUnitNotes({ year, articles }: { year: 2 | 3; article
       <h2 className="mb-3 flex items-center gap-2 font-serif text-lg font-bold text-foreground"><BookOpen className="h-4 w-4 text-primary" /> Study notes for Year {year}</h2>
       {sections.filter((s) => s.units.length).map((s) => (
         <div key={s.heading || "all"} className="mt-4 first:mt-0">
-          {s.heading && <p className="mb-2 text-xs font-boldst text-muted-foreground">{s.heading}</p>}
+          {s.heading && <p className="mb-2 text-xs font-bold text-muted-foreground">{s.heading}</p>}
           {s.units.map((u) => <UnitCard key={u.unit} block={u} from={from} />)}
         </div>
       ))}

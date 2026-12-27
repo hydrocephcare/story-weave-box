@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, BookOpen, ClipboardList, FileText, GraduationCap, Link2, Network, Presentation, Film } from "lucide-react";
-import { loadGraph, relatedTo, type Draft, type GNode, type Related } from "@/lib/connections";
+import { nodeTitle, loadGraph, relatedTo, type Draft, type GNode, type Related } from "@/lib/connections";
 import { disciplineById, systemById } from "@/lib/concepts";
 
 export function NodeIcon({ n, className = "h-4 w-4" }: { n: GNode; className?: string }) {
@@ -13,14 +13,14 @@ export function NodeRow({ n, onNavigate, big }: { n: GNode; onNavigate?: () => v
   if (big) return (
     <Link to={n.href} onClick={onNavigate} className="group flex items-start gap-3 border-b border-border py-3">
       <NodeIcon n={n} className="mt-0.5 h-4 w-4" />
-      <span className="min-w-0"><span className="block break-words text-[15px] font-semibold leading-snug group-hover:text-primary">{n.title}</span><span className="mt-0.5 block text-[13px] text-muted-foreground">{[n.label, n.year && `Year ${n.year}`, n.where.replace(/^Year \d\s*[:›]\s*/, "")].filter(Boolean).join(" · ")}</span></span>
+      <span className="min-w-0"><span className="block break-words text-[15px] font-semibold leading-snug group-hover:text-primary">{nodeTitle(n.title)}</span><span className="mt-0.5 block text-[13px] text-muted-foreground">{[n.label, n.year && `Year ${n.year}`, n.where.replace(/^Year \d\s*[:›]\s*/, "")].filter(Boolean).join(" · ")}</span></span>
     </Link>
   );
   return (
     <Link to={n.href} onClick={onNavigate} className="group flex items-center gap-2.5 rounded-lg px-2 py-1.5 transition-colors hover:bg-primary/5">
       <NodeIcon n={n} />
       <span className="min-w-0 flex-1">
-        <span className="block break-words text-[13px] font-semibold leading-snug text-foreground group-hover:text-primary">{n.title}</span>
+        <span className="block break-words text-[13px] font-semibold leading-snug text-foreground group-hover:text-primary">{nodeTitle(n.title)}</span>
         <span className="block truncate text-[10px] text-muted-foreground">{n.label}{n.year ? ` · Year ${n.year}` : ""} · {n.where.replace(/^Year \d\s*[:›]\s*/, "")}</span>
       </span>
       <ArrowRight className="h-3.5 w-3.5 shrink-0 text-primary opacity-40 transition-all group-hover:translate-x-0.5 group-hover:opacity-100" aria-hidden="true" />
@@ -68,7 +68,7 @@ export default function ConnectedLearning({ target, compact = false, className =
 
       {rel.topic.length > 0 && (
         <div className="mb-2">
-          <p className="px-2 pb-0.5 text-[10px] font-boldr text-muted-foreground">Same topic — notes, files &amp; quizzes</p>
+          <p className="px-2 pb-0.5 text-[10px] font-bold text-muted-foreground">Same topic — notes, files &amp; quizzes</p>
           {rel.topic.slice(0, compact ? 4 : 6).map((n) => <NodeRow key={n.id} n={n} onNavigate={onNavigate} />)}
         </div>
       )}
@@ -77,7 +77,7 @@ export default function ConnectedLearning({ target, compact = false, className =
         const d = disciplineById(l.discipline);
         return (
           <div key={l.discipline} className="mb-2">
-            <p className="px-2 pb-0.5 text-[10px] font-boldr text-muted-foreground">Study with {d.label} <span className="font-semibold normal-case tracking-normal">— {d.question}</span></p>
+            <p className="px-2 pb-0.5 text-[10px] font-bold text-muted-foreground">Study with {d.label} <span className="font-semibold normal-case tracking-normal">— {d.question}</span></p>
             {l.items.map((n) => <NodeRow key={n.id} n={n} onNavigate={onNavigate} />)}
           </div>
         );
@@ -87,7 +87,7 @@ export default function ConnectedLearning({ target, compact = false, className =
         const d = disciplineById(l.discipline);
         return (
           <div key={l.discipline} className="mb-2">
-            <p className="px-2 pb-0.5 text-[10px] font-boldr text-muted-foreground">Goes hand in hand with {d.label}</p>
+            <p className="px-2 pb-0.5 text-[10px] font-bold text-muted-foreground">Goes hand in hand with {d.label}</p>
             {l.items.map((n) => <NodeRow key={n.id} n={n} onNavigate={onNavigate} />)}
           </div>
         );

@@ -218,7 +218,7 @@ export default function ExamStart() {
       if (!rawParam) { navigate("/exams"); return; }
       // Resolve by id first, then by slug
       let resolvedId = directId;
-      let data: Pick<Tables<"mcq_sets">, "id" | "title" | "category" | "questions"> | null = null;
+      let data: Pick<Tables<"mcq_sets">, "id" | "slug" | "title" | "category" | "questions"> | null = null;
       if (isSampleParam) { setExam(sampleExam()); setExamId("sample-exam"); setLoading(false); return; }
       if (resolvedId) {
         const r = await supabase
@@ -265,7 +265,7 @@ export default function ExamStart() {
           if (match) {
             const full = await supabase
               .from("mcq_sets")
-              .select("id, title, category, questions")
+              .select("id, title, category, questions, slug")
               .eq("id", match.id)
               .maybeSingle();
             data = full.data;

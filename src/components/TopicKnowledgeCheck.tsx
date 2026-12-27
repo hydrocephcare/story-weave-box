@@ -46,14 +46,14 @@ export default function TopicKnowledgeCheck({ topic, unit, overview, sourceText 
   if (loading) return <div className="mt-5 flex items-center gap-2 rounded-xl border border-border bg-muted/30 px-3 py-3 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin text-primary" /> Preparing a short understanding check…</div>;
   if (failed || !questions.length) return <p className="mt-4 text-xs text-muted-foreground">The understanding check is temporarily unavailable. You can still revise using the notes and question banks below.</p>;
   if (finished) return <section className="mt-5 rounded-2xl border border-primary/20 bg-primary/5 p-4">
-    <p className="text-xs font-boldr text-primary">Understanding check complete</p>
+    <p className="text-xs font-bold text-primary">Understanding check complete</p>
     <p className="mt-1 font-serif text-xl font-bold">You scored {score} out of {questions.length}</p>
     <button type="button" onClick={() => { setIndex(0); setSelected(null); setScore(0); setFinished(false); }} className="mt-3 inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-semibold hover:bg-muted"><RotateCcw className="h-4 w-4" /> Try again</button>
   </section>;
   const q = questions[index];
   return <section className="mt-5 rounded-2xl border border-primary/20 bg-primary/5 p-4 sm:p-5" aria-label="Check your understanding">
     <div className="flex items-center justify-between gap-3">
-      <p className="text-xs font-boldr text-primary">Check your understanding</p>
+      <p className="text-xs font-bold text-primary">Check your understanding</p>
       <span className="text-xs tabular-nums text-muted-foreground">{index + 1} of {questions.length}</span>
     </div>
     <p className="mt-3 text-sm font-semibold leading-relaxed">{q.question}</p>
