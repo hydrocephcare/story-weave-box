@@ -8,6 +8,7 @@ import path from "node:path";
 import { generateReviewedTopicPage } from "../../supabase/functions/_shared/topicAi.js";
 import { maintenanceRequest } from "./maintenance-client.mjs";
 import { stage } from "../workflows/outcome.mjs";
+import { REPORT_TOPICS } from "../../src/lib/reportTopics.js";
 
 const DIR = "src/data/topicAi";
 const COUNT = Number(process.argv.find((a) => /^\d+$/.test(a)) || 150);
@@ -20,14 +21,18 @@ if (!inGitHubActions && (!env.GEMINI_API_KEYS || !env.GROQ_API_KEYS)) throw new 
 fs.mkdirSync(DIR, { recursive: true });
 
 const index = JSON.parse(fs.readFileSync("public/topics/index.json", "utf8"));
+// Order of work: the subjects most people look for, then short pages readers can already open, then new pages; the most used first in each group.
+const live = new Set();
+const group = (t) => (REPORT_TOPICS.has(t.s) ? 0 : live.has(t.s) ? 1 : 2);
 const todo = index.filter((t) => {
   const file = path.join(DIR, `${t.s}.json`);
   const staticFile = path.join("public/topics", `${t.s}.json`);
   const staticPage = fs.existsSync(staticFile) ? JSON.parse(fs.readFileSync(staticFile, "utf8")) : {};
   const localPage = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
   if (localPage?.medical === false || staticPage?.ai?.medical === false) return false;
+  if ((localPage ?? staticPage?.ai)?.sections?.length) live.add(t.s);
   return !isComprehensiveTopicPage(localPage) && !isComprehensiveTopicPage(staticPage?.ai);
-}).sort((a, b) => (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).filter((t, i) => i < COUNT * 4);
+}).sort((a, b) => group(a) - group(b) || (b.d + b.q * 2 + b.i) - (a.d + a.q * 2 + a.i)).filter((t, i) => i < COUNT * 4);
 // A topic that failed must not block the queue for good: each run starts at another place among the most wanted topics.
 const turn = Number(process.env.GITHUB_RUN_NUMBER || 0) % 4;
 todo.push(...todo.splice(0, turn * COUNT));

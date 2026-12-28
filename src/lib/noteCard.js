@@ -14,13 +14,14 @@ export function noteCardTree(input) {
   if (input.won) return resultCardTree(input);
   if (input.host) return inviteCardTree(input);
   if (input.image) return pictureCardTree(input);
+  const screen = input.screen, laptop = input.frame === "laptop";
   const look = lookFor(input.kind, input.title), anki = look.name === "anki";
   const title = clamp(input.title || "Study notes", 96);
   const longest = Math.max(...title.split(" ").map((w) => w.length));
   const size = Math.min(longest > 16 ? 54 : longest > 13 ? 62 : 90, title.length > 74 ? 44 : title.length > 62 ? 50 : title.length > 52 ? 56 : title.length > 32 ? 66 : title.length > 18 ? 78 : 90);
   const chips = [input.year ? `Year ${String(input.year).replace(/\D/g, "")}` : "", input.unit ? clamp(input.unit, 32) : "", input.week ? clamp(input.week, 20) : ""].filter(Boolean);
   const chip = (t, gold = false) => el("div", { padding: "9px 22px", borderRadius: 999, fontSize: 28, fontWeight: 700, color: gold ? "#0b2545" : "white", background: gold ? "#f2b632" : "rgba(255,255,255,0.18)", marginRight: 12, marginBottom: 10 }, t);
-  const kind = /^ompath study$/i.test(String(input.kind || "")) ? "" : String(input.kind || "");
+  const kind = /^(ompath study|home|system)$/i.test(String(input.kind || "")) ? "" : String(input.kind || "");
   return el("div", { width: 1200, height: 630, flexDirection: "row", color: "white", background: look.bg, fontFamily: "sans-serif" }, [
     el("div", { width: 730, height: 630, boxSizing: "border-box", flexDirection: "column", justifyContent: "space-between", padding: "56px 20px 46px 64px" }, [
       el("div", { alignItems: "center" }, [
@@ -36,11 +37,24 @@ export function noteCardTree(input) {
         el("div", { marginTop: 8, fontSize: 28, fontWeight: 700, color: "rgba(255,255,255,0.85)" }, "ompathstudy.com"),
       ]),
     ]),
-    el("div", { width: 470, height: 630, alignItems: "center", justifyContent: "center" }, [
+    screen ? device(screen, laptop) : el("div", { width: 470, height: 630, alignItems: "center", justifyContent: "center" }, [
       { type: "img", props: { src: look.art, width: 440, height: 500 } },
     ]),
   ]);
 }
+
+/** A real screen of the site inside a phone, or inside a laptop for things done on a computer. Both run off the edge of the card. */
+const device = (src, laptop) => laptop
+  ? el("div", { width: 470, height: 630, alignItems: "center" }, [
+    el("div", { width: 760, height: 470, flexShrink: 0, padding: 14, boxSizing: "border-box", borderRadius: 24, background: "#0b1220", border: "3px solid #475569" }, [
+      { type: "img", props: { src, width: 726, height: 442, style: { borderRadius: 10 } } },
+    ]),
+  ])
+  : el("div", { width: 470, height: 630, justifyContent: "center", paddingTop: 44 }, [
+    el("div", { width: 336, height: 660, flexShrink: 0, padding: 13, boxSizing: "border-box", borderRadius: 48, background: "#0b1220", border: "3px solid #475569" }, [
+      { type: "img", props: { src, width: 304, height: 583, style: { borderRadius: 34 } } },
+    ]),
+  ]);
 
 /** The same card with the subject's own picture on the right and the site's name along the bottom: for topics, where a picture says it faster. */
 function pictureCardTree(input) {
@@ -66,7 +80,7 @@ function pictureCardTree(input) {
     ]),
     el("div", { width: 500, height: 630, padding: 26, boxSizing: "border-box", alignItems: "center", justifyContent: "center" }, [
       el("div", { width: 448, height: 578, borderRadius: 28, background: "white", alignItems: "center", justifyContent: "center", overflow: "hidden" }, [
-        { type: "img", props: { src: input.image, width: 448, height: 578, style: { objectFit: "contain" } } },
+        { type: "img", props: { src: input.image, width: 448, height: 578, style: { objectFit: input.fit === "cover" ? "cover" : "contain" } } },
       ]),
     ]),
   ]);

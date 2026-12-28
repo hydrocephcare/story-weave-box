@@ -10,6 +10,7 @@ import SponsorLine from "@/components/SponsorLine";
 import AdSlot from "@/components/AdSlot";
 import StudyTools from "@/components/StudyTools";
 import OwnFigure from "@/components/OwnFigure";
+import { REPORT_TOPICS, reportHeadline } from "@/lib/reportTopics.js";
 import { useOwnPictures } from "@/lib/pictures";
 import ArticleRail, { railGrid } from "@/components/ArticleRail";
 import Contents from "@/components/Contents";
@@ -524,6 +525,10 @@ export default function TopicPage() {
   const desc = (summary || `Everything on ${name} from Ompath Study: notes, images, practice questions and related topics.`).slice(0, 155);
   const aka = [...new Set([...(topic?.a ?? []), ...(page?.aka ?? [])])].slice(0, 6);
   const firstNote = topic?.src[0];
+  // subjects the public reads about too are laid out like a news report: a full headline, a wide picture, the key points, then a wider column of larger text
+  const report = REPORT_TOPICS.has(slug) && aiSections.length > 4;
+  const minutes = Math.max(2, Math.round([summary, ...aiSections.flatMap((s) => [s.p, ...(s.b ?? []), ...(s.t ?? []).flatMap((r) => Object.values(r))])].join(" ").split(/\s+/).length / 200));
+  const actionButton = report ? "inline-flex items-center gap-2 rounded-lg border border-border bg-background px-4 text-[15px] font-semibold transition-colors hover:border-primary/60 hover:bg-primary/5" : darkButton;
 
   return (
     <main className="pb-24 lg:pb-20">
@@ -538,30 +543,32 @@ export default function TopicPage() {
         {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
       </Helmet>
 
-      <header className="bg-[hsl(var(--ink))] text-white">
-        <div className={cn("mx-auto grid max-w-6xl items-center gap-x-14 gap-y-8 px-5 pb-10 pt-6 sm:pt-8 lg:pb-14", hero && "lg:grid-cols-[minmax(0,1fr)_26rem]")}>
+      <header className={report ? "" : "bg-[hsl(var(--ink))] text-white"}>
+        {/* one set of parts, two arrangements */}
+        <div className={report ? "mx-auto max-w-6xl px-5 pt-7 sm:pt-10" : cn("mx-auto grid max-w-6xl items-center gap-x-14 gap-y-8 px-5 pb-10 pt-6 sm:pt-8 lg:pb-14", hero && "lg:grid-cols-[minmax(0,1fr)_26rem]")}>
           <div className="min-w-0">
-            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-sm text-white/70"><Link to="/topics" className="hover:text-white hover:underline">Topics</Link><ChevronRight className="h-3.5 w-3.5 text-white/40" aria-hidden /><Link to={subject ? `/topics?subject=${encodeURIComponent(subject)}` : "/topics"} className="hover:text-white hover:underline">{style.label}</Link></nav>
-            <h1 className="mt-3 text-balance font-serif text-[2.6rem] font-bold leading-[1.04] tracking-tight [overflow-wrap:anywhere] sm:text-6xl">{name}</h1>
-            {aka.length > 0 && <p className="mt-3 text-base text-white/70">Also called {aka.slice(0, 3).join(", ")}</p>}
-            {summary ? <p className={cn("mt-5 text-[1.15rem] leading-relaxed text-white/90 sm:text-xl sm:leading-relaxed", hero ? "max-w-2xl" : "max-w-3xl")}>{summary}</p> : writing ? <div className="mt-5 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-white/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-white/10" /></div> : null}
-            <div className="mt-6 flex flex-wrap items-center gap-2.5 [&_button]:min-h-11 [&_a]:min-h-11">
+            <nav aria-label="Breadcrumb" className={cn("flex flex-wrap items-center gap-1", report ? "text-base text-muted-foreground" : "text-sm text-white/70")}><Link to="/topics" className={report ? "hover:text-primary" : "hover:text-white hover:underline"}>Topics</Link><ChevronRight className="h-3.5 w-3.5 opacity-60" aria-hidden /><Link to={subject ? `/topics?subject=${encodeURIComponent(subject)}` : "/topics"} className={report ? "font-bold text-primary hover:underline" : "hover:text-white hover:underline"}>{style.label}</Link></nav>
+            <h1 className={cn("mt-3 text-balance font-serif font-bold [overflow-wrap:anywhere]", report ? "max-w-4xl text-[2rem] leading-[1.14] sm:text-[2.9rem]" : "text-[2.6rem] leading-[1.04] tracking-tight sm:text-6xl")}>{report ? reportHeadline(name, aiSections.map((s) => s.h)) : name}</h1>
+            {aka.length > 0 && !report && <p className="mt-3 text-base text-white/70">Also called {aka.slice(0, 3).join(", ")}</p>}
+            {summary ? <p className={report ? "mt-4 max-w-3xl text-[1.15rem] leading-relaxed text-foreground/80 sm:text-[1.3rem]" : cn("mt-5 text-[1.15rem] leading-relaxed text-white/90 sm:text-xl sm:leading-relaxed", hero ? "max-w-2xl" : "max-w-3xl")}>{summary}</p> : writing ? <div className="mt-5 max-w-2xl space-y-3" aria-hidden><div className="h-5 w-full animate-pulse rounded bg-white/10" /><div className="h-5 w-2/3 animate-pulse rounded bg-white/10" /></div> : null}
+            {report && <p className="mt-5 text-base text-muted-foreground"><strong className="text-foreground">OmpathStudy topics</strong><span aria-hidden> · </span>{minutes} min read{aka.length > 0 && <><span aria-hidden> · </span>Also called {aka.slice(0, 2).join(", ")}</>}</p>}
+            <div className={cn("flex flex-wrap items-center gap-2.5 [&_button]:min-h-11 [&_a]:min-h-11", report ? "mt-4 pb-6" : "mt-6")}>
               {practice.length > 0 && <a href="#mcqs" className="inline-flex items-center gap-2 rounded-lg bg-[hsl(var(--highlight))] px-5 text-[15px] font-bold text-slate-950 hover:brightness-105"><ClipboardCheck className="h-4 w-4" aria-hidden /> Test yourself</a>}
-              <button type="button" onClick={() => openAI(`Explain ${name} simply, then give me the five points an examiner expects.`)} className={darkButton}><Sparkles className="h-4 w-4" aria-hidden /> Ask Ompath AI</button>
+              <button type="button" onClick={() => openAI(`Explain ${name} simply, then give me the five points an examiner expects.`)} className={actionButton}><Sparkles className="h-4 w-4" aria-hidden /> Ask Ompath AI</button>
               <button type="button" onClick={async () => {
                 const url = `${SITE}${topicPath(slug)}`;
                 try { if (navigator.share) { await navigator.share({ title: `${name} | Ompath Study`, url }); return; } } catch { return; }
                 try { await navigator.clipboard.writeText(url); setShared("Link copied"); } catch { setShared(url); }
                 setTimeout(() => setShared(""), 2500);
-              }} className={darkButton}>{shared ? <Link2 className="h-4 w-4" aria-hidden /> : <Share2 className="h-4 w-4" aria-hidden />}{shared || "Share"}</button>
-              <span className="[&_button]:border-white/25 [&_button]:bg-transparent [&_button]:text-white [&_button]:rounded-lg"><SaveTopicButton slug={slug} name={name} /></span>
+              }} className={actionButton}>{shared ? <Link2 className="h-4 w-4" aria-hidden /> : <Share2 className="h-4 w-4" aria-hidden />}{shared || "Share"}</button>
+              <span className={report ? "[&_button]:rounded-lg" : "[&_button]:border-white/25 [&_button]:bg-transparent [&_button]:text-white [&_button]:rounded-lg"}><SaveTopicButton slug={slug} name={name} /></span>
             </div>
           </div>
-          {hero && <OwnFigure picture={hero} title={name} hero />}
+          {hero && <OwnFigure picture={hero} title={name} hero={!report} wide={report} />}
         </div>
       </header>
 
-      {(page?.glance?.length ?? 0) > 2 && (
+      {(page?.glance?.length ?? 0) > 2 && !report && (
         <section aria-label="At a glance" className="border-b border-border bg-muted/50">
           <dl className="mx-auto grid max-w-6xl px-5 sm:grid-cols-2 lg:grid-cols-4">
             {page!.glance!.slice(0, 4).map((g) => (
@@ -571,7 +578,7 @@ export default function TopicPage() {
         </section>
       )}
 
-      <div className={cn("topic-layout mx-auto max-w-6xl px-5 pt-6 sm:pt-8", railGrid)}>
+      <div className={cn("topic-layout mx-auto max-w-6xl px-5 pt-6 sm:pt-8", report ? "topic-report lg:grid lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-14 [&>aside]:lg:order-last" : railGrid)}>
         <ArticleRail items={toc} next={reading} here={name} />
         <div className="topic-article min-w-0">
           {isAdmin && page && (
@@ -583,6 +590,12 @@ export default function TopicPage() {
             </div>
           )}
 
+          {report && (page?.glance?.length ?? 0) > 0 && (
+            <section aria-label="Key points" className="mb-8 rounded-xl bg-[hsl(var(--ink))] px-5 py-5 text-white sm:px-7 sm:py-6">
+              <h2 className="font-serif text-xl font-bold">Key points</h2>
+              <ul className="mt-3 space-y-2.5">{page!.glance!.map((g) => <li key={g.a} className="flex gap-3 text-[1.0625rem] leading-relaxed"><span className="mt-[0.7rem] h-2 w-2 shrink-0 rounded-full bg-[hsl(var(--highlight))]" aria-hidden /><span><strong>{g.a}:</strong> {g.b}</span></li>)}</ul>
+            </section>
+          )}
           <OutlineLine title={name} className="mb-5" />
           {(summary || aiSections.length > 0) && <StudyTools className="mb-6" title={name} path={topicPath(slug)} category={subject} pictures={subject === "Anatomy" || /anatom|embryo|histolog/i.test(subject)} text={[name, summary, ...aiSections.map((x) => [x.h, x.p, ...(x.b ?? [])].filter(Boolean).join("\n"))].filter(Boolean).join("\n")} />}
           <Contents items={toc} className="mb-10" />

@@ -100,3 +100,8 @@
 @media (prefers-reduced-motion: reduce) {
   .topic-article *, .topic-hero * { scroll-behavior: auto !important; }
 }
+/* Topics laid out like a news report: larger text and quieter headings, as on the news pages. */
+.topic-report .topic-section-heading { padding-bottom: 0; border-bottom: 0; }
+.topic-report .topic-section-heading h2 { font-size: 1.7rem; letter-spacing: normal; line-height: 1.25; }
+.topic-report .topic-prose { font-size: 1.15rem; line-height: 1.72; color: hsl(var(--foreground) / .92); }
+@media (min-width: 640px) { .topic-report .topic-prose { font-size: 1.22rem; } }
