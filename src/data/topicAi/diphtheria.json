@@ -1,129 +1,472 @@
 {
  "medical": true,
- "title": "Diphtheria (Corynebacterium diphtheriae infection)",
+ "clinicalScope": "Diphtheria, an acute toxin-mediated infection of the respiratory tract and skin, mainly affecting unvaccinated children and adults in East Africa.",
+ "title": "Diphtheria Microbiology and Immunology",
  "subject": "Microbiology & immunology",
- "summary": "A toxin‑producing Gram‑positive bacillus causing pharyngeal disease, cervical lymphadenitis and systemic toxemia. Diagnosis hinges on toxin detection; early antitoxin and antibiotics are lifesaving, especially in low‑resource settings.",
+ "summary": "Diphtheria is a serious throat infection caused by a bacterium that makes a powerful poison. The poison forms a thick grey membrane in the throat and can damage the heart and nerves.",
  "aka": [
-  "Corynebacterium diphtheriae",
-  "Respiratory diphtheria"
+  "Diphtheria"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Corynebacterium diphtheriae, a toxin-producing Gram-positive bacillus."
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets and direct contact with skin lesions or contaminated objects."
+  },
+  {
+   "a": "Key test",
+   "b": "Throat swab culture plus Elek's test to prove toxin production."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Diphtheria antitoxin plus antibiotics such as penicillin or erythromycin."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Diphtheria is an acute bacterial infection of the upper airway and skin caused by toxin‑producing Corynebacterium diphtheriae. The disease is rare where vaccination is routine, but outbreaks still occur in East Africa where immunisation gaps exist.",
+   "h": "Definition and classification",
+   "p": "Diphtheria is an acute infection caused by toxin-producing strains of Corynebacterium diphtheriae. It is classified by site as respiratory, cutaneous, or rare systemic forms.",
    "b": [
-    "Incubation 2–5 days (range 1–10).",
-    "Classic triad: sore throat, grey‑white adherent membrane, cervical lymphadenopathy (“bull neck”).",
-    "Systemic effects stem from circulating diphtheria toxin (inactivates EF‑2)."
+    "Respiratory diphtheria causes a grey adherent membrane over the tonsils, pharynx, or larynx.",
+    "Cutaneous diphtheria presents as non-healing ulcers with grey membranes, common in tropical settings.",
+    "Systemic effects result from toxin spread through blood to the heart, nerves, and kidneys.",
+    "Toxigenic strains carry the tox gene, often carried by a bacteriophage.",
+    "Non-toxigenic strains can cause mild local disease but rarely severe systemic illness.",
+    "Classification depends on clinical site and whether the isolate produces diphtheria toxin."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "A non‑sporing, non‑motile Gram‑positive rod that forms characteristic metachromatic granules (Babes-Ernst). It grows on tellurite agar as black colonies and produces a potent exotoxin encoded by a lysogenic bacteriophage.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Diphtheria spreads from person to person through respiratory droplets and contact with discharges or skin lesions. It occurs worldwide but clusters where immunisation coverage is low.",
    "b": [
-    "Toxin gene (tox) located on β‑phage.",
-    "Elekt test demonstrates toxin production.",
-    "Vaccination induces neutralising antitoxin antibodies."
+    "Unvaccinated or incompletely vaccinated children and adults are at highest risk.",
+    "Transmission occurs through cough droplets, saliva, and direct contact with skin lesions.",
+    "Crowded households and poor access to vaccines increase spread in low-resource hospitals.",
+    "Kenya and East Africa report outbreaks when routine pentavalent vaccine coverage falls.",
+    "Carriers without symptoms can transmit the organism to susceptible contacts.",
+    "Immunity from vaccination wanes, so booster doses maintain protection in adolescents and adults."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Spread occurs via respiratory droplets or direct contact with infected secretions or skin lesions. The organism adheres to mucosal epithelium, proliferates, and releases toxin locally and systemically.",
+   "h": "Cause: the organism and its structure",
+   "p": "The causative agent is Corynebacterium diphtheriae, a Gram-positive, pleomorphic rod-shaped bacterium. It often arranges in V-shaped or palisade patterns resembling Chinese letters.",
    "b": [
-    "Incubation 2–5 days; patients are infectious until 48 h after effective antibiotics.",
-    "Crowded living conditions and poor vaccination increase risk."
+    "It is a non-spore-forming, non-motile, aerobic bacillus with metachromatic granules.",
+    "Toxin production requires lysogenisation by a beta-corynephage carrying the tox gene.",
+    "The diphtheria toxin is an exotoxin that inhibits protein synthesis in human cells.",
+    "Four biotypes exist: gravis, intermedius, mitis, and belfanti, varying in disease severity.",
+    "Culture media such as tellurite agar select for Corynebacterium species.",
+    "Only toxin-producing strains cause the classic membrane and systemic complications."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Respiratory diphtheria presents with pharyngitis, pseudomembrane, and cervical adenitis. Systemic toxin may cause myocarditis, neuropathy, and renal impairment. Cutaneous diphtheria appears as non‑healing ulcers, often in children.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The organism colonises the mucous membrane of the upper respiratory tract and produces toxin locally. Toxin absorption causes local tissue necrosis and distant organ damage.",
    "b": [
-    "Local complications: airway obstruction, secondary bacterial infection.",
-    "Systemic: myocarditis (peak 2–3 weeks), peripheral neuropathy (4–6 weeks).",
-    "Mortality 5–10 % in untreated children; higher in adults."
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is followed by laboratory confirmation. In low‑resource settings, start treatment on clinical grounds while awaiting results.",
+    "Incubation is usually two to five days after exposure.",
+    "Toxin kills epithelial cells, forming a grey fibrin-rich pseudomembrane on the throat.",
+    "The membrane bleeds if scraped, unlike the loose exudate of viral pharyngitis.",
+    "Local inflammation causes sore throat, hoarseness, and painful cervical lymphadenopathy.",
+    "A swollen neck from lymphadenitis and oedema is called bull neck and signals severe disease.",
+    "Absorbed toxin can cause myocarditis, neuritis, and kidney injury days to weeks later."
+   ],
    "t": [
     {
-     "a": "Microscopy & culture on tellurite agar",
-     "b": "Confirms presence of C. diphtheriae but does NOT prove toxin production; positive culture supports diagnosis."
+     "a": "Throat swab culture on tellurite agar",
+     "b": "Identifies Corynebacterium diphtheriae from the membrane."
     },
     {
-     "a": "Elek’s test (immunodiffusion)",
-     "b": "Detects toxin production; a positive test confirms diphtheria. If unavailable, PCR for tox gene is an alternative."
+     "a": "Elek's test",
+     "b": "Confirms toxin production by the isolate; required for definitive diagnosis."
     },
     {
-     "a": "PCR for tox gene",
-     "b": "Rapid detection of toxin gene; useful when Elek’s test not feasible."
-    },
-    {
-     "a": "Complete blood count",
-     "b": "May show leukocytosis; not diagnostic but helps assess severity."
+     "a": "Gram stain of membrane smear",
+     "b": "Shows Gram-positive pleomorphic rods but does not prove toxin production."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Immediate administration of diphtheria antitoxin neutralises circulating toxin, followed by antibiotics to eradicate the organism and prevent transmission. Vaccination of contacts and community immunisation are essential.",
+   "h": "Pathology and organ changes",
+   "p": "Diphtheria is an infection of the upper airway caused by toxin-producing Corynebacterium diphtheriae. The toxin damages local tissue and can spread through blood to distant organs.",
    "b": [
-    "Antitoxin (horse‑derived) given intravenously as soon as possible; avoid if severe serum sickness risk.",
-    "Penicillin G or erythromycin for 14 days to clear bacteria; erythromycin preferred in penicillin‑allergic patients.",
-    "Isolation (droplet precautions) until 48 h after effective antibiotics.",
-    "Contact prophylaxis: single dose of erythromycin or penicillin; update immunisation."
+    "Gross: thick grey-white adherent pseudomembrane covers tonsils, pharynx or larynx and bleeds if scraped off.",
+    "Microscopic: fibrin, dead epithelial cells and neutrophils form a membrane over inflamed mucosa.",
+    "Organs affected: pharynx, tonsils, larynx, nose; toxin may injure heart muscle and peripheral nerves.",
+    "Local necrosis triggers marked cervical lymph node swelling and soft-tissue oedema.",
+    "Myocarditis can cause heart failure or dangerous heart rhythm disturbance.",
+    "Nerve damage may cause palate weakness and later limb weakness."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on toxin‑mediated complications, the need for antitoxin before antibiotics, and the limitations of laboratory confirmation in resource‑poor settings.",
+   "h": "Clinical features and stages",
+   "p": "After an incubation of 2 to 5 days, sore throat, low fever and malaise begin. A membrane then forms and may block the airway.",
    "b": [
-    "Never wait for culture before giving antitoxin if clinical picture fits.",
-    "Myocarditis is the leading cause of death; monitor ECG and cardiac enzymes.",
-    "Elek’s test confirms toxin; a negative test does not exclude disease if clinical suspicion is high."
+    "Stage 1: fever, sore throat, malaise, poor appetite and headache for 1 to 2 days.",
+    "Stage 2: grey-white adherent membrane appears on tonsils or pharynx with painful swallowing.",
+    "Bull neck: firm non-tender swelling of both sides of the neck from lymph node and tissue oedema.",
+    "Airway obstruction causes noisy breathing, stridor, drooling and blue lips in severe laryngeal disease.",
+    "Systemic toxemia: rapid pulse, pallor, restlessness and low blood pressure from circulating toxin.",
+    "Late complications: myocarditis after 1 to 2 weeks and palatal or limb paralysis after 2 to 6 weeks."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about immunisation status, sore throat, difficulty swallowing, breathing problems and recent contact. Examine the airway, throat and neck carefully.",
+   "b": [
+    "Unimmunised or incompletely immunised children and adults are at highest risk.",
+    "Inspect for grey-white adherent membrane on tonsils, pharynx, nose or larynx.",
+    "Feel for firm bilateral cervical lymphadenopathy and neck swelling known as bull neck.",
+    "Look for drooling, stridor, chest indrawing and blue lips suggesting airway obstruction.",
+    "Check heart rate, rhythm, blood pressure and signs of heart failure such as raised jugular pressure.",
+    "Test palate movement, gag reflex and limb power to detect early nerve involvement."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Take a throat swab from under the membrane for culture and toxin testing. Do not wait for results before treating a strongly suspected case.",
+   "t": [
+    {
+     "a": "Throat swab culture on tellurite or blood agar",
+     "b": "Growth of Corynebacterium diphtheriae supports diagnosis; negative culture does not exclude disease if suspicion is high."
+    },
+    {
+     "a": "Elek's test on the isolate",
+     "b": "Positive result confirms the strain produces diphtheria toxin and confirms diphtheria; negative means non-toxigenic strain."
+    },
+    {
+     "a": "Gram stain of membrane smear",
+     "b": "Metachromatic granules in club-shaped Gram-positive bacilli suggest diphtheria but do not confirm toxin production."
+    },
+    {
+     "a": "ECG and cardiac monitoring",
+     "b": "Detects myocarditis, heart block or dangerous rhythm disturbance in severe or toxic cases."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Diphtheria causes sore throat with a grey adherent membrane. Distinguish it from other causes of severe pharyngitis and airway obstruction.",
+   "b": [
+    "Group A streptococcal pharyngitis: painful throat, fever, tender nodes, no grey adherent membrane.",
+    "Infectious mononucleosis from EBV: fever, sore throat, fatigue, enlarged nodes, membrane not adherent.",
+    "Vincent angina: painful ulcerative gingivitis with foul breath, grey membrane not adherent.",
+    "Peritonsillar abscess: severe one-sided throat pain, trismus, muffled voice, uvula deviated.",
+    "Epiglottitis: high fever, drooling, stridor, tripod posture, no pharyngeal membrane.",
+    "Corrosive ingestion: sudden mouth and throat pain after swallowing caustic substance, membrane not adherent."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treat suspected diphtheria immediately without waiting for laboratory confirmation. Give antitoxin, antibiotics, airway support and isolation.",
+   "b": [
+    "Assess airway; prepare for intubation or tracheostomy if stridor or breathing difficulty develops.",
+    "Give diphtheria antitoxin as soon as clinical suspicion arises; it neutralises circulating toxin only.",
+    "Start antibiotics to stop toxin production and eradicate Corynebacterium diphtheriae.",
+    "Isolate patient with droplet and contact precautions until two cultures are negative.",
+    "Monitor heart rhythm and watch for myocarditis, neuritis and airway obstruction.",
+    "Check immunisation status and give diphtheria-containing vaccine during recovery."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antitoxin neutralises unbound toxin; antibiotics kill the organism and prevent further toxin release.",
+   "b": [
+    "Diphtheria antitoxin: equine immunoglobulin binds toxin and prevents tissue damage; given intravenously after sensitivity testing.",
+    "Penicillin: inhibits bacterial cell-wall synthesis; mainly renally eliminated; hypersensitivity and diarrhoea are important adverse effects.",
+    "Erythromycin: binds the 50S ribosomal subunit and blocks protein synthesis; mainly hepatic metabolism and biliary elimination; QT prolongation and liver upset may occur.",
+    "Antitoxin contraindicated only by prior severe reaction; desensitise if essential.",
+    "Macrolides interact with drugs metabolised by cytochrome P450 3A4; monitor ECG and liver function.",
+    "Monitor for anaphylaxis or serum sickness after antitoxin and for arrhythmia during macrolide therapy."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Toxin can damage heart, nerves and airway, sometimes weeks after the throat improves.",
+   "b": [
+    "Airway obstruction from membrane extension or swelling; stridor or breathing difficulty is an emergency.",
+    "Myocarditis causes arrhythmia or heart failure; check ECG and watch for pulse irregularity.",
+    "Neuropathy causes palatal weakness, nasal speech or limb paralysis; recovery may take months.",
+    "Kidney failure and death can occur in severe toxaemia.",
+    "Red flags: stridor, drooling, difficulty swallowing, new arrhythmia, fainting or progressive weakness.",
+    "Escalate to intensive care for airway support, cardiac monitoring and antitoxin reactions."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Diphtheria can affect anyone who is not immune. Pregnancy, infancy, older age and chronic illness raise the risk of severe disease and complications.",
+   "b": [
+    "Pregnancy: unvaccinated pregnant women risk severe respiratory obstruction and myocarditis; maternal antibodies do not reliably protect the newborn.",
+    "Breastfeeding: continue breastfeeding during maternal illness unless the mother is too unwell; it provides passive antibodies and nutrition.",
+    "Newborns and children: infants under one year have highest risk of airway obstruction and death; complete pentavalent vaccine doses at six, ten and fourteen weeks.",
+    "Older people: waning immunity increases risk of severe pharyngeal diphtheria, myocarditis and neuropathy.",
+    "Kidney disease: toxin-mediated myocarditis can worsen fluid balance and renal perfusion; monitor closely.",
+    "Liver disease: severe systemic toxemia may precipitate hepatic dysfunction; avoid hepatotoxic medicines where possible.",
+    "HIV: immunodeficiency does not change diphtheria pathogenesis but may increase severity and delay recovery; manage alongside routine HIV care."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention relies on high immunisation coverage and rapid public health response to cases. Contacts need assessment, prophylaxis and immunisation status review.",
+   "b": [
+    "Primary prevention: pentavalent diphtheria-tetanus-pertussis-hepatitis B-Hib vaccine at six, ten and fourteen weeks with booster doses through childhood.",
+    "Secondary prevention: isolate suspected cases, give diphtheria antitoxin early, start antibiotics and trace all close contacts.",
+    "Tertiary prevention: treat myocarditis and neuropathy supportively, provide physiotherapy and rehabilitation, and complete immunisation after recovery.",
+    "Vaccination: check immunisation records in every patient; give catch-up doses to unvaccinated or incompletely vaccinated children and adults.",
+    "Screening: no routine population screening; test throat or nasal swabs from symptomatic patients and close contacts.",
+    "Public health measures: notify health authorities immediately, isolate cases, immunise and give prophylactic antibiotics to contacts, and educate communities on vaccine benefits."
+   ],
+   "t": [
+    {
+     "a": "Throat or nasal swab for culture",
+     "b": "Grows Corynebacterium diphtheriae; Gram stain shows metachromatic granules but does not prove toxin production."
+    },
+    {
+     "a": "Elek's test",
+     "b": "Demonstrates toxin production by the isolate; required to confirm diagnosis because culture alone is insufficient."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly expanding neck swelling causing airway compromise.",
-  "Signs of myocarditis (chest pain, arrhythmia, hypotension).",
-  "Neurological weakness progressing after 2 weeks."
+  "Difficulty breathing",
+  "Stridor",
+  "Drooling",
+  "Inability to swallow",
+  "Neck swelling",
+  "Bluish lips",
+  "Chest pain"
  ],
  "faq": [
   {
-   "q": "Why give antitoxin before antibiotics?",
-   "a": "Antitoxin neutralises toxin already in circulation; antibiotics only stop new toxin production."
+   "q": "What is diphtheria?",
+   "a": "A serious infection caused by toxin-producing Corynebacterium diphtheriae, usually affecting the throat and nose."
   },
   {
-   "q": "Can a negative culture rule out diphtheria?",
-   "a": "No; toxin‑producing strains may be missed. Clinical judgment and toxin testing are essential."
+   "q": "How is it spread?",
+   "a": "Through respiratory droplets from coughing or sneezing, or by touching contaminated objects."
   },
   {
-   "q": "What is the role of vaccination after exposure?",
-   "a": "Vaccinated contacts are protected; unvaccinated individuals need prophylactic antibiotics and booster vaccine."
+   "q": "Can it be prevented?",
+   "a": "Yes, with routine diphtheria-containing vaccines given in infancy and boosters through childhood."
   }
  ],
  "exam": [
-  "A 7‑year‑old presents with a grey membrane and bull neck – what is your immediate management and why? — Give antitoxin promptly, start erythromycin, isolate, and arrange toxin testing; antitoxin neutralises existing toxin.",
-  "How does diphtheria toxin cause myocarditis? — Toxin ADP‑ribosylates EF‑2, halting protein synthesis in cardiac myocytes, leading to necrosis and conduction abnormalities.",
-  "You have no Elek’s test available – how do you confirm diagnosis? — Use PCR for tox gene or rely on classic clinical picture and start treatment empirically.",
-  "What distinguishes diphtheritic pseudomembrane from streptococcal exudate? — Diphtheria membrane is firmly adherent, bleeds when scraped; streptococcal exudate is non‑adherent and does not bleed.",
-  "Why is penicillin sometimes avoided in diphtheria? — In severe allergy; erythromycin is equally effective and avoids hypersensitivity reactions.",
-  "A patient on antitoxin develops serum sickness – what is the next step? — Stop antitoxin, treat serum sickness with antihistamines and steroids, continue antibiotics.",
-  "Which cardiac monitoring is essential in diphtheria? — Serial ECGs and troponin; look for arrhythmias and conduction blocks.",
-  "How would you manage a cutaneous diphtheria outbreak in a refugee camp? — Isolate lesions, give oral erythromycin, vaccinate contacts, improve hygiene, and perform contact tracing."
+  "What confirms the diagnosis of diphtheria? — Demonstration of toxin production by the isolate using Elek's test; culture or microscopy alone is not enough.",
+  "How does diphtheria toxin work? — It ADP-ribosylates and inactivates elongation factor-2, stopping protein synthesis in host cells.",
+  "What are the classic local features? — Sore throat with an adherent grey membrane and tender cervical lymphadenopathy, sometimes with bull neck.",
+  "What is the differential diagnosis of pharyngitis with membrane? — Group A streptococcal pharyngitis, EBV infection, adenovirus infection, and Neisseria gonorrhoeae pharyngitis.",
+  "Why is early antitoxin important? — It neutralises circulating toxin before it binds tissues and reduces risk of myocarditis and neuropathy.",
+  "Which antibiotics are used? — Penicillin or erythromycin to eradicate the organism and stop toxin production.",
+  "Why is isolation needed? — To prevent spread by droplets and contact with secretions until cultures are negative.",
+  "What complications should be monitored? — Myocarditis, arrhythmias, cranial nerve palsies, palatal paralysis, and limb weakness.",
+  "When is vaccination given in infancy? — Pentavalent vaccine at 6, 10 and 14 weeks.",
+  "What does bull neck indicate? — Severe cervical lymphadenopathy and soft tissue swelling associated with extensive pharyngeal disease.",
+  "Why avoid delaying treatment while awaiting results? — Antitoxin is most effective early and delays increase mortality in low-resource settings.",
+  "How is close contact managed? — Assessment, immunisation status check, and post-exposure prophylaxis according to local guidelines."
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-year-old child in an East African hospital has fever, sore throat, grey adherent pharyngeal membrane and neck swelling. Which organism causes this disease?",
+   "o": [
+    "Corynebacterium diphtheriae",
+    "Streptococcus pyogenes",
+    "Epstein-Barr virus",
+    "Neisseria gonorrhoeae",
+    "Adenovirus"
+   ],
+   "a": 0,
+   "e": "Corynebacterium diphtheriae is a toxin-producing Gram-positive bacillus causing adherent grey membrane and cervical lymphadenitis. Streptococcus causes non-adherent exudate; EBV causes atypical lymphocytes; gonorrhoea and adenovirus do not form this membrane."
+  },
+  {
+   "q": "Which test confirms diphtheria diagnosis?",
+   "o": [
+    "Elek's test",
+    "Gram stain alone",
+    "Culture alone",
+    "Throat swab microscopy",
+    "Rapid antigen test"
+   ],
+   "a": 0,
+   "e": "Diagnosis is confirmed by demonstration of toxin production by the isolate using Elek's test. Microscopy or culture alone does not prove toxin production."
+  },
+  {
+   "q": "How does diphtheria toxin inhibit protein synthesis?",
+   "o": [
+    "ADP-ribosylates elongation factor-2",
+    "Cleaves 16S rRNA",
+    "Blocks aminoacyl-tRNA binding",
+    "Inhibits DNA gyrase",
+    "Polymerises actin"
+   ],
+   "a": 0,
+   "e": "Diphtheria toxin ADP-ribosylates and inactivates elongation factor-2, stopping ribosomal translocation. It does not cleave rRNA, block tRNA binding, inhibit DNA gyrase or polymerise actin."
+  },
+  {
+   "q": "A child has pharyngeal diphtheria with marked neck swelling. What does this signify?",
+   "o": [
+    "Cervical lymphadenitis from toxin-mediated inflammation",
+    "Peritonsillar abscess",
+    "Retropharyngeal abscess",
+    "Ludwig's angina",
+    "Epiglottitis"
+   ],
+   "a": 0,
+   "e": "Marked neck swelling ('bull neck') reflects severe cervical lymphadenitis and soft tissue oedema from toxigenic diphtheria. The other options are distinct abscess or airway entities not caused by diphtheria toxin."
+  },
+  {
+   "q": "Which vaccine prevents diphtheria in the routine infant schedule?",
+   "o": [
+    "Pentavalent vaccine",
+    "Measles vaccine",
+    "BCG",
+    "Oral polio vaccine",
+    "Yellow fever vaccine"
+   ],
+   "a": 0,
+   "e": "Diphtheria toxoid is included in the pentavalent vaccine given at 6, 10 and 14 weeks. BCG, measles, polio and yellow fever vaccines do not protect against diphtheria."
+  },
+  {
+   "q": "Which condition is in the differential diagnosis of severe pharyngitis with membrane?",
+   "o": [
+    "Group A streptococcal pharyngitis",
+    "Uncomplicated viral rhinitis",
+    "Acute otitis media",
+    "Community-acquired pneumonia",
+    "Urinary tract infection"
+   ],
+   "a": 0,
+   "e": "Group A streptococcal pharyngitis can cause pharyngeal exudate and is a key differential. Otitis media, pneumonia, UTI and uncomplicated rhinitis do not present with pharyngeal membrane."
+  },
+  {
+   "q": "A 6-year-old child in a rural hospital has fever, sore throat, a thick grey adherent pharyngeal membrane, and marked neck swelling. Which investigation confirms diphtheria toxin production by the isolate?",
+   "o": [
+    "Gram stain of throat swab",
+    "Culture on tellurite agar",
+    "Elek's test",
+    "Rapid antigen detection test",
+    "Throat culture on blood agar"
+   ],
+   "a": 2,
+   "e": "Elek's test demonstrates toxin production by the isolate. Culture identifies the organism but not toxin; Gram stain and antigen tests do not confirm toxin; blood agar is not the selective medium."
+  },
+  {
+   "q": "A patient with pharyngeal diphtheria develops hoarseness and stridor. Which complication is most likely?",
+   "o": [
+    "Myocarditis",
+    "Peripheral neuropathy",
+    "Laryngeal obstruction",
+    "Acute kidney injury",
+    "Guillain-Barre syndrome"
+   ],
+   "a": 2,
+   "e": "Membrane extension into the larynx causes airway obstruction, hoarseness and stridor. Myocarditis and neuropathy occur later; kidney injury and Guillain-Barre are not typical."
+  },
+  {
+   "q": "A 4-year-old with suspected diphtheria has not received any vaccines. Which vaccine is appropriate for routine childhood immunisation in this setting?",
+   "o": [
+    "Tetanus toxoid alone",
+    "Diphtheria antitoxin as prophylaxis",
+    "Pentavalent vaccine containing diphtheria toxoid",
+    "Oral polio vaccine",
+    "Measles vaccine"
+   ],
+   "a": 2,
+   "e": "Pentavalent vaccine includes diphtheria toxoid and is given at 6, 10 and 14 weeks. Antitoxin treats disease, it is not a vaccine; the others do not prevent diphtheria."
+  },
+  {
+   "q": "A pregnant woman has cutaneous diphtheria. Which management principle applies to special groups?",
+   "o": [
+    "Withhold antitoxin because of pregnancy",
+    "Give antitoxin when indicated; pregnancy is not a contraindication",
+    "Use antibiotics only and avoid antitoxin",
+    "Delay treatment until after delivery",
+    "Administer vaccine instead of antitoxin"
+   ],
+   "a": 1,
+   "e": "Antitoxin should be given when indicated even in pregnancy; benefits outweigh risks. Antibiotics alone do not neutralise circulating toxin; vaccine does not treat active disease."
+  },
+  {
+   "q": "A child with pharyngeal diphtheria develops palatal weakness and nasal regurgitation one week after onset. Which complication is this?",
+   "o": [
+    "Early myocarditis",
+    "Late peripheral neuropathy",
+    "Laryngeal obstruction",
+    "Acute otitis media",
+    "Septic arthritis"
+   ],
+   "a": 1,
+   "e": "Palatal weakness and nasal regurgitation reflect late peripheral neuropathy from diphtheria toxin. Myocarditis causes cardiac rhythm or failure signs; obstruction causes stridor."
+  },
+  {
+   "q": "A clinician suspects diphtheria in a low-resource hospital. What is the most important immediate action before culture results return?",
+   "o": [
+    "Wait for Elek's test result",
+    "Start diphtheria antitoxin and antibiotics promptly",
+    "Perform a throat swab only",
+    "Observe for 24 hours",
+    "Give oral rehydration alone"
+   ],
+   "a": 1,
+   "e": "Early antitoxin neutralises unbound toxin and antibiotics limit toxin production; treatment must not be delayed for confirmation in a compatible case."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 6-year-old child presents with sore throat, fever and an adherent grey pharyngeal membrane. Name the causative organism and state how toxin production is confirmed in the laboratory.",
+   "marks": 5,
+   "answer": "Corynebacterium diphtheriae. Confirm toxin production using Elek's test on a suspicious isolate; microscopy or culture alone does not confirm toxigenic disease."
+  },
+  {
+   "q": "Describe the mechanism by which diphtheria toxin causes tissue injury.",
+   "marks": 5,
+   "answer": "The toxin ADP-ribosylates and inactivates elongation factor-2, halting ribosomal translocation and protein synthesis, leading to local epithelial necrosis and systemic toxicity."
+  },
+  {
+   "q": "List three clinical features that suggest diphtheria rather than ordinary pharyngitis.",
+   "marks": 5,
+   "answer": "Adherent grey membrane that bleeds on removal, marked cervical lymphadenopathy with neck swelling, and systemic toxemia out of proportion to local findings."
+  },
+  {
+   "q": "Name two complications of diphtheria and the organ system each affects.",
+   "marks": 5,
+   "answer": "Myocarditis affects the heart; peripheral neuropathy affects nerves; airway obstruction affects the upper respiratory tract."
+  },
+  {
+   "q": "Outline immediate management of a child with suspected diphtheria in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Isolate the patient, give diphtheria antitoxin promptly after sensitivity testing, start antibiotics such as penicillin or erythromycin, secure the airway if obstructed, and provide supportive care."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss diphtheria under the headings: causative organism and transmission, pathogenesis, clinical features, diagnosis, management, prevention and complications.",
+   "marks": 20,
+   "answer": "**Causative organism and transmission (4 marks)** Diphtheria is caused by toxigenic strains of Corynebacterium diphtheriae, a Gram-positive bacillus. It spreads by respiratory droplets and direct contact with nasopharyngeal secretions or skin lesions. Crowding and incomplete immunisation increase risk. **Pathogenesis (4 marks)** The organism colonises the pharynx and produces diphtheria toxin only when lysogenised by a beta-phage carrying the tox gene. The toxin ADP-ribosylates elongation factor-2, stopping protein synthesis and causing local epithelial necrosis, fibrin-rich grey membrane formation, and systemic absorption that can damage heart, nerves and kidneys. **Clinical features (4 marks)** Incubation is usually 2 to 5 days. Patients develop sore throat, low-grade fever, malaise, an adherent grey pharyngeal membrane that bleeds on removal, and cervical lymphadenopathy. Severe neck swelling may give a bull-neck appearance. Airway obstruction can occur from membrane extension or swelling. **Diagnosis (4 marks)** Diagnosis is clinical and confirmed by culture with demonstration of toxin production by the isolate, classically using Elek's test. Microscopy or culture alone does not prove toxigenic disease. Start treatment without waiting for results when suspicion is high. **Management (4 marks)** Admit and isolate. Give diphtheria antitoxin early after testing for sensitivity. Add antibiotics such as penicillin or erythromycin to eradicate the organism and limit transmission. Maintain airway, oxygenation, hydration and nutrition; monitor cardiac rhythm and manage myocarditis supportively. **Prevention (4 marks)** Immunisation with diphtheria toxoid-containing vaccines, such as pentavalent vaccine at 6, 10 and 14 weeks, with booster doses through childhood. High community coverage prevents outbreaks and protects unimmunised individuals through herd effects. **Complications (4 marks)** Major complications include myocarditis with arrhythmias or heart failure, peripheral neuropathy causing paralysis, acute kidney injury, and death from airway obstruction or toxemia."
+  }
  ],
  "related": [
+  "Corynebacterium diphtheriae",
   "Tetanus",
   "Pertussis",
-  "Scarlet fever",
-  "Acute bacterial tracheitis",
-  "Myocarditis in infectious diseases",
-  "Vaccination schedules in low‑resource settings"
+  "Group A streptococcal pharyngitis",
+  "Infectious mononucleosis",
+  "Myocarditis",
+  "Peripheral neuropathy",
+  "DPT vaccine"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-31",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

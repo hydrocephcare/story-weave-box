@@ -1,196 +1,438 @@
 {
  "medical": true,
- "clinicalScope": "Bile as the hepatic secretory fluid in adults, with emphasis on its physiology, disorders and clinical relevance in low‑resource East African hospitals",
- "title": "Bile Physiology and Clinical Correlates",
+ "clinicalScope": "Bile physiology in adult patients in East African and low-resource hospitals.",
+ "title": "Bile Physiology",
  "subject": "Physiology",
- "summary": "Bile is a watery, alkaline fluid made by the liver that helps digest fats and removes waste. Understanding how it is formed, stored and flows is key to diagnosing jaundice, gallstones and cholestasis, especially where imaging is limited.",
+ "summary": "Bile is a liver-made fluid that helps digest fats and carries waste out of the body. It is made by liver cells, stored in the gallbladder, and released into the gut after eating.",
  "aka": [
-  "biliary secretion",
-  "hepatic bile"
+  "Biliary fluid",
+  "Gallbladder bile"
+ ],
+ "glance": [
+  {
+   "a": "Source",
+   "b": "Hepatocytes secrete bile continuously into canaliculi."
+  },
+  {
+   "a": "Storage",
+   "b": "Gallbladder concentrates and stores bile between meals."
+  },
+  {
+   "a": "Release",
+   "b": "CCK triggers gallbladder contraction after a fatty meal."
+  },
+  {
+   "a": "Function",
+   "b": "Bile salts emulsify fats; bile excretes bilirubin and cholesterol."
+  }
  ],
  "sections": [
   {
    "h": "Overview and homeostasis",
-   "p": "Bile maintains lipid digestion, cholesterol balance and excretion of bilirubin and drugs. Its production and flow are tightly regulated to keep serum bilirubin and cholesterol within normal limits.",
+   "p": "Bile is an alkaline fluid made by hepatocytes that aids fat digestion and excretes waste products.",
    "b": [
-    "Composed of water (≈97%), bile salts, phospholipids, bilirubin, cholesterol and electrolytes.",
-    "Secreted continuously by hepatocytes into canaliculi, then collected in intra‑hepatic ducts.",
-    "Stored and concentrated in the gallbladder; released on CCK stimulus after a fatty meal.",
-    "Enterohepatic circulation recycles >95% of bile salts via the terminal ileum."
+    "Water makes up about 97 percent of bile, with bile salts, bilirubin, cholesterol, phospholipids and electrolytes.",
+    "Hepatocytes secrete bile continuously into bile canaliculi between liver cells.",
+    "Bile flows through intrahepatic ducts to the hepatic duct and then the common bile duct.",
+    "The gallbladder stores and concentrates bile between meals by absorbing water and electrolytes.",
+    "Bile maintains enterohepatic circulation by returning most bile salts to the liver via the portal vein.",
+    "Blocked bile flow prevents bilirubin reaching the gut, reducing urobilinogen and causing pale stools."
    ]
   },
   {
    "h": "Normal physiology step by step",
-   "p": "The liver converts cholesterol to primary bile acids, conjugates them, and secretes them into bile.",
+   "p": "Bile is produced by hepatocytes, modified by duct cells, stored, and released into the duodenum.",
    "b": [
-    "Cholesterol → 7α‑hydroxylase → cholic & chenodeoxycholic acids.",
-    "Conjugation with glycine or taurine increases solubility.",
-    "Bile salts form micelles that emulsify dietary fats.",
-    "Phospholipid (lecithin) protects cholangiocyte membranes from detergent injury."
+    "Hepatocytes secrete primary bile into canaliculi driven by bile salt-dependent and bile salt-independent flow.",
+    "Cholangiocytes add bicarbonate and water to make bile more alkaline as it moves through ducts.",
+    "Between meals, the sphincter of Oddi stays closed and bile is diverted into the gallbladder.",
+    "Gallbladder mucosa absorbs water and electrolytes, concentrating bile up to tenfold.",
+    "A fatty meal triggers cholecystokinin release from the duodenal mucosa.",
+    "CCK causes gallbladder contraction and sphincter of Oddi relaxation, emptying bile into the duodenum."
    ]
   },
   {
    "h": "Cellular and molecular mechanisms",
-   "p": "Hepatocytes use specific transporters to move bile components across membranes.",
+   "p": "Hepatocytes and cholangiocytes use transporters to move bile salts, bilirubin and electrolytes into bile.",
    "b": [
-    "Bile salt export pump (BSEP) moves conjugated bile acids into canaliculi.",
-    "Multidrug resistance protein 2 (MRP2) exports bilirubin glucuronides and phosphatidylcholine.",
-    "Na⁺/K⁺‑ATPase maintains the osmotic gradient that draws water into bile.",
-    "Tight junctions prevent back‑leak of bile into the sinusoidal blood."
+    "Bile salt export pump moves conjugated bile salts from hepatocytes into canaliculi.",
+    "MRP2 transports conjugated bilirubin and other organic anions into bile.",
+    "Bile salts and phospholipids form micelles that keep cholesterol soluble and prevent crystals.",
+    "Sodium-potassium ATPase creates the osmotic gradient that draws water into canaliculi.",
+    "CFTR chloride channels in cholangiocytes support bicarbonate-rich ductal bile secretion.",
+    "Bile salts emulsify dietary fats into small droplets for pancreatic lipase digestion and absorption."
    ]
   },
   {
    "h": "Regulation and feedback",
-   "p": "Bile synthesis is modulated by hormonal and neural signals that reflect dietary intake and systemic needs.",
+   "p": "Bile secretion and gallbladder emptying are controlled by hormones and enterohepatic recycling.",
    "b": [
-    "Cholecystokinin (CCK) triggers gallbladder contraction and sphincter of Oddi relaxation.",
-    "Fibroblast growth factor 19 (FGF19) released from ileal enterocytes down‑regulates CYP7A1, reducing bile‑acid synthesis.",
-    "Secretin stimulates bicarbonate‑rich hepatic secretion, diluting bile when the duodenum is acidic.",
-    "Autocrine feedback: high intra‑hepatic bile‑acid concentrations inhibit CYP7A1 transcription."
+    "Secretin stimulates ductal bicarbonate and water secretion when duodenal acid enters.",
+    "Cholecystokinin is released by I cells in response to fatty acids and amino acids.",
+    "CCK contracts the gallbladder and relaxes the sphincter of Oddi to release bile.",
+    "Bile salts absorbed in the terminal ileum return to the liver through the portal vein.",
+    "Returning bile salts suppress new bile salt synthesis via the FXR feedback pathway.",
+    "Low bile salt return increases hepatic synthesis to maintain the bile salt pool."
    ]
   },
   {
    "h": "Integration across organ systems",
-   "p": "Bile links the liver, gallbladder, pancreas and intestine in digestion and waste elimination.",
+   "p": "Bile is made by liver cells, stored in the gallbladder, and released into the small intestine to digest fats and carry waste out of the body. It links liver, gallbladder, pancreas and gut function.",
    "b": [
-    "Pancreatic enzymes mix with bile in the duodenum to complete fat hydrolysis.",
-    "Ileal bile‑acid receptors (FXR) regulate glucose and lipid metabolism systemically.",
-    "Renal excretion of bilirubin metabolites occurs only after intestinal conversion to urobilinogen.",
-    "In cholestasis, retained bile acids can cause pruritus via skin nerve activation."
+    "Hepatocytes secrete bile continuously into tiny canaliculi between liver cells.",
+    "Canaliculi drain into intrahepatic ducts, then the right and left hepatic ducts.",
+    "These join to form the common hepatic duct, which meets the cystic duct from the gallbladder.",
+    "The common bile duct enters the duodenum at the ampulla of Vater, often with the pancreatic duct.",
+    "Gallbladder concentrates bile between meals and contracts after eating to release it.",
+    "Pancreatic enzymes work alongside bile to break down fats for absorption."
    ]
   },
   {
    "h": "Factors affecting normal function",
-   "p": "Several physiological and environmental factors modify bile composition and flow.",
+   "p": "Bile production and flow depend on healthy liver cells, open ducts, and hormonal signals that trigger gallbladder contraction. Blockage or poor contraction causes bile to back up.",
    "b": [
-    "High‑fat meals increase CCK release, augmenting gallbladder emptying.",
-    "Prolonged fasting reduces gallbladder contractility, predisposing to sludge.",
-    "Ileal resection (>50 %) markedly lowers bile‑acid pool, causing fat malabsorption.",
-    "Herbal remedies containing sennosides can irritate the gallbladder wall."
+    "Hepatocyte injury reduces bile salt and bilirubin secretion into canaliculi.",
+    "Gallstones or strictures obstruct ducts and raise pressure upstream.",
+    "Cholecystokinin released from the duodenum stimulates gallbladder contraction after meals.",
+    "Sphincter of Oddi relaxation allows bile to enter the duodenum.",
+    "Enterohepatic circulation returns bile salts from the ileum to the liver for reuse.",
+    "Low-fibre diets and rapid weight loss increase cholesterol saturation and stone risk."
    ]
   },
   {
    "h": "Pathophysiology: what goes wrong",
-   "p": "Disruption of bile formation, flow or reabsorption produces jaundice, gallstones and cholestatic liver disease.",
+   "p": "When bile cannot flow normally, bilirubin and bile salts build up in blood and tissues, causing jaundice and itching. Fat digestion falls, leading to pale, greasy stools and vitamin deficiencies.",
    "b": [
-    "Obstructive (post‑hepatic) blockage – gallstones, strictures, tumors.",
-    "Intra‑hepatic cholestasis – drug‑induced (e.g., rifampicin), viral hepatitis, primary biliary cholangitis.",
-    "Impaired bile‑acid synthesis – genetic CYP7A1 deficiency, extensive ileal loss.",
-    "Gallbladder hypomotility – fasting, diabetes, autonomic neuropathy."
+    "Obstructive jaundice occurs when bilirubin cannot reach the gut, so urine darkens and stools pale.",
+    "Intrahepatic cholestasis damages bile flow within the liver, often from drugs or infection.",
+    "Extrahepatic obstruction blocks flow outside the liver, commonly from stones or tumours.",
+    "Bile salt deficiency reduces micelle formation, impairing absorption of fats and fat-soluble vitamins.",
+    "Chronic retention injures hepatocytes and can progress to fibrosis and cirrhosis.",
+    "Biliary stasis promotes infection, such as ascending cholangitis."
    ]
   },
   {
    "h": "Clinical manifestations",
-   "p": "Symptoms arise from impaired fat digestion, bilirubin accumulation or bile‑acid toxicity.",
+   "p": "Patients may notice yellow skin and eyes, dark urine, pale stools, and itching. Right upper abdominal pain suggests gallbladder or duct disease.",
    "b": [
-    "Jaundice: yellow sclerae, skin; dark urine, pale stools.",
-    "Pruritus: especially on palms and soles, worsens at night.",
-    "Right upper quadrant pain after fatty meals (biliary colic).",
-    "Steatorrhea and fat‑soluble vitamin deficiency in chronic cholestasis."
+    "Jaundice is yellow discoloration of skin and sclera from raised bilirubin.",
+    "Dark urine results from conjugated bilirubin excreted by the kidneys.",
+    "Pale stools occur when little bilirubin reaches the intestine to form stercobilin.",
+    "Itching is thought to arise from bile salts deposited in the skin.",
+    "Right upper quadrant pain may indicate biliary colic or cholecystitis.",
+    "Fever with jaundice and pain suggests Charcot triad of ascending cholangitis."
+   ],
+   "t": [
+    {
+     "a": "Liver function tests",
+     "b": "Raised conjugated bilirubin, ALP and GGT point to cholestasis; raised ALT and AST point to hepatocellular injury."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Shows dilated bile ducts, gallstones, or gallbladder wall thickening when available."
+    }
    ]
   },
   {
    "h": "Investigations and interpretation",
-   "p": "Laboratory and bedside tests identify the level and cause of biliary disturbance.",
+   "p": "Bile is made by liver cells, stored in the gallbladder and released to digest fats. Testing bile flow and bilirubin handling helps find the cause of jaundice and cholestasis.",
+   "b": [
+    "Measure serum bilirubin: high total bilirubin means increased production, impaired uptake or reduced excretion.",
+    "Check alkaline phosphatase and gamma-glutamyl transferase: both high suggests cholestasis or bile duct obstruction.",
+    "Test urine urobilinogen: absent urobilinogen suggests complete bile duct blockage.",
+    "Use abdominal ultrasound: dilated bile ducts point to obstruction; normal ducts suggest hepatocellular cause.",
+    "Assess liver enzymes: high ALT and AST indicate hepatocellular injury rather than bile flow problem.",
+    "Check prothrombin time: prolonged time reflects poor vitamin K absorption from bile lack."
+   ],
    "t": [
     {
-     "a": "Serum bilirubin (total & direct)",
-     "b": "Distinguishes conjugated (post‑hepatic) from unconjugated (pre‑hepatic) rise; direct >20 µmol/L suggests obstruction."
+     "a": "Serum bilirubin",
+     "b": "Answers whether jaundice is present; high conjugated bilirubin means hepatobiliary excretion failure."
     },
     {
-     "a": "Alkaline phosphatase (ALP) & γ‑glutamyl transferase (GGT)",
-     "b": "Elevated in cholestasis; GGT helps differentiate hepatic from bone ALP rise."
+     "a": "Alkaline phosphatase and GGT",
+     "b": "Answers whether cholestasis exists; both raised supports bile duct or canalicular obstruction."
     },
     {
-     "a": "Ultrasound of hepatobiliary tree",
-     "b": "Detects gallstones, ductal dilation, gallbladder wall thickening."
+     "a": "Urine urobilinogen",
+     "b": "Answers whether bile reaches the gut; absent means complete biliary obstruction."
     },
     {
-     "a": "Serum bile‑acid concentration (if lab available)",
-     "b": "Markedly raised in intra‑hepatic cholestasis; guides severity."
+     "a": "Abdominal ultrasound",
+     "b": "Answers whether ducts are dilated; dilation indicates mechanical obstruction below the liver."
     }
    ]
   },
   {
    "h": "Clinical applications",
-   "p": "Applying physiology to bedside decisions improves patient outcomes in low‑resource settings.",
+   "p": "Bile aids fat digestion and excretes bilirubin and cholesterol. Problems with bile cause jaundice, pale stools, dark urine and fat-soluble vitamin deficiency.",
    "b": [
-    "In a patient with jaundice and normal ALP, consider hemolysis rather than biliary disease.",
-    "When ultrasound shows a solitary stone <5 mm, expect spontaneous passage; monitor for pain resolution.",
-    "Use oral ursodeoxycholic acid (UDCA) to improve bile flow in primary biliary cholangitis when steroids are unavailable.",
-    "Educate patients on low‑fat diet and regular meals to prevent gallbladder stasis."
+    "Obstructive jaundice causes yellow skin and eyes, itching, pale stools and dark urine from bilirubin in urine.",
+    "Gallstones form when cholesterol or bilirubin precipitates in concentrated gallbladder bile.",
+    "Cholestasis reduces bile salts, causing poor fat absorption and steatorrhoea with greasy, floating stools.",
+    "Bile lack lowers vitamin K absorption, raising bleeding risk and prolonging prothrombin time.",
+    "Biliary stasis after surgery or total parenteral nutrition raises risk of sludge and stones.",
+    "Salmonella Typhi can colonise the gallbladder, especially with stones, and shed bacteria in bile."
    ]
   },
   {
    "h": "Common misconceptions",
-   "p": "Clarify frequent errors that can mislead diagnosis or management.",
+   "p": "Not all jaundice comes from liver cell damage, and bile is not only about digestion.",
    "b": [
-    "Bile is not the same as pancreatic juice – it contains bile salts, not digestive enzymes.",
-    "Normal serum bilirubin does not rule out early acute cholecystitis; clinical exam remains vital.",
-    "Absence of urobilinogen in urine does not always mean obstruction; severe liver failure can also suppress production.",
-    "Gallbladder mucus is clear; bile’s colour comes from bilirubin pigments."
+    "Jaundice can result from excess red cell breakdown, not only liver or bile duct disease.",
+    "Pale stools indicate bile absence from the gut, not simply a mild liver upset.",
+    "High alkaline phosphatase alone does not prove bone disease; check GGT to confirm liver origin.",
+    "Bile is produced continuously by hepatocytes, not only when food is eaten.",
+    "Gallstones may be asymptomatic and do not always require removal.",
+    "Dark urine can come from conjugated bilirubin, not only dehydration."
    ]
   },
   {
    "h": "Exam approach",
-   "p": "Strategic steps to answer exam questions on bile physiology and disease.",
+   "p": "Ask about jaundice, itching, stool colour and fatty food intolerance. Examine for jaundice, right upper quadrant pain and a palpable gallbladder.",
    "b": [
-    "Identify the level of jaundice (pre‑, intra‑, post‑hepatic) using bilirubin fractions.",
-    "Correlate ALP/GGT pattern with imaging to localise obstruction.",
-    "Recall the enterohepatic circulation steps to explain effects of ileal resection.",
-    "Select UDCA for cholestatic disorders when steroids are contraindicated."
+    "Distinguish pre-hepatic, hepatic and post-hepatic jaundice using bilirubin fraction and enzyme pattern.",
+    "A palpable, non-tender gallbladder with painless jaundice suggests malignant bile duct obstruction.",
+    "Check for excoriation marks from chronic itching in cholestatic disease.",
+    "Ask about fever and rigors with jaundice, suggesting cholangitis requiring urgent care.",
+    "Review medications and herbal products that can cause cholestasis or drug-induced liver injury.",
+    "Plan ultrasound first in low-resource settings; use ERCP or MRCP only if available and needed."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden onset of severe right upper quadrant pain with fever → possible acute cholangitis.",
-  "Progressive jaundice with mental status change → hepatic encephalopathy.",
-  "Pruritus with bilirubin >300 µmol/L → risk of skin breakdown and infection."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does gallstone disease increase after fasting?",
-   "a": "Fasting reduces CCK release, leading to gallbladder stasis and supersaturation of cholesterol, promoting stone formation."
+   "q": "Why does bile appear greenish-yellow?",
+   "a": "Bilirubin from broken-down red blood cells gives bile its characteristic color."
   },
   {
-   "q": "Can bile salts be measured directly?",
-   "a": "Serum bile‑acid assays exist but are rarely needed; ALP and GGT are practical surrogates for cholestasis."
+   "q": "What triggers bile release into the duodenum?",
+   "a": "Cholecystokinin (CCK) release after fatty or acidic food enters the duodenum."
   },
   {
-   "q": "Is UDCA safe in pregnancy?",
-   "a": "UDCA is considered safe and is used for intra‑hepatic cholestasis of pregnancy when benefits outweigh theoretical risks."
+   "q": "Why is bile important in low-resource settings?",
+   "a": "Bile stasis and gallstones increase risk of typhoid carriage and cholangitis."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer presents with jaundice, dark urine and normal ALP – what is the most likely mechanism? — Predominant unconjugated hyperbilirubinemia from hemolysis; bilirubin production exceeds hepatic conjugation capacity.",
-  "You have a patient with right upper quadrant pain after a fatty meal, ultrasound shows a 4 mm stone in the cystic duct. What is the next best step? — Observe and provide analgesia; most stones <5 mm pass spontaneously, schedule follow‑up ultrasound.",
-  "Explain why serum bilirubin may be normal in early acute cholecystitis. — Bile flow is still intact; inflammation is confined to the gallbladder wall without obstructing the common duct.",
-  "A patient with HIV on protease inhibitors develops pruritus and cholestatic LFTs. Which drug class should be added and why? — Ursodeoxycholic acid to improve bile flow and reduce bile‑acid toxicity; steroids are avoided due to infection risk.",
-  "How does extensive ileal resection affect fat absorption? — Loss of bile‑acid reabsorption reduces the enterohepatic pool, leading to insufficient micelle formation and steatorrhea.",
-  "Differentiate pre‑hepatic, intra‑hepatic and post‑hepatic jaundice using laboratory patterns. — Pre‑hepatic: ↑ indirect bilirubin, normal ALP/GGT; Intra‑hepatic: ↑ both direct bilirubin and ALP/GGT; Post‑hepatic: ↑ direct bilirubin with marked ALP/GGT elevation.",
-  "What bedside sign suggests gallbladder inflammation? — Positive Murphy’s sign: pain on inspiration when the examiner palpates the right subcostal area.",
-  "Why is GGT useful when ALP is elevated in a patient with suspected bone disease? — GGT is liver‑specific; a normal GGT with high ALP points to bone origin, whereas elevated GGT indicates hepatic cholestasis.",
-  "In a low‑resource clinic without ultrasound, how would you assess for biliary obstruction? — Look for jaundice, dark urine, pale stools, palpable gallbladder (Courvoisier’s sign), and perform a focused abdominal exam for tenderness and Murphy’s sign.",
-  "What are the contraindications to using cholestyramine for pruritus in cholestasis? — Severe malabsorption, vitamin K deficiency, and patients on warfarin (it interferes with absorption)."
+  "What is the main physiological role of bile in digestion? — Emulsifies fats to aid absorption of fatty acids and fat-soluble vitamins.",
+  "Describe the pathway of bile from production to release. — Produced by hepatocytes, secreted into canaliculi, stored and concentrated in gallbladder, released via sphincter of Oddi into duodenum on CCK stimulation.",
+  "What clinical sign suggests obstructive jaundice due to bile duct blockage? — Dark urine and pale stools from bilirubin accumulation and absence of urobilinogen.",
+  "Why are gallstones more common in patients with cirrhosis? — Altered bile composition and gallbladder hypotonia promote stone formation.",
+  "What distinguishes biliary colic from acute cholecystitis? — Colic is intermittent pain without fever; cholecystitis includes persistent pain, fever, and Murphy's sign positive.",
+  "Why is ursodeoxycholic acid used in cholestasis? — Improves bile flow and reduces cholesterol saturation to dissolve small stones.",
+  "How does typhoid fever relate to the biliary tract? — *Salmonella* Typhi colonizes the gallbladder, forming biofilms that shed bacteria into bile.",
+  "What is the significance of elevated alkaline phosphatase in liver disease? — Indicates cholestasis or bile duct obstruction rather than hepatocellular damage alone.",
+  "Describe Courvoisier's law and its clinical relevance. — Palpable gallbladder with jaundice suggests malignant obstruction rather than gallstone disease.",
+  "What are the indications for urgent biliary drainage? — Severe cholangitis with Charte triad (fever, jaundice, right upper quadrant pain) or obstructive sepsis.",
+  "How does pregnancy affect gallbladder function? — Progesterone causes gallbladder hypomotility, increasing stasis and gallstone risk."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with right upper quadrant pain and jaundice has an ultrasound showing dilated intrahepatic ducts and a normal common bile duct. Which mechanism best explains the jaundice?",
+   "o": [
+    "Increased unconjugated bilirubin production",
+    "Failure of hepatocellular uptake",
+    "Impaired canalicular excretion",
+    "Obstruction before the common bile duct",
+    "Reduced intestinal bacterial conversion"
+   ],
+   "a": 3,
+   "e": "Dilated intrahepatic ducts with a normal common bile duct indicates obstruction proximal to the common bile duct, preventing bilirubin reaching the gut. Increased production causes unconjugated jaundice without duct dilation. Uptake failure does not dilate ducts. Canalicular excretion failure does not cause duct dilation. Reduced bacterial conversion affects stool colour, not duct dilation."
+  },
+  {
+   "q": "A patient with obstructive jaundice passes pale stools and dark urine. Which substance is absent from the intestine because it cannot reach the gut through the blocked duct?",
+   "o": [
+    "Bilirubin",
+    "Bile salts",
+    "Urobilinogen",
+    "Cholesterol",
+    "Alkaline phosphatase"
+   ],
+   "a": 2,
+   "e": "When the bile duct is blocked, bilirubin cannot enter the intestine, so intestinal bacteria cannot form urobilinogen. Bilirubin itself is the substance blocked upstream, not the product absent in the gut. Bile salts are reduced but the key absent gut product is urobilinogen. Cholesterol and alkaline phosphatase are not the relevant intestinal product."
+  },
+  {
+   "q": "A patient with gallstones develops right upper quadrant pain after a fatty meal. Which hormone triggers gallbladder contraction and bile release?",
+   "o": [
+    "Secretin",
+    "Gastrin",
+    "Cholecystokinin",
+    "Insulin",
+    "Motilin"
+   ],
+   "a": 2,
+   "e": "Cholecystokinin is released by the duodenum in response to fat and causes gallbladder contraction and bile release. Secretin mainly stimulates bicarbonate-rich pancreatic secretion. Gastrin stimulates gastric acid. Insulin regulates glucose. Motilin affects gastrointestinal motility, not gallbladder emptying."
+  },
+  {
+   "q": "A patient with chronic cholestasis has high alkaline phosphatase and gamma-glutamyl transferase. Which pattern of liver injury does this represent?",
+   "o": [
+    "Hepatocellular",
+    "Cholestatic",
+    "Mixed",
+    "Isolated hyperbilirubinaemia",
+    "Synthetic failure"
+   ],
+   "a": 1,
+   "e": "High alkaline phosphatase with high gamma-glutamyl transferase indicates a cholestatic pattern, typical of bile duct obstruction or primary biliary cholangitis. Hepatocellular injury shows high transaminases. Mixed injury has both patterns. Isolated hyperbilirubinaemia lacks enzyme elevation. Synthetic failure shows low albumin and prolonged clotting."
+  },
+  {
+   "q": "A patient with primary biliary cholangitis has early damage to small intrahepatic bile ducts. Where is the block located in the hepatic acinus?",
+   "o": [
+    "Central vein",
+    "Sinusoids",
+    "Portal tract",
+    "Hepatic vein",
+    "Canaliculi only"
+   ],
+   "a": 2,
+   "e": "Primary biliary cholangitis damages small bile ducts in the portal tracts, producing a pre-sinusoidal block. The central vein and hepatic vein are outflow structures, not the site of early duct injury. Sinusoids lie between portal tracts and central veins. Canaliculi are microscopic channels between hepatocytes, not the main site of duct damage."
+  },
+  {
+   "q": "A patient with a gallstone impacted in the cystic duct has right upper quadrant pain but no jaundice. Why is bilirubin still reaching the intestine?",
+   "o": [
+    "The common bile duct remains patent",
+    "The liver stops making bilirubin",
+    "Bilirubin is excreted by the kidneys",
+    "The gallbladder secretes bilirubin directly",
+    "Intestinal bacteria make bilirubin"
+   ],
+   "a": 0,
+   "e": "Impaction in the cystic duct blocks gallbladder emptying but the common bile duct remains open, so hepatic bile continues to enter the intestine and bilirubin metabolism continues. The liver continues producing bilirubin. Renal excretion does not replace intestinal bilirubin. The gallbladder does not secrete bilirubin directly into the gut. Intestinal bacteria convert bilirubin but do not make it."
+  },
+  {
+   "q": "A 35-year-old man with fever, right upper quadrant pain and jaundice 2 weeks after typhoid treatment. Exam shows right upper quadrant tenderness. What is the most likely complication?",
+   "o": [
+    "Acute cholecystitis",
+    "Ascending cholangitis",
+    "Gallbladder perforation",
+    "Stone migration",
+    "Primary sclerosing cholangitis"
+   ],
+   "a": 1,
+   "e": "Ascending cholangitis fits fever, jaundice and RUQ pain (Charcot's triad). Acute cholecystitis lacks jaundice. Gallbladder perforation typically has peritonitis. Stone migration is usually painless. PSC is chronic."
+  },
+  {
+   "q": "A 40-year-old woman with known gallstones presents with fever, jaundice and hypotension. What sign localises the obstruction?",
+   "o": [
+    "Courvoisier's sign",
+    "Murphy's sign",
+    "Charcot's triad",
+    "Reynolds' pentad",
+    "Hepatic flap"
+   ],
+   "a": 3,
+   "e": "Reynolds' pentad adds hypotension and mental changes to Charcot's triad, indicating severe cholangitis from common bile duct obstruction. Courvoisier's indicates malignant obstruction. Murphy's is for acute cholecystitis."
+  },
+  {
+   "q": "A 25-year-old man with acute viral hepatitis has conjugated hyperbilirubinaemia and raised ALP. Which feature suggests a biliary rather than hepatocellular cause?",
+   "o": [
+    "INR > 1.5",
+    "Pruritus",
+    "Encephalopathy",
+    "Asterixis",
+    "Spider naevi"
+   ],
+   "a": 1,
+   "e": "Pruritus is typical of cholestasis from biliary obstruction. INR, encephalopathy, asterixis and spider naevi indicate severe liver dysfunction, not specifically biliary obstruction."
+  },
+  {
+   "q": "A 50-year-old man from a low-resource setting presents with painless jaundice and a palpable gallbladder. What is the most likely diagnosis?",
+   "o": [
+    "Gallstone disease",
+    "Pancreatic head cancer",
+    "Cholangiocarcinoma",
+    "Hepatocellular carcinoma",
+    "Autoimmune hepatitis"
+   ],
+   "a": 2,
+   "e": "Courvoisier's law: a palpable gallbladder with painless jaundice suggests malignant obstruction (pancreatic head or cholangiocarcinoma) rather than stones. In low-resource settings, cholangiocarcinoma must be considered."
+  },
+  {
+   "q": "A 60-year-old woman with long-standing primary biliary cholangitis presents with worsening pruritus. Which lab finding confirms cholestasis?",
+   "o": [
+    "ALT > 200 U/L",
+    "ALP > 3x ULN with GGT rise",
+    "Bilirubin > 50 µmol/L",
+    "Platelets < 100×10⁹/L",
+    "Albumin < 35 g/L"
+   ],
+   "a": 1,
+   "e": "Cholestatic pattern is defined by raised ALP and GGT. ALT is typically normal or mildly raised in PBC. The other options indicate synthetic failure, portal hypertension or advanced disease, not the cholestatic pattern itself."
+  },
+  {
+   "q": "A 45-year-old man with known gallstones develops right-sided pleural effusion. What is the most likely mechanism?",
+   "o": [
+    "Direct diaphragmatic erosion",
+    "Biliary pleural fistula",
+    "Transudate from heart failure",
+    "Parasitic infection",
+    "Tuberculous peritonitis"
+   ],
+   "a": 1,
+   "e": "Biliary pleural fistula can occur from a gallstone eroding through the gallbladder into the pleural space, causing bilious effusion. Direct erosion is rare. Heart failure causes transudate. TB and parasites are less likely acutely."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the main components of bile and state one function of bile salts.",
+   "marks": 5,
+   "answer": "Bile contains water, bile salts, phospholipids, bilirubin, cholesterol and electrolytes. Bile salts emulsify dietary fats, increasing surface area for pancreatic lipase action. They also aid absorption of fatty acids and fat-soluble vitamins and promote cholesterol excretion."
+  },
+  {
+   "q": "Describe the pathway of bile from hepatocyte to duodenum.",
+   "marks": 5,
+   "answer": "Hepatocytes secrete bile into canaliculi. Bile flows into intrahepatic ducts, then the right and left hepatic ducts, which join to form the common hepatic duct. The cystic duct joins to form the common bile duct. Between meals the sphincter of Oddi closes and bile enters the gallbladder; after eating, cholecystokinin causes gallbladder contraction and sphincter relaxation, releasing bile into the duodenum."
+  },
+  {
+   "q": "A patient with a blocked common bile duct cannot pass bilirubin into the gut. What happens to stool colour and urobilinogen formation?",
+   "marks": 5,
+   "answer": "Stool becomes pale or clay-coloured because stercobilin is absent. Urobilinogen formation in the gut is reduced or absent, so urinary urobilinogen falls. Conjugated bilirubin instead regurgitates into blood and appears in urine, causing dark urine."
+  },
+  {
+   "q": "Name two causes of obstructive cholestasis and explain why alkaline phosphatase and gamma-glutamyl transferase rise.",
+   "marks": 5,
+   "answer": "Causes include a gallstone impacted in the common bile duct and a tumour compressing the duct. Bile duct obstruction damages biliary epithelial cells and increases ALP and GGT release; these enzymes rise because they are located in bile duct membranes and their synthesis is induced by cholestasis."
+  },
+  {
+   "q": "A patient has right upper quadrant pain after fatty meals and ultrasound shows gallstones. Explain how gallstones form and why symptoms occur after fat intake.",
+   "marks": 5,
+   "answer": "Gallstones form when bile becomes supersaturated with cholesterol or bilirubin, often with gallbladder stasis. Fat ingestion triggers cholecystokinin release, causing gallbladder contraction. A stone can impact the cystic duct, raising intraluminal pressure and causing biliary colic."
+  },
+  {
+   "q": "Outline the clinical features of cholestatic jaundice.",
+   "marks": 5,
+   "answer": "Features include yellow sclera and skin, dark urine, pale stools and pruritus. Right upper quadrant pain may occur if due to stones. Liver is often tender or enlarged. Long-standing cholestasis can cause fat-soluble vitamin deficiency, easy bruising and osteoporosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss bile formation, storage, flow and the clinical consequences of obstruction.",
+   "marks": 20,
+   "answer": "**Formation and composition (4 marks)** Bile is a watery alkaline fluid made continuously by hepatocytes. It contains about 97% water plus bile salts, phospholipids, bilirubin, cholesterol and electrolytes. Bile is secreted into canaliculi, then collected by intrahepatic bile ducts. **Storage and release (4 marks)** Between meals bile flows into the gallbladder, where water and electrolytes are absorbed and bile is concentrated. After a fatty meal, cholecystokinin is released, causing gallbladder contraction and relaxation of the sphincter of Oddi, so concentrated bile enters the duodenum to emulsify fats and aid absorption of fat-soluble vitamins. **Route of bilirubin disposal (4 marks)** Bilirubin is conjugated in hepatocytes and excreted into bile. In the gut bacteria convert it to urobilinogen; most is excreted as stercobilin, giving stool its colour, while some is reabsorbed and appears in urine. **Effects of obstruction (4 marks)** If the bile duct is blocked, conjugated bilirubin regurgitates into blood, causing jaundice with dark urine. No bilirubin reaches the gut, so urobilinogen and stercobilin fall and stools become pale. Bile salts accumulate in skin, causing pruritus. **Causes and clinical features (2 marks)** Causes include impacted gallstones, tumours and strictures. Patients may have right upper quadrant pain, tender liver and, with long-standing disease, fat-soluble vitamin deficiency and easy bruising. **Investigations and management (2 marks)** Liver tests show raised conjugated bilirubin, alkaline phosphatase and gamma-glutamyl transferase. Ultrasound detects dilated ducts and stones. Management treats the cause, such as stone removal or relief of tumour obstruction, and addresses complications such as infection and vitamin deficiency."
+  }
  ],
  "related": [
-  "Gallstone disease",
+  "Jaundice",
+  "Gallstones",
+  "Cholestasis",
+  "Typhoid fever",
   "Primary biliary cholangitis",
-  "Acute cholangitis",
-  "Fat malabsorption",
-  "Ileal resection and bile‑acid loss",
-  "Drug‑induced cholestasis",
-  "Hepatic encephalopathy",
-  "Enterohepatic circulation"
+  "Acute cholecystitis",
+  "Cirrhosis",
+  "Hepatitis"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-20",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-20",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

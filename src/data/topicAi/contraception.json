@@ -1,154 +1,517 @@
 {
  "medical": true,
+ "clinicalScope": "Contraception for people of reproductive age in East African low-resource hospitals",
+ "title": "Contraception Methods",
  "subject": "Obstetrics & gynaecology",
- "summary": "Contraception involves methods that prevent fertilisation or implantation. Clinicians must match patient goals, health status, and resource availability to choose safe, effective options.",
+ "summary": "Contraception means using methods to prevent pregnancy before it starts. Technically, these methods block fertilisation or implantation through hormones, devices, or procedures.",
  "aka": [
-  "family planning",
-  "birth control"
+  "Birth control",
+  "Family planning"
+ ],
+ "glance": [
+  {
+   "a": "Mechanism",
+   "b": "Blocks ovulation, fertilisation, or implantation"
+  },
+  {
+   "a": "Most effective",
+   "b": "Implants, intrauterine devices, sterilisation"
+  },
+  {
+   "a": "Emergency option",
+   "b": "Copper intrauterine device within five days"
+  },
+  {
+   "a": "Counselling",
+   "b": "Match efficacy, side effects, and fertility plans to patient goals"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Contraception refers to any intentional method that prevents pregnancy. Diagnosis is clinical: confirming desire to avoid conception and assessing suitability of methods.",
+   "h": "Definition and classification",
+   "p": "Contraception prevents pregnancy by blocking fertilisation or implantation. Methods are hormonal, barrier, intrauterine, or permanent.",
    "b": [
-    "Identify reproductive intent",
-    "Assess contraindications (e.g., thrombosis, uncontrolled hypertension)"
+    "Hormonal methods suppress ovulation using negative feedback on FSH and LH",
+    "Barrier methods stop sperm reaching the egg",
+    "Intrauterine devices prevent fertilisation and may impair implantation",
+    "Sterilisation blocks fallopian tubes or vas deferens permanently",
+    "Fertility awareness relies on avoiding intercourse during fertile days",
+    "Withdrawal removes the penis before ejaculation"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Not a disease, but risk of unintended pregnancy can be staged by effectiveness: perfect-use failure rates (<1% for LARC) to typical-use (>20% for withdrawal).",
+   "h": "Epidemiology",
+   "p": "People of reproductive age who wish to avoid pregnancy use contraception. Access varies by setting, cost, and supply chains.",
    "b": [
-    "High‑risk: no method or low‑effectiveness method",
-    "Moderate‑risk: pills, patches, rings",
-    "Low‑risk: IUDs, implants, sterilisation"
+    "Unmet need is common in rural East African hospitals",
+    "Stock-outs limit hormonal and intrauterine method availability",
+    "Young people face stigma when requesting contraception",
+    "Postpartum and post-abortion women need immediate options",
+    "Kenya and East Africa report high demand for injectable contraceptives",
+    "Low-resource settings prioritise long-acting reversible methods"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Failure of contraception is usually due to user error, method incompatibility, or drug interactions.",
+   "h": "Aetiology and risk factors",
+   "p": "Pregnancy risk rises when no method is used or when methods are used incorrectly. Health conditions may restrict some hormonal choices.",
    "b": [
-    "Incorrect use (missed pills, improper condom use)",
-    "Drug interactions reducing hormonal efficacy (rifampicin, antiepileptics)",
-    "Method failure (IUD expulsion, condom breakage)",
-    "Physiologic factors (obesity reducing hormonal levels)"
+    "Missed pills reduce combined hormonal contraceptive effectiveness",
+    "Incorrect condom use causes breakage or slippage",
+    "Uncontrolled hypertension raises risk with estrogen-containing methods",
+    "History of thrombosis contraindicates combined hormonal contraception",
+    "Breastfeeding affects choice and timing of hormonal methods",
+    "Certain enzyme-inducing medicines lower hormonal contraceptive levels"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present seeking advice, reporting breakthrough bleeding, or after an unintended pregnancy.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Unprotected intercourse allows sperm to meet an ovum, leading to fertilisation and possible implantation. Contraception interrupts this sequence at specific points.",
    "b": [
-    "Desire for long‑acting reversible contraception (LARC)",
-    "Concern about side‑effects",
-    "Need for emergency contraception"
+    "Hormonal suppression lowers FSH and LH, preventing follicular rupture and ovulation",
+    "Thickened cervical mucus blocks sperm passage through the cervix",
+    "Thinned endometrium reduces likelihood of implantation after fertilisation",
+    "Copper ions create a spermicidal and inflammatory environment in the uterus",
+    "Tubal occlusion prevents sperm and ovum from meeting",
+    "Vas occlusion prevents sperm from entering the ejaculate"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Testing ensures safety and informs method choice.",
+   "h": "Pathology and organ changes",
+   "p": "Contraception prevents pregnancy by blocking fertilisation or implantation. It does not change organ structure; it alters normal reproductive physiology.",
    "b": [
-    "If labs unavailable, use clinical history (e.g., known hypertension) to guide safe method selection."
-   ],
+    "Combined hormonal methods suppress FSH and LH through negative feedback on the hypothalamic-pituitary-ovarian axis.",
+    "Progestogen-only methods thicken cervical mucus, thin the endometrium and may suppress ovulation.",
+    "Copper IUDs create a spermicidal, inflammatory uterine environment that prevents fertilisation.",
+    "Barrier methods physically block sperm from reaching the cervix.",
+    "Sterilisation occludes fallopian tubes or vas deferens to prevent gamete meeting.",
+    "Organs affected: ovaries, endometrium, cervix, fallopian tubes and testes."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most users have no symptoms of disease; expected changes depend on the method chosen. Counselling should cover bleeding pattern, side effects and return to fertility.",
+   "b": [
+    "Combined pills commonly give regular, lighter withdrawal bleeding and may reduce menstrual pain.",
+    "Progestogen-only pills often cause irregular spotting or amenorrhoea.",
+    "Copper IUDs may increase menstrual bleeding and cramping, especially in the first months.",
+    "Implants and injectables frequently cause irregular bleeding or amenorrhoea.",
+    "Male condoms have no systemic effects but may reduce sensation or break.",
+    "Return to fertility is rapid after pills, patches, rings and barrier methods."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Take a reproductive history and screen for conditions that make hormonal methods unsafe. Examination is usually limited unless fitting a device.",
+   "b": [
+    "Ask about pregnancy plans, smoking, age, migraine with aura, hypertension and thromboembolic history.",
+    "Record current medications, including enzyme-inducing drugs that reduce hormonal efficacy.",
+    "Check blood pressure before combined hormonal contraception; defer if severely elevated.",
+    "Inspect for current pregnancy signs before starting any method.",
+    "Perform bimanual examination only if IUD insertion is planned or pelvic symptoms exist.",
+    "Document menstrual cycle length, bleeding amount and dysmenorrhoea."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Routine laboratory tests are not required for most contraceptive methods. Pregnancy must be excluded before starting hormonal contraception or inserting an IUD.",
    "t": [
     {
-     "a": "Pregnancy test",
-     "b": "Is patient already pregnant? Positive result excludes hormonal methods and prompts abortion care or continuation counseling."
+     "a": "Urine pregnancy test",
+     "b": "Answers whether the patient is already pregnant. Positive means defer hormonal start and IUD insertion until pregnancy status is clarified."
     },
     {
      "a": "Blood pressure measurement",
-     "b": "Is there hypertension? High BP contraindicates combined hormonal contraceptives."
+     "b": "Answers safety of combined hormonal methods. Consistently high readings contraindicate oestrogen-containing contraception."
     },
     {
-     "a": "CBC and liver function tests (if considering hormonal method)",
-     "b": "Detect anemia, thrombophilia, or hepatic disease that may affect method safety."
-    },
-    {
-     "a": "HIV, hepatitis B/C screening (low‑resource settings)",
-     "b": "Identify infections that influence choice of barrier methods and need for STI counseling."
+     "a": "Cervical screening where available",
+     "b": "Answers cervical cancer risk. It is not a prerequisite for contraception but should be offered according to local schedule."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications are rare but can be serious.",
+   "h": "Differential diagnosis",
+   "p": "Contraception prevents fertilisation or implantation. Choices depend on reproductive intent, health status and resource availability.",
    "b": [
-    "IUD perforation or expulsion",
-    "Thromboembolic events with estrogen‑containing pills",
-    "Severe allergic reaction to device material"
+    "Combined hormonal contraceptive: pill, patch or vaginal ring containing estrogen and progestogen.",
+    "Progestogen-only contraceptive: pill, implant or injectable containing progestogen alone.",
+    "Intrauterine device: copper or levonorgestrel-releasing device placed inside the uterus.",
+    "Barrier method: condom, diaphragm or cap that blocks sperm from reaching the cervix.",
+    "Fertility awareness: avoiding intercourse on fertile days identified by cycle tracking.",
+    "Permanent sterilisation: tubal occlusion or vasectomy intended to prevent future fertility."
+   ],
+   "t": [
+    {
+     "a": "Medical eligibility criteria",
+     "b": "WHO categories classify method safety by health condition; category 1 means no restriction, category 4 means do not use."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Choose method based on effectiveness, contraindications, patient preference, and resource availability.",
+   "h": "Severity and staging",
+   "p": "Risk is defined by pregnancy likelihood and method safety in individual health conditions. Higher effectiveness means lower typical-use failure.",
    "b": [
-    "Long‑acting reversible contraception (copper IUD, hormonal IUD, implant) – highest efficacy, minimal user dependence.",
-    "Combined oral contraceptives – useful when estrogen not contraindicated; avoid in smokers >35, hypertension, migraine with aura.",
-    "Progestogen‑only pills/injectables – safe in hypertension, breastfeeding; watch for irregular bleeding.",
-    "Barrier methods (condoms, diaphragm) – add STI protection; use when hormonal methods unsuitable.",
-    "Emergency contraception – copper IUD up to 5 days; oral levonorgestrel up to 3 days if IUD unavailable."
+    "High-risk: no method or low-effectiveness method such as withdrawal or sporadic condom use.",
+    "Moderate-risk: combined pill, progestogen-only pill, patch or ring with typical-use failure.",
+    "Low-risk: copper IUD, hormonal IUD, implant or sterilisation with very low typical-use failure.",
+    "Emergency contraception: copper IUD within five days after unprotected intercourse.",
+    "Unmet need: sexually active person not wanting pregnancy but using no effective method."
+   ],
+   "t": [
+    {
+     "a": "WHO medical eligibility category",
+     "b": "Category 1 unrestricted, category 2 advantages outweigh risks, category 3 risks usually outweigh advantages, category 4 unacceptable health risk."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑evaluate method tolerance, side‑effects, and reproductive goals at 3‑month intervals, then annually.",
+   "h": "Management, step by step",
+   "p": "Assess pregnancy intent, screen contraindications, counsel on effectiveness and side effects, then offer the chosen method.",
    "b": [
-    "Check blood pressure after 1 month on combined pills",
-    "Inspect IUD strings at each visit",
-    "Provide counseling on STI prevention and dual‑method use"
+    "Ask about pregnancy plans, menstrual pattern, smoking, hypertension, migraine, thrombosis and current medications.",
+    "Exclude pregnancy before starting hormonal methods unless criteria for immediate start are met.",
+    "Counsel that IUDs and implants are most effective, pills require daily use, and condoms also reduce sexually transmitted infections.",
+    "Offer copper IUD for emergency contraception up to five days after unprotected intercourse.",
+    "Provide follow-up to check bleeding changes, blood pressure, side effects and continuing method satisfaction."
+   ],
+   "t": [
+    {
+     "a": "Pregnancy test",
+     "b": "Negative result permits method initiation; positive result requires pregnancy care rather than contraception."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic contraceptive failure or side‑effects.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Hormonal contraceptives act through the hypothalamic-pituitary-ovarian axis and local cervical and endometrial effects.",
    "b": [
-    "Polycystic ovary syndrome – irregular bleeding may be mistaken for hormonal method side‑effect",
-    "Pregnancy – must be ruled out before starting hormonal contraception",
-    "Menstrual disorders – breakthrough bleeding is common with progestogen‑only methods"
+    "Combined estrogen-progestogen: suppresses FSH and LH to prevent ovulation, thickens cervical mucus and thins endometrium.",
+    "Progestogen-only: thickens cervical mucus, thins endometrium and may suppress ovulation depending on dose and route.",
+    "Copper IUD: releases copper ions that are toxic to sperm and ova and prevent fertilisation; not a drug.",
+    "Absorption varies: oral tablets undergo first-pass metabolism, implants and injectables provide slow systemic release.",
+    "Metabolism mainly hepatic via cytochrome P450; enzyme inducers can reduce hormonal contraceptive effectiveness.",
+    "Adverse effects include irregular bleeding, breast tenderness, nausea, mood changes and rare venous thrombosis with estrogen.",
+    "Contraindications include uncontrolled hypertension, thrombosis risk, migraine with aura and breast cancer for hormonal methods.",
+    "Interactions include rifampicin, some antiepileptics and St John's wort reducing hormone levels.",
+    "Monitor blood pressure, bleeding pattern, weight, mood and symptoms of thrombosis or liver disease."
+   ],
+   "t": [
+    {
+     "a": "Copper IUD",
+     "b": "Non-hormonal emergency contraception effective up to five days after unprotected intercourse and provides long-term contraception."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal or abnormal.",
+   "h": "Complications and red flags",
+   "p": "Contraception prevents pregnancy by blocking fertilisation or implantation. Hormonal methods suppress ovulation, thicken cervical mucus and thin the endometrium; copper IUDs impair sperm and egg function.",
    "b": [
-    "Early pregnancy test may be negative if performed too soon; repeat in 48 h if suspicion remains",
-    "Blood pressure measured in a noisy environment may overestimate hypertension, leading to unnecessary avoidance of estrogen"
+    "Combined hormonal contraception raises venous thromboembolism risk; assess leg pain, chest pain or breathlessness urgently.",
+    "Progestogen-only methods may cause irregular bleeding; heavy or prolonged bleeding needs assessment.",
+    "Copper IUD insertion can cause uterine perforation; severe pelvic pain or missing strings requires urgent review.",
+    "IUD use with undiagnosed pelvic infection raises risk of pelvic inflammatory disease; fever and lower abdominal pain are red flags.",
+    "Sterilisation is effectively permanent; regret is more common in young people and after childbirth or abortion.",
+    "Emergency copper IUD must be inserted within five days of unprotected intercourse to remain effective."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Method safety depends on age, reproductive plans, breastfeeding status, comorbidities and infection risk. Individual counselling improves continuation and prevents unintended pregnancy.",
+   "b": [
+    "Pregnancy: contraception is not needed; start a chosen method soon after delivery or abortion to prevent rapid repeat pregnancy.",
+    "Breastfeeding: progestogen-only methods are preferred in the first six weeks; combined estrogen methods may reduce milk supply.",
+    "Newborns and children: no contraception is indicated; discuss puberty and future options at appropriate adolescent visits.",
+    "Older people: continue contraception until one year after menopause if over 50, or two years after menopause if under 50.",
+    "Kidney disease: most hormonal methods are safe; avoid combined pills with severe hypertension or vascular disease.",
+    "Liver disease: avoid combined hormonal contraception in active or severe liver disease; progestogen-only methods may be used with caution.",
+    "HIV: most methods are safe; use condoms additionally to reduce HIV and other sexually transmitted infection transmission."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention means avoiding unintended pregnancy through effective contraception. Secondary prevention involves early detection of method failure or complications. Tertiary prevention limits harm from complications such as thrombosis or infection.",
+   "b": [
+    "Primary prevention: counsel on efficacy, menstrual effects, return to fertility and personal or cultural preferences before method choice.",
+    "Secondary prevention: review new users after three months for bleeding, side effects and correct use; check blood pressure with combined methods.",
+    "Tertiary prevention: manage thromboembolism, infection or device complications promptly and remove the offending method if needed.",
+    "Vaccination: human papillomavirus vaccination prevents cervical cancer and is independent of contraceptive choice.",
+    "Screening: continue cervical screening according to national intervals regardless of contraceptive method.",
+    "Public health: provide free or low-cost methods, train non-specialist staff, and integrate contraception with post-abortion and postnatal care."
+   ],
+   "t": [
+    {
+     "a": "Copper IUD as emergency contraception",
+     "b": "Insert within five days of unprotected intercourse; highly effective and then provides ongoing contraception."
+    },
+    {
+     "a": "Combined hormonal contraception contraindications",
+     "b": "Avoid with thrombosis, uncontrolled hypertension, migraine with aura, breast cancer or severe liver disease."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain after IUD insertion (possible perforation)",
-  "Sudden unilateral leg swelling or chest pain (possible thromboembolism)",
-  "Heavy vaginal bleeding not controlled with tampon or medication"
+  "Heavy bleeding soaking one pad per hour for two or more hours",
+  "Severe lower abdominal pain",
+  "Missed period with positive pregnancy test",
+  "Chest pain with shortness of breath",
+  "Severe headache with visual changes",
+  "Swollen painful leg with redness",
+  "Yellow eyes or skin"
  ],
  "faq": [
   {
-   "q": "Can I use hormonal contraception while breastfeeding?",
-   "a": "Progestogen‑only methods are safe; combined estrogen‑containing pills are avoided until 6 weeks postpartum."
+   "q": "What is contraception?",
+   "a": "Methods that prevent fertilisation or implantation."
   },
   {
-   "q": "Is the copper IUD safe for emergency contraception?",
-   "a": "Yes, it can be inserted up to 5 days after unprotected intercourse and provides ongoing contraception."
+   "q": "Can an intrauterine device be used after unprotected sex?",
+   "a": "Yes, the copper intrauterine device can be used up to five days after unprotected sex."
   },
   {
-   "q": "What method is best for a woman with uncontrolled hypertension?",
-   "a": "Non‑estrogen options such as progestogen‑only pills, injectables, implants, or IUDs are preferred."
+   "q": "Does stopping contraception delay return to fertility?",
+   "a": "Most methods allow prompt return to fertility after stopping."
+  },
+  {
+   "q": "What should counselling cover?",
+   "a": "Efficacy, side effects, menstrual changes, return to fertility, and personal or cultural preferences."
+  },
+  {
+   "q": "Which methods are most effective?",
+   "a": "Intrauterine devices, implants, and sterilisation."
+  },
+  {
+   "q": "What do hormonal methods do?",
+   "a": "Suppress ovulation, thicken cervical mucus, and thin the endometrium."
   }
  ],
  "exam": [
-  "List three long‑acting reversible contraceptive methods and their primary mechanisms of action.",
-  "Explain how you would assess a patient for suitability of combined oral contraceptives.",
-  "Describe the steps and contraindications for using a copper IUD as emergency contraception."
+  "What should be assessed before starting contraception? — Reproductive intent, medical history, contraindications such as thrombosis or uncontrolled hypertension, and patient preferences.",
+  "How do combined hormonal contraceptives prevent pregnancy? — Negative feedback on FSH and LH suppresses ovulation, cervical mucus thickens, and the endometrium thins.",
+  "Why is a copper intrauterine device preferred for emergency contraception? — It is the only intrauterine device used for emergency contraception and can be inserted up to five days after unprotected sex.",
+  "What should post-abortion care include? — Management of complications, contraception counselling, future fertility advice, recurrence risk discussion, and postoperative care.",
+  "Which methods have the lowest failure risk? — Intrauterine devices, implants, and sterilisation.",
+  "What should be checked before valproate in a person of childbearing potential? — Liver function tests, full blood count and platelets, pregnancy test, and contraception counselling.",
+  "What are common side effects of hormonal contraception? — Irregular bleeding, breast tenderness, nausea, headache, and mood changes.",
+  "When should combined hormonal contraception be avoided? — In people with thrombosis risk or uncontrolled hypertension.",
+  "How is contraceptive effectiveness categorised? — High risk: no method or low-effectiveness method; moderate risk: pills, patches, rings; low risk: intrauterine devices, implants, sterilisation.",
+  "What should be discussed after an abortion? — Future fertility, contraception options, recurrence risk, and postoperative care."
+ ],
+ "mcqs": [
+  {
+   "q": "A woman requests emergency contraception five days after unprotected intercourse. Which method is recommended?",
+   "o": [
+    "Copper intrauterine device",
+    "Levonorgestrel pill",
+    "Combined oral contraceptive pill",
+    "Progesterone-only pill",
+    "Barrier method only"
+   ],
+   "a": 0,
+   "e": "The copper IUD is the recommended emergency contraceptive up to five days after unprotected intercourse. Hormonal pills are not the specified method in this setting."
+  },
+  {
+   "q": "How do combined hormonal contraceptives primarily prevent pregnancy?",
+   "o": [
+    "Suppress ovulation through negative feedback on FSH and LH",
+    "Destroy sperm in the vagina",
+    "Thicken the myometrium",
+    "Induce immediate menstruation",
+    "Block fallopian tubes permanently"
+   ],
+   "a": 0,
+   "e": "Combined hormonal contraceptives suppress ovulation by negative feedback on FSH and LH, thicken cervical mucus, and thin the endometrium. They do not destroy sperm or block tubes."
+  },
+  {
+   "q": "Which finding is a contraindication to combined hormonal contraception?",
+   "o": [
+    "Uncontrolled hypertension",
+    "Mild headache",
+    "Occasional nausea",
+    "Regular menstrual cycles",
+    "Nulliparity"
+   ],
+   "a": 0,
+   "e": "Uncontrolled hypertension is a contraindication because combined hormonal contraception increases cardiovascular risk. Mild headache, occasional nausea, regular cycles, and nulliparity are not contraindications."
+  },
+  {
+   "q": "A patient wants the most effective reversible contraception available. Which category should be recommended?",
+   "o": [
+    "IUDs and implants",
+    "Combined pills",
+    "Male condoms",
+    "Fertility awareness",
+    "Withdrawal"
+   ],
+   "a": 0,
+   "e": "IUDs and implants are low-risk, highly effective reversible methods. Pills, condoms, fertility awareness, and withdrawal depend more on correct use and are less effective."
+  },
+  {
+   "q": "What should contraception counselling include?",
+   "o": [
+    "Efficacy, side-effects, menstrual impact, return to fertility, and preferences",
+    "Only cost and availability",
+    "Only efficacy",
+    "Only side-effects",
+    "Only return to fertility"
+   ],
+   "a": 0,
+   "e": "Counselling must cover efficacy, side-effects, menstrual pattern impact, return to fertility, and personal or cultural preferences. Focusing on one domain is incomplete."
+  },
+  {
+   "q": "When should contraception be discussed after an abortion?",
+   "o": [
+    "During post-abortion care",
+    "Only at the next annual visit",
+    "Only if pregnancy recurs",
+    "Only after one year",
+    "Never unless requested"
+   ],
+   "a": 0,
+   "e": "Contraception should be discussed during post-abortion care, along with future fertility and recurrence risk. Delaying discussion increases risk of repeat unintended pregnancy."
+  },
+  {
+   "q": "A woman requests emergency contraception five days after unprotected intercourse. Which method is recommended?",
+   "o": [
+    "Copper intrauterine device",
+    "Combined oral contraceptive pill",
+    "Progestogen-only pill",
+    "Male condom",
+    "Diaphragm"
+   ],
+   "a": 0,
+   "e": "The copper IUD is the recommended emergency contraceptive up to five days after unprotected intercourse. Oral pills are not the recommended method in this setting."
+  },
+  {
+   "q": "A breastfeeding woman at six weeks postpartum wants contraception. Which method is appropriate?",
+   "o": [
+    "Progestogen-only implant",
+    "Combined oral contraceptive pill",
+    "Copper intrauterine device",
+    "Both progestogen-only implant and copper intrauterine device",
+    "No method until breastfeeding stops"
+   ],
+   "a": 3,
+   "e": "Both the progestogen-only implant and copper IUD are suitable during breastfeeding. Combined hormonal methods are generally avoided in early postpartum breastfeeding."
+  },
+  {
+   "q": "A woman using a combined oral contraceptive pill misses two active pills in week one and has unprotected intercourse. What should she do?",
+   "o": [
+    "Take two pills immediately and continue the pack",
+    "Take one pill immediately and continue the pack",
+    "Stop the pack and wait for the next period",
+    "Start a new pack immediately without a break",
+    "Use no further action"
+   ],
+   "a": 1,
+   "e": "After missing two pills in week one, take one pill as soon as remembered and continue the pack; additional contraceptive precautions are advised. Doubling doses is not standard."
+  },
+  {
+   "q": "Which statement best describes how combined hormonal contraception prevents pregnancy?",
+   "o": [
+    "Suppresses ovulation by negative feedback on FSH and LH",
+    "Kills sperm in the vagina",
+    "Destroys the endometrium permanently",
+    "Blocks the fallopian tubes",
+    "Induces menopause"
+   ],
+   "a": 0,
+   "e": "Combined hormonal contraception suppresses ovulation through negative feedback on FSH and LH, thickens cervical mucus, and thins the endometrium. It does not kill sperm or block tubes."
+  },
+  {
+   "q": "A woman with a history of deep vein thrombosis requests contraception. Which method should be avoided?",
+   "o": [
+    "Combined oral contraceptive pill",
+    "Copper intrauterine device",
+    "Progestogen-only implant",
+    "Male condom",
+    "Diaphragm"
+   ],
+   "a": 0,
+   "e": "Combined hormonal contraception increases thrombotic risk and should be avoided in women with previous deep vein thrombosis. Non-hormonal or progestogen-only options are safer."
+  },
+  {
+   "q": "A woman requests contraception and wants the most effective reversible method. Which should be offered?",
+   "o": [
+    "Copper intrauterine device",
+    "Combined oral contraceptive pill",
+    "Male condom",
+    "Withdrawal",
+    "Calendar method"
+   ],
+   "a": 0,
+   "e": "IUDs and implants are highly effective long-acting reversible contraceptives. Pills, condoms, withdrawal, and calendar methods rely more on correct use and are less effective."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 28-year-old woman requests emergency contraception five days after unprotected intercourse. Which method is recommended and what is the time limit?",
+   "marks": 5,
+   "answer": "Copper intrauterine device is recommended. It can be inserted up to five days after unprotected intercourse. It prevents fertilisation or implantation. It also provides ongoing contraception. Fertility returns promptly after removal."
+  },
+  {
+   "q": "List five key points to cover when counselling a patient about contraception.",
+   "marks": 5,
+   "answer": "Efficacy of the method. Common side-effects. Expected effect on menstrual bleeding pattern. Time to return to fertility after stopping. Personal, cultural or religious preferences."
+  },
+  {
+   "q": "A woman using combined hormonal contraception asks how it prevents pregnancy. Name three mechanisms.",
+   "marks": 5,
+   "answer": "Suppression of ovulation through negative feedback on FSH and LH. Thickening of cervical mucus to block sperm entry. Thinning of the endometrium to reduce implantation potential."
+  },
+  {
+   "q": "Name two absolute contraindications to combined hormonal contraception.",
+   "marks": 5,
+   "answer": "History of venous thromboembolism. Uncontrolled hypertension."
+  },
+  {
+   "q": "A breastfeeding woman wants contraception six weeks postpartum. Which method avoids reducing milk supply?",
+   "marks": 5,
+   "answer": "Progestogen-only methods or copper intrauterine device. Combined oestrogen-containing contraception may reduce milk production and is generally avoided in early breastfeeding."
+  },
+  {
+   "q": "A woman requests contraception immediately after a surgical abortion. When can an intrauterine device be inserted?",
+   "marks": 5,
+   "answer": "Immediately after the abortion if there is no infection or uterine perforation. It provides immediate contraception. Confirm she is not pregnant from a new act of intercourse."
+  },
+  {
+   "q": "Compare the pregnancy risk ranking of contraceptive methods from highest to lowest.",
+   "marks": 5,
+   "answer": "Highest risk: no method or low-effectiveness methods such as condoms alone. Moderate risk: combined pills, patches and rings. Lowest risk: intrauterine devices, implants and sterilisation."
+  },
+  {
+   "q": "A 35-year-old smoker with migraine with aura requests combined hormonal contraception. Is it safe?",
+   "marks": 5,
+   "answer": "No. Combined hormonal contraception is contraindicated because migraine with aura and smoking both increase stroke risk. Offer progestogen-only pill, implant, injectable or copper intrauterine device instead."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the principles of contraceptive counselling, available methods in low-resource settings, and how to choose a method for an individual patient.",
+   "marks": 20,
+   "answer": "**Assessment of reproductive intent and risk (4 marks)** Begin by asking whether the patient wishes to avoid pregnancy, delay pregnancy, or space births. Record obstetric and medical history, including hypertension, thromboembolic disease, migraine, current breastfeeding, smoking and possible pregnancy. Perform examination only when clinically indicated. Exclude pregnancy before starting a method when there is any doubt. **Counselling content (4 marks)** Explain expected efficacy, common side-effects, likely changes in menstrual bleeding, and the expected time to return to fertility after stopping. Discuss protection against sexually transmitted infections, noting that only condoms reduce infection risk. Explore personal, cultural and religious preferences and confirm the patient can return for removal or side-effect problems. **Methods available in low-resource settings (4 marks)** Copper intrauterine device provides long-acting, highly effective contraception and can be used for emergency contraception up to five days after unprotected intercourse. Progestogen-only pills, implants and injectables avoid oestrogen and are suitable for breastfeeding women. Male and female condoms are widely available and protect against sexually transmitted infections. Sterilisation is appropriate for patients certain they want no more children. **Matching method to patient (4 marks)** Choose long-acting reversible contraception such as intrauterine devices or implants for patients who want highly effective, low-maintenance protection. Use progestogen-only methods for breastfeeding women, women with migraine with aura, or those with contraindications to oestrogen. Avoid combined hormonal contraception in women with uncontrolled hypertension, thromboembolic disease, or smoking with migraine with aura. **Follow-up and complications (4 marks)** Arrange review for bleeding changes, pain, missing threads, or suspected expulsion. Manage infection promptly and remove the device if pregnancy occurs. Counsel after abortion or miscarriage about future fertility, recurrence risk and immediate contraception. Reinforce that incorrect use, especially missed pills, is the commonest cause of failure."
+  }
  ],
  "related": [
-  "Sexually transmitted infections",
-  "Abnormal uterine bleeding",
-  "Pregnancy testing",
-  "Post‑abortion care",
-  "Fertility counseling",
-  "Menopause management"
+  "Combined oral contraceptive pill",
+  "Progestogen-only pill",
+  "Copper intrauterine device",
+  "Hormonal intrauterine device",
+  "Contraceptive implant",
+  "Male condom",
+  "Female sterilisation",
+  "Male sterilisation"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

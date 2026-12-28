@@ -1,167 +1,500 @@
 {
  "medical": true,
- "title": "Pertussis (Whooping Cough)",
+ "clinicalScope": "Pertussis (whooping cough) in children, especially infants in East African low-resource hospitals",
+ "title": "Pertussis in Paediatrics",
  "subject": "Paediatrics",
- "summary": "Pertussis is a highly contagious bacterial infection causing paroxysmal cough, especially in infants. Diagnosis relies on clinical pattern and confirmatory PCR or culture; severity ranges from mild cough to life‑threatening apnea. Management combines macrolide antibiotics and supportive care.",
+ "summary": "Pertussis is a highly contagious bacterial chest infection that causes long bouts of coughing, often with a whooping sound and vomiting after coughing. It is caused by Bordetella pertussis and can be dangerous in young infants. Diagnosis uses clinical features plus PCR or culture, and treatment is a macrolide antibiotic with supportive care.",
  "aka": [
   "Whooping cough",
-  "Bordetella pertussis infection"
+  "100-day cough"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Bordetella pertussis"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets from person to person"
+  },
+  {
+   "a": "Key test",
+   "b": "Nasopharyngeal PCR or culture"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Macrolide antibiotic such as azithromycin"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pertussis is infection with Bordetella pertussis, characterised by a prolonged cough with paroxysms, inspiratory whoop, and post‑tussive vomiting. Diagnosis is clinical, supported by PCR or culture from nasopharyngeal swab.",
+   "h": "Definition and classification",
+   "p": "Pertussis is an acute bacterial infection of the respiratory tract caused by Bordetella pertussis. It is classified by illness duration and severity into mild, moderate and severe disease.",
    "b": [
-    "Clinical case definition: cough ≥2 weeks, paroxysms, inspiratory whoop, or post‑tussive vomiting.",
-    "PCR: >90% sensitivity in first 2 weeks; culture: gold standard but low yield after 2 weeks."
+    "Clinical case definition: cough lasting 2 weeks or more with paroxysms, inspiratory whoop, or vomiting after coughing.",
+    "Mild disease: cough under 2 weeks, no apnoea, feeding well.",
+    "Moderate disease: cough 2 to 4 weeks, occasional apnoea, mild oxygen desaturation.",
+    "Severe disease: cough over 4 weeks, frequent apnoea, marked desaturation, or need for oxygen.",
+    "Infants under 6 months may not whoop and may present with apnoea or cyanosis.",
+    "Classic illness has three stages: catarrhal, paroxysmal and convalescent."
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "b": [
+    "It spreads through respiratory droplets when an infected person coughs or sneezes.",
+    "Unimmunised or partially immunised infants are at highest risk of severe disease.",
+    "Household contacts and adolescents with waning immunity can transmit infection to infants.",
+    "Pertussis occurs worldwide and outbreaks happen when immunisation coverage falls.",
+    "In Kenya and East Africa, pentavalent vaccine is given at 6, 10 and 14 weeks, yet pertussis remains an important cause of prolonged cough in children.",
+    "Risk factors include incomplete vaccination, young age, crowded households and close contact with a coughing adult."
+   ]
+  },
+  {
+   "h": "Cause: the organism and its structure",
+   "p": "Bordetella pertussis is a small Gram-negative coccobacillus that infects the human respiratory epithelium.",
+   "b": [
+    "It is an obligate human pathogen with no animal or environmental reservoir.",
+    "It produces pertussis toxin, adenylate cyclase toxin, filamentous haemagglutinin and pertactin.",
+    "Pertussis toxin disrupts immune cell signalling and causes prolonged cough and lymphocytosis.",
+    "Filamentous haemagglutinin and pertactin help the bacterium attach to respiratory ciliated cells.",
+    "Adenylate cyclase toxin impairs phagocyte function and local immune clearance.",
+    "The organism is fastidious and grows best on special media such as Bordet-Gengou agar."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "After inhalation, Bordetella pertussis attaches to ciliated respiratory epithelial cells and releases toxins that damage the airway.",
+   "b": [
+    "Attachment damages cilia and impairs mucociliary clearance, causing persistent mucus and cough.",
+    "Pertussis toxin suppresses local immune responses, allowing bacterial survival and causing systemic lymphocytosis.",
+    "Airway inflammation and mucus plugging trigger paroxysmal coughing spells.",
+    "During paroxysms, rapid repeated coughing expels air, followed by a sharp inspiratory whoop as air re-enters.",
+    "Coughing can raise abdominal pressure and trigger vomiting immediately after a paroxysm.",
+    "Severe airway obstruction and mucus plugging can cause apnoea, cyanosis or respiratory failure in young infants."
    ],
    "t": [
     {
      "a": "Nasopharyngeal PCR",
-     "b": "Confirms Bordetella pertussis; positive result confirms diagnosis, negative early does not rule out."
-    },
-    {
-     "a": "Culture on Bordet‑Gengou medium",
-     "b": "Definitive identification; positive after 2‑3 weeks confirms infection."
-    },
-    {
-     "a": "Serology (IgG to pertussis toxin)",
-     "b": "Detects recent infection; useful after 3 weeks when PCR may be negative."
+     "b": "Marked lymphocytosis supports pertussis, especially in infants."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is staged by cough duration and complications, especially in infants <6 months.",
+   "h": "Pathology and organ changes",
+   "p": "Pertussis is a bacterial infection of the respiratory tract caused by Bordetella pertussis. It mainly affects the trachea and bronchi.",
    "b": [
-    "Mild: cough <2 weeks, no apnea, feeding well.",
-    "Moderate: cough 2‑4 weeks, occasional apnea, mild desaturation.",
-    "Severe: cough >4 weeks, frequent apnea, hypoxia, weight loss, or pulmonary hypertension."
+    "Bordetella pertussis is a Gram-negative coccobacillus that spreads by respiratory droplets and infects humans only.",
+    "The bacteria bind to ciliated respiratory epithelial cells using adhesins such as filamentous haemagglutinin and pertussis toxin.",
+    "Pertussis toxin and adenylate cyclase toxin paralyse cilia, increase mucus, and cause local inflammation without invading the bloodstream.",
+    "Grossly the trachea and bronchi show mucosal hyperaemia and thick sticky mucus.",
+    "Microscopically there is lymphocytic infiltration, epithelial necrosis, and loss of cilia.",
+    "The lungs are affected secondarily by mucus plugging and atelectasis; the heart and other organs are not primarily involved."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Pertussis is caused by Bordetella pertussis; in low‑resource settings co‑infection or mimics must be considered.",
+   "h": "Clinical features and stages",
+   "p": "Pertussis has three stages: catarrhal, paroxysmal, and convalescent. Infants may present with apnoea rather than cough.",
    "b": [
-    "Primary: Bordetella pertussis infection (most common).",
-    "Secondary mimics: viral bronchiolitis, Mycoplasma pneumoniae, Chlamydophila pneumoniae.",
-    "Co‑factors that worsen outcome: HIV infection, malnutrition, prematurity, lack of vaccination."
+    "Catarrhal stage lasts one to two weeks with runny nose, mild fever, and irritating cough resembling a common cold.",
+    "Paroxysmal stage follows with repeated coughing spasms, an inspiratory whoop, and vomiting after coughing.",
+    "Coughing paroxysms often occur at night and may cause cyanosis or exhaustion in young infants.",
+    "Convalescent stage features a gradually decreasing cough over weeks to months.",
+    "Infants under six months may have apnoea, poor feeding, and no whoop, making diagnosis easy to miss.",
+    "Complications include pneumonia, seizures from hypoxia, encephalopathy, and death, especially in young infants."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The classic course has three phases: catarrhal, paroxysmal, and convalescent.",
+   "h": "History and examination",
+   "p": "Ask about cough duration, paroxysms, whoop, post-tussive vomiting, apnoea, feeding, immunisation status, and contacts.",
    "b": [
-    "Catarrhal (1‑2 weeks): mild rhinorrhea, low‑grade fever, occasional cough.",
-    "Paroxysmal (2‑6 weeks): violent coughing fits, inspiratory whoop, post‑tussive vomiting, possible apnea in infants.",
-    "Convalescent (weeks‑months): cough persists but less severe; may be triggered by infections or irritants."
+    "A clinical case definition is cough lasting two weeks or more with paroxysms, inspiratory whoop, or post-tussive vomiting.",
+    "Ask about pentavalent or DTP immunisation at six, ten, and fourteen weeks and any missed doses.",
+    "Examine for fever, tachypnoea, chest indrawing, cyanosis, and post-cough vomiting.",
+    "Listen for an inspiratory whoop after a paroxysm, though it may be absent in infants.",
+    "Check oxygen saturation if available; low saturation indicates severe disease.",
+    "Assess hydration and feeding because vomiting and poor intake can cause dehydration."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the pathogen and assess complications.",
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is mainly clinical; laboratory tests confirm the organism and assess severity.",
+   "b": [
+    "Collect nasopharyngeal swabs early, ideally before antibiotics, for best PCR and culture yield.",
+    "PCR is preferred after the catarrhal stage because culture sensitivity falls rapidly.",
+    "A white blood cell count of 20,000 cells per microlitre or more with lymphocytosis supports severe disease.",
+    "Chest X-ray is not needed routinely; use it when pneumonia is suspected.",
+    "Repeat testing after antibiotics is not recommended to decide cure."
+   ],
+   "t": [
+    {
+     "a": "Nasopharyngeal swab for Bordetella pertussis PCR",
+     "b": "Answers whether Bordetella pertussis DNA is present. Positive result supports pertussis; sensitivity is highest in the first two weeks of cough."
+    },
+    {
+     "a": "Nasopharyngeal culture on Bordet-Gengou medium",
+     "b": "Answers whether live Bordetella pertussis grows. Culture is the reference standard but yield falls after two weeks and results take days."
+    },
+    {
+     "a": "White blood cell count with differential",
+     "b": "Answers whether there is marked lymphocytosis. A count of 20,000 cells per microlitre or more with lymphocytes predominating supports severe pertussis."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Answers whether pneumonia or atelectasis is present. It may show perihilar infiltrates or opacity but is often normal in uncomplicated pertussis."
+    },
+    {
+     "a": "Pulse oximetry",
+     "b": "Answers whether oxygen saturation is low. Saturation below 90% indicates significant respiratory compromise and need for urgent care."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Pertussis is a highly contagious bacterial infection caused by Bordetella pertussis, producing paroxysmal cough, inspiratory whoop, and post-tussive vomiting. In East African low-resource settings, confirm the diagnosis before treating other causes of prolonged cough.",
+   "b": [
+    "Viral bronchiolitis causes wheeze and cough in infants but lacks paroxysms, whoop, and post-tussive vomiting.",
+    "Tuberculosis causes chronic cough, weight loss, and night sweats; pertussis is acute and paroxysmal.",
+    "Asthma causes recurrent wheeze and nocturnal cough but not post-tussive vomiting or whoop.",
+    "Foreign body aspiration causes sudden cough and wheeze; history helps distinguish it.",
+    "Pneumonia causes fever and focal chest signs; pertussis chest is usually clear between paroxysms."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Excludes pneumonia or foreign body; often normal in pertussis."
+    },
+    {
+     "a": "Sputum or nasopharyngeal PCR",
+     "b": "Confirms Bordetella pertussis DNA; best in first two weeks of cough."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Isolate the child to limit spread and assess feeding, breathing, and apnoea risk. Start a macrolide early and give oxygen and nutrition support as needed.",
+   "b": [
+    "Give a macrolide antibiotic to reduce infectivity and, if early, modify illness.",
+    "Isolate for five days after starting antibiotics or 21 days from cough onset if untreated.",
+    "Monitor infants for apnoea; use apnoea monitoring where available.",
+    "Give oxygen if oxygen saturation falls below the local acceptable threshold.",
+    "Support feeding with small frequent feeds or nasogastric feeds if the infant tires.",
+    "Refer severe cases with apnoea, cyanosis, or respiratory distress to higher-level care."
+   ],
+   "t": [
+    {
+     "a": "Nasopharyngeal swab for PCR or culture",
+     "b": "Confirms Bordetella pertussis; culture is gold standard but slow, PCR is faster."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Macrolides are first-line treatment for Bordetella pertussis and for post-exposure prophylaxis of close contacts. They act mainly by inhibiting bacterial protein synthesis.",
+   "b": [
+    "Azithromycin blocks bacterial 50S ribosomal subunit, stopping protein synthesis.",
+    "Azithromycin is absorbed orally, widely distributed, metabolised in the liver, and eliminated in bile.",
+    "Important adverse effects include nausea, vomiting, diarrhoea, and rare QT prolongation.",
+    "Contraindicated in known macrolide hypersensitivity; use caution with severe liver disease.",
+    "Azithromycin interacts with drugs that prolong QT and with some antacids.",
+    "Monitor liver function, hearing, cardiac rhythm, and clinical response to therapy."
+   ],
+   "t": [
+    {
+     "a": "Azithromycin",
+     "b": "First-line macrolide for pertussis treatment and prophylaxis."
+    },
+    {
+     "a": "Erythromycin",
+     "b": "Alternative macrolide; more gastrointestinal upset and more drug interactions."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Infants under six months are at highest risk of severe pertussis and death. Watch for apnoea, pneumonia, seizures, and encephalopathy.",
+   "b": [
+    "Apnoea is a major cause of death in young infants and may occur without cough.",
+    "Secondary bacterial pneumonia can cause fever, tachypnoea, and chest signs.",
+    "Severe cough can cause subconjunctival haemorrhage, rib fracture, or pneumothorax.",
+    "Hypoxia and severe coughing may lead to seizures or encephalopathy.",
+    "Dehydration and weight loss result from vomiting and poor feeding.",
+    "Red flags: apnoea, cyanosis, respiratory distress, poor feeding, lethargy, or seizures."
+   ],
    "t": [
     {
      "a": "Pulse oximetry",
-     "b": "Detects hypoxia during cough spells; low SpO2 (<92%) signals severe disease."
+     "b": "Detects hypoxaemia during or after paroxysms; guides oxygen therapy."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Identifies pneumonia or atelectasis; may be normal in pure pertussis."
-    },
-    {
-     "a": "Complete blood count",
-     "b": "Leukocytosis with lymphocytosis (>70% lymphocytes) supports pertussis."
+     "a": "Chest X-ray",
+     "b": "Identifies secondary pneumonia or complications such as pneumothorax."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications are most common in infants and unvaccinated children.",
+   "h": "Mother, baby and child",
+   "p": "Pertussis is a highly contagious bacterial infection causing severe coughing fits, especially dangerous in young infants. It spreads through droplets and can lead to apnoea, pneumonia, and death in newborns.",
    "b": [
-    "Apnea lasting >20 seconds or recurrent episodes.",
-    "Severe hypoxia requiring supplemental oxygen or ventilation.",
-    "Secondary bacterial pneumonia.",
-    "Pulmonary hypertension leading to right‑heart failure."
+    "Pregnancy: maternal vaccination passes antibodies to the fetus, protecting the newborn before infant immunisation begins.",
+    "Breastfeeding: breast milk offers some antibodies but does not prevent pertussis; immunisation remains essential.",
+    "Newborns: highest risk of apnoea, cyanosis, pneumonia, and death; often lack a typical whoop.",
+    "Children: paroxysmal cough with inspiratory whoop and vomiting after coughing fits; cough may last weeks.",
+    "Older people: usually milder prolonged cough but can transmit infection to vulnerable infants.",
+    "HIV: severe disease and higher mortality risk in exposed or infected infants; manage according to standard supportive care."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the organism early and support the airway and nutrition.",
+   "h": "Prevention and control",
+   "p": "Prevention relies on immunisation, early case detection, and limiting spread to protect infants too young to be fully vaccinated. Public health measures include isolation, contact tracing, and outbreak reporting.",
    "b": [
-    "Macrolide antibiotics (azithromycin or erythromycin) to eradicate Bordetella; chosen for activity and safety in infants.",
-    "Avoid fluoroquinolones in children due to cartilage toxicity.",
-    "Supportive care: humidified air, suction of secretions, monitor oxygen saturation.",
-    "Nutritional support: small, frequent feeds; consider nasogastric feeding if vomiting interferes with intake."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Close monitoring for at least 48 h after starting antibiotics; vaccinate contacts.",
-   "b": [
-    "Repeat pulse oximetry after 24 h; ensure SpO2 ≥ 94% on room air.",
-    "Give DTaP booster to children ≥6 months and Tdap to pregnant women in third trimester.",
-    "Prophylactic macrolide for household contacts within 21 days of index case."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several respiratory illnesses mimic pertussis, especially in low‑resource settings.",
-   "b": [
-    "Viral bronchiolitis: wheeze dominant, no whoop, usually RSV.",
-    "Asthma exacerbation: reversible wheeze, triggers differ, no lymphocytosis.",
-    "Mycoplasma pneumoniae: atypical pneumonia, fever higher, cough less paroxysmal."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain findings may be falsely reassuring.",
-   "b": [
-    "Normal white‑cell count early in disease; lymphocytosis often appears after 2 weeks.",
-    "Negative PCR after 3 weeks does not rule out pertussis; consider serology.",
-    "Chest X‑ray may be normal despite severe apnea."
+    "Primary prevention: pentavalent vaccine containing pertussis at 6, 10, and 14 weeks; consider maternal vaccination in pregnancy where policy allows.",
+    "Secondary prevention: early recognition of cough lasting two weeks or more with paroxysms, whoop, or post-tussive vomiting; isolate suspected cases promptly.",
+    "Tertiary prevention: macrolide antibiotics reduce infectivity and may lessen severity if started early; supportive care prevents complications.",
+    "Vaccination: complete the primary series and booster doses per national schedule to maintain community protection.",
+    "Screening: no routine population screening; test symptomatic contacts and infants with apnoea or severe cough using PCR or culture.",
+    "Public health: report cases, trace close contacts, offer post-exposure prophylaxis to high-risk contacts, and exclude infectious children from school or nursery."
+   ],
+   "t": [
+    {
+     "a": "PCR or culture from nasopharyngeal swab",
+     "b": "Confirms Bordetella pertussis; PCR is most sensitive in the first two weeks of cough, culture yield falls later."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Apnea >20 seconds or recurrent episodes",
-  "SpO2 < 92% despite oxygen",
-  "Inability to feed leading to dehydration",
-  "Signs of shock or severe respiratory distress"
+  "Apnea or pauses in breathing",
+  "Cyanosis or blue lips",
+  "Difficulty breathing or chest indrawing",
+  "Inability to feed or drink",
+  "Post-tussive vomiting with dehydration",
+  "Fever in an infant under 2 months",
+  "Lethargy or decreased responsiveness"
  ],
  "faq": [
   {
-   "q": "Why is a macrolide preferred over penicillin?",
-   "a": "Bordetella pertussis produces beta‑lactamase; macrolides inhibit protein synthesis and are safe in infants."
+   "q": "What is pertussis?",
+   "a": "A highly contagious bacterial infection caused by Bordetella pertussis that causes paroxysmal cough, whoop, and post-tussive vomiting, especially dangerous in infants."
   },
   {
-   "q": "Can a child be infected after completing the DTaP series?",
-   "a": "Yes, immunity wanes; booster doses in later childhood and Tdap in adolescents are recommended."
+   "q": "How is pertussis diagnosed?",
+   "a": "By clinical pattern of cough lasting 2 weeks or more with paroxysms, whoop, or post-tussive vomiting, confirmed by PCR or culture of a nasopharyngeal specimen."
   },
   {
-   "q": "What is the significance of lymphocytosis in pertussis?",
-   "a": "Marked lymphocytosis (>70% lymphocytes) is a hallmark and predicts severe disease, especially in infants."
+   "q": "How is pertussis prevented?",
+   "a": "Routine pentavalent vaccination at 6, 10, and 14 weeks protects against pertussis along with diphtheria, tetanus, hepatitis B, and Hib."
   }
  ],
  "exam": [
-  "What bedside findings would make you suspect pertussis in a 4‑month‑old with a cough? — Paroxysmal cough, inspiratory whoop, post‑tussive vomiting, and lymphocytosis on CBC.",
-  "How would you manage a pertussis case when PCR is unavailable? — Treat empirically with a macrolide, monitor oxygenation, and give supportive care.",
-  "Which complication distinguishes severe pertussis from a simple cough? — Frequent apnea or hypoxia requiring supplemental oxygen or ventilation.",
-  "Why is erythromycin less favored than azithromycin in infants? — Azithromycin has a better safety profile, fewer gastrointestinal side effects, and once‑daily dosing.",
-  "What maternal factor increases an infant’s risk of severe pertussis? — Maternal pertussis infection within 2‑3 weeks before delivery without maternal vaccination.",
-  "How does HIV infection alter pertussis presentation? — Higher risk of prolonged disease, more severe lymphocytosis, and increased mortality.",
-  "When would you give prophylactic antibiotics to contacts? — All household members within 21 days of symptom onset, especially if unvaccinated or immunocompromised.",
-  "What red‑flag sign would prompt immediate referral to a higher‑level facility? — Recurrent apnea >20 seconds or SpO2 < 92% despite oxygen."
+  "What is the clinical case definition of pertussis? — Cough lasting 2 weeks or more with paroxysms, inspiratory whoop, or post-tussive vomiting.",
+  "Which organism causes pertussis? — Bordetella pertussis, a bacterium spread by respiratory droplets.",
+  "Which vaccine prevents pertussis in East Africa? — Pentavalent vaccine given at 6, 10, and 14 weeks.",
+  "Which test confirms pertussis early? — PCR of a nasopharyngeal specimen has high sensitivity in the first 2 weeks of cough.",
+  "Why is culture less useful after 2 weeks? — Bacterial yield falls substantially after the first 2 weeks of illness.",
+  "Which antibiotic class is used for pertussis? — Macrolides are used to treat cases and reduce transmission.",
+  "Why avoid cough suppressants in infants? — They can suppress respiratory drive and worsen apnea; supportive care and monitoring are preferred.",
+  "Which infants are at highest risk of death? — Young infants, especially under 6 months, because apnea and respiratory failure may occur without a typical whoop.",
+  "What are danger signs requiring admission? — Apnea, cyanosis, chest indrawing, poor feeding, dehydration, lethargy, or fever in a neonate.",
+  "How does pertussis differ from ciliary dyskinesia? — Ciliary dyskinesia suggests chronic wet cough and dextrocardia; pertussis causes paroxysmal cough with whoop and post-tussive vomiting.",
+  "What complications occur in severe pertussis? — Apnea, pneumonia, seizures, encephalopathy, dehydration, and death, particularly in young infants.",
+  "How is pertussis staged by severity? — Mild: cough under 2 weeks, no apnea, feeding well. Moderate: cough 2 to 4 weeks, occasional apnea, mild desaturation. Severe: cough over 4 weeks, frequent apnea, significant desaturation, or respiratory failure."
+ ],
+ "mcqs": [
+  {
+   "q": "A 4-month-old infant has had cough for 18 days with repeated paroxysms, an inspiratory whoop, and vomiting after coughing spells. Which clinical feature is part of the standard case definition for pertussis?",
+   "o": [
+    "Cough lasting less than 2 weeks",
+    "Paroxysmal cough",
+    "Rash after coughing",
+    "Diarrhoea after feeding",
+    "Joint swelling"
+   ],
+   "a": 1,
+   "e": "Paroxysmal cough is part of the pertussis case definition along with cough lasting 2 weeks or more, inspiratory whoop, or post-tussive vomiting. Rash, diarrhoea, and joint swelling are not defining features, and cough lasting less than 2 weeks does not meet the duration criterion."
+  },
+  {
+   "q": "A 6-week-old infant presents with cough and recurrent episodes of apnoea. Which specimen and test gives the highest sensitivity for confirming pertussis in the first 2 weeks of cough?",
+   "o": [
+    "Chest X-ray",
+    "Blood culture",
+    "Nasopharyngeal PCR",
+    "Stool culture",
+    "Skin biopsy"
+   ],
+   "a": 2,
+   "e": "Nasopharyngeal PCR has high sensitivity in the first 2 weeks of cough. Blood culture, stool culture, skin biopsy, and chest X-ray are not standard confirmatory tests for pertussis."
+  },
+  {
+   "q": "A 3-month-old infant with suspected pertussis has a nasopharyngeal culture that is negative after 3 weeks of cough. What is the best interpretation?",
+   "o": [
+    "Pertussis is excluded",
+    "Culture yield is low after 2 weeks of cough",
+    "The infant has viral bronchiolitis",
+    "The specimen was contaminated",
+    "Antibiotics were effective"
+   ],
+   "a": 1,
+   "e": "Culture is the gold standard but has low yield after 2 weeks of cough, so a negative result does not exclude pertussis. The other options are not supported by the culture result alone."
+  },
+  {
+   "q": "Which complication is most characteristic of severe pertussis in young infants?",
+   "o": [
+    "Apnoea",
+    "Joint effusion",
+    "Macular rash",
+    "Proteinuria",
+    "Hepatomegaly"
+   ],
+   "a": 0,
+   "e": "Severe pertussis in young infants can cause life-threatening apnoea. Joint effusion, macular rash, proteinuria, and isolated hepatomegaly are not characteristic complications of pertussis."
+  },
+  {
+   "q": "A 2-month-old infant is due for the pentavalent vaccine. Which component of the vaccine protects against pertussis?",
+   "o": [
+    "Tetanus toxoid",
+    "Diphtheria toxoid",
+    "Pertussis antigen",
+    "Hepatitis B antigen",
+    "Haemophilus influenzae type b polysaccharide"
+   ],
+   "a": 2,
+   "e": "The pertussis component of the pentavalent vaccine protects against Bordetella pertussis. The other components protect against diphtheria, tetanus, hepatitis B, and Haemophilus influenzae type b."
+  },
+  {
+   "q": "A 5-month-old infant has had paroxysmal cough for 5 weeks with occasional apnoea and mild oxygen desaturation. How would this illness be classified?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Recovered"
+   ],
+   "a": 1,
+   "e": "Cough lasting 2 to 4 weeks with occasional apnoea and mild desaturation fits moderate pertussis. Mild disease has cough under 2 weeks with no apnoea and good feeding, while severe disease involves cough over 4 weeks or more pronounced instability."
+  },
+  {
+   "q": "A 4-month-old infant has had a paroxysmal cough with inspiratory whoop and post-tussive vomiting for 10 days. Which antibiotic is recommended for treatment?",
+   "o": [
+    "Amoxicillin",
+    "Azithromycin",
+    "Ceftriaxone",
+    "Ciprofloxacin",
+    "Metronidazole"
+   ],
+   "a": 1,
+   "e": "Macrolides are recommended for Bordetella pertussis. Amoxicillin, ceftriaxone, ciprofloxacin and metronidazole are not standard choices."
+  },
+  {
+   "q": "A 6-week-old infant with suspected pertussis develops apnoeic episodes. Which feature defines severe disease?",
+   "o": [
+    "Cough lasting less than 2 weeks",
+    "Cough lasting 2 to 4 weeks",
+    "Cough lasting more than 4 weeks",
+    "Apnoea",
+    "Feeding well"
+   ],
+   "a": 3,
+   "e": "Severe pertussis includes apnoea. Mild disease is cough under 2 weeks with good feeding; moderate is cough 2 to 4 weeks with occasional apnoea or mild desaturation."
+  },
+  {
+   "q": "Which diagnostic test has the highest sensitivity during the first 2 weeks of pertussis cough?",
+   "o": [
+    "Chest X-ray",
+    "Full blood count",
+    "Nasopharyngeal PCR",
+    "Sputum culture",
+    "Throat swab culture"
+   ],
+   "a": 2,
+   "e": "PCR is highly sensitive in the first 2 weeks. Culture yield falls after 2 weeks and is not the best early test."
+  },
+  {
+   "q": "A pregnant woman in her third trimester is a close contact of a confirmed pertussis case. What is the main reason to offer post-exposure prophylaxis?",
+   "o": [
+    "To treat maternal anaemia",
+    "To prevent congenital malformations",
+    "To protect the newborn after delivery",
+    "To reduce maternal fever",
+    "To speed maternal recovery"
+   ],
+   "a": 2,
+   "e": "Prophylaxis aims to protect the vulnerable newborn. It does not treat anaemia, prevent malformations, reduce fever or primarily speed recovery."
+  },
+  {
+   "q": "An unvaccinated 2-month-old infant has paroxysmal cough and post-tussive vomiting. Which complication is most life-threatening in this age group?",
+   "o": [
+    "Middle ear infection",
+    "Apnoea",
+    "Rash",
+    "Joint pain",
+    "Weight gain"
+   ],
+   "a": 1,
+   "e": "Young infants are at risk of apnoea, which can be fatal. Otitis media may occur but is less immediately life-threatening."
+  },
+  {
+   "q": "A child completes the pentavalent vaccine series at 6, 10 and 14 weeks. Which component explains fever and severe pain after injection?",
+   "o": [
+    "Diphtheria toxoid",
+    "Hepatitis B antigen",
+    "Haemophilus influenzae type b polysaccharide",
+    "Whole-cell pertussis component",
+    "Tetanus toxoid"
+   ],
+   "a": 3,
+   "e": "The whole-cell pertussis component is reactogenic and causes fever and pain. The other components are not the main cause."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 4-month-old infant has had a cough for 3 weeks with paroxysms, an inspiratory whoop, and vomiting after coughing. What is the clinical case definition of pertussis?",
+   "marks": 5,
+   "answer": "Cough lasting 2 weeks or more plus one or more of: paroxysmal cough, inspiratory whoop, or vomiting after coughing. Confirmation is by PCR or culture of a nasopharyngeal specimen."
+  },
+  {
+   "q": "Name two groups at highest risk of severe pertussis.",
+   "marks": 5,
+   "answer": "Unimmunised or partially immunised infants, especially those under 6 months, and infants born to unimmunised mothers."
+  },
+  {
+   "q": "Which antibiotic class is recommended for pertussis and what is its main purpose?",
+   "marks": 5,
+   "answer": "A macrolide. It eradicates Bordetella pertussis, shortens infectiousness, and may reduce severity if started early in the catarrhal stage."
+  },
+  {
+   "q": "List three complications of pertussis in young infants.",
+   "marks": 5,
+   "answer": "Apnoea, pneumonia, and seizures. Other important complications include encephalopathy, dehydration, and death."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe pertussis in children under 5 years: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Pertussis is caused by Bordetella pertussis, a Gram-negative bacterium spread by respiratory droplets. It is highly contagious. Infants under 6 months who are unimmunised or partially immunised are at greatest risk of severe disease. **Mechanism (4 marks)** The organism attaches to respiratory ciliated epithelium and produces toxins that damage cilia, impair mucus clearance, and cause airway inflammation. This leads to prolonged coughing paroxysms and, in young infants, apnoea. **Features (4 marks)** Illness has three stages: catarrhal with runny nose and mild cough, paroxysmal with repeated coughing spasms, inspiratory whoop, and vomiting after coughing, then convalescent with gradual improvement. Infants may present with apnoea or poor feeding without a whoop. **Investigations (4 marks)** Diagnosis is clinical using the case definition. Confirm with PCR or culture of a nasopharyngeal swab or aspirate. PCR is most sensitive in the first 2 weeks of cough; culture yield falls after 2 weeks. **Management (4 marks)** Give a macrolide antibiotic to reduce infectiousness and, if early, modify disease. Provide supportive care: monitor breathing and oxygen, maintain hydration and nutrition, and isolate the infant. Manage apnoea and complications in a facility able to provide respiratory support. **Complications (4 marks)** Complications include pneumonia, apnoea, seizures, encephalopathy, dehydration, weight loss, and death. Risk is highest in young infants, especially those under 6 months."
+  }
  ],
  "related": [
-  "DTaP vaccination schedule",
-  "Neonatal apnea",
+  "Diphtheria",
+  "Tetanus",
+  "Pentavalent vaccine",
   "Bronchiolitis",
-  "Pneumonia in infants",
-  "Pulmonary hypertension"
+  "Pneumonia in children",
+  "Croup",
+  "Foreign body aspiration",
+  "Tuberculosis in children"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-06",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

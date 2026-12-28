@@ -1,150 +1,481 @@
 {
  "medical": true,
- "title": "Gonorrhoea in Obstetrics & Gynaecology",
+ "clinicalScope": "Neisseria gonorrhoeae infection of the female genital tract in women of reproductive age presenting to obstetrics and gynaecology wards.",
+ "title": "Gonorrhoea in Obstetrics and Gynaecology",
  "subject": "Obstetrics & gynaecology",
- "summary": "Neisseria gonorrhoeae infection of the genital tract can cause cervicitis, urethritis and pelvic inflammatory disease. In low‑resource settings diagnosis relies on clinical signs and simple microscopy, with treatment covering co‑infection.",
+ "summary": "Gonorrhoea is a sexually transmitted infection caused by bacteria that can infect the cervix and urethra and spread to the uterus and tubes. Technically it is a Gram-negative diplococcal infection causing cervicitis, urethritis and pelvic inflammatory disease.",
  "aka": [
-  "the clap",
-  "gonococcal infection"
+  "Gonococcal infection",
+  "The clap"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Neisseria gonorrhoeae, a Gram-negative diplococcus."
+  },
+  {
+   "a": "Spread",
+   "b": "Sexual contact; rarely from mother to baby during birth."
+  },
+  {
+   "a": "Key test",
+   "b": "Nucleic acid amplification test on endocervical swab or urine."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Ceftriaxone plus doxycycline or azithromycin to cover chlamydia co-infection."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Gonorrhoea is a sexually transmitted infection caused by Neisseria gonorrhoeae. In women it most often presents as cervicitis; in men as urethritis. Diagnosis is confirmed by detecting the organism on microscopy, culture or nucleic‑acid amplification test (NAAT).",
+   "h": "Definition and classification",
+   "p": "Gonorrhoea is infection of the genital mucosa by Neisseria gonorrhoeae. It is classified as a sexually transmitted infection causing cervicitis, urethritis or pelvic inflammatory disease.",
    "b": [
-    "Gram‑negative diplococci inside neutrophils on Gram stain",
-    "Positive NAAT on urine or endocervical swab (gold standard)",
-    "Culture on selective Thayer‑Martin media when NAAT unavailable"
+    "Caused by Neisseria gonorrhoeae, a Gram-negative diplococcus that infects columnar epithelium.",
+    "In women it commonly causes endocervicitis and urethritis.",
+    "Ascending infection can cause pelvic inflammatory disease involving the uterus, tubes and ovaries.",
+    "Disseminated gonococcal infection can reach blood, joints, skin and rarely the heart or brain.",
+    "It is a notifiable sexually transmitted infection in many countries.",
+    "Co-infection with Chlamydia trachomatis is common and must be treated together."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Clinical severity is staged by the extent of local disease and presence of complications.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Gonorrhoea spreads through sexual contact and is common in sexually active young adults. In Kenya and East Africa it is a frequent cause of vaginal discharge and pelvic inflammatory disease in low-resource hospitals.",
    "b": [
-    "Uncomplicated cervicitis/urethritis – mucopurulent discharge, mild pain",
-    "Pelvic inflammatory disease (PID) – cervical motion tenderness, adnexal pain",
-    "Disseminated gonococcal infection – dermatitis, arthritis, tenosynovitis"
+    "Who gets it: sexually active women, especially under 25 years and those with new or multiple partners.",
+    "Transmission: vaginal, anal or oral sex with an infected partner; perinatal transmission can cause neonatal conjunctivitis.",
+    "Risk factors: inconsistent condom use, previous sexually transmitted infection, partner with gonorrhoea, sex work.",
+    "Where: high burden in East African low-resource settings where NAAT testing is often unavailable.",
+    "Pattern: often presents with vaginal discharge, lower abdominal pain or post-coital bleeding.",
+    "Many infections in women are asymptomatic, so screening of at-risk women is important."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The infection is transmitted by unprotected vaginal, anal or oral sex. In East Africa co‑infection with Chlamydia trachomatis is common, and HIV, TB or malaria may coexist, influencing presentation and management.",
+   "h": "Cause: the organism and its structure",
+   "p": "Neisseria gonorrhoeae is a fastidious Gram-negative diplococcus that infects mucous membranes. It appears as pairs of kidney-shaped bacteria inside neutrophils on Gram stain.",
    "b": [
-    "Neisseria gonorrhoeae – primary pathogen",
-    "Concurrent Chlamydia trachomatis – up to 50 % of cases",
-    "Co‑existing HIV – higher bacterial load, atypical symptoms"
+    "Gram-negative diplococcus, often described as kidney-shaped pairs inside white blood cells.",
+    "Outer membrane lipooligosaccharide triggers inflammation and helps evade immune clearance.",
+    "Pili mediate attachment to columnar and transitional epithelial cells of the cervix and urethra.",
+    "Porins and opacity proteins vary antigenically, helping the organism avoid host antibodies.",
+    "It is fastidious and requires enriched selective media such as Thayer-Martin for culture.",
+    "It survives poorly outside the body, so transmission needs direct mucosal contact."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Women usually notice a mucopurulent cervical discharge, dysuria and lower abdominal pain. Men present with a purulent urethral discharge and burning on urination. Systemic signs appear only with disseminated disease.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Bacteria attach to cervical and urethral epithelium, invade the mucosal layer and provoke a neutrophilic inflammatory response. The infection can ascend from the cervix to the uterus, tubes and pelvic peritoneum.",
    "b": [
-    "Cervical motion tenderness – key sign of PID",
-    "Yellow‑green discharge from cervix or urethra",
-    "Fever, arthralgia in disseminated infection"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Select tests that answer the clinical question; if a test is unavailable, use the next best alternative.",
+    "Pili and opacity proteins attach bacteria to non-ciliated columnar epithelium of the endocervix.",
+    "Invasion causes neutrophil influx; Gram stain shows intracellular Gram-negative diplococci.",
+    "Cervical infection produces mucopurulent discharge and friability with easy bleeding.",
+    "Urethral infection causes dysuria and urethral discharge.",
+    "Ascending infection causes endometritis and salpingitis with lower abdominal pain and cervical motion tenderness.",
+    "Tubal inflammation can cause scarring, leading to infertility, ectopic pregnancy or chronic pelvic pain."
+   ],
    "t": [
     {
-     "a": "Gram stain of discharge",
-     "b": "Does the patient have gonococcal organisms? – Presence of intracellular gram‑negative diplococci confirms infection"
+     "a": "Gram stain of endocervical discharge",
+     "b": "Intracellular Gram-negative diplococci support gonorrhoea but are not definitive."
     },
     {
-     "a": "NAAT on urine or cervical swab",
-     "b": "Is gonorrhoea present? – Positive result is definitive; if NAAT unavailable, rely on Gram stain and culture"
+     "a": "Nucleic acid amplification test",
+     "b": "Gold standard; positive result confirms Neisseria gonorrhoeae DNA."
     },
     {
-     "a": "Pregnancy test",
-     "b": "Is the patient pregnant? – Guides drug choice (ceftriaxone safe, avoid doxycycline)"
-    },
-    {
-     "a": "Ultrasound pelvis (if available)",
-     "b": "Is there tubo‑ovarian abscess or severe PID? – Detects fluid collections requiring referral"
+     "a": "Culture on Thayer-Martin medium",
+     "b": "Growth confirms infection and allows antibiotic sensitivity testing when available."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition prevents serious sequelae.",
+   "h": "Pathology and organ changes",
+   "p": "Gonorrhoea is a sexually transmitted infection caused by Neisseria gonorrhoeae, a Gram-negative diplococcus. It infects columnar and transitional epithelium of the cervix, urethra, rectum, pharynx and conjunctiva.",
    "b": [
-    "Severe pelvic pain with fever – possible tubo‑ovarian abscess",
-    "Joint swelling with skin lesions – disseminated gonococcal infection",
-    "Pregnancy with active infection – risk of miscarriage, preterm labour"
+    "Gram-negative diplococci appear inside neutrophils on Gram stain of discharge.",
+    "Mucosal surfaces become hyperaemic, oedematous and friable with purulent exudate.",
+    "Cervical infection causes endocervicitis with mucopurulent discharge.",
+    "Urethral infection causes urethritis with pus and dysuria.",
+    "Ascending infection reaches endometrium, fallopian tubes and ovaries causing pelvic inflammatory disease.",
+    "Tubal scarring can cause infertility, ectopic pregnancy and chronic pelvic pain."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat gonorrhoea and always cover chlamydia; add agents for common co‑pathogens in low‑resource settings."
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑test and partner management are essential to break transmission cycles.",
+   "h": "Clinical features and stages",
+   "p": "Many women have no symptoms, while men more often develop urethral discharge and dysuria. Untreated cervical infection can ascend and cause pelvic inflammatory disease.",
    "b": [
-    "Test of cure with NAAT at 1 week if symptoms persist",
-    "Treat all sexual partners within 60 days, regardless of symptoms",
-    "Counsel on condom use, limit partners, and HIV testing"
+    "Asymptomatic cervical or urethral infection is common, especially in women.",
+    "Symptomatic cervicitis causes yellow vaginal discharge, dysuria and intermenstrual bleeding.",
+    "Acute urethritis in men causes purulent urethral discharge and painful urination.",
+    "Rectal infection may cause discharge, anal discomfort or bleeding.",
+    "Pharyngeal infection is usually asymptomatic.",
+    "Pelvic inflammatory disease causes lower abdominal pain, cervical motion tenderness and adnexal tenderness."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that produce similar genital discharge.",
+   "h": "History and examination",
+   "p": "Ask about discharge, dysuria, pelvic pain, new or multiple partners and condom use. Examine the abdomen, external genitalia and cervix, checking for cervical motion tenderness.",
    "b": [
-    "Chlamydial cervicitis – watery discharge, less purulent",
-    "Bacterial vaginosis – thin grey discharge, fishy odor, clue cells on microscopy",
-    "Trichomoniasis – frothy yellow‑green discharge, motile trophozoites"
+    "Take a sexual history including partner number, condom use and symptomatic partners.",
+    "Inspect for vulval erythema and mucopurulent discharge from the cervical os.",
+    "Perform bimanual palpation to assess uterine size, tenderness and adnexal masses.",
+    "Check for cervical motion tenderness by moving the cervix during bimanual examination.",
+    "Note lower abdominal tenderness, guarding or rebound suggesting peritoneal irritation.",
+    "Examine the rectum and pharynx if exposure or symptoms suggest extragenital infection."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Be aware of test limitations.",
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is confirmed by detecting Neisseria gonorrhoeae nucleic acid or by seeing Gram-negative intracellular diplococci on smear. Culture guides treatment when resistance is suspected.",
    "b": [
-    "Gram stain may be negative in early infection or after antibiotics",
-    "NAAT can detect dead organisms – positive result does not always mean active infection",
-    "Culture sensitivity drops if specimen not transported in proper media"
+    "Use NAAT on urine in men and endocervical swab or urine in women where available.",
+    "Gram stain is useful in low-resource settings when NAAT is unavailable.",
+    "Positive NAAT confirms infection; treat for gonorrhoea and chlamydia together.",
+    "Culture is reserved for treatment failure, suspected resistance or medico-legal cases.",
+    "Pregnancy status affects drug choice and follow-up planning.",
+    "Screen for other sexually transmitted infections at the same visit."
+   ],
+   "t": [
+    {
+     "a": "Nucleic acid amplification test on urine or endocervical swab",
+     "b": "Gold standard. Positive result confirms gonorrhoea; negative makes it unlikely."
+    },
+    {
+     "a": "Gram stain of urethral or endocervical discharge",
+     "b": "Gram-negative intracellular diplococci inside neutrophils support the diagnosis."
+    },
+    {
+     "a": "Culture on Thayer-Martin medium",
+     "b": "Growth identifies the organism and allows antimicrobial susceptibility testing."
+    },
+    {
+     "a": "Pregnancy test",
+     "b": "Required in women of childbearing potential before treatment and to exclude ectopic pregnancy."
+    },
+    {
+     "a": "Chlamydia, HIV and syphilis testing",
+     "b": "Co-infection is common; results guide combined treatment and partner management."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Gonorrhoea causes urethral discharge and dysuria in men and vaginal discharge, intermenstrual bleeding or pelvic pain in women. Several infections produce similar symptoms, so test rather than assume.",
+   "b": [
+    "Chlamydia trachomatis urethritis or cervicitis: similar discharge and dysuria, often co-infects with gonorrhoea.",
+    "Trichomonas vaginalis vaginitis: frothy yellow discharge and itching, diagnosed by wet mount microscopy.",
+    "Bacterial vaginosis: thin grey discharge with fishy odour, usually without dysuria or cervical motion tenderness.",
+    "Urinary tract infection: dysuria and frequency without urethral discharge or cervical motion tenderness.",
+    "Genital herpes: painful vesicles and ulcers, unlike the purulent discharge of gonorrhoea.",
+    "Non-gonococcal urethritis: urethral discharge with negative gonorrhoea tests."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treat gonorrhoea with an injectable cephalosporin plus an oral agent for chlamydia because co-infection is common. Test for HIV, syphilis and hepatitis B, treat partners, and advise abstinence until treatment is complete.",
+   "b": [
+    "Confirm with NAAT on urine in men or endocervical swab in women; use Gram stain if NAAT unavailable.",
+    "Give ceftriaxone intramuscularly as first-line treatment for uncomplicated gonorrhoea.",
+    "Add doxycycline or azithromycin orally to cover concurrent chlamydial infection.",
+    "Treat all recent sexual partners even if asymptomatic to prevent reinfection.",
+    "Advise no sexual intercourse until the patient and partners have completed treatment.",
+    "Repeat testing after three months to detect reinfection."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Ceftriaxone kills Neisseria gonorrhoeae by blocking cell-wall synthesis. Doxycycline and azithromycin stop bacterial protein production and treat common co-infection with chlamydia.",
+   "b": [
+    "Ceftriaxone mechanism: binds penicillin-binding proteins, prevents peptidoglycan cross-linking, causes bacterial cell death.",
+    "Ceftriaxone pharmacokinetics: given intramuscularly because oral absorption is poor, eliminated mainly by the kidneys.",
+    "Ceftriaxone adverse effects: pain at injection site, diarrhoea, rash; rare severe allergic reactions.",
+    "Ceftriaxone contraindications: severe cephalosporin or penicillin anaphylaxis; caution with severe liver or kidney disease.",
+    "Doxycycline mechanism: binds the 30S ribosomal subunit and blocks transfer RNA attachment, inhibiting protein synthesis.",
+    "Doxycycline adverse effects: oesophageal irritation, photosensitivity, vaginal candidiasis; avoid in pregnancy and young children.",
+    "Azithromycin mechanism: binds the 50S ribosomal subunit and blocks translocation during protein synthesis.",
+    "Azithromycin adverse effects: nausea, diarrhoea, abdominal pain; rare QT prolongation.",
+    "Monitor for persistent symptoms, treatment failure and allergic reactions after therapy."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Untreated gonorrhoea can spread upward and damage reproductive organs. Disseminated infection is uncommon but serious and needs urgent care.",
+   "b": [
+    "Pelvic inflammatory disease: infection spreads to uterus, tubes and ovaries, causing chronic pelvic pain and infertility.",
+    "Tubo-ovarian abscess: pus collects in the fallopian tube and ovary, causing fever and severe lower abdominal pain.",
+    "Epididymo-orchitis: infection of the epididymis and testis causes painful scrotal swelling and possible infertility.",
+    "Disseminated gonococcal infection: bacteria reach blood and joints, causing fever, skin lesions and migratory arthritis.",
+    "Neonatal gonococcal conjunctivitis: eye infection during delivery can cause corneal scarring and blindness if untreated.",
+    "Red flags: high fever, lower abdominal pain with cervical motion tenderness, painful scrotal swelling, joint pain or eye discharge in a newborn."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Gonorrhoea in pregnancy can cause miscarriage, preterm labour, premature rupture of membranes and postpartum endometritis. Babies infected during delivery may develop ophthalmia neonatorum, while older children with genital infection may indicate sexual abuse.",
+   "b": [
+    "Pregnancy: gonorrhoea raises risk of miscarriage, preterm labour, prelabour rupture of membranes and postpartum endometritis.",
+    "Breastfeeding: not a route of transmission; continue unless mother has untreated active genital lesions.",
+    "Newborn: eye infection within two to five days of birth with purulent discharge; prevent with eye prophylaxis at delivery.",
+    "Children: genital discharge or dysuria in a prepubertal child requires assessment for possible sexual abuse.",
+    "Older people: same genital, rectal or pharyngeal infection; consider in any symptomatic sexually active adult.",
+    "HIV: gonorrhoea increases HIV acquisition and transmission; test for HIV and other sexually transmitted infections."
+   ],
+   "t": [
+    {
+     "a": "HIV and syphilis testing",
+     "b": "Offered because gonorrhoea co-infection raises risk of other sexually transmitted infections."
+    }
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Primary prevention stops infection before it occurs; secondary prevention detects and treats early disease; tertiary prevention limits complications and onward spread. No vaccine exists.",
+   "b": [
+    "Primary: consistent condom use, reducing number of partners, and treating all sexual partners at the same time.",
+    "Secondary: symptomatic and asymptomatic testing of exposed people, with prompt treatment of positive cases.",
+    "Tertiary: complete treatment and test of cure to prevent infertility, ectopic pregnancy and chronic pelvic pain.",
+    "Vaccination: no licensed gonorrhoea vaccine; meningococcal vaccines give only partial, short-lived cross-protection.",
+    "Screening: offer testing to pregnant women, people under 25, those with new or multiple partners and people with other sexually transmitted infections.",
+    "Public health: partner notification, syndromic management where NAAT is unavailable, and surveillance for antimicrobial resistance."
+   ],
+   "t": [
+    {
+     "a": "Culture",
+     "b": "Needed when resistance is suspected or treatment fails; guides antibiotic choice."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "High fever with severe abdominal pain",
-  "Rapidly spreading joint swelling",
-  "Pregnant woman with purulent discharge"
+  "Severe lower abdominal pain",
+  "High fever with vaginal discharge",
+  "Heavy vaginal bleeding",
+  "Pregnancy with pelvic pain or discharge",
+  "Painful urination with fever",
+  "Partner with urethral discharge or dysuria"
  ],
  "faq": [
   {
-   "q": "Why give azithromycin together with ceftriaxone?",
-   "a": "Because chlamydia co‑infection is common; azithromycin treats it while ceftriaxone targets gonorrhoea."
+   "q": "What causes gonorrhoea?",
+   "a": "Neisseria gonorrhoeae, a Gram-negative bacterium spread through sexual contact."
   },
   {
-   "q": "Can gonorrhoea cause infertility?",
-   "a": "Yes, repeated or untreated PID can scar the fallopian tubes, leading to infertility."
+   "q": "How is it diagnosed in low-resource settings?",
+   "a": "By clinical signs plus Gram stain showing Gram-negative diplococci inside neutrophils; NAAT or culture when available."
   },
   {
-   "q": "What if NAAT is not available?",
-   "a": "Rely on Gram stain and clinical picture; treat empirically with ceftriaxone plus azithromycin."
+   "q": "Why is partner treatment important?",
+   "a": "It prevents reinfection and stops further transmission."
   }
  ],
  "exam": [
-  "A 22‑year‑old woman presents with mucopurulent cervical discharge and cervical motion tenderness – what is your immediate management? — Give ceftriaxone IM, azithromycin PO, consider metronidazole, arrange pregnancy test and partner treatment.",
-  "How does disseminated gonococcal infection differ clinically from simple cervicitis? — Presence of dermatitis, migratory arthritis, tenosynovitis; requires IV ceftriaxone and rheumatology input.",
-  "Why is doxycycline avoided in a pregnant patient with gonorrhoea? — It is contraindicated in pregnancy due to fetal tooth discoloration and bone growth inhibition.",
-  "A patient reports recent antibiotic use and Gram stain is negative; NAAT is unavailable. What do you do? — Treat empirically for gonorrhoea and chlamydia because prior antibiotics can suppress microscopy.",
-  "What are the key red‑flag features that mandate referral to a higher‑level centre? — Suspected tubo‑ovarian abscess, septic arthritis, or pregnancy with active infection.",
-  "Explain why metronidazole is added to the regimen in many East African settings. — High prevalence of Trichomonas and bacterial vaginosis, which can coexist and worsen symptoms.",
-  "How would you counsel a patient on preventing reinfection after treatment? — Use condoms consistently, limit partners, ensure all partners are treated, and retest in 3 months.",
-  "What laboratory finding could falsely suggest a negative gonorrhoea result? — Poor specimen transport leading to loss of viability for culture; early infection with low bacterial load on Gram stain."
+  "What are the typical symptoms in a woman with gonococcal cervicitis? — Vaginal discharge, dysuria, lower abdominal pain, postcoital or intermenstrual bleeding; may be asymptomatic.",
+  "What does a cervical Gram stain show in gonorrhoea? — Gram-negative diplococci inside neutrophils.",
+  "Why is chlamydia treatment always included with gonorrhoea treatment? — The two infections often occur together.",
+  "Which syndromes can gonorrhoea cause in the female genital tract? — Cervicitis, urethritis and pelvic inflammatory disease.",
+  "What cervical finding supports a diagnosis of pelvic inflammatory disease? — Cervical motion tenderness on bimanual examination.",
+  "What is the gold-standard test for gonorrhoea? — Nucleic acid amplification test on urine or endocervical swab.",
+  "What medium is used for culture when NAAT is unavailable? — Selective Thayer-Martin media.",
+  "Why is untreated gonorrhoea important in obstetrics and gynaecology? — It can cause pelvic inflammatory disease, tubal factor infertility, ectopic pregnancy and adverse pregnancy outcomes.",
+  "What should be done for the sexual partner? — Offer evaluation and treatment even if asymptomatic.",
+  "What follow-up is advised after treatment? — Repeat testing after about three months to detect reinfection."
+ ],
+ "mcqs": [
+  {
+   "q": "A 22‑year‑old woman presents with lower abdominal pain, purulent cervical discharge and cervical motion tenderness. Which investigation provides the most definitive diagnosis of gonorrhoea?",
+   "o": [
+    "Gram stain of cervical discharge",
+    "Urine culture on MacConkey agar",
+    "NAAT on endocervical swab",
+    "Wet mount microscopy",
+    "Serum complement fixation"
+   ],
+   "a": 2,
+   "e": "NAAT is the gold‑standard with highest sensitivity and specificity. Gram stain is supportive but less sensitive; culture is slower; wet mount detects other organisms; serology is not used for acute infection."
+  },
+  {
+   "q": "In a low‑resource clinic, a woman with suspected PID is treated empirically. Which regimen best covers gonorrhoea, chlamydia and anaerobes?",
+   "o": [
+    "Ceftriaxone alone",
+    "Azithromycin plus metronidazole",
+    "Ceftriaxone plus doxycycline plus metronidazole",
+    "Doxycycline alone",
+    "Metronidazole plus ciprofloxacin"
+   ],
+   "a": 2,
+   "e": "Ceftriaxone covers gonorrhoea, doxycycline covers chlamydia, and metronidazole covers anaerobes. Single‑drug regimens miss co‑pathogens."
+  },
+  {
+   "q": "Which clinical sign most strongly suggests pelvic inflammatory disease in a woman with gonorrhoea?",
+   "o": [
+    "Foul smelling vaginal odor",
+    "Cervical motion tenderness",
+    "Vulvar itching",
+    "Bartholin gland swelling",
+    "Positive whiff test"
+   ],
+   "a": 1,
+   "e": "Cervical motion tenderness is a hallmark of PID. Other signs are nonspecific or relate to different conditions."
+  },
+  {
+   "q": "A pregnant woman is diagnosed with gonococcal cervicitis. Which antibiotic combination is recommended?",
+   "o": [
+    "Ceftriaxone plus azithromycin plus metronidazole",
+    "Ceftriaxone plus doxycycline plus metronidazole",
+    "Azithromycin alone",
+    "Doxycycline alone",
+    "Metronidazole alone"
+   ],
+   "a": 0,
+   "e": "Ceftriaxone is safe in pregnancy and treats gonorrhoea; azithromycin covers chlamydia; metronidazole treats anaerobes. Doxycycline is contraindicated in pregnancy."
+  },
+  {
+   "q": "Which laboratory finding on Gram stain is most characteristic of Neisseria gonorrhoeae?",
+   "o": [
+    "Gram‑positive cocci in chains",
+    "Gram‑negative rods",
+    "Gram‑negative diplococci inside neutrophils",
+    "Gram‑positive diplococci in clusters",
+    "Gram‑negative bacilli"
+   ],
+   "a": 2,
+   "e": "Neisseria gonorrhoeae appears as Gram‑negative diplococci within neutrophils. Other morphologies correspond to different organisms."
+  },
+  {
+   "q": "A woman with gonorrhoea and bacterial vaginosis presents with a curdy vaginal discharge. Which additional medication should be added to the standard regimen?",
+   "o": [
+    "Fluconazole",
+    "Metronidazole",
+    "Azithromycin",
+    "Doxycycline",
+    "Ceftriaxone"
+   ],
+   "a": 0,
+   "e": "Fluconazole treats candida, which causes curdy discharge. Metronidazole is already part of the regimen for bacterial vaginosis; the other drugs target gonorrhoea or chlamydia."
+  },
+  {
+   "q": "A 22‑year‑old woman presents with lower abdominal pain, fever, and cervical motion tenderness. In a low‑resource East African hospital, which regimen best covers gonorrhoea, chlamydia and anaerobes?",
+   "o": [
+    "Ceftriaxone alone",
+    "Ceftriaxone plus azithromycin",
+    "Ceftriaxone, doxycycline and metronidazole",
+    "Azithromycin and metronidazole",
+    "Doxycycline alone"
+   ],
+   "a": 2,
+   "e": "Ceftriaxone, doxycycline and metronidazole covers N. gonorrhoeae, C. trachomatis and anaerobes, the recommended PID regimen. Ceftriaxone alone misses chlamydia; azithromycin alone misses gonorrhoea; doxycycline alone misses gonorrhoea and anaerobes."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks gestation has a positive NAAT for Neisseria gonorrhoeae. Which antibiotic is recommended for treatment?",
+   "o": [
+    "Ceftriaxone intramuscular",
+    "Azithromycin oral",
+    "Doxycycline oral",
+    "Metronidazole oral",
+    "Fluoroquinolone oral"
+   ],
+   "a": 0,
+   "e": "Ceftriaxone IM is safe in pregnancy and treats gonorrhoea. Azithromycin is not first‑line for gonorrhoea alone; doxycycline, metronidazole and fluoroquinolones are contraindicated in pregnancy."
+  },
+  {
+   "q": "A 30‑year‑old woman with a curdy vaginal discharge and positive microscopy for Gram‑negative diplococci is diagnosed with gonorrhoea. Which additional drug should be given if co‑infection risk is high?",
+   "o": [
+    "Metronidazole",
+    "Fluconazole",
+    "Penicillin V",
+    "Rifampicin",
+    "Clindamycin"
+   ],
+   "a": 0,
+   "e": "Metronidazole treats trichomonas and bacterial vaginosis, common co‑infections. Fluconazole is for candida, not indicated here; penicillin, rifampicin and clindamycin are not standard for these co‑infections."
+  },
+  {
+   "q": "In a male patient with urethral discharge, Gram stain shows intracellular Gram‑negative diplococci. Which diagnostic test confirms the infection?",
+   "o": [
+    "Urine culture on MacConkey agar",
+    "Serum complement fixation test",
+    "NAAT on urine specimen",
+    "Blood culture",
+    "Vaginal pH test"
+   ],
+   "a": 2,
+   "e": "NAAT on urine is the gold‑standard test for gonorrhoea. Culture is slower and less sensitive; complement fixation is for syphilis; blood culture is not routine; vaginal pH is irrelevant."
+  },
+  {
+   "q": "A 19‑year‑old woman with untreated gonorrhoea develops a fever, right upper quadrant pain and a tender hepatomegaly. Which complication is most likely?",
+   "o": [
+    "Pelvic inflammatory disease",
+    "Disseminated gonococcal infection with hepatitis",
+    "Acute cholecystitis",
+    "Hepatic abscess from anaerobes",
+    "Endocarditis"
+   ],
+   "a": 1,
+   "e": "Disseminated gonococcal infection can involve the liver causing fever and hepatomegaly. PID is genital, not hepatic; cholecystitis and hepatic abscess are unrelated; endocarditis is rare."
+  },
+  {
+   "q": "A 24‑year‑old woman with gonorrhoea is allergic to cephalosporins. Which alternative regimen is appropriate in a low‑resource setting?",
+   "o": [
+    "Azithromycin plus metronidazole",
+    "Gentamicin plus azithromycin",
+    "Ciprofloxacin alone",
+    "Doxycycline alone",
+    "Penicillin G plus metronidazole"
+   ],
+   "a": 1,
+   "e": "Gentamicin plus azithromycin provides coverage for gonorrhoea and chlamydia when ceftriaxone cannot be used. Azithromycin alone misses gonorrhoea; ciprofloxacin resistance is high; doxycycline alone misses gonorrhoea; penicillin does not cover gonorrhoea."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 22-year-old woman has yellow vaginal discharge, dysuria and cervical motion tenderness. What is the likely diagnosis and which organisms must empiric treatment cover?",
+   "marks": 5,
+   "answer": "Likely pelvic inflammatory disease caused by gonorrhoea and chlamydia. Empiric treatment must cover Neisseria gonorrhoeae, Chlamydia trachomatis and anaerobes, for example ceftriaxone plus doxycycline plus metronidazole."
+  },
+  {
+   "q": "Name two laboratory tests used to diagnose gonorrhoea in a low-resource hospital and state the finding that supports the diagnosis on microscopy.",
+   "marks": 5,
+   "answer": "Gram stain of endocervical discharge showing Gram-negative intracellular diplococci inside neutrophils, and nucleic acid amplification test on urine or endocervical swab. Culture on Thayer-Martin media is an alternative when NAAT is unavailable."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks has purulent cervical discharge and a positive gonorrhoea test. Why should her sexual partner also be treated?",
+   "marks": 5,
+   "answer": "Partner treatment prevents reinfection of the woman after treatment and stops onward transmission. Gonorrhoea in pregnancy can cause preterm labour, premature rupture of membranes and neonatal eye infection."
+  },
+  {
+   "q": "List three complications of untreated gonorrhoea in a woman.",
+   "marks": 5,
+   "answer": "Pelvic inflammatory disease, chronic pelvic pain, tubal factor infertility, ectopic pregnancy and disseminated gonococcal infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss gonorrhoea in a woman attending a low-resource gynaecology clinic under the headings cause, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Cause (4 marks)** Gonorrhoea is caused by Neisseria gonorrhoeae, a Gram-negative diplococcus transmitted sexually. It infects the endocervix, urethra and sometimes the rectum or pharynx. Chlamydia trachomatis commonly co-infects, so treatment for gonorrhoea must also cover chlamydia. **Pathophysiology (4 marks)** The organism invades mucosal columnar and transitional epithelium, causing a purulent neutrophilic exudate. Ascending infection from the cervix can reach the endometrium and fallopian tubes, producing salpingitis and pelvic inflammatory disease. **Clinical features (4 marks)** Many women are asymptomatic. Symptomatic disease presents with yellow or purulent vaginal discharge, dysuria, intermenstrual bleeding, postcoital bleeding and lower abdominal pain. On examination there may be cervical discharge, cervical friability and cervical motion tenderness. **Investigations (4 marks)** In low-resource settings diagnosis uses clinical signs and Gram stain of discharge showing Gram-negative intracellular diplococci inside neutrophils. Nucleic acid amplification testing on urine or endocervical swab is the gold standard. Culture on Thayer-Martin media is used when NAAT is unavailable. Test for chlamydia, syphilis and HIV where possible. **Management (4 marks)** Treat gonorrhoea and chlamydia together, for example ceftriaxone plus azithromycin or doxycycline. For pelvic inflammatory disease add metronidazole to cover anaerobes. Treat sexual partners, advise abstinence until treatment is complete, and test for repeat infection after three months. **Complications (4 marks)** Complications include pelvic inflammatory disease, chronic pelvic pain, tubal damage, infertility and ectopic pregnancy. In pregnancy it can cause preterm labour, premature rupture of membranes and neonatal conjunctivitis. Disseminated infection may cause arthritis and dermatitis."
+  }
  ],
  "related": [
-  "Chlamydial cervicitis",
+  "Chlamydia",
   "Pelvic inflammatory disease",
-  "Disseminated gonococcal infection",
-  "Sexually transmitted infections in pregnancy",
-  "Antimicrobial resistance in Neisseria gonorrhoeae"
+  "Trichomoniasis",
+  "Bacterial vaginosis",
+  "Vulvovaginal candidiasis",
+  "Urethritis",
+  "Infertility",
+  "Ectopic pregnancy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-12",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

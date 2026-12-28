@@ -1,144 +1,459 @@
 {
  "medical": true,
- "title": "Rift Valley Fever",
+ "clinicalScope": "Rift Valley fever infection in humans, especially pastoral communities and low‑resource hospitals in East Africa",
+ "title": "Rift Valley Fever Overview",
  "subject": "Microbiology & immunology",
- "summary": "Rift Valley fever is a mosquito‑borne Phenuiviridae infection causing a spectrum from mild febrile illness to severe hepatitis, hemorrhage, and encephalitis. Diagnosis relies on clinical suspicion, serology or PCR, and supportive care is the mainstay of treatment.",
- "aka": [
-  "Rift Valley fever virus",
-  "RVFV"
+ "summary": "Rift Valley fever is a mosquito‑borne viral disease that can cause fever, hepatitis, bleeding, or brain inflammation. It is caused by Rift Valley fever virus, a Phenuiviridae member, transmitted mainly by Aedes mosquitoes and through contact with infected animal tissues.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Rift Valley fever virus, Phenuiviridae, enveloped, three‑segment RNA"
+  },
+  {
+   "a": "Vector",
+   "b": "Aedes spp. mosquitoes; also mechanical transmission from livestock"
+  },
+  {
+   "a": "Key test",
+   "b": "IgM ELISA or RT‑PCR; seroconversion confirms infection"
+  },
+  {
+   "a": "First‑line",
+   "b": "Supportive care; ribavirin only in research settings"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Rift Valley fever (RVF) is an arboviral disease endemic to sub‑Saharan Africa and the Arabian Peninsula. Outbreaks follow heavy rains that boost mosquito populations. In low‑resource hospitals, patients often present with fever, headache, and nonspecific malaise before complications develop.",
+   "h": "Definition and classification",
+   "p": "Rift Valley fever is an acute zoonotic arboviral infection with a spectrum from mild febrile illness to severe hemorrhagic or neurologic disease.",
    "b": [
-    "Incubation 2–6 days",
-    "Case fatality up to 10 % in severe forms",
-    "Occupational risk: herders, abattoir workers, veterinarians"
+    "It is caused by Rift Valley fever virus, a single‑stranded RNA virus in the Phenuiviridae family.",
+    "Classified as a biosafety level 3 pathogen due to potential for severe outbreaks.",
+    "Clinical forms include mild febrile, hepatic, hemorrhagic, and encephalitic presentations.",
+    "Incubation period ranges from 2 to 6 days after exposure.",
+    "Severity correlates with viral load and host immune response."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "RVFV is a single‑stranded, negative‑sense RNA virus in the family Phenuiviridae. It replicates in the cytoplasm of infected cells and can infect a wide range of mammals.",
+   "h": "Epidemiology",
+   "p": "RVF occurs in sub‑Saharan Africa, with periodic epizootics linked to heavy rainfall and mosquito breeding.",
    "b": [
-    "Enveloped, spherical ~100 nm",
-    "Three genome segments (L, M, S)",
-    "Stable in dried blood for weeks"
+    "Most cases are reported in Kenya, Tanzania, Sudan, and South Africa during rainy seasons.",
+    "Human infection peaks after livestock outbreaks, often affecting herders, abattoir workers, and veterinarians.",
+    "Seroprevalence studies show higher rates in rural communities than urban areas.",
+    "Outbreaks follow El Nino‑related flooding that expands Aedes egg hatching.",
+    "Case‑fatality rate reaches up to 10 % in severe hemorrhagic or encephalitic disease."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "The virus circulates between livestock (sheep, goats, cattle) and mosquitoes. Humans acquire infection via bite of infected Aedes or Culex mosquitoes, or through contact with blood/tissues of viremic animals.",
+   "h": "Aetiology and risk factors",
+   "p": "The virus circulates among domestic ruminants and is transmitted to humans by vectors or direct contact.",
    "b": [
-    "Vertical transmission in Aedes eggs (explains sudden outbreaks)",
-    "Mechanical transmission by other biting insects is possible",
-    "No human‑to‑human spread"
+    "Aedes mosquito bites are the primary natural route of transmission to humans.",
+    "Handling of blood, tissues, or aborted fetuses from infected animals provides a mechanical transmission route.",
+    "Occupations with frequent animal exposure (herders, slaughterhouse staff) carry highest risk.",
+    "Living in flood‑prone lowland areas increases mosquito breeding and infection risk.",
+    "Absence of vector control and personal protective equipment amplifies exposure.",
+    "Pregnancy may predispose to more severe hepatic involvement, though data are limited."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "RVF presents in three clinical patterns: a mild flu‑like syndrome, a severe hepatic‑hemorrhagic form, and a neuroinvasive form. Severity is influenced by age, pregnancy, and underlying liver disease.",
+   "h": "Pathogenesis: how it develops",
+   "p": "After inoculation, the virus replicates in dendritic cells, spreads to the liver, and may involve the CNS or vasculature.",
    "b": [
-    "Mild: fever, myalgia, arthralgia, retro‑orbital pain",
-    "Severe: jaundice, elevated transaminases, hemorrhagic diathesis, renal failure",
-    "Neuro: meningitis, encephalitis, seizures, focal deficits"
+    "Virus enters skin via mosquito bite, infecting local dendritic cells and macrophages within hours.",
+    "Viremia peaks 3–5 days, allowing hepatic infection that causes hepatocellular necrosis and elevated transaminases.",
+    "Endothelial infection leads to capillary leakage, producing hemorrhagic manifestations such as petechiae and epistaxis.",
+    "In some patients, virus crosses the blood‑brain barrier, causing encephalitis with altered mental status.",
+    "Laboratory findings mirror organ involvement: leukopenia, thrombocytopenia, raised bilirubin, and abnormal coagulation profile."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "In resource‑limited settings, clinical suspicion guides early management. Confirmatory tests are serology (IgM ELISA) and RT‑PCR; both may be unavailable, requiring reliance on epidemiology and basic labs.",
-   "t": [
-    {
-     "a": "Complete blood count",
-     "b": "Is there thrombocytopenia or leukopenia? Low platelets support hemorrhagic risk; normal counts do not exclude disease"
-    },
-    {
-     "a": "Liver function tests",
-     "b": "Are transaminases markedly raised? Values >5 × ULN suggest severe hepatic involvement"
-    },
-    {
-     "a": "IgM ELISA for RVFV (if lab exists)",
-     "b": "Positive IgM indicates recent infection; negative early in disease does not rule out infection"
-    },
-    {
-     "a": "RT‑PCR on serum or whole blood",
-     "b": "Detects viral RNA within first 5 days; a positive result confirms diagnosis"
-    },
-    {
-     "a": "If serology/PCR unavailable, use WHO case definition",
-     "b": "Fever + epidemiologic link + any two: jaundice, hemorrhage, encephalitis → probable case"
-    }
+   "h": "Pathology and organ changes",
+   "p": "Rift Valley fever is a mosquito-borne Phenuiviridae infection that mainly injures the liver and can affect the brain, eyes, and blood vessels. Severe disease causes widespread liver cell death, bleeding, and small blood vessel damage.",
+   "b": [
+    "Liver: yellow discoloration, swollen liver, bleeding into liver tissue and under its capsule.",
+    "Liver cells: widespread cell death, swollen cells, small areas of dead tissue, and inflammatory cells around portal tracts.",
+    "Kidneys: small areas of dead tissue and inflammation of kidney tubules.",
+    "Spleen and lymph nodes: congestion and increased white pulp activity.",
+    "Brain: inflammation around blood vessels and small bleeding spots in severe neurological disease.",
+    "Eyes: inflammation of the retina with possible retinal scarring and vision loss."
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "No specific antiviral is approved. Management is supportive, focusing on organ protection, hemorrhage control, and prevention of secondary infections.",
+   "h": "Clinical features",
+   "p": "Most people have a short feverish illness that gets better without treatment. A small number develop severe hepatitis, bleeding, brain inflammation, or eye disease after the initial fever.",
    "b": [
-    "Aggressive fluid resuscitation; avoid hypotension",
-    "Transfusion of platelets or fresh frozen plasma for active bleeding",
-    "Empiric broad‑spectrum antibiotics only if bacterial superinfection suspected",
-    "Ribavirin may be used experimentally where available, but toxicity limits routine use"
+    "Sudden fever, headache, muscle pain, joint pain, and sensitivity to light lasting two to seven days.",
+    "Flushed face, red eyes, and small red or purple spots on the skin.",
+    "Severe disease: yellow skin and eyes, vomiting blood, black stools, bleeding from gums or injection sites, and confusion.",
+    "Neurological form: severe headache, confusion, seizures, or coma one to four weeks after the first illness.",
+    "Eye form: blurred vision or blind spots, sometimes with retinal lesions, appearing one to three weeks later.",
+    "Death usually results from liver failure or uncontrolled bleeding in severe cases."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about mosquito bites, contact with animal blood or tissues, and recent travel to affected areas. Examine for fever, yellowing, rash, bleeding sites, and neurological signs.",
+   "b": [
+    "Occupational risk: herders, abattoir workers, veterinarians, and people handling slaughtered sheep, goats, or cattle.",
+    "Incubation is usually two to six days after exposure.",
+    "Check temperature, pulse, blood pressure, and level of consciousness at every review.",
+    "Look for yellow eyes and skin, small red or purple spots, and bleeding from gums, nose, or wounds.",
+    "Test pupil responses, limb strength, coordination, and neck stiffness if headache or confusion is present.",
+    "Record any recent animal abortions or deaths in the local herd as a clue to outbreak risk."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests distinguish Rift Valley fever from malaria, typhoid, hepatitis, and other viral haemorrhagic fevers. Results guide isolation and supportive care while waiting for confirmation.",
+   "b": [
+    "Send blood for PCR and serology early in illness; repeat serology after one week if first test is negative.",
+    "Check liver enzymes, bilirubin, full blood count, and clotting daily in severe disease.",
+    "Use malaria testing in all febrile patients in endemic areas.",
+    "Consider lumbar puncture only if neurological signs and no signs of raised pressure or bleeding risk.",
+    "Isolate suspected cases and use standard precautions until viral haemorrhagic fever is excluded."
    ],
    "t": [
     {
-     "a": "Monitor urine output and creatinine",
-     "b": "Detect early renal failure; initiate renal protective measures"
+     "a": "Blood PCR for Rift Valley fever virus RNA",
+     "b": "Answers whether active infection is present. Positive result confirms infection; negative early result does not exclude it."
     },
     {
-     "a": "Serial liver enzymes",
-     "b": "Guide intensity of hepatic support and need for transfer to higher‑level care"
+     "a": "IgM and IgG serology",
+     "b": "Answers whether the immune system has responded. IgM suggests recent infection; rising IgG between paired samples confirms recent infection."
+    },
+    {
+     "a": "Liver enzymes and bilirubin",
+     "b": "Answers the degree of liver injury. Raised alanine transaminase, aspartate transaminase, and bilirubin indicate hepatitis."
+    },
+    {
+     "a": "Full blood count and clotting tests",
+     "b": "Answers whether bleeding risk is increased. Low platelets and prolonged clotting times support severe disease."
+    },
+    {
+     "a": "Malaria blood film or rapid test",
+     "b": "Answers whether fever is due to malaria. Negative result makes malaria less likely but does not exclude co-infection."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Examiners love to test integration of epidemiology, pattern recognition, and pragmatic management in low‑resource settings.",
+   "h": "Differential diagnosis",
+   "p": "Rift Valley fever is an acute febrile illness caused by Rift Valley fever virus, a mosquito-borne Phenuiviridae arbovirus. It must be distinguished from other causes of fever, hepatitis and haemorrhage common in East Africa.",
    "b": [
-    "Always ask about recent floods, livestock exposure, or animal abortions",
-    "Distinguish RVF from malaria (fever + hepatomegaly) by presence of hemorrhage or encephalitis",
-    "Remember that a normal platelet count does not exclude early RVF"
+    "Malaria: fever with anaemia; confirmed by blood smear or rapid antigen test.",
+    "Typhoid fever: sustained fever and abdominal symptoms; confirmed by blood culture.",
+    "Dengue: Aedes-borne fever with rash and thrombocytopenia; confirmed by serology or PCR.",
+    "Yellow fever: fever, jaundice and bleeding; confirmed by serology or PCR.",
+    "Leptospirosis: fever with conjunctival suffusion and renal involvement; confirmed by serology.",
+    "Viral hepatitis: fever with jaundice; confirmed by liver enzymes and hepatitis serology."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Most infections are mild and self-limiting, but a minority progress to severe disease with liver failure, haemorrhage, encephalitis or eye disease.",
+   "b": [
+    "Mild disease: fever, headache, muscle pain and malaise lasting several days.",
+    "Severe hepatic disease: jaundice, vomiting and bleeding with high mortality.",
+    "Haemorrhagic fever: widespread bleeding, petechiae and shock.",
+    "Encephalitis: confusion, seizures and focal neurological signs.",
+    "Ocular disease: retinal lesions causing blurred vision or permanent visual loss."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "There is no specific antiviral treatment; care is supportive and directed at complications. Isolate only to prevent nosocomial blood exposure and protect staff from needlestick injury.",
+   "b": [
+    "Confirm diagnosis with PCR early in illness or IgM serology later.",
+    "Give paracetamol for fever and pain; avoid aspirin because of bleeding risk.",
+    "Maintain hydration and correct electrolyte disturbances.",
+    "Transfuse blood or platelets for significant haemorrhage or severe thrombocytopenia.",
+    "Manage hepatic failure, seizures and shock in a high-dependency setting.",
+    "Notify public health authorities and trace mosquito exposure."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Paracetamol is the main analgesic and antipyretic; no specific antiviral drug is recommended. Blood products are used only for clinically important bleeding or severe thrombocytopenia.",
+   "b": [
+    "Paracetamol: inhibits central prostaglandin synthesis to reduce fever and pain.",
+    "Absorbed orally, metabolised mainly in the liver, eliminated renally.",
+    "Major adverse effect is dose-related hepatocellular necrosis from toxic metabolite.",
+    "Contraindicated in severe liver disease; caution with chronic alcohol use.",
+    "Interacts with enzyme inducers such as rifampicin and carbamazepine.",
+    "Monitor liver enzymes and signs of bleeding or worsening organ failure."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Rift Valley fever is a mosquito-borne Phenuiviridae infection that can range from a short flu-like illness to severe liver failure, bleeding, brain inflammation, or eye disease. Most people recover fully, but a small proportion develop life-threatening complications within days of onset.",
+   "b": [
+    "Severe hepatitis with jaundice, right upper quadrant pain, and bleeding from gums, nose, or injection sites indicates high-risk disease.",
+    "Encephalitis presents with fever, new confusion, seizures, or focal weakness one to two weeks after the initial illness.",
+    "Retinitis causes blurred vision or central scotoma and may leave permanent visual loss.",
+    "Haemorrhagic fever with petechiae, ecchymoses, haematemesis, or melaena carries a high mortality risk.",
+    "Persistent vomiting, oliguria, or altered consciousness are red flags requiring urgent escalation.",
+    "Recovery is usually complete in mild cases, but severe disease can cause lasting organ damage or death."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, extremes of age, and underlying organ or immune disease can change the course and risks of Rift Valley fever. Clinical teams should identify these groups early because they may need closer monitoring and earlier referral.",
+   "b": [
+    "Pregnancy: infection is associated with miscarriage and stillbirth; manage in obstetric-led care with close fetal and maternal monitoring.",
+    "Breastfeeding: continue breastfeeding unless the mother is too unwell; no specific evidence that milk transmits the virus.",
+    "Newborns and children: infants may present with poor feeding, lethargy, or fever without localising signs; watch for dehydration and neurological features.",
+    "Older people: higher risk of severe hepatitis, haemorrhage, and encephalitis; assess baseline cognition and organ function early.",
+    "Kidney disease: monitor urine output and creatinine because oliguria and acute kidney injury worsen prognosis.",
+    "Liver disease: pre-existing cirrhosis increases risk of bleeding and hepatic decompensation; avoid hepatotoxic medicines where possible.",
+    "HIV: advanced immunosuppression may prolong viraemia and atypical presentation; continue antiretrovirals and manage supportively."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention centres on avoiding mosquito bites and contact with infected animal blood or tissues, especially during outbreaks. There is no widely available human vaccine or specific antiviral treatment, so supportive care and public health measures are key.",
+   "b": [
+    "Primary prevention: use insecticide-treated nets, repellent, and protective clothing; avoid slaughtering sick animals without gloves.",
+    "Secondary prevention: early isolation of suspected cases, rapid notification to health authorities, and contact tracing during outbreaks.",
+    "Tertiary prevention: physiotherapy and visual rehabilitation after encephalitis or retinitis; monitor liver and kidney function during recovery.",
+    "Vaccination: animal vaccines exist in endemic areas; human vaccines are not routinely available outside research or high-risk occupational settings.",
+    "Screening: no routine population screening; test symptomatic patients with compatible exposure using PCR or serology.",
+    "Public health: mosquito control, animal vaccination campaigns, safe burial practices, and health education for herders and abattoir workers.",
+    "Prognosis: most mild cases recover within a week; severe haemorrhagic or encephalitic disease has high mortality, and some survivors have lasting vision or neurological deficits."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hemorrhage (e.g., epistaxis, GI bleed)",
-  "Rapidly rising bilirubin >5 mg/dL",
-  "Altered mental status or seizures"
+  "Persistent high fever",
+  "Severe abdominal pain",
+  "Persistent vomiting",
+  "Bleeding from gums or nose",
+  "Blood in vomit or stool",
+  "Yellowing of eyes or skin",
+  "Confusion or altered consciousness"
  ],
  "faq": [
   {
-   "q": "Can RVF be prevented by vaccination?",
-   "a": "A veterinary live‑attenuated vaccine exists for animals; no licensed human vaccine is currently available."
+   "q": "What causes Rift Valley fever?",
+   "a": "Rift Valley fever virus, a mosquito-borne Phenuiviridae virus."
   },
   {
-   "q": "Is ribavirin recommended for routine treatment?",
-   "a": "Ribavirin is not standard; it is reserved for severe cases in research settings because of hemolytic anemia risk."
+   "q": "How is it transmitted?",
+   "a": "Through bites of infected Aedes or Culex mosquitoes and contact with infected animal blood or tissues."
   },
   {
-   "q": "How long does IgM remain positive?",
-   "a": "IgM can persist for 3–6 months, so a positive result indicates recent but not necessarily acute infection."
+   "q": "Is there a specific treatment?",
+   "a": "No specific antiviral treatment; care is supportive."
   }
  ],
  "exam": [
-  "A 28‑year‑old shepherd presents with fever, jaundice, and a recent outbreak of livestock abortions – what is your next diagnostic step? — Use the WHO case definition and order IgM ELISA or PCR if available; otherwise manage as probable RVF.",
-  "How does RVF differ from severe malaria in a patient with fever and hepatomegaly? — Highlight hemorrhagic signs, lack of parasitemia, and epidemiologic link to mosquitoes or animal exposure.",
-  "A patient with RVF develops a platelet count of 45 × 10⁹/L and active epistaxis – what is the immediate management? — Give platelet transfusion and consider fresh frozen plasma; monitor for further bleeding.",
-  "Why is ribavirin not first‑line therapy for RVF despite in‑vitro activity? — Toxicity (hemolytic anemia), limited clinical data, and need for supportive care outweigh benefits.",
-  "In a setting without PCR, which combination of clinical and basic lab findings makes RVF most likely? — Fever, recent flood exposure, jaundice, thrombocytopenia, and transaminases >5 × ULN.",
-  "What are the key infection‑control measures for health‑care workers caring for RVF patients? — Use standard precautions, wear gloves and eye protection when handling blood or animal tissues; no airborne precautions needed.",
-  "A pregnant woman contracts RVF – what specific risk does she face? — High risk of miscarriage, stillbirth, and severe maternal hemorrhage.",
-  "How would you differentiate RVF encephalitis from viral meningitis in a low‑resource ward? — Look for focal neurologic deficits, seizures, and a recent outbreak; CSF may show lymphocytic pleocytosis but is not definitive."
+  "What is the incubation period of Rift Valley fever? — 2 to 6 days after exposure.",
+  "Which groups are at highest occupational risk? — Herders, abattoir workers, and veterinarians.",
+  "What are the three genome segments of Rift Valley fever virus? — L, M, and S segments.",
+  "Which mosquito genera transmit Rift Valley fever? — Aedes and Culex species.",
+  "How is vertical transmission maintained in Aedes mosquitoes? — Infected eggs hatch into mosquitoes that are already infected.",
+  "What severe clinical manifestations can occur? — Hepatitis, hemorrhage, and encephalitis.",
+  "What is the mainstay of management? — Supportive care; no specific antiviral treatment.",
+  "Which diagnostic tests can confirm infection? — Serology or PCR on blood samples.",
+  "Why should aspirin be avoided in suspected viral hemorrhagic fever? — It may increase bleeding risk.",
+  "What precautions should be taken when handling animal specimens? — Use personal protective equipment to avoid contact with blood and aerosols."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old herder in East Africa develops fever, headache and myalgia three days after handling a freshly aborted sheep. Which transmission route best explains this presentation?",
+   "o": [
+    "Aedes mosquito bite",
+    "Person-to-person contact",
+    "Ingestion of unpasteurised milk",
+    "Direct contact with infected animal blood or tissues",
+    "Tick bite"
+   ],
+   "a": 3,
+   "e": "Rift Valley fever spreads through mosquito bites and direct contact with infected animal blood, tissues or birth products; person-to-person transmission is not typical."
+  },
+  {
+   "q": "A patient with suspected Rift Valley fever presents on day 4 of illness. Which test is most appropriate for early laboratory confirmation?",
+   "o": [
+    "IgM serology",
+    "IgG serology",
+    "Blood culture",
+    "RT-PCR on blood",
+    "Chest X-ray"
+   ],
+   "a": 3,
+   "e": "RT-PCR detects viral RNA early in acute illness; IgM appears later and IgG indicates past infection."
+  },
+  {
+   "q": "Which feature of Rift Valley fever virus explains its classification in the family Phenuiviridae?",
+   "o": [
+    "Double-stranded DNA genome",
+    "Single-stranded RNA genome with three segments",
+    "Enveloped icosahedral capsid only",
+    "Retroviral reverse transcriptase",
+    "Non-enveloped naked virus"
+   ],
+   "a": 1,
+   "e": "Rift Valley fever virus is an enveloped bunyavirus-like Phenuiviridae member with a tripartite single-stranded RNA genome."
+  },
+  {
+   "q": "A patient with Rift Valley fever develops jaundice, right upper quadrant pain and bleeding from venepuncture sites. Which severe manifestation is suggested?",
+   "o": [
+    "Encephalitis",
+    "Hepatitis with haemorrhagic fever",
+    "Retinitis",
+    "Acute kidney injury",
+    "Myocarditis"
+   ],
+   "a": 1,
+   "e": "Fever with jaundice, hepatic pain and bleeding indicates severe hepatitis with haemorrhagic fever; encephalitis causes neurological signs instead."
+  },
+  {
+   "q": "A farmer recovers from febrile Rift Valley fever but two weeks later notices blurred vision and retinal lesions. Which late complication is most likely?",
+   "o": [
+    "Retinitis",
+    "Meningoencephalitis",
+    "Fulminant hepatitis",
+    "Chronic arthritis",
+    "Progressive hearing loss"
+   ],
+   "a": 0,
+   "e": "Delayed retinitis can occur after recovery and may cause permanent visual loss; meningoencephalitis presents with confusion, seizures or coma."
+  },
+  {
+   "q": "Which occupational group has the highest risk of Rift Valley fever through direct animal exposure?",
+   "o": [
+    "Office workers",
+    "Herders, abattoir workers and veterinarians",
+    "Airline crew",
+    "School teachers",
+    "Urban sewage workers"
+   ],
+   "a": 1,
+   "e": "Handling infected livestock, aborted foetuses or animal tissues during slaughter or veterinary work carries high occupational risk."
+  },
+  {
+   "q": "A 28-year-old herder in East Africa presents with fever, headache, myalgia and elevated transaminases after mosquito exposure. What is the mainstay of management?",
+   "o": [
+    "Ribavirin",
+    "Supportive care",
+    "Oseltamivir",
+    "Doxycycline",
+    "Convalescent plasma"
+   ],
+   "a": 1,
+   "e": "Supportive care is standard; no specific antiviral is routinely recommended. Ribavirin, oseltamivir and doxycycline are not standard treatments, and convalescent plasma is not routine."
+  },
+  {
+   "q": "A patient with Rift Valley fever develops jaundice, bleeding and confusion. Which severe complication is suggested?",
+   "o": [
+    "Encephalitis",
+    "Retinitis",
+    "Hepatitis with haemorrhagic fever",
+    "Ocular disease",
+    "Meningitis"
+   ],
+   "a": 2,
+   "e": "Jaundice, bleeding and altered consciousness indicate severe hepatitis with haemorrhagic fever. Retinitis causes visual loss, encephalitis causes neurological features without prominent bleeding, and ocular disease is usually milder."
+  },
+  {
+   "q": "A pregnant woman with Rift Valley fever is at increased risk of which outcome?",
+   "o": [
+    "Congenital malformation",
+    "Miscarriage",
+    "Neonatal jaundice",
+    "Preterm labour",
+    "Stillbirth"
+   ],
+   "a": 1,
+   "e": "Infection in pregnancy is associated with miscarriage. The other listed outcomes are not established as characteristic risks."
+  },
+  {
+   "q": "Which diagnostic test detects Rift Valley fever virus RNA early in illness?",
+   "o": [
+    "IgM ELISA",
+    "PCR",
+    "Culture",
+    "IgG ELISA",
+    "Skin biopsy"
+   ],
+   "a": 1,
+   "e": "PCR detects viral RNA early. IgM appears later, IgG indicates past infection, culture is not routine, and skin biopsy is not used."
+  },
+  {
+   "q": "A veterinarian develops fever after handling a sick lamb. Which exposure increases risk of Rift Valley fever?",
+   "o": [
+    "Mosquito bite only",
+    "Contact with animal blood or tissues",
+    "Person-to-person contact",
+    "Drinking unpasteurised milk only",
+    "Eating cooked meat"
+   ],
+   "a": 1,
+   "e": "Contact with infected animal blood or tissues is a key occupational risk. Mosquitoes also transmit, but person-to-person spread is not typical."
+  },
+  {
+   "q": "A patient with suspected Rift Valley fever has fever, hepatitis and retinal lesions. Which ocular complication is characteristic?",
+   "o": [
+    "Retinitis",
+    "Cataract",
+    "Glaucoma",
+    "Uveitis",
+    "Conjunctivitis"
+   ],
+   "a": 0,
+   "e": "Retinitis is the characteristic ocular complication and may cause visual loss. Cataract, glaucoma, uveitis and conjunctivitis are not typical."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the virus family, genome structure and usual mosquito vectors for Rift Valley fever.",
+   "marks": 5,
+   "answer": "Phenuiviridae. Enveloped spherical virus about 100 nm with three genome segments: L, M and S. Main vectors are Aedes species, with Culex species also involved; Aedes can transmit vertically to eggs."
+  },
+  {
+   "q": "List four high-risk groups for severe Rift Valley fever and two routes of exposure besides mosquito bite.",
+   "marks": 5,
+   "answer": "Herders, abattoir workers, veterinarians and slaughterhouse workers. Exposure through contact with infected animal blood, tissues or body fluids and inhalation of aerosols during animal slaughter."
+  },
+  {
+   "q": "State the incubation period and three common clinical features of uncomplicated Rift Valley fever.",
+   "marks": 5,
+   "answer": "Incubation is 2 to 6 days. Common features are fever, headache and muscle pain; some patients also have photophobia, vomiting or liver involvement."
+  },
+  {
+   "q": "Name two laboratory methods used to confirm Rift Valley fever and when each is most useful.",
+   "marks": 5,
+   "answer": "PCR detects viral RNA early in illness. Serology detects IgM or rising IgG later; paired samples help confirm recent infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, transmission, clinical features, diagnosis, management and complications of Rift Valley fever.",
+   "marks": 20,
+   "answer": "**Causes and organism (4 marks)** Rift Valley fever is caused by Rift Valley fever virus, an enveloped spherical Phenuiviridae virus about 100 nm across with three genome segments called L, M and S. It occurs mainly in sub-Saharan Africa and can survive in dried blood for weeks. **Transmission (4 marks)** Humans are infected mainly by bites from infected Aedes or Culex mosquitoes. Aedes mosquitoes can pass the virus to their eggs, so infected adults may emerge already carrying the virus. People can also be infected by contact with infected animal blood, tissues or body fluids, or by inhaling aerosols during slaughter. Herders, abattoir workers and veterinarians are at occupational risk. **Clinical features (4 marks)** Incubation is 2 to 6 days. Uncomplicated illness causes fever, headache, muscle pain, photophobia and vomiting. Severe disease may cause hepatitis, jaundice, bleeding, encephalitis or retinal inflammation. Case fatality can reach 10 percent in severe forms. **Investigations (4 marks)** Diagnosis uses clinical suspicion with exposure history. PCR detects viral RNA early in illness. Serology detects IgM or a rising IgG titre using paired samples. Liver tests may show hepatitis. Other causes of fever, hepatitis and haemorrhage must be excluded. **Management (2 marks)** Care is supportive. There is no specific antiviral treatment. Manage fever, pain, hydration and any bleeding or organ failure. Monitor liver and kidney function and neurological status. **Complications (2 marks)** Complications include severe hepatitis, haemorrhage, encephalitis and retinal disease with possible vision loss. Death occurs in a proportion of severe cases."
+  }
  ],
  "related": [
   "Yellow fever",
-  "Dengue fever",
-  "Crimean‑Congo hemorrhagic fever",
-  "Hepatitis E",
-  "Malaria",
-  "Viral encephalitis"
+  "Dengue",
+  "Zika virus infection",
+  "Crimean-Congo hemorrhagic fever",
+  "Viral hemorrhagic fevers",
+  "Arboviral infections",
+  "Phenuiviridae",
+  "Zoonotic infections"
  ],
- "kind": "microbe",
+ "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-12",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

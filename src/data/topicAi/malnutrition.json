@@ -1,309 +1,504 @@
 {
  "medical": true,
- "clinicalScope": "Acute and chronic malnutrition in children (6–59 months) in low‑resource, East African hospitals",
- "title": "Child Malnutrition",
+ "clinicalScope": "Malnutrition in children in East African low-resource hospitals.",
+ "title": "Paediatric Malnutrition",
  "subject": "Paediatrics",
- "summary": "Malnutrition is a life‑threatening condition where a child’s diet fails to meet energy, protein or micronutrient needs, leading to wasting, stunting or both. In low‑resource settings, infections, poverty and feeding practices drive the problem. Clinicians must recognise signs, stage severity, treat underlying causes and provide therapeutic feeds.",
+ "summary": "Malnutrition means a child's diet does not provide enough energy, protein or micronutrients. It causes wasting, stunting or both and increases the risk of death and infection.",
  "aka": [
-  "Wasting",
-  "Stunting"
+  "Undernutrition",
+  "Protein-energy malnutrition"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Diet fails to meet energy, protein or micronutrient needs."
+  },
+  {
+   "a": "Wasting",
+   "b": "Weight-for-height Z score below minus 2."
+  },
+  {
+   "a": "Stunting",
+   "b": "Height-for-age Z score below minus 2."
+  },
+  {
+   "a": "Severe acute malnutrition",
+   "b": "Z score below minus 3, MUAC under 11.5 cm, or bilateral pitting oedema."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Malnutrition in children is classified by anthropometry and oedema. It is a leading cause of morbidity and mortality worldwide, especially in sub‑Saharan Africa.",
+   "h": "Definition and classification",
+   "p": "Malnutrition is a condition where a child's diet fails to meet energy, protein or micronutrient needs, leading to wasting, stunting or both.",
    "b": [
-    "Acute malnutrition: wasting (weight‑for‑height Z < ‑2) or severe wasting (Z < ‑3)",
-    "Chronic malnutrition: stunting (height‑for‑age Z < ‑2)",
-    "Moderate acute malnutrition (MAM): Z ‑2 to ‑3 or MUAC 11.5–12.5 cm",
-    "Severe acute malnutrition (SAM): Z < ‑3, MUAC < 11.5 cm or bilateral oedema",
-    "Prevalence in East Africa: 15–30 % of children 6–59 mo",
-    "Mortality: up to 20 % in untreated SAM"
+    "Acute malnutrition means recent weight loss or wasting, shown by low weight-for-height.",
+    "Chronic malnutrition means long-term growth failure, shown by low height-for-age.",
+    "Moderate acute malnutrition is weight-for-height Z score between minus 2 and minus 3.",
+    "Severe acute malnutrition is weight-for-height Z score below minus 3.",
+    "Severe wasting is identified by MUAC under 11.5 cm or bilateral pitting oedema.",
+    "Kwashiorkor involves oedema; marasmus involves severe wasting without oedema."
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "The root causes are multifactorial, with infections and food insecurity at the forefront.",
+   "h": "Epidemiology",
+   "p": "Malnutrition mainly affects young children in poor households with limited food and frequent infections.",
    "b": [
-    "Inadequate intake: poverty, food insecurity, poor feeding practices",
-    "Recurrent infections: diarrhoea, pneumonia, malaria, TB, HIV",
-    "Poor sanitation and hygiene",
-    "Parasitic infestations: helminths, schistosomiasis",
-    "Maternal factors: undernutrition, young age, short birth spacing",
-    "Cultural practices: food taboos, preferential feeding",
-    "Underlying disease: congenital heart disease, renal failure, malabsorption"
-   ],
-   "t": [
-    {
-     "a": "MUAC",
-     "b": "MUAC < 11.5 cm = SAM; 11.5–12.5 cm = MAM"
-    },
-    {
-     "a": "Weight‑for‑height Z",
-     "b": "Z < ‑3 = SAM; ‑3 to ‑2 = MAM"
-    },
-    {
-     "a": "Bilateral pitting oedema",
-     "b": "Presence = SAM"
-    }
+    "Children under five years are most at risk because of rapid growth needs.",
+    "Poverty, food insecurity and poor feeding practices increase risk.",
+    "Repeated diarrhoea, measles and respiratory infections worsen nutritional status.",
+    "It is common in East Africa, including Kenya, especially during drought or famine.",
+    "Rural areas and urban slums have higher rates than wealthy urban centres.",
+    "Boys and girls are similarly affected, though social factors may differ."
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Malnutrition disrupts energy balance, protein synthesis and micronutrient‑dependent pathways, impairing growth and immunity.",
+   "h": "Aetiology and risk factors",
+   "p": "Causes include insufficient food intake, poor nutrient absorption and increased losses from illness.",
    "b": [
-    "Energy deficit → catabolism of fat and muscle",
-    "Protein loss → hypoalbuminaemia, oedema, impaired immune function",
-    "Micronutrient deficiencies (e.g., zinc, vitamin A) → impaired cell signalling and barrier integrity",
-    "Infections increase metabolic demand and nutrient loss",
-    "Malabsorption reduces nutrient uptake",
-    "Cytokine‑mediated inflammation alters growth hormone axis"
-   ],
-   "t": [
-    {
-     "a": "Serum albumin",
-     "b": "Low albumin correlates with oedema and poor wound healing"
-    }
+    "Inadequate breastfeeding or complementary feeding causes energy and protein deficit.",
+    "Recurrent diarrhoea reduces nutrient absorption and increases losses.",
+    "Chronic infections such as tuberculosis and HIV increase metabolic demand.",
+    "Micronutrient deficiencies, including vitamin A and iron, contribute to illness.",
+    "Large families with short birth intervals strain household food resources.",
+    "Maternal malnutrition and low birth weight predispose infants to poor growth."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical features vary with severity and type.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Reduced intake or increased loss leads to energy deficit, then the body breaks down tissue for fuel.",
    "b": [
-    "Wasting: thin limbs, visible ribs, sunken eyes, dry skin",
-    "Stunting: short stature, delayed milestones",
-    "SAM: oedema (legs, feet, face), oedematous limbs, lethargy",
-    "MAM: mild wasting, normal growth velocity",
-    "Micronutrient signs: night blindness, koilonychia, angular cheilitis"
-   ],
-   "t": [
-    {
-     "a": "MUAC",
-     "b": "MUAC < 11.5 cm = SAM"
-    }
+    "Energy deficit causes the body to use fat stores, resulting in weight loss and wasting.",
+    "Protein deficiency reduces plasma oncotic pressure, causing fluid to move into tissues.",
+    "This fluid shift produces bilateral pitting oedema in kwashiorkor.",
+    "Chronic nutrient lack suppresses growth hormone and insulin-like growth factor.",
+    "Growth plate activity slows, producing stunting or low height-for-age.",
+    "Immune barriers weaken, increasing infection frequency and severity."
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "History focuses on feeding, illness, sanitation and family context. Examination looks for anthropometry, oedema and growth markers.",
+   "h": "Pathology and organ changes",
+   "p": "Malnutrition means the diet does not supply enough energy, protein or micronutrients for growth and body function. It causes wasting, stunting, micronutrient deficiency and organ shrinkage.",
    "b": [
-    "Ask about last 7‑day food intake, breastfeeding, complementary feeds",
-    "Document diarrhoea, cough, fever, weight loss",
-    "Measure weight, height/length, MUAC, skinfolds",
-    "Check for bilateral pitting oedema, skin turgor, hair texture",
-    "Assess developmental milestones"
-   ],
-   "t": [
-    {
-     "a": "Skinfold thickness",
-     "b": "Low triceps skinfold <5 mm in children 6–59 mo"
-    }
+    "Gross: loss of subcutaneous fat and muscle, especially buttocks and thighs; shrunken liver, heart and gut; thin abdominal wall.",
+    "Microscopic: smaller muscle fibres, reduced gut villi height, fewer immune cells in lymphoid tissue, fatty change in liver cells.",
+    "Organs affected: brain growth slows, immune system weakens, gut lining thins, heart muscle shrinks, liver enlarges with fatty change.",
+    "Severe acute malnutrition is weight-for-height Z score below minus 3, mid-upper arm circumference under 11.5 cm, or bilateral pitting oedema.",
+    "Chronic malnutrition causes stunting, defined as height-for-age Z score below minus 2.",
+    "Moderate acute malnutrition is weight-for-height Z score between minus 2 and minus 3."
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Conditions mimicking malnutrition must be excluded.",
+   "h": "Clinical features",
+   "p": "A malnourished child looks thin, is short for age, may have swollen feet, and gets infections more often. Severe cases can be lethargic and have poor appetite.",
    "b": [
-    "Kwashiorkor (protein‑deficient but oedema present)",
-    "Marasmus (protein‑energy but no oedema)",
-    "Congenital heart disease (failure, oedema)",
-    "Hypothyroidism (growth failure)",
-    "Celiac disease (malabsorption)",
-    "Chronic infections (TB, HIV)"
-   ],
-   "t": [
-    {
-     "a": "Serum thyroid stimulating hormone",
-     "b": "Elevated TSH with low free T4"
-    }
+    "Wasting: visible ribs, loose skin folds, prominent bones, loss of buttock and thigh muscle.",
+    "Stunting: short height for age with relatively normal body proportions.",
+    "Bilateral pitting oedema: pressing the foot leaves a dent that stays for seconds, starting on the feet and spreading upward.",
+    "Hair becomes thin, sparse and easily plucked; skin may be dry, pale or show flaky patches.",
+    "Apathy, irritability, reduced appetite and delayed milestones are common.",
+    "Repeated infections such as diarrhoea, pneumonia and skin infections occur more often and last longer."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about feeding, illness, food access and immunisation; examine for wasting, oedema and signs of vitamin deficiency. Accurate staging guides treatment.",
+   "b": [
+    "History: exclusive breastfeeding duration, complementary foods, meal frequency, recent illness, diarrhoea, measles, HIV exposure and food security.",
+    "Examination: measure weight, length or height, mid-upper arm circumference and check for bilateral pitting oedema.",
+    "Look for angular stomatitis, glossitis, night blindness, Bitot spots, pale conjunctiva and goitre.",
+    "Check temperature, pulse, respiratory rate, oxygen saturation and capillary refill to detect shock or infection.",
+    "Assess consciousness, muscle tone, power and developmental milestones.",
+    "Classify as no acute malnutrition, moderate acute malnutrition or severe acute malnutrition using anthropometric cut-offs."
    ]
   },
   {
    "h": "Investigations and how to read them",
-   "p": "Basic labs guide severity and complications; advanced tests are often unavailable.",
-   "b": [
-    "Full blood count – anaemia, leucopenia",
-    "Serum electrolytes – sodium, potassium",
-    "Serum albumin – protein status",
-    "CRP/ESR – infection",
-    "Urine dipstick – proteinuria",
-    "Chest X‑ray – pneumonia",
-    "Stool microscopy – parasites"
-   ],
+   "p": "Tests confirm severity, identify complications and guide feeding and treatment. Results must be interpreted with the child's clinical state.",
    "t": [
     {
-     "a": "CRP",
-     "b": "High CRP in SAM indicates complicated case"
+     "a": "Weight-for-height or weight-for-length Z score",
+     "b": "Answers how severe wasting is. Below minus 3 indicates severe acute malnutrition; minus 2 to minus 3 indicates moderate acute malnutrition."
     },
     {
-     "a": "Serum albumin",
-     "b": "Albumin <2.5 g/dL suggests severe protein loss"
+     "a": "Height-for-age Z score",
+     "b": "Answers chronic malnutrition. Below minus 2 indicates stunting."
+    },
+    {
+     "a": "Mid-upper arm circumference",
+     "b": "Answers rapid severe malnutrition risk. Under 11.5 cm indicates severe acute malnutrition in children 6 to 59 months."
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Answers hypoglycaemia risk. Low glucose requires immediate treatment before feeding."
+    },
+    {
+     "a": "Haemoglobin",
+     "b": "Answers anaemia severity. Low haemoglobin supports nutritional anaemia but must be interpreted with infection and malaria status."
+    },
+    {
+     "a": "HIV test",
+     "b": "Answers whether HIV contributes to malnutrition and recurrent infection. Positive result changes management and feeding counselling."
     }
+   ]
+  },
+  {
+   "h": "glance",
+   "p": "Key facts to remember before a ward round or exam.",
+   "b": [
+    "Definition: diet fails to meet energy, protein or micronutrient needs.",
+    "Severe acute malnutrition: Z score below minus 3, MUAC under 11.5 cm, or bilateral pitting oedema.",
+    "Key sign: bilateral pitting oedema starting in the feet.",
+    "First test: weight-for-height Z score and mid-upper arm circumference."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Malnutrition means a child’s diet does not meet energy, protein or micronutrient needs, causing wasting, stunting or both. In low-resource settings infections, poverty and poor feeding practices drive it.",
+   "b": [
+    "Chronic diseases such as tuberculosis or HIV cause poor intake and weight loss.",
+    "Congenital heart disease raises energy needs and reduces feeding.",
+    "Cerebral palsy or cleft palate impair sucking and swallowing.",
+    "Inborn errors of metabolism cause failure to thrive despite intake.",
+    "Endocrine disorders such as hypothyroidism impair growth.",
+    "Malabsorption from coeliac disease or chronic diarrhoea limits nutrient uptake."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "WHO classification guides treatment pathways.",
+   "p": "Acute malnutrition is wasting measured by weight-for-height Z score or mid-upper arm circumference. Severe wasting is Z score below minus 3 or MUAC under 11.5 cm; bilateral pitting oedema also defines severe acute malnutrition.",
    "b": [
-    "SAM: MUAC < 11.5 cm or weight‑for‑height Z < ‑3 or oedema",
-    "MAM: MUAC 11.5–12.5 cm or weight‑for‑height Z ‑3 to ‑2",
-    "Complicated SAM: presence of danger signs (convulsions, lethargy, dehydration, pneumonia, oedema, diarrhoea)"
-   ],
-   "t": [
-    {
-     "a": "Danger signs",
-     "b": "Convulsions, lethargy, dehydration, pneumonia, oedema, diarrhoea"
-    }
-   ]
-  },
-  {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑existing conditions can mask or worsen malnutrition.",
-   "b": [
-    "HIV infection – immunosuppression, wasting",
-    "Malaria – anaemia, fever",
-    "TB – chronic cough, weight loss",
-    "Diarrhoea – fluid loss, nutrient loss",
-    "Sickle cell disease – anaemia, pain crises"
-   ],
-   "t": [
-    {
-     "a": "HIV test",
-     "b": "Positive status requires ART initiation"
-    }
+    "Moderate acute malnutrition: weight-for-height Z score between minus 2 and minus 3.",
+    "Severe acute malnutrition: weight-for-height Z score below minus 3.",
+    "MUAC under 11.5 cm indicates severe acute malnutrition.",
+    "Bilateral pitting oedema indicates severe acute malnutrition regardless of weight.",
+    "Complicated severe acute malnutrition has medical complications or poor appetite.",
+    "Uncomplicated severe acute malnutrition has no complications and good appetite."
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "Treat the underlying cause, provide therapeutic feeds and monitor closely.",
+   "p": "First treat infections and correct dehydration, then start feeding cautiously to avoid refeeding syndrome. Monitor closely in low-resource hospitals.",
    "b": [
-    "Assess for danger signs; if present, admit",
-    "Give IV antibiotics (e.g., ampicillin + gentamicin) for complicated SAM",
-    "Start ReSoMal (low‑sodium, high‑potassium) orally or IV",
-    "Administer therapeutic milk (F-75, then F-100) in phases",
-    "Give micronutrient supplements (vitamin A, zinc)",
-    "Re‑evaluate MUAC and weight weekly",
-    "Plan for outpatient follow‑up after discharge"
-   ],
-   "t": [
-    {
-     "a": "ReSoMal",
-     "b": "Contains 75 mEq/L sodium, 75 mEq/L potassium, 10 mEq/L chloride, 5 mEq/L calcium, 5 mEq/L magnesium, 5 mEq/L phosphate, 5 mEq/L citrate, 5 mEq/L bicarbonate, 5 mEq/L lactate, 5 mEq/L glucose"
-    }
+    "Assess airway, breathing, circulation and check for shock or severe dehydration.",
+    "Treat hypoglycaemia and hypothermia before feeding begins.",
+    "Give IV antibiotics for complicated severe acute malnutrition.",
+    "Use low-sodium, high-potassium ReSoMal for diarrhoea dehydration.",
+    "Start therapeutic feeds in small, frequent amounts and increase gradually.",
+    "Treat micronutrient deficiencies and immunise when the child is stable."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics treat bacterial infection in complicated severe acute malnutrition. ReSoMal replaces fluid and electrolytes safely in severe malnutrition.",
+   "b": [
+    "Broad-spectrum IV antibiotics cover common bacterial pathogens in malnourished children.",
+    "ReSoMal has low sodium and high potassium to match abnormal electrolyte status.",
+    "Antibiotics act by inhibiting bacterial cell wall or protein synthesis.",
+    "ReSoMal is absorbed across the intestinal lining to restore circulating volume.",
+    "Antibiotic adverse effects include rash, diarrhoea and rare anaphylaxis.",
+    "ReSoMal adverse effects include fluid overload if given too rapidly.",
+    "Avoid antibiotics in viral illness without bacterial signs.",
+    "Monitor urine output, electrolyte levels and clinical response during treatment."
    ]
   },
   {
    "h": "Complications and red flags",
-   "p": "Early recognition of complications prevents mortality.",
+   "p": "Malnutrition means a child’s diet does not meet energy, protein or micronutrient needs, causing wasting, stunting or both. Severe acute malnutrition is weight-for-height Z score below minus 3, mid-upper arm circumference under 11.5 cm, or bilateral pitting oedema.",
    "b": [
-    "Severe dehydration – hypotension, tachycardia",
-    "Sepsis – high fever, tachypnoea, altered consciousness",
-    "Electrolyte imbalance – hyponatraemia, hypokalaemia",
-    "Hypoglycaemia – lethargy, seizures",
-    "Oedema‑related complications – ascites, pleural effusion"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure",
-     "b": "SBP <70 mmHg in children <5 mo indicates shock"
-    }
+    "Bilateral pitting oedema indicates severe acute malnutrition and higher death risk even if weight looks acceptable.",
+    "Repeated diarrhoea, pneumonia and measles worsen malnutrition and increase mortality.",
+    "Severe anaemia causes pallor, breathlessness and reduced exercise tolerance.",
+    "Vitamin A deficiency causes night blindness and can progress to corneal ulceration and blindness.",
+    "Rickets causes bowed legs, wrist widening and bone pain from vitamin D or calcium deficiency.",
+    "Red flags: lethargy, unconsciousness, severe respiratory distress, shock, persistent vomiting and high fever."
    ]
   },
   {
-   "h": "Special groups",
-   "p": "Certain populations need tailored approaches.",
+   "h": "Mother, baby and child",
+   "p": "Maternal undernutrition can reduce fetal growth and breast milk volume. Exclusive breastfeeding for six months protects against infection and malnutrition.",
    "b": [
-    "Infants <6 mo – exclusive breastfeeding, monitor weight gain",
-    "Children with HIV – ART, cotrimoxazole prophylaxis",
-    "Children with chronic disease – adjust feeds",
-    "Pregnant adolescents – nutritional counselling"
-   ],
-   "t": [
-    {
-     "a": "Cotrimoxazole",
-     "b": "Start at 6 mo of age"
-    }
+    "Pregnancy: maternal malnutrition raises risks of low birth weight, preterm birth and fetal growth restriction.",
+    "Breastfeeding: exclusive breastfeeding for six months reduces diarrhoea and respiratory infections.",
+    "Newborns: low birth weight babies need feeding support and close weight monitoring.",
+    "Children: recurrent infections, poor appetite and failure to thrive suggest chronic malnutrition.",
+    "Older people: not a primary focus in paediatric malnutrition.",
+    "Kidney and liver disease: chronic disease increases nutrient losses and reduces intake.",
+    "HIV: HIV increases energy needs, worsens appetite and raises risk of severe acute malnutrition."
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "With timely care, survival is high; long‑term follow‑up ensures catch‑up growth.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention improves food security, breastfeeding and infection control. Secondary prevention detects growth faltering early through routine weighing. Tertiary prevention treats established malnutrition and prevents relapse.",
    "b": [
-    "Survival >90 % with WHO protocol",
-    "Weight gain >5 % of baseline in 2 weeks indicates recovery",
-    "Re‑evaluate MUAC monthly for 6 months",
-    "Community education on complementary feeding",
-    "Improve sanitation and food security"
-   ],
-   "t": [
-    {
-     "a": "MUAC gain",
-     "b": "Increase >1 cm in 2 weeks"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may give false readings in malnutrition.",
-   "b": [
-    "Serum albumin low due to dilution, not protein loss",
-    "CRP may be normal in chronic infection",
-    "MUAC may be misleading in oedematous children"
-   ],
-   "t": [
-    {
-     "a": "Albumin",
-     "b": "Interpret with clinical context"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic malnutrition but differ in etiology.",
-   "b": [
-    "Kwashiorkor – oedema with protein deficiency but normal MUAC",
-    "Marasmus – wasting without oedema",
-    "Congenital heart failure – oedema, failure to thrive",
-    "Hypothyroidism – growth failure, dry skin"
+    "Primary prevention: promote exclusive breastfeeding, complementary feeding, hygiene and immunisation.",
+    "Secondary prevention: plot weight-for-age at every visit and act when growth crosses downward centiles.",
+    "Tertiary prevention: provide therapeutic feeding, treat infections and counsel caregivers after discharge.",
+    "Vaccination: measles and routine immunisations prevent infections that precipitate malnutrition.",
+    "Screening: use mid-upper arm circumference and weight-for-height Z score in high-risk communities.",
+    "Public health: food supplementation, clean water, sanitation and deworming reduce malnutrition burden."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe dehydration, persistent vomiting, convulsions, lethargy, inability to feed, severe pallor, chest indrawing, breathing >50/min in <5 mo"
+  "Lethargy or unconsciousness",
+  "Fast or difficult breathing",
+  "Fever",
+  "Persistent vomiting",
+  "Blood in stool",
+  "Severe dehydration",
+  "Bilateral pitting oedema"
  ],
  "faq": [
   {
-   "q": "What is the difference between SAM and MAM?",
-   "a": "SAM is weight‑for‑height Z < ‑3 or MUAC < 11.5 cm or oedema; MAM is Z ‑3 to ‑2 or MUAC 11.5–12.5 cm without oedema."
+   "q": "What is severe acute malnutrition?",
+   "a": "Weight-for-height Z score below minus 3, MUAC under 11.5 cm, or bilateral pitting oedema."
   },
   {
-   "q": "Why is ReSoMal preferred over normal saline?",
-   "a": "ReSoMal has lower sodium and higher potassium, matching the electrolyte losses in malnutrition and preventing hypernatremia."
+   "q": "How does it differ from moderate acute malnutrition?",
+   "a": "Moderate acute malnutrition is wasting without the severe cut-offs or oedema."
   },
   {
-   "q": "Can a child with SAM be given oral feeds?",
-   "a": "Yes, after initial stabilization; therapeutic milk (F‑75 then F‑100) is given orally or via nasogastric tube if needed."
+   "q": "Why is ReSoMal preferred for dehydration?",
+   "a": "It is low in sodium and high in potassium, matching needs in severe malnutrition."
+  },
+  {
+   "q": "When are IV antibiotics needed?",
+   "a": "For complicated severe acute malnutrition with medical complications."
+  },
+  {
+   "q": "What are danger signs in a malnourished child?",
+   "a": "Lethargy, breathing difficulty, fever, persistent vomiting, blood in stool, oedema, and failure to feed."
   }
  ],
  "exam": [
-  "What is the first step in a child with suspected SAM? — Check for danger signs, admit if present, start IV antibiotics and ReSoMal.",
-  "How do you differentiate kwashiorkor from marasmus clinically? — Kwashiorkor shows oedema and skin changes; marasmus shows wasting without oedema.",
-  "Why is low‑sodium, high‑potassium ReSoMal preferred over normal saline? — It matches the electrolyte profile of malnutrition and avoids hypernatremia.",
-  "What is the WHO therapeutic feeding protocol for uncomplicated SAM? — Start F‑75 for 2–3 days, then switch to F‑100 until weight gain >5 % of baseline.",
-  "When should a child with SAM be discharged? — When MUAC >12.5 cm or weight gain >5 % of baseline and no danger signs.",
-  "How do you manage a child with SAM and diarrhoea? — Rehydration with ReSoMal, oral zinc, continue therapeutic feeds.",
-  "What is the significance of bilateral pitting oedema in a child? — It defines severe acute malnutrition and requires inpatient care.",
-  "Which infection screening is mandatory in all SAM children? — HIV testing; if positive, start ART and cotrimoxazole prophylaxis."
+  "How do you classify acute malnutrition? — Weight-for-height Z score below minus 2 indicates moderate acute malnutrition; below minus 3 indicates severe acute malnutrition; MUAC under 11.5 cm or bilateral pitting oedema also indicates severe acute malnutrition.",
+  "What distinguishes marasmus from kwashiorkor? — Marasmus is severe wasting without oedema; kwashiorkor is bilateral pitting oedema, often with some wasting.",
+  "What are the danger signs requiring urgent care? — Lethargy, fast or difficult breathing, fever, persistent vomiting, blood in stool, severe dehydration, bilateral pitting oedema, MUAC under 11.5 cm, weight-for-height Z score below minus 3, and failure to drink or breastfeed.",
+  "Why is ReSoMal preferred over standard oral rehydration solution? — It is low in sodium and high in potassium, closest to reduced-osmolarity needs in severe malnutrition.",
+  "When are IV antibiotics indicated? — In complicated severe acute malnutrition with medical complications such as infection.",
+  "What complications should you monitor? — Pneumonia, diarrhoea, severe anaemia, secondary infections, and dehydration.",
+  "How do you assess severity on examination? — Check weight-for-height Z score, MUAC, presence of bilateral pitting oedema, appetite, and signs of infection or dehydration.",
+  "Why is routine iron avoided in the initial phase? — Iron can worsen infection and is introduced during rehabilitation after the child stabilises.",
+  "What feeding approach is used initially? — Small, frequent therapeutic feeds started cautiously, with increased volume as tolerated.",
+  "When should you refer to a higher level of care? — For complicated severe acute malnutrition, failure to improve, or inability to provide inpatient care safely.",
+  "What is the role of HIV testing? — HIV co-infection worsens outcomes and guides management and prophylaxis.",
+  "How do you prevent relapse after discharge? — Continue nutritional rehabilitation, treat infections, immunise, deworm, and ensure follow-up."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 14-month-old child has weight-for-height Z score -3.4 and no bilateral pitting oedema. How is acute malnutrition classified?",
+   "o": [
+    "Moderate acute malnutrition",
+    "Severe acute malnutrition",
+    "Chronic malnutrition",
+    "No malnutrition",
+    "Overweight"
+   ],
+   "a": 1,
+   "e": "Weight-for-height Z score below minus 3 defines severe wasting, hence severe acute malnutrition, even without oedema. Moderate acute malnutrition is Z score between minus 2 and minus 3."
+  },
+  {
+   "q": "A child with severe acute malnutrition has bilateral pitting oedema but weight-for-height Z score -1.8. What is the classification?",
+   "o": [
+    "Moderate acute malnutrition",
+    "Severe acute malnutrition",
+    "Chronic malnutrition",
+    "No malnutrition",
+    "Overweight"
+   ],
+   "a": 1,
+   "e": "Bilateral pitting oedema alone defines severe acute malnutrition regardless of weight-for-height Z score. Oedema indicates complicated severe disease."
+  },
+  {
+   "q": "A 2-year-old has mid-upper arm circumference 10.8 cm and no oedema. What does this indicate?",
+   "o": [
+    "Normal nutrition",
+    "Moderate acute malnutrition",
+    "Severe acute malnutrition",
+    "Stunting only",
+    "Overweight"
+   ],
+   "a": 2,
+   "e": "MUAC under 11.5 cm indicates severe acute malnutrition. This is an independent criterion and does not require oedema or weight-for-height measurement."
+  },
+  {
+   "q": "A child with severe acute malnutrition has lethargy and weak pulse. Which complication does this suggest?",
+   "o": [
+    "Severe anaemia",
+    "Hyperglycaemia",
+    "Hypertension",
+    "Hypernatraemia",
+    "Polycythaemia"
+   ],
+   "a": 0,
+   "e": "Lethargy and weak pulse suggest severe anaemia, a recognised complication of severe acute malnutrition. Polycythaemia is not a typical feature of malnutrition."
+  },
+  {
+   "q": "A child with severe acute malnutrition develops fast breathing and chest indrawing. What is the likely complication?",
+   "o": [
+    "Pneumonia",
+    "Otitis media",
+    "Blindness",
+    "Splenic rupture",
+    "Dehydration"
+   ],
+   "a": 0,
+   "e": "Fast breathing with chest indrawing indicates pneumonia, a common infection in malnourished children due to impaired immunity. Otitis media causes ear pain and discharge."
+  },
+  {
+   "q": "A child with severe acute malnutrition has diarrhoea. Which oral rehydration solution is preferred?",
+   "o": [
+    "ReSoMal",
+    "Standard high-sodium ORS",
+    "Plain water",
+    "Sugar water",
+    "Carbonated drink"
+   ],
+   "a": 0,
+   "e": "ReSoMal is low in sodium and high in potassium, matching reduced-osmolarity needs in severe malnutrition. Standard ORS has too much sodium and too little potassium for these children."
+  },
+  {
+   "q": "A 14-month-old child has weight-for-height Z score -3.8, bilateral pitting oedema, lethargy, and weak pulse. What is the classification?",
+   "o": [
+    "Moderate acute malnutrition",
+    "Severe acute malnutrition without complications",
+    "Severe acute malnutrition with complications",
+    "Chronic malnutrition only",
+    "Overweight with oedema"
+   ],
+   "a": 2,
+   "e": "Weight-for-height below minus 3 or bilateral pitting oedema defines severe acute malnutrition. Lethargy and weak pulse indicate complications, so this is complicated severe acute malnutrition. Moderate acute malnutrition uses weight-for-height between minus 2 and minus 3 without oedema."
+  },
+  {
+   "q": "A child with complicated severe acute malnutrition needs IV antibiotics. Which feature makes malnutrition complicated?",
+   "o": [
+    "Good appetite and alert",
+    "Appetite present, no oedema",
+    "Shock or severe respiratory distress",
+    "Mild anaemia only",
+    "Weight-for-height Z score minus 2.5"
+   ],
+   "a": 2,
+   "e": "Complicated severe acute malnutrition includes shock, severe respiratory distress, lethargy, or inability to feed. These children need inpatient care and IV antibiotics. Good appetite and alert status suggest uncomplicated disease."
+  },
+  {
+   "q": "A child with severe acute malnutrition has profuse watery diarrhoea and dehydration. Which oral rehydration solution is preferred?",
+   "o": [
+    "Standard WHO ORS",
+    "ReSoMal",
+    "Plain water",
+    "Sugar water only",
+    "Carbonated soft drink"
+   ],
+   "a": 1,
+   "e": "ReSoMal is low in sodium and high in potassium, matching the electrolyte losses and reduced sodium tolerance of severe acute malnutrition. Standard ORS has too much sodium for these children."
+  },
+  {
+   "q": "A 9-month-old with severe acute malnutrition has a very low haemoglobin. When should iron supplementation begin?",
+   "o": [
+    "On day one of admission",
+    "After the child starts improving and is eating well",
+    "Never",
+    "Only if malaria is absent",
+    "Only after blood transfusion"
+   ],
+   "a": 1,
+   "e": "Iron is withheld during the initial stabilisation phase because infection and inflammation make it unsafe. It is started during rehabilitation once the child is improving and eating well."
+  },
+  {
+   "q": "A child with severe acute malnutrition develops rapid breathing, lower chest indrawing, and oxygen saturation 88% on air. What is the priority?",
+   "o": [
+    "Start therapeutic milk immediately",
+    "Give oxygen and treat severe pneumonia",
+    "Wait for weight to improve",
+    "Give iron syrup",
+    "Discharge to home"
+   ],
+   "a": 1,
+   "e": "Respiratory distress with hypoxaemia is a complication requiring oxygen and urgent treatment for severe pneumonia. Stabilisation comes before nutritional rehabilitation."
+  },
+  {
+   "q": "An HIV-exposed child with severe acute malnutrition is being assessed. What is essential in management?",
+   "o": [
+    "Ignore HIV status",
+    "Test for HIV and manage co-infection",
+    "Give only vitamins",
+    "Avoid antibiotics",
+    "Use adult antiretroviral dose"
+   ],
+   "a": 1,
+   "e": "HIV worsens outcomes in severe acute malnutrition. HIV testing and appropriate co-infection management, including antiretroviral therapy when indicated, are essential parts of care."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define severe acute malnutrition in a child aged 6 months to 5 years.",
+   "marks": 5,
+   "answer": "Severe acute malnutrition is any of: weight-for-height or weight-for-length Z score below minus 3; mid-upper arm circumference under 11.5 cm; or bilateral pitting oedema. Bilateral pitting oedema alone defines severe acute malnutrition regardless of anthropometry."
+  },
+  {
+   "q": "List four clinical features of kwashiorkor.",
+   "marks": 5,
+   "answer": "Bilateral pitting oedema; skin and hair changes including hypopigmentation, desquamation and sparse hair; apathy and irritability; hepatomegaly. Additional features include anorexia and increased susceptibility to infection."
+  },
+  {
+   "q": "Outline initial management of a child with complicated severe acute malnutrition.",
+   "marks": 5,
+   "answer": "Admit to inpatient care. Treat hypoglycaemia and hypothermia. Give IV antibiotics for complications. Start cautious feeding with F-75, then transition to F-100 or ready-to-use therapeutic food. Monitor closely for refeeding syndrome and fluid overload."
+  },
+  {
+   "q": "Name two differences between marasmus and kwashiorkor.",
+   "marks": 5,
+   "answer": "Marasmus shows severe wasting without bilateral pitting oedema; kwashiorkor shows bilateral pitting oedema with relatively preserved subcutaneous fat. Marasmus presents with marked weight loss and hunger; kwashiorkor presents with apathy, skin changes and hepatomegaly."
+  },
+  {
+   "q": "Describe how to measure mid-upper arm circumference correctly.",
+   "marks": 5,
+   "answer": "Measure the left arm midway between the acromion and olecranon with the arm relaxed. Use a colour-coded MUAC tape. A reading under 11.5 cm indicates severe acute malnutrition in children aged 6 to 59 months."
+  },
+  {
+   "q": "Explain why ReSoMal is preferred over standard oral rehydration solution in severe acute malnutrition.",
+   "marks": 5,
+   "answer": "Children with severe acute malnutrition have reduced sodium and potassium reserves and are prone to heart failure. ReSoMal has lower sodium and higher potassium than standard solution, matching reduced-osmolarity needs and reducing the risk of fluid overload."
+  },
+  {
+   "q": "List four complications of severe acute malnutrition.",
+   "marks": 5,
+   "answer": "Severe anaemia; hypoglycaemia; hypothermia; overwhelming infection including pneumonia and tuberculosis. Other complications include dehydration, electrolyte imbalance, heart failure and death if untreated."
+  },
+  {
+   "q": "Outline the role of ready-to-use therapeutic food in community management.",
+   "marks": 5,
+   "answer": "Ready-to-use therapeutic food is energy-dense, requires no preparation and is safe without refrigeration. It is used for uncomplicated severe acute malnutrition in children with good appetite, enabling outpatient treatment and reducing hospital admission."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of severe acute malnutrition in children in East African low-resource hospitals.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Severe acute malnutrition results from inadequate intake of energy, protein and micronutrients, worsened by recurrent infections such as malaria, diarrhoea, pneumonia and tuberculosis. Poverty, food insecurity, poor breastfeeding and complementary feeding, maternal ill health and HIV exposure increase risk. In East Africa, seasonal food shortages and limited access to clean water contribute substantially. **Pathophysiology (4 marks)** Chronic nutrient deficiency causes loss of adipose tissue and muscle, reduced organ function and impaired immune defences. In kwashiorkor, additional metabolic disturbance leads to bilateral pitting oedema, hypoalbuminaemia and liver dysfunction. Cellular sodium-potassium pump failure and reduced cardiac reserve make these children vulnerable to fluid overload and electrolyte disturbance during refeeding. **Clinical features (4 marks)** Marasmus presents with severe wasting, visible ribs, loose skin folds, hunger and irritability. Kwashiorkor presents with bilateral pitting oedema, apathy, sparse hypopigmented hair, desquamating skin and hepatomegaly. Mixed forms show both wasting and oedema. Common signs include dehydration, hypothermia, hypoglycaemia, anaemia and oral candidiasis. **Investigations (4 marks)** Measure weight-for-height or weight-for-length Z score, mid-upper arm circumference and check for bilateral pitting oedema. Test blood glucose, haemoglobin and HIV status where available. Check for malaria, tuberculosis and other infections. Assess electrolyte status if facilities exist. Avoid unnecessary invasive testing. **Management (4 marks)** Admit complicated cases to inpatient care. Correct hypoglycaemia and hypothermia before feeding. Give IV antibiotics for complications. Start F-75 starter formula, then transition to F-100 or ready-to-use therapeutic food. Treat malaria, diarrhoea and infections. Provide micronutrients including folic acid, iron after stabilisation and vitamin A. Involve caregivers in feeding and hygiene. **Complications (4 marks)** Complications include hypoglycaemia, hypothermia, severe anaemia, overwhelming sepsis, heart failure and death. Refeeding syndrome can cause electrolyte disturbance and cardiac failure. Long-term effects include stunting, impaired cognitive development and increased risk of chronic disease. Mortality remains high without timely treatment."
+  }
+ ],
+ "related": [
+  "Moderate acute malnutrition",
+  "Stunting",
+  "Kwashiorkor",
+  "Marasmus",
+  "Rehydration in severe malnutrition",
+  "Therapeutic feeding",
+  "Micronutrient supplementation",
+  "Infection control in malnutrition"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-21",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-21",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

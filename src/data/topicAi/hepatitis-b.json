@@ -1,229 +1,501 @@
 {
  "medical": true,
- "clinicalScope": "Chronic hepatitis B infection in children and adults presenting to low‑resource East African hospitals",
- "title": "Hepatitis B Infection",
+ "clinicalScope": "Hepatitis B virus infection in adults and children presenting to East African and low-resource hospitals",
+ "title": "Hepatitis B",
  "subject": "Medicine",
- "summary": "Hepatitis B is a viral infection that can damage the liver and cause long‑term illness. In East Africa it is common, often spread by unsafe injections or from mother to child, and many patients present without obvious symptoms.",
+ "summary": "Hepatitis B is a viral infection that inflames the liver and can cause short-term illness or lifelong disease. It spreads through blood, sexual contact, or from mother to baby during birth. Chronic infection means hepatitis B surface antigen remains positive for six months or more and can lead to cirrhosis or liver cancer.",
  "aka": [
-  "Hepatitis B virus infection",
-  "HBsAg positivity"
+  "Serum hepatitis",
+  "HBV infection"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Hepatitis B virus, a DNA virus"
+  },
+  {
+   "a": "Spread",
+   "b": "Blood, sexual contact, perinatal, unsafe injections"
+  },
+  {
+   "a": "Key test",
+   "b": "Hepatitis B surface antigen"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Tenofovir or entecavir for eligible chronic infection"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "Hepatitis B virus (HBV) is a partially double‑stranded DNA virus that infects hepatocytes and can cause acute, chronic liver disease and hepatocellular carcinoma (HCC).",
+   "h": "Definition and classification",
+   "p": "Hepatitis B is infection of the liver by hepatitis B virus. Acute infection lasts less than six months; chronic infection persists for six months or more.",
    "b": [
-    "Global prevalence ~260 million chronic carriers; highest endemicity in sub‑Saharan Africa.",
-    "In East Africa, chronic infection prevalence ranges 8‑12 % in the general population.",
-    "Vertical transmission accounts for >50 % of chronic cases in this region.",
-    "Adult‑to‑adult sexual transmission is the second most common route."
+    "Acute hepatitis B: illness within six months of exposure, often self-limited",
+    "Chronic hepatitis B: hepatitis B surface antigen positive for six months or more",
+    "Inactive carrier: surface antigen positive with low viral replication and normal liver enzymes",
+    "Chractive hepatitis B: ongoing viral replication with raised liver enzymes and liver inflammation",
+    "Occult hepatitis B: viral DNA present despite negative surface antigen",
+    "Fulminant hepatitis: acute liver failure with encephalopathy within weeks of onset"
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "Transmission pathways reflect local health‑system practices and cultural behaviours.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "Hepatitis B is common in sub-Saharan Africa, including Kenya and East Africa. It spreads through infected blood and body fluids.",
    "b": [
-    "Perinatal exposure – infected mother, no birth‑dose vaccine.",
-    "Unsafe injections – re‑used needles in clinics, traditional scarification.",
-    "Unprotected sex – multiple partners, low condom use.",
-    "Co‑infection with HIV or malaria increases viral replication.",
-    "Traditional herbal remedies applied to skin breaches."
+    "Who gets it: infants, children, healthcare workers, people with multiple sexual partners, and people who inject drugs",
+    "How it spreads: perinatal mother-to-child transmission, contaminated blood, unsafe injections, sexual contact, and sharing sharp objects",
+    "Where: highest burden in sub-Saharan Africa and parts of Asia and the Pacific",
+    "Kenya and East Africa: chronic infection is common in the general population, with perinatal and early childhood transmission major routes",
+    "Risk factors: unsterile medical injections, traditional scarification, unprotected sex, haemodialysis, and occupational needle exposure",
+    "Prevention: hepatitis B vaccination, safe injection practice, blood screening, and perinatal prophylaxis"
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "HBV enters hepatocytes via the sodium‑taurocholate cotransporting polypeptide (NTCP) receptor, deposits its relaxed circular DNA, and forms covalently closed circular DNA (cccDNA) that persists in the nucleus, driving chronic infection.",
+   "h": "Cause: the organism and its structure",
+   "p": "Hepatitis B virus is a small enveloped DNA virus in the family Hepadnaviridae. It primarily infects hepatocytes.",
    "b": [
-    "cccDNA acts as a stable template for viral mRNA → continuous antigen production.",
-    "Immune‑mediated hepatocyte injury causes ALT/AST rise and fibrosis.",
-    "High HBV DNA and HBeAg indicate active replication and greater transmission risk.",
-    "Integration of HBV DNA into host genome contributes to HCC risk."
+    "Organism: hepatitis B virus, a partially double-stranded circular DNA virus",
+    "Structure: outer lipid envelope containing surface antigen and inner icosahedral core containing core antigen and viral DNA",
+    "Envelope proteins mediate attachment to liver cells and are the target of vaccine immunity",
+    "Core antigen forms the capsid that protects the viral genome and polymerase",
+    "Viral DNA is relaxed circular and converted to covalently closed circular DNA inside the nucleus",
+    "Hepatitis B e antigen is a secreted marker associated with high viral replication"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical picture varies with age and phase of infection.",
+   "h": "Viral life cycle (replication), step by step",
+   "p": "The virus enters hepatocytes, converts its DNA into a stable nuclear template, produces new viral components, and releases infectious particles. Entry can be blocked by entry inhibitors; reverse transcription by nucleos(t)ide analogues.",
    "b": [
-    "Infants: usually asymptomatic, high chance of chronicity.",
-    "Children 5‑15 y: mild fatigue, occasional right‑upper‑quadrant discomfort, normal exam.",
-    "Adults: jaundice, anorexia, nausea, dark urine, tender hepatomegaly; 30 % are asymptomatic.",
-    "Acute fulminant hepatitis: encephalopathy, coagulopathy (INR > 1.5)."
+    "Attachment and receptors: virus binds sodium taurocholate co-transporting polypeptide on hepatocytes; entry inhibitors block this step",
+    "Entry: virion is taken into the cell and uncoated to release the relaxed circular DNA genome",
+    "Replication of the genome: viral DNA is repaired to covalently closed circular DNA in the nucleus, transcribed to RNA, then reverse transcribed to DNA; nucleos(t)ide analogues such as tenofovir or entecavir block reverse transcription",
+    "Integration or latency: covalently closed circular DNA persists in the nucleus as a long-lived reservoir; occasional integration into host DNA may contribute to cancer",
+    "Assembly: core protein, polymerase, and genomic DNA form new capsids in the cytoplasm",
+    "Release: mature virions acquire envelope proteins and are secreted from the cell without necessarily killing the hepatocyte"
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "A focused history and exam quickly differentiate acute from chronic disease and identify complications.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Hepatitis B virus enters through blood or body fluids and infects liver cells. The immune response to infected hepatocytes causes inflammation and liver injury.",
    "b": [
-    "Ask about birth‑dose vaccine, maternal HBV status, recent injections, sexual partners, and HIV status.",
-    "Enquire about alcohol use, herbal medicines, and prior liver disease.",
-    "Examine for jaundice, spider nevi, palmar erythema, hepatomegaly, splenomegaly, ascites, and asterixis.",
-    "Check for signs of portal hypertension (caput medusae, variceal bleed)."
-   ]
-  },
-  {
-   "h": "Differential diagnosis",
-   "p": "Other conditions that cause similar liver enzyme elevations or jaundice must be considered.",
-   "b": [
-    "Acute hepatitis A or E – usually self‑limited, IgM anti‑HAV/E positive.",
-    "Alcoholic hepatitis – history of heavy drinking, AST : ALT ratio > 2.",
-    "Malaria‑related hepatopathy – recent febrile illness, positive rapid test.",
-    "Autoimmune hepatitis – ANA/ASMA positive, hypergammaglobulinemia."
-   ]
-  },
-  {
-   "h": "Investigations and how to read them",
-   "p": "If HBV DNA testing is unavailable, treat based on HBeAg status, ALT elevation, and fibrosis assessment (e.g., APRI score).",
+    "Virus enters bloodstream through blood, sexual contact, or perinatal exposure.",
+    "Hepatocytes become infected and express viral surface antigen HBsAg.",
+    "Cytotoxic T cells attack infected hepatocytes causing lobular inflammation.",
+    "Ongoing immune-mediated injury leads to hepatocyte necrosis and fibrosis.",
+    "Chronic infection may progress to cirrhosis and hepatocellular carcinoma.",
+    "Liver dysfunction produces jaundice, coagulopathy, and portal hypertension."
+   ],
    "t": [
     {
      "a": "HBsAg",
-     "b": "Is there active infection? Positive = acute or chronic infection."
+     "b": "Current hepatitis B infection; positive means active viral presence."
     },
     {
-     "a": "Anti‑HBs",
-     "b": "Is the patient immune? Positive = vaccination or resolved infection."
+     "a": "Anti-HBc IgM",
+     "b": "Recent acute infection; IgG indicates past or chronic exposure."
     },
     {
-     "a": "IgM anti‑HBc",
-     "b": "Is the infection recent (<6 months)? Positive = acute infection."
+     "a": "HBeAg",
+     "b": "High viral replication and greater infectivity."
     },
     {
-     "a": "HBV DNA (quantitative)",
-     "b": "What is the viral load? >20 000 IU/mL in HBeAg‑negative or >2000 IU/mL in HBeAg‑positive guides treatment."
-    },
-    {
-     "a": "ALT/AST",
-     "b": "How much hepatocellular injury? ALT > 2 × ULN suggests active disease."
-    },
-    {
-     "a": "INR",
-     "b": "Is there synthetic dysfunction? INR > 1.5 signals decompensation."
-    },
-    {
-     "a": "Ultrasound (if available)",
-     "b": "Is there fibrosis, cirrhosis, or HCC? Look for coarse echotexture, nodules, splenomegaly."
+     "a": "HBV DNA",
+     "b": "Quantifies viral load; guides treatment decisions."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging combines serology, liver enzymes, and fibrosis assessment.",
+   "h": "Pathology and organ changes",
+   "p": "The liver is the primary organ affected. Chronic inflammation causes architectural distortion and regenerative nodule formation.",
    "b": [
-    "Phase 1 (immune‑tolerant): HBeAg +, high HBV DNA, normal ALT, minimal fibrosis.",
-    "Phase 2 (immune‑active): HBeAg +, elevated ALT, HBV DNA 20 000‑200 000 IU/mL, fibrosis may progress.",
-    "Phase 3 (inactive carrier): HBeAg‑, anti‑HBc IgG, HBV DNA < 2000 IU/mL, normal ALT.",
-    "Phase 4 (reactivation): HBeAg‑, ALT rise, HBV DNA > 2000 IU/mL."
+    "Gross: acute liver may be enlarged, soft, and congested.",
+    "Chronic liver becomes shrunken, firm, and nodular from cirrhosis.",
+    "Microscope: portal inflammation with lymphocytes and plasma cells.",
+    "Hepatocyte ballooning, apoptosis, and piecemeal necrosis occur.",
+    "Fibrosis begins in portal tracts and bridges between portal areas.",
+    "Regenerative nodules surrounded by fibrous bands define cirrhosis."
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Co‑morbidities common in low‑resource settings alter disease course.",
+   "h": "Clinical features and stages",
+   "p": "Many patients are asymptomatic for years. Acute illness may cause jaundice, while chronic disease can remain silent until cirrhosis develops.",
    "b": [
-    "HIV co‑infection → higher HBV DNA, faster fibrosis.",
-    "Malaria or TB treatment (rifampicin) can reduce tenofovir levels.",
-    "Traditional herbal hepatotoxins increase risk of decompensation.",
-    "Pregnancy may accelerate viral replication; monitor closely."
+    "Incubation period is typically 60 to 150 days.",
+    "Acute hepatitis: fever, malaise, anorexia, nausea, right upper quadrant pain.",
+    "Jaundice, dark urine, and pale stools may follow prodromal symptoms.",
+    "Most acute adult infections resolve; infants often develop chronic infection.",
+    "Chronic hepatitis B is often asymptomatic until cirrhosis or cancer appears.",
+    "Decompensated cirrhosis causes ascites, variceal bleeding, encephalopathy."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about blood transfusions, injections, sexual exposure, and family history. Examine for signs of chronic liver disease and portal hypertension.",
+   "b": [
+    "History: perinatal exposure, unsafe injections, blood products, sexual contact.",
+    "Family history of liver cancer raises suspicion for chronic hepatitis B.",
+    "Examine sclera and skin for jaundice and excoriation from cholestasis.",
+    "Palpate for hepatomegaly early, then shrunken liver in cirrhosis.",
+    "Look for spider naevi, palmar erythema, and gynaecomastia.",
+    "Assess for ascites, splenomegaly, and caput medusae."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Hepatitis B is diagnosed and staged with blood tests that detect viral proteins, antibodies, and viral DNA. These results distinguish acute from chronic infection and guide treatment.",
+   "b": [
+    "HBsAg: current hepatitis B infection; positive means active infection, negative excludes it.",
+    "Anti-HBc IgM: recent acute infection; positive supports acute hepatitis B.",
+    "Anti-HBc IgG: past or chronic infection; positive with HBsAg indicates chronicity.",
+    "Anti-HBs: immunity after vaccination or recovery; positive means protection.",
+    "HBeAg: high viral replication and infectivity; positive suggests greater transmission risk.",
+    "HBV DNA: measures viral load; high levels support antiviral treatment."
+   ],
+   "t": [
+    {
+     "a": "HBsAg",
+     "b": "Answers: is hepatitis B present? Positive means current infection; negative means no current infection."
+    },
+    {
+     "a": "Anti-HBc IgM",
+     "b": "Answers: is this acute infection? Positive means recent infection; negative argues against acute hepatitis B."
+    },
+    {
+     "a": "Anti-HBs",
+     "b": "Answers: is the patient immune? Positive means immunity from vaccination or past infection."
+    },
+    {
+     "a": "HBV DNA",
+     "b": "Answers: how much virus is present? Higher levels indicate active replication and may indicate treatment."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Other causes of acute or chronic liver inflammation must be considered when hepatitis B testing is pending or negative. The history, examination, and test pattern help separate them.",
+   "b": [
+    "Hepatitis A: acute food or water-borne illness; anti-HAV IgM positive, HBsAg negative.",
+    "Hepatitis C: blood-borne chronic liver disease; anti-HCV positive, HBsAg negative.",
+    "Alcoholic liver disease: high alcohol intake; AST higher than ALT, HBsAg negative.",
+    "Autoimmune hepatitis: young women, high globulins; autoantibodies positive, viral markers negative.",
+    "Wilson disease: young patient with neuro or liver signs; low ceruloplasmin, KF rings possible.",
+    "Drug-induced liver injury: recent hepatotoxic drug; improves after stopping, HBsAg negative."
    ]
   },
   {
    "h": "Management, step by step",
-   "p": "Therapy aims to suppress viral replication, prevent liver damage, and reduce transmission.",
+   "p": "Management depends on whether infection is acute or chronic and on signs of liver damage or cirrhosis. Antiviral treatment is started for patients meeting standard criteria.",
    "b": [
-    "1️⃣ Counsel on avoidance of alcohol, hepatotoxic drugs, and unsafe injections.",
-    "2️⃣ Initiate nucleos(t)ide analogue (tenofovir or entecavir) when: HBeAg‑positive with ALT > 2 × ULN, or HBV DNA > 20 000 IU/mL with fibrosis (APRI > 1.0).",
-    "3️⃣ Monitor ALT, HBV DNA, and renal function every 3‑6 months.",
-    "4️⃣ For selected HBeAg‑positive, low‑fibrosis patients, pegylated interferon‑α may be considered (avoid if decompensated).",
-    "5️⃣ Manage complications: diuretics for ascites, beta‑blockers for variceal bleed prophylaxis, surveillance ultrasound for HCC every 6 months."
+    "Confirm chronic infection with HBsAg positive for six months or more.",
+    "Check ALT, bilirubin, INR, albumin, platelet count, and HBV DNA.",
+    "Assess liver fibrosis using ultrasound or available non-invasive scoring.",
+    "Start tenofovir or entecavir for active chronic hepatitis B meeting criteria.",
+    "Monitor liver tests and viral load regularly during treatment.",
+    "Vaccinate household and sexual contacts; advise avoidance of alcohol."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Nucleos(t)ide analogues suppress HBV DNA replication by blocking viral DNA polymerase. They do not eradicate the virus but reduce liver inflammation and complications.",
+   "b": [
+    "Tenofovir: nucleotide analogue; intracellular phosphorylation to active form; renal elimination.",
+    "Entecavir: nucleoside analogue; oral absorption reduced by food; renal elimination.",
+    "Lamivudine: older nucleoside analogue; high resistance rates with long-term use.",
+    "Main adverse effects: renal impairment, bone mineral loss, lactic acidosis rarely.",
+    "Contraindications: severe renal impairment without dose adjustment; hypersensitivity.",
+    "Interactions: other nephrotoxic drugs increase tenofovir toxicity risk.",
+    "Monitor: creatinine, estimated glomerular filtration rate, phosphate, HBV DNA, ALT."
    ]
   },
   {
    "h": "Complications and red flags",
-   "p": "Recognize early to prevent mortality.",
+   "p": "Hepatitis B can silently damage the liver for years before symptoms appear. Persistent infection may progress to cirrhosis, liver failure, or hepatocellular carcinoma.",
    "b": [
-    "Fulminant hepatitis: encephalopathy, INR > 1.5, bilirubin > 10 mg/dL → urgent transfer to higher‑level care.",
-    "Decompensated cirrhosis: ascites, variceal bleed, hepatic encephalopathy.",
-    "Hepatocellular carcinoma: new right‑upper‑quadrant mass, AFP > 200 ng/mL.",
-    "Renal dysfunction from tenofovir – monitor creatinine."
+    "Chronic HBV can progress to cirrhosis over years, causing jaundice, ascites, and variceal bleeding.",
+    "Hepatocellular carcinoma may develop in cirrhotic or sometimes non-cirrhotic livers.",
+    "Fulminant hepatitis presents with rapid jaundice, confusion, and bleeding tendency.",
+    "Red flags include vomiting blood, black tarry stools, new confusion, and marked abdominal swelling.",
+    "Ascites means fluid in the peritoneal cavity; shifting dullness is dullness in the dependent flank and resonance in the upper flank.",
+    "Encephalopathy is brain dysfunction from liver failure, shown by confusion, reversed sleep, or asterixis."
    ]
   },
   {
    "h": "Special groups",
-   "p": "Tailor approach for vulnerable populations.",
+   "p": "Some groups need altered assessment or management because of transmission risk, drug safety, or immune status.",
    "b": [
-    "Infants (<1 y): give hepatitis B immunoglobulin + vaccine within 12 h of birth; monitor HBsAg at 9 months.",
-    "Pregnant women: screen at first antenatal visit; treat with tenofovir if HBV DNA > 200 000 IU/mL to reduce vertical transmission.",
-    "HIV‑positive patients: use tenofovir‑based ART that also suppresses HBV.",
-    "Patients with renal impairment: prefer entecavir (dose‑adjust) or monitor tenofovir trough levels."
+    "Pregnancy: test HBsAg; high viral load increases perinatal transmission risk.",
+    "Breastfeeding is safe if the newborn receives hepatitis B vaccine and immunoglobulin at birth.",
+    "Newborns: give birth dose vaccine within 24 hours to prevent chronic infection.",
+    "Children infected early are more likely to develop chronic carriage than adults.",
+    "Older people may have blunted symptoms and higher risk of severe liver disease.",
+    "Kidney disease: choose antivirals with renal adjustment and monitor function.",
+    "Liver disease: assess cirrhosis severity before starting antiviral therapy.",
+    "HIV coinfection increases liver progression; coordinate HBV and antiretroviral treatment."
    ]
   },
   {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Long‑term outcomes depend on viral suppression and complication management.",
+   "h": "Prevention and control",
+   "p": "Prevention stops new infections and reduces liver complications through vaccination, safe practices, and screening.",
    "b": [
-    "Undetectable HBV DNA for ≥12 months predicts low risk of cirrhosis.",
-    "Annual ultrasound ± AFP for HCC surveillance in cirrhotic patients.",
-    "Vaccination of newborns (pentavalent series) and high‑risk adults reduces incidence.",
-    "Safe injection practices and blood‑screening are essential public‑health measures."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls common in low‑resource labs.",
-   "b": [
-    "Transient HBsAg positivity after recent vaccination – repeat after 4 weeks.",
-    "Low‑level HBV DNA may be missed by qualitative PCR; consider quantitative assay if suspicion high.",
-    "ALT can be normal in advanced fibrosis; use fibrosis scores (APRI, FibroScan if available).",
-    "Co‑infection with hepatitis D can suppress HBsAg, leading to false‑negative serology."
+    "Primary prevention: hepatitis B vaccination, safe injections, blood screening, and condom use.",
+    "Secondary prevention: screen high-risk groups with HBsAg and refer positives for care.",
+    "Tertiary prevention: antiviral treatment and surveillance reduce cirrhosis and cancer.",
+    "Vaccination: give birth dose within 24 hours, followed by routine infant schedule.",
+    "Screening: test pregnant people, healthcare workers, and people with HIV or liver disease.",
+    "Public health: safe blood supply, sterile injection equipment, and community education."
+   ],
+   "t": [
+    {
+     "a": "HBsAg",
+     "b": "Current infection marker; positive means active hepatitis B infection."
+    },
+    {
+     "a": "Anti-HBs",
+     "b": "Immunity marker; positive after vaccination or resolved infection."
+    },
+    {
+     "a": "Anti-HBc IgM",
+     "b": "Recent infection marker; positive suggests acute hepatitis B."
+    },
+    {
+     "a": "HBV DNA",
+     "b": "Viral load; guides treatment need and response."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of confusion or coma (hepatic encephalopathy)",
-  "Severe abdominal pain with a rigid abdomen (possible hepatic rupture)",
-  "Bleeding from varices or melena with hypotension",
-  "INR > 1.5 or bilirubin > 10 mg/dL"
+  "Yellowing of eyes or skin",
+  "Swollen abdomen",
+  "Vomiting blood",
+  "Black tarry stools",
+  "New confusion or drowsiness",
+  "Severe right upper abdominal pain",
+  "Fever with abdominal swelling"
  ],
  "faq": [
   {
-   "q": "Can a person be immune without vaccination?",
-   "a": "Yes, recovery from past infection leaves anti‑HBs antibodies, indicating immunity."
+   "q": "How is hepatitis B spread?",
+   "a": "Through blood, sexual contact, and from mother to child during birth."
   },
   {
-   "q": "Why is tenofovir preferred over lamivudine?",
-   "a": "Tenofovir has higher potency and a much lower rate of viral resistance."
+   "q": "Can hepatitis B be cured?",
+   "a": "Acute infection often clears on its own; chronic infection can be controlled but not usually cured."
   },
   {
-   "q": "Is liver biopsy still needed?",
-   "a": "In low‑resource settings non‑invasive scores (APRI) are used; biopsy is reserved for ambiguous cases."
+   "q": "Who should be vaccinated?",
+   "a": "Infants, health workers, and people at risk of blood or sexual exposure."
   }
  ],
  "exam": [
-  "What serologic pattern distinguishes acute HBV from chronic infection? — IgM anti‑HBc positive in acute; anti‑HBc IgG with HBsAg >6 months in chronic.",
-  "A 30‑year‑old man with HBsAg+, ALT 300 U/L, HBV DNA 1 × 10⁶ IU/mL, APRI 1.2. What is the next step? — Start tenofovir (or entecavir) because he meets treatment criteria (high DNA, elevated ALT, significant fibrosis).",
-  "Why is interferon‑α contraindicated in decompensated cirrhosis? — It can worsen hepatic inflammation and precipitate liver failure.",
-  "How does HIV co‑infection alter HBV management? — Requires tenofovir‑based ART; monitor for higher HBV DNA and faster fibrosis.",
-  "Explain the rationale for giving hepatitis B immunoglobulin to a newborn of an HBsAg‑positive mother. — Provides passive immunity while the vaccine induces active immunity, reducing vertical transmission to <5 %.",
-  "What bedside sign suggests portal hypertension in chronic HBV? — Palpable spleen with splenomegaly and/or caput medusae.",
-  "A patient has normal ALT but APRI 1.5. How do you interpret? — ALT may be normal in advanced fibrosis; APRI indicates significant fibrosis, warranting treatment.",
-  "Which laboratory result would mislead you into thinking the patient is immune? — Anti‑HBs positive after recent vaccination without checking HBsAg; repeat testing needed.",
-  "Describe the pathophysiologic role of cccDNA in chronic HBV. — cccDNA persists in hepatocyte nuclei, serving as a template for continuous viral protein production, making cure difficult.",
-  "What are the red‑flag features of fulminant hepatitis B? — Encephalopathy, INR > 1.5, bilirubin > 10 mg/dL, rapid rise in transaminases."
+  "What are the main routes of hepatitis B transmission? — Blood exposure, sexual contact, and perinatal transmission from mother to child.",
+  "Which blood tests diagnose acute hepatitis B? — HBsAg and anti-HBc IgM.",
+  "Which markers indicate chronic infection? — HBsAg positive for six months or more, anti-HBc IgG, and HBV DNA.",
+  "What does anti-HBs indicate? — Immunity from vaccination or recovery from past infection.",
+  "What are the complications of chronic hepatitis B? — Cirrhosis, liver failure, and hepatocellular carcinoma.",
+  "Which antiviral agents are used for chronic hepatitis B? — Tenofovir or entecavir for patients meeting treatment criteria.",
+  "Why is lamivudine generally avoided as first-line treatment? — High rates of viral resistance develop over time.",
+  "What physical signs suggest advanced liver disease? — Jaundice, spider naevi, gynecomastia, testicular atrophy, palmar erythema, and ascites.",
+  "How is ascites detected on examination? — Bulging flanks and shifting dullness, with dullness in the dependent flank and resonance in the upper flank.",
+  "What is the role of ultrasound in chronic hepatitis B? — To assess liver surface, size, and detect nodules or ascites.",
+  "When should a patient with hepatitis B seek urgent care? — Vomiting blood, black stools, confusion, severe abdominal pain, or fever with ascites."
+ ],
+ "mcqs": [
+  {
+   "q": "A 34-year-old man in an East African hospital has HBsAg positive for six months, anti-HBc IgG positive, anti-HBs negative, HBeAg negative, and undetectable HBV DNA. ALT is normal. Which best describes his chronic HBV phase?",
+   "o": [
+    "Immune tolerant",
+    "Immune active",
+    "Inactive carrier",
+    "Resolved infection",
+    "Occult infection"
+   ],
+   "a": 2,
+   "e": "HBsAg and anti-HBc IgG with anti-HBs negative indicate chronic infection; normal ALT and undetectable HBV DNA fit inactive carrier. Immune tolerant has high HBV DNA; immune active has elevated ALT and usually detectable DNA; resolved infection is HBsAg negative with anti-HBs positive; occult infection is HBsAg negative with HBV DNA detectable."
+  },
+  {
+   "q": "A pregnant woman tests HBsAg positive at booking. Her baby should receive hepatitis B vaccine birth dose primarily to prevent which outcome?",
+   "o": [
+    "Maternal fulminant hepatitis",
+    "Neonatal jaundice",
+    "Perinatal transmission and chronic carriage",
+    "Postpartum haemorrhage",
+    "Congenital malformations"
+   ],
+   "a": 2,
+   "e": "Birth-dose hepatitis B vaccine prevents perinatal transmission, which in East Africa accounts for more than half of chronic childhood carriage. It does not treat maternal disease, prevent jaundice, haemorrhage, or malformations."
+  },
+  {
+   "q": "Which result pattern indicates acute hepatitis B infection?",
+   "o": [
+    "HBsAg negative, anti-HBs positive",
+    "HBsAg positive, anti-HBc IgM positive",
+    "HBsAg positive, anti-HBs positive",
+    "HBsAg negative, anti-HBc IgG only",
+    "HBeAg negative, HBV DNA undetectable"
+   ],
+   "a": 1,
+   "e": "Acute hepatitis B shows HBsAg with anti-HBc IgM. Anti-HBs indicates immunity or vaccination; isolated anti-HBc IgG may reflect past or resolved infection; undetectable DNA and HBeAg negativity do not establish acute infection."
+  },
+  {
+   "q": "A patient with chronic hepatitis B has ascites, spider naevi, and a palpable spleen. Which complication is most directly suggested?",
+   "o": [
+    "Hepatocellular carcinoma",
+    "Cirrhosis with portal hypertension",
+    "Fulminant hepatic failure",
+    "Cholestatic jaundice",
+    "Acute kidney injury"
+   ],
+   "a": 1,
+   "e": "Ascites, spider naevi, and splenomegaly are stigmata of chronic liver disease and portal hypertension. Hepatocellular carcinoma may complicate cirrhosis but is not directly suggested by these signs alone."
+  },
+  {
+   "q": "Which investigation best quantifies active viral replication in chronic hepatitis B?",
+   "o": [
+    "HBsAg titre",
+    "Anti-HBs level",
+    "HBV DNA viral load",
+    "Liver ultrasound",
+    "ALT alone"
+   ],
+   "a": 2,
+   "e": "HBV DNA measures circulating virus and indicates replication. HBsAg and anti-HBs are serological markers, ultrasound shows morphology, and ALT reflects inflammation but not viral quantity."
+  },
+  {
+   "q": "A 28-year-old has HBsAg positive, anti-HBc IgG positive, HBeAg positive, elevated ALT, and high HBV DNA. Which phase is this?",
+   "o": [
+    "Inactive carrier",
+    "Immune active chronic hepatitis B",
+    "Resolved infection",
+    "Vaccination response",
+    "Hepatitis D superinfection"
+   ],
+   "a": 1,
+   "e": "HBeAg positivity with elevated ALT and high HBV DNA indicates immune active chronic hepatitis B. Inactive carriers have low or undetectable DNA and normal ALT; resolved infection is HBsAg negative."
+  },
+  {
+   "q": "A 28‑year‑old woman in Nairobi presents with fatigue and mild jaundice. She is HBsAg positive, HBeAg negative, ALT 45 U/L, HBV DNA 3,000 IU/mL. Which is the most appropriate next step?",
+   "o": [
+    "Start tenofovir",
+    "Schedule liver biopsy",
+    "Advise close monitoring",
+    "Give interferon alfa",
+    "Refer for liver transplant"
+   ],
+   "a": 2,
+   "e": "The ALT is only mildly elevated and HBV DNA is low; current guidelines recommend close monitoring rather than immediate antiviral therapy. Tenofovir or interferon are reserved for higher viral loads or significant ALT elevation. Liver biopsy is unnecessary at this stage. Transplant is not indicated."
+  },
+  {
+   "q": "A 45‑year‑old man with chronic hepatitis B on tenofovir develops a sudden rise in serum creatinine to 2.0 mg/dL. What is the most likely explanation?",
+   "o": [
+    "Tenofovir‑induced nephrotoxicity",
+    "Acute viral flare",
+    "Drug‑induced hepatitis",
+    "Renal artery stenosis",
+    "Dehydration"
+   ],
+   "a": 0,
+   "e": "Tenofovir can cause proximal tubular dysfunction leading to rising creatinine. Viral flare would present with ALT rise, not creatinine. Hepatitis drugs affect liver enzymes. Renal artery stenosis and dehydration are less likely without other clues."
+  },
+  {
+   "q": "Which of the following is a recognised complication of chronic hepatitis B that is particularly common in East African populations?",
+   "o": [
+    "Hepatocellular carcinoma",
+    "Portal hypertension",
+    "Cirrhosis",
+    "All of the above",
+    "None of the above"
+   ],
+   "a": 3,
+   "e": "Chronic HBV can progress to cirrhosis, portal hypertension, and hepatocellular carcinoma. All are recognised complications, especially in high‑prevalence regions."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks gestation is HBsAg positive and HBeAg negative. What is the recommended prophylaxis for her newborn?",
+   "o": [
+    "Give hepatitis B vaccine at birth",
+    "Give hepatitis B vaccine and hepatitis B immune globulin at birth",
+    "Give hepatitis B vaccine at 6 weeks",
+    "Give hepatitis B immune globulin only",
+    "No prophylaxis needed"
+   ],
+   "a": 1,
+   "e": "Standard practice is to give both hepatitis B vaccine and immune globulin at birth for HBsAg positive mothers, regardless of HBeAg status, to prevent vertical transmission."
+  },
+  {
+   "q": "A 60‑year‑old man with cirrhosis secondary to hepatitis B is admitted with ascites. Which diagnostic test confirms the presence of spontaneous bacterial peritonitis?",
+   "o": [
+    "CT scan of abdomen",
+    "Paracentesis with ascitic fluid neutrophil count >250 cells/µL",
+    "Blood culture",
+    "Ultrasound",
+    "Ascitic fluid protein >2.5 g/dL"
+   ],
+   "a": 1,
+   "e": "Spontaneous bacterial peritonitis is diagnosed by a neutrophil count >250 cells/µL in ascitic fluid. Imaging and protein levels are not diagnostic."
+  },
+  {
+   "q": "Which of the following is the preferred first‑line antiviral for chronic hepatitis B in a patient with renal impairment?",
+   "o": [
+    "Entecavir",
+    "Tenofovir disoproxil fumarate",
+    "Lamivudine",
+    "Adefovir",
+    "Pegylated interferon"
+   ],
+   "a": 2,
+   "e": "Lamivudine has a lower renal toxicity profile and is preferred in patients with significant renal impairment. Tenofovir disoproxil fumarate is nephrotoxic; entecavir and adefovir also affect kidneys. Pegylated interferon is not first‑line for renal disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four routes of hepatitis B transmission and state the most important route in East Africa.",
+   "marks": 5,
+   "answer": "1. Perinatal or vertical transmission. 2. Unsafe injections or contaminated needles. 3. Sexual contact. 4. Blood transfusion or blood products. In East Africa, perinatal transmission accounts for more than half of chronic cases and is the most important route."
+  },
+  {
+   "q": "A 28-year-old has HBsAg positive for six months, HBeAg negative, HBV DNA 2000 IU/mL, ALT 45 U/L, and no cirrhosis. Should antiviral treatment start now? Explain.",
+   "marks": 5,
+   "answer": "No. Treatment is not indicated because HBV DNA is below 2000 IU/mL, ALT is normal, and there is no cirrhosis. Continue regular monitoring of liver enzymes, HBV DNA, and liver status rather than starting antiviral therapy."
+  },
+  {
+   "q": "Name two first-line oral antiviral agents for chronic hepatitis B and state the main goal of long-term therapy.",
+   "marks": 5,
+   "answer": "Tenofovir and entecavir. The main goal is sustained suppression of HBV DNA to reduce liver inflammation, delay progression to cirrhosis, and lower the risk of hepatocellular carcinoma."
+  },
+  {
+   "q": "Describe three ways to prevent mother-to-child transmission of hepatitis B.",
+   "marks": 5,
+   "answer": "1. Hepatitis B vaccination of the newborn, including the birth dose. 2. Hepatitis B immunoglobulin for the newborn when indicated. 3. Antiviral treatment of the mother during pregnancy when she meets treatment criteria, especially with high viral load."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hepatitis B under the headings: causes and transmission, pathophysiology, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes and transmission (4 marks)** Hepatitis B is caused by the hepatitis B virus, a DNA virus transmitted through blood, sexual contact, and perinatal exposure. In East Africa, perinatal transmission from mother to child is the most important route, followed by unsafe injections and contaminated needles. Adult sexual transmission and transfusion of unscreened blood also occur. The virus is not spread by casual contact, food, or water. **Pathophysiology (4 marks)** The virus enters hepatocytes and replicates using reverse transcription. Liver injury is mainly immune mediated, as cytotoxic T cells attack infected hepatocytes. Acute infection may resolve with clearance of HBsAg and development of anti-HBs. Persistence of HBsAg beyond six months defines chronic infection, which can progress silently to fibrosis, cirrhosis, and hepatocellular carcinoma. **Clinical features (4 marks)** Acute infection is often asymptomatic. When symptomatic, patients may have fever, malaise, anorexia, nausea, right upper quadrant abdominal pain, and jaundice with dark urine. Chronic hepatitis B is usually silent for years until decompensated cirrhosis develops, causing ascites, oedema, jaundice, haematemesis from variceal bleeding, hepatic encephalopathy, or features of hepatocellular carcinoma such as weight loss and a palpable liver mass. **Investigations (4 marks)** Test HBsAg to detect current infection, anti-HBc IgM for acute infection, anti-HBc IgG for past or chronic infection, anti-HBs for immunity, HBeAg and anti-HBe for viral replication status, and HBV DNA to measure viral load. Liver function tests include ALT, AST, alkaline phosphatase, bilirubin, albumin, and INR. Abdominal ultrasound assesses cirrhosis, ascites, and liver masses. Alpha-fetoprotein may be checked when hepatocellular carcinoma is suspected. **Management (4 marks)** Acute uncomplicated hepatitis B is managed supportively with rest, hydration, avoidance of alcohol and hepatotoxins, and monitoring. Chronic infection meeting treatment criteria is treated with long-term oral antiviral therapy such as tenofovir or entecavir to suppress HBV DNA. Patients need regular monitoring of ALT, HBV DNA, and signs of cirrhosis or hepatocellular carcinoma. Vaccination prevents infection in contacts and newborns. **Complications (4 marks)** Chronic hepatitis B can cause cirrhosis, portal hypertension, oesophageal variceal bleeding, ascites, spontaneous bacterial peritonitis, hepatic encephalopathy, hepatorenal syndrome, and hepatocellular carcinoma. Extrahepatic manifestations may include glomerulonephritis and polyarteritis nodosa."
+  }
  ],
  "related": [
-  "Hepatitis C infection",
-  "Hepatitis D co‑infection",
-  "HIV and liver disease",
-  "Vaccination programs in Africa",
-  "Cirrhosis and portal hypertension",
-  "Hepatocellular carcinoma screening"
+  "Hepatitis C",
+  "Cirrhosis",
+  "Hepatocellular carcinoma",
+  "Ascites",
+  "Hepatic encephalopathy",
+  "Variceal bleeding",
+  "Immunisation",
+  "Safe injection practices"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-19",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-19",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

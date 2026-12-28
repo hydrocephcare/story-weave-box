@@ -1,202 +1,523 @@
 {
  "medical": true,
- "clinicalScope": "Thrombosis (arterial and venous) in adult patients presenting to low‑resource hospitals in East Africa and similar settings",
- "title": "Thrombosis",
+ "clinicalScope": "Thrombosis in adult patients admitted to East African and other low-resource hospitals.",
+ "title": "Robbins Basic Pathology",
  "subject": "Pathology",
- "summary": "Thrombosis is a clot that blocks a blood vessel, stopping blood flow. In East African hospitals it often follows infection, immobility, or pregnancy and can cause limb loss, stroke, or death if not recognised quickly.",
+ "summary": "A thrombus is a clot that forms inside a blood vessel and blocks blood flow. It can stay in place or break off and travel as an embolus. Virchow's triad explains why clots form: vessel wall injury, slow blood flow, and changes in blood clotting.",
  "aka": [
-  "blood clot",
-  "thrombus formation"
+  "Blood clot",
+  "Thrombus",
+  "Embolus if it travels"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Virchow triad: vessel injury, stasis, hypercoagulability."
+  },
+  {
+   "a": "Key test",
+   "b": "D-dimer, duplex ultrasound, CT pulmonary angiography."
+  },
+  {
+   "a": "First-line",
+   "b": "Anticoagulation; antiplatelet for arterial clot."
+  },
+  {
+   "a": "Complication",
+   "b": "Embolism causing stroke, pulmonary embolism, or limb loss."
+  }
  ],
  "sections": [
   {
    "h": "Definition and classification",
-   "p": "Thrombosis is the pathological formation of a fibrin‑rich clot (thrombus) inside a vessel, obstructing flow. It is classified by location (arterial vs venous) and by acute vs chronic presentation.",
+   "p": "Thrombosis is the formation of a solid mass from blood components within the cardiovascular system during life. It is classified by site as arterial or venous, and by attachment as mural or occlusive.",
    "b": [
-    "Arterial thrombosis: platelet‑rich, high shear, often on a ruptured atherosclerotic plaque.",
-    "Venous thrombosis: fibrin‑rich, low shear, frequently in deep veins of the leg or splanchnic veins.",
-    "Mixed (arterial‑venous) thrombosis can occur in trauma or central lines.",
-    "Acute thrombosis presents with sudden ischemia; chronic thrombosis may cause collateral formation."
+    "Arterial thrombus forms where atherosclerotic plaque ruptures and exposes subendothelial tissue.",
+    "Venous thrombus usually begins in valve pockets of deep leg veins due to stasis.",
+    "Mural thrombus attaches to the vessel wall, often in the heart or aorta.",
+    "Occlusive thrombus fills the vessel lumen and stops distal blood flow.",
+    "A thrombus remains at its site; an embolus detaches and travels through circulation.",
+    "Microthrombi are widespread small clots seen in disseminated intravascular coagulation."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Thrombosis occurs worldwide and is common in hospitalized adults, especially after surgery, trauma, or prolonged immobility. In Kenya and East Africa, infection, dehydration, and limited mobility increase risk.",
+   "b": [
+    "Risk rises with age, obesity, cancer, pregnancy, and use of estrogen-containing therapy.",
+    "Hospitalized medical and surgical patients have high venous thromboembolism risk.",
+    "Arterial thrombosis is common where hypertension, diabetes, and smoking are prevalent.",
+    "Sickle cell disease increases thrombotic risk in parts of East Africa.",
+    "Malaria and severe sepsis can trigger hypercoagulable states.",
+    "Limited access to thromboprophylaxis increases preventable clot burden."
    ]
   },
   {
    "h": "Aetiology and risk factors",
-   "p": "Risk factors follow Virchow’s triad – endothelial injury, stasis, and hypercoagulability – with local modifiers in low‑resource settings.",
+   "p": "Thrombosis results from one or more components of Virchow's triad: endothelial injury, venous stasis, and hypercoagulability. Acquired and inherited factors shift the balance toward clot formation.",
    "b": [
-    "Endothelial injury: atherosclerosis, malaria‑related vasculitis, sickle‑cell vaso‑occlusion, trauma, central venous catheters.",
-    "Stasis: prolonged bed rest, postpartum immobilisation, heart failure, long‑haul travel, varicose veins.",
-    "Hypercoagulability: HIV infection, active tuberculosis, malignancy, pregnancy, oral contraceptives, inherited thrombophilias.",
-    "Environmental: dehydration from diarrhoeal disease, herbal remedies containing estrogenic compounds."
+    "Endothelial injury from hypertension, smoking, diabetes, or catheter placement initiates arterial clot.",
+    "Venous stasis follows immobility, long travel, paralysis, or heart failure.",
+    "Hypercoagulability occurs in cancer, pregnancy, nephrotic syndrome, and antiphospholipid syndrome.",
+    "Inherited thrombophilias include factor V Leiden and prothrombin gene mutation.",
+    "Oral contraceptives and hormone replacement therapy raise venous clot risk.",
+    "Severe infection and dehydration common in East African wards promote clotting."
    ]
   },
   {
-   "h": "Pathogenesis step by step",
-   "p": "Clot formation proceeds through a cascade of cellular and molecular events that differ between arteries and veins.",
+   "h": "Pathogenesis: how it develops",
+   "p": "A thrombus begins when platelets adhere to exposed subendothelium after vessel injury, followed by fibrin formation that stabilizes the platelet plug. Growth and propagation narrow the lumen or cause distal embolization.",
    "b": [
-    "Endothelial disruption exposes sub‑endothelial collagen → platelet adhesion via von Willebrand factor.",
-    "Platelet activation releases ADP and thromboxane A2 → aggregation and formation of a platelet plug (arterial).",
-    "Tissue factor exposure triggers the extrinsic coagulation pathway → thrombin generation → fibrin polymerisation (venous).",
-    "Thrombin amplifies its own production (positive feedback) and stabilises the clot with factor XIII cross‑linking."
-   ]
-  },
-  {
-   "h": "Gross morphology",
-   "p": "The appearance of a thrombus varies with age and vessel type.",
-   "b": [
-    "White (platelet‑rich) thrombus: firm, pale, adherent to arterial wall.",
-    "Red (fibrin‑rich) thrombus: gelatinous, dark, often occluding venous lumen.",
-    "Mixed thrombus: layered appearance (lines of Zahn) indicating alternating platelet‑rich and fibrin‑rich layers.",
-    "Chronic thrombus: organized, firm, may show recanalisation channels."
-   ]
-  },
-  {
-   "h": "Microscopic morphology",
-   "p": "Histology reveals the composition and age of the clot.",
-   "b": [
-    "Lines of Zahn: alternating pale platelet layers and dark fibrin‑RBC layers – hallmark of antemortem arterial thrombus.",
-    "Red cell‑rich fibrin meshwork with few platelets – typical of venous thrombus.",
-    "Endothelial overgrowth and neovascularisation in chronic organised thrombus.",
-    "Inflammatory infiltrates (neutrophils, macrophages) indicate recent formation."
-   ]
-  },
-  {
-   "h": "Clinical manifestations",
-   "p": "Symptoms reflect the organ supplied by the occluded vessel and the speed of occlusion.",
-   "b": [
-    "Arterial: sudden, severe pain, pallor, pulselessness, cold limb (acute limb ischemia); stroke – focal neurological deficit; myocardial infarction – crushing chest pain.",
-    "Venous: swelling, pain, warmth, and tenderness along a deep vein (DVT); abdominal pain, ascites, splenomegaly in portal vein thrombosis.",
-    "Systemic: fever, tachycardia, and signs of embolisation (e.g., pulmonary embolism causing dyspnoea and pleuritic chest pain).",
-    "Chronic: collateral circulation may mask symptoms but can cause chronic venous insufficiency or post‑thrombotic syndrome."
-   ]
-  },
-  {
-   "h": "Investigations and diagnostic criteria",
-   "p": "Select tests that answer the key clinical question; adapt when resources are limited.",
+    "Vessel wall injury exposes collagen and tissue factor, triggering the coagulation cascade.",
+    "Platelets adhere, aggregate, and release thromboxane A2 to recruit more platelets.",
+    "Thrombin converts fibrinogen to fibrin, forming a stable mesh around platelets.",
+    "Venous thrombi are rich in red cells and fibrin, often called red thrombi.",
+    "Arterial thrombi are platelet-rich and appear white under the microscope.",
+    "Propagating thrombus may obstruct flow or fragment to cause pulmonary embolism or stroke."
+   ],
    "t": [
     {
+     "a": "D-dimer",
+     "b": "Raised when fibrin is broken down; supports clot but is nonspecific."
+    },
+    {
      "a": "Duplex ultrasound",
-     "b": "Is there a thrombus in a superficial or deep vein? – Compressibility loss, echogenic intraluminal material, colour flow obstruction; if unavailable, use clinical Wells score + D‑dimer."
+     "b": "Shows non-compressible vein and absent flow in deep vein thrombosis."
     },
     {
-     "a": "D‑dimer",
-     "b": "Is there active fibrin degradation suggesting recent clot? – Elevated >500 µg/L FEU supports DVT/PE in low‑pretest probability; a normal result can rule out in low‑risk patients."
-    },
-    {
-     "a": "CT pulmonary angiography (CTPA)",
-     "b": "Is there a pulmonary embolus? – Filling defect in pulmonary artery; if CT unavailable, use bedside echocardiography for right‑ventricular strain."
-    },
-    {
-     "a": "ECG and cardiac enzymes",
-     "b": "Is myocardial infarction present? – ST‑segment changes, troponin rise; if labs unavailable, rely on clinical chest pain pattern and ECG."
-    },
-    {
-     "a": "Basic coagulation screen (PT/INR, aPTT, fibrinogen)",
-     "b": "Is there a coagulopathy that may affect treatment? – Prolonged PT/INR suggests liver disease; low fibrinogen may indicate consumptive coagulopathy."
+     "a": "CT pulmonary angiography",
+     "b": "Shows filling defect in pulmonary artery confirming pulmonary embolism."
     }
    ]
   },
   {
-   "h": "Grading and staging",
-   "p": "Severity guides urgency of therapy and monitoring.",
+   "h": "Pathology and organ changes",
+   "p": "Thrombosis is the formation of a blood clot within a vessel that obstructs flow. Grossly, a thrombus is a pale or reddish-white mass adhering to the vessel wall. Microscopically, it shows a mixture of aggregated platelets and fibrin strands, often with entrapped red blood cells. The vessel wall may show endothelial damage, smooth muscle proliferation, and organizing fibrin. Organs most commonly affected include the deep veins of the legs, pulmonary arteries, cerebral circulation, and the portal venous system.",
    "b": [
-    "Arterial: Rutherford classification for acute limb ischemia (class I–III based on viability).",
-    "Venous: Wells score (low, moderate, high) predicts pre‑test probability; CEAP classification for chronic venous disease.",
-    "Pulmonary embolism: PESI (Pulmonary Embolism Severity Index) or simplified PESI to stratify mortality risk.",
-    "Portal vein thrombosis: acute vs chronic; presence of bowel ischemia defines high‑risk."
+    "Thrombus adheres to vessel wall at site of endothelial injury",
+    "Microscopic view shows platelet-fibrin mesh with entrapped RBCs",
+    "Organ most frequently involved: deep veins of lower limbs",
+    "Portal vein thrombosis can cause post-hepatic portal hypertension",
+    "Cerebral venous sinus thrombosis leads to infarction or hemorrhage",
+    "Arterial thrombi often contain more platelets than venous ones"
    ]
   },
   {
-   "h": "Complications and prognosis",
-   "p": "Complications arise from the clot itself or from treatment.",
+   "h": "Clinical features",
+   "p": "The presentation depends on the vessel involved and the acuity of the clot. A venous clot typically causes swelling, pain, and warmth in the affected limb. An arterial clot presents with acute ischemia and pallor. A clot in the lungs causes sudden shortness of breath and chest pain. Clots in the brain cause focal neurological deficits.",
    "b": [
-    "Arterial embolisation → stroke, myocardial infarction, organ infarction.",
-    "Venous embolisation → pulmonary embolism, right‑heart strain, death.",
-    "Post‑thrombotic syndrome: chronic pain, swelling, ulceration after DVT.",
-    "Bleeding from anticoagulation, especially in patients with malaria‑related thrombocytopenia or hepatic dysfunction."
+    "DVT: unilateral leg swelling and tenderness with warmth",
+    "PE: acute dyspnoea, pleuritic chest pain, tachycardia",
+    "Arterial occlusion: sudden pallor, pulselessness, pain",
+    "Cerebral venous sinus thrombosis: headache, seizures, focal deficits",
+    "Portal vein thrombosis: ascites, splenomegaly, varices",
+    "Symptoms may be subtle or absent in low-resource settings"
    ]
   },
   {
-   "h": "Treatment principles",
-   "p": "Management balances rapid clot control with bleeding risk, using drugs and, when feasible, procedural options.",
+   "h": "History and examination",
+   "p": "A focused history should elicit risk factors and symptom onset. The physical examination looks for signs of venous or arterial obstruction and systemic clues. In low-resource settings, a high index of suspicion is needed as diagnostic tools may be limited.",
    "b": [
-    "Anticoagulation is first‑line for most venous thromboses: unfractionated heparin (IV) or low‑molecular‑weight heparin (sub‑Q) if available; switch to warfarin for long‑term therapy.",
-    "In arterial occlusion, urgent reperfusion: thrombolysis (streptokinase, alteplase) if fibrinolytic agents are stocked, or surgical embolectomy/angioplasty where expertise exists.",
-    "Compression stockings and early mobilisation to prevent DVT recurrence.",
-    "Treat underlying cause: anti‑TB therapy, antiretroviral therapy, malaria treatment, control of diabetes and hypertension."
+    "History: recent immobility, surgery, infection, pregnancy, trauma",
+    "History: hormonal contraception, cancer, prior VTE episodes",
+    "Examination: look for leg swelling, distended veins, skin changes",
+    "Examination: check for chest pain, respiratory rate, oxygen saturation",
+    "Examination: neurological screen if cerebral involvement suspected",
+    "Examination: abdominal exam for ascites or splenomegaly"
    ]
   },
   {
-   "h": "Clinical‑pathological correlations",
-   "p": "Linking morphology to bedside findings helps the examiner.",
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests confirm the diagnosis and assess severity. Interpretation relies on established thresholds and patterns. Results must be correlated with clinical probability.",
    "b": [
-    "Lines of Zahn on histology explain why arterial clots cause abrupt, severe ischemia.",
-    "Red‑cell‑rich venous thrombus correlates with gradual limb swelling and positive Homans sign.",
-    "Organised chronic thrombus with collateral veins accounts for mild symptoms despite large occlusion.",
-    "Elevated D‑dimer reflects fibrin turnover, useful when imaging is delayed."
+    "D-dimer: rules out VTE if negative and pre-test probability low",
+    "Compression ultrasound: compressible non-compressible vein confirms DVT",
+    "CT pulmonary angiography: filling defect confirms PE",
+    "V/Q scan: ventilation-perfusion mismatch suggests PE",
+    "Doppler ultrasound: assesses flow and clot location",
+    "Arterial blood gas: hypoxemia, respiratory alkalosis in PE"
+   ],
+   "t": [
+    {
+     "a": "D-dimer",
+     "b": "Rules out VTE if negative; elevated in clotting"
+    },
+    {
+     "a": "Compression ultrasound",
+     "b": "Non-compressible vein confirms DVT"
+    },
+    {
+     "a": "CT pulmonary angiography",
+     "b": "Filling defect confirms PE"
+    },
+    {
+     "a": "V/Q scan",
+     "b": "Ventilation-perfusion mismatch"
+    },
+    {
+     "a": "Doppler ultrasound",
+     "b": "Assesses flow and clot location in leg"
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Shows hypoxemia and respiratory alkalosis"
+    }
    ]
   },
   {
-   "h": "Exam approach",
-   "p": "A systematic bedside and investigative plan maximises marks.",
+   "h": "Differential diagnosis",
+   "p": "Thrombosis is a clot inside a blood vessel that blocks flow. It must be separated from other causes of limb swelling, chest pain, or organ ischemia.",
    "b": [
-    "History: onset, pain quality, risk factors (immobility, infection, pregnancy, drugs).",
-    "Examination: inspect for colour change, palpate pulses, perform Homan’s sign, assess for leg swelling, check for neurological deficits.",
-    "First test: bedside Doppler or Wells score + D‑dimer; if positive, start anticoagulation while arranging imaging.",
-    "Escalation: if limb is cold, pulseless, and motor loss present → immediate reperfusion (thrombolysis or surgery).",
-    "Follow‑up: monitor INR if on warfarin, assess for bleeding, educate on compression and activity."
+    "Muscle strain causes calf pain without warmth, swelling, or a positive Homans sign.",
+    "Cellulitis causes redness and fever but no cord-like vein or unilateral pitting edema.",
+    "Baker cyst rupture causes calf swelling and pain after knee injury, not venous obstruction.",
+    "Arterial embolism causes a cold, pale, pulseless limb, unlike venous thrombosis.",
+    "Muscle tear causes sudden pain after exertion without progressive leg swelling.",
+    "Superficial thrombophlebitis affects a visible surface vein and rarely embolizes to the lungs."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity depends on clot location, extent, and whether it blocks a vital organ. Unstable clots may break off and travel.",
+   "b": [
+    "Distal calf DVT is limited and less likely to embolize than proximal popliteal or femoral vein clot.",
+    "Proximal DVT involves popliteal, femoral, or iliac veins and carries a high pulmonary embolism risk.",
+    "Pulmonary embolism blocks a pulmonary artery and causes hypoxia, tachycardia, and right heart strain.",
+    "Massive pulmonary embolism causes shock, severe hypotension, or cardiac arrest.",
+    "Portal vein thrombosis causes portal hypertension, splenomegaly, and possible variceal bleeding.",
+    "Arterial thrombosis causes acute limb ischemia with pain, pallor, pulselessness, and paralysis."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "First assess airway, breathing, circulation, and oxygen saturation. Confirm the clot before starting long-term treatment when possible.",
+   "b": [
+    "Give oxygen if saturation is low and start intravenous access in a stable patient.",
+    "Use compression ultrasound for suspected deep vein thrombosis of the leg.",
+    "Request CT pulmonary angiography for suspected pulmonary embolism when the patient is stable.",
+    "Start anticoagulation promptly after diagnosis unless major bleeding is present.",
+    "Use thrombolysis only for massive pulmonary embolism with shock or cardiac arrest.",
+    "Elevate the affected limb and encourage early walking once anticoagulation has started."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Anticoagulants prevent clot extension and recurrence. Antiplatelet drugs reduce arterial clot formation after plaque rupture.",
+   "b": [
+    "Unfractionated heparin binds antithrombin and inhibits thrombin and factor Xa immediately.",
+    "Low molecular weight heparin is given subcutaneously, acts on factor Xa, and needs less monitoring.",
+    "Warfarin blocks vitamin K-dependent clotting factor synthesis and takes days to reach full effect.",
+    "Direct oral anticoagulants inhibit factor Xa or thrombin directly with predictable effects.",
+    "Aspirin irreversibly inhibits platelet cyclooxygenase and reduces arterial thrombosis risk.",
+    "Major bleeding is the key adverse effect; monitor platelet count, bleeding signs, and renal function."
+   ],
+   "t": [
+    {
+     "a": "Unfractionated heparin",
+     "b": "IV or subcutaneous; rapid onset; reversed by protamine; monitor aPTT and bleeding."
+    },
+    {
+     "a": "Low molecular weight heparin",
+     "b": "Subcutaneous; predictable; renal clearance; monitor anti-Xa in renal failure or obesity."
+    },
+    {
+     "a": "Warfarin",
+     "b": "Oral; slow onset; vitamin K antagonist; monitor INR and watch for drug interactions."
+    },
+    {
+     "a": "Aspirin",
+     "b": "Oral; irreversible platelet inhibition; monitor for bleeding and peptic ulcer disease."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "A thrombosis is a blood clot inside a vessel that blocks blood flow. It can damage tissue, break off and travel, or cause long-term vein problems.",
+   "b": [
+    "Pulmonary embolism: clot travels to lung arteries, causing sudden breathlessness, chest pain and low oxygen.",
+    "Post-thrombotic syndrome: damaged leg valves cause chronic swelling, pain, skin changes and ulcers.",
+    "Recurrent venous thromboembolism: repeat clot after stopping treatment, especially with active cancer.",
+    "Portal vein thrombosis: clot in the portal vein causes post-hepatic portal hypertension and variceal bleeding.",
+    "Red flags: sudden one-sided leg swelling with pain, sudden breathlessness, chest pain, coughing blood or fainting."
+   ],
+   "t": [
+    {
+     "a": "Wells score",
+     "b": "Estimates pre-test probability for DVT or pulmonary embolism; guides whether to test or treat first."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Thrombosis risk and treatment safety change with age, pregnancy, organ disease and immune status.",
+   "b": [
+    "Pregnancy: increased clotting factors and venous stasis raise risk; avoid warfarin, use low molecular weight heparin.",
+    "Breastfeeding: low molecular weight heparin is preferred; warfarin is generally compatible but needs monitoring.",
+    "Newborns and children: rare, often linked to central lines, congenital heart disease or thrombophilia; use weight-based dosing.",
+    "Older people: immobility, cancer and hospital admission increase risk; bleeding risk rises with age.",
+    "Kidney disease: nephrotic syndrome causes urinary antithrombin loss and hypercoagulability; adjust anticoagulant dose.",
+    "Liver disease: reduced clotting factor production can coexist with portal vein thrombosis; balance bleeding and clotting risk.",
+    "HIV: infection, antiretroviral therapy and immobility increase thrombosis risk; review drug interactions."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets clots before they happen, after they happen, and limits long-term damage.",
+   "b": [
+    "Primary prevention: early mobilisation after surgery, hydration and compression stockings in high-risk inpatients.",
+    "Secondary prevention: anticoagulation after a first venous thromboembolism to prevent recurrence.",
+    "Tertiary prevention: compression stockings, leg elevation and skin care to reduce post-thrombotic syndrome.",
+    "Vaccination: no vaccine prevents thrombosis; treat underlying infections that trigger clotting.",
+    "Screening: no routine population screening; test selected patients for thrombophilia after unprovoked events.",
+    "Public health: reduce smoking, treat hypertension and diabetes, and promote early mobilisation in low-resource wards."
+   ],
+   "t": [
+    {
+     "a": "Compression ultrasound",
+     "b": "Confirms deep vein thrombosis by showing a non-compressible vein; negative scan makes proximal DVT unlikely."
+    },
+    {
+     "a": "D-dimer",
+     "b": "Raised result supports clot presence; normal result helps exclude venous thromboembolism when pre-test probability is low."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of pulse or motor function in a limb",
-  "Severe chest pain radiating to arm or jaw",
-  "Acute dyspnoea with pleuritic chest pain",
-  "New neurological deficit suggesting stroke"
+  "Sudden one-sided leg swelling with pain",
+  "Sudden shortness of breath",
+  "Chest pain that worsens on breathing",
+  "Coughing up blood",
+  "Sudden weakness or numbness on one side",
+  "Sudden trouble speaking or seeing",
+  "Fainting with chest pain"
  ],
  "faq": [
   {
-   "q": "Why are arterial clots platelet‑rich while venous clots are fibrin‑rich?",
-   "a": "High shear stress in arteries activates platelets quickly; low shear in veins favours the coagulation cascade and fibrin formation."
+   "q": "What is thrombosis?",
+   "a": "A blood clot inside a blood vessel that blocks normal blood flow."
   },
   {
-   "q": "Can malaria cause thrombosis?",
-   "a": "Severe malaria can trigger endothelial activation and dehydration, both of which increase stasis and hypercoagulability."
+   "q": "Where does deep vein thrombosis usually occur?",
+   "a": "Most often in the deep veins of the leg, such as the calf, popliteal, femoral, or iliac veins."
   },
   {
-   "q": "What if ultrasound is not available for suspected DVT?",
-   "a": "Use a validated clinical probability score (Wells) plus D‑dimer; if high probability, start anticoagulation empirically."
+   "q": "How is pulmonary embolism confirmed?",
+   "a": "CT pulmonary angiography showing a filling defect in the pulmonary artery."
   }
  ],
  "exam": [
-  "A 28‑year‑old postpartum woman presents with unilateral calf swelling and pain. What is your next diagnostic step and why? — Apply Wells score, obtain D‑dimer; if high probability start anticoagulation while arranging duplex ultrasound.",
-  "Explain how lines of Zahn help differentiate antemortem from post‑mortem clots. — Presence of alternating pale and dark layers indicates formation in flowing blood, confirming antemortem thrombosis.",
-  "A patient with sickle cell disease develops acute chest pain and a cold foot. Which type of thrombosis is most likely and what immediate therapy is indicated? — Arterial thrombosis causing acute limb ischemia; urgent reperfusion with thrombolysis or embolectomy.",
-  "Why is unfractionated heparin preferred over LMWH in a patient with severe renal impairment? — UFH is cleared renally independent and can be rapidly reversed with protamine.",
-  "List three hypercoagulable conditions common in East Africa and how they modify management. — HIV (monitor drug interactions), active TB (ensure anti‑TB drugs before warfarin), malaria‑induced dehydration (aggressive fluid replacement).",
-  "Interpret a D‑dimer of 800 µg/L in a low‑risk patient with leg pain. — Despite elevation, low pre‑test probability makes false‑positive likely; consider alternative diagnoses before anticoagulation.",
-  "What are the key components of the Rutherford classification for acute limb ischemia? — Viability (class I), threatened (class IIa/IIb), irreversible (class III) based on sensory/motor loss and Doppler signals.",
-  "Describe the management hierarchy for a massive pulmonary embolism in a setting without thrombolytics. — Initiate UFH, consider surgical embolectomy if available, provide supportive oxygen and haemodynamic support.",
-  "How does compression therapy reduce recurrence of DVT? — Increases venous velocity, reduces stasis, and promotes valve function.",
-  "A patient on warfarin develops a sudden rise in INR to 6.0. What steps do you take? — Hold warfarin, give vitamin K if bleeding risk high, monitor INR until therapeutic range restored."
+  "What are the three components of Virchow's triad? — Venous stasis, endothelial injury, and hypercoagulability.",
+  "What is the Wells score used for? — Estimating clinical probability of deep vein thrombosis or pulmonary embolism.",
+  "What does CT pulmonary angiography show in pulmonary embolism? — A filling defect within the contrast-filled pulmonary artery.",
+  "What is a common post-hepatic cause of portal hypertension? — Portal vein thrombosis.",
+  "Why is hormone therapy reviewed regularly? — It increases risks of venous thrombosis, stroke, and breast cancer.",
+  "What are typical sites of arterial thromboembolism from atherosclerotic plaque? — Carotid bifurcation, origin of the middle cerebral artery, and either end of the basilar artery.",
+  "What happens when a thrombus fragments? — Distal embolization can occur.",
+  "Which conditions are strongly associated with arterial thrombosis? — Hypertension and diabetes mellitus.",
+  "What is a common setting for thrombosis in East African hospitals? — Often follows infection or dehydration.",
+  "What is thrombosis? — A clot that blocks a blood vessel and stops blood flow."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has calf pain and swelling after a long bus journey. Which test is most appropriate first to assess probability of deep vein thrombosis?",
+   "o": [
+    "D-dimer",
+    "Wells score",
+    "CT pulmonary angiography",
+    "Venography",
+    "MRI leg"
+   ],
+   "a": 1,
+   "e": "Wells score estimates pre-test probability before testing. D-dimer is used after probability is known, CT pulmonary angiography is for pulmonary embolism, venography and MRI are not first-line."
+  },
+  {
+   "q": "Which finding on CT pulmonary angiography confirms acute pulmonary embolism?",
+   "o": [
+    "Filling defect in pulmonary artery",
+    "Pleural effusion",
+    "Bronchial wall thickening",
+    "Mucus plugging",
+    "Pulmonary mass"
+   ],
+   "a": 0,
+   "e": "A filling defect represents thrombus in the vessel. Pleural effusion may occur but is not diagnostic. Bronchial wall thickening, mucus plugging and mass suggest other lung disease."
+  },
+  {
+   "q": "A patient with acute pleuritic chest pain and tachycardia has a wedge-shaped opacity on CT. What is the likely diagnosis?",
+   "o": [
+    "Pulmonary embolism with infarction",
+    "Pneumonia",
+    "Pneumothorax",
+    "Lung cancer",
+    "Pleural effusion"
+   ],
+   "a": 0,
+   "e": "Pleuritic pain, tachycardia and a wedge-shaped opacity fit pulmonary infarction from embolism. Pneumonia usually causes consolidation with infection signs, pneumothorax shows absent lung markings, cancer and effusion have different appearances."
+  },
+  {
+   "q": "Which condition is strongly associated with arterial thrombosis at the carotid bifurcation?",
+   "o": [
+    "Hypertension",
+    "Iron deficiency",
+    "Hypothyroidism",
+    "Hypercalcaemia",
+    "Hyperkalaemia"
+   ],
+   "a": 0,
+   "e": "Hypertension promotes atherosclerotic plaque rupture and arterial thrombosis. The others are not established major causes of carotid artery thrombosis."
+  },
+  {
+   "q": "Portal vein thrombosis leads to which type of portal hypertension?",
+   "o": [
+    "Post-hepatic",
+    "Pre-hepatic",
+    "Intra-hepatic",
+    "Extra-hepatic",
+    "None"
+   ],
+   "a": 1,
+   "e": "Portal vein thrombosis blocks flow before the liver, causing pre-hepatic portal hypertension. Post-hepatic means obstruction after the liver, intra-hepatic means within the liver."
+  },
+  {
+   "q": "Which drug class reduces platelet aggregation after acute coronary syndrome or stenting when aspirin is not tolerated?",
+   "o": [
+    "P2Y12 inhibitor",
+    "Beta blocker",
+    "ACE inhibitor",
+    "Statin",
+    "Diuretic"
+   ],
+   "a": 0,
+   "e": "P2Y12 inhibitors reduce platelet aggregation and are used after ACS or stenting, especially when aspirin cannot be used. The other classes do not primarily inhibit platelets."
+  },
+  {
+   "q": "A 55-year-old male presents with acute right leg swelling and pain. Which finding on examination most strongly suggests deep vein thrombosis?",
+   "o": [
+    "Dorsal foot pulse is absent",
+    "Calf tenderness with forced dorsiflexion of the foot",
+    "Varicose veins visible on inspection",
+    "Skin temperature is cool to touch",
+    "Edema is pitting and extends to the thigh"
+   ],
+   "a": 1,
+   "e": "Calf tenderness with forced dorsiflexion of the foot (Homan's sign) is a classic clinical sign of DVT. Dorsal pulse absence suggests arterial occlusion. Varicose veins are a chronic finding. Cool skin indicates arterial insufficiency. Pitting edema is non-specific."
+  },
+  {
+   "q": "A 45-year-old female with known sickle cell disease presents with acute abdominal pain and distension. Which complication of thrombosis is most likely?",
+   "o": [
+    "Portal vein thrombosis",
+    "Renal vein thrombosis",
+    "Cerebral venous sinus thrombosis",
+    "Mesenteric artery embolism",
+    "Superficial femoral vein thrombosis"
+   ],
+   "a": 0,
+   "e": "Sickle cell disease causes hypercoagulability and venous stasis, leading to portal vein thrombosis, a recognized post-hepatic cause of portal hypertension. Renal vein thrombosis is less common. Cerebral venous sinus thrombosis presents with headache. Mesenteric artery embolism causes acute mesenteric ischemia."
+  },
+  {
+   "q": "A 60-year-old male with hypertension and diabetes presents with sudden painless loss of vision in one eye. Which investigation is most appropriate to evaluate the suspected cause?",
+   "o": [
+    "Fundoscopy",
+    "CT scan of the head",
+    "Carotid duplex ultrasound",
+    "Echocardiogram",
+    "D-dimer blood test"
+   ],
+   "a": 2,
+   "e": "Sudden painless vision loss in an hypertensive diabetic suggests central retinal artery occlusion (CRAO) often due to embolism from carotid bifurcation. Carotid duplex ultrasound directly visualizes carotid plaque and stenosis. Fundoscopy may show a cherry-red spot. CT head rules out hemorrhage. Echocardiogram looks for cardiac source."
+  },
+  {
+   "q": "A patient with suspected pulmonary embolism has a Wells score of 4.5. Which statement regarding management is correct?",
+   "o": [
+    "No further testing needed; start anticoagulation immediately",
+    "A D-dimer test is sufficient to exclude PE",
+    "CT pulmonary angiography is the gold standard for diagnosis",
+    "V/Q scan is contraindicated due to radiation",
+    "Leg ultrasound is the first-line investigation"
+   ],
+   "a": 2,
+   "e": "A Wells score of 4.5 indicates high probability. CT pulmonary angiography (CTPA) is the recommended first-line imaging test to confirm the diagnosis and assess right ventricular strain. D-dimer has high sensitivity but low specificity and cannot exclude PE in high-probability patients. Leg ultrasound evaluates for DVT but does not diagnose PE."
+  },
+  {
+   "q": "A 30-year-old female on combined oral contraceptive pills presents with unilateral leg swelling. Which factor most increases her thrombosis risk?",
+   "o": [
+    "Obesity (BMI >30)",
+    "Smoking",
+    "Prolonged immobility",
+    "Recent surgery",
+    "Family history of DVT"
+   ],
+   "a": 1,
+   "e": "Smoking is a major independent risk factor for venous thrombosis, especially combined with estrogen-containing contraceptives. Obesity, immobility, and surgery are also risks, but smoking has a strong synergistic effect with OCPs. Family history is a risk but less modifiable."
+  },
+  {
+   "q": "A 25-year-old male repatriated from rural East Africa presents with fever and confusion. Imaging shows multiple ring-enhancing brain lesions. Which underlying process most likely explains these findings?",
+   "o": [
+    "Toxoplasmosis reactivation",
+    "Tuberculous meningitis",
+    "Malaria cerebral complications",
+    "Bacterial brain abscess",
+    "Neurosyphilis"
+   ],
+   "a": 0,
+   "e": "In HIV-positive individuals repatriated from East Africa, Toxoplasma gondii reactivation is the most common cause of multiple ring-enhancing brain lesions. Tuberculosis typically presents with meningeal enhancement. Malaria causes diffuse encephalopathy. Bacterial abscesses are usually solitary."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the two most common sites for arterial thrombosis in large vessels?",
+   "marks": 5,
+   "answer": "The two most common sites for arterial thrombosis are the carotid bifurcation and the origin of the middle cerebral artery."
+  },
+  {
+   "q": "What is the most common mechanism underlying arterial thrombosis?",
+   "marks": 5,
+   "answer": "Arterial thrombosis is most commonly caused by an acute change in a vulnerable atherosclerotic plaque."
+  },
+  {
+   "q": "Name two risk factors strongly associated with arterial thrombosis.",
+   "marks": 5,
+   "answer": "Hypertension and diabetes are strongly associated with arterial thrombosis."
+  },
+  {
+   "q": "What is the typical pathological progression of a thrombus in an artery?",
+   "marks": 5,
+   "answer": "A thrombus causes progressive narrowing of the vessel, may extend anterogradely, and can fragment to embolize distally."
+  },
+  {
+   "q": "How does portal vein thrombosis contribute to portal hypertension?",
+   "marks": 5,
+   "answer": "Portal vein thrombosis is a post-hepatic cause of portal hypertension by obstructing blood flow through the portal venous system."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology, clinical features, and management of arterial thrombosis.",
+   "marks": 20,
+   "answer": "**Pathophysiology (6 marks)** Arterial thrombosis typically arises from an acute change in a vulnerable atherosclerotic plaque, leading to platelet aggregation and fibrin formation. It strongly associates with hypertension and diabetes. Thrombi cause progressive luminal narrowing, may extend anterogradely, and fragment to embolize distally. **Clinical Features (6 marks)** Patients present with acute ischemia of the affected territory. Common sites include the carotid bifurcation and origin of the middle cerebral artery, leading to stroke symptoms. Features depend on the vessel involved but often include sudden focal neurological deficits or limb ischemia. **Investigations (4 marks)** Diagnosis is confirmed by imaging such as CT angiography, MR angiography, or duplex ultrasound showing vessel occlusion. Laboratory findings may reveal elevated markers of thrombosis or underlying risk factors. **Management (4 marks)** Immediate management includes antiplatelet therapy (aspirin or clopidogrel), anticoagulation if embolism is present, and risk factor control (blood pressure, glycemic control). Emergency revascularization or thrombolysis may be required in selected cases. **Complications (4 marks)** Untreated thrombosis leads to tissue infarction, stroke, or limb loss. Embolization to distant beds can cause further organ damage. Recurrence risk remains high without secondary prevention."
+  }
  ],
  "related": [
   "Deep vein thrombosis",
   "Pulmonary embolism",
-  "Acute limb ischemia",
-  "Stroke",
-  "Myocardial infarction",
+  "Arterial thrombosis",
   "Portal vein thrombosis",
-  "Anticoagulation therapy",
-  "Thrombophilia"
+  "Virchow's triad",
+  "Wells score",
+  "CT pulmonary angiography",
+  "D-dimer"
  ],
- "kind": "pathology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-21",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-21",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

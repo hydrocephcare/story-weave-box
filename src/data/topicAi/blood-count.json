@@ -1,224 +1,397 @@
 {
  "medical": true,
- "clinicalScope": "Complete blood count (CBC) interpretation in adult patients presenting to low‑resource East African hospitals, focusing on common infectious, hematologic and chronic diseases.",
- "title": "Complete Blood Count Interpretation",
+ "clinicalScope": "Full blood count testing in adult patients in East African and other low-resource hospitals.",
+ "title": "Blood Count Study Page",
  "subject": "Medicine",
- "summary": "A CBC gives a quick snapshot of red cells, white cells and platelets, helping clinicians spot infection, anemia, bleeding or marrow problems. In low‑resource settings it guides urgent decisions when imaging is unavailable.",
+ "summary": "A blood count measures the cells in blood: red cells that carry oxygen, white cells that fight infection, and platelets that stop bleeding. It helps doctors find anaemia, infection, bleeding disorders and many other conditions.",
  "aka": [
-  "full blood count"
+  "Full blood count",
+  "Complete blood count"
+ ],
+ "glance": [
+  {
+   "a": "Sample",
+   "b": "Venous blood collected into an anticoagulant tube."
+  },
+  {
+   "a": "Main parts",
+   "b": "Red cells, white cells, platelets and haemoglobin."
+  },
+  {
+   "a": "Key uses",
+   "b": "Detect anaemia, infection, inflammation and bleeding risk."
+  },
+  {
+   "a": "Low-resource note",
+   "b": "Manual counting and microscopy may replace automated analysers."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and epidemiology",
-   "p": "The complete blood count (CBC) measures haemoglobin, haematocrit, red cell indices, total white blood cell (WBC) count with differential, and platelet count. It is the most frequently ordered test worldwide, essential for triage in East African hospitals where advanced diagnostics are limited.",
+   "h": "What it measures and the principle behind it",
+   "p": "A blood count measures the number, size and appearance of blood cells and the amount of haemoglobin. Automated counters use electrical impedance or light scattering; manual methods use a counting chamber and microscope.",
    "b": [
-    "Provides quantitative data on all three cellular blood components.",
-    "Cost‑effective and rapid (often <1 h).",
-    "Used in >80 % of inpatient admissions in low‑resource settings.",
-    "Key for diagnosing malaria‑related anemia, HIV‑associated cytopenias, and bacterial sepsis."
+    "Red blood cell count shows how many oxygen-carrying cells are present per litre of blood.",
+    "Haemoglobin measures the oxygen-binding protein inside red cells, reported in grams per decilitre.",
+    "Haematocrit is the fraction of blood volume occupied by red cells after centrifugation.",
+    "White cell count measures infection-fighting cells, with a differential showing neutrophils, lymphocytes, monocytes, eosinophils and basophils.",
+    "Platelet count measures cells that form plugs to stop bleeding.",
+    "Mean cell volume describes average red cell size and helps classify anaemia as microcytic, normocytic or macrocytic."
    ]
   },
   {
-   "h": "Causes and risk factors, most likely first",
-   "p": "In the East African context the most common drivers of abnormal CBC components are infectious diseases, nutritional deficiencies, and chronic organ disease.",
+   "h": "When to ask for it",
+   "p": "Request a blood count when a patient has symptoms or signs suggesting anaemia, infection, bleeding or a blood disorder. It is also used to monitor known illness and treatment response.",
    "b": [
-    "Anaemia: malaria, hookworm, iron‑deficiency diet, sickle‑cell disease, chronic kidney disease.",
-    "Leukocytosis: bacterial sepsis, malaria, tuberculosis, HIV opportunistic infection.",
-    "Leukopenia: advanced HIV, severe malaria, aplastic crisis in sickle‑cell.",
-    "Thrombocytopenia: malaria, dengue, HIV, drug‑induced marrow suppression (e.g., zidovudine)."
+    "Suspected anaemia from fatigue, pallor, breathlessness or dizziness on standing.",
+    "Fever or suspected infection to look for raised or abnormal white cells.",
+    "Bleeding or bruising to check platelet number and function.",
+    "Before surgery or major procedures to establish a baseline.",
+    "Monitoring chemotherapy, tuberculosis treatment or nutritional deficiencies.",
+    "Investigating unexplained weight loss, night sweats or enlarged lymph nodes."
    ]
   },
   {
-   "h": "How it develops (pathophysiology)",
-   "p": "Abnormal CBC values reflect altered production, destruction, or sequestration of blood cells.",
+   "h": "Preparation and how it is done",
+   "p": "No fasting is usually required. A health worker cleans the skin, applies a tourniquet and draws venous blood into a tube containing anticoagulant.",
    "b": [
-    "Anaemia from hemolysis (malaria) or marrow suppression (HIV).",
-    "Leukocytosis via cytokine‑driven marrow release (IL‑6, G‑CSF).",
-    "Leukopenia from direct viral marrow infection or peripheral consumption.",
-    "Thrombocytopenia from splenic sequestration (malaria) or immune destruction (HIV)."
+    "Confirm patient identity and label the tube with name, identification number and time.",
+    "Use a sterile needle and syringe or vacuum tube system appropriate for the vein.",
+    "Mix the tube gently immediately after collection to prevent clotting.",
+    "Send the sample to the laboratory within the time limit recommended by the analyser or protocol.",
+    "If automated testing is unavailable, prepare a blood film and count cells manually under a microscope.",
+    "Record clinical details such as recent transfusion, pregnancy or medications that may affect results."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "CBC abnormalities manifest through systemic signs that guide bedside suspicion.",
+   "h": "Normal values and normal appearance",
+   "p": "Normal ranges vary slightly by laboratory, age, sex and pregnancy. Reported values are compared with the reference range printed on the result.",
    "b": [
-    "Anaemia – fatigue, tachycardia, orthostatic dizziness, conjunctival pallor.",
-    "Leukocytosis – fever, rigors, localized pain, possible hypotension.",
-    "Leukopenia – recurrent infections, oral thrush, atypical skin lesions.",
-    "Thrombocytopenia – petechiae, mucosal bleeding, prolonged bleeding after minor cuts."
+    "Adult haemoglobin is about 13 to 17 grams per decilitre in men and 12 to 16 grams per decilitre in women.",
+    "Adult red cell count is about 4 to 6 million cells per microlitre, depending on sex.",
+    "Adult white cell count is about 4 to 11 thousand cells per microlitre.",
+    "Adult platelet count is about 150 to 400 thousand cells per microlitre.",
+    "Normal blood film shows red cells of uniform size with central pallor, varied white cells and scattered platelets.",
+    "Pregnancy and high-altitude residence can shift expected values and should be interpreted with local reference ranges."
    ]
   },
   {
-   "h": "Bedside: history and how to examine",
-   "p": "Targeted history and focused exam narrow the differential before CBC results return.",
+   "h": "How to read it step by step",
+   "p": "A complete blood count (CBC) measures red cells, white cells and platelets in a sample of blood. It is the starting point for assessing anaemia, infection or bleeding risk in any patient.",
    "b": [
-    "Ask about recent fever, travel, malaria prophylaxis, HIV status, drug exposures.",
-    "Inspect for pallor, jaundice, petechiae, splenomegaly.",
-    "Palpate abdomen for hepatosplenomegaly; note lymphadenopathy.",
-    "Measure vitals: tachycardia may suggest anaemia; hypotension may indicate sepsis."
+    "Haemoglobin below 110 g/L signals anaemia in adult females.",
+    "Haemoglobin below 120 g/L signals anaemia in adult males.",
+    "WBC above 11.0 x10⁹/L suggests bacterial infection or severe inflammation.",
+    "Platelet count below 150 x10⁹/L indicates thrombocytopenia.",
+    "MCV below 80 fL classifies microcytic anaemia; above 100 fL macrocytic.",
+    "Reticulocyte count raised points to active bone marrow response."
    ]
   },
   {
-   "h": "Differential diagnosis",
-   "p": "Interpret CBC patterns in the context of clinical clues.",
+   "h": "Abnormal patterns and what they mean",
+   "p": "Patterns of abnormality integrate the CBC with clinical findings to narrow the differential diagnosis. Each pattern points to a distinct aetiology requiring specific investigation.",
    "b": [
-    "Isolated low Hb with normal WBC/platelets → nutritional or chronic disease anemia.",
-    "High WBC with left shift → bacterial sepsis or severe malaria.",
-    "Low platelets with normal Hb/WBC → dengue, malaria, HIV‑related immune thrombocytopenia.",
-    "Pancytopenia → advanced HIV, aplastic anemia, severe malaria."
+    "Microcytic hypochromic with low ferritin → iron deficiency anaemia.",
+    "Normocytic with raised WBC and left shift → acute bacterial infection.",
+    "Macrocytic with low B12 or folate → megaloblastic anaemia.",
+    "Raised RBC with high Hb → polycythaemia from chronic hypoxia.",
+    "Isolated thrombocytopenia with normal WBC → immune destruction or marrow infiltration.",
+    "Blast cells present → acute leukaemia until proved otherwise."
    ]
   },
   {
-   "h": "Investigations and how to read them",
-   "p": "If a specific test (e.g., reticulocyte count) is unavailable, infer marrow response from clinical context and peripheral smear.",
-   "t": [
-    {
-     "a": "Haemoglobin (Hb)",
-     "b": "Is there anemia? – Hb <13 g/dL (men) or <12 g/dL (women) indicates anemia; severity: mild 10‑12 g/dL, moderate 7‑9 g/dL, severe <7 g/dL."
-    },
-    {
-     "a": "Mean corpuscular volume (MCV)",
-     "b": "What type of anemia? – MCV <80 fL microcytic (iron deficiency, thalassaemia), 80‑100 fL normocytic (chronic disease, acute blood loss), >100 fL macrocytic (folate/B12 deficiency, drug effect)."
-    },
-    {
-     "a": "Total WBC count",
-     "b": "Is there leukocytosis or leukopenia? – WBC >11 ×10⁹/L = leukocytosis; WBC <4 ×10⁹/L = leukopenia."
-    },
-    {
-     "a": "Differential (neutrophils, lymphocytes, eosinophils)",
-     "b": "What is driving the WBC change? – Neutrophil predominance suggests bacterial infection; lymphocytosis suggests viral or TB; eosinophilia suggests parasitic infection or drug reaction."
-    },
-    {
-     "a": "Platelet count",
-     "b": "Is bleeding risk increased? – Platelets <100 ×10⁹/L = thrombocytopenia; <50 ×10⁹/L = high bleeding risk."
-    },
-    {
-     "a": "Reticulocyte count (if available)",
-     "b": "Is marrow responding? – Elevated retics (>2 %) indicate peripheral loss (hemolysis); low retics suggest production failure."
-    }
+   "h": "What can give a false result",
+   "p": "Laboratory and pre-analytical factors can mimic or mask true haematological abnormalities. Recognising these prevents unnecessary treatment or missed diagnosis.",
+   "b": [
+    "Recent blood loss or transfusion shifts iron studies artificially.",
+    "Severe infection or sepsis can cause transient leukopenia.",
+    "Sample clotting in the tube raises platelet count erroneously.",
+    "High altitude or chronic lung disease elevates haemoglobin naturally.",
+    "Drugs such as chemotherapy or antiretrovirals suppress bone marrow.",
+    "Dehydration concentrates all cell indices falsely."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "CBC thresholds guide urgency and level of care.",
+   "h": "How good the test is",
+   "p": "The CBC is rapid, inexpensive and widely available, but its interpretation depends on context. It has high sensitivity for detecting deviation from normal but lower specificity for a single disease.",
    "b": [
-    "Severe anemia (Hb <7 g/dL) → consider transfusion, cardiac monitoring.",
-    "Leukocytosis >25 ×10⁹/L with left shift → possible sepsis; start broad‑spectrum antibiotics.",
-    "Platelets <20 ×10⁹/L → high risk of spontaneous intracranial bleed; urgent platelet transfusion if bleeding.",
-    "Pancytopenia with Hb <8 g/dL, WBC <2 ×10⁹/L, platelets <30 ×10⁹/L → admit to high‑dependency unit."
+    "Sensitivity for anaemia approaches 90% when compared to gold‑standard ferritin.",
+    "Specificity for iron deficiency is low without iron studies.",
+    "WBC count has moderate specificity for bacterial vs viral cause.",
+    "Platelet count is reliable for detecting severe thrombocytopenia (<50 x10⁹/L).",
+    "Reticulocyte count aids differentiation of anaemia types accurately.",
+    "Point‑of‑care devices may lack precision for rare cell populations."
    ]
   },
   {
-   "h": "Complicating and confounding factors",
-   "p": "Local factors can skew CBC interpretation.",
+   "h": "What to do with the result",
+   "p": "A blood count is the first step in assessing a patient with anaemia, infection, or bleeding. It guides whether to observe, treat empirically, or investigate further. Always correlate findings with clinical signs and other investigations.",
    "b": [
-    "Dehydration concentrates cells → falsely high Hb/Hct; correct with clinical assessment.",
-    "Recent malaria treatment can cause transient leukopenia.",
-    "Pregnancy physiologically lowers Hb (dilutional anemia) and raises platelet count.",
-    "Hookworm infection causes iron‑deficiency anemia but may also cause mild leukocytosis."
+    "Check haemoglobin to classify anaemia severity and decide on transfusion or iron therapy.",
+    "Examine the white cell count and differential to detect bacterial, viral, or parasitic infection.",
+    "Look at the platelet count to assess bleeding risk before procedures or in suspected DIC.",
+    "Calculate the red cell indices (MCV, MCH, MCHC) to differentiate microcytic, normocytic, or macrocytic anaemia.",
+    "Review the blood film for abnormal cell shapes suggestive of thalassaemia, spherocytosis, or malaria.",
+    "Use the total white cell count and neutrophil percentage to calculate the neutrophil count if sepsis is suspected."
    ]
   },
   {
-   "h": "Management, step by step",
-   "p": "Treat the underlying cause first, then address the cytopenia.",
+   "h": "Risks and contraindications",
+   "p": "A blood count itself carries minimal risk as it requires only a small venous sample. However, results must be interpreted cautiously in specific clinical contexts to avoid mismanagement.",
    "b": [
-    "Anaemia: give iron (oral if able, IV if severe and malabsorption suspected), treat malaria or chronic kidney disease, consider transfusion if Hb <7 g/dL with symptoms.",
-    "Leukocytosis: start empiric antibiotics for suspected bacterial sepsis; add antimalarial if malaria endemic and fever present.",
-    "Leukopenia: evaluate HIV status, start antiretroviral therapy, consider prophylactic antibiotics if neutrophils <0.5 ×10⁹/L.",
-    "Thrombocytopenia: stop offending drugs, treat underlying infection (e.g., dengue supportive care), give platelet transfusion if <20 ×10⁹/L with active bleeding."
+    "Do not rely on a single result in a patient on long-term steroids; falsely low white counts may occur.",
+    "Avoid attributing isolated thrombocytosis to inflammation without excluding occult malignancy or iron deficiency.",
+    "Be cautious when interpreting reticulocyte counts in patients with recent blood transfusions; results may be falsely elevated.",
+    "Do not use the blood count alone to diagnose HIV; confirm with specific serology or rapid test.",
+    "Remember that severe leucopenia is a contraindication for certain chemotherapy regimens without growth factor support.",
+    "Note that recent intense exercise or severe stress can transiently alter white cell and platelet counts."
    ]
   },
   {
-   "h": "Complications and red flags",
-   "p": "Recognize when a CBC abnormality signals imminent danger.",
+   "h": "Exam approach",
+   "p": "In an exam setting, you will be expected to interpret a given blood count, link it to the clinical picture, and propose the next logical step. Structure your answer by first identifying the anaemia type or infection pattern, then stating the likely cause.",
    "b": [
-    "Hb <5 g/dL with chest pain → high‑output cardiac failure.",
-    "WBC >30 ×10⁹/L with left shift and hypotension → septic shock.",
-    "Platelets <10 ×10⁹/L → spontaneous intracranial hemorrhage risk.",
-    "Rapid drop in Hb (>2 g/dL in 24 h) → occult GI bleed or hemolysis."
-   ]
-  },
-  {
-   "h": "Special groups",
-   "p": "Adjust interpretation for children, pregnant women and patients with sickle‑cell disease.",
-   "b": [
-    "Pregnancy: lower Hb cut‑offs (11 g/dL) accepted; watch for gestational thrombocytopenia.",
-    "Sickle‑cell: chronic hemolytic anemia (Hb 6‑9 g/dL) may be baseline; look for acute drop indicating crisis.",
-    "HIV‑positive: expect chronic mild leukopenia; monitor CD4‑related trends.",
-    "Elderly with chronic kidney disease: normocytic anemia common; consider erythropoietin deficiency."
-   ]
-  },
-  {
-   "h": "Prognosis, follow‑up and prevention",
-   "p": "Serial CBCs track response and guide long‑term care.",
-   "b": [
-    "Re‑check CBC 48–72 h after initiating therapy for sepsis or malaria.",
-    "For iron‑deficiency anemia, repeat Hb after 4 weeks of supplementation.",
-    "HIV patients: CBC every 3 months while on ART.",
-    "Prevent malaria‑related anemia with insecticide‑treated nets and intermittent preventive therapy."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Be aware of false‑normal or spurious values.",
-   "b": [
-    "Cold agglutinins can cause spuriously low Hb on automated counters; confirm with manual method.",
-    "Leukocyte clumping may falsely lower WBC count; repeat with anticoagulant change.",
-    "Platelet clumping on EDTA samples can give falsely low platelet count; use citrate tube.",
-    "Severe dehydration may mask anemia; assess clinical volume status."
+    "State the haemoglobin value and classify the anaemia as microcytic, normocytic, or macrocytic based on MCV.",
+    "Identify the white cell differential and say whether a bacterial infection, viral infection, or other cause is likely.",
+    "Comment on the platelet count in the context of the clinical scenario (e.g., DIC, immune thrombocytopenia).",
+    "Explain how the red cell indices help differentiate thalassaemia trait from iron deficiency anaemia.",
+    "Propose the most appropriate further test: iron studies for microcytic anaemia, HIV test for unexplained leucopenia, or bone marrow biopsy for cytopenias of unknown cause.",
+    "Always mention correlation with clinical findings such as organomegaly, lymphadenopathy, or bleeding history."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Hb <5 g/dL with chest pain or syncope",
-  "WBC >30 ×10⁹/L with hypotension or altered mental status",
-  "Platelets <10 ×10⁹/L with any bleeding",
-  "Rapid fall in Hb >2 g/dL within 24 h"
+  "Difficulty breathing or oxygen saturation below 90%",
+  "High fever unresponsive to oral antibiotics",
+  "Confusion or inability to drink",
+  "Coughing up blood or rust-coloured sputum"
  ],
  "faq": [
   {
-   "q": "Why can malaria cause both anemia and thrombocytopenia?",
-   "a": "Parasite invasion destroys red cells and platelets, and splenic sequestration removes both from circulation."
+   "q": "What is the most common cause of community-acquired pneumonia in this setting?",
+   "a": "Streptococcus pneumoniae is the leading bacterial cause worldwide."
   },
   {
-   "q": "Can a normal Hb rule out severe disease in a febrile patient?",
-   "a": "No; early sepsis may have normal Hb while WBC and clinical signs guide urgency."
+   "q": "Should antibiotics be started before test results return?",
+   "a": "Yes, empirical treatment should start immediately after samples are taken to reduce mortality risk."
   },
   {
-   "q": "What is the best bedside clue for chronic anemia in a malaria‑endemic area?",
-   "a": "Conjunctival pallor with a history of recurrent fevers and low dietary iron."
+   "q": "Is viral pneumonia common and how does it differ?",
+   "a": "Yes, often influenza or RSV; typically more watery sputum, less fever, and no response to antibiotics."
   }
  ],
  "exam": [
-  "A 35‑year‑old man with fever, chills, and a CBC showing Hb 9 g/dL, WBC 18 ×10⁹/L (neutrophil 85 %) and platelets 120 ×10⁹/L – what is the most likely diagnosis and immediate management? — Likely bacterial sepsis or severe malaria; start empiric antibiotics plus antimalarial, obtain blood cultures, monitor vitals.",
-  "A pregnant woman at 28 weeks has Hb 10 g/dL, MCV 78 fL, normal WBC, platelets 250 ×10⁹/L – what type of anemia and next step? — Microcytic iron‑deficiency anemia; give oral iron and dietary counseling.",
-  "A patient on zidovudine presents with Hb 8 g/dL, reticulocyte count 1 % – how do you interpret and manage? — Drug‑induced marrow suppression; consider switching ART, give supportive transfusion if symptomatic.",
-  "WBC 4 ×10⁹/L with lymphocyte predominance in an HIV‑positive adult – what does this suggest? — Possible viral infection or advanced HIV; check CD4 count, consider opportunistic infection work‑up.",
-  "Platelet count 45 ×10⁹/L in a child with recent dengue fever – what is the appropriate observation period? — Monitor for bleeding; repeat CBC in 24 h; platelet transfusion only if <20 ×10⁹/L or active bleeding.",
-  "Hb 6 g/dL with normal WBC and platelets in a sickle‑cell patient presenting with chest pain – what complication must be excluded? — Acute chest syndrome; obtain chest X‑ray, start antibiotics, analgesia, and consider exchange transfusion.",
-  "A dehydrated patient has Hb 15 g/dL, Hct 45 % – how might this affect interpretation? — Hemoconcentration; correct volume status before relying on Hb for anemia assessment.",
-  "Leukocytosis >25 ×10⁹/L with left shift but no fever – what differential is high on the list in East Africa? — Leukemoid reaction from severe malaria or TB; obtain malaria smear and sputum for TB.",
-  "Persistent pancytopenia after malaria treatment – what long‑term causes should be investigated? — HIV infection, bone‑marrow infiltration, drug‑induced aplasia; order HIV test, bone‑marrow aspirate if available.",
-  "When is platelet transfusion indicated in thrombocytopenia without bleeding? — Platelets <20 ×10⁹/L in a patient undergoing invasive procedure or with high risk of spontaneous bleed."
+  "What is the most common bacterial cause of pneumonia and how is it confirmed? — Streptococcus pneumoniae is the most common cause; confirmed by sputum Gram stain showing Gram-positive diplococxes or positive urinary antigen.",
+  "Why is Cotrimoxazole used in HIV-associated pneumonia? — High-dose Cotrimoxazole treats Pneumocystis jirovecii pneumonia as prophylaxis and treatment in HIV patients.",
+  "What blood count changes suggest bacterial versus viral infection? — Bacterial infection typically shows leukocytosis with neutrophilia; viral infections often show normal or low WBC with lymphocytosis.",
+  "Which chest sign distinguishes consolidation from a pleural effusion? — Consolidation gives dullness to percussion over the lung area; pleural effusion causes dullness at the base with tracheal shift and absent breath sounds.",
+  "Why is a chest radiograph essential in the initial workup? — It confirms the diagnosis, localises the infiltrate, and helps differentiate between consolidation, effusion, and nodules.",
+  "What scoring system helps assess severity of pneumonia in resource-limited settings? — The CURB-65 score (Confusion, Urea >7 mmol/L, Respiratory rate ≥30, Blood pressure) guides hospital admission versus home care.",
+  "Which antibiotic class is avoided in severe pneumonia due risk of worsening outcome? — Macrolides alone are not recommended as first-line in severe pneumococcal pneumonia due to resistance concerns.",
+  "How does HIV status influence pneumonia management? — HIV-positive patients have higher risk of atypical organisms (PCP, TB) and require co-trimoxazole and ART consideration.",
+  "What follow-up is required after acute pneumonia resolves? — Repeat chest radiograph in 6-8 weeks to ensure resolution and exclude underlying tuberculosis or malignancy.",
+  "Describe the role of corticosteroids in severe pneumonia. — Corticosteroids are recommended only in severe hypoxaemic pneumonia to reduce inflammation, not in mild or moderate cases."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever, cough and weight loss. Chest X-ray shows upper lobe cavitation. Which finding on full blood count would most strongly suggest tuberculosis rather than bacterial pneumonia?",
+   "o": [
+    "Marked neutrophilia with left shift",
+    "Lymphopenia with relative monocytosis",
+    "Marked eosinophilia",
+    "Thrombocytosis with iron deficiency",
+    "Polycythaemia with high MCV"
+   ],
+   "a": 1,
+   "e": "Lymphopenia is common in HIV/TB; monocytosis may accompany chronic infection. Marked neutrophilia favours bacterial pneumonia. Eosinophilia suggests parasitic aetiology. Thrombocytosis is non-specific. Polycythaemia suggests chronic hypoxia."
+  },
+  {
+   "q": "A 5-year-old child from a rural area presents with pallor, lethargy and bilateral ankle swelling. Hb 7.2 g/dL, RBC 2.1x10¹²/L, MCV 72 fL, RDW 18%. Which deficiency is most likely?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Vitamin B12 deficiency",
+    "Folate deficiency",
+    "Anaemia of chronic disease",
+    "Thalassaemia trait"
+   ],
+   "a": 0,
+   "e": "Microcytic hypochromic picture (low MCV) with high RDW is typical of iron deficiency. B12/folate cause macrocytosis. Anaemia of chronic disease usually has normal or high MCV. Thalassaemia trait has low MCV but normal RDW."
+  },
+  {
+   "q": "A 28-year-old woman presents with fatigue, easy bruising and petechiae. Hb 9.5 g/dL, WBC 2.8x10⁹/L, Plt 45x10⁹/L. Peripheral smear shows blasts 20%. What is the most likely diagnosis?",
+   "o": [
+    "Acute lymphoblastic leukaemia",
+    "Immune thrombocytopenic purpura",
+    "Aplastic anaemia",
+    "Myelodysplastic syndrome",
+    "Hemolytic uremic syndrome"
+   ],
+   "a": 0,
+   "e": "Blasts ≥20% in blood/bone marrow defines acute leukaemia. ITP isolatedly low platelets. Aplastic anaemia shows pancytopenia without blasts. MDS usually has <20% blasts. HUS has microangiopathic haemolysis."
+  },
+  {
+   "q": "A 45-year-old man with known chronic kidney disease presents with fatigue. Hb 9.0 g/dL, MCV 86 fL, ferritin 250 µg/L, transferrin saturation 20%. Which finding best explains the anaemia?",
+   "o": [
+    "Iron deficiency",
+    "Vitamin B12 deficiency",
+    "Erythropoietin deficiency",
+    "Chronic inflammation alone",
+    "Thalassaemia trait"
+   ],
+   "a": 2,
+   "e": "CKD causes anaemia primarily due to reduced erythropoietin production. Iron studies show adequate stores (ferritin normal, TSAT ≥20%). B12 deficiency would raise MCV. Thalassaemia trait would have low MCV."
+  },
+  {
+   "q": "A 60-year-old man presents with bone pain, constipation and recurrent infections. Hb 10.2 g/dL, Plt 150x10⁹/L, WBC 3.5x10⁹/L. Serum protein 12 g/dL. Which finding on peripheral blood smear would support the diagnosis?",
+   "o": [
+    "Smudge cells",
+    "Pelger-Huet anomaly",
+    "Target cells",
+    "Basophilic stippling",
+    "Ovalocytes"
+   ],
+   "a": 0,
+   "e": "Smudge cells (fragile lymphocytes) are characteristic of chronic lymphocytic leukaemia, commonly presenting with lymphocytosis and infections. Pelger-Huet is a benign neutrophil finding. Target cells suggest thalassaemia or liver disease."
+  },
+  {
+   "q": "A 25-year-old woman presents with jaundice, dark urine and fatigue 10 days after returning from a trip to rural Kenya. Hb 8.0 g/dL, Plt 95x10⁹/L, LDH 450 U/L, reticulocyte count 12%. Peripheral smear shows schistocytes. Which investigation result would most confirm the diagnosis?",
+   "o": [
+    "Positive malaria rapid test for P. falciparum",
+    "Elevated haptoglobin",
+    "Peripheral blood smear showing ring forms",
+    "Positive Coombs test",
+    "Elevated bilirubin predominantly unconjugated"
+   ],
+   "a": 2,
+   "e": "Schistocytes on smear in the setting of acute illness in a malaria-endemic area strongly suggest malaria with intra-vascular haemolysis. Ring forms confirm Plasmodium species. Coombs test is for autoimmune haemolysis. Haptoglobin is low in haemolysis."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever, cough, and weight loss. Chest X-ray shows bilateral infiltrates. Which investigation is most critical to confirm the diagnosis before initiating treatment?",
+   "o": [
+    "Sputum Gram stain and culture",
+    "Blood culture",
+    "Sputum Xpert MTB/RIF",
+    "Serum lactate dehydrogenase",
+    "Chest CT scan"
+   ],
+   "a": 2,
+   "e": "Xpert MTB/RIF rapidly detects Mycobacterium tuberculosis DNA and rifampicin resistance, which is the standard initial test for suspected pulmonary TB. Sputum Gram stain has low yield for TB. Blood cultures are usually negative. LDH and CT are not first-line diagnostic tools."
+  },
+  {
+   "q": "A 28-year-old male presents with fever, cough, and dyspnea. Vital signs show tachycardia and tachypnea. Chest X-ray reveals unilateral infiltrates. Which finding on Full Blood Count would most strongly suggest a bacterial etiology?",
+   "o": [
+    "Lymphocytosis",
+    "Monocytosis",
+    "Neutrophilia",
+    "Eosinophilia",
+    "Normal WBC count"
+   ],
+   "a": 2,
+   "e": "Neutrophilia (elevated neutrophil count) is the hallmark of bacterial infection. Lymphocytosis is typical of viral infections. Monocytosis can occur in chronic infections or TB. Eosinophilia suggests parasitic etiology or drug reaction. A normal WBC does not exclude bacterial infection but makes it less likely."
+  },
+  {
+   "q": "A patient with advanced HIV/AIDS (CD4 count < 200 cells/µL) presents with fever and dyspnea. Chest X-ray shows bilateral interstitial infiltrates. Which opportunistic infection is most likely, and what is the recommended first-line treatment?",
+   "o": [
+    "Pneumocystis jirovecii pneumonia - Cotrimoxazole",
+    "Tuberculosis - Rifampicin-based regimen",
+    "Bacterial pneumonia - Amoxicillin",
+    "Fungal pneumonia - Fluconazole",
+    "Kaposi sarcoma - Radiotherapy"
+   ],
+   "a": 0,
+   "e": "Pneumocystis jirovecii pneumonia (PCP) is an AIDS-defining illness occurring when CD4 counts fall below 200. Cotrimoxazole (high-dose) is the WHO-recommended first-line treatment. TB also occurs but typically presents with upper lobe cavitation. Bacterial pneumonia is less common in this specific CD4 range without neutropenia."
+  },
+  {
+   "q": "A 45-year-old patient with known sickle cell disease presents with fever, chest pain, and difficulty breathing. Chest X-ray shows alveolar infiltrates. Which complication should be excluded first?",
+   "o": [
+    "Acute chest syndrome",
+    "Simple viral pneumonia",
+    "Pulmonary tuberculosis",
+    "Pulmonary embolism",
+    "Asthma exacerbation"
+   ],
+   "a": 0,
+   "e": "Acute chest syndrome (ACS) is a life-threatening complication of sickle cell disease characterized by fever, chest pain, and new pulmonary infiltrates. It is the leading cause of mortality in sickle cell disease. Pulmonary TB and simple pneumonia must be differentiated, but ACS is the immediate emergency to exclude."
+  },
+  {
+   "q": "A pregnant woman in her third trimester presents with fever and cough. Which investigation is essential before prescribing antibiotics to ensure safety for the fetus?",
+   "o": [
+    "Sputum culture and sensitivity",
+    "Urine microscopy and culture",
+    "Chest X-ray with abdominal shielding",
+    "Full blood count",
+    "HIV test"
+   ],
+   "a": 2,
+   "e": "Chest X-ray is essential to confirm the diagnosis of pneumonia. Modern guidelines allow chest X-ray in pregnancy with proper abdominal and fetal shielding to minimize radiation exposure. The diagnostic benefit outweighs the minimal risk. Sputum culture is important but follows imaging."
+  },
+  {
+   "q": "A 60-year-old patient with chronic obstructive pulmonary disease presents with increased sputum volume and purulence for 3 days, plus fever. Which clinical sign would indicate the need for hospital admission rather than home management?",
+   "o": [
+    "Mild dyspnea on exertion",
+    "New confusion or disorientation",
+    "Slight increase in baseline cough",
+    "Intermittent wheezing",
+    "Peripheral edema without shortness of breath"
+   ],
+   "a": 1,
+   "e": "New confusion or disorientation in a patient with COPD exacerbation suggests possible hypercapnia or severe infection (sepsis), requiring immediate hospital assessment. The other options represent mild symptoms manageable in the community with appropriate follow-up."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the normal reference range for a white blood cell count in adults?",
+   "marks": 5,
+   "answer": "The normal WBC range is 4.0–11.0×10^9/L. Values above 11.0×10^9/L indicate leukocytosis; below 4.0×10^9/L indicate leukopenia."
+  },
+  {
+   "q": "Which CBC parameter is most sensitive for detecting acute bacterial infection in a low‑resource setting?",
+   "marks": 5,
+   "answer": "An elevated neutrophil count (absolute neutrophil count >7.5×10^9/L) is most sensitive for acute bacterial infection."
+  },
+  {
+   "q": "How would you interpret a platelet count of 150,000/µL in a patient with fever?",
+   "marks": 5,
+   "answer": "A platelet count of 150,000/µL is within normal limits (150–400×10^9/L). It does not suggest thrombocytopenia or thrombocytosis."
+  },
+  {
+   "q": "What is the clinical significance of a hemoglobin level of 18.5 g/dL in a 45‑year‑old male?",
+   "marks": 5,
+   "answer": "A hemoglobin of 18.5 g/dL is above the upper normal limit (13.5–17.5 g/dL for males) and suggests polycythaemia, possibly secondary to chronic hypoxaemia or a primary myeloproliferative disorder."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the role of the complete blood count in the assessment of a patient with suspected sepsis in a low‑resource hospital.",
+   "marks": 20,
+   "answer": "**Introduction (5 marks)** The CBC is a rapid, inexpensive test that provides essential information on infection, inflammation and organ dysfunction. In suspected sepsis it helps identify leukocytosis, neutrophilia, thrombocytopenia and anaemia, all of which are associated with poorer outcomes. **Interpretation of WBC and differential (5 marks)** A WBC >11.0×10^9/L with a left shift (bands >10%) suggests bacterial infection. Leukopenia (<4.0×10^9/L) may indicate overwhelming sepsis or bone‑marrow suppression. Neutrophil percentage >70% is a strong predictor of bacterial etiology. **Platelet count and coagulation (5 marks)** Thrombocytopenia (<150×10^9/L) is common in sepsis and correlates with disseminated intravascular coagulation. A falling platelet trend over 48–72 h warrants evaluation for consumptive coagulopathy and consideration of anticoagulant therapy if appropriate. **Anaemia and oxygen delivery (5 marks)** Anaemia (Hb <10 g/dL) reduces oxygen delivery and is associated with higher mortality. In low‑resource settings, transfusion thresholds are often 7–8 g/dL; however, in septic shock a higher threshold may be justified. **Limitations and complementary tests (5 marks)** The CBC cannot distinguish bacterial from viral infections alone. It should be combined with clinical assessment, lactate, CRP, procalcitonin (if available) and imaging. In resource‑limited settings, a high WBC with neutrophilia and thrombocytopenia should prompt empiric broad‑spectrum antibiotics while awaiting culture results. **Conclusion (5 marks)** The CBC remains a cornerstone of sepsis evaluation in low‑resource hospitals, guiding diagnosis, prognostication and therapeutic decisions, especially when advanced diagnostics are unavailable."
+  },
+  {
+   "q": "Discuss the causes, clinical features, investigations, management and complications of polycythaemia vera as seen in East African hospitals.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Polycythaemia vera (PV) is a clonal myeloproliferative disorder caused by a JAK2 V617F mutation. In East Africa, it is often diagnosed late due to limited genetic testing; many patients present with secondary polycythaemia from chronic hypoxaemia (e.g., COPD, high altitude). **Clinical features (5 marks)** Classic features include headache, visual disturbances, pruritus after shower, erythromelalgia, and a ruddy complexion. Patients may have splenomegaly and a hyperviscous state leading to dizziness or syncope. **Investigations (5 marks)** CBC shows Hb >18 g/dL, Hct >55%, platelets >400×10^9/L. Peripheral smear shows hypercellularity with increased red cell mass. JAK2 mutation testing confirms PV; if unavailable, a high serum erythropoietin level (<5 IU/L) supports the diagnosis. Imaging for splenomegaly and echocardiography for cardiac strain may be performed. **Management (5 marks)** First‑line therapy is therapeutic phlebotomy to maintain Hb <16 g/dL and Hct <48%. Hydroxyurea is added if phlebotomy fails or if platelet count remains >400×10^9/L. In resource‑poor settings, hydroxyurea is affordable and effective. **Complications (5 marks)** Thrombotic events (stroke, myocardial infarction, pulmonary embolism) are the leading cause of death. Chronic haemorrhage, especially from mucosal surfaces, can occur due to platelet dysfunction. Splenic infarction and myelofibrosis are late complications. Regular monitoring of CBC and symptom assessment is essential to prevent these outcomes. **Conclusion (5 marks)** Early recognition of PV in East African hospitals relies on CBC patterns and clinical suspicion. Management with phlebotomy, aspirin and hydroxyurea, coupled with regular monitoring, mitigates the high thrombotic risk and improves survival."
+  }
  ],
  "related": [
-  "Malaria diagnosis and treatment",
-  "HIV‑related hematologic abnormalities",
-  "Iron‑deficiency anemia",
-  "Sickle‑cell disease crises",
-  "Sepsis work‑up in low‑resource settings",
-  "Dengue fever and thrombocytopenia",
-  "Acute chest syndrome",
-  "Blood transfusion guidelines"
+  "Lower respiratory tract infections",
+  "Tuberculosis",
+  "HIV-associated opportunistic infections",
+  "Acute bronchiolitis",
+  "Lung abscess",
+  "Empyema",
+  "Pleural effusion",
+  "Sepsis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-21",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-21",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

@@ -1,158 +1,482 @@
 {
  "medical": true,
+ "clinicalScope": "Postpartum haemorrhage in women giving birth in East African and other low-resource hospitals.",
+ "title": "Postpartum Haemorrhage",
  "subject": "Obstetrics & gynaecology",
- "summary": "Postpartum haemorrhage (PPH) is excessive bleeding after childbirth, a leading cause of maternal mortality worldwide. Clinicians must rapidly identify the cause and initiate appropriate management to prevent severe complications. Early recognition and a systematic approach are crucial for optimal outcomes.",
- "aka": [],
+ "summary": "Heavy bleeding after childbirth can become dangerous very quickly. It means blood loss of 500 millilitres or more after vaginal birth, or 1000 millilitres or more after caesarean section, or any bleeding that causes signs of shock.",
+ "aka": [
+  "Obstetric haemorrhage",
+  "Postnatal haemorrhage"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "500 millilitres or more after vaginal birth or 1000 millilitres or more after caesarean section."
+  },
+  {
+   "a": "Main cause",
+   "b": "Uterine atony, when the uterus fails to contract after delivery."
+  },
+  {
+   "a": "First check",
+   "b": "Feel the uterus; a soft, boggy uterus suggests atony."
+  },
+  {
+   "a": "First step",
+   "b": "Call for help, start resuscitation, and empty the bladder."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
+   "h": "Definition and classification",
+   "p": "Postpartum haemorrhage is excessive bleeding after childbirth. Primary occurs within 24 hours of birth; secondary occurs after 24 hours up to six weeks.",
    "b": [
-    "Visual estimation of blood loss is often inaccurate and tends to underestimate the true volume.",
-    "Clinical signs of hypovolaemia (e.g., tachycardia, hypotension) are key diagnostic indicators."
+    "Primary postpartum haemorrhage happens within 24 hours of delivery.",
+    "Secondary postpartum haemorrhage happens from 24 hours to six weeks after delivery.",
+    "Minor primary haemorrhage is blood loss of 500 to 999 millilitres after vaginal birth.",
+    "Major primary haemorrhage is blood loss of 1000 millilitres or more after vaginal birth.",
+    "After caesarean section, 1000 millilitres or more is classified as postpartum haemorrhage.",
+    "Any blood loss causing shock is treated as major haemorrhage regardless of volume."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "PPH is staged based on the estimated volume of blood loss and the patient's clinical signs of shock. This helps guide the urgency and intensity of intervention."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The causes of PPH are often remembered as the '4 Ts': Tone, Trauma, Tissue, and Thrombin. Uterine atony is the most common cause, accounting for approximately 70-80% of cases.",
+   "h": "Epidemiology",
+   "p": "Postpartum haemorrhage affects women after vaginal or caesarean delivery worldwide. It is a leading cause of maternal death in Kenya and East Africa.",
    "b": [
-    "Tone (Uterine Atony): The uterus fails to contract adequately after delivery, leaving blood vessels open. A soft, boggy uterus indicates uterine atony.",
-    "Trauma: Lacerations of the cervix, vagina, or perineum; uterine rupture; uterine inversion. Previous caesarean section scars increase the risk of uterine rupture.",
-    "Tissue: Retained placental tissue or membranes, preventing the uterus from contracting effectively. This can include placenta accreta spectrum disorders.",
-    "Thrombin (Coagulopathy): Pre-existing bleeding disorders (e.g., von Willebrand disease), HELLP syndrome, severe pre-eclampsia, disseminated intravascular coagulation (DIC), or anticoagulant use. Pregnancy is a hypercoagulable state, but severe PPH can deplete clotting factors."
+    "Women who deliver vaginally or by caesarean section are at risk.",
+    "Risk is higher where skilled birth attendance and blood transfusion are limited.",
+    "In Kenya and East Africa, it remains a leading cause of maternal mortality.",
+    "Home births without emergency care increase the risk of death from bleeding.",
+    "Anaemia before delivery makes the same blood loss more dangerous.",
+    "Repeat pregnancies with prior haemorrhage carry higher recurrence risk."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "PPH typically presents with visible vaginal bleeding, which can range from a steady trickle to a sudden gush. However, internal bleeding can occur without obvious external signs.",
+   "h": "Aetiology and risk factors",
+   "p": "The causes are grouped as tone, tissue, trauma and thrombin. Uterine atony is the commonest cause in low-resource settings.",
    "b": [
-    "Excessive vaginal bleeding, often bright red.",
-    "Signs of hypovolemic shock: pallor, cold clammy skin, tachycardia, hypotension, dizziness, altered mental status.",
-    "A soft, boggy uterus on palpation (suggesting atony).",
-    "Abdominal pain (may indicate uterine rupture or inversion)."
+    "Uterine atony means the uterus fails to contract firmly after the placenta is delivered.",
+    "Retained placental tissue prevents the uterus from contracting around bleeding vessels.",
+    "Genital tract tears from delivery or episiotomy cause bleeding even with a firm uterus.",
+    "Coagulopathy may follow massive bleeding, placental abruption or sepsis.",
+    "Previous postpartum haemorrhage raises the risk in the next pregnancy.",
+    "Multiple pregnancy, polyhydramnios and prolonged labour overdistend the uterus."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are aimed at quantifying blood loss, assessing the patient's haemodynamic status, and identifying the underlying cause. In low-resource settings, clinical assessment and basic lab tests are paramount.",
+   "h": "Pathogenesis: how it develops",
+   "p": "After birth, the uterus must contract to compress vessels at the placental site. Failure of this mechanism leads to bleeding and shock.",
+   "b": [
+    "Placental separation leaves open vessels at the placental site.",
+    "Uterine contractions compress these vessels and stop the bleeding.",
+    "A soft, boggy uterus means contractions are ineffective and bleeding continues.",
+    "Retained tissue leaves a raw surface that cannot seal by contraction.",
+    "Blood loss lowers circulating volume, causing tachycardia and low blood pressure.",
+    "Falling haemoglobin and clotting factors reduce oxygen delivery and worsen bleeding."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Postpartum haemorrhage is excessive bleeding after childbirth, most often because the uterus fails to contract firmly and blood vessels at the placental site keep bleeding. The uterus is the main organ affected; severe blood loss can reduce blood flow to the brain, heart and kidneys.",
+   "b": [
+    "Gross: uterus is large, soft and boggy; placenta may be partly or wholly retained inside the uterine cavity.",
+    "Microscopic: placental site shows open spiral arteries without normal fibrin plug and clot formation; retained villi may be present.",
+    "Organs affected: uterus and genital tract primarily; hypoperfusion can affect brain, heart and kidneys.",
+    "Uterine atony means the myometrium does not contract, so sinusoidal vessels at the placental site bleed freely.",
+    "Retained products prevent the uterus from contracting around the placental bed, causing ongoing bleeding.",
+    "Genital tract tears bleed directly from lacerated vessels, especially if the uterus is otherwise firm."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The patient loses a large volume of blood from the birth canal after delivery. She may feel dizzy, breathless or faint, and severe bleeding can lead to shock.",
+   "b": [
+    "Heavy vaginal bleeding after delivery, with or without passage of clots.",
+    "Uterus feels soft, boggy and poorly contracted when uterine atony is the cause.",
+    "Pallor, sweating, rapid pulse, low blood pressure and reduced urine output indicate hypovolaemic shock.",
+    "Continuous trickle or gush of bright red blood suggests genital tract trauma or retained placenta.",
+    "A firm uterus with ongoing bleeding points to laceration, inversion or coagulopathy rather than atony.",
+    "Shock may appear before obvious external bleeding if blood collects inside the abdomen or broad ligament."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about the delivery, length of labour, mode of birth, previous postpartum haemorrhage and any bleeding disorders. Examine the abdomen, uterus, vulva, vagina and cervix, and measure pulse, blood pressure and urine output.",
+   "b": [
+    "History: previous postpartum haemorrhage, multiple pregnancy, prolonged labour, oxytocin use, anaemia and known bleeding disorder.",
+    "Examination: palpate fundus for a soft, boggy uterus; inspect perineum, vagina and cervix for tears.",
+    "Assess blood loss by counting soaked pads and observing pooling; look for concealed bleeding under the vulva.",
+    "Check capillary refill, pulse rate, blood pressure, respiratory rate and level of consciousness.",
+    "Retained placenta is suggested by incomplete delivery of placental membranes or a uterus that will not contract.",
+    "Coagulopathy is suggested by oozing from intravenous cannula sites or fresh tears."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm the severity of bleeding, identify anaemia or clotting failure, and guide resuscitation. Results should be interpreted together with the clinical picture.",
    "t": [
     {
-     "a": "Full Blood Count (FBC)",
-     "b": "To assess haemoglobin and haematocrit levels to quantify blood loss and guide transfusion. A low haemoglobin indicates significant blood loss."
+     "a": "Haemoglobin or haematocrit",
+     "b": "Answers how much oxygen-carrying blood remains; low values confirm anaemia from blood loss, though early haemorrhage may show a normal value."
     },
     {
-     "a": "Coagulation Profile (PT, aPTT, Fibrinogen)",
-     "b": "To identify any underlying coagulopathy or assess the severity of consumptive coagulopathy. Prolonged times or low fibrinogen suggest a clotting problem."
+     "a": "Blood grouping and cross-match",
+     "b": "Answers whether safe blood is available for transfusion; group and antibody screen must match before issuing blood."
     },
     {
-     "a": "Cross-match blood",
-     "b": "To prepare for blood transfusion. Essential for all patients with significant PPH or at high risk."
+     "a": "Clotting tests including prothrombin time and fibrinogen",
+     "b": "Answers whether coagulopathy is present; prolonged clotting time or low fibrinogen indicates consumption or dilution."
     },
     {
-     "a": "Ultrasound (if available)",
-     "b": "To identify retained placental tissue or uterine anomalies. Can confirm retained products of conception."
+     "a": "Urinalysis and urine output measurement",
+     "b": "Answers kidney perfusion; low output suggests inadequate circulating volume and poor renal perfusion."
     },
     {
-     "a": "Clinical assessment of uterus",
-     "b": "To determine uterine tone and identify retained products. A soft, boggy uterus suggests atony; a firm uterus with ongoing bleeding suggests trauma or coagulopathy."
+     "a": "Bedside clotting test",
+     "b": "Answers whether blood clots at the bedside; a soft or absent clot after a defined time suggests coagulopathy."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid deterioration of vital signs, despite initial interventions, is a critical red flag. Complications can be severe and life-threatening.",
+   "h": "Differential diagnosis",
+   "p": "Postpartum haemorrhage means bleeding after childbirth that is heavier than expected and may threaten the mother’s life. It is most often due to the uterus failing to contract after delivery, but bleeding can also come from tears, retained placenta, or clotting problems.",
    "b": [
-    "Persistent heavy bleeding despite uterine massage and uterotonics.",
-    "Signs of hypovolemic shock (e.g., severe hypotension, altered consciousness).",
-    "Disseminated Intravascular Coagulation (DIC) due to massive blood loss and consumption of clotting factors.",
-    "Acute kidney injury from prolonged hypoperfusion.",
-    "Sheehan's syndrome (postpartum pituitary necrosis) due to severe hypovolemic shock.",
-    "Maternal death."
+    "Uterine atony: soft, boggy uterus after delivery, commonest cause, often after prolonged labour or multiple pregnancy.",
+    "Retained products of conception: placenta or membranes left inside, uterus does not contract well and bleeding continues.",
+    "Genital tract trauma: cervical, vaginal or perineal tears, bleeding with a firm, well-contracted uterus.",
+    "Coagulopathy: bleeding from multiple sites or IV cannula, may follow abruption, sepsis or severe blood loss.",
+    "Uterine inversion: uterus turns inside out, fundus not felt, severe pain and shock.",
+    "Uterine rupture: sudden tearing of uterine wall, abdominal pain, loss of contractions and fetal distress."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management of PPH is a medical emergency requiring a multidisciplinary approach. The primary goals are to stop the bleeding, replace lost blood volume, and treat the underlying cause. Active management of the third stage of labour is a key preventative measure.",
+   "h": "Severity and staging",
+   "p": "Severity is judged by the amount of blood lost and by the mother’s pulse, blood pressure, urine output and consciousness. Early recognition of shock prevents death.",
    "b": [
-    "Resuscitation: Establish large-bore IV access (at least two lines), administer IV fluids (crystalloids), and oxygen. Monitor vital signs closely.",
-    "Uterine Massage: Immediately and continuously massage the fundus to stimulate uterine contraction.",
-    "Uterotonics: Administer oxytocin (first-line) to contract the uterus. If oxytocin is ineffective, consider ergometrine, misoprostol, or carboprost (PGF2α).",
-    "Identify and Treat Cause: Systematically address the '4 Ts'. Remove retained placental tissue (manual exploration or curettage), repair lacerations, manage uterine inversion.",
-    "Blood Transfusion: Administer packed red blood cells, fresh frozen plasma, and platelets as indicated by blood loss and coagulation status.",
-    "Surgical Interventions: If medical management fails, consider uterine balloon tamponade, B-Lynch suture, uterine artery embolization (if available), or hysterectomy as a last resort."
+    "Mild: blood loss below 1000 millilitres, stable pulse and blood pressure, mother alert and passing urine.",
+    "Moderate: blood loss 1000 millilitres or more, pulse over 100 beats per minute, pale, anxious, reduced urine output.",
+    "Severe: blood loss 1500 millilitres or more, systolic blood pressure below 90 millimetres of mercury, cold clammy skin, confusion or unconsciousness.",
+    "Shock: inadequate tissue perfusion shown by fast weak pulse, low blood pressure, low urine output and altered consciousness.",
+    "Estimate blood loss by counting soaked pads and clots and assessing clinical signs rather than guessing."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After stabilization, close monitoring is essential. Prevention strategies are crucial, especially for women at high risk.",
+   "h": "First steps in an emergency",
+   "p": "Call for help immediately and begin resuscitation while finding the cause of bleeding. Do not delay treatment while waiting for tests.",
    "b": [
-    "Monitor for signs of secondary PPH, anaemia, and infection.",
-    "Provide iron supplementation for anaemia.",
-    "Counsel on future pregnancies and potential risks.",
-    "Active management of the third stage of labour (administering oxytocin, controlled cord traction, uterine massage) is the most effective prevention strategy.",
-    "Identify risk factors during antenatal care: previous PPH, multiple gestation, polyhydramnios, prolonged labour, grand multiparity."
+    "Call senior obstetric staff, anaesthesia and nursing help; state that this is a postpartum haemorrhage emergency.",
+    "Lay the woman flat, keep her warm, assess airway, breathing and circulation, and give high-flow oxygen if available.",
+    "Insert two large-bore intravenous cannulae, take blood for haemoglobin, grouping and cross-match, and start intravenous fluids.",
+    "Empty the bladder with a catheter; a full bladder stops the uterus contracting and worsens bleeding.",
+    "Massage the uterus through the abdominal wall to make it firm and express clots from the uterine cavity.",
+    "Give uterotonic medication according to local protocol as soon as intravenous access is established."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "While PPH is defined by blood loss, other conditions can mimic or contribute to the clinical picture, making accurate diagnosis critical.",
+   "h": "Management, step by step",
+   "p": "Find and treat the cause while continuing resuscitation. Escalate to surgery if bleeding does not stop with medicines and uterine massage.",
    "b": [
-    "Normal lochia: Postpartum vaginal discharge that is typically less profuse and changes in character over time, unlike the continuous heavy bleeding of PPH.",
-    "Placenta praevia or abruption: These are antepartum haemorrhages, though they can increase the risk of PPH.",
-    "Genital tract trauma without significant blood loss: Lacerations can occur, but PPH implies significant bleeding."
+    "Give oxytocin as first-line uterotonic; ergometrine is an alternative unless hypertension is present.",
+    "Perform bimanual uterine compression if massage alone does not control bleeding.",
+    "Inspect the cervix, vagina and perineum for tears and suture any bleeding lacerations found.",
+    "Remove retained placenta or membranes manually or in theatre under anaesthesia if bleeding persists.",
+    "Start a massive transfusion protocol if blood loss is severe and replace red cells, plasma and platelets as needed.",
+    "Transfer to theatre for laparotomy, uterine artery ligation or hysterectomy when medical and mechanical measures fail."
+   ],
+   "t": [
+    {
+     "a": "Haemoglobin",
+     "b": "Prepares safe blood for transfusion; do not delay emergency O-negative blood if needed."
+    },
+    {
+     "a": "Coagulation tests",
+     "b": "Detects clotting failure; abnormal results guide fresh frozen plasma or platelet use."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Several factors can lead to misinterpretation of clinical signs or laboratory results in PPH, potentially delaying appropriate management.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Uterotonics contract the myometrium to stop bleeding; tranexamic acid slows clot breakdown. Oxytocin is first line for uterine atony; ergometrine is avoided in hypertension and misoprostol is used when oxytocin is unavailable.",
    "b": [
-    "Normal initial haemoglobin: Haemoglobin levels may not drop immediately after acute blood loss, as haemodilution takes time. Relying solely on initial Hb can underestimate severity.",
-    "Underestimation of blood loss: Visual estimation is notoriously inaccurate. Weighing blood-soaked pads and drapes provides a more objective measure.",
-    "Compensated shock: Young, healthy women may maintain normal blood pressure despite significant blood loss due to compensatory mechanisms, delaying recognition of severe hypovolaemia."
+    "Oxytocin: acts on oxytocin receptors in uterine smooth muscle to increase intracellular calcium and cause sustained contraction; given intravenously or intramuscularly; rapid onset, short half-life; monitor uterine tone and blood pressure; contraindicated in known hypersensitivity; no major interactions.",
+    "Ergometrine: acts on alpha-adrenergic, dopaminergic and serotonin receptors to cause sustained uterine contraction; given intramuscularly or intravenously; avoid in hypertension, pre-eclampsia and heart disease; causes nausea, vomiting and severe hypertension; monitor blood pressure.",
+    "Misoprostol: prostaglandin E1 analogue that binds uterine myometrial receptors to increase contraction; given orally, sublingually or rectally; absorbed well, metabolised in the liver; causes shivering, fever and diarrhoea; avoid in known hypersensitivity; monitor temperature and bleeding.",
+    "Carbetocin: long-acting oxytocin analogue that stimulates uterine oxytocin receptors; given intravenously or intramuscularly; longer duration than oxytocin; causes flushing, headache and hypotension; avoid in hypersensitivity; monitor uterine tone and blood pressure.",
+    "Tranexamic acid: antifibrinolytic that blocks lysine-binding sites on plasminogen to prevent clot breakdown; given intravenously; eliminated renally; causes nausea and rare thromboembolism; avoid in active thromboembolic disease; monitor bleeding and clotting.",
+    "Prostaglandin F2alpha analogue: stimulates uterine smooth muscle receptors to cause contraction; given intramuscularly; causes bronchospasm, nausea and hypertension; avoid in asthma and cardiac disease; monitor breathing and blood pressure."
+   ],
+   "t": [
+    {
+     "a": "Uterine tone on palpation",
+     "b": "A firm, well-contracted uterus indicates effective uterotonic response; a soft, boggy uterus means ongoing atony and bleeding risk."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Postpartum haemorrhage can cause hypovolaemic shock, organ failure and death if not treated quickly. Early recognition of shock and persistent bleeding guides escalation.",
+   "b": [
+    "Hypovolaemic shock: pale, cold clammy skin, fast weak pulse, falling blood pressure, reduced urine output and confusion; treat as an emergency.",
+    "Disseminated intravascular coagulation: widespread clotting consumes platelets and clotting factors, causing bleeding from multiple sites and oozing from intravenous cannula sites.",
+    "Acute kidney injury: reduced urine output from poor perfusion; monitor fluid balance and urine volume carefully.",
+    "Sheehan syndrome: severe postpartum bleeding causes pituitary infarction, leading to later failure of thyroid, adrenal and gonadal hormones.",
+    "Uterine inversion: the uterus turns inside out, often with traction on the cord; causes sudden severe pain, shock and a vaginal mass.",
+    "Red flags: bleeding more than 500 millilitres after vaginal birth or 1000 millilitres after caesarean, pulse over 100 beats per minute, systolic blood pressure below 90 millimetres of mercury, oxygen saturation below 94 percent, or a soft boggy uterus."
+   ],
+   "t": [
+    {
+     "a": "Shock index",
+     "b": "Heart rate divided by systolic blood pressure; a value of 1 or more suggests significant blood loss and need for urgent resuscitation."
+    }
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Severe bleeding mainly threatens the mother, but hypovolaemia can reduce placental perfusion before delivery and affect the newborn. Breastfeeding promotes uterine contraction through oxytocin release.",
+   "b": [
+    "Pregnancy: anaemia, multiple pregnancy, polyhydramnios, previous postpartum haemorrhage and prolonged labour increase risk; active management of the third stage reduces it.",
+    "Breastfeeding: suckling releases endogenous oxytocin, helping the uterus contract and reducing bleeding; encourage early and frequent feeding.",
+    "Newborn: maternal hypovolaemia may cause fetal distress and low Apgar scores; assess breathing, tone and heart rate at birth.",
+    "Children: older children are rarely directly affected; support the family and explain the mother's condition in simple language.",
+    "Older people: not relevant to postpartum haemorrhage because it occurs in people of reproductive age.",
+    "Kidney disease: reduced renal clearance may prolong effects of renally eliminated drugs such as tranexamic acid; monitor bleeding and urine output.",
+    "Liver disease: impaired synthesis of clotting factors increases bleeding risk; assess coagulation before giving uterotonics where possible.",
+    "HIV: antiretroviral therapy does not change uterotonic choice; manage bleeding according to standard protocols and continue antiretrovirals."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most postpartum haemorrhage is preventable with active management of the third stage and prompt treatment. Early follow-up detects delayed bleeding and anaemia.",
+   "b": [
+    "Primary prevention: active management of the third stage with a uterotonic, controlled cord traction and uterine massage after delivery of the placenta.",
+    "Secondary prevention: recognise early bleeding, empty the bladder, massage the uterus and give additional uterotonics before shock develops.",
+    "Tertiary prevention: treat shock with fluids and blood, find and correct the cause, and admit to a high-dependency area if available.",
+    "Vaccination: no vaccine prevents postpartum haemorrhage; ensure routine maternal immunisations are up to date.",
+    "Screening: check haemoglobin in pregnancy, identify previous postpartum haemorrhage and plan delivery in a facility able to manage bleeding.",
+    "Public health: train skilled birth attendants, ensure blood availability, improve transport to hospitals and audit maternal deaths.",
+    "Follow-up: check pulse, blood pressure, bleeding and uterine tone regularly; treat anaemia with iron and counsel on danger signs before discharge.",
+    "Prognosis: excellent with rapid treatment; delayed care increases risk of organ failure, pituitary damage and death."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Heavy vaginal bleeding that soaks more than one pad per hour",
-  "Passing large blood clots (larger than a golf ball)",
-  "Feeling dizzy, lightheaded, or faint",
-  "Rapid heart rate or shortness of breath",
-  "Sudden, severe abdominal pain"
+  "Heavy vaginal bleeding after delivery",
+  "Dizziness or fainting",
+  "Rapid heartbeat",
+  "Pale skin or cold clammy limbs",
+  "Feeling confused or very weak",
+  "Bleeding that soaks a pad in under an hour",
+  "Passing large clots"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of postpartum haemorrhage?",
-   "a": "Uterine atony, where the uterus fails to contract adequately after delivery, is the most common cause, accounting for 70-80% of cases."
+   "q": "What is postpartum haemorrhage?",
+   "a": "Excessive bleeding from the genital tract after childbirth, most often due to the uterus failing to contract well after delivery."
   },
   {
-   "q": "How can postpartum haemorrhage be prevented?",
-   "a": "Active management of the third stage of labour, involving the administration of oxytocin, controlled cord traction, and uterine massage, is the most effective preventative measure."
+   "q": "What is the commonest cause?",
+   "a": "Uterine atony, when the uterus stays soft and boggy instead of contracting firmly after the placenta is delivered."
   },
   {
-   "q": "Why is it hard to accurately measure blood loss in PPH?",
-   "a": "Visual estimation of blood loss is often inaccurate and tends to underestimate the true volume. Blood can also pool under the patient or be absorbed by drapes."
+   "q": "How is it prevented?",
+   "a": "Active management of the third stage of labour, including giving a uterotonic soon after birth, controlled cord traction and early checking of the uterus."
   }
  ],
  "exam": [
-  "A 32-year-old G2P2 woman has just delivered a healthy baby vaginally. Ten minutes later, she experiences heavy vaginal bleeding. Her uterus is soft and boggy. What is the most likely cause, and what are your immediate management steps?",
-  "Describe the '4 Ts' of postpartum haemorrhage and explain how each contributes to bleeding. For each 'T', provide one specific intervention.",
-  "Discuss the challenges of diagnosing PPH in a low-resource setting and outline how you would manage a patient with suspected severe PPH if blood products are not immediately available."
+  "What is the first step in managing a bleeding postpartum patient? — Assess airway, breathing and circulation, start intravenous access, send blood tests, and begin resuscitation while finding the cause.",
+  "How do you recognise uterine atony on examination? — The uterus feels soft, boggy and poorly contracted, and bleeding is usually steady.",
+  "What does a firm, well-contracted uterus with continued bleeding suggest? — Genital tract trauma or retained placental tissue rather than uterine atony.",
+  "Why is the cause of bleeding sought before giving more uterotonics? — Some causes such as retained products or trauma need removal or repair, and uterotonics can worsen an inverted uterus.",
+  "What examination finding suggests a retained placenta? — A uterus that contracts but bleeding continues, with placental tissue felt or seen at the cervix.",
+  "Why avoid ergometrine in a woman with hypertension or pre-eclampsia? — It can sharply raise blood pressure and precipitate a cerebrovascular event.",
+  "What does a full bladder do in postpartum haemorrhage? — It pushes the uterus aside and prevents it from contracting effectively, worsening bleeding from atony.",
+  "How do you distinguish uterine rupture from atony? — Rupture often follows obstructed labour or a prior scar, with severe abdominal pain, loss of fetal station, shock and a uterus that is not felt in the normal place.",
+  "What is the role of bimanual uterine compression? — It temporarily controls bleeding from uterine atomy while definitive treatment and resuscitation are organised.",
+  "When is surgical intervention considered? — When bleeding persists despite resuscitation, uterotonics, uterine compression and removal of retained tissue."
+ ],
+ "mcqs": [
+  {
+   "q": "A woman delivers vaginally and has heavy bleeding. The uterus is soft and boggy, and the placenta has been delivered. What is the most likely cause?",
+   "o": [
+    "Uterine atony",
+    "Retained placenta",
+    "Genital tract trauma",
+    "Coagulopathy",
+    "Uterine inversion"
+   ],
+   "a": 0,
+   "e": "A soft boggy uterus after delivery indicates uterine atony, the commonest cause of postpartum haemorrhage. Retained placenta usually leaves a firm uterus; trauma causes bleeding with a contracted uterus; coagulopathy causes oozing without a primary uterine finding."
+  },
+  {
+   "q": "Which finding best supports retained products of conception as the cause of postpartum haemorrhage?",
+   "o": [
+    "Soft boggy uterus",
+    "Uterus feels larger than expected with bleeding",
+    "Bright red bleeding with a firm contracted uterus",
+    "Heavy bleeding immediately after placental delivery",
+    "Bleeding that stops with uterine massage"
+   ],
+   "a": 1,
+   "e": "Retained products keep the uterus bulky and poorly contracted, causing ongoing bleeding. Atony gives a soft boggy uterus; lacerations bleed despite a firm uterus; atony responds to massage."
+  },
+  {
+   "q": "A postpartum woman has heavy bleeding, a firm contracted uterus, and a high vaginal tear seen on speculum examination. What is the most likely cause?",
+   "o": [
+    "Uterine atony",
+    "Retained placenta",
+    "Genital tract trauma",
+    "Coagulopathy",
+    "Uterine rupture"
+   ],
+   "a": 2,
+   "e": "Bleeding with a firm contracted uterus and a visible laceration indicates genital tract trauma. Atony gives a soft boggy uterus; retained products give a bulky uterus; coagulopathy causes diffuse oozing."
+  },
+  {
+   "q": "Which vital sign change is the earliest reliable indicator of significant postpartum blood loss?",
+   "o": [
+    "Fall in blood pressure",
+    "Rise in pulse rate",
+    "Fall in oxygen saturation",
+    "Fall in respiratory rate",
+    "Fall in temperature"
+   ],
+   "a": 1,
+   "e": "Pulse rises early as compensation for blood loss; blood pressure is maintained until late and is an unreliable early marker. Oxygen saturation, respiratory rate and temperature are not early haemorrhage indicators."
+  },
+  {
+   "q": "A postpartum woman has heavy bleeding, pallor, a pulse of 120 per minute, and a blood pressure of 85/50 mmHg. How should this haemorrhage be classified clinically?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Massive",
+    "Fatal"
+   ],
+   "a": 2,
+   "e": "Signs of shock with hypotension indicate severe postpartum haemorrhage requiring urgent resuscitation and escalation. Mild and moderate haemorrhage do not usually cause hypotension."
+  },
+  {
+   "q": "Which investigation result best suggests disseminated intravascular coagulation in a postpartum woman with bleeding?",
+   "o": [
+    "High platelet count",
+    "Prolonged clotting time with low fibrinogen",
+    "Normal prothrombin time",
+    "High haemoglobin",
+    "High white cell count"
+   ],
+   "a": 1,
+   "e": "Disseminated intravascular coagulation consumes clotting factors and platelets, giving prolonged clotting times and low fibrinogen. Platelets are usually low, not high; haemoglobin falls with blood loss."
+  },
+  {
+   "q": "A woman delivers vaginally and has heavy bleeding with a soft, boggy uterus and no perineal tear. What is the most likely cause?",
+   "o": [
+    "Uterine atony",
+    "Retained placenta",
+    "Genital tract trauma",
+    "Coagulopathy",
+    "Uterine inversion"
+   ],
+   "a": 0,
+   "e": "A soft, boggy uterus indicates uterine atony, the commonest cause of postpartum haemorrhage. Retained placenta usually feels firm; trauma causes a firm uterus with bleeding; coagulopathy and inversion are less common."
+  },
+  {
+   "q": "Which drug class should be avoided in a hypertensive patient with postpartum haemorrhage due to uterine atony?",
+   "o": [
+    "Oxytocics",
+    "Ergometrine",
+    "Tranexamic acid",
+    "Uterine balloon tamponade",
+    "Brace sutures"
+   ],
+   "a": 1,
+   "e": "Ergometrine raises blood pressure and is contraindicated in hypertension and pre-eclampsia. Oxytocics such as oxytocin are first-line; tranexamic acid is an antifibrinolytic; tamponade and sutures are non-drug options."
+  },
+  {
+   "q": "A woman with postpartum haemorrhage develops pallor, tachycardia, hypotension and reduced urine output. What complication is most likely?",
+   "o": [
+    "Septic shock",
+    "Hypovolaemic shock",
+    "Anaphylaxis",
+    "Pulmonary embolism",
+    "Cardiogenic shock"
+   ],
+   "a": 1,
+   "e": "Rapid blood loss causes hypovolaemic shock with tachycardia, hypotension, pallor and oliguria. Septic shock includes fever and infection; anaphylaxis follows allergen exposure; embolism causes sudden dyspnoea."
+  },
+  {
+   "q": "Which patient group has increased risk of postpartum haemorrhage due to uterine overdistension?",
+   "o": [
+    "Grand multipara",
+    "Multiple pregnancy",
+    "First pregnancy",
+    "Previous caesarean",
+    "Young maternal age"
+   ],
+   "a": 1,
+   "e": "Multiple pregnancy overdistends the uterus, impairing contraction and increasing atony risk. Grand multiparity and previous caesarean also increase risk but are not primarily overdistension."
+  },
+  {
+   "q": "A bleeding patient has a soft uterus, bleeding continues after emptying the bladder and giving a uterotonic, and no tear is seen. What is the next key step?",
+   "o": [
+    "Observe",
+    "Start intravenous fluids and escalate care",
+    "Wait for placenta",
+    "Give oral iron",
+    "Discharge home"
+   ],
+   "a": 1,
+   "e": "Persistent postpartum haemorrhage requires immediate resuscitation with intravenous access, fluids, blood as indicated, and escalation to senior obstetric care while searching for cause. Observation or discharge is unsafe."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define postpartum haemorrhage and state the two main timing categories.",
+   "marks": 5,
+   "answer": "Postpartum haemorrhage is blood loss of 500 millilitres or more after vaginal birth, or 1000 millilitres or more after caesarean section. Primary postpartum haemorrhage occurs within 24 hours of birth. Secondary postpartum haemorrhage occurs after 24 hours and up to six weeks postpartum."
+  },
+  {
+   "q": "Name the four classic causes of postpartum haemorrhage using the four T mnemonic.",
+   "marks": 5,
+   "answer": "Tone: uterine atony. Tissue: retained placenta or placental fragments. Trauma: genital tract laceration or uterine rupture. Thrombin: coagulopathy from consumption or dilution."
+  },
+  {
+   "q": "Describe the immediate first steps in managing a woman with postpartum haemorrhage.",
+   "marks": 5,
+   "answer": "Call for help and assess airway, breathing and circulation. Start two large-bore intravenous lines and send blood for full blood count, group and save, cross-match and coagulation tests. Begin fluid resuscitation and monitor pulse, blood pressure, urine output and ongoing blood loss."
+  },
+  {
+   "q": "Explain why uterine atony is the commonest cause of primary postpartum haemorrhage.",
+   "marks": 5,
+   "answer": "After placental separation, the myometrium must contract to compress spiral arteries at the placental site. If the uterus is soft and boggy, these vessels keep bleeding. Risk factors include overdistended uterus, prolonged labour, oxytocin use and multiple previous births."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, clinical features, investigations, initial management and complications of postpartum haemorrhage.",
+   "marks": 20,
+   "answer": "**Causes (8 marks)** Postpartum haemorrhage is blood loss of 500 millilitres or more after vaginal birth or 1000 millilitres or more after caesarean section. The four causes are tone, tissue, trauma and thrombin. Uterine atony is the commonest cause and produces a soft, boggy uterus. Retained placenta or placental fragments prevent uterine contraction. Genital tract lacerations, cervical tears and uterine rupture cause bleeding with a firm uterus. Coagulopathy may follow placental abruption, sepsis or massive transfusion. **Clinical features (6 marks)** The woman may feel dizzy, thirsty, anxious or faint. On examination she has a rapid pulse, low blood pressure, pale mucous membranes, cold extremities and reduced urine output. The uterus may be soft and boggy in atony or firm and well contracted when bleeding is from trauma or retained tissue. Blood may be seen at the vulva or collected under the buttocks. **Investigations (4 marks)** Check pulse, blood pressure, respiratory rate and urine output hourly. Send blood for full blood count, blood group and antibody screen, cross-match and coagulation profile including fibrinogen. Measure blood loss using a calibrated drape or weighing swabs. Assess the uterus, perineum, cervix and vagina for trauma. **Management (10 marks)** Call for senior help and anaesthetic support. Keep the woman warm and give oxygen if hypoxic. Insert two large-bore intravenous cannulae and start rapid fluid resuscitation. Give oxytocin as first-line uterotonic for atony. Empty the bladder and perform bimanual uterine compression. If bleeding continues, add second-line uterotonics according to local protocol. Perform uterine balloon tamponade or compression sutures if available. Transfer to theatre for examination under anaesthesia, repair of trauma or removal of retained products. Transfuse blood when haemoglobin is low or bleeding is severe. Use tranexamic acid within three hours of birth if bleeding continues. **Complications (4 marks)** Hypovolaemic shock can cause organ failure and death. Disseminated intravascular coagulation worsens bleeding. Anaemia may require transfusion and delays recovery. Acute kidney injury and pituitary necrosis can follow severe shock. Maternal death remains a major risk in low-resource settings."
+  }
  ],
  "related": [
-  "Uterine Atony",
-  "Retained Placenta",
-  "Uterine Rupture",
-  "Placenta Accreta Spectrum",
-  "Disseminated Intravascular Coagulation (DIC)",
-  "Hypovolemic Shock",
-  "Blood Transfusion",
-  "Active Management of Third Stage of Labour"
+  "Antenatal care",
+  "Hypertensive disorders of pregnancy",
+  "Third stage of labour",
+  "Uterine atony",
+  "Retained placenta",
+  "Genital tract trauma",
+  "Uterine rupture",
+  "Obstetric shock"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-14",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

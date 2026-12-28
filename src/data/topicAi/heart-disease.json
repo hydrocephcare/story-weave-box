@@ -1,593 +1,522 @@
 {
  "medical": true,
- "summary": "Heart disease encompasses a range of conditions affecting the heart's structure and function. Diagnosis involves clinical assessment and investigations like ECG and echocardiography. Management focuses on treating the underlying cause, managing symptoms, and preventing complications.",
+ "clinicalScope": "Heart disease in adults admitted to East African low-resource hospitals",
+ "title": "Heart Disease Overview",
+ "subject": "Medicine",
+ "summary": "Heart disease means problems with the heart's structure or pumping ability that cause breathlessness, swelling, chest pain or fatigue. It includes coronary artery disease, heart failure, valve disease, cardiomyopathies and arrhythmias. Early recognition and treatment reduce complications and death.",
  "aka": [
-  "cardiovascular disease"
+  "Cardiovascular disease",
+  "Cardiac disease"
+ ],
+ "glance": [
+  {
+   "a": "Main types",
+   "b": "Coronary, heart failure, valve, muscle and rhythm disease"
+  },
+  {
+   "a": "Key tests",
+   "b": "ECG, echocardiography, chest X-ray, troponin, BNP"
+  },
+  {
+   "a": "Red flag",
+   "b": "Chest pain with sweating or collapse"
+  },
+  {
+   "a": "First step",
+   "b": "ABC assessment, oxygen if hypoxic, ECG within 10 minutes"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Heart disease refers to any condition that affects the heart, including problems with its muscle, valves, rhythm, or blood vessels. Diagnosis is suspected based on symptoms and confirmed with physical examination and investigations.",
+   "h": "Definition and classification",
+   "p": "Heart disease is any disorder that impairs the heart's structure, electrical activity or pumping function. It is grouped by the part of the heart affected and by whether onset is sudden or long-standing.",
+   "b": [
+    "Coronary artery disease: narrowed heart arteries reduce blood supply to the muscle.",
+    "Heart failure: the heart cannot pump or fill adequately to meet body needs.",
+    "Valvular heart disease: valves leak or narrow, disturbing blood flow through chambers.",
+    "Cardiomyopathy: heart muscle becomes enlarged, thickened or stiff.",
+    "Arrhythmia: abnormal electrical impulses make the heart beat too fast, slow or irregularly.",
+    "Congenital heart disease: structural defects present from birth."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Heart disease is common worldwide and is a leading cause of adult hospital admission and death in Kenya and East Africa. Risk rises with age, hypertension, diabetes, smoking and limited access to care.",
+   "b": [
+    "Adults over 40 years are most affected, but rheumatic disease occurs in younger people.",
+    "Hypertension is highly prevalent and often undetected in East African communities.",
+    "Rheumatic heart disease remains common where sore throat treatment is limited.",
+    "Urban diets high in salt and fat increase coronary risk in cities.",
+    "Limited echocardiography and troponin testing delay diagnosis in rural hospitals.",
+    "HIV and tuberculosis can cause or worsen heart muscle disease in this region."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Heart disease arises from damage to arteries, muscle, valves or the electrical system, often after years of silent risk exposure. Some causes are inherited, while most are acquired and potentially modifiable.",
+   "b": [
+    "High blood pressure strains the heart and damages arteries over time.",
+    "Diabetes accelerates atherosclerosis and increases silent heart attacks.",
+    "Smoking damages artery lining and promotes clot formation.",
+    "Rheumatic fever after untreated streptococcal sore throat damages valves.",
+    "Family history of early heart attack raises inherited risk.",
+    "Obesity, inactivity, excess alcohol and chronic kidney disease add further risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A risk factor injures the heart or arteries, leading to reduced blood flow, muscle weakness or valve dysfunction, which then produces symptoms and signs. Each step can be detected clinically or with simple tests.",
+   "b": [
+    "Hypertension causes left ventricular hypertrophy, seen as a displaced apex beat and ECG voltage criteria.",
+    "Atherosclerotic plaque narrows coronary arteries, causing exertional chest pain and ST depression on ECG.",
+    "Plaque rupture forms a clot, blocking flow and raising troponin with continuous chest pain.",
+    "Weakened muscle reduces stroke volume, causing orthopnoea, raised jugular venous pressure and basal lung crackles.",
+    "Leaking or narrowed valves create murmurs and volume or pressure overload of chambers.",
+    "Electrical scar or irritation causes palpitations, dizziness or syncope with rhythm changes on ECG."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Heart disease involves structural or functional impairment of the heart muscle, valves, or conduction system. Gross pathology ranges from dilated or hypertrophied chambers to fibrotic scarring. Microscopically, findings include myocyte hypertrophy, interstitial fibrosis, inflammatory infiltrates, or degenerative changes depending on the aetiology.",
+   "b": [
+    "Grossly, chambers may be dilated, hypertrophied, or fibrosed depending on the type",
+    "Microscopically, myocyte hypertrophy and interstitial fibrosis are common",
+    "Valvular disease shows thickening, calcification, or prolapse of leaflets",
+    "Ischemic heart disease reveals transmural or subendocardial scarring",
+    "Cardiomyopathy features include myocyte disarray and fatty infiltration",
+    "Pericarditis demonstrates fibrinous exudate and adhesions on the epicardium"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with symptoms reflecting haemodynamic compromise or fluid overload. Common features include breathlessness, reduced exercise tolerance, and signs of systemic congestion. Severity varies from asymptomatic to acute decompensation requiring urgent care.",
+   "b": [
+    "Breathlessness on exertion or when lying flat",
+    "Reduced exercise capacity and easy fatigability",
+    "Peripheral oedema, especially dependent swelling",
+    "Orthopnoea and paroxysmal nocturnal dyspnoea",
+    "Palpitations or awareness of irregular heartbeat",
+    "Syncope or dizziness from low cardiac output"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history identifies symptom onset, triggers, and past cardiac or systemic illness. Examination focuses on signs of cardiac dysfunction and peripheral perfusion. In low-resource settings, look for treatable causes and red flags for severe disease.",
+   "b": [
+    "Ask about prior rheumatic fever, hypertension, or ischemic events",
+    "Palpate apex beat for heave, displacement, or thrill",
+    "Listen for S3 gallop, ejection clicks, or murmur character",
+    "Check JVP height and cannon waves for raised right atrial pressure",
+    "Examine for basal crepitations, pleural effusion, or ascites",
+    "Look for peripheral oedema, cyanosis, or clubbing of fingers"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations aim to confirm the diagnosis, assess severity, and guide management. Interpretation must account for baseline physiology and common mimics in the local context.",
+   "b": [
+    "History of rheumatic fever is the commonest cause of valvular disease in this region",
+    "ECG may show LVH, conduction delay, or non-specific ST changes",
+    "Chest X-ray cardiothoracic ratio >0.5 indicates cardiomegaly",
+    "Echocardiography is the gold standard for valve and function assessment",
+    "BNP helps differentiate cardiac from pulmonary causes of breathlessness",
+    "Anaemia and infection are common precipitating factors in low-resource settings"
+   ],
    "t": [
     {
-     "a": "Electrocardiogram (ECG)",
-     "b": "Detects abnormal heart rhythms and signs of heart muscle damage or strain. A normal ECG does not rule out heart disease."
-    },
-    {
-     "a": "Echocardiogram",
-     "b": "Uses ultrasound to visualize heart structure, function, and valves. It helps identify chamber size, wall thickness, and valve leakage or narrowing."
+     "a": "ECG",
+     "b": "Sinus rhythm; ST changes suggest ischaemia; LVH voltage criteria; Q waves indicate prior MI"
     },
     {
      "a": "Chest X-ray",
-     "b": "Shows the size and shape of the heart and lungs, and can reveal fluid in the lungs or enlargement of the heart. Useful when echocardiography is unavailable."
+     "b": "Cardiothoracic ratio >0.5; pulmonary venous congestion; pleural effusions"
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Ejection fraction <40% systolic dysfunction; valve stenosis or regurgitation; regional wall motion abnormalities"
+    },
+    {
+     "a": "BNP/NT-proBNP",
+     "b": "Raised >400 pg/mL suggests heart failure; lower in obesity or COPD"
+    },
+    {
+     "a": "Full blood count",
+     "b": "Anaemia worsens symptoms; leucocytosis suggests infection or inflammation"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Heart disease means any disorder that impairs the heart's structure or pumping function. It includes coronary artery disease, heart failure, valvular disease, cardiomyopathies, pericardial disease and arrhythmias.",
+   "b": [
+    "Angina: chest pain on exertion relieved by rest, suggests coronary artery disease.",
+    "Heart failure: breathlessness, orthopnoea, leg swelling, raised jugular venous pressure.",
+    "Valvular disease: murmur on auscultation, prior rheumatic fever or congenital lesion.",
+    "Pericarditis: sharp pleuritic chest pain, pericardial rub, diffuse ST elevation.",
+    "Arrhythmia: palpitations, irregular pulse, dizziness or syncope, abnormal ECG."
+   ],
+   "t": [
+    {
+     "a": "ECG",
+     "b": "shows ischaemia, infarction, chamber enlargement or rhythm disturbance."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "assesses valve structure, ventricular function and pericardial effusion."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is often graded based on symptoms (e.g., New York Heart Association functional classes I-IV) and objective measures like ejection fraction. Staging systems vary by specific heart condition, such as heart failure stages or coronary artery disease risk stratification.",
+   "p": "Severity reflects symptoms, exercise capacity and objective measures of heart function. Staging guides prognosis and treatment intensity.",
    "b": [
-    "NYHA Class I: No limitation of physical activity.",
-    "NYHA Class II: Slight limitation, comfortable at rest.",
-    "NYHA Class III: Marked limitation, less than ordinary activity causes symptoms.",
-    "NYHA Class IV: Symptoms at rest, inability to carry on any physical activity."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Causes are diverse, including coronary artery disease (atherosclerosis), hypertension, valvular heart disease (e.g., rheumatic heart disease), cardiomyopathies, arrhythmias, and congenital defects. Infections (e.g., viral myocarditis, endocarditis) and systemic diseases like HIV, TB, and sickle cell disease can also affect the heart. Herbal remedies can sometimes contribute.",
-   "b": [
-    "Coronary Artery Disease",
-    "Hypertension",
-    "Valvular Heart Disease (e.g., Rheumatic Heart Disease)",
-    "Cardiomyopathy",
-    "Congenital Heart Defects",
-    "Infections (Myocarditis, Endocarditis)",
-    "Systemic Diseases (HIV, TB, Sickle Cell)"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms vary widely depending on the type and severity of heart disease. Common presentations include chest pain or discomfort (angina), shortness of breath (dyspnea), palpitations, fatigue, swelling in the legs or abdomen (edema), and fainting (syncope).",
-   "b": [
-    "Chest pain/discomfort",
-    "Shortness of breath",
-    "Palpitations",
-    "Fatigue",
-    "Syncope"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "A range of tests help diagnose and assess heart disease. The choice depends on the suspected condition and available resources.",
+    "NYHA class I: no limitation of ordinary physical activity.",
+    "NYHA class II: slight limitation, comfortable at rest.",
+    "NYHA class III: marked limitation, comfortable at rest.",
+    "NYHA class IV: symptoms at rest, any activity causes discomfort.",
+    "Ejection fraction below 40 percent indicates systolic heart failure.",
+    "Raised BNP or NT-proBNP supports heart failure and tracks severity."
+   ],
    "t": [
     {
-     "a": "Electrocardiogram (ECG)",
-     "b": "Assesses heart rhythm and electrical activity. Abnormalities suggest ischemia, infarction, or arrhythmias. A normal ECG does not exclude significant disease."
-    },
-    {
-     "a": "Echocardiogram",
-     "b": "Evaluates heart structure, valve function, and pumping strength (ejection fraction). Essential for diagnosing valve disease, cardiomyopathies, and heart failure. Can be done bedside if ultrasound is available."
-    },
-    {
-     "a": "Cardiac biomarkers (e.g., Troponin)",
-     "b": "Detect heart muscle damage, particularly in acute myocardial infarction. Crucial for diagnosis and risk stratification. If unavailable, clinical assessment and ECG are primary."
-    },
-    {
-     "a": "Chest X-ray",
-     "b": "Assesses heart size and lung congestion. Useful for evaluating heart failure and ruling out pulmonary causes of symptoms. A basic initial test."
-    },
-    {
-     "a": "Coronary Angiography",
-     "b": "Visualizes coronary arteries to detect blockages. Gold standard for diagnosing coronary artery disease but invasive. Often reserved for symptomatic patients or those with high-risk findings."
+     "a": "BNP or NT-proBNP",
+     "b": "elevated levels support heart failure; higher values suggest greater severity."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent attention is needed for severe chest pain, sudden shortness of breath, loss of consciousness, or rapid/irregular pulse. Complications include heart failure, arrhythmias, stroke, heart attack, and sudden cardiac death.",
+   "h": "Management, step by step",
+   "p": "Management treats the underlying cause, relieves symptoms and prevents complications. In low-resource settings prioritise available investigations and essential medicines.",
    "b": [
-    "Severe chest pain",
-    "Acute shortness of breath",
-    "Syncope (loss of consciousness)",
-    "Palpitations with hemodynamic compromise",
-    "Pulmonary edema",
-    "Arrhythmias",
-    "Myocardial infarction",
-    "Stroke",
-    "Sudden cardiac death"
+    "Confirm diagnosis with history, examination, ECG and echocardiography where available.",
+    "Treat ischaemia with antiplatelet therapy and risk-factor control.",
+    "Use diuretics for fluid overload and monitor electrolytes and kidney function.",
+    "Start beta-blockers or ACE inhibitors in suitable heart failure after specialist review.",
+    "Refer valvular disease or complex arrhythmia for specialist or surgical care.",
+    "Advise smoking cessation, regular activity within limits and salt restriction."
+   ],
+   "t": [
+    {
+     "a": "ECG",
+     "b": "guides acute coronary syndrome and arrhythmia management."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "confirms valve lesions and ejection fraction for treatment decisions."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment aims to address the cause, relieve symptoms, and prevent progression. This includes lifestyle changes, medications (e.g., antihypertensives, antiplatelets, statins, diuretics), and sometimes procedures like angioplasty or surgery. Drug choices consider efficacy, side effects, and interactions.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Common drugs include antiplatelets, beta-blockers, ACE inhibitors and diuretics. Each has specific actions, risks and monitoring needs.",
    "b": [
-    "Lifestyle modification (diet, exercise, smoking cessation)",
-    "Medications (e.g., ACE inhibitors, beta-blockers, diuretics, statins, antiplatelets)",
-    "Revascularization (e.g., angioplasty, bypass surgery)",
-    "Device therapy (e.g., pacemakers, defibrillators)"
+    "Aspirin: irreversibly inhibits platelet cyclo-oxygenase, reducing thromboxane and platelet aggregation.",
+    "Beta-blockers: block beta-adrenergic receptors, lowering heart rate, blood pressure and myocardial oxygen demand.",
+    "ACE inhibitors: block angiotensin-converting enzyme, reducing angiotensin II and aldosterone, causing vasodilation.",
+    "Loop diuretics: inhibit sodium-potassium-chloride transport in the loop of Henle, increasing urine output.",
+    "Aspirin adverse effects: dyspepsia, gastrointestinal bleeding and bronchospasm in sensitive patients.",
+    "Beta-blocker adverse effects: fatigue, bronchospasm, bradycardia and worsening heart failure if introduced too fast.",
+    "ACE inhibitor adverse effects: cough, hyperkalaemia, hypotension and rare angioedema.",
+    "Loop diuretic adverse effects: hypokalaemia, hyponatraemia, dehydration and ototoxicity at high doses.",
+    "Aspirin contraindications: active bleeding, severe liver disease and aspirin-sensitive asthma.",
+    "Beta-blocker contraindications: severe bradycardia, heart block and decompensated heart failure.",
+    "ACE inhibitor contraindications: pregnancy, bilateral renal artery stenosis and angioedema history.",
+    "Loop diuretic contraindications: anuria and severe electrolyte disturbance.",
+    "Aspirin interacts with warfarin, NSAIDs and other antiplatelets, increasing bleeding risk.",
+    "Beta-blockers interact with verapamil, diltiazem and insulin, risking bradycardia or masked hypoglycaemia.",
+    "ACE inhibitors interact with potassium supplements, potassium-sparing diuretics and NSAIDs.",
+    "Loop diuretics interact with aminoglycosides, increasing ototoxicity, and with lithium, increasing toxicity."
+   ],
+   "t": [
+    {
+     "a": "Aspirin",
+     "b": "antiplatelet for coronary and cerebrovascular disease prevention."
+    },
+    {
+     "a": "Beta-blocker",
+     "b": "used in angina, heart failure and arrhythmia rate control."
+    },
+    {
+     "a": "ACE inhibitor",
+     "b": "used in heart failure, post-myocardial infarction and hypertension."
+    },
+    {
+     "a": "Loop diuretic",
+     "b": "used for fluid overload in heart failure."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is crucial to monitor disease progression, medication effectiveness, and adherence. Prevention focuses on managing risk factors like hypertension, diabetes, hyperlipidemia, and promoting healthy lifestyle choices.",
+   "h": "Complications and red flags",
+   "p": "Heart disease can progress to sudden death, heart failure, stroke, or cardiac arrest. Early recognition of warning signs allows urgent treatment and improves survival.",
    "b": [
-    "Regular clinical reviews",
-    "Monitoring of blood pressure and lipids",
-    "Adherence to medication and lifestyle advice",
-    "Vaccinations (e.g., influenza, pneumococcal)"
+    "Chest pain at rest or lasting more than twenty minutes suggests acute coronary syndrome and needs immediate assessment.",
+    "Sudden breathlessness with orthopnoea or paroxysmal nocturnal dyspnoea indicates acute left ventricular failure.",
+    "Coughing pink frothy sputum with severe breathlessness signals pulmonary oedema and is a medical emergency.",
+    "New confusion, cold clammy skin, or very low urine output may indicate cardiogenic shock.",
+    "Sudden one-sided weakness, facial droop, or speech difficulty suggests stroke from embolism or hypertension.",
+    "Palpitations with dizziness or syncope may indicate dangerous arrhythmia and requires urgent ECG."
+   ],
+   "t": [
+    {
+     "a": "Twelve-lead ECG",
+     "b": "Shows ST elevation, ST depression, T-wave inversion, or arrhythmia; guides immediate reperfusion or anti-arrhythmic care."
+    },
+    {
+     "a": "Troponin I or T",
+     "b": "Rises with myocardial injury; serial values distinguish myocardial infarction from unstable angina."
+    },
+    {
+     "a": "BNP or NT-proBNP",
+     "b": "Elevated in heart failure; supports diagnosis and helps assess severity and response to treatment."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Symptoms of heart disease can mimic other conditions. These include pulmonary embolism, pneumonia, anxiety/panic attacks, gastroesophageal reflux disease (GERD), and musculoskeletal chest pain.",
+   "h": "Special groups",
+   "p": "Pregnancy increases cardiac workload and can unmask or worsen heart disease. Older adults and people with kidney, liver, or HIV disease need adjusted evaluation and careful monitoring.",
    "b": [
-    "Pulmonary embolism",
-    "Pneumonia",
-    "Anxiety/Panic disorder",
-    "Gastroesophageal reflux disease (GERD)",
-    "Musculoskeletal pain"
+    "Pregnancy: assess before conception when possible; avoid drugs harmful to the fetus and plan delivery with obstetric and cardiac teams.",
+    "Breastfeeding: choose medications compatible with infant safety and avoid agents that reduce milk supply or sedate the baby.",
+    "Newborns and children: look for poor feeding, sweating with feeds, failure to thrive, or cyanosis suggesting congenital heart disease.",
+    "Older people: symptoms may be atypical, with confusion or falls instead of chest pain; start treatment cautiously and monitor closely.",
+    "Kidney disease: adjust drug doses by estimated glomerular filtration rate and avoid nephrotoxic agents where possible.",
+    "Liver disease: assess coagulation and avoid drugs that worsen hepatic dysfunction or precipitate bleeding.",
+    "HIV: antiretrovirals may interact with cardiac drugs; assess for pericardial disease, cardiomyopathy, and pulmonary hypertension."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "ECG can appear normal in significant coronary artery disease or early stages of cardiomyopathy. Cardiac biomarkers may be elevated in non-ischemic conditions. Echocardiogram findings can be subtle or masked by other lung pathology.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention stops disease before it starts; secondary prevention prevents events in established disease; tertiary prevention limits disability after an event. Vaccination, screening, and public health measures reduce community burden.",
    "b": [
-    "Normal ECG in stable angina or early ischemia.",
-    "Elevated troponin in sepsis or strenuous exercise.",
-    "Echocardiogram limited by poor acoustic windows (e.g., obesity, lung disease)."
+    "Primary prevention: control blood pressure, diabetes, and lipids; promote tobacco cessation, healthy diet, and regular physical activity.",
+    "Secondary prevention: antiplatelet therapy after myocardial infarction, blood pressure and lipid control, cardiac rehabilitation, and smoking cessation.",
+    "Tertiary prevention: heart failure clinics, medication adherence support, home oxygen when indicated, and early treatment of decompensation.",
+    "Vaccination: influenza and pneumococcal vaccines reduce respiratory infections that can precipitate cardiac decompensation.",
+    "Screening: blood pressure, blood glucose, and lipid measurement in adults; newborn pulse oximetry where available to detect critical congenital heart disease.",
+    "Public health: salt reduction policies, tobacco taxation, clean cooking fuels, and community screening for hypertension and rheumatic heart disease.",
+    "Follow-up: regular clinical review, ECG, echocardiography, and biomarker monitoring according to disease severity and treatment response."
+   ],
+   "t": [
+    {
+     "a": "Blood pressure measurement",
+     "b": "Hypertension defined as clinic readings persistently at or above 140/90 mmHg; home or ambulatory readings confirm diagnosis."
+    },
+    {
+     "a": "Fasting lipid profile",
+     "b": "Elevated LDL cholesterol or non-HDL cholesterol increases atherosclerotic risk and guides lipid-lowering therapy."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Assesses ventricular function, valve structure, and pressures; classifies heart failure by ejection fraction."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden, severe chest pain.",
-  "Sudden onset of shortness of breath.",
-  "Fainting or loss of consciousness.",
-  "Rapid or irregular heartbeat with dizziness or weakness."
+  "New chest pain or pressure",
+  "Fainting or severe shortness of breath",
+  "Sudden swelling of legs or abdomen",
+  "Irregular fast pulse with dizziness",
+  "Coughing up pink frothy sputum"
  ],
  "faq": [
   {
-   "q": "What is rheumatic heart disease?",
-   "a": "It's heart valve damage following rheumatic fever, usually caused by a streptococcal infection in childhood. It often affects the mitral and aortic valves."
+   "q": "What are the common causes of heart disease in low-resource settings?",
+   "a": "Rheumatic heart disease from untreated strep throat, congenital defects, hypertension, and cardiomyopathy."
   },
   {
-   "q": "Can heart disease be inherited?",
-   "a": "Yes, certain types like cardiomyopathies and congenital heart defects have a genetic basis and can run in families."
+   "q": "How does heart disease differ from a heart attack?",
+   "a": "Heart disease is a broad term for chronic conditions; a heart attack is an acute event usually caused by blocked blood flow."
   },
   {
-   "q": "What is the role of diet in heart disease?",
-   "a": "A heart-healthy diet low in saturated fats, cholesterol, and sodium, and rich in fruits, vegetables, and whole grains, is crucial for prevention and management."
+   "q": "When should I suspect heart failure in a patient?",
+   "a": "Look for breathlessness on exertion, swelling of legs, and night-time coughing or breathlessness."
   }
  ],
  "exam": [
-  "Describe the diagnostic approach to a patient presenting with chest pain.",
-  "Explain the management principles for heart failure, considering different causes.",
-  "Discuss the common causes and clinical significance of valvular heart disease, particularly rheumatic heart disease."
+  "What is the most common cause of heart disease in this setting? — Rheumatic heart disease from prior untreated streptococcal infection, presenting with valve dysfunction and heart failure symptoms.",
+  "How does rheumatic heart disease differ from ischemic heart disease? — Rheumatic disease typically affects younger patients, involves valve leaflets from prior inflammation, and is linked to streptococcal infection, whereas ischemic disease is age-related, involves coronary artery blockage, and often presents with acute chest pain.",
+  "Which class of antiarrhythmic drugs is contraindicated in structural heart disease and why? — Class IC drugs (flecainide, propafenone) are contraindicated because they can worsen ventricular arrhythmias in the presence of structural heart disease.",
+  "What is the significance of an S3 gallop on cardiac examination? — An S3 gallop indicates increased ventricular filling pressures and is a sign of heart failure, particularly in the context of reduced ejection fraction.",
+  "Why is bed rest and diuretic therapy often the initial management for acute pulmonary edema? — To reduce preload and afterload, decrease pulmonary congestion, and relieve symptoms while further investigations are organized.",
+  "What ECG changes suggest acute myocardial infarction in a patient with chest pain? — ST-segment elevation or new left bundle branch block, or significant ST-depression/T-wave inversion in appropriate leads.",
+  "What is the role of echocardiography in the initial assessment of heart disease? — To assess cardiac structure, valve function, ejection fraction, and identify the underlying cause guiding management.",
+  "Which patients with heart disease are at highest risk of endocarditis and require antibiotic prophylaxis? — Those with prosthetic valves, previous endocarditis, unrepaired cyanotic congenital heart disease, or repaired defects with prosthetic material.",
+  "How does heart disease management differ in pregnancy? — Requires careful drug selection safe for the fetus, monitoring of cardiac function, and often multidisciplinary care to balance maternal and fetal risks.",
+  "What lifestyle modifications are recommended for all patients with chronic heart disease? — Sodium and fluid restriction, smoking cessation, blood pressure control, and regular follow-up."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58‑year‑old man with rheumatic mitral stenosis presents with exertional dyspnoea and a loud opening snap. Which pathophysiological change is most responsible for his symptoms?",
+   "o": [
+    "Reduced left atrial compliance",
+    "Increased right ventricular afterload",
+    "Decreased myocardial contractility",
+    "Elevated systemic vascular resistance",
+    "Impaired coronary perfusion"
+   ],
+   "a": 0,
+   "e": "The stiff mitral valve limits left atrial emptying, raising left atrial pressure and causing pulmonary congestion. The other options relate to different mechanisms."
+  },
+  {
+   "q": "A 45‑year‑old woman with hypertension develops sudden chest pain radiating to the back. Blood pressure is 190/110 mmHg in both arms. Which investigation best confirms the suspected diagnosis?",
+   "o": [
+    "Chest X‑ray",
+    "Transthoracic echocardiography",
+    "CT angiography of the thorax",
+    "Doppler ultrasound of the carotids",
+    "Electrocardiogram"
+   ],
+   "a": 2,
+   "e": "CT angiography visualises the aortic wall and detects dissection. Echo may miss distal lesions; X‑ray, carotid Doppler, and ECG do not confirm aortic dissection."
+  },
+  {
+   "q": "A 70‑year‑old patient with known coronary artery disease has an ECG showing new ST‑segment depression in leads V4‑V6. Which finding on cardiac biomarkers would most support an acute myocardial infarction?",
+   "o": [
+    "Troponin I above 0.04 µg/L",
+    "CK‑MB above 5 µg/L",
+    "Myoglobin above 100 ng/mL",
+    "LDH isoenzyme 1 predominance",
+    "AST above 40 U/L"
+   ],
+   "a": 0,
+   "e": "Troponin I is the most specific and sensitive marker for myocardial necrosis. CK‑MB rises later and is less specific; myoglobin, LDH, and AST are non‑specific."
+  },
+  {
+   "q": "A 62‑year‑old woman with dyspnoea, orthopnoea and peripheral oedema has a BNP of 850 pg/mL. Which echocardiographic feature best distinguishes heart failure with reduced ejection fraction from heart failure with preserved ejection fraction?",
+   "o": [
+    "Left ventricular ejection fraction 35%",
+    "Left atrial volume index 45 mL/m²",
+    "E/e' ratio 18",
+    "Right ventricular systolic pressure 45 mmHg",
+    "Mitral regurgitation severity moderate"
+   ],
+   "a": 0,
+   "e": "An ejection fraction below 40% defines reduced EF heart failure. The other parameters indicate diastolic dysfunction or severity but not EF category."
+  },
+  {
+   "q": "A 30‑year‑old man with a history of intravenous drug use presents with fever, a new holosystolic murmur at the apex and multiple pulmonary nodules on CT. Which organism is most likely responsible?",
+   "o": [
+    "Staphylococcus aureus",
+    "Enterococcus faecalis",
+    "Streptococcus viridans",
+    "Pseudomonas aeruginosa",
+    "Candida albicans"
+   ],
+   "a": 0,
+   "e": "Staphylococcus aureus is the common cause of acute infective endocarditis in IV drug users and often produces septic pulmonary emboli. The other organisms are less typical in this setting."
+  },
+  {
+   "q": "A 55‑year‑old patient with chronic rheumatic heart disease and atrial fibrillation is evaluated for stroke risk. Which scoring system is appropriate and what threshold indicates anticoagulation?",
+   "o": [
+    "CHA2DS2‑VASc score ≥2",
+    "HAS‑BLED score ≥3",
+    "Wells score ≥4",
+    "TIMI risk score ≥5",
+    "GRACE score ≥140"
+   ],
+   "a": 0,
+   "e": "CHA2DS2‑VASc assesses stroke risk in AF; a score of 2 or more warrants anticoagulation. HAS‑BLED predicts bleeding risk, not stroke; the other scores are for different conditions."
+  },
+  {
+   "q": "A 55-year-old man with known rheumatic heart disease presents with acute onset shortness of breath. Which finding confirms acute decompensated heart failure?",
+   "o": [
+    "Chest X-ray showing cardiomegaly",
+    "Elevated jugular venous pressure",
+    "Crackles at lung bases",
+    "S3 gallop on auscultation",
+    "Peripheral oedema"
+   ],
+   "a": 3,
+   "e": "The S3 gallop is a classic sign of acute heart failure indicating rapid ventricular filling. Crackles suggest pulmonary congestion but are non-specific. JVP elevation and peripheral oedema are signs of volume overload but less specific for acute failure."
+  },
+  {
+   "q": "A patient with suspected infective endocarditis has a prosthetic valve. Which factor carries the highest risk of mortality?",
+   "o": [
+    "Age over 60 years",
+    "Heart failure",
+    "Cerebral embolism",
+    "Renal failure",
+    "Positive blood cultures"
+   ],
+   "a": 1,
+   "e": "Heart failure is the strongest independent predictor of mortality in infective endocarditis, particularly with prosthetic valves. Cerebral embolism carries significant morbidity but mortality is highest with hemodynamic compromise."
+  },
+  {
+   "q": "A 40-year-old woman with known mitral stenosis presents with atrial fibrillation. What is the most appropriate initial management?",
+   "o": [
+    "Immediate electrical cardioversion",
+    "Rate control with beta-blocker",
+    "Anticoagulation with warfarin",
+    "Antibiotic prophylaxis",
+    "Balloon valvuloplasty"
+   ],
+   "a": 2,
+   "e": "Atrial fibrillation in mitral stenosis requires anticoagulation regardless of rhythm control strategy. Electrical cardioversion is hazardous without prior anticoagulation due to thromboembolic risk."
+  },
+  {
+   "q": "A 60-year-old man with heart failure and reduced ejection fraction is started on an ACE inhibitor. Which finding mandates immediate discontinuation?",
+   "o": [
+    "Dry cough",
+    "Rise in serum creatinine by 20%",
+    "Hyperkalaemia (K+ 5.8 mmol/L)",
+    "Hypotension (SBP 95 mmHg)",
+    "Dizziness on standing"
+   ],
+   "a": 2,
+   "e": "Hyperkalaemia above 5.5 mmol/L is an absolute indication to stop ACE inhibitors in clinical practice. A 20% creatinine rise is expected and monitored. Symptomatic hypotension requires dose reduction, not immediate stop."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of acute left ventricular failure in a patient with known ischemic heart disease.",
+   "marks": 5,
+   "answer": "1. Myocardial infarction causing acute pump failure. 2. Acute severe hypertension increasing afterload. 3. Arrhythmias such as atrial fibrillation with rapid ventricular response. 4. Acute valvular dysfunction, e.g., papillary muscle rupture or severe mitral regurgitation."
+  },
+  {
+   "q": "Describe the mechanism by which a large pericardial effusion leads to cardiac tamponade.",
+   "marks": 5,
+   "answer": "Fluid accumulates in the pericardial space, increasing intrapericardial pressure. This compresses the cardiac chambers, particularly the right atrium and ventricle, impairing diastolic filling and reducing cardiac output. Equalization of diastolic pressures occurs across all chambers."
+  },
+  {
+   "q": "Name three clinical features that distinguish cardiac asthma from bronchial asthma.",
+   "marks": 5,
+   "answer": "1. Absence of wheeze or minimal response to bronchodilators. 2. Presence of basal crackles or pleural rub on chest examination. 3. Orthopnoea and paroxysmal nocturnal dyspnoea triggered by lying flat, relieved by sitting up."
+  },
+  {
+   "q": "List four indications for urgent echocardiography in a patient with suspected heart disease.",
+   "marks": 5,
+   "answer": "1. New heart murmur to assess valve structure and function. 2. Unexplained hypotension or shock. 3. Acute chest pain with ECG changes suggesting infarction. 4. Suspected cardiac tamponade with pulsus paradoxus and elevated JVP."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, pathophysiology, clinical features, investigations, and management of chronic rheumatic heart disease.",
+   "marks": 20,
+   "answer": "**Etiology and Pathogenesis** Rheumatic fever follows group A streptococcal pharyngitis. Autoantibodies cross-react with cardiac tissue, causing non-caseating granulomatous inflammation (Aschoff bodies) predominantly affecting the endocardium, myocardium, and pericardium. Repeated episodes lead to chronic fibrosis and valve deformation. **Clinical Features** Depends on valves involved. Mitral stenosis causes dyspnoea on exertion, hemoptysis, and a low-pitched diastolic rumble at the apex. Aortic regurgitation produces a wide pulse pressure, collapsing arteries, and a diastolic decrescendo murmur. Heart failure features (orthopnoea, peripheral oedema) occur with severe disease. **Investigations** ECG may show left atrial enlargement or atrial fibrillation. Echocardiography is the gold standard, revealing valve thickening, restricted motion, and regurgitation severity. Cardiac MRI assesses myocardial fibrosis. Blood tests show elevated inflammatory markers during acute rheumatic fever. **Management** Secondary penicillin prophylaxis prevents recurrent rheumatic fever. Symptom control includes diuretics for heart failure, rate-control drugs for atrial fibrillation, and anticoagulation if fibrillation is present. Valve repair or replacement (mechanical or bioprosthetic) is indicated for severe symptomatic stenosis or regurgitation. Antibiotic cover is mandatory before dental or surgical procedures. **Complications** Chronic valve disease leads to left or right heart failure, infective endocarditis, systemic embolism (especially with atrial fibrillation), and premature mortality. Pulmonary hypertension may develop secondary to long-standing left-sided lesions."
+  }
  ],
  "related": [
-  "Coronary Artery Disease",
+  "Rheumatic Fever",
   "Hypertension",
   "Heart Failure",
-  "Arrhythmias",
-  "Valvular Heart Disease",
-  "Myocarditis",
-  "Rheumatic Fever",
-  "Cardiomyopathy"
+  "Endocarditis",
+  "Congenital Heart Disease",
+  "Cardiomyopathy",
+  "Pericardial Disease",
+  "Stroke"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A systematic history and focused physical exam uncover the pattern of cardiac dysfunction, differentiate ischaemic from structural disease, and identify red‑flags that demand urgent action.",
-    "b": [
-     "Onset, duration and triggers of chest pain or dyspnoea (exertional, at rest, positional).",
-     "Associated symptoms: palpitations, syncope, orthopnoea, paroxysmal nocturnal dyspnoea, peripheral oedema, fatigue.",
-     "Risk‑factor profile: hypertension, diabetes, smoking, dyslipidaemia, HIV, TB, rheumatic fever, family history of premature CAD or cardiomyopathy.",
-     "Pregnancy status, recent medication changes, use of herbal remedies, alcohol excess, and illicit drugs (cocaine, amphetamines).",
-     "Previous cardiac diagnoses, surgeries, or interventions; recent infections (streptococcal, viral)."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Look for cyanosis, clubbing, jugular venous distension, chest wall deformities, visible pulsations; positive JVD suggests raised right‑sided pressure, but cannot quantify pressure."
-     },
-     {
-      "a": "Palpation – peripheral pulses",
-      "b": "Assess volume and character; a rapid upstroke (Corrigan’s pulse) hints at severe aortic regurgitation, but bedside pulse cannot replace Doppler quantification."
-     },
-     {
-      "a": "Auscultation – S1/S2",
-      "b": "Loud S1 may indicate mitral stenosis; soft S2 suggests severe aortic stenosis; however, intensity alone cannot grade severity without echo."
-     },
-     {
-      "a": "Auscultation – murmurs",
-      "b": "Ejection systolic murmur that intensifies with squatting → aortic stenosis; murmur that diminishes with squatting → hypertrophic cardiomyopathy; bedside cannot measure gradient."
-     },
-     {
-      "a": "Auscultation – extra sounds",
-      "b": "Third heart sound (S3) indicates volume overload (HF); fourth heart sound (S4) indicates stiff ventricle; presence is qualitative, not a measure of ejection fraction."
-     },
-     {
-      "a": "Abdominal exam – shifting dullness",
-      "b": "Patient supine, percuss from flank to midline; fluid shifts to dependent side, making that area dull; confirms moderate‑to‑large ascites but cannot determine protein content."
-     },
-     {
-      "a": "Peripheral oedema assessment",
-      "b": "Pitting oedema >1 cm depth after 5 seconds suggests systemic congestion; cannot differentiate cardiac from renal or hepatic causes without further tests."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer the clinical question, interpret them against validated thresholds, and have contingency plans for low‑resource settings.",
-    "b": [
-     "ECG – Ischaemia, arrhythmia, chamber enlargement.",
-     "Chest X‑ray – Cardiac silhouette, pulmonary congestion, aortic calibre.",
-     "Echocardiography – Valve area, ejection fraction, wall motion, pressures.",
-     "BNP/NT‑proBNP – Heart‑failure likelihood; use age‑adjusted cut‑offs.",
-     "Troponin – Myocardial injury; serial rise/fall confirms acute MI.",
-     "Lipid profile – Atherosclerotic risk stratification.",
-     "HbA1c – Diabetes control, a major CAD risk factor.",
-     "HIV test – Influence on cardiomyopathy and drug interactions."
-    ],
-    "t": [
-     {
-      "a": "12‑lead ECG",
-      "b": "Answers: Is there ischaemia or infarction? Look for ST‑depression ≥1 mm in ≥2 contiguous leads for sub‑endocardial ischaemia; pathological Q‑waves >0.04 s indicate infarction; atrial enlargement patterns aid diagnosis."
-     },
-     {
-      "a": "Chest radiograph (PA & lateral)",
-      "b": "Answers: Is there pulmonary congestion or cardiomegaly? Cardiothoracic ratio >0.55 suggests enlargement; Kerley B lines indicate interstitial oedema; pulmonary venous congestion supports heart failure."
-     },
-     {
-      "a": "Transthoracic echocardiography",
-      "b": "Answers: What is valve severity and ventricular function? Aortic valve area <1.0 cm² = severe AS; mitral valve area ≤1.0 cm² = severe rheumatic MS; LVEF <40 % = systolic dysfunction; RVSP >50 mmHg = pulmonary hypertension."
-     },
-     {
-      "a": "BNP/NT‑proBNP",
-      "b": "Answers: Is heart failure present? Values >400 pg/mL (or >200 pg/mL if age <50, >400 pg/mL if 50‑75, >900 pg/mL if >75) strongly support HF; low values (<100 pg/mL) make HF unlikely."
-     },
-     {
-      "a": "High‑sensitivity troponin I/T",
-      "b": "Answers: Is there myocardial injury? Rise >20 % or absolute >99th percentile confirms acute MI; chronic elevation may occur in renal failure—interpret with clinical context."
-     },
-     {
-      "a": "Serum electrolytes, renal & liver function",
-      "b": "Answers: Are there organ dysfunctions that affect drug choice? Elevated creatinine >2 mg/dL limits ACE‑I/ARB; transaminases >3× ULN caution on statins."
-     },
-     {
-      "a": "Lipid profile",
-      "b": "Answers: What is ASCVD risk? LDL‑C ≥190 mg/dL warrants high‑intensity statin; treat to <70 mg/dL for secondary prevention."
-     },
-     {
-      "a": "Point‑of‑care ultrasound (POCUS)",
-      "b": "Answers: Is there pericardial effusion or gross LV dysfunction when echo unavailable? Visual estimate of EF <40 % suggests severe systolic failure; cannot replace formal Doppler measurements."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical, ECG and imaging data to place the patient into accepted classification systems that guide therapy and prognosis.",
-    "b": [
-     "NYHA functional class I–IV based on symptom limitation.",
-     "ACC/AHA heart‑failure stages A–D: A (risk factors), B (structural disease), C (symptomatic HF), D (refractory).",
-     "For aortic stenosis: severe if valve area <1.0 cm², mean gradient ≥40 mmHg, or peak velocity ≥4.0 m/s.",
-     "For rheumatic mitral stenosis: severe if valve area ≤1.0 cm², mean gradient ≥10 mmHg, or pulmonary artery pressure >30 mmHg.",
-     "Left ventricular ejection fraction: preserved ≥50 %, mid‑range 40‑49 %, reduced <40 %.",
-     "Coronary artery disease: stable angina, unstable angina/NSTEMI, STEMI – defined by symptom pattern and troponin/ECG."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Certain non‑cardiac or alternative cardiac disorders mimic common heart‑disease presentations; targeted history and bedside tests help separate them.",
-    "t": [
-     {
-      "a": "Pulmonary embolism",
-      "b": "Points: sudden pleuritic chest pain, tachypnoea, risk factors (immobility, HIV, TB). Separate by ECG S1Q3T3 pattern, D‑dimer, CT pulmonary angiography; bedside echo may show RV dilation."
-     },
-     {
-      "a": "Anemia‑related dyspnoea",
-      "b": "Points: gradual fatigue, pallor, low Hb; normal cardiac silhouette, no JVD. CBC differentiates; treat underlying cause rather than heart failure meds."
-     },
-     {
-      "a": "Pericardial tamponade",
-      "b": "Points: Beck’s triad (hypotension, muffled heart sounds, JVD), pulsus paradoxus >10 mmHg. Echo shows effusion with diastolic collapse; unlike HF, lungs are clear."
-     },
-     {
-      "a": "Chronic obstructive pulmonary disease (COPD) exacerbation",
-      "b": "Points: chronic cough, wheeze, smoking history, hyperinflated chest X‑ray. ABG shows CO₂ retention; cardiac exam may reveal right‑sided signs but echo needed to rule out cor pulmonale."
-     },
-     {
-      "a": "Hypertrophic cardiomyopathy vs. aortic stenosis",
-      "b": "Points: murmur louder with Valsalva (HCM) vs. louder with squatting (AS). Echo differentiates wall thickness (>15 mm) from valve obstruction."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides acute stabilisation, definitive therapy, ongoing monitoring and timely escalation or referral for all forms of heart disease.",
-    "b": [
-     "1. Immediate stabilisation: oxygen, upright position, relieve congestion with loop diuretic, treat pain with nitrates if ischaemic.",
-     "2. Identify reversible cause: correct electrolyte disturbance, treat infection, manage hypertension crisis.",
-     "3. Initiate disease‑modifying drugs: ACE inhibitor or ARB, beta‑blocker, mineralocorticoid antagonist, and if indicated, SGLT2 inhibitor.",
-     "4. Add symptom‑targeted therapy: loop diuretic titrated to euvolemia, digoxin for atrial fibrillation with rapid ventricular response, anticoagulation for atrial fibrillation or venous thromboembolism.",
-     "5. Consider definitive interventions: revascularisation (PCI/CABG) for coronary disease, valve repair/replacement for severe stenosis or regurgitation, device therapy (ICD, CRT) for selected systolic dysfunction.",
-     "6. Monitoring: daily weight, blood pressure, heart rate, renal function, electrolytes, BNP trend, and symptom review.",
-     "7. Escalate or refer when: persistent congestion despite maximal diuretics, worsening NYHA class, rising creatinine >30 % baseline, arrhythmia refractory to drugs, or when surgical criteria are met."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects, drug‑drug interactions and practical actions for the core heart‑failure medication classes.",
-    "b": [
-     "ACE inhibitor/ARB: watch for cough, hyperkalaemia, rise in creatinine >30 %; hold if potassium >5.5 mmol/L or creatinine increase >30 %.",
-     "Beta‑blocker: may cause bradycardia, fatigue, worsening asthma; start low, avoid in acute decompensation, monitor heart rate >50 bpm.",
-     "Mineralocorticoid antagonist: risk of hyperkalaemia and gynecomastia (spironolactone); check potassium and renal function weekly for first month.",
-     "SGLT2 inhibitor: can cause genital mycotic infection, volume depletion; advise good hygiene, hold if symptomatic hypotension.",
-     "Loop diuretic: electrolyte loss (hypokalaemia, hyponatraemia); replace potassium if <3.5 mmol/L, monitor volume status.",
-     "Digoxin: narrow therapeutic index; watch for nausea, visual halos, arrhythmia; check level if toxicity suspected, avoid with severe renal impairment.",
-     "Anticoagulant (warfarin/DOAC): monitor INR for warfarin, assess renal function for DOACs; avoid concomitant NSAIDs or herbal products that increase bleeding."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications that signal failure of current management and mandate urgent escalation or specialist referral.",
-    "b": [
-     "Pulmonary oedema with SpO₂ <90 % despite oxygen: intubation or non‑invasive ventilation, rapid‑acting diuretic bolus, consider inotropic support.",
-     "Cardiogenic shock: systolic BP <90 mmHg, cool extremities, oliguria; start vasopressor (norepinephrine) and inotrope (dobutamine), arrange transfer to ICU.",
-     "New or worsening arrhythmia (AF with rapid ventricular response >120 bpm): rate control failure, consider electrical cardioversion, refer for electrophysiology.",
-     "Progressive renal dysfunction (creatinine rise >30 % with diuretics): reduce diuretic dose, add renal‑protective ACE/ARB cautiously, involve nephrology.",
-     "Severe valvular disease meeting surgical criteria (e.g., aortic valve area <1.0 cm² with symptoms): refer for valve replacement or repair.",
-     "Recurrent hospitalisation for heart failure within 6 months: evaluate for device therapy, optimise GDMT, consider advanced heart failure clinic."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions common in low‑resource settings that modify presentation, investigations and treatment of heart disease.",
-    "b": [
-     "HIV infection: may cause cardiomyopathy, pericardial effusion; ART can interact with warfarin and some statins; monitor CD4 and viral load.",
-     "Tuberculosis: pericardial TB can mimic effusion; use GeneXpert if available, treat with standard anti‑TB regimen, avoid steroids unless large effusion.",
-     "Malnutrition: low albumin reduces drug binding, increases diuretic toxicity; adjust diuretic dose, supplement electrolytes.",
-     "Pregnancy: avoid ACE inhibitors/ARBs, mineralocorticoid antagonists; use labetalol or metoprolol, diuretics only if needed, monitor fetal growth.",
-     "Diabetes: higher risk of coronary disease; prefer metformin, avoid thiazolidinediones in heart failure, monitor glucose when using beta‑blockers.",
-     "Alcohol excess: precipitates dilated cardiomyopathy, interferes with digoxin metabolism; counsel cessation, monitor liver enzymes.",
-     "Renal failure: limits ACE/ARB and mineralocorticoid antagonist use; dose adjust diuretics, consider dialysis‑compatible regimens.",
-     "Liver disease: coagulopathy affects anticoagulation decisions; avoid NSAIDs, monitor INR closely."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for children, pregnant women, the elderly, people living with HIV and settings with limited resources.",
-    "b": [
-     "Children: congenital lesions dominate; use weight‑based dosing, avoid ACE inhibitors in severe renal artery stenosis, consider surgical repair early for large VSD/ASD.",
-     "Pregnancy: treat hypertension with labetalol or methyldopa, use low‑molecular‑weight heparin for anticoagulation, postpone definitive valve surgery until postpartum if possible.",
-     "Elderly: start GDMT at low dose, watch for orthostatic hypotension, polypharmacy interactions, prioritize quality of life, consider palliative approach when NYHA IV.",
-     "People with HIV: screen for opportunistic cardiac infections, adjust ART to avoid protease‑inhibitor‑induced dyslipidaemia, use echocardiography for early cardiomyopathy detection.",
-     "Low‑resource settings: rely on clinical assessment, bedside ultrasound, and point‑of‑care BNP; use generic diuretics, ACE inhibitors, beta‑blockers; refer for surgery only when criteria met and transport feasible."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "NYHA Class I: No limitation of physical activity.",
-   "NYHA Class II: Slight limitation; comfortable at rest.",
-   "NYHA Class III: Marked limitation; less than ordinary activity causes symptoms.",
-   "NYHA Class IV: Symptoms at rest; unable to carry on any activity.",
-   "Severe aortic stenosis: Aortic valve area <1.0 cm².",
-   "Severe rheumatic mitral stenosis: Mitral valve area ≤1.0 cm².",
-   "ST‑depression ≥1 mm in ≥2 contiguous leads suggests sub‑endocardial ischaemia.",
-   "BNP >400 pg/mL (or age‑adjusted >200/<50, >400/50‑75, >900/>75) strongly supports heart failure.",
-   "Large VSD: >50% of aortic annulus diameter with LV enlargement or symptoms.",
-   "Pulmonary hypertension >30 mmHg in mitral stenosis warrants referral if symptomatic."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define NYHA functional class III and its clinical significance.",
-    "a": "Marked limitation of activity; patients become symptomatic with less than ordinary exertion, indicating moderate to severe heart failure and guiding therapy escalation.",
-    "hot": true
-   },
-   {
-    "q": "What is the first bedside step in a patient with acute chest pain?",
-    "a": "Assess airway, breathing, circulation; obtain immediate ECG within 10 minutes and give oxygen if SpO₂ <94%.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate left‑sided from right‑sided heart failure on exam?",
-    "a": "Left‑sided: pulmonary crackles, orthopnoea, S3; Right‑sided: elevated JVP, hepatomegaly, peripheral oedema, ascites.",
-    "hot": true
-   },
-   {
-    "q": "Excluding bicuspid aortic valve, what is the most common form of congenital heart disease overall?",
-    "a": "Ventricular septal defect (VSD) is the most common non‑bicuspid CHD.",
-    "past": true
-   },
-   {
-    "q": "What is the approximate incidence of congenital heart disease among live births?",
-    "a": "About 8–10 per 1000 live births.",
-    "past": true
-   },
-   {
-    "q": "What is the primary underlying cause for more than 90% of cases of ischemic heart disease?",
-    "a": "Atherosclerotic coronary artery disease.",
-    "past": true
-   },
-   {
-    "q": "List the key history questions for suspected heart failure.",
-    "a": "Onset/duration of dyspnoea, orthopnoea, PND, leg swelling, weight gain, chest pain, palpitations, medication adherence, alcohol, HIV/TB status, pregnancy."
-   },
-   {
-    "q": "Describe how to elicit a positive hepatojugular reflux and its meaning.",
-    "a": "Apply firm pressure over the liver for 10–15 s; a sustained JVP rise >3 cm indicates right‑sided failure."
-   },
-   {
-    "q": "When troponin is unavailable, what alternative test helps risk‑stratify acute chest pain?",
-    "a": "Serial ECG changes and clinical risk scores (e.g., TIMI) guide management in the absence of troponin."
-   },
-   {
-    "q": "How does HIV infection modify presentation of heart disease?",
-    "a": "Higher rates of pericardial effusion, myocarditis, and accelerated atherosclerosis; drug interactions with ART must be considered."
-   },
-   {
-    "q": "What is the management hierarchy for acute decompensated heart failure?",
-    "a": "1) Oxygen, 2) Loop diuretic IV, 3) Nitrates if hypertensive, 4) Inotropes if hypotensive, 5) Consider non‑invasive ventilation, 6) Early cardiology referral."
-   },
-   {
-    "q": "Why is aortic stenosis severity not assessed by peak velocity alone?",
-    "a": "Valve area calculation (<1.0 cm²) and mean gradient (<40 mmHg) provide more reliable severity assessment."
-   },
-   {
-    "q": "Explain the difference between restrictive and obstructive cardiomyopathy on echo.",
-    "a": "Restrictive: normal wall thickness, impaired filling; Obstructive (HCM): asymmetric septal hypertrophy with systolic anterior motion of mitral valve."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 58‑year‑old man presents with exertional dyspnoea, a systolic murmur that increases on squatting and decreases with Valsalva. Which diagnosis is most likely?",
-    "o": [
-     "Aortic stenosis",
-     "Hypertrophic cardiomyopathy",
-     "Mitral regurgitation",
-     "Tricuspid regurgitation"
-    ],
-    "a": 0,
-    "e": "AS murmur intensifies with squatting and lessens with Valsalva, opposite to HCM."
-   },
-   {
-    "q": "Which of the following is NOT a recognized risk factor for ischemic heart disease?",
-    "o": [
-     "Hypertension",
-     "Low‑density lipoprotein elevation",
-     "Physical inactivity",
-     "High‑density lipoprotein >60 mg/dL"
-    ],
-    "a": 3,
-    "e": "High HDL is protective, not a risk factor."
-   },
-   {
-    "q": "A 3‑month‑old infant has a harsh holosystolic murmur best heard at the left lower sternal border, with a loud S2. Echocardiography shows a defect >50% of the aortic annulus. What is the appropriate next step?",
-    "o": [
-     "Observe and follow‑up",
-     "Start prophylactic antibiotics only",
-     "Refer for surgical closure",
-     "Begin ACE‑inhibitor therapy"
-    ],
-    "a": 2,
-    "e": "Large VSD with symptoms warrants surgical closure."
-   },
-   {
-    "q": "In a patient with chronic rheumatic mitral stenosis, which valve area defines severe disease?",
-    "o": [
-     "1.5 cm²",
-     "1.2 cm²",
-     "1.0 cm²",
-     "0.8 cm²"
-    ],
-    "a": 2,
-    "e": "Severe rheumatic MS is ≤1.0 cm²."
-   },
-   {
-    "q": "Which ECG criterion meets the definition of sub‑endocardial ischaemia?",
-    "o": [
-     "ST‑elevation 0.5 mm in one lead",
-     "ST‑depression 0.8 mm in two leads",
-     "ST‑depression 1.2 mm in three contiguous leads",
-     "T‑wave inversion in V1‑V3"
-    ],
-    "a": 2,
-    "e": "≥1 mm ST‑depression in ≥2 contiguous leads is the threshold."
-   },
-   {
-    "q": "A 70‑year‑old woman with NYHA III heart failure has a BNP of 420 pg/mL. How should this result be interpreted?",
-    "o": [
-     "Normal, no heart failure",
-     "Mild elevation, likely chronic HF",
-     "Significant elevation, supports acute decompensation",
-     "Suggests renal failure only"
-    ],
-    "a": 2,
-    "e": "BNP >400 pg/mL strongly indicates heart failure, especially in this age group."
-   },
-   {
-    "q": "Which medication is contraindicated in a patient with severe aortic stenosis and symptomatic hypotension?",
-    "o": [
-     "Low‑dose furosemide",
-     "Nitrate infusion",
-     "Beta‑blocker titration",
-     "ACE‑inhibitor"
-    ],
-    "a": 1,
-    "e": "Nitrates can precipitate severe hypotension in critical AS."
-   },
-   {
-    "q": "A 45‑year‑old man with HIV on protease inhibitors presents with new‑onset dyspnoea. Which factor most likely contributes to his heart disease?",
-    "o": [
-     "Direct viral myocarditis",
-     "Protease‑inhibitor‑induced dyslipidaemia",
-     "Tuberculosis pericarditis",
-     "Anemia"
-    ],
-    "a": 1,
-    "e": "Protease inhibitors accelerate atherosclerosis, increasing ischemic risk."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 4‑month‑old infant is brought with rapid breathing, poor feeding, and a grade 4/6 harsh holosystolic murmur at the left lower sternal border. Chest X‑ray shows cardiomegaly and increased pulmonary vascular markings. Echocardiogram reveals a 7 mm VSD occupying >50% of the aortic annulus with left‑ventricular enlargement.",
-    "qs": [
-     {
-      "q": "What complication is this infant at highest risk for if untreated?",
-      "a": "Development of pulmonary hypertension leading to Eisenmenger syndrome."
-     },
-     {
-      "q": "Which medical therapy is indicated while awaiting surgery?",
-      "a": "High‑dose loop diuretic and afterload reduction (e.g., ACE‑I) to control heart failure symptoms."
-     },
-     {
-      "q": "What is the definitive treatment?",
-      "a": "Surgical VSD closure, preferably before irreversible pulmonary vascular disease develops."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing the ST‑depression threshold (using ≥0.5 mm) leading to over‑diagnosis of ischaemia.",
-   "Using valve area <0.8 cm² as the cut‑off for severe aortic stenosis instead of <1.0 cm².",
-   "Skipping step 4 in management algorithms, causing gaps in treatment sequencing.",
-   "Assuming a midsystolic click is part of the HCM murmur; it belongs to mitral valve prolapse.",
-   "Applying a fixed BNP cut‑off of 100 pg/mL for heart failure regardless of age.",
-   "Defining a large VSD by an absolute millimetre size rather than proportion to the aortic annulus.",
-   "Referring for mitral stenosis surgery only when pulmonary pressure >50 mmHg, ignoring the ≤30 mmHg guideline.",
-   "Prescribing digoxin in acute decompensated heart failure without considering its arrhythmogenic risk."
-  ],
-  "exam": [
-   "Define NYHA functional class III and its clinical significance. — Marked limitation of activity; patients become symptomatic with less than ordinary exertion, indicating moderate to severe heart failure and guiding therapy escalation.",
-   "What is the first bedside step in a patient with acute chest pain? — Assess airway, breathing, circulation; obtain immediate ECG within 10 minutes and give oxygen if SpO₂ <94%.",
-   "How do you differentiate left‑sided from right‑sided heart failure on exam? — Left‑sided: pulmonary crackles, orthopnoea, S3; Right‑sided: elevated JVP, hepatomegaly, peripheral oedema, ascites.",
-   "Excluding bicuspid aortic valve, what is the most common form of congenital heart disease overall? — Ventricular septal defect (VSD) is the most common non‑bicuspid CHD.",
-   "What is the approximate incidence of congenital heart disease among live births? — About 8–10 per 1000 live births.",
-   "What is the primary underlying cause for more than 90% of cases of ischemic heart disease? — Atherosclerotic coronary artery disease.",
-   "List the key history questions for suspected heart failure. — Onset/duration of dyspnoea, orthopnoea, PND, leg swelling, weight gain, chest pain, palpitations, medication adherence, alcohol, HIV/TB status, pregnancy.",
-   "Describe how to elicit a positive hepatojugular reflux and its meaning. — Apply firm pressure over the liver for 10–15 s; a sustained JVP rise >3 cm indicates right‑sided failure.",
-   "When troponin is unavailable, what alternative test helps risk‑stratify acute chest pain? — Serial ECG changes and clinical risk scores (e.g., TIMI) guide management in the absence of troponin.",
-   "How does HIV infection modify presentation of heart disease? — Higher rates of pericardial effusion, myocarditis, and accelerated atherosclerosis; drug interactions with ART must be considered.",
-   "What is the management hierarchy for acute decompensated heart failure? — 1) Oxygen, 2) Loop diuretic IV, 3) Nitrates if hypertensive, 4) Inotropes if hypotensive, 5) Consider non‑invasive ventilation, 6) Early cardiology referral.",
-   "Why is aortic stenosis severity not assessed by peak velocity alone? — Valve area calculation (<1.0 cm²) and mean gradient (<40 mmHg) provide more reliable severity assessment.",
-   "Explain the difference between restrictive and obstructive cardiomyopathy on echo. — Restrictive: normal wall thickness, impaired filling; Obstructive (HCM): asymmetric septal hypertrophy with systolic anterior motion of mitral valve."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-10-26",
-  "checked": "2026-10-26",
-  "trimmed": 6
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

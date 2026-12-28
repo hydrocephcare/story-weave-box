@@ -1,213 +1,530 @@
 {
  "medical": true,
- "clinicalScope": "Type 1 Diabetes mellitus in children, adolescents and young adults presenting to low‑resource hospitals in East Africa",
+ "clinicalScope": "Type 1 diabetes mellitus in children and adults in East African and low-resource hospitals",
  "title": "Type 1 Diabetes Mellitus",
  "subject": "Biochemistry & genetics",
- "summary": "Type 1 diabetes is an autoimmune disease that destroys pancreatic beta‑cells, causing absolute insulin deficiency. It presents with classic symptoms of polyuria, polydipsia and weight loss, and can rapidly progress to diabetic ketoacidosis in low‑resource settings.",
+ "summary": "Type 1 diabetes means the pancreas stops making insulin because the immune system destroys insulin-producing cells. Without insulin, blood glucose rises and the body breaks down fat, which can cause dangerous acid buildup called diabetic ketoacidosis.",
  "aka": [
-  "T1DM",
-  "Insulin‑dependent diabetes"
+  "Insulin-dependent diabetes",
+  "Juvenile-onset diabetes"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Polygenic with strong HLA association"
+  },
+  {
+   "a": "Defect",
+   "b": "Autoimmune destruction of pancreatic beta cells"
+  },
+  {
+   "a": "Main risk",
+   "b": "Diabetic ketoacidosis and lifelong insulin dependence"
+  },
+  {
+   "a": "Care",
+   "b": "Daily insulin and regular glucose monitoring"
+  }
  ],
  "sections": [
   {
-   "h": "Overview and biological role",
-   "p": "Insulin is the key hormone that allows glucose to enter cells for energy production. In type 1 diabetes the body cannot make insulin, so glucose remains in the bloodstream.",
+   "h": "Definition and classification",
+   "p": "Type 1 diabetes is an autoimmune disease that destroys pancreatic beta cells, causing absolute insulin deficiency. It requires lifelong exogenous insulin and is classified separately from type 2 diabetes and other specific types.",
    "b": [
-    "Autoimmune destruction of beta‑cells → absolute insulin deficiency",
-    "Onset usually before age 30, peak in childhood",
-    "Requires lifelong exogenous insulin",
-    "High risk of acute (DKA, hypoglycaemia) and chronic (retinopathy, nephropathy) complications"
+    "Autoimmune destruction of pancreatic beta cells leads to absolute insulin deficiency.",
+    "Presents with polyuria, polydipsia, weight loss and may progress to diabetic ketoacidosis.",
+    "Usually begins before age 30, with a peak in childhood and adolescence.",
+    "Distinguished from type 2 diabetes by absent endogenous insulin and low C-peptide.",
+    "Requires lifelong insulin; oral agents alone are not treatment.",
+    "Classified as autoimmune or idiopathic type 1 diabetes."
    ]
   },
   {
-   "h": "Structure and key components",
-   "p": "The pancreas contains clusters of endocrine cells called islets of Langerhans; beta‑cells produce insulin, alpha‑cells glucagon.",
+   "h": "Epidemiology",
+   "p": "Type 1 diabetes occurs in genetically susceptible people worldwide and is not infectious. It is less frequently reported in parts of East Africa, partly because of under-diagnosis and limited testing.",
    "b": [
-    "Islets occupy ~1‑2 % of pancreatic mass",
-    "Beta‑cells are 60‑80 % of islet cells",
-    "Insulin stored in secretory granules, released in response to glucose",
-    "Autoantigens: GAD65, IA‑2, ZnT8"
+    "Affects children and adolescents most often, but can occur at any age.",
+    "Not transmitted from person to person; risk is genetic and environmental.",
+    "Seen in Kenya and East Africa, though true incidence is uncertain due to limited surveillance.",
+    "Presentation is often delayed in low-resource settings, with diabetic ketoacidosis at diagnosis.",
+    "No reliable population figures are available for Kenya; do not quote uncertain statistics.",
+    "Family history increases risk, but most cases occur without an affected parent."
    ]
   },
   {
-   "h": "Pathway or mechanism step by step",
-   "p": "Normal glucose‑stimulated insulin secretion follows a well‑defined cascade; loss of beta‑cells aborts this cascade.",
+   "h": "Normal hormone and metabolic control",
+   "p": "Pancreatic beta cells release insulin when blood glucose rises after a meal. Insulin lowers glucose by promoting uptake into muscle and fat and stopping liver glucose production.",
    "b": [
-    "Glucose enters beta‑cell via GLUT2",
-    "Glycolysis raises ATP/ADP ratio",
-    "ATP closes K‑ATP channels → depolarisation",
-    "Voltage‑gated Ca²⁺ channels open, Ca²⁺ influx triggers insulin granule exocytosis",
-    "Autoimmune attack eliminates beta‑cells → no insulin release"
+    "Glucose enters beta cells and closes ATP-sensitive potassium channels, depolarising the cell.",
+    "Calcium enters through voltage-gated channels and triggers insulin granule release.",
+    "Insulin binds receptors on muscle and fat cells to increase glucose transporter movement to the surface.",
+    "In the liver, insulin suppresses glycogen breakdown and new glucose formation.",
+    "Falling glucose reduces insulin secretion and raises glucagon, which increases hepatic glucose output.",
+    "This feedback keeps fasting blood glucose within the normal range."
    ]
   },
   {
-   "h": "Enzymes and cofactors",
-   "p": "Key enzymes in insulin synthesis and glucose metabolism are affected indirectly by beta‑cell loss.",
+   "h": "Aetiology and risk factors",
+   "p": "Type 1 diabetes results from immune-mediated beta-cell destruction in genetically predisposed individuals. Environmental triggers may initiate or accelerate the process.",
    "b": [
-    "Proinsulin convertase (PC1/3, PC2) processes proinsulin to insulin",
-    "Glucokinase acts as glucose sensor in beta‑cells",
-    "C‑peptide is co‑secreted with insulin – useful diagnostic marker",
-    "Vitamin D and zinc modulate immune tolerance to beta‑cell antigens"
+    "Strong association with HLA-DR and HLA-DQ genotypes on chromosome 6.",
+    "Islet cell autoantibodies and anti-GAD antibodies are often present before symptoms.",
+    "Viral infections such as enteroviruses have been proposed as environmental triggers.",
+    "Early diet and infant feeding factors remain unproven and are not established causes.",
+    "Having a parent or sibling with type 1 diabetes modestly increases risk.",
+    "Most patients have no family history, so genetics alone does not explain disease."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Insulin secretion is tightly regulated by nutrient, neural and hormonal signals; in type 1 diabetes this regulation is absent.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Type 1 diabetes is an autoimmune disease in which the body attacks insulin-producing beta cells in the pancreas. Without insulin, glucose cannot enter cells, so blood glucose rises and symptoms appear.",
    "b": [
-    "Incretins (GLP‑1, GIP) normally amplify glucose‑stimulated insulin release",
-    "Autonomic nervous system modulates basal secretion",
-    "Counter‑regulatory hormones (glucagon, catecholamines) become unopposed → hyperglycaemia",
-    "Absence of feedback leads to ketogenesis during fasting or illness"
-   ]
-  },
-  {
-   "h": "Integration and energy balance",
-   "p": "Without insulin, cells cannot utilise glucose, shifting metabolism toward lipolysis and ketogenesis.",
-   "b": [
-    "Peripheral tissues rely on fatty acids → increased free fatty acids",
-    "Hepatic β‑oxidation produces ketone bodies (β‑hydroxybutyrate, acetoacetate)",
-    "Resulting metabolic acidosis defines diabetic ketoacidosis (DKA)",
-    "Muscle protein breakdown contributes to weight loss"
-   ]
-  },
-  {
-   "h": "Clinical and disease correlations",
-   "p": "Typical presentation is abrupt in children; DKA is a common first presentation in low‑resource hospitals.",
-   "b": [
-    "Polyuria, polydipsia, nocturia, dry mouth",
-    "Unexplained weight loss despite normal intake",
-    "Fatigue, blurred vision, recurrent infections",
-    "DKA: abdominal pain, vomiting, Kussmaul breathing, fruity breath",
-    "Severe hypoglycaemia: sweating, seizures, loss of consciousness"
-   ]
-  },
-  {
-   "h": "Laboratory assessment and interpretation",
-   "p": "If a test is unavailable (e.g., autoantibodies), rely on clinical picture, low C‑peptide and exclusion of type 2 diabetes.",
+    "Genetic susceptibility plus an environmental trigger starts autoimmune attack on pancreatic beta cells.",
+    "Autoantibodies such as GAD65 and IA-2 mark beta-cell destruction before symptoms begin.",
+    "Progressive beta-cell loss causes absolute insulin deficiency and low or undetectable C-peptide.",
+    "Without insulin, glucose uptake falls and blood glucose rises, causing osmotic diuresis and thirst.",
+    "Lipolysis increases, producing ketones that can lead to diabetic ketoacidosis.",
+    "Hyperglycaemia, weight loss and fatigue follow as cells cannot use glucose for energy."
+   ],
    "t": [
     {
-     "a": "Random plasma glucose",
-     "b": "Is the patient hyperglycaemic? ≥11.1 mmol/L confirms diabetes in symptomatic patient"
-    },
-    {
      "a": "Fasting plasma glucose",
-     "b": "Confirms chronic hyperglycaemia? ≥7.0 mmol/L on two occasions"
+     "b": "7.0 or more on two occasions supports diabetes; below 6.1 is normal."
     },
     {
-     "a": "C‑peptide",
-     "b": "Is endogenous insulin present? Low/undetectable in type 1 diabetes"
+     "a": "Random plasma glucose",
+     "b": "11.1 or more with symptoms is diagnostic."
     },
     {
-     "a": "Autoantibodies (GAD65, IA‑2, ZnT8)",
-     "b": "Support autoimmune aetiology? Positive in >80 % at diagnosis"
+     "a": "C-peptide",
+     "b": "Low or undetectable C-peptide supports absolute insulin deficiency in type 1 diabetes."
     },
     {
-     "a": "HbA1c",
-     "b": "What is long‑term control? <7 % good, 7‑9 % moderate, >9 % poor"
-    },
-    {
-     "a": "Serum ketones / β‑hydroxybutyrate",
-     "b": "Is ketoacidosis present? ≥3 mmol/L indicates DKA"
-    },
-    {
-     "a": "Basic metabolic panel (Na, K, Cl, HCO₃, creatinine)",
-     "b": "Assess electrolyte derangements in DKA"
+     "a": "Islet autoantibodies",
+     "b": "Positive GAD65, IA-2 or insulin autoantibodies support autoimmune beta-cell destruction."
     }
    ]
   },
   {
-   "h": "Disorders and consequences",
-   "p": "Chronic hyperglycaemia drives micro‑ and macro‑vascular disease; acute metabolic crises dominate early mortality in low‑resource settings.",
+   "h": "Pathology and organ changes",
+   "p": "The pancreas shows selective loss of insulin-producing beta cells within the islets of Langerhans. Long-term hyperglycaemia damages small and large blood vessels throughout the body.",
    "b": [
-    "Diabetic ketoacidosis – leading cause of admission, mortality ↑ without ICU",
-    "Severe hypoglycaemia – common with irregular insulin supply",
-    "Retinopathy – micro‑aneurysms, vision loss after 5‑10 years",
-    "Nephropathy – microalbuminuria → end‑stage renal disease",
-    "Peripheral neuropathy – painful burning feet, ulcer risk",
-    "Cardiovascular disease – accelerated atherosclerosis"
+    "Pancreatic islets show reduced beta-cell mass with lymphocytic infiltration called insulitis.",
+    "Surviving islets contain few insulin granules and may show amyloid deposits.",
+    "Exocrine pancreas is usually normal, unlike in cystic fibrosis-related diabetes.",
+    "Chronic hyperglycaemia thickens basement membranes in kidney glomeruli and retinal capillaries.",
+    "Atherosclerotic plaque formation is accelerated in coronary, cerebral and peripheral arteries.",
+    "Nerves may show segmental demyelination and loss of myelinated fibres over time."
+   ],
+   "t": [
+    {
+     "a": "Pancreatic biopsy",
+     "b": "Rarely done; shows insulitis and beta-cell loss in autoimmune type 1 diabetes."
+    },
+    {
+     "a": "Retinal examination",
+     "b": "Microaneurysms, haemorrhages and exudates indicate diabetic retinopathy."
+    }
    ]
   },
   {
-   "h": "Therapeutic implications",
-   "p": "Management centres on insulin replacement, education and prevention of complications.",
+   "h": "Clinical features",
+   "p": "Classic presentation is polyuria, polydipsia and weight loss, often in a lean child or young adult. Without insulin, the patient can rapidly develop diabetic ketoacidosis.",
    "b": [
-    "Basal‑bolus regimen (long‑acting + rapid‑acting) mimics physiologic secretion",
-    "Premixed 70/30 useful where multiple daily injections are impractical",
-    "Avoid sulfonylureas – require residual beta‑cell function",
-    "DKA treatment: IV regular insulin, isotonic saline, potassium replacement, monitor pH",
-    "Sick‑day rules: double rapid‑acting insulin, check ketones, seek care if vomiting",
-    "Annual screening: HbA1c, BP, retinal exam, urine microalbumin, foot exam"
+    "Polyuria means passing large volumes of urine, often with nocturnal enuresis in children.",
+    "Polydipsia is excessive thirst driven by osmotic diuresis and dehydration.",
+    "Weight loss occurs despite normal or increased appetite because cells cannot use glucose.",
+    "Fatigue and weakness result from impaired cellular glucose uptake.",
+    "Blurred vision may occur from lens swelling due to high blood glucose.",
+    "Diabetic ketoacidosis presents with nausea, vomiting, abdominal pain, deep rapid breathing and fruity breath."
+   ],
+   "t": [
+    {
+     "a": "Blood glucose",
+     "b": "Random 11.1 or more with symptoms confirms diabetes."
+    },
+    {
+     "a": "Urinary ketones",
+     "b": "Positive ketones with acidosis indicate diabetic ketoacidosis."
+    },
+    {
+     "a": "Arterial pH and bicarbonate",
+     "b": "Low pH and low bicarbonate confirm metabolic acidosis in DKA."
+    }
    ]
   },
   {
-   "h": "Common errors",
+   "h": "History and examination",
+   "p": "Ask about symptom onset, weight loss, thirst, urinary frequency and previous infections. Examine for dehydration, ketosis and signs of long-term complications.",
    "b": [
-    "Mistaking type 2 diabetes for type 1 in lean children – check C‑peptide",
-    "Delaying insulin in DKA because of fear of hypoglycaemia – early insulin saves lives",
-    "Using only premixed insulin in adolescents with variable activity – leads to hypo‑/hyper‑glycaemia",
-    "Relying on urine glucose alone – misses early hyperglycaemia"
+    "Ask about polyuria, polydipsia, weight loss, lethargy and any family history of autoimmune disease.",
+    "Check for recent viral illness or other triggers that may precede presentation.",
+    "Assess hydration by examining mucous membranes, skin turgor and capillary refill time.",
+    "Measure blood pressure and pulse; postural drop suggests significant dehydration.",
+    "Look for deep rapid breathing and fruity acetone breath as signs of ketoacidosis.",
+    "Examine the abdomen for tenderness and the fundi for early retinopathy if disease is longstanding."
+   ],
+   "t": [
+    {
+     "a": "Urine dipstick",
+     "b": "Glucose and ketones support hyperglycaemia and ketoacidosis."
+    },
+    {
+     "a": "Capillary blood glucose",
+     "b": "Rapid bedside result; confirm with laboratory plasma glucose."
+    }
    ]
   },
   {
-   "h": "Exam approach",
+   "h": "Investigations and how to read them",
+   "p": "Type 1 diabetes means the pancreas makes little or no insulin, so blood glucose stays high. Tests confirm diabetes, show insulin deficiency, and detect ketoacidosis.",
    "b": [
-    "History: onset, polyuria/polydipsia, weight loss, DKA triggers (infection, missed insulin)",
-    "Examination: dehydration, Kussmaul breathing, fruity breath, fundus for retinopathy",
-    "Interpret labs: differentiate DKA vs hyperosmolar state, assess C‑peptide",
-    "Management priority: ABCs → fluids → insulin → electrolytes",
-    "Long‑term: set HbA1c target, schedule screening, counsel on insulin storage in hot climates"
+    "Fasting plasma glucose: answers if diabetes is present; 7.0 or more on two occasions confirms diabetes.",
+    "Random plasma glucose: answers if symptoms with high glucose indicate diabetes; 11.1 or more with symptoms is diagnostic.",
+    "Glycated haemoglobin: answers average glucose over two to three months; 6.5 percent or more confirms diabetes.",
+    "Blood ketones: answers if ketoacidosis is present; raised beta-hydroxybutyrate with acidosis confirms DKA.",
+    "Venous bicarbonate and pH: answers severity of acidosis; low bicarbonate and low pH show metabolic acidosis.",
+    "C-peptide: answers if insulin is being made; low or undetectable C-peptide supports type 1 diabetes."
+   ],
+   "t": [
+    {
+     "a": "Fasting plasma glucose",
+     "b": "Answers whether diabetes is present; 7.0 or more on two separate occasions confirms diabetes."
+    },
+    {
+     "a": "Random plasma glucose",
+     "b": "Answers whether symptomatic hyperglycaemia is diabetes; 11.1 or more with classic symptoms is diagnostic."
+    },
+    {
+     "a": "Glycated haemoglobin",
+     "b": "Answers average glucose over two to three months; 6.5 percent or more confirms diabetes."
+    },
+    {
+     "a": "Blood ketones",
+     "b": "Answers whether ketoacidosis is present; raised beta-hydroxybutyrate with acidosis confirms DKA."
+    },
+    {
+     "a": "Venous bicarbonate and pH",
+     "b": "Answers acidosis severity; low bicarbonate and low pH indicate metabolic acidosis."
+    },
+    {
+     "a": "C-peptide",
+     "b": "Answers whether endogenous insulin is being made; low or undetectable C-peptide supports type 1 diabetes."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Other conditions can cause high blood glucose or ketosis and must be distinguished from autoimmune beta-cell failure.",
+   "b": [
+    "Type 2 diabetes: insulin resistance with relative insulin deficiency, often with obesity and family history.",
+    "Maturity-onset diabetes of the young: monogenic diabetes, autosomal dominant, often non-insulin dependent at first.",
+    "Secondary diabetes: pancreatic disease such as chronic pancreatitis or pancreatic cancer causing insulin lack.",
+    "Steroid-induced diabetes: glucocorticoids raise glucose and can unmask underlying beta-cell dysfunction.",
+    "Stress hyperglycaemia: acute illness raises glucose temporarily without chronic diabetes.",
+    "Ketosis-prone atypical diabetes: presents with DKA but may retain some beta-cell function later."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Staging helps predict progression and guides how urgently insulin and monitoring are needed.",
+   "b": [
+    "Stage 1: two or more diabetes-related autoantibodies present with normal blood glucose and no symptoms.",
+    "Stage 2: two or more autoantibodies with dysglycaemia but no symptoms of hyperglycaemia.",
+    "Stage 3: symptomatic diabetes with classic polyuria, polydipsia, weight loss and need for insulin.",
+    "Stage 4: established type 1 diabetes with risk of acute complications such as DKA or severe hypoglycaemia.",
+    "Presence of DKA at diagnosis indicates severe metabolic decompensation requiring urgent care.",
+    "Persistent ketones with normal glucose may suggest starvation ketosis rather than DKA."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Lifelong insulin replaces the missing hormone and prevents acute and chronic complications.",
+   "b": [
+    "Start insulin immediately after diagnosis; dose is individualised and adjusted by glucose monitoring.",
+    "Teach carbohydrate counting and self-monitoring of blood glucose before meals and at bedtime.",
+    "Treat hypoglycaemia with fast-acting carbohydrate followed by slow-acting carbohydrate if needed.",
+    "Screen annually for retinopathy, nephropathy and neuropathy once diabetes has been present five years.",
+    "Manage sick days by increasing glucose monitoring and never stopping insulin during illness.",
+    "Refer to diabetes educator for ongoing support, especially in low-resource settings with limited supplies."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Type 1 diabetes results from autoimmune beta-cell destruction causing absolute insulin deficiency, so lifelong exogenous insulin is required. Insulin replaces the missing hormone to allow glucose entry into cells and stop ketogenesis.",
+   "b": [
+    "Insulin: mechanism is binding cell-surface insulin receptors to increase glucose uptake and suppress hepatic glucose production.",
+    "Absorption varies by injection site and formulation; metabolised mainly in liver and kidneys; elimination rapid with short half-life.",
+    "Important adverse effects include hypoglycaemia, weight gain, lipodystrophy at injection sites and rare allergy.",
+    "Contraindicated during hypoglycaemia; use caution with renal or hepatic impairment and intercurrent illness.",
+    "Interactions: glucocorticoids, thiazides and some antipsychotics raise glucose; beta-blockers mask hypoglycaemia symptoms.",
+    "Monitor capillary blood glucose, HbA1c, injection sites and hypoglycaemia frequency."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Acute complications can be life-threatening, especially where insulin or glucose monitoring is unavailable. Chronic complications develop from prolonged hyperglycaemia damaging small and large blood vessels.",
+   "b": [
+    "Diabetic ketoacidosis: nausea, vomiting, abdominal pain, deep rapid breathing, fruity acetone breath, dehydration and confusion.",
+    "Hypoglycaemia: sweating, tremor, hunger, palpitations, confusion, seizures or coma if untreated.",
+    "Chronic microvascular complications include retinopathy, nephropathy and peripheral neuropathy.",
+    "Macrovascular disease raises risk of myocardial infarction, stroke and peripheral arterial disease.",
+    "Red flags: persistent vomiting, deep breathing, altered consciousness, blood glucose persistently very high or very low.",
+    "Escalate immediately for DKA, severe hypoglycaemia or loss of consciousness."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Insulin needs change with physiology, organ function and concurrent illness. Individualised regimens reduce hypoglycaemia and ketoacidosis risk.",
+   "b": [
+    "Pregnancy: tight glucose control lowers congenital malformation and stillbirth risk; insulin requirements often rise.",
+    "Breastfeeding: insulin is safe; monitor for hypoglycaemia due to increased glucose use.",
+    "Newborns and children: growth, puberty and illness alter insulin needs; avoid hypoglycaemia to protect development.",
+    "Older people: higher hypoglycaemia risk; simplify regimens and avoid overly strict targets.",
+    "Kidney disease: reduced insulin clearance increases hypoglycaemia risk; adjust therapy carefully.",
+    "Liver disease: reduced glycogen stores raise hypoglycaemia risk; monitor closely."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Type 1 diabetes cannot currently be prevented because it is autoimmune. Good control and regular screening delay complications and prolong life.",
+   "b": [
+    "Primary prevention: no proven method to prevent autoimmune beta-cell destruction.",
+    "Secondary prevention: maintain near-normal glucose to delay retinopathy, nephropathy and neuropathy.",
+    "Tertiary prevention: treat complications early, screen feet annually and manage blood pressure and lipids.",
+    "Vaccination: routine influenza and pneumococcal vaccines reduce infection-related decompensation.",
+    "Screening: annual retinal review, urine albumin, blood pressure and foot examination.",
+    "Public health: ensure reliable insulin supply, glucose monitoring and diabetes education in low-resource hospitals."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent vomiting, abdominal pain, rapid breathing, or altered consciousness (possible DKA)",
-  "Seizures or loss of consciousness after insulin dose (severe hypoglycaemia)",
-  "New foot ulcer with foul smell or black tissue (possible infection/ischemia)"
+  "persistent vomiting or abdominal pain",
+  "altered consciousness or seizures",
+  "rapid breathing with fruity odor",
+  "inability to drink fluids",
+  "severe dehydration signs"
  ],
  "faq": [
   {
-   "q": "Why is C‑peptide measured?",
-   "a": "It reflects endogenous insulin secretion; low levels confirm beta‑cell failure in type 1 diabetes."
+   "q": "What is the primary pathophysiology of type 1 diabetes?",
+   "a": "Autoimmune destruction of pancreatic beta‑cells leading to absolute insulin deficiency."
   },
   {
-   "q": "Can type 1 diabetes be prevented?",
-   "a": "No proven primary prevention, but early identification of autoantibodies allows research trials."
+   "q": "Why is ketoacidosis more common in low‑resource settings?",
+   "a": "Delayed diagnosis, limited insulin access, and infections precipitate unchecked hyperglycaemia."
   },
   {
-   "q": "What is the best insulin regimen in a rural clinic with limited supplies?",
-   "a": "Premixed 70/30 given twice daily is pragmatic, but patients should be taught dose adjustment for meals and sick days."
+   "q": "What laboratory test confirms lack of endogenous insulin?",
+   "a": "Undetectable or very low C‑peptide level."
   }
  ],
  "exam": [
-  "A 12‑year‑old presents with polyuria, weight loss and a random glucose of 13 mmol/L. Which additional test confirms type 1 diabetes and why? — Measure C‑peptide; low/undetectable confirms absolute insulin deficiency.",
-  "A child arrives unconscious, Kussmaul breathing, serum bicarbonate 12 mmol/L, glucose 22 mmol/L. What is the immediate management priority? — Secure airway, give IV isotonic saline, start IV regular insulin, monitor potassium.",
-  "Why are sulfonylureas contraindicated in type 1 diabetes? — They stimulate endogenous insulin release, which is absent, and increase hypoglycaemia risk without benefit.",
-  "A patient on basal‑bolus insulin reports frequent nocturnal hypoglycaemia. Which regimen adjustment is most appropriate? — Reduce basal insulin dose or shift a portion to a shorter‑acting evening dose.",
-  "How does the presence of GAD65 antibodies influence prognosis? — Indicates autoimmune aetiology; predicts rapid beta‑cell loss and need for early intensive insulin.",
-  "In a setting without autoantibody testing, how can you differentiate type 1 from type 2 diabetes in a lean adolescent? — Use C‑peptide (low in type 1) and assess for rapid onset of symptoms.",
-  "Explain why DKA is more common at diagnosis in low‑resource African hospitals. — Limited access to routine screening, delayed presentation, and infections precipitate ketosis.",
-  "What are the key components of sick‑day rules for a child with type 1 diabetes? — Continue basal insulin, increase rapid‑acting insulin with carbohydrate intake, check urine/serum ketones, seek care if vomiting.",
-  "Describe the pathophysiological link between chronic hyperglycaemia and retinopathy. — Hyperglycaemia damages retinal capillary endothelium, leading to micro‑aneurysms, leakage, and neovascularisation.",
-  "A patient on insulin develops peripheral neuropathy. Which screening test should be performed annually? — Monofilament testing for loss of protective sensation.",
-  "Why is HbA1c preferred over random glucose for long‑term monitoring? — Reflects average glucose over 2‑3 months, less affected by acute stress or meals."
+  "What is the next immediate step in a child with polyuria, vomiting and Kussmaul breathing? — Check capillary glucose, start IV fluids, give rapid‑acting insulin and monitor electrolytes.",
+  "How does type 1 diabetes differ from type 2 in post‑prandial insulin response? — Post‑prandial insulin rise is absent or minimal in type 1, whereas it is preserved in type 2.",
+  "Which clinical sign distinguishes diabetic ketoacidosis from hyperosmolar hyperglycaemic state? — Presence of metabolic acidosis with low bicarbonate and positive ketones.",
+  "Why is sulfonylurea therapy contraindicated in type 1 diabetes? — It stimulates endogenous insulin release, which is absent in type 1 patients.",
+  "What long‑term complication should be screened for after 5 years of disease duration? — Annual microalbuminuria testing for diabetic nephropathy.",
+  "How does HLA‑DR3/DR4 association aid diagnosis? — Their presence supports autoimmune etiology but is not definitive alone.",
+  "What is the role of autoantibody testing in new‑onset disease? — Detects GAD65, IA‑2 or ZnT8 antibodies confirming autoimmune process.",
+  "Why is tight glucose control important in children? — Reduces risk of retinopathy, nephropathy and neurocognitive impairment.",
+  "What electrolyte disturbance is most critical to monitor during DKA treatment? — Serum potassium, because insulin drives potassium into cells.",
+  "How does pregnancy affect management of type 1 diabetes? — Requires more frequent glucose monitoring and insulin dose adjustments to maintain maternal‑fetal safety."
+ ],
+ "mcqs": [
+  {
+   "q": "A 10-year-old child presents with polyuria, polydipsia and weight loss over two weeks. Which mechanism best explains type 1 diabetes?",
+   "o": [
+    "Autoimmune destruction of pancreatic beta-cells causing absolute insulin deficiency",
+    "Insulin resistance with relative insulin deficiency",
+    "Increased hepatic glucose production only",
+    "Defective insulin receptors on target cells",
+    "Excess glucagon secretion alone"
+   ],
+   "a": 0,
+   "e": "Type 1 diabetes results from autoimmune beta-cell destruction and absolute insulin deficiency. Insulin resistance is typical of type 2 diabetes, not type 1."
+  },
+  {
+   "q": "A lean adolescent with new polyuria and polydipsia has a random plasma glucose of 12.0 mmol/L. Which finding supports type 1 diabetes?",
+   "o": [
+    "Low C-peptide concentration",
+    "High C-peptide concentration",
+    "Normal insulin sensitivity",
+    "Obesity",
+    "Acanthosis nigricans"
+   ],
+   "a": 0,
+   "e": "Low C-peptide reflects low endogenous insulin secretion from beta-cell destruction. High C-peptide and insulin resistance suggest type 2 diabetes."
+  },
+  {
+   "q": "Which investigation best indicates long-term glycaemic control in type 1 diabetes?",
+   "o": [
+    "Glycated haemoglobin (HbA1c)",
+    "Random plasma glucose",
+    "Fasting plasma glucose",
+    "Urine dipstick glucose",
+    "Serum insulin"
+   ],
+   "a": 0,
+   "e": "HbA1c reflects average blood glucose over approximately two to three months. Single glucose measurements reflect only the moment of testing."
+  },
+  {
+   "q": "A patient with type 1 diabetes presents with nausea, vomiting, deep rapid breathing and fruity breath. Which complication is most likely?",
+   "o": [
+    "Diabetic ketoacidosis",
+    "Hypoglycaemia",
+    "Hyperosmolar hyperglycaemic state",
+    "Lactic acidosis",
+    "Septic shock"
+   ],
+   "a": 0,
+   "e": "Deep rapid breathing and fruity breath indicate ketoacidosis from insulin deficiency. Hypoglycaemia causes sweating and confusion, not fruity breath."
+  },
+  {
+   "q": "Which chronic complication is strongly associated with long-standing type 1 diabetes?",
+   "o": [
+    "Diabetic nephropathy",
+    "Osteoporosis",
+    "Chronic obstructive pulmonary disease",
+    "Rheumatoid arthritis",
+    "Glaucoma"
+   ],
+   "a": 0,
+   "e": "Chronic hyperglycaemia damages small vessels, leading to nephropathy, retinopathy and neuropathy. The other conditions are not characteristic complications."
+  },
+  {
+   "q": "A 19-year-old with newly diagnosed type 1 diabetes asks about future kidney risk. Which factor lowers the risk of later diabetic kidney disease?",
+   "o": [
+    "Good glycaemic control",
+    "Obesity",
+    "Hypertension",
+    "Dyslipidaemia",
+    "Smoking"
+   ],
+   "a": 0,
+   "e": "Sustained good glycaemic control reduces microvascular complications including nephropathy. Obesity, hypertension, dyslipidaemia and smoking increase risk."
+  },
+  {
+   "q": "A 10-year-old child with type 1 diabetes presents with vomiting, deep rapid breathing, fruity breath odour, and dehydration. Which complication is most likely?",
+   "o": [
+    "Diabetic ketoacidosis",
+    "Hyperosmolar hyperglycaemic state",
+    "Hypoglycaemia",
+    "Lactic acidosis",
+    "Septic shock"
+   ],
+   "a": 0,
+   "e": "Vomiting, Kussmaul breathing, fruity acetone breath and dehydration indicate diabetic ketoacidosis from absolute insulin deficiency. Hyperosmolar state is typical of type 2 diabetes, hypoglycaemia causes sweating and confusion, lactic acidosis and septic shock do not fit this pattern."
+  },
+  {
+   "q": "A 16-year-old with newly diagnosed type 1 diabetes has undetectable C-peptide. What does this finding indicate?",
+   "o": [
+    "Absolute insulin deficiency from beta-cell destruction",
+    "Insulin resistance at the receptor",
+    "Excess endogenous insulin production",
+    "Normal pancreatic beta-cell function",
+    "Transient stress hyperglycaemia"
+   ],
+   "a": 0,
+   "e": "Low or undetectable C-peptide reflects absent endogenous insulin secretion due to autoimmune beta-cell destruction. Insulin resistance would show high C-peptide, and excess insulin causes hypoglycaemia."
+  },
+  {
+   "q": "A 25-year-old woman with type 1 diabetes plans pregnancy. Which target is most important to reduce congenital malformation risk?",
+   "o": [
+    "Near-normal glycaemic control before conception",
+    "Avoiding all insulin during organogenesis",
+    "Using oral hypoglycaemic agents only",
+    "Delaying antenatal care until the second trimester",
+    "Restricting fluids to prevent polyhydramnios"
+   ],
+   "a": 0,
+   "e": "Strict glycaemic control before and during early pregnancy lowers the risk of congenital malformations. Insulin is safe and required; oral agents are not standard for type 1 diabetes, and delayed care increases risk."
+  },
+  {
+   "q": "A 19-year-old with type 1 diabetes has recurrent hypoglycaemia after missed meals. Which hormone counteracts insulin by increasing hepatic glucose output?",
+   "o": [
+    "Glucagon",
+    "Insulin",
+    "Somatostatin",
+    "Amylin",
+    "Gastrin"
+   ],
+   "a": 0,
+   "e": "Glucagon raises blood glucose by stimulating hepatic glycogenolysis and gluconeogenesis. Insulin lowers glucose, somatostatin inhibits hormone secretion, amylin slows gastric emptying, and gastrin stimulates acid."
+  },
+  {
+   "q": "A child with type 1 diabetes develops blurred vision and microalbuminuria. Which chronic complication is suggested?",
+   "o": [
+    "Diabetic nephropathy",
+    "Diabetic ketoacidosis",
+    "Hypoglycaemia unawareness",
+    "Gastroparesis",
+    "Cataract formation only"
+   ],
+   "a": 0,
+   "e": "Microalbuminuria is an early marker of diabetic nephropathy. Blurred vision may reflect retinopathy, but the urine finding points to kidney involvement. DKA and hypoglycaemia are acute, not chronic complications."
+  },
+  {
+   "q": "In a low-resource hospital, a young patient with type 1 diabetes presents in diabetic ketoacidosis. Which initial fluid is most appropriate?",
+   "o": [
+    "Normal saline",
+    "5% dextrose in water",
+    "0.45% saline as sole fluid",
+    "Plain water orally",
+    "Hypertonic saline"
+   ],
+   "a": 0,
+   "e": "Isotonic normal saline restores intravascular volume in dehydration from DKA. Dextrose alone does not replace sodium losses, hypotonic saline alone risks rapid sodium shifts, and hypertonic saline is not indicated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathogenesis of type 1 diabetes mellitus.",
+   "marks": 5,
+   "answer": "Type 1 diabetes is an autoimmune disease. T-cell mediated destruction of pancreatic beta-cells causes absolute insulin deficiency. C-peptide is low or absent. Without insulin, glucose cannot enter cells, causing hyperglycaemia, osmotic diuresis, polyuria, polydipsia and weight loss. Ketogenesis may lead to diabetic ketoacidosis."
+  },
+  {
+   "q": "List the diagnostic criteria for diabetes mellitus using plasma glucose.",
+   "marks": 5,
+   "answer": "Fasting plasma glucose of 7.0 or more. Random plasma glucose of 11.1 or more with symptoms. Two-hour plasma glucose of 11.1 or more during an oral glucose tolerance test. Confirm with a repeat test on another day unless the diagnosis is clinically obvious."
+  },
+  {
+   "q": "A child with type 1 diabetes presents with vomiting, deep breathing and fruity breath. Name the likely complication and its biochemical basis.",
+   "marks": 5,
+   "answer": "Diabetic ketoacidosis. Absolute insulin deficiency causes lipolysis and hepatic ketogenesis. Ketones accumulate, causing metabolic acidosis. Deep breathing compensates by blowing off carbon dioxide. Fruity breath is due to acetone. Hyperglycaemia and dehydration are usually present."
+  },
+  {
+   "q": "State two long-term microvascular complications of type 1 diabetes.",
+   "marks": 5,
+   "answer": "Diabetic retinopathy causing progressive visual loss. Diabetic nephropathy causing proteinuria and progressive chronic kidney disease. Diabetic neuropathy is another microvascular complication."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss type 1 diabetes mellitus under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Type 1 diabetes is an autoimmune disorder with genetic susceptibility, especially certain HLA genotypes. Environmental triggers may initiate beta-cell autoimmunity. It is not caused by lifestyle or obesity. Onset is usually before age 30, with peaks in childhood and adolescence. Both sexes can be affected. **Mechanism (4 marks)** Autoreactive T lymphocytes destroy pancreatic beta-cells. Insulin secretion falls until absolute insulin deficiency exists. C-peptide is low or absent. Without insulin, peripheral glucose uptake falls and hepatic glucose output rises, causing hyperglycaemia. Osmotic diuresis produces dehydration and electrolyte loss. Unopposed lipolysis generates ketoacids. **Clinical features (4 marks)** Polyuria, polydipsia, weight loss and fatigue. Children may present with enuresis or failure to thrive. Severe insulin deficiency causes nausea, vomiting, abdominal pain, deep rapid breathing, fruity breath and reduced consciousness from diabetic ketoacidosis. Hypoglycaemia causes sweating, tremor, hunger, confusion and seizures. **Investigations (4 marks)** Plasma glucose: fasting of 7.0 or more, random of 11.1 or more with symptoms, or two-hour oral glucose tolerance test of 11.1 or more. HbA1c of 6.5 percent or more supports diagnosis. Random C-peptide is low. Ketones in blood or urine and venous bicarbonate confirm ketoacidosis. Renal function, urine albumin and retinal screening assess chronic complications. **Management (4 marks)** Lifelong exogenous insulin is essential. Match insulin to food intake and activity. Monitor capillary glucose regularly. Treat hypoglycaemia with fast-acting carbohydrate. Provide diabetes education, sick-day rules and foot care. In low-resource settings, ensure reliable insulin supply and cold chain. **Complications (4 marks)** Acute: diabetic ketoacidosis and severe hypoglycaemia. Chronic microvascular: retinopathy, nephropathy and neuropathy. Chronic macrovascular: coronary artery disease, stroke and peripheral arterial disease. Good glycaemic control reduces microvascular risk."
+  }
  ],
  "related": [
-  "Type 2 Diabetes Mellitus",
-  "Diabetic Ketoacidosis",
-  "Hypoglycaemia",
-  "Autoimmune Disorders",
-  "Insulin Therapy",
-  "Diabetic Retinopathy",
-  "Chronic Kidney Disease"
+  "Autoimmune thyroid disease",
+  "Celiac disease and type 1 diabetes",
+  "Diabetic ketoacidosis management",
+  "Insulin delivery methods",
+  "Microvascular complications of diabetes",
+  "Genetic susceptibility (HLA)",
+  "Screening for diabetic retinopathy"
  ],
- "kind": "biochemistry",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-26",
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
  "aiReview": {
   "status": "passed",
   "model": "gemini-3.5-flash-lite",
-  "reviewedAt": "2026-11-26",
-  "fixRounds": 0
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
  },
  "reviewed": false
 }

@@ -1,171 +1,483 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Gestational diabetes is glucose intolerance first detected during pregnancy, driven by placental hormones and insulin resistance. It requires early screening, lifestyle modification, and pharmacologic control to prevent maternal and fetal complications.",
- "aka": [],
+ "clinicalScope": "Glucose intolerance first detected during pregnancy in pregnant women.",
+ "title": "Gestational Diabetes Mellitus",
+ "subject": "Obstetrics & gynaecology",
+ "summary": "Gestational diabetes means high blood sugar that starts during pregnancy. It happens when pregnancy hormones make the body resist insulin and the pancreas cannot keep up. It raises risks for mother and baby and needs screening and treatment.",
+ "aka": [
+  "Gestational diabetes mellitus",
+  "Pregnancy-induced diabetes"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Glucose intolerance first detected in pregnancy."
+  },
+  {
+   "a": "Screening",
+   "b": "Oral glucose tolerance test at 24 to 28 weeks."
+  },
+  {
+   "a": "First treatment",
+   "b": "Diet and exercise; insulin or metformin if targets missed."
+  },
+  {
+   "a": "Key risk",
+   "b": "Macrosomia and future type 2 diabetes."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Gestational diabetes mellitus (GDM) is glucose intolerance that begins or is first recognized during pregnancy. Diagnosis is based on an oral glucose tolerance test (OGTT) performed between 24–28 weeks gestation or earlier if risk factors are present.",
+   "h": "Definition and classification",
+   "p": "Gestational diabetes is glucose intolerance first detected during pregnancy. It is not pre-existing diabetes.",
    "b": [
-    "Screening at 24–28 weeks or earlier for high‑risk women"
+    "Defined by abnormal glucose values on testing during pregnancy.",
+    "Classified as diet-controlled or medication-required GDM.",
+    "Distinct from pre-gestational diabetes present before pregnancy.",
+    "Usually resolves after delivery but needs postpartum follow-up.",
+    "Screening detects it before complications develop.",
+    "Often linked to placental hormone-driven insulin resistance."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "GDM affects pregnant women worldwide, with higher risk in some populations. It is common in East African antenatal clinics.",
+   "b": [
+    "Occurs in pregnant women, usually in the second half of pregnancy.",
+    "More common with obesity, older age, and family history of diabetes.",
+    "Seen in Kenyan and East African hospitals during routine antenatal care.",
+    "Prior GDM or a large previous baby increases recurrence risk.",
+    "Ethnicity and socioeconomic factors influence reported rates.",
+    "Undiagnosed cases increase maternal and perinatal risk."
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "Blood glucose is controlled by insulin from pancreatic beta cells. Insulin lowers glucose by helping cells take it up and stopping liver glucose output.",
+   "b": [
+    "After eating, blood glucose rises and stimulates insulin release.",
+    "Insulin acts on muscle, fat, and liver to store glucose.",
+    "When glucose falls, insulin secretion decreases.",
+    "Glucagon from alpha cells raises glucose between meals.",
+    "Pregnancy increases insulin resistance through placental hormones.",
+    "Beta cells normally compensate by secreting more insulin."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "GDM arises when placental hormones cause insulin resistance beyond maternal beta-cell capacity. Risk factors identify women who need screening.",
+   "b": [
+    "Human placental lactogen increases insulin resistance from mid-pregnancy.",
+    "Maternal obesity reduces insulin sensitivity.",
+    "Advanced maternal age raises GDM risk.",
+    "Family history of type 2 diabetes increases susceptibility.",
+    "Previous macrosomic baby suggests undiagnosed glucose intolerance.",
+    "Polycystic ovary syndrome is associated with insulin resistance."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Gestational diabetes is glucose intolerance first detected during pregnancy. Placental hormones increase insulin resistance, and when maternal insulin secretion cannot compensate, blood glucose rises.",
+   "b": [
+    "Human placental lactogen rises from the second trimester and reduces maternal insulin sensitivity.",
+    "Insulin resistance increases further in the third trimester as placental hormone output rises.",
+    "Maternal pancreatic beta cells must secrete more insulin to maintain normal glucose.",
+    "If beta-cell compensation is inadequate, fasting and postprandial glucose rise above diagnostic thresholds.",
+    "Hyperglycaemia crosses the placenta and stimulates fetal insulin secretion, causing fetal overgrowth.",
+    "Persistent maternal hyperglycaemia can cause polyhydramnios and macrosomia."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "There are no characteristic gross changes in the mother. The placenta and fetus show changes related to chronic maternal hyperglycaemia.",
+   "b": [
+    "Placenta may be enlarged with villous immaturity and thickened basement membranes.",
+    "Fetal pancreas shows beta-cell hyperplasia from chronic insulin stimulation.",
+    "Fetal liver and heart may show glycogen and fat deposition in macrosomic infants.",
+    "Maternal pancreas shows no specific gross pathology.",
+    "Placental vessels may show hyalinosis in long-standing maternal hyperglycaemia.",
+    "Umbilical cord may be thickened in macrosomic infants."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most women have no symptoms and are detected by screening. When symptomatic, features resemble ordinary hyperglycaemia.",
+   "b": [
+    "Often asymptomatic; detected by oral glucose tolerance test in pregnancy.",
+    "Polyuria from osmotic diuresis when blood glucose is high.",
+    "Polydipsia from dehydration caused by polyuria.",
+    "Recurrent vulvovaginal candidiasis from glucose-rich secretions.",
+    "Macrosomia detected by symphysis-fundal height above expected for gestation.",
+    "Polyhydramnios on ultrasound from increased fetal urine output."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about previous gestational diabetes, macrosomic babies, and family history of diabetes. Examine for signs of hyperglycaemia and fetal overgrowth.",
+   "b": [
+    "History of gestational diabetes in a prior pregnancy is a strong risk factor for recurrence.",
+    "Previous infant weighing four kilograms or more suggests undiagnosed glucose intolerance.",
+    "Family history of type 2 diabetes increases risk.",
+    "Measure symphysis-fundal height; above expected dates may indicate macrosomia.",
+    "Check blood pressure at every antenatal visit because hyperglycaemia coexists with pre-eclampsia risk.",
+    "Examine vulva and vagina for candidiasis if itching or discharge is reported."
+   ],
+   "t": [
+    {
+     "a": "Oral glucose tolerance test",
+     "b": "Confirms diagnosis; fasting or two-hour glucose above local diagnostic threshold indicates gestational diabetes."
+    },
+    {
+     "a": "Symphysis-fundal height measurement",
+     "b": "Estimates fetal growth; above expected for gestation suggests macrosomia."
+    },
+    {
+     "a": "Urinalysis for glucose",
+     "b": "May suggest hyperglycaemia but is not diagnostic; confirm with blood glucose testing."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Gestational diabetes is glucose intolerance first detected during pregnancy, driven by placental hormones such as human placental lactogen that cause insulin resistance. Screening identifies women who need treatment to reduce risks to mother and baby.",
+   "b": [
+    "Booking visit: ask about previous gestational diabetes or a macrosomic infant; both raise recurrence risk.",
+    "Fasting plasma glucose at booking: 126 or more suggests diabetes in pregnancy, not gestational diabetes alone.",
+    "Oral glucose tolerance test at 24 to 28 weeks: fasting 92 or more, one hour 180 or more, or two hour 153 or more confirms gestational diabetes.",
+    "Random glucose is not diagnostic; use it only to prompt a formal oral glucose tolerance test.",
+    "HbA1c is unreliable in pregnancy because red cell turnover changes; do not use it to diagnose gestational diabetes.",
+    "Repeat testing later in pregnancy if the first test is normal but risk factors persist or the fetus grows large."
+   ],
+   "t": [
+    {
+     "a": "Fasting plasma glucose",
+     "b": "Answers whether glucose is high before food; 126 or more indicates overt diabetes in pregnancy."
+    },
+    {
+     "a": "Oral glucose tolerance test",
+     "b": "Answers whether pregnancy glucose handling is abnormal; one abnormal value meets diagnostic criteria."
+    },
+    {
+     "a": "Ultrasound for fetal growth",
+     "b": "Answers whether the fetus is macrosomic; abdominal circumference above the 90th centile suggests excess growth."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "High glucose in pregnancy may reflect pre-existing diabetes rather than gestational diabetes. Distinguishing the two changes counselling and long-term follow-up.",
+   "b": [
+    "Pre-existing type 2 diabetes: glucose abnormal before pregnancy or fasting 126 or more at booking.",
+    "Type 1 diabetes: younger, leaner, often ketosis-prone; check ketones and consider autoantibodies if unclear.",
+    "Maturity-onset diabetes of the young: strong family history across generations, often non-insulin dependent.",
+    "Stress hyperglycaemia from acute illness: transient high glucose that resolves when the illness improves.",
+    "Secondary diabetes from pancreatic disease or steroid use: look for prior pancreatitis or steroid exposure."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The International Association of Diabetes and Pregnancy Study Groups (IADPSG) criteria stage GDM into mild, moderate, or severe based on fasting and post‑load glucose levels. Severity guides treatment intensity.",
+   "p": "Gestational diabetes is staged by glucose values on the oral glucose tolerance test and by whether treatment targets are met. Higher values predict greater fetal and maternal risk.",
    "b": [
-    "Mild: fasting 5.1–5.5 mmol/L, 2‑h 7.8–8.5 mmol/L",
-    "Moderate: fasting 5.6–6.0 mmol/L, 2‑h 8.6–10.0 mmol/L",
-    "Severe: fasting >6.0 mmol/L or 2‑h >10.0 mmol/L"
+    "Mild: one abnormal oral glucose tolerance test value; often controlled with diet and exercise alone.",
+    "Moderate: two or more abnormal values or fasting glucose between 92 and 125; medication is often needed.",
+    "Severe: fasting glucose 126 or more at booking suggests overt diabetes in pregnancy, not gestational diabetes.",
+    "Poor control: fasting above target or post-meal above target despite lifestyle therapy; escalate treatment.",
+    "Macrosomia: fetal abdominal circumference above the 90th centile indicates severe metabolic effect on the fetus."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary driver is pregnancy‑induced insulin resistance due to placental hormones (human placental lactogen, progesterone, cortisol). Secondary factors include obesity, family history of diabetes, and prior GDM.",
+   "h": "Management, step by step",
+   "p": "Start with diet and exercise, then add insulin or metformin if glucose targets are not met. Monitor mother and fetus throughout pregnancy and after delivery.",
    "b": [
-    "Insulin resistance from placental hormones",
-    "Obesity and metabolic syndrome",
-    "Family history of type 2 diabetes",
-    "Prior GDM"
-   ],
-   "t": [
-    {
-     "a": "HbA1c",
-     "b": "Assesses average glucose over 3 months; useful if OGTT unavailable. Elevated HbA1c (>6.5%) suggests pre‑existing diabetes."
-    }
+    "Explain that gestational diabetes means high glucose first found in pregnancy and that treatment lowers risks.",
+    "Offer individualised dietary advice and regular aerobic exercise such as walking.",
+    "Check fasting and post-meal glucose regularly; keep results within local pregnancy targets.",
+    "Start insulin if targets are not met after one to two weeks of lifestyle therapy.",
+    "Consider metformin when insulin is unavailable or declined, after discussing benefits and limits.",
+    "Monitor fetal growth by ultrasound and plan delivery timing based on glucose control and fetal size."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Most women are asymptomatic. Mild hyperglycaemia may cause increased thirst or urination. Severe cases can present with polyuria, polydipsia, or signs of pre‑eclampsia.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Gestational diabetes is glucose intolerance first detected in pregnancy, driven by placental hormones such as human placental lactogen causing insulin resistance. Treatment starts with diet and exercise; insulin or metformin is added if glucose targets are not met.",
    "b": [
-    "Often silent",
-    "Polyuria and polydipsia in severe cases"
-   ],
-   "t": [
-    {
-     "a": "Fasting glucose",
-     "b": "Elevated fasting glucose (>5.1 mmol/L) indicates impaired fasting glucose."
-    }
+    "Insulin lowers blood glucose by helping cells take up glucose and stopping the liver from releasing glucose.",
+    "Insulin is injected under the skin, acts mainly at the injection site and surrounding tissue, and is broken down in the liver and kidneys.",
+    "Major adverse effect is low blood glucose; other effects include injection-site reactions and weight gain.",
+    "Do not use insulin during a low blood glucose episode; caution is needed with kidney or liver disease.",
+    "Beta-blockers can hide warning symptoms of low blood glucose; thiazides and steroids may raise blood glucose.",
+    "Monitor blood glucose regularly and watch for low blood glucose symptoms."
    ]
   },
   {
-   "h": "Investigations",
-   "t": [
-    {
-     "a": "Random glucose",
-     "b": "A value >11.1 mmol/L in a symptomatic patient supports GDM diagnosis."
-    },
-    {
-     "a": "HbA1c",
-     "b": "A value >6.5% suggests pre‑existing diabetes; <6.5% supports GDM."
-    }
+   "h": "Complications and red flags",
+   "p": "Untreated gestational diabetes can harm both mother and baby through high glucose crossing the placenta and causing excess fetal growth. Recognise warning signs early to prevent serious outcomes.",
+   "b": [
+    "Maternal pre-eclampsia with high blood pressure and protein in urine.",
+    "Excess amniotic fluid called polyhydramnios can stretch the uterus and trigger early labour.",
+    "Shoulder dystocia occurs when the baby's shoulders stick behind the pubic bone during vaginal birth.",
+    "Newborn low blood glucose happens soon after birth because the baby's pancreas makes extra insulin.",
+    "Red flags include severe headache, visual changes, reduced fetal movements and vaginal bleeding.",
+    "Babies may develop breathing difficulty called respiratory distress syndrome after delivery."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent care is needed for signs of pre‑eclampsia, severe hyperglycaemia, or fetal distress. Complications include macrosomia, shoulder dystocia, neonatal hypoglycaemia, and future type 2 diabetes.",
+   "h": "Mother, baby and child",
+   "p": "Gestational diabetes affects the mother during pregnancy and can influence the baby's health at birth and later life. Breastfeeding is encouraged and does not require stopping glucose-lowering treatment.",
    "b": [
-    "Pre‑eclampsia",
-    "Severe hyperglycaemia",
-    "Fetal distress"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure",
-     "b": "Hypertension >140/90 mmHg indicates pre‑eclampsia risk."
-    },
-    {
-     "a": "Fetal ultrasound",
-     "b": "Macrosomia or growth restriction suggests poor glycaemic control."
-    }
+    "Mother has higher risk of pre-eclampsia, caesarean birth and future type 2 diabetes.",
+    "Baby may be large for gestational age called macrosomia, increasing birth injury risk.",
+    "Breastfeeding is safe and recommended; insulin and metformin are compatible with breastfeeding.",
+    "Older pregnant women have higher risk of developing gestational diabetes.",
+    "Kidney disease increases risk of low blood glucose and requires careful glucose monitoring.",
+    "Liver disease can alter glucose handling and may affect medication safety."
    ]
   },
   {
-   "h": "Management",
-   "p": "First line is dietary counseling and physical activity. If targets are not met, metformin or insulin is added. Metformin is preferred in low‑resource settings due to ease of use; insulin is reserved for severe or uncontrolled cases.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most women return to normal glucose after delivery, but remain at high risk of type 2 diabetes later in life. Long-term follow-up and lifestyle changes reduce this risk.",
    "b": [
-    "Diet and exercise",
-    "Metformin if targets unmet",
-    "Insulin for severe or uncontrolled"
-   ],
-   "t": [
-    {
-     "a": "Metformin",
-     "b": "Improves insulin sensitivity; chosen for oral administration and low cost."
-    },
-    {
-     "a": "Insulin",
-     "b": "Used when glycaemic targets cannot be achieved with metformin or in severe cases."
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Weekly glucose monitoring during treatment, with postpartum glucose testing at 6–12 weeks. Prevention focuses on healthy weight, balanced diet, and regular exercise before and during pregnancy.",
-   "b": [
-    "Weekly glucose checks",
-    "Post‑partum glucose test at 6–12 weeks"
-   ],
-   "t": [
-    {
-     "a": "Post‑partum OGTT",
-     "b": "Detects persistent diabetes; a positive result indicates need for long‑term management."
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Type 1 diabetes, type 2 diabetes, and pre‑existing diabetes can mimic GDM. Distinguishing features include timing of onset and response to pregnancy‑related insulin resistance.",
-   "b": [
-    "Type 1 diabetes",
-    "Type 2 diabetes",
-    "Pre‑existing diabetes"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "HbA1c may be falsely low in early pregnancy due to increased red cell turnover. OGTT can be affected by recent meals or illness.",
-   "b": [
-    "HbA1c falsely low early pregnancy",
-    "OGTT affected by recent illness"
+    "Primary prevention: healthy diet, regular exercise and normal weight before and during pregnancy.",
+    "Secondary prevention: glucose screening in pregnancy and repeat testing six to twelve weeks after delivery.",
+    "Tertiary prevention: treat high blood glucose to prevent pre-eclampsia, birth injury and newborn low blood glucose.",
+    "No vaccine prevents gestational diabetes; routine antenatal care includes urine and blood checks.",
+    "Public health measures include antenatal education, nutrition support and accessible glucose testing.",
+    "Children exposed to gestational diabetes have higher risk of obesity and type 2 diabetes in later life."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Hypertension >140/90 mmHg",
-  "Severe hyperglycaemia (fasting >10 mmol/L)",
-  "Fetal distress on ultrasound"
+  "Fasting blood glucose 95 or more",
+  "One-hour post-meal blood glucose 140 or more",
+  "Two-hour post-meal blood glucose 120 or more",
+  "Persistent vomiting with high blood glucose",
+  "Reduced fetal movements",
+  "Visual changes or severe headache",
+  "Signs of pre-eclampsia such as facial swelling"
  ],
  "faq": [
   {
-   "q": "Can GDM be prevented?",
-   "a": "Maintaining a healthy weight, balanced diet, and regular exercise before and during pregnancy reduces risk."
+   "q": "What is gestational diabetes?",
+   "a": "Glucose intolerance first detected during pregnancy due to placental hormones causing insulin resistance."
   },
   {
-   "q": "Is metformin safe in pregnancy?",
-   "a": "Yes, it is considered safe and is preferred in low‑resource settings when insulin is unavailable."
+   "q": "When does it usually appear?",
+   "a": "It typically develops in the second or third trimester as insulin resistance rises."
   },
   {
-   "q": "Will I develop type 2 diabetes after pregnancy?",
-   "a": "About 50% of women with GDM develop type 2 diabetes within 10 years; regular follow‑up is essential."
+   "q": "How is it managed?",
+   "a": "Start with diet and exercise; add insulin or metformin if blood glucose targets are not met."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of insulin resistance in pregnancy and how it leads to GDM.",
-  "Outline the diagnostic criteria for GDM and describe the management steps if glucose targets are not met.",
-  "Discuss the potential complications of untreated GDM for both mother and fetus."
+  "How is gestational diabetes diagnosed? — OGTT showing fasting glucose 92 or more, one-hour glucose 180 or more, or two-hour glucose 153 or more",
+  "Why does it occur in the second trimester? — Placental hormones such as human placental lactogen increase insulin resistance",
+  "What distinguishes it from pre-existing diabetes? — It is first detected during pregnancy and often resolves after delivery",
+  "What are the initial management steps? — Diet modification and regular exercise",
+  "When is medication started? — When diet and exercise do not achieve blood glucose targets",
+  "Which medications are used? — Insulin or metformin",
+  "Why is tight control important? — To reduce risks of macrosomia, pre-eclampsia and birth complications",
+  "What should be monitored during labour? — Maternal blood glucose and fetal well-being",
+  "What is the postpartum follow-up? — Repeat glucose testing after delivery and lifelong type 2 diabetes surveillance",
+  "What fetal complication is associated? — Macrosomia due to fetal hyperinsulinism",
+  "Which condition increases future risk? — Prior gestational diabetes strongly predicts later type 2 diabetes",
+  "What should be checked at booking? — History of gestational diabetes or macrosomic infant"
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old pregnant woman at 26 weeks has no symptoms. Which test is used to screen for gestational diabetes in this setting?",
+   "o": [
+    "Random blood glucose",
+    "Fasting blood glucose",
+    "Oral glucose tolerance test",
+    "Urine dipstick for glucose",
+    "Glycated haemoglobin"
+   ],
+   "a": 2,
+   "e": "Oral glucose tolerance test is the standard screening test for gestational diabetes. Random and fasting glucose are not the recommended screening test. Urine dipstick is not diagnostic. Glycated haemoglobin reflects longer-term control and is not the screening test for gestational diabetes."
+  },
+  {
+   "q": "Gestational diabetes is best defined as glucose intolerance first detected during which period?",
+   "o": [
+    "First trimester",
+    "Second trimester",
+    "Pregnancy",
+    "Labour",
+    "Postpartum period"
+   ],
+   "a": 2,
+   "e": "Gestational diabetes is glucose intolerance first detected during pregnancy. It is not restricted to a single trimester, nor is it defined by onset in labour or after delivery."
+  },
+  {
+   "q": "Which placental hormone increases insulin resistance from the second trimester, contributing to gestational diabetes?",
+   "o": [
+    "Human placental lactogen",
+    "Oxytocin",
+    "Prostaglandin",
+    "Relaxin",
+    "Human chorionic gonadotropin"
+   ],
+   "a": 0,
+   "e": "Human placental lactogen rises in pregnancy and increases maternal insulin resistance. Oxytocin drives uterine contractions. Prostaglandin is involved in labour and inflammation. Relaxin softens the cervix and ligaments. Human chorionic gonadotropin maintains early pregnancy but is not the main driver of insulin resistance."
+  },
+  {
+   "q": "A pregnant woman with gestational diabetes has blood glucose above target despite diet and exercise. What is the next step in management?",
+   "o": [
+    "Immediate caesarean section",
+    "Start insulin or metformin",
+    "Stop all carbohydrates",
+    "Observe without treatment",
+    "Admit for delivery"
+   ],
+   "a": 1,
+   "e": "When lifestyle measures fail to reach glucose targets, insulin or metformin is added. Caesarean section is not indicated solely for gestational diabetes. Carbohydrates should not be stopped entirely. Observation without treatment risks maternal and fetal harm. Delivery is not the immediate next step."
+  },
+  {
+   "q": "Which fetal complication is associated with untreated gestational diabetes?",
+   "o": [
+    "Intrauterine growth restriction",
+    "Macrosomia",
+    "Oligohydramnios",
+    "Congenital heart block",
+    "Limb reduction defects"
+   ],
+   "a": 1,
+   "e": "Untreated gestational diabetes can cause fetal macrosomia due to excess maternal glucose crossing the placenta. Intrauterine growth restriction is more typical of placental insufficiency. Oligohydramnios, congenital heart block and limb reduction defects are not characteristic complications of gestational diabetes."
+  },
+  {
+   "q": "A woman had gestational diabetes in her first pregnancy. What does this history indicate for her future health?",
+   "o": [
+    "No future risk",
+    "Increased risk of type 2 diabetes",
+    "Guaranteed diabetes in next pregnancy",
+    "Need for lifelong insulin",
+    "Increased risk of type 1 diabetes only"
+   ],
+   "a": 1,
+   "e": "Prior gestational diabetes is a strong risk factor for later type 2 diabetes. It does not guarantee recurrence, does not require lifelong insulin, and is not limited to type 1 diabetes risk."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 26 weeks has fasting plasma glucose 95 mg/dL and 2-hour postprandial 130 mg/dL. What is the first step in management?",
+   "o": [
+    "Start insulin immediately",
+    "Start metformin immediately",
+    "Diet and exercise with glucose monitoring",
+    "Admit for induction of labour",
+    "No treatment needed"
+   ],
+   "a": 2,
+   "e": "Initial management is lifestyle modification with diet, exercise and self-monitoring; drugs are added only if glucose targets are not met."
+  },
+  {
+   "q": "A woman with gestational diabetes has fasting glucose persistently above target despite diet and exercise. Which drug is appropriate next?",
+   "o": [
+    "Glibenclamide",
+    "Metformin",
+    "Atorvastatin",
+    "Furosemide",
+    "Methyldopa"
+   ],
+   "a": 1,
+   "e": "Metformin is an accepted option when lifestyle measures fail; insulin is the alternative. The others do not treat gestational hyperglycaemia."
+  },
+  {
+   "q": "Which fetal complication is most directly associated with untreated gestational diabetes?",
+   "o": [
+    "Oligohydramnios",
+    "Macrosomia",
+    "Congenital heart block",
+    "Fetal bradycardia",
+    "Placenta previa"
+   ],
+   "a": 1,
+   "e": "Maternal hyperglycaemia causes fetal hyperinsulinaemia and excess growth, leading to macrosomia."
+  },
+  {
+   "q": "A woman with gestational diabetes is in labour. What is the key intrapartum target?",
+   "o": [
+    "Maintain normal maternal glucose",
+    "Keep glucose high for the fetus",
+    "Stop all monitoring",
+    "Give oral hypoglycaemics only",
+    "Induce delivery immediately"
+   ],
+   "a": 0,
+   "e": "Maternal glucose should be kept near normal to reduce neonatal hypoglycaemia after birth."
+  },
+  {
+   "q": "A newborn of a mother with gestational diabetes is jittery at 2 hours of life. What is the likely cause?",
+   "o": [
+    "Neonatal hypoglycaemia",
+    "Neonatal hyperglycaemia",
+    "Sepsis",
+    "Hypocalcemia",
+    "Jaundice"
+   ],
+   "a": 0,
+   "e": "Fetal hyperinsulinaemia persists after delivery, and removal of the maternal glucose supply causes neonatal hypoglycaemia."
+  },
+  {
+   "q": "A woman had gestational diabetes in her last pregnancy. What is the long-term implication for her?",
+   "o": [
+    "No future risk",
+    "Increased risk of type 2 diabetes",
+    "Guaranteed diabetes next pregnancy",
+    "Requires lifelong insulin",
+    "Only risk is to future babies"
+   ],
+   "a": 1,
+   "e": "Prior gestational diabetes is a strong risk factor for later type 2 diabetes, so postpartum and lifelong follow-up is advised."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define gestational diabetes and state when insulin resistance rises in pregnancy.",
+   "marks": 5,
+   "answer": "Gestational diabetes is glucose intolerance first detected during pregnancy. Insulin resistance rises in the second and third trimesters due to human placental lactogen and other placental hormones. Management starts with diet and exercise; insulin or metformin is added if glucose targets are not met."
+  },
+  {
+   "q": "List two risk factors and two fetal complications of gestational diabetes.",
+   "marks": 5,
+   "answer": "Risk factors: previous gestational diabetes and previous macrosomic infant. Fetal complications: macrosomia and neonatal hypoglycaemia. Other risks include pre-eclampsia and increased future maternal type 2 diabetes. Screening uses oral glucose tolerance test."
+  },
+  {
+   "q": "Name the first-line treatment and the indication for adding medication.",
+   "marks": 5,
+   "answer": "First-line treatment is diet and exercise. Insulin or metformin is added if blood glucose targets are not met despite lifestyle measures. Tight control reduces maternal and fetal complications."
+  },
+  {
+   "q": "State two long-term implications for the mother after gestational diabetes.",
+   "marks": 5,
+   "answer": "Prior gestational diabetes is a strong risk factor for future type 2 diabetes. Women should have postpartum glucose assessment and lifestyle counselling. Regular screening for diabetes is advised in subsequent pregnancies and later life."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss gestational diabetes under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Gestational diabetes is glucose intolerance first detected in pregnancy. Risk factors include previous gestational diabetes, previous macrosomic infant, obesity, family history of diabetes and advanced maternal age. It is more common in some populations and in women with polycystic ovary syndrome. **Mechanism (4 marks)** Placental hormones, especially human placental lactogen, increase maternal insulin resistance from the second trimester. The pancreas must secrete more insulin; if beta-cell reserve is insufficient, blood glucose rises. This explains onset in mid-pregnancy and resolution after delivery in most cases. **Features (4 marks)** Most women are asymptomatic. Possible features include glycosuria, recurrent urinary or vaginal infections and polyhydramnios. Fetal signs on ultrasound include macrosomia and increased amniotic fluid. Maternal hypertension and pre-eclampsia occur more often. **Investigations (4 marks)** Screen with oral glucose tolerance test at 24-28 weeks, earlier in high-risk women. Fasting and post-load plasma glucose are measured. Urine glucose is not diagnostic. Ultrasound assesses fetal growth and amniotic fluid volume. **Management (4 marks)** Start with diet and exercise. Monitor blood glucose regularly. If targets are not met, start insulin or metformin. Manage associated conditions such as hypertension. Plan delivery with obstetric team; avoid unnecessary intervention unless indicated. **Complications (4 marks)** Maternal: pre-eclampsia, caesarean section and future type 2 diabetes. Fetal: macrosomia, birth injury, shoulder dystocia and neonatal hypoglycaemia. Child has increased risk of obesity and metabolic disease later in life."
+  }
  ],
  "related": [
-  "Pre‑eclampsia",
+  "Antenatal care",
+  "Pre-eclampsia",
+  "Type 2 diabetes mellitus",
   "Macrosomia",
-  "Post‑partum diabetes",
+  "Postpartum care",
+  "Oral glucose tolerance test",
   "Insulin resistance",
-  "Metformin therapy"
+  "Fetal growth restriction"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

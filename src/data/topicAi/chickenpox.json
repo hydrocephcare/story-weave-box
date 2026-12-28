@@ -1,131 +1,476 @@
 {
  "medical": true,
- "title": "Varicella-Zoster Virus: Chickenpox",
+ "clinicalScope": "Chickenpox in children and adults in East African low‑resource hospitals",
  "subject": "Microbiology & immunology",
- "summary": "Chickenpox, caused by the varicella-zoster virus (VZV), is a highly contagious primary infection characterized by a vesicular rash. It spreads via respiratory droplets and direct contact. While usually mild in children, it can cause severe complications in immunocompromised individuals and adults.",
+ "summary": "Chickenpox is a highly contagious viral skin infection that presents with a characteristic vesicular rash. It is caused by varicella‑zoster virus, an alpha‑herpesvirus, and spreads mainly by respiratory droplets and direct contact.",
  "aka": [
-  "Chickenpox",
   "Varicella"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Varicella‑zoster virus, an enveloped DNA alpha‑herpesvirus"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets and direct skin contact"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical rash with crops of lesions at different stages"
+  },
+  {
+   "a": "First‑line treatment",
+   "b": "Supportive care; antivirals only in high‑risk cases"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Chickenpox is the primary infection caused by the varicella-zoster virus (VZV), a human herpesvirus. It is highly contagious and typically presents with a characteristic itchy rash that progresses through macules, papules, vesicles, and crusts. After primary infection, VZV establishes latency in sensory ganglia, with reactivation causing herpes zoster (shingles).",
+   "h": "Definition and classification",
+   "p": "Chickenpox is a primary varicella‑zoster virus infection presenting with a vesicular rash. It is distinct from herpes zoster, which is reactivation.",
    "b": [
-    "Common childhood illness, but can be severe in adults and immunocompromised individuals.",
-    "Endemic in many low-resource settings, with potential for outbreaks.",
-    "Vaccination programs have significantly reduced incidence in some regions."
+    "Primary infection of VZV causing chickenpox",
+    "Occurs mainly in children, but adults and immunocompromised are at higher risk",
+    "Classic rash: macules, vesicles, crusts simultaneously (crops)",
+    "Complications: pneumonia, encephalitis, secondary bacterial infection",
+    "Vaccination reduces incidence but outbreaks still occur in low‑resource settings"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Varicella-zoster virus (VZV) is a double-stranded DNA virus belonging to the Alphaherpesvirinae subfamily of Herpesviridae. It is an enveloped virus, making it susceptible to disinfectants and drying. VZV is neurotropic, establishing latency in dorsal root ganglia after primary infection.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "In East Africa, chickenpox remains endemic with seasonal peaks in the dry months. Transmission is airborne and through contact.",
    "b": [
-    "Belongs to the Herpesviridae family, specifically Alphaherpesvirinae.",
-    "Causes two distinct clinical syndromes: chickenpox (primary infection) and shingles (reactivation).",
-    "Transmitted primarily through respiratory aerosols and direct contact with vesicular fluid."
+    "Children 1–10 years most affected; adults and pregnant women higher risk",
+    "High attack rates in crowded households and schools",
+    "Transmission via respiratory droplets and direct contact with lesions",
+    "Risk factors: lack of vaccination, malnutrition, HIV infection",
+    "Kenyan surveillance reports annual outbreaks in rural districts"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "VZV is highly contagious, spreading through airborne respiratory droplets from coughing or sneezing, and direct contact with fluid from the vesicles. The incubation period is typically around 10-21 days, often cited as 2 weeks. The virus initially replicates in the respiratory tract, then spreads via the bloodstream to the skin and other organs. After primary infection, VZV travels along sensory nerves to establish latency in the sensory ganglia.",
+   "h": "Cause: the organism and its structure",
+   "p": "Varicella‑zoster virus is an enveloped, linear double‑stranded DNA virus of the Herpesviridae family.",
    "b": [
-    "Primary transmission via respiratory aerosols and direct contact with lesions.",
-    "Incubation period is typically 10-21 days.",
-    "Infectious from 1-2 days before rash onset until all lesions have crusted over.",
-    "Latency established in sensory ganglia after primary infection."
+    "Genome: 125 kb linear dsDNA",
+    "Enveloped with glycoproteins gB, gC, gH, gL",
+    "Capsid: icosahedral, 162 capsomers",
+    "Latent reservoir: dorsal root ganglia",
+    "Reactivation leads to shingles"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Chickenpox presents with a prodrome of fever, malaise, and headache, followed by a characteristic pruritic rash. The rash typically starts on the trunk and face, then spreads centrifugally. Lesions appear in 'crops,' meaning macules, papules, vesicles, and crusts can be present simultaneously in different stages of development. Complications are more common in adults, immunocompromised individuals, and neonates.",
+   "h": "Viral life cycle (replication), step by step",
+   "p": "VZV attaches to cell receptors, enters, replicates its DNA, assembles virions, and exits by budding.",
    "b": [
-    "Prodrome: fever, malaise, headache.",
-    "Rash: intensely itchy, maculopapular, progressing to vesicles and then crusts.",
-    "Classic feature: 'crops' of lesions in different stages of development simultaneously.",
-    "Common complications: secondary bacterial skin infections (e.g., impetigo, cellulitis).",
-    "Serious complications: pneumonia (viral or bacterial), encephalitis, cerebellar ataxia, Reye's syndrome (if aspirin used), haemorrhagic chickenpox.",
-    "Neonatal chickenpox: severe, potentially fatal, if mother infected 5 days before to 2 days after delivery.",
-    "Congenital varicella syndrome: if maternal infection occurs in early pregnancy, leading to limb hypoplasia, skin scarring, microphthalmia, and neurological abnormalities."
+    "Attachment: glycoprotein gB binds heparan sulfate; gH/gL to epidermal growth factor receptor",
+    "Entry: endocytosis, fusion of envelope with endosomal membrane",
+    "Genome replication: viral DNA polymerase in nucleus, rolling‑circle mechanism",
+    "Assembly: capsid formation, tegument addition, envelope acquisition",
+    "Release: budding through plasma membrane, no lysis",
+    "Drug classes: entry inhibitors (none approved), DNA polymerase inhibitors (acyclovir) block replication"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis of chickenpox is primarily clinical, based on the characteristic rash and history of exposure. In low-resource settings, laboratory confirmation is often not available or necessary for typical cases. However, for atypical presentations, severe cases, or in immunocompromised patients, laboratory tests can confirm VZV infection.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Varicella-zoster virus enters through the respiratory tract or conjunctiva and spreads by droplets or direct contact. Primary infection causes a widespread vesicular rash and lifelong latency in sensory ganglia.",
+   "b": [
+    "VZV infects respiratory mucosa and spreads through the bloodstream to skin.",
+    "Virus replicates in keratinocytes, producing intracellular fluid-filled vesicles.",
+    "Lesions appear in successive crops, so macules, vesicles and crusts coexist.",
+    "Cell-mediated immunity controls acute infection and limits spread.",
+    "Virus travels along sensory nerves to dorsal root ganglia and remains latent.",
+    "Reactivation later causes shingles, not chickenpox."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Skin shows the main changes; severe disease can involve lung, liver and brain. Microscopy reveals characteristic viral effects on epidermal cells.",
+   "b": [
+    "Gross: scattered erythematous macules, clear vesicles and crusts over trunk and face.",
+    "Microscope: epidermal ballooning degeneration and multinucleated giant cells.",
+    "Microscope: eosinophilic intranuclear inclusions in infected keratinocytes.",
+    "Organs affected: skin, upper respiratory tract and sensory ganglia.",
+    "Severe cases: pneumonitis, hepatitis or encephalitis may occur.",
+    "Vesicle fluid contains high concentrations of infectious virus."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "After an incubation of about two to three weeks, fever and malaise precede an itchy rash that evolves in crops. Adults and immunocompromised patients have more severe disease.",
+   "b": [
+    "Prodrome: low-grade fever, headache and malaise for one to two days.",
+    "Rash begins on trunk and face, then spreads to limbs.",
+    "Lesions progress from macules to papules, vesicles, pustules and crusts.",
+    "Different stages appear simultaneously in the same area.",
+    "Itching is prominent; crusts fall off without scarring unless scratched.",
+    "Fever usually lasts four to seven days."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about exposure, vaccination, immune status and pregnancy. Examine the whole skin and mucosa, checking lesion stage and distribution.",
+   "b": [
+    "History: contact with a case within the previous 10 to 21 days.",
+    "History: ask about fever, itch, cough, headache or neurological symptoms.",
+    "History: record pregnancy, immunodeficiency, age and prior chickenpox.",
+    "Examination: measure temperature and assess hydration and respiratory rate.",
+    "Examination: note crops of lesions at different stages on trunk and face.",
+    "Examination: inspect oropharynx and check for chest signs or confusion."
+   ],
    "t": [
     {
-     "a": "Clinical presentation (characteristic rash)",
-     "b": "Answers: Is this chickenpox? Means: Presence of polymorphic rash (macules, vesicles, crusts) in different stages, often with prodromal symptoms, is highly suggestive. This is the primary diagnostic method in most settings."
+     "a": "Clinical diagnosis",
+     "b": "Typical rash in crops confirms chickenpox; laboratory testing is rarely needed."
     },
     {
-     "a": "Tzanck smear (from vesicle fluid)",
-     "b": "Answers: Is this a herpesvirus infection? Means: Presence of multinucleated giant cells and intranuclear inclusions suggests herpes simplex or varicella-zoster virus. Does not differentiate between them but confirms a viral cause."
+     "a": "PCR from vesicle swab",
+     "b": "Detects VZV DNA and confirms diagnosis in atypical or severe cases."
     },
     {
-     "a": "PCR (from vesicle fluid, scab, or blood)",
-     "b": "Answers: Is VZV present? Means: Detects VZV DNA, highly sensitive and specific for confirming VZV infection, especially useful in atypical cases or for differentiating from other rashes. May not be available in all settings."
-    },
-    {
-     "a": "Serology (VZV IgM and IgG)",
-     "b": "Answers: Is this a primary VZV infection or past immunity? Means: IgM indicates acute infection; IgG indicates past infection or vaccination and immunity. Useful for determining immune status or confirming recent infection, especially in pregnant women or immunocompromised patients."
+     "a": "IgM and IgG serology",
+     "b": "IgM suggests recent infection; IgG indicates prior immunity or vaccination."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management of chickenpox is largely supportive for uncomplicated cases. Antiviral therapy is reserved for severe cases, immunocompromised individuals, adults, and neonates. Prevention through vaccination is the most effective control measure.",
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is usually clinical; tests confirm uncertain cases or severe disease.",
    "b": [
-    "Supportive care: calamine lotion, antihistamines for itching, paracetamol for fever (avoid aspirin due to Reye's syndrome risk).",
-    "Antiviral agents (e.g., acyclovir): considered for adults, adolescents, immunocompromised patients, and those with severe disease; most effective if started within 24-72 hours of rash onset.",
-    "Varicella-zoster immunoglobulin (VZIG): for post-exposure prophylaxis in high-risk individuals (e.g., immunocompromised, pregnant women, neonates) who are non-immune and exposed to VZV; must be given as soon as possible after exposure.",
-    "Vaccination: live attenuated vaccine, highly effective in preventing chickenpox or reducing severity.",
-    "Isolation: patients should be isolated until all lesions have crusted over to prevent further spread.",
-    "Hand hygiene: crucial for preventing transmission."
+    "Clinical rash in crops with macules, vesicles and crusts together is diagnostic.",
+    "PCR from vesicle fluid confirms VZV DNA and distinguishes from other viruses.",
+    "Tzanck smear shows multinucleated giant cells but cannot separate VZV from herpes simplex.",
+    "IgM indicates recent infection; IgG indicates past infection or immunity.",
+    "Low white cell count may occur; liver enzymes rise in severe disease."
+   ],
+   "t": [
+    {
+     "a": "PCR of vesicle fluid",
+     "b": "Positive means VZV DNA present; negative makes chickenpox unlikely."
+    },
+    {
+     "a": "Serology IgM/IgG",
+     "b": "IgM positive means recent infection; IgG positive means immunity."
+    },
+    {
+     "a": "Tzanck smear",
+     "b": "Multinucleated giant cells suggest herpes virus infection but not the type."
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Understanding the clinical progression and potential complications of chickenpox, especially in vulnerable populations, is key. Be prepared to differentiate it from other viral exanthems and manage its complications."
+   "h": "Differential diagnosis",
+   "p": "Other vesicular or febrile rash illnesses can look similar but differ in distribution and evolution.",
+   "b": [
+    "Smallpox: lesions all in same stage, deeper and firm, with centrifugal distribution.",
+    "Hand-foot-mouth disease: vesicles mainly on palms, soles and inside mouth.",
+    "Herpes simplex: grouped vesicles in one area, not widespread crops.",
+    "Insect bites: scattered itchy papules, no fever or systemic illness.",
+    "Disseminated zoster: dermatomal pattern in immunocompromised patients."
+   ]
   },
   {
-   "h": "Often confused with",
-   "p": "Chickenpox can be confused with other viral exanthems or skin conditions. Key differentiating features include the characteristic 'crops' of lesions and the distribution.",
+   "h": "Management, step by step",
+   "p": "Most children need supportive care; antivirals are for high-risk or severe disease.",
    "b": [
-    "Herpes simplex virus (HSV) infection: localized vesicles, often recurrent, typically without systemic symptoms.",
-    "Scabies: intensely itchy papules and burrows, often in webs of fingers, wrists, and ankles, without vesicles.",
-    "Insect bites: localized, often clustered, without systemic symptoms or widespread progression.",
-    "Impetigo: crusted lesions, often honey-coloured, typically without initial vesicles or systemic symptoms.",
-    "Hand, foot, and mouth disease: vesicles primarily on hands, feet, and oral mucosa, caused by coxsackievirus."
+    "Isolate until all lesions crust over to prevent spread to vulnerable people.",
+    "Use paracetamol for fever; avoid ibuprofen because of skin infection risk.",
+    "Give calamine lotion and keep nails short to reduce scratching and scarring.",
+    "Start aciclovir early in adults, immunocompromised patients or severe disease.",
+    "Treat secondary bacterial skin infection with appropriate antibiotics if pus or spreading redness.",
+    "Refer urgently for pneumonia, encephalitis or bleeding complications."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Aciclovir stops viral DNA replication; paracetamol controls fever and pain.",
+   "b": [
+    "Aciclovir mechanism: viral thymidine kinase converts it to active triphosphate that inhibits DNA polymerase.",
+    "Aciclovir pharmacokinetics: poor oral absorption, widely distributed, renally eliminated unchanged.",
+    "Aciclovir adverse effects: nausea, diarrhoea, headache; rare renal crystals causing kidney injury.",
+    "Aciclovir contraindications: severe hypersensitivity; caution in renal impairment.",
+    "Aciclovir interactions: nephrotoxic drugs increase kidney risk; probenecid raises levels.",
+    "Monitor renal function and hydration during aciclovir treatment."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Chickenpox is usually mild but can become serious when the virus spreads beyond the skin or when bacterial infection enters broken lesions. Red flags indicate possible pneumonia, encephalitis, or severe secondary infection and need urgent assessment.",
+   "b": [
+    "Pneumonia: fever with cough, rapid breathing, chest pain, or low oxygen, more common in adults and pregnant people.",
+    "Encephalitis: new headache, confusion, seizures, or reduced consciousness during or shortly after the rash.",
+    "Secondary skin infection: spreading redness, warmth, pus, or increasing pain around lesions suggests bacterial superinfection.",
+    "Cerebellar ataxia: unsteady walking or slurred speech may follow chickenpox, especially in children.",
+    "Hepatitis or bleeding: jaundice, easy bruising, or blood in vomit or stool are uncommon but dangerous complications.",
+    "Red flag: any child who becomes drowsy, breathless, or develops a non-blanching rash needs immediate review."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Some people are at higher risk of severe chickenpox because of age, pregnancy, immune status, or organ disease. Their exposure or illness often changes isolation, testing, and treatment decisions.",
+   "b": [
+    "Pregnancy: infection can cause severe maternal pneumonia and, in early pregnancy, congenital varicella syndrome with skin, limb, eye, or brain defects.",
+    "Breastfeeding: continue unless lesions are on the breast; express milk from that side until lesions crust over.",
+    "Newborns: maternal rash from five days before to two days after delivery can cause severe or fatal neonatal varicella.",
+    "Children: usually mild, but keep nails short and avoid aspirin because of Reye syndrome risk.",
+    "Older people: higher risk of pneumonia, encephalitis, and death; assess early if exposed or unwell.",
+    "HIV and other immunosuppression: prolonged rash, visceral spread, and higher mortality; manage with specialist input."
+   ],
+   "t": [
+    {
+     "a": "Pregnancy exposure",
+     "b": "Tests maternal VZV immunity and guides whether post-exposure prophylaxis is needed to protect mother and fetus."
+    },
+    {
+     "a": "Newborn after maternal peripartum rash",
+     "b": "Indicates high risk of neonatal varicella; monitor closely and consider prophylactic antiviral or immunoglobulin."
+    }
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Chickenpox spreads through respiratory droplets and direct contact with fluid from lesions. Prevention relies on vaccination, isolating infectious people, and protecting vulnerable contacts after exposure.",
+   "b": [
+    "Primary prevention: routine varicella vaccination where available prevents most chickenpox and severe disease.",
+    "Secondary prevention: exclude cases from school or work until all lesions have crusted, usually about five days after rash onset.",
+    "Tertiary prevention: early supportive care and antiviral treatment in high-risk groups reduce complications and long-term sequelae.",
+    "Vaccination: live attenuated varicella vaccine is given to susceptible children and, in some schedules, adolescents or adults.",
+    "Screening: check VZV immunity in pregnancy and before immunosuppression or organ transplantation.",
+    "Public health: notify outbreaks where required, trace contacts, and offer post-exposure vaccination or immunoglobulin to eligible susceptible contacts."
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Difficulty breathing",
+  "Persistent high fever",
+  "Rash spreading to eyes",
+  "Severe headache",
+  "Confusion",
+  "Weakness",
+  "Bleeding spots"
+ ],
  "faq": [
   {
-   "q": "Can adults get chickenpox?",
-   "a": "Yes, adults can get chickenpox if they haven't had it before or been vaccinated. The disease is often more severe in adults, with a higher risk of complications like pneumonia."
+   "q": "What causes chickenpox?",
+   "a": "Varicella-zoster virus spreads by respiratory droplets and direct contact with lesions."
   },
   {
-   "q": "Is chickenpox contagious before the rash appears?",
-   "a": "Yes, chickenpox is contagious for 1-2 days before the rash appears and remains contagious until all the lesions have crusted over, typically 4-7 days after rash onset."
+   "q": "What does the rash look like?",
+   "a": "Crops of macules, vesicles and crusts appear at the same time, often starting on the trunk and face."
   },
   {
-   "q": "What is the difference between chickenpox and shingles?",
-   "a": "Chickenpox is the primary infection with varicella-zoster virus, causing a widespread rash. Shingles (herpes zoster) is the reactivation of the same virus from latency, causing a painful rash typically confined to a dermatome."
+   "q": "How long is a person infectious?",
+   "a": "From about one to two days before the rash until all lesions have crusted over."
   }
  ],
- "exam": [],
- "related": [
-  "Herpes Zoster (Shingles)",
-  "Herpes Simplex Virus",
-  "Measles",
-  "Reye's Syndrome",
-  "Viral Exanthems",
-  "Immunocompromised Host Infections",
-  "Vaccination"
+ "exam": [
+  "How is chickenpox diagnosed clinically? — History of fever and malaise followed by an itchy rash in crops with macules, vesicles and crusts at different stages together, usually starting on the trunk and face.",
+  "How does chickenpox differ from shingles? — Chickenpox is primary infection with widespread rash; shingles is reactivation from dorsal root ganglia with a painful unilateral dermatomal rash.",
+  "How is chickenpox transmitted? — Respiratory droplets and direct contact with vesicle fluid; highly contagious from before rash until crusting.",
+  "Why is aspirin avoided in chickenpox? — It is associated with Reye syndrome, causing liver injury and encephalopathy in children.",
+  "Which patients are at risk of severe disease? — Adults, neonates, pregnant people and immunocompromised patients have higher risk of pneumonia, encephalitis and death.",
+  "What neonatal risk follows maternal infection around delivery? — Infection five days before to two days after delivery can cause severe neonatal varicella due to lack of transferred maternal antibodies.",
+  "What complications should be sought on examination? — Check for pneumonia, cerebellar ataxia, encephalitis, hepatitis and secondary bacterial skin infection.",
+  "How is uncomplicated chickenpox managed in a low-resource setting? — Isolation, fever control without aspirin, hydration, skin care, trim nails, and treat bacterial superinfection if present.",
+  "When should antiviral treatment be considered? — For adults, immunocompromised patients, pregnant people and severe or complicated disease, ideally early in the illness.",
+  "How can chickenpox be prevented? — Varicella vaccine where available; avoid contact with cases during the infectious period and isolate exposed high-risk patients.",
+  "What infection-control precautions apply in hospital? — Airborne and contact precautions, isolation of susceptible exposed patients, and staff immunity assessment.",
+  "What should be done for a susceptible contact exposed to chickenpox? — Assess immunity, offer post-exposure vaccination or immunoglobulin where indicated, and monitor for rash during the incubation period."
  ],
- "kind": "microbe",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-04",
+ "mcqs": [
+  {
+   "q": "A child has an itchy rash with macules, vesicles and crusts appearing at the same time over the trunk and face. Which virus is the cause?",
+   "o": [
+    "Measles virus",
+    "Rubella virus",
+    "Varicella-zoster virus",
+    "Epstein-Barr virus",
+    "Parvovirus B19"
+   ],
+   "a": 2,
+   "e": "Simultaneous lesions in different stages are classic for primary varicella-zoster virus infection. Measles and rubella cause maculopapular exanthems without vesicular crops; Epstein-Barr and parvovirus do not produce this pattern."
+  },
+  {
+   "q": "How does varicella-zoster virus spread from person to person?",
+   "o": [
+    "Blood transfusion only",
+    "Sexual contact only",
+    "Respiratory droplets and direct contact",
+    "Mosquito bites",
+    "Contaminated water only"
+   ],
+   "a": 2,
+   "e": "VZV is transmitted by respiratory droplets and direct contact with lesion fluid. It is not spread by transfusion, sexual contact alone, mosquitoes, or water."
+  },
+  {
+   "q": "Where does varicella-zoster virus remain latent after primary infection?",
+   "o": [
+    "Hepatocytes",
+    "Sensory ganglia",
+    "Alveolar macrophages",
+    "B lymphocytes",
+    "Kidney tubular cells"
+   ],
+   "a": 1,
+   "e": "VZV establishes latency in sensory ganglia and may reactivate later as shingles. It does not persist latently in hepatocytes, macrophages, B cells, or kidney tubular cells."
+  },
+  {
+   "q": "A pregnant woman develops chickenpox three days before delivery. What is the expected effect on the newborn?",
+   "o": [
+    "Severe neonatal varicella likely",
+    "Maternal antibodies protect the infant",
+    "No antibody transfer occurs",
+    "Infant will develop shingles immediately",
+    "Congenital limb defects are certain"
+   ],
+   "a": 1,
+   "e": "Infection around delivery allows maternal antibody transfer, which protects the newborn. Severe neonatal disease is more likely with maternal rash around delivery but antibody transfer still occurs; shingles is reactivation later, and limb defects are not certain."
+  },
+  {
+   "q": "Which finding supports central nervous system involvement by varicella-zoster virus?",
+   "o": [
+    "New vesicles on the scalp",
+    "Fever with headache and altered consciousness",
+    "Mild cough and coryza",
+    "Itching without rash",
+    "Lymphadenopathy only"
+   ],
+   "a": 1,
+   "e": "CNS involvement is suggested by fever, headache, and altered consciousness close to chickenpox. New scalp vesicles, cough, coryza, isolated itching, or lymphadenopathy alone do not indicate CNS disease."
+  },
+  {
+   "q": "Which patient group is at highest risk of severe varicella complications?",
+   "o": [
+    "Healthy toddlers",
+    "Immunocompromised individuals",
+    "Adolescents with acne",
+    "Pregnant women in third trimester only",
+    "Older adults with hypertension alone"
+   ],
+   "a": 1,
+   "e": "Immunocompromised patients are at highest risk of severe varicella. Healthy toddlers usually have mild disease; acne and hypertension alone do not increase risk, and pregnancy risk is not limited to the third trimester."
+  },
+  {
+   "q": "A 6-year-old child has an itchy rash with macules, vesicles and crusts appearing at the same time for four days. Which feature best supports chickenpox rather than measles?",
+   "o": [
+    "Koplik spots",
+    "Rash lesions in different stages simultaneously",
+    "Rash starting behind the ears",
+    "High fever before rash",
+    "Cough and coryza"
+   ],
+   "a": 1,
+   "e": "Lesions in different stages simultaneously is classic for chickenpox. Koplik spots and rash starting behind the ears point to measles."
+  },
+  {
+   "q": "A pregnant woman develops chickenpox three days before delivery. What is the expected effect on the newborn?",
+   "o": [
+    "Severe neonatal chickenpox likely",
+    "Maternal antibodies protect the infant",
+    "No effect because placenta blocks virus",
+    "Infant needs immediate vaccination",
+    "Infant will develop shingles soon"
+   ],
+   "a": 1,
+   "e": "Infection three days before delivery allows maternal antibody transfer, protecting the newborn. Severe neonatal disease is more likely when maternal rash occurs around delivery without time for antibody transfer."
+  },
+  {
+   "q": "An adult with chickenpox and pneumonia is being managed in a low-resource hospital. Which management principle is most appropriate?",
+   "o": [
+    "Observe only because chickenpox is always mild",
+    "Start antiviral therapy if available and isolate",
+    "Give antibiotics alone",
+    "Send home immediately",
+    "Avoid fluids to reduce lung edema"
+   ],
+   "a": 1,
+   "e": "Adults are at higher risk of complications such as pneumonia. Antiviral treatment and isolation are appropriate when available; antibiotics alone do not treat VZV."
+  },
+  {
+   "q": "A child with leukemia develops chickenpox. Which group is at highest risk for severe varicella?",
+   "o": [
+    "Immunocompromised children",
+    "Healthy adolescents",
+    "Pregnant women in third trimester",
+    "Older adults only",
+    "Breastfed infants under one month"
+   ],
+   "a": 0,
+   "e": "Immunocompromised children are at highest risk of severe or disseminated varicella. Other groups may be at risk but are not the highest in this vignette."
+  },
+  {
+   "q": "A patient with chickenpox develops fever, headache and confusion two days after rash onset. Which complication should be suspected?",
+   "o": [
+    "Otitis media",
+    "Central nervous system infection",
+    "Dehydration",
+    "Bacterial skin infection",
+    "Hepatitis"
+   ],
+   "a": 1,
+   "e": "Neurologic symptoms close in time to chickenpox suggest VZV central nervous system infection such as encephalitis or cerebellar ataxia."
+  },
+  {
+   "q": "A clinician sees a patient with a generalized vesicular rash in an East African outpatient clinic. Which infection control step is most important?",
+   "o": [
+    "No isolation needed",
+    "Isolate until all lesions are crusted",
+    "Give measles vaccine immediately",
+    "Admit to general ward",
+    "Start tuberculosis isolation"
+   ],
+   "a": 1,
+   "e": "Chickenpox is highly contagious via droplets and contact. Isolation until lesions crust reduces transmission to vulnerable patients and staff."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the causative organism of chickenpox and state its two main routes of spread.",
+   "marks": 5,
+   "answer": "Varicella-zoster virus (VZV), a human alphaherpesvirus. Spreads by respiratory droplets and direct contact with vesicle fluid."
+  },
+  {
+   "q": "Describe the typical rash morphology and distribution in chickenpox.",
+   "marks": 5,
+   "answer": "Macules progress to vesicles, pustules and crusts. Lesions appear in successive crops so all stages coexist. Centrally distributed, starting on trunk and face, then limbs."
+  },
+  {
+   "q": "List three groups at increased risk of severe chickenpox.",
+   "marks": 5,
+   "answer": "Neonates whose mothers develop rash around delivery, adults, pregnant women, and immunocompromised patients."
+  },
+  {
+   "q": "State one indication for antiviral treatment and one key infection-control measure.",
+   "marks": 5,
+   "answer": "Treat adults, pregnant women and immunocompromised patients early. Isolate cases until all lesions are crusted."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss chickenpox under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Chickenpox is caused by varicella-zoster virus (VZV), a human alphaherpesvirus. It spreads by respiratory droplets and direct contact with vesicle fluid. It is highly contagious from before rash appears until all lesions crust. **Mechanism (4 marks)** VZV enters through the respiratory mucosa, causes primary viraemia and seeds the skin. Virus replicates in epidermis producing vesicles. After recovery, virus remains latent in dorsal root ganglia and may reactivate later as shingles. **Clinical features (5 marks)** After an incubation of about 10 to 21 days, fever and malaise precede an itchy rash. Lesions appear in crops, so macules, vesicles, pustules and crusts coexist. Rash starts on the trunk and face and spreads to limbs. Oral ulcers may occur. **Investigations (3 marks)** Diagnosis is usually clinical. Confirm by PCR or direct fluorescent antibody testing of vesicle scrapings, or by VZV serology when the diagnosis is uncertain. **Management (4 marks)** Supportive care with antipyretics and itch relief. Keep nails short and skin clean to prevent bacterial superinfection. Consider antiviral therapy for adults, pregnant women and immunocompromised patients, started early. Isolate until all lesions are crusted. **Complications (4 marks)** Bacterial skin superinfection, pneumonia, encephalitis and cerebellar ataxia. Severe or disseminated disease occurs in neonates, adults, pregnant women and immunocompromised patients. Maternal infection around delivery can cause severe neonatal disease."
+  }
+ ],
+ "related": [
+  "Shingles",
+  "Varicella-zoster virus",
+  "Viral exanthems",
+  "Congenital varicella syndrome",
+  "Reye syndrome",
+  "Viral pneumonia",
+  "Encephalitis",
+  "Immunization"
+ ],
+ "kind": "disease",
+ "model": "openai/gpt-oss-20b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

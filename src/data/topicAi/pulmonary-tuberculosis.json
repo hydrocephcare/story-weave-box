@@ -1,175 +1,463 @@
 {
  "medical": true,
+ "clinicalScope": "Pulmonary tuberculosis in adults in East African low-resource hospitals",
  "title": "Pulmonary Tuberculosis",
  "subject": "Medicine",
- "summary": "Pulmonary TB is a chronic infection of the lung by Mycobacterium tuberculosis, presenting with constitutional symptoms and upper‑lobe cavitation. Diagnosis relies on sputum microscopy, GeneXpert, and chest radiography, especially where resources are limited.",
+ "summary": "Pulmonary tuberculosis is a lung infection caused by bacteria spread through the air. It means active disease in the lungs from Mycobacterium tuberculosis, usually with chronic cough, weight loss and night sweats.",
  "aka": [
-  "Pulmonary TB"
+  "Consumption",
+  "Phthisis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Mycobacterium tuberculosis complex"
+  },
+  {
+   "a": "Spread",
+   "b": "Airborne droplets from infectious pulmonary TB"
+  },
+  {
+   "a": "Key test",
+   "b": "Sputum GeneXpert or AFB smear and culture"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Standard multi-drug anti-TB regimen per national guidelines"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pulmonary tuberculosis is an active infection of the lung by Mycobacterium tuberculosis. In low‑resource settings the diagnosis is made by a combination of clinical features, sputum smear microscopy, GeneXpert MTB/RIF, and chest radiography.",
+   "h": "Definition and classification",
+   "p": "Pulmonary tuberculosis is active infection of the lung parenchyma caused by Mycobacterium tuberculosis complex. It is classified by disease site, bacteriological status and drug resistance.",
    "b": [
-    "Active infection of lung tissue by M. tuberculosis",
-    "Requires evidence of bacilli or molecular detection"
+    "Pulmonary TB means disease in the lung parenchyma, airways or pleura from M. tuberculosis complex.",
+    "Extra-pulmonary TB affects sites outside the lungs such as lymph nodes, pleura, spine or meninges.",
+    "Sputum smear-positive pulmonary TB has acid-fast bacilli seen on microscopy and is highly infectious.",
+    "Sputum smear-negative pulmonary TB has symptoms and lesions but no bacilli on routine smear.",
+    "Drug-susceptible TB responds to first-line anti-TB medicines; multidrug-resistant TB resists at least isoniazid and rifampicin.",
+    "Latent TB infection means viable organisms present without symptoms, signs or transmissible disease."
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "TB spreads when a person with infectious pulmonary TB coughs, speaks or sneezes, releasing droplet nuclei containing bacilli. Kenya and East Africa have high TB burden, strongly linked with HIV.",
+   "b": [
+    "Close household contacts of infectious pulmonary TB patients are at highest risk of acquiring infection.",
+    "HIV infection greatly increases the risk of progression from latent infection to active pulmonary TB.",
+    "Overcrowded housing, poor ventilation, indoor cooking smoke and malnutrition increase transmission and progression risk.",
+    "Diabetes mellitus, chronic kidney disease, silicosis and immunosuppressive medicines raise the risk of active disease.",
+    "Young children and elderly people are more likely to progress to severe or disseminated disease after infection.",
+    "In Kenya, TB notification is high, with a large proportion of pulmonary TB patients co-infected with HIV."
+   ]
+  },
+  {
+   "h": "Cause: the organism and its structure",
+   "p": "The cause is Mycobacterium tuberculosis, an acid-fast bacillus in the M. tuberculosis complex. Its unusual cell wall explains staining, survival and immune evasion.",
+   "b": [
+    "Mycobacterium tuberculosis is a slender, non-motile, non-spore-forming rod-shaped bacterium.",
+    "It is acid-fast because mycolic acids in the cell wall retain carbol fuchsin after acid-alcohol decolourisation.",
+    "The lipid-rich cell wall resists drying, disinfectants and many antibiotics, allowing survival in droplets and macrophages.",
+    "M. bovis and M. africanum also belong to the complex and can cause human pulmonary TB, especially in parts of Africa.",
+    "The organism grows slowly, dividing about every 15 to 20 hours, so culture results take weeks.",
+    "It is an obligate aerobe, which explains the predilection for well-aerated upper lung zones."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Inhaled droplet nuclei reach the alveoli, where macrophages ingest the bacilli. A balance between bacterial multiplication and cell-mediated immunity determines clearance, latency or active disease.",
+   "b": [
+    "Droplet nuclei containing M. tuberculosis are inhaled and reach terminal alveoli, usually in the upper lobes.",
+    "Alveolar macrophages phagocytose bacilli but may fail to kill them because of the waxy cell wall.",
+    "Infected macrophages present antigens to T cells, triggering delayed-type hypersensitivity and granuloma formation.",
+    "The granuloma walls off organisms; central caseous necrosis may calcify, forming a Ghon focus with hilar lymph node involvement.",
+    "If immunity wanes, bacilli multiply, caseum liquefies and cavities form, releasing organisms into airways and sputum.",
+    "Cavitation and endobronchial spread produce chronic cough, haemoptysis, weight loss, night sweats and positive sputum tests."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Pulmonary tuberculosis is a necrotising granulomatous infection that primarily destroys lung parenchyma, especially upper lobes.",
+   "b": [
+    "Caseating granulomas with central necrosis appear as pale, cheese‑like areas on gross lung tissue",
+    "Microscopically, epithelioid cells, Langhans giant cells, and lymphocytes surround necrotic centre",
+    "Cavities form when necrotic material is expelled, leaving thick‑walled air‑filled spaces",
+    "Fibrosis and bronchial distortion develop during healing, often causing restrictive pattern on spirometry",
+    "Mediastinal lymph nodes may enlarge and show similar granulomatous changes"
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Active disease progresses from early infection to advanced cavitary disease, producing constitutional and respiratory signs.",
+   "b": [
+    "Early stage: low‑grade fever, night sweats, weight loss, and persistent cough lasting >2 weeks",
+    "Moderate stage: productive cough with occasional haemoptysis, pleuritic chest pain, and worsening fatigue",
+    "Advanced stage: thick‑walled upper‑lobe cavities, massive haemoptysis, and marked weight loss",
+    "Miliary spread presents with diffuse infiltrates, fever, and multi‑organ involvement",
+    "HIV co‑infection accelerates progression and may mask typical radiographic patterns"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and physical exam reveal clues to pulmonary TB and differentiate it from other chronic lung diseases.",
+   "b": [
+    "Ask about prolonged cough, night sweats, unexplained weight loss, and exposure to TB contacts or crowded settings",
+    "Inquire about HIV status, diabetes, malnutrition, and prior TB treatment or incomplete therapy",
+    "Inspect for cachexia, clubbing, and pleural rubs indicating pleuritis",
+    "Auscultate for bronchial breath sounds over cavities and crackles in affected zones",
+    "Percuss upper lobes: dullness may indicate consolidation, while hyperresonance suggests cavitation"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests confirm infection, assess severity, and guide therapy in low‑resource settings.",
+   "b": [
+    "Sputum GeneXpert detects MTB DNA and rifampicin resistance within hours; positive result confirms active disease",
+    "Three early morning sputum smears for acid‑fast bacilli increase sensitivity; ≥1+ indicates significant bacterial load",
+    "Chest X‑ray shows upper‑lobe infiltrates, cavitation with thick walls, and possible hilar lymphadenopathy",
+    "Full blood count may show normocytic anemia and lymphocytosis, supporting chronic infection",
+    "HIV rapid test determines co‑infection, influencing treatment duration and prophylaxis"
    ],
    "t": [
     {
-     "a": "Sputum smear microscopy",
-     "b": "Detects acid‑fast bacilli; a positive result confirms active disease"
+     "a": "GeneXpert MTB/RIF",
+     "b": "Answers presence of Mycobacterium tuberculosis and rifampicin resistance; positive means active TB, resistance guides regimen"
     },
     {
-     "a": "GeneXpert MTB/RIF",
-     "b": "Detects MTB DNA and rifampicin resistance; a positive result confirms active disease and guides resistance management"
+     "a": "Sputum AFB smear",
+     "b": "Answers bacterial load; 1+ or greater indicates infectiousness and need for isolation"
     },
     {
      "a": "Chest X‑ray",
-     "b": "Shows upper‑lobe infiltrates or cavities; a typical pattern supports the diagnosis when microscopy is negative"
+     "b": "Answers anatomic pattern; cavitary upper‑lobe lesions support pulmonary TB, diffuse infiltrates suggest miliary spread"
+    },
+    {
+     "a": "HIV test",
+     "b": "Answers immune status; positive requires integrated TB‑HIV management and extended therapy"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the extent of radiographic disease and presence of complications. The WHO 2023 staging classifies patients as:",
+   "h": "Differential diagnosis",
+   "p": "Active pulmonary TB must be distinguished from other chronic lung diseases common in low‑resource settings.",
    "b": [
-    "Stage 1 – mild disease, no cavitation, <50% lung involvement",
-    "Stage 2 – moderate disease, cavitation, 50–75% involvement",
-    "Stage 3 – severe disease, extensive cavitation, >75% involvement or haemoptysis"
+    "Pulmonary TB vs. bacterial pneumonia: TB has >2 weeks cough, weight loss, upper‑lobe cavitation; pneumonia shows rapid fever, productive sputum, lobar consolidation",
+    "Pulmonary TB vs. non‑tuberculous mycobacteria: both smear positive, but NTM often occurs in older patients with bronchiectasis and lacks systemic night sweats",
+    "Pulmonary TB vs. lung cancer: TB shows constitutional symptoms and cavitary lesions with thick walls; cancer may present as solitary nodule, weight loss, but sputum AFB negative",
+    "Pulmonary TB vs. pulmonary sarcoidosis: sarcoidosis gives bilateral hilar lymphadenopathy, non‑caseating granulomas, no night sweats or cavitation",
+    "Pulmonary TB vs. HIV‑related Pneumocystis jirovecii pneumonia: PCP causes diffuse bilateral infiltrates, dry cough, hypoxia, and CD4 < 200, not cavitation"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is infection with Mycobacterium tuberculosis. In East Africa, co‑infection with HIV, malnutrition, and exposure to crowded living conditions are common predisposing factors.",
+   "h": "Management, step by step",
+   "p": "Treat active pulmonary TB promptly with directly observed therapy and monitor response clinically and microbiologically.",
    "b": [
-    "HIV infection – increases risk of reactivation",
-    "Malnutrition – impairs immunity",
-    "Crowded housing – facilitates airborne spread"
+    "Confirm diagnosis with sputum GeneXpert or smear and chest X‑ray showing upper‑lobe cavitation",
+    "Start intensive phase: four first‑line drugs for two months under direct observation",
+    "Obtain baseline liver function, renal function, and HIV test before therapy",
+    "After two months, repeat sputum microscopy; if negative, move to continuation phase for four months",
+    "Schedule monthly clinic visits to assess adherence, side‑effects, weight gain, and symptom resolution",
+    "Educate patient on infection control: cover cough, ventilate rooms, avoid crowded indoor spaces"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with a chronic productive cough, night sweats, weight loss, and low‑grade fever. Haemoptysis and chest pain occur in advanced disease.",
+   "h": "Pharmacology of the drugs used",
+   "p": "First‑line regimen includes isoniazid, rifampicin, pyrazinamide, and ethambutol; each has distinct actions and safety considerations.",
    "b": [
-    "Cough >2 weeks, often productive",
-    "Night sweats and weight loss",
-    "Upper‑lobe chest pain or haemoptysis in cavitary disease"
+    "Isoniazid: inhibits mycolic‑acid synthesis; oral absorption >90%; hepatic metabolism via acetylation; monitor transaminases; contraindicated in severe liver disease; interacts with phenytoin, carbamazepine",
+    "Rifampicin: blocks DNA‑dependent RNA polymerase; oral absorption 80‑90%; hepatic metabolism, biliary excretion; induces CYP enzymes, reducing levels of oral contraceptives, antiretrovirals; monitor bilirubin and liver enzymes",
+    "Pyrazinamide: disrupts fatty‑acid synthesis at acidic pH; well absorbed orally; hepatic metabolism to pyrazinoic acid; hepatotoxicity and hyperuricemia are key adverse effects; avoid in severe liver failure",
+    "Ethambutol: impairs arabinosyl transferase; oral absorption 80%; renal excretion unchanged; monitor visual acuity for optic neuritis; contraindicated in pre‑existing optic disease",
+    "All drugs: monitor baseline and monthly liver enzymes; counsel on adherence; avoid concurrent hepatotoxic agents; adjust doses in renal impairment for ethambutol"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are tailored to resource availability. When a test is unavailable, clinical judgement and empirical treatment are guided by epidemiology.",
-   "t": [
-    {
-     "a": "Sputum smear microscopy",
-     "b": "Answers whether acid‑fast bacilli are present; a positive result confirms active TB"
-    },
-    {
-     "a": "GeneXpert MTB/RIF",
-     "b": "Answers if MTB DNA is present and if rifampicin resistance exists; a positive result confirms TB and informs drug choice"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Answers if there are upper‑lobe infiltrates or cavities; a typical pattern supports TB diagnosis"
-    },
-    {
-     "a": "Mantoux test",
-     "b": "Answers if there is prior exposure; a positive test alone does not confirm active disease"
-    },
-    {
-     "a": "Complete blood count",
-     "b": "Answers if anaemia or leukocytosis is present; non‑specific but useful for baseline"
-    }
+   "h": "Complications and red flags",
+   "p": "Recognize early signs of treatment failure, drug toxicity, and disease progression to prevent morbidity and mortality.",
+   "b": [
+    "Persistent fever or cough after two months of therapy suggests drug resistance or non‑adherence",
+    "Rising transaminases >5 times upper limit indicates hepatotoxicity; stop hepatotoxic drugs and manage liver injury",
+    "New visual blurring or colour‑vision loss signals ethambutol‑induced optic neuritis; discontinue ethambutol immediately",
+    "Development of hemoptysis, weight loss, or expanding cavitary lesion after three months raises concern for multidrug‑resistant TB",
+    "Neurological deficits such as focal weakness suggest tuberculous meningitis or spinal involvement; urgent imaging and specialist referral required"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications that require urgent attention include massive haemoptysis, respiratory failure, and paradoxical worsening after therapy initiation.",
+   "h": "Special groups",
+   "p": "Pregnancy, breastfeeding, newborns, children, older adults, people with kidney or liver disease, and people with HIV need tailored assessment because TB risk, disease pattern, and treatment safety differ by group. Untreated maternal TB can harm the fetus, and HIV greatly raises the chance of progression from infection to active disease.",
    "b": [
-    "Massive haemoptysis – requires airway protection and possible embolisation",
-    "Respiratory failure – needs oxygen and possible ventilation"
+    "Pregnancy: treat active TB promptly; delay increases maternal and fetal risk, and isoniazid can cross the placenta.",
+    "Breastfeeding: continue breastfeeding while on standard TB treatment; infant chemoprophylaxis depends on exposure and age.",
+    "Newborns: assess for congenital TB if mother has active disease; BCG vaccination is given at birth where policy allows.",
+    "Children: suspect TB with chronic cough, poor weight gain, or contact history; sputum is hard to obtain, so use gastric aspirate or induced sputum.",
+    "Older adults: disease may present without fever or cough, with confusion or weight loss only; diagnosis is often delayed.",
+    "Kidney or liver disease: adjust regimens for organ function and monitor for hepatotoxicity; severe liver disease needs specialist input.",
+    "HIV: test all TB patients; start antiretroviral therapy and TB treatment promptly, with close monitoring for immune reconstitution and drug interactions."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management follows WHO guidelines: a 6‑month regimen of isoniazid, rifampicin, pyrazinamide, and ethambutol for the first 2 months, then isoniazid and rifampicin for 4 months. HIV co‑infection mandates ART initiation after 2 weeks of TB therapy.",
+   "h": "Prevention and control",
+   "p": "TB control combines stopping infection, finding disease early, curing infectious cases, and preventing progression after exposure. Vaccination, case detection, treatment completion, and infection control reduce community transmission.",
    "b": [
-    "Isoniazid – bactericidal against actively dividing bacilli",
-    "Rifampicin – broad bactericidal activity and prevents resistance",
-    "Pyrazinamide – effective in acidic intracellular environments",
-    "Ethambutol – prevents resistance when drug‑sensitive strain is unknown"
+    "Primary prevention: BCG vaccine protects infants against severe disease; reduce crowding and improve ventilation in homes and clinics.",
+    "Secondary prevention: screen close contacts and people with HIV; test symptomatic patients with sputum smear, culture, or GeneXpert.",
+    "Tertiary prevention: ensure full treatment adherence with directly observed therapy to cure disease and prevent relapse or resistance.",
+    "Vaccination: BCG is given at birth in high-burden settings; it does not reliably prevent adult pulmonary TB.",
+    "Screening: use symptom screening plus sputum testing in high-risk groups; chest X-ray supports but does not confirm diagnosis.",
+    "Public health: notify all cases, trace contacts, isolate infectious patients until sputum converts, and educate on cough hygiene and treatment completion."
    ],
    "t": [
     {
-     "a": "Drug‑resistance testing",
-     "b": "Answers if the strain is resistant to first‑line drugs; a positive result changes the regimen to second‑line agents"
+     "a": "Sputum smear for acid-fast bacilli",
+     "b": "Detects bacilli microscopically; positive result supports infectious pulmonary TB but does not confirm species."
+    },
+    {
+     "a": "GeneXpert MTB/RIF",
+     "b": "Detects Mycobacterium tuberculosis DNA and rifampicin resistance rapidly from sputum; positive DNA confirms TB, rifampicin resistance suggests multidrug-resistant TB."
+    },
+    {
+     "a": "Sputum culture",
+     "b": "Grows Mycobacterium tuberculosis to confirm diagnosis and guide drug susceptibility testing; results take weeks."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows upper-lobe infiltrates, cavitation, or mediastinal lymphadenopathy; supports TB but is not diagnostic by itself."
     }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Patients are monitored for treatment adherence, drug toxicity, and sputum conversion. Prevention includes BCG vaccination, infection control measures, and IPT for contacts.",
-   "b": [
-    "Monthly clinic visits to assess adherence and side effects",
-    "Sputum smear at 2 months to confirm conversion",
-    "BCG vaccination at birth reduces severe disease in children"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Pulmonary TB can mimic bacterial pneumonia, lung cancer, and fungal infections.",
-   "b": [
-    "Bacterial pneumonia – usually acute onset, lobar consolidation on X‑ray",
-    "Lung cancer – weight loss but often older age and smoking history",
-    "Fungal infections – may present with cavitation but often in immunocompromised patients"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Sputum smear can be falsely negative in early disease or in patients with low bacterial load. Chest X‑ray findings may overlap with other granulomatous diseases.",
-   "b": [
-    "Low bacillary load – smear negative but culture positive"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Massive haemoptysis",
-  "Respiratory distress",
-  "Unexplained weight loss >10% in 3 months"
+  "Coughing up blood",
+  "Shortness of breath at rest",
+  "High fever with confusion",
+  "Chest pain",
+  "Rapid weight loss",
+  "Severe weakness preventing daily activity",
+  "Cough lasting more than two weeks"
  ],
  "faq": [
   {
-   "q": "Why is GeneXpert preferred over smear in low‑resource settings?",
-   "a": "It detects MTB DNA and rifampicin resistance quickly, guiding treatment when smear is negative or unavailable."
+   "q": "What is pulmonary tuberculosis?",
+   "a": "An infection of the lungs caused by Mycobacterium tuberculosis, spread through airborne droplets."
   },
   {
-   "q": "What is the first line drug regimen for TB?",
-   "a": "Isoniazid, rifampicin, pyrazinamide, and ethambutol for 2 months, then isoniazid and rifampicin for 4 months."
+   "q": "How is it diagnosed?",
+   "a": "Symptoms plus chest X-ray and sputum tests such as smear for acid-fast bacilli or GeneXpert."
   },
   {
-   "q": "How do you manage a patient with TB and HIV?",
-   "a": "Start ART after 2 weeks of TB therapy to avoid immune reconstitution inflammatory syndrome."
+   "q": "Is it curable?",
+   "a": "Yes, with a full course of anti-tuberculosis medicines taken exactly as prescribed."
   }
  ],
  "exam": [
-  "What is the most appropriate next step if a patient with chronic cough has a negative sputum smear but a typical upper‑lobe cavity on X‑ray? — Perform GeneXpert to confirm TB and assess rifampicin resistance.",
-  "How would you differentiate pulmonary TB from bacterial pneumonia on chest X‑ray? — TB shows upper‑lobe infiltrates or cavities; bacterial pneumonia shows lobar consolidation.",
-  "Why is pyrazinamide omitted in patients with renal failure? — It is renally excreted and can accumulate, causing toxicity.",
-  "What is the significance of a positive Mantoux test in a patient with suspected TB? — It indicates prior exposure but does not confirm active disease.",
-  "When is it safe to stop isoniazid in a patient with latent TB infection? — After 6–9 months of therapy if the patient remains asymptomatic and negative for drug resistance.",
-  "Why should rifampicin be avoided in patients taking antiretroviral therapy with efavirenz? — Rifampicin induces CYP450 enzymes, reducing efavirenz levels and risking virologic failure."
+  "What are the classic symptoms of pulmonary tuberculosis? — Chronic cough more than two weeks, weight loss, night sweats, fever, and haemoptysis.",
+  "Which sputum tests support the diagnosis? — Smear for acid-fast bacilli, culture, and GeneXpert for Mycobacterium tuberculosis and rifampicin resistance.",
+  "What chest X-ray pattern is typical? — Upper-lobe infiltrates, cavitation, or fibrotic changes.",
+  "How does pulmonary TB differ from bronchiectasis? — TB cavities have thick walls and are not linked to diffuse bronchial dilatation.",
+  "Why is HIV status important? — HIV co-infection is common, changes presentation, and affects management.",
+  "What is the public health importance? — TB is notifiable and contacts need screening to prevent spread.",
+  "When is respiratory isolation needed? — For sputum-smear-positive patients until they are no longer infectious.",
+  "Why might treatment be delayed or changed? — Confirm drug-susceptibility results before adjusting regimens.",
+  "What is a key complication of advanced disease? — Hemoptysis from cavity erosion or respiratory failure.",
+  "How is treatment success measured? — Symptom improvement, weight gain, and repeat sputum testing showing conversion to negative.",
+  "What should be checked during follow-up? — Adherence, side effects, sputum response, and completion of therapy.",
+  "Why is directly observed therapy useful? — It improves adherence and reduces the risk of resistance."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old man has cough for three weeks, night sweats and weight loss. Chest X-ray shows an upper lobe cavity with thick walls. Which organism causes this disease?",
+   "o": [
+    "Mycobacterium tuberculosis",
+    "Streptococcus pneumoniae",
+    "Klebsiella pneumoniae",
+    "Staphylococcus aureus",
+    "Pneumocystis jirovecii"
+   ],
+   "a": 0,
+   "e": "Mycobacterium tuberculosis causes pulmonary TB; the other organisms cause different pneumonias and do not typically produce chronic upper lobe cavitation."
+  },
+  {
+   "q": "A patient with chronic cough and weight loss has sputum sent for rapid molecular testing. Which test detects Mycobacterium tuberculosis DNA and rifampicin resistance directly from sputum?",
+   "o": [
+    "GeneXpert MTB/RIF",
+    "Sputum AFB smear",
+    "Chest X-ray",
+    "Tuberculin skin test",
+    "Bronchoscopy"
+   ],
+   "a": 0,
+   "e": "GeneXpert MTB/RIF detects TB DNA and rifampicin resistance; AFB smear shows bacilli but not resistance, X-ray is not microbiological, and skin test cannot confirm active disease."
+  },
+  {
+   "q": "Which symptom complex is most characteristic of active pulmonary tuberculosis?",
+   "o": [
+    "Cough more than two weeks, fever, night sweats and weight loss",
+    "Sudden high fever with rigors and productive cough",
+    "Wheeze and seasonal nasal itching",
+    "Painless haematuria and flank pain",
+    "Chest pain relieved by food"
+   ],
+   "a": 0,
+   "e": "Chronic cough with constitutional symptoms is classic for TB; the other options point to acute infection, allergy, urinary disease or reflux."
+  },
+  {
+   "q": "A sputum smear shows acid-fast bacilli. What does this finding indicate?",
+   "o": [
+    "Presence of acid-fast bacilli, consistent with tuberculosis",
+    "Definite rifampicin resistance",
+    "Lung cancer",
+    "Viral pneumonia",
+    "Bacterial pneumonia from Streptococcus pneumoniae"
+   ],
+   "a": 0,
+   "e": "AFB positivity supports TB but does not test drug resistance; the other diagnoses are not shown by acid-fast staining."
+  },
+  {
+   "q": "A chest X-ray in suspected pulmonary TB typically shows which pattern?",
+   "o": [
+    "Upper lobe infiltrates with cavitation",
+    "Lower lobe consolidation with pleural effusion",
+    "Diffuse ground-glass opacities",
+    "Hyperinflation with flattened diaphragms",
+    "Hilar lymphadenopathy without parenchymal disease"
+   ],
+   "a": 0,
+   "e": "Upper lobe disease with cavitation is typical of adult pulmonary TB; the other patterns suggest different conditions."
+  },
+  {
+   "q": "A patient with HIV and chronic cough has a negative sputum AFB smear. What is the best next step?",
+   "o": [
+    "Send sputum for GeneXpert MTB/RIF",
+    "Start broad-spectrum antibiotics only",
+    "Discharge with reassurance",
+    "Perform lung biopsy immediately",
+    "Repeat chest X-ray in six months"
+   ],
+   "a": 0,
+   "e": "Smear-negative TB is common in HIV; GeneXpert improves detection. Empiric antibiotics, discharge, biopsy or delayed imaging are not appropriate next steps."
+  },
+  {
+   "q": "A 28-year-old has cough for three weeks, fever, night sweats and weight loss. Sputum GeneXpert detects Mycobacterium tuberculosis and rifampicin resistance. Which is the most appropriate next management step?",
+   "o": [
+    "Start first-line six-month regimen",
+    "Start rifampicin-containing regimen",
+    "Start rifampicin-resistant TB regimen",
+    "Observe and repeat sputum in one month",
+    "Treat with broad-spectrum antibiotics only"
+   ],
+   "a": 2,
+   "e": "Rifampicin resistance indicates multidrug-resistant TB and requires a rifampicin-resistant regimen. First-line therapy would be inadequate. Observation delays treatment and antibiotics do not treat TB."
+  },
+  {
+   "q": "A patient with newly diagnosed sputum-positive pulmonary TB and no prior treatment is starting therapy. Which initial phase regimen is standard?",
+   "o": [
+    "Isoniazid and rifampicin for six months",
+    "Isoniazid, rifampicin, pyrazinamide and ethambutol for two months",
+    "Isoniazid alone for six months",
+    "Streptomycin for two months",
+    "Rifampicin and pyrazinamide for four months"
+   ],
+   "a": 1,
+   "e": "Standard new pulmonary TB uses four drugs in the initial two-month phase, followed by isoniazid and rifampicin. Monotherapy risks resistance and omits key drugs."
+  },
+  {
+   "q": "A patient on TB treatment develops yellow eyes, dark urine, nausea and right upper quadrant pain. Which drug is most likely responsible?",
+   "o": [
+    "Isoniazid",
+    "Rifampicin",
+    "Pyrazinamide",
+    "Ethambutol",
+    "Streptomycin"
+   ],
+   "a": 2,
+   "e": "Pyrazinamide commonly causes hepatotoxicity. Ethambutol mainly affects vision, isoniazid can cause neuropathy, and streptomycin can affect hearing and kidneys."
+  },
+  {
+   "q": "A pregnant woman is diagnosed with sputum-positive pulmonary TB. Which drug should be avoided in her regimen?",
+   "o": [
+    "Isoniazid",
+    "Rifampicin",
+    "Pyrazinamide",
+    "Ethambutol",
+    "Streptomycin"
+   ],
+   "a": 4,
+   "e": "Streptomycin is ototoxic to the fetus and should be avoided in pregnancy. The other listed drugs are commonly used in standard TB regimens during pregnancy."
+  },
+  {
+   "q": "A patient with TB and HIV has a CD4 count of 120 cells per microlitre and is not on antiretroviral therapy. When should antiretroviral therapy be started?",
+   "o": [
+    "After completing TB treatment",
+    "Within two weeks of starting TB treatment",
+    "Only if CD4 falls below 50",
+    "Never with TB treatment",
+    "After six months of TB treatment"
+   ],
+   "a": 1,
+   "e": "Antiretroviral therapy should start within two weeks of TB treatment in people with HIV and low CD4 counts. Delaying increases mortality risk."
+  },
+  {
+   "q": "A patient completes two months of four-drug TB therapy and enters the continuation phase. Which two drugs are typically used?",
+   "o": [
+    "Isoniazid and rifampicin",
+    "Pyrazinamide and ethambutol",
+    "Isoniazid and pyrazinamide",
+    "Rifampicin and ethambutol",
+    "Streptomycin and ethambutol"
+   ],
+   "a": 0,
+   "e": "The continuation phase usually uses isoniazid and rifampicin. Pyrazinamide and ethambutol are mainly initial-phase drugs."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four classic clinical features of active pulmonary tuberculosis.",
+   "marks": 5,
+   "answer": "Chronic cough lasting two weeks or more, weight loss, night sweats, and haemoptysis. Fever and fatigue may also occur."
+  },
+  {
+   "q": "Name two sputum-based investigations used to confirm pulmonary tuberculosis.",
+   "marks": 5,
+   "answer": "Sputum smear microscopy for acid-fast bacilli and GeneXpert MTB/RIF assay. Sputum culture may also be performed."
+  },
+  {
+   "q": "Describe the typical chest X-ray appearance of active pulmonary tuberculosis.",
+   "marks": 5,
+   "answer": "Upper-lobe infiltrates with cavitation. Cavities have thick walls and are not associated with diffuse bronchial dilatation."
+  },
+  {
+   "q": "State two important complications of untreated pulmonary tuberculosis.",
+   "marks": 5,
+   "answer": "Progressive respiratory failure and massive haemoptysis. Spread to other organs may also occur."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathogenesis, clinical features, investigations, management and complications of pulmonary tuberculosis.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Pulmonary tuberculosis is caused by Mycobacterium tuberculosis. It spreads through airborne droplets from a person with infectious pulmonary disease. Risk factors include close household contact, HIV infection, malnutrition, overcrowding and immunosuppression. **Pathogenesis (4 marks)** Inhaled bacilli reach the alveoli and are taken up by macrophages. A cell-mediated immune response forms granulomas containing the organism. In active disease, bacilli multiply, caseous necrosis develops, and cavities may form, especially in the upper lobes where oxygen tension is high. **Clinical features (4 marks)** Patients present with chronic cough lasting two weeks or more, weight loss, night sweats and fever. Haemoptysis, chest pain and fatigue may occur. Advanced disease causes breathlessness and signs of consolidation or cavitation on examination. **Investigations (4 marks)** Sputum smear microscopy for acid-fast bacilli and GeneXpert MTB/RIF are first-line tests. Chest X-ray typically shows upper-lobe infiltrates or cavitation. Sputum culture confirms the diagnosis and guides treatment. **Management (2 marks)** Treat with standard anti-tuberculosis therapy under direct observation. Manage HIV co-infection and provide nutritional support. Ensure isolation and contact screening until the patient is non-infectious. **Complications (2 marks)** Complications include massive haemoptysis, respiratory failure, spread to other organs, and chronic lung damage with bronchiectasis or fibrosis."
+  }
  ],
  "related": [
-  "HIV‑associated tuberculosis",
-  "Pulmonary aspergillosis",
+  "Extrapulmonary tuberculosis",
+  "Multidrug-resistant tuberculosis",
+  "HIV-associated tuberculosis",
+  "Latent tuberculosis infection",
+  "Bronchiectasis",
   "Lung cancer",
-  "Bacterial pneumonia",
-  "Fungal infections",
-  "BCG vaccination",
-  "Drug‑resistant tuberculosis"
+  "Pneumonia",
+  "Contact tracing"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-18",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

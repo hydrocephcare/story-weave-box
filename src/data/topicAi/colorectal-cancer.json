@@ -1,171 +1,470 @@
 {
  "medical": true,
+ "clinicalScope": "Colorectal cancer in adults presenting to East African and low-resource hospitals",
+ "title": "Colorectal Cancer",
  "subject": "Medicine",
- "summary": "Colorectal cancer is a malignant tumor of the colon or rectum, usually arising from adenomatous polyps. Diagnosis relies on endoscopy with biopsy and staging by imaging. Early detection and multimodal therapy improve survival.",
+ "summary": "Colorectal cancer is a tumour that starts in the lining of the colon or rectum. It usually grows slowly from a precancerous polyp and may bleed, change bowel habit, or cause anaemia. Confirmation is by colonoscopy with biopsy; treatment depends on stage and ranges from surgery alone to surgery with chemotherapy.",
  "aka": [
-  "Colon cancer",
-  "Rectal cancer"
+  "Cancer of the colon and rectum",
+  "Large bowel cancer"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Glandular lining of the colon or rectum"
+  },
+  {
+   "a": "Red flag",
+   "b": "Persistent change in bowel habit with rectal bleeding or iron-deficiency anaemia"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Colonoscopy with biopsy and histopathology"
+  },
+  {
+   "a": "Treatment",
+   "b": "Stage-based surgery, with adjuvant chemotherapy for node-positive or high-risk disease"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A malignant neoplasm arising from the epithelial lining of the colon or rectum, most often an adenocarcinoma. Diagnosis requires visualisation of the lesion and histologic confirmation.",
+   "h": "Definition and classification",
+   "p": "Colorectal cancer is a malignant tumour arising from the epithelial lining of the colon or rectum. Most are adenocarcinomas, classified by anatomical site as right-sided, left-sided, or rectal cancer.",
    "b": [
-    "Colonoscopy with targeted biopsy is the gold standard.",
-    "CT colonography can be used when colonoscopy is unavailable."
+    "Adenocarcinoma is the commonest histological type and arises from glandular epithelium.",
+    "Right-sided tumours occur in the caecum, ascending colon, and proximal transverse colon.",
+    "Left-sided tumours occur in the distal transverse, descending, and sigmoid colon.",
+    "Rectal cancer arises within 12 centimetres of the anal verge.",
+    "Mucinous and signet-ring cell variants are less common and may behave more aggressively.",
+    "Squamous cell carcinoma is rare and mainly occurs in the anal canal, not the rectum proper."
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "Colorectal cancer becomes more common with age and affects men and women, with higher rates in high-income countries but rising incidence in East Africa. In Kenya and neighbouring countries, many patients present late with advanced or metastatic disease because of limited access to screening and diagnostic services.",
+   "b": [
+    "Risk increases sharply after age 50, though younger patients are increasingly seen.",
+    "A personal history of adenomatous polyps raises future cancer risk.",
+    "Longstanding ulcerative colitis or Crohn colitis increases risk after about eight to ten years of disease.",
+    "A family history of colorectal cancer, especially in a first-degree relative under age 60, is important.",
+    "Hereditary syndromes such as Lynch syndrome and familial adenomatous polyposis confer high lifetime risk.",
+    "Obesity, smoking, heavy alcohol use, and diets low in fibre and high in processed meat are modifiable risks."
+   ]
+  },
+  {
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "The tumour usually arises from glandular epithelial cells through a sequence of increasingly abnormal adenomatous polyps. The serrated pathway is an alternative route involving serrated polyps with BRAF or KRAS changes and CpG island methylation.",
+   "b": [
+    "Adenomatous polyps are the main precursor and are classified as tubular, tubulovillous, or villous.",
+    "Villous adenomas carry a higher malignant potential than tubular adenomas.",
+    "Sessile serrated lesions can progress through the serrated pathway to carcinoma.",
+    "Dysplasia grades range from low-grade to high-grade before invasive cancer develops.",
+    "The adenoma-carcinoma sequence may take ten to fifteen years in average-risk patients.",
+    "Inflammatory bowel disease can lead to cancer through flat dysplasia without a visible polyp."
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "Colorectal cancer develops through accumulated genetic and epigenetic changes that disrupt growth control, DNA repair, and cell death. Key pathways include chromosomal instability, microsatellite instability, and the serrated or CpG island methylator pathway.",
+   "b": [
+    "APC is an early tumour-suppressor gene commonly mutated in the conventional adenoma-carcinoma sequence.",
+    "KRAS mutations often occur in intermediate adenomas and predict resistance to anti-EGFR therapy.",
+    "TP53 loss is a late event associated with transition from adenoma to invasive carcinoma.",
+    "DNA mismatch-repair deficiency causes microsatellite instability and is characteristic of Lynch syndrome.",
+    "BRAF V600E mutation and CpG island methylation are typical of the serrated pathway.",
+    "Microsatellite-stable tumours are more common than microsatellite-unstable tumours in sporadic disease."
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Colorectal cancer is a malignant tumour of the colon or rectum. It usually begins as a dysplastic adenoma and progresses to invasive adenocarcinoma.",
+   "b": [
+    "Gross: exophytic fungating mass, annular napkin-ring lesion, or flat ulcerated plaque in the bowel wall.",
+    "Microscopy: malignant gland-forming cells invading through the muscularis mucosa into deeper layers.",
+    "Adenocarcinoma is the commonest histological type; mucinous and signet-ring variants occur less often.",
+    "Organs affected: colon, rectum, and potentially liver, lung, peritoneum and distant nodes.",
+    "Serrated pathway lesions show saw-toothed crypt architecture and may progress without a classic adenoma.",
+    "Tumour grade reflects gland formation: well, moderately or poorly differentiated."
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "Symptoms depend on tumour site and whether it obstructs, bleeds or spreads. Right-sided lesions often bleed silently; left-sided lesions more often obstruct.",
+   "b": [
+    "Change in bowel habit lasting more than a few weeks, especially new constipation or diarrhoea.",
+    "Visible or occult rectal bleeding, often mixed with stool.",
+    "Iron-deficiency anaemia from chronic blood loss, causing fatigue and pallor.",
+    "Colicky abdominal pain and distension from partial luminal obstruction.",
+    "Tenodesmus and rectal mucus discharge are typical of rectal tumours.",
+    "General features include weight loss, anorexia and palpable hepatomegaly from liver metastases."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Local invasion crosses the bowel wall into pericolonic fat and adjacent organs. Lymphatic and haematogenous routes determine metastatic pattern.",
+   "b": [
+    "Direct spread through serosa invades bladder, uterus, small bowel or abdominal wall.",
+    "Lymphatic spread follows mesenteric vessels to regional lymph nodes.",
+    "Blood spread via the portal vein most often seeds the liver.",
+    "Usual metastatic sites: liver, lung, peritoneum, distant lymph nodes and bone.",
+    "Rectal tumours may spread to presacral nodes and invade prostate, vagina or seminal vesicles.",
+    "Peritoneal seeding can cause ascites and carcinomatosis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis requires histology from endoscopy; imaging defines stage and spread. CEA supports prognosis and follow-up but is not a screening test.",
+   "b": [
+    "Colonoscopy is the definitive test and allows biopsy of suspicious lesions.",
+    "CT staging identifies resectable disease and distant metastases.",
+    "CEA is not diagnostic alone because benign disease can raise it.",
+    "Iron studies and blood count quantify chronic gastrointestinal blood loss.",
+    "Staging uses tumour depth, nodal status and distant metastasis."
    ],
    "t": [
     {
-     "a": "Colonoscopy",
-     "b": "Does the lesion have malignant features and can tissue be obtained? Positive biopsy confirms cancer."
+     "a": "Colonoscopy with biopsy",
+     "b": "Answers whether a lesion is malignant; biopsy showing invasive adenocarcinoma confirms diagnosis."
     },
     {
-     "a": "CT abdomen/pelvis",
-     "b": "Is there local invasion or distant metastasis? Detects stage‑defining spread."
+     "a": "CT thorax, abdomen and pelvis",
+     "b": "Answers stage and metastatic disease; liver or lung lesions suggest spread."
+    },
+    {
+     "a": "CEA blood test",
+     "b": "Answers baseline tumour burden; rising levels suggest recurrence or metastatic disease."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Answers anaemia severity; low haemoglobin and microcytosis support chronic blood loss."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Answers possible liver involvement; raised alkaline phosphatase may indicate metastases."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging follows the AJCC TNM system, guiding treatment intensity.",
+   "h": "Differential diagnosis",
+   "p": "Colorectal cancer must be distinguished from other causes of bowel bleeding, obstruction, and anaemia. A careful history and examination separate malignant from benign disease.",
    "b": [
-    "T: depth of wall invasion.",
-    "N: regional lymph‑node involvement.",
-    "M: distant metastasis (liver, lung)."
+    "Diverticular disease causes painless bleeding and left iliac fossa pain without weight loss or iron-deficiency anaemia.",
+    "Inflammatory bowel disease causes chronic bloody diarrhoea and mucus, usually with a long symptom history.",
+    "Haemorrhoids cause bright red blood on toilet paper after defecation, not mixed blood or change in bowel habit.",
+    "Ischaemic colitis presents with sudden crampy abdominal pain and bloody diarrhoea in older patients with vascular disease.",
+    "Colorectal lymphoma can mimic cancer but is less common and often presents with systemic symptoms.",
+    "Large benign adenomas may bleed and obstruct but histology shows no invasion."
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "TNM staging describes tumour depth, nodal spread, and distant metastases. Stage determines whether treatment is surgery alone or needs adjuvant therapy.",
+   "b": [
+    "T describes how far the tumour grows through the bowel wall layers.",
+    "N describes spread to regional lymph nodes; N0 means none, N1 means one to three nodes.",
+    "M describes distant metastases; M1 means disease outside the pelvis and liver bed.",
+    "Stage I is confined to the wall; Stage II penetrates the wall without nodes.",
+    "Stage III has regional node involvement; Stage IV has distant metastases.",
+    "Grade describes differentiation: well, moderate, or poor; poor grade worsens prognosis."
+   ]
+  },
+  {
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Localised disease is treated by surgical resection with clear margins and adequate lymph node clearance. Advanced disease needs systemic therapy and sometimes radiotherapy.",
+   "b": [
+    "Stage I and II: right hemicolectomy, left hemicolectomy, or anterior resection depending on tumour site.",
+    "Stage II with high-risk features such as poor differentiation or lymphovascular invasion may receive adjuvant chemotherapy.",
+    "Stage III: surgery followed by oxaliplatin-based adjuvant chemotherapy such as CAPOX or FOLFOX.",
+    "Rectal cancer may receive neoadjuvant radiotherapy with or without chemotherapy before total mesorectal excision.",
+    "Stage IV resectable liver or lung metastases may be removed in a multidisciplinary plan plus systemic therapy.",
+    "Unresectable metastatic disease receives palliative chemotherapy such as FOLFOX or FOLFIRI, with targeted agents based on RAS status."
+   ]
+  },
+  {
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Oxaliplatin and fluoropyrimidines damage DNA and stop cancer cell division. Irinotecan blocks topoisomerase I and causes delayed diarrhoea.",
+   "b": [
+    "Oxaliplatin forms platinum-DNA crosslinks, preventing replication; cumulative dose causes peripheral neuropathy.",
+    "Fluoropyrimidines inhibit thymidylate synthase after intracellular activation; dihydropyrimidine dehydrogenase deficiency increases toxicity.",
+    "Irinotecan is a prodrug activated by carboxylesterase to SN-38; it inhibits topoisomerase I.",
+    "Bevacizumab blocks vascular endothelial growth factor, reducing tumour blood supply; monitor for bleeding and hypertension.",
+    "Cetuximab blocks epidermal growth factor receptor and works only in RAS wild-type tumours; monitor for rash and infusion reactions.",
+    "Monitor blood counts, liver and kidney function, neuropathy, diarrhoea, and hand-foot syndrome during treatment."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Colorectal cancer can block the bowel, bleed into the bowel wall or bloodstream, or spread to distant organs. Some problems need urgent treatment to prevent death or permanent organ damage.",
+   "b": [
+    "Large bowel obstruction causes colicky pain, abdominal distension, vomiting and no flatus or stool; left-sided tumours obstruct more often.",
+    "Obstruction may lead to perforation, peritonitis and sepsis; look for rigidity, guarding and rebound tenderness.",
+    "Chrmic tumour bleeding causes iron-deficiency anaemia; acute bleeding can cause hypovolaemic shock.",
+    "Carcinoembryonic antigen rises with tumour burden but is not diagnostic alone; use it to track recurrence after treatment.",
+    "Liver metastases cause right upper quadrant pain, hepatomegaly and jaundice; lung metastases cause cough or breathlessness.",
+    "Cancer-associated thrombosis may present as leg swelling or sudden breathlessness from pulmonary embolism."
    ],
    "t": [
     {
-     "a": "MRI pelvis (for rectal cancer)",
-     "b": "What is the T stage and circumferential resection margin? Determines need for neoadjuvant therapy."
+     "a": "CT chest, abdomen and pelvis",
+     "b": "shows local spread, liver or lung metastases and nodal involvement; guides resectability and staging."
     },
     {
-     "a": "Chest CT",
-     "b": "Is there pulmonary metastasis? Positive result upstages to stage IV."
+     "a": "Carcinoembryonic antigen blood test",
+     "b": "baseline before treatment and rising levels suggest recurrence; not used for screening because it lacks specificity."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most cases are sporadic, but several hereditary and environmental factors increase risk.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "Screening finds cancer or precancerous polyps before symptoms appear, improving cure chances. After treatment, regular review detects recurrence early when it may still be treatable.",
    "b": [
-    "Familial adenomatous polyposis (APC mutation).",
-    "Lynch syndrome (DNA‑mismatch repair defect).",
-    "Inflammatory bowel disease, especially ulcerative colitis.",
-    "Low‑fiber, high‑fat diet; obesity; smoking.",
-    "In low‑resource settings: schistosomiasis‑related colitis, chronic hookworm anemia."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms often develop slowly and may be mistaken for benign conditions.",
-   "b": [
-    "Change in bowel habit (diarrhoea or constipation) >4 weeks.",
-    "Occult or overt rectal bleeding.",
-    "Unexplained iron‑deficiency anaemia.",
-    "Abdominal pain or weight loss."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "A stepwise approach balances diagnostic yield with resource availability.",
-   "b": [
-    "Stool guaiac test for occult blood when endoscopy is delayed.",
-    "Carcinoembryonic antigen (CEA) for baseline and monitoring."
+    "Average-risk screening starts at age 45 to 50 using stool tests or colonoscopy; high-risk groups start earlier.",
+    "Surveillance colonoscopy after polypectomy depends on polyp number, size and histology; intervals range from one to ten years.",
+    "Family history of colorectal cancer in a first-degree relative under age 60 increases risk and shortens screening intervals.",
+    "Longstanding ulcerative colitis raises cancer risk after eight to ten years; begin surveillance colonoscopy around eight years.",
+    "Stage I disease has high cure rates with surgery alone; stage III needs adjuvant chemotherapy and has lower survival.",
+    "Stage IV disease is usually incurable; treatment aims to prolong life and control symptoms such as pain and obstruction."
    ],
    "t": [
     {
-     "a": "Stool guaiac",
-     "b": "If unavailable, proceed directly to imaging based on symptoms."
+     "a": "Faecal immunochemical test",
+     "b": "detects hidden blood in stool; a positive result requires colonoscopy to find the source."
     },
     {
-     "a": "CEA level",
-     "b": "What is the tumour burden and response to therapy? Rising CEA may indicate recurrence."
+     "a": "Colonoscopy with biopsy",
+     "b": "confirms cancer histologically and allows removal of precancerous polyps during the same procedure."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Complications can be life‑threatening and require urgent care.",
-   "b": [
-    "Intestinal obstruction.",
-    "Perforation with peritonitis.",
-    "Massive lower GI bleeding.",
-    "Liver metastasis causing hepatic failure."
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treatment is stage‑dependent and combines surgery, systemic therapy and supportive care.",
-   "b": [
-    "Early stage (I‑II): curative surgical resection (segmental colectomy or low anterior resection).",
-    "Stage III: surgery plus adjuvant fluoropyrimidine‑based chemotherapy (e.g., 5‑FU/capecitabine).",
-    "Stage IV: systemic chemotherapy (oxaliplatin‑based) ± targeted agents; surgery for isolated metastases.",
-    "Supportive: iron supplementation for anaemia, nutritional support, VTE prophylaxis."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Long‑term surveillance reduces mortality and catches metachronous lesions.",
-   "b": [
-    "Colonoscopy at 1 year post‑resection, then every 3‑5 years.",
-    "Serial CEA every 3–6 months for 2 years, then annually.",
-    "Lifestyle: high‑fiber diet, regular exercise, limit alcohol and tobacco."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic colorectal cancer clinically or endoscopically.",
-   "b": [
-    "Diverticulitis with mass‑like inflammation.",
-    "Ischemic colitis causing ulcerated lesions.",
-    "Inflammatory bowel disease strictures."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain findings may be falsely reassuring.",
-   "b": [
-    "Normal CEA does not exclude disease, especially early stage.",
-    "Negative stool guaiac can occur with right‑sided tumours that bleed intermittently.",
-    "CT may miss small peritoneal implants; consider MRI or PET if suspicion remains."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain with distension (possible obstruction or perforation).",
-  "Profuse rectal bleeding or melena.",
-  "Rapidly worsening anaemia or weakness."
+  "Blood mixed with stool or black tarry stools",
+  "Persistent change in bowel habit lasting more than six weeks",
+  "Unexplained weight loss with fatigue and pallor",
+  "Severe abdominal pain with vomiting and inability to pass stool",
+  "Visible abdominal swelling with absent bowel sounds"
  ],
  "faq": [
   {
-   "q": "Why is colonoscopy preferred over CT for diagnosis?",
-   "a": "It allows direct visualisation, biopsy, and therapeutic polypectomy, which imaging cannot provide."
+   "q": "What is colorectal cancer?",
+   "a": "A malignant tumour usually arising from an adenomatous polyp in the colon or rectum."
   },
   {
-   "q": "Can a normal CEA rule out recurrence?",
-   "a": "No; CEA is useful for trend monitoring but not 100% sensitive, especially in early recurrence."
+   "q": "Which test confirms the diagnosis?",
+   "a": "Colonoscopy with biopsy of the lesion and histopathological examination."
   },
   {
-   "q": "What is the role of oxaliplatin in treatment?",
-   "a": "Oxaliplatin combined with fluoropyrimidines improves survival in stage III/IV disease but can cause peripheral neuropathy."
+   "q": "Why is CEA measured?",
+   "a": "To establish a baseline before treatment and to monitor for recurrence after therapy."
   }
  ],
  "exam": [
-  "Describe the AJCC TNM criteria for colorectal cancer and how they influence treatment choices.",
-  "List the major hereditary syndromes associated with colorectal cancer and the screening recommendations for each.",
-  "Explain the management steps for a patient presenting with obstructive colorectal cancer."
+  "What are the common presenting symptoms of colorectal cancer? — Change in bowel habit, rectal bleeding, iron-deficiency anaemia, abdominal pain, and weight loss.",
+  "Which investigation confirms the diagnosis? — Colonoscopy with biopsy of the visible lesion.",
+  "What staging scan is used before treatment? — CT scan of the chest, abdomen, and pelvis.",
+  "How is stage I or II disease treated? — Surgical resection such as right hemicolectomy, left hemicolectomy, or anterior resection.",
+  "When is adjuvant chemotherapy added for stage II disease? — When high-risk features such as poor differentiation or lymphovascular invasion are present.",
+  "What is the standard treatment for stage III disease? — Surgical resection followed by oxaliplatin-based adjuvant chemotherapy.",
+  "How is resectable stage IV disease managed? — Multidisciplinary approach including resection of metastases plus systemic therapy.",
+  "Why is RAS status checked before anti-EGFR therapy? — Cetuximab or panitumumab is effective only in RAS wild-type tumours.",
+  "What complication is more common with left-sided tumours? — Large bowel obstruction causing distension, vomiting, and absence of flatus.",
+  "What surveillance is recommended for longstanding ulcerative colitis? — Regular colonoscopy with biopsies because chronic inflammation increases cancer risk."
+ ],
+ "mcqs": [
+  {
+   "q": "A 68-year-old man presents with a three-month change in bowel habit to looser stools, visible rectal bleeding, and fatigue. Examination shows pallor and no abdominal mass. Which investigation is most appropriate to establish the diagnosis?",
+   "o": [
+    "CT colonography",
+    "Faecal immunochemical test",
+    "Flexible sigmoidoscopy",
+    "Colonoscopy with biopsy",
+    "CEA blood test"
+   ],
+   "a": 3,
+   "e": "Colonoscopy with biopsy allows direct visualisation and histological confirmation of colorectal cancer. CT colonography is an alternative when colonoscopy is unsuitable but does not provide tissue. Faecal immunochemical test is a screening tool, not diagnostic. Flexible sigmoidoscopy may miss proximal lesions. CEA is not a diagnostic test."
+  },
+  {
+   "q": "A 62-year-old woman has a biopsy-proven adenocarcinoma in the ascending colon. CT shows the tumour invades the muscularis propria with no regional lymph nodes and no distant metastases. Which stage is this?",
+   "o": [
+    "Stage I",
+    "Stage II",
+    "Stage III",
+    "Stage IV",
+    "Cannot be determined"
+   ],
+   "a": 0,
+   "e": "Tumour invasion into the muscularis propria without nodal or distant spread corresponds to stage I colorectal cancer. Stage II requires invasion through the muscularis propria into subserosa or beyond without nodes. Stage III requires nodal involvement. Stage IV requires distant metastases."
+  },
+  {
+   "q": "A 55-year-old man with longstanding ulcerative colitis asks about colorectal cancer surveillance. Which feature increases his risk of colorectal cancer?",
+   "o": [
+    "Disease duration less than five years",
+    "Proctitis only",
+    "Primary sclerosing cholangitis",
+    "Well-controlled inflammation",
+    "Female sex"
+   ],
+   "a": 2,
+   "e": "Primary sclerosing cholangitis is an independent risk factor for colorectal cancer in ulcerative colitis. Risk rises with longer disease duration, extensive colonic involvement, and uncontrolled inflammation. Proctitis only carries lower risk. Female sex is not an established independent risk factor."
+  },
+  {
+   "q": "A 70-year-old woman has a left-sided colorectal cancer causing obstructive symptoms. Which complication is most directly related to tumour location?",
+   "o": [
+    "Right iliac fossa mass",
+    "Large bowel obstruction",
+    "Upper gastrointestinal bleeding",
+    "Jaundice",
+    "Ascites"
+   ],
+   "a": 1,
+   "e": "Left-sided colonic tumours more commonly cause large bowel obstruction because the lumen is narrower and stool is semi-solid. Right-sided lesions more often present with anaemia or a right iliac fossa mass. Upper gastrointestinal bleeding, jaundice, and ascites are not typical direct complications."
+  },
+  {
+   "q": "A 65-year-old man undergoes anterior resection for stage II rectal cancer with no high-risk features. Which adjuvant treatment is recommended?",
+   "o": [
+    "Oxaliplatin-based chemotherapy",
+    "Radiotherapy alone",
+    "No adjuvant therapy",
+    "Cetuximab",
+    "Bevacizumab"
+   ],
+   "a": 2,
+   "e": "Stage II colorectal cancer without high-risk features does not require adjuvant chemotherapy. High-risk features include poor differentiation, lymphovascular invasion, inadequate nodal sampling, perforation, or positive margins. Oxaliplatin-based chemotherapy is for stage III. Cetuximab and bevacizumab are used in selected metastatic disease."
+  },
+  {
+   "q": "A 72-year-old man with metastatic colorectal cancer is being considered for cetuximab. Which tumour characteristic determines eligibility?",
+   "o": [
+    "Tumour location in the rectum",
+    "RAS wild-type status",
+    "Presence of liver metastases only",
+    "Poor differentiation",
+    "Elevated CEA"
+   ],
+   "a": 1,
+   "e": "Cetuximab is an EGFR inhibitor effective only in RAS wild-type metastatic colorectal cancer. RAS mutant tumours do not benefit. Tumour location, presence of liver metastases, differentiation, and CEA level do not determine cetuximab eligibility."
+  },
+  {
+   "q": "A 68-year-old man presents with change in bowel habit, rectal bleeding and iron-deficiency anaemia. Colonoscopy shows a fungating mass in the sigmoid colon. Biopsy confirms adenocarcinoma. What is the next best step for staging?",
+   "o": [
+    "CEA only",
+    "CT chest, abdomen and pelvis",
+    "MRI brain",
+    "Abdominal ultrasound",
+    "Barium enema"
+   ],
+   "a": 1,
+   "e": "CT chest, abdomen and pelvis gives nodal and distant disease information. CEA alone does not stage. MRI brain and ultrasound are not standard initial staging. Barium enema is not used after biopsy-proven cancer."
+  },
+  {
+   "q": "A 62-year-old woman has a T3N0M0 rectal adenocarcinoma, 6 cm from the anal verge, with no high-risk features. What is the definitive treatment?",
+   "o": [
+    "Anterior resection alone",
+    "Anterior resection plus adjuvant chemotherapy",
+    "Abdominoperineal resection alone",
+    "Local excision alone",
+    "Palliative radiotherapy"
+   ],
+   "a": 0,
+   "e": "Stage II rectal cancer without high-risk features is treated by surgical resection. Adjuvant chemotherapy is reserved for high-risk features. Local excision is inadequate for T3 disease."
+  },
+  {
+   "q": "A 58-year-old man has stage III colon cancer after right hemicolectomy. Which adjuvant regimen is standard?",
+   "o": [
+    "Oxaliplatin-based chemotherapy",
+    "Radiotherapy alone",
+    "Hormonal therapy",
+    "Immunotherapy alone",
+    "Best supportive care only"
+   ],
+   "a": 0,
+   "e": "Stage III colon cancer is treated with surgery plus adjuvant oxaliplatin-based chemotherapy. Radiotherapy is not standard for colon cancer. Hormonal therapy and immunotherapy are not routine."
+  },
+  {
+   "q": "A 70-year-old woman has metastatic colorectal cancer and is being considered for anti-angiogenic therapy. Which factor determines eligibility for cetuximab?",
+   "o": [
+    "RAS wild-type tumour",
+    "RAS-mutant tumour",
+    "Tumour location only",
+    "Age over 65",
+    "CEA level"
+   ],
+   "a": 0,
+   "e": "Cetuximab is effective only in RAS wild-type metastatic colorectal cancer. RAS-mutant tumours do not respond. Age, location and CEA do not determine cetuximab eligibility."
+  },
+  {
+   "q": "A 45-year-old with longstanding ulcerative colitis is undergoing colorectal cancer surveillance. What is the key risk factor for cancer in this patient?",
+   "o": [
+    "Duration and extent of colitis",
+    "Recent antibiotic use",
+    "Iron supplementation",
+    "Dairy intake",
+    "Family history of breast cancer"
+   ],
+   "a": 0,
+   "e": "Longstanding and extensive ulcerative colitis increases colorectal cancer risk through chronic inflammation. Antibiotic use, iron, dairy and breast cancer family history are not key drivers."
+  },
+  {
+   "q": "A 65-year-old man with left-sided colon cancer presents with vomiting, abdominal distension and absent bowel sounds. What complication is most likely?",
+   "o": [
+    "Acute large bowel obstruction",
+    "Appendicitis",
+    "Cholecystitis",
+    "Perforated peptic ulcer",
+    "Urinary retention"
+   ],
+   "a": 0,
+   "e": "Left-sided colonic tumours commonly cause acute large bowel obstruction with vomiting, distension and absent bowel sounds. The other diagnoses do not fit the colonic lesion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 65-year-old man presents with a change in bowel habit and rectal bleeding. List four key clinical features of colorectal cancer.",
+   "marks": 5,
+   "answer": "Change in bowel habit; rectal bleeding; iron-deficiency anaemia; abdominal pain; weight loss; palpable abdominal or rectal mass; tenesmus; obstruction."
+  },
+  {
+   "q": "Name the two main investigations used to diagnose and stage colorectal cancer.",
+   "marks": 5,
+   "answer": "Colonoscopy with biopsy for histological diagnosis; CT thorax, abdomen and pelvis for staging; baseline carcinoembryonic antigen measurement."
+  },
+  {
+   "q": "A patient has a T3 N0 M0 rectal adenocarcinoma. What is the stage and initial treatment?",
+   "marks": 5,
+   "answer": "Stage II. Surgical resection, usually anterior resection for rectal cancer. Adjuvant therapy only if high-risk features such as poor differentiation or lymphovascular invasion are present."
+  },
+  {
+   "q": "A patient has stage III colon cancer after resection. What adjuvant treatment is indicated?",
+   "marks": 5,
+   "answer": "Adjuvant oxaliplatin-based chemotherapy, such as CAPOX or FOLFOX, after surgical resection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss colorectal cancer under the headings: causes and risk factors, pathogenesis, clinical features, investigations, management by stage, and complications.",
+   "marks": 20,
+   "answer": "**Causes and risk factors (4 marks)** Most colorectal cancers are adenocarcinomas. Risk increases with age, family history, hereditary syndromes, previous adenomatous polyps, longstanding ulcerative colitis, obesity, smoking, alcohol and dietary factors. **Pathogenesis (4 marks)** Tumours usually arise from dysplastic adenomas through the adenoma-carcinoma sequence or through serrated pathways. Accumulated genetic mutations lead to uncontrolled growth, local invasion, lymphatic spread and distant metastasis, most often to liver and lung. **Clinical features (4 marks)** Change in bowel habit, rectal bleeding, iron-deficiency anaemia, abdominal pain, weight loss, anorexia, tenesmus and a palpable abdominal or rectal mass. Left-sided lesions may cause obstruction with distension, vomiting and absent flatus. **Investigations (4 marks)** Colonoscopy with biopsy establishes histology. CT thorax, abdomen and pelvis stages disease. Baseline carcinoembryonic antigen is measured. Full blood count assesses anaemia and iron studies assess deficiency. **Management by stage (4 marks)** Stage I and II: surgical resection, right or left hemicolectomy or anterior resection. Adjuvant therapy only for high-risk features. Stage III: surgery plus adjuvant oxaliplatin-based chemotherapy. Stage IV: resectable metastases managed by a multidisciplinary team with metastasectomy and systemic therapy; unresectable disease receives palliative systemic therapy. **Complications (4 marks)** Bowel obstruction, perforation, bleeding, anaemia, cachexia, lymphatic and distant metastasis, recurrence after treatment, and treatment-related toxicity from chemotherapy or radiotherapy."
+  }
  ],
  "related": [
-  "Colorectal polyps",
-  "Inflammatory bowel disease",
-  "Hereditary non‑polyposis colorectal cancer (Lynch syndrome)",
+  "Adenomatous polyp",
+  "Ulcerative colitis",
+  "Lynch syndrome",
   "Familial adenomatous polyposis",
-  "Colorectal cancer screening",
+  "Carcinoembryonic antigen",
+  "Large bowel obstruction",
   "Liver metastasis",
-  "Chemotherapy regimens for gastrointestinal cancers"
+  "Stomas"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
