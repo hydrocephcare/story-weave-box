@@ -529,5 +529,481 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "In plain language: the doctor asks about thirst, passing urine often, weight change, infections, blurred vision, foot sores, and medicines, then checks the whole body for signs of diabetes and its complications. For the student: this section gives a focused history and a stepwise examination. Each named sign is described by how to elicit it, what a positive result suggests, and what the bedside finding cannot tell you.",
+    "b": [
+     "Ask about polyuria, polydipsia, nocturia, unexplained weight loss, blurred vision, recurrent infections, poor wound healing, tingling or numbness in feet, and foot ulcers.",
+     "Ask about diet, physical activity, alcohol, smoking, family history of diabetes, previous gestational diabetes, and medicines such as steroids or thiazides.",
+     "Check weight, height, waist circumference, blood pressure in both arms when possible, and body mass index if scales are available.",
+     "Examine the eyes for visual acuity and any obvious cataract or retinal abnormality using a torch or ophthalmoscope if available.",
+     "Examine the abdomen for organomegaly and the skin for acanthosis nigricans, infections, and insulin injection-site changes.",
+     "A bedside examination can suggest complications but cannot measure glucose control, kidney function, or retinal damage without laboratory and special tests."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In plain language: blood and urine tests show whether glucose is high, how well it has been controlled over weeks, and whether the kidneys or urine are affected. For the student: the table lists each test, the clinical question it answers, and how to interpret common results, including what to do when the test is not available.",
+    "t": [
+     {
+      "a": "Random plasma glucose",
+      "b": "Answers: is glucose high now? Diabetes suggested at 200 or more with symptoms; confirm with a second test on another day unless the patient is clearly unwell."
+     },
+     {
+      "a": "Fasting plasma glucose",
+      "b": "Answers: is fasting glucose abnormal? Diabetes at 126 or more; normal below 100; impaired fasting glucose 100 to 125. Repeat to confirm."
+     },
+     {
+      "a": "HbA1c",
+      "b": "Answers: what has average glucose been over about 2 to 3 months? Diabetes at 6.5 percent or more; confirm unless clinical features and glucose are clearly diagnostic. Not reliable in anaemia, haemoglobin variants, recent transfusion, or kidney failure."
+     },
+     {
+      "a": "Urine dipstick for glucose and ketones",
+      "b": "Answers: is glucose or ketones present in urine? Glucose is not diagnostic; ketones suggest insulin deficiency or starvation but do not by themselves diagnose ketoacidosis."
+     },
+     {
+      "a": "Serum creatinine and estimated GFR",
+      "b": "Answers: how well are the kidneys working? Creatinine rises and eGFR falls in diabetic kidney disease; interpret with age, sex, and body size."
+     },
+     {
+      "a": "Blood gas and electrolytes",
+      "b": "Answers: is there ketoacidosis or hyperosmolar state? Low pH, low bicarbonate, and ketones suggest diabetic ketoacidosis; very high glucose with normal pH and no ketones suggests hyperosmolar hyperglycaemic state."
+     },
+     {
+      "a": "When a test is unavailable",
+      "b": "Use clinical judgement, repeat bedside glucose if possible, treat according to severity, and refer for laboratory confirmation when safe."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "In plain language: diabetes is diagnosed when blood glucose or HbA1c is above set limits on testing, usually confirmed on a separate day unless symptoms are obvious. Severity is described by control, complications, and whether the patient is in an acute crisis.",
+    "b": [
+     "Diagnose diabetes with fasting plasma glucose 126 or more, random plasma glucose 200 or more with symptoms, two-hour oral glucose tolerance test 200 or more, or HbA1c 6.5 percent or more.",
+     "Confirm a positive result with a repeat test on another day unless there are clear symptoms and untreated hyperglycaemia.",
+     "Classify diabetes as type 1, type 2, gestational, or other specific types based on age, onset, weight, insulin requirement, and clinical context.",
+     "Describe glycaemic control using HbA1c targets individualised to age, hypoglycaemia risk, pregnancy, and complications; no single target fits all patients.",
+     "Stage diabetic kidney disease by urine albumin-creatinine ratio and estimated GFR, and stage retinopathy by retinal examination when available.",
+     "Severity is increased by ketoacidosis, hyperosmolar hyperglycaemic state, severe hypoglycaemia, infection, or acute organ failure.",
+     "Gestational diabetes is diagnosed using pregnancy glucose testing criteria and managed to reduce risks to mother and baby."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "In plain language: several illnesses can mimic diabetes by causing thirst, passing urine often, weight loss, or high glucose readings. For the student: the table helps separate true diabetes mellitus from conditions that look similar at the bedside.",
+    "t": [
+     {
+      "a": "Diabetes insipidus",
+      "b": "Points to it: very large volumes of dilute urine with thirst but normal blood glucose and no glycosuria. Separate by checking plasma glucose and urine osmolality."
+     },
+     {
+      "a": "Stress hyperglycaemia",
+      "b": "Points to it: high glucose during acute illness that falls as the illness improves. Separate by repeating HbA1c or glucose after recovery."
+     },
+     {
+      "a": "Steroid-induced hyperglycaemia",
+      "b": "Points to it: glucose rises during glucocorticoid treatment. Separate by reviewing medicines and re-testing after steroids are stopped."
+     },
+     {
+      "a": "Renal glycosuria",
+      "b": "Points to it: glucose in urine with normal blood glucose. Separate by measuring plasma glucose; kidney threshold is low but blood glucose is normal."
+     },
+     {
+      "a": "Hyperthyroidism",
+      "b": "Points to it: weight loss, thirst, and polyuria with tachycardia and tremor. Separate by thyroid function tests; glucose may be mildly high but diabetes criteria are not met."
+     }
+    ]
+   },
+   {
+    "h": "Exam-style clinical reasoning questions",
+    "p": "These questions test interpretation and decisions rather than definitions. Each is hypothetical and for exam preparation only.",
+    "b": [
+     "A 7-year-old child presents with polyuria, polydipsia, weight loss, blood glucose 20 mmol/L, and urine ketones. What is the most likely diagnosis and what immediate complication must be excluded?",
+     "A 55-year-old man with type 2 diabetes has blood pressure 150/95 mmHg and persistent microalbuminuria. Which class of antihypertensive is often preferred and why?",
+     "A patient on insulin develops sweating, tremor, and confusion. What is the likely cause and what is the first bedside check?",
+     "A patient with long-standing diabetes has a painless foot ulcer with reduced sensation. What examination finding supports neuropathic rather than ischaemic ulceration?",
+     "A patient with diabetes has blurred vision and retinal haemorrhages on examination. What complication is suggested and what specialist referral is needed?",
+     "An adult with newly diagnosed diabetes has a random glucose of 22 mmol/L but no symptoms. Can diabetes be diagnosed from this single result?",
+     "A patient with diabetes and pneumonia has glucose 30 mmol/L, pH 7.28, bicarbonate 16, and urine ketones positive. What acute complication is likely?",
+     "An older patient with type 2 diabetes has glucose 38 mmol/L, dry mucous membranes, confusion, and no ketones. What condition should be suspected?",
+     "A pregnant woman has fasting glucose 6.0 mmol/L and two-hour glucose 9.0 mmol/L. How might gestational diabetes be considered in this setting?",
+     "A patient with diabetes has reduced vibration sense at the toes and absent ankle jerks. What complication does this suggest and what foot-care advice is important?"
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "In plain words: treatment starts with checking how high the sugar is and whether the person is acutely ill, then choosing tablets or insulin, adding lifestyle support, and checking regularly so treatment can be stepped up or referred when needed. For students: this is a stepwise ladder from immediate stabilisation to long-term control, with drug choice guided by type of diabetes, complications, kidney function and availability.",
+    "b": [
+     "Check for emergencies first: diabetic ketoacidosis, hyperosmolar state, severe hypoglycaemia or infection; treat these before routine diabetes care.",
+     "Confirm type: type 1 needs lifelong insulin; type 2 usually starts with metformin unless contraindicated.",
+     "Start lifestyle support for everyone: regular meals, reduced sugary drinks and processed food, daily activity, weight reduction if overweight, and stopping smoking.",
+     "Add a second glucose-lowering drug if targets are not met; common classes are sulfonylureas, DPP-4 inhibitors, SGLT2 inhibitors and GLP-1 receptor agonists.",
+     "Use insulin when oral drugs fail, in pregnancy with poor control, severe illness, surgery, or significant kidney or liver failure.",
+     "Monitor with home glucose checks where available, HbA1c every three to six months, blood pressure, weight, foot examination and urine albumin yearly.",
+     "Escalate or refer for recurrent ketoacidosis, hypoglycaemia unawareness, foot ulcer, retinopathy, rising creatinine, pregnancy, or when multiple drugs fail."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "In plain words: every diabetes medicine can cause unwanted effects, some common and mild, others rare but serious; knowing them lets you prevent harm and act quickly. For students: match each adverse effect to the drug’s mechanism, check for interactions especially with HIV and TB medicines, and give clear sick-day rules.",
+    "b": [
+     "Metformin: nausea, diarrhoea, abdominal discomfort; rare lactic acidosis especially with kidney failure, severe illness or dehydration; stop during acute illness and review kidney function.",
+     "Sulfonylureas: hypoglycaemia and weight gain; treat low glucose with fast carbohydrate, then review dose and meal timing.",
+     "Insulin: hypoglycaemia, weight gain and injection-site lumps; teach recognition and treatment of low glucose and rotate injection sites.",
+     "SGLT2 inhibitors: genital infections, dehydration, rare euglycaemic ketoacidosis; advise hygiene, fluid intake and stopping during fasting or severe illness.",
+     "DPP-4 inhibitors: usually well tolerated; rare pancreatitis, stop if severe abdominal pain develops.",
+     "GLP-1 receptor agonists: nausea, vomiting, diarrhoea; rare pancreatitis and gallbladder disease; start low and increase gradually.",
+     "Interactions: rifampicin and some HIV medicines can lower glucose-lowering effect; beta-blockers can mask tremor and palpitations during hypoglycaemia.",
+     "Steroids raise blood glucose; anticipate higher insulin or tablet needs while the patient is on them."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "In plain words: high sugar over time damages eyes, kidneys, nerves, heart and feet; some problems need urgent hospital care, others need early specialist review to prevent permanent damage. For students: divide complications into acute metabolic emergencies and chronic microvascular and macrovascular disease, and know the red flags that require escalation.",
+    "b": [
+     "Diabetic ketoacidosis: nausea, vomiting, abdominal pain, deep fast breathing, fruity breath, confusion; treat as emergency with fluids, insulin and potassium monitoring.",
+     "Hyperosmolar state: extreme thirst, weakness, confusion, very high glucose, usually no ketones; emergency rehydration and careful insulin.",
+     "Severe hypoglycaemia: sweating, tremor, confusion, seizures or unconsciousness; give glucose immediately and review cause.",
+     "Foot ulcer or infection: painless ulcer, redness, swelling, foul smell or black tissue; urgent wound care, offloading and possible admission.",
+     "Vision loss: blurred vision, floaters or sudden loss; refer for retinal assessment.",
+     "Kidney disease: swelling, frothy urine, rising creatinine or persistent albuminuria; control blood pressure and glucose, review medicines.",
+     "Cardiovascular disease: chest pain, breathlessness, stroke symptoms; urgent assessment and secondary prevention.",
+     "Refer to specialist care for pregnancy, recurrent emergencies, kidney failure, advanced retinopathy or complex drug regimens."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "In plain words: other illnesses and everyday habits can make blood sugar harder to control, hide symptoms, or change which medicines are safe. For students: adjust targets and drug choice for HIV, tuberculosis, malnutrition, pregnancy, kidney or liver failure, alcohol, extreme age and interacting medicines or herbal products.",
+    "b": [
+     "HIV: some antiretrovirals cause insulin resistance and weight changes; check for drug interactions and monitor glucose more often.",
+     "Tuberculosis: rifampicin may reduce effectiveness of some glucose medicines; illness and poor appetite increase hypoglycaemia risk.",
+     "Malnutrition: low intake raises hypoglycaemia risk with sulfonylureas and insulin; use cautious dosing and frequent monitoring.",
+     "Pregnancy: tight targets reduce risk to mother and baby; insulin is preferred when tablets are unsafe or inadequate.",
+     "Kidney failure: metformin and some other drugs accumulate; avoid or adjust according to kidney function and avoid hypoglycaemia.",
+     "Liver failure: hypoglycaemia is more likely because glucose production falls; avoid sulfonylureas and monitor closely.",
+     "Alcohol: causes delayed hypoglycaemia, especially after drinking without food; warn patients and check glucose before bed.",
+     "Age extremes: children need insulin and growth monitoring; older adults have higher hypoglycaemia and fall risk, so set less strict targets.",
+     "Herbal remedies and some traditional medicines may interact with diabetes drugs or contain unknown sugar; ask specifically and advise caution."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "In plain words: children, pregnant women, older adults, people living with HIV and those in low-resource hospitals need tailored plans because their bodies, risks and available tests differ. For students: apply the same principles but adjust targets, monitoring and drugs to the context.",
+    "b": [
+     "Children and adolescents: almost always type 1 and need insulin; involve family, school and growth monitoring; watch for hypoglycaemia and ketoacidosis.",
+     "Pregnancy: screen for gestational diabetes, aim for tight glucose control, prefer insulin when needed, and plan delivery and postnatal follow-up.",
+     "Older adults: higher risk of hypoglycaemia, falls and frailty; set individualised glucose targets and simplify drug regimens.",
+     "People with HIV: screen for diabetes, manage antiretroviral interactions, and treat opportunistic infections that worsen control.",
+     "Low-resource settings: use clinical signs and urine tests when glucose meters or HbA1c are unavailable; prioritise insulin access, foot care and affordable medicines.",
+     "People with limited literacy: use pictures, teach-back and community health workers to explain insulin injection, hypoglycaemia and sick-day rules.",
+     "People with disability or visual impairment: adapt insulin devices, glucose monitoring and foot examination with caregiver support.",
+     "Post-transplant or steroid-induced diabetes: expect high glucose during steroid courses and taper treatment as steroids reduce."
+    ]
+   }
+  ],
+  "facts": [
+   "Diagnose diabetes with fasting plasma glucose 7.0 mmol/L or more, random plasma glucose 11.1 mmol/L or more with symptoms, or HbA1c 6.5% or more.",
+   "Confirm a single abnormal result with a repeat test on another day unless symptoms and hyperglycaemia are clear.",
+   "Impaired fasting glucose is fasting plasma glucose 6.1 to 6.9 mmol/L.",
+   "Target HbA1c for most non-pregnant adults is below 7.0%.",
+   "First-line drug for type 2 diabetes is metformin unless contraindicated.",
+   "Type 1 diabetes requires lifelong insulin.",
+   "Hypoglycaemia is blood glucose below 3.9 mmol/L.",
+   "Treat conscious hypoglycaemia with fast-acting carbohydrate, then slow-acting carbohydrate.",
+   "ACE inhibitors or ARBs are preferred in diabetes with urine albumin and hypertension.",
+   "Annual foot examination is recommended for all people with diabetes."
+  ],
+  "mnemonics": [
+   {
+    "n": "3Ps",
+    "t": "Polyuria, polydipsia, polyphagia: classic presenting symptoms of diabetes."
+   },
+   {
+    "n": "SICK DAYS",
+    "t": "Sick-day rules: continue insulin, monitor glucose and ketones, take fluids, seek help early."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define diabetes mellitus.",
+    "a": "A group of metabolic disorders characterised by chronic hyperglycaemia due to defects in insulin secretion, insulin action, or both.",
+    "hot": true
+   },
+   {
+    "q": "What are the diagnostic plasma glucose and HbA1c thresholds?",
+    "a": "Fasting plasma glucose 7.0 mmol/L or more, random plasma glucose 11.1 mmol/L or more with symptoms, or HbA1c 6.5% or more. Confirm with a repeat test on another day unless clinical hyperglycaemia is obvious.",
+    "hot": true
+   },
+   {
+    "q": "How does type 1 diabetes differ from type 2 diabetes?",
+    "a": "Type 1 is autoimmune beta-cell destruction causing absolute insulin deficiency. Type 2 is insulin resistance with progressive relative insulin deficiency.",
+    "hot": true
+   },
+   {
+    "q": "A patient has polyuria, polydipsia, weight loss and random glucose 15 mmol/L. What is the likely diagnosis and next step?",
+    "a": "Likely symptomatic diabetes. Confirm with repeat plasma glucose or HbA1c on another day, then assess for ketones and start management.",
+    "hot": true
+   },
+   {
+    "q": "A young thin patient has glucose 20 mmol/L, urine ketones and deep fast breathing. What is the diagnosis and immediate concern?",
+    "a": "Type 1 diabetes with diabetic ketoacidosis. Deep fast breathing is Kussmaul respiration from metabolic acidosis; this is an emergency.",
+    "hot": true
+   },
+   {
+    "q": "An older patient has glucose 35 mmol/L, dry mucous membranes, confusion and no ketones. What is the likely diagnosis?",
+    "a": "Hyperosmolar hyperglycaemic state, typically in type 2 diabetes with severe dehydration and no significant ketoacidosis.",
+    "hot": true
+   },
+   {
+    "q": "A patient on insulin has sweating, tremor and confusion. What should you do?",
+    "a": "Suspect hypoglycaemia. Check blood glucose; if low or cannot be checked immediately, give fast-acting carbohydrate if conscious, then reassess.",
+    "hot": true
+   },
+   {
+    "q": "Why is urine glucose alone not used to diagnose diabetes?",
+    "a": "Renal glucose threshold varies and may be normal or raised, so urine glucose can miss diabetes or be positive without diabetes."
+   },
+   {
+    "q": "How do you tell type 1 from type 2 diabetes at presentation?",
+    "a": "Type 1 is often younger, thinner, with rapid weight loss and ketosis; type 2 is often older, with obesity and gradual onset, but overlap occurs."
+   },
+   {
+    "q": "What is microalbuminuria and why does it matter in diabetes?",
+    "a": "Urinary albumin excretion above normal but below dipstick detection. It is an early marker of diabetic kidney disease and cardiovascular risk."
+   },
+   {
+    "q": "A 55-year-old woman with long-standing type 2 diabetes has severe epigastric pain after a fatty meal. Which mechanism most directly explains gallstone formation?",
+    "a": "Diabetes is associated with gallbladder hypomotility and altered bile composition, increasing cholesterol gallstone formation.",
+    "past": true
+   },
+   {
+    "q": "A 7-year-old girl with newly diagnosed diabetes has polyuria, polydipsia, glucose 20 mmol/L and marked glycosuria. Which statement is most likely true?",
+    "a": "She most likely has type 1 diabetes with absolute insulin deficiency and osmotic diuresis from glycosuria.",
+    "past": true
+   },
+   {
+    "q": "An elderly patient with adult-onset diabetes is admitted with severe pneumonia. Which complication would NOT be expected?",
+    "a": "Hypoglycaemia as the direct expected complication of pneumonia; infection usually causes hyperglycaemia through stress hormones.",
+    "past": true
+   },
+   {
+    "q": "Ellie, a 7-year-old girl, is newly diagnosed with diabetes. She drinks and urinates frequently, glucose 20 mmol/L and heavy glycosuria. What is the likely mechanism of polyuria?",
+    "a": "Filtered glucose exceeds tubular reabsorption, causing osmotic diuresis and water loss.",
+    "past": true
+   },
+   {
+    "q": "How is the genetic contribution to common type 2 diabetes best characterised?",
+    "a": "Polygenic and multifactorial, with many common variants each conferring small risk, modified by lifestyle and environment.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old man with type 2 diabetes and chronic kidney disease has persistent microalbuminuria. Which structural change accounts for this?",
+    "a": "Diffuse mesangial matrix expansion and thickening of the glomerular basement membrane increase albumin leakage.",
+    "past": true
+   },
+   {
+    "q": "A patient with type 2 diabetes has blood pressure 145/95 mmHg and microalbuminuria. Which hemodynamic alteration accelerates renal progression?",
+    "a": "Intraglomerular hypertension from afferent arteriolar dilation and efferent arteriolar constriction increases glomerular pressure.",
+    "past": true
+   },
+   {
+    "q": "An 8-year-old boy with type 1 diabetes has deep labored breathing, lethargy, glucose 28 mmol/L, pH 7.1 and bicarbonate 10 mEq/L. What is the diagnosis?",
+    "a": "Diabetic ketoacidosis with severe metabolic acidosis.",
+    "past": true
+   },
+   {
+    "q": "A patient with diabetes has high blood glucose. What is the expected effect on glycosylated hemoglobin?",
+    "a": "HbA1c rises because chronic hyperglycaemia increases irreversible glycation of haemoglobin.",
+    "past": true
+   },
+   {
+    "q": "A 55-year-old woman with type 2 diabetes has progressive proteinuria and biopsy shows nodular glomerulosclerosis. What is the primary biochemical driver?",
+    "a": "Chronic hyperglycaemia drives advanced glycation end-products, protein kinase C activation and hemodynamic stress causing mesangial expansion.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 55-year-old woman with long-standing type 2 diabetes presents with severe epigastric pain after a fatty meal. Which mechanism most directly explains gallstone formation?",
+    "o": [
+     "Increased bilirubin production from chronic haemolysis",
+     "Decreased gallbladder motility from autonomic neuropathy",
+     "Increased hepatic cholesterol secretion relative to bile salts",
+     "Pancreatic duct obstruction causing cholestasis"
+    ],
+    "a": 2,
+    "e": "Diabetes is associated with insulin resistance and increased hepatic cholesterol secretion, producing cholesterol-supersaturated bile and cholesterol gallstones.",
+    "past": true
+   },
+   {
+    "q": "A 7-year-old girl with newly diagnosed diabetes has blood glucose 20 mmol/L and marked glycosuria. Which statement is most likely true?",
+    "o": [
+     "She has insulin resistance from obesity",
+     "She has absolute insulin deficiency from autoimmune beta-cell destruction",
+     "She has gestational diabetes",
+     "Her glycosuria is due to a normal renal threshold"
+    ],
+    "a": 1,
+    "e": "A young child with classic hyperglycaemia and glycosuria most likely has type 1 diabetes from autoimmune beta-cell destruction.",
+    "past": true
+   },
+   {
+    "q": "An elderly patient with adult-onset diabetes is admitted with severe pneumonia. Which complication would NOT be expected?",
+    "o": [
+     "Diabetic ketoacidosis as the expected presentation",
+     "Increased infection risk from impaired immunity",
+     "Hyperglycaemia from stress hormones",
+     "Dehydration from fever and poor intake"
+    ],
+    "a": 0,
+    "e": "Severe pneumonia causes stress hyperglycaemia and worsens infection risk, but DKA is not the expected routine presentation in adult-onset type 2 diabetes.",
+    "past": true
+   },
+   {
+    "q": "A 52-year-old obese man is diagnosed with type 2 diabetes after screening. How is the genetic architecture best characterized?",
+    "o": [
+     "X-linked recessive inheritance",
+     "Single-gene autosomal dominant inheritance",
+     "Mitochondrial inheritance only",
+     "Polygenic with many common variants each contributing small risk"
+    ],
+    "a": 3,
+    "e": "Common type 2 diabetes is polygenic, with multiple susceptibility loci each adding modest risk, modified by lifestyle.",
+    "past": true
+   },
+   {
+    "q": "A 62-year-old man with type 2 diabetes and chronic kidney disease has persistent microalbuminuria. Which structural change accounts for this?",
+    "o": [
+     "Glomerular crescent formation",
+     "Acute tubular necrosis from hyperglycaemia",
+     "Diffuse mesangial matrix expansion and thickening of the glomerular basement membrane",
+     "Renal artery thrombosis"
+    ],
+    "a": 2,
+    "e": "Diabetic nephropathy shows mesangial expansion and basement-membrane thickening, increasing albumin leakage into urine.",
+    "past": true
+   },
+   {
+    "q": "A patient with diabetes has high blood glucose. What is the expected effect on glycosylated haemoglobin?",
+    "o": [
+     "It rises in proportion to average glucose over the preceding 8 to 12 weeks",
+     "It falls within 24 hours",
+     "It reflects only the fasting glucose of today",
+     "It is unaffected by blood glucose"
+    ],
+    "a": 0,
+    "e": "HbA1c reflects glycation of haemoglobin over the red-cell lifespan, roughly the previous 8 to 12 weeks.",
+    "past": true
+   },
+   {
+    "q": "A 55-year-old woman with type 2 diabetes and progressive proteinuria has biopsy showing diffuse mesangial matrix expansion and nodular glomerulosclerosis. What is the primary biochemical driver?",
+    "o": [
+     "Hyperlipidaemia alone",
+     "Chronic hyperglycaemia causing advanced glycation end-products and mesangial matrix expansion",
+     "Recurrent urinary tract infection",
+     "Hypertension alone"
+    ],
+    "a": 1,
+    "e": "Sustained hyperglycaemia drives advanced glycation end-products, mesangial expansion and nodular glomerulosclerosis (Kimmelstiel-Wilson lesions).",
+    "past": true
+   },
+   {
+    "q": "A 42-year-old man has weakness, hyperpigmentation, new diabetes, elevated serum iron and ferritin with low total iron-binding capacity. Which condition explains this?",
+    "o": [
+     "Pituitary failure",
+     "Autoimmune adrenal insufficiency",
+     "Chronic pancreatitis from alcohol",
+     "Hereditary haemochromatosis causing iron deposition in pancreas and skin"
+    ],
+    "a": 3,
+    "e": "Bronze diabetes from haemochromatosis results from iron deposition in the pancreas causing diabetes and in the skin causing hyperpigmentation.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 9-year-old boy presents with two weeks of polyuria, polydipsia, weight loss and fatigue. Random capillary glucose is 18 mmol/L and urine dipstick shows glucose 3+ and ketones 2+. He is alert and not dehydrated.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Type 1 diabetes mellitus with absolute insulin deficiency from autoimmune beta-cell destruction."
+     },
+     {
+      "q": "What is the immediate management priority?",
+      "a": "Confirm venous blood glucose and ketones, assess hydration and acid-base status, then start insulin and fluids according to local protocol; admit for monitoring."
+     },
+     {
+      "q": "What key education should the family receive before discharge?",
+      "a": "Home blood-glucose monitoring, insulin administration, recognition and treatment of hypoglycaemia, sick-day rules, and when to seek urgent care."
+     }
+    ]
+   },
+   {
+    "v": "A 58-year-old woman with known type 2 diabetes presents with a painless plantar foot ulcer under the first metatarsal head. The foot is warm, sensation is reduced to a monofilament, and there is no fever or spreading redness.",
+    "qs": [
+     {
+      "q": "What is the likely underlying problem?",
+      "a": "Diabetic peripheral neuropathy causing unperceived trauma, with a neuropathic foot ulcer."
+     },
+     {
+      "q": "What are three essential next steps?",
+      "a": "Clean and dress the ulcer, offload pressure from the foot, and check for infection, perfusion and glycaemic control; refer to a diabetic foot clinic if available."
+     },
+     {
+      "q": "Which finding would make this a red flag requiring urgent escalation?",
+      "a": "Fever, spreading cellulitis, deep ulcer exposing bone, foul discharge, or signs of sepsis and gangrene."
+     }
+    ]
+   },
+   {
+    "v": "A 65-year-old man with type 2 diabetes on insulin and metformin presents with sweating, tremor, confusion and blood glucose 2.6 mmol/L.",
+    "qs": [
+     {
+      "q": "What is the diagnosis?",
+      "a": "Severe hypoglycaemia, likely insulin-induced, with neuroglycopenic symptoms."
+     },
+     {
+      "q": "What is the first treatment if he can swallow safely?",
+      "a": "Give fast-acting carbohydrate such as glucose tablets or sweet drink, then recheck blood glucose after 15 minutes."
+     },
+     {
+      "q": "What should be done if he is unconscious or cannot swallow?",
+      "a": "Do not give anything by mouth; give glucagon if available or intravenous dextrose by trained staff, and seek emergency help."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Diagnosing diabetes from urine glucose alone; diagnosis requires plasma glucose or HbA1c thresholds.",
+   "Assuming all young patients have type 1 diabetes; consider type 2, monogenic diabetes and secondary causes in adolescents with obesity.",
+   "Calling every confused patient with high glucose DKA; check ketones and pH because hyperosmolar hyperglycaemic state can occur without ketosis.",
+   "Using HbA1c alone in conditions with abnormal red-cell turnover, such as anaemia, recent transfusion or haemoglobinopathy.",
+   "Forgetting to examine the feet at every diabetes visit; loss of sensation and foot ulcers are easily missed.",
+   "Stopping metformin in all renal impairment without checking estimated glomerular filtration rate and local guidance.",
+   "Missing infection as a trigger for poor glycaemic control; always look for pneumonia, urinary infection or sepsis.",
+   "Giving oral fluids or tablets to an unconscious hypoglycaemic patient; this risks aspiration."
+  ],
+  "exam": [
+   "Define diabetes mellitus. — A group of metabolic disorders characterised by chronic hyperglycaemia due to defects in insulin secretion, insulin action, or both.",
+   "What are the diagnostic plasma glucose and HbA1c thresholds? — Fasting plasma glucose 7.0 mmol/L or more, random plasma glucose 11.1 mmol/L or more with symptoms, or HbA1c 6.5% or more. Confirm with a repeat test on another day unless clinical hyperglycaemia is obvious.",
+   "How does type 1 diabetes differ from type 2 diabetes? — Type 1 is autoimmune beta-cell destruction causing absolute insulin deficiency. Type 2 is insulin resistance with progressive relative insulin deficiency.",
+   "A patient has polyuria, polydipsia, weight loss and random glucose 15 mmol/L. What is the likely diagnosis and next step? — Likely symptomatic diabetes. Confirm with repeat plasma glucose or HbA1c on another day, then assess for ketones and start management.",
+   "A young thin patient has glucose 20 mmol/L, urine ketones and deep fast breathing. What is the diagnosis and immediate concern? — Type 1 diabetes with diabetic ketoacidosis. Deep fast breathing is Kussmaul respiration from metabolic acidosis; this is an emergency.",
+   "An older patient has glucose 35 mmol/L, dry mucous membranes, confusion and no ketones. What is the likely diagnosis? — Hyperosmolar hyperglycaemic state, typically in type 2 diabetes with severe dehydration and no significant ketoacidosis.",
+   "A patient on insulin has sweating, tremor and confusion. What should you do? — Suspect hypoglycaemia. Check blood glucose; if low or cannot be checked immediately, give fast-acting carbohydrate if conscious, then reassess.",
+   "Why is urine glucose alone not used to diagnose diabetes? — Renal glucose threshold varies and may be normal or raised, so urine glucose can miss diabetes or be positive without diabetes.",
+   "How do you tell type 1 from type 2 diabetes at presentation? — Type 1 is often younger, thinner, with rapid weight loss and ketosis; type 2 is often older, with obesity and gradual onset, but overlap occurs.",
+   "What is microalbuminuria and why does it matter in diabetes? — Urinary albumin excretion above normal but below dipstick detection. It is an early marker of diabetic kidney disease and cardiovascular risk.",
+   "A 55-year-old woman with long-standing type 2 diabetes has severe epigastric pain after a fatty meal. Which mechanism most directly explains gallstone formation? — Diabetes is associated with gallbladder hypomotility and altered bile composition, increasing cholesterol gallstone formation.",
+   "A 7-year-old girl with newly diagnosed diabetes has polyuria, polydipsia, glucose 20 mmol/L and marked glycosuria. Which statement is most likely true? — She most likely has type 1 diabetes with absolute insulin deficiency and osmotic diuresis from glycosuria.",
+   "An elderly patient with adult-onset diabetes is admitted with severe pneumonia. Which complication would NOT be expected? — Hypoglycaemia as the direct expected complication of pneumonia; infection usually causes hyperglycaemia through stress hormones.",
+   "Ellie, a 7-year-old girl, is newly diagnosed with diabetes. She drinks and urinates frequently, glucose 20 mmol/L and heavy glycosuria. What is the likely mechanism of polyuria? — Filtered glucose exceeds tubular reabsorption, causing osmotic diuresis and water loss."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-28",
+  "checked": "2026-12-28"
+ }
 }

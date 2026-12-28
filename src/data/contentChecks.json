@@ -1315,23 +1315,16 @@
    "lastAttempt": "2026-11-18T10:05:03.691Z"
   },
   "hep-enceph": {
-   "hash": "a0901af7fadb",
-   "validated": false,
-   "high": 1,
+   "hash": "396dfe174dd3",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "IV lactulose does not exist and is not used clinically; lactulose is administered orally or rectally.",
-     "fix": "- **3**: Somnolence, confusion, inability to perform simple tasks — Oral or rectal lactulose, aggressive infection control"
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-28",
-   "repairStatus": "held",
-   "repairAttempts": 61,
-   "lastAttempt": "2026-12-28T12:17:14.455Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 62,
+   "lastAttempt": "2026-12-28T14:01:37.423Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1729,16 +1722,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "Cryptococcal meningitis, HIV‑related opportunistic infection ... CSF India‑ink positive, low opening pressure",
-     "problem": "Cryptococcal meningitis typically presents with a high opening pressure, not a low opening pressure.",
-     "fix": "Cryptococcal meningitis presents with an elevated opening pressure on lumbar puncture."
+     "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
+     "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid (CSF) opening pressure.",
+     "fix": "Cryptococcal meningitis characteristically presents with an elevated CSF opening pressure."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-28",
    "repairStatus": "held",
-   "repairAttempts": 59,
-   "lastAttempt": "2026-12-28T12:15:12.590Z"
+   "repairAttempts": 60,
+   "lastAttempt": "2026-12-28T14:00:19.030Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1863,40 +1856,46 @@
     {
      "severity": "high",
      "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching an efavirenz-based regimen to a protease-inhibitor-based regimen during rifampicin-based TB treatment is incorrect because rifampicin induces protease inhibitors, lowering their levels; instead, efavirenz is continued or dolutegravir-based ART is adjusted with a double dose.",
-     "fix": "Continue efavirenz or adjust dolutegravir dosing, avoiding unboosted or improperly boosted protease inhibitors with rifampicin."
+     "problem": "Rifampicin induces efavirenz, but standard guidelines recommend switching to a dolutegravir-based regimen with a double dose of dolutegravir or using a rifabutin substitute, rather than switching to a protease inhibitor which also interacts significantly with rifampicin.",
+     "fix": "Switch efavirenz to a dolutegravir-based regimen with an adjusted dolutegravir dose (or use an alternative like efavirenz standard dose if tolerated or a boosted PI with dose adjustment) to overcome rifampicin induction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-28",
    "repairStatus": "held",
-   "repairAttempts": 61,
-   "lastAttempt": "2026-12-28T12:19:22.723Z"
+   "repairAttempts": 62,
+   "lastAttempt": "2026-12-28T14:03:48.455Z"
   },
   "geriatrics": {
    "hash": "6448b046795e",
    "validated": false,
-   "high": 1,
-   "medium": 1,
+   "high": 3,
+   "medium": 0,
    "issues": [
     {
-     "severity": "medium",
-     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3).",
-     "problem": "The KDIGO chronic kidney disease staging stages are incorrect (stage 2 is 60-89 mL/min and stage 3 is 30-59 split into 3a and 3b, <30 is stage 4/5).",
-     "fix": "Stage according to KDIGO guidelines: stage 1 (≥90), stage 2 (60-89), stage 3a (45-59), stage 3b (30-44), stage 4 (15-29), and stage 5 (<15 mL/min/1.73 m²)."
+     "severity": "high",
+     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3)",
+     "problem": "The KDIGO chronic kidney disease staging thresholds and stage labels are incorrectly described.",
+     "fix": "Stage 1 is ≥90, Stage 2 is 60–89, Stage 3a is 45–59, Stage 3b is 30–44, and Stage <15 is Stage 5."
     },
     {
      "severity": "high",
-     "where": "Clinical case Question 2",
-     "problem": "Nitrofurantoin is inadequate for treating acute pyelonephritis or upper urinary tract infection with systemic symptoms (fever) and has poor renal tissue penetration when eGFR is reduced.",
-     "fix": "Use an appropriate systemic antibiotic based on local guidelines, such as amoxicillin-clavulanate or a cephalosporin, rather than nitrofurantoin."
+     "where": "Clinical case, Question 2 answer",
+     "problem": "Nitrofurantoin is contraindicated or ineffective for upper tract or systemic UTI (like urosepsis causing acute delirium and fever) because it does not achieve adequate renal parenchymal or systemic tissue levels, especially in an elderly patient with suspected CKD or dehydration.",
+     "fix": "Start empiric broad-spectrum systemic antibiotics appropriate for acute complicated UTI/urosepsis per local guidelines, such as ceftriaxone or co-amoxiclav, pending urine and blood cultures."
+    },
+    {
+     "severity": "high",
+     "where": "Practice questions, Question 1, Option D and explanation",
+     "problem": "An intertrochanteric hip fracture is extracapsular and is standardly treated with a sliding hip screw (SHS) or intramedullary nail, not primary arthroplasty (total hip arthroplasty is for displaced intracapsular/femoral neck fractures).",
+     "fix": "The definitive surgical management for a displaced intertrochanteric hip fracture is internal fixation (e.g., sliding hip screw or intramedullary nail) combined with venous thromboembolism prophylaxis and surgery within 48 hours."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-28",
    "repairStatus": "held",
-   "repairAttempts": 59,
-   "lastAttempt": "2026-12-28T12:18:19.604Z"
+   "repairAttempts": 60,
+   "lastAttempt": "2026-12-28T14:02:47.779Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
