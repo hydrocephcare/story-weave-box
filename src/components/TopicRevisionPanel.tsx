@@ -57,7 +57,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         const generated = await pageForPeek(slug, context?.parentTopic ?? t?.n ?? slug.replace(/-/g, " "), t?.c ?? context?.category ?? "", context).catch(() => null);
         if (active && generated) {
           setPage(generated);
-          if (!isComprehensiveTopicPage(generated)) setError("Only partial published notes are currently available for this topic. The linked resources remain available, and Ompath AI can still teach the missing concepts in the other learning modes.");
+          if (!isComprehensiveTopicPage(generated)) setError("Start with the notes below, or choose a lesson above.");
         }
         if (active && !generated) setError("A full topic write-up is not available yet. The existing notes and resources are still shown below.");
         if (active) setGenerating(false);
@@ -121,9 +121,9 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       "Limit the clarification to about 300–500 words. Do not drift into unrelated sections of the broader topic. The comprehensive topic notes below must still teach the whole topic, not just this MCQ."
     ].join("\n\n");
     void askOmpathAi(prompt, "", name, category).then((answer) => {
-      if (active) setQuestionTeaching(answer || "A focused explanation is not available at the moment. The full topic notes remain below.");
+      if (active) setQuestionTeaching(answer || "The full topic notes are below.");
     }).catch(() => {
-      if (active) setQuestionTeaching("The focused explanation is temporarily unavailable. The full topic notes remain below.");
+      if (active) setQuestionTeaching("The full topic notes are below.");
     }).finally(() => { if (active) setQuestionTeachingBusy(false); });
     return () => { active = false; };
   }, [slug, context, name, category, hasMcqContext]);
@@ -194,8 +194,8 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
             : "Create two educational clinical cases on " + name + " for an MBChB student. For each case provide presentation, questions on diagnosis, differentials, investigations and management, then model answers with reasoning. Do not invent drug doses or guideline claims. Site material: " + contextText.slice(0, 7000);
     try {
       const answer = await askOmpathAi(prompt, "", name, category);
-      setAiText(answer || "Ompath AI did not return a response. Please try again.");
-    } catch { setAiText("Ompath AI is temporarily unavailable. Your existing topic notes remain available."); }
+      setAiText(answer || "That did not come through. Please tap it again.");
+    } catch { setAiText("That did not come through. Please tap it again, or carry on with the notes."); }
     finally { setAiBusy(false); }
   };
 
@@ -220,7 +220,7 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       let planId = activePlan?.id;
       if (!planId) {
         const { data: created, error: createError } = await supabase.from("revision_plans").insert({
-          user_id: user.id, title: "My topic revision queue", unit_ids: [], rest_days: [],
+          user_id: user.id, title: "My topic revision", unit_ids: [], rest_days: [],
           activity_types: ["read", "practice"], daily_minutes: 30, study_days: 30, active: true,
         }).select("id").single();
         if (createError || !created) throw createError || new Error("Could not create a revision plan");
@@ -288,15 +288,15 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
         })}
       </div>
 
-      {(loading || generating) && <div className="flex items-center gap-2 rounded-xl bg-muted/60 p-3 text-sm text-muted-foreground" role="status"><Loader2 className="h-4 w-4 animate-spin"/>{generating ? "Preparing a comprehensive topic page with Ompath AI and the site's clinical review workflow…" : "Finding existing topic notes and resources…"}</div>}
+      {(loading || generating) && <div className="flex items-center gap-2 rounded-xl bg-muted/60 p-3 text-sm text-muted-foreground" role="status"><Loader2 className="h-4 w-4 animate-spin"/>{generating ? "Opening the full notes…" : "Opening the notes…"}</div>}
       {error && <p className="rounded-xl bg-amber-500/10 p-3 text-sm text-amber-800 dark:text-amber-200">{error}</p>}
 
       {mode === "comprehensive" && (
         <>
           {page?.summary && <div><h3 className="mb-2 font-serif text-lg font-bold">Overview</h3><TextBlock value={page.summary}/>{page.clinicalScope && <p className="mt-2 text-xs text-muted-foreground">Clinical scope: {page.clinicalScope}</p>}{page.aka?.length ? <p className="mt-1 text-xs text-muted-foreground">Also known as: {page.aka.join(", ")}</p> : null}</div>}
           {sections.length > 0 ? sections.map((s, i) => <details key={`${s.h}-${i}`} className="rounded-xl border border-border bg-card p-4"><summary className="cursor-pointer list-none pr-6 font-serif text-lg font-bold marker:hidden">{s.h}<span className="float-right text-xs font-semibold text-primary">Expand</span></summary>{s.p && <div className="mt-3"><TextBlock value={s.p}/></div>}{s.b?.length ? <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/85">{s.b.map((b, j) => <li key={j}>{b}</li>)}</ul> : null}{s.t?.length ? <dl className="mt-3 space-y-3">{s.t.map((t,j)=><div key={j}><dt className="font-semibold">{t.a}</dt><dd className="text-sm leading-relaxed text-muted-foreground">{t.b}</dd></div>)}</dl> : null}</details>) : !loading && <p className="text-sm text-muted-foreground">No full write-up is published yet. Use the basics or clinical teaching modes, or open the linked site resources below.</p>}
-          {page?.exam?.length ? <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">Examination essentials</h3><ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.exam.map((x,i)=><li key={i}>{x}</li>)}</ul></div> : null}          {!isComprehensiveTopicPage(page) && <div className="rounded-xl border border-primary/25 bg-primary/5 p-4"><h3 className="font-serif text-lg font-bold">Complete this topic with Ompath AI</h3><p className="mt-1 text-sm text-muted-foreground">The published notes do not yet cover every revision section. Generate a full MBChB lesson using the available site content as context.</p><button type="button" onClick={() => void askMode("comprehensive")} disabled={aiBusy} className="mt-3 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-50">{aiBusy ? "Preparing full notes…" : "Generate comprehensive notes"}</button></div>}
-          {aiText && <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">Ompath AI supplementary revision</h3><div className="note-body mt-2 text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: aiHtml }} /></div>}{page?.whenToSeekHelp?.length ? <div className="rounded-xl border border-rose-500/30 bg-rose-500/5 p-4"><h3 className="font-serif text-lg font-bold text-rose-700">Red flags and urgent features</h3><ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.whenToSeekHelp.map((x,i)=><li key={i}>{x}</li>)}</ul></div> : null}
+          {page?.exam?.length ? <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">Examination essentials</h3><ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.exam.map((x,i)=><li key={i}>{x}</li>)}</ul></div> : null}          {!isComprehensiveTopicPage(page) && <div className="rounded-xl border border-primary/25 bg-primary/5 p-4"><h3 className="font-serif text-lg font-bold">Get the full lesson</h3><p className="mt-1 text-sm text-muted-foreground">A complete lesson on this topic, from the basics to the exam points.</p><button type="button" onClick={() => void askMode("comprehensive")} disabled={aiBusy} className="mt-3 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground disabled:opacity-50">{aiBusy ? "Preparing full notes…" : "Generate comprehensive notes"}</button></div>}
+          {aiText && <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">More on this topic</h3><div className="note-body mt-2 text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: aiHtml }} /></div>}{page?.whenToSeekHelp?.length ? <div className="rounded-xl border border-rose-500/30 bg-rose-500/5 p-4"><h3 className="font-serif text-lg font-bold text-rose-700">Red flags and urgent features</h3><ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.whenToSeekHelp.map((x,i)=><li key={i}>{x}</li>)}</ul></div> : null}
           {(page?.deep?.facts?.length || page?.deep?.mnemonics?.length || page?.deep?.mistakes?.length) ? <div className="rounded-xl border border-border p-4"><h3 className="font-serif text-lg font-bold">High-yield revision points</h3>{page.deep?.facts?.length ? <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed">{page.deep.facts.map((x,i)=><li key={"f"+i}>{x}</li>)}</ul> : null}{page.deep?.mnemonics?.map((m,i)=><p key={"m"+i} className="mt-3 text-sm"><strong>{m.n}:</strong> {m.t}</p>)}{page.deep?.mistakes?.length ? <div className="mt-3"><strong className="text-sm">Common mistakes</strong><ul className="mt-1 list-disc space-y-1 pl-5 text-sm">{page.deep.mistakes.map((x,i)=><li key={"e"+i}>{x}</li>)}</ul></div> : null}</div> : null}
         </>
       )}
@@ -304,8 +304,8 @@ export default function TopicRevisionPanel({ slug, context }: { slug: string; co
       {(mode === "basics" || mode === "clinical" || mode === "cases" || mode === "comparison") && (
         <div className="rounded-xl border border-border bg-card p-4">
           <h3 className="font-serif text-lg font-bold">{mode === "basics" ? "Teach me from the foundations" : mode === "clinical" ? "Clinical application" : mode === "comparison" ? "Differential diagnosis comparison" : "Clinical case practice"}</h3>
-          {aiBusy ? <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin"/>Ompath AI is preparing this lesson…</div> : aiText ? <div className="note-body mt-3 text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: aiHtml }} /> : <button type="button" onClick={() => void askMode(mode)} className="mt-3 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">Generate with Ompath AI</button>}
-          {!aiBusy && aiText && <button type="button" onClick={() => void askMode(mode)} className="mt-3 inline-flex items-center gap-2 text-xs font-bold text-primary"><RefreshCw className="h-3.5 w-3.5"/> Regenerate explanation</button>}
+          {aiBusy ? <div className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin"/>Opening this lesson…</div> : aiText ? <div className="note-body mt-3 text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: aiHtml }} /> : <button type="button" onClick={() => void askMode(mode)} className="mt-3 rounded-full bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">Start this lesson</button>}
+          {!aiBusy && aiText && <button type="button" onClick={() => void askMode(mode)} className="mt-3 inline-flex items-center gap-2 text-xs font-bold text-primary"><RefreshCw className="h-3.5 w-3.5"/> Explain it another way</button>}
         </div>
       )}
 

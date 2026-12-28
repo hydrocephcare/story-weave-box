@@ -1,0 +1,57 @@
+// The drawings on the share pictures: one for each kind of page, so a link shows at a glance what it opens.
+// Plain shapes as SVG, no letters inside, because the picture maker only has the site's own font.
+const svg = (body) => `data:image/svg+xml;base64,${btoa(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 500" width="440" height="500">${body}</svg>`)}`;
+const line = (x, y, w, c, h = 14) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="${c}"/>`;
+const sheet = (x, y, w, h, fill = "#fff", turn = 0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="24" fill="${fill}" transform="rotate(${turn} ${x + w / 2} ${y + h / 2})"/>`;
+const tick = (cx, cy, s, c) => `<path d="M${cx - s} ${cy} l${s * 0.7} ${s * 0.75} l${s * 1.3} -${s * 1.5}" fill="none" stroke="${c}" stroke-width="${s * 0.5}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const star = (cx, cy, r, c, turn = 0) => `<polygon points="${Array.from({ length: 10 }, (_, i) => { const a = (Math.PI / 5) * i - Math.PI / 2 + turn, q = i % 2 ? r * 0.52 : r; return `${(cx + q * Math.cos(a)).toFixed(1)},${(cy + q * Math.sin(a)).toFixed(1)}`; }).join(" ")}" fill="${c}" stroke="${c}" stroke-width="${r * 0.16}" stroke-linejoin="round"/>`;
+
+const ART = {
+  mcq: (a, soft) => sheet(40, 30, 360, 440) + line(84, 78, 250, "#334155", 18) + line(84, 112, 180, "#cbd5e1") + [170, 240, 310, 380].map((y, i) => i === 1
+    ? `<rect x="70" y="${y - 28}" width="300" height="58" rx="18" fill="${soft}"/><circle cx="104" cy="${y}" r="19" fill="${a}"/>${tick(103, y, 9, "#fff")}${line(140, y - 8, 190, a, 16)}`
+    : `<circle cx="104" cy="${y}" r="17" fill="none" stroke="#94a3b8" stroke-width="5"/>${line(140, y - 7, [170, 0, 200, 140][i], "#cbd5e1")}`).join(""),
+  exam: (a, soft) => sheet(36, 60, 290, 400, "#fff", -4) + line(76, 116, 190, "#334155", 18) + [160, 196, 232, 268, 304, 340].map((y, i) => line(76, y, [200, 170, 205, 140, 190, 120][i], "#cbd5e1")).join("")
+    + `<circle cx="300" cy="330" r="112" fill="${a}"/><circle cx="300" cy="330" r="86" fill="#fff"/><rect x="278" y="196" width="44" height="28" rx="8" fill="${a}"/><path d="M300 330 V270 M300 330 L342 352" stroke="#1e293b" stroke-width="13" stroke-linecap="round"/><circle cx="300" cy="330" r="11" fill="${a}"/>` + `<circle cx="96" cy="410" r="0" fill="${soft}"/>`,
+  cards: (a, soft) => sheet(80, 60, 300, 210, soft, 9) + sheet(66, 120, 300, 210, a, 3) + sheet(50, 190, 320, 230, "#fff", -5) + `<g transform="rotate(-5 210 305)">${line(90, 238, 150, a, 18)}${line(90, 284, 240, "#cbd5e1")}${line(90, 316, 200, "#cbd5e1")}<circle cx="310" cy="372" r="24" fill="${a}"/>${tick(309, 372, 11, "#fff")}</g>`,
+  paper: (a, soft) => sheet(90, 34, 290, 400, soft, 7) + sheet(50, 56, 300, 410) + `<rect x="50" y="56" width="300" height="74" rx="24" fill="${a}"/><rect x="50" y="100" width="300" height="30" fill="${a}"/>` + line(84, 84, 150, "#fff", 18) + [166, 236, 306, 376].map((y, i) => `<circle cx="96" cy="${y + 8}" r="12" fill="${soft}"/>${line(124, y, [180, 190, 150, 176][i], "#64748b")}${line(124, y + 26, [130, 100, 170, 90][i], "#dbe2ea")}`).join(""),
+  essay: (a, soft) => sheet(44, 40, 320, 420) + line(84, 88, 200, "#334155", 18) + [136, 168, 200, 232, 264, 296, 328, 360].map((y, i) => line(84, y, [240, 226, 238, 160, 236, 214, 240, 110][i], i > 6 ? soft : "#d5dce5", 12)).join("")
+    + `<g transform="translate(-34 10) rotate(32 330 330)"><rect x="308" y="180" width="44" height="200" rx="8" fill="${a}"/><polygon points="308,380 352,380 330,430" fill="#fcd9a8"/><polygon points="322,412 338,412 330,430" fill="#1e293b"/><rect x="308" y="164" width="44" height="26" rx="8" fill="#fb7185"/></g>`,
+  note: (a, soft) => `<path d="M220 110 C170 70 100 66 40 84 V410 C100 392 170 396 220 436 Z" fill="#fff"/><path d="M220 110 C270 70 340 66 400 84 V410 C340 392 270 396 220 436 Z" fill="${soft}"/><path d="M220 110 V436" stroke="${a}" stroke-width="8"/>` + [150, 188, 226, 264, 302].map((y, i) => line(72, y, [112, 96, 116, 84, 104][i], i ? "#cbd5e1" : "#334155")).join("") + [150, 188, 226, 264, 302].map((y, i) => line(254, y, [112, 100, 74, 108, 90][i], i === 2 ? a : "#fff")).join("") + `<path d="M330 70 V176 L352 156 L374 176 V72" fill="${a}"/>`,
+  topic: (a, soft) => `<circle cx="220" cy="250" r="190" fill="${soft}" opacity="0.35"/><circle cx="220" cy="250" r="140" fill="#fff"/><path d="M92 256 H160 L184 196 L218 316 L246 226 L264 256 H348" fill="none" stroke="${a}" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><circle cx="220" cy="60" r="20" fill="${a}"/><circle cx="385" cy="345" r="26" fill="#fff"/><circle cx="58" cy="345" r="16" fill="${a}"/>`,
+  clinical: (a, soft) => `<path d="M120 60 V180 C120 250 230 250 230 180 V60" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/><path d="M175 236 V320 C175 430 340 430 340 320 V268" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/><circle cx="340" cy="222" r="52" fill="${a}"/><circle cx="340" cy="222" r="24" fill="#fff"/><circle cx="120" cy="56" r="17" fill="${a}"/><circle cx="230" cy="56" r="17" fill="${a}"/><circle cx="70" cy="400" r="30" fill="${soft}" opacity="0.6"/>`,
+  drug: (a, soft) => `<g transform="rotate(-38 220 220)"><rect x="70" y="150" width="300" height="140" rx="70" fill="#fff"/><path d="M220 150 H300 a70 70 0 0 1 0 140 H220 Z" fill="${a}"/></g><circle cx="110" cy="390" r="62" fill="${soft}"/><path d="M72 390 H148" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="330" cy="400" r="42" fill="#fff"/>`,
+  books: (a, soft) => `<rect x="60" y="350" width="320" height="74" rx="14" fill="${a}"/><rect x="84" y="366" width="280" height="42" fill="#fff"/><rect x="84" y="262" width="290" height="80" rx="14" fill="${soft}"/><rect x="108" y="280" width="250" height="44" fill="#fff"/><rect x="50" y="180" width="300" height="74" rx="14" fill="#fff"/><rect x="50" y="180" width="54" height="74" rx="14" fill="${a}"/><path d="M220 60 l84 40 l-84 40 l-84 -40 Z" fill="${a}"/><path d="M304 100 V150" stroke="${a}" stroke-width="8"/>`,
+  game: (a, soft) => `<path d="M110 160 H330 C400 160 420 260 412 340 C408 392 350 392 322 346 L306 320 H134 L118 346 C90 392 32 392 28 340 C20 260 40 160 110 160 Z" fill="#fff"/><path d="M120 214 V274 M90 244 H150" stroke="${a}" stroke-width="20" stroke-linecap="round"/><circle cx="296" cy="264" r="17" fill="${soft}"/><circle cx="336" cy="228" r="17" fill="${a}"/>${star(220, 84, 44, "#fbbf24")}`,
+  research: (a, soft) => sheet(50, 60, 300, 380) + `<rect x="92" y="290" width="38" height="96" rx="8" fill="${soft}"/><rect x="148" y="236" width="38" height="150" rx="8" fill="${a}"/><rect x="204" y="266" width="38" height="120" rx="8" fill="${soft}"/><rect x="260" y="190" width="38" height="196" rx="8" fill="${a}"/>${line(92, 108, 170, "#334155", 18)}${line(92, 144, 120, "#cbd5e1")}<circle cx="330" cy="330" r="62" fill="none" stroke="#fff" stroke-width="20"/><circle cx="330" cy="330" r="50" fill="#fff" opacity="0.55"/><path d="M374 376 L418 424" stroke="#fff" stroke-width="24" stroke-linecap="round"/>`,
+  upload: (a, soft) => sheet(80, 40, 250, 330, soft, -7) + sheet(100, 60, 250, 330) + line(136, 110, 130, "#334155", 18) + line(136, 150, 176, "#cbd5e1") + line(136, 182, 150, "#cbd5e1") + `<circle cx="225" cy="360" r="88" fill="${a}"/><path d="M225 408 V320 M187 354 L225 314 L263 354" fill="none" stroke="#fff" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>`,
+  phone: (a, soft) => `<rect x="110" y="24" width="224" height="452" rx="38" fill="#0f172a"/><rect x="124" y="40" width="196" height="420" rx="26" fill="#fff"/><rect x="144" y="70" width="156" height="92" rx="16" fill="${a}"/>${line(162, 94, 80, "#fff", 16)}${[188, 246, 304].map((y, i) => `<rect x="144" y="${y}" width="156" height="46" rx="14" fill="${soft}" opacity="${i === 1 ? 0.45 : 0.25}"/><circle cx="168" cy="${y + 23}" r="11" fill="${a}"/>${line(190, y + 17, 84, "#94a3b8", 12)}`).join("")}<circle cx="222" cy="410" r="24" fill="${a}"/>${tick(221, 410, 11, "#fff")}`,
+  // Anki's sign is a star on a card; drawn here beside our own mark for pages about using Anki.
+  anki: (a) => sheet(120, 50, 250, 330, "#cbd5e1", 11) + sheet(80, 70, 260, 350, "#f8fafc", -4) + star(196, 226, 82, "#2f9fe6", -0.12) + star(276, 340, 40, "#2f9fe6", 0.2) + `<circle cx="352" cy="412" r="46" fill="${a}"/>${tick(350, 413, 20, "#fff")}`,
+  news: (a, soft) => sheet(40, 90, 360, 330) + `<rect x="74" y="128" width="292" height="34" rx="8" fill="${a}"/><rect x="74" y="184" width="130" height="110" rx="12" fill="${soft}"/><path d="M139 208 V270 M108 239 H170" stroke="#fff" stroke-width="20" stroke-linecap="round"/>` + [186, 216, 246, 276].map((y, i) => line(226, y, [140, 124, 140, 90][i], i ? "#cbd5e1" : "#334155")).join("") + [322, 352, 382].map((y, i) => line(74, y, [292, 270, 180][i], "#dbe2ea")).join(""),
+  timetable: (a, soft) => sheet(46, 70, 350, 370) + `<path d="M46 150 V94 a24 24 0 0 1 24 -24 H372 a24 24 0 0 1 24 24 V150 Z" fill="${a}"/><path d="M130 46 V100 M312 46 V100" stroke="#fff" stroke-width="16" stroke-linecap="round"/>` + [0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => `<rect x="${78 + c * 74}" y="${180 + r * 82}" width="58" height="62" rx="12" fill="${(r * 4 + c) % 5 === 1 ? a : (r + c) % 3 === 0 ? soft : "#e8edf3"}"/>`).join("")).join(""),
+};
+
+/** Colours and drawing for a kind of page. `from`/`mid`/`to`: background; `a`: strong colour in the drawing; `soft`: its pale partner. */
+const LOOKS = [
+  [/anki/i, "anki", ["#0b2545", "#1e4f8a", "#2f86c9"], "#0f766e", "#bfdbfe"],
+  [/mcq|question bank|multiple/i, "mcq", ["#0b2545", "#0f4c5c", "#0f766e"], "#0f9f8f", "#c8f0e8"],
+  [/flash ?card/i, "cards", ["#2e1065", "#6d28d9", "#a855f7"], "#7c3aed", "#ddd6fe"],
+  [/timetable|outline|planner/i, "timetable", ["#0c4a6e", "#0369a1", "#0891b2"], "#0284c7", "#bae6fd"],
+  [/past paper|\bcat\b|papers?\b/i, "paper", ["#451a03", "#92400e", "#d97706"], "#d97706", "#fde68a"],
+  [/exam|contest|mock/i, "exam", ["#4c0519", "#9f1239", "#e11d48"], "#e11d48", "#fecdd3"],
+  [/essay|written|saq|laq/i, "essay", ["#1e1b4b", "#3730a3", "#6366f1"], "#4f46e5", "#c7d2fe"],
+  [/clinical|osce|ward|case/i, "clinical", ["#042f2e", "#115e59", "#0d9488"], "#f59e0b", "#99f6e4"],
+  [/pharm|drug/i, "drug", ["#172554", "#1d4ed8", "#38bdf8"], "#f97316", "#bae6fd"],
+  [/book|library/i, "books", ["#3f2a14", "#78502a", "#b7791f"], "#b45309", "#fde68a"],
+  [/game|friend|challenge|zone/i, "game", ["#1b1035", "#4c1d95", "#0f766e"], "#7c3aed", "#5eead4"],
+  [/research|dissert|thesis/i, "research", ["#0f172a", "#334155", "#0f766e"], "#0f766e", "#99f6e4"],
+  [/upload|add papers/i, "upload", ["#0b2545", "#155e75", "#16a34a"], "#16a34a", "#bbf7d0"],
+  [/\bapp\b|android/i, "phone", ["#052e16", "#166534", "#0f766e"], "#0f766e", "#99f6e4"],
+  [/news|stor(y|ies)/i, "news", ["#1f2937", "#7f1d1d", "#b91c1c"], "#b91c1c", "#fecaca"],
+  [/topic|disease|anatomy/i, "topic", ["#0b2545", "#0f4c5c", "#0891b2"], "#0891b2", "#a5f3fc"],
+];
+export function lookFor(kind, title = "") {
+  const match = LOOKS.find(([rule]) => rule.test(String(kind || ""))) || (/^(ompath study)?$/i.test(String(kind || "").trim()) && LOOKS.find(([rule]) => rule.test(title)));
+  const [, art, bg, a, soft] = match || [null, "note", ["#0b2545", "#0f4c5c", "#0f766e"], "#0f766e", "#bfe3dd"];
+  return { name: art, bg: `linear-gradient(135deg, ${bg[0]} 0%, ${bg[1]} 55%, ${bg[2]} 100%)`, art: svg(ART[art](a, soft)) };
+}

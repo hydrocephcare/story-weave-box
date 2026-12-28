@@ -1,3 +1,4 @@
+import { shareCard } from "@/lib/seo";
 import { NEWS_CATEGORY } from "@/lib/news";
 import { useState, useEffect, useRef } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
@@ -110,7 +111,7 @@ export default function StoryRead() {
           const fallbackDesc = stripRichText(data.content || "", 160);
           const metaTitle = (data as any).meta_title || `${data.title} Stories`;
           const metaDesc = (data as any).meta_description || fallbackDesc;
-          const image = (data as any).og_image_url || data.cover_image_url || `${SITE_URL}/og-default.png`;
+          const image = (data as any).og_image_url || data.cover_image_url || shareCard(data.title, "Stories");
           updateMetaTags({ title: metaTitle, description: metaDesc, image, url, type: "article" });
         }
       });

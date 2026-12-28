@@ -47,7 +47,7 @@ const headerOf = (input: RequestInfo | URL, init: RequestInit | undefined, name:
 // The exact same shape a real gateway failure produces, so every caller's normal
 // error path handles a cool-down response without special-casing.
 const coolingDownResponse = () =>
-  new Response(JSON.stringify({ message: "Neon Data API is cooling down after repeated gateway errors." }), {
+  new Response(JSON.stringify({ message: "This part of the site is busy. Please try again in a moment." }), {
     status: 503,
     headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
   });

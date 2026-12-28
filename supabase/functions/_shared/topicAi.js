@@ -214,6 +214,23 @@ export function groqKeysFor(env = {}, keyRole = "user") {
   return keyRole === "workflow" ? rotated : [...reserved, ...rotated];
 }
 
+const HOUR = 3_600_000;
+/** Google starts its daily allowances again at midnight in California: 08:00 UTC in winter, 07:00 in summer. The later one is used. */
+export const sinceGeminiRefill = (now = Date.now()) => (((now - 8 * HOUR) % (24 * HOUR)) + 24 * HOUR) % (24 * HOUR);
+/**
+ * Which Gemini keys a caller may use. A third is held for students. The rest open to scheduled work one after another
+ * through the day, so a busy morning can never spend the medical reader's whole day: the news at night still finds one.
+ */
+export function geminiKeysFor(env = {}, keyRole = "user", now = Date.now()) {
+  const keys = providerKeys(env, "GEMINI");
+  if (keyRole !== "workflow" || keys.length < 2) return keys;
+  const shared = keys.slice(Math.max(1, Math.floor(keys.length / 3)));
+  const opened = Math.min(shared.length, 1 + Math.floor((sinceGeminiRefill(now) / (24 * HOUR)) * shared.length));
+  return shared.slice(0, opened);
+}
+/** A spent day rests until the refill; a spent minute rests a minute. */
+export const geminiRestMs = (detail = "", now = Date.now()) => /per ?day|daily/i.test(detail) ? 24 * HOUR - sinceGeminiRefill(now) + 60_000 : 60_000;
+
 /** How long a rate-limited key should rest, from the provider's own answer. A spent daily quota can ask for hours. */
 export function retryAfterMs(response, detail = "") {
   const header = Number(response?.headers?.get?.("retry-after"));
@@ -652,7 +669,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
   if (overflow) return { ...overflow, providerUsed: "groq" };
 
   // Gemini is the independent fallback when Groq is unavailable.
-  const geminiKeys = providerKeys(env, "GEMINI");
+  const geminiKeys = geminiKeysFor(env, keyRole);
   const geminiModels = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((m) => m.trim()).filter(Boolean);
   const mStart = geminiKeys.length ? turn++ % geminiKeys.length : 0;
   for (let i = 0; i < geminiKeys.length; i++) {
@@ -670,7 +687,7 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
                 ...(plain ? {} : { responseMimeType: "application/json" }),
                 ...(model.includes("2.5-flash") && !model.includes("lite") ? { thinkingConfig: { thinkingBudget: 0 } } : {}) } }),
           });
-          if (r.status === 429) { coolProviderModel("gemini", key, model, 60_000); throw new Error("gemini 429"); }
+          if (r.status === 429) { coolProviderModel("gemini", key, model, geminiRestMs(await r.text().catch(() => ""))); throw new Error("gemini 429"); }
           if (r.status === 503) { coolProviderModel("gemini", key, model, 15_000); throw new Error("gemini 503"); }
           if (r.status === 404) {
             deadModels.add(key + model);
@@ -693,17 +710,14 @@ export async function askModel(prompt, { env = {}, fetchImpl = fetch, timeoutMs 
  * Direct Gemini attempts. The exported wrapper falls back to Groq only after
  * every configured Gemini key has been tried.
  */
-export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2 } = {}) {
-  const keys = providerKeys(env, "GEMINI");
-
-
-
+export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, timeoutMs = 50000, maxTokens = 3500, plain = false, temperature = 0.2, keyRole = "user" } = {}) {
+  const keys = geminiKeysFor(env, keyRole);
   const models = String(env.GEMINI_MODELS ?? "gemini-3.8-flash,gemini-3.5-flash-lite").split(",").map((model) => model.trim()).filter(Boolean);
   if (!keys.length) throw new Error("Gemini review is not configured (GEMINI_API_KEYS).");
   if (!models.length) throw new Error("No Gemini review model is configured.");
 
   const start = turn++ % keys.length;
-  let lastError = new Error("All Gemini review attempts failed.");
+  let lastError = Object.assign(new Error("Gemini review: the allowance open now is used."), { status: 429 });
   for (let i = 0; i < keys.length; i++) {
     const key = keys[(start + i) % keys.length];
     if (keyIsCooling("gemini", key)) continue;
@@ -727,9 +741,10 @@ export async function askGeminiDirect(prompt, { env = {}, fetchImpl = fetch, tim
           }),
         });
         if (!response.ok) {
-          const detail = (await response.text().catch(() => "")).replace(/\\s+/g, " ").slice(0, 320);
+          const said = await response.text().catch(() => "");
+          const detail = said.replace(/\s+/g, " ").slice(0, 320);
           lastError = Object.assign(new Error(`Gemini review failed (${response.status})${detail ? ": " + detail : "."}`), { status: response.status });
-          if (response.status === 429) { coolProviderModel("gemini", key, model, 60_000); continue; }
+          if (response.status === 429) { coolProviderModel("gemini", key, model, geminiRestMs(said)); continue; }
           if (response.status === 401 || response.status === 403) { coolProviderKey("gemini", key, 30 * 60_000); break; }
           continue;
         }

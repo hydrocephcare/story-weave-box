@@ -9,14 +9,17 @@ const signIn = `Bearer x.${btoa(JSON.stringify({ sub: id }))}.y`;
 const send = (body: BodyInit, headers: Record<string, string> = {}) => new Request("https://pages.test/", { method: "POST", headers, body });
 
 describe("pages of an uploaded paper", () => {
-  it("lowers the quality only until the page is light enough", () => {
+  const made = (type: string, size = 2) => new Blob(["A".repeat(size)], { type });
+  it("lowers the quality only when the page is too heavy, and never tries more than twice", async () => {
     const tried: number[] = [];
-    const out = squeeze((type, q) => { tried.push(q); return `data:${type};base64,` + "A".repeat(Math.round(q * 1000)); }, 400);
-    expect(tried).toEqual([0.6, 0.45]);
-    expect(out.startsWith("data:image/webp")).toBe(true);
+    const encode = async (type: string, q: number) => { tried.push(q); return made(type, Math.round(q * 1000)); };
+    expect((await squeeze(encode, 600))?.type).toBe("image/webp");
+    expect(tried).toEqual([0.55]);
+    await squeeze(encode, 100);
+    expect(tried).toEqual([0.55, 0.55, 0.24]);
   });
-  it("uses JPEG where the browser cannot write WebP", () => {
-    expect(squeeze((type) => (type === "image/jpeg" ? "data:image/jpeg;base64,AA" : "data:image/png;base64,AA"))).toContain("image/jpeg");
+  it("uses JPEG where the browser cannot write WebP", async () => {
+    expect((await squeeze(async (type) => made(type === "image/jpeg" ? type : "image/png")))?.type).toBe("image/jpeg");
   });
   it("stores a picture only for a signed-in person, under a name it chooses itself", async () => {
     const put = vi.fn(async () => undefined);

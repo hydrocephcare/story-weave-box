@@ -1,3 +1,4 @@
+import { plainMessage } from "@/lib/plainMessage";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Gift, Loader2, LockOpen } from "lucide-react";
 import { getJobs, initQueue, subscribe } from "@/lib/upload-queue";
@@ -44,7 +45,7 @@ export default function UnlockPanel({ compact = false, bar = false }: { compact?
       const next = { code: d.code, expires_at: d.expires_at, redeemed: res.ok };
       localStorage.setItem(KEY, JSON.stringify(next)); setSaved(next);
       if (!res.ok) setMessage("Your pass is ready. Sign in, then enter this code under Unlock with a code.");
-    } catch (e) { setMessage(e instanceof Error ? e.message : "Could not unlock just now."); }
+    } catch (e) { setMessage(plainMessage(e, "Could not unlock just now.")); }
     setBusy(false);
   };
 

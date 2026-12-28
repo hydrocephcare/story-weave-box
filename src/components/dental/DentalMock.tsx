@@ -34,7 +34,7 @@ export default function DentalMock({ open, onOpenChange, unit }: { open: boolean
         <div className="flex shrink-0 items-start justify-between gap-3 px-5 pb-3 pt-5 pr-14"><div><p className="text-[11px] font-bold text-primary">Mock exam · {unit}</p><p className="mt-1 text-sm text-muted-foreground">Eight questions drawn from every past paper of this unit. Answer on paper first, then check.</p></div>{pool && pool.length > 0 && <button type="button" onClick={again} className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-primary"><RefreshCw className="h-4 w-4" />New set</button>}</div>
         <div className="min-h-0 flex-1 overflow-y-auto px-5 pb-10">
           {!pool && <p className="flex items-center gap-2 py-10 text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Setting your mock exam…</p>}
-          {pool && pool.length === 0 && <p className="py-10 text-muted-foreground">Model answers for this unit are still being written, so there is nothing to draw from yet. Check back soon.</p>}
+          {pool && pool.length === 0 && <p className="py-10 text-muted-foreground">There are no questions for this unit yet. Choose another unit for now.</p>}
           {set.length > 0 && <ol className="divide-y divide-border border-y border-border">{set.map((r, i) => (
             <li key={i} className="py-4">
               <div className="flex items-baseline justify-between gap-3"><p className="min-w-0 flex-1 text-[17px] leading-relaxed"><span className="mr-2 font-serif text-lg font-bold text-primary">{i + 1}.</span>{show(r.question)}</p>{r.marks ? <span className="shrink-0 text-sm font-semibold text-muted-foreground">{r.marks} marks</span> : null}</div>

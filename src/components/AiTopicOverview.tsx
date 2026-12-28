@@ -40,7 +40,7 @@ export default function AiTopicOverview({ topic, unit, noteTitles, noteIds = [] 
     return () => ctl.abort();
   }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (state === "loading") return <p className="flex items-center gap-2 px-1 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin text-primary" aria-hidden /> Ompath AI is writing the overview…</p>;
+  if (state === "loading") return <p className="flex items-center gap-2 px-1 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin text-primary" aria-hidden /> Opening the overview…</p>;
   if (text) return (
     <div>
       <article className="note-body text-[15px]" dangerouslySetInnerHTML={{ __html: mdToHtml(text, { skipTitle: true }).html }} />

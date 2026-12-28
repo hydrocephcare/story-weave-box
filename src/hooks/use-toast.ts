@@ -1,3 +1,4 @@
+import { onAdminPage, plainMessage } from "@/lib/plainMessage";
 import * as React from "react";
 
 import type { ToastActionElement, ToastProps } from "@/components/ui/toast";
@@ -134,7 +135,8 @@ function dispatch(action: Action) {
 
 type Toast = Omit<ToasterToast, "id">;
 
-function toast({ ...props }: Toast) {
+function toast({ ...given }: Toast) {
+  const props = given.variant === "destructive" && typeof given.description === "string" && !onAdminPage() ? { ...given, description: plainMessage(given.description) } : given;
   const id = genId();
 
   const update = (props: ToasterToast) =>

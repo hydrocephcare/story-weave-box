@@ -208,6 +208,18 @@ const BootDone = () => {
   return null;
 };
 
+/** A paper that was still going up when the site was closed carries on from any page, once the page itself is ready. */
+const UploadsCarryOn = () => {
+  useEffect(() => {
+    let open = false;
+    try { open = localStorage.getItem("ompath_uploads_open") === "1"; } catch { /* private window */ }
+    if (!open) return;
+    const t = window.setTimeout(() => { void import("@/lib/upload-queue").then((q) => q.initQueue()).catch(() => undefined); }, 4000);
+    return () => window.clearTimeout(t);
+  }, []);
+  return null;
+};
+
 const RouteLoader = () => {
   const [takingTooLong, setTakingTooLong] = useState(false);
 
@@ -244,13 +256,13 @@ const RouteLoader = () => {
       ) : (
         <div role="status" className="max-w-sm">
           <h2 className="font-serif text-lg font-semibold text-foreground">This page is taking longer than expected</h2>
-          <p className="mt-2 text-sm text-muted-foreground">A saved app version may be out of date. Reload with a clean cache to try again.</p>
+          <p className="mt-2 text-sm text-muted-foreground">Please reload it. Your work is safe.</p>
           <button
             type="button"
             onClick={recover}
             className="mt-4 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-primary px-5 py-2.5 font-semibold text-primary-foreground"
           >
-            <Loader2 className="h-4 w-4" /> Reload and repair
+            <Loader2 className="h-4 w-4" /> Reload
           </button>
         </div>
       )}
@@ -449,6 +461,7 @@ const AnimatedRoutes = () => {
             <Route path="/anki-card-maker/blog" element={<AnkiCardMakerBlog />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
+          <UploadsCarryOn />
           <BootDone />
         </Suspense>
       </main>

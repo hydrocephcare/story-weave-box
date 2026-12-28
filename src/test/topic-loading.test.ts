@@ -11,16 +11,16 @@ describe("topic-page resilience and review presentation", () => {
   it("offers a quick answer during both loading and generation states", () => {
     const page = fs.readFileSync("src/pages/TopicPage.tsx", "utf8");
     expect(page).toContain('if (phase === "loading") return (');
-    expect(page).toContain("Opening the published notes and related study material.");
+    expect(page).toContain("Opening the notes and questions.");
     expect(page).toContain("Quick Answer");
-    expect(page).toContain("open a Quick Answer now");
+    expect(page).toContain("Start with the short answer and the notes below.");
   });
 
   it("does not expose the AI provider or clinician-review disclaimer in the topic badge", () => {
     const page = fs.readFileSync("src/pages/TopicPage.tsx", "utf8");
     expect(page).not.toContain("AI cross-checked by Gemini");
-    // the badge itself went with the redesign; the plain-words explanation stays
-    expect(page).toContain("independent medical-content quality check");
+    // students see the page, not how it is made
+    expect(page).not.toContain("being prepared");
     expect(page).not.toContain("Groq drafts the material");
     expect(page).not.toContain("Gemini independently checks");
     expect(page).not.toContain("not reviewed by a doctor");

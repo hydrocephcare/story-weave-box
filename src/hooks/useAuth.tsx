@@ -89,7 +89,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
             headers: { Authorization: "Bearer " + nextSession.access_token },
             signal: AbortSignal.timeout(12000),
           }).then(async (response) => {
-            if (!response.ok) throw new Error("Account data migration could not be completed.");
+            if (!response.ok) throw new Error("Your account could not be opened. Please try again.");
             const result = await response.json().catch(() => ({}));
             const canSync = !result.migration_pending;
             if (!canSync) ensurePromises.delete(userId);

@@ -79,7 +79,7 @@ const STATIC_PAGE_META: Record<string, { title: string; description: string; lin
   "/friend-zone": {
     title: "Friend Zone: study games with friends | Ompath Study",
     description: "Challenge a friend on any topic. Pick a game, share the code and everyone starts together after a countdown: quizzes, image spot, true or false, case showdowns and more.",
-    image: cardUrl("Friend Zone: study games with friends", "", "Games"),
+    image: cardUrl("Study games with friends", "", "Games"),
     links: ["/", "/blog", "/mcqs", "/flashcards", "/exams", "/year/1", "/year/2", "/year/3", "/year/4", "/year/5", "/year/6"],
   },
   "/ai": {
@@ -1692,7 +1692,7 @@ ${explanationLine}
       const yr = (qs.get("year") || "").match(/(\d)/)?.[1] || (parts[0] === "year" ? parts[1]?.match(/(\d)/)?.[1] : "") || (parts[0] === "year" ? originalPath.match(/year\/(\d)/)?.[1] : "") || "";
       const unit = qs.get("unit") || "";
       const subject = SUBJECT_PICS.find(([re]) => re.test(`${unit} ${qs.get("q") || ""} ${title}`))?.[1];
-      const kinds: Record<string, string> = { year: "Year hub", papers: "Past papers", blog: "Study notes", mcqs: "MCQs", flashcards: "Flashcards", exams: "Exams", stories: "Student stories", clinical: "Clinical", "course-outlines": "Course outline", books: "Books", revision: "Revision", "revision-pack": "Revision pack", challenge: "Challenge" };
+      const kinds: Record<string, string> = { year: "Year hub", papers: "Past papers", blog: "Study notes", mcqs: "MCQs", flashcards: "Flashcards", exams: "Exams", stories: "Student stories", clinical: "Clinical", "course-outlines": "Course outline", books: "Books", revision: "Revision", "revision-pack": "Revision pack", challenge: "Challenge", contribute: "Upload", contributed: "Past paper", "download-app": "App", essays: "Written questions", "anki-for-medical-students": "Anki", "anki-card-maker": "Anki", "learning-intelligence": "Anki", games: "Games", "friend-zone": "Games", pharmacology: "Pharmacology", topics: "Topics", library: "Books", timetable: "Timetable", contests: "Contest", research: "Research", imed: "Clinical", news: "News", "exam-revision": "Past papers" };
       const kind = kinds[section] || "Ompath Study";
       const base = title.replace(/\s*\|\s*Ompath ?Study.*$/i, "");
       const name = section === "year" && yr ? `Year ${yr}` : section === "papers" && yr ? `Year ${yr} past papers and CATs` : section === "blog" && yr ? `Year ${yr} study notes${unit ? `: ${unit.replace(/^Year\s*\d\s*:\s*/i, "")}` : ""}` : base || title.replace(/\s*\|\s*Ompath ?Study.*$/i, "");

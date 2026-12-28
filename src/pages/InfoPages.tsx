@@ -1,3 +1,4 @@
+import { shareCard } from "@/lib/seo";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import PageBand from "@/components/PageBand";
@@ -21,7 +22,7 @@ function Shell({ title, description, path, crumb, heading, lead, children }: { t
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
         <meta property="og:url" content={`${SITE}${path}`} />
-        <meta property="og:image" content={`${SITE}/og-default.png`} />
+        <meta property="og:image" content={shareCard(heading)} />
       </Helmet>
       <PageBand crumbs={[{ label: "Home", to: "/" }, { label: crumb }]} title={heading} lead={lead} links={INFO_PAGES} here={path} />
       <div className="mx-auto grid max-w-6xl gap-x-14 gap-y-12 px-5 py-6 sm:py-8 lg:grid-cols-[minmax(0,1fr)_17rem]">

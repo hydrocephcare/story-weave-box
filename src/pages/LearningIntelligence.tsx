@@ -1,3 +1,4 @@
+import { plainMessage } from "@/lib/plainMessage";
 import { useCallback, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Loader2 } from "lucide-react";
@@ -49,11 +50,11 @@ export default function LearningIntelligence() {
         setTopics((await call({ action: "profile" })).profile.topics);
         setDigest((await call({ action: "digest" })).digest?.message || "");
       }
-    } catch (e) { setMsg(e instanceof Error ? e.message : "Unavailable."); setConsent(false); }
+    } catch (e) { setMsg(plainMessage(e, "Unavailable.")); setConsent(false); }
   }, [call]);
   useEffect(() => { if (session) void refresh(); }, [session, refresh]);
 
-  const run = async (fn: () => Promise<void>) => { setBusy(true); setMsg(""); try { await fn(); } catch (e) { setMsg(e instanceof Error ? e.message : "Failed."); } finally { setBusy(false); } };
+  const run = async (fn: () => Promise<void>) => { setBusy(true); setMsg(""); try { await fn(); } catch (e) { setMsg(plainMessage(e, "Failed.")); } finally { setBusy(false); } };
 
   const dropLink = () => { sessionStorage.removeItem("oli-link"); setLinkId(null); if (params.get("link")) { const next = new URLSearchParams(params); next.delete("link"); setParams(next, { replace: true }); } };
   const approve = async () => {

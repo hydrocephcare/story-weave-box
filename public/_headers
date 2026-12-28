@@ -4,3 +4,6 @@
   X-Frame-Options: SAMEORIGIN
   Content-Security-Policy: frame-ancestors 'self'
   Strict-Transport-Security: max-age=31536000
+
+/scan-reader/*
+  Cache-Control: public, max-age=2592000

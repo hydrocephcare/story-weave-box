@@ -1,29 +1,21 @@
 import { Buffer } from "node:buffer";
-import satori from "satori";
+import satori, { init } from "satori/standalone";
+import layoutWasm from "satori/layout.wasm";
 import { Resvg } from "@cf-wasm/resvg/workerd";
 import { noteCardTree } from "../../src/lib/noteCard.js";
 
 const ALLOWED = /^https:\/\/(upload\.wikimedia\.org|www\.ompathstudy\.com|ompathstudy\.com|cdn\.ompathstudy\.com|strfwaqvxvkhjbqrwmla\.supabase\.co)\//i;
-let fontPromise;
+let fontPromise, engine;
 
-const loadFont = async () => {
-  if (!fontPromise) fontPromise = (async () => {
-    const cssResponse = await fetch("https://fonts.googleapis.com/css2?family=Inter:wght@700&display=swap", {
-      headers: { "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36" },
-      signal: AbortSignal.timeout(8000),
-    });
-    if (!cssResponse.ok) throw new Error("Font provider unavailable");
-    const css = await cssResponse.text();
-    const blocks = css.match(/@font-face\s*\{[^}]+\}/g) || [];
-    const latin = blocks.find((block) => /U\+0000-00FF/i.test(block)) || blocks[blocks.length - 1];
-    const url = latin?.match(/url\((https:\/\/[^)]+)\)/)?.[1];
-    if (!url) throw new Error("Inter font URL missing");
-    const fontResponse = await fetch(url, { signal: AbortSignal.timeout(8000) });
-    if (!fontResponse.ok) throw new Error("Font download failed");
-    return new Uint8Array(await fontResponse.arrayBuffer());
-  })();
-  return fontPromise;
-};
+// The layout engine has to come as a ready module: Cloudflare does not let a page function compile one while it runs.
+const startEngine = () => (engine ||= init(layoutWasm).catch((error) => { engine = null; throw error; }));
+
+// The font is a file of the site itself, so a picture never depends on another company's server.
+const loadFont = (origin) => (fontPromise ||= (async () => {
+  const own = await fetch(new URL("/fonts/share-700.woff", origin), { signal: AbortSignal.timeout(8000) });
+  if (!own.ok || /html/.test(own.headers.get("content-type") || "")) throw new Error(`No font for the picture (${own.status})`);
+  return own.arrayBuffer();
+})().catch((error) => { fontPromise = null; throw error; }));
 
 const withTimeout = async (url, ms, init = {}) => {
   const response = await fetch(url, { ...init, signal: AbortSignal.timeout(ms) });
@@ -52,6 +44,7 @@ async function topicPicture(title) {
 
 export const onRequestGet = async ({ request }) => {
   try {
+    await startEngine();
     const url = new URL(request.url);
     const q = url.searchParams;
     const title = q.get("title") || "";
@@ -66,7 +59,7 @@ export const onRequestGet = async ({ request }) => {
     });
     const svg = await satori(tree, {
       width: 1200, height: 630,
-      fonts: [{ name: "sans-serif", data: await loadFont(), weight: 700, style: "normal" }],
+      fonts: [{ name: "sans-serif", data: await loadFont(request.url), weight: 700, style: "normal" }],
     });
     const renderer = await Resvg.async(svg, { fitTo: { mode: "width", value: 1200 } });
     const png = renderer.render().asPng();
@@ -80,6 +73,7 @@ export const onRequestGet = async ({ request }) => {
     });
   } catch (error) {
     console.error("[note-card]", error instanceof Error ? error.message : String(error));
-    return Response.redirect(new URL("/og-default.png", request.url), 302);
+    // the reason is in a header, so the health check can tell a broken picture maker from a real picture
+    return new Response(null, { status: 302, headers: { Location: new URL("/og-default.png", request.url).href, "Cache-Control": "no-store", "x-card-error": String(error?.message || error).replace(/[^\x20-\x7e]/g, " ").slice(0, 160) } });
   }
 };

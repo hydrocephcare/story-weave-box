@@ -1,3 +1,4 @@
+import { shareCard } from "@/lib/seo";
 import { useState, useEffect, useMemo } from "react";
 import { useParams, Link, useLocation, useNavigate } from "react-router-dom";
 import { Loader2 } from "lucide-react";
@@ -46,7 +47,7 @@ export default function FlashcardStudy() {
           updateMetaTags({
             title: metaTitle,
             description: metaDesc,
-            image: s.og_image_url || `${SITE_URL}/og-default.png`,
+            image: s.og_image_url || shareCard(s.title, "Flashcards"),
             url: `${SITE_URL}${canonical}`,
             type: "article",
           });
@@ -130,7 +131,7 @@ function FlashcardStudyInner({ set }: { set: FlashcardSet }) {
       </Dialog>
       <section className="mt-10 border-t border-border pt-6">
         <p className="text-sm text-muted-foreground">{unitName && unitName !== "Uncategorized" ? `${unitName}. ` : ""}Updated {date}.</p>
-        {sharedAiDeck && <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">✓ {aiMeta.reviewer_model || "Gemini"} AI cross-checked · not clinician-reviewed · shared and free to study</p>}
+        {sharedAiDeck && <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">✓ Checked by AI · not clinician-reviewed · shared and free to study</p>}
         {sharedAiDeck && aiMeta.source_path && <Link to={aiMeta.source_path} className="mt-2 inline-flex text-sm font-semibold text-primary hover:underline">Open source study page</Link>}
         <div className="mt-4"><StudyControls resourceType="flashcard" resourceId={set.id} title={shortTitle} /></div>
         <ShareButtons url={shareUrl} title={shortTitle} description={`Flashcards: ${shortTitle}`} variant="full" className="mt-5" />

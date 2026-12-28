@@ -1,3 +1,4 @@
+import { shareCard } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import { useState, useEffect, useMemo, useLayoutEffect, useRef, forwardRef, memo } from "react";
 import DOMPurify from "dompurify";
@@ -1466,21 +1467,21 @@ export default function BlogPost() {
         toast({
           title: result.changed ? "Page corrected" : "Page verified",
           description: result.changed
-            ? "Gemini checked the correction. The updated page is reloading."
-            : "Gemini found no correction that needed saving. Reloading the verified page.",
+            ? "The corrected page is opening now."
+            : "We checked this page and found nothing to correct.",
         });
         window.location.reload();
         return;
       }
       if (result.status === "working") {
-        toast({ title: "Page repair already running", description: "Please wait a moment, then reload the page." });
+        toast({ title: "This page is already being checked", description: "Come back to it in a minute." });
         return;
       }
       throw new Error(result.reason || (result.status === "login_required"
         ? "Please sign in again to use this Pro feature."
-        : "Gemini could not verify a safe correction. The original page has been preserved."));
+        : "We could not confirm a correction, so the page stays as it is."));
     } catch (error: any) {
-      toast({ title: "Page repair not completed", description: error?.message || "Please try again later.", variant: "destructive" });
+      toast({ title: "The page was not changed", description: error?.message || "Please try again later.", variant: "destructive" });
     } finally {
       setActionLoading(null);
     }
@@ -1937,7 +1938,7 @@ export default function BlogPost() {
     if (!article) return;
     const metaTitle = cleanMetaTitle(article);
     const metaDesc = cleanMetaDescription(article);
-    const ogImage = article.og_image_url || extractFirstImageFromContent(article.content || "") || `${SITE_URL}/og-default.png`;
+    const ogImage = article.og_image_url || extractFirstImageFromContent(article.content || "") || shareCard(article.title, "Notes");
     const canonicalUrl = `${SITE_URL}${buildBlogPath(article)}`;
     const plain = stripRichText(article.content || "");
     const year = getYearFromCategory(article.category || "");
