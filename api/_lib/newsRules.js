@@ -66,6 +66,32 @@ export function repair(report, sources) {
   return r;
 }
 
+/** True for each word of a text that stands in a run of nine or more words shared with the source. */
+function markedWords(a, b) {
+  const mark = new Uint8Array(a.length); let prev = new Uint16Array(b.length + 1);
+  for (let i = 1; i <= a.length; i++) {
+    const row = new Uint16Array(b.length + 1); let run = 0;
+    for (let j = 1; j <= b.length; j++) if (a[i - 1] === b[j - 1]) { row[j] = prev[j - 1] + 1; if (row[j] > run) run = row[j]; }
+    if (run >= 9) mark.fill(1, i - run, i);
+    prev = row;
+  }
+  return mark;
+}
+const joined = (r) => `${r.title}\n${r.summary}\n${(r.key || []).join("\n")}\n${r.body}`;
+const tooClose = (r, sources) => sources.some((s) => sharedRun(joined(r), s.text || "").length >= 9);
+
+/** A list of signs in the same order as the source reads as a copy although no single line is one. The points of a "- " list have no
+ *  order of their own, so they are given another one. Numbered steps are left alone. */
+export function reorderLists(report, sources) {
+  if (!tooClose(report, sources)) return report;
+  const body = String(report.body || "").replace(/(?:^[-*] [^\n]*(?:\n|$)){2,}/gm, (block) => {
+    if (!sources.some((s) => sharedRun(block, s.text || "").length >= 9)) return block;
+    const end = block.endsWith("\n") ? "\n" : "";
+    return block.trimEnd().split("\n").reverse().join("\n") + end;
+  });
+  return { ...report, body };
+}
+
 /** The sentences, points and rows that repeat nine or more words of a source in a row, with the place they stand in. */
 export function closeSentences(report, sources) {
   const close = (t) => sources.some((s) => sharedRun(t, s.text || "").length >= 9);
@@ -73,6 +99,24 @@ export function closeSentences(report, sources) {
   for (const place of ["title", "summary"]) for (const s of place === "title" ? [report.title] : sentences(report.summary)) if (s && close(s)) out.push({ place, text: s.trim() });
   for (const k of report.key || []) if (close(k)) out.push({ place: "key", text: k });
   for (const line of String(report.body || "").split("\n")) if (line.trim() && close(line)) for (const s of /^\s*\|/.test(line) ? [line] : sentences(line)) if (close(s)) out.push({ place: "body", text: s.trim() });
+  // a run that goes over the end of a sentence or a line: the sentence with most of it is said in another way
+  const units = [{ place: "title", text: report.title }, ...sentences(report.summary).map((t) => ({ place: "summary", text: t })), ...(report.key || []).map((t) => ({ place: "key", text: t })),
+    ...String(report.body || "").split("\n").filter((l) => l.trim()).flatMap((l) => (/^\s*\|/.test(l) ? [l] : sentences(l))).map((t) => ({ place: "body", text: t }))];
+  let at = 0;
+  for (const u of units) { u.from = at; at += words(u.text).length; u.to = at; u.text = String(u.text || "").trim(); }
+  const all = units.flatMap((u) => words(u.text));
+  const listed = (u) => out.some((o) => o.place === u.place && o.text === u.text);
+  for (const s of sources) {
+    const mark = markedWords(all, words(s.text || ""));
+    for (let i = 0; i < mark.length; i++) {
+      if (!mark[i]) continue;
+      let end = i; while (end < mark.length && mark[end]) end++;
+      const over = units.filter((u) => u.from < end && u.to > i && !/^#/.test(u.text));
+      const share = (u) => Math.min(u.to, end) - Math.max(u.from, i);
+      if (over.length && !over.some(listed)) { const u = over.sort((x, y) => share(y) - share(x))[0]; out.push({ place: u.place, text: u.text }); }
+      i = end;
+    }
+  }
   return out;
 }
 /** Puts new wording in place of the old. A sentence that is still too close is taken out when `drop` is set. */

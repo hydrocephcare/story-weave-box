@@ -5,7 +5,7 @@ import { SOURCES } from "../../scripts/news/sources.mjs";
 import { findPictures, readPictures } from "../../scripts/news/pictures.mjs";
 import { addressOf } from "../../api/_lib/newsDesk.js";
 import { readNewsTags, readReport, toHtml, toStoryRow } from "../../api/_lib/newsHtml.js";
-import { closeSentences, fit, missingParts, numbersIn, problemsWith, repair, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
+import { closeSentences, fit, reorderLists, missingParts, numbersIn, problemsWith, repair, sharedRun, unsupportedNumbers } from "../../api/_lib/newsRules.js";
 import { cleanReport, draftReport, growReport, publishLaunch, rewordReport, saveReport } from "../../api/_lib/newsDesk.js";
 import { faq, newsListPage, newsPage, newsSitemap } from "../../functions/_lib/newsPages.js";
 
@@ -216,4 +216,23 @@ it("never illustrates a health story with a donkey hospital, and looks further w
   const fetchImpl = async (url: string) => new Response(JSON.stringify(pages[new URL(url).searchParams.get("gsroffset") || "0"]));
   const got = await findPictures(["hospital Kenya"], new Set(["https://upload.wikimedia.org/File:Used.jpg"]), { fetchImpl: fetchImpl as unknown as typeof fetch, wait: 0 });
   expect(got.map((p: { url: string }) => p.url)).toEqual(["https://upload.wikimedia.org/File:Clinic Kisumu.jpg"]);
+});
+
+describe("a list of signs taken over from the source", () => {
+  const signs = ["jaundice", "dark urine", "feeling very tired", "nausea", "vomiting", "pain in the abdomen"];
+  const src = [{ name: "WHO", url: "https://www.who.int/a", title: "Hepatitis B", text: `Some people have acute illness with ${signs.join(", ")}.`, official: true }];
+  const base = { title: "Hepatitis B explained for families", summary: "", section: "health", key: [] };
+  it("puts the points in another order, and leaves numbered steps alone", () => {
+    const body = `Signs:\n\n${signs.map((x) => `- ${x}`).join("\n")}\n\nMore text.`;
+    const fixed = reorderLists({ ...base, body }, src);
+    expect(sharedRun(fixed.body, src[0].text).length).toBeLessThan(9);
+    for (const x of signs) expect(fixed.body).toContain(`- ${x}`);
+    expect(fixed.body).toMatch(/\n\nMore text\.$/);
+    const steps = signs.map((x, i) => `${i + 1}. ${x}`).join("\n");
+    expect(reorderLists({ ...base, body: steps }, src).body).toBe(steps);
+  });
+  it("finds a copied run that goes over the end of a sentence", () => {
+    const list = closeSentences({ ...base, body: "People may have jaundice, dark urine. Feeling very tired, nausea, vomiting, pain follow." }, src);
+    expect(list).toHaveLength(1);
+  });
 });

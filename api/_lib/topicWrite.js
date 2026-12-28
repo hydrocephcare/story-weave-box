@@ -156,6 +156,13 @@ function safeTopicPage(page) {
   return serial.length <= 60000 && !(/https?:|javascript:|data:text/i.test(serial) || serial.toLowerCase().includes("www.")
     || /<[a-z/!]/i.test(serial) || /(?:onerror|onload)\s*=/i.test(serial));
 }
+/** An older page that is shorter than today's standard but can be read. It stays on the site as it is: opening it never takes it down
+ *  and never spends AI. The daily job improves these pages while they stay online. */
+function readableTopicPage(page) {
+  if (!page || page.medical === false || !Array.isArray(page.sections) || page.sections.length < 3 || String(page.summary || "").length < 40) return false;
+  const { visuals: _visuals, ...textPage } = page;
+  return !/https?:|javascript:|data:text|<[a-z/!]|(?:onerror|onload)\s*=/i.test(JSON.stringify(textPage));
+}
 function safeDeep(deep) {
   return Boolean(deep && typeof deep === "object" && Array.isArray(deep.sections)
     && deep.sections.length >= 4 && Array.isArray(deep.exam) && deep.exam.length >= 6
@@ -169,7 +176,7 @@ const BOT_AGENT = /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookex
 async function generateGuestTopic({ slug, name, category, context, choices, ip, agent }) {
   const existing = await getDb()`SELECT status, content, updated_at, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
   const row = existing[0];
-  if (row?.status === "published" && safeTopicPage(row.content)) {
+  if (row?.status === "published" && (safeTopicPage(row.content) || readableTopicPage(row.content))) {
     return { status: 200, data: { status: "published", page: row.content, saved: true, slug, name: row.name || name, existing: true } };
   }
   if (row?.status === "rejected") return { status: 404, data: { status: "rejected" } };
@@ -244,7 +251,7 @@ export default async function handler(req, res) {
     try {
       const rows = await getDb()`SELECT status, content, name FROM public.topic_pages WHERE slug = ${slug} LIMIT 1`;
       const row = rows[0];
-      if (row?.status === "published" && safeTopicPage(row.content)) return res.status(200).json({ status: "published", page: row.content, saved: true, slug, name: row.name || slug });
+      if (row?.status === "published" && (safeTopicPage(row.content) || readableTopicPage(row.content))) return res.status(200).json({ status: "published", page: row.content, saved: true, slug, name: row.name || slug });
       if (row?.status === "generating") return res.status(202).json({ status: "generating", slug, ...(row.content?.partial ? { partial: row.content.partial } : {}) });
       // answered with 200: the body carries the status, and the browser console stays free of red errors
       if (row?.status === "rejected") return res.status(200).json({ status: "rejected" });
@@ -288,7 +295,7 @@ export default async function handler(req, res) {
     if (existing?.content && !safeTopicPage(existing.content)) {
       payload.context = [String(payload.context || ""), "Prior incomplete page to improve (not independently complete): " + JSON.stringify(existing.content).slice(0, 1800)].filter(Boolean).join("\n").slice(0, 3000);
     }
-    if (existing?.status === "published" && safeTopicPage(existing.content)) {
+    if (existing?.status === "published" && (safeTopicPage(existing.content) || readableTopicPage(existing.content))) {
       return res.status(200).json({ status: "published", page: existing.content, saved: true, slug, name: existing.name || name, existing: true });
     }
     const age = existing ? Date.now() - Date.parse(existing.updated_at || 0) : Infinity;

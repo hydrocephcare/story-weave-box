@@ -10,6 +10,8 @@ describe("scheduled job outcomes", () => {
   });
   it("counts a refused draft as held, not broken", () => {
     expect(classify("review_or_structure (HTTP 422)")).toBe("held");
+    expect(classify("deep notes do not meet the comprehensive standard (HTTP 500)")).toBe("held");
+    expect(classify("MCQ generation returned too few valid questions. (HTTP 500)")).toBe("held");
     expect(classify("The generated summary did not meet the safety and quality checks. (HTTP 422)")).toBe("held");
   });
   it("still fails on real faults", () => {

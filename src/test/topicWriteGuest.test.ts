@@ -86,7 +86,7 @@ describe("public guest topic generation", () => {
     expect(gatewayCall[1].headers["x-ompath-guest-ip"]).toBe("198.51.100.10");
   });
 
-  it("regenerates a legacy page even when it has the old clinical headings but lacks the complete teaching standard", async () => {
+  it("shows an older, shorter page as it is: opening it never takes it offline and never spends AI", async () => {
     const legacyPage = {
       ...page,
       sections: [
@@ -114,8 +114,9 @@ describe("public guest topic generation", () => {
       body: { name: "Nephrotic syndrome" },
     } as any, res as any);
     expect(res.statusCode).toBe(200);
-    expect(res.body).toMatchObject({ status: "published", saved: true, existing: false });
-    expect(mocks.fetch.mock.calls.filter(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toHaveLength(1);
+    expect(res.body).toMatchObject({ status: "published", saved: true, existing: true });
+    expect(mocks.fetch.mock.calls.filter(([url]) => String(url).includes("supabase.co/functions/v1/ompath-ai"))).toHaveLength(0);
+    expect(mocks.sql.mock.calls.some(([q]) => q.join(" ").includes("'generating'"))).toBe(false);
   });
 
   it("keeps deep-note generation protected for guests", async () => {
