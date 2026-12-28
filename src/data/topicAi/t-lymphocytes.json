@@ -1,495 +1,446 @@
 {
  "medical": true,
- "title": "T Lymphocytes and Clinical Immunology",
+ "clinicalScope": "T lymphocytes in adult patients in East African low-resource hospitals.",
+ "title": "T Lymphocytes",
  "subject": "Microbiology & immunology",
- "summary": "T cells drive cell‑mediated immunity, coordinate cytokine responses and determine susceptibility to intracellular infections. Understanding their subsets, lab assessment and common deficits guides bedside decisions in low‑resource settings.",
+ "summary": "T lymphocytes are white blood cells that direct cell-mediated immunity against viruses, fungi and other intracellular germs. They recognize antigens presented by major histocompatibility complex molecules and release cytokines to coordinate other immune cells.",
  "aka": [
   "T cells",
-  "CD4+ T‑lymphocytes",
-  "CD8+ T‑lymphocytes"
+  "thymus-derived lymphocytes"
+ ],
+ "glance": [
+  {
+   "a": "Main types",
+   "b": "CD4 helper and CD8 cytotoxic T cells."
+  },
+  {
+   "a": "Key test",
+   "b": "Flow cytometry CD4 count."
+  },
+  {
+   "a": "Low CD4 risk",
+   "b": "Pneumocystis pneumonia and other opportunistic infections."
+  },
+  {
+   "a": "Core role",
+   "b": "Cell-mediated immunity and cytokine coordination."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "T lymphocytes are mature thymic‑derived white blood cells that recognise antigen presented on MHC molecules. CD4+ helper T cells orchestrate immune responses; CD8+ cytotoxic T cells kill infected cells. Their balance is crucial for defence against viruses, intracellular bacteria, fungi and for vaccine efficacy.",
+   "h": "Overview and homeostasis",
+   "p": "T lymphocytes mature in the thymus and circulate in blood and lymphoid tissues to maintain immune surveillance. Naive T cells remain quiescent until they meet their specific antigen.",
    "b": [
-    "Develop in thymus, undergo positive and negative selection",
-    "Express T‑cell receptor (TCR) with CD3 complex",
-    "Require IL‑2 for proliferation after activation"
+    "T cells develop from bone marrow precursors and mature in the thymus.",
+    "CD4 T cells help other immune cells; CD8 T cells kill infected host cells.",
+    "Naive T cells circulate through blood, lymph nodes and spleen.",
+    "Homeostasis balances new thymic output with peripheral survival and death.",
+    "Regulatory T cells prevent excessive immune responses and autoimmunity.",
+    "Memory T cells persist after infection to respond faster on re-exposure."
    ]
   },
   {
-   "h": "Features of the cell",
-   "p": "T cells lack surface immunoglobulin; instead they display a clonally unique TCR. Subsets are defined by surface markers (CD4, CD8) and cytokine profiles (Th1, Th2, Th17, Treg).",
+   "h": "Normal physiology step by step",
+   "p": "A naive T cell meets antigen presented by an antigen-presenting cell and becomes activated. Activated cells proliferate and differentiate into effector and memory cells.",
    "b": [
-    "Th1 → IFN‑γ, activates macrophages (important for TB, leishmaniasis)",
-    "Th2 → IL‑4, IL‑5, IL‑13, drives IgE and eosinophilia (asthma, helminths)",
-    "Th17 → IL‑17, recruits neutrophils (fungal infections)",
-    "Treg → IL‑10, TGF‑β, maintains tolerance"
+    "Thymic positive selection keeps T cells that can bind self-major histocompatibility complex molecules.",
+    "Negative selection removes T cells that react strongly to self antigens.",
+    "T cell receptor binds antigen peptide presented by major histocompatibility complex molecules.",
+    "CD28 binding to B7 gives the second signal needed for full activation.",
+    "Activated CD4 cells secrete cytokines such as interferon-gamma and interleukin-4.",
+    "Clonal expansion increases the number of antigen-specific T cells."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Clinically relevant T‑cell defects are either primary (genetic) or secondary (acquired). In low‑resource East African hospitals the most common secondary deficits are HIV infection, malnutrition, and chemotherapy for cancers.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "T cell activation depends on receptor recognition plus co-stimulation and cytokine signals. Effector T cells then use contact-dependent killing or cytokine release to eliminate targets.",
    "b": [
-    "HIV → progressive CD4+ loss, opportunistic infections (PCP, TB, cryptococcal meningitis)",
-    "Severe malnutrition → reduced thymic output, low CD4+ counts",
-    "Chemotherapy/rituximab → lymphopenia, increased bacterial/fungal sepsis"
+    "CD4 T helper cells recognize antigen with class II major histocompatibility complex molecules.",
+    "CD8 cytotoxic T cells recognize antigen with class I major histocompatibility complex molecules.",
+    "Th1 cells release interferon-gamma to activate macrophages against intracellular pathogens.",
+    "Th2 cells release interleukin-4 and interleukin-5 to support antibody and eosinophil responses.",
+    "Cytotoxic T cells release perforin and granzymes to induce target cell apoptosis.",
+    "Regulatory T cells release interleukin-10 and transforming growth factor-beta to suppress responses."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Assess quantity and function of T cells. In settings without flow cytometry, surrogate clinical clues guide management.",
+   "h": "Regulation and feedback",
+   "p": "Immune checkpoints and suppressive cytokines limit T cell activity after the threat is cleared. Failure of these controls can cause autoimmunity or excessive inflammation.",
+   "b": [
+    "CTLA-4 competes with CD28 for B7 and delivers an inhibitory signal.",
+    "Programmed death-1 on T cells binds its ligand on target cells to reduce activity.",
+    "Interleukin-2 promotes T cell growth during active immune responses.",
+    "Transforming growth factor-beta and interleukin-10 dampen effector T cell function.",
+    "Activation-induced cell death removes excess effector T cells after infection.",
+    "Persistent immune activation in chronic infection can exhaust T cells and reduce CD4 counts."
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "T lymphocytes coordinate cell-mediated immunity against intracellular pathogens and fungi throughout the body. Their dysfunction can produce infection, inflammation, or malignancy in multiple organs.",
+   "b": [
+    "CD4 T cells activate macrophages via interferon-gamma to kill intracellular organisms such as mycobacteria.",
+    "Th2 cells drive IL-4 and IL-5 responses, causing IgE production and eosinophilic inflammation.",
+    "Granulomas contain epithelioid macrophages, multinucleated giant cells, lymphocytes, and fibrous cuffing.",
+    "T-cell lymphomas arise from malignant T lymphocytes or precursors in lymphatic tissue.",
+    "Low CD4 counts increase risk of Pneumocystis jirovecii pneumonia and other opportunistic infections.",
+    "T cells help B cells produce antibodies, linking cellular and humoral immunity."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "T-cell development and function depend on thymic education, antigen presentation, and cytokine signals. Genetic defects, infection, drugs, and malignancy can disrupt these processes.",
+   "b": [
+    "Thymic selection removes self-reactive T cells and preserves useful clones.",
+    "Antigen-presenting cells display peptide fragments bound to MHC molecules to T-cell receptors.",
+    "CD4 cells recognize MHC class II; CD8 cells recognize MHC class I.",
+    "HIV preferentially infects and depletes CD4 T cells, weakening cell-mediated immunity.",
+    "Immunosuppressants such as corticosteroids reduce T-cell activation and cytokine production.",
+    "Malnutrition and chronic infection impair thymic output and T-cell proliferation."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Loss or misdirection of T-cell responses permits opportunistic infection or causes autoimmune and allergic disease. Clonal T-cell transformation produces lymphoma.",
+   "b": [
+    "CD4 depletion below protective levels allows Pneumocystis jirovecii to cause severe pneumonia.",
+    "Th1 failure impairs macrophage activation and control of intracellular pathogens.",
+    "Excess Th2 cytokines IL-4 and IL-5 promote IgE-mediated allergy and eosinophilic inflammation.",
+    "Autoreactive T cells can attack self tissues and drive autoimmune organ injury.",
+    "Malignant transformation of T cells or precursors produces T-cell non-Hodgkin lymphoma.",
+    "Granulomatous inflammation may persist and cause fibrosis in chronic infections."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "T-cell deficiency presents with recurrent or severe opportunistic infections, while excess activity causes inflammation or allergy. Lymphoma causes nodal or extranodal disease.",
+   "b": [
+    "Pneumocystis pneumonia causes fever, dry cough, dyspnoea, and hypoxaemia when CD4 is very low.",
+    "Chronic granulomatous disease may cause cough, weight loss, and organ-specific symptoms.",
+    "Allergic T-cell responses cause wheeze, rhinitis, itching, and eosinophilia.",
+    "Autoimmune T-cell disease can produce rash, joint pain, or organ failure.",
+    "T-cell lymphoma presents with painless lymphadenopathy, fever, night sweats, and weight loss.",
+    "Cutaneous T-cell lymphoma may show patches, plaques, or tumours on the skin."
+   ],
    "t": [
     {
-     "a": "CD4+ count by flow cytometry",
-     "b": "How many functional helper T cells are present? → <200 cells/µL predicts high risk of PCP; 200‑350 cells/µL indicates need for prophylaxis against opportunists."
+     "a": "CD4 count",
+     "b": "Guides immunodeficiency severity and risk of Pneumocystis pneumonia; lower counts mean higher risk."
     },
     {
-     "a": "CD8+ count or CD4/CD8 ratio",
-     "b": "What is the balance of cytotoxic to helper T cells? → Low ratio (<1) suggests advanced HIV; high ratio may indicate immune reconstitution."
+     "a": "HIV serology and viral load",
+     "b": "Confirms HIV as a cause of CD4 depletion and monitors treatment response."
     },
     {
-     "a": "Delayed‑type hypersensitivity skin test (e.g., tuberculin)",
-     "b": "Is cell‑mediated immunity intact? → Anergy (no induration) points to severe T‑cell dysfunction."
+     "a": "Lymph node biopsy",
+     "b": "Confirms lymphoma and distinguishes T-cell from B-cell origin."
+    },
+    {
+     "a": "Sputum or bronchoalveolar lavage microscopy",
+     "b": "Detects Pneumocystis jirovecii in immunosuppressed patients with cough and hypoxia."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management focuses on correcting the underlying cause, preventing opportunistic infections, and supporting immune recovery.",
+   "h": "Investigations and interpretation",
+   "p": "T lymphocytes drive cell-mediated immunity against intracellular pathogens and fungi such as Pneumocystis jirovecii. Testing counts and subsets shows immune competence and guides opportunistic infection risk.",
    "b": [
-    "Start antiretroviral therapy (ART) promptly in HIV; monitor CD4+ rise.",
-    "Nutritional rehabilitation (protein‑rich diet, micronutrients) improves thymic output.",
-    "Prophylaxis: trimethoprim‑sulfamethoxazole when CD4+ <200 cells/µL; fluconazole for CD4+ <100 cells/µL in endemic areas.",
-    "Avoid high‑dose steroids unless indicated, as they further suppress T cells."
+    "CD4 count measures helper T cells per microlitre of blood and predicts risk of opportunistic infection.",
+    "CD8 count measures cytotoxic T cells and helps interpret immune activation.",
+    "CD4 percentage is useful when total lymphocyte count is unreliable.",
+    "Absolute lymphocyte count screens for T-cell deficiency on a full blood count.",
+    "Delayed-type hypersensitivity skin test assesses T-cell function in vivo.",
+    "Flow cytometry identifies T-cell surface markers and abnormal T-cell populations."
+   ],
+   "t": [
+    {
+     "a": "CD4 count",
+     "b": "Answers how many helper T cells are present; 200 or more cells per microlitre indicates lower risk of Pneumocystis pneumonia, below 200 indicates high risk."
+    },
+    {
+     "a": "CD8 count",
+     "b": "Answers cytotoxic T-cell number; a high ratio may reflect chronic viral immune activation."
+    },
+    {
+     "a": "Absolute lymphocyte count",
+     "b": "Answers whether total lymphocytes are low; below 1000 per microlitre suggests possible T-cell deficiency."
+    },
+    {
+     "a": "Delayed-type hypersensitivity test",
+     "b": "Answers whether T cells can respond to antigen; induration at 48 to 72 hours indicates preserved cell-mediated immunity."
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Examiners test integration of immunology with bedside reasoning.",
+   "h": "Clinical applications",
+   "p": "T-cell defects cause recurrent or severe infections with intracellular organisms and fungi. Restoration of T-cell function reduces opportunistic disease.",
    "b": [
-    "Link low CD4+ count to specific opportunistic infections.",
-    "Explain why PCP prophylaxis is started at <200 cells/µL.",
-    "Distinguish Th1‑driven diseases (TB, leishmaniasis) from Th2‑driven (helminths, allergic asthma)."
+    "CD4 below 200 per microlitre defines high risk for Pneumocystis jirovecii pneumonia.",
+    "Th1 cells secrete interferon-gamma to activate macrophages against intracellular bacteria.",
+    "Th2 cells produce IL-4 to support IgE and IL-5 to recruit eosinophils in allergic inflammation.",
+    "Granulomas contain T cells and macrophages and appear in chronic infections such as tuberculosis.",
+    "HIV primarily depletes CD4 T cells, weakening cell-mediated immunity.",
+    "T-cell lymphomas arise from malignant T lymphocytes and may involve lymph nodes or skin."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "T cells do not directly kill every pathogen and are not the same as B cells. Counts alone do not prove function.",
+   "b": [
+    "CD4 count measures number, not function; a normal count can coexist with poor T-cell responses.",
+    "T cells do not produce antibodies; B lymphocytes and plasma cells produce antibodies.",
+    "Not all granulomas are tuberculosis; sarcoidosis and fungal infection can also form granulomas.",
+    "A normal total lymphocyte count does not exclude a selective CD4 deficiency.",
+    "Cytotoxic T cells kill infected host cells, not free bacteria in the bloodstream."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about recurrent infections, interpret CD4 thresholds, and distinguish cell-mediated from humoral immunity.",
+   "b": [
+    "State normal CD4 count as approximately 500 to 1500 cells per microlitre in adults.",
+    "Explain that below 200 cells per microlitre indicates significant immunodeficiency.",
+    "Describe delayed-type hypersensitivity as induration at 48 to 72 hours after antigen injection.",
+    "Contrast Th1 interferon-gamma macrophage activation with Th2 IL-4 and IL-5 pathways.",
+    "Link HIV progression to falling CD4 count and rising opportunistic infection risk."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe opportunistic infection (e.g., cryptococcal meningitis, disseminated TB) in a patient with known low CD4+ count",
-  "Rapid CD4+ decline >50 cells/µL in a month despite ART",
-  "Unexplained persistent fever with neutropenia and lymphopenia"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does PCP become common when CD4+ falls below 200 cells/µL?",
-   "a": "CD4+ cells are essential for recruiting macrophages and producing cytokines that control Pneumocystis; their loss impairs clearance."
+   "q": "What do CD4+ T lymphocytes do?",
+   "a": "They coordinate cell-mediated immunity against intracellular pathogens and fungi such as Pneumocystis jirovecii."
   },
   {
-   "q": "Can a normal CD4+ count rule out HIV‑related immune dysfunction?",
-   "a": "No; functional defects can exist early, and CD8+ expansion or high viral load may still indicate risk."
+   "q": "How do Th1 cells help fight infection?",
+   "a": "They produce interferon-gamma, which activates macrophages to kill intracellular organisms."
   },
   {
-   "q": "What bedside sign suggests severe T‑cell deficiency?",
-   "a": "Recurrent oral thrush or chronic diarrhoea with weight loss in a young adult is a red flag."
+   "q": "Why does Pneumocystis pneumonia risk rise when CD4 count falls?",
+   "a": "Fewer CD4+ T cells weaken cell-mediated immunity, allowing Pneumocystis jirovecii to cause pneumonia."
   }
  ],
  "exam": [
-  "A 32‑year‑old HIV patient presents with dry cough and fever; CD4+ count is 180 cells/µL. What is the next immediate step? — Start empiric PCP prophylaxis (TMP‑SMX) and obtain sputum for Pneumocystis staining.",
-  "A malnourished child has persistent oral thrush despite antifungal therapy. Which immune parameter should you assess and why? — Measure CD4+ count; low values explain susceptibility and guide nutritional/ART interventions.",
-  "In a patient on chemotherapy for lymphoma, you note a CD4+ count of 150 cells/µL but no infections yet. What prophylactic measures are indicated? — Begin TMP‑SMX for PCP and consider fluconazole if local cryptococcal prevalence is high.",
-  "How does a Th1‑dominant response protect against intracellular bacteria, and which cytokine is pivotal? — IFN‑γ activates macrophages to kill intracellular organisms such as Mycobacterium tuberculosis.",
-  "A patient with severe asthma shows high eosinophil count and elevated IgE. Which T‑cell subset is driving this and what cytokine would you target? — Th2 cells; IL‑5 is key for eosinophil survival, targeted by anti‑IL‑5 agents.",
-  "Why is high-dose corticosteroid therapy contraindicated in a patient with active TB and low CD4+ count? — Steroids further suppress Th1 responses, worsening bacterial control and increasing mortality.",
-  "Explain why a CD4/CD8 ratio <1 is more prognostic than absolute CD4+ count in early HIV infection. — The ratio reflects immune dysregulation; a falling ratio predicts faster progression even when CD4+ numbers are still modest.",
-  "A refugee from a schistosomiasis‑endemic area presents with eosinophilia and cough. Which T‑cell subset is likely predominant and what does this imply for treatment? — Th2 predominance; treat with praziquantel and consider anti‑IL‑4/IL‑5 strategies if severe eosinophilic lung disease."
+  "Describe the role of CD4+ T lymphocytes in immunity — central coordinators of cell-mediated immunity against intracellular pathogens and fungi such as Pneumocystis jirovecii",
+  "How do Th1 cells activate macrophages — they release interferon-gamma, which enhances macrophage killing of ingested organisms",
+  "What is the role of Th2 cells in allergic inflammation — they produce IL-4 to promote IgE synthesis and IL-5 to drive eosinophilic inflammation",
+  "What are granulomas made of — multinucleated giant cells surrounded by macrophages and T lymphocytes, seen in subacute or chronic inflammation",
+  "Why does Pneumocystis pneumonia risk increase as CD4 count falls — loss of cell-mediated immunity permits Pneumocystis jirovecii infection",
+  "Distinguish cell-mediated from humoral immunity — cell-mediated uses T lymphocytes; humoral uses B lymphocytes and antibodies",
+  "What happens in non-Hodgkin lymphoma — malignant transformation and growth of B or T lymphocytes or their precursors in the lymphatic system",
+  "How do T cells determine susceptibility to infection — through cytokine production and coordination of adaptive immune responses",
+  "Name two cytokines made by T helper cells and their effects — interferon-gamma activates macrophages; IL-4 promotes IgE synthesis",
+  "What is the main immune defect in advanced HIV infection — progressive CD4+ T lymphocyte depletion causing impaired cell-mediated immunity",
+  "Why are intracellular pathogens controlled mainly by T cells — infected cells present antigens to T cells, which then activate macrophages or kill target cells",
+  "What is the function of cytotoxic T lymphocytes — direct killing of virus-infected or abnormal body cells"
  ],
- "related": [
-  "B Lymphocytes",
-  "HIV Immunopathogenesis",
-  "Opportunistic Infections",
-  "Cytokine Profiles",
-  "Vaccination in Immunocompromised Hosts"
+ "mcqs": [
+  {
+   "q": "A patient with advanced HIV and CD4 count 80 cells per microlitre presents with fever, non-productive cough and hypoxia. Which T-lymphocyte defect best explains the increased risk of Pneumocystis jirovecii pneumonia?",
+   "o": [
+    "Loss of CD4 helper T-cell coordination of cell-mediated immunity",
+    "Excess CD8 cytotoxic T-cell activity",
+    "Defective B-cell antibody production",
+    "Neutrophil chemotaxis failure",
+    "Complement deficiency"
+   ],
+   "a": 0,
+   "e": "CD4 helper T cells activate macrophages and coordinate cell-mediated immunity against Pneumocystis; low CD4 counts raise risk. Antibody defects, neutrophil defects and complement deficiency are not the main mechanism, and CD8 excess does not cause this pattern."
+  },
+  {
+   "q": "Which cytokine mainly drives macrophage activation in cell-mediated immunity?",
+   "o": [
+    "Interferon-gamma from Th1 cells",
+    "IL-4 from Th2 cells",
+    "IL-5 from Th2 cells",
+    "IL-10 from regulatory T cells",
+    "IL-17 from Th17 cells"
+   ],
+   "a": 0,
+   "e": "Th1 cells release interferon-gamma, the key macrophage-activating cytokine. IL-4 and IL-5 favour IgE and eosinophil responses, IL-10 suppresses inflammation, and IL-17 mainly recruits neutrophils."
+  },
+  {
+   "q": "A child has recurrent viral and fungal infections, absent delayed-type hypersensitivity and normal antibody levels. Which lymphocyte function is most likely impaired?",
+   "o": [
+    "T-cell mediated immunity",
+    "B-cell antibody production",
+    "Natural killer cell cytotoxicity",
+    "Complement activation",
+    "Phagocyte oxidative burst"
+   ],
+   "a": 0,
+   "e": "Recurrent intracellular infections with absent delayed-type hypersensitivity and preserved antibodies indicate impaired T-cell immunity. Antibody, complement and phagocyte defects would not fit this pattern as well."
+  },
+  {
+   "q": "Which feature is typical of a granuloma in chronic inflammation?",
+   "o": [
+    "Multinucleated giant cells surrounded by macrophages and T lymphocytes",
+    "Neutrophil microabscesses only",
+    "Fibrin exudate without cells",
+    "Eosinophil-rich plaques",
+    "Neoplastic lymphoid follicles"
+   ],
+   "a": 0,
+   "e": "Granulomas consist of activated macrophages, T lymphocytes and often multinucleated giant cells, appearing in subacute or chronic inflammation. Neutrophil abscesses, fibrin alone, eosinophil plaques and neoplastic follicles are not typical granuloma structure."
+  },
+  {
+   "q": "Which immune mechanism underlies type I hypersensitivity?",
+   "o": [
+    "Th2 cells release IL-4 promoting IgE and IL-5 promoting eosinophils",
+    "Th1 cells release interferon-gamma activating macrophages",
+    "Cytotoxic T cells kill virus-infected cells",
+    "Regulatory T cells suppress IgE",
+    "Complement alone causes mast-cell degranulation"
+   ],
+   "a": 0,
+   "e": "Th2 cytokines IL-4 and IL-5 drive IgE synthesis and eosinophilic inflammation in type I hypersensitivity. Macrophage activation, cytotoxic killing, suppression and complement alone are not the main mechanism."
+  },
+  {
+   "q": "Which malignancy arises from malignant transformation of B or T lymphocytes or their precursors in the lymphatic system?",
+   "o": [
+    "Non-Hodgkin lymphoma",
+    "Acute bacterial endocarditis",
+    "Rheumatic carditis",
+    "Pneumocystis pneumonia",
+    "Type I hypersensitivity"
+   ],
+   "a": 0,
+   "e": "Non-Hodgkin lymphoma is a diverse group of solid tumours from B or T lymphocytes or precursors. The other options are infection, autoimmune heart disease, fungal pneumonia and allergy, not lymphoid malignancies."
+  },
+  {
+   "q": "A patient with advanced HIV and CD4 count 80 cells/microlitre presents with fever, dry cough and hypoxia. Chest X-ray shows bilateral interstitial infiltrates. Which organism is most likely?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Pneumocystis jirovecii",
+    "Mycobacterium tuberculosis",
+    "Klebsiella pneumoniae",
+    "Cryptococcus neoformans"
+   ],
+   "a": 1,
+   "e": "Pneumocystis jirovecii pneumonia classically occurs when CD4 count falls below 200 cells/microlitre and causes fever, dry cough, hypoxia and bilateral interstitial infiltrates. Bacterial pneumonia is more acute with lobar consolidation; tuberculosis often has upper lobe cavitation or lymphadenopathy; cryptococcus typically causes meningitis."
+  },
+  {
+   "q": "A child with recurrent severe viral and fungal infections has absent CD3-positive T lymphocytes. Which immune defect is most likely?",
+   "o": [
+    "Bruton agammaglobulinaemia",
+    "DiGeorge syndrome",
+    "Common variable immunodeficiency",
+    "Selective IgA deficiency",
+    "Chronic granulomatous disease"
+   ],
+   "a": 1,
+   "e": "DiGeorge syndrome causes thymic hypoplasia and deficient T-cell development, leading to recurrent viral and fungal infections. Bruton and common variable immunodeficiency mainly affect antibody production; selective IgA deficiency causes mucosal infections; chronic granulomatous disease impairs phagocyte killing."
+  },
+  {
+   "q": "A patient with HIV has CD4 count 150 cells/microlitre. Which prophylaxis is indicated to prevent Pneumocystis jirovecii pneumonia?",
+   "o": [
+    "No prophylaxis",
+    "Cotrimoxazole",
+    "Isoniazid",
+    "Fluconazole",
+    "Acyclovir"
+   ],
+   "a": 1,
+   "e": "Cotrimoxazole prophylaxis is recommended when CD4 count is below 200 cells/microlitre to prevent Pneumocystis jirovecii pneumonia. Isoniazid prevents tuberculosis, fluconazole prevents some fungal infections, and acyclovir targets herpes viruses."
+  },
+  {
+   "q": "A patient with HIV and CD4 count 50 cells/microlitre develops headache, fever and confusion. Lumbar puncture shows raised opening pressure and India ink-positive encapsulated yeast. What is the most likely diagnosis?",
+   "o": [
+    "Toxoplasma encephalitis",
+    "Cryptococcal meningitis",
+    "Tuberculous meningitis",
+    "Cerebral malaria",
+    "Bacterial meningitis"
+   ],
+   "a": 1,
+   "e": "Cryptococcal meningitis commonly occurs at very low CD4 counts and presents with headache, fever, confusion and India ink-positive encapsulated yeast in cerebrospinal fluid. Toxoplasma causes ring-enhancing lesions; tuberculous meningitis has lymphocytic pleocytosis and low glucose; cerebral malaria shows parasites on blood smear."
+  },
+  {
+   "q": "A patient with HIV and CD4 count 180 cells/microlitre is started on antiretroviral therapy. Two weeks later he develops fever, cervical lymphadenopathy and worsening pulmonary infiltrates. What is the most likely explanation?",
+   "o": [
+    "Drug allergy",
+    "Immune reconstitution inflammatory syndrome",
+    "Treatment failure",
+    "New tuberculosis infection",
+    "Pneumocystis progression"
+   ],
+   "a": 1,
+   "e": "Immune reconstitution inflammatory syndrome can occur after starting antiretroviral therapy when recovering T cells mount an inflammatory response against existing opportunistic infection, causing fever, lymphadenopathy and worsening infiltrates. Treatment failure does not usually occur within two weeks."
+  },
+  {
+   "q": "A patient with HIV and CD4 count 100 cells/microlitre presents with multiple violaceous skin plaques. Biopsy shows spindle cells and vascular slits. What is the most likely diagnosis?",
+   "o": [
+    "Kaposi sarcoma",
+    "Molluscum contagiosum",
+    "Seborrhoeic dermatitis",
+    "Drug eruption",
+    "Bacillary angiomatosis"
+   ],
+   "a": 0,
+   "e": "Kaposi sarcoma is associated with HHV-8 and immune suppression, presenting as violaceous plaques with spindle cells and vascular slits on biopsy. Molluscum contagiosum causes umbilicated papules; seborrhoeic dermatitis causes scaly patches; drug eruption is usually morbilliform."
+  }
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-28",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and a systematic physical exam reveal clues to T‑cell quantity, function and the pattern of opportunistic disease in low‑resource settings.",
-    "b": [
-     "Duration of symptoms and any recent opportunistic infection (e.g., cough, fever, skin lesions, oral thrush).",
-     "Known HIV status, CD4+ count (if known), ART adherence, recent viral load, or other immunosuppressive conditions (malnutrition, chemotherapy, steroids).",
-     "Weight loss, growth failure in children, recurrent sinopulmonary infections, or unusual skin lesions suggesting Th1, Th2 or Th17 deficiency.",
-     "Vaccination history (BCG, measles, varicella) and prior prophylaxis (TMP‑SMX, fluconazole).",
-     "Exposure history: TB contacts, endemic helminths, fungal spores, or recent travel to high‑risk areas."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for wasting, lymphadenopathy, oral thrush, or skin rashes; suggests chronic T‑cell depletion or specific subset dysfunction."
-     },
-     {
-      "a": "Palpation of lymph nodes (cervical, axillary, inguinal)",
-      "b": "Enlarged, firm nodes may indicate chronic infection (TB) or lymphoma; soft, tender nodes suggest acute viral infection."
-     },
-     {
-      "a": "Oral examination",
-      "b": "Scraping reveals white plaques that can be wiped (candida) versus ulcerative lesions (HSV, CMV); candida points to CD4+ <200 cells/µL."
-     },
-     {
-      "a": "Chest auscultation",
-      "b": "Crackles or wheeze may indicate TB (Th1) or asthma/helminth‑related eosinophilia (Th2); auscultation cannot differentiate pathogen."
-     },
-     {
-      "a": "Skin examination for papules, nodules, or depigmented patches",
-      "b": "Hypopigmented halo around a melanoma suggests CTL‑mediated immune attack; cannot confirm specific T‑cell subset."
-     },
-     {
-      "a": "Neurological exam (fundoscopy, reflexes)",
-      "b": "Signs of cryptococcal meningitis (headache, papilledema) hint at CD4+ <50 cells/µL; bedside exam cannot measure CD4+ directly."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and point‑of‑care tests answer whether T‑cell numbers are low, whether function is impaired, and which opportunistic infection is present.",
-    "b": [
-     "Full blood count with differential – lymphopenia (<1 000 cells/µL) supports T‑cell loss; neutrophilia may point to bacterial superinfection.",
-     "CD4+ T‑cell count (flow cytometry) – <200 cells/µL triggers PCP prophylaxis; <50 cells/µL triggers cryptococcal antigen screening; <100 cells/µL (or <50 in endemic areas) triggers fluconazole prophylaxis.",
-     "CD4/CD8 ratio – ratio <1.0 in chronic HIV suggests advanced disease; normal ratio does not exclude early depletion.",
-     "Serum cryptococcal antigen – positive at any CD4+ level warrants pre‑emptive fluconazole; negative does not rule out early infection.",
-     "GeneXpert MTB/RIF on sputum – detects TB in Th1‑dominant disease; a positive result guides anti‑TB therapy regardless of CD4+ count.",
-     "Serum IgE and eosinophil count – elevated values suggest Th2‑driven helminth infection or allergic asthma; does not measure T‑cell function.",
-     "IL‑2 receptor (sCD25) – elevated in active immune activation (e.g., severe HIV); not routinely available, use clinical surrogates if absent."
-    ],
-    "t": [
-     {
-      "a": "CD4+ count",
-      "b": "Answers quantitative T‑cell status; >500 cells/µL is normal, 200‑499 moderate, <200 severe, <50 very severe. If flow cytometer unavailable, use clinical scoring (weight, opportunistic infections)."
-     },
-     {
-      "a": "CD8+ count",
-      "b": "Helps calculate CD4/CD8 ratio; high CD8+ with low CD4+ may indicate chronic viral infection. Not diagnostic alone."
-     },
-     {
-      "a": "Serum beta‑D‑glucan",
-      "b": "Screen for invasive fungal disease (e.g., PCP) when CD4+ <200; positive supports PCP but needs confirmatory microscopy."
-     },
-     {
-      "a": "Chest X‑ray",
-      "b": "Identifies interstitial infiltrates typical of PCP, cavitary lesions of TB, or lymphadenopathy; cannot specify pathogen."
-     },
-     {
-      "a": "Sputum microscopy (Ziehl‑Neelsen)",
-      "b": "Detects acid‑fast bacilli; positive confirms TB in Th1‑dominant disease."
-     },
-     {
-      "a": "Skin biopsy with immunohistochemistry",
-      "b": "Shows CD8+ infiltrate in melanoma regression; confirms CTL activity but not systemic T‑cell count."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical, laboratory and imaging data to stage T‑cell immunodeficiency and prioritize management.",
-    "b": [
-     "Diagnose T‑cell deficiency when CD4+ <200 cells/µL or when recurrent opportunistic infections occur despite normal absolute lymphocyte count.",
-     "Stage HIV‑related T‑cell loss: Stage 1 CD4+ ≥500, Stage 2 350‑499, Stage 3 200‑349, Stage 4 <200 cells/µL (AIDS‑defining).",
-     "Severity of opportunistic infection: PCP mild (outpatient), moderate (hospitalised, O₂ < 94 %), severe (respiratory failure).",
-     "TB severity: pulmonary vs disseminated; use WHO clinical classification (Category I vs II) plus CD4+ count for adjunctive steroids.",
-     "Malnutrition grading (WHO): moderate (weight‑for‑age Z‑score –2 to –3) may lower CD4+ by ~20 %; severe (<‑3) may require urgent nutritional rehabilitation before ART."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic T‑cell deficiency or present with similar opportunistic patterns; careful differentiation avoids mismanagement.",
-    "t": [
-     {
-      "a": "Primary immunodeficiency (e.g., DiGeorge syndrome)",
-      "b": "Presents with low CD4+ from birth, facial anomalies, thymic hypoplasia; differentiate by congenital features and absence of HIV risk factors."
-     },
-     {
-      "a": "B‑cell deficiency (e.g., X‑linked agammaglobulinemia)",
-      "b": "Normal CD4+ count, recurrent bacterial infections, absent serum Ig; differentiate by normal T‑cell function tests and low immunoglobulins."
-     },
-     {
-      "a": "Chronic steroid use",
-      "b": "Causes functional T‑cell suppression with normal CD4+ count; look for medication history and reversible lymphopenia after taper."
-     },
-     {
-      "a": "Severe malnutrition without HIV",
-      "b": "Low CD4+ but no HIV antibodies; differentiate by negative rapid HIV test and presence of kwashiorkor/ marasmus signs."
-     },
-     {
-      "a": "Acute viral infection (e.g., EBV mononucleosis)",
-      "b": "Transient lymphocytosis with atypical lymphocytes; CD4+ may be normal; differentiate by heterophile antibody test and self‑limited course."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "Begin with rapid assessment, confirm T‑cell deficiency, then initiate definitive therapy, monitor response, and decide when to refer to specialist care.",
-    "b": [
-     "1. Immediate history of infections, vaccination, travel, drug use and family history of immunodeficiency.",
-     "2. Physical exam: lymphadenopathy, splenomegaly, skin lesions, oral thrush, respiratory signs.",
-     "3. Confirm diagnosis: CD4+ count, CD4/CD8 ratio, flow cytometry if available; otherwise use clinical surrogates (e.g., persistent thrush).",
-     "4. Start definitive treatment: antiretroviral therapy for HIV; nutritional rehabilitation for malnutrition; immunoglobulin if hypogammaglobulinemia; consider prophylaxis per CD4 thresholds.",
-     "5. Initiate prophylaxis: trimethoprim‑sulfamethoxazole for CD4+ <200; fluconazole for CD4+ <50; consider azithromycin for MAC if CD4+ <50.",
-     "6. Monitor: repeat CD4+ every 3–6 months, clinical review for new infections, drug side‑effects, adherence.",
-     "7. Escalate: if CD4+ <200 and no improvement, refer to infectious disease or transplant centre; if severe cytopenia or organ failure, consider hematology referral.",
-     "8. Avoid high‑dose steroids unless life‑threatening; avoid live vaccines; avoid nephrotoxic drugs in renal impairment."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects, interactions and management strategies for common drugs used in T‑cell deficiency.",
-    "b": [
-     "1. Trimethoprim‑sulfamethoxazole: rash, Stevens‑Johnson, hyperkalemia, nephrotoxicity; monitor renal function, electrolytes, CBC; avoid in severe renal failure.",
-     "2. Fluconazole: hepatotoxicity, drug interactions with CYP3A4 inhibitors/inducers; monitor LFTs, avoid in severe hepatic disease.",
-     "3. Antiretroviral therapy: lipodystrophy, neuropathy, hepatotoxicity, myopathy; monitor LFTs, CBC, lipid profile; avoid nephrotoxic ART in renal failure.",
-     "4. Immunoglobulin: anaphylaxis, aseptic meningitis, volume overload; pre‑test for IgA deficiency, monitor vitals during infusion.",
-     "5. Corticosteroids: immunosuppression, hyperglycaemia, hypertension; use lowest effective dose, taper slowly, monitor glucose and BP.",
-     "6. Herbal remedies: St. John’s wort, ginseng may reduce ART levels; counsel patients to avoid or disclose use."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalat",
-    "p": "Recognise early signs of serious complications and know when to refer or intensify therapy.",
-    "b": [
-     "1. Persistent fever >48h despite antibiotics: suspect opportunistic infection; refer for imaging and microbiology.",
-     "2. New neurological deficits: consider cryptococcal meningitis or CNS lymphoma; urgent lumbar puncture and referral.",
-     "3. Severe cytopenia (ANC <500, platelets <50k): consider marrow failure; refer to haematology.",
-     "4. Uncontrolled hyperglycaemia or hypertension in steroid therapy: adjust dose, refer to endocrinology.",
-     "5. Hepatic dysfunction with rising transaminases on fluconazole or ART: stop drug, refer to hepatology.",
-     "6. Recurrent infections despite prophylaxis: evaluate adherence, drug levels, consider alternative prophylaxis."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Factors that alter presentation, investigations or treatment in T‑cell deficiency.",
-    "b": [
-     "1. HIV: accelerates CD4 decline, alters drug metabolism, increases risk of TB and fungal infections.",
-     "2. TB: may mask or mimic opportunistic infections; requires concurrent ATT and careful drug interaction monitoring.",
-     "3. Malnutrition: reduces thymic output, blunts vaccine response, increases drug toxicity; provide protein‑rich diet and micronutrients.",
-     "4. Pregnancy: altered immune state, some ART teratogenic, avoid live vaccines, monitor fetal growth.",
-     "5. Diabetes: increases infection risk, complicates steroid use, monitor glucose closely.",
-     "6. Herbal remedies: can induce CYP enzymes, reducing ART efficacy; counsel patients.",
-     "7. Alcohol: hepatotoxic, interferes with ART metabolism, increases risk of pancreatitis.",
-     "8. Renal or hepatic failure: dose adjustments for ART, TMP‑SMX, fluconazole; avoid nephrotoxic drugs.",
-     "9. Age extremes: infants have immature immunity, elderly have comorbidities; tailor monitoring and drug choice."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored management for key populations with T‑cell deficiency.",
-    "b": [
-     "1. Children: use weight‑based dosing, monitor growth, consider early vaccination schedules, avoid live vaccines if CD4+ <200.",
-     "2. Pregnancy: prefer efavirenz‑based ART after first trimester, avoid fluconazole >200 mg/day, monitor fetal growth, counsel on breastfeeding.",
-     "3. Elderly: higher risk of drug toxicity, monitor renal/hepatic function, adjust ART doses, consider drug–drug interactions with polypharmacy.",
-     "4. People with HIV: integrate ART with prophylaxis, monitor viral load, counsel on adherence, screen for TB and hepatitis.",
-     "5. Low‑resource settings: use point‑of‑care CD4 testing, rely on clinical surrogates, prioritize TMP‑SMX and fluconazole, use generic ART, involve community health workers."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "CD4+ count <200 cells/µL: start PCP prophylaxis with TMP‑SMX",
-   "Normal CD4/CD8 ratio in healthy adults is 1.5–2.5; inversion (<1.0) is typical in chronic HIV",
-   "Th1 cells produce IFN‑γ, essential for macrophage activation against TB and leishmaniasis",
-   "Th2 cells produce IL‑4, IL‑5, IL‑13, driving IgE and eosinophilia in asthma and helminths",
-   "Th17 cells secrete IL‑17, recruiting neutrophils for fungal infections",
-   "Treg cells produce IL‑10 and TGF‑β, maintaining self‑tolerance",
-   "IL‑2 is required for T‑cell proliferation after antigen recognition"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Why is high‑dose corticosteroid therapy contraindicated in a patient with active TB and a low CD4+ count?",
-    "a": "Steroids further suppress cell‑mediated immunity, increasing risk of disseminated TB and opportunistic infections",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A malnourished child has persistent oral thrush despite antifungal therapy. Which immune parameter is most likely deficient?",
-    "a": "Low CD4+ T‑cell count due to impaired thymic output from malnutrition",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Explain how a Th1‑dominant response protects against intracellular bacteria and name the pivotal cytokine.",
-    "a": "IFN‑γ activates macrophages to kill ingested bacteria; IFN‑γ is the key cytokine",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient with severe asthma shows high eosinophil count and elevated IgE. Which T‑cell subset is driving this response?",
-    "a": "Th2 cells, producing IL‑4, IL‑5, IL‑13",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 4‑year‑old boy has recurrent bacterial sinopulmonary infections, low gamma globulin, normal T‑cell counts. What defect is most likely?",
-    "a": "B‑cell (humoral) immunodeficiency, e.g., X‑linked agammaglobulinemia",
-    "past": true
-   },
-   {
-    "q": "In tumor immunity, which molecule on a cytotoxic T lymphocyte mediates target cell killing?",
-    "a": "Perforin and granzymes released via the immunological synapse",
-    "past": true
-   },
-   {
-    "q": "Which clinical feature is characteristic of T‑lymphocyte defects, whether congenital or acquired?",
-    "a": "Recurrent viral infections, especially herpesviruses, and poor vaccine responses",
-    "past": true
-   },
-   {
-    "q": "A 19‑year‑old presents with fever, pharyngitis, lymphadenopathy, splenomegaly, atypical lymphocytes. What is the primary host cell type destroyed?",
-    "a": "CD4+ T lymphocytes are the main target of Epstein‑Barr virus",
-    "past": true
-   },
-   {
-    "q": "A 25‑year‑old with a pigmented skin lesion shows a surrounding zone of depigmentation. Histology shows loss of melanocytes. What is the likely diagnosis?",
-    "a": "Tinea versicolor (Malassezia), but the depigmentation suggests pityriasis versicolor; however, the question likely refers to vitiligo secondary to autoimmune T‑cell attack",
-    "past": true
-   },
-   {
-    "q": "A chronic viral infection causes liver damage primarily by cytotoxic T lymphocytes. Which virus is most likely?",
-    "a": "Hepatitis B virus, where CTLs mediate hepatocyte destruction",
-    "past": true
-   },
-   {
-    "q": "Which subtype of T lymphocytes directly targets and destroys infected or cancerous cells presenting foreign antigens?",
-    "a": "Cytotoxic CD8+ T lymphocytes (CTLs)",
-    "past": true
-   },
-   {
-    "q": "Which type of immunity is primarily mediated by T lymphocytes targeting intracellular pathogens and tumor cells?",
-    "a": "Cell‑mediated immunity",
-    "past": true
-   },
-   {
-    "q": "What bedside sign would you look for to assess for ascites in a patient with suspected liver disease?",
-    "a": "Shifting dullness: percussion over the abdomen shows dullness that shifts with position, indicating fluid"
-   },
-   {
-    "q": "If a patient has a CD4+ count of 150 cells/µL but no infections, what is the likely explanation?",
-    "a": "Recent ART initiation leading to CD4+ rise, or transient lymphopenia due to stress or infection"
-   },
-   {
-    "q": "Why is fluconazole prophylaxis recommended only when CD4+ <50 cells/µL?",
-    "a": "Risk of cryptococcal meningitis rises sharply below 50 cells/µL; prophylaxis reduces incidence"
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 28‑year‑old HIV patient with CD4+ 180 cells/µL presents with cough. Which prophylaxis is indicated?",
-    "o": [
-     "Fluconazole for cryptococcal",
-     "Azithromycin for atypical pneumonia",
-     "TMP‑SMX for PCP",
-     "Isoniazid for latent TB"
-    ],
-    "a": 2,
-    "e": "PCP prophylaxis starts at <200 cells/µL",
-    "past": true
-   },
-   {
-    "q": "A patient with a CD4+ count of 45 cells/µL is at risk for which opportunistic infection?",
-    "o": [
-     "Pneumocystis jirovecii",
-     "Cryptococcus neoformans",
-     "Mycobacterium avium complex",
-     "Herpes zoster"
-    ],
-    "a": 1,
-    "e": "Cryptococcal meningitis risk rises below 50 cells/µL",
-    "past": true
-   },
-   {
-    "q": "Which cytokine is produced by Th1 cells to activate macrophages?",
-    "o": [
-     "IFN‑γ",
-     "IL‑5",
-     "IL‑4",
-     "IL‑17"
-    ],
-    "a": 0,
-    "e": "IFN‑γ activates macrophages"
-   },
-   {
-    "q": "A 35‑year‑old with severe asthma has high IgE. Which T‑cell subset is responsible?",
-    "o": [
-     "Th1",
-     "Th2",
-     "Th17",
-     "Treg"
-    ],
-    "a": 1,
-    "e": "Th2 cells drive IgE and eosinophilia"
-   },
-   {
-    "q": "Which drug is NOT used for PCP prophylaxis?",
-    "o": [
-     "TMP‑SMX",
-     "Doxycycline",
-     "Azithromycin",
-     "Bacitracin"
-    ],
-    "a": 3,
-    "e": "Bacitracin is not an antibiotic for PCP"
-   },
-   {
-    "q": "A patient with a CD4/CD8 ratio <1.0 in early HIV infection indicates?",
-    "o": [
-     "Acute infection",
-     "Non‑infectious cause",
-     "Immune reconstitution",
-     "Chronic infection"
-    ],
-    "a": 3,
-    "e": "Inversion occurs in chronic HIV"
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Confusing CD4+ count thresholds for PCP and cryptococcal prophylaxis",
-   "Assuming CD4/CD8 inversion is universal in early HIV",
-   "Overlooking the need for fluconazole prophylaxis when CD4+ <50 cells/µL",
-   "Misidentifying Th2 cytokines as Th1 cytokines",
-   "Using steroids in active TB without considering immunosuppression",
-   "Failing to recognize that atypical lymphocytes indicate EBV infection",
-   "Misattributing low gamma globulin to T‑cell defect instead of B‑cell defect",
-   "Assuming all opportunistic infections occur only when CD4+ <200 cells/µL"
-  ],
-  "exam": [
-   "Why is high‑dose corticosteroid therapy contraindicated in a patient with active TB and a low CD4+ count? — Steroids further suppress cell‑mediated immunity, increasing risk of disseminated TB and opportunistic infections",
-   "A malnourished child has persistent oral thrush despite antifungal therapy. Which immune parameter is most likely deficient? — Low CD4+ T‑cell count due to impaired thymic output from malnutrition",
-   "Explain how a Th1‑dominant response protects against intracellular bacteria and name the pivotal cytokine. — IFN‑γ activates macrophages to kill ingested bacteria; IFN‑γ is the key cytokine",
-   "A patient with severe asthma shows high eosinophil count and elevated IgE. Which T‑cell subset is driving this response? — Th2 cells, producing IL‑4, IL‑5, IL‑13",
-   "A 4‑year‑old boy has recurrent bacterial sinopulmonary infections, low gamma globulin, normal T‑cell counts. What defect is most likely? — B‑cell (humoral) immunodeficiency, e.g., X‑linked agammaglobulinemia",
-   "In tumor immunity, which molecule on a cytotoxic T lymphocyte mediates target cell killing? — Perforin and granzymes released via the immunological synapse",
-   "Which clinical feature is characteristic of T‑lymphocyte defects, whether congenital or acquired? — Recurrent viral infections, especially herpesviruses, and poor vaccine responses",
-   "A 19‑year‑old presents with fever, pharyngitis, lymphadenopathy, splenomegaly, atypical lymphocytes. What is the primary host cell type destroyed? — CD4+ T lymphocytes are the main target of Epstein‑Barr virus",
-   "A 25‑year‑old with a pigmented skin lesion shows a surrounding zone of depigmentation. Histology shows loss of melanocytes. What is the likely diagnosis? — Tinea versicolor (Malassezia), but the depigmentation suggests pityriasis versicolor; however, the question likely refers to vitiligo secondary to autoimmune T‑cell attack",
-   "A chronic viral infection causes liver damage primarily by cytotoxic T lymphocytes. Which virus is most likely? — Hepatitis B virus, where CTLs mediate hepatocyte destruction",
-   "Which subtype of T lymphocytes directly targets and destroys infected or cancerous cells presenting foreign antigens? — Cytotoxic CD8+ T lymphocytes (CTLs)",
-   "Which type of immunity is primarily mediated by T lymphocytes targeting intracellular pathogens and tumor cells? — Cell‑mediated immunity",
-   "What bedside sign would you look for to assess for ascites in a patient with suspected liver disease? — Shifting dullness: percussion over the abdomen shows dullness that shifts with position, indicating fluid",
-   "If a patient has a CD4+ count of 150 cells/µL but no infections, what is the likely explanation? — Recent ART initiation leading to CD4+ rise, or transient lymphopenia due to stress or infection"
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-16",
-  "checked": "2026-11-16",
-  "trimmed": 2
- }
+ "saqs": [
+  {
+   "q": "Name the two main subsets of T lymphocytes and state one key function of each.",
+   "marks": 5,
+   "answer": "CD4+ helper T cells: coordinate adaptive immunity and activate macrophages and B cells. CD8+ cytotoxic T cells: directly kill infected or abnormal host cells."
+  },
+  {
+   "q": "How does interferon-gamma from Th1 cells activate macrophages?",
+   "marks": 5,
+   "answer": "Interferon-gamma binds macrophage receptors, increasing phagocytosis, antigen presentation and intracellular killing of pathogens."
+  },
+  {
+   "q": "Name two infections that become more likely when CD4+ T-lymphocyte count falls.",
+   "marks": 5,
+   "answer": "Pneumocystis jirovecii pneumonia and tuberculosis, including disseminated or extrapulmonary disease."
+  },
+  {
+   "q": "Describe the microscopic structure of a granuloma.",
+   "marks": 5,
+   "answer": "A granuloma consists of activated macrophages, often epithelioid or multinucleated giant cells, surrounded by T lymphocytes, sometimes with central caseous necrosis and a fibrous cuff."
+  },
+  {
+   "q": "Explain how Th2 cytokines drive allergic inflammation.",
+   "marks": 5,
+   "answer": "IL-4 promotes IgE class switching in B cells; IL-5 recruits and activates eosinophils, producing immediate and late-phase allergic tissue inflammation."
+  },
+  {
+   "q": "State why Aschoff bodies indicate a chronic immune process rather than acute infection.",
+   "marks": 5,
+   "answer": "Aschoff bodies contain T lymphocytes and macrophages with Anitschkow cells and appear in subacute or chronic rheumatic carditis, not during the initial acute infection."
+  },
+  {
+   "q": "Name one malignancy arising from transformed T lymphocytes.",
+   "marks": 5,
+   "answer": "Peripheral T-cell lymphoma, a non-Hodgkin lymphoma derived from mature T lymphocytes."
+  },
+  {
+   "q": "How do T lymphocytes determine susceptibility to intracellular pathogens?",
+   "marks": 5,
+   "answer": "Effective Th1 responses activate macrophages to kill intracellular organisms; weak or absent cell-mediated immunity permits persistent intracellular infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss T lymphocytes in cell-mediated immunity, including subsets, mechanisms, clinical importance in low-resource settings, granuloma formation and related disease.",
+   "marks": 20,
+   "answer": "**T-lymphocyte subsets and functions (4 marks)** T lymphocytes mature in the thymus and mediate adaptive cell-mediated immunity. CD4+ helper T cells recognise antigen presented by MHC class II and coordinate other immune cells through cytokines. CD8+ cytotoxic T cells recognise MHC class I and directly kill virus-infected or malignant cells. Th1 cells produce interferon-gamma, while Th2 cells produce IL-4 and IL-5. **Mechanisms of cell-mediated immunity (4 marks)** Th1-derived interferon-gamma activates macrophages, enhancing phagocytosis, antigen presentation and intracellular killing. CD8+ T cells release perforin and granzymes to induce apoptosis in target cells. T cells also provide help for B-cell antibody production and generate memory cells for long-term protection. **Clinical importance when CD4+ count falls (4 marks)** Low CD4+ T-lymphocyte counts impair cell-mediated immunity and increase risk of opportunistic infections. Pneumocystis jirovecii pneumonia becomes more likely as CD4+ count falls. Tuberculosis may present as disseminated or extrapulmonary disease. These infections are important causes of illness in East African and other low-resource hospitals. **Granuloma formation and structure (4 marks)** Persistent intracellular organisms stimulate Th1 responses and macrophage aggregation. Activated macrophages may fuse into multinucleated giant cells. T lymphocytes surround the macrophages, sometimes with central caseous necrosis and a fibrous cuff. Granulomas appear in subacute or chronic phases, such as tuberculosis. **Related immune and malignant conditions (4 marks)** Th2 responses produce IL-4, promoting IgE synthesis, and IL-5, causing eosinophilic inflammation in allergic disease. Aschoff bodies contain T lymphocytes and macrophages and occur in subacute or chronic rheumatic carditis. Non-Hodgkin lymphoma may arise from malignant transformation of B or T lymphocytes or their precursors. **Investigations and application (4 marks)** CD4+ T-lymphocyte count guides immune status and risk of opportunistic infection. Histology demonstrates granuloma structure and helps distinguish infections from malignancy. Clinical assessment should focus on fever, cough, weight loss, lymphadenopathy and skin or respiratory signs according to local epidemiology."
+  }
+ ],
+ "related": [],
+ "kind": "physiology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

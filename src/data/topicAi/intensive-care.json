@@ -1,174 +1,478 @@
 {
  "medical": true,
- "title": "Paediatric Intensive Care",
+ "clinicalScope": "Paediatric intensive care for critically ill children in East African low-resource hospitals.",
+ "title": "Paediatric Intensive Care Handbook",
  "subject": "Paediatrics",
- "summary": "Intensive care for children provides organ‑supportive treatment for life‑threatening illness or injury. In low‑resource settings clinicians must prioritize rapid assessment, simple bedside tools and pragmatic escalation.",
+ "summary": "Intensive care means close monitoring and organ support for very sick children. It treats life-threatening illness or injury when normal ward care is not enough.",
  "aka": [
+  "Paediatric ICU",
   "PICU",
-  "Paediatric ICU"
+  "Paediatric critical care"
+ ],
+ "glance": [
+  {
+   "a": "Who needs it",
+   "b": "Children with life-threatening illness or injury needing organ support."
+  },
+  {
+   "a": "Where",
+   "b": "Paediatric intensive care or high-dependency unit in a hospital."
+  },
+  {
+   "a": "Key support",
+   "b": "Airway, breathing, circulation, and close monitoring."
+  },
+  {
+   "a": "Escalation trigger",
+   "b": "Deterioration despite ward treatment or organ failure."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Paediatric intensive care is the provision of advanced monitoring and organ‑support (respiratory, cardiovascular, renal, neurologic) for children whose condition is unstable or deteriorating despite standard ward care.",
+   "h": "Definition and classification",
+   "p": "Paediatric intensive care provides organ-supportive treatment for life-threatening illness or injury in children. It is a level of care, not a single disease.",
    "b": [
-    "Requires a dedicated high‑dependency area with trained staff",
-    "Diagnosis is clinical – failure of at least one vital system or need for invasive support"
+    "Includes respiratory, cardiovascular, neurological, renal, and metabolic support.",
+    "Divided by organ system failing and by urgency of need.",
+    "High-dependency care gives closer observation without full intensive support.",
+    "Intensive care is for children at risk of death or permanent organ damage.",
+    "Care may be short-term after surgery or long-term for chronic failure.",
+    "Family-centred care involves parents in decisions and daily rounds."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is gauged by organ‑failure scores (e.g., PELOD‑2) and by the need for invasive interventions.",
+   "h": "Epidemiology",
+   "p": "Critically ill children occur in all settings but are more common where preventive care is limited. In East Africa, infections and trauma contribute heavily.",
    "b": [
-    "Mild: single organ dysfunction, no invasive ventilation",
-    "Moderate: two organ systems or need for non‑invasive ventilation",
-    "Severe: three or more organ failures or need for invasive ventilation/vasopressors"
+    "Common causes include severe pneumonia, sepsis, malaria, and diarrhoea with dehydration.",
+    "Road traffic injuries and burns are frequent surgical emergencies.",
+    "Newborns with prematurity or birth asphyxia often need neonatal intensive care.",
+    "Limited access to vaccines and early treatment increases PICU admissions.",
+    "Rural children often arrive late because of distance and transport cost.",
+    "Kenya and neighbouring countries have few paediatric intensive care beds."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African and similar low‑resource hospitals the common precipitants are infections, severe malaria, sickle‑cell crises, and trauma.",
+   "h": "Aetiology and risk factors",
+   "p": "Critical illness results from severe infection, injury, or worsening chronic disease. Delayed care and malnutrition raise the risk.",
    "b": [
-    "Severe pneumonia (bacterial, viral, TB)",
-    "Malaria with cerebral involvement or severe anaemia",
-    "Sickle‑cell vaso‑occlusive crisis or acute chest syndrome",
-    "Sepsis from Gram‑negative bacteraemia, HIV‑related opportunists",
-    "Traumatic head injury, burns, or foreign‑body airway obstruction"
+    "Severe bacterial infection or sepsis can progress to shock and organ failure.",
+    "Malaria with coma, repeated seizures, or breathing difficulty is high risk.",
+    "Severe pneumonia with low oxygen saturation needs urgent support.",
+    "Trauma from falls, burns, or road crashes causes head or spinal injury.",
+    "Malnutrition reduces reserve and worsens outcomes in critical illness.",
+    "Congenital heart disease and prematurity are important neonatal risks."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children arrive with altered consciousness, respiratory distress, shock, or oliguria. Look for rapid breathing, grunting, cyanosis, capillary refill >2 s, and a falling Glasgow Coma Scale.",
+   "h": "Pathogenesis: how it develops",
+   "p": "An initial insult triggers inflammation, poor oxygen delivery, or direct organ injury. Without support, this can lead to shock and multi-organ failure.",
    "b": [
-    "Respiratory failure: tachypnoea, use of accessory muscles, SpO₂ < 90 % on room air",
-    "Circulatory shock: tachycardia, weak pulses, cold extremities, MAP < 65 mmHg",
-    "Neurologic compromise: seizures, GCS ≤ 8, pupils unequal"
+    "Infection releases toxins and cytokines that widen blood vessels and lower blood pressure.",
+    "Low blood pressure reduces blood flow to kidneys, brain, and gut.",
+    "Hypoxia damages lung tissue and makes breathing harder.",
+    "Raised intracranial pressure reduces consciousness and can cause pupil changes.",
+    "Kidney failure reduces urine output and allows toxins to build up.",
+    "Organ support such as oxygen, fluids, or ventilation can reverse early damage."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "When a test is unavailable, rely on bedside signs (e.g., capillary refill for perfusion, respiratory pattern for ventilation) and treat empirically.",
+   "h": "Pathology and organ changes",
+   "p": "Intensive care supports children with life-threatening organ failure. It treats failing lungs, heart, kidneys, brain and circulation using monitoring and organ support.",
+   "b": [
+    "Lungs: alveoli fill with fluid or collapse, reducing oxygen exchange and causing respiratory failure.",
+    "Heart: pump failure lowers cardiac output, causing poor perfusion and shock.",
+    "Kidneys: acute tubular injury reduces urine output and allows waste products to build up.",
+    "Brain: swelling or reduced blood flow causes altered consciousness and seizures.",
+    "Gut: reduced blood flow injures the lining and may permit bacterial translocation.",
+    "Microscopy shows cell swelling, necrosis, inflammatory infiltrate and microthrombi in affected organs."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "A critically ill child shows signs of failing organs and poor tissue perfusion. Early recognition guides timely escalation to intensive care.",
+   "b": [
+    "Respiratory distress with grunting, nasal flaring, chest indrawing and cyanosis.",
+    "Shock signs: cold extremities, prolonged capillary refill, weak pulse and low urine output.",
+    "Altered consciousness, irritability, lethargy or coma from brain involvement.",
+    "Oliguria or anuria indicates kidney failure or severe hypoperfusion.",
+    "Jaundice, bleeding or abnormal glucose suggest liver failure.",
+    "Severe arrhythmia or anaphylaxis are life-threatening manifestations needing immediate care."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focused history identifies the precipitating illness and prior health. Examination detects organ failure and guides resuscitation priorities.",
+   "b": [
+    "Ask about fever, cough, diarrhoea, trauma, poisoning, birth history and vaccinations.",
+    "Assess airway patency, breathing effort, oxygen saturation and respiratory rate.",
+    "Measure heart rate, blood pressure, capillary refill and peripheral temperature.",
+    "Check Glasgow Coma Scale, pupil size and reaction, and seizure activity.",
+    "Inspect for rash, jaundice, oedema, bleeding and abdominal distension.",
+    "Monitor urine output, blood glucose and temperature trends regularly."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Bedside and laboratory tests identify organ failure and severity. Results determine escalation and monitoring needs.",
    "t": [
     {
      "a": "Pulse oximetry",
-     "b": "Is oxygenation adequate? → SpO₂ < 90 % indicates need for supplemental O₂ or ventilation"
+     "b": "Answers oxygenation status; saturation below 94% indicates hypoxaemia needing support."
     },
     {
-     "a": "Capillary blood glucose",
-     "b": "Is hypoglycaemia contributing? → < 2.5 mmol/L needs rapid glucose"
+     "a": "Blood glucose",
+     "b": "Answers hypoglycaemia or hyperglycaemia; below 2.5 mmol/L or above 10 mmol/L needs treatment."
+    },
+    {
+     "a": "Lactate",
+     "b": "Answers tissue hypoperfusion; high lactate suggests shock and poor prognosis."
     },
     {
      "a": "Full blood count",
-     "b": "Is there severe anaemia or leukocytosis? → Hb < 5 g/dL may need transfusion; WCC > 20 × 10⁹/L suggests bacterial sepsis"
+     "b": "Answers infection or anaemia; raised white cells suggest sepsis."
     },
     {
-     "a": "Blood film for malaria parasites",
-     "b": "Is malaria present? → Any parasitaemia in a sick child warrants antimalarial therapy"
+     "a": "Urea and creatinine",
+     "b": "Answers kidney function; rising values indicate acute kidney injury."
     },
     {
-     "a": "Serum electrolytes & creatinine",
-     "b": "Are kidneys failing? → Creatinine > 150 µmol/L or rising indicates AKI, consider dialysis if available"
-    },
-    {
-     "a": "Chest X‑ray (if portable unit exists)",
-     "b": "Is there pneumonia, pleural effusion, or pulmonary oedema? → Guides antibiotics and ventilation strategy"
-    },
-    {
-     "a": "Point‑of‑care lactate",
-     "b": "Is tissue hypoperfusion present? → Lactate > 2 mmol/L suggests shock, need for fluids/vasopressors"
+     "a": "Chest X-ray",
+     "b": "Answers pneumonia, pleural effusion or lung collapse; guides ventilation decisions."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled shock, refractory hypoxia, severe metabolic acidosis, and multi‑organ failure rapidly increase mortality.",
+   "h": "Differential diagnosis",
+   "p": "Severe illness in a child means one or more body systems are failing and organ support may be needed. Many conditions can look similar at first, so the team must distinguish treatable causes before choosing therapy.",
    "b": [
-    "Persistent MAP < 65 mmHg despite 40 mL/kg fluid bolus",
-    "SpO₂ < 85 % on maximal O₂",
-    "Lactate > 4 mmol/L after initial resuscitation",
-    "New arrhythmia or cardiac arrest"
+    "Severe pneumonia: cough, fast breathing, chest indrawing, danger signs, low oxygen saturation.",
+    "Severe sepsis or septic shock: fever or hypothermia, poor perfusion, weak pulse, altered consciousness.",
+    "Meningitis or encephalitis: fever, headache, neck stiffness, reduced consciousness, seizures.",
+    "Severe malaria: fever, impaired consciousness, seizures, severe anaemia, dark urine.",
+    "Severe diarrhoea with dehydration: sunken eyes, slow skin pinch, lethargy, weak pulse.",
+    "Congenital heart disease with heart failure: breathlessness, poor feeding, hepatomegaly, poor growth."
    ]
   },
   {
-   "h": "Management",
-   "p": "First stabilise airway, breathing and circulation; then treat the underlying cause while providing organ support.",
+   "h": "Severity and staging",
+   "p": "Severity guides whether a child needs ward care, high-dependency care, or intensive care with organ support. Staging uses consciousness, circulation, breathing, and organ function.",
    "b": [
-    "Airway: head‑tilt‑chin‑lift, suction, consider endotracheal intubation if GCS ≤ 8 or SpO₂ < 90 % on O₂",
-    "Breathing: give high‑flow O₂; if PaO₂ < 60 mmHg or work of breathing severe, start bag‑valve‑mask ventilation then invasive ventilation",
-    "Circulation: 20 mL/kg isotonic fluid bolus; repeat once if shock persists; start noradrenaline infusion if MAP < 65 mmHg after fluids",
-    "Antibiotics: broad‑spectrum (e.g., ceftriaxone + gentamicin) within 1 hour for suspected sepsis; adjust for local resistance",
-    "Antimalarials: IV artesunate for severe malaria; follow with ACT",
-    "Blood transfusion: packed RBCs if Hb < 5 g/dL or symptomatic anaemia",
-    "Sickle‑cell crisis: IV fluids, analgesia, consider exchange transfusion if acute chest syndrome",
-    "Monitoring: hourly vitals, urine output, mental status, and lactate"
+    "Mild: stable vital signs, alert, feeding well, no organ support needed.",
+    "Moderate: one organ system affected, needs close monitoring and possible oxygen or fluids.",
+    "Severe: life-threatening organ dysfunction such as shock, respiratory failure, or impaired consciousness.",
+    "Critical: multi-organ failure or need for mechanical ventilation, inotropes, or dialysis.",
+    "Paediatric early warning score helps detect deterioration and triggers escalation.",
+    "Shock stage: compensated shock has normal blood pressure with poor perfusion; decompensated shock has hypotension."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After stabilisation, step‑down to high‑dependency or ward when organ support is weaned. Prevent recurrence with vaccination, malaria prophylaxis, sickle‑cell education, and early sepsis recognition.",
+   "h": "Management, step by step",
+   "p": "Initial care follows ABCDE: airway, breathing, circulation, disability, exposure, with frequent reassessment. Escalate early when a child worsens or fails to respond.",
    "b": [
-    "Vaccinate against pneumococcus, Hib, measles, and influenza",
-    "Provide insecticide‑treated nets and prompt malaria treatment",
-    "Educate families on sickle‑cell crisis triggers"
+    "Assess airway, breathing, circulation, consciousness, and exposure; call for senior help early.",
+    "Give oxygen if saturation is low and maintain airway position; avoid unnecessary suction.",
+    "Establish intravenous or intraosseous access and give fluids cautiously if shock is present.",
+    "Start broad-spectrum antibiotics without delay when sepsis or severe infection is suspected.",
+    "Treat seizures with a benzodiazepine and check blood glucose; correct hypoglycaemia promptly.",
+    "Monitor urine output, lactate, consciousness, and perfusion; escalate to intensive care if organ failure develops."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Paediatric high‑dependency unit (HDU) care, which provides non‑invasive monitoring but lacks invasive ventilation or vasopressor capability.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in paediatric intensive care treat infection, support circulation, and control seizures. Choice depends on likely cause, local resistance, and organ function.",
    "b": [
-    "HDU: no mechanical ventilation, limited vasoactive support",
-    "ICU: full invasive organ support"
+    "Broad-spectrum antibiotics: kill or stop growth of likely bacteria; given intravenously in severe illness.",
+    "Benzodiazepines: enhance GABA inhibition to stop seizures; may cause respiratory depression and hypotension.",
+    "Vasoactive drugs: improve blood pressure and organ perfusion by constricting vessels or increasing heart contractility.",
+    "Antimalarials: kill malaria parasites at specific life-cycle stages; may cause haemolysis in G6PD deficiency.",
+    "Monitor renal function, liver enzymes, blood glucose, electrolytes, blood pressure, and urine output.",
+    "Avoid drugs that worsen organ failure; adjust therapy based on culture results and clinical response."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "In severe malaria, peripheral parasitaemia may be low despite high parasite load; a normal white count does not exclude bacterial sepsis.",
+   "h": "Complications and red flags",
+   "p": "Paediatric intensive care supports children with life-threatening illness or injury using organ support and close monitoring. Early recognition of deterioration prevents cardiac arrest and death.",
    "b": [
-    "Low parasite density can still cause cerebral malaria",
-    "Normal lactate early in shock if sample delayed"
+    "Red flags: new or worsening respiratory distress, falling oxygen saturation, bradycardia, weak or absent pulses, falling consciousness, cold mottled skin, or oliguria.",
+    "Respiratory failure: rising work of breathing, exhaustion, silent chest, cyanosis, or apnoea requiring airway support and ventilation.",
+    "Shock: prolonged capillary refill, weak pulses, hypotension, altered consciousness, or lactate rising despite fluids.",
+    "Neurological deterioration: unequal pupils, posturing, seizures, or falling Glasgow Coma Scale suggesting raised intracranial pressure.",
+    "Sepsis: fever or hypothermia with tachycardia, tachypnoea, mottling, lethargy, or hypotension indicating organ dysfunction.",
+    "Cardiac arrest: unresponsiveness, absent normal breathing, and absent pulse requiring immediate resuscitation."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Pregnancy, birth events and newborn transition affect later intensive care needs. Children differ from adults in anatomy, physiology and drug response.",
+   "b": [
+    "Pregnancy: maternal sepsis, severe pre-eclampsia, or obstetric haemorrhage can cause fetal hypoxia and neonatal intensive care admission.",
+    "Breastfeeding: continue when possible; maternal critical illness may require temporary interruption and safe expression or donor milk.",
+    "Newborns: preterm birth, birth asphyxia, respiratory distress, congenital anomalies, or sepsis often need neonatal intensive care.",
+    "Children: smaller airways, higher oxygen consumption, and faster decompensation than adults require age-specific equipment and monitoring.",
+    "Older people: not a primary paediatric group; adolescent physiology approaches adult patterns near the end of childhood.",
+    "Kidney and liver disease: impaired drug clearance and fluid balance increase toxicity risk; adjust doses and monitor closely.",
+    "HIV: exposed or infected children have higher risk of severe infections, tuberculosis, and pneumonia; check status and antiretroviral adherence."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention reduces admissions, while structured follow-up detects late complications after intensive care. Prognosis depends on the underlying illness, organ failure severity, and timely treatment.",
+   "b": [
+    "Primary prevention: immunisation, clean water, sanitation, nutrition, malaria prevention, and safe delivery reduce serious illness.",
+    "Secondary prevention: early recognition of danger signs, prompt treatment, and referral stop progression to intensive care.",
+    "Tertiary prevention: rehabilitation, nutrition support, developmental assessment, and family education limit disability after critical illness.",
+    "Vaccination: follow national schedules for measles, pertussis, pneumococcus, rotavirus, and other childhood infections.",
+    "Screening: newborn hearing, vision, growth, and developmental checks identify problems after neonatal intensive care.",
+    "Public health: community health worker outreach, outbreak response, and referral transport improve access to paediatric intensive care.",
+    "Prognosis: many children recover well with timely organ support; severe sepsis, hypoxic brain injury, or multi-organ failure carry higher mortality and morbidity."
+   ],
+   "t": [
+    {
+     "a": "Glasgow Coma Scale",
+     "b": "Scores eye, verbal, and motor response; falling total indicates neurological deterioration and need for escalation."
+    },
+    {
+     "a": "Capillary refill time",
+     "b": "Press a nail bed until pale, release, and time colour return; more than 2 seconds suggests poor perfusion or shock."
+    },
+    {
+     "a": "Oxygen saturation by pulse oximetry",
+     "b": "Measures peripheral oxygen saturation; persistently low readings despite oxygen indicate respiratory failure or shunt."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Persistent MAP < 65 mmHg after fluids",
-  "SpO₂ < 85 % despite high‑flow O₂",
-  "GCS ≤ 8 or new seizures",
-  "Uncontrolled bleeding or massive haemolysis"
+  "Difficulty breathing",
+  "Blue lips or face",
+  "Not waking or very drowsy",
+  "Seizure",
+  "No urine passed",
+  "Cold hands and feet with weak pulse",
+  "Chest indrawing or grunting"
  ],
  "faq": [
   {
-   "q": "What is the first drug to give for severe malaria in a child?",
-   "a": "IV artesunate, because it rapidly reduces parasite load and is safe in children."
+   "q": "What is paediatric intensive care?",
+   "a": "A unit that gives organ-supportive treatment to children with life-threatening illness or injury."
   },
   {
-   "q": "When should I start a vasopressor?",
-   "a": "If MAP remains < 65 mmHg after 40 mL/kg fluid bolus and signs of poor perfusion persist."
+   "q": "When should a child go to intensive care?",
+   "a": "When there are life-threatening problems such as shock, severe breathing failure, or organ failure."
   },
   {
-   "q": "Can I manage a child with severe pneumonia without a ventilator?",
-   "a": "Only if SpO₂ stays ≥ 90 % on O₂ and work of breathing is mild; otherwise intubation is required."
+   "q": "What happens if blood pressure stays low after fluids?",
+   "a": "Start noradrenaline as first-line vasopressor to keep mean arterial pressure at or above 65 mmHg and move to high-dependency or intensive care."
   }
  ],
  "exam": [
-  "A 4‑year‑old with malaria presents with a GCS = 7, SpO₂ = 82 % on room air, and a capillary refill of 4 s – what are the immediate priorities? — Secure airway, give 20 mL/kg fluid, start IV artesunate, and prepare for invasive ventilation.",
-  "A child with sickle‑cell disease develops chest pain, fever, and new infiltrate on X‑ray – how do you differentiate acute chest syndrome from pneumonia? — Look for sickle‑cell crisis triggers, rapid drop in Hb, and consider exchange transfusion; pneumonia lacks hemolysis.",
-  "Why is noradrenaline preferred over dopamine for paediatric shock refractory to fluids? — Noradrenaline has more predictable α‑adrenergic vasoconstriction with less tachyarrhythmia risk.",
-  "A patient on high‑flow O₂ still has PaCO₂ > 60 mmHg – what does this indicate and what is the next step? — Hypercapnia shows ventilatory failure; proceed to intubation and controlled ventilation.",
-  "What bedside sign suggests early fluid overload in a child on ICU? — Development of peripheral oedema and increasing abdominal girth despite stable vitals.",
-  "How would you adjust antibiotic therapy if local data show high resistance to ceftriaxone for Gram‑negative sepsis? — Switch to a carbapenem (e.g., meropenem) if available; otherwise add aminoglycoside coverage.",
-  "A child with severe pneumonia has a normal white count – does this rule out bacterial infection? — No; children can have normal or low WCC in severe infection, treat empirically.",
-  "When is exchange transfusion indicated in sickle‑cell disease in ICU? — When acute chest syndrome or stroke risk with Hb < 5 g/dL despite fluids, or rapid clinical deterioration."
+  "What is the definition of paediatric intensive care? — Organ-supportive treatment for children with life-threatening illness or injury.",
+  "Which warning signs need urgent medical care? — Difficulty breathing, blue lips or face, not waking, seizure, no urine, cold hands and feet with weak pulse, chest indrawing or grunting, temperature very high or very low.",
+  "What score indicates severe pneumonia requiring hospital or intensive care? — A score of 3 or more indicates severe pneumonia.",
+  "What should be done if a patient stays hypotensive after fluids? — Start noradrenaline first line to keep mean arterial pressure at or above 65 mmHg and move to high-dependency or intensive care.",
+  "Why is noradrenaline preferred as first-line vasopressor? — It is the accepted first-line agent to maintain mean arterial pressure at or above 65 mmHg in shock.",
+  "What does a SOFA score increase of 2 or more signal in an intensive care sepsis alert? — It triggers an alert for possible sepsis and need for escalation.",
+  "Which severe manifestations require immediate drug cessation and intensive care? — Hepatic failure, acute kidney injury requiring dialysis, severe arrhythmia, or anaphylaxis.",
+  "What is the role of early identification of high-risk features? — It guides escalation to intensive care, interventional radiology, or surgery and improves survival.",
+  "What should be reassessed after bronchodilator treatment in asthma? — Repeat PEF and clinical observation; if still below 50 percent or deteriorating, consider IV magnesium sulfate and escalate to intensive care.",
+  "What is the outcome for severe forms of this condition in intensive care nurseries? — Even severe forms have a good outcome in intensive care nurseries."
+ ],
+ "mcqs": [
+  {
+   "q": "A 4-year-old child with severe pneumonia has central cyanosis, inability to drink, and grunting with every breath. Which feature defines severe pneumonia in a child aged 2 months to 5 years?",
+   "o": [
+    "Cough and fast breathing",
+    "Chest indrawing",
+    "Any general danger sign",
+    "Oxygen saturation 92% on air",
+    "Fever for 3 days"
+   ],
+   "a": 2,
+   "e": "A general danger sign such as inability to drink or breastfeed, vomiting everything, convulsions, lethargy or unconsciousness indicates severe pneumonia. Chest indrawing alone defines pneumonia, not severe pneumonia."
+  },
+  {
+   "q": "A 3-year-old with severe pneumonia has oxygen saturation 86% on room air. What is the correct oxygen target during initial management?",
+   "o": [
+    "Maintain saturation above 98%",
+    "Maintain saturation at 90% or above",
+    "Maintain saturation at 94% or above",
+    "Maintain saturation at 100%",
+    "No oxygen unless saturation below 80%"
+   ],
+   "a": 1,
+   "e": "Oxygen should be given to maintain saturation at 90% or above in children with severe pneumonia and hypoxaemia. Higher targets are not required and may waste limited oxygen supplies."
+  },
+  {
+   "q": "A child with severe pneumonia is breathing 60 breaths per minute with severe lower chest wall indrawing and nasal flaring. Which investigation is most useful to confirm the diagnosis and assess severity?",
+   "o": [
+    "Blood culture",
+    "Chest X-ray",
+    "Pulse oximetry",
+    "Sputum Gram stain",
+    "Bronchoscopy"
+   ],
+   "a": 2,
+   "e": "Pulse oximetry detects hypoxaemia and guides oxygen therapy in severe pneumonia. Chest X-ray may support the diagnosis but is not required to start treatment in low-resource settings."
+  },
+  {
+   "q": "A 2-year-old with severe pneumonia remains drowsy and has oxygen saturation 84% despite oxygen by nasal prongs. What is the next step?",
+   "o": [
+    "Continue nasal prongs and observe",
+    "Start intravenous antibiotics only",
+    "Escalate to intensive care for advanced airway support",
+    "Give oral antipyretic",
+    "Discharge with oral antibiotics"
+   ],
+   "a": 2,
+   "e": "Persistent hypoxaemia or deteriorating consciousness despite oxygen indicates respiratory failure and requires escalation to intensive care for possible intubation and ventilation."
+  },
+  {
+   "q": "A child in intensive care with severe pneumonia develops hypotension with cold extremities and delayed capillary refill after fluid resuscitation. Which vasopressor is first line to maintain mean arterial pressure at or above 65 mmHg?",
+   "o": [
+    "Dopamine",
+    "Noradrenaline",
+    "Adrenaline bolus",
+    "Isoprenaline",
+    "No vasopressor in children"
+   ],
+   "a": 1,
+   "e": "Noradrenaline is first line for persistent hypotension after fluids to keep mean arterial pressure at or above 65 mmHg. Dopamine is an alternative only when noradrenaline is unavailable."
+  },
+  {
+   "q": "A 5-year-old with severe pneumonia has a respiratory rate of 50 breaths per minute, oxygen saturation 93% on oxygen, and is alert. Which finding would most strongly indicate deterioration requiring intensive care review?",
+   "o": [
+    "Respiratory rate 48 breaths per minute",
+    "Oxygen saturation 94% on oxygen",
+    "New inability to wake or drink",
+    "Heart rate 130 beats per minute",
+    "Temperature 38.5°C"
+   ],
+   "a": 2,
+   "e": "New inability to wake or drink is a general danger sign and suggests clinical deterioration. Mild variations in respiratory rate, saturation or heart rate may be normal in this context."
+  },
+  {
+   "q": "A 2-year-old child with severe pneumonia has central cyanosis, inability to drink, and grunting. Which finding indicates severe pneumonia requiring intensive care referral?",
+   "o": [
+    "Cough for 3 days",
+    "Fever of 38°C",
+    "Chest indrawing",
+    "A score of 3 or more",
+    "Mild tachypnoea"
+   ],
+   "a": 3,
+   "e": "A score of 3 or more indicates severe pneumonia and hospital or intensive care admission. Cough duration, isolated fever, chest indrawing alone, and mild tachypnoea do not by themselves define the severe category."
+  },
+  {
+   "q": "A child with status asthmaticus has poor response to inhaled bronchodilators and repeat PEF remains below 50 percent of predicted. What is the next appropriate step?",
+   "o": [
+    "Continue observation only",
+    "Give oral antibiotic",
+    "Consider IV magnesium sulfate and escalate to intensive care",
+    "Start high-dose inhaled steroid alone",
+    "Discharge home"
+   ],
+   "a": 2,
+   "e": "If repeat PEF is still below 50 percent or the child is deteriorating, consider IV magnesium sulfate and escalation to intensive care. Observation, antibiotics, inhaled steroid alone, or discharge are inappropriate in this setting."
+  },
+  {
+   "q": "A child in septic shock remains hypotensive after adequate fluid resuscitation. Which vasopressor is first line to maintain mean arterial pressure at or above 65 mmHg?",
+   "o": [
+    "Dopamine",
+    "Noradrenaline",
+    "Adrenaline bolus",
+    "Furosemide",
+    "No treatment"
+   ],
+   "a": 1,
+   "e": "Noradrenaline is first line after fluids to keep mean arterial pressure at or above 65 mmHg and warrants high-dependency or intensive care placement. Dopamine is not first line, adrenaline bolus is not routine maintenance, furosemide worsens hypotension, and withholding treatment is unsafe."
+  },
+  {
+   "q": "A child with severe dengue develops shock, massive bleeding, and hepatic failure. What does early identification of these high-risk features guide?",
+   "o": [
+    "Home observation",
+    "Escalation to intensive care, interventional radiology, or surgery",
+    "Oral rehydration only",
+    "Antibiotic therapy",
+    "Discharge"
+   ],
+   "a": 1,
+   "e": "Early identification of shock, cirrhosis, or massive bleeding guides escalation to intensive care, interventional radiology, or surgery and improves survival. Home care, oral rehydration alone, antibiotics, or discharge do not address life-threatening complications."
+  },
+  {
+   "q": "A child has a severe drug reaction with anaphylaxis and acute kidney injury requiring dialysis. What is the immediate management?",
+   "o": [
+    "Continue the drug",
+    "Immediate drug cessation, intensive care, and specific antidotes where available",
+    "Observe for 24 hours",
+    "Give more of the same drug",
+    "Oral antihistamine only"
+   ],
+   "a": 1,
+   "e": "Severe manifestations such as anaphylaxis or dialysis-requiring kidney injury require immediate drug cessation, intensive care, and specific antidotes where available. Continuing or re-exposing to the drug, mere observation, or antihistamine alone is inadequate."
+  },
+  {
+   "q": "A 4-year-old child has a life-threatening illness requiring organ-supportive treatment. What does intensive care for children provide?",
+   "o": [
+    "Only observation",
+    "Organ-supportive treatment for life-threatening illness or injury",
+    "Only antibiotics",
+    "Only surgery",
+    "No treatment"
+   ],
+   "a": 1,
+   "e": "Intensive care for children provides organ-supportive treatment for life-threatening illness or injury. It is not limited to observation, antibiotics, surgery, or no treatment."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define paediatric intensive care and list three organ-supportive treatments used in low-resource settings.",
+   "marks": 5,
+   "answer": "Paediatric intensive care provides organ-supportive treatment for life-threatening illness or injury in children. Treatments include oxygen therapy, intravenous fluid resuscitation, and nasogastric or intravenous feeding. Other support includes airway suctioning, basic ventilation where available, and continuous monitoring of vital signs."
+  },
+  {
+   "q": "A child with severe pneumonia has a score of 3 or more. State where care should be given and one high-risk feature that guides escalation.",
+   "marks": 5,
+   "answer": "A score of 3 or more indicates severe pneumonia and care should be given in hospital or intensive care. High-risk features include shock, massive bleeding, or cirrhosis. Shock guides escalation to intensive care, interventional radiology, or surgery and improves survival."
+  },
+  {
+   "q": "After initial treatment, when should a child be considered for escalation to intensive care based on PEF response?",
+   "marks": 5,
+   "answer": "Reassess with repeat PEF and clinical observation. If PEF remains below 50 percent or the child is deteriorating, consider IV magnesium sulfate and escalation to intensive care. Continued respiratory distress or exhaustion also warrants escalation."
+  },
+  {
+   "q": "A child remains hypotensive after fluid resuscitation. State the target mean arterial pressure and the first-line vasopressor.",
+   "marks": 5,
+   "answer": "If hypotension persists after fluids, start noradrenaline as first-line vasopressor to keep mean arterial pressure at or above 65 mmHg. Move the child to a high-dependency or intensive care area for close monitoring and further support."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanisms, clinical features, investigations, management and complications of paediatric sepsis requiring intensive care in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Sepsis arises from bacterial, viral, fungal or parasitic infection. Common sources in children include pneumonia, diarrhoea with dehydration, meningitis, urinary tract infection and skin or soft-tissue infection. In low-resource settings, delayed presentation, malnutrition and incomplete immunisation increase risk. **Mechanism (4 marks)** Infection triggers a systemic inflammatory response with cytokine release, endothelial injury and microvascular thrombosis. This causes vasodilation, capillary leak, distributive shock and reduced tissue perfusion. Progressive organ dysfunction may affect the brain, kidneys, lungs, liver and coagulation system. **Features (4 marks)** Features include fever or hypothermia, tachycardia, tachypnoea, altered consciousness, irritability or lethargy, poor feeding, weak pulse, prolonged capillary refill, cold extremities and reduced urine output. Severe sepsis shows hypotension, oliguria, respiratory distress and signs of organ failure. **Investigations (4 marks)** Check blood glucose, haemoglobin, malaria smear where endemic, blood culture, lumbar puncture if meningitis is suspected, chest radiograph and urine testing. Measure oxygen saturation and monitor respiratory rate, heart rate, blood pressure and urine output. Repeat assessment guides response. **Management (4 marks)** Give oxygen, secure the airway if needed, and start rapid intravenous fluid resuscitation for shock. Begin broad-spectrum antibiotics without delay. If hypotension persists after fluids, start noradrenaline to keep mean arterial pressure at or above 65 mmHg and move to high-dependency or intensive care. Treat hypoglycaemia and manage seizures. **Complications (4 marks)** Complications include septic shock, acute kidney injury, respiratory failure, acute respiratory distress syndrome, disseminated intravascular coagulation, multi-organ failure and death. Early recognition and timely escalation improve survival."
+  }
  ],
  "related": [
-  "Paediatric Sepsis",
-  "Severe Malaria",
-  "Acute Chest Syndrome",
-  "Paediatric Respiratory Failure",
-  "Shock Management",
-  "Blood Transfusion in Children"
+  "Paediatric sepsis",
+  "Paediatric shock",
+  "Paediatric respiratory failure",
+  "Paediatric pneumonia",
+  "Paediatric asthma",
+  "Paediatric trauma",
+  "Paediatric organ failure",
+  "Paediatric hypotension"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

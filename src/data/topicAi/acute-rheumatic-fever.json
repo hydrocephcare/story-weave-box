@@ -1,163 +1,516 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Acute rheumatic fever is an autoimmune reaction occurring 2–4 weeks after a Group A streptococcal infection, causing pancarditis and migratory arthritis. It can progress to chronic rheumatic heart disease, especially mitral valve damage.",
+ "clinicalScope": "Autoimmune disease of children and young adults following Group A streptococcal infection, causing heart, joint, skin and brain inflammation",
+ "title": "Acute Rheumatic Fever",
+ "subject": "Medicine",
+ "summary": "Acute rheumatic fever is an inflammatory disease triggered by a throat infection with group A streptococci. It mainly affects children and young people, causing fever, joint pain, heart inflammation and skin rashes. It can permanently damage heart valves if untreated.",
  "aka": [
   "Rheumatic fever"
  ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Group A beta-haemolytic streptococcus (GABHS)"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets from untreated sore throat"
+  },
+  {
+   "a": "Key test",
+   "b": "Jones criteria combining clinical signs and evidence of recent strep infection"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Penicillin G benzathine to prevent recurrence and prevent carditis"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "ARF is a post‑streptococcal immune-mediated disease that meets the Jones criteria (major and minor) plus evidence of a recent streptococcal infection.",
+   "h": "Definition and classification",
+   "p": "Acute rheumatic fever is an autoimmune sequela of a recent group A streptococcal infection, affecting the heart, joints, skin and central nervous system. It is classified by the Jones criteria, which use major and minor clinical features and evidence of preceding streptococcal infection.",
    "b": [
-    "Major: migratory polyarthritis, carditis, Sydenham chorea, erythema marginatum, subcutaneous nodules.",
-    "Minor: fever, arthralgia, elevated ESR/CRP, prolonged PR interval."
+    "It is an autoimmune disease, not a direct infection of the heart.",
+    "Major criteria include migratory polyarthritis, carditis, Sydenham chorea, erythema marginatum and subcutaneous nodules.",
+    "Minor criteria are fever, arthralgia, elevated acute phase reactants and prolonged PR interval on ECG.",
+    "Evidence of recent streptococcal infection is required for a definite diagnosis.",
+    "The disease is staged as mild, moderate or severe based on the extent of carditis and heart failure."
    ],
    "t": [
     {
-     "a": "ASO/anti‑DNAse B titers",
-     "b": "Does the patient have recent streptococcal exposure? A high titre supports recent infection; normal does not exclude if test unavailable – rely on throat culture history."
+     "a": "Jones criteria",
+     "b": "Diagnostic framework requiring two major criteria or one major plus two minor criteria plus evidence of recent strep infection"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "The disease is most common in children aged 5 to 15 years and in populations with overcrowding and limited access to healthcare. In East Africa, it remains a leading cause of acquired heart disease in children and young adults.",
+   "b": [
+    "It is most common in children aged 5 to 15 years.",
+    "Transmission occurs via respiratory droplets from untreated group A streptococcal pharyngitis.",
+    "In Kenya and East Africa, it is a major cause of acquired heart disease in children.",
+    "The incidence is higher in low-resource settings with poor access to antibiotics.",
+    "The disease burden is linked to crowded living conditions and delayed treatment of sore throats."
+   ],
+   "t": [
+    {
+     "a": "Incidence",
+     "b": "High in East Africa, with estimates of 10 to 30 cases per 100,000 children in some regions"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The disease is caused by an autoimmune reaction to group A streptococcal antigens, particularly M protein. Risk factors include overcrowding, poor sanitation, limited access to healthcare, and a history of untreated or inadequately treated streptococcal infections.",
+   "b": [
+    "The trigger is a group A streptococcal pharyngitis or skin infection.",
+    "Autoantibodies cross-react with human tissues, especially heart valves and joints.",
+    "Overcrowding and poor living conditions increase the risk of infection.",
+    "Delayed or inadequate treatment of streptococcal infections increases the risk.",
+    "A history of rheumatic fever or rheumatic heart disease is a risk factor for recurrence."
+   ],
+   "t": [
+    {
+     "a": "M protein",
+     "b": "A surface protein on group A streptococci that triggers the autoimmune cross-reaction"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Following a group A streptococcal infection, molecular mimicry occurs where streptococcal antigens resemble human heart proteins. This leads to an autoimmune attack on the heart, joints, skin and brain, causing inflammation and the characteristic clinical features.",
+   "b": [
+    "Molecular mimicry occurs between streptococcal M protein and human heart proteins.",
+    "Autoantibodies form and attack heart valves, myocardium and endocardium.",
+    "Inflammation causes carditis, leading to mitral regurgitation and heart failure.",
+    "Joint inflammation causes migratory polyarthritis, moving from one joint to another.",
+    "Skin rashes like erythema marginatum and nodules appear due to immune complexes.",
+    "Sydenham chorea results from antibodies crossing the blood-brain barrier and affecting the basal ganglia."
+   ],
+   "t": [
+    {
+     "a": "Molecular mimicry",
+     "b": "The process where streptococcal antigens resemble human proteins, leading to an autoimmune attack"
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Acute rheumatic fever is an autoimmune reaction triggered by Group A streptococcal antigens that cross-react with human tissue, primarily affecting the heart, joints, skin, and brain. The acute inflammation shows fibrinoid necrosis and perivascular infiltrates of lymphocytes and plasma cells.",
+   "b": [
+    "Gross heart: diffuse pancarditis with endocardial, myocardial, and pericardial involvement",
+    "Microscopic heart: Aschoff bodies with Anitschkow cells and fibrinoid necrosis in myocardium",
+    "Joints: synovitis with villous hypertrophy and mononuclear cell infiltrates",
+    "Skin: leukocytoclastic vasculitis in erythema marginatum and sterile neutrophilic infiltrates in nodules",
+    "Brain: perivascular lymphocytic infiltrates in Sydenham chorea without true vasculitis",
+    "Rheumatic heart disease: progressive fibrosis and scarring of valve leaflets over months to years"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The presentation combines migratory joint inflammation, cardiac signs, and neurological or cutaneous manifestations developing 2–4 weeks after a streptococcal infection. Symptoms range from mild polyarthritis to severe heart failure depending on carditis severity.",
+   "b": [
+    "Migratory polyarthritis affecting large joints (knees, ankles, elbows) typically worse at night",
+    "Carditis: fever, tachycardia, new murmur, and possible pericardial friction rub",
+    "Erythema marginatum: pink macules with central clearing and serpiginous edges on trunk and limbs",
+    "Subcutaneous nodules: firm, painless over extensor surfaces or scalp, indicating severe carditis",
+    "Sydenham chorea: involuntary jerky movements, facial grimacing, and emotional lability",
+    "Low-grade fever and malaise often present with the initial streptococcal trigger"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A thorough history must identify a preceding Group A streptococcal infection and characterise the symptom timeline. Examination focuses on joint swelling, cardiac auscultation, and neurological screening to differentiate major Jones criteria.",
+   "b": [
+    "Document sore throat or impetigo occurring 2–4 weeks before ARF onset",
+    "Enumerate joint count: migratory polyarthritis involves ≥3 joints simultaneously",
+    "Cardiac exam: listen for new holosystolic murmur at apex radiating to axilla (mitral)",
+    "Check for pericardial rub (friction sound synchronous with heartbeat)",
+    "Neurological exam: assess for chorea with rapid, purpose-less movements and hypotonia",
+    "Inspect skin for erythema marginatum rash and subcutaneous nodules on exam"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and imaging tests support the Jones criteria; results must be interpreted in the context of preceding streptococcal infection and clinical probability. Echocardiography is now the gold standard for carditis detection.",
+   "t": [
+    {
+     "a": "ASO titre",
+     "b": "Answers: evidence of recent streptococcal infection; result means rising or high titre confirms antecedent infection"
+    },
+    {
+     "a": "ESR / CRP",
+     "b": "Answers: inflammation severity; result means elevated in active ARF, normal makes diagnosis unlikely"
+    },
+    {
+     "a": "ECG",
+     "b": "Answers: conduction abnormality; result means prolonged PR interval ≥0.20s suggests carditis"
     },
     {
      "a": "Echocardiography",
-     "b": "Is there carditis? Detects valve regurgitation or myocarditis; if unavailable, auscultation for murmurs and ECG for PR prolongation are used."
+     "b": "Answers: structural valve disease and regurgitation; result means new or worsening mitral/aortic regurgitation confirms carditis"
     },
     {
-     "a": "ESR/CRP",
-     "b": "Are inflammatory markers elevated? Helps count minor criteria; normal values do not rule out ARF in early disease."
+     "a": "Rapid antigen detection",
+     "b": "Answers: current streptococcal pharyngitis; result means positive throat swab supports antecedent infection"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acute rheumatic fever is an autoimmune illness that follows Group A streptococcal throat infection and causes joint, heart, skin and brain inflammation. It must be separated from other causes of fever, arthritis and carditis in children and young adults.",
+   "b": [
+    "Septic arthritis: one hot, very painful joint with fever and high white cell count; joint fluid culture grows bacteria.",
+    "Viral arthritis: symmetric small joint pain after a viral illness, usually self-limiting and without carditis.",
+    "Rheumatoid arthritis: persistent symmetric small joint swelling with morning stiffness and positive rheumatoid factor.",
+    "Systemic lupus erythematosus: arthritis with rash, renal disease, positive antinuclear antibodies and no preceding streptococcal infection.",
+    "Kawasaki disease: fever with conjunctival injection, red lips, strawberry tongue, rash and coronary artery changes.",
+    "Infective endocarditis: new murmur with fever, positive blood cultures and embolic signs, not post-streptococcal autoimmune arthritis."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the extent of carditis (mild, moderate, severe) and presence of heart failure. The modified Jones criteria (low‑risk vs. moderate‑high‑risk) guide diagnosis in different settings.",
+   "p": "Severity depends on whether the heart is involved and whether heart failure is present. Carditis can damage valves and lead to chronic rheumatic heart disease.",
    "b": [
-    "Mild: isolated arthritis or mild mitral regurgitation.",
-    "Moderate: polyarthritis plus moderate mitral regurgitation, no heart failure.",
-    "Severe: pancarditis with heart failure, large valve regurgitation, or conduction block."
+    "Mild: arthritis only, no carditis, no heart failure, normal heart size and no pulmonary congestion.",
+    "Moderate: polyarthritis with mild or moderate mitral regurgitation, no heart failure and stable circulation.",
+    "Severe: pancarditis with heart failure, large valve regurgitation, cardiomegaly or third degree heart block.",
+    "Carditis: inflammation of all heart layers, most serious when mitral or aortic valve regurgitation develops.",
+    "Chorea: involuntary purposeless movements, emotional lability and muscle weakness, may occur without arthritis.",
+    "Progression: repeated attacks increase risk of chronic rheumatic heart disease, especially mitral stenosis."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "ARF follows infection with Group A Streptococcus (Streptococcus pyogenes), usually pharyngitis; skin infections can also trigger in tropical regions.",
+   "h": "First steps in an emergency",
+   "p": "Assess airway, breathing and circulation immediately. Give oxygen if saturation is low and start cardiac monitoring if there is heart failure or arrhythmia.",
    "b": [
-    "Group A streptococcal pharyngitis – most common trigger.",
-    "Streptococcal impetigo – important in low‑resource, warm climates.",
-    "Concurrent infections (e.g., HIV, TB) may impair immunity and increase risk."
+    "Check pulse, blood pressure, respiratory rate, oxygen saturation and level of consciousness.",
+    "Listen for gallop rhythm, raised jugular venous pressure, basal crackles and peripheral oedema.",
+    "Obtain a 12 lead electrocardiogram to look for prolonged PR interval, tachycardia or heart block.",
+    "Request urgent echocardiography to confirm carditis, valve regurgitation and pericardial effusion.",
+    "Insert an intravenous line and send blood for full blood count, ESR, CRP and streptococcal antibody tests.",
+    "Treat heart failure with standard measures and involve senior medical staff early."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients, typically 5‑15 years old, develop fever, migratory polyarthritis, and cardiac murmurs within weeks of a sore throat.",
+   "h": "Management, step by step",
+   "p": "Treat the acute inflammation, eradicate streptococci and prevent recurrence with long term penicillin. Bed rest is advised while carditis is active.",
    "b": [
-    "Joint pain moves from one large joint to another, lasting days.",
-    "New systolic murmur (mitral regurgitation) or diastolic murmur (aortic).",
-    "Skin: erythema marginatum, subcutaneous nodules; neurologic: chorea."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Combine clinical criteria with targeted tests to confirm recent streptococcal infection and assess organ involvement.",
-   "b": [
-    "Throat culture or rapid antigen test if still symptomatic.",
-    "ECG for PR‑interval prolongation.",
-    "Chest X‑ray if heart failure suspected."
+    "Give benzathine penicillin intramuscularly to clear Group A streptococcal infection.",
+    "Use aspirin for arthritis and fever unless there is bleeding risk or allergy.",
+    "Use prednisolone for severe carditis with heart failure after senior review.",
+    "Start secondary prophylaxis with regular penicillin to prevent recurrent rheumatic fever.",
+    "Continue prophylaxis for at least five years or until age twenty one, whichever is longer.",
+    "Give lifelong prophylaxis after rheumatic heart disease or valve surgery develops."
    ],
    "t": [
     {
-     "a": "Rapid strep test",
-     "b": "Is there active GAS infection? Positive test confirms current infection; negative does not rule out prior infection."
+     "a": "Throat swab culture",
+     "b": "Confirms Group A streptococcus; negative result does not exclude recent infection."
     },
     {
-     "a": "Complete blood count",
-     "b": "Is there leukocytosis? Supports inflammation but is non‑specific."
+     "a": "Antistreptolysin O titre",
+     "b": "Rising titre supports recent streptococcal infection; single high value is less useful."
     },
     {
-     "a": "Echocardiography (if available)",
-     "b": "What is the degree of valve involvement? Detects regurgitation, pericardial effusion; if unavailable, rely on careful auscultation."
+     "a": "Erythrocyte sedimentation rate and C reactive protein",
+     "b": "Elevated in acute inflammation; used as minor Jones criteria."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Prolonged PR interval supports carditis; heart block indicates severe disease."
+    },
+    {
+     "a": "Echocardiography",
+     "b": "Detects valve regurgitation, pericardial effusion and subclinical carditis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prompt recognition prevents irreversible valve damage and heart failure.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Aspirin reduces inflammation and fever in acute rheumatic fever. Penicillin eradicates group A streptococcus and prevents recurrence.",
    "b": [
-    "Severe carditis with pulmonary edema.",
-    "Rapidly worsening murmur indicating valve rupture.",
-    "Neurologic deterioration from chorea or seizures."
+    "Aspirin blocks cyclo-oxygenase, lowering prostaglandin-mediated pain, fever and joint inflammation.",
+    "Aspirin is absorbed orally, metabolised in the liver and eliminated by the kidneys.",
+    "Aspirin may cause gastric irritation, bleeding, tinnitus and rare Reye syndrome in children.",
+    "Avoid aspirin in known hypersensitivity, active bleeding and significant liver or kidney impairment.",
+    "Aspirin interacts with anticoagulants, methotrexate and other NSAIDs; monitor for bleeding and salicylate toxicity.",
+    "Penicillin inhibits bacterial cell-wall synthesis, killing group A streptococci.",
+    "Penicillin is given by injection or orally, widely distributed and mainly renally eliminated.",
+    "Penicillin can cause hypersensitivity reactions, rash, diarrhoea and rarely anaphylaxis.",
+    "Avoid penicillin in confirmed severe hypersensitivity; monitor injection site and allergic signs."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying infection, control inflammation, and protect the heart.",
+   "h": "Complications and red flags",
+   "p": "Acute rheumatic fever can damage the heart valves and lead to chronic rheumatic heart disease.",
    "b": [
-    "Penicillin (IV or IM) to eradicate GAS – first‑line because of narrow spectrum and safety.",
-    "Anti‑inflammatory therapy: aspirin for arthritis and fever; corticosteroids if severe carditis.",
-    "Heart failure treatment: diuretics, ACE‑inhibitors, as per standard HF protocols."
+    "Carditis may cause heart failure, valve regurgitation or permanent valve damage.",
+    "Sydenham chorea causes involuntary movements and may persist for months.",
+    "Joint symptoms usually resolve without deformity, but recurrence can occur.",
+    "Red flags: breathlessness, orthopnoea, chest pain, new murmur, fainting or worsening joint swelling.",
+    "Seek urgent care for rapid heartbeat, leg swelling or inability to lie flat.",
+    "Repeated episodes increase the risk of chronic rheumatic heart disease."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term secondary prophylaxis prevents recurrence and progression to rheumatic heart disease.",
+   "h": "Special groups",
+   "p": "Treatment must be adjusted for pregnancy, young children and people with organ disease or HIV.",
    "b": [
-    "Monthly benzathine penicillin G for 5–10 years or until age 21, whichever is longer.",
-    "Regular echo every 1–2 years to monitor valve function.",
-    "Educate families about early treatment of sore throats."
+    "Use aspirin cautiously in pregnancy; avoid near term due to bleeding risk.",
+    "Penicillin is generally safe in pregnancy and breastfeeding.",
+    "Children are the main affected group; avoid aspirin if influenza or chickenpox is suspected.",
+    "Older people have higher bleeding and kidney risk with aspirin.",
+    "Adjust aspirin in kidney disease; use caution in liver disease.",
+    "HIV does not change acute rheumatic fever management unless co-infections are present."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic ARF’s joint or cardiac findings.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing streptococcal throat infection and recurrence protects the heart long term.",
    "b": [
-    "Septic arthritis – usually mono‑articular, high fever, positive joint fluid culture.",
-    "Systemic lupus erythematosus – ANA positive, multi‑system involvement, no recent strep.",
-    "Kawasaki disease – fever, mucocutaneous changes, coronary aneurysms, occurs in younger infants."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely normal, leading to missed diagnosis.",
-   "b": [
-    "ASO may be normal after skin infection; rely on anti‑DNAse B.",
-    "ECG PR prolongation can be absent in early carditis; auscultation remains essential.",
-    "Echocardiography may miss mild regurgitation if performed by inexperienced operator."
+    "Primary prevention means prompt treatment of group A streptococcal pharyngitis.",
+    "Secondary prevention uses regular penicillin to stop recurrent rheumatic fever.",
+    "Tertiary prevention treats chronic rheumatic heart disease and its complications.",
+    "No vaccine is currently available for group A streptococcus.",
+    "Screen close contacts of streptococcal cases where resources allow.",
+    "Public health measures include sore-throat awareness, hygiene and access to antibiotics."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of shortness of breath or chest pain",
-  "Rapidly worsening heart murmur or signs of heart failure",
-  "Severe joint swelling limiting movement"
+  "Chest pain",
+  "Shortness of breath",
+  "Palpitations",
+  "Fainting",
+  "Joint swelling with fever",
+  "New jerky movements",
+  "Worsening sore throat"
  ],
  "faq": [
   {
-   "q": "Why does a throat infection cause heart disease?",
-   "a": "Molecular mimicry makes antibodies against streptococcal antigens cross‑react with cardiac tissue, causing inflammation."
+   "q": "What causes acute rheumatic fever?",
+   "a": "An autoimmune reaction two to four weeks after a Group A streptococcal throat infection, sometimes after skin infection."
   },
   {
-   "q": "Is skin infection a valid trigger for ARF?",
-   "a": "Yes, especially in tropical, low‑resource settings where impetigo is common."
+   "q": "Who is most at risk?",
+   "a": "Children aged five to fifteen years, especially in crowded settings with limited access to antibiotics."
   },
   {
-   "q": "Can ARF recur after treatment?",
-   "a": "Recurrence is prevented by regular secondary penicillin prophylaxis; without it, each new strep infection can trigger ARF again."
+   "q": "Can it be prevented from coming back?",
+   "a": "Yes, with long-term antibiotic prophylaxis after the acute episode."
   }
  ],
  "exam": [
-  "List the major Jones criteria and explain how they are applied in a low‑resource setting.",
-  "Describe the pathophysiologic mechanism linking Group A streptococcus to cardiac inflammation.",
-  "Outline the acute management steps for a child with severe carditis due to ARF."
+  "What is the most common preceding infection and organism? — Group A streptococcal pharyngitis, occasionally skin infection; autoimmune reaction two to four weeks later.",
+  "What are the major Jones criteria? — Migratory polyarthritis, carditis, Sydenham chorea, erythema marginatum, subcutaneous nodules.",
+  "What are the minor Jones criteria? — Fever, arthralgia, raised ESR or CRP, prolonged PR interval.",
+  "What supporting evidence is needed? — Evidence of recent Group A streptococcal infection plus criteria fulfillment.",
+  "How is carditis recognized? — New murmur, pericardial rub, heart failure, or echocardiographic valve involvement.",
+  "Why is echocardiography important in suspected carditis? — It detects valve regurgitation not heard on auscultation and guides severity.",
+  "What is the initial treatment for the acute episode? — Anti-inflammatory therapy for arthritis and carditis; bed rest for significant carditis.",
+  "Why is aspirin avoided in some children? — Risk of Reye syndrome, especially with viral illness.",
+  "What is secondary prophylaxis? — Long-term antibiotics to prevent recurrent Group A streptococcal infection and rheumatic heart disease.",
+  "How long is prophylaxis given? — Depends on presence of carditis and residual heart disease, often for years or into adulthood.",
+  "What is the main long-term complication? — Chronic rheumatic heart disease, especially mitral valve damage.",
+  "What distinguishes migratory polyarthritis from septic arthritis? — Migratory polyarthritis moves between joints and is non-suppurative; septic arthritis is a single hot, painful joint with infection."
+ ],
+ "mcqs": [
+  {
+   "q": "A 10-year-old child presents 3 weeks after a sore throat with painful, swollen joints that move from one large joint to another. Which Jones criterion does this represent?",
+   "o": [
+    "Minor criterion",
+    "Major criterion",
+    "Supporting evidence of preceding streptococcal infection",
+    "Exclusion criterion",
+    "Not part of Jones criteria"
+   ],
+   "a": 1,
+   "e": "Migratory polyarthritis is a major Jones criterion. Arthralgia is minor only if arthritis is not counted as a major criterion. Elevated ESR or CRP and prolonged PR interval are minor criteria. Evidence of preceding Group A streptococcal infection is required separately."
+  },
+  {
+   "q": "Which finding best supports carditis in acute rheumatic fever?",
+   "o": [
+    "New murmur of mitral regurgitation",
+    "Fixed splitting of second heart sound",
+    "Loud first heart sound",
+    "Pericardial friction rub",
+    "Ejection click"
+   ],
+   "a": 0,
+   "e": "Carditis involves endocardium, myocardium, and pericardium and commonly produces a new regurgitant murmur, especially mitral regurgitation or Carey Coombs murmur. Fixed splitting suggests atrial septal defect. A loud first heart sound occurs in mitral stenosis. Pericardial rub and ejection click are not typical ARF features."
+  },
+  {
+   "q": "A child has migratory polyarthritis, fever, and elevated ESR. Throat culture is negative, but antistreptolysin O titre is high. What does the high titre indicate?",
+   "o": [
+    "Current active streptococcal throat infection",
+    "Recent Group A streptococcal infection",
+    "Rheumatic heart disease",
+    "Post-streptococcal glomerulonephritis",
+    "Viral infection"
+   ],
+   "a": 1,
+   "e": "A high antistreptolysin O titre supports recent Group A streptococcal infection, one requirement for Jones criteria diagnosis. It does not prove current infection because culture may be negative by the time ARF appears. It is not diagnostic of rheumatic heart disease or glomerulonephritis."
+  },
+  {
+   "q": "Which feature is a minor Jones criterion?",
+   "o": [
+    "Carditis",
+    "Erythema marginatum",
+    "Prolonged PR interval",
+    "Subcutaneous nodules",
+    "Sydenham chorea"
+   ],
+   "a": 2,
+   "e": "Prolonged PR interval is a minor Jones criterion. Carditis, erythema marginatum, subcutaneous nodules, and Sydenham chorea are major criteria. Fever, arthralgia, elevated ESR or CRP, and prolonged PR interval are the minor criteria."
+  },
+  {
+   "q": "A patient with acute rheumatic fever and carditis develops breathlessness, orthopnoea, and an enlarged liver. What does this indicate?",
+   "o": [
+    "Mild disease",
+    "Moderate disease",
+    "Severe disease with heart failure",
+    "Resolved disease",
+    "Post-streptococcal glomerulonephritis"
+   ],
+   "a": 2,
+   "e": "Breathlessness, orthopnoea, and hepatomegaly indicate heart failure, classifying carditis as severe. Mild disease is isolated arthritis or mild mitral regurgitation. Moderate disease is polyarthritis with moderate mitral regurgitation without heart failure. These features are not glomerulonephritis."
+  },
+  {
+   "q": "Which complication most commonly follows untreated or recurrent acute rheumatic fever?",
+   "o": [
+    "Infective endocarditis",
+    "Chronic rheumatic heart disease",
+    "Dilated cardiomyopathy",
+    "Pericardial constriction",
+    "Myocardial infarction"
+   ],
+   "a": 1,
+   "e": "Recurrent or severe acute rheumatic fever can cause chronic rheumatic heart disease, especially mitral valve damage. Infective endocarditis, dilated cardiomyopathy, constrictive pericarditis, and myocardial infarction are not the characteristic long-term complication of ARF."
+  },
+  {
+   "q": "A 10-year-old child has fever, painful migratory swelling of the knees and ankles, and a new apical systolic murmur two weeks after a sore throat. Which investigation result best supports the diagnosis?",
+   "o": [
+    "Positive throat culture for group A streptococcus",
+    "Elevated erythrocyte sedimentation rate",
+    "Positive anti-streptolysin O titre",
+    "Chest X-ray showing cardiomegaly",
+    "Blood culture growing streptococcus"
+   ],
+   "a": 2,
+   "e": "Elevated anti-streptolysin O titre indicates recent group A streptococcal infection and supports acute rheumatic fever. Throat culture is often negative by presentation. ESR is nonspecific. Chest X-ray and blood cultures do not establish the diagnosis."
+  },
+  {
+   "q": "A child with acute rheumatic fever and carditis has severe heart failure despite standard treatment. Which medication should be added?",
+   "o": [
+    "Aspirin",
+    "Prednisolone",
+    "Intravenous immunoglobulin",
+    "Digoxin",
+    "Penicillin alone"
+   ],
+   "a": 1,
+   "e": "Systemic corticosteroids are added for carditis with heart failure to reduce inflammation. Aspirin treats arthritis but does not replace steroids in severe carditis. Penicillin treats infection and prevents recurrence but does not control acute carditis."
+  },
+  {
+   "q": "A patient with acute rheumatic fever develops involuntary jerky movements of the hands and emotional lability. Which feature of Jones criteria does this represent?",
+   "o": [
+    "Carditis",
+    "Migratory polyarthritis",
+    "Sydenham chorea",
+    "Erythema marginatum",
+    "Subcutaneous nodules"
+   ],
+   "a": 2,
+   "e": "Sydenham chorea is a major Jones criterion and presents with involuntary movements and emotional lability. The other options are different major criteria with distinct findings."
+  },
+  {
+   "q": "A 12-year-old with acute rheumatic fever and carditis is being discharged. Which long-term measure prevents recurrence and progression to rheumatic heart disease?",
+   "o": [
+    "Monthly oral analgesic",
+    "Long-term penicillin prophylaxis",
+    "Lifelong anticoagulation",
+    "Annual echocardiography only",
+    "Stop all treatment after symptoms resolve"
+   ],
+   "a": 1,
+   "e": "Long-term penicillin prophylaxis prevents recurrent group A streptococcal infection and recurrent rheumatic fever, reducing progression to rheumatic heart disease. Analgesics and echocardiography do not prevent recurrence."
+  },
+  {
+   "q": "A pregnant woman with acute rheumatic fever and carditis requires anti-inflammatory treatment. Which drug should be avoided near term?",
+   "o": [
+    "Penicillin",
+    "Paracetamol",
+    "Aspirin",
+    "Prednisolone",
+    "Furosemide"
+   ],
+   "a": 2,
+   "e": "Aspirin should be avoided near term because of risks of maternal and neonatal bleeding and delayed closure of the ductus arteriosus. Penicillin is safe and essential for treatment and prophylaxis."
+  },
+  {
+   "q": "A child with acute rheumatic fever has marked cardiomegaly, gallop rhythm, and breathlessness at rest. How should this case be staged?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Recovered",
+    "Indeterminate"
+   ],
+   "a": 2,
+   "e": "Pancarditis with heart failure is classified as severe acute rheumatic fever. Mild disease is isolated arthritis or mild mitral regurgitation; moderate disease lacks heart failure."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 10-year-old child presents with fever and painful, shifting joint swelling two weeks after a sore throat. Name the most common preceding infection and the organism implicated in acute rheumatic fever.",
+   "marks": 5,
+   "answer": "The most common preceding infection is Group A streptococcal pharyngitis. The organism is Streptococcus pyogenes (Group A beta-haemolytic streptococcus). In some settings, skin infection can precede the disease."
+  },
+  {
+   "q": "List the major Jones criteria for acute rheumatic fever.",
+   "marks": 5,
+   "answer": "Major criteria are migratory polyarthritis, carditis, Sydenham chorea, erythema marginatum, and subcutaneous nodules."
+  },
+  {
+   "q": "A child with acute rheumatic fever has carditis. State two key urgent steps in assessment.",
+   "marks": 5,
+   "answer": "Perform urgent clinical assessment and obtain echocardiography to evaluate valve involvement and severity of carditis."
+  },
+  {
+   "q": "Outline the management of an acute episode of acute rheumatic fever.",
+   "marks": 10,
+   "answer": "Treat the preceding streptococcal infection with antibiotics. Give anti-inflammatory treatment such as aspirin or a corticosteroid for significant carditis. Provide bed rest and treat heart failure if present. Start long-term secondary prophylaxis with regular penicillin to prevent recurrence. Manage Sydenham chorea supportively and consider medication for severe movements."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Write short notes on acute rheumatic fever: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Acute rheumatic fever follows Group A streptococcal pharyngitis after a latent period of two to four weeks. It mainly affects children aged five to fifteen years. In some settings, streptococcal skin infection can precede the illness. It is uncommon in adults. **Mechanism (5 marks)** It is an autoimmune reaction. Antibodies and T cells generated against streptococcal antigens cross-react with human tissues, especially heart valves, joint synovium, brain, skin and subcutaneous tissue. This molecular mimicry causes inflammation in multiple sites. **Features (5 marks)** Major Jones criteria are migratory polyarthritis, carditis, Sydenham chorea, erythema marginatum and subcutaneous nodules. Minor criteria are fever, arthralgia, raised ESR or CRP, and prolonged PR interval. Evidence of recent streptococcal infection supports the diagnosis. **Investigations (5 marks)** Check throat swab or rapid antigen test for streptococcus. Measure ESR and CRP. Perform electrocardiography to detect prolonged PR interval or heart block. Obtain echocardiography urgently when carditis is suspected to assess valves and function. **Management (10 marks)** Treat streptococcal infection with antibiotics. Use aspirin for arthritis and fever. Give corticosteroids for significant carditis. Provide bed rest and manage heart failure if present. Control chorea movements if severe. Start long-term secondary prophylaxis with regular penicillin to prevent recurrence and progression. **Complications (5 marks)** The main complication is chronic rheumatic heart disease, especially mitral valve stenosis or regurgitation. Recurrent attacks worsen valve damage. Severe carditis can cause heart failure. Valve disease may later require surgical repair or replacement."
+  }
  ],
  "related": [
+  "Group A streptococcal infection",
   "Rheumatic heart disease",
-  "Group A streptococcal pharyngitis",
   "Sydenham chorea",
-  "Post‑streptococcal glomerulonephritis",
-  "Kawasaki disease",
-  "Infective endocarditis"
+  "Scarlet fever",
+  "Pharyngitis",
+  "Mitral stenosis",
+  "Infective endocarditis",
+  "Post-streptococcal glomerulonephritis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

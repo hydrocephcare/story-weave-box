@@ -1,601 +1,513 @@
 {
  "medical": true,
+ "clinicalScope": "Acute inflammation of brain parenchyma in East African hospitals",
+ "title": "Encephalitis",
  "subject": "Medicine",
- "summary": "Encephalitis is inflammation of brain parenchyma causing altered mental status, seizures, and focal deficits. Prompt recognition, investigation and treatment of the underlying cause are essential to reduce mortality and long‑term disability.",
+ "summary": "Encephalitis is brain inflammation causing confusion, seizures and focal signs. It is a medical emergency requiring urgent brain imaging and lumbar puncture to find the cause and start treatment.",
  "aka": [
-  "Brain inflammation",
-  "Acute encephalitis"
+  "Acute encephalitic syndrome",
+  "Viral encephalitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "HSV-1 is most common cause in East Africa"
+  },
+  {
+   "a": "Spread",
+   "b": "HSV-1 spreads via olfactory and trigeminal nerves"
+  },
+  {
+   "a": "Key test",
+   "b": "MRI shows temporal lobe lesions; PCR confirms HSV"
+  },
+  {
+   "a": "First-line",
+   "b": "Acyclovir IV within 72 hours of symptom onset"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Encephalitis is brain parenchymal inflammation confirmed by clinical features plus supportive CSF, imaging or histology. Diagnosis requires exclusion of mimics.",
+   "h": "Definition and classification",
+   "p": "Encephalitis is acute inflammation of the brain parenchyma itself, distinguished clinically from meningitis by early alteration in behaviour and focal neurological signs.",
    "b": [
-    "Fever, new onset altered consciousness, seizures, focal neurologic signs",
-    "CSF: pleocytosis (>5 cells/µL), elevated protein, normal/low glucose",
-    "MRI: T2/FLAIR hyperintensity in gray matter, especially temporal lobes"
+    "It is inflammation of brain tissue, not just the coverings.",
+    "Clinical distinction from meningitis: early altered behaviour and focal signs.",
+    "Classification: viral, autoimmune, paraneoplastic, and infectious (e.g., TB).",
+    "Infectious encephalitis is the most common cause in East Africa.",
+    "Autoimmune encephalitis (e.g., anti-NMDA receptor) is increasingly recognised.",
+    "Herpes simplex encephalitis is the most common cause of fatal encephalitis."
+   ]
+  },
+  {
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "The incidence is estimated at 1 to 10 cases per 100,000 population annually, with higher rates in children and the elderly.",
+   "b": [
+    "Incidence is 1 to 10 per 100,000 population per year.",
+    "Herpes simplex encephalitis (HSE) is the most common cause of fatal encephalitis.",
+    "Transmission of HSV-1 is via saliva, close contact, or orofacial lesions.",
+    "Risk factors include immunosuppression, advanced age, and recent upper respiratory infection.",
+    "In East Africa, HSE is the most common cause of sporadic encephalitis.",
+    "No vaccine is available for HSV-1, but measles vaccine prevents measles encephalitis."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The most common cause is herpes simplex virus type 1 (HSV-1), which accounts for approximately 10-20% of all encephalitis cases.",
+   "b": [
+    "HSV-1 is the most common cause of sporadic encephalitis.",
+    "Arboviruses (e.g., West Nile, Japanese encephalitis) are common in endemic areas.",
+    "Measles encephalitis is a rare complication of measles infection.",
+    "Autoimmune encephalitis is triggered by antibodies against neuronal surface proteins.",
+    "Paraneoplastic encephalitis is associated with underlying malignancies like teratoma.",
+    "Risk factors include immunosuppression, advanced age, and recent upper respiratory infection."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "HSV-1 enters the brain via the olfactory or trigeminal nerves, travels retrogradely to the temporal lobes, and causes direct neuronal injury.",
+   "b": [
+    "HSV-1 enters via olfactory or trigeminal nerve pathways.",
+    "The virus travels retrogradely to the temporal and frontal lobes.",
+    "Direct neuronal infection and lysis cause focal necrotizing inflammation.",
+    "Perivascular lymphocytic cuffing and glial nodules are seen on histology.",
+    "Inflammatory response leads to cerebral oedema and increased intracranial pressure.",
+    "Clinical signs correlate with the extent and location of brain damage."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Encephalitis is acute inflammation of the brain parenchyma, unlike meningitis which inflames the meninges. The brain is the main organ affected; severe cases can also involve the spinal cord and brainstem.",
+   "b": [
+    "Gross: brain may show swelling, congestion, petechial haemorrhages, and softening in affected lobes.",
+    "Microscopic: perivascular lymphocytic cuffing, microglial nodules, neuronophagia, and focal necrotising haemorrhagic inflammation.",
+    "Organs affected: cerebral cortex, white matter, basal ganglia, brainstem, and sometimes spinal cord.",
+    "HSV-1 classically causes focal necrotising haemorrhagic encephalitis of the temporal and inferior frontal lobes.",
+    "Arboviruses often seed the brain through the bloodstream and cause more diffuse parenchymal inflammation.",
+    "Pathology distinguishes parenchymal encephalitis from meningeal inflammation seen in meningitis."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Encephalitis presents as acute brain dysfunction with fever, headache, and altered consciousness. It may progress from prodrome to confusion, seizures, coma, and raised intracranial pressure.",
+   "b": [
+    "Early: fever, headache, malaise, nausea, and vomiting over hours to days.",
+    "Middle: altered consciousness, confusion, personality change, focal weakness, speech disturbance, or new seizures.",
+    "Late: coma, respiratory failure, fixed pupils, decerebrate posturing, and signs of raised intracranial pressure.",
+    "HSV encephalitis classically causes temporal lobe features such as aphasia, memory loss, and behavioural change.",
+    "Arboviral encephalitis may cause acute flaccid paralysis or parkinsonism depending on the virus.",
+    "Distinguish from meningitis: encephalitis has early altered consciousness; meningitis has prominent neck stiffness and photophobia."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Take a careful history of fever, headache, seizures, travel, insect bites, animal contact, sick contacts, and immune status. Examine consciousness, cranial nerves, motor power, reflexes, neck, and skin.",
+   "b": [
+    "Ask about recent travel, mosquito or tick bites, animal bites, sick contacts, immunosuppression, and incomplete immunisation.",
+    "Assess consciousness using Glasgow Coma Scale: eye, verbal, and motor responses scored to track deterioration.",
+    "Look for fever, altered behaviour, disorientation, focal weakness, new seizures, and reduced Glasgow Coma Scale.",
+    "Check neck stiffness and photophobia to help separate meningitis from encephalitis.",
+    "Inspect for rash, eschar, or bite marks suggesting vector-borne or zoonotic infection.",
+    "Note papilloedema, Cushing reflex, or unequal pupils as signs of raised intracranial pressure."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Lumbar puncture cerebrospinal fluid analysis is central when safe, supported by neuroimaging and targeted serology. Interpret results with the clinical picture and local epidemiology.",
+   "b": [
+    "Do lumbar puncture only after excluding contraindications such as papilloedema, focal neurology, or recent seizure.",
+    "Send CSF for cell count, protein, glucose, Gram stain, culture, and HSV PCR where available.",
+    "Compare CSF glucose with blood glucose; low CSF glucose suggests bacterial rather than viral infection.",
+    "A normal CT does not exclude encephalitis; MRI is more sensitive for temporal lobe changes.",
+    "Repeat lumbar puncture may be needed if the first is normal but suspicion remains high.",
+    "Treat empirically for bacterial meningitis and HSV encephalitis while awaiting results in a severely ill patient."
    ],
    "t": [
     {
-     "a": "CSF analysis",
-     "b": "Does the CSF show inflammatory changes? → Pleocytosis and protein rise support encephalitis; normal CSF suggests alternative diagnosis."
+     "a": "Non-contrast CT head",
+     "b": "Answers whether a mass, bleed, or swelling makes lumbar puncture unsafe; may show temporal lobe hypodensity or swelling in HSV encephalitis."
     },
     {
-     "a": "Brain MRI",
-     "b": "Is there focal parenchymal inflammation? → Hyperintense lesions confirm involvement; normal MRI early does not exclude disease."
+     "a": "Lumbar puncture cerebrospinal fluid",
+     "b": "Answers the likely cause: viral encephalitis usually shows lymphocytic pleocytosis, normal or mildly raised protein, and normal glucose; bacterial meningitis shows neutrophilic pleocytosis, high protein, and low glucose."
     },
     {
-     "a": "PCR/serology for pathogens",
-     "b": "Which infectious agent is present? → Positive result directs targeted therapy; negative does not rule out infection."
-    }
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is graded by level of consciousness, need for intensive care, and presence of complications.",
-   "b": [
-    "Mild: alert, no ICU, no seizures",
-    "Moderate: confusion, seizures controlled with medication",
-    "Severe: coma, refractory seizures, respiratory failure"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Identify the aetiology to guide therapy; infections dominate, especially in low‑resource settings.",
-   "b": [
-    "Viral: HSV‑1 (most common worldwide), Japanese encephalitis, dengue, Zika, rabies",
-    "Bacterial: Listeria, Mycobacterium tuberculosis (TB meningitis with encephalitic features)",
-    "Parasitic: Plasmodium falciparum (cerebral malaria)",
-    "Autoimmune: NMDA‑receptor encephalitis, post‑infectious ADEM"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Clinical picture evolves over hours to days, often after a prodrome of fever or viral illness.",
-   "b": [
-    "Fever, headache, neck stiffness",
-    "Altered mental status ranging from lethargy to coma",
-    "New seizures or focal neurologic deficits",
-    "Behavioral changes, hallucinations in autoimmune forms"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Targeted tests answer key clinical questions while considering resource limits.",
-   "t": [
-    {
-     "a": "Rapid antigen test for HSV",
-     "b": "Is HSV likely? → Positive directs acyclovir; if unavailable, start empiric therapy."
+     "a": "CSF HSV PCR",
+     "b": "Confirms herpes simplex virus encephalitis; a positive result supports aciclovir treatment, while a negative result does not fully exclude early disease."
     },
     {
-     "a": "Serum malaria smear",
-     "b": "Is cerebral malaria present? → Positive leads to antimalarial treatment; if unavailable, treat empirically in endemic area."
+     "a": "Arbovirus serology or PCR",
+     "b": "Identifies dengue, West Nile, Japanese encephalitis, or other local arboviruses from serum or cerebrospinal fluid."
+    },
+    {
+     "a": "Blood glucose, electrolytes, renal and liver tests",
+     "b": "Excludes hypoglycaemia, electrolyte disturbance, hepatic encephalopathy, and organ failure as causes of altered consciousness."
     },
     {
      "a": "EEG",
-     "b": "Are seizures ongoing or subclinical? → Diffuse slowing supports encephalitis; periodic discharges suggest specific viral causes."
+     "b": "Supports HSV encephalitis by showing periodic lateralised epileptiform discharges, often over the temporal lobes."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Recognise features that predict rapid deterioration.",
+   "h": "glance",
    "b": [
-    "Rapid progression to coma",
-    "Refractory seizures or status epilepticus",
-    "Brain herniation signs (pupillary changes)",
-    "Multiorgan failure"
+    "Organism: viruses such as HSV-1 and arboviruses",
+    "Spread: person-to-person for some viruses, mosquito or tick bites for arboviruses",
+    "Key test: cerebrospinal fluid analysis with HSV PCR",
+    "First-line treatment: intravenous aciclovir for suspected HSV encephalitis"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the cause first, then provide supportive care and monitor for complications.",
+   "h": "Differential diagnosis",
+   "p": "Encephalitis means inflammation of the brain parenchyma, causing fever with altered consciousness, unlike meningitis where neck stiffness dominates. In East African low-resource wards, distinguish it from cerebral malaria, bacterial meningitis, cerebral toxoplasmosis, cryptococcal meningitis, hypoglycaemia, and status epilepticus with postictal confusion.",
    "b": [
-    "Empiric IV acyclovir for suspected HSV until PCR negative",
-    "Broad‑spectrum antibiotics if bacterial meningitis cannot be excluded",
-    "Antimalarial (artesunate) in endemic regions with compatible presentation",
-    "High‑dose steroids for autoimmune encephalitis after infectious work‑up",
-    "Seizure control with benzodiazepines then levetiracetam; avoid phenytoin in hepatic failure"
+    "Cerebral malaria: fever, coma, malaria parasites on blood smear, common in children in endemic areas.",
+    "Bacterial meningitis: prominent neck stiffness, photophobia, purulent CSF with high neutrophils.",
+    "Cerebral toxoplasmosis: multiple ring-enhancing lesions on CT, often in advanced HIV.",
+    "Cryptococcal meningitis: subacute headache and confusion, positive cryptococcal antigen in CSF or blood.",
+    "Hypoglycaemia: rapid reversal of confusion after glucose, low bedside glucose.",
+    "Status epilepticus: prolonged seizure followed by postictal confusion, no fever unless another cause exists."
+   ],
+   "t": [
+    {
+     "a": "Lumbar puncture CSF analysis",
+     "b": "Distinguishes encephalitis from meningitis and identifies organisms when safe to perform."
+    },
+    {
+     "a": "Blood smear or malaria rapid test",
+     "b": "Excludes cerebral malaria in febrile patients from endemic areas."
+    },
+    {
+     "a": "CT head before lumbar puncture",
+     "b": "Checks for raised intracranial pressure or space-occupying lesion."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After acute care, assess neurologic recovery and vaccinate where appropriate.",
+   "h": "Management, step by step",
+   "p": "Treat encephalitis as a medical emergency. Secure the airway, breathing and circulation, check bedside glucose, and manage fever and seizures. Start empiric acyclovir immediately if herpes simplex encephalitis is possible, and do not delay treatment while awaiting investigations.",
    "b": [
-    "Neurorehabilitation for persistent deficits",
-    "Vaccination: Japanese encephalitis, measles, varicella, rabies post‑exposure prophylaxis",
-    "Education on mosquito bite avoidance in endemic areas"
+    "Assess airway, breathing, circulation, consciousness level, and bedside glucose in every patient.",
+    "Give oxygen if saturation is low and insert intravenous access for fluids and drugs.",
+    "Control seizures with a benzodiazepine according to local formulary and ward protocol.",
+    "Start intravenous acyclovir without delay when viral encephalitis is suspected.",
+    "Perform lumbar puncture only after excluding signs of raised intracranial pressure or focal neurology.",
+    "Treat cerebral malaria or bacterial meningitis if those diagnoses are more likely."
+   ],
+   "t": [
+    {
+     "a": "Glasgow Coma Scale",
+     "b": "Quantifies consciousness and tracks deterioration or improvement over time."
+    },
+    {
+     "a": "CSF white cell count and protein",
+     "b": "Supports viral encephalitis when lymphocytes predominate and bacterial infection is unlikely."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic encephalitis must be ruled out.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Acyclovir is the main antiviral for suspected herpes simplex encephalitis. Benzodiazepines control acute seizures. Glucose corrects hypoglycaemia. Oxygen supports hypoxia. Choice depends on likely cause, local formulary, and patient factors such as renal function and pregnancy.",
    "b": [
-    "Meningitis (meningeal signs predominate)",
-    "Stroke or intracranial hemorrhage",
-    "Severe metabolic encephalopathy (hypoglycaemia, hepatic failure)",
-    "Psychiatric disorders or conversion"
+    "Acyclovir mechanism: viral thymidine kinase phosphorylates it, then cellular enzymes make acyclovir triphosphate that inhibits viral DNA polymerase.",
+    "Acyclovir pharmacokinetics: oral bioavailability is low, intravenous route is used in severe disease, renal elimination requires dose adjustment in impairment.",
+    "Acyclovir adverse effects: renal impairment, crystalluria, nausea, headache, and rarely neurotoxicity at high levels.",
+    "Acyclovir contraindications: known severe hypersensitivity; caution with significant renal impairment.",
+    "Acyclovir interactions: nephrotoxic drugs such as aminoglycosides increase renal risk; monitor renal function.",
+    "Benzodiazepine mechanism: enhances GABA-A receptor opening, increasing chloride influx and neuronal inhibition.",
+    "Benzodiazepine adverse effects: respiratory depression, hypotension, sedation, and paradoxical agitation.",
+    "Benzodiazepine contraindications: severe respiratory depression unless airway support is available.",
+    "Monitor acyclovir therapy with renal function, urine output, and neurological status."
+   ],
+   "t": [
+    {
+     "a": "Acyclovir",
+     "b": "First-line for suspected herpes simplex encephalitis; start empirically and review with CSF and PCR results."
+    },
+    {
+     "a": "Benzodiazepine",
+     "b": "First-line for active convulsive seizures; watch breathing and blood pressure."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Beware of false‑negative or misleading findings.",
+   "h": "Complications and red flags",
+   "p": "Encephalitis can cause lasting brain injury or death. Early recognition of deterioration guides escalation to intensive care where available. Red flags include falling consciousness, uncontrolled seizures, and respiratory failure.",
    "b": [
-    "Early MRI may be normal despite encephalitis",
-    "CSF PCR can be negative in HSV if performed after 10 days",
-    "Peripheral eosinophilia may suggest parasitic infection but can be absent"
+    "Raised intracranial pressure: worsening headache, vomiting, declining consciousness, and Cushing reflex with bradycardia and hypertension.",
+    "Status epilepticus: prolonged or repeated seizures without recovery of consciousness between them.",
+    "Respiratory failure: weak cough, shallow breathing, low oxygen saturation, and need for airway support.",
+    "Permanent neurological deficits: memory loss, speech difficulty, weakness, or behavioural change after recovery.",
+    "Secondary infections: pneumonia and urinary tract infection from prolonged immobility and intubation.",
+    "Death: possible from severe brain swelling, uncontrolled seizures, or untreated treatable causes such as malaria."
+   ],
+   "t": [
+    {
+     "a": "Glasgow Coma Scale falling by two or more points",
+     "b": "Indicates neurological deterioration and warrants urgent senior review."
+    },
+    {
+     "a": "Pupils unequal or poorly reactive",
+     "b": "Suggests raised intracranial pressure or structural brain injury."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Encephalitis is acute inflammation of the brain parenchyma, causing fever, headache and altered consciousness. It differs from meningitis because brain tissue itself is inflamed, not just its coverings.",
+   "b": [
+    "Pregnancy: fever and altered consciousness need urgent lumbar puncture and aciclovir if herpes simplex is suspected; avoid delays.",
+    "Breastfeeding: continue unless the mother is too unwell; infection control depends on the identified cause.",
+    "Newborns and children: herpes simplex and arboviruses are important causes; look for fever, irritability, poor feeding, seizures or a bulging fontanelle.",
+    "Older people: presentations may be subtle, with confusion or weakness rather than fever; prognosis is often worse.",
+    "Kidney or liver disease: adjust aciclovir dosing and monitor renal function closely because aciclovir is renally cleared.",
+    "HIV: consider herpes simplex, cryptococcus, toxoplasma and tuberculosis; immune status guides testing and empiric treatment."
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "Prevention aims to stop infection before it reaches the brain and to limit spread once a case occurs. Public health measures depend on the local causative virus and its transmission route.",
+   "b": [
+    "Primary prevention: avoid mosquito bites with nets and repellent, and vaccinate against relevant viruses such as Japanese encephalitis where available.",
+    "Secondary prevention: early recognition of fever with altered consciousness, rapid lumbar puncture and prompt aciclovir reduce brain injury.",
+    "Tertiary prevention: rehabilitation, seizure control and management of cognitive or motor deficits after the acute illness.",
+    "Vaccination: measles, mumps, rubella and Japanese encephalitis vaccines prevent specific viral encephalitides where indicated.",
+    "Screening: no routine population screening; test pregnant women and people with HIV for relevant infections according to local guidelines.",
+    "Public health: mosquito control, case notification, outbreak investigation and community education on bite prevention and early care seeking."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid loss of consciousness",
-  "New onset seizures or status epilepticus",
-  "Signs of brain herniation (unequal pupils, abnormal breathing)",
-  "Severe respiratory distress"
+  "New confusion or reduced consciousness",
+  "Fever with new seizure",
+  "Focal weakness or new speech difficulty",
+  "Rapidly worsening headache with vomiting",
+  "Stiff neck with fever and altered behaviour",
+  "Inability to wake or respond normally"
  ],
  "faq": [
   {
-   "q": "Why start acyclovir before a definitive HSV diagnosis?",
-   "a": "HSV encephalitis has high mortality; early therapy dramatically improves outcome, and delay waiting for PCR is unsafe."
+   "q": "What is encephalitis?",
+   "a": "Acute inflammation of the brain parenchyma, usually viral, causing fever, headache and altered consciousness."
   },
   {
-   "q": "Can encephalitis be viral without fever?",
-   "a": "Yes; some viral encephalitides (e.g., HSV) may present with minimal fever, especially in immunocompromised patients."
+   "q": "How does it differ from meningitis?",
+   "a": "Meningitis inflames the meninges and causes prominent neck stiffness; encephalitis inflames brain tissue and causes early altered consciousness, seizures or focal deficits."
   },
   {
-   "q": "When are steroids indicated?",
-   "a": "After infectious causes are excluded, steroids are used for autoimmune encephalitis or to reduce cerebral edema in severe cases."
+   "q": "Are steroids always given?",
+   "a": "No. Steroids are generally avoided in viral encephalitis except as adjunctive therapy in herpes simplex encephalitis under specialist care."
   }
  ],
  "exam": [
-  "List the first‑line empiric treatment for suspected viral encephalitis and explain the rationale.",
-  "Describe the CSF findings that support a diagnosis of encephalitis and how they differ from bacterial meningitis.",
-  "Identify three red‑flag clinical features that require immediate ICU admission."
+  "What is the defining clinical feature of encephalitis? — Acute brain parenchymal inflammation with fever, headache and early altered consciousness, often with seizures or focal neurological deficits.",
+  "How do you distinguish encephalitis from bacterial meningitis? — Encephalitis shows early altered behaviour and focal signs; meningitis shows fever, headache, neck stiffness and photophobia with preserved consciousness early on.",
+  "Which virus is the classic cause of sporadic fatal encephalitis? — Herpes simplex virus type 1, typically affecting temporal and inferior frontal lobes.",
+  "Why is aciclovir started empirically? — To treat possible herpes simplex encephalitis, which has high mortality if therapy is delayed.",
+  "Why are steroids avoided in most viral encephalitis? — They may worsen outcomes except as adjunctive therapy in herpes simplex encephalitis under specialist care.",
+  "What cerebrospinal fluid pattern supports viral encephalitis? — Lymphocytic pleocytosis, normal or mildly raised protein, normal or mildly low glucose.",
+  "What does a normal CT scan exclude? — It does not exclude encephalitis; it mainly excludes mass lesion, abscess or major bleed before lumbar puncture.",
+  "When is lumbar puncture unsafe? — With signs of raised intracranial pressure such as papilloedema, severe depressed consciousness or focal mass signs.",
+  "What is the key supportive management? — Airway, breathing, circulation, seizure control, fever management, hydration and nursing care.",
+  "Which complication requires urgent escalation? — Status epilepticus, respiratory failure, progressive coma or uncontrolled raised intracranial pressure.",
+  "What should be considered in a patient with measles and new confusion? — Measles complicated by encephalitis; give vitamin A and manage supportively."
+ ],
+ "mcqs": [
+  {
+   "q": "A child with fever, headache and new confusion has no neck stiffness. Which finding best supports encephalitis rather than uncomplicated meningitis?",
+   "o": [
+    "Altered consciousness",
+    "Photophobia",
+    "Vomiting",
+    "Kernig sign",
+    "Neck pain"
+   ],
+   "a": 0,
+   "e": "Altered consciousness reflects parenchymal brain involvement typical of encephalitis. Photophobia, vomiting, Kernig sign and neck pain are meningeal irritation signs and do not distinguish encephalitis."
+  },
+  {
+   "q": "Which mechanism explains HSV-1 encephalitis predilection for the temporal lobes?",
+   "o": [
+    "Retrograde axonal transport via olfactory and trigeminal nerves",
+    "Haematogenous seeding from a skin lesion",
+    "Direct spread from the middle ear",
+    "Lymphatic spread from the oropharynx",
+    "Bacterial superinfection of brain tissue"
+   ],
+   "a": 0,
+   "e": "HSV-1 travels retrograde along olfactory and trigeminal nerves to the temporal and inferior frontal lobes. The other routes do not explain this characteristic distribution."
+  },
+  {
+   "q": "A patient with suspected encephalitis has a normal CT head. What is the next key investigation to confirm the diagnosis?",
+   "o": [
+    "Lumbar puncture for cerebrospinal fluid analysis",
+    "Repeat CT after 24 hours",
+    "Skull X-ray",
+    "Electroencephalogram only",
+    "Blood culture alone"
+   ],
+   "a": 0,
+   "e": "CT may be normal early in encephalitis. CSF analysis after excluding contraindications shows lymphocytic pleocytosis, raised protein and normal or low glucose, supporting viral encephalitis."
+  },
+  {
+   "q": "Which CSF pattern is most consistent with viral encephalitis?",
+   "o": [
+    "Lymphocytic pleocytosis, raised protein, normal glucose",
+    "Neutrophil predominance, very low glucose, high protein",
+    "Normal cell count, normal protein, normal glucose",
+    "Red cells only, normal protein",
+    "Eosinophil predominance, normal glucose"
+   ],
+   "a": 0,
+   "e": "Viral encephalitis typically causes lymphocytic pleocytosis with raised protein and normal glucose. Bacterial meningitis causes neutrophil predominance and low glucose."
+  },
+  {
+   "q": "A patient with fever, seizures and focal neurological deficit is suspected to have encephalitis. What is the immediate priority before lumbar puncture?",
+   "o": [
+    "Assess for raised intracranial pressure and obtain CT if indicated",
+    "Start antimalarials",
+    "Give intravenous fluids only",
+    "Perform EEG",
+    "Wait for fever to settle"
+   ],
+   "a": 0,
+   "e": "Lumbar puncture can be dangerous with raised intracranial pressure or a space-occupying lesion. Clinical assessment and CT when available should precede the procedure."
+  },
+  {
+   "q": "Which feature most strongly distinguishes encephalitis from meningitis?",
+   "o": [
+    "Early altered consciousness with focal neurological signs",
+    "Neck stiffness alone",
+    "Photophobia alone",
+    "Headache alone",
+    "Vomiting alone"
+   ],
+   "a": 0,
+   "e": "Encephalitis involves brain parenchyma, causing altered consciousness and focal deficits. Meningitis primarily causes meningeal irritation such as neck stiffness, photophobia, headache and vomiting."
+  },
+  {
+   "q": "A 12-year-old has fever, headache, vomiting and new confusion with focal seizures. CSF shows lymphocytes, raised protein and normal glucose. CT is normal. Which initial management is most appropriate?",
+   "o": [
+    "Start acyclovir immediately",
+    "Start ceftriaxone immediately",
+    "Start dexamethasone immediately",
+    "Start oral paracetamol only",
+    "Start amphotericin B immediately"
+   ],
+   "a": 0,
+   "e": "Acyclovir treats possible HSV encephalitis and should not be delayed while awaiting PCR. Bacterial meningitis is less likely with normal glucose and lymphocytic CSF. Steroids are not routine adjuncts in viral encephalitis except selected HSV cases under specialist care."
+  },
+  {
+   "q": "A patient with suspected encephalitis has a CT scan before lumbar puncture. Which finding would most strongly argue against performing lumbar puncture at this time?",
+   "o": [
+    "Small ventricles",
+    "Generalized cerebral atrophy",
+    "New unilateral fixed dilated pupil",
+    "Mild diffuse sulcal prominence",
+    "Old healed calcified granuloma"
+   ],
+   "a": 2,
+   "e": "A fixed dilated pupil suggests raised intracranial pressure or uncal herniation risk; lumbar puncture could precipitate coning. Atrophy or old granuloma does not contraindicate LP. Mild sulcal prominence is nonspecific."
+  },
+  {
+   "q": "A pregnant woman in the third trimester presents with encephalitis. Which consideration is most important before starting acyclovir?",
+   "o": [
+    "Avoid acyclovir entirely in pregnancy",
+    "Check renal function and adjust dose",
+    "Give intravenous immunoglobulin instead",
+    "Delay treatment until after delivery",
+    "Use oral acyclovir only"
+   ],
+   "a": 1,
+   "e": "Acyclovir is used in pregnancy when HSV encephalitis is suspected because benefit outweighs risk. Renal function guides dosing to prevent crystalluria and nephrotoxicity. IV immunoglobulin is not a substitute."
+  },
+  {
+   "q": "A child with measles develops fever, headache and altered consciousness. Which complication best explains this presentation?",
+   "o": [
+    "Otitis media",
+    "Pneumonia",
+    "Encephalitis",
+    "Severe diarrhoea",
+    "Blindness"
+   ],
+   "a": 2,
+   "e": "Measles can be complicated by encephalitis, causing altered consciousness. Otitis media causes ear pain and discharge, pneumonia causes respiratory signs, diarrhoea causes dehydration, and blindness results from vitamin A deficiency or corneal involvement."
+  },
+  {
+   "q": "A patient with HSV encephalitis improves on acyclovir but develops new focal weakness and fever after one week. What is the most likely explanation?",
+   "o": [
+    "Expected complete recovery",
+    "Drug fever from acyclovir",
+    "Superimposed bacterial pneumonia",
+    "Relapse or inadequate treatment",
+    "Conversion disorder"
+   ],
+   "a": 3,
+   "e": "New neurological deterioration during therapy suggests relapse, resistance or insufficient treatment duration. Drug fever does not cause focal weakness. Pneumonia causes respiratory symptoms. Conversion disorder does not explain fever with focal deficit."
+  },
+  {
+   "q": "Which clinical feature most strongly distinguishes encephalitis from uncomplicated meningitis?",
+   "o": [
+    "Photophobia",
+    "Neck stiffness",
+    "Altered consciousness early in illness",
+    "Kernig's sign",
+    "Positive Brudzinski's sign"
+   ],
+   "a": 2,
+   "e": "Encephalitis involves brain parenchyma and typically causes early altered consciousness, behaviour change, seizures or focal neurology. Meningitis primarily causes fever, headache, photophobia and meningeal irritation without early parenchymal dysfunction."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define encephalitis and state two ways it differs clinically from meningitis.",
+   "marks": 5,
+   "answer": "Encephalitis is acute inflammation of the brain parenchyma. It differs from meningitis by early altered consciousness rather than isolated fever, headache and neck stiffness, and by focal neurological deficits or seizures reflecting parenchymal involvement."
+  },
+  {
+   "q": "Name the most important treatable viral cause of encephalitis and the typical brain region affected.",
+   "marks": 5,
+   "answer": "Herpes simplex virus type 1 is the most important treatable viral cause. It typically causes focal necrotizing hemorrhagic inflammation of the temporal and inferior frontal lobes."
+  },
+  {
+   "q": "List four cerebrospinal fluid findings that support viral rather than bacterial encephalitis.",
+   "marks": 5,
+   "answer": "Normal or mildly raised opening pressure, lymphocytic predominance, normal or mildly raised protein, and normal or mildly low glucose with no organisms on Gram stain."
+  },
+  {
+   "q": "State two essential investigations and two key supportive management steps for a patient with suspected encephalitis in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Lumbar puncture for cerebrospinal fluid analysis after excluding raised intracranial pressure, and blood glucose testing. Supportive care includes airway protection, oxygen, seizure control, fever management and hydration; give aciclovir if herpes simplex encephalitis is suspected."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of encephalitis in an East African low-resource setting.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Encephalitis is acute inflammation of the brain parenchyma. Viral causes include herpes simplex virus type 1, arboviruses, measles, mumps, rabies and HIV-related infections. Bacterial, fungal, parasitic and post-infectious immune causes also occur. Entry may be hematogenous or by retrograde axonal transport along nerves such as the olfactory or trigeminal routes. **Mechanism (4 marks)** The virus enters neurons and glial cells, replicates intracellularly, and causes cell lysis and apoptosis. This triggers perivascular lymphocytic cuffing, glial nodules and focal necrotizing hemorrhagic inflammation, often in the temporal and inferior frontal lobes in herpes simplex encephalitis. **Features (5 marks)** Patients present with fever, headache, altered consciousness, behaviour change, seizures, focal weakness, speech disturbance and sometimes neck stiffness. Altered consciousness early in the illness helps distinguish encephalitis from meningitis. **Investigations (3 marks)** Check blood glucose, perform lumbar puncture when safe to obtain cerebrospinal fluid showing lymphocytic pleocytosis with normal or mildly raised protein and normal glucose, and send blood cultures and malaria testing. Use CT before lumbar puncture only if signs of raised intracranial pressure or focal neurology suggest risk; otherwise do not delay lumbar puncture unnecessarily. **Management (2 marks)** Manage airway, breathing, circulation, seizures, fever and hydration. Start aciclovir promptly when herpes simplex encephalitis is possible, checking the local formulary. Treat the underlying cause where available and avoid corticosteroids except as adjunctive therapy in selected herpes simplex cases under specialist guidance. **Complications (1 mark)** Complications include pneumonia, otitis media, diarrhoea, malnutrition, blindness, persistent neurological deficit and death."
+  }
  ],
  "related": [
-  "Meningitis",
-  "Status epilepticus",
+  "Bacterial meningitis",
+  "Herpes simplex encephalitis",
+  "Arboviral encephalitis",
   "Cerebral malaria",
-  "Japanese encephalitis",
-  "Autoimmune encephalitis",
-  "Neuroimaging"
+  "Brain abscess",
+  "Status epilepticus",
+  "Raised intracranial pressure",
+  "Lumbar puncture"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic neurologic exam are essential to differentiate encephalitis from meningitis, metabolic encephalopathy and other acute brain disorders, especially where imaging is limited.",
-    "b": [
-     "Onset: sudden (<24 h) vs prodromal days; ask exact timing of fever, headache, altered mental status.",
-     "Recent infections or exposures: recent rash (varicella), animal bite, mosquito exposure, travel to endemic areas, sick contacts.",
-     "Vaccination history: Japanese encephalitis, measles, varicella, influenza.",
-     "Immunocompromise: HIV status, CD4 count, steroids, chemotherapy, malnutrition.",
-     "Medication/ toxin exposure: salicylates, alcohol withdrawal, herbal supplements (e.g., St. John's wort).",
-     "Pregnancy status or recent delivery.",
-     "Prior neurologic disease: epilepsy, stroke, autoimmune disease."
-    ],
-    "t": [
-     {
-      "a": "Level of consciousness (GCS)",
-      "b": "Quantifies severity; GCS ≤ 8 indicates severe encephalitis and need for airway protection."
-     },
-     {
-      "a": "Neck stiffness (Brudzinski/Kernig)",
-      "b": "Positive suggests meningeal irritation; negative does not rule out encephalitis."
-     },
-     {
-      "a": "Focal neurologic deficits (cranial nerves, motor, sensory)",
-      "b": "Localizes cortical involvement; temporal‑lobe signs (e.g., aphasia) point to HSV."
-     },
-     {
-      "a": "Seizure assessment (type, duration)",
-      "b": "Identify status epilepticus (>5 min) and need for emergent control; does not differentiate aetiology."
-     },
-     {
-      "a": "Skin examination for vesicular lesions or rash",
-      "b": "Vesicles in a dermatomal pattern suggest VZV; diffuse vesicles with fever suggest varicella encephalitis."
-     },
-     {
-      "a": "Fundoscopy",
-      "b": "Papilledema indicates raised intracranial pressure; optic disc pallor may suggest chronic disease."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Prioritise tests that answer the key clinical questions: is the process inflammatory, what is the likely aetiology, and are there treatable complications.",
-    "b": [
-     "CSF cell count, protein, glucose – distinguishes viral (lymphocytic, normal/low glucose rare) from bacterial (neutrophilic, low glucose).",
-     "CSF PCR panel – detects HSV‑1, VZV, EBV, enteroviruses, JEV; a positive result confirms viral aetiology.",
-     "Serum electrolytes, glucose, renal and liver function – identifies metabolic contributors and drug dosing limits.",
-     "Blood cultures – essential when bacterial encephalitis or sepsis is possible.",
-     "MRI brain (T2/FLAIR, diffusion) – temporal‑lobe hyperintensity suggests HSV; thalamic lesions suggest JEV; basal ganglia lesions suggest dengue."
-    ],
-    "t": [
-     {
-      "a": "CSF white cell count",
-      "b": "Answers: is there inflammation? Lymphocytes > 5 cells/µL support encephalitis; neutrophils > 50% suggest bacterial infection."
-     },
-     {
-      "a": "CSF protein",
-      "b": "Answers: severity of blood‑brain barrier disruption; > 100 mg/dL common in viral encephalitis, markedly higher in bacterial."
-     },
-     {
-      "a": "CSF glucose",
-      "b": "Answers: metabolic consumption; < 40 mg/dL or CSF/serum ratio < 0.4 suggests bacterial, TB or fungal infection; usually normal in viral."
-     },
-     {
-      "a": "CSF PCR for HSV‑1",
-      "b": "Answers: presence of HSV DNA; a positive result confirms HSV encephalitis and mandates aciclovir."
-     },
-     {
-      "a": "Serum anti‑NMDA‑receptor antibodies",
-      "b": "Answers: autoimmune encephalitis; positive result directs immunotherapy rather than antivirals."
-     },
-     {
-      "a": "MRI brain (T2/FLAIR)",
-      "b": "Answers: pattern of involvement; unilateral temporal hyperintensity → HSV; diffuse basal ganglia → Japanese encephalitis; normal MRI does not exclude early encephalitis."
-     },
-     {
-      "a": "EEG",
-      "b": "Answers: presence of epileptiform activity or periodic lateralized epileptiform discharges (PLEDs) which support encephalitis; cannot identify aetiology."
-     },
-     {
-      "a": "Serum lactate",
-      "b": "Answers: systemic hypoperfusion; elevated lactate may indicate sepsis or severe metabolic derangement."
-     },
-     {
-      "a": "If MRI unavailable – CT head",
-      "b": "Answers: rule out mass effect, hemorrhage, hydrocephalus; may miss early parenchymal changes."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Encephalitis is diagnosed when clinical encephalopathy is accompanied by objective evidence of brain inflammation; severity guides level of care and monitoring.",
-    "b": [
-     "Diagnostic criteria: (1) acute onset of altered mental status ≥ 24 h; (2) at least one of fever, seizures, focal neurologic sign; (3) CSF pleocytosis > 5 cells/µL or MRI evidence of parenchymal inflammation.",
-     "Mild stage: GCS ≥ 13, no seizures, no ICU need, normal vital signs.",
-     "Moderate stage: GCS 10‑12, seizures controlled with medication, requires high‑dependency monitoring.",
-     "Severe stage: GCS ≤ 9, status epilepticus, respiratory failure, or signs of raised intracranial pressure; ICU admission mandatory.",
-     "Refractory status epilepticus: seizures persisting > 30 min despite first‑line benzodiazepine and one anti‑seizure drug; indicates highest mortality risk.",
-     "Red‑flag features prompting escalation: rapid decline in GCS, new focal deficit, pupillary asymmetry, hemodynamic instability."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several acute neurologic disorders mimic encephalitis; a focused history, targeted exam and selective testing separate them.",
-    "b": [
-     "Meningitis – prominent neck stiffness, CSF neutrophilia, often normal MRI; treat with antibiotics/antifungals.",
-     "Metabolic encephalopathy – hypoglycaemia, hepatic failure, uremia; labs show deranged electrolytes, no CSF pleocytosis.",
-     "Cerebral malaria – recent travel to endemic area, severe anemia, peripheral parasitaemia; peripheral smear positive, MRI may be normal.",
-     "Autoimmune encephalitis – subacute onset, psychiatric symptoms, normal CSF cell count; antibody panel positive, often responds to steroids."
-    ],
-    "t": [
-     {
-      "a": "Meningitis",
-      "b": "Key points: neck stiffness, CSF neutrophils, low glucose; differentiate by CSF profile and lack of focal MRI changes."
-     },
-     {
-      "a": "Cerebral malaria",
-      "b": "Key points: travel to malaria zone, fever, anemia, peripheral smear positive; CSF usually normal; treat with artesunate."
-     },
-     {
-      "a": "Autoimmune encephalitis",
-      "b": "Key points: psychiatric features, seizures, normal CSF cell count, positive neuronal antibodies; immunotherapy indicated."
-     },
-     {
-      "a": "Septic encephalopathy",
-      "b": "Key points: systemic infection, diffuse EEG slowing, normal CSF; treat underlying sepsis, supportive care."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides initial stabilisation, empiric therapy, targeted treatment and escalation while respecting resource limits.",
-    "b": [
-     "1. Secure airway, breathing, circulation; give supplemental O₂, treat hypoglycaemia, correct electrolytes.",
-     "2. Start empiric intravenous aciclovir immediately for suspected viral encephalitis; cover HSV‑1 and HSV‑2.",
-     "3. Add broad‑spectrum antibacterial (e.g., ceftriaxone plus vancomycin) if bacterial meningitis cannot be excluded, especially in neonates or immunocompromised.",
-     "4. If malaria endemic and cerebral malaria possible, give intravenous artesunate promptly.",
-     "5. Obtain CSF, blood cultures, PCR panels, malaria smear, and basic imaging before or as soon as possible after therapy begins.",
-     "6. Monitor level of consciousness (GCS), seizure activity, vital signs, fluid balance, and renal function every hour initially.",
-     "7. Escalate to ICU for GCS ≤8, refractory status epilepticus, respiratory failure, or haemodynamic instability.",
-     "8. De‑escalate antibiotics when PCR or culture identifies a viral cause and bacterial work‑up is negative."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognising adverse effects early prevents morbidity and guides safe continuation of therapy.",
-    "b": [
-     "Aciclovir – nephrotoxicity from crystal precipitation; ensure adequate hydration, monitor serum creatinine, adjust if renal failure develops.",
-     "Ceftriaxone – biliary sludge/pseudolithiasis; if bilirubin rises markedly or ultrasound shows sludge, switch to cefotaxime or a carbapenem.",
-     "Vancomycin – ototoxicity and nephrotoxicity; obtain trough levels, avoid concomitant nephrotoxins, stop if creatinine doubles.",
-     "Artesunate – delayed haemolysis; check haemoglobin on day 7 and repeat weekly for 4 weeks.",
-     "Antiepileptics (e.g., levetiracetam) – behavioural changes; assess mental status, consider dose reduction if severe.",
-     "Steroids (if used for autoimmune encephalitis) – hyperglycaemia, infection risk; monitor glucose, give prophylactic antibiotics only if high risk."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications dictate rapid transfer to higher‑level care and additional interventions.",
-    "b": [
-     "Status epilepticus (>5 min or recurrent seizures without recovery) – start benzodiazepine, load levetiracetam, then consider continuous EEG and ICU admission.",
-     "Brain herniation signs (fixed dilated pupils, posturing) – raise head of bed, hyperventilate briefly, give mannitol or hypertonic saline, call neurosurgery.",
-     "Respiratory failure – intubate if PaO₂ <60 mmHg or CO₂ retention, protect airway during seizures.",
-     "Multiorgan failure (renal, hepatic) – involve critical care, adjust drug dosing, consider renal replacement therapy.",
-     "Secondary bacterial infection – repeat cultures, broaden antibiotics if new fever or leukocytosis appears."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV (CD4 < 200) – opportunistic viruses (CMV, EBV) and fungi can mimic encephalitis; CSF glucose may be low, so interpret with caution.",
-     "TB meningitis – CSF shows high protein, low glucose; add rifampicin‑based regimen and dexamethasone; avoid delaying antitubercular therapy.",
-     "Malnutrition – hypoalbuminaemia alters drug protein binding; monitor free drug levels where possible.",
-     "Pregnancy – avoid teratogenic agents; aciclovir is safe, but avoid high‑dose valproate; adjust dosing for increased renal clearance.",
-     "Diabetes – hyperglycaemia worsens neuronal injury; monitor glucose closely, treat ketoacidosis before starting steroids.",
-     "Herbal remedies (e.g., St. John’s wort) – induce CYP enzymes, may lower levels of some antiepileptics; review medication history.",
-     "Alcohol withdrawal – can precipitate seizures; give benzodiazepines and monitor for delirium tremens.",
-     "Renal failure – aciclovir accumulation; switch to dose‑adjusted regimen or consider alternative antiviral if unavailable."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and therapy to vulnerable populations ensures equity in low‑resource settings.",
-    "b": [
-     "Children – weight‑based dosing, consider congenital HSV; avoid salicylates in varicella because of Reye‑like syndrome.",
-     "Pregnancy – prioritize maternal survival; aciclovir, ceftriaxone and artesunate are category B/C and acceptable when benefits outweigh risks.",
-     "Elderly – higher risk of drug‑induced renal injury; start aciclovir with renal monitoring, avoid high‑dose vancomycin if creatinine elevated.",
-     "People with HIV – start empiric antiretroviral therapy only after stabilising acute encephalitis to avoid immune reconstitution inflammatory syndrome.",
-     "Low‑resource hospitals – if MRI unavailable, rely on CT for gross edema; use bedside CSF analysis (cell count, protein, glucose) and rapid PCR if possible; if PCR not available, treat empirically with aciclovir and broad antibiotics."
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam style questions",
-    "p": "Practice items covering bedside assessment, investigations, management, complications and special‑population considerations.",
-    "b": [
-     "1. Which three bedside signs indicate imminent respiratory failure in encephalitis?",
-     "2. How does a CSF glucose <40 mg/dL influence your differential in an HIV patient?",
-     "3. A patient with suspected HSV encephalitis arrives; what is the first medication you give and why?",
-     "4. When should you switch from ceftriaxone to an alternative in a child developing jaundice?",
-     "5. Define status epilepticus and outline the immediate pharmacologic steps.",
-     "6. List two MRI findings typical for HSV encephalitis and explain their clinical relevance.",
-     "7. In a pregnant woman with encephalitis, which antiviral is safe and which drug class must be avoided?",
-     "8. How does malnutrition affect aciclovir dosing and monitoring?",
-     "9. What laboratory test confirms cerebral malaria and what is the first‑line treatment?",
-     "10. Describe the management algorithm when a patient develops refractory seizures despite first‑line benzodiazepine."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "CSF pleocytosis >5 cells/µL supports encephalitis; protein >45 mg/dL; glucose normal or >40% of serum.",
-   "MRI T2/FLAIR hyperintensity in temporal lobes is classic for HSV‑1 encephalitis.",
-   "Empiric antiviral therapy with IV aciclovir should start within 6 h of suspicion.",
-   "Status epilepticus is defined as seizure >5 min or recurrent seizures without regaining consciousness.",
-   "Modified Rankin Scale ≥3 indicates moderate disability and need for close monitoring.",
-   "In HIV patients, low CSF glucose suggests opportunistic infection (TB, cryptococcus) not typical viral encephalitis.",
-   "Japanese encephalitis risk highest in rural rice‑paddy regions; vaccine prevents infection.",
-   "Autoimmune encephalitis (e.g., NMDA‑receptor) often presents with psychiatric symptoms before seizures."
-  ],
-  "mnemonics": [
-   {
-    "n": "HSV",
-    "t": "Temporal lobe involvement, Fever, Seizures – classic triad for herpes simplex virus encephalitis"
-   },
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – first‑line TB drugs, relevant for TB encephalitis"
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define encephalitis and the key diagnostic criteria.",
-    "a": "Inflammation of brain parenchyma confirmed by new neurologic deficits plus CSF pleocytosis or MRI changes.",
-    "hot": true
-   },
-   {
-    "q": "List three red‑flag features that mandate ICU admission.",
-    "a": "Coma (GCS <8), refractory status epilepticus, and signs of brain herniation (unequal pupils).",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate HSV encephalitis from autoimmune NMDA‑receptor encephalitis?",
-    "a": "HSV shows temporal lobe MRI changes and CSF PCR positive; autoimmune has prominent psychiatric symptoms, normal MRI, and CSF antibodies."
-   },
-   {
-    "q": "A newborn with vesicular rash and encephalitis – likely organism?",
-    "a": "Neonatal herpes simplex virus type 1/2 infection.",
-    "past": true
-   },
-   {
-    "q": "Which pathogen causes severe sporadic encephalitis with 70 % mortality if untreated?",
-    "a": "Japanese encephalitis virus in adults; however, in low‑resource settings, HSV‑1 remains the most lethal untreated cause.",
-    "past": true
-   },
-   {
-    "q": "In HSV encephalitis, which brain region is most severely affected?",
-    "a": "Inferior and medial temporal lobes, often extending to the frontal operculum.",
-    "past": true
-   },
-   {
-    "q": "What is the immediate ED management for a patient with suspected HSV encephalitis?",
-    "a": "Start IV aciclovir without waiting for confirmatory tests; obtain CSF, MRI, and EEG concurrently.",
-    "past": true
-   },
-   {
-    "q": "A child on salicylates for chickenpox develops encephalitis and liver failure – which syndrome?",
-    "a": "Reye syndrome.",
-    "past": true
-   },
-   {
-    "q": "Post‑measles complication causing progressive neurologic decline is?",
-    "a": "Subacute sclerosing panencephalitis (SSPE).",
-    "past": true
-   },
-   {
-    "q": "What is the hallmark CSF finding in viral encephalitis?",
-    "a": "Lymphocytic pleocytosis with normal glucose.",
-    "past": true
-   },
-   {
-    "q": "Why is ceftriaxone biliary sludging a concern and what is the correct alternative?",
-    "a": "Biliary pseudolithiasis can raise bilirubin; switch to cefotaxime only if clinically indicated, but both have risk, so consider a non‑beta‑lactam if severe."
-   },
-   {
-    "q": "Explain the role of the Modified Rankin Scale in encephalitis.",
-    "a": "Scores disability; ≥3 indicates need for intensive rehab and predicts poorer outcome, guiding discharge planning."
-   },
-   {
-    "q": "How does HIV infection alter CSF interpretation in encephalitis?",
-    "a": "Low glucose suggests opportunistic infection (TB, cryptococcus) rather than primary viral encephalitis; lymphocytic predominance may still be present."
-   },
-   {
-    "q": "What bedside test helps detect raised intracranial pressure?",
-    "a": "Papilledema on fundoscopic exam; also assess for Cushing’s triad (bradycardia, hypertension, irregular respirations)."
-   },
-   {
-    "q": "When MRI is unavailable, what imaging can still aid diagnosis?",
-    "a": "CT head without contrast; look for hypodensity in temporal lobes or edema; if normal, still proceed with empiric therapy."
-   },
-   {
-    "q": "Which drug interaction is NOT clinically relevant for aciclovir?",
-    "a": "St. John’s wort induction of CYP enzymes does not affect aciclovir levels because it is renally cleared."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 30‑year‑old man presents with fever, seizures, and MRI shows bilateral temporal lobe hyperintensity. Which is the most appropriate next step?",
-    "o": [
-     "Start high‑dose steroids",
-     "Begin IV aciclovir",
-     "Administer ceftriaxone",
-     "Observe and repeat MRI in 48 h"
-    ],
-    "a": 1,
-    "e": "Temporal lobe changes strongly suggest HSV encephalitis; aciclovir is the definitive early therapy."
-   },
-   {
-    "q": "Which CSF pattern is typical for viral encephalitis?",
-    "o": [
-     "Neutrophils >100, glucose <30% serum",
-     "Acellular fluid",
-     "Eosinophils predominant, high protein",
-     "Lymphocytes 10‑200, protein 50‑150 mg/dL, glucose normal"
-    ],
-    "a": 3,
-    "e": "Viral encephalitis shows lymphocytic pleocytosis with mildly raised protein and normal glucose."
-   },
-   {
-    "q": "A child with measles infection later develops progressive cognitive decline and periodic myoclonus. Diagnosis is:",
-    "o": [
-     "Acute disseminated encephalomyelitis",
-     "HSV encephalitis",
-     "Subacute sclerosing panencephalitis",
-     "Rickettsial encephalitis"
-    ],
-    "a": 2,
-    "e": "SSPE is the classic post‑measles neurodegenerative disorder."
-   },
-   {
-    "q": "In a patient with HIV (CD4 80) and encephalitis, CSF glucose is 30 mg/dL (serum 90 mg/dL). Which organism is most likely?",
-    "o": [
-     "Cryptococcus neoformans",
-     "HSV‑1",
-     "Enterovirus",
-     "Varicella‑zoster virus"
-    ],
-    "a": 0,
-    "e": "Low CSF glucose in HIV points to opportunistic infections like cryptococcal meningitis."
-   },
-   {
-    "q": "Which of the following is a contraindication to using salicylates in a child with varicella?",
-    "o": [
-     "Mild fever",
-     "Severe headache",
-     "Risk of Reye syndrome",
-     "History of asthma"
-    ],
-    "a": 2,
-    "e": "Salicylates can precipitate Reye syndrome in viral illnesses such as chickenpox."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 7‑year‑old boy from a rural area presents with 3 days of fever, headache, vomiting, and a new focal seizure. MRI (when available) shows left temporal hyperintensity; CSF: 80 cells/µL lymphocytes, protein 90 mg/dL, glucose 55 mg/dL (serum 100 mg/dL).",
-    "qs": [
-     {
-      "q": "What is the most likely aetiology?",
-      "a": "Herpes simplex virus type 1 encephalitis."
-     },
-     {
-      "q": "Initial management steps?",
-      "a": "Start IV aciclovir immediately, obtain EEG, control seizures, and monitor intracranial pressure."
-     },
-     {
-      "q": "If MRI is unavailable, how would you proceed?",
-      "a": "Treat empirically with aciclovir based on clinical picture and CSF findings; obtain CT to exclude mass effect."
-     }
-    ]
-   },
-   {
-    "v": "A 32‑week pregnant woman with HIV (CD4 120) develops fever, confusion, and neck stiffness. CSF shows 150 cells/µL neutrophils, protein 200 mg/dL, glucose 30 mg/dL (serum 90 mg/dL).",
-    "qs": [
-     {
-      "q": "Which organism should be suspected first?",
-      "a": "Cryptococcus neoformans or Mycobacterium tuberculosis; low glucose and neutrophil predominance suggest TB meningitis."
-     },
-     {
-      "q": "What empirical therapy is appropriate?",
-      "a": "Start anti‑TB regimen (rifampicin, isoniazid, pyrazinamide, ethambutol) plus adjunctive steroids; consider fluconazole if cryptococcal antigen positive."
-     },
-     {
-      "q": "What monitoring is essential during treatment?",
-      "a": "Serial CSF pressure checks, liver function, and visual field testing for ethambutol toxicity."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing status epilepticus definition with refractory status; remember >5 min defines status.",
-   "Assuming low CSF glucose can occur in typical viral encephalitis; it usually indicates bacterial or opportunistic infection.",
-   "Using the Racine scale for human seizure severity; use Modified Rankin or seizure duration instead.",
-   "Switching to cefotaxime for ceftriaxone‑induced sludge without recognizing both have similar risk.",
-   "Neglecting to start aciclovir before confirmatory PCR results, leading to delayed therapy.",
-   "Prescribing salicylates in viral illnesses, risking Reye syndrome.",
-   "Over‑relying on MRI when unavailable; clinical judgement and CT are sufficient to start treatment."
-  ],
-  "exam": [
-   "Define encephalitis and the key diagnostic criteria. — Inflammation of brain parenchyma confirmed by new neurologic deficits plus CSF pleocytosis or MRI changes.",
-   "List three red‑flag features that mandate ICU admission. — Coma (GCS <8), refractory status epilepticus, and signs of brain herniation (unequal pupils).",
-   "How do you differentiate HSV encephalitis from autoimmune NMDA‑receptor encephalitis? — HSV shows temporal lobe MRI changes and CSF PCR positive; autoimmune has prominent psychiatric symptoms, normal MRI, and CSF antibodies.",
-   "A newborn with vesicular rash and encephalitis – likely organism? — Neonatal herpes simplex virus type 1/2 infection.",
-   "Which pathogen causes severe sporadic encephalitis with 70 % mortality if untreated? — Japanese encephalitis virus in adults; however, in low‑resource settings, HSV‑1 remains the most lethal untreated cause.",
-   "In HSV encephalitis, which brain region is most severely affected? — Inferior and medial temporal lobes, often extending to the frontal operculum.",
-   "What is the immediate ED management for a patient with suspected HSV encephalitis? — Start IV aciclovir without waiting for confirmatory tests; obtain CSF, MRI, and EEG concurrently.",
-   "A child on salicylates for chickenpox develops encephalitis and liver failure – which syndrome? — Reye syndrome.",
-   "Post‑measles complication causing progressive neurologic decline is? — Subacute sclerosing panencephalitis (SSPE).",
-   "What is the hallmark CSF finding in viral encephalitis? — Lymphocytic pleocytosis with normal glucose.",
-   "Why is ceftriaxone biliary sludging a concern and what is the correct alternative? — Biliary pseudolithiasis can raise bilirubin; switch to cefotaxime only if clinically indicated, but both have risk, so consider a non‑beta‑lactam if severe.",
-   "Explain the role of the Modified Rankin Scale in encephalitis. — Scores disability; ≥3 indicates need for intensive rehab and predicts poorer outcome, guiding discharge planning.",
-   "How does HIV infection alter CSF interpretation in encephalitis? — Low glucose suggests opportunistic infection (TB, cryptococcus) rather than primary viral encephalitis; lymphocytic predominance may still be present.",
-   "What bedside test helps detect raised intracranial pressure? — Papilledema on fundoscopic exam; also assess for Cushing’s triad (bradycardia, hypertension, irregular respirations)."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-08",
-  "checked": "2026-11-08",
-  "trimmed": 1
- }
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

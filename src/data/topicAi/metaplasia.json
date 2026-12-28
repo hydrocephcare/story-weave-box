@@ -1,140 +1,438 @@
 {
  "medical": true,
+ "clinicalScope": "Metaplasia in adult patients in East African and low-resource hospitals.",
+ "title": "Metaplasia in Pathology",
  "subject": "Pathology",
- "summary": "Metaplasia is an adaptive change where one mature cell type is replaced by another, usually in response to chronic irritation. It is typically reversible if the stimulus is removed but can increase the risk of malignancy.",
- "aka": [
-  "Cellular adaptation"
+ "summary": "Metaplasia means one mature cell type is replaced by another mature cell type, usually after long-standing irritation. It is an adaptive response and is often reversible if the cause is removed, though some forms can precede cancer.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Reversible replacement of one mature cell type by another."
+  },
+  {
+   "a": "Cause",
+   "b": "Chronic irritation, inflammation, acid reflux, smoking, infection."
+  },
+  {
+   "a": "Key example",
+   "b": "Barrett oesophagus: squamous to columnar epithelium."
+  },
+  {
+   "a": "Risk",
+   "b": "Persistent metaplasia may progress to dysplasia and cancer."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Metaplasia is a reversible change where one differentiated cell type is replaced by another mature cell type. It's a response to chronic stress or irritation, aiming to protect the tissue. Diagnosis is made by microscopic examination of a biopsy.",
+   "h": "Definition and classification",
+   "p": "Metaplasia is the reversible replacement of one differentiated adult cell type by another differentiated adult cell type, usually in epithelial tissue, in response to chronic stress. It is an adaptation, not neoplasia.",
    "b": [
-    "It represents a change in cell type, not a loss of differentiation.",
-    "The new cell type is better suited to withstand the adverse environment."
+    "Epithelial metaplasia: columnar replaces squamous or squamous replaces columnar lining cells.",
+    "Connective tissue metaplasia: bone, cartilage or fat forms where it is not normally found.",
+    "Examples: Barrett oesophagus, cervical squamous metaplasia, bronchial squamous metaplasia.",
+    "Osseous metaplasia: bone forms in soft tissue after chronic injury.",
+    "Metaplasia differs from dysplasia because cells remain mature and organised.",
+    "It is potentially reversible if the stimulus is removed."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Metaplasia itself is not typically staged. Severity is assessed by the extent of tissue affected and the persistence of the metaplastic change. The primary concern is the increased risk of progression to dysplasia and malignancy.",
+   "h": "Aetiology and risk factors",
+   "p": "Chronic irritation or inflammation drives metaplasia by exposing epithelium to repeated injury and repair. Common exposures vary by organ and setting.",
    "b": [
-    "Extent of involvement: focal vs. widespread.",
-    "Duration of exposure to the causative agent.",
-    "Presence and degree of associated dysplasia."
+    "Gastro-oesophageal reflux causes acid and bile injury to the lower oesophagus.",
+    "Tobacco smoke causes chronic bronchial epithelial irritation.",
+    "Chronic Helicobacter pylori gastritis can lead to intestinal metaplasia in the stomach.",
+    "Vitamin A deficiency contributes to squamous metaplasia in respiratory epithelium.",
+    "Chronic cervicitis is linked to squamous metaplasia of the cervix.",
+    "Urinary stones and chronic infection may cause squamous metaplasia in the bladder."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Chronic irritation or stress is the main driver. Common examples include smoking causing squamous metaplasia in the bronchi, and gastroesophageal reflux causing Barrett's esophagus (columnar metaplasia).",
+   "h": "Pathogenesis step by step",
+   "p": "Persistent injury causes stem cells or progenitor cells to reprogramme differentiation toward a more resistant cell type. The new epithelium better tolerates the stress but may lose normal protective function.",
    "b": [
-    "Environmental irritants (e.g., smoke, pollutants).",
-    "Chronic inflammation (e.g., infections, autoimmune conditions).",
-    "Nutritional deficiencies.",
-    "Hormonal influences."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Metaplasia is often asymptomatic and discovered incidentally during investigations for other conditions. Symptoms, if present, relate to the underlying cause or the affected organ's dysfunction.",
-   "b": [
-    "Often silent, found on biopsy.",
-    "Symptoms related to the organ involved (e.g., cough with bronchial metaplasia)."
-   ]
-  },
-  {
-   "h": "Investigations",
+    "Chronic irritant damages the original mature epithelium.",
+    "Stem cells respond by differentiating into a different mature cell type.",
+    "New epithelium replaces the original lining over weeks to months.",
+    "In Barrett oesophagus, columnar cells with goblet cells replace squamous epithelium.",
+    "Loss of specialised barrier function may cause symptoms such as heartburn or dyspepsia.",
+    "Continued stimulus can allow genetic damage and progression to dysplasia."
+   ],
    "t": [
     {
-     "a": "Biopsy and Histopathology",
-     "b": "To confirm the presence and type of metaplasia and rule out dysplasia or malignancy."
+     "a": "Upper gastrointestinal endoscopy",
+     "b": "Shows salmon-coloured mucosa in the lower oesophagus suggesting Barrett oesophagus."
     },
     {
-     "a": "Endoscopy (e.g., Bronchoscopy, Gastroscopy, Colonoscopy)",
-     "b": "To visualize the affected area and guide biopsy."
+     "a": "Biopsy with histology",
+     "b": "Confirms columnar epithelium with goblet cells and excludes dysplasia."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "The main complication is the increased risk of malignant transformation (dysplasia and cancer) in the metaplastic epithelium. Persistent symptoms related to the underlying cause also warrant attention.",
+   "h": "Gross morphology",
+   "p": "The affected lining may look normal or show subtle colour and texture changes visible at endoscopy or surgery. Histology is required to confirm the cell-type change.",
    "b": [
-    "Development of dysplasia (pre-cancerous changes).",
-    "Malignancy (e.g., adenocarcinoma, squamous cell carcinoma).",
-    "Worsening symptoms of the underlying condition."
+    "Barrett oesophagus appears as salmon-pink mucosa extending above the gastro-oesophageal junction.",
+    "Bronchial epithelium may look pale or thickened on bronchoscopy.",
+    "Cervical squamous metaplasia appears as a smooth, pale transformation zone.",
+    "Gastric intestinal metaplasia may look like pale or atrophic mucosa at endoscopy.",
+    "Bladder squamous metaplasia may appear as a thickened or nodular mucosal area.",
+    "Gross changes are non-specific; biopsy establishes the diagnosis."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on removing the causative agent to allow for potential reversal and prevent progression. Regular monitoring for dysplasia or malignancy is crucial.",
+   "h": "Microscopic morphology",
+   "p": "Metaplasia means one mature cell type is replaced by another mature cell type, usually after chronic irritation. It is not cancer but can raise cancer risk if the stimulus continues.",
    "b": [
-    "Eliminate the offending stimulus (e.g., smoking cessation, acid suppression).",
-    "Treat underlying conditions (e.g., infections, reflux).",
-    "Surveillance biopsies to monitor for dysplasia/cancer."
+    "Squamous metaplasia: normal columnar epithelium changes to squamous epithelium, often in bronchi after smoking.",
+    "Columnar metaplasia: normal squamous epithelium changes to columnar epithelium, classically lower oesophagus in Barrett oesophagus.",
+    "Intestinal metaplasia: gastric mucosa develops intestinal-type glands with goblet cells after chronic H. pylori gastritis.",
+    "Transitional metaplasia: one urothelial type replaces another in the urinary tract after chronic inflammation.",
+    "Cells remain mature and organised; dysplasia means disordered maturation and is a separate, more dangerous process.",
+    "Reversible if the cause is removed early; persistent metaplasia may progress to dysplasia and carcinoma."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up involves regular endoscopic surveillance and biopsies, especially in high-risk areas like the esophagus. Prevention centers on avoiding known irritants and managing chronic conditions effectively.",
+   "h": "Clinical manifestations",
+   "p": "Metaplasia itself usually causes no symptoms; patients often present with the disease that caused it. Symptoms appear only if complications such as cancer develop.",
    "b": [
-    "Regular endoscopic surveillance with biopsies.",
-    "Adherence to lifestyle modifications (e.g., diet, avoiding irritants).",
-    "Prompt treatment of underlying causes."
+    "Often asymptomatic and found incidentally on biopsy taken for another reason.",
+    "Bronchial squamous metaplasia may coexist with chronic cough and sputum in smokers.",
+    "Barrett oesophagus may cause long-standing heartburn and acid regurgitation.",
+    "Gastric intestinal metaplasia is usually silent but is linked to chronic dyspepsia from gastritis.",
+    "Red flag symptoms: difficulty swallowing, weight loss, vomiting blood, or black tarry stools.",
+    "Persistent symptoms after removing the irritant need reassessment for progression to dysplasia."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Metaplasia can be confused with other adaptive cellular changes or early neoplastic processes.",
+   "h": "Investigations and diagnostic criteria",
+   "p": "Diagnosis requires histology because metaplasia cannot be confirmed by appearance alone. Endoscopy guides where to biopsy.",
    "b": [
-    "Dysplasia: A pre-malignant change characterized by cellular atypia and disordered growth.",
-    "Hyperplasia: An increase in the number of cells, not a change in cell type.",
-    "Inflammation: Cellular changes related to tissue injury and repair."
+    "Biopsy is the gold standard; visual changes alone are not diagnostic.",
+    "Look for goblet cells in oesophageal columnar metaplasia to define Barrett oesophagus.",
+    "Grade any dysplasia present: no dysplasia, low-grade, or high-grade.",
+    "Eradicate H. pylori when gastric intestinal metaplasia is associated with active infection.",
+    "Stop smoking or remove reflux triggers to allow possible reversal.",
+    "Follow-up intervals depend on dysplasia grade and local resources."
+   ],
+   "t": [
+    {
+     "a": "Endoscopy with biopsy",
+     "b": "Shows abnormal mucosa; histology confirms the cell type and excludes dysplasia or cancer."
+    },
+    {
+     "a": "H. pylori testing",
+     "b": "Urea breath test or stool antigen positive supports chronic gastritis as the cause of gastric intestinal metaplasia."
+    },
+    {
+     "a": "Surveillance endoscopy",
+     "b": "Repeated biopsies in Barrett oesophagus detect dysplasia early before cancer develops."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "A single biopsy might miss focal areas of metaplasia or associated dysplasia. Symptoms may be absent even with significant metaplastic changes.",
+   "h": "Grading and staging",
+   "p": "Metaplasia is not staged like cancer; the important grade is the degree of dysplasia, if any. Treatment follows the highest grade found.",
    "b": [
-    "Biopsy may not sample the most affected area.",
-    "Absence of symptoms does not exclude metaplasia.",
-    "Reversibility can be overestimated if the stimulus persists."
+    "No dysplasia: continue surveillance and remove the cause.",
+    "Low-grade dysplasia: increased surveillance and consider treatment in suitable centres.",
+    "High-grade dysplasia: high cancer risk; refer for endoscopic therapy or surgery where available.",
+    "Barrett oesophagus without dysplasia has lower risk than Barrett with high-grade dysplasia.",
+    "Staging applies only if carcinoma develops, using tumour-node-metastasis staging.",
+    "In low-resource settings, prioritise biopsy and follow-up for high-grade findings."
+   ]
+  },
+  {
+   "h": "Complications and prognosis",
+   "p": "Metaplasia itself is benign but may progress to dysplasia and carcinoma if the irritant persists. Prognosis depends on reversibility and surveillance.",
+   "b": [
+    "Persistent irritant can drive metaplasia toward dysplasia, increasing cancer risk, especially in Barrett esophagus and gastric intestinal metaplasia.",
+    "If the stimulus is removed, many metaplastic changes regress, improving long‑term outlook.",
+    "Barrett esophagus carries an annual adenocarcinoma risk of about 0.5 % without surveillance.",
+    "Gastric intestinal metaplasia is a precursor to intestinal‑type gastric cancer; risk rises with extensive involvement.",
+    "Squamous metaplasia of the bladder from chronic schistosomiasis predisposes to squamous cell carcinoma."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Remove the causative stimulus and monitor for malignant transformation. Endoscopic or surgical interventions are reserved for high‑grade dysplasia.",
+   "b": [
+    "Smoking cessation, acid suppression, and H. pylori eradication are first‑line steps to halt metaplastic progression.",
+    "Long‑term proton‑pump inhibitor therapy reduces reflux‑induced Barrett metaplasia but does not reverse it fully.",
+    "Endoscopic radiofrequency ablation is recommended for confirmed Barrett with low‑grade dysplasia in resource‑capable settings.",
+    "Surgical resection is considered for high‑grade dysplasia or early carcinoma when endoscopic options are unavailable.",
+    "Regular endoscopic surveillance every 3–5 years for non‑dysplastic Barrett; annually if low‑grade dysplasia present."
+   ]
+  },
+  {
+   "h": "Clinical‑pathological correlations",
+   "p": "Metaplasia reflects tissue adaptation to chronic injury; the new cell type mirrors the environment of the irritant.",
+   "b": [
+    "Chronic gastro‑oesophageal reflux replaces distal squamous epitheli columnar goblet‑cell mucosa (Barrett).",
+    "H. pylori‑induced gastritis leads to gastric mucosa acquiring intestinal brush‑border cells (intestinal metaplasia).",
+    "Cigarette smoke causes respiratory epithelium to shift from ciliated columnar to squamous cells, impairing mucociliary clearance.",
+    "Schistosoma haematobium eggs irritate bladder urothelium, inducing squamous metaplasia and fibrosis.",
+    "Endometriosis implants may undergo coelomic metaplasia, forming glandular tissue outside the uterus."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Identify chronic irritant, describe the metaplastic change, and assess for dysplasia or malignancy using targeted investigations.",
+   "b": [
+    "Ask about duration and intensity of reflux, smoking, H. pylori symptoms, or schistosomiasis exposure.",
+    "Inspect oral cavity and pharynx for squamous changes in chronic smokers.",
+    "Perform upper GI endoscopy; note columnar mucosa extending proximally from gastro‑oesophageal junction.",
+    "Biopsy metaplastic tissue; look for goblet cells (Barrett) or intestinal brush border (gastric).",
+    "If dysplasia suspected, request histologic grading and discuss surveillance interval with senior."
+   ],
+   "t": [
+    {
+     "a": "Endoscopy with biopsy",
+     "b": "Confirms type of metaplasia and detects dysplasia; presence of goblet cells indicates Barrett, intestinal cells indicate gastric metaplasia."
+    },
+    {
+     "a": "H. pylori urea breath test or stool antigen",
+     "b": "Detects infection driving gastric metaplasia; positive result prompts eradication therapy."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "New or worsening symptoms like persistent cough, difficulty swallowing, or abdominal pain.",
-  "Signs of bleeding (e.g., vomiting blood, black tarry stools).",
-  "Unexplained weight loss."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
+   "q": "What is metaplasia?",
+   "a": "A reversible change in which one mature cell type is replaced by another mature cell type, usually in response to chronic irritation or injury."
+  },
+  {
    "q": "Is metaplasia cancer?",
-   "a": "No, metaplasia is a pre-cancerous condition. It's a change in cell type due to irritation, which increases the risk of developing cancer over time."
+   "a": "No, metaplasia is not cancer, but some types can increase the risk of developing malignancy over time."
   },
   {
-   "q": "Can metaplasia be reversed?",
-   "a": "Metaplasia is often reversible if the underlying cause or irritant is removed. However, prolonged exposure can lead to irreversible changes like dysplasia or cancer."
+   "q": "Can metaplasia reverse?",
+   "a": "Yes, if the underlying stimulus is removed early, the epithelium may return to its normal type."
   },
   {
-   "q": "What is the most common example of metaplasia?",
-   "a": "Barrett's esophagus, where squamous cells in the esophagus change to columnar cells due to chronic acid reflux, is a common and significant example."
+   "q": "What is Barrett esophagus?",
+   "a": "Metaplasia of the lower esophagus from squamous to columnar mucosa with goblet cells, often due to chronic gastroesophageal reflux."
+  },
+  {
+   "q": "What is intestinal metaplasia of the stomach?",
+   "a": "Replacement of gastric mucosa by intestinal-type mucosa, commonly associated with chronic Helicobacter pylori gastritis."
+  },
+  {
+   "q": "What is squamous metaplasia of the bronchus?",
+   "a": "Replacement of bronchial ciliated columnar epithelium by squamous epithelium, commonly linked to chronic smoking."
   }
  ],
  "exam": [
-  "Describe the process of metaplasia and its significance in the context of chronic irritation.",
-  "What are the key clinical scenarios where metaplasia is a concern, and why?",
-  "How is metaplasia diagnosed, and what are the potential complications that necessitate close monitoring?"
+  "Define metaplasia — replacement of one mature cell type by another mature cell type, usually in response to chronic irritation, and typically reversible if the stimulus is removed.",
+  "Distinguish metaplasia from dysplasia — metaplasia is a change in cell type with orderly maturation, whereas dysplasia is disordered growth with cytologic atypia and is potentially premalignant.",
+  "Name a common example in the esophagus — Barrett esophagus, where chronic acid reflux replaces squamous epithelium with columnar mucosa containing goblet cells.",
+  "Name a common example in the stomach — intestinal metaplasia, often associated with chronic Helicobacter pylori gastritis.",
+  "Name a common example in the bronchus — squamous metaplasia of ciliated columnar epithelium, commonly related to chronic smoking.",
+  "Explain why Barrett esophagus matters — columnar metaplasia with intestinal metaplasia increases the risk of esophageal adenocarcinoma.",
+  "Explain why gastric intestinal metaplasia matters — it is a precursor lesion in the cascade toward gastric adenocarcinoma.",
+  "Describe how metaplasia is diagnosed — by histology on biopsy, showing the abnormal cell type at that site.",
+  "Describe the general management principle — remove or treat the chronic stimulus when possible and perform surveillance where malignancy risk is established.",
+  "Explain why metaplasia is considered adaptive — it replaces a vulnerable epithelium with one more resistant to the injurious stimulus."
+ ],
+ "mcqs": [
+  {
+   "q": "A 52-year-old man with longstanding heartburn undergoes endoscopy showing salmon-coloured mucosa in the lower oesophagus. Biopsy reveals columnar epithelium with goblet cells. What is this change called?",
+   "o": [
+    "Dysplasia",
+    "Barrett oesophagus",
+    "Squamous cell carcinoma",
+    "Adenocarcinoma",
+    "Reflux oesophagitis"
+   ],
+   "a": 1,
+   "e": "Columnar epithelium with goblet cells replacing normal squamous epithelium in the lower oesophagus is intestinal metaplasia, defining Barrett oesophagus. Dysplasia is disordered maturation, not metaplasia; carcinoma is malignant; reflux oesophagitis is inflammation."
+  },
+  {
+   "q": "A 58-year-old man with chronic gastritis has biopsy showing intestinal-type epithelium in the gastric antrum. What is the most important clinical implication?",
+   "o": [
+    "It is malignant",
+    "It increases gastric cancer risk",
+    "It requires immediate surgery",
+    "It always causes bleeding",
+    "It is irreversible"
+   ],
+   "a": 1,
+   "e": "H. pylori-associated intestinal metaplasia is a precancerous change that increases gastric adenocarcinoma risk. It is not itself cancer, does not mandate surgery, does not always bleed, and may be partly reversible after H. pylori eradication."
+  },
+  {
+   "q": "A smoker has bronchial biopsy showing ciliated columnar epithelium replacing normal bronchial epithelium. What is the mechanism?",
+   "o": [
+    "Malignant transformation",
+    "Adaptive replacement due to chronic irritation",
+    "Viral infection",
+    "Autoimmune destruction",
+    "Congenital anomaly"
+   ],
+   "a": 1,
+   "e": "Metaplasia is replacement of one mature epithelium by another in response to chronic irritation such as smoking. It is not cancer, infection, autoimmunity or congenital."
+  },
+  {
+   "q": "A woman has endometrial tissue found within the myometrium. Which proposed mechanism fits this entity?",
+   "o": [
+    "Retrograde menstruation",
+    "Invagination of basal endometrium through a disrupted junction",
+    "Coelomic metaplasia only",
+    "Lymphatic spread only",
+    "Genetic mutation only"
+   ],
+   "a": 1,
+   "e": "Endometrial glands and stroma within the myometrium is adenomyosis, proposed to arise from invagination of basal endometrium into the myometrium through a disrupted endometrial–myometrial junction. The other options are not the best fit."
+  },
+  {
+   "q": "A patient with longstanding reflux has Barrett oesophagus. Which feature on biopsy indicates progression toward cancer?",
+   "o": [
+    "Goblet cells",
+    "Columnar epithelium",
+    "Dysplasia",
+    "Inflammation",
+    "Ulceration"
+   ],
+   "a": 2,
+   "e": "Dysplasia in Barrett oesophagus indicates neoplastic progression and higher cancer risk. Goblet cells define intestinal metaplasia; columnar epithelium and inflammation may be present without progression; ulceration is not required."
+  },
+  {
+   "q": "Which statement about metaplasia is correct?",
+   "o": [
+    "It is always malignant",
+    "It is irreversible",
+    "It is replacement of one mature epithelium by another",
+    "It only occurs in the oesophagus",
+    "It cannot be caused by infection"
+   ],
+   "a": 2,
+   "e": "Metaplasia is an adaptive replacement of one mature epithelium by another, often due to chronic irritation or infection. It is not always malignant, may be reversible if the stimulus is removed, and occurs at many sites."
+  },
+  {
+   "q": "A patient with long-standing gastro-oesophageal reflux has distal oesophageal biopsy showing columnar mucosa with goblet cells. What is the most appropriate next step in management?",
+   "o": [
+    "Repeat endoscopy and biopsy surveillance at intervals",
+    "Start high-dose proton pump inhibitor and repeat endoscopy in one year",
+    "Refer immediately for oesophagectomy",
+    "Start endoscopic radiofrequency ablation now",
+    "No further follow-up is required"
+   ],
+   "a": 0,
+   "e": "Barrett oesophagus with intestinal metaplasia is managed with acid suppression and endoscopic surveillance biopsies to detect dysplasia or cancer early. Surgery or ablation is reserved for confirmed high-grade dysplasia or malignancy, not metaplasia alone."
+  },
+  {
+   "q": "A woman with chronic cervicitis has squamous metaplasia of the endocervix on biopsy. Which feature supports benign metaplasia rather than dysplasia?",
+   "o": [
+    "Maturation toward the surface with orderly nuclei",
+    "Loss of polarity with increased mitotic figures",
+    "Nuclear pleomorphism and coarse chromatin",
+    "Marked stromal invasion",
+    "Papillary fronds with fibrovascular cores"
+   ],
+   "a": 0,
+   "e": "Squamous metaplasia shows orderly maturation and uniform nuclei. Dysplasia shows disordered maturation, loss of polarity, increased mitoses and nuclear atypia. Invasion indicates carcinoma, not metaplasia."
+  },
+  {
+   "q": "A patient with chronic pancreatitis develops squamous metaplasia of the pancreatic duct epithelium. What is the main clinical significance of this finding?",
+   "o": [
+    "It indicates chronic irritation and may precede malignant change",
+    "It confirms pancreatic cancer",
+    "It requires immediate pancreatic resection",
+    "It is caused by recent alcohol intake only",
+    "It always regresses within days"
+   ],
+   "a": 0,
+   "e": "Squamous metaplasia in ducts is an adaptive response to chronic irritation and can be a precursor to dysplasia or carcinoma. It is not diagnostic of cancer by itself and does not mandate immediate surgery."
+  },
+  {
+   "q": "A 60-year-old with Barrett oesophagus is found to have low-grade dysplasia on surveillance biopsy. What is the recommended management?",
+   "o": [
+    "Endoscopic eradication therapy after expert confirmation, with acid suppression",
+    "Repeat biopsy only after five years",
+    "Immediate oesophagectomy",
+    "Start chemotherapy",
+    "No treatment or follow-up"
+   ],
+   "a": 0,
+   "e": "Confirmed low-grade dysplasia in Barrett oesophagus is generally managed with endoscopic eradication plus acid suppression, following expert pathology review. Oesophagectomy is for invasive cancer or selected high-grade disease."
+  },
+  {
+   "q": "A woman with long-standing endometriosis has ovarian biopsy showing endometrial-type glands and stroma within the ovary. Which mechanism best explains this lesion?",
+   "o": [
+    "Coelomic metaplasia of ovarian epithelium",
+    "Direct implantation of endometrial tissue",
+    "Metastatic endometrial carcinoma",
+    "Squamous metaplasia from chronic cervicitis",
+    "Tuberculous salpingitis"
+   ],
+   "a": 0,
+   "e": "Ovarian endometriosis is commonly explained by coelomic metaplasia of ovarian epithelium or implantation theories. The biopsy shows benign endometrial glands and stroma, not carcinoma or tuberculous infection."
+  },
+  {
+   "q": "A patient with chronic Helicobacter pylori gastritis has intestinal metaplasia on gastric biopsy. What is the key clinical implication?",
+   "o": [
+    "Increased risk of gastric adenocarcinoma, warranting eradication and surveillance",
+    "Immediate subtotal gastrectomy",
+    "No increased cancer risk",
+    "Indication for lifelong corticosteroids",
+    "Diagnosis of gastric lymphoma"
+   ],
+   "a": 0,
+   "e": "H. pylori-associated intestinal metaplasia is a precancerous gastric change. Eradicate H. pylori and undertake endoscopic surveillance; gastrectomy is not indicated for metaplasia alone."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define metaplasia and state whether it is reversible.",
+   "marks": 5,
+   "answer": "Metaplasia is the replacement of one mature differentiated cell type by another mature differentiated cell type, usually in response to chronic irritation or inflammation. It is an adaptive response and is generally reversible if the stimulus is removed, although the underlying basement membrane remains intact."
+  },
+  {
+   "q": "Name two examples of metaplasia seen in low-resource settings and the associated stimulus.",
+   "marks": 5,
+   "answer": "Squamous metaplasia of the bronchial epithelium associated with chronic tobacco smoke exposure. Intestinal metaplasia of the gastric mucosa associated with chronic Helicobacter pylori gastritis."
+  },
+  {
+   "q": "Describe Barrett oesophagus and its clinical importance.",
+   "marks": 5,
+   "answer": "Barrett oesophagus is metaplastic replacement of the normal squamous epithelium of the lower oesophagus by columnar epithelium, often with intestinal-type goblet cells, usually due to chronic gastro-oesophageal reflux disease. It is important because it increases the risk of oesophageal adenocarcinoma."
+  },
+  {
+   "q": "Outline the cervical changes in chronic cervicitis relevant to metaplasia.",
+   "marks": 5,
+   "answer": "Chronic cervical irritation causes squamous metaplasia of the endocervical columnar epithelium at the transformation zone. Clinically this may appear as cervical ectropion and is usually benign, though persistent high-risk HPV infection in this zone can progress to dysplasia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss metaplasia under the headings: definition, mechanisms, common examples, clinical features, diagnosis, management and complications.",
+   "marks": 20,
+   "answer": "**Definition (4 marks)** Metaplasia is a reversible adaptive change in which one mature differentiated epithelial or mesenchymal cell type is replaced by another mature cell type not normally found at that site. It occurs in response to chronic irritation, inflammation or physiological stress and is not neoplasia. The basement membrane remains intact and the change can regress if the stimulus is removed. **Mechanisms (4 marks)** Metaplasia results from reprogramming of stem or progenitor cells under the influence of cytokines, growth factors and altered transcription factors. Chronic exposure to acid, smoke, infection or hormonal stimuli selects for a cell type better able to withstand the hostile environment. Genetic and epigenetic changes may contribute, but the process is generally adaptive rather than malignant. **Common examples (4 marks)** Squamous metaplasia of the bronchial epithelium follows chronic tobacco smoke exposure. Columnar metaplasia with intestinal goblet cells in the lower oesophagus is Barrett oesophagus, associated with chronic gastro-oesophageal reflux disease. Intestinal metaplasia of the gastric mucosa follows chronic Helicobacter pylori gastritis. Squamous metaplasia occurs at the cervical transformation zone in chronic cervicitis. **Clinical features (4 marks)** Metaplasia itself is usually asymptomatic. Symptoms arise from the underlying cause, such as heartburn in reflux disease, dyspepsia in chronic gastritis, cough in smokers, or vaginal discharge in cervicitis. Barrett oesophagus and cervical ectropion may be found incidentally on examination or endoscopy. **Diagnosis (4 marks)** Diagnosis is by histology showing the substituted cell type. Endoscopy with biopsy identifies Barrett oesophagus and gastric intestinal metaplasia. Cervical sampling with Pap smear or histology detects squamous metaplasia. Testing for Helicobacter pylori may be performed in gastric disease. **Management (4 marks)** Remove or treat the stimulus: acid suppression for reflux, eradication of Helicobacter pylori, smoking cessation and treatment of chronic cervicitis. Surveillance endoscopy with biopsy is used for Barrett oesophagus because of malignant potential. Cervical dysplasia, if present, is managed according to local screening protocols. **Complications (4 marks)** The major complication is progression to dysplasia and carcinoma, particularly oesophageal adenocarcinoma in Barrett oesophagus and gastric adenocarcinoma after intestinal metaplasia. Chronic inflammation may persist, and recurrent symptoms can affect quality of life."
+  }
  ],
  "related": [
   "Dysplasia",
-  "Cellular Adaptation",
-  "Barrett's Esophagus",
-  "Chronic Inflammation",
-  "Carcinogenesis",
-  "Biopsy Interpretation",
-  "Gastroesophageal Reflux Disease"
+  "Barrett esophagus",
+  "Chronic gastritis",
+  "Helicobacter pylori infection",
+  "Esophageal adenocarcinoma",
+  "Gastric adenocarcinoma",
+  "Chronic bronchitis",
+  "Cervical intraepithelial neoplasia"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

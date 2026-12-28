@@ -1,620 +1,507 @@
 {
  "medical": true,
+ "clinicalScope": "Pulmonary oedema in adults admitted to East African and other low-resource hospitals.",
  "title": "Pulmonary Oedema",
  "subject": "Medicine",
- "summary": "Pulmonary oedema is fluid accumulation in the lung interstitium and alveoli, most often due to left‑sided heart failure but also from increased permeability or obstruction. It presents with acute dyspnoea, crackles and orthopnoea, and requires rapid assessment and treatment.",
+ "summary": "Pulmonary oedema means fluid collects in the lung air spaces and makes breathing difficult. Medically, it is excess fluid in the lung interstitium and alveoli, most often from raised left-heart pressure or increased capillary leak.",
  "aka": [
-  "Pulmonary edema",
-  "Cardiogenic pulmonary oedema",
-  "Non‑cardiogenic pulmonary oedema"
+  "acute pulmonary oedema",
+  "lung congestion",
+  "wet lungs"
+ ],
+ "glance": [
+  {
+   "a": "Main cause",
+   "b": "Left-sided heart failure raising pulmonary capillary pressure."
+  },
+  {
+   "a": "Key sign",
+   "b": "Bibasal crackles with orthopnoea and raised jugular venous pressure."
+  },
+  {
+   "a": "Key test",
+   "b": "Chest X-ray showing bat-wing opacities and Kerley B lines."
+  },
+  {
+   "a": "First-line care",
+   "b": "Upright position, oxygen, and treat the underlying cause."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pulmonary oedema is the presence of excess fluid in the lung interstitium and alveolar spaces, impairing gas exchange. Diagnosis rests on history, bedside examination and simple imaging or biomarkers when available.",
+   "h": "Definition and classification",
+   "p": "Pulmonary oedema is excess fluid in the lung interstitium and alveoli. It is divided by mechanism into cardiogenic and non-cardiogenic types.",
    "b": [
-    "Rapid onset dyspnoea with orthopnoea",
-    "Bilateral basal crackles on auscultation",
-    "Elevated jugular venous pressure (if cardiogenic)",
-    "CXR: Kerley B lines, perihilar haze, possible cardiomegaly"
+    "Cardiogenic oedema results from raised left atrial pressure transmitted to pulmonary veins.",
+    "Non-cardiogenic oedema results from increased alveolar-capillary membrane permeability.",
+    "Interstitial oedema means fluid in lung tissue spaces before entering alveoli.",
+    "Alveolar oedema means fluid fills the air sacs and impairs gas exchange.",
+    "Acute pulmonary oedema develops over minutes to hours and is an emergency.",
+    "Chronic pulmonary oedema develops slowly with exertional breathlessness and orthopnoea."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Adults with heart disease, kidney failure, severe infection, or toxin exposure are at risk. It occurs worldwide and is common in East African medical wards.",
+   "b": [
+    "Most cases follow acute coronary syndromes, hypertensive heart disease, or valvular disease.",
+    "Kidney failure and fluid overload increase risk where dialysis is unavailable.",
+    "Severe pneumonia, sepsis, and aspiration cause non-cardiogenic oedema in Kenya.",
+    "High-altitude travel and heroin or opioid overdose are less common causes.",
+    "Patients with rheumatic heart disease are at risk in low-resource settings.",
+    "Older adults and those with uncontrolled hypertension are most affected."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Common causes are left ventricular failure, myocardial infarction, valvular disease, and fluid overload. Non-cardiogenic causes include ARDS, sepsis, aspiration, and inhalational injury.",
+   "b": [
+    "Left ventricular failure raises pulmonary capillary pressure and forces fluid into alveoli.",
+    "Acute myocardial infarction can suddenly impair left ventricular pump function.",
+    "Severe mitral or aortic regurgitation causes acute pressure overload of the left heart.",
+    "Renal failure with fluid retention raises intravascular volume and hydrostatic pressure.",
+    "Sepsis and severe pneumonia damage the alveolar-capillary membrane.",
+    "Aspiration of gastric contents causes direct lung injury and non-cardiogenic oedema."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Raised left-heart pressure increases pulmonary capillary hydrostatic pressure, forcing fluid into interstitium and alveoli. In permeability oedema, membrane injury lets protein-rich fluid leak.",
+   "b": [
+    "Left ventricular failure raises left atrial and pulmonary venous pressure.",
+    "Pulmonary capillary hydrostatic pressure rises above plasma oncotic pressure.",
+    "Fluid first accumulates in the lung interstitium, causing Kerley B lines on X-ray.",
+    "When interstitial pressure is exceeded, fluid enters alveoli and causes crackles.",
+    "Alveolar fluid blocks oxygen transfer, producing hypoxaemia and breathlessness.",
+    "Increased membrane permeability allows protein-rich leak even with normal pressures."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Pulmonary oedema means fluid collects in the lung interstitium and alveoli, reducing gas exchange. It most often affects the lungs, with the heart as the common source when cardiogenic.",
+   "b": [
+    "Gross: lungs are heavy, wet and firm with frothy fluid in bronchi and cut surfaces.",
+    "Microscopic: widened alveolar septa, fluid in alveolar spaces and intra-alveolar macrophages containing haemosiderin.",
+    "Organs affected: lungs primarily; heart in cardiogenic cases; kidneys may retain fluid.",
+    "Cardiogenic mechanism: raised left atrial pressure pushes fluid into pulmonary veins and alveoli.",
+    "Non-cardiogenic mechanism: injury to the alveolar-capillary membrane lets protein-rich fluid leak into alveoli.",
+    "Chronic cases show haemosiderin-laden heart failure cells in alveolar spaces."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients develop sudden breathlessness, often worse when lying flat, and may cough up pink frothy sputum. Severe cases show low oxygen and respiratory distress.",
+   "b": [
+    "Acute dyspnoea and orthopnoea: breathlessness that improves when sitting upright.",
+    "Bibasal crackles on auscultation from fluid-filled alveoli opening during inspiration.",
+    "Central cyanosis and peripheral cold clammy skin from poor oxygenation and low cardiac output.",
+    "Pink frothy sputum from blood-tinged alveolar fluid in severe cardiogenic oedema.",
+    "Wheeze may occur from bronchial wall oedema and can mimic asthma.",
+    "Jugular venous pressure may be raised if right-sided failure or fluid overload is present."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about heart disease, kidney disease, hypertension and recent missed dialysis or medication. Examine for signs of fluid overload and respiratory distress.",
+   "b": [
+    "History: previous myocardial infarction, hypertension, valvular disease, renal failure or dialysis non-attendance.",
+    "Examination: elevated jugular venous pressure suggests raised right atrial pressure.",
+    "Apex beat displaced downward and outward suggests left ventricular enlargement.",
+    "Third heart sound indicates rapid ventricular filling from volume overload.",
+    "Bibasal fine crackles and possible wheeze on chest auscultation.",
+    "Peripheral pitting oedema and hepatomegaly suggest biventricular failure."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm pulmonary oedema, distinguish cardiogenic from non-cardiogenic causes and guide treatment.",
+   "b": [
+    "Chest X-ray: bat-wing perihilar shadowing and Kerley B lines support interstitial and alveolar oedema.",
+    "BNP or NT-proBNP: high concentration supports cardiogenic pulmonary oedema from heart failure.",
+    "ECG: acute ST changes or atrial fibrillation may reveal the precipitating cardiac event.",
+    "ABG: low oxygen with low carbon dioxide indicates hyperventilation from hypoxaemia.",
+    "Urea and electrolytes: renal impairment and potassium changes affect diuretic choice and safety."
    ],
    "t": [
     {
-     "a": "Chest X‑ray",
-     "b": "Does the image show interstitial fluid or cardiomegaly? → Positive findings support pulmonary oedema; absence does not rule it out in early disease."
+     "a": "Chest X-ray",
+     "b": "Shows cardiomegaly, upper lobe vessel redistribution, bat-wing opacities, Kerley B lines and pleural effusions in cardiogenic oedema."
     },
     {
-     "a": "BNP/NT‑proBNP",
-     "b": "Is the level markedly elevated? → High values favour cardiogenic oedema; normal values suggest non‑cardiogenic causes."
+     "a": "BNP or NT-proBNP",
+     "b": "Elevated levels support heart failure as the cause; low levels make cardiogenic oedema unlikely."
     },
     {
-     "a": "Point‑of‑care lung ultrasound (if available)",
-     "b": "Are B‑lines present diffusely? → Multiple B‑lines indicate interstitial fluid; absence makes pulmonary oedema less likely."
+     "a": "Electrocardiogram",
+     "b": "Detects acute ischaemia, arrhythmia or left ventricular hypertrophy that may have triggered oedema."
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Shows hypoxaemia with low or normal carbon dioxide in early respiratory alkalosis from hyperventilation."
+    },
+    {
+     "a": "Serum creatinine and electrolytes",
+     "b": "Assesses kidney function and potassium before giving diuretics or fluid restriction."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Pulmonary oedema means fluid in the lung interstitium and alveoli. It is divided into cardiogenic and non-cardiogenic causes.",
+   "b": [
+    "Cardiogenic pulmonary oedema: left ventricular failure, acute myocardial infarction, severe valvular disease, fluid overload; raised JVP and peripheral oedema support this cause.",
+    "Non-cardiogenic pulmonary oedema: ARDS, sepsis, aspiration, inhalational injury; increased alveolar-capillary permeability without primary heart failure.",
+    "Pneumonia: fever, productive cough and focal consolidation; usually unilateral and infection signs predominate.",
+    "Pulmonary embolism: sudden pleuritic chest pain, haemoptysis, hypoxia; often normal lung fields on chest X-ray.",
+    "Pleural effusion: dullness to percussion and reduced breath sounds at the base; fluid in pleural space, not alveoli.",
+    "Bronchospasm: wheeze and prolonged expiration; common in asthma and may mimic acute breathlessness."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Cardiogenic: bat-wing opacities, Kerley B lines, cardiomegaly. Non-cardiogenic: patchy or diffuse infiltrates, often without cardiomegaly."
+    },
+    {
+     "a": "BNP or NT-proBNP",
+     "b": "Markedly raised in heart failure; supports cardiogenic pulmonary oedema rather than ARDS or pneumonia."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by clinical impact and radiographic extent. The widely used West Woods classification (mild, moderate, severe) correlates with oxygen requirement and need for ventilatory support.",
+   "p": "Severity is assessed by hypoxia, respiratory effort, haemodynamics and response to initial treatment. No universal numbered staging system exists.",
    "b": [
-    "Mild: dyspnoea on exertion, few crackles, normal SpO₂ at rest",
-    "Moderate: orthopnoea, SpO₂ < 94 % on room air, bilateral crackles to mid‑lung fields",
-    "Severe: respiratory distress, SpO₂ ≤ 90 % despite supplemental O₂, pink frothy sputum"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, the most common precipitants are cardiogenic, followed by infections and high‑altitude exposure.",
-   "b": [
-    "Cardiogenic: left‑ventricular systolic failure (rheumatic heart disease, ischemic disease), severe hypertension, valvular disease",
-    "Infectious non‑cardiogenic: severe malaria, sepsis, pneumonia with high‑permeability oedema",
-    "Renal failure with fluid overload",
-    "High‑altitude pulmonary oedema (HAPO) in mountainous regions",
-    "Toxins or drug reactions (e.g., snake venom, certain herbal preparations)"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients usually present with sudden breathlessness that worsens when lying flat, accompanied by a dry cough, frothy sputum and a sense of suffocation.",
-   "b": [
-    "Orthopnoea – relief when sitting up",
-    "Paroxysmal nocturnal dyspnoea – awakening with severe breathlessness",
-    "Bibasal crackles, possibly ‘wet’ sounding on auscultation",
-    "Peripheral oedema and raised JVP if cardiac cause"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Focus on bedside tools; advanced tests are added when available.",
+    "Mild: breathlessness on exertion, orthopnoea, basal crackles, oxygen saturation maintained on low-flow oxygen.",
+    "Moderate: breathlessness at rest, widespread crackles, SpO2 below 90 percent on room air, needs supplemental oxygen.",
+    "Severe: inability to speak in sentences, respiratory exhaustion, pink frothy sputum, hypotension or altered consciousness.",
+    "Cardiogenic shock: systolic hypotension with signs of poor perfusion; requires urgent intensive care and inotropic support.",
+    "Response to treatment: rapid improvement suggests mild-moderate disease; persistent hypoxia despite oxygen indicates severe disease."
+   ],
    "t": [
     {
-     "a": "Pulse oximetry",
-     "b": "What is the oxygen saturation? → Low SpO₂ (<94 %) confirms hypoxaemia and guides O₂ therapy."
+     "a": "SpO2 on room air",
+     "b": "90 percent or more: mild-moderate. Below 90 percent: moderate-severe and requires oxygen therapy."
     },
     {
-     "a": "Electrocardiogram",
-     "b": "Are there signs of ischemia or arrhythmia? → Helps identify cardiac precipitant; if unavailable, rely on clinical cardiac signs."
-    },
-    {
-     "a": "Serum creatinine and electrolytes",
-     "b": "Is renal function impaired? → Guides fluid management and diuretic safety."
-    },
-    {
-     "a": "Chest X‑ray (if portable unit present)",
-     "b": "Does it show fluid‑filled alveoli or cardiomegaly? → Supports diagnosis; if unavailable, use clinical picture and ultrasound."
+     "a": "Respiratory rate",
+     "b": "Below 24 breaths per minute: less severe. 24 or more: increased work of breathing and possible impending fatigue."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid progression can lead to respiratory failure and cardiac arrest.",
+   "h": "Management, step by step",
+   "p": "Treat the airway, breathing and circulation first, then identify and treat the cause. In low-resource settings, prioritise oxygen, positioning and urgent senior review.",
    "b": [
-    "Severe hypoxaemia (SpO₂ ≤ 85 % despite O₂)",
-    "Altered mental status or agitation",
-    "New onset arrhythmia or hypotension",
-    "Pulmonary haemorrhage or re‑expansion pulmonary oedema after thoracentesis"
+    "Sit the patient upright; this reduces venous return and improves lung expansion.",
+    "Give controlled oxygen to maintain SpO2 90 to 94 percent; avoid unnecessary high concentrations unless shock or severe hypoxia.",
+    "Establish IV access, monitor ECG, pulse oximetry and urine output; check electrolytes and renal function early.",
+    "Treat cardiogenic oedema with vasodilators if blood pressure permits; diuretics if there is fluid overload or peripheral oedema.",
+    "Treat non-cardiogenic oedema by managing the underlying cause, such as sepsis or aspiration, with supportive ventilation if needed.",
+    "Escalate to intensive care for intubation and ventilation if there is exhaustion, refractory hypoxia or altered consciousness."
+   ],
+   "t": [
+    {
+     "a": "Blood pressure",
+     "b": "High or normal: vasodilators may be used. Low: avoid vasodilators; seek urgent critical care advice."
+    },
+    {
+     "a": "Peripheral oedema and JVP",
+     "b": "Present: supports fluid overload and diuretic use. Absent: consider non-cardiogenic cause and avoid aggressive diuresis."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive measures to off‑load fluid and improve oxygenation.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs reduce preload, afterload or extracellular fluid volume. Choice depends on blood pressure, renal function and the presumed cause.",
    "b": [
-    "Position upright; give supplemental O₂ to keep SpO₂ ≥ 94 %",
-    "Loop diuretics (e.g., furosemide) intravenously – reduce preload and pulmonary capillary pressure",
-    "If hypertension‑driven, add short‑acting vasodilator (e.g., nitroglycerin) – lowers afterload without causing reflex tachycardia",
-    "Treat infection aggressively with appropriate antibiotics if sepsis suspected",
-    "Avoid non‑steroidal anti‑inflammatories – they impair renal prostaglandin‑mediated diuresis"
+    "IV loop diuretic: inhibits sodium-potassium-chloride cotransporter in the thick ascending limb; oral bioavailability variable, metabolised in liver, excreted by kidney.",
+    "Adverse effects: hypokalaemia, hyponatraemia, dehydration, ototoxicity and worsening renal function.",
+    "Contraindications: anuria, severe electrolyte disturbance and hypersensitivity.",
+    "Interactions: increased ototoxicity with aminoglycosides; increased hypotension with antihypertensives.",
+    "Monitor: urine output, electrolytes, creatinine, blood pressure and volume status.",
+    "Vasodilator: relaxes vascular smooth muscle, reducing preload and afterlife; metabolised in liver, short half-life.",
+    "Adverse effects: headache, flushing, hypotension and reflex tachycardia.",
+    "Contraindications: hypotension, severe aortic stenosis and known hypersensitivity.",
+    "Interactions: additive hypotension with other antihypertensives and diuretics.",
+    "Monitor: blood pressure, heart rate, urine output and symptoms of hypoperfusion."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After acute stabilization, address chronic risk factors and arrange regular monitoring.",
+   "h": "Complications and red flags",
+   "p": "Pulmonary oedema is fluid in the lung air sacs and tissue, causing severe breathlessness and low oxygen. It can quickly become life-threatening if the patient cannot maintain oxygenation or the underlying cause worsens.",
    "b": [
-    "Educate on fluid restriction (≤2 L/day) and low‑salt diet",
-    "Ensure adherence to heart‑failure medicines (ACE‑I/ARB, beta‑blocker) when available",
-    "Screen for anemia, HIV, and renal disease that may worsen fluid balance",
-    "Arrange periodic CXR or ultrasound to detect recurrent fluid"
+    "Respiratory failure with falling oxygen saturation despite supplemental oxygen is an emergency.",
+    "Cardiogenic shock may develop with low blood pressure, poor urine output and altered consciousness.",
+    "Pleural effusions can worsen breathlessness and may require drainage if large or infected.",
+    "Arrhythmias such as atrial fibrillation can precipitate or complicate acute heart failure.",
+    "Red flags: inability to speak in full sentences, use of accessory muscles, confusion, blue lips, cold clammy skin.",
+    "Repeated episodes cause progressive lung stiffness and right heart strain over time."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions mimic pulmonary oedema on exam and imaging.",
+   "h": "Special groups",
+   "p": "Pregnancy, breastfeeding, newborns, children, older adults and people with kidney, liver or HIV disease need tailored assessment because usual signs and safe treatments differ.",
    "b": [
-    "Pneumonia – usually productive cough, focal consolidation on CXR",
-    "Acute respiratory distress syndrome (ARDS) – diffuse infiltrates, often after sepsis, but PaO₂/FiO₂ < 300",
-    "Pulmonary embolism – sudden dyspnoea with pleuritic pain, clear lungs on CXR"
+    "In pregnancy, severe pre-eclampsia or peripartum cardiomyopathy can cause acute pulmonary oedema near delivery.",
+    "Breastfeeding does not stop treatment; choose medicines compatible with infant feeding after specialist review.",
+    "Newborns and children show fast breathing, grunting, nasal flaring and poor feeding rather than orthopnoea.",
+    "Older people may present with confusion, falls or fatigue instead of obvious breathlessness.",
+    "Kidney disease causes fluid overload; restrict fluids and review dialysis timing carefully.",
+    "Liver disease lowers oncotic protein and can mimic oedema; distinguish from hepatic hydrothorax.",
+    "HIV raises risk of opportunistic infections, Kaposi sarcoma and pulmonary hypertension causing oedema."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings may be normal early or falsely abnormal.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets the underlying cause, especially heart failure, hypertension and fluid overload, with follow-up to detect early recurrence. Prognosis depends on cause, speed of treatment and comorbidities.",
    "b": [
-    "BNP can be modestly raised in renal failure without cardiac oedema",
-    "Chest X‑ray may be normal in early cardiogenic oedema; rely on ultrasound or clinical signs",
-    "Peripheral oedema may be absent in isolated left‑sided failure"
+    "Primary prevention: control blood pressure, treat coronary disease, avoid excessive intravenous fluids.",
+    "Secondary prevention: adhere to heart failure therapy, daily weight monitoring and early clinic review.",
+    "Tertiary prevention: cardiac rehabilitation, oxygen when indicated, and prompt treatment of infections.",
+    "Vaccination against influenza and pneumococcus reduces respiratory triggers of decompensation.",
+    "Screen high-risk groups with BNP, echocardiography and regular weight and symptom review.",
+    "Public health: salt reduction, tobacco control, accessible antenatal care and reliable oxygen supplies.",
+    "Prognosis is better with rapid treatment of cardiogenic oedema and worse with delayed care or severe underlying disease."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypoxaemia (SpO₂ ≤ 85 % despite oxygen)",
-  "Sudden loss of consciousness or seizures",
-  "Rapid blood pressure fall or shock"
+  "Severe breathlessness at rest",
+  "Inability to speak full sentences",
+  "Chest pain",
+  "Pink frothy sputum",
+  "Confusion or drowsiness",
+  "Blue lips or face",
+  "Oxygen saturation below 90 per cent"
  ],
  "faq": [
   {
-   "q": "Why does lying flat worsen breathlessness?",
-   "a": "Supine position increases venous return, raising pulmonary capillary pressure and worsening fluid transudation."
+   "q": "What is pulmonary oedema?",
+   "a": "Fluid collects in the lung interstitium and alveoli, making breathing difficult and lowering oxygen levels."
   },
   {
-   "q": "Can a patient with normal BNP still have pulmonary oedema?",
-   "a": "Yes; renal failure or early cardiogenic oedema may keep BNP within normal limits."
+   "q": "What are the common causes?",
+   "a": "Left heart failure, heart attack, valve disease, fluid overload, ARDS, sepsis, aspiration and inhalational injury."
   },
   {
-   "q": "When is non‑invasive ventilation indicated?",
-   "a": "When SpO₂ remains < 94 % despite supplemental O₂ and the patient is cooperative, to reduce work of breathing while avoiding intubation."
+   "q": "How is it diagnosed?",
+   "a": "History and examination showing breathlessness, orthopnoea, crackles and raised JVP, supported by chest X-ray and BNP."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with rheumatic heart disease presents with sudden dyspnoea and orthopnoea – what immediate bedside steps do you take? — Assess airway, give O₂, place upright, check SpO₂, start IV furosemide if cardiac cause suspected.",
-  "How would you differentiate cardiogenic from non‑cardiogenic pulmonary oedema in a malaria‑endemic region? — Look for JVP elevation, BNP, CXR cardiomegaly; consider malaria history, fever, and high‑permeability signs.",
-  "A patient on diuretics develops worsening renal function – how do you adjust management of pulmonary oedema? — Reduce diuretic dose, monitor electrolytes, consider ultrafiltration or cautious fluid restriction, treat underlying renal cause.",
-  "Why is nitroglycerin preferred over hydralazine for acute hypertensive pulmonary oedema? — Nitroglycerin reduces preload rapidly and improves coronary perfusion; hydralazine mainly lowers afterload and may cause reflex tachycardia.",
-  "What are the key features on lung ultrasound that confirm pulmonary oedema? — Diffuse B‑lines (> 3 per intercostal space), pleural line thickening, and absence of large consolidations.",
-  "When is intubation unavoidable in pulmonary oedema? — Persistent severe hypoxaemia (SpO₂ < 80 % despite maximal O₂), altered mental status, or inability to protect airway.",
-  "Explain why high‑altitude pulmonary oedema presents similarly but requires different treatment. — HAPO is due to hypoxic pulmonary vasoconstriction; descent and supplemental O₂ are primary, diuretics are less effective.",
-  "What red‑flag sign would prompt you to suspect re‑expansion pulmonary oedema after thoracentesis? — Sudden chest pain, cough, and worsening hypoxaemia within minutes of fluid removal."
+  "What is pulmonary oedema? — Excess fluid in the lung interstitium and alveoli causing breathlessness and hypoxaemia.",
+  "What are cardiogenic causes? — Left ventricular failure, acute myocardial infarction, valvular disease and fluid overload.",
+  "What are non-cardiogenic causes? — ARDS, sepsis, aspiration and inhalational injury from increased alveolar-capillary permeability.",
+  "What are typical symptoms? — Acute breathlessness, orthopnoea, cough and sometimes pink frothy sputum.",
+  "What examination findings support the diagnosis? — Raised JVP, peripheral oedema, bibasal crackles and tachycardia.",
+  "What chest X-ray features suggest cardiogenic oedema? — Cardiomegaly, upper-lobe vascular redistribution, bat-wing opacities, Kerley B lines and pleural effusions.",
+  "What does BNP show? — Elevated in heart failure-related pulmonary oedema.",
+  "How does the cough differ from infection? — Usually dry rather than productive of mucus-laden sputum.",
+  "Why distinguish cardiogenic from non-cardiogenic oedema? — Management differs, especially fluid and inotrope use.",
+  "What immediate position helps? — Sitting upright with legs dependent to reduce venous return.",
+  "What oxygen target is used? — Titrate oxygen to maintain saturation above 90 per cent.",
+  "When is urgent senior help needed? — Severe respiratory distress, confusion, shock or failure to respond to initial treatment."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with acute severe breathlessness, orthopnoea, elevated jugular venous pressure and bibasal crackles develops pink frothy sputum. Which mechanism best explains fluid accumulation in the alveoli?",
+   "o": [
+    "Increased pulmonary capillary hydrostatic pressure from left ventricular failure",
+    "Decreased plasma oncotic pressure from nephrotic syndrome",
+    "Increased alveolar-capillary permeability from ARDS",
+    "Lymphatic obstruction from mediastinal tumour",
+    "Reduced surfactant production from pneumonia"
+   ],
+   "a": 0,
+   "e": "Left ventricular failure raises pulmonary venous and capillary hydrostatic pressure, forcing fluid into interstitium and alveoli. ARDS causes permeability oedema, nephrotic syndrome lowers oncotic pressure, lymphatic obstruction impairs drainage, and pneumonia does not primarily reduce surfactant in this pattern."
+  },
+  {
+   "q": "A patient has acute pulmonary oedema with bibasal crackles and elevated jugular venous pressure. Which chest X-ray pattern most supports cardiogenic pulmonary oedema?",
+   "o": [
+    "Upper-lobe vascular redistribution with bilateral perihilar bat-wing opacities",
+    "Unilateral lower-zone consolidation with air bronchograms",
+    "Hyperinflation with flattened diaphragms",
+    "Normal lung fields with hilar lymphadenopathy",
+    "Single large pleural effusion without lung opacities"
+   ],
+   "a": 0,
+   "e": "Cardiogenic oedema classically shows cephalisation, bat-wing perihilar shadows, Kerley B lines and pleural effusions. Unilateral consolidation suggests pneumonia, hyperinflation suggests COPD, isolated hilar nodes or a single effusion do not fit typical cardiogenic oedema."
+  },
+  {
+   "q": "Which investigation result best supports a diagnosis of heart failure causing pulmonary oedema?",
+   "o": [
+    "Elevated B-type natriuretic peptide",
+    "Normal troponin",
+    "Microcytic anaemia",
+    "Elevated serum creatinine",
+    "Positive sputum culture"
+   ],
+   "a": 0,
+   "e": "BNP rises with ventricular wall stretch and supports heart failure. Troponin may be normal unless infarction is present, anaemia and creatinine are non-specific, and sputum culture indicates infection rather than cardiogenic oedema."
+  },
+  {
+   "q": "A patient with pulmonary oedema has a dry cough rather than productive mucus-laden sputum. What does this feature suggest?",
+   "o": [
+    "Cardiogenic pulmonary oedema",
+    "Bacterial pneumonia",
+    "Bronchiectasis",
+    "Tuberculosis",
+    "Pulmonary embolism"
+   ],
+   "a": 0,
+   "e": "A dry cough is typical of cardiogenic pulmonary oedema, whereas productive purulent sputum suggests pneumonia or bronchiectasis. Tuberculosis may cause chronic cough and haemoptysis, and pulmonary embolism usually causes pleuritic pain or haemoptysis, not frothy oedema."
+  },
+  {
+   "q": "Which clinical finding most strongly supports cardiogenic rather than non-cardiogenic pulmonary oedema?",
+   "o": [
+    "Peripheral oedema with elevated jugular venous pressure",
+    "Fever with purulent sputum",
+    "Recent aspiration followed by hypoxaemia",
+    "Unilateral crackles after inhalational injury",
+    "Rash with arthralgia"
+   ],
+   "a": 0,
+   "e": "Peripheral oedema and elevated JVP indicate systemic venous congestion from left heart failure. Fever and purulent sputum suggest infection, aspiration and inhalational injury cause ARDS-type permeability oedema, and rash with arthralgia is not typical."
+  },
+  {
+   "q": "A patient with acute pulmonary oedema has bilateral basal crackles, orthopnoea and an elevated BNP. Which finding would most strongly suggest an acute coronary syndrome as the trigger?",
+   "o": [
+    "New ischaemic changes on ECG",
+    "Bilateral pitting ankle oedema",
+    "Raised jugular venous pressure",
+    "Warm peripheries with bounding pulse",
+    "History of asthma"
+   ],
+   "a": 0,
+   "e": "New ECG ischaemia indicates acute myocardial infarction, a common trigger of acute left ventricular failure and pulmonary oedema. Ankle oedema and JVP elevation occur in heart failure generally, warm bounding peripheries suggest high-output states, and asthma causes wheeze rather than cardiogenic oedema."
+  },
+  {
+   "q": "A patient with acute pulmonary oedema has severe hypertension, marked anxiety and no signs of ischaemia. Which initial management is most appropriate?",
+   "o": [
+    "Intravenous furosemide alone",
+    "High-dose intravenous morphine",
+    "Intravenous nitrates with oxygen and upright positioning",
+    "Immediate non-invasive ventilation only",
+    "Oral nifedipine sublingually"
+   ],
+   "a": 2,
+   "e": "Nitrates reduce preload and afterload and are first-line when blood pressure is high; morphine is not routine and sublingual nifedipine can cause unsafe hypotension."
+  },
+  {
+   "q": "A patient with acute pulmonary oedema has oxygen saturation 88% on air, bilateral crackles and is tiring. What is the next step in respiratory support?",
+   "o": [
+    "Observe with nasal cannulae only",
+    "Start non-invasive ventilation if available",
+    "Give high-flow oxygen by mask without monitoring",
+    "Intubate immediately regardless of consciousness",
+    "Withhold oxygen until arterial blood gas results return"
+   ],
+   "a": 1,
+   "e": "Non-invasive ventilation improves oxygenation and reduces work of breathing in selected alert patients; immediate intubation is not automatic and oxygen should not be delayed for blood gases."
+  },
+  {
+   "q": "A patient with acute pulmonary oedema develops severe hypotension and cold clammy limbs. What complication is suggested?",
+   "o": [
+    "Simple fluid overload",
+    "Cardiogenic shock",
+    "Pleural effusion",
+    "Pulmonary embolism",
+    "Hospital-acquired pneumonia"
+   ],
+   "a": 1,
+   "e": "Hypotension with hypoperfusion suggests cardiogenic shock rather than uncomplicated oedema; the other options do not typically cause this combination."
+  },
+  {
+   "q": "A pregnant patient at 32 weeks presents with acute pulmonary oedema and severe hypertension. Which consideration is most important?",
+   "o": [
+    "Avoid all diuretics",
+    "Treat as routine heart failure without obstetric input",
+    "Involve obstetric care and consider pre-eclampsia",
+    "Restrict fluids to zero",
+    "Use ACE inhibitors as first-line therapy"
+   ],
+   "a": 2,
+   "e": "Pregnancy requires multidisciplinary obstetric management and pre-eclampsia must be considered; ACE inhibitors are unsafe in pregnancy and fluids are not stopped completely."
+  },
+  {
+   "q": "An elderly patient with chronic kidney disease and acute pulmonary oedema has marked fluid overload. What is the key prescribing principle?",
+   "o": [
+    "Give large rapid fluid boluses",
+    "Use diuretics without monitoring",
+    "Adjust diuresis carefully with renal function and electrolyte monitoring",
+    "Avoid oxygen because of kidney disease",
+    "Start dialysis immediately in all cases"
+   ],
+   "a": 2,
+   "e": "Diuretics are used cautiously with close renal and electrolyte monitoring; dialysis is reserved for severe refractory overload or complications, not automatic."
+  },
+  {
+   "q": "A patient with acute pulmonary oedema has pink frothy sputum and severe hypoxaemia. What does this finding indicate?",
+   "o": [
+    "Simple bronchitis",
+    "Alveolar fluid with blood-tinged secretions",
+    "Pulmonary tuberculosis",
+    "Pleural effusion only",
+    "Foreign-body aspiration"
+   ],
+   "a": 1,
+   "e": "Pink frothy sputum reflects alveolar oedema mixed with blood; it is not specific for tuberculosis or a foreign body and does not indicate isolated pleural effusion."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define pulmonary oedema and list four cardiogenic causes.",
+   "marks": 5,
+   "answer": "Pulmonary oedema is excess fluid in the lung interstitium and alveoli. Cardiogenic causes include left ventricular failure, acute myocardial infarction, valvular heart disease and fluid overload."
+  },
+  {
+   "q": "List four clinical features of acute pulmonary oedema.",
+   "marks": 5,
+   "answer": "Acute severe breathlessness, orthopnoea, bibasal crackles, hypoxaemia, raised jugular venous pressure and pink frothy sputum."
+  },
+  {
+   "q": "Name four chest X-ray findings in cardiogenic pulmonary oedema.",
+   "marks": 5,
+   "answer": "Cardiomegaly, upper lobe vascular redistribution, bilateral perihilar bat-wing opacities, Kerley B lines and pleural effusions."
+  },
+  {
+   "q": "Distinguish cardiogenic from non-cardiogenic pulmonary oedema by mechanism.",
+   "marks": 5,
+   "answer": "Cardiogenic oedema results from raised pulmonary capillary hydrostatic pressure due to left heart failure. Non-cardiogenic oedema results from increased alveolar-capillary membrane permeability, as in ARDS, sepsis or aspiration."
+  },
+  {
+   "q": "Outline initial management of acute pulmonary oedema in a low-resource setting.",
+   "marks": 5,
+   "answer": "Sit the patient upright, give high-flow oxygen, assess airway and circulation, obtain an ECG, check glucose and electrolytes, insert a urinary catheter, monitor urine output and treat the underlying cause."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of acute pulmonary oedema.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Pulmonary oedema is excess fluid in the lung interstitium and alveoli. Cardiogenic causes are left ventricular failure, acute myocardial infarction, severe valvular disease and fluid overload. Non-cardiogenic causes are acute respiratory distress syndrome, sepsis, aspiration and inhalational injury. **Mechanism (4 marks)** In cardiogenic oedema, left heart failure raises pulmonary venous and capillary hydrostatic pressure, forcing fluid into the interstitium and alveoli. In non-cardiogenic oedema, inflammation injures the alveolar-capillary membrane, increasing permeability so protein-rich fluid leaks into the air spaces. **Features (4 marks)** Patients have acute severe breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea, cough, wheeze and hypoxaemia. Examination may show bibasal crackles, raised jugular venous pressure, peripheral oedema, a third heart sound and sometimes pink frothy sputum. **Investigations (4 marks)** Chest X-ray shows cardiomegaly, upper lobe vascular redistribution, bilateral perihilar bat-wing opacities, Kerley B lines and pleural effusions. ECG may show ischaemia or arrhythmia. BNP or NT-proBNP is often raised in cardiogenic oedema. Blood gases show hypoxaemia. Urea, electrolytes and creatinine guide fluid and drug safety. **Management (4 marks)** Sit the patient upright and give oxygen to maintain target saturation. Treat hypoxaemia and airway compromise first. Give diuretics if there is congestion. Use vasodilators such as nitrates when blood pressure permits. Treat the underlying cause, for example reperfusion for myocardial infarction or antibiotics for sepsis. Avoid excessive fluid administration. **Complications (4 marks)** Complications include respiratory failure requiring intubation and mechanical ventilation, cardiogenic shock, arrhythmias, renal hypoperfusion and worsening hypoxia. Delayed treatment increases mortality."
+  }
  ],
  "related": [
-  "Heart Failure",
-  "Acute Respiratory Distress Syndrome",
-  "Severe Malaria",
-  "Renal Failure",
-  "High‑Altitude Pulmonary Oedema",
-  "Hypertensive Emergency"
+  "Left ventricular failure",
+  "Acute coronary syndrome",
+  "Valvular heart disease",
+  "ARDS",
+  "Sepsis",
+  "Pleural effusion",
+  "BNP testing",
+  "Chest X-ray interpretation"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-16",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and physical examination are crucial for diagnosing pulmonary oedema, especially in resource-limited settings where advanced investigations may be unavailable. The history should elicit symptoms suggestive of fluid overload and cardiac dysfunction, while the examination focuses on signs of respiratory distress, fluid accumulation, and cardiac compromise.",
-    "b": [
-     "Key history questions: Onset and duration of dyspnoea? Worsening when lying flat (orthopnoea)? Waking up breathless (paroxysmal nocturnal dyspnoea)? Associated cough (productive or dry)? Chest pain? Palpitations? History of heart disease, hypertension, kidney disease, or recent infection?",
-     "Examination: Assess general appearance for distress, cyanosis, and use of accessory muscles. Look for elevated jugular venous pressure (JVP) as a sign of right heart strain or fluid overload. Assess peripheral oedema."
-    ],
-    "t": [
-     {
-      "a": "Respiratory rate",
-      "b": "Elevated rate (tachypnoea) indicates respiratory distress. A rate of 30 or more breaths per minute in an adult suggests significant compromise."
-     },
-     {
-      "a": "Oxygen saturation (SpO₂)",
-      "b": "Low SpO₂ (<94% on room air) indicates hypoxaemia. A value ≤90% despite supplemental oxygen is a red flag for severe disease."
-     },
-     {
-      "a": "Auscultation of the lungs",
-      "b": "Listen for bilateral basal crackles (rales), which are indicative of fluid in the alveoli. The extent of crackles (e.g., to mid-lung fields or apices) correlates with severity. Wheezes may also be present due to bronchospasm."
-     },
-     {
-      "a": "Auscultation of the heart",
-      "b": "Listen for murmurs (e.g., mitral regurgitation in cardiogenic oedema), gallops (S3, S4), or a rapid rate. An S3 gallop is particularly suggestive of volume overload and ventricular dysfunction."
-     },
-     {
-      "a": "Jugular venous pressure (JVP)",
-      "b": "Elevated JVP (more than 3 cm above the sternal angle when the patient is at 45 degrees) suggests increased right atrial pressure, often due to fluid overload or left heart failure."
-     },
-     {
-      "a": "Peripheral oedema",
-      "b": "Pitting oedema in the lower extremities indicates systemic fluid retention, common in heart failure and renal failure."
-     },
-     {
-      "a": "Bedside ultrasound (lung)",
-      "b": "Can detect B-lines (vertical artefacts from the pleura to the lung base, indicating interstitial fluid). Multiple B-lines in multiple zones are highly suggestive of pulmonary oedema. This test cannot definitively distinguish cardiogenic from non-cardiogenic causes."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "While bedside assessments are paramount, investigations help confirm the diagnosis, identify the underlying cause, and guide management. In low-resource settings, readily available tests like chest X-ray and basic bloods are key, supplemented by echocardiography if possible.",
-    "t": [
-     {
-      "a": "Chest X-ray (CXR)",
-      "b": "Answers: Is there evidence of pulmonary oedema? What is the likely cause? How to read: Bilateral perihilar opacities, Kerley B lines (interstitial oedema), pleural effusions, cardiomegaly (cardiogenic). Absence of these findings does not rule out pulmonary oedema, especially early or non-cardiogenic causes. If unavaila"
-     },
-     {
-      "a": "Electrocardiogram (ECG)",
-      "b": "Answers: Is there evidence of acute cardiac ischaemia, arrhythmia, or hypertrophy? How to read: Look for ST-T wave changes, arrhythmias (e.g., atrial fibrillation), signs of left ventricular hypertrophy (suggesting chronic hypertension). A normal ECG does not exclude cardiac causes."
-     },
-     {
-      "a": "Arterial blood gas (ABG)",
-      "b": "Answers: Severity of hypoxaemia and acid-base status. How to read: Hypoxaemia (low PaO₂) and hypocapnia (low PaCO₂) due to hyperventilation are common. Respiratory alkalosis may be present initially, progressing to respiratory acidosis in severe cases. If unavailable, pulse oximetry is a vital substitute."
-     },
-     {
-      "a": "Brain Natriuretic Peptide (BNP) or NT-proBNP",
-      "b": "Answers: Is heart failure likely the cause of dyspnoea? How to read: Elevated levels strongly suggest heart failure. Normal levels make heart failure unlikely. Cut-offs vary, but generally >400 pg/mL for BNP or >2000 pg/mL for NT-proBNP are highly suggestive. Useful when CXR is equivocal or other causes of dyspnoea are"
-     },
-     {
-      "a": "Renal function and electrolytes",
-      "b": "Answers: Is renal impairment contributing to fluid overload? How to read: Elevated urea and creatinine indicate renal dysfunction. Electrolyte imbalances (e.g., hyponatraemia) can occur. Important for management decisions regarding fluid balance and diuretics."
-     },
-     {
-      "a": "Complete Blood Count (CBC)",
-      "b": "Answers: Is infection a precipitating factor? How to read: Elevated white cell count may suggest sepsis or pneumonia. Anaemia can exacerbate cardiac strain. If unavailable, clinical signs of infection are key."
-     },
-     {
-      "a": "Echocardiography (bedside or formal)",
-      "b": "Answers: What is the cardiac structure and function? Is it cardiogenic? How to read: Assesses left ventricular ejection fraction (LVEF), valvular function, and chamber sizes. Reduced LVEF (<40%) points to systolic heart failure. Diastolic dysfunction can also be identified. Essential for differentiating cardiogenic fro"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Pulmonary oedema is diagnosed based on a combination of clinical signs and symptoms, supported by investigations. Severity is graded to guide management intensity and urgency, with a focus on respiratory function and haemodynamic stability.",
-    "b": [
-     "Clinical diagnosis: Based on acute onset dyspnoea, orthopnoea, paroxysmal nocturnal dyspnoea, bibasal crackles, and often signs of fluid overload (raised JVP, peripheral oedema). Pink, frothy sputum is a classic but not universal sign of high-pressure hydrostatic leak.",
-     "Severity staging (e.g., West Woods classification): Mild: Dyspnoea on exertion, few crackles, normal SpO₂ at rest. Moderate: Orthopnoea, SpO₂ <94% on room air, bilateral crackles to mid-lung fields. Severe: Respiratory distress, SpO₂ ≤90% despite supplemental O₂, altered mental status, pink frothy sputum.",
-     "Cardiogenic vs. Non-cardiogenic: Cardiogenic oedema is typically associated with a history of heart disease, elevated JVP, peripheral oedema, and may show cardiomegaly on CXR or reduced LVEF on echo. Non-cardiogenic causes (e.g., sepsis, ARDS) may present with normal cardiac size and function, and often have a more rapid onset.",
-     "High-altitude pulmonary oedema (HAPO): Suspect in individuals with recent ascent (>2500 m within the last 48-72 hours) presenting with progressive dyspnoea, cough, and hypoxaemia, often without clear cardiac signs. It is a form of non-cardiogenic oedema.",
-     "Re-expansion pulmonary oedema: A rare but serious complication following rapid drainage of large pleural effusions or pneumothorax. It typically occurs within hours of the procedure."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Asthma/COPD exacerbation",
-      "b": "What points to it: Wheezing, history of obstructive airways disease, cough. How to separate: Pulmonary oedema typically presents with crackles (though wheezing can co-exist), orthopnoea, and often signs of fluid overload. CXR may show Kerley lines or cardiomegaly, unlike typical asthma/COPD."
-     },
-     {
-      "a": "Pneumonia",
-      "b": "What points to it: Fever, cough with purulent sputum, focal consolidation on auscultation and CXR, elevated white cell count. How to separate: Pulmonary oedema is usually bilateral and diffuse, often without fever, and may have signs of cardiac dysfunction. CXR findings differ (interstitial/alveolar oedema vs. consolid"
-     },
-     {
-      "a": "Pulmonary embolism",
-      "b": "What points to it: Sudden onset dyspnoea, pleuritic chest pain, tachycardia, hypoxaemia, risk factors (immobility, surgery, malignancy). How to separate: Pulmonary oedema often has orthopnoea, crackles, and signs of fluid overload. ECG may show S1Q3T3. CXR is often normal or shows non-specific changes in PE, whereas oe"
-     },
-     {
-      "a": "Acute Respiratory Distress Syndrome (ARDS)",
-      "b": "What points to it: Severe hypoxaemia, bilateral infiltrates on CXR, acute onset, often following a known insult (sepsis, pneumonia, aspiration). How to separate: ARDS is a high-permeability oedema, often without elevated cardiac filling pressures or cardiomegaly. BNP levels are typically normal or only mildly elevated."
-     },
-     {
-      "a": "Anaphylaxis",
-      "b": "What points to it: Rapid onset of dyspnoea, wheezing, urticaria, angioedema, hypotension, following exposure to an allergen. How to separate: Pulmonary oedema is typically slower in onset (unless triggered by a drug reaction), lacks cutaneous signs, and has crackles rather than predominantly wheezing. Cardiac involveme"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "**Initial Stabilisation (First Things First):**",
-     "**1. Position:** Sit the patient upright to reduce venous return to the heart and improve lung expansion.",
-     "**2. Oxygen:** Administer high-flow oxygen via a non-rebreather mask to maintain SpO₂ >90%. Consider non-invasive positive pressure ventilation (NIPPV) if hypoxemia persists or respiratory distress is severe.",
-     "**3. Diuretics:** Administer a loop diuretic (e.g., furosemide) intravenously to induce rapid natriuresis and diuresis, reducing fluid overload. This targets the thick ascending limb of the loop of Henle.",
-     "**Definitive Treatment (Addressing the Cause):**",
-     "**1. Cardiogenic:** Treat underlying cardiac condition (e.g., manage acute coronary syndrome, control hypertension, optimise heart failure medications).",
-     "**2. Non-cardiogenic:** Address the specific cause (e.g., treat sepsis, manage renal failure, remove offending toxins).",
-     "**Monitoring:**",
-     "Continuously monitor vital signs (heart rate, blood pressure, respiratory rate, SpO₂), urine output, and clinical status (work of breathing, crackles).",
-     "**When to Escalate or Refer:**",
-     "If no improvement in 1-2 hours, consider inotropes (dobutamine) for cardiogenic shock or mechanical ventilation if SpO₂ ≤90% despite maximal O₂, severe mental status change, or inability to protect airway."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "b": [
-     "**Loop Diuretics (e.g., Furosemide):**",
-     "**Adverse Effects:** Hypotension, electrolyte imbalances (hypokalemia, hyponatremia), renal impairment, ototoxicity (especially with rapid IV administration or high doses).",
-     "**Action:** Monitor blood pressure, serum electrolytes, and renal function closely. Slow IV push or continuous infusion can reduce ototoxicity risk. Adjust dose based on urine output and clinical response.",
-     "**Nitroglycerin:**",
-     "**Adverse Effects:** Hypotension, headache, reflex tachycardia.",
-     "**Action:** Monitor blood pressure frequently. If hypotension occurs, reduce infusion rate or stop. Tachycardia from nitroglycerin: reduce nitroglycerin rate or consider IV fluids if hypovolemia is suspected.",
-     "**Morphine:**",
-     "**Adverse Effects:** Respiratory depression, hypotension, nausea, vomiting, altered mental status.",
-     "**Action:** Administer cautiously, especially in patients with impaired respiratory drive or hypotension. Have naloxone available for reversal of respiratory depression. Monitor respiratory rate and SpO₂."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "**Cardiogenic Shock:** Manifests as persistent hypotension (SBP <90 mmHg), signs of hypoperfusion (e.g., altered mental status, cool extremities, oliguria) despite adequate fluid status. Escalation: Initiate inotropic support (e.g., dobutamine) and consider invasive hemodynamic monitoring.",
-     "**Arrhythmias:** Pulmonary oedema can precipitate or worsen cardiac arrhythmias. Escalation: Treat according to ACLS protocols; address underlying cause.",
-     "**Acute Kidney Injury:** Can result from severe hypotension, aggressive diuresis, or underlying renal disease. Escalation: Monitor renal function, adjust diuretic doses, consider renal replacement therapy if severe.",
-     "**Re-expansion Pulmonary Oedema:** A rare but serious complication after rapid drainage of a large pleural effusion. Escalation: Supportive care with oxygen and diuretics; may require mechanical ventilation. Prevention is key: limit fluid removal to 1.5 litres in a single therapeutic aspiration."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "**HIV:** Increased risk of opportunistic infections (e.g., Pneumocystis pneumonia, TB) causing non-cardiogenic pulmonary oedema. HIV-associated cardiomyopathy can also lead to cardiogenic oedema. Consider specific antimicrobial treatment.",
-     "**Tuberculosis (TB):** Can cause acute respiratory distress syndrome (ARDS) leading to non-cardiogenic pulmonary oedema, especially miliary TB. TB pericarditis can cause restrictive physiology and cardiogenic oedema. Diagnosis often requires sputum microscopy or GeneXpert.",
-     "**Malnutrition:** Can lead to hypoalbuminemia, reducing oncotic pressure and predisposing to oedema, though usually not isolated pulmonary oedema. Also weakens respiratory muscles, impairing recovery.",
-     "**Pregnancy:** Physiological fluid retention and increased cardiac output can exacerbate underlying cardiac conditions. Preeclampsia/eclampsia can cause acute pulmonary oedema. Management requires careful consideration of fetal safety for medications.",
-     "**Diabetes:** Increases risk of ischemic heart disease and renal failure, both major causes of cardiogenic pulmonary oedema. Diabetic nephropathy can lead to fluid overload. Strict glucose control is important.",
-     "**Drugs and Herbal Remedies:** Certain herbal preparations or toxins (e.g., snake venom) can cause non-cardiogenic pulmonary oedema. Overdose of opioids or salicylates can also induce it. Always inquire about recent drug and herbal use.",
-     "**Alcohol:** Chronic use can lead to alcoholic cardiomyopathy, a common cause of cardiogenic pulmonary oedema. Avoid NSAIDs due to increased risk of gastrointestinal bleeding and renal impairment.",
-     "**Kidney Failure:** Prone to fluid overload and hypertension, leading to cardiogenic pulmonary oedema. Requires aggressive diuresis or renal replacement therapy. Electrolyte imbalances are common.",
-     "**Liver Failure:** Can cause hypoalbuminemia and fluid retention, contributing to oedema. Hepatorenal syndrome can worsen renal function. Ascites can impair diaphragmatic movement.",
-     "**Age Extremes:**",
-     "**Children:** Causes often differ (e.g., congenital heart disease, severe infections). Dosing of medications needs careful calculation based on weight. Signs can be subtle.",
-     "**Elderly:** More likely to have multiple comorbidities (e.g., heart failure, renal failure, hypertension), making diagnosis and management complex. Increased sensitivity to medications; higher risk of adverse effects."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "**Children:** Pulmonary oedema in children is often due to congenital heart disease, severe pneumonia, or sepsis. Clinical signs can be non-specific; tachypnoea and grunting are common. Fluid management is critical and requires precise calculation to avoid over- or under-resuscitation. Echocardiography is crucial for diagnosis of cardiac causes.",
-     "**Pregnancy:** Pulmonary oedema can be a complication of severe preeclampsia/eclampsia, peripartum cardiomyopathy, or exacerbation of pre-existing cardiac disease. Management requires careful selection of medications to minimise fetal risk. Magnesium sulfate for preeclampsia can exacerbate fluid overload if renal function is impaired.",
-     "**The Elderly:** Often present with atypical symptoms and have multiple comorbidities (e.g., chronic kidney disease, coronary artery disease, hypertension). Increased risk of polypharmacy and drug interactions. Start medications at lower doses and titrate slowly due to increased sensitivity and reduced organ reserve. Close monitoring for adverse effects is essential.",
-     "**People with HIV:** Higher prevalence of HIV-associated cardiomyopathy, increasing risk of cardiogenic pulmonary oedema. Also susceptible to opportunistic infections (e.g., Pneumocystis pneumonia, Kaposi's sarcoma affecting lungs) causing non-cardiogenic oedema. Consider specific antiretroviral drug interactions with cardiac medications. Diagnosis of underlying cause may requi",
-     "**Low-Resource Settings:** Diagnosis relies heavily on clinical examination, basic investigations (CXR if available), and point-of-care ultrasound. Access to advanced diagnostics (e.g., echocardiography, BNP) and specific medications may be limited. Focus on readily available diuretics, oxygen, and addressing common local causes like rheumatic heart disease, severe malaria, and"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Recent ascent >2500 m within 48-72 hours suggests HAPO",
-   "Give vasodilator (nitroglycerin) if SBP >160 mmHg or cardiogenic",
-   "If no improvement in 1-2 h, consider inotropes (dobutamine) or mechanical ventilation",
-   "Tachycardia from nitroglycerin: reduce nitroglycerin rate or consider IV fluids if hypovolemia",
-   "Chronic alcohol use → cardiomyopathy; avoid NSAIDs due to GI bleed and renal risk",
-   "Nitroglycerin rapidly reduces preload, lowering pulmonary capillary pressure",
-   "When SpO₂ ≤90% despite maximal O₂, severe mental status change, or inability to protect airway requires intubation",
-   "Pink, frothy sputum indicates high-pressure hydrostatic leak",
-   "Use low-frequency (phased array or curvilinear) probe for B-lines; ≥3 per zone in ≥2 zones is diagnostic",
-   "Maximum volume for therapeutic thoracentesis to avoid re-expansion pulmonary oedema: 1.5 L"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "A 70-year-old woman presents with acute pulmonary oedema and pink, frothy sputum. Which sputum description is most characteristic of her condition?",
-    "a": "Pink, frothy sputum indicates a high-pressure hydrostatic leak into the alveolar spaces, typical of cardiogenic pulmonary oedema.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient presenting with acute pulmonary oedema secondary to fluid overload requires rapid and potent natriuresis. Which pharmacological site is targeted by the most appropriate drug class for this emergency?",
-    "a": "Loop diuretics target the thick ascending limb of the Loop of Henle to inhibit sodium and chloride reabsorption, promoting rapid diuresis.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 70-year-old man with a massive right-sided pleural effusion is undergoing therapeutic thoracentesis to relieve severe dyspnoea. To prevent re-expansion pulmonary oedema, what safety precaution must the clinician observe?",
-    "a": "Limit the volume of fluid removed in a single aspiration to a maximum of 1.5 litres. Monitor the patient closely for any signs of respiratory distress during and after the procedure.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which set of findings points directly to pulmonary oedema on a chest X-ray?",
-    "a": "Bilateral perihilar haziness, Kerley B lines (short, horizontal lines in the lung periphery), and possibly cardiomegaly or pleural effusions.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A recipient develops hypotension and respiratory distress presenting as non-cardiogenic pulmonary oedema within six hours of a blood transfusion. Which reaction has most likely occurred?",
-    "a": "Transfusion-related acute lung injury (TRALI). This is a non-cardiogenic pulmonary oedema caused by antibodies in the donor plasma reacting with recipient leukocytes.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the maximum volume of pleural fluid that is advised not to exceed during a single therapeutic aspiration to avoid re-expansion pulmonary oedema?",
-    "a": "The maximum recommended volume is 1.5 litres in a single aspiration.",
-    "past": true
-   },
-   {
-    "q": "A patient with a large pleural effusion is scheduled for a therapeutic aspiration to palliate breathlessness. What is the maximum volume of fluid that is inadvisable to exceed in a single episode to prevent re-expansion pulmonary oedema?",
-    "a": "Exceeding 1.5 litres in a single aspiration increases the risk of re-expansion pulmonary oedema.",
-    "past": true
-   },
-   {
-    "q": "How would you differentiate cardiogenic from non-cardiogenic pulmonary oedema in a malaria-endemic region?",
-    "a": "Cardiogenic oedema is usually associated with pre-existing heart disease, elevated JVP, and peripheral oedema. Non-cardiogenic oedema (e.g., from severe malaria or sepsis) may present without these cardiac signs and might have a history of infection or toxin exposure."
-   },
-   {
-    "q": "What are the key features on lung ultrasound that confirm pulmonary oedema?",
-    "a": "The presence of multiple, discrete, vertical, hyperechoic reverberation artefacts (B-lines) extending from the pleural line to the edge of the screen, appearing as 'comet tails'."
-   },
-   {
-    "q": "When is intubation unavoidable in pulmonary oedema?",
-    "a": "Intubation is necessary when SpO₂ is ≤90% despite maximal oxygen therapy, if there is severe mental status change, or inability to protect the airway."
-   },
-   {
-    "q": "Explain why high-altitude pulmonary oedema presents similarly but requires different treatment.",
-    "a": "HAPO is caused by hypoxic pulmonary vasoconstriction leading to increased pulmonary artery pressure. Treatment involves descent, oxygen, and sometimes nifedipine, unlike cardiogenic oedema which needs diuretics and vasodilators."
-   },
-   {
-    "q": "What red-flag sign would prompt you to suspect re-expansion pulmonary oedema after thoracentesis?",
-    "a": "Sudden onset of severe dyspnoea, cough, and hypoxaemia developing shortly after rapid removal of a large pleural effusion."
-   },
-   {
-    "q": "What are the most important bedside history questions for suspected pulmonary oedema?",
-    "a": "Ask about the onset and duration of breathlessness, whether it's worse when lying flat (orthopnoea), if they wake up gasping for air (paroxysmal nocturnal dyspnoea), and any history of heart disease, hypertension, or recent infections."
-   },
-   {
-    "q": "Describe the bedside examination steps for suspected pulmonary oedema.",
-    "a": "Assess vital signs (RR, HR, BP, SpO₂). Examine the JVP for elevation. Auscultate the chest for bibasal crackles. Check for peripheral oedema and listen for murmurs."
-   },
-   {
-    "q": "Why is nitroglycerin preferred over hydralazine for acute hypertensive pulmonary oedema?",
-    "a": "Nitroglycerin rapidly reduces preload by venodilation, decreasing pulmonary capillary pressure. Hydralazine reduces afterload but can cause reflex tachycardia and hypotension, which may worsen cardiac output in some patients."
-   },
-   {
-    "q": "What is the role of loop diuretics in managing pulmonary oedema?",
-    "a": "They reduce preload by promoting rapid diuresis, decreasing intravascular volume and venous return to the heart, thereby lowering pulmonary capillary hydrostatic pressure."
-   },
-   {
-    "q": "What are the key features of severe pulmonary oedema requiring urgent intervention?",
-    "a": "Severe respiratory distress, SpO₂ ≤90% despite supplemental oxygen, altered mental status, or inability to protect the airway."
-   },
-   {
-    "q": "How does chronic alcohol use complicate the management of pulmonary oedema?",
-    "a": "Chronic alcohol use can lead to alcoholic cardiomyopathy, a form of heart failure. It also increases the risk of gastrointestinal bleeding and renal impairment, making NSAIDs and certain other medications less safe."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 55-year-old man with a history of hypertension presents with sudden onset dyspnoea, orthopnoea, and bibasal crackles. His SpO₂ is 92% on room air. Which of the following is the most appropriate initial pharmacological management?",
-    "o": [
-     "Intravenous furosemide",
-     "Sublingual nitroglycerin",
-     "Intravenous dobutamine",
-     "Oral spironolactone"
-    ],
-    "a": 1,
-    "e": "Nitroglycerin is indicated for acute cardiogenic pulmonary oedema, especially if hypertensive, to reduce preload and afterload."
-   },
-   {
-    "q": "A patient with severe pulmonary oedema has persistent hypoxaemia (SpO₂ 88%) despite maximal oxygen therapy and diuretics. What is the next most appropriate step in management?",
-    "o": [
-     "Administer a beta-blocker",
-     "Start an ACE inhibitor",
-     "Increase the dose of furosemide",
-     "Initiate continuous positive airway pressure (CPAP)"
-    ],
-    "a": 3,
-    "e": "CPAP helps to improve oxygenation by increasing functional residual capacity and reducing intrapulmonary shunting."
-   },
-   {
-    "q": "Which of the following findings on a chest X-ray is LEAST specific for pulmonary oedema?",
-    "o": [
-     "Bilateral Kerley B lines",
-     "A solitary peripheral nodule",
-     "Cardiomegaly",
-     "Perihilar alveolar shadowing"
-    ],
-    "a": 1,
-    "e": "A solitary peripheral nodule is not characteristic of pulmonary oedema and suggests other pathologies like a lung mass or infection."
-   },
-   {
-    "q": "A patient with known severe mitral regurgitation develops acute pulmonary oedema. Which of the following is the MOST likely underlying mechanism?",
-    "o": [
-     "Increased left ventricular afterload",
-     "Increased left ventricular preload",
-     "Reduced left ventricular contractility",
-     "Pulmonary venous obstruction"
-    ],
-    "a": 0,
-    "e": "Severe mitral regurgitation leads to a volume overload in the left ventricle, increasing both preload and afterload, which can precipitate pulmonary oedema."
-   },
-   {
-    "q": "In a patient with non-cardiogenic pulmonary oedema due to sepsis, which of the following is the primary pathophysiological mechanism?",
-    "o": [
-     "Left ventricular failure",
-     "Increased pulmonary capillary hydrostatic pressure",
-     "Increased pulmonary capillary permeability",
-     "Pulmonary venous constriction"
-    ],
-    "a": 2,
-    "e": "Sepsis causes systemic inflammation leading to increased permeability of the pulmonary capillaries, allowing fluid and protein to leak into the interstitium and alveoli."
-   },
-   {
-    "q": "A patient with pulmonary oedema is being managed with IV nitroglycerin. They develop persistent tachycardia. What is the most appropriate next step?",
-    "o": [
-     "Reduce the rate of nitroglycerin infusion",
-     "Increase the dose of nitroglycerin",
-     "Administer a beta-blocker",
-     "Start intravenous hydralazine"
-    ],
-    "a": 0,
-    "e": "Tachycardia is a common side effect of nitroglycerin due to vasodilation; reducing the infusion rate is the first step before considering other options."
-   },
-   {
-    "q": "Which of the following is a contraindication to using positive pressure ventilation (like CPAP) in a patient with pulmonary oedema?",
-    "o": [
-     "Severe hypoxaemia",
-     "Altered mental status",
-     "Cardiogenic shock",
-     "Active pneumothorax"
-    ],
-    "a": 3,
-    "e": "Positive pressure ventilation can exacerbate a pneumothorax by increasing intrathoracic pressure and reducing venous return."
-   },
-   {
-    "q": "A patient with pulmonary oedema due to chronic kidney disease and fluid overload requires diuresis. Which of the following drug classes is most effective for rapid volume removal?",
-    "o": [
-     "Thiazide diuretics",
-     "Potassium-sparing diuretics",
-     "Loop diuretics",
-     "Aldosterone antagonists"
-    ],
-    "a": 2,
-    "e": "Loop diuretics are potent and act on the thick ascending limb of the Loop of Henle, leading to rapid and significant natriuresis and diuresis."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 60-year-old woman with a history of rheumatic heart disease and atrial fibrillation presents to the emergency department with sudden onset severe breathlessness. She reports waking up gasping for air and has had to sit up to breathe for the last hour. On examination, her JVP is elevated to the angle of the jaw, she has bibasal crackles extending to mid-lung fields, and peripheral oedema. Her SpO₂ is 88% on room air.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Acute cardiogenic pulmonary oedema, precipitated by her underlying rheumatic heart disease and possibly exacerbated by atrial fibrillation."
-     },
-     {
-      "q": "What are the immediate management priorities?",
-      "a": "Sit the patient upright, administer high-flow oxygen, give intravenous loop diuretics (e.g., furosemide), and administer a vasodilator like intravenous nitroglycerin if her blood pressure allows (e.g., SBP >160 mmHg)."
-     },
-     {
-      "q": "What bedside test would you perform to assess for cardiac involvement?",
-      "a": "Auscultation of the heart for murmurs (e.g., mitral regurgitation) or irregular rhythm (atrial fibrillation), and assessment of jugular venous pressure (JVP)."
-     }
-    ]
-   },
-   {
-    "v": "A 30-year-old man, a visitor to a mountainous region, develops progressive shortness of breath, cough, and fatigue after ascending to 3500m altitude over two days. He reports feeling unwell since yesterday and has had a dry cough. He denies chest pain or palpitations. On examination, he is tachypnoeic with an SpO₂ of 85% on room air. His heart rate is 110 bpm, BP 130/80 mmHg. Chest auscultation reveals diffuse crackles bilaterally. His JVP is not elevated, and there is no peripheral oedema.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "High-altitude pulmonary oedema (HAPO)."
-     },
-     {
-      "q": "How does HAPO differ in its pathophysiology from cardiogenic pulmonary oedema?",
-      "a": "HAPO is primarily caused by hypoxic pulmonary vasoconstriction leading to increased pulmonary artery pressure and transudation of fluid. Cardiogenic pulmonary oedema is due to left ventricular failure leading to increased left atrial and pulmonary venous pressure."
-     },
-     {
-      "q": "What is the most crucial initial management step for this patient?",
-      "a": "Immediate descent to a lower altitude. Supplemental oxygen should also be administered."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing cardiogenic and non-cardiogenic pulmonary oedema causes and management.",
-   "Delaying oxygen therapy or using insufficient oxygen concentrations.",
-   "Administering vasodilators (like nitroglycerin) to hypotensive patients or those with right heart failure.",
-   "Over-diuresis leading to hypovolemia, electrolyte imbalance, and worsening renal function.",
-   "Failing to consider non-cardiogenic causes like severe infections (malaria, pneumonia) or TRALI in the differential diagnosis.",
-   "Incorrect interpretation of chest X-ray findings, mistaking other pathologies for pulmonary oedema.",
-   "Inadequate monitoring of response to treatment, leading to delayed escalation of care.",
-   "Not considering the role of underlying chronic conditions like rheumatic heart disease or chronic alcohol use in precipitating or worsening pulmonary oedema."
-  ],
-  "exam": [
-   "A 70-year-old woman presents with acute pulmonary oedema and pink, frothy sputum. Which sputum description is most characteristic of her condition? — Pink, frothy sputum indicates a high-pressure hydrostatic leak into the alveolar spaces, typical of cardiogenic pulmonary oedema.",
-   "A patient presenting with acute pulmonary oedema secondary to fluid overload requires rapid and potent natriuresis. Which pharmacological site is targeted by the most appropriate drug class for this emergency? — Loop diuretics target the thick ascending limb of the Loop of Henle to inhibit sodium and chloride reabsorption, promoting rapid diuresis.",
-   "A 70-year-old man with a massive right-sided pleural effusion is undergoing therapeutic thoracentesis to relieve severe dyspnoea. To prevent re-expansion pulmonary oedema, what safety precaution must the clinician observe? — Limit the volume of fluid removed in a single aspiration to a maximum of 1.5 litres. Monitor the patient closely for any signs of respiratory distress during and after the procedure.",
-   "Which set of findings points directly to pulmonary oedema on a chest X-ray? — Bilateral perihilar haziness, Kerley B lines (short, horizontal lines in the lung periphery), and possibly cardiomegaly or pleural effusions.",
-   "A recipient develops hypotension and respiratory distress presenting as non-cardiogenic pulmonary oedema within six hours of a blood transfusion. Which reaction has most likely occurred? — Transfusion-related acute lung injury (TRALI). This is a non-cardiogenic pulmonary oedema caused by antibodies in the donor plasma reacting with recipient leukocytes.",
-   "What is the maximum volume of pleural fluid that is advised not to exceed during a single therapeutic aspiration to avoid re-expansion pulmonary oedema? — The maximum recommended volume is 1.5 litres in a single aspiration.",
-   "A patient with a large pleural effusion is scheduled for a therapeutic aspiration to palliate breathlessness. What is the maximum volume of fluid that is inadvisable to exceed in a single episode to prevent re-expansion pulmonary oedema? — Exceeding 1.5 litres in a single aspiration increases the risk of re-expansion pulmonary oedema.",
-   "How would you differentiate cardiogenic from non-cardiogenic pulmonary oedema in a malaria-endemic region? — Cardiogenic oedema is usually associated with pre-existing heart disease, elevated JVP, and peripheral oedema. Non-cardiogenic oedema (e.g., from severe malaria or sepsis) may present without these cardiac signs and might have a history of infection or toxin exposure.",
-   "What are the key features on lung ultrasound that confirm pulmonary oedema? — The presence of multiple, discrete, vertical, hyperechoic reverberation artefacts (B-lines) extending from the pleural line to the edge of the screen, appearing as 'comet tails'.",
-   "When is intubation unavoidable in pulmonary oedema? — Intubation is necessary when SpO₂ is ≤90% despite maximal oxygen therapy, if there is severe mental status change, or inability to protect the airway.",
-   "Explain why high-altitude pulmonary oedema presents similarly but requires different treatment. — HAPO is caused by hypoxic pulmonary vasoconstriction leading to increased pulmonary artery pressure. Treatment involves descent, oxygen, and sometimes nifedipine, unlike cardiogenic oedema which needs diuretics and vasodilators.",
-   "What red-flag sign would prompt you to suspect re-expansion pulmonary oedema after thoracentesis? — Sudden onset of severe dyspnoea, cough, and hypoxaemia developing shortly after rapid removal of a large pleural effusion.",
-   "What are the most important bedside history questions for suspected pulmonary oedema? — Ask about the onset and duration of breathlessness, whether it's worse when lying flat (orthopnoea), if they wake up gasping for air (paroxysmal nocturnal dyspnoea), and any history of heart disease, hypertension, or recent infections.",
-   "Describe the bedside examination steps for suspected pulmonary oedema. — Assess vital signs (RR, HR, BP, SpO₂). Examine the JVP for elevation. Auscultate the chest for bibasal crackles. Check for peripheral oedema and listen for murmurs."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-11-14",
-  "checked": "2026-11-14",
-  "trimmed": 3
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

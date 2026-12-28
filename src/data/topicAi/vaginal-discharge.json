@@ -1,172 +1,510 @@
 {
  "medical": true,
+ "clinicalScope": "Abnormal vaginal discharge in women of reproductive age presenting to East African low-resource hospitals.",
+ "title": "Vaginal Discharge",
  "subject": "Obstetrics & gynaecology",
- "summary": "Vaginal discharge is a common presenting symptom that can signal infection, pregnancy complications or non‑infectious causes. Clinicians must use a systematic history, focused exam and pragmatic investigations to differentiate benign from life‑threatening conditions.",
+ "summary": "Vaginal discharge is fluid from the cervix and vagina. Normal discharge is clear or white, odourless and causes no itching or pain. Abnormal discharge may signal infection, pregnancy complications or cervical disease.",
  "aka": [
-  "Vaginal discharge",
-  "Vaginal fluid",
-  "Vaginal exudate"
+  "leukorrhea",
+  "fluor albus"
+ ],
+ "glance": [
+  {
+   "a": "Normal",
+   "b": "Clear or white, odourless, no itching, burning, pain or dysuria."
+  },
+  {
+   "a": "Key test",
+   "b": "Speculum exam with vaginal pH, wet mount and high vaginal swab where available."
+  },
+  {
+   "a": "First-line",
+   "b": "Treat by syndromic guidelines; metronidazole for bacterial vaginosis or trichomonas."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Vaginal discharge is any fluid that exits the vagina beyond the normal amount of mucus. It is diagnosed by history, visual inspection and, when available, microscopy or culture.",
+   "h": "What it means",
+   "p": "Vaginal discharge is cervical and vaginal secretions.",
    "b": [
-    "Normal discharge: clear, thin, odorless, 1–2 mL/day",
-    "Abnormal: foul, green/yellow, thick, blood‑streaked, >2 mL/day"
-   ],
-   "t": [
-    {
-     "a": "Microscopy of wet mount",
-     "b": "Detects motile organisms or clue cells – positive indicates trichomoniasis or bacterial vaginosis"
-    },
-    {
-     "a": "Gram stain",
-     "b": "Identifies Gram‑positive cocci (strep agalactiae) or Gram‑negative rods (gonorrhoea)"
-    }
+    "Normal discharge is clear or white, odourless and not linked to itching, burning, pelvic pain or dysuria.",
+    "Abnormal discharge suggests infection, pregnancy complication or cervical pathology.",
+    "Blood-stained discharge outside menstruation needs urgent assessment.",
+    "Foul odour with fever may indicate pelvic infection or retained products.",
+    "Yellow-green discharge often points to sexually transmitted infection."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is judged by systemic signs, obstetric status and laboratory markers. No formal staging exists, but clinicians use red flags to triage urgency.",
+   "h": "How it is produced (mechanism)",
+   "p": "Cervical glands and vaginal transudate produce mucus whose volume and character change with hormonal status and infection.",
    "b": [
-    "Severe: fever >38.5 °C, tachycardia, hypotension, foul odor, haemorrhage",
-    "Moderate: dysuria, pruritus, mild odour, no systemic signs",
-    "Mild: normal‑looking discharge, no symptoms"
+    "Oestrogen increases cervical mucus production, making discharge clearer and more abundant mid-cycle.",
+    "Progesterone thickens cervical mucus in the luteal phase.",
+    "Bacterial vaginosis replaces lactobacilli with anaerobic bacteria, raising vaginal pH.",
+    "Trichomonas causes mucosal inflammation and frothy yellow-green discharge.",
+    "Cervical ectropion increases glandular mucus visible as discharge.",
+    "Infection increases white cells and pus, making discharge thick or purulent."
    ]
   },
   {
    "h": "Causes, most likely first",
-   "p": "In low‑resource settings, infections dominate. Non‑infectious causes are considered when infection is excluded.",
+   "p": "Common causes are physiological discharge, bacterial vaginosis, candidiasis and trichomonas.",
    "b": [
-    "Bacterial vaginosis – Gardnerella vaginalis",
-    "Trichomoniasis – Trichomonas vaginalis",
-    "Candidiasis – Candida albicans",
-    "Chlamydia trachomatis",
-    "Neisseria gonorrhoeae",
-    "Syphilis – Treponema pallidum",
-    "Pregnancy – physiological changes",
-    "Post‑menopause – atrophy",
-    "Foreign body or retained products",
-    "HIV‑related opportunistic infections"
-   ],
-   "t": [
-    {
-     "a": "Rapid antigen test for chlamydia",
-     "b": "Positive confirms chlamydia; negative does not rule out"
-    },
-    {
-     "a": "Pregnancy test (urine β‑hCG)",
-     "b": "Positive indicates pregnancy; high levels suggest ectopic or molar pregnancy if accompanied by abnormal discharge"
-    }
+    "Physiological discharge varies with menstrual cycle and pregnancy.",
+    "Bacterial vaginosis causes thin grey discharge with fishy odour.",
+    "Vulvovaginal candidiasis causes thick white curdy discharge with itching.",
+    "Trichomonas vaginalis causes frothy yellow-green discharge and dysuria.",
+    "Cervicitis from chlamydia or gonorrhoea causes mucopurulent discharge.",
+    "Cervical ectropion is common in pregnancy and hormonal contraceptive users."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients describe colour, odour, volume and associated symptoms. Physical exam reveals cervical motion tenderness, adnexal pain or genital lesions.",
+   "h": "Causes that must not be missed",
+   "p": "Serious causes include pelvic inflammatory disease, retained products of conception, cervical cancer and foreign body.",
    "b": [
-    "Green/yellow foul discharge – bacterial vaginosis or trichomoniasis",
-    "Red/brown streaks – menstruation or cervicitis",
-    "White curd – candidiasis",
-    "Painful intercourse – cervicitis or PID"
+    "Pelvic inflammatory disease causes purulent discharge, lower abdominal pain and cervical motion tenderness.",
+    "Retained products after miscarriage or delivery cause foul blood-stained discharge and fever.",
+    "Cervical cancer presents with blood-stained or post-coital discharge.",
+    "Vaginal foreign body causes foul discharge, often in children or vulnerable adults.",
+    "Endometritis after delivery or abortion causes fever and offensive lochia.",
+    "Ectopic pregnancy can present with abnormal bleeding and discharge."
    ],
    "t": [
     {
-     "a": "Pelvic exam",
-     "b": "Assesses cervical motion tenderness, adnexal mass, vaginal wall lesions"
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigation choice depends on availability. Prioritize tests that change management.",
-   "b": [
-    "Microscopy (wet mount) – cheap, immediate"
-   ],
-   "t": [
-    {
-     "a": "Wet mount microscopy",
-     "b": "Shows motile flagella (trichomoniasis) or clue cells (bacterial vaginosis) – positive directs specific therapy"
+     "a": "High vaginal swab",
+     "b": "Identifies candida, trichomonas, bacterial vaginosis or gonorrhoea."
     },
     {
-     "a": "Gram stain",
-     "b": "Identifies gram‑positive cocci (strep agalactiae) or gram‑negative rods (gonorrhoea) – guides antibiotics"
+     "a": "Vaginal pH",
+     "b": "Above 4.5 supports bacterial vaginosis or trichomonas."
     },
     {
-     "a": "Culture and sensitivity",
-     "b": "Used when first‑line therapy fails or in severe PID"
-    },
-    {
-     "a": "Rapid antigen tests (chlamydia, gonorrhoea)",
-     "b": "Positive results warrant treatment of both partners"
+     "a": "Wet mount",
+     "b": "Shows clue cells, trichomonas or pseudohyphae."
     },
     {
      "a": "Pregnancy test",
-     "b": "Positive in pregnancy; high levels with abnormal discharge raise suspicion of ectopic or molar pregnancy"
+     "b": "Excludes miscarriage, ectopic pregnancy or retained products."
+    },
+    {
+     "a": "Cervical inspection",
+     "b": "Reveals cervicitis, ectropion, ulcer or growth."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain features mandate urgent referral to higher‑level care.",
+   "h": "History to take",
+   "p": "Vaginal discharge is fluid from the cervix and vagina. Normal discharge is clear or white, non-offensive and causes no itching, burning, pelvic pain or painful urination.",
    "b": [
-    "Persistent discharge >2 weeks despite treatment – consider HIV, tuberculosis, malignancy"
+    "Ask about onset, duration, colour, odour, volume and whether it is blood-stained.",
+    "Ask about itching, burning, dysuria, lower abdominal pain, dyspareunia and post-coital bleeding.",
+    "Ask about new or multiple partners, condom use, partner symptoms and previous sexually transmitted infections.",
+    "Ask about last menstrual period, pregnancy possibility, contraception and recent procedures such as termination or IUD insertion.",
+    "Ask about fever, weight loss, diabetes, immunosuppression and recent antibiotics.",
+    "Ask about previous episodes, treatments taken and response to treatment."
+   ]
+  },
+  {
+   "h": "Reaching the diagnosis",
+   "p": "Vaginal discharge is fluid from the cervix and vagina. Normal discharge is clear or white, non-offensive and causes no itching, burning, pelvic pain or dysuria.",
+   "b": [
+    "Ask about odour, colour, amount, itching, burning, dysuria, pelvic pain, new partners and condom use.",
+    "Note pregnancy status, recent miscarriage, postpartum state, IUD use and prior STI treatment.",
+    "Inspect vulva and speculum: discharge colour, odour, cervical discharge, friability, cervical motion tenderness.",
+    "Bimanual exam: uterine tenderness, adnexal mass or tenderness suggests pelvic inflammatory disease.",
+    "pH paper: 4.5 or less suggests candidiasis; more than 4.5 suggests bacterial vaginosis or trichomoniasis.",
+    "Wet mount: clue cells for bacterial vaginosis, motile trichomonads, hyphae or budding yeast for candidiasis."
+   ],
+   "t": [
+    {
+     "a": "High vaginal swab for microscopy and culture",
+     "b": "Identifies organism and guides treatment when microscopy is unavailable or treatment fails."
+    },
+    {
+     "a": "Pregnancy test",
+     "b": "Excludes ectopic pregnancy or miscarriage in women with discharge and bleeding or pain."
+    },
+    {
+     "a": "STI screening for Neisseria gonorrhoeae and Chlamydia trachomatis",
+     "b": "Positive nucleic acid test confirms gonococcal or chlamydial cervicitis."
+    }
    ]
   },
   {
    "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care and monitor for complications. Drug choice balances efficacy, safety and local resistance patterns.",
+   "p": "Treat the most likely cause using the syndromic approach when laboratory confirmation is unavailable. Treat sexual partners and advise condom use or abstinence until treatment is complete.",
    "b": [
-    "Follow up: repeat exam in 1–2 weeks, repeat cultures if symptoms persist"
+    "Bacterial vaginosis: oral metronidazole or intravaginal metronidazole gel; avoid alcohol during treatment.",
+    "Vulvovaginal candidiasis: intravaginal clotrimazole or oral fluconazole; avoid fluconazole in early pregnancy.",
+    "Trichomoniasis: oral metronidazole or tinidazole; treat the partner at the same time.",
+    "Cervicitis from gonorrhoea or chlamydia: ceftriaxone plus doxycycline; treat partners.",
+    "Pelvic inflammatory disease: ceftriaxone, doxycycline and metronidazole; admit if severe.",
+    "Review in one week if symptoms persist; test for HIV and syphilis in all STI presentations."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Ensure resolution of symptoms, test partners and counsel on safe sex. Reinforce hygiene and routine screening.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Metronidazole is a nitroimidazole antimicrobial active against anaerobic bacteria and protozoa. Azoles inhibit fungal ergosterol synthesis; cephalosporins inhibit bacterial cell-wall synthesis.",
    "b": [
-    "Regular antenatal screening for STIs"
+    "Metronidazole mechanism: forms toxic metabolites that damage DNA in susceptible organisms.",
+    "Metronidazole pharmacokinetics: well absorbed orally, metabolised in the liver, eliminated mainly by urine.",
+    "Metronidazole adverse effects: metallic taste, nausea, dark urine, rare peripheral neuropathy.",
+    "Metronidazole contraindications: first trimester of pregnancy; disulfiram interaction with alcohol.",
+    "Clotrimazole mechanism: inhibits lanosterol demethylase, reducing ergosterol in fungal cell membranes.",
+    "Clotrimazole pharmacokinetics: minimal systemic absorption after intravaginal use.",
+    "Clotrimazole adverse effects: local burning or irritation; rare hypersensitivity.",
+    "Ceftriaxone mechanism: binds penicillin-binding proteins and blocks bacterial cell-wall synthesis.",
+    "Ceftriaxone pharmacokinetics: given by injection, excreted mainly in bile and urine.",
+    "Ceftriaxone adverse effects: pain at injection site, diarrhoea, rare biliary sludging.",
+    "Doxycycline mechanism: binds the 30S ribosomal subunit and inhibits bacterial protein synthesis.",
+    "Doxycycline pharmacokinetics: well absorbed orally, partly excreted in bile and faeces.",
+    "Doxycycline adverse effects: photosensitivity, oesophageal irritation, tooth discolouration in children.",
+    "Monitor: symptom resolution, adverse effects and partner treatment completion."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several conditions mimic abnormal discharge.",
+   "h": "Children, pregnancy and older people",
+   "p": "Prepubertal discharge may indicate poor hygiene, foreign body or sexual abuse and needs sensitive assessment. Pregnancy changes discharge and increases risk of complications from infection.",
    "b": [
-    "Vaginal atrophy – thin, clear discharge, pruritus"
+    "In children, inspect for vulvovaginitis, foreign body or signs of abuse; refer to child protection if indicated.",
+    "In pregnancy, treat bacterial vaginosis and trichomoniasis to reduce preterm labour risk.",
+    "Avoid fluconazole in the first trimester; use intravaginal clotrimazole for candidiasis in pregnancy.",
+    "Metronidazole is generally avoided in the first trimester unless benefits outweigh risks.",
+    "Screen pregnant women for syphilis, HIV, gonorrhoea and chlamydia at the first antenatal visit.",
+    "Older women with blood-stained or postmenopausal discharge need speculum examination and cervical cancer evaluation."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some tests may give false negatives or positives, especially in low‑resource settings.",
+   "h": "Exam approach",
+   "p": "Vaginal discharge is fluid from the cervix and vagina. Normal discharge is clear or white, odourless, and not itchy or painful; abnormal discharge may signal infection, pregnancy complications, or other gynaecological disease.",
    "b": [
-    "Pregnancy test – false negative if performed too early or in low urine concentration"
+    "Ask about onset, colour, odour, volume, itching, burning, dysuria, dyspareunia, and postcoital or intermenstrual bleeding.",
+    "Check pregnancy status, last menstrual period, contraception, new partners, and prior sexually transmitted infections.",
+    "Inspect the vulva and vagina with a speculum; note discharge colour, cervical appearance, friability, and cervical motion tenderness.",
+    "Perform bimanual palpation to detect uterine tenderness, adnexal masses, or cervical excitation pain.",
+    "Classify discharge as lower genital tract, cervicitis, or pelvic inflammatory disease based on findings.",
+    "Distinguish physiological discharge from pathological discharge by symptoms, signs, and test results."
+   ],
+   "t": [
+    {
+     "a": "High vaginal swab",
+     "b": "Identifies organisms such as Trichomonas vaginalis, Candida species, or bacterial vaginosis clues on microscopy."
+    },
+    {
+     "a": "Endocervical swab",
+     "b": "Tests for Neisseria gonorrhoeae and Chlamydia trachomatis using nucleic acid amplification where available."
+    },
+    {
+     "a": "Vaginal pH paper",
+     "b": "pH 4.5 or more supports bacterial vaginosis or trichomoniasis; pH below 4.5 supports candidiasis."
+    },
+    {
+     "a": "Wet mount microscopy",
+     "b": "Shows clue cells, motile trichomonads, or pseudohyphae to guide syndromic treatment."
+    },
+    {
+     "a": "Urine pregnancy test",
+     "b": "Excludes ectopic pregnancy, miscarriage, or other pregnancy-related causes of bleeding and discharge."
+    },
+    {
+     "a": "Haemoglobin and blood grouping",
+     "b": "Baseline assessment before possible procedures or if haemorrhage or severe infection is suspected."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Not all discharge is infectious; pregnancy-related bleeding, cervical lesions, and retained products can mimic infection.",
+   "b": [
+    "Bacterial vaginosis: thin grey homogeneous discharge, fishy odour, pH 4.5 or more, clue cells on wet mount.",
+    "Vulvovaginal candidiasis: thick white curdy discharge, intense vulval itching, pH below 4.5, pseudohyphae on microscopy.",
+    "Trichomoniasis: yellow-green frothy discharge, strawberry cervix, pH 4.5 or more, motile trichomonads.",
+    "Cervicitis: mucopurulent endocervical discharge, cervical friability, often caused by gonorrhoea or chlamydia.",
+    "Pelvic inflammatory disease: lower abdominal pain, cervical motion tenderness, adnexal tenderness, purulent discharge.",
+    "Early pregnancy complications: brown or blood-stained discharge with missed period, positive pregnancy test, possible ectopic pregnancy."
+   ]
+  },
+  {
+   "h": "Investigations and thresholds",
+   "p": "Use bedside tests first; send swabs when available and treat syndromically in low-resource settings.",
+   "b": [
+    "Vaginal pH 4.5 or more suggests bacterial vaginosis or trichomoniasis; below 4.5 suggests candidiasis.",
+    "Positive whiff test: fishy odour after adding potassium hydroxide to discharge supports bacterial vaginosis.",
+    "Wet mount clue cells cover 20 percent or more of epithelial cells in bacterial vaginosis.",
+    "Nucleic acid amplification testing confirms gonorrhoea and chlamydia when available.",
+    "Positive urine pregnancy test requires ultrasound or further assessment to exclude ectopic pregnancy.",
+    "Haemoglobin below normal for the local reference range indicates anaemia needing correction before procedures."
+   ]
+  },
+  {
+   "h": "Management rationale",
+   "p": "Treat the most likely syndrome immediately, treat partners, and advise condom use to prevent reinfection.",
+   "b": [
+    "Bacterial vaginosis: metronidazole orally or intravaginal clindamycin in pregnancy; avoid alcohol during metronidazole.",
+    "Vulvovaginal candidiasis: intravaginal clotrimazole or oral fluconazole; avoid fluconazole in the first trimester of pregnancy.",
+    "Trichomoniasis: metronidazole orally; treat the sexual partner simultaneously and abstain until cured.",
+    "Cervicitis: treat for gonorrhoea and chlamydia syndromically where nucleic acid testing is unavailable.",
+    "Pelvic inflammatory disease: broad-spectrum parenteral antibiotics covering anaerobes, gonorrhoea, and chlamydia.",
+    "Pregnancy-related discharge with bleeding: urgent ultrasound, rhesus status, and gynaecological review."
+   ]
+  },
+  {
+   "h": "Complications and follow-up",
+   "p": "Untreated infection can ascend and cause infertility, ectopic pregnancy, or adverse pregnancy outcomes.",
+   "b": [
+    "Pelvic inflammatory disease may cause tubal factor infertility, chronic pelvic pain, and ectopic pregnancy.",
+    "Bacterial vaginosis in pregnancy is associated with preterm prelabour rupture of membranes and preterm delivery.",
+    "Trichomoniasis in pregnancy may increase preterm birth and low birth weight risk.",
+    "Review symptoms after one week; persistent discharge needs repeat testing and adherence check.",
+    "Advise return for fever, lower abdominal pain, heavy bleeding, or worsening vaginal symptoms.",
+    "Partner treatment and consistent condom use reduce reinfection and sexually transmitted infection transmission."
+   ]
+  },
+  {
+   "h": "Special groups and prevention",
+   "p": "Pregnancy, adolescence, and immunosuppression change risks and drug choices.",
+   "b": [
+    "In pregnancy, avoid tetracyclines and fluconazole in the first trimester; choose pregnancy-safe regimens.",
+    "Adolescents need confidential STI screening, HPV vaccination where available, and contraceptive counselling.",
+    "Immunosuppressed patients may have recurrent or atypical candidiasis requiring longer treatment.",
+    "Postmenopausal discharge with bleeding requires speculum examination and cervical cancer screening.",
+    "Routine cervical screening with visual inspection with acetic acid or Pap smear prevents cervical cancer.",
+    "Health education on genital hygiene, condom use, and early care-seeking reduces complications."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain with fever",
-  "Heavy vaginal bleeding with shock",
-  "Foul discharge with high fever",
-  "Persistent discharge >2 weeks despite treatment",
-  "Signs of sepsis"
+  "fever with discharge",
+  "lower abdominal pain with discharge",
+  "heavy vaginal bleeding",
+  "foul-smelling discharge with fever",
+  "discharge in pregnancy",
+  "discharge after sexual assault",
+  "unable to pass urine"
  ],
  "faq": [
   {
-   "q": "What is the first test I should do for a patient with foul discharge?",
-   "a": "A wet mount microscopy – it is cheap, quick and can identify trichomoniasis or bacterial vaginosis."
+   "q": "What is normal vaginal discharge?",
+   "a": "Clear or white, non-offensive, no itching, burning, pelvic pain or painful urination."
   },
   {
-   "q": "Can I treat a patient with metronidazole if I cannot confirm bacterial vaginosis?",
-   "a": "Yes, if the discharge is green/yellow and foul, empiric metronidazole is reasonable while awaiting confirmatory tests."
+   "q": "When is discharge abnormal?",
+   "a": "Foul smell, green or yellow colour, thick consistency, blood-stained, or associated with itching, pain or urinary symptoms."
   },
   {
-   "q": "When should I refer a patient with vaginal discharge to a higher centre?",
-   "a": "Refer if there is severe pain, fever >38.5 °C, haemorrhage, or signs of sepsis."
+   "q": "Should all discharge be treated with antibiotics?",
+   "a": "No. Treatment depends on the cause; many causes are non-infectious or need specific testing first."
   }
  ],
- "exam": [],
- "related": [],
+ "exam": [
+  "A woman has vaginal discharge with lower abdominal pain, fever and cervical motion tenderness — what is the likely diagnosis and what is the next step? — pelvic inflammatory disease; examine for cervical motion tenderness and adnexal tenderness, test for sexually transmitted infections, start syndromic treatment and arrange follow-up.",
+  "A pregnant woman has brown discharge and a missed period — what must be excluded? — ectopic pregnancy and miscarriage; check urine or serum beta-hCG, perform ultrasound and assess vital signs.",
+  "A woman has foul-smelling blood-stained discharge — what serious condition should be considered? — cervical or endometrial malignancy; perform speculum examination, take a cervical smear if indicated, and refer for gynaecological assessment.",
+  "A young woman has a thin white discharge with itching and no odour — what is the likely cause? — vulvovaginal candidiasis; examine the vulva and vagina, consider vaginal pH and microscopy, and avoid unnecessary antibiotics.",
+  "A woman has a green-yellow purulent discharge with dysuria — what organism should be suspected? — Neisseria gonorrhoeae or Chlamydia trachomatis; use syndromic management, offer partner treatment and test for other sexually transmitted infections.",
+  "A postmenopausal woman has any vaginal discharge — what is the key concern? — endometrial carcinoma; perform speculum and bimanual examination, arrange endometrial sampling and refer urgently.",
+  "A woman has discharge after unprotected intercourse — what should be addressed? — sexually transmitted infection risk and emergency contraception; test for infections, provide syndromic treatment where indicated and counsel on condom use.",
+  "A patient has recurrent discharge despite treatment — what should be checked? — adherence, reinfection from an untreated partner, resistant organisms and non-infectious causes; repeat testing and review the diagnosis.",
+  "A woman has profuse watery discharge — what should be excluded? — cervical cancer or a vaginal fistula; inspect the cervix, consider biopsy and refer for further evaluation.",
+  "A patient has discharge with fever and hypotension — what is the immediate priority? — sepsis from pelvic infection; start resuscitation, obtain cultures, give broad-spectrum antibiotics and arrange urgent surgical review.",
+  "A woman has intermenstrual bleeding with discharge — what should be assessed? — cervical pathology, endometrial pathology and pregnancy complications; take a full history, examine the cervix and arrange appropriate investigations.",
+  "A teenage girl has discharge with vulval itching — what should be considered? — candidiasis, bacterial vaginosis or a sexually transmitted infection; examine gently, avoid speculation, offer confidential testing and treatment."
+ ],
+ "mcqs": [
+  {
+   "q": "A 24-year-old woman has lower abdominal pain, fever, cervical motion tenderness and purulent vaginal discharge. Which mechanism best explains this presentation?",
+   "o": [
+    "Ascending spread of cervical infection to the uterus, tubes and ovaries",
+    "Haematogenous spread from a distant focus",
+    "Direct extension from the bowel",
+    "Lymphatic spread from the vulva",
+    "Sexual transmission directly to the endometrium"
+   ],
+   "a": 0,
+   "e": "Purulent discharge with cervical motion tenderness indicates pelvic inflammatory disease from ascending cervical infection. Haematogenous, bowel, lymphatic or direct endometrial transmission are not the usual mechanism."
+  },
+  {
+   "q": "A 24-year-old woman has purulent cervical discharge. Which single investigation is most appropriate at the bedside in a low-resource setting?",
+   "o": [
+    "High vaginal swab for Gram stain",
+    "Endocervical swab for Gram stain to look for intracellular gram-negative diplococci",
+    "Urine pregnancy test",
+    "Pelvic ultrasound",
+    "Endometrial biopsy"
+   ],
+   "a": 1,
+   "e": "Endocervical Gram stain can show intracellular gram-negative diplococci suggestive of gonorrhoea. The other tests do not directly identify the cervical organism."
+  },
+  {
+   "q": "A 52-year-old woman has vaginal discharge with odour and blood stains for four days. Which feature most strongly suggests endometrial carcinoma rather than benign discharge?",
+   "o": [
+    "Postmenopausal bleeding",
+    "Itching",
+    "Dysuria",
+    "Foul odour",
+    "Young age"
+   ],
+   "a": 0,
+   "e": "Blood-stained discharge in a postmenopausal woman raises concern for endometrial carcinoma. Itching, dysuria and odour are more typical of infection or atrophy."
+  },
+  {
+   "q": "A woman has a missed period, brown vaginal discharge, a uterus larger than dates and a very high beta-hCG. Which diagnosis best fits?",
+   "o": [
+    "Miscarriage",
+    "Ectopic pregnancy",
+    "Molar pregnancy",
+    "Cervical cancer",
+    "Pelvic inflammatory disease"
+   ],
+   "a": 2,
+   "e": "Missed period, brown discharge, uterus larger than dates and very high beta-hCG suggest molar pregnancy. Ectopic pregnancy usually causes pain and a smaller uterus; miscarriage does not typically give very high beta-hCG."
+  },
+  {
+   "q": "A 24-year-old woman has lower abdominal pain, fever, cervical motion tenderness and purulent vaginal discharge. Which finding would most support a tubo-ovarian abscess?",
+   "o": [
+    "Tender adnexal mass on examination",
+    "Vaginal itching",
+    "Postcoital bleeding",
+    "Dysuria",
+    "Odourless discharge"
+   ],
+   "a": 0,
+   "e": "A tender adnexal mass suggests tubo-ovarian abscess complicating pelvic inflammatory disease. Itching, postcoital bleeding, dysuria and odourless discharge do not indicate an abscess."
+  },
+  {
+   "q": "A 24-year-old woman has lower abdominal pain, fever, cervical motion tenderness and purulent vaginal discharge. Which investigation is most useful to exclude ectopic pregnancy before treating pelvic inflammatory disease?",
+   "o": [
+    "Urine pregnancy test",
+    "Endocervical swab",
+    "Pelvic ultrasound",
+    "Full blood count",
+    "C-reactive protein"
+   ],
+   "a": 0,
+   "e": "A pregnancy test identifies possible ectopic pregnancy, which can mimic pelvic inflammatory disease and must be excluded. Swabs and inflammatory markers do not exclude ectopic pregnancy."
+  },
+  {
+   "q": "A 24-year-old woman has lower abdominal pain, fever, cervical motion tenderness and purulent vaginal discharge. What is the most likely diagnosis?",
+   "o": [
+    "Bacterial vaginosis",
+    "Vulvovaginal candidiasis",
+    "Pelvic inflammatory disease",
+    "Trichomoniasis",
+    "Cervical cancer"
+   ],
+   "a": 2,
+   "e": "Lower abdominal pain with fever, cervical motion tenderness and purulent discharge indicates pelvic inflammatory disease. Bacterial vaginosis and candidiasis do not cause cervical motion tenderness or fever. Trichomoniasis causes discharge but not this pelvic picture. Cervical cancer does not present acutely with fever and purulent discharge."
+  },
+  {
+   "q": "A 24-year-old woman is diagnosed with pelvic inflammatory disease. Which organism is most commonly implicated?",
+   "o": [
+    "Candida albicans",
+    "Neisseria gonorrhoeae",
+    "Trichomonas vaginalis",
+    "Gardnerella vaginalis",
+    "Escherichia coli"
+   ],
+   "a": 1,
+   "e": "Neisseria gonorrhoeae and Chlamydia trachomatis are the common causes of pelvic inflammatory disease; gonorrhoea is a classic bacterial cause. Candida and Gardnerella cause vulvovaginal symptoms, not pelvic infection. Trichomonas causes discharge but is not the main pelvic pathogen. E. coli is not a typical STI cause."
+  },
+  {
+   "q": "A woman with pelvic inflammatory disease has fever 39 °C, tachycardia and hypotension. How should this case be staged?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Not classifiable"
+   ],
+   "a": 2,
+   "e": "Fever above 38.5 °C with tachycardia and hypotension meets the severe category. Mild has no systemic signs. Moderate has local symptoms without systemic signs. Critical is not a standard stage in this classification."
+  },
+  {
+   "q": "A 52-year-old woman presents with vaginal discharge, odour and blood stains for four days. What is the most important next step?",
+   "o": [
+    "Reassure and observe",
+    "Treat empirically for candidiasis",
+    "Perform speculum examination and cervical assessment",
+    "Prescribe antifungal cream",
+    "Advise vaginal douching"
+   ],
+   "a": 2,
+   "e": "Postmenopausal blood-stained discharge requires speculum and cervical assessment to exclude malignancy. Observation or empirical antifungal treatment delays diagnosis. Douching is not recommended and may cause harm."
+  },
+  {
+   "q": "A pregnant woman has vaginal discharge with itching and thick white discharge. Which group needs special caution before treatment?",
+   "o": [
+    "Adolescents",
+    "Pregnant women",
+    "Postmenopausal women",
+    "Nulliparous women",
+    "Women with fibroids"
+   ],
+   "a": 1,
+   "e": "Pregnant women require careful drug choice because some agents may harm the fetus. Confirm diagnosis before treatment and avoid unsafe medicines in pregnancy. Other groups do not have the same fetal safety constraint."
+  },
+  {
+   "q": "A woman has a missed period, brown vaginal discharge, a uterus larger than dates and a very high beta-hCG. What condition is suggested?",
+   "o": [
+    "Missed abortion",
+    "Ectopic pregnancy",
+    "Molar pregnancy",
+    "Pelvic inflammatory disease",
+    "Cervical polyp"
+   ],
+   "a": 2,
+   "e": "Missed period, brown discharge, uterus larger than dates and very high beta-hCG suggest molar pregnancy. Ectopic pregnancy usually causes pain and a smaller uterus. Missed abortion has a smaller uterus. PID and cervical polyp do not explain very high beta-hCG."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 24-year-old woman presents with lower abdominal pain, fever, cervical motion tenderness and purulent vaginal discharge. Name the most likely diagnosis and list three key organisms.",
+   "marks": 5,
+   "answer": "Most likely diagnosis: pelvic inflammatory disease. Key organisms: Neisseria gonorrhoeae, Chlamydia trachomatis, anaerobic bacteria."
+  },
+  {
+   "q": "Describe normal vaginal discharge.",
+   "marks": 5,
+   "answer": "Clear or white, thin, non-offensive, about 1–2 mL/day, without itching, burning, pelvic pain or dysuria."
+  },
+  {
+   "q": "A 24-year-old woman presents with lower abdominal pain, fever, cervical motion tenderness and purulent vaginal discharge. Name the most likely diagnosis and list three key organisms.",
+   "marks": 5,
+   "answer": "Most likely diagnosis: pelvic inflammatory disease. Key organisms: Neisseria gonorrhoeae, Chlamydia trachomatis, anaerobic bacteria."
+  },
+  {
+   "q": "Describe normal vaginal discharge.",
+   "marks": 5,
+   "answer": "Clear or white, thin, non-offensive, about 1–2 mL/day, without itching, burning, pelvic pain or dysuria."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss vaginal discharge in a low-resource hospital: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Normal discharge is clear or white, thin, non-offensive and about 1–2 mL/day without itching, burning, pelvic pain or dysuria. Abnormal discharge may be infectious or non-infectious. Infectious causes include bacterial vaginosis, vulvovaginal candidiasis, trichomoniasis, gonorrhoea and chlamydial cervicitis. Non-infectious causes include cervical ectropion, cervical or endometrial carcinoma, retained products of conception, foreign body and atrophic vagitis after menopause. **Mechanism (4 marks)** Vaginal epithelium responds to oestrogen by producing glycogen; lactobacilli convert glycogen to lactic acid, keeping vaginal pH low. Disruption of this balance allows overgrowth of anaerobes, yeasts or trichomonads. Cervical infection ascends through the endocervical canal to cause endometritis, salpingitis and pelvic peritonitis. Neoplastic lesions bleed and become infected, producing blood-stained foul discharge. **Features (4 marks)** Bacterial vaginosis gives thin grey homogeneous discharge with fishy odour and little inflammation. Candidiasis gives thick white curdy discharge with intense vulval itching. Trichomoniasis gives yellow-green frothy discharge with vulval irritation. Gonococcal or chlamydial cervicitis gives mucopurulent discharge, postcoital bleeding and dysuria. Pelvic inflammatory disease adds lower abdominal pain, fever and cervical motion tenderness. Malignancy presents with blood-stained or postmenopausal discharge. **Investigations (3 marks)** Take high vaginal and endocervical swabs for microscopy, culture and sensitivity where available. Perform pregnancy testing in women of reproductive age. Use speculum examination to inspect the cervix and note discharge character. Perform bimanual examination to detect cervical motion tenderness, uterine tenderness or adnexal masses. In low-resource settings, apply the syndromic approach for vaginal discharge when laboratory confirmation is unavailable. **Management (3 marks)** Treat bacterial vaginosis with metronidazole. Treat candidiasis with an intravaginal or oral antifungal. Treat trichomoniasis with metronidazole and treat the partner. Treat gonorrhoea and chlamydia according to local guidelines, including partner treatment. Treat pelvic inflammatory disease with broad-spectrum parenteral antibiotics followed by oral therapy. Refer suspected malignancy for biopsy and specialist management. **Complications (1 mark)** Untreated cervical infection can cause pelvic inflammatory disease, leading to chronic pelvic pain, ectopic pregnancy and tubal factor infertility. Gonococcal infection may disseminate. Malignancy may progress to invasive disease and death if not diagnosed early."
+  }
+ ],
+ "related": [
+  "Bacterial vaginosis",
+  "Vulvovaginal candidiasis",
+  "Trichomoniasis",
+  "Pelvic inflammatory disease",
+  "Cervical cancer",
+  "Endometrial cancer",
+  "Ectopic pregnancy",
+  "Miscarriage"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-31",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

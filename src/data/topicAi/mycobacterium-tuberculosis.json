@@ -1,550 +1,506 @@
 {
  "medical": true,
+ "clinicalScope": "Mycobacterium tuberculosis infection causing pulmonary and extrapulmonary tuberculosis in adults and children in East African low-resource hospitals.",
+ "title": "Mycobacterium tuberculosis",
  "subject": "Microbiology & immunology",
- "summary": "Mycobacterium tuberculosis is a slow‑growing, acid‑fast bacillus that causes pulmonary and extrapulmonary TB. Diagnosis relies on clinical features, sputum smear, culture and molecular tests. Treatment is a prolonged multi‑drug regimen.",
- "aka": [],
+ "summary": "Tuberculosis is a chronic infection caused by Mycobacterium tuberculosis, a slow-growing acid-fast bacillus. It spreads through airborne droplets and mainly affects the lungs but can involve other organs. Diagnosis uses sputum smear, culture, and molecular tests such as GeneXpert.",
+ "aka": [
+  "Tuberculosis",
+  "Consumption"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Mycobacterium tuberculosis complex, slow-growing acid-fast bacillus"
+  },
+  {
+   "a": "Spread",
+   "b": "Airborne droplets from infectious pulmonary TB patients"
+  },
+  {
+   "a": "Key test",
+   "b": "Sputum GeneXpert MTB/RIF plus smear and culture"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Six-month rifampicin-containing regimen under direct observation"
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "M. tuberculosis is a rod‑shaped, acid‑fast bacterium that survives inside macrophages, forming granulomas. It is the leading cause of infectious mortality worldwide.",
+   "h": "Definition and classification",
+   "p": "Tuberculosis is infection caused by Mycobacterium tuberculosis complex. It is divided by disease site and by bacterial drug susceptibility.",
    "b": [
-    "Slow growth, requires 2–3 weeks on solid media",
-    "Highly transmissible via airborne droplets"
+    "Pulmonary TB affects the lung parenchyma and is the commonest infectious form.",
+    "Extrapulmonary TB involves lymph nodes, pleura, spine, brain, abdomen, or genitourinary tract.",
+    "Latent TB infection means viable bacteria without symptoms or radiologic disease.",
+    "Active TB disease has symptoms, signs, or microbiologic evidence of replicating bacteria.",
+    "Drug-susceptible TB responds to first-line rifampicin and isoniazid.",
+    "Multidrug-resistant TB resists at least rifampicin and isoniazid."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The organism has a waxy cell wall rich in mycolic acids, conferring resistance to desiccation and many antibiotics. It is an obligate aerobe.",
+   "h": "Epidemiology, transmission and risk factors",
+   "p": "TB spreads when a person with infectious pulmonary TB coughs, speaks, or sneezes, releasing droplet nuclei. Close household contact, HIV infection, malnutrition, crowded housing, silica dust exposure, diabetes, and immunosuppression increase risk.",
    "b": [
-    "Acid‑fast staining with Ziehl‑Neelsen",
-    "Low metabolic rate, long generation time"
+    "Who gets it: close contacts of infectious cases, people with HIV, malnourished people, and prisoners.",
+    "How it spreads: inhalation of airborne droplet nuclei from an infectious pulmonary TB patient.",
+    "Where: high burden in Kenya and East Africa, especially in crowded urban and peri-urban settings.",
+    "Pattern in Kenya and East Africa: TB is a leading cause of illness and death; HIV co-infection is common.",
+    "Risk factor: HIV infection greatly raises progression from latent infection to active TB disease.",
+    "Risk factor: silica dust exposure impairs macrophage killing and increases TB risk."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Inhalation of droplet nuclei from an infectious person initiates infection. The bacilli are phagocytosed but resist killing, leading to latent or active disease.",
+   "h": "Cause: the organism and its structure",
+   "p": "Mycobacterium tuberculosis complex includes M. tuberculosis, M. bovis, and M. africanum. The bacillus is acid-fast because its cell wall contains abundant mycolic acids.",
    "b": [
-    "Airborne spread",
-    "Latent infection can reactivate, especially with immunosuppression"
+    "M. tuberculosis is a non-motile, non-spore-forming, slightly curved rod.",
+    "Acid-fast staining keeps carbol fuchsin after acid alcohol decolorization.",
+    "Mycolic acid-rich cell wall resists drying, disinfectants, and many antibiotics.",
+    "Slow generation time of about 15 to 20 hours delays culture growth.",
+    "Obligate aerobe grows best in oxygen-rich tissues such as the lung apex.",
+    "M. bovis can cause TB through unpasteurized milk and mainly causes cervical lymphadenitis."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "TB primarily affects the lungs but can involve any organ. Clinical spectrum ranges from asymptomatic latent infection to severe pulmonary or disseminated disease.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Inhaled droplet nuclei reach the alveoli, where macrophages ingest but fail to kill the bacilli. A cell-mediated immune response forms granulomas; bacterial replication causes caseous necrosis and clinical disease.",
    "b": [
-    "Pulmonary TB: cough, fever, weight loss",
-    "Extrapulmonary TB: lymph nodes, CNS, bones"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Diagnosis combines clinical suspicion, imaging, and laboratory confirmation. In low‑resource settings, smear microscopy remains essential.",
-   "b": [
-    "Chest X‑ray: cavitation, infiltrates"
+    "Inhalation deposits droplet nuclei in terminal alveoli, usually subpleural lung apex.",
+    "Macrophages phagocytose bacilli but intracellular survival permits replication.",
+    "T-cell activation within two to ten weeks produces delayed-type hypersensitivity.",
+    "Granuloma forms with epithelioid cells, Langhans giant cells, and surrounding lymphocytes.",
+    "Caseous necrosis appears as amorphous granular debris and may calcify into a Ghon focus.",
+    "Lymphatic spread to hilar nodes with the primary focus forms the Ghon complex.",
+    "Reactivation occurs when immunity wanes, causing apical cavitary disease with cough, weight loss, and fever.",
+    "Cavitation releases bacilli into airways, making sputum smear-positive and the patient infectious."
    ],
    "t": [
     {
      "a": "Sputum smear microscopy",
-     "b": "Detects acid‑fast bacilli; positive indicates active disease and infectiousness"
+     "b": "Detects acid-fast bacilli; positive result suggests infectious pulmonary TB"
     },
     {
      "a": "GeneXpert MTB/RIF",
-     "b": "Detects MTB DNA and rifampicin resistance; useful when smear is negative"
+     "b": "Detects M. tuberculosis DNA and rifampicin resistance in under two hours"
     },
     {
-     "a": "Mantoux test",
-     "b": "Positive suggests prior exposure; cannot distinguish latent from active"
+     "a": "Sputum culture",
+     "b": "Confirms species and allows full drug-susceptibility testing"
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Shows characteristic patterns; helps stage disease"
+     "a": "Chest X-ray",
+     "b": "Shows upper-lobe infiltrates, cavitation, miliary pattern, or hilar lymphadenopathy"
+    },
+    {
+     "a": "Tuberculin skin test",
+     "b": "Induration reflects delayed-type hypersensitivity but cannot distinguish latent from active disease"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Standard therapy is a 6‑month regimen of isoniazid, rifampicin, pyrazinamide and ethambutol. Treatment must be supervised to prevent resistance.",
+   "h": "Pathology and organ changes",
+   "p": "Mycobacterium tuberculosis is a slow-growing acid-fast bacillus that mainly infects the lungs but can spread to lymph nodes, pleura, bones, kidneys, brain and intestines. It forms granulomas, which are collections of immune cells that wall off the organism.",
    "b": [
-    "Isoniazid: bactericidal, penetrates macrophages",
-    "Rifampicin: broad activity, induces hepatic enzymes",
-    "Pyrazinamide: active in acidic phagolysosomes",
-    "Ethambutol: prevents resistance"
+    "Gross: pale firm lung nodules called tubercles, sometimes with central soft yellow caseous necrosis and cavities.",
+    "Microscopy: granulomas with epithelioid histiocytes, Langhans giant cells, lymphocytes and central caseous necrosis.",
+    "Acid-fast bacilli may be seen inside macrophages on Ziehl-Neelsen stain.",
+    "Lungs are most affected; pleura, lymph nodes, spine, kidneys, meninges and intestines are common extrapulmonary sites.",
+    "Healing leaves fibrotic scars or calcified foci; reactivation often occurs in the lung apices."
+   ]
+  },
+  {
+   "h": "Clinical features and stages",
+   "p": "Infection may be cleared, remain dormant as latent TB, or progress to active disease. Active TB usually develops slowly over weeks to months.",
+   "b": [
+    "Latent TB: no symptoms, normal examination, positive tuberculin skin test or interferon-gamma release assay.",
+    "Primary TB: often asymptomatic; may cause hilar lymphadenopathy or a small lung focus called the Ghon focus.",
+    "Secondary TB: chronic cough, fever, night sweats, weight loss, appetite loss and fatigue.",
+    "Pulmonary TB may cause haemoptysis, chest pain and shortness of breath as disease advances.",
+    "Extrapulmonary TB presents according to site, such as lymph node swelling, back pain, meningitis or abdominal swelling."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about cough duration, fever, night sweats, weight loss, TB contact, imprisonment, homelessness, silicosis and HIV risk. Examine for signs related to the affected organ system.",
+   "b": [
+    "Cough lasting two weeks or more is the key screening symptom in low-resource settings.",
+    "Ask about previous TB treatment, incomplete treatment and close contact with infectious TB.",
+    "Check for fever, weight loss, night sweats, lymphadenopathy and clubbing.",
+    "Lung examination may reveal crackles, bronchial breath sounds or reduced air entry over a cavity or consolidation.",
+    "Inspect the spine for deformity and examine joints, abdomen and nervous system if extrapulmonary disease is suspected."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Sputum testing is central for pulmonary TB; extrapulmonary disease requires specimens from the affected site. Results guide diagnosis and treatment decisions.",
+   "b": [
+    "Collect two sputum samples, including an early morning specimen, for smear and molecular testing.",
+    "Send pleural fluid, lymph node aspirate, cerebrospinal fluid or urine when extrapulmonary TB is suspected.",
+    "A positive acid-fast smear with compatible symptoms is treated as TB in many low-resource settings.",
+    "Drug susceptibility testing guides regimen choice when resistance is detected.",
+    "HIV testing is recommended for all people with suspected TB because co-infection changes management."
    ],
    "t": [
     {
-     "a": "Drug susceptibility testing",
-     "b": "Guides therapy if resistance suspected"
+     "a": "Sputum smear microscopy",
+     "b": "Answers whether acid-fast bacilli are present. Two or more positive smears support pulmonary TB; negative does not exclude disease."
     },
     {
-     "a": "Directly observed therapy (DOT)",
-     "b": "Ensures adherence and reduces resistance"
+     "a": "GeneXpert MTB/RIF",
+     "b": "Answers whether Mycobacterium tuberculosis DNA and rifampicin resistance are present. Positive confirms TB; rifampicin resistance suggests multidrug-resistant TB."
+    },
+    {
+     "a": "Culture",
+     "b": "Answers whether viable organisms grow and allows drug susceptibility testing. Gold standard but takes weeks."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Answers whether lung abnormalities such as upper-zone infiltrates, cavities or hilar lymphadenopathy are present. Supports but does not confirm TB."
+    },
+    {
+     "a": "Tuberculin skin test or interferon-gamma release assay",
+     "b": "Answers whether immune sensitisation to TB has occurred. Positive supports latent or active TB but cannot distinguish between them."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that a positive sputum smear is both diagnostic and a marker of infectiousness. Latent TB is asymptomatic but requires preventive therapy in high‑risk groups.",
+   "h": "Differential diagnosis",
+   "p": "Mycobacterium tuberculosis causes pulmonary and extrapulmonary tuberculosis, a chronic infection spread by airborne droplets. Distinguish it from other causes of chronic cough, fever, weight loss and lymphadenitis common in East African low-resource hospitals.",
    "b": [
-    "Smear positivity = high infectivity"
+    "Bacterial pneumonia: acute fever and productive cough, usually responds quickly to standard antibiotics.",
+    "Lung cancer: chronic cough and weight loss in older adults, often with clubbing or haemoptysis.",
+    "Pneumocystis pneumonia: severe breathlessness and hypoxia in advanced HIV, not usually cavitary.",
+    "Lymphoma: painless progressive lymphadenopathy with systemic symptoms and mediastinal nodes.",
+    "Sarcoidosis: bilateral hilar lymphadenopathy with non-caseating granulomas, less common in this setting."
+   ],
+   "t": [
+    {
+     "a": "Sputum smear microscopy",
+     "b": "Detects acid-fast bacilli; positive supports TB but does not confirm species or resistance."
+    },
+    {
+     "a": "GeneXpert MTB/RIF",
+     "b": "Detects Mycobacterium tuberculosis DNA and rifampicin resistance in about two hours."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows upper-zone cavitation or infiltrates in pulmonary TB; may be normal in early or extrapulmonary disease."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treat confirmed or strongly suspected tuberculosis with a prolonged multidrug regimen under direct observation where possible. Test for HIV and rifampicin resistance before or during treatment and adjust care accordingly.",
+   "b": [
+    "Confirm disease with sputum smear, culture and GeneXpert; obtain HIV testing and counselling.",
+    "Start an intensive-phase regimen followed by a longer continuation phase as per national guidelines.",
+    "Use directly observed therapy to support adherence and reduce acquired resistance.",
+    "Manage HIV co-infection with antiretroviral therapy and cotrimoxazole prophylaxis where indicated.",
+    "Review monthly for adverse effects, weight gain, symptom improvement and smear conversion.",
+    "Refer for specialist management if rifampicin resistance, severe adverse effects or treatment failure occurs."
+   ],
+   "t": [
+    {
+     "a": "Sputum smear at months two and five",
+     "b": "Negative smear suggests response; persistent positivity suggests resistance or poor adherence."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Baseline and symptom-led testing detects drug-induced hepatitis early."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "First-line tuberculosis drugs act by inhibiting mycobacterial cell-wall synthesis, RNA transcription or DNA function. Combination therapy prevents resistance and treats organisms in different metabolic states.",
+   "b": [
+    "Isoniazid: blocks mycolic acid synthesis; absorbed orally, acetylated in the liver, variable half-life by acetylator status; causes peripheral neuropathy, hepatitis and lupus-like syndrome; avoid in severe liver disease; interacts with phenytoin and antacids; monitor liver enzymes and neuropathy.",
+    "Rifampicin: inhibits DNA-dependent RNA polymerase; absorbed orally, hepatically metabolised, excreted in bile; causes hepatitis, flu-like syndrome and orange body fluids; avoid in jaundice; induces many cytochrome P450 drugs including hormonal contraceptives and antiretrovirals; monitor liver function.",
+    "Pyrazinamide: disrupts membrane transport and fatty acid synthesis in acidic environments; absorbed orally, renally eliminated; causes hepatitis, hyperuricaemia and gout; avoid in severe liver disease; monitor liver enzymes and uric acid.",
+    "Ethambutol: inhibits arabinosyl transferase in cell-wall synthesis; absorbed orally, renally excreted; causes dose-related optic neuritis and red-green colour blindness; avoid in severe renal failure; monitor visual acuity and colour vision."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Tuberculosis can destroy lung tissue, spread to other organs or recur after inadequate treatment. Drug resistance and HIV co-infection worsen outcomes and require urgent escalation.",
+   "b": [
+    "Massive haemoptysis from Rasmussen aneurysm or cavitary erosion requires emergency care.",
+    "Airway obstruction from endobronchial TB causes stridor and recurrent pneumonia.",
+    "Spinal TB (Pott disease) causes back pain, kyphosis and late paraplegia from cord compression.",
+    "Miliary TB presents with fever, hepatosplenomegaly and diffuse lung infiltrates; high mortality if untreated.",
+    "TB meningitis causes headache, neck stiffness and altered consciousness; treat as a neurological emergency.",
+    "Rifampicin resistance or treatment failure needs second-line therapy and infection-control isolation."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "TB risk and presentation vary with age, immune status and organ function. These factors guide testing, treatment and infection control in pregnancy, children, older adults and people with HIV or organ disease.",
+   "b": [
+    "Pregnancy: TB raises risk of maternal illness, preterm birth and low birth weight; start treatment promptly when disease is confirmed or strongly suspected.",
+    "Breastfeeding: continue breastfeeding during TB treatment unless the baby is separately advised to stop; infant prophylaxis may be needed.",
+    "Newborns and children: infants exposed to infectious TB need urgent assessment and preventive therapy; disease is often disseminated or meningeal.",
+    "Older people: fever may be absent; weight loss, confusion or a chronic cough can be the main clues.",
+    "Kidney disease: TB can affect the kidneys and urinary tract; drug accumulation and toxicity require careful monitoring.",
+    "Liver disease: baseline and treatment liver assessment is needed because anti-TB drugs can cause hepatitis.",
+    "HIV: TB is the leading cause of death in people with HIV; start TB treatment and antiretroviral therapy according to current guidance, with close monitoring for immune reconstitution."
+   ],
+   "t": [
+    {
+     "a": "CD4 count",
+     "b": "Guides timing of antiretroviral therapy and risk of disseminated TB in people with HIV."
+    }
+   ]
+  },
+  {
+   "h": "Prevention and control",
+   "p": "TB control combines vaccination, early detection, treatment of infection and disease, and infection prevention in homes and health facilities. These measures reduce transmission and progression to active disease.",
+   "b": [
+    "Primary prevention: BCG vaccination protects infants and young children against severe TB, especially disseminated and meningeal disease.",
+    "Secondary prevention: screen close contacts and people with HIV; treat latent TB infection to prevent progression to active disease.",
+    "Tertiary prevention: complete full anti-TB treatment, support adherence and manage complications to prevent relapse, resistance and death.",
+    "Vaccination: BCG is given to infants in high-burden settings; it does not reliably prevent adult pulmonary TB.",
+    "Screening: use symptom screening, sputum tests and chest imaging for contacts, people with HIV and high-risk groups.",
+    "Public health: notify all TB cases, trace contacts, ensure cough etiquette, ventilation and separation of infectious patients until non-infectious."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe shortness of breath, hemoptysis, sudden chest pain, altered mental status, or any sign of disseminated TB"
+  "Cough lasting two weeks or more",
+  "Coughing up blood",
+  "Unexplained weight loss",
+  "Fever lasting two weeks or more",
+  "Night sweats",
+  "Shortness of breath",
+  "Chest pain"
  ],
  "faq": [
   {
-   "q": "Can TB be cured in a low‑resource setting?",
-   "a": "Yes, with a 6‑month regimen and DOT, cure rates exceed 80% even in resource‑limited hospitals."
+   "q": "What causes tuberculosis?",
+   "a": "Mycobacterium tuberculosis, a slow-growing acid-fast bacillus spread through airborne droplets."
   },
   {
-   "q": "What if a patient has HIV?",
-   "a": "Treat TB first, then start antiretroviral therapy after 2 weeks; monitor for drug interactions."
+   "q": "How is pulmonary TB diagnosed?",
+   "a": "Sputum smear for acid-fast bacilli, GeneXpert for Mycobacterium tuberculosis and rifampicin resistance, culture, and chest imaging."
   },
   {
-   "q": "Is a negative sputum smear enough to rule out TB?",
-   "a": "No; smear has ~50% sensitivity. Use GeneXpert or culture if suspicion remains high."
+   "q": "Can TB be cured?",
+   "a": "Yes, with the full course of multiple anti-tuberculosis medicines taken exactly as prescribed."
   }
  ],
  "exam": [
-  "Explain why isoniazid and rifampicin are chosen for first‑line TB therapy.",
-  "Describe the clinical features that differentiate pulmonary TB from other causes of chronic cough.",
-  "Outline the steps to manage a patient with suspected drug‑resistant TB in a low‑resource setting."
+  "What is the causative organism of tuberculosis? — Mycobacterium tuberculosis, a slow-growing acid-fast bacillus.",
+  "Which test detects Mycobacterium tuberculosis and rifampicin resistance rapidly? — GeneXpert on sputum or other body fluids.",
+  "What does an acid-fast sputum smear show? — Acid-fast bacilli suggesting tuberculosis, but culture confirms the organism.",
+  "Why is HIV testing important in a patient with tuberculosis? — HIV is a major risk factor for progression and death from tuberculosis.",
+  "What distinguishes latent tuberculosis infection from active tuberculosis disease? — Latent infection has no symptoms and no organism spread; active disease causes symptoms and can transmit infection.",
+  "What is extrapulmonary tuberculosis? — Tuberculosis outside the lungs, such as lymph node, pleural, bone, joint, or meningeal disease.",
+  "Why is treatment adherence critical? — Incomplete treatment risks relapse, drug resistance, and continued transmission.",
+  "When is respiratory isolation indicated? — For suspected or confirmed infectious pulmonary tuberculosis until the patient is no longer contagious.",
+  "What is multidrug-resistant tuberculosis? — Tuberculosis resistant to at least isoniazid and rifampicin.",
+  "What is a key complication of untreated tuberculosis? — Progressive lung damage, respiratory failure, or dissemination to other organs."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old man with HIV has a chronic cough, fever and weight loss. Sputum smear shows acid-fast bacilli. Which feature of Mycobacterium tuberculosis explains its acid-fast staining?",
+   "o": [
+    "Thick peptidoglycan layer",
+    "High mycolic acid content in cell wall",
+    "Presence of endospores",
+    "Gram-negative outer membrane",
+    "Capsular polysaccharide"
+   ],
+   "a": 1,
+   "e": "Mycolic acids make the cell wall waxy and resist decolourisation by acid alcohol. Peptidoglycan thickness relates to Gram staining, not acid-fastness. M. tuberculosis does not form endospores, is not Gram-negative, and lacks a prominent capsule."
+  },
+  {
+   "q": "A 45-year-old miner with silicosis presents with chronic cough and cavitary lung disease. Which mechanism best explains his increased risk of tuberculosis?",
+   "o": [
+    "Silica damages alveolar epithelium directly",
+    "Silica impairs macrophage killing of bacilli",
+    "Silica neutralises tuberculin protein",
+    "Silica increases sputum production",
+    "Silica kills Mycobacterium tuberculosis"
+   ],
+   "a": 1,
+   "e": "Silica impairs intracellular killing by macrophages, allowing M. tuberculosis replication and silico-tuberculosis. It does not neutralise antigen, increase sputum, or kill the organism."
+  },
+  {
+   "q": "A 28-year-old woman has a pleural effusion. Pleural fluid is straw-coloured and GeneXpert detects Mycobacterium tuberculosis without rifampicin resistance. What is the most appropriate interpretation?",
+   "o": [
+    "Tuberculous pleuritis, rifampicin-susceptible",
+    "Malignancy, false-positive GeneXpert",
+    "Rifampicin-resistant TB",
+    "Bacterial empyema",
+    "Viral pleuritis"
+   ],
+   "a": 0,
+   "e": "Straw-coloured pleural fluid with GeneXpert detection supports tuberculous pleuritis. No rifampicin resistance was reported, so it is interpreted as rifampicin-susceptible. Malignancy and empyema do not explain a positive GeneXpert."
+  },
+  {
+   "q": "A 5-year-old child has a Mantoux test with 14 mm induration and no BCG scar. Which statement is correct?",
+   "o": [
+    "Induration, not erythema, is measured",
+    "Erythema diameter determines positivity",
+    "Any induration means active TB",
+    "BCG scar is required for validity",
+    "A negative test excludes infection"
+   ],
+   "a": 0,
+   "e": "Tuberculin skin test positivity is based on induration measured in millimetres, not redness. Induration suggests delayed hypersensitivity but does not prove active disease. BCG scar is not required for validity."
+  },
+  {
+   "q": "A 39-year-old man with HIV and pulmonary TB has a CD4 count of 80 cells per microlitre. Which sputum test is most likely to be positive?",
+   "o": [
+    "Sputum smear for acid-fast bacilli",
+    "Sputum culture on Lowenstein-Jensen",
+    "Chest X-ray alone",
+    "Blood culture",
+    "Stool PCR"
+   ],
+   "a": 1,
+   "e": "Culture is more sensitive than smear, especially in HIV with low CD4 and paucibacillary disease. Smear may be negative despite active TB. Chest X-ray is supportive, not diagnostic, and blood culture is not standard."
+  },
+  {
+   "q": "A 22-year-old woman has a positive interferon-gamma release assay but normal chest X-ray and no symptoms. What does this indicate?",
+   "o": [
+    "Active pulmonary TB",
+    "Latent tuberculosis infection",
+    "Previous BCG vaccination",
+    "Contaminated sample",
+    "Rifampicin resistance"
+   ],
+   "a": 1,
+   "e": "A positive IGRA with no symptoms and normal chest X-ray indicates latent tuberculosis infection. IGRA is not affected by prior BCG. It does not diagnose active disease or drug resistance."
+  },
+  {
+   "q": "A patient with smear-positive pulmonary tuberculosis starts treatment. Which regimen is standard for the initial two-month intensive phase?",
+   "o": [
+    "Two drugs daily",
+    "Three drugs daily",
+    "Four drugs daily",
+    "Five drugs daily",
+    "Six drugs daily"
+   ],
+   "a": 2,
+   "e": "Standard intensive-phase therapy uses four drugs: isoniazid, rifampicin, pyrazinamide and ethambutol. Fewer drugs risk resistance; more are not routinely recommended."
+  },
+  {
+   "q": "A patient on tuberculosis treatment develops yellow eyes and dark urine. Which drug is most likely responsible?",
+   "o": [
+    "Isoniazid",
+    "Rifampicin",
+    "Pyrazinamide",
+    "Ethambutol",
+    "Streptomycin"
+   ],
+   "a": 1,
+   "e": "Rifampicin commonly causes hepatotoxicity, presenting with jaundice and dark urine. Ethambutol causes optic neuritis, streptomycin causes ototoxicity, and isoniazid can cause peripheral neuropathy."
+  },
+  {
+   "q": "A patient with tuberculosis has red-orange urine. What is the best explanation?",
+   "o": [
+    "Bleeding",
+    "Rifampicin effect",
+    "Kidney failure",
+    "Dehydration",
+    "Urinary infection"
+   ],
+   "a": 1,
+   "e": "Rifampicin harmlessly colours body fluids red-orange. This is not haematuria or infection and does not require stopping treatment."
+  },
+  {
+   "q": "A patient with tuberculosis and HIV infection starts antiretroviral therapy. When should tuberculosis treatment generally begin relative to antiretrovirals?",
+   "o": [
+    "After antiretrovirals are completed",
+    "Concurrently with antiretrovirals",
+    "Only if tuberculosis worsens",
+    "Before antiretrovirals in all cases",
+    "Never together"
+   ],
+   "a": 1,
+   "e": "Tuberculosis treatment and antiretroviral therapy are generally started together in HIV co-infection, with timing adjusted by CD4 count and clinical status. Delaying tuberculosis treatment increases mortality."
+  },
+  {
+   "q": "A patient with treated pulmonary tuberculosis develops recurrent fever, night sweats and new cavitation after completing therapy. What is the most likely explanation?",
+   "o": [
+    "Reinfection or relapse",
+    "Drug allergy",
+    "Viral pneumonia",
+    "Lung cancer",
+    "Pleural effusion"
+   ],
+   "a": 0,
+   "e": "Recurrent symptoms and new cavitation after treatment completion suggest relapse or reinfection. Drug allergy does not cause cavitation, and viral pneumonia or cancer do not fit this post-treatment pattern."
+  },
+  {
+   "q": "A healthcare worker has a positive interferon-gamma release assay but no symptoms and a normal chest radiograph. What is the most likely diagnosis?",
+   "o": [
+    "Active pulmonary tuberculosis",
+    "Latent tuberculosis infection",
+    "Previous BCG vaccination",
+    "Non-tuberculous mycobacteria",
+    "Sarcoidosis"
+   ],
+   "a": 1,
+   "e": "A positive interferon-gamma release assay with no symptoms and normal chest radiograph indicates latent tuberculosis infection. BCG does not reliably cause a positive interferon-gamma release assay."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the microbiology of Mycobacterium tuberculosis and how it is identified in sputum.",
+   "marks": 5,
+   "answer": "Mycobacterium tuberculosis is a slow-growing, acid-fast bacillus of the M. tuberculosis complex. It has a waxy cell wall rich in mycolic acids, resists decolourisation by acid-alcohol, and grows slowly on culture. Identification uses Ziehl-Neelsen or auramine smear, liquid or solid culture, and GeneXpert MTB/RIF for rifampicin resistance."
+  },
+  {
+   "q": "Outline how M. tuberculosis causes pulmonary disease after inhalation.",
+   "marks": 5,
+   "answer": "Inhaled droplet nuclei reach the alveoli. Alveolar macrophages phagocytose bacilli but fail to kill them due to the waxy cell wall. Bacilli multiply intracellularly, triggering a cell-mediated immune response with T-cell activation and granuloma formation. Caseous necrosis may develop; viable bacilli can persist and later reactivate when immunity wanes."
+  },
+  {
+   "q": "List four classic clinical features of pulmonary tuberculosis.",
+   "marks": 5,
+   "answer": "Chronic cough lasting more than two weeks, often productive; fever, especially low-grade evening fever; drenching night sweats; unexplained weight loss and anorexia. Additional features include haemoptysis, chest pain, and fatigue. In children and HIV-infected patients, features may be non-specific or absent."
+  },
+  {
+   "q": "Name two investigations used to diagnose pulmonary TB and state what each detects.",
+   "marks": 5,
+   "answer": "Sputum smear microscopy detects acid-fast bacilli but not species or resistance. GeneXpert MTB/RIF detects M. tuberculosis DNA and rifampicin resistance. Sputum culture confirms the species and allows full drug-susceptibility testing. Chest X-ray may show upper-zone cavitation or infiltrates but is not diagnostic alone."
+  },
+  {
+   "q": "Describe the standard management principles for drug-susceptible pulmonary tuberculosis.",
+   "marks": 5,
+   "answer": "Use a multi-drug regimen for six months: an intensive phase followed by a continuation phase, given as directly observed therapy where available. Include at least four drugs initially to prevent resistance. Test for HIV and provide cotrimoxazole prophylaxis and antiretroviral therapy if positive. Assess contacts and screen for latent infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss tuberculosis under the headings: causes, pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Tuberculosis is caused mainly by Mycobacterium tuberculosis, with M. bovis and M. africanum less common. Transmission occurs by inhalation of droplet nuclei from an infectious person with pulmonary or laryngeal TB. Risk factors include HIV infection, malnutrition, overcrowding, silica exposure, diabetes, immunosuppression, and close contact with a smear-positive case. **Pathogenesis (4 marks)** Inhaled bacilli reach the alveoli and are ingested by macrophages. The waxy cell wall resists killing, allowing intracellular multiplication. T-cell activation produces interferon-gamma, recruiting monocytes and forming granulomas. Caseous necrosis may develop in the centre. Bacilli can remain dormant and reactivate later when cell-mediated immunity declines, especially in HIV infection. **Clinical features (4 marks)** Pulmonary TB presents with chronic cough over two weeks, fever, night sweats, weight loss, anorexia, and fatigue. Haemoptysis and pleuritic chest pain may occur. Extrapulmonary disease can affect lymph nodes, pleura, spine, joints, meninges, abdomen, or genitourinary tract, with features related to the site involved. **Investigations (4 marks)** Sputum smear microscopy detects acid-fast bacilli. GeneXpert MTB/RIF detects M. tuberculosis DNA and rifampicin resistance. Sputum culture on solid or liquid medium confirms the organism and permits full drug-susceptibility testing. Chest X-ray may show upper-zone opacities, cavitation, or miliary pattern. HIV testing is recommended for all patients. **Management (4 marks)** Drug-susceptible pulmonary TB is treated with a standard multi-drug regimen for six months, comprising an intensive phase and a continuation phase, preferably as directly observed therapy. Rifampicin-resistant or multidrug-resistant TB requires longer, second-line regimens guided by susceptibility testing. Manage HIV with antiretroviral therapy and cotrimoxazole prophylaxis. Treat contacts and screen for latent TB. **Complications (4 marks)** Complications include massive haemoptysis, pleural effusion, empyema, bronchiectasis, and respiratory failure. Extrapulmonary complications include tuberculous meningitis, spinal deformity with neurological deficit, intestinal obstruction, constrictive pericarditis, and adrenal insufficiency. Immune reconstitution inflammatory syndrome may occur after starting antiretroviral therapy in co-infected patients."
+  }
  ],
  "related": [
+  "Latent tuberculosis infection",
   "Pulmonary tuberculosis",
   "Extrapulmonary tuberculosis",
-  "Drug‑resistant tuberculosis",
+  "Multidrug-resistant tuberculosis",
   "HIV and tuberculosis",
-  "Public health control of TB"
+  "Sputum acid-fast smear",
+  "GeneXpert",
+  "Tuberculosis contact tracing"
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A thorough history and physical examination are crucial for identifying potential TB cases, especially in settings where diagnostic tests may be limited or delayed. Focus on chronic symptoms and risk factors.",
-    "b": [
-     "History of present illness: How long have you had a cough? Is it productive? What color is the sputum? Have you noticed any blood in your sputum? (Haemoptysis is a red flag).",
-     "Systemic symptoms: Have you had fevers, especially in the evenings? Any night sweats? Unexplained weight loss? How is your appetite?",
-     "Exposure history: Have you been in contact with anyone diagnosed with TB? Any household contacts with chronic cough?",
-     "Risk factors: Do you have HIV? Diabetes? Are you on immunosuppressive medications? History of previous TB? Any history of incarceration or living in crowded conditions?",
-     "Extrapulmonary symptoms: Any swollen glands (lymphadenopathy)? Joint pain or swelling? Headaches, neck stiffness, or altered mental status (CNS TB)? Abdominal pain or distension? Back pain (Pott's disease)?",
-     "General appearance: Assess for cachexia, pallor, and signs of chronic illness. Note any respiratory distress or use of accessory muscles.",
-     "Lymphadenopathy: Palpate cervical, supraclavicular, axillary, and inguinal lymph nodes. TB lymph nodes are often firm, non-tender, matted, and may be fluctuant if abscessed (scrofula).",
-     "Respiratory examination: Inspect for chest wall deformities or scars. Palpate for tracheal deviation and chest expansion (reduced on affected side). Percuss for dullness (consolidation, effusion) or hyper-resonance (compensatory emphysema). Auscultate for crackles (rales), bronchial breath sounds (consolidation), wheezes, or reduced breath sounds (effusion, collapse). A pleural",
-     "Abdominal examination: Inspect for distension. Palpate for hepatosplenomegaly or abdominal masses (e.g., tuberculous peritonitis, mesenteric lymphadenitis). Assess for ascites (shifting dullness, fluid thrill).",
-     "Musculoskeletal examination: Inspect and palpate joints for swelling, tenderness, or reduced range of motion (tuberculous arthritis). Examine the spine for tenderness, kyphosis, or gibbus deformity (Pott's disease).",
-     "Neurological examination: In cases of suspected CNS TB, assess for meningeal signs (neck stiffness, Kernig's, Brudzinski's), focal neurological deficits, or altered consciousness. A bedside test cannot definitively diagnose TB; it only raises suspicion and guides further investigation."
-    ],
-    "t": []
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Investigations for TB aim to confirm the diagnosis, identify drug resistance, and assess disease extent. The choice of tests depends on resource availability and clinical presentation.",
-    "t": [
-     {
-      "a": "Sputum smear microscopy (Ziehl-Neelsen or fluorescent)",
-      "b": "Question: Is the patient infectious and does the sputum contain acid-fast bacilli (AFB)? Result: Positive if AFB are seen (e.g., 1+ to 3+ based on number of bacilli per field). A positive smear indicates high bacterial load and infectivity. If unavailable, clinical suspicion and CXR guide empiric treatment, with follow"
-     },
-     {
-      "a": "Sputum culture (solid or liquid media)",
-      "b": "Question: Is Mycobacterium tuberculosis present and what are its drug susceptibilities? Result: Growth of M. tuberculosis confirms diagnosis. Drug Susceptibility Testing (DST) identifies resistance to anti-TB drugs. This is the gold standard but takes 2-8 weeks. If unavailable, empiric treatment is based on local resis"
-     },
-     {
-      "a": "Chest X-ray (CXR)",
-      "b": "Question: What is the extent and pattern of pulmonary involvement? Result: Findings suggestive of TB include infiltrates (especially in upper lobes), cavitation, hilar lymphadenopathy, pleural effusion, or miliary patterns. A normal CXR does not rule out TB, especially in early or extrapulmonary disease. If unavailable"
-     },
-     {
-      "a": "GeneXpert MTB/RIF (Xpert MTB/RIF)",
-      "b": "Question: Is M. tuberculosis DNA present and is there rifampicin resistance? Result: Detects M. tuberculosis complex DNA and mutations associated with rifampicin resistance within 2 hours. 'MTB detected, RIF resistance detected' indicates MDR-TB. 'MTB detected, RIF resistance not detected' suggests drug-susceptible TB."
-     },
-     {
-      "a": "Interferon-Gamma Release Assay (IGRA)",
-      "b": "Question: Has the individual been exposed to M. tuberculosis? Result: Measures interferon-gamma release by T-cells in response to M. tuberculosis-specific antigens. Less affected by BCG vaccination than TST. Cannot differentiate latent from active TB. If unavailable, TST or clinical assessment is used."
-     },
-     {
-      "a": "HIV testing",
-      "b": "Question: Is the patient co-infected with HIV? Result: Positive HIV test indicates co-infection, which significantly impacts TB presentation, diagnosis, and management. All TB patients should be offered HIV testing. If unavailable, clinical suspicion for HIV should be high in TB patients, and empiric ART considerations"
-     },
-     {
-      "a": "Biopsy (e.g., lymph node, pleura, liver, bone marrow)",
-      "b": "Question: Is there histological evidence of granulomatous inflammation and/or AFB in extrapulmonary sites? Result: Histology showing caseating granulomas with or without AFB confirms extrapulmonary TB. Culture of biopsy material can also confirm diagnosis and provide DST. If unavailable, imaging and clinical response t"
-     },
-     {
-      "a": "Lumbar Puncture (for suspected CNS TB)",
-      "b": "Question: Is there evidence of TB meningitis? Result: CSF analysis may show elevated protein, low glucose, and lymphocytic pleocytosis. AFB smear and culture of CSF are often negative due to low bacterial load, but PCR (e.g., Xpert MTB/RIF) on CSF can be helpful. If unavailable, empiric treatment based on clinical susp"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Diagnosis of TB requires a combination of clinical, radiological, and microbiological evidence. Staging and severity assessment guide treatment decisions and prognosis.",
-    "b": [
-     "Definite TB: Laboratory confirmation of M. tuberculosis from a clinical specimen (e.g., positive culture, positive Xpert MTB/RIF, or positive smear microscopy for AFB).",
-     "Probable TB: Clinical and radiological findings highly suggestive of TB, with strong epidemiological link, and a positive TST/IGRA, but without microbiological confirmation (common in extrapulmonary TB or smear-negative pulmonary TB).",
-     "Clinical TB: Diagnosis based solely on clinical symptoms and radiological findings, often in settings where laboratory confirmation is not possible or delayed, and the patient responds to anti-TB treatment.",
-     "Latent TB Infection (LTBI): Presence of M. tuberculosis in the body without symptoms or radiological signs of active disease, indicated by a positive TST or IGRA. Not infectious.",
-     "Pulmonary TB: Active disease affecting the lung parenchyma, bronchi, or pleura. Can be smear-positive (infectious) or smear-negative.",
-     "Extrapulmonary TB (EPTB): Active disease affecting organs other than the lungs (e.g., lymph nodes, pleura, bone, joints, CNS, abdomen, genitourinary tract). Can occur with or without pulmonary involvement.",
-     "Miliary TB: Disseminated TB characterized by widespread small (1-5 mm) granulomas in multiple organs, often seen on CXR as a 'millet seed' pattern. A severe form, often associated with immunosuppression.",
-     "Drug-Susceptible TB: M. tuberculosis isolate susceptible to first-line anti-TB drugs (isoniazid, rifampicin, pyrazinamide, ethambutol).",
-     "Mono-drug Resistance: Resistance to one first-line anti-TB drug only (e.g., rifampicin-susceptible, isoniazid-resistant TB).",
-     "Poly-drug Resistance: Resistance to more than one first-line anti-TB drug, but not both isoniazid and rifampicin.",
-     "Multidrug-Resistant TB (MDR-TB): Resistance to at least both isoniazid and rifampicin. This is a critical classification requiring second-line drug regimens.",
-     "Pre-Extensively Drug-Resistant TB (Pre-XDR-TB): MDR-TB plus resistance to any fluoroquinolone.",
-     "Extensively Drug-Resistant TB (XDR-TB): MDR-TB plus resistance to any fluoroquinolone and at least one of the Group A drugs (bedaquiline or linezolid)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look-alike conditions",
-    "p": "Many conditions can mimic TB, especially pulmonary TB, due to similar non-specific symptoms like chronic cough, fever, and weight loss. Differentiating these is crucial for appropriate management.",
-    "t": [
-     {
-      "a": "Bacterial pneumonia (non-TB)",
-      "b": "Points to it: Acute onset, high fever, productive cough with purulent sputum, pleuritic chest pain. How to separate it: Rapid response to broad-spectrum antibiotics, negative AFB smears, negative M. tuberculosis culture. CXR may show lobar consolidation rather than cavitary lesions or infiltrates typical of TB."
-     },
-     {
-      "a": "Fungal pneumonia (e.g., Histoplasmosis, Coccidioidomycosis)",
-      "b": "Points to it: Chronic cough, fever, weight loss, often in immunocompromised individuals or those with specific geographic exposures. CXR may show infiltrates, nodules, or cavitation. How to separate it: Negative AFB smears and cultures. Positive fungal cultures, serology, or specific fungal stains on biopsy. Lack of re"
-     },
-     {
-      "a": "Lung cancer",
-      "b": "Points to it: Chronic cough (often with haemoptysis), weight loss, fatigue, dyspnoea, especially in smokers or older individuals. CXR may show a mass, nodule, or atelectasis. How to separate it: Negative AFB smears and cultures. Bronchoscopy with biopsy or fine-needle aspiration showing malignant cells. Lack of respons"
-     },
-     {
-      "a": "Bronchiectasis",
-      "b": "Points to it: Chronic productive cough with large volumes of purulent sputum, recurrent respiratory infections, haemoptysis. Often a history of childhood infections or underlying genetic conditions (e.g., cystic fibrosis). How to separate it: High-resolution CT (HRCT) chest showing bronchial dilation and wall thickenin"
-     },
-     {
-      "a": "Chronic Obstructive Pulmonary Disease (COPD) exacerbation",
-      "b": "Points to it: Chronic cough, dyspnoea, sputum production, history of smoking. Exacerbations involve increased cough, sputum, and dyspnoea. How to separate it: Spirometry showing irreversible airflow obstruction. Negative AFB smears and cultures. History of long-standing smoking. Symptoms often improve with bronchodilat"
-     },
-     {
-      "a": "Sarcoidosis",
-      "b": "Points to it: Non-caseating granulomas in multiple organs, often lungs and lymph nodes. Symptoms can include cough, dyspnoea, fatigue, skin lesions, ocular symptoms. How to separate it: Negative AFB smears and cultures. Biopsy showing non-caseating granulomas. Elevated ACE levels. Lack of response to anti-TB drugs. Oft"
-     },
-     {
-      "a": "Non-tuberculous mycobacterial (NTM) disease",
-      "b": "Points to it: Chronic cough, fatigue, weight loss, often in individuals with pre-existing lung disease (e.g., COPD, bronchiectasis). CXR can show infiltrates, nodules, or cavitation. How to separate it: Repeated isolation of NTM from sputum cultures (M. tuberculosis culture negative). Requires specific NTM treatment re"
-     },
-     {
-      "a": "HIV-related opportunistic infections (e.g., PCP, Kaposi's sarcoma)",
-      "b": "Points to it: Chronic cough, dyspnoea, fever, weight loss in HIV-positive individuals, especially with low CD4 counts. How to separate it: Specific diagnostic tests for other pathogens (e.g., PCP PCR, bronchoalveolar lavage for fungi, biopsy for Kaposi's sarcoma). Negative AFB smears and cultures. Response to specific "
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "1. **Initial Assessment and Isolation:** Confirm diagnosis, assess disease extent, and initiate respiratory isolation for smear-positive pulmonary TB patients to prevent further transmission. This involves placing the patient in a well-ventilated room, ideally with negative pressure, and ensuring healthcare workers use appropriate personal protective equipment (e.g., N95 respir",
-     "2. **First-Line Anti-TB Treatment (Intensive Phase):** Start with a four-drug regimen for 2 months: isoniazid, rifampicin, pyrazinamide, and ethambutol. Isoniazid is bactericidal against rapidly multiplying bacilli, rifampicin is bactericidal against both rapidly and slowly multiplying bacilli, pyrazinamide is active in acidic environments within macrophages, and ethambutol pre",
-     "3. **Continuation Phase:** Following the intensive phase, transition to a two-drug regimen for 4 months: isoniazid and rifampicin. This phase aims to eliminate persistent bacilli and prevent relapse, leveraging the potent bactericidal activity of these two drugs.",
-     "4. **Directly Observed Treatment (DOT):** Implement DOT for all patients, where a healthcare worker or trained community volunteer observes the patient taking each dose of medication. This strategy is crucial for ensuring adherence, preventing drug resistance, and improving treatment outcomes, especially in low-resource settings.",
-     "6. **When to Escalate or Refer:** Refer patients with suspected drug-resistant TB (e.g., non-conversion of sputum smear after 2 months of intensive phase, history of previous TB treatment, contact with DR-TB case) to a specialized TB center for further investigation (e.g., molecular tests, culture and drug susceptibility testing) and management with second-line drugs. Refer pat"
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "t": [
-     {
-      "a": "Isoniazid (INH)",
-      "b": "Peripheral neuropathy (tingling, numbness): Administer pyridoxine (Vitamin B6) supplementation, especially in malnourished patients, those with diabetes, HIV, or alcohol use. Hepatotoxicity (nausea, vomiting, jaundice, dark urine): Monitor LFTs; stop if transaminases are >3x ULN with symptoms or >5x ULN without symptom"
-     },
-     {
-      "a": "Rifampicin (RMP)",
-      "b": "Hepatotoxicity: Monitor LFTs. Orange discoloration of urine, tears, sweat: Counsel patients this is harmless. Drug interactions: Potent inducer of cytochrome P450 enzymes, reducing efficacy of oral contraceptives, antiretrovirals, warfarin, and corticosteroids. Counsel patients on alternative contraception and adjust d"
-     },
-     {
-      "a": "Pyrazinamide (PZA)",
-      "b": "Hepatotoxicity: Monitor LFTs; stop if transaminases are >3x ULN with symptoms or >5x ULN without symptoms. Hyperuricemia (gouty arthritis): Monitor for joint pain; manage with NSAIDs, but avoid allopurinol unless absolutely necessary as it can interfere with pyrazinamide metabolism."
-     },
-     {
-      "a": "Ethambutol (EMB)",
-      "b": "Optic neuritis (blurred vision, red-green color blindness): Perform baseline and regular visual acuity and color vision tests. Discontinue immediately if visual changes occur, as it can be irreversible. Renal impairment: Dose adjustment may be needed in patients with kidney disease."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "1. **Drug-Resistant TB (DR-TB):** Suspect DR-TB if sputum smear remains positive after 2 months of intensive phase treatment, or if there is clinical deterioration despite adherence. Escalate by performing rapid molecular tests (e.g., Xpert MTB/RIF) for rifampicin resistance and sending samples for culture and drug susceptibility testing (DST). Refer to a specialized DR-TB cent",
-     "3. **Paradoxical Worsening (IRIS):** Immune Reconstitution Inflammatory Syndrome can occur, especially in HIV-TB co-infected patients starting antiretroviral therapy (ART). Existing lesions may enlarge or new ones appear. Manage symptomatically with NSAIDs or corticosteroids if severe, while continuing anti-TB treatment.",
-     "4. **Severe Adverse Drug Reactions:** Any life-threatening or severe adverse effect (e.g., severe hepatotoxicity, Stevens-Johnson syndrome, severe optic neuritis) requires immediate discontinuation of the offending drug(s) and symptomatic management. Re-challenge should be done cautiously, or alternative regimens used, often requiring expert consultation.",
-     "5. **Extrapulmonary TB Complications:** Specific complications depend on the site (e.g., spinal TB leading to neurological deficits, TB meningitis causing hydrocephalus, pericardial TB causing constrictive pericarditis). These often require surgical intervention, corticosteroids, and close monitoring in addition to anti-TB drugs. Escalate to specialists (e.g., neurosurgeons, ca"
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "1. **HIV Co-infection:** HIV is the strongest risk factor for progression from latent TB infection to active disease and for TB recurrence. Co-infected patients have higher rates of extrapulmonary TB, disseminated disease, and drug resistance. Drug interactions between rifampicin and some antiretrovirals (e.g., protease inhibitors, non-nucleoside reverse transcriptase inhibitor",
-     "2. **Malnutrition:** Malnutrition weakens the immune system, increasing susceptibility to TB infection and progression to active disease. It also impairs drug absorption and metabolism, potentially leading to treatment failure or increased adverse effects. Nutritional support is crucial for improving outcomes.",
-     "3. **Pregnancy:** TB treatment is generally safe and recommended during pregnancy. Pyrazinamide is considered acceptable and recommended by WHO. Ethambutol and isoniazid are also safe. Streptomycin is contraindicated due to ototoxicity in the fetus. Close monitoring for adverse effects is essential.",
-     "4. **Diabetes Mellitus:** Diabetes increases the risk of active TB and adverse outcomes, including treatment failure and relapse. Patients with diabetes may have delayed sputum conversion and higher rates of drug-induced hepatotoxicity. Strict glycemic control is important.",
-     "5. **Alcohol Use Disorder:** Chronic alcohol abuse increases the risk of TB, poor adherence, and drug-induced hepatotoxicity. It also complicates management due to potential interactions with anti-TB drugs and increased risk of peripheral neuropathy with isoniazid. Close monitoring and support for adherence are vital.",
-     "6. **Renal Failure:** Impaired renal function affects the excretion of ethambutol and isoniazid metabolites, requiring dose adjustments to prevent toxicity. Pyrazinamide is generally safe but requires careful monitoring. Rifampicin does not require dose adjustment.",
-     "7. **Liver Failure:** Pre-existing liver disease significantly increases the risk of drug-induced hepatotoxicity from isoniazid, rifampicin, and pyrazinamide. Treatment regimens must be carefully individualized, often involving regimens that avoid hepatotoxic drugs or close monitoring with frequent LFTs. Ethambutol is generally safe in liver disease."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "1. **Children:** Diagnosis of TB in children can be challenging due to non-specific symptoms, difficulty in obtaining sputum samples, and lower bacillary loads. Treatment regimens are similar to adults but doses are weight-based. Latent TB infection in children, especially those under 5 years or HIV-infected, often warrants preventive therapy. Pyrazinamide is generally safe in ",
-     "2. **Pregnancy:** Active TB in pregnancy must be treated to prevent maternal and congenital TB. The standard first-line regimen (isoniazid, rifampicin, pyrazinamide, ethambutol) is generally recommended, with close monitoring for adverse effects. Streptomycin is contraindicated due to fetal ototoxicity. Breastfeeding is safe during TB treatment.",
-     "3. **The Elderly:** Older adults are at higher risk for TB reactivation and drug-induced adverse effects, particularly hepatotoxicity and peripheral neuropathy. Co-morbidities and polypharmacy increase the complexity of management. Careful monitoring for adverse drug reactions and drug interactions is crucial, with dose adjustments as needed.",
-     "4. **People with HIV:** HIV co-infection is a major challenge. TB is a leading cause of death among people with HIV. Treatment involves both anti-TB drugs and antiretroviral therapy (ART). Timing of ART initiation is critical (usually 2-8 weeks after starting TB treatment). Drug interactions between rifampicin and ART require careful selection of ART regimens.",
-     "5. **Low-Resource Settings:** Diagnosis often relies on smear microscopy and chest X-ray due to limited access to molecular tests and culture. Directly Observed Treatment (DOT) is paramount for ensuring adherence and preventing drug resistance. Management of DR-TB is particularly challenging due to costly second-line drugs and limited infrastructure. Community engagement and st"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Isoniazid hepatotoxicity threshold: transaminases >3x ULN with symptoms or >5x ULN asymptomatic.",
-   "Pyrazinamide hepatotoxicity threshold: transaminases >3x ULN with symptoms or >5x ULN asymptomatic.",
-   "Latent TB infection (LTBI) treatment duration: Isoniazid monotherapy for 6 or 9 months, or 3HP for 3 months, or 4R for 4 months.",
-   "TB treatment duration: Standard 6-month regimen for drug-susceptible pulmonary TB.",
-   "Biosafety level for M. tuberculosis culture: BSL-3 facility.",
-   "Proportion of infected individuals developing active TB: 5-10% lifetime risk.",
-   "Mycobacterium tuberculosis complex (MTBC) species: M. tuberculosis, M. bovis, M. africanum, M. microti, M. canettii, M. caprae, M. pinnipedii.",
-   "Drug-resistant TB classification: Rifampicin resistance defines MDR-TB if also resistant to isoniazid, or pre-XDR/XDR if further resistance.",
-   "GeneXpert MTB/RIF: Detects M. tuberculosis DNA and rifampicin resistance within 2 hours."
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – the four first-line drugs for drug-susceptible tuberculosis."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "A laboratory technician is handling a culture of Mycobacterium tuberculosis. Which specific safety precaution is most critical to prevent aerosol transmission from the culture?",
-    "a": "Work must be performed in a certified Class III biosafety cabinet or a Class II biosafety cabinet within a BSL-3 facility. All manipulations must be under negative pressure to contain aerosols, and appropriate personal protective equipment (PPE) including N95 respirators should be worn.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which of the following best describes the main way Mycobacterium tuberculosis is transmitted between people?",
-    "a": "Mycobacterium tuberculosis is primarily transmitted via airborne droplets (droplet nuclei) generated when an infectious person coughs, sneezes, speaks, or sings. These small particles can remain suspended in the air for extended periods and be inhaled by others.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Sputum collected from an 8-year-old child presenting with chronic cough and weight loss undergoes diagnostic microscopy. The cell wall of Mycobacterium tuberculosis contains high concentrations of mycolic acids. Which microscopic technique is most appropriate for visualizing this organism?",
-    "a": "The Ziehl-Neelsen (ZN) stain, also known as acid-fast staining, is most appropriate. The high mycolic acid content in the cell wall makes M. tuberculosis resistant to decolorization by acid-alcohol, allowing it to retain the carbol fuchsin stain and appear red against a blue background.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A 15-year-old adolescent who successfully completed a 6-month regimen for pulmonary tuberculosis 2 years ago presents with recurrent fever, night sweats, and a new cavitary lung lesion. Sputum culture is positive for Mycobacterium tuberculosis. What is the most likely explanation for this presentation?",
-    "a": "This presentation is most likely due to reactivation of latent tuberculosis infection. Despite successful treatment, some bacilli can persist in a dormant state, and immunosuppression or other factors can lead to their reactivation years later, causing active disease.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Sputum culture shows Mycobacterium tuberculosis resistant to rifampicin but susceptible to isoniazid. How is this resistance pattern classified?",
-    "a": "This resistance pattern is classified as rifampicin-resistant TB (RR-TB). If resistance to isoniazid were also present, it would be classified as multidrug-resistant TB (MDR-TB).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which rapid test detects Mycobacterium tuberculosis DNA and simultaneously identifies rifampicin resistance?",
-    "a": "The GeneXpert MTB/RIF assay is a rapid, automated, cartridge-based nucleic acid amplification test that detects M. tuberculosis DNA and simultaneously identifies mutations associated with rifampicin resistance.",
-    "past": true
-   },
-   {
-    "q": "A laboratory technician handles a sample of Mycobacterium tuberculosis. Which specific safety precaution is most critical due to the organism's resistance to drying?",
-    "a": "Due to its resistance to drying and ability to remain viable in aerosols for extended periods, strict adherence to BSL-3 containment practices is critical. This includes working in a Class III or Class II biosafety cabinet within a BSL-3 facility and using appropriate respiratory protection.",
-    "past": true
-   },
-   {
-    "q": "What proportion of individuals infected with Mycobacterium tuberculosis will develop active TB disease at some point in their lives?",
-    "a": "Approximately 5-10% of individuals infected with Mycobacterium tuberculosis will develop active TB disease at some point in their lives. The risk is significantly higher in immunocompromised individuals, such as those with HIV.",
-    "past": true
-   },
-   {
-    "q": "Discuss the aetiology and the specific mycobacterial species that comprise the Mycobacterium tuberculosis complex.",
-    "a": "The aetiological agent of tuberculosis is primarily Mycobacterium tuberculosis. The Mycobacterium tuberculosis complex (MTBC) comprises several closely related species that can cause TB in humans and animals, including M. tuberculosis (the most common cause), M. bovis, M. africanum, M. microti, M. canettii, M. caprae, and M. pinnipedii.",
-    "past": true
-   },
-   {
-    "q": "Outline the pathophysiology of primary tuberculosis infection following the inhalation of Mycobacterium tuberculosis.",
-    "a": "Following inhalation, M. tuberculosis bacilli reach the alveoli, where they are phagocytosed by alveolar macrophages. The bacilli survive and multiply within these macrophages, leading to a primary lesion (Ghon focus). Lymphatic spread to regional lymph nodes forms the Ghon complex. In most immunocompetent individuals, a cell-mediated immune response contains the infection, forming granulomas and leading to latent TB. In some, particularly children or immunocompromised individuals, primary progressive disease can occur.",
-    "past": true
-   },
-   {
-    "q": "Describe the mode of spread and transmission of Mycobacterium tuberculosis.",
-    "a": "M. tuberculosis spreads exclusively from person to person through the air. When an individual with active pulmonary TB coughs, sneezes, speaks, or sings, they expel tiny droplet nuclei containing the bacilli. These nuclei can remain suspended in the air for hours and be inhaled by susceptible individuals, leading to infection.",
-    "past": true
-   },
-   {
-    "q": "What are the general characteristics of Mycobacterium tuberculosis as a microorganism?",
-    "a": "M. tuberculosis is a non-motile, non-spore-forming, obligate aerobic, rod-shaped bacterium. It is characterized by a unique waxy cell wall rich in mycolic acids, making it acid-fast and contributing to its resistance to desiccation, disinfectants, and many antibiotics. It is a slow-growing organism with a long generation time, requiring specialized culture media and prolonged incubation.",
-    "past": true
-   },
-   {
-    "q": "A patient on TB treatment develops jaundice and dark urine. What is your immediate management step regarding their anti-TB drugs?",
-    "a": "Immediately stop all hepatotoxic anti-TB drugs (isoniazid, rifampicin, pyrazinamide). Assess liver function tests (LFTs). If transaminases are >3x ULN with symptoms or >5x ULN asymptomatic, these drugs must be withheld. Reintroduce drugs cautiously one by one after LFTs normalize, or switch to a less hepatotoxic regimen."
-   },
-   {
-    "q": "How do you interpret a Tuberculin Skin Test (TST) result in an adult who received BCG vaccination in childhood?",
-    "a": "In BCG-vaccinated adults, an induration of ≥15 mm is generally considered positive, or ≥10 mm in high-risk groups (e.g., HIV-positive, close contacts). However, BCG vaccination can cause a false-positive TST, so a positive result needs careful interpretation, often requiring confirmation with an Interferon-Gamma Release Assay (IGRA) if available, especially in low-prevalence settings."
-   },
-   {
-    "q": "What are the key differences in managing TB in a patient co-infected with HIV?",
-    "a": "HIV co-infection increases the risk of active TB, extrapulmonary TB, and drug resistance. Treatment involves standard anti-TB drugs, but drug-drug interactions (especially between rifampicin and certain antiretrovirals) must be managed. ART should be initiated as soon as possible after starting TB treatment, typically within 2-8 weeks, depending on CD4 count and clinical status. Paradoxical TB-IRIS is also a concern."
-   },
-   {
-    "q": "When is pyrazinamide generally considered acceptable for TB treatment in pregnancy?",
-    "a": "Pyrazinamide is generally considered acceptable and recommended in pregnancy for TB treatment by WHO and many national guidelines, especially in settings with high TB burden. The benefits of adequate TB treatment outweigh the theoretical risks, as untreated TB poses significant risks to both mother and fetus."
-   },
-   {
-    "q": "What are the options for treating latent tuberculosis infection (LTBI)?",
-    "a": "Treatment options for LTBI include isoniazid monotherapy for 6 or 9 months, or shorter regimens like isoniazid and rifapentine once weekly for 3 months (3HP), or rifampicin daily for 4 months (4R). The choice depends on patient factors, drug interactions, and local guidelines."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 35-year-old male presents with a 3-month history of cough, fever, and weight loss. Sputum smear microscopy is positive for acid-fast bacilli. A GeneXpert MTB/RIF assay is performed and detects Mycobacterium tuberculosis DNA but shows no rifampicin resistance. Which of the following is the most appropriate initial treatment regimen?",
-    "o": [
-     "Isoniazid monotherapy for 9 months.",
-     "Isoniazid and rifampicin for 6 months.",
-     "Isoniazid, rifampicin, pyrazinamide, and ethambutol for 2 months, followed by isoniazid and rifampicin for 4 months.",
-     "A regimen including second-line injectable agents."
-    ],
-    "a": 2,
-    "e": "The GeneXpert result indicates drug-susceptible TB. The standard initial treatment for drug-susceptible pulmonary TB is a 6-month regimen, starting with an intensive phase of isoniazid, rifampicin, pyrazinamide, and ethambutol for 2 months, followed by a continuation phase of isoniazid and rifampicin for 4 months."
-   },
-   {
-    "q": "A 28-year-old pregnant woman in her second trimester is diagnosed with drug-susceptible pulmonary TB. She has no known drug allergies. Which of the following anti-TB drugs should be used with caution or avoided if possible during pregnancy?",
-    "o": [
-     "Streptomycin",
-     "Rifampicin",
-     "Pyrazinamide",
-     "Isoniazid"
-    ],
-    "a": 0,
-    "e": "Streptomycin is an aminoglycoside and is contraindicated in pregnancy due to its ototoxic effects on the fetus. Isoniazid, rifampicin, and pyrazinamide are generally considered safe and recommended for use in pregnancy for drug-susceptible TB."
-   },
-   {
-    "q": "A 50-year-old patient on the intensive phase of TB treatment (RIPE) develops peripheral neuropathy. Which drug is the most likely cause?",
-    "o": [
-     "Rifampicin",
-     "Isoniazid",
-     "Pyrazinamide",
-     "Ethambutol"
-    ],
-    "a": 1,
-    "e": "Isoniazid is a common cause of peripheral neuropathy due to interference with pyridoxine (Vitamin B6) metabolism. Pyridoxine supplementation is often given concurrently to prevent this side effect."
-   },
-   {
-    "q": "A 40-year-old HIV-positive patient is diagnosed with pulmonary TB. His CD4 count is 150 cells/mm³. He is currently not on antiretroviral therapy (ART). When should ART be initiated?",
-    "o": [
-     "Immediately, concurrently with TB treatment.",
-     "Within 2-8 weeks of starting TB treatment.",
-     "After completing the 6-month TB treatment regimen.",
-     "Only if his CD4 count drops below 50 cells/mm³."
-    ],
-    "a": 1,
-    "e": "For HIV-positive patients with TB, ART should be initiated as soon as possible after starting TB treatment, typically within 2-8 weeks, to reduce mortality and morbidity. Early ART (within 2 weeks) is recommended for those with very low CD4 counts (<50 cells/mm³)."
-   },
-   {
-    "q": "Which of the following statements about Mycobacterium tuberculosis is FALSE?",
-    "o": [
-     "It is an obligate aerobe.",
-     "It is transmitted via airborne droplet nuclei.",
-     "Its cell wall contains mycolic acids.",
-     "It has a rapid generation time, allowing for quick culture results."
-    ],
-    "a": 3,
-    "e": "Mycobacterium tuberculosis is a slow-growing organism with a long generation time, typically requiring 2-3 weeks or more for visible growth on solid media, not a rapid generation time."
-   },
-   {
-    "q": "A patient with suspected extrapulmonary TB (e.g., TB lymphadenitis) has negative sputum smears. Which diagnostic approach is most appropriate?",
-    "o": [
-     "Repeat sputum smears weekly for 3 months.",
-     "Start empirical anti-TB treatment immediately.",
-     "Obtain a tissue biopsy or aspirate from the affected site for histology, culture, and molecular testing.",
-     "Perform a Tuberculin Skin Test (TST) and base diagnosis solely on the result."
-    ],
-    "a": 2,
-    "e": "For extrapulmonary TB, direct sampling of the affected site (e.g., lymph node biopsy/aspirate) for histopathology, mycobacterial culture, and molecular tests (like GeneXpert) is crucial for definitive diagnosis, as sputum smears are often negative."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 45-year-old male presents to a rural clinic with a 4-month history of productive cough, intermittent fever, night sweats, and significant weight loss. He reports living in a crowded household. On examination, he is cachectic, and lung auscultation reveals crackles in the right upper lobe. Sputum smear microscopy is performed and is positive for acid-fast bacilli.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis, and what further investigation is immediately indicated to guide treatment?",
-      "a": "The most likely diagnosis is active pulmonary tuberculosis. Given the positive sputum smear, the next immediate investigation should be a rapid molecular test like GeneXpert MTB/RIF on the sputum sample to confirm M. tuberculosis and simultaneously detect rifampicin resistance, which is critical for guiding the initial treatment regimen."
-     },
-     {
-      "q": "Outline the initial management steps for this patient, assuming drug-susceptible TB.",
-      "a": "Initial management involves starting the standard first-line anti-TB regimen (RIPE: Isoniazid, Rifampicin, Pyrazinamide, Ethambutol) for the intensive phase. Provide patient education on adherence, side effects, and infection control. Initiate contact tracing for household members. Nutritional support and counselling are also important given his weight loss."
-     },
-     {
-      "q": "What advice would you give the patient regarding preventing transmission to his household contacts?",
-      "a": "Advise the patient to cover his mouth and nose when coughing or sneezing, ideally with a tissue that is then disposed of properly. He should avoid crowded indoor spaces, sleep in a separate, well-ventilated room if possible, and adhere strictly to his medication regimen, as effective treatment rapidly reduces infectivity. Encourage household contacts to be screened for TB."
-     }
-    ]
-   },
-   {
-    "v": "A 30-year-old female, known to be HIV-positive with a CD4 count of 200 cells/mm³, is diagnosed with tuberculous meningitis. She has just started the intensive phase of anti-TB treatment (RIPE). Two weeks later, she develops worsening headache, new focal neurological deficits, and a paradoxical increase in meningeal inflammation on repeat imaging, despite good adherence to TB drugs.",
-    "qs": [
-     {
-      "q": "What is the most likely explanation for her worsening clinical picture?",
-      "a": "The most likely explanation is a paradoxical TB-associated Immune Reconstitution Inflammatory Syndrome (TB-IRIS). This occurs when the recovering immune system, often after starting ART (or even effective TB treatment alone in some cases), mounts an exaggerated inflammatory response to residual or dead mycobacterial antigens, leading to worsening symptoms or new lesions."
-     },
-     {
-      "q": "How would you manage this patient's current condition?",
-      "a": "Management involves continuing anti-TB treatment. For severe paradoxical TB-IRIS, corticosteroids (e.g., prednisolone) are often indicated to reduce inflammation. Close monitoring for intracranial pressure and neurological status is essential. ART should be initiated or continued, as stopping it is generally not recommended for IRIS."
-     },
-     {
-      "q": "When should ART be initiated in this patient, considering her diagnosis of tuberculous meningitis?",
-      "a": "For HIV-positive patients with TB meningitis, ART initiation should be delayed slightly compared to pulmonary TB, typically 4-8 weeks after starting TB treatment, to reduce the risk of severe paradoxical TB-IRIS and its associated morbidity and mortality. However, it should not be delayed excessively."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Stating that the threshold for stopping isoniazid or pyrazinamide due to hepatotoxicity is >5x ULN in all cases; the correct threshold is >3x ULN with symptoms or >5x ULN in asymptomatic patients.",
-   "Recommending a Class II biosafety cabinet for M. tuberculosis culture work without specifying BSL-3 containment or a Class III cabinet, which is insufficient for preventing aerosol transmission.",
-   "Interpreting a TST induration of ≥10 mm as definitively positive for TB infection in all BCG-vaccinated adults, without considering the higher cut-off (≥15 mm) or the need for IGRA in certain contexts.",
-   "Stating that pyrazinamide is contraindicated or should be avoided in pregnancy for TB treatment; it is generally considered acceptable and recommended by WHO and many national guidelines.",
-   "Assuming isoniazid monotherapy is the only or always preferred treatment for latent TB, neglecting other recommended regimens like 3HP or 4R.",
-   "Confusing the classification of drug resistance, e.g., calling rifampicin-resistant TB (RR-TB) as MDR-TB when isoniazid susceptibility is present.",
-   "Underestimating the time required for M. tuberculosis culture results, often stating a few days instead of 2-3 weeks or more.",
-   "Failing to consider drug-drug interactions, especially between rifampicin and antiretrovirals, when managing HIV-TB co-infection."
-  ],
-  "exam": [
-   "A laboratory technician is handling a culture of Mycobacterium tuberculosis. Which specific safety precaution is most critical to prevent aerosol transmission from the culture? — Work must be performed in a certified Class III biosafety cabinet or a Class II biosafety cabinet within a BSL-3 facility. All manipulations must be under negative pressure to contain aerosols, and appropriate personal protective equipment (PPE) including N95 respirators should be worn.",
-   "Which of the following best describes the main way Mycobacterium tuberculosis is transmitted between people? — Mycobacterium tuberculosis is primarily transmitted via airborne droplets (droplet nuclei) generated when an infectious person coughs, sneezes, speaks, or sings. These small particles can remain suspended in the air for extended periods and be inhaled by others.",
-   "Sputum collected from an 8-year-old child presenting with chronic cough and weight loss undergoes diagnostic microscopy. The cell wall of Mycobacterium tuberculosis contains high concentrations of mycolic acids. Which microscopic technique is most appropriate for visualizing this organism? — The Ziehl-Neelsen (ZN) stain, also known as acid-fast staining, is most appropriate. The high mycolic acid content in the cell wall makes M. tuberculosis resistant to decolorization by acid-alcohol, allowing it to retain the carbol fuchsin stain and appear red against a blue background.",
-   "A 15-year-old adolescent who successfully completed a 6-month regimen for pulmonary tuberculosis 2 years ago presents with recurrent fever, night sweats, and a new cavitary lung lesion. Sputum culture is positive for Mycobacterium tuberculosis. What is the most likely explanation for this presentation? — This presentation is most likely due to reactivation of latent tuberculosis infection. Despite successful treatment, some bacilli can persist in a dormant state, and immunosuppression or other factors can lead to their reactivation years later, causing active disease.",
-   "Sputum culture shows Mycobacterium tuberculosis resistant to rifampicin but susceptible to isoniazid. How is this resistance pattern classified? — This resistance pattern is classified as rifampicin-resistant TB (RR-TB). If resistance to isoniazid were also present, it would be classified as multidrug-resistant TB (MDR-TB).",
-   "Which rapid test detects Mycobacterium tuberculosis DNA and simultaneously identifies rifampicin resistance? — The GeneXpert MTB/RIF assay is a rapid, automated, cartridge-based nucleic acid amplification test that detects M. tuberculosis DNA and simultaneously identifies mutations associated with rifampicin resistance.",
-   "A laboratory technician handles a sample of Mycobacterium tuberculosis. Which specific safety precaution is most critical due to the organism's resistance to drying? — Due to its resistance to drying and ability to remain viable in aerosols for extended periods, strict adherence to BSL-3 containment practices is critical. This includes working in a Class III or Class II biosafety cabinet within a BSL-3 facility and using appropriate respiratory protection.",
-   "What proportion of individuals infected with Mycobacterium tuberculosis will develop active TB disease at some point in their lives? — Approximately 5-10% of individuals infected with Mycobacterium tuberculosis will develop active TB disease at some point in their lives. The risk is significantly higher in immunocompromised individuals, such as those with HIV.",
-   "Discuss the aetiology and the specific mycobacterial species that comprise the Mycobacterium tuberculosis complex. — The aetiological agent of tuberculosis is primarily Mycobacterium tuberculosis. The Mycobacterium tuberculosis complex (MTBC) comprises several closely related species that can cause TB in humans and animals, including M. tuberculosis (the most common cause), M. bovis, M. africanum, M. microti, M. canettii, M. caprae, and M. pinnipedii.",
-   "Outline the pathophysiology of primary tuberculosis infection following the inhalation of Mycobacterium tuberculosis. — Following inhalation, M. tuberculosis bacilli reach the alveoli, where they are phagocytosed by alveolar macrophages. The bacilli survive and multiply within these macrophages, leading to a primary lesion (Ghon focus). Lymphatic spread to regional lymph nodes forms the Ghon complex. In most immunocompetent individuals, a cell-mediated immune response contains the infection, forming granulomas and leading to latent TB. In some, particularly children or immunocompromised individuals, primary progressive disease can occur.",
-   "Describe the mode of spread and transmission of Mycobacterium tuberculosis. — M. tuberculosis spreads exclusively from person to person through the air. When an individual with active pulmonary TB coughs, sneezes, speaks, or sings, they expel tiny droplet nuclei containing the bacilli. These nuclei can remain suspended in the air for hours and be inhaled by susceptible individuals, leading to infection.",
-   "What are the general characteristics of Mycobacterium tuberculosis as a microorganism? — M. tuberculosis is a non-motile, non-spore-forming, obligate aerobic, rod-shaped bacterium. It is characterized by a unique waxy cell wall rich in mycolic acids, making it acid-fast and contributing to its resistance to desiccation, disinfectants, and many antibiotics. It is a slow-growing organism with a long generation time, requiring specialized culture media and prolonged incubation.",
-   "A patient on TB treatment develops jaundice and dark urine. What is your immediate management step regarding their anti-TB drugs? — Immediately stop all hepatotoxic anti-TB drugs (isoniazid, rifampicin, pyrazinamide). Assess liver function tests (LFTs). If transaminases are >3x ULN with symptoms or >5x ULN asymptomatic, these drugs must be withheld. Reintroduce drugs cautiously one by one after LFTs normalize, or switch to a less hepatotoxic regimen.",
-   "How do you interpret a Tuberculin Skin Test (TST) result in an adult who received BCG vaccination in childhood? — In BCG-vaccinated adults, an induration of ≥15 mm is generally considered positive, or ≥10 mm in high-risk groups (e.g., HIV-positive, close contacts). However, BCG vaccination can cause a false-positive TST, so a positive result needs careful interpretation, often requiring confirmation with an Interferon-Gamma Release Assay (IGRA) if available, especially in low-prevalence settings."
-  ],
-  "model": "gemini-2.5-flash",
-  "generatedAt": "2026-11-14",
-  "checked": "2026-11-14",
-  "trimmed": 4
- }
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

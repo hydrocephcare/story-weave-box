@@ -1,202 +1,463 @@
 {
  "medical": true,
+ "clinicalScope": "Interstitial lung disease in adults presenting to East African hospitals",
  "title": "Interstitial Lung Disease",
  "subject": "Medicine",
- "summary": "A group of >200 disorders causing inflammation or fibrosis of the lung interstitium, presenting with dry cough and dyspnoea. Diagnosis relies on history, exam, imaging and limited tests, often in low‑resource settings.",
+ "summary": "Interstitial lung disease means inflammation or scarring of the lung tissue between the air sacs. It causes breathlessness on exertion, a dry cough and crackles. Lung tests show a restrictive pattern with reduced gas transfer.",
  "aka": [
-  "Diffuse Parenchymal Lung Disease"
+  "Diffuse parenchymal lung disease"
+ ],
+ "glance": [
+  {
+   "a": "Core feature",
+   "b": "Progressive exertional breathlessness with dry cough"
+  },
+  {
+   "a": "Key sign",
+   "b": "Fine end-inspiratory crackles, sometimes clubbing"
+  },
+  {
+   "a": "Key test",
+   "b": "High-resolution CT of the chest"
+  },
+  {
+   "a": "Lung pattern",
+   "b": "Restriction with reduced diffusing capacity"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "ILD refers to any disease that primarily involves the lung interstitium, leading to impaired gas exchange. Diagnosis requires a compatible clinical picture, exclusion of alternative causes, and evidence of interstitial involvement on imaging or pathology.",
+   "h": "Definition and classification",
+   "p": "Interstitial lung diseases are more than 200 disorders causing inflammation and/or fibrosis of the lung interstitium, the tissue around alveoli, airways and vessels. They are grouped by known cause, associated disease or unknown cause.",
    "b": [
-    "Dry, persistent cough and progressive dyspnoea are typical.",
-    "Chest X‑ray showing reticular pattern or honey‑comb in advanced disease.",
-    "High‑resolution CT (HRCT) is the gold standard; look for ground‑glass opacities, reticulation, traction bronchiectasis."
+    "Interstitium means the supportive tissue between air sacs and around small airways and blood vessels.",
+    "Fibrosis is permanent scar formation that thickens alveolar walls and stiffens the lung.",
+    "Known causes include drugs, radiation, occupational dusts and connective tissue diseases.",
+    "Idiopathic pulmonary fibrosis is a specific progressive fibrosing interstitial pneumonia.",
+    "Nonspecific interstitial pneumonia often occurs with connective tissue disease.",
+    "Hypersensitivity pneumonitis follows repeated inhalation of organic antigens."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "ILD affects adults more than children and occurs worldwide. Exact community figures for Kenya and East Africa are not reliably established.",
+   "b": [
+    "Older adults are most commonly affected, especially for idiopathic pulmonary fibrosis.",
+    "Men and women may be affected differently depending on the specific subtype.",
+    "Post-tuberculosis lung damage is an important cause in high tuberculosis burden settings.",
+    "Biomass fuel smoke from indoor cooking is a common exposure in rural East African households.",
+    "Occupational dust exposure occurs in mining, quarrying, construction and agriculture.",
+    "HIV-associated lung disease can mimic or coexist with interstitial lung disease."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are environmental, occupational, drug-related, autoimmune, infectious or idiopathic. Identifying the cause guides prognosis and management.",
+   "b": [
+    "Silica, asbestos, coal dust and organic dusts can cause inflammation and fibrosis.",
+    "Amiodarone, methotrexate, nitrofurantoin and some chemotherapy drugs may injure the lung.",
+    "Rheumatoid arthritis, systemic sclerosis and Sjogren syndrome are associated with ILD.",
+    "Smoking increases risk, particularly for idiopathic pulmonary fibrosis and desquamative interstitial pneumonia.",
+    "Repeated exposure to mouldy hay, bird droppings or humidifier contaminants causes hypersensitivity pneumonitis.",
+    "Family history suggests genetic susceptibility in some forms of pulmonary fibrosis."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Injury to alveolar epithelium triggers inflammation, fibroblast activation and extracellular matrix deposition. Progressive fibrosis distorts architecture, reduces compliance and impairs gas exchange.",
+   "b": [
+    "Alveolar epithelial injury releases cytokines that recruit inflammatory cells into the interstitium.",
+    "Fibroblasts transform into myofibroblasts and secrete collagen, thickening alveolar walls.",
+    "Lung compliance falls, so greater effort is needed to inflate the lungs during inspiration.",
+    "Reduced alveolar capillary surface lowers oxygen transfer, causing exertional hypoxaemia.",
+    "Ventilation-perfusion mismatch contributes to breathlessness and reduced exercise tolerance.",
+    "Fine crackles occur when fibrotic alveoli snap open during early inspiration."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Interstitial lung disease (ILD) comprises disorders that damage the lung interstitium, the tissue supporting alveoli and small vessels. Both inflammation and fibrosis alter lung architecture.",
+   "b": [
+    "Grossly the lungs appear firm, heavy, with a rubbery texture and diffuse pale or reticulated surface.",
+    "Microscopically there is thickened alveolar septa with lymphocytes, plasma cells, or fibroblastic foci depending on the subtype.",
+    "Usual interstitial pneumonia shows temporal heterogeneity with alternating normal, inflamed, and fibrotic zones.",
+    "Nonspecific interstitial pneumonia displays uniform interstitial inflammation without honey‑comb change.",
+    "Desquamative interstitial pneumonia contains abundant macrophages filling alveolar spaces.",
+    "Fibrotic sarcoidosis shows non‑caseating granulomas surrounded by fibrosis."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients with ILD present with progressive breathlessness and a dry cough, reflecting loss of lung compliance and gas‑exchange surface.",
+   "b": [
+    "Exertional dyspnoea is the earliest symptom, often worsening over months.",
+    "Dry, non‑productive cough persists despite bronchodilator therapy.",
+    "Fine, end‑inspiratory crackles (“Velcro” sounds) heard at lung bases.",
+    "Clubbing of fingers may develop in chronic fibrotic forms.",
+    "Weight loss and fatigue are common systemic effects.",
+    "Exercise intolerance is evident on a six‑minute walk test with early desaturation."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history and physical exam help differentiate ILD from obstructive or infectious lung disease.",
+   "b": [
+    "Ask about occupational exposures (silica, asbestos), bird handling, or drug history (e.g., amiodarone).",
+    "Enquire about connective‑tissue disease symptoms such as Raynaud’s or joint pain.",
+    "Note chronicity; symptoms lasting >3 months suggest interstitial process.",
+    "Inspect for digital clubbing and cyanosis of lips.",
+    "Auscultate for bilateral basal crackles that persist on repeat exams.",
+    "Observe for signs of right‑heart strain: peripheral edema, jugular venous distension."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnostic work‑up combines functional testing, imaging, and targeted laboratory studies to confirm ILD and identify its cause.",
+   "b": [
+    "Pulmonary function tests show a restrictive pattern with reduced total lung capacity and diffusing capacity for carbon monoxide (DLCO).",
+    "Chest X‑ray may reveal bilateral reticular opacities but lacks sensitivity for early disease.",
+    "High‑resolution CT (HRCT) characterises patterns: ground‑glass, reticulation, honey‑comb indicating fibrosis.",
+    "Bronchoalveolar lavage cell count helps differentiate inflammatory from fibrotic processes.",
+    "Serologic panels screen for connective‑tissue disease (ANA, RF, anti‑CCP).",
+    "Surgical lung biopsy is reserved for unclear cases to obtain definitive histology."
    ],
    "t": [
     {
+     "a": "Pulmonary function test",
+     "b": "Answers whether restriction is present; reduced TLC and reduced DLCO support ILD."
+    },
+    {
      "a": "Chest X‑ray",
-     "b": "Does the film show interstitial pattern? → Positive suggests ILD; normal does not exclude early disease."
+     "b": "Answers presence of bilateral reticular changes; positive suggests interstitial involvement but may miss early disease."
     },
     {
-     "a": "HRCT (if available)",
-     "b": "What pattern is present? → Ground‑glass = inflammation; reticulation/honey‑comb = fibrosis; guides management."
+     "a": "High‑resolution CT",
+     "b": "Answers pattern of lung injury; ground‑glass indicates active inflammation, honey‑comb indicates established fibrosis."
     },
     {
-     "a": "Spirometry",
-     "b": "Is there a restrictive defect? → Reduced FVC with normal or high FEV1/FVC supports ILD."
+     "a": "Bronchoalveolar lavage",
+     "b": "Answers cellular profile; lymphocytosis suggests hypersensitivity pneumonitis, neutrophilia suggests infection."
     },
     {
-     "a": "Basic labs (CBC, HIV, TB screen)",
-     "b": "Are there treatable triggers? → Positive HIV or TB directs specific therapy."
+     "a": "Autoimmune serology",
+     "b": "Answers underlying connective‑tissue disease; positive ANA or specific antibodies guide targeted therapy."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Interstitial lung disease is inflammation and/or fibrosis of the lung interstitium, the tissue around alveoli, airways and vessels. It causes progressive breathlessness and a dry cough.",
+   "b": [
+    "Infection: tuberculosis causes chronic cough, fever, weight loss and upper lobe infiltrates on chest X-ray.",
+    "COPD: chronic breathlessness with wheeze, productive cough and obstructive spirometry rather than restriction.",
+    "Heart failure: exertional dyspnoea with orthopnoea, raised jugular venous pressure and bilateral basal crackles.",
+    "Sarcoidosis: bilateral hilar lymphadenopathy, skin lesions and eye inflammation with restrictive lung disease.",
+    "Drug-induced lung disease: new respiratory symptoms after starting medicines such as amiodarone or nitrofurantoin.",
+    "Hypersensitivity pneumonitis: breathlessness after exposure to mouldy hay, bird droppings or other organic dusts."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by physiologic impairment and radiologic extent. The GAP index (Gender, Age, Physiology) is practical even without CT quantification.",
+   "p": "Severity is judged by symptoms, lung function, oxygen needs and extent of disease on high-resolution CT. There is no single universal staging system for all ILDs.",
    "b": [
-    "Stage I: FVC ≥ 80 % predicted, DLCO ≥ 55 % predicted.",
-    "Stage II: FVC 50‑79 %, DLCO 40‑54 %.",
-    "Stage III: FVC < 50 % or DLCO < 40 %."
-   ],
-   "t": [
-    {
-     "a": "FVC measurement",
-     "b": "How much lung volume is lost? → Guides prognosis and transplant referral."
-    },
-    {
-     "a": "DLCO",
-     "b": "Is gas transfer severely reduced? → Low DLCO predicts higher mortality."
-    }
+    "Mild: exertional breathlessness only, normal oxygen saturation and limited disease on HRCT.",
+    "Moderate: breathlessness on mild exertion, reduced transfer factor and desaturation on a six-minute walk test.",
+    "Severe: breathlessness at rest, resting oxygen saturation below 90 percent or need for supplemental oxygen.",
+    "Very severe: advanced fibrosis, pulmonary hypertension, cor pulmonale or respiratory failure requiring long-term oxygen.",
+    "Progression is assessed by fall in forced vital capacity, worsening diffusion capacity and increasing extent of fibrosis on repeat imaging."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African hospitals, the commonest triggers are infections and environmental exposures, followed by connective‑tissue disease and drug toxicity.",
+   "h": "Management, step by step",
+   "p": "First identify and remove the cause, then treat specific diseases such as idiopathic pulmonary fibrosis or sarcoidosis. Supportive care and oxygen are central in low-resource settings.",
    "b": [
-    "Post‑TB sequelae (fibrotic change after pulmonary TB).",
-    "HIV‑associated pneumocystis jirovecii pneumonia leading to organising pneumonia.",
-    "Silica dust from mining or stone‑cutting.",
-    "Chronic exposure to biomass smoke (cooking with firewood).",
-    "Drug‑induced (e.g., anti‑TB drugs, antiretrovirals, herbal remedies).",
-    "Autoimmune (systemic sclerosis, rheumatoid arthritis) – less common but important."
+    "Stop smoking and remove occupational or environmental exposures such as dusts, moulds and bird antigens.",
+    "Treat tuberculosis or other infections when present; evaluate for connective tissue disease and drug causes.",
+    "Use antifibrotic therapy for progressive idiopathic pulmonary fibrosis after specialist confirmation where available.",
+    "Give supplemental oxygen when resting saturation is below 90 percent or exertional desaturation occurs.",
+    "Refer for pulmonary rehabilitation, vaccination and early treatment of respiratory infections.",
+    "Consider lung transplantation referral for young patients with rapidly progressive disease and access to tertiary care."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients usually present with a dry, non‑productive cough and exertional dyspnoea. Early disease may have normal auscultation; later stages show fine “Velcro” crackles and digital clubbing.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antifibrotics slow fibrosis progression; corticosteroids treat inflammatory ILDs but are not standard for idiopathic pulmonary fibrosis. Oxygen treats hypoxaemia.",
    "b": [
-    "Cough: dry, persistent, worse at night.",
-    "Dyspnoea: progressive, limits walking > 100 m.",
-    "Auscultation: fine inspiratory crackles at bases.",
-    "Clubbing: present in > 30 % of chronic cases."
+    "Nintedanib: inhibits multiple tyrosine kinases involved in fibroblast growth; adverse effects include diarrhoea, liver enzyme rise and bleeding risk.",
+    "Pirfenidone: reduces fibroblast proliferation and collagen synthesis; adverse effects include rash, photosensitivity and gastrointestinal upset.",
+    "Corticosteroids: suppress inflammation and immune activity; adverse effects include hyperglycaemia, infection, osteoporosis and adrenal suppression.",
+    "Oxygen: corrects hypoxaemia and reduces pulmonary vascular strain; monitor saturation and avoid fire risk near flames.",
+    "Monitor liver enzymes for antifibrotics, blood glucose and bone health for corticosteroids, and oxygen saturation during therapy."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests that answer the key clinical questions while recognising limited resources.",
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Is there an interstitial pattern? → Positive supports ILD; normal does not rule out early disease."
-    },
-    {
-     "a": "HRCT (if possible)",
-     "b": "What is the radiologic pattern? → Guides specific diagnosis (e.g., organising pneumonia vs. usual interstitial pneumonia)."
-    },
-    {
-     "a": "Spirometry with DLCO",
-     "b": "What is the functional severity? → Restrictive defect with reduced DLCO confirms physiologic impact."
-    },
-    {
-     "a": "HIV test, TB GeneXpert",
-     "b": "Are treatable infections present? → Positive results direct antimicrobial therapy."
-    },
-    {
-     "a": "Autoimmune screen (ANA, RF) – if affordable",
-     "b": "Is a connective‑tissue disease driving ILD? → Positive results prompt rheumatology referral."
-    },
-    {
-     "a": "Bronchoscopy with BAL – only if severe and facilities exist",
-     "b": "Is there an infection or alveolar hemorrhage? → Guides targeted treatment."
-    }
+   "h": "Complications and red flags",
+   "p": "ILD can progress to permanent lung scarring and respiratory failure. Some patients develop pulmonary hypertension or cor pulmonale.",
+   "b": [
+    "Progressive fibrosis causes severe exertional dyspnoea and reduced oxygen transfer.",
+    "Pulmonary hypertension may develop from chronic low oxygen and vascular loss.",
+    "Right heart failure from lung disease is called cor pulmonale.",
+    "Acute exacerbation means sudden worsening of dyspnoea with new infiltrates.",
+    "Red flags include resting oxygen below 88%, syncope, and new confusion.",
+    "Clubbing and fine end-inspiratory crackles support advanced fibrotic disease."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify features that signal rapid progression or life‑threatening complications.",
+   "h": "Special groups",
+   "p": "Pregnancy increases physiological strain on the heart and lungs in ILD. Some ILD drugs harm the fetus or infant.",
    "b": [
-    "Rapid decline in FVC > 10 % in 3 months.",
-    "New onset hypoxaemia at rest (SpO₂ < 88 %).",
-    "Development of pulmonary hypertension (echo shows RV pressure > 35 mmHg).",
-    "Acute exacerbation: sudden worsening dyspnoea, new infiltrates."
+    "Pregnancy: dyspnoea worsens earlier; maternal hypoxia can harm the fetus.",
+    "Breastfeeding: avoid drugs excreted in milk that may harm the infant.",
+    "Newborns and children: rare ILD presents with failure to thrive and chronic cough.",
+    "Older people: higher risk of idiopathic pulmonary fibrosis and drug toxicity.",
+    "Kidney disease: adjust renally cleared immunosuppressants and monitor closely.",
+    "Liver disease: avoid hepatotoxic drugs and monitor liver enzymes regularly.",
+    "HIV: exclude opportunistic infections before starting immunosuppression."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying trigger, then provide anti‑fibrotic or anti‑inflammatory therapy and supportive care.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Avoiding known exposures can prevent some ILD. Prognosis depends on cause and rate of fibrosis.",
    "b": [
-    "Remove exposure (stop smoking, avoid silica, improve ventilation).",
-    "If post‑TB or infection: complete antimicrobial course.",
-    "Corticosteroids (prednisone) for organising pneumonia, hypersensitivity pneumonitis, or acute exacerbation – start high dose then taper.",
-    "Anti‑fibrotic agents (pirfenidone, nintedanib) where available; avoid if severe liver disease.",
-    "Vaccinate against influenza and pneumococcus.",
-    "Long‑term oxygen if PaO₂ < 55 mmHg or SpO₂ < 88 % on room air.",
-    "Pulmonary rehabilitation to improve exercise tolerance."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular monitoring detects progression early; prevention focuses on exposure control and vaccination.",
-   "b": [
-    "Clinic review every 3‑6 months with spirometry and symptom questionnaire.",
-    "Repeat HRCT only if clinical change suggests a new pattern.",
-    "Educate patients on avoiding biomass smoke and smoking cessation.",
-    "Screen household contacts for TB if post‑TB ILD."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that share cough and crackles can mislead clinicians.",
-   "b": [
-    "Chronic obstructive pulmonary disease – has productive cough, wheeze, and obstructive spirometry.",
-    "Congestive heart failure – presents with dyspnoea but has basal crackles, peripheral oedema, and elevated BNP.",
-    "Pulmonary tuberculosis – may have cavitary lesions and systemic symptoms; sputum positive."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Beware of false‑negative or non‑specific findings.",
-   "b": [
-    "Normal chest X‑ray early in disease; rely on HRCT if suspicion high.",
-    "Spirometry may appear normal if testing is poor; repeat if symptoms progress.",
-    "HIV test window period – repeat if recent exposure."
+    "Primary prevention: stop smoking and avoid dust, fumes, and organic antigens.",
+    "Secondary prevention: early HRCT and pulmonary function tests in high-risk workers.",
+    "Tertiary prevention: oxygen, pulmonary rehabilitation, and treat underlying cause.",
+    "Vaccination: give influenza and pneumococcal vaccines to reduce lung injury.",
+    "Screening: symptom review, spirometry, and diffusion capacity at set intervals.",
+    "Prognosis: idiopathic pulmonary fibrosis has poor survival; sarcoidosis often improves."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of breathlessness with SpO₂ < 88 % or new chest pain.",
-  "Rapid fall in lung function (>10 % FVC in 3 months).",
-  "Signs of right‑heart failure (ankle swelling, jugular venous distension)."
+  "New or rapidly worsening shortness of breath",
+  "Blue lips or finger tips",
+  "Chest pain",
+  "Coughing up blood",
+  "Fever with worsening cough",
+  "Fainting or severe dizziness",
+  "Swelling of the legs with breathlessness"
  ],
  "faq": [
   {
-   "q": "Why is the cough usually dry in ILD?",
-   "a": "Inflammation/fibrosis is in the interstitium, not the airways, so mucus production is minimal."
+   "q": "What is interstitial lung disease?",
+   "a": "A large group of disorders causing inflammation and/or scarring of the lung interstitium, the tissue around the air sacs, airways and blood vessels."
   },
   {
-   "q": "Can a patient with ILD live without oxygen?",
-   "a": "If resting SpO₂ stays ≥ 88 % and exercise desaturation is mild, long‑term oxygen may not be needed initially."
+   "q": "What are the common symptoms?",
+   "a": "Progressive breathlessness on exertion, dry cough, reduced exercise tolerance, fine crackles on breathing in and sometimes clubbing of the fingers."
   },
   {
-   "q": "Is bronchoscopy essential for diagnosis?",
-   "a": "Only when infection or malignancy is suspected and imaging is non‑diagnostic; otherwise HRCT plus clinical context is sufficient."
+   "q": "How is it confirmed?",
+   "a": "High-resolution CT of the chest is the key test; lung function usually shows a restrictive pattern with reduced lung volumes and gas transfer."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer with progressive dyspnoea and fine crackles – what is your next diagnostic step and why? — Obtain HRCT to characterise the interstitial pattern because chest X‑ray is often non‑specific.",
-  "A patient with known HIV presents with dry cough and new ground‑glass opacities – which reversible cause should you consider first? — Pneumocystis jirovecii pneumonia; treat with TMP‑SMX and reassess.",
-  "Why are corticosteroids contraindicated in usual interstitial pneumonia (UIP) pattern? — UIP is fibrotic; steroids have little benefit and increase infection risk.",
-  "What exposure history is most relevant in East African patients with ILD? — Silica dust from mining, biomass smoke from cooking, and post‑TB scarring.",
-  "How does the GAP index influence management decisions? — Higher GAP stage predicts mortality and may prompt early transplant referral or aggressive anti‑fibrotic therapy.",
-  "A patient on anti‑TB therapy develops acute dyspnoea and diffuse infiltrates – what drug toxicity should you suspect? — Rifampicin‑induced interstitial lung disease; stop the offending drug.",
-  "What are the red‑flag features indicating an acute exacerbation of ILD? — Rapid worsening dyspnoea, new bilateral infiltrates, and hypoxaemia without infection.",
-  "Explain why long‑term oxygen improves survival in ILD. — It corrects chronic hypoxaemia, reduces pulmonary hypertension, and improves exercise capacity."
+  "What is the typical clinical presentation of interstitial lung disease? — Progressive exertional dyspnoea, dry cough, fine end-inspiratory crackles, reduced exercise tolerance and sometimes clubbing.",
+  "Which imaging test best characterises interstitial lung disease? — High-resolution CT is more sensitive than chest X-ray and defines the pattern of disease.",
+  "What pulmonary function pattern is expected? — Restrictive pattern with reduced total lung capacity and reduced diffusing capacity for carbon monoxide.",
+  "What does clubbing suggest in a patient with breathlessness? — It may indicate chronic lung disease such as interstitial lung disease or bronchiectasis.",
+  "Why is a detailed occupational and drug history important? — Exposures and medications can cause or worsen interstitial lung disease and may be avoidable.",
+  "When should a patient with interstitial lung disease seek urgent care? — Rapidly worsening breathlessness, blue lips, chest pain, coughing blood, fever with worsening cough, fainting or leg swelling with breathlessness.",
+  "How does interstitial lung disease differ from COPD? — ILD causes restriction and reduced gas transfer, while COPD causes airflow obstruction and hyperinflation.",
+  "What is the role of bronchoscopy with biopsy? — It helps exclude infection and malignancy and may support diagnosis when imaging is unclear.",
+  "Why should oxygen be used cautiously in some fibrotic lung diseases? — Unmonitored high-flow oxygen can cause carbon dioxide retention in patients with chronic respiratory failure.",
+  "What complications should be monitored? — Pulmonary hypertension, respiratory failure, cor pulmonale and acute exacerbations."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old farmer presents with progressive dyspnoea, dry cough and fine end‑inspiratory crackles. HRCT shows subpleural basal reticulation with honeycombing. Which pathophysiologic process is most responsible for these findings?",
+   "o": [
+    "Alveolar hemorrhage",
+    "Bronchiolar obstruction",
+    "Pulmonary vascular thrombosis",
+    "Fibroblast proliferation with collagen deposition",
+    "Airway smooth‑muscle hypertrophy"
+   ],
+   "a": 3,
+   "e": "Fibroblast proliferation with collagen deposition drives the fibrotic remodeling seen as honeycombing. Alveolar hemorrhage causes diffuse infiltrates, not honeycombing. Bronchiolar obstruction produces mosaic attenuation. Pulmonary vascular thrombosis leads to infarcts. Airway smooth‑muscle hypertrophy is characteristic of asthma."
+  },
+  {
+   "q": "A 60‑year‑old non‑smoker with rheumatoid arthritis develops exertional dyspnoea. Pulmonary function tests show reduced TLC and DLCO with a normal FEV1/FVC ratio. Which pattern does this represent?",
+   "o": [
+    "Obstructive",
+    "Mixed obstructive‑restrictive",
+    "Normal",
+    "Restrictive",
+    "Fixed upper airway obstruction"
+   ],
+   "a": 3,
+   "e": "Reduced TLC and DLCO with a normal FEV1/FVC ratio defines a restrictive pattern, typical of ILD. Obstructive patterns show a reduced ratio. Mixed patterns have abnormalities in both. Normal tests are unlikely with symptoms. Fixed upper airway obstruction shows flow‑volume loop flattening."
+  },
+  {
+   "q": "In a low‑resource hospital, which investigation is most sensitive for detecting early interstitial lung disease when chest X‑ray is normal?",
+   "o": [
+    "Spirometry",
+    "Bronchoscopy with lavage",
+    "High‑resolution CT",
+    "Six‑minute walk test",
+    "Echocardiography"
+   ],
+   "a": 2,
+   "e": "High‑resolution CT is the most sensitive imaging modality for early ILD, revealing subtle ground‑glass changes missed on plain radiograph. Spirometry may be normal early. Bronchoscopy is invasive and not first‑line. Six‑minute walk assesses functional limitation. Echocardiography evaluates cardiac causes."
+  },
+  {
+   "q": "A patient with known systemic sclerosis presents with new onset dyspnoea. Which serologic test, if positive, supports a diagnosis of an associated interstitial lung disease rather than pulmonary arterial hypertension?",
+   "o": [
+    "Anti‑centromere antibody",
+    "Anti‑Scl‑70 (topoisomerase I) antibody",
+    "Anti‑Ro/SSA antibody",
+    "Anti‑CCP antibody",
+    "Anti‑MPO antibody"
+   ],
+   "a": 1,
+   "e": "Anti‑Scl‑70 antibodies are linked to diffuse systemic sclerosis and a higher risk of ILD. Anti‑centromere is associated with limited disease and PAH. Anti‑Ro/SSA relates to Sjögren’s. Anti‑CCP indicates rheumatoid arthritis. Anti‑MPO is seen in vasculitis."
+  },
+  {
+   "q": "During evaluation of ILD, a bronchoalveolar lavage shows a lymphocyte count of 45 %. Which ILD subtype is this most characteristic of?",
+   "o": [
+    "Usual interstitial pneumonia",
+    "Cryptogenic organizing pneumonia",
+    "Hypersensitivity pneumonitis",
+    "Idiopathic pulmonary fibrosis",
+    "Silicosis"
+   ],
+   "a": 2,
+   "e": "A lymphocyte‑predominant BAL (>40 %) is typical of hypersensitivity pneumonitis. Usual interstitial pneumonia and idiopathic pulmonary fibrosis show neutrophil predominance. Cryptogenic organizing pneumonia shows mixed cells. Silicosis shows macrophage accumulation."
+  },
+  {
+   "q": "A 55‑year‑old man with progressive ILD is evaluated for lung transplantation. Which HRCT finding is an absolute contraindication to transplantation?",
+   "o": [
+    "Limited basal reticulation",
+    "Extensive honeycombing involving >80 % of lung fields",
+    "Isolated ground‑glass opacities",
+    "Mild traction bronchiectasis",
+    "Small pleural effusion"
+   ],
+   "a": 1,
+   "e": "Extensive honeycombing involving >80 % of lung fields indicates irreversible end‑stage fibrosis, making transplantation unlikely to improve outcome. Limited reticulation, ground‑glass, mild traction bronchiectasis, or small effusions are not absolute contraindications."
+  },
+  {
+   "q": "A 52-year-old farmer has progressive exertional dyspnoea and dry cough for 10 months. Examination shows fine end-inspiratory crackles and clubbing. Chest X-ray shows bilateral reticular opacities. Which investigation best characterises the lung pattern?",
+   "o": [
+    "Spirometry",
+    "High-resolution CT chest",
+    "Bronchoscopy",
+    "Sputum culture",
+    "Echocardiogram"
+   ],
+   "a": 1,
+   "e": "HRCT is most sensitive for ILD patterns; spirometry only supports restriction, bronchoscopy and sputum culture are not first-line, echocardiography assesses pulmonary hypertension later."
+  },
+  {
+   "q": "A patient with established ILD develops worsening breathlessness and new bilateral infiltrates over 48 hours. Which complication should be suspected first?",
+   "o": [
+    "Pulmonary embolism",
+    "Acute exacerbation of ILD",
+    "Pneumothorax",
+    "Pleural effusion",
+    "Lung cancer"
+   ],
+   "a": 1,
+   "e": "Rapid deterioration with new infiltrates suggests acute exacerbation; pneumothorax causes unilateral pleuritic pain, effusion causes dullness, embolism and cancer are less typical."
+  },
+  {
+   "q": "A 30-year-old pregnant woman with newly diagnosed sarcoidosis-associated ILD needs treatment. Which drug class should generally be avoided in pregnancy?",
+   "o": [
+    "Glucocorticoids",
+    "Mycophenolate mofetil",
+    "Hydroxychloroquine",
+    "Azathioprine",
+    "Oxygen therapy"
+   ],
+   "a": 1,
+   "e": "Mycophenolate is teratogenic and avoided in pregnancy; glucocorticoids and azathioprine may be used when benefits outweigh risks, hydroxychloroquine is often continued."
+  },
+  {
+   "q": "A 60-year-old with idiopathic pulmonary fibrosis has severe resting hypoxaemia. Which supportive measure is most appropriate?",
+   "o": [
+    "Long-term oxygen therapy",
+    "High-dose antibiotics",
+    "Bronchodilators",
+    "Anticoagulation",
+    "Chest physiotherapy"
+   ],
+   "a": 0,
+   "e": "Oxygen treats hypoxaemia; antibiotics, bronchodilators, anticoagulation and physiotherapy are not standard unless a specific indication exists."
+  },
+  {
+   "q": "A 45-year-old with ILD and pulmonary hypertension develops right-sided heart failure. Which finding supports this complication?",
+   "o": [
+    "Raised jugular venous pressure",
+    "Fine end-inspiratory crackles",
+    "Wheeze",
+    "Fever",
+    "Haemoptysis"
+   ],
+   "a": 0,
+   "e": "Elevated JVP indicates right heart failure; crackles are ILD, wheeze suggests airway disease, fever and haemoptysis are not specific."
+  },
+  {
+   "q": "A 55-year-old with ILD is being assessed for lung transplantation. Which factor most strongly supports referral?",
+   "o": [
+    "Progressive dyspnoea despite treatment",
+    "Mild exertional symptoms",
+    "Normal DLCO",
+    "Isolated cough",
+    "Age over 70 years"
+   ],
+   "a": 0,
+   "e": "Progressive symptoms despite therapy indicate advanced disease and transplant evaluation; normal DLCO, mild symptoms or isolated cough do not."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 52-year-old farmer has progressive breathlessness on exertion and a dry cough for six months. Examination shows fine end-inspiratory crackles and clubbing. What is the likely diagnosis and what pulmonary function pattern is expected?",
+   "marks": 5,
+   "answer": "Likely interstitial lung disease. Expected pulmonary function pattern is restrictive, with reduced total lung capacity and reduced diffusing capacity for carbon monoxide."
+  },
+  {
+   "q": "Name three causes of interstitial lung disease suitable for a low-resource hospital list.",
+   "marks": 5,
+   "answer": "Connective tissue disease, drug-induced lung injury such as amiodarone or methotrexate, and occupational or environmental dust exposure. Idiopathic pulmonary fibrosis is another cause."
+  },
+  {
+   "q": "Which imaging test is most sensitive for characterising interstitial lung disease and what chest X-ray pattern may be seen?",
+   "marks": 5,
+   "answer": "High-resolution computed tomography is most sensitive. Chest X-ray may show bilateral reticular or reticulonodular opacities."
+  },
+  {
+   "q": "A patient with interstitial lung disease develops worsening breathlessness, fever and new infiltrates. What complication should be suspected and what is a key initial investigation?",
+   "marks": 5,
+   "answer": "Suspect acute exacerbation or superimposed infection. Key initial investigation is chest imaging, with oxygen saturation and respiratory rate assessment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss interstitial lung disease under causes, mechanism, clinical features, investigations, management and complications, with attention to low-resource settings.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Interstitial lung disease includes more than 200 disorders causing inflammation or fibrosis of the lung interstitium. Causes include connective tissue disease, drug injury, occupational or environmental dust exposure, hypersensitivity reactions, infections and idiopathic conditions such as idiopathic pulmonary fibrosis. In East African and low-resource hospitals, consider post-infectious lung disease, occupational exposures and drug-induced disease when the history supports them. **Mechanism (4 marks)** Injury to alveolar epithelium triggers inflammation in the interstitium. Persistent injury activates fibroblasts, leading to collagen deposition and fibrosis. Fibrosis thickens alveolar walls, reduces lung compliance and impairs gas exchange across the alveolar-capillary membrane. **Clinical features (4 marks)** Patients report progressive exertional dyspnoea and dry cough. Examination may reveal fine end-inspiratory crackles and sometimes clubbing. Exercise tolerance is reduced. Severe disease can cause hypoxaemia and signs of right heart strain. **Investigations (4 marks)** Pulse oximetry and chest X-ray are first-line tests in low-resource settings. Chest X-ray may show bilateral reticular or reticulonodular opacities. High-resolution computed tomography is more sensitive and characterises the pattern. Spirometry shows a restrictive pattern with reduced total lung capacity and reduced diffusing capacity for carbon monoxide when available. **Management (4 marks)** Remove the cause when identified, such as stopping a causative drug or avoiding dust exposure. Treat underlying connective tissue disease where possible. Provide oxygen for significant hypoxaemia and pulmonary rehabilitation where available. Refer for specialist assessment and consider antifibrotic therapy for idiopathic pulmonary fibrosis where accessible. **Complications (4 marks)** Complications include progressive respiratory failure, pulmonary hypertension, cor pulmonale and acute exacerbations with sudden clinical deterioration. Superimposed infection can worsen outcomes. Early recognition and supportive care are important in low-resource hospitals."
+  }
  ],
  "related": [
-  "Pulmonary fibrosis",
   "Sarcoidosis",
+  "Occupational lung disease",
+  "Idiopathic pulmonary fibrosis",
   "Hypersensitivity pneumonitis",
-  "Organising pneumonia",
+  "Connective tissue disease-associated ILD",
   "Pulmonary hypertension",
-  "Tuberculosis lung sequelae",
-  "Occupational lung disease"
+  "Bronchiectasis",
+  "COPD"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-29",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,150 +1,497 @@
 {
  "medical": true,
- "title": "Surgical Management of Infective Endocarditis",
+ "clinicalScope": "Surgical management of intestinal obstruction in East African hospitals",
+ "title": "Surgical Management of Intestinal Obstruction",
  "subject": "Surgery",
- "summary": "Surgical intervention in infective endocarditis is reserved for severe complications such as heart failure, uncontrolled infection, embolic risk, or mechanical obstruction. Early surgery improves survival in high‑risk patients.",
+ "summary": "Intestinal obstruction is a blockage that stops food and waste moving through the bowel. Surgery is needed when the bowel cannot be fixed with simple measures or when it is already damaged. The goal is to relieve the blockage and remove any dead bowel.",
  "aka": [
-  "IE surgery",
-  "Endocarditis surgery"
+  "Bowel obstruction",
+  "Intestinal blockage"
+ ],
+ "glance": [
+  {
+   "a": "Blockage type",
+   "b": "Mechanical obstruction is caused by a physical blockage; functional obstruction has no blockage."
+  },
+  {
+   "a": "Key sign",
+   "b": "High-pitched tinkling bowel sounds and abdominal distension are classic findings."
+  },
+  {
+   "a": "Red flag",
+   "b": "Absent bowel sounds and severe pain suggest bowel strangulation and imminent perforation."
+  },
+  {
+   "a": "Surgery goal",
+   "b": "Relieve obstruction, resect gangrenous bowel, and close the abdomen."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Infective endocarditis (IE) is infection of the endocardial surface, usually valves, confirmed by Duke criteria: major (positive blood cultures, echocardiographic evidence) and minor (predisposing conditions, fever, vascular phenomena).",
+   "h": "Definition and classification",
+   "p": "Intestinal obstruction is a mechanical or functional blockage of the bowel lumen that impedes passage of luminal contents. It is classified by level (small bowel vs large bowel), aetiology (adhesive, hernia, malignancy, volvulus), and severity (partial vs complete).",
    "b": [
-    "Major: 2 positive cultures or 1 culture + echo evidence",
-    "Minor: predisposing heart disease, fever >38°C, vascular/immune signs"
+    "Mechanical obstruction is caused by a physical blockage inside the bowel lumen.",
+    "Functional obstruction has no structural blockage but the bowel cannot move contents.",
+    "Small bowel obstruction is more common than large bowel obstruction in East Africa.",
+    "Complete obstruction prevents any passage of gas or stool, unlike partial obstruction.",
+    "Adhesions are the most common cause of mechanical obstruction in this region."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is gauged by clinical status and echocardiographic findings. The European Society of Cardiology (ESC) risk score classifies patients into low, moderate, high risk for mortality and surgical need.",
+   "h": "Epidemiology",
+   "p": "Obstruction occurs more frequently in low-resource settings due to high rates of untreated abdominal trauma and infections. In Kenya and East Africa, it is a leading cause of emergency abdominal surgery. The incidence is higher in rural areas due to delayed presentation.",
    "b": [
-    "Low risk: no heart failure, vegetation <10 mm, no emboli",
-    "High risk: heart failure, vegetation >10 mm, persistent infection"
+    "Adhesions are the most common cause of mechanical obstruction in this region.",
+    "Small bowel obstruction is more common than large bowel obstruction in East Africa.",
+    "High rates of untreated abdominal trauma and infections contribute to the burden.",
+    "Rural areas have higher incidence due to delayed presentation and limited access.",
+    "Obstruction is a leading cause of emergency abdominal surgery in these hospitals."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, common causative organisms are Staphylococcus aureus (especially MRSA), Streptococcus viridans, and Gram‑negative bacilli. HIV, TB, and malaria can predispose via immunosuppression.",
+   "h": "Aetiology and risk factors",
+   "p": "The aetiology is dominated by post-surgical adhesions, hernias, and intestinal malignancies. Risk factors include previous abdominal surgery, chronic constipation, and inflammatory bowel disease. In low-resource settings, trauma and perforated appendicitis are also significant contributors.",
    "b": [
-    "HIV, TB, malaria – increase susceptibility"
+    "Post-surgical adhesions are the most frequent cause of obstruction in this region.",
+    "Hernias, particularly inguinal and femoral, are common mechanical causes.",
+    "Intestinal malignancies, especially colorectal cancer, cause obstruction in older adults.",
+    "Chronic constipation and fecal impaction can lead to large bowel obstruction.",
+    "Trauma and perforated appendicitis contribute to obstruction in younger patients."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with fever, new or changing heart murmur, embolic phenomena (stroke, splenic infarct), and signs of heart failure (dyspnoea, oedema).",
+   "h": "Pathogenesis: how it develops",
+   "p": "Obstruction leads to proximal distension, increased intraluminal pressure, and reduced blood flow. This causes ischemia, bacterial translocation, and eventual perforation. The clinical signs evolve from early distension to late signs of peritonitis and sepsis as the bowel wall fails.",
    "b": [
-    "Heart failure – pulmonary oedema, peripheral oedema"
+    "Increased intraluminal pressure causes proximal bowel distension and pain.",
+    "Reduced blood flow leads to bowel wall ischemia and eventual gangrene.",
+    "Bacterial translocation from the lumen into the bloodstream causes sepsis.",
+    "Perforation results in free air under the diaphragm on X-ray.",
+    "Progression from distension to peritonitis marks the transition to severe obstruction."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations guide diagnosis and surgical timing. When tests are unavailable, clinical judgment and bedside echo are critical.",
+   "h": "Pathology and organ changes",
+   "p": "Intestinal obstruction means the bowel lumen is blocked, so contents, gas and fluid cannot pass normally. The bowel proximal to the blockage dilates while the distal segment collapses.",
+   "b": [
+    "Luminal blockage stops flow of intestinal contents, gas and fluid beyond the obstruction site.",
+    "Bowel proximal to the obstruction dilates; distal bowel decompresses and narrows.",
+    "Increased intraluminal pressure causes fluid accumulation, bowel wall oedema and reduced absorption.",
+    "Strangulation compromises blood supply, leading to mucosal ischemia, gangrene, perforation and peritonitis.",
+    "Organs affected: small intestine, large intestine, mesentery and peritoneal cavity.",
+    "Microscopy in strangulation shows congested mucosa, transmural necrosis and inflammatory exudate."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients typically present with abdominal pain, vomiting, inability to pass flatus or stool, and abdominal distension. Strangulation suggests peritonitis and is a surgical emergency.",
+   "b": [
+    "Colicky central abdominal pain that becomes constant if strangulation or peritonitis develops.",
+    "Vomiting is early and frequent in high small-bowel obstruction, late and faeculent in low or large-bowel obstruction.",
+    "Absolute constipation and failure to pass flatus suggest complete mechanical obstruction.",
+    "Progressive abdominal distension with visible peristalsis in thin patients or high obstruction.",
+    "Tenderness, guarding and rebound indicate peritonitis from strangulation or perforation.",
+    "Tachycardia, dehydration and shock may follow fluid loss and third-spacing into dilated bowel."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about prior abdominal surgery, hernias, Crohn disease, tumours and previous obstruction. Examine for hernias, masses, distension and peritoneal signs.",
+   "b": [
+    "Document onset, pain character, vomiting, last flatus or stool, and prior abdominal or pelvic operations.",
+    "Inspect for abdominal distension, visible peristalsis, surgical scars and hernial swellings.",
+    "Palpate for tenderness, masses and hernias in the inguinal, femoral and umbilical regions.",
+    "Auscultate for high-pitched tinkling sounds early or absent sounds late with peritonitis.",
+    "Percuss for tympany over dilated bowel; shifting dullness suggests ascites or perforation.",
+    "Look for dehydration, tachycardia, fever and signs of sepsis or shock."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Plain abdominal and chest X-rays are first-line; contrast studies or CT may clarify the level and cause. Blood tests assess dehydration, infection and strangulation.",
+   "b": [
+    "Standing abdominal X-ray shows multiple air-fluid levels in dilated small bowel loops.",
+    "Chest X-ray under either hemidiaphragm detects free intraperitoneal gas from perforation.",
+    "Blood tests guide resuscitation and detect sepsis, not the obstruction level itself.",
+    "CT identifies transition point, closed-loop obstruction, ischemia and alternative diagnoses.",
+    "Contrast enema or follow-through may localise colonic obstruction when X-ray is unclear.",
+    "Serial examination matters more than a single test when strangulation is suspected."
+   ],
    "t": [
     {
-     "a": "Blood cultures",
-     "b": "Positive cultures indicate active infection; negative may be due to prior antibiotics"
+     "a": "Abdominal X-ray",
+     "b": "Shows dilated bowel loops and air-fluid levels; multiple dilated small-bowel loops suggest obstruction, while a single large dilated loop suggests large-bowel obstruction."
     },
     {
-     "a": "Transthoracic echocardiography (TTE)",
-     "b": "Vegetation >10 mm or abscess = surgical indication"
+     "a": "Chest X-ray",
+     "b": "Looks for free subdiaphragmatic air indicating perforation; absence does not exclude perforation."
     },
     {
-     "a": "Transoesophageal echocardiography (TOE)",
-     "b": "If unavailable, repeat TTE or use clinical criteria"
+     "a": "Full blood count",
+     "b": "Raised white cell count supports strangulation or infection; haemoglobin may be low from chronic disease or blood loss."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Findings support heart failure or infection"
+     "a": "Urea and electrolytes",
+     "b": "Detects dehydration, renal impairment and electrolyte disturbance from vomiting and third-spacing."
     },
     {
-     "a": "CBC, ESR/CRP",
-     "b": "Elevated ESR/CRP support ongoing infection"
-    },
-    {
-     "a": "Renal function tests",
-     "b": "Impaired function may delay surgery"
+     "a": "Abdominal CT",
+     "b": "Defines obstruction level, transition point, cause and signs of ischemia or perforation when available."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications that mandate urgent surgery include refractory heart failure, uncontrolled infection, large vegetations, embolic events, and abscess formation.",
+   "h": "Differential diagnosis",
+   "p": "Intestinal obstruction means a blockage of the small or large bowel, stopping passage of intestinal contents. It may be mechanical, paralytic, or vascular, and can be partial or complete.",
    "b": [
-    "Abscess threatening rupture or causing conduction block"
+    "Adhesive bands after prior abdominal surgery are a common cause of small bowel obstruction.",
+    "Hernias can trap bowel and cause obstruction or strangulation.",
+    "Colorectal cancer often causes progressive large bowel obstruction.",
+    "Volvulus twists the bowel, seen with sigmoid or caecal volvulus.",
+    "Intussusception occurs when one bowel segment slides into another.",
+    "Paralytic ileus mimics obstruction but lacks a mechanical blockage."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management follows a stepwise approach: treat the infection, monitor, and decide on surgery based on risk stratification. Surgery is performed when the benefits outweigh operative risk.",
+   "h": "Severity and staging",
+   "p": "Severity depends on whether the bowel is strangulated, perforated, or causing peritonitis or shock. Early recognition guides urgent operative management.",
    "b": [
-    "Post‑op monitoring – repeat echo, renal function, infection markers"
+    "Simple obstruction has intact bowel viability without peritonitis.",
+    "Strangulation compromises blood supply and risks bowel necrosis.",
+    "Perforation allows intestinal contents into the peritoneal cavity.",
+    "Generalised peritonitis causes diffuse tenderness, guarding and rigidity.",
+    "Septic shock presents with hypotension, tachycardia and organ hypoperfusion.",
+    "Closed-loop obstruction can rapidly progress to ischaemia and gangrene."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Post‑operative follow‑up includes serial echocardiography, infection markers, and assessment of prosthetic valve function. Prevention focuses on dental hygiene, prophylaxis in high‑risk patients, and infection control.",
+   "h": "Management, step by step",
+   "p": "Initial care includes resuscitation, nil by mouth, nasogastric decompression, intravenous fluids and urgent surgical review. Operative management is required for strangulation, ischaemia, perforation, peritonitis or failed conservative treatment.",
    "b": [
-    "Hand hygiene and aseptic technique in hospitals"
+    "Keep the patient nil by mouth and insert a nasogastric tube for decompression.",
+    "Give intravenous fluids to restore circulating volume and correct electrolytes.",
+    "Insert a urinary catheter to monitor urine output hourly.",
+    "Obtain urgent surgical consultation and prepare theatre for emergency laparotomy.",
+    "Resect non-viable bowel and restore continuity when safe.",
+    "Treat underlying cause such as hernia repair or tumour resection."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Septic emboli from other sources, rheumatic heart disease, and non‑infectious valve vegetations (e.g., Libman–Sacks).",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support resuscitation and treat infection but do not replace surgery when indicated. Antibiotics cover bowel flora when perforation, peritonitis or strangulation is suspected.",
    "b": [
-    "Septic emboli from endovascular catheters – source differs"
+    "Broad-spectrum antibiotics act against aerobic and anaerobic intestinal organisms.",
+    "Intravenous crystalloids expand intravascular volume and correct electrolyte deficits.",
+    "Analgesics provide pain relief after assessment and surgical review.",
+    "Antiemetics reduce nausea and vomiting in selected patients.",
+    "Monitor urine output, electrolytes, renal function and signs of sepsis.",
+    "Avoid drugs that mask peritonitis before surgical evaluation."
+   ],
+   "t": [
+    {
+     "a": "Broad-spectrum intravenous antibiotics",
+     "b": "Covers bowel flora; start when perforation, peritonitis or strangulation is suspected."
+    },
+    {
+     "a": "Intravenous crystalloid fluids",
+     "b": "Restores circulating volume and corrects dehydration and electrolyte imbalance."
+    },
+    {
+     "a": "Nasogastric decompression",
+     "b": "Removes gastric and intestinal contents, reduces vomiting and aspiration risk."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Low‑grade fever may be missed; negative cultures can occur after antibiotics; TTE may miss small vegetations; ESR/CRP can be normal in early disease.",
+   "h": "Complications and red flags",
+   "p": "Intestinal obstruction can cut off blood supply to the bowel, causing tissue death and leakage into the abdomen. This is a surgical emergency that can quickly become fatal without operation.",
    "b": [
-    "ESR/CRP may be normal in early IE"
+    "Strangulation causes severe constant pain, vomiting, fever, tachycardia and peritonitis with guarding and rebound tenderness.",
+    "Bowel ischaemia or necrosis leads to gangrene, perforation and generalised peritonitis.",
+    "Closed-loop obstruction raises pressure rapidly and may strangulate even without a hernia.",
+    "Perforation causes free air under the diaphragm on an erect chest X-ray and diffuse abdominal tenderness.",
+    "Failure to pass flatus or stool with abdominal distension and high-pitched or absent bowel sounds suggests complete obstruction.",
+    "Red flags include bilious vomiting, blood in stool, absent bowel sounds and shock."
    ]
   },
   {
-   "h": "When to seek help",
-   "p": "Urgent referral to cardiothoracic surgery is required if any of the following develop.",
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older adults and people with kidney, liver or HIV disease need adapted assessment and care because obstruction can progress faster and hide typical signs.",
    "b": [
-    "Uncontrolled sepsis or septic shock"
+    "Pregnancy: enlarged uterus displaces bowel and masks peritonitis; obstetric and surgical teams must manage together.",
+    "Breastfeeding: continue unless the mother is too unwell or takes medicines unsafe for the infant.",
+    "Newborns and children: bilious vomiting and distension are emergencies; congenital atresia, malrotation and intussusception are common causes.",
+    "Older people: diverticular disease, tumours and volvulus are frequent; pain and distension may be reported late.",
+    "Kidney disease: vomiting and poor intake cause electrolyte imbalance and acute kidney injury; monitor urine output and potassium.",
+    "Liver disease: ascites and coagulopathy increase operative risk and can mimic or worsen abdominal distension.",
+    "HIV: immune suppression may cause atypical presentations and higher risk of infection after surgery."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early treatment prevents bowel death and death from sepsis or shock. Recovery depends on the cause, how quickly surgery occurs and whether the bowel was strangulated.",
+   "b": [
+    "Primary prevention: treat hernias early, avoid risky traditional remedies, and manage conditions that cause adhesions or tumours.",
+    "Secondary prevention: seek care early for vomiting, distension and failure to pass stool to prevent strangulation.",
+    "Tertiary prevention: after surgery, mobilise early, treat pain and watch for wound infection, anastomotic leak and recurrent obstruction.",
+    "Vaccination: routine childhood immunisation prevents infections that can complicate surgery, but no vaccine prevents obstruction itself.",
+    "Screening: no population screening exists; high-risk groups include people with prior abdominal surgery, hernias or colorectal cancer.",
+    "Public health: safe hernia repair, accessible emergency surgery and community education reduce mortality from obstructed bowel."
+   ],
+   "t": [
+    {
+     "a": "Erect chest X-ray",
+     "b": "Shows free air under the diaphragm if bowel has perforated."
+    },
+    {
+     "a": "Abdominal X-ray",
+     "b": "Shows dilated bowel loops and air-fluid levels; multiple dilated loops suggest obstruction."
+    },
+    {
+     "a": "Blood tests",
+     "b": "Check haemoglobin, white cell count, urea, creatinine and electrolytes; raised white cells and urea suggest sepsis or dehydration."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Severe abdominal pain",
+  "Persistent vomiting",
+  "Inability to pass stool or flatus",
+  "Abdominal distension",
+  "Fever",
+  "Signs of peritonitis such as rebound tenderness or guarding",
+  "Blood in stool"
+ ],
  "faq": [
   {
-   "q": "Why is early surgery recommended for large vegetations?",
-   "a": "Large vegetations (>10 mm) have a high embolic risk; early surgery removes the source and reduces mortality."
+   "q": "When is surgery indicated for intestinal obstruction?",
+   "a": "Surgery is indicated for strangulated obstruction, suspected bowel ischaemia or necrosis, perforation, generalised peritonitis, closed-loop obstruction with concerning features, complete obstruction requiring operative intervention, failure of an appropriate trial of conservative treatment, and certain causes requiring definitive surgical correction."
   },
   {
-   "q": "What if a patient cannot tolerate contrast for TOE?",
-   "a": "Use TTE repeatedly or rely on clinical criteria; surgery may still be indicated if other red flags are present."
+   "q": "What are warning signs of strangulation?",
+   "a": "Severe constant pain, peritoneal signs, fever, tachycardia, leukocytosis, blood in stool, and signs of shock."
   },
   {
-   "q": "Can antibiotics alone cure a large abscess?",
-   "a": "No; abscesses usually require drainage or valve replacement; antibiotics alone rarely eradicate the infection."
+   "q": "What should be done before surgery?",
+   "a": "Resuscitate with intravenous fluids, correct electrolyte abnormalities, insert a nasogastric tube, give broad-spectrum antimicrobials when perforation or strangulation is suspected, and obtain urgent surgical review."
   }
  ],
  "exam": [
-  "What is the first step in managing a patient with suspected IE who is haemodynamically unstable? — Stabilise with fluids and inotropes, start broad‑spectrum antibiotics, obtain cultures, and arrange urgent echo.",
-  "Which feature most strongly predicts the need for early surgery in IE? — Vegetation >10 mm or persistent emboli.",
-  "Why is vancomycin preferred over ceftriaxone in MRSA IE? — Vancomycin covers MRSA; ceftriaxone is ineffective against MRSA.",
-  "What is the significance of a new left bundle‑branch block in a patient with IE? — Indicates conduction system involvement, often due to abscess; warrants urgent surgery.",
-  "How would you manage a patient with IE who has renal failure and needs contrast‑enhanced imaging? — Avoid contrast; rely on TTE, clinical assessment, and non‑contrast CT if necessary.",
-  "In a low‑resource setting, how do you decide on surgery if TOE is unavailable? — Use TTE findings, clinical criteria (heart failure, emboli), and risk scores to guide surgical referral."
+  "What are the indications for early surgery in intestinal obstruction? — Strangulated obstruction, suspected bowel ischaemia or necrosis, perforation, generalised peritonitis, closed-loop obstruction with concerning features, complete obstruction requiring operative intervention, failure of an appropriate trial of conservative treatment, and certain causes requiring definitive surgical correction.",
+  "How does strangulated obstruction differ from simple obstruction? — Strangulation compromises blood supply to the bowel, risking ischaemia, necrosis, perforation, and peritonitis, whereas simple obstruction does not directly compromise blood flow.",
+  "What examination findings suggest peritonitis? — Generalised tenderness, rebound tenderness, guarding, rigidity, absent bowel sounds, and possible distension.",
+  "Why is a nasogastric tube used in intestinal obstruction? — It decompresses the stomach and proximal bowel, reduces vomiting, and lowers the risk of aspiration.",
+  "What imaging supports the diagnosis? — Abdominal X-ray showing dilated bowel loops and air-fluid levels; CT when the cause or complications are unclear.",
+  "When should specialist surgical referral be sought? — When the diagnosis is uncertain, when surgical management is contemplated, or when malignancy is suspected.",
+  "What initial resuscitation is required? — Intravenous fluids, electrolyte correction, urine output monitoring, and assessment of perfusion and vital signs.",
+  "Which antimicrobials are appropriate? — Broad-spectrum coverage when strangulation, perforation, or peritonitis is suspected, guided by local protocols and culture results.",
+  "What are the risks of delaying surgery in strangulated obstruction? — Bowel necrosis, perforation, sepsis, multiorgan failure, and death.",
+  "How is bowel viability assessed intraoperatively? — By colour, peristalsis, arterial pulsation, and bleeding from the serosal surface; non-viable bowel is resected.",
+  "What postoperative complications should be monitored? — Wound infection, anastomotic leak, intra-abdominal abscess, ileus, recurrent obstruction, and sepsis.",
+  "What is the role of conservative management? — It may be appropriate for selected partial or incomplete obstructions without strangulation, peritonitis, or failure to improve, with close monitoring and surgical reassessment."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with complete small bowel obstruction develops fever, tachycardia, rebound tenderness, and guarding. What is the most likely complication requiring urgent surgery?",
+   "o": [
+    "Strangulation",
+    "Adhesions",
+    "Paralytic ileus",
+    "Hernia",
+    "Volvulus"
+   ],
+   "a": 0,
+   "e": "Peritonitis indicates strangulated bowel with ischaemia or perforation; adhesions, ileus, hernia, and volvulus are causes rather than this complication."
+  },
+  {
+   "q": "Which finding best supports strangulated intestinal obstruction over simple obstruction?",
+   "o": [
+    "Constant severe pain with peritoneal signs",
+    "Intermittent colicky pain",
+    "Visible peristalsis",
+    "Abdominal distension",
+    "Vomiting"
+   ],
+   "a": 0,
+   "e": "Peritoneal signs suggest bowel necrosis; colic, peristalsis, distension, and vomiting occur in uncomplicated obstruction."
+  },
+  {
+   "q": "A patient has failed an appropriate trial of conservative management for small bowel obstruction. What is the next step?",
+   "o": [
+    "Proceed to surgery",
+    "Continue observation indefinitely",
+    "Administer more intravenous fluids only",
+    "Insert a nasogastric tube and observe",
+    "Start broad-spectrum antibiotics alone"
+   ],
+   "a": 0,
+   "e": "Failure of non-operative treatment is an indication for operative intervention; other options delay definitive care."
+  },
+  {
+   "q": "Which condition is an indication for early surgery in intestinal obstruction?",
+   "o": [
+    "Closed-loop obstruction with concerning features",
+    "Uncomplicated adhesions",
+    "Mild distension",
+    "Intermittent vomiting",
+    "Resolved pain"
+   ],
+   "a": 0,
+   "e": "Closed-loop obstruction risks ischaemia and perforation; mild or resolving features may be managed conservatively."
+  },
+  {
+   "q": "What is the primary reason for surgery in suspected bowel ischaemia?",
+   "o": [
+    "To prevent gangrene and perforation",
+    "To reduce abdominal distension",
+    "To stop vomiting",
+    "To replace fluids",
+    "To insert a drain"
+   ],
+   "a": 0,
+   "e": "Ischemic bowel can progress to necrosis and perforation; other options do not address the underlying threat."
+  },
+  {
+   "q": "Which clinical picture suggests generalised peritonitis from a perforated viscus?",
+   "o": [
+    "Board-like rigidity with generalised tenderness and absent bowel sounds",
+    "Localised right iliac fossa pain",
+    "Painless distension",
+    "Intermittent colic",
+    "Isolated vomiting"
+   ],
+   "a": 0,
+   "e": "Generalised peritonitis causes diffuse guarding, rigidity, tenderness, and silent abdomen; other findings are local or non-specific."
+  },
+  {
+   "q": "A patient has complete small bowel obstruction with strangulation and generalised peritonitis. What is the immediate management?",
+   "o": [
+    "Continue nasogastric decompression and intravenous fluids only",
+    "Give broad-spectrum antimicrobials and proceed to urgent laparotomy",
+    "Observe for 24 hours before deciding",
+    "Start total parenteral nutrition and delay operation",
+    "Request endoscopic stenting as first treatment"
+   ],
+   "a": 1,
+   "e": "Strangulated obstruction with peritonitis requires urgent operative intervention after resuscitation and broad-spectrum antimicrobials. Conservative treatment, observation, nutrition first, or endoscopic stenting are inappropriate when strangulation or peritonitis is present."
+  },
+  {
+   "q": "Which finding indicates bowel ischaemia during laparotomy for obstruction?",
+   "o": [
+    "Bowel that is pink and peristaltic",
+    "Bowel that is dark, dusky, or lacks arterial pulsation",
+    "Dilated proximal bowel with thin wall",
+    "Multiple adhesions without colour change",
+    "Hyperactive bowel sounds on examination"
+   ],
+   "a": 1,
+   "e": "Dark, dusky bowel or absent arterial pulsation suggests non-viable bowel requiring resection. Pink peristaltic bowel is viable. Dilatation and adhesions alone do not prove ischaemia; bowel sounds are not assessed at laparotomy."
+  },
+  {
+   "q": "A patient with obstructed inguinal hernia has fever, tachycardia, and a tense, tender, irreducible hernia with overlying skin erythema. What is the most likely complication?",
+   "o": [
+    "Simple incarceration without strangulation",
+    "Strangulated hernia with possible bowel necrosis",
+    "Spontaneous reduction of the hernia",
+    "Direct extension to the scrotum only",
+    "Uncomplicated hydrocoele"
+   ],
+   "a": 1,
+   "e": "Systemic sepsis signs with an irreducible, tender hernia and skin changes suggest strangulation and possible necrosis, requiring urgent surgery. Incarceration without strangulation lacks systemic sepsis; spontaneous reduction, scrotal extension, or hydrocoele do not fit."
+  },
+  {
+   "q": "A pregnant woman in the second trimester has acute abdomen from obstructed hernia. What is a key consideration before surgery?",
+   "o": [
+    "Delay operation until after delivery regardless of symptoms",
+    "Proceed with urgent surgery while involving obstetric care and avoiding unnecessary fetal risk",
+    "Treat only with antibiotics until labour",
+    "Perform caesarean section before hernia repair",
+    "Avoid anaesthesia entirely in pregnancy"
+   ],
+   "a": 1,
+   "e": "Strangulation in pregnancy still requires urgent operation with obstetric involvement and fetal monitoring. Delaying until delivery, antibiotics alone, routine caesarean first, or avoiding anaesthesia are not appropriate."
+  },
+  {
+   "q": "After surgery for adhesive small bowel obstruction, which complication should prompt early clinical reassessment?",
+   "o": [
+    "Expected mild incisional pain",
+    "Recurrent vomiting, abdominal distension, and failure to pass flatus or stool",
+    "Gradual increase in oral intake over days",
+    "Normal temperature on day one",
+    "Mild wound erythema without discharge"
+   ],
+   "a": 1,
+   "e": "Recurrent obstruction presents with vomiting, distension, and absent flatus or stool. Mild pain, gradual feeding, normal temperature, or mild erythema without discharge are not specific early warning signs."
+  },
+  {
+   "q": "A patient has high-output enterocutaneous fistula on day five after bowel resection. What is the initial priority in management?",
+   "o": [
+    "Immediate reoperation to close the fistula",
+    "Resuscitation, sepsis control, skin protection, and nutrition; delay definitive repair",
+    "Start oral intake immediately to test the fistula",
+    "Apply tight compression over the fistula",
+    "Wait three months before any assessment"
+   ],
+   "a": 1,
+   "e": "Initial management focuses on stabilisation, sepsis control, output containment, skin care, and nutrition; definitive repair is delayed. Immediate reoperation, immediate oral intake, compression, or fixed waiting are not standard first steps."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the most common cause of strangulated bowel obstruction in a low-resource setting?",
+   "marks": 5,
+   "answer": "Hernia is the most common cause. In this setting, an incarcerated or strangulated inguinal or femoral hernia is the primary surgical emergency. A history of a reducible lump that becomes irreducible and painful is the classic presentation."
+  },
+  {
+   "q": "Describe the clinical signs of a closed-loop obstruction.",
+   "marks": 5,
+   "answer": "A closed-loop obstruction involves a segment of bowel with both ends occluded, creating a 'trap'. The hallmark is severe, colicky abdominal pain that is constant and progressive, with marked distension and vomiting. The abdomen is often tympanic and tense, with a 'scaphoid' appearance."
+  },
+  {
+   "q": "What is the most critical finding on abdominal examination that suggests bowel ischaemia?",
+   "marks": 5,
+   "answer": "The presence of peritonitis, specifically a rigid, board-like abdomen with tenderness to palpation and rebound tenderness, is the most critical sign. This indicates that the bowel wall has become necrotic and the peritoneum is inflamed."
+  },
+  {
+   "q": "What is the primary goal of initial management for a patient with suspected bowel obstruction?",
+   "marks": 5,
+   "answer": "The primary goal is to resuscitate the patient and prepare them for surgery. This involves securing intravenous access, administering fluids to correct dehydration and electrolyte imbalances, and providing analgesia. Nasogastric decompression is also a key part of the initial management."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the clinical features, diagnosis, and surgical management of intestinal obstruction.",
+   "marks": 20,
+   "answer": "**Causes and Mechanism:** Intestinal obstruction is a blockage that prevents the normal flow of intestinal contents. Causes include hernias, adhesions, malignancy, volvulus, and gallstones. The mechanism involves a combination of increased intraluminal pressure, mucosal ischaemia, bacterial translocation, and eventually, perforation. **Clinical Features:** The classic presentation is the 'obstruction triad': colicky abdominal pain, vomiting, and abdominal distension. The pain is often severe and intermittent. The abdomen is distended, and bowel sounds are initially high-pitched and 'tinkling' (borborygmi), which may become hypoactive or absent if ischaemia is present. Signs of systemic toxicity (fever, tachycardia) develop with strangulation or perforation. **Diagnosis:** Diagnosis is primarily clinical. An abdominal X-ray is the key investigation. It typically shows multiple dilated loops of bowel with air-fluid levels. The location of the obstruction can often be inferred from the highest dilated loop. A CT scan is more accurate but is often unavailable in low-resource settings. **Surgical Management:** Surgery is the definitive treatment. The goal is to relieve the obstruction and assess bowel viability. The procedure involves laparotomy, inspection of the bowel, reduction of the hernia or release of adhesions, and resection of any non-viable or gangrenous bowel. Anastomosis is performed if the bowel is healthy. In low-resource settings, a Hartmann's procedure (resection and end colostomy) may be necessary if the bowel is too damaged for primary anastomosis."
+  },
+  {
+   "q": "Discuss the indications for surgery in the management of intestinal obstruction.",
+   "marks": 20,
+   "answer": "**General Indications:** Surgery is indicated for any patient with a complete obstruction that is not resolving, or for those with signs of strangulation or peritonitis. This includes strangulated obstruction, suspected bowel ischaemia, perforation, and generalised peritonitis. **Specific Indications:** A closed-loop obstruction with concerning features (severe pain, distension, fever) requires urgent surgery. Complete obstruction that fails to respond to a trial of conservative treatment (e.g., NPO, NG tube, IV fluids) also warrants operative intervention. Certain causes, such as volvulus or gallstone ileus, are definitive indications for surgery. **Timing:** The timing of surgery is critical. Elective surgery is planned for uncomplicated, partial obstructions. Emergency surgery is required for complete obstructions, strangulation, or perforation. The decision to operate is based on the patient's clinical condition and the urgency of the situation."
+  }
  ],
  "related": [
-  "Infective Endocarditis",
-  "Heart Failure Management",
-  "Antibiotic Stewardship",
-  "Cardiac Abscess",
-  "Valve Replacement",
-  "TTE vs TOE",
-  "Surgical Timing in IE"
+  "Acute abdomen",
+  "Bowel obstruction",
+  "Strangulated hernia",
+  "Intestinal ischaemia",
+  "Peritonitis",
+  "Bowel perforation",
+  "Adhesive disease",
+  "Intussusception"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-29",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

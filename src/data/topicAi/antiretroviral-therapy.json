@@ -1,134 +1,402 @@
 {
  "medical": true,
+ "clinicalScope": "Antiretroviral therapy for adults and adolescents living with HIV in East African and other low-resource hospitals.",
  "title": "Antiretroviral Therapy",
- "subject": "Medicine",
- "summary": "Antiretroviral therapy (ART) is a life‑saving combination of drugs that suppress HIV replication, restore immune function and prevent opportunistic infections. In low‑resource settings, early initiation, simple regimens and monitoring for toxicity are key.",
+ "subject": "Pharmacology",
+ "summary": "Antiretroviral therapy means taking several HIV medicines together to stop the virus from multiplying. This is called highly active antiretroviral therapy. It lowers the amount of virus in blood and protects the immune system.",
  "aka": [
   "HAART",
-  "Highly Active Antiretroviral Therapy"
+  "combination antiretroviral therapy",
+  "cART"
+ ],
+ "glance": [
+  {
+   "a": "Target",
+   "b": "HIV replication enzymes"
+  },
+  {
+   "a": "Regimen",
+   "b": "At least three drugs from two classes"
+  },
+  {
+   "a": "Goal",
+   "b": "Durable viral suppression"
+  },
+  {
+   "a": "Key class",
+   "b": "Nucleoside reverse transcriptase inhibitors"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "ART is a combination of at least three antiretroviral drugs from two different classes given to people with confirmed HIV infection. Diagnosis of HIV is by rapid antibody test or antigen/antibody combo, confirmed by a second test."
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Staging follows WHO clinical stages I–IV and CD4 count categories. CD4 <200 or WHO stage IV warrants immediate ART. In resource‑limited settings, CD4 <350 is often used as a trigger."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is HIV infection. In East Africa, co‑infection with tuberculosis, malaria and hepatitis B is common and must be considered when initiating ART."
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic or have chronic fatigue, weight loss, recurrent infections. Early ART is recommended regardless of symptoms to prevent disease progression."
-  },
-  {
-   "h": "Investigations",
-   "p": "Baseline investigations guide regimen choice and monitor toxicity.",
-   "t": [
-    {
-     "a": "CD4 count",
-     "b": "Baseline immune status; <200 indicates severe immunosuppression"
-    },
-    {
-     "a": "Viral load (if available)",
-     "b": "Baseline replication level; >100,000 copies/mL indicates high viral burden"
-    },
-    {
-     "a": "Liver function tests",
-     "b": "Baseline to detect hepatitis B/C or drug hepatotoxicity"
-    },
-    {
-     "a": "Creatinine clearance",
-     "b": "To dose tenofovir appropriately"
-    },
-    {
-     "a": "Hemoglobin",
-     "b": "Baseline anaemia risk and monitor zidovudine toxicity"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Look for signs of drug toxicity (rash, neuropathy, hepatotoxicity), opportunistic infections, and Immune Reconstitution Inflammatory Syndrome (IRIS).",
+   "h": "Drug class and classification",
+   "p": "Antiretroviral drugs are grouped by the step of the HIV life cycle they block. Classes include nucleoside reverse transcriptase inhibitors, non-nucleoside reverse transcriptase inhibitors, protease inhibitors, integrase strand transfer inhibitors, and entry inhibitors.",
    "b": [
-    "Severe rash or Stevens‑Johnson syndrome",
-    "Liver enzyme rise >5× ULN",
-    "Neuropathy with numbness",
-    "New or worsening TB symptoms after starting ART"
+    "NRTIs are nucleoside analogues that stop reverse transcriptase from building viral DNA.",
+    "NNRTIs bind reverse transcriptase directly and block its enzyme activity.",
+    "Protease inhibitors stop maturation of new virus particles.",
+    "Integrase inhibitors block insertion of viral DNA into host DNA.",
+    "Entry inhibitors stop HIV from entering CD4 cells.",
+    "Combination regimens use at least three drugs from two classes."
    ]
   },
   {
-   "h": "Management",
-   "p": "Start a fixed‑dose combination of two NRTIs plus either a NNRTI or a PI. First‑line regimens are usually TDF/FTC plus EFV or NVP. Avoid drugs with high hepatotoxicity in patients with hepatitis B.",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Prototypes represent each class and guide selection in resource-limited settings. Small changes in chemical structure alter potency, resistance barrier, and tissue penetration.",
    "b": [
-    "TDF/FTC + EFV – preferred first‑line",
-    "TDF/FTC + NVP – alternative if EFV contraindicated",
-    "AZT/3TC + NVP – older regimen, avoid if possible"
-   ],
-   "t": [
-    {
-     "a": "Adherence support",
-     "b": "Counseling, pill boxes, community adherence groups"
-    },
-    {
-     "a": "Co‑trimoxazole prophylaxis",
-     "b": "Prevent bacterial infections until CD4 >200"
-    },
-    {
-     "a": "TB screening",
-     "b": "Chest X‑ray and sputum microscopy before ART if TB suspected"
-    }
+    "Zidovudine is the prototype nucleoside reverse transcriptase inhibitor.",
+    "Efavirenz is a widely used non-nucleoside reverse transcriptase inhibitor prototype.",
+    "Lopinavir is a protease inhibitor prototype often boosted with ritonavir.",
+    "Raltegravir is an integrase strand transfer inhibitor prototype.",
+    "Enfuvirtide is an entry inhibitor that blocks viral fusion.",
+    "Structural similarity to natural nucleosides determines NRTI activity."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monthly clinical review for the first 3 months, then quarterly. Monitor weight, blood pressure, adherence, and side effects. Counsel on condom use and safe infant feeding."
+   "h": "Mechanism of action",
+   "p": "These drugs stop HIV from copying its genetic material or assembling new infectious particles. Suppressing replication lowers viral load and allows CD4 counts to recover.",
+   "b": [
+    "NRTIs are incorporated into viral DNA and cause premature chain termination.",
+    "NNRTIs bind a pocket on reverse transcriptase and inhibit it non-competitively.",
+    "Protease inhibitors prevent cleavage of viral polyproteins into functional proteins.",
+    "Integrase inhibitors block viral DNA integration into the host chromosome.",
+    "Entry inhibitors block attachment, co-receptor binding, or membrane fusion.",
+    "Reduced replication decreases immune destruction and opportunistic infection risk."
+   ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other chronic infections (e.g., chronic hepatitis B) and drug‑induced liver injury can mimic ART toxicity."
+   "h": "Pharmacokinetics",
+   "p": "Absorption, distribution, metabolism, and excretion vary widely between classes and individual drugs. Food, liver enzymes, and kidney function affect exposure.",
+   "b": [
+    "Many NRTIs are taken by mouth and phosphorylated inside cells to active forms.",
+    "NNRTIs are often highly protein bound and widely distributed.",
+    "Protease inhibitors are extensively metabolised by the liver cytochrome system.",
+    "Ritonavir is used in low doses to inhibit metabolism of other protease inhibitors.",
+    "Integrase inhibitors generally have good oral bioavailability.",
+    "Renal impairment may require dose adjustment for some NRTIs."
+   ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "In low‑resource settings, CD4 may be unavailable; viral load is often not measured, so clinical staging is relied upon. Hepatitis B surface antigen may be missed if only antibody tests are used."
+   "h": "Pharmacodynamics",
+   "p": "Antiretroviral therapy uses at least three drugs from two classes to block HIV replication and stop resistance. Suppressing viral replication preserves CD4 cells and reduces opportunistic infections.",
+   "b": [
+    "NRTIs mimic nucleosides and terminate viral DNA chain elongation during reverse transcription.",
+    "NNRTIs bind reverse transcriptase directly and inhibit it non-competitively.",
+    "Protease inhibitors block cleavage of viral polyproteins, preventing mature infectious virions.",
+    "Integrase inhibitors stop viral DNA integration into the host cell genome.",
+    "Entry inhibitors prevent HIV attachment or fusion with CD4 cell surface receptors.",
+    "Combination therapy from two classes suppresses viral load and delays resistance."
+   ]
+  },
+  {
+   "h": "Indications and clinical selection",
+   "p": "ART is recommended for all people with HIV regardless of CD4 count or clinical stage. Start as soon as possible after diagnosis, including in pregnancy and advanced disease.",
+   "b": [
+    "Treat all confirmed HIV-positive patients, irrespective of symptoms or CD4 count.",
+    "Initiate ART promptly in pregnant people to prevent mother-to-child transmission.",
+    "Start ART in patients with opportunistic infections after stabilising the acute illness.",
+    "Use genotype resistance testing when available before selecting first-line regimens.",
+    "Choose regimens based on pregnancy status, tuberculosis co-infection, renal function and adverse-effect profile.",
+    "Adherence counselling is essential before and throughout treatment to prevent resistance."
+   ]
+  },
+  {
+   "h": "Contraindications and precautions",
+   "p": "Absolute contraindications are rare; most are drug-specific precautions based on organ function or co-infections. Avoid certain drugs in pregnancy or with significant interactions.",
+   "b": [
+    "Avoid efavirenz in the first trimester of pregnancy because of potential fetal risk.",
+    "Use tenofovir with caution and monitor renal function in patients with impaired kidneys.",
+    "Avoid nevirapine in patients with high baseline CD4 counts due to hepatotoxicity risk.",
+    "Check for tuberculosis co-infection because rifampicin interacts with many ART drugs.",
+    "Avoid abacavir in patients who are HLA-B*5701 positive due to hypersensitivity risk.",
+    "Review all concomitant medicines for interactions before starting or changing ART."
+   ]
+  },
+  {
+   "h": "Adverse effects and toxicity",
+   "p": "Different drug classes cause distinct adverse effects ranging from mild intolerance to organ toxicity. Monitor regularly and substitute drugs if toxicity develops.",
+   "b": [
+    "NRTIs may cause lactic hepatosteatosis, pancreatitis or mitochondrial toxicity with prolonged use.",
+    "NNRTIs can cause rash, hepatotoxicity and neuropsychiatric symptoms such as vivid dreams.",
+    "Protease inhibitors may cause dyslipidaemia, insulin resistance and gastrointestinal upset.",
+    "Integrase inhibitors are generally well tolerated but may cause weight gain or insomnia.",
+    "Immune reconstitution inflammatory syndrome can unmask or worsen infections after ART starts.",
+    "Monitor liver enzymes, renal function, lipids and blood glucose during long-term therapy."
+   ]
+  },
+  {
+   "h": "Interactions",
+   "p": "Antiretroviral therapy uses combinations of medicines to stop HIV from copying itself. Interactions can change drug levels, causing treatment failure or toxicity.",
+   "b": [
+    "Rifampicin lowers levels of many antiretrovirals, risking treatment failure and resistance.",
+    "Rifabutin has less effect on antiretroviral levels than rifampicin.",
+    "Some antiretrovirals raise or lower levels of hormonal contraceptives; advise additional methods.",
+    "Antacids and some acid-reducing medicines can reduce absorption of certain antiretrovirals.",
+    "St John's wort lowers antiretroviral levels and should be avoided.",
+    "Some antiretrovirals interact with tuberculosis, epilepsy, and warfarin medicines."
+   ]
+  },
+  {
+   "h": "Monitoring and special populations",
+   "p": "Regular checks confirm that viral load falls and CD4 count rises. Pregnancy, tuberculosis, kidney disease, and older age need tailored care.",
+   "b": [
+    "Check viral load at six months and twelve months after starting, then every six months.",
+    "CD4 count guides when to start and stop prophylaxis for opportunistic infections.",
+    "Test creatinine before and during tenofovir-containing regimens.",
+    "Test hepatitis B status before starting; stopping some drugs can cause hepatitis flare.",
+    "Give antiretrovirals in pregnancy to protect the mother and prevent mother-to-child transmission.",
+    "Adjust doses and choose regimens carefully in renal impairment."
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Resistance develops when viral replication continues despite treatment, usually from missed doses. Once present, it can limit future options and spread to others.",
+   "b": [
+    "Use at least three drugs from two classes to suppress resistance.",
+    "Adherence above 95 percent is needed to maintain viral suppression.",
+    "Resistance testing guides regimen change when viral load rises.",
+    "Do not switch drugs for side effects alone without checking adherence and viral load.",
+    "Avoid monotherapy; single-drug use rapidly selects resistant virus.",
+    "Support adherence with counselling, pill counts, and community follow-up."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about diagnosis date, regimen, adherence, side effects, and opportunistic infections. Examine for weight loss, oral thrush, lymphadenopathy, and neurological signs.",
+   "b": [
+    "Confirm current regimen, last viral load, CD4 count, and clinic attendance.",
+    "Ask about missed doses in the past week and barriers to taking medicines.",
+    "Look for oral candidiasis, Kaposi lesions, lymphadenopathy, and wasting.",
+    "Review tuberculosis status and cotrimoxazole prophylaxis eligibility.",
+    "Plan escalation if viral load is not suppressed despite adherence support.",
+    "Explain undetectable equals untransmittable when counselling patients."
+   ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe rash or blistering skin lesions",
-  "Liver enzymes >5× upper limit",
-  "Neuropathy with loss of sensation",
-  "New or worsening cough or fever after starting ART (possible IRIS or TB)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is a fixed‑dose combination preferred?",
-   "a": "It simplifies dosing, improves adherence and reduces pill burden."
+   "q": "What is antiretroviral therapy?",
+   "a": "Combination treatment for HIV using at least three drugs from two classes to suppress viral replication."
   },
   {
-   "q": "Can ART be started while treating tuberculosis?",
-   "a": "Yes, but a PI‑based regimen is avoided during the first 2 weeks of TB treatment to prevent drug interactions."
+   "q": "What is HAART?",
+   "a": "Highly active antiretroviral therapy, the standard combination regimen for HIV."
   },
   {
-   "q": "What is Immune Reconstitution Inflammatory Syndrome?",
-   "a": "An exaggerated inflammatory response to existing infections after ART initiation, often presenting with fever, weight loss and worsening of the underlying infection."
+   "q": "What is the goal of ART?",
+   "a": "Suppress viral load, preserve CD4 count, prevent opportunistic infections, and reduce transmission."
   }
  ],
  "exam": [
-  "What is the first drug you would prescribe for a newly diagnosed HIV patient with a CD4 of 180? — Start a fixed‑dose TDF/FTC + EFV regimen, as it is first‑line and effective in low‑resource settings.",
-  "A patient develops a maculopapular rash 2 weeks after starting EFV. What is your next step? — Discontinue EFV, switch to NVP or a PI, and monitor for Stevens‑Johnson syndrome.",
-  "You suspect TB in a patient who just started ART and now has a new cough and night sweats. What is the priority? — Obtain sputum microscopy and chest X‑ray, start empirical TB treatment, and continue ART.",
-  "A patient on TDF/FTC + EFV reports numbness in the feet. What is the likely cause and management? — Efavirenz‑induced neuropathy; consider switching to a PI‑based regimen and give vitamin B12.",
-  "Why is co‑trimoxazole prophylaxis continued until CD4 >200? — It prevents bacterial infections such as PCP and bacterial pneumonia during severe immunosuppression.",
-  "You are in a clinic with no viral load testing. How do you assess ART efficacy? — Use clinical staging, CD4 trend, and symptom resolution as surrogate markers.",
-  "A patient on ART develops jaundice. What investigations do you order? — Liver function tests, hepatitis B surface antigen, hepatitis C antibody, and consider drug hepatotoxicity.",
-  "You have a patient with a known hepatitis B infection starting ART. Which drug should you avoid? — Tenofovir disoproxil fumarate (TDF) is avoided if hepatitis B is untreated; use TDF only if hepatitis B is co‑treated with lamivudine or emtricitabine."
+  "Why is combination therapy used instead of monotherapy? — Prevents resistance by targeting multiple steps in viral replication.",
+  "Which drug classes are commonly combined? — Two nucleoside reverse transcriptase inhibitors plus a third agent from another class.",
+  "What does viral load measure? — Amount of HIV RNA in blood, used to assess treatment response.",
+  "What does CD4 count indicate? — Degree of immune suppression and risk of opportunistic infections.",
+  "When should ART be started? — As soon as HIV is diagnosed, regardless of CD4 count.",
+  "Why is adherence critical? — Missed doses allow viral replication and resistance to develop.",
+  "What is virological failure? — Persistent detectable viral load despite adherence to ART.",
+  "Why are some NNRTIs avoided in pregnancy? — Risk of neural tube defects with certain agents.",
+  "What is immune reconstitution inflammatory syndrome? — Worsening inflammation after ART begins as immunity recovers.",
+  "Which opportunistic infection risk rises as CD4 falls? — Pneumocystis pneumonia risk increases at low CD4 counts.",
+  "How is resistance testing used? — Guides regimen choice when treatment fails or transmitted resistance is suspected.",
+  "Why is lifelong therapy needed? — Stopping ART allows viral rebound and disease progression."
  ],
- "related": [],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-28",
+ "mcqs": [
+  {
+   "q": "A patient starting antiretroviral therapy receives a drug that is incorporated into the growing viral DNA chain and terminates elongation. Which class does this drug belong to?",
+   "o": [
+    "Nucleoside reverse transcriptase inhibitor",
+    "Non-nucleoside reverse transcriptase inhibitor",
+    "Protease inhibitor",
+    "Integrase inhibitor",
+    "Entry inhibitor"
+   ],
+   "a": 0,
+   "e": "NRTIs mimic nucleosides and cause chain termination after incorporation into viral DNA. NNRTIs bind reverse transcriptase directly without incorporation. Protease, integrase and entry inhibitors act at later or different steps."
+  },
+  {
+   "q": "A patient on efavirenz-based ART has persistent detectable viral load despite reported adherence. Which mechanism best explains resistance to this drug class?",
+   "o": [
+    "Mutations in reverse transcriptase reducing drug binding",
+    "Increased viral entry into CD4 cells",
+    "Enhanced protease cleavage of viral polyprotein",
+    "Impaired integration of proviral DNA",
+    "Reduced cellular uptake of the drug"
+   ],
+   "a": 0,
+   "e": "NNRTIs bind non-competitively to reverse transcriptase; resistance arises from mutations that reduce drug binding while preserving enzyme activity. The other options describe unrelated steps or mechanisms."
+  },
+  {
+   "q": "Which combination meets the standard definition of highly active antiretroviral therapy?",
+   "o": [
+    "Three drugs from two different classes",
+    "One drug from one class",
+    "Two drugs from the same class",
+    "Five drugs from one class",
+    "One drug from three classes"
+   ],
+   "a": 0,
+   "e": "HAART requires combination antiretroviral therapy, usually at least three drugs from at least two classes, to suppress replication and limit resistance. Single-class or single-drug regimens do not qualify."
+  },
+  {
+   "q": "A patient with HIV has a falling CD4 count despite ART. Which laboratory test best assesses virological response to treatment?",
+   "o": [
+    "Plasma HIV RNA viral load",
+    "CD4 percentage",
+    "Total lymphocyte count",
+    "HIV antibody titre",
+    "CD8 count"
+   ],
+   "a": 0,
+   "e": "Plasma HIV RNA viral load directly measures ongoing viral replication and is the standard test for ART response. CD4 count reflects immune status but is less immediate for detecting treatment failure. Antibody titres remain positive regardless of activity."
+  },
+  {
+   "q": "Which adverse effect is most characteristic of zidovudine among NRTIs?",
+   "o": [
+    "Bone marrow suppression with anaemia",
+    "Peripheral neuropathy",
+    "Lactic acidosis",
+    "Hepatotoxicity",
+    "Hyperlipidaemia"
+   ],
+   "a": 0,
+   "e": "Zidovudine classically causes dose-related bone marrow suppression, especially anaemia and neutropenia. Peripheral neuropathy is more typical of some other NRTIs, while lactic acidosis is a class warning rather than the characteristic zidovudine effect."
+  },
+  {
+   "q": "A patient on ART presents with new fat accumulation around the abdomen and loss of fat from the face and limbs. Which process best explains this?",
+   "o": [
+    "HIV-associated lipodystrophy",
+    "Immune reconstitution inflammatory syndrome",
+    "Drug-induced hyperglycaemia",
+    "Progressive HIV wasting",
+    "Adrenal insufficiency"
+   ],
+   "a": 0,
+   "e": "Long-term ART, especially older regimens, can cause lipodystrophy with central fat accumulation and peripheral lipoatrophy. IRIS causes inflammatory unmasking after immune recovery, not this fat redistribution pattern."
+  },
+  {
+   "q": "A 34-year-old with newly diagnosed HIV is starting lifelong antiretroviral therapy. Which principle best guides initial regimen selection in a low-resource setting?",
+   "o": [
+    "Use one potent drug until resistance develops",
+    "Use at least three drugs from two different classes",
+    "Use monotherapy to improve adherence",
+    "Use two drugs from the same class",
+    "Delay treatment until CD4 falls below 200"
+   ],
+   "a": 1,
+   "e": "Combination antiretroviral therapy with at least three drugs from two classes suppresses viral replication and prevents resistance. Monotherapy and same-class combinations select resistance. Treatment should not be delayed for a CD4 threshold."
+  },
+  {
+   "q": "A patient on efavirenz-based ART reports vivid dreams and poor concentration two weeks after starting. Which management is most appropriate?",
+   "o": [
+    "Stop all ART immediately",
+    "Switch to a boosted protease inhibitor today",
+    "Reassure and continue; central nervous system effects often improve",
+    "Add a sedative at night",
+    "Check CD4 count before deciding"
+   ],
+   "a": 2,
+   "e": "Efavirenz commonly causes dizziness, vivid dreams and poor concentration, which often improve within weeks. Stopping ART risks resistance and viral rebound; switching is not first-line unless symptoms persist or are severe."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 14 weeks with HIV needs ART. Which consideration is most important?",
+   "o": [
+    "Avoid ART in the first trimester only",
+    "Choose a regimen effective for maternal treatment and prevention of vertical transmission",
+    "Use zidovudine monotherapy throughout pregnancy",
+    "Delay ART until after delivery",
+    "Start ART only if CD4 is below 350"
+   ],
+   "a": 1,
+   "e": "ART should be started in pregnancy regardless of CD4 to treat the mother and reduce mother-to-child transmission. Regimen choice balances efficacy and fetal safety; monotherapy and delayed treatment are not recommended."
+  },
+  {
+   "q": "A patient adherent to ART for six months has a detectable viral load. What is the next key step?",
+   "o": [
+    "Increase all drug doses",
+    "Add one new drug to the failing regimen",
+    "Assess adherence and check for drug resistance before switching",
+    "Stop ART for two weeks",
+    "Switch to herbal therapy"
+   ],
+   "a": 2,
+   "e": "A detectable viral load on ART suggests adherence problems, drug interactions or resistance. Adherence should be assessed and resistance testing considered before changing regimen. Adding a single drug to a failing regimen risks resistance."
+  },
+  {
+   "q": "A patient starting zidovudine returns after four weeks with pallor and fatigue. Which adverse effect is most likely?",
+   "o": [
+    "Peripheral neuropathy",
+    "Lactic acidosis",
+    "Bone marrow suppression causing anaemia",
+    "Severe rash",
+    "Hyperglycaemia"
+   ],
+   "a": 2,
+   "e": "Zidovudine can cause bone marrow suppression, leading to anaemia and neutropenia, presenting with pallor and fatigue. Peripheral neuropathy is more typical of some older NRTIs, and lactic acidosis is rarer."
+  },
+  {
+   "q": "A 40-year-old on ART develops oral candidiasis and a CD4 count of 90 cells per microlitre. What does this indicate?",
+   "o": [
+    "ART has cured HIV",
+    "Immune recovery is complete",
+    "Advanced immunosuppression with increased risk of opportunistic infection",
+    "Drug allergy",
+    "IRIS only if ART was started today"
+   ],
+   "a": 2,
+   "e": "A CD4 count of 90 cells per microlitre indicates advanced immunosuppression, and oral candidiasis is an opportunistic infection. ART suppresses HIV but does not cure it; immune recovery takes time."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define antiretroviral therapy and state its primary goal in HIV management.",
+   "marks": 5,
+   "answer": "Antiretroviral therapy is combination treatment using at least three drugs from two different drug classes to treat HIV infection. Its primary goal is to suppress viral replication, lower plasma viral load to undetectable levels, preserve and restore CD4 lymphocyte counts, prevent opportunistic infections, reduce transmission risk, and prevent progression to AIDS."
+  },
+  {
+   "q": "List two antiretroviral drug classes and give one mechanism of action for each.",
+   "marks": 5,
+   "answer": "Nucleoside/nucleotide reverse transcriptase inhibitors are incorporated into the nascent viral DNA chain and cause chain termination. Non-nucleoside reverse transcriptase inhibitors bind directly to reverse transcriptase and inhibit its activity non-competitively."
+  },
+  {
+   "q": "Why is combination antiretroviral therapy preferred over monotherapy for HIV?",
+   "marks": 5,
+   "answer": "Monotherapy rapidly selects resistant viral mutants because HIV replicates quickly and mutates frequently. Using at least three drugs from two classes targets multiple steps in the viral replication cycle, achieving durable viral suppression and substantially reducing the risk of resistance and treatment failure."
+  },
+  {
+   "q": "Name two benefits of sustained viral suppression on antiretroviral therapy.",
+   "marks": 5,
+   "answer": "Sustained viral suppression preserves and restores CD4 counts, reducing the risk of opportunistic infections and AIDS-defining illnesses. It also lowers the risk of HIV transmission to sexual partners and improves long-term survival and quality of life."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss antiretroviral therapy for HIV infection, including drug classes, mechanisms, goals, monitoring, adherence challenges, and complications.",
+   "marks": 20,
+   "answer": "**Causes and rationale (4 marks)** HIV is a retrovirus that infects CD4 lymphocytes and replicates using reverse transcriptase. Without treatment, progressive CD4 depletion leads to immunodeficiency and AIDS. Antiretroviral therapy uses combination regimens of at least three drugs from two classes to suppress viral replication and prevent resistance. **Drug classes and mechanisms (6 marks)** Nucleoside/nucleotide reverse transcriptase inhibitors mimic natural nucleosides and are incorporated into viral DNA, causing chain termination. Non-nucleoside reverse transcriptase inhibitors bind directly to reverse transcriptase and inhibit it non-competitively. Other classes target different viral enzymes or entry steps, collectively blocking multiple stages of the HIV replication cycle. **Goals of therapy (4 marks)** The goals are to reduce plasma viral load to undetectable levels, preserve or restore CD4 counts, prevent opportunistic infections, reduce HIV transmission, and prevent progression to AIDS and death. **Features of effective treatment (4 marks)** Successful therapy produces sustained virological suppression, rising CD4 counts, clinical improvement, fewer HIV-related illnesses, and improved survival and quality of life. **Investigations and monitoring (6 marks)** Baseline and periodic plasma viral load and CD4 count measurements assess response. Additional testing includes liver and renal function, complete blood count, and screening for hepatitis B and C and tuberculosis, guided by local resources and guideline recommendations. **Management and adherence (6 marks)** Lifelong daily adherence is essential to maintain suppression and prevent resistance. Management includes patient education, fixed-dose combinations where available, treatment supporters, clinic follow-up, and prompt evaluation of virological failure or adverse effects. **Complications (6 marks)** Complications include drug resistance from poor adherence, class-specific adverse effects such as mitochondrial toxicity, rash, neuropsychiatric symptoms, liver or kidney injury, metabolic changes, and immune reconstitution inflammatory syndrome after starting therapy."
+  }
+ ],
+ "related": [
+  "HIV infection",
+  "CD4 count",
+  "Viral load",
+  "Opportunistic infections",
+  "Drug resistance",
+  "Adherence counseling",
+  "Pre-exposure prophylaxis",
+  "Post-exposure prophylaxis"
+ ],
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

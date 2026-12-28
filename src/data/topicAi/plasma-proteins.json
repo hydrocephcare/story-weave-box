@@ -1,613 +1,433 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Plasma proteins maintain oncotic pressure, transport substances, and mediate immune responses. Their loss or dysfunction leads to edema, hypoalbuminaemia, and impaired immunity, especially in infections common in low‑resource settings.",
+ "clinicalScope": "Plasma proteins in adult patients in East African and other low-resource hospitals.",
+ "title": "Plasma Proteins Biochemistry",
+ "subject": "Biochemistry & genetics",
+ "summary": "Plasma proteins are blood proteins such as albumin and globulins made mainly by the liver. They keep fluid inside vessels, carry substances, and support immunity; low levels cause swelling and poor defence.",
  "aka": [
-  "Serum proteins",
-  "Plasma albumin",
-  "Oncotic proteins"
+  "serum proteins",
+  "blood proteins"
+ ],
+ "glance": [
+  {
+   "a": "Main protein",
+   "b": "Albumin maintains plasma oncotic pressure."
+  },
+  {
+   "a": "Main source",
+   "b": "Liver synthesises most plasma proteins."
+  },
+  {
+   "a": "Low level",
+   "b": "Albumin below 3.5 g/dL is hypoalbuminaemia."
+  },
+  {
+   "a": "Key result",
+   "b": "Heavy proteinuria loses albumin and causes oedema."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Plasma proteins are soluble proteins in blood plasma, mainly albumin, globulins, and fibrinogen. Diagnosis focuses on serum protein electrophoresis and albumin concentration.",
+   "h": "Overview and biological role",
+   "p": "Plasma proteins are proteins dissolved in blood plasma and made mainly by the liver. They regulate fluid balance, transport molecules, and support immune defence.",
    "b": [
-    "Albumin <3.5 g/dL indicates hypoalbuminaemia"
+    "Albumin maintains plasma oncotic pressure and keeps fluid inside blood vessels.",
+    "Globulins transport hormones, metals, and mediate immune responses.",
+    "Fibrinogen and clotting factors are plasma proteins essential for blood coagulation.",
+    "Low plasma protein causes fluid to leave vessels and produces peripheral pitting oedema.",
+    "Protein-energy malnutrition lowers plasma protein synthesis in low-resource settings.",
+    "Severe infections such as sepsis and malaria reduce albumin and impair immunity."
+   ]
+  },
+  {
+   "h": "Structure and key components",
+   "p": "Plasma proteins include albumin, globulins, and fibrinogen, each with distinct structure and function. Albumin is the most abundant plasma protein.",
+   "b": [
+    "Albumin is a single-chain protein made by hepatocytes and binds fatty acids and drugs.",
+    "Alpha globulins include alpha-1 antitrypsin and haptoglobin that bind free haemoglobin.",
+    "Beta globulins include transferrin that transports iron through the blood.",
+    "Gamma globulins are immunoglobulins such as IgG and IgM made by plasma cells.",
+    "Fibrinogen is a soluble liver protein converted to fibrin during clot formation.",
+    "Complement proteins are plasma proteins that mediate immune and inflammatory reactions."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Hepatocytes synthesise plasma proteins and release them into the circulation. The kidneys normally retain proteins while filtering blood.",
+   "b": [
+    "Liver cells translate mRNA into albumin and release it into the sinusoidal blood.",
+    "Albumin creates oncotic pressure that draws water into capillaries at the venous end.",
+    "The glomerular basement membrane blocks most plasma proteins from entering urine.",
+    "Tubular cells reabsorb small filtered proteins and break them down in lysosomes.",
+    "Heavy proteinuria damages this barrier and loses albumin and other plasma proteins.",
+    "Lost proteins lower oncotic pressure, causing fluid to move into tissues and form oedema."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Plasma protein synthesis depends on amino acids, energy, and liver function rather than a single enzyme. Some plasma proteins act as enzymes or cofactors.",
+   "b": [
+    "Protein synthesis uses amino acids derived from dietary protein or tissue breakdown.",
+    "ATP provides energy for translation of plasma proteins in hepatocytes.",
+    "Vitamin K is a cofactor for gamma-carboxylation of clotting factors II, VII, IX, and X.",
+    "Plasmin is a plasma enzyme that breaks down fibrin clots during fibrinolysis.",
+    "Complement proteins act in a cascade where each component activates the next.",
+    "Ceruloplasmin is a plasma protein that carries copper and has ferroxidase enzyme activity."
+   ]
+  },
+  {
+   "h": "Regulation",
+   "p": "Plasma proteins are made mainly by the liver and kept within normal ranges by synthesis, degradation, and loss through kidneys, gut, and skin. Their levels determine plasma oncotic pressure, which holds fluid inside vessels.",
+   "b": [
+    "Albumin is the main plasma protein and produces most oncotic pressure that keeps fluid intravascular.",
+    "Globulins include alpha, beta, and gamma fractions involved in transport and immunity.",
+    "Fibrinogen and clotting factors are liver-made plasma proteins needed for coagulation.",
+    "The liver increases acute-phase proteins such as CRP during infection or inflammation.",
+    "Renal loss of protein lowers albumin and can cause oedema.",
+    "Protein-energy malnutrition reduces synthesis and lowers plasma protein concentration."
+   ]
+  },
+  {
+   "h": "Integration and energy balance",
+   "p": "Plasma proteins bind and transport hormones, drugs, fatty acids, and metals, affecting their distribution and activity. They also interact with nutritional status and inflammatory pathways.",
+   "b": [
+    "Albumin binds free fatty acids and bilirubin, influencing their transport and tissue delivery.",
+    "Drug binding to albumin changes the free active fraction available to tissues.",
+    "Acute inflammation shifts synthesis from albumin to acute-phase reactants.",
+    "Severe infection can lower albumin through increased capillary leak and catabolism.",
+    "Protein-energy malnutrition reduces amino-acid substrate for hepatic protein synthesis.",
+    "Plasma oncotic pressure works with hydrostatic pressure to govern capillary fluid exchange."
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Low plasma albumin causes fluid to leave vessels and produce oedema, while abnormal proteins can signal inflammation or malignancy. Common causes in low-resource settings include nephrotic syndrome, cirrhosis, malnutrition, sepsis, and malaria.",
+   "b": [
+    "Hypoalbuminaemia is defined as albumin below 3.5 g/dL.",
+    "Mild is 3.0 to 3.5 g/dL; moderate is 2.5 to 3.0 g/dL; severe is below 2.5 g/dL.",
+    "Nephrotic syndrome causes heavy urinary loss of albumin and other plasma proteins.",
+    "Cirrhosis reduces hepatic synthesis of albumin and clotting factors.",
+    "Sepsis and malaria increase capillary leak and consume proteins during inflammation.",
+    "Pitting oedema, weight gain, and breathlessness may result from low oncotic pressure."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Total protein and albumin are measured from blood, while urine protein detects renal loss. Results guide diagnosis, severity, and monitoring.",
+   "b": [
+    "Serum albumin below 3.5 g/dL confirms hypoalbuminaemia.",
+    "Total serum protein is normally about 60 to 80 g/L in adults.",
+    "Urine dipstick estimates proteinuria; albumin-creatinine ratio quantifies it.",
+    "Nephrotic-range proteinuria is 3 grams or more per day.",
+    "Low albumin with high globulin suggests chronic inflammation or infection.",
+    "Repeat albumin every 4 to 6 weeks to track response in chronic disease."
    ],
    "t": [
     {
      "a": "Serum albumin",
-     "b": "Low albumin suggests loss (renal, hepatic, GI) or decreased synthesis."
+     "b": "Below 3.5 g/dL indicates hypoalbuminaemia; severity staged by exact value."
     },
     {
-     "a": "Serum protein electrophoresis",
-     "b": "A spike indicates plasma cell dyscrasia or lymphoma."
+     "a": "Urine protein-creatinine ratio",
+     "b": "Confirms and quantifies proteinuria; 3 grams or more per day equals nephrotic range."
     },
     {
-     "a": "Urine protein/creatinine ratio",
-     "b": "High ratio points to nephrotic syndrome or glomerulonephritis."
+     "a": "Total protein and electrophoresis",
+     "b": "Separates albumin and globulin fractions to identify acute-phase or paraprotein patterns."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by albumin level and clinical edema. Staging of nephrotic syndrome follows proteinuria and hypoalbuminaemia thresholds.",
+   "h": "Disorders and consequences",
+   "p": "Plasma proteins include albumin, globulins, clotting factors and complement. Low levels reduce oncotic pressure, impair transport and clotting, and weaken immune defence.",
    "b": [
-    "Mild: albumin 3.0‑3.5 g/dL; moderate: 2.5‑3.0; severe: <2.5"
+    "Albumin below 3.5 g/dL defines hypoalbuminaemia; severe is below 2.5 g/dL.",
+    "Nephrotic syndrome causes heavy urinary albumin loss with pitting oedema.",
+    "Liver cirrhosis lowers synthesis of albumin and clotting factors.",
+    "Protein-energy malnutrition reduces all plasma protein production.",
+    "Severe infection such as sepsis or malaria consumes and loses proteins.",
+    "Low albumin raises risk of infection, poor wound healing and drug toxicity."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Loss of plasma proteins occurs via kidneys, liver, gut, or skin. Infections and inflammatory states increase capillary permeability.",
+   "h": "Therapeutic implications",
+   "p": "Treatment targets the underlying cause rather than giving albumin routinely. Albumin replacement is reserved for selected situations.",
    "b": [
-    "Nephrotic syndrome (minimal change, FSGS)",
-    "Liver cirrhosis",
-    "Malnutrition",
-    "Severe infections (sepsis, malaria)",
-    "Trauma"
+    "Treat sepsis with prompt antibiotics and source control.",
+    "Manage nephrotic syndrome by treating the kidney disease and reducing salt.",
+    "Support cirrhosis with nutrition, alcohol cessation and complication care.",
+    "Give nutritional rehabilitation for protein-energy malnutrition.",
+    "Avoid routine albumin infusion unless clear indication such as large-volume paracentesis.",
+    "Monitor albumin every four to six weeks during recovery."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop generalized edema, ascites, pleural effusion, and fatigue. Infections may worsen due to impaired transport of antibodies.",
+   "h": "Common errors",
+   "p": "Hypoalbuminaemia is a marker, not a diagnosis, and does not always need albumin replacement. Oedema has many causes beyond low protein.",
    "b": [
-    "Peripheral pitting edema",
-    "Weight gain",
-    "Shortness of breath"
+    "Do not diagnose nephrotic syndrome from low albumin alone; check urine protein.",
+    "Do not give albumin solely to correct a low level without indication.",
+    "Do not confuse low total protein with low albumin; measure both.",
+    "Do not assume oedema is from hypoalbuminaemia; assess heart, kidney and liver.",
+    "Do not ignore clotting risk when synthesis proteins are low in liver disease.",
+    "Do not use albumin level alone to judge nutrition; combine with clinical assessment."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Key tests assess protein loss, synthesis, and immune status.",
-   "t": [
-    {
-     "a": "Serum albumin",
-     "b": "Confirms hypoalbuminaemia."
-    },
-    {
-     "a": "Urine protein/creatinine ratio",
-     "b": "Suggests renal loss."
-    },
-    {
-     "a": "Liver function tests",
-     "b": "Supports hepatic cause."
-    },
-    {
-     "a": "Serum IgG, IgM, IgA",
-     "b": "Indicates protein loss or decreased synthesis."
-    },
-    {
-     "a": "Coagulation profile",
-     "b": "May signal consumption or liver failure."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapid weight gain, respiratory distress, or altered mental status suggest fluid overload or severe hypoalbuminaemia.",
+   "h": "Exam approach",
+   "p": "Ask about urine froth, diet, jaundice, infection and chronic illness. Examine for oedema, ascites, jaundice and signs of the underlying disease.",
    "b": [
-    "Respiratory failure",
-    "Cardiac decompensation",
-    "Sepsis"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat underlying cause, replace albumin if needed, and support organ function.",
-   "b": [
-    "Treat infection with appropriate antibiotics"
+    "Measure serum albumin and interpret with total protein and globulin.",
+    "Test urine for protein; nephrotic-range proteinuria supports nephrotic syndrome.",
+    "Check liver tests, INR and creatinine to find the cause.",
+    "Look for pitting oedema that moves up the legs and ascites with shifting dullness.",
+    "Distinguish transudate from exudate in pleural or peritoneal fluid.",
+    "Present cause, severity, complications and a targeted management plan."
    ],
    "t": [
     {
-     "a": "Albumin infusion",
-     "b": "Improves intravascular volume and reduces edema."
+     "a": "Serum albumin",
+     "b": "Below 3.5 g/dL is hypoalbuminaemia; below 2.5 g/dL is severe."
     },
     {
-     "a": "Diuretics",
-     "b": "Promotes diuresis but monitor electrolytes."
+     "a": "Urine protein",
+     "b": "Heavy loss suggests nephrotic syndrome; quantify with protein-creatinine ratio."
     },
     {
-     "a": "ACE inhibitors/ARBs",
-     "b": "Reduce glomerular pressure and protein loss."
-    },
-    {
-     "a": "Nutritional support",
-     "b": "Increase calories and protein to aid synthesis."
+     "a": "Liver tests and INR",
+     "b": "Abnormal results point to impaired hepatic synthesis of plasma proteins."
     }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Monitor albumin, edema, and renal function. Prevent infections and malnutrition.",
-   "b": [
-    "Regular albumin checks every 4–6 weeks"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Hypoalbuminaemia can mimic heart failure or liver disease; differentiate by imaging and liver tests.",
-   "b": [
-    "Heart failure (fluid overload)",
-    "Cirrhosis (low synthetic function)"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe edema with respiratory distress",
-  "Rapid weight gain",
-  "Altered consciousness",
-  "Signs of infection unresponsive to treatment"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does low albumin cause edema?",
-   "a": "Albumin maintains oncotic pressure; low levels allow fluid to leak into interstitial spaces."
+   "q": "What are plasma proteins?",
+   "a": "Albumin, globulins, and fibrinogen made mainly by the liver; they maintain oncotic pressure, transport substances, and support immunity and clotting."
   },
   {
-   "q": "Can infections cause hypoalbuminaemia?",
-   "a": "Yes, sepsis increases capillary permeability and protein loss."
+   "q": "What albumin level indicates hypoalbuminaemia?",
+   "a": "Albumin less than 3.5 g/dL indicates hypoalbuminaemia."
   },
   {
-   "q": "Is albumin replacement always needed?",
-   "a": "Only if hypoalbuminaemia is severe or symptomatic; otherwise treat the cause."
+   "q": "What are common causes of hypoalbuminaemia in low-resource hospitals?",
+   "a": "Nephrotic syndrome, liver cirrhosis, protein-energy malnutrition, severe infections such as sepsis and malaria, and major trauma."
+  },
+  {
+   "q": "How does hypoalbuminaemia cause oedema?",
+   "a": "Low albumin lowers plasma oncotic pressure, allowing fluid to move into the interstitial space and produce pitting oedema."
   }
  ],
  "exam": [
-  "Explain how hypoalbuminaemia leads to pulmonary edema in a patient with nephrotic syndrome.",
-  "Describe the diagnostic workup for a patient presenting with generalized edema and low serum albumin.",
-  "Discuss management steps for a patient with severe hypoalbuminaemia due to liver cirrhosis in a low‑resource setting."
+  "List the major plasma proteins and their main functions — Albumin maintains oncotic pressure and transports drugs, hormones, and fatty acids; globulins provide immunity and transport; fibrinogen is essential for clotting.",
+  "Define hypoalbuminaemia and its severity grades — Albumin less than 3.5 g/dL; mild 3.0 to 3.5 g/dL, moderate 2.5 to 3.0 g/dL, severe less than 2.5 g/dL.",
+  "Describe how hypoalbuminaemia produces peripheral oedema — Reduced plasma oncotic pressure shifts fluid into the interstitium, causing pitting oedema that is worse in dependent areas.",
+  "Name four common causes of hypoalbuminaemia in East African low-resource hospitals — Nephrotic syndrome, liver cirrhosis, protein-energy malnutrition, and severe infections such as sepsis and malaria.",
+  "Distinguish nephrotic syndrome from simple proteinuria — Nephrotic syndrome includes heavy proteinuria, hypoalbuminaemia, oedema, and often hyperlipidaemia; proteinuria alone does not define it.",
+  "Explain why plasma protein binding matters for drug distribution — Only unbound drug is active and can distribute to tissues or be eliminated; low albumin increases free fraction of highly bound drugs.",
+  "Describe the role of the vascular endothelium regarding plasma proteins — It acts as a barrier to plasma protein movement and is a site for immune complex deposition.",
+  "List clinical features of significant hypoalbuminaemia — Peripheral pitting oedema, weight gain from fluid retention, shortness of breath if pleural effusion or pulmonary oedema develops.",
+  "Name key investigations for a patient with hypoalbuminaemia — Serum albumin, urine protein assessment, liver function tests, and evaluation for infection or malnutrition.",
+  "Identify red flags and complications of severe hypoalbuminaemia — Respiratory failure, cardiac decompensation, sepsis, and increased risk of infections due to impaired immunity.",
+  "Outline initial management of hypoalbuminaemia — Treat the underlying cause, such as appropriate antibiotics for infection, and monitor albumin regularly, for example every 4 to 6 weeks.",
+  "Explain how heart failure can be confused with hypoalbuminaemia — Both cause oedema and shortness of breath, but heart failure shows raised jugular venous pressure and cardiac findings, whereas hypoalbuminaemia reflects low oncotic pressure from low albumin."
+ ],
+ "mcqs": [
+  {
+   "q": "A 7‑year‑old boy from a rural clinic presents with facial puffiness, ascites and urine dipstick 3+ protein. Which investigation best confirms the most likely cause?",
+   "o": [
+    "Serum complement levels",
+    "Renal ultrasound",
+    "Kidney biopsy",
+    "Serum albumin measurement",
+    "Urine culture"
+   ],
+   "a": 2,
+   "e": "Kidney biopsy provides histologic diagnosis of nephrotic syndrome, the most likely cause. Complement is for lupus, ultrasound screens anatomy, albumin is low but not diagnostic, culture rules out infection."
+  },
+  {
+   "q": "In a patient with hypoalbuminaemia of 2.3 g/dL, which physical sign most directly reflects reduced plasma oncotic pressure?",
+   "o": [
+    "Peripheral pitting edema",
+    "Jaundice",
+    "Hyperpigmented skin",
+    "Elevated jugular venous pressure",
+    "Tachypnoea"
+   ],
+   "a": 0,
+   "e": "Peripheral pitting edema results from fluid shift into interstitium due to low oncotic pressure. Jaundice reflects bilirubin, hyperpigmentation is unrelated, JVP rise indicates volume overload, tachypnoea is nonspecific."
+  },
+  {
+   "q": "A 45‑year‑old woman with chronic hepatitis B develops leg swelling. Which laboratory pattern best distinguishes hepatic from renal protein loss?",
+   "o": [
+    "Serum albumin 2.8 g/dL, urine protein‑creatinine ratio 0.2 g/g",
+    "Serum albumin 2.8 g/dL, urine protein‑creatinine ratio 3.5 g/g",
+    "Serum albumin 4.0 g/dL, urine protein‑creatinine ratio 3.5 g/g",
+    "Serum albumin 4.0 g/dL, urine protein‑creatinine ratio 0.2 g/g",
+    "Serum albumin 3.6 g/dL, urine protein‑creatinine ratio 1.0 g/g"
+   ],
+   "a": 1,
+   "e": "A high urine protein‑creatinine ratio (>3 g/g) with low serum albumin indicates renal loss (nephrotic syndrome). Low ratio with low albumin suggests hepatic synthesis failure."
+  },
+  {
+   "q": "Which of the following best explains why patients with severe malnutrition develop edema despite normal cardiac function?",
+   "o": [
+    "Increased capillary hydrostatic pressure",
+    "Reduced plasma albumin lowering oncotic pressure",
+    "Elevated systemic vascular resistance",
+    "Hyperthyroidism",
+    "Excess dietary sodium"
+   ],
+   "a": 1,
+   "e": "Reduced plasma albumin lowers oncotic pressure, allowing fluid to leave vasculature and cause edema. Hydrostatic pressure is normal, vascular resistance and thyroid status are unrelated, sodium intake is not primary."
+  },
+  {
+   "q": "A patient with nephrotic syndrome develops a new fever and cough. Which complication should be most urgently considered?",
+   "o": [
+    "Pulmonary embolism",
+    "Spontaneous bacterial peritonitis",
+    "Deep vein thrombosis",
+    "Pneumocystis pneumonia",
+    "Acute myocardial infarction"
+   ],
+   "a": 2,
+   "e": "Nephrotic syndrome markedly raises thrombotic risk; deep vein thrombosis is common and can progress to pulmonary embolism. Infection complications are also possible but DVT is the most urgent."
+  },
+  {
+   "q": "Which laboratory finding best predicts response to corticosteroid therapy in minimal‑change disease?",
+   "o": [
+    "Serum IgE >200 IU/mL",
+    "Age <12 years",
+    "Serum cholesterol >300 mg/dL",
+    "Urine sodium excretion >150 mmol/day",
+    "Presence of hypertension"
+   ],
+   "a": 1,
+   "e": "Children younger than 12 years have the highest remission rates with steroids in minimal‑change disease. IgE, cholesterol, sodium loss and hypertension do not predict response."
+  },
+  {
+   "q": "A child with nephrotic syndrome has serum albumin 2.2 g/dL and generalised pitting oedema. Which complication is most directly caused by loss of plasma proteins in urine?",
+   "o": [
+    "Hyperglycaemia",
+    "Hypovolaemia with increased thrombosis risk",
+    "Metabolic alkalosis",
+    "Hyperkalaemia",
+    "Hypocalcaemia due to vitamin D deficiency"
+   ],
+   "a": 1,
+   "e": "Urinary loss of antithrombin and other clotting proteins creates a prothrombotic state with effective arterial underfilling. Hyperglycaemia, alkalosis, hyperkalaemia and vitamin D-related hypocalcaemia are not direct consequences of protein loss."
+  },
+  {
+   "q": "A patient with severe malaria has serum albumin 2.0 g/dL. Which finding best supports hypoalbuminaemia rather than heart failure as the cause of oedema?",
+   "o": [
+    "Raised jugular venous pressure",
+    "Pitting oedema that improves with leg elevation",
+    "Reduced plasma oncotic pressure with normal cardiac filling pressures",
+    "Third heart sound",
+    "Hepatojugular reflux"
+   ],
+   "a": 2,
+   "e": "Hypoalbuminaemia lowers oncotic pressure and causes oedema without raised venous pressure. Raised JVP, third heart sound and hepatojugular reflux indicate cardiac failure; improvement with elevation is non-specific."
+  },
+  {
+   "q": "An adult with cirrhosis and ascites has serum albumin 2.4 g/dL. Which management principle is most appropriate?",
+   "o": [
+    "Restrict all protein intake",
+    "Treat precipitating infection and manage sodium and fluid balance",
+    "Start systemic corticosteroids",
+    "Transfuse fresh frozen plasma routinely",
+    "Avoid diuretics completely"
+   ],
+   "a": 1,
+   "e": "Cirrhotic hypoalbuminaemia is managed by treating triggers such as infection and regulating sodium and fluid. Protein restriction is not routine, corticosteroids are not standard, fresh frozen plasma is not given solely for low albumin, and diuretics are not absolutely avoided."
+  },
+  {
+   "q": "A pregnant woman in a malaria-endemic area has severe anaemia, hypoalbuminaemia and generalised oedema. Which condition should be prioritised for treatment?",
+   "o": [
+    "Physiological anaemia of pregnancy",
+    "Severe malaria",
+    "Iron deficiency alone",
+    "Normal pregnancy oedema",
+    "Gestational diabetes"
+   ],
+   "a": 1,
+   "e": "Severe malaria can cause hypoalbuminaemia, anaemia and oedema and is life-threatening in pregnancy. Physiological anaemia and normal pregnancy oedema do not explain severe hypoalbuminaemia; iron deficiency and gestational diabetes are less urgent."
+  },
+  {
+   "q": "A patient with nephrotic syndrome develops sudden flank pain and haematuria. Which complication is most likely?",
+   "o": [
+    "Renal vein thrombosis",
+    "Acute tubular necrosis",
+    "Urinary tract infection",
+    "Nephrolithiasis",
+    "Bladder rupture"
+   ],
+   "a": 1,
+   "e": "Nephrotic syndrome causes urinary loss of anticoagulant proteins, predisposing to renal vein thrombosis, which presents with flank pain and haematuria. The other options are not characteristic complications."
+  },
+  {
+   "q": "A patient with low serum albumin is prescribed a highly protein-bound drug. Which pharmacokinetic change is expected?",
+   "o": [
+    "Decreased volume of distribution only",
+    "Increased free fraction and potentially increased effect",
+    "Guaranteed toxicity regardless of dose",
+    "Complete absence of drug effect",
+    "Faster hepatic metabolism in all cases"
+   ],
+   "a": 1,
+   "e": "Hypoalbuminaemia reduces binding sites, increasing the unbound active drug fraction and possibly its effect. It does not guarantee toxicity, abolish effect, or universally accelerate metabolism."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 10-year-old child in a rural hospital has heavy proteinuria, generalised pitting oedema and serum albumin 2.0 g/dL. Name the likely syndrome and explain why oedema forms.",
+   "marks": 5,
+   "answer": "Nephrotic syndrome. Heavy urinary protein loss lowers plasma albumin below 2.5 g/dL, reducing plasma oncotic pressure. Fluid moves from the intravascular space into the interstitium, causing pitting oedema."
+  },
+  {
+   "q": "A patient with advanced cirrhosis has serum albumin 2.8 g/dL and ascites. Name the mechanism of hypoalbuminaemia and one complication of low oncotic pressure.",
+   "marks": 5,
+   "answer": "Reduced hepatic synthesis of albumin lowers plasma oncotic pressure. Fluid accumulates in the peritoneal cavity as ascites, which can become infected (spontaneous bacterial peritonitis)."
+  },
+  {
+   "q": "A child with severe protein-energy malnutrition has serum albumin 2.4 g/dL. Classify the severity and name one effect on drug handling.",
+   "marks": 5,
+   "answer": "Moderate hypoalbuminaemia (albumin 2.5-3.0 g/dL). Reduced plasma protein binding increases the free fraction of highly protein-bound drugs, potentially increasing drug effect or toxicity."
+  },
+  {
+   "q": "A patient with sepsis has serum albumin 2.9 g/dL. Name one mechanism and one clinical feature of hypoalbuminaemia in sepsis.",
+   "marks": 5,
+   "answer": "Inflammation reduces hepatic albumin synthesis and increases capillary leak. Generalised pitting oedema may develop, worsening tissue oxygenation and shock."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hypoalbuminaemia in a low-resource hospital: causes, mechanism of oedema, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Hypoalbuminaemia is serum albumin below 3.5 g/dL. Common causes in East African and low-resource hospitals are nephrotic syndrome, liver cirrhosis, protein-energy malnutrition, severe infections such as sepsis and malaria, and major trauma. Nephrotic syndrome causes heavy urinary loss of albumin. Cirrhosis reduces hepatic synthesis. Malnutrition reduces substrate availability. Sepsis increases capillary leak and suppresses synthesis. **Mechanism of oedema (4 marks)** Albumin is the main plasma protein maintaining oncotic pressure. When albumin falls below 3.5 g/dL, intravascular oncotic pressure falls. Fluid leaves capillaries and accumulates in the interstitium. In the dependent parts of the body this produces pitting oedema; pressing the skin over the shin or sacrum leaves a persistent indentation. **Clinical features (4 marks)** Patients may report weight gain and shortness of breath. Examination shows generalised pitting oedema, often worse over the shins and sacrum. Ascites may be present; in shifting dullness the fluid falls to the dependent flank, making that flank dull and the upper flank resonant. Severe hypoalbuminaemia can contribute to respiratory failure and cardiac decompensation. **Investigations (4 marks)** Measure serum albumin to confirm and grade severity: mild 3.0-3.5 g/dL, moderate 2.5-3.0 g/dL, severe below 2.5 g/dL. Test urine for protein using dipstick and quantify with urine protein-creatinine ratio where available. Assess liver function, renal function and screen for infection, including malaria and blood cultures, according to local protocols. **Management (4 marks)** Treat the underlying cause: appropriate antibiotics for sepsis, antimalarials for malaria, nutritional rehabilitation for malnutrition, and specific therapy for nephrotic syndrome or cirrhosis. Avoid routine albumin infusion unless clearly indicated. Monitor albumin every 4-6 weeks and review fluid status regularly. **Complications (4 marks)** Reduced oncotic pressure promotes ascites and peripheral oedema. Ascites can become infected, causing spontaneous bacterial peritonitis. Severe hypoalbuminaemia increases the risk of respiratory failure, cardiac decompensation and sepsis. Immune function may be impaired, worsening outcomes in infections common in low-resource settings."
+  }
  ],
  "related": [
+  "Albumin",
   "Nephrotic syndrome",
   "Liver cirrhosis",
+  "Protein-energy malnutrition",
   "Sepsis",
-  "Malnutrition",
-  "Burns"
+  "Malaria",
+  "Oedema",
+  "Plasma protein binding"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and a systematic physical exam identify the pattern of plasma‑protein loss, synthesis failure and fluid shift. In low‑resource settings rely on bedside signs and simple bedside tests.",
-    "b": [
-     "Ask about recent infections, malaria, TB, HIV, or sepsis; note any diarrhoea or protein‑losing gut disease.",
-     "Inquire about liver disease signs – jaundice, alcohol use, hepatitis exposure, or cirrhosis complications.",
-     "Ask about renal symptoms – frothy urine, swelling after a cold, or known nephrotic syndrome.",
-     "Record weight changes, diet, pregnancy status, and use of nephrotoxic drugs or herbal remedies.",
-     "Determine duration and progression of edema, ascites or pleural effusion."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for peripheral pitting edema, facial swelling, ascites bulge, and cachexia; positive indicates fluid accumulation but cannot quantify volume or differentiate transudate vs exudate."
-     },
-     {
-      "a": "Peripheral pitting edema test",
-      "b": "Apply firm pressure with thumb for 5 seconds; a persistent indentation after release confirms pitting; positive suggests low oncotic pressure but cannot tell exact albumin level."
-     },
-     {
-      "a": "Shifting dullness (ascites)",
-      "b": "Percuss from central resonance outward; dullness that shifts when patient turns indicates free fluid; positive shows ascites but cannot identify cause (e.g., portal hypertension vs hypoalbuminaemia)."
-     },
-     {
-      "a": "Fluid thrill",
-      "b": "Tap one flank while placing hand on opposite flank; a palpable wave confirms moderate‑large ascites; cannot differentiate exudate from transudate."
-     },
-     {
-      "a": "Thoracic auscultation",
-      "b": "Reduced breath sounds and dullness at bases suggest pleural effusion; bedside test cannot quantify protein content of the fluid."
-     },
-     {
-      "a": "Capillary refill and skin turgor",
-      "b": "Delayed refill or poor turgor supports hypovolemia despite edema; cannot replace laboratory measurement of serum albumin."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Laboratory and point‑of‑care tests clarify the origin of protein loss, synthetic capacity and inflammatory state. When a test is unavailable, use clinical surrogates.",
-    "b": [
-     "Serum albumin – primary marker of oncotic pressure; <3.5 g/dL indicates hypoalbuminaemia; <2.5 g/dL denotes severe loss."
-    ],
-    "t": [
-     {
-      "a": "Serum albumin",
-      "b": "Answers: current oncotic status. <3.5 g/dL = hypoalbuminaemia; <2.5 g/dL = severe. If unavailable, use urine dipstick protein and clinical edema severity."
-     },
-     {
-      "a": "Serum total protein and electrophoresis",
-      "b": "Answers: globulin pattern. Low albumin with raised γ‑globulin suggests chronic inflammation; monoclonal spike suggests plasma‑cell dyscrasia. If electrophoresis unavailable, measure globulin = total‑protein‑albumin."
-     },
-     {
-      "a": "Urine protein‑creatinine ratio (UPCR)",
-      "b": "Answers: renal protein loss. UPCR ≥3 g/g approximates nephrotic‑range proteinuria. If lab unavailable, use 24‑h urine collection or dipstick ≥3+ as surrogate."
-     },
-     {
-      "a": "Serum‑ascites albumin gradient (SAAG)",
-      "b": "Answers: portal hypertension vs other causes. SAAG = serum albumin – ascitic albumin; ≥1.1 g/dL = portal hypertension; <1.1 g/dL = peritoneal disease or hypoalbuminaemia."
-     },
-     {
-      "a": "Serum ceruloplasmin",
-      "b": "Answers: Wilson’s disease. Low ceruloplasmin (<20 mg/dL) supports diagnosis; if unavailable, rely on Kayser‑Fleischer rings and urinary copper."
-     },
-     {
-      "a": "Serum ferritin and transferrin saturation",
-      "b": "Answers: iron status. Ferritin low with high transferrin saturation indicates iron‑deficiency; ferritin rises when inflammation raises acute‑phase proteins."
-     },
-     {
-      "a": "Alpha‑fetoprotein (AFP)",
-      "b": "Answers: hepatocellular carcinoma marker. AFP >400 ng/mL in cirrhotic patient suggests HCC; if unavailable, use ultrasound and clinical suspicion."
-     },
-     {
-      "a": "Von Willebrand factor antigen",
-      "b": "Answers: VWF deficiency causing bleeding and impaired FVIII carrier function. Low VWF antigen confirms VWD type 3; if unavailable, use bleeding score and FVIII levels."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates albumin level, edema distribution and underlying aetiology to guide urgency of treatment.",
-    "b": [
-     "Hypoalbuminaemia severity: mild 3.0‑3.5 g/dL, moderate 2.5‑3.0 g/dL, severe <2.5 g/dL.",
-     "Edema staging: 1 = peripheral pitting only; 2 = peripheral plus ascites; 3 = peripheral, ascites, and pleural effusion.",
-     "Nephrotic‑syndrome classification: minimal change, focal segmental glomerulosclerosis, membranous; proteinuria ≥3.5 g/24 h confirms nephrotic range."
-    ],
-    "t": [
-     {
-      "a": "Etiologic classification",
-      "b": "Answers: primary renal loss, hepatic synthetic failure, gastrointestinal loss, cutaneous loss, or increased catabolism. Determines definitive therapy."
-     },
-     {
-      "a": "Severity grading for cirrhosis‑related hypoalbuminaemia",
-      "b": "Answers: Child‑Pugh score incorporates albumin; albumin <2.8 g/dL adds 1 point to severity."
-     }
-    ]
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic hypoalbuminaemia‑related edema; careful history, targeted tests and bedside signs separate them.",
-    "b": [
-     "Congestive heart failure – edema with high jugular venous pressure, pulmonary crackles, and normal albumin."
-    ],
-    "t": [
-     {
-      "a": "Cardiac failure",
-      "b": "Points: dyspnoea, orthopnoea, elevated JVP, S3 gallop. Separate by bedside cardiac exam and BNP; albumin usually normal."
-     },
-     {
-      "a": "Nephritic syndrome",
-      "b": "Points: hematuria, hypertension, modest proteinuria (<3.5 g/24 h). Separate by urine microscopy and serum complement."
-     },
-     {
-      "a": "Nephrotic‑range proteinuria from minimal change disease",
-      "b": "Points: sudden edema, selective loss of albumin, normal renal function. Separate by UPCR ≥3 g/g and response to steroids."
-     },
-     {
-      "a": "Severe malnutrition (kwashiorkor)",
-      "b": "Points: fatty liver, skin lesions, low weight, albumin <2.5 g/dL. Separate by anthropometry and dietary history; no portal hypertension."
-     },
-     {
-      "a": "Hypothyroidism‑related myxedema",
-      "b": "Points: cold intolerance, dry skin, slowed reflexes. Separate by TSH elevation; albumin may be low but edema is non‑pitting."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured approach ensures safe correction of hypoalbuminaemia and its complications while treating the underlying cause.",
-    "b": [
-     "1. Stabilise airway, breathing, circulation; give supplemental oxygen if respiratory distress.",
-     "2. Identify and treat the primary cause (e.g., start anti‑TB therapy for TB‑related protein loss, give diuretics for ascites secondary to cirrhosis).",
-     "3. Replace intravascular volume with albumin infusion when oncotic pressure is critically low (e.g., serum albumin <2.5 g/dL with hypotension or renal dysfunction).",
-     "4. Initiate disease‑specific therapy: steroids for minimal‑change nephrotic syndrome, antivirals for hepatitis‑related liver disease, nutritional rehabilitation for severe malnutrition.",
-     "5. Monitor fluid balance, daily weight, serum albumin, electrolytes, renal function and mental status.",
-     "6. Escalate to intensive care if refractory hypotension, pulmonary oedema, or hepatic encephalopathy develops; arrange referral for liver transplant or dialysis as indicated."
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Awareness of adverse effects and interactions prevents iatrogenic harm while correcting plasma‑protein deficits.",
-    "b": [
-     "Albumin infusion can precipitate pulmonary oedema in patients with cardiac failure – monitor central venous pressure and stop infusion if crackles develop.",
-     "Loop diuretics (furosemide) may cause hypokalaemia and ototoxicity – supplement potassium and avoid high‑dose rapid bolus.",
-     "Spironolactone improves ascites but can raise serum potassium; check potassium daily and hold if >5.5 mmol/L.",
-     "Corticosteroids increase infection risk and hyperglycaemia – give prophylactic antibiotics in high‑risk patients and monitor blood glucose.",
-     "Antiretroviral drugs (e.g., protease inhibitors) can worsen hypoalbuminaemia via hepatic toxicity – review liver function and adjust regimen."
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Prompt recognition of worsening fluid overload or organ dysfunction guides timely escalation.",
-    "b": [
-     "Rapid weight gain >2 kg in 24 h or new peripheral oedema suggests fluid overload – increase diuretic intensity or add albumin.",
-     "Development of tense ascites with tense abdominal distension and respiratory compromise – consider large‑volume paracentesis with albumin replacement.",
-     "Pulmonary oedema with crackles, hypoxia, or need for >2 L oxygen – start non‑invasive ventilation and urgent ICU referral.",
-     "Hepatic encephalopathy (asterixis, altered mental status) – give lactulose, consider rifaximin, and assess for transplant eligibility.",
-     "Acute kidney injury (creatinine rise >0.3 mg/dL in 48 h) – stop nephrotoxic drugs, optimise perfusion, and consider renal replacement therapy."
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV infection can cause protein‑losing nephropathy and opportunistic infections; CD4 count guides prophylaxis and ART selection.",
-     "Active tuberculosis may cause protein‑losing enteropathy; anti‑TB drugs can be hepatotoxic – monitor transaminases closely.",
-     "Severe malnutrition lowers albumin independently of disease; use mid‑upper arm circumference and BMI to gauge nutritional status.",
-     "Pregnancy increases plasma volume; albumin falls physiologically – interpret values in context and avoid teratogenic drugs.",
-     "Diabetes predisposes to nephrotic syndrome; strict glycaemic control reduces further glomerular damage.",
-     "Alcoholic liver disease adds a direct synthetic defect; abstinence is essential and benzodiazepines should be avoided for hepatic encephalopathy.",
-     "Renal failure limits albumin clearance and alters diuretic response – adjust dosing and consider dialysis for refractory fluid overload.",
-     "Elderly patients have reduced hepatic reserve and are more prone to drug‑induced nephrotoxicity – start all medications at low dose and monitor closely."
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and therapy to vulnerable populations ensures equitable care in low‑resource settings.",
-    "b": [
-     "Children: use weight‑based albumin replacement; avoid high‑dose diuretics; assess growth charts and consider congenital nephrotic syndromes.",
-     "Pregnancy: prioritize maternal safety; use albumin and diuretics only when benefits outweigh fetal risk; avoid ACE inhibitors.",
-     "Elderly: start diuretics slowly; monitor renal function and electrolytes daily; consider frailty when deciding on invasive procedures.",
-     "People with HIV: coordinate with ART team; avoid protease inhibitors if liver synthetic function is severely impaired; screen for opportunistic infections.",
-     "Low‑resource settings: when serum albumin is unavailable, use clinical scoring (edema grade, ascites fluid thrill) to guide therapy; use locally prepared albumin if commercial product is scarce."
-    ],
-    "t": [
-     {
-      "a": "Exam question 1",
-      "b": "Describe the bedside steps to confirm ascites and explain why shifting dullness cannot differentiate transudate from exudate."
-     },
-     {
-      "a": "Exam question 2",
-      "b": "Interpret a serum‑ascites albumin gradient of 1.8 g/dL and state the next management step."
-     },
-     {
-      "a": "Exam question 3",
-      "b": "List the primary molecular feature of the glomerular filtration barrier that prevents albumin loss."
-     },
-     {
-      "a": "Exam question 4",
-      "b": "Identify the plasma protein that falls markedly in Wilson’s disease and explain its diagnostic limitation."
-     },
-     {
-      "a": "Exam question 5",
-      "b": "Outline the drug regimen for a patient with minimal‑change nephrotic syndrome in a district hospital."
-     },
-     {
-      "a": "Exam question 6",
-      "b": "When should albumin infusion be withheld in a patient with congestive heart failure?"
-     },
-     {
-      "a": "Exam question 7",
-      "b": "Explain how chronic hepatitis B infection confounds interpretation of gamma‑globulin levels."
-     },
-     {
-      "a": "Exam question 8",
-      "b": "Discuss the impact of severe malnutrition on serum albumin thresholds for diagnosing hypoalbuminaemia."
-     },
-     {
-      "a": "Exam question 9",
-      "b": "What additional investigations are required when a patient on anti‑TB therapy develops rising transaminases?"
-     },
-     {
-      "a": "Exam question 10",
-      "b": "Describe the management modifications needed for a pregnant woman with nephrotic syndrome and serum albumin 2.2 g/dL."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Serum albumin <3.5 g/dL defines hypoalbuminaemia; <2.5 g/dL is severe.",
-   "Nephrotic syndrome proteinuria >3.5 g/24 h with serum albumin <3.0 g/dL.",
-   "Serum‑ascites albumin gradient (SAAG) ≥1.1 g/dL indicates portal hypertension.",
-   "Serum ferritin rises when iron stores exceed 30 µg/L; low ferritin <15 µg/L suggests iron‑deficiency.",
-   "Alpha‑1‑antitrypsin deficiency is diagnosed when serum level <100 mg/dL.",
-   "Ceruloplasmin normal range 20–35 mg/dL; <20 mg/dL supports Wilson’s disease.",
-   "AFP >400 ng/mL is a tumor marker suggestive of hepatocellular carcinoma."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What is the primary molecular feature of the glomerular filtration barrier that prevents albumin loss?",
-    "a": "The negatively charged heparan‑sulfate proteoglycans in the endothelial glycocalyx and podocyte slit diaphragm repel albumin.",
-    "hot": true
-   },
-   {
-    "q": "Which plasma protein decrease causes reduced oncotic pressure in cirrhosis‑related ascites?",
-    "a": "Albumin synthesis falls, lowering plasma oncotic pressure and promoting fluid transudation.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which circulating protein shows a rapid, marked negative acute‑phase response during systemic inflammation?",
-    "a": "Serum albumin decreases sharply during acute inflammation.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "What is the name of the homogeneous eosinophilic extracellular material that occludes capillaries after plasma‑protein leakage?",
-    "a": "Fibrinous exudate (fibrin deposition) forms the eosinophilic material.",
-    "past": true
-   },
-   {
-    "q": "Identify the major copper‑binding plasma protein reduced in Wilson’s disease.",
-    "a": "Ceruloplasmin is the major copper‑carrying protein; levels fall in Wilson’s disease.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Which plasma protein is up‑regulated in iron‑deficiency anemia?",
-    "a": "Transferrin synthesis rises, increasing total iron‑binding capacity.",
-    "past": true
-   },
-   {
-    "q": "Which tumor marker is primarily associated with primary liver cancer?",
-    "a": "Alpha‑fetoprotein (AFP) elevation is characteristic of hepatocellular carcinoma.",
-    "past": true
-   },
-   {
-    "q": "Which inherited bleeding disorder involves deficiency of a plasma protein required for platelet adhesion and factor VIII transport?",
-    "a": "Von Willebrand disease – deficiency of von Willebrand factor.",
-    "past": true
-   },
-   {
-    "q": "List the plasma proteins that bind heme and explain their relevance in intravascular hemolysis.",
-    "a": "Haptoglobin binds free hemoglobin; hemopexin binds free heme. Low haptoglobin and high free hemoglobin indicate intravascular hemolysis."
-   },
-   {
-    "q": "What bedside steps confirm ascites and what cannot be determined by physical exam alone?",
-    "a": "Inspect for abdominal distension, percuss flank dullness, perform shifting dullness and fluid thrill. Exam cannot quantify fluid volume or differentiate transudate vs exudate."
-   },
-   {
-    "q": "How do you calculate SAAG and what threshold changes management?",
-    "a": "SAAG = serum albumin – ascitic albumin. ≥1.1 g/dL suggests portal hypertension; <1.1 g/dL prompts evaluation for infection, malignancy, or TB."
-   },
-   {
-    "q": "When albumin measurement is unavailable, what clinical surrogate can be used?",
-    "a": "Assess for peripheral edema, ascites, and nutritional status; use urine protein dipstick and clinical liver disease signs."
-   },
-   {
-    "q": "Why is routine albumin infusion avoided in uncomplicated hypoalbuminaemia?",
-    "a": "It provides temporary oncotic boost but does not treat underlying loss; risks include volume overload and pulmonary edema."
-   },
-   {
-    "q": "How does HIV infection confound plasma‑protein interpretation?",
-    "a": "Chronic inflammation lowers albumin and raises globulins; opportunistic infections may cause acute‑phase rises, masking underlying loss."
-   },
-   {
-    "q": "What is the first step in managing a patient with severe hypoalbuminaemia secondary to cirrhosis?",
-    "a": "Treat precipitating factors (infection, GI bleed), optimise nutrition, and consider diuretics for fluid overload; albumin infusion only if hypotension or renal dysfunction."
-   },
-   {
-    "q": "What are the key history questions when evaluating generalized edema?",
-    "a": "Onset, progression, associated weight gain, urine output, recent infections, liver disease signs, medication use (NSAIDs, ACE‑I), and dietary protein intake."
-   },
-   {
-    "q": "Explain why hypoalbuminaemia can mimic heart failure on examination.",
-    "a": "Low oncotic pressure causes peripheral edema and pulmonary congestion, producing dyspnoea and crackles similar to congestive failure."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45‑year‑old man with known cirrhosis presents with new abdominal distension. Serum albumin 2.3 g/dL, ascitic fluid albumin 1.0 g/dL. What does the SAAG indicate?",
-    "o": [
-     "Peritoneal carcinomatosis",
-     "Portal hypertension",
-     "Tuberculous peritonitis",
-     "Nephrotic syndrome"
-    ],
-    "a": 1,
-    "e": "SAAG = 2.3‑1.0 = 1.3 g/dL (≥1.1) points to portal hypertension."
-   },
-   {
-    "q": "Which plasma protein is most useful to monitor acute‑phase response in sepsis in a low‑resource setting?",
-    "o": [
-     "Albumin",
-     "Ceruloplasmin",
-     "C‑reactive protein",
-     "Alpha‑1‑antitrypsin"
-    ],
-    "a": 2,
-    "e": "CRP rises rapidly and is inexpensive to measure."
-   },
-   {
-    "q": "A child with recurrent epistaxis and prolonged bleeding time is found to have low plasma von Willebrand factor. Which additional test confirms the diagnosis?",
-    "o": [
-     "Ristocetin cofactor assay",
-     "PT",
-     "aPTT",
-     "Platelet aggregation with ADP"
-    ],
-    "a": 0,
-    "e": "Ristocetin cofactor activity directly measures vWF function."
-   },
-   {
-    "q": "In a patient with nephrotic syndrome, which of the following explains the development of pulmonary edema?",
-    "o": [
-     "Increased capillary hydrostatic pressure",
-     "Decreased plasma oncotic pressure",
-     "Left‑sided heart failure",
-     "Pulmonary infection"
-    ],
-    "a": 1,
-    "e": "Low albumin reduces oncotic pressure, allowing fluid to leak into lungs."
-   },
-   {
-    "q": "Which plasma protein level is most likely to be low in chronic liver disease but normal in nephrotic syndrome?",
-    "o": [
-     "Immunoglobulin G",
-     "Transferrin",
-     "Fibrinogen",
-     "Albumin"
-    ],
-    "a": 3,
-    "e": "Albumin synthesis falls in liver disease; nephrotic syndrome loses albumin but hepatic synthesis may remain normal."
-   },
-   {
-    "q": "A 30‑year‑old woman with Wilson’s disease has serum ceruloplasmin 12 mg/dL. Which finding supports the diagnosis?",
-    "o": [
-     "Low haptoglobin",
-     "Elevated AFP",
-     "Kayser‑Fleischer rings",
-     "High CRP"
-    ],
-    "a": 2,
-    "e": "Kayser‑Fleischer rings are classic ocular deposits of copper."
-   },
-   {
-    "q": "Which of the following is the best bedside test to differentiate transudate from exudate when laboratory analysis is unavailable?",
-    "o": [
-     "Serum‑fluid protein gradient",
-     "Pleural fluid pH",
-     "Fluid colour",
-     "Fluid viscosity"
-    ],
-    "a": 0,
-    "e": "A serum‑fluid protein gradient >0.5 g/dL suggests transudate."
-   },
-   {
-    "q": "A patient with severe hypoalbuminaemia develops sudden dyspnoea and bilateral crackles. Which intervention should be avoided initially?",
-    "o": [
-     "Oxygen therapy",
-     "Loop diuretics",
-     "Non‑invasive ventilation",
-     "IV albumin"
-    ],
-    "a": 3,
-    "e": "Albumin can worsen pulmonary oedema by increasing intravascular volume."
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Confusing low albumin with low total protein; total protein may be normal if globulins are high.",
-   "Assuming all edema is due to hypoalbuminaemia without assessing cardiac or renal causes.",
-   "Using albumin infusion routinely; it does not correct underlying loss and may cause overload.",
-   "Failing to calculate SAAG; missing portal hypertension as the cause of ascites.",
-   "Neglecting to assess for infection before starting diuretics in cirrhosis, risking spontaneous bacterial peritonitis.",
-   "Misinterpreting a normal CRP as absence of inflammation; acute‑phase response may be blunted in severe liver disease.",
-   "Overlooking the need for sodium restriction in managing oedema.",
-   "Not considering HIV or TB as confounders that alter plasma‑protein patterns."
-  ],
-  "exam": [
-   "What is the primary molecular feature of the glomerular filtration barrier that prevents albumin loss? — The negatively charged heparan‑sulfate proteoglycans in the endothelial glycocalyx and podocyte slit diaphragm repel albumin.",
-   "Which plasma protein decrease causes reduced oncotic pressure in cirrhosis‑related ascites? — Albumin synthesis falls, lowering plasma oncotic pressure and promoting fluid transudation.",
-   "Which circulating protein shows a rapid, marked negative acute‑phase response during systemic inflammation? — Serum albumin decreases sharply during acute inflammation.",
-   "What is the name of the homogeneous eosinophilic extracellular material that occludes capillaries after plasma‑protein leakage? — Fibrinous exudate (fibrin deposition) forms the eosinophilic material.",
-   "Identify the major copper‑binding plasma protein reduced in Wilson’s disease. — Ceruloplasmin is the major copper‑carrying protein; levels fall in Wilson’s disease.",
-   "Which plasma protein is up‑regulated in iron‑deficiency anemia? — Transferrin synthesis rises, increasing total iron‑binding capacity.",
-   "Which tumor marker is primarily associated with primary liver cancer? — Alpha‑fetoprotein (AFP) elevation is characteristic of hepatocellular carcinoma.",
-   "Which inherited bleeding disorder involves deficiency of a plasma protein required for platelet adhesion and factor VIII transport? — Von Willebrand disease – deficiency of von Willebrand factor.",
-   "List the plasma proteins that bind heme and explain their relevance in intravascular hemolysis. — Haptoglobin binds free hemoglobin; hemopexin binds free heme. Low haptoglobin and high free hemoglobin indicate intravascular hemolysis.",
-   "What bedside steps confirm ascites and what cannot be determined by physical exam alone? — Inspect for abdominal distension, percuss flank dullness, perform shifting dullness and fluid thrill. Exam cannot quantify fluid volume or differentiate transudate vs exudate.",
-   "How do you calculate SAAG and what threshold changes management? — SAAG = serum albumin – ascitic albumin. ≥1.1 g/dL suggests portal hypertension; <1.1 g/dL prompts evaluation for infection, malignancy, or TB.",
-   "When albumin measurement is unavailable, what clinical surrogate can be used? — Assess for peripheral edema, ascites, and nutritional status; use urine protein dipstick and clinical liver disease signs.",
-   "Why is routine albumin infusion avoided in uncomplicated hypoalbuminaemia? — It provides temporary oncotic boost but does not treat underlying loss; risks include volume overload and pulmonary edema.",
-   "How does HIV infection confound plasma‑protein interpretation? — Chronic inflammation lowers albumin and raises globulins; opportunistic infections may cause acute‑phase rises, masking underlying loss."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-14",
-  "checked": "2026-11-14"
- }
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

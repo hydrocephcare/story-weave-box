@@ -1,122 +1,442 @@
 {
  "medical": true,
+ "clinicalScope": "Soft ticks of the genus Ornithodoros, especially Ornithodoros moubata, in East African and low-resource settings.",
+ "title": "Soft ticks Ornithodoros",
  "subject": "Microbiology & immunology",
- "summary": "Ticks are blood‑feeding arachnids that act as vectors for bacterial, viral and protozoal diseases. Understanding their biology, transmission and clinical impact guides diagnosis and management, especially in low‑resource settings.",
+ "summary": "Soft ticks are small arachnids that feed on blood and can carry Borrelia duttoni, which causes relapsing fever. Ornithodoros moubata lives in human dwellings in warm, low-resource areas and transmits the bacterium during short night feeds.",
  "aka": [
-  "Ixodida",
-  "hard tick",
-  "soft tick",
-  "arachnid vector"
+  "Argasid ticks",
+  "Ornithodoros moubata",
+  "Relapsing fever vector"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Ornithodoros moubata soft tick"
+  },
+  {
+   "a": "Spread",
+   "b": "Tick bite, often at night inside homes"
+  },
+  {
+   "a": "Key test",
+   "b": "Blood smear for spirochaetes during fever"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Tetracycline-class antibiotic per local guideline"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Ticks are obligate hematophagous ectoparasites belonging to the order Ixodida. They have a two‑part body (cephalothorax and abdomen) and chelicerae for feeding. Their life cycle includes egg, larva, nymph and adult stages, each requiring a blood meal.",
+   "h": "Classification and overview",
+   "p": "Soft ticks are argasid arachnids in the genus Ornithodoros, distinct from hard ticks. Ornithodoros moubata is the main East African species linked to relapsing fever transmission.",
    "b": [
-    "Hard ticks (Ixodidae) have a scutum; soft ticks (Argasidae) lack a scutum.",
-    "Ticks can remain attached for hours (hard) or minutes (soft)."
+    "Belongs to class Arachnida, order Acari, family Argasidae.",
+    "No antennae; chelicerate mouthparts on the underside.",
+    "Body divided into cephalothorax and abdomen, unlike insects.",
+    "Hemimetabolous development with egg, larva, nymphs and adult.",
+    "Multiple nymphal instars, usually four to five stages.",
+    "Found in warm regions; nidicolous, living in host nests or dwellings."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Ticks possess sensory Haller’s organ on the first pair of legs to detect host cues. Saliva contains anticoagulants, immunomodulators and enzymes that facilitate feeding and pathogen transmission.",
+   "h": "Morphology and structure",
+   "p": "Adult soft ticks are leathery, oval and flattened, lacking the hard dorsal shield seen in Ixodes ticks. Their mouthparts are concealed beneath the body when viewed from above.",
    "b": [
-    "Salivary proteins suppress host immunity, allowing pathogen establishment.",
-    "Multiple nymphal instars increase exposure opportunities."
+    "No dorsal scutum, distinguishing them from hard ticks.",
+    "Mouthparts are not visible from a dorsal view.",
+    "Cuticle is flexible and expands during blood feeding.",
+    "Larva has six legs; nymphs and adults have eight legs.",
+    "Capitulum is located ventrally, not anteriorly.",
+    "Body surface is granulated or wrinkled rather than smooth."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Ticks acquire pathogens during a blood meal and transmit them to subsequent hosts via saliva. Soft ticks feed quickly in nests; hard ticks attach for days, increasing transmission risk.",
+   "h": "Virulence factors",
+   "p": "The tick itself causes little direct disease; its medical importance is as a biological vector for Borrelia duttoni. Feeding is brief and often painless, allowing unnoticed transmission.",
    "b": [
-    "Ixodes spp. transmit Borrelia burgdorferi (Lyme disease).",
-    "Ornithodoros spp. transmit Borrelia duttonii (relapsing fever)."
+    "Saliva contains anticoagulants that keep blood flowing during feeding.",
+    "Local anaesthetic compounds make the bite often unnoticed.",
+    "Short feeds of hours reduce host detection and removal.",
+    "Night-feeding behaviour matches human sleeping hours.",
+    "Transovarial transmission can maintain Borrelia in tick colonies.",
+    "Co-infection with other tick-borne pathogens is possible in endemic areas."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Tick‑borne diseases range from mild febrile illnesses to severe neurologic or hemorrhagic syndromes. Clinical suspicion hinges on exposure history, season and geographic location.",
+   "h": "Transmission and epidemiology",
+   "p": "Humans are bitten when sleeping in infested houses, especially where walls or floors harbour cracks. Ticks feed briefly at night and retreat to hiding places.",
    "b": [
-    "Lyme disease – erythema migrans, arthritis, neuroborreliosis.",
-    "Tick‑borne relapsing fever – recurrent fevers, meningismus.",
-    "Crimean‑Congo hemorrhagic fever – high‑grade fever, bleeding."
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Diagnosis combines clinical criteria with targeted laboratory tests. When tests are unavailable, empirical treatment based on exposure risk is acceptable.",
-   "b": [
-    "Erythema migrans is diagnostic for early Lyme without lab confirmation.",
-    "Serology (ELISA, Western blot) confirms later Lyme stages."
+    "Transmission occurs through the bite of an infected soft tick.",
+    "Ornithodoros moubata is common in warm, low-resource East African settings.",
+    "Ticks live in human dwellings and animal nests.",
+    "Multiple blood meals occur across nymphal stages and adult life.",
+    "Humans are incidental hosts; rodents and other animals may serve as reservoirs.",
+    "Risk is highest in poorly constructed housing with cracks and crevices."
    ],
    "t": [
     {
-     "a": "ELISA for Borrelia IgM/IgG",
-     "b": "Does the patient have antibodies indicating current or past infection? Positive IgM suggests recent infection; IgG indicates later stage."
+     "a": "Housing inspection",
+     "b": "Look for ticks in wall cracks, under beds and in bedding."
     },
     {
-     "a": "PCR of blood or CSF",
-     "b": "Detects pathogen DNA when serology may be negative (early disease or relapsing fever). Positive result confirms active infection."
-    },
-    {
-     "a": "Thick‑film microscopy of blood smear",
-     "b": "Identifies spirochetes in relapsing fever; a negative result does not rule out disease if timing is off."
+     "a": "Blood smear",
+     "b": "Demonstrates Borrelia spirochaetes during a febrile episode."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management starts with pathogen‑specific antimicrobial therapy, followed by supportive care. Vector control and personal protection reduce future risk.",
+   "h": "Pathogenesis and host response",
+   "p": "A tick bite injects saliva containing anticoagulants and immunomodulators into the skin. Local inflammation can cause a papule, while saliva-borne pathogens may enter the bloodstream and produce systemic infection.",
    "b": [
-    "Doxycycline (or alternative tetracycline) for Lyme and relapsing fever – penetrates intracellular compartments.",
-    "Ribavirin for Crimean‑Congo hemorrhagic fever – broad antiviral activity.",
-    "Avoid macrolides for relapsing fever due to high resistance."
+    "Tick mouthparts anchor in skin and saliva prevents clotting during a blood meal lasting hours to days.",
+    "Saliva suppresses local immune responses, helping pathogens establish infection at the bite site.",
+    "Pathogens introduced with saliva can spread through blood or lymph to distant organs.",
+    "Host immune response to tick saliva causes itching, redness and a small papule at the attachment site.",
+    "Prolonged attachment increases the chance of pathogen transmission from tick to human.",
+    "Repeated exposure may cause hypersensitivity reactions with larger local swelling and itch."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams: tick identification, typical disease presentations, diagnostic algorithms, and first‑line therapy choices.",
+   "h": "Clinical manifestations",
+   "p": "Most tick bites are painless and cause only a small local skin reaction. Some patients develop fever, headache or rash if a tick-borne infection is transmitted.",
    "b": [
-    "Erythema migrans >5 cm in endemic area = Lyme disease, treat without waiting for serology.",
-    "Recurrent fever spikes with a history of tick exposure = relapsing fever; treat promptly with doxycycline.",
-    "Hemorrhagic fever with tick bite in rural Asia = consider Crimean‑Congo; start ribavirin and isolation."
+    "Painless red papule at the bite site, often found on the scalp, groin or axilla in children.",
+    "Local itching and swelling may persist for days after the tick detaches.",
+    "Tick paralysis causes ascending weakness that improves after tick removal.",
+    "Fever, headache and muscle aches suggest a transmitted infection such as rickettsiosis.",
+    "A rash or eschar at the bite site may point to a specific tick-borne disease.",
+    "Multiple bites can cause marked local inflammation and secondary bacterial infection."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis is mainly clinical because routine tests rarely identify the tick or its pathogens. Specific tests are used only when a tick-borne disease is suspected.",
+   "b": [
+    "Inspect the whole skin to find an attached tick or a bite-site eschar.",
+    "Tick identification by shape and mouthparts distinguishes hard ticks from soft ticks.",
+    "Blood smear or PCR confirms specific organisms such as Borrelia or Rickettsia.",
+    "Serology may be negative early and becomes positive only after antibodies develop.",
+    "Full blood count and CRP support infection but do not identify the cause.",
+    "A negative test does not exclude early tick-borne disease; repeat testing may be needed."
+   ],
+   "t": [
+    {
+     "a": "Tick identification",
+     "b": "Confirms vector type and exposure risk; does not diagnose a specific infection."
+    },
+    {
+     "a": "Blood smear or PCR",
+     "b": "Detects the causative organism when a tick-borne disease is suspected."
+    },
+    {
+     "a": "Serology",
+     "b": "Shows antibody response; may be negative in the first week of illness."
+    }
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Remove the tick promptly with fine tweezers by pulling straight upward without twisting. Antimicrobials are given only when a confirmed or strongly suspected tick-borne infection requires treatment.",
+   "b": [
+    "Grasp the tick close to the skin and pull steadily upward to remove mouthparts intact.",
+    "Do not apply heat, oil or chemicals to an attached tick.",
+    "Clean the bite site and observe for fever or rash over the next 30 days.",
+    "Give disease-specific antibiotics only for confirmed tick-borne infections, not for every bite.",
+    "Doxycycline is first-line for many rickettsial and borrelial infections in non-pregnant adults.",
+    "Avoid doxycycline in pregnancy and in children under eight years unless clearly indicated."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Tick resistance means ticks survive acaricide exposure and continue transmitting pathogens. In East African low-resource settings, repeated chemical use selects resistant populations, weakening vector control and increasing human and livestock disease risk.",
+   "b": [
+    "Repeated acaricide use selects ticks that survive standard treatment and keep spreading infection.",
+    "Resistance reduces effectiveness of livestock and environmental tick control programmes.",
+    "Resistant ticks maintain transmission of Borrelia, Rickettsia and other tick-borne pathogens.",
+    "No single drug class remains fully reliable where resistance is widespread.",
+    "Integrated control is needed because chemical resistance cannot be reversed by dosing alone."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention combines avoiding tick bites, early detection of infestation, and community-wide vector control. Primary measures stop exposure, secondary measures find and remove ticks early, and tertiary measures limit disease after a bite.",
+   "b": [
+    "Primary: wear long trousers tucked into boots and avoid tick-infested grass and animal dwellings.",
+    "Primary: use permethrin-treated clothing and repellents on exposed skin in endemic areas.",
+    "Secondary: inspect skin daily and remove attached ticks promptly with fine tweezers.",
+    "Secondary: examine livestock regularly and treat infested animals to reduce household exposure.",
+    "Tertiary: seek care early after a bite if fever or rash develops to prevent severe illness.",
+    "Vaccination: no widely available human vaccine for most East African tick-borne diseases.",
+    "Screening: no routine population screening; test symptomatic patients after tick exposure.",
+    "Public health: community education, livestock dipping, environmental clearing and rodent control reduce tick burden."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Tick bites can transmit bacteria and viruses that cause fever, rash, organ injury and death if untreated. Complications depend on the pathogen and host immune status.",
+   "b": [
+    "Local skin infection or abscess can follow a poorly removed tick bite.",
+    "Rickettsial infection may cause vasculitis, pneumonitis, encephalitis or multi-organ failure.",
+    "Borrelia infection can cause arthritis, neurological disease or cardiac conduction problems.",
+    "Severe tick-borne illness may present with shock, bleeding, renal injury or respiratory failure.",
+    "Children, pregnant people and immunocompromised patients are at higher risk of poor outcomes."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about travel, animal contact, tick bites and fever, then inspect the whole body including hidden sites. Look for an eschar, rash, lymphadenopathy and signs of systemic illness.",
+   "b": [
+    "Inspect scalp, behind ears, axillae, groin and waistband for attached ticks or bite sites.",
+    "Identify an eschar: a dark necrotic lesion at the tick attachment site, common in rickettsioses.",
+    "Check for rash pattern, distribution and whether it involves palms and soles.",
+    "Measure temperature, heart rate and blood pressure to detect sepsis or shock.",
+    "Examine joints, cranial nerves and consciousness if neurological involvement is suspected.",
+    "Differentiate tick-borne fever from malaria, typhoid and viral haemorrhagic fevers using exposure history and tests."
+   ],
+   "t": [
+    {
+     "a": "Thick and thin blood films",
+     "b": "Exclude malaria in febrile patients; negative films support alternative diagnoses."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Thrombocytopenia and leukopenia suggest rickettsial or viral tick-borne infection."
+    },
+    {
+     "a": "Serology for rickettsiae or Borrelia",
+     "b": "Confirm specific cause when available; acute and convalescent samples show rising titres."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "High‑grade fever with bleeding diathesis after tick bite (possible hemorrhagic fever).",
-  "Neurologic deficits (meningitis, facial palsy) following tick exposure.",
-  "Rapidly expanding rash or severe joint swelling indicating disseminated infection."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can a tick bite cause disease without the tick being attached?",
-   "a": "Transmission usually requires feeding; brief contact without blood ingestion rarely transmits pathogens."
+   "q": "What is a tick?",
+   "a": "An arachnid arthropod with chelicerate mouthparts, no antennae, and a body divided into cephalothorax and abdomen."
   },
   {
-   "q": "Why is doxycycline preferred for many tick‑borne illnesses?",
-   "a": "It has excellent intracellular penetration, covers common bacteria, and is inexpensive, making it suitable for low‑resource settings."
+   "q": "How do soft ticks differ from hard ticks?",
+   "a": "Soft ticks lack a dorsal scutum, feed briefly for hours, and have multiple nymphal instars."
   },
   {
-   "q": "What preventive measures work in tropical, low‑resource hospitals?",
-   "a": "Use of permethrin‑treated clothing, regular tick checks, and environmental control (removing rodent nests) are effective and affordable."
+   "q": "Where are Ornithodoros ticks found?",
+   "a": "In warm areas, living in host nests or dwellings (nidicolous)."
+  },
+  {
+   "q": "Which disease is transmitted by Ornithodoros ticks?",
+   "a": "Borrelia duttoni relapsing fever."
   }
  ],
  "exam": [
-  "Describe the life‑cycle stages of a hard tick and how each stage contributes to pathogen transmission.",
-  "Explain the diagnostic criteria for early Lyme disease and why serology may be negative initially.",
-  "Outline the first‑line treatment for tick‑borne relapsing fever and the rationale for drug choice."
+  "Describe tick morphology — arachnid with no antennae, chelicerate mouthparts, cephalothorax plus abdomen.",
+  "Distinguish soft ticks from hard ticks — soft ticks lack a dorsal scutum; hard ticks such as Ixodes have one.",
+  "Name the life cycle stages of soft ticks — larva, multiple nymphal instars N1 to N4, and adult.",
+  "Compare feeding duration — soft ticks feed for hours; hard ticks feed for days.",
+  "Name the habitat of Ornithodoros — warm areas, nidicolous in nests or dwellings.",
+  "Identify the vector of Borrelia duttoni — soft tick Ornithodoros moubata.",
+  "Explain why scrub typhus is not a tick disease — Orientia tsutsugamuchi is transmitted by chigger mites.",
+  "Explain why Lyme disease is not transmitted by soft ticks — Borrelia burgdorferi is carried by Ixodes hard ticks.",
+  "Distinguish tick-borne from mosquito-borne arboviruses — ticks and mosquitoes are different arthropod vectors.",
+  "Distinguish tick-borne from midge-borne disease — Mansonella ozzardi is transmitted by Culicoides midges."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient in East Africa has fever, headache and a rash after sleeping in a mud-walled hut. Which organism is transmitted by Ornithodoros ticks in this setting?",
+   "o": [
+    "Borrelia duttoni",
+    "Orientia tsutsugamuchi",
+    "Mansonella ozzardi",
+    "Borrelia burgdorferi",
+    "Oropouche virus"
+   ],
+   "a": 0,
+   "e": "Ornithodoros soft ticks transmit Borrelia duttoni causing tick-borne relapsing fever. Orientia tsutsugamuchi is chigger-mite transmitted, Mansonella ozzardi by Culicoides midges, Borrelia burgdorferi by Ixodes ticks, and Oropouche virus by Culicoides."
+  },
+  {
+   "q": "A patient develops relapsing fever after soft-tick exposure. Which feature distinguishes Ornithodoros from Ixodes ticks?",
+   "o": [
+    "Ornithodoros lacks a dorsal scutum",
+    "Ornothodoros feeds for days",
+    "Ornithodoros has antennae",
+    "Ornithodoros is holometabolous",
+    "Ornithodoros has a three-host life cycle"
+   ],
+   "a": 0,
+   "e": "Argasid soft ticks such as Ornithodoros have no dorsal shield. Hard ticks such as Ixodes possess a scutum. Ticks are arachnids without antennae, have incomplete metamorphosis, and Ornithodoros feeds briefly, not for days."
+  },
+  {
+   "q": "A febrile patient reports repeated brief tick bites at night in a dwelling. Which tick genus is nidicolous and stays in the host nest or dwelling?",
+   "o": [
+    "Ornithodoros",
+    "Ixodes",
+    "Rhipicephalus",
+    "Amblyomma",
+    "Hyalomma"
+   ],
+   "a": 0,
+   "e": "Ornithodoros is nidicolous, remaining in the host's nest or dwelling and feeding briefly. The listed hard ticks are generally not nidicolous in this sense."
+  },
+  {
+   "q": "A patient has recurrent febrile episodes after soft-tick bites. Which laboratory finding supports tick-borne relapsing fever?",
+   "o": [
+    "Spirochaetes seen on blood smear",
+    "Positive Widal test",
+    "Positive malaria rapid test",
+    "Positive urine antigen",
+    "Positive stool culture"
+   ],
+   "a": 0,
+   "e": "Borrelia spirochaetes can be detected on blood smear during febrile episodes. Widal relates to enteric fever, malaria rapid test to malaria, and urine antigen or stool culture are not standard for this diagnosis."
+  },
+  {
+   "q": "A patient with tick-borne relapsing fever has repeated crises. What drives the relapses?",
+   "o": [
+    "Antigenic variation of Borrelia surface proteins",
+    "Reinfection from new tick bites",
+    "Poor drug penetration into the brain",
+    "Co-infection with malaria",
+    "Delayed antibody production"
+   ],
+   "a": 0,
+   "e": "Borrelia duttoni changes surface antigens, allowing new populations to emerge after immune control, causing relapses. The other options do not explain the characteristic relapsing pattern."
+  },
+  {
+   "q": "A clinician compares hard and soft ticks. Which statement is correct?",
+   "o": [
+    "Soft ticks have multiple nymphal instars",
+    "Soft ticks have a dorsal scutum",
+    "Hard ticks feed for minutes only",
+    "Hard ticks lack chelicerate mouthparts",
+    "Soft ticks are insects with antennae"
+   ],
+   "a": 0,
+   "e": "Ornithodoros soft ticks pass through several nymphal stages. Hard ticks have a scutum, usually feed for days, and ticks are arachnids without antennae."
+  },
+  {
+   "q": "A patient in East Africa has relapsing fever after soft-tick exposure. Which organism is transmitted by Ornithodoros ticks?",
+   "o": [
+    "Borrelia duttoni",
+    "Orientia tsutsugamuchi",
+    "Borrelia burgdorferi",
+    "Mansonella ozzardi",
+    "Oropouche virus"
+   ],
+   "a": 0,
+   "e": "Borrelia duttoni is soft-tick transmitted. Orientia is chigger-mite transmitted, Borrelia burgdorferi is hard-tick transmitted, Mansonella and Oropouche are midge or mosquito transmitted."
+  },
+  {
+   "q": "A patient has fever and headache after a tick bite in an endemic area. Which feature distinguishes soft ticks from hard ticks?",
+   "o": [
+    "Dorsal scutum present",
+    "Dorsal scutum absent",
+    "Long mouthparts visible",
+    "Three-host life cycle",
+    "Feeds for days"
+   ],
+   "a": 1,
+   "e": "Soft ticks lack a dorsal scutum; hard ticks possess one. Soft ticks feed briefly and are often nidicolous."
+  },
+  {
+   "q": "A returned traveller has an eschar and fever after chigger exposure in Asia. Which disease fits?",
+   "o": [
+    "Scrub typhus",
+    "Lyme disease",
+    "Relapsing fever",
+    "Scabies",
+    "Chikungunya"
+   ],
+   "a": 0,
+   "e": "Orientia tsutsugamuchi causes scrub typhus and is transmitted by chigger mites. Lyme is hard-tick borne; scabies is a mite infestation; chikungunya is mosquito-borne."
+  },
+  {
+   "q": "A patient with tick-borne relapsing fever develops rigors and falling blood pressure shortly after starting antibiotics. What is this reaction?",
+   "o": [
+    "Jarisch-Herxheimer reaction",
+    "Anaphylaxis",
+    "Septic shock",
+    "Drug fever",
+    "Transfusion reaction"
+   ],
+   "a": 0,
+   "e": "Rapid killing of spirochaetes can cause fever, rigors and hypotension. This is not an allergy or new infection."
+  },
+  {
+   "q": "A pregnant patient has suspected tick-borne relapsing fever. Which management point is most important?",
+   "o": [
+    "Treat promptly because relapse and severe disease can occur",
+    "Avoid all antibiotics in pregnancy",
+    "Use only intravenous therapy",
+    "Delay treatment until after delivery",
+    "Observe without testing"
+   ],
+   "a": 0,
+   "e": "Pregnancy increases risk of severe relapsing fever and adverse outcomes; timely appropriate treatment is indicated. Do not withhold therapy."
+  },
+  {
+   "q": "A clinician sees a patient after soft-tick exposure in a rural dwelling. Which prevention measure targets the vector habitat?",
+   "o": [
+    "Improve housing and remove rodent nesting sites",
+    "Use bed nets only",
+    "Take weekly prophylaxis",
+    "Avoid daytime outdoor activity",
+    "Apply insect repellent to clothing only"
+   ],
+   "a": 0,
+   "e": "Ornithodoros ticks live in nests and dwellings; reducing rodent harbourage and improving housing reduces exposure. Bed nets target night-biting mosquitoes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the morphology of Ornithodoros ticks and how they differ from hard ticks.",
+   "marks": 5,
+   "answer": "Ornithodoros ticks are soft ticks (Argasidae). They lack a dorsal scutum, have chelicerate mouthparts on the underside, and a body divided into cephalothorax and abdomen. Unlike hard ticks they are nidicolous, feed for hours rather than days, and pass through multiple nymphal instars."
+  },
+  {
+   "q": "Name the disease transmitted by Ornithodoros moubata in East Africa and state its causative organism.",
+   "marks": 5,
+   "answer": "Relapsing fever. The causative organism is Borrelia duttoni, a spirochaete transmitted by the bite of infected Ornithodoros moubata soft ticks."
+  },
+  {
+   "q": "Outline the clinical course of tick-borne relapsing fever.",
+   "marks": 5,
+   "answer": "After an incubation period, patients develop sudden high fever, rigors, headache, myalgia and arthralgia. The febrile crisis ends the first episode, followed by afebrile intervals and recurrent febrile relapses as antigenically distinct Borrelia variants emerge."
+  },
+  {
+   "q": "List three key laboratory investigations for suspected tick-borne relapsing fever.",
+   "marks": 5,
+   "answer": "Thick and thin blood films during a febrile episode to visualise spirochaetes, Giemsa or Wright staining of blood, and repeat blood films during relapse if initial films are negative. Full blood count may show thrombocytopenia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss tick-borne relapsing fever caused by Borrelia duttoni transmitted by Ornithodoros moubata in East Africa.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Tick-borne relapsing fever in East Africa is caused by Borrelia duttoni, a spirochaete transmitted by soft ticks of the genus Ornithodoros, especially Ornithodoros moubata. These ticks are nidicolous, living in the walls, floors and thatch of human dwellings and animal shelters. They feed briefly at night, often painlessly, and transmit spirochaetes through coxal fluid or saliva during feeding. **Mechanism (4 marks)** Spirochaetes enter the bloodstream and multiply, causing bacteraemia and fever. Borrelia undergoes antigenic variation, switching surface proteins so that new variants evade the host antibody response. Each wave of a new variant produces a febrile episode; when antibodies control it, the patient becomes afebrile until the next variant emerges, producing relapses. **Features (6 marks)** Patients present with sudden onset high fever, rigors, severe headache, sweating, myalgia and arthralgia. Nausea, vomiting and abdominal pain may occur. A febrile crisis with rigors and sweating ends the episode, followed by an afebrile interval of several days, then a relapse. Multiple relapses may occur over weeks if untreated. Jaundice, hepatomegaly and splenomegaly can be seen. **Investigations (4 marks)** Diagnosis is by dark-field microscopy or Giemsa-stained thick and thin blood films taken during a febrile spike to demonstrate spirochaetes. Repeat films during relapse may be needed if initial films are negative. Full blood count may show anaemia and thrombocytopenia. Liver function tests may show raised bilirubin. **Management (4 marks)** Treat with an appropriate antibiotic active against Borrelia, given under close monitoring because of the risk of Jarisch-Herxheimer reaction after the first dose. Manage fever and dehydration supportively. Advise housing improvements such as plastering walls and floors to remove tick harbourage. **Complications (4 marks)** Complications include Jarisch-Herxheimer reaction after antibiotic initiation, characterised by rigors, hypotension and worsening fever. Severe disease can cause myocarditis, neurological involvement, spontaneous bleeding, miscarriage in pregnancy, and death in untreated or delayed cases."
+  }
  ],
  "related": [
+  "Ornithodoros moubata",
+  "Borrelia duttoni",
+  "Relapsing fever",
+  "Ixodes",
+  "Borrelia burgdorferi",
   "Lyme disease",
-  "Tick‑borne relapsing fever",
-  "Crimean‑Congo hemorrhagic fever",
-  "Arboviruses",
-  "Vector‑borne diseases",
-  "Dermatology of arthropod bites"
+  "Orientia tsutsugamuchi",
+  "Scrub typhus"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

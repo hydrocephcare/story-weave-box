@@ -1,163 +1,490 @@
 {
  "medical": true,
- "title": "Bile Duct Obstruction",
- "subject": "Medicine",
- "summary": "Bile duct obstruction blocks bilirubin excretion, causing cholestasis with jaundice, dark urine and pale stools. In low‑resource settings, gallstones, infections and malignancy are common causes. Prompt recognition, appropriate imaging and targeted therapy are essential.",
+ "clinicalScope": "Choledocholithiasis in adult patients presenting to East African hospitals.",
+ "title": "Choledocholithiasis: bile duct stones",
+ "subject": "Surgery",
+ "summary": "A stone blocks the common bile duct and stops bile reaching the gut. This causes jaundice, dark urine, pale stools and right upper quadrant pain. Choledocholithiasis is gallstones lodged in the common bile duct.",
  "aka": [
-  "Obstructive jaundice",
-  "Choledocholithiasis",
-  "Biliary obstruction"
+  "common bile duct stones",
+  "stones in the bile duct"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "gallstones migrating from the gallbladder into the common bile duct."
+  },
+  {
+   "a": "Red flag",
+   "b": "jaundice with fever and rigors suggests ascending cholangitis."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "ultrasound showing dilated bile duct plus a visible stone."
+  },
+  {
+   "a": "Treatment",
+   "b": "relieve obstruction and remove the stone, usually by ERCP."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Obstruction of any part of the intra‑ or extra‑hepatic bile ducts prevents bile flow into the duodenum, leading to cholestasis.",
+   "h": "Definition and classification",
+   "p": "Choledocholithiasis means one or more gallstones in the common bile duct. It is classified as primary when stones form in the duct and secondary when they migrate from the gallbladder.",
    "b": [
-    "Key clinical triad: jaundice, pruritus, pale stools",
-    "Absence of urobilinogen in stool confirms lack of bile entry"
+    "Primary stones form directly within the bile ducts, often after infection or stasis.",
+    "Secondary stones are gallstones that pass from the gallbladder into the common bile duct.",
+    "Obstructive stones block bile flow and cause jaundice with pale stools.",
+    "Non-obstructive stones may remain silent until they move and block the duct.",
+    "Cholangitis occurs when infection develops behind an obstructing stone.",
+    "Gallstone pancreatitis happens when a stone blocks the pancreatic duct at the ampulla."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by bilirubin level, presence of cholangitis, and liver injury.",
+   "h": "Epidemiology",
+   "p": "Adults with gallbladder stones are at risk, especially women, older people and those with obesity or rapid weight loss. In Kenya and East Africa, gallstone disease and bile duct stones are common surgical problems.",
    "b": [
-    "Mild: bilirubin <150 µmol/L, no systemic signs",
-    "Moderate: bilirubin 150‑300 µmol/L, mild right‑upper‑quadrant pain",
-    "Severe: bilirubin >300 µmol/L, fever, hypotension, altered mental status (possible cholangitis)"
+    "Women develop cholesterol gallstones more often than men, especially after age forty.",
+    "Obesity, rapid weight loss and pregnancy increase cholesterol saturation of bile.",
+    "East African patients often present late because ultrasound is not available at every hospital.",
+    "Recurrent pyogenic cholangitis is seen in some low-resource settings with repeated biliary infection.",
+    "Diabetes increases the risk of severe infection once the duct is obstructed.",
+    "Sickle cell disease causes pigment stones that can migrate into the bile duct."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African and other low‑resource hospitals, the most frequent causes are:",
+   "h": "Aetiology and risk factors",
+   "p": "Most bile duct stones originate in the gallbladder and pass into the common bile duct. Risk factors mirror those for cholesterol gallstones, plus conditions causing bile stasis or infection.",
    "b": [
-    "Gallstones (choledocholithiasis) – common in females, 30‑60 y",
-    "Parasitic infections (e.g., schistosomiasis, ascariasis) causing biliary strictures",
-    "Hepatitis B‑related cholangiocarcinoma – perihilar (Klatskin) tumour",
-    "Tuberculosis of the porta hepatis",
-    "HIV‑related opportunistic infections (e.g., CMV cholangitis)",
-    "Herbal remedies causing biliary sludge"
+    "Female sex and increasing age raise the risk of cholesterol gallstone formation.",
+    "Obesity and rapid weight loss increase cholesterol secretion into bile.",
+    "Pregnancy and hormonal therapy reduce gallbladder emptying and promote stasis.",
+    "Diabetes mellitus is linked to more severe biliary infection and worse outcomes.",
+    "Bile duct strictures or prior surgery create stasis and allow primary stone formation.",
+    "Chronic infection and parasitic infestation can promote pigment stones in some regions."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients usually present with progressive jaundice, dark urine, pale stools and pruritus. Right‑upper‑quadrant pain may be colicky if stones are present. Fever, rigors and hypotension suggest cholangitis.",
+   "h": "Pathogenesis: how it develops",
+   "p": "A stone enters or forms in the common bile duct and blocks bile flow. Bilirubin backs up into blood while bile salts and pigments fail to reach the intestine.",
    "b": [
-    "Jaundice: scleral yellowing, skin yellowing",
-    "Pruritus: due to bile salts deposition",
-    "Dark urine: conjugated bilirubin excreted renally",
-    "Pale stools: lack of stercobilin"
+    "Stone migration from the gallbladder through the cystic duct into the common bile duct.",
+    "Impaction at the ampulla of Vater blocks bile and pancreatic juice outflow.",
+    "Conjugated bilirubin regurgitates into blood, producing jaundice and dark urine.",
+    "Bilirubin fails to reach the gut, so urobilinogen falls and stools become pale.",
+    "Bile stasis above the obstruction allows bacterial growth and ascending cholangitis.",
+    "Raised duct pressure causes right upper quadrant pain and may damage the liver."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "A blocked bile duct stops bilirubin reaching the gut, causing cholestasis. The liver backs up bile and bilirubin spills into blood.",
+   "b": [
+    "Gross: dilated common bile duct upstream of blockage; gallbladder may be enlarged and tense.",
+    "Microscopic: bile plugs in ductules, bile lakes, portal tract oedema and chronic inflammatory cells.",
+    "Organs affected: liver, gallbladder, pancreas head and duodenum at the ampulla.",
+    "Long-standing obstruction causes secondary biliary cirrhosis and portal hypertension.",
+    "Common causes: gallstones, stricture, tumour at the pancreatic head or ampulla, and cholangitis.",
+    "In low-resource settings, recurrent infection and stones are frequent causes."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The patient develops yellow skin and eyes, dark urine and pale stools because bilirubin cannot enter the intestine. Itching often precedes jaundice.",
+   "b": [
+    "Painless progressive jaundice suggests tumour; painful jaundice with fever suggests stones or infection.",
+    "Pruritus is common and may be severe before visible jaundice appears.",
+    "Dark urine from conjugated bilirubin; pale or clay-coloured stools from absent urobilinogen.",
+    "Right upper quadrant pain may occur with stones or cholangitis.",
+    "Fever, rigors, hypotension and confusion indicate acute cholangitis, a surgical emergency.",
+    "Courvoisier sign: palpable, non-tender gallbladder with painless jaundice suggests malignant obstruction."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about pain pattern, fever, stool colour, urine colour, weight loss and previous gallstone disease. Examine for jaundice, scratches, gallbladder and abdominal signs.",
+   "b": [
+    "Inspect sclera in daylight for jaundice; look for excoriation marks from chronic itching.",
+    "Palpate the right upper quadrant for a tender gallbladder in cholangitis or a non-tender enlarged gallbladder in tumour.",
+    "Check for shifting dullness if ascites is suspected from chronic liver disease.",
+    "Ask about dark urine and pale stools to confirm cholestasis rather than hepatocellular jaundice.",
+    "Note fever and rigors as signs of ascending cholangitis requiring urgent care.",
+    "Assess mental status and blood pressure because confusion and hypotension mark severe cholangitis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm obstruction, identify the cause and assess severity. Ultrasound is usually the first available test in low-resource hospitals.",
    "t": [
     {
-     "a": "Serum bilirubin, ALP, GGT",
-     "b": "Confirms cholestatic pattern – high ALP/GGT with conjugated hyperbilirubinemia"
+     "a": "Abdominal ultrasound",
+     "b": "Answers: is the duct dilated? Dilated common bile duct confirms obstruction; look for stones or dilated intrahepatic ducts."
     },
     {
-     "a": "Ultrasound abdomen",
-     "b": "Detects dilated intra‑hepatic ducts, stones, mass lesions; first‑line where CT unavailable"
+     "a": "Liver function tests",
+     "b": "Answers: is it cholestatic? Raised alkaline phosphatase and gamma-glutamyl transferase with high conjugated bilirubin indicate obstruction."
     },
     {
-     "a": "MRCP or CT cholangiography",
-     "b": "Defines level of obstruction and tumour extent when ultrasound equivocal"
+     "a": "Conjugated bilirubin",
+     "b": "Answers: is bilirubin water-soluble? High conjugated bilirubin with bilirubinuria and absent stool urobilinogen confirms biliary blockage."
     },
     {
-     "a": "Endoscopic ultrasound (EUS) or ERCP",
-     "b": "Provides tissue diagnosis and therapeutic stone removal; use if ERCP not available, refer for surgery"
+     "a": "White cell count and CRP",
+     "b": "Answers: is there infection? Raised white cells and CRP support acute cholangitis alongside fever and jaundice."
     },
     {
-     "a": "Stool urobilinogen test",
-     "b": "Absent urobilinogen supports complete obstruction"
+     "a": "MRCP or ERCP",
+     "b": "Answers: where and what is the blockage? Shows stones, strictures or tumours and may allow stenting or stone removal."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled obstruction can lead to ascending cholangitis, secondary biliary cirrhosis, and hepatic failure.",
+   "h": "Differential diagnosis",
+   "p": "Bile duct obstruction stops bilirubin reaching the gut, causing jaundice, dark urine and pale stools. Distinguish extra‑hepatic blockage from intra‑hepatic cholestasis.",
    "b": [
-    "Fever, rigors, hypotension – suspect cholangitis",
-    "Persistent bilirubin >300 µmol/L >2 weeks – risk of cirrhosis",
-    "Coagulopathy, encephalopathy – hepatic decompensation"
+    "Choledocholithiasis: stones in the common bile duct causing obstructive jaundice and biliary colic."
+   ],
+   "t": [
+    {
+     "a": "Liver function tests",
+     "b": "High conjugated bilirubin, alkaline phosphatase and gamma-glutamyl transferase with raised alanine transaminase suggests obstruction."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Dilated intrahepatic or extrahepatic bile ducts confirm obstruction; stones may be seen directly."
+    },
+    {
+     "a": "MRCP or ERCP",
+     "b": "MRCP images the duct non‑invasively; ERCP can both diagnose and treat by stone removal or stenting."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, relieve obstruction, and support cholestasis.",
+   "h": "Severity and staging",
+   "p": "Severity reflects bilirubin level and presence of systemic illness such as fever, shock or altered consciousness.",
    "b": [
-    "Gallstones: urgent ERCP with sphincterotomy and stone extraction; if unavailable, refer for surgical exploration",
-    "Infection: IV ceftriaxone + metronidazole (covers Gram‑negatives and anaerobes) until cultures return",
-    "Tumour: refer for oncologic assessment; consider palliative stenting if ERCP possible",
-    "TB: standard anti‑TB regimen (rifampicin, isoniazid, pyrazinamide, ethambutol) after confirmation"
+    "Mild: bilirubin below 150 micromoles per litre, no fever, hypotension or altered consciousness."
+   ],
+   "t": [
+    {
+     "a": "Bilirubin threshold",
+     "b": "Below 150 micromoles per litre is mild; 150 to 300 micromoles per litre is moderate; above 300 micromoles per litre is severe."
+    },
+    {
+     "a": "Systemic signs",
+     "b": "Fever, hypotension or altered consciousness indicate severe disease such as acute cholangitis and need urgent care."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor bilirubin, liver enzymes and clinical symptoms weekly until resolution. Prevent recurrence by managing gallstone risk factors and treating chronic infections.",
+   "h": "Management, step by step",
+   "p": "Stabilise the patient, confirm obstruction, then relieve the blockage and treat infection or underlying cause.",
    "b": [
-    "Repeat ultrasound 4‑6 weeks after intervention",
-    "Vaccinate against hepatitis B to reduce cholangiocarcinoma risk",
-    "Educate on safe herbal use and prompt treatment of parasitic infections"
+    "Assess airway, breathing and circulation; give intravenous fluids and check blood pressure, pulse and oxygen saturation."
+   ],
+   "t": [
+    {
+     "a": "Blood cultures",
+     "b": "Taken before antibiotics in suspected cholangitis; positive results guide antibiotic choice."
+    },
+    {
+     "a": "ERCP",
+     "b": "First-line definitive treatment for common bile duct stones; removes stones or places a stent to bypass obstruction."
+    },
+    {
+     "a": "Percutaneous transhepatic biliary drainage",
+     "b": "Used when ERCP is unavailable or unsuccessful; drains bile externally through the liver."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic obstructive jaundice but have different pathophysiology.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics treat cholangitis; ursodeoxycholic acid is used for primary biliary cholangitis.",
    "b": [
-    "Hepatocellular jaundice (viral hepatitis) – predominantly transaminase rise",
-    "Hemolytic jaundice – unconjugated bilirubin, normal ALP/GGT",
-    "Pancreatic head cancer – may cause obstruction but presents with weight loss and steatorrhea"
+    "Broad-spectrum intravenous antibiotics cover enteric gram-negative organisms and anaerobes in acute cholangitis."
+   ],
+   "t": [
+    {
+     "a": "Broad-spectrum antibiotic",
+     "b": "Mechanism: inhibits bacterial cell wall or protein synthesis. Pharmacokinetics: intravenous absorption, hepatic metabolism, renal elimination. Adverse effects: rash, diarrhoea, liver injury. Contraindications: prior severe allergy. Interactions: may alter anticoagulant effect. Monitor: renal function, liver enzymes, in"
+    },
+    {
+     "a": "Ursodeoxycholic acid",
+     "b": "Mechanism: replaces toxic bile acids and protects cholangiocytes. Pharmacokinetics: oral absorption, hepatic conjugation, biliary elimination. Adverse effects: diarrhoea, weight gain. Contraindications: complete biliary obstruction. Interactions: bile acid resins reduce absorption. Monitor: alkaline phosphatase and bil"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely reassuring.",
+   "h": "Complications and red flags",
+   "p": "Bile duct blockage stops bilirubin reaching the gut, causing jaundice, dark urine and pale stools. Infection behind the blockage can become life-threatening.",
    "b": [
-    "Normal ALP early in obstruction – repeat after 24‑48 h if suspicion high",
-    "Ultrasound may miss small stones; consider ERCP if clinical picture strong"
+    "Ascending cholangitis: infected bile above a blockage causes fever, right upper quadrant pain and jaundice.",
+    "Sepsis and septic shock can follow if infected bile enters the bloodstream.",
+    "Biliary cirrhosis develops after long-standing obstruction and chronic cholestasis.",
+    "Liver abscess may form from infected obstructed bile ducts.",
+    "Red flags: fever with jaundice, confusion, low blood pressure or rigors need urgent care.",
+    "Courvoisier sign: a painless enlarged gallbladder with jaundice suggests malignant blockage."
+   ],
+   "t": [
+    {
+     "a": "Blood cultures",
+     "b": "Identify organisms causing bacteraemia in cholangitis; positive results guide antibiotics."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Raised conjugated bilirubin, alkaline phosphatase and gamma-glutamyl transferase indicate cholestasis."
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, newborns and people with organ disease need adapted assessment because physiology and drug safety differ.",
+   "b": [
+    "Pregnancy: acute fatty liver of pregnancy and obstetric cholestasis cause jaundice and need urgent specialist review.",
+    "Breastfeeding: continue unless the mother is very unwell; assess medication safety before prescribing.",
+    "Newborns: prolonged jaundice beyond two weeks may signal biliary atresia and needs urgent referral.",
+    "Children: congenital bile duct anomalies and infections can present with jaundice and pale stools.",
+    "Older people: malignancy is more likely; fever and sepsis signs may be subtle or absent.",
+    "Kidney disease: contrast imaging may worsen kidney function; assess risk before contrast studies.",
+    "Liver disease: cirrhosis raises bleeding risk and complicates management of obstructive jaundice.",
+    "HIV: opportunistic infections such as cytomegalovirus can cause cholangitis and duct strictures."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing gallstones and early treatment of obstruction reduce complications and improve survival.",
+   "b": [
+    "Primary prevention: maintain a healthy weight and treat conditions that predispose to gallstone formation.",
+    "Secondary prevention: early ultrasound and prompt relief of bile duct blockage prevent cholangitis and liver damage.",
+    "Tertiary prevention: lifelong monitoring after biliary surgery or stenting detects recurrent strictures and stones.",
+    "Vaccination: hepatitis A and B vaccination prevent viral causes of cholestatic liver injury.",
+    "Screening: high-risk groups need regular liver tests and imaging to detect duct disease early.",
+    "Public health: clean water, safe food and early access to surgery reduce biliary disease burden.",
+    "Follow-up: repeat liver tests and ultrasound after treatment to check drainage and detect recurrence.",
+    "Prognosis: early relief of obstruction gives good outcomes; delayed treatment risks sepsis, cirrhosis and death."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever >38 °C with jaundice (Charcot’s triad)",
-  "Hypotension or altered mental status",
-  "Rapid rise of bilirubin >300 µmol/L within 24 h"
+  "Sudden severe abdominal pain with hypotension",
+  "High fever with jaundice and altered mental status",
+  "Rapid rise in bilirubin above 300 µmol/L"
  ],
  "faq": [
   {
-   "q": "Why is urobilinogen absent in stool with complete bile duct blockage?",
-   "a": "Bilirubin cannot reach the intestine to be converted to urobilinogen, so none is formed."
+   "q": "What is the classic triad of obstructive jaundice?",
+   "a": "Jaundice, pruritus, pale stools"
   },
   {
-   "q": "Can a normal ultrasound rule out obstruction?",
-   "a": "No; small stones or early tumours may be missed – clinical correlation is essential."
+   "q": "Why is urobilinogen absent in stool with bile duct obstruction?",
+   "a": "Bilirubin cannot reach the intestine to be converted"
   },
   {
-   "q": "What is the first step if ERCP is not available?",
-   "a": "Stabilise the patient, start broad‑spectrum antibiotics if cholangitis suspected, and arrange surgical drainage or transfer."
+   "q": "Which imaging is most available in low‑resource settings for choledocholithiasis?",
+   "a": "Abdominal ultrasound"
   }
  ],
  "exam": [
-  "A 45‑year‑old woman presents with jaundice, dark urine and right‑upper‑quadrant pain. What is your next diagnostic step and why? — Ultrasound to look for ductal dilatation and stones; it is rapid, bedside, and guides further management.",
-  "How would you differentiate obstructive from hepatocellular jaundice using labs? — Obstructive shows conjugated hyperbilirubinemia with ALP/GGT >2 × ULN; hepatocellular shows ALT/AST >5 × ULN with normal ALP.",
-  "A patient with known gallstones develops fever, hypotension and jaundice. What is the most urgent management? — Start IV ceftriaxone + metronidazole and arrange urgent ERCP for drainage; delay increases mortality.",
-  "Why is cholestyramine preferred for pruritus in cholestasis rather than antihistamines? — It binds bile acids in the gut, reducing systemic bile salt levels, the primary itch trigger.",
-  "What are the red‑flag signs indicating progression to secondary biliary cirrhosis? — Persistent bilirubin >300 µmol/L >2 weeks, portal hypertension signs, coagulopathy, and hepatic encephalopathy.",
-  "In a low‑resource setting without MRCP, how would you stage the level of obstruction? — Use ultrasound for ductal dilatation pattern (intra‑hepatic vs extra‑hepatic) and clinical clues; if unclear, arrange transfer for CT or ERCP.",
-  "Explain why ERCP is both diagnostic and therapeutic in bile duct obstruction. — It visualises the biliary tree and allows stone extraction, stent placement, or biopsy in the same procedure.",
-  "What contraindications would make you avoid ERCP in a patient with suspected obstruction? — Severe coagulopathy (INR > 1.5), uncontrolled sepsis, or lack of endoscopic expertise; consider percutaneous drainage instead."
+  "What is the next step after identifying jaundice and pale stools in a patient? — Obtain bedside abdominal ultrasound to look for dilated ducts or stones",
+  "How does choledocholithiasis differ from gallbladder stones clinically? — Presents with obstructive jaundice and possible cholangitis, whereas gallbladder stones cause biliary colic without jaundice",
+  "Which laboratory pattern suggests cholestasis? — Elevated alkaline phosphatase and gamma‑glutamyl transferase with modest transaminase rise",
+  "What sign on physical exam indicates ascites in cholestasis? — Shifting dullness: fluid moves to dependent flank, making it dull, upper flank remains resonant",
+  "Why is ERCP preferred over surgery for stone removal in many low‑resource hospitals? — Provides both diagnosis and therapeutic extraction without major operation",
+  "What feature distinguishes primary biliary cholangitis from extra‑hepatic obstruction? — Antimitochondrial antibodies and histology showing small intra‑hepatic duct loss, not a mechanical block",
+  "When is urgent decompression indicated in cholangitis? — Presence of fever, hypotension, altered mental status, or bilirubin >300 µmol/L",
+  "Why should cholestyramine be avoided in severe cholestasis? — It can worsen fat‑soluble vitamin deficiency and does not treat the obstruction",
+  "What is the significance of absent stool urobilinogen? — Confirms lack of bile entry into gut, supporting complete duct obstruction",
+  "How does portal hypertension develop secondary to chronic bile duct disease? — Fibrosis around portal triad narrows vessels, raising portal pressure"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has jaundice, dark urine and pale stools. Liver tests show alkaline phosphatase and gamma-glutamyl transferase markedly raised with bilirubin 200 micromol/L. Which mechanism best explains absent stool urobilinogen?",
+   "o": [
+    "Bilirubin cannot reach the gut because the bile duct is blocked",
+    "Hepatocytes are unable to conjugate bilirubin",
+    "Red cell breakdown is increased",
+    "Intestinal bacteria are absent",
+    "Renal excretion of bilirubin is increased"
+   ],
+   "a": 0,
+   "e": "Bile duct obstruction prevents bilirubin entering the gut, so no urobilinogen forms. Conjugation defects, haemolysis and renal excretion do not primarily cause pale stools with this cholestatic pattern."
+  },
+  {
+   "q": "A 52-year-old woman has fatigue, pruritus and jaundice. Alkaline phosphatase is raised and antimitochondrial antibody is positive. Which disease is most likely?",
+   "o": [
+    "Primary biliary cholangitis",
+    "Choledocholithiasis",
+    "Pancreatic head carcinoma",
+    "Acute viral hepatitis",
+    "Autoimmune hepatitis"
+   ],
+   "a": 0,
+   "e": "Primary biliary cholangitis is a chronic autoimmune cholestatic disease of small intrahepatic bile ducts, classically with raised alkaline phosphatase and positive antimitochondrial antibody. Stones and carcinoma cause extrahepatic obstruction; hepatitis mainly raises transaminases."
+  },
+  {
+   "q": "Which investigation is most appropriate first-line imaging to confirm a stone in the common bile duct?",
+   "o": [
+    "Transabdominal ultrasound",
+    "Contrast-enhanced CT",
+    "Magnetic resonance cholangiopancreatography",
+    "Endoscopic retrograde cholangiopancreatography",
+    "Percutaneous transhepatic cholangiography"
+   ],
+   "a": 0,
+   "e": "Transabdominal ultrasound is the recommended first-line, widely available test to look for biliary dilation and common bile duct stones. MRCP and ERCP are used for further assessment or treatment, not first-line screening."
+  },
+  {
+   "q": "A patient with obstructive jaundice has fever, hypotension and confusion. Which severity category fits these findings?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Cholestatic without severity",
+    "Pre-hepatic jaundice"
+   ],
+   "a": 2,
+   "e": "Severe disease is defined by bilirubin above 300 micromol/L with fever, hypotension or altered consciousness. Mild and moderate categories lack systemic instability."
+  },
+  {
+   "q": "A patient with jaundice has a palpable, non-tender gallbladder. Which underlying lesion is most strongly suggested?",
+   "o": [
+    "Pancreatic head tumour",
+    "Choledocholithiasis",
+    "Primary biliary cholangitis",
+    "Acute cholecystitis",
+    "Hepatitis A"
+   ],
+   "a": 0,
+   "e": "A painless palpable gallbladder with obstructive jaundice suggests malignant obstruction, classically from a pancreatic head tumour. Stones usually cause a tender gallbladder and painful jaundice."
+  },
+  {
+   "q": "Which finding supports cholestasis rather than hepatocellular injury?",
+   "o": [
+    "Alkaline phosphatase and gamma-glutamyl transferase raised out of proportion to transaminases",
+    "Aspartate aminotransferase and alanine aminotransferase in the thousands",
+    "Prolonged prothrombin time correcting with vitamin K",
+    "Hyperglycaemia",
+    "Hypoalbuminaemia"
+   ],
+   "a": 0,
+   "e": "Cholestasis shows disproportionate elevation of alkaline phosphatase and gamma-glutamyl transferase. Marked transaminase elevation indicates hepatocellular injury."
+  },
+  {
+   "q": "A patient has jaundice, dark urine and pale stools with a dilated common bile duct on ultrasound. Which finding best supports choledocholithiasis rather than malignant obstruction?",
+   "o": [
+    "Painless jaundice",
+    "Weight loss",
+    "Right upper quadrant colicky pain",
+    "Palpable gallbladder",
+    "Age over 60 years"
+   ],
+   "a": 2,
+   "e": "Colicky right upper quadrant pain is typical of stones. Painless jaundice, weight loss and a palpable gallbladder favour malignancy. Age alone does not distinguish cause."
+  },
+  {
+   "q": "A patient with obstructive jaundice develops fever, hypotension and confusion. Which complication is most likely?",
+   "o": [
+    "Acute pancreatitis",
+    "Ascending cholangitis",
+    "Hepatic encephalopathy",
+    "Spontaneous bacterial peritonitis",
+    "Portal vein thrombosis"
+   ],
+   "a": 1,
+   "e": "Fever with hypotension and altered consciousness in obstructed bile duct indicates ascending cholangitis. Hepatic encephalopathy occurs with liver failure or portosystemic shunting, not obstruction alone."
+  },
+  {
+   "q": "Which patient group has the highest risk of severe complications from acute cholangitis?",
+   "o": [
+    "Adolescents",
+    "Pregnant patients",
+    "Older patients with diabetes",
+    "Vegetarian patients",
+    "Patients with isolated mild jaundice"
+   ],
+   "a": 2,
+   "e": "Older patients and those with diabetes have higher risk of sepsis and death from cholangitis. Pregnancy is not the highest-risk group in standard teaching, and mild jaundice alone is less concerning."
+  },
+  {
+   "q": "A patient with choledocholithiasis is stable after resuscitation. What is the next key management step?",
+   "o": [
+    "Observe with antibiotics only",
+    "Relieve the biliary obstruction",
+    "Start long-term ursodeoxycholic acid",
+    "Perform cholecystectomy immediately",
+    "Discharge with oral analgesia"
+   ],
+   "a": 1,
+   "e": "Definitive management requires relief of the obstructed bile duct, commonly by endoscopic removal. Observation alone risks sepsis. Cholecystectomy treats the gallbladder but not the duct stone acutely."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm a common bile duct stone after ultrasound shows duct dilation?",
+   "o": [
+    "Liver biopsy",
+    "CT chest",
+    "Magnetic resonance cholangiopancreatography",
+    "Stool culture",
+    "Bone scan"
+   ],
+   "a": 2,
+   "e": "MRCP non-invasively images the biliary tree and detects duct stones. Liver biopsy, CT chest, stool culture and bone scan do not identify common bile duct stones."
+  },
+  {
+   "q": "A patient with primary biliary cholangitis presents with fatigue and pruritus. Which pattern of liver tests is expected?",
+   "o": [
+    "Isolated high bilirubin",
+    "High ALP and GGT",
+    "Low ALP and high ALT",
+    "High amylase and lipase",
+    "Normal liver tests"
+   ],
+   "a": 1,
+   "e": "Primary biliary cholangitis is a cholestatic disease, so ALP and GGT are raised. Amylase and lipase relate to pancreas, and bilirubin may be normal early."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient with obstructive jaundice has dark urine and pale stools. Explain why urobilinogen is absent from the stool.",
+   "marks": 5,
+   "answer": "Bile duct obstruction prevents bilirubin reaching the intestine. Intestinal bacteria cannot convert bilirubin to urobilinogen, so stool urobilinogen is absent and stools remain pale."
+  },
+  {
+   "q": "Name two common causes of common bile duct obstruction in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Gallstones in the common bile duct and malignancy such as pancreatic head carcinoma."
+  },
+  {
+   "q": "A patient has fever, right upper quadrant pain and jaundice. Name this triad and state the most serious complication if untreated.",
+   "marks": 5,
+   "answer": "Charcot triad. Untreated obstructive cholangitis can progress to septic shock and death."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, management and complications of common bile duct obstruction.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Common causes are gallstones in the common bile duct, malignancy of the pancreatic head or bile duct, and strictures from prior surgery or infection. In low-resource settings, gallstones and infection-related strictures are frequent. **Mechanism (4 marks)** Obstruction stops bilirubin entering the gut, so urobilinogen is not formed and stools become pale. Conjugated bilirubin regurgitates into blood, causing jaundice and dark urine. Bile salts accumulate in skin, causing pruritus. Back-pressure can damage hepatocytes and cause cholestasis. **Features (4 marks)** Painless progressive jaundice suggests malignancy; painful jaundice with fever suggests cholangitis. Patients may have right upper quadrant pain, dark urine, pale stools and generalised itching. Severe disease may show fever, hypotension and altered consciousness. **Investigations (4 marks)** Liver tests show raised conjugated bilirubin, alkaline phosphatase and gamma-glutamyl transferase. Ultrasound is first-line to detect duct dilation and stones. Further imaging may define the level and cause of obstruction. **Management (4 marks)** Relieve obstruction with endoscopic retrograde cholangiopancreatography and stone removal or stenting, or surgery when needed. Give antibiotics for cholangitis. Treat the underlying cause, such as malignancy. **Complications (4 marks)** Complications include acute cholangitis, liver abscess, secondary biliary cirrhosis, renal failure and septic shock. Delayed treatment increases mortality."
+  }
  ],
  "related": [
-  "Gallstone disease",
-  "Cholangitis",
-  "Cholangiocarcinoma",
+  "Choledocholithiasis",
+  "Acute cholangitis",
   "Primary biliary cholangitis",
+  "Gallstone disease",
   "Hepatic encephalopathy",
-  "Portal hypertension"
+  "Portal hypertension",
+  "Ultrasound imaging of biliary tree",
+  "Endoscopic retrograde cholangiopancreatography"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-28",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

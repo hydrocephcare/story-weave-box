@@ -1,200 +1,635 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Intestinal obstruction is a blockage of the bowel that stops normal passage of contents. It can be mechanical or functional, and requires prompt assessment to prevent ischemia and perforation.",
+ "clinicalScope": "Intestinal obstruction in adult and paediatric patients presenting to East African low-resource hospitals.",
+ "title": "Intestinal Obstruction Year 4 MBChB",
+ "subject": "Surgery",
+ "summary": "Intestinal obstruction means the bowel contents cannot move forward normally. Gas and fluid build up, the bowel stretches, and blood flow can fail, leading to tissue death or perforation if not treated.",
  "aka": [
   "Bowel obstruction",
-  "Intestinal blockage"
+  "Acute intestinal obstruction"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Mechanical or functional, complete or partial."
+  },
+  {
+   "a": "Key signs",
+   "b": "Pain, vomiting, distension, absent flatus or faeces."
+  },
+  {
+   "a": "Key test",
+   "b": "Abdominal X-ray showing dilated loops and air-fluid levels."
+  },
+  {
+   "a": "First step",
+   "b": "Nil by mouth, nasogastric tube, IV fluids, urgent surgical review."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Intestinal obstruction is a complete or partial blockage of the intestinal lumen, preventing passage of food, fluid, and gas. Diagnosis combines history, physical exam, and imaging, with plain abdominal X‑ray or ultrasound as first steps.",
+   "h": "Definition and classification",
+   "p": "Intestinal obstruction is partial or complete failure of intestinal contents to pass normally through the bowel. It is divided by cause and by severity.",
    "b": [
-    "Complete vs partial",
-    "Mechanical vs functional"
+    "Mechanical obstruction: physical blockage inside or outside the bowel lumen.",
+    "Functional obstruction: bowel motility fails without a physical blockage, such as paralytic ileus.",
+    "Complete obstruction: no gas or stool passes beyond the blockage.",
+    "Partial obstruction: some gas or liquid can still pass the narrowed segment.",
+    "Simple obstruction: blood supply remains intact.",
+    "Strangulated obstruction: blood supply is compromised, risking gangrene and perforation."
    ],
    "t": [
     {
-     "a": "Plain abdominal X‑ray",
-     "b": "Shows dilated loops and air‑fluid levels; confirms mechanical obstruction."
+     "a": "Plain abdominal X-ray",
+     "b": "Shows dilated bowel loops and multiple air-fluid levels; supports obstruction."
     },
     {
      "a": "Abdominal ultrasound",
-     "b": "Detects obstruction in children or pregnant patients; shows dilated loops and fluid."
+     "b": "Identifies dilated loops and free fluid; useful when X-ray is unclear."
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Intestinal obstruction occurs in adults and children across East Africa, with hernias and adhesions common causes. In children, heavy helminth infection can obstruct the bowel.",
+   "b": [
+    "Adults and children are affected; elderly patients have higher risk from tumours and volvulus.",
+    "Inguinal hernias are a frequent cause in East African men.",
+    "Postoperative adhesions cause obstruction after prior abdominal surgery.",
+    "Heavy hookworm or Ascaris burden can obstruct the bowel in children.",
+    "Tuberculous strictures may cause obstruction in regions with high TB prevalence.",
+    "Volvulus is more common where high-fibre bulky diets and certain anatomical variants occur."
+   ],
+   "t": [
+    {
+     "a": "Surgical audit",
+     "b": "Compares causes and outcomes of obstruction between hospitals."
+    }
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The small and large intestines occupy the abdominal cavity and are suspended by mesentery or fixed by peritoneal attachments. Their blood supply comes from branches of the superior and inferior mesenteric arteries.",
+   "b": [
+    "Small intestine lies centrally and is mobile because of its mesentery.",
+    "Superior mesenteric artery supplies the midgut; inferior mesenteric artery supplies the hindgut.",
+    "Colon is framed by the caecum, ascending, transverse, descending and sigmoid colon.",
+    "Sigmoid colon is mobile on its mesentery and can twist, causing sigmoid volvulus.",
+    "Caecum is in the right iliac fossa; caecal volvulus can occur if it is abnormally mobile.",
+    "Inguinal canal is a weak site where bowel may herniate and obstruct."
+   ],
+   "t": [
+    {
+     "a": "Hernia examination",
+     "b": "Checks for a cough impulse and reducible or irreducible groin swelling."
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Obstruction results from intraluminal blockage, bowel wall disease, or external compression. Prior surgery, hernias, tumours and infections are important risks.",
+   "b": [
+    "Adhesions after abdominal surgery are a leading mechanical cause.",
+    "Inguinal or femoral hernia can trap bowel and cause obstruction.",
+    "Tumours narrow the lumen, especially colorectal carcinoma in older adults.",
+    "Volvulus twists the bowel, closing the lumen and threatening blood supply.",
+    "Intussusception occurs when one segment telescopes into another, common in children.",
+    "Heavy helminth infection can form a bolus that blocks the bowel in children."
+   ],
+   "t": [
+    {
+     "a": "Prior operation history",
+     "b": "Suggests adhesions as the likely cause."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A blockage stops intestinal contents moving forward. Gas and fluid build up behind the obstruction, stretching the bowel wall.",
+   "b": [
+    "Cause blocks lumen, such as adhesions, hernia, tumour, volvulus, or heavy hookworm burden in children.",
+    "Contents cannot pass, so fluid and gas collect proximal to the blockage.",
+    "Bowel wall stretches, triggering colicky pain and vomiting.",
+    "Venous drainage worsens as pressure rises, risking ischaemia and necrosis.",
+    "Necrotic bowel may perforate, causing peritonitis and sepsis.",
+    "Fluid loss and third spacing cause dehydration, electrolyte disturbance, and shock."
+   ],
+   "t": [
+    {
+     "a": "Abdominal X-ray",
+     "b": "Shows dilated bowel loops and air-fluid levels; supports mechanical obstruction."
     },
     {
-     "a": "CT scan (if available)",
-     "b": "Provides detailed anatomy, identifies cause, and detects complications like strangulation."
+     "a": "Blood tests",
+     "b": "Raised urea and creatinine suggest dehydration; abnormal electrolytes reflect vomiting and fluid loss."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The obstructed bowel becomes dilated and congested. Prolonged pressure can damage the wall and cause death of the bowel segment.",
+   "b": [
+    "Grossly, bowel proximal to the blockage is dilated and filled with fluid and gas.",
+    "The bowel wall looks congested, oedematous, and may become dark or black if ischaemic.",
+    "Perforation leaks intestinal contents into the peritoneal cavity.",
+    "Microscopy shows mucosal ulceration, necrosis, and inflammatory cell infiltration.",
+    "Affected organs are mainly small or large intestine; peritoneum is involved if perforation occurs."
+   ],
+   "t": [
+    {
+     "a": "Surgical specimen",
+     "b": "Necrotic or perforated bowel confirms strangulated obstruction and guides resection."
+    }
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with abdominal pain, vomiting, distension, and inability to pass stool or flatus. Strangulation causes constant pain and peritonitis.",
+   "b": [
+    "Colicky central abdominal pain that comes in waves as the bowel tries to push contents onward.",
+    "Vomiting is early and frequent in high obstruction, later and faeculent in low obstruction.",
+    "Abdominal distension increases as gas and fluid accumulate.",
+    "Absolute constipation and absence of flatus suggest complete mechanical obstruction.",
+    "Tender abdomen with guarding suggests strangulation or peritonitis.",
+    "High-pitched tinkling bowel sounds occur early; absent sounds suggest ileus or necrosis."
+   ],
+   "t": [
+    {
+     "a": "Abdominal examination",
+     "b": "Distension, visible peristalsis, tenderness, or masses help localise and assess severity."
+    }
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about prior abdominal surgery, hernias, tumours, and worm exposure. Examine for distension, hernias, tenderness, and bowel sounds.",
+   "b": [
+    "Previous abdominal operations raise risk of adhesions, a common cause of obstruction.",
+    "Known hernia or groin swelling may indicate obstructed or strangulated hernia.",
+    "Heavy helminth exposure is relevant in children in endemic low-resource settings.",
+    "Inspect for abdominal distension, visible peristalsis, and hernial or abdominal scars.",
+    "Palpate for tenderness, masses, and hernias in groin, umbilical, and incision sites.",
+    "Auscultate for high-pitched tinkling sounds early or absent sounds in late or strangulated obstruction."
+   ],
+   "t": [
+    {
+     "a": "Digital rectal examination",
+     "b": "Checks for faecal impaction, blood, or a rectal tumour causing low obstruction."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Plain language: tests show where the bowel is blocked and whether it is damaged. Medical framing: plain and contrast imaging plus blood tests distinguish simple from strangulated obstruction and guide urgency.",
+   "b": [
+    "Plain abdominal X-ray: answers if dilated loops and air-fluid levels are present; multiple dilated loops with air-fluid levels support obstruction.",
+    "Erect chest X-ray: answers if free air under the diaphragm is present; subdiaphragmatic free air means perforation.",
+    "Abdominal ultrasound: answers if dilated bowel or a transition point is seen; dilated proximal bowel with collapsed distal bowel supports mechanical obstruction.",
+    "Full blood count: answers if infection or dehydration is present; raised white cell count or haematocrit suggests strangulation or volume depletion.",
+    "Urea and electrolytes: answers if kidney injury or electrolyte loss is present; raised urea or abnormal potassium indicates severe dehydration or strangulation.",
+    "Abdominal CT: answers the exact site and cause of blockage; a transition point with dilated proximal and collapsed distal bowel confirms mechanical obstruction."
+   ],
+   "t": [
+    {
+     "a": "Plain abdominal X-ray",
+     "b": "Dilated loops and air-fluid levels mean obstruction; normal gas pattern argues against it."
+    },
+    {
+     "a": "Erect chest X-ray",
+     "b": "Free air under diaphragm means perforation; absence does not exclude obstruction."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Dilated proximal bowel with transition point supports mechanical obstruction; free fluid may indicate strangulation."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Raised white cell count or haematocrit suggests strangulation or dehydration."
+    },
+    {
+     "a": "Urea and electrolytes",
+     "b": "Raised urea or abnormal potassium indicates dehydration or strangulation."
+    },
+    {
+     "a": "Abdominal CT",
+     "b": "Transition point with proximal dilation and distal collapse confirms mechanical obstruction and shows cause."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Plain language: many causes of abdominal pain and vomiting mimic obstruction, so the blockage must be confirmed. Medical framing: distinguish mechanical intestinal obstruction from ileus, gastroenteritis, and other acute abdominal conditions.",
+   "b": [
+    "Paralytic ileus: answers if bowel is dilated without a mechanical blockage; diffuse dilation with no transition point and absent bowel sounds suggests ileus.",
+    "Acute gastroenteritis: answers if vomiting and diarrhoea come from infection; watery diarrhoea and fever point away from obstruction.",
+    "Appendicitis: answers if right lower quadrant pain is from appendix inflammation; localised tenderness and rebound point to appendicitis rather than obstruction.",
+    "Biliary colic: answers if right upper quadrant pain comes from gallstones; episodic pain after meals with normal bowel pattern suggests biliary colic.",
+    "Peptic ulcer perforation: answers if sudden severe upper abdominal pain is from ulcer rupture; board-like rigidity and free air under diaphragm indicate perforation.",
+    "Intussusception: answers if colicky pain with vomiting in a child is from telescoping bowel; sausage-shaped mass and red-currant stool suggest intussusception."
+   ],
+   "t": [
+    {
+     "a": "Paralytic ileus",
+     "b": "Diffuse dilation, no transition point, absent bowel sounds; suggests functional not mechanical obstruction."
+    },
+    {
+     "a": "Acute gastroenteritis",
+     "b": "Watery diarrhoea and fever; argues against mechanical obstruction."
+    },
+    {
+     "a": "Appendicitis",
+     "b": "Right lower quadrant tenderness and rebound; localised peritonitis rather than obstructive pattern."
+    },
+    {
+     "a": "Biliary colic",
+     "b": "Episodic right upper quadrant pain after meals; normal bowel pattern and no dilation."
+    },
+    {
+     "a": "Peptic ulcer perforation",
+     "b": "Sudden severe upper abdominal pain, board-like rigidity, free air under diaphragm."
+    },
+    {
+     "a": "Intussusception",
+     "b": "Colicky pain, vomiting, sausage-shaped mass, red-currant stool in a child."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by the presence of strangulation, perforation, or peritonitis. The Bell staging system (I–III) is commonly used: I—non‑complicated obstruction; II—complicated without peritonitis; III—peritonitis or perforation.",
+   "p": "Plain language: obstruction is worse when the bowel loses blood supply or bursts. Medical framing: stage by ischaemia, peritonitis, shock, and complications to decide urgency of surgery.",
    "b": [
-    "Stage I: no ischemia",
-    "Stage II: ischemia without peritonitis",
-    "Stage III: peritonitis/perforation"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the top causes are adhesions, hernias, and intestinal parasites such as Ascaris lumbricoides and hookworm. Other common causes include volvulus, intussusception in children, and tumors.",
-   "b": [
-    "Adhesions (post‑surgery)",
-    "Hernias (inguinal, umbilical)",
-    "Intestinal parasites (Ascaris, hookworm)",
-    "Volvulus",
-    "Intussusception",
-    "Neoplasia"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients present with crampy abdominal pain, vomiting (often bilious), distension, and obstipation. Visible peristalsis is a classic sign of obstruction but not of peritonitis.",
-   "b": [
-    "Crampy pain, often colicky",
-    "Vomiting (may be bilious)",
-    "Abdominal distension",
-    "Obstipation"
+    "Stage I simple obstruction: no ischaemia or peritonitis; stable vital signs and soft abdomen suggest simple mechanical obstruction.",
+    "Stage II strangulated obstruction: bowel ischaemia without perforation; fever, tachycardia, localised tenderness, and rising white cell count suggest strangulation.",
+    "Stage III perforation: free air under diaphragm and peritonitis; board-like abdomen and sepsis indicate bowel perforation.",
+    "Shock: low blood pressure, fast pulse, and poor urine output; indicates severe strangulation, perforation, or sepsis.",
+    "Complete obstruction: no flatus or stool passed; high vomiting and marked dilation indicate complete blockage.",
+    "Partial obstruction: some flatus or stool passed; less dilation and intermittent symptoms suggest partial blockage."
    ],
    "t": [
     {
-     "a": "Visible peristalsis",
-     "b": "Indicates obstruction; absence suggests peritonitis."
+     "a": "Stage I simple obstruction",
+     "b": "No ischaemia or peritonitis; stable patient, soft abdomen, manage conservatively first."
+    },
+    {
+     "a": "Stage II strangulated obstruction",
+     "b": "Ischaemia without perforation; fever, tachycardia, local tenderness, rising white cell count; urgent surgery."
+    },
+    {
+     "a": "Stage III perforation",
+     "b": "Free air under diaphragm, peritonitis, board-like abdomen, sepsis; emergency laparotomy."
+    },
+    {
+     "a": "Shock",
+     "b": "Hypotension, tachycardia, oliguria; indicates severe strangulation, perforation, or sepsis."
+    },
+    {
+     "a": "Complete obstruction",
+     "b": "No flatus or stool, high vomiting, marked dilation; complete blockage."
+    },
+    {
+     "a": "Partial obstruction",
+     "b": "Some flatus or stool passed, less dilation, intermittent symptoms; partial blockage."
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm obstruction, identify the level, and detect complications. When advanced imaging is unavailable, clinical judgment and basic imaging guide management.",
-   "t": [
-    {
-     "a": "Plain abdominal X‑ray",
-     "b": "Detects dilated loops and air‑fluid levels; confirms mechanical obstruction."
-    },
-    {
-     "a": "Abdominal ultrasound",
-     "b": "Useful in children and pregnant patients; shows dilated loops and fluid."
-    },
-    {
-     "a": "Laboratory tests (CBC, electrolytes, lactate)",
-     "b": "Assess dehydration, electrolyte imbalance, and tissue hypoxia; high lactate suggests ischemia."
-    },
-    {
-     "a": "Clinical assessment of peritonitis",
-     "b": "Look for rebound tenderness, guarding, and rigidity; indicates perforation or strangulation."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Urgent red flags include sudden severe pain, peritonitis signs, high lactate, or hemodynamic instability. Complications are ischemia, perforation, sepsis, and electrolyte disturbances.",
+   "h": "First steps in an emergency",
+   "p": "Plain language: stop food and drink, start fluids, and get surgical help early. Medical framing: nil by mouth, nasogastric decompression, intravenous fluids, urgent surgical review, and prepare for possible operation.",
    "b": [
-    "Peritonitis",
-    "Ischemia",
-    "Perforation",
-    "Sepsis",
-    "Electrolyte imbalance"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause first (e.g., hernia repair, parasite eradication). Provide supportive care: nasogastric decompression, IV fluids, electrolyte correction, and broad‑spectrum antibiotics if perforation is suspected.",
-   "b": [
-    "Nasogastric suction",
-    "IV fluids and electrolytes",
-    "Broad‑spectrum antibiotics (e.g., ceftriaxone + metronidazole)",
-    "Surgical consultation"
+    "Nil by mouth: stops further bowel distension and aspiration risk; essential before any possible anaesthesia or surgery.",
+    "Nasogastric tube: decompresses the stomach and proximal bowel; relieves vomiting and reduces aspiration risk.",
+    "Intravenous fluids: replaces losses from vomiting and third spacing; restores circulating volume and urine output.",
+    "Urgent surgical review: decides if operation is needed; strangulation or perforation requires immediate laparotomy.",
+    "Monitor vital signs: pulse, blood pressure, urine output, and abdominal examination; deterioration signals strangulation or perforation.",
+    "Avoid oral laxatives and lactulose: can worsen distension and perforation risk; contraindicated in complete obstruction."
    ],
    "t": [
     {
-     "a": "Nasogastric tube",
-     "b": "Reduces gastric distension and aspiration risk; confirms obstruction by fluid output."
+     "a": "Nil by mouth",
+     "b": "Prevents further distension and aspiration; required before anaesthesia or surgery."
     },
     {
-     "a": "IV fluids",
-     "b": "Correct dehydration and hypotension; monitor urine output."
+     "a": "Nasogastric decompression",
+     "b": "Relieves vomiting and reduces aspiration risk by emptying stomach and proximal bowel."
     },
     {
-     "a": "Antibiotics",
-     "b": "Cover gram‑negative and anaerobic gut flora; avoid monotherapy if perforation suspected."
+     "a": "Intravenous fluids",
+     "b": "Replaces vomiting and third-space losses; restores volume and urine output."
+    },
+    {
+     "a": "Urgent surgical review",
+     "b": "Determines need for laparotomy; strangulation or perforation requires immediate operation."
+    },
+    {
+     "a": "Vital sign monitoring",
+     "b": "Pulse, blood pressure, urine output, and abdominal examination detect deterioration early."
+    },
+    {
+     "a": "Avoid oral laxatives and lactulose",
+     "b": "Worsen distension and perforation risk; contraindicated in complete obstruction."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After resolution, monitor for recurrence, nutritional status, and underlying risk factors. Prevention focuses on early hernia repair, anti‑helminthic treatment, and safe surgical practices.",
+   "h": "Management, step by step",
+   "p": "Intestinal obstruction is a blockage that stops intestinal contents passing normally. Initial care is non-operative unless strangulation or perforation is present.",
    "b": [
-    "Early hernia repair",
-    "Regular deworming",
-    "Post‑operative adhesion prevention"
-   ],
-   "t": [
-    {
-     "a": "Follow‑up abdominal exam",
-     "b": "Detect early recurrence or complications."
-    },
-    {
-     "a": "Nutritional assessment",
-     "b": "Identify malnutrition that may delay healing."
-    }
+    "Insert nasogastric tube and keep on free drainage to decompress the stomach and bowel.",
+    "Give intravenous fluids to restore circulating volume and correct electrolyte abnormalities.",
+    "Pass urine catheter and record hourly urine output as a marker of perfusion.",
+    "Keep the patient nil by mouth until obstruction resolves or surgery is decided.",
+    "Observe for pain, distension, vomiting, fever and peritonism; repeat examination regularly.",
+    "Request surgical review early if strangulation, peritonism or failure to improve is suspected."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Intestinal obstruction is often mistaken for gastroenteritis, functional constipation, or abdominal migraine. Distinguishing features include visible peristalsis, vomiting, and imaging findings.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgery is required for strangulation, perforation, peritonism, or obstruction that does not resolve with conservative care. The obstructed segment is identified, the cause treated, and non-viable bowel removed.",
    "b": [
-    "Gastroenteritis (vomiting but no distension)",
-    "Functional constipation (no vomiting)",
-    "Abdominal migraine (episodic pain, no obstruction signs)"
+    "Indications: strangulation, perforation, peritonism, failed conservative management, or complete high obstruction.",
+    "Options: adhesiolysis, hernia repair, resection with anastomosis, or stoma formation if anastomosis unsafe.",
+    "Main steps: laparotomy, locate transition point, relieve obstruction, resect gangrenous bowel, restore continuity or stoma.",
+    "Structures at risk: intestine, mesenteric vessels, ureter, bladder, and abdominal wall nerves and vessels.",
+    "Postoperative care: intravenous fluids, nasogastric drainage until bowel sounds return, analgesia, and early mobilisation.",
+    "Monitor for anastomotic leak, wound infection, recurrent obstruction, and intra-abdominal abscess."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Plain X‑ray may appear normal in early obstruction; normal lactate does not rule out ischemia if taken early. Clinical signs can be subtle in children or the elderly.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support resuscitation and symptom control while the cause of obstruction is treated. Antiemetics reduce vomiting; antibiotics cover bacterial translocation if strangulation or perforation is suspected.",
    "b": [
-    "Early X‑ray may miss obstruction",
-    "Normal lactate early in ischemia",
-    "Atypical presentation in children/elderly"
+    "Metoclopramide: dopamine D2 antagonist that increases gastric emptying and lower oesophageal sphincter tone.",
+    "Absorption: oral and parenteral; metabolism: hepatic; elimination: renal; half-life about five to six hours.",
+    "Adverse effects: extrapyramidal reactions, acute dystonia, restlessness, diarrhoea, and hypotension.",
+    "Contraindications: gastrointestinal bleeding, obstruction, perforation, pheochromocytoma, and seizure disorder.",
+    "Interactions: increased sedation with opioids and alcohol; antagonises dopamine antagonists and parkinsonism drugs.",
+    "Monitor: neurological examination for dystonia, blood pressure, renal function, and response to antiemetic therapy."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Untreated obstruction can progress to bowel ischaemia, necrosis, perforation, sepsis, and death. Early recognition of deterioration determines outcome.",
+   "b": [
+    "Strangulation: compromised blood supply causes ischaemia, gangrene, and possible perforation.",
+    "Peritonism: severe abdominal pain, guarding, rigidity, and rebound tenderness indicate peritoneal irritation.",
+    "Sepsis: fever, tachycardia, hypotension, confusion, and oliguria suggest systemic infection.",
+    "Electrolyte disturbance: vomiting and sequestered fluids cause hypokalaemia, metabolic alkalosis, and renal impairment.",
+    "Red flags: constant severe pain, fever, peritonism, bloody stool, absent bowel sounds, and clinical shock.",
+    "Escalate immediately to surgical review and theatre if strangulation or perforation is suspected."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain",
-  "Signs of peritonitis (rigidity, rebound tenderness)",
-  "High lactate or metabolic acidosis",
-  "Hemodynamic instability"
+  "Severe abdominal pain",
+  "Persistent vomiting",
+  "Inability to pass stool or gas",
+  "Abdominal distension",
+  "Fever",
+  "Signs of dehydration",
+  "Blood in stool"
  ],
  "faq": [
   {
-   "q": "Can intestinal obstruction be caused by parasites?",
-   "a": "Yes, heavy Ascaris or hookworm infections can block the bowel, especially in children."
+   "q": "What is intestinal obstruction?",
+   "a": "A blockage that stops the normal passage of intestinal contents, causing gas and fluid buildup."
   },
   {
-   "q": "What is the most common cause in low‑resource settings?",
-   "a": "Hernias and intestinal parasites are the leading causes."
+   "q": "What are common causes in this setting?",
+   "a": "Adhesions, hernias, volvulus, intussusception, and heavy helminth infestation such as hookworm in children."
   },
   {
-   "q": "Do all obstructions need surgery?",
-   "a": "Only mechanical obstructions that do not resolve with conservative care or that are complicated require surgery."
+   "q": "Why is lactulose avoided?",
+   "a": "It can worsen distension and is contraindicated in complete intestinal obstruction."
   }
  ],
  "exam": [
-  "Explain the clinical difference between a mechanical and functional intestinal obstruction.",
-  "Describe the key imaging findings that differentiate obstruction from simple constipation.",
-  "Outline the initial management steps for a patient with suspected strangulated bowel obstruction."
+  "What are the four cardinal symptoms? — Abdominal pain, vomiting, abdominal distension, and failure to pass flatus or stool.",
+  "How do you distinguish mechanical from functional obstruction? — Mechanical is a physical blockage; functional is loss of motility without a blockage.",
+  "What does strangulation mean? — Compromised blood supply to the bowel, risking ischemia, necrosis, and perforation.",
+  "Why is urgent surgical review needed for strangulation? — Delay can lead to bowel death, perforation, sepsis, and death.",
+  "Which initial investigations are most useful? — Abdominal X-ray showing dilated loops and air-fluid levels; ultrasound or CT if available.",
+  "What does a dilated bowel with air-fluid levels indicate? — Mechanical obstruction with fluid and gas accumulation proximal to the blockage.",
+  "Why avoid lactulose in complete obstruction? — It increases gas and fluid, worsening distension and risk of perforation.",
+  "What does a tender, distended abdomen suggest? — Possible peritonitis from strangulation or perforation requiring emergency care.",
+  "How does heavy hookworm infection relate to obstruction? — It can cause obstruction in children due to worm burden.",
+  "What is the initial management? — Nil by mouth, nasogastric decompression, intravenous fluids, and urgent surgical assessment.",
+  "When is surgery indicated? — Signs of strangulation, peritonitis, perforation, or failure of conservative management."
+ ],
+ "mcqs": [
+  {
+   "q": "A 10-year-old child with heavy hookworm infection presents with abdominal distension, vomiting, and absent flatus. Which mechanism most likely explains the obstruction?",
+   "o": [
+    "Adhesions from prior surgery",
+    "Heavy worm burden physically blocking the lumen",
+    "Volvulus around a narrow-based mesentery",
+    "Intussusception from a lead point",
+    "Paralytic ileus from electrolyte disturbance"
+   ],
+   "a": 1,
+   "e": "Heavy hookworm burden can mechanically obstruct the intestine in children. Adhesions require prior surgery, volvulus and intussusception are different entities, and paralytic ileus is functional rather than mechanical."
+  },
+  {
+   "q": "Which finding most strongly suggests strangulated intestinal obstruction?",
+   "o": [
+    "Central abdominal pain",
+    "Constant severe pain with peritoneal signs",
+    "Intermittent colicky pain",
+    "Pain relieved by vomiting",
+    "Pain only on movement"
+   ],
+   "a": 1,
+   "e": "Strangulation causes bowel ischaemia with constant severe pain and peritoneal signs. Colicky pain is typical of simple obstruction, while relief with vomiting or movement-related pain does not indicate strangulation."
+  },
+  {
+   "q": "A patient with complete intestinal obstruction is most likely to have which finding on history?",
+   "o": [
+    "Passes flatus normally",
+    "Passes stool and flatus",
+    "Complete absence of flatus and stool",
+    "Diarrhoea without abdominal distension",
+    "Painless distension only"
+   ],
+   "a": 2,
+   "e": "Complete obstruction prevents passage of both flatus and stool. Partial obstruction may allow some passage, diarrhoea can occur early, and painless distension alone is not typical."
+  },
+  {
+   "q": "Which investigation is most useful to confirm intestinal obstruction and identify its cause in a low-resource setting?",
+   "o": [
+    "Abdominal ultrasound only",
+    "Erect chest X-ray",
+    "Supine and erect abdominal X-rays",
+    "CT abdomen only",
+    "Barium enema"
+   ],
+   "a": 2,
+   "e": "Supine and erect abdominal X-rays show dilated loops, air-fluid levels, and free gas under the diaphragm if perforation. Ultrasound and CT may help but are less universally available; barium enema is not first-line."
+  },
+  {
+   "q": "A patient with intestinal obstruction has a pulse of 110 per minute, blood pressure 100/60 mmHg, and reduced urine output. What stage of severity does this suggest?",
+   "o": [
+    "No compromise",
+    "Early compromise with possible dehydration",
+    "Established septic shock",
+    "Resolved obstruction",
+    "Functional obstruction only"
+   ],
+   "a": 1,
+   "e": "Tachycardia, borderline low blood pressure, and oliguria indicate early compromise, likely from fluid loss and dehydration. Septic shock requires hypotension with hypoperfusion, and these findings do not indicate resolution or functional obstruction."
+  },
+  {
+   "q": "Why is lactulose contraindicated in complete intestinal obstruction?",
+   "o": [
+    "It causes osmotic diarrhoea and worsens distension",
+    "It directly paralyses bowel muscle",
+    "It increases risk of wound infection",
+    "It raises serum potassium dangerously",
+    "It is not absorbed from the gut"
+   ],
+   "a": 0,
+   "e": "Lactulose draws water into the lumen and increases intraluminal volume, worsening distension in complete obstruction. It does not paralyse bowel, cause wound infection, or dangerously raise potassium."
+  },
+  {
+   "q": "A 10-year-old child with heavy hookworm infection presents with abdominal distension, vomiting, and absent flatus. Plain films show multiple dilated loops with air-fluid levels. Which initial management is most appropriate?",
+   "o": [
+    "Start oral lactulose",
+    "Insert nasogastric tube and keep nil by mouth",
+    "Give broad-spectrum antibiotics alone",
+    "Observe with oral fluids",
+    "Perform immediate laparotomy without resuscitation"
+   ],
+   "a": 1,
+   "e": "Nasogastric decompression and nil by mouth reduce distension and aspiration risk while resuscitation and surgical review proceed. Lactulose is contraindicated in complete obstruction. Antibiotics alone do not relieve obstruction. Observation is unsafe with vomiting and distension. Immediate laparotomy without resuscitation is dangerous."
+  },
+  {
+   "q": "A patient with complete intestinal obstruction develops fever, tachycardia, localized peritonitis, and a rising white-cell count. What complication should be suspected?",
+   "o": [
+    "Simple paralytic ileus",
+    "Strangulated bowel with ischaemia",
+    "Uncomplicated constipation",
+    "Gastroenteritis",
+    "Electrolyte disturbance alone"
+   ],
+   "a": 1,
+   "e": "Peritonitis with systemic upset suggests strangulation, ischaemia, necrosis, or impending perforation, requiring urgent surgical review. Simple ileus, constipation, gastroenteritis, or electrolyte disturbance do not typically cause localized peritonitis with fever and tachycardia."
+  },
+  {
+   "q": "Which finding best supports mechanical small-bowel obstruction rather than paralytic ileus on plain abdominal radiography?",
+   "o": [
+    "Dilated loops with multiple air-fluid levels",
+    "Single dilated colon loop",
+    "Normal gas pattern",
+    "Generalized mucosal edema",
+    "Isolated gastric dilatation"
+   ],
+   "a": 0,
+   "e": "Multiple dilated small-bowel loops with air-fluid levels indicate mechanical obstruction. Paralytic ileus shows mixed small and large bowel dilation without the classic stepped air-fluid levels. Normal gas pattern excludes obstruction. Mucosal edema and isolated gastric dilatation are not typical primary signs."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks has suspected intestinal obstruction. Which consideration is most important in management?",
+   "o": [
+    "Delay all treatment until after delivery",
+    "Avoid nasogastric decompression",
+    "Involve obstetric care and monitor the fetus while treating the mother",
+    "Use lactulose routinely",
+    "Operate only in the third trimester"
+   ],
+   "a": 2,
+   "e": "Maternal stabilization takes priority, with obstetric involvement and fetal monitoring because physiologic changes and pregnancy increase risk. Treatment should not be delayed solely for pregnancy. Nasogastric decompression is appropriate. Lactulose is contraindicated in complete obstruction. Timing of surgery depends on condition, not a fixed trimester."
+  },
+  {
+   "q": "A child with cystic fibrosis presents with right lower quadrant pain, abdominal distension, and vomiting. Which condition fits this presentation?",
+   "o": [
+    "Distal intestinal obstruction syndrome",
+    "Acute appendicitis only",
+    "Simple gastroenteritis",
+    "Irritable bowel syndrome",
+    "Physiologic constipation"
+   ],
+   "a": 0,
+   "e": "Distal intestinal obstruction syndrome is a recognized complication of cystic fibrosis causing distal small-bowel obstruction with pain, distension, and vomiting. Appendicitis, gastroenteritis, irritable bowel syndrome, and physiologic constipation do not specifically fit the cystic fibrosis context."
+  },
+  {
+   "q": "An adult with complete intestinal obstruction is being prepared for surgery. Which intravenous fluid is most appropriate for initial resuscitation?",
+   "o": [
+    "Oral only fluids",
+    "Isotonic crystalloid",
+    "Hypertonic saline alone",
+    "5% dextrose alone",
+    "Colloid only"
+   ],
+   "a": 1,
+   "e": "Isotonic crystalloid replaces extracellular fluid losses from vomiting and third-spacing. Oral fluids are inappropriate with vomiting and complete obstruction. Hypertonic saline alone, dextrose alone, or colloid only are not standard initial resuscitation for obstruction."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four cardinal symptoms of intestinal obstruction.",
+   "marks": 5,
+   "answer": "**Symptoms (4 marks):** central colicky abdominal pain, vomiting, abdominal distension, and failure to pass flatus or stool. **Mechanism (1 mark):** mechanical blockage prevents normal passage of intestinal contents."
+  },
+  {
+   "q": "State three mechanical causes of intestinal obstruction common in East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "**Causes (3 marks):** adhesions after previous abdominal surgery, hernia, and volvulus. Heavy helminth burden, especially hookworm or Ascaris in children, can also obstruct the bowel lumen."
+  },
+  {
+   "q": "Describe three examination findings in a patient with intestinal obstruction.",
+   "marks": 5,
+   "answer": "**Findings (3 marks):** visible abdominal distension, visible peristalsis, and high-pitched tinkling bowel sounds. In advanced obstruction the abdomen is tender and may show generalised peritonism if strangulation or perforation has occurred."
+  },
+  {
+   "q": "Name two investigations that support the diagnosis of intestinal obstruction and one key finding on each.",
+   "marks": 5,
+   "answer": "**Investigations (2 marks):** abdominal X-ray and abdominal ultrasound. **Findings (3 marks):** X-ray shows dilated bowel loops with air-fluid levels; ultrasound shows dilated bowel and free fluid if perforation or ischaemia is present."
+  },
+  {
+   "q": "Outline initial management of a patient with suspected complete intestinal obstruction.",
+   "marks": 5,
+   "answer": "**Initial care (3 marks):** nil by mouth, nasogastric decompression, and intravenous fluids to correct dehydration and electrolyte disturbance. **Monitoring (2 marks):** regular abdominal examination, urine output, and urgent surgical review for possible operation."
+  },
+  {
+   "q": "List three complications of untreated or strangulated intestinal obstruction.",
+   "marks": 5,
+   "answer": "**Complications (3 marks):** bowel ischaemia and necrosis, perforation with peritonitis, and sepsis. Severe dehydration and electrolyte disturbance may also develop from vomiting and third-space losses."
+  },
+  {
+   "q": "Explain why lactulose is contraindicated in complete intestinal obstruction.",
+   "marks": 5,
+   "answer": "**Reason (5 marks):** lactulose increases intestinal gas and fluid volume. In complete obstruction this cannot pass distally, worsening distension, increasing the risk of perforation, and providing no therapeutic benefit."
+  },
+  {
+   "q": "Describe how heavy hookworm infection can lead to intestinal obstruction in children.",
+   "marks": 5,
+   "answer": "**Mechanism (5 marks):** a heavy worm burden can form a mass that blocks the intestinal lumen, most often in children. This causes colicky pain, vomiting, distension, and failure to pass stool or flatus."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, initial management, and complications of intestinal obstruction in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks):** mechanical obstruction results from adhesions after abdominal surgery, hernias, volvulus, intussusception, tumours, impacted faeces, or a heavy helminth burden such as Ascaris or hookworm in children. Functional obstruction occurs from paralytic ileus after peritonitis, surgery, severe electrolyte disturbance, or opioids. Obstruction may be partial or complete. **Pathophysiology (4 marks):** proximal to the blockage, intestinal contents, gas and fluid accumulate. The bowel dilates, venous drainage becomes impaired, and the wall becomes oedematous. Continued distension reduces arterial perfusion, causing ischaemia, then necrosis. Necrotic bowel may perforate, causing peritonitis and sepsis. **Clinical features (4 marks):** the patient presents with central colicky abdominal pain, vomiting, abdominal distension, and failure to pass flatus or stool. Examination shows a distended abdomen, visible peristalsis, high-pitched or absent bowel sounds, and tenderness. Localised peritonism, guarding, rigidity, fever, tachycardia, and hypotension suggest strangulation, perforation, or sepsis. **Investigations (4 marks):** bedside tests include pulse, blood pressure, respiratory rate, oxygen saturation, and urine output. Blood tests include full blood count, urea and electrolytes, and blood glucose. Abdominal X-ray may show dilated bowel loops with air-fluid levels. Ultrasound can identify dilated bowel and free fluid. An erect chest X-ray may show free air under the diaphragm if perforation has occurred. **Management (4 marks):** admit and keep nil by mouth. Insert a nasogastric tube for decompression. Give intravenous fluids to restore circulating volume and correct electrolyte abnormalities. Provide analgesia and monitor vital signs, abdominal distension, and urine output. Request urgent surgical review. Patients with strangulation, peritonitis, perforation, or failed conservative management require laparotomy. **Complications (4 marks):** bowel ischaemia and necrosis, perforation with generalised peritonitis, septicaemia, severe dehydration, electrolyte disturbance, acute kidney injury, and death. Delayed treatment increases mortality, especially where surgical care is delayed."
+  }
  ],
  "related": [
-  "Hernia repair",
+  "Hernia",
+  "Volvulus",
   "Intussusception",
-  "Adhesive bowel obstruction",
-  "Parasitic infections",
-  "Surgical emergency"
+  "Adhesions",
+  "Peritonitis",
+  "Sepsis",
+  "Helminth infection",
+  "Dehydration"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

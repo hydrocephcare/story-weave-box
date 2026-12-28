@@ -1,151 +1,475 @@
 {
  "medical": true,
+ "clinicalScope": "Arterial blood gas analysis for respiratory failure assessment in East African hospitals",
+ "title": "Arterial Blood Gas Analysis",
  "subject": "Medicine",
- "summary": "ABG is the bedside snapshot of oxygenation, ventilation and acid–base status. Interpreting it guides diagnosis, urgency and treatment in common East African illnesses such as pneumonia, TB, malaria and sepsis.",
+ "summary": "Doctors use arterial blood gas tests to check how well the lungs are moving oxygen into the blood and removing carbon dioxide. The test measures the acidity of the blood, which shows how well the body is balancing gases and fluids.",
  "aka": [
-  "Arterial Blood Gas"
+  "blood gas"
+ ],
+ "glance": [
+  {
+   "a": "Sample",
+   "b": "Arterial blood drawn from an artery, usually the radial artery"
+  },
+  {
+   "a": "Key gases",
+   "b": "PaO₂ measures oxygen; PaCO₂ measures carbon dioxide"
+  },
+  {
+   "a": "Acid-base",
+   "b": "pH shows acidity; bicarbonate shows kidney compensation"
+  },
+  {
+   "a": "Failure",
+   "b": "PaO₂ < 60 mmHg or PaCO₂ > 45 mmHg indicates respiratory failure"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "An arterial blood gas measures PaO₂, PaCO₂, pH, bicarbonate and calculated values such as base excess. It is obtained from a radial or femoral artery puncture and analysed immediately.",
+   "h": "What it measures and the principle behind it",
+   "p": "Arterial blood gas analysis measures the partial pressures of oxygen and carbon dioxide, the pH of the blood, and the concentration of bicarbonate. These values reflect the balance between ventilation and perfusion, and the body's ability to compensate for acid-base disturbances.",
    "b": [
-    "PaO₂ < 60 mmHg = hypoxaemia",
-    "PaCO₂ > 45 mmHg = hypercapnia"
+    "PaO₂ measures the partial pressure of oxygen dissolved in arterial blood, indicating how much oxygen is available for tissues.",
+    "PaCO₂ measures the partial pressure of carbon dioxide, reflecting how well the lungs are removing this waste gas.",
+    "pH indicates the acidity of the blood; values below 7.35 indicate acidosis, while values above 7.45 indicate alkalosis.",
+    "Bicarbonate is a buffer that the kidneys produce to correct acid-base imbalances, especially in chronic conditions.",
+    "The HCO₃⁻ to PaCO₂ ratio helps distinguish respiratory from metabolic causes of acidosis or alkalosis.",
+    "The anion gap is calculated from sodium, chloride, and bicarbonate to identify metabolic acidosis caused by unmeasured anions."
+   ],
+   "t": [
+    {
+     "a": "pH",
+     "b": "Acidity: <7.35 acidosis, >7.45 alkalosis"
+    },
+    {
+     "a": "PaCO₂",
+     "b": "Ventilation: >45 mmHg hypercapnia, <35 mmHg hypocapnia"
+    },
+    {
+     "a": "PaO₂",
+     "b": "Oxygenation: <60 mmHg hypoxaemia"
+    },
+    {
+     "a": "HCO₃⁻",
+     "b": "Compensation: raised in chronic respiratory acidosis"
+    }
+   ]
+  },
+  {
+   "h": "When to ask for it",
+   "p": "An arterial blood gas is requested when a patient shows signs of respiratory distress, unexplained hypoxaemia, or suspected hypercapnia. It is also used to assess the severity of shock, monitor response to treatment, and guide decisions about mechanical ventilation.",
+   "b": [
+    "Patients with severe dyspnoea, cyanosis, or altered mental status require immediate ABG to assess respiratory failure.",
+    "Unexplained hypoxaemia on pulse oximetry, especially in patients with chronic lung disease, warrants an ABG.",
+    "Suspected carbon dioxide retention in COPD or neuromuscular disease is confirmed with an ABG.",
+    "Shock with lactic acidosis requires ABG to evaluate tissue perfusion and guide fluid or ventilatory support.",
+    "Pre-operative assessment for patients with severe cardiac or respiratory disease may include an ABG.",
+    "Monitoring patients on mechanical ventilation involves regular ABG to adjust settings and prevent complications."
+   ],
+   "t": [
+    {
+     "a": "Respiratory failure",
+     "b": "PaO₂ < 60 mmHg or PaCO₂ > 45 mmHg"
+    },
+    {
+     "a": "Shock",
+     "b": "Lactate and pH indicate severity and response to therapy"
+    },
+    {
+     "a": "Ventilation",
+     "b": "ABG guides settings for invasive ventilation"
+    }
+   ]
+  },
+  {
+   "h": "Preparation and how it is done",
+   "p": "The test requires arterial blood, usually drawn from the radial artery, after cleaning the site with antiseptic. The patient should be calm and breathing normally. In low-resource settings, proper aseptic technique and careful handling of the sample are essential to prevent contamination or clotting.",
+   "b": [
+    "Explain the procedure to the patient and ensure they are calm and relaxed to avoid artefactual changes.",
+    "Clean the puncture site with chlorhexidine or alcohol and wear sterile gloves.",
+    "Gently tap the syringe to mix the blood with heparin and prevent clotting.",
+    "Apply pressure to the site for 5 minutes and monitor for bleeding or haematoma.",
+    "Deliver the sample to the laboratory immediately or place it on ice if there is a delay."
+   ],
+   "t": [
+    {
+     "a": "Site",
+     "b": "Radial artery is most common; femoral artery used if needed"
+    },
+    {
+     "a": "Transport",
+     "b": "Immediate analysis is best; ice prolongs stability"
+    }
+   ]
+  },
+  {
+   "h": "Normal values and normal appearance",
+   "p": "Normal arterial blood gas values are pH 7.35 to 7.45, PaCO₂ 35 to 45 mmHg, PaO₂ 80 to 100 mmHg, and bicarbonate 22 to 26 mmol/L. The blood is bright red and oxygenated, distinguishing it from venous blood which is dark and deoxygenated.",
+   "b": [
+    "Normal pH is between 7.35 and 7.45, indicating a balanced acid-base state.",
+    "Normal PaCO₂ is 35 to 45 mmHg, reflecting adequate alveolar ventilation.",
+    "Normal PaO₂ is 80 to 100 mmHg, showing sufficient oxygenation of arterial blood.",
+    "Normal bicarbonate is 22 to 26 mmol/L, indicating normal renal compensation.",
+    "Arterial blood is bright red due to high oxygen content, while venous blood is dark.",
+    "In chronic respiratory acidosis, bicarbonate rises to 26-32 mmol/L to compensate for the retained CO₂."
+   ],
+   "t": [
+    {
+     "a": "pH",
+     "b": "7.35-7.45 is normal; outside this range indicates acidosis or alkalosis"
+    },
+    {
+     "a": "PaO₂",
+     "b": "80-100 mmHg is normal; <60 mmHg is hypoxaemia"
+    },
+    {
+     "a": "PaCO₂",
+     "b": "35-45 mmHg is normal; >45 mmHg is hypercapnia"
+    }
+   ]
+  },
+  {
+   "h": "How to read it step by step",
+   "p": "An arterial blood gas measures oxygen, carbon dioxide, acidity and bicarbonate in arterial blood. It tells whether a patient has hypoxaemia, hypercapnia, acidosis or alkalosis and whether the cause is lung, kidney or metabolic.",
+   "b": [
+    "Check pH first: 7.35 to 7.45 is normal; below 7.35 is acidosis, above 7.45 is alkalosis.",
+    "Look at PaCO2: high suggests respiratory acidosis, low suggests respiratory alkalosis.",
+    "Look at bicarbonate: high suggests metabolic alkalosis, low suggests metabolic acidosis.",
+    "Compare PaCO2 and bicarbonate: if both move in the same direction as pH, the primary problem is metabolic; if opposite, it is respiratory.",
+    "Assess compensation: near-normal pH with abnormal PaCO2 and bicarbonate means partial compensation; normal pH with both abnormal means full compensation.",
+    "Check PaO2: below 60 mmHg indicates hypoxaemia and may require oxygen therapy."
+   ]
+  },
+  {
+   "h": "Abnormal patterns and what they mean",
+   "p": "Respiratory acidosis means hypoventilation raises PaCO2 and lowers pH; respiratory alkalosis means hyperventilation lowers PaCO2 and raises pH. Metabolic acidosis means bicarbonate falls from acid gain or base loss; metabolic alkalosis means bicarbonate rises.",
+   "b": [
+    "Respiratory acidosis: low pH, high PaCO2, seen in opioid overdose, severe asthma or COPD exacerbation.",
+    "Respiratory alkalosis: high pH, low PaCO2, seen in pain, anxiety, fever, hypoxia or early salicylate poisoning.",
+    "Metabolic acidosis: low pH, low bicarbonate, seen in diabetic ketoacidosis, lactic acidosis, renal failure or diarrhoea.",
+    "Metabolic alkalosis: high pH, high bicarbonate, seen in prolonged vomiting or excessive diuretic use.",
+    "Mixed disorder: abnormal pH with both PaCO2 and bicarbonate moving away from normal in conflicting ways.",
+    "Example: a patient with severe pneumonia and drowsiness may show pH 7.28, PaCO2 65 mmHg, indicating type II respiratory failure."
+   ]
+  },
+  {
+   "h": "What can give a false result",
+   "p": "Errors in sampling, handling or patient condition can mislead interpretation. Always correlate with the clinical picture and repeat if the result does not fit.",
+   "b": [
+    "Venous instead of arterial sample gives falsely low PaO2 and misleading PaCO2.",
+    "Air bubble in the syringe falsely raises PaO2 and lowers PaCO2.",
+    "Delayed analysis without ice causes glycolysis, lowering pH and PaCO2 and raising bicarbonate.",
+    "Heparin contamination can alter electrolyte and pH readings.",
+    "Patient breathing room air versus oxygen must be recorded; PaO2 interpretation depends on inspired oxygen concentration.",
+    "Fever increases PaCO2 slightly; uncorrected values may misrepresent acid-base status."
+   ]
+  },
+  {
+   "h": "How good the test is",
+   "p": "Arterial blood gas is the reference standard for measuring arterial oxygenation, ventilation and acid-base status. Pulse oximetry estimates oxygen saturation but cannot measure PaCO2, pH or bicarbonate.",
+   "b": [
+    "Directly measures PaO2, PaCO2, pH and calculated bicarbonate from arterial blood.",
+    "More accurate than pulse oximetry for detecting hypercapnia and acidosis.",
+    "Invasive and painful; requires arterial puncture, usually radial artery.",
+    "Carries small risks of haematoma, arterial spasm, thrombosis or infection.",
+    "Requires trained staff and immediate sample analysis or ice transport.",
+    "Useful in shock, severe breathlessness, altered consciousness and before ventilatory decisions."
    ],
    "t": [
     {
      "a": "Pulse oximetry",
-     "b": "Is oxygen saturation adequate? SpO₂ < 90% suggests hypoxaemia"
+     "b": "Estimates oxygen saturation non-invasively; normal is about 94 to 98 percent on room air. It cannot detect hypercapnia or acidosis."
     },
     {
-     "a": "ABG",
-     "b": "Does PaO₂ < 60 mmHg or PaCO₂ > 45 mmHg? Indicates respiratory failure"
-    },
-    {
-     "a": "Arterial lactate",
-     "b": "Is lactate > 2 mmol/L? Suggests shock or severe sepsis"
+     "a": "Arterial blood gas",
+     "b": "Measures PaO2, PaCO2, pH and bicarbonate; required to diagnose respiratory failure and acid-base disorders."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by PaO₂, PaCO₂, pH and lactate. In chronic lung disease, PaCO₂ > 45 mmHg with PaO₂ < 60 mmHg signals advanced failure.",
+   "h": "What to do with the result",
+   "p": "An arterial blood gas measures pH, PaCO₂, PaO₂ and bicarbonate to classify acid-base status and oxygenation. Use it to guide oxygen therapy and ventilation decisions in respiratory distress or shock.",
    "b": [
-    "Acute respiratory failure: PaO₂ < 60 mmHg or PaCO₂ > 45 mmHg"
+    "Check pH first: below 7.35 is acidaemia, above 7.45 is alkalaemia.",
+    "Assess PaCO₂: high suggests respiratory acidosis, low suggests respiratory alkalosis.",
+    "Assess bicarbonate: high suggests metabolic alkalosis, low suggests metabolic acidosis.",
+    "Compare PaCO₂ and bicarbonate direction: same direction indicates metabolic cause, opposite indicates respiratory cause.",
+    "Look for compensation: chronic respiratory acidosis shows raised bicarbonate from renal retention.",
+    "PaO₂ below 60 mmHg indicates hypoxaemia and may require supplemental oxygen."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource hospitals the top causes of abnormal ABG are infections (pneumonia, TB, malaria), cardiac failure, sepsis, and drug toxicity.",
+   "h": "Risks and contraindications",
+   "p": "Arterial puncture is more uncomfortable and risky than venous sampling because arteries are deeper and pulsatile. Avoid in patients with severe coagulopathy, absent collateral circulation or local infection at the site.",
    "b": [
-    "Sickle cell crisis – hyperventilation, hypoxaemia"
+    "Pain and bruising are common at the radial artery puncture site.",
+    "Haematoma may form if pressure is not applied for several minutes after sampling.",
+    "Accidental venous sample gives misleading oxygenation and acid-base values.",
+    "Thrombosis or distal ischaemia can occur, especially with poor collateral flow.",
+    "Avoid arterial puncture through infected or burned skin.",
+    "Use Allen test or Doppler to confirm hand collateral flow before radial puncture."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may be tachypnoeic, cyanotic, confused or hypotensive. Physical signs include wheeze, crackles, JVD or peripheral oedema depending on the underlying disease.",
+   "h": "Exam approach",
+   "p": "Present ABG results systematically: pH, primary disorder, compensation, oxygenation and clinical context. Always correlate with the patient's history, examination and oxygen therapy.",
    "b": [
-    "Hypotension < 90/60 mmHg"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "ABG is the cornerstone; adjuncts include chest X‑ray, full blood count, CRP, cultures, HIV test and, where available, ultrasound or ECG.",
-   "b": [
-    "ECG – right heart strain or arrhythmia"
+    "State whether the patient is breathing room air or receiving oxygen and at what flow rate.",
+    "Identify the primary disturbance as respiratory or metabolic using pH and PaCO₂ or bicarbonate.",
+    "Name the compensation as acute, chronic, partial or full based on expected changes.",
+    "Calculate anion gap if metabolic acidosis is present to narrow the differential.",
+    "Correlate PaO₂ with pulse oximetry and clinical signs of hypoxaemia.",
+    "Mention underlying cause such as pneumonia, COPD exacerbation, pulmonary embolism or shock."
    ],
    "t": [
     {
-     "a": "ABG",
-     "b": "Does PaO₂ < 60 mmHg or PaCO₂ > 45 mmHg? Indicates respiratory failure"
+     "a": "Allen test",
+     "b": "Confirms ulnar collateral flow to the hand; abnormal result means avoid radial artery puncture."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Is there consolidation or effusion? Supports pneumonia or TB diagnosis"
+     "a": "Pulse oximetry",
+     "b": "Provides continuous oxygen saturation but does not measure PaCO₂ or pH."
     },
     {
-     "a": "Blood cultures",
-     "b": "Positive Gram stain? Guides antibiotic choice"
-    },
-    {
-     "a": "HIV test",
-     "b": "Positive? Increases risk of TB, sepsis and drug interactions"
+     "a": "Venous blood gas",
+     "b": "Useful for pH and bicarbonate but not reliable for PaO₂ or oxygenation status."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Severe acidosis (pH < 7.25), hypercapnia with hypoxaemia, or rising lactate signals impending organ failure and requires urgent intervention.",
-   "b": [
-    "Hypotension with tachycardia – septic shock"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, correct ventilation and oxygenation, and monitor ABG trends. Supportive care includes fluids, antibiotics and, if available, mechanical ventilation.",
-   "b": [
-    "Monitor ABG every 4–6 hours until stable"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Repeat ABG after 4–6 hours of treatment to assess response. Prevent complications by early recognition of sepsis, vaccination against pneumococcus and influenza, and malaria prophylaxis.",
-   "b": [
-    "Educate patients on early signs of pneumonia"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "ABG findings can mimic metabolic acidosis from renal failure or diabetic ketoacidosis, and respiratory alkalosis from anxiety or fever.",
-   "b": [
-    "Sepsis – lactic acidosis with normal PaCO₂"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Pulse oximetry may be falsely normal in severe anemia or carbon monoxide poisoning. ABG may be normal in early COPD exacerbation.",
-   "b": [
-    "Early COPD – ABG normal until hypercapnia develops"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe hypoxaemia (PaO₂ < 50 mmHg), hypercapnia with PaO₂ < 60 mmHg, pH < 7.25, lactate > 4 mmol/L, hypotension < 90/60 mmHg"
+  "Severe shortness of breath",
+  "Chest pain",
+  "Confusion or reduced consciousness",
+  "Blue lips or fingers",
+  "Very fast or very slow breathing",
+  "Coughing up blood",
+  "Inability to speak full sentences"
  ],
  "faq": [
   {
-   "q": "What does a PaCO₂ of 50 mmHg mean?",
-   "a": "It indicates hypoventilation; look for respiratory failure or COPD exacerbation."
+   "q": "What does an arterial blood gas measure?",
+   "a": "It measures blood pH, oxygen pressure, carbon dioxide pressure and bicarbonate from an artery."
   },
   {
-   "q": "Why is a normal ABG reassuring in mild bronchitis?",
-   "a": "Mild bronchitis usually does not alter ventilation or oxygenation, so ABG remains normal."
+   "q": "When is an ABG needed?",
+   "a": "For severe breathing difficulty, suspected carbon dioxide retention, unexplained low oxygen, shock, or when ventilatory support may be needed."
   },
   {
-   "q": "Can malaria cause an abnormal ABG?",
-   "a": "Yes, severe malaria can cause metabolic acidosis and hypoxaemia due to anaemia and shock."
+   "q": "How is the sample taken?",
+   "a": "Blood is drawn from an artery, usually the radial artery at the wrist, using a heparinised syringe."
   }
  ],
  "exam": [
-  "A 30‑year‑old man with cough and fever has PaO₂ 55 mmHg and PaCO₂ 48 mmHg. What is the next step? — Give oxygen and start empiric antibiotics for pneumonia; repeat ABG in 4–6 h.",
-  "In a patient with sepsis and lactate 3.5 mmol/L, ABG shows pH 7.28, PaCO₂ 65 mmHg. What does this indicate? — Acute hypercapnic respiratory failure; consider mechanical ventilation.",
-  "A child with malaria has ABG pH 7.20, PaCO₂ 35 mmHg, bicarbonate 18 mmol/L. What is the primary disturbance? — Metabolic acidosis due to lactic acid build‑up.",
-  "Why is pulse oximetry unreliable in severe anaemia? — It measures oxygen saturation of haemoglobin, not the amount of oxygen carried; SpO₂ may appear normal while PaO₂ is low.",
-  "When should you avoid aminoglycosides in a patient with abnormal ABG? — If the patient has renal impairment or is on nephrotoxic drugs, as they can worsen acidosis and cause ototoxicity.",
-  "In a patient with COPD exacerbation, ABG shows PaCO₂ 55 mmHg and PaO₂ 70 mmHg. What is the likely cause of the low PaO₂? — Hypoventilation leading to CO₂ retention and hypoxaemia."
+  "How do you interpret an ABG? — Check pH first, then PaCO2 and bicarbonate to identify acidosis or alkalosis and whether it is respiratory or metabolic.",
+  "What is respiratory acidosis? — Low pH with raised PaCO2 due to alveolar hypoventilation.",
+  "What is respiratory alkalosis? — High pH with low PaCO2 due to hyperventilation.",
+  "What is metabolic acidosis? — Low pH with low bicarbonate, often from shock, kidney failure or poisoning.",
+  "What is metabolic alkalosis? — High pH with raised bicarbonate, often from vomiting or fluid loss.",
+  "What is compensation? — The kidneys or lungs adjust bicarbonate or PaCO2 to move pH back toward normal without fully correcting it.",
+  "What indicates respiratory failure? — PaO2 below 60 mmHg or PaCO2 above 45 mmHg.",
+  "Why check lactate with an ABG? — It helps assess tissue hypoxia and the severity of shock.",
+  "How does chronic respiratory acidosis differ from acute? — Chronic cases often show raised bicarbonate from renal compensation.",
+  "What is the difference between ABG and pulse oximetry? — ABG gives pH, gases and bicarbonate; pulse oximetry only estimates oxygen saturation.",
+  "When should you repeat an ABG? — After treatment changes, if the patient worsens, or to check response to oxygen or ventilation.",
+  "What sample handling errors can affect results? — Air bubbles, venous contamination, delay in analysis or incorrect anticoagulant."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe pneumonia has PaO2 48 mmHg on room air and PaCO2 32 mmHg. What does this ABG show?",
+   "o": [
+    "Type I respiratory failure",
+    "Type II respiratory failure",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Normal gas exchange"
+   ],
+   "a": 0,
+   "e": "Low PaO2 with normal or low PaCO2 defines type I respiratory failure. Type II requires PaCO2 above 45 mmHg. The low PaCO2 argues against respiratory acidosis."
+  },
+  {
+   "q": "A patient with COPD has pH 7.30, PaCO2 60 mmHg and bicarbonate 30 mmol/L. What is the interpretation?",
+   "o": [
+    "Chronic respiratory acidosis with renal compensation",
+    "Acute respiratory acidosis",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "Mixed acid-base disorder"
+   ],
+   "a": 0,
+   "e": "Low pH with high PaCO2 indicates respiratory acidosis; raised bicarbonate reflects chronic renal compensation. Acute respiratory acidosis would not yet show this bicarbonate rise."
+  },
+  {
+   "q": "Which finding best supports respiratory failure on ABG?",
+   "o": [
+    "PaO2 below 60 mmHg or PaCO2 above 45 mmHg",
+    "PaO2 above 80 mmHg",
+    "PaCO2 below 35 mmHg",
+    "Bicarbonate below 22 mmol/L",
+    "pH above 7.45"
+   ],
+   "a": 0,
+   "e": "Respiratory failure is indicated by hypoxaemia (PaO2 below 60 mmHg) or hypercapnia (PaCO2 above 45 mmHg). The other values do not define respiratory failure."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has pH 7.18, PaCO2 25 mmHg and bicarbonate 10 mmol/L. What is the primary disorder?",
+   "o": [
+    "High anion gap metabolic acidosis with respiratory compensation",
+    "Respiratory alkalosis",
+    "Respiratory acidosis",
+    "Metabolic alkalosis",
+    "Normal ABG"
+   ],
+   "a": 0,
+   "e": "Low pH with low bicarbonate indicates metabolic acidosis; low PaCO2 is compensatory hyperventilation. Respiratory disorders would show the opposite PaCO2 direction."
+  },
+  {
+   "q": "When is ABG most clearly indicated over pulse oximetry alone?",
+   "o": [
+    "Suspected hypercapnia or need to assess ventilation",
+    "Mild asthma with normal oxygen saturation",
+    "Routine preoperative screening in a healthy patient",
+    "Monitoring stable chronic oxygen therapy without symptoms",
+    "Confirming normal pulse oximetry"
+   ],
+   "a": 0,
+   "e": "ABG measures PaCO2 and acid-base status, which pulse oximetry cannot. It is indicated when ventilation, hypercapnia or acid-base disturbance must be assessed."
+  },
+  {
+   "q": "A trauma patient has pH 7.22, PaCO2 30 mmHg, bicarbonate 12 mmol/L and lactate 6 mmol/L. What does this show?",
+   "o": [
+    "Severe metabolic acidosis with lactic acidosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Normal ABG"
+   ],
+   "a": 0,
+   "e": "Low pH, low bicarbonate and high lactate indicate severe metabolic acidosis from lactic acidosis. Low PaCO2 is respiratory compensation, not the primary disorder."
+  },
+  {
+   "q": "A patient with severe pneumonia has PaO2 52 mmHg on room air and PaCO2 38 mmHg. What does this indicate?",
+   "o": [
+    "Type I respiratory failure",
+    "Type II respiratory failure",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "No respiratory failure"
+   ],
+   "a": 0,
+   "e": "Low PaO2 with normal or low PaCO2 defines type I respiratory failure. Type II requires PaCO2 above 45 mmHg. This is not an acid-base diagnosis alone."
+  },
+  {
+   "q": "A patient with COPD has pH 7.30, PaCO2 60 mmHg and bicarbonate 30 mmol/L. What is the interpretation?",
+   "o": [
+    "Acute respiratory acidosis",
+    "Chronic respiratory acidosis with renal compensation",
+    "Metabolic acidosis",
+    "Respiratory alkalosis",
+    "Mixed acid-base disorder"
+   ],
+   "a": 1,
+   "e": "Low pH with high PaCO2 indicates respiratory acidosis. Raised bicarbonate suggests chronicity and renal compensation. Acute respiratory acidosis would not yet show raised bicarbonate."
+  },
+  {
+   "q": "Which finding most strongly indicates the need for arterial blood gas rather than pulse oximetry alone?",
+   "o": [
+    "Mild cough with oxygen saturation 96%",
+    "Suspected hypercapnia in a breathless patient",
+    "Stable asthma with saturation 94%",
+    "Routine pre-operative check",
+    "Anxiety with normal breathing"
+   ],
+   "a": 1,
+   "e": "ABG is used when hypercapnia is suspected, in severe distress, unexplained hypoxaemia, shock or ventilatory support. Pulse oximetry does not measure PaCO2 or pH."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has pH 7.18, PaCO2 25 mmHg and bicarbonate 10 mmol/L. What is the primary disorder?",
+   "o": [
+    "Respiratory acidosis",
+    "Respiratory alkalosis",
+    "Metabolic acidosis with respiratory compensation",
+    "Metabolic alkalosis",
+    "Respiratory failure"
+   ],
+   "a": 2,
+   "e": "Low pH with low bicarbonate indicates metabolic acidosis. Low PaCO2 is respiratory compensation through hyperventilation. This is not primary respiratory disease."
+  },
+  {
+   "q": "A 68-year-old with asthma exacerbation has PaO2 58 mmHg and PaCO2 50 mmHg. What is the clinical significance?",
+   "o": [
+    "Mild disease, discharge home",
+    "Severe asthma with impending respiratory failure",
+    "Normal ABG for asthma",
+    "Isolated hypoxaemia only",
+    "Respiratory alkalosis"
+   ],
+   "a": 1,
+   "e": "PaO2 below 60 mmHg with PaCO2 above 45 mmHg indicates severe asthma and possible respiratory failure. Rising or normal PaCO2 during an attack is a warning sign."
+  },
+  {
+   "q": "Which patient should have ABG prioritised in a low-resource setting?",
+   "o": [
+    "Minor laceration, stable vital signs",
+    "Shock with suspected lactic acidosis",
+    "Routine antenatal visit",
+    "Well-controlled hypertension",
+    "Skin rash without respiratory symptoms"
+   ],
+   "a": 1,
+   "e": "ABG and lactate help assess depth of shock and acidosis. Stable minor conditions do not require ABG. Use ABG when severe illness, shock or ventilatory support is suspected."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List the four primary measurements obtained from an arterial blood gas and state one clinical indication for performing the test.",
+   "marks": 5,
+   "answer": "1. pH. 2. PaCO2. 3. PaO2. 4. Bicarbonate. Indication: severe respiratory distress with suspected hypercapnia."
+  },
+  {
+   "q": "A patient has pH 7.30, PaCO2 55 mmHg and bicarbonate 28 mmol/L. Classify the acid-base disorder and state whether compensation is present.",
+   "marks": 5,
+   "answer": "Acidaemia with raised PaCO2 indicates respiratory acidosis. Raised bicarbonate shows renal compensation, consistent with chronic respiratory acidosis."
+  },
+  {
+   "q": "Define hypoxaemic respiratory failure using arterial blood gas thresholds.",
+   "marks": 5,
+   "answer": "PaO2 below 60 mmHg indicates hypoxaemic respiratory failure."
+  },
+  {
+   "q": "Describe the correct technique for obtaining an arterial blood gas sample from the radial artery.",
+   "marks": 5,
+   "answer": "Perform Allen's test to confirm collateral flow. Clean the site. Insert the needle at the radial artery, withdraw arterial blood into a heparinised syringe, expel air bubbles, cap and send immediately for analysis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the interpretation of arterial blood gas results in a patient with suspected respiratory failure, including causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Respiratory failure results from inadequate oxygenation or ventilation. Common causes include pneumonia, chronic obstructive pulmonary disease exacerbation, acute severe asthma, pulmonary embolism, pneumothorax, neuromuscular weakness and chest trauma. **Mechanism (4 marks)** Hypoxaemia occurs when alveolar gas exchange is impaired by ventilation-perfusion mismatch, shunt, diffusion limitation or hypoventilation. Hypercapnia develops when alveolar ventilation is insufficient to remove carbon dioxide, raising PaCO2 and lowering pH. **Features (4 marks)** Patients may show breathlessness, tachypnoea, cyanosis, confusion, drowsiness or reduced consciousness. Severe hypercapnia can cause headache, bounding pulse and flapping tremor. **Investigations (4 marks)** Arterial blood gas measures pH, PaCO2, PaO2 and bicarbonate. Pulse oximetry estimates oxygen saturation. Chest X-ray identifies consolidation, effusion or pneumothorax. Full blood count, C-reactive protein, cultures and sputum studies help identify infection. **Management (4 marks)** Give controlled oxygen to maintain an appropriate target saturation. Treat the underlying cause, such as antibiotics for pneumonia or bronchodilators for obstructive airway disease. Provide ventilatory support when there is severe acidosis, rising PaCO2, exhaustion or impaired consciousness. **Complications (4 marks)** Untreated respiratory failure can cause cardiac arrhythmias, hypotension, altered consciousness, respiratory arrest and death. Prolonged hypercapnia may lead to chronic cor pulmonale."
+  }
  ],
  "related": [
-  "Pneumonia",
-  "Sepsis",
-  "Acute Respiratory Distress Syndrome",
-  "Metabolic Acidosis",
-  "Respiratory Failure",
-  "Cardiac Failure",
-  "Tuberculosis"
+  "Respiratory failure",
+  "Acid-base disorders",
+  "Pulse oximetry",
+  "Oxygen therapy",
+  "Mechanical ventilation",
+  "Shock",
+  "Lactate",
+  "Chronic obstructive pulmonary disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-16",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

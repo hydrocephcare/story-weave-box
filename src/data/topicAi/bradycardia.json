@@ -1,552 +1,473 @@
 {
  "medical": true,
- "title": "Bradycardia in Adults",
+ "clinicalScope": "Bradycardia, defined as a heart rate below 60 beats per minute, in adult patients in East African low-resource hospitals.",
+ "title": "Bradycardia clinical reasoning",
  "subject": "Medicine",
- "summary": "Bradycardia is a heart rate below 60 bpm. In low‑resource settings the clinician must identify reversible causes, assess severity, and act quickly when it signals circulatory collapse.",
+ "summary": "Bradycardia means the heart beats slower than normal. In medicine it is a heart rate below 60 beats per minute. It may be normal in fit people or a sign of serious heart or systemic disease.",
  "aka": [
-  "Slow heart rate",
-  "Sinus bradycardia",
-  "Heart block (when present)"
+  "slow heart rate",
+  "sinus bradycardia"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Heart rate below 60 beats per minute."
+  },
+  {
+   "a": "Key test",
+   "b": "12-lead ECG showing rate, rhythm, PR interval and QRS width."
+  },
+  {
+   "a": "Danger signs",
+   "b": "Syncope, chest pain, heart failure, shock, or altered consciousness."
+  },
+  {
+   "a": "First step",
+   "b": "Treat reversible causes such as hypoxia, low potassium, low temperature, and drug effects."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A resting heart rate < 60 beats per minute on at least two separate measurements, confirmed by pulse and ECG. Distinguish sinus bradycardia (regular P‑waves) from atrioventricular (AV) block (dropped beats).",
+   "h": "Definition and classification",
+   "p": "Bradycardia is a heart rate below 60 beats per minute. It is classified by site and by whether it causes symptoms.",
    "b": [
-    "ECG: rate, rhythm, PR interval, QRS width",
-    "Pulse check: regularity, volume, peripheral perfusion"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "Severity is judged by symptoms and hemodynamics rather than a numeric stage.",
-   "b": [
-    "Asymptomatic, HR 50‑59 bpm – mild",
-    "Symptomatic (dizziness, syncope, fatigue) – moderate",
-    "Hypotension, altered mental status, shock – severe/urgent"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Group causes by location (sinus node, AV node, systemic). In East African hospitals the common reversible triggers dominate.",
-   "b": [
-    "Medication: beta‑blockers, non‑DHP calcium‑channel blockers, digoxin, anti‑arrhythmics, clonidine",
-    "Infections: severe malaria, sepsis, HIV‑related opportunistic infections, TB meningitis",
-    "Electrolyte disturbance: hyperkalemia, severe hypoxia",
-    "Endocrine: hypothyroidism, adrenal insufficiency",
-    "Ischemia: inferior myocardial infarction, right coronary artery disease",
-    "Structural: rheumatic heart disease with conduction system involvement, congenital AV block"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may be asymptomatic, or report fatigue, light‑headedness, presyncope, or syncope. In severe cases they appear pale, cool, with low blood pressure and altered consciousness.",
-   "b": [
-    "Slow, regular pulse",
-    "Reduced cardiac output signs: hypotension, cold extremities",
-    "Neurologic: dizziness, confusion, seizures if cerebral hypoperfusion"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Select tests that answer a specific clinical question; if a test is unavailable, use bedside alternatives.",
+    "Sinus bradycardia: sinus node rate below 60 beats per minute with normal P waves.",
+    "Sinus pause: failure of the sinus node to fire for one or more cycles.",
+    "Sinus arrest: longer pause with no P wave and no escape beat.",
+    "Sick sinus syndrome: alternating bradycardia and tachycardia with symptoms.",
+    "First-degree AV block: PR interval longer than 200 milliseconds with every conducted beat.",
+    "Second-degree AV block type I: progressive PR lengthening until a beat is dropped."
+   ],
    "t": [
     {
-     "a": "12‑lead ECG",
-     "b": "What is the rhythm and site of block? – Confirms sinus vs. AV block; guides need for pacing"
-    },
-    {
-     "a": "Serum electrolytes (K+, Ca2+, Mg2+)",
-     "b": "Are electrolyte abnormalities contributing? – Hyper‑K+ > 5.5 mmol/L suggests block; treat accordingly"
-    },
-    {
-     "a": "Thyroid function (TSH, free T4)",
-     "b": "Is hypothyroidism present? – Elevated TSH with low T4 supports endocrine cause"
-    },
-    {
-     "a": "Medication review (patient/relative interview, drug chart)",
-     "b": "Is a bradycardic drug being taken? – Identifies reversible iatrogenic cause"
-    },
-    {
-     "a": "Point‑of‑care ultrasound (if available)",
-     "b": "Is there pericardial effusion or tamponade? – Echo shows effusion; treat emergently"
-    },
-    {
-     "a": "If ECG unavailable: manual pulse check and blood pressure",
-     "b": "Is the patient hemodynamically stable? – Low BP with slow pulse mandates urgent transfer"
+     "a": "12-lead ECG",
+     "b": "Confirms rate, rhythm, PR interval, QRS width, and block type."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Bradycardia can progress to cardiac arrest if perfusion falls.",
+   "h": "Epidemiology",
+   "p": "Bradycardia occurs in adults of all ages and is more common with increasing age and structural heart disease. In East Africa it often accompanies advanced infections, electrolyte disorders, and hypothyroidism.",
    "b": [
-    "Systolic BP < 90 mmHg with HR < 50 bpm",
-    "Syncope or presyncope repeatedly",
-    "Signs of shock: cold, clammy skin, altered mental status",
-    "New AV block progressing to complete block"
+    "Common in trained athletes as a normal vagal adaptation.",
+    "More frequent in older adults with ischaemic heart disease or cardiomyopathy.",
+    "Seen with severe malaria, sepsis, and advanced HIV in Kenya and East Africa.",
+    "Associated with hypothyroidism, which is under-recognised in low-resource settings.",
+    "Drug-related bradycardia occurs where beta-blockers, calcium-channel blockers, or digoxin are used.",
+    "Bradycardia with shock or low consciousness indicates high short-term risk."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first; provide temporary support while arranging definitive therapy.",
+   "h": "Aetiology and risk factors",
+   "p": "Causes are divided into intrinsic cardiac disease and extrinsic systemic or drug-related factors. Identifying reversible causes is the priority in low-resource hospitals.",
    "b": [
-    "Stop or reduce bradycardic drugs; switch to alternative antihypertensives if needed",
-    "Correct electrolytes: give calcium gluconate for hyper‑K+, IV magnesium for torsades risk",
-    "Treat hypothyroidism with levothyroxine (once diagnosis confirmed)",
-    "If ischemic: give aspirin, oxygen, and arrange reperfusion if MI suspected",
-    "Temporary pacing: transcutaneous pacing for unstable patients; consider transvenous pacing if prolonged"
+    "Increased vagal tone from vomiting, pain, carotid sinus pressure, or breath-holding.",
+    "Acute inferior myocardial infarction affecting the sinoatrial or atrioventricular nodes.",
+    "Hypothyroidism causing reduced myocardial chronotropy and contractility.",
+    "Obstructive sleep apnoea causing nocturnal bradycardia and pauses.",
+    "Electrolyte disturbance, especially high potassium or low potassium.",
+    "Drugs including beta-blockers, non-dihydropyridine calcium-channel blockers, digoxin, and opioids."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After acute stabilization, arrange outpatient review to address chronic causes and monitor for recurrence.",
+   "h": "Pathogenesis: how it develops",
+   "p": "A slow rate reduces cardiac output when the heart cannot compensate by increasing stroke volume. Reduced perfusion then causes dizziness, syncope, heart failure, or shock.",
    "b": [
-    "Repeat ECG after drug withdrawal or electrolyte correction",
-    "Thyroid panel follow‑up in 6‑8 weeks if abnormal",
-    "Educate patient on medication side‑effects and when to seek care",
-    "Vaccination and malaria prophylaxis for high‑risk patients"
+    "Sinus node failure lowers atrial depolarisation rate, seen as slow regular P waves on ECG.",
+    "AV block prevents atrial impulses reaching ventricles, producing ventricular escape rhythm.",
+    "Escape rhythm is slower and less reliable, causing low cardiac output on exertion.",
+    "Reduced cerebral perfusion causes light-headedness, transient loss of consciousness, or confusion.",
+    "Reduced renal perfusion lowers urine output and may raise creatinine.",
+    "Hypotension and cool peripheries indicate circulatory compromise requiring urgent care."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic a slow pulse but have different management.",
+   "h": "Pathology and organ changes",
+   "p": "Bradycardia means a heart rate below 60 beats per minute. It reflects slowed impulse formation or conduction in the heart, reducing cardiac output and organ perfusion.",
    "b": [
-    "Sinus pause vs. atrial fibrillation with slow ventricular response",
-    "Hypotension without bradycardia (e.g., septic shock)",
-    "Heart block vs. sick sinus syndrome"
+    "Sinoatrial node produces fewer impulses per minute, lowering atrial and ventricular rate.",
+    "Atrioventricular block delays or stops impulses passing from atria to ventricles.",
+    "Ventricular escape rhythm may arise when higher pacemakers fail.",
+    "Reduced stroke volume and cardiac output lower perfusion to brain, kidneys and heart.",
+    "Chronic low output can cause myocardial fatigue and organ hypoperfusion.",
+    "Organs affected: heart, brain, kidneys and skin."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Be aware of false‑negative or misleading findings.",
+   "h": "Clinical features",
+   "p": "Symptoms depend on rate, duration and whether perfusion is adequate. Many patients are asymptomatic until output falls critically.",
    "b": [
-    "ECG may show normal rate if patient is anxious; repeat after rest",
-    "Serum potassium can be spuriously low in severe acidosis – interpret with ABG",
-    "Pulse oximetry may read normal SpO₂ despite low cardiac output; assess perfusion clinically"
+    "Fatigue and reduced exercise tolerance from low cardiac output.",
+    "Dizziness or presyncope from transient cerebral hypoperfusion.",
+    "Syncope from sudden drop in output or prolonged pauses.",
+    "Confusion or reduced consciousness in severe or prolonged bradycardia.",
+    "Cool peripheries and delayed capillary refill from poor perfusion.",
+    "Chest pain or breathlessness if output falls below myocardial demand."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about symptoms, drugs, infections and prior heart disease. Examine pulse, blood pressure and perfusion carefully.",
+   "b": [
+    "Palpate radial pulse for rate, rhythm and volume over one full minute.",
+    "Measure blood pressure in both arms and look for hypotension.",
+    "Inspect for pallor, cool skin, delayed capillary refill and reduced urine output.",
+    "Ask about dizziness, syncope, chest pain, breathlessness and fatigue.",
+    "Review beta-blockers, calcium-channel blockers, digoxin and traditional medicines.",
+    "Check for hypothyroidism, electrolyte disturbance, infection and bleeding."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "ECG is the key test; blood tests identify reversible causes. Interpret results with the clinical context.",
+   "b": [
+    "ECG rate below 60 beats per minute defines bradycardia.",
+    "PR interval above 200 milliseconds indicates first-degree AV block.",
+    "Dropped QRS complexes indicate second- or third-degree AV block.",
+    "SpO2 below 92% is a threshold for hypoxia and possible escalation.",
+    "Blood glucose below 3.0 mmol/L is hypoglycaemia and must be treated urgently."
+   ],
+   "t": [
+    {
+     "a": "12-lead ECG",
+     "b": "Answers: is bradycardia sinus, AV block or escape rhythm? Sinus brady shows normal P waves before each QRS; AV block shows dropped beats or prolonged PR; escape rhythm shows wide or junctional complexes."
+    },
+    {
+     "a": "Pulse oximetry",
+     "b": "Answers: is hypoxia contributing? SpO2 below 92% suggests respiratory cause needing oxygen."
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Answers: is hypoglycaemia causing bradycardia? Low glucose requires immediate correction."
+    },
+    {
+     "a": "Electrolytes and renal function",
+     "b": "Answers: is hyperkalaemia or renal failure present? Hyperkalaemia widens QRS and can cause bradyarrhythmia."
+    },
+    {
+     "a": "Thyroid function tests",
+     "b": "Answers: is hypothyroidism the cause? High TSH with low free thyroxine confirms primary hypothyroidism."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Bradycardia means a heart rate below 60 beats per minute. It may be a normal finding or a sign of serious disease.",
+   "b": [
+    "Physiological bradycardia in fit young adults and during sleep.",
+    "Sinus bradycardia from increased vagal tone, pain, or vomiting.",
+    "Hypothyroidism causing low metabolic rate and slow conduction.",
+    "Electrolyte disturbance such as high potassium or low magnesium.",
+    "Drug effect from beta-blockers, verapamil, diltiazem, digoxin, or clonidine.",
+    "Inferior myocardial infarction affecting the right coronary artery territory."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity depends on symptoms and haemodynamic stability, not heart rate alone. Asymptomatic bradycardia may need no treatment.",
+   "b": [
+    "Asymptomatic with normal blood pressure and perfusion: observe and find cause.",
+    "Symptomatic with dizziness, syncope, chest pain, or heart failure: treat urgently.",
+    "Unstable with hypotension, shock, altered consciousness, or pulmonary oedema: emergency care.",
+    "Heart block: first degree prolonged PR, second degree Mobitz I or II, third degree complete block."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Assess airway, breathing, circulation, and consciousness first. Treat reversible causes before giving drugs.",
+   "b": [
+    "Check pulse, blood pressure, oxygen saturation, and perform a 12-lead ECG.",
+    "Give oxygen if saturation is below 92 percent or the patient is hypoxic.",
+    "Establish intravenous access and check glucose, potassium, and renal function.",
+    "Stop any drug that may be causing bradycardia.",
+    "Give atropine for symptomatic bradycardia if there is no contraindication.",
+    "Use transcutaneous pacing for high-grade block or when atropine fails; arrange definitive pacing."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Atropine blocks vagal action at the heart to increase sinus and AV node rate. Isoprenaline is a temporary bridge when pacing is unavailable.",
+   "b": [
+    "Atropine: competitive muscarinic antagonist; rapid IV onset; short duration.",
+    "Adverse effects: dry mouth, blurred vision, urinary retention, tachycardia.",
+    "Contraindications: angle-closure glaucoma, myasthenia gravis, known hypersensitivity.",
+    "Interactions: additive tachycardia with other anticholinergics; caution with beta-blockers.",
+    "Monitor heart rate, rhythm, blood pressure, and pupil size.",
+    "Isoprenaline: beta-agonist; increases heart rate and contractility; short half-life.",
+    "Adverse effects: arrhythmias, hypertension, angina, tremor.",
+    "Contraindications: hypertrophic cardiomyopathy, tachyarrhythmias.",
+    "Monitor continuous ECG and blood pressure during infusion."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Bradycardia means a heart rate below 60 beats per minute. It becomes dangerous when the heart cannot pump enough blood to the brain and organs.",
+   "b": [
+    "Syncope or near-syncope means reduced cerebral perfusion and needs urgent assessment.",
+    "Chest pain or breathlessness suggests low cardiac output and possible heart failure.",
+    "Confusion or reduced consciousness indicates severe hypoperfusion and is a red flag.",
+    "Hypotension with bradycardia may signal circulatory shock and requires immediate escalation.",
+    "Repeated pauses or asystole on ECG can cause cardiac arrest if untreated.",
+    "Ongoing bradycardia with shock warrants urgent pacing or atropine per local protocol."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Physiology and risks of bradycardia differ by age, pregnancy, comorbidities and immune status.",
+   "b": [
+    "Pregnancy: treat the mother first; fetal monitoring guides urgency if maternal perfusion falls.",
+    "Breastfeeding: avoid drugs that pass into milk and may slow the infant's heart rate.",
+    "Newborns and children: bradycardia often follows hypoxia; check airway and oxygenation first.",
+    "Older people: sick sinus syndrome and heart block are common; drugs often contribute.",
+    "Kidney disease: digoxin and some pacing drugs accumulate and worsen bradycardia.",
+    "Liver disease: altered drug metabolism can increase toxicity of rate-slowing medicines.",
+    "HIV: opportunistic infections and some antiretrovirals may cause conduction disease."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets reversible causes, while follow-up detects progression to heart block or asystole.",
+   "b": [
+    "Primary prevention: review medicines, correct electrolyte disturbances and treat hypothyroidism early.",
+    "Secondary prevention: implant a pacemaker after symptomatic high-grade block to prevent arrest.",
+    "Tertiary prevention: regular device checks and symptom review reduce recurrent syncope and hospital admission.",
+    "Vaccination: no vaccine prevents bradycardia itself; prevent infections that can cause myocarditis.",
+    "Screening: check pulse and ECG in patients with dizziness, syncope or known conduction disease.",
+    "Public health: ensure reliable oxygen, ECG and emergency drugs in low-resource hospitals.",
+    "Prognosis depends on cause; asymptomatic sinus bradycardia is usually benign, while high-grade block carries significant risk without pacing."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Systolic BP < 90 mmHg with HR < 50 bpm",
-  "Syncope or recurrent presyncope",
-  "Altered mental status or seizures",
-  "Chest pain with bradycardia suggesting inferior MI"
+  "Heart rate below 60 beats per minute with chest pain, breathlessness, fainting, confusion, cold clammy skin, or blood pressure low enough to suggest shock",
+  "New slow pulse after starting a beta-blocker, verapamil, diltiazem, digoxin, or other heart-slowing medicine",
+  "Slow pulse with fever, severe infection, suspected heart attack, stroke, or overdose",
+  "Bradycardia with very low temperature, puffy face, cool dry thick skin, slow speech, or delayed tendon reflex relaxation suggesting severe hypothyroidism",
+  "Bradycardia after inferior wall heart attack with heart block or poor perfusion"
  ],
  "faq": [
   {
-   "q": "Is a heart rate of 58 bpm always abnormal?",
-   "a": "No; athletes and well‑conditioned individuals may have resting rates 50‑60 bpm without symptoms."
+   "q": "What is bradycardia?",
+   "a": "A heart rate below 60 beats per minute."
   },
   {
-   "q": "Can malaria cause bradycardia?",
-   "a": "Severe malaria can lead to high‑output failure and electrolyte shifts that precipitate bradycardia."
+   "q": "When is bradycardia normal?",
+   "a": "It can be normal in fit young people and during sleep if there are no symptoms."
   },
   {
-   "q": "When is atropine contraindicated?",
-   "a": "Avoid in patients with known 2nd‑degree type II or complete AV block unless a temporary pacemaker is ready."
+   "q": "What reversible causes should be checked first in a low-resource hospital?",
+   "a": "Airway and breathing, oxygen saturation, blood glucose, temperature, medicines, electrolytes, infection, bleeding, and heart attack."
   }
  ],
  "exam": [
-  "A 45‑year‑old farmer on propranolol presents with dizziness and HR 48 bpm – what is your immediate step? — Review medication, stop propranolol, assess hemodynamics, give atropine if unstable.",
-  "How does an inferior myocardial infarction produce bradycardia? — Explain Bezold‑Jarisch reflex and SA/AV node ischemia from right coronary artery involvement.",
-  "A patient with HIV on cotrimoxazole develops HR 55 bpm and hyperkalemia; what is the pathophysiology and treatment? — Drug‑induced potassium retention causing conduction delay; stop offending drug, give calcium gluconate, consider dialysis if severe.",
-  "What ECG features differentiate sinus bradycardia from second‑degree AV block type I? — Sinus bradycardia shows normal PR interval; Mobitz I shows progressive PR prolongation then dropped beat.",
-  "When is temporary pacing indicated in bradycardia? — Unstable hemodynamics (hypotension, syncope) despite atropine, or high‑grade AV block.",
-  "Why is digoxin toxicity a concern in bradycardia and how is it identified? — Causes AV block; look for visual disturbances, hyperkalemia, and characteristic ‘scooped’ ST segments on ECG.",
-  "In a low‑resource clinic without ECG, how would you assess a patient with suspected bradyarrhythmia? — Measure pulse, blood pressure, assess symptoms, review meds, and perform bedside cardiac exam for murmurs or pericardial rub.",
-  "What preventive measures reduce recurrent bradycardia in patients with hypothyroidism? — Adequate levothyroxine replacement, regular TSH monitoring, and avoidance of bradycardic drugs."
+  "A patient has a pulse of 48 beats per minute and feels dizzy — Check airway, breathing, circulation, oxygen saturation, blood pressure, glucose, temperature, and ECG; look for medicines, infection, bleeding, heart attack, and hypothyroidism; treat only if symptomatic or unstable",
+  "A patient is bradycardic after an inferior myocardial infarction — Expect vagal or sinoatrial/atrioventricular nodal ischaemia; monitor closely; avoid drugs that worsen block; prepare for pacing if unstable or high-grade block",
+  "Why avoid verapamil with a beta-blocker in bradycardia — The combination can cause profound bradycardia and complete heart block",
+  "A bradycardic patient has cold clammy skin and low blood pressure — Treat as circulatory collapse; give oxygen, establish intravenous access, check for shock causes, and seek urgent senior help",
+  "A patient on digoxin has nausea, visual changes, and bradycardia — Suspect digoxin toxicity; check electrolytes and digoxin level; avoid calcium if hyperkalaemia is present; seek toxicology advice",
+  "A patient has bradycardia, puffy face, cool dry thick skin, slow speech, and delayed tendon reflex relaxation — Suspect severe hypothyroidism; check thyroid function; treat the underlying cause and monitor closely",
+  "A bradycardic patient has a wide QRS complex on ECG — This suggests ventricular origin or severe conduction disease; manage as high risk and prepare for pacing",
+  "How distinguish sinus bradycardia from heart block — Sinus bradycardia has normal P waves before each QRS; heart block shows dropped beats, prolonged PR interval, or AV dissociation",
+  "A bradycardic patient has just taken an overdose of a beta-blocker or calcium-channel blocker — This is life-threatening; seek intensive care early; do not give more heart-slowing drugs; support circulation",
+  "A patient has bradycardia with oxygen saturation below 92% — Treat as potentially life-threatening; give oxygen, support ventilation if needed, and escalate care immediately",
+  "What does a regular pulse with good volume and normal perfusion in a bradycardic athlete suggest — Likely physiological sinus bradycardia if asymptomatic; still confirm with ECG and exclude other causes",
+  "A bradycardic patient has a slow regular pulse and no symptoms — Observe, repeat observations, look for reversible causes, and admit only if a serious underlying condition is found"
+ ],
+ "mcqs": [
+  {
+   "q": "A 62-year-old man with an inferior myocardial infarction develops a heart rate of 48 beats per minute, dizziness, and cool peripheries. Which mechanism best explains bradycardia in inferior infarction?",
+   "o": [
+    "Increased sympathetic discharge from pain",
+    "Heightened vagal tone via the Bezold-Jarisch reflex",
+    "Left anterior descending artery occlusion causing sinoatrial node ischaemia",
+    "Hyperkalaemia from tissue necrosis",
+    "Fever increasing metabolic demand"
+   ],
+   "a": 1,
+   "e": "Inferior infarction commonly causes bradycardia through heightened vagal tone via the Bezold-Jarisch reflex or right coronary artery ischaemia of the sinoatrial or atrioventricular nodes. Pain usually causes tachycardia, not bradycardia. Left anterior descending occlusion is an anterior infarction pattern. Hyperkalaemia and fever are not the typical mechanism here."
+  },
+  {
+   "q": "A patient has a pulse of 54 beats per minute and feels well with normal blood pressure and perfusion. How should this finding be classified?",
+   "o": [
+    "Physiological bradycardia requiring no treatment",
+    "Pathological bradycardia requiring atropine",
+    "Circulatory collapse requiring pacing",
+    "Sinus tachycardia with poor perfusion",
+    "Heart block requiring urgent pacing"
+   ],
+   "a": 0,
+   "e": "Bradycardia is a heart rate below 60 beats per minute. An asymptomatic patient with normal perfusion may have physiological bradycardia and does not automatically need treatment. Atropine and pacing are reserved for symptomatic or unstable bradycardia with circulatory compromise."
+  },
+  {
+   "q": "Which ECG feature should be assessed first to distinguish sinus bradycardia from atrioventricular block?",
+   "o": [
+    "QRS width",
+    "PR interval and relationship between P waves and QRS complexes",
+    "ST segment height",
+    "R wave amplitude",
+    "T wave symmetry"
+   ],
+   "a": 1,
+   "e": "The PR interval and whether each P wave is followed by a QRS complex distinguish sinus bradycardia from first-, second-, or third-degree atrioventricular block. QRS width, ST height, R amplitude, and T symmetry do not define the block."
+  },
+  {
+   "q": "A patient with bradycardia has cold clammy skin, systolic blood pressure 85 mmHg, and confusion. What is the immediate priority?",
+   "o": [
+    "Obtain thyroid function tests",
+    "Treat as unstable bradycardia with circulatory compromise",
+    "Wait for troponin results",
+    "Give oral fluids and observe",
+    "Perform an elective echocardiogram"
+   ],
+   "a": 1,
+   "e": "Hypotension, altered consciousness, and poor perfusion indicate unstable bradycardia signalling circulatory collapse, requiring urgent assessment and treatment rather than waiting for investigations. Thyroid tests, troponin, fluids alone, and elective echocardiography are not the immediate priority."
+  },
+  {
+   "q": "Which clinical feature most suggests hypothyroidism as a cause of bradycardia?",
+   "o": [
+    "Puffy face, cool dry thick skin, and delayed relaxation of tendon reflexes",
+    "Warm moist skin and tremor",
+    "Exophthalmos and lid lag",
+    "Weight loss with diarrhoea",
+    "Bounding pulse and wide pulse pressure"
+   ],
+   "a": 0,
+   "e": "Hypothyroidism causes bradycardia with a puffy face, cool dry thick skin, obesity, slow speech, and delayed relaxation of tendon reflexes. Warm moist skin, tremor, exophthalmos, weight loss, diarrhoea, and bounding pulse suggest thyrotoxicosis."
+  },
+  {
+   "q": "Which drug combination carries a high risk of profound bradycardia and heart block?",
+   "o": [
+    "Verapamil with a beta-blocker",
+    "Salbutamol with oxygen",
+    "Paracetamol with an antacid",
+    "Oral rehydration salts with zinc",
+    "Topical antifungal with emollient"
+   ],
+   "a": 0,
+   "e": "Verapamil combined with a beta-blocker can cause profound bradycardia and heart block due to additive atrioventricular nodal suppression. The other combinations are not associated with this cardiac conduction risk."
+  },
+  {
+   "q": "A patient has a pulse of 48 per minute, blood pressure 80/50 mmHg, cold clammy skin and confusion. What is the first priority in management?",
+   "o": [
+    "Give atropine immediately",
+    "Start transcutaneous pacing",
+    "Assess airway, breathing and circulation and call for urgent help",
+    "Obtain a 12-lead ECG before any action",
+    "Wait for laboratory results"
+   ],
+   "a": 2,
+   "e": "Signs of shock with bradycardia indicate circulatory collapse; immediate ABC assessment and urgent help take precedence. Atropine or pacing may follow once help is available and the cause is clearer. An ECG should not delay resuscitation in an unstable patient."
+  },
+  {
+   "q": "A 60-year-old with an inferior myocardial infarction has a pulse of 50 per minute and feels well with normal blood pressure. What is the initial management?",
+   "o": [
+    "Start transvenous pacing",
+    "Give atropine",
+    "Observe and monitor while treating the infarction",
+    "Give adrenaline",
+    "Stop all cardiac medications"
+   ],
+   "a": 2,
+   "e": "Asymptomatic bradycardia with adequate perfusion in inferior infarction usually reflects vagal tone and needs monitoring rather than drugs or pacing. Atropine is reserved for symptomatic bradycardia or hypotension. Adrenaline is not indicated."
+  },
+  {
+   "q": "Which finding makes bradycardia life-threatening?",
+   "o": [
+    "Heart rate 55 per minute",
+    "First-degree heart block",
+    "Systolic blood pressure 70 mmHg with confusion",
+    "Sinus bradycardia during sleep",
+    "PR interval 0.22 seconds"
+   ],
+   "a": 2,
+   "e": "Hypotension with altered consciousness shows inadequate cerebral perfusion and marks bradycardia as life-threatening. Isolated low heart rate, first-degree block or sleep-related sinus bradycardia may be benign if the patient is well perfused."
+  },
+  {
+   "q": "A patient on verapamil develops profound bradycardia and complete heart block. Which interacting drug class most likely explains this?",
+   "o": [
+    "Beta-blocker",
+    "Paracetamol",
+    "Oral rehydration salts",
+    "Antacid",
+    "Topical antifungal"
+   ],
+   "a": 0,
+   "e": "Verapamil combined with a beta-blocker can cause additive AV nodal suppression, profound bradycardia and heart block. The other listed items do not have this cardiac interaction."
+  },
+  {
+   "q": "A newborn has a heart rate below 100 per minute with poor tone and weak breathing after delivery. What is the immediate priority?",
+   "o": [
+    "Give atropine",
+    "Start chest compressions",
+    "Provide warmth, dry the baby, clear the airway and stimulate breathing",
+    "Wait for the heart rate to rise",
+    "Give intravenous fluids"
+   ],
+   "a": 2,
+   "e": "Neonatal bradycardia usually follows hypoxia; initial steps are warming, drying, airway clearance and stimulation. Chest compressions are added only if the heart rate remains below 60 per minute after adequate ventilation. Atropine is not first-line."
+  },
+  {
+   "q": "A patient with hypothyroidism has bradycardia, cool dry skin, delayed tendon reflex relaxation and low consciousness. What is the key concern?",
+   "o": [
+    "Myxoedema coma",
+    "Pheochromocytoma",
+    "Thyrotoxic storm",
+    "Diabetic ketoacidosis",
+    "Pulmonary embolism"
+   ],
+   "a": 0,
+   "e": "Bradycardia with hypothermia, cool dry skin, delayed reflex relaxation and impaired consciousness suggests myxoedema coma, a life-threatening form of severe hypothyroidism. The other conditions typically cause tachycardia or different features."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define bradycardia and list four reversible causes common in East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "Bradycardia is a heart rate below 60 beats per minute. Reversible causes include hypothyroidism, beta-blocker or calcium-channel blocker toxicity, hypothermia, and electrolyte disturbance such as hyperkalaemia."
+  },
+  {
+   "q": "A patient with an inferior myocardial infarction develops bradycardia. Explain the mechanism and name two ECG findings that support the diagnosis.",
+   "marks": 5,
+   "answer": "Inferior infarction causes bradycardia through heightened vagal tone (Bezold-Jarisch reflex) or ischaemia of the sinoatrial or atrioventricular nodes in right coronary artery territory. ECG findings include sinus bradycardia and first-degree or higher atrioventricular block."
+  },
+  {
+   "q": "Describe the immediate assessment of a patient with bradycardia and blood pressure 80/50 mmHg.",
+   "marks": 5,
+   "answer": "Assess airway, breathing, circulation, consciousness, and peripheral perfusion. Check pulse rate, rhythm, and volume. Record blood pressure, oxygen saturation, and temperature. Obtain a 12-lead ECG to assess rate, rhythm, PR interval, and QRS width."
+  },
+  {
+   "q": "List four clinical features that indicate bradycardia is causing inadequate perfusion.",
+   "marks": 5,
+   "answer": "Features include dizziness or syncope, chest pain, confusion or reduced consciousness, and cool peripheries with delayed capillary refill."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss bradycardia under the headings causes, mechanism, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Bradycardia is a heart rate below 60 beats per minute. Causes include physiological sinus bradycardia, hypothyroidism, hypothermia, obstructive sleep apnoea, increased intracranial pressure, electrolyte disturbance, and drug effects such as beta-blockers, calcium-channel blockers, digoxin, and opioids. Intrinsic cardiac causes include sick sinus syndrome and atrioventricular block. Ischaemic heart disease, particularly inferior myocardial infarction, may cause bradycardia through vagal stimulation or nodal ischaemia. **Mechanism (4 marks)** Bradycardia reduces cardiac output when the fall in heart rate is not compensated by an adequate rise in stroke volume. Sinus node dysfunction lowers impulse generation. Atrioventricular block delays or prevents impulse conduction from atria to ventricles. Increased vagal tone slows sinoatrial node firing. Myocardial ischaemia impairs automaticity and conduction in nodal tissue. **Clinical features (4 marks)** Many patients are asymptomatic. Symptomatic patients report dizziness, presyncope, syncope, fatigue, reduced exercise tolerance, chest pain, or breathlessness. Examination may reveal a slow regular or irregular pulse, low blood pressure, cool peripheries, delayed capillary refill, and reduced consciousness. Severe bradycardia can cause hypotension, heart failure, or cardiac arrest. **Investigations (4 marks)** Perform a 12-lead ECG to determine rate, rhythm, PR interval, QRS width, and block type. Check pulse regularity and volume. Measure blood pressure, oxygen saturation, temperature, and blood glucose. Test thyroid function, electrolytes, renal function, and cardiac enzymes. Consider toxicology screening and echocardiography if structural heart disease is suspected. **Management (4 marks)** Assess airway, breathing, and circulation. Treat reversible causes such as hypothyroidism, hypothermia, electrolyte disturbance, or drug toxicity. Withdraw or reduce offending drugs when safe. Give atropine for symptomatic bradycardia when appropriate. Use transcutaneous or transvenous pacing for high-grade block, haemodynamic instability, or failure of medical treatment. Admit high-risk patients for continuous monitoring. **Complications (4 marks)** Complications include syncope and fall-related injury, hypotension, cardiogenic shock, pulmonary oedema, worsening angina, ventricular arrhythmias, asystole, and cardiac arrest. Recurrent syncope may impair daily activities and increase morbidity."
+  }
  ],
  "related": [
-  "Tachycardia",
-  "Syncope",
-  "Atrioventricular block",
-  "Hypotension",
-  "Electrolyte disturbances",
+  "Sinus bradycardia",
+  "First-degree heart block",
+  "Second-degree heart block",
+  "Third-degree heart block",
+  "Sick sinus syndrome",
   "Myocardial infarction",
-  "Hypothyroidism"
+  "Hypothyroidism",
+  "Beta-blocker toxicity"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-28",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "Focused history and systematic exam reveal the cause, severity and hemodynamic impact of bradycardia, especially where investigations are limited.",
-    "b": [
-     "Onset: sudden vs gradual; relation to drug changes, infection, trauma or myocardial infarction",
-     "Associated symptoms: dizziness, syncope, fatigue, chest pain, dyspnoea, fever, recent malaria or sepsis",
-     "Medication review: beta‑blockers, non‑DHP calcium‑channel blockers, digoxin, clonidine, anti‑arrhythmics, herbal remedies",
-     "Recent electrolyte disturbances: vomiting, diarrhoea, dialysis, potassium‑sparing diuretics",
-     "Endocrine history: hypothyroidism, adrenal insufficiency, pregnancy, diabetes control",
-     "HIV/TB status, recent opportunistic infection or antiretroviral change",
-     "Family history of congenital conduction disease or rheumatic fever"
-    ],
-    "t": [
-     {
-      "a": "Pulse palpation",
-      "b": "Is the rate <60 bpm? Is it regular? Volume and peripheral perfusion indicate output; a weak, thready pulse suggests low stroke volume – cannot determine block level"
-     },
-     {
-      "a": "Blood pressure measurement (supine & sitting)",
-      "b": "Systolic <90 mmHg with bradycardia defines hemodynamic instability – does not differentiate sinus vs AV block"
-     },
-     {
-      "a": "Jugular venous pressure (JVP) assessment",
-      "b": "Elevated JVP with bradycardia may point to right‑sided MI or tamponade – bedside cannot quantify exact pressure"
-     },
-     {
-      "a": "Cardiac auscultation",
-      "b": "Bradycardic rhythm may reveal murmurs of ischemia or prosthetic valve dysfunction – cannot identify precise conduction defect"
-     },
-     {
-      "a": "Neurologic exam (mental status, gait)",
-      "b": "Confusion or seizures suggest cerebral hypoperfusion – does not specify arrhythmia cause"
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select tests that answer a specific clinical question; use bedside alternatives when equipment is lacking.",
-    "b": [
-     "ECG – confirms rate, rhythm, PR interval, QRS width; sinus bradycardia shows P‑wave before each QRS, PR 120‑200 ms; second‑degree AV block type I shows progressive PR prolongation then dropped beat",
-     "Serum electrolytes – potassium >6.0 mmol/L may cause bradycardia; calcium <1.9 mmol/L can prolong PR; magnesium <0.7 mmol/L worsens AV block",
-     "Thyroid function – TSH >10 mIU/L supports hypothyroidism as reversible cause",
-     "Cardiac enzymes – troponin rise with inferior MI suggests vagal‑mediated sinus node suppression",
-     "Chest X‑ray – enlarged cardiac silhouette or pulmonary congestion may indicate structural disease",
-     "Echocardiography – assesses wall motion, valve disease, pericardial effusion; low EF explains low output bradycardia",
-     "Holter or event monitor – quantifies intermittent pauses when ECG unavailable"
-    ],
-    "t": [
-     {
-      "a": "ECG",
-      "b": "Answers: rhythm origin, block level, drug effect. Look for sinus P‑waves, PR interval, dropped QRS. If no ECG, use pulse‑ox waveform to estimate regularity"
-     },
-     {
-      "a": "Serum potassium",
-      "b": ">6.0 mmol/L suggests hyperkalaemia‑induced bradycardia; >9.0 mmol/L may show sine‑wave pattern – if lab unavailable, use bedside potassium dipstick"
-     },
-     {
-      "a": "Serum calcium (total or ionized)",
-      "b": "<1.9 mmol/L (ionized <1.1 mmol/L) may prolong PR; correct before attributing block to intrinsic disease"
-     },
-     {
-      "a": "TSH",
-      "b": ">10 mIU/L indicates hypothyroidism; treat to improve rate – normal TSH does not exclude other causes"
-     },
-     {
-      "a": "Troponin",
-      "b": "Elevated with inferior MI; supports vagal sinus node suppression – normal troponin makes ischemia less likely"
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates heart rate, symptoms, hemodynamics and underlying mechanism.",
-    "b": [
-     "Bradycardia defined as resting HR <60 bpm confirmed by pulse and ECG",
-     "Symptomatic mild: HR 50‑59 bpm with dizziness or fatigue but stable BP",
-     "Moderate: HR <50 bpm with presyncope, syncope or mild hypotension (SBP 90‑100 mmHg)",
-     "Severe/urgent: HR <50 bpm with SBP <90 mmHg, altered mental status, shock or high‑grade AV block",
-     "Mechanistic staging: sinus node dysfunction, AV nodal block (type I, type II, complete), drug‑induced, metabolic, ischemic, structural"
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Conditions that mimic bradycardia must be differentiated by history, exam and targeted tests.",
-    "t": [
-     {
-      "a": "Hypotension with low pulse pressure from hypovolemia",
-      "b": "History of fluid loss, dry mucous membranes; BP low with narrow pulse pressure; ECG shows normal rate – treat with fluids, not pacing"
-     },
-     {
-      "a": "Severe hypothyroidism (myxedema)",
-      "b": "Cold intolerance, dry skin, delayed reflexes; TSH markedly raised; ECG may show sinus bradycardia but correction of thyroid hormone improves rate"
-     },
-     {
-      "a": "Beta‑blocker overdose",
-      "b": "History of overdose, bronchospasm, miosis; ECG shows sinus bradycardia; treat with glucagon and atropine before pacing"
-     },
-     {
-      "a": "High spinal anaesthesia",
-      "b": "Recent neuraxial block, loss of sympathetic tone; bradycardia with hypotension, warm flushed skin; resolves as block wears off – no intrinsic conduction disease"
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides immediate stabilisation, reversible‑cause treatment, and definitive therapy while continuously reassessing haemodynamics and rhythm.",
-    "b": [
-     "1. Assess airway, breathing, circulation; place patient supine, give high‑flow oxygen, attach cardiac monitor and pulse oximeter.",
-     "3. Treat reversible causes: stop offending drugs (beta‑blockers, non‑DHP CCBs, digoxin), correct electrolyte abnormalities (hyper‑/hypokalaemia, severe hypocalcaemia <1.9 mmol/L), treat hypoxia, give IV glucose for severe hypothyroidism, treat infection with appropriate antibiotics.",
-     "4. If no response to atropine and high‑grade AV block or unstable sinus bradycardia persists, prepare transcutaneous pacing; consider dopamine or epinephrine only after pacing attempts fail.",
-     "5. Initiate disease‑specific definitive therapy: permanent pacemaker for symptomatic sick‑sinus syndrome or persistent second‑degree type II/complete AV block; treat myocardial infarction with reperfusion; manage hypothyroidism with levothyroxine.",
-     "6. Continuous monitoring: telemetry for rhythm changes, invasive blood pressure if available, urine output, mental status; repeat ECG after each intervention.",
-     "7. Escalate to higher‑level care or cardiology when pacing required, drug toxicity suspected, or haemodynamics do not improve within 15 minutes of initial measures."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse actions and interactions prevents iatrogenic worsening of bradycardia.",
-    "b": [
-     "Atropine: may cause tachycardia, dry mouth, urinary retention; if tachyarrhythmia develops, stop further doses.",
-     "Beta‑blockers: can mask hypoglycaemia and worsen asthma; if bradycardia persists, discontinue and consider glucagon for severe hypoglycaemia.",
-     "Non‑DHP calcium‑channel blockers (verapamil, diltiazem): depress AV node; avoid in sick‑sinus syndrome; treat toxicity with calcium gluconate and high‑dose insulin‑glucose.",
-     "Digoxin: causes AV block, nausea, visual disturbances; check serum level; if toxic, give digoxin‑specific Fab fragments; avoid concurrent quinidine or macrolides.",
-     "Clonidine: central α2‑agonist; abrupt withdrawal can precipitate rebound hypertension; treat bradycardia with atropine and consider tapering.",
-     "Potassium‑sparing diuretics (spironolactone, trimethoprim‑sulfamethoxazole): raise serum K; if K >6.0 mmol/L, give calcium gluconate, insulin‑glucose, and consider dialysis."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Recognise early signs of decompensation to trigger higher‑level interventions.",
-    "b": [
-     "Progressive hypotension (SBP <90 mmHg) despite atropine → start transcutaneous pacing.",
-     "Altered mental status or seizures → consider cerebral hypoperfusion; secure airway, give oxygen, treat underlying rhythm.",
-     "Chest pain or new ST‑segment changes → suspect myocardial ischaemia; urgent ECG, analgesia, and reperfusion pathway.",
-     "Signs of shock (cold, clammy skin, oliguria) with bradycardia → initiate fluid bolus, vasopressor (norepinephrine) after pacing if needed.",
-     "Development of high‑grade AV block on serial ECGs → arrange urgent cardiology review for permanent pacemaker."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and local factors modify presentation, investigations and therapy.",
-    "b": [
-     "HIV infection: opportunistic CNS infections and ART (e.g., protease inhibitors) can cause bradycardia; check CD4, treat infection, review ART for QT‑prolonging agents.",
-     "Tuberculosis: meningitis or pericardial involvement may depress sinus node; start anti‑TB therapy, monitor electrolytes, avoid rifampicin‑induced hepatic dysfunction affecting drug metabolism.",
-     "Malnutrition: low magnesium and calcium predispose to conduction delay; replace electrolytes before giving chronotropic drugs.",
-     "Pregnancy: physiological HR increase masks bradycardia; avoid teratogenic drugs (e.g., amiodarone); use atropine and pacing if needed.",
-     "Diabetes: autonomic neuropathy may blunt tachycardic response; monitor glucose, avoid beta‑blockers if severe hypoglycaemia risk.",
-     "Herbal remedies (e.g., hawthorn, yohimbine): may interact with digoxin or beta‑blockers; obtain thorough medication history.",
-     "Alcohol excess: can cause electrolyte loss and direct myocardial depression; correct K/Mg, counsel abstinence.",
-     "Renal failure: reduces clearance of digoxin and potassium‑sparing agents; use lower‑dose digoxin, monitor K closely.",
-     "Liver failure: impairs metabolism of beta‑blockers and CCBs; dose‑adjust or avoid."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailor assessment and therapy to physiological differences and resource constraints.",
-    "b": [
-     "Pregnancy: avoid drugs that cross placenta with fetal toxicity; prioritize non‑pharmacologic measures, use atropine, and consider temporary pacing if haemodynamically unstable.",
-     "Elderly: higher prevalence of sick‑sinus syndrome and polypharmacy; review all rate‑slowing drugs, start with low‑dose atropine, monitor for hypotension.",
-     "People with HIV: drug‑drug interactions with protease inhibitors; monitor digoxin levels, adjust doses of beta‑blockers, treat opportunistic infections promptly.",
-     "Low‑resource settings: when ECG unavailable, rely on pulse palpation, blood pressure, and bedside capillary refill; use clinical algorithms to decide on atropine vs. referral for pacing."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Bradycardia: resting heart rate <60 bpm confirmed by pulse and ECG.",
-   "Sinus bradycardia: regular rhythm, normal P‑wave morphology, PR 120‑200 ms.",
-   "Second‑degree AV block type I (Wenckebach): progressive PR prolongation, dropped beat, grouped beating.",
-   "Temporary transcutaneous pacing is indicated if no response to atropine and high‑grade AV block persists.",
-   "Digoxin toxicity typically presents with heart rate <60 bpm, nausea, visual disturbances, and scooped ST segments.",
-   "Hyperkalemia >6.0 mmol/L produces peaked T waves; sine wave pattern appears >9.0 mmol/L.",
-   "Calcium <1.9 mmol/L (ionized <1.1 mmol/L) may prolong PR interval.",
-   "Hypothyroidism can cause bradycardia; free T4 low, TSH elevated.",
-   "Beta‑blocker overdose: treat with glucagon after atropine if needed."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define bradycardia and how you confirm it at the bedside.",
-    "a": "Heart rate <60 bpm confirmed by palpating a regular pulse and verifying on a 12‑lead ECG for rate, rhythm and PR interval.",
-    "hot": true
-   },
-   {
-    "q": "What bedside steps do you take to assess a patient with suspected bradyarrhythmia when ECG is unavailable?",
-    "a": "Palpate radial pulse, count beats for 60 seconds, assess regularity, volume, capillary refill, blood pressure, and look for symptoms of low output.",
-    "hot": true
-   },
-   {
-    "q": "How does an inferior myocardial infarction cause bradycardia?",
-    "a": "Ischemia of the right coronary artery impairs the sinus node and vagal afferents, producing sinus bradycardia or AV nodal block.",
-    "hot": true
-   },
-   {
-    "q": "Explain the ECG differences between sinus bradycardia and second‑degree AV block type I.",
-    "a": "Sinus bradycardia shows constant PR; Wenckebach shows progressive PR prolongation then a dropped QRS after a variable number of beats."
-   },
-   {
-    "q": "When is temporary pacing indicated in bradycardia?",
-    "a": "If symptomatic bradycardia persists after atropine and the patient has high‑grade AV block or unstable hemodynamics.",
-    "hot": true
-   },
-   {
-    "q": "Why is digoxin toxicity a concern in bradycardia and how is it identified?",
-    "a": "Toxic levels depress AV nodal conduction; look for HR <60 bpm, nausea, visual halos, and ECG changes such as scooped ST segments or AV block."
-   },
-   {
-    "q": "What are the key history questions for bradycardia in a low‑resource setting?",
-    "a": "Ask about medication use (beta‑blockers, calcium‑channel blockers, digoxin), recent infections, hypothyroid symptoms, chest pain, syncope, and exposure to toxins."
-   },
-   {
-    "q": "List the physical signs that suggest low cardiac output due to bradycardia.",
-    "a": "Hypotension, cool clammy extremities, delayed capillary refill, altered mental status, and reduced urine output."
-   },
-   {
-    "q": "Which investigations answer the question ‘Is this sinus bradycardia or AV block?’",
-    "a": "12‑lead ECG (rate, rhythm, PR interval, QRS width) and, if unavailable, a portable monitor or telemetry strip."
-   },
-   {
-    "q": "How do you manage bradycardia caused by severe hypothyroidism?",
-    "a": "Start levothyroxine replacement; monitor heart rate and give atropine if symptomatic until thyroid hormone takes effect."
-   },
-   {
-    "q": "A preterm neonate born at 30 weeks develops intermittent cessation of breathing >20 s with bradycardia. What is the most likely diagnosis?",
-    "a": "Apnoea of prematurity.",
-    "past": true
-   },
-   {
-    "q": "A newborn after prolonged obstructed labour shows poor effort, bradycardia, Apgar 2 at 5 min. Which maternal/labour factor most likely contributed?",
-    "a": "Uterine rupture or severe fetal hypoxia from prolonged compression.",
-    "past": true
-   },
-   {
-    "q": "A patient with cervical spinal cord injury develops profound hypotension, bradycardia, warm vasodilated peripheries. What is the physiological cause?",
-    "a": "Neurogenic shock from loss of sympathetic tone and unopposed vagal activity.",
-    "past": true
-   },
-   {
-    "q": "After fluid resuscitation for neurogenic shock, the patient remains hypotensive with bradycardia. What is the most appropriate next step?",
-    "a": "Administer IV atropine; if no response, start low‑dose dopamine or norepinephrine to support heart rate and vascular tone.",
-    "past": true
-   },
-   {
-    "q": "A preterm neonate presents with temperature instability, apnoea, bradycardia, blood‑stained gastric residual, neutropenia and left shift. How is this categorized under Bell’s staging?",
-    "a": "Stage II (probable NEC) – systemic signs with intestinal involvement.",
-    "past": true
-   },
-   {
-    "q": "A 44‑year‑old with subarachnoid haemorrhage develops frequent PVCs and bradycardia in the first 48 h. What explains this pattern?",
-    "a": "Cerebral vagal stimulation from increased intracranial pressure causing reflex bradycardia and ventricular ectopy.",
-    "past": true
-   },
-   {
-    "q": "A 32‑week preterm twin pregnancy with breech fetus has sudden fetal bradycardia after amniotomy. Which factor most likely caused umbilical cord prolapse?",
-    "a": "Long umbilical cord with insufficient amniotic fluid allowing cord descent after membrane rupture.",
-    "past": true
-   },
-   {
-    "q": "During active labour a cord prolapse is identified and fetal heart rate shows severe bradycardia. Under the classification of urgency, which category does this scenario belong to?",
-    "a": "Category 1 – immediate threat to fetal life requiring emergency delivery.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A patient on digoxin presents with HR 52 bpm, nausea, and visual halos. Which ECG finding supports digoxin toxicity?",
-    "o": [
-     "Scooped ST segments",
-     "Sine‑wave QRS",
-     "Peaked T waves",
-     "Delta waves"
-    ],
-    "a": 0,
-    "e": "Digoxin causes characteristic down‑sloping (scooped) ST segment depression."
-   },
-   {
-    "q": "In a low‑resource clinic without ECG, which sign most reliably indicates a high‑grade AV block?",
-    "o": [
-     "Irregular pulse",
-     "Pulse deficit",
-     "Bounding pulse",
-     "Very slow regular pulse with occasional missed beats"
-    ],
-    "a": 3,
-    "e": "A regular slow pulse with occasional dropped beats suggests AV block not sinus bradycardia."
-   },
-   {
-    "q": "Which of the following is NOT a reversible cause of bradycardia in East African hospitals?",
-    "o": [
-     "Beta‑blocker overdose",
-     "Congenital complete heart block",
-     "Rheumatic heart disease with conduction involvement",
-     "Severe malaria"
-    ],
-    "a": 1,
-    "e": "Congenital complete heart block is not reversible."
-   },
-   {
-    "q": "A patient with neurogenic shock remains bradycardic after fluids. Which drug is most appropriate next?",
-    "o": [
-     "Dopamine",
-     "Epinephrine",
-     "Atropine",
-     "Norepinephrine"
-    ],
-    "a": 2,
-    "e": "Atropine directly increases heart rate; catecholamines are second line."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old male farmer on propranolol for hypertension presents with dizziness, fatigue, HR 48 bpm, BP 110/70 mmHg, no chest pain.",
-    "qs": [
-     {
-      "q": "Which investigation confirms the type of bradyarrhythmia?",
-      "a": "12‑lead ECG to assess rhythm, PR interval and QRS morphology."
-     },
-     {
-      "q": "What long‑term measure prevents recurrence?",
-      "a": "Review and adjust antihypertensive regimen, avoid non‑selective beta‑blockers if not needed, and monitor heart rate regularly."
-     }
-    ]
-   },
-   {
-    "v": "A 3‑month‑old preterm infant (30 weeks gestation) in a rural clinic develops apnoea episodes lasting 25 seconds with HR dropping to 80 bpm, oxygen saturation 85%. No infection signs.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Apnoea of prematurity."
-     },
-     {
-      "q": "Which bedside intervention is first‑line?",
-      "a": "Gentle tactile stimulation; if ineffective, provide CPAP or brief positive pressure ventilation."
-     },
-     {
-      "q": "What medication can reduce episodes if they persist?",
-      "a": "Caffeine citrate, if available; otherwise, monitor and ensure adequate thermal regulation."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing sinus bradycardia with Wenckebach AV block; remember PR progression in Wenckebach.",
-   "Using dopamine or epinephrine before atropine for symptomatic bradycardia.",
-   "Assuming digoxin toxicity only when serum level >2 ng/mL; clinical signs are more reliable.",
-   "Neglecting to assess medication history, especially beta‑blockers and calcium‑channel blockers.",
-   "Failing to consider hypothyroidism as a reversible cause of bradycardia.",
-   "Attempting permanent pacing without first correcting reversible metabolic disturbances.",
-   "Misinterpreting a regular slow pulse as benign when it may represent high‑grade AV block."
-  ],
-  "exam": [
-   "Define bradycardia and how you confirm it at the bedside. — Heart rate <60 bpm confirmed by palpating a regular pulse and verifying on a 12‑lead ECG for rate, rhythm and PR interval.",
-   "What bedside steps do you take to assess a patient with suspected bradyarrhythmia when ECG is unavailable? — Palpate radial pulse, count beats for 60 seconds, assess regularity, volume, capillary refill, blood pressure, and look for symptoms of low output.",
-   "How does an inferior myocardial infarction cause bradycardia? — Ischemia of the right coronary artery impairs the sinus node and vagal afferents, producing sinus bradycardia or AV nodal block.",
-   "Explain the ECG differences between sinus bradycardia and second‑degree AV block type I. — Sinus bradycardia shows constant PR; Wenckebach shows progressive PR prolongation then a dropped QRS after a variable number of beats.",
-   "When is temporary pacing indicated in bradycardia? — If symptomatic bradycardia persists after atropine and the patient has high‑grade AV block or unstable hemodynamics.",
-   "Why is digoxin toxicity a concern in bradycardia and how is it identified? — Toxic levels depress AV nodal conduction; look for HR <60 bpm, nausea, visual halos, and ECG changes such as scooped ST segments or AV block.",
-   "What are the key history questions for bradycardia in a low‑resource setting? — Ask about medication use (beta‑blockers, calcium‑channel blockers, digoxin), recent infections, hypothyroid symptoms, chest pain, syncope, and exposure to toxins.",
-   "List the physical signs that suggest low cardiac output due to bradycardia. — Hypotension, cool clammy extremities, delayed capillary refill, altered mental status, and reduced urine output.",
-   "Which investigations answer the question ‘Is this sinus bradycardia or AV block?’ — 12‑lead ECG (rate, rhythm, PR interval, QRS width) and, if unavailable, a portable monitor or telemetry strip.",
-   "How do you manage bradycardia caused by severe hypothyroidism? — Start levothyroxine replacement; monitor heart rate and give atropine if symptomatic until thyroid hormone takes effect.",
-   "A preterm neonate born at 30 weeks develops intermittent cessation of breathing >20 s with bradycardia. What is the most likely diagnosis? — Apnoea of prematurity.",
-   "A newborn after prolonged obstructed labour shows poor effort, bradycardia, Apgar 2 at 5 min. Which maternal/labour factor most likely contributed? — Uterine rupture or severe fetal hypoxia from prolonged compression.",
-   "A patient with cervical spinal cord injury develops profound hypotension, bradycardia, warm vasodilated peripheries. What is the physiological cause? — Neurogenic shock from loss of sympathetic tone and unopposed vagal activity.",
-   "After fluid resuscitation for neurogenic shock, the patient remains hypotensive with bradycardia. What is the most appropriate next step? — Administer IV atropine; if no response, start low‑dose dopamine or norepinephrine to support heart rate and vascular tone."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-11",
-  "checked": "2026-11-11",
-  "trimmed": 2
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

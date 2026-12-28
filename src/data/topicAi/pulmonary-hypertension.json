@@ -1,628 +1,506 @@
 {
  "medical": true,
+ "clinicalScope": "Pulmonary hypertension in adults presenting to East African and low-resource hospitals.",
  "title": "Pulmonary Hypertension",
- "subject": "Pathology",
- "summary": "Pulmonary hypertension is a haemodynamic disorder with mean pulmonary arterial pressure ≥ 20 mmHg at rest. It results from vascular remodeling, left‑heart disease, lung disease, chronic thrombo‑embolism or multifactorial causes and leads to right‑heart failure.",
+ "subject": "Medicine",
+ "summary": "Pulmonary hypertension means high pressure in the lung arteries. It makes the right side of the heart work harder and can lead to right heart failure.",
  "aka": [
-  "Elevated pulmonary artery pressure"
+  "Pulmonary arterial hypertension"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Mean pulmonary artery pressure 25 mmHg or more at rest."
+  },
+  {
+   "a": "Common cause",
+   "b": "Group 2 from left heart disease is common worldwide."
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiogram estimates pressure; right heart catheter confirms."
+  },
+  {
+   "a": "First-line oxygen",
+   "b": "Long-term oxygen if PaO2 below 7.3 kPa with cor pulmonale."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "PH is defined by a mean pulmonary arterial pressure (mPAP) ≥ 20 mmHg measured by right‑heart catheterisation (RHC). The diagnosis requires exclusion of acute causes and confirmation of chronic elevation.",
+   "h": "Definition and classification",
+   "p": "Pulmonary hypertension is a mean pulmonary artery pressure of 25 mmHg or more at rest. It is classified into five groups by cause.",
    "b": [
-    "RHC is the gold standard; echocardiography is the bedside screen.",
-    "mPAP ≥ 20 mmHg, pulmonary capillary wedge pressure ≤ 15 mmHg for pre‑capillary PH."
+    "Group 1 pulmonary arterial hypertension affects small pulmonary arterioles.",
+    "Group 2 is due to left heart disease such as systolic or diastolic failure.",
+    "Group 3 is due to lung disease or chronic hypoxia such as COPD.",
+    "Group 4 is chronic thromboembolic pulmonary hypertension from old clots.",
+    "Group 5 has unclear or multifactorial mechanisms including sarcoidosis."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Pulmonary hypertension occurs in adults and is more common where HIV, schistosomiasis, sickle cell disease and chronic lung disease are frequent.",
+   "b": [
+    "Group 1 is associated with HIV infection and connective tissue disease.",
+    "Group 2 follows hypertension, valvular disease and myocardial infarction.",
+    "Group 3 follows COPD, interstitial lung disease and obstructive sleep apnoea.",
+    "Group 4 follows recurrent pulmonary embolism.",
+    "In Kenya and East Africa, HIV-related and schistosomiasis-related disease are important local causes."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Risk factors depend on the WHO group and include inherited, acquired and environmental exposures.",
+   "b": [
+    "Family history and BMPR2 mutation cause heritable pulmonary arterial hypertension.",
+    "HIV infection raises risk of pulmonary arterial hypertension.",
+    "Left heart failure and mitral valve disease cause post-capillary hypertension.",
+    "Chronic hypoxia from COPD or high altitude causes vascular constriction.",
+    "Chronic thromboembolic disease follows unresolved pulmonary emboli.",
+    "Schistosomiasis and sickle cell disease are regional risk factors."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Increased pulmonary vascular resistance raises right ventricular afterload, causing right ventricular hypertrophy and eventually failure.",
+   "b": [
+    "Arteriolar narrowing and remodelling raise pulmonary vascular resistance.",
+    "Right ventricle hypertrophies to maintain output against high pressure.",
+    "Right ventricular dilation reduces left ventricular filling and cardiac output.",
+    "Systemic venous pressure rises causing jugular venous distension.",
+    "Peripheral oedema and hepatomegaly develop from right-sided failure.",
+    "Syncope or chest pain may occur when output cannot meet demand."
    ],
    "t": [
     {
-     "a": "Transthoracic echocardiogram",
-     "b": "Does the patient have elevated right‑systolic pressure? A tricuspid regurgitant jet ≥ 3.4 m/s suggests mPAP ≥ 20 mmHg."
+     "a": "Echocardiogram",
+     "b": "Estimates right ventricular systolic pressure and assesses right heart size."
     },
     {
-     "a": "Right‑heart catheterisation",
-     "b": "What is the exact haemodynamic profile? Confirms mPAP, pulmonary vascular resistance (PVR) and wedge pressure; required before targeted therapy."
+     "a": "Right heart catheterisation",
+     "b": "Confirms mean pulmonary artery pressure of 25 mmHg or more at rest."
     },
     {
-     "a": "Chest X‑ray (if available)",
-     "b": "Is there evidence of pulmonary artery enlargement or right‑heart enlargement? Supports PH but is non‑specific."
+     "a": "ECG",
+     "b": "Shows right axis deviation and right ventricular hypertrophy."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows enlarged pulmonary arteries and right ventricular enlargement."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Pulmonary hypertension means raised pressure in the pulmonary arteries, defined as mean pulmonary artery pressure of 25 mmHg or more at rest. It strains the right ventricle and can progress to right-sided heart failure, also called cor pulmonale.",
+   "b": [
+    "Gross: pulmonary arteries look thickened and narrowed; right ventricle becomes enlarged and dilated.",
+    "Microscopic: medial hypertrophy, intimal fibrosis, plexiform lesions, and in situ thrombosis in small pulmonary arteries.",
+    "Organs affected: lungs, pulmonary vasculature, right heart, and later liver and peripheral tissues from venous congestion.",
+    "Group 1 pulmonary arterial hypertension includes heritable disease, connective tissue disease, HIV, and congenital left-to-right shunts.",
+    "Group 2 is due to left heart disease such as systolic or diastolic failure and valvular disease.",
+    "Group 3 is due to lung disease or hypoxia such as COPD, interstitial lung disease, or obstructive sleep apnoea."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms are often subtle early and become severe as right heart failure develops. Exertional breathlessness is the commonest presenting complaint.",
+   "b": [
+    "Breathlessness on exertion, progressing to breathlessness at rest.",
+    "Fatigue and reduced exercise tolerance.",
+    "Chest discomfort or angina-like pain, especially on exertion.",
+    "Syncope or near-syncope during exertion.",
+    "Palpitations from arrhythmias.",
+    "Signs of right heart failure: raised jugular venous pressure, peripheral oedema, ascites, and tender hepatomegaly."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about breathlessness, exertional syncope, chest pain, swelling, and known causes such as HIV, connective tissue disease, or chronic lung disease. Examine for right heart failure and pulmonary hypertension signs.",
+   "b": [
+    "Jugular venous pressure is raised with prominent A waves from right ventricular hypertrophy.",
+    "A loud second heart sound, with accentuated pulmonary component, indicates pulmonary arterial hypertension.",
+    "A right ventricular heave is felt at the left lower sternal edge.",
+    "A pansystolic murmur of tricuspid regurgitation may be heard at the lower left sternal edge.",
+    "Peripheral pitting oedema, ascites, and tender hepatomegaly suggest right-sided failure.",
+    "Look for cyanosis, clubbing, and signs of underlying lung or connective tissue disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Echocardiography estimates pulmonary pressure and assesses right heart structure. Right heart catheterisation confirms the diagnosis and measures pressures directly.",
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Answers whether pulmonary pressure is likely raised and how the right ventricle looks. Estimated systolic pulmonary artery pressure of 40 mmHg or more suggests pulmonary hypertension."
+    },
+    {
+     "a": "Right heart catheterisation",
+     "b": "Confirms diagnosis. Mean pulmonary artery pressure of 25 mmHg or more at rest defines pulmonary hypertension."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Shows enlarged central pulmonary arteries, pruned peripheral vessels, and right ventricular enlargement."
+    },
+    {
+     "a": "ECG",
+     "b": "Shows right axis deviation, right ventricular hypertrophy, and right atrial enlargement."
+    },
+    {
+     "a": "6-minute walk test",
+     "b": "Assesses functional capacity and oxygen desaturation during exercise."
+    },
+    {
+     "a": "HIV serology, connective tissue screen, thyroid tests",
+     "b": "Identifies treatable or associated causes such as HIV or connective tissue disease."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Pulmonary hypertension means raised pressure in the pulmonary arteries. It must be separated from other causes of breathlessness and right-heart failure common in East African hospitals.",
+   "b": [
+    "Left heart disease from hypertension, valvular disease or myocardial infarction causing post-capillary pulmonary hypertension.",
+    "Chronic lung disease such as COPD, interstitial lung disease or untreated obstructive sleep apnoea causing hypoxic pulmonary hypertension.",
+    "Chronic thromboembolic pulmonary hypertension after recurrent or inadequately treated pulmonary embolism.",
+    "Pulmonary arterial hypertension associated with HIV, connective tissue disease, schistosomiasis or congenital left-to-right shunts.",
+    "Right ventricular infarction, pericardial disease or severe anaemia mimicking right-heart failure without primary pulmonary vascular disease."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Estimates pulmonary artery pressure and assesses right ventricular size and function."
+    },
+    {
+     "a": "Right heart catheterisation",
+     "b": "Confirms mean pulmonary artery pressure of 25 mmHg or more and distinguishes pre-capillary from post-capillary disease."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by WHO functional class (I–IV) and by haemodynamics (PVR, cardiac output). Staging guides therapy intensity.",
+   "p": "The WHO functional class grades how much symptoms limit physical activity and guides prognosis and treatment.",
    "b": [
-    "WHO‑FC I: No limitation of ordinary activity.",
-    "WHO‑FC IV: Symptoms at rest, signs of right‑heart failure."
+    "Class 1: no limitation of physical activity; ordinary activity causes no dyspnoea, fatigue, chest pain or near-syncope.",
+    "Class 2: slight limitation; comfortable at rest but ordinary activity causes symptoms.",
+    "Class 3: marked limitation; comfortable at rest but less-than-ordinary activity causes symptoms.",
+    "Class 4: inability to carry out any physical activity without symptoms; signs of right-heart failure may be present at rest.",
+    "Six-minute walk distance and NT-proBNP support functional assessment but do not replace WHO class."
    ],
    "t": [
     {
-     "a": "6‑minute walk test (6MWT)",
-     "b": "How limited is exercise capacity? Distance < 300 m indicates severe disease."
+     "a": "WHO functional class",
+     "b": "Grades symptom limitation from class 1 to class 4; higher class predicts worse survival."
     },
     {
-     "a": "NT‑proBNP",
-     "b": "Is right‑ventricular strain present? Levels > 300 pg/mL correlate with worse prognosis."
+     "a": "Mean pulmonary artery pressure",
+     "b": "25 mmHg or more at rest defines pulmonary hypertension on right heart catheterisation."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource East African settings, the most common contributors are chronic lung disease, left‑heart disease, and infections that affect the pulmonary vasculature.",
+   "h": "Management, step by step",
+   "p": "Treatment targets the underlying cause, relieves symptoms and slows progression of right-heart failure.",
    "b": [
-    "Group 1 (PAH): HIV, connective‑tissue disease, congenital shunts.",
-    "Group 2: Rheumatic mitral stenosis, hypertensive heart disease.",
-    "Group 3: COPD, post‑TB fibrosis, chronic hypoxia from high altitude.",
-    "Group 4: Chronic thrombo‑embolic PH (CTEPH) after untreated VTE.",
-    "Group 5: Schistosomiasis, sickle‑cell disease, herbal toxins."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients develop progressive dyspnoea, fatigue and peripheral oedema. Early disease may show disproportionate dyspnoea compared with spirometry.",
-   "b": [
-    "Exertional dyspnoea out of proportion to lung function.",
-    "Loud P2, right‑sided S3, jugular venous distension.",
-    "Ankle swelling, hepatomegaly in advanced stages."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "A stepwise approach uses bedside tools first, then referral for definitive haemodynamic measurement.",
-   "b": [
-    "Echocardiography to estimate pressure and assess right‑ventricular size.",
-    "Chest imaging to look for lung disease or pulmonary artery enlargement.",
-    "Pulmonary function tests (PFTs) to differentiate lung‑ versus heart‑origin."
+    "Confirm diagnosis and classify into one of the five WHO groups before starting pulmonary vasodilator therapy.",
+    "Treat hypoxia with oxygen where available and manage anaemia, infection and volume status carefully.",
+    "Use diuretics for right-heart failure with peripheral oedema while avoiding excessive diuresis and low cardiac output.",
+    "Refer patients with pulmonary arterial hypertension to a centre able to give endothelin receptor antagonists, phosphodiesterase-5 inhibitors or prostacyclin pathway drugs.",
+    "Anticoagulate chronic thromboembolic pulmonary hypertension and assess for pulmonary endarterectomy where expertise exists.",
+    "Avoid pregnancy in pulmonary arterial hypertension because maternal mortality is high."
    ],
    "t": [
     {
-     "a": "Spirometry",
-     "b": "Is there obstructive or restrictive lung disease? Normal FEV1/FVC with low DLCO suggests vascular disease."
+     "a": "Diuretics",
+     "b": "Reduce venous congestion and oedema; monitor electrolytes and renal function."
     },
     {
-     "a": "Ventilation‑perfusion scan (if available)",
-     "b": "Is chronic thrombo‑embolism present? Mismatched perfusion defects point to CTEPH."
-    },
-    {
-     "a": "HIV test",
-     "b": "Is HIV a contributing factor? Positive result moves patient to Group 1 PAH."
-    },
-    {
-     "a": "Schistosoma serology",
-     "b": "Is schistosomiasis present? Positive serology supports Group 5 PH in endemic areas."
+     "a": "Oxygen therapy",
+     "b": "Indicated for significant hypoxaemia; target guided by pulse oximetry and arterial blood gases where available."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled PH rapidly leads to right‑heart failure and death.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used include diuretics for congestion and pulmonary vasodilators for pulmonary arterial hypertension.",
    "b": [
-    "Sudden worsening dyspnoea with syncope – possible acute decompensation.",
-    "Peripheral cyanosis, hypotension – impending right‑ventricular collapse.",
-    "Recurrent haemoptysis – may signal pulmonary artery rupture."
+    "Furosemide blocks the sodium-potassium-chloride cotransporter in the thick ascending limb, increasing sodium and water excretion.",
+    "It is absorbed variably orally, metabolised minimally and renally eliminated; important adverse effects include hypokalaemia, ototoxicity and volume depletion.",
+    "Contraindicated in anuria and severe electrolyte disturbance; interacts with aminoglycosides to increase ototoxicity and with lithium to increase toxicity.",
+    "Monitor weight, blood pressure, urea, creatinine and potassium during treatment.",
+    "Sildenafil inhibits phosphodiesterase-5, increasing cyclic GMP and causing pulmonary vasodilation.",
+    "It is absorbed orally, metabolised by hepatic cytochrome P450 and eliminated mainly in faeces; adverse effects include flushing, headache, visual disturbance and hypotension.",
+    "Contraindicated with nitrates because of severe hypotension; interacts with strong CYP3A4 inhibitors.",
+    "Monitor blood pressure and symptoms of hypotension."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then add targeted therapy and supportive measures.",
+   "h": "Complications and red flags",
+   "p": "Pulmonary hypertension means raised pressure in the lung arteries, straining the right side of the heart. It can progress to right heart failure and sudden death.",
    "b": [
-    "Oxygen therapy for chronic hypoxia (PaO2 < 55 mmHg or 7.3 kPa).",
-    "Diuretics for right‑sided fluid overload.",
-    "Anticoagulation if CTEPH or recurrent VTE is confirmed.",
-    "Endothelin‑receptor antagonists (e.g., bosentan) for Group 1 PAH – reduce vasoconstriction.",
-    "Phosphodiesterase‑5 inhibitors (e.g., sildenafil) – improve nitric‑oxide pathway.",
-    "Avoid calcium‑channel blockers unless vasoreactivity test is positive."
+    "Right heart failure: raised jugular venous pressure, enlarged tender liver, leg swelling and fluid in the abdomen.",
+    "Syncope on exertion means severe disease and high risk of death.",
+    "Chest pain suggests right ventricular ischaemia from increased wall stress.",
+    "Coughing up blood may come from dilated bronchial vessels or lung infarction.",
+    "Rapid worsening of breathlessness or fainting needs urgent hospital review.",
+    "Low oxygen saturation and cyanosis indicate advanced disease."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular clinical review, functional class assessment and repeat echocardiography guide therapy escalation.",
+   "h": "Special groups",
+   "p": "Pregnancy carries a very high risk of maternal death and should be avoided. Other groups need tailored assessment and safe treatment choices.",
    "b": [
-    "Clinic review every 3–6 months; earlier if symptoms change.",
-    "Repeat 6MWT and NT‑proBNP to track progression.",
-    "Vaccinate against influenza and pneumococcus to reduce respiratory infections."
+    "Pregnancy: avoid pregnancy; if it occurs, manage in a specialist centre with multidisciplinary care.",
+    "Breastfeeding: discuss medication safety with a specialist before feeding.",
+    "Newborns and children: assess for congenital heart disease and chronic lung disease.",
+    "Older people: look for left heart disease, lung disease and blood clots as causes.",
+    "Kidney disease: fluid overload can worsen right heart failure; monitor volume status.",
+    "Liver disease: portal hypertension can cause portopulmonary hypertension.",
+    "HIV: screen for pulmonary arterial hypertension in symptomatic patients."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets treatable causes such as HIV, schistosomiasis and chronic lung disease. Regular follow-up tracks symptoms, exercise capacity and right heart function.",
    "b": [
-    "Left‑sided heart failure – both cause dyspnoea, but left‑sided failure shows pulmonary crackles and elevated wedge pressure.",
-    "Chronic obstructive pulmonary disease – COPD has obstructive spirometry and smoking history; PH has normal spirometry early.",
-    "Pulmonary embolism – acute onset, pleuritic chest pain, and CT pulmonary angiography differentiate."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "b": [
-    "Normal echocardiographic pressure estimate in early disease – RHC may still reveal elevated mPAP.",
-    "Low NT‑proBNP in obese patients – may mask right‑ventricular strain.",
-    "Chest X‑ray may appear normal despite severe PH."
+    "Primary prevention: treat HIV, prevent schistosomiasis, avoid smoking and control lung disease.",
+    "Secondary prevention: echocardiography screening in high-risk groups such as connective tissue disease.",
+    "Tertiary prevention: specialist follow-up every three to six months to delay progression.",
+    "Vaccination: give influenza and pneumococcal vaccines to prevent lung infections.",
+    "Screening: echocardiogram estimates pulmonary pressure; right heart catheterisation confirms diagnosis.",
+    "Prognosis: worse with right heart failure, fainting or low exercise capacity; early treatment improves survival."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden syncope or near‑syncope",
-  "Rapid increase in leg swelling with abdominal distension",
-  "New chest pain or haemoptysis"
+  "New or worsening shortness of breath at rest",
+  "Chest pain or fainting with exertion",
+  "Swelling of legs or abdomen that gets worse quickly",
+  "Coughing up blood",
+  "Bluish lips or fingers",
+  "Feeling faint or losing consciousness"
  ],
  "faq": [
   {
-   "q": "Why is right‑heart catheterisation required before starting PAH‑specific drugs?",
-   "a": "It confirms the haemodynamic definition, distinguishes pre‑ from post‑capillary PH and avoids treating left‑heart disease with inappropriate vasodilators."
+   "q": "What is pulmonary hypertension?",
+   "a": "A mean pulmonary artery pressure of 25 mmHg or more at rest, caused by increased resistance in the lung blood vessels."
   },
   {
-   "q": "Can long‑term oxygen therapy improve survival?",
-   "a": "Yes, in chronic hypoxic PH it reduces pulmonary vasoconstriction and improves survival when used ≥15 hours daily."
+   "q": "What are the five WHO groups?",
+   "a": "Pulmonary arterial hypertension, left heart disease, lung disease or hypoxia, chronic blood clots in the lungs, and unclear or multifactorial causes."
   },
   {
-   "q": "Is PH curable in low‑resource settings?",
-   "a": "Cure is rare; control of the underlying cause (e.g., treating HIV, repairing a shunt) and symptom management can markedly improve quality of life."
+   "q": "Why is right heart failure important in pulmonary hypertension?",
+   "a": "The right ventricle must pump against high lung pressure, which can strain and eventually fail, causing fluid buildup."
   }
  ],
  "exam": [
-  "A 35‑year‑old woman with HIV presents with exertional dyspnoea; echo shows TR jet 3.6 m/s. What is the next diagnostic step and why? — Right‑heart catheterisation to confirm pre‑capillary PH and guide therapy.",
-  "A patient with rheumatic mitral stenosis develops PH. How does the underlying mechanism differ from PAH? — Elevated left‑atrial pressure raises wedge pressure (post‑capillary PH), so vasodilators are contraindicated.",
-  "In a rural clinic you cannot perform RHC. Which bedside test helps risk‑stratify and what threshold indicates severe disease? — 6‑minute walk distance <300 m suggests severe PH.",
-  "Why is a calcium‑channel blocker not first‑line for most PH patients? — Only a small subset shows acute vasoreactivity; indiscriminate use can cause systemic hypotension.",
-  "A patient on sildenafil develops worsening oedema. What should you do? — Review for right‑heart failure; add diuretic and consider switching to an endothelin‑receptor antagonist.",
-  "How does chronic schistosomiasis cause PH and what specific investigation confirms it? — Egg‑induced portal hypertension leads to pulmonary vascular remodeling; serology or stool microscopy confirms infection.",
-  "What red‑flag symptom mandates immediate hospital admission in PH? — New syncope or rapid progression of right‑sided heart failure signs.",
-  "Explain why anticoagulation is recommended in chronic thrombo‑embolic PH but not in isolated PAH. — CTEPH involves persistent thrombus; anticoagulation prevents further emboli, whereas PAH risk of bleeding outweighs benefit."
+  "How do you define pulmonary hypertension? — Mean pulmonary artery pressure of 25 mmHg or more at rest.",
+  "What are the five WHO groups? — Pulmonary arterial hypertension, left heart disease, lung disease or hypoxia, chronic thromboembolic disease, and unclear or multifactorial causes.",
+  "Which common East African condition can cause group 1 pulmonary hypertension? — HIV infection.",
+  "Why does chronic lung disease cause pulmonary hypertension? — Low oxygen narrows pulmonary vessels and destroys capillary bed, raising resistance.",
+  "What physical sign suggests right heart failure? — Raised jugular venous pressure with a prominent v wave and a pulsatile liver.",
+  "Why avoid routine use of systemic vasodilators without specialist confirmation? — They can worsen ventilation-perfusion mismatch and cause low oxygen in some groups.",
+  "Which test is first-line to estimate pulmonary pressure? — Transthoracic echocardiography.",
+  "What confirms the diagnosis and measures pressures directly? — Right heart catheterisation.",
+  "Why is oxygen therapy important in group 3 disease? — It treats low oxygen and may reduce pulmonary vessel narrowing when used at least 15 hours daily.",
+  "What is cor pulmonale? — Right ventricular enlargement and failure caused by lung disease or pulmonary hypertension."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with advanced COPD has exertional dyspnoea and signs of right ventricular failure. Which mechanism best explains pulmonary hypertension in this disease?",
+   "o": [
+    "Pulmonary artery vasoconstriction due to alveolar hypoxia",
+    "Increased pulmonary capillary wedge pressure from left heart failure",
+    "Chronic pulmonary embolism causing vascular obstruction",
+    "Pulmonary veno-occlusive disease",
+    "Autoimmune pulmonary arteriopathy"
+   ],
+   "a": 0,
+   "e": "Alveolar hypoxia causes hypoxic pulmonary vasoconstriction, raising pulmonary vascular resistance and leading to cor pulmonale. Left heart disease, chronic thromboembolic disease and veno-occlusive disease are different WHO groups."
+  },
+  {
+   "q": "Which finding on echocardiography is required to diagnose pulmonary hypertension?",
+   "o": [
+    "Tricuspid regurgitant jet velocity of 2.8 m/s or more",
+    "Right ventricular systolic pressure below 30 mmHg",
+    "Normal estimated pulmonary artery systolic pressure",
+    "Left ventricular ejection fraction below 40%",
+    "Pericardial effusion without right heart dilation"
+   ],
+   "a": 0,
+   "e": "A tricuspid regurgitant jet velocity of 2.8 m/s or more suggests elevated pulmonary artery systolic pressure and supports pulmonary hypertension. Low pressures, isolated low ejection fraction or effusion without right heart changes do not establish the diagnosis."
+  },
+  {
+   "q": "A patient with HIV and pulmonary arterial hypertension undergoes right heart catheterisation. Which haemodynamic profile defines pulmonary arterial hypertension?",
+   "o": [
+    "Mean pulmonary artery pressure 25 mmHg or more, pulmonary artery wedge pressure 15 mmHg or less, and pulmonary vascular resistance above 3 Wood units",
+    "Mean pulmonary artery pressure below 20 mmHg with high wedge pressure",
+    "Mean pulmonary artery pressure 25 mmHg or more with wedge pressure above 15 mmHg",
+    "Normal mean pulmonary artery pressure with high cardiac output",
+    "Mean pulmonary artery pressure 25 mmHg or more with normal pulmonary vascular resistance"
+   ],
+   "a": 0,
+   "e": "Pulmonary arterial hypertension requires mean pulmonary artery pressure of 25 mmHg or more, wedge pressure of 15 mmHg or less to exclude left heart disease, and pulmonary vascular resistance above 3 Wood units. High wedge pressure indicates group 2 disease."
+  },
+  {
+   "q": "Which WHO group includes pulmonary hypertension due to chronic obstructive pulmonary disease?",
+   "o": [
+    "Group 3",
+    "Group 1",
+    "Group 2",
+    "Group 4",
+    "Group 5"
+   ],
+   "a": 0,
+   "e": "Lung diseases and hypoxia, including COPD, are WHO group 3. Group 1 is pulmonary arterial hypertension, group 2 is left heart disease, group 4 is chronic thromboembolic disease, and group 5 is unclear or multifactorial mechanisms."
+  },
+  {
+   "q": "A patient with pulmonary hypertension has prominent jugular veins that rise with inspiration. What does this sign indicate?",
+   "o": [
+    "Right atrial pressure elevation with impaired right ventricular filling",
+    "Left ventricular failure",
+    "Constrictive pericarditis only",
+    "Pulmonary artery dilation",
+    "Systemic vasodilation"
+   ],
+   "a": 0,
+   "e": "Jugular venous pressure rising on inspiration indicates impaired right heart filling and elevated right atrial pressure, seen in right ventricular failure from pulmonary hypertension. It is not specific to constrictive pericarditis."
+  },
+  {
+   "q": "Which investigation is the gold standard for confirming pulmonary hypertension and assessing vasoreactivity?",
+   "o": [
+    "Right heart catheterisation",
+    "Transthoracic echocardiography",
+    "Chest radiograph",
+    "Pulmonary function tests",
+    "Ventilation-perfusion scan"
+   ],
+   "a": 0,
+   "e": "Right heart catheterisation directly measures pulmonary pressures, wedge pressure and cardiac output and allows vasoreactivity testing. Echocardiography estimates pressure but is not definitive."
+  },
+  {
+   "q": "A patient with HIV and progressive dyspnoea has a mean pulmonary artery pressure of 30 mmHg at rest. Which WHO group of pulmonary hypertension does this represent?",
+   "o": [
+    "Pulmonary arterial hypertension",
+    "Left heart disease",
+    "Lung disease and hypoxia",
+    "Chronic thromboembolic pulmonary hypertension",
+    "Unclear or multifactorial mechanisms"
+   ],
+   "a": 0,
+   "e": "HIV-associated pulmonary arterial hypertension is WHO group 1. Left heart disease is group 2, lung disease and hypoxia group 3, chronic thromboembolic disease group 4, and unclear or multifactorial mechanisms group 5."
+  },
+  {
+   "q": "A patient with severe COPD and cor pulmonale has PaO2 6.8 kPa on air. Which long-term management is indicated?",
+   "o": [
+    "Long-term oxygen therapy at least 15 hours daily",
+    "High-dose inhaled corticosteroids",
+    "Oral anticoagulation",
+    "Calcium-channel blocker therapy",
+    "Diuretics alone"
+   ],
+   "a": 0,
+   "e": "Long-term oxygen therapy is indicated when PaO2 is below 7.3 kPa, or 7.3 to 8 kPa with cor pulmonale, polycythaemia or pulmonary hypertension, for at least 15 hours daily. The other options are not primary indications based on this oxygen threshold."
+  },
+  {
+   "q": "Which finding best supports cor pulmonale on examination?",
+   "o": [
+    "Elevated jugular venous pressure with a prominent v wave",
+    "Precordial heave at the left sternal edge",
+    "Third heart sound at the apex",
+    "Wide pulse pressure",
+    "Loud first heart sound"
+   ],
+   "a": 1,
+   "e": "A left parasternal heave indicates right ventricular hypertrophy from pulmonary hypertension. Elevated jugular venous pressure can occur in many causes of right heart failure, while the other signs are not specific for cor pulmonale."
+  },
+  {
+   "q": "A pregnant woman develops new pulmonary hypertension. Which management principle is most important?",
+   "o": [
+    "Avoid pregnancy and use specialist multidisciplinary care",
+    "Start high-dose calcium-channel blockers",
+    "Use warfarin throughout pregnancy",
+    "Perform immediate pulmonary endarterectomy",
+    "Restrict fluids only"
+   ],
+   "a": 0,
+   "e": "Pregnancy carries high maternal mortality in pulmonary hypertension, so avoidance and specialist multidisciplinary care are essential. Some therapies are unsafe in pregnancy, and endarterectomy applies only to chronic thromboembolic disease."
+  },
+  {
+   "q": "A patient with pulmonary arterial hypertension develops syncope during exertion. What does this suggest?",
+   "o": [
+    "Severe disease with high risk",
+    "Mild vasoreactive disease",
+    "Resolved pulmonary embolism",
+    "Anaemia alone",
+    "Beta-blocker effect"
+   ],
+   "a": 0,
+   "e": "Exertional syncope in pulmonary arterial hypertension indicates severe disease and high risk. It is not explained by mild disease, resolved embolism, anaemia alone, or beta-blockers unless specifically taken."
+  },
+  {
+   "q": "Which investigation is the best initial screening test for suspected pulmonary hypertension?",
+   "o": [
+    "Transthoracic echocardiography",
+    "Chest X-ray",
+    "Spirometry",
+    "Ventilation-perfusion scan",
+    "Cardiac MRI"
+   ],
+   "a": 0,
+   "e": "Echocardiography estimates pulmonary artery pressure and assesses right heart structure and function. Chest X-ray and spirometry support alternative diagnoses, while ventilation-perfusion scan and cardiac MRI are used later in selected cases."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define pulmonary hypertension and state the normal relationship between pulmonary and systemic pressures.",
+   "marks": 5,
+   "answer": "Pulmonary hypertension is a mean pulmonary artery pressure of 25 mmHg or more at rest. Normal pulmonary arterial pressure is about one-eighth of systemic arterial pressure."
+  },
+  {
+   "q": "Name four causes of pulmonary arterial hypertension.",
+   "marks": 5,
+   "answer": "Heritable pulmonary arterial hypertension, connective tissue disease, HIV infection, and congenital heart disease with a left-to-right shunt."
+  },
+  {
+   "q": "Describe the clinical features of pulmonary hypertension.",
+   "marks": 5,
+   "answer": "Progressive breathlessness on exertion, fatigue, chest pain, dizziness or syncope, peripheral oedema, raised jugular venous pressure, a loud second heart sound, and signs of right ventricular failure."
+  },
+  {
+   "q": "Outline initial investigations for suspected pulmonary hypertension.",
+   "marks": 5,
+   "answer": "Chest X-ray, electrocardiogram, echocardiogram to estimate pulmonary pressure and assess right heart function, and tests for underlying causes such as HIV, connective tissue disease, lung disease and left heart disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigation, management and complications of pulmonary hypertension.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Pulmonary hypertension is divided into five groups: pulmonary arterial hypertension, left heart disease, lung disease and/or hypoxia, chronic thromboembolic disease, and unclear or multifactorial mechanisms. Pulmonary arterial hypertension may be heritable, associated with connective tissue disease, HIV infection, or congenital heart disease with a left-to-right shunt. Low-resource settings also see important contributions from chronic lung disease, recurrent pulmonary embolism, schistosomiasis and sickle cell disease. **Pathophysiology (5 marks)** Pulmonary arteriolar vasoconstriction, vascular remodelling, thrombosis in situ and medial hypertrophy increase pulmonary vascular resistance. Right ventricular afterload rises, causing right ventricular hypertrophy, dilation and eventual failure. Reduced cardiac output produces exertional symptoms, while systemic venous congestion causes oedema and raised jugular venous pressure. **Clinical features (5 marks)** Patients report progressive exertional breathlessness, fatigue, chest pain, dizziness and syncope. Examination may show raised jugular venous pressure, a loud pulmonary component of the second heart sound, a right ventricular heave, peripheral oedema, ascites and signs of right-sided heart failure. **Investigations (5 marks)** Chest X-ray may show enlarged pulmonary arteries and right ventricular prominence. Electrocardiogram may show right axis deviation and right ventricular strain. Echocardiography estimates pulmonary pressure and assesses right ventricular size and function. Further testing seeks underlying causes, including HIV serology, connective tissue disease screening, lung function tests, CT pulmonary angiography and ventilation-perfusion scanning. **Management (5 marks)** Treat hypoxia and the underlying cause where possible. Long-term oxygen therapy is used for PaO2 below 7.3 kPa, or 7.3 to 8 kPa with cor pulmonale, polycythaemia or pulmonary hypertension, for at least 15 hours daily, and patients must not smoke. Diuretics reduce fluid overload. Specialist centres may use pulmonary vasodilators for selected pulmonary arterial hypertension. Anticoagulation is considered for chronic thromboembolic disease, and some patients are candidates for pulmonary endarterectomy or transplantation. **Complications (5 marks)** Progressive right ventricular failure leads to severe exercise limitation, syncope, refractory fluid overload, cachexia and death. Pulmonary hypertension also increases perioperative risk and may complicate pregnancy with high maternal mortality."
+  }
  ],
  "related": [
-  "Right‑heart failure",
+  "Right heart failure",
+  "Cor pulmonale",
   "Chronic obstructive pulmonary disease",
-  "Rheumatic heart disease",
-  "HIV‑associated pulmonary arterial hypertension",
-  "Chronic thrombo‑embolic pulmonary hypertension",
-  "Schistosomiasis pulmonary disease"
+  "HIV-associated pulmonary arterial hypertension",
+  "Tricuspid regurgitation",
+  "Echocardiography",
+  "Right heart catheterisation",
+  "Long-term oxygen therapy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-16",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam can differentiate pre‑capillary from post‑capillary PH, identify the likely WHO group and detect early right‑ventricular failure, even where advanced imaging is unavailable.",
-    "b": [
-     "Onset and progression of dyspnoea (gradual vs acute).",
-     "Exertional limitation: WHO‑FC I‑IV clues.",
-     "Syncope or presyncope episodes.",
-     "Peripheral oedema, abdominal distension, weight gain.",
-     "Chest pain or palpitations (right‑sided arrhythmia).",
-     "Risk factors: HIV, schistosomiasis, TB, rheumatic heart disease, COPD, high‑altitude residence, intravenous drug use, pregnancy.",
-     "Medication and herbal toxin exposure (e.g., appetite suppressants, fenfluramine).",
-     "Family history of PAH or congenital heart disease."
-    ],
-    "t": [
-     {
-      "a": "Inspection for jugular venous distension (JVD)",
-      "b": "Detects elevated right atrial pressure; visible pulsation >3 cm above the sternal angle indicates right‑sided overload. Cannot quantify pressure."
-     },
-     {
-      "a": "Peripheral oedema grading (pitting depth, duration)",
-      "b": "Grade 2+ or higher supports systemic congestion; does not distinguish PH from other causes of fluid overload."
-     },
-     {
-      "a": "Abdominal exam for hepatomegaly and ascites (shifting dullness)",
-      "b": "Hepatomegaly >2 cm below costal margin and shifting dullness confirm right‑heart failure; cannot assess portal hypertension severity."
-     },
-     {
-      "a": "Six‑minute walk test (6‑MWD) performed in a corridor",
-      "b": "Measures functional capacity; distance <165 m denotes high‑risk PH. Not a substitute for haemodynamics."
-     },
-     {
-      "a": "Bedside acute vasoreactivity test with inhaled nitric oxide (if available)",
-      "b": "A drop in mean PAP ≥10 mmHg to ≤40 mmHg with unchanged/increased CO defines a positive test; not feasible in most low‑resource settings."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Use a stepwise algorithm: bedside echo → chest X‑ray/PFT → targeted labs → referral for right‑heart catheterisation (RHC) when possible. Each test answers a specific clinical question.",
-    "b": [
-     "Echocardiography: estimates systolic PAP, assesses RV size/function, looks for left‑heart disease.",
-     "Chest X‑ray: pulmonary artery enlargement, lung parenchymal disease, pleural effusion.",
-     "Pulmonary function tests (spirometry + DLCO): differentiate obstructive, restrictive, or isolated diffusion defect.",
-     "Ventilation‑perfusion (V/Q) scan: screens for chronic thrombo‑embolic PH.",
-     "CT pulmonary angiography: confirms CTEPH or parenchymal disease when V/Q unavailable.",
-     "Laboratory panel: HIV serology, hepatitis, schistosomiasis serology, BNP/NT‑proBNP, complete blood count, renal & liver function.",
-     "Right‑heart catheterisation (RHC): gold‑standard haemodynamics."
-    ],
-    "t": [
-     {
-      "a": "Tricuspid regurgitation (TR) velocity on Doppler",
-      "b": "Answers: estimated systolic PAP. Calculate PAP = 4 × (TR velocity)² + RAP (estimated 5–10 mmHg). TR velocity ≥3.4 m/s suggests severe PH. Cannot replace RHC."
-     },
-     {
-      "a": "Right‑ventricular (RV) basal diameter on echo",
-      "b": "Answers: RV dilation. RV basal diameter >42 mm (or RV/LV >1) indicates RV overload. Does not give pressure values."
-     },
-     {
-      "a": "Pulmonary artery acceleration time (PAAT)",
-      "b": "Answers: pulmonary vascular resistance estimate. PAAT <100 ms suggests elevated PVR. Not precise without RHC."
-     },
-     {
-      "a": "DLCO (diffusing capacity)",
-      "b": "Answers: distinguishes PAH (often low DLCO) from lung disease (DLCO proportionate to FVC). A DLCO <60 % predicted supports pre‑capillary PH."
-     },
-     {
-      "a": "V/Q scan result",
-      "b": "Answers: presence of mismatched perfusion defects. Multiple segmental defects → high suspicion for CTEPH; normal scan makes CTEPH unlikely."
-     },
-     {
-      "a": "NT‑proBNP level",
-      "b": "Answers: risk stratification. >1400 pg/mL (or >600 pg/mL without comorbidities) denotes high‑risk PH. Not diagnostic alone."
-     },
-     {
-      "a": "Acute vasoreactivity test (inhaled NO 40 ppm)",
-      "b": "Answers: identifies calcium‑channel blocker responders. Positive if mean PAP drops ≥10 mmHg to ≤40 mmHg with unchanged/increased CO and no systemic hypotension."
-     },
-     {
-      "a": "Serum‑ascites albumin gradient (SAAG) if ascites present",
-      "b": "Answers: distinguishes portal hypertension (SAAG ≥1.1 g/dL) from exudative causes. High SAAG supports right‑heart failure‑related ascites."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Combine clinical, imaging and haemodynamic data to place the patient into a WHO group, assign functional class and grade severity for prognostication and treatment decisions.",
-    "b": [
-     "Post‑capillary PH: mPAP ≥20 mmHg, PCWP >15 mmHg; isolated post‑capillary when PVR ≤3 WU, combined when PVR >3 WU.",
-     "WHO functional class I–IV based on symptom limitation.",
-     "High‑risk criteria (any): WHO‑FC IV, 6‑MWD <165 m, NT‑proBNP >1400 pg/mL, RAP >14 mmHg, cardiac index <2.0 L/min/m², TR velocity >3.4 m/s.",
-     "Intermediate‑risk: meets 1–2 high‑risk criteria; low‑risk: none of the above.",
-     "Group allocation: 1 PAH (e.g., HIV, CTD), 2 left‑heart disease, 3 lung disease/hypoxia, 4 CTEPH, 5 miscellaneous (schistosomiasis, sickle cell).",
-     "Severity grading guides escalation: low‑risk → oral agents; intermediate → combination therapy; high‑risk → parenteral prostacyclin or transplant referral."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several diseases mimic PH signs but have distinct pathophysiology or management; a focused history and targeted investigations separate them.",
-    "b": [
-     "Left‑sided heart failure: elevated PCWP, pulmonary congestion on X‑ray, normal PVR; differentiate by echo showing LV dysfunction or mitral disease.",
-     "Chronic lung disease (COPD, interstitial lung disease): obstructive/restrictive pattern on PFT, low DLCO proportionate to FVC, CT showing emphysema or fibrosis.",
-     "High‑altitude pulmonary hypertension: recent ascent, normal cardiac anatomy, resolves with descent; rule out with history and absence of structural heart disease.",
-     "Pulmonary embolism (acute): sudden dyspnoea, tachycardia, V/Q mismatch, CT angiography positive; acute PH resolves with anticoagulation.",
-     "Cor pulmonale secondary to COPD: RV hypertrophy with emphysematous changes on imaging; PVR modestly raised, not >10 WU unless advanced."
-    ],
-    "t": [
-     {
-      "a": "Left‑heart disease vs pre‑capillary PH",
-      "b": "Question: Is the elevated pressure post‑capillary? Echo showing LV EF <50 % or mitral valve area <1.5 cm² confirms left‑heart cause; PCWP >15 mmHg on RHC."
-     },
-     {
-      "a": "COPD‑related PH vs PAH",
-      "b": "Question: Is lung disease the primary driver? Spirometry with FEV1/FVC <0.7 and CT emphysema support COPD; PAH shows normal spirometry."
-     },
-     {
-      "a": "CTEPH vs group 3 PH",
-      "b": "Question: Is there chronic thrombo‑embolic obstruction? V/Q scan with segmental mismatches or CT angiography showing organized thrombus confirms CTEPH."
-     },
-     {
-      "a": "Schistosomiasis‑associated PH vs idiopathic PAH",
-      "b": "Question: Is a parasitic infection present? Positive serology or stool ova for Schistosoma and hepatic peri‑portal fibrosis point to group 5."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides clinicians from bedside stabilisation to definitive disease‑modifying therapy, with clear triggers for escalation or referral in low‑resource settings.",
-    "b": [
-     "First: optimise volume status – low‑dose loop diuretic, salt restriction, monitor weight and urine output.",
-     "Second: confirm pre‑capillary PH with echocardiography (TR velocity, RV size) and refer for right‑heart catheterisation when feasible.",
-     "Third: assess acute vasoreactivity; if positive, start high‑dose calcium‑channel blocker; otherwise move to oral combination therapy.",
-     "Fourth: initiate oral endothelin‑receptor antagonist (e.g., bosentan) plus phosphodiesterase‑5 inhibitor (e.g., sildenafil) for WHO‑FC II‑III patients.",
-     "Fifth: add prostacyclin pathway agent (oral selexipag or inhaled iloprost) if WHO‑FC III‑IV despite dual therapy.",
-     "Sixth: consider parenteral prostacyclin (IV epoprostenol) for high‑risk or rapidly progressive disease.",
-     "Seventh: refer for lung transplantation or atrial septostomy when refractory despite maximal therapy."
-    ],
-    "t": [
-     {
-      "a": "Escalate when",
-      "b": "TR velocity >3.4 m/s, NT‑proBNP >1400 pg/mL, 6‑MWD <165 m, or clinical deterioration despite dual oral therapy."
-     },
-     {
-      "a": "Avoid",
-      "b": "Calcium‑channel blockers without a positive vasoreactivity test; indiscriminate combination of three oral agents without specialist input; high‑dose diuretics causing renal hypoperfusion."
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Recognise the most common adverse events of PH‑specific agents and manage them promptly to maintain adherence and prevent harm.",
-    "b": [
-     "Endothelin‑receptor antagonists: hepatic transaminase rise – obtain baseline LFTs, repeat monthly, stop if >3× ULN.",
-     "Phosphodiesterase‑5 inhibitors: visual disturbances, headache – counsel, reduce dose if severe, avoid nitrates.",
-     "Prostacyclin analogues: infusion site pain, thrombocytopenia – rotate sites, monitor platelets, treat pain with NSAIDs if no contraindication.",
-     "Calcium‑channel blockers: hypotension, edema – monitor BP, consider diuretic, discontinue if systolic <90 mmHg."
-    ],
-    "t": [
-     {
-      "a": "Drug interaction",
-      "b": "Sildenafil + nitrates → profound hypotension; avoid concurrent use."
-     },
-     {
-      "a": "Renal impairment",
-      "b": "Prefer agents without renal clearance (e.g., bosentan) and adjust diuretic dosing."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications signal disease progression and dictate urgent management steps, especially in resource‑limited environments.",
-    "b": [
-     "Right‑ventricular failure – peripheral edema, ascites, hepatomegaly; intensify diuretics, add aldosterone antagonist, consider inotropic support if hypotensive.",
-     "Syncope or near‑syncope – high‑risk; admit, reassess haemodynamics, expedite prostacyclin initiation.",
-     "Hemoptysis – evaluate for pulmonary artery rupture; hold anticoagulation, consider bronchial artery embolisation.",
-     "Thromboembolic events – suspect CTEPH; obtain ventilation‑perfusion scan, refer for surgical/endovascular evaluation."
-    ],
-    "t": [
-     {
-      "a": "Escalation trigger",
-      "b": "Any high‑risk sign (TR >3.4 m/s, NT‑proBNP >1400 pg/mL, 6‑MWD <165 m) or clinical decompensation mandates referral to PH centre."
-     },
-     {
-      "a": "When to admit",
-      "b": "New or worsening right‑heart failure, syncope, massive hemoptysis, or rapid rise in mPAP on repeat echo."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities common in East Africa modify presentation, test interpretation and therapeutic choices.",
-    "b": [
-     "HIV infection – may cause PAH; CD4 count influences drug safety; avoid endothelin antagonists with severe liver disease from co‑infection.",
-     "Active TB – pulmonary infiltrates mimic PH; treat TB first, delay prostacyclin until infection controlled.",
-     "Malnutrition – low albumin alters drug binding; monitor for edema, adjust diuretic dose.",
-     "Pregnancy – PAH mortality high; avoid teratogenic agents (e.g., endothelin antagonists), use prostacyclin infusion if needed.",
-     "Renal failure – limit phosphodiesterase‑5 inhibitors if eGFR <30 mL/min; monitor fluid balance closely.",
-     "Hepatic dysfunction – endothelin antagonists contraindicated if transaminases >3× ULN; use sildenafil cautiously."
-    ],
-    "t": [
-     {
-      "a": "Herbal remedies",
-      "b": "Traditional plant extracts may contain hepatotoxins; obtain thorough medication history, check LFTs before endothelin antagonists."
-     },
-     {
-      "a": "Alcohol excess",
-      "b": "Exacerbates liver injury, potentiates hypotension with vasodilators; counsel on abstinence."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored strategies address the unique physiological and socioeconomic needs of vulnerable populations.",
-    "b": [
-     "Children – prefer oral sildenafil and bosentan; prostacyclin infusion reserved for severe disease; monitor growth, avoid high‑dose diuretics that impair nutrition.",
-     "Pregnancy – discontinue endothelin antagonists, continue sildenafil if needed, consider IV epoprostenol; plan delivery in tertiary centre with multidisciplinary team.",
-     "Elderly – start low‑dose oral agents, watch for orthostatic hypotension, polypharmacy interactions; prioritize quality of life.",
-     "People with HIV – ensure antiretroviral therapy adherence, screen for drug‑drug interactions (e.g., protease inhibitors increase sildenafil levels).",
-     "Low‑resource settings – rely on bedside echo, NT‑proBNP, 6‑MWD for risk stratification; use affordable oral agents (sildenafil, generic bosentan), train nurses for diuretic titration, arrange periodic referral to regional PH centre."
-    ],
-    "t": [
-     {
-      "a": "Exam question example",
-      "b": "Explain why endothelin antagonists are avoided in a pregnant woman with PAH and what alternative therapy is recommended."
-     },
-     {
-      "a": "Key bedside test",
-      "b": "Measure jugular venous pressure and assess for right‑sided S3; a JVP >10 cm H₂O suggests advanced RV failure and prompts escalation."
-     }
-    ]
-   }
-  ],
-  "facts": [
-   "Mean pulmonary arterial pressure ≥ 20 mmHg on right‑heart catheterisation defines pulmonary hypertension.",
-   "Pre‑capillary PH: mPAP ≥ 20 mmHg, PCWP ≤ 15 mmHg, PVR > 3 Wood units; severe when PVR > 10 Wood units.",
-   "Acute vasoreactivity test positive: fall in mPAP ≥ 10 mmHg to ≤ 40 mmHg, unchanged/increased CO, no systemic BP drop.",
-   "TR jet velocity > 3.4 m/s predicts high‑risk PH (estimated systolic PAP ≈ 4 × TR velocity² + right‑atrial pressure).",
-   "NT‑proBNP > 1400 pg/mL (or > 600 pg/mL without comorbidity) denotes high‑risk disease.",
-   "6‑minute walk distance < 165 m identifies high‑risk PH.",
-   "Add diuretic for peripheral oedema on sildenafil before changing PH‑specific therapy."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define pulmonary hypertension according to current ESC/ERS criteria.",
-    "a": "Mean pulmonary arterial pressure ≥ 20 mmHg measured by right‑heart catheterisation.",
-    "hot": true
-   },
-   {
-    "q": "What haemodynamic profile distinguishes pre‑capillary from post‑capillary PH?",
-    "a": "Pre‑capillary: PCWP ≤ 15 mmHg, PVR > 3 Wood units. Post‑capillary: PCWP > 15 mmHg.",
-    "hot": true
-   },
-   {
-    "q": "List the five WHO groups and give one common cause for each in East Africa.",
-    "a": "Group1 PAH – HIV; Group2 left‑heart disease – rheumatic mitral stenosis; Group3 lung disease – COPD/post‑TB fibrosis; Group4 CTEPH – untreated VTE; Group5 miscellaneous – schistosomiasis.",
-    "hot": true
-   },
-   {
-    "q": "How do you perform bedside risk stratification when RHC is unavailable?",
-    "a": "Use echocardiographic TR velocity, NT‑proBNP, and 6‑MWD; thresholds: TR >3.4 m/s, NT‑proBNP >1400 pg/mL, 6‑MWD <165 m.",
-    "hot": true
-   },
-   {
-    "q": "Why are calcium‑channel blockers not first‑line for most PH patients?",
-    "a": "Only a small vasoreactive subset (≈10%) benefits; indiscriminate use can cause systemic hypotension and worsen cardiac output.",
-    "hot": true
-   },
-   {
-    "q": "A patient on sildenafil develops worsening oedema. What is the next step?",
-    "a": "Add a loop diuretic, review volume status; only consider changing PH therapy if oedema persists despite diuretics."
-   },
-   {
-    "q": "Explain the pathophysiology of schistosomiasis‑associated PH and the confirmatory test.",
-    "a": "Egg‑induced granulomatous inflammation of pulmonary arterioles leads to remodeling; serology for Schistosoma antibodies plus abdominal ultrasound for peri‑portal fibrosis confirms."
-   },
-   {
-    "q": "What red‑flag symptom mandates immediate admission in PH?",
-    "a": "Sudden syncope or worsening dyspnoea at rest with hypotension, indicating acute right‑ventricular failure."
-   },
-   {
-    "q": "How does chronic thrombo‑embolic PH differ from idiopathic PAH regarding anticoagulation?",
-    "a": "CTEPH requires lifelong anticoagulation to prevent recurrent emboli; idiopathic PAH does not have proven mortality benefit from anticoagulation.",
-    "past": true
-   },
-   {
-    "q": "Interpret a TR jet of 3.6 m/s on echo in a patient with HIV.",
-    "a": "Estimated systolic PAP ≈ 4×(3.6)² ≈ 52 mmHg, indicating at least moderate PH; warrants further work‑up and referral for RHC.",
-    "past": true
-   },
-   {
-    "q": "What bedside test helps risk‑stratify PH and what threshold is used?",
-    "a": "Tricuspid regurgitation velocity; >3.4 m/s signals high‑risk disease.",
-    "past": true
-   },
-   {
-    "q": "Why is inhaled nitric oxide not limited to newborns?",
-    "a": "It is also used for acute vasoreactivity testing in adults and as a bridge to transplant; chronic use is not recommended."
-   },
-   {
-    "q": "Describe the physical exam sequence to detect right‑sided failure in PH.",
-    "a": "Inspect for peripheral oedema, JVD; palpate RV heave; auscultate loud P2, right‑sided S3; assess hepatomegaly and ascites with percussion and fluid thrill."
-   },
-   {
-    "q": "What is the term for right‑ventricular hypertrophy and dilation caused solely by PH?",
-    "a": "Cor pulmonale.",
-    "past": true
-   },
-   {
-    "q": "A young IV drug user presents with ARDS‑like picture; biopsy shows foreign‑body giant cell granulomas. What is the cause?",
-    "a": "Talc or other particulate emboli from intravenous drug use causing foreign‑body granulomatosis and pulmonary vasculopathy.",
-    "past": true
-   },
-   {
-    "q": "What defines primary pulmonary hypertension in systemic sclerosis on RHC?",
-    "a": "mPAP ≥ 20 mmHg, PCWP ≤ 15 mmHg, PVR > 3 Wood units.",
-    "past": true
-   },
-   {
-    "q": "Which oral endothelin‑1 receptor antagonist is used in systemic‑sclerosis PAH?",
-    "a": "Bosentan.",
-    "past": true
-   },
-   {
-    "q": "What is the preferred pulmonary vasodilator for persistent pulmonary hypertension of the newborn secondary to meconium aspiration?",
-    "a": "Inhaled nitric oxide.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 42‑year‑old woman with systemic sclerosis has an echo TR velocity of 3.5 m/s, NT‑proBNP 1500 pg/mL, and 6‑MWD 140 m. Which risk category does she belong to?",
-    "o": [
-     "Low risk",
-     "High risk",
-     "Intermediate‑high risk",
-     "Intermediate‑low risk"
-    ],
-    "a": 1,
-    "e": "All three parameters exceed high‑risk thresholds, placing her in the high‑risk category."
-   },
-   {
-    "q": "Which of the following is NOT a typical cause of Group 3 PH in East Africa?",
-    "o": [
-     "Rheumatic mitral stenosis",
-     "Post‑TB fibrosis",
-     "High‑altitude hypoxia",
-     "COPD"
-    ],
-    "a": 0,
-    "e": "Rheumatic mitral stenosis causes Group 2 (left‑heart) PH, not Group 3."
-   },
-   {
-    "q": "A patient with suspected PH cannot undergo RHC. Which combination best estimates severity?",
-    "o": [
-     "TR velocity, BNP, chest X‑ray",
-     "DLCO, FEV1, sputum culture",
-     "TR velocity, NT‑proBNP, 6‑MWD",
-     "ECG, liver enzymes, uric acid"
-    ],
-    "a": 2,
-    "e": "Guidelines recommend TR velocity, NT‑proBNP, and 6‑minute walk distance for non‑invasive risk stratification."
-   },
-   {
-    "q": "Which drug class is contraindicated in patients with significant left‑heart disease (Group 2 PH)?",
-    "o": [
-     "Phosphodiesterase‑5 inhibitors",
-     "Endothelin‑receptor antagonists",
-     "Calcium‑channel blockers",
-     "Soluble guanylate cyclase stimulators"
-    ],
-    "a": 2,
-    "e": "Calcium‑channel blockers can worsen left‑heart filling pressures and are avoided in Group 2 PH."
-   },
-   {
-    "q": "Which of the following best describes cor pulmonale?",
-    "o": [
-     "Right‑ventricular hypertrophy secondary to pulmonary disease",
-     "Left‑ventricular hypertrophy due to systemic hypertension",
-     "Biventricular failure from myocardial infarction",
-     "Isolated right‑atrial enlargement from tricuspid regurgitation"
-    ],
-    "a": 0,
-    "e": "Cor pulmonale is right‑ventricular hypertrophy and dilation caused by pulmonary hypertension.",
-    "past": true
-   },
-   {
-    "q": "A 30‑year‑old IV drug user presents with acute dyspnoea; lung biopsy shows foreign‑body giant cell granulomas. What is the most likely aetiology?",
-    "o": [
-     "Pneumocystis jirovecii infection",
-     "Talc emboli from drug preparation",
-     "Silica dust inhalation",
-     "Aspergillus infection"
-    ],
-    "a": 1,
-    "e": "Talc or particulate emboli from contaminated injections cause foreign‑body granulomatosis and PH.",
-    "past": true
-   },
-   {
-    "q": "Which oral agent is the first‑line endothelin‑1 receptor antagonist for systemic‑sclerosis‑associated PAH?",
-    "o": [
-     "Ambrisentan",
-     "Sitaxsentan",
-     "Macitentan",
-     "Bosentan"
-    ],
-    "a": 3,
-    "e": "Bosentan is the widely used oral endothelin‑1 receptor antagonist in systemic‑sclerosis PAH.",
-    "past": true
-   }
-  ],
-  "cases": [],
-  "mistakes": [
-   "Using a PVR >10 WU as the definition of PH rather than the severity threshold; the diagnostic cut‑off is >3 WU.",
-   "Assuming any drop in mPAP qualifies as a positive vasoreactivity test; the full criteria include absolute values and stable systemic BP.",
-   "Switching from sildenafil to an endothelin‑receptor antagonist as first response to oedema; diuretics should be added first.",
-   "Attributing foreign‑body giant cell granulomas to Pneumocystis jirovecii; the correct cause is talc or particulate emboli from IV drug use.",
-   "Relying on inhaled nitric oxide as a chronic therapy in adults; it is for acute testing/bridging, not long‑term use.",
-   "Confusing cor pulmonale with left‑sided heart failure; cor pulmonale is isolated right‑ventricular pathology due to PH."
-  ],
-  "exam": [
-   "Define pulmonary hypertension according to current ESC/ERS criteria. — Mean pulmonary arterial pressure ≥ 20 mmHg measured by right‑heart catheterisation.",
-   "What haemodynamic profile distinguishes pre‑capillary from post‑capillary PH? — Pre‑capillary: PCWP ≤ 15 mmHg, PVR > 3 Wood units. Post‑capillary: PCWP > 15 mmHg.",
-   "List the five WHO groups and give one common cause for each in East Africa. — Group1 PAH – HIV; Group2 left‑heart disease – rheumatic mitral stenosis; Group3 lung disease – COPD/post‑TB fibrosis; Group4 CTEPH – untreated VTE; Group5 miscellaneous – schistosomiasis.",
-   "How do you perform bedside risk stratification when RHC is unavailable? — Use echocardiographic TR velocity, NT‑proBNP, and 6‑MWD; thresholds: TR >3.4 m/s, NT‑proBNP >1400 pg/mL, 6‑MWD <165 m.",
-   "Why are calcium‑channel blockers not first‑line for most PH patients? — Only a small vasoreactive subset (≈10%) benefits; indiscriminate use can cause systemic hypotension and worsen cardiac output.",
-   "A patient on sildenafil develops worsening oedema. What is the next step? — Add a loop diuretic, review volume status; only consider changing PH therapy if oedema persists despite diuretics.",
-   "Explain the pathophysiology of schistosomiasis‑associated PH and the confirmatory test. — Egg‑induced granulomatous inflammation of pulmonary arterioles leads to remodeling; serology for Schistosoma antibodies plus abdominal ultrasound for peri‑portal fibrosis confirms.",
-   "What red‑flag symptom mandates immediate admission in PH? — Sudden syncope or worsening dyspnoea at rest with hypotension, indicating acute right‑ventricular failure.",
-   "How does chronic thrombo‑embolic PH differ from idiopathic PAH regarding anticoagulation? — CTEPH requires lifelong anticoagulation to prevent recurrent emboli; idiopathic PAH does not have proven mortality benefit from anticoagulation.",
-   "Interpret a TR jet of 3.6 m/s on echo in a patient with HIV. — Estimated systolic PAP ≈ 4×(3.6)² ≈ 52 mmHg, indicating at least moderate PH; warrants further work‑up and referral for RHC.",
-   "What bedside test helps risk‑stratify PH and what threshold is used? — Tricuspid regurgitation velocity; >3.4 m/s signals high‑risk disease.",
-   "Why is inhaled nitric oxide not limited to newborns? — It is also used for acute vasoreactivity testing in adults and as a bridge to transplant; chronic use is not recommended.",
-   "Describe the physical exam sequence to detect right‑sided failure in PH. — Inspect for peripheral oedema, JVD; palpate RV heave; auscultate loud P2, right‑sided S3; assess hepatomegaly and ascites with percussion and fluid thrill.",
-   "What is the term for right‑ventricular hypertrophy and dilation caused solely by PH? — Cor pulmonale."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-12",
-  "checked": "2026-11-12",
-  "trimmed": 7
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

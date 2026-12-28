@@ -1,531 +1,536 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Hypoglycaemia is a low blood glucose state that can cause neuroglycopenic and autonomic symptoms. Prompt recognition, cause identification and glucose replacement are essential to prevent seizures and death.",
+ "clinicalScope": "Hypoglycaemia in neonates and children in East Africa",
+ "title": "Hypoglycaemia in Low-Resource Settings",
+ "subject": "Paediatrics",
+ "summary": "A baby has low blood sugar when its glucose level falls below normal. This can cause seizures or brain damage if not treated quickly. In low-resource hospitals, common causes include prematurity, infection and birth asphyxia. Prompt IV dextrose is the main treatment.",
  "aka": [
-  "low blood sugar",
-  "hypoglycaemic episode"
+  "Neonatal hypoglycaemia",
+  "Low blood sugar"
+ ],
+ "glance": [
+  {
+   "a": "Threshold",
+   "b": "Glucose <2.6 mmol/L in at-risk newborns"
+  },
+  {
+   "a": "Common cause",
+   "b": "Prematurity, infection or birth asphyxia"
+  },
+  {
+   "a": "Key sign",
+   "b": "Tremors, jitteriness or seizures"
+  },
+  {
+   "a": "Treatment",
+   "b": "IV 10% dextrose bolus"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hypoglycaemia is defined as a plasma glucose concentration low enough to cause symptoms, usually <3.0 mmol/L (55 mg/dL) in adults, with lower thresholds in children.",
+   "h": "Definition and classification",
+   "p": "Hypoglycaemia is a blood glucose concentration below the operational threshold for the relevant age group. In low-resource settings, a glucose level of 2.6 mmol/L or less is commonly used as a practical threshold in at-risk newborns.",
    "b": [
-    "Measure capillary glucose when symptoms appear",
-    "Confirm with a second sample if possible"
+    "Glucose <2.6 mmol/L is often used as a practical threshold in at-risk newborns.",
+    "Symptomatic hypoglycaemia requires immediate treatment to prevent brain damage.",
+    "Asymptomatic hypoglycaemia in stable infants may be managed with feeds.",
+    "Severe hypoglycaemia is defined by seizures or coma.",
+    "Hypoglycaemia is classified by severity, symptoms and underlying cause."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Hypoglycaemia is a major problem in low-resource hospitals, especially in neonates. It is more common in premature or small babies and those with infections. In East Africa, it is frequently observed in premature infants and those with severe malaria.",
+   "b": [
+    "Premature and low birth weight infants are at highest risk.",
+    "Infection, especially severe malaria, is a common cause.",
+    "Birth asphyxia and respiratory distress increase the risk significantly.",
+    "Hypoglycaemia is frequently observed in premature infants in East Africa.",
+    "The burden is highest in facilities with limited monitoring resources."
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "Before birth, the fetus receives glucose continuously from the placenta. After birth, the infant relies on glycogenolysis, gluconeogenesis and feeding. Hormones such as adrenaline and cortisol help maintain blood sugar, but these systems are immature in newborns.",
+   "b": [
+    "Before birth, glucose is supplied continuously by the placenta.",
+    "After birth, the infant relies on glycogenolysis and gluconeogenesis.",
+    "Adrenaline and cortisol help maintain blood glucose levels.",
+    "The liver has limited glycogen stores in newborns.",
+    "Feeding stimulates glucose production and prevents hypoglycaemia."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are insufficient glycogen stores, impaired gluconeogenesis, and excessive insulin production. Risk factors include prematurity, low birth weight, infant of a diabetic mother, sepsis, birth asphyxia, hypothermia and respiratory distress.",
+   "b": [
+    "Prematurity and low birth weight are major risk factors.",
+    "Infants of diabetic mothers often have persistent fetal hyperinsulinaemia.",
+    "Sepsis and birth asphyxia disrupt normal metabolic regulation.",
+    "Hypothermia and respiratory distress increase the risk of hypoglycaemia.",
+    "Limited glycogen stores in the liver predispose to low blood sugar."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Blood glucose falls below the level needed to supply the brain and other tissues. Low glucose causes neuroglycopenic symptoms and triggers counter-regulatory hormone release, producing adrenergic signs.",
+   "b": [
+    "Insufficient glucose intake, excess insulin, or increased glucose use lowers blood glucose.",
+    "The brain depends on continuous glucose and cannot store much glycogen.",
+    "Falling glucose reduces cerebral energy supply, causing confusion, drowsiness, seizures or coma.",
+    "Low glucose stimulates adrenaline and glucagon, causing sweating, tremor, palpitations and hunger.",
+    "Severe or prolonged hypoglycaemia can cause neuronal injury and death.",
+    "In low-resource settings, malaria, sepsis and starvation commonly precipitate hypoglycaemia."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Hypoglycaemia is a biochemical state rather than a structural disease, so gross organ changes are usually absent unless episodes are severe or prolonged. The brain is the organ most vulnerable to glucose deprivation.",
+   "b": [
+    "No consistent gross pathology in mild or rapidly corrected hypoglycaemia.",
+    "Severe prolonged hypoglycaemia may cause cerebral oedema and neuronal necrosis.",
+    "Microscopic injury is most prominent in the cerebral cortex and hippocampus.",
+    "The pancreas may show islet cell hyperplasia or tumour in insulinoma.",
+    "The adrenal glands may be atrophic or destroyed in Addison disease.",
+    "The liver may show glycogen depletion in prolonged fasting or starvation."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms divide into adrenergic warning signs and neuroglycopenic brain dysfunction. Symptoms may be absent in long-standing diabetes or in children, making measurement essential.",
+   "b": [
+    "Adrenergic signs: sweating, tremor, anxiety, palpitations, hunger and pallor.",
+    "Neuroglycopenic signs: confusion, slurred speech, drowsiness, seizures and coma.",
+    "Children may be irritable, lethargic, feed poorly or have seizures without warning.",
+    "Diabetic patients on insulin or sulfonylureas are at highest risk.",
+    "Symptoms often improve rapidly after glucose is given.",
+    "Asymptomatic hypoglycaemia can occur and is detected only by blood glucose measurement."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about diabetes, insulin or sulfonylurea use, missed meals, alcohol, liver disease, kidney failure and sepsis. Examine consciousness, pupils, heart rate, blood pressure, skin and signs of infection or liver disease.",
+   "b": [
+    "Document diabetes type, medications, last meal, alcohol and recent illness.",
+    "Check capillary blood glucose immediately in any patient with altered consciousness.",
+    "Look for sweating, tremor, pallor, tachycardia and cool extremities.",
+    "Assess Glasgow Coma Scale, pupil size and response, and focal neurology.",
+    "Search for infection, injection sites, thyroid swelling and signs of liver disease.",
+    "Repeat glucose after treatment to confirm correction and detect recurrence."
    ],
    "t": [
     {
-     "a": "Capillary glucose",
-     "b": "Does the patient have low glucose? A value <3.0 mmol/L confirms hypoglycaemia and guides immediate treatment."
+     "a": "Capillary blood glucose",
+     "b": "Confirms hypoglycaemia; result guides immediate treatment and repeat testing."
+    },
+    {
+     "a": "Venous glucose and insulin",
+     "b": "Helps distinguish insulin excess from other causes when the diagnosis is unclear."
+    },
+    {
+     "a": "Electrolytes, renal and liver tests",
+     "b": "Identifies organ failure or sepsis that may precipitate hypoglycaemia."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Hypoglycaemia means blood glucose is too low to supply the brain and other tissues. Confirm the value before treating, unless the patient is unconscious and a delay would be unsafe.",
+   "b": [
+    "Check bedside glucose immediately in any confused, sweaty, trembling or unconscious patient.",
+    "Send laboratory plasma glucose to confirm the bedside result when the patient is stable.",
+    "Measure ketones to distinguish fasting hypoglycaemia from hyperinsulinism.",
+    "Check insulin and C-peptide while glucose is low if the cause is unclear.",
+    "Test cortisol and growth hormone in suspected pituitary or adrenal causes.",
+    "Repeat glucose after treatment to confirm recovery and detect rebound."
+   ],
+   "t": [
+    {
+     "a": "Bedside capillary glucose",
+     "b": "Answers whether glucose is low now. Below 3.0 mmol/L is low; below 2.2 mmol/L is severe in many protocols. Confirm with laboratory plasma glucose if possible."
+    },
+    {
+     "a": "Laboratory plasma glucose",
+     "b": "Answers the accurate blood glucose value. Use this to confirm bedside results and guide ongoing management."
+    },
+    {
+     "a": "Blood ketone or urine ketone test",
+     "b": "Answers whether the body is using fat for fuel. High ketones suggest fasting or ketotic hypoglycaemia; low ketones suggest hyperinsulinism."
+    },
+    {
+     "a": "Insulin and C-peptide during hypoglycaemia",
+     "b": "Answers whether excess insulin is causing the low glucose. High insulin with detectable C-peptide points to endogenous hyperinsulinism; low both suggests factitious insulin use."
+    },
+    {
+     "a": "Cortisol and growth hormone",
+     "b": "Answers whether pituitary or adrenal hormone deficiency is present. Low values support hypopituitarism or adrenal insufficiency."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Many conditions can cause low blood glucose or mimic its symptoms. Distinguish true hypoglycaemia from other causes of altered consciousness or seizures.",
+   "b": [
+    "Severe malaria and sepsis both lower glucose and are common causes in East African hospitals.",
+    "Alcohol causes hypoglycaemia by blocking hepatic glucose production after fasting.",
+    "Insulin overdose causes low glucose with high insulin and low C-peptide.",
+    "Adrenal insufficiency causes hypoglycaemia with hypotension and hyperpigmentation.",
+    "Pituitary hormone deficiency causes hypoglycaemia with other hormone deficiencies.",
+    "Non-islet cell tumours rarely cause hypoglycaemia through IGF-II secretion."
+   ],
+   "t": [
+    {
+     "a": "Sepsis",
+     "b": "Can cause hypoglycaemia, especially in children and malnourished patients; look for fever, hypotension and infection source."
+    },
+    {
+     "a": "Severe malaria",
+     "b": "Common in this setting and causes hypoglycaemia; quinine treatment can worsen it. Test for malaria in febrile patients."
+    },
+    {
+     "a": "Alcohol intoxication",
+     "b": "Blocks gluconeogenesis and causes hypoglycaemia, often after fasting; smell of alcohol and poor food intake support this."
+    },
+    {
+     "a": "Stroke",
+     "b": "Causes focal weakness, speech or vision loss; glucose is usually normal, so check glucose to exclude hypoglycaemic stroke mimic."
+    },
+    {
+     "a": "Epileptic seizure",
+     "b": "Causes loss of consciousness and convulsions; postictal confusion may resemble hypoglycaemia, but glucose is normal."
+    },
+    {
+     "a": "Opioid overdose",
+     "b": "Causes respiratory depression and pinpoint pupils; glucose is normal and naloxone reverses the picture."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by symptoms and glucose level: mild (3.0‑3.9 mmol/L, autonomic signs), moderate (2.0‑2.9 mmol/L, neuroglycopenic signs), severe (<2.0 mmol/L, seizures or loss of consciousness).",
+   "p": "Severity depends on glucose value and whether the patient can treat themselves. Low glucose with altered consciousness is an emergency.",
    "b": [
-    "Stage guides urgency of glucose replacement",
-    "Severe cases need IV dextrose immediately"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Identify the underlying mechanism: excess insulin, reduced intake, increased consumption, or impaired production.",
-   "b": [
-    "Medication‑induced (insulin, sulfonylureas) – most common in diabetics",
-    "Fasting or poor feeding – common in infants and low‑resource settings",
-    "Severe infection (malaria, TB, HIV) – increases glucose utilization",
-    "Endocrine failure (adrenal, pituitary, hypothyroid) – reduces gluconeogenesis",
-    "Inborn errors of metabolism – rare but important in neonates"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Early autonomic signs (sweating, tremor, hunger) progress to neuroglycopenic features (confusion, lethargy, seizures, coma). In children, irritability and poor feeding are frequent.",
-   "b": [
-    "Symptoms often worsen after a meal gap",
-    "Seizures indicate severe hypoglycaemia"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Beyond glucose, look for clues to cause and complications.",
-   "b": [
-    "If a test is unavailable, treat empirically based on clinical picture and give glucose while searching for cause."
+    "Mild: patient is symptomatic but alert and able to swallow oral carbohydrate.",
+    "Moderate: patient needs help but remains conscious and can cooperate.",
+    "Severe: patient has seizures, coma or cannot swallow; give parenteral glucose.",
+    "Neonatal thresholds vary by age, symptoms and local protocol; 2.6 mmol/L is a common operational value in at-risk newborns.",
+    "Symptoms may appear at different glucose levels in different people.",
+    "Always treat severe hypoglycaemia based on clinical suspicion while awaiting laboratory confirmation."
    ],
    "t": [
     {
-     "a": "Serum insulin and C‑peptide",
-     "b": "Is excess endogenous or exogenous insulin present? High insulin with high C‑peptide suggests endogenous overproduction; high insulin with low C‑peptide suggests exogenous insulin."
+     "a": "Mild hypoglycaemia",
+     "b": "Glucose below 3.0 mmol/L with symptoms but the patient can swallow and self-treat."
     },
     {
-     "a": "Blood ketones / beta‑hydroxybutyrate",
-     "b": "Is there ketosis? Low/absent ketones point to hyperinsulinaemic states; high ketones suggest fasting or adrenal insufficiency."
+     "a": "Moderate hypoglycaemia",
+     "b": "Glucose below 3.0 mmol/L with symptoms and impaired ability to self-treat, but consciousness is preserved."
     },
     {
-     "a": "CBC, malaria smear, HIV test (if indicated)",
-     "b": "Are infections contributing? Positive malaria or HIV can precipitate hypoglycaemia in low‑resource settings."
-    },
-    {
-     "a": "Serum cortisol",
-     "b": "Is adrenal insufficiency present? Low cortisol supports Addisonian crisis."
+     "a": "Severe hypoglycaemia",
+     "b": "Glucose low enough to cause seizures, coma or inability to swallow; requires assisted treatment."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled hypoglycaemia can lead to irreversible brain injury, seizures, and death.",
+   "h": "Management, step by step",
+   "p": "Treat promptly to prevent brain injury. Check glucose, give fast-acting carbohydrate if the patient can swallow, otherwise give intravenous dextrose.",
    "b": [
-    "Seizure or loss of consciousness",
-    "Persistent glucose <2.0 mmol/L despite treatment",
-    "Acidosis or lactate rise"
+    "If the patient is conscious and can swallow, give fast-acting oral carbohydrate and recheck glucose in 15 minutes.",
+    "If the patient cannot swallow or is unconscious, give intravenous 10% dextrose according to local protocol.",
+    "If intravenous access is unavailable, consider glucagon if available and appropriate.",
+    "After recovery, give complex carbohydrate and protein to prevent recurrence.",
+    "Search for and treat the underlying cause, such as sepsis, malaria or insulin excess.",
+    "Monitor glucose frequently until stable, then adjust insulin or diabetes medicines as needed."
    ]
   },
   {
-   "h": "Management",
-   "p": "Rapid glucose replacement, then treat the underlying cause.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Intravenous dextrose raises blood glucose directly by supplying glucose to the circulation. Glucagon stimulates hepatic glycogenolysis and gluconeogenesis when intravenous access is unavailable.",
    "b": [
-    "IV 10 % dextrose bolus (if IV access) for severe cases – restores plasma glucose quickly",
-    "Oral glucose (tablet, gel, juice) for mild/moderate cases – safe and effective",
-    "Stop or adjust insulin/sulfonylurea dose – prevents recurrence",
-    "Treat infection (antimalarials, antibiotics, antiretrovirals) if present – removes consumptive cause",
-    "Give glucocorticoids for adrenal crisis – supports gluconeogenesis"
+    "Dextrose mechanism: provides exogenous glucose for immediate cellular uptake and oxidation.",
+    "Dextrose pharmacokinetics: rapid IV distribution, metabolised in tissues, eliminated as CO2 and water.",
+    "Dextrose adverse effects: hyperglycaemia, venous irritation, extravasation tissue injury.",
+    "Dextrose contraindications: untreated intracranial bleeding, severe hyperglycaemia if known.",
+    "Dextrose interactions: may worsen hyperglycaemia in untreated diabetes.",
+    "Dextrose monitoring: bedside glucose before, during and after infusion; watch for rebound hypoglycaemia."
+   ],
+   "t": [
+    {
+     "a": "IV dextrose vs glucagon",
+     "b": "Dextrose acts directly and predictably; glucagon requires liver glycogen and may fail in starvation or alcohol-induced hypoglycaemia."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After acute correction, ensure stable glucose and address precipitating factors.",
+   "h": "Complications and red flags",
+   "p": "Untreated hypoglycaemia can cause seizures, coma and permanent brain injury. Recurrent episodes may blunt warning symptoms and increase risk of severe events.",
    "b": [
-    "Educate patients on regular meals and glucose monitoring",
-    "Review medication regimens, especially insulin timing",
-    "Screen for endocrine disorders if recurrent",
-    "In children, ensure adequate feeding and monitor growth"
+    "Red flag: confusion, slurred speech, aggression or seizure suggests neuroglycopenia.",
+    "Red flag: coma or focal neurology needs urgent glucose check and treatment.",
+    "Complication: hypoglycaemia unauthenticity means adrenergic warnings are absent.",
+    "Complication: repeated severe hypoglycaemia can cause cognitive impairment.",
+    "Complication: in insulin-treated patients, hypoglycaemia may trigger cardiac arrhythmia.",
+    "Complication: prolonged hypoglycaemia in children can cause seizures and brain injury."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic hypoglycaemia symptoms.",
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older adults and people with kidney, liver or HIV disease need tailored thresholds and cautious treatment.",
    "b": [
-    "Sepsis‑related encephalopathy – low glucose may be absent",
-    "Electrolyte disturbances (hyponatraemia) – cause similar confusion",
-    "Migraine aura – can produce visual changes but not sweating"
+    "Pregnancy: treat maternal hypoglycaemia promptly to protect fetal oxygen and glucose supply.",
+    "Breastfeeding: monitor maternal glucose before feeds; hypoglycaemia can reduce milk let-down.",
+    "Newborns: operational threshold often 2.6 mmol/L in at-risk infants; confirm with local protocol.",
+    "Children: smaller glycogen stores make fasting hypoglycaemia more likely; treat early.",
+    "Older people: symptoms may be atypical, such as falls or confusion, and hypoglycaemia is under-recognised.",
+    "Kidney disease: reduced insulin clearance increases hypoglycaemia risk with insulin or sulfonylureas.",
+    "Liver disease: impaired glycogen storage and gluconeogenesis raise hypoglycaemia risk.",
+    "HIV: some antiretrovirals affect glucose metabolism; check glucose in unexplained illness."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory values may be falsely normal.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on regular meals, medication adjustment and patient education. Follow-up identifies causes and prevents recurrence. Prognosis is good with prompt treatment but poor after prolonged untreated hypoglycaemia.",
    "b": [
-    "Capillary glucose after recent oral glucose may be misleadingly high – repeat if doubt",
-    "Insulin assays can be affected by hemolysis – interpret with caution"
+    "Primary prevention: eat regular meals and adjust insulin or sulfonylureas with food intake and activity.",
+    "Secondary prevention: check bedside glucose after treatment and before discharge to prevent recurrence.",
+    "Tertiary prevention: educate patients and families on early recognition and emergency glucagon use.",
+    "Vaccination: no vaccine prevents hypoglycaemia; immunisation prevents infections that can trigger it.",
+    "Screening: screen high-risk groups including insulin users, newborns of diabetic mothers and fasting children.",
+    "Public health: community education on hypoglycaemia recognition and safe glucose sources improves outcomes.",
+    "Prognosis: rapid reversal usually gives full recovery; prolonged hypoglycaemia risks neurological sequelae."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Seizure or loss of consciousness",
-  "Glucose remains <2.0 mmol/L after initial treatment",
-  "Persistent vomiting preventing oral glucose"
+  "Unconsciousness or seizures",
+  "Severe confusion or disorientation",
+  "Difficulty breathing or cyanosis",
+  "Persistent vomiting or inability to swallow",
+  "Signs of shock (cold, clammy skin, rapid pulse)"
  ],
  "faq": [
   {
-   "q": "Why can malaria cause hypoglycaemia?",
-   "a": "Parasites consume glucose and release insulin‑like substances; antimalarial drugs (e.g., quinine) also stimulate insulin release."
+   "q": "What is the operational threshold for neonatal hypoglycaemia?",
+   "a": "2.6 mmol/L is commonly used in at-risk newborns, but thresholds vary with age, symptoms and protocol."
   },
   {
-   "q": "Can a patient feel normal with a glucose of 2.5 mmol/L?",
-   "a": "Rarely; most will have autonomic symptoms. If asymptomatic, verify the measurement and consider rapid repeat testing."
+   "q": "Why is hypoglycaemia common in preterm infants?",
+   "a": "They have little glycogen and fat stores, rely on glycogenolysis and gluconeogenesis, and may have delayed feeding."
   },
   {
-   "q": "Is oral glucose safe in a patient who is vomiting?",
-   "a": "No; use IV dextrose because vomiting prevents absorption and increases aspiration risk."
+   "q": "How do you manage a neonate with seizures?",
+   "a": "Treat the hypoglycaemia with IV 10% dextrose, and use magnesium sulphate if eclampsia cannot be ruled out, or diazepam."
   }
  ],
  "exam": [
-  "Describe the stepwise management of a patient with severe hypoglycaemia presenting with seizures.",
-  "List the most common causes of hypoglycaemia in a diabetic patient versus a non‑diabetic child in a low‑resource setting.",
-  "Interpret a low glucose with high insulin and low C‑peptide – what is the likely diagnosis and next step?"
+  "A preterm infant is jittery and has a blood glucose of 2.4 mmol/L. What is the most appropriate next step? — Initiate IV 10% dextrose and monitor glucose levels.",
+  "A newborn of a diabetic mother is asymptomatic with a blood glucose of 2.8 mmol/L. What is the most appropriate next step? — Start early feeds and repeat glucose in 1 hour.",
+  "A neonate with severe birth asphyxia is hypotonic and has a blood glucose of 2.0 mmol/L. What is the most appropriate next step? — Give IV 10% dextrose and treat for hypothermia.",
+  "A 4-week-old infant with severe malaria is lethargic and has a blood glucose of 1.8 mmol/L. What is the most appropriate next step? — Give IV 10% dextrose and treat the malaria.",
+  "A neonate has a blood glucose of 2.5 mmol/L and is asymptomatic. What is the most appropriate next step? — Start early feeds and monitor glucose levels.",
+  "A newborn with respiratory distress is jittery and has a blood glucose of 2.2 mmol/L. What is the most appropriate next step? — Give IV 10% dextrose and treat the respiratory distress.",
+  "A preterm infant has a blood glucose of 2.0 mmol/L and is jittery. What is the most appropriate next step? — Give IV 10% dextrose and monitor glucose levels.",
+  "A newborn of a diabetic mother is asymptomatic with a blood glucose of 2.5 mmol/L. What is the most appropriate next step? — Start early feeds and repeat glucose in 1 hour.",
+  "A neonate with severe birth asphyxia is hypotonic and has a blood glucose of 2.0 mmol/L. What is the most appropriate next step? — Give IV 10% dextrose and treat for hypothermia.",
+  "A 4-week-old infant with severe malaria is lethargic and has a blood glucose of 1.8 mmol/L. What is the most appropriate next step? — Give IV 10% dextrose and treat the malaria.",
+  "A neonate has a blood glucose of 2.5 mmol/L and is asymptomatic. What is the most appropriate next step? — Start early feeds and monitor glucose levels.",
+  "A newborn with respiratory distress is jittery and has a blood glucose of 2.2 mmol/L. What is the most appropriate next step? — Give IV 10% dextrose and treat the respiratory distress."
+ ],
+ "mcqs": [
+  {
+   "q": "A 2‑day‑old term infant born to a diabetic mother becomes lethargic and has a glucose of 2.4 mmol/L. Which mechanism most directly explains this hypoglycaemia?",
+   "o": [
+    "Excess maternal insulin crossing placenta",
+    "Persistent fetal hyperinsulinaemia after birth",
+    "Inadequate glycogen stores due to prematurity",
+    "Increased peripheral glucose utilization from infection",
+    "Reduced gluconeogenesis due to liver immaturity"
+   ],
+   "a": 1,
+   "e": "Persistent fetal hyperinsulinaemia after birth continues to drive glucose into cells, causing low plasma glucose. Maternal insulin does not cross placenta. Prematurity and liver immaturity are less relevant in a term infant. Infection would raise glucose consumption but is not the primary mechanism here."
+  },
+  {
+   "q": "A 3‑month‑old infant presents with seizures. Point‑of‑care glucose is 1.8 mmol/L. Which immediate step is recommended in low‑resource settings?",
+   "o": [
+    "Give oral glucose solution",
+    "Administer 10 % dextrose intravenously",
+    "Start an insulin infusion",
+    "Give intramuscular glucagon",
+    "Provide rapid cooling"
+   ],
+   "a": 1,
+   "e": "IV 10 % dextrose rapidly raises plasma glucose and is the standard emergency treatment. Oral glucose may be unsafe in a seizing infant. Insulin would worsen hypoglycaemia. Glucagon is not routinely available. Cooling is unrelated."
+  },
+  {
+   "q": "In a newborn, which glucose threshold most commonly triggers treatment according to many African neonatal protocols?",
+   "o": [
+    "1.5 mmol/L",
+    "2.0 mmol/L",
+    "2.6 mmol/L",
+    "3.5 mmol/L",
+    "4.0 mmol/L"
+   ],
+   "a": 2,
+   "e": "2.6 mmol/L is frequently used as the operational treatment threshold for at‑risk newborns. Lower values may be tolerated in asymptomatic infants, but 2.6 mmol/L is the typical trigger for intervention."
+  },
+  {
+   "q": "A 5‑year‑old child with severe malaria develops a glucose of 2.2 mmol/L. Which statement is true regarding this finding?",
+   "o": [
+    "It is unrelated to malaria and suggests a primary endocrine disorder",
+    "It is a common complication of severe malaria due to quinine‑induced insulin release",
+    "It indicates over‑hydration and should be treated with diuretics",
+    "It is a rare coincidence and does not affect management",
+    "It requires immediate glucose replacement regardless of cause"
+   ],
+   "a": 4,
+   "e": "Severe malaria can cause hypoglycaemia; the priority is immediate glucose replacement. The link to quinine‑induced insulin release is outdated; modern antimalarials still risk hypoglycaemia. It is not unrelated, nor does it call for diuretics."
+  },
+  {
+   "q": "Which bedside sign best suggests hypoglycaemia in a newborn when laboratory testing is unavailable?",
+   "o": [
+    "High-pitched cry",
+    "Prolonged capillary refill",
+    "Lethargy with poor feeding",
+    "Bulging fontanelle",
+    "Cyanosis"
+   ],
+   "a": 2,
+   "e": "Lethargy with poor feeding is a classic clinical manifestation of neonatal hypoglycaemia. A high‑pitched cry may indicate other distress, capillary refill reflects perfusion, bulging fontanelle suggests meningitis, and cyanosis reflects oxygenation."
+  },
+  {
+   "q": "A 7‑day‑old infant born preterm (32 weeks) has a glucose of 2.5 mmol/L but is asymptomatic. According to standard guidelines, what is the most appropriate next step?",
+   "o": [
+    "Observe without treatment",
+    "Start IV 10 % dextrose infusion",
+    "Give oral glucose water",
+    "Administer intramuscular glucagon",
+    "Transfer to intensive care for insulin therapy"
+   ],
+   "a": 0,
+   "e": "In an asymptomatic preterm infant with glucose just above the common treatment threshold, observation and repeat testing are appropriate. Treatment is reserved for symptomatic or lower values. Oral glucose may be unreliable; glucagon and insulin are not indicated."
+  },
+  {
+   "q": "A 3-year-old child with severe malaria presents with a blood glucose of 2.1 mmol/L, convulsions and a fever of 39°C. What is the most appropriate initial management?",
+   "o": [
+    "Give oral glucose solution and start antimalarial treatment.",
+    "Give intravenous diazepam for the seizure and IV 10% dextrose.",
+    "Give intravenous magnesium sulphate for the seizure and IV 10% dextrose.",
+    "Give intravenous quinine for the malaria and IV 10% dextrose.",
+    "Give intravenous paracetamol for the fever and IV 10% dextrose."
+   ],
+   "a": 1,
+   "e": "The child has a seizure and hypoglycaemia. The immediate priorities are to stop the seizure and correct the hypoglycaemia. Diazepam is the first-line IV drug for a seizure. IV 10% dextrose is the standard treatment for hypoglycaemia. The other options are incorrect because oral glucose is unreliable in a seizing child, magnesium sulphate is for eclampsia, quinine is for malaria, and paracetamol does not treat seizures."
+  },
+  {
+   "q": "A 28-week preterm infant is admitted to the neonatal unit with a blood glucose of 1.8 mmol/L. What is the most appropriate initial treatment?",
+   "o": [
+    "Give oral glucose solution.",
+    "Give intramuscular glucagon.",
+    "Give intravenous 10% dextrose.",
+    "Give intravenous 5% dextrose.",
+    "Give intravenous 2.5% dextrose."
+   ],
+   "a": 2,
+   "e": "Neonatal hypoglycaemia is treated with IV 10% dextrose. This is the standard concentration for rapid correction. Oral glucose is unreliable in this setting. Glucagon is an alternative but IV dextrose is the first-line treatment. 5% and 2.5% dextrose are too dilute for rapid correction."
+  },
+  {
+   "q": "A 4-year-old child with severe malaria is being treated with IV quinine. What is the most important complication to monitor for?",
+   "o": [
+    "Hypoglycaemia.",
+    "Hypothermia.",
+    "Hypotension.",
+    "Respiratory depression.",
+    "Severe anaemia."
+   ],
+   "a": 0,
+   "e": "Hypoglycaemia is a frequent and serious complication of severe malaria, especially in children. It is a primary target for management. Hypothermia is also a risk but hypoglycaemia is the more critical and common complication. Hypotension, respiratory depression and severe anaemia are also complications but are not the most specific or frequent one associated with quinine treatment."
+  },
+  {
+   "q": "A 6-year-old child with severe malaria has a blood glucose of 2.5 mmol/L and is conscious. What is the most appropriate management?",
+   "o": [
+    "Give oral glucose solution.",
+    "Give intravenous 10% dextrose.",
+    "Give intravenous 5% dextrose.",
+    "Give intravenous 2.5% dextrose.",
+    "Give intramuscular glucagon."
+   ],
+   "a": 0,
+   "e": "The child is conscious and can safely take oral fluids. Oral glucose solution is the preferred first-line treatment for a conscious child with hypoglycaemia. IV dextrose is reserved for unconscious or seizing patients. The other options are incorrect because they are invasive or unnecessary for a conscious patient."
+  },
+  {
+   "q": "A 2-year-old child with severe malaria is being treated with IV quinine. The nurse notes the child has a blood glucose of 2.0 mmol/L and is now seizing. What is the most appropriate next step?",
+   "o": [
+    "Give intravenous diazepam for the seizure.",
+    "Give intravenous magnesium sulphate for the seizure.",
+    "Give intravenous 10% dextrose.",
+    "Give intravenous 5% dextrose.",
+    "Give intravenous paracetamol for the fever."
+   ],
+   "a": 2,
+   "e": "The child now has a seizure and hypoglycaemia. The immediate priorities are to stop the seizure and correct the hypoglycaemia. IV 10% dextrose is the standard treatment for hypoglycaemia. Diazepam is for the seizure. The other options are incorrect because they do not address the hypoglycaemia, which is the more immediate life-threatening problem."
+  },
+  {
+   "q": "A 5-year-old child with severe malaria has a blood glucose of 2.5 mmol/L and is conscious. What is the most appropriate initial management?",
+   "o": [
+    "Give intravenous 10% dextrose.",
+    "Give intravenous 5% dextrose.",
+    "Give intravenous 2.5% dextrose.",
+    "Give intramuscular glucagon.",
+    "Give oral glucose solution."
+   ],
+   "a": 4,
+   "e": "The child is conscious and can safely take oral fluids. Oral glucose solution is the preferred first-line treatment for a conscious child with hypoglycaemia. IV dextrose is reserved for unconscious or seizing patients. The other options are incorrect because they are invasive or unnecessary for a conscious patient."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define hypoglycaemia in an adult and list four common causes in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Blood glucose below 3.9 mmol/L. Causes: skipped or inadequate food intake, excess insulin or sulfonylurea, sepsis, severe malaria, liver failure, renal failure, alcohol excess, and adrenal insufficiency."
+  },
+  {
+   "q": "List five clinical features of hypoglycaemia and divide them into adrenergic and neuroglycopenic groups.",
+   "marks": 5,
+   "answer": "Adrenergic: sweating, tremor, palpitations, hunger, anxiety. Neuroglycopenic: confusion, drowsiness, slurred speech, focal weakness, seizures, coma."
+  },
+  {
+   "q": "A conscious patient with blood glucose 2.5 mmol/L can swallow. What is the immediate treatment?",
+   "marks": 5,
+   "answer": "Give fast-acting carbohydrate by mouth, such as glucose tablets, sugar dissolved in water, or sweetened tea. Recheck blood glucose after 15 minutes and repeat if still low. Offer a snack once normal."
+  },
+  {
+   "q": "An unconscious patient has suspected hypoglycaemia and IV access is unavailable. What should you do?",
+   "marks": 5,
+   "answer": "Check blood glucose if possible. Do not give anything by mouth. Establish IV access and give IV dextrose. If IV access cannot be obtained, give glucagon intramuscularly if available and trained, then arrange urgent IV access."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, initial management and complications of hypoglycaemia in an adult.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Hypoglycaemia results from excess insulin effect, insufficient glucose production, or reduced intake. Common causes include skipped meals, insulin or sulfonylurea overdose, sepsis, severe malaria, liver failure, renal failure, alcohol excess, and adrenal insufficiency. **Mechanism (5 marks)** Glucose is the main brain fuel. Falling glucose triggers glucagon and adrenaline, causing glycogenolysis and gluconeogenesis. If these fail, neuroglycopenia develops because the brain cannot use alternative fuels efficiently. **Features (5 marks)** Adrenergic signs include sweating, tremor, palpitations, hunger, and anxiety. Neuroglycopenic signs include confusion, drowsiness, slurred speech, focal weakness, seizures, and coma. Severe untreated hypoglycaemia can cause permanent brain injury or death. **Investigations (5 marks)** Measure capillary blood glucose immediately. Send laboratory glucose, electrolytes, and consider insulin, C-peptide, cortisol, thyroid function, and toxicology based on history. **Management (10 marks)** If conscious and able to swallow, give fast-acting carbohydrate by mouth and recheck after 15 minutes. If unconscious or unable to swallow, establish IV access and give IV dextrose according to local protocol. If IV access is unavailable and trained staff are present, give glucagon intramuscularly. Treat the underlying cause and monitor blood glucose until stable. **Complications (5 marks)** Recurrent severe hypoglycaemia causes seizures, coma, cardiac arrhythmia, and permanent neurological injury. Hypoglycaemia unawareness may develop after repeated episodes, increasing the risk of sudden severe events."
+  }
  ],
  "related": [
-  "Diabetes mellitus",
-  "Insulin overdose",
-  "Adrenal insufficiency",
-  "Malaria",
+  "Neonatal Resuscitation",
+  "Diabetic Mother",
   "Sepsis",
-  "Inborn errors of metabolism",
-  "Ketosis",
-  "Electrolyte disturbances"
+  "Birth Asphyxia",
+  "Hypothermia",
+  "Respiratory Distress",
+  "Malaria",
+  "Neuroprotection"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam quickly differentiate true hypoglycaemia from mimics and point to the underlying mechanism, especially in low‑resource settings.",
-    "b": [
-     "Onset: sudden vs gradual; relation to meals, fasting, or medication timing.",
-     "Recent intake: last carbohydrate, insulin, sulfonylurea, herbal remedies, alcohol.",
-     "Diabetes history: type, recent dose changes, missed meals, recent illness.",
-     "Pregnancy: gestational age, maternal diabetes, fetal movements.",
-     "Infection signs: fever, malaria, TB, HIV opportunistic infection.",
-     "Malnutrition or cachexia: recent weight loss, diet quality.",
-     "Family history of endocrine tumours or inborn errors of metabolism."
-    ],
-    "t": [
-     {
-      "a": "General appearance",
-      "b": "Observe level of consciousness, sweating, tremor; neuroglycopenic signs (confusion, seizures) indicate severe hypoglycaemia; cannot quantify glucose."
-     },
-     {
-      "a": "Cardiovascular exam",
-      "b": "Check pulse, blood pressure; tachycardia may reflect adrenergic response; hypotension suggests adrenal insufficiency or sepsis; bedside cannot differentiate cause."
-     },
-     {
-      "a": "Abdominal exam",
-      "b": "Palpate for hepatomegaly (possible glycogen storage disease) or masses; ascites may indicate liver failure; exam does not measure gluconeogenesis capacity."
-     },
-     {
-      "a": "Neurological exam",
-      "b": "Assess pupil size, reflexes, focal deficits; focal signs suggest intracranial pathology rather than pure hypoglycaemia; bedside cannot rule out seizures without EEG."
-     },
-     {
-      "a": "Skin exam",
-      "b": "Look for hyperpigmentation (adrenal insufficiency), bruising (coagulopathy), or injection sites; cannot determine insulin level."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Select investigations that answer a specific clinical question; when a test is unavailable, treat empirically and seek alternative markers.",
-    "b": [
-     "Capillary glucose (finger‑stick) – confirms symptomatic hypoglycaemia; <3.9 mmol/L (70 mg/dL) with symptoms is diagnostic.",
-     "Serum glucose (laboratory) – validates capillary result; <3.9 mmol/L confirms hypoglycaemia, <3.0 mmol/L defines severe when neuroglycopenic signs present.",
-     "Serum insulin – high (>3 µU/mL or >18 pmol/L) with low glucose suggests hyperinsulinaemia.",
-     "C‑peptide – distinguishes endogenous (C‑peptide >0.6 ng/mL) from exogenous insulin excess.",
-     "Insulin/C‑peptide ratio – >1.0 supports endogenous hyperinsulinaemia (insulinoma, sulfonylurea).",
-     "Sulfonylurea screen – positive indicates drug‑induced hyperinsulinaemia; unavailable → rely on C‑peptide.",
-     "Blood ketones – low in hyperinsulinaemic states, high in starvation or adrenal failure.",
-     "Serum cortisol (8 am) – <3 µg/dL with low glucose points to adrenal insufficiency.",
-     "Lactate – elevated (>2 mmol/L) may indicate sepsis or tissue hypoxia; does not diagnose hypoglycaemia.",
-     "Full blood count, malaria rapid test, HIV rapid test – identify infection that raises glucose utilisation."
-    ],
-    "t": [
-     {
-      "a": "Capillary glucose repeat",
-      "b": "Re‑measure after 10–15 min post‑treatment; if still <3.9 mmol/L repeat dextrose."
-     },
-     {
-      "a": "Serum insulin & C‑peptide together",
-      "b": "High insulin with low C‑peptide → exogenous insulin overdose; high insulin with high C‑peptide → sulfonylurea or insulinoma."
-     },
-     {
-      "a": "Serum cortisol",
-      "b": "Low cortisol with low glucose → primary adrenal insufficiency; treat with hydrocortisone after glucose correction."
-     },
-     {
-      "a": "Ketone measurement (urine or blood)",
-      "b": "Absent ketones in presence of low glucose suggests hyperinsulinaemia; presence supports starvation or adrenal failure."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification combines glucose level, symptoms and need for assistance; it guides urgency of treatment and monitoring.",
-    "b": [
-     "Symptomatic hypoglycaemia: capillary glucose <3.9 mmol/L (70 mg/dL) with autonomic or neuroglycopenic symptoms.",
-     "Moderate hypoglycaemia: glucose <3.0 mmol/L (54 mg/dL) without seizures; oral glucose usually sufficient.",
-     "Severe hypoglycaemia: glucose <3.0 mmol/L (54 mg/dL) with seizures, loss of consciousness, or requiring assistance; IV dextrose or IM glucagon mandatory.",
-     "Refractory hypoglycaemia: glucose remains <3.0 mmol/L after two adequate dextrose boluses; search for insulin excess, adrenal failure, severe infection.",
-     "Persistent hypoglycaemia: repeated low readings over 24 h despite correction; indicates underlying endocrine or metabolic disorder."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several disorders mimic hypoglycaemia clinically or biochemically; a focused set of clues separates them.",
-    "t": [
-     {
-      "a": "Sepsis‑induced lactic acidosis",
-      "b": "Low glucose with high lactate, fever, tachycardia; ketones usually present; treat infection, give dextrose."
-     },
-     {
-      "a": "Adrenal insufficiency",
-      "b": "Low glucose, hyponatraemia, hyperkalaemia, low cortisol; skin hyperpigmentation possible; give glucocorticoids after glucose."
-     },
-     {
-      "a": "Sulfonylurea toxicity",
-      "b": "Low glucose, high insulin, high C‑peptide; history of sulfonylurea exposure; give dextrose, consider activated charcoal."
-     },
-     {
-      "a": "Exogenous insulin overdose",
-      "b": "Low glucose, high insulin, suppressed C‑peptide; often in diabetic patients with access to insulin; treat with dextrose, consider glucagon."
-     },
-     {
-      "a": "Inborn errors of metabolism (e.g., glycogen storage disease)",
-      "b": "Neonatal/infant hypoglycaemia, hepatomegaly, elevated transaminases, fasting intolerance; enzyme assays or genetic testing required."
-     },
-     {
-      "a": "Alcohol‑induced hypoglycaemia",
-      "b": "History of binge drinking, low glucose, normal/low insulin, elevated lactate; give glucose, monitor for withdrawal."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A systematic approach ensures rapid glucose restoration, identification of cause, and prevention of recurrence while avoiding iatrogenic harm.",
-    "b": [
-     "1. Immediate safety: assess airway, breathing, circulation; place patient supine, give oxygen if needed.",
-     "2. Confirm hypoglycaemia with capillary glucose; if <3.9 mmol/L with symptoms, treat without delay.",
-     "3. Give rapid glucose: oral glucose (tablet, gel, juice) if conscious; if unconscious or no oral route, give IV 10 % dextrose 5 mL/kg bolus.",
-     "5. Re‑measure glucose after 10–15 min; repeat dextrose if still <3.9 mmol/L.",
-     "6. Once stable (≥3.9 mmol/L, symptoms resolved), start a maintenance infusion (e.g., 10 % dextrose 10 mL/kg/hr) to keep glucose >3.9 mmol/L.",
-     "7. Search for cause: review history, medications, infection, endocrine failure, malnutrition, organ dysfunction.",
-     "8. Escalate: call senior, consider ICU transfer if seizures persist, refractory hypoglycaemia, severe acidosis, or need for mechanical ventilation."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Understanding adverse effects and interactions prevents worsening hypoglycaemia and guides safe adjunct therapy.",
-    "b": [
-     "Glucagon may cause nausea, vomiting, and transient tachycardia; if vomiting occurs, secure airway and consider repeat dextrose.",
-     "IV dextrose can precipitate hyperosmolarity; monitor serum sodium and avoid rapid large-volume boluses in renal failure.",
-     "Sulfonylureas increase insulin release; give glucagon or high‑dose dextrose and consider activated charcoal if ingestion <1 h.",
-     "Beta‑blockers mask autonomic signs and blunt gluconeogenesis; treat hypoglycaemia aggressively and avoid relying on symptoms.",
-     "Alcohol impairs hepatic gluconeogenesis; give dextrose and monitor for delayed hypoglycaemia after initial correction."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Persistent or recurrent hypoglycaemia can cause irreversible brain injury; early recognition of complications triggers higher‑level care.",
-    "b": [
-     "Neuroglycopenic seizures or loss of consciousness despite two dextrose boluses → ICU admission, continuous glucose infusion, EEG monitoring.",
-     "Severe metabolic acidosis (pH < 7.30, lactate > 4 mmol/L) indicates tissue hypoxia; treat with dextrose and consider bicarbonate per protocol.",
-     "Refractory hypoglycaemia (glucose <3.0 mmol/L after 30 min of adequate dextrose) suggests hyperinsulinaemia or adrenal insufficiency – request endocrine work‑up.",
-     "Cardiac arrhythmias in patients with underlying heart disease require cardiac monitoring and correction of electrolytes.",
-     "Persistent hypoglycaemia in pregnancy threatens fetal wellbeing; involve obstetrics, consider continuous maternal dextrose infusion, fetal monitoring."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbid conditions modify presentation, laboratory interpretation and therapeutic choices.",
-    "b": [
-     "HIV/TB: opportunistic infections increase glucose utilisation; antiretrovirals (e.g., protease inhibitors) can cause insulin resistance – monitor closely.",
-     "Malnutrition: depleted glycogen stores limit endogenous glucose; give slower dextrose infusions to avoid re‑feeding syndrome.",
-     "Pregnancy: placental glucose transfer doubles fetal demand; treat mother aggressively and monitor fetal heart rate.",
-     "Diabetes on insulin or sulfonylureas: exogenous insulin causes low insulin/C‑peptide ratio; avoid giving additional insulin and use glucagon.",
-     "Herbal remedies (e.g., bitter melon) may potentiate insulin; inquire about traditional medicines.",
-     "Alcoholic liver disease: impaired gluconeogenesis; give dextrose slowly, watch for hypokalaemia.",
-     "Renal failure: reduced insulin clearance; lower insulin doses and avoid high‑dose dextrose boluses that may precipitate fluid overload.",
-     "Elderly: blunted autonomic response, polypharmacy; use lower‑volume dextrose and monitor for cardiac overload."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailoring assessment and therapy to vulnerable populations improves outcomes in low‑resource settings.",
-    "b": [
-     "Children (including neonates): use weight‑based dextrose bolus 2 mL/kg of 10 % dextrose; prefer oral glucose if alert; consider congenital hyperinsulinism – check insulin/C‑peptide.",
-     "Pregnancy: prioritize maternal glucose >3.9 mmol/L; avoid high‑dose glucagon if severe hypotension; involve obstetrics early.",
-     "Elderly: start with smaller dextrose volumes, monitor for fluid overload and cardiac ischemia; review all hypoglycaemia‑inducing drugs.",
-     "People with HIV: screen for opportunistic infections, drug‑drug interactions with antiretrovirals, and adrenal insufficiency.",
-     "Low‑resource settings: if glucometer unavailable, use urine dipstick for glucose, treat empirically with oral glucose or IV dextrose if IV line present, and send blood for laboratory confirmation when possible."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Symptomatic hypoglycaemia: capillary glucose <3.9 mmol/L (70 mg/dL) with neuroglycopenic or autonomic signs.",
-   "Severe hypoglycaemia: glucose <3.0 mmol/L (54 mg/dL) or any neuroglycopenic symptom requiring assistance.",
-   "Moderate hypoglycaemia: glucose 3.0‑3.9 mmol/L (54‑70 mg/dL) with mild autonomic signs.",
-   "High serum insulin suggesting hyperinsulinaemia: >3 µU/mL (≈18 pmol/L) in the presence of low glucose.",
-   "Insulin/C‑peptide ratio >1.0 supports endogenous hyperinsulinaemia (insulinoma, sulfonylurea).",
-   "IV 10 % dextrose 5 mL/kg bolus raises plasma glucose by ~2‑3 mmol/L; repeat if still <3.9 mmol/L.",
-   "Re‑measure capillary glucose 10‑15 minutes after any glucose‑raising intervention.",
-   "Neonatal hypoglycaemia risk factors: maternal diabetes, prematurity, intra‑uterine growth restriction, prolonged fasting.",
-   "In low‑resource settings, malaria, severe infection and malnutrition are common precipitants."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define severe hypoglycaemia and its clinical significance.",
-    "a": "Glucose <3.0 mmol/L (54 mg/dL) or any neuroglycopenic symptom requiring assistance; it predicts risk of seizures, brain injury and death.",
-    "hot": true
-   },
-   {
-    "q": "What is the first bedside step when a patient presents with altered mental status and suspected hypoglycaemia?",
-    "a": "Check a capillary glucose immediately; if <3.9 mmol/L treat as hypoglycaemia while confirming with a second sample.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate exogenous insulin overdose from sulfonylurea toxicity using labs?",
-    "a": "Exogenous insulin: high insulin, low C‑peptide; sulfonylurea: high insulin with high C‑peptide (ratio <1).",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "Why is rapid insulin bolus avoided in a patient with hypoglycaemia?",
-    "a": "It would worsen low glucose and precipitate further neuroglycopenia; insulin should only be given after glucose is corrected."
-   },
-   {
-    "q": "Interpret: glucose 2.8 mmol/L, insulin 6 µU/mL, C‑peptide 0.4 ng/mL.",
-    "a": "Suggests exogenous insulin excess (high insulin, low C‑peptide) – consider insulin overdose or factitious insulin."
-   },
-   {
-    "q": "List three common causes of hypoglycaemia in a non‑diabetic infant in a low‑resource hospital.",
-    "a": "Prolonged fasting, severe infection (malaria, sepsis), inborn error of metabolism."
-   },
-   {
-    "q": "What bedside sign helps you recognise autonomic activation in hypoglycaemia?",
-    "a": "Sweating, tremor, palpitations, hunger – elicited by asking the patient and observing skin moisture and tremor."
-   },
-   {
-    "q": "What is the most likely syndrome in a newborn with omphalocele, macroglossia, organomegaly and hypoglycaemia?",
-    "a": "Beckwith‑Wiedemann syndrome.",
-    "past": true
-   },
-   {
-    "q": "Describe the stepwise management of a patient with hypoglycaemic seizure.",
-    "a": "1) Call for help, secure airway. 2) Give IV 10 % dextrose 5 mL/kg bolus. 3) Re‑measure glucose 10‑15 min. 4) Start continuous dextrose infusion (10 % at 10 mL/kg/hr). 5) Treat underlying cause.",
-    "hot": true
-   },
-   {
-    "q": "Why must you re‑measure glucose after giving oral glucose gel?",
-    "a": "To confirm adequate rise; oral absorption can be delayed or incomplete, especially in vomiting or altered consciousness."
-   },
-   {
-    "q": "What are red‑flag features that mandate urgent referral in an adult with persistent hypoglycaemia?",
-    "a": "Seizures, loss of consciousness, glucose <3.0 mmol/L despite treatment, rising lactate, acidosis, or suspicion of insulinoma."
-   },
-   {
-    "q": "How does HIV infection modify the assessment of hypoglycaemia?",
-    "a": "Opportunistic infections and antiretroviral drugs increase glucose utilization; co‑infection with TB or malaria may confound symptoms."
-   },
-   {
-    "q": "What is the recommended monitoring frequency after initial correction of severe hypoglycaemia?",
-    "a": "Capillary glucose every 10‑15 minutes until stable, then hourly for the next 4‑6 hours."
-   },
-   {
-    "q": "Outline the key history questions for suspected hypoglycaemia.",
-    "a": "Onset and timing of symptoms, recent meals, medication (insulin, sulfonylureas), alcohol, infections, pregnancy, previous episodes, family history of metabolic disease."
-   },
-   {
-    "q": "Why is a low glucose reading in a patient on high-dose steroids not misleading?",
-    "a": "Steroids increase gluconeogenesis; a low reading despite steroids suggests a true pathological cause, not a lab artefact."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 4‑year‑old child with malaria presents with lethargy. Capillary glucose is 3.5 mmol/L. Which is the most appropriate immediate action?",
-    "o": [
-     "Give 50 mL/kg oral glucose solution",
-     "Administer IV 10 % dextrose 5 mL/kg bolus",
-     "Start insulin infusion",
-     "Observe and repeat glucose in 30 minutes"
-    ],
-    "a": 1,
-    "e": "Glucose <3.9 mmol/L with neuroglycopenic signs warrants IV dextrose bolus."
-   },
-   {
-    "q": "Which of the following is NOT a typical autonomic symptom of hypoglycaemia?",
-    "o": [
-     "Confusion",
-     "Hunger",
-     "Tremor",
-     "Palpitations"
-    ],
-    "a": 0,
-    "e": "Confusion is neuroglycopenic, not autonomic."
-   },
-   {
-    "q": "Which condition is most strongly associated with recurrent neonatal hypoglycaemia and macroglossia?",
-    "o": [
-     "Turner syndrome",
-     "Congenital adrenal hyperplasia",
-     "Prader‑Willi syndrome",
-     "Beckwith‑Wiedemann syndrome"
-    ],
-    "a": 3,
-    "e": "Beckwith‑Wiedemann presents with macroglossia, organomegaly and hypoglycaemia.",
-    "past": true
-   },
-   {
-    "q": "A 70‑year‑old on metformin presents with confusion. Glucose is 3.8 mmol/L. Which factor most likely contributes to his low glucose?",
-    "o": [
-     "Renal failure reducing metformin clearance",
-     "Alcohol binge",
-     "Recent vigorous exercise",
-     "All of the above"
-    ],
-    "a": 3,
-    "e": "Renal impairment, alcohol, and exercise all increase metformin‑associated hypoglycaemia risk."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 2‑day‑old term infant, birth weight 4.2 kg, born to a mother with type 1 diabetes. At 12 hours of life the baby is jittery, sweaty and has a glucose of 2.6 mmol/L.",
-    "qs": [
-     {
-      "q": "What is the most likely cause of hypoglycaemia in this infant?",
-      "a": "Hyperinsulinaemia secondary to maternal hyperglycaemia."
-     },
-     {
-      "q": "Outline the immediate management steps.",
-      "a": "Give buccal glucose gel or IV 10 % dextrose 5 mL/kg bolus; re‑measure glucose after 10‑15 min; start continuous dextrose infusion (10 % at 8‑10 mL/kg/hr)."
-     },
-     {
-      "q": "What follow‑up investigations are indicated?",
-      "a": "Monitor glucose hourly for 24 h, check serum insulin and C‑peptide if persistent, screen for congenital hyperinsulinism if episodes recur."
-     }
-    ]
-   },
-   {
-    "v": "A 55‑year‑old farmer with known type 2 diabetes on sulfonylurea presents after a seizure. Capillary glucose is 1.9 mmol/L. He is unconscious, no IV line.",
-    "qs": [
-     {
-      "q": "After glucose is restored, what key laboratory test helps identify the cause?",
-      "a": "Serum C‑peptide; a low level with high insulin points to exogenous insulin, a high level suggests sulfonylurea."
-     },
-     {
-      "q": "List two preventive measures for future episodes.",
-      "a": "Switch from sulfonylurea to a non‑hypoglycaemic agent; educate on regular meals and avoid alcohol."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Using <3.0 mmol/L as the sole diagnostic cut‑off for symptomatic hypoglycaemia; WHO uses <3.9 mmol/L with symptoms.",
-   "Assuming insulin >5 µU/mL always indicates hyperinsulinaemia; the correct threshold is >3 µU/mL in low glucose.",
-   "Giving a 10 % dextrose bolus of 2 mL/kg; the recommended dose is 5 mL/kg.",
-   "Confusing endogenous and exogenous hyperinsulinaemia by not checking C‑peptide; low C‑peptide indicates exogenous insulin.",
-   "Repeating glucose measurement too soon (e.g., after 5 minutes); guideline is 10‑15 minutes.",
-   "Using glucagon in a patient with known adrenal insufficiency without giving steroids; adrenal crisis can worsen.",
-   "Failing to consider malaria or severe infection as precipitating factors in low‑resource settings."
-  ],
-  "exam": [
-   "Define severe hypoglycaemia and its clinical significance. — Glucose <3.0 mmol/L (54 mg/dL) or any neuroglycopenic symptom requiring assistance; it predicts risk of seizures, brain injury and death.",
-   "What is the first bedside step when a patient presents with altered mental status and suspected hypoglycaemia? — Check a capillary glucose immediately; if <3.9 mmol/L treat as hypoglycaemia while confirming with a second sample.",
-   "How do you differentiate exogenous insulin overdose from sulfonylurea toxicity using labs? — Exogenous insulin: high insulin, low C‑peptide; sulfonylurea: high insulin with high C‑peptide (ratio <1).",
-   "Why is rapid insulin bolus avoided in a patient with hypoglycaemia? — It would worsen low glucose and precipitate further neuroglycopenia; insulin should only be given after glucose is corrected.",
-   "Interpret: glucose 2.8 mmol/L, insulin 6 µU/mL, C‑peptide 0.4 ng/mL. — Suggests exogenous insulin excess (high insulin, low C‑peptide) – consider insulin overdose or factitious insulin.",
-   "List three common causes of hypoglycaemia in a non‑diabetic infant in a low‑resource hospital. — Prolonged fasting, severe infection (malaria, sepsis), inborn error of metabolism.",
-   "What bedside sign helps you recognise autonomic activation in hypoglycaemia? — Sweating, tremor, palpitations, hunger – elicited by asking the patient and observing skin moisture and tremor.",
-   "What is the most likely syndrome in a newborn with omphalocele, macroglossia, organomegaly and hypoglycaemia? — Beckwith‑Wiedemann syndrome.",
-   "Describe the stepwise management of a patient with hypoglycaemic seizure. — 1) Call for help, secure airway. 2) Give IV 10 % dextrose 5 mL/kg bolus. 3) Re‑measure glucose 10‑15 min. 4) Start continuous dextrose infusion (10 % at 10 mL/kg/hr). 5) Treat underlying cause.",
-   "Why must you re‑measure glucose after giving oral glucose gel? — To confirm adequate rise; oral absorption can be delayed or incomplete, especially in vomiting or altered consciousness.",
-   "What are red‑flag features that mandate urgent referral in an adult with persistent hypoglycaemia? — Seizures, loss of consciousness, glucose <3.0 mmol/L despite treatment, rising lactate, acidosis, or suspicion of insulinoma.",
-   "How does HIV infection modify the assessment of hypoglycaemia? — Opportunistic infections and antiretroviral drugs increase glucose utilization; co‑infection with TB or malaria may confound symptoms.",
-   "What is the recommended monitoring frequency after initial correction of severe hypoglycaemia? — Capillary glucose every 10‑15 minutes until stable, then hourly for the next 4‑6 hours.",
-   "Outline the key history questions for suspected hypoglycaemia. — Onset and timing of symptoms, recent meals, medication (insulin, sulfonylureas), alcohol, infections, pregnancy, previous episodes, family history of metabolic disease."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-12",
-  "checked": "2026-11-12",
-  "trimmed": 2
- }
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

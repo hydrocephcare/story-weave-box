@@ -1,127 +1,451 @@
 {
  "medical": true,
+ "clinicalScope": "Clostridium species causing toxin-mediated disease in patients in East African and other low-resource hospitals.",
+ "title": "Clostridium species",
  "subject": "Microbiology & immunology",
- "summary": "Clostridium are anaerobic, spore‑forming Gram‑positive rods that cause a spectrum of toxin‑mediated diseases. Recognising the clinical pattern and toxin type guides rapid treatment and prevents fatal outcomes.",
+ "summary": "Clostridium are hardy bacteria that live without oxygen and form spores. They cause disease mainly by releasing toxins that damage nerves, gut, or muscle.",
  "aka": [
-  "Clostridia",
-  "Clostridium spp.",
-  "anaerobic Gram‑positive rods"
+  "Clostridia"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Anaerobic spore-forming Gram-positive rods"
+  },
+  {
+   "a": "Spread",
+   "b": "Spores enter through wounds, food, or the gut"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical syndrome plus toxin detection or culture"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Wound care, antitoxin, antibiotics, and supportive care"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Clostridium species are ubiquitous in soil, gut flora and contaminated wounds. They thrive in low‑oxygen environments and produce potent exotoxins that cause disease ranging from food poisoning to life‑threatening necrotizing infections.",
+   "h": "Classification and overview",
+   "p": "Clostridium are obligate anaerobes that form resistant spores and produce potent exotoxins. Major pathogenic species include C. tetani, C. botulinum, C. perfringens, and C. difficile.",
    "b": [
-    "Obligate anaerobes, form hardy spores",
-    "Gram‑positive rods, often large and rectangular",
-    "Toxin production is the main virulence mechanism"
+    "Obligate anaerobes grow only without oxygen and form heat-resistant spores.",
+    "Gram-positive rods, often large and rectangular with terminal spores.",
+    "Disease is mainly toxin-mediated rather than from direct bacterial invasion.",
+    "Key species: C. tetani causes tetanus; C. botulinum causes botulism.",
+    "C. perfringens causes gas gangrene and food poisoning; C. difficile causes diarrhoea.",
+    "Recognising toxin type guides rapid treatment and prevents fatal outcomes."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Key laboratory traits help differentiate species and predict disease potential.",
+   "h": "Morphology and structure",
+   "p": "These are large Gram-positive rods that may appear drumstick-shaped when terminal spores are present. Spores survive harsh environments for long periods.",
    "b": [
-    "Lecithinase (alpha‑toxin) → gas gangrene (C. perfringens)",
-    "Neurotoxins (botulinum, tetanus) → flaccid or spastic paralysis",
-    "Enterotoxin → food‑borne diarrhoea (C. perfringens, C. difficile)"
+    "Gram-positive cell wall retains crystal violet stain on microscopy.",
+    "Large rectangular rods, often arranged in pairs or short chains.",
+    "Terminal spores give a drumstick appearance on stained smears.",
+    "Spores resist heat, drying, and many disinfectants used in low-resource settings.",
+    "Vegetative cells die rapidly on exposure to oxygen.",
+    "Anaerobic culture media are required to grow the organism."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Infection follows spore ingestion, wound contamination, or overgrowth after antibiotics.",
+   "h": "Virulence factors",
+   "p": "Clostridium disease is driven by secreted exotoxins that act on nerves, tissues, or the intestinal lining. Some species also produce enzymes that spread infection through tissue.",
    "b": [
-    "Ingestion of pre‑formed toxin (botulism) or spores (infant botulism)",
-    "Traumatic wound or surgical site contaminated with soil or feces",
-    "Antibiotic‑induced gut dysbiosis → C. difficile colitis"
+    "Tetanus toxin blocks inhibitory neurotransmitters, causing sustained muscle spasm.",
+    "Botulinum toxin blocks acetylcholine release, causing flaccid paralysis.",
+    "Alpha toxin is a lecithinase that destroys cell membranes in gas gangrene.",
+    "Enterotoxins cause fluid secretion and diarrhoea in food-borne illness.",
+    "C. difficile toxins damage the colonic mucosa and cause pseudomembranes.",
+    "Hyaluronidase and collagenase help bacteria spread through soft tissue."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Clinical syndromes are grouped by toxin type and site of infection.",
+   "h": "Transmission and epidemiology",
+   "p": "Spores are found in soil, animal faeces, and contaminated food. Infection occurs when spores enter wounds, are ingested, or overgrow after antibiotics disrupt normal gut flora.",
    "b": [
-    "Tetanus – tetanospasmin causes lockjaw and generalized spasm",
-    "Botulism – botulinum toxin causes descending flaccid paralysis",
-    "Gas gangrene – alpha‑toxin causes myonecrosis, hemolysis, shock",
-    "Clostridial enteritis – C. perfringens or C. difficile cause diarrhoea, colitis"
+    "Tetanus spores enter through contaminated wounds, especially in unvaccinated people.",
+    "Botulism results from eating preformed toxin in poorly preserved food.",
+    "Gas gangrene follows traumatic or surgical wounds contaminated with soil.",
+    "C. difficile spreads by spores in hospitals and after broad-spectrum antibiotics.",
+    "Neonatal tetanus is common where clean delivery and immunisation are limited.",
+    "Outbreaks occur after mass food exposure in settings with poor cold storage."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Identify the organism or its toxin; clinical picture often precedes lab confirmation.",
+   "h": "Pathogenesis and host response",
+   "p": "Clostridium species are obligate anaerobic, spore-forming Gram-positive rods whose toxins cause disease rather than invasion alone. Spores germinate in low-oxygen tissue and release toxins that damage nerves, membranes or the gut lining.",
    "b": [
-    "History of wound, food exposure, or recent antibiotics",
-    "Typical neurologic signs (spasm vs. flaccid paralysis)",
-    "Rapid progression of tissue necrosis"
+    "Spores enter through wounds, contaminated food or disrupted gut flora and germinate where oxygen is low.",
+    "C. tetani tetanospasmin blocks inhibitory spinal neurons causing sustained muscle contraction and lockjaw.",
+    "C. botulinum toxin blocks acetylcholine release at neuromuscular junctions causing descending flaccid paralysis.",
+    "C. perfringens alpha toxin destroys cell membranes producing gas gangrene with tissue necrosis and crepitus.",
+    "C. difficile toxins injure colonic mucosa causing pseudomembranous colitis and watery diarrhoea.",
+    "Host antibodies neutralise free toxin but cannot reverse toxin already bound to nerves."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Each syndrome follows its toxin: tetanus causes spasm, botulism causes weakness, gas gangrene causes rapidly spreading necrosis, and C. difficile causes diarrhoea. Early recognition matters because progression can be fatal within hours.",
+   "b": [
+    "Tetanus: lockjaw, risus sardonicus, generalised spasms triggered by noise or touch, with preserved consciousness.",
+    "Botulism: bilateral ptosis, diplopia, dysphagia, descending symmetric weakness without sensory loss.",
+    "Gas gangrene: severe pain, bronze skin, bullae, crepitus, fever and rapid shock.",
+    "C. difficile: watery diarrhoea, abdominal cramps, fever and pseudomembranes on endoscopy.",
+    "Food poisoning: abrupt cramps and diarrhoea 6 to 24 hours after eating, usually self-limited.",
+    "Wound contamination may be trivial yet still seed tetanus spores."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis is mainly clinical because cultures grow slowly and toxin assays are often unavailable in low-resource settings. Tests support the syndrome and exclude mimics.",
+   "b": [
+    "Tetanus: clinical diagnosis; wound culture often negative and does not exclude disease.",
+    "Botulism: mouse bioassay detects toxin in serum, stool or food; culture is slow.",
+    "Gas gangrene: Gram stain shows large Gram-positive rods with few leukocytes; culture confirms C. perfringens.",
+    "C. difficile: stool PCR or toxin enzyme immunoassay confirms active toxigenic infection.",
+    "Stool culture alone cannot distinguish carriage from toxin-producing disease.",
+    "Wound swabs may grow Clostridium as contaminants without implying causation."
    ],
    "t": [
     {
-     "a": "Anaerobic culture of wound or stool",
-     "b": "Confirms presence of Clostridium species; growth supports diagnosis when clinical picture fits"
+     "a": "Wound Gram stain and culture",
+     "b": "Supports gas gangrene; negative culture does not exclude tetanus."
     },
     {
-     "a": "Toxin assay (mouse bioassay, ELISA)",
-     "b": "Detects tetanospasmin, botulinum toxin, or C. difficile toxin; positive result confirms toxin‑mediated disease"
+     "a": "Stool toxin test or PCR",
+     "b": "Confirms C. difficile diarrhoea; positive result means toxin-producing organism present."
     },
     {
-     "a": "Imaging (CT/MRI of affected limb)",
-     "b": "Shows gas in soft tissues, guiding urgent surgical debridement; if unavailable, rely on bedside ultrasound or plain X‑ray"
+     "a": "Mouse bioassay",
+     "b": "Detects botulinum toxin; positive confirms botulism but is rarely available."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Early antitoxin, antibiotics, and source control are essential; supportive care prevents complications.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Management combines wound care, antitoxin or immunoglobulin, supportive care and antibiotics chosen for anaerobic coverage. Antitoxin neutralises only unbound toxin, so early administration is critical.",
    "b": [
-    "Tetanus – Human tetanus immune globulin (HTIG) neutralises unbound toxin; metronidazole preferred antibiotic; wound debridement",
-    "Botulism – Botulism antitoxin (equine‑derived) stops progression; supportive ventilation; antibiotics only for wound botulism",
-    "Gas gangrene – High‑dose penicillin + clindamycin (inhibits toxin synthesis); emergent surgical debridement; hyperbaric O₂ if available",
-    "C. difficile – Oral vancomycin or fidaxomicin; stop inciting antibiotics; consider fecal microbiota transplant for recurrent disease"
+    "Tetanus: human tetanus immunoglobulin, wound debridement, metronidazole or penicillin, airway and spasm control.",
+    "Botulism: botulinum antitoxin early, intensive supportive care and ventilation if respiratory muscles fail.",
+    "Gas gangrene: urgent surgical debridement, penicillin plus clindamycin, treat shock and assess for amputation.",
+    "C. difficile: stop the inciting antibiotic; oral vancomycin or fidaxomicin; metronidazole only if others unavailable.",
+    "Clindamycin suppresses toxin production and is useful in gas gangrene.",
+    "Penicillin G has reliable activity against Clostridium but resistance can occur in C. difficile."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on toxin mechanisms, clinical clues, and urgent management steps.",
+   "h": "Resistance",
+   "p": "Clostridium species survive harsh conditions by forming spores and resist many antibiotics through intrinsic mechanisms. Resistance patterns guide empiric therapy in low-resource settings.",
    "b": [
-    "Tetanus: trismus → spastic paralysis; give HTIG before antibiotics",
-    "Botulism: descending weakness, dry mouth; antitoxin within 24 h improves outcome",
-    "Gas gangrene: pain out of proportion, crepitus; immediate surgery + penicillin + clindamycin"
+    "Spores resist heat, drying and many disinfectants, persisting in soil for years.",
+    "C. perfringens is intrinsically resistant to many aminoglycosides.",
+    "C. difficile resists routine alcohol-based hand rubs; sporicidal agents are needed.",
+    "Beta-lactamase production can reduce penicillin effectiveness in some strains.",
+    "Metronidazole remains first-line for C. difficile; resistance is uncommon.",
+    "Penicillin G is drug of choice for C. tetani and C. perfringens infections."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention targets spores, wounds, food hygiene and immunisation. Public health measures reduce community exposure and outbreaks.",
+   "b": [
+    "Primary: clean wound care, safe burial, food cooking and water sanitation reduce spore exposure.",
+    "Secondary: early wound debridement and antitoxin after suspected tetanus exposure prevent disease.",
+    "Tertiary: rehabilitation and respiratory support reduce disability after tetanus or botulism.",
+    "Vaccination: tetanus toxoid in childhood and antenatal schedules prevents neonatal tetanus.",
+    "Screening: no routine screening; test symptomatic patients with compatible toxin syndromes.",
+    "Public health: investigate food-borne outbreaks, ensure safe injection practices and monitor antimicrobial use."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Toxin-mediated disease can cause paralysis, tissue destruction and death. Early recognition limits severe outcomes.",
+   "b": [
+    "Tetanus causes rigid spasms, fractures, autonomic instability and aspiration pneumonia.",
+    "Botulism causes descending flaccid paralysis and respiratory failure requiring ventilation.",
+    "Gas gangrene causes rapid necrosis, sepsis, limb loss and death within hours.",
+    "C. difficile causes pseudomembranous colitis, toxic megacolon and death.",
+    "Food poisoning causes dehydration and electrolyte disturbance, rarely fatal.",
+    "Wound contamination can lead to myonecrosis and systemic inflammatory response."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about wounds, injections, food intake and immunisation. Examine for paralysis, rigidity, crepitus and abdominal signs.",
+   "b": [
+    "History: wound type, tetanus immunisation status, recent injections and suspect food.",
+    "Examination: trismus, risus sardonicus, descending paralysis, crepitus and abdominal tenderness.",
+    "Investigations: wound culture, stool toxin testing and blood gases; cultures may be negative.",
+    "Diagnosis is clinical; do not delay antitoxin awaiting culture results.",
+    "Management: wound debridement, antitoxin, antibiotics and supportive care including ventilation.",
+    "Differentials: strychnine poisoning, rabies, Guillain-Barre syndrome and myasthenia gravis."
+   ],
+   "t": [
+    {
+     "a": "Wound culture",
+     "b": "Grows Clostridium; negative culture does not exclude clinical tetanus."
+    },
+    {
+     "a": "Stool toxin assay",
+     "b": "Detects C. difficile toxins; supports diagnosis of antibiotic-associated diarrhoea."
+    },
+    {
+     "a": "Tetanus immunisation history",
+     "b": "Incomplete vaccination increases risk; guides post-exposure prophylaxis."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly spreading wound necrosis with systemic toxicity (gas gangrene)",
-  "New onset generalized muscle spasms after a dirty wound (tetanus)",
-  "Descending flaccid paralysis with bulbar involvement (botulism)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why are Clostridium spores important in clinical practice?",
-   "a": "Spores survive heat and oxygen, allowing infection after trauma or ingestion and making sterilisation difficult."
+   "q": "What is Clostridium?",
+   "a": "Anaerobic spore-forming Gram-positive rods that cause disease mainly through toxins."
   },
   {
-   "q": "Can antibiotics worsen clostridial disease?",
-   "a": "Some antibiotics (e.g., broad‑spectrum β‑lactams) can cause gut dysbiosis, predisposing to C. difficile overgrowth."
+   "q": "Which Clostridium causes tetanus?",
+   "a": "Clostridium tetani produces tetanospasmin causing spastic paralysis."
   },
   {
-   "q": "Is intravenous immunoglobulin useful for tetanus?",
-   "a": "No; Clostridium‑specific IVIG does not improve outcomes once spasms have begun."
+   "q": "Which Clostridium causes botulism?",
+   "a": "Clostridium botulinum produces botulinum toxin causing flaccid paralysis."
   }
  ],
  "exam": [
-  "Describe the mechanism of action of tetanospasmin and its clinical manifestations.",
-  "List the immediate management steps for a patient with suspected gas gangrene.",
-  "Explain how you would differentiate botulism from myasthenia gravis in a bedside exam."
+  "What distinguishes tetanus from other causes of trismus? — History of wound contamination, painful muscle spasms, risus sardonicus, opisthotonos, no sensory loss, normal consciousness.",
+  "Why is wound culture not required to diagnose tetanus? — Diagnosis is clinical; Clostridium tetani is often not cultured from the wound.",
+  "What is the role of Clostridium-specific intravenous immunoglobulin once spasm has started? — No benefit once spasm has started.",
+  "What examination finding suggests gas gangrene? — Crepitus from gas in tissues, with severe pain and rapid wound deterioration.",
+  "Which Clostridium species causes pseudomembranous colitis after antibiotics? — Clostridium difficile, toxin-mediated diarrhoea.",
+  "How does botulism differ from tetanus in muscle tone? — Botulism causes descending flaccid paralysis; tetanus causes spastic rigidity and spasms.",
+  "What toxin causes gas gangrene in Clostridium perfringens? — Alpha-toxin (lecithinase) causes tissue destruction and gas formation.",
+  "Which food-borne illness is linked to Clostridium perfringens enterotoxin? — Acute watery diarrhoea after inadequately reheated cooked meat.",
+  "What is the key feature of Clostridium as an organism? — Obligate anaerobe, spore-forming, Gram-positive rod, toxin-mediated disease.",
+  "Why is early recognition of Clostridium toxin syndromes important? — Rapid supportive care and antitoxin where available prevent fatal outcomes."
+ ],
+ "mcqs": [
+  {
+   "q": "A 10-year-old child in a rural hospital has progressive jaw stiffness and painful muscle spasms after stepping on a nail. Wound culture grows no organism. Which finding best supports the diagnosis?",
+   "o": [
+    "Positive wound culture for Clostridium tetani",
+    "Presence of trismus and risus sardonicus",
+    "High white cell count with neutrophilia",
+    "Positive blood culture",
+    "Gram stain showing spores in wound exudate"
+   ],
+   "a": 1,
+   "e": "Tetanus is clinical; trismus and risus sardonicus show spastic paralysis from tetanospasmin. Culture is often negative and does not exclude diagnosis. Blood culture and Gram stain are not diagnostic."
+  },
+  {
+   "q": "A patient with an infected compound fracture develops severe pain, bronze skin discoloration and crepitus. Which organism is most likely?",
+   "o": [
+    "Clostridium tetani",
+    "Clostridium perfringens",
+    "Clostridium botulinum",
+    "Clostridium difficile",
+    "Staphylococcus aureus"
+   ],
+   "a": 1,
+   "e": "Gas gangrene from C. perfringens causes pain, bronze discoloration and crepitus via alpha-toxin. C. tetani causes spasm, C. botulinum causes flaccid paralysis, C. difficile causes diarrhoea."
+  },
+  {
+   "q": "An infant presents with constipation, poor feeding and descending flaccid paralysis after eating honey. Which mechanism explains this?",
+   "o": [
+    "Neurotoxin blocking inhibitory spinal interneurons",
+    "Preformed neurotoxin blocking acetylcholine release at neuromuscular junction",
+    "Enterotoxin causing secretory diarrhoea",
+    "Alpha-toxin causing tissue necrosis and gas",
+    "Spore germination in the gut with local toxin production"
+   ],
+   "a": 1,
+   "e": "Infant botulism results from preformed botulinum toxin blocking acetylcholine release, causing descending flaccid paralysis. C. tetani blocks inhibitory interneurons. C. perfringens alpha-toxin causes necrosis."
+  },
+  {
+   "q": "A patient with diarrhoea after clindamycin has watery stools and abdominal cramps. Which investigation is most useful?",
+   "o": [
+    "Stool culture for Clostridium perfringens",
+    "Stool assay for Clostridium difficile toxins",
+    "Blood culture",
+    "Abdominal ultrasound",
+    "Wound swab Gram stain"
+   ],
+   "a": 1,
+   "e": "Antibiotic-associated diarrhoea suggests C. difficile infection; stool toxin testing confirms it. C. perfringens food poisoning is usually self-limiting and not linked to clindamycin."
+  },
+  {
+   "q": "A trauma patient has crepitus in a contaminated wound. Which statement about clostridial gas gangrene is correct?",
+   "o": [
+    "Intravenous immunoglobulin is effective once spasm starts",
+    "Wound culture must be positive to diagnose",
+    "Crepitus suggests gas-producing organisms",
+    "It is primarily an enterotoxin-mediated diarrhoeal illness",
+    "It causes descending flaccid paralysis"
+   ],
+   "a": 2,
+   "e": "Crepitus indicates gas in tissues from gas-producing organisms such as Clostridium. Immunoglobulin is not beneficial once tetanic spasm has started. Culture may be negative. Enterotoxin and flaccid paralysis describe other clostridial diseases."
+  },
+  {
+   "q": "Which feature distinguishes Clostridium tetani from Clostridium botulinum clinically?",
+   "o": [
+    "Tetanus causes flaccid paralysis; botulism causes spastic paralysis",
+    "Tetanus causes spastic paralysis; botulism causes flaccid paralysis",
+    "Both cause descending paralysis",
+    "Both cause ascending paralysis",
+    "Tetanus causes diarrhoea; botulism causes wound necrosis"
+   ],
+   "a": 1,
+   "e": "Tetanus toxin causes spastic paralysis with trismus and spasms. Botulinum toxin causes flaccid paralysis with diplopia and dysphagia. Neither primarily causes diarrhoea or wound necrosis."
+  },
+  {
+   "q": "A 28-year-old man has trismus, risus sardonicus and painful spasms after a foot puncture wound. Wound culture grows no Clostridium tetani. Which statement about diagnosis is correct?",
+   "o": [
+    "Tetanus is excluded because culture is negative",
+    "Tetanus is excluded because Gram stain is negative",
+    "Tetanus can still be diagnosed clinically despite negative culture",
+    "Tetanus requires positive blood culture for confirmation",
+    "Tetanus requires positive serology for confirmation"
+   ],
+   "a": 2,
+   "e": "Tetanus is clinical; negative wound culture does not exclude it. Positive culture is not required, and blood culture or serology is not standard confirmation."
+  },
+  {
+   "q": "A 6-year-old child has descending flaccid paralysis, ptosis and diplopia after eating home-canned vegetables. Vital capacity is falling. Which management is most appropriate?",
+   "o": [
+    "Give antitoxin only after paralysis resolves",
+    "Start antitoxin immediately and support ventilation",
+    "Give antibiotics alone",
+    "Observe without antitoxin",
+    "Give tetanus immunoglobulin instead"
+   ],
+   "a": 1,
+   "e": "Botulism needs prompt antitoxin before symptoms worsen plus respiratory support. Antibiotics do not reverse toxin, and tetanus immunoglobulin is for tetanus, not botulism."
+  },
+  {
+   "q": "A patient with gas gangrene from Clostridium perfringens has severe pain, bronze skin and crepitus. Which treatment is essential alongside antibiotics?",
+   "o": [
+    "Observation alone",
+    "Urgent surgical debridement",
+    "Antitoxin alone",
+    "Drainage only if abscess forms",
+    "Hyperbaric oxygen alone"
+   ],
+   "a": 1,
+   "e": "Gas gangrene requires urgent surgical removal of dead tissue with antibiotics. Antitoxin is not standard, drainage alone is insufficient, and hyperbaric oxygen is adjunctive, not sole treatment."
+  },
+  {
+   "q": "A 70-year-old woman on clindamycin develops watery diarrhoea and abdominal pain. Which complication of Clostridium difficile infection is most dangerous?",
+   "o": [
+    "Mild self-limiting diarrhoea",
+    "Toxic megacolon",
+    "Constipation",
+    "Weight loss",
+    "Anaemia"
+   ],
+   "a": 1,
+   "e": "Toxic megacolon is a life-threatening complication of severe C. difficile infection. Mild diarrhoea, constipation, weight loss and anaemia are not the key dangerous complication."
+  },
+  {
+   "q": "A 30-year-old pregnant woman has food-borne diarrhoea suspected to be Clostridium perfringens enterotoxin. Which group needs careful assessment?",
+   "o": [
+    "Only elderly patients",
+    "Pregnant women and young children",
+    "Only immunocompromised patients",
+    "Only men",
+    "Only adolescents"
+   ],
+   "a": 1,
+   "e": "Pregnant women and young children are special groups needing careful assessment and management. The condition is not limited to elderly, immunocompromised, male or adolescent patients."
+  },
+  {
+   "q": "A 45-year-old diabetic has a perineal infection with fever, tachycardia and crepitus. Which Clostridium-associated syndrome fits best?",
+   "o": [
+    "Tetanus",
+    "Botulism",
+    "Food poisoning",
+    "Necrotising fasciitis or gas gangrene",
+    "Pseudomembranous colitis"
+   ],
+   "a": 3,
+   "e": "Crepitus in a diabetic perineal infection suggests gas gangrene or necrotising fasciitis with Clostridium. Tetanus causes spasm, botulism causes flaccid paralysis, and C. difficile causes colitis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient has a dirty wound and develops painful muscle spasms and lockjaw. Name the organism, toxin and clinical syndrome.",
+   "marks": 5,
+   "answer": "Clostridium tetani produces tetanospasmin, a neurotoxin that blocks inhibitory neurotransmission in the spinal cord. The syndrome is tetanus, causing trismus, risus sardonicus, opisthotonos and generalised spasms."
+  },
+  {
+   "q": "A patient with an abdominal wound develops severe pain, bronze skin discolouration and crepitus. Name the likely organism and toxin.",
+   "marks": 5,
+   "answer": "Clostridium perfringens produces alpha toxin (lecithinase), causing tissue necrosis and gas formation. The syndrome is clostridial myonecrosis (gas gangrene)."
+  },
+  {
+   "q": "An infant develops constipation, poor feeding and floppy limbs after honey exposure. Name the syndrome and toxin mechanism.",
+   "marks": 5,
+   "answer": "Infant botulism results from Clostridium botulinum spores colonising the gut and producing botulinum toxin, which blocks acetylcholine release at the neuromuscular junction, causing flaccid paralysis."
+  },
+  {
+   "q": "A patient on clindamycin develops watery diarrhoea and abdominal pain. Name the organism, toxin and confirmatory test.",
+   "marks": 5,
+   "answer": "Clostridium difficile produces toxins A and B causing pseudomembranous colitis. Confirm by stool toxin assay or nucleic acid amplification test for toxin genes."
+  },
+  {
+   "q": "List four clinical features of generalised tetanus.",
+   "marks": 5,
+   "answer": "Trismus, risus sardonicus, opisthotonos, generalised painful spasms, autonomic instability and fever."
+  },
+  {
+   "q": "Name two wound features that increase risk of tetanus.",
+   "marks": 5,
+   "answer": "Puncture wounds and wounds contaminated with soil, manure or devitalised tissue."
+  },
+  {
+   "q": "State two key differences between botulism and tetanus.",
+   "marks": 5,
+   "answer": "Botulism causes flaccid paralysis from blocked acetylcholine release; tetanus causes spastic paralysis from blocked inhibitory neurotransmission. Botulism often affects cranial nerves early; tetanus often starts with trismus."
+  },
+  {
+   "q": "Name two measures to prevent Clostridium difficile spread in a low-resource ward.",
+   "marks": 5,
+   "answer": "Isolate the patient and use soap and water for hand hygiene because alcohol does not kill spores; clean surfaces with chlorine-based disinfectant."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe tetanus under the headings: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Clostridium tetani is an anaerobic spore-forming Gram-positive rod. Spores enter the body through contaminated wounds, especially puncture wounds, burns, compound fractures and wounds with soil or devitalised tissue. Neonatal tetanus follows infection of the umbilical stump, often from unhygienic cutting or dressing. **Mechanism (4 marks)** The organism produces tetanospasmin, which binds presynaptic neurons and travels retrograde to the spinal cord. It blocks release of inhibitory neurotransmitters such as glycine and GABA, causing unopposed motor neuron activity and sustained muscle contraction. **Clinical features (4 marks)** Incubation is usually 3 to 21 days. Early features include trismus, risus sardonicus, dysphagia and neck stiffness. Later, painful generalised spasms occur, sometimes triggered by noise or touch, with opisthotonos. Autonomic instability may cause fever, sweating and blood pressure changes. Consciousness is usually preserved. **Investigations (4 marks)** Diagnosis is clinical; wound culture is often negative and a negative culture does not exclude tetanus. There is no reliable rapid blood test for toxin. Look for an entry wound and assess immunisation history. **Management (4 marks)** Clean and debride the wound. Give tetanus immunoglobulin and a tetanus toxoid-containing vaccine. Support airway, breathing and circulation; control spasms with benzodiazepines and manage autonomic instability. Treat secondary infection with antibiotics such as metronidazole or penicillin. Clostridium-specific intravenous immunoglobulin is of no benefit once spasm has started. **Complications (4 marks)** Complications include airway obstruction, aspiration pneumonia, fractures or vertebral compression from spasms, respiratory failure, autonomic dysfunction, deep vein thrombosis and death."
+  },
+  {
+   "q": "Describe clostridial myonecrosis under the headings: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Clostridium perfringens is the commonest cause. Other species include Clostridium septicum and Clostridium novyi. Infection follows traumatic, surgical or injection wounds, particularly with devitalised tissue, and may occur spontaneously in patients with bowel malignancy or immunosuppression. **Mechanism (4 marks)** Alpha toxin (lecithinase) destroys cell membranes and causes tissue necrosis. Other toxins cause haemolysis and tissue destruction. Fermentation of tissue produces gas within muscle, leading to myonecrosis and rapid spread along fascial planes. **Clinical features (4 marks)** Features include severe pain out of proportion to wound appearance, bronze or dark skin discolouration, swelling, crepitus, fever, tachycardia and hypotension. The patient may become rapidly septic with multi-organ failure. **Investigations (4 marks)** Diagnosis is clinical and surgical. Gram stain of wound exudate shows large Gram-positive rods without neutrophils. X-ray or CT may show gas in soft tissues. Wound culture may grow Clostridium species but should not delay treatment. **Management (4 marks)** Immediate surgical debridement is life-saving and may require amputation. Give broad-spectrum antibiotics including penicillin and clindamycin. Support resuscitation with fluids, oxygen and intensive care. Hyperbaric oxygen may be considered where available but must not delay surgery. **Complications (4 marks)** Complications include septic shock, renal failure, limb loss, extensive tissue sloughing and high mortality, especially with delayed debridement."
+  }
  ],
  "related": [
-  "Clostridioides difficile infection",
-  "Anaerobic wound infections",
-  "Neurotoxins",
-  "Sepsis",
-  "Antibiotic‑associated diarrhea",
-  "Hyperbaric oxygen therapy"
+  "Tetanus",
+  "Botulism",
+  "Gas gangrene",
+  "Clostridium difficile infection",
+  "Food poisoning",
+  "Anaerobic infections",
+  "Wound management",
+  "Antitoxin therapy"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

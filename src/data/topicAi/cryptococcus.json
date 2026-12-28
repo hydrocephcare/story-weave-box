@@ -1,125 +1,431 @@
 {
  "medical": true,
+ "clinicalScope": "Cryptococcus neoformans infection causing meningitis in adults with advanced HIV in East African and low-resource hospitals",
+ "title": "Cryptococcus neoformans",
  "subject": "Microbiology & immunology",
- "summary": "Cryptococcus is an encapsulated yeast found in pigeon droppings that causes life‑threatening meningitis, especially in immunocompromised hosts. Recognising its capsule and using targeted antifungal therapy are key to saving lives.",
+ "summary": "Cryptococcus is a fungus found in soil and bird droppings that can cause meningitis, especially in people with advanced HIV. Technically, Cryptococcus neoformans is an encapsulated yeast that spreads through inhaled spores and infects the central nervous system when cell-mediated immunity is weak.",
  "aka": [
-  "Cryptococcus neoformans",
-  "Filobasidiella neoformans"
+  "Cryptococcal meningitis",
+  "Cryptococcosis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Cryptococcus neoformans, an encapsulated yeast"
+  },
+  {
+   "a": "Spread",
+   "b": "Inhalation of spores from soil or bird droppings"
+  },
+  {
+   "a": "Key test",
+   "b": "CSF cryptococcal antigen or India ink stain"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Amphotericin B with flucytosine, then fluconazole"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Cryptococcus is a basidiomycetous yeast with a thick polysaccharide capsule that protects it from host immunity. Infection occurs after inhalation of aerosolised yeast from the environment, most often pigeon droppings.",
+   "h": "Classification and overview",
+   "p": "Cryptococcus neoformans is an encapsulated yeast in the fungal kingdom. It causes cryptococcosis, most often meningitis in immunocompromised adults.",
    "b": [
-    "Encapsulated yeast, 5–10 µm, reproduces by budding",
-    "Capsule is the main virulence factor",
-    "Found worldwide; especially common in urban areas with pigeons"
+    "Belongs to the order Tremellales and family Tremellaceae",
+    "Two main species cause human disease: C. neoformans and C. gattii",
+    "C. neoformans variety grubii is the commonest cause of AIDS-associated meningitis",
+    "C. gattii can infect immunocompetent people and is linked to certain trees",
+    "In East Africa, cryptococcal meningitis is a leading cause of adult HIV-related meningitis",
+    "Disease ranges from asymptomatic pulmonary infection to fatal meningoencephalitis"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The capsule stains with India ink, creating a clear halo, and is also highlighted by mucicarmine. The yeast is urease‑positive and grows on Sabouraud agar at 30–37 °C.",
+   "h": "Morphology and structure",
+   "p": "The organism is a round to oval yeast that reproduces by budding. Its defining feature is a thick polysaccharide capsule surrounding the cell wall.",
    "b": [
-    "India ink: capsule halo in CSF",
-    "Urease positive: helps differentiate from Candida",
-    "Growth at 37 °C: indicates pathogenic potential"
+    "Cells measure about 4 to 20 micrometres in diameter",
+    "The capsule is made of glucuronoxylomannan and is poorly stained by Gram stain",
+    "India ink stains the background black, leaving the capsule as a clear halo",
+    "Melanin in the cell wall gives colonies a brown colour on bird-seed agar",
+    "It grows at 37 degrees Celsius, unlike many environmental fungi",
+    "Budding yeast forms are seen in tissue and cerebrospinal fluid"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Spores or desiccated yeast are inhaled from contaminated soil or pigeon droppings. In the lungs they transform into budding yeast, can disseminate hematogenously, and cross the blood‑brain barrier to cause meningitis.",
+   "h": "Virulence factors",
+   "p": "The polysaccharide capsule and melanin are the main factors that allow survival in the host. They impair phagocytosis and protect against oxidative killing.",
    "b": [
-    "Inhalation → pulmonary colonisation",
-    "Hematogenous spread → CNS, skin, bone",
-    "Capsule prevents phagocytosis"
+    "The capsule prevents phagocytosis by macrophages and neutrophils",
+    "Capsular shedding into serum and cerebrospinal fluid aids antigen detection",
+    "Melanin protects the yeast from reactive oxygen species produced by immune cells",
+    "Urease production may help invasion across the blood-brain barrier",
+    "Phenoloxidase activity contributes to brown pigment and tissue damage",
+    "Growth at body temperature enables systemic infection from the lungs"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Cryptococcal meningitis is the classic presentation, but pulmonary nodules, skin lesions, and disseminated disease occur, especially in HIV/AIDS, organ transplant, or steroid‑treated patients.",
+   "h": "Transmission and epidemiology",
+   "p": "Infection is acquired by inhaling environmental spores or desiccated yeast cells. Person-to-person spread does not occur.",
    "b": [
-    "Meningitis: headache, fever, neck stiffness, altered mental status",
-    "Pulmonary: cough, nodules, cavitation, often asymptomatic",
-    "Skin: papules, ulcers, may mimic molluscum"
+    "Sources include soil contaminated with bird droppings, especially pigeon excreta",
+    "Inhaled particles lodge in the alveoli and may disseminate through blood",
+    "Advanced HIV with CD4 below 100 cells per microlitre is the major risk factor",
+    "Other risks include organ transplantation, corticosteroids and other T-cell defects",
+    "Cryptococcal meningitis is common in sub-Saharan Africa and other low-resource settings",
+    "Latent infection can reactivate when immunity falls"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Combine clinical suspicion with laboratory tests that detect the capsule or fungal DNA. In low‑resource settings, India ink and cryptococcal antigen (CrAg) lateral flow assay are most useful.",
+   "h": "Pathogenesis and host response",
+   "p": "Cryptococcus neoformans is an environmental yeast found in soil and bird droppings. Inhaled spores reach the lungs, then spread through blood to the brain, especially when CD4 T-cell immunity is low.",
    "b": [
-    "CSF India ink: rapid, inexpensive, shows capsule",
-    "Serum/CSF CrAg LFA: high sensitivity, works on whole blood",
-    "Culture on Sabouraud agar: confirms species, but slower"
+    "Yeast inhaled from soil or bird droppings enters the lungs and causes mild or no respiratory symptoms.",
+    "Thick polysaccharide capsule prevents phagocytosis and killing by alveolar macrophages.",
+    "Yeast enters the bloodstream and crosses into the central nervous system.",
+    "Capsular polysaccharide released into cerebrospinal fluid can be detected by antigen testing.",
+    "Low CD4 count permits uncontrolled fungal growth in meninges and brain tissue.",
+    "Inflammation produces raised intracranial pressure, headache and meningismus."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Disease usually presents as subacute meningitis in advanced HIV, but may also cause pneumonia or skin lesions. Symptoms develop over days to weeks rather than suddenly.",
+   "b": [
+    "Headache, fever, nausea, vomiting and altered consciousness over days to weeks.",
+    "Neck stiffness, photophobia and focal cranial nerve palsies may be present.",
+    "Papilloedema indicates raised intracranial pressure from meningeal inflammation.",
+    "Pulmonary infection can cause cough, shortness of breath and lung infiltrates.",
+    "Skin lesions may appear as umbilicated papules resembling molluscum contagiosum.",
+    "Mental status changes range from confusion to coma in advanced disease."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis rests on cerebrospinal fluid studies and cryptococcal antigen testing. Opening pressure and India ink are key bedside and laboratory measures.",
+   "b": [
+    "Lumbar puncture measures opening pressure and collects fluid for cell count, protein, glucose and culture.",
+    "CSF cryptococcal antigen is highly sensitive and positive in most cases of meningitis.",
+    "India ink shows encapsulated yeast directly under the microscope but is less sensitive than antigen.",
+    "CSF white cell count is often low, especially in advanced HIV, despite active infection.",
+    "CSF protein is raised and glucose is often low relative to blood glucose.",
+    "Blood cryptococcal antigen can detect disseminated disease before lumbar puncture."
    ],
    "t": [
     {
+     "a": "CSF opening pressure",
+     "b": "High pressure supports cryptococcal meningitis and guides need for pressure management."
+    },
+    {
+     "a": "CSF cryptococcal antigen",
+     "b": "Positive result indicates active central nervous system infection."
+    },
+    {
      "a": "India ink microscopy",
-     "b": "Does CSF contain encapsulated yeast? Positive halo confirms Cryptococcus; negative does not rule out early infection"
+     "b": "Encapsulated yeast visible; negative does not exclude disease."
     },
     {
-     "a": "Cryptococcal antigen lateral flow assay",
-     "b": "Is capsular polysaccharide present in serum/CSF? Positive = infection; quantitative titers help monitor response"
-    },
-    {
-     "a": "CSF opening pressure measurement",
-     "b": "Is intracranial pressure elevated? >250 mmH₂O suggests need for therapeutic lumbar puncture"
+     "a": "CSF culture",
+     "b": "Growth of Cryptococcus confirms diagnosis and allows species identification."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Induction therapy uses amphotericin B plus flucytosine to rapidly clear organisms, followed by consolidation with fluconazole. Manage raised intracranial pressure with serial lumbar punctures.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Treatment uses induction antifungal therapy followed by consolidation and maintenance to prevent relapse. Amphotericin B with flucytosine is standard where available; fluconazole is used when these are unavailable.",
    "b": [
-    "Amphotericin B: fungicidal, penetrates CNS, but nephrotoxic – monitor renal function",
-    "Flucytosine: synergistic, avoid in severe bone‑marrow suppression",
-    "Fluconazole: oral, good CNS levels, used for maintenance",
-    "Therapeutic LPs: relieve pressure, improve outcomes"
+    "Liposomal amphotericin B plus flucytosine for two weeks is preferred induction therapy when available.",
+    "Amphotericin B binds fungal ergosterol and causes fungal cell membrane damage.",
+    "Flucytosine inhibits fungal DNA and RNA synthesis and synergises with amphotericin B.",
+    "Fluconazole is used for consolidation and maintenance and penetrates cerebrospinal fluid well.",
+    "Monitor renal function and electrolytes during amphotericin B therapy.",
+    "Monitor liver enzymes and blood counts during flucytosine therapy."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the capsule’s diagnostic clues, the importance of CrAg testing, and the three‑phase antifungal regimen. Remember to assess and treat intracranial hypertension.",
+   "h": "Resistance",
+   "p": "Cryptococcus neoformans shows increasing azole resistance in sub‑Saharan Africa due to widespread fluconazole prophylaxis and agricultural use.",
    "b": [
-    "India ink and CrAg are complementary; CrAg remains positive after treatment",
-    "High opening pressure (>250 mmH₂O) mandates repeated lumbar puncture",
-    "Flucytosine contraindicated in renal failure; use fluconazole alone if amphotericin unavailable"
+    "Environmental isolates often harbor ERG11 mutations reducing fluconazole binding, leading to treatment failure in meningitis patients.",
+    "Cross‑resistance to voriconazole occurs when efflux pump genes such as AFR1 are over‑expressed in clinical strains.",
+    "Amphotericin B retains activity, but nephrotoxicity limits use in low‑resource settings without monitoring.",
+    "Resistance monitoring relies on broth microdilution MICs; a minimum inhibitory concentration of 16 µg/mL indicates fluconazole resistance.",
+    "Laboratory capacity for susceptibility testing is scarce; empirical therapy must consider local resistance patterns when available."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Primary prevention limits exposure; secondary measures detect early infection; tertiary actions reduce morbidity in HIV‑positive patients.",
+   "b": [
+    "Avoidance of pigeon droppings and decaying wood reduces inhalation of encapsulated yeast spores in rural communities.",
+    "Screen HIV patients with CD4 < 100 cells/µL for cryptococcal antigen using lateral flow assay on serum.",
+    "Positive antigen prompts pre‑emptive fluconazole to prevent meningitis, constituting secondary prevention.",
+    "After meningitis, secondary prophylaxis with fluconazole for at least one year prevents relapse, a tertiary measure.",
+    "Public health programs should integrate cryptococcal antigen screening into existing HIV care bundles and ensure drug supply chains."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Untreated or delayed treatment of cryptococcal meningitis leads to severe neurologic and systemic sequelae.",
+   "b": [
+    "Raised intracranial pressure causes papilledema, visual loss, and can be fatal if not drained by lumbar puncture.",
+    "Cryptococcal IRIS (immune reconstitution inflammatory syndrome) may worsen neurologic deficits after antiretroviral initiation.",
+    "Disseminated infection can involve skin, lungs, and bone, presenting as nodular lesions or osteomyelitis.",
+    "Chronic meningitis may result in hydrocephalus requiring shunt placement in resource‑limited hospitals.",
+    "Renal impairment from amphotericin B may limit its use, increasing reliance on less effective azoles."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Focused history and targeted neuro‑examination guide timely diagnosis of cryptococcal meningitis in low‑resource settings.",
+   "b": [
+    "Ask about HIV status, CD4 count, recent pigeon exposure, and new persistent headache lasting > 2 weeks.",
+    "Assess for meningismus: neck flexion causes resistance, and Brudzinski sign elicits involuntary hip flexion.",
+    "Check for papilledema with direct ophthalmoscopy; presence suggests raised intracranial pressure.",
+    "Perform fundoscopic exam for cryptococcal retinal lesions (choroiditis) in advanced disease.",
+    "If lumbar puncture is safe, measure opening pressure; pressures > 250 mm H₂O indicate need for therapeutic drainage."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Acute severe headache with fever and neck stiffness",
-  "Rapidly declining mental status",
-  "New seizures or focal neurological deficits"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is the capsule so important?",
-   "a": "It blocks phagocytosis and masks antigenic sites, allowing the yeast to survive in blood and cross the blood‑brain barrier."
+   "q": "What is the most common presentation of cryptococcal meningitis in HIV patients?",
+   "a": "Headache, fever, neck stiffness, photophobia, and papilledema."
   },
   {
-   "q": "Can a negative India ink rule out infection?",
-   "a": "No; early infection may have low fungal burden. Use CrAg testing to increase sensitivity."
+   "q": "Which CSF test is most sensitive for diagnosis?",
+   "a": "Cryptococcal antigen lateral flow assay."
   },
   {
-   "q": "What if amphotericin B is unavailable?",
-   "a": "High‑dose fluconazole with close monitoring can be used, though cure rates are lower; add flucytosine if possible."
+   "q": "Why is India‑ink staining useful?",
+   "a": "It shows encapsulated yeast cells with clear halo."
   }
  ],
  "exam": [
-  "Describe the three‑stage treatment regimen for cryptococcal meningitis and the rationale for each drug.",
-  "Explain how you would diagnose cryptococcal meningitis in a setting without culture facilities.",
-  "List the key clinical features that differentiate cryptococcal meningitis from bacterial meningitis."
+  "What is the first step in management of suspected cryptococcal meningitis? — Obtain lumbar puncture for opening pressure, CSF culture, and antigen testing.",
+  "How do you interpret a CSF opening pressure >250 mmH2O? — Indicates raised intracranial pressure; requires therapeutic lumbar puncture.",
+  "What is the initial antifungal regimen for cryptococcal meningitis? — Amphotericin B plus flucytosine for 2 weeks.",
+  "Why is flucytosine combined with amphotericin B? — Synergistic fungicidal activity and reduces resistance.",
+  "When is fluconazole monotherapy appropriate? — For consolidation or maintenance after induction, not for initial therapy.",
+  "What is the role of corticosteroids in cryptococcal meningitis? — Not routinely used; only in specific complications.",
+  "How do you monitor treatment response? — Serial CSF antigen titres and clinical improvement.",
+  "What complication can arise from high opening pressure? — Cerebral herniation; requires urgent decompression.",
+  "When should you consider a repeat lumbar puncture? — If symptoms persist or opening pressure remains >250 mmH2O.",
+  "How do you differentiate cryptococcal meningitis from tuberculous meningitis clinically? — Cryptococcus often presents acutely with high opening pressure; TBM is subacute with low pressure.",
+  "What is the significance of a negative CSF India‑ink but positive antigen? — Antigen is more sensitive; India‑ink may miss low burden."
+ ],
+ "mcqs": [
+  {
+   "q": "A 32-year-old with advanced HIV and CD4 count 40 cells per microlitre presents with two weeks of headache, fever and confusion. Which organism most commonly causes this presentation in this setting?",
+   "o": [
+    "Cryptococcus neoformans",
+    "Cryptococcus gattii",
+    "Candida albicans",
+    "Aspergillus fumigatus",
+    "Toxoplasma gondii"
+   ],
+   "a": 0,
+   "e": "Cryptococcus neoformans is the classic cause of subacute meningitis in advanced HIV. Cryptococcus gattii more often infects immunocompetent hosts. Candida and Aspergillus are less common causes of meningitis. Toxoplasma causes ring-enhancing brain abscesses rather than meningitis."
+  },
+  {
+   "q": "Which host defence is most important in preventing dissemination of Cryptococcus neoformans after inhalation?",
+   "o": [
+    "Neutrophils",
+    "Alveolar macrophages and T-cell immunity",
+    "Complement alone",
+    "Natural killer cells",
+    "Eosinophils"
+   ],
+   "a": 1,
+   "e": "Alveolar macrophages ingest the yeast and T-cell immunity contains it; advanced HIV with low CD4 counts permits dissemination. Neutrophils, complement, natural killer cells and eosinophils are not the principal defence."
+  },
+  {
+   "q": "A patient with suspected cryptococcal meningitis has a positive CSF cryptococcal antigen. Which statement about this test is correct?",
+   "o": [
+    "It detects antibodies produced by the patient",
+    "It is highly sensitive and specific for cryptococcal capsular antigen",
+    "A negative result excludes cryptococcal meningitis",
+    "It is positive only in Cryptococcus gattii infection",
+    "It requires culture before it can be interpreted"
+   ],
+   "a": 1,
+   "e": "The CSF cryptococcal antigen test detects capsular antigen and is highly sensitive and specific. It does not detect patient antibodies, does not exclude disease if negative in all contexts, is not limited to C. gattii, and does not require culture."
+  },
+  {
+   "q": "Which CSF profile is most typical of cryptococcal meningitis in advanced HIV?",
+   "o": [
+    "Neutrophil predominance, normal glucose, normal protein",
+    "Lymphocyte predominance, low glucose, raised protein",
+    "Eosinophil predominance, high glucose, low protein",
+    "Markedly raised neutrophil count with very low glucose",
+    "Normal cell count with normal glucose and protein"
+   ],
+   "a": 1,
+   "e": "Typical CSF shows lymphocyte predominance, low glucose and raised protein, though cell count may be low in advanced HIV. Neutrophil predominance suggests bacterial meningitis; normal values do not fit typical cryptococcal meningitis."
+  },
+  {
+   "q": "Which CSF finding supports cryptococcal meningitis over bacterial meningitis?",
+   "o": [
+    "Very high neutrophil count with very low glucose",
+    "Lymphocyte predominance with mildly low glucose and raised protein",
+    "Markedly raised opening pressure with neutrophils only",
+    "Glucose higher than blood glucose",
+    "Positive Gram stain of CSF"
+   ],
+   "a": 1,
+   "e": "Lymphocyte predominance with mildly low glucose and raised protein fits fungal meningitis. Bacterial meningitis usually shows neutrophil predominance and very low glucose. Gram stain is typically negative in cryptococcal meningitis."
+  },
+  {
+   "q": "A patient with cryptococcal meningitis has severe headache and papilledema. Which complication should be suspected?",
+   "o": [
+    "Raised intracranial pressure",
+    "Hypoglycaemia",
+    "Severe anaemia",
+    "Hyperkalaemia",
+    "Hypothyroidism"
+   ],
+   "a": 0,
+   "e": "Headache with papilledema suggests raised intracranial pressure, a major complication of cryptococcal meningitis. The other options are not directly indicated by these neurologic signs."
+  },
+  {
+   "q": "A 32-year-old with advanced HIV presents with headache, fever and confusion for one week. Lumbar puncture shows raised opening pressure, lymphocytic pleocytosis, low glucose and high protein. India ink shows encapsulated yeasts. Which test is most useful to confirm the diagnosis rapidly?",
+   "o": [
+    "CSF culture",
+    "CSF cryptococcal antigen",
+    "Serum cryptococcal antigen",
+    "India ink repeat",
+    "Brain biopsy"
+   ],
+   "a": 1,
+   "e": "CSF cryptococcal antigen is highly sensitive and specific and gives a rapid result. Culture confirms but takes days to weeks. Serum antigen is less useful when CSF disease is present. Repeat India ink adds little. Brain biopsy is invasive and unnecessary."
+  },
+  {
+   "q": "A patient with cryptococcal meningitis is started on induction therapy. Which drug class forms the backbone of induction together with flucytosine?",
+   "o": [
+    "Azole",
+    "Echinocandin",
+    "Polyene",
+    "Allylamine",
+    "Terbinafine"
+   ],
+   "a": 2,
+   "e": "Amphotericin B, a polyene, is the backbone of induction with flucytosine. Azoles are used for consolidation and maintenance, not induction. Echinocandins and allylamines are not effective against Cryptococcus."
+  },
+  {
+   "q": "During induction therapy a patient develops rising creatinine and reduced urine output. Which complication of the key antifungal is most likely?",
+   "o": [
+    "Hepatotoxicity",
+    "Nephrotoxicity",
+    "Bone marrow suppression",
+    "QT prolongation",
+    "Hyperglycaemia"
+   ],
+   "a": 1,
+   "e": "Amphotericin B commonly causes dose-related nephrotoxicity with rising creatinine and reduced urine output. Flucytosine causes bone marrow suppression. Hepatotoxicity, QT prolongation and hyperglycaemia are not the classic presentation."
+  },
+  {
+   "q": "A patient on treatment for cryptococcal meningitis develops new headache, fever and declining consciousness. Opening pressure remains very high. What is the most important immediate step?",
+   "o": [
+    "Start steroids",
+    "Repeat lumbar puncture to reduce pressure",
+    "Switch antifungal",
+    "Observe",
+    "Give mannitol only"
+   ],
+   "a": 1,
+   "e": "Raised intracranial pressure causes deterioration and death. Therapeutic lumbar puncture to remove CSF and lower pressure is the key immediate step. Steroids are not routinely recommended. Switching antifungals or observation does not address the pressure."
+  },
+  {
+   "q": "A pregnant woman in the first trimester is diagnosed with cryptococcal meningitis. Which induction component should be avoided because of teratogenicity?",
+   "o": [
+    "Amphotericin B",
+    "Flucytosine",
+    "Fluconazole",
+    "Both amphotericin B and flucytosine",
+    "Neither"
+   ],
+   "a": 1,
+   "e": "Flucytosine is teratogenic, especially in the first trimester, and should be avoided if possible. Amphotericin B is considered the safer option in pregnancy when treatment is required."
+  },
+  {
+   "q": "A patient completes induction and consolidation for cryptococcal meningitis. What is the main purpose of long-term fluconazole maintenance?",
+   "o": [
+    "Treat active meningitis",
+    "Prevent relapse",
+    "Treat malaria",
+    "Treat bacterial meningitis",
+    "Eradicate lung infection"
+   ],
+   "a": 1,
+   "e": "Maintenance fluconazole prevents relapse after successful induction and consolidation. It does not treat active disease, malaria, bacterial meningitis or eradicate pulmonary infection."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 32-year-old HIV-positive patient with advanced immunosuppression presents with headache, fever and confusion. Which organism most commonly causes this presentation and what is the key CSF test?",
+   "marks": 5,
+   "answer": "Cryptococcus neoformans. It causes subacute meningitis in advanced HIV. Key CSF test is cryptococcal antigen (latex agglutination); India ink shows encapsulated yeast but is less sensitive. Opening pressure is often raised."
+  },
+  {
+   "q": "Name two major risk factors for Cryptococcus neoformans infection.",
+   "marks": 5,
+   "answer": "Advanced HIV infection with CD4 count below 100 cells per microlitre and other causes of severe T-cell immunosuppression such as transplant immunosuppression or haematological malignancy."
+  },
+  {
+   "q": "How does Cryptococcus neoformans usually enter the body and where does it disseminate from?",
+   "marks": 5,
+   "answer": "Inhalation of environmental yeast from soil contaminated with bird droppings causes primary pulmonary infection, followed by haematogenous dissemination to the brain and meninges."
+  },
+  {
+   "q": "What clinical feature suggests raised intracranial pressure in cryptococcal meningitis?",
+   "marks": 5,
+   "answer": "Papilledema on fundoscopy, severe headache, vomiting, reduced consciousness or sixth nerve palsy suggest raised intracranial pressure."
+  },
+  {
+   "q": "Describe the CSF findings typical of cryptococcal meningitis.",
+   "marks": 5,
+   "answer": "Lymphocytic pleocytosis, raised protein, low glucose and elevated opening pressure; cryptococcal antigen positive and India ink may show encapsulated yeast."
+  },
+  {
+   "q": "Why is rapid lumbar puncture and treatment important in cryptococcal meningitis?",
+   "marks": 5,
+   "answer": "Untreated disease is fatal; raised intracranial pressure can cause herniation and early antifungal therapy reduces mortality."
+  },
+  {
+   "q": "Name one important non-fever differential in an HIV patient with headache and confusion.",
+   "marks": 5,
+   "answer": "Cerebral toxoplasmosis presenting as multiple ring-enhancing lesions, especially when CD4 count is below 100 cells per microlitre."
+  },
+  {
+   "q": "What environmental source is associated with Cryptococcus neoformans?",
+   "marks": 5,
+   "answer": "Soil contaminated with bird droppings, particularly pigeon droppings."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Cryptococcus neoformans meningitis in advanced HIV in an East African low-resource hospital: causes, pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Cryptococcus neoformans is an encapsulated environmental yeast acquired by inhaling spores from soil contaminated with bird droppings. It causes meningitis almost exclusively in advanced immunosuppression, especially HIV with CD4 count below 100 cells per microlitre. Other risks include transplant immunosuppression and haematological malignancy. **Mechanism (4 marks)** Inhalation establishes pulmonary infection, then yeasts spread through the blood to cross the blood-brain barrier and infect the meninges, particularly around the base of the brain. The polysaccharide capsule impairs phagocytosis and complement-mediated killing, allowing persistent central nervous system infection. **Features (4 marks)** Subacute onset over days to weeks with headache, fever, nausea, vomiting, confusion and reduced consciousness. Neck stiffness may be absent. Papilledema and sixth nerve palsy indicate raised intracranial pressure; seizures and focal deficits can occur. **Investigations (4 marks)** CSF cryptococcal antigen is the key test; India ink microscopy may show encapsulated yeast but is less sensitive. CSF typically shows lymphocytic pleocytosis, raised protein, low glucose and high opening pressure. Blood cryptococcal antigen may support disseminated disease. Check for malaria in any febrile HIV patient because severe falciparum malaria can coexist. **Management (4 marks)** Admit and manage raised intracranial pressure; repeat lumbar puncture or drainage may be needed if pressure remains high. Start guideline-based antifungal therapy for cryptococcal meningitis and continue antiretroviral treatment according to HIV protocols, timing specialist advice where available. **Complications (4 marks)** Raised intracranial pressure can cause brain herniation and death. Other complications include seizures, stroke, hydrocephalus, permanent neurological deficit, relapse and immune reconstitution inflammatory syndrome after antiretroviral therapy."
+  }
  ],
  "related": [
-  "HIV‑associated opportunistic infections",
-  "Candida albicans",
-  "Aspergillus fumigatus",
-  "Pneumocystis jirovecii",
-  "Meningitis (bacterial, tuberculous)",
-  "Urease‑positive fungi"
+  "Cryptococcal meningitis",
+  "HIV-associated opportunistic infections",
+  "Intracranial hypertension",
+  "Antifungal therapy",
+  "CSF analysis"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

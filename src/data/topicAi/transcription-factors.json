@@ -1,172 +1,437 @@
 {
  "medical": true,
+ "clinicalScope": "Transcription factors in human cells, relevant to all patients in East African and low-resource hospitals.",
+ "title": "Transcription Factors in Pathology",
  "subject": "Pathology",
- "summary": "Transcription factors are proteins that bind DNA to regulate gene expression, guiding cell fate and function. In disease, mutations or dysregulation can block differentiation or drive uncontrolled growth, leading to cancers or inherited disorders.",
+ "summary": "Transcription factors are proteins that bind DNA to switch genes on or off, guiding how cells grow and specialise. When they are mutated or dysregulated, cells may fail to differentiate or divide uncontrollably, causing inherited disorders or cancer.",
  "aka": [
-  "Transcriptional regulators"
+  "DNA-binding regulatory proteins",
+  "Gene regulatory proteins"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Proteins that bind DNA to regulate gene expression."
+  },
+  {
+   "a": "Key domains",
+   "b": "DNA-binding domain and transactivation domain."
+  },
+  {
+   "a": "Disease mechanism",
+   "b": "Mutation or dysregulation blocks differentiation or drives uncontrolled growth."
+  },
+  {
+   "a": "Clinical result",
+   "b": "Inherited disorders or cancers such as retinoblastoma."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Transcription factors (TFs) are proteins that bind specific DNA sequences to activate or repress transcription. Diagnosis of TF‑related disease relies on genetic testing, immunohistochemistry, and functional assays to detect mutations or abnormal expression.",
+   "h": "Definition and classification",
+   "p": "Transcription factors are proteins that bind specific DNA sequences to regulate gene expression, guiding cell fate and function.",
    "b": [
-    "DNA binding domain",
-    "Transactivation domain",
-    "Co‑factor interactions"
+    "Contain a DNA-binding domain that recognises specific nucleotide sequences.",
+    "Have a transactivation domain that recruits the basal transcription machinery.",
+    "Interact with co-factors to enhance or repress target gene transcription.",
+    "Classified by DNA-binding motif, such as zinc finger, homeobox, helix-loop-helix, or leucine zipper.",
+    "Examples include SF-1 for adrenal and gonadal development, WT1 for kidney development, and PU.1 for myeloid lineage commitment.",
+    "RB is a tumour-suppressor transcription factor that binds and inhibits E2F to block the G1/S cell-cycle transition."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the extent of functional loss or gain. For example, myelodysplastic syndromes with PU.1 mutations are staged by WHO criteria; solid tumours with TF fusions use TNM staging.",
+   "h": "Aetiology and risk factors",
+   "p": "Disease arises when transcription-factor genes are mutated, translocated, amplified, or dysregulated.",
    "b": [
-    "Functional loss severity",
-    "Oncogenic gain severity"
+    "Point mutations in transcription-factor genes can cause congenital hormone deficiencies, such as TSH deficiency from pituitary-development gene defects.",
+    "Chromosomal translocations can create fusion transcription factors with oncogenic activity.",
+    "Gene amplification increases transcription-factor dosage and drives abnormal cell proliferation.",
+    "Loss of normal repression, such as RB loss, releases E2F and permits unchecked DNA synthesis.",
+    "Inherited germline mutations predispose to familial cancer syndromes.",
+    "Somatic mutations accumulate with age and carcinogen exposure."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Common causes include point mutations, chromosomal translocations creating fusion TFs, promoter/enhancer mutations, and epigenetic silencing. In low‑resource settings, infections (HIV, TB) can indirectly alter TF activity via chronic inflammation.",
+   "h": "Pathogenesis step by step",
+   "p": "A transcription-factor defect alters gene expression, which changes cell behaviour and produces clinical findings.",
    "b": [
-    "Point mutations in TF genes",
-    "Translocations forming oncogenic fusions",
-    "Promoter mutations reducing expression",
-    "Epigenetic silencing"
-   ],
+    "Mutation in a transcription-factor gene changes the protein's DNA-binding or transactivation ability.",
+    "Target genes are inappropriately switched on or off in the affected cell lineage.",
+    "Cell differentiation is blocked or cell-cycle control is lost.",
+    "Cells proliferate uncontrollably or fail to mature into functional tissues.",
+    "A mass or organ malformation develops, producing a palpable lump or hormone deficiency.",
+    "Clinical signs include leukocoria in retinoblastoma or growth failure in congenital TSH deficiency."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Transcription-factor-driven disease may appear as organ hypoplasia or as a solid neoplasm.",
+   "b": [
+    "Adrenal or gonadal agenesis or hypoplasia when SF-1 is defective during embryogenesis.",
+    "Pituitary hypoplasia may accompany congenital TSH deficiency from transcription-factor mutations.",
+    "Wilms tumour arises from abnormal kidney development linked to WT1 dysfunction.",
+    "Retinoblastoma appears as a unilateral or bilateral white retinal mass in a young child.",
+    "Myeloid leukaemia shows marrow replacement by immature myeloid cells when PU.1 balance is disturbed.",
+    "Retinoblastoma tumours may show calcification and vitreous seeding on gross inspection."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Transcription factors are proteins that bind DNA to regulate gene expression. Mutations can block differentiation or drive uncontrolled growth, causing cancers or inherited disorders.",
+   "b": [
+    "Nuclear staining shows transcription factor protein inside cell nuclei.",
+    "Immunohistochemistry detects specific transcription factors in tumour cells.",
+    "Loss of staining may indicate a mutation or deleted transcription factor gene.",
+    "Strong abnormal staining can mark oncogenic transcription factor activity.",
+    "Gene rearrangements can create fusion transcription factors in leukaemia.",
+    "Wilms tumour shows WT1 transcription factor expression in kidney precursors."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Disease depends on which tissues need the transcription factor during development. Effects may appear at birth or later as cancer.",
+   "b": [
+    "Adrenal and gonadal failure occurs when SF-1 is missing during development.",
+    "Congenital hypothyroidism results from pituitary transcription factor defects.",
+    "Kidney malformation follows WT1 mutations needed for normal kidney growth.",
+    "Limb abnormalities arise from homeobox transcription factor errors.",
+    "Acute leukaemia presents with fatigue, bleeding and infections from myeloid blocks.",
+    "Retinoblastoma causes a white pupil reflex when RB fails to restrain cell division."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Testing identifies the abnormal gene, protein or cell population. Results confirm diagnosis and guide treatment.",
    "t": [
-    {
-     "a": "Sanger sequencing",
-     "b": "Detects point mutations in TF genes; abnormal results suggest loss or gain of function."
-    },
-    {
-     "a": "FISH",
-     "b": "Identifies chromosomal translocations; positive indicates fusion TF driving oncogenesis."
-    },
-    {
-     "a": "qRT‑PCR",
-     "b": "Quantifies TF mRNA; low levels imply loss, high levels suggest overexpression."
-    },
     {
      "a": "Immunohistochemistry",
-     "b": "Assesses TF protein expression in tissue; loss indicates differentiation block."
+     "b": "Answers whether tumour cells express the transcription factor; positive staining supports the diagnosis."
+    },
+    {
+     "a": "Genetic testing",
+     "b": "Answers whether a point mutation or deletion exists in the transcription factor gene."
+    },
+    {
+     "a": "Karyotyping",
+     "b": "Answers whether a translocation created a fusion transcription factor in leukaemia."
+    },
+    {
+     "a": "Thyroid function tests",
+     "b": "Answers whether pituitary transcription factor disease causes low TSH and low thyroxine."
+    },
+    {
+     "a": "Adrenal hormone tests",
+     "b": "Answers whether SF-1 defects cause cortisol and aldosterone deficiency."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical features depend on the tissue affected. Myeloid differentiation blocks present as cytopenias; TF‑driven cancers show rapid growth, metastasis, or organ dysfunction.",
+   "h": "Grading and staging",
+   "p": "Severity reflects functional loss or oncogenic gain of the transcription factor. Staging determines how far a tumour has spread.",
    "b": [
-    "Anemia, neutropenia, thrombocytopenia",
-    "Rapidly enlarging masses",
-    "Organ failure from metastatic spread"
+    "Functional loss severity ranges from mild hormone deficiency to complete organ failure.",
+    "Oncogenic gain severity depends on fusion protein strength and leukaemia subtype.",
+    "Retinoblastoma staging uses intraocular or extraocular spread to guide therapy.",
+    "Wilms tumour staging uses tumour extent and spread after surgery.",
+    "Leukaemia classification uses blast percentage and cytogenetic findings.",
+    "Higher stage usually means more intensive treatment and closer follow-up."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Work‑up includes CBC, flow cytometry, cytogenetics, and molecular testing. In resource‑limited settings, a peripheral smear and basic cytogenetics can guide diagnosis.",
+   "h": "Complications and prognosis",
+   "p": "Transcription factor mutations can cause inherited disorders or cancers depending on whether normal gene control is lost or abnormal growth is switched on. Severity depends on the affected gene, tissue and whether one or both copies are mutated.",
    "b": [
-    "CBC with differential"
+    "RB loss removes inhibition of E2F, allowing unchecked G1/S transition and retinoblastoma.",
+    "WT1 mutations disrupt kidney development and predispose to Wilms tumour.",
+    "SF-1 mutations impair adrenal and gonadal development causing hormone deficiency.",
+    "PU.1 dysregulation blocks myeloid differentiation and contributes to acute myeloid leukaemia.",
+    "TSH pathway transcription factor mutations cause congenital central hypothyroidism.",
+    "Prognosis ranges from treatable hormone deficiency to aggressive malignancy."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Management targets the downstream effect of the transcription factor defect rather than the DNA-binding protein itself. Hormone replacement, surgery, chemotherapy and genetic counselling are used according to the disorder.",
+   "b": [
+    "Replace thyroid hormone in congenital TSH deficiency to support growth and neurocognitive development.",
+    "Adrenal hormone replacement treats adrenal insufficiency from SF-1-related disorders.",
+    "Surgery removes localised Wilms tumour; chemotherapy treats higher-stage disease.",
+    "Enucleation or eye-sparing therapy manages retinoblastoma based on tumour laterality and spread.",
+    "AML with transcription factor abnormalities receives induction chemotherapy followed by consolidation.",
+    "Genetic counselling informs recurrence risk and family screening."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "The tissue affected reflects where the transcription factor is normally active during development or cell-cycle control. Morphology shows failed organ formation, dysplasia or uncontrolled proliferation.",
+   "b": [
+    "RB is a tumour suppressor; biallelic inactivation releases E2F and drives retinoblastoma.",
+    "WT1 is a zinc-finger transcription factor required for metanephric kidney development.",
+    "SF-1 is required for adrenal cortex and gonad formation; loss causes hypoplasia.",
+    "PU.1 commits progenitors to myeloid lineage; abnormal expression skews haematopoiesis.",
+    "Homeobox transcription factors guide limb and organ morphogenesis during embryogenesis.",
+    "Translocations can create fusion transcription factors with oncogenic activity."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about family history, consanguinity, newborn screening and developmental milestones. Examine for midline defects, abdominal mass, leukocoria, growth failure and signs of hormone deficiency.",
+   "b": [
+    "Retinoblastoma clue: white pupillary reflex or leukocoria in a young child.",
+    "Wilms tumour clue: painless abdominal mass in a child, often discovered by a caregiver.",
+    "Congenital hypothyroidism clue: prolonged jaundice, poor feeding, hoarse cry and constipation.",
+    "Adrenal insufficiency clue: hyperpigmentation, hypotension, hypoglycaemia and salt craving.",
+    "AML clue: pallor, petechiae, recurrent infections and bone pain.",
+    "Confirm with genetic testing, hormone assays, imaging and histology as appropriate."
    ],
    "t": [
     {
-     "a": "Peripheral blood smear",
-     "b": "Evaluates cell morphology; dysplasia suggests TF mutation."
+     "a": "Thyroid function tests",
+     "b": "Low free T4 with inappropriately low or normal TSH suggests central hypothyroidism."
     },
     {
-     "a": "Flow cytometry",
-     "b": "Detects abnormal lineage markers; loss of myeloid markers indicates PU.1 deficiency."
+     "a": "Adrenal cortisol and ACTH",
+     "b": "Low cortisol with low ACTH indicates secondary adrenal insufficiency."
     },
     {
-     "a": "Cytogenetics (karyotype)",
-     "b": "Reveals translocations; e.g., t(8;21) creates RUNX1‑RUNX1T1 fusion."
+     "a": "Ultrasound abdomen",
+     "b": "Detects renal mass in Wilms tumour and adrenal or gonadal hypoplasia."
+    },
+    {
+     "a": "Genetic testing",
+     "b": "Identifies RB, WT1, SF-1 or PU.1 mutations and guides family counselling."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Unchecked TF dysregulation can lead to aggressive malignancy, marrow failure, or severe infections. Rapidly enlarging lesions or unexplained cytopenias warrant urgent referral.",
-   "b": [
-    "Sudden drop in blood counts",
-    "Rapid tumour growth",
-    "Unexplained fevers"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause: correct the mutation‑driven block with targeted therapy (e.g., FLT3 inhibitors for FLT3‑ITD), or use chemotherapy for TF‑driven cancers. Supportive care includes transfusions and infection prophylaxis.",
-   "b": [
-    "Targeted inhibitors for specific TF fusions"
-   ],
-   "t": [
-    {
-     "a": "FLT3 inhibitor",
-     "b": "Blocks downstream signalling of FLT3‑ITD; reduces proliferation in AML."
-    },
-    {
-     "a": "All‑trans retinoic acid",
-     "b": "Differentiates promyelocytes in APL with PML‑RARA fusion."
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of blood counts and imaging is essential. Prevention focuses on early detection of infections that may alter TF activity and on genetic counselling for hereditary TF disorders.",
-   "b": [
-    "Routine CBCs",
-    "Imaging for tumour surveillance",
-    "Genetic counselling"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "TF‑related differentiation blocks can mimic nutritional deficiencies or other marrow failure syndromes. TF‑driven cancers may resemble infections or inflammatory conditions.",
-   "b": [
-    "Aplastic anaemia",
-    "Iron deficiency anaemia",
-    "Sepsis"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low TF expression may be falsely normal in early disease; overexpression can be seen in reactive states. Cytogenetic results may miss cryptic translocations.",
-   "b": [
-    "Early disease with normal TF levels",
-    "Reactive lymphocytosis mimicking TF overexpression"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden severe anaemia",
-  "Rapidly enlarging mass",
-  "Unexplained fevers"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
    "q": "What is a transcription factor?",
-   "a": "A protein that binds DNA to control gene expression."
+   "a": "A protein that binds DNA to regulate gene expression, guiding cell fate and function."
   },
   {
-   "q": "How do TF mutations cause disease?",
-   "a": "They block normal cell differentiation or drive uncontrolled proliferation."
+   "q": "How do transcription factor mutations cause disease?",
+   "a": "Mutations can block cell differentiation or drive uncontrolled growth, leading to cancers or inherited disorders."
   },
   {
-   "q": "Can TF disorders be treated?",
-   "a": "Yes, with targeted drugs, chemotherapy, or supportive care."
+   "q": "Name one transcription factor important in development.",
+   "a": "SF-1 is required for adrenal and gonadal development."
+  },
+  {
+   "q": "Which transcription factor supports myeloid cell fate?",
+   "a": "PU.1 tips multipotent progenitors toward myeloid fate while suppressing lymphoid genes."
   }
  ],
  "exam": [
-  "Explain how PU.1 deficiency leads to myelodysplastic syndrome.",
-  "Describe the diagnostic work‑up for a patient with suspected TF‑driven AML.",
-  "Discuss why ATRA is effective in APL with PML‑RARA fusion."
+  "What is a transcription factor? — A protein that binds DNA to regulate gene expression, guiding cell fate and function.",
+  "How do transcription factor mutations cause disease? — Mutations can block differentiation or drive uncontrolled growth, leading to cancers or inherited disorders.",
+  "What is the role of SF-1? — SF-1 is required for adrenal and gonadal development.",
+  "What is the role of WT1? — WT1 encodes a zinc finger transcription factor critical for normal kidney development.",
+  "What is the role of PU.1? — PU.1 tips multipotent progenitors toward myeloid fate while suppressing lymphoid genes.",
+  "How does RB regulate the cell cycle? — RB binds and inhibits E2F transcription factors, blocking the G1/S transition until the cell is ready to divide.",
+  "What causes congenital TSH deficiency? — Mutations in genes coding for transcription factors essential to pituitary development or thyrotroph cell differentiation.",
+  "What are the main domains of a transcription factor? — DNA binding domain and transactivation domain.",
+  "How do co-factors affect transcription factors? — Co-factor interactions modify transcription factor activity and gene regulation.",
+  "What are the two main disease mechanisms? — Functional loss severity and oncogenic gain severity.",
+  "What is a common cause of transcription factor dysfunction? — Point mutations in TF genes.",
+  "What is another common cause? — Translocations involving TF genes."
+ ],
+ "mcqs": [
+  {
+   "q": "A 4-year-old child has bilateral Wilms tumors, aniridia, genitourinary anomalies, and developmental delay. Which transcription factor gene is most likely mutated?",
+   "o": [
+    "WT1",
+    "RB1",
+    "PU.1",
+    "SF-1",
+    "TSH"
+   ],
+   "a": 0,
+   "e": "WT1 encodes a zinc finger transcription factor critical for kidney development; its disruption causes Wilms tumor and Denys-Drash features. RB1 causes retinoblastoma, PU.1 drives myeloid differentiation, SF-1 affects adrenal-gonadal development, and TSH is a hormone not a transcription factor."
+  },
+  {
+   "q": "A child with retinoblastoma has loss of both copies of RB1. What is the direct cell-cycle consequence of losing RB protein function?",
+   "o": [
+    "Uninhibited E2F activity promoting G1/S transition",
+    "Increased PU.1 expression causing myeloid differentiation",
+    "Failure of SF-1 adrenal development",
+    "Reduced WT1 kidney transcription",
+    "TSH deficiency from pituitary failure"
+   ],
+   "a": 0,
+   "e": "RB normally binds and inhibits E2F transcription factors, blocking G1/S transition; loss of RB releases E2F and drives uncontrolled proliferation. The other options involve unrelated transcription factors or hormones."
+  },
+  {
+   "q": "A newborn has adrenal hypoplasia and disordered gonadal development. Which transcription factor is required for normal adrenal and gonadal development?",
+   "o": [
+    "SF-1",
+    "WT1",
+    "RB1",
+    "PU.1",
+    "TSH receptor"
+   ],
+   "a": 0,
+   "e": "SF-1 is required for adrenal and gonadal development. WT1 is kidney-related, RB1 controls cell cycle, PU.1 directs myeloid fate, and TSH receptor is not a transcription factor."
+  },
+  {
+   "q": "A patient with congenital central hypothyroidism has a mutation affecting pituitary development. Which mechanism best explains this?",
+   "o": [
+    "Mutation in a transcription factor essential for thyrotroph differentiation",
+    "Primary thyroid gland failure",
+    "Iodine deficiency",
+    "Autoimmune thyroid destruction",
+    "Pituitary adenoma compressing the stalk"
+   ],
+   "a": 0,
+   "e": "Congenital TSH deficiency may result from mutations in transcription factors needed for pituitary development or thyrotroph differentiation. The other choices describe primary thyroid disease or acquired pituitary lesions."
+  },
+  {
+   "q": "A bone marrow biopsy shows blocked myeloid maturation with suppression of lymphoid genes. Which transcription factor is most likely dysregulated?",
+   "o": [
+    "PU.1",
+    "WT1",
+    "SF-1",
+    "RB1",
+    "TSH"
+   ],
+   "a": 0,
+   "e": "PU.1 is the master transcription factor tipping multipotent progenitors toward myeloid fate while suppressing lymphoid genes. WT1 is renal, SF-1 is adrenal-gonadal, RB1 is cell-cycle, and TSH is a hormone."
+  },
+  {
+   "q": "A tumor shows oncogenic gain of function in a transcription factor. Which statement best describes the likely pathogenic effect?",
+   "o": [
+    "Abnormal DNA binding or transactivation alters gene expression and drives growth",
+    "Loss of DNA binding domain with no effect on transcription",
+    "Normal co-factor interactions but reduced protein stability",
+    "Increased degradation without gene-expression change",
+    "No effect on cell fate or function"
+   ],
+   "a": 0,
+   "e": "Transcription factors bind DNA through DNA-binding domains and regulate transcription via transactivation domains and co-factors; oncogenic gain changes gene expression to drive growth. The other choices deny functional impact."
+  },
+  {
+   "q": "A child with bilateral Wilms tumor and genital anomalies is most likely to have a germline mutation in which transcription factor gene?",
+   "o": [
+    "WT1",
+    "RB1",
+    "PU.1",
+    "SF-1",
+    "TSH"
+   ],
+   "a": 0,
+   "e": "WT1 is required for kidney and gonadal development; germline WT1 mutations cause Wilms tumor with genitourinary anomalies. RB1 causes retinoblastoma, PU.1 drives myeloid lineage, SF-1 affects adrenal-gonadal development, and TSH deficiency causes central hypothyroidism."
+  },
+  {
+   "q": "A patient with bilateral adrenal agenesis and absent gonads most likely has a defect in which transcription factor?",
+   "o": [
+    "SF-1",
+    "WT1",
+    "RB1",
+    "PU.1",
+    "TSH"
+   ],
+   "a": 0,
+   "e": "SF-1 is required for adrenal and gonadal development. WT1 affects kidney and gonads but not adrenal agenesis, RB1 controls cell cycle, PU.1 drives myeloid fate, and TSH deficiency causes pituitary-thyroid axis failure."
+  },
+  {
+   "q": "A child with congenital central hypothyroidism and pituitary hypoplasia most likely has a mutation in which class of genes?",
+   "o": [
+    "Transcription factors essential to pituitary development",
+    "Thyroid hormone receptor genes",
+    "TSH receptor genes",
+    "Iodide transporter genes",
+    "Thyroglobulin genes"
+   ],
+   "a": 0,
+   "e": "Congenital TSH deficiency may result from mutations in transcription factors required for pituitary development or thyrotroph differentiation. The other options affect peripheral thyroid hormone synthesis or action rather than pituitary TSH production."
+  },
+  {
+   "q": "A child with retinoblastoma has a tumor with loss of RB function. What is the direct molecular consequence?",
+   "o": [
+    "E2F is released and drives G1/S transition",
+    "E2F remains inhibited and cells arrest in G1",
+    "SF-1 activates adrenal genes",
+    "PU.1 suppresses lymphoid genes",
+    "WT1 disrupts kidney development"
+   ],
+   "a": 0,
+   "e": "RB normally binds and inhibits E2F transcription factors, blocking the G1/S transition until the cell is ready to divide. Loss of RB releases E2F, permitting uncontrolled cell-cycle progression. The other transcription factors act in different lineages or organs."
+  },
+  {
+   "q": "A multipotent hematopoietic progenitor is driven toward myeloid fate by which master transcription factor?",
+   "o": [
+    "PU.1",
+    "WT1",
+    "SF-1",
+    "RB1",
+    "TSH"
+   ],
+   "a": 0,
+   "e": "PU.1 is the master transcription factor tipping multipotent progenitors toward myeloid fate while suppressing lymphoid genes. WT1 is kidney-related, SF-1 is adrenal-gonadal, RB1 regulates cell cycle, and TSH is a pituitary hormone."
+  },
+  {
+   "q": "A family with autosomal dominant retinoblastoma carries one germline RB1 mutation. What is the expected effect on the G1/S checkpoint?",
+   "o": [
+    "Reduced RB inhibition of E2F, permitting premature S-phase entry",
+    "Complete absence of E2F transcription",
+    "Increased PU.1 activity and myeloid expansion",
+    "Loss of SF-1 and adrenal failure",
+    "WT1 mutation and Wilms tumor risk"
+   ],
+   "a": 0,
+   "e": "RB normally binds and inhibits E2F transcription factors, blocking the G1/S transition until the cell is ready to divide. One germline mutation plus a second somatic hit reduces functional RB, releasing E2F and driving proliferation. The other options involve unrelated transcription factors."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define a transcription factor and name its two main functional domains.",
+   "marks": 5,
+   "answer": "A transcription factor is a protein that binds DNA to regulate gene expression. It contains a DNA binding domain that recognises specific DNA sequences and a transactivation domain that recruits co-factors and the transcription machinery. Mutations can block differentiation or drive uncontrolled growth, causing inherited disorders or cancer."
+  },
+  {
+   "q": "How does retinoblastoma protein regulate the cell cycle?",
+   "marks": 5,
+   "answer": "Retinoblastoma protein binds and inhibits E2F transcription factors, preventing transcription of genes needed for DNA synthesis. This blocks the G1 to S transition until the cell is ready to divide. Loss of retinoblastoma function releases E2F, allowing uncontrolled cell cycle progression and tumour development."
+  },
+  {
+   "q": "Which transcription factor is required for adrenal and gonadal development?",
+   "marks": 5,
+   "answer": "Steroidogenic factor 1 is required for adrenal and gonadal development. It regulates genes involved in steroidogenesis and reproductive organ formation. Mutations can cause adrenal insufficiency and disorders of sex development."
+  },
+  {
+   "q": "Name one transcription factor critical for normal kidney development and one that directs myeloid cell fate.",
+   "marks": 5,
+   "answer": "Wilms tumour 1 encodes a zinc finger transcription factor critical for normal kidney development. PU.1 is the master transcription factor that directs multipotent progenitors toward myeloid fate while suppressing lymphoid genes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the structure, normal functions and disease mechanisms of transcription factors, with clinical examples.",
+   "marks": 20,
+   "answer": "**Definition and domains (5 marks)** Transcription factors are proteins that bind DNA to regulate gene expression, guiding cell fate and function. They contain a DNA binding domain that recognises specific DNA sequences and a transactivation domain that recruits co-factors and the transcription machinery. Co-factor interactions determine whether transcription is increased or decreased. **Normal roles (5 marks)** Transcription factors control differentiation, development and the cell cycle. Steroidogenic factor 1 is required for adrenal and gonadal development. Wilms tumour 1 is critical for normal kidney development. PU.1 directs multipotent progenitors toward myeloid fate while suppressing lymphoid genes. Retinoblastoma protein binds and inhibits E2F transcription factors, blocking the G1 to S transition until the cell is ready to divide. **Disease mechanisms (5 marks)** Point mutations in transcription factor genes can cause loss of normal function. Translocations can create abnormal fusion proteins with oncogenic gain of function. Failure of differentiation or uncontrolled growth leads to inherited disorders or cancers. Retinoblastoma loss releases E2F and permits unchecked cell division. **Clinical application (5 marks)** Congenital thyroid stimulating hormone deficiency may result from mutations in transcription factors essential for pituitary development or thyrotroph differentiation. Wilms tumour 1 abnormalities are linked to kidney tumours. Understanding transcription factor pathways helps explain inherited endocrine, renal and haematological disorders and guides targeted cancer therapy."
+  }
  ],
  "related": [
-  "Myelodysplastic syndromes",
-  "Acute myeloid leukemia",
-  "Oncogenic transcription factors",
-  "Gene regulation",
-  "Bone marrow failure syndromes"
+  "Adrenal development",
+  "Gonadal development",
+  "Pituitary development",
+  "Kidney development",
+  "Myeloid differentiation",
+  "Cell cycle regulation",
+  "Congenital TSH deficiency",
+  "Oncogenesis"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

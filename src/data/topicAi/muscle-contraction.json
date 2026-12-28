@@ -1,119 +1,418 @@
 {
  "medical": true,
+ "clinicalScope": "Skeletal muscle contraction physiology for Year 4 medical students in East African and low-resource hospitals.",
+ "title": "Muscle Contraction Physiology",
  "subject": "Physiology",
- "summary": "Muscle contraction converts chemical energy into mechanical force, enabling movement and vital functions like breathing. Understanding the cascade from neural signal to cross‑bridge cycling helps diagnose weakness, spasticity, and fatigue.",
+ "summary": "Muscle contraction lets the body move and breathe by turning chemical energy into force. Nerve signals release acetylcholine, calcium exposes binding sites on actin, and myosin heads pull using ATP to shorten the muscle.",
  "aka": [
-  "muscle contraction",
-  "excitation‑contraction coupling"
+  "Sliding filament mechanism",
+  "Excitation-contraction coupling"
+ ],
+ "glance": [
+  {
+   "a": "Trigger",
+   "b": "Acetylcholine at the neuromuscular junction starts depolarisation."
+  },
+  {
+   "a": "Key ion",
+   "b": "Calcium binds troponin and moves tropomyosin to expose actin sites."
+  },
+  {
+   "a": "Energy source",
+   "b": "ATP hydrolysis powers cross-bridge cycling and myosin detachment."
+  },
+  {
+   "a": "Muscle types",
+   "b": "Skeletal is voluntary, cardiac is involuntary rhythmic, smooth is visceral."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Skeletal, cardiac and smooth muscles generate force through coordinated interaction of actin, myosin, calcium and ATP. Clinicians must link symptoms (weakness, rigidity) to where the cascade fails.",
+   "h": "Definition and anatomical overview",
+   "p": "Muscle contraction is the process by which muscle fibres generate force and shorten through actin-myosin interaction. It enables movement, posture, breathing, and circulation.",
    "b": [
-    "Three muscle types: skeletal (voluntary), cardiac (involuntary, rhythmic), smooth (viscera).",
-    "Key players: calcium, troponin, tropomyosin, myosin heads, ATP."
+    "Three muscle types exist: skeletal, cardiac, and smooth, each with distinct control and structure.",
+    "Skeletal muscle is striated and voluntary, attached to bone by tendons for movement.",
+    "Cardiac muscle is striated, involuntary, and rhythmic, forming the heart wall.",
+    "Smooth muscle is non-striated, involuntary, and found in viscera and vessel walls.",
+    "The sarcomere is the basic contractile unit, bounded by Z lines and containing actin and myosin.",
+    "Contraction converts chemical energy from ATP into mechanical force and movement."
    ]
   },
   {
-   "h": "How it works",
-   "p": "An action potential reaches the neuromuscular junction, releases acetylcholine, depolarises the muscle membrane, triggers Ca²⁺ release from the sarcoplasmic reticulum, allowing myosin to bind actin and slide filaments.",
+   "h": "Embryological development",
+   "p": "Muscle tissue develops from mesoderm, with different regions giving rise to specific muscle types in the embryo.",
    "b": [
-    "Neuromuscular transmission → ACh → depolarisation.",
-    "Ca²⁺ binds troponin, moves tropomyosin, exposes myosin‑binding sites.",
-    "ATP hydrolysis powers cross‑bridge cycle and detachment."
+    "Paraxial mesoderm forms somites that differentiate into skeletal muscle of the body and limbs.",
+    "Somatic mesoderm contributes to limb musculature through migrating myoblast precursors.",
+    "Splanchnic mesoderm forms cardiac muscle and smooth muscle of the gut and vessels.",
+    "Neural crest cells contribute to connective tissue and innervation of developing muscle.",
+    "Myoblasts fuse to form multinucleated myotubes that mature into muscle fibres.",
+    "Cardiac muscle cells remain largely uninucleated and connect via intercalated discs."
+   ]
+  },
+  {
+   "h": "Gross anatomy and relations",
+   "p": "Skeletal muscles attach to bones via tendons and lie across joints to produce movement when they contract.",
+   "b": [
+    "A whole muscle is wrapped in epimysium and contains bundles called fascicles surrounded by perimysium.",
+    "Each fascicle holds many muscle fibres, each enclosed by endomysium connective tissue.",
+    "Muscle fibres contain many myofibrils, which are chains of repeating sarcomeres.",
+    "Thick filaments are mainly myosin; thin filaments are mainly actin with troponin and tropomyosin.",
+    "Tendons connect muscle to bone and transmit force to move the skeleton at joints.",
+    "Agonist and antagonist muscles act across joints to produce and control movement."
+   ]
+  },
+  {
+   "h": "Blood supply",
+   "p": "Muscles receive blood through arteries that accompany nerves and drain via veins to support metabolism and contraction.",
+   "b": [
+    "Arteries supply oxygen and glucose needed for ATP production during repeated contraction.",
+    "Capillaries run between muscle fibres to allow rapid exchange of oxygen and metabolites.",
+    "Veins drain deoxygenated blood and remove waste products such as lactate.",
+    "During exercise, blood flow to active muscle increases substantially to meet demand.",
+    "Poor perfusion causes fatigue, cramping, and impaired contraction in skeletal muscle.",
+    "Collateral circulation can maintain supply if a major muscle artery is narrowed."
+   ]
+  },
+  {
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "Skeletal muscle contraction starts when a motor neuron releases acetylcholine at the neuromuscular junction; cardiac and smooth muscle are controlled by autonomic nerves and local signals. Lymphatics drain interstitial fluid from muscle and return it to the venous system.",
+   "b": [
+    "Somatic motor nerves carry signals from the spinal cord to skeletal muscle motor end plates.",
+    "Autonomic sympathetic and parasympathetic nerves regulate cardiac and smooth muscle contraction.",
+    "Motor end plates are specialised synapses where acetylcholine binds nicotinic receptors on muscle membrane.",
+    "Lymphatic vessels collect excess interstitial fluid from muscle and drain to regional lymph nodes.",
+    "Lymph nodes filter lymph and can enlarge during local infection or inflammation.",
+    "Damage to motor nerves causes flaccid weakness and loss of muscle contraction.",
+    "Lymphatic drainage does not directly power contraction but supports tissue fluid balance."
+   ]
+  },
+  {
+   "h": "Histology and microanatomy",
+   "p": "Skeletal muscle shows striated fibres with repeating sarcomeres; cardiac muscle is branched and involuntary; smooth muscle lacks striations and contracts slowly. The sarcomere is the basic contractile unit containing actin and myosin filaments.",
+   "b": [
+    "Skeletal muscle fibres are multinucleated, striated cells arranged in parallel bundles.",
+    "Sarcomeres contain thin actin filaments and thick myosin filaments that slide during contraction.",
+    "Troponin and tropomyosin regulate actin binding sites in response to calcium ions.",
+    "Cardiac muscle cells branch, have one nucleus, and connect through intercalated discs.",
+    "Smooth muscle cells are spindle-shaped, non-striated, and controlled by autonomic and local signals.",
+    "Sarcoplasmic reticulum stores calcium and releases it when the muscle membrane is depolarised.",
+    "Mitochondria supply ATP needed for cross-bridge cycling and muscle relaxation."
+   ]
+  },
+  {
+   "h": "Functions and biomechanics",
+   "p": "Muscle contraction converts chemical energy from ATP into mechanical force for movement, posture, breathing, and circulation. Contraction types include isometric, isotonic, and tonic depending on length and tension changes.",
+   "b": [
+    "Cross-bridge cycling uses ATP hydrolysis to pull actin filaments toward the centre of the sarcomere.",
+    "Isometric contraction generates force without changing muscle length, as in holding a weight steady.",
+    "Isotonic contraction shortens muscle against a constant load, such as lifting an object.",
+    "Tetanic contraction is sustained force from repeated high-frequency motor neuron stimulation.",
+    "Cardiac muscle contracts rhythmically to pump blood without conscious control.",
+    "Smooth muscle contraction moves contents through the gut, airways, and blood vessels.",
+    "Muscle spindles detect stretch and trigger reflex contraction to maintain posture."
+   ]
+  },
+  {
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Disorders at any step from nerve signal to cross-bridge cycling cause weakness, paralysis, spasticity, or myotonia. A bedside example is difficulty rising from a chair suggesting proximal muscle weakness.",
+   "b": [
+    "Upper motor neuron lesions cause spasticity, hyperreflexia, and increased muscle tone.",
+    "Lower motor neuron lesions cause flaccid weakness, fasciculations, and reduced reflexes.",
+    "Myasthenia gravis causes fatigable weakness from antibodies against acetylcholine receptors.",
+    "Muscular dystrophies cause progressive muscle fibre degeneration and replacement by fat.",
+    "Hypokalaemia can impair membrane excitability and produce muscle weakness or paralysis.",
+    "Malignant hyperthermia is a severe reaction to anaesthetics causing sustained muscle contraction and fever.",
+    "Dystonia involves sustained involuntary contractions producing abnormal postures or twisting movements."
    ],
    "t": [
     {
-     "a": "Serum creatine kinase (CK)",
-     "b": "Is muscle cell membrane damaged? Elevated CK indicates myocyte injury (e.g., rhabdomyolysis, muscular dystrophy)."
+     "a": "Creatine kinase blood test",
+     "b": "Rises when muscle membrane is damaged; very high levels suggest rhabdomyolysis or myositis."
     },
     {
-     "a": "Electromyography (EMG)",
-     "b": "Is there a neuropathic or myopathic pattern? Myopathic shows low amplitude, short duration; neuropathic shows high amplitude, prolonged duration."
+     "a": "Electromyography",
+     "b": "Shows abnormal motor unit potentials in neuropathies and myopathies."
+    },
+    {
+     "a": "Acetylcholine receptor antibody test",
+     "b": "Positive result supports myasthenia gravis in a patient with fatigable weakness."
     }
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Calcium handling, phosphorylation of regulatory proteins, and autonomic input fine‑tune contraction strength and duration.",
+   "h": "Common injuries and pathology",
+   "p": "Muscle contraction turns chemical energy into force through actin-myosin cross-bridge cycling triggered by calcium. Failure at any step causes weakness, spasm, or abnormal tone.",
    "b": [
-    "Voltage‑gated L‑type Ca²⁺ channels trigger SR release (skeletal) or depend on extracellular Ca²⁺ (smooth).",
-    "Beta‑adrenergic stimulation ↑ cAMP → enhanced Ca²⁺ entry and faster relaxation."
+    "Skeletal muscle is voluntary and striated; cardiac is involuntary and rhythmic; smooth muscle lines viscera and vessels.",
+    "Acetylcholine release at the neuromuscular junction depolarises the sarcolemma and opens voltage-gated calcium channels.",
+    "Calcium binds troponin, shifts tropomyosin, exposes actin sites, and myosin heads pull using ATP hydrolysis.",
+    "Dystonia is sustained contraction causing abnormal postures; acute sustained spasms may follow antipsychotic starts or dose increases.",
+    "Bronchial smooth-muscle contraction causes bronchospasm, wheeze, and airway narrowing with increased secretions.",
+    "Low potassium disturbs membrane potential and can impair nerve transmission and skeletal or cardiac contraction."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Failure at any step produces characteristic clinical patterns: weakness, fatigue, spasticity, or flaccid paralysis.",
+   "h": "Imaging and examination",
+   "p": "Contraction itself is not directly imaged; tests assess muscle structure, electrical activity, and strength.",
    "b": [
-    "Neuromuscular junction disorders (e.g., myasthenia gravis) – reduced ACh receptors.",
-    "Channelopathies (e.g., periodic paralysis) – abnormal Na⁺/K⁺/Ca²⁺ channels.",
-    "Metabolic myopathies – insufficient ATP (e.g., McArdle disease)."
-   ],
-   "t": [
-    {
-     "a": "Acetylcholine receptor antibodies",
-     "b": "Is myasthenia gravis present? Positive antibodies confirm autoimmune NMJ blockade."
-    },
-    {
-     "a": "Serum electrolytes (K⁺, Ca²⁺)",
-     "b": "Do electrolyte shifts explain periodic paralysis? Low K⁺ or Ca²⁺ triggers attacks."
-    }
+    "Inspect for bulk, symmetry, abnormal posture, fasciculations, and involuntary sustained contractions.",
+    "Palpate for tone, tenderness, rigidity, and resistance to passive movement.",
+    "Test power against resistance and grade it consistently from zero to normal movement.",
+    "Electromyography records electrical activity and distinguishes nerve, junction, and muscle disorders.",
+    "Serum creatine kinase rises with muscle membrane damage; thyroid tests exclude hypothyroid myopathy.",
+    "CT or MRI shows structural muscle disease but does not measure contraction directly."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Recognising the level of dysfunction guides urgent care (e.g., malignant hyperthermia) and long‑term management (e.g., physiotherapy for dystrophies).",
+   "h": "Variations and congenital anomalies",
+   "p": "Most people share the same excitation-contraction machinery; inherited defects change proteins or channels.",
    "b": [
-    "Malignant hyperthermia – uncontrolled Ca²⁺ release after volatile anesthetics; treat with dantrolene.",
-    "Spastic paralysis (e.g., after stroke) – loss of inhibitory upper‑motor‑neuron signals; manage with baclofen.",
-    "Flaccid paralysis (e.g., botulism) – presynaptic blockade of ACh release; give antitoxin."
+    "Muscular dystrophies are genetic defects in structural proteins such as dystrophin causing progressive weakness.",
+    "Myotonia congenita is an inherited chloride-channel defect causing delayed relaxation after contraction.",
+    "Central core disease is a congenital ryanodine-receptor abnormality with weakness and malignant hyperthermia risk.",
+    "Fibre-type proportions vary between individuals and influence speed, endurance, and fatigability.",
+    "Smooth muscle density varies by organ and determines tone and contractile reserve in gut, bladder, and vessels."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the step‑wise cascade, typical lab patterns, and emergency presentations.",
+   "h": "Exam approach",
+   "p": "Ask about onset, distribution, triggers, fatigue, and associated swallowing, breathing, or cardiac symptoms.",
    "b": [
-    "Identify whether weakness is neurogenic vs myopathic by EMG.",
-    "Remember CK >5× normal suggests rhabdomyolysis; watch for renal failure.",
-    "Malignant hyperthermia: hypercarbia, hyperthermia, rigidity – treat immediately."
+    "Distinguish weakness from fatigue, pain, joint stiffness, and reduced effort before labelling it neurological.",
+    "Check proximal and distal power, tone, reflexes, and look for wasting or fasciculation.",
+    "Observe eyelids and facial muscles because myasthenia often causes fatigable ptosis or diplopia.",
+    "Test repeated contractions to detect fatigue or delayed relaxation suggesting channel or junction disease.",
+    "Check respiratory effort and bulbar function early because weakness can impair airway protection.",
+    "Escalate urgently if acute weakness involves breathing, swallowing, or cardiac rhythm."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly rising CK with myoglobinuria (risk of acute kidney injury).",
-  "Severe hyperthermia and rigidity after anesthesia (malignant hyperthermia).",
-  "Acute flaccid paralysis with respiratory compromise (botulism, Guillain‑Barré)."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does calcium cause contraction but not relaxation?",
-   "a": "Calcium binding to troponin exposes actin sites for myosin; removal of calcium by SERCA pumps restores tropomyosin blocking, allowing relaxation."
+   "q": "What is muscle contraction?",
+   "a": "Conversion of chemical energy into mechanical force by actin-myosin interaction using ATP."
   },
   {
-   "q": "Can muscle fatigue be due to low ATP alone?",
-   "a": "Yes; metabolic myopathies or prolonged exertion deplete ATP, limiting cross‑bridge cycling and causing fatigue."
+   "q": "What starts skeletal muscle contraction?",
+   "a": "A motor neuron releases acetylcholine, causing depolarisation and calcium release from the sarcoplasmic reticulum."
   },
   {
-   "q": "What distinguishes spastic from flaccid paralysis clinically?",
-   "a": "Spastic: increased tone, hyperreflexia, clonus. Flaccid: reduced tone, absent reflexes, muscle wasting."
+   "q": "What are the three muscle types?",
+   "a": "Skeletal, cardiac and smooth muscle."
   }
  ],
  "exam": [
-  "Explain the sequence from nerve impulse to cross‑bridge formation and where myasthenia gravis interrupts it.",
-  "Interpret a CK level of 8,000 U/L with dark urine – what diagnosis and immediate management steps?",
-  "Describe the pathophysiology and emergency treatment of malignant hyperthermia."
+  "Describe the steps of skeletal muscle contraction — neural signal, acetylcholine release, depolarisation, calcium release, troponin binding, tropomyosin shift, cross-bridge cycling, ATP-dependent relaxation.",
+  "Distinguish skeletal, cardiac and smooth muscle — skeletal is voluntary and striated, cardiac is involuntary and rhythmic, smooth is involuntary and found in viscera.",
+  "Explain excitation-contraction coupling in skeletal muscle — depolarisation opens voltage-gated L-type calcium channels, triggering sarcoplasmic reticulum calcium release.",
+  "Describe the role of ATP in contraction — hydrolysis powers myosin head movement and detachment from actin.",
+  "What happens when calcium binds troponin — tropomyosin moves to expose myosin-binding sites on actin.",
+  "Explain pendular movements — longitudinal smooth muscle contraction mixes intestinal contents back and forth.",
+  "Describe bronchial smooth muscle contraction — it causes bronchospasm and airway narrowing.",
+  "Define dystonia — sustained muscle contractions causing abnormal postures.",
+  "Why is potassium important for muscle contraction — it is the major intracellular cation needed for membrane potential and impulse transmission.",
+  "How does smooth muscle contraction affect the airway — it narrows bronchi and can produce wheeze and reduced breath sounds.",
+  "What causes acute sustained muscle contractions after antipsychotics — dopamine blockade can produce acute dystonia within hours or days.",
+  "Describe relaxation — calcium is pumped back into the sarcoplasmic reticulum, tropomyosin covers binding sites, and cross-bridges detach."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old man with severe malaria develops generalized weakness. Nerve conduction studies show reduced amplitude but normal velocity. Which mechanism best explains his muscle weakness?",
+   "o": [
+    "Impaired acetylcholine release at the neuromuscular junction",
+    "Defective sodium‑potassium ATPase activity in muscle membranes",
+    "Reduced extracellular potassium causing hyperpolarisation",
+    "Depletion of intracellular calcium stores in the sarcoplasmic reticulum",
+    "Inhibition of myosin ATPase activity"
+   ],
+   "a": 2,
+   "e": "Hyperkalemia is common in malaria; low extracellular potassium hyperpolarises muscle membranes, decreasing excitability and causing weakness. The other options describe different pathologies not typical for malaria‑related weakness."
+  },
+  {
+   "q": "A 30‑year‑old woman with systemic lupus presents with painless swelling of the hands. Laboratory shows anti‑U1 RNP antibodies. Which finding on EMG supports a diagnosis of myopathy rather than neuropathy?",
+   "o": [
+    "Fibrillation potentials at rest",
+    "Reduced recruitment of motor units with normal duration",
+    "Prolonged distal latency",
+    "Absent sensory nerve action potentials",
+    "Increased conduction velocity"
+   ],
+   "a": 1,
+   "e": "Myopathy shows reduced recruitment of motor units with normal duration because muscle fibers fire less frequently. Fibrillation potentials suggest denervation; prolonged latency and absent sensory potentials indicate neuropathy; conduction velocity changes are nerve‑related."
+  },
+  {
+   "q": "A 22‑year‑old male farmer presents with crampy abdominal pain after eating cassava. Serum potassium is 2.8 mmol/L. Which step in the excitation‑contraction coupling is most directly impaired?",
+   "o": [
+    "Opening of voltage‑gated L‑type calcium channels",
+    "Release of calcium from the sarcoplasmic reticulum",
+    "Binding of calcium to troponin C",
+    "Cross‑bridge formation between actin and myosin",
+    "ATP hydrolysis by myosin heads"
+   ],
+   "a": 2,
+   "e": "Low extracellular potassium reduces membrane depolarisation, limiting calcium influx and subsequent calcium release, but the step directly affected by low calcium is its binding to troponin C, preventing tropomyosin shift. The other steps occur later in the cascade."
+  },
+  {
+   "q": "A 68‑year‑old patient with chronic heart failure has dyspnoea and a wheeze that improves with bronchodilator inhalation. Which type of smooth‑muscle contraction is responsible for the wheeze?",
+   "o": [
+    "Tonic contraction of bronchial smooth muscle",
+    "Phasic contraction of laryngeal muscles",
+    "Tetanic contraction of intercostal skeletal muscle",
+    "Spontaneous rhythmic contraction of diaphragmatic muscle fibers",
+    "Sustained contraction of vascular smooth muscle"
+   ],
+   "a": 0,
+   "e": "Bronchial smooth‑muscle undergoes tonic (sustained) contraction during bronchospasm, narrowing airways and producing wheeze. Laryngeal muscles are skeletal; intercostal and diaphragmatic muscles are not smooth; vascular smooth muscle does not cause wheeze."
+  },
+  {
+   "q": "A 55‑year‑old woman with Parkinson’s disease develops dystonia of the neck after increasing her levodopa dose. Which pathophysiologic change underlies dystonia?",
+   "o": [
+    "Excessive dopamine stimulation of the basal ganglia output nuclei",
+    "Reduced GABA release from the striatum",
+    "Increased acetylcholine activity at muscarinic receptors",
+    "Loss of inhibitory interneuron activity in the spinal cord",
+    "Hyperexcitability of motor cortex pyramidal cells"
+   ],
+   "a": 0,
+   "e": "Levodopa excess raises dopamine levels, over‑activating basal ganglia pathways that disinhibit motor output, leading to sustained muscle contractions (dystonia). The other options describe mechanisms not directly linked to levodopa‑induced dystonia."
+  },
+  {
+   "q": "A 40‑year‑old nurse presents with sudden onset of muscle rigidity after receiving haloperidol for agitation. Which laboratory finding best supports the diagnosis of neuroleptic malignant syndrome?",
+   "o": [
+    "Serum CK > 1000 U/L",
+    "Serum sodium < 130 mmol/L",
+    "Serum calcium > 2.6 mmol/L",
+    "Serum magnesium < 0.7 mmol/L",
+    "Serum lactate < 1 mmol/L"
+   ],
+   "a": 0,
+   "e": "Neuroleptic malignant syndrome causes massive muscle breakdown, raising creatine kinase above 1000 U/L. Electrolyte disturbances may occur but are not diagnostic; lactate is usually elevated, not reduced."
+  },
+  {
+   "q": "A patient with acute asthma has wheeze and reduced breath sounds from bronchial smooth-muscle contraction. Which drug class is first-line for rapid bronchodilation?",
+   "o": [
+    "Inhaled short-acting beta-2 agonist",
+    "Oral theophylline",
+    "Inhaled anticholinergic alone",
+    "Systemic antihistamine",
+    "Oral leukotriene antagonist"
+   ],
+   "a": 0,
+   "e": "Short-acting beta-2 agonists relax bronchial smooth muscle quickly. Anticholinergics are add-ons, not first-line alone. Theophylline, antihistamines and leukotriene antagonists are not rapid first-line bronchodilators."
+  },
+  {
+   "q": "A child with severe diarrhoea develops weakness. Potassium is the major intracellular cation needed for muscle contraction. Which finding supports hypokalaemia?",
+   "o": [
+    "Flaccid muscle weakness",
+    "Bradycardia with tall T waves",
+    "Hyperreflexia with clonus",
+    "Warm swollen joints",
+    "Bounding pulses"
+   ],
+   "a": 0,
+   "e": "Hypokalaemia impairs muscle membrane excitability causing flaccid weakness. Tall T waves suggest hyperkalaemia. The other options are not typical of hypokalaemia."
+  },
+  {
+   "q": "A patient develops sustained neck muscle contractions and abnormal posture two days after starting an antipsychotic. What is this?",
+   "o": [
+    "Acute dystonia",
+    "Parkinsonism",
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome",
+    "Akathisia"
+   ],
+   "a": 0,
+   "e": "Acute dystonia is sustained muscle contraction causing abnormal postures, often hours to days after antipsychotic start. Parkinsonism is bradykinesia and rigidity; tardive dyskinesia is late involuntary movements; NMS includes fever and rigidity; akathisia is inner restlessness."
+  },
+  {
+   "q": "During cross-bridge cycling, ATP hydrolysis powers myosin head movement and detachment. What happens immediately after ATP binds to myosin?",
+   "o": [
+    "Myosin detaches from actin",
+    "Calcium binds troponin",
+    "Tropomyosin blocks binding sites",
+    "ADP is released",
+    "Sarcomere shortens"
+   ],
+   "a": 0,
+   "e": "ATP binding causes myosin head detachment from actin. Calcium binding to troponin occurs earlier; tropomyosin movement exposes sites; ADP release and power stroke follow detachment."
+  },
+  {
+   "q": "A patient in respiratory distress has stridor, wheeze and accessory muscle use from airway narrowing. Which mechanism best explains bronchial smooth-muscle contraction in asthma?",
+   "o": [
+    "Bronchospasm from smooth-muscle contraction",
+    "Laryngeal tumour",
+    "Pleural effusion",
+    "Pulmonary embolism",
+    "Diaphragmatic paralysis"
+   ],
+   "a": 0,
+   "e": "Bronchospasm narrows airways through bronchial smooth-muscle contraction, causing wheeze and distress. The other options do not primarily involve bronchial smooth-muscle contraction."
+  },
+  {
+   "q": "Skeletal muscle contraction begins when acetylcholine causes depolarisation. Which ion triggers exposure of myosin-binding sites on actin?",
+   "o": [
+    "Calcium",
+    "Sodium",
+    "Potassium",
+    "Magnesium",
+    "Chloride"
+   ],
+   "a": 0,
+   "e": "Calcium binds troponin, moving tropomyosin to expose myosin-binding sites. Sodium drives depolarisation; potassium and magnesium do not expose these sites; chloride is not the trigger."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the sliding filament mechanism of skeletal muscle contraction.",
+   "marks": 5,
+   "answer": "Action potential travels along motor neuron and muscle membrane, releasing acetylcholine at the neuromuscular junction. This depolarises the sarcolemma, triggering voltage-gated calcium channels to release calcium from the sarcoplasmic reticulum. Calcium binds troponin, shifting tropomyosin to expose myosin-binding sites on actin. Myosin heads attach, forming cross-bridges; ATP hydrolysis powers the power stroke, sliding actin past myosin and shortening the sarcomere."
+  },
+  {
+   "q": "List four features of dystonia as a movement disorder.",
+   "marks": 5,
+   "answer": "Dystonia presents with sustained muscle contractions causing abnormal postures or repetitive movements. Onset is often subacute, occurring hours to days after starting or increasing antipsychotic medication. It may affect the neck (torticollis), eyes (blepharospasm) or limbs. Examination reveals twisting, repetitive movements and fixed postures."
+  },
+  {
+   "q": "Explain the role of potassium in muscle contraction.",
+   "marks": 5,
+   "answer": "Potassium is the major intracellular cation essential for maintaining the resting membrane potential of muscle cells. It is critical for the propagation of nerve impulses and the initiation of muscle contraction. Abnormal potassium levels disrupt excitability, leading to weakness, paralysis, or cardiac arrhythmias."
+  },
+  {
+   "q": "Describe the clinical features of bronchial smooth‑muscle contraction in asthma.",
+   "marks": 5,
+   "answer": "Bronchial smooth‑muscle contraction causes bronchospasm, leading to wheeze, reduced breath sounds, and tachypnoea. Patients use accessory muscles of respiration. Increased mucus secretions further narrow airways, and severe cases may show stridor or silent chest indicating life‑threatening obstruction."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Outline the pathophysiology, clinical features, investigations, and management of acute severe asthma.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Airway inflammation and bronchial smooth‑muscle contraction cause intermittent obstruction. Triggers include allergens, infection, or exercise. Inflammation oedema the mucosa, while bronchospasm narrows the lumen; mucus plugging adds further resistance. **Clinical features (5 marks)** Patients report dyspnoea, wheeze, chest tightness, and cough. On examination there may be reduced breath sounds, use of accessory muscles, and prolonged expiratory phase. Severe cases show silent chest, paradoxical abdominal breathing, and cyanosis. **Investigations (5 marks)** Spirometry shows reversible airflow obstruction (FEV1 < 70% predicted). Peak flow monitoring documents variability. Arterial blood gases assess hypoxia and CO2 retention; chest X‑ray excludes pneumonia or pneumothorax. **Management (5 marks)** Mild attacks require short‑acting beta‑2 agonist inhaler (e.g., salbutamol). Moderate‑severe cases need oxygen, repeated bronchodilators, and systemic corticosteroids to reduce inflammation. In life‑threatening respiratory failure, intravenous magnesium, inhaled helium‑oxygen, or mechanical ventilation may be necessary. **Complications (0 marks, not required)** No complications section required for this mark allocation."
+  }
  ],
  "related": [
-  "Neuromuscular junction disorders",
-  "Rhabdomyolysis",
-  "Malignant hyperthermia",
-  "Spasticity",
-  "Metabolic myopathies",
-  "Electrolyte disturbances"
+  "Neuromuscular junction",
+  "Excitation-contraction coupling",
+  "Calcium homeostasis",
+  "Smooth muscle physiology",
+  "Dystonia",
+  "Bronchospasm",
+  "Hypokalemia",
+  "ATP metabolism"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "anatomy",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

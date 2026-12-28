@@ -1,168 +1,552 @@
 {
  "medical": true,
- "title": "Amenorrhoea",
+ "clinicalScope": "Amenorrhoea in women of reproductive age in East African low-resource hospitals",
+ "title": "Amenorrhoea Obstetrics Gynaecology",
  "subject": "Obstetrics & gynaecology",
- "summary": "Amenorrhoea is the absence of menstrual bleeding for at least three cycles or 12 weeks in a woman of reproductive age. It requires systematic assessment of physiological, anatomical and systemic causes, especially those common in low‑resource settings.",
+ "summary": "Amenorrhoea means no menstrual periods. Primary amenorrhoea is no period by age 15 with normal secondary sexual characteristics, or by age 13 without them. Secondary amenorrhoea is absence of periods for three months or more in someone who previously menstruated. Pregnancy must be excluded first.",
  "aka": [
-  "Primary amenorrhoea",
-  "Secondary amenorrhoea"
+  "absence of menstruation",
+  "primary amenorrhoea",
+  "secondary amenorrhoea"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "No periods by age 15 or three missed months after periods have started"
+  },
+  {
+   "a": "First step",
+   "b": "Exclude pregnancy with a urine or blood pregnancy test"
+  },
+  {
+   "a": "Key tests",
+   "b": "FSH, LH, prolactin, TSH, estradiol and pelvic ultrasound"
+  },
+  {
+   "a": "Management",
+   "b": "Treat the cause and protect bone and endometrium"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Amenorrhoea is defined as no menstrual flow for ≥3 consecutive months in a previously menstruating woman (secondary) or no menses by age 15 with normal secondary sexual characteristics (primary). Diagnosis starts with a focused history and basic examination.",
+   "h": "Definition and classification",
+   "p": "Amenorrhoea is the absence of menstrual bleeding. It is divided into primary and secondary types based on age and previous menstruation.",
    "b": [
-    "Ask about age of menarche, cycle pattern, pregnancy possibility, stress, weight change, medications, and systemic symptoms.",
-    "Physical exam: assess BMI, signs of virilisation, thyroid, galactorrhoea, and pelvic exam for anatomical obstruction."
+    "Primary amenorrhoea: no period by age 15 with normal secondary sexual characteristics",
+    "Primary amenorrhoea: no period by age 13 without secondary sexual characteristics",
+    "Secondary amenorrhoea: no periods for three months or more after established menstruation",
+    "Oligomenorrhoea means infrequent periods, not complete absence",
+    "Pregnancy is the commonest cause of secondary amenorrhoea and must be excluded first",
+    "Causes are grouped as outflow tract, ovarian, pituitary or hypothalamic"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by duration and impact on health (e.g., bone density loss, infertility). Staging follows the WHO classification for reproductive health: mild (≤6 weeks), moderate (6 weeks–6 months), severe (>6 months or complications).",
+   "h": "Epidemiology",
+   "p": "Amenorrhoea affects girls and women of reproductive age. Patterns differ by setting and underlying cause.",
    "b": [
-    "Mild: often functional, reversible.",
-    "Moderate: may need hormonal work‑up.",
-    "Severe: risk of osteopenia, requires urgent investigation."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped into endocrine, anatomical, systemic disease and iatrogenic categories. In East African low‑resource settings, infectious and nutritional causes are common.",
-   "b": [
-    "Endocrine: pregnancy, hyperprolactinaemia, thyroid disease, polycystic ovary syndrome.",
-    "Anatomical: Asherman's syndrome, cervical stenosis, uterine synechiae after curettage.",
-    "Systemic/infectious: HIV, TB (pelvic), malaria‑related weight loss, schistosomiasis, severe anemia.",
-    "Iatrogenic: hormonal contraceptives, chemotherapy, long‑term glucocorticoids."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report missed periods, often with associated symptoms that clue to the aetiology.",
-   "b": [
-    "Pregnancy: positive urine test, breast tenderness.",
-    "Hyperprolactinaemia: galactorrhoea, headache.",
-    "PCOS: hirsutism, acne, obesity.",
-    "Asherman's: history of D&C, scant or absent flow, normal secondary sexual characteristics."
-   ]
-  },
-  {
-   "h": "Investigations",
+    "Primary amenorrhoea is uncommon and often linked to congenital or chromosomal conditions",
+    "Secondary amenorrhoea is more common and frequently related to pregnancy, weight change or stress",
+    "In Kenya and East Africa, early pregnancy and nutritional stress are important contributors",
+    "Limited access to contraception increases unrecognised pregnancy as a cause",
+    "Chronic illness and malnutrition are more frequent in low-resource hospitals",
+    "Exact regional prevalence figures are not reliably available"
+   ],
    "t": [
     {
-     "a": "Pregnancy test (urine β‑hCG)",
-     "b": "Is pregnancy present? Positive → manage as obstetric case; negative → continue work‑up."
+     "a": "Urine pregnancy test",
+     "b": "Confirms or excludes pregnancy before further work-up"
     },
     {
-     "a": "Serum prolactin",
-     "b": "Is hyperprolactinaemia present? Elevated → MRI pituitary if available; treat with bromocriptine if MRI not possible."
-    },
-    {
-     "a": "Thyroid function tests (TSH, free T4)",
-     "b": "Is thyroid dysfunction present? Abnormal → treat hypo‑ or hyper‑thyroidism."
-    },
-    {
-     "a": "Serum FSH, LH, estradiol",
-     "b": "Is ovarian failure likely? High FSH/LH with low estradiol → primary ovarian insufficiency."
-    },
-    {
-     "a": "Pelvic ultrasound (trans‑abdominal if trans‑vaginal unavailable)",
-     "b": "Is there uterine synechiae, ovarian cysts, or uterine mass? Findings guide surgical vs medical management."
-    },
-    {
-     "a": "HIV test (rapid)",
-     "b": "Is HIV infection present? Positive → consider opportunistic infections, endocrine effects."
-    },
-    {
-     "a": "CBC and ferritin",
-     "b": "Is severe anemia present? Low Hb/ferritin may explain functional hypothalamic suppression."
+     "a": "Pelvic ultrasound",
+     "b": "Shows uterus and ovaries and detects outflow tract abnormalities"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain presentations demand urgent action.",
+   "h": "Aetiology and risk factors",
+   "p": "Causes depend on whether amenorrhoea is primary or secondary. Pregnancy is always excluded first in secondary amenorrhoea.",
    "b": [
-    "Severe abdominal pain with fever → pelvic infection or abscess.",
-    "Rapid weight loss, vomiting → eating disorder or severe systemic disease.",
-    "Signs of hypovolaemia (pallor, tachycardia) → consider massive bleeding from uterine pathology."
+    "Primary: Turner syndrome causes gonadal dysgenesis and absent puberty",
+    "Primary: Müllerian agenesis gives normal secondary sexual characteristics but no uterus",
+    "Primary: imperforate hymen or transverse vaginal septum blocks menstrual outflow",
+    "Secondary: polycystic ovary syndrome causes chronic anovulation",
+    "Secondary: hypothalamic suppression from weight loss, excessive exercise, stress or chronic illness",
+    "Secondary: hyperprolactinaemia, thyroid disease and premature ovarian insufficiency"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first; provide hormonal support when needed; monitor bone health and fertility goals.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Disruption of the hypothalamic-pituitary-ovarian axis or outflow tract prevents cyclical bleeding. Each step produces measurable clinical or laboratory clues.",
    "b": [
-    "Pregnancy: obstetric care.",
-    "Hyperprolactinaemia: dopamine agonist (bromocriptine) – avoids estrogen‑dependent tumour growth.",
-    "Thyroid disease: levothyroxine or antithyroid drugs – restores normal HPO axis.",
-    "Asherman's syndrome: hysteroscopic adhesiolysis; give estrogen‑progesterone sequential therapy to prevent re‑scarring.",
-    "PCOS: weight loss, metformin (if glucose intolerance) – improves insulin resistance, not first‑line hormonal therapy.",
-    "Severe anemia: transfusion if haemodynamically unstable, iron supplementation thereafter."
+    "Hypothalamic failure reduces gonadotropin-releasing hormone, lowering FSH and LH",
+    "Low FSH and LH reduce ovarian oestradiol, so the endometrium does not proliferate",
+    "Raised prolactin suppresses gonadotropin release and may cause galactorrhoea",
+    "Ovarian failure raises FSH and LH with low oestradiol and hot flushes",
+    "Outflow tract obstruction allows cyclic endometrial bleeding but no vaginal blood loss",
+    "Asherman syndrome causes intrauterine adhesions after uterine surgery or infection"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Re‑evaluate menstrual return, bone density, and psychosocial impact.",
+   "h": "Pathology and organ changes",
+   "p": "Amenorrhoea means absence of menstrual periods. Primary amenorrhoea is no period by age 15 with normal secondary sexual characteristics, or by age 13 without them; secondary amenorrhoea is no period for six months after previously regular cycles, or twelve months after irregular cycles.",
    "b": [
-    "Repeat β‑hCG after 2 weeks if initial test negative but suspicion remains.",
-    "Check serum prolactin and thyroid function after treatment of identified cause.",
-    "Bone mineral density scan after >12 months of amenorrhoea in women <30 years."
+    "Ovaries may show follicles, cysts, or stromal changes depending on cause.",
+    "Uterus may be small, scarred, or normally sized.",
+    "Pituitary may show adenoma or normal tissue.",
+    "Hypothalamus may have disrupted GnRH pulse secretion.",
+    "Endometrium may be thin or absent due to low oestrogen.",
+    "Cervix and vagina may be absent or blocked in outflow tract anomalies."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Clinical features",
+   "p": "The patient reports no menstrual bleeding. Associated symptoms depend on the underlying cause and hormone status.",
    "b": [
-    "Oligomenorrhoea (infrequent periods) – cycles >35 days but still present.",
-    "Polymenorrhoea (frequent periods) – cycles <21 days.",
-    "Metrorrhagia (irregular bleeding) – bleeding between cycles, not absence."
+    "Primary amenorrhoea: no menarche by expected age.",
+    "Secondary amenorrhoea: periods stop for six months or more.",
+    "Galactorrhoea suggests prolactin excess.",
+    "Hot flushes suggest low oestrogen or ovarian failure.",
+    "Headache or visual field loss suggests pituitary lesion.",
+    "Hirsutism or acne suggests androgen excess such as PCOS."
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "History and examination",
+   "p": "Take a structured history and examine growth and pubertal development. Always exclude pregnancy first.",
    "b": [
-    "Serum prolactin can be transiently elevated by stress; repeat after 30 min if borderline.",
-    "TSH may be normal in early central hypothyroidism; consider free T4."
+    "Ask about age at menarche, cycle pattern, weight change, exercise, stress.",
+    "Ask about medicines, galactorrhoea, headache, visual symptoms, hot flushes.",
+    "Ask about prior uterine surgery or infection suggesting Asherman syndrome.",
+    "Measure height, weight, body mass index.",
+    "Inspect for secondary sexual characteristics and androgen excess.",
+    "Check blood pressure, thyroid, breasts for discharge, and pelvic organs if indicated."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "First-line tests exclude pregnancy and assess the hypothalamic-pituitary-ovarian axis. Further imaging depends on results.",
+   "t": [
+    {
+     "a": "Urine or serum pregnancy test",
+     "b": "Answers whether amenorrhoea is due to pregnancy. Positive means pregnant; negative requires further evaluation."
+    },
+    {
+     "a": "Serum prolactin",
+     "b": "Answers whether prolactin excess is present. High levels suggest prolactinoma or medication effect."
+    },
+    {
+     "a": "Serum TSH",
+     "b": "Answers whether thyroid disease contributes. Abnormal TSH suggests hypothyroidism or hyperthyroidism."
+    },
+    {
+     "a": "Serum FSH and LH",
+     "b": "Answers whether ovarian failure or hypothalamic-pituitary dysfunction is present. High FSH suggests ovarian failure; low or inappropriately normal levels suggest hypothalamic or pituitary cause."
+    },
+    {
+     "a": "Pelvic ultrasound",
+     "b": "Answers whether uterus and ovaries are present and normal. Absent uterus suggests Mullerian agenesis; thickened endometrium suggests outflow obstruction."
+    },
+    {
+     "a": "Pituitary MRI",
+     "b": "Answers whether a pituitary lesion explains persistent hyperprolactinaemia or neurological symptoms. A lesion supports prolactinoma or other sellar mass."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Amenorrhoea means absence of menstrual periods. Primary amenorrhoea is no periods by age fifteen with normal secondary sexual characteristics, or by age thirteen without them; secondary amenorrhoea is no periods for six months after previously regular cycles, or twelve months after irregular cycles.",
+   "b": [
+    "Pregnancy must be excluded first in any woman of reproductive age with secondary amenorrhoea.",
+    "Polycystic ovary syndrome causes chronic anovulation with oligomenorrhoea or amenorrhoea, often with hirsutism and acne.",
+    "Hypothalamic suppression from weight loss, excessive exercise, stress or chronic illness lowers gonadotrophin release.",
+    "Hyperprolactinaemia suppresses gonadotrophin-releasing hormone and may cause galactorrhoea.",
+    "Thyroid disease, either hypo- or hyperthyroidism, can disturb menstrual frequency.",
+    "Premature ovarian insufficiency is loss of ovarian function before age forty with raised FSH and low oestradiol.",
+    "Asherman syndrome follows uterine curettage or infection and causes intrauterine adhesions with scanty or absent bleeding.",
+    "Müllerian agenesis, imperforate hymen or transverse vaginal septum cause primary amenorrhoea with normal puberty and cyclic pain if endometrium is present.",
+    "Turner syndrome and other gonadal dysgenesis cause primary amenorrhoea with absent puberty and short stature.",
+    "Disorders of sex development may present with primary amenorrhoea and atypical genital development."
+   ],
+   "t": [
+    {
+     "a": "Urine or serum pregnancy test",
+     "b": "First test in secondary amenorrhoea; positive result redirects care to early pregnancy complications."
+    },
+    {
+     "a": "Serum prolactin",
+     "b": "Raised levels suggest prolactinoma or medication effect; normal levels make prolactin-mediated amenorrhoea unlikely."
+    },
+    {
+     "a": "Serum TSH",
+     "b": "Abnormal TSH indicates thyroid dysfunction as a reversible cause of menstrual disturbance."
+    },
+    {
+     "a": "Serum FSH, LH and oestradiol",
+     "b": "High FSH with low oestradiol suggests ovarian failure; low or inappropriately normal gonadotrophins suggest hypothalamic or pituitary cause."
+    },
+    {
+     "a": "Pelvic ultrasound",
+     "b": "Assesses uterus, ovaries and endometrial thickness; identifies Müllerian anomalies or polycystic ovarian morphology."
+    },
+    {
+     "a": "Pituitary MRI",
+     "b": "Indicated for persistent unexplained hyperprolactinaemia or neurological symptoms such as headache or visual field loss."
+    }
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Severity is not staged by tumour-like criteria but by duration, oestrogen status and reproductive goals. Prolonged hypo-oestrogenism risks bone loss, while chronic unopposed oestrogen from anovulation risks endometrial hyperplasia.",
+   "b": [
+    "Primary amenorrhoea: no menarche by age fifteen with normal puberty, or by age thirteen without puberty.",
+    "Secondary amenorrhoea: absence of periods for six months after regular cycles or twelve months after irregular cycles.",
+    "Oligomenorrhoea: cycles longer than thirty-five days or fewer than nine periods per year.",
+    "Hypo-oestrogenic amenorrhoea: low oestradiol with symptoms such as hot flushes and vaginal dryness; bone protection needed if prolonged.",
+    "Oestrogenic anovulatory amenorrhoea: normal or high oestradiol with thin or thickened endometrium; requires endometrial protection.",
+    "Pregnancy-associated amenorrhoea: must be excluded before any hormonal treatment because therapy could harm an early pregnancy."
+   ],
+   "t": [
+    {
+     "a": "Bone mineral density scan",
+     "b": "Considered in prolonged hypo-oestrogenism; low T-score indicates osteoporosis risk and guides calcium, vitamin D and hormone replacement decisions."
+    },
+    {
+     "a": "Endometrial sampling or ultrasound thickness",
+     "b": "Used when chronic anovulation is suspected; thickened endometrium raises concern for hyperplasia and may require sampling."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management begins with excluding pregnancy and identifying the cause, then treats the underlying disorder while protecting bone and endometrium and discussing fertility wishes.",
+   "b": [
+    "Perform urine or serum pregnancy test before any hormonal treatment in a woman of reproductive age.",
+    "Take history for weight change, exercise, stress, eating disorders, medicines, galactorrhoea, headache, visual symptoms and prior uterine surgery.",
+    "Examine height, weight, body mass index, secondary sexual characteristics, thyroid, breasts and pelvis as appropriate.",
+    "Check prolactin, TSH, FSH, LH, oestradiol and androgen profile; arrange pelvic ultrasound and pituitary MRI if indicated.",
+    "Treat the cause: nutritional rehabilitation and reduced exercise for hypothalamic suppression; thyroid treatment for thyroid disease; dopamine agonist for prolactinoma; lifestyle and ovulation induction for PCOS.",
+    "Give combined oral contraceptive or cyclic progesterone for bone protection in hypo-oestrogenism and endometrial protection in chronic anovulation.",
+    "Address fertility goals with ovulation induction or referral to reproductive endocrinology when pregnancy is desired.",
+    "Review symptoms, bone health and menstrual pattern every three to six months and adjust treatment according to response."
+   ],
+   "t": [
+    {
+     "a": "Combined oral contraceptive pill",
+     "b": "Provides oestrogen for bone and progestogen for endometrial protection; not used if pregnancy is possible or contraindicated."
+    },
+    {
+     "a": "Cyclic medroxyprogesterone or norethisterone",
+     "b": "Protects endometrium in anovulation; cannot be used until pregnancy is excluded."
+    },
+    {
+     "a": "Dopamine agonist such as cabergoline",
+     "b": "Lowers prolactin and restores ovulation in prolactinoma; requires baseline and follow-up prolactin and MRI assessment."
+    },
+    {
+     "a": "Clomiphene or letrozole",
+     "b": "Induces ovulation in selected infertility cases after specialist assessment; not first-line without cause identified."
+    }
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used include combined oral contraceptives, cyclic progestogens, dopamine agonists and ovulation inducers; choice depends on cause, oestrogen status and fertility plans.",
+   "b": [
+    "Combined oral contraceptive: ethinylestradiol plus progestogen; suppresses hypothalamic-pituitary-ovarian axis and provides cycle control.",
+    "Absorbed orally with variable bioavailability due to first-pass metabolism; metabolised in liver; eliminated in bile and urine.",
+    "Adverse effects include nausea, breast tenderness, breakthrough bleeding, mood change and rare venous thromboembolism.",
+    "Contraindications include pregnancy, unexplained vaginal bleeding, active thromboembolic disease and uncontrolled hypertension.",
+    "Interacts with enzyme-inducing anticonvulsants and rifampicin, which may reduce contraceptive effectiveness.",
+    "Monitor blood pressure, weight, mood and breakthrough bleeding; assess thromboembolic symptoms at each visit.",
+    "Cyclic progestogen such as medroxyprogesterone or norethisterone: converts proliferative endometrium to secretory and causes withdrawal bleeding.",
+    "Absorbed orally, metabolised in liver, excreted in urine; half-life varies by agent.",
+    "Adverse effects include bloating, breast tenderness, mood changes and irregular spotting.",
+    "Contraindicated in pregnancy, undiagnosed vaginal bleeding and active liver disease.",
+    "May interact with enzyme inducers; monitor bleeding pattern and liver symptoms if used long term.",
+    "Dopamine agonist such as cabergoline: stimulates dopamine D2 receptors, inhibiting prolactin secretion from lactotrophs.",
+    "Well absorbed orally, extensively metabolised in liver, eliminated mainly in bile; long half-life allows twice-weekly dosing.",
+    "Adverse effects include nausea, dizziness, postural hypotension and rarely impulse-control disorders.",
+    "Contraindicated in uncontrolled hypertension and known hypersensitivity; caution in cardiac valve disease.",
+    "May interact with antihypertensives and other dopamine antagonists; monitor prolactin, blood pressure and symptoms."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Amenorrhoea means absence of menstrual periods. It can signal pregnancy, hormone problems, or outflow tract blockage and may affect bone health and fertility.",
+   "b": [
+    "Pregnancy must be excluded first in any woman of reproductive age with secondary amenorrhoea.",
+    "Prolonged low oestrogen causes bone loss and increases fracture risk.",
+    "Chronic anovulation without progesterone exposure raises endometrial hyperplasia risk.",
+    "Headache, visual field loss, or galactorrhoea may indicate a pituitary lesion.",
+    "Hot flushes before age 40 suggest premature ovarian insufficiency.",
+    "Prior uterine surgery or infection raises suspicion of Asherman syndrome."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Pregnancy is the most common cause of secondary amenorrhoea and must be confirmed before further workup. Breastfeeding can suppress ovulation through prolactin.",
+   "b": [
+    "Pregnancy: amenorrhoea with positive urine pregnancy test confirms early pregnancy.",
+    "Breastfeeding: high prolactin suppresses GnRH and may cause lactational amenorrhoea.",
+    "Newborns: imperforate hymen presents as primary amenorrhoea at puberty with cyclical pain.",
+    "Children: Turner syndrome causes primary amenorrhoea with short stature and absent puberty.",
+    "Older people: menopause after age 45 is expected, not pathological amenorrhoea.",
+    "HIV: chronic illness and antiretroviral effects can disrupt the hypothalamic-pituitary-ovarian axis."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention targets modifiable causes such as undernutrition and excessive exercise. Secondary prevention detects hormone disorders early to protect bone and fertility. Tertiary prevention limits complications of established disease.",
+   "b": [
+    "Primary prevention: maintain adequate nutrition and avoid excessive exercise to preserve ovulation.",
+    "Secondary prevention: check prolactin, TSH, FSH, LH and estradiol in persistent amenorrhoea.",
+    "Tertiary prevention: give hormone replacement or combined contraception for bone protection in hypo-oestrogenism.",
+    "No vaccination prevents amenorrhoea; rubella vaccination protects future pregnancy.",
+    "Screening: pelvic ultrasound assesses uterus and ovaries when anatomy is uncertain.",
+    "Public health: educate girls and health workers that absent periods need assessment, not acceptance."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain with fever",
-  "Sudden heavy vaginal bleeding",
-  "Signs of shock (tachycardia, hypotension, pallor)"
+  "Pregnancy with abdominal pain or heavy bleeding",
+  "Sudden severe pelvic pain",
+  "Heavy vaginal bleeding with dizziness or fainting",
+  "Positive pregnancy test with amenorrhoea and shoulder-tip pain",
+  "Signs of severe anaemia such as marked pallor and breathlessness"
  ],
  "faq": [
   {
-   "q": "Can amenorrhoea be normal?",
-   "a": "Yes, during pregnancy, lactation, or after menopause; otherwise it signals an underlying disorder."
+   "q": "What is primary amenorrhoea?",
+   "a": "No periods by age 15 with normal secondary sexual characteristics, or by age 13 without them."
   },
   {
-   "q": "Why is a pregnancy test the first test?",
-   "a": "Pregnancy is the most common cause of missed periods and requires urgent obstetric management."
+   "q": "What is secondary amenorrhoea?",
+   "a": "No periods for six months or more in someone who previously had periods."
   },
   {
-   "q": "What is Asherman's syndrome?",
-   "a": "Intra‑uterine adhesions usually after curettage that block endometrial shedding, causing secondary amenorrhoea."
+   "q": "Why must pregnancy be excluded first?",
+   "a": "Pregnancy is the commonest cause of secondary amenorrhoea and must be ruled out before other tests or treatment."
   }
  ],
  "exam": [
-  "A 22‑year‑old woman presents with 4 months of missed periods, hirsutism and BMI = 32 kg/m² — what is the most likely diagnosis and first investigation? — PCOS; obtain serum testosterone and LH/FSH ratio after ruling out pregnancy.",
-  "A patient with a history of D&C for incomplete miscarriage now has amenorrhoea for 6 months — which condition should you suspect and how would you confirm it? — Asherman's syndrome; perform pelvic ultrasound and consider hysteroscopy.",
-  "In a woman with HIV on antiretroviral therapy, amenorrhoea persists for 8 months — which endocrine abnormality is common and what test is indicated? — Hyperprolactinaemia; serum prolactin level.",
-  "A 30‑year‑old with severe anemia (Hb = 6 g/dL) and amenorrhoea for 3 months — what is the pathophysiological link and immediate management? — Functional hypothalamic amenorrhoea from energy deficiency; transfuse if unstable, start iron therapy.",
-  "How would you manage amenorrhoea caused by a pituitary macroadenoma when MRI is unavailable? — Treat presumptive hyperprolactinaemia with bromocriptine and refer for surgical evaluation if visual symptoms develop.",
-  "A woman reports amenorrhoea after starting depot medroxyprogesterone acetate — what counselling should you give? — Explain that hormonal contraception suppresses ovulation and menses; reassure that fertility returns after discontinuation.",
-  "What red‑flag symptom in a patient with amenorrhoea mandates urgent referral? — Acute pelvic pain with fever suggesting pelvic infection or abscess.",
-  "Why is estrogen‑progesterone sequential therapy given after hysteroscopic adhesiolysis? — To promote endometrial regeneration and prevent re‑adhesion formation."
+  "A 16-year-old has never menstruated and has no breast development — what to do next: assess height, weight, pubic hair and breast stage, then measure FSH, LH, prolactin, TSH and estradiol and perform pelvic ultrasound to distinguish gonadal, hypothalamic-pituitary or outflow-tract causes",
+  "A woman with amenorrhoea and galactorrhoea — what distinguishes hyperprolactinaemia: measure prolactin, exclude pregnancy and medicines, consider pituitary MRI if persistently high or neurological signs are present",
+  "A patient with amenorrhoea, hot flushes and elevated FSH — why combined hormonal contraception may be avoided: premature ovarian insufficiency needs individualised oestrogen replacement for bone and cardiovascular protection rather than automatic contraceptive use",
+  "Amenorrhoea after a dilatation and curettage — what distinguishes Asherman syndrome: history of uterine surgery followed by scanty or absent periods, suspected on ultrasound or hysteroscopy and confirmed by direct visualisation of intrauterine adhesions",
+  "Amenorrhoea with low body mass and excessive exercise — what to do next: assess eating patterns and weight, measure FSH, LH, estradiol and TSH, and address nutrition and exercise before considering hormonal treatment",
+  "Amenorrhoea with hirsutism and acne — what distinguishes PCOS: chronic anovulation with clinical or biochemical hyperandrogenism after excluding thyroid disease, hyperprolactinaemia and premature ovarian insufficiency",
+  "A sexually active teenager with amenorrhoea and unilateral lower abdominal pain — why ectopic pregnancy must be excluded: perform urine pregnancy test immediately, and if positive assess for haemoperitoneum and arrange urgent ultrasound and surgical review",
+  "Amenorrhoea with visual field defects and headache — what to do next: measure prolactin and arrange pituitary imaging because a prolactin-secreting pituitary lesion may cause both endocrine and neurological features",
+  "Prolonged amenorrhoea with low oestrogen — why bone health matters: chronic hypo-oestrogenism reduces bone mineral density, so protect bone with nutrition, weight restoration and appropriate oestrogen replacement",
+  "Chronic anovulation with amenorrhoea — why endometrial protection matters: unopposed oestrogen increases endometrial hyperplasia risk, so progestogen withdrawal or combined contraception is used when appropriate",
+  "Amenorrhoea with pallor and suprapubic tenderness after a positive pregnancy test — what to suspect: incomplete or inevitable abortion with possible haemorrhage, requiring urgent assessment, haemoglobin measurement and evacuation if indicated",
+  "Amenorrhoea with a transverse vaginal septum — what distinguishes an outflow-tract obstruction: normal secondary sexual characteristics and cyclic pain with absent bleeding, confirmed by pelvic ultrasound or examination under anaesthesia"
+ ],
+ "mcqs": [
+  {
+   "q": "A 16-year-old has never menstruated. She has normal breast development, sparse pubic hair, a blind-ending vaginal pouch and no uterus on ultrasound. What is the most likely cause?",
+   "o": [
+    "Turner syndrome",
+    "Müllerian agenesis",
+    "Imperforate hymen",
+    "Complete androgen insensitivity",
+    "Hypothalamic dysfunction"
+   ],
+   "a": 3,
+   "e": "Normal breasts with absent uterus and sparse pubic hair fit complete androgen insensitivity; Müllerian agenesis usually has normal pubic hair, Turner syndrome has poor breast development, imperforate hymen has a uterus, and hypothalamic dysfunction lacks a blind pouch."
+  },
+  {
+   "q": "A 28-year-old has secondary amenorrhoea and galactorrhoea. Which initial blood test best identifies a common pituitary cause?",
+   "o": [
+    "TSH",
+    "Prolactin",
+    "FSH",
+    "Estradiol",
+    "LH"
+   ],
+   "a": 1,
+   "e": "Galactorrhoea with amenorrhoea suggests hyperprolactinaemia; prolactin is the key initial test, while FSH, LH, estradiol and TSH assess other causes."
+  },
+  {
+   "q": "A 30-year-old has amenorrhoea for 8 months. Her pregnancy test is negative. Which finding most supports hypothalamic suppression?",
+   "o": [
+    "Hot flushes",
+    "Recent marked weight loss",
+    "Galactorrhoea",
+    "Prior uterine curettage",
+    "Headache with bitemporal visual loss"
+   ],
+   "a": 1,
+   "e": "Marked weight loss is a classic hypothalamic suppressor; hot flushes suggest ovarian insufficiency, galactorrhoea suggests prolactin, curettage suggests Asherman syndrome, and headache with visual loss suggests a pituitary lesion."
+  },
+  {
+   "q": "A 25-year-old with secondary amenorrhoea has high FSH and low estradiol. What does this pattern indicate?",
+   "o": [
+    "Hypothalamic failure",
+    "Pituitary failure",
+    "Ovarian failure",
+    "Prolactin excess",
+    "Uterine scarring"
+   ],
+   "a": 2,
+   "e": "High FSH with low estradiol shows the ovaries are not responding, indicating ovarian failure; low FSH would suggest hypothalamic or pituitary failure, and prolactin or uterine causes do not fit this pattern."
+  },
+  {
+   "q": "A 22-year-old athlete has amenorrhoea for 10 months and a negative pregnancy test. Which investigation is most useful next?",
+   "o": [
+    "Pelvic ultrasound",
+    "Prolactin",
+    "FSH and LH",
+    "Thyroid function",
+    "Hysteroscopy"
+   ],
+   "a": 2,
+   "e": "FSH and LH help distinguish hypothalamic suppression from ovarian or pituitary causes after pregnancy is excluded; ultrasound, prolactin, thyroid tests and hysteroscopy are more selective."
+  },
+  {
+   "q": "A woman has amenorrhoea after a severe postpartum haemorrhage and dilatation and curettage. She now has no hot flushes and a negative pregnancy test. What is the most likely mechanism?",
+   "o": [
+    "Ovarian failure",
+    "Hypothalamic suppression",
+    "Asherman syndrome",
+    "Prolactin excess",
+    "Thyroid disease"
+   ],
+   "a": 2,
+   "e": "Postpartum haemorrhage followed by uterine instrumentation can cause intrauterine adhesions and amenorrhoea without ovarian failure; hot flushes would suggest ovarian failure."
+  },
+  {
+   "q": "A 16-year-old has never menstruated and has absent breast development. She is short with a webbed neck. What is the most likely cause of primary amenorrhoea?",
+   "o": [
+    "Turner syndrome",
+    "Müllerian agenesis",
+    "Imperforate hymen",
+    "Polycystic ovary syndrome",
+    "Asherman syndrome"
+   ],
+   "a": 0,
+   "e": "Turner syndrome causes gonadal dysgenesis with absent puberty and short stature. Müllerian agenesis has normal breast development. Imperforate hymen causes cyclic pain with breast development. PCOS and Asherman cause secondary amenorrhoea."
+  },
+  {
+   "q": "A woman has secondary amenorrhoea. Which test must be done first?",
+   "o": [
+    "Prolactin",
+    "TSH",
+    "Urine pregnancy test",
+    "Pelvic ultrasound",
+    "FSH"
+   ],
+   "a": 2,
+   "e": "Pregnancy is the commonest cause of secondary amenorrhoea and must be excluded before other tests or treatment. Hormonal tests and ultrasound come after pregnancy is excluded."
+  },
+  {
+   "q": "A woman with amenorrhoea has galactorrhoea and a raised prolactin. Which scan is considered if prolactin remains persistently high with no clear cause?",
+   "o": [
+    "Pelvic ultrasound",
+    "Mammogram",
+    "Pituitary MRI",
+    "Thyroid ultrasound",
+    "Adrenal CT"
+   ],
+   "a": 2,
+   "e": "Pituitary MRI is considered for persistent unexplained hyperprolactinaemia or neurological features such as headache or visual symptoms. Other scans do not assess a pituitary cause."
+  },
+  {
+   "q": "A woman with PCOS has chronic anovulation and amenorrhoea. Why is endometrial protection important?",
+   "o": [
+    "To prevent ovarian hyperstimulation",
+    "To reduce endometrial hyperplasia risk",
+    "To treat hirsutism",
+    "To restore ovulation",
+    "To lower prolactin"
+   ],
+   "a": 1,
+   "e": "Unopposed oestrogen from chronic anovulation can cause endometrial hyperplasia. Progestogen protects the endometrium. It does not treat hirsutism, restore ovulation, or lower prolactin."
+  },
+  {
+   "q": "A woman with prolonged hypo-oestrogenic amenorrhoea needs management beyond symptom control. What is a key long-term aim?",
+   "o": [
+    "Induce multiple pregnancies",
+    "Protect bone density",
+    "Increase androgen levels",
+    "Cause endometrial hyperplasia",
+    "Suppress TSH"
+   ],
+   "a": 1,
+   "e": "Prolonged hypo-oestrogenism reduces bone mineral density. Hormone replacement or combined contraception protects bone. It does not induce multiple pregnancy, raise androgens, cause hyperplasia, or suppress TSH."
+  },
+  {
+   "q": "A 24-year-old has secondary amenorrhoea after a dilatation and curettage for miscarriage. She has not menstruated for six months. What is the likely diagnosis?",
+   "o": [
+    "Asherman syndrome",
+    "Premature ovarian insufficiency",
+    "Prolactinoma",
+    "Turner syndrome",
+    "Pregnancy"
+   ],
+   "a": 0,
+   "e": "Intrauterine adhesions after uterine curettage can cause secondary amenorrhoea (Asherman syndrome). Premature ovarian insufficiency and prolactinoma are not linked to curettage. Turner causes primary amenorrhoea. Pregnancy must still be excluded first."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 26-year-old woman has not menstruated for 10 months. She reports normal breast development, no galactorrhoea, no headaches and a negative pregnancy test. List four causes of secondary amenorrhoea.",
+   "marks": 5,
+   "answer": "1. Polycystic ovary syndrome with chronic anovulation. 2. Hypothalamic suppression from weight loss, excessive exercise, stress or chronic illness. 3. Hyperprolactinaemia. 4. Thyroid disease. Other accepted causes include premature ovarian insufficiency and Asherman syndrome after uterine surgery."
+  },
+  {
+   "q": "A 17-year-old girl has never menstruated. She has normal breast development and a blind-ending vagina. Name the likely diagnosis and one investigation.",
+   "marks": 5,
+   "answer": "Müllerian agenesis (Mayer-Rokitansky-Küster-Hauser syndrome). Pelvic ultrasound to confirm absent uterus and vagina with normal ovaries."
+  },
+  {
+   "q": "A woman with amenorrhoea has galactorrhoea and bitemporal visual field loss. Name the likely endocrine cause and the next investigation.",
+   "marks": 5,
+   "answer": "Hyperprolactinaemia from a pituitary prolactinoma. Measure serum prolactin and arrange pituitary MRI."
+  },
+  {
+   "q": "A 30-year-old woman has amenorrhoea and hot flushes after chemotherapy. Name the likely diagnosis and two long-term risks if untreated.",
+   "marks": 5,
+   "answer": "Premature ovarian insufficiency. Long-term risks include osteoporosis and increased cardiovascular risk."
+  },
+  {
+   "q": "A 28-year-old woman has amenorrhoea for 8 months, a BMI of 17, and exercises daily. Name the mechanism and first management step.",
+   "marks": 5,
+   "answer": "Hypothalamic suppression from low body weight and excessive exercise causing reduced gonadotrophin-releasing hormone pulses. First step is nutritional rehabilitation with weight gain and reduced exercise intensity."
+  },
+  {
+   "q": "A woman has amenorrhoea and hirsutism. Name two investigations to support polycystic ovary syndrome.",
+   "marks": 5,
+   "answer": "Serum androgen profile and pelvic ultrasound showing polycystic ovarian morphology. Exclude pregnancy, thyroid disease and hyperprolactinaemia first."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the approach to a woman presenting with secondary amenorrhoea in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Definition and initial exclusion (4 marks)** Secondary amenorrhoea is absence of menstruation for six months or more in a woman with previously regular cycles, or twelve months in a woman with previously irregular cycles. Exclude pregnancy first with a urine or serum pregnancy test before any hormonal treatment or investigation. **History (4 marks)** Ask about duration, weight loss, weight gain, excessive exercise, stress, chronic illness, eating disorders, medicines, galactorrhoea, headache, visual symptoms, hot flushes, night sweats and previous uterine surgery or severe postpartum haemorrhage. Record pubertal history and whether breast development is normal. **Examination (4 marks)** Measure height, weight and body mass index. Assess breast development and pubic hair. Look for galactorrhoea, hirsutism, acne, thyroid enlargement and signs of chronic disease. Perform abdominal and pelvic examination to detect uterine scarring, masses or absent outflow tract. **Investigations (4 marks)** After pregnancy is excluded, measure FSH, LH, prolactin, TSH and estradiol. Add an androgen profile if hirsutism is present. Perform pelvic ultrasound to assess the uterus, endometrium and ovaries. Consider pituitary MRI for persistent unexplained hyperprolactinaemia or neurological features. **Causes and mechanism (4 marks)** Common causes include polycystic ovary syndrome with chronic anovulation, hypothalamic suppression from weight loss, exercise or stress, hyperprolactinaemia, thyroid disease, premature ovarian insufficiency and Asherman syndrome after uterine surgery. Mechanisms involve disrupted hypothalamic-pituitary-ovarian signalling, ovarian failure, excess androgens or endometrial destruction. **Management and complications (4 marks)** Treat the underlying cause. Protect bone health in prolonged hypo-oestrogenism and provide endometrial protection in chronic anovulation. Address fertility goals when desired. Complications include osteoporosis, infertility, endometrial hyperplasia and cardiovascular risk if hypo-oestrogenism or anovulation is untreated."
+  }
  ],
  "related": [
+  "Primary amenorrhoea",
+  "Secondary amenorrhoea",
   "Polycystic ovary syndrome",
   "Hyperprolactinaemia",
-  "Thyroid disorders",
-  "Asherman's syndrome",
-  "Pregnancy testing",
-  "Menstrual disorders"
+  "Premature ovarian insufficiency",
+  "Asherman syndrome",
+  "Pituitary disorders",
+  "Thyroid disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-05",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

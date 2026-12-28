@@ -1,154 +1,448 @@
 {
  "medical": true,
+ "clinicalScope": "Endometriosis in women of reproductive age in East African and low-resource hospitals.",
+ "title": "Endometriosis",
  "subject": "Obstetrics & gynaecology",
- "summary": "Endometriosis is the presence of functional endometrial tissue outside the uterus, causing chronic pelvic pain and infertility. Diagnosis relies on clinical suspicion, imaging, and sometimes laparoscopy.",
+ "summary": "Endometriosis means tissue like the lining of the womb grows outside the womb, often on the ovaries, pelvic lining or ligaments behind the uterus. Medically, it is a chronic oestrogen-dependent inflammatory condition where endometrial glands and stroma occur outside the uterine cavity.",
  "aka": [
-  "Endometriotic disease"
+  "Endometrioma",
+  "Chocolate cyst",
+  "Pelvic endometriosis"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Endometrial glands and stroma outside the uterine cavity."
+  },
+  {
+   "a": "Red flag",
+   "b": "Severe painful periods with pain during sex and infertility."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Laparoscopy with histology of lesions."
+  },
+  {
+   "a": "Treatment",
+   "b": "Hormonal suppression; surgery for severe disease."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Endometriosis is ectopic endometrial glands and stroma that respond to hormonal cycles, producing inflammation and scarring.",
+   "h": "Definition and classification",
+   "p": "Endometriosis is the presence of endometrial glands and stroma outside the uterine cavity. It is classified by location as superficial peritoneal, ovarian endometrioma, deep infiltrating disease, or extra-pelvic disease.",
    "b": [
-    "Definitive diagnosis: visualisation of lesions and histology on laparoscopy",
-    "Probable diagnosis: typical pain pattern + pelvic ultrasound showing ovarian endometrioma"
+    "Endometrial glands and stroma found outside the uterine cavity define endometriosis.",
+    "Superficial peritoneal disease involves implants on the pelvic peritoneum.",
+    "Ovarian endometrioma is a cystic lesion filled with old blood on the ovary.",
+    "Deep infiltrating endometriosis invades more than five millimetres under the peritoneum.",
+    "Extra-pelvic disease may affect bowel, bladder, ureter or distant sites.",
+    "Adenomyosis is endometrial tissue within the uterine muscle and is a separate entity."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It affects women of reproductive age, especially those with chronic pelvic pain or infertility. Exact figures for Kenya and East Africa are uncertain because laparoscopy is often unavailable.",
+   "b": [
+    "Most common in women of reproductive age, rarely before menarche or after menopause.",
+    "Associated with chronic pelvic pain, painful periods and difficulty conceiving.",
+    "Likely underdiagnosed in East Africa due to limited laparoscopic services.",
+    "Family history increases risk, suggesting a genetic component.",
+    "No reliable population prevalence figures are available for Kenya or East Africa.",
+    "Symptoms often improve after menopause as oestrogen falls."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The cause is not fully established; several mechanisms may operate together. Risk factors relate to menstrual flow, anatomy and family history.",
+   "b": [
+    "Retrograde menstruation carries endometrial tissue through the fallopian tubes into the pelvis.",
+    "Coelomic metaplasia changes peritoneal mesothelium into endometrial-like tissue.",
+    "Vascular or lymphatic spread may deposit endometrial cells at distant sites.",
+    "Early menarche and short menstrual cycles increase lifetime exposure.",
+    "Nulliparity is associated with higher risk; pregnancy may temporarily reduce symptoms.",
+    "First-degree relative with endometriosis raises individual risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Endometrial tissue implants outside the uterus, bleeds cyclically and provokes local inflammation. Repeated bleeding and healing cause fibrosis, adhesions and pain.",
+   "b": [
+    "Menstrual reflux deposits viable endometrial glands and stroma on pelvic surfaces.",
+    "Oestrogen stimulates the ectopic tissue to proliferate and bleed each cycle.",
+    "Blood breakdown products irritate the peritoneum and cause chronic inflammation.",
+    "Inflammatory mediators sensitise nerves, producing dysmenorrhoea and chronic pelvic pain.",
+    "Repeated injury and repair form adhesions that may distort tubes and ovaries.",
+    "Distorted anatomy and inflammation can impair ovulation, fertilisation or implantation, causing infertility."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Endometriosis means tissue similar to the lining of the womb grows outside the womb. It is oestrogen-dependent and causes chronic inflammation, scarring and adhesions in the pelvis.",
+   "b": [
+    "Gross: dark blue-black or red peritoneal implants, ovarian chocolate cysts filled with old blood, and fibrous adhesions.",
+    "Microscopy: endometrial glands and stroma found outside the uterine cavity, with hemosiderin-laden macrophages and chronic inflammation.",
+    "Organs affected: ovaries, fallopian tubes, uterosacral ligaments, pelvic peritoneum, bladder, bowel and rectovaginal septum.",
+    "Deep infiltrating disease invades more than five millimetres beneath the peritoneal surface.",
+    "Adenomyosis is different because the tissue lies within the uterine muscle wall, not outside the uterus."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Many women have no symptoms. When present, pain often follows the menstrual cycle and may be severe enough to affect daily life and fertility.",
+   "b": [
+    "Dysmenorrhoea: severe cramping pelvic pain before and during periods, often worsening over time.",
+    "Dyspareunia: deep pain during or after intercourse, especially with posterior vaginal wall or uterosacral disease.",
+    "Chronic pelvic pain outside periods, sometimes with painful ovulation.",
+    "Subfertility due to distorted pelvic anatomy, adhesions or inflammation affecting tubes and ovaries.",
+    "Cyclical dyschezia or dysuria if bowel or bladder implants are present.",
+    "Ovarian endometrioma may present as a pelvic mass or acute pain if it ruptures."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about pain timing, period pattern, pain during sex, bowel and bladder symptoms, and difficulty conceiving. Examine the abdomen and pelvis gently to look for tender nodules or masses.",
+   "b": [
+    "Note age at menarche, cycle length, duration and flow, and use of painkillers or hormones.",
+    "Ask how pain affects school, work, relationships and desire for pregnancy.",
+    "Abdominal examination may be normal or show tenderness and a palpable pelvic mass.",
+    "Speculum examination may reveal blue-black vaginal or cervical lesions or fixed retroverted uterus.",
+    "Bimanual examination may show tender nodularity in the uterosacral ligaments or adnexal masses.",
+    "A fixed, tender uterus with reduced mobility suggests severe adhesions or deep infiltrating disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests aim to support the diagnosis, assess ovarian reserves and exclude other causes. Laparoscopy with histology remains the definitive confirmation.",
+   "b": [
+    "Laparoscopy is the gold standard; histology confirms endometrial glands and stroma outside the uterus.",
+    "Ultrasound detects endometriomas but may miss superficial peritoneal disease.",
+    "CA-125 may be raised in endometriosis but also in infection, pregnancy and other gynaecological conditions.",
+    "Staging describes location, depth and size of lesions but does not always correlate with pain severity.",
+    "In low-resource settings, clinical diagnosis and ultrasound are often used when laparoscopy is unavailable."
    ],
    "t": [
     {
-     "a": "Transvaginal ultrasound",
-     "b": "Does the patient have an ovarian cyst with ‘ground‑glass’ echogenicity? Positive suggests endometrioma; negative does not rule out peritoneal disease."
+     "a": "Transvaginal or pelvic ultrasound",
+     "b": "Answers whether an ovarian endometrioma or deep lesion is present. A unilocular cyst with homogeneous low-level internal echoes suggests endometrioma; normal scan does not exclude disease."
     },
     {
-     "a": "MRI pelvis",
-     "b": "Is deep infiltrating disease present? Helpful for mapping lesions when ultrasound is inconclusive."
+     "a": "Serum CA-125",
+     "b": "Answers whether inflammation or advanced disease may be present. It is often raised but is non-specific and must not be used alone to diagnose or exclude endometriosis."
     },
     {
      "a": "Laparoscopy with biopsy",
-     "b": "Can the lesions be visualised and sampled? Gold standard; confirms diagnosis."
+     "b": "Answers the definitive diagnosis. Visual lesions plus histology showing glands and stroma outside the uterus confirm endometriosis; also allows staging and treatment."
+    },
+    {
+     "a": "Pelvic MRI",
+     "b": "Answers extent of deep infiltrating disease, especially bowel, bladder or uterosacral involvement, when ultrasound is unclear or surgery is planned."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Endometriosis means endometrial-like glands and stroma outside the uterus, causing chronic pelvic pain and infertility. It must be distinguished from other causes of chronic pelvic pain, dysmenorrhoea and adnexal masses.",
+   "b": [
+    "Primary dysmenorrhoea: painful periods without pelvic disease; pain starts with menses and no adnexal mass or deep tenderness.",
+    "Adenomyosis: endometrial tissue within the myometrium; enlarged tender uterus, heavy bleeding and dysmenorrhoea.",
+    "Pelvic inflammatory disease: infection-related pain, fever, cervical motion tenderness and possible tubal mass.",
+    "Ovarian cyst: simple cyst causes intermittent pain; endometrioma is a chocolate cyst linked to endometriosis.",
+    "Ectopic pregnancy: acute unilateral pain with missed period and positive pregnancy test.",
+    "Irritable bowel syndrome: cyclical bowel pain without gynaecological signs or adnexal findings."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The revised American Society for Reproductive Medicine (rASRM) system grades disease from I (minimal) to IV (severe) based on lesion size, depth, and adhesions.",
+   "p": "Disease extent is classified by the revised American Society for Reproductive Medicine system. Stages reflect implant location, depth and adhesions, not pain severity.",
    "b": [
-    "Stage I–II: superficial implants, small endometriomas",
-    "Stage III–IV: deep infiltrating lesions, large endometriomas, extensive adhesions"
+    "Stage I minimal: few superficial implants, no significant adhesions.",
+    "Stage II mild: more implants, deeper than stage I, no significant adhesions.",
+    "Stage III moderate: deep implants, small endometriomas and filmy adhesions.",
+    "Stage IV severe: large endometriomas, deep implants and dense adhesions.",
+    "Stage does not predict pain; severe pain may occur with minimal disease.",
+    "Deep infiltrating disease may involve bowel, bladder or ureters."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Exact cause is unknown; several mechanisms contribute.",
+   "h": "Management, step by step",
+   "p": "Treatment depends on symptoms, desire for fertility and disease severity. Start with non-hormonal analgesia and hormonal suppression; surgery for selected cases.",
    "b": [
-    "Retrograde menstruation – most common hypothesis",
-    "Coelomic metaplasia – peritoneal cells transform",
-    "Vascular/lymphatic spread – explains distant lesions"
+    "Take a full pain and menstrual history; examine abdomen and pelvis for tenderness, nodules and adnexal masses.",
+    "Use paracetamol or a non-steroidal anti-inflammatory drug for pain unless contraindicated.",
+    "Offer combined hormonal contraception or progestogen to suppress lesions if pregnancy is not desired.",
+    "Refer for laparoscopic excision or ablation of implants and endometriomas when medical therapy fails or fertility is affected.",
+    "Counsel that recurrence is common after surgery and long-term hormonal treatment may be needed.",
+    "Manage infertility with specialist assessment; assisted conception may be considered after other causes are excluded."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Symptoms vary with lesion location and hormonal phase.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs reduce oestrogen-driven lesion activity and inflammation. They do not cure endometriosis and symptoms may recur after stopping.",
    "b": [
-    "Dysmenorrhea worsening over time",
-    "Chronic pelvic pain unrelated to menses",
-    "Dyspareunia, especially deep penetration",
-    "Infertility despite normal ovulation"
+    "Combined hormonal contraception: suppresses ovulation and endometrial growth; taken orally, metabolised in the liver; adverse effects include nausea, breast tenderness and thromboembolism; avoid in uncontrolled hypertension, migraine with aura and smoking over age 35; interacts with enzyme inducers; monitor blood pressure and symptoms.",
+    "Progestogens: oppose oestrogen and cause endometrial atrophy; absorbed orally or by injection, hepatic metabolism; adverse effects include irregular bleeding, weight gain and mood changes; avoid in unexplained vaginal bleeding and active liver disease; monitor bleeding and mood.",
+    "Non-steroidal anti-inflammatory drugs: inhibit cyclo-oxygenase and reduce prostaglandin-mediated pain; absorbed orally, renally eliminated; adverse effects include dyspepsia, renal impairment and bleeding; avoid in active peptic ulcer, severe renal failure and late pregnancy; interact with anticoagulants and antihypertensives; monitor renal function and gastrointestinal symptom",
+    "Gonadotrophin-releasing hormone agonists: suppress pituitary gonadotrophins and oestrogen production; given by injection or nasal spray, metabolised by peptides; adverse effects include menopausal symptoms and bone loss; avoid in pregnancy and uncontrolled bone disease; interact minimally; monitor bone density and menopausal symptoms."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests that answer specific clinical questions.",
-   "t": [
-    {
-     "a": "CA‑125 level",
-     "b": "Is there a marker of disease activity? May be modestly elevated; normal does not exclude disease."
-    },
-    {
-     "a": "Serum progesterone",
-     "b": "Is ovulation occurring? Helps assess infertility work‑up; low levels suggest anovulation, not endometriosis."
-    }
+   "h": "Complications and red flags",
+   "p": "Endometriosis can cause chronic pelvic pain, infertility and ovarian cysts. Rarely, deep lesions may involve bowel or bladder.",
+   "b": [
+    "Chronic pelvic pain and painful periods may reduce quality of life and work attendance.",
+    "Ovarian endometriotic cysts can rupture or twist, causing sudden severe pain.",
+    "Deep infiltrating disease may involve bowel or bladder, causing pain with periods, painful sex or urinary symptoms.",
+    "Endometriosis is associated with reduced fertility due to adhesions and distorted pelvic anatomy.",
+    "Red flags: new postmenopausal bleeding, a fixed pelvic mass, or rapidly worsening pain need urgent assessment."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from deep infiltrating disease and adhesions.",
+   "h": "Special groups",
+   "p": "Management differs in pregnancy, breastfeeding, young people, older adults and those with organ disease or HIV.",
    "b": [
-    "Bowel obstruction from rectovaginal nodules",
-    "Hydroureter or renal impairment from ureteral involvement",
-    "Severe anemia from chronic menstrual loss"
+    "Pregnancy may temporarily improve symptoms but does not cure endometriosis; avoid hormonal treatment during pregnancy.",
+    "Breastfeeding: combined hormonal contraceptives may reduce milk supply; use non-hormonal options if possible.",
+    "Children and adolescents: severe period pain from menarche should be assessed; early diagnosis may preserve fertility.",
+    "Older people: symptoms often improve after menopause, but hormone replacement can reactivate disease.",
+    "Kidney disease: severe deep endometriosis can obstruct ureters and impair kidney function; image the urinary tract if suspected.",
+    "Liver disease: choose hormonal therapy carefully because metabolism may be altered; avoid oestrogen in significant liver disease.",
+    "HIV: no specific change in endometriosis management; screen for coexisting sexually transmitted infections and cervical disease."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat pain, preserve fertility, and limit disease progression.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "There is no proven way to prevent endometriosis. Long-term follow-up is needed because symptoms often recur.",
    "b": [
-    "Hormonal suppression – combined oral contraceptives, progestins, GnRH agonists; chosen to create a hypo‑estrogenic state and reduce lesion activity.",
-    "NSAIDs – first‑line for dysmenorrhea; avoid in renal disease or active ulcer.",
-    "Surgical excision – laparoscopy to remove implants and restore anatomy; preferred for deep disease or infertility.",
-    "Fertility treatment – IVF after optimal disease control; surgery may improve spontaneous conception."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Long‑term monitoring is needed because recurrence is common.",
-   "b": [
-    "Review pain and menstrual pattern every 6 months",
-    "Repeat imaging if symptoms change",
-    "Consider hormonal maintenance after surgery to lower recurrence"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic endometriosis pain or imaging findings.",
-   "b": [
-    "Adenomyosis – diffuse uterine enlargement, similar dysmenorrhea",
-    "Pelvic inflammatory disease – pain with fever, discharge",
-    "Ovarian cysts (functional) – unilateral pain without typical endometrioma features"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely reassuring.",
-   "b": [
-    "Normal CA‑125 does not exclude disease, especially early stage",
-    "Ultrasound may miss superficial peritoneal implants"
+    "Primary prevention: no proven measure; early evaluation of severe period pain may reduce diagnostic delay.",
+    "Secondary prevention: hormonal treatment after surgery can reduce pain recurrence and new lesion growth.",
+    "Tertiary prevention: multidisciplinary care for chronic pain, infertility support and surgery for severe or recurrent disease.",
+    "Vaccination: no vaccine prevents or treats endometriosis.",
+    "Screening: no population screening test exists; diagnosis is based on symptoms, examination, imaging and sometimes laparoscopy.",
+    "Public health: raise awareness, train clinicians to recognise symptoms and improve access to ultrasound and gynaecology care."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain suggesting bowel obstruction",
-  "Acute urinary retention or flank pain indicating ureteral obstruction",
-  "Heavy menstrual bleeding causing hemodynamic instability"
+  "Severe pelvic pain not relieved by simple painkillers",
+  "Heavy menstrual bleeding causing dizziness or fainting",
+  "Pain during sex or urination that is new or worsening",
+  "Inability to become pregnant after one year of trying",
+  "New bowel or bladder symptoms during periods",
+  "Fever with pelvic pain",
+  "Sudden severe abdominal pain"
  ],
  "faq": [
   {
-   "q": "Can endometriosis occur after menopause?",
-   "a": "Rarely, usually in women on estrogen therapy; lesions can persist and cause pain."
+   "q": "What is endometriosis?",
+   "a": "Endometrial-like glands and stroma outside the uterus, commonly on ovaries, pelvic peritoneum and uterosacral ligaments."
   },
   {
-   "q": "Is endometriosis curable?",
-   "a": "It can be controlled; complete cure is uncommon, and recurrence after treatment is frequent."
+   "q": "What are common symptoms?",
+   "a": "Painful periods, chronic pelvic pain, pain during sex, pain with urination or bowel movements, heavy bleeding, and difficulty conceiving."
   },
   {
-   "q": "Does endometriosis always cause infertility?",
-   "a": "No; many women conceive naturally, but the risk of infertility is higher, especially with advanced disease."
+   "q": "How is it diagnosed?",
+   "a": "Based on symptoms and pelvic examination; ultrasound may show ovarian cysts; laparoscopy with histology confirms it."
   }
  ],
  "exam": [
-  "Describe the pathophysiological mechanisms behind endometriosis and how they relate to clinical presentation.",
-  "Explain the rASRM staging system and its impact on management decisions.",
-  "Outline a step‑wise approach to diagnosing a woman with chronic pelvic pain suspected of having endometriosis."
+  "What distinguishes endometriosis from adenomyosis? — Endometriosis has endometrial-like tissue outside the uterus; adenomyosis has it within the myometrium.",
+  "What are the main theories of pathogenesis? — Retrograde menstruation, coelomic metaplasia, and vascular or lymphatic spread.",
+  "Which sites are most commonly involved? — Ovaries, pelvic peritoneum, and uterosacral ligaments.",
+  "Why is endometriosis oestrogen-dependent? — Lesions grow and bleed in response to cyclic oestrogen.",
+  "What examination finding may suggest endometriosis? — Tenderness or nodularity in the posterior fornix or uterosacral ligaments on bimanual examination.",
+  "When is laparoscopy indicated? — When diagnosis is uncertain, symptoms are severe, or medical treatment fails.",
+  "Why avoid combined hormonal contraception in some parous women? — Follow local contraindication guidance; assess individual risk before prescribing.",
+  "How does endometriosis affect fertility? — It can distort pelvic anatomy, cause adhesions, and impair tubal or ovarian function.",
+  "What imaging can support diagnosis? — Transvaginal or pelvic ultrasound may identify endometriomas but does not exclude superficial disease.",
+  "What defines earlier infertility evaluation? — Age 35 years or more, irregular or absent periods, known tubal or uterine disease, endometriosis, previous gonadotoxic treatment, or known male-factor problem.",
+  "What is a key differential for chronic pelvic pain? — Pelvic inflammatory disease, irritable bowel syndrome, interstitial cystitis, and ovarian cysts.",
+  "What should be included in a long-term management plan? — Pain control, hormonal treatment when appropriate, fertility counselling, and regular follow-up."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman has severe dysmenorrhoea, deep dyspareunia and cyclical rectal pain. Which theory best explains endometrial tissue appearing on pelvic peritoneum?",
+   "o": [
+    "Retrograde menstruation",
+    "Coelomic metaplasia",
+    "Vascular spread",
+    "Lymphatic spread",
+    "Immune tolerance"
+   ],
+   "a": 0,
+   "e": "Retrograde menstruation deposits menstrual tissue through the tubes into the pelvis, matching pelvic implants. Coelomic metaplasia and vascular spread are less direct explanations for typical pelvic disease."
+  },
+  {
+   "q": "A 30-year-old nulliparous woman with suspected endometriosis asks about combined hormonal contraception. Which statement is correct?",
+   "o": [
+    "Contraindicated because she has never given birth",
+    "May be used to reduce endometriosis symptoms",
+    "Only after laparoscopic confirmation",
+    "Avoid entirely in nulliparous women",
+    "Use only if she is over 35 years"
+   ],
+   "a": 1,
+   "e": "Combined hormonal contraception can treat endometriosis symptoms and is suitable for young nulliparous women; parity is not a contraindication."
+  },
+  {
+   "q": "Which finding on transvaginal ultrasound most supports an ovarian endometrioma?",
+   "o": [
+    "Simple thin-walled cyst",
+    "Unilocular cyst with papillae",
+    "Ground-glass homogeneous echogenicity",
+    "Multiple small peripheral cysts",
+    "Solid mass with calcifications"
+   ],
+   "a": 2,
+   "e": "A ground-glass homogeneous appearance is typical of an endometrioma. Papillae suggest malignancy, while simple cysts are not characteristic."
+  },
+  {
+   "q": "A patient with chronic pelvic pain and infertility has suspected endometriosis. Which investigation is the definitive diagnostic method?",
+   "o": [
+    "Pelvic ultrasound",
+    "CA-125 blood test",
+    "Laparoscopy with histology",
+    "MRI pelvis",
+    "Trial of analgesics"
+   ],
+   "a": 2,
+   "e": "Laparoscopy with histological confirmation of endometrial glands and stroma outside the uterus is definitive. Imaging and CA-125 support but do not prove the diagnosis."
+  },
+  {
+   "q": "Which clinical pattern is most characteristic of endometriosis-related dysmenorrhoea?",
+   "o": [
+    "Pain only during menstruation",
+    "Progressive severe pain starting before menses",
+    "Pain relieved by intercourse",
+    "Pain localized to the suprapubic area only",
+    "Pain absent during periods"
+   ],
+   "a": 1,
+   "e": "Endometriosis pain is often progressive, begins before menses and may persist after bleeding. Pain only during menses or relieved by intercourse is less typical."
+  },
+  {
+   "q": "A 34-year-old woman with endometriosis has been trying to conceive for 18 months. When should earlier infertility evaluation be considered?",
+   "o": [
+    "Only after 24 months regardless of history",
+    "At 35 years or older or with known tubal disease",
+    "After 6 months in all women",
+    "Only if she has never been pregnant",
+    "Only if she has dyspareunia"
+   ],
+   "a": 1,
+   "e": "Earlier evaluation is appropriate at 35 years or more, or with known tubal/uterine disease, endometriosis, prior gonadotoxic treatment or male-factor problems."
+  },
+  {
+   "q": "A 35‑year‑old woman with known deep infiltrating endometriosis presents with chronic pelvic pain unresponsive to NSAIDs. Which surgical option offers the greatest symptom relief with fertility preservation?",
+   "o": [
+    "Total abdominal hysterectomy with bilateral salpingo‑oophorectomy",
+    "Laparoscopic excision of endometriotic implants",
+    "Uterine artery embolisation",
+    "Hysteroscopic resection of endometrial polyps",
+    "Myomectomy"
+   ],
+   "a": 1,
+   "e": "Laparoscopic excision removes disease while preserving uterus and ovaries, improving pain and fertility. Hysterectomy removes reproductive potential; embolisation and other options do not address peritoneal disease."
+  },
+  {
+   "q": "In a low‑resource district hospital, a woman with moderate endometriosis is started on oral therapy. Which side‑effect requires routine monitoring?",
+   "o": [
+    "Weight gain",
+    "Elevated liver enzymes",
+    "Bone mineral density loss",
+    "Hyperkalemia",
+    "Hypoglycaemia"
+   ],
+   "a": 2,
+   "e": "Progestin‑only regimens can reduce estrogen and lead to bone loss; monitoring bone health is essential. Weight gain is common but not routinely monitored; other listed effects are not typical."
+  },
+  {
+   "q": "A 42‑year‑old woman with endometriosis and a history of deep venous thrombosis asks about contraception. Which method is safest and also improves endometriosis symptoms?",
+   "o": [
+    "Combined oral contraceptive",
+    "Levonorgestrel intrauterine system",
+    "Depot medroxyprogesterone acetate injection",
+    "Copper intrauterine device",
+    "Barrier methods only"
+   ],
+   "a": 1,
+   "e": "The levonorgestrel IUS releases progestogen locally, reduces menstrual flow and pain, and carries no systemic thrombotic risk. Combined pills increase clot risk; DMPA may worsen bone loss; copper IUD does not treat symptoms."
+  },
+  {
+   "q": "During infertility work‑up, a woman with endometriosis is found to have tubal blockage. Which assisted reproductive technique offers the highest live‑birth rate for her?",
+   "o": [
+    "Intrauterine insemination",
+    "Clomiphene citrate ovulation induction",
+    "In‑vitro fertilisation with embryo transfer",
+    "Natural cycle monitoring",
+    "Donor egg IVF"
+   ],
+   "a": 2,
+   "e": "IVF bypasses tubal pathology and yields the best live‑birth rates in endometriosis‑related infertility. IUI and clomiphene rely on tubal patency; donor egg is unnecessary without ovarian failure."
+  },
+  {
+   "q": "A 30‑year‑old woman with endometriosis presents with sudden severe abdominal pain and a tender, rigid abdomen. Which complication should be suspected?",
+   "o": [
+    "Ovarian torsion",
+    "Pelvic inflammatory disease",
+    "Ruptured ovarian endometrioma causing hemoperitoneum",
+    "Appendicitis",
+    "Urinary tract infection"
+   ],
+   "a": 2,
+   "e": "Rupture of an endometrioma can cause acute hemoperitoneum and peritoneal irritation, presenting with sudden pain and rigidity. Ovarian torsion also causes pain but often shows a palpable mass and absent flow on Doppler."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 28-year-old woman reports severe dysmenorrhoea, deep dyspareunia and pain on opening her bowels during menses. List three likely locations of endometriotic deposits and explain how each causes her symptoms.",
+   "marks": 5,
+   "answer": "Ovarian deposits form endometriomas causing cyclical pelvic pain. Uterosacral ligament deposits cause deep dyspareunia. Rectovaginal septum deposits cause painful defecation during menses. All are oestrogen-responsive, bleed cyclically and provoke local inflammation."
+  },
+  {
+   "q": "Name two first-line medical treatments for endometriosis-associated pain and state when surgery is preferred over medical therapy.",
+   "marks": 5,
+   "answer": "Combined hormonal contraceptives and progestogens reduce oestrogen-driven bleeding and pain. Surgery is preferred for large ovarian endometriomas, severe deep infiltrating disease, ureteric obstruction, infertility when medical therapy fails, or when diagnosis needs histological confirmation."
+  },
+  {
+   "q": "Describe the pathophysiology of endometriosis-associated infertility.",
+   "marks": 5,
+   "answer": "Peritoneal inflammation alters tubal and ovarian function. Adhesions distort tubal anatomy and impair ovum pickup. Endometriomas damage ovarian reserve. Inflammatory mediators reduce oocyte quality, impair fertilisation and disrupt endometrial receptivity."
+  },
+  {
+   "q": "A nulliparous woman with laparoscopy-proven minimal endometriosis has been trying to conceive for 18 months. Outline initial management.",
+   "marks": 5,
+   "answer": "Confirm ovulation and semen analysis. Counsel on timed intercourse and lifestyle optimisation. Offer surgical excision or ablation of visible lesions to restore anatomy. If conception does not occur within six to twelve months, refer for assisted reproductive techniques."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss endometriosis under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Endometriosis is the presence of endometrial-like glands and stroma outside the uterine cavity. It is oestrogen-dependent and chronic. Proposed causes include retrograde menstruation through the fallopian tubes, coelomic metaplasia of peritoneal mesothelium, and vascular or lymphatic spread of endometrial cells. Genetic predisposition and immune dysfunction may also contribute. **Mechanism (4 marks)** Ectopic lesions respond to cyclic ovarian hormones, bleed and provoke local inflammation. Repeated bleeding causes fibrosis and adhesions. Ovarian lesions may form endometriomas containing old blood. Deep infiltrating nodules can involve uterosacral ligaments, rectovaginal septum and bowel. **Clinical features (4 marks)** Common features are severe dysmenorrhoea, chronic pelvic pain, deep dyspareunia, cyclical dyschezia or dysuria, and subfertility. Examination may reveal tender nodularity in the posterior fornix, fixed uterus, adnexal mass or reduced uterine mobility. Some women are asymptomatic. **Investigations (4 marks)** Pelvic ultrasound may identify ovarian endometriomas or deep nodules. Magnetic resonance imaging helps map deep infiltrating disease. Laparoscopy with histological confirmation remains the gold standard. CA-125 is not recommended as a screening or diagnostic test. **Management (4 marks)** First-line medical options include combined hormonal contraceptives or progestogens to suppress ovulation and bleeding. Gonadotropin-releasing hormone analogues may be used in selected cases. Laparoscopic excision or ablation treats lesions and adhesions. Infertility management may require assisted reproduction after surgical treatment. **Complications (4 marks)** Complications include chronic pelvic pain, adhesions causing bowel or ureteric obstruction, endometrioma rupture or infection, reduced ovarian reserve, subfertility and increased risk of adverse pregnancy outcomes. Recurrence after medical or surgical treatment is common."
+  }
  ],
  "related": [
   "Adenomyosis",
-  "Pelvic inflammatory disease",
+  "Dysmenorrhea",
+  "Chronic pelvic pain",
   "Infertility",
-  "Ovarian endometrioma",
-  "Deep infiltrating endometriosis",
-  "GnRH agonist therapy"
+  "Ovarian cyst",
+  "Pelvic inflammatory disease",
+  "Laparoscopy",
+  "Hormonal contraception"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

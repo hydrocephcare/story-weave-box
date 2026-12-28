@@ -1,129 +1,492 @@
 {
  "medical": true,
+ "clinicalScope": "Uncontrolled cell division leading to tumours in any tissue",
+ "title": "Cell Cycle Dysregulation",
  "subject": "Pathology",
- "summary": "The cell cycle is a tightly regulated series of events leading to cell division. Dysregulation, often due to DNA damage or mutations in key proteins like p53 and RB, can lead to uncontrolled proliferation and cancer.",
+ "summary": "The cell cycle is a controlled process of cell growth and division. When this control fails, cells divide uncontrollably, forming tumours. In pathology, this is called neoplasia, driven by genetic damage to cell cycle regulators.",
  "aka": [
-  "Cell division cycle"
+  "Cell Cycle Disorders",
+  "Neoplastic Proliferation"
+ ],
+ "glance": [
+  {
+   "a": "Key regulator",
+   "b": "p53 and RB genes control the cycle"
+  },
+  {
+   "a": "Common phase",
+   "b": "Tumours often arise from G0/G1 cells"
+  },
+  {
+   "a": "Driver mutation",
+   "b": "Cyclin D1 overexpression drives uncontrolled growth"
+  },
+  {
+   "a": "Result",
+   "b": "Uncontrolled proliferation leads to tumour formation"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "The cell cycle is the ordered sequence of events a cell undergoes to grow and divide. It comprises distinct phases: G1 (growth), S (DNA synthesis), G2 (preparation for mitosis), and M (mitosis). Normal cell cycle progression is crucial for tissue repair and development. Diagnosis of cell cycle abnormalities is usually made by identifying the consequences, such as tumour formation.",
+   "h": "Overview and homeostasis",
+   "p": "The cell cycle is a tightly regulated series of events leading to cell division. Dysregulation, often due to DNA damage or mutations in key proteins like p53 and RB, can lead to uncontrolled proliferation and cancer.",
    "b": [
-    "Phases: G1, S, G2, M.",
-    "Key regulators: p53 ('guardian of the genome'), RB gene.",
-    "Loss of control leads to uncontrolled proliferation."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Genetic mutations are the primary cause of cell cycle dysregulation. These can affect genes encoding cell cycle regulators like p53 and RB. Viral infections, such as HPV (via E6 protein degrading p53), can also disrupt cell cycle control. Environmental factors like radiation and chemical carcinogens can induce DNA damage, leading to mutations.",
-   "b": [
-    "Mutations in tumour suppressor genes (e.g., p53, RB).",
-    "Viral oncogenes (e.g., HPV E6).",
-    "DNA damaging agents (radiation, chemicals)."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "The most common clinical presentation of cell cycle dysregulation is cancer. Tumours arise from uncontrolled cell division and can manifest with a wide range of symptoms depending on their location, size, and whether they have metastasized. Cells in G0/G1 are often found in tumours.",
-   "b": [
-    "Formation of tumours (neoplasms).",
-    "Symptoms vary by tumour type and location.",
-    "Cells in G0/G1 are common in tumours."
-   ]
-  },
-  {
-   "h": "Investigations",
+    "The cell cycle has four main phases: G1, S, G2, and M.",
+    "G0 is a resting phase where cells are not actively dividing.",
+    "Stable cells like hepatocytes can re-enter the cycle from G0 after injury.",
+    "The cell cycle is tightly regulated to maintain tissue homeostasis.",
+    "Loss of control leads to uncontrolled proliferation and cancer."
+   ],
    "t": [
     {
-     "a": "Histopathology",
-     "b": "To identify abnormal cell morphology and proliferation patterns indicative of malignancy. Microscopic examination of tissue biopsy is the gold standard for cancer diagnosis."
+     "a": "Cell cycle phases",
+     "b": "G1, S, G2, M; G0 is a resting state"
     },
     {
-     "a": "Immunohistochemistry",
-     "b": "To detect specific proteins (e.g., Ki-67 for proliferation index, p53 overexpression) that indicate cell cycle activity and prognosis. Useful when standard histology is equivocal."
-    },
-    {
-     "a": "Flow cytometry",
-     "b": "To analyse DNA content and cell cycle phase distribution in a cell population. Helps in classifying leukaemias and lymphomas and assessing ploidy."
+     "a": "Key regulators",
+     "b": "p53 and RB genes control cell cycle progression"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "The main red flag is the presence of a palpable mass or unexplained bleeding. Complications include tumour invasion into vital organs, metastasis to distant sites, and paraneoplastic syndromes. Uncontrolled proliferation can lead to organ failure and death."
-  },
-  {
-   "h": "Management",
-   "p": "Management focuses on eradicating or controlling the abnormal cell proliferation. This typically involves surgery to remove the tumour, chemotherapy to kill rapidly dividing cells, radiation therapy to damage DNA and induce apoptosis, and targeted therapies that interfere with specific cell cycle pathways.",
+   "h": "Normal physiology step by step",
+   "p": "Cells progress through the cycle in a specific order. The G1 phase is a growth phase where the cell prepares for DNA replication. The S phase is when DNA is synthesized.",
    "b": [
-    "Surgery for tumour removal.",
-    "Chemotherapy to target rapidly dividing cells.",
-    "Radiation therapy to induce DNA damage.",
-    "Targeted therapies against cell cycle proteins."
+    "G1 phase is the first growth phase before DNA replication.",
+    "S phase is when DNA is synthesized and replicated.",
+    "G2 phase is a second growth phase before mitosis.",
+    "M phase is the phase of mitosis and cell division.",
+    "The cell cycle is a tightly regulated series of events."
+   ],
+   "t": [
+    {
+     "a": "S phase",
+     "b": "DNA is synthesized and replicated"
+    },
+    {
+     "a": "M phase",
+     "b": "The phase of mitosis and cell division"
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Follow-up involves regular monitoring for recurrence or metastasis through clinical examination and imaging. Prevention strategies include avoiding carcinogens, vaccination against oncogenic viruses (e.g., HPV), and promoting healthy lifestyles. Early detection through screening is key.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "The cell cycle is controlled by cyclins and cyclin-dependent kinases (CDKs). Cyclin D1, for example, binds to CDK4/6 and promotes progression from G1 to S phase. This is a key mechanism in many cancers.",
    "b": [
-    "Regular clinical and imaging surveillance.",
-    "Avoidance of carcinogens (smoking, UV).",
-    "Vaccination against oncogenic viruses.",
-    "Screening programs (e.g., cervical, breast)."
+    "Cyclin D1 binds to CDK4/6 to drive the cell cycle.",
+    "The RB gene acts as a 'guardian of the genome'.",
+    "RB protein inhibits cell cycle progression until the cell is ready.",
+    "Ionizing radiation activates the G1 checkpoint, causing chromosomal abnormalities.",
+    "Mantle cell lymphoma is driven by t(11;14) and Cyclin D1."
+   ],
+   "t": [
+    {
+     "a": "Cyclin D1",
+     "b": "A key driver of uncontrolled cell growth"
+    },
+    {
+     "a": "RB gene",
+     "b": "Acts as a 'guardian of the genome'"
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Benign neoplasms can be confused with malignant tumours due to similar growth patterns. Inflammatory processes can sometimes mimic tumour growth. Conditions causing hyperplasia (increase in cell number) may also be mistaken for neoplastic proliferation.",
+   "h": "Regulation and feedback",
+   "p": "The cell cycle is regulated by checkpoints that ensure DNA integrity before division. The G1 checkpoint is a major control point. If DNA is damaged, the cell cycle is halted to allow repair.",
    "b": [
-    "Benign tumours.",
-    "Inflammatory masses.",
-    "Hyperplasia."
+    "The G1 checkpoint is the second checkpoint in the cell cycle.",
+    "It ensures the cell is ready to divide before DNA replication.",
+    "DNA damage activates this checkpoint, preventing mitosis.",
+    "Loss of this checkpoint leads to chromosomal abnormalities.",
+    "The ability to inhibit cell cycle progression is lost."
+   ],
+   "t": [
+    {
+     "a": "G1 checkpoint",
+     "b": "Ensures DNA integrity before cell division"
+    },
+    {
+     "a": "DNA damage",
+     "b": "Activates the G1 checkpoint to halt the cycle"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "A normal proliferation index (e.g., Ki-67) does not rule out malignancy, as some slow-growing cancers have low proliferation rates. Conversely, high proliferation rates can be seen in benign conditions like reactive hyperplasia. Tumour markers can be elevated in non-malignant conditions.",
+   "h": "Integration across organ systems",
+   "p": "The cell cycle controls how tissues grow and replace worn-out cells throughout the body. Failure of its checkpoints can produce tumours in any organ, including liver, cervix, breast and lymphoid tissue.",
    "b": [
-    "Normal proliferation index in some cancers.",
-    "High proliferation in benign conditions.",
-    "Tumour markers elevated in non-malignant states."
+    "Liver hepatocytes are stable cells that can leave G0 and enter G1 after injury to regenerate tissue.",
+    "Bone marrow and gut lining divide constantly, so they are highly sensitive to cell-cycle damage.",
+    "Cervical epithelium can develop dysplasia after persistent HPV infection disrupts cell-cycle control.",
+    "Lymphoid cells with cyclin D1 translocation, such as mantle cell lymphoma, proliferate uncontrollably.",
+    "Skin and breast tissues show tumours when p53 or RB regulation is lost.",
+    "Different organs tolerate cell loss differently, which shapes clinical presentation and treatment urgency."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal cell division depends on intact DNA, working checkpoint proteins and balanced growth signals. Mutations, viruses, radiation and chemicals can remove these brakes and allow abnormal cells to multiply.",
+   "b": [
+    "p53, called the guardian of the genome, stops the cycle for DNA repair or triggers cell death if damage is severe.",
+    "RB protein restrains the G1 to S transition; loss of RB function releases this brake.",
+    "Cyclins and cyclin-dependent kinases drive progression through G1, S, G2 and M phases.",
+    "HPV E6 protein binds and degrades p53, removing a key tumour-suppressor checkpoint.",
+    "Ionizing radiation and some chemicals damage DNA and activate checkpoints, causing chromosomal abnormalities.",
+    "Cells in G0 are resting; re-entry into G1 requires mitogenic signals and intact regulatory pathways."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "When tumour-suppressor genes or checkpoint controls are mutated, cells divide without normal restraint and accumulate further genetic errors. This clonal expansion can form a benign or malignant neoplasm.",
+   "b": [
+    "Loss of p53 allows damaged cells to survive and pass mutations to daughter cells.",
+    "RB pathway failure permits unchecked DNA synthesis and cell division.",
+    "t(11;14) translocation increases cyclin D1, driving mantle cell lymphoma cell-cycle progression.",
+    "Persistent HPV infection can integrate viral oncogenes that disable p53 and RB in cervical cells.",
+    "DNA damage from radiation or chemicals creates chromosomal breaks that may be misrepaired during mitosis.",
+    "Uncontrolled proliferation forms a tumour mass that can invade local tissue or spread distantly."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Cell-cycle dysregulation itself causes no symptoms until the resulting tumour affects an organ. Presentation depends on tumour site, size, invasion and systemic effects.",
+   "b": [
+    "A cervical lesion may cause post-coital bleeding or abnormal vaginal discharge.",
+    "A liver mass may cause right upper quadrant discomfort, weight loss or jaundice.",
+    "Lymphoma may present as painless lymphadenopathy, fever, night sweats or weight loss.",
+    "Breast or skin tumours may appear as a palpable lump, ulcer or change in skin contour.",
+    "Bone marrow suppression from cytotoxic chemotherapy causes anaemia, infection risk or bleeding.",
+    "Rapidly dividing normal tissues, such as gut mucosa and hair follicles, are vulnerable to cell-cycle-targeting therapy."
+   ],
+   "t": [
+    {
+     "a": "Cervical cytology or HPV testing",
+     "b": "Detects dysplastic cells or high-risk HPV before invasive cancer develops."
+    },
+    {
+     "a": "Tissue biopsy with immunohistochemistry",
+     "b": "Confirms neoplasm and can show p53, RB or cyclin D1 expression patterns."
+    },
+    {
+     "a": "Full blood count",
+     "b": "Monitors marrow suppression during chemotherapy; low counts may require dose adjustment."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and interpretation",
+   "p": "The cell cycle is the ordered process by which a cell grows and divides into two daughter cells. It is controlled by checkpoints that stop division if DNA is damaged.",
+   "b": [
+    "G1 is growth before DNA synthesis; S is DNA replication; G2 prepares for division; M is mitosis.",
+    "G0 is a resting state; stable cells such as hepatocytes can re-enter the cycle after injury.",
+    "The G1 checkpoint checks DNA integrity before replication; ionising radiation can activate it.",
+    "p53 stops the cycle for repair or triggers apoptosis if damage is irreparable.",
+    "RB blocks E2F until the cell is ready to enter S phase.",
+    "Loss of checkpoint control produces uncontrolled proliferation and neoplasia."
+   ],
+   "t": [
+    {
+     "a": "Cell cycle phase markers",
+     "b": "Shows whether cells are in G1, S, G2 or M phase; high S-phase fraction means rapid proliferation."
+    },
+    {
+     "a": "p53 immunohistochemistry",
+     "b": "Tests the guardian of the genome; abnormal staining suggests loss of DNA-damage checkpoint control."
+    },
+    {
+     "a": "RB protein staining",
+     "b": "Shows retinoblastoma protein function; loss means unchecked G1 to S transition."
+    },
+    {
+     "a": "Cyclin D1 testing",
+     "b": "Detects mantle cell lymphoma t(11;14); positive result drives continuous cell-cycle progression."
+    },
+    {
+     "a": "Ki-67 index",
+     "b": "Measures cells actively cycling; high percentage indicates aggressive tumour growth."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Cell-cycle dysregulation underlies cancer development and guides therapies that target dividing cells. Low-resource settings may rely on histology rather than molecular testing.",
+   "b": [
+    "Tumours contain many cells in G0 or G1, making them less sensitive to cycle-specific drugs.",
+    "Cyclin D1 positivity supports mantle cell lymphoma and affects prognosis.",
+    "HPV E6 inactivates p53, promoting cervical cancer progression.",
+    "Surgery removes local tumour bulk; chemotherapy targets residual dividing cells.",
+    "DNA-damaging agents such as radiation can cause chromosomal abnormalities in mitosis.",
+    "In low-resource hospitals, use available histology and clinical staging to guide treatment."
+   ],
+   "t": [
+    {
+     "a": "Chemotherapy",
+     "b": "Kills rapidly cycling cells; most effective in tumours with high growth fraction."
+    },
+    {
+     "a": "Radiotherapy",
+     "b": "Damages DNA in dividing cells; effect is greatest in cells undergoing active division."
+    },
+    {
+     "a": "Histopathology",
+     "b": "Identifies tumour type and proliferation index when molecular assays are unavailable."
+    }
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Not all cells divide continuously, and not every tumour responds equally to cell-cycle therapy.",
+   "b": [
+    "All body cells do not continually divide; neurons and cardiac myocytes rarely cycle.",
+    "Chemotherapy does not kill only cancer cells; normal rapidly dividing tissues are also affected.",
+    "A high Ki-67 index is not a diagnosis by itself; it must be interpreted with histology.",
+    "p53 mutation is not present in every cancer; other pathways can also drive proliferation.",
+    "Cells in G0 are not permanently lost from the cycle; hepatocytes can re-enter after injury.",
+    "Radiation does not instantly kill all cells; it mainly affects cells attempting division."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Explain normal phases and regulators, then link checkpoint failure to neoplasia and treatment effects.",
+   "b": [
+    "Define G1, S, G2, M and G0 and state which cells can leave and re-enter G0.",
+    "Name p53 as guardian of the genome and RB as a G1 checkpoint regulator.",
+    "Describe how loss of p53 or RB leads to uncontrolled proliferation.",
+    "Interpret Ki-67 and cyclin D1 results in the context of tumour behaviour.",
+    "Explain why chemotherapy targets rapidly dividing cells and its effects on normal tissues.",
+    "Link HPV E6 to p53 inactivation and cervical carcinogenesis."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What are the main phases of the cell cycle?",
-   "a": "The main phases are G1 (growth), S (DNA synthesis), G2 (preparation for mitosis), and M (mitosis)."
+   "q": "What are the phases of the cell cycle?",
+   "a": "G1, S, G2, and M phases."
   },
   {
-   "q": "What is the role of p53 in the cell cycle?",
-   "a": "p53, the 'guardian of the genome', triggers cell cycle arrest or apoptosis if DNA damage is irreparable."
+   "q": "Which proteins regulate the cell cycle?",
+   "a": "p53 and RB are key regulators."
   },
   {
-   "q": "How does HPV affect the cell cycle?",
-   "a": "HPV's E6 protein degrades p53, leading to loss of cell cycle control and promoting cancer development."
+   "q": "What happens when cell cycle control is lost?",
+   "a": "Uncontrolled cell proliferation can lead to cancer."
   }
  ],
  "exam": [
-  "Describe the phases of the cell cycle and the role of key regulatory proteins like p53 and RB.",
-  "Explain how disruptions in cell cycle control can lead to the development of cancer.",
-  "Discuss the diagnostic approach to a suspected malignancy, focusing on investigations that assess cell proliferation."
+  "Describe the cell cycle phases — G1 is cell growth, S is DNA synthesis, G2 is preparation for division, M is mitosis.",
+  "What is the role of p53? — p53 acts as the guardian of the genome by halting the cycle for DNA repair or triggering apoptosis.",
+  "What is the function of the RB gene? — RB regulates the G1 checkpoint to prevent premature entry into the S phase.",
+  "How do tumour suppressor genes relate to cancer? — Mutations in p53 or RB remove cell cycle brakes and allow uncontrolled proliferation.",
+  "Why are chemotherapy drugs effective against tumours? — They target rapidly dividing cells that are actively progressing through the cell cycle.",
+  "What is the significance of the G0 phase? — Cells in G0 are quiescent and not actively preparing to divide.",
+  "How does ionizing radiation affect the cell cycle? — It activates checkpoints and can cause chromosomal abnormalities during mitosis.",
+  "What is the link between HPV and cell cycle dysregulation? — HPV E6 oncoprotein promotes degradation of p53, disrupting cell cycle control.",
+  "What is the clinical consequence of loss of cell cycle regulation? — It results in tumour formation and neoplasia.",
+  "Which cells are stable and can re-enter the cell cycle? — Hepatocytes are stable cells capable of re-entering the cycle from G0.",
+  "What distinguishes G1 from S phase? — G1 involves growth and preparation, while S phase involves DNA replication.",
+  "Why are cells in G0/G1 common in tumours? — Many tumour cells accumulate in these phases due to dysregulated checkpoint control."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man with chronic hepatitis B develops hepatocellular carcinoma. Which cell-cycle regulator is most commonly inactivated by HPV E6 protein, leading to unchecked progression through G1?",
+   "o": [
+    "p53",
+    "RB",
+    "Cyclin D1",
+    "CDK4",
+    "p21"
+   ],
+   "a": 0,
+   "e": "HPV E6 binds p53 and promotes its degradation, removing the G1 checkpoint that arrests cells with DNA damage. RB is inhibited by HPV E7, not E6. Cyclin D1 and CDK4 promote rather than restrain the cycle. p21 is a downstream p53 effector."
+  },
+  {
+   "q": "A biopsy of mantle cell lymphoma shows t(11;14). Which cyclin is overexpressed and drives G1-to-S progression?",
+   "o": [
+    "Cyclin D1",
+    "Cyclin E",
+    "Cyclin B",
+    "Cyclin A",
+    "p21"
+   ],
+   "a": 0,
+   "e": "t(11;14) places CCND1 next to the immunoglobulin heavy-chain enhancer, overexpressing Cyclin D1. Cyclin E acts later at the G1/S boundary, Cyclin A in S, Cyclin B in G2/M, and p21 inhibits cyclin-dependent kinases."
+  },
+  {
+   "q": "A patient receives abdominal radiotherapy. Which checkpoint is activated by ionizing radiation to halt the cell cycle before DNA replication?",
+   "o": [
+    "G1/S",
+    "G2/M",
+    "Metaphase",
+    "Cytokinesis",
+    "G0 entry"
+   ],
+   "a": 0,
+   "e": "Ionizing radiation activates the G1/S checkpoint via p53, preventing entry into S phase until DNA is repaired. G2/M acts after replication, metaphase and cytokinesis are mitotic events, and G0 entry is quiescence rather than a radiation checkpoint."
+  },
+  {
+   "q": "A tumour consists mainly of cells in G0 and G1. Which statement best explains why such tumours may respond poorly to cycle-specific chemotherapy?",
+   "o": [
+    "Cycle-specific drugs kill mainly cells actively traversing S or M phases",
+    "G0/G1 cells repair DNA faster than cycling cells",
+    "G0/G1 cells overexpress p53 in all tumours",
+    "G0/G1 cells lack RB protein",
+    "G0/G1 cells are more radiosensitive"
+   ],
+   "a": 0,
+   "e": "Cycle-specific agents target DNA synthesis or mitosis, so quiescent G0 and early G1 cells are relatively spared. The other options are not general properties of G0/G1 tumour cells."
+  },
+  {
+   "q": "Which feature is most characteristic of stable cells such as hepatocytes?",
+   "o": [
+    "They normally divide rarely but can re-enter the cell cycle after injury",
+    "They divide continuously throughout life",
+    "They cannot divide after birth",
+    "They are always in G0 and never re-enter the cycle",
+    "They undergo apoptosis after any injury"
+   ],
+   "a": 0,
+   "e": "Stable cells have low basal division but retain proliferative capacity after tissue injury, unlike labile cells that divide continuously or permanent cells that generally cannot divide."
+  },
+  {
+   "q": "Loss of which tumour-suppressor protein removes the major brake on G1 progression by failing to restrain E2F transcription factors?",
+   "o": [
+    "RB",
+    "p53",
+    "Cyclin D1",
+    "CDK2",
+    "p21"
+   ],
+   "a": 0,
+   "e": "RB binds and inhibits E2F; when RB is lost or phosphorylated excessively, E2F drives S-phase genes. p53 mainly controls the G1 checkpoint and apoptosis, Cyclin D1 and CDK2 promote the cycle, and p21 inhibits cyclin-dependent kinases."
+  },
+  {
+   "q": "A 45-year-old patient has a tumour with a t(11;14) translocation causing cyclin D1 overexpression. Which cell-cycle phase is primarily driven into progression by cyclin D1?",
+   "o": [
+    "G0",
+    "G1",
+    "S",
+    "G2",
+    "M"
+   ],
+   "a": 1,
+   "e": "Cyclin D1 forms complexes with CDK4/6 to phosphorylate RB and promote G1 to S transition. G0 is quiescence, S is DNA synthesis, G2 and M are later phases."
+  },
+  {
+   "q": "A patient with a p53-mutant tumour receives ionizing radiation. Which checkpoint is most likely to fail, allowing cells with DNA damage to enter mitosis?",
+   "o": [
+    "G1/S",
+    "S",
+    "G2/M",
+    "Metaphase",
+    "Cytokinesis"
+   ],
+   "a": 0,
+   "e": "p53 enforces the G1/S checkpoint by inducing cell-cycle arrest for DNA repair. Loss of p53 permits damaged cells to proceed into S phase. The other checkpoints are not the primary p53-dependent radiation checkpoint."
+  },
+  {
+   "q": "A 60-year-old has mantle cell lymphoma. Which molecular abnormality drives its cell cycle?",
+   "o": [
+    "t(11;14) with cyclin D1",
+    "t(14;18) with BCL2",
+    "t(8;14) with MYC",
+    "t(9;22) with BCR-ABL",
+    "t(15;17) with PML-RARA"
+   ],
+   "a": 0,
+   "e": "Mantle cell lymphoma is defined by t(11;14) leading to cyclin D1 overexpression and uncontrolled G1 progression. The other translocations characterize different lymphomas or leukaemias."
+  },
+  {
+   "q": "Which tumour suppressor gene is known as the guardian of the genome and regulates the cell cycle at G1/S?",
+   "o": [
+    "RB",
+    "p53",
+    "BRCA1",
+    "APC",
+    "PTEN"
+   ],
+   "a": 1,
+   "e": "p53 is called the guardian of the genome and halts the cell cycle at G1/S after DNA damage. RB regulates G1/S but is not the guardian of the genome. The others are not primary G1/S guardians."
+  },
+  {
+   "q": "Chemotherapy targets rapidly dividing cells. Which normal tissue is most vulnerable to this effect?",
+   "o": [
+    "Neurons",
+    "Skeletal muscle",
+    "Bone marrow",
+    "Cartilage",
+    "Mature erythrocytes"
+   ],
+   "a": 2,
+   "e": "Bone marrow contains rapidly dividing hematopoietic cells and is highly susceptible to chemotherapy. Neurons and skeletal muscle are largely non-dividing; cartilage divides slowly; mature erythrocytes lack nuclei."
+  },
+  {
+   "q": "A patient with hepatocellular injury has hepatocytes re-entering the cell cycle from G0. Which phase do they enter first?",
+   "o": [
+    "S",
+    "G1",
+    "G2",
+    "M",
+    "Cytokinesis"
+   ],
+   "a": 1,
+   "e": "Hepatocytes are stable cells that leave G0 and enter G1 before DNA synthesis in S. G2 and M occur later; cytokinesis completes division."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name the four phases of the cell cycle in order and state which phase involves DNA replication.",
+   "marks": 5,
+   "answer": "G1 phase: cell growth and preparation for DNA synthesis. S phase: DNA replication occurs. G2 phase: preparation for mitosis. M phase: mitosis and cell division. DNA replication occurs in the S phase."
+  },
+  {
+   "q": "State two key tumour suppressor genes that regulate the cell cycle and describe the consequence of their loss.",
+   "marks": 5,
+   "answer": "p53 and RB. Loss of p53 or RB removes cell cycle checkpoints, allowing cells with damaged DNA to continue dividing, leading to uncontrolled proliferation and neoplasia."
+  },
+  {
+   "q": "Explain why hepatocytes can regenerate after injury despite being stable cells.",
+   "marks": 5,
+   "answer": "Hepatocytes normally remain in G0 but can re-enter the cell cycle at G1 after liver injury, proliferate to restore liver mass, and then return to quiescence."
+  },
+  {
+   "q": "Name one virus that produces an oncogene interfering with cell cycle regulation and state the target protein.",
+   "marks": 5,
+   "answer": "Human papillomavirus produces E6 oncoprotein, which targets p53 for degradation, disabling cell cycle arrest and apoptosis in infected cells."
+  },
+  {
+   "q": "Describe how ionising radiation affects the cell cycle and the potential result.",
+   "marks": 5,
+   "answer": "Ionising radiation activates the G1 checkpoint, causing chromosomal abnormalities during mitosis; loss of normal cell cycle inhibition permits abnormal cells to divide and may lead to malignancy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the cell cycle, its regulation, how dysregulation causes neoplasia, and the clinical implications for diagnosis and treatment.",
+   "marks": 20,
+   "answer": "**Phases and regulation (5 marks)** The cell cycle consists of G1, S, G2 and M phases. In G1 the cell grows and prepares for DNA synthesis; in S phase DNA replication occurs; in G2 the cell prepares for mitosis; in M phase mitosis and cell division take place. Some cells leave the cycle and enter G0, a resting state. Stable cells such as hepatocytes normally remain in G0 but can re-enter G1 after tissue injury. **Key regulators (5 marks)** p53, known as the guardian of the genome, and the RB gene regulate progression through checkpoints. p53 detects DNA damage and can halt the cycle for repair or trigger apoptosis. RB restrains entry into S phase. Cyclins and cyclin-dependent kinases drive phase transitions; for example cyclin D1 drives the cell cycle and is implicated in mantle cell lymphoma through t(11;14). **Dysregulation and neoplasia (5 marks)** Mutations in tumour suppressor genes such as p53 and RB, viral oncogenes such as HPV E6, and DNA-damaging agents including radiation and chemicals can disable checkpoints. Cells with damaged DNA continue to divide, producing uncontrolled proliferation and tumour formation. Cells in G0 or G1 are common in many tumours. **Clinical implications (5 marks)** Diagnosis relies on histology and molecular testing for mutations or translocations. Management includes surgical removal of tumours and chemotherapy that targets rapidly dividing cells. Understanding the cell cycle explains why chemotherapy affects both malignant and normal proliferating tissues and why cancers with checkpoint defects may behave aggressively."
+  }
  ],
  "related": [
-  "Oncogenes",
-  "Tumour Suppressor Genes",
-  "Apoptosis",
-  "DNA Damage and Repair",
   "Carcinogenesis",
-  "Neoplasia",
-  "HPV Infection"
+  "Tumour suppressor genes",
+  "Oncogenes",
+  "Apoptosis",
+  "DNA repair",
+  "Chemotherapy",
+  "Radiotherapy",
+  "Neoplasia"
  ],
- "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
+ "kind": "physiology",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,130 +1,444 @@
 {
  "medical": true,
+ "clinicalScope": "Streptococcus pneumoniae infection in adults and children in East African and low-resource hospitals.",
+ "title": "Streptococcus pneumoniae microbiology",
  "subject": "Microbiology & immunology",
- "summary": "Streptococcus pneumoniae is a lancet‑shaped, alpha‑hemolytic bacterium that colonises the nasopharynx and can cause invasive disease when host defenses falter. It is the leading cause of community‑acquired pneumonia, meningitis and otitis media worldwide.",
+ "summary": "Streptococcus pneumoniae is a common bacterium that lives in the nose and throat and can spread to the lungs, brain, blood or ears. Technically, it is a Gram-positive, lancet-shaped, encapsulated diplococcus that causes pneumonia, meningitis, otitis media and invasive disease.",
  "aka": [
-  "pneumococcus",
-  "S. pneumoniae"
+  "Pneumococcus",
+  "Diplococcus pneumoniae"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Streptococcus pneumoniae"
+  },
+  {
+   "a": "Spread",
+   "b": "Respiratory droplets and close contact"
+  },
+  {
+   "a": "Key test",
+   "b": "Gram stain and culture of sputum, blood or CSF"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Amoxicillin for susceptible strains"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "A gram‑positive, encapsulated, alpha‑hemolytic coccus that thrives in the human upper respiratory tract. Its polysaccharide capsule is the main virulence factor, preventing phagocytosis and enabling invasive disease.",
+   "h": "Classification and overview",
+   "p": "Streptococcus pneumoniae belongs to the Streptococcaceae family and is classified by its polysaccharide capsule into many serotypes. It is a leading cause of community-acquired pneumonia, bacterial meningitis, otitis media, bacteremia and invasive disease worldwide.",
    "b": [
-    "Encapsulated, alpha‑hemolytic",
-    "Lancet‑shaped",
-    "Requires oxygen"
+    "Gram-positive, catalase-negative, alpha-hemolytic coccus in pairs or short chains.",
+    "More than 90 capsular serotypes identified; serotype determines vaccine coverage and invasive potential.",
+    "Colonises the human nasopharynx, especially in young children and crowded households.",
+    "Commonest cause of community-acquired pneumonia and a major cause of bacterial meningitis in East Africa.",
+    "Invasive pneumococcal disease includes bacteremia, meningitis, empyema and pericarditis.",
+    "Risk extremes of age, HIV, malnutrition, splenic dysfunction and chronic lung disease."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The capsule, pneumolysin, and autolysin are key virulence determinants. Antigenic diversity of the capsule (over 90 serotypes) complicates immunity and vaccine design.",
+   "h": "Morphology and structure",
+   "p": "On Gram stain the organism appears as Gram-positive lancet-shaped diplococci, often in short chains. Its thick polysaccharide capsule is the principal virulence structure and the basis of serotyping and vaccines.",
    "b": [
-    "Polysaccharide capsule",
-    "Pneumolysin toxin",
-    "Autolysin"
+    "Lancet-shaped Gram-positive cocci, typically in pairs (diplococci) or short chains.",
+    "Thick polysaccharide capsule surrounds the cell wall and resists phagocytosis.",
+    "Cell wall contains teichoic acid and peptidoglycan; alpha-hemolysis on blood agar.",
+    "Optochin-sensitive and bile-soluble, distinguishing it from other alpha-hemolytic streptococci.",
+    "Capsular polysaccharide antigens define serotypes used in conjugate and polysaccharide vaccines.",
+    "Non-motile, non-spore-forming, facultative anaerobe."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Person‑to‑person spread via respiratory droplets. Colonisation is common in children; most adults are asymptomatic carriers. Stress, viral infection, or immunosuppression can trigger invasive disease.",
+   "h": "Virulence factors",
+   "p": "The polysaccharide capsule prevents complement deposition and phagocytosis, allowing survival in blood and tissues. Pneumolysin and surface adhesins promote invasion, inflammation and epithelial damage.",
    "b": [
-    "Droplet transmission",
-    "Nasopharyngeal colonisation",
-    "Seasonal peaks in winter"
+    "Polysaccharide capsule inhibits opsonisation and phagocytosis by neutrophils and macrophages.",
+    "Pneumolysin is a cholesterol-dependent toxin that damages host cells and activates complement.",
+    "Autolysin causes cell-wall breakdown and releases inflammatory cell-wall fragments.",
+    "Pneumococcal surface protein A binds lactoferrin and helps evade innate immunity.",
+    "Choline-binding proteins mediate adherence to nasopharyngeal and respiratory epithelium.",
+    "IgA protease cleaves secretory IgA, aiding colonisation of the upper respiratory tract."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Community‑acquired pneumonia (CAP), meningitis, otitis media, sinusitis, and bacteremia. Invasive disease is more likely in young children, the elderly, and immunocompromised hosts.",
+   "h": "Transmission and epidemiology",
+   "p": "Transmission occurs through respiratory droplets from coughing, sneezing or close contact with colonised individuals. Crowding, indoor cooking smoke, HIV and young age increase acquisition and invasive disease in East Africa.",
    "b": [
-    "CAP: cough, fever, pleuritic chest pain",
-    "Meningitis: neck stiffness, altered mental status",
-    "Otitis media: ear pain, hearing loss"
+    "Spread by aerosol droplets and direct contact with respiratory secretions.",
+    "Humans are the only natural reservoir; asymptomatic nasopharyngeal carriage is common.",
+    "Carriage rates are highest in young children and in crowded, low-resource settings.",
+    "Seasonal peaks often follow viral respiratory infections and dry, dusty periods.",
+    "HIV infection, malnutrition and splenic dysfunction increase risk of invasive pneumococcal disease.",
+    "Pneumococcal conjugate vaccines reduce carriage, transmission and invasive disease in children."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion plus rapid tests and cultures. Key investigations include chest X‑ray, blood cultures, sputum Gram stain, and urinary antigen test. In low‑resource settings, a rapid antigen test and basic imaging may suffice.",
+   "h": "Pathogenesis and host response",
+   "p": "Streptococcus pneumoniae is a lancet-shaped, alpha-hemolytic, encapsulated Gram-positive coccus that colonises the nasopharynx. When host defenses fail, it invades the lung or bloodstream, causing pneumonia, meningitis or otitis media.",
    "b": [
-    "Chest X‑ray: lobar consolidation"
+    "Capsular polysaccharide prevents phagocytosis unless specific antibody or complement opsonises the organism.",
+    "Inhaled bacteria reach alveoli and trigger complement and alveolar macrophage activation.",
+    "Neutrophils migrate into alveoli and release cytokines, producing fever, cough and tachypnoea.",
+    "Neutrophil exudate fills alveolar spaces, causing consolidation and lobar pneumonia on examination and imaging.",
+    "Bacteria may enter the bloodstream, causing bacteraemia and seeding the meninges or joints.",
+    "Impaired splenic function or complement deficiency increases risk of invasive encapsulated infection."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Pneumonia presents with fever, productive cough, pleuritic chest pain and dyspnoea. Meningitis presents with fever, headache, neck stiffness and altered consciousness.",
+   "b": [
+    "Fever with rigors, productive rusty or purulent sputum and pleuritic pain suggest lobar pneumonia.",
+    "Dullness to percussion, bronchial breath sounds and crackles occur over consolidated lung.",
+    "Fever, headache, vomiting, photophobia and neck stiffness suggest pneumococcal meningitis.",
+    "Positive Brudzinski sign is neck flexion causing involuntary hip and knee flexion.",
+    "Positive Kernig sign is resistance to knee extension with hip flexed at 90 degrees.",
+    "Otitis media causes ear pain, fever and reduced hearing, often after an upper respiratory infection."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis uses sputum Gram stain and culture, blood culture, urine antigen testing and cerebrospinal fluid analysis when meningitis is suspected.",
+   "b": [
+    "Sputum Gram stain shows Gram-positive lancet-shaped diplococci, often in pairs or short chains.",
+    "Sputum culture growing Streptococcus pneumoniae confirms lower respiratory infection.",
+    "Blood culture positive for Streptococcus pneumoniae indicates invasive pneumococcal disease.",
+    "Urine pneumococcal antigen is rapid and useful, especially after antibiotics have been started.",
+    "CSF in bacterial meningitis shows raised white cells, raised protein and low glucose relative to blood.",
+    "Latex agglutination or PCR on CSF can identify Streptococcus pneumoniae antigen or DNA."
    ],
    "t": [
     {
-     "a": "Urinary antigen test",
-     "b": "Detects pneumococcal C‑polysaccharide; positive suggests invasive disease; false negatives in early infection"
+     "a": "Sputum Gram stain and culture",
+     "b": "Gram-positive lancet-shaped diplococci support pneumococcal pneumonia; culture confirms identity and guides de-escalation."
     },
     {
      "a": "Blood culture",
-     "b": "Confirms bacteremia; low yield in CAP but critical in meningitis"
+     "b": "Positive culture confirms bacteraemia and invasive disease; negative does not exclude pneumonia."
     },
     {
-     "a": "Sputum Gram stain",
-     "b": "Shows lancet‑shaped gram‑positive cocci in pairs; indicates pneumococcal pneumonia"
+     "a": "Urine pneumococcal antigen",
+     "b": "Positive result supports pneumococcal pneumonia and may remain positive after antibiotic therapy."
     },
     {
-     "a": "Rapid antigen test (nasopharyngeal swab)",
-     "b": "Useful for carrier detection; low specificity in adults"
+     "a": "CSF analysis",
+     "b": "Neutrophil-predominant pleocytosis, high protein and low glucose indicate bacterial meningitis; antigen or PCR identifies the organism."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "First‑line therapy is a beta‑lactam (e.g., amoxicillin) unless resistance is suspected. In severe or high‑risk cases, a third‑generation cephalosporin or a macrolide is added. Vaccination with PCV13 and PPSV23 reduces disease burden.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Treatment uses antibiotics active against Streptococcus pneumoniae, with de-escalation once culture and sensitivity results are available. Severe disease requires intravenous therapy and supportive care in hospital.",
    "b": [
-    "Amoxicillin for non‑resistant strains",
-    "Cephalosporin for severe disease",
-    "Macrolide for penicillin allergy"
+    "Amoxicillin is first-line oral treatment for susceptible Streptococcus pneumoniae community-acquired pneumonia.",
+    "Benzylpenicillin is first-line intravenous treatment for confirmed susceptible pneumococcal meningitis or sepsis.",
+    "Macrolides such as azithromycin are alternatives in penicillin allergy but resistance may limit reliability.",
+    "Beta-lactams inhibit cell-wall synthesis and are bactericidal against multiplying pneumococci.",
+    "Resistance may occur through altered penicillin-binding proteins; local antibiograms guide empirical choices.",
+    "Supportive care includes oxygen, fluids and fever control; escalate to intensive care for respiratory failure or shock."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Penicillin resistance in Streptococcus pneumoniae occurs through altered penicillin-binding proteins that reduce drug binding. Resistance complicates treatment of pneumonia, meningitis and otitis media.",
+   "b": [
+    "Penicillin resistance arises from altered penicillin-binding proteins with reduced affinity for beta-lactams.",
+    "Macrolide resistance often results from ribosomal target modification or efflux pumps.",
+    "Multidrug-resistant strains limit oral options and increase reliance on parenteral therapy.",
+    "Resistance patterns vary locally; use antibiograms to guide empirical choices.",
+    "Invasive isolates should undergo susceptibility testing to direct definitive therapy.",
+    "Carriage of resistant strains in the community drives spread in schools and households."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Primary prevention stops infection before it occurs through vaccination and reducing exposure. Secondary prevention identifies disease early to limit spread and complications. Tertiary prevention reduces disability and death after established invasive disease.",
+   "b": [
+    "Primary: pneumococcal conjugate vaccination of infants reduces invasive disease and nasopharyngeal carriage.",
+    "Primary: pneumococcal polysaccharide vaccination protects older adults and high-risk groups.",
+    "Secondary: early recognition of fever with respiratory distress or meningism enables prompt treatment.",
+    "Secondary: isolate patients with invasive pneumococcal disease until adequately treated.",
+    "Tertiary: manage complications such as empyema, meningitis sequelae and hearing loss.",
+    "Public health: monitor invasive disease through surveillance and report outbreaks to health authorities."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Invasive Streptococcus pneumoniae infection can spread beyond the initial site and cause organ damage. Complications increase mortality and may leave lasting disability.",
+   "b": [
+    "Pneumonia may progress to empyema with pus collecting in the pleural space.",
+    "Meningitis can cause hearing loss, seizures, cognitive impairment or death.",
+    "Bacteraemia may seed distant sites and trigger septic shock with multi-organ failure.",
+    "Otitis media may rupture the tympanic membrane or cause chronic suppurative disease.",
+    "Pericarditis and endocarditis are rare but serious invasive complications.",
+    "Splenic dysfunction or asplenia markedly increases risk of overwhelming sepsis."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Focus on fever, cough, chest pain, meningism and otalgia. Ask about vaccination status, recent respiratory illness and immune-compromising conditions.",
+   "b": [
+    "Inspect for fever, tachypnoea, cyanosis, confusion and meningeal irritation.",
+    "Palpate for tender sinuses and assess neck stiffness with inability to touch chin to chest.",
+    "Percuss the chest for dullness suggesting consolidation or pleural effusion.",
+    "Auscultate for bronchial breath sounds and crackles over consolidated lung.",
+    "Examine ears for redness, bulging or perforated tympanic membrane.",
+    "Check spleen size and look for petechiae suggesting sepsis or meningitis."
    ],
    "t": [
     {
-     "a": "Penicillin MIC",
-     "b": "Guides beta‑lactam choice; high MIC indicates resistance"
+     "a": "Sputum Gram stain and culture",
+     "b": "Gram-positive lancet-shaped diplococci confirm Streptococcus pneumoniae; culture guides therapy."
     },
     {
-     "a": "Serotype coverage",
-     "b": "Determines vaccine effectiveness; low coverage may need broader vaccine"
+     "a": "Blood culture",
+     "b": "Positive in invasive disease and bacteraemic pneumonia; repeat if initial negative and suspicion high."
+    },
+    {
+     "a": "Lumbar puncture CSF analysis",
+     "b": "Cloudy CSF, high protein, low glucose and raised neutrophils suggest bacterial meningitis."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Lobar consolidation supports pneumococcal pneumonia; pleural opacity suggests effusion or empyema."
+    },
+    {
+     "a": "Urine pneumococcal antigen",
+     "b": "Rapid detection supports diagnosis but does not replace culture for susceptibility testing."
     }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember that pneumococcus is the most common cause of CAP and that its capsule is the main virulence factor. In low‑resource settings, a positive urinary antigen test can guide therapy when cultures are unavailable.",
-   "b": [
-    "CAP first‑line: amoxicillin"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe dyspnea, confusion, high fever >39°C, chest pain not improving, signs of meningitis (neck stiffness, photophobia)"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is the capsule important?",
-   "a": "It prevents phagocytosis, allowing the bacteria to survive in blood and cause invasive disease."
+   "q": "What is Streptococcus pneumoniae?",
+   "a": "A lancet-shaped, alpha-hemolytic, encapsulated Gram-positive coccus that colonises the nasopharynx and causes pneumonia, meningitis and otitis media."
   },
   {
-   "q": "Can a child with a normal chest X‑ray still have pneumococcal pneumonia?",
-   "a": "Yes, early infection may show subtle changes; clinical judgment and rapid tests guide treatment."
+   "q": "How is it identified in sputum?",
+   "a": "Gram-positive cocci in chains or pairs on Gram stain, alpha hemolysis on blood agar, optochin sensitivity and bile solubility."
   },
   {
-   "q": "What if the patient is allergic to penicillin?",
-   "a": "Use a macrolide or doxycycline if no resistance; consider a cephalosporin if allergy is not severe."
+   "q": "Why does splenic dysfunction increase risk?",
+   "a": "Impaired opsonisation and clearance of encapsulated organisms allow invasive pneumococcal disease."
   }
  ],
  "exam": [
-  "Explain why the polysaccharide capsule is a key virulence factor in pneumococcal disease.",
-  "Describe the diagnostic algorithm for a patient with suspected pneumococcal pneumonia in a low‑resource setting.",
-  "List first‑line antibiotics for community‑acquired pneumococcal pneumonia and justify the choice."
+  "Describe the morphology and key laboratory identification of Streptococcus pneumoniae — lancet-shaped Gram-positive cocci in pairs or chains, alpha hemolysis on blood agar, optochin sensitive, bile soluble, encapsulated.",
+  "How does pneumococcus cause community-acquired pneumonia? — inhaled or aspirated organisms evade mucosal defenses, alveolar macrophages and neutrophils release cytokines, purulent exudate fills alveoli causing consolidation.",
+  "Why is splenic dysfunction a major risk factor for invasive pneumococcal disease? — the spleen opsonises and clears encapsulated bacteria; its absence or dysfunction permits bacteremia and meningitis.",
+  "Which vaccines reduce pneumococcal disease? — polysaccharide and conjugate vaccines containing pneumococcal capsular antigens induce serotype-specific opsonising antibodies.",
+  "What distinguishes pneumococcal meningitis from viral meningitis? — acute fever, headache, neck stiffness and altered consciousness with purulent cerebrospinal fluid, high protein, low glucose and Gram-positive cocci.",
+  "How does otitis media relate to pneumococcal colonisation? — nasopharyngeal colonisation ascends the eustachian tube, especially in children, causing middle-ear effusion and pain.",
+  "What are the complications of pneumococcal pneumonia? — parapneumonic effusion, empyema, lung abscess, bacteremia, sepsis and respiratory failure.",
+  "Why is de-escalation important after culture results? — narrow-spectrum therapy such as amoxicillin for susceptible isolates reduces resistance and collateral damage to normal flora.",
+  "What clinical features suggest pneumococcal pneumonia in a low-resource ward? — fever, productive cough, pleuritic chest pain, tachypnea, tachycardia, crackles or bronchial breath sounds over consolidation.",
+  "How is pneumococcal bacteremia confirmed? — blood culture growing Gram-positive cocci, with clinical signs of sepsis such as fever, hypotension and tachycardia."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old with community-acquired pneumonia has sputum Gram stain showing lancet-shaped Gram-positive cocci in pairs. Which organism is most likely?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Haemophilus influenzae",
+    "Mycoplasma pneumoniae"
+   ],
+   "a": 0,
+   "e": "Lancet-shaped Gram-positive cocci in pairs are characteristic of Streptococcus pneumoniae. Staphylococcus aureus forms grape-like clusters. Klebsiella and Haemophilus are Gram-negative rods. Mycoplasma lacks a cell wall and is not seen on Gram stain."
+  },
+  {
+   "q": "A patient with asplenia develops severe pneumonia. Which host-defence failure most increases risk of encapsulated Streptococcus pneumoniae?",
+   "o": [
+    "Impaired opsonisation and phagocytosis",
+    "Defective mucociliary clearance",
+    "Reduced surfactant production",
+    "Impaired cough reflex",
+    "Decreased alveolar macrophage number only"
+   ],
+   "a": 0,
+   "e": "The polysaccharide capsule resists phagocytosis unless opsonised by complement and antibody; splenic dysfunction impairs opsonisation, predisposing to encapsulated organisms. The other options do not specifically explain capsule-related risk."
+  },
+  {
+   "q": "Which feature best supports bacterial rather than viral community-acquired pneumonia?",
+   "o": [
+    "Purulent sputum with neutrophilic exudate",
+    "Watery rhinorrhoea",
+    "Widespread wheeze",
+    "Rash with coryza",
+    "Normal procalcitonin"
+   ],
+   "a": 0,
+   "e": "Rapid neutrophil influx creates purulent exudate in bacterial pneumonia. Rhinorrhoea, wheeze and rash suggest viral illness. Normal procalcitonin argues against significant bacterial infection."
+  },
+  {
+   "q": "A lumbar puncture in suspected meningitis shows Gram-positive cocci in chains on smear. Which organism fits this appearance?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Neisseria meningitidis",
+    "Staphylococcus aureus",
+    "Listeria monocytogenes",
+    "HSV-1"
+   ],
+   "a": 0,
+   "e": "Streptococcus pneumoniae appears as Gram-positive cocci in pairs or short chains and is a common cause of bacterial meningitis. Neisseria meningitidis is Gram-negative diplococci. Staphylococcus aureus forms clusters. Listeria is Gram-positive rods. HSV-1 is a virus, not seen on bacterial smear."
+  },
+  {
+   "q": "Which specimen and test best establishes a definitive diagnosis of pneumococcal pneumonia?",
+   "o": [
+    "Sputum culture growing Streptococcus pneumoniae",
+    "Blood glucose",
+    "Chest X-ray showing consolidation",
+    "Throat swab for viruses",
+    "Stool culture"
+   ],
+   "a": 0,
+   "e": "Sputum culture identifying Streptococcus pneumoniae provides definitive microbiological diagnosis. Chest X-ray supports pneumonia but is not organism-specific. Blood glucose, throat swab and stool culture do not diagnose pneumococcal pneumonia."
+  },
+  {
+   "q": "After culture confirms penicillin-susceptible Streptococcus pneumoniae pneumonia, what is the appropriate antimicrobial strategy?",
+   "o": [
+    "De-escalate to narrow-spectrum therapy such as amoxicillin",
+    "Continue broad-spectrum antibiotics indefinitely",
+    "Switch to antiviral therapy",
+    "Stop all antibiotics immediately",
+    "Use topical antibiotics only"
+   ],
+   "a": 0,
+   "e": "Definitive therapy should be narrowed based on culture results; amoxicillin is appropriate for susceptible Streptococcus pneumoniae. Indefinite broad-spectrum therapy promotes resistance. Antivirals do not treat bacteria. Stopping therapy risks relapse. Topical agents are not used for pneumonia."
+  },
+  {
+   "q": "A 45-year-old adult with community-acquired pneumonia and no drug allergy is being treated. Which oral drug is first-line for susceptible Streptococcus pneumoniae?",
+   "o": [
+    "Amoxicillin",
+    "Doxycycline",
+    "Ciprofloxacin",
+    "Clindamycin",
+    "Vancomycin"
+   ],
+   "a": 0,
+   "e": "Amoxicillin covers susceptible Streptococcus pneumoniae and is first-line oral therapy. Fluoroquinolones and clindamycin are reserved for specific situations; vancomycin is intravenous for severe resistant disease."
+  },
+  {
+   "q": "A patient with community-acquired pneumonia has a Gram-positive lancet-shaped diplococcus in sputum. Which immune deficiency most increases risk of invasive encapsulated Streptococcus pneumoniae disease?",
+   "o": [
+    "Splenic dysfunction",
+    "Iron deficiency",
+    "Vitamin D deficiency",
+    "Protein-energy malnutrition",
+    "Dehydration"
+   ],
+   "a": 0,
+   "e": "Failure of opsonisation from splenic dysfunction predisposes to encapsulated organisms such as Streptococcus pneumoniae. The other options do not specifically impair opsonisation of encapsulated bacteria."
+  },
+  {
+   "q": "A child with acute otitis media due to Streptococcus pneumoniae is being managed. Which complication is directly caused by this organism?",
+   "o": [
+    "Mastoiditis",
+    "Rheumatic fever",
+    "Glomerulonephritis",
+    "Mastoid abscess",
+    "Peritonsillar abscess"
+   ],
+   "a": 0,
+   "e": "Streptococcus pneumoniae otitis media can spread to mastoid air cells causing mastoiditis. Rheumatic fever follows Streptococcus pyogenes; glomerulonephritis is not a typical direct pneumococcal complication."
+  },
+  {
+   "q": "A pregnant woman has community-acquired pneumonia caused by Streptococcus pneumoniae. Which special-group consideration guides drug choice?",
+   "o": [
+    "Avoid tetracyclines",
+    "Avoid all beta-lactams",
+    "Use only macrolides",
+    "Avoid amoxicillin",
+    "Use intravenous vancomycin routinely"
+   ],
+   "a": 0,
+   "e": "Tetracyclines are avoided in pregnancy because of fetal effects. Amoxicillin is generally appropriate for susceptible pneumococcus; vancomycin is not routine unless severe resistance is suspected."
+  },
+  {
+   "q": "An adult with bacterial meningitis has Gram-positive cocci in chains in cerebrospinal fluid. Which complication is most specifically associated with Streptococcus pneumoniae meningitis?",
+   "o": [
+    "Hearing loss",
+    "Rash",
+    "Hydrocephalus",
+    "Paralysis",
+    "Seizures"
+   ],
+   "a": 0,
+   "e": "Sensorineural hearing loss is a recognised complication of Streptococcus pneumoniae meningitis due to cochlear inflammation. A rash is more typical of meningococcal disease."
+  },
+  {
+   "q": "A patient with lobar consolidation and rust-coloured sputum has suspected Streptococcus pneumoniae pneumonia. Which finding supports the diagnosis?",
+   "o": [
+    "Lancet-shaped Gram-positive diplococci",
+    "Gram-negative rods",
+    "Acid-fast bacilli",
+    "Budding yeasts",
+    "Filamentous bacteria"
+   ],
+   "a": 0,
+   "e": "Rust-coloured sputum and lancet-shaped Gram-positive diplococci in chains are characteristic of Streptococcus pneumoniae. The other organisms suggest different infections."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the structure of Streptococcus pneumoniae and how it evades host immunity.",
+   "marks": 5,
+   "answer": "Lancet-shaped Gram-positive diplococcus, alpha-hemolytic, polysaccharide capsule. Colonises nasopharynx. Capsule resists phagocytosis and complement opsonisation. Splenic dysfunction or impaired opsonisation increases risk of invasive disease."
+  },
+  {
+   "q": "List four clinical features of pneumococcal community-acquired pneumonia.",
+   "marks": 5,
+   "answer": "Fever with productive cough and purulent sputum. Pleuritic chest pain. Tachypnoea and dyspnoea. Crackles or bronchial breath sounds over consolidation."
+  },
+  {
+   "q": "Name two key investigations for suspected pneumococcal pneumonia.",
+   "marks": 5,
+   "answer": "Sputum Gram stain showing Gram-positive cocci in pairs or chains. Blood culture. Chest X-ray showing lobar consolidation. Urinary antigen test may support diagnosis."
+  },
+  {
+   "q": "State two complications of invasive pneumococcal disease.",
+   "marks": 5,
+   "answer": "Empyema or lung abscess. Meningitis. Septicaemia. Pericarditis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the microbiology, pathogenesis, clinical features, diagnosis, management and complications of Streptococcus pneumoniae pneumonia in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Streptococcus pneumoniae is a lancet-shaped, alpha-hemolytic, encapsulated Gram-positive diplococcus. It colonises the nasopharynx and spreads by respiratory droplets. It is the commonest bacterial cause of community-acquired pneumonia worldwide, including in East African and low-resource hospitals. Risk extremes of age, HIV infection, malnutrition, smoking, chronic lung disease and splenic dysfunction. **Mechanism (4 marks)** The polysaccharide capsule prevents phagocytosis and complement-mediated opsonisation. Inhaled organisms reach alveoli, triggering neutrophil influx and purulent exudate that fills airspaces, producing consolidation. Impaired cough, mucociliary clearance or local immunity permits invasion and bacteraemia. **Features (4 marks)** Fever, productive cough with rust-coloured or purulent sputum, pleuritic chest pain, dyspnoea and tachypnoea. Examination may show fever, tachycardia, crackles, bronchial breath sounds and dullness to percussion over consolidation. Confusion may occur in older adults. **Investigations (4 marks)** Sputum Gram stain shows Gram-positive cocci in pairs or chains. Chest X-ray shows lobar consolidation. Blood culture and sputum culture guide therapy. Pulse oximetry assesses hypoxia. Urinary antigen testing can support diagnosis where available. **Management (4 marks)** Give oxygen to maintain adequate saturation. Start empirical antibiotics covering Streptococcus pneumoniae, such as amoxicillin where susceptibility is expected, following local guidelines. Treat hypoxia and support hydration. Review and de-escalate once culture results return. Isolate precautions are not routinely required beyond standard precautions. **Complications (4 marks)** Parapneumonic effusion or empyema, lung abscess, respiratory failure, septicaemia, meningitis and endocarditis. Pleural infection may require drainage. Mortality rises with delayed treatment, severe hypoxia and comorbidities."
+  },
+  {
+   "q": "Explain how host defence failures predispose to Streptococcus pneumoniae infection and how this shapes prevention and treatment in low-resource settings.",
+   "marks": 20,
+   "answer": "**Normal defences (4 marks)** Nasal mucus and cilia trap and remove organisms. Alveolar macrophages and neutrophils ingest bacteria. Complement and antibody opsonise the capsule for phagocytosis. The spleen clears encapsulated organisms from blood. **Defences that fail (4 marks)** Splenic dysfunction or asplenia impairs clearance of encapsulated bacteria. HIV-related immune suppression reduces opsonising antibody and cell-mediated immunity. Malnutrition, extremes of age, chronic lung disease, smoking and recent viral infection damage mucosal barriers and alveolar immunity. **Resulting disease (4 marks)** Failed local defence permits nasopharyngeal colonisation to progress to pneumonia, otitis media or sinusitis. Failed bloodstream clearance causes bacteraemia, meningitis, endocarditis or septic arthritis. Encapsulated serotypes are more likely to cause invasive disease. **Prevention (4 marks)** Pneumococcal conjugate vaccines reduce nasopharyngeal carriage and invasive disease. Influenza vaccination reduces viral-bacterial superinfection. Reducing household smoke exposure, improving nutrition and treating HIV strengthen host defences. **Treatment implications (4 marks)** Empirical therapy must cover Streptococcus pneumoniae, commonly with amoxicillin where local susceptibility supports it. Severe disease requires parenteral antibiotics and oxygen. Culture-guided de-escalation limits resistance. In splenic dysfunction, vaccination and prompt treatment of fever are essential. **Application (4 marks)** In low-resource East African hospitals, prioritise oxygen, timely antibiotics, sputum and blood cultures where available, and vaccination programmes. Consider HIV testing and co-trimoxazole prophylaxis where indicated. Avoid unnecessary broad-spectrum agents once the pathogen is identified."
+  }
  ],
  "related": [
+  "Community-acquired pneumonia",
   "Bacterial meningitis",
-  "Community‑acquired pneumonia",
-  "Antibiotic resistance in streptococci",
-  "Pneumococcal vaccination"
+  "Otitis media",
+  "Bacteremia and sepsis",
+  "Pneumococcal vaccination",
+  "Splenic dysfunction and overwhelming post-splenectomy infect",
+  "Alpha-hemolytic streptococci",
+  "Empyema"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,172 +1,491 @@
 {
  "medical": true,
+ "clinicalScope": "Simultaneous reduction of red cells, white cells and platelets in East African hospitals",
  "title": "Pancytopenia",
  "subject": "Medicine",
- "summary": "Pancytopenia is a simultaneous reduction of red cells, white cells and platelets. It signals bone‑marrow failure or peripheral destruction and demands a focused, stepwise work‑up, especially in low‑resource settings.",
+ "summary": "A low blood count of all three cell lines warns of bone marrow failure or severe destruction. It is a clinical pattern that requires finding the underlying cause, such as infection, drugs, or malignancy, before treatment.",
  "aka": [
-  "pan‑cytopenia",
+  "pancytopenia",
   "pancytopenia"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Low red cells, white cells and platelets together"
+  },
+  {
+   "a": "Key pattern",
+   "b": "Hb < 10 g/dL, ANC < 1.5 x10^9/L, platelets < 100 x10^9/L"
+  },
+  {
+   "a": "Common cause",
+   "b": "Bone marrow failure or peripheral destruction"
+  },
+  {
+   "a": "Urgent test",
+   "b": "Full blood count and blood film"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Pancytopenia is defined when haemoglobin <10 g/dL, absolute neutrophil count <1.5 ×10⁹/L and platelet count <100 ×10⁹/L on two separate samples taken 24 h apart.",
+   "h": "Definition and classification",
+   "p": "Pancytopenia is a laboratory finding of reduced red cells, white cells and platelets. It is not a single disease but a pattern that signals bone marrow failure or increased peripheral destruction.",
    "b": [
-    "Requires a peripheral blood film to look for dysplasia, blasts or parasites",
-    "Bone‑marrow aspiration/biopsy is the definitive test to differentiate production failure from peripheral loss"
+    "Red cell count is low, causing anaemia with fatigue or pallor.",
+    "White cell count is low, raising risk of bacterial infection.",
+    "Platelet count is low, causing easy bruising or bleeding.",
+    "It is defined as Hb < 10 g/dL, ANC < 1.5 x10^9/L, platelets < 100 x10^9/L.",
+    "It is classified by the site of the problem: marrow failure or peripheral destruction."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the lowest line count; severe disease is any count below the thresholds above, especially ANC <0.5 ×10⁹/L (high infection risk).",
+   "h": "Epidemiology",
+   "p": "Pancytopenia is common in low-resource settings due to infections, malnutrition and limited access to care. In East Africa, it is often linked to HIV, malaria and tuberculosis.",
    "b": [
-    "Mild: all counts just below normal limits",
-    "Moderate: at least one line <50 % of lower reference",
-    "Severe: ANC <0.5 ×10⁹/L or platelets <20 ×10⁹/L"
+    "It is a frequent finding in patients with advanced HIV/AIDS.",
+    "Malaria can cause transient pancytopenia, especially in children.",
+    "Tuberculosis can lead to bone marrow suppression.",
+    "Nutritional deficiencies like folate or B12 cause low counts.",
+    "It is more common in rural areas with limited healthcare access."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African hospitals the commonest aetiologies are infections and marrow‑infiltrative disorders.",
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are bone marrow failure and peripheral destruction. Infection, drugs and malignancy are common risk factors in East Africa.",
    "b": [
-    "HIV infection – marrow suppression, opportunistic infections",
-    "Visceral leishmaniasis (kala‑azar) – massive splenomegaly, LD bodies in marrow",
-    "Tuberculosis – granulomatous marrow infiltration",
-    "Aplastic anaemia – idiopathic or benzene/radiation exposure",
-    "Malaria (severe) – hemolysis plus marrow suppression",
-    "Drug‑induced (e.g., chloramphenicol, anti‑TB drugs)",
-    "Nutritional deficiencies (vitamin B12, folate) – megaloblastic marrow"
+    "Bone marrow failure reduces production of all three cell lines.",
+    "Peripheral destruction removes cells from circulation, leaving fewer cells.",
+    "HIV infection increases risk of bone marrow suppression.",
+    "Certain drugs like chloramphenicol can cause pancytopenia.",
+    "Malignancies like leukaemia or lymphoma can invade the marrow."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients usually present with fatigue, easy bruising or bleeding, recurrent infections and, when splenomegaly is present, abdominal fullness.",
+   "h": "Pathogenesis: how it develops",
+   "p": "When bone marrow is damaged or cells are destroyed, the blood count drops. This leads to anaemia, infection risk and bleeding, which are the main clinical signs.",
    "b": [
-    "Pallor and tachycardia from anaemia",
-    "Petechiae, gum bleeding or menorrhagia from thrombocytopenia",
-    "Fever, oral ulcers, or skin pustules from neutropenia",
-    "Massive, non‑tender splenomegaly suggests leishmaniasis or TB"
+    "Bone marrow damage reduces stem cell production of all cell lines.",
+    "Peripheral destruction removes red cells, white cells and platelets from blood.",
+    "Anaemia reduces oxygen delivery, causing fatigue and pallor.",
+    "Low white cells impair the immune response, increasing infection risk.",
+    "Low platelets impair clotting, causing easy bruising and bleeding."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Pancytopenia results from a reduction in all three major blood cell lines. It is a laboratory finding, not a single disease, and can stem from bone marrow failure or peripheral destruction.",
+   "b": [
+    "Bone marrow shows hypocellularity with reduced cellularity and fewer precursors.",
+    "Marrow may be replaced by fibrosis or infiltrated by malignant cells or granulomas.",
+    "Spleen is usually normal size unless peripheral destruction is the primary cause.",
+    "Liver may show mild congestion or infiltration depending on the underlying disease.",
+    "Gross appearance of marrow is often pale or fibrotic rather than normal red.",
+    "Microscopic examination reveals decreased cellularity and absence of normal precursors."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with symptoms related to anemia, infection, and bleeding. The clinical picture varies widely based on the underlying cause and severity of the pancytopenia.",
+   "b": [
+    "Fatigue, pallor, and shortness of breath due to severe anemia.",
+    "Recurrent infections and fever from neutropenia and impaired immunity.",
+    "Petechiae, ecchymoses, and mucosal bleeding from thrombocytopenia.",
+    "Fever and night sweats may suggest underlying infections like TB or leishmaniasis.",
+    "Weight loss and malaise are common in chronic marrow failure states.",
+    "Hepatosplenomegaly may be present if peripheral destruction is the mechanism."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A systematic history and focused physical examination are essential to identify potential causes and guide further investigations. Key elements include exposure history, symptoms, and signs of organomegaly.",
+   "b": [
+    "History of drug use, especially chemotherapy, anticonvulsants, or NSAIDs.",
+    "Exposure to chemicals like benzene or radiation in occupational settings.",
+    "Travel history to endemic areas for malaria, TB, or leishmaniasis.",
+    "Family history of bone marrow disorders or autoimmune conditions.",
+    "Examination reveals pallor, petechiae, and signs of infection or bleeding.",
+    "Hepatosplenomegaly may be present, particularly in infiltrative or destructive causes."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "A full blood count confirms pancytopenia. Additional tests are required to determine the underlying cause, including bone marrow examination and specific serological tests.",
+   "b": [
+    "Hemoglobin < 9 g/dL indicates severe anemia requiring transfusion.",
+    "Absolute neutrophil count < 1.5 x 10^9/L defines neutropenia and infection risk.",
+    "Platelet count < 100 x 10^9/L correlates with bleeding risk.",
+    "Bone marrow hypocellularity (< 25% cellularity) suggests aplastic anemia.",
+    "Presence of blasts > 20% in marrow indicates acute leukemia.",
+    "Malarial parasites on blood film confirm malaria as the cause."
+   ],
    "t": [
     {
-     "a": "Full blood count with differential",
-     "b": "Confirms pancytopenia and quantifies severity; guides urgency of antimicrobial prophylaxis"
+     "a": "Full blood count",
+     "b": "Confirms pancytopenia. Hb < 9 g/dL, ANC < 1.5 x 10^9/L, platelets < 100 x 10^9/L."
     },
     {
      "a": "Peripheral blood film",
-     "b": "Looks for parasites (malaria, leishmania), dysplasia, blasts; if unavailable, rely on clinical clues and treat presumptively"
+     "b": "Shows cell morphology, schistocytes, or atypical cells. Helps identify causes like hemolysis or leukemia."
     },
     {
-     "a": "HIV rapid test",
-     "b": "Identifies a common reversible cause; positive test prompts CD4 count and opportunistic infection screen"
+     "a": "Bone marrow aspirate and trephine biopsy",
+     "b": "Shows cellularity, infiltrates, or fibrosis. Essential for diagnosing aplastic anemia, infiltration, or malignancy."
     },
     {
-     "a": "Serology for Leishmania (rK39) or bone‑marrow aspirate if feasible",
-     "b": "Detects LD bodies; if marrow not available, treat empirically in endemic area with splenomegaly"
+     "a": "Viral serologies (HIV, Hepatitis B/C)",
+     "b": "Identifies viral infections that can cause bone marrow suppression."
     },
     {
-     "a": "Chest X‑ray and sputum for TB (if cough or weight loss)",
-     "b": "Detects pulmonary TB that may also involve marrow"
+     "a": "TB tests (IGRA, sputum)",
+     "b": "Screen for tuberculosis, a common cause in endemic regions."
     },
     {
-     "a": "Bone‑marrow aspiration/biopsy",
-     "b": "Distinguishes aplastic marrow (hypocellular) from infiltrative disease; essential when infection screens are negative"
-    },
-    {
-     "a": "Serum B12 and folate",
-     "b": "Identifies reversible megaloblastic pancytopenia; treat with vitamins if low"
+     "a": "Iron studies and B12/folate",
+     "b": "Rule out nutritional deficiencies that can cause pancytopenia."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe neutropenia and thrombocytopenia can rapidly lead to life‑threatening infection or hemorrhage.",
+   "h": "Differential diagnosis",
+   "p": "Pancytopenia means low red cells, white cells and platelets together. It signals marrow failure or increased peripheral destruction, not a single disease.",
    "b": [
-    "Fever >38 °C with ANC <0.5 ×10⁹/L – start broad‑spectrum antibiotics",
-    "Uncontrolled bleeding or platelet count <20 ×10⁹/L – consider platelet transfusion if available",
-    "Signs of high‑output cardiac failure in severe anaemia"
+    "Aplastic anaemia: pancytopenia, low reticulocytes, hypocellular marrow, no splenomegaly, possible toxin exposure.",
+    "Hypersplenism: pancytopenia with enlarged spleen and usually normal or hypercellular marrow.",
+    "Visceral leishmaniasis: chronic fever, massive splenomegaly, pancytopenia, common in East Africa.",
+    "HIV and tuberculosis: chronic infection can suppress marrow and cause pancytopenia.",
+    "Megaloblastic anaemia from B12 or folate deficiency: pancytopenia with macrocytosis and hypersegmented neutrophils.",
+    "Leukaemia or marrow infiltration: pancytopenia with blasts or abnormal cells on film or marrow."
+   ],
+   "t": [
+    {
+     "a": "Full blood count and blood film",
+     "b": "Confirms all three lines are low and shows cell size, blasts or abnormal forms."
+    },
+    {
+     "a": "Reticulocyte count",
+     "b": "Low suggests poor marrow production; high suggests peripheral destruction or loss."
+    },
+    {
+     "a": "Bone marrow aspirate and biopsy",
+     "b": "Shows cellularity, blasts, fibrosis, parasites or infiltration; key test when cause is unclear."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first; provide supportive care while awaiting definitive diagnosis.",
+   "h": "Severity and staging",
+   "p": "Severity reflects how low each line is and whether the patient has bleeding, infection or organ failure. No universal numeric stage is used for pancytopenia itself.",
    "b": [
-    "Empiric antileishmanial therapy (e.g., sodium stibogluconate) in endemic area with splenomegaly when marrow unavailable",
-    "Start antiretroviral therapy after HIV diagnosis; screen for opportunistic infections",
-    "If aplastic anaemia suspected and no transplant option, give oral cyclosporine (avoid ATG if unavailable) and transfuse as needed",
-    "Broad‑spectrum antibiotics (e.g., ceftriaxone) for febrile neutropenia; avoid aminoglycosides if renal function unknown",
-    "Transfuse packed red cells for Hb <7 g/dL or symptomatic anaemia; platelet transfusion only for active bleeding or <20 ×10⁹/L"
+    "Mild: all counts reduced but patient is clinically stable with no bleeding or sepsis.",
+    "Moderate: one or more lines very low with fatigue, minor bleeding or recurrent minor infection.",
+    "Severe: profound neutropenia with fever, significant bleeding, or cardiac failure from anaemia.",
+    "Very severe aplastic anaemia: marrow criteria include very low cellularity and extremely low neutrophils or platelets.",
+    "Emergency: febrile neutropenia or active major bleeding needs immediate treatment."
+   ],
+   "t": [
+    {
+     "a": "Absolute neutrophil count",
+     "b": "Below 0.5 x 10^9/L defines severe neutropenia and high infection risk."
+    },
+    {
+     "a": "Platelet count",
+     "b": "Below 20 x 10^9/L raises spontaneous bleeding risk; below 50 x 10^9/L raises procedural bleeding risk."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor counts weekly until stable; address preventable causes.",
+   "h": "Management, step by step",
+   "p": "Treat the patient, not just the count. Stabilise life-threatening problems first, then find and treat the cause.",
    "b": [
-    "Repeat CBC after 2 weeks of therapy to assess response",
-    "Vaccinate against encapsulated bacteria (pneumococcus, Hib) once neutrophil recovery begins",
-    "Educate on avoiding marrow toxins (benzene, unregulated herbal remedies)",
-    "Provide insect‑net use and prompt malaria treatment to reduce secondary marrow suppression"
+    "Assess airway, breathing, circulation, fever, bleeding and infection focus at first contact.",
+    "Give broad-spectrum antibiotics immediately for fever with severe neutropenia; do not wait for culture results.",
+    "Transfuse red cells for symptomatic anaemia and platelets for bleeding or very low platelet count.",
+    "Check HIV, tuberculosis, malaria, visceral leishmaniasis and B12 or folate status where available.",
+    "Refer to a centre with marrow biopsy and haematology support if aplastic anaemia or leukaemia is suspected.",
+    "Avoid unnecessary injections, rectal procedures and intramuscular drugs while platelets are very low."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drug choice depends on the cause; empirical antibiotics cover likely bacteria while cultures are pending.",
    "b": [
-    "Aplastic anaemia – similar labs but marrow is empty; no splenomegaly",
-    "Myelodysplastic syndrome – dysplastic cells and often older patients; blasts may be present",
-    "Severe malaria – may cause anaemia and thrombocytopenia but usually not neutropenia"
+    "Broad-spectrum antibiotic: kills bacteria by cell-wall or protein-synthesis inhibition; given intravenously in febrile neutropenia.",
+    "Adverse effects include allergy, diarrhoea, kidney injury and selection of resistant organisms.",
+    "Contraindicated in patients with prior severe allergy to that class; check local allergy history.",
+    "Interacts with other nephrotoxic or ototoxic drugs and with medicines that prolong QT interval.",
+    "Monitor temperature, blood pressure, kidney function, blood counts and signs of infection response.",
+    "Antithymocyte globulin: suppresses T-cell mediated marrow destruction in severe aplastic anaemia.",
+    "Given intravenously; can cause fever, chills, low blood pressure and serum sickness.",
+    "Contraindicated in uncontrolled active infection; monitor for infusion reactions and infection."
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Complications and red flags",
+   "p": "Pancytopenia means low red cells, white cells and platelets together. It raises the risk of severe infection, bleeding and heart failure.",
    "b": [
-    "Peripheral smear may appear normal in early leishmaniasis; rely on clinical picture",
-    "HIV rapid test can be false‑negative in early infection; repeat if suspicion high",
-    "Bone‑marrow cellularity can be patchy; a single aspirate may miss focal infiltrates"
+    "Neutropenia allows bacterial sepsis; fever is a medical emergency needing urgent review.",
+    "Severe anaemia causes breathlessness, chest pain or high-output cardiac failure.",
+    "Thrombocytopenia causes mucosal bleeding, petechiae or intracranial haemorrhage.",
+    "Pallor, tachycardia and hypotension suggest decompensated anaemia.",
+    "Bone pain, fever and weight loss point to marrow infiltration such as leukaemia.",
+    "Splenomegaly suggests hypersplenism, leishmaniasis or another infiltrative disease."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, young children and people with HIV need tailored assessment because marrow suppression and infections are common.",
+   "b": [
+    "Pregnancy: folate or B12 deficiency and infections can cause pancytopenia; check full blood count early.",
+    "Breastfeeding: avoid medicines that suppress marrow unless benefit outweighs risk to infant.",
+    "Newborns and children: congenital marrow failure, infections and nutritional deficiency are key causes.",
+    "Older people: myelodysplasia, marrow infiltration and drug toxicity are more likely.",
+    "Kidney disease: anaemia is common, but true pancytopenia needs marrow or toxic cause.",
+    "Liver disease: hypersplenism and folate deficiency may lower all three cell lines.",
+    "HIV: test early; HIV, opportunistic infections and treatments can all cause pancytopenia."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets reversible causes; follow-up tracks marrow recovery and complications.",
+   "b": [
+    "Primary prevention: avoid unnecessary marrow-toxic drugs and limit benzene and radiation exposure.",
+    "Secondary prevention: treat nutritional deficiency, HIV and infections before marrow failure develops.",
+    "Tertiary prevention: monitor counts after aplastic anaemia treatment to detect relapse or transformation.",
+    "Vaccination: give pneumococcal and influenza vaccines to people with neutropenia or marrow failure.",
+    "Screening: check full blood count in HIV, chronic illness and unexplained cytopenias.",
+    "Public health: improve nutrition, malaria and leishmaniasis control and safe injection practices."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever with ANC <0.5 ×10⁹/L",
-  "Active bleeding or platelet count <20 ×10⁹/L",
-  "Sudden drop in haemoglobin causing chest pain or syncope"
+  "Fever with low neutrophils",
+  "Bleeding that will not stop",
+  "Severe shortness of breath",
+  "Confusion or fainting",
+  "Petechiae or purpura spreading"
  ],
  "faq": [
   {
-   "q": "Why is a bone‑marrow biopsy essential?",
-   "a": "It tells whether the problem is production failure (hypocellular marrow) or peripheral destruction/infiltration, directing therapy."
+   "q": "What is pancytopenia?",
+   "a": "A low count of red cells, white cells and platelets at the same time."
   },
   {
-   "q": "Can malaria cause true pancytopenia?",
-   "a": "Severe malaria can depress all lines, but neutropenia is less common; persistent pancytopenia after parasite clearance suggests another cause."
+   "q": "Is it one disease?",
+   "a": "No. It is a blood count pattern with many causes."
   },
   {
-   "q": "What is the first step in a febrile patient with pancytopenia?",
-   "a": "Start broad‑spectrum antibiotics promptly while arranging cultures and assessing ANC."
+   "q": "Which causes are common in East Africa?",
+   "a": "HIV, tuberculosis, malaria, visceral leishmaniasis, folate or B12 deficiency, and aplastic anaemia."
   }
  ],
  "exam": [
-  "A 35‑year‑old farmer from rural Kenya presents with fever, massive splenomegaly and pancytopenia. What is your most likely diagnosis and why? — Look for visceral leishmaniasis; splenomegaly, endemic area, LD bodies on marrow.",
-  "You receive a CBC showing Hb 8 g/dL, ANC 0.4 ×10⁹/L, platelets 15 ×10⁹/L. What immediate management steps do you take? — Start empiric antibiotics, arrange blood/platelet transfusion, and begin work‑up for HIV/TB/leishmania.",
-  "How does aplastic anaemia differ from peripheral destruction on marrow examination? — Aplastic shows a hypocellular, fatty marrow; peripheral destruction shows a normocellular or hypercellular marrow with infiltrates.",
-  "Why is a peripheral smear insufficient to rule out leishmaniasis in a patient with pancytopenia? — Parasites may be absent from blood; marrow or splenic aspirate is needed for definitive diagnosis.",
-  "A patient on long‑term chloramphenicol develops pancytopenia. What is the mechanism and what should you do? — Drug‑induced marrow suppression; stop chloramphenicol and provide supportive transfusions.",
-  "What vaccinations are indicated once neutrophil recovery begins in a pancytopenic patient? — Pneumococcal, Haemophilus influenzae type b, and influenza vaccines to prevent encapsulated bacterial infections.",
-  "Explain why platelet transfusion is not given routinely to all pancytopenic patients. — Risks of alloimmunisation and limited resources; reserved for active bleeding or very low counts.",
-  "In a resource‑limited setting without bone‑marrow facilities, how would you prioritize investigations for pancytopenia? — CBC, peripheral smear, HIV test, malaria smear, rK39 rapid test, and chest X‑ray; treat presumptively based on most likely endemic cause."
+  "What is pancytopenia? — A simultaneous reduction of red cells, white cells and platelets; it is a pattern, not a single disease.",
+  "What are the two broad mechanisms? — Decreased bone marrow production and increased peripheral destruction.",
+  "Which initial tests should be ordered? — Full blood count, blood film, reticulocyte count, liver and renal tests, HIV test, and malaria and TB testing as local epidemiology indicates.",
+  "What marrow finding suggests aplastic anaemia? — Hypocellular or empty marrow with low reticulocytes and no blasts.",
+  "What finding suggests visceral leishmaniasis? — Months of fever, massive splenomegaly, pancytopenia, and LD bodies in marrow or splenic aspirate.",
+  "Why avoid unnecessary marrow-stimulating drugs without a diagnosis? — They may worsen an underlying marrow failure or obscure the cause.",
+  "When is urgent admission needed? — Fever with neutropenia, active major bleeding, or symptomatic anaemia with cardiac compromise.",
+  "How does peripheral destruction differ from marrow failure on film? — Destruction may show schistocytes or other abnormal red-cell shapes; marrow failure shows a bland film with low counts and low reticulocytes.",
+  "What does splenomegaly suggest? — Peripheral sequestration or infiltration such as leishmaniasis, lymphoma, or infection rather than simple aplastic anaemia.",
+  "What should poor response to initial management prompt? — Search for tuberculosis and HIV and consider bone marrow biopsy.",
+  "Which infections classically cause pancytopenia in this setting? — HIV, tuberculosis, malaria, and visceral leishmaniasis.",
+  "What is the immediate risk of severe neutropenia? — Rapidly fatal bacterial infection, so fever must be treated as an emergency."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old HIV-positive patient presents with pancytopenia and fever. Spleen is enlarged. Which investigation confirms visceral leishmaniasis?",
+   "o": [
+    "Peripheral blood smear for malaria parasites",
+    "Bone marrow aspirate showing Leishman-Donovan bodies",
+    "Serum ferritin level",
+    "Chest X-ray",
+    "HIV viral load"
+   ],
+   "a": 1,
+   "e": "Bone marrow or splenic aspirate showing amastigotes (LD bodies) is the gold standard for visceral leishmaniasis. Malaria smear looks for different parasites. Ferritin, CXR and viral load do not confirm this infection."
+  },
+  {
+   "q": "Which finding best distinguishes aplastic anaemia from peripheral destruction as a cause of pancytopenia?",
+   "o": [
+    "Presence of splenomegaly",
+    "Bone marrow biopsy showing hypocellular marrow",
+    "Reticulocyte count above 100 x 10⁹/L",
+    "Peripheral blood film showing schistocytes",
+    "Elevated lactate dehydrogenase"
+   ],
+   "a": 1,
+   "e": "Aplastic anaemia features a hypocellular marrow without increased destruction. Schistocytes suggest microangiopathic hemolysis. High LDH and low retic point to peripheral destruction, not aplasia."
+  },
+  {
+   "q": "A patient with pancytopenia has a normal peripheral blood film aside from low counts and absent clonal markers. Which diagnosis is most likely?",
+   "o": [
+    "Acute myeloid leukaemia",
+    "Myelodysplastic syndrome",
+    "Aplastic anaemia",
+    "Immune thrombocytopenia",
+    "Hemolytic anaemia"
+   ],
+   "a": 2,
+   "e": "Aplastic anaemia shows hypocellular marrow with normal smear and no clonal markers. Leukaemia and MDS have abnormal cells. ITP isolatedly low platelets. Hemolysis shows anisopoikilocytosis."
+  },
+  {
+   "q": "Which finding suggests peripheral destruction rather than decreased bone marrow production in a patient with pancytopenia?",
+   "o": [
+    "Spleen size palpable 3 cm below costal margin",
+    "Bone marrow biopsy showing hypercellular marrow",
+    "Reticulocyte count less than 20 x 10⁹/L",
+    "Absent nucleated red cells on film",
+    "Platelet count below 50 x 10⁹/L"
+   ],
+   "a": 1,
+   "e": "A palpable spleen suggests infiltration or storage disease (peripheral destruction). Hypercellular marrow rules out aplasia. Low retic can occur in both. Platelet count severity does not localise the cause."
+  },
+  {
+   "q": "In a resource-limited setting, a patient presents with pancytopenia, months of fever and massive splenomegaly. Which infection is the most likely cause?",
+   "o": [
+    "Tuberculosis",
+    "Malaria",
+    "Visceral leishmaniasis",
+    "Typhoid fever",
+    "HIV seroconversion illness"
+   ],
+   "a": 2,
+   "e": "Visceral leishmaniasis classically presents with prolonged fever, massive splenomegaly and pancytopenia. TB causes lymphadenopathy or pulmonary signs. Malaria typically has acute cycles. Typhoid has relative bradycardia."
+  },
+  {
+   "q": "A patient with pancytopenia has a bone marrow biopsy showing empty marrow spaces. Which condition does this confirm?",
+   "o": [
+    "Visceral leishmaniasis",
+    "Aplastic anaemia",
+    "Myelofibrosis",
+    "Metastatic cancer",
+    "Iron deficiency"
+   ],
+   "a": 1,
+   "e": "Empty (hypocellular) marrow on biopsy is the hallmark of aplastic anaemia. Leishmaniasis shows LD bodies. Myelofibrosis has fibrosis and teardrop cells. Metastasis and iron deficiency have distinct marrow patterns."
+  },
+  {
+   "q": "A 28-year-old woman has fever, massive splenomegaly and pancytopenia for four months. Bone marrow aspirate shows Leishman-Donovan bodies. Which management step is most appropriate?",
+   "o": [
+    "Start empiric broad-spectrum antibiotics only",
+    "Begin antituberculous therapy",
+    "Treat for visceral leishmaniasis",
+    "Transfuse platelets and observe",
+    "Start hydroxyurea"
+   ],
+   "a": 2,
+   "e": "Leishman-Donovan bodies confirm visceral leishmaniasis, which causes pancytopenia and massive splenomegaly; specific antiparasitic treatment is required. Antibiotics treat bacterial infection, antituberculous therapy is for suspected TB, transfusion is supportive only, and hydroxyurea is not indicated."
+  },
+  {
+   "q": "A patient with aplastic anaemia has absolute neutrophil count 0.4 x 10^9/L and fever. Which initial management is most appropriate?",
+   "o": [
+    "Wait for culture results before treatment",
+    "Start broad-spectrum antibiotics immediately",
+    "Give high-dose corticosteroids",
+    "Start iron chelation",
+    "Transfuse granulocytes routinely"
+   ],
+   "a": 1,
+   "e": "Neutropenic fever in marrow failure requires prompt broad-spectrum antibiotics because infection can progress rapidly. Waiting for cultures delays treatment, corticosteroids are not initial therapy, iron chelation is for overload, and granulocyte transfusion is not routine."
+  },
+  {
+   "q": "A child with severe pancytopenia develops tiredness, shortness of breath and raised jugular venous pressure after rapid correction of severe anaemia. Which complication is most likely?",
+   "o": [
+    "Hyperviscosity syndrome",
+    "High-output cardiac failure",
+    "Tumour lysis syndrome",
+    "Heparin-induced thrombocytopenia",
+    "Disseminated intravascular coagulation"
+   ],
+   "a": 1,
+   "e": "Rapid correction of severe anaemia can precipitate high-output cardiac failure, especially in children, causing breathlessness and raised venous pressure. The other options are not typical complications of anaemia correction in this setting."
+  },
+  {
+   "q": "A pregnant woman presents with pancytopenia. Which factor is most important in deciding management?",
+   "o": [
+    "Gestational age only",
+    "Cause and severity of cytopenias",
+    "Husband's blood group",
+    "Previous mode of delivery",
+    "Fetal sex"
+   ],
+   "a": 1,
+   "e": "Management depends on the underlying cause and how severe the cytopenias are, balancing maternal and fetal risks. Gestational age alone, blood group, prior delivery mode and fetal sex do not determine initial management."
+  },
+  {
+   "q": "A patient with pancytopenia has no splenomegaly, low reticulocyte count and hypocellular marrow. Which diagnosis is most likely?",
+   "o": [
+    "Immune thrombocytopenia",
+    "Aplastic anaemia",
+    "Visceral leishmaniasis",
+    "Haemolytic anaemia",
+    "Chronic myeloid leukaemia"
+   ],
+   "a": 1,
+   "e": "Aplastic anaemia causes pancytopenia with low reticulocytes and hypocellular marrow without splenomegaly. Immune thrombocytopenia affects platelets only, leishmaniasis causes splenomegaly, haemolysis raises reticulocytes, and CML usually shows splenomegaly and abnormal counts."
+  },
+  {
+   "q": "A patient with HIV and pancytopenia has not improved after initial evaluation. Which additional infection should be sought?",
+   "o": [
+    "Malaria only",
+    "Tuberculosis",
+    "Infectious mononucleosis",
+    "Common cold",
+    "Tetanus"
+   ],
+   "a": 1,
+   "e": "In HIV-associated pancytopenia with poor response, tuberculosis should be actively sought because it is a common treatable cause in this setting. Malaria may cause cytopenias but is not the key additional search here; the others are unlikely causes."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define pancytopenia and state which three cell lines are reduced.",
+   "marks": 5,
+   "answer": "Pancytopenia is a laboratory finding, not a single disease. It means a simultaneous reduction in all three major blood cell lines: red cells, white cells and platelets."
+  },
+  {
+   "q": "Name two causes of pancytopenia due to decreased bone marrow production.",
+   "marks": 5,
+   "answer": "Aplastic anaemia and megaloblastic anaemia due to vitamin B12 or folate deficiency."
+  },
+  {
+   "q": "Name two causes of pancytopenia due to increased peripheral destruction.",
+   "marks": 5,
+   "answer": "Hypersplenism and immune-mediated destruction of blood cells."
+  },
+  {
+   "q": "State two key investigations used to distinguish marrow failure from peripheral destruction.",
+   "marks": 5,
+   "answer": "Full blood count with blood film and bone-marrow biopsy or aspirate."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management and complications of pancytopenia in a low-resource East African hospital.",
+   "marks": 20,
+   "answer": "**Causes (8 marks)** Pancytopenia results from decreased bone marrow production or increased peripheral destruction. Decreased production causes include aplastic anaemia, megaloblastic anaemia from vitamin B12 or folate deficiency, marrow infiltration by leukaemia or lymphoma, and infections such as tuberculosis, HIV and visceral leishmaniasis. Increased destruction causes include hypersplenism and immune-mediated cytopenias. Drugs and toxins such as benzene or radiation can suppress marrow. **Mechanism (4 marks)** In marrow failure, hematopoietic stem cells are damaged or replaced, so production of red cells, white cells and platelets falls and the reticulocyte count is low. In peripheral destruction, cells are produced normally but removed prematurely, often by an enlarged spleen or immune mechanisms. **Features (4 marks)** Patients present with anaemia causing fatigue, pallor and breathlessness; neutropenia causing recurrent or severe bacterial infections; and thrombocytopenia causing bruising, petechiae and bleeding. Visceral leishmaniasis causes prolonged fever and massive splenomegaly, while aplastic anaemia usually has no splenomegaly. **Investigations (4 marks)** Perform a full blood count and blood film to confirm all three lines are low and examine cell morphology. Check reticulocyte count to assess marrow response. Obtain bone-marrow aspirate or biopsy to distinguish hypocellular marrow failure from normal or hypercellular marrow with peripheral destruction. Test for HIV, tuberculosis and visceral leishmaniasis where exposure is likely. **Management (4 marks)** Treat the underlying cause: give vitamin B12 or folate for deficiency, antimicrobials for identified infections, and immunosuppressive therapy for severe aplastic anaemia where available. Provide supportive care including transfusion of red cells or platelets for severe symptoms, strict infection precautions, and isolation for neutropenic patients. **Complications (4 marks)** Severe anaemia can cause high-output cardiac failure. Neutropenia predisposes to life-threatening bacterial infection and sepsis. Thrombocytopenia causes spontaneous bleeding, including gastrointestinal or intracranial haemorrhage. Pancytopenia itself increases overall morbidity and mortality if untreated."
+  }
  ],
  "related": [
   "Aplastic anaemia",
   "Visceral leishmaniasis",
-  "HIV‑associated cytopenias",
-  "Tuberculosis and marrow infiltration",
-  "Severe malaria",
-  "Myelodysplastic syndrome"
+  "HIV infection",
+  "Tuberculosis",
+  "Malaria",
+  "Folate deficiency",
+  "Vitamin B12 deficiency",
+  "Bone marrow biopsy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-22",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,591 +1,497 @@
 {
  "medical": true,
+ "clinicalScope": "Hyponatraemia in adult patients in East African low-resource hospitals.",
+ "title": "Hyponatraemia: Clinical Reasoning",
  "subject": "Medicine",
- "summary": "Hyponatraemia is a common electrolyte disorder where serum sodium falls below 135 mmol/L, often due to water retention or sodium loss. Clinicians must assess volume status, identify the underlying cause, and treat carefully to avoid rapid shifts.",
+ "summary": "Hyponatraemia means the blood sodium is low, usually because the body holds too much water or loses too much salt. It can make a person feel sick, confused or have fits. Technically, it is a serum sodium concentration below 135 mmol/L, classified by volume status and osmolality.",
  "aka": [
-  "Low sodium",
-  "Hyponatremia"
+  "Low serum sodium",
+  "Water intoxication"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Serum sodium below 135 mmol/L."
+  },
+  {
+   "a": "First step",
+   "b": "Assess volume status: hypovolaemic, euvolaemic or hypervolaemic."
+  },
+  {
+   "a": "Key test",
+   "b": "Serum and urine osmolality with urine sodium."
+  },
+  {
+   "a": "Safety rule",
+   "b": "Correct sodium slowly to avoid brain injury."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hyponatraemia is defined as a serum sodium concentration <135 mmol/L. Diagnosis requires confirming hypotonicity (low serum osmolality) and ruling out pseudohyponatraemia.",
+   "h": "Definition and classification",
+   "p": "Hyponatraemia is a serum sodium concentration below 135 mmol/L. It is classified by severity and by the patient's fluid volume status.",
    "b": [
-    "Serum sodium <135 mmol/L",
-    "Serum osmolality <275 mOsm/kg",
-    "Urine osmolality >100 mOsm/kg in SIADH"
+    "Mild: serum sodium 130 to 134 mmol/L, often without symptoms.",
+    "Moderate: serum sodium 125 to 129 mmol/L, may cause nausea or confusion.",
+    "Severe: serum sodium below 125 mmol/L, can cause seizures or coma.",
+    "Hypovolaemic: low total body water and low total body sodium.",
+    "Euvolaemic: normal total body water and sodium, common in SIADH.",
+    "Hypervolaemic: increased total body water and sodium, seen in heart failure or cirrhosis."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Hyponatraemia is common among hospitalised patients, especially those with severe infections, heart failure or kidney disease. It is frequently seen in East African wards where malaria, severe diarrhoea and limited laboratory access are common.",
+   "b": [
+    "Seen in patients with severe infections such as malaria or pneumonia.",
+    "Common after prolonged diarrhoea or vomiting causing salt and water loss.",
+    "Frequent in patients with heart failure, liver cirrhosis or kidney failure.",
+    "Higher risk in older adults and those taking diuretics.",
+    "Often detected incidentally on routine electrolyte testing in low-resource hospitals.",
+    "Pattern in Kenya and East Africa: linked to infectious diseases and dehydration from gastroenteritis."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes are grouped by volume status: low volume, normal volume or high volume. Some medicines and hormone problems also lower sodium.",
+   "b": [
+    "Hypovolaemic causes: diarrhoea, vomiting, burns, sweating or diuretic use.",
+    "Euvolaemic causes: SIADH, hypothyroidism, adrenal insufficiency or excessive water intake.",
+    "Hypervolaemic causes: heart failure, liver cirrhosis or kidney failure.",
+    "Medicines: thiazide diuretics, SSRIs, anticonvulsants and opioids.",
+    "Risk factors: older age, chronic illness, low solute intake and limited access to electrolyte monitoring.",
+    "Severe infections and sepsis can trigger ADH release and cause dilutional hyponatraemia."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Sodium falls when water intake exceeds water loss or when sodium is lost without adequate replacement. Antidiuretic hormone causes the kidneys to retain water, diluting serum sodium.",
+   "b": [
+    "Excess water retention lowers serum sodium concentration and plasma osmolality.",
+    "Low plasma osmolality causes water to move into brain cells, producing cerebral oedema.",
+    "Brain swelling leads to headache, nausea, confusion, seizures or reduced consciousness.",
+    "Sodium loss from diarrhoea or diuretics reduces extracellular fluid volume.",
+    "Volume depletion triggers ADH and thirst, worsening water retention and hyponatraemia.",
+    "Rapid correction can cause osmotic demyelination, so sodium must be raised slowly."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Hyponatraemia means serum sodium below 135 mmol/L. It reflects excess body water relative to sodium, causing cells to swell as water moves into them.",
+   "b": [
+    "Gross: brain appears swollen with flattened gyri and narrowed sulci.",
+    "Microscopic: cerebral oedema with widened Virchow-Robin spaces and neuronal vacuolation.",
+    "Organs affected: brain is most vulnerable; lungs may show oedema in severe volume overload.",
+    "Chronic hyponatraemia: brain adapts by losing electrolytes and organic osmolytes.",
+    "Rapid correction after chronic hyponatraemia can cause osmotic demyelination in the pons.",
+    "Severe acute hyponatraemia can lead to raised intracranial pressure and coning."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms depend on how fast sodium falls and how low it goes. Many patients with chronic mild hyponatraemia have no symptoms.",
+   "b": [
+    "Nausea and vomiting are common early symptoms.",
+    "Headache and confusion suggest cerebral involvement.",
+    "Seizures and coma occur in severe or rapidly falling sodium.",
+    "Gait instability and falls are common in older patients.",
+    "Chronic hyponatraemia may cause only subtle cognitive impairment.",
+    "Symptoms usually appear when sodium falls below 125 mmol/L or falls quickly."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about fluid intake, losses, medications, and underlying illness. Examine volume status carefully because it guides the cause.",
+   "b": [
+    "Check for oedema, raised jugular venous pressure, postural hypotension, and dry mucous membranes.",
+    "Ask about diarrhoea, vomiting, sweating, burns, or excessive water intake.",
+    "Review diuretics, antidepressants, antiepileptics, opioids, and NSAIDs.",
+    "Ask about cancer, tuberculosis, HIV, pneumonia, heart failure, liver failure, and kidney disease.",
+    "Assess consciousness, seizures, and focal neurological signs.",
+    "In East Africa consider malaria, severe dehydration, and traditional fluid remedies."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Confirm sodium and assess osmolality and volume status to classify the cause. Urine sodium helps distinguish renal from non-renal sodium loss.",
+   "b": [
+    "Serum sodium below 135 mmol/L defines hyponatraemia.",
+    "Serum osmolality below 275 mOsm/kg confirms hypotonic hyponatraemia.",
+    "Urine osmolality above 100 mOsm/kg indicates ADH activity.",
+    "Urine sodium below 20 mmol/L suggests extrarenal sodium loss.",
+    "Urine sodium above 40 mmol/L suggests SIADH, renal loss, or diuretic effect.",
+    "Check glucose because hyperglycaemia can lower measured sodium."
+   ],
+   "t": [
+    {
+     "a": "Serum sodium",
+     "b": "Answers: is hyponatraemia present? Below 135 mmol/L confirms it; below 125 mmol/L is severe."
+    },
+    {
+     "a": "Serum osmolality",
+     "b": "Answers: is it true hypotonic hyponatraemia? Below 275 mOsm/kg confirms hypotonicity."
+    },
+    {
+     "a": "Urine osmolality",
+     "b": "Answers: is ADH active? Above 100 mOsm/kg means inappropriate urine concentration."
+    },
+    {
+     "a": "Urine sodium",
+     "b": "Answers: is sodium loss renal? Below 20 mmol/L suggests non-renal loss; above 40 mmol/L suggests renal loss or SIADH."
+    },
+    {
+     "a": "Thyroid function and cortisol",
+     "b": "Answers: is there hypothyroidism or adrenal insufficiency? Abnormal results explain water retention."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Hyponatraemia means serum sodium below 135 mmol/L. It is grouped by fluid status and serum osmolality to find the cause.",
+   "b": [
+    "Hypovolaemic hyponatraemia: sodium and water loss from vomiting, diarrhoea, burns, diuretics or adrenal insufficiency.",
+    "Hypervolaemic hyponatraemia: water retention in heart failure, cirrhosis or kidney failure.",
+    "Euvoalaemic hyponatraemia: SIADH, hypothyroidism, cortisol deficiency or primary polydipsia.",
+    "Hypertonic hyponatraemia: high glucose or mannitol draws water out of cells, lowering measured sodium.",
+    "Pseudohyponatraemia: very high lipids or proteins make laboratory sodium falsely low."
    ],
    "t": [
     {
      "a": "Serum osmolality",
-     "b": "Low serum osmolality confirms true hyponatraemia; normal or high osmolality suggests pseudohyponatraemia."
-    },
-    {
-     "a": "Urine osmolality",
-     "b": "High urine osmolality (>100 mOsm/kg) indicates inappropriate ADH action or renal salt loss."
+     "b": "Distinguishes true hypotonic hyponatraemia from hypertonic or pseudohyponatraemia."
     },
     {
      "a": "Urine sodium",
-     "b": "Urine Na >40 mmol/L suggests renal loss; <20 mmol/L points to extrarenal loss."
+     "b": "High suggests renal loss or SIADH; low suggests extra-renal loss or hypovolaemia."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by serum sodium level and clinical symptoms, guiding urgency of treatment.",
+   "p": "Severity depends on sodium value and symptoms, not the number alone. Rapid falls cause more harm than slow ones.",
    "b": [
-    "Mild: 130–134 mmol/L, asymptomatic",
-    "Moderate: 125–129 mmol/L, nausea, confusion",
-    "Severe: <125 mmol/L, seizures, coma"
+    "Mild: 130–134 mmol/L, usually no symptoms.",
+    "Moderate: 125–129 mmol/L, nausea, headache, unsteadiness or confusion.",
+    "Severe: below 125 mmol/L, seizures, coma or respiratory depression.",
+    "Chronic: low sodium for more than 48 hours; brain cells have adapted, so correction must be slow.",
+    "Acute: fall within 48 hours; higher risk of cerebral oedema but safer to correct more quickly."
    ],
    "t": [
     {
-     "a": "Neurologic exam",
-     "b": "Severe hyponatraemia requires urgent correction."
+     "a": "Neurological examination",
+     "b": "Detects confusion, seizures or reduced consciousness that define severe symptomatic hyponatraemia."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped by volume status and ADH activity. In low-resource settings, infections and herbal remedies are common.",
+   "h": "Management, step by step",
+   "p": "First stabilise the airway, breathing and circulation. Then treat the cause and correct sodium at a safe rate.",
    "b": [
-    "Hypervolemic: heart failure, cirrhosis, nephrotic syndrome"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Symptoms range from mild nausea to life-threatening seizures, depending on rate and severity of sodium decline.",
-   "b": [
-    "Chronic: muscle cramps, irritability"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Lab tests guide diagnosis and management. Use the table to decide what to do when tests are unavailable.",
+    "Check volume status, serum and urine osmolality, urine sodium and thyroid and adrenal function.",
+    "Treat hypovolaemia with isotonic saline and reassess sodium frequently.",
+    "Restrict fluids in SIADH after excluding cortisol and thyroid deficiency.",
+    "Use hypertonic saline only for severe symptoms such as seizures or coma, then stop once symptoms improve.",
+    "Avoid over-rapid correction to prevent osmotic demyelination syndrome; limit rise to safe daily limits.",
+    "Treat underlying heart failure, liver disease, kidney disease or medicines causing the problem."
+   ],
    "t": [
     {
-     "a": "Serum osmolality",
-     "b": "Low osmolality confirms true hyponatraemia."
-    },
-    {
-     "a": "Urine osmolality",
-     "b": "High urine osmolality suggests SIADH or renal salt loss."
-    },
-    {
-     "a": "Urine sodium",
-     "b": "High urine Na indicates renal loss; low indicates extrarenal loss."
-    },
-    {
-     "a": "Serum cortisol",
-     "b": "Low cortisol with hyponatraemia suggests Addison’s."
-    },
-    {
-     "a": "TSH",
-     "b": "Elevated TSH indicates hypothyroidism."
-    },
-    {
-     "a": "Chest X-ray",
-     "b": "Findings guide SIADH or infection causes."
+     "a": "Serial serum sodium",
+     "b": "Guides speed of correction and detects over-correction early."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid correction or severe hyponatraemia can cause osmotic demyelination or seizures.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs are chosen by cause and volume status. No doses are listed here.",
    "b": [
-    "Cardiac arrhythmia in severe cases"
+    "Isotonic saline: replaces sodium and water in hypovolaemic hyponatraemia; monitor sodium and volume.",
+    "Hypertonic saline: raises sodium quickly in severe symptomatic hyponatraemia; risk of over-correction.",
+    "Fluid restriction: main non-drug treatment in SIADH; monitor weight and sodium.",
+    "Conivaptan: vasopressin receptor antagonist that increases free water excretion; monitor sodium closely.",
+    "Tolvaptan: oral vasopressin receptor antagonist for euvoalaemic or hypervolaemic hyponatraemia; risk of rapid sodium rise.",
+    "Salt tablets: sometimes used with fluid restriction; can cause thirst and fluid overload."
+   ],
+   "t": [
+    {
+     "a": "Conivaptan",
+     "b": "Blocks V1a and V2 vasopressin receptors; given intravenously; monitor sodium and infusion site."
+    },
+    {
+     "a": "Tolvaptan",
+     "b": "Blocks V2 receptors in the collecting duct; oral; monitor liver enzymes and sodium."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Hyponatraemia means serum sodium below 135 mmol/L. It occurs when water retention or sodium loss lowers sodium concentration in the blood.",
+   "b": [
+    "Severe hyponatraemia can cause confusion, seizures, coma and permanent brain injury if untreated.",
+    "Rapid correction risks osmotic demyelination syndrome, causing locked-in state or quadriplegia.",
+    "Red flags include seizures, reduced consciousness, vomiting and focal neurological deficit.",
+    "Chronic hyponatraemia increases falls, fractures and cognitive impairment in older adults.",
+    "Symptomatic severe hyponatraemia needs urgent senior review and controlled sodium correction.",
+    "Mild chronic hyponatraemia may be asymptomatic but still requires cause identification."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older people and people with kidney, liver or HIV disease need tailored assessment.",
+   "b": [
+    "Pregnancy: physiological dilution lowers sodium; severe hyponatraemia risks maternal seizures and fetal harm.",
+    "Breastfeeding: excessive free water intake with poor solute intake can cause hyponatraemia.",
+    "Newborns and children: smaller fluid reserves make rapid deterioration more likely; seek paediatric advice.",
+    "Older people: reduced thirst and kidney reserve increase risk from diuretics and poor intake.",
+    "Kidney disease: impaired water excretion makes hyponatraemia common and harder to correct.",
+    "Liver disease: cirrhosis with ascites causes hypervolaemic hyponatraemia and predicts worse outcomes.",
+    "HIV: opportunistic infections, adrenal insufficiency and medicines can cause hyponatraemia."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on treating the cause and avoiding unsafe fluid or salt practices. Follow-up checks sodium until stable.",
+   "b": [
+    "Primary prevention: treat underlying illness and avoid excessive plain water or salt replacement without indication.",
+    "Secondary prevention: monitor sodium in high-risk patients, especially those on diuretics.",
+    "Tertiary prevention: correct sodium slowly to prevent osmotic demyelination and treat complications early.",
+    "No vaccination prevents hyponatraemia; it is an electrolyte complication, not an infection.",
+    "Screening: check electrolytes in at-risk admissions and after starting diuretics or antiepileptics.",
+    "Public health: safe water, oral rehydration education and early treatment of diarrhoea reduce sodium disturbances.",
+    "Prognosis depends on cause and speed of correction; severe symptomatic cases carry higher mortality."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe neurological symptoms (seizures, coma), rapid drop in sodium, or any sign of impending osmotic demyelination"
+  "Seizure or coma",
+  "Confusion or new agitation",
+  "Vomiting with inability to keep fluids down",
+  "Rapid fall in sodium on repeat testing",
+  "Known adrenal insufficiency with dizziness or low blood pressure"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of hyponatraemia in low‑resource settings?",
-   "a": "Infections such as tuberculosis, malaria, and HIV, often combined with diuretic use or herbal remedies."
+   "q": "What is hyponatraemia?",
+   "a": "Serum sodium below 135 mmol/L, usually from water retention or sodium loss."
   },
   {
-   "q": "Why is urine osmolality high in SIADH despite low serum sodium?",
-   "a": "ADH causes the kidneys to concentrate urine, so urine remains hyperosmolar even when serum is dilute."
+   "q": "How is severity grouped?",
+   "a": "Mild 130 to 134 mmol/L, moderate 125 to 129 mmol/L, severe below 125 mmol/L."
   },
   {
-   "q": "Can hypertonic saline be used in all patients?",
-   "a": "Only in symptomatic or severe hyponatraemia; it must be given slowly to avoid overcorrection."
+   "q": "Why check volume status?",
+   "a": "It separates low volume, normal volume, and high volume hyponatraemia and guides treatment."
   }
  ],
  "exam": [
-  "A 68‑year‑old man presents with confusion and a serum sodium of 118 mmol/L. What is the most likely diagnosis and first step in management?",
-  "A patient with SIADH is on fluid restriction but remains hyponatraemic. Which drug can be added to correct sodium?",
-  "Explain why rapid correction of hyponatraemia can lead to neurological injury."
+  "A patient has serum sodium 128 mmol/L — confirm with repeat test, assess volume status, and check serum and urine osmolality and urine sodium.",
+  "A confused patient with sodium 118 mmol/L — treat as severe symptomatic hyponatraemia with urgent senior help and controlled sodium correction.",
+  "A patient with low blood pressure, dry mucous membranes, and sodium 130 mmol/L — suspect hypovolaemic hyponatraemia from losses or poor intake.",
+  "A patient with raised jugular venous pressure and ankle swelling and sodium 132 mmol/L — suspect hypervolaemic hyponatraemia from heart failure, liver failure, or kidney disease.",
+  "A patient with normal volume, concentrated urine, and sodium 131 mmol/L — consider SIADH after excluding adrenal, thyroid, kidney, and diuretic causes.",
+  "A patient on an SSRI with new nausea and sodium 130 mmol/L — consider drug-induced SIADH and review the medication with senior input.",
+  "A patient with hyperpigmentation, dizziness, and sodium 129 mmol/L — check morning cortisol for possible adrenal insufficiency.",
+  "A patient with sodium 124 mmol/L and a seizure — use hypertonic saline only in a monitored setting with frequent sodium checks.",
+  "Why avoid rapid correction of chronic hyponatraemia? — it can cause osmotic demyelination with permanent neurological damage.",
+  "How do you tell hypovolaemia from euvolaemia on examination? — look for postural pulse drop, low blood pressure, dry mouth, and reduced skin turgor in hypovolaemia.",
+  "A patient with sodium 133 mmol/L and no symptoms — usually no emergency treatment; find and manage the cause.",
+  "A patient with diarrhoea and sodium 131 mmol/L — replace losses and monitor sodium, potassium, and kidney function."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has serum sodium 130 mmol/L and no symptoms. How is this hyponatraemia classified by severity?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Normal",
+    "Critical"
+   ],
+   "a": 0,
+   "e": "Sodium 130–134 mmol/L without symptoms is mild hyponatraemia. Moderate is 125–129 mmol/L and severe is below 125 mmol/L."
+  },
+  {
+   "q": "A patient with serum sodium 128 mmol/L has serum osmolality 260 mOsm/kg and urine osmolality 300 mOsm/kg. What does this indicate?",
+   "o": [
+    "SIADH",
+    "Primary polydipsia",
+    "Reset osmostat",
+    "Beer potomania",
+    "Adrenal insufficiency"
+   ],
+   "a": 0,
+   "e": "Low serum osmolality with inappropriately concentrated urine supports SIADH. Primary polydipsia produces maximally dilute urine."
+  },
+  {
+   "q": "A patient with hyponatraemia has low blood pressure, dry mucous membranes and reduced skin turgor. What is the volume status?",
+   "o": [
+    "Hypovolaemic",
+    "Euvolaemic",
+    "Hypervolaemic",
+    "Normal",
+    "Overloaded"
+   ],
+   "a": 0,
+   "e": "Hypotension with signs of dehydration indicates hypovolaemia. Euvolaemic patients have normal blood pressure and no oedema."
+  },
+  {
+   "q": "A patient with hyponatraemia, hypotension, hyperkalaemia and hypoglycaemia is most likely to have which condition?",
+   "o": [
+    "Adrenal insufficiency",
+    "SIADH",
+    "Heart failure",
+    "Diuretic use",
+    "Primary polydipsia"
+   ],
+   "a": 0,
+   "e": "Adrenal insufficiency causes hyponatraemia with high potassium and low glucose. SIADH is euvolaemic and potassium is usually normal."
+  },
+  {
+   "q": "A patient with hyponatraemia, raised jugular venous pressure and bilateral ankle oedema is most likely to have which volume state?",
+   "o": [
+    "Hypervolaemic",
+    "Hypovolaemic",
+    "Euvolaemic",
+    "Normal",
+    "Depleted"
+   ],
+   "a": 0,
+   "e": "Raised venous pressure and oedema indicate hypervolaemia, as in heart failure or cirrhosis. Hypovolaemia shows low pressure and dry mucosa."
+  },
+  {
+   "q": "A patient with hyponatraemia has normal blood pressure, no oedema and concentrated urine. What is the most likely volume status?",
+   "o": [
+    "Euvolaemic",
+    "Hypovolaemic",
+    "Hypervolaemic",
+    "Depleted",
+    "Overloaded"
+   ],
+   "a": 0,
+   "e": "Euvolaemic hyponatraemia has normal blood pressure and no oedema, commonly from SIADH. Hypovolaemia shows low pressure and hypervolaemia shows oedema."
+  },
+  {
+   "q": "A 68‑year‑old man with congestive heart failure presents with nausea, confusion and serum Na+ 122 mmol/L, urine osmolality 500 mOsm/kg, urine Na+ 45 mmol/L. Which is the most appropriate initial therapy?",
+   "o": [
+    "Fluid restriction 800 mL/day",
+    "Hypertonic 3 % saline bolus",
+    "Loop diuretic furosemide",
+    "Oral demeclocycline",
+    "Vasopressin antagonist"
+   ],
+   "a": 2,
+   "e": "Loop diuretic promotes free water excretion in hypervolemic hyponatraemia. Hypertonic saline is for severe neurologic symptoms; fluid restriction alone is insufficient; demeclocycline is delayed; vasopressin antagonists are costly and not first line."
+  },
+  {
+   "q": "A 45‑year‑old woman with small‑cell lung carcinoma develops hyponatraemia (Na+ 124 mmol/L) and euvolemia. Which test best confirms SIADH?",
+   "o": [
+    "Serum cortisol level",
+    "Serum uric acid",
+    "Serum ADH concentration",
+    "Serum osmolarity <275 mOsm/kg with urine osmolarity >100 mOsm/kg",
+    "Fractional excretion of sodium"
+   ],
+   "a": 3,
+   "e": "SIADH is diagnosed by low serum osmolarity with inappropriately concentrated urine (>100 mOsm/kg). Cortisol rules out adrenal insufficiency; uric acid is nonspecific; ADH assay is not routinely available; FE Na+ is elevated but not diagnostic alone."
+  },
+  {
+   "q": "A 30‑week pregnant woman presents with mild hyponatraemia (Na+ 130 mmol/L) and symptoms of headache. Which management is safest for both mother and fetus?",
+   "o": [
+    "Rapid infusion of 3 % saline",
+    "Fluid restriction 1 L/day",
+    "Tolvaptan oral dose",
+    "Oral urea supplementation",
+    "No specific therapy, monitor"
+   ],
+   "a": 4,
+   "e": "Mild hyponatraemia in pregnancy is best managed by observation; rapid correction risks osmotic demyelination and tolvaptan lacks safety data. Fluid restriction may worsen uteroplacental perfusion; urea is not standard."
+  },
+  {
+   "q": "A patient with chronic liver disease and ascites has serum Na+ 118 mmol/L, serum osm 260 mOsm/kg, urine Na+ 20 mmol/L. Which finding most supports hypovolaemic hyponatraemia rather than SIADH?",
+   "o": [
+    "Urine osmolality 600 mOsm/kg",
+    "Urine Na+ >30 mmol/L",
+    "Low fractional excretion of sodium",
+    "Elevated brain natriuretic peptide",
+    "Presence of peripheral oedema"
+   ],
+   "a": 2,
+   "e": "Low fractional excretion of sodium indicates renal sodium avidity typical of hypovolaemia. SIADH shows urine Na+ >30 mmol/L and high urine osmolality. BNP and oedema are unrelated."
+  },
+  {
+   "q": "Which complication is most strongly associated with rapid correction (>12 mmol/L in 24 h) of chronic hyponatraemia?",
+   "o": [
+    "Pulmonary oedema",
+    "Seizures",
+    "Osmotic demyelination syndrome",
+    "Acute kidney injury",
+    "Hyperkalemia"
+   ],
+   "a": 2,
+   "e": "Osmotic demyelination syndrome occurs with overly rapid rise in serum sodium. Pulmonary oedema and seizures are not specific; AKI and hyperkalemia are unrelated."
+  },
+  {
+   "q": "A 72‑year‑old African man on thiazide diuretic presents with Na+ 126 mmol/L, K+ 5.2 mmol/L, and orthostatic hypotension. What is the most appropriate next step?",
+   "o": [
+    "Discontinue thiazide and give isotonic saline",
+    "Start hypertonic saline 3 %",
+    "Add spironolactone",
+    "Increase thiazide dose",
+    "Begin oral salt tablets"
+   ],
+   "a": 0,
+   "e": "Thiazide‑induced hyponatraemia improves by stopping the drug and giving isotonic saline to restore volume. Hypertonic saline is for severe neurologic signs; spironolactone worsens hyponatraemia; increasing thiazide is contraindicated; oral salt alone is insufficient."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define hyponatraemia and state the cut-off for severe hyponatraemia.",
+   "marks": 5,
+   "answer": "Hyponatraemia is a serum sodium concentration below 135 mmol/L. Severe hyponatraemia is a serum sodium concentration below 120 mmol/L. It results from water excess or sodium loss and requires assessment of volume status and serum osmolality to guide management."
+  },
+  {
+   "q": "List three causes of hypovolaemic hyponatraemia.",
+   "marks": 5,
+   "answer": "Gastrointestinal losses such as vomiting or diarrhoea, renal losses such as diuretic use or salt-wasting nephropathy, and third-space losses such as burns or bowel obstruction. These reduce effective circulating volume and stimulate ADH release."
+  },
+  {
+   "q": "Describe the clinical features of acute symptomatic hyponatraemia.",
+   "marks": 5,
+   "answer": "Nausea, headache, confusion, lethargy, seizures, coma and respiratory arrest. Neurological symptoms arise from cerebral oedema as water moves into brain cells. Severity correlates with the degree and rapidity of sodium fall."
+  },
+  {
+   "q": "State two dangers of over-rapid correction of chronic hyponatraemia.",
+   "marks": 5,
+   "answer": "Over-rapid correction can cause osmotic demyelination syndrome, leading to permanent neurological disability or death. It may also cause seizures, coma or cardiac arrest if sodium shifts too quickly across the blood-brain barrier."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management and complications of hyponatraemia in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Hyponatraemia is serum sodium below 135 mmol/L. Hypovolaemic causes include vomiting, diarrhoea, diuretics, burns and adrenal insufficiency. Euvoolaemic causes include SIADH, hypothyroidism, glucocorticoid deficiency and primary polydipsia. Hypervolaemic causes include heart failure, cirrhosis and nephrotic syndrome. Pseudohyponatraemia may occur with severe hyperlipidaemia or hyperproteinaemia. **Mechanism (4 marks)** Sodium falls when water intake exceeds water excretion or when sodium is lost with inadequate replacement. ADH increases water reabsorption in the collecting ducts, producing dilute urine and expanding extracellular fluid. Brain cells initially shrink, then generate osmoles to adapt, making rapid correction dangerous. **Features (4 marks)** Mild cases are often asymptomatic. Moderate disease causes nausea, headache, confusion, lethargy and gait instability. Severe disease causes seizures, coma, respiratory arrest and death. Chronic hyponatraemia may be better tolerated than acute falls of the same magnitude. **Investigations (4 marks)** Measure serum sodium, serum osmolality, urine sodium and urine osmolality. Assess volume status by examining jugular venous pressure, peripheral oedema, postural blood pressure and mucous membranes. Check glucose, renal function, thyroid function and cortisol where available. **Management (4 marks)** Treat the underlying cause. Restrict fluid in euvoolaemic hyponatraemia. Replace volume with isotonic saline in hypovolaemia. Use hypertonic saline only for severe symptomatic disease, with frequent sodium monitoring. Correct chronic hyponatraemia slowly to avoid brain injury. **Complications (4 marks)** Over-rapid correction causes osmotic demyelination syndrome with spastic quadriparesis, pseudobulbar palsy, locked-in syndrome or death. Under-treatment of severe symptomatic hyponatraemia risks cerebral herniation, seizures and respiratory failure."
+  }
  ],
  "related": [
   "Syndrome of inappropriate antidiuretic hormone secretion",
   "Adrenal insufficiency",
-  "Hypothyroidism",
-  "Heart failure",
-  "Cirrhosis"
+  "Hypovolaemic shock",
+  "Congestive heart failure",
+  "Cirrhosis",
+  "Chronic kidney disease",
+  "Diuretic use",
+  "Syndrome of inappropriate antidiuretic hormone secretion"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic physical exam reveal volume status, chronicity and possible aetiologies of hyponatraemia, especially in low‑resource settings where laboratory support may be limited.",
-    "b": [
-     "Onset of symptoms – acute (<48 h) vs chronic (>48 h).",
-     "Rate of sodium fall – sudden change in fluid intake, diuretics, vomiting, diarrhoea.",
-     "Medication review – thiazides, SSRIs, carbamazepine, antipsychotics, herbal diuretics.",
-     "Fluid intake – excess water, tea, broth, IV fluids, enteral feeds.",
-     "Associated symptoms – nausea, headache, seizures, lethargy, muscle cramps.",
-     "Volume cues – oedema, ascites, peripheral oedema, orthostatic symptoms.",
-     "Recent surgery, trauma, burns, CNS injury, subarachnoid haemorrhage.",
-     "Co‑morbidities – heart failure, cirrhosis, CKD, pregnancy, HIV/TB."
-    ],
-    "t": [
-     {
-      "a": "General inspection",
-      "b": "Look for skin turgor, mucous membranes, facial puffiness, peripheral oedema; positive signs suggest hypervolemia or hypovolemia, but cannot quantify fluid compartments."
-     },
-     {
-      "a": "Blood pressure and orthostatic test",
-      "b": "Measure supine and standing BP/HR; a fall ≥20 mmHg systolic or ≥10 mmHg diastolic with tachycardia indicates hypovolaemia; normal orthostatics suggest euvolaemia or hypervolaemia."
-     },
-     {
-      "a": "Jugular venous pressure (JVP)",
-      "b": "Visible jugular pulsation >3 cm above sternal angle indicates raised central venous pressure, supporting hypervolemia; absent JVP does not rule out early heart failure."
-     },
-     {
-      "a": "Abdominal examination – shifting dullness",
-      "b": "Patient supine, percuss flanks; fluid shifts to dependent side becoming dull, upper flank resonant; positive test indicates ascites (hypervolemic state). Cannot differentiate cause of ascites."
-     },
-     {
-      "a": "Peripheral edema grading",
-      "b": "Pitting edema graded 1+ to 4+; presence supports hypervolemia, but may be absent in early heart failure or cirrhosis."
-     },
-     {
-      "a": "Neurological assessment",
-      "b": "Glasgow Coma Scale, focal deficits, seizures; severe hyponatraemia may show altered mental status. Bedside test cannot determine chronicity."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Targeted labs differentiate hypo‑, eu‑ and hypervolemic hyponatraemia and identify SIADH, renal loss or adrenal insufficiency, even when some tests are unavailable.",
-    "b": [
-     "Serum sodium <135 mmol/L confirms hyponatraemia.",
-     "Serum osmolality <275 mOsm/kg defines true hypotonic hyponatraemia.",
-     "Urine osmolality >100 mOsm/kg indicates impaired water excretion (SIADH, hypovolaemia, hypervolemia).",
-     "Urine sodium >30 mmol/L with euvolemia suggests SIADH or renal salt loss.",
-     "Serum potassium, creatinine, urea help assess renal function and volume status.",
-     "Random cortisol >550 nmol/L rules out adrenal crisis; low cortisol with ACTH stimulation blunted response confirms primary adrenal insufficiency.",
-     "Thyroid‑stimulating hormone (TSH) normal excludes hypothyroidism as cause.",
-     "When serum osmolality unavailable, use calculated osmolality = 2[Na] + glucose/18 + BUN/2.8."
-    ],
-    "t": [
-     {
-      "a": "Serum sodium",
-      "b": "Quantifies hyponatraemia severity; <125 mmol/L = severe, 125‑129 mmol/L = moderate, 130‑134 mmol/L = mild."
-     },
-     {
-      "a": "Serum osmolality",
-      "b": "Distinguishes hypotonic from isotonic or hypertonic hyponatraemia; <275 mOsm/kg confirms true hyponatraemia."
-     },
-     {
-      "a": "Urine osmolality",
-      "b": "Answers whether kidneys can dilute urine; >100 mOsm/kg suggests ADH activity, <100 mOsm/kg indicates appropriate suppression."
-     },
-     {
-      "a": "Urine sodium",
-      "b": "Helps classify volume status; >30 mmol/L with euvolaemia points to SIADH, <30 mmol/L with hypovolaemia suggests extrarenal loss."
-     },
-     {
-      "a": "Serum cortisol (baseline) and ACTH stimulation test",
-      "b": "Detects adrenal insufficiency; blunted cortisol rise after ACTH confirms primary or secondary failure."
-     },
-     {
-      "a": "TSH and free T4",
-      "b": "Excludes hypothyroidism as a cause of euvolaemic hyponatraemia."
-     },
-     {
-      "a": "Serum albumin and ascitic fluid analysis (if ascites present)",
-      "b": "Calculate serum‑ascites albumin gradient; >1.1 g/dL indicates portal hypertension (cirrhosis) as hypervolemic cause."
-     },
-     {
-      "a": "Point‑of‑care urine dipstick for specific gravity",
-      "b": "When formal osmolality unavailable, specific gravity >1.020 suggests concentrated urine, supporting ADH‑mediated hyponatraemia."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates serum sodium level, symptom burden and volume status to guide urgency of therapy.",
-    "b": [
-     "Mild hyponatraemia: serum sodium 130‑134 mmol/L, asymptomatic or minimal nausea; treat with fluid restriction or address underlying cause.",
-     "Moderate hyponatraemia: serum sodium 125‑129 mmol/L, symptoms such as headache, confusion, mild seizures; initiate slower correction (≤8 mmol/L/24 h).",
-     "Acute hyponatraemia: onset <48 h, risk of cerebral oedema; correction may be faster (≤10 mmol/L/24 h) under ICU supervision.",
-     "Chronic hyponatraemia: onset >48 h, avoid rapid shifts; limit rise to ≤8 mmol/L/24 h to prevent osmotic demyelination.",
-     "Volume status classification: hypovolaemic (renal vs extrarenal loss), euvolaemic (SIADH, cerebral salt wasting, hypothyroidism, adrenal insufficiency), hypervolaemic (heart failure, cirrhosis, nephrotic syndrome)."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Certain disorders mimic hyponatraemia clinically or biochemically; systematic comparison avoids misdiagnosis.",
-    "b": [
-     "Hypernatraemia in children – presents with irritability, fever, seizures; serum sodium >145 mmol/L, high serum osmolality, urine concentrating ability intact."
-    ],
-    "t": [
-     {
-      "a": "Cerebral salt wasting (CSW)",
-      "b": "Occurs after SAH or brain trauma; euvolaemic or hypovolaemic, high urine sodium >30 mmol/L, polyuria, requires volume replacement – differentiate from SIADH by clinical hypovolaemia and falling haematocrit."
-     },
-     {
-      "a": "Pseudohyponatraemia",
-      "b": "Seen with severe hyperlipidaemia or hyperproteinaemia; measured sodium low but serum osmolality normal; osmometer or direct ISE corrects value."
-     },
-     {
-      "a": "Hyperglycaemia‑induced hyponatraemia",
-      "b": "Elevated glucose draws water intracellularly; correct sodium = measured Na + 1.6 mmol/L for each 100 mg/dL glucose above 100; true hypotonic hyponatraemia persists if corrected Na remains <135 mmol/L."
-     }
-    ]
-   },
-   {
-    "h": "Management step by step",
-    "p": "Treat hyponatraemia in a staged, patient‑centred way, balancing speed with safety. The ladder below guides initial actions, definitive therapy, monitoring and escalation.",
-    "b": [
-     "1. Immediate assessment of volume status and symptom severity",
-     "2. Stop any free‑water intake and correct underlying cause",
-     "3. Initiate fluid restriction (≤800 mL/day) if euvolemic or SIADH",
-     "4. Give hypertonic saline (3 % NaCl) for severe symptomatic cases",
-     "5. Add vasopressin receptor antagonist (vaptan) if fluid restriction fails",
-     "6. Consider demeclocycline or urea for chronic SIADH",
-     "7. Monitor serum sodium every 2–4 h during correction",
-     "8. Stop hypertonic saline when serum sodium rises 4–6 mmol/L in 24 h",
-     "9. Re‑evaluate for osmotic demyelination risk",
-     "10. Refer to neurology or ICU if seizures, coma or rapid correction risk"
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key pharmacological agents used in hyponatraemia carry specific adverse effects and interactions that must be recognised and managed promptly.",
-    "b": [
-     "Vaptans – risk of hyperkalaemia, liver injury; monitor liver enzymes and potassium",
-     "Hypertonic saline – risk of pulmonary oedema, arrhythmia; monitor vitals and chest X‑ray",
-     "Demeclocycline – nephrotoxicity, photosensitivity; avoid in renal impairment",
-     "Urea – GI upset, dehydration; ensure adequate fluid intake",
-     "Loop diuretics – hypokalaemia, volume depletion; correct potassium and volume",
-     "NSAIDs – worsen renal function; avoid in advanced CKD"
-    ],
-    "t": [
-     {
-      "a": "Hyperkalaemia",
-      "b": "Check serum potassium; give insulin‑glucose or calcium gluconate if >5.5 mmol/L"
-     },
-     {
-      "a": "Liver injury",
-      "b": "Stop vaptan; repeat LFTs in 48 h"
-     },
-     {
-      "a": "Pulmonary oedema",
-      "b": "Give diuretics, oxygen, and consider ICU monitoring"
-     },
-     {
-      "a": "Nephrotoxicity",
-      "b": "Discontinue demeclocycline; assess renal function"
-     },
-     {
-      "a": "Hypokalaemia",
-      "b": "Replace potassium; consider potassium‑sparing diuretics"
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Hyponatraemia can precipitate life‑threatening neurological and cardiovascular events; early recognition of complications dictates escalation.",
-    "b": [
-     "Seizures – immediate 3 % NaCl and airway protection",
-     "Coma – urgent neurology/ICU referral",
-     "Rapid correction >10 mmol/L in 24 h – risk of osmotic demyelination; slow down",
-     "Pulmonary oedema – ICU admission",
-     "Re‑current hyponatraemia after correction – reassess cause and adjust therapy"
-    ],
-    "t": [
-     {
-      "a": "Osmotic demyelination",
-      "b": "Avoid rapid rise; aim 4–6 mmol/L in 24 h"
-     },
-     {
-      "a": "Seizure activity",
-      "b": "Secure airway, give benzodiazepines, start hypertonic saline"
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Co‑morbidities and external factors alter presentation, investigations and treatment of hyponatraemia.",
-    "b": [
-     "HIV – opportunistic infections (TB, cryptococcal) can cause SIADH; monitor CD4",
-     "TB – adrenal involvement leads to adrenal crisis; check cortisol",
-     "Malnutrition – low albumin reduces plasma oncotic pressure; adjust fluid restriction",
-     "Pregnancy – physiological dilution; avoid hypertonic saline unless severe",
-     "Diabetes – hyperglycaemia falsely lowers sodium; correct glucose first",
-     "Herbal remedies – some contain excess water or sodium; inquire",
-     "Alcohol – chronic use causes SIADH; treat withdrawal",
-     "Renal failure – restrict sodium and water; avoid nephrotoxic drugs",
-     "Liver failure – ascites alters volume assessment; use SAAG",
-     "Elderly – reduced thirst, altered drug metabolism; monitor closely"
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored approaches are required for children, pregnancy, the elderly, HIV patients and low‑resource settings.",
-    "b": [
-     "Children – use isotonic saline for hypovolaemic cases; avoid hypertonic saline unless severe",
-     "Pregnancy – use 0.9 % saline; avoid high‑dose hypertonic solutions; monitor fetal wellbeing",
-     "Elderly – higher risk of osmotic demyelination; aim slower correction",
-     "HIV patients – screen for adrenal insufficiency; consider ART interactions",
-     "Low‑resource settings – use oral salt tablets or demeclocycline when IV access limited; rely on clinical assessment when labs unavailable"
-    ],
-    "t": []
-   },
-   {
-    "h": "Exam questions",
-    "p": "Sample questions covering bedside, investigations, management and complications.",
-    "b": [
-     "1. A 70‑year‑old with confusion and serum sodium 118 mmol/L – what is the first step?",
-     "2. How would you differentiate euvolemic from hypervolemic hyponatraemia on exam?",
-     "3. What serum osmolality threshold confirms hypotonic hyponatraemia?",
-     "4. Which drug is contraindicated in a patient with chronic kidney disease stage 4?",
-     "5. What is the maximum safe rise in serum sodium over 24 h to avoid osmotic demyelination?",
-     "6. In a patient with SIADH not responding to fluid restriction, which agent can be added?",
-     "7. What bedside sign indicates ascites and how is it performed?",
-     "8. How would you interpret a urine sodium of 60 mmol/L in a euvolemic patient?",
-     "9. What complication is most feared when correcting chronic hyponatraemia too rapidly?",
-     "10. In a pregnant woman with hyponatraemia, which fluid is preferred?"
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Hyponatraemia: serum Na+ <135 mmol/L",
-   "Severe hyponatraemia: Na+ <125 mmol/L or seizures/coma",
-   "Mild hyponatraemia: Na+ 130‑134 mmol/L, usually asymptomatic",
-   "Moderate hyponatraemia: Na+ 125‑129 mmol/L, nausea/confusion",
-   "Urine osmolality >100 mOsm/kg suggests ADH activity (SIADH, CSW)",
-   "Urine Na+ >30 mmol/L in euvolaemic hyponatraemia points to SIADH",
-   "Correction limit: raise Na+ ≤8 mmol/L in 24 h, ≤12 mmol/L in 48 h",
-   "Fluid restriction 800‑1000 mL/day is first‑line for SIADH",
-   "Loop diuretics (e.g., furosemide) increase free water excretion in hypervolemic hyponatraemia"
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "Define hyponatraemia and its clinical relevance in low‑resource settings.",
-    "a": "Serum sodium <135 mmol/L; it predisposes to cerebral oedema, seizures and increased mortality, especially where monitoring is limited.",
-    "hot": true
-   },
-   {
-    "q": "What bedside questions help determine volume status?",
-    "a": "Ask about edema, orthostatic symptoms, recent fluid intake, vomiting/diarrhoea, diuretic use, heart failure symptoms, and recent infections.",
-    "hot": true
-   },
-   {
-    "q": "Describe the physical exam sequence to assess volume status in hyponatraemia.",
-    "a": "Inspect for edema, ascites, JVD; palpate peripheral pulses for thready vs bounding; measure blood pressure lying and standing; assess skin turgor; note lung crackles.",
-    "hot": true
-   },
-   {
-    "q": "Why is rapid correction of chronic hyponatraemia dangerous?",
-    "a": "It creates an osmotic gradient causing brain cell dehydration and osmotic demyelination syndrome, presenting with quadriparesis, dysarthria, and locked‑in state.",
-    "hot": true
-   },
-   {
-    "q": "What is the primary mechanism of action of 3% NaCl in severe symptomatic hyponatraemia?",
-    "a": "It creates an extracellular hypertonic environment, pulling water out of brain cells and raising serum sodium rapidly.",
-    "hot": true,
-    "past": true
-   },
-   {
-    "q": "A patient develops mild hyponatraemia after major surgery; which principle guides its correction?",
-    "a": "Treat the underlying cause and avoid over‑correction; fluid restriction and careful monitoring are key.",
-    "past": true
-   },
-   {
-    "q": "Which crystalloid is least appropriate for maintenance in CKD stage 4 with vomiting‑induced hyponatraemia?",
-    "a": "0.9% normal saline, because its high chloride load can worsen acidosis and does not address free‑water excess.",
-    "past": true
-   },
-   {
-    "q": "What serious complication can occur if hypertonic saline is given too fast in chronic hyponatraemia?",
-    "a": "Osmotic demyelination syndrome, presenting with delayed neurologic deficits after initial improvement.",
-    "past": true
-   },
-   {
-    "q": "Explain why a blunted ACTH stimulation test indicates primary adrenal insufficiency in hyponatraemia.",
-    "a": "A blunted rise in cortisol after synthetic ACTH shows adrenal cortex failure; ACTH is high, confirming primary disease.",
-    "past": true
-   },
-   {
-    "q": "How does pregnancy alter the approach to hyponatraemia?",
-    "a": "Physiologic plasma volume expansion and ADH increase; avoid hypertonic saline, use isotonic fluids, and monitor fetal status."
-   },
-   {
-    "q": "What are the three main clinical states of hyponatraemia based on volume and sodium?",
-    "a": "Hypovolaemic (loss of Na+ and water), euvolaemic (SIADH, CSW), hypervolaemic (heart failure, cirrhosis, nephrotic syndrome)."
-   },
-   {
-    "q": "Describe the key bedside test that cannot differentiate SIADH from CSW.",
-    "a": "Urine sodium concentration; both can be >30 mmol/L, so urine Na alone cannot distinguish them."
-   },
-   {
-    "q": "What is the first‑line drug to add when fluid restriction fails in SIADH?",
-    "a": "A vasopressin‑2 receptor antagonist (e.g., tolvaptan) if available; otherwise loop diuretic with salt tablets.",
-    "past": true
-   },
-   {
-    "q": "How do you manage severe hyponatraemia in a patient with acute liver failure where hypertonic saline is contraindicated?",
-    "a": "Use cautious isotonic saline, consider albumin infusion, and correct underlying portal hypertension; avoid rapid shifts."
-   },
-   {
-    "q": "What are the red‑flag features that mandate urgent specialist referral?",
-    "a": "Seizures, coma, Na+ <110 mmol/L, rapid fall >10 mmol/L in 24 h, osmotic demyelination risk, pregnancy, severe liver disease."
-   },
-   {
-    "q": "Why is demeclocycline rarely used in low‑resource settings for SIADH?",
-    "a": "It requires monitoring for nephrotoxicity and has delayed onset; cheaper options like fluid restriction are preferred."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 70‑year‑old man with heart failure presents with Na+ 122 mmol/L, edema, and JVD. Which management step is most appropriate?",
-    "o": [
-     "Fluid restriction to 800 mL/day",
-     "Add furosemide and restrict free water",
-     "Immediate 3% saline bolus",
-     "Start tolvaptan"
-    ],
-    "a": 1,
-    "e": "Loop diuretic removes excess water and improves hyponatraemia in hypervolemic states."
-   },
-   {
-    "q": "A postoperative patient has Na+ 132 mmol/L, urine osmolality 300 mOsm/kg, and is asymptomatic. What principle guides correction?",
-    "o": [
-     "Aggressive saline infusion",
-     "Add demeclocycline",
-     "Immediate hypertonic saline",
-     "Fluid restriction and observation"
-    ],
-    "a": 3,
-    "e": "Mild hyponatraemia without symptoms is managed conservatively with fluid restriction.",
-    "past": true
-   },
-   {
-    "q": "Which adjunctive drug helps reduce high output ileostomy losses causing hyponatraemia?",
-    "o": [
-     "Loperamide",
-     "Metoclopramide",
-     "Octreotide",
-     "Ondansetron"
-    ],
-    "a": 2,
-    "e": "Octreotide reduces gastrointestinal secretions and output.",
-    "past": true
-   },
-   {
-    "q": "A patient with primary adrenal insufficiency presents with hyponatraemia and hyperkalaemia. The hyperkalaemia is mainly due to:",
-    "o": [
-     "Excess ADH",
-     "Reduced aldosterone secretion",
-     "Renal tubular acidosis",
-     "Insulin deficiency"
-    ],
-    "a": 1,
-    "e": "Lack of aldosterone impairs potassium excretion, causing hyperkalaemia.",
-    "past": true
-   },
-   {
-    "q": "Which sign cannot be reliably assessed at the bedside to differentiate euvolaemic from hypervolaemic hyponatraemia?",
-    "o": [
-     "Urine specific gravity",
-     "Peripheral oedema",
-     "Blood pressure response to standing",
-     "Jugular venous pressure"
-    ],
-    "a": 0,
-    "e": "Urine specific gravity requires lab equipment, not a bedside physical sign."
-   }
-  ],
-  "cases": [
-   {
-    "v": "45‑year‑old woman, HIV positive, on cotrimoxazole, presents with nausea, headache, Na+ 118 mmol/L, urine Na+ 45 mmol/L, urine osmolality 350 mOsm/kg, euvolaemic.",
-    "qs": [
-     {
-      "q": "What is the most likely aetiology?",
-      "a": "SIADH secondary to pulmonary infection or drug effect."
-     },
-     {
-      "q": "Initial management step?",
-      "a": "Fluid restriction to ≤800 mL/day and monitor serum Na+ every 4‑6 h."
-     },
-     {
-      "q": "If Na+ does not rise after 24 h, which drug can be added?",
-      "a": "A vasopressin‑2 receptor antagonist (e.g., tolvaptan) if available."
-     }
-    ]
-   },
-   {
-    "v": "68‑year‑old man with chronic heart failure, peripheral oedema, ascites, Na+ 124 mmol/L, urine Na+ 20 mmol/L, urine osmolality 500 mOsm/kg.",
-    "qs": [
-     {
-      "q": "Classify his hyponatraemia type.",
-      "a": "Hypervolaemic hyponatraemia due to heart failure."
-     },
-     {
-      "q": "Best immediate therapy?",
-      "a": "Increase loop diuretic dose and restrict free water intake."
-     },
-     {
-      "q": "When should hypertonic saline be considered?",
-      "a": "Only if he becomes acutely symptomatic (seizures/coma) despite diuresis."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing SIADH with cerebral salt wasting; CSW needs volume replacement, SIADH needs restriction.",
-   "Using normal saline in hypervolemic hyponatraemia, which worsens fluid overload.",
-   "Correcting serum sodium >8 mmol/L in 24 h, risking osmotic demyelination.",
-   "Relying solely on urine sodium to diagnose SIADH without assessing volume status.",
-   "Failing to adjust fluid restriction for patients on diuretics or with high insensible losses.",
-   "Prescribing demeclocycline without monitoring renal function, especially in low‑resource settings.",
-   "Neglecting to check serum osmolality when sodium is low, missing pseudohyponatraemia.",
-   "Over‑looking drug‑induced hyponatraemia (e.g., SSRIs, carbamazepine) in the history."
-  ],
-  "exam": [
-   "Define hyponatraemia and its clinical relevance in low‑resource settings. — Serum sodium <135 mmol/L; it predisposes to cerebral oedema, seizures and increased mortality, especially where monitoring is limited.",
-   "What bedside questions help determine volume status? — Ask about edema, orthostatic symptoms, recent fluid intake, vomiting/diarrhoea, diuretic use, heart failure symptoms, and recent infections.",
-   "Describe the physical exam sequence to assess volume status in hyponatraemia. — Inspect for edema, ascites, JVD; palpate peripheral pulses for thready vs bounding; measure blood pressure lying and standing; assess skin turgor; note lung crackles.",
-   "Why is rapid correction of chronic hyponatraemia dangerous? — It creates an osmotic gradient causing brain cell dehydration and osmotic demyelination syndrome, presenting with quadriparesis, dysarthria, and locked‑in state.",
-   "What is the primary mechanism of action of 3% NaCl in severe symptomatic hyponatraemia? — It creates an extracellular hypertonic environment, pulling water out of brain cells and raising serum sodium rapidly.",
-   "A patient develops mild hyponatraemia after major surgery; which principle guides its correction? — Treat the underlying cause and avoid over‑correction; fluid restriction and careful monitoring are key.",
-   "Which crystalloid is least appropriate for maintenance in CKD stage 4 with vomiting‑induced hyponatraemia? — 0.9% normal saline, because its high chloride load can worsen acidosis and does not address free‑water excess.",
-   "What serious complication can occur if hypertonic saline is given too fast in chronic hyponatraemia? — Osmotic demyelination syndrome, presenting with delayed neurologic deficits after initial improvement.",
-   "Explain why a blunted ACTH stimulation test indicates primary adrenal insufficiency in hyponatraemia. — A blunted rise in cortisol after synthetic ACTH shows adrenal cortex failure; ACTH is high, confirming primary disease.",
-   "How does pregnancy alter the approach to hyponatraemia? — Physiologic plasma volume expansion and ADH increase; avoid hypertonic saline, use isotonic fluids, and monitor fetal status.",
-   "What are the three main clinical states of hyponatraemia based on volume and sodium? — Hypovolaemic (loss of Na+ and water), euvolaemic (SIADH, CSW), hypervolaemic (heart failure, cirrhosis, nephrotic syndrome).",
-   "Describe the key bedside test that cannot differentiate SIADH from CSW. — Urine sodium concentration; both can be >30 mmol/L, so urine Na alone cannot distinguish them.",
-   "What is the first‑line drug to add when fluid restriction fails in SIADH? — A vasopressin‑2 receptor antagonist (e.g., tolvaptan) if available; otherwise loop diuretic with salt tablets.",
-   "How do you manage severe hyponatraemia in a patient with acute liver failure where hypertonic saline is contraindicated? — Use cautious isotonic saline, consider albumin infusion, and correct underlying portal hypertension; avoid rapid shifts."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-13",
-  "checked": "2026-11-13",
-  "trimmed": 4
- }
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }

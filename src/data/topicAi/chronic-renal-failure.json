@@ -1,175 +1,518 @@
 {
  "medical": true,
+ "clinicalScope": "Chronic renal failure in adults in East African low-resource hospitals.",
+ "title": "Chronic Renal Failure Pathology",
  "subject": "Pathology",
- "summary": "Chronic renal failure is the gradual loss of kidney function over months to years, driven mainly by diabetes, hypertension, or glomerulonephritis. It presents with fatigue, edema, and metabolic derangements that worsen as GFR falls.",
+ "summary": "Chronic renal failure means the kidneys slowly lose working ability over months to years because nephrons are destroyed and replaced by scar. Technically it is a reduced glomerular filtration rate with kidney damage lasting three months or more, leading to fluid, salt and acid retention and uraemia.",
  "aka": [
-  "Chronic kidney disease"
+  "Chronic kidney disease",
+  "Chronic renal insufficiency"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Kidney damage or low GFR for three months or more."
+  },
+  {
+   "a": "Main causes",
+   "b": "Diabetes, hypertension and glomerulonephritis."
+  },
+  {
+   "a": "Key test",
+   "b": "Estimated GFR and urine albumin-creatinine ratio."
+  },
+  {
+   "a": "Staging",
+   "b": "CKD stages one to five based on GFR."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Chronic renal failure (CRF) is defined by a GFR <60 mL/min/1.73 m² for ≥3 months or markers of kidney damage such as albuminuria. Diagnosis relies on eGFR, urine albumin, and imaging to rule out obstruction.",
+   "h": "Definition and classification",
+   "p": "Chronic renal failure is irreversible loss of kidney mass and function from progressive nephron sclerosis over at least three months. It is classified by cause and by glomerular filtration rate into CKD stages one to five.",
    "b": [
-    "eGFR <60 mL/min/1.73 m² for ≥3 months"
+    "Kidney damage or GFR below 60 millilitres per minute per 1.73 metres squared for three months or more.",
+    "Stage one: kidney damage with normal or increased GFR.",
+    "Stage two: mild GFR reduction with kidney damage.",
+    "Stage three: moderately reduced GFR.",
+    "Stage four: severely reduced GFR.",
+    "Stage five: kidney failure requiring dialysis or transplant."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Adults with diabetes, hypertension, untreated glomerulonephritis, recurrent kidney infection or urinary obstruction are at risk. The burden is high in Kenya and East Africa where late presentation and limited renal replacement therapy are common.",
+   "b": [
+    "Most common in adults with long-standing diabetes or hypertension.",
+    "Higher risk after untreated streptococcal or chronic glomerulonephritis.",
+    "Common where chronic infections and obstructed urinary tracts are poorly treated.",
+    "Frequent in Kenya and East Africa because of late diagnosis and few dialysis units.",
+    "Men and women are affected, with risk rising with age.",
+    "Family history of kidney disease increases risk."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The main causes are diabetes mellitus, hypertension and glomerulonephritis; recurrent pyelonephritis and obstruction also contribute. Risk factors include older age, family history, obesity, smoking and nephrotoxic medicines.",
+   "b": [
+    "Diabetes damages glomeruli through high glucose and glomerular hypertension.",
+    "Systemic hypertension causes vascular and glomerular sclerosis.",
+    "Glomerulonephritis causes immune-mediated nephron destruction.",
+    "Recurrent pyelonephritis scars the renal parenchyma.",
+    "Urinary obstruction raises pressure and damages nephrons.",
+    "Long-term use of some pain medicines can cause chronic interstitial nephritis."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Persistent injury reduces nephron number; remaining nephrons hyperfilter until they also scar, causing progressive GFR decline. Falling GFR leads to salt and water retention, hypertension, anaemia, acidosis and uraemic symptoms.",
+   "b": [
+    "Nephron loss reduces total glomerular filtration rate.",
+    "Remaining nephrons undergo compensatory hyperfiltration and sclerosis.",
+    "Reduced sodium excretion causes fluid retention and raised blood pressure.",
+    "Low erythropoietin production causes normocytic normochromic anaemia.",
+    "Reduced acid excretion causes metabolic acidosis.",
+    "Urea and creatinine rise as clearance falls, producing uraemia."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Chronic renal failure means slow, irreversible loss of nephrons and kidney function over months to years. Scarred kidneys shrink and lose filtering units, causing waste and fluid to build up in the body.",
+   "b": [
+    "Gross: kidneys are small, contracted, and finely granular on the surface with thickened capsules.",
+    "Microscopy: global glomerulosclerosis, tubular atrophy, interstitial fibrosis, and inflammatory cell infiltrate.",
+    "Organs affected: kidneys primarily; heart, blood vessels, bone, and blood are secondarily damaged.",
+    "Uraemic frost may appear as white crystalline deposits on skin from urea in sweat.",
+    "Renal osteodystrophy develops from disturbed calcium, phosphate, and parathyroid hormone balance.",
+    "Anaemia results from reduced erythropoietin production by the damaged kidneys."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms appear late because the kidneys compensate until most nephrons are lost. Patients feel tired, pass large volumes of urine early, and later develop fluid overload and uraemia.",
+   "b": [
+    "Early: polyuria and nocturia from loss of concentrating ability.",
+    "Later: oliguria, fatigue, nausea, vomiting, poor appetite, and weight loss.",
+    "Fluid overload causes ankle swelling, puffy face, and pulmonary oedema with breathlessness.",
+    "Hypertension from sodium retention and activation of the renin-angiotensin system.",
+    "Bleeding tendency and pale skin from uraemic platelet dysfunction and anaemia.",
+    "Pericarditis may cause chest pain and a pericardial friction rub in advanced disease."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about diabetes, hypertension, kidney disease, and drug or herbal use. Examine volume status, cardiovascular signs, and features of uraemia.",
+   "b": [
+    "History: duration of symptoms, urine volume changes, foamy urine, and previous kidney illness.",
+    "Examination: blood pressure is often high; check pulse, jugular venous pressure, and heart sounds.",
+    "Look for pallor, uraemic frost, skin scratch marks, and tender enlarged kidneys if present.",
+    "Lung bases may have crackles from fluid overload; pericardial rub suggests uraemic pericarditis.",
+    "Neurological examination may show confusion, tremor, or reduced concentration in severe uraemia.",
+    "Assess for arteriovenous fistula or dialysis catheter if the patient is already on dialysis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm kidney failure, estimate severity, and identify complications such as high potassium or anaemia. Results guide referral for dialysis and treatment of underlying causes.",
+   "t": [
+    {
+     "a": "Serum creatinine and estimated GFR",
+     "b": "Answers how well kidneys filter. Creatinine rises and eGFR falls; chronic kidney disease is eGFR below 60 for three months or more."
+    },
+    {
+     "a": "Blood urea nitrogen",
+     "b": "Answers nitrogen waste accumulation. It rises with falling GFR but can also rise with dehydration or high protein intake."
+    },
+    {
+     "a": "Serum calcium, phosphate, parathyroid hormone",
+     "b": "Answers renal bone disease. Phosphate rises, calcium falls, and parathyroid hormone rises as kidney function worsens."
+    },
+    {
+     "a": "Haemoglobin and blood film",
+     "b": "Answers anaemia cause. Normocytic normochromic anaemia from low erythropoietin is typical in chronic renal failure."
+    },
+    {
+     "a": "Urinalysis and urine protein",
+     "b": "Answers kidney damage and protein loss. Proteinuria and casts support glomerular or chronic parenchymal disease."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Chronic renal failure means irreversible loss of nephrons and kidney function over months to years. Distinguish it from acute kidney injury, where function may recover, and from other causes of chronic kidney disease.",
+   "b": [
+    "Acute kidney injury: sudden creatinine rise, often reversible, small kidneys not seen on ultrasound.",
+    "Chronic glomerulonephritis: proteinuria, haematuria, hypertension, small kidneys, slow progression.",
+    "Diabetic nephropathy: long-standing diabetes, albuminuria, retinopathy, gradual eGFR decline.",
+    "Hypertensive nephrosclerosis: long-standing hypertension, small kidneys, mild proteinuria.",
+    "Obstructive uropathy: hydronephrosis on ultrasound, history of stones or prostate enlargement.",
+    "Polycystic kidney disease: enlarged cystic kidneys, family history, flank pain."
    ],
    "t": [
     {
-     "a": "eGFR",
-     "b": "Low eGFR indicates reduced filtration; the lower the value, the more advanced the disease."
+     "a": "Renal ultrasound",
+     "b": "Small echogenic kidneys support chronic disease; large cystic kidneys suggest polycystic disease; hydronephrosis suggests obstruction."
     },
     {
-     "a": "Urine albumin/creatinine ratio",
-     "b": "Elevated ratio shows glomerular leakage, a hallmark of CKD."
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Normal size kidneys with no obstruction support a functional decline rather than an anatomical block."
+     "a": "Previous creatinine results",
+     "b": "Gradual rise over months supports chronic failure; sudden rise suggests acute injury."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "CKD is staged 1–5 by eGFR and albuminuria. Stage 5 (end‑stage) requires dialysis or transplant. Staging guides treatment intensity and monitoring frequency.",
+   "p": "Chronic kidney disease is staged by estimated glomerular filtration rate and albuminuria category. Lower eGFR means worse kidney function and higher risk of complications.",
    "b": [
-    "Stage 1: eGFR ≥90 mL/min/1.73 m², albuminuria present",
-    "Stage 5: eGFR <15 mL/min/1.73 m², dialysis indicated"
+    "Stage 1: kidney damage with normal or increased eGFR 90 or more.",
+    "Stage 2: mild reduction, eGFR 60 to 89.",
+    "Stage 3a: mild to moderate reduction, eGFR 45 to 59.",
+    "Stage 3b: moderate to severe reduction, eGFR 30 to 44.",
+    "Stage 4: severe reduction, eGFR 15 to 29.",
+    "Stage 5: kidney failure, eGFR less than 15 or dialysis."
    ],
    "t": [
     {
-     "a": "KDIGO staging",
-     "b": "It determines prognosis and treatment thresholds."
+     "a": "eGFR",
+     "b": "Estimates kidney function from creatinine, age, sex and race; below 60 for three months defines chronic disease."
+    },
+    {
+     "a": "Urine albumin-creatinine ratio",
+     "b": "Classifies albuminuria as normal, moderately increased or severely increased; higher categories worsen prognosis."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The leading causes are diabetic nephropathy, hypertensive nephrosclerosis, and glomerulonephritis. In low‑resource settings, infections (HIV, TB, malaria), herbal nephrotoxins, and sickle cell disease also contribute.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause, control blood pressure and proteinuria, manage complications, and prepare for renal replacement therapy when needed. Low-resource settings may limit dialysis access, so early referral matters.",
    "b": [
-    "Diabetes mellitus",
-    "Hypertension",
-    "Glomerulonephritis"
+    "Control blood pressure with an ACE inhibitor or angiotensin receptor blocker if tolerated.",
+    "Reduce dietary protein and salt as advised by a clinician or dietitian.",
+    "Treat anaemia with iron and erythropoiesis-stimulating agents when indicated.",
+    "Correct metabolic acidosis with sodium bicarbonate if bicarbonate is low.",
+    "Restrict dietary potassium and use potassium binders for persistent hyperkalaemia.",
+    "Refer for dialysis or kidney transplant assessment at stage 5 or symptomatic uremia."
    ],
    "t": [
     {
-     "a": "HbA1c",
-     "b": "High HbA1c predicts progression of diabetic nephropathy."
+     "a": "Blood pressure target",
+     "b": "Below 130 over 80 in most adults with chronic kidney disease and albuminuria."
     },
     {
-     "a": "Blood pressure",
-     "b": "Persistently high BP accelerates nephron loss."
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "Rising creatinine reflects worsening GFR."
+     "a": "ACE inhibitor or ARB",
+     "b": "Reduces proteinuria and slows progression; avoid in bilateral renal artery stenosis and pregnancy."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Early CKD is often silent. As it progresses, patients develop fatigue, anorexia, edema, hypertension, and uremic symptoms such as nausea and pruritus. Children may show growth retardation.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in chronic renal failure target blood pressure, proteinuria, anaemia, acidosis and hyperkalaemia. Dose adjustment is essential because kidney failure changes drug elimination.",
    "b": [
-    "Fatigue and weakness",
-    "Edema, especially ankles",
-    "Hypertension"
+    "ACE inhibitor: blocks angiotensin-converting enzyme, reducing angiotensin II and aldosterone; oral, variable absorption, renally eliminated; causes cough, hyperkalaemia, angioedema and acute kidney injury; contraindicated in pregnancy and bilateral renal artery stenosis; increases potassium with potassium-sparing diuretics; monitor creatinine, potassium and blood pressure.",
+    "Angiotensin receptor blocker: blocks angiotensin II type 1 receptor; oral, liver metabolism, renal or biliary elimination; causes dizziness, hyperkalaemia and angioedema; contraindicated in pregnancy; monitor renal function and potassium.",
+    "Iron: replaces iron stores for erythropoiesis; oral or intravenous, poorly absorbed orally, renally eliminated; causes constipation, nausea and infusion reactions; contraindicated in iron overload; monitor haemoglobin and iron studies.",
+    "Erythropoiesis-stimulating agent: stimulates bone marrow red cell production; injected subcutaneously or intravenously, protein-bound, eliminated by reticuloendothelial system; causes hypertension, thrombosis and pure red cell aplasia rarely; contraindicated in uncontrolled hypertension; monitor haemoglobin and blood pressure.",
+    "Sodium bicarbonate: neutralises acid by buffering hydrogen ions; oral, absorbed from gut, renally eliminated; causes bloating and sodium overload; caution in heart failure and hypertension; monitor bicarbonate and sodium.",
+    "Potassium binder: binds potassium in the gut to increase faecal loss; oral, not absorbed systemically; causes constipation and hypokalaemia; caution in bowel obstruction; monitor serum potassium."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Chronic renal failure means slow, lasting loss of kidney function from nephron destruction, causing fluid, electrolyte and waste buildup. It can become life-threatening when potassium rises or fluid overload affects the heart and lungs.",
+   "b": [
+    "Hyperkalaemia causes muscle weakness and fatal heart rhythm changes; treat as an emergency.",
+    "Metabolic acidosis leads to deep fast breathing, tiredness and bone disease.",
+    "Fluid overload causes raised jugular pressure, crackles in the lungs and leg swelling.",
+    "Uraemic pericarditis causes chest pain and a pericardial friction rub; it is a red flag.",
+    "Anaemia from low erythropoietin causes pallor, breathlessness and poor exercise tolerance.",
+    "Secondary hyperparathyroidism causes bone pain, itching and fractures."
    ],
    "t": [
-    {
-     "a": "Blood pressure",
-     "b": "Hypertension is both a cause and consequence of CKD."
-    },
     {
      "a": "Serum potassium",
-     "b": "High potassium can cause cardiac arrhythmias."
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Key tests assess kidney function, damage, and complications. When resources are limited, focus on creatinine, urinalysis, and basic electrolytes.",
-   "t": [
-    {
-     "a": "Serum creatinine",
-     "b": "Elevated creatinine indicates reduced GFR."
-    },
-    {
-     "a": "Urinalysis",
-     "b": "Proteinuria signals glomerular injury; hematuria suggests glomerulonephritis or obstruction."
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Hyperkalemia risks arrhythmia; hyperphosphatemia causes bone disease."
+     "b": "6.0 mmol/L or more is dangerous and needs urgent treatment."
     },
     {
      "a": "Serum bicarbonate",
-     "b": "Low bicarbonate reflects loss of acid excretion."
+     "b": "Low levels confirm metabolic acidosis."
     },
     {
-     "a": "Urine albumin/creatinine ratio",
-     "b": "Positive ratio confirms kidney damage."
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Normal size with no obstruction supports functional decline."
+     "a": "Pericardial friction rub",
+     "b": "A scratchy heart sound suggests uraemic pericarditis."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid decline in eGFR, uncontrolled hypertension, hyperkalemia, severe anemia, or signs of volume overload warrant urgent care. Complications include cardiovascular disease, bone disease, and electrolyte imbalance.",
+   "h": "Special groups",
+   "p": "Some groups need altered care because kidney failure affects pregnancy, growth, immunity and drug handling. Close monitoring prevents harm to mother, child and older patients.",
    "b": [
-    "Sudden eGFR drop",
-    "Severe hyperkalemia",
-    "Uncontrolled hypertension"
+    "Pregnancy raises the risk of pre-eclampsia, preterm birth and worsening kidney function.",
+    "Breastfeeding may be unsafe with some medicines; review each drug before feeding.",
+    "Newborns and children may show poor growth, feeding problems and delayed milestones.",
+    "Older people often have silent symptoms and more drug side effects.",
+    "Existing kidney or liver disease speeds progression and complicates dosing.",
+    "HIV increases kidney disease risk and needs coordinated antiretroviral and kidney care."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early detection and treatment of diabetes and hypertension slow nephron loss. Regular review detects complications before they become emergencies.",
+   "b": [
+    "Primary prevention: control blood pressure and blood sugar to prevent kidney injury.",
+    "Secondary prevention: test urine protein and eGFR regularly in people with diabetes or hypertension.",
+    "Tertiary prevention: treat anaemia, bone disease and acidosis to delay dialysis.",
+    "Vaccination: give influenza, pneumococcal and hepatitis B vaccines as advised.",
+    "Screening: check urine dipstick and blood creatinine in high-risk groups.",
+    "Public health: promote clean water, safe food and early treatment of infections."
    ],
    "t": [
     {
-     "a": "Serum potassium",
-     "b": "Potassium >6.5 mmol/L requires immediate treatment."
+     "a": "Urine dipstick protein",
+     "b": "Persistent protein suggests ongoing kidney damage."
     },
     {
-     "a": "Blood pressure",
-     "b": "Such levels risk stroke or heart failure."
+     "a": "eGFR",
+     "b": "Falling eGFR tracks progression and guides referral."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of kidney function",
-  "Severe hyperkalemia",
-  "Uncontrolled hypertension",
-  "Signs of volume overload (pulmonary edema)"
+  "Chest pain or severe shortness of breath",
+  "Confusion, drowsiness, or seizures",
+  "Reduced urine output with leg swelling",
+  "Nausea, vomiting, or persistent hiccups",
+  "Bleeding that does not stop",
+  "Palpitations or irregular heartbeat",
+  "Severe itching with skin nodules"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of CKD worldwide?",
-   "a": "Diabetes mellitus is the leading cause, followed by hypertension."
+   "q": "What is chronic renal failure?",
+   "a": "Gradual, irreversible loss of kidney function over months to years from nephron loss and scarring."
   },
   {
-   "q": "Can CKD be reversed?",
-   "a": "Early stages may be slowed or stabilized with treatment, but irreversible loss of nephrons cannot be reversed."
+   "q": "What are the common causes?",
+   "a": "Diabetes mellitus, hypertension, and glomerulonephritis."
   },
   {
-   "q": "Why does CKD cause anemia?",
-   "a": "Reduced erythropoietin production by damaged kidneys lowers red cell production."
+   "q": "How is it staged?",
+   "a": "By estimated glomerular filtration rate and albuminuria category."
   }
  ],
  "exam": [
-  "Explain how diabetic nephropathy leads to proteinuria and progressive loss of filtration capacity.",
-  "Describe the KDIGO staging system and its clinical implications for treatment decisions.",
-  "Outline the management steps for a patient with stage 4 CKD and hyperphosphatemia in a low‑resource setting."
+  "What distinguishes chronic renal failure from acute kidney injury? — Chronic renal failure shows irreversible nephron loss, small contracted kidneys, and polyuria; acute kidney injury is sudden, often reversible, with oliguria and normal or enlarged kidneys.",
+  "Which initial tests should be requested? — Serum creatinine, estimated glomerular filtration rate, urine albumin-creatinine ratio, full blood count, electrolytes, calcium, phosphate, and urine dipstick.",
+  "Why is estimated glomerular filtration rate used? — It estimates kidney function better than creatinine alone and guides staging and referral.",
+  "What does urine albumin-creatinine ratio show? — It quantifies albumin leakage and helps classify kidney damage and cardiovascular risk.",
+  "Which complication requires urgent treatment? — Hyperkalaemia because it can cause fatal cardiac arrhythmia.",
+  "Why avoid non-steroidal anti-inflammatory drugs? — They reduce renal blood flow and can worsen kidney function.",
+  "What does pericardial friction rub indicate? — Uraemic pericarditis, which may need urgent dialysis.",
+  "How is metabolic acidosis recognised? — Low bicarbonate with compensatory deep rapid breathing.",
+  "What does uraemic frost show? — White crystalline deposits on skin from severe urea accumulation.",
+  "Why manage blood pressure tightly? — To slow progression of nephron loss and reduce cardiovascular risk.",
+  "When should dialysis access be planned? — Before advanced kidney failure so a functioning access is ready when needed.",
+  "What does anaemia in chronic renal failure result from? — Reduced erythropoietin production by the failing kidneys."
+ ],
+ "mcqs": [
+  {
+   "q": "A 62-year-old man with long-standing hypertension has a rising serum creatinine over two years and urine output of four litres per day. Which mechanism best explains the polyuria in chronic renal failure?",
+   "o": [
+    "Increased proximal tubular reabsorption of sodium",
+    "Loss of concentrating ability from nephron destruction",
+    "Osmotic diuresis from hyperglycaemia",
+    "Excess aldosterone secretion",
+    "Reduced glomerular filtration with intact water reabsorption"
+   ],
+   "a": 1,
+   "e": "Progressive nephron loss reduces functioning tubules and impairs the medullary concentration gradient, so the kidneys cannot concentrate urine despite low GFR. Hyperglycaemia is not stated, aldosterone causes sodium retention rather than polyuria, and reduced GFR alone does not explain increased urine output."
+  },
+  {
+   "q": "A 58-year-old woman with chronic kidney disease has haemoglobin 82 g/L, mean corpuscular volume 84 fL, and reticulocyte count 1.0%. Which mechanism is the main cause of this anaemia?",
+   "o": [
+    "Iron deficiency from gastrointestinal blood loss",
+    "Reduced erythropoietin production by the kidney",
+    "Haemolysis from uraemic toxins",
+    "Folate deficiency from poor diet",
+    "Bone marrow suppression by uraemia"
+   ],
+   "a": 1,
+   "e": "Chronic kidney disease reduces renal erythropoietin production, causing normocytic normochromic anaemia with a low reticulocyte response. Iron or folate deficiency would change red cell indices, haemolysis is not the main mechanism, and uraemia mainly suppresses marrow less directly than erythropoietin deficiency."
+  },
+  {
+   "q": "A patient with chronic renal failure has serum potassium 6.8 mmol/L and ECG shows tall peaked T waves. Which investigation is most important to confirm the diagnosis before treatment?",
+   "o": [
+    "Arterial blood gas",
+    "Repeat serum potassium measurement",
+    "24-hour urine collection",
+    "Serum creatinine",
+    "Serum bicarbonate"
+   ],
+   "a": 1,
+   "e": "A repeat potassium confirms true hyperkalaemia and excludes pseudohyperkalaemia from haemolysis or delayed processing, especially when treatment will be started. ECG already supports the diagnosis, but the potassium value must be verified before urgent therapy."
+  },
+  {
+   "q": "A 70-year-old man with chronic kidney disease has blood urea nitrogen 22 mmol/L and serum creatinine 450 micromol/L. Which statement best interprets these findings?",
+   "o": [
+    "The creatinine is more specific for renal function than urea",
+    "Urea is more reliable than creatinine in chronic kidney disease",
+    "Both values indicate acute kidney injury rather than chronic disease",
+    "The urea-to-creatinine ratio diagnoses the cause",
+    "Creatinine rises only after glomerular filtration has fallen by half"
+   ],
+   "a": 0,
+   "e": "Serum creatinine is less affected by diet, hydration, and catabolism than urea, so it is a more specific marker of glomerular filtration. Urea can rise from dehydration or high protein intake. A single pair of values does not distinguish acute from chronic injury or identify the cause."
+  },
+  {
+   "q": "A 50-year-old woman with chronic renal failure has blood pressure 170/100 mmHg, ankle oedema, and serum albumin 25 g/L. Which mechanism best explains the oedema?",
+   "o": [
+    "Increased sodium and water retention from reduced glomerular filtration",
+    "Increased capillary permeability from uraemia",
+    "Reduced plasma oncotic pressure from albumin loss alone",
+    "Increased antidiuretic hormone secretion",
+    "Renal vein thrombosis"
+   ],
+   "a": 0,
+   "e": "Reduced nephron mass decreases sodium and water excretion, causing extracellular fluid expansion and oedema. Low albumin may contribute but is not the main mechanism in typical chronic renal failure. Capillary permeability, antidiuretic hormone, and renal vein thrombosis are not the standard explanation."
+  },
+  {
+   "q": "A 65-year-old man with chronic kidney disease has serum calcium 2.1 mmol/L, phosphate 1.9 mmol/L, and parathyroid hormone 85 pmol/L. Which mechanism explains the bone disease?",
+   "o": [
+    "Phosphate retention causes secondary hyperparathyroidism and bone resorption",
+    "Calcium intake is excessive",
+    "Parathyroid hormone is suppressed by kidney failure",
+    "Vitamin D is overactivated by the kidney",
+    "Phosphate is lost excessively in urine"
+   ],
+   "a": 0,
+   "e": "Reduced phosphate excretion raises serum phosphate, lowers ionised calcium, and stimulates parathyroid hormone, leading to bone resorption. Kidney failure reduces active vitamin D, it does not overactivate it, and phosphate retention rather than loss occurs."
+  },
+  {
+   "q": "A 68-year-old man with chronic renal failure has serum potassium 6.8 mmol/L with peaked T waves on ECG. What is the most appropriate immediate management?",
+   "o": [
+    "Intravenous calcium gluconate",
+    "Oral sodium bicarbonate",
+    "Oral potassium-binding resin",
+    "Intravenous insulin and glucose",
+    "Dialysis catheter insertion"
+   ],
+   "a": 0,
+   "e": "Calcium stabilises the cardiac membrane immediately against hyperkalaemic arrhythmia. Insulin and glucose shift potassium intracellularly but act more slowly. Potassium binders remove potassium over hours. Dialysis is definitive but not the first seconds of treatment."
+  },
+  {
+   "q": "A patient with chronic renal failure develops hypertension and fluid overload. Which drug class is generally avoided unless hyperkalaemia is absent and renal function is stable?",
+   "o": [
+    "Loop diuretic",
+    "Thiazide diuretic",
+    "ACE inhibitor",
+    "Beta blocker",
+    "Calcium channel blocker"
+   ],
+   "a": 2,
+   "e": "ACE inhibitors can raise potassium and acutely reduce glomerular filtration in advanced chronic renal failure. Loop diuretics treat volume overload. Beta blockers and calcium channel blockers are safer antihypertensive options when appropriately monitored."
+  },
+  {
+   "q": "A 10-year-old child with chronic renal failure has poor growth, pallor and bone pain. Which complication is most directly responsible for the bone pain?",
+   "o": [
+    "Hyperkalaemia",
+    "Metabolic acidosis",
+    "Renal osteodystrophy",
+    "Anaemia",
+    "Hypertension"
+   ],
+   "a": 2,
+   "e": "Renal osteodystrophy results from disturbed calcium, phosphate and parathyroid hormone balance and causes bone pain and deformity. Anaemia causes pallor and fatigue. Hyperkalaemia and acidosis do not directly cause bone pain."
+  },
+  {
+   "q": "A pregnant woman with chronic renal failure presents with worsening hypertension and proteinuria. Which maternal risk is most increased?",
+   "o": [
+    "Gestational diabetes",
+    "Pre-eclampsia",
+    "Placenta praevia",
+    "Oligohydramnios",
+    "Post-term pregnancy"
+   ],
+   "a": 1,
+   "e": "Chronic renal failure and hypertension markedly increase the risk of pre-eclampsia. Placenta praevia, oligohydramnios and post-term pregnancy are not characteristic complications of renal disease."
+  },
+  {
+   "q": "A patient with chronic renal failure has white-yellow painless nodules on the ear helix and fingers. What do these nodules represent?",
+   "o": [
+    "Uraemic frost",
+    "Calcium deposits",
+    "Gouty tophi",
+    "Rheumatoid nodules",
+    "Xanthelasma"
+   ],
+   "a": 1,
+   "e": "These are cutaneous calcium deposits from secondary hyperparathyroidism and calcium-phosphate imbalance in chronic renal failure. Uraemic frost is a powdery urea residue on skin. Gouty tophi are urate deposits and are usually painful or joint-related."
+  },
+  {
+   "q": "A 60-year-old with chronic renal failure has persistent nausea, pericardial effusion and urea 28 mmol/L. Which indication most strongly supports starting dialysis?",
+   "o": [
+    "Mild anaemia",
+    "Hypertension alone",
+    "Uraemic pericarditis",
+    "Hypercalcaemia",
+    "Proteinuria"
+   ],
+   "a": 2,
+   "e": "Uraemic pericarditis is a serious uraemic complication and an accepted indication for dialysis. Hypertension, anaemia and proteinuria are managed medically unless complicated. Hypercalcaemia is not typical in chronic renal failure."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define chronic renal failure and list three common causes.",
+   "marks": 5,
+   "answer": "Chronic renal failure is progressive, irreversible loss of nephrons and kidney function over months to years. Common causes are glomerulonephritis, diabetes mellitus, and hypertension. (5 marks)"
+  },
+  {
+   "q": "Why does chronic renal failure commonly cause polyuria rather than oliguria?",
+   "marks": 5,
+   "answer": "Remaining nephrons cannot concentrate urine, so the kidneys excrete large volumes of dilute fluid. This contrasts with acute renal failure, where oliguria is typical. (5 marks)"
+  },
+  {
+   "q": "Name four clinical features of uraemia.",
+   "marks": 5,
+   "answer": "Fatigue, nausea, anorexia, pruritus, breathlessness from fluid overload, and pericarditis may occur. (5 marks)"
+  },
+  {
+   "q": "List four complications of chronic renal failure.",
+   "marks": 5,
+   "answer": "Hyperkalaemia, metabolic acidosis, anaemia, bone disease, fluid overload, hypertension, and pericarditis. (5 marks)"
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss chronic renal failure under causes, pathophysiology, clinical features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** The main causes are diabetes mellitus, hypertension, and glomerulonephritis. Other causes include recurrent pyelonephritis and obstructive uropathy. **Pathophysiology (4 marks)** Irreversible sclerosis destroys nephrons over months to years. Remaining nephrons hyperfilter and cannot concentrate urine, causing polyuria. As glomerular filtration falls, urea, creatinine, acid, and potassium accumulate. **Clinical features (4 marks)** Features include fatigue, anorexia, nausea, pruritus, weight loss, oedema, hypertension, breathlessness, and uraemic pericarditis. Neurological features may include confusion and peripheral neuropathy. **Investigations (4 marks)** Tests include serum urea and creatinine, estimated glomerular filtration rate, urinalysis, urine protein, haemoglobin, calcium, phosphate, bicarbonate, potassium, and renal ultrasound showing small echogenic kidneys. **Management (2 marks)** Manage the underlying cause, control blood pressure, restrict salt and protein as appropriate, treat anaemia and bone disease, correct acidosis and hyperkalaemia, and use dialysis or transplantation for advanced disease. **Complications (2 marks)** Complications include hyperkalaemia, metabolic acidosis, anaemia, renal bone disease, hypertension, fluid overload, cardiovascular disease, and uraemic pericarditis."
+  },
+  {
+   "q": "Describe the clinical assessment, investigation, and initial management of a patient with suspected chronic renal failure in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Assessment (5 marks)** Take a history for diabetes, hypertension, urinary symptoms, and drug exposure. Examine for oedema, hypertension, pallor, pericardial rub, and signs of fluid overload. Note that chronic kidney disease is usually not painful. **Investigations (5 measures)** Check serum urea and creatinine, estimated glomerular filtration rate, urine dipstick for protein and blood, urine protein quantification, haemoglobin, potassium, bicarbonate, calcium, phosphate, and renal ultrasound. **Initial management (5 marks)** Treat the underlying cause, control blood pressure, advise dietary salt and protein modification, treat hyperkalaemia and acidosis, manage anaemia, and avoid nephrotoxic drugs. Arrange dialysis access when indicated. **Escalation (5 marks)** Admit for severe hypertension, symptomatic hyperkalaemia, severe acidosis, fluid overload with pulmonary oedema, uraemic pericarditis, or refractory complications, and arrange dialysis where available."
+  }
  ],
  "related": [
+  "Acute kidney injury",
   "Diabetic nephropathy",
   "Hypertensive nephrosclerosis",
   "Glomerulonephritis",
-  "Acute kidney injury",
-  "Dialysis",
-  "Anemia of chronic disease",
-  "Mineral bone disorder",
-  "Electrolyte disturbances"
+  "Hyperkalaemia",
+  "Metabolic acidosis",
+  "Renal anaemia",
+  "Chronic kidney disease mineral bone disorder"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

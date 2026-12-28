@@ -1,177 +1,557 @@
 {
  "medical": true,
+ "clinicalScope": "Acute life-threatening metabolic derangement in diabetes mellitus",
+ "title": "Diabetic Ketoacidosis",
  "subject": "Medicine",
- "summary": "Diabetic ketoacidosis is an acute, life‑threatening complication of insulin deficiency that produces hyperglycaemia, metabolic acidosis and ketonuria. Rapid recognition and treatment with fluids, insulin and electrolytes saves lives.",
- "aka": [],
+ "summary": "DKA is a severe metabolic crisis where the body burns fat for fuel, producing acidic waste that makes the blood dangerously acidic. It happens when diabetes is out of control, leading to dangerously high blood sugar and dangerous chemical imbalances.",
+ "aka": [
+  "Diabetic Coma",
+  "Ketoacidosis"
+ ],
+ "glance": [
+  {
+   "a": "Key signs",
+   "b": "Hyperglycaemia, ketonuria, anion-gap acidosis, Kussmaul breathing"
+  },
+  {
+   "a": "Diagnosis",
+   "b": "Ketones + acidosis + hyperglycaemia or euglycaemic DKA"
+  },
+  {
+   "a": "First-line",
+   "b": "IV fluids then insulin, with potassium replacement"
+  },
+  {
+   "a": "Risk",
+   "b": "Infection, missed insulin, new-onset type 1 diabetes"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "DKA is defined by hyperglycaemia (>200 mg/dL), metabolic acidosis (pH <7.3 or bicarbonate <15 mmol/L) and ketonemia/ketonuria. The presence of anion gap >12 mmol/L supports the diagnosis.",
+   "h": "Definition and classification",
+   "p": "DKA is a metabolic emergency characterised by hyperglycaemia, metabolic acidosis with an elevated anion gap, and ketonaemia or ketonuria. It is classified by severity based on serum bicarbonate and pH levels.",
    "b": [
-    "Hyperglycaemia >200 mg/dL",
-    "pH <7.3 or HCO3 <15 mmol/L",
-    "Anion gap >12 mmol/L",
-    "Positive ketones"
+    "DKA is defined by hyperglycaemia, anion-gap acidosis, and ketonuria or ketonaemia.",
+    "It is a life-threatening complication of both type 1 and type 2 diabetes.",
+    "Severity is graded by serum bicarbonate and pH levels.",
+    "Euglycaemic DKA occurs when glucose is normal or low despite the other features.",
+    "It is a distinct clinical entity from hyperosmolar hyperglycaemic state."
    ],
    "t": [
     {
-     "a": "Serum glucose",
-     "b": ">200 mg/dL indicates significant hyperglycaemia"
+     "a": "pH",
+     "b": "pH < 7.30 indicates severe DKA"
     },
     {
-     "a": "Arterial blood gas",
-     "b": "pH <7.3 and HCO3 <15 mmol/L"
+     "a": "Bicarbonate",
+     "b": "Bicarbonate < 15 mmol/L indicates severe DKA"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "DKA is a common acute complication of diabetes, with a higher incidence in type 1 diabetes. In East Africa, it is a frequent cause of admission in diabetic patients, often triggered by infections.",
+   "b": [
+    "DKA is most common in type 1 diabetes, but also occurs in type 2.",
+    "In Kenya and East Africa, it is a leading cause of diabetic emergencies.",
+    "Infections like pneumonia, UTI, and malaria are common precipitants.",
+    "New-onset type 1 diabetes often presents initially with DKA.",
+    "The incidence is higher in low-resource settings due to delayed presentation."
+   ],
+   "t": [
+    {
+     "a": "Precipitant",
+     "b": "Infection is the most common precipitant in this region"
+    }
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "Insulin regulates glucose uptake and inhibits lipolysis, while glucagon promotes glycogenolysis and gluconeogenesis. In DKA, insulin deficiency and relative glucagon excess drive lipolysis, producing free fatty acids that are converted to ketones.",
+   "b": [
+    "Insulin normally promotes glucose uptake into cells and inhibits lipolysis.",
+    "Glucagon stimulates glycogenolysis and gluconeogenesis, raising blood glucose.",
+    "In DKA, insulin deficiency and glucagon excess create a catabolic state.",
+    "Lipolysis releases free fatty acids, which are converted to ketone bodies.",
+    "Ketones (acetoacetate, beta-hydroxybutyrate) lower blood pH, causing acidosis."
+   ],
+   "t": [
+    {
+     "a": "Insulin",
+     "b": "Deficiency is the primary driver of DKA pathophysiology"
     },
     {
-     "a": "Serum electrolytes",
-     "b": "AG >12 mmol/L suggests ketoacidosis"
+     "a": "Glucagon",
+     "b": "Relative excess relative to insulin drives ketogenesis"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "DKA is precipitated by factors that increase insulin demand or decrease insulin availability. Common triggers include infections, missed insulin doses, and new-onset diabetes. Certain medications and physiological stressors also contribute to its development.",
+   "b": [
+    "Infections are the most common precipitant in East Africa.",
+    "Missed or inadequate insulin doses are frequent causes in type 2 diabetes.",
+    "New-onset type 1 diabetes often presents with DKA.",
+    "Steroid use can precipitate DKA in both type 1 and type 2 diabetes.",
+    "Physiological stress like trauma, MI, or surgery increases insulin requirements."
+   ],
+   "t": [
+    {
+     "a": "Precipitant",
+     "b": "Infection is the most common precipitant in this region"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Insulin deficiency or resistance causes cells to starve despite high blood glucose. The body breaks down fat into ketones, making the blood acidic and causing dehydration and rapid breathing.",
+   "b": [
+    "Insulin falls or becomes ineffective, so glucose cannot enter cells and blood glucose rises.",
+    "High glucose spills into urine, pulling water out and causing dehydration and thirst.",
+    "Low insulin activates lipolysis, releasing free fatty acids from adipose tissue.",
+    "Liver converts fatty acids into ketone bodies, producing metabolic acidosis.",
+    "Acidosis triggers deep rapid breathing to blow off carbon dioxide.",
+    "Dehydration and acidosis cause nausea, vomiting, weakness and confusion."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "No single gross organ change defines DKA; the main findings are systemic dehydration and metabolic disturbance. Microscopy shows cellular dehydration and ketone accumulation.",
+   "b": [
+    "Brain cells shrink from water shifting out as blood osmolality rises.",
+    "Kidneys show tubular injury from severe dehydration and reduced perfusion.",
+    "Fat cells show breakdown products released into the circulation.",
+    "Liver cells show increased ketone production from fatty acid metabolism.",
+    "Lungs show no structural change but drive rapid deep breathing.",
+    "Pancreas may show beta-cell loss in type 1 diabetes."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients feel very thirsty, pass large volumes of urine, and breathe deeply and rapidly. They may vomit, become weak, and progress to confusion or coma.",
+   "b": [
+    "Polyuria and polydipsia from osmotic diuresis due to high blood glucose.",
+    "Nausea and vomiting from metabolic acidosis and dehydration.",
+    "Deep, rapid breathing known as Kussmaul respiration to compensate for acidosis.",
+    "Fruity acetone smell on breath from ketone excretion.",
+    "Dry mouth, reduced skin turgor and sunken eyes from fluid loss.",
+    "Altered consciousness ranging from drowsiness to coma in severe cases."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about missed insulin, infection, new diabetes symptoms, and steroid use. Examine hydration, breathing, consciousness, and look for infection sources.",
+   "b": [
+    "Confirm known diabetes, insulin omission, recent illness, or new weight loss and thirst.",
+    "Check pulse for tachycardia from dehydration and blood pressure for hypotension.",
+    "Assess breathing rate, depth and any fruity acetone odour on the breath.",
+    "Examine mucous membranes, skin turgor, capillary refill and peripheral perfusion.",
+    "Measure conscious level using a standard scale such as Glasgow Coma Scale.",
+    "Search for infection including chest, urinary tract, skin and soft tissues."
+   ],
+   "t": [
+    {
+     "a": "Blood glucose",
+     "b": "Confirms hyperglycaemia; euglycaemic DKA is possible but less common."
     },
     {
-     "a": "Urine ketones",
-     "b": "Positive ketones confirm ketosis"
+     "a": "Ketones in blood or urine",
+     "b": "Confirms ketoacidosis when present with acidosis."
+    },
+    {
+     "a": "Arterial or venous blood gas",
+     "b": "Shows low pH and low bicarbonate with raised anion gap."
+    },
+    {
+     "a": "Urea and electrolytes",
+     "b": "Detects potassium changes, renal impairment and dehydration."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Plain language: blood and urine tests show whether sugar is high, the blood is acidic, and ketones are present. Medical framing: DKA is diagnosed by hyperglycaemia, ketonaemia or ketonuria, and raised anion-gap metabolic acidosis.",
+   "b": [
+    "Blood glucose: answers if sugar is high; 250 or more supports DKA, though lower values can occur in euglycaemic DKA.",
+    "Serum ketones or urine ketones: answers if ketosis is present; positive beta-hydroxybutyrate or moderate to large urine ketones confirms.",
+    "Venous pH and bicarbonate: answers if acidosis exists; pH below 7.30 and bicarbonate below 18 indicate metabolic acidosis.",
+    "Anion gap: answers if unmeasured acids are present; 12 or more indicates raised anion-gap acidosis.",
+    "Urea and creatinine: answers if kidney injury or dehydration is present; rising values suggest prerenal azotaemia.",
+    "Potassium: answers if electrolyte disturbance exists; total body potassium is often low even when serum potassium is normal or high."
+   ],
+   "t": [
+    {
+     "a": "Blood glucose",
+     "b": "250 or more supports DKA; lower values may occur in euglycaemic DKA."
+    },
+    {
+     "a": "Serum or urine ketones",
+     "b": "Positive beta-hydroxybutyrate or moderate to large urine ketones confirms ketosis."
+    },
+    {
+     "a": "Venous pH and bicarbonate",
+     "b": "pH below 7.30 and bicarbonate below 18 indicate metabolic acidosis."
+    },
+    {
+     "a": "Anion gap",
+     "b": "12 or more indicates raised anion-gap metabolic acidosis."
+    },
+    {
+     "a": "Urea and creatinine",
+     "b": "Rising values suggest dehydration or prerenal kidney injury."
+    },
+    {
+     "a": "Potassium",
+     "b": "Serum level may be normal or high despite total body potassium depletion."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Plain language: other illnesses can also cause vomiting, fast breathing, abdominal pain, and confusion, so tests are needed to tell them apart. Medical framing: exclude other causes of raised anion-gap acidosis and hyperglycaemia before confirming DKA.",
+   "b": [
+    "Hyperosmolar hyperglycaemic state: very high glucose, minimal ketones, no significant acidosis, marked dehydration and altered consciousness.",
+    "Lactic acidosis: raised lactate, low bicarbonate, often sepsis or shock, with little or no ketosis.",
+    "Alcoholic ketoacidosis: ketosis and acidosis with low or normal glucose, usually after poor intake and alcohol use.",
+    "Starvation ketosis: mild ketosis, normal glucose, no significant acidosis.",
+    "Renal failure: high urea and creatinine, metabolic acidosis, usually without marked ketosis or hyperglycaemia."
+   ],
+   "t": [
+    {
+     "a": "Hyperosmolar hyperglycaemic state",
+     "b": "Glucose very high, ketones minimal, pH normal, severe dehydration."
+    },
+    {
+     "a": "Lactic acidosis",
+     "b": "Lactate high, ketones low or absent, often sepsis or shock."
+    },
+    {
+     "a": "Alcoholic ketoacidosis",
+     "b": "Glucose low or normal, ketones high, history of alcohol use and poor intake."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The American Diabetes Association stages DKA into mild, moderate and severe based on pH, bicarbonate and mental status. Severe DKA (pH <7.0) carries the highest mortality.",
+   "p": "Plain language: doctors grade DKA by how acidic the blood is and how unwell the patient looks to decide how quickly to treat. Medical framing: severity is classified by venous pH, bicarbonate, ketone level, and clinical signs such as consciousness and blood pressure.",
    "b": [
-    "Mild: pH 7.1‑7.3, HCO3 10‑15 mmol/L",
-    "Moderate: pH 7.0‑7.1, HCO3 5‑10 mmol/L",
-    "Severe: pH <7.0, HCO3 <5 mmol/L"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The leading trigger is insulin omission. Infections, especially urinary tract or pneumonia, are common precipitants. In low‑resource settings, malaria, TB, HIV and herbal remedies can also precipitate DKA.",
-   "b": [
-    "Insulin omission",
-    "Infection (UTI, pneumonia)",
-    "Malaria",
-    "Herbal remedies"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often report nausea, vomiting, abdominal pain and deep, rapid breathing (Kussmaul). They may appear dehydrated, tachycardic and confused.",
-   "b": [
-    "Nausea/vomiting",
-    "Abdominal pain",
-    "Kussmaul respirations",
-    "Dehydration",
-    "Tachycardia",
-    "Altered mental status"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Baseline labs guide therapy and identify complications. If a test is unavailable, clinical judgment and bedside assessment guide management.",
-   "t": [
-    {
-     "a": "Serum electrolytes",
-     "b": "Low potassium may worsen arrhythmias; high sodium indicates dehydration"
-    },
-    {
-     "a": "Serum osmolality",
-     "b": "Osmolality >320 mOsm/kg suggests significant fluid loss"
-    },
-    {
-     "a": "Urine ketones",
-     "b": "Positive indicates ongoing ketogenesis"
-    },
-    {
-     "a": "Blood glucose",
-     "b": "High glucose requires insulin infusion"
-    },
-    {
-     "a": "Serum creatinine",
-     "b": "Elevated creatinine may limit fluid choice"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Severe hypoglycaemia, hyperkalaemia, cerebral oedema, arrhythmias, and shock are life‑threatening complications that require immediate attention.",
-   "b": [
-    "Hypoglycaemia (glucose <70 mg/dL)",
-    "Hyperkalaemia (>5.5 mmol/L)",
-    "Cerebral oedema",
-    "Arrhythmias"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the precipitating cause, rehydrate with isotonic saline, start continuous insulin infusion, and correct electrolytes, especially potassium. Monitor glucose, ketones, electrolytes and acid–base status closely.",
-   "b": [
-    "Treat infection or other trigger"
+    "Mild: pH 7.25 or more, bicarbonate 15 to 18, alert patient, usually no hypotension.",
+    "Moderate: pH 7.00 to 7.24, bicarbonate 10 to 14, may have vomiting and dehydration.",
+    "Severe: pH below 7.00, bicarbonate below 10, reduced consciousness, shock, or low blood pressure.",
+    "Monitoring: check consciousness, pulse, blood pressure, urine output, and potassium frequently during treatment."
    ],
    "t": [
     {
-     "a": "Isotonic saline",
-     "b": "Start 1–2 L over 1–2 h, then adjust based on urine output"
+     "a": "Mild DKA",
+     "b": "pH 7.25 or more, bicarbonate 15 to 18, alert."
     },
     {
-     "a": "Insulin infusion",
-     "b": "Start 0.1 U/kg/h, adjust to keep glucose 200‑250 mg/dL"
+     "a": "Moderate DKA",
+     "b": "pH 7.00 to 7.24, bicarbonate 10 to 14, vomiting or dehydration."
+    },
+    {
+     "a": "Severe DKA",
+     "b": "pH below 7.00, bicarbonate below 10, shock or reduced consciousness."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "After resolution, transition to subcutaneous insulin, educate on sick‑day rules, and monitor for hypoglycaemia. Regular follow‑up reduces recurrence.",
+   "h": "First steps in an emergency",
+   "p": "Plain language: start fluids quickly, check sugar and potassium, and begin insulin while watching the patient closely. Medical framing: DKA is an emergency; begin fluid resuscitation, insulin infusion, and potassium replacement guided by serial laboratory checks.",
    "b": [
-    "Re‑initiate basal insulin"
+    "Airway, breathing, circulation: assess and support immediately; look for Kussmaul breathing and dehydration.",
+    "Intravenous access: insert two large-bore cannulae and send blood for glucose, ketones, electrolytes, urea, creatinine, and blood gas.",
+    "Fluid resuscitation: start isotonic saline to restore circulation and improve kidney perfusion.",
+    "Insulin: begin intravenous insulin at a fixed rate after fluids are started; do not delay insulin while waiting for potassium results.",
+    "Potassium: replace potassium if serum level is low or low-normal; hold replacement if potassium is high until it falls.",
+    "Monitoring: check glucose and electrolytes hourly or as local protocol allows; adjust fluids and insulin according to response."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Hyperosmolar hyperglycaemic state (HHS) and lactic acidosis share hyperglycaemia but lack significant ketosis and have different fluid needs.",
+   "h": "Management, step by step",
+   "p": "Diabetic ketoacidosis is an acute, life-threatening complication of diabetes with high blood glucose, ketones and acidosis. Start fluids first, then insulin, and monitor potassium closely because insulin moves potassium into cells.",
    "b": [
-    "Lactic acidosis"
+    "Check airway, breathing, circulation and consciousness; insert two large-bore cannulae and send urgent blood tests including glucose, ketones, electrolytes and blood gas.",
+    "Start intravenous normal saline to restore circulating volume and improve renal perfusion before giving insulin.",
+    "Begin fixed-rate intravenous insulin after fluids have started; continue until ketones clear and acidosis resolves.",
+    "Measure potassium before insulin and replace if low or high; insulin drives potassium into cells and can cause dangerous hypokalaemia.",
+    "Check capillary blood glucose and electrolytes hourly; reduce insulin rate when glucose falls to around 14 mmol/L and add glucose-containing fluid.",
+    "Treat the precipitating cause such as infection, missed insulin or myocardial infarction; involve senior staff early for intensive care or high-dependency care."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Serum ketones may be falsely low if the patient has been on insulin for a short period; urine ketones can be negative early in DKA.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Intravenous insulin and normal saline are the main treatments; potassium replacement is guided by serial measurements. No doses are listed here because regimens vary by local protocol and patient weight.",
    "b": [
-    "Early insulin use"
+    "Short-acting intravenous insulin: mechanism is binding insulin receptors to increase cellular glucose uptake and suppress lipolysis and ketogenesis.",
+    "Pharmacokinetics: given intravenously for immediate effect; metabolised mainly in liver and kidneys; half-life is short, so infusion must be continuous.",
+    "Adverse effects: hypoglycaemia and hypokalaemia from intracellular potassium shift; local site reactions are rare with intravenous use.",
+    "Contraindications: hypoglycaemia and untreated severe hypokalaemia; do not start insulin before potassium is known and corrected if needed.",
+    "Interactions: potassium-losing drugs and beta-blockers may mask hypoglycaemia; thiazides and steroids can worsen hyperglycaemia and hypokalaemia.",
+    "Monitor capillary glucose hourly, serum potassium at least every two hours initially, and venous ketones and pH until acidosis resolves."
+   ],
+   "t": [
+    {
+     "a": "Normal saline",
+     "b": "Isotonic crystalloid that expands extracellular volume; eliminated renally; monitor for fluid overload and hyperchloraemic acidosis."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "DKA can cause cerebral oedema, especially in children, and dangerous heart rhythm disturbances from potassium shifts. Recognise deterioration early and escalate to senior or intensive care.",
+   "b": [
+    "Cerebral oedema: headache, falling consciousness, slow heart rate, rising blood pressure or abnormal breathing during treatment; reduce fluid rate and call for urgent help.",
+    "Hypokalaemia: muscle weakness, paralysis or ECG changes such as flattened T waves, ST depression or prominent U waves; check ECG and replace potassium.",
+    "Hyperglycaemic hyperosmolar state: extreme dehydration, very high glucose and altered consciousness without significant ketosis; manage with cautious fluids and senior input.",
+    "Infection as trigger: fever, new pain, confusion or rising white cells; obtain cultures and start antibiotics after senior review.",
+    "Acute kidney injury: falling urine output or rising creatinine; review fluid balance and avoid nephrotoxic drugs.",
+    "Red flags: GCS falling, oxygen saturation dropping, persistent vomiting, severe abdominal pain, shock or ECG changes; escalate immediately."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, children and older people need modified thresholds and closer monitoring. Kidney or liver disease and HIV change fluid choices and infection risk.",
+   "b": [
+    "Pregnancy: DKA can harm the fetus even with mild maternal acidosis; involve obstetrics early and monitor fetal heart rate.",
+    "Breastfeeding: continue if mother is stable and able to feed; insulin is compatible with breastfeeding.",
+    "Newborns and children: higher risk of cerebral oedema; use weight-based fluid and insulin plans and check neurological status hourly.",
+    "Older people: may present with confusion rather than classic symptoms; watch for occult infection, heart failure and fluid overload.",
+    "Kidney disease: reduced potassium excretion increases hyperkalaemia risk despite insulin; adjust fluids and replacement carefully.",
+    "Liver disease: impaired glucose production raises hypoglycaemia risk; check coagulation and manage variceal bleeding risk if present.",
+    "HIV: higher risk of tuberculosis and other infections that precipitate DKA; review antiretrovirals and test for opportunistic infection."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe dehydration, altered consciousness, persistent vomiting, chest pain, severe abdominal pain, or any sign of shock"
+  "Vomiting that prevents fluids",
+  "Deep fast breathing",
+  "Confusion or reduced consciousness",
+  "Blood glucose 250 or more with ketones",
+  "Unable to keep fluids down"
  ],
  "faq": [
   {
-   "q": "Can DKA occur in type 2 diabetes?",
-   "a": "Yes, especially in new‑onset type 2 or in severe stress situations."
+   "q": "What is diabetic ketoacidosis?",
+   "a": "A life-threatening diabetes complication with high blood glucose, ketones and acid in the blood."
   },
   {
-   "q": "What is the first step in treatment?",
-   "a": "Restore volume with isotonic saline before starting insulin."
+   "q": "What are early warning signs?",
+   "a": "Thirst, passing urine often, nausea, vomiting, abdominal pain and fruity breath."
   },
   {
-   "q": "Why is potassium monitored closely?",
-   "a": "Insulin drives potassium into cells, risking hypokalaemia and cardiac arrhythmias."
+   "q": "Can type 2 diabetes cause DKA?",
+   "a": "Yes, though it is more common in type 1 diabetes."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for DKA and why each is important.",
-  "Describe the step‑by‑step management of a patient presenting with DKA in a low‑resource setting.",
-  "Identify two common precipitating infections in tropical regions that can trigger DKA."
+  "What is the first treatment priority in DKA? — Start intravenous fluid resuscitation with normal saline before insulin.",
+  "Why is potassium checked before insulin? — Insulin drives potassium into cells and can cause dangerous hypokalaemia.",
+  "What distinguishes DKA from hyperosmolar hyperglycaemic state? — DKA has ketonaemia or ketonuria and acidosis; HHS has very high glucose with little or no ketones.",
+  "What breathing pattern suggests severe acidosis? — Deep, rapid breathing known as Kussmaul respiration.",
+  "When is bicarbonate considered? — Only in severe life-threatening acidosis after expert advice; not routine.",
+  "What is euglycaemic DKA? — DKA with blood glucose below 250, still with ketones and acidosis.",
+  "Which infection should be sought in East Africa? — Malaria, pneumonia, urinary tract infection and tuberculosis as common triggers.",
+  "Why avoid rapid fluid overload in children? — Risk of cerebral oedema during rehydration.",
+  "What confirms ketosis at the bedside? — Blood beta-hydroxybutyrate or urine ketone testing.",
+  "What is the target for insulin infusion? — Blood glucose falling steadily until ketones clear and acidosis resolves."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with type 1 diabetes presents with vomiting, abdominal pain, deep rapid breathing, and fruity breath. Blood glucose is 250 or more, ketones are present in blood, and arterial pH is below 7.3. Which diagnosis best fits?",
+   "o": [
+    "Hyperosmolar hyperglycaemic state",
+    "Diabetic ketoacidosis",
+    "Lactic acidosis",
+    "Uraemic acidosis",
+    "Alcoholic ketoacidosis"
+   ],
+   "a": 1,
+   "e": "Hyperglycaemia, ketonaemia, acidosis and Kussmaul breathing define diabetic ketoacidosis. Hyperosmolar state has little or no ketosis and much higher glucose. Lactic acidosis lacks ketosis and marked hyperglycaemia. Uraemic acidosis lacks ketosis. Alcoholic ketoacidosis usually has low or normal glucose."
+  },
+  {
+   "q": "Which mechanism best explains ketoacidosis in insulin deficiency?",
+   "o": [
+    "Increased peripheral glucose uptake",
+    "Suppressed lipolysis and ketogenesis",
+    "Unopposed lipolysis with hepatic ketogenesis",
+    "Renal bicarbonate overproduction",
+    "Increased hepatic glycogen synthesis"
+   ],
+   "a": 2,
+   "e": "Insulin deficiency raises counter-regulatory hormones, driving lipolysis and hepatic conversion of free fatty acids to ketone bodies, causing acidosis. Glucose uptake falls, not rises. Lipolysis increases, not suppresses. Bicarbonate is not overproduced by kidneys. Glycogen synthesis falls."
+  },
+  {
+   "q": "A patient with DKA has serum potassium 5.2 before insulin. What is the expected effect of starting intravenous insulin on serum potassium?",
+   "o": [
+    "No change",
+    "Rise further",
+    "Fall as potassium moves into cells",
+    "Fall only if bicarbonate is given",
+    "Rise then fall immediately"
+   ],
+   "a": 2,
+   "e": "Insulin drives potassium from extracellular fluid into cells, lowering serum potassium even when total body potassium is depleted. Bicarbonate is not required for this shift. Levels do not rise or remain unchanged."
+  },
+  {
+   "q": "Which investigation result is required to diagnose DKA?",
+   "o": [
+    "Serum sodium below 135",
+    "Ketonaemia or ketonuria with acidosis",
+    "Serum creatinine above 200",
+    "Serum amylase above 100",
+    "Urinary glucose alone"
+   ],
+   "a": 1,
+   "e": "DKA requires hyperglycaemia or euglycaemic presentation plus ketonaemia or ketonuria and acidosis. Sodium, creatinine and amylase are not diagnostic. Urinary glucose alone does not establish acidosis or ketosis."
+  },
+  {
+   "q": "A patient with DKA has anion gap 22, bicarbonate 14, and pH 7.25. How should this acid-base disturbance be classified?",
+   "o": [
+    "Normal anion gap metabolic acidosis",
+    "Raised anion gap metabolic acidosis",
+    "Respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis"
+   ],
+   "a": 1,
+   "e": "Low bicarbonate with acidaemia and raised anion gap indicates raised anion gap metabolic acidosis, typical of ketoacids. Kussmaul breathing may cause compensatory respiratory alkalosis but is not the primary disorder."
+  },
+  {
+   "q": "Which clinical feature most strongly suggests an underlying trigger for DKA?",
+   "o": [
+    "Recent weight gain",
+    "New onset fever and productive cough",
+    "Stable insulin doses for years",
+    "Regular exercise",
+    "Vegetarian diet"
+   ],
+   "a": 1,
+   "e": "Infection is a common precipitant of DKA and may present with fever and cough. Weight gain, stable doses, exercise and diet are not typical triggers."
+  },
+  {
+   "q": "A patient with type 1 diabetes presents with vomiting, abdominal pain, deep rapid breathing, blood glucose 250 or more, positive urine ketones and pH below 7.3. What is the first priority in management?",
+   "o": [
+    "Start intravenous insulin infusion",
+    "Give intravenous normal saline bolus",
+    "Check serum potassium before any fluid",
+    "Give oral fluids and observe",
+    "Start subcutaneous insulin"
+   ],
+   "a": 1,
+   "e": "Fluid resuscitation restores circulating volume before insulin; insulin should follow once fluids are started and potassium status is known."
+  },
+  {
+   "q": "During DKA treatment, serum potassium falls from 5.2 to 2.8. What is the most important immediate action?",
+   "o": [
+    "Increase insulin rate",
+    "Give potassium replacement and hold insulin until potassium is above 3.3",
+    "Continue current insulin rate",
+    "Give sodium bicarbonate",
+    "Stop all fluids"
+   ],
+   "a": 1,
+   "e": "Insulin drives potassium into cells and can cause fatal hypokalaemia; potassium must be corrected before continuing insulin."
+  },
+  {
+   "q": "A patient on DKA infusion develops severe headache, repeated vomiting and falling consciousness 6 hours after treatment starts. What is the most likely complication?",
+   "o": [
+    "Hypoglycaemia",
+    "Cerebral oedema",
+    "Pulmonary embolism",
+    "Myocardial infarction",
+    "Sepsis"
+   ],
+   "a": 1,
+   "e": "Neurological deterioration during DKA treatment suggests cerebral oedema, a recognised complication especially in children and young adults."
+  },
+  {
+   "q": "A pregnant woman with diabetes presents with DKA. Which consideration is most important in management?",
+   "o": [
+    "Avoid insulin because it harms the fetus",
+    "Treat aggressively with fluids and insulin while monitoring the fetus",
+    "Delay treatment until after delivery",
+    "Use oral hypoglycaemic agents only",
+    "Restrict fluids to prevent pulmonary oedema"
+   ],
+   "a": 1,
+   "e": "DKA in pregnancy threatens both mother and fetus; prompt standard DKA management with fetal monitoring is required."
+  },
+  {
+   "q": "A patient with DKA has blood glucose 250 or more and serum sodium 130. Which statement about sodium is correct?",
+   "o": [
+    "The measured sodium is always accurate",
+    "Hyperglycaemia causes dilutional hyponatraemia; correct sodium before interpreting",
+    "Give hypertonic saline immediately",
+    "Sodium does not change in DKA",
+    "Treat as syndrome of inappropriate antidiuretic hormone"
+   ],
+   "a": 1,
+   "e": "High glucose draws water out of cells, lowering measured sodium; corrected sodium should be used to assess true sodium status."
+  },
+  {
+   "q": "A patient with type 2 diabetes and sepsis has blood glucose 200, pH 7.25, bicarbonate 12 and positive blood ketones. What is the best interpretation?",
+   "o": [
+    "This is not DKA because glucose is below 250",
+    "This is euglycaemic DKA and requires the same urgent management",
+    "This is lactic acidosis only; ignore ketones",
+    "This is hyperosmolar hyperglycaemic state",
+    "No treatment is needed until glucose rises"
+   ],
+   "a": 1,
+   "e": "DKA can occur with normal or near-normal glucose, especially in sepsis or SGLT2 inhibitor use; ketones and acidosis define the diagnosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the three key biochemical criteria for diagnosing DKA?",
+   "marks": 5,
+   "answer": "1. Hyperglycaemia (blood glucose 250 mg/dL or more). 2. Ketonaemia or ketonuria. 3. Anion-gap metabolic acidosis (pH < 7.3 or bicarbonate < 15 mEq/L)."
+  },
+  {
+   "q": "Describe the pathophysiological mechanism of Kussmaul breathing in DKA.",
+   "marks": 5,
+   "answer": "Kussmaul breathing is a compensatory response to severe metabolic acidosis. The body attempts to increase alveolar ventilation to blow off CO2, partially correcting the acidosis caused by ketoacid accumulation."
+  },
+  {
+   "q": "What is the first-line fluid resuscitation in DKA management?",
+   "marks": 5,
+   "answer": "Normal saline (0.9% NaCl) is given initially at 15-20 mL/kg over the first hour to restore intravascular volume and correct dehydration. Subsequent fluids depend on ongoing losses and electrolyte status."
+  },
+  {
+   "q": "What is the recommended insulin infusion rate for DKA?",
+   "marks": 5,
+   "answer": "Insulin is given as a continuous intravenous infusion at 0.1 units/kg/hour. This rate is maintained until blood glucose falls by 50-75 mg/dL, then a dextrose-containing solution is added to prevent hypoglycaemia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, pathophysiology, clinical features, investigations, and management of Diabetic Ketoacidosis.",
+   "marks": 20,
+   "answer": "### Causes Common precipitants include infection (e.g., pneumonia, UTI), missed insulin doses, myocardial infarction, and trauma. In low-resource settings, poor access to insulin and delayed presentation contribute significantly. ### Pathophysiology Insulin deficiency leads to unopposed lipolysis, producing free fatty acids that are converted to ketones in the liver. Ketones (acetoacetate, beta-hydroxybutyrate) are acidic, causing metabolic acidosis. Hyperglycaemia results from insulin deficiency and increased gluconeogenesis. Osmotic diuresis from hyperglycaemia causes dehydration and electrolyte disturbances. ### Clinical Features Patients present with polyuria, polydipsia, nausea, vomiting, abdominal pain, and Kussmaul breathing. Signs of dehydration (tachycardia, hypotension, dry mucous membranes) and altered mental status (confusion, coma) may be present. In low-resource settings, atypical presentations like abdominal pain mimicking surgical emergencies are common. ### Investigations Blood tests show hyperglycaemia (250 mg/dL or more), ketonaemia/ketonuria, and anion-gap metabolic acidosis (pH < 7.3 or bicarbonate < 15 mEq/L). Serum electrolytes reveal hyperkalaemia (initially), hyponatraemia, and hypophosphataemia. Urine shows glycosuria and ketonuria. ECG may show T-wave flattening or U waves due to hypokalaemia. ### Management 1. Fluid resuscitation with normal saline (15-20 mL/kg over 1 hour). 2. Insulin infusion (0.1 units/kg/hour) once potassium is >3.3 mEq/L. 3. Potassium replacement to maintain levels 4-5 mEq/L. 4. Bicarbonate is rarely needed (pH < 6.9). 5. Treat underlying precipitant (e.g., antibiotics for infection)."
+  }
  ],
  "related": [
   "Hyperosmolar hyperglycaemic state",
-  "Lactic acidosis",
-  "Hypoglycaemia",
-  "Sepsis",
+  "Type 1 diabetes mellitus",
+  "Type 2 diabetes mellitus",
+  "Metabolic acidosis",
   "Renal failure",
-  "Sickle cell crisis",
-  "Malaria",
-  "Tuberculosis"
+  "Sepsis",
+  "Cerebral oedema",
+  "Hypokalaemia"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

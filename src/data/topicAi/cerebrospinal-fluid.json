@@ -1,116 +1,463 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Cerebrospinal fluid (CSF) is the clear fluid surrounding the brain and spinal cord. Its composition and cell counts help diagnose infections, bleeding, and other CNS disorders. Clinicians use CSF findings to guide urgent treatment and monitor disease progression.",
- "aka": [],
+ "clinicalScope": "Cerebrospinal fluid physiology and analysis in children in East African low-resource hospitals",
+ "title": "Cerebrospinal Fluid in Paediatrics",
+ "subject": "Paediatrics",
+ "summary": "Cerebrospinal fluid is the clear fluid around the brain and spinal cord. It cushions the brain, carries nutrients and waste, and its pressure, cells, protein and sugar help diagnose meningitis, bleeding and other nervous system disorders.",
+ "aka": [
+  "spinal fluid"
+ ],
+ "glance": [
+  {
+   "a": "Source",
+   "b": "Made mainly by choroid plexus in the ventricles"
+  },
+  {
+   "a": "Flow",
+   "b": "Ventricles to subarachnoid space, then absorbed into blood"
+  },
+  {
+   "a": "Key test",
+   "b": "Lumbar puncture with cell count, protein, sugar and culture"
+  },
+  {
+   "a": "Main use",
+   "b": "Diagnose meningitis, bleeding and raised intracranial pressure"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "CSF is produced mainly by the choroid plexus and circulates through ventricles and the subarachnoid space. A lumbar puncture samples CSF for analysis.",
+   "h": "Definition and classification",
+   "p": "Cerebrospinal fluid is the clear, colourless fluid made mainly by the choroid plexus that fills the ventricles and subarachnoid space around the brain and spinal cord. It is classified by how it is obtained and by its appearance and laboratory pattern.",
    "b": [
-    "Clear, colorless fluid in normal state"
+    "Normal CSF is clear and colourless with very few white cells and low protein",
+    "Blood-stained CSF may indicate subarachnoid haemorrhage or a traumatic tap",
+    "Xanthochromic CSF means yellow discoloration from broken-down blood cells",
+    "Turbid CSF suggests high cell count, as in bacterial meningitis",
+    "High opening pressure with papilloedema suggests raised intracranial pressure",
+    "Low glucose with high protein and neutrophils suggests bacterial infection"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "CSF abnormalities are common in children admitted with fever, headache, seizures or altered consciousness in East African hospitals. Bacterial meningitis is a leading cause of abnormal CSF in this region.",
+   "b": [
+    "Children under five years have the highest risk of meningitis and abnormal CSF",
+    "Neonates get infection from maternal genital organisms at birth",
+    "Older children acquire organisms through respiratory droplets and close contact",
+    "Crowding, poor ventilation and incomplete immunisation increase risk in Kenya and East Africa",
+    "Dry, dusty seasons are associated with meningococcal outbreaks in parts of East Africa",
+    "HIV exposure increases risk of cryptococcal and tuberculous CSF infection"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Abnormal CSF results from infection, bleeding, inflammation, malignancy or impaired flow and absorption. The commonest serious cause in East African children is acute bacterial meningitis.",
+   "b": [
+    "Streptococcus pneumoniae and Neisseria meningitidis cause most bacterial meningitis in children",
+    "Haemophilus influenzae type b is less common where Hib vaccine is used",
+    "Group B streptococcus and Escherichia coli cause neonatal meningitis",
+    "Mycobacterium tuberculosis causes chronic basal meningitis with high protein and low glucose",
+    "Cryptococcus neoformans causes meningitis in advanced HIV infection",
+    "Head injury can cause blood in CSF and raised intracranial pressure"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "An organism or process enters the CSF space, triggers inflammation, changes cell count, protein and glucose, and may raise pressure or block flow. These changes produce fever, neck stiffness, headache, vomiting and altered consciousness.",
+   "b": [
+    "Organisms reach the choroid plexus or subarachnoid space through blood or direct spread",
+    "Bacterial multiplication releases toxins that attract neutrophils and raise CSF white cells",
+    "Inflammation increases blood-CSF barrier leak, raising protein and lowering glucose",
+    "Pus or fibrin can block arachnoid villi and reduce CSF absorption, causing raised pressure",
+    "Raised ventricular pressure compresses brain tissue and causes vomiting, drowsiness and papilloedema",
+    "Blocked flow dilates ventricles upstream, producing hydrocephalus and head enlargement in infants"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Cerebrospinal fluid is the clear fluid made mainly by the choroid plexus that fills the brain ventricles and surrounds the brain and spinal cord. It cushions the brain, carries nutrients and waste, and helps keep intracranial pressure stable.",
+   "b": [
+    "Produced mainly by choroid plexus in lateral, third and fourth ventricles.",
+    "Flows from lateral ventricles through foramen of Monro to third ventricle.",
+    "Passes through cerebral aqueduct to fourth ventricle, then exits via foramina of Luschka and Magendie.",
+    "Circulates in subarachnoid space around brain and spinal cord.",
+    "Absorbed mainly through arachnoid granulations into dural venous sinuses.",
+    "Organs affected: brain, spinal cord, choroid plexus, ventricles, meninges."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Normal CSF is clear and colourless and supports brain function without causing symptoms itself. Abnormal CSF pressure, composition or infection can produce headache, vomiting, altered consciousness, seizures or signs of meningitis.",
+   "b": [
+    "Raised pressure causes headache, vomiting, papilloedema and reduced consciousness.",
+    "Low pressure causes postural headache worse when upright and better lying flat.",
+    "Cloudy CSF with high white cells suggests bacterial meningitis.",
+    "Blood-stained CSF suggests subarachnoid haemorrhage or traumatic tap.",
+    "Xanthochromia means yellow CSF from bilirubin after bleeding.",
+    "High protein with normal cells is albuminocytologic dissociation, seen in Guillain-Barre syndrome."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about headache pattern, fever, neck stiffness, vomiting, recent infection, head trauma and neurological symptoms. Examine consciousness, neck movement, cranial nerves, limb power and fundi for papilloedema.",
+   "b": [
+    "Headache worse in morning and with cough or bending suggests raised intracranial pressure.",
+    "Fever with neck stiffness and photophobia suggests acute meningitis.",
+    "Kernig sign: pain and resistance when extending the knee with hip flexed.",
+    "Brudzinski sign: neck flexion causes involuntary hip and knee flexion.",
+    "Papilloedema is optic disc swelling from raised intracranial pressure.",
+    "Check Glasgow Coma Scale to quantify consciousness and track change."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Lumbar puncture obtains CSF for pressure, appearance, chemistry and microbiology when there are no contraindications such as signs of raised intracranial pressure or impending brain herniation. CT before lumbar puncture may be needed if focal neurology, papilloedema or reduced consciousness is present.",
+   "t": [
+    {
+     "a": "CSF opening pressure",
+     "b": "Measures intracranial pressure; raised pressure supports hydrocephalus, meningitis or mass lesion."
+    },
+    {
+     "a": "CSF appearance",
+     "b": "Clear is normal; cloudy suggests pus; blood-stained suggests haemorrhage or traumatic tap."
+    },
+    {
+     "a": "CSF white cell count and differential",
+     "b": "High neutrophils suggests bacterial meningitis; high lymphocytes suggests viral or tuberculous meningitis."
+    },
+    {
+     "a": "CSF protein and glucose",
+     "b": "High protein with low glucose supports bacterial meningitis; high protein with normal cells supports Guillain-Barre syndrome."
+    },
+    {
+     "a": "CSF Gram stain and culture",
+     "b": "Positive stain or culture identifies the bacterial cause of meningitis."
+    },
+    {
+     "a": "Blood glucose",
+     "b": "Compare with CSF glucose; low CSF glucose relative to blood supports bacterial or tuberculous meningitis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "CSF analysis distinguishes infectious, inflammatory, bleeding, and malignant causes of neurological illness. Clear, colourless fluid is normal; cloudy fluid suggests infection or high protein.",
+   "b": [
+    "Bacterial meningitis: cloudy CSF, high neutrophils, low glucose, high protein, positive Gram stain or culture.",
+    "Viral meningitis: clear CSF, lymphocytic pleocytosis, normal or mildly low glucose, mildly raised protein.",
+    "Tuberculous meningitis: lymphocytic pleocytosis, low glucose, high protein, AFB smear or culture may be positive.",
+    "Subarachnoid haemorrhage: xanthochromic CSF, raised red cells that do not clear between tubes.",
+    "Brain abscess or parameningeal infection: CSF may show pleocytosis and high protein; imaging identifies the collection.",
+    "CNS malignancy: raised protein, low glucose, malignant cells on cytology."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "CSF findings are graded by cell type, protein, glucose, and culture results to stage meningitis severity and guide therapy."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low-resource settings, the top causes of abnormal CSF are bacterial meningitis (especially pneumococcus, meningococcus, and Haemophilus), tuberculous meningitis, and viral encephalitis.",
+   "p": "Severity is judged by CSF pressure, cell count, glucose, protein, and clinical state rather than a single CSF number. Raised opening pressure with altered consciousness indicates high risk of herniation.",
    "b": [
-    "Bacterial meningitis (pneumococcus, meningococcus, H. influenzae)",
-    "Tuberculous meningitis",
-    "Viral encephalitis (enterovirus, HSV)",
-    "Subarachnoid hemorrhage",
-    "Neoplastic meningitis"
+    "Normal pressure: about 60 to 200 mm CSF in children older than one year.",
+    "Mild abnormality: slight protein rise or small lymphocytic pleocytosis with normal glucose.",
+    "Moderate abnormality: marked pleocytosis, glucose below 2.5 mmol/L, or protein above 1 g/L.",
+    "Severe abnormality: very high opening pressure, coma, focal signs, or papilloedema.",
+    "Staging is not used for CSF itself; stage the underlying disease such as meningitis or tumour."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may have fever, neck stiffness, altered mental status, or focal neurological deficits. CSF changes mirror the underlying pathology.",
+   "h": "Management, step by step",
+   "p": "Treat the underlying cause after safe CSF sampling; do not delay antibiotics for investigations in suspected bacterial meningitis. Check for signs of raised intracranial pressure before lumbar puncture.",
    "b": [
-    "High WBC with neutrophils in bacterial meningitis",
-    "Low glucose in bacterial and tuberculous meningitis",
-    "Elevated protein in all meningitides"
+    "Assess airway, breathing, circulation, consciousness, and look for papilloedema, focal weakness, or seizures.",
+    "If signs of raised intracranial pressure are present, obtain imaging before lumbar puncture and start treatment without waiting.",
+    "Send CSF for cell count, protein, glucose, Gram stain, culture, and AFB testing where tuberculosis is suspected.",
+    "Start empiric antibiotics immediately for suspected bacterial meningitis, then adjust by culture and sensitivity.",
+    "Give corticosteroids in selected bacterial meningitis cases according to local guideline and timing.",
+    "Monitor consciousness, seizures, fever, and complications such as subdural effusion or hydrocephalus."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "CSF is examined for appearance, cell count, differential, glucose, protein, Gram stain, culture, PCR, and opening pressure."
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapid deterioration, seizures, focal deficits, or high opening pressure require urgent intervention to prevent death or permanent damage.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics must reach the inflamed meninges; penetration improves when the blood-brain barrier is inflamed. Choice depends on likely organism, local resistance, and patient age.",
    "b": [
-    "Seizures",
-    "Focal neurological signs",
-    "High opening pressure >250 mmH₂O"
+    "Third-generation cephalosporin: inhibits bacterial cell-wall synthesis; well absorbed orally or parenterally, penetrates inflamed CSF, eliminated renally.",
+    "Adverse effects include rash, diarrhoea, and rarely seizures or bleeding from vitamin K antagonism.",
+    "Contraindicated in severe cephalosporin or penicillin allergy; monitor renal function, blood count, and signs of superinfection.",
+    "Vancomycin: inhibits cell-wall synthesis in gram-positive organisms; given intravenously, renally eliminated.",
+    "Adverse effects include red-man syndrome, nephrotoxicity, ototoxicity, and thrombocytopenia.",
+    "Contraindicated in severe vancomycin allergy; monitor trough levels where available, renal function, and hearing.",
+    "Ampicillin: covers Listeria; given intravenously, renally eliminated, penetrates inflamed meninges.",
+    "Adverse effects include rash, diarrhoea, and rarely seizures.",
+    "Contraindicated in penicillin allergy; monitor renal function and blood count."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care, and monitor CSF parameters. Antibiotics for bacterial meningitis, antitubercular therapy for TB, antivirals for HSV.",
+   "h": "Complications and red flags",
+   "p": "CSF problems can cause raised brain pressure, infection, bleeding, or permanent brain damage. Early recognition of warning signs allows urgent treatment and prevents death or disability.",
    "b": [
-    "Empiric broad-spectrum antibiotics (e.g., ceftriaxone + vancomycin) for bacterial meningitis; adjust once culture results available"
+    "Raised pressure causes headache, vomiting, reduced consciousness, and papilloedema; treat as an emergency.",
+    "Bacterial meningitis from CSF infection causes fever, neck stiffness, photophobia, and a non-blanching rash.",
+    "Ventriculoperitoneal shunt infection presents with fever, neck pain, shunt tenderness, and abdominal signs.",
+    "CSF leak after trauma or surgery causes clear watery rhinorrhoea or otorrhoea and risks meningitis.",
+    "Subarachnoid haemorrhage causes sudden severe headache, vomiting, and reduced consciousness; blood in CSF confirms it.",
+    "Hydrocephalus in infants shows enlarging head, bulging fontanelle, sunset eyes, and poor feeding."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Repeat CSF analysis when clinically indicated, monitor for complications, and implement vaccination and public health measures.",
+   "h": "Mother, baby and child",
+   "p": "CSF infections and pressure problems affect pregnancy, newborns, and children differently from adults. In low-resource settings, delayed care worsens outcomes.",
    "b": [
-    "Vaccination against pneumococcus, meningococcus, and Haemophilus"
+    "Pregnancy: listeria and other bloodstream infections can cross to the fetus and cause neonatal meningitis.",
+    "Breastfeeding: no known harm; continue unless the mother is too ill to feed.",
+    "Newborns: fever, poor feeding, irritability, bulging fontanelle, seizures, or abnormal cry suggest meningitis.",
+    "Children: fever, neck stiffness, headache, vomiting, photophobia, and altered behaviour indicate raised pressure or infection.",
+    "Older people: confusion, falls, and fever without neck stiffness may be the only signs of CSF infection.",
+    "HIV: increases risk of cryptococcal and tuberculous meningitis; CSF opening pressure is often very high."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "CSF findings can mimic other conditions such as systemic infections or metabolic disorders.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on immunisation, early treatment, and safe procedures. Follow-up detects hearing loss, seizures, and developmental delay after CSF infection or shunt surgery.",
    "b": [
-    "Systemic sepsis with altered mental status",
-    "Hypoglycemia causing low CSF glucose"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain conditions can give normal CSF despite serious disease, and vice versa.",
-   "b": [
-    "Early viral meningitis may have normal cell count"
+    "Primary prevention: vaccinate against Hib, pneumococcus, meningococcus, and measles according to national schedules.",
+    "Secondary prevention: treat suspected bacterial meningitis immediately after CSF sampling to reduce complications.",
+    "Tertiary prevention: audit hearing, vision, development, and school progress after meningitis or hydrocephalus treatment.",
+    "Screening: test pregnant women for syphilis and HIV to prevent congenital and perinatal CNS infection.",
+    "Public health: improve water, sanitation, hand hygiene, and reduce overcrowding to limit spread of CSF pathogens.",
+    "Follow-up: review shunt function, growth, neurodevelopment, and seizure control at regular clinic visits."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe headache with neck stiffness",
-  "Sudden loss of consciousness",
-  "Seizures",
-  "Focal neurological deficits"
+  "New fever with neck stiffness or severe headache",
+  "Repeated vomiting with altered consciousness",
+  "Seizure or new focal weakness",
+  "Bulging fontanelle or increasing head circumference",
+  "Drowsiness, irritability, or poor feeding in an infant",
+  "Rapidly spreading non-blanching rash"
  ],
  "faq": [
   {
-   "q": "What does a cloudy CSF indicate?",
-   "a": "It usually suggests infection or bleeding; further tests confirm the cause."
+   "q": "What is cerebrospinal fluid?",
+   "a": "Clear fluid made by the choroid plexus that surrounds the brain and spinal cord."
   },
   {
-   "q": "Why is glucose low in bacterial meningitis?",
-   "a": "Bacteria consume glucose, and inflammatory cells also use it, lowering CSF glucose."
+   "q": "Why is CSF tested?",
+   "a": "To identify infection, bleeding, or inflammation and guide urgent treatment."
   },
   {
-   "q": "Can CSF be normal in meningitis?",
-   "a": "Early viral meningitis may have normal cell counts; repeat testing can reveal changes."
+   "q": "How is CSF collected?",
+   "a": "By lumbar puncture when it is safe to do so."
   }
  ],
  "exam": [
-  "Explain how CSF cell differential helps differentiate bacterial from viral meningitis.",
-  "Describe the management steps for a patient with suspected tuberculous meningitis.",
-  "Interpret a CSF profile with 3800 WBCs, 95% neutrophils, glucose 32 mg/dL, protein 146 mg/dL."
+  "What is hydrocephalus? — Abnormal increase in CSF volume with ventricular dilatation from imbalance between production and absorption",
+  "What does albumin-cytologic dissociation mean? — Elevated protein with normal cell count, supporting Guillain-Barre syndrome",
+  "What does CSF pleocytosis suggest? — Increased white cells suggesting infectious meningitis",
+  "When is CSF evaluation needed? — Only when indicated by clinical, laboratory, or imaging findings",
+  "Why perform lumbar puncture? — For CSF analysis and sometimes pressure management",
+  "What does normal CSF look like? — Clear and colorless",
+  "What conditions can CSF findings diagnose? — Infections, bleeding, and other central nervous system disorders",
+  "How do clinicians use CSF results? — To guide urgent treatment and monitor disease progression",
+  "Where is CSF produced? — Choroid plexus",
+  "Where does CSF circulate? — Ventricles and subarachnoid space",
+  "What raises CSF pressure? — Excess CSF or obstruction to flow",
+  "What is in the subarachnoid space? — Circulating CSF and major cerebral vessels"
+ ],
+ "mcqs": [
+  {
+   "q": "A 6-month-old infant presents with fever, irritability, and a bulging anterior fontanelle. Lumbar puncture shows cloudy cerebrospinal fluid. Which finding best supports bacterial meningitis?",
+   "o": [
+    "Elevated protein with normal white cell count",
+    "Elevated white cell count with predominantly neutrophils",
+    "Elevated white cell count with predominantly lymphocytes",
+    "Normal protein with normal white cell count",
+    "Elevated red cell count only"
+   ],
+   "a": 1,
+   "e": "Bacterial meningitis typically causes cerebrospinal fluid pleocytosis with neutrophil predominance, raised protein, and low glucose. Albumin-cytologic dissociation supports Guillain-Barre syndrome, not infection. Lymphocyte predominance suggests viral or tuberculous meningitis. Red cells alone may indicate traumatic tap or haemorrhage."
+  },
+  {
+   "q": "A child with hydrocephalus has an abnormal increase in cerebrospinal fluid volume and ventricular dilatation. What is the underlying mechanism?",
+   "o": [
+    "Excess cerebrospinal fluid production only",
+    "Imbalance between cerebrospinal fluid production and absorption",
+    "Blocked arachnoid villi only",
+    "Increased choroid plexus blood flow only",
+    "Decreased cerebral blood flow only"
+   ],
+   "a": 1,
+   "e": "Hydrocephalus results from an imbalance between cerebrospinal fluid production and absorption, often due to obstruction of flow or impaired absorption. Isolated excess production or isolated blocked arachnoid villi are incomplete explanations. Choroid plexus blood flow and cerebral blood flow are not the defining mechanism."
+  },
+  {
+   "q": "A 2-year-old has suspected meningitis. Which cerebrospinal fluid pattern supports Guillain-Barre syndrome rather than acute infectious meningitis?",
+   "o": [
+    "Elevated protein with normal cell count",
+    "Elevated protein with neutrophil pleocytosis",
+    "Normal protein with lymphocyte pleocytosis",
+    "Low protein with normal cell count",
+    "Elevated glucose with neutrophil pleocytosis"
+   ],
+   "a": 0,
+   "e": "Albumin-cytologic dissociation, meaning elevated cerebrospinal fluid protein with a normal cell count, supports Guillain-Barre syndrome. Neutrophil pleocytosis suggests acute bacterial meningitis. Lymphocyte pleocytosis suggests viral or tuberculous meningitis. Low protein and elevated glucose are not characteristic patterns."
+  },
+  {
+   "q": "Before lumbar puncture in a child with suspected meningitis, which feature most strongly suggests raised intracranial pressure and possible contraindication?",
+   "o": [
+    "Fever and headache",
+    "Bulging anterior fontanelle with altered consciousness",
+    "Neck stiffness",
+    "Photophobia",
+    "Seizure history"
+   ],
+   "a": 1,
+   "e": "A bulging anterior fontanelle with altered consciousness may indicate raised intracranial pressure or impending herniation, requiring senior assessment before lumbar puncture. Fever, headache, neck stiffness, photophobia, and seizure history can occur in meningitis but do not by themselves establish contraindication."
+  },
+  {
+   "q": "A lumbar puncture is performed for cerebrospinal fluid pressure management. What does cerebrospinal fluid normally contain?",
+   "o": [
+    "Pus and bacteria",
+    "Clear fluid surrounding the brain and spinal cord",
+    "Blood and clots",
+    "Thick purulent exudate",
+    "Air only"
+   ],
+   "a": 1,
+   "e": "Normal cerebrospinal fluid is a clear, colourless fluid produced by the choroid plexus that circulates in the ventricles and subarachnoid space. Pus, bacteria, blood, clots, or purulent exudate indicate infection, haemorrhage, or contamination and are not normal."
+  },
+  {
+   "q": "A child has cerebrospinal fluid with elevated protein and normal cell count. Which condition is most consistent?",
+   "o": [
+    "Bacterial meningitis",
+    "Viral meningitis",
+    "Guillain-Barre syndrome",
+    "Subarachnoid haemorrhage",
+    "Brain abscess"
+   ],
+   "a": 2,
+   "e": "Elevated cerebrospinal fluid protein with a normal cell count is albumin-cytologic dissociation, classically associated with Guillain-Barre syndrome. Bacterial and viral meningitis typically show pleocytosis. Subarachnoid haemorrhage shows red cells or xanthochromia. Brain abscess is diagnosed by imaging and may show variable cerebrospinal fluid changes."
+  },
+  {
+   "q": "A 3-year-old child with fever, headache, neck stiffness and a petechial rash has cloudy CSF with 1200 white cells per mm3, protein 1.2 g/L and glucose 1.5 mmol/L. Which is the most appropriate initial antibiotic choice in a low-resource paediatric ward?",
+   "o": [
+    "Amoxicillin",
+    "Ceftriaxone",
+    "Gentamicin",
+    "Metronidazole",
+    "Vancomycin"
+   ],
+   "a": 1,
+   "e": "Ceftriaxone covers common bacterial meningitis pathogens and penetrates inflamed meninges well. Amoxicillin lacks reliable coverage, gentamicin penetrates CSF poorly, metronidazole does not cover typical causes, and vancomycin is reserved for resistant or recurrent disease."
+  },
+  {
+   "q": "A 6-month-old infant has increasing head circumference, bulging fontanelle, sunset eyes and vomiting. Which condition best explains these findings?",
+   "o": [
+    "Cerebral palsy",
+    "Hydrocephalus",
+    "Meningitis",
+    "Brain tumour",
+    "Dehydration"
+   ],
+   "a": 1,
+   "e": "Hydrocephalus is an abnormal increase in CSF volume with ventricular dilatation from imbalance between production and absorption. Cerebral palsy is a movement disorder, meningitis causes fever and neck stiffness, brain tumour is less typical, and dehydration causes sunken fontanelle."
+  },
+  {
+   "q": "A child with suspected bacterial meningitis has a lumbar puncture. Which CSF pattern supports bacterial rather than viral meningitis?",
+   "o": [
+    "Normal protein, normal cells",
+    "Elevated protein, lymphocytic pleocytosis",
+    "Elevated protein, neutrophilic pleocytosis, low glucose",
+    "Elevated protein, normal cell count",
+    "Low protein, high cells"
+   ],
+   "a": 2,
+   "e": "Bacterial meningitis typically shows elevated protein, neutrophilic pleocytosis and low glucose. Viral meningitis usually causes lymphocytic pleocytosis. Albumin-cytologic dissociation supports Guillain-Barre syndrome, not acute bacterial meningitis."
+  },
+  {
+   "q": "A 10-year-old with bacterial meningitis develops a seizure. Which immediate management step is most appropriate?",
+   "o": [
+    "Give a rapid bolus of 45% dextrose",
+    "Administer a benzodiazepine",
+    "Perform immediate lumbar puncture",
+    "Start phenytoin maintenance",
+    "Restrict all fluids"
+   ],
+   "a": 1,
+   "e": "A benzodiazepine is first-line for active seizure. Immediate lumbar puncture is not the priority during a seizure, phenytoin is not first-line for acute termination, rapid hypertonic dextrose is not standard, and fluid restriction is not the immediate step."
+  },
+  {
+   "q": "A 2-year-old with hydrocephalus is being considered for surgical CSF diversion. Which complication is most directly related to CSF pressure management?",
+   "o": [
+    "Ventricular shunt infection or malfunction",
+    "Otitis media",
+    "Urinary tract infection",
+    "Asthma",
+    "Anaemia"
+   ],
+   "a": 0,
+   "e": "CSF diversion devices can become infected or malfunction, causing recurrent raised intracranial pressure. Otitis media, urinary tract infection, asthma and anaemia are not direct complications of CSF pressure management."
+  },
+  {
+   "q": "A child with Guillain-Barre syndrome has lumbar puncture showing elevated protein with normal cell count. What does this CSF pattern indicate?",
+   "o": [
+    "Bacterial meningitis",
+    "Albumin-cytologic dissociation",
+    "Subarachnoid hemorrhage",
+    "Viral encephalitis",
+    "Normal CSF"
+   ],
+   "a": 1,
+   "e": "Elevated protein with normal cell count is albumin-cytologic dissociation, supporting Guillain-Barre syndrome. Bacterial meningitis shows pleocytosis, hemorrhage shows blood or xanthochromia, and encephalitis usually shows lymphocytic pleocytosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 6-month-old infant presents with fever, poor feeding, and a bulging anterior fontanelle. What is the most likely diagnosis and what CSF findings support it?",
+   "marks": 5,
+   "answer": "Acute bacterial meningitis. CSF shows cloudy appearance, raised opening pressure, high neutrophil count, low glucose, high protein, and positive Gram stain or culture."
+  },
+  {
+   "q": "Describe the normal pathway of cerebrospinal fluid production and drainage in an infant.",
+   "marks": 5,
+   "answer": "CSF is produced by the choroid plexus in the ventricles, flows through the foramen of Monro to the third ventricle, through the cerebral aqueduct to the fourth ventricle, exits via the foramina of Luschka and Magendie into the subarachnoid space, and is absorbed through arachnoid granulations into the venous sinuses."
+  },
+  {
+   "q": "A child with suspected meningitis has a papilledema and a depressed level of consciousness. Why should lumbar puncture be delayed?",
+   "marks": 5,
+   "answer": "Signs of raised intracranial pressure or impending brain herniation mean lumbar puncture can cause sudden pressure shift and herniation; obtain urgent imaging and stabilize first."
+  },
+  {
+   "q": "List three CSF patterns that help distinguish bacterial meningitis from viral meningitis.",
+   "marks": 5,
+   "answer": "Bacterial: high neutrophils, low glucose, high protein. Viral: high lymphocytes, normal glucose, mildly raised protein. Bacterial often has positive culture or Gram stain."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hydrocephalus in children: causes, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Hydrocephalus results from an imbalance between cerebrospinal fluid production and absorption causing ventricular dilatation. Causes include obstructive lesions such as aqueductal stenosis or posterior fossa tumours, communicating causes such as post-infective or post-haemorrhagic impaired absorption, and overproduction rarely from choroid plexus papilloma. Congenital causes include neural tube defects and aqueductal stenosis; acquired causes include meningitis, intraventricular haemorrhage, and brain tumours. **Mechanism (5 marks)** Blocked flow or poor absorption raises ventricular pressure, enlarging ventricles and compressing brain tissue. In infants the unfused sutures allow head enlargement; in older children fixed skull raises intracranial pressure and reduces cerebral perfusion. **Features (5 marks)** Infants show enlarging head circumference, bulging fontanelle, separated sutures, prominent scalp veins, and sunset eyes. Older children present with headache, vomiting, blurred vision, balance problems, irritability, poor school performance, and reduced consciousness. **Investigations (5 marks)** Measure and plot head circumference. Ultrasound through the anterior fontanelle in infants shows ventricular size. CT or MRI confirms obstruction and identifies cause. CSF analysis is not routine unless infection is suspected. **Management (10 marks)** Urgent neurosurgical referral. Temporary measures include ventricular tap or external ventricular drain. Definitive treatment is ventriculoperitoneal shunt or endoscopic third ventriculostomy where appropriate. Treat underlying cause such as infection or tumour. **Complications (5 marks)** Shunt infection, shunt blockage, shunt overdrainage or underdrainage, ventricular catheter malposition, and brain injury from raised pressure. Repeated imaging and clinical review detect dysfunction early."
+  }
  ],
  "related": [
   "Meningitis",
   "Hydrocephalus",
+  "Guillain-Barre syndrome",
+  "Lumbar puncture",
+  "Intracranial pressure",
   "Subarachnoid hemorrhage",
-  "Neoplastic meningitis"
+  "Neonatal sepsis",
+  "Ventriculoperitoneal shunt"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

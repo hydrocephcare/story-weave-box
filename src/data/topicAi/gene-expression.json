@@ -1,104 +1,437 @@
 {
  "medical": true,
+ "clinicalScope": "Gene expression in human cells, relevant to all patients in East African and low-resource hospitals.",
+ "title": "Gene Expression Biochemistry",
  "subject": "Biochemistry & genetics",
- "summary": "Gene expression is the process by which DNA instructions become functional proteins. Clinicians must understand how regulation failures cause disease and guide targeted therapy.",
+ "summary": "Gene expression is how cells turn DNA instructions into working proteins. It means transcription of DNA into messenger RNA and translation of that RNA into protein, which controls cell structure and function.",
  "aka": [
-  "Transcription and translation",
-  "Gene transcription",
-  "Protein synthesis"
+  "Protein synthesis",
+  "Central dogma"
+ ],
+ "glance": [
+  {
+   "a": "DNA template",
+   "b": "Gene sequence copied into messenger RNA in the nucleus."
+  },
+  {
+   "a": "Transcription",
+   "b": "RNA polymerase builds mRNA using one DNA strand as a template."
+  },
+  {
+   "a": "Translation",
+   "b": "Ribosomes read mRNA codons to assemble amino acids into a protein."
+  },
+  {
+   "a": "Regulation",
+   "b": "Cells switch genes on or off to match needs and signals."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Gene expression converts genetic code into proteins that perform cellular functions. It underlies growth, metabolism, immune response and drug action.",
+   "h": "Overview and biological role",
+   "p": "Gene expression converts stored genetic information into proteins that build cells and drive reactions. It allows cells to respond to signals, grow, differentiate, and maintain homeostasis.",
    "b": [
-    "DNA → mRNA (transcription) → protein (translation)",
-    "Key players: RNA polymerase, ribosomes, transcription factors"
+    "DNA holds the inherited instructions for every protein in the human body.",
+    "Messenger RNA carries a copy of the gene from nucleus to cytoplasm.",
+    "Proteins formed include enzymes, channels, receptors, and structural proteins.",
+    "Gene expression determines cell identity, such as hepatocyte versus neuron.",
+    "Regulated expression lets cells adapt to hormones, nutrients, and stress.",
+    "Abnormal expression can cause cancer, metabolic disease, or inherited disorders."
    ]
   },
   {
-   "h": "How it works",
-   "p": "RNA polymerase binds promoters on B‑DNA, synthesising pre‑mRNA that is spliced, capped and poly‑adenylated. Mature mRNA is exported to the cytoplasm for ribosomal translation.",
+   "h": "Structure and key components",
+   "p": "The gene is a segment of DNA with coding and regulatory regions. B-DNA is the usual hydrated, less compact form that allows enzyme access for transcription.",
    "b": [
-    "Promoter → transcription start site",
-    "5' cap, intron removal, 3' poly‑A tail",
-    "Ribosome reads codons to build polypeptide"
+    "Promoter is the DNA region where transcription begins and factors bind.",
+    "Enhancer increases transcription from a distance through DNA looping.",
+    "Exons are coding sequences kept in mature messenger RNA.",
+    "Introns are non-coding sequences removed during RNA splicing.",
+    "Messenger RNA carries the transcript to ribosomes for translation.",
+    "Transfer RNA brings matching amino acids to the growing polypeptide chain."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Expression proceeds through transcription in the nucleus, RNA processing, export to cytoplasm, and translation at ribosomes. Regulation can occur at each step.",
+   "b": [
+    "Transcription factors bind promoter and recruit RNA polymerase to DNA.",
+    "RNA polymerase synthesises pre-messenger RNA in the 5 prime to 3 prime direction.",
+    "Capping, polyadenylation, and splicing produce mature messenger RNA.",
+    "Mature mRNA exits through nuclear pores into the cytoplasm.",
+    "Ribosome reads mRNA codons and transfer RNA adds amino acids.",
+    "Polypeptide folds into functional protein, sometimes with chaperones."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Key enzymes include RNA polymerases, aminoacyl-tRNA synthetases, and peptidyl transferase. Cofactors such as magnesium ions support enzyme activity.",
+   "b": [
+    "RNA polymerase II transcribes protein-coding genes in eukaryotes.",
+    "Helicase unwinds DNA so the template strand can be read.",
+    "Aminoacyl-tRNA synthetase attaches the correct amino acid to tRNA.",
+    "Peptidyl transferase forms peptide bonds between amino acids.",
+    "Magnesium ions stabilise ribosomal structure and enzyme reactions.",
+    "ATP and GTP provide energy for transcription and translation steps."
    ]
   },
   {
    "h": "Regulation",
-   "p": "Expression is controlled at transcription, RNA processing, translation and protein stability. Hormone‑bound receptors, epigenetic marks and micro‑RNAs fine‑tune output.",
+   "p": "Gene expression turns DNA instructions into proteins through transcription and translation. It controls which proteins a cell makes, how much, and when.",
    "b": [
-    "Steroid receptors act as transcription factors",
-    "DNA methylation silences genes",
-    "miRNA can block translation"
+    "Transcription starts when RNA polymerase binds the promoter region of DNA to make messenger RNA.",
+    "Translation uses ribosomes to read messenger RNA and assemble amino acids into proteins.",
+    "Promoters and enhancers increase transcription; silencers and repressors decrease it.",
+    "DNA methylation and histone changes alter chromatin accessibility without changing the DNA sequence.",
+    "Steroid hormones cross cell membranes, bind intracellular receptors, and directly regulate target gene transcription.",
+    "Alternative splicing lets one gene produce several different protein variants."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Aberrant expression leads to over‑ or under‑production of proteins, causing metabolic, neoplastic or infectious disease.",
+   "h": "Integration and energy balance",
+   "p": "Cells match gene activity to nutrient supply and energy needs so metabolism remains efficient. This prevents wasteful production of unneeded enzymes.",
    "b": [
-    "Oncogene activation (e.g., MYC) → uncontrolled growth",
-    "Tumour suppressor loss (e.g., TP53) → failed apoptosis",
-    "Promoter mutations → hereditary anaemias",
-    "Epigenetic silencing → viral latency"
+    "High glucose increases expression of glycolytic enzymes through transcription factors such as MYC.",
+    "Low energy activates AMP-activated protein kinase, which shifts cells toward ATP-generating pathways.",
+    "Insulin signalling promotes anabolic gene expression, including glucose uptake and fat storage.",
+    "Glucagon and fasting states induce genes for gluconeogenesis and fatty acid oxidation.",
+    "Feedback inhibition stops pathway enzymes when end products accumulate, reducing need for new transcription.",
+    "Tissues express metabolic genes according to role: liver stores and releases glucose, muscle uses it for contraction."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Many diagnostics and therapies target gene expression: hormone‑responsive cancers, viral infections, and inherited metabolic disorders.",
+   "h": "Clinical and disease correlations",
+   "p": "Abnormal gene expression underlies many inherited and acquired diseases seen on wards. Recognising patterns guides testing and counselling.",
    "b": [
-    "Hormone‑driven breast cancer uses ER‑mediated transcription",
-    "HIV latency depends on chromatin silencing",
-    "Thalassaemia results from promoter mutations"
+    "Gene amplification creates hundreds of DNA copies, overproducing protein and driving uncontrolled cell proliferation.",
+    "Hodgkin lymphoma Reed-Sternberg cells arise from germinal centre B cells but lose most B-cell gene expression.",
+    "Sickle cell disease results from a point mutation in beta-globin, producing abnormal haemoglobin and sickled red cells.",
+    "Thalassaemias reduce globin chain expression, causing imbalanced haemoglobin and chronic anaemia.",
+    "Some cancers silence tumour suppressor genes through promoter methylation rather than mutation.",
+    "Lactase persistence is continued lactase gene expression after weaning, allowing adult milk digestion."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on the flow of information, key regulatory mechanisms, and disease examples where expression is altered.",
+   "h": "Laboratory assessment and interpretation",
+   "p": "Tests measure DNA, RNA, or protein to confirm suspected gene-expression disorders. Results must be matched to the clinical picture.",
    "b": [
-    "Distinguish B‑DNA (active) from A‑/Z‑DNA (inactive)",
-    "Link steroid receptors to transcriptional changes",
-    "Recall MYC’s role in the Warburg effect"
+    "Polymerase chain reaction amplifies specific DNA sequences to detect mutations or gene copy number increases.",
+    "Reverse transcription polymerase chain reaction measures messenger RNA to show whether a gene is actively transcribed.",
+    "Southern blot identifies gene rearrangements or deletions, such as globin gene changes in thalassaemia.",
+    "Immunohistochemistry detects protein expression in tissue sections, helping classify lymphoma cell origin.",
+    "Haemoglobin electrophoresis separates abnormal haemoglobin variants, supporting sickle cell or thalassaemia diagnosis.",
+    "Karyotyping reveals large chromosomal abnormalities but misses single-base gene mutations."
+   ],
+   "t": [
+    {
+     "a": "Polymerase chain reaction",
+     "b": "Detects specific DNA mutations or increased gene copy number; positive result confirms the targeted genetic change."
+    },
+    {
+     "a": "Reverse transcription polymerase chain reaction",
+     "b": "Quantifies messenger RNA; high levels indicate increased gene transcription, low or absent levels indicate silencing."
+    },
+    {
+     "a": "Haemoglobin electrophoresis",
+     "b": "Separates haemoglobin types; HbS suggests sickle cell disease, increased HbA2 suggests beta-thalassaemia trait."
+    },
+    {
+     "a": "Immunohistochemistry",
+     "b": "Shows protein presence in tissue; loss of B-cell markers supports Reed-Sternberg cell identification in lymphoma."
+    }
+   ]
+  },
+  {
+   "h": "glance",
+   "b": [
+    "Inheritance: varies by disorder; autosomal dominant, recessive, and X-linked patterns all occur.",
+    "Defect: mutation, amplification, or epigenetic change altering transcription or translation.",
+    "Main risk: abnormal protein amount or function causing metabolic, haematologic, or neoplastic disease.",
+    "Care: confirm with genetic or protein testing, then condition-specific treatment and family counselling."
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Gene expression is the process by which DNA instructions are used to make RNA and then proteins that control cell structure and function. Errors in this process can cause abnormal cell growth, metabolic disease, or inherited disorders.",
+   "b": [
+    "Mutations in promoter or enhancer regions can reduce or increase transcription of the affected gene.",
+    "Amplification of DNA sequences can produce hundreds of gene copies and excessive protein, driving uncontrolled proliferation.",
+    "Steroid hormones bind intracellular receptors and directly regulate transcription in target cells.",
+    "Loss of normal B-cell gene expression is seen in clonal Reed-Sternberg cells derived from germinal centre B cells.",
+    "Defective transcription or translation can cause enzyme deficiency and inherited metabolic disease.",
+    "Abnormal gene silencing or activation contributes to malignant transformation."
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Treatments may target the gene product, the signalling pathway, or the process of transcription itself. Choice depends on the disorder and available local resources.",
+   "b": [
+    "Steroid hormones alter gene expression by binding nuclear receptors and changing transcription of target genes.",
+    "Drugs that inhibit transcription factors can reduce production of proteins that drive cancer cell growth.",
+    "Targeted therapy aims at the abnormal protein produced by an amplified or mutated gene.",
+    "Enzyme replacement may help when gene expression failure causes a specific enzyme deficiency.",
+    "Genetic counselling is appropriate for heritable disorders of gene expression.",
+    "Monitoring treatment response requires measuring the relevant protein, enzyme, or gene transcript where available."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Students often confuse gene expression with DNA replication or assume all DNA forms are equally active in transcription.",
+   "b": [
+    "Gene expression means transcription and translation, not simply copying DNA during cell division.",
+    "B-DNA supports transcription because it is hydrated and accessible to enzymes.",
+    "A-DNA and Z-DNA are compact and generally do not support enzyme-driven transcription.",
+    "Reed-Sternberg cells are clonal germinal centre B cells that have lost most B-cell markers.",
+    "Gene amplification increases copy number and protein output, not merely mutation of one base.",
+    "Do not assume every genetic change causes disease; some variants are silent or benign."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Explain the mechanism clearly, then link it to the clinical condition and the test result. Use plain terms before technical detail.",
+   "b": [
+    "Define gene expression as DNA to RNA to protein and name the rate-limiting step as transcription initiation.",
+    "Describe how promoter mutation, amplification, or hormonal regulation alters protein production.",
+    "Link Reed-Sternberg cells to loss of B-cell gene expression in the correct lymphoma context.",
+    "Interpret raised enzyme, protein, or transcript levels as evidence of altered gene activity.",
+    "Distinguish inherited gene-expression disorders from acquired somatic mutations in cancer.",
+    "Suggest genetic counselling and family screening when a heritable defect is confirmed."
+   ],
+   "t": [
+    {
+     "a": "Gene expression assay or transcript measurement",
+     "b": "Shows whether a specific gene is transcribed more or less than expected and helps confirm diagnosis or treatment response."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Acute leukemia with rapid blast proliferation",
-  "Severe metabolic crisis from enzyme deficiency (e.g., urea cycle disorder)",
-  "Rapidly progressive neurodegeneration due to transcription factor mutation"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why do steroid hormones affect gene expression?",
-   "a": "They cross cell membranes, bind intracellular receptors that act as transcription factors, altering target gene transcription."
+   "q": "What is gene expression?",
+   "a": "The process by which information from a gene is used to make a functional product, usually protein, through transcription and translation."
   },
   {
-   "q": "What is the clinical impact of DNA methylation?",
-   "a": "Hypermethylation can silence tumour suppressor genes, contributing to cancer; hypomethylation may activate oncogenes."
+   "q": "Why is B-DNA important for transcription?",
+   "a": "Its hydrated, less compact structure lets enzymes access DNA and start transcription."
   },
   {
-   "q": "How can gene expression be measured in patients?",
-   "a": "Techniques include RT‑PCR for mRNA levels, microarrays or RNA‑seq for global profiling, and immunohistochemistry for protein products."
+   "q": "How do steroid hormones act?",
+   "a": "They enter cells, bind receptors, and change gene expression in target cells."
   }
  ],
  "exam": [
-  "Explain how a promoter mutation can cause a hereditary haemolytic anaemia.",
-  "Describe the steps by which a steroid hormone alters target cell function.",
-  "Identify two ways epigenetic changes contribute to cancer development."
+  "Describe the central dogma of molecular biology — DNA is transcribed into RNA, which is translated into protein.",
+  "Compare B-DNA, A-DNA, and Z-DNA in transcription — B-DNA is hydrated and open so enzymes can transcribe it; A-DNA and Z-DNA are compact and less hydrated, limiting enzyme access.",
+  "Explain how gene amplification increases protein production — DNA sequences are copied many times, producing more mRNA and more protein, which can drive cell proliferation.",
+  "Describe how steroid hormones regulate gene expression — hormone-receptor complexes enter the nucleus and alter transcription of target genes.",
+  "Outline the steps of transcription — RNA polymerase binds the promoter, unwinds DNA, and synthesises a complementary RNA strand.",
+  "Outline the steps of translation — ribosomes read mRNA codons and assemble amino acids into a polypeptide chain.",
+  "Explain how a signal is switched off after gene expression changes — messenger molecules are degraded or receptors become desensitised.",
+  "What happens to B-cell gene expression in Reed-Sternberg cells — they arise from germinal-center B cells but lose most B-cell gene expression and function.",
+  "Name two ways cells control the amount of protein made — transcriptional regulation and gene amplification.",
+  "Describe how MYC supports cell metabolism — it drives transcription of glycolytic genes to increase energy production."
+ ],
+ "mcqs": [
+  {
+   "q": "A 14-year-old with painless cervical lymphadenopathy and a mediastinal mass has biopsy showing large binucleated cells with prominent nucleoli. Which feature best explains the malignant cells' loss of B-cell markers?",
+   "o": [
+    "Germinal center B-cell origin with loss of most B-cell gene expression",
+    "T-cell lineage differentiation",
+    "Plasma cell maturation with immunoglobulin secretion",
+    "Reactive follicular hyperplasia",
+    "Metastatic carcinoma to lymph node"
+   ],
+   "a": 0,
+   "e": "Reed-Sternberg cells arise from germinal center B cells but typically lose most B-cell gene expression and function, explaining absent B-cell markers. Reactive hyperplasia preserves B-cell markers; plasma cells, T cells, and carcinoma are different entities."
+  },
+  {
+   "q": "Which DNA conformation best permits RNA polymerase access to the template strand during transcription?",
+   "o": [
+    "B-DNA because it is hydrated and less compact",
+    "A-DNA because it is tightly packed",
+    "Z-DNA because it is tightly packed",
+    "Single-stranded DNA only",
+    "DNA-protein crosslinks"
+   ],
+   "a": 0,
+   "e": "B-DNA's hydrated, less compact structure allows enzymes to access the genetic code and catalyze transcription. A-DNA and Z-DNA are tightly packed and limit enzyme interactions required for transcription."
+  },
+  {
+   "q": "A patient with Burkitt lymphoma shows MYC gene amplification. What is the direct effect on gene expression?",
+   "o": [
+    "Hundreds of DNA copies greatly increase MYC protein production",
+    "MYC protein is degraded more rapidly",
+    "Transcription is blocked by promoter methylation",
+    "Translation is inhibited by ribosome stalling",
+    "Steroid hormone receptors are desensitized"
+   ],
+   "a": 0,
+   "e": "Gene amplification involves reduplication of DNA sequences, often hundreds of copies, greatly increasing protein production and driving cellular proliferation. The other options describe unrelated post-transcriptional or receptor mechanisms."
+  },
+  {
+   "q": "How do steroid hormones primarily alter cell function?",
+   "o": [
+    "By modulating gene expression in target cells",
+    "By directly opening ion channels",
+    "By degrading second messengers",
+    "By competitively inhibiting enzymes",
+    "By blocking receptor internalization"
+   ],
+   "a": 0,
+   "e": "Steroid hormones modulate gene expression in target cells, changing enzyme activity, ion channels, gene expression, or cell behavior. Direct channel opening, messenger degradation, enzyme inhibition, and receptor blockade are not the primary mechanism."
+  },
+  {
+   "q": "A 28-year-old with Hodgkin lymphoma has Reed-Sternberg cells on biopsy. What is the clonal origin of these cells?",
+   "o": [
+    "Germinal center B cells",
+    "T lymphocytes",
+    "Natural killer cells",
+    "Plasma cells",
+    "Dendritic cells"
+   ],
+   "a": 0,
+   "e": "Reed-Sternberg cells are clonal in origin and arise from germinal center B cells, typically losing most B-cell gene expression and function. They are not derived from T cells, NK cells, plasma cells, or dendritic cells."
+  },
+  {
+   "q": "Which process switches off a cellular signal after gene expression has been altered?",
+   "o": [
+    "Degradation of messengers or receptor desensitisation",
+    "Continued DNA amplification",
+    "Persistent RNA polymerase binding",
+    "Increased DNA hydration",
+    "Permanent receptor activation"
+   ],
+   "a": 0,
+   "e": "Signals are switched off by degradation of messengers or receptor desensitisation. DNA amplification, persistent polymerase binding, increased hydration, and permanent activation would prolong rather than end signaling."
+  },
+  {
+   "q": "A 34-year-old woman with Hodgkin lymphoma has Reed-Sternberg cells that are clonal germinal centre B cells but have lost most B-cell gene expression. Which mechanism best explains this loss?",
+   "o": [
+    "DNA amplification",
+    "Promoter hypermethylation silencing B-cell genes",
+    "Z-DNA formation at transcription start sites",
+    "A-DNA stabilisation of the coding strand",
+    "Deletion of all chromosome 9 genes"
+   ],
+   "a": 1,
+   "e": "Reed-Sternberg cells arise from germinal centre B cells but typically lose most B-cell gene expression through epigenetic silencing such as promoter hypermethylation. DNA amplification increases rather than reduces expression. Z-DNA and A-DNA are not standard causes of this phenotype. Deleting all chromosome 9 genes is not the described mechanism."
+  },
+  {
+   "q": "A biopsy shows tumour cells with hundreds of copies of an oncogene and very high protein output driving proliferation. Which gene-expression mechanism is responsible?",
+   "o": [
+    "Gene amplification",
+    "Alternative splicing",
+    "Post-translational glycosylation",
+    "Receptor desensitisation",
+    "Messenger RNA degradation"
+   ],
+   "a": 0,
+   "e": "Gene amplification is reduplication of DNA sequences, often hundreds of copies, greatly increasing protein production and driving cellular proliferation. Alternative splicing changes transcript isoforms, not copy number. Glycosylation modifies protein after translation. Receptor desensitisation and mRNA degradation reduce signalling or expression."
+  },
+  {
+   "q": "A patient with adrenal insufficiency is started on hydrocortisone. Steroid hormones exert effects mainly by which process?",
+   "o": [
+    "Binding cell-surface receptors and opening ion channels",
+    "Modulating gene expression in target cells",
+    "Directly phosphorylating membrane enzymes",
+    "Activating G-protein-coupled receptors",
+    "Inhibiting ribosomal RNA degradation"
+   ],
+   "a": 1,
+   "e": "Steroid hormones cross the cell membrane and modulate gene expression in target cells, changing enzyme activity, ion channels or cell behaviour. They do not primarily act through cell-surface receptors, direct enzyme phosphorylation, G-protein-coupled receptors or ribosomal RNA inhibition."
+  },
+  {
+   "q": "A 28-year-old pregnant woman with Hodgkin lymphoma needs treatment. Which consideration is most important when choosing therapy?",
+   "o": [
+    "Avoid all chemotherapy because it is always teratogenic",
+    "Delay treatment until after delivery in every case",
+    "Individualise timing and regimen based on stage and gestational age",
+    "Use radiotherapy alone because it crosses the placenta less",
+    "Terminate the pregnancy before any treatment"
+   ],
+   "a": 2,
+   "e": "Management in pregnancy is individualised according to lymphoma stage and gestational age; treatment is not always delayed, radiotherapy is not automatically safer, and termination is not required before therapy."
+  },
+  {
+   "q": "A 65-year-old man with diffuse large B-cell lymphoma has tumour lysis syndrome with potassium 6.9 mmol/L and creatinine rising. Which initial intravenous fluid is most appropriate?",
+   "o": [
+    "0.9% sodium chloride",
+    "5% dextrose",
+    "0.45% sodium chloride",
+    "Plasma-Lyte",
+    "Hartmann's solution"
+   ],
+   "a": 0,
+   "e": "Initial aggressive hydration for tumour lysis syndrome uses isotonic 0.9% sodium chloride to support renal perfusion and urate excretion. Dextrose lacks electrolytes, hypotonic fluids can worsen shifts, and potassium-containing or phosphate-containing balanced fluids may worsen hyperkalaemia or calcium-phosphate precipitation."
+  },
+  {
+   "q": "A 12-year-old child with Burkitt lymphoma presents with abdominal distension and raised lactate dehydrogenase. Which complication is most likely after starting chemotherapy?",
+   "o": [
+    "Tumour lysis syndrome",
+    "Syndrome of inappropriate antidiuretic hormone",
+    "Hepatic veno-occlusive disease",
+    "Pericardial effusion",
+    "Progressive multifocal leukoencephalopathy"
+   ],
+   "a": 0,
+   "e": "Burkitt lymphoma is highly proliferative and chemosensitive, so rapid cell death after treatment can cause tumour lysis syndrome with hyperkalaemia, hyperphosphatemia, hypocalcaemia and acute kidney injury. The other options are not characteristic early complications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the structural difference between B-DNA and A-DNA and explain how this difference affects gene expression.",
+   "marks": 5,
+   "answer": "B-DNA is the most common form, with a right-handed helix, 10 base pairs per turn, and a relatively wide, shallow major groove. This structure is hydrated and less compact, allowing transcription factors and RNA polymerase to access the genetic code. A-DNA is a right-handed helix but has 11 base pairs per turn, a deeper and narrower major groove, and is more compact and dehydrated. This tightly packed structure hinders the interaction of enzymes and proteins required for transcription, making it less suitable for gene expression."
+  },
+  {
+   "q": "Explain the mechanism of action of steroid hormones on gene expression.",
+   "marks": 5,
+   "answer": "Steroid hormones are lipophilic and diffuse through the cell membrane. They bind to intracellular receptors, which then dimerize and bind to specific DNA sequences called hormone response elements (HREs). This binding recruits co-activators and the transcriptional machinery, leading to the modulation of gene expression. The end result is a change in enzyme activity, ion channels, or cell behavior. The signal is switched off by the degradation of the hormone-receptor complex or receptor desensitization."
+  },
+  {
+   "q": "What is the role of the RS cell in the context of gene expression?",
+   "marks": 5,
+   "answer": "The RS cell is a clonal B cell derived from the germinal center. It typically has lost most of its B-cell gene expression and function. This loss is a key feature of the cell's transformation, as it signifies a shift from a normal, regulated immune response to a malignant, uncontrolled proliferation. The cell's altered gene expression profile is central to its pathogenesis."
+  },
+  {
+   "q": "Explain the concept of gene amplification and its effect on protein production.",
+   "marks": 5,
+   "answer": "Gene amplification is a process where a specific DNA sequence is reduplicated, often resulting in hundreds of copies. This increases the amount of mRNA and subsequently the amount of protein produced from that gene. The increased protein production drives cellular proliferation and is a common mechanism in cancer, where it can lead to the overexpression of oncogenes or other growth-promoting factors."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the role of gene expression in the pathogenesis of a specific type of lymphoma.",
+   "marks": 20,
+   "answer": "**Pathogenesis and Mechanism of Action** (5 marks) Gene expression is central to the pathogenesis of lymphomas. In B-cell lymphomas, a clonal population of B cells acquires genetic and epigenetic alterations that lead to uncontrolled proliferation and survival. This process often involves the dysregulation of genes that control cell cycle progression, apoptosis, and DNA repair. The RS cell, a hallmark of certain lymphomas like Hodgkin lymphoma, is a clonal B cell that has lost most of its B-cell gene expression and function, a key feature of its malignant transformation. **Clinical Features** (5 marks) The clinical presentation varies by lymphoma type. Common features include painless lymphadenopathy, often in the cervical, supraclavicular, or axillary regions. Systemic symptoms like fever, night sweats, and weight loss (B symptoms) are also characteristic. The RS cells can infiltrate and destroy normal lymphoid tissue, leading to organomegaly. In Hodgkin lymphoma, the RS cells are surrounded by a reactive inflammatory infiltrate, which contributes to the systemic symptoms. **Investigations** (5 marks) Diagnosis is confirmed by lymph node biopsy. Histopathology reveals the presence of RS cells and the characteristic reactive infiltrate. Immunohistochemistry is crucial for classification, as RS cells typically express CD15 and CD30 but lack B-cell markers like CD20. Flow cytometry can detect the clonal B-cell population. Staging investigations include CT scans of the chest, abdomen, and pelvis, and bone marrow biopsy. **Management** (5 marks) Treatment is based on the Ann Arbor stage and risk group. Early-stage disease is often treated with radiotherapy or combined chemotherapy (e.g., ABVD). Advanced-stage disease requires multi-agent chemotherapy. Targeted therapies, such as brentuximab vedotin (anti-CD30), are used for relapsed or refractory disease. Supportive care includes prophylactic antibiotics and growth factors."
+  },
+  {
+   "q": "Explain the central dogma of molecular biology and its relationship to gene expression.",
+   "marks": 20,
+   "answer": "**The Central Dogma** (5 marks) The central dogma of molecular biology describes the flow of genetic information within a biological system. It states that information flows from DNA to RNA to protein. DNA contains the genetic blueprint, which is transcribed into RNA, and this RNA is then translated into a protein. This process is fundamental to all living organisms and is the basis for gene expression. **Gene Expression** (5 marks) Gene expression is the process by which the information in a gene is used to synthesize a functional gene product, typically a protein. It involves two main stages: transcription, where a DNA sequence is copied into a complementary RNA molecule, and translation, where the RNA sequence is decoded to produce a protein. The regulation of gene expression is critical for normal cellular function and development. **Structural Basis of Gene Expression** (5 marks) The structure of DNA is crucial for gene expression. B-DNA, the most common form, has a relatively open, hydrated structure with a wide major groove. This allows transcription factors and RNA polymerase to bind and initiate transcription. In contrast, A-DNA is more compact and dehydrated, with a narrower major groove, which hinders the binding of these proteins and makes it less suitable for gene expression. Gene amplification, the reduplication of DNA sequences, increases the amount of gene product, driving cellular proliferation. **Steroid Hormone Action** (5 marks) Steroid hormones exemplify the modulation of gene expression. They are lipophilic and diffuse into target cells, where they bind to intracellular receptors. The hormone-receptor complex then binds to specific DNA sequences (HREs), recruiting the transcriptional machinery to alter gene expression. This leads to changes in enzyme activity, ion channels, or cell behavior. The process is tightly regulated and involves the degradation of the hormone-receptor complex to switch off the signal."
+  }
  ],
  "related": [
-  "DNA replication",
-  "Transcription factors",
-  "Epigenetics",
-  "RNA processing",
-  "Protein synthesis",
-  "Hormone receptors",
-  "Oncogenes",
-  "Inherited metabolic disorders"
+  "Transcription",
+  "Translation",
+  "DNA structure",
+  "Steroid hormone mechanism",
+  "Gene amplification",
+  "Reed-Sternberg cell",
+  "Hodgkin lymphoma",
+  "Central dogma"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

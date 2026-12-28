@@ -1,104 +1,440 @@
 {
  "medical": true,
+ "clinicalScope": "Inheritance patterns in genetic disease for Year 4 medical students in East African and low-resource hospitals",
+ "title": "Inheritance Patterns",
  "subject": "Biochemistry & genetics",
- "summary": "Inheritance patterns describe how genetic variants are transmitted across generations and shape disease risk. Recognizing dominant, recessive, X-linked and mitochondrial inheritance guides history taking, testing and counseling.",
+ "summary": "Inheritance patterns describe how gene variants pass from parents to children and affect disease risk. Autosomal dominant disease needs one changed copy, autosomal recessive needs two, X-linked patterns depend on sex chromosomes, and mitochondrial DNA passes only from mothers.",
  "aka": [
   "Mendelian inheritance",
-  "Genetic transmission"
+  "single-gene inheritance"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal dominant, autosomal recessive, X-linked, mitochondrial"
+  },
+  {
+   "a": "Defect",
+   "b": "One or two pathogenic alleles in a nuclear or mitochondrial gene"
+  },
+  {
+   "a": "Main risk",
+   "b": "Recurrence in future children or relatives"
+  },
+  {
+   "a": "Care",
+   "b": "Accurate history, testing where available, genetic counselling"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Genes are passed from parents to offspring in predictable ways. Patterns determine who may be affected, carrier status, and recurrence risk for families.",
+   "h": "Overview and biological role",
+   "p": "Inheritance patterns explain how genetic variants are transmitted across generations and shape disease risk. Recognising dominant, recessive, X-linked and mitochondrial inheritance guides history taking, testing and counselling.",
    "b": [
-    "Autosomal dominant: one mutant allele causes disease; vertical transmission.",
-    "Autosomal recessive: two mutant alleles required; often seen in siblings.",
-    "X-linked dominant/recessive: sex chromosome location influences risk.",
-    "Mitochondrial: maternal inheritance only."
+    "Autosomal dominant disease appears when one pathogenic allele is present and often shows vertical transmission through generations.",
+    "Autosomal recessive disease usually needs two pathogenic alleles and may appear in siblings without affected parents.",
+    "X-linked inheritance depends on whether the variant is on the X chromosome and whether it is dominant or recessive.",
+    "Mitochondrial inheritance passes only through mothers because mitochondria come from the egg.",
+    "Consanguinity raises the chance that both parents carry the same recessive variant.",
+    "A clear three-generation family history helps distinguish patterns and estimate recurrence risk."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Each cell contains two copies of autosomal genes (one from each parent) and one or two sex‑chromosome copies. Mutations can be loss‑of‑function or gain‑of‑function, affecting protein activity.",
+   "h": "Structure and key components",
+   "p": "Genes are segments of DNA that code for proteins or functional RNA. Humans usually have two copies of each autosomal gene, one from each parent.",
    "b": [
-    "Dominant mutations act even when a normal allele is present.",
-    "Recessive mutations need both alleles altered to manifest.",
-    "X‑linked genes escape inactivation in females, causing variable expression."
+    "Autosomes are chromosomes 1 to 22; sex chromosomes are X and Y.",
+    "Females have two X chromosomes; males have one X and one Y.",
+    "A pathogenic allele is a DNA change that can cause or increase risk of disease.",
+    "Heterozygous means carrying one pathogenic allele; homozygous means carrying two.",
+    "Mitochondrial DNA is a small circular genome separate from nuclear DNA.",
+    "X-inactivation silences one X chromosome in most cells of females, affecting expression of X-linked variants."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Pathogenic variants disrupt normal protein function, leading to disease phenotypes that follow the inheritance rule of the mutated gene.",
+   "h": "Pathway or mechanism step by step",
+   "p": "A child inherits one allele at each locus from each parent, and the combination determines whether disease appears. The pattern depends on chromosome location and dominance.",
    "b": [
-    "Huntington disease – autosomal dominant CAG repeat expansion.",
-    "Cystic fibrosis – autosomal recessive CFTR loss‑of‑function.",
-    "Hemophilia A – X‑linked recessive factor VIII deficiency.",
-    "Leber hereditary optic neuropathy – mitochondrial DNA mutation."
+    "Autosomal dominant: one mutant allele is enough to cause disease; each child of an affected parent has a 50 percent chance.",
+    "Autosomal recessive: two mutant alleles are needed; carriers are usually unaffected; each child of two carriers has a 25 percent chance of disease.",
+    "X-linked recessive: males are affected more often because they have one X; carrier mothers can pass the variant to sons.",
+    "X-linked dominant: one mutant X allele can cause disease in males or females; affected fathers pass it to all daughters and no sons.",
+    "Mitochondrial: all children of an affected mother may inherit the variant; affected fathers do not transmit it.",
+    "De novo variants can appear in a child with no family history, especially in dominant disorders."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Understanding inheritance guides risk assessment, genetic testing, and family counseling, especially in low‑resource settings where targeted testing may be limited.",
+   "h": "Enzymes and cofactors",
+   "p": "Inheritance itself is not an enzyme pathway, but many inherited diseases result from missing or defective enzymes or cofactor handling.",
    "b": [
-    "Take a three‑generation pedigree to spot dominant vs recessive patterns.",
-    "Identify carriers in consanguineous families to prevent recessive disease.",
-    "Consider mitochondrial disease when only maternal relatives are affected."
+    "Phenylalanine hydroxylase needs tetrahydrobiopterin as a cofactor; deficiency causes phenylketonuria, an autosomal recessive disorder.",
+    "Glucose-6-phosphate dehydrogenase is X-linked; deficiency can cause haemolysis after triggers such as fava beans or certain drugs.",
+    "G6PD deficiency is common in malaria-endemic parts of East Africa and offers some protection against severe malaria.",
+    "Enzyme deficiencies often follow autosomal recessive inheritance because one working copy can produce enough enzyme.",
+    "Cofactor defects can mimic enzyme deficiencies and may respond to cofactor supplementation, such as biotin or vitamin B12.",
+    "Newborn screening can detect several inherited metabolic disorders before symptoms appear."
    ],
    "t": [
     {
-     "a": "Pedigree analysis",
-     "b": "What pattern of transmission is present? Helps classify the disorder and estimate recurrence risk."
+     "a": "Peripheral blood smear",
+     "b": "Shows red cell shape abnormalities in inherited red cell membrane disorders such as hereditary elliptocytosis."
     },
     {
-     "a": "Targeted gene test (e.g., CFTR, HTT)",
-     "b": "Does the patient carry the pathogenic variant? Positive result confirms diagnosis; negative may need broader panel."
+     "a": "Family pedigree",
+     "b": "Shows who is affected and helps identify dominant, recessive, X-linked or mitochondrial transmission."
     },
     {
-     "a": "Mitochondrial DNA sequencing",
-     "b": "Is a mtDNA mutation present? Positive supports mitochondrial disease; if unavailable, rely on clinical criteria and maternal history."
+     "a": "Targeted gene testing",
+     "b": "Confirms the pathogenic allele when available and supports counselling and prenatal or preimplantation options."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on pattern recognition, key examples, and counseling points.",
+   "h": "Regulation",
+   "p": "Inheritance patterns describe how genetic variants pass from parents to children and shape disease risk. Each pattern follows predictable transmission rules across generations.",
    "b": [
-    "Dominant: vertical transmission, 50% risk to offspring.",
-    "Recessive: siblings affected, 25% risk to each child of carrier couple.",
-    "X‑linked recessive: males affected, carrier females 50% risk of sons being affected."
+    "Autosomal dominant disease appears when one mutant allele is present and usually shows vertical transmission through every generation.",
+    "Autosomal recessive disease requires two mutant alleles and often appears in siblings without affected parents.",
+    "X-linked inheritance depends on whether the variant is on the X chromosome and whether it is dominant or recessive.",
+    "Mitochondrial inheritance passes variants only through the mother because mitochondria come from the ovum.",
+    "De novo variants can cause dominant disease in a child with unaffected parents.",
+    "Penetrance is the proportion of people with a variant who develop the disease; variable expression means severity differs."
+   ]
+  },
+  {
+   "h": "Integration and energy balance",
+   "p": "This heading does not apply to inheritance patterns because they are genetic transmission rules, not metabolic pathways. No energy balance or metabolic integration exists for this topic.",
+   "b": [
+    "Inheritance patterns do not regulate ATP production, nutrient use, or cellular energy balance.",
+    "No rate-limiting enzyme or metabolic pathway is associated with inheritance patterns themselves.",
+    "Genes may encode metabolic enzymes, but the inheritance pattern is separate from the biochemical reaction.",
+    "Mitochondrial DNA variants can impair oxidative phosphorylation, but transmission remains maternal.",
+    "Energy balance concepts belong to metabolism chapters, not to patterns of gene transmission."
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Recognizing the inheritance pattern guides family history, recurrence risk, testing, and counselling. Examples anchor each pattern in real disease.",
+   "b": [
+    "Autosomal dominant examples include Huntington disease and autosomal dominant polycystic kidney disease.",
+    "Autosomal recessive examples include cystic fibrosis and sickle cell disease.",
+    "X-linked recessive examples include haemophilia A and Duchenne muscular dystrophy.",
+    "Mitochondrial examples include Leber hereditary optic neuropathy and MELAS.",
+    "Consanguinity increases the risk of autosomal recessive conditions in offspring.",
+    "A new dominant mutation may appear with no family history."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Diagnosis combines clinical features, family history, and targeted genetic or protein testing. Results must be interpreted with the inheritance pattern in mind.",
+   "b": [
+    "Karyotype detects large chromosomal abnormalities but not single-gene variants.",
+    "Targeted gene sequencing identifies the specific pathogenic variant in a known gene.",
+    "Carrier testing identifies unaffected people with one recessive allele for counselling.",
+    "Prenatal testing can detect familial variants when the parental mutation is known.",
+    "A negative test does not exclude disease if the gene or variant was not tested.",
+    "Variant interpretation distinguishes pathogenic, likely pathogenic, uncertain significance, likely benign, and benign."
+   ],
+   "t": [
+    {
+     "a": "Family pedigree",
+     "b": "Shows affected relatives and helps distinguish dominant, recessive, X-linked, or mitochondrial transmission."
+    },
+    {
+     "a": "Peripheral blood smear",
+     "b": "Reveals red cell shape abnormalities such as elliptocytosis in hereditary elliptocytosis."
+    },
+    {
+     "a": "Targeted gene panel",
+     "b": "Confirms the causative variant when clinical suspicion matches a known inherited disorder."
+    }
+   ]
+  },
+  {
+   "h": "Disorders and consequences",
+   "p": "Inheritance patterns dictate how genetic disorders are passed down, influencing disease risk and family planning. Understanding these patterns is crucial for clinical reasoning and genetic counseling.",
+   "b": [
+    "Autosomal dominant: one mutated copy causes disease; often vertical transmission.",
+    "Autosomal recessive: two mutated copies needed; often appears in siblings.",
+    "X-linked dominant: affects both sexes but more severe in females.",
+    "X-linked recessive: males affected; females usually carriers.",
+    "Mitochondrial: maternal inheritance; affects energy-producing cells.",
+    "Multifactorial: combination of genes and environment."
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Therapeutic strategies must consider the underlying genetic mechanism, as some conditions are manageable while others are progressive or incurable.",
+   "b": [
+    "Genetic counseling essential for all hereditary conditions.",
+    "Supportive care is mainstay for many progressive disorders.",
+    "Enzyme replacement therapy available for some metabolic diseases.",
+    "Gene therapy is experimental for specific monogenic disorders.",
+    "Preventive measures reduce complications in multifactorial diseases.",
+    "Family screening identifies at-risk relatives."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Misinterpreting inheritance patterns can lead to incorrect risk assessment and inappropriate counseling. Always verify the pattern with a pedigree analysis.",
+   "b": [
+    "Assuming autosomal dominant when pattern is recessive.",
+    "Overlooking X-linked inheritance in male patients.",
+    "Confusing mitochondrial inheritance with maternal transmission.",
+    "Ignoring the role of environment in multifactorial diseases.",
+    "Failing to update family history over time.",
+    "Misinterpreting variable expressivity as incomplete penetrance."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "In exams, identify the inheritance pattern from a pedigree, then link it to the most likely disorder. Always consider the clinical context.",
+   "b": [
+    "Draw a clear pedigree to determine pattern.",
+    "Match pattern to known disorders (e.g., PKU for AR).",
+    "Consider sex-linked patterns in male-predominant diseases.",
+    "Evaluate family history for vertical transmission.",
+    "Apply knowledge to counseling scenarios.",
+    "Distinguish between penetrance and expressivity."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "How can I differentiate autosomal dominant from autosomal recessive on a pedigree?",
-   "a": "Dominant shows affected individuals in each generation; recessive often has unaffected parents with affected siblings."
+   "q": "What is an inheritance pattern?",
+   "a": "It is the way a genetic variant is passed from parents to children across generations."
   },
   {
-   "q": "Why do mitochondrial diseases affect only children of affected mothers?",
-   "a": "Mitochondria are inherited solely from the oocyte; paternal mitochondria are discarded after fertilization."
+   "q": "What does autosomal dominant mean?",
+   "a": "One changed copy of a gene is enough to cause the condition, and it often appears in every generation."
   },
   {
-   "q": "Can a carrier of an autosomal recessive disease ever show symptoms?",
-   "a": "Rarely, if the mutation has a mild dominant effect or if there is a second hit (e.g., environmental stress)."
+   "q": "What does autosomal recessive mean?",
+   "a": "Two changed copies of a gene are needed to cause the condition, and parents are usually unaffected carriers."
+  },
+  {
+   "q": "What is X-linked inheritance?",
+   "a": "The changed gene is on the X chromosome; males are more often affected in X-linked recessive conditions."
+  },
+  {
+   "q": "What is mitochondrial inheritance?",
+   "a": "Variants in mitochondrial DNA are passed from mothers to all their children."
+  },
+  {
+   "q": "Why does inheritance matter on ward rounds?",
+   "a": "It guides family history taking, risk estimation, testing choices and genetic counselling."
   }
  ],
  "exam": [
-  "Describe the inheritance pattern and give one example of an autosomal dominant and an autosomal recessive disorder.",
-  "Interpret a three‑generation pedigree showing vertical transmission and state the recurrence risk for offspring.",
-  "Explain why mitochondrial inheritance results in maternal transmission only."
+  "Compare autosomal dominant and autosomal recessive inheritance — dominant needs one mutant allele and shows vertical transmission; recessive needs two mutant alleles and often appears in siblings.",
+  "Give two autosomal dominant examples — hereditary elliptocytosis and Huntington disease.",
+  "Give two autosomal recessive examples — sickle cell disease and cystic fibrosis.",
+  "Describe X-linked recessive inheritance — gene on the X chromosome; males more often affected; carrier mothers may pass it to sons.",
+  "Describe X-linked dominant inheritance — gene on the X chromosome; affected fathers pass to all daughters and no sons.",
+  "Describe mitochondrial inheritance — passed only from mothers to all offspring; fathers do not transmit.",
+  "What does vertical transmission mean? — disease appears in each generation through parent-to-child transmission.",
+  "Why take a three-generation family history? — it reveals the pattern, identifies at-risk relatives and guides testing.",
+  "What is genetic counselling? — explaining inheritance, recurrence risk, testing options and implications for the family.",
+  "How does consanguinity affect risk? — it increases the chance of both parents carrying the same recessive variant.",
+  "What is penetrance? — the proportion of people with a pathogenic variant who show signs of the condition.",
+  "What is variable expressivity? — the same variant causes different severity or features in different people."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old woman presents with multiple café‑au‑lait spots and neurofibromas. Her father had similar findings. Which inheritance pattern best explains her condition?",
+   "o": [
+    "Autosomal recessive",
+    "X‑linked recessive",
+    "Mitochondrial",
+    "Autosomal dominant",
+    "X‑linked dominant"
+   ],
+   "a": 3,
+   "e": "Neurofibromatosis type 1 follows an autosomal dominant pattern; vertical transmission is typical. Autosomal recessive would skip generations, X‑linked patterns show sex bias, and mitochondrial inheritance is maternal only."
+  },
+  {
+   "q": "A newborn male has severe hemophilia A. His mother is asymptomatic. What is the most likely inheritance mechanism?",
+   "o": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X‑linked recessive",
+    "Mitochondrial",
+    "X‑linked dominant"
+   ],
+   "a": 2,
+   "e": "Hemophilia A is caused by a mutation on the X chromosome and is inherited in an X‑linked recessive manner; males are affected, females are carriers."
+  },
+  {
+   "q": "A couple from a low‑resource setting have two children with cystic fibrosis while their first child is healthy. What inheritance pattern does this illustrate?",
+   "o": [
+    "Autosomal dominant",
+    "X‑linked recessive",
+    "Autosomal recessive",
+    "Mitochondrial",
+    "X‑linked dominant"
+   ],
+   "a": 2,
+   "e": "Cystic fibrosis requires two mutant alleles, so it follows an autosomal recessive pattern; siblings are affected while parents are typically carriers."
+  },
+  {
+   "q": "A 45‑year‑old man reports a family history of early‑onset Parkinson disease affecting his father and paternal grandfather. Which inheritance pattern is most consistent?",
+   "o": [
+    "Autosomal recessive",
+    "Mitochondrial",
+    "Autosomal dominant",
+    "X‑linked recessive",
+    "X‑linked dominant"
+   ],
+   "a": 2,
+   "e": "Early‑onset familial Parkinson disease often follows an autosomal dominant pattern with vertical transmission across generations."
+  },
+  {
+   "q": "A mother notices that all her sons have a mitochondrial disorder, but none of her daughters are affected. Which statement about inheritance is correct?",
+   "o": [
+    "Mitochondrial DNA is transmitted only by fathers",
+    "Mitochondrial DNA is transmitted only by mothers",
+    "X‑linked recessive explains this pattern",
+    "Autosomal dominant explains this pattern",
+    "Mitochondrial DNA is transmitted by both parents"
+   ],
+   "a": 1,
+   "e": "Mitochondrial DNA is inherited exclusively from the mother; both sons and daughters receive it, but clinical expression may be sex‑limited in some disorders."
+  },
+  {
+   "q": "A 12‑year‑old boy presents with severe hereditary elliptocytosis confirmed on smear. His mother is unaffected, and his older sister is also affected. Which inheritance pattern fits best?",
+   "o": [
+    "Autosomal recessive",
+    "X‑linked recessive",
+    "Autosomal dominant",
+    "Mitochondrial",
+    "X‑linked dominant"
+   ],
+   "a": 0,
+   "e": "Hereditary elliptocytosis is usually autosomal recessive; both parents can be carriers, leading to affected siblings while parents remain asymptomatic."
+  },
+  {
+   "q": "A 28-year-old man has elliptocytes on peripheral smear and his father has mild anaemia. Which inheritance pattern is most likely?",
+   "o": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X-linked recessive",
+    "Mitochondrial",
+    "X-linked dominant"
+   ],
+   "a": 0,
+   "e": "Hereditary elliptocytosis is usually autosomal dominant, so one affected parent can transmit it; recessive patterns would not typically show disease in every generation."
+  },
+  {
+   "q": "A couple are both carriers of an autosomal recessive condition. What is the risk that each child is affected?",
+   "o": [
+    "0%",
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "a": 1,
+   "e": "Two carrier parents have a 25% risk of an affected child per pregnancy; X-linked risks differ by child sex."
+  },
+  {
+   "q": "A mother is an asymptomatic carrier of an X-linked recessive disorder. What is the risk that each son is affected?",
+   "o": [
+    "0%",
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "a": 2,
+   "e": "A carrier mother passes the mutant X to half her sons, who are affected because they have only one X; daughters are usually carriers."
+  },
+  {
+   "q": "Which disorder is an example of autosomal recessive inheritance?",
+   "o": [
+    "Hereditary elliptocytosis",
+    "Marfan syndrome",
+    "Sickle cell disease",
+    "Huntington disease",
+    "Achondroplasia"
+   ],
+   "a": 2,
+   "e": "Sickle cell disease requires two mutant alleles and is common in malaria-endemic regions including East Africa; elliptocytosis and Marfan are dominant."
+  },
+  {
+   "q": "A child has a mitochondrial disorder inherited from an affected mother. Which statement is correct?",
+   "o": [
+    "Only sons are affected",
+    "Only daughters are affected",
+    "All children may inherit it",
+    "Fathers transmit it equally",
+    "It skips every generation"
+   ],
+   "a": 2,
+   "e": "Mitochondrial DNA is maternally inherited, so an affected mother may transmit to children of either sex; fathers do not transmit mitochondria."
+  },
+  {
+   "q": "Which feature supports autosomal dominant inheritance in a pedigree?",
+   "o": [
+    "Disease skips generations",
+    "Affected individuals in every generation",
+    "Only males affected",
+    "Parents always unaffected",
+    "Equal male and female carrier status only"
+   ],
+   "a": 1,
+   "e": "Vertical transmission with affected individuals in each generation suggests dominant inheritance; skipped generations suggest recessive."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define autosomal dominant inheritance and give two examples.",
+   "marks": 5,
+   "answer": "One mutant allele causes disease. Vertical transmission occurs, so affected individuals appear in each generation. Each child of an affected parent has a 50 percent risk. Examples: hereditary elliptocytosis and familial medullary thyroid carcinoma."
+  },
+  {
+   "q": "Define autosomal recessive inheritance and give two examples.",
+   "marks": 5,
+   "answer": "Two mutant alleles are required for disease. Parents are usually unaffected carriers and each child has a 25 percent risk. The condition often appears in siblings rather than parents. Examples: sickle cell disease and cystic fibrosis."
+  },
+  {
+   "q": "Describe X-linked recessive inheritance and give one example.",
+   "marks": 5,
+   "answer": "The variant is on the X chromosome. Males are usually affected because they have one X chromosome; females are usually carriers. Affected males cannot pass the trait to sons. Example: haemophilia A."
+  },
+  {
+   "q": "Describe mitochondrial inheritance and give one example.",
+   "marks": 5,
+   "answer": "Mitochondrial DNA is inherited only from the mother. All children of an affected mother may inherit the variant; children of an affected father do not. Example: Leber hereditary optic neuropathy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Compare and contrast autosomal dominant and autosomal recessive inheritance patterns, including mechanisms, clinical features, genetic counselling and examples relevant to low-resource hospitals.",
+   "marks": 20,
+   "answer": "**Definition and mechanism (5 marks)** Autosomal dominant disease occurs when one mutant allele is sufficient to cause disease. The mutant gene is on an autosome and is transmitted vertically from parent to child. Autosomal recessive disease requires two mutant alleles, one inherited from each parent. Parents are usually unaffected carriers. **Transmission and family patterns (5 marks)** Autosomal dominant conditions typically appear in every generation. Each child of an affected parent has a 50 percent risk. Autosomal recessive conditions often skip generations and appear in siblings of one generation. When both parents are carriers, each child has a 25 percent risk of disease, a 50 percent risk of being a carrier and a 25 percent risk of inheriting no variant. **Clinical examples (4 marks)** Autosomal dominant examples include hereditary elliptocytosis, diagnosed by elliptocytes on the peripheral blood smear, and familial medullary thyroid carcinoma, which accounts for about 10 percent of medullary carcinomas. Autosomal recessive examples include sickle cell disease, common in East Africa, and cystic fibrosis. **Investigations (2 marks)** Testing may include peripheral blood smear, haemoglobin electrophoresis, targeted gene mutation testing and family studies. In low-resource settings, clinical history and examination may guide which tests are prioritised. **Genetic counselling and complications (4 marks)** Explain recurrence risks, offer carrier testing where available, and discuss implications for relatives. Complications include late diagnosis, stigma, delayed treatment and missed opportunities for screening family members. Counselling should be non-directive and adapted to local language and resources."
+  }
  ],
  "related": [
-  "Genetic counseling",
-  "Pedigree analysis",
-  "Mendelian genetics",
-  "Carrier screening",
-  "Mitochondrial disorders",
-  "Population genetics"
+  "Autosomal dominant inheritance",
+  "Autosomal recessive inheritance",
+  "X-linked inheritance",
+  "Mitochondrial inheritance",
+  "Hereditary elliptocytosis",
+  "Sickle cell disease",
+  "Cystic fibrosis",
+  "Genetic counselling"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

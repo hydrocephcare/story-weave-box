@@ -1,153 +1,536 @@
 {
  "medical": true,
+ "clinicalScope": "Ectopic pregnancy in women of reproductive age presenting to East African hospitals.",
+ "title": "Ectopic Pregnancy Study Page",
  "subject": "Obstetrics & gynaecology",
- "summary": "An ectopic pregnancy is implantation of a fertilized egg outside the uterine cavity, most often in the fallopian tube. Prompt diagnosis and treatment prevent rupture, hemorrhage, and infertility.",
+ "summary": "A pregnancy growing outside the womb, usually in a fallopian tube. It can rupture and cause dangerous internal bleeding. Technically, it is implantation of a fertilised ovum outside the uterine cavity.",
  "aka": [
-  "tubal pregnancy"
+  "Tubal pregnancy",
+  "Extrauterine pregnancy"
+ ],
+ "glance": [
+  {
+   "a": "Site",
+   "b": "Fallopian tube in about 95 percent of cases."
+  },
+  {
+   "a": "Key test",
+   "b": "Positive pregnancy test with no intrauterine sac on transvaginal ultrasound."
+  },
+  {
+   "a": "Danger sign",
+   "b": "Collapse with shoulder-tip pain and cervical excitation after rupture."
+  },
+  {
+   "a": "Treatment",
+   "b": "Methotrexate for stable small cases; emergency surgery if unstable or ruptured."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Ectopic pregnancy occurs when the embryo implants in a non‑uterine site, typically the ampullary portion of the tube. Diagnosis requires a positive pregnancy test plus evidence that the gestational sac is not intrauterine.",
+   "h": "Definition and classification",
+   "p": "Ectopic pregnancy means implantation of a fertilised ovum outside the uterine cavity. Most occur in the fallopian tube.",
    "b": [
-    "Positive β‑hCG with no intrauterine gestational sac on transvaginal ultrasound",
-    "Serial β‑hCG that rises slower than the expected 66% per 48 h in normal pregnancy"
+    "Implantation outside the uterus, usually in the ampulla of the fallopian tube.",
+    "About 95 percent are tubal; the rest are ovarian, cervical, abdominal or interstitial.",
+    "Tubal ectopic is further divided by site: ampullary, isthmic, fimbrial or interstitial.",
+    "Heterotopic pregnancy means one intrauterine and one ectopic pregnancy at the same time.",
+    "A ruptured ectopic causes haemoperitoneum and may lead to hypovolaemic shock.",
+    "A resolving ectopic may leave a tubal adnexal mass or persistent trophoblastic tissue."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It affects sexually active women of reproductive age, especially those with tubal damage. Exact community figures for Kenya are not certain.",
+   "b": [
+    "Women with previous ectopic pregnancy, pelvic infection or tubal surgery are at highest risk.",
+    "It is a leading cause of first-trimester maternal death in low-resource settings.",
+    "Delayed presentation is common where ultrasound and blood tests are not readily available.",
+    "Rupture and death rates are higher where emergency surgery is delayed.",
+    "Sexually transmitted infections that damage tubes increase risk in East Africa.",
+    "Assisted conception slightly raises the chance of ectopic implantation."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Anything that slows tubal transport or damages the tube raises risk. A copper IUD does not itself cause ectopic pregnancy.",
+   "b": [
+    "Previous ectopic pregnancy strongly increases recurrence risk.",
+    "Pelvic inflammatory disease causes tubal scarring and abnormal ciliary function.",
+    "Prior tubal surgery, including sterilisation, distorts tubal anatomy.",
+    "Smoking impairs tubal motility and embryo transport.",
+    "Conception with an intrauterine contraceptive device in situ makes ectopic more likely if pregnancy occurs.",
+    "Assisted reproductive technology can rarely result in tubal implantation."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A damaged tube traps the embryo, which implants and grows until the tube stretches or ruptures. Bleeding then irritates the peritoneum.",
+   "b": [
+    "Tubal damage slows embryo movement, so implantation occurs inside the tube.",
+    "The growing embryo causes tubal distension and one-sided lower abdominal pain.",
+    "Trophoblastic invasion produces scanty dark vaginal bleeding from falling hormone levels.",
+    "Rupture causes intraperitoneal bleeding and peritoneal irritation.",
+    "Blood tracking under the diaphragm causes referred shoulder-tip pain.",
+    "Cervical movement elicits pain because blood and inflammation are present in the pouch of Douglas."
    ],
    "t": [
     {
-     "a": "Serum β‑hCG (quantitative)",
-     "b": "Is the level above the discriminatory zone (~1500 IU/L) without intrauterine sac? Supports ectopic."
+     "a": "Urine pregnancy test",
+     "b": "Confirms possible pregnancy; a negative test makes ectopic very unlikely."
+    },
+    {
+     "a": "Quantitative serum beta-hCG",
+     "b": "Slow rise or plateau suggests ectopic rather than normal intrauterine pregnancy."
+    },
+    {
+     "a": "Transvaginal ultrasound",
+     "b": "Shows no intrauterine gestational sac, possible adnexal mass or free fluid."
+    },
+    {
+     "a": "Pouch of Douglas fluid",
+     "b": "Free fluid on scan supports haemoperitoneum from a ruptured ectopic."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "An ectopic pregnancy is implantation of a fertilised egg outside the uterine cavity, most often in the ampulla of the fallopian tube. The growing embryo stretches and ruptures the tube, causing bleeding into the peritoneal cavity.",
+   "b": [
+    "Gross: dilated, blood-stained fallopian tube with trophoblastic tissue and blood clot.",
+    "Microscopic: chorionic villi and trophoblast outside the endometrium.",
+    "Organs affected: fallopian tube, ovary, cervix, abdomen, peritoneal cavity.",
+    "Rupture causes haemoperitoneum, hypovolaemia and possible shock.",
+    "Tubal damage may reduce future fertility.",
+    "Most ectopic pregnancies occur in the ampulla of the fallopian tube."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "A patient may have amenorrhoea, lower abdominal pain and scanty dark vaginal bleeding. A ruptured ectopic pregnancy can cause collapse with shoulder-tip pain.",
+   "b": [
+    "Amenorrhoea followed by unilateral lower abdominal pain.",
+    "Scanty dark brown vaginal bleeding.",
+    "Shoulder-tip pain from blood irritating the diaphragm.",
+    "Cervical excitation and adnexal tenderness on examination.",
+    "Collapse, pallor and tachycardia if ruptured.",
+    "Classic triad of pain, bleeding and amenorrhoea is not always present."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about missed periods, pregnancy possibility, pain, bleeding and risk factors such as pelvic infection or previous ectopic pregnancy. Examine for shock, abdominal tenderness and cervical excitation.",
+   "b": [
+    "History of amenorrhoea or irregular bleeding with possible pregnancy.",
+    "Previous ectopic pregnancy, pelvic inflammatory disease or tubal surgery.",
+    "Current intrauterine contraceptive device or assisted conception.",
+    "Smoking as a modifiable risk factor.",
+    "Abdominal tenderness, guarding or rebound in the lower abdomen.",
+    "Cervical excitation and adnexal mass or tenderness on vaginal examination."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Use urine pregnancy test, quantitative beta-hCG and transvaginal ultrasound to locate the pregnancy and assess for free fluid. Serial beta-hCG helps when the scan is inconclusive.",
+   "b": [
+    "Positive pregnancy test with no intrauterine sac on transvaginal scan.",
+    "Free fluid in the pouch of Douglas suggests haemoperitoneum.",
+    "Serial beta-hCG rising slowly or falling abnormally supports ectopic pregnancy.",
+    "Beta-hCG above about 1,500 to 2,000 IU/L with no intrauterine sac is concerning.",
+    "Unstable patient needs resuscitation and urgent surgical exploration.",
+    "Stable small unruptured ectopic with low hCG may receive methotrexate."
+   ],
+   "t": [
+    {
+     "a": "Urine pregnancy test",
+     "b": "Answers whether the patient is pregnant; positive result supports ectopic pregnancy with pain and bleeding."
+    },
+    {
+     "a": "Quantitative serum beta-hCG",
+     "b": "Answers pregnancy hormone level; a slow rise or plateau suggests ectopic rather than intrauterine pregnancy."
+    },
+    {
+     "a": "Transvaginal ultrasound",
+     "b": "Answers whether an intrauterine pregnancy is present; no sac with free fluid in the pouch of Douglas supports ectopic pregnancy."
+    },
+    {
+     "a": "Haemoglobin and blood group",
+     "b": "Answers anaemia and cross-match needs; low haemoglobin suggests significant internal bleeding."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Ectopic pregnancy must be distinguished from other causes of early pregnancy pain and bleeding, and from non-pregnancy causes of acute pelvic pain. A positive pregnancy test with pain or bleeding makes ectopic pregnancy likely until proven otherwise.",
+   "b": [
+    "Miscarriage: bleeding with crampy pain, products passed, and an intrauterine sac or tissue on scan.",
+    "Ruptured ovarian cyst: sudden one-sided pain, often mid-cycle, with a positive or negative pregnancy test depending on cycle.",
+    "Appendicitis: right iliac fossa pain, fever, anorexia, and a negative pregnancy test.",
+    "Pelvic inflammatory disease: bilateral lower abdominal pain, fever, discharge, cervical excitation, and a negative pregnancy test.",
+    "Degenerating fibroid: acute pelvic pain in a patient with known fibroids and a negative pregnancy test.",
+    "Urinary tract infection: dysuria and frequency, with a negative pregnancy test."
+   ],
+   "t": [
+    {
+     "a": "Urine pregnancy test",
+     "b": "Positive in ectopic pregnancy and intrauterine pregnancy; negative makes ectopic unlikely."
+    },
+    {
+     "a": "Transvaginal ultrasound",
+     "b": "Shows intrauterine sac if pregnancy is inside uterus; empty uterus with adnexal mass or free fluid supports ectopic."
+    },
+    {
+     "a": "Quantitative beta-hCG",
+     "b": "Slow rise or plateau over 48 hours suggests ectopic rather than normal intrauterine pregnancy."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The American Society for Reproductive Medicine grades tubal ectopic pregnancy by size, presence of cardiac activity, and rupture risk. Stages guide medical vs surgical management.",
+   "p": "Severity depends on whether the ectopic has ruptured and whether the patient is haemodynamically unstable. Unruptured ectopics may be managed medically or expectantly; ruptured ectopics need emergency surgery.",
    "b": [
-    "Stage I: <3 cm, no cardiac activity, stable",
-    "Stage II: 3‑5 cm or cardiac activity, stable",
-    "Stage III: rupture or hemodynamic instability"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Risk factors disrupt tubal transport or mucosal integrity, allowing implantation outside the uterus.",
-   "b": [
-    "Prior tubal surgery or pelvic inflammatory disease (most common)",
-    "Previous ectopic pregnancy",
-    "In vitro fertilisation",
-    "Smoking",
-    "Tubal pathology from tuberculosis (relevant in low‑resource settings)",
-    "Use of intra‑uterine device (copper) – rare but possible"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often present with early pregnancy symptoms plus pain or bleeding.",
-   "b": [
-    "Unilateral lower abdominal or pelvic pain",
-    "Spotting or light vaginal bleeding",
-    "Shoulder tip pain if intraperitoneal bleed",
-    "Syncope or tachycardia if rupture"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Combine clinical suspicion with targeted tests to confirm location and assess stability.",
-   "b": [
-    "Assess hemodynamic status before imaging"
+    "Unruptured: patient stable, no free blood, small adnexal mass, and hCG below about 5,000 IU/L.",
+    "Ruptured: collapse, shoulder-tip pain, abdominal tenderness, guarding, cervical excitation, and free fluid on scan.",
+    "Haemodynamically unstable: low blood pressure, fast pulse, pallor, and signs of internal bleeding.",
+    "Expectant management: suitable only for selected stable patients with very low and falling hCG.",
+    "Medical treatment: methotrexate for stable, small, unruptured ectopic with low hCG and no fetal cardiac activity.",
+    "Surgical treatment: laparotomy or laparoscopy with salpingectomy or salpingotomy for rupture, instability, or failed medical therapy."
    ],
    "t": [
     {
-     "a": "Serum progesterone",
-     "b": "Low levels (<5 ng/mL) favor non‑viable ectopic; not definitive"
+     "a": "Shock index",
+     "b": "Pulse divided by systolic blood pressure; higher values indicate greater blood loss and need for urgent resuscitation."
     },
     {
-     "a": "Culdocentesis (if ultrasound unavailable)",
-     "b": "Detect intra‑abdominal blood; positive fluid indicates possible rupture."
+     "a": "Pouch of Douglas fluid",
+     "b": "Free fluid on ultrasound suggests haemoperitoneum from a ruptured ectopic pregnancy."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapid deterioration signals rupture and massive hemorrhage, a surgical emergency.",
+   "h": "Management, step by step",
+   "p": "First assess airway, breathing, circulation, and pregnancy status, then decide between expectant, medical, or surgical management based on stability and ultrasound findings. Resuscitate immediately if ruptured or unstable.",
    "b": [
-    "Sudden worsening pain",
-    "Hypotension or tachycardia",
-    "Abdominal rigidity",
-    "Drop in hemoglobin"
+    "Confirm pregnancy with urine or serum beta-hCG and assess blood pressure, pulse, and consciousness.",
+    "Perform transvaginal ultrasound to locate the pregnancy and look for free fluid in the pouch of Douglas.",
+    "Insert two wide-bore cannulae, take blood for group and cross-match, and start intravenous fluids if unstable.",
+    "Give methotrexate only to stable patients with unruptured ectopic, low hCG, no fetal heartbeat, and reliable follow-up.",
+    "Perform emergency laparotomy or laparoscopy for rupture, haemodynamic instability, or failed medical treatment.",
+    "Arrange serial beta-hCG after methotrexate or expectant management until the level falls to negative."
+   ],
+   "t": [
+    {
+     "a": "Beta-hCG trend",
+     "b": "A fall after methotrexate indicates success; a rise or plateau suggests treatment failure and need for surgery."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the ectopic while preserving fertility when possible. Choose medical or surgical therapy based on stability, size, and β‑hCG level.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Methotrexate stops trophoblast cell division by interfering with folate metabolism. Intravenous fluids restore circulating volume in patients with haemorrhage or shock.",
    "b": [
-    "Methotrexate (systemic) for stable patients with β‑hCG <5000 IU/L, no cardiac activity, and mass <3.5 cm – inhibits trophoblastic DNA synthesis",
-    "Laparoscopic salpingostomy or salpingectomy for rupture or contraindication to methotrexate – removes ectopic tissue while sparing tube when feasible",
-    "Supportive IV fluids and blood transfusion if hemorrhagic"
+    "Methotrexate mechanism: inhibits dihydrofolate reductase, reducing DNA synthesis in rapidly dividing trophoblastic tissue.",
+    "Methotrexate pharmacokinetics: given by injection, metabolised in the liver, eliminated by the kidneys.",
+    "Methotrexate adverse effects: mouth ulcers, nausea, abdominal pain, liver inflammation, and rare bone marrow suppression.",
+    "Methotrexate contraindications: breastfeeding, significant liver or kidney disease, blood disorders, and active infection.",
+    "Methotrexate interactions: avoid non-steroidal anti-inflammatory drugs and certain antibiotics that increase toxicity.",
+    "Methotrexate monitoring: serial beta-hCG, liver enzymes, and blood counts until remission is confirmed."
+   ],
+   "t": [
+    {
+     "a": "Intravenous crystalloid",
+     "b": "Expands intravascular volume rapidly in hypovolaemic shock from intraperitoneal bleeding."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Monitor β‑hCG until undetectable to ensure resolution and counsel on future pregnancy risk.",
+   "h": "Complications and red flags",
+   "p": "An ectopic pregnancy is a pregnancy implanted outside the uterus, most often in a fallopian tube. It can rupture and cause life-threatening internal bleeding.",
    "b": [
-    "Serial β‑hCG weekly until <5 IU/L",
-    "Counsel delayed conception (≥3 months) after treatment",
-    "Discuss contraception; copper IUD is safe even after prior ectopic"
+    "Rupture causes intraperitoneal bleeding, shock, shoulder-tip pain from diaphragmatic irritation, and cervical excitation on examination.",
+    "Slow beta-hCG rise with no intrauterine sac on transvaginal scan supports ectopic pregnancy.",
+    "Red flags are collapse, severe abdominal pain, heavy vaginal bleeding, tachycardia, hypotension, and pallor.",
+    "Unstable patients need immediate resuscitation and emergency surgery, usually salpingectomy.",
+    "Methotrexate is only for stable, small, unruptured ectopic pregnancy with low beta-hCG and no fetal cardiac activity.",
+    "Future fertility is reduced and the risk of another ectopic pregnancy is increased."
+   ],
+   "t": [
+    {
+     "a": "Transvaginal ultrasound",
+     "b": "Shows no intrauterine pregnancy, possible adnexal mass, or free fluid in the pouch of Douglas."
+    },
+    {
+     "a": "Quantitative beta-hCG",
+     "b": "Slow rise or plateau supports ectopic pregnancy; falling levels may indicate resolving miscarriage or ectopic."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other early‑pregnancy conditions can mimic ectopic signs.",
+   "h": "Mother, baby and child",
+   "p": "This condition affects pregnant women and can endanger the mother; there is no viable baby. It is not relevant to breastfeeding, newborns, children, older people, kidney disease, liver disease, or HIV specifically.",
    "b": [
-    "Corpus luteum cyst – can appear as adnexal mass but lacks β‑hCG rise",
-    "Miscarriage (incomplete) – bleeding and pain but intrauterine sac may be seen",
-    "Appendicitis – right lower quadrant pain without pregnancy signs"
+    "Pregnancy: amenorrhoea, lower abdominal pain, scanty dark vaginal bleeding, and possible collapse from rupture.",
+    "Breastfeeding: not applicable because ectopic pregnancy is not a live birth.",
+    "Newborns: not applicable; ectopic pregnancy cannot produce a live newborn.",
+    "Children: not applicable; this condition occurs in reproductive-age women.",
+    "Older people: not applicable; ectopic pregnancy occurs in women of reproductive age.",
+    "Kidney and liver disease: no specific changes in management are required from standard ectopic pregnancy care.",
+    "HIV: HIV status does not change the diagnosis or standard management of ectopic pregnancy."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings may be falsely reassuring.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on reducing tubal damage and early detection. Follow-up confirms resolution and supports future reproductive planning.",
    "b": [
-    "Very low β‑hCG early in ectopic may be below discriminatory zone, appearing normal",
-    "Ultrasound may miss a small tubal pregnancy if operator inexperienced"
+    "Primary prevention: treat pelvic infection promptly and avoid smoking to reduce tubal damage and ectopic risk.",
+    "Secondary prevention: early pregnancy test and ultrasound in women with pain or bleeding to detect ectopic before rupture.",
+    "Tertiary prevention: after treatment, follow beta-hCG until negative and counsel about increased risk of recurrence.",
+    "Vaccination: no vaccine prevents ectopic pregnancy.",
+    "Screening: no population screening; test any woman of reproductive age with pelvic pain and possible pregnancy.",
+    "Public health: improve access to antenatal care, infection treatment, and emergency obstetric services in low-resource settings."
+   ],
+   "t": [
+    {
+     "a": "Serial beta-hCG after treatment",
+     "b": "Falling to negative confirms resolution; a rising or plateauing level suggests persistent trophoblastic tissue."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe abdominal pain with fainting or dizziness",
-  "Rapidly rising heart rate or low blood pressure",
-  "Shoulder tip pain indicating intra‑abdominal bleed"
+  "Missed period with lower abdominal pain",
+  "Vaginal bleeding after a positive pregnancy test",
+  "Sudden severe abdominal pain with dizziness or fainting",
+  "Shoulder-tip pain with collapse",
+  "Heavy vaginal bleeding with weakness"
  ],
  "faq": [
   {
-   "q": "Can an IUD cause ectopic pregnancy?",
-   "a": "A copper IUD greatly reduces overall pregnancy risk; if pregnancy occurs, the relative chance of it being ectopic is higher, but the IUD itself is not a direct cause."
+   "q": "What is an ectopic pregnancy?",
+   "a": "A pregnancy implanted outside the uterus, most often in the fallopian tube."
   },
   {
-   "q": "Why is methotrexate preferred over surgery in some cases?",
-   "a": "Methotrexate avoids surgery, preserves tubal anatomy, and is effective when the ectopic is small, unruptured, and the patient is hemodynamically stable."
+   "q": "What are the danger signs of rupture?",
+   "a": "Sudden severe lower abdominal pain, shoulder-tip pain, fainting, and heavy bleeding."
   },
   {
-   "q": "What is the role of serial β‑hCG in management?",
-   "a": "It confirms treatment success; a falling level >15% per 48 h indicates resolution, while plateauing or rising levels suggest treatment failure."
+   "q": "Can a future pregnancy be normal after ectopic pregnancy?",
+   "a": "Yes, many people conceive normally afterward, but the risk of another ectopic is higher."
+  },
+  {
+   "q": "Does an intrauterine contraceptive device prevent ectopic pregnancy?",
+   "a": "It lowers overall pregnancy risk, but if pregnancy occurs with a device in place, ectopic is more likely."
   }
  ],
  "exam": [
-  "Describe the diagnostic criteria for ectopic pregnancy and the role of the discriminatory β‑hCG level.",
-  "Explain how you would decide between medical and surgical management in a stable patient.",
-  "List the red‑flag signs that mandate urgent surgical intervention."
+  "What is the most common site of ectopic pregnancy? — Ampulla of the fallopian tube, accounting for about 95% of cases.",
+  "Name three risk factors. — Previous ectopic pregnancy, pelvic inflammatory disease, tubal surgery, intrauterine device in situ, assisted conception, smoking.",
+  "What are the classic presenting symptoms? — Amenorrhoea, lower abdominal pain, and scanty dark vaginal bleeding.",
+  "What examination finding suggests rupture? — Cervical excitation with adnexal tenderness and possible free fluid.",
+  "Which scan is preferred for diagnosis? — Transvaginal ultrasound showing no intrauterine pregnancy with a positive pregnancy test.",
+  "What does free fluid in the pouch of Douglas suggest? — Possible haemoperitoneum from a ruptured ectopic pregnancy.",
+  "How should serial beta-hCG results be interpreted? — A slow rise rather than the expected rapid increase supports ectopic pregnancy.",
+  "What is the first step in an unstable patient? — Immediate resuscitation followed by emergency laparotomy or laparoscopic salpingectomy.",
+  "When is methotrexate appropriate? — Stable patient, small unruptured ectopic, beta-hCG below about 5,000 IU/L.",
+  "Why is expectant management not suitable for everyone? — It is only for selected stable, asymptomatic cases with falling hormone levels.",
+  "What follow-up is needed after methotrexate? — Serial beta-hCG until it becomes negative.",
+  "Can a copper intrauterine device be used after ectopic pregnancy? — Yes, previous ectopic pregnancy is not a contraindication."
+ ],
+ "mcqs": [
+  {
+   "q": "A woman with amenorrhoea and lower abdominal pain has a positive urine pregnancy test. Transvaginal ultrasound shows no intrauterine pregnancy and free fluid in the pouch of Douglas. Which finding best supports ectopic pregnancy?",
+   "o": [
+    "Serum beta-hCG rising by more than 66% over 48 hours",
+    "Serum beta-hCG rising slowly over 48 hours",
+    "Serum beta-hCG falling rapidly over 48 hours",
+    "Serum progesterone above 50 nmol/L",
+    "Endometrial thickness above 15 mm on scan"
+   ],
+   "a": 1,
+   "e": "Slow beta-hCG rise supports ectopic pregnancy; a normal early intrauterine pregnancy usually rises by about 66% or more over 48 hours. Rapid fall suggests resolving pregnancy, high progesterone is not diagnostic, and endometrial thickness does not exclude ectopic."
+  },
+  {
+   "q": "A ruptured ectopic pregnancy is suspected. Which examination finding is expected on pelvic examination?",
+   "o": [
+    "Painless cervix with no uterine tenderness",
+    "Cervical excitation with adnexal tenderness",
+    "Generalised peritonism without adnexal findings",
+    "Uterine contractions with fetal parts palpable",
+    "Painless vaginal bleeding with a closed cervix"
+   ],
+   "a": 1,
+   "e": "Ruptured ectopic pregnancy commonly causes cervical excitation and adnexal tenderness due to blood and irritation in the pelvis. Painless cervix, contractions, fetal parts, or painless bleeding with closed cervix do not fit this entity."
+  },
+  {
+   "q": "Which is a risk factor for ectopic pregnancy?",
+   "o": [
+    "Previous pelvic inflammatory disease",
+    "Previous copper IUD use without current insertion",
+    "Previous caesarean section alone",
+    "Regular combined oral contraceptive use",
+    "Nulliparity alone"
+   ],
+   "a": 0,
+   "e": "Pelvic inflammatory disease damages tubes and increases ectopic risk. Past copper IUD use is not a contraindication or listed risk, caesarean section alone is not a tubal risk factor, and combined pills reduce pregnancy risk."
+  },
+  {
+   "q": "A stable patient has a small unruptured ectopic pregnancy and serum beta-hCG below 5000 IU/L. Which management is appropriate?",
+   "o": [
+    "Emergency laparotomy",
+    "Methotrexate",
+    "Expectant care without follow-up",
+    "Uterine evacuation",
+    "Oral progesterone"
+   ],
+   "a": 1,
+   "e": "Methotrexate may be used for stable, small, unruptured ectopic pregnancy with hCG below about 5000 IU/L. Emergency surgery is for instability or rupture, evacuation treats intrauterine pregnancy, and progesterone is not treatment."
+  },
+  {
+   "q": "Which site accounts for about 95% of ectopic pregnancies?",
+   "o": [
+    "Cornua of uterus",
+    "Ampulla of fallopian tube",
+    "Fimbrial end of tube",
+    "Ovary",
+    "Cervix"
+   ],
+   "a": 1,
+   "e": "About 95% of ectopic pregnancies implant in the ampulla of the fallopian tube. Cornual, fimbrial, ovarian and cervical sites are much less common and are different entities."
+  },
+  {
+   "q": "A woman with possible pregnancy presents with collapse and shoulder-tip pain. What is the immediate priority?",
+   "o": [
+    "Quantitative beta-hCG",
+    "Transvaginal ultrasound",
+    "Resuscitation and emergency surgery",
+    "Methotrexate",
+    "Repeat urine pregnancy test"
+   ],
+   "a": 2,
+   "e": "Collapse suggests ruptured ectopic pregnancy with haemorrhage; immediate resuscitation and emergency laparoscopy or laparotomy take priority over tests or methotrexate."
+  },
+  {
+   "q": "A woman with amenorrhoea and lower abdominal pain has a positive pregnancy test. Transvaginal ultrasound shows no intrauterine pregnancy and free fluid in the pouch of Douglas. She is pale, tachycardic and hypotensive. What is the next step in management?",
+   "o": [
+    "Methotrexate injection",
+    "Expectant observation",
+    "Repeat beta-hCG in 48 hours",
+    "Resuscitation and emergency laparoscopy or laparotomy",
+    "Oral contraceptive pills"
+   ],
+   "a": 3,
+   "e": "Hypotension and tachycardia indicate rupture and haemorrhagic shock, so resuscitation and emergency surgery are required. Methotrexate is only for stable, small, unruptured ectopic pregnancy with low beta-hCG. Observation and delayed beta-hCG are unsafe in an unstable patient. Oral contraceptives do not treat ectopic pregnancy."
+  },
+  {
+   "q": "A stable patient has a small unruptured ectopic pregnancy and a beta-hCG of 4,000 IU/L. Which treatment is appropriate?",
+   "o": [
+    "Methotrexate",
+    "Emergency salpingectomy",
+    "Expectant management only",
+    "Combined oral contraceptives",
+    "Uterine evacuation"
+   ],
+   "a": 0,
+   "e": "Methotrexate is suitable for stable, small, unruptured ectopic pregnancy with beta-hCG below about 5,000 IU/L. Surgery is reserved for rupture, instability, larger masses or higher beta-hCG. Expectant management alone is not standard here. Oral contraceptives and uterine evacuation do not treat ectopic pregnancy."
+  },
+  {
+   "q": "Which finding on examination supports ruptured ectopic pregnancy?",
+   "o": [
+    "Cervical excitation and adnexal tenderness",
+    "Painless vaginal bleeding",
+    "Hypertension with bradycardia",
+    "Focal limb weakness",
+    "Rash and joint swelling"
+   ],
+   "a": 0,
+   "e": "Cervical excitation and adnexal tenderness indicate peritoneal irritation from blood or tubal rupture. Painless bleeding is not typical. Hypertension with bradycardia is not a feature. Limb weakness and rash are unrelated."
+  },
+  {
+   "q": "A patient with an intrauterine copper device becomes pregnant. Which statement is correct?",
+   "o": [
+    "The device is a contraindication to future copper device use",
+    "Ectopic pregnancy is impossible",
+    "The device increases relative risk of ectopic pregnancy",
+    "The device must remain in place throughout pregnancy",
+    "Pregnancy with the device always requires hysterectomy"
+   ],
+   "a": 2,
+   "e": "A copper device in situ is a risk factor for ectopic pregnancy, though intrauterine pregnancy is still possible. Past ectopic pregnancy, clot and pelvic surgery are not contraindications to future copper device use. Hysterectomy is never indicated solely for this situation."
+  },
+  {
+   "q": "Which patient group should raise special concern for ectopic pregnancy?",
+   "o": [
+    "Patients with no sexual history",
+    "Patients with previous pelvic inflammatory disease",
+    "Patients with regular menstrual cycles only",
+    "Patients without vaginal bleeding",
+    "Patients with hypertension alone"
+   ],
+   "a": 1,
+   "e": "Previous pelvic inflammatory disease damages tubes and increases ectopic risk. Ectopic pregnancy can occur without bleeding and in patients with irregular cycles. No sexual history makes pregnancy unlikely. Hypertension alone is not a risk factor."
+  },
+  {
+   "q": "A ruptured ectopic pregnancy causes intraperitoneal bleeding. What is the most serious immediate complication?",
+   "o": [
+    "Hypovolaemic shock",
+    "Chronic hypertension",
+    "Hyperglycaemia",
+    "Peripheral neuropathy",
+    "Joint effusion"
+   ],
+   "a": 0,
+   "e": "Rapid intraperitoneal blood loss can cause hypovolaemic shock and death without urgent resuscitation and surgery. Chronic hypertension, hyperglycaemia, neuropathy and joint effusion are not immediate complications of rupture."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A woman with amenorrhoea and lower abdominal pain has a positive pregnancy test but no intrauterine sac on transvaginal scan. What is the most likely diagnosis and where does implantation occur in most cases?",
+   "marks": 5,
+   "answer": "Ectopic pregnancy. Implantation occurs outside the uterine cavity, most often in the ampulla of the fallopian tube, accounting for about 95% of cases."
+  },
+  {
+   "q": "Name four risk factors for ectopic pregnancy.",
+   "marks": 5,
+   "answer": "Previous ectopic pregnancy; pelvic inflammatory disease; previous tubal surgery; intrauterine contraceptive device in situ; assisted conception; smoking."
+  },
+  {
+   "q": "A patient with a ruptured ectopic pregnancy has shoulder-tip pain. What does this indicate and what examination finding supports rupture?",
+   "marks": 5,
+   "answer": "Shoulder-tip pain suggests blood irritating the diaphragm. Cervical excitation and abdominal tenderness support rupture."
+  },
+  {
+   "q": "List three indications for surgery rather than methotrexate in ectopic pregnancy.",
+   "marks": 5,
+   "answer": "Haemodynamic instability; suspected rupture; hCG above about 5,000 IU/L; large or unruptured ectopic unsuitable for medical therapy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss ectopic pregnancy under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Risk factors include previous ectopic pregnancy, pelvic inflammatory disease, tubal surgery, intrauterine contraceptive device in situ, assisted conception and smoking. A past ectopic pregnancy, a clot and pelvic surgery are not contraindications to a copper intrauterine device. **Mechanism (4 marks)** The fertilised ovum implants outside the uterine cavity, most often in the ampulla of the fallopian tube. As the embryo grows, the tube stretches and may rupture, causing intraperitoneal bleeding. **Features (4 marks)** Amenorrhoea, lower abdominal pain and scanty dark vaginal bleeding are common. Rupture may cause collapse with shoulder-tip pain, abdominal tenderness and cervical excitation. Classic features are not always present. **Investigations (4 marks)** Perform a pregnancy test and quantitative beta-hCG with transvaginal ultrasound. No intrauterine pregnancy with a positive test, free fluid in the pouch of Douglas and slowly rising beta-hCG support the diagnosis. **Management (4 marks)** Resuscitate unstable patients and proceed to emergency laparotomy or laparoscopic salpingectomy. Stable, small, unruptured ectopic pregnancy with hCG below about 5,000 IU/L may receive methotrexate; others need surgery. **Complications (4 marks)** Tubal rupture causes haemoperitoneum, hypovolaemic shock and possible death. Surgery may reduce future fertility, and ectopic pregnancy can recur."
+  }
  ],
  "related": [
   "Pelvic inflammatory disease",
-  "Tubal infertility",
-  "Miscarriage",
-  "Appendicitis",
+  "Tubal factor infertility",
   "Methotrexate therapy",
-  "Transvaginal ultrasound"
+  "Laparoscopic salpingectomy",
+  "Early pregnancy ultrasound",
+  "Beta-hCG monitoring",
+  "Intrauterine contraceptive device",
+  "Recurrent ectopic pregnancy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }
