@@ -252,8 +252,9 @@ function quotaSpent(provider, keys, models) {
 const nvidiaFirst = (keyRole, maxTokens) => keyRole === "workflow" && maxTokens <= 3500;
 // How much of the caller's time scheduled work may spend here before Groq gets its turn.
 const NVIDIA_SHARE = 0.75;
-// Qwen writes the fullest page parts (1000 to 2600 tokens against 600 to 1000), so fewer are sent back; the large Nemotron stands in when it is busy.
-const NVIDIA_DEFAULT_MODELS = "qwen/qwen4-35b-a3b,nvidia/nemotron-3.5-super-vl-120b-a12b";
+// Qwen led until 28 Dec 2026, when it ran out of time on every one of some 800 tries and finished no page, using up most of
+// each request. The large Nemotron leads now and its small, quick sibling stands in; both have written pages that passed the medical check.
+const NVIDIA_DEFAULT_MODELS = "nvidia/nemotron-3.5-super-vl-120b-a12b,nvidia/nemotron-3.5-lightning-30b-a3b";
 
 /**
  * Drafting on NVIDIA's hosted models: first choice for scheduled workflows, backup
