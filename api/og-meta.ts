@@ -6,7 +6,7 @@ import { ANKI_FAQ } from "../src/lib/ankiFaq.js";
 import { subjectPicture } from "../src/lib/sharePictures.js";
 
 const OG_FALLBACK_IMAGE = "https://www.ompathstudy.com/og-default.png";
-/** A share picture drawn from the note's own title, year and unit (api/note-card.js), for notes that have no picture of their own. */
+/** The share picture of a page (functions/api/note-card.js): its own picture, or a ready-made card for the page, its subject or its kind. */
 function cardUrl(title: unknown, category: unknown, kind: string, blurb = "", image = "", own = ""): string {
   const p = new URLSearchParams({ title: String(title || "Study notes").slice(0, 140), kind });
   const m = String(category || "").match(/^Year\s*(\d)\s*:\s*(.*)$/i);
