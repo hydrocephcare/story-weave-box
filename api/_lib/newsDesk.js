@@ -2,7 +2,7 @@
 // steps here are separate requests, so each stays inside the time a request may take.
 import { askGroqDraft, askGeminiReview, extractJson } from "../../supabase/functions/_shared/topicAi.js";
 import { NEWS_CATEGORY, SECTIONS, headingId, readNewsTags, toStoryRow } from "./newsHtml.js";
-import { MIN_WORDS, closeSentences, missingParts, problemsWith, repair, swapSentences, wordCount } from "./newsRules.js";
+import { MIN_WORDS, closeSentences, missingParts, problemsWith, reorderLists, repair, swapSentences, wordCount } from "./newsRules.js";
 
 const clip = (v, n) => String(v ?? "").replace(/\s+\n/g, "\n").trim().slice(0, n);
 export function cleanSources(list) {
@@ -100,7 +100,7 @@ export async function draftReport(body, env, ask = askGroqDraft) {
 
 /** Gives new wording to only those sentences that follow a source too closely. On the last try, one that stays too close is taken out. */
 export async function rewordReport(body, env, ask = askGroqDraft) {
-  const sources = cleanSources(body.sources), report = cleanReport(body.report), list = closeSentences(report, sources).slice(0, 14);
+  const sources = cleanSources(body.sources), report = reorderLists(cleanReport(body.report), sources), list = closeSentences(report, sources).slice(0, 14);
   if (!list.length) return { status: 200, data: { report, problems: problemsWith(report, sources) } };
   const answer = await ask(`Say each numbered text again in your own words for a health education site. Keep every fact, name and figure and add nothing. Change the order of the ideas and the shape of the sentence, so that no more than five words in a row stay the same; a long official name may be split or shortened. Keep a leading "- " or the "| a | b |" shape of a table row. No long dashes.
 Reply with ONLY one JSON object: {"lines":["text 1","text 2"]} with ${list.length} texts in the same order.

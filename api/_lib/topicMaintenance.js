@@ -9,7 +9,7 @@ import { hardenBatch, weakness } from "../../supabase/functions/_shared/mcqHarde
 import { placeNewQuestions } from "../../supabase/functions/_shared/mcqPositions.js";
 import { cleanTopicTitle } from "../../supabase/functions/_shared/topicTitle.js";
 import { isComprehensiveTopicPage } from "../../src/lib/topicQuality.js";
-import { sweepBatch } from "./contentSweep.js";
+import { sweepBatch, restoreStuckTopics } from "./contentSweep.js";
 import { LAYOUT_RULES, prepareNote } from "../../src/lib/noteClean.js";
 import { newsTask } from "./newsDesk.js";
 import { wrapFigures } from "./wrapFigures.js";
@@ -177,8 +177,10 @@ export default async function handler(req, res) {
 
   try {
     if (task === "health") {
+      // every run starts here, so a page left behind by a writer that died comes back within hours and not after days
+      const back = await restoreStuckTopics(getDb());
       const rows = await getDb()`SELECT count(*)::int AS count FROM public.topic_pages WHERE status = 'published'`;
-      return res.status(200).json({ ok: true, publishedTopics: Number(rows[0]?.count || 0) });
+      return res.status(200).json({ ok: true, publishedTopics: Number(rows[0]?.count || 0), restored: back.length });
     }
 
 
@@ -482,31 +484,26 @@ ${context}`;
           return res.status(429).json({ ok: false, reason: "daily_cap", error: "The Neon topic publishing limit of 150 new pages per rolling day has been reached." });
         }
       }
-      let legacyClaimed = false;
-      if (existing?.status === "published" && !isComprehensiveTopicPage(existing.content)) {
-        // The same queue must repair legacy thin pages, not count them as successful publications.
-        const claimed = await getDb()`UPDATE public.topic_pages SET status = 'generating', updated_at = now()
-          WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${existing.updated_at}::timestamptz
-          RETURNING slug`;
-        if (!claimed.length) return res.status(202).json({ ok: false, reason: "already_generating" });
-        legacyClaimed = true;
-      }
+      // An older, shorter page stays online while a fuller one is written; it is only replaced when the new page is ready.
+      const upgrading = existing?.status === "published";
       const env = aiEnv;
-      let generated;
-      try {
-        generated = await generateReviewedTopicPage({ name, category, context }, { env });
-      } catch (error) {
-        // a failed or timed-out attempt must not leave the page stuck on "generating"
-        if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined);
-        throw error;
-      }
+      const generated = await generateReviewedTopicPage({ name, category, context }, { env });
       const generatedPage = generated?.page;
-      if (!generatedPage) { if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined); return res.status(422).json({ ok: false, reason: "no_page" }); }
-      if (generatedPage.medical !== true) { if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined); } if (generatedPage.medical !== true) return res.status(200).json({ ok: true, medical: false, slug: body.slug || null, page: generatedPage });
+      if (!generatedPage) return res.status(422).json({ ok: false, reason: "no_page" });
+      if (generatedPage.medical !== true) return res.status(200).json({ ok: true, medical: false, slug: body.slug || null, page: generatedPage });
       const page = { ...generatedPage, subject: pickSubject(generatedPage.subject, `${name} ${category}`) };
       if (!isComprehensiveTopicPage(page) || JSON.stringify(page).length > 60000) {
-        if (legacyClaimed) await getDb()`UPDATE public.topic_pages SET status = 'published', updated_at = now() WHERE slug = ${slug} AND status = 'generating'`.catch(() => undefined);
         return res.status(422).json({ ok: false, reason: "review_or_structure" });
+      }
+      if (upgrading) {
+        const saved = await getDb()`UPDATE public.topic_pages
+          SET content = ${JSON.stringify(page)}::jsonb, model = ${page.model || "groq"}, reviewed = false, updated_at = now(),
+              generator_model = ${page.model || "groq"}, ai_review_status = 'passed', ai_review_model = ${String(page.aiReview?.model || "").slice(0, 60)},
+              ai_reviewed_at = now(), ai_review_fix_rounds = ${Number(page.aiReview?.fixRounds) || 0}
+          WHERE slug = ${slug} AND status = 'published' AND date_trunc('milliseconds', updated_at) = ${existing.updated_at}::timestamptz
+          RETURNING slug`;
+        if (!saved.length) return res.status(202).json({ ok: false, reason: "already_generating" });
+        return res.status(200).json({ ok: true, existing: false, slug, name, page });
       }
       const rows = await getDb()`SELECT public.publish_topic_page_system(
         ${slug}, ${name}, ${category}, ${JSON.stringify(page)}::jsonb, ${page.model || "groq"}

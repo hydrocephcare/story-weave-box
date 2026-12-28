@@ -34,9 +34,18 @@ async function withText(items) {
   return out;
 }
 
+// Kept between runs: drafts that passed every rule and only wait for the medical reader, and when a story was last held.
+const MEMORY = ".cache/news-desk.json", DAY = 86_400_000;
+let memory = { waiting: [], held: {} };
+try { memory = { ...memory, ...JSON.parse(fs.readFileSync(MEMORY, "utf8")) }; } catch { /* the first run has none */ }
+memory.waiting = memory.waiting.filter((w) => Date.now() - w.at < 3 * DAY);
+memory.held = Object.fromEntries(Object.entries(memory.held).filter(([, at]) => Date.now() - at < DAY));
+const remember = () => { fs.mkdirSync(".cache", { recursive: true }); fs.writeFileSync(MEMORY, JSON.stringify(memory)); };
+
 async function publish(job, used) {
   const { sources } = job;
-  let { report, problems } = await maintenanceRequest("news-draft", { title: job.title, kind: job.kind, section: job.section, sources });
+  let { report, problems } = job.report ? { report: job.report, problems: [] }
+    : await maintenanceRequest("news-draft", { title: job.title, kind: job.kind, section: job.section, sources });
   // Missing parts are written on their own; anything else is corrected in the text.
   const short = (list) => list.some((p) => /words; at least|headed sections|"For medical students"/.test(p));
   let reworded = 0;
@@ -46,7 +55,9 @@ async function publish(job, used) {
   const mend = async () => { for (let round = 0; problems.length && round < 5; round++) ({ report, problems } = await step()); };
   await mend();
   if (problems.length) throw new Error(`held: ${problems.join(" ")}`);
+  job.report = report; job.ready = true;
   let review = await maintenanceRequest("news-check", { report, sources });
+  job.ready = false;
   if (!review.important && !job.kind && !relaxed) throw new Error("held: the reviewer judged it not significant enough");
   if (review.issues.length) {
     ({ report, problems } = await maintenanceRequest("news-draft", { kind: job.kind, section: job.section, report, issues: review.issues, sources }));
@@ -112,14 +123,30 @@ if (guideRun) {
 
 if (!look) {
   let published = 0, tried = 0;
-  const queue = [...jobs];
-  while (published < room && tried < 14) {
+  const about = (j) => j.event || j.title, isKnown = (j) => known.some((k) => k.event && k.event === j.event);
+  const waiting = guideRun ? [] : memory.waiting.map((w) => w.job).filter((j) => !isKnown(j));
+  if (waiting.length) note(`${waiting.length} finished drafts wait for the medical reader.`);
+  const queue = [...waiting, ...jobs.filter((j) => !waiting.some((w) => about(w) === about(j)) && !memory.held[about(j)])];
+  for (let i = explainers.length - 1; i >= 0; i--) if (memory.held[about(explainers[i])] || waiting.some((w) => about(w) === about(explainers[i]))) explainers.splice(i, 1);
+  let readerBusy = 0;
+  while (published < room && tried < 14 && readerBusy < 2) {
     let job = queue.shift();
     if (!job && !guideRun && relaxed) job = await nextExplainer();
     if (!job) break;
     tried++;
-    try { const r = await publish(job, used); run.done(); if (r.saved) published++; note(r.saved ? `Published https://www.ompathstudy.com/news/${r.slug}` : `Skipped: ${r.skipped}`); }
-    catch (error) { note(`Not published, ${job.title}: ${String(error.message).slice(0, 200)} [${run.miss(error)}]`); }
+    try { const r = await publish(job, used); run.done(); if (r.saved) published++; readerBusy = 0; memory.waiting = memory.waiting.filter((w) => about(w.job) !== about(job)); note(r.saved ? `Published https://www.ompathstudy.com/news/${r.slug}` : `Skipped: ${r.skipped}`); }
+    catch (error) {
+      const kind = run.miss(error);
+      note(`Not published, ${job.title}: ${String(error.message).slice(0, 200)} [${kind}]`);
+      const saved = memory.waiting.find((w) => about(w.job) === about(job));
+      memory.waiting = memory.waiting.filter((w) => w !== saved);
+      if (kind === "held") memory.held[about(job)] = Date.now();
+      // nothing can be published while the reader is out of allowance, so no more is written for it to read
+      if (job.ready && kind === "deferred") { readerBusy++; if (!guideRun) memory.waiting.push({ at: saved?.at || Date.now(), job }); }
+    }
+    remember();
   }
+  if (readerBusy >= 2) note("The medical reader has no allowance left; the drafts are kept for the next run.");
+  remember();
   run.finish();
 }

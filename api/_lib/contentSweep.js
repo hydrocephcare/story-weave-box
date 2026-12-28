@@ -56,6 +56,13 @@ const SOURCES = {
 export const SWEEP_KINDS = [...Object.keys(SOURCES), "topic_pages", "contributed_papers"];
 const MAX_SAME_ESSAYS = 5; // sets with one title share one page, so more than this only repeats it
 
+/** A writer that died must not keep a page off the site: one that can be read goes back, an empty one waits to be written again. */
+export async function restoreStuckTopics(sql) {
+  return sql.query(`UPDATE public.topic_pages SET content = content - 'partial',
+      status = CASE WHEN jsonb_typeof(content->'sections') = 'array' THEN 'published' ELSE 'failed' END, updated_at = now()
+    WHERE status = 'generating' AND updated_at < now() - interval '30 minutes' RETURNING slug`);
+}
+
 /** One batch. The caller repeats with the returned cursor until done is true. */
 export async function sweepBatch(sql, { kind, after = "", dryRun = false, room = MAX_HIDDEN_PER_RUN }) {
   if (!SWEEP_KINDS.includes(kind)) throw Object.assign(new Error("Unsupported sweep kind."), { status: 400 });
@@ -64,9 +71,7 @@ export async function sweepBatch(sql, { kind, after = "", dryRun = false, room =
     hidden_at timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (kind, item_id))`);
 
   if (kind === "topic_pages") {
-    // a writer that died must not keep a page off the site
-    if (!dryRun) await sql.query(`UPDATE public.topic_pages SET status = CASE WHEN content->'sections' IS NOT NULL THEN 'published' ELSE 'failed' END, updated_at = now()
-      WHERE status = 'generating' AND updated_at < now() - interval '30 minutes'`);
+    if (!dryRun) await restoreStuckTopics(sql);
     const rows = await sql.query("SELECT slug,name FROM public.topic_pages WHERE status='published'");
     const weak = rows.filter((r) => isJunkTopic(r.name)).slice(0, Math.max(0, room));
     const hidden = weak.map((r) => ({ id: r.slug, title: r.name, slug: r.slug, reasons: ["not a real topic name"] }));

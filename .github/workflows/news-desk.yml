@@ -32,6 +32,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Drafts that wait for the medical reader
+        uses: actions/cache@v4
+        with:
+          path: .cache/news-desk.json
+          key: news-desk-${{ github.run_id }}
+          restore-keys: news-desk-
       - name: Read the sources, write and check
         run: |
           case "${{ github.event.schedule == '50 5 * * *' && 'guide' || inputs.what || 'news' }}" in
