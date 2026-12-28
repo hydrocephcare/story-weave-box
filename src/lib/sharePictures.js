@@ -35,3 +35,20 @@ export function registerUrl(ref) {
   }
   return String(ref || "").startsWith("a:") ? `https://www.ompathstudy.com/pictures/made/${path}` : "";
 }
+
+// Ready-made cards (public/share/card). They are drawn once by scripts/seo/draw-share-cards.mjs, because drawing one needs more
+// computing time than Cloudflare gives a request: after a few it refused them all, and links went out with no picture.
+const slug = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f'’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+/** A main page has its own card, found by what it asks for: kind, title and unit. */
+export const pageCard = ({ kind, title, unit }) => `page-${slug(`${kind || ""} ${String(title || "").split(" | ")[0]} ${unit || ""}`).slice(0, 110)}`;
+export const SUBJECT_KINDS = { notes: "Notes", mcqs: "MCQs", flashcards: "Flashcards", topics: "Topic", essays: "Written questions" };
+/** The kind part of a subject card's name: "Study notes" is notes, "MCQs" is mcqs. */
+export const subjectKind = (kind) => (/note/i.test(kind) ? "notes" : /mcq/i.test(kind) ? "mcqs" : /flash/i.test(kind) ? "flashcards" : /topic/i.test(kind) ? "topics" : "essays");
+export const topicKey = slug;
+/** The ready cards that fit a page, best first. The last one always exists. */
+export function readyCards({ kind = "", title = "", unit = "", host, won }) {
+  if (won) return ["friend-zone-result"];
+  if (host) return ["friend-zone-invite"];
+  const subject = wantsSubject(kind) && (subjectPicture(title) || subjectPicture(unit));
+  return [subject && `${subjectKind(kind)}-${subject}`, `kind-${screenFor(kind, title).file.slice(7, -4)}`].filter(Boolean);
+}
