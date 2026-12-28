@@ -242,3 +242,17 @@ it("a day full of guides is still a day without news", () => {
   const known = [...Array.from({ length: 20 }, (_, i) => ({ event: `health-${i}`, time: now - hour })), { event: "ebola-uganda", time: now - hour }, { event: "older", time: now - 30 * hour }];
   expect(countDay(known, new Set(known.slice(0, 20).map((k) => k.event)), now)).toEqual({ news: 1, guides: 20 });
 });
+
+it("never takes sport or general news for health news", () => {
+  const now = Date.now(), date = new Date(now - 3_600_000).toISOString();
+  const item = (id: string, title: string, text: string) => ({ url: `https://${id}.example/${title.length}`, title, text, date });
+  const from = (id: string, list: ReturnType<typeof item>[]) => list.map((i) => ({ ...i, time: Date.parse(i.date), source: id, name: id, official: false, region: "kenya" }));
+  const list = (id: string) => from(id, [
+    item(id, "What fans need to know about Kenya Railways tickets for Bayern vs Ajax match in Nairobi", "The international match is at the stadium. Hospitality seats are sold out in Kenya."),
+    item(id, "President opens new road in Nakuru county, Kenya", "The road passes the county hospital. Patients and doctors were there. Kenya."),
+    item(id, "Cholera outbreak kills 12 people in Garissa county, Kenya", "The ministry of health confirmed a cholera outbreak with 12 deaths in Garissa."),
+  ]);
+  const titles = pickEvents([...list("one"), ...list("two")], { now, max: 12, least: 0, days: 7 }).map((e: { title: string }) => e.title);
+  expect(titles).toHaveLength(1);
+  expect(titles[0]).toMatch(/Cholera/);
+});
