@@ -3,6 +3,7 @@ import satori, { init } from "satori/standalone";
 import layoutWasm from "satori/layout.wasm";
 import { Resvg } from "@cf-wasm/resvg/workerd";
 import { noteCardTree } from "../../src/lib/noteCard.js";
+import { registerUrl, screenFor, subjectPicture, wantsSubject } from "../../src/lib/sharePictures.js";
 
 const ALLOWED = /^https:\/\/(upload\.wikimedia\.org|www\.ompathstudy\.com|ompathstudy\.com|cdn\.ompathstudy\.com|strfwaqvxvkhjbqrwmla\.supabase\.co)\//i;
 let fontPromise, engine;
@@ -32,6 +33,39 @@ async function asDataUri(url) {
   return `data:${type};base64,${Buffer.from(bytes).toString("base64")}`;
 }
 
+const slugOf = (title) => String(title || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const registers = new Map();
+const register = (origin, kind) => {
+  if (!registers.has(kind)) registers.set(kind, fetch(new URL(`/pictures/${kind}.json`, origin), { signal: AbortSignal.timeout(4000) }).then((r) => { if (!r.ok) throw new Error("no register"); return r.json(); }).catch(() => { registers.delete(kind); return {}; }));
+  return registers.get(kind);
+};
+/** The picture the page itself shows, from the picture register: a topic by its name, everything else by the start of its id. */
+async function ownPicture(origin, kind, key) {
+  const refs = (await register(origin, kind))[key] || [];
+  const url = registerUrl(refs[0]);
+  return url ? asDataUri(url).catch(() => null) : null;
+}
+/** A file of the site itself: a subject photo or a screen of a page. */
+async function siteFile(origin, path) {
+  try {
+    const r = await fetch(new URL(path, origin), { signal: AbortSignal.timeout(5000) });
+    if (!r.ok || !/^image\/jpeg/.test(r.headers.get("content-type") || "")) return null;
+    return `data:image/jpeg;base64,${Buffer.from(await r.arrayBuffer()).toString("base64")}`;
+  } catch { return null; }
+}
+/** What goes on the card, best first: a picture given in the address, the page's own, its subject's photo, a screen of the page. */
+async function pictureFor(origin, q, title) {
+  const kind = q.get("kind") || "", given = q.get("image"), [ownKind, ownKey] = (q.get("own") || "").split(":");
+  if (q.get("host") || q.get("won")) return {};
+  if (given) { const image = await asDataUri(given).catch(() => null); if (image) return { image, fit: /\/unit-img\//.test(given) || /stor|news/i.test(kind) ? "cover" : "contain" }; }
+  if (/^(article|mcq|flashcard|essay)$/.test(ownKind) && ownKey) { const image = await ownPicture(origin, ownKind, ownKey.slice(0, 12)); if (image) return { image }; }
+  if (q.get("pic") === "wiki") { const image = (await ownPicture(origin, "topic", slugOf(title))) || (await topicPicture(title)); if (image) return { image }; }
+  const subject = wantsSubject(kind) && (subjectPicture(title) || subjectPicture(q.get("unit")));
+  if (subject) { const image = await siteFile(origin, `/unit-img/${subject}.jpg`); if (image) return { image, fit: "cover" }; }
+  const { file, frame } = screenFor(kind, title);
+  return { screen: await siteFile(origin, file), frame };
+}
+
 async function topicPicture(title) {
   try {
     const query = new URLSearchParams({ action: "query", format: "json", redirects: "1", titles: title, prop: "pageimages", piprop: "thumbnail", pithumbsize: "700" });
@@ -48,14 +82,12 @@ export const onRequestGet = async ({ request }) => {
     const url = new URL(request.url);
     const q = url.searchParams;
     const title = (q.get("title") || "").split(" | ")[0];
-    const image = q.get("pic") === "wiki"
-      ? await topicPicture(title)
-      : q.get("image") ? await asDataUri(q.get("image")) : null;
+    const picture = await pictureFor(request.url, q, title);
     const tree = noteCardTree({
       title, year: q.get("year"), unit: q.get("unit"), kind: q.get("kind"), week: q.get("week"),
       blurb: q.get("blurb"), host: q.get("host"), code: q.get("code"), facts: q.get("facts"),
       won: q.get("won"), name: q.get("name"), score: q.get("score"), rank: q.get("rank"),
-      of: q.get("of"), acc: q.get("acc"), image,
+      of: q.get("of"), acc: q.get("acc"), ...picture,
     });
     const svg = await satori(tree, {
       width: 1200, height: 630,

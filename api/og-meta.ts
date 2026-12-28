@@ -3,22 +3,17 @@ import { PAGE_META, isKnownPath, isPrivatePath, searchTitle } from "../src/lib/p
 import { cleanNote, leadSentence } from "../src/lib/noteClean.js";
 import { neonPublicFetch } from "./_lib/neonPublicDataApi.js";
 import { ANKI_FAQ } from "../src/lib/ankiFaq.js";
+import { subjectPicture } from "../src/lib/sharePictures.js";
 
-/** Which subject picture (public/unit-img) goes on a share card, by the words of the unit or the page. */
-const SUBJECT_PICS: [RegExp, string][] = [
-  [/embryo/i, "embryology"], [/histolog/i, "histology"], [/anatom|aponeur/i, "anatomy"], [/immun/i, "immunology"], [/microbio|bacteri/i, "microbiology"],
-  [/parasit/i, "parasitology"], [/virolog/i, "virology"], [/biochem|metabol/i, "biochemistry"], [/genetic|molecular/i, "genetics"], [/physiolog|git|endocrin/i, "physiology"],
-  [/haemat|hemat/i, "haematology"], [/patholog/i, "pathology"], [/pharmac/i, "pharmacology"], [/epidemi|statist|public health/i, "epidemiology"], [/communication/i, "communication"],
-  [/surg/i, "surgery"], [/obstet|gynae/i, "obstetrics"], [/paed|pediatr/i, "paediatrics"], [/psych/i, "psychiatry"], [/internal medicine|medicine/i, "medicine"],
-];
 const OG_FALLBACK_IMAGE = "https://www.ompathstudy.com/og-default.png";
 /** A share picture drawn from the note's own title, year and unit (api/note-card.js), for notes that have no picture of their own. */
-function cardUrl(title: unknown, category: unknown, kind: string, blurb = "", image = ""): string {
+function cardUrl(title: unknown, category: unknown, kind: string, blurb = "", image = "", own = ""): string {
   const p = new URLSearchParams({ title: String(title || "Study notes").slice(0, 140), kind });
   const m = String(category || "").match(/^Year\s*(\d)\s*:\s*(.*)$/i);
   if (m) { p.set("year", m[1]); p.set("unit", m[2].slice(0, 40)); } else if (category) p.set("unit", String(category).slice(0, 40));
   if (kind === "Topic") { p.set("pic", "wiki"); if (blurb) p.set("blurb", String(blurb).replace(/\s+/g, " ").slice(0, 150)); }
   else if (image) p.set("image", image); // a good picture of the page's own: it is put on the card, which always carries the Ompath Study name
+  if (own) p.set("own", own); // "mcq:<id>": the picture this item owns in the picture register, used when it has no other
   return `https://www.ompathstudy.com/api/note-card?${p.toString()}`;
 }
 /** A picture that says something about the page: not a scanned exam page, a camera file, a screenshot or a logo, and not for papers. */
@@ -1382,7 +1377,7 @@ export default async function handler(req: Request): Promise<Response> {
       title = articleMetaTitle(article);
       description = cleanDesc;
       // always the branded card (it carries "OMPATH STUDY"); the page's own picture goes on it when it is a good one, never a scanned page
-      ogImage = cardUrl(article.title, article.category, "Notes", "", goodShareImage(article.title, article.og_image_url, (String(article.content || "").match(/!\[[^\]]*\]\(([^)\s]+)/) || [])[1]));
+      ogImage = cardUrl(article.title, article.category, "Notes", "", goodShareImage(article.title, article.og_image_url, (String(article.content || "").match(/!\[[^\]]*\]\(([^)\s]+)/) || [])[1]), `article:${String(article.id || "").slice(0, 12)}`);
       keywords = `OmpathStudy, study notes Kenya, medical notes, ${article.title || ""}, ${article.category || ""}, clinical revision, exam prep, ${GEO_KEYWORDS}`;
       type = "article";
       schemaJson = JSON.stringify({
@@ -1426,7 +1421,7 @@ export default async function handler(req: Request): Promise<Response> {
       // an exam is shared with its own card ("Weekly Year 4: Internal Medicine Exam · 30 MCQs · timed"), so the picture itself invites people to try it
       ogImage = /^Weekly Exam/i.test(String(mcq.category || ""))
         ? cardUrl(`${String(mcq.title || "").replace(/\s*\(Section A:[^)]*\)\s*/i, "").replace(/^Weekly\s+/i, "")} · ${qCount || 30} MCQs`, String(mcq.category).replace(/^Weekly Exam:\s*/i, ""), "Exam")
-        : mcq.og_image_url || cardUrl(mcq.title, mcq.category, "MCQs");
+        : mcq.og_image_url || cardUrl(mcq.title, mcq.category, "MCQs", "", "", `mcq:${String(mcq.id || "").slice(0, 12)}`);
       keywords = `OmpathStudy, MCQs Kenya, ${mcqTitleBase || ""}, ${mcq.category || ""}, oncology MCQs, pathology MCQs, medical quizzes, exam practice, ${GEO_KEYWORDS}`;
       type = "article";
 
@@ -1540,7 +1535,7 @@ ${explanationLine}
       description = to160(
         `Study ${cardCount > 0 ? cardCount + " " : ""}flashcards on ${flashcardTitleBase} with OmpathStudy. Quick, focused revision for medical and health students, by unit and year.`
       );
-      ogImage = cardUrl(flashcardTitleBase, set.category, "Flashcards");
+      ogImage = cardUrl(flashcardTitleBase, set.category, "Flashcards", "", "", `flashcard:${String(set.id || "").slice(0, 12)}`);
       keywords = `OmpathStudy, flashcards Kenya, ${set.category || ""}, medical revision, nursing revision, exam prep, medical education Kenya`;
       type = "article";
 
@@ -1691,7 +1686,7 @@ ${explanationLine}
       const qs = new URLSearchParams(originalPath.split("?")[1] || url.search);
       const yr = (qs.get("year") || "").match(/(\d)/)?.[1] || (parts[0] === "year" ? parts[1]?.match(/(\d)/)?.[1] : "") || (parts[0] === "year" ? originalPath.match(/year\/(\d)/)?.[1] : "") || "";
       const unit = qs.get("unit") || "";
-      const subject = SUBJECT_PICS.find(([re]) => re.test(`${unit} ${qs.get("q") || ""} ${title}`))?.[1];
+      const subject = ["blog", "mcqs", "flashcards", "topics", "essays"].includes(section) ? subjectPicture(`${unit} ${qs.get("q") || ""}`) : "";
       const kinds: Record<string, string> = { year: "Year hub", papers: "Past papers", blog: "Study notes", mcqs: "MCQs", flashcards: "Flashcards", exams: "Exams", stories: "Student stories", clinical: "Clinical", "course-outlines": "Course outline", books: "Books", revision: "Revision", "revision-pack": "Revision pack", challenge: "Challenge", contribute: "Upload", contributed: "Past paper", "download-app": "App", essays: "Written questions", "anki-for-medical-students": "Anki", "anki-card-maker": "Anki", "learning-intelligence": "Anki", games: "Games", "friend-zone": "Games", pharmacology: "Pharmacology", topics: "Topics", library: "Books", timetable: "Timetable", contests: "Contest", research: "Research", imed: "Clinical", news: "News", "exam-revision": "Past papers" };
       const kind = kinds[section] || "Ompath Study";
       const base = title.replace(/\s*\|\s*Ompath ?Study.*$/i, "");
