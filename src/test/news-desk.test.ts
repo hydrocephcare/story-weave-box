@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { eventKey, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
+import { countDay, eventKey, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
 import { SOURCES } from "../../scripts/news/sources.mjs";
 import { findPictures, readPictures } from "../../scripts/news/pictures.mjs";
 import { addressOf } from "../../api/_lib/newsDesk.js";
@@ -235,4 +235,10 @@ describe("a list of signs taken over from the source", () => {
     const list = closeSentences({ ...base, body: "People may have jaundice, dark urine. Feeling very tired, nausea, vomiting, pain follow." }, src);
     expect(list).toHaveLength(1);
   });
+});
+
+it("a day full of guides is still a day without news", () => {
+  const now = Date.now(), hour = 3_600_000;
+  const known = [...Array.from({ length: 20 }, (_, i) => ({ event: `health-${i}`, time: now - hour })), { event: "ebola-uganda", time: now - hour }, { event: "older", time: now - 30 * hour }];
+  expect(countDay(known, new Set(known.slice(0, 20).map((k) => k.event)), now)).toEqual({ news: 1, guides: 20 });
 });
