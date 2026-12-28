@@ -1,176 +1,529 @@
 {
  "medical": true,
+ "clinicalScope": "Iron deficiency anaemia in adults and children in East African low-resource hospitals",
+ "title": "Iron Deficiency Anaemia",
  "subject": "Medicine",
- "summary": "Iron deficiency anaemia is a common microcytic, hypochromic disorder caused by inadequate iron intake, absorption or chronic loss. It presents with fatigue, pallor and sometimes shortness of breath. Diagnosis relies on CBC, ferritin and transferrin receptor levels.",
+ "summary": "Iron deficiency anaemia means the blood cannot carry enough oxygen because the body lacks iron to make haemoglobin. Patients often feel tired, pale and breathless. Technically it is a microcytic, hypochromic anaemia caused by a total body iron deficit that prevents normal haemoglobin synthesis.",
  "aka": [
-  "Microcytic anaemia"
+  "Iron deficiency anaemia",
+  "Iron-deficiency anaemia"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Blood loss, poor intake, poor absorption, or increased need"
+  },
+  {
+   "a": "Key test",
+   "b": "Low ferritin, microcytosis, high soluble transferrin receptor"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral iron after checking hepcidin is suppressed"
+  },
+  {
+   "a": "Red flag",
+   "b": "Unexplained anaemia in adults needs gastrointestinal bleeding excluded"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Iron deficiency anaemia (IDA) is defined by low haemoglobin with microcytosis and hypochromia, confirmed by low ferritin (<15 µg/L) or high soluble transferrin receptor (sTfR).",
+   "h": "Definition and classification",
+   "p": "Iron deficiency anaemia is anaemia caused by insufficient iron for normal haemoglobin production. It is classified by severity and by whether iron stores are absent or only reduced.",
    "b": [
-    "Microcytic, hypochromic red cells",
-    "Low ferritin or high sTfR"
+    "Anaemia means haemoglobin below the normal range for age and sex",
+    "Microcytic means red cells are smaller than normal",
+    "Hypochromic means red cells contain less haemoglobin and look pale",
+    "Absolute iron deficiency means stored iron is depleted",
+    "Relative iron deficiency means iron is present but unavailable for erythropoiesis",
+    "Severity is graded as mild, moderate or severe by haemoglobin level"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Iron deficiency anaemia is common worldwide and especially frequent where dietary iron is low and infections are common. It affects young children, adolescents, pregnant women and people with chronic blood loss.",
+   "b": [
+    "Highest risk groups are children under five, adolescent girls and pregnant women",
+    "Common in East Africa due to malaria, hookworm and limited dietary iron",
+    "Kenya and neighbouring countries report high burden in rural and low-resource settings",
+    "Menstrual blood loss is a major cause in women of reproductive age",
+    "Hookworm infection causes chronic intestinal blood loss",
+    "Repeated pregnancies without iron supplementation increase risk"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Iron deficiency results from blood loss, inadequate intake, poor absorption or increased physiological demand. Multiple causes often coexist in low-resource settings.",
+   "b": [
+    "Chronic gastrointestinal blood loss from ulcers or lesions",
+    "Heavy menstrual bleeding in women of reproductive age",
+    "Hookworm infection causing intestinal blood loss",
+    "Insufficient dietary iron from limited meat or fortified foods",
+    "Malabsorption after intestinal disease or gastrointestinal surgery",
+    "Increased iron needs in pregnancy, infancy and rapid growth"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Iron stores fall first, then transport iron falls, and finally haemoglobin synthesis falls. Each step produces a measurable change and then a clinical sign.",
+   "b": [
+    "Body iron stores fall and ferritin falls before anaemia develops",
+    "Transferrin saturation falls as less iron is available to red-cell precursors",
+    "Red cells become microcytic and hypochromic as haemoglobin synthesis falls",
+    "Anaemia reduces oxygen delivery causing fatigue, pallor and breathlessness",
+    "Soluble transferrin receptor rises as cells demand more iron",
+    "Oral iron works only when hepcidin is low enough to allow absorption"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Iron deficiency anaemia is a microcytic hypochromic anaemia caused by too little iron to make normal haemoglobin. It mainly affects bone marrow and red cells, with secondary effects in the gut, spleen and other organs.",
+   "b": [
+    "Gross: marrow is pale; red cells are smaller and paler than normal on a blood film.",
+    "Microscopic: red cells are microcytic and hypochromic with central pallor; anisocytosis and poikilocytosis may be seen.",
+    "Bone marrow: iron stores are absent on Prussian blue stain; erythroid precursors show reduced haemoglobinisation.",
+    "Spleen: usually normal size; may be mildly enlarged if chronic blood loss or coexisting disease.",
+    "Gut: chronic blood loss from ulcers, hooks, worms or tumours is a common cause of iron loss.",
+    "Organs affected: bone marrow, blood, spleen; severe disease can reduce oxygen delivery to heart and brain."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms develop slowly as haemoglobin falls and tissues receive less oxygen. Many patients are mild and are found on routine testing.",
+   "b": [
+    "Fatigue, weakness and reduced exercise tolerance are the commonest early symptoms.",
+    "Pallor is best seen in the conjunctivae, palms and nail beds.",
+    "Koilonychia means spoon-shaped nails; glossitis means a smooth, sore tongue.",
+    "Pica is craving to eat non-food items such as soil or ice.",
+    "Angina or breathlessness may occur if the heart must work harder to deliver oxygen.",
+    "Children may show poor growth, irritability and reduced school performance."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "The history should identify bleeding, diet, absorption problems and increased iron needs. Examination looks for pallor and signs of chronic disease.",
+   "b": [
+    "Ask about heavy menstrual bleeding, black stools, blood in stool, diet and previous gastric or bowel surgery.",
+    "Ask about pregnancy, rapid growth in childhood and use of aspirin or other medicines that can cause bleeding.",
+    "Examine conjunctivae, palms and nail beds for pallor; look for koilonychia and glossitis.",
+    "Check pulse and blood pressure; postural dizziness may suggest significant blood loss.",
+    "Inspect the abdomen for masses, organomegaly or tenderness that could explain bleeding.",
+    "Look for signs of hookworm or other parasitic infection where these are common."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm iron deficiency, show how severe it is and help find the cause. Results should be interpreted together with the full blood count and clinical context.",
+   "b": [
+    "Haemoglobin cut-offs vary by age, sex and pregnancy; use local reference ranges.",
+    "Ferritin less than 30 micrograms per litre is highly specific for iron deficiency.",
+    "Transferrin saturation is low in iron deficiency and high in iron overload.",
+    "Rising reticulocytes and improving haemoglobin within two weeks show response to oral iron.",
+    "Check stool for occult blood and parasites when gastrointestinal blood loss is suspected.",
+    "Consider coeliac disease or other malabsorption if iron deficiency recurs without obvious blood loss."
    ],
    "t": [
     {
-     "a": "CBC",
-     "b": "Shows low Hb, MCV <80 fL, low MCH – indicates microcytosis"
+     "a": "Full blood count",
+     "b": "Shows anaemia; microcytosis means low mean cell volume and hypochromia means low mean cell haemoglobin."
     },
     {
      "a": "Serum ferritin",
-     "b": "Low ferritin (<15 µg/L) confirms iron depletion; high ferritin (>200 µg/L) rules out IDA"
+     "b": "Reflects iron stores; less than 30 micrograms per litre indicates iron deficiency; higher values may occur with inflammation."
+    },
+    {
+     "a": "Transferrin saturation",
+     "b": "Calculated from serum iron and total iron-binding capacity; low values support iron deficiency."
+    },
+    {
+     "a": "Soluble transferrin receptor",
+     "b": "Increased when iron is unavailable for red-cell production; useful when ferritin is unreliable."
+    },
+    {
+     "a": "Blood film",
+     "b": "Shows microcytic hypochromic red cells with anisocytosis and pencil cells."
+    },
+    {
+     "a": "Stool occult blood",
+     "b": "Positive result suggests gastrointestinal blood loss as a cause of iron deficiency."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Iron deficiency anaemia is a microcytic hypochromic anaemia caused by insufficient iron for haemoglobin synthesis. Other causes of microcytic anaemia must be excluded before labelling all microcytosis as iron deficiency.",
+   "b": [
+    "Anaemia of chronic disease: usually normocytic, ferritin normal or high, transferrin saturation low.",
+    "Thalassaemia trait: microcytosis out of proportion to anaemia, normal ferritin, family history.",
+    "Sideroblastic anaemia: ring sideroblasts on marrow stain, high ferritin, abnormal iron studies.",
+    "Lead poisoning: basophilic stippling, abdominal pain, exposure history, not primarily iron deficient.",
+    "Combined iron and folate or B12 deficiency: mixed red-cell picture, check all vitamins before treating."
+   ],
+   "t": [
+    {
+     "a": "Ferritin",
+     "b": "Low supports iron deficiency; high suggests inflammation or overload rather than simple deficiency."
+    },
+    {
+     "a": "Transferrin saturation",
+     "b": "Low in iron deficiency; helps separate it from anaemia of chronic disease."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by haemoglobin: mild (10–11.9 g/dL), moderate (7–9.9 g/dL), severe (<7 g/dL).",
+   "p": "Iron deficiency progresses from depleted stores to iron-restricted erythropoiesis and then anaemia. Severity guides urgency of investigation and whether transfusion is considered.",
    "b": [
-    "Mild: 10–11.9 g/dL",
-    "Moderate: 7–9.9 g/dL",
-    "Severe: <7 g/dL"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the top causes are nutritional deficiency, chronic blood loss, and parasitic infection.",
-   "b": [
-    "Poor diet (low iron, high phytate)",
-    "Menorrhagia or menstrual bleeding",
-    "Helminth infection (hookworm, schistosomiasis)",
-    "Chronic disease (HIV, TB, malaria)",
-    "Malabsorption (celiac, gastritis)"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients report fatigue, pallor, dyspnoea on exertion, and sometimes a sore tongue or restless legs. Children may have growth delay.",
-   "b": [
-    "Fatigue, pallor, dyspnoea",
-    "Growth retardation in children",
-    "Glossitis or angular cheilitis"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Key tests assess iron status and rule out mimics. Use CBC, ferritin, sTfR, and CRP if inflammation is suspected.",
+    "Iron depletion: low ferritin, normal haemoglobin, no symptoms.",
+    "Iron-deficient erythropoiesis: low transferrin saturation, rising soluble transferrin receptor, haemoglobin still normal.",
+    "Iron deficiency anaemia: haemoglobin below the local age and sex cut-off with microcytosis and hypochromia.",
+    "Mild: haemoglobin just below cut-off; moderate: symptomatic fatigue or exertional dyspnoea; severe: angina or cardiac failure.",
+    "Repeat full blood count after two to four weeks of treatment to confirm response."
+   ],
    "t": [
     {
-     "a": "CBC",
-     "b": "Detects microcytosis and hypochromia – first clue"
-    },
-    {
-     "a": "Serum ferritin",
-     "b": "Low ferritin confirms iron depletion; high ferritin suggests inflammation or overload"
-    },
-    {
-     "a": "Soluble transferrin receptor",
-     "b": "High sTfR indicates iron demand; normal sTfR with low ferritin suggests anemia of chronic disease"
-    },
-    {
-     "a": "CRP or ESR",
-     "b": "Elevated values point to inflammation, which can raise ferritin independently of iron stores"
+     "a": "Haemoglobin cut-off",
+     "b": "Use the local age- and sex-specific threshold; below it defines anaemia for staging."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Severe anaemia can cause tachycardia, syncope, heart failure, and increased mortality. Untreated IDA may worsen infections and impair cognition.",
+   "h": "Management, step by step",
+   "p": "Treat the iron deficit and find and stop the cause, especially occult gastrointestinal blood loss. Oral iron is first line unless it cannot be tolerated or absorbed.",
    "b": [
-    "Tachycardia, syncope",
-    "Heart failure in severe cases",
-    "Cognitive decline in children"
+    "Check full blood count, ferritin, transferrin saturation and stool occult blood in all adults.",
+    "Start oral iron and counsel on adherence; expect reticulocyte rise within about one week.",
+    "Assess response by haemoglobin rise after two to four weeks; continue for three months after normalisation.",
+    "Use parenteral iron if oral therapy fails, is not tolerated, or malabsorption is present.",
+    "Investigate men and postmenopausal women with upper and lower gastrointestinal evaluation when appropriate.",
+    "Treat heavy menstrual bleeding and dietary insufficiency in parallel with iron replacement."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide iron supplementation, and monitor response. Oral ferrous sulfate is first line; parenteral iron is reserved for malabsorption or intolerance.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Iron replaces the substrate needed for haemoglobin synthesis. Oral and parenteral preparations differ in absorption, adverse effects and monitoring needs.",
    "b": [
-    "Oral ferrous sulfate – improves iron stores and corrects anaemia"
+    "Oral iron: absorbed mainly in the duodenum; hepcidin blocks absorption when inflammation is present.",
+    "Parenteral iron: bypasses the gut; useful in malabsorption, intolerance or continued blood loss.",
+    "Adverse effects: oral iron causes nausea, constipation or diarrhoea; parenteral iron can cause hypersensitivity.",
+    "Contraindications: iron overload, active untreated infection and known hypersensitivity to the product.",
+    "Interactions: calcium, antacids, tea and some antibiotics reduce oral iron absorption.",
+    "Monitor haemoglobin, reticulocytes and iron studies; watch for anaphylaxis during parenteral doses."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Iron deficiency anaemia reduces oxygen delivery and can strain the heart and other organs. Severe or untreated disease may cause heart failure and poor growth or development.",
+   "b": [
+    "Severe anaemia can cause high-output cardiac failure, especially with rapid blood loss or existing heart disease.",
+    "Children may have impaired cognitive development and reduced school performance if deficiency persists.",
+    "Red flags include melena, hematemesis, unexplained weight loss, persistent vomiting, or a palpable abdominal mass.",
+    "Pica, koilonychia, glossitis, and angular cheilitis suggest chronic iron deficiency.",
+    "Symptoms such as dyspnoea at rest, chest pain, or syncope indicate severe anaemia needing urgent assessment.",
+    "Check for ongoing blood loss in all patients, including heavy menstrual bleeding and gastrointestinal loss."
    ],
    "t": [
     {
-     "a": "Oral iron",
-     "b": "Avoid high-dose iron in patients with active bleeding or infection due to risk of oxidative damage"
+     "a": "Full blood count",
+     "b": "Shows microcytic hypochromic anaemia with low haemoglobin, MCV, and ferritin."
     },
     {
-     "a": "Parenteral iron",
-     "b": "Monitor for hypersensitivity and iron overload"
+     "a": "Ferritin",
+     "b": "Low ferritin confirms iron deficiency; high ferritin may reflect inflammation rather than iron overload."
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Repeat CBC and ferritin after 4–6 weeks to assess response. Preventive strategies include iron‑fortified foods, deworming, and maternal supplementation.",
+   "h": "Special groups",
+   "p": "Iron needs and causes of deficiency change across age, pregnancy, and chronic illness. Management must match the group and the underlying problem.",
    "b": [
-    "Re‑check Hb and ferritin 4–6 weeks post‑therapy",
-    "Iron‑fortified cereals",
-    "Routine deworming in endemic areas"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "IDA mimics include thalassemia trait, anemia of chronic disease, sideroblastic anaemia, and lead poisoning.",
-   "b": [
-    "Thalassemia trait – normal ferritin, normal sTfR"
+    "Pregnancy increases iron needs for fetal growth and expanded maternal blood volume; anaemia raises risks of preterm birth and low birth weight.",
+    "Breastfeeding mothers need replacement of iron lost in milk and during delivery, especially if already anaemic.",
+    "Newborns and children need iron for brain development; prematurity, low birth weight, and cow's milk before one year increase risk.",
+    "Older people often have gastrointestinal blood loss, poor intake, or reduced absorption; consider malignancy and NSAID use.",
+    "Chronic kidney disease causes anaemia from reduced erythropoietin and inflammation; iron studies may be affected by inflammation.",
+    "Liver disease can alter ferritin interpretation and increase bleeding risk from varices or coagulopathy.",
+    "HIV increases risk through chronic inflammation, opportunistic infections, malnutrition, and blood loss."
    ],
    "t": [
     {
-     "a": "HbA1c",
-     "b": "Normal in IDA; elevated in diabetes"
+     "a": "Ferritin in inflammation",
+     "b": "Ferritin is an acute-phase reactant, so it may be normal or high despite iron deficiency in chronic disease."
     }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Inflammation raises ferritin, masking IDA. GI bleeding may not show obvious blood loss. Low sTfR can be seen in liver disease.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets dietary iron, treatment of blood loss, and high-risk groups. Follow-up confirms response to treatment and excludes recurrence.",
    "b": [
-    "High ferritin in infection or liver disease"
+    "Primary prevention includes iron-rich diets, delayed cord clamping, and iron supplementation in pregnancy and young children.",
+    "Secondary prevention means screening pregnant women, children, and people with heavy menstrual bleeding or known blood loss.",
+    "Tertiary prevention treats the cause of blood loss, prevents recurrence, and monitors haemoglobin until normal and iron stores are repleted.",
+    "Routine childhood immunisations do not prevent iron deficiency but reduce infections that worsen anaemia.",
+    "Public health measures include food fortification, deworming where hookworm is common, and antenatal iron programmes.",
+    "Recheck haemoglobin after two to four weeks of oral iron; expect reticulocyte rise within one to two weeks and haemoglobin rise within four to eight weeks.",
+    "Prognosis is good when the cause is found and treated; untreated deficiency causes reduced work capacity, poor cognition, and cardiac strain."
    ],
    "t": [
     {
-     "a": "Serum ferritin",
-     "b": "Consider sTfR or transferrin saturation"
+     "a": "Haemoglobin recheck",
+     "b": "Confirms response to iron; failure to respond suggests poor adherence, ongoing loss, malabsorption, or wrong diagnosis."
     }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe fatigue with syncope",
-  "Rapid heart rate >120 bpm",
-  "Chest pain or shortness of breath at rest",
-  "Unexplained pallor with bleeding"
+  "Chest pain",
+  "Shortness of breath at rest",
+  "Fainting",
+  "Rapid or irregular heartbeat",
+  "Black tarry stools",
+  "Vomiting blood",
+  "Heavy menstrual bleeding"
  ],
  "faq": [
   {
-   "q": "Can iron supplements cause constipation?",
-   "a": "Yes, iron can irritate the gut; taking with food or switching to a different formulation may help."
+   "q": "What is iron deficiency anaemia?",
+   "a": "A condition where low iron stores reduce haemoglobin production, causing small pale red cells and anaemia."
   },
   {
-   "q": "Is ferritin always low in iron deficiency?",
-   "a": "Not if there is inflammation; ferritin can be normal or high, so sTfR or transferrin saturation should be checked."
+   "q": "What are common causes?",
+   "a": "Blood loss from heavy periods or gastrointestinal bleeding, poor dietary iron, reduced absorption, or increased needs in pregnancy and growth."
   },
   {
-   "q": "Can children with iron deficiency develop behavioural problems?",
-   "a": "Yes, iron is essential for brain development; deficiency can lead to attention difficulties and poor school performance."
+   "q": "How is it confirmed?",
+   "a": "Low haemoglobin with microcytosis, low ferritin, high total iron-binding capacity, and low transferrin saturation."
   }
  ],
  "exam": [
-  "Explain why ferritin is a better marker than transferrin saturation in low‑resource settings.",
-  "Describe the diagnostic work‑up for a 25‑year‑old woman with microcytic anaemia and heavy menstrual bleeding.",
-  "Outline the first‑line treatment for a child with iron deficiency anaemia in a rural clinic and how you would monitor response."
+  "What initial test supports iron deficiency? — Low ferritin below 30 micrograms per litre, low transferrin saturation, high total iron-binding capacity, microcytosis and hypochromia on blood film.",
+  "Why check soluble transferrin receptor? — It rises when iron available for red-cell production is low and helps distinguish iron deficiency from anaemia of chronic inflammation.",
+  "What does a normal ferritin not exclude? — Ferritin is an acute-phase reactant and may be normal or raised in inflammation despite coexisting iron deficiency.",
+  "Which history points to gastrointestinal blood loss? — Black tarry stools, visible blood, change in bowel habit, abdominal pain, or known ulcers or lesions.",
+  "Which examination finding supports chronic anaemia? — Pallor of the conjunctivae, palms or nail beds, with possible koilonychia or glossitis.",
+  "Why is the cause as important as the haemoglobin? — Treating iron without finding bleeding may miss ulcers, malignancy or other serious sources.",
+  "When is oral iron unsuitable? — When there is ongoing blood loss, malabsorption, intolerance, or a condition requiring parenteral replacement.",
+  "What indicates poor response to oral iron? — No rise in haemoglobin after about four weeks or continued iron loss.",
+  "How does pregnancy affect iron needs? — Fetal growth and expanded maternal blood volume increase requirements, so deficiency is common.",
+  "What does microcytosis with normal ferritin suggest? — Consider thalassaemia trait, anaemia of chronic disease, or mixed causes rather than simple iron deficiency.",
+  "What does a rising reticulocyte count after treatment show? — Effective marrow response to iron, usually seen within about one to two weeks.",
+  "Why avoid iron overload? — Excess iron can deposit in organs and cause toxicity, so replacement should match confirmed deficiency."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman has heavy menstrual bleeding, pallor, fatigue, haemoglobin 98 g/L, MCV 72 fL, ferritin 12 µg/L and transferrin saturation 10%. Which mechanism best explains these findings?",
+   "o": [
+    "Insufficient iron for haemoglobin synthesis",
+    "Vitamin B12 deficiency impairing DNA synthesis",
+    "Chronic inflammation suppressing erythropoietin",
+    "Haemolysis shortening red-cell survival",
+    "Bone marrow failure reducing all cell lines"
+   ],
+   "a": 0,
+   "e": "Iron deficiency limits haemoglobin production, causing microcytic hypochromic anaemia with low ferritin and low transferrin saturation. The distractors describe macrocytic, inflammatory, haemolytic or marrow-failure mechanisms that do not fit this profile."
+  },
+  {
+   "q": "A patient with suspected iron deficiency anaemia has inflammation from active tuberculosis. Which test result is most reliable for confirming iron deficiency in this setting?",
+   "o": [
+    "Low serum ferritin",
+    "High soluble transferrin receptor",
+    "High transferrin saturation",
+    "Low total iron-binding capacity",
+    "Normal C-reactive protein"
+   ],
+   "a": 1,
+   "e": "Ferritin is an acute-phase reactant and can be normal or raised during inflammation, so it may falsely reassure. Soluble transferrin receptor rises with tissue iron deficiency and is less affected by inflammation. The other options either fall or are not specific for iron deficiency."
+  },
+  {
+   "q": "A 60-year-old man with iron deficiency anaemia has no gastrointestinal symptoms. What is the most important next step?",
+   "o": [
+    "Start oral iron and recheck haemoglobin in three months",
+    "Search for occult gastrointestinal blood loss",
+    "Transfuse two units of red cells",
+    "Request a bone marrow biopsy",
+    "Begin parenteral iron immediately"
+   ],
+   "a": 1,
+   "e": "In adult men and postmenopausal women, iron deficiency anaemia usually indicates chronic blood loss, most commonly from the gastrointestinal tract, and malignancy must be excluded. Iron replacement alone without finding the source may miss a serious lesion. Transfusion and bone marrow biopsy are not first-line steps."
+  },
+  {
+   "q": "Which full blood count pattern is most typical of iron deficiency anaemia?",
+   "o": [
+    "Low haemoglobin, low MCV, low MCH",
+    "Low haemoglobin, high MCV, normal MCH",
+    "Normal haemoglobin, low MCV, high MCH",
+    "High haemoglobin, low MCV, low MCH",
+    "Low haemoglobin, normal MCV, normal MCH"
+   ],
+   "a": 0,
+   "e": "Iron deficiency causes microcytosis and hypochromia, shown by low MCV and low MCH with anaemia. High MCV suggests B12 or folate deficiency; normal MCV suggests normocytic causes such as acute blood loss or chronic disease."
+  },
+  {
+   "q": "A child with pallor and poor dietary iron intake has haemoglobin 85 g/L and MCV 68 fL. Which finding supports iron deficiency rather than thalassaemia trait?",
+   "o": [
+    "Low ferritin",
+    "High red-cell count with microcytosis",
+    "Normal haemoglobin electrophoresis",
+    "Family history of anaemia",
+    "Splenomegaly"
+   ],
+   "a": 0,
+   "e": "Low ferritin indicates depleted iron stores and supports iron deficiency. Thalassaemia trait usually shows microcytosis with a normal or high red-cell count and normal ferritin. Electrophoresis and family history point toward thalassaemia rather than iron deficiency."
+  },
+  {
+   "q": "After starting oral iron for iron deficiency anaemia, when is the earliest expected rise in reticulocyte count?",
+   "o": [
+    "Within 7 to 10 days",
+    "Within 24 to 48 hours",
+    "After 4 to 6 weeks",
+    "After 3 months",
+    "No rise unless parenteral iron is given"
+   ],
+   "a": 0,
+   "e": "Reticulocytosis begins about one week after effective oral iron therapy as marrow responds to iron availability. A rise within 24 to 48 hours is too early; waiting weeks or months delays assessment of response."
+  },
+  {
+   "q": "A 28-year-old pregnant woman at 20 weeks has haemoglobin 98 g/L, MCV 72 fL, ferritin 12 mcg/L. She has no bleeding symptoms. What is the most appropriate first-line management?",
+   "o": [
+    "Start oral iron",
+    "Start intravenous iron",
+    "Transfuse one unit of packed red cells",
+    "Start erythropoietin",
+    "Observe and repeat haemoglobin in 4 weeks"
+   ],
+   "a": 0,
+   "e": "Oral iron is first-line in uncomplicated pregnancy iron deficiency anaemia because it is effective and low cost. Intravenous iron is reserved for intolerance, malabsorption, or inadequate response. Transfusion is not indicated without severe anaemia or cardiovascular compromise. Erythropoietin is not standard treatment. Observation delays correction of iron deficiency in pregnancy."
+  },
+  {
+   "q": "A 65-year-old man with iron deficiency anaemia takes oral iron but after two weeks his haemoglobin has not risen and he has persistent nausea and constipation. What is the best next step?",
+   "o": [
+    "Switch to intravenous iron",
+    "Double the oral iron dose",
+    "Add a laxative and continue the same oral iron",
+    "Stop iron and observe",
+    "Start blood transfusion"
+   ],
+   "a": 0,
+   "e": "Persistent gastrointestinal intolerance despite oral iron is an accepted reason to switch to intravenous iron. Doubling the dose often worsens adverse effects. Adding a laxative does not address iron intolerance. Stopping iron leaves the deficiency untreated. Transfusion is reserved for severe symptomatic anaemia, not uncomplicated intolerance."
+  },
+  {
+   "q": "A 4-year-old child has pallor, haemoglobin 80 g/L, MCV 64 fL, and a diet dominated by maize porridge with little meat. What is the most likely cause of the anaemia?",
+   "o": [
+    "Inadequate dietary iron intake",
+    "Chronic gastrointestinal blood loss",
+    "Heavy menstrual bleeding",
+    "Increased iron requirement from pregnancy",
+    "Vitamin B12 deficiency"
+   ],
+   "a": 0,
+   "e": "Young children with a monotonous cereal-based diet and little meat are at high risk of inadequate dietary iron intake, causing microcytic anaemia. Gastrointestinal blood loss is less likely without symptoms. Menstruation and pregnancy do not apply. Vitamin B12 deficiency causes macrocytic, not microcytic, anaemia."
+  },
+  {
+   "q": "A 50-year-old woman has iron deficiency anaemia and positive faecal occult blood. Upper gastrointestinal endoscopy is normal. What is the most appropriate next investigation?",
+   "o": [
+    "Lower gastrointestinal endoscopy",
+    "Repeat upper gastrointestinal endoscopy",
+    "Bone marrow biopsy",
+    "Serum vitamin B12 level",
+    "Coagulation profile"
+   ],
+   "a": 0,
+   "e": "In an adult with iron deficiency anaemia and occult blood, a normal upper endoscopy does not exclude a gastrointestinal source; lower gastrointestinal evaluation is needed to find colonic lesions. Repeating upper endoscopy adds little. Bone marrow biopsy is invasive and not first-line. Vitamin B12 and coagulation tests do not explain iron deficiency with occult blood."
+  },
+  {
+   "q": "A patient with iron deficiency anaemia and chronic kidney disease is started on intravenous iron. Which complication is most important to monitor after the infusion?",
+   "o": [
+    "Hypersensitivity reaction",
+    "Hyperglycaemia",
+    "Hypocalcaemia",
+    "Hypertension",
+    "Constipation"
+   ],
+   "a": 0,
+   "e": "Intravenous iron can cause hypersensitivity reactions, including anaphylaxis, so patients should be observed during and after infusion. Hyperglycaemia, hypocalcaemia, and hypertension are not characteristic complications of intravenous iron. Constipation is associated with oral iron, not intravenous iron."
+  },
+  {
+   "q": "A 30-year-old woman with heavy menstrual bleeding has haemoglobin 72 g/L, MCV 68 fL, ferritin 8 mcg/L, and symptomatic tachycardia. What is the most appropriate immediate management?",
+   "o": [
+    "Transfusion followed by oral iron",
+    "Oral iron alone",
+    "Intravenous iron alone",
+    "Observation",
+    "Hormonal therapy alone"
+   ],
+   "a": 0,
+   "e": "Symptomatic anaemia with haemoglobin around 70 g/L warrants transfusion to relieve cardiovascular stress, followed by oral iron to replenish stores. Oral iron alone acts too slowly when symptoms are significant. Intravenous iron alone does not provide immediate oxygen-carrying capacity. Observation is unsafe. Hormonal therapy treats bleeding but does not correct acute anaemia."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 28-year-old woman has pallor, fatigue and heavy menstrual bleeding. Full blood count shows haemoglobin 92 g/L, MCV 72 fL and ferritin 12 µg/L. Name the likely diagnosis and two key mechanisms causing it.",
+   "marks": 5,
+   "answer": "Iron deficiency anaemia. Chronic menstrual blood loss causes negative iron balance. Low iron reduces haemoglobin synthesis, producing microcytic hypochromic red cells."
+  },
+  {
+   "q": "A 60-year-old man has iron deficiency anaemia and a positive faecal occult blood test. Name two likely gastrointestinal sources and two essential investigations.",
+   "marks": 5,
+   "answer": "Gastric or duodenal ulcer and colorectal carcinoma. Upper gastrointestinal endoscopy and colonoscopy. Check coeliac serology if small bowel disease is suspected."
+  },
+  {
+   "q": "A child with iron deficiency anaemia is started on oral iron. State the expected early response and one reason oral iron may fail.",
+   "marks": 5,
+   "answer": "Reticulocyte count rises within 7-10 days and haemoglobin begins to rise by 2-4 weeks. Continued blood loss, poor adherence, or malabsorption may prevent response."
+  },
+  {
+   "q": "List four clinical features of iron deficiency anaemia and explain why koilonychia occurs.",
+   "marks": 5,
+   "answer": "Pallor, fatigue, exertional dyspnoea and koilonychia. Severe iron deficiency impairs nail matrix keratin production, causing thin, spoon-shaped nails."
+  },
+  {
+   "q": "A pregnant woman has haemoglobin 100 g/L and ferritin 18 µg/L. Name the cause, one risk to the fetus, and first-line treatment principle.",
+   "marks": 5,
+   "answer": "Iron deficiency from increased fetal and placental iron requirements. Risk of preterm delivery or low birth weight. Give oral iron and recheck haemoglobin after 2-4 weeks."
+  },
+  {
+   "q": "Name three causes of iron deficiency in a low-resource East African hospital and one way to confirm iron deficiency when ferritin is unreliable.",
+   "marks": 5,
+   "answer": "Hookworm infection, malaria-related blood loss, and poor dietary iron. Measure soluble transferrin receptor or transferrin saturation; soluble transferrin receptor is raised in iron deficiency."
+  },
+  {
+   "q": "A patient has microcytic anaemia but normal ferritin. Name two alternative diagnoses and one distinguishing investigation.",
+   "marks": 5,
+   "answer": "Anaemia of chronic inflammation and thalassaemia trait. Check C-reactive protein and haemoglobin electrophoresis; ferritin is normal or raised in inflammation."
+  },
+  {
+   "q": "Describe the role of hepcidin in iron deficiency anaemia and why oral iron absorption improves when hepcidin is low.",
+   "marks": 5,
+   "answer": "Hepcidin blocks intestinal iron export by degrading ferroportin. In iron deficiency hepcidin falls, ferroportin increases, and more dietary iron enters the blood."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss iron deficiency anaemia under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Iron deficiency anaemia results from a total body iron deficit insufficient for normal haemoglobin synthesis. Common causes are chronic blood loss such as heavy menstrual bleeding or gastrointestinal ulcers, hookworm infection in low-resource settings, inadequate dietary iron, reduced absorption after gastric surgery or in coeliac disease, and increased requirements in pregnancy, infancy or rapid growth. **Mechanism (4 marks)** Iron is required for haemoglobin production. When iron stores fall, erythroblasts make less haemoglobin, so new red cells are smaller and paler. Low iron suppresses hepcidin, increasing ferroportin and intestinal iron absorption, but this cannot compensate if losses or demands continue. **Clinical features (4 marks)** Patients report fatigue, weakness, exertional dyspnoea and pallor. Examination may show pallor of the conjunctivae, palms and nail beds, koilonychia, glossitis, angular cheilitis and pica. Severe anaemia can cause tachycardia, flow murmurs and signs of high-output cardiac failure. **Investigations (4 marks)** Full blood count shows microcytic hypochromic anaemia with low mean cell volume and mean cell haemoglobin. Ferritin below 30 micrograms per litre confirms iron deficiency; transferrin saturation is low and total iron-binding capacity is raised. Soluble transferrin receptor is increased. Search for blood loss with faecal occult blood testing, endoscopy, colonoscopy and stool microscopy for hookworm. **Management (4 marks)** Treat the underlying cause, such as stopping gastrointestinal bleeding or treating hookworm. Give oral iron and advise taking it with vitamin C-rich food; avoid tea or coffee around doses. Recheck haemoglobin after 2-4 weeks to confirm rising values. Transfuse only for severe symptomatic anaemia, hemodynamic instability, or active major bleeding. **Complications (4 marks)** Untreated anaemia reduces exercise tolerance, concentration and school or work performance. In pregnancy it increases risks of preterm delivery, low birth weight and maternal morbidity. Severe chronic anaemia can cause high-output cardiac failure. Children may have impaired cognitive development and reduced immunity."
+  }
  ],
  "related": [
-  "Nutritional anaemias",
-  "Anemia of chronic disease",
-  "Helminthic infections",
-  "Maternal iron supplementation",
-  "Iron‑fortified foods"
+  "Anaemia of chronic disease",
+  "Thalassaemia",
+  "Gastrointestinal blood loss",
+  "Heavy menstrual bleeding",
+  "Malabsorption",
+  "Oral iron therapy",
+  "Parenteral iron therapy",
+  "Pregnancy and anaemia"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,167 +1,467 @@
 {
  "medical": true,
- "title": "Bowel Obstruction",
+ "clinicalScope": "Mechanical bowel obstruction in adults presenting to East African and low-resource surgical wards.",
+ "title": "Bowel Obstruction Surgery",
  "subject": "Surgery",
- "summary": "Bowel obstruction is a mechanical or functional blockage of intestinal flow. Prompt recognition, assessment of severity, and targeted management are essential, especially in low‑resource settings.",
+ "summary": "Bowel obstruction means a blockage stops food, fluid and gas moving through the intestine. It can be mechanical from a physical blockage or functional from the bowel stopping movement. Early recognition prevents strangulation, perforation and death.",
  "aka": [
-  "Intestinal obstruction",
-  "Obstructive ileus"
+  "intestinal obstruction",
+  "gut blockage"
+ ],
+ "glance": [
+  {
+   "a": "Common cause",
+   "b": "Adhesions after previous abdominal surgery."
+  },
+  {
+   "a": "Key sign",
+   "b": "Central colicky pain, vomiting, distension, absent flatus."
+  },
+  {
+   "a": "Key test",
+   "b": "Abdominal X-ray showing dilated loops and air-fluid levels."
+  },
+  {
+   "a": "First step",
+   "b": "Nil by mouth, nasogastric tube and intravenous fluids."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A blockage that prevents the passage of intestinal contents, either by a physical barrier (mechanical) or by impaired motility (functional). Diagnosis relies on history, exam and imaging.",
+   "h": "Definition and classification",
+   "p": "Bowel obstruction is a blockage of intestinal contents. It may be mechanical or functional.",
    "b": [
-    "Mechanical: adhesions, hernias, tumours, volvulus, intussusception, foreign bodies.",
-    "Functional: paralytic ileus, opioid effect, electrolyte disturbance."
+    "Mechanical obstruction means a physical blockage inside or outside the bowel lumen.",
+    "Functional obstruction means the bowel stops moving despite no physical blockage.",
+    "Simple obstruction has intact blood supply to the affected bowel.",
+    "Strangulated obstruction has compromised blood supply and risks gangrene.",
+    "Closed-loop obstruction traps a segment at both ends and can strangulate quickly.",
+    "Small bowel obstruction involves the jejunum or ileum; large bowel obstruction involves the colon."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by clinical signs, radiology and presence of complications.",
+   "h": "Epidemiology",
+   "p": "Bowel obstruction affects adults and children and is common in surgical admissions. Previous abdominal surgery raises risk.",
    "b": [
-    "Uncomplicated: mild pain, no peritonitis, tolerating fluids.",
-    "Complicated: vomiting, distension, fever, peritoneal signs, metabolic acidosis.",
-    "Obstruction with ischaemia/perforation: surgical emergency."
+    "Adhesions cause most small bowel obstruction after prior abdominal surgery.",
+    "Hernias are a leading cause in East Africa where hernia surgery may be delayed.",
+    "Tumours cause more large bowel obstruction in older adults.",
+    "Volvulus is common in some East African regions, especially sigmoid volvulus in adults.",
+    "Intussusception is the common cause in infants and young children.",
+    "Limited access to surgery increases strangulation and mortality in low-resource hospitals."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African low‑resource hospitals, the most common causes differ from high‑income settings.",
+   "h": "Surgical anatomy",
+   "p": "The small bowel lies in the central and lower abdomen; the colon frames the abdomen. Mesentery supplies blood and allows movement.",
    "b": [
-    "Adhesions from prior surgery (most common overall).",
-    "Incarcerated hernia (especially inguinal and femoral).",
-    "Intestinal tuberculosis (strictures).",
-    "Volvulus of the sigmoid or cecum (dietary fibre load).",
-    "Intussusception (children).",
-    "Neoplasms (colorectal cancer, lymphoma).",
-    "Paralytic ileus from sepsis, peritonitis, or opioid use."
+    "The small bowel receives blood from the superior mesenteric artery and veins.",
+    "The colon receives blood from the superior and inferior mesenteric arteries.",
+    "The mesentery contains vessels, lymphatics and nerves supporting bowel mobility.",
+    "Adhesions form bands between bowel loops and the abdominal wall after surgery or infection.",
+    "Hernias occur where bowel passes through a weak abdominal wall or canal.",
+    "The ileocaecal valve marks the junction between small and large bowel."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The classic triad is colicky abdominal pain, vomiting, and obstipation, but presentation varies with level of obstruction.",
+   "h": "Aetiology and risk factors",
+   "p": "Obstruction results from adhesions, hernias, tumours, volvulus, intussusception or functional ileus. Prior surgery is the main risk factor.",
    "b": [
-    "Upper obstruction: early vomiting, epigastric pain, minimal distension.",
-    "Distal obstruction: marked abdominal distension, late vomiting, obstipation.",
-    "Systemic signs: fever, tachycardia, dehydration."
+    "Adhesions are fibrous bands after abdominal surgery or peritonitis.",
+    "External hernias trap bowel through inguinal, femoral or incisional defects.",
+    "Colon tumours narrow the lumen and present in older patients.",
+    "Sigmoid volvulus twists the colon on its mesentery and causes acute obstruction.",
+    "Intussusception occurs when one bowel segment telescopes into the next.",
+    "Opioids, severe electrolyte disturbance and peritonitis can cause paralytic ileus."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathogenesis: how it develops",
+   "p": "Adhesive small‑bowel obstruction begins when postoperative fibrous bands tether loops, narrowing lumen and halting chyme flow. The resulting distension triggers pain, vomiting and metabolic changes.",
+   "b": [
+    "Adhesion formation after laparotomy creates external compression of jejunum or ileum",
+    "Luminal narrowing raises intraluminal pressure, causing progressive bowel distension",
+    "Distended bowel stretches visceral peritoneum, producing colicky abdominal pain",
+    "Peristalsis proximal to obstruction intensifies, leading to frequent bilious vomiting",
+    "Ischemia may develop if pressure exceeds 30 mm Hg, raising lactate and white‑cell count"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The obstructed segment appears dilated with stretched serosa; distal bowel collapses. Microscopy shows mucosal edema, inflammatory infiltrates and possible transmural necrosis if untreated.",
+   "b": [
+    "Grossly, proximal loops are markedly dilated, >3 cm diameter, with fluid‑filled lumen",
+    "Distal bowel is narrow, collapsed, and may show serosal puckering",
+    "Mucosa shows edema, villous blunting, and superficial ulceration",
+    "Submucosa contains congested vessels and neutrophilic infiltrate",
+    "Transmural necrosis appears as loss of muscular integrity and hemorrhage when pressure is sustained"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with acute colicky pain, vomiting and obstipation. Physical signs reflect distension and peritoneal irritation, while labs reveal dehydration and possible metabolic alkalosis.",
+   "b": [
+    "Sudden onset of crampy periumbilical pain that intensifies every 15‑20 minutes",
+    "Repeated bilious vomiting, often preceding abdominal pain",
+    "Absence of flatus or stool for more than 12 hours (obstipation)",
+    "Abdominal distension with visible peristaltic waves on the left side",
+    "High‑pitched bowel sounds early, becoming absent later",
+    "Elevated blood urea nitrogen and creatinine indicating dehydration; arterial pH may show metabolic alkalosis"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history highlights prior surgery, hernia symptoms and medication use. Examination confirms obstruction and screens for complications such as perforation or strangulation.",
+   "b": [
+    "History of previous laparotomy, especially gynecologic or colorectal, is the strongest risk factor",
+    "Recent abdominal trauma or hernia with reducible bulge suggests alternative cause",
+    "Opioid use or electrolyte disturbance raises suspicion for paralytic ileus rather than mechanical obstruction",
+    "Inspection reveals distended abdomen, visible peristalsis, and possible surgical scar tenderness",
+    "Auscultation shows hyperactive high‑pitched sounds early, then silence if ischemia develops",
+    "Palpation elicits tenderness without rebound unless perforation or strangulation occurs"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and labs confirm obstruction, locate level, and reveal cause. In low‑resource hospitals plain radiography remains first line.",
+   "b": [
+    "Plain abdominal X‑ray shows multiple air‑fluid levels in upright view, indicating small‑bowel obstruction; absence suggests large‑bowel or non‑mechanical cause",
+    "Supine abdominal X‑ray may reveal distended loops with air‑fluid levels; a single dilated loop suggests closed‑loop obstruction",
+    "Focused ultrasound can detect dilated loops and peristalsis; absent peristalsis points to paralytic ileus rather than mechanical blockage",
+    "Serum electrolytes assess dehydration and hypokalaemia; low potassium worsens ileus and must be corrected before surgery",
+    "White‑cell count above 12 000 µL may indicate strangulation or perforation, prompting urgent operative review"
+   ],
    "t": [
     {
-     "a": "Plain abdominal X‑ray (AP supine & upright)",
-     "b": "Shows air‑fluid levels, dilated loops, absence of gas beyond obstruction; if unavailable, rely on clinical picture."
+     "a": "Upright abdominal X‑ray",
+     "b": "Answers whether obstruction is present and its likely level; multiple air‑fluid levels in upper abdomen mean small‑bowel obstruction"
     },
     {
-     "a": "Focused ultrasound",
-     "b": "Detects dilated loops, peristalsis, free fluid; useful when X‑ray not available."
+     "a": "Supine abdominal X‑ray",
+     "b": "Answers presence of dilated loops and overall gas pattern; uniform distension suggests large‑bowel obstruction"
     },
     {
-     "a": "CT abdomen (if accessible)",
-     "b": "Identifies transition point, cause (e.g., volvulus, tumour), and complications like perforation."
+     "a": "Focused abdominal ultrasound",
+     "b": "Answers presence of dilated loops and peristalsis; absent peristalsis favors paralytic ileus"
     },
     {
-     "a": "Electrolytes & renal function",
-     "b": "Assesses dehydration, electrolyte loss from vomiting; guides fluid replacement."
+     "a": "Serum electrolytes",
+     "b": "Answers metabolic derangement; hypokalaemia (<3.5 mmol/L) worsens ileus and must be corrected"
     },
     {
      "a": "Full blood count",
-     "b": "Leukocytosis may suggest strangulation or perforation."
+     "b": "Answers inflammatory response; white‑cell count >12 000 µL raises concern for strangulation or perforation"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications develop quickly and raise mortality.",
+   "h": "Differential diagnosis",
+   "p": "Several acute abdominal conditions mimic obstruction on history or plain film. Distinguish them by pain pattern, risk factors, and imaging.",
    "b": [
-    "Signs of strangulation: severe constant pain, peritoneal rigidity, tachycardia, fever.",
-    "Perforation: sudden worsening pain, free air on imaging, sepsis.",
-    "Severe electrolyte disturbance: hypokalaemia, metabolic acidosis."
+    "Adhesive small‑bowel obstruction: prior laparotomy, colicky pain, distended loops on X‑ray",
+    "Closed‑loop hernia obstruction: visible bulge, irreducible mass, risk of strangulation",
+    "Paralytic ileus: recent surgery or opioid use, uniform dilation, absent peristalsis on ultrasound",
+    "Intussusception: sausage‑shaped mass, “target” sign on ultrasound, more common in children",
+    "Mesenteric ischemia: severe constant pain, minimal X‑ray changes, elevated lactate"
    ]
   },
   {
-   "h": "Management",
-   "p": "Initial resuscitation, then cause‑directed therapy.",
+   "h": "Severity and staging",
+   "p": "Assessing severity guides timing of surgery and need for intensive monitoring. Simple criteria are reliable in low‑resource settings.",
    "b": [
-    "IV fluids (crystalloids) to correct dehydration and electrolyte loss.",
-    "Nasogastric tube decompression to reduce vomiting and distension.",
-    "Broad‑spectrum antibiotics if perforation or strangulation suspected (e.g., ampicillin‑sulbactam).",
-    "Analgesia with non‑opioid agents; avoid opioids that worsen ileus.",
-    "Surgical intervention for complete obstruction, strangulation, perforation, or failure of conservative management after 24‑48 h.",
-    "If adhesions are the cause and patient is stable, consider non‑operative trial of observation."
+    "Complete obstruction: no flatus or stool for >24 h, progressive abdominal distension, high‑pitched bowel sounds",
+    "Partial obstruction: intermittent flatus, variable pain, fewer air‑fluid levels on X‑ray",
+    "Strangulation risk: persistent tachycardia, fever, leukocytosis >12 000 µL, abdominal tenderness",
+    "Perforation signs: rigid abdomen, absent bowel sounds, free air on upright X‑ray",
+    "Hemodynamic instability: systolic BP <90 mmHg, urine output <0.5 mL/kg/h, requires resuscitation before any operative step"
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After resolution, monitor for recurrence and address modifiable risk factors.",
+   "h": "First steps in an emergency",
+   "p": "Rapid stabilization and decompression buy time for definitive care while preventing complications such as aspiration or sepsis.",
    "b": [
-    "Early mobilization and bowel regimen after surgery to reduce adhesions.",
-    "Elective hernia repair when feasible.",
-    "Treat intestinal TB with anti‑TB therapy to prevent strictures.",
-    "Educate patients on warning signs of recurrence."
+    "Place patient supine, give high‑flow oxygen, and monitor pulse, BP, and urine output",
+    "Insert nasogastric tube; aspirate until output <200 mL/24 h, indicating decompression success",
+    "Begin isotonic fluid bolus (e.g., 20 mL/kg) to correct hypovolemia and maintain MAP >65 mmHg",
+    "Correct electrolyte abnormalities, especially potassium <3.5 mmol/L, before anesthesia",
+    "Administer broad‑spectrum IV antibiotics if perforation or strangulation suspected, covering gram‑negative and anaerobic organisms"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic obstruction on exam or imaging.",
+   "h": "Management, step by step",
+   "p": "Bowel obstruction means a blockage stops intestinal contents moving forward. Initial care supports the patient while deciding if surgery is needed.",
    "b": [
-    "Severe constipation (functional obstruction).",
-    "Acute abdomen from perforated ulcer or pancreatitis.",
-    "Pregnancy‑related uterine enlargement causing apparent distension."
+    "Insert nasogastric tube to drain stomach and bowel contents and prevent vomiting.",
+    "Start intravenous fluids to replace losses and maintain urine output.",
+    "Keep patient nil by mouth until obstruction resolves or surgery is planned.",
+    "Monitor vital signs, urine output, abdominal distension and bowel sounds regularly.",
+    "Try non-operative management for uncomplicated adhesive obstruction for up to 48 hours.",
+    "Operate early if strangulation, peritonitis, failure to improve or complete obstruction is present."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgery is needed when the bowel is strangulated, perforated, or not improving with non-operative care. The operation relieves the blockage and checks bowel viability.",
    "b": [
-    "Normal X‑ray does not exclude high‑grade obstruction; clinical suspicion remains paramount.",
-    "Ultrasound may miss a transition point in obese patients.",
-    "Leukocytosis can be absent early in strangulation."
+    "Indications: peritonitis, strangulation, complete obstruction, or no improvement after 48 hours of non-operative care.",
+    "Options: adhesiolysis, hernia repair, bowel resection, or stoma formation depending on cause.",
+    "Main steps: open abdomen, identify obstruction, release or resect, assess bowel colour and perfusion.",
+    "Structures at risk: intestine, mesenteric blood vessels, ureter and bladder.",
+    "Aftercare: nasogastric tube, fluids, antibiotics if contaminated or resected, early mobilisation.",
+    "Watch for anastomotic leak, wound infection, recurrent obstruction and short bowel syndrome."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support resuscitation and treat infection or nausea but do not relieve a mechanical blockage. Choice depends on patient condition and local availability.",
+   "b": [
+    "Intravenous fluids: restore circulating volume and correct electrolyte and acid-base disturbances.",
+    "Broad-spectrum antibiotics: cover bowel flora when strangulation, perforation or surgery is likely.",
+    "Antiemetics: reduce vomiting and aspiration risk; avoid masking worsening obstruction.",
+    "Analgesics: control pain but avoid excessive opioids that worsen ileus and mask peritonitis.",
+    "Monitor urine output, electrolytes, renal function, mental state and signs of sepsis."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Untreated obstruction can progress to bowel death, perforation and sepsis. Early recognition of deterioration determines outcome.",
+   "b": [
+    "Strangulation: blood supply cut off, causing bowel ischaemia, gangrene and perforation.",
+    "Peritonitis: severe abdominal pain, rigidity and guarding from leaked intestinal contents.",
+    "Sepsis: fever, tachycardia, hypotension and confusion from systemic infection.",
+    "Short bowel syndrome: malabsorption after extensive bowel resection.",
+    "Recurrent obstruction: adhesions may reform after surgery.",
+    "Red flags: persistent vomiting, bloody stool, abdominal rigidity, shock or oliguria."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe constant abdominal pain with peritoneal signs",
-  "Fever >38 °C with tachycardia",
-  "Vomiting of blood or feculent material",
-  "Rapidly increasing abdominal distension"
+  "severe abdominal pain",
+  "repeated vomiting",
+  "inability to pass stool or gas",
+  "abdominal swelling",
+  "fever",
+  "signs of dehydration",
+  "blood in stool"
  ],
  "faq": [
   {
-   "q": "Can a paralytic ileus be managed without surgery?",
-   "a": "Yes; supportive care, correction of electrolytes and avoidance of opioids are key, reserving surgery for evolving peritonitis."
+   "q": "What is bowel obstruction?",
+   "a": "A blockage that stops intestinal contents from moving normally through the bowel."
   },
   {
-   "q": "Why is nasogastric decompression important?",
-   "a": "It removes gastric contents, reduces vomiting, decreases intraluminal pressure and limits risk of aspiration."
+   "q": "What are common causes?",
+   "a": "Adhesions after previous abdominal surgery, hernias, tumours, volvulus, intussusception, and foreign bodies."
   },
   {
-   "q": "When is operative management indicated?",
-   "a": "When there are signs of strangulation, perforation, complete obstruction not improving after 24‑48 h, or a clear surgically correctable cause."
+   "q": "How is it initially managed?",
+   "a": "Nil by mouth, nasogastric decompression, intravenous fluids, electrolyte correction, and close monitoring; surgery if strangulation, perforation, or failure to improve."
   }
  ],
  "exam": [
-  "What immediate steps do you take for a patient with suspected small‑bowel obstruction? — Assess airway, breathing, circulation; start IV fluids, insert NG tube, obtain X‑ray.",
-  "How would you differentiate adhesive obstruction from hernia incarceration clinically? — Look for a palpable, tender groin mass; hernia often reducible, adhesions have no external mass.",
-  "A patient with TB history presents with chronic obstruction; what is the likely mechanism? — Intestinal stricture from tuberculous granulomas causing fixed narrowing.",
-  "Why are opioids avoided in bowel obstruction? — They decrease gut motility, worsening functional obstruction.",
-  "What radiographic sign suggests closed‑loop obstruction? — Two adjacent, dilated loops with a single transition point and absent distal gas.",
-  "When is non‑operative management contraindicated? — Presence of peritonitis, signs of ischaemia, perforation, or complete obstruction with no chance of resolution.",
-  "Explain why electrolyte correction is crucial before surgery. — Severe hypokalaemia or acidosis increases risk of arrhythmia and impairs bowel motility post‑operatively.",
-  "What is the role of antibiotics in uncomplicated obstruction? — Not routinely required; indicated only if perforation, strangulation, or sepsis is suspected."
+  "What is the most common cause of small bowel obstruction after previous abdominal surgery? — Adhesions.",
+  "How do you distinguish mechanical obstruction from paralytic ileus? — Mechanical obstruction causes high-pitched bowel sounds and dilated loops with air-fluid levels; paralytic ileus causes absent or reduced bowel sounds and generalised dilatation without a clear mechanical point.",
+  "Why is morphine avoided early in suspected bowel obstruction? — It may cause sphincter of Oddi spasm and mask peritoneal signs; use other analgesia after senior review.",
+  "What does a plain abdominal radiograph typically show in small bowel obstruction? — Dilated small bowel loops greater than 25 mm with multiple air-fluid levels.",
+  "When should conservative management be converted to surgery? — If there is strangulation, perforation, peritonitis, or no improvement after 48 hours of nasogastric decompression and fluids.",
+  "What examination finding suggests peritonitis? — Abdominal rigidity, rebound tenderness, and guarding.",
+  "What does shifting dullness indicate? — Free intraperitoneal fluid; the dependent flank is dull and the upper flank is resonant.",
+  "Why is a full bladder important to exclude when assessing abdominal distension? — A full bladder can mimic ascites or an abdominal mass on examination and ultrasound.",
+  "What is the danger of a strangulated hernia? — It can compromise blood supply to the bowel, leading to ischaemia, perforation, and sepsis.",
+  "How do you assess dehydration in this patient? — Check blood pressure, heart rate, capillary refill, mucous membranes, skin turgor, and urine output.",
+  "What is the role of nasogastric tube insertion? — It decompresses the stomach and proximal bowel, reduces vomiting, and lowers aspiration risk.",
+  "What electrolyte disturbance is common from vomiting and nasogastric losses? — Metabolic alkalosis with hypokalaemia; check electrolytes before surgery."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man has had three previous laparotomies and now presents with colicky central abdominal pain, vomiting and absolute constipation for 24 hours. Examination shows a distended abdomen with high-pitched tinkling bowel sounds. What is the most likely cause of his small bowel obstruction?",
+   "o": [
+    "Adhesions",
+    "Inguinal hernia",
+    "Carcinoma of the colon",
+    "Volvulus",
+    "Intussusception"
+   ],
+   "a": 0,
+   "e": "Previous abdominal surgery is the strongest risk factor for adhesions, the commonest cause of small bowel obstruction in this setting. Hernia, tumour, volvulus and intussusception are less likely without a hernia lump, older age, or specific exam findings."
+  },
+  {
+   "q": "A patient with suspected small bowel obstruction has a plain abdominal radiograph showing multiple dilated loops with valvulae conniventes crossing the full width of the bowel and air-fluid levels. Which feature best distinguishes small bowel from large bowel dilatation on plain film?",
+   "o": [
+    "Valvulae conniventes cross the full width of the bowel",
+    "Haustra extend only part-way across the bowel",
+    "Central distribution of dilated loops",
+    "Presence of air-fluid levels",
+    "Maximum diameter greater than 3 cm"
+   ],
+   "a": 0,
+   "e": "Valvulae conniventes cross the entire width of small bowel, whereas haustra in large bowel do not. Air-fluid levels and dilatation occur in both, so they do not distinguish the site."
+  },
+  {
+   "q": "A patient with bowel obstruction has a pulse of 110 beats per minute, blood pressure 100/60 mmHg, and a tender, distended abdomen. Which finding most strongly suggests strangulation rather than simple obstruction?",
+   "o": [
+    "Localized peritoneal tenderness with guarding",
+    "Mild abdominal distension",
+    "High-pitched bowel sounds",
+    "Vomiting",
+    "Absolute constipation"
+   ],
+   "a": 0,
+   "e": "Peritoneal signs indicate bowel ischemia or perforation from strangulation and require urgent operation. Distension, vomiting, constipation and high-pitched sounds occur in uncomplicated obstruction too."
+  },
+  {
+   "q": "A patient with complete small bowel obstruction has not passed stool or flatus and has vomited repeatedly for two days. Which electrolyte disturbance is most likely from loss of gastric and intestinal fluid?",
+   "o": [
+    "Hypokalaemia with metabolic alkalosis",
+    "Hyperkalaemia with metabolic acidosis",
+    "Hypercalcaemia",
+    "Hyponatraemia with respiratory alkalosis",
+    "Hypermagnesaemia"
+   ],
+   "a": 0,
+   "e": "Loss of hydrochloric acid and potassium-rich fluids causes hypokalaemic metabolic alkalosis. The other patterns do not fit proximal gastrointestinal fluid loss."
+  },
+  {
+   "q": "A patient with an incarcerated inguinal hernia has a tender irreducible groin lump, abdominal distension and vomiting. What is the most appropriate immediate management?",
+   "o": [
+    "Urgent surgical assessment and repair",
+    "High enemas to reduce the hernia",
+    "Laxatives and observation",
+    "Antibiotics alone",
+    "Manual taxis with sedation"
+   ],
+   "a": 0,
+   "e": "An incarcerated hernia causing obstruction is a surgical emergency; delay risks strangulation and bowel necrosis. Enemas, laxatives and taxis are inappropriate and may injure bowel."
+  },
+  {
+   "q": "A patient with adhesive small bowel obstruction is managed with nasogastric decompression and intravenous fluids. After 48 hours there is no reduction in abdominal distension or vomiting. What is the next step?",
+   "o": [
+    "Proceed to laparotomy",
+    "Continue conservative management for another week",
+    "Start oral laxatives",
+    "Insert a rectal tube",
+    "Observe without further intervention"
+   ],
+   "a": 0,
+   "e": "Failure to improve after 48 hours of conservative treatment is an indication for surgery in adhesive obstruction. Prolonged observation increases risk of strangulation and dehydration."
+  },
+  {
+   "q": "A 45-year-old man has abdominal distension, vomiting, and absent bowel sounds after an open appendicectomy two days ago. Plain abdominal radiograph shows dilated small bowel loops with air-fluid levels. What is the most likely cause?",
+   "o": [
+    "Adhesions",
+    "Hernia",
+    "Tumour",
+    "Volvulus",
+    "Intussusception"
+   ],
+   "a": 0,
+   "e": "Previous abdominal surgery makes adhesions the most common cause of small bowel obstruction. Hernia, tumour, volvulus and intussusception are less likely without a hernia, mass, or specific risk factor."
+  },
+  {
+   "q": "A patient with small bowel obstruction has tachycardia, hypotension, fever, and peritoneal tenderness. What complication is most likely?",
+   "o": [
+    "Simple obstruction",
+    "Strangulated bowel",
+    "Paralytic ileus",
+    "Electrolyte imbalance",
+    "Dehydration"
+   ],
+   "a": 1,
+   "e": "Systemic upset with peritoneal signs suggests strangulation and bowel ischemia. Simple obstruction, ileus, electrolyte imbalance and dehydration do not usually cause fever and peritoneal tenderness together."
+  },
+  {
+   "q": "A pregnant woman at 20 weeks has small bowel obstruction that has not improved after 24 hours of nasogastric decompression and intravenous fluids. What is the next best step?",
+   "o": [
+    "Continue conservative care for another 48 hours",
+    "Operative exploration",
+    "Repeat plain radiograph",
+    "Start broad-spectrum antibiotics only",
+    "Insert a colonic stent"
+   ],
+   "a": 1,
+   "e": "In pregnancy, failure to resolve promptly warrants early laparotomy because maternal and fetal risk rises with delay. Waiting longer, imaging alone, antibiotics alone, or colonic stenting are inappropriate."
+  },
+  {
+   "q": "A patient with complete small bowel obstruction is being prepared for surgery. Which intravenous fluid is most appropriate for initial resuscitation?",
+   "o": [
+    "Isotonic crystalloid",
+    "Hypotonic saline",
+    "5% dextrose",
+    "Oral rehydration solution only",
+    "No fluid until surgery"
+   ],
+   "a": 0,
+   "e": "Isotonic crystalloid replaces extracellular losses and restores circulating volume. Hypotonic saline and dextrose do not adequately resuscitate, oral fluids are not suitable with obstruction, and withholding fluids worsens shock."
+  },
+  {
+   "q": "A patient with a groin hernia now has obstruction, irreducible mass, and overlying skin redness. What is the most likely diagnosis?",
+   "o": [
+    "Reducible inguinal hernia",
+    "Incarcerated hernia",
+    "Strangulated hernia",
+    "Femoral hernia",
+    "Umbilical hernia"
+   ],
+   "a": 2,
+   "e": "An irreducible hernia with obstruction and skin changes suggests strangulation, which risks bowel necrosis. Reducible and incarcerated hernias do not necessarily have compromised blood supply, and femoral or umbilical hernias are different anatomical sites."
+  },
+  {
+   "q": "A patient with small bowel obstruction has persistent vomiting and a serum potassium of 3.0 mmol/L. What is the priority before surgery?",
+   "o": [
+    "Correct potassium and fluid deficits",
+    "Proceed immediately to surgery",
+    "Give oral potassium only",
+    "Start a proton pump inhibitor",
+    "Insert a nasogastric tube only"
+   ],
+   "a": 0,
+   "e": "Hypokalemia with ongoing losses must be corrected with fluids and potassium before anesthesia to reduce cardiac risk. Immediate surgery, oral potassium alone, acid suppression, or nasogastric insertion alone do not fully address the electrolyte problem."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 34-year-old man with two previous laparotomies presents with central colicky pain, vomiting and absolute constipation for 24 hours. Examination shows a distended, tympanic abdomen with high-pitched tinkling bowel sounds and no peritonism. What is the most likely cause of his obstruction?",
+   "marks": 5,
+   "answer": "Adhesions from previous abdominal surgery are the most common cause of small bowel obstruction in this setting. The history of colicky pain, vomiting, absolute constipation, distension and high-pitched tinkling bowel sounds fits mechanical small bowel obstruction. Absence of peritonism suggests no strangulation or perforation yet."
+  },
+  {
+   "q": "List four plain abdominal radiograph features that support small bowel obstruction.",
+   "marks": 5,
+   "answer": "Multiple dilated small bowel loops greater than 25 mm in diameter, valvulae conniventes extending across the full width of the loops, a step-ladder pattern of air-fluid levels, and few or no large bowel gas shadows."
+  },
+  {
+   "q": "A patient with a strangulated obstructed inguinal hernia develops fever, tachycardia and a tender erythematous scrotum. What complication should be suspected and what is the definitive management?",
+   "marks": 5,
+   "answer": "Strangulation with bowel gangrene and possible perforation causing peritonitis. Definitive management is urgent laparotomy, resection of non-viable bowel, hernia repair, and peritoneal lavage with broad-spectrum antibiotics."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, pathophysiology, clinical features, investigations, initial management and complications of acute mechanical small bowel obstruction in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Mechanical small bowel obstruction is a physical blockage of intestinal contents. In patients with previous abdominal surgery, adhesions are the most common cause. Other causes include hernias, tumours, volvulus, intussusception and ingested foreign bodies. Functional causes such as paralytic ileus and opioid effect must be considered but are not mechanical obstruction. **Pathophysiology (5 marks)** Proximal to the blockage, the bowel dilates and fluid and gas accumulate. Secretions continue into the lumen while absorption fails, causing third-space loss, dehydration and electrolyte disturbance. Vomiting worsens fluid loss. If the blood supply is compromised, strangulation leads to mucosal necrosis, gangrene, perforation and peritonitis. **Clinical features (5 marks)** Patients present with colicky central abdominal pain, vomiting, absolute constipation and inability to pass flatus. Examination shows abdominal distension, tympanism and high-pitched tinkling bowel sounds early; absent sounds suggest ileus or peritonitis. Tenderness, guarding and rigidity indicate strangulation or perforation. Shock signs include tachycardia, hypotension, oliguria and dry mucous membranes. **Investigations (5 marks)** Plain abdominal radiograph shows dilated small bowel loops greater than 25 mm, valvulae conniventes crossing the full loop width, step-ladder air-fluid levels and paucity of large bowel gas. Erect chest radiograph excludes free subdiaphragmatic air. Blood tests assess haemoglobin, electrolytes, creatinine and infection markers. Urine output monitors hydration. **Initial management (10 marks)** Admit and keep nil by mouth. Insert a nasogastric tube on free drainage. Start intravenous fluids to restore circulating volume and correct electrolytes, with strict fluid balance and urine output monitoring. Give analgesia and broad-spectrum antibiotics if strangulation, perforation or peritonitis is suspected. Surgical consultation is urgent. Operate immediately for peritonitis, strangulation or failed conservative trial; otherwise a monitored conservative trial may be appropriate in selected uncomplicated cases. **Complications (5 marks)** Complications include dehydration, electrolyte imbalance, acute kidney injury, sepsis, strangulation, bowel gangrene, perforation, faecal peritonitis, wound infection, anastomotic leak and recurrent obstruction from adhesions after surgery."
+  }
  ],
  "related": [
-  "Adhesive Small‑Bowel Obstruction",
-  "Incarcerated Hernia",
-  "Intestinal Tuberculosis",
-  "Volvulus",
-  "Paralytic Ileus",
-  "Acute Abdomen"
+  "acute abdomen",
+  "adhesions",
+  "hernia",
+  "strangulated hernia",
+  "volvulus",
+  "intussusception",
+  "paralytic ileus",
+  "peritonitis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

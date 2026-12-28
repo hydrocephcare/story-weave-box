@@ -1,147 +1,495 @@
 {
  "medical": true,
+ "clinicalScope": "Xeroderma Pigmentosum (XP) is a rare autosomal recessive disorder of DNA repair causing extreme photosensitivity and skin cancer",
+ "title": "Xeroderma Pigmentosum",
  "subject": "Pathology",
- "summary": "Genetic disorders are diseases caused by pathogenic DNA variants that alter protein function or regulation. They can be inherited or arise de novo, and present with multisystem signs that require pattern recognition and targeted testing.",
+ "summary": "People with this condition cannot fix DNA damage from sunlight, leading to severe sunburns, freckling and early skin cancers. Medically, it is a defect in nucleotide excision repair causing UV-induced mutagenesis.",
  "aka": [
-  "heritable disease",
-  "inherited disorder",
-  "DNA mutation disease"
+  "Dyschromatosis Symmetrica Hereditaria"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal recessive"
+  },
+  {
+   "a": "Defect",
+   "b": "Nucleotide excision repair pathway"
+  },
+  {
+   "a": "Main risk",
+   "b": "UV radiation from sunlight"
+  },
+  {
+   "a": "Care",
+   "b": "Strict photoprotection and skin surveillance"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Genetic disorders result from alterations in the genome that disrupt normal development or physiology. They range from single‑gene (Mendelian) conditions to chromosomal and complex polygenic diseases.",
+   "h": "Definition and classification",
+   "p": "Xeroderma Pigmentosum is a group of autosomal recessive disorders characterized by defective nucleotide excision repair of UV-induced DNA damage.",
    "b": [
-    "Classified as single‑gene, chromosomal, or multifactorial",
-    "Inheritance patterns: autosomal dominant, recessive, X‑linked, mitochondrial"
+    "It is classified by complementation groups A through G based on the specific gene defect.",
+    "Patients have a markedly increased risk of skin cancers at a young age.",
+    "The condition is distinguished by the inability to repair UV-induced DNA lesions like thymine dimers.",
+    "It presents with severe sunburns after minimal sun exposure in early childhood.",
+    "It is not contagious and does not spread from person to person."
    ]
   },
   {
-   "h": "How it works",
-   "p": "A normal gene encodes a functional protein that participates in a biochemical pathway. Mutations can produce a non‑functional protein, a toxic gain‑of‑function, or alter gene dosage.",
+   "h": "Epidemiology",
+   "p": "XP is extremely rare worldwide, with very few reported cases in East Africa, reflecting its low prevalence.",
    "b": [
-    "Loss‑of‑function → enzyme deficiency, structural protein loss",
-    "Gain‑of‑function → abnormal signaling, toxic protein aggregates"
+    "It affects all ethnic groups but is most common in Japan and the Middle East.",
+    "In Kenya and East Africa, cases are sporadic and underreported due to rarity.",
+    "The incidence is approximately 1 in 1,000,000 to 1 in 10,000,000 live births.",
+    "Consanguinity increases the risk of autosomal recessive disorders like XP in families.",
+    "No seasonal or geographic clustering has been observed in the region."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Gene expression is controlled by promoters, enhancers, epigenetic marks, and non‑coding RNAs. Disruption of these regulators can mimic a genetic disorder even without a coding mutation.",
+   "h": "Genetics and inheritance",
+   "p": "XP results from mutations in genes encoding proteins involved in the nucleotide excision repair (NER) pathway.",
    "b": [
-    "Methylation defects cause imprinting disorders (e.g., Prader‑Willi, Angelman)",
-    "Triplet repeat expansions affect transcription (e.g., Fragile X)"
+    "The most common form is XPA, accounting for about 25% of cases globally.",
+    "Mutations are autosomal recessive, requiring two defective copies for the disease to manifest.",
+    "Affected individuals inherit one mutated copy from each asymptomatic carrier parent.",
+    "Over 20 different genes have been identified as causative for XP.",
+    "New mutations can occur, especially in consanguineous families."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Pathogenic variants produce clinical phenotypes by impairing organ development, metabolism, or cell survival. The same mutation may have variable expressivity due to modifier genes or environment.",
+   "h": "Pathogenesis: how it develops",
+   "p": "The pathogenesis centers on the failure to remove UV-induced DNA lesions, leading to genomic instability and malignant transformation.",
    "b": [
-    "Single‑gene: cystic fibrosis (CFTR), sickle cell (HBB)",
-    "Chromosomal: Down syndrome (trisomy 21), Turner syndrome (45,X)",
-    "Mitochondrial: MELAS, Leber hereditary optic neuropathy"
+    "UV radiation causes covalent bonding between adjacent thymine bases forming cyclobutane pyrimidine dimers.",
+    "In XP, the NER machinery fails to recognize or excise these bulky DNA adducts.",
+    "Unrepaired dimers block DNA replication and transcription, causing cell cycle arrest or apoptosis.",
+    "Persistent DNA damage leads to accumulation of mutations in critical genes like p53.",
+    "These mutations drive the development of basal cell carcinoma, squamous cell carcinoma, and melanoma."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Recognising patterns (family history, multisystem signs) guides appropriate genetic testing, informs prognosis, and enables targeted therapy or counseling.",
+   "h": "Pathology and organ changes",
+   "p": "Xeroderma pigmentosum is an inherited disorder in which skin cells cannot repair DNA damage caused by ultraviolet light. Defective nucleotide excision repair leaves unrepaired thymine dimers, causing mutations and skin cancer.",
    "b": [
-    "Diagnostic criteria often include a combination of clinical features and molecular confirmation",
-    "Severity staging uses disease‑specific scores (e.g., CFTR‑related disease severity index)",
-    "Urgent complications: metabolic crisis in urea cycle disorders, cardiac arrhythmia in long QT syndrome"
+    "Skin shows solar elastosis, actinic keratoses, squamous cell carcinoma, basal cell carcinoma and melanoma.",
+    "Eyes develop photophobia, keratitis, corneal opacity, pterygium and eyelid tumours.",
+    "Nervous system may show progressive neurodegeneration, hearing loss and intellectual decline in some subtypes.",
+    "Gross skin changes include early freckling, poikiloderma, telangiectasia and multiple skin cancers on sun-exposed sites.",
+    "Microscopy shows defective removal of UV-induced pyrimidine dimers and increased tumour cell mutations.",
+    "Organs affected are mainly skin, eyes and, in neurologic subtypes, the brain and nerves."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Testing is chosen to answer a specific clinical question; when unavailable, surrogate tests or clinical criteria are used.",
+   "h": "Clinical features",
+   "p": "Children develop severe sunburn after minimal exposure and early freckling on exposed skin. Skin cancers appear in childhood, and some patients have progressive neurologic problems.",
+   "b": [
+    "Severe sunburn with blistering after brief sun exposure, even in infancy.",
+    "Early freckling before age two on face, neck and hands.",
+    "Poikiloderma with mottled pigmentation, telangiectasia and skin atrophy.",
+    "Multiple basal cell and squamous cell carcinomas and melanoma in childhood.",
+    "Photophobia, keratitis, corneal clouding and eyelid tumours.",
+    "Progressive ataxia, hearing loss, intellectual disability or spasticity in neurologic forms."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about sun sensitivity, early freckling, skin lesions, eye symptoms and family consanguinity. Examine all sun-exposed skin, eyes and nervous system function.",
+   "b": [
+    "Document age of first sunburn, freckling, skin cancers and family history of similar disease.",
+    "Ask about consanguinity and siblings with early skin cancer or neurologic decline.",
+    "Inspect face, neck, hands and forearms for freckling, poikiloderma and tumours.",
+    "Examine eyes for redness, tearing, photophobia, corneal opacity and lid lesions.",
+    "Test gait, coordination, reflexes, hearing and developmental milestones.",
+    "Use good light and examine the full skin surface, including scalp and ears."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is confirmed by measuring DNA repair capacity in cultured skin fibroblasts. Genetic testing identifies the defective nucleotide excision repair gene.",
+   "b": [
+    "Perform unscheduled DNA synthesis assay on cultured skin fibroblasts to confirm diagnosis.",
+    "Use complementation testing to identify the defective XP gene and subtype.",
+    "Biopsy any changing or new pigmented or ulcerated skin lesion.",
+    "Examine eyes with slit lamp at regular intervals for surface and lid tumours.",
+    "Check hearing and development regularly in neurologic forms."
+   ],
    "t": [
     {
-     "a": "Targeted gene panel or exome sequencing",
-     "b": "What specific mutation is causing the phenotype? → Identifies pathogenic variant; guides management and family testing"
+     "a": "Unscheduled DNA synthesis in fibroblasts",
+     "b": "Tests whether cells repair UV-damaged DNA; absent or very low synthesis confirms defective repair."
     },
     {
-     "a": "Karyotype or chromosomal microarray",
-     "b": "Is there a large chromosomal abnormality? → Detects aneuploidy, deletions/duplications; essential for congenital anomalies"
+     "a": "Complementation group testing",
+     "b": "Identifies which of the eight XP genes is defective and helps predict neurologic risk."
     },
     {
-     "a": "Methylation analysis",
-     "b": "Is imprinting disrupted? → Confirms Prader‑Willi/Angelman; informs recurrence risk"
+     "a": "Skin biopsy of suspicious lesion",
+     "b": "Histology confirms actinic keratosis, basal cell carcinoma, squamous cell carcinoma or melanoma."
     },
     {
-     "a": "Biochemical screening (e.g., newborn metabolic panel)",
-     "b": "Is there a metabolic block? → Abnormal metabolite levels suggest inborn errors; start urgent treatment"
+     "a": "Slit-lamp examination",
+     "b": "Detects keratitis, corneal opacity, pterygium and eyelid tumours early."
+    },
+    {
+     "a": "Audiometry and neurologic review",
+     "b": "Monitors hearing loss and progressive neurologic complications in affected subtypes."
     }
    ]
   },
   {
-   "h": "Management",
-   "p": "Therapy focuses on correcting the molecular defect when possible, otherwise on symptom control and prevention of complications.",
+   "h": "Differential diagnosis",
+   "p": "Xeroderma pigmentosum is an inherited disorder in which cells cannot repair DNA damage from ultraviolet light. It causes extreme sun sensitivity and very high skin cancer risk from early childhood.",
    "b": [
-    "Enzyme replacement (e.g., imiglucerase for Gaucher disease) replaces missing activity",
-    "Small‑molecule chaperones (e.g., migalastat for Fabry) stabilize mutant protein",
-    "Gene therapy (e.g., lentiviral vector for ADA‑SCID) provides functional gene",
-    "Supportive care: physiotherapy, nutritional support, cardiac monitoring"
+    "Sunburn that blisters after minutes of sun exposure, with freckling before age two.",
+    "Skin cancers on sun-exposed skin in childhood, unlike actinic damage in older adults.",
+    "Other DNA repair disorders such as Cockayne syndrome and trichothiodystrophy.",
+    "Neurocutaneous disorders such as neurofibromatosis type 1.",
+    "Albinism, which causes pale skin and eyes but normal DNA repair.",
+    "Chronic actinic dermatitis, which causes eczema-like rash without cancer-prone DNA defects."
+   ],
+   "t": [
+    {
+     "a": "Skin biopsy and DNA repair assay",
+     "b": "Shows defective nucleotide excision repair and confirms xeroderma pigmentosum."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic genetic disorders due to similar signs.",
+   "h": "Severity and staging",
+   "p": "Severity depends on DNA repair defect, sun exposure, neurologic involvement, and cancer development. No universal staging system exists; clinicians group by features.",
    "b": [
-    "Acquired metabolic diseases (e.g., alcohol‑induced neuropathy vs. hereditary neuropathy)",
-    "Infectious causes of developmental delay (e.g., congenital CMV vs. Down syndrome)"
+    "Mild: skin and eye sensitivity only, no neurologic signs, no cancer yet.",
+    "Moderate: multiple basal cell or squamous cell cancers before age ten.",
+    "Severe: progressive neurologic decline, ataxia, hearing loss, or intellectual disability.",
+    "Very high risk: any melanoma or internal cancer linked to UV damage.",
+    "Complication staging: actinic keratoses, squamous cell carcinoma, basal cell carcinoma, melanoma.",
+    "Prognosis worsens with early cancer, neurologic disease, and continued sun exposure."
+   ],
+   "t": [
+    {
+     "a": "Clinical staging by features",
+     "b": "Groups patients by skin, eye, neurologic, and cancer findings for follow-up planning."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pitfalls in interpretation of genetic tests.",
+   "h": "Management, step by step",
+   "p": "There is no cure. Care focuses on strict ultraviolet protection, early cancer detection, and treatment of complications.",
    "b": [
-    "Variants of uncertain significance may be over‑interpreted",
-    "Normal sequencing does not exclude large deletions; consider microarray"
+    "Avoid all ultraviolet exposure; stay indoors during daylight and use UV-blocking window film.",
+    "Wear tightly woven clothing, wide-brimmed hats, and UV-protective goggles whenever outside.",
+    "Apply broad-spectrum sunscreen to all exposed skin before any daylight exposure.",
+    "Examine skin and eyes every three to six months and biopsy any new or changing lesion.",
+    "Treat skin cancers with excision, curettage, cryotherapy, or topical therapy as appropriate.",
+    "Refer to neurology, ophthalmology, genetics, and psychology for supportive care and family testing."
+   ],
+   "t": [
+    {
+     "a": "Wood lamp examination",
+     "b": "Highlights pigmentary changes and helps map affected skin areas."
+    }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points frequently tested in exams.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug corrects the DNA repair defect. Topical agents may reduce actinic damage or treat superficial lesions.",
    "b": [
-    "Know inheritance patterns and give recurrence risk",
-    "Identify hallmark clinical features of common single‑gene disorders",
-    "Select the most appropriate first‑line genetic test for a given presentation"
+    "Topical fluorouracil blocks thymidylate synthase, stopping DNA synthesis in abnormal keratinocytes.",
+    "Absorption through intact skin is minimal; metabolised in the liver and eliminated renally.",
+    "Adverse effects include redness, crusting, pain, and photosensitivity at the application site.",
+    "Avoid in pregnancy and in people with known hypersensitivity to fluoropyrimidines.",
+    "Avoid other photosensitising drugs because they add ultraviolet skin injury risk.",
+    "Monitor treated skin for severe inflammation, ulceration, and new lesions."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Xeroderma pigmentosum is an inherited disorder in which cells cannot repair ultraviolet light damage to DNA, causing extreme sun sensitivity and very high skin cancer risk. It is autosomal recessive, meaning both parents usually carry one changed gene without symptoms.",
+   "b": [
+    "Skin cancers such as basal cell carcinoma, squamous cell carcinoma and melanoma appear in childhood, often on sun-exposed skin.",
+    "Eye damage includes photophobia, corneal clouding, conjunctival tumours and eyelid cancers.",
+    "Neurological problems may include progressive hearing loss, intellectual disability, spasticity and seizures.",
+    "Red flag: any new skin lesion, non-healing sore or changing mole in a sun-exposed area needs urgent review.",
+    "Red flag: rapid vision loss, a growing eye lump or worsening neurological symptoms requires same-day assessment.",
+    "Avoid all ultraviolet exposure; even brief sunlight can cause irreversible DNA damage in affected skin."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be tailored to age, pregnancy, immune status and organ disease because DNA repair defects affect the whole body.",
+   "b": [
+    "Pregnancy: genetic counselling before conception helps explain autosomal recessive recurrence risk to parents.",
+    "Breastfeeding: no specific restriction, but the infant should be protected from sunlight if genetically affected.",
+    "Newborns and children: strict sun protection from birth and regular skin and eye checks starting in infancy.",
+    "Older people: cumulative skin cancer burden increases; monitor for new tumours and neurological decline.",
+    "Kidney disease: no direct effect from xeroderma pigmentosum, but chemotherapy for cancer may need dose adjustment.",
+    "Liver disease: no direct effect, but systemic treatment toxicity may be higher and needs close monitoring.",
+    "HIV: immune suppression may accelerate skin cancer progression; antiretroviral therapy and cancer screening are important."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "There is no cure, so lifelong ultraviolet avoidance and early cancer detection are the main ways to reduce illness and death.",
+   "b": [
+    "Primary prevention: complete ultraviolet avoidance with protective clothing, broad-spectrum sunscreen and window films.",
+    "Secondary prevention: full skin examination every three to six months and eye examination every six to twelve months.",
+    "Tertiary prevention: prompt surgical removal of skin cancers and management of neurological complications.",
+    "Vaccination: routine childhood vaccines are recommended; no vaccine prevents xeroderma pigmentosum or its cancers.",
+    "Screening: examine all sun-exposed skin at every visit and photograph lesions to track change over time.",
+    "Public health: community education on sun protection and genetic counselling for families with an affected child.",
+    "Prognosis depends on cancer burden and neurological involvement; early detection and strict protection improve survival."
+   ],
+   "t": [
+    {
+     "a": "Skin biopsy",
+     "b": "Confirms basal cell carcinoma, squamous cell carcinoma or melanoma and guides excision margins."
+    },
+    {
+     "a": "Complementation group testing",
+     "b": "Identifies which nucleotide excision repair gene is defective and helps confirm the diagnosis."
+    },
+    {
+     "a": "DNA repair assay",
+     "b": "Shows defective removal of thymine dimers after ultraviolet exposure in cultured skin cells."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden metabolic decompensation (e.g., vomiting, lethargy, hyperammonemia)",
-  "Acute cardiac arrhythmia in channelopathies",
-  "Severe respiratory failure in neuromuscular genetic disease"
+  "Rapidly enlarging skin lesion",
+  "Non-healing ulcer after sun exposure",
+  "Multiple pigmented spots in childhood",
+  "Severe sunburn after minimal sunlight",
+  "Progressive neurological decline",
+  "New seizures or ataxia",
+  "Recurrent respiratory infections"
  ],
  "faq": [
   {
-   "q": "How is a genetic disorder confirmed?",
-   "a": "By detecting a pathogenic DNA variant that matches the clinical phenotype using sequencing, microarray, or methylation studies."
+   "q": "What genetic disorder prevents repair of UV-induced DNA damage?",
+   "a": "Xeroderma Pigmentosum, caused by defective nucleotide excision repair of thymine dimers."
   },
   {
-   "q": "Can genetic disorders be treated?",
-   "a": "Some have disease‑specific therapies (enzyme replacement, chaperones, gene therapy); most require symptom management and preventive care."
+   "q": "Which cancers are most associated with this disorder?",
+   "a": "Basal cell carcinoma, squamous cell carcinoma and melanoma, often appearing in childhood on sun-exposed skin."
   },
   {
-   "q": "What is the recurrence risk for autosomal recessive disorders?",
-   "a": "Each sibling has a 25% chance of being affected if both parents are carriers."
+   "q": "What is the key preventive measure?",
+   "a": "Strict avoidance of ultraviolet light with protective clothing, sunscreen and regular skin and eye examination."
   }
  ],
  "exam": [
-  "Explain the difference between autosomal dominant and recessive inheritance and give an example of each.",
-  "A newborn has failure to thrive, pancreatic insufficiency, and recurrent infections. Which genetic disorder is most likely and what test confirms it?",
-  "Describe the first‑line investigation for a suspected imprinting disorder and the rationale behind it."
+  "What is the inheritance pattern of Xeroderma Pigmentosum? — Autosomal recessive.",
+  "Which DNA repair pathway is defective? — Nucleotide excision repair.",
+  "What DNA lesion accumulates after UV exposure? — Thymine dimers.",
+  "Which skin cancers occur earliest? — Basal cell carcinoma, squamous cell carcinoma and melanoma.",
+  "Which ocular feature suggests the diagnosis? — Photophobia, keratitis and corneal opacities.",
+  "Which neurological feature may occur? — Progressive intellectual disability, spasticity, ataxia or sensorineural hearing loss.",
+  "How is the diagnosis confirmed? — Clinical features, skin biopsy showing defective DNA repair and genetic testing.",
+  "Why is sun avoidance started early? — To reduce skin cancer risk and delay neurological progression.",
+  "Which other genetic disorder causes spastic diplegia? — Arginase deficiency, a urea cycle disorder.",
+  "Which metabolic disorders can mimic cerebral palsy? — Mitochondrial disorders and glutaric aciduria affecting basal ganglia and thalamus.",
+  "Which enzyme deficiencies can present as cerebral palsy after perinatal asphyxia? — Sulfite oxidase deficiency or molybdenum cofactor deficiency.",
+  "What distinguishes genetic from acquired causes of acute kidney injury? — Underlying genetic disorder, prematurity or comorbid cardiac, oncologic, urologic or renal disease."
+ ],
+ "mcqs": [
+  {
+   "q": "A child has severe sunburn after minimal sunlight exposure and develops multiple skin cancers in childhood. Which genetic disorder causes defective nucleotide excision repair of UV-induced thymine dimers?",
+   "o": [
+    "Xeroderma pigmentosum",
+    "Down syndrome",
+    "Turner syndrome",
+    "Glutaric aciduria type 1",
+    "Arginase deficiency"
+   ],
+   "a": 0,
+   "e": "Xeroderma pigmentosum impairs nucleotide excision repair, causing UV sensitivity and early skin cancers. Down and Turner syndromes are chromosomal disorders without this repair defect. Glutaric aciduria and arginase deficiency are metabolic disorders causing movement problems, not UV repair failure."
+  },
+  {
+   "q": "A patient with xeroderma pigmentosum has neurological degeneration. Which mechanism explains this feature?",
+   "o": [
+    "Accumulation of unrepaired DNA damage in neurons",
+    "Defective dopamine synthesis in basal ganglia",
+    "Excess bilirubin deposition in brain",
+    "Impaired urea cycle in hepatocytes",
+    "Thyroid hormone resistance"
+   ],
+   "a": 0,
+   "e": "Neurological disease in xeroderma pigmentosum results from unrepaired DNA damage in neural cells. Basal ganglia injury relates to metabolic disorders such as glutaric aciduria. Bilirubin causes kernicterus. Urea cycle defects cause hyperammonemia. Thyroid resistance is unrelated."
+  },
+  {
+   "q": "Which clinical feature supports xeroderma pigmentosum rather than ordinary sunburn?",
+   "o": [
+    "Blistering and pigmentary changes after minimal UV exposure",
+    "Generalized urticaria after sunlight",
+    "Joint swelling with morning stiffness",
+    "Recurrent bacterial pneumonia",
+    "Chronic watery diarrhea"
+   ],
+   "a": 0,
+   "e": "Xeroderma pigmentosum causes exaggerated sunburn, freckling, pigmentary changes and skin cancers after minimal UV exposure. Urticaria suggests photosensitivity allergy. Joint swelling suggests arthritis. Pneumonia and diarrhea are not characteristic."
+  },
+  {
+   "q": "A child with dystonic cerebral palsy and basal ganglia lesions on imaging has a metabolic genetic disorder. Which disorder fits this pattern?",
+   "o": [
+    "Glutaric aciduria type 1",
+    "Xeroderma pigmentosum",
+    "Down syndrome",
+    "Turner syndrome",
+    "Arginase deficiency"
+   ],
+   "a": 0,
+   "e": "Glutaric aciduria type 1 causes basal ganglia and thalamic injury with dystonic cerebral palsy. Xeroderma pigmentosum causes UV repair failure. Down and Turner syndromes are chromosomal disorders. Arginase deficiency typically causes spastic diplegia."
+  },
+  {
+   "q": "Which inheritance pattern is typical for xeroderma pigmentosum?",
+   "o": [
+    "Autosomal recessive",
+    "Autosomal dominant",
+    "X-linked recessive",
+    "Mitochondrial",
+    "Chromosomal translocation"
+   ],
+   "a": 0,
+   "e": "Xeroderma pigmentosum is autosomal recessive, requiring pathogenic variants in both copies of a nucleotide excision repair gene. It is not dominant, X-linked, mitochondrial, or a chromosomal translocation syndrome."
+  },
+  {
+   "q": "Which investigation best confirms xeroderma pigmentosum?",
+   "o": [
+    "Reduced unscheduled DNA synthesis in cultured skin fibroblasts after UV exposure",
+    "Serum ammonia level",
+    "Plasma amino acids",
+    "Urine organic acids",
+    "Karyotype"
+   ],
+   "a": 0,
+   "e": "Defective nucleotide excision repair is demonstrated by reduced unscheduled DNA synthesis in UV-exposed fibroblasts. Ammonia, amino acids and organic acids assess metabolic disorders. Karyotype detects chromosomal disorders such as Down syndrome."
+  },
+  {
+   "q": "A child with xeroderma pigmentosum develops multiple sun-exposed skin cancers. Which DNA repair pathway is defective?",
+   "o": [
+    "Nucleotide excision repair",
+    "Base excision repair",
+    "Mismatch repair",
+    "Homologous recombination",
+    "Non-homologous end joining"
+   ],
+   "a": 0,
+   "e": "Xeroderma pigmentosum results from defective nucleotide excision repair, preventing removal of UV-induced thymine dimers. The other pathways do not primarily repair these bulky helix-distorting lesions."
+  },
+  {
+   "q": "A patient with xeroderma pigmentosum has progressive ataxia and sensorineural hearing loss. Which complication explains these neurologic findings?",
+   "o": [
+    "Degenerative neurologic disease",
+    "Recurrent stroke",
+    "Spinal cord compression",
+    "Peripheral neuropathy from vitamin deficiency",
+    "Brain tumor"
+   ],
+   "a": 0,
+   "e": "Some xeroderma pigmentosum complementation groups cause progressive neurodegeneration independent of sun exposure. Stroke, cord compression, vitamin deficiency, and tumor are not characteristic."
+  },
+  {
+   "q": "A newborn has severe neonatal encephalopathy, seizures, and dysmorphic features. Urine shows elevated sulfite. Which disorder fits?",
+   "o": [
+    "Sulfite oxidase deficiency",
+    "Glutaric aciduria type I",
+    "Arginase deficiency",
+    "Mitochondrial disorder",
+    "Xeroderma pigmentosum"
+   ],
+   "a": 0,
+   "e": "Sulfite oxidase deficiency causes severe neonatal encephalopathy and seizures with elevated sulfite. Xeroderma pigmentosum does not present this way, and the others do not typically elevate sulfite."
+  },
+  {
+   "q": "A child with developmental delay and extrapyramidal movement disorder has basal ganglia and thalamic lesions on MRI. Which metabolic genetic disorder is associated?",
+   "o": [
+    "Glutaric aciduria type I",
+    "Xeroderma pigmentosum",
+    "Arginase deficiency",
+    "Sulfite oxidase deficiency",
+    "Down syndrome"
+   ],
+   "a": 0,
+   "e": "Glutaric aciduria type I classically causes basal ganglia and thalamic injury with extrapyramidal signs. Xeroderma pigmentosum is a DNA repair disorder, and Down syndrome is chromosomal."
+  },
+  {
+   "q": "A child with spastic diplegia and developmental regression is being evaluated for a genetic cause of cerebral palsy. Which urea cycle disorder is a rare cause?",
+   "o": [
+    "Arginase deficiency",
+    "Ornithine transcarbamylase deficiency",
+    "Citrullinemia",
+    "Argininosuccinic aciduria",
+    "Carbamoyl phosphate synthetase I deficiency"
+   ],
+   "a": 0,
+   "e": "Arginase deficiency is a rare urea cycle disorder associated with spastic diplegia and cerebral palsy-like presentation. The others typically present with hyperammonemic encephalopathy rather than this pattern."
+  },
+  {
+   "q": "A patient with xeroderma pigmentosum asks how to reduce skin cancer risk. Which measure is most appropriate?",
+   "o": [
+    "Strict ultraviolet light avoidance",
+    "High-dose vitamin D supplementation",
+    "Systemic retinoids",
+    "Topical corticosteroids",
+    "Oral antibiotics"
+   ],
+   "a": 0,
+   "e": "Strict UV avoidance reduces thymine dimer formation and skin cancer risk in xeroderma pigmentosum. The other options do not address the defective DNA repair mechanism."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A child with xeroderma pigmentosum develops severe sunburn after brief sunlight exposure. Explain the underlying DNA repair defect.",
+   "marks": 5,
+   "answer": "Xeroderma pigmentosum is an autosomal recessive disorder caused by pathogenic variants in nucleotide excision repair genes. Defective repair prevents removal of UV-induced thymine dimers and other DNA lesions. Unrepaired damage accumulates in skin cells, causing mutations, cell death, extreme photosensitivity and markedly increased skin cancer risk."
+  },
+  {
+   "q": "A patient with xeroderma pigmentosum has multiple facial skin cancers. Name two non-cutaneous features and explain why neurological degeneration occurs.",
+   "marks": 5,
+   "answer": "Neurological features include progressive intellectual decline, sensorineural hearing loss and ataxia. Ocular involvement causes photophobia, keratitis and corneal tumours. Defective nucleotide excision repair allows unrepaired UV and endogenous DNA damage to accumulate in neurons, leading to neuronal death and progressive neurodegeneration."
+  },
+  {
+   "q": "A family asks about recurrence risk for xeroderma pigmentosum. State the inheritance pattern and risk for each pregnancy.",
+   "marks": 5,
+   "answer": "Xeroderma pigmentosum is autosomal recessive. Both parents are usually unaffected carriers. Each pregnancy carries a 25 percent risk of an affected child, 50 percent risk of an unaffected carrier and 25 percent risk of an unaffected non-carrier."
+  },
+  {
+   "q": "List three practical sun-protection measures for a patient with xeroderma pigmentosum in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Avoid midday sun; wear tightly woven long-sleeved clothing and a wide-brimmed hat; use broad-spectrum sunscreen on exposed skin. Install UV-protective window film or curtains where available. Perform regular skin and eye examinations for early cancer detection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe xeroderma pigmentosum under the headings: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Xeroderma pigmentosum is an autosomal recessive genetic disorder caused by pathogenic variants in genes involved in nucleotide excision repair, including XPA through XPG and variant polymerase genes. Both parents are typically unaffected carriers. It affects males and females equally and occurs worldwide, with higher prevalence where consanguinity is common. **Mechanism (4 marks)** Ultraviolet B radiation induces thymine dimers and other DNA lesions in skin cells. Defective nucleotide excision repair means these lesions are not removed. Unrepaired DNA damage accumulates, causing mutations, cell death and genomic instability. In neurological subtypes, similar damage in neurons leads to progressive neurodegeneration. **Clinical features (5 marks)** Severe sunburn and blistering after minimal sun exposure, often beginning in infancy. Freckle-like pigmentation and dry, scaly skin appear on sun-exposed areas. Photophobia, keratitis, corneal clouding and ocular surface tumours occur. Multiple actinic keratoses, basal cell carcinomas, squamous cell carcinomas and melanomas develop at an early age. Neurological forms show progressive intellectual decline, hearing loss, ataxia, spasticity and seizures. **Investigations (4 marks)** Diagnosis is suspected from early photosensitivity and multiple skin cancers. Skin fibroblast cultures can measure unscheduled DNA synthesis after UV exposure. Complementation testing identifies the defective repair gene. Targeted molecular genetic testing confirms pathogenic variants. Skin biopsy of suspicious lesions confirms malignancy. **Management (5 marks)** Strict sun avoidance, especially midday ultraviolet exposure. Protective clothing, wide-brimmed hats and broad-spectrum sunscreen on exposed skin. UV-protective window coverings indoors. Regular skin and eye examinations for early detection and treatment of tumours. Surgical excision or other tumour-directed therapy for skin cancers. Supportive care for neurological features, including physiotherapy, hearing aids and antiseizure treatment when needed. **Complications (3 marks)** Multiple non-melanoma and melanoma skin cancers with early onset and high recurrence. Ocular surface tumours and vision loss. Progressive neurological disability in neurological subtypes. Psychological and social burden from strict sun avoidance and disfiguring skin disease."
+  }
  ],
  "related": [
-  "Molecular genetics",
-  "Inborn errors of metabolism",
-  "Chromosomal abnormalities",
-  "Prenatal diagnosis",
-  "Genetic counseling",
-  "Pharmacogenomics"
+  "Xeroderma Pigmentosum",
+  "Nucleotide excision repair",
+  "Basal cell carcinoma",
+  "Squamous cell carcinoma",
+  "Melanoma",
+  "Arginase deficiency",
+  "Glutaric aciduria",
+  "Mitochondrial disorders"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "disease",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
