@@ -85,6 +85,12 @@ export const eventKey = (group) => {
  * The events worth a report, most important first.
  * known: [{ event, title, time }] already on the site. An event is written again only after `again` days, as a new report on a changed situation.
  */
+/** What was published in the last day, news and guides apart: a day full of guides is still a day without news. */
+export function countDay(known, guideEvents, now = Date.now()) {
+  const day = known.filter((k) => now - k.time < 86_400_000), guides = day.filter((k) => guideEvents.has(k.event)).length;
+  return { news: day.length - guides, guides };
+}
+
 export function pickEvents(items, { now = Date.now(), days = 4, known = [], max = 4, least = 45, again = 10 } = {}) {
   const seen = new Set();
   const usable = items.filter((i) => { const k = i.url.replace(/[?#].*$/, ""); if (seen.has(k)) return false; seen.add(k); return fresh(i, now, days) && HEALTH.test(`${i.title} ${i.text.slice(0, 300)}`) && !NOT_NEWS.test(i.title); }).map(describe).sort((a, b) => Number(b.official) - Number(a.official) || b.time - a.time);

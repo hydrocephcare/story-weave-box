@@ -2,14 +2,14 @@
 // and publishes our own full explainer on each. "--look" only lists what it would write.
 import fs from "node:fs";
 import { SOURCES } from "./sources.mjs";
-import { pageText, pickEvents, readFeed } from "./pick.mjs";
+import { pageText, countDay, pickEvents, readFeed } from "./pick.mjs";
 import { findPictures } from "./pictures.mjs";
 import { maintenanceRequest } from "../topics/maintenance-client.mjs";
 import { stage } from "../workflows/outcome.mjs";
 
 const look = process.argv.includes("--look");
 const guideRun = process.argv.includes("--guide");
-const MOST = Number(process.env.NEWS_PER_RUN || 4), DAY_LIMIT = Number(process.env.NEWS_PER_DAY || 24), DAY_GOAL = Number(process.env.NEWS_DAY_GOAL || 18);
+const MOST = Number(process.env.NEWS_PER_RUN || 4), DAY_LIMIT = Number(process.env.NEWS_PER_DAY || 24), DAY_GOAL = Number(process.env.NEWS_DAY_GOAL || 18), DAY_GUIDES = Number(process.env.NEWS_DAY_GUIDES || 4);
 const AGENT = { "User-Agent": "Mozilla/5.0 (compatible; OmpathStudyNews/1.0; +https://www.ompathstudy.com)", Accept: "application/rss+xml, application/atom+xml, application/xml, application/json, text/html;q=0.8, */*;q=0.5" };
 // Used when nothing fits the story itself, so that every report has a picture of its own.
 const ALWAYS = ["hospital ward Africa", "medical laboratory scientist microscope", "health clinic Kenya", "vaccination clinic", "blood sample laboratory", "stethoscope doctor patient", "nurse hospital Africa", "hospital building Kenya", "community health worker", "pharmacy medicines", "medical students training", "ambulance Africa", "maternity ward", "children health clinic Africa"];
@@ -74,10 +74,12 @@ async function publish(job, used) {
 const run = stage(guideRun ? "Study and career guides" : "Health news desk");
 const { reports: known = [] } = look && !process.env.GITHUB_ACTIONS ? {} : await maintenanceRequest("news-known");
 const used = new Set(known.flatMap((k) => k.pictures || []));
-let jobs = [], room = 1, relaxed = false;
+let jobs = [], room = 1, relaxed = false, guidesLeft = 0;
 
 /** The next health explainer whose official pages can be read. They fill quiet hours, so that a day does not depend on how much happened. */
-const explainers = JSON.parse(fs.readFileSync(new URL("./health-guides.json", import.meta.url), "utf8")).filter((g) => !known.some((k) => k.event === g.event));
+const readPlan = (file) => JSON.parse(fs.readFileSync(new URL(file, import.meta.url), "utf8"));
+const guideEvents = new Set([...readPlan("./health-guides.json"), ...readPlan("./guides.json")].map((g) => g.event));
+const explainers = readPlan("./health-guides.json").filter((g) => !known.some((k) => k.event === g.event));
 async function nextExplainer() {
   while (explainers.length) {
     const g = explainers.shift();
@@ -103,12 +105,13 @@ if (guideRun) {
   const working = results.filter(([, l]) => l.length).length;
   note(`Read ${items.length} items from ${working} of ${SOURCES.length} sites.`);
   if (working < 5) { console.error("Too few sites answered."); process.exit(1); }
-  const today = known.filter((k) => Date.now() - k.time < 86_400_000).length;
+  const { news: today, guides } = countDay(known, guideEvents);
+  guidesLeft = Math.max(0, DAY_GUIDES - guides);
   // Behind the day's goal, smaller stories are taken too. They still need an official source or two separate sites, and pass every other check.
   const behind = today < DAY_GOAL;
   relaxed = behind;
   room = Math.max(0, Math.min(MOST, DAY_LIMIT - today));
-  note(`${today} reports in the last 24 hours, goal ${DAY_GOAL}${behind ? ": taking smaller stories as well" : ""}.`);
+  note(`${today} news reports and ${guides} guides in the last 24 hours, goal ${DAY_GOAL} news${behind ? ": taking smaller stories as well" : ""}.`);
   // Spare stories are kept ready, because some are held back by the checks.
   const events = pickEvents(items, { known, max: look ? 12 : room * 3, ...(behind ? { least: 28, days: 7 } : {}) });
   for (const e of events) {
@@ -124,17 +127,18 @@ if (guideRun) {
 if (!look) {
   let published = 0, tried = 0;
   const about = (j) => j.event || j.title, isKnown = (j) => known.some((k) => k.event && k.event === j.event);
-  const waiting = guideRun ? [] : memory.waiting.map((w) => w.job).filter((j) => !isKnown(j));
+  const waiting = guideRun ? [] : memory.waiting.map((w) => w.job).filter((j) => !isKnown(j) && (j.kind !== "health" || guidesLeft > 0));
   if (waiting.length) note(`${waiting.length} finished drafts wait for the medical reader.`);
   const queue = [...waiting, ...jobs.filter((j) => !waiting.some((w) => about(w) === about(j)) && !memory.held[about(j)])];
   for (let i = explainers.length - 1; i >= 0; i--) if (memory.held[about(explainers[i])] || waiting.some((w) => about(w) === about(explainers[i]))) explainers.splice(i, 1);
   let readerBusy = 0;
   while (published < room && tried < 14 && readerBusy < 2) {
     let job = queue.shift();
-    if (!job && !guideRun && relaxed) job = await nextExplainer();
+    if (!job && !guideRun && relaxed && guidesLeft > 0) job = await nextExplainer();
+    if (job?.kind === "health" && guidesLeft <= 0) continue;
     if (!job) break;
     tried++;
-    try { const r = await publish(job, used); run.done(); if (r.saved) published++; readerBusy = 0; memory.waiting = memory.waiting.filter((w) => about(w.job) !== about(job)); note(r.saved ? `Published https://www.ompathstudy.com/news/${r.slug}` : `Skipped: ${r.skipped}`); }
+    try { const r = await publish(job, used); run.done(); if (r.saved) { published++; if (job.kind === "health") guidesLeft--; } readerBusy = 0; memory.waiting = memory.waiting.filter((w) => about(w.job) !== about(job)); note(r.saved ? `Published https://www.ompathstudy.com/news/${r.slug}` : `Skipped: ${r.skipped}`); }
     catch (error) {
       const kind = run.miss(error);
       note(`Not published, ${job.title}: ${String(error.message).slice(0, 200)} [${kind}]`);
