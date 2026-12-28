@@ -91,5 +91,7 @@ jobs:
 
       - name: Unit tests
         run: npm test -- --reporter=dot
+      - name: Share pictures draw under the limits of Cloudflare
+        run: node scripts/seo/test-share-picture.mjs
       - name: Production build (reuse committed topic corpus; do not reread Supabase)
         run: npm run build

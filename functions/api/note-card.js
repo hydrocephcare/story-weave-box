@@ -47,7 +47,7 @@ export const onRequestGet = async ({ request }) => {
     await startEngine();
     const url = new URL(request.url);
     const q = url.searchParams;
-    const title = q.get("title") || "";
+    const title = (q.get("title") || "").split(" | ")[0];
     const image = q.get("pic") === "wiki"
       ? await topicPicture(title)
       : q.get("image") ? await asDataUri(q.get("image")) : null;
