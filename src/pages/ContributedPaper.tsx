@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import PageBand from "@/components/PageBand";
+import { Ring } from "@/components/UploadCard";
 import { canonicalUnit, tidyTitle } from "@/lib/examMeta";
 import { updateMetaTags } from "@/lib/seo";
 
@@ -16,8 +17,6 @@ export default function ContributedPaper() {
   const { slug = "" } = useParams();
   const [paper, setPaper] = useState<Paper | null>(null);
   const [state, setState] = useState<"loading" | "missing" | "error" | "ok">("loading");
-  const [tidying, setTidying] = useState(false);
-  const [tidyError, setTidyError] = useState("");
   const autoTried = useRef(false);
 
   const load = () => fetch(`/api/contribute?slug=${encodeURIComponent(slug)}`, { cache: "no-store" })
@@ -42,7 +41,7 @@ export default function ContributedPaper() {
   }, [slug]);
 
   useEffect(() => {
-    // the person who added the paper never has to ask: the clean version is built quietly while they look at the original
+    // nobody has to ask for the practice questions
     if (state === "ok" && paper && !paper.tidy && !autoTried.current) { autoTried.current = true; void tidy(); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state, paper]);
@@ -57,19 +56,11 @@ export default function ContributedPaper() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state, paper?.tidy, paper?.pages?.length]);
 
-  const tidy = async () => {
-    setTidying(true); setTidyError("");
-    try {
-      const r = await fetch("/api/contribute", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "tidy", slug }) });
-      const data = await r.json().catch(() => ({}));
-      if (!r.ok) throw new Error(data.error || "Could not tidy this paper just now.");
-      const fresh = await load();
-      if (typeof fresh !== "string") setPaper(fresh.paper);
-    } catch (e) { setTidyError(e instanceof Error ? e.message : "Could not tidy this paper just now."); }
-    setTidying(false);
-  };
+  /** Asks for the practice questions if nobody has yet. The page looks for them by itself, so an answer is not needed. */
+  const tidy = () => fetch("/api/contribute", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "tidy", slug }) }).catch(() => undefined);
 
   const t = paper?.tidy;
+  const asked = !!t && t.mcqs.length + t.written.length > 0;
   const uploadedAs = (() => { try { return localStorage.getItem("ompath_upload_name_" + slug) || ""; } catch { return ""; } })();
   const band = "inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold";
   if (state !== "ok" || !paper) return (
@@ -91,7 +82,7 @@ export default function ContributedPaper() {
       <PageBand
         crumbs={[{ label: "Home", to: "/" }, { label: "Past papers", to: "/papers" }, { label: unit, to: more }]}
         title={tidyTitle(paper.title)}
-        lead={t ? `${t.mcqs.length} multiple-choice questions${t.written.length ? ` and ${t.written.length} written questions` : ""}, each with an answer and an explanation.` : `${paper.question_count} questions, shared by a student.`}
+        lead={asked && t ? `${[t.mcqs.length ? `${t.mcqs.length} multiple-choice questions` : "", t.written.length ? `${t.written.length} written questions` : ""].filter(Boolean).join(" and ")}, each with an answer and an explanation.` : `${paper.question_count} questions, shared by a student.`}
         aside={<div className="flex flex-wrap gap-2">
           {paper.mcq_path && <Link to={paper.mcq_path} className={`${band} bg-[hsl(var(--highlight))] text-[hsl(var(--ink))] hover:opacity-90`}>Practise MCQs</Link>}
           {t?.essayPath && <Link to={t.essayPath} className={`${band} border border-white/30 hover:border-white hover:bg-white/10`}>Written questions</Link>}
@@ -101,20 +92,19 @@ export default function ContributedPaper() {
         <article className="min-w-0">
           <PaperPages paper={paper} />
           {!t && (
-            <section aria-live="polite" className="mb-8">
-              <h2 className="font-serif text-2xl font-bold">The practice version is being prepared</h2>
-              <p className="mt-1 text-muted-foreground">We are cleaning up the questions, fixing reading errors and writing the answers. It takes about a minute, and this page updates by itself.</p>
-              <button type="button" onClick={tidy} disabled={tidying} className="mt-4 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90 disabled:opacity-60">
-                {tidying && <Loader2 className="h-4 w-4 animate-spin" aria-hidden />} {tidying ? "Preparing…" : "Prepare it now"}
-              </button>
-              {tidyError && <p role="alert" className="mt-2 text-sm text-destructive">{tidyError}</p>}
+            <section aria-live="polite" className="mb-8 flex items-center gap-4 rounded-2xl border border-border bg-card p-4">
+              <Ring value={null} label="Practice questions on the way" />
+              <div className="min-w-0">
+                <h2 className="font-semibold">Practice questions are on the way</h2>
+                <p className="text-sm text-muted-foreground">We're still working on this paper. Read it now, or come back in a few minutes for the answers and explanations.</p>
+              </div>
             </section>
           )}
           {!!t?.mcqs.length && <QuestionList title="Questions in this paper" items={t.mcqs.map((m) => m.q)} to={paper.mcq_path} />}
           {!!t?.written.length && <QuestionList title="Written questions" items={t.written.map((w) => w.q)} to={t.essayPath} />}
-          {t && <p className="text-sm text-muted-foreground">Tidied automatically from a student's upload. {t.repaired ? `${t.repaired} question${t.repaired === 1 ? "" : "s"} could not be read fully and ${t.repaired === 1 ? "was" : "were"} rewritten on the same topic. ` : ""}Answers are suggestions, so check them against your notes.</p>}
+          {asked && t && <p className="text-sm text-muted-foreground">From a paper a student shared. {t.repaired ? `${t.repaired} question${t.repaired === 1 ? " was" : "s were"} hard to read on the page, so we rewrote ${t.repaired === 1 ? "it" : "them"} on the same topic. ` : ""}The answers are suggestions, so check them against your notes.</p>}
           {(!t || !paper.pages?.length) && paper.content && <details className="border-y border-border py-3.5">
-            <summary className="cursor-pointer font-semibold">Text as read from the file</summary>
+            <summary className="cursor-pointer font-semibold">The paper as plain text</summary>
             <div className="mt-3 max-h-96 overflow-auto whitespace-pre-wrap text-sm leading-6 text-muted-foreground">{paper.content}</div>
           </details>}
         </article>
@@ -140,8 +130,8 @@ function PaperPages({ paper }: { paper: Paper }) {
   const [all, setAll] = useState(false);
   const pages = paper.pages ?? [];
   const total = Math.max(paper.page_count || 0, pages.length);
-  if (!pages.length) return arriving(paper) ? <p className="mb-8 flex items-center gap-2 text-muted-foreground" aria-live="polite"><Loader2 className="h-4 w-4 animate-spin" aria-hidden /> The pages of this paper are being saved.</p>
-    : <p className="mb-8 text-muted-foreground">Pictures of this paper's pages were not kept. If you have the file, <Link to="/contribute" className="font-semibold text-primary underline-offset-4 hover:underline">add it again</Link> and its pages will show here.</p>;
+  if (!pages.length) return arriving(paper) ? <p className="mb-8 flex items-center gap-2 text-muted-foreground" aria-live="polite"><Loader2 className="h-4 w-4 animate-spin" aria-hidden /> The pages will show here in a moment.</p>
+    : <p className="mb-8 text-muted-foreground">We do not have the pages of this paper. If you have the file, <Link to="/contribute" className="font-semibold text-primary underline-offset-4 hover:underline">add it again</Link> and its pages will show here.</p>;
   const shown = all ? pages : pages.slice(0, 3);
   return (
     <section className="mb-10">

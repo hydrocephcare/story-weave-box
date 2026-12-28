@@ -124,7 +124,7 @@ function Disclaimer({ disease }: { disease: boolean }) {
   );
 }
 
-/** A quiet placeholder while a page is being prepared: no words about how it is made. */
+/** A quiet placeholder until the page opens: no words about how it is made. */
 /** Drill mode: the viva questions one at a time. Tap to see the answer, then mark it "Got it" or "Again"; what you mark is remembered on this device. */
 function DrillMode({ slug, items, onClose }: { slug: string; items: { q: string; a: string }[]; onClose: () => void }) {
   const key = `ompath_drill_${slug}`;
@@ -186,16 +186,8 @@ function DeepView({ slug, name, deep, canRead }: { slug: string; name: string; d
       </section>
     );
   }
-  if (!deep || !deepReady) {
-    return (
-      <section id="deep-start" data-deep="1" className={DEEP_BAND}>
-        <p className="text-xs font-bold text-primary">Deep exam notes</p>
-        <h2 className="mt-1 font-serif text-2xl font-bold sm:text-3xl">Comprehensive notes for {name} are being prepared</h2>
-        <p className="mt-2 max-w-[60ch] text-[17px] leading-relaxed text-foreground/80">The complete exam layer covers mechanisms, clinical reasoning, investigations and interpretation, management and pharmacology, complications, applied questions, MCQs and cases. Each draft undergoes an independent medical-content quality check before publication. Material that does not pass remains in the review queue for correction.</p>
-        <p className="mt-3 text-sm text-muted-foreground">Use current Kenyan guidance and local protocols when applying clinical recommendations.</p>
-      </section>
-    );
-  }
+  // nothing is shown in place of notes that are not there yet
+  if (!deep || !deepReady) return null;
   // pages saved before the answer letters were dealt by the site are evened out as they are shown (a fair page is shown as saved)
   const deepMcqs = tidyMcqs(deep.mcqs ?? []);
   const vivas: { q: string; a: string; hot?: boolean; past?: boolean }[] = deep.vivas?.length ? deep.vivas : deep.exam.map((t) => { const i = t.search(/\?\s[—–]\s/); return i > 0 ? { q: t.slice(0, i + 1), a: t.slice(i + 1).replace(/^\s[—–]\s/, "") } : { q: t, a: "" }; });
@@ -333,7 +325,7 @@ function Writing({ name }: { name: string }) {
         <section className="rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Quick answer about ${name}`}>
           <h2 className="font-serif text-lg font-bold">Quick answer</h2>
           <p className="mt-2 text-[15px] leading-relaxed text-foreground/85">{media.extract}</p>
-          <p className="mt-2 text-xs text-muted-foreground">A brief introduction while the complete OmpathStudy topic page is prepared.</p>
+          <p className="mt-2 text-xs text-muted-foreground">A short introduction. The full page follows below.</p>
         </section>
       )}
       {[0, 1, 2].map((i) => (
@@ -441,7 +433,7 @@ export default function TopicPage() {
     <main className="mx-auto max-w-6xl px-5 py-10 lg:py-14">
       <h1 className="font-serif text-3xl font-bold text-foreground sm:text-4xl">{name}</h1>
       <div className="mt-3 flex flex-wrap items-center gap-3">
-        <p className="text-sm text-muted-foreground">Opening the published notes and related study material.</p>
+        <p className="text-sm text-muted-foreground">Opening the notes and questions.</p>
         <button type="button" onClick={() => openAI(`Give me a concise clinical overview of ${name}, including its definition, key features and the most important examination points.`)} className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2 text-sm font-bold text-foreground hover:bg-primary/15">
           <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
         </button>
@@ -461,8 +453,8 @@ export default function TopicPage() {
           <div className="space-y-6">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div className="max-w-3xl">
-                <h1 className="font-serif text-2xl font-bold sm:text-3xl">Preparing your medical topic: {name}</h1>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">The full revision page is being prepared. You do not need to wait on an empty screen: use the existing notes and related questions below, or open a Quick Answer now.</p>
+                <h1 className="font-serif text-2xl font-bold sm:text-3xl">{name}</h1>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Start with the short answer and the notes below. The full page opens here by itself.</p>
               </div>
               <button type="button" onClick={() => openAI(`Give me a quick, clinically accurate MBChB-level overview of ${name}. Explain the definition, mechanism, key clinical features, initial investigations and first-line management in concise steps.`)} className="inline-flex shrink-0 items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2.5 text-sm font-bold text-foreground hover:bg-primary/15">
                 <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
@@ -473,28 +465,27 @@ export default function TopicPage() {
               <LibrarySearchHits query={name} />
               <NotesAbout name={name} />
             </div>
-            <p className="text-xs text-muted-foreground">These are existing OmpathStudy resources while the complete topic page is generated.</p>
           </div>
         )}
         {phase === "limit" && (
           <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">Topic page allowance reached</h1>
-            <p className="mt-2 text-sm text-muted-foreground">The full-page generator has reached the available usage allowance for this account. Quick Answer is separate and can continue working. Try again when the allowance resets, or check the available plans.</p>
-            <button type="button" onClick={() => openSubscribePrompt("Unlock more full topic-page generation on Ompath Study.")} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">View plans</button>
+            <h1 className="font-serif text-2xl font-bold">That is today's new topics</h1>
+            <p className="mt-2 text-sm text-muted-foreground">You can open more new topics tomorrow, or see the plans to open them now. Everything already on the site stays open.</p>
+            <button type="button" onClick={() => openSubscribePrompt("Open as many topics as you like.")} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground">View plans</button>
           </div>
         )}
         {phase === "busy" && (
           <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">This topic is taking longer than usual</h1>
-            <p className="mt-2 text-sm text-muted-foreground">The page may still be finishing in the background. We have checked for the saved version; if it has not appeared yet, try again shortly. Your Quick Answer feature is unaffected.</p>
+            <h1 className="font-serif text-2xl font-bold">{name} is on its way</h1>
+            <p className="mt-2 text-sm text-muted-foreground">We are still working on this page. Come back a little later, or open it again now.</p>
             <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" /> Try again</button>
           </div>
         )}
         {phase === "rejected" && <div className="text-center"><h1 className="font-serif text-2xl font-bold">“{name}” is not on Ompath Study</h1><p className="mt-2 text-sm text-muted-foreground">We only cover medicine and health: diseases, anatomy, physiology, pathology, microbiology, pharmacology, and reproductive and public health.</p><DidYouMean query={name} className="mt-6 text-left" /><button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-primary px-4 py-2 text-sm font-bold text-primary hover:bg-primary/5">This is a medical term? Try again</button></div>}
         {(phase === "failed" || phase === "unavailable" || phase === "missing") && (
           <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">We could not build the page on “{name}” just now</h1>
-            <p className="mt-2 text-sm text-muted-foreground">{phase === "unavailable" ? "This page is not ready yet, please check back soon." : "This is usually temporary."} You can try again, or search the notes.</p>
+            <h1 className="font-serif text-2xl font-bold">{name} is not open yet</h1>
+            <p className="mt-2 text-sm text-muted-foreground">Please come back a little later. The rest of the site has notes and questions for you meanwhile.</p>
             <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" /> Try again</button>
           </div>
         )}

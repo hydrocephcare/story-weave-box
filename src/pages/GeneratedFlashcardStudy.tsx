@@ -17,7 +17,7 @@ export default function GeneratedFlashcardStudy() {
   if (!deck) {
     return (
       <main className="mx-auto max-w-xl px-5 py-16 text-center">
-        <h1 className="font-serif text-2xl font-bold">Generated flashcards not found</h1>
+        <h1 className="font-serif text-2xl font-bold">We could not find these flashcards</h1>
         <p className="mt-2 text-sm text-muted-foreground">These cards may have been cleared from this browser. Generate them again from the topic page.</p>
         <Link to="/flashcards" className="mt-5 inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-bold hover:border-primary/60">
           <ArrowLeft className="h-4 w-4" /> Back to flashcards
@@ -41,9 +41,9 @@ export default function GeneratedFlashcardStudy() {
         <meta name="robots" content="noindex" />
       </Helmet>
       <div className="mx-auto max-w-2xl px-3 pb-16 pt-2 sm:px-6">
-        <p className="mb-2 text-xs text-muted-foreground">Generated from your study page · {cards.length} cards</p>
+        <p className="mb-2 text-xs text-muted-foreground">Made from your study page · {cards.length} cards</p>
         <KeywordLinkProvider currentPath={path} currentTitle={deck.title}>
-          <FlashcardDeck cards={cards} title={deck.title} category="Generated medical revision" />
+          <FlashcardDeck cards={cards} title={deck.title} category="My flashcards" />
         </KeywordLinkProvider>
       </div>
     </>

@@ -227,7 +227,7 @@ export default function DentalPaperPage() {
         <div style={{ zoom }}>
           <ul className="mt-2">{items.map((it, i) => it.t === "h" ? <h2 key={i} className="mt-10 border-b border-border pb-1 text-[13px] font-bold text-primary">{it.text}{it.marks ? ` · ${it.marks} marks` : ""}</h2> : it.t === "p" ? <p key={i} className="mt-3 text-[15px] italic text-muted-foreground">{it.text}</p> : QuestionRow(it, i))}</ul>
         </div>
-        {ready < units.length && <p className="mt-10 text-sm text-muted-foreground">The remaining answers are being written and will appear here as they are ready.</p>}
+        {ready < units.length && <p className="mt-10 text-sm text-muted-foreground">More answers are added to this paper every week.</p>}
 
         {seo?.keywords?.length ? <section className="mt-10 print:hidden"><h2 className="text-[11px] font-bold text-muted-foreground">Related searches</h2><p className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-sm">{seo.keywords.slice(0, 8).map((k) => <Link key={k} to={`/${S}/papers?q=${encodeURIComponent(k)}`} className="font-semibold text-primary hover:underline">{k}</Link>)}</p></section> : null}
 

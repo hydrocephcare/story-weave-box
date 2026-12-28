@@ -43,7 +43,7 @@ export default function TopicKnowledgeCheck({ topic, unit, overview, sourceText 
     return () => { alive = false; };
   }, [topic, unit, overview, sourceText]);
 
-  if (loading) return <div className="mt-5 flex items-center gap-2 rounded-xl border border-border bg-muted/30 px-3 py-3 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin text-primary" /> Preparing a short understanding check…</div>;
+  if (loading) return <div className="mt-5 flex items-center gap-2 rounded-xl border border-border bg-muted/30 px-3 py-3 text-sm text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin text-primary" /> Opening a quick check…</div>;
   if (failed || !questions.length) return <p className="mt-4 text-xs text-muted-foreground">The understanding check is temporarily unavailable. You can still revise using the notes and question banks below.</p>;
   if (finished) return <section className="mt-5 rounded-2xl border border-primary/20 bg-primary/5 p-4">
     <p className="text-xs font-bold text-primary">Understanding check complete</p>

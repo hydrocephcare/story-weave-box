@@ -2,6 +2,7 @@
 // note has a proper thumbnail even when its author added no picture. Used by api/note-card.js. Plain JavaScript with no browser or server
 // code, so the serverless function and the tests can both import it.
 import { MARK_DARK } from "./brandMark.js";
+import { lookFor } from "./noteCardArt.js";
 
 const clamp = (s, n) => { const t = String(s ?? "").replace(/\s+/g, " ").trim(); return t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, "")}…`; };
 // the first whole sentence or two that fit: a card that stops mid-sentence looks careless
@@ -13,20 +14,30 @@ export function noteCardTree(input) {
   if (input.won) return resultCardTree(input);
   if (input.host) return inviteCardTree(input);
   if (input.image) return pictureCardTree(input);
-  const title = clamp(input.title || "Study notes", 120);
-  const size = title.length > 90 ? 52 : title.length > 60 ? 60 : title.length > 36 ? 72 : 84;
-  const chips = [input.year ? `Year ${String(input.year).replace(/\D/g, "")}` : "", input.unit ? clamp(input.unit, 34) : "", input.week ? clamp(input.week, 20) : ""].filter(Boolean);
-  const chip = (t, gold = false) => el("div", { padding: "10px 22px", borderRadius: 999, fontSize: 28, fontWeight: 700, color: gold ? "#0b2545" : "#e6f4f1", background: gold ? "#f2b632" : "rgba(255,255,255,0.14)", marginRight: 14 }, t);
-  return el("div", { width: 1200, height: 630, boxSizing: "border-box", flexDirection: "column", justifyContent: "space-between", padding: "64px 72px", color: "white", background: "linear-gradient(135deg, #0b2545 0%, #0f4c5c 55%, #0f766e 100%)", fontFamily: "sans-serif" }, [
-    el("div", { alignItems: "center" }, [
-      { type: "img", props: { src: MARK_DARK, width: 42, height: 56, style: { marginRight: 16 } } },
-      el("div", { fontSize: 32, fontWeight: 700, letterSpacing: 2, color: "#bfe3dd" }, "OMPATH STUDY"),
-      input.kind ? el("div", { marginLeft: 24, padding: "6px 18px", borderRadius: 999, border: "2px solid #f2b632", color: "#f2b632", fontSize: 24, fontWeight: 700 }, String(input.kind).toUpperCase()) : el("div", {}, ""),
+  const look = lookFor(input.kind, input.title), anki = look.name === "anki";
+  const title = clamp(input.title || "Study notes", 96);
+  const longest = Math.max(...title.split(" ").map((w) => w.length));
+  const size = Math.min(longest > 16 ? 54 : longest > 13 ? 62 : 90, title.length > 74 ? 44 : title.length > 62 ? 50 : title.length > 52 ? 56 : title.length > 32 ? 66 : title.length > 18 ? 78 : 90);
+  const chips = [input.year ? `Year ${String(input.year).replace(/\D/g, "")}` : "", input.unit ? clamp(input.unit, 32) : "", input.week ? clamp(input.week, 20) : ""].filter(Boolean);
+  const chip = (t, gold = false) => el("div", { padding: "9px 22px", borderRadius: 999, fontSize: 28, fontWeight: 700, color: gold ? "#0b2545" : "white", background: gold ? "#f2b632" : "rgba(255,255,255,0.18)", marginRight: 12, marginBottom: 10 }, t);
+  const kind = /^ompath study$/i.test(String(input.kind || "")) ? "" : String(input.kind || "");
+  return el("div", { width: 1200, height: 630, flexDirection: "row", color: "white", background: look.bg, fontFamily: "sans-serif" }, [
+    el("div", { width: 730, height: 630, boxSizing: "border-box", flexDirection: "column", justifyContent: "space-between", padding: "56px 20px 46px 64px" }, [
+      el("div", { alignItems: "center" }, [
+        { type: "img", props: { src: MARK_DARK, width: 45, height: 60, style: { marginRight: 16 } } },
+        el("div", { fontSize: 32, fontWeight: 700, letterSpacing: 1 }, anki ? "Ompath Study  +  Anki" : "Ompath Study"),
+      ]),
+      el("div", { flexDirection: "column", marginTop: 14 }, [
+        kind && !anki ? el("div", { fontSize: 30, fontWeight: 700, color: "#fcd34d", marginBottom: 14 }, clamp(kind, 30)) : el("div", {}, ""),
+        el("div", { fontSize: size, fontWeight: 700, lineHeight: 1.1, letterSpacing: -1 }, title),
+      ]),
+      el("div", { flexDirection: "column" }, [
+        el("div", { flexWrap: "wrap" }, chips.map((c, i) => chip(c, i === 0 && Boolean(input.year)))),
+        el("div", { marginTop: 8, fontSize: 28, fontWeight: 700, color: "rgba(255,255,255,0.85)" }, "ompathstudy.com"),
+      ]),
     ]),
-    el("div", { fontSize: size, fontWeight: 700, lineHeight: 1.12, letterSpacing: -1 }, title),
-    el("div", { flexDirection: "column" }, [
-      el("div", { flexWrap: "wrap", marginBottom: 22 }, chips.map((c, i) => chip(c, i === 0 && Boolean(input.year)))),
-      el("div", { fontSize: 26, color: "#bfe3dd" }, "ompathstudy.com  ·  Notes, MCQs and topic pages for medical students"),
+    el("div", { width: 470, height: 630, alignItems: "center", justifyContent: "center" }, [
+      { type: "img", props: { src: look.art, width: 440, height: 500 } },
     ]),
   ]);
 }

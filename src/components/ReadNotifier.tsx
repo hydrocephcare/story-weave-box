@@ -21,7 +21,7 @@ export default function ReadNotifier() {
       window.dispatchEvent(new Event("ompath:deck-ready"));
       const name = String(title || "this note").replace(/\s*[—–-]\s*Notes$/i, "");
       toast({
-        title: path ? "Flashcards ready" : "Flashcards are being prepared",
+        title: path ? "Flashcards ready" : "Flashcards on the way",
         description: path ? `Revise "${name}" as flashcards.` : `They will be in Flashcards shortly for "${name}".`,
         action: path ? <ToastAction altText="Open the flashcards" onClick={() => navigate(path)}>Study</ToastAction> : undefined,
       });

@@ -151,8 +151,12 @@ export function buildKeywords(topic: string, extra: string[] = []): string {
   return Array.from(set).slice(0, 25).join(", ");
 }
 
+/** A share picture drawn for this page: its own title beside a drawing for its kind (functions/api/note-card.js). */
+export const shareCard = (title: string, kind = "Ompath Study") => `${SITE_URL}/api/note-card?title=${encodeURIComponent(title.split(/ [|–] /)[0].slice(0, 110))}&kind=${encodeURIComponent(kind)}`;
+
 export function updateMetaTags({ title, description, image, url, type = "website", keywords, jsonLd }: MetaConfig) {
   document.title = title;
+  const picture = image && !/og-default/.test(image) ? image : shareCard(title);
 
   // ✅ Always use www canonical — never fall back to window.location.href
   const normalizedPath = window.location.pathname.replace(/\/+$/, "") || "/";
@@ -164,13 +168,13 @@ export function updateMetaTags({ title, description, image, url, type = "website
     { name: "keywords", content: keywordContent },
     { property: "og:title", content: title },
     { property: "og:description", content: description },
-    { property: "og:image", content: image || `${SITE_URL}/og-default.png` },
+    { property: "og:image", content: picture },
     { property: "og:url", content: canonicalUrl }, // ✅ always www
     { property: "og:type", content: type },
     { name: "twitter:card", content: "summary_large_image" }, // ✅ added missing twitter:card
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },
-    { name: "twitter:image", content: image || `${SITE_URL}/og-default.png` },
+    { name: "twitter:image", content: picture },
   ];
 
   tags.forEach(tag => {

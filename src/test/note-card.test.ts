@@ -6,7 +6,7 @@ const text = (n: unknown): string => (typeof n === "string" ? n : Array.isArray(
 describe("share card", () => {
   it("shows the title, year, unit and kind", () => {
     const t = text(noteCardTree({ title: "Pleural Effusion", year: "4", unit: "Internal Medicine", kind: "Notes", week: "Wk 3" }));
-    for (const s of ["Pleural Effusion", "Year 4", "Internal Medicine", "NOTES", "Wk 3", "OMPATH STUDY"]) expect(t).toContain(s);
+    for (const s of ["Pleural Effusion", "Year 4", "Internal Medicine", "Notes", "Wk 3", "Ompath Study"]) expect(t).toContain(s);
   });
   it("shortens a very long title and copes with nothing at all", () => {
     expect(text(noteCardTree({ title: "x ".repeat(200) }))).toContain("…");

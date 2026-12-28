@@ -46,6 +46,15 @@ jobs:
             look) node scripts/news/desk.mjs --look ;;
             *) node scripts/news/desk.mjs ;;
           esac
+      - name: Finish papers that students added
+        if: always()
+        continue-on-error: true
+        run: |
+          for i in 1 2 3; do
+            answer=$(curl -sS --max-time 150 -X POST https://www.ompathstudy.com/api/contribute -H 'content-type: application/json' -d '{"action":"finish"}')
+            echo "$answer"
+            case "$answer" in *'"left":0'*|*'"busy"'*) break ;; esac
+          done
       - name: Tell search engines about new reports
         if: success()
         run: node scripts/indexnow.mjs --news

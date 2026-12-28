@@ -78,7 +78,7 @@ async function onRequestPost({ request }) {
       signal: AbortSignal.timeout(60000),
     });
   } catch {
-    return json({ error: "Ompath AI is temporarily unavailable. Please try again." }, 503);
+    return json({ error: "That did not come through. Please ask again." }, 503);
   }
 
   const result = await upstream.json().catch(() => ({}));
@@ -96,7 +96,7 @@ async function onRequestPost({ request }) {
   }
 
   const answer = String(result.text ?? "").trim();
-  if (!answer) return json({ error: "Ompath AI returned an empty response. Please try again." }, 502);
+  if (!answer) return json({ error: "That did not come through. Please ask again." }, 502);
 
   const stream = new ReadableStream({
     start(controller) {

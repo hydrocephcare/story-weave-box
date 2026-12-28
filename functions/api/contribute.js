@@ -114,6 +114,7 @@ export async function onRequest({ request }) {
   } catch { return json({ error: "Please send the paper text as JSON." }, 400); }
 
   if (body?.action === "tidy") return tidyAction(sql, body, request);
+  if (body?.action === "finish") return finishAction(sql, request);
   if (body?.action === "page") return pageAction(sql, body, request);
   if (body?.action === "refile") return refileAction(sql, body);
   if (body?.action === "unlock") return unlockAction(sql, body, request);
@@ -158,6 +159,14 @@ export async function onRequest({ request }) {
   }
 }
 
+/** Finishes one waiting paper, oldest first. The news desk calls this all day, so a paper gets its questions even when nobody has it open. */
+async function finishAction(sql, request) {
+  const waiting = await sql`SELECT slug FROM public.contributed_papers WHERE status = 'published' AND tidy IS NULL AND mcq_path IS NULL AND (tidy_started_at IS NULL OR tidy_started_at < now() - interval '3 minutes') ORDER BY created_at ASC LIMIT 50`;
+  if (!waiting.length) return json({ status: "done", left: 0 });
+  const answer = await tidyAction(sql, { slug: waiting[0].slug }, request);
+  return json({ status: answer.ok ? "finished" : "busy", left: waiting.length - (answer.status === 200 ? 1 : 0) });
+}
+
 const TIDY_VERSION = 3;
 const UNIT_FALLBACK = /^(general|unclassified)?$/i;
 const cleanText = (value) => String(value || "").replace(/https?:\/\/\S+/gi, "").replace(/\s+/g, " ").trim();
@@ -186,7 +195,7 @@ async function tidyAction(sql, body, request, again = false) {
     const tries = Number(paper.tidy_tries || 0) + 1;
     if (tries >= 2) { await sql`UPDATE public.contributed_papers SET tidy = ${JSON.stringify({ v: TIDY_VERSION, mcqs: [], written: [], repaired: 0, essayPath: null, empty: true })}::jsonb WHERE slug = ${slug}`; return json({ status: "empty", tidy: { mcqs: [], written: [] } }); }
     await sql`UPDATE public.contributed_papers SET tidy_started_at = NULL, tidy_tries = ${tries} WHERE slug = ${slug}`;
-    return json({ status: "busy", error: "The paper could not be tidied just now. Please try again in a minute." }, 503);
+    return json({ status: "busy", error: "We are still working on this paper. Please come back in a few minutes." }, 503);
   }
   const shortUni = (university || "").match(/\(([^)]+)\)/)?.[1] || university || "";
   const label = [shortUni, unit && !UNIT_FALLBACK.test(unit) ? unit : "", paper.assessment || "Past paper", paper.exam_year || ""].filter(Boolean).join(" ");

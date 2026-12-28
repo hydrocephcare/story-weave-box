@@ -8,6 +8,7 @@
 //            ─► rerank     (title/unit/year/intent boosts, duplicates dropped)
 //            ─► passages   (best paragraphs of the top notes, scored by how many topic words they hold)
 //            ─► answer     (model, streamed, grounded on those passages)  /  fallback (passages shown as the answer)
+import { plainMessage } from "@/lib/plainMessage";
 import { supabase } from "@/integrations/supabase/client";
 import { onSubscriptionMode, subscriptionsOn } from "@/lib/subscriptionMode";
 import { siteSearch, type SiteHit } from "@/lib/siteSearch";
@@ -309,7 +310,7 @@ export async function reviewPageTemplate(prompt: string): Promise<string> {
   });
   const result = await response.json().catch(() => ({}));
   if (!response.ok || typeof result?.text !== "string" || !result.text.trim()) {
-    throw new Error(String(result?.error || result?.detail || `Ompath AI review failed (${response.status}).`).slice(0, 220));
+    throw new Error(plainMessage(String(result?.message || result?.error || result?.detail || "").slice(0, 220), "Ompath AI could not check this just now. Please try again."));
   }
   return result.text;
 }
@@ -350,7 +351,7 @@ Be warm, accurate, plain-language and exam-aware.${sourceContext}`;
   };
   const accessToken = await authAdapter.getJWTToken?.();
   if (!accessToken || accessToken.split(".").length !== 3) {
-    throw new Error("Your secure Neon session token is unavailable. Please sign out and sign in again.");
+    throw new Error("Please sign out and sign in again.");
   }
   const response = await fetch(SUPABASE_AI_URL, {
     method: "POST",
@@ -375,11 +376,11 @@ Be warm, accurate, plain-language and exam-aware.${sourceContext}`;
       ? "Please sign in to use Ompath AI."
       : result?.error === "limit"
         ? "You have reached your current Ompath AI allowance."
-        : result?.message || result?.detail || result?.error || `Ompath AI request failed (${response.status}).`;
+        : plainMessage(result?.message || result?.detail || result?.error, "Ompath AI is busy right now. Please try again in a moment.");
     throw new Error(reason);
   }
   const answer = result?.choices?.[0]?.message?.content;
-  if (typeof answer !== "string" || !answer.trim()) throw new Error("Ompath AI returned an empty answer.");
+  if (typeof answer !== "string" || !answer.trim()) throw new Error("That did not come through. Please ask again.");
   h.onText(answer);
   return answer;
 }

@@ -1,3 +1,4 @@
+import { plainMessage } from "@/lib/plainMessage";
 import { useEffect, useRef, useState } from "react";
 import ListenControl from "@/components/ListenControl";
 import { Link } from "react-router-dom";
@@ -34,7 +35,7 @@ async function call(
 ) {
   const { data, error: sessionError } = await supabase.auth.getSession();
   const token = data.session?.access_token;
-  if (sessionError || !token) throw new Error("Sign in to generate and save study materials.");
+  if (sessionError || !token) throw new Error("Sign in to make and save study materials.");
 
   const r = await fetch("/api/page-study", {
     method: "POST",
@@ -52,8 +53,8 @@ async function call(
 
 function studyError(error: unknown): string {
   const failure = error as Error & { upgradeRequired?: boolean };
-  if (failure?.upgradeRequired) openSubscribePrompt("Unlock Premium for more AI-generated flashcards, MCQs and essay practice.");
-  return failure?.message || "Ompath AI could not do this just now. Please try again.";
+  if (failure?.upgradeRequired) openSubscribePrompt("Unlock Premium for more flashcards, MCQs and essay practice.");
+  return plainMessage(failure, "Ompath AI could not do this just now. Please try again.");
 }
 
 /** Three things to do with the page you are reading: turn it into flashcards for daily review, quiz yourself on it, or listen to it. */
@@ -85,9 +86,9 @@ export default function StudyTools({ title, path, text, className = "", pictures
       if (alive.current) {
         if (deck?.slug) {
           setReviewPath(`/flashcards/${encodeURIComponent(deck.slug)}`);
-          setNote({ ok: true, text: `${deck.card_count || cards?.length || 0} reviewed flashcards are now in the shared Flashcards library.` });
+          setNote({ ok: true, text: `${deck.card_count || cards?.length || 0} flashcards are ready to study.` });
         } else {
-          setNote({ ok: false, text: "The flashcards were generated but could not be saved to the shared library. Please try again." });
+          setNote({ ok: false, text: "The flashcards are not ready yet. Please try again in a moment." });
         }
       }
     } catch (e) { if (alive.current) setNote({ ok: false, text: studyError(e) }); } finally { if (alive.current) setBusy(""); }

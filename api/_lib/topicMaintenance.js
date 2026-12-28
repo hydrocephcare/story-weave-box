@@ -464,6 +464,7 @@ ${context}`;
     }
 
     if (task === "generate-publish") {
+      await restoreStuckTopics(getDb()).catch(() => undefined);
       const name = String(body.name || "").trim();
       const category = String(body.category || "").slice(0, 60);
       const context = String(body.context || "").slice(0, 5000);

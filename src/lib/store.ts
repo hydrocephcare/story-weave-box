@@ -1221,7 +1221,7 @@ export async function saveMcqSet(set: Omit<McqSet, "id"> & { id?: string }): Pro
     set.meta_description?.trim() ||
     `${qCount} clinical MCQs${cat ? " in " + cat : ""}. ${firstQ}`
   ).slice(0, 155);
-  const defaultMcqThumb = `${SITE_URL}/og-default.png`;
+  const defaultMcqThumb = `${SITE_URL}/api/note-card?title=${encodeURIComponent(String(set.title || "MCQs").slice(0, 110))}&kind=MCQs`;
   const payload = {
     title: set.title,
     questions: balancedQuestions as any,
