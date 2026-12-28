@@ -1,12 +1,14 @@
 import PictureRow, { rowGrid } from "@/components/PictureRow";
 import { tidyTitle } from "@/lib/examMeta";
 import { usePictures, type PictureKind } from "@/lib/pictures";
+import { useReadNext, type About } from "@/lib/readNext";
 
 export type Related = { to: string; title: string; detail?: string; kind: PictureKind; id?: string };
 const same = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
 
 /** The reading list at the end of an article: each title in full, with its own picture and what it is. */
-export default function RelatedReading({ items, title = "Related reading", here, className = "" }: { items: Related[]; title?: string; here?: string; className?: string }) {
+export default function RelatedReading({ items: linked, title = "Read next", here, about, className = "" }: { items: Related[]; title?: string; here?: string; /** the page being read: the list is then ranked for it */ about?: About; className?: string }) {
+  const items = useReadNext(about, linked);
   const article = usePictures("article"), topic = usePictures("topic"), mcq = usePictures("mcq"), essay = usePictures("essay"), flashcard = usePictures("flashcard");
   const get = { article, topic, mcq, essay, flashcard };
   const seen = new Set<string>(here ? [same(here)] : []);

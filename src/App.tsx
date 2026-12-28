@@ -43,7 +43,6 @@ import AdminShell from "@/components/admin/AdminShell";
 import MaintenanceGate from "@/components/MaintenanceGate";
 
 const ContestStrip = lazy(() => import("@/components/ContestStrip"));
-const ReadNotifier = lazy(() => import("@/components/ReadNotifier"));
 const TopicPeekHost = lazy(() => import("@/components/TopicPeek"));
 
 /** Parts that are not needed to read the page. They are fetched once it has been drawn. */
@@ -503,7 +502,6 @@ const App = () => {
             <SearchGate />
             <UpdateNotifier />
             <ReminderWatcher />
-            <Later><ReadNotifier /></Later>
             <ImageLightbox />
             <AccountSync />
             <SelectionAsk />

@@ -33,7 +33,7 @@ export default function DentalSimilar({ open, onOpenChange, slug, unit }: { open
         <SheetDescription className="sr-only">New practice questions in the style of this past paper.</SheetDescription>
         <div className="shrink-0 px-5 pb-3 pt-5 pr-14"><p className="text-[11px] font-bold text-primary">Practice paper · {unit}</p><p className="mt-1 text-sm text-muted-foreground">New questions in the style of this paper, written by AI. Not an official past paper: use them to test yourself.</p></div>
         <div className="min-h-0 flex-1 overflow-y-auto px-5 pb-10">
-          {!qs && !err && <p className="flex items-center gap-2 py-10 text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Writing your practice paper. This takes about half a minute the first time.</p>}
+          {!qs && !err && <p className="flex items-center gap-2 py-10 text-muted-foreground"><Loader2 className="h-4 w-4 animate-spin" />Opening your practice paper</p>}
           {err && <p className="py-10 text-amber-600">{err}</p>}
           {qs && <ol className="divide-y divide-border border-y border-border">{qs.map((q) => (
             <li key={q.n} className="py-4">

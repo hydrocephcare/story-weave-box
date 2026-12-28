@@ -64,7 +64,7 @@ import StudyControls from "@/components/StudyControls";
 import HelpfulVote from "@/components/HelpfulVote";
 import ArticleMcqOption from "@/components/ArticleMcqOption";
 import TopicRevisionAction from "@/components/TopicRevisionAction";
-import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
+import ReadingDone from "@/components/ReadingDone";
 import {
   splitLeakedAnswer, cleanMetaTitle, cleanMetaDescription, articleLead,
   articleHaystack, inferExamType, inferUnit,
@@ -1528,7 +1528,7 @@ export default function BlogPost() {
       const f = fraction();
       if (Math.abs(f - last) >= 0.03 || f >= 0.9) {
         last = f;
-        void saveNotePosition(trailUserId, id, f, sec, needSec).then((became) => { if (became) { window.dispatchEvent(new CustomEvent("ompath:note-read", { detail: { id, title: article.title } })); } });
+        void saveNotePosition(trailUserId, id, f, sec, needSec);
       }
     };
     const onScroll = () => { touch(); window.clearTimeout(timer); timer = window.setTimeout(save, 2500); };
@@ -2187,7 +2187,7 @@ export default function BlogPost() {
       {/* Main layout */}
       <div className="mx-auto max-w-6xl px-5 py-5 pb-20 sm:py-8 lg:pb-12">
         <div className={slideDeck || toc.length < 3 ? "" : railGrid}>
-          {!slideDeck && toc.length >= 3 && <ArticleRail items={toc.map((t) => ({ id: t.id, t: t.text }))} next={reading} here={article.title} />}
+          {!slideDeck && toc.length >= 3 && <ArticleRail items={toc.map((t) => ({ id: t.id, t: t.text }))} next={reading} here={article.title} about={{ title: article.title, course: article.category || "" }} />}
           <article id="section-top" className={slideDeck ? "min-w-0" : "min-w-0"}>
             {toc.length < 3 && !slideDeck && <div className="mb-5"><QuestionIndex /></div>}
             {!slideDeck && toc.length >= 3 && <Contents items={toc.map((t) => ({ id: t.id, t: t.text }))} className="mb-7" />}
@@ -2256,7 +2256,7 @@ export default function BlogPost() {
                 <ArticleSubscribeGate
                   hasMcqs={/(?:^|\n)\s*(?:✅\s*)?(?:answer|correct answer)\s*[:：]/i.test(article.content || "")}
                 />
-                <ArticleCompletionQuiz articleId={article.id} title={cleanMetaTitle(article)} category={article.category || ""} />
+                <ReadingDone id={article.id} title={cleanMetaTitle(article)} course={article.category || ""} selector="main .note-body" linked={reading} enabled={!isPastPaperPage} />
               </>
             )}
 
@@ -2279,7 +2279,7 @@ export default function BlogPost() {
               ]} />
             )}
 
-            <RelatedReading className="mt-14" here={article.title} items={reading} />
+            <RelatedReading className="mt-14" here={article.title} items={reading} about={{ title: article.title, course: article.category || "" }} />
 
             <div className="mt-10 pt-6 border-t border-border">
               <div className="mb-5"><HelpfulVote resourceType="article" resourceId={article.id} /></div>

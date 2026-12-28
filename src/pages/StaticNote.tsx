@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useReadLog } from "@/lib/readLog";
-import ArticleCompletionQuiz from "@/components/ArticleCompletionQuiz";
+import ReadingDone from "@/components/ReadingDone";
 import ImedLinks from "@/components/ImedLinks";
 import NoteNavCards from "@/components/NoteNavCards";
 import ArticleRail, { railGrid } from "@/components/ArticleRail";
@@ -60,7 +60,7 @@ function StaticNoteView() {
   const note = findStaticNote(slug);
   // CAT revision notes use the same paper layout even when they have no sitting/scan metadata.
   const isPaperLayout = Boolean(note?.paper || /CAT revision/i.test(note?.group || ""));
-  useReadLog(note?.title, isPaperLayout ? undefined : note?.slug);
+  useReadLog(note?.title);
   const location = useLocation();
   const navigate = useNavigate();
   const navType = useNavigationType();
@@ -239,7 +239,7 @@ function StaticNoteView() {
       <div className={isPaperLayout ? "" : "mx-auto max-w-6xl px-5 pt-6"}>
 
       <div className={railOn ? railGrid : ""}>
-        {railOn && <ArticleRail items={toc} next={reading} here={note.title} />}
+        {railOn && <ArticleRail items={toc} next={reading} here={note.title} about={{ title: note.title, course: `Year ${note.year}: ${note.unit}` }} />}
         <div className="w-full min-w-0">
         {railOn && parsed && (
           <div className="note-toolbar -mx-1 mb-5 overflow-hidden rounded-xl border border-border bg-background/95 shadow-sm backdrop-blur print:hidden">
@@ -261,7 +261,7 @@ function StaticNoteView() {
       {quick && <QuickSummaryDialog summary={quick} />}
 
       {!isPaperLayout && <PageSummary id={`n:${note.slug}`} className="mt-5" />}
-      {!isPaperLayout && <ArticleCompletionQuiz articleId={note.slug} title={note.title} category={`Year ${note.year}: ${note.unit}`} />}
+      {!isPaperLayout && <ReadingDone id={note.slug} title={note.title} course={`Year ${note.year}: ${note.unit}`} selector="article.note-body" linked={reading} />}
       {!isPaperLayout && <OutlineLine title={note.title} year={note.year} unit={note.unit} className="mt-4" />}
       {!isPaperLayout && <NoteOutlineBox note={note} />}
 
@@ -306,7 +306,7 @@ function StaticNoteView() {
           {!isPaperLayout && <NoteNavCards slug={note.slug} />}
           {!isPaperLayout && <MyNotesBox title={note.title} />}
           {!isPaperLayout && <TopicPractice className="mt-14" name={pageTopic?.n ?? note.title} mcqs={topicMcqs(pageTopic)} essays={topicEssays(pageTopic)} />}
-          <RelatedReading className="mt-14" here={note.title} items={reading} />
+          <RelatedReading className="mt-14" here={note.title} items={reading} about={{ title: note.title, course: `Year ${note.year}: ${note.unit}` }} />
           {!isPaperLayout && <NoteComments slug={note.slug} title={note.title} />}
 
           <div className="print:hidden"><ContentCredit /></div>
