@@ -1,734 +1,467 @@
 {
  "medical": true,
+ "clinicalScope": "Hyperthyroidism in adult East African populations",
+ "title": "Hyperthyroidism Overview",
  "subject": "Medicine",
- "summary": "Hyperthyroidism is an overactive thyroid gland producing excess thyroid hormones, leading to a hypermetabolic state. It presents with weight loss, rapid heart rate, heat intolerance, and tremors. Management focuses on reducing hormone production and addressing the underlying cause.",
+ "summary": "Hyperthyroidism is excess thyroid hormone production. It causes a hypermetabolic state with weight loss, tachycardia and heat intolerance. In East Africa, Graves’ disease and toxic nodular goiter are common causes.",
  "aka": [
   "Overactive thyroid"
  ],
+ "glance": [
+  {
+   "a": "Etiology",
+   "b": "Autoimmune Graves or toxic nodules"
+  },
+  {
+   "a": "Key sign",
+   "b": "Weight loss, tremor, tachycardia"
+  },
+  {
+   "a": "Diagnostic test",
+   "b": "TSH low, free T4 high"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Thionamides"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hyperthyroidism is a condition where the thyroid gland produces too much thyroid hormone (T3 and T4), accelerating the body's metabolism. Diagnosis is suspected based on clinical signs and confirmed by thyroid function tests.",
+   "h": "Definition and classification",
+   "p": "Hyperthyroidism is excessive circulating T3/T4. Classified by cause: autoimmune (Graves), toxic nodular, adenoma, or iodine excess.",
    "b": [
-    "Excessive production of thyroid hormones (T3 and T4).",
-    "Leads to an accelerated metabolic state.",
-    "Second most prevalent endocrine disorder."
+    "Excess T3/T4 accelerates basal metabolic rate",
+    "Graves: diffuse goiter, eye signs",
+    "Toxic nodular: multiple autonomous nodules",
+    "Adenoma: single hormone‑secreting nodule",
+    "Iodine excess: precipitates hyperthyroidism"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is typically assessed by the degree of clinical signs and symptoms, and the level of thyroid hormone elevation. There isn't a formal staging system, but it can range from mild, subclinical disease to severe, life-threatening thyrotoxicosis.",
+   "h": "Epidemiology",
+   "p": "In East Africa, hyperthyroidism affects 1–2% of adults, with higher prevalence in women and urban areas.",
    "b": [
-    "Mild: Subtle symptoms, minimal biochemical abnormalities.",
-    "Moderate: Noticeable symptoms, moderate biochemical abnormalities.",
-    "Severe: Overt symptoms, significant biochemical abnormalities, risk of complications."
+    "Women 3:1 ratio",
+    "Peak age 30–50 years",
+    "Urban centers higher due to iodine deficiency correction",
+    "Toxic nodular more common than Graves in rural settings",
+    "Incidence 0.5–1 per 1000 per year"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The most common cause is autoimmune Graves' disease, where antibodies stimulate the thyroid. Other causes include toxic multinodular goiter, thyroid adenoma, and less commonly, TSH-secreting pituitary adenomas or ectopic thyroid tissue (e.g., struma ovarii).",
+   "h": "Normal hormone and metabolic control",
+   "p": "The hypothalamic–pituitary–thyroid axis regulates thyroid hormones via negative feedback.",
    "b": [
-    "Graves' disease (autoimmune, TSH receptor-stimulating antibodies).",
-    "Toxic multinodular goiter (multiple nodules producing excess hormone).",
-    "Thyroid adenoma (benign tumor secreting excess hormone).",
-    "TSH-secreting pituitary adenoma (rare).",
-    "Struma ovarii (thyroid tissue in an ovarian teratoma)."
+    "TRH from hypothalamus stimulates pituitary TSH",
+    "TSH stimulates thyroid hormone synthesis",
+    "Free T4/T3 inhibit TRH and TSH secretion",
+    "Peripheral conversion of T4 to T3 by deiodinases",
+    "T3 binds nuclear receptors to regulate metabolism"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often experience unintentional weight loss despite increased appetite, rapid or irregular heartbeat (palpitations), anxiety, tremors (especially in the hands), heat intolerance, increased sweating, and changes in bowel habits.",
+   "h": "Aetiology and risk factors",
+   "p": "Hyperthyroidism arises from autoimmune stimulation, autonomous nodules, or excess iodine. Risk factors vary by cause.",
    "b": [
-    "Weight loss.",
-    "Tachycardia and palpitations.",
-    "Heat intolerance and increased sweating.",
-    "Tremors.",
-    "Anxiety and irritability.",
-    "Goiter (enlarged thyroid) may be present.",
-    "Eye signs (exophthalmos) in Graves' disease."
+    "Graves: female, age 20–40, family history, smoking",
+    "Toxic nodular: older age, iodine deficiency, radiation exposure",
+    "Adenoma: sporadic, possible genetic predisposition",
+    "Iodine excess: sudden increase in iodine intake",
+    "Autoimmune thyroiditis can precede hyperthyroidism"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathogenesis: how it develops",
+   "p": "Excess thyroid hormone production follows an autoimmune trigger or autonomous nodules, leading to systemic hypermetabolism and specific clinical signs.",
+   "b": [
+    "Autoimmune antibodies (TSI) bind TSH receptors, mimicking TSH, stimulating hormone synthesis and release.",
+    "Autonomous nodules produce T3/T4 independent of TSH, raising serum hormone levels.",
+    "Elevated hormones increase basal metabolic rate, causing weight loss, heat intolerance, and tachycardia.",
+    "High metabolic demand raises cardiac output, producing tremor and palpitations.",
+    "Increased sympathetic tone manifests as anxiety, sweating, and ocular proptosis in Graves’ disease."
+   ],
    "t": [
     {
-     "a": "Thyroid Function Tests (TFTs): TSH, Free T4, Free T3",
-     "b": "To assess thyroid hormone levels and TSH suppression. Low TSH with elevated Free T4 and/or Free T3 confirms hyperthyroidism."
-    },
-    {
-     "a": "Thyroid antibodies (TRAb, TPOAb, TgAb)",
-     "b": "To help diagnose autoimmune causes like Graves' disease. Positive antibodies support an autoimmune etiology."
-    },
-    {
-     "a": "Thyroid Ultrasound",
-     "b": "To evaluate thyroid size, nodularity, and blood flow. Can help differentiate causes and assess for nodules."
-    },
-    {
-     "a": "Radioactive Iodine Uptake (RAIU) and Scan",
-     "b": "To assess thyroid gland activity and distribution of iodine uptake. High, diffuse uptake suggests Graves'; patchy uptake suggests multinodular goiter."
+     "a": "TSH, free T4, free T3",
+     "b": "TSH suppressed, free T4/T3 elevated indicates hyperthyroidism; confirms hormone excess."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Thyroid storm is a life-threatening emergency characterized by severe hypermetabolism, fever, and altered mental status. Other complications include atrial fibrillation, heart failure, osteoporosis, and ophthalmopathy.",
+   "h": "Pathology and organ changes",
+   "p": "Thyroid gland shows diffuse hyperplasia or nodular growth; systemic effects include cardiac hypertrophy and ocular tissue remodeling.",
    "b": [
-    "Thyroid storm (fever, delirium, severe tachycardia, heart failure).",
-    "Atrial fibrillation.",
-    "Heart failure.",
-    "Osteoporosis.",
-    "Ophthalmopathy (eye changes, especially in Graves' disease)."
+    "Diffuse goiter with enlarged, soft thyroid in Graves’ disease.",
+    "Toxic multinodular goiter presents as multiple firm nodules with normal surrounding tissue.",
+    "Histology: follicular cells enlarged, colloid decreased, increased vascularity.",
+    "Cardiac: left ventricular hypertrophy, atrial enlargement, increased contractility.",
+    "Ocular: extraocular muscle enlargement, retrobulbar inflammation, proptosis."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment aims to reduce thyroid hormone production and alleviate symptoms. Options include antithyroid medications, radioactive iodine therapy, and surgery. Beta-blockers are used for symptomatic relief.",
+   "h": "Clinical features",
+   "p": "Patients exhibit classic hypermetabolic symptoms, cardiovascular signs, and, in Graves’ disease, eye involvement.",
    "b": [
-    "Antithyroid drugs (e.g., carbimazole, propylthiouracil) reduce hormone synthesis.",
-    "Radioactive iodine therapy ablates thyroid tissue.",
-    "Surgery (thyroidectomy) removes the thyroid gland.",
-    "Beta-blockers (e.g., propranolol) control symptoms like tachycardia and tremor.",
-    "Treat the underlying cause (e.g., immunosuppression for Graves')."
+    "Weight loss despite normal appetite, heat intolerance, and excessive sweating.",
+    "Tachycardia, palpitations, and tremor, often with atrial fibrillation risk.",
+    "Exophthalmos, lid lag, and diplopia in autoimmune hyperthyroidism.",
+    "Diarrhoea, increased bowel sounds, and menstrual irregularity.",
+    "Psychomotor agitation, anxiety, and insomnia are common."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of thyroid function tests is crucial to ensure treatment efficacy and prevent recurrence or complications. Long-term follow-up is necessary, especially after radioactive iodine therapy or surgery.",
+   "h": "History and examination",
+   "p": "History focuses on symptom onset, eye changes, and family history; examination checks thyroid size, eye signs, and cardiovascular status.",
    "b": [
-    "Regular TFT monitoring to adjust treatment.",
-    "Monitor for signs of hypothyroidism post-treatment.",
-    "Annual checks for complications like osteoporosis and eye disease.",
-    "Patient education on adherence and recognizing relapse."
+    "Ask about rapid weight loss, heat intolerance, palpitations, and eye discomfort.",
+    "Inspect for diffuse goiter, tremor, and ocular proptosis or lid lag.",
+    "Palpate thyroid for nodularity, firmness, and bruit.",
+    "Check heart rate, rhythm, and blood pressure; look for atrial fibrillation.",
+    "Examine eyes for exophthalmos, conjunctival injection, and extraocular movement restriction."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Symptoms can mimic other conditions like anxiety disorders, mania, and other causes of weight loss or tachycardia. Conditions causing goiter can also be confused.",
+   "h": "Investigations and how to read them",
+   "p": "Investigations confirm excess thyroid hormone and identify the cause. They guide treatment choice and detect complications.",
    "b": [
-    "Anxiety disorders.",
-    "Mania (bipolar disorder).",
-    "Pheochromocytoma (causes episodic hypertension, tachycardia).",
-    "Other causes of weight loss (e.g., malignancy, malabsorption).",
-    "Hypercalcemia."
+    "TSH low, free T4/T3 high confirms hyperthyroidism",
+    "TSI positive indicates Graves’ disease",
+    "Thyroid ultrasound shows diffuse goitre or nodules",
+    "Radioactive iodine uptake low in Graves, high in toxic nodules",
+    "Echocardiogram detects atrial fibrillation or LV dysfunction"
+   ],
+   "t": [
+    {
+     "a": "TSH",
+     "b": "Low indicates hyperthyroidism; normal or high suggests other causes"
+    },
+    {
+     "a": "Free T4/T3",
+     "b": "Elevated confirms excess hormone production"
+    },
+    {
+     "a": "TSI",
+     "b": "Positive identifies Graves’ disease; negative suggests nodular disease"
+    },
+    {
+     "a": "Radioactive iodine uptake",
+     "b": "Low uptake (<5%) in Graves; high (>20%) in toxic nodules"
+    },
+    {
+     "a": "Thyroid ultrasound",
+     "b": "Shows diffuse enlargement in Graves, discrete nodules in toxic adenoma"
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "TSH can be suppressed in non-thyroidal illness, making it appear as hyperthyroidism. Some medications can affect thyroid function tests. Transient hyperthyroidism can occur, especially in pregnancy or post-thyroiditis.",
+   "h": "Differential diagnosis",
+   "p": "Differentiate hyperthyroidism from other causes of tachycardia and weight loss.",
    "b": [
-    "Non-thyroidal illness can suppress TSH.",
-    "Certain medications (e.g., lithium, amiodarone) can affect thyroid function.",
-    "Subclinical hyperthyroidism may have minimal symptoms.",
-    "Pregnancy can cause transient hyperthyroidism.",
-    "Iodine load can transiently increase thyroid hormone production."
+    "Graves’ disease – autoimmune, diffuse goitre, eye signs",
+    "Toxic multinodular goiter – multiple autonomous nodules",
+    "Thyroid adenoma – single autonomous nodule",
+    "Excess iodine intake – transient hyperthyroidism",
+    "Thyroiditis – transient hormone release, low uptake"
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Assess risk of thyroid storm and cardiovascular complications to prioritise treatment.",
+   "b": [
+    "Thyroid storm – fever, delirium, tachycardia, hypotension, precipitated by infection or surgery",
+    "High heart rate >140/min or atrial fibrillation indicates severe cardiac strain",
+    "Large goitre >5 cm or compressive symptoms = high surgical risk",
+    "TSI >10 IU/L correlates with severe eye disease",
+    "Pregnancy stage dictates urgency of treatment"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Treat with antithyroid drugs first, then definitive therapy, while monitoring for complications.",
+   "b": [
+    "Start carbimazole 20–30 mg/day; titrate to control symptoms",
+    "Recheck free T4 after 4–6 weeks; adjust dose",
+    "Plan definitive therapy: radioiodine 5–15 mCi or surgery if large goitre or suspicion of cancer",
+    "Monitor for hypothyroidism; replace levothyroxine if needed"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antithyroid drugs block hormone synthesis, beta‑blockers reduce adrenergic symptoms, and iodine suppresses release. Each has specific monitoring.",
+   "b": [
+    "Methimazole: inhibits thyroid peroxidase, absorbed orally, half‑life 6–8 h, metabolised by liver, excreted renal; monitor liver enzymes and blood counts",
+    "Propylthiouracil: similar mechanism, longer half‑life 24 h, higher hepatotoxic risk; monitor liver function",
+    "Beta‑blockers (propranolol): block β‑adrenergic receptors, oral, metabolised hepatic, excreted renal; monitor heart rate and blood pressure",
+    "Iodine (potassium iodide): blocks hormone release via Wolff‑Chaikoff effect, short half‑life, avoid in pregnancy unless indicated; monitor thyroid function",
+    "Glucocorticoids (hydrocortisone): reduce peripheral conversion of T4 to T3, used in thyroid storm; monitor glucose and infection risk"
+   ],
+   "t": [
+    {
+     "a": "TSH",
+     "b": "Low or undetectable indicates hyperthyroidism; normal range 0.4–4.0 mIU/L"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Untreated hyperthyroidism can precipitate life‑threatening crises and cardiovascular events. Early recognition is vital.",
+   "b": [
+    "Thyroid storm: fever, delirium, atrial fibrillation, hypotension; requires urgent ICU care",
+    "Atrial fibrillation: palpitations, dyspnoea, risk of embolism; treat with rate control and anticoagulation",
+    "Heart failure: tachycardia, fluid overload; monitor ejection fraction",
+    "Hypertensive crisis: sudden BP rise; treat with beta‑blockers",
+    "Exophthalmos progression: visual loss; refer to ophthalmology",
+    "Severe weight loss and osteoporosis: long‑term bone loss; consider calcium and vitamin D"
+   ],
+   "t": [
+    {
+     "a": "ECG",
+     "b": "Detects atrial fibrillation or ventricular arrhythmia"
+    }
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Drug choice and monitoring differ in pregnancy, lactation, renal/hepatic impairment, and HIV.",
+   "b": [
+    "Pregnancy: avoid propylthiouracil in first trimester, use methimazole after 12 weeks; monitor fetal growth",
+    "Breastfeeding: methimazole safe, propylthiouracil less so; monitor infant thyroid function",
+    "Children: use methimazole, adjust dose by weight; monitor growth",
+    "Elderly: start low dose, monitor for bradycardia and hepatic function",
+    "Renal disease: dose methimazole reduction if creatinine >1.5 mg/dL; avoid propylthiouracil",
+    "HIV: antiretrovirals may interact with methimazole; monitor liver enzymes"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Regular screening in high‑risk groups and prompt treatment improve outcomes. Long‑term follow‑up prevents relapse.",
+   "b": [
+    "Primary prevention: iodine deficiency control, vaccination against viral hepatitis to reduce autoimmune triggers",
+    "Secondary prevention: early detection in family history of Graves’ disease; annual TSH in first‑degree relatives",
+    "Tertiary prevention: maintain euthyroidism with antithyroid drugs or definitive therapy; monitor for relapse",
+    "Follow‑up: TSH every 3–6 months until stable, then annually",
+    "Prognosis: most patients achieve remission with treatment; relapse common after drug withdrawal; definitive therapy offers cure"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset of severe symptoms: rapid heart rate, fever, confusion, vomiting (thyroid storm)."
+  "Sudden severe headache or vision change",
+  "Rapidly worsening palpitations or chest pain",
+  "High fever with confusion or delirium",
+  "Severe abdominal pain or vomiting",
+  "Uncontrolled tremor or agitation"
  ],
  "faq": [
   {
-   "q": "Can hyperthyroidism be cured?",
-   "a": "While hyperthyroidism can be effectively managed and put into remission, some causes like Graves' disease may require lifelong monitoring or treatment."
+   "q": "What is the most common cause of hyperthyroidism in low‑resource settings?",
+   "a": "Toxic multinodular goiter is most common, followed by Graves disease."
   },
   {
-   "q": "What is the difference between hyperthyroidism and thyrotoxicosis?",
-   "a": "Thyrotoxicosis is the clinical state of excess thyroid hormone, while hyperthyroidism specifically refers to overproduction of thyroid hormone by the thyroid gland itself."
+   "q": "How is hyperthyroidism diagnosed?",
+   "a": "Elevated free T4 with suppressed TSH; confirm with thyroid antibodies or imaging if needed."
   },
   {
-   "q": "Can hyperthyroidism affect pregnancy?",
-   "a": "Yes, hyperthyroidism in pregnancy requires careful management to prevent complications for both mother and fetus, such as preeclampsia and low birth weight."
+   "q": "Why is propylthiouracil avoided in pregnancy?",
+   "a": "It can cause fetal hypothyroidism and birth defects; methimazole is preferred."
   }
  ],
  "exam": [
-  "How would you differentiate between Graves' disease and toxic multinodular goiter based on clinical presentation and investigations?",
-  "What are the immediate life-threatening complications of hyperthyroidism, and how would you manage them?",
-  "Discuss the role of antithyroid medications versus radioactive iodine therapy in managing hyperthyroidism."
+  "What is the first step in managing a patient with suspected thyroid storm? — Stabilise airway, breathing, circulation; give beta‑blocker and iodine.",
+  "How does toxic multinodular goiter differ from Graves disease on examination? — Diffuse goiter with eye signs in Graves; nodular, no eye signs in toxic multinodular.",
+  "Why is iodine given after a beta‑blocker in thyroid storm? — Iodine blocks hormone release after beta‑blocker has slowed peripheral conversion.",
+  "What is the role of beta‑blockers in hyperthyroidism? — Reduce sympathetic symptoms and prevent arrhythmia.",
+  "When is definitive surgery indicated in toxic nodular goiter? — Recurrent hyperthyroidism despite antithyroid drugs or large goiter causing compressive symptoms.",
+  "How do you differentiate hyperthyroidism from anxiety? — Look for weight loss, tremor, tachycardia, heat intolerance, and abnormal thyroid function tests.",
+  "What is the significance of a positive TSH receptor antibody test? — Confirms Graves disease; guides treatment choice.",
+  "Why is methimazole preferred over propylthiouracil in low‑resource settings? — Lower hepatotoxicity and easier monitoring.",
+  "What are the warning signs of thyrotoxic crisis? — Fever >38°C, delirium, tachycardia >140, arrhythmia, or heart failure.",
+  "How do you monitor treatment response in hyperthyroidism? — Serial free T4 and TSH levels; clinical improvement of weight, pulse, and temperature.",
+  "What is the effect of untreated hyperthyroidism on pregnancy? — Increased miscarriage, preterm birth, and fetal growth restriction.",
+  "When can you safely discontinue antithyroid drugs? — When free T4 normal and TSH suppressed for 12 months."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28‑year‑old woman presents with heat intolerance, tremor, and a diffuse, non‑tender goitre. Which antibody is most likely elevated?",
+   "o": [
+    "TSH receptor‑blocking antibodies",
+    "TSH receptor‑stimulating antibodies",
+    "Anti‑TPO antibodies",
+    "Anti‑Tg antibodies",
+    "Anti‑TSH antibodies"
+   ],
+   "a": 1,
+   "e": "TSH receptor‑stimulating antibodies drive Graves’ disease, the common cause of hyperthyroidism. Blocking antibodies cause hypothyroidism; the others are non‑specific."
+  },
+  {
+   "q": "A patient with hyperthyroidism has a resting heart rate of 110 bpm and a 2‑mm tremor. Which investigation confirms the diagnosis?",
+   "o": [
+    "Serum TSH",
+    "Serum free T4",
+    "Serum free T3",
+    "Serum TSH receptor antibodies",
+    "Serum TSH receptor‑blocking antibodies"
+   ],
+   "a": 1,
+   "e": "Low TSH and high free T4 confirm hyperthyroidism. Free T3 is less sensitive; antibodies are supportive but not diagnostic alone."
+  },
+  {
+   "q": "Which imaging modality is preferred to localise a toxic multinodular goitre in a low‑resource setting?",
+   "o": [
+    "Ultrasound with Doppler",
+    "Radioactive iodine uptake scan",
+    "CT neck",
+    "MRI neck",
+    "SPECT scan"
+   ],
+   "a": 0,
+   "e": "Ultrasound with Doppler is inexpensive, readily available, and identifies nodules and vascularity. Iodine scans are ideal but often unavailable."
+  },
+  {
+   "q": "Which of the following is a classic sign of hyperthyroidism on physical examination?",
+   "o": [
+    "Diffuse goitre with bruit",
+    "Palpable thyroid nodule",
+    "Diffuse goitre without bruit",
+    "Diffuse goitre with bruit and eye signs",
+    "Diffuse goitre with bruit and pretibial myxedema"
+   ],
+   "a": 3,
+   "e": "Diffuse goitre with bruit and eye signs (exophthalmos) is typical of Graves’ disease. Pretibial myxedema is rare and not a classic sign."
+  },
+  {
+   "q": "A patient with untreated hyperthyroidism develops fever, confusion, and tachycardia. Which term describes this emergency?",
+   "o": [
+    "Thyroid storm",
+    "Subclinical hyperthyroidism",
+    "Toxic nodular goitre",
+    "Graves’ ophthalmopathy",
+    "Hashimoto’s encephalopathy"
+   ],
+   "a": 0,
+   "e": "The acute, life‑threatening state is thyroid storm, precipitated by stress in untreated hyperthyroidism."
+  },
+  {
+   "q": "A 28‑year‑old woman in a rural clinic presents with tremor, heat intolerance, and a diffuse goitre. Examination shows exophthalmos. What is the most appropriate first‑line antithyroid drug?",
+   "o": [
+    "Propylthiouracil",
+    "Methimazole",
+    "Carbimazole",
+    "Thiamazole",
+    "Iodine"
+   ],
+   "a": 1,
+   "e": "Methimazole is preferred in low‑resource settings for its once‑daily dosing and lower hepatotoxicity. Propylthiouracil is reserved for pregnancy or severe cases. The other options are either less effective or not first‑line."
+  },
+  {
+   "q": "A 45‑year‑old man with toxic multinodular goitre is admitted with a sudden rise in heart rate and fever. Which complication is most likely?",
+   "o": [
+    "Thyroid storm",
+    "Myxedema coma",
+    "Subclinical hypothyroidism",
+    "Hashimoto thyroiditis",
+    "Acute thyroiditis"
+   ],
+   "a": 0,
+   "e": "The acute hypermetabolic crisis in untreated hyperthyroidism is thyroid storm. The other conditions are unrelated or opposite states."
+  },
+  {
+   "q": "Which of the following is a contraindication to using propylthiouracil in a patient with hyperthyroidism?",
+   "o": [
+    "Pregnancy",
+    "Severe liver disease",
+    "Age over 60",
+    "History of goitre",
+    "Use of beta‑blockers"
+   ],
+   "a": 1,
+   "e": "Propylthiouracil is hepatotoxic; severe liver disease contraindicates its use. Pregnancy, age, goitre history, and beta‑blocker use are not absolute contraindications."
+  },
+  {
+   "q": "A 32‑year‑old pregnant woman with Graves disease is on methimazole. What is the safest management strategy in the first trimester?",
+   "o": [
+    "Switch to propylthiouracil",
+    "Increase methimazole dose",
+    "Add iodine supplement",
+    "Discontinue antithyroid therapy",
+    "Start beta‑blocker only"
+   ],
+   "a": 0,
+   "e": "Propylthiouracil is preferred in the first trimester due to lower teratogenic risk. Increasing dose or adding iodine is not safer; stopping therapy risks fetal hypothyroidism."
+  },
+  {
+   "q": "Which laboratory value is most useful to confirm hyperthyroidism in a low‑resource setting?",
+   "o": [
+    "Free T4 >1.5 ng/dL",
+    "TSH <0.1 mIU/L",
+    "Total T3 >200 ng/dL",
+    "TPO antibodies >100 IU/mL",
+    "TRAb >1.0 IU/L"
+   ],
+   "a": 1,
+   "e": "A suppressed TSH (<0.1 mIU/L) is the most reliable and inexpensive test to confirm hyperthyroidism. Free T4 is useful but requires more resources."
+  },
+  {
+   "q": "A patient with hyperthyroidism develops severe abdominal pain and vomiting after starting antithyroid therapy. What is the most likely adverse effect?",
+   "o": [
+    "Acute cholangitis",
+    "Acute pancreatitis",
+    "Hepatotoxicity",
+    "Dermatologic rash",
+    "Renal failure"
+   ],
+   "a": 2,
+   "e": "Antithyroid drugs, especially propylthiouracil, can cause hepatotoxicity presenting with abdominal pain and vomiting. The other options are less common."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What laboratory finding confirms hyperthyroidism in a patient with suspected Graves' disease?",
+   "marks": 5,
+   "answer": "Elevated free T4 and suppressed TSH. The presence of thyroid‑stimulating immunoglobulins (TSI) confirms Graves' disease."
+  },
+  {
+   "q": "Which clinical sign is characteristic of hyperthyroidism and can be observed on physical examination?",
+   "marks": 5,
+   "answer": "Tachycardia with a heart rate >100 bpm, often with atrial fibrillation in older patients."
+  },
+  {
+   "q": "What is the first‑line treatment for a patient with thyrotoxicosis in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Thyroid‑suppressing antithyroid drug, such as carbimazole or propylthiouracil, started at a therapeutic dose."
+  },
+  {
+   "q": "Name a complication that can arise if hyperthyroidism is left untreated.",
+   "marks": 5,
+   "answer": "Thyroid storm, a life‑threatening hypermetabolic crisis precipitated by stress or infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathophysiology, clinical features, investigations, management and complications of hyperthyroidism in a low‑resource East African hospital.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Hyperthyroidism results from excess production of T3 and T4, usually due to autoimmune stimulation of the TSH receptor (Graves’ disease) or autonomous nodular activity (toxic multinodular goiter). The excess hormones increase basal metabolic rate, stimulate catecholamine sensitivity and enhance protein catabolism. **Clinical features (5 marks)** Patients present with weight loss, heat intolerance, tremor, tachycardia, palpitations, anxiety, and menstrual irregularity. A diffuse goiter may be present; exophthalmos is characteristic of Graves’ disease. In severe cases, atrial fibrillation and heart failure may occur. **Investigations (5 marks)** Baseline tests include a complete blood count, electrolytes, liver enzymes, and renal function. Thyroid function tests show suppressed TSH and elevated free T4 (and often free T3). In suspected Graves’ disease, a TSH‑receptor antibody assay confirms the diagnosis. Ultrasound may identify nodules in toxic multinodular goiter. **Management (5 marks)** First‑line therapy is a thionamide (carbimazole or propylthiouracil) to inhibit hormone synthesis. In low‑resource settings, carbimazole is preferred due to safety. Beta‑blockers (e.g., propranolol) control adrenergic symptoms. Definitive treatment options include radioiodine ablation or surgery, but availability may be limited. Patients should be monitored for agranulocytosis and liver dysfunction. **Complications (5 marks)** Untreated hyperthyroidism can lead to thyroid storm, characterized by hyperpyrexia, delirium, and multiorgan failure. Chronic disease may cause atrial fibrillation, heart failure, osteoporosis, and myopathy. Early recognition and treatment prevent these severe outcomes."
+  }
  ],
  "related": [
-  "Graves' disease",
   "Thyroid storm",
-  "Thyroid function tests",
-  "Goiter",
-  "Hypothyroidism",
-  "Thyroid nodules",
-  "Endocrine disorders"
+  "Toxic multinodular goiter",
+  "Graves disease",
+  "Thyroid adenoma",
+  "Antithyroid drug toxicity",
+  "Beta‑blocker therapy",
+  "Thyroid hormone synthesis",
+  "Thyroid imaging"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "b": [
-     "Key history questions include: onset and progression of symptoms, unintentional weight loss despite increased appetite, palpitations or awareness of heart rhythm, heat intolerance, increased sweating, changes in bowel habit (diarrhoea), tremor, anxiety, sleep disturbance, menstrual irregularities, and eye symptoms (dryness, double vision, proptosis).",
-     "Ask about previous thyroid disease, family history of thyroid or autoimmune disease, and medications (including herbal remedies) that could affect thyroid function or mimic symptoms.",
-     "In older adults, consider 'apathetic hyperthyroidism' with features like fatigue, weight loss, and atrial fibrillation, with less prominent anxiety or tremor."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Observe for goitre (enlarged thyroid gland), exophthalmos (protruding eyes), lid lag, and stare. A goitre may be diffuse or nodular. Exophthalmos is best assessed by looking at the patient from the side. Lid lag is seen when the patient looks down; the upper eyelid lags behind the globe."
-     },
-     {
-      "a": "Palpation of Thyroid Gland",
-      "b": "Gently palpate the thyroid gland from behind the patient. Assess for size, consistency (smooth, nodular), tenderness, and any discrete nodules. A diffuse enlargement or a single nodule can be felt. Tenderness may suggest thyroiditis."
-     },
-     {
-      "a": "Auscultation of Thyroid Gland",
-      "b": "Listen over the thyroid gland with a stethoscope. A bruit (a rushing sound) may be heard, indicating increased vascularity, common in Graves' disease."
-     },
-     {
-      "a": "Cardiovascular Examination",
-      "b": "Assess pulse rate and rhythm (tachycardia, atrial fibrillation are common). Listen for murmurs. Check for peripheral oedema."
-     },
-     {
-      "a": "Neurological Examination",
-      "b": "Assess for fine tremor by asking the patient to hold out their hands with wrists extended. Observe for rapid, jerky eye movements (nystagmus). Assess reflexes; hyperactive reflexes are typical."
-     },
-     {
-      "a": "Skin and Extremities",
-      "b": "Observe for warm, moist skin. Look for pretibial myxoedema (thickening of the skin on the shins, typically in Graves' disease) and onycholysis (Plummer's nails - separation of the nail from the nail bed)."
-     },
-     {
-      "a": "Eye Examination",
-      "b": "Assess for proptosis, chemosis (conjunctival swelling), ophthalmoplegia (restricted eye movements), and optic nerve involvement (visual acuity, colour vision). A bedside test cannot quantify the severity of ophthalmopathy or definitively diagnose its cause."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "t": [
-     {
-      "a": "Free T4 (Thyroxine) and Free T3 (Triiodothyronine)",
-      "b": "Elevated levels confirm hyperthyroidism. Free T4 is usually elevated first and to a greater extent than T3. In T3 toxicosis, only T3 is elevated. If unavailable, total T4/T3 can be used, but are affected by binding proteins."
-     },
-     {
-      "a": "Radioactive Iodine Uptake (RAIU) and Scan",
-      "b": "Assesses thyroid gland activity and distribution. High diffuse uptake (>20%) suggests Graves' disease. Focal high uptake in a single nodule suggests a toxic adenoma. Multiple hot nodules suggest toxic multinodular goitre. Low uptake suggests thyroiditis or exogenous thyroid hormone intake."
-     },
-     {
-      "a": "Thyroid Ultrasound",
-      "b": "Assesses gland size, nodularity, and vascularity. Can help differentiate causes (diffuse changes in Graves', discrete nodules in toxic multinodular goitre or adenoma). Doppler ultrasound shows increased vascularity in Graves'."
-     },
-     {
-      "a": "Electrolytes, Urea, Creatinine",
-      "b": "Assess for dehydration, electrolyte imbalances (especially potassium, magnesium), and renal function, which can affect drug metabolism and RAI excretion."
-     },
-     {
-      "a": "Liver Function Tests (LFTs)",
-      "b": "Baseline assessment before starting antithyroid drugs (especially carbimazole/methimazole) and to monitor for drug-induced hepatotoxicity. Monitor ALT/AST at baseline and if symptoms of hepatotoxicity occur; discontinue if ALT >3× upper limit with symptoms."
-     },
-     {
-      "a": "Complete Blood Count (CBC)",
-      "b": "Baseline assessment before starting antithyroid drugs. Routine monthly monitoring for agranulocytosis is not recommended; advise patients to report symptoms of infection (e.g., fever, sore throat); check CBC if symptoms occur."
-     },
-     {
-      "a": "ECG",
-      "b": "Assess for atrial fibrillation, tachycardia, and other arrhythmias. Essential for baseline cardiovascular assessment, especially in the elderly or those with known heart disease."
-     },
-     {
-      "a": "What to do when tests are unavailable",
-      "b": "In low-resource settings where RAIU and scans are unavailable, diagnosis relies heavily on clinical assessment and TSH/FT4/FT3 levels. TRAb can be very helpful if available. Ultrasound is often accessible and useful. Management decisions may be guided by clinical suspicion and response to empirical treatment."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "b": [
-     "Diagnosis is based on clinical symptoms and biochemical confirmation of suppressed TSH with elevated free T4 and/or free T3.",
-     "Graves' disease is diagnosed by suppressed TSH, elevated thyroid hormones, and positive TRAb antibodies. A diffuse uptake >20% on RAIU scan also supports Graves' disease.",
-     "Toxic multinodular goitre is diagnosed by suppressed TSH, elevated thyroid hormones, and a scan showing multiple discrete areas of increased iodine uptake ('hot' nodules).",
-     "A toxic adenoma is diagnosed by suppressed TSH, elevated thyroid hormones, and a scan showing a single 'hot' nodule with suppressed uptake in the surrounding gland.",
-     "Subacute thyroiditis is characterized by a painful, enlarged thyroid gland, low uptake on RAIU scan, elevated ESR, and transient hyperthyroidism due to release of preformed hormone, followed by transient hypothyroidism.",
-     "Painless (lymphocytic) thyroiditis is similar to subacute but without gland tenderness; it also involves transient hyperthyroidism from hormone release, followed by hypothyroidism. Uptake is low.",
-     "Severity is assessed clinically by the presence and intensity of symptoms and signs (e.g., heart rate, tremor, weight loss, goitre size, ophthalmopathy). Biochemical severity is indicated by the degree of T4/T3 elevation.",
-     "Thyroid storm is a clinical diagnosis based on the Burch-Wartofsky score, integrating clinical features like fever, altered mental status, cardiovascular dysfunction, and gastrointestinal/hepatic dysfunction, not solely on TSH and FT4 thresholds."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look-alike conditions",
-    "t": [
-     {
-      "a": "Anxiety Disorder",
-      "b": "Points to it: Tremor, palpitations, anxiety, weight loss, increased sweating. How to separate: Tachycardia is usually not as pronounced or sustained. No goitre or eye signs. TSH and FT4/FT3 are normal. Bedside tests cannot differentiate."
-     },
-     {
-      "a": "Phaeochromocytoma",
-      "b": "Points to it: Palpitations, tremor, anxiety, sweating, weight loss, hypertension. How to separate: Paroxysmal symptoms are typical. TSH and FT4/FT3 are normal. Catecholamine levels are elevated. Bedside tests cannot differentiate."
-     },
-     {
-      "a": "Malignancy (e.g., lymphoma, carcinoid)",
-      "b": "Points to it: Weight loss, fatigue, sometimes fever. How to separate: Other specific symptoms of malignancy are usually present. TSH and FT4/FT3 are normal. Specific tumour markers and imaging are diagnostic."
-     },
-     {
-      "a": "Medication side effects (e.g., stimulants, certain antidepressants)",
-      "b": "Points to it: Tremor, anxiety, palpitations, insomnia, weight loss. How to separate: History of drug use. TSH and FT4/FT3 are normal. Symptoms resolve upon cessation of the offending agent. Bedside tests cannot differentiate."
-     },
-     {
-      "a": "Pregnancy (early, with hyperemesis)",
-      "b": "Points to it: Nausea, vomiting, weight loss, sometimes mild tachycardia. How to separate: Positive pregnancy test. TSH may be suppressed due to hCG, but FT4/FT3 are usually normal or only mildly elevated. Gestational trophoblastic disease (molar pregnancy) can cause significant hyperthyroidism."
-     },
-     {
-      "a": "Painless Thyroiditis",
-      "b": "Points to it: Hyperthyroid symptoms, often post-partum. How to separate: Gland is non-tender. RAIU uptake is low. ESR may be normal or mildly elevated. Transient hyperthyroidism, often followed by hypothyroidism. Bedside tests cannot differentiate from Graves' initially."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "b": [
-     "Initial management focuses on symptom control and blocking hormone synthesis/release.",
-     "Antithyroid drugs are the first-line treatment for most hyperthyroid patients, especially in low-resource settings.",
-     "Radioactive iodine (RAI) therapy is an effective definitive treatment but requires specialized facilities and careful patient selection.",
-     "Surgery is an option for specific cases, such as large goiters causing compressive symptoms or when malignancy is suspected.",
-     "Monitoring is crucial to assess treatment efficacy, detect recurrence, and manage complications.",
-     "Escalation and referral are necessary for severe disease, thyroid storm, or treatment failure."
-    ],
-    "t": [
-     {
-      "a": "Symptom Control",
-      "b": "Beta-blockers (e.g., propranolol) are used to rapidly reduce adrenergic symptoms like tremor, tachycardia, and anxiety. Avoid in severe asthma or COPD. If beta-blockers are contraindicated, consider calcium channel blockers or short-acting benzodiazepines for anxiety."
-     },
-     {
-      "a": "Antithyroid Drugs",
-      "b": "Thionamides (Carbimazole, Propylthiouracil - PTU) are the mainstay. They inhibit thyroid hormone synthesis. PTU is preferred in the first trimester of pregnancy and thyroid storm due to a lower risk of teratogenicity and potential for blocking peripheral conversion of T4 to T3. Monitor for agranulocytosis and hepatotox"
-     },
-     {
-      "a": "Iodine Therapy",
-      "b": "Potassium iodide (Lugol's iodine) or saturated solution of potassium iodide (SSKI) can be used short-term (e.g., 7-10 days) before surgery or RAI to reduce thyroid vascularity and hormone release. It is not a primary treatment for chronic hyperthyroidism. Avoid in subacute thyroiditis as it can worsen inflammation."
-     },
-     {
-      "a": "Radioactive Iodine (RAI) Therapy",
-      "b": "Administered orally. It ablates thyroid tissue. Generally NOT preferred in low-resource settings due to the need for specialized facilities, radiation safety, and follow-up, making surgery or long-term antithyroid drugs more practical alternatives. Contraindicated in pregnancy and lactation. Requires careful dose calcu"
-     },
-     {
-      "a": "Surgery (Thyroidectomy)",
-      "b": "Indicated for large goiters causing compressive symptoms, suspected malignancy, or when definitive treatment is required rapidly and RAI is not feasible or desired. Requires experienced surgical team. Post-operative monitoring for hypocalcemia and recurrent laryngeal nerve injury is essential."
-     },
-     {
-      "a": "Monitoring",
-      "b": "TSH and free T4 levels are monitored regularly (e.g., 4-8 weeks after starting treatment, then every 3-6 months). Aim for euthyroidism (normal TSH and free T4). Initiate levothyroxine if TSH >10 mIU/L or symptoms of hypothyroidism appear, or if TSH >4 mIU/L in specific situations like post-RAI or post-thyroidectomy. Mo"
-     },
-     {
-      "a": "Escalation and Referral",
-      "b": "Refer to endocrinology or surgery for persistent or severe hyperthyroidism, suspected thyroid storm, or when definitive treatment options are being considered. Thyroid storm is a clinical diagnosis based on the Burch-Wartofsky score, integrating clinical features like fever, altered mental status, and cardiovascular dy"
-     }
-    ]
-   },
-   {
-    "h": "Drug effects and what to do",
-    "b": [
-     "Thionamides (Carbimazole, PTU) can cause agranulocytosis, a potentially life-threatening condition.",
-     "Hepatotoxicity is a serious adverse effect of thionamides, requiring vigilant monitoring.",
-     "Beta-blockers can precipitate bronchospasm in susceptible individuals.",
-     "Iodine preparations can paradoxically worsen hyperthyroidism or cause hypothyroidism.",
-     "Antithyroid drugs can interact with other medications, requiring careful consideration."
-    ],
-    "t": [
-     {
-      "a": "Agranulocytosis (Thionamides)",
-      "b": "Rare but serious. Characterized by severe neutropenia. Advise patients to report symptoms of infection (e.g., fever, sore throat, mouth ulcers). Check CBC immediately if symptoms occur. Discontinue drug and manage with supportive care and potentially G-CSF. Routine monthly CBC monitoring is not recommended due to rarit"
-     },
-     {
-      "a": "Hepatotoxicity (Thionamides)",
-      "b": "Can range from mild transaminitis to severe liver failure. Monitor ALT/AST at baseline and if symptoms of hepatotoxicity occur (jaundice, dark urine, abdominal pain). Discontinue drug if ALT >3× upper limit of normal with symptoms. PTU has a higher risk of severe hepatotoxicity than carbimazole."
-     },
-     {
-      "a": "Bronchospasm (Beta-blockers)",
-      "b": "Non-selective beta-blockers like propranolol can cause bronchoconstriction in patients with asthma or COPD. Use with extreme caution or avoid. If beta-blockers are strictly contraindicated, consider calcium channel blockers (e.g., diltiazem) for symptom control, though they are less effective for tremor."
-     },
-     {
-      "a": "Iodine-induced Hyperthyroidism/Hypothyroidism",
-      "b": "Iodine load can exacerbate hyperthyroidism in some individuals (Jod-Basedow phenomenon) or induce hypothyroidism (Wolff-Chaikoff effect), particularly in those with underlying thyroid disease. Generally used short-term before surgery or RAI, not as chronic treatment."
-     },
-     {
-      "a": "Drug Interactions",
-      "b": "Antithyroid drugs can affect the metabolism of other drugs. For example, PTU can increase the effect of warfarin. Interactions with antiretroviral drugs in HIV patients need consideration. Monitor INR closely if warfarin is used concurrently."
-     }
-    ]
-   },
-   {
-    "h": "Complications and when to escalate",
-    "b": [
-     "Thyroid storm is a life-threatening emergency requiring immediate intervention.",
-     "Cardiac complications, including atrial fibrillation and heart failure, are common and serious.",
-     "Osteoporosis can develop due to prolonged hyperthyroidism.",
-     "Ophthalmopathy, particularly in Graves' disease, can lead to vision loss.",
-     "Severe hyperthyroidism or treatment failure necessitates escalation of care."
-    ],
-    "t": [
-     {
-      "a": "Thyroid Storm",
-      "b": "A clinical diagnosis based on the Burch-Wartofsky score, integrating severe hypermetabolism, fever, and altered mental status. Characterized by fever (>38.5°C), tachycardia (often >140 bpm), altered consciousness (delirium, coma), and gastrointestinal symptoms. Requires aggressive management with beta-blockers, thionam"
-     },
-     {
-      "a": "Cardiac Complications",
-      "b": "Atrial fibrillation is common, especially in older patients, and increases stroke risk. CHA2DS2-VASc score ≥2 (or ≥1 in men and ≥2 in women, depending on specific guideline) indicates need for anticoagulation. High-output heart failure can occur. Management involves rate control (beta-blockers, digoxin) and rhythm cont"
-     },
-     {
-      "a": "Graves' Ophthalmopathy",
-      "b": "Can cause proptosis, diplopia, and visual impairment. Severity varies. Management includes optimizing thyroid status, smoking cessation, and specific treatments like orbital radiotherapy or surgery for severe cases. Steroids may be used for active inflammation. Eye care is paramount."
-     },
-     {
-      "a": "Osteoporosis",
-      "b": "Increased bone turnover leads to reduced bone mineral density. Long-term hyperthyroidism can increase fracture risk. Management includes ensuring euthyroidism, adequate calcium and vitamin D intake, and considering bisphosphonates if bone density is significantly reduced."
-     },
-     {
-      "a": "When to Escalate/Refer",
-      "b": "Refer to endocrinology for diagnosis confirmation, management planning, and monitoring. Urgent referral is needed for suspected thyroid storm, severe cardiac arrhythmias, significant ophthalmopathy, or failure to respond to initial treatment. Surgical referral for compressive goiter or suspected malignancy."
-     }
-    ]
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "b": [
-     "Pregnancy requires careful management to balance maternal and fetal well-being.",
-     "HIV infection can alter drug metabolism and increase susceptibility to opportunistic infections.",
-     "Renal and liver impairment affect drug clearance and RAI dosimetry.",
-     "Elderly patients may present with atypical symptoms and have higher risks of cardiac complications.",
-     "Certain drugs and herbal remedies can interfere with thyroid function or treatment."
-    ],
-    "t": [
-     {
-      "a": "Pregnancy",
-      "b": "Graves' disease can occur. PTU is preferred in the first trimester, then switch to carbimazole for the remainder of pregnancy. Monitor TSH and free T4 closely. Radioactive iodine is contraindicated. Postpartum thyroiditis is a possibility. Hyperemesis gravidarum can be associated with transient hyperthyroidism, especia"
-     },
-     {
-      "a": "HIV/AIDS",
-      "b": "Consider antiretroviral interactions with antithyroid drugs; monitor for opportunistic infections. Some antiretrovirals can affect thyroid function tests. RAI safety: Avoid in pregnancy, lactation, or when rapid definitive cure is needed. Monitor for opportunistic infections."
-     },
-     {
-      "a": "Renal Failure",
-      "b": "RAI is excreted renally; use with caution and dose adjustment in eGFR <30 mL/min. Thyroid hormones and their metabolites are cleared by the kidneys. Severe renal failure may necessitate dose adjustments for certain medications and careful monitoring of thyroid function tests."
-     },
-     {
-      "a": "Liver Failure",
-      "b": "Thionamides are metabolized in the liver. Severe liver impairment may require dose adjustments or alternative treatments. Monitor ALT/AST closely. PTU has a higher risk of severe hepatotoxicity."
-     },
-     {
-      "a": "Elderly Patients",
-      "b": "May present with 'apathetic hyperthyroidism' (weight loss, fatigue, depression, atrial fibrillation) rather than classic symptoms. Higher risk of cardiac complications. Treatment decisions, especially RAI or surgery, require careful risk-benefit assessment. Lower doses of beta-blockers may be appropriate."
-     },
-     {
-      "a": "Drugs and Herbal Remedies",
-      "b": "Amiodarone can cause both hyperthyroidism (due to iodine content) and hypothyroidism. Herbal supplements containing iodine or thyroid extracts can induce thyrotoxicosis. Certain medications can interfere with thyroid function tests (e.g., biotin). Review all medications and supplements."
-     },
-     {
-      "a": "Malnutrition/Low Resource Settings",
-      "b": "Iodine deficiency can confound diagnosis. Access to investigations (TSH, FT4, RAI scan) and treatments (RAI, surgery) may be limited. Antithyroid drugs and beta-blockers are often the most accessible options. Surgical expertise may be scarce. Focus on symptomatic relief and accessible definitive treatments."
-     }
-    ]
-   },
-   {
-    "h": "Special groups",
-    "b": [
-     "Children often present with hyperactivity and growth acceleration, differing from adult presentations.",
-     "Pregnancy requires careful management to protect both mother and fetus.",
-     "Elderly individuals may have atypical presentations and increased comorbidities.",
-     "HIV-positive individuals require consideration of drug interactions and opportunistic infections.",
-     "Low-resource settings necessitate pragmatic treatment choices based on availability and safety."
-    ],
-    "t": [
-     {
-      "a": "Children",
-      "b": "Clinical manifestations include hyperactivity, behavioral problems, poor school performance, increased appetite with weight loss, heat intolerance, tremor, and goiter. Growth acceleration may be present. Laboratory evaluation includes TSH, free T4, free T3, TRAb, and sometimes RAI uptake. Management is similar to adult"
-     },
-     {
-      "a": "Pregnancy",
-      "b": "Hyperthyroidism in pregnancy, most commonly Graves' disease, requires careful management. PTU is preferred in the first trimester, then switch to carbimazole for the remainder of pregnancy. Monitor TSH and free T4 closely. Radioactive iodine is contraindicated. Postpartum thyroiditis is a possibility. Hyperemesis gravi"
-     },
-     {
-      "a": "Elderly",
-      "b": "May present with 'apathetic hyperthyroidism' (weight loss, fatigue, depression, atrial fibrillation) rather than classic symptoms. Higher risk of cardiac complications. Treatment decisions, especially RAI or surgery, require careful risk-benefit assessment. Lower doses of beta-blockers may be appropriate."
-     },
-     {
-      "a": "People with HIV",
-      "b": "Consider antiretroviral interactions with antithyroid drugs; monitor for opportunistic infections. Some antiretrovirals can affect thyroid function tests. RAI safety: Avoid in pregnancy, lactation, or when rapid definitive cure is needed. Monitor for opportunistic infections."
-     },
-     {
-      "a": "Low-resource settings",
-      "b": "RAI is generally NOT preferred in low-resource settings due to the need for specialized facilities, radiation safety, and follow-up, making surgery or long-term antithyroid drugs more practical alternatives. Access to investigations like TSH and free T4 may be limited, requiring clinical diagnosis and empirical treatme"
-     }
-    ]
-   },
-   {
-    "h": "exam",
-    "b": [
-     "A 45-year-old woman presents with palpitations, tremor, and weight loss despite increased appetite. On examination, she has a fine tremor, warm moist skin, and a diffusely enlarged, non-tender thyroid. Her TSH is suppressed, and free T4 is elevated. What is the most likely diagnosis and what initial drug class would you use to control her symptoms?",
-     "Discuss the mechanism of action of thionamide drugs in treating hyperthyroidism and outline the key adverse effects to monitor for.",
-     "A patient with Graves' disease is being treated with carbimazole. They present with a sudden onset of fever and sore throat. What is the immediate concern, and what investigations would you perform?",
-     "Explain the role of radioactive iodine therapy in managing hyperthyroidism. What are its contraindications and specific considerations in low-resource settings?",
-     "A 70-year-old man with atrial fibrillation and hyperthyroidism is being considered for definitive treatment. What are the advantages and disadvantages of radioactive iodine versus surgery in this patient?",
-     "Describe the clinical features of thyroid storm and outline the initial management steps.",
-     "How does pregnancy complicate the management of hyperthyroidism, and what are the preferred treatment strategies?",
-     "A patient with hyperthyroidism has a suppressed TSH and elevated free T4. What is the significance of a positive TRAb test in this context?",
-     "What are the potential cardiac complications of untreated hyperthyroidism, and how are they managed?",
-     "Discuss the management of Graves' ophthalmopathy, including its potential impact on vision.",
-     "A patient with hyperthyroidism is found to have elevated ALT/AST levels. What is the likely cause, and how would you manage it?",
-     "How would you approach the management of hyperthyroidism in a patient with severe renal impairment?",
-     "What are the key differences in the presentation and management of hyperthyroidism in children compared to adults?",
-     "Explain the concept of 'apathetic hyperthyroidism' and its implications for diagnosis and management in the elderly."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "TSH receptor antibodies (TRAb/TBII) >1.0 IU/L are diagnostic for Graves' disease.",
-   "Diffuse thyroid uptake >20% on isotope scan suggests Graves' disease.",
-   "Thyroid storm is a clinical diagnosis based on the Burch-Wartofsky score.",
-   "Monitor ALT/AST at baseline and if symptoms of hepatotoxicity occur; discontinue if ALT >3x upper limit with symptoms.",
-   "Advise patients to report symptoms of infection (e.g., fever, sore throat) for agranulocytosis; check CBC if symptoms occur.",
-   "Initiate levothyroxine if TSH >10 mIU/L or symptoms of hypothyroidism appear, or if TSH >4 mIU/L in specific situations (e.g., pregnancy).",
-   "Anticoagulate if CHA2DS2-VASc score ≥2 (or ≥1 in men and ≥2 in women, depending on specific guideline).",
-   "RAI dose adjustment and careful monitoring needed in eGFR <30 mL/min.",
-   "Titres of TSH receptor antibodies (TRAb/TBII) >1.0 IU/L are diagnostic for Graves' disease.",
-   "Diffuse uptake >20% on isotope scan suggests Graves' disease."
-  ],
-  "mnemonics": [],
-  "vivas": [
-   {
-    "q": "What are the key bedside findings in hyperthyroidism?",
-    "a": "Look for a warm, moist skin; fine tremor of the outstretched hands; tachycardia (rate and rhythm); goiter (size, consistency, nodules, retrosternal extension); eye signs (lid lag, lid retraction, proptosis, ophthalmoplegia); and assess for anxiety or irritability.",
-    "hot": true
-   },
-   {
-    "q": "How would you assess for a tremor in hyperthyroidism?",
-    "a": "Ask the patient to extend their hands and wrists, and place a piece of paper on their outstretched fingers. Observe for fine, rapid oscillations of the paper, indicating a tremor.",
-    "hot": true
-   },
-   {
-    "q": "What is the most common cause of hyperthyroidism in East Africa?",
-    "a": "Graves' disease is the most common cause globally and in many parts of East Africa. However, toxic multinodular goiter can also be prevalent, especially in iodine-sufficient areas.",
-    "hot": true
-   },
-   {
-    "q": "How do you differentiate Graves' disease from toxic multinodular goiter clinically?",
-    "a": "Graves' disease typically presents with a diffuse, smooth goiter, often with eye signs and pretibial myxedema. Toxic multinodular goiter usually has a nodular, irregular goiter and lacks these specific autoimmune features.",
-    "hot": true
-   },
-   {
-    "q": "What are the red flags in a patient with hyperthyroidism?",
-    "a": "Red flags include symptoms of thyroid storm (fever, delirium, severe tachycardia, heart failure), new-onset atrial fibrillation, significant weight loss, severe eye signs, or signs of thyrotoxic cardiomyopathy.",
-    "hot": true
-   },
-   {
-    "q": "What is thyroid storm and how is it diagnosed?",
-    "a": "Thyroid storm is a life-threatening exacerbation of hyperthyroidism. It is a clinical diagnosis based on the Burch-Wartofsky score, which integrates thermoregulatory, central nervous system, cardiovascular, gastrointestinal, and hepatic dysfunction."
-   },
-   {
-    "q": "How would you manage a patient with suspected thyroid storm?",
-    "a": "Immediate management involves supportive care (IV fluids, antipyretics), blocking hormone synthesis with antithyroid drugs (e.g., propylthiouracil), blocking hormone release with iodine, and controlling adrenergic symptoms with beta-blockers."
-   },
-   {
-    "q": "What are the main treatment options for hyperthyroidism?",
-    "a": "Treatment options include antithyroid drugs (methimazole, propylthiouracil), radioactive iodine (RAI) therapy, and surgery (thyroidectomy). The choice depends on the cause, severity, patient factors, and local resources."
-   },
-   {
-    "q": "What are the side effects of antithyroid drugs?",
-    "a": "Common side effects include rash, itching, and joint pain. Serious but rare side effects include agranulocytosis (fever, sore throat) and hepatotoxicity (jaundice, abdominal pain)."
-   },
-   {
-    "q": "When would you consider surgery for hyperthyroidism?",
-    "a": "Surgery is indicated for large goiters causing compressive symptoms, suspected malignancy, patients who fail or refuse other treatments, or in pregnancy when antithyroid drugs are not tolerated or effective."
-   },
-   {
-    "q": "What is the role of radioactive iodine (RAI) therapy?",
-    "a": "RAI is a definitive treatment that ablates thyroid tissue. It is effective for Graves' disease and toxic nodules but requires careful patient selection, radiation safety precautions, and can lead to hypothyroidism."
-   },
-   {
-    "q": "What are the contraindications to RAI therapy?",
-    "a": "Absolute contraindications include pregnancy and breastfeeding. Relative contraindications include severe renal impairment (requiring dose adjustment) and patients with very large goiters where significant swelling could occur."
-   },
-   {
-    "q": "How do you monitor a patient on antithyroid drugs?",
-    "a": "Monitor for clinical symptoms of hyperthyroidism and hypothyroidism. Check thyroid function tests (TSH, FT4) regularly. Advise patients to report symptoms of infection (agranulocytosis) or liver dysfunction."
-   },
-   {
-    "q": "What is apathetic hyperthyroidism?",
-    "a": "This is a variant seen in the elderly where typical hyperthyroid symptoms are blunted or absent. Patients may present with weight loss, depression, atrial fibrillation, or heart failure, with suppressed TSH and elevated thyroid hormones."
-   },
-   {
-    "q": "What is Plummer's nails?",
-    "a": "Plummer's nails refer to onycholysis (separation of the nail from the nail bed) associated with hyperthyroidism. The nail appears thickened and discolored distally.",
-    "past": true
-   },
-   {
-    "q": "A patient with hyperthyroidism has increased metabolic rate. Which cellular mechanism primarily accounts for this increase?",
-    "a": "Increased activity of the sodium-potassium ATPase pump (Na+/K+-ATPase) in cell membranes. This pump uses ATP to maintain ion gradients, and its increased activity drives higher oxygen consumption and heat production.",
-    "past": true
-   },
-   {
-    "q": "A patient presents with symptoms of hyperthyroidism, including weight loss, tremors, and rapid heart rate. Their laboratory tests show suppressed TSH and elevated free T4 and T3. This suggests a problem at which level of the hypothalamic-pituitary-thyroid axis?",
-    "a": "This indicates a primary problem at the level of the thyroid gland itself. The elevated thyroid hormones suppress the pituitary's TSH production, indicating the thyroid is autonomously overproducing hormones.",
-    "past": true
-   },
-   {
-    "q": "A 50-year-old man undergoes a technetium radioactive iodine scan for hyperthyroidism, which reveals a single hot nodule with suppression of the rest of the thyroid gland. What is the most likely diagnosis?",
-    "a": "This is a toxic adenoma (also known as a solitary toxic nodule). The single nodule is producing excess thyroid hormone, suppressing TSH and thus the activity of the rest of the normal thyroid tissue.",
-    "past": true
-   },
-   {
-    "q": "A 71-year-old man presents with apathetic hyperthyroidism, atrial fibrillation, and a solitary nodule on his thyroid scan. What is the most appropriate definitive treatment option for a solitary toxic adenoma in this patient?",
-    "a": "For a solitary toxic adenoma in an elderly patient with atrial fibrillation, definitive treatment is usually radioactive iodine (RAI) therapy or surgery (thyroidectomy) to remove the nodule and resolve the hyperthyroidism.",
-    "past": true
-   },
-   {
-    "q": "An adult patient is diagnosed with hyperthyroidism due to Graves' disease and experiences a significant hand tremor, anxiety, and palpitations. If beta-blockers are strictly contraindicated due to comorbid asthma, which alternative symptomatic treatment can be used?",
-    "a": "Calcium channel blockers, such as diltiazem or verapamil, can be used to control heart rate and reduce tremor and anxiety in patients with contraindications to beta-blockers.",
-    "past": true
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 45-year-old woman presents with palpitations, weight loss, and heat intolerance. Examination reveals a diffusely enlarged, non-tender thyroid gland and a fine tremor of her hands. Her TSH is suppressed, and free T4 is elevated. Which investigation is most specific for confirming the diagnosis of Graves' disease?",
-    "o": [
-     "Thyroid ultrasound showing a diffusely enlarged gland",
-     "TSH receptor antibodies (TRAb/TBII) >1.0 IU/L",
-     "Thyroid function tests showing suppressed TSH and elevated FT4",
-     "Radioactive iodine uptake scan showing diffuse uptake >20%"
-    ],
-    "a": 1,
-    "e": "TSH receptor antibodies (TRAb/TBII) are the most specific serological marker for autoimmune thyroid disease like Graves' disease."
-   },
-   {
-    "q": "A 60-year-old man with a history of hyperthyroidism is being treated with methimazole. He presents with a sudden onset of fever, sore throat, and mouth ulcers. Which of the following is the most likely complication?",
-    "o": [
-     "Hepatotoxicity",
-     "Rash and pruritus",
-     "Agranulocytosis",
-     "Hypothyroidism"
-    ],
-    "a": 2,
-    "e": "Fever, sore throat, and mouth ulcers are classic symptoms of agranulocytosis, a rare but serious side effect of antithyroid drugs."
-   },
-   {
-    "q": "Which of the following is a primary contraindication for radioactive iodine (RAI) therapy for hyperthyroidism?",
-    "o": [
-     "Atrial fibrillation",
-     "Severe renal impairment (eGFR <30 mL/min)",
-     "Pregnancy",
-     "Toxic multinodular goiter"
-    ],
-    "a": 2,
-    "e": "Pregnancy is an absolute contraindication for RAI therapy due to the risk of fetal thyroid damage."
-   },
-   {
-    "q": "A patient with hyperthyroidism has a goiter that is significantly compressing the trachea. Which is the most appropriate definitive management option in this scenario?",
-    "o": [
-     "Surgical thyroidectomy",
-     "Antithyroid medications",
-     "Radioactive iodine therapy",
-     "Beta-blockers for symptomatic relief"
-    ],
-    "a": 0,
-    "e": "Surgical thyroidectomy is the preferred treatment for goiters causing significant compressive symptoms."
-   },
-   {
-    "q": "A 70-year-old woman presents with apathetic hyperthyroidism, characterized by atrial fibrillation and mild weight loss, but no overt anxiety or tremor. Her TSH is suppressed, and FT4 is elevated. What is the most appropriate initial management for symptomatic control?",
-    "o": [
-     "Propylthiouracil",
-     "Methimazole",
-     "Iodine solution",
-     "Propranolol"
-    ],
-    "a": 3,
-    "e": "Beta-blockers are used to control adrenergic symptoms like tachycardia and palpitations, even in apathetic hyperthyroidism."
-   },
-   {
-    "q": "A patient with hyperthyroidism is found to have elevated ALT and AST levels. What is the recommended monitoring frequency for liver function tests if symptoms of hepatotoxicity occur?",
-    "o": [
-     "Weekly for the first month",
-     "Monthly for six months",
-     "Every three months",
-     "At baseline and if symptoms occur"
-    ],
-    "a": 3,
-    "e": "Routine monthly monitoring of LFTs is not standard; baseline and then if symptoms of hepatotoxicity arise is the recommended approach."
-   },
-   {
-    "q": "A patient with hyperthyroidism is being considered for radioactive iodine (RAI) therapy. Their eGFR is 25 mL/min. What is the most appropriate management consideration?",
-    "o": [
-     "RAI is absolutely contraindicated.",
-     "RAI can be used with dose adjustment and careful monitoring.",
-     "RAI can be used with standard dosing.",
-     "Switch to antithyroid drugs immediately."
-    ],
-    "a": 1,
-    "e": "RAI is excreted renally, so dose adjustment and careful monitoring are necessary in moderate to severe renal impairment."
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 35-year-old woman presents with a 3-month history of unintentional weight loss (5kg), palpitations, increased sweating, and anxiety. She has a noticeable bulge in her neck and finds it difficult to sleep. On examination, her pulse is 110 bpm, regular, and she has a fine tremor of her outstretched hands. Her skin is warm and moist. There is a diffusely enlarged, non-tender thyroid gland, and mild bilateral lid retraction.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis and the most specific investigation to confirm it?",
-      "a": "The most likely diagnosis is Graves' disease. The most specific investigation to confirm Graves' disease is the measurement of TSH receptor antibodies (TRAb/TBII), with titres >1.0 IU/L being diagnostic."
-     },
-     {
-      "q": "What are the immediate management steps to control her symptoms while awaiting definitive treatment?",
-      "a": "Administer beta-blockers (e.g., propranolol) to control heart rate, palpitations, and tremor. If beta-blockers are contraindicated, calcium channel blockers can be considered. Antithyroid drugs (methimazole or propylthiouracil) should be started to reduce hormone synthesis."
-     },
-     {
-      "q": "What are the potential long-term management options for this patient, and what are the key considerations for each in a low-resource setting?",
-      "a": "Options include antithyroid drugs (long-term), radioactive iodine (RAI) therapy, and surgery. In low-resource settings, long-term antithyroid drugs are often the most accessible, but require adherence and monitoring for side effects. RAI is often not preferred due to cost, availability of facilities, and radiation safety concerns. Surgery may be an option if available and indicated for large goiters or compressive symptoms."
-     }
-    ]
-   },
-   {
-    "v": "A 72-year-old man, known to have a goiter for many years, presents with increasing shortness of breath and a feeling of 'heart racing'. He has lost about 4kg in the last 2 months. He denies fever or sore throat. He has a history of hypertension and type 2 diabetes. On examination, his pulse is 120 bpm, irregularly irregular. His thyroid gland is nodular and enlarged, extending into the thoracic inlet. His skin is warm and moist, and he has a mild tremor.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis, and what is the significance of his irregular pulse?",
-      "a": "The most likely diagnosis is toxic multinodular goiter causing hyperthyroidism. The irregular pulse suggests atrial fibrillation, a common complication of hyperthyroidism, especially in the elderly."
-     },
-     {
-      "q": "What investigations would you perform to confirm the diagnosis and assess the extent of the problem?",
-      "a": "Thyroid function tests (TSH, FT4, FT3) to confirm hyperthyroidism. An ECG to confirm atrial fibrillation and assess cardiac function. A thyroid ultrasound to characterize the nodules and assess for retrosternal extension. A technetium or iodine isotope scan would show multiple 'hot' nodules."
-     },
-     {
-      "q": "Given his age, atrial fibrillation, and retrosternal goiter, what is the most appropriate definitive treatment strategy?",
-      "a": "Radioactive iodine (RAI) therapy is often the preferred definitive treatment for toxic multinodular goiter in this age group, provided there are no contraindications. Surgery (thyroidectomy) is an alternative, especially if there are concerns about retrosternal extension or malignancy, but may carry higher risks in this elderly patient."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing the cause of hyperthyroidism in subacute thyroiditis (release of preformed hormone) with increased synthesis.",
-   "Using incorrect diagnostic cut-offs for TSH receptor antibodies (TRAb/TBII) or radioactive iodine uptake.",
-   "Describing painless thyroiditis as having a 'painful gland' or vice versa.",
-   "Recommending routine monthly CBC monitoring for agranulocytosis instead of advising patients to report symptoms.",
-   "Over-monitoring liver function tests (ALT/AST) weekly for the first month of antithyroid drug therapy.",
-   "Stating that severe renal failure is an absolute contraindication for RAI, rather than a reason for dose adjustment and caution.",
-   "Assuming thyroid storm is solely a biochemical diagnosis rather than a clinical one based on scores like Burch-Wartofsky.",
-   "Not considering the practical limitations of RAI in low-resource settings, such as specialized facilities and radiation safety, making surgery or long-term medication more feasible."
-  ],
-  "exam": [
-   "What are the key bedside findings in hyperthyroidism? — Look for a warm, moist skin; fine tremor of the outstretched hands; tachycardia (rate and rhythm); goiter (size, consistency, nodules, retrosternal extension); eye signs (lid lag, lid retraction, proptosis, ophthalmoplegia); and assess for anxiety or irritability.",
-   "How would you assess for a tremor in hyperthyroidism? — Ask the patient to extend their hands and wrists, and place a piece of paper on their outstretched fingers. Observe for fine, rapid oscillations of the paper, indicating a tremor.",
-   "What is the most common cause of hyperthyroidism in East Africa? — Graves' disease is the most common cause globally and in many parts of East Africa. However, toxic multinodular goiter can also be prevalent, especially in iodine-sufficient areas.",
-   "How do you differentiate Graves' disease from toxic multinodular goiter clinically? — Graves' disease typically presents with a diffuse, smooth goiter, often with eye signs and pretibial myxedema. Toxic multinodular goiter usually has a nodular, irregular goiter and lacks these specific autoimmune features.",
-   "What are the red flags in a patient with hyperthyroidism? — Red flags include symptoms of thyroid storm (fever, delirium, severe tachycardia, heart failure), new-onset atrial fibrillation, significant weight loss, severe eye signs, or signs of thyrotoxic cardiomyopathy.",
-   "What is thyroid storm and how is it diagnosed? — Thyroid storm is a life-threatening exacerbation of hyperthyroidism. It is a clinical diagnosis based on the Burch-Wartofsky score, which integrates thermoregulatory, central nervous system, cardiovascular, gastrointestinal, and hepatic dysfunction.",
-   "How would you manage a patient with suspected thyroid storm? — Immediate management involves supportive care (IV fluids, antipyretics), blocking hormone synthesis with antithyroid drugs (e.g., propylthiouracil), blocking hormone release with iodine, and controlling adrenergic symptoms with beta-blockers.",
-   "What are the main treatment options for hyperthyroidism? — Treatment options include antithyroid drugs (methimazole, propylthiouracil), radioactive iodine (RAI) therapy, and surgery (thyroidectomy). The choice depends on the cause, severity, patient factors, and local resources.",
-   "What are the side effects of antithyroid drugs? — Common side effects include rash, itching, and joint pain. Serious but rare side effects include agranulocytosis (fever, sore throat) and hepatotoxicity (jaundice, abdominal pain).",
-   "When would you consider surgery for hyperthyroidism? — Surgery is indicated for large goiters causing compressive symptoms, suspected malignancy, patients who fail or refuse other treatments, or in pregnancy when antithyroid drugs are not tolerated or effective.",
-   "What is the role of radioactive iodine (RAI) therapy? — RAI is a definitive treatment that ablates thyroid tissue. It is effective for Graves' disease and toxic nodules but requires careful patient selection, radiation safety precautions, and can lead to hypothyroidism.",
-   "What are the contraindications to RAI therapy? — Absolute contraindications include pregnancy and breastfeeding. Relative contraindications include severe renal impairment (requiring dose adjustment) and patients with very large goiters where significant swelling could occur.",
-   "How do you monitor a patient on antithyroid drugs? — Monitor for clinical symptoms of hyperthyroidism and hypothyroidism. Check thyroid function tests (TSH, FT4) regularly. Advise patients to report symptoms of infection (agranulocytosis) or liver dysfunction.",
-   "What is apathetic hyperthyroidism? — This is a variant seen in the elderly where typical hyperthyroid symptoms are blunted or absent. Patients may present with weight loss, depression, atrial fibrillation, or heart failure, with suppressed TSH and elevated thyroid hormones."
-  ],
-  "model": "gemini-2.5-flash-lite",
-  "generatedAt": "2026-11-13",
-  "checked": "2026-11-13",
-  "trimmed": 4
- }
+ "model": "openai/gpt-oss-20b",
+ "generatedAt": "2026-12-28",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-28",
+  "fixRounds": 0,
+  "issues": []
+ },
+ "reviewed": false
 }
