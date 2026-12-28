@@ -6,6 +6,7 @@ import type { Related } from "@/components/RelatedReading";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
 import { tidyTitle } from "@/lib/examMeta";
 import { usePictures } from "@/lib/pictures";
+import { useReadNext, type About } from "@/lib/readNext";
 
 type Item = { id: string; t: string };
 
@@ -16,7 +17,8 @@ export const railGrid = "lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)] lg:gap-11 
  * The side column of an article. It follows the reader the whole way down, so there is never a blank strip:
  * the sections of this page (the current one marked), then what to read next.
  */
-export default function ArticleRail({ items, next = [], here }: { items: Item[]; next?: Related[]; here?: string }) {
+export default function ArticleRail({ items, next: linked = [], here, about }: { items: Item[]; next?: Related[]; here?: string; /** the page being read: the list is then ranked for it */ about?: About }) {
+  const next = useReadNext(about, linked);
   const spy = useScrollSpy(items.map((x) => x.id));
   const list = useRef<HTMLElement>(null);
   // a long list scrolls by itself, so the section being read is always in sight

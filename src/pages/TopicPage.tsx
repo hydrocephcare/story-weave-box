@@ -17,11 +17,12 @@ import Contents from "@/components/Contents";
 import NoteComments from "@/components/NoteComments";
 import { cleanTitle } from "@/components/NoteRow";
 import RelatedReading, { type Related } from "@/components/RelatedReading";
+import ReadingDone from "@/components/ReadingDone";
 import TopicPractice, { McqList, sortWritten, tidyMcqs, topicEssays, topicMcqs, type PracticeEssay, type PracticeMcq } from "@/components/TopicPractice";
 import OutlineLine from "@/components/OutlineLine";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { Check, ClipboardCheck, Link2, Share2, ChevronDown, ChevronRight, Info, Loader2, RefreshCw, Sparkles, X, Zap, Printer, ThumbsUp, ThumbsDown, Lock } from "lucide-react";
+import { Check, ClipboardCheck, Link2, Share2, ChevronDown, ChevronRight, Info, RefreshCw, Sparkles, X, Zap, Printer, ThumbsUp, ThumbsDown, Lock } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { aiPaused, looksLikeBot } from "@/lib/topicWriter";
 import { useAccess } from "@/lib/access";
@@ -297,23 +298,22 @@ function HelpfulVote({ slug }: { slug: string }) {
   );
 }
 
-/** Under the finished parts of a page that is still being written: what comes next. */
+/** Under the parts that are open: the headings that follow, as quiet placeholders. Readers are never told how a page is made. */
 function Coming({ headings, busy, retry }: { headings: string[]; busy: boolean; retry: () => void }) {
   if (!busy) return (
     <div className="mt-12 border-t border-border pt-6">
-      <p className="text-lg font-semibold">{headings.length ? "The rest of this page could not be written just now." : "The final check could not be finished just now."}</p>
+      <p className="text-lg font-semibold">Part of this page did not load.</p>
       <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90"><RefreshCw className="h-4 w-4" aria-hidden /> Try again</button>
     </div>
   );
   return (
-    <div className="mt-12 space-y-10" aria-label="Parts still being written">
+    <div className="mt-12 space-y-10" role="status" aria-label="Loading">
       {headings.slice(0, 4).map((h) => (
         <div key={h}>
           <h2 className="font-serif text-[1.6rem] font-bold leading-tight text-foreground/45 sm:text-[2rem]">{h}</h2>
           <div aria-hidden className="mt-4 animate-pulse space-y-3"><div className="h-4 w-full rounded bg-foreground/10" /><div className="h-4 w-11/12 rounded bg-foreground/10" /><div className="h-4 w-4/5 rounded bg-foreground/10" /></div>
         </div>
       ))}
-      {!headings.length && <p className="text-base text-muted-foreground">Adding the questions and answers.</p>}
     </div>
   );
 }
@@ -326,7 +326,7 @@ function Writing({ name }: { name: string }) {
         <section className="rounded-2xl border border-border bg-card p-4 sm:p-5" aria-label={`Quick answer about ${name}`}>
           <h2 className="font-serif text-lg font-bold">Quick answer</h2>
           <p className="mt-2 text-[15px] leading-relaxed text-foreground/85">{media.extract}</p>
-          <p className="mt-2 text-xs text-muted-foreground">A short introduction. The full page follows below.</p>
+          <p className="mt-2 text-xs text-muted-foreground">A short introduction.</p>
         </section>
       )}
       {[0, 1, 2].map((i) => (
@@ -455,7 +455,7 @@ export default function TopicPage() {
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div className="max-w-3xl">
                 <h1 className="font-serif text-2xl font-bold sm:text-3xl">{name}</h1>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">Start with the short answer and the notes below. The full page opens here by itself.</p>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Start with the short answer and the notes below.</p>
               </div>
               <button type="button" onClick={() => openAI(`Give me a quick, clinically accurate MBChB-level overview of ${name}. Explain the definition, mechanism, key clinical features, initial investigations and first-line management in concise steps.`)} className="inline-flex shrink-0 items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2.5 text-sm font-bold text-foreground hover:bg-primary/15">
                 <Sparkles className="h-4 w-4 text-primary" /> Quick Answer
@@ -477,21 +477,21 @@ export default function TopicPage() {
         )}
         {phase === "busy" && (
           <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">{name} is on its way</h1>
-            <p className="mt-2 text-sm text-muted-foreground">We are still working on this page. Come back a little later, or open it again now.</p>
+            <h1 className="font-serif text-2xl font-bold">{name} is not open just now</h1>
+            <p className="mt-2 text-sm text-muted-foreground">Please try again in a little while. These notes cover it meanwhile.</p>
             <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" /> Try again</button>
           </div>
         )}
         {phase === "rejected" && <div className="text-center"><h1 className="font-serif text-2xl font-bold">“{name}” is not on Ompath Study</h1><p className="mt-2 text-sm text-muted-foreground">We only cover medicine and health: diseases, anatomy, physiology, pathology, microbiology, pharmacology, and reproductive and public health.</p><DidYouMean query={name} className="mt-6 text-left" /><button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-primary px-4 py-2 text-sm font-bold text-primary hover:bg-primary/5">This is a medical term? Try again</button></div>}
         {(phase === "failed" || phase === "unavailable" || phase === "missing") && (
           <div className="text-center">
-            <h1 className="font-serif text-2xl font-bold">{name} is not open yet</h1>
+            <h1 className="font-serif text-2xl font-bold">{name} is not open just now</h1>
             <p className="mt-2 text-sm text-muted-foreground">Please come back a little later. The rest of the site has notes and questions for you meanwhile.</p>
             <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" /> Try again</button>
           </div>
         )}
-        {(phase === "failed" || phase === "unavailable" || phase === "missing") && <DidYouMean query={name} className="mt-8 text-left" />}
-        {(phase === "failed" || phase === "unavailable" || phase === "missing") && <NotesAbout name={name} />}
+        {(phase === "busy" || phase === "failed" || phase === "unavailable" || phase === "missing") && <DidYouMean query={name} className="mt-8 text-left" />}
+        {(phase === "busy" || phase === "failed" || phase === "unavailable" || phase === "missing") && <NotesAbout name={name} />}
         <p className="mt-6 flex justify-center gap-2"><Link to={`/search?q=${encodeURIComponent(name)}`} className="rounded-lg border border-border px-4 py-2 text-sm font-bold">Search for “{name}”</Link><Link to="/topics" className="rounded-lg border border-border px-4 py-2 text-sm font-bold">All topics</Link></p>
       </main>
     );
@@ -517,7 +517,7 @@ export default function TopicPage() {
     ...(sorted.essays.length ? [{ id: "essays", t: "Essay questions" }] : []),
     ...(sorted.shorts.length ? [{ id: "short-answers", t: "Short-answer questions" }] : []),
     ...(page?.faq?.length ? [{ id: "faq", t: "Common questions" }] : []),
-    ...(reading.length ? [{ id: "related", t: "Related reading" }] : []),
+    ...(reading.length ? [{ id: "related", t: "Read next" }] : []),
   ];
   const title = topicTitle(name, topic?.c);
   // a page that has no written overview yet, or a phrase that is not a subject, is kept out of search results until it has real content
@@ -579,7 +579,7 @@ export default function TopicPage() {
       )}
 
       <div className={cn("topic-layout mx-auto max-w-6xl px-5 pt-6 sm:pt-8", report ? "topic-report lg:grid lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-14 [&>aside]:lg:order-last" : railGrid)}>
-        <ArticleRail items={toc} next={reading} here={name} />
+        <ArticleRail items={toc} next={reading} here={name} about={{ title: name, course: subject }} />
         <div className="topic-article min-w-0">
           {isAdmin && page && (
             <div className="mb-4 flex flex-wrap items-center gap-2 rounded-xl border border-dashed border-primary/50 bg-primary/5 px-3 py-2 text-xs font-semibold">
@@ -601,12 +601,12 @@ export default function TopicPage() {
           <Contents items={toc} className="mb-10" />
           <div className="topic-content-start space-y-4">
             {writing && !coming && <Writing name={name} />}
-            {coming && <p role="status" className="flex items-start gap-2.5 border-b border-border pb-4 text-base text-muted-foreground">{writing && <Loader2 className="mt-1 h-4 w-4 shrink-0 animate-spin text-primary" aria-hidden />}{writing ? "You can start reading. The next parts are being written below, and the whole page is medically checked at the end." : "This text has not passed its final medical check yet, so confirm important points in your textbook."}</p>}
+            {coming && <p role="note" className="border-b border-border pb-4 text-base text-muted-foreground">Check doses and treatment with your textbook or national guideline before you use them.</p>}
             {!writing && !page && phase !== "rejected" && !aiPaused() && !looksLikeBot() && !topic?.sec?.length && (
               <div className="py-6">
-                <p className="font-serif text-2xl font-bold">This page is taking a moment</p>
-                <p className="mt-1 text-[16px] text-muted-foreground">Tap below to load the full write-up on {name}.</p>
-                <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" aria-hidden /> Load it now</button>
+                <p className="font-serif text-2xl font-bold">Open the full notes</p>
+                <p className="mt-1 text-[16px] text-muted-foreground">Everything on {name}, from the basics to treatment.</p>
+                <button type="button" onClick={retry} className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground"><RefreshCw className="h-4 w-4" aria-hidden /> Open</button>
               </div>
             )}
           </div>
@@ -624,10 +624,10 @@ export default function TopicPage() {
             )}
             {view === "deep" && page && <DeepView slug={slug} name={name} deep={deep} canRead={canRead} />}
 
-            {page?.unchecked && view !== "deep" && <p role="note" className="mb-8 border-l-[3px] border-amber-500 pl-4 text-[17px] leading-relaxed text-foreground/85"><b>Awaiting its second check.</b> This page is complete enough to study from, but confirm treatment against your national guideline.</p>}
+            {page?.unchecked && view !== "deep" && <p role="note" className="mb-8 border-l-[3px] border-amber-500 pl-4 text-[17px] leading-relaxed text-foreground/85">Check doses and treatment with your textbook or national guideline before you use them.</p>}
 
             {aiSections.map((s, i) => (
-              <div key={`${s.h}-${i}`}>
+              <div key={`${s.h}-${i}`} data-teaches>
                 <Section id={anchor(s.h)} title={s.h} first={i === 0}>
                   {s.p && <Paras text={s.p} self={slug} />}
                   {s.t && s.t.length > 0 && <TestTable rows={s.t} />}
@@ -710,7 +710,8 @@ export default function TopicPage() {
               </Section>
             )}
 
-            <RelatedReading items={reading} here={name} className="mt-16 sm:mt-20" />
+            <RelatedReading items={reading} here={name} about={{ title: name, course: subject }} className="mt-16 sm:mt-20" />
+            <ReadingDone title={name} course={subject} selector=".topic-article [data-teaches]" linked={reading} questions={practice.length} enabled={Boolean(page) && !coming} />
             {page && <HelpfulVote slug={slug} />}
             <NoteComments slug={`topic-${slug}`} title={name} />
             {page && <MyNotesBox title={name} />}

@@ -133,7 +133,7 @@ export default function FriendZone() {
     if (topic.trim().length < 2) { setErr("Type a topic first, for example “thyroid”."); return; }
     if (!nick.trim()) { setErr("Choose the name your friends will see."); return; }
     try {
-      setBusy(AI_GAMES.includes(game) ? "The AI is writing your questions. This takes a few seconds…" : "Looking through the site for questions on this topic…");
+      setBusy(AI_GAMES.includes(game) ? "Getting your questions ready…" : "Looking through the site for questions on this topic…");
       const { questions, fromSite, fromAi, note } = await buildGame(game, topic.trim(), year, game === "lightning" ? Math.max(count, 30) : count, "");
       if (questions.length < 3) { setErr(note || "I could not find enough questions on that topic. Try a broader word, for example “endocrine” instead of a very narrow term."); setBusy(""); return; }
       setBusy(`Found ${fromSite} on the site${fromAi ? ` and wrote ${fromAi} with AI` : ""}. Opening your room…`);

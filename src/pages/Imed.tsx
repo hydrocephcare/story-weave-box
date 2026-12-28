@@ -85,7 +85,7 @@ export default function Imed() {
                           </button>
                           <span className="min-w-0 flex-1">
                             {ready && t.note ? <Link to={`/notes/${t.note}`} className="font-semibold hover:text-primary">{t.name}</Link> : <span className="font-semibold text-muted-foreground">{t.name}</span>}
-                            <span className="block text-[13px] text-muted-foreground">{!ready ? "Being written" : n > 0 ? `Linked to ${n} other topic${n === 1 ? "" : "s"}` : "Note ready"}</span>
+                            <span className="block text-[13px] text-muted-foreground">{!ready ? "Coming soon" : n > 0 ? `Linked to ${n} other topic${n === 1 ? "" : "s"}` : "Note ready"}</span>
                           </span>
                         </li>
                       );

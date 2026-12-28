@@ -1,69 +1,43 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { CheckCircle2, ChevronRight, X } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 
-type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
+export type Mcq = { question: string; options: string[]; correct_answer: number; explanation?: string };
 const STOP = new Set("about after again also because before between could during every other should their there these those through under which while would with from have this that into than them what when where will your".split(" "));
 const terms = (value: string) => [...new Set(value.toLowerCase().replace(/[^a-z0-9\s-]/g, " ").split(/\s+/).filter((w) => w.length > 3 && !STOP.has(w)))].slice(0, 8);
 
-export default function ArticleCompletionQuiz({ articleId, title, category }: { articleId: string; title: string; category: string }) {
-  const [open, setOpen] = useState(false);
-  const [questions, setQuestions] = useState<Mcq[]>([]);
+/** Up to five questions on what was read: from the note's own set first, then from sets of the same course that name its subject. */
+export async function loadQuestions(articleId: string, title: string, category: string): Promise<Mcq[]> {
+  try {
+    const keys = terms(title);
+    const db = supabase as any;
+    const valid = (rows: any[]) => rows.flatMap((row) => Array.isArray(row.questions) ? row.questions : [])
+      .filter((q: any) => q?.question && Array.isArray(q.options) && q.options.length === 4
+        && Number.isInteger(q.correct_answer) && q.correct_answer >= 0 && q.correct_answer < 4);
+    const own = articleId ? await db.from("mcq_sets").select("title,questions").eq("source_reference", articleId).eq("published", true).is("deleted_at", null).limit(2) : { data: [] };
+    let found = valid(own.data ?? []);
+    if (found.length < 3 && category) {
+      const nearby = await db.from("mcq_sets").select("title,questions").eq("published", true).eq("category", category).is("deleted_at", null).limit(50);
+      const banks = nearby.data ?? [];
+      const titleMatched = banks
+        .filter((row: any) => keys.some((key) => String(row.title || "").toLowerCase().includes(key)))
+        .flatMap((row: any) => valid([row]));
+      const questionMatched = valid(banks).filter((q: Mcq) =>
+        keys.some((key) => (q.question + " " + q.options.join(" ")).toLowerCase().includes(key)));
+      found = [...found, ...titleMatched, ...questionMatched];
+    }
+    const unique = new Map<string, Mcq>();
+    for (const q of found) unique.set(q.question.trim().toLowerCase(), q);
+    return [...unique.values()].slice(0, 5);
+  } catch { return []; }
+}
+
+/** The questions, one at a time. ReadingDone opens it when a page has been read to its end. */
+export default function ArticleCompletionQuiz({ questions, open, onOpenChange: setOpen, title }: { questions: Mcq[]; open: boolean; onOpenChange: (open: boolean) => void; title: string }) {
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
-  const loadedRef = useRef(false);
-  const loadingRef = useRef(false);
-  const keys = useMemo(() => terms(title), [title]);
-
-  useEffect(() => {
-    let live = true;
-    loadedRef.current = false;
-    loadingRef.current = false;
-    setQuestions([]);
-    setIndex(0);
-    setSelected(null);
-    setOpen(false);
-    const load = async () => {
-      if (loadedRef.current || loadingRef.current) return;
-      loadingRef.current = true;
-      try {
-        const db = supabase as any;
-        const valid = (rows: any[]) => rows.flatMap((row) => Array.isArray(row.questions) ? row.questions : [])
-          .filter((q: any) => q?.question && Array.isArray(q.options) && q.options.length === 4
-            && Number.isInteger(q.correct_answer) && q.correct_answer >= 0 && q.correct_answer < 4);
-        const own = await db.from("mcq_sets").select("title,questions").eq("source_reference", articleId).eq("published", true).is("deleted_at", null).limit(2);
-        let found = valid(own.data ?? []);
-        if (found.length < 3 && category) {
-          const nearby = await db.from("mcq_sets").select("title,questions").eq("published", true).eq("category", category).is("deleted_at", null).limit(50);
-          const banks = nearby.data ?? [];
-          const titleMatched = banks
-            .filter((row: any) => keys.some((key) => String(row.title || "").toLowerCase().includes(key)))
-            .flatMap((row: any) => valid([row]));
-          const questionMatched = valid(banks).filter((q: Mcq) =>
-            keys.some((key) => (q.question + " " + q.options.join(" ")).toLowerCase().includes(key)));
-          found = [...found, ...titleMatched, ...questionMatched];
-        }
-        const unique = new Map<string, Mcq>();
-        for (const q of found) unique.set(q.question.trim().toLowerCase(), q);
-        if (live) {
-          setQuestions([...unique.values()].slice(0, 5));
-          loadedRef.current = true;
-        }
-      } catch {
-        if (live) loadedRef.current = true;
-      } finally {
-        loadingRef.current = false;
-      }
-    };
-    const onRead = (event: Event) => {
-      const detail = (event as CustomEvent<{ id?: string }>).detail;
-      if (detail?.id !== articleId) return;
-      void load().then(() => { if (live) setOpen(true); });
-    };
-    window.addEventListener("ompath:note-read", onRead);
-    return () => { live = false; window.removeEventListener("ompath:note-read", onRead); };
-  }, [articleId, category, keys]);
+  useEffect(() => { setIndex(0); setSelected(null); }, [questions]);
 
   const q = questions[index];
   return (

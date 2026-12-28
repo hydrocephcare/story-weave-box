@@ -151,7 +151,7 @@ export default function MyWeek() {
           {enough && !saved && <section>
             <h2 className="font-serif text-2xl font-bold">Your test is ready to make</h2>
             <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">It will cover: {[...topics, ...reads].slice(0, 12).join(", ")}.</p>
-            <button type="button" disabled={busy} onClick={() => void make()} className="mt-5 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90 disabled:opacity-60">{busy && <Loader2 className="h-4 w-4 animate-spin" />}{busy ? "Writing your questions" : "Make my test"}</button>
+            <button type="button" disabled={busy} onClick={() => void make()} className="mt-5 inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 font-bold text-primary-foreground hover:opacity-90 disabled:opacity-60">{busy && <Loader2 className="h-4 w-4 animate-spin" />}{busy ? "Opening your test" : "Make my test"}</button>
           </section>}
           {err && <p className="mt-3 text-sm text-destructive" role="status">{err}</p>}
 
