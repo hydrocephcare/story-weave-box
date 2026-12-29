@@ -1,141 +1,405 @@
 {
  "medical": true,
+ "clinicalScope": "Systematic collection of patient history to identify public health issues and guide prevention in community and hospital settings",
+ "title": "History Taking",
  "subject": "Public health",
- "summary": "History taking gathers the patient's story, context, and risk factors to guide diagnosis and public‑health actions. It links individual illness to community patterns and informs prevention.",
+ "summary": "Plain: Gathering patient story to find health risks and plan care. Technical: Structured interview to detect disease patterns, risks, and social factors affecting health outcomes.",
  "aka": [
-  "clinical interview",
-  "patient history"
+  "Clinical history",
+  "Patient interview"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not applicable; focuses on patient narrative"
+  },
+  {
+   "a": "Spread",
+   "b": "Not applicable; assesses individual risk factors"
+  },
+  {
+   "a": "Key test",
+   "b": "Not applicable; history guides further testing"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Not applicable; history informs prevention plans"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "History taking is the systematic collection of a patient’s past and present health information, including symptoms, exposures, and social determinants, to form a working diagnosis.",
+   "h": "Definition and scope",
+   "p": "History taking is the systematic process of collecting a patient's narrative to identify health problems, risks, and social determinants, forming the foundation for diagnosis and public health action.",
    "b": [
-    "Provides the foundation for all clinical reasoning",
-    "Links personal illness to population health trends"
+    "Identifies patient complaints and symptom chronology",
+    "Reveals social, economic, and environmental risk factors",
+    "Guides selection of appropriate investigations and interventions",
+    "Establishes baseline for monitoring disease progression",
+    "Forms basis for epidemiological data collection",
+    "Ensures culturally sensitive and age-appropriate communication"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Identify exposures and risk factors that most commonly precede the presenting problem, prioritising those prevalent in low‑resource settings.",
+   "h": "Epidemiology and burden",
+   "p": "In East Africa, history taking targets infectious diseases like malaria, TB, and HIV, plus maternal and child health issues, to track patterns and allocate resources effectively across diverse populations.",
    "b": [
-    "Infectious exposures: HIV, TB, malaria, hepatitis B",
-    "Environmental: contaminated water, indoor air pollution",
-    "Social: poverty, overcrowding, limited vaccination"
+    "Malaria and TB remain leading causes of morbidity in Kenya",
+    "HIV prevalence varies significantly across East African regions",
+    "Maternal mortality ratios differ between urban and rural settings",
+    "Neglected tropical diseases require targeted history elements",
+    "Healthcare-seeking behaviour influences reported disease frequency",
+    "Seasonal patterns affect presentation of respiratory and waterborne illnesses"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The patient’s narrative reveals symptom chronology, severity, and contextual clues such as travel, occupation, and household contacts.",
+   "h": "Determinants and risk factors",
+   "p": "Key determinants include socioeconomic status, access to healthcare, literacy, cultural practices, environmental exposures, and demographic factors like age and sex, which shape disease risk and health-seeking behaviour in resource-limited settings.",
    "b": [
-    "Onset (sudden vs gradual)",
-    "Pattern (continuous, intermittent)",
-    "Associated factors (fever, weight loss, exposures)"
+    "Low income limits access to preventive services",
+    "Poor housing increases exposure to vectors and pathogens",
+    "Traditional beliefs may delay modern health-seeking",
+    "Food insecurity affects nutrition and immunity",
+    "Occupational exposures in agriculture or mining",
+    "Gender norms influence health decision-making power"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests that answer specific questions raised by the history; when unavailable, use clinical judgment or point‑of‑care alternatives.",
-   "t": [
-    {
-     "a": "Rapid HIV test",
-     "b": "Does the patient have HIV infection? Positive indicates need for ART and infection control."
-    },
-    {
-     "a": "Sputum GeneXpert for TB",
-     "b": "Is active pulmonary TB present? Detects Mycobacterium tuberculosis and rifampicin resistance."
-    },
-    {
-     "a": "Malaria rapid diagnostic test",
-     "b": "Is malaria causing fever? Positive guides antimalarial therapy; negative prompts other work‑up."
-    },
-    {
-     "a": "Hemoglobin level",
-     "b": "Is anemia present? Low Hb suggests nutritional deficiency, chronic disease, or hemoglobinopathy."
-    }
+   "h": "Surveillance and data interpretation",
+   "p": "Effective surveillance relies on accurate history data to detect outbreaks, monitor trends, and evaluate intervention impact, using simple indicators like attendance rates and symptom patterns in low-resource settings.",
+   "b": [
+    "Routine vital signs and symptom recording forms core data",
+    "Verbal autopsies help determine causes of death at home",
+    "Health facility attendance trends signal community health shifts",
+    "Drug resistance patterns emerge from treatment history",
+    "Community health worker reports supplement facility data",
+    "Interpretation must account for under-reporting and recall bias"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain historical features signal urgent disease or public‑health emergencies requiring rapid response.",
+   "h": "Screening and prevention",
+   "p": "Screening finds health problems before symptoms appear so treatment can start early. Prevention lowers the chance of disease through vaccines, safe water, hygiene and health education.",
    "b": [
-    "High fever with altered mental status (meningitis, severe malaria)",
-    "Severe respiratory distress in a child (pneumonia, TB)",
-    "Sudden unexplained bleeding (viral hemorrhagic fever, severe dengue)"
+    "Ask about attendance at antenatal care, childhood immunisation and growth monitoring visits.",
+    "Record screening tests done, such as newborn hearing, vision and newborn blood spot screening.",
+    "Check immunisation status against the national schedule and note any missed doses.",
+    "Ask about use of insecticide-treated bed nets in malaria-endemic areas.",
+    "Ask about household water source, latrine use and handwashing with soap.",
+    "Record tobacco and alcohol use in adults and exposure to indoor cooking smoke."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat identified causes, address modifiable risk factors, and provide supportive care while coordinating with public‑health services.",
+   "h": "Interventions and implementation",
+   "p": "Interventions are actions taken to prevent, detect or treat illness. Implementation means putting proven interventions into routine practice at facility and community level.",
    "b": [
-    "Antiretrovirals for HIV – suppress viral load, reduce transmission",
-    "First‑line anti‑TB regimen – eradicate Mycobacterium, prevent spread",
-    "Artemisinin‑based combination therapy for malaria – rapid parasite clearance",
-    "Vaccination updates – prevent vaccine‑preventable diseases"
+    "Explain the purpose of each screening test and obtain verbal consent before proceeding.",
+    "Refer screen-positive patients promptly to the appropriate clinic or hospital.",
+    "Support community health workers in home visits for newborn and postnatal checks.",
+    "Ensure vaccines are stored at correct temperature and given at the right age.",
+    "Teach caregivers danger signs that require immediate care, such as fast breathing or lethargy.",
+    "Document counselling given and the patient's understanding in the case notes."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Plan repeat assessments, monitor treatment response, and implement community‑level interventions to reduce recurrence.",
+   "h": "Health systems and policy",
+   "p": "Health systems organise people, facilities, supplies and information to deliver care. Policy sets national rules, targets and resources for screening and prevention programmes.",
    "b": [
-    "Schedule adherence checks for ART/TB therapy",
-    "Educate on vector control, safe water, and nutrition",
-    "Report notifiable diseases to health authorities"
+    "Know the national essential package of health services available at each facility level.",
+    "Use standard national forms for antenatal, child health and immunisation records.",
+    "Report notifiable diseases through the district health information system within the required time.",
+    "Participate in facility audits of screening coverage and dropout rates.",
+    "Follow national referral protocols for emergencies and specialised care.",
+    "Maintain confidentiality of patient records in line with national data protection rules."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Distinguish history‑driven diagnoses from conditions with overlapping symptoms.",
+   "h": "Equity and community engagement",
+   "p": "Equity means everyone can obtain the care they need regardless of income, location or status. Community engagement involves working with local leaders and groups to improve health.",
    "b": [
-    "TB vs. chronic pneumonia",
-    "Malaria vs. viral febrile illness",
-    "HIV‑related weight loss vs. malnutrition"
+    "Identify barriers such as cost, distance, language or stigma that prevent care-seeking.",
+    "Offer priority access to pregnant women, newborns, older adults and people with disabilities.",
+    "Use interpreters or community health workers when language differs from the clinician's.",
+    "Partner with religious and traditional leaders to promote immunisation and screening.",
+    "Adapt health messages to local beliefs and deliver them through trusted channels.",
+    "Collect data by sex, age and location to monitor gaps in service coverage."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Be aware of false‑negative or non‑specific findings that may mask serious disease.",
+   "h": "Monitoring and evaluation",
+   "p": "In low-resource settings, monitoring focuses on symptom resolution, functional recovery, and preventing complications with limited follow-up capacity.",
    "b": [
-    "Negative malaria RDT in low‑parasite density – consider microscopy",
-    "Normal chest X‑ray early TB – rely on clinical suspicion",
-    "Transient HIV seroconversion window – repeat testing if risk persists"
+    "Record vital signs at each encounter to detect early deterioration or treatment failure.",
+    "Use simple symptom checklists that patients or community health workers can complete reliably.",
+    "Track referral outcomes to identify gaps in care continuity or diagnostic delays.",
+    "Monitor antimicrobial stewardship indicators such as prescription duration and agent choice.",
+    "Evaluate health-system metrics like clinic attendance rates and defaulter tracing efficiency.",
+    "Assess community knowledge gaps through brief exit interviews after health talks."
+   ]
+  },
+  {
+   "h": "Clinical relevance",
+   "p": "A structured history is the cornerstone of safe clinical decision-making, especially where investigations are scarce or unaffordable.",
+   "b": [
+    "A precise chief complaint guides the clinician toward the most likely differential diagnoses.",
+    "Documenting onset, duration, and progression helps distinguish acute from chronic pathology.",
+    "Social and behavioural context (e.g., occupation, travel, traditional remedies) often explains atypical presentations.",
+    "Excluding life‑threatening red‑flag features (e.g., haemoptysis, severe weight loss) must happen before detailed enquiry.",
+    "A systematic review of systems can uncover silent comorbidities that alter management.",
+    "Clear documentation of allergies and previous drug reactions prevents iatrogenic harm."
+   ]
+  },
+  {
+   "h": "Common limitations",
+   "p": "History taking in East African hospitals frequently faces constraints that affect data quality and completeness.",
+   "b": [
+    "Language barriers and low literacy may require reliance on interpreters or family members.",
+    "Patients may minimise symptoms or omit 'embarrassing' details without reassurance.",
+    "Limited time and high patient volume can truncate the enquiry and miss subtle cues.",
+    "Cultural beliefs about illness causation may conflict with biomedical explanations.",
+    "Memory recall bias is common when patients recount remote events or past admissions.",
+    "Inadequate written records force dependence on verbal handover, increasing error risk."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "In ward and exam settings, examiners assess your ability to elicit key information efficiently and structure it logically.",
+   "b": [
+    "Start with patient identification, then open with the patient's own words describing the problem.",
+    "Use a systematic framework (e.g., SOCRATES: Site, Onset, Character, Radiation, etc.) for each symptom.",
+    "Prioritise asking about red‑flag features before detailed symptom characterisation.",
+    "Document allergies, current medications, and relevant past medical history early in the note.",
+    "Practise concise verbal summaries that fit the time limit of oral examinations.",
+    "Anticipate common examiner questions: 'What would you ask next?' and 'Why is this finding important?'"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe dyspnea or chest pain",
-  "Unexplained loss of consciousness",
-  "Persistent high fever with rash"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is social history important?",
-   "a": "It reveals exposures, living conditions, and behaviors that influence disease risk and guide public‑health interventions."
+   "q": "What are the key steps in taking a public health history in a low-resource setting?",
+   "a": "Begin with identification, clarify the presenting concern in the parent's words, and systematically cover antenatal, birth, and postnatal history including feeding and immunisation."
   },
   {
-   "q": "How much time should I spend on history taking?",
-   "a": "Enough to cover chief complaint, timeline, risk factors, and preventive measures; in chronic illness this may be 20‑30 minutes."
+   "q": "How should a clinician assess for dehydration in a child during history taking?",
+   "a": "Ask about the duration and frequency of vomiting or diarrhoea, inability to drink or breastfeed, and look for signs such as sunken eyes, dry mouth, and reduced skin turgor."
   },
   {
-   "q": "What if a key test is unavailable?",
-   "a": "Rely on clinical criteria, point‑of‑care tests, and refer to higher‑level facilities when needed."
+   "q": "What cultural considerations are important when taking a history from a parent in an East African hospital?",
+   "a": "Use the parent's preferred language, respect local beliefs about illness causation, and involve family members in the discussion while maintaining patient confidentiality."
   }
  ],
  "exam": [
-  "List three key social determinants you would explore in a child with recurrent respiratory infections.",
-  "Explain how you would differentiate malaria from viral fever using history and targeted investigations.",
-  "Describe the steps you would take after identifying a patient with active TB in a low‑resource clinic."
+  "Describe the essential components of a neonatal history — identification details, antenatal risk factors, birth events, and early postnatal course including feeding and jaundice assessment.",
+  "Explain how to systematically assess a child's nutritional status during history taking — including birth weight, exclusive breastfeeding duration, and complementary feeding practices.",
+  "Outline the key questions to establish the onset and progression of a child's fever — including duration, diurnal pattern, associated symptoms, and antipyretic use.",
+  "Detail the history features that differentiate acute gastroenteritis from other causes of diarrhoea in under‑five children — including duration, stool character, and dehydration signs.",
+  "Describe the essential elements of a paediatric respiratory history — including cough duration, breathlessness, wheeze, feeding difficulty, and exposure to indoor smoke.",
+  "Explain how to take a history of a child with suspected developmental delay — including milestones, family context, and educational environment.",
+  "Outline the history taking approach for a child presenting with abdominal swelling — including onset, pain, vomiting, bowel habits, and risk factors for intussusception.",
+  "Describe the key historical features of congenital heart disease in infants — including cyanosis, feeding difficulty, poor weight gain, and family history of sudden death.",
+  "Explain how to assess a child's pain history — including location, character, timing, aggravating/relieving factors, and impact on function.",
+  "Detail the history features suggesting non-accidental injury in a child — including pattern of injuries, delay in presentation, and caregiver explanations.",
+  "Describe the essential components of a history taken from a parent of a child with epilepsy — including seizure type, frequency, triggers, duration, and post‑ictal state."
+ ],
+ "mcqs": [
+  {
+   "q": "A 2-year-old child presents with acute onset of high fever, cough, and difficulty breathing. On examination, chest indrawing and stridor are noted. Which single best finding confirms the diagnosis of severe pneumonia requiring urgent referral?",
+   "o": [
+    "Presence of wheeze on auscultation",
+    "Saturation <90% on room air",
+    "Inability to drink or breastfeed",
+    "Generalized convulsions",
+    "Presence of clubbing"
+   ],
+   "a": 1,
+   "e": "Saturation <90% indicates severe pneumonia and respiratory failure. Wheeze suggests asthma. Inability to drink indicates severe malnutrition or dehydration. Convulsions suggest cerebral malaria. Clubbing is a chronic sign."
+  },
+  {
+   "q": "A 6-month-old infant presents with a 2-day history of watery diarrhea, vomiting, and signs of dehydration. Which single best finding on examination confirms severe dehydration?",
+   "o": [
+    "Sunken eyes",
+    "Skin pinch goes back in <2 seconds",
+    "Sunken fontanelle",
+    "Restless and irritable",
+    "Passing urine frequently"
+   ],
+   "a": 1,
+   "e": "Skin pinch returning in less than 2 seconds indicates severe dehydration. Sunken eyes and fontanelle are signs of some dehydration. Restless/irritable suggests some dehydration. Polyuria is not a sign of dehydration."
+  },
+  {
+   "q": "A 3-year-old child presents with a painless, swollen neck mass noticed by the mother. The mass moves upward with swallowing. No fever or respiratory symptoms. Which single best investigation is the next step to confirm the diagnosis?",
+   "o": [
+    "Thyroid function tests",
+    "Ultrasound of the neck",
+    "Fine needle aspiration cytology",
+    "Radioactive iodine uptake scan",
+    "Chest X-ray"
+   ],
+   "a": 1,
+   "e": "Ultrasound is the initial imaging of choice for a neck mass to characterize the lump. FNAC is diagnostic but operator-dependent. Thyroid tests assess function but do not define the mass nature. Radioisotope scan is not first-line."
+  },
+  {
+   "q": "A 5-year-old child presents with a 5-day history of fever, maculopapular rash, and conjunctivitis. Koplik spots are seen on buccal mucosa. Which single best complication is the leading cause of mortality in this condition?",
+   "o": [
+    "Diarrhea",
+    "Pneumonia",
+    "Encephalitis",
+    "Otitis media",
+    "Hepatitis"
+   ],
+   "a": 1,
+   "e": "Pneumonia is the most common cause of death in measles. Diarrhea and otitis media are common but less fatal. Encephalitis is a rare but severe complication. Hepatitis is uncommon."
+  },
+  {
+   "q": "A 10-year-old child presents with painless lymphadenopathy in the cervical region, matted nodes, and sinus tract formation over 3 months. Low-grade fever and weight loss. Which single best investigation confirms the diagnosis of cervical lymph node tuberculosis?",
+   "o": [
+    "Sputum acid-fast bacilli smear",
+    "Tuberculin skin test",
+    "Fine needle aspiration for AFB smear/culture",
+    "Chest X-ray showing apical infiltrates",
+    "Blood culture for Mycobacterium tuberculosis"
+   ],
+   "a": 2,
+   "e": "FNAC for AFB smear/culture directly demonstrates the organism from the lymph node. Tuberculin test indicates exposure but not active disease. Chest X-ray supports but does not confirm nodal TB. Sputum AFB is for pulmonary TB."
+  },
+  {
+   "q": "A 15-year-old adolescent presents with a 2-week history of headache, confusion, and progressive weakness of the lower limbs. History of living in a rural area with poor sanitation. Which single best clinical sign localizes the neurological lesion to the spinal cord?",
+   "o": [
+    "Positive Babinski sign",
+    "Loss of pain and temperature sensation below a level",
+    "Positive Kernig's sign",
+    "Neck stiffness",
+    "Generalized hyperreflexia"
+   ],
+   "a": 1,
+   "e": "Loss of pain and temperature (spinothalamic) below a level indicates a spinal cord lesion. Babinski and hyperreflexia indicate upper motor neuron involvement but do not localize the level. Kernig's and neck stiffness suggest meningeal irritation."
+  },
+  {
+   "q": "A 2-year-old with acute watery diarrhea and signs of severe dehydration is brought to a rural clinic. Which rehydration strategy is most appropriate?",
+   "o": [
+    "Oral rehydration solution given in large volumes over 30 minutes",
+    "Intravenous Ringer's lactate as first-line therapy",
+    "Breastfeeding should be stopped until dehydration resolves",
+    "Zinc supplementation alone without fluid replacement",
+    "Continuous nasogastric tube feeding of 10% glucose solution"
+   ],
+   "a": 1,
+   "e": "Oral rehydration solution is the cornerstone for severe dehydration when the child can drink, but IV Ringer's lactate is recommended when the child is lethargic, has sunken eyes, or cannot drink. Zinc is adjunctive. Breastfeeding continues. Glucose solutions are not recommended."
+  },
+  {
+   "q": "A 6-month-old infant presents with failure to thrive, recurrent respiratory infections, and a history of bulky, foul-smelling stools. Which deficiency is most likely?",
+   "o": [
+    "Iron deficiency anemia",
+    "Vitamin A deficiency",
+    "Vitamin B12 deficiency",
+    "Iodine deficiency",
+    "Vitamin D deficiency"
+   ],
+   "a": 2,
+   "e": "Vitamin B12 deficiency can cause failure to thrive, neurological symptoms, and malabsorption leading to steatorrhea. Iron deficiency typically presents with pallor and koilonychia. Vitamin A causes night blindness and xerophthalmia."
+  },
+  {
+   "q": "A 3-year-old child with severe acute malnutrition presents with bilateral pitting edema of the feet. What is the most likely diagnosis?",
+   "o": [
+    "Kwashiorkor",
+    "Marasmus",
+    "Marasmic kwashiorkor",
+    "Scurvy",
+    "Rickets"
+   ],
+   "a": 2,
+   "e": "The presence of bilateral pitting edema in a malnourished child defines marasmic kwashiorkor, which combines features of both marasmus and kwashiorkor. Kwashiorkor alone has edema but usually without severe wasting."
+  },
+  {
+   "q": "A 9-month-old infant in a resource-limited setting is found to have Bitot's spots on examination. Which vitamin deficiency is indicated?",
+   "o": [
+    "Vitamin A deficiency",
+    "Vitamin B complex deficiency",
+    "Vitamin C deficiency",
+    "Vitamin D deficiency",
+    "Vitamin E deficiency"
+   ],
+   "a": 0,
+   "e": "Bitot's spots are dry, foamy triangular plaques on the conjunctiva pathognomonic for vitamin A deficiency. This deficiency is a leading cause of preventable blindness in children."
+  },
+  {
+   "q": "A 4-year-old child with a 2-day history of high fever, cough, and cyanosis is suspected to have severe pneumonia. Which sign indicates the need for urgent hospitalization and injectable antibiotics?",
+   "o": [
+    "Presence of chest indrawing only",
+    "Oxygen saturation of 92% on room air",
+    "Inability to drink or persistent vomiting",
+    "Mild respiratory rate increase",
+    "Uncomplicated upper respiratory symptoms"
+   ],
+   "a": 2,
+   "e": "Inability to drink or persistent vomiting is a danger sign in pneumonia indicating severe disease and the need for hospitalization and injectable antibiotics. Chest indrawing alone may be managed orally if no danger signs. O2 sat 92% is borderline; <90% is severe."
+  },
+  {
+   "q": "A 5-year-old child presents with a painless, swollen lymph node in the neck noted 3 weeks ago. The node is firm, non-tender, and fixed to underlying tissues. What is the most likely underlying cause?",
+   "o": [
+    "Tuberculosis lymphadenitis",
+    "Lymphoma",
+    "Cat-scratch disease",
+    "Acute bacterial lymphadenitis",
+    "Rheumatic lymphadenitis"
+   ],
+   "a": 0,
+   "e": "A painless, firm, fixed lymph node is highly suggestive of tuberculosis lymphadenitis, especially in endemic areas. Lymphoma may be painless but often has systemic symptoms. Cat-scratch is usually tender and preceded by a cat scratch."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What key details should be recorded when identifying a newborn during history taking in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Record the baby’s name or hospital ID, sex, exact age in hours or days, gestational age, birth weight, and place of delivery. These data help assess jaundice, feeding, and early‑onset conditions."
+  },
+  {
+   "q": "Why is it important to obtain the exact age in hours for a newborn presenting with jaundice?",
+   "marks": 5,
+   "answer": "Jaundice timing predicts etiology: physiologic jaundice usually appears after 24–48 hours; pathological jaundice may appear earlier or later. Exact age guides differential diagnosis and management."
+  },
+  {
+   "q": "Which maternal factors are essential to include in the antenatal history for a newborn’s assessment?",
+   "marks": 5,
+   "answer": "Maternal age, gravidity, parity, antenatal attendance, gestational age and dating method, maternal illnesses, medications, infections, blood group and Rh status, screening results, and pregnancy complications."
+  },
+  {
+   "q": "How should feeding patterns be documented in the postnatal history of a newborn?",
+   "marks": 5,
+   "answer": "Note frequency, volume, any difficulties (e.g., poor latch, choking), changes over time, and any associated symptoms such as vomiting or poor weight gain."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the comprehensive history‑taking process for a newborn in a low‑resource East African hospital, covering identification, antenatal, birth, postnatal, and family history.",
+   "marks": 20,
+   "answer": "**Identification (5 marks)** Record the baby’s name or hospital ID, sex, exact age in hours or days, gestational age, birth weight, and place of delivery. These data are essential for assessing jaundice, feeding, and early‑onset conditions. **Antenatal history (5 marks)** Obtain maternal age, gravidity, parity, antenatal attendance, gestational age and dating method, maternal illnesses (e.g., malaria, HIV), medications, infections, blood group and Rh status, screening results, and any pregnancy complications such as pre‑eclampsia or gestational diabetes. **Birth history (5 marks)** Document place and mode of delivery, fetal presentation, labour complications, duration of membrane rupture, liquor colour, evidence of fetal distress, birth weight, immediate post‑birth condition, and Apgar scores if recorded. This information helps identify perinatal risks and potential neonatal complications. **Postnatal history (5 marks)** Assess breathing, temperature, activity level, feeding patterns, urine output, passage of meconium, jaundice, vomiting, stool pattern, immunisation status, and any admissions or treatments since birth. These details guide early detection of feeding problems, infections, and metabolic disorders. **Family history (5 marks)** Elicit any congenital anomalies, genetic conditions, or recurrent illnesses in the family. This can reveal inherited risks and inform screening priorities. **Cultural and contextual considerations (5 marks)** Use age‑appropriate, culturally sensitive language. Engage parents in their own words to clarify presenting concerns such as poor feeding, fever, or abdominal distension. This approach ensures accurate information and builds trust, which is vital in low‑resource settings where resources for repeated investigations may be limited."
+  },
+  {
+   "q": "Explain the role of history taking in the early detection of neonatal sepsis in low‑resource hospitals, including key questions, red flags, and how to triage based on the history.",
+   "marks": 20,
+   "answer": "**Importance of History (5 marks)** Neonatal sepsis is a leading cause of morbidity and mortality. Early detection relies heavily on a focused history, as laboratory resources may be scarce. A thorough history can identify risk factors, symptom onset, and progression, guiding timely intervention. **Key Questions (5 marks)** 1. Onset and duration of fever or temperature instability. 2. Feeding difficulties, lethargy, or poor activity. 3. Respiratory distress or cyanosis. 4. Umbilical stump status (discharge, redness, foul smell). 5. Maternal infections (e.g., chorioamnionitis, urinary tract infection) or prolonged rupture of membranes. 6. Recent hospitalisation or invasive procedures. **Red Flags (5 marks)** - Fever >38.0°C or hypothermia <36.5°C. - Lethargy or poor feeding lasting >12 hours. - Respiratory distress with tachypnoea >60 breaths/min. - Umbilical discharge that is purulent or foul. - History of prolonged membrane rupture (>18 hours) or maternal infection. **Triage Based on History (5 marks)** - **Immediate**: Any red flag warrants urgent assessment, possible empirical antibiotics, and supportive care. - **Urgent**: Fever with feeding difficulty or respiratory distress without obvious red flag but high suspicion. - **Standard**: Mild symptoms without red flags; monitor closely, repeat assessment in 6–12 hours. **Practical Application (5 marks)** In low‑resource settings, history guides the use of limited investigations (e.g., CRP, CBC) and prioritises empirical treatment. Clear documentation of risk factors and symptom chronology allows clinicians to reassess and adjust management promptly, improving outcomes when advanced diagnostics are unavailable."
+  }
  ],
  "related": [
-  "Physical examination",
-  "Infection control",
-  "Vaccination programs",
-  "Epidemiology",
-  "Community health assessment",
-  "Maternal and child health"
+  "Neonatal care",
+  "Integrated management of childhood illness",
+  "Under‑five assessment",
+  "Nutrition in childhood",
+  "Child development",
+  "Respiratory infections in children",
+  "Gastroenteritis and dehydration",
+  "Oral rehydration therapy"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "publicHealth",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

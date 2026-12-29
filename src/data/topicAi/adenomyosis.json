@@ -1,183 +1,479 @@
 {
  "medical": true,
- "title": "Adenomyosis",
+ "clinicalScope": "Adenomyosis in women of reproductive age in East African hospitals",
+ "title": "Adenomyosis Obstetrics Gynaecology",
  "subject": "Obstetrics & gynaecology",
- "summary": "Adenomyosis is the presence of endometrial glands and stroma within the myometrium, causing a uniformly enlarged, tender uterus and heavy, painful periods. Diagnosis relies on clinical suspicion and imaging, especially ultrasound, with MRI as a confirmatory tool when available.",
+ "summary": "Adenomyosis means endometrial glands and stroma grow inside the muscular wall of the uterus. This makes the uterus enlarged and tender and causes heavy, painful periods. Diagnosis is by clinical suspicion and ultrasound, with MRI as a confirmatory tool when available.",
  "aka": [
-  "Adenomyoma",
-  "Uterine adenomyosis"
+  "Endometriosis interna",
+  "Adenomyosis uteri"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Endometrial glands and stroma within the myometrium"
+  },
+  {
+   "a": "Red flag",
+   "b": "Heavy painful periods with enlarged tender uterus"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Pelvic ultrasound; MRI when available"
+  },
+  {
+   "a": "Treatment",
+   "b": "Symptom control; hysterectomy is definitive"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Adenomyosis is a benign invasion of endometrial tissue into the uterine muscle, leading to a diffusely enlarged uterus. Diagnosis requires a combination of history, pelvic exam, and imaging.",
+   "h": "Definition and classification",
+   "p": "Adenomyosis is the presence of endometrial glands and stroma within the myometrium, the muscular layer of the uterus. It causes a diffusely enlarged, tender uterus with heavy and painful menstrual bleeding.",
    "b": [
-    "Diffuse uterine enlargement >12 weeks size",
-    "Tender, boggy uterus on bimanual exam",
-    "Heavy, prolonged menstrual bleeding (menorrhagia) and dysmenorrhoea"
+    "Endometrial glands and stroma lie inside the myometrium, not just the lining.",
+    "Uterus is usually symmetrically enlarged and may feel boggy and tender.",
+    "Diffuse adenomyosis spreads through the myometrium; focal forms a localised mass.",
+    "Adenomyoma is a focal adenomyotic mass that can mimic a fibroid.",
+    "It is distinct from endometriosis, where tissue is outside the uterus.",
+    "It is distinct from leiomyoma, which is a smooth muscle tumour of the myometrium."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Adenomyosis occurs in women of reproductive age, most often after childbirth, and symptoms usually improve after menopause. Exact figures for Kenya and East Africa are not reliably established.",
+   "b": [
+    "Most common in parous women aged 35 to 50 years.",
+    "Rare before menarche and uncommon after menopause.",
+    "Often coexists with fibroids and endometriosis.",
+    "Heavy menstrual bleeding and dysmenorrhoea are frequent gynaecology complaints.",
+    "No confirmed East African prevalence figures are available.",
+    "Symptoms may be under-reported where ultrasound access is limited."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The exact cause is uncertain, but injury at the boundary between endometrium and myometrium may allow endometrial tissue to invade the muscle wall. Risk rises with prior uterine surgery and increasing age.",
+   "b": [
+    "Prior caesarean section or other uterine surgery increases risk.",
+    "Increasing age and multiparity are associated risk factors.",
+    "Prior curettage or myomectomy may disrupt the endometrial-myometrial boundary.",
+    "Oestrogen dependence means symptoms often lessen after menopause.",
+    "Adenomyosis often occurs together with endometriosis and fibroids.",
+    "No infectious or lifestyle cause has been established."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Endometrial glands and stroma become embedded in the myometrium, where they respond to hormonal cycles and bleed locally. This triggers inflammation, uterine enlargement, and painful heavy bleeding.",
+   "b": [
+    "Endometrial tissue invades the myometrium, often after disruption of the basalis layer.",
+    "Ectopic endometrial tissue responds to oestrogen and progesterone each cycle.",
+    "Local bleeding inside the muscle causes inflammation and pain.",
+    "The uterus becomes symmetrically enlarged, tender, and sometimes boggy.",
+    "Heavy menstrual bleeding results from increased endometrial surface and disturbed contractility.",
+    "Dysmenorrhoea worsens as the myometrium becomes increasingly tender and enlarged."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Adenomyosis occurs when endometrial glands and stroma invade the myometrium, the muscular wall of the uterus. Grossly, the uterus is uniformly enlarged, often tender and boggy. Microscopically, ectopic endometrial tissue is found within the smooth muscle bundles, causing distortion and hypertrophy of the myometrium.",
+   "b": [
+    "Endometrial glands and stroma located within myometrial muscle",
+    "Uterus uniformly enlarged, often tender and boggy on examination",
+    "Myometrial hypertrophy and distortion from ectopic tissue",
+    "Loss of normal junctional zone between endometrium and myometrium",
+    "Focal or diffuse involvement of the uterine wall",
+    "Associated menometrorrhagia and dysmenorrhoea from ectopic tissue response"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The hallmark presentation is menorrhagia (heavy menstrual bleeding) and dysmenorrhoea (painful periods). Symptoms typically worsen with age and may improve after menopause. The uterus is often symmetrically enlarged and tender.",
+   "b": [
+    "Menorrhagia: excessive menstrual blood loss exceeding normal limits",
+    "Dysmenorrhoea: painful periods, often worsening with age",
+    "Uterus symmetrically enlarged and tender on bimanual examination",
+    "Pain may persist intermenstrually in severe cases",
+    "Infertility may be reported, though less common than with endometriosis",
+    "Symptoms typically improve after menopause"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Take a detailed menstrual history characterising cycle length, duration, and flow heaviness. Note any intermenstrual bleeding or chronic pelvic pain. On examination, look for a symmetrically enlarged, soft, and tender uterus, which may be mistaken for pregnancy or fibroids.",
+   "b": [
+    "Menstrual history: regular cycles but excessive flow and pain",
+    "Bimanual examination: symmetrically enlarged, soft, tender uterus",
+    "Speculum: exclude other causes of bleeding, such as cervical lesions",
+    "Uterus may be enlarged to 12-week or larger gravid size",
+    "No adnexal masses typically felt unless endometriosis coexistent",
+    "Bladder and bowel symptoms may coexist if adenomyosis is extensive"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging is key to confirming adenomyosis. Transvaginal ultrasound is the first-line investigation. MRI is reserved for difficult cases or when differentiating from fibroids is needed. Ultrasound findings include myometrial cysts, heterogeneous myometrial echotexture, and thickening of the junctional zone.",
+   "b": [
+    "Transvaginal ultrasound: look for myometrial cysts and heterogeneous echotexture",
+    "Junctional zone thickness: >8mm strongly suggests adenomyosis",
+    "MRI: linear or serpiginous high signal on T2 within myometrium confirms diagnosis",
+    "Ruling out fibroids: adenomyosis is diffuse; fibroids are discrete masses",
+    "Bloods: check haemoglobin if menorrhagia is severe",
+    "Biopsy: only to exclude cancer, not to confirm adenomyosis"
    ],
    "t": [
     {
-     "a": "Transabdominal pelvic ultrasound",
-     "b": "Is adenomyosis likely? – Shows heterogeneous myometrium, myometrial cysts, or a thickened junctional zone; supports diagnosis when MRI unavailable."
+     "a": "Transvaginal ultrasound",
+     "b": "Question: Is the uterus enlarged with adenomyosis? Result: Myometrial cysts, heterogeneous echotexture, junctional zone >8mm thick suggests adenomyosis"
     },
     {
-     "a": "Transvaginal ultrasound (if culturally acceptable)",
-     "b": "Does the uterus have characteristic features? – Improves resolution of junctional zone thickening (>12 mm) and myometrial cysts."
+     "a": "MRI (if available)",
+     "b": "Question: Is adenomyosis diffuse or focal? Result: Linear or serpiginous high signal on T2-weighted images within myometrium confirms diagnosis"
     },
     {
-     "a": "MRI pelvis",
-     "b": "What is the definitive imaging? – Demonstrates junctional zone >12 mm, high‑signal foci on T2; used when ultrasound equivocal."
+     "a": "Complete blood count",
+     "b": "Question: Is there anaemia from menorrhagia? Result: Low haemoglobin or haematocrit indicates iron deficiency anaemia"
+    },
+    {
+     "a": "Pelvic ultrasound (alternative)",
+     "b": "Question: Are fibroids or other masses present? Result: Fibroids appear as well-defined hyperechoid masses; adenomyosis shows diffuse myometrial involvement"
+    },
+    {
+     "a": "Endometrial biopsy",
+     "b": "Question: Is endometrial cancer excluded? Result: Normal histology excludes malignancy; biopsy does not diagnose adenomyosis directly"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Adenomyosis involves endometrial tissue within the myometrium, causing a uniformly enlarged, tender uterus and heavy, painful periods. It must be distinguished from other causes of menorrhagia and dysmenorrhoea.",
+   "b": [
+    "Fibroids: irregular uterine enlargement, often asymptomatic or pressure symptoms",
+    "Endometriosis: cyclic pain outside uterus, possible infertility, chocolate cysts",
+    "Leiomyosarcoma: rapidly growing mass, postmenopausal bleeding, rare but malignant",
+    "Pelvic inflammatory disease: fever, discharge, cervical motion tenderness, acute onset",
+    "Cervical cancer: postmenopausal bleeding, irregular bleeding, risk factors present",
+    "Coagulopathy: menorrhagia from menarche, easy bruising, family history"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "No universally accepted staging; clinicians grade severity by symptom burden and uterine size.",
+   "p": "Severity relates to symptom burden and impact on quality of life; there is no universally accepted clinical staging system, but imaging features guide prognosis.",
    "b": [
-    "Mild: <12 weeks uterine size, minimal impact on daily life",
-    "Moderate: 12‑16 weeks size, anemia or work‑loss",
-    "Severe: >16 weeks size, refractory bleeding, anemia, or infertility"
+    "Ultrasound: enlarged uterus, heterogeneous myometrial echotexture, myometrial cysts",
+    "MRI: endometrial tissue within myometrium, junctional zone thickening >12 mm suggests adenomyosis",
+    "Symptom severity: menorrhagia interfering with daily activities, dysmenorrhoea limiting activities",
+    "Impact on fertility: possible association with subfertility, mechanism unclear",
+    "Menopause: symptoms typically resolve after menopause"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Exact cause is unknown; risk factors are hormonal and structural.",
+   "h": "Management, step by step",
+   "p": "Management aims to control symptoms, preserve fertility if desired, and improve quality of life. Treatment is individualized based on severity and patient wishes.",
    "b": [
-    "Multiparity and prior uterine surgery (C‑section, myomectomy)",
-    "Age 35‑50 years, especially in women with prolonged estrogen exposure",
-    "Co‑existing fibroids or endometriosis",
-    "In low‑resource settings, chronic use of herbal uterotonics may contribute"
+    "Expectant management: reassurance, symptom tracking, suitable for mild symptoms near menopause",
+    "NSAIDs: first-line for dysmenorrhoea, taken regularly from onset of bleeding",
+    "Tranexamic acid: reduces menstrual blood loss, taken during heavy days only",
+    "Combined hormonal contraception: suppresses endometrium, reduces flow and pain",
+    "Progestin-only methods: IUD or pill, may reduce menorrhagia, progestin IUD preferred",
+    "GnRH agonists: induce temporary menopause, used pre-operatively or for short-term control",
+    "Uterine artery embolization: preserves uterus, option for those wishing to avoid hysterectomy",
+    "Hysterectomy: definitive treatment for severe symptoms, completed family"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with a triad of heavy menstrual bleeding, dysmenorrhoea, and a uniformly enlarged, tender uterus.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management targets symptom control; drug choice depends on side-effect profile, route, and patient factors. No single drug treats the underlying pathology.",
    "b": [
-    "Painful periods that may start later in reproductive life",
-    "Dyspareunia or chronic pelvic pressure"
+    "NSAIDs (ibuprofen, naproxen): inhibit cyclooxygenase, reduce prostaglandin synthesis; absorption oral, metabolism hepatic, elimination renal, half-life 2-4 hours; adverse effects GI upset, renal impairment, contraindicated in active ulcer disease, monitor renal function and blood pressure",
+    "Tranexamic acid: antifibrinolytic, blocks plasminogen activation; absorption oral, metabolism hepatic, elimination renal, half-life 2-3 hours; adverse effects nausea, diarrhea, thrombosis risk, contraindicated in active thrombosis, monitor for clot formation",
+    "Combined oral contraceptives: oestrogen and progestin, inhibit ovulation, thin endometrium; absorption oral, first-pass hepatic metabolism, elimination renal/fecal, half-life 12-24 hours; adverse effects thromboembolism, nausea, breast tenderness, contraindicated in smoking >35, hypertension, history of VTE, monitor BP and clotting",
+    "Progestin-only methods (pill, injection, IUD): progestin suppresses endometrium, thickens cervical mucus; absorption varies, metabolism hepatic, elimination renal, half-life varies by formulation; adverse effects irregular bleeding, weight gain, mood changes, contraindicated in liver disease, monitor bleeding pattern and lipid profile",
+    "GnRH agonists (leuprolide): GnRH receptor agonist initially stimulates then downregulates pituitary; administration subcutaneous/intramuscular, metabolism hepatic, elimination renal, half-life 2-4 hours; adverse effects hot flashes, bone loss with long use, contraindicated in pregnancy, monitor bone density and vasomotor symptoms"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Imaging is central; labs assess anemia and rule out other causes.",
+   "h": "Complications and red flags",
+   "p": "Adenomyosis means endometrial glands and stroma are present within the uterine muscle, causing heavy and painful periods. It can reduce quality of life and may affect fertility.",
    "b": [
-    "CBC – detects iron‑deficiency anemia from chronic blood loss",
-    "Serum ferritin – confirms iron stores"
+    "Heavy menstrual bleeding can cause iron-deficiency anaemia with fatigue, breathlessness and pallor.",
+    "Severe dysmenorrhoea may disrupt work, school and daily activities.",
+    "Chronic pelvic pain can coexist with bladder or bowel symptoms.",
+    "Adenomyosis may be associated with difficulty conceiving or higher miscarriage risk.",
+    "Sudden severe pelvic pain, heavy bleeding with dizziness, or fever needs urgent assessment.",
+    "Distinguish red flags such as postmenopausal bleeding or a fixed pelvic mass from adenomyosis."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Adenomyosis mainly affects people of reproductive age and can influence pregnancy and fertility. It is not transmitted through breastfeeding and does not directly affect newborns or children.",
+   "b": [
+    "Pregnancy: possible increased risk of miscarriage, preterm labour and placenta-related problems.",
+    "Breastfeeding is safe; hormonal treatment choices should be reviewed if lactating.",
+    "Newborns and children are not directly affected by maternal adenomyosis.",
+    "Older people may have persistent symptoms after menopause, though bleeding often improves.",
+    "Kidney disease does not change the diagnosis but may affect medication safety.",
+    "Liver disease requires caution with hormonal therapies because of altered metabolism.",
+    "HIV does not change adenomyosis management; coordinate care with HIV services."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Adenomyosis cannot be prevented because its exact cause is unclear. Long-term follow-up is guided by symptoms and reproductive plans.",
+   "b": [
+    "Primary prevention: no proven measures; maintaining general gynaecological health is reasonable.",
+    "Secondary prevention: early ultrasound assessment of heavy painful periods can limit complications.",
+    "Tertiary prevention: treat anaemia, control pain and avoid unnecessary repeat imaging.",
+    "No vaccination prevents or treats adenomyosis.",
+    "Population screening is not recommended; assess symptomatic people individually.",
+    "Prognosis is generally benign; symptoms often improve after menopause but may persist."
    ],
    "t": [
     {
-     "a": "CBC",
-     "b": "Is the patient anemic? – Low hemoglobin/Hct indicates need for iron therapy before definitive treatment."
+     "a": "Pelvic ultrasound",
+     "b": "Shows a uniformly enlarged uterus, heterogeneous myometrium and possible cysts; supports diagnosis."
     },
     {
-     "a": "Serum ferritin",
-     "b": "Are iron stores depleted? – Ferritin <30 µg/L confirms iron deficiency."
+     "a": "MRI",
+     "b": "Confirms adenomyosis when ultrasound is unclear and helps plan management."
     },
     {
-     "a": "Endometrial biopsy (if bleeding atypical)",
-     "b": "Is there co‑existent hyperplasia or cancer? – Excludes malignancy when bleeding is irregular or post‑menopausal."
+     "a": "Full blood count",
+     "b": "Detects anaemia from heavy menstrual bleeding and guides iron treatment."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Complications arise from chronic blood loss and uterine distortion.",
-   "b": [
-    "Severe anemia (Hb <8 g/dL) requiring transfusion",
-    "Infertility or recurrent pregnancy loss",
-    "Rarely, uterine rupture in late pregnancy"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treatment is symptom‑driven, balancing fertility desires and resource availability.",
-   "b": [
-    "First‑line: NSAIDs for dysmenorrhoea; combined oral contraceptives (COC) to suppress ectopic endometrium",
-    "If COC unavailable: progestogen‑only pills or injectable depot medroxyprogesterone acetate",
-    "For refractory cases: uterine‑sparing surgery (adenomyomectomy) where expertise exists, otherwise hysterectomy"
-   ],
-   "t": [
-    {
-     "a": "NSAIDs (e.g., ibuprofen)",
-     "b": "Will they relieve pain? – Reduce prostaglandin‑mediated cramps; avoid in active peptic ulcer disease."
-    },
-    {
-     "a": "Combined oral contraceptive",
-     "b": "Will it control bleeding? – Suppresses ovulation and endometrial proliferation; avoid in smokers >35 y or thrombo‑risk."
-    },
-    {
-     "a": "Levonorgestrel‑releasing intrauterine system (LNG‑IUS) if available",
-     "b": "Can it reduce bleeding locally? – Provides high‑dose progestin to the endometrium; contraindicated in active infection."
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular review of symptom control, anemia status, and uterine size.",
-   "b": [
-    "Re‑evaluate every 3‑6 months; repeat CBC",
-    "Counsel on limiting unnecessary uterine instrumentation",
-    "Encourage iron‑rich diet and supplementation"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions sharing heavy bleeding and uterine enlargement.",
-   "b": [
-    "Uterine fibroids (leiomyoma) – focal masses, irregular contour",
-    "Endometrial hyperplasia – thickened endometrium without myometrial invasion",
-    "Endometriosis – pain out of proportion to bleeding, no uterine enlargement"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Imaging and labs may be deceptive in low‑resource settings.",
-   "b": [
-    "Ultrasound may miss subtle junctional zone thickening; MRI is more sensitive but often unavailable",
-    "Normal CBC can mask chronic low‑grade blood loss; always assess ferritin"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe anemia (Hb <8 g/dL) with dizziness or tachycardia",
-  "Uncontrolled heavy bleeding despite medication",
-  "Sudden worsening pelvic pain suggesting torsion or rupture"
+  "Heavy bleeding causing dizziness, fainting, or shortness of breath",
+  "Severe pelvic pain not relieved by usual measures",
+  "Fever with vaginal discharge or pelvic pain",
+  "Bleeding between periods or after sex",
+  "Inability to manage daily activities due to pain or bleeding"
  ],
  "faq": [
   {
-   "q": "Why does adenomyosis cause a uniformly enlarged uterus?",
-   "a": "Endometrial tissue within the myometrium expands the muscle diffusely, unlike fibroids which form discrete nodules."
+   "q": "What is adenomyosis?",
+   "a": "Endometrial glands and stroma grow within the muscle wall of the uterus, causing heavy and painful periods."
   },
   {
-   "q": "Can adenomyosis be cured without hysterectomy?",
-   "a": "Symptoms can be controlled medically; definitive cure usually requires hysterectomy, though adenomyomectomy is an option in selected cases."
+   "q": "How is it diagnosed?",
+   "a": "Clinical suspicion with pelvic ultrasound; MRI may confirm when available."
   },
   {
-   "q": "Is adenomyosis linked to infertility?",
-   "a": "Yes, distorted uterine architecture and abnormal contractility can impair implantation and increase miscarriage risk."
+   "q": "How is it different from fibroids?",
+   "a": "Adenomyosis causes diffuse uterine enlargement; fibroids are discrete nodules within or on the uterus."
   }
  ],
  "exam": [
-  "What bedside findings would raise suspicion for adenomyosis versus fibroids? — Uniformly tender, boggy uterus without discrete nodules suggests adenomyosis; fibroids feel firm, irregular.",
-  "A 38‑year‑old with heavy bleeding has a hemoglobin of 7 g/dL. What is your immediate management? — Stabilize with iron and consider transfusion; start NSAIDs/COC while arranging imaging.",
-  "How does a thickened junctional zone on ultrasound help differentiate adenomyosis? — Junctional zone >12 mm is characteristic for adenomyosis; fibroids do not affect this layer.",
-  "Why might a combined oral contraceptive be contraindicated in this patient? — If she smokes >15 cigarettes/day or has a history of thromboembolism, COC increases clot risk.",
-  "In a setting without MRI, what ultrasound features are most reliable for adenomyosis? — Myometrial cysts, heterogeneous myometrium, and a globular uterus are key clues.",
-  "What are the key red‑flag complications that require urgent referral? — Severe anemia, uncontrolled hemorrhage, or sudden severe pelvic pain indicating possible uterine rupture.",
-  "Explain why a levonorgestrel IUS may be preferred over systemic progestins in some patients. — Provides high local progestin with minimal systemic side effects; avoids daily pill adherence.",
-  "How would you counsel a woman desiring future fertility about adenomyosis treatment options? — Discuss medical suppression first, then fertility‑preserving surgery if symptoms persist, highlighting risks of recurrence."
+  "What are the typical symptoms of adenomyosis? — Heavy, painful menstrual periods with a tender, boggy, uniformly enlarged uterus.",
+  "How does adenomyosis differ from endometriosis? — Adenomyosis involves endometrial tissue within the myometrium; endometriosis involves endometrial-like tissue outside the uterus.",
+  "Which imaging test is first-line for suspected adenomyosis? — Pelvic ultrasound, often transvaginal when appropriate.",
+  "When is MRI used? — To confirm diagnosis when ultrasound findings are unclear and MRI is available.",
+  "What physical findings support the diagnosis? — Uniformly enlarged, tender, boggy uterus on bimanual examination.",
+  "Why avoid repeated investigations without a clinical question? — Unnecessary testing increases cost and patient anxiety without changing management.",
+  "How should chronic pelvic pain be approached? — Biopsychosocial, multidisciplinary assessment addressing endometriosis, adenomyosis, bladder, bowel, and pelvic floor contributors.",
+  "What distinguishes adenomyosis from cervical cancer? — Adenomyosis causes uterine enlargement and menstrual symptoms; cervical cancer may present with postcoital bleeding or a cervical lesion.",
+  "What conditions can coexist with adenomyosis? — Fibroids, endometriosis, pelvic inflammatory disease, and adhesions.",
+  "What is the role of the biopsychosocial model in chronic pain? — It addresses biological, psychological, and social factors rather than focusing only on pathology.",
+  "When should a patient seek urgent care? — For heavy bleeding with dizziness or fainting, severe unrelieved pain, or fever with pelvic symptoms."
+ ],
+ "mcqs": [
+  {
+   "q": "A 38-year-old woman presents with progressively worsening dysmenorrhoea and menorrhagia. Bimanual examination reveals a uniformly enlarged, tender, boggy uterus. Which imaging modality is the gold standard for definitive diagnosis?",
+   "o": [
+    "Transvaginal ultrasound",
+    "Hysterosalpingography",
+    "Pelvic MRI",
+    "Diagnostic laparoscopy",
+    "Endometrial biopsy"
+   ],
+   "a": 2,
+   "e": "MRI is the gold standard for definitive diagnosis of adenomyosis, demonstrating endometrial tissue within the myometrium. Transvaginal ultrasound is the first-line investigation and often suggests the diagnosis, but MRI provides superior anatomical detail. Laparoscopy visualizes the peritoneal surface but cannot directly visualize deep myometrial invasion. Endometrial biopsy rules out endometrial pathology but cannot diagnose adenomyosis."
+  },
+  {
+   "q": "Which clinical feature most reliably distinguishes adenomyosis from uterine fibroids on bimanual examination?",
+   "o": [
+    "Irregular uterine contour",
+    "Uterine enlargement with tenderness",
+    "Fixed cervical motion tenderness",
+    "Presence of adnexal masses",
+    "Postmenopausal bleeding"
+   ],
+   "a": 1,
+   "e": "Adenomyosis typically presents with a uniformly enlarged, soft or boggy, and tender uterus. Fibroids often present as irregularly shaped, firm, mobile uterine masses. Tenderness is a key differentiating feature, though not present in all fibroid cases."
+  },
+  {
+   "q": "A 42-year-old nulliparous woman with heavy menstrual bleeding and dysmenorrhoea undergoes transvaginal ultrasound. Which ultrasound finding is most suggestive of adenomyosis?",
+   "o": [
+    "Submucosal fibroid",
+    "Endometrial polyp",
+    "Myometrial cysts",
+    "Diffuse myometrial heterogeneity with junctional zone thickening",
+    "Free pelvic fluid"
+   ],
+   "a": 3,
+   "e": "The hallmark ultrasound sign of adenomyosis is myometrial heterogeneity and thickening of the junctional zone (typically >12mm). Diffuse or focal cysts within the myometrium may also be seen. Submucosal fibroids and polyps are located within the endometrial cavity, not the myometrium."
+  },
+  {
+   "q": "In the context of suspected adenomyosis, which of the following is an absolute contraindication for performing a hysterectomy?",
+   "o": [
+    "Patient age under 40 years",
+    "Desire for future fertility",
+    "Controlled hypertension",
+    "History of previous cesarean section",
+    "Mild anemia"
+   ],
+   "a": 1,
+   "e": "Desire for future fertility is a relative contraindication for hysterectomy, as the procedure removes the uterus. Conservative management or uterine-sparing procedures (like MRI-guided focused ultrasound surgery or adenomyomies) should be considered if fertility is desired. The other options are not absolute contraindications for surgery."
+  },
+  {
+   "q": "Which hormonal treatment approach is commonly used to manage menorrhagia and dysmenorrhoea associated with adenomyosis?",
+   "o": [
+    "Combined oral contraceptive pill",
+    "Progestin-only pill or IUD",
+    "GnRH agonist therapy",
+    "Metformin",
+    "Antibiotics"
+   ],
+   "a": 1,
+   "e": "Progestin-only methods (such as the levonorgestrel-releasing IUD or pill) are first-line medical management for menorrhagia and pain in adenomyosis. Combined oral contraceptives are also effective. GnRH agonists are used for severe cases or pre-surgical shrinkage but have significant side effects with long-term use. Metformin and antibiotics are not indicated for adenomyosis management."
+  },
+  {
+   "q": "A postmenopausal woman on hormone replacement therapy presents with new-onset heavy vaginal bleeding. Pelvic ultrasound shows a uniformly enlarged myometrium. What is the most likely diagnosis?",
+   "o": [
+    "Endometrial cancer",
+    "Uterine fibroids",
+    "Adenomyosis",
+    "Cervical stenosis",
+    "Atrophic vaginitis"
+   ],
+   "a": 2,
+   "e": "Adenomyosis can present or persist after menopause, though it is less common. The presence of heavy bleeding in a postmenopausal woman on HRT with a uniformly enlarged uterus raises suspicion. Endometrial cancer must be excluded first via biopsy, but the imaging description of a uniformly enlarged myometrium is characteristic of adenomyosis rather than a focal fibroid or cancer."
+  },
+  {
+   "q": "A 38-year-old woman has heavy, painful periods for two years. Examination shows a uniformly enlarged, tender uterus. Ultrasound shows endometrial tissue within the myometrium. She has completed her family. What is the definitive treatment?",
+   "o": [
+    "Combined oral contraceptive pill",
+    "Levonorgestrel intrauterine system",
+    "Tranexamic acid",
+    "Hysterectomy",
+    "Uterine artery embolisation"
+   ],
+   "a": 3,
+   "e": "Hysterectomy removes the disease and is definitive when childbearing is complete. Medical options such as the levonorgestrel intrauterine system or tranexamic acid control symptoms but do not cure adenomyosis. Uterine artery embolisation is not definitive and fertility may be affected."
+  },
+  {
+   "q": "A 34-year-old woman with adenomyosis and heavy menstrual bleeding wishes to preserve fertility. Which first-line medical option is most appropriate?",
+   "o": [
+    "Gonadotropin-releasing hormone agonist",
+    "Levonorgestrel intrauterine system",
+    "Combined oral contraceptive pill",
+    "Danazol",
+    "Hysterectomy"
+   ],
+   "a": 2,
+   "e": "A combined oral contraceptive pill can reduce bleeding and pain while preserving fertility and is suitable as first-line therapy. The levonorgestrel intrauterine system is effective but may not be preferred by all patients wishing to conceive soon. Hysterectomy ends fertility and gonadotropin agonists are not first-line long-term therapy."
+  },
+  {
+   "q": "A 42-year-old woman with adenomyosis has severe dysmenorrhoea and heavy bleeding. She has completed her family and wants to avoid surgery. Which medical treatment reduces menstrual blood loss?",
+   "o": [
+    "Tranexamic acid",
+    "Combined oral contraceptive pill",
+    "Levonorgestrel intrauterine system",
+    "Gonadotropin-releasing hormone agonist",
+    "Iron supplementation"
+   ],
+   "a": 2,
+   "e": "The levonorgestrel intrauterine system reduces menstrual blood loss and pain in adenomyosis. Tranexamic acid reduces bleeding but does not treat pain or the underlying lesion. Iron supplementation treats anaemia but does not reduce bleeding."
+  },
+  {
+   "q": "A 29-year-old nulliparous woman with adenomyosis has heavy periods and dysmenorrhoea. She plans pregnancy soon. Which management is most appropriate?",
+   "o": [
+    "Hysterectomy",
+    "Endometrial ablation",
+    "Levonorgestrel intrauterine system",
+    "Combined hormonal contraception while delaying conception",
+    "Uterine artery embolisation"
+   ],
+   "a": 3,
+   "e": "Combined hormonal contraception controls symptoms while she delays conception and preserves future fertility. Hysterectomy, endometrial ablation and uterine artery embolisation are inappropriate in a woman planning pregnancy. The levonorgestrel system delays conception while in place."
+  },
+  {
+   "q": "A 40-year-old woman with adenomyosis has heavy menstrual bleeding and haemoglobin 85 g/L. Which initial management addresses both bleeding and anaemia?",
+   "o": [
+    "Tranexamic acid and iron supplementation",
+    "Hysterectomy",
+    "Gonadotropin-releasing hormone agonist",
+    "Uterine artery embolisation",
+    "Expectant management"
+   ],
+   "a": 0,
+   "e": "Tranexamic acid reduces menstrual blood loss and iron supplementation treats iron-deficiency anaemia. This is appropriate initial management while definitive options are considered. Hysterectomy and embolisation are not first-line when fertility wishes are unknown."
+  },
+  {
+   "q": "A 36-year-old woman with suspected adenomyosis has heavy painful periods and an enlarged tender uterus. Transvaginal ultrasound is unavailable. Which imaging is the best confirmatory test when available?",
+   "o": [
+    "Pelvic magnetic resonance imaging",
+    "Computed tomography of the pelvis",
+    "Hysterosalpingography",
+    "Diagnostic laparoscopy",
+    "Abdominal radiograph"
+   ],
+   "a": 0,
+   "e": "Magnetic resonance imaging confirms adenomyosis by showing endometrial tissue within the myometrium and junctional zone changes. Computed tomography and plain radiograph are not suitable. Hysterosalpingography assesses tubal patency and laparoscopy does not diagnose adenomyosis reliably."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is adenomyosis and what are its typical clinical features?",
+   "marks": 5,
+   "answer": "Adenomyosis is the presence of endometrial glands and stroma within the myometrium. It typically causes a uniformly enlarged, tender, boggy uterus and menorrhagia with dysmenorrhoea."
+  },
+  {
+   "q": "How is adenomyosis diagnosed in a low-resource setting?",
+   "marks": 5,
+   "answer": "Diagnosis relies on clinical suspicion of a uniformly enlarged, tender uterus with heavy painful periods. Transvaginal ultrasound is the first-line imaging; MRI is confirmatory when available."
+  },
+  {
+   "q": "What is the recommended first-line imaging for suspected adenomyosis?",
+   "marks": 5,
+   "answer": "Transvaginal ultrasound is the recommended first-line imaging modality to detect adenomyosis and exclude other pelvic pathology."
+  },
+  {
+   "q": "Describe one management option for symptomatic adenomyosis in a woman desiring fertility.",
+   "marks": 5,
+   "answer": "Hormonal therapies such as progestins or combined oral contraceptives may be used to control menorrhagia and dysmenorrhoea while preserving fertility."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Aetiology, pathophysiology, clinical features, investigations, management and complications of adenomyosis.",
+   "marks": 20,
+   "answer": "Aetiology and Pathophysiology (4 marks): Adenomyosis is defined by the presence of endometrial glands and stroma within the myometrial muscle layer. The exact aetiology is unclear but retrograde menstruation, coelomic metaplasia and uterine trauma are proposed mechanisms. Pathophysiologically, ectopic endometrial tissue responds to cyclic hormonal changes, causing inflammation, myometrial hypertrophy and vascular congestion. Clinical Features (4 marks): Patients typically present with menorrhagia (heavy menstrual bleeding) and dysmenorrhoea. The uterus is uniformly enlarged, soft or boggy, and tender on examination. Symptoms correlate with the ectopic endometrial implants and typically resolve after menopause. Investigations (4 marks): Transvaginal ultrasound is the first-line investigation, often showing a uniformly enlarged myometrium with heterogeneous echotexture, myometrial cysts or thickening. MRI is the confirmatory modality when available, demonstrating the ‘myometrial sign’ and deep myometrial invasion. Exclude fibroids and endometrial pathology. Management (4 marks): Medical management includes NSAIDs for pain and hormonal therapies (progestins, combined oral contraceptives, or Mirena IUS) to reduce menorrhagia. Surgical options are reserved for severe symptoms or when fertility is complete: conservative surgery (adenomyomectomy) or hysterectomy. In low-resource settings, expectant management and symptomatic control are common. Complications (4 marks): Chronic menorrhagia may lead to iron-deficiency anaemia. The condition significantly impacts quality of life due to pain and bleeding. Rarely, malignant transformation is reported but is exceptional. Recurrence after conservative surgery is possible."
+  }
  ],
  "related": [
-  "Uterine fibroids",
   "Endometriosis",
+  "Uterine fibroids",
   "Heavy menstrual bleeding",
-  "Infertility",
+  "Chronic pelvic pain",
   "Pelvic ultrasound",
-  "Hormonal contraceptives"
+  "Magnetic resonance imaging",
+  "Dysmenorrhea",
+  "Postmenopausal bleeding"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

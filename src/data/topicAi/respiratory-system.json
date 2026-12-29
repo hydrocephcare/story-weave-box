@@ -1,608 +1,428 @@
 {
  "medical": true,
+ "clinicalScope": "COPD in adults, especially smokers and those exposed to biomass fuel smoke in low-resource settings",
+ "title": "Respiratory Pathology",
  "subject": "Pathology",
- "summary": "Respiratory failure is the inability of the lungs to maintain adequate oxygenation or CO₂ elimination. In low‑resource hospitals, common causes include infection, obstructive disease, and trauma, and diagnosis often relies on clinical assessment and limited tests.",
+ "summary": "COPD is a preventable and treatable disease characterized by persistent respiratory symptoms and airflow limitation. It involves chronic inflammation of the airways and destruction of lung parenchyma, leading to airflow obstruction that is not fully reversible. It is common in adults with a history of smoking or exposure to indoor air pollution.",
  "aka": [
-  "Acute respiratory failure",
-  "Respiratory insufficiency"
+  "Chronic Obstructive Pulmonary Disease",
+  "Chronic Bronchitis",
+  "Emphysema"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not primarily infectious; mainly smoking and pollution"
+  },
+  {
+   "a": "Spread",
+   "b": "Non-communicable; local tissue damage"
+  },
+  {
+   "a": "Key test",
+   "b": "Post-bronchodilator spirometry: FEV1/FVC < 0.70"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Smoking cessation and bronchodilators"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Respiratory failure is a clinical syndrome where arterial oxygen (PaO₂) falls below 60 mmHg, or arterial carbon dioxide (PaCO₂) rises above 50 mmHg, despite maximal effort.",
+   "h": "Definition and classification",
+   "p": "COPD is a chronic lung disease causing persistent airflow limitation that is not fully reversible. It is classified clinically into chronic bronchitis and emphysema subtypes based on symptom predominance.",
    "b": [
-    "Type 1 (hypoxemic): PaO₂ < 60 mmHg, PaCO₂ normal or low.",
-    "Type 2 (hypercapnic): PaCO₂ > 50 mmHg, PaO₂ may be low."
+    "Airflow limitation is defined as FEV1/FVC ratio below lower limit of normal",
+    "Chronic bronchitis defined by chronic cough and sputum for at least 3 months in 2 consecutive years",
+    "Emphysema defined by abnormal permanent enlargement of airspaces distal to terminal bronchioles",
+    "GOLD guidelines classify disease severity from Stage 1 (mild) to Stage 4 (very severe)",
+    "Overlap syndrome exists when features of both chronic bronchitis and emphysema are present",
+    "Spirometry is required for diagnosis; chest X-ray may show hyperinflation or bullae"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The primary cause of COPD is exposure to noxious particles or gases, most commonly cigarette smoke. In low-resource settings, biomass fuel smoke is a major contributor.",
+   "b": [
+    "Cigarette smoking is the leading risk factor worldwide, accounting for most COPD cases",
+    "Biomass fuel smoke (wood, dung) exposure is a key risk factor in East Africa and similar regions",
+    "Occupational exposures (coal dust, silica, cotton dust) contribute to disease development",
+    "Alpha-1 antitrypsin deficiency is a genetic risk factor, presenting in non-smokers",
+    "History of childhood respiratory infections may increase susceptibility later in life",
+    "Air pollution (indoor and outdoor) is an emerging risk factor in urban areas"
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "COPD develops through a chronic inflammatory response to inhaled noxious stimuli, leading to structural lung changes and airflow limitation.",
+   "b": [
+    "Inhalation of smoke or pollutants triggers innate immune activation in the airways",
+    "Persistent inflammation causes mucus gland hypertrophy and goblet cell hyperplasia",
+    "Enzymatic destruction of elastin by neutrophil elastase and matrix metalloproteinases occurs",
+    "Alveolar walls are destroyed, reducing elastic recoil and causing air trapping",
+    "Airflow limitation results from narrowed small airways and loss of radial traction",
+    "Clinical features like dyspnoea and wheezing correlate with the degree of airflow obstruction"
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Gross examination of COPD lungs shows characteristic structural changes reflecting airway and alveolar destruction.",
+   "b": [
+    "Hyperinflation is evident, with increased AP diameter of the chest on imaging",
+    "Emphysematous lungs show destruction of alveolar septa and loss of lung elasticity",
+    "Chronic bronchitis features include thickened airway walls with mucus plugging",
+    "Mucus gland enlargement (Reid index > 1.5) is a hallmark of chronic bronchitis",
+    "Bullae (air spaces > 1 cm) may form in emphysematous regions",
+    "Lung tissue may appear blackened in smokers due to pigment deposition"
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "COPD involves chronic inflammation and structural changes in the airways and alveoli, driven by noxious particles or gases.",
+   "b": [
+    "Airway walls show chronic inflammatory cell infiltration and fibrosis",
+    "Alveoli are destroyed, enlarged, and lose elastic recoil",
+    "Mucous glands in bronchi are hypertrophic and dilated (Reid index > 0.4)",
+    "Goblet cells are hyperplastic throughout the bronchial epithelium",
+    "Elastic fibers are fragmented and degraded in parenchyma",
+    "Type II pneumocyte hyperplasia may be present in compensatory patterns"
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "COPD presents with progressive respiratory symptoms, primarily dyspnoea and chronic sputum production.",
+   "b": [
+    "Progressive exertional dyspnoea that worsens over years",
+    "Chronic cough with daily sputum production for at least 3 months",
+    "Wheezing, especially during expiration or cold air exposure",
+    "Chest tightness or discomfort during breathing",
+    "Frequent winter bronchitis or lower respiratory tract infections",
+    "Cyanosis or cor pulmonale in advanced, long-standing disease"
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Spirometry is the gold standard for confirming airflow obstruction and classifying severity.",
+   "b": [
+    "Smoking is the primary risk factor; pipe, cigar, and passive smoke also contribute",
+    "Alpha-1 antitrypsin deficiency should be considered in young patients with panacinar emphysema",
+    "Occupational exposures (coal dust, cotton dust, silica) increase risk in agricultural settings",
+    "Symptoms often remain absent until significant lung function decline has occurred",
+    "Exacerbations are acute worsening events triggered by infection or pollution",
+    "Differential includes asthma (reversible obstruction), bronchiectasis, and interstitial lung disease"
    ],
    "t": [
     {
+     "a": "Post-bronchodilator spirometry",
+     "b": "Confirms persistent airflow obstruction; FEV1/FVC ratio less than 0.70 indicates COPD"
+    },
+    {
+     "a": "FEV1 percentage predicted",
+     "b": "Grades disease severity: mild >80%, moderate 50-80%, severe 30-50%, very severe <30%"
+    },
+    {
+     "a": "Chest radiograph",
+     "b": "May show hyperinflation, flattened diaphragms, or bullae; used to exclude other pathology"
+    },
+    {
+     "a": "Arterial blood gas",
+     "b": "Assesses oxygenation and carbon dioxide retention; pO2 <8 kPa or pCO2 >6.5 kPa indicates respiratory failure"
+    },
+    {
      "a": "Pulse oximetry",
-     "b": "Is the patient hypoxic? → SpO₂ < 90 % suggests type 1 failure; guides oxygen therapy."
-    },
-    {
-     "a": "Arterial blood gas (if available)",
-     "b": "What are PaO₂ and PaCO₂? → Confirms type and severity; guides ventilation strategy."
-    },
-    {
-     "a": "Clinical assessment (respiratory rate, use of accessory muscles, mental status)",
-     "b": "Is there respiratory distress? → Rapid identification when labs unavailable."
+     "b": "Screening tool for hypoxemia; SpO2 <92% warrants further assessment"
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by the PaO₂/FiO₂ ratio (P/F) when FiO₂ is known, or by clinical criteria if gases are unavailable.",
+   "h": "Grading and staging",
+   "p": "COPD severity is graded using the GOLD classification, which integrates spirometry, symptom burden, and exacerbation history to guide management.",
    "b": [
-    "Mild: P/F ≥ 300 or SpO₂ ≥ 90 % on ≤ 2 L/min O₂.",
-    "Moderate: P/F 200‑299 or SpO₂ 90‑94 % on 2‑5 L/min O₂.",
-    "Severe: P/F < 200 or SpO₂ < 90 % despite ≥ 5 L/min O₂."
+    "GOLD Stage 1: FEV1 ≥80% predicted; minimal symptoms, low exacerbation risk",
+    "GOLD Stage 2: FEV1 50-79% predicted; moderate symptoms, treatment initiated",
+    "GOLD Stage 3: FEV1 30-49% predicted; severe symptoms, frequent exacerbations",
+    "GOLD Stage 4: FEV1 <30% predicted; very severe symptoms, chronic respiratory failure likely",
+    "Assessment tool ABCD combines FEV1 grade with symptom score (mMRC or CAT) and exacerbation count",
+    "Treatment escalates from bronchodilators in early stages to inhaled corticosteroids and oxygen in later stages"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African and other low‑resource hospitals, the most frequent precipitants are infections, obstructive airway disease, and cardiac failure.",
+   "h": "Complications and prognosis",
+   "p": "In low-resource settings, COPD commonly progresses to chronic respiratory failure and cor pulmonale. Prognosis depends on continued exposure to risk factors and adherence to therapy.",
    "b": [
-    "Infection: severe pneumonia (bacterial, TB, malaria‑related), HIV‑associated opportunistic pneumonias.",
-    "Obstructive: acute exacerbation of COPD, asthma attack, bronchial obstruction by tumor or foreign body.",
-    "Cardiac: acute left‑sided heart failure causing pulmonary edema.",
-    "Trauma: chest wall injury, pneumothorax, hemothorax.",
-    "Neuromuscular: Guillain‑Barré, severe malnutrition, myasthenia gravis."
+    "Progressive dyspnoea limits daily activities and social engagement.",
+    "Chronic hypoxemia leads to pulmonary hypertension and right heart failure.",
+    "Recurrent lower respiratory infections increase mortality risk.",
+    "Respiratory failure may require oxygen therapy unavailable in peripheral hospitals.",
+    "Cor pulmonale presents with peripheral oedema, hepatomegaly, and jugular venous distension.",
+    "Life expectancy reduced mainly by cardiovascular complications and infections."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop dyspnoea, tachypnoea, use of accessory muscles, cyanosis, altered mental status, and possibly a rapid, shallow breathing pattern.",
+   "h": "Treatment principles",
+   "p": "Management focuses on reducing symptoms, preventing exacerbations, and improving exercise tolerance. Smoking cessation is the single most effective intervention.",
    "b": [
-    "Respiratory rate > 30/min (type 2) or > 20/min (type 1).",
-    "Accessory muscle use: neck muscles, intercostal retractions.",
-    "Cyanosis or peripheral pallor.",
-    "Confusion or somnolence indicating hypercapnia."
+    "Smoking cessation counselling should be offered at every clinical encounter.",
+    "Bronchodilators (beta-agonists and anticholinergics) relieve airflow obstruction.",
+    "Inhaled corticosteroids reserved for frequent exacerbators with eosinophilia.",
+    "Pulmonary rehabilitation improves exercise capacity and quality of life.",
+    "Oxygen therapy indicated when resting SpO2 less than 88% or PaO2 less than 55 mmHg.",
+    "Vaccination against influenza and pneumococcus prevents avoidable admissions."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are guided by availability; prioritize tests that answer a specific clinical question.",
-   "t": [
-    {
-     "a": "Chest X‑ray (if portable unit present)",
-     "b": "Is there infiltrate, effusion, pneumothorax? → Guides antimicrobial choice or need for chest tube."
-    },
-    {
-     "a": "Full blood count",
-     "b": "Is there leukocytosis or anemia? → Supports infection or chronic disease."
-    },
-    {
-     "a": "Sputum microscopy (Ziehl‑Neelsen) for TB",
-     "b": "Is TB present? → Initiate anti‑TB therapy early."
-    },
-    {
-     "a": "Point‑of‑care ultrasound (if available)",
-     "b": "Is there pleural fluid or pneumothorax? → Directs drainage or needle decompression."
-    },
-    {
-     "a": "If ABG unavailable, use bedside capnography (if present)",
-     "b": "Is end‑tidal CO₂ elevated? → Suggests hypoventilation."
-    }
+   "h": "Clinical-pathological correlations",
+   "p": "The pathological hallmark of COPD is chronic inflammation of the airways and parenchyma, leading to structural changes that obstruct airflow. These changes correlate directly with the clinical symptoms and spirometric findings.",
+   "b": [
+    "Mucous gland enlargement (Reid index) > 2.0 defines chronic bronchitis phenotype.",
+    "Goblet cell hyperplasia and squamous metaplasia are common histological features.",
+    "Alveolar wall destruction causes loss of elastic recoil and air trapping.",
+    "Emphysema subtypes (centriacinar, panacinar) relate to specific risk factor exposure.",
+    "Airway fibrosis and smooth muscle hypertrophy contribute to fixed airflow limitation.",
+    "Pathological changes are irreversible, explaining the progressive nature of disease."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unrecognised or untreated respiratory failure rapidly leads to organ dysfunction.",
+   "h": "Exam approach",
+   "p": "Examiners expect you to recognise COPD in a patient with a smoking history or occupational exposure, interpret spirometry correctly, and outline safe prescribing in resource-limited settings.",
    "b": [
-    "Progressive hypoxia → cardiac arrest.",
-    "Severe hypercapnia → respiratory acidosis, coma.",
-    "Pulmonary hypertension → cor pulmonale.",
-    "Ventilator‑associated pneumonia if invasive ventilation required."
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide oxygen, and support ventilation while monitoring for deterioration.",
-   "b": [
-    "Oxygen: start with nasal cannula 2‑5 L/min; titrate to SpO₂ ≥ 92 % (unless COPD where 88‑92 % is target).",
-    "Non‑invasive ventilation (CPAP/BiPAP) if available and patient is conscious; preferred for COPD exacerbation.",
-    "If non‑invasive support fails or mental status declines, arrange rapid transfer for invasive ventilation.",
-    "Antibiotics: broad‑spectrum (e.g., ampicillin‑sulbactam) for severe pneumonia; add anti‑TB if sputum positive.",
-    "Bronchodilators: inhaled salbutamol for asthma/COPD; give via spacer if no nebuliser.",
-    "Diuretics (e.g., furosemide) for pulmonary edema after confirming cardiac cause.",
-    "Treat HIV‑related opportunistic infections with appropriate antimicrobials (e.g., cotrimoxazole for PCP).",
-    "Avoid high‑flow oxygen in COPD with chronic CO₂ retention to prevent worsening hypercapnia."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "After stabilisation, address chronic risk factors and arrange follow‑up to prevent recurrence.",
-   "b": [
-    "Vaccination: pneumococcal, influenza, and TB screening.",
-    "Smoking cessation counseling.",
-    "Optimise COPD inhaler regimen.",
-    "Nutritional support for malnourished patients.",
-    "Regular review of HIV viral load and CD4 count."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic respiratory failure must be distinguished early.",
-   "b": [
-    "Septic shock – low blood pressure dominates; treat with fluids and antibiotics.",
-    "Anemia‑related dyspnoea – normal PaCO₂, treat with transfusion.",
-    "Acute coronary syndrome – chest pain and ECG changes guide management."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls in low‑resource settings.",
-   "b": [
-    "Pulse oximetry may over‑estimate oxygenation in severe anemia.",
-    "Chest X‑ray can miss early pulmonary edema; rely on clinical signs.",
-    "ABG may show normal PaO₂ if patient is on supplemental O₂; consider FiO₂."
+    "Identify chronic cough and sputum production lasting over three months per year for two years.",
+    "Post-bronchodilator FEV1/FVC ratio less than 0.70 confirms irreversible obstruction.",
+    "Chest X-ray may show hyperinflation, flattened diaphragms, and increased retrosternal space.",
+    "Look for cor pulmonale signs: peripheral oedema, raised JVP, and basal crackles.",
+    "Differentiate from asthma: fixed ratio, less reversibility, and older age at onset.",
+    "Common exam question: outline oxygen initiation criteria and vaccination strategy."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "SpO₂ < 85 % despite supplemental O₂",
-  "Respiratory rate > 40/min with altered mental status",
-  "Sudden onset of severe dyspnoea with chest pain",
-  "Signs of impending cardiac arrest"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is hypercapnic respiratory failure common in COPD patients?",
-   "a": "Airway obstruction and loss of elastic recoil reduce ventilation, causing CO₂ retention; giving too much O₂ can blunt respiratory drive."
+   "q": "What are the main symptoms of chronic obstructive pulmonary disease?",
+   "a": "Progressive dyspnoea, chronic cough, sputum production, wheezing, and chest tightness."
   },
   {
-   "q": "Can a patient with normal chest X‑ray still have respiratory failure?",
-   "a": "Yes; early pulmonary edema or diffuse alveolar damage may be radiographically occult; rely on clinical assessment and ABG."
+   "q": "How is COPD diagnosed in resource-limited settings?",
+   "a": "Post-bronchodilator spirometry showing a fixed FEV1/FVC ratio of less than 0.70."
   },
   {
-   "q": "When is non‑invasive ventilation preferred over intubation?",
-   "a": "When the patient is alert, can protect the airway, and has type 2 failure from COPD or cardiogenic pulmonary edema."
+   "q": "What is the GOLD classification for COPD severity?",
+   "a": "Staging 1 to 4 based on post-bronchodilator FEV1 percentage predicted."
   }
  ],
  "exam": [
-  "A 45‑year‑old HIV‑positive man presents with rapid breathing, SpO₂ 84 % on room air, and diffuse crackles. What is your next immediate step — start high‑flow O₂, obtain ABG, or give broad‑spectrum antibiotics? — Give O₂ to raise SpO₂ ≥ 92 % while arranging ABG and antibiotics; oxygen is the first life‑saving measure.",
-  "A patient with known COPD develops worsening dyspnoea, PaCO₂ 58 mmHg, pH 7.30 on ABG. Which ventilation strategy is most appropriate — increase O₂, start CPAP, or intubate? — Start non‑invasive ventilation (BiPAP) to improve CO₂ clearance while avoiding intubation.",
-  "You see a chest X‑ray with bilateral infiltrates in a malnourished child from a malaria‑endemic area. Which diagnosis should be high on the list and why — bacterial pneumonia, pulmonary malaria, or TB? — Pulmonary malaria can present with diffuse infiltrates; consider malaria smear because it changes treatment.",
-  "A trauma patient has absent breath sounds on the left, tracheal deviation to the right, and SpO₂ 78 % on 15 L O₂. What is the most likely complication and immediate management? — Tension pneumothorax; perform immediate needle decompression followed by chest tube insertion.",
-  "A patient on diuretics for heart failure develops sudden dyspnoea, SpO₂ 88 % and a pleural friction rub. What complication should you suspect and what test confirms it? — Pulmonary edema; bedside ultrasound showing B‑lines confirms diagnosis.",
-  "During a ward round you find a patient with mild hypoxaemia (SpO₂ 91 %) but normal PaCO₂. Which type of respiratory failure is this and what is the primary management? — Type 1 (hypoxemic) failure; give supplemental O₂ and treat underlying cause (e.g., infection).",
-  "A child with sickle cell disease presents with chest pain, cough, and SpO₂ 85 % on room air. What condition must you rule out and what is the first investigation? — Acute chest syndrome; obtain chest X‑ray and start empiric antibiotics and O₂.",
-  "In a low‑resource clinic you cannot obtain ABG. How do you assess severity of respiratory failure? — Use SpO₂, respiratory rate, mental status, and bedside ultrasound if available; these guide urgency of referral."
+  "What is the hallmark diagnostic finding in COPD? — Post-bronchodilator spirometry showing a fixed FEV1/FVC ratio of less than 0.70.",
+  "Which clinical features suggest a diagnosis of COPD? — Progressive dyspnoea, chronic cough, sputum production, wheezing, and chest tightness.",
+  "How does a clinician differentiate COPD from asthma in a low-resource setting? — By the fixed (reversible) nature of the airflow obstruction on spirometry and the chronic progressive course.",
+  "What is the Reid index and why is it important in COPD? — Enlargement of mucous glands in the bronchi, a microscopic feature that distinguishes COPD from normal lung tissue.",
+  "Describe the GOLD staging system for COPD. — Staging 1 to 4 based on post-bronchodilator FEV1 percentage predicted.",
+  "What are the common predisposing factors for COPD in East African populations? — Cystic fibrosis, recurrent childhood respiratory infections, bronchial obstruction from tumor or foreign body, and tuberculosis.",
+  "List the major complications of untreated COPD. — Recurrent infections, haemoptysis, lung abscess, cor pulmonale, and amyloidosis (secondary AA type).",
+  "Which paraneoplastic syndrome is associated with COPD? — None; COPD is not a paraneoplastic syndrome, but smoking is a shared risk factor for COPD and lung cancer.",
+  "Why is smoking cessation the most important intervention in COPD? — It slows the progression of airflow limitation and reduces the risk of complications.",
+  "What is the significance of the FEV1/FVC ratio in COPD diagnosis? — A fixed ratio of less than 0.70 after bronchodilator confirms persistent airflow obstruction.",
+  "How does cor pulmonale develop in patients with severe COPD? — Chronic hypoxaemia and pulmonary hypertension lead to right heart failure."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male with 15 pack-year smoking history presents with progressive dyspnoea and chronic productive cough. Spirometry shows FEV1/FVC 0.62 post-bronchodilator. What is the GOLD stage?",
+   "o": [
+    "GOLD 1",
+    "GOLD 2",
+    "GOLD 3",
+    "GOLD 4",
+    "GOLD 0"
+   ],
+   "a": 1,
+   "e": "FEV1/FVC <0.70 confirms COPD. GOLD 2 is FEV1 50-80% predicted. GOLD 1 is ≥80%, GOLD 3 is 30-50%, GOLD 4 is <30%."
+  },
+  {
+   "q": "Which finding on chest examination is most characteristic of hyperinflation in a patient with severe COPD?",
+   "o": [
+    "Decreased diaphragmatic excursion",
+    "Tracheal deviation to the affected side",
+    "Absent breath sounds at the base",
+    "Hyper-resonant note over the apices",
+    "Reduced chest expansion"
+   ],
+   "a": 4,
+   "e": "Hyper-resonant (stony) note over the apices is classic for air trapping/hyperinflation. Diaphragm flattening occurs but resonant note is the key audible sign."
+  },
+  {
+   "q": "A patient with known COPD presents with acute worsening of dyspnoea, cough, and sputum purulence. Which investigation is most appropriate to guide immediate management?",
+   "o": [
+    "Chest X-ray",
+    "Arterial blood gas",
+    "Sputum culture",
+    "High-resolution CT",
+    "Pulmonary function tests"
+   ],
+   "a": 1,
+   "e": "ABG assesses oxygenation and CO2 retention guiding acute therapy. CXR excludes pneumonia. Sputum culture takes days. PFTs are chronic assessment."
+  },
+  {
+   "q": "Which of the following is a common complication of chronic COPD that may present with peripheral oedema and elevated JVP?",
+   "o": [
+    "Pulmonary embolism",
+    "Bronchiectasis",
+    "Cor pulmonale",
+    "Lung cancer",
+    "Empyema"
+   ],
+   "a": 2,
+   "e": "Cor pulmonale is right heart failure secondary to pulmonary hypertension from chronic lung disease. JVP and peripheral oedema are key signs."
+  },
+  {
+   "q": "A 60-year-old with COPD has an FEV1 of 45% predicted. Which statement best describes his predicted survival and risk?",
+   "o": [
+    "Low mortality, normal life expectancy",
+    "High mortality, >50% 5-year survival",
+    "Significantly increased mortality, poor prognosis",
+    "Mortality same as age-matched peers",
+    "Reversible with smoking cessation alone"
+   ],
+   "a": 2,
+   "e": "GOLD 3 (FEV1 30-50% predicted) carries significantly increased mortality. Smoking cessation slows decline but established disease has guarded prognosis."
+  },
+  {
+   "q": "Which feature helps distinguish COPD from asthma in a patient with chronic respiratory symptoms?",
+   "o": [
+    "Diurnal variation of symptoms",
+    "Diabetes insipidus",
+    "Reversibility of spirometry with bronchodilator",
+    "Onset in childhood",
+    "Associated nasal polyps"
+   ],
+   "a": 2,
+   "e": "Diurnal variation and childhood onset favour asthma."
+  },
+  {
+   "q": "A 55-year-old smoker presents with progressive dyspnoea and chronic productive cough. Which finding confirms COPD diagnosis?",
+   "o": [
+    "Chest X-ray showing hyperinflation",
+    "Post-bronchodilator spirometry FEV1/FVC < 0.70",
+    "Elevated serum CEA level",
+    "Positive methacholine challenge test",
+    "Diffusing capacity less than 80% predicted"
+   ],
+   "a": 1,
+   "e": "Post-bronchodilator spirometry demonstrating a fixed FEV1/FVC ratio below 0.70 is the gold standard diagnostic criterion for COPD. Chest X-ray may support but cannot confirm. CEA is for malignancy. Methacholine challenge is for asthma. DLCO assesses gas exchange but is not the primary diagnostic test."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with suspected COPD has poor inspiratory effort on spirometry. What is the most appropriate next step?",
+   "o": [
+    "Repeat spirometry after bronchodilator",
+    "Prescribe oral corticosteroids immediately",
+    "Check arterial blood gas in sitting position only",
+    "Perform chest CT scan",
+    "Prescribe antibiotics for presumed infection"
+   ],
+   "a": 0,
+   "e": "Repeating spirometry after administering a bronchodilator is essential to demonstrate reversibility and confirm the fixed airflow obstruction characteristic of COPD. Poor effort invalidates the first test. CT is not first-line. ABG and antibiotics address specific complications, not diagnosis."
+  },
+  {
+   "q": "Which complication of COPD is most directly associated with chronic hypoxemia and hypercapnia?",
+   "o": [
+    "Pulmonary adenocarcinoma",
+    "Cor pulmonale",
+    "Bronchiectasis",
+    "Empyema",
+    "Pleural effusion"
+   ],
+   "a": 1,
+   "e": "Cor pulmonale refers to right heart failure secondary to pulmonary hypertension caused by chronic lung disease and hypoxemia. The other options are structural lung complications or infectious conditions, not the specific cardiovascular sequela of chronic respiratory failure."
+  },
+  {
+   "q": "A 65-year-old patient with known COPD presents with increased dyspnoea and purulent sputum. Which finding suggests development of acute-on-chronic respiratory failure?",
+   "o": [
+    "Oxygen saturation 94% on room air",
+    "Respiratory rate 22/min",
+    "Arterial pH 7.32, PaCO2 68 mmHg",
+    "Heart rate 95/min",
+    "Temperature 37.8°C"
+   ],
+   "a": 2,
+   "e": "An arterial pH below 7.35 with PaCO2 above 50 mmHg indicates acute-on-chronic respiratory failure (type 2 respiratory failure). The other options represent normal or compensatory findings in isolated hypoxemia or infection without CO2 retention."
+  },
+  {
+   "q": "In a low-resource hospital, a patient with severe COPD exacerbation has difficulty tolerating oral medications. Which route is preferred for acute bronchodilator therapy?",
+   "o": [
+    "Oral tablets with water",
+    "Sublingual administration",
+    "Inhaled short-acting beta-agonist",
+    "Intramuscular injection",
+    "Intravenous infusion"
+   ],
+   "a": 2,
+   "e": "Inhaled short-acting beta-agonists (e.g., salbutamol/albuterol) are the first-line treatment for acute COPD exacerbations as they deliver medication directly to the airways with systemic side effects. Oral and IV routes are alternatives but inhaled is preferred for rapid onset and fewer side effects."
+  },
+  {
+   "q": "Which clinical sign suggests overlap syndrome of COPD and asthma in a patient with chronic cough and wheeze?",
+   "o": [
+    "Symptoms starting before age 40",
+    "Diaphragmatic breathing pattern",
+    "Complete reversibility of spirometry",
+    "Peripheral eosinophilia on blood count",
+    "Absence of smoking history"
+   ],
+   "a": 3,
+   "e": "Peripheral eosinophilia is associated with asthma and can indicate an asthma-COPD overlap phenotype. Onset before age 40, complete reversibility, and absence of smoking history favor asthma diagnosis alone. Diaphragmatic breathing is a general respiratory pattern."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four clinical manifestations of COPD.",
+   "marks": 5,
+   "answer": "Progressive dyspnoea on exertion, chronic productive cough, wheezing, and chest tightness. Symptoms worsen with exposure to noxious particles or gases and improve partially with bronchodilators."
+  },
+  {
+   "q": "State the diagnostic criterion for COPD using spirometry.",
+   "marks": 5,
+   "answer": "Post-bronchodilator spirometry showing a fixed FEV1/FVC ratio of less than 0.70. This confirms persistent airflow limitation."
+  },
+  {
+   "q": "Name the GOLD stage for a patient with COPD whose post-bronchodilator FEV1 is 55% of predicted.",
+   "marks": 5,
+   "answer": "GOLD Stage 2 (moderate). FEV1 between 50% and 80% of predicted indicates moderate disease."
+  },
+  {
+   "q": "Identify two predisposing factors for COPD in low-resource settings.",
+   "marks": 5,
+   "answer": "Chronic exposure to biomass fuel smoke and occupational dust or fumes. These are major contributors to COPD burden in East Africa."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, management, and complications of COPD.",
+   "marks": 20,
+   "answer": "**Causes and Mechanism** Cigarette smoking is the primary cause globally; in low-resource settings, biomass fuel smoke and occupational exposures are major drivers. The mechanism involves chronic inflammation of the airways and parenchyma, leading to small airway fibrosis and parenchymal destruction (emphysema). This reduces elastic recoil and increases airway resistance, causing airflow limitation that is not fully reversible. **Clinical Features** Patients present with progressive dyspnoea on exertion, chronic cough, and sputum production. Wheezing and chest tightness are common. Exacerbations are triggered by infections or pollution. Signs include prolonged expiratory phase, use of accessory muscles, and hyperinflation on inspection. **Investigations** The diagnosis is confirmed by post-bronchodilator spirometry showing an FEV1/FVC ratio of less than 0.70. Chest X-ray may hyperinflate lungs and show flattened diaphragms. Arterial blood gases assess oxygenation and CO2 retention during exacerbations. High-resolution CT helps quantify emphysema and rule out other diseases. **Management** Smoking cessation is the most effective intervention. Bronchodilators (LAMA/LABA) relieve symptoms. Inhaled corticosteroids are added for frequent exacerbators. Pulmonary rehabilitation improves exercise capacity. Oxygen therapy is indicated for severe resting hypoxemia (PaO2 < 55 mmHg). Vaccinations against influenza and pneumococcus are essential. **Complications** Progressive airflow limitation leads to respiratory failure. Complications include cor pulmonale (right heart failure), pulmonary hypertension, recurrent respiratory infections, lung cancer, and significant disability affecting quality of life."
+  },
+  {
+   "q": "Outline the aetiology, pathophysiology, presentation, diagnosis, and treatment of COPD.",
+   "marks": 20,
+   "answer": "**Aetiology and Pathophysiology** Long-term exposure to noxious particles or gases causes a chronic inflammatory response. This leads to small airway disease (obstructive bronchiolitis) and parenchymal destruction (emphysema). The inflammatory cascade involves neutrophils, macrophages, and CD8+ T-cells, with release of proteases that degrade elastin and collagen, destroying alveolar walls and narrowing airways. **Presentation** The insidious onset includes dyspnoea on exertion, chronic cough, and sputum production. Symptoms worsen over years. During exacerbations, acute worsening of dyspnoea, increased sputum volume/colour, and fever may occur. Signs include tachycardia, use of accessory muscles, and cyanosis in severe disease. **Diagnosis** Spirometry is mandatory. A post-bronchodilator FEV1/FVC ratio below 0.70 confirms the diagnosis. Grading uses the GOLD 1-4 system based on FEV1 % predicted. Pulse oximetry and arterial blood gases assess severity and guide oxygen therapy. **Treatment** Management is stepwise. Smoking cessation is paramount. Pharmacotherapy includes bronchodilators for symptom control. Inhaled corticosteroids are used in patients with blood eosinophils > 300 cells/µL or frequent exacerbations. Long-term oxygen therapy improves survival in patients with severe resting hypoxemia. Pulmonary rehabilitation and vaccinations are core components of care."
+  }
  ],
  "related": [
-  "Acute Respiratory Distress Syndrome",
   "Chronic Obstructive Pulmonary Disease",
-  "Pneumonia",
-  "Pulmonary Embolism",
+  "Bronchiectasis",
+  "Lung Cancer",
   "Tuberculosis",
-  "Asthma Exacerbation",
-  "Cardiogenic Pulmonary Edema"
+  "Asthma",
+  "Pneumonia",
+  "Respiratory Failure",
+  "Alpha-1 Antitrypsin Deficiency"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-11",
- "reviewed": false,
- "deep": {
-  "sections": [
-   {
-    "h": "Bedside: history and how to examine",
-    "p": "A focused history and systematic exam allow rapid identification of the type and severity of respiratory failure and its precipitating cause, even where laboratory support is limited.",
-    "b": [
-     "Onset (sudden vs gradual) and duration of dyspnoea.",
-     "Triggering events: infection, trauma, recent surgery, drug overdose, altitude, exposure to smoke or chemicals.",
-     "Known chronic lung disease (COPD, asthma, bronchiectasis), cardiac disease, HIV status, TB treatment, malnutrition, pregnancy.",
-     "Associated symptoms: cough (productive vs dry), fever, chest pain, wheeze, hemoptysis, orthopnoea, paroxysmal nocturnal dyspnoea, leg swelling.",
-     "Medication and substance use: diuretics, opioids, benzodiazepines, herbal remedies, alcohol.",
-     "Recent travel, sick contacts, vaccination history (influenza, pneumococcal)."
-    ],
-    "t": [
-     {
-      "a": "Inspection",
-      "b": "Observe respiratory rate, use of accessory muscles, cyanosis, chest wall deformity, and level of consciousness. Tachypnoea >30/min suggests severe distress; a normal rate does not exclude failure."
-     },
-     {
-      "a": "Palpation – tactile fremitus",
-      "b": "Feel for increased vibration over consolidated lung; decreased over pleural effusion or pneumothorax. Cannot differentiate cause of consolidation."
-     },
-     {
-      "a": "Percussion",
-      "b": "Dullness indicates fluid or consolidation; hyperresonance suggests pneumothorax or emphysema. Does not quantify the volume of fluid."
-     },
-     {
-      "a": "Auscultation",
-      "b": "Crackles (rales) point to alveolar filling; wheeze to airway obstruction; pleural rub suggests pleuritis; absent breath sounds signal pneumothorax or massive effusion. Cannot measure oxygenation."
-     },
-     {
-      "a": "Pulse oximetry (SpO₂)",
-      "b": "Provides bedside estimate of arterial oxygenation. Target SpO₂ 94‑98% (88‑92% in COPD at risk of CO₂ retention). Does not give PaCO₂ or acid‑base status."
-     },
-     {
-      "a": "Capillary refill and mental status",
-      "b": "Delayed refill or confusion indicates hypoxia or hypercapnia. Cannot differentiate the primary gas abnormality."
-     }
-    ]
-   },
-   {
-    "h": "Investigations and how to read them",
-    "p": "Prioritise tests that answer a specific clinical question; when a test is unavailable, use bedside surrogates or clinical scoring systems.",
-    "b": [
-     "Arterial blood gas (ABG) – answers type of failure and acid‑base balance.",
-     "Chest X‑ray – answers presence of infiltrates, effusion, pneumothorax, cardiac size.",
-     "Complete blood count – answers infection or anaemia contributing to dyspnoea.",
-     "Serum electrolytes and renal function – answers metabolic contributors and drug safety.",
-     "Point‑of‑care lactate – answers tissue hypoxia when ABG unavailable."
-    ],
-    "t": [
-     {
-      "a": "ABG (pH, PaO₂, PaCO₂, HCO₃⁻)",
-      "b": "Type 1 failure: PaO₂ <60 mmHg with PaCO₂ ≤45 mmHg. Type 2 failure: PaCO₂ >45 mmHg (with or without PaO₂ <60 mmHg). Respiratory acidosis: pH <7.35 with PaCO₂ >45 mmHg. Guides need for ventilation."
-     },
-     {
-      "a": "PaO₂/FiO₂ ratio (P/F)",
-      "b": "Mild ≥300, moderate 200‑299, severe <200. Severe ARDS defined as P/F <100 mmHg with PEEP ≥5 cmH₂O. Determines escalation to high‑flow or mechanical ventilation."
-     },
-     {
-      "a": "Chest X‑ray (PA/AP)",
-      "b": "Bilateral infiltrates → possible ARDS or pneumonia; hyperinflated lungs → COPD exacerbation; flattened diaphragm → emphysema; pleural line with absent lung markings → pneumothorax. If unavailable, use bedside ultrasound."
-     },
-     {
-      "a": "Bedside lung ultrasound",
-      "b": "A‑lines = normal aeration; B‑lines >3 per zone = interstitial syndrome; lung sliding absent = pneumothorax; consolidations appear tissue‑like. Useful when X‑ray not accessible."
-     },
-     {
-      "a": "Complete blood count",
-      "b": "Leukocytosis with left shift supports bacterial pneumonia; eosinophilia suggests allergic asthma; anaemia (Hb <10 g/dL) worsens hypoxia. Does not replace ABG."
-     },
-     {
-      "a": "Serum lactate",
-      "b": "Lactate >2 mmol/L indicates tissue hypoperfusion; rising trend signals worsening shock. Not specific for respiratory failure but guides resuscitation."
-     },
-     {
-      "a": "If ABG unavailable",
-      "b": "Use SpO₂, respiratory rate, mental status, and capillary blood gas (if point‑of‑care) to approximate severity; consider early transfer if uncertainty persists."
-     }
-    ]
-   },
-   {
-    "h": "Diagnosis, staging and severity",
-    "p": "Classification integrates gas exchange, clinical criteria, and underlying aetiology to guide management and escalation.",
-    "b": [
-     "Type 1 (hypoxaemic) respiratory failure: PaO₂ <60 mmHg, PaCO₂ ≤45 mmHg, SpO₂ <90 % on room air.",
-     "Type 2 (hypercapnic) respiratory failure: PaCO₂ >45 mmHg, pH <7.35, with or without PaO₂ <60 mmHg.",
-     "Mild severity: P/F ≥300 or SpO₂ ≥90 % on ≤2 L/min O₂.",
-     "Moderate severity: P/F 200‑299 or SpO₂ 90‑94 % on 2‑5 L/min O₂.",
-     "Severe severity: P/F <200 or SpO₂ <90 % despite ≥5 L/min O₂; or PaCO₂ >50 mmHg with pH <7.25.",
-     "Red‑flag thresholds: SpO₂ <85 % despite high‑flow O₂, PaCO₂ >50 mmHg with pH <7.25, respiratory rate >30/min with altered mental status."
-    ],
-    "t": []
-   },
-   {
-    "h": "Look‑alike conditions",
-    "p": "Several pathologies mimic acute respiratory failure; systematic comparison of key features helps avoid misdiagnosis.",
-    "t": [
-     {
-      "a": "Pulmonary embolism",
-      "b": "Sudden dyspnoea, pleuritic chest pain, tachycardia, SpO₂ 88‑94 %; CT pulmonary angiography confirms. Differentiated by pleural rub (absent) and normal chest X‑ray or Westermark sign."
-     },
-     {
-      "a": "Acute coronary syndrome with pulmonary oedema",
-      "b": "Dyspnoea, crackles, elevated JVP, ECG changes, troponin rise. Chest X‑ray shows cardiomegaly and Kerley B lines; BNP elevated. Distinguish by cardiac biomarkers and ECG."
-     },
-     {
-      "a": "Severe asthma attack",
-      "b": "Wheeze dominant, prolonged expiratory phase, normal PaCO₂ early, may develop hypercapnia later. Peak expiratory flow low; bronchodilator response evident. No infiltrates on imaging."
-     },
-     {
-      "a": "Pneumothorax",
-      "b": "Unilateral absent breath sounds, hyperresonance, tracheal deviation (tension). Chest X‑ray shows visceral pleural line; ultrasound shows absent lung sliding. No diffuse infiltrates."
-     },
-     {
-      "a": "Acute severe anemia",
-      "b": "Dyspnoea with normal lung exam, SpO₂ often preserved, Hb <7 g/dL. ABG shows low PaO₂ but normal PaCO₂. Treat with transfusion; not a primary respiratory failure."
-     }
-    ],
-    "b": []
-   },
-   {
-    "h": "Management step by step",
-    "p": "A structured ladder guides clinicians from immediate stabilisation to definitive therapy, monitoring, and escalation, ensuring safe care in low‑resource settings.",
-    "b": [
-     "1. Immediate airway, breathing, oxygen: place patient in semi‑recumbent position, give high‑flow O₂ via mask or nasal cannula to achieve SpO₂ ≥ 94 % (88‑92 % in COPD).",
-     "2. Identify and treat reversible cause: give bronchodilators for bronchospasm, antibiotics for pneumonia, diuretics for pulmonary oedema, antitubercular therapy for TB, antiretrovirals for opportunistic infections.",
-     "3. Initiate non‑invasive ventilation (NIV) if SpO₂ < 90 % despite O₂, PaCO₂ > 45 mmHg, pH < 7.35 and patient is cooperative; use CPAP for hypoxaemic failure, BiPAP for hypercapnic failure.",
-     "4. Start empiric antimicrobial therapy based on local patterns: broad‑spectrum β‑lactam plus macrolide for community pneumonia; add anti‑TB drugs if risk factors present.",
-     "5. Provide corticosteroids for severe asthma or COPD exacerbation, and for ARDS when indicated, to reduce inflammation.",
-     "6. Monitor vitals, SpO₂, ABG, and urine output every hour initially; watch for rising PaCO₂, falling pH, or worsening hypoxaemia.",
-     "7. Escalate to invasive ventilation if PaCO₂ > 50 mmHg with pH < 7.25, SpO₂ < 88 % despite maximal O₂/NIV, or mental status deteriorates.",
-     "8. Refer to higher‑level centre for ECMO, thoracic surgery, or complex TB/HIV co‑infection management when resources are insufficient."
-    ],
-    "t": []
-   },
-   {
-    "h": "Drug effects and what to do",
-    "p": "Key adverse effects, drug interactions and mitigation strategies for the medicines most often used in acute respiratory failure.",
-    "b": [
-     "β₂‑agonists may cause tachycardia, hypokalaemia and tremor; monitor heart rate, give potassium‑rich fluids if needed, avoid in patients with severe arrhythmia.",
-     "Systemic steroids can raise blood glucose and increase infection risk; check glucose, give prophylactic stress ulcer medication, taper when stable.",
-     "Macrolides prolong QT interval; obtain baseline ECG, avoid concomitant drugs that block potassium channels, correct electrolyte disturbances.",
-     "Fluoroquinolones may cause tendon rupture and CNS effects; avoid in patients on corticosteroids or with epilepsy, monitor for confusion.",
-     "Diuretics (loop) can cause hypokalaemia and renal dysfunction; monitor electrolytes and urine output, replace potassium if low.",
-     "NIV mask pressure can cause skin breakdown; use protective dressings and rotate mask position frequently.",
-     "Opioids for dyspnoea may depress respiratory drive; use lowest effective dose, monitor respiratory rate and CO₂ levels.",
-     "Anti‑TB drugs (rifampicin, isoniazid) induce hepatic enzymes; check liver function, avoid concurrent hepatotoxic drugs."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complications and when to escalate",
-    "p": "Complications of respiratory failure and its treatment that signal the need for higher‑level care.",
-    "b": [
-     "Progressive hypoxaemia (SpO₂ < 88 % despite 15 L/min O₂) → intubation or transfer for mechanical ventilation.",
-     "Worsening hypercapnia (PaCO₂ > 50 mmHg with pH < 7.25) → consider invasive ventilation urgently.",
-     "New onset arrhythmia or myocardial ischaemia on monitor → cardiac review and possible ICU admission.",
-     "Ventilator‑associated pneumonia signs (fever, purulent sputum, new infiltrate) → start broad‑spectrum antibiotics and assess need for ICU.",
-     "Barotrauma (sub‑cutaneous emphysema, pneumothorax) → chest tube placement and possible transfer.",
-     "Acute kidney injury (urine output < 0.5 mL/kg/h) → adjust fluid strategy, consider renal replacement therapy.",
-     "Severe metabolic acidosis secondary to lactic build‑up → correct underlying hypoxia, consider bicarbonate only if pH < 7.1.",
-     "Neurological decline (GCS < 8) → secure airway, consider intubation and neuro‑critical care input."
-    ],
-    "t": []
-   },
-   {
-    "h": "Complicating and confounding factors",
-    "p": "Conditions that modify presentation, investigations or treatment of respiratory failure in low‑resource settings.",
-    "b": [
-     "HIV/TB: opportunistic infections cause atypical infiltrates; sputum GeneXpert may be unavailable – use clinical scoring and start empiric anti‑TB therapy if high suspicion.",
-     "Malnutrition: reduces respiratory muscle strength, blunts fever; albumin low may affect drug binding – monitor for hypovolaemia and adjust diuretic dose.",
-     "Pregnancy: diaphragm elevation reduces functional residual capacity; target SpO₂ ≥ 95 %; avoid drugs harmful to fetus (e.g., tetracyclines).",
-     "Diabetes: hyperglycaemia worsens infection; steroids raise glucose – monitor glucose closely, adjust insulin.",
-     "Alcohol dependence: risk of aspiration, hepatic dysfunction affecting drug metabolism – use short‑acting agents, avoid acetaminophen overdose.",
-     "Renal failure: limits use of certain diuretics and alters potassium balance – use renal‑adjusted dosing, monitor electrolytes.",
-     "Liver disease: impairs metabolism of steroids, antibiotics – choose drugs with hepatic‑sparing profiles, monitor LFTs.",
-     "Extreme ages: infants have higher metabolic rate, elderly have reduced reserve – tailor oxygen flow, be vigilant for delirium in elderly."
-    ],
-    "t": []
-   },
-   {
-    "h": "Special groups",
-    "p": "Tailored considerations for children, pregnant women, the elderly, people living with HIV and settings with limited resources.",
-    "b": [
-     "Children: use age‑appropriate O₂ delivery (blow‑by, mask); weight‑based dosing for bronchodilators; watch for bronchiolitis; avoid high‑pressure NIV to prevent barotrauma.",
-     "Pregnancy: position patient left lateral to improve venous return; use CPAP cautiously; give steroids for fetal lung maturity if pre‑term delivery likely.",
-     "Elderly: start O₂ slowly to avoid CO₂ retention in COPD; assess for delirium; consider frailty when deciding on intubation.",
-     "People with HIV: screen for Pneumocystis jirovecii; give high‑dose trimethoprim‑sulfamethoxazole if PCP suspected; monitor CD4 count and viral load.",
-     "Low‑resource settings: rely on clinical scoring (respiratory rate, SpO₂, mental status) when ABG unavailable; use portable pulse oximeters, trial of high‑flow nasal cannula, and refer early for invasive ventilation."
-    ],
-    "t": []
-   }
-  ],
-  "facts": [
-   "Type 1 (hypoxemic) respiratory failure: PaO2 < 60 mmHg with PaCO2 ≤ 45 mmHg.",
-   "Type 2 (hypercapnic) respiratory failure: PaCO2 > 45 mmHg, with or without PaO2 < 60 mmHg.",
-   "Target SpO2 for most patients: 94‑98%; for COPD at risk of CO2 retention: 88‑92%.",
-   "Severe ARDS: PaO2/FiO2 ratio < 100 mmHg with PEEP ≥ 5 cmH2O.",
-   "Intubation red flag: PaCO2 > 50 mmHg and pH < 7.25.",
-   "Mild respiratory failure: PaO2/FiO2 ≥ 300 or SpO2 ≥ 90% on ≤ 2 L/min O2.",
-   "Moderate respiratory failure: PaO2/FiO2 200‑299 or SpO2 90‑94% on 2‑5 L/min O2.",
-   "Severe respiratory failure: PaO2/FiO2 < 200 or SpO2 < 90% despite ≥ 5 L/min O2.",
-   "Respiratory rate > 30/min suggests severe distress; > 20/min is abnormal but non‑specific.",
-   "ABG definition of respiratory acidosis: pH < 7.35 with PaCO2 > 45 mmHg."
-  ],
-  "mnemonics": [
-   {
-    "n": "RIPE",
-    "t": "Rifampicin, Isoniazid, Pyrazinamide, Ethambutol – first‑line TB regimen, common cause of respiratory failure in low‑resource settings."
-   },
-   {
-    "n": "ABCDE",
-    "t": "Airway, Breathing, Circulation, Disability, Exposure – systematic assessment of a patient with respiratory failure."
-   }
-  ],
-  "vivas": [
-   {
-    "q": "Define type 1 and type 2 respiratory failure with the key arterial blood gas thresholds.",
-    "a": "Type 1: PaO2 < 60 mmHg with PaCO2 ≤ 45 mmHg. Type 2: PaCO2 > 45 mmHg, with or without PaO2 < 60 mmHg.",
-    "hot": true
-   },
-   {
-    "q": "What bedside signs differentiate a pneumothorax from pleural effusion?",
-    "a": "Pneumothorax: absent breath sounds, hyperresonance, tracheal deviation away. Effusion: dullness to percussion, decreased breath sounds, possible fluid level on upright CXR.",
-    "hot": true
-   },
-   {
-    "q": "A patient with COPD has SpO2 90% on 3 L/min O2. What is the target SpO2 and why?",
-    "a": "Target 88‑92% to avoid CO2 retention; higher O2 can suppress respiratory drive in COPD.",
-    "hot": true
-   },
-   {
-    "q": "Why is a PaO2/FiO2 ratio preferred over SpO2 alone for grading ARDS severity?",
-    "a": "P/F ratio quantifies oxygenation impairment independent of supplemental O2 flow and correlates with mortality; SpO2 can be misleading at high FiO2."
-   },
-   {
-    "q": "Interpret an ABG: pH 7.28, PaCO2 52 mmHg, PaO2 58 mmHg on room air.",
-    "a": "Mixed respiratory acidosis (PaCO2 >45) with hypoxemia – type 2 respiratory failure, moderate severity.",
-    "past": true
-   },
-   {
-    "q": "What are the first three steps in the ABCDE approach for a patient in acute respiratory distress?",
-    "a": "A – ensure airway patency; B – give supplemental O2, assess breathing pattern; C – check circulation, establish IV access, monitor BP."
-   },
-   {
-    "q": "List three common precipitants of respiratory failure in low‑resource East African hospitals.",
-    "a": "Severe pneumonia (including TB and malaria‑related), acute COPD exacerbation, left‑sided heart failure with pulmonary edema."
-   },
-   {
-    "q": "How does pregnancy alter the interpretation of PaO2 and SpO2?",
-    "a": "Physiologic hyperventilation lowers PaCO2; PaO2 may be slightly lower but SpO2 > 94% remains target; avoid excessive O2 to prevent fetal oxidative stress."
-   },
-   {
-    "q": "When is non‑invasive ventilation (NIV) contraindicated?",
-    "a": "Contraindications: inability to protect airway, severe encephalopathy, uncontrolled vomiting, facial trauma, hemodynamic instability."
-   },
-   {
-    "q": "Explain why a pleural friction rub is not typical of acute pulmonary edema.",
-    "a": "Pulmonary edema produces fine crackles (rales) from fluid in alveoli; a friction rub indicates pleural inflammation, seen in pneumonia or PE."
-   },
-   {
-    "q": "What is the significance of a respiratory rate >30/min in a patient with suspected type 2 failure?",
-    "a": "It signals severe distress and possible impending respiratory fatigue; warrants urgent reassessment and possible ventilatory support."
-   },
-   {
-    "q": "How do HIV infection and malnutrition modify the presentation of respiratory failure?",
-    "a": "They predispose to opportunistic infections and atypical radiographs; malnutrition blunts fever and may cause muscle weakness, worsening hypoventilation."
-   },
-   {
-    "q": "Why should high‑flow oxygen be titrated carefully in COPD patients?",
-    "a": "Excess O2 can suppress hypoxic drive, leading to CO2 retention and respiratory acidosis."
-   },
-   {
-    "q": "Describe how you would assess severity of respiratory failure when ABG is unavailable.",
-    "a": "Use SpO2, respiratory rate, work of breathing, and O2 flow needed; SpO2 < 90% on >5 L/min O2 suggests severe failure.",
-    "past": true
-   },
-   {
-    "q": "What is the role of chest physiotherapy in acute respiratory failure?",
-    "a": "Helps clear secretions, improves ventilation‑perfusion matching; contraindicated in unstable rib fractures or severe hypoxia."
-   },
-   {
-    "q": "How does renal failure affect acid‑base interpretation in respiratory failure?",
-    "a": "Renal impairment limits compensation for respiratory acidosis, so pH may fall more markedly for a given PaCO2."
-   }
-  ],
-  "mcqs": [
-   {
-    "q": "A 60‑year‑old man with COPD presents with dyspnoea, RR 28/min, SpO2 88% on 4 L/min O2, PaCO2 48 mmHg, pH 7.32. Which is the most appropriate next step?",
-    "o": [
-     "Increase O2 to 8 L/min",
-     "Start non‑invasive ventilation",
-     "Intubate immediately",
-     "Give nebulised salbutamol only"
-    ],
-    "a": 1,
-    "e": "NIV corrects hypercapnia and improves oxygenation without risking CO2 retention."
-   },
-   {
-    "q": "Which PaO2/FiO2 ratio defines severe ARDS?",
-    "o": [
-     "200‑300 mmHg",
-     "100‑200 mmHg",
-     "<300 mmHg without PEEP",
-     "<100 mmHg with PEEP ≥5 cmH2O"
-    ],
-    "a": 3,
-    "e": "Guideline defines severe ARDS as P/F <100 mmHg with adequate PEEP."
-   },
-   {
-    "q": "A child with severe malaria has SpO2 85% on room air, RR 36/min, no wheeze, and a normal chest X‑ray. What is the most likely cause of hypoxaemia?",
-    "o": [
-     "Pneumonia",
-     "Pulmonary oedema",
-     "Sequestration of infected erythrocytes in pulmonary capillaries",
-     "Bronchial asthma"
-    ],
-    "a": 2,
-    "e": "Malaria can cause microvascular obstruction leading to hypoxaemia despite a clear chest."
-   },
-   {
-    "q": "Which of the following is a contraindication to using BiPAP in acute respiratory failure?",
-    "o": [
-     "Mild hypercapnia (PaCO2 48 mmHg)",
-     "Facial burns",
-     "COPD exacerbation",
-     "Obstructive sleep apnea"
-    ],
-    "a": 1,
-    "e": "Facial burns prevent mask seal and risk airway injury."
-   },
-   {
-    "q": "In a patient with suspected pulmonary embolism and hypoxaemia, which bedside sign helps differentiate it from pneumonia?",
-    "o": [
-     "Clear chest auscultation with pleuritic chest pain",
-     "Dullness to percussion",
-     "Pleural friction rub",
-     "Wheezing"
-    ],
-    "a": 0,
-    "e": "PE often presents with clear lungs and pleuritic pain; friction rub suggests pleural inflammation."
-   },
-   {
-    "q": "A 45‑year‑old HIV‑positive man has SpO2 84% on room air, diffuse crackles, and a CD4 count of 80 cells/µL. Which empiric therapy should be started first?",
-    "o": [
-     "Broad‑spectrum antibiotics plus cotrimoxazole",
-     "Rifampicin alone",
-     "Antifungal fluconazole",
-     "High‑dose steroids"
-    ],
-    "a": 0,
-    "e": "Severe pneumonia in advanced HIV requires antibiotics and prophylactic cotrimoxazole for PCP coverage.",
-    "past": true
-   }
-  ],
-  "cases": [
-   {
-    "v": "A 28‑year‑old pregnant woman (30 weeks) presents with sudden dyspnoea, RR 34/min, SpO2 90% on 2 L/min O2, bilateral leg swelling, and a loud P2 on cardiac exam.",
-    "qs": [
-     {
-      "q": "What is the most likely diagnosis?",
-      "a": "Pulmonary embolism."
-     },
-     {
-      "q": "Which investigation is safest and most informative in this setting?",
-      "a": "Ventilation‑perfusion (V/Q) scan; it avoids radiation to the fetus compared with CT pulmonary angiography."
-     },
-     {
-      "q": "Initial management while awaiting imaging?",
-      "a": "Start therapeutic low‑molecular‑weight heparin (adjusted for weight) and give supplemental O2 to keep SpO2 ≥ 94%."
-     }
-    ]
-   },
-   {
-    "v": "A 6‑year‑old malnourished child from a malaria‑endemic area presents with fever, cough, RR 40/min, SpO2 82% on room air, and a chest X‑ray showing bilateral diffuse infiltrates.",
-    "qs": [
-     {
-      "q": "What are the top three differential diagnoses?",
-      "a": "Severe pneumonia (bacterial), malaria‑associated acute lung injury, and pulmonary tuberculosis."
-     },
-     {
-      "q": "If ABG is unavailable, how do you grade severity?",
-      "a": "SpO2 < 90% on ≤ 2 L/min O2 indicates moderate‑severe failure; RR >30/min and use of accessory muscles suggest severe distress."
-     },
-     {
-      "q": "First‑line treatment steps?",
-      "a": "Give high‑flow O2, start broad‑spectrum antibiotics, treat malaria with parenteral artesunate, and monitor for worsening acidosis."
-     }
-    ]
-   }
-  ],
-  "mistakes": [
-   "Confusing the PaCO2 cut‑off for type 2 failure (use >45 mmHg, not >50 mmHg).",
-   "Assuming tachypnoea >30/min always indicates type 2 failure; it is a non‑specific marker of severe distress.",
-   "Targeting SpO2 > 98% in COPD patients, which can precipitate CO2 retention.",
-   "Using the PaO2/FiO2 cut‑off of 200 mmHg for severe ARDS; the correct severe threshold is <100 mmHg with PEEP ≥5 cmH2O.",
-   "Delaying intubation until PaCO2 reaches 60 mmHg; the red‑flag is >50 mmHg with pH <7.25.",
-   "Mistaking a pleural friction rub for acute pulmonary oedema; friction rub suggests pleuritis or PE.",
-   "Relying solely on SpO2 without considering O2 delivery device; severity grading requires FiO2 knowledge.",
-   "Neglecting HIV, TB, or malnutrition as modifiers of presentation and investigation interpretation."
-  ],
-  "exam": [
-   "Define type 1 and type 2 respiratory failure with the key arterial blood gas thresholds. — Type 1: PaO2 < 60 mmHg with PaCO2 ≤ 45 mmHg. Type 2: PaCO2 > 45 mmHg, with or without PaO2 < 60 mmHg.",
-   "What bedside signs differentiate a pneumothorax from pleural effusion? — Pneumothorax: absent breath sounds, hyperresonance, tracheal deviation away. Effusion: dullness to percussion, decreased breath sounds, possible fluid level on upright CXR.",
-   "A patient with COPD has SpO2 90% on 3 L/min O2. What is the target SpO2 and why? — Target 88‑92% to avoid CO2 retention; higher O2 can suppress respiratory drive in COPD.",
-   "Why is a PaO2/FiO2 ratio preferred over SpO2 alone for grading ARDS severity? — P/F ratio quantifies oxygenation impairment independent of supplemental O2 flow and correlates with mortality; SpO2 can be misleading at high FiO2.",
-   "Interpret an ABG: pH 7.28, PaCO2 52 mmHg, PaO2 58 mmHg on room air. — Mixed respiratory acidosis (PaCO2 >45) with hypoxemia – type 2 respiratory failure, moderate severity.",
-   "What are the first three steps in the ABCDE approach for a patient in acute respiratory distress? — A – ensure airway patency; B – give supplemental O2, assess breathing pattern; C – check circulation, establish IV access, monitor BP.",
-   "List three common precipitants of respiratory failure in low‑resource East African hospitals. — Severe pneumonia (including TB and malaria‑related), acute COPD exacerbation, left‑sided heart failure with pulmonary edema.",
-   "How does pregnancy alter the interpretation of PaO2 and SpO2? — Physiologic hyperventilation lowers PaCO2; PaO2 may be slightly lower but SpO2 > 94% remains target; avoid excessive O2 to prevent fetal oxidative stress.",
-   "When is non‑invasive ventilation (NIV) contraindicated? — Contraindications: inability to protect airway, severe encephalopathy, uncontrolled vomiting, facial trauma, hemodynamic instability.",
-   "Explain why a pleural friction rub is not typical of acute pulmonary edema. — Pulmonary edema produces fine crackles (rales) from fluid in alveoli; a friction rub indicates pleural inflammation, seen in pneumonia or PE.",
-   "What is the significance of a respiratory rate >30/min in a patient with suspected type 2 failure? — It signals severe distress and possible impending respiratory fatigue; warrants urgent reassessment and possible ventilatory support.",
-   "How do HIV infection and malnutrition modify the presentation of respiratory failure? — They predispose to opportunistic infections and atypical radiographs; malnutrition blunts fever and may cause muscle weakness, worsening hypoventilation.",
-   "Why should high‑flow oxygen be titrated carefully in COPD patients? — Excess O2 can suppress hypoxic drive, leading to CO2 retention and respiratory acidosis.",
-   "Describe how you would assess severity of respiratory failure when ABG is unavailable. — Use SpO2, respiratory rate, work of breathing, and O2 flow needed; SpO2 < 90% on >5 L/min O2 suggests severe failure."
-  ],
-  "model": "openai/gpt-oss-120b",
-  "generatedAt": "2026-11-11",
-  "checked": "2026-11-11",
-  "trimmed": 1
- }
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
+ "reviewed": false
 }

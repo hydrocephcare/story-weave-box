@@ -1,166 +1,466 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Chronic bronchitis is a form of COPD defined by a productive cough for ≥3 months in ≥2 consecutive years, caused by long‑term airway irritation. Mucous‑gland hypertrophy and goblet‑cell hyperplasia narrow airways and produce excess mucus.",
+ "clinicalScope": "Chronic productive cough in adults with long-term irritant exposure",
+ "title": "Chronic Bronchitis",
+ "subject": "Medicine",
+ "summary": "In plain language: a long-term cough with mucus lasting months each year. Technically: a clinical diagnosis of productive cough on most days for at least 3 months in each of 2 consecutive years, after excluding other causes, in a patient with chronic irritant exposure.",
  "aka": [
-  "Blue bloater"
+  "Chronic bronchitis",
+  "Productive cough syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not primarily infectious; irritant-driven"
+  },
+  {
+   "a": "Spread",
+   "b": "Not contagious; environmental exposure"
+  },
+  {
+   "a": "Key test",
+   "b": "Spirometry: FEV1/FVC < 0.7 post-bronchodilator"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Smoke avoidance; bronchodilators for symptoms"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A clinical diagnosis of chronic bronchitis requires a productive cough on most days for at least three months in two consecutive years, after excluding asthma, infection, and heart failure.",
+   "h": "Definition and classification",
+   "p": "Chronic bronchitis is a clinical diagnosis defined by productive cough on most days for at least 3 months in each of 2 consecutive years, after excluding other causes. It is a subtype of chronic obstructive pulmonary disease (COPD) when airflow obstruction is present.",
    "b": [
-    "Reid index >0.5 on histology confirms mucous‑gland hypertrophy",
-    "Post‑bronchodilator FEV1/FVC <0.70 indicates COPD"
+    "Productive cough most days for 3 months per year for 2 years",
+    "Other causes (TB, bronchiectasis, lung cancer) must be excluded",
+    "Reid index > 0.5 indicates mucous gland hypertrophy",
+    "Chronic inflammation with goblet cell hyperplasia",
+    "Distinct from acute bronchitis by duration",
+    "Classification: simple vs. complicated (with airflow obstruction)"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Chronic bronchitis affects adults with significant lifelong exposure to noxious fumes. It is common in low-resource settings where biomass fuel is used for cooking. In Kenya and East Africa, biomass smoke is a major risk factor alongside occupational exposures.",
+   "b": [
+    "Higher prevalence in women using biomass fuels for cooking",
+    "Urban air pollution contributes significantly in East Africa",
+    "Occupational dust and fumes increase risk in trades",
+    "Rare in never-smokers without biomass/occupational exposure",
+    "Peak incidence in 40-60 year age group",
+    "Under-diagnosed in primary care settings"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The primary cause is long-term exposure to airway irritants. Tobacco smoke is the commonest cause globally, but in East Africa biomass fuel smoke (wood, charcoal) is very important. Occupational dusts and chronic air pollution also contribute to disease development.",
+   "b": [
+    "Tobacco smoke: commonest cause worldwide",
+    "Biomass fuel smoke (wood/charcoal): critical in Kenya",
+    "Occupational dusts (mining, construction) increase risk",
+    "Chronic outdoor and indoor air pollution",
+    "Recurrent respiratory infections may accelerate decline",
+    "Genetic susceptibility rare; alpha-1 antitrypsin deficiency uncommon"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Chronic irritant exposure triggers persistent airway inflammation. Mucous glands enlarge and goblet cells hypersecrete, increasing mucus production. Ciliary dysfunction impairs clearance, leading to mucus retention and recurrent infection. Over time, bronchial wall thickening and airway narrowing occur, causing airflow obstruction and the clinical signs of cough and dyspnoea.",
+   "b": [
+    "Irritant exposure initiates chronic mucosal inflammation",
+    "Mucous gland hypertrophy and goblet cell hyperplasia",
+    "Increased Reid index (mucous gland thickness / wall thickness)",
+    "Ciliary dysfunction impairs mucus clearance",
+    "Mucus hypersecretion and retention in airways",
+    "Bronchial wall thickening and airway narrowing develop over years",
+    "Airflow obstruction causes progressive breathlessness"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Chronic bronchitis is defined clinically by productive cough on most days for 3 months in 2 consecutive years, with other causes excluded. Pathologically, it features mucous gland hypertrophy and goblet cell hyperplasia, increasing the Reid index above 0.5, leading to mucus hypersecretion, chronic inflammation, ciliary dysfunction, and bronchial wall thickening with airway narrowing.",
+   "b": [
+    "Grossly: enlarged bronchial mucous glands and thickened airway walls",
+    "Microscopically: goblet cell hyperplasia and mucous gland hypertrophy",
+    "Reid index (mucous-gland thickness / total bronchial wall) exceeds 0.5",
+    "Bronchial wall thickening and luminal narrowing",
+    "Loss of ciliary function and chronic inflammatory infiltrate",
+    "Mucus plugging of airways contributing to obstruction"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The hallmark is a productive cough, typically worse in the morning, occurring on most days for at least 3 months per year for 2 consecutive years. Symptoms worsen during exacerbations with purulent sputum, wheeze, and increasing breathlessness. Signs include coarse crackles, rhonchi, wheeze, and in advanced disease, cyanosis and peripheral oedema suggesting cor pulmonale.",
+   "b": [
+    "Productive cough most days for 3 months per year for 2 consecutive years",
+    "Morning cough with expectoration of mucoid or purulent sputum",
+    "Wheeze and breathlessness, worse on exertion",
+    "Coarse crackles and rhonchi on chest auscultation",
+    "Cyanosis and peripheral oedema in advanced disease (cor pulmonale)",
+    "Recurrent exacerbations triggered by infection or pollutants"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed exposure history is essential: tobacco smoke, biomass fuel smoke (critical in East Africa), occupational dusts, and indoor/outdoor air pollution. Symptom chronology must document duration and pattern of cough and sputum. Examination focuses on respiratory signs and looking for features of chronic hypoxia or right heart strain.",
+   "b": [
+    "Smoking history and biomass fuel exposure (wood/charcoal) documented",
+    "Occupational dust or chemical fume exposure assessed",
+    "Cough duration: at least 3 months in 2 consecutive years",
+    "Sputum character: colour, consistency, and volume noted",
+    "Auscultation for wheeze, crackles, and rhonchi",
+    "Look for cyanosis, clubbing, and signs of right heart failure"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Investigations support the diagnosis, exclude other causes, and assess severity. Spirometry is key for obstruction; chest imaging and laboratory tests help identify complications and guiding management. All thresholds follow standard definitions.",
+   "b": [
+    "Spirometry: post-bronchodilator FEV1/FVC below 0.7 confirms obstruction",
+    "Chest X-ray: increased bronchovascular markings; exclude pneumonia or TB",
+    "Sputum culture: during exacerbations to identify bacterial pathogens",
+    "FBC: polycythaemia suggests chronic hypoxia; eosinophilia suggests allergy",
+    "ABG: hypoxaemia and/or hypercapnia in advanced disease",
+    "Peak flow or spirometry: monitor reversibility and disease progression"
    ],
    "t": [
     {
-     "a": "Spirometry",
-     "b": "Does the patient have airflow obstruction? A reduced FEV1/FVC (<0.70) confirms COPD, supporting chronic bronchitis."
+     "a": "Spirometry (FEV1/FVC)",
+     "b": "Answers: is there obstruction? Result: below 0.7 = obstruction consistent with COPD/ chronic bronchitis"
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Are there alternative diagnoses (e.g., pneumonia, heart failure)? Look for increased bronchovascular markings; a normal film does not rule out disease."
+     "a": "Chest X-ray",
+     "b": "Answers: exclude other lung pathology? Result: increased bronchovascular markings; normal excludes most other causes"
     },
     {
-     "a": "Sputum culture (exacerbation)",
-     "b": "Is a bacterial infection driving the current flare? Growth of typical pathogens (H. influenzae, S. pneumoniae) guides antibiotic use."
+     "a": "Sputum culture",
+     "b": "Answers: identify causative bacteria in exacerbation? Result: grows organisms guiding antibiotic choice"
+    },
+    {
+     "a": "FBC",
+     "b": "Answers: detect polycythaemia from hypoxia? Result: raised haemoglobin supports chronic lung disease"
+    },
+    {
+     "a": "ABG",
+     "b": "Answers: assess gas exchange? Result: low pO2 and/or high pCO2 indicates respiratory failure"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Chronic bronchitis is a clinical diagnosis of chronic productive cough; other causes must be excluded before labelling the patient.",
+   "b": [
+    "Exclude tuberculosis: cough with night sweats, weight loss, positive Mantoux or X-ray",
+    "Exclude bronchiectasis: daily large-volume foul-smelling sputum, finger clubbing",
+    "Exclude lung cancer: haemoptysis, weight loss, age over 50, abnormal chest X-ray",
+    "Exclude interstitial lung disease: dry cough, basal crackles, restrictive pattern on spirometry",
+    "Exclude asthma: variable wheeze, reversibility on bronchodilator, diurnal variation",
+    "Exclude gastro-oesophageal reflux: heartburn, regurgitation, nocturnal cough"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by GOLD grades using post‑bronchodilator FEV1 % predicted, and by symptom burden (mMRC dyspnoea scale or CAT score).",
+   "p": "Severity is based on symptom frequency, impact on activity, and spirometric obstruction; chronic bronchitis often overlaps with COPD.",
    "b": [
-    "GOLD 1: FEV1 ≥80% (mild)",
-    "GOLD 2: 50–79% (moderate)",
-    "GOLD 3: 30–49% (severe)",
-    "GOLD 4: <30% (very severe)"
+    "Frequent exacerbations: two or more per year with purulent sputum",
+    "Dyspnoea on minimal exertance limits daily activities",
+    "Spirometry: post-bronchodilator FEV1/FVC below 0.7 confirms obstruction",
+    "GOLD staging uses FEV1 percentage predicted: mild >80%, moderate 50-80%, severe 30-50%",
+    "Cor pulmonale signs: peripheral oedema, raised JVP, basal crepitations",
+    "Body habitus: \"blue bloaters\" are overweight, cyanosed, and retain CO2"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Chronic irritation of the bronchial epithelium drives glandular hyperplasia and mucus over‑production.",
+   "h": "Management, step by step",
+   "p": "Management focuses on symptom relief, preventing exacerbations, and addressing the underlying irritant exposure; smoking cessation is paramount.",
    "b": [
-    "Cigarette smoke (most common worldwide)",
-    "Biomass fuel smoke (wood, charcoal – major in low‑resource settings)",
-    "Occupational dusts/fumes (grain, cotton, silica)",
-    "Ambient air pollution (SO₂, NO₂)",
-    "Recurrent lower‑respiratory infections (including TB in endemic areas)"
+    "Smoking cessation: offer advice, nicotine replacement, or referral to quit line",
+    "Reduce biomass smoke: improve kitchen ventilation, provide clean cookstoves",
+    "Bronchodilators: short-acting for symptoms; long-acting for persistent dyspnoea",
+    "Inhaled corticosteroids: add if frequent exacerbations or asthma features overlap",
+    "Pulmonary rehabilitation: exercise training improves endurance and quality of life",
+    "Vaccinations: annual influenza and pneumococcal polysaccharide vaccine"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients report a daily productive cough, especially in the morning, with sputum that may become purulent during exacerbations. Over time dyspnoea, wheeze, and cyanosis develop.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs target symptom control and inflammation; no pharmacotherapy reverses the structural airway changes of chronic bronchitis.",
    "b": [
-    "Coarse crackles and rhonchi on auscultation",
-    "Peripheral oedema and jugular venous distension in advanced disease (cor pulmonale)",
-    "‘Blue bloater’ phenotype: overweight, cyanosed, CO₂ retention"
+    "Short-acting beta2-agonists (e.g. salbutamol): beta2-receptor agonist; rapid absorption, hepatic metabolism, short half-life; tremor, tachycardia; monitor heart rate",
+    "Long-acting beta2-agonists (e.g. formoterol): beta2-receptor agonist; slower onset, longer half-life; same adverse effects; monitor for paradoxical bronchospasm",
+    "Inhaled corticosteroids (e.g. beclometasone): local anti-inflammatory; minimal systemic absorption at low dose; oral thrush risk; rinse mouth after use",
+    "Combination inhaler (LABA/ICS): synergistic for symptom control and exacerbation reduction; monitor for pneumonia risk with high-dose ICS",
+    "Theophylline: phosphodiesterase-4 inhibitor; narrow therapeutic window, hepatic metabolism, long half-life; GI upset, arrhythmias; monitor serum theophylline level",
+    "Antibiotics during exacerbation (e.g. doxycycline or amoxicillin): target bacterial load; short course only; avoid routine long-term use"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Tests confirm airflow limitation, assess severity, and identify treatable triggers.",
-   "t": [
-    {
-     "a": "Arterial blood gas (ABG)",
-     "b": "Is there hypoxaemia or hypercapnia? Low PaO₂ or high PaCO₂ signals need for supplemental O₂ or ventilation support."
-    },
-    {
-     "a": "Full blood count",
-     "b": "Is polycythaemia present? Elevated haematocrit reflects chronic hypoxia and may guide oxygen therapy."
-    },
-    {
-     "a": "If spirometry unavailable",
-     "b": "Can peak expiratory flow (PEF) be measured? A reduced PEF suggests obstruction, though less precise than spirometry."
-    }
+   "h": "Complications and red flags",
+   "p": "Chronic bronchitis causes persistent airway inflammation and narrowing. Complications arise from chronic hypoxia, repeated infections, and respiratory failure. Red flags signal the need for urgent assessment.",
+   "b": [
+    "Chronic cough may progress to fixed airflow obstruction",
+    "Recurrent purulent sputum suggests bacterial exacerbation",
+    "Cyanosis indicates significant hypoxaemia",
+    "Peripheral oedema signals possible cor pulmonale",
+    "Polycythaemia compensates for chronic low oxygen",
+    "Acute confusion or lethargy may denote CO2 retention"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from chronic hypoxia, inflammation, and frequent infections.",
+   "h": "Special groups",
+   "p": "Management must be tailored to the patient's physiological state and comorbidities. Certain groups have higher risk of complications or altered drug handling. Assessment should always consider the individual's baseline.",
    "b": [
-    "Acute exacerbation with fever, increased sputum purulence, or rapid dyspnoea",
-    "Cor pulmonale (right‑heart failure)",
-    "Respiratory failure requiring ventilation",
-    "Pulmonary hypertension"
+    "Pregnancy: symptoms may worsen; avoid unnecessary respiratory depressants",
+    "Breastfeeding: inhaled therapies are preferred; monitor infant",
+    "Newborns and children: rare; consider congenital causes if present",
+    "Older people: higher risk of frailty, falls from treatment, and pneumonia",
+    "Kidney disease: adjust mucolytics and antibiotics renally",
+    "Liver disease: caution with drugs metabolised hepatically; avoid excess analgesia",
+    "HIV: immune suppression increases exacerbation frequency; ART must continue"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the irritant exposure, control inflammation, and prevent or treat exacerbations.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term outcomes depend on reducing ongoing lung damage and maintaining function. Lifestyle change is the cornerstone of modifying disease course. Regular review detects deterioration early.",
    "b": [
-    "Smoking cessation (counselling, nicotine replacement, varenicline) – stops disease progression",
-    "Vaccination (influenza, pneumococcal) – reduces infection‑driven exacerbations",
-    "Long‑acting bronchodilators (LABA or LAMA) – improve airflow and symptoms",
-    "Inhaled corticosteroids for frequent exacerbators – lower inflammation, avoid in mild disease due to pneumonia risk",
-    "Pulmonary rehabilitation – enhances exercise tolerance",
-    "O₂ therapy for PaO₂ <55 mmHg or SaO₂ <88% – prevents cor pulmonale"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular review monitors lung function, symptom control, and comorbidities.",
-   "b": [
-    "Spirometry every 12 months (or sooner after exacerbation)",
-    "Assess smoking status and reinforce cessation",
-    "Screen for depression and anxiety, common in chronic disease",
-    "Educate on early recognition of exacerbation signs"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions sharing cough and dyspnoea can mislead diagnosis.",
-   "b": [
-    "Asthma – reversible obstruction, often younger onset, eosinophilia",
-    "Bronchiectasis – localized dilated bronchi, frequent purulent sputum, CT changes",
-    "Heart failure – orthopnoea, peripheral oedema, cardiomegaly on X‑ray"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain findings may appear normal despite disease.",
-   "b": [
-    "Normal chest X‑ray early in disease – does not exclude chronic bronchitis",
-    "Spirometry may be within normal limits during a symptom‑free period; repeat if suspicion persists",
-    "Sputum culture can be negative in viral‑driven exacerbations"
+    "Primary prevention: stop smoking; reduce biomass fuel smoke exposure",
+    "Secondary prevention: inhaled bronchodilators to improve symptoms",
+    "Tertiary prevention: pulmonary rehabilitation improves exercise tolerance",
+    "Vaccination: annual influenza and pneumococcal polysaccharide vaccines",
+    "Screening: peak flow or spirometry if symptoms progress",
+    "Prognosis: chronic course; mortality linked to severity of airflow obstruction"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden worsening of breathlessness or chest tightness",
-  "New fever, chills, or purulent sputum",
-  "Swelling of ankles or sudden weight gain"
+  "Increased breathlessness at rest",
+  "Confusion or drowsiness",
+  "Coughing up blood",
+  "Severe chest pain",
+  "Rapid heartbeat with low oxygen"
  ],
  "faq": [
   {
-   "q": "Why does chronic bronchitis cause cyanosis?",
-   "a": "Mucus plugging and airway narrowing impair gas exchange, leading to low oxygen (hypoxaemia) that makes the skin appear bluish."
+   "q": "What defines chronic bronchitis?",
+   "a": "Productive cough on most days for 3 months in each of 2 consecutive years, after excluding other causes."
   },
   {
-   "q": "Can a non‑smoker develop chronic bronchitis?",
-   "a": "Yes; prolonged exposure to biomass fuel smoke, occupational dusts, or severe air pollution can cause the same airway changes."
+   "q": "What are common causes in low-resource settings?",
+   "a": "Tobacco smoke, biomass fuel smoke (wood/charcoal), occupational dusts, and air pollution."
   },
   {
-   "q": "Is chronic bronchitis reversible?",
-   "a": "Airflow limitation is largely irreversible, but quitting irritants and using bronchodilators can improve symptoms and slow progression."
+   "q": "What does 'blue bloater' describe?",
+   "a": "Advanced disease with cyanosis, peripheral oedema, and CO2 retention, typically in chronic bronchitis."
   }
  ],
  "exam": [
-  "State the clinical definition of chronic bronchitis and the histologic Reid index threshold.",
-  "Explain how you would stage disease severity using GOLD criteria.",
-  "List the three most common causes of chronic bronchitis in low‑resource settings and a key management step for each."
+  "What is the key diagnostic criterion for chronic bronchitis? — Productive cough on most days for at least 3 months in each of 2 consecutive years, after excluding other causes.",
+  "How does chronic bronchitis differ from emphysema in clinical presentation? — Chronic bronchitis presents with cough and sputum ('blue bloater'), while emphysema primarily causes breathlessness and hyperinflation.",
+  "Why is smoking cessation the most important management step? — It slows disease progression and reduces exacerbation frequency.",
+  "Which sign suggests development of cor pulmonale? — Peripheral oedema (ankle swelling) suggesting right heart strain.",
+  "What does a post-bronchodilator FEV1/FVC ratio below 0.7 indicate? — Fixed airflow obstruction consistent with COPD overlap.",
+  "Why are beta-blockers used with caution in chronic bronchitis? — They may worsen bronchospasm and mask tachycardia from CO2 retention.",
+  "What sputum finding suggests bacterial exacerbation? — Change to purulent (yellow/green) sputum with increased volume.",
+  "Which imaging finding excludes other causes of chronic cough? — Chest X-ray showing increased bronchovascular markings or ruling out pneumonia/ TB.",
+  "What ABG abnormality indicates CO2 retention in advanced disease? — Elevated PaCO2 (hypercapnia) with or without hypoxemia.",
+  "Why is penicillin or doxycycline a common first-line for exacerbation? — Covers typical respiratory pathogens in low-resource settings.",
+  "What finding on FBC suggests chronic hypoxia? — Polycythaemia (increased haemoglobin) as a compensatory mechanism."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male with a 30-year smoking history presents with a persistent cough productive of sputum for the last 18 months. He reports this occurs on most days and is worse in the mornings. Which of the following is the most appropriate next step in diagnosis?",
+   "o": [
+    "Chest X-ray",
+    "Sputum culture",
+    "Spirometry",
+    "ABG",
+    "CT chest"
+   ],
+   "a": 2,
+   "e": "Spirometry is the gold standard for diagnosing COPD and differentiating chronic bronchitis from other causes. It measures airflow obstruction (FEV1/FVC <0.7 post-bronchodilator). Chest X-ray is for exclusion, not diagnosis. Sputum culture is for exacerbations. ABG assesses severity. CT is for complications."
+  },
+  {
+   "q": "A 62-year-old male with chronic bronchitis presents with increasing dyspnea, peripheral edema, and jugular venous distension. His chest X-ray shows cardiomegaly with prominent pulmonary arteries. Which of the following pathophysiological mechanisms is most likely responsible for his current condition?",
+   "o": [
+    "Pulmonary vasoconstriction",
+    "Hypoxic pulmonary vasoconstriction",
+    "Pulmonary embolism",
+    "Left ventricular failure",
+    "Bronchial obstruction"
+   ],
+   "a": 1,
+   "e": "Chronic hypoxia in advanced chronic bronchitis causes hypoxic pulmonary vasoconstriction, leading to pulmonary hypertension. This increases right ventricular afterload, eventually causing right heart failure (cor pulmonale). Pulmonary embolism is a separate acute event. Left ventricular failure is not the primary mechanism."
+  },
+  {
+   "q": "A 50-year-old male with chronic bronchitis presents with a fever, increased sputum purulence, and dyspnea. His sputum Gram stain shows many neutrophils and occasional gram-negative rods. Which of the following is the most likely causative organism?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Haemophilus influenzae",
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa",
+    "Moraxella catarrhalis"
+   ],
+   "a": 1,
+   "e": "Haemophilus influenzae is the most common bacterial cause of chronic bronchitis exacerbations. Streptococcus pneumoniae is also common. Pseudomonas aeruginosa is seen in severe, recurrent exacerbations or in patients with bronchiectasis. The other options are less common."
+  },
+  {
+   "q": "A 60-year-old male with a 40-year smoking history presents with a chronic productive cough. His chest X-ray shows increased bronchovascular markings and a small amount of perihilar haziness. Which of the following is the most likely pathologic finding?",
+   "o": [
+    "Pulmonary fibrosis",
+    "Goblet cell hyperplasia",
+    "Pleural thickening",
+    "Atelectasis",
+    "Pulmonary edema"
+   ],
+   "a": 1,
+   "e": "Goblet cell hyperplasia and mucous gland hypertrophy are the hallmark pathologic changes in chronic bronchitis. This leads to mucus hypersecretion and the characteristic productive cough. The X-ray findings are non-specific and reflect chronic inflammation, not fibrosis or edema."
+  },
+  {
+   "q": "A 58-year-old male with chronic bronchitis is found to have a hemoglobin of 18.5 g/dL on routine blood work. Which of the following is the most likely explanation for this finding?",
+   "o": [
+    "Iron deficiency anemia",
+    "Chronic kidney disease",
+    "Secondary polycythemia",
+    "Thalassemia trait",
+    "Acute blood loss"
+   ],
+   "a": 2,
+   "e": "Chronic hypoxia in chronic bronchitis stimulates erythropoietin production, leading to secondary polycythemia (elevated hemoglobin). This is a compensatory mechanism. Iron deficiency, CKD, and thalassemia are not direct causes. Acute blood loss would cause a drop in hemoglobin."
+  },
+  {
+   "q": "A 65-year-old female with chronic bronchitis presents with a productive cough, wheeze, and increasing dyspnea. Her ABG shows pH 7.30, PaCO2 55 mmHg, PaO2 70 mmHg, and HCO3- 32 mEq/L. What is the most likely acid-base disturbance?",
+   "o": [
+    "Respiratory acidosis",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "Metabolic acidosis",
+    "Mixed respiratory acidosis and metabolic alkalosis"
+   ],
+   "a": 0,
+   "e": "The elevated PaCO2 indicates impaired carbon dioxide elimination, causing respiratory acidosis. The compensatory increase in HCO3- is appropriate for a chronic process. The pH is within normal limits, suggesting chronicity. This is a chronic respiratory acidosis."
+  },
+  {
+   "q": "A 55-year-old farmer from rural Kenya presents with 3 months of productive cough. Which finding confirms chronic bronchitis diagnosis?",
+   "o": [
+    "Chest X-ray showing hyperinflation",
+    "Spirometry FEV1/FVC < 0.7 post-bronchodilator",
+    "Productive cough for 3 months in 2 consecutive years",
+    "Sputum culture growing Haemophilus influenzae",
+    "Blood eosinophilia > 5%"
+   ],
+   "a": 2,
+   "e": "The diagnosis of chronic bronchitis is clinical: productive cough on most days for at least 3 months in each of 2 consecutive years, with other causes excluded. Spirometry confirms COPD but is not required for the chronic bronchitis label. Sputum culture is for exacerbation investigation."
+  },
+  {
+   "q": "Which occupational exposure is most strongly associated with chronic bronchitis in East African low-resource settings?",
+   "o": [
+    "Coal mining dust",
+    "Biomass fuel smoke from wood/charcoal",
+    "Asbestos fibers",
+    "Cotton dust",
+    "Silica sand"
+   ],
+   "a": 1,
+   "e": "Biomass fuel smoke (wood, charcoal) is a very important cause of chronic bronchitis in Kenya and other low-resource settings. Coal mining, asbestos, cotton and silica are less common contributors in this context."
+  },
+  {
+   "q": "A patient with chronic bronchitis presents with peripheral oedema and cyanosis. What is the most likely underlying mechanism?",
+   "o": [
+    "Left ventricular failure",
+    "Pulmonary hypertension leading to right heart failure",
+    "Renal disease with sodium retention",
+    "Hypoalbuminaemia from malnutrition",
+    "Deep vein thrombosis with embolism"
+   ],
+   "a": 1,
+   "e": "Peripheral oedema and cyanosis in chronic bronchitis indicate cor pulmonale (right heart failure) due to pulmonary hypertension from chronic lung disease. Left ventricular failure causes different signs. Renal disease and hypoalbuminaemia are not typical mechanisms."
+  },
+  {
+   "q": "In a patient with chronic bronchitis and severe airflow obstruction, which arterial blood gas abnormality is most characteristic?",
+   "o": [
+    "Low PaO2 with low PaCO2",
+    "Low PaO2 with high PaCO2",
+    "High PaO2 with low PaCO2",
+    "Normal PaO2 and normal PaCO2",
+    "High PaO2 with high PaCO2"
+   ],
+   "a": 1,
+   "e": "In advanced chronic bronchitis with CO2 retention, hypoxaemia and hypercapnia (high PaCO2) develop. Low PaCO2 occurs in early disease or with anxiety/hyperventilation. Normal values suggest mild disease."
+  },
+  {
+   "q": "Which sign on chest examination best suggests hyperinflation and air trapping in chronic bronchitis?",
+   "o": [
+    "Decreased breath sounds at bases",
+    "Prolonged expiratory phase with wheeze",
+    "Reduced chest expansion",
+    "Tactile fremitus increased",
+    "Egophony at lung bases"
+   ],
+   "a": 1,
+   "e": "Prolonged expiratory phase with wheeze reflects air trapping and obstruction. Decreased breath sounds, reduced chest expansion and tactile changes may occur but are less specific for the obstructive physiology."
+  },
+  {
+   "q": "A 60-year-old woman with chronic bronchitis is admitted with increased sputum purulence. Which investigation is most appropriate first step?",
+   "o": [
+    "Chest CT scan",
+    "Sputum culture and sensitivity",
+    "Pulmonary function tests",
+    "Serum C-reactive protein",
+    "Echocardiogram"
+   ],
+   "a": 1,
+   "e": "Sputum culture guides targeted antibiotic therapy during exacerbations. Chest CT, PFTs, CRP and echo are not first-line for an acute increase in sputum purulence without specific indications."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define chronic bronchitis and state the minimum symptom duration required for diagnosis.",
+   "marks": 5,
+   "answer": "Chronic bronchitis is a clinical diagnosis defined by productive cough on most days for at least 3 months in each of 2 consecutive years, with other causes excluded."
+  },
+  {
+   "q": "List two common non-tobacco causes of chronic bronchitis relevant in low-resource settings.",
+   "marks": 5,
+   "answer": "Biomass fuel smoke (wood/charcoal) and occupational dusts and fumes are common causes of chronic bronchitis in low-resource settings."
+  },
+  {
+   "q": "Describe the typical chest examination findings in a patient with chronic bronchitis.",
+   "marks": 5,
+   "answer": "Examination may reveal coarse crackles, rhonchi, wheeze, and in advanced disease, signs of cor pulmonale such as peripheral oedema and cyanosis."
+  },
+  {
+   "q": "Explain the significance of the Reid index in the pathology of chronic bronchitis.",
+   "marks": 5,
+   "answer": "The Reid index, measured as mucous-gland thickness divided by total bronchial wall thickness, is increased above 0.5 (classically abnormal at 0.4) in chronic bronchitis, reflecting mucous gland hypertrophy and goblet cell hyperplasia."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, and management of chronic bronchitis.",
+   "marks": 20,
+   "answer": "**Etiology and Pathophysiology** (5 marks) Chronic bronchitis is defined clinically as productive cough on most days for at least 3 months in each of 2 consecutive years, with other causes excluded. The major cause is tobacco smoke; in low-resource settings, biomass fuel smoke (wood/charcoal) and occupational dusts and fumes are very important. Pathologically, there is mucous gland hypertrophy and goblet cell hyperplasia, increasing the Reid index above 0.5, leading to mucus hypersecretion, chronic inflammation, and ciliary dysfunction. Airway narrowing and bronchial wall thickening contribute to airflow obstruction. **Clinical Features** (5 marks) The hallmark is a chronic productive cough, often worse in the morning. Patients experience recurrent exacerbations with purulent sputum, wheeze, and breathlessness. Examination may reveal coarse crackles, rhonchi, and wheeze. In advanced disease with cor pulmonale, signs include cyanosis, peripheral oedema, and features of CO2 retention ('blue bloater'). **Investigations** (5 marks) Spirometry post-bronchodilator is key; a FEV1/FVC ratio below 0.7 confirms COPD overlap. Chest X-ray may show increased bronchovascular markings and helps exclude other causes. Sputum culture is taken during exacerbations. Full blood count may show polycythaemia; arterial blood gas analysis assesses oxygenation and CO2 retention. **Management** (5 marks) Smoking cessation is the most effective intervention where applicable. Avoidance of biomass smoke and occupational irritants is crucial in resource-limited settings. Symptomatic relief includes bronchodilators (e.g., inhalers) and cough expectorants. Exacerbations require antibiotics if purulent sputum is present, and corticosteroids if severe. Long-term oxygen therapy is indicated for severe resting hypoxemia. Pulmonary rehabilitation improves exercise capacity and quality of life. **Complications** (0 marks, included in management) Complications include recurrent lower respiratory tract infections, progressive airflow limitation, respiratory failure, and cor pulmonale with right heart failure."
+  }
  ],
  "related": [
-  "Emphysema",
-  "COPD",
-  "Bronchiectasis",
-  "Asthma",
-  "Cor pulmonale",
-  "Pulmonary rehabilitation"
+  "Chronic Obstructive Pulmonary Disease (COPD)",
+  "Lower Respiratory Tract Infections",
+  "Tuberculosis",
+  "Bronchial Asthma",
+  "Lung Cancer",
+  "Occupational Lung Disease",
+  "Air Pollution and Health",
+  "Pulmonary Hypertension"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

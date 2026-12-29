@@ -1,170 +1,467 @@
 {
  "medical": true,
- "title": "Intussusception",
+ "clinicalScope": "Intussusception in children and adults, with emphasis on low-resource settings",
+ "title": "Bailey & Love's Short Practice of Surgery",
  "subject": "Surgery",
- "summary": "Intussusception is telescoping of one bowel segment into another, causing obstruction. In children it is often idiopathic; in adults a lead point is common. Prompt diagnosis and reduction are essential to prevent ischemia.",
+ "summary": "Intussusception is a bowel obstruction where one segment telescopes into an adjacent segment. It is most common in infants but can occur in adults, often due to a pathological lead point. Prompt reduction is required to prevent bowel ischaemia.",
  "aka": [
-  "Intussusception",
-  "Bowel invagination",
-  "Telescoping bowel"
+  "Telescoping bowel",
+  "Intussuscipiens"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Not primarily infectious"
+  },
+  {
+   "a": "Spread",
+   "b": "Not applicable, idiopathic or secondary"
+  },
+  {
+   "a": "Key test",
+   "b": "Ultrasound shows target sign"
+  },
+  {
+   "a": "First-line treat",
+   "b": "Air or enema reduction"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A segment of intestine (intussusceptum) slides into the adjacent distal segment (intussuscipiens), creating a bowel obstruction that can compromise blood flow.",
+   "h": "Definition and classification",
+   "p": "Intussusception occurs when a segment of bowel (intussusceptum) telescopes into an adjacent segment (intussuscipiens), causing luminal obstruction, venous compression, and potential ischaemia. In children it is often idiopathic; in adults a pathological lead point is frequently identified.",
    "b": [
-    "Classic triad: intermittent abdominal pain, vomiting, red‑currant jelly stool (rare).",
-    "Palpable sausage‑shaped mass in the right upper quadrant or periumbilical area."
+    "Idiopathic telescoping most common in infants 3-12 months",
+    "Adult cases often linked to a pathological lead point",
+    "Classification: idiopathic versus secondary to a lead point",
+    "Reduction attempts: enema (air or barium) as first line",
+    "Surgical intervention if reduction fails or perforation occurs",
+    "Recurrence possible if lead point not addressed"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Intussusception is the most common cause of intestinal obstruction in infants between 3 and 12 months of age. In low-resource settings, it presents frequently in this age group. Adult onset is less common and usually warrants investigation for an underlying cause.",
+   "b": [
+    "Peak incidence in infants 3-12 months of age",
+    "More common in males than females in early infancy",
+    "Higher reported rates in East Africa compared to global averages",
+    "Seasonal variation noted with peaks during hotter months",
+    "Adult cases often misdiagnosed as other causes of obstruction",
+    "No clear hereditary pattern in sporadic idiopathic cases"
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The ileocaecal region is the most common site due to anatomical factors. The mesentery provides a plane of dissection for telescopic movement. Blood supply from the superior mesenteric artery is vulnerable to compromise during reduction attempts.",
+   "b": [
+    "Ileocaecal junction is the most frequent intussusception site",
+    "Mesenteric attachments allow proximal segment to telescope distally",
+    "Superior mesenteric artery supplies the affected bowel segment",
+    "Venous compression precedes arterial ischaemia in progression",
+    "Reduction must preserve mesenteric blood flow",
+    "Right lower quadrant mass may represent the intussusceptum tip"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "In infants, the exact cause is often unknown, but lymphoid hyperplasia following viral infection is a leading hypothesis. In adults, a pathological lead point such as a tumour or polyp must be excluded. Risk factors include age, male sex, and recent gastrointestinal infection.",
+   "b": [
+    "Idiopathic cause linked to lymphoid hyperplasia post-virus",
+    "Adult aetiology: malignancy or polyp in >50% of cases",
+    "Recent gastrointestinal infection may trigger onset",
+    "Male predominance in infantile presentations",
+    "No definitive dietary risk factors established",
+    "Genetic syndromes rarely associated with adult cases"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Intussusception begins when a proximal bowel segment telescopes into a distal segment, triggering obstruction and compromised blood flow. This sequence leads to the classic clinical triad and laboratory abnormalities.",
+   "b": [
+    "Lead point initiates telescoping of proximal bowel into distal segment",
+    "Obstruction develops, causing bilious vomiting and abdominal distension",
+    "Venous compression precedes arterial compromise, leading to ischaemia",
+    "Ischaemia triggers mucosal bleeding, producing \"redcurrant jelly\" stool",
+    "Intra-abdominal pressure rises, potentially causing hypovolaemia and shock",
+    "Reduced peristalsis and fluid sequestration explain gasless abdomen on imaging"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The telescoping bowel segment undergoes mucosal ischemia, ulceration, and eventual necrosis if untreated. Gross and microscopic findings reflect the severity and duration of vascular compromise.",
+   "b": [
+    "Gross: sausage-shaped mass palpable in right upper quadrant or epigastrium",
+    "Gross: bowel wall becomes thickened, edematous, and hyperemic initially",
+    "Microscope: mucosal ulceration, submucosal hemorrhage, and inflammatory infiltrate",
+    "Microscope: villous blunting and crypt abscesses may be present",
+    "Microscope: transmural necrosis occurs in prolonged, untreated cases",
+    "Organs: primarily ileum and cecum; lead point may be Meckel's diverticulum or lymphoma"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with intermittent colicky abdominal pain, vomiting, and the classic triad of symptoms. Examination may reveal a palpable mass and signs of dehydration or shock depending on duration.",
+   "b": [
+    "Paroxysmal, severe periumbilical or right upper quadrant abdominal pain",
+    "Vomiting, initially bilious, later feculent if obstruction complete",
+    "\"Redcurrant jelly\" stool pathognomonic but present in only 10-60% of cases",
+    "Palpable sausage-shaped mass in right upper quadrant or epigastrium",
+    "Currant jelly stool indicates mucosal ischemia and venous congestion",
+    "Lethargy may precede abdominal signs, especially in infants under 2 years"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history seeks duration of symptoms, preceding illness, and any palpable abdominal mass. The examination focuses on abdominal inspection, auscultation, and palpation to identify the intussusception mass and assess for complications.",
+   "b": [
+    "History: intermittent, colicky pain episodes lasting 1-5 minutes, recurring",
+    "History: recent gastroenteritis may precede idiopathic intussusception",
+    "Examination: look for sausage-shaped mass in right upper quadrant or epigastrium",
+    "Examination: abdominal tenderness may be present, guarding if peritonitis develops",
+    "Examination: absence of stool on digital rectal examination does not exclude diagnosis",
+    "Examination: assess for signs of dehydration, shock, or peritonitis"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Imaging and clinical tests confirm the diagnosis and assess bowel viability. In low-resource settings, a history of intermittent colicky pain and a palpable sausage-shaped mass are key.",
+   "b": [
+    "Ultrasound shows a target sign (concentric rings) in the right upper quadrant indicating intussusception",
+    "Plain X-ray may be normal or show soft tissue mass; gasless abdomen suggests bowel obstruction",
+    "Air or barium enema reduces intussusception in 70-90% of cases and confirms diagnosis",
+    "Blood tests: leukocytosis may indicate ischemia; anemia suggests chronic blood loss",
+    "Metabolic acidosis (low pH, low bicarbonate) signals bowel ischemia or perforation",
+    "Type and screen blood may be needed if surgery is planned"
    ],
    "t": [
     {
-     "a": "Ultrasound (target or doughnut sign)",
-     "b": "Confirms intussusception and shows location; if positive, proceed to reduction."
+     "a": "Ultrasound",
+     "b": "Target sign confirms intussusception; absence rules it out"
     },
     {
-     "a": "Contrast enema (pneumatic or hydrostatic)",
-     "b": "Both diagnostic and therapeutic; demonstrates filling defect and may reduce the intussusception."
-    },
-    {
-     "a": "Plain abdominal X‑ray",
-     "b": "Looks for gasless abdomen or fluid‑filled loops; useful when ultrasound unavailable."
+     "a": "Barium/enema",
+     "b": "Reduces intussusception; therapeutic if successful"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Conditions causing acute abdominal pain in children must be excluded. A pathological lead point differentiates adult from pediatric intussusception.",
+   "b": [
+    "Appendicitis: migratory pain, right lower quadrant tenderness, rebound tenderness",
+    "Malrotation with volvulus: bilious vomiting, acute distress, 'empty' right upper quadrant",
+    "Meckel’s diverticulum: painless rectal bleeding, may mimic intussusception",
+    "Lymphadenitis: fever, tender groin nodes, no sausage-shaped mass",
+    "Hernia: reducible/irreducible lump in groin, associated bowel symptoms",
+    "Gastroenteritis: diarrhea, vomiting, no palpable mass or target sign"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is judged by duration of symptoms, presence of peritonitis, and signs of bowel ischemia.",
+   "p": "Severity depends on duration, ischemia, and perforation risk. Early presentation has better outcomes; delayed presentation risks bowel necrosis.",
    "b": [
-    "Stage I: transient, no perforation, viable bowel.",
-    "Stage II: persistent obstruction, bowel still viable.",
-    "Stage III: bowel necrosis or perforation – surgical emergency."
+    "Red currant jelly stool: pathognomonic for intussusception; indicates mucosal ischemia",
+    "Sausage-shaped mass: palpable in right upper quadrant or epigastrium between feeds",
+    "Vomiting: initially bilious, later feculent if obstruction complete",
+    "Lethargy: common in infants; may precede vomiting and abdominal signs",
+    "Shock: late sign suggesting perforation or massive fluid loss",
+    "Age > 3 years: higher risk of pathological lead point; requires surgical exploration"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes differ by age and setting.",
+   "h": "Management, step by step",
+   "p": "Initial management focuses on resuscitation, then reduction attempt. Surgery indicated if reduction fails or ischemia suspected. In low-resource settings, barium enema is first-line if available.",
    "b": [
-    "Children (0‑2 y): idiopathic (hypertrophied Peyer’s patches after viral infection, especially adenovirus).",
-    "Children in low‑resource settings: Meckel’s diverticulum, intestinal lymphoid hyperplasia from malaria or HIV.",
-    "Adults: tumour (benign or malignant), postoperative adhesions, Crohn’s disease, intestinal polyps, tuberculosis stricture."
+    "IV fluids: resuscitation with isotonic crystallate; correct dehydration and shock",
+    "Analgesia: paracetamol or ibuprofen for pain; avoid opioids masking symptoms",
+    "Barium enema: attempt reduction under fluoroscopy; success rate 70-90%",
+    "If enema fails: surgical reduction via laparotomy or laparoscopic approach",
+    "Resected bowel: assess viability; resect non-perfused segments; anastomose if possible",
+    "Post-procedure: monitor for recurrence; recurrence rate 5-10% requires follow-up",
+    "Antibiotics: co-amoxiclav if perforation or peritonitis suspected; cover gram-negative and anaerobic flora"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation evolves from intermittent colicky pain to constant pain with vomiting and possible bloody stool.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Intussusception involves one bowel segment telescoping into an adjacent segment, causing obstruction and ischaemia. In children, it is often idiopathic; in adults, a pathological lead point is likely. Surgical intervention is indicated when non-operative reduction fails, peritonitis develops, or a lead point is suspected.",
    "b": [
-    "Sudden, severe abdominal pain with drawing up of legs.",
-    "Non‑bilious vomiting early, becoming bilious as obstruction progresses.",
-    "Stool that may be dark, tarry, or described as red‑currant jelly."
+    "Indication: failed non-operative reduction with enema",
+    "Indication: peritonitis or signs of bowel ischaemia",
+    "Indication: suspected pathological lead point in adults",
+    "Step: reduction via laparotomy or laparoscopic approach",
+    "Step: resection of any pathological lead point if found",
+    "Step: bowel inspection for ischaemic damage and anastomosis if needed",
+    "Aftercare: nasogastric tube until bowel function returns",
+    "Aftercare: gradual refeeding and analgesia as required",
+    "Structure at risk: mesenteric vessels during reduction",
+    "Structure at risk: adjacent bowel segments for perforation"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use bedside tools first; imaging follows based on availability.",
-   "t": [
-    {
-     "a": "Focused history and exam",
-     "b": "Distinguishes intussusception from gastroenteritis or colic; look for pain pattern, vomiting, stool colour."
-    },
-    {
-     "a": "Point‑of‑care ultrasound",
-     "b": "Shows target sign; if not available, proceed to plain X‑ray."
-    },
-    {
-     "a": "Contrast enema (if ultrasound unavailable)",
-     "b": "Provides both diagnosis and reduction; watch for perforation risk."
-    },
-    {
-     "a": "Laboratory tests (CBC, electrolytes)",
-     "b": "Detect dehydration, anemia from bleeding; guide fluid resuscitation."
-    }
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management primarily involves non-operative reduction using contrast or air enema, which may also serve as diagnostic and therapeutic intervention. Post-operative or post-reduction care includes supportive medications as needed.",
+   "b": [
+    "Drug class: contrast media used for enema reduction",
+    "Mechanism: provides hydrostatic pressure and opacification to reduce intussusception",
+    "Pharmacokinetics: administered rectally; local action within bowel lumen",
+    "Important adverse effects: rectal perforation, contrast reaction, radiation exposure",
+    "Contraindication: suspected bowel perforation or peritonitis",
+    "Monitoring: vital signs during and after reduction attempt",
+    "Drug class: analgesics and antiemetics as supportive care",
+    "Mechanism: symptomatic relief of pain and nausea",
+    "Important adverse effects: opioid-related respiratory depression, serotonin syndrome risk",
+    "Contraindication: individual drug allergies or interactions",
+    "Monitoring: pain scores and hydration status"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify early to avoid bowel necrosis.",
+   "h": "Complications and red flags",
+   "p": "Intussusception can lead to bowel ischaemia, perforation, and peritonitis if not promptly treated. Delayed presentation or failure of reduction increases morbidity. Recurrence is possible, especially if a pathological lead point is present.",
    "b": [
-    "Persistent abdominal tenderness with guarding or rebound.",
-    "Signs of peritonitis: fever, tachycardia, hypotension.",
-    "Bloody stool with hemodynamic instability."
+    "Complication: bowel ischaemia leading to necrosis if untreated",
+    "Complication: intestinal perforation and generalised peritonitis",
+    "Complication: post-reduction vomiting and electrolyte imbalance",
+    "Red flag: bloody 'redcurrant jelly' stool per rectum",
+    "Red flag: palpable sausage-shaped abdominal mass",
+    "Red flag: persistent vomiting, lethargy, or shock",
+    "Red flag: failure of enema reduction within 30 minutes",
+    "Red flag: recurrence after initial successful reduction"
    ]
   },
   {
-   "h": "Management",
-   "p": "Stabilise, then attempt non‑operative reduction; surgery if that fails or complications arise.",
+   "h": "Special groups",
+   "p": "Presentation and management vary by age and physiological reserve. In children, idiopathic intussusception is most common; in adults, a lead point such as a tumour must be excluded. Special physiological states alter treatment choices.",
    "b": [
-    "IV fluids and electrolyte correction before any procedure.",
-    "Pneumatic or hydrostatic (saline) enema under fluoroscopy or ultrasound guidance – first‑line in children without perforation.",
-    "Surgical reduction (laparotomy or laparoscopy) if enema fails, perforation suspected, or adult with lead point.",
-    "Resect non‑viable bowel and send pathology if tumour suspected."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor for recurrence and address underlying cause.",
-   "b": [
-    "Observe for 24 h after successful reduction; repeat ultrasound if pain recurs.",
-    "In children with Meckel’s diverticulum or pathological lead point, plan elective surgery.",
-    "Educate caregivers on early signs of obstruction."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that mimic colicky pain and vomiting.",
-   "b": [
-    "Acute gastroenteritis – usually watery stool, no palpable mass.",
-    "Volvulus – may have similar obstruction but lacks target sign on ultrasound.",
-    "Hernia incarceration – external bulge, often reducible."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Beware of false‑negative imaging.",
-   "b": [
-    "Early intussusception may not show classic target sign on ultrasound; repeat if suspicion high.",
-    "Contrast enema can be normal if reduction already occurred spontaneously."
+    "Pregnancy: enema reduction generally avoided; surgical assessment preferred",
+    "Breastfeeding: continue if safe; peri-procedural antibiotics may be needed",
+    "Newborns and children: idiopathic in infants 3-12 months; ultrasound diagnosis",
+    "Older people: high index of suspicion for malignancy as lead point",
+    "Kidney disease: contrast enema caution; adjust imaging agents if used",
+    "Liver disease: coagulopathy may increase bleeding risk from procedures",
+    "HIV: no specific alteration in intussusception management; focus on comorbidities"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe, unrelenting abdominal pain with guarding",
-  "Vomiting that becomes bilious or profuse",
-  "Bloody stool with signs of shock"
+  "abdominal rigidity or inability to pass stool or flatus",
+  "high-grade fever or signs of peritonitis",
+  "persistent vomiting or bloody mucus stools",
+  "lethargy or altered consciousness in a child"
  ],
  "faq": [
   {
-   "q": "Why is intussusception more common in infants than adults?",
-   "a": "Infants have abundant lymphoid tissue that can swell after viral infections, creating a lead point; adults usually need a structural lesion."
+   "q": "What is the most common cause of intussusception in infants?",
+   "a": "Idiopathic, often following a viral illness."
   },
   {
-   "q": "Can a plain X‑ray diagnose intussusception?",
-   "a": "It may show a gasless abdomen or fluid‑filled loops but cannot confirm intussusception; ultrasound is preferred."
+   "q": "How does intussusception differ from simple bowel obstruction?",
+   "a": "It typically presents with colicky pain, a palpable sausage-shaped mass, and redcurrant jelly stools."
   },
   {
-   "q": "What is the role of surgery in children?",
-   "a": "Surgery is reserved for failed non‑operative reduction, perforation, or when a pathological lead point is identified."
+   "q": "What is the role of an enema in management?",
+   "a": "Air or contrast enema is both diagnostic and therapeutic; it reduces the intussusception in many cases."
   }
  ],
  "exam": [
-  "What bedside findings would make you suspect intussusception over gastroenteritis? — Intermittent colicky pain, palpable sausage‑shaped mass, and possible red‑currant jelly stool.",
-  "How does ultrasound differentiate intussusception from simple bowel loops? — Shows concentric rings (target sign) indicating telescoped bowel.",
-  "A child presents with vomiting and a palpable mass; ultrasound is unavailable. What is your next step? — Obtain a contrast enema, which can both diagnose and reduce the intussusception.",
-  "Why is pneumatic reduction preferred to hydrostatic in many centres? — Air is radiolucent, allowing clear fluoroscopic visualization and lower risk of electrolyte disturbance.",
-  "An adult with intussusception is found to have a tumour on imaging. What is the definitive management? — Surgical resection of the involved segment with oncologic margins.",
-  "What signs indicate progression to bowel necrosis requiring emergency surgery? — Persistent tenderness, guarding, fever, tachycardia, hypotension, and peritoneal signs.",
-  "How would HIV infection increase the risk of intussusception in children? — HIV‑related lymphoid hyperplasia creates a lead point in the ileum.",
-  "After successful enema reduction, what follow‑up is essential? — Observe for at least 24 h, repeat ultrasound if pain recurs, and assess for underlying lead point."
+  "What is the classic triad of intussusception symptoms? — Intermittent colicky abdominal pain, a palpable sausage-shaped right upper quadrant mass, and redcurrant jelly stools",
+  "Why is a lead point sought in adult intussusception? — Because adult cases are more likely to be secondary to a pathological lesion such as a tumour",
+  "What does a ‘gasless abdomen’ indicate on imaging? — Bowel loops filled with fluid suggesting intussusception or other fluid-filled obstructions",
+  "How does the ‘currant jelly’ stool sign result from the pathological process? — It represents mucus and blood from mucosal ischaemia and ulceration over the intussusceptum",
+  "What distinguishes intussusception from appendicitis in a child with acute abdomen? — Colicky pain, sausage-shaped mass, and redcurrant jelly stools versus migratory pain, rebound tenderness, and no mass",
+  "Why is barium enema generally avoided in suspected intussusception? — Risk of perforation if the bowel is ischaemic or perforated",
+  "What is the significance of lethargy in a child with intussusception? — It can be profound and may precede other symptoms, reflecting the severity of the presentation",
+  "Which imaging study confirms the diagnosis of intussusception? — Ultrasound showing a ‘target’ or ‘pseudokidney’ sign",
+  "What is the first-line non-operative reduction method? — Air or contrast enema under fluoroscopic or ultrasound guidance",
+  "When is surgical intervention necessary in intussusception? — If reduction fails, if there is evidence of bowel ischaemia or perforation, or if a lead point is identified and removed",
+  "What postoperative care is key after successful enema reduction? — Observation for recurrence and monitoring for signs of bowel ischaemia"
  ],
- "related": [
-  "Meckel’s diverticulum",
-  "Pediatric bowel obstruction",
-  "Volvulus",
-  "Hernia incarceration",
-  "Crohn’s disease",
-  "Intestinal lymphoma"
+ "mcqs": [
+  {
+   "q": "A 3-year-old presents with intermittent abdominal pain, vomiting, and a palpable right upper quadrant mass. What is the most likely diagnosis?",
+   "o": [
+    "Acute appendicitis",
+    "Intussusception",
+    "Henoch-Schonlein purpura",
+    "Pyloric stenosis",
+    "Wilms tumour"
+   ],
+   "a": 1,
+   "e": "Intussusception classically presents with intermittent colicky pain, vomiting, and a palpable sausage-shaped mass in the right upper quadrant. Appendicitis typically has constant pain starting periumbilical and localising to the right iliac fossa. Henoch-Schonlein purpura features palpable purpura and arthralgia. Pyloric stenosis presents with projectile vomiting in infants under 3 months. Wilms tumour usually presents as an asymptomatic abdominal mass."
+  },
+  {
+   "q": "Which finding on abdominal examination is most characteristic of intussusception in a child?",
+   "o": [
+    "Generalised peritonitis with rigidity",
+    "Sausage-shaped mass in the right upper quadrant",
+    "Distended bladder on percussion",
+    "Shifting dullness in the flanks",
+    "Epigastric tenderness with hepatomegaly"
+   ],
+   "a": 1,
+   "e": "A sausage-shaped mass in the right upper quadrant is the classic palpable finding in intussusception, representing the telescoped bowel. Generalised peritonitis suggests perforation. Shifting dullness indicates ascites. A distended bladder is a urinary finding. Hepatomegaly suggests chronic liver disease or cardiac failure."
+  },
+  {
+   "q": "A 6-month-old with intussusception is noted to have currant jelly stools. What does this signify?",
+   "o": [
+    "Bacterial infection of the bowel",
+    "Ischemic necrosis with mucosal bleeding",
+    "Allergic colitis",
+    "Meckel's diverticulum",
+    "Gallbladder pathology"
+   ],
+   "a": 1,
+   "e": "Currant jelly stools result from mucosal ischaemia and bleeding into the intestinal lumen, a hallmark of intussusception indicating bowel compromise. It is not due to bacterial infection. It is distinct from the red rash of Henoch-Schonlein purpura. It does not indicate Meckel's diverticulum, which typically presents with painless rectal bleeding. Gallbladder pathology does not cause gastrointestinal bleeding."
+  },
+  {
+   "q": "In a suspected case of intussusception, which investigation is the diagnostic imaging modality of choice?",
+   "o": [
+    "Plain abdominal X-ray",
+    "Upper gastrointestinal series",
+    "Ultrasound",
+    "CT scan with contrast",
+    "Barium enema"
+   ],
+   "a": 2,
+   "e": "Ultrasound is the preferred initial imaging modality for intussusception as it is non-invasive, avoids radiation, and can demonstrate the 'target' or 'pseudokidney' sign. Plain X-ray may be normal or show soft tissue mass. CT is highly sensitive but involves radiation. Upper GI series and barium enema are therapeutic as well as diagnostic but are not first-line imaging in many current protocols due to radiation and risk of perforation."
+  },
+  {
+   "q": "Which of the following is a recognised complication of intussusception if left untreated?",
+   "o": [
+    "Chronic constipation",
+    "Bowel perforation and peritonitis",
+    "Pancreatitis",
+    "Acute cholecystitis",
+    "Small bowel adenocarcinoma"
+   ],
+   "a": 1,
+   "e": "Bowel perforation can occur due to increasing intraluminal pressure and ischaemic necrosis, leading to chemical or bacterial peritonitis. Chronic constipation is not a typical acute complication. Pancreatitis and cholecystitis are unrelated entities. While some lead points like lymphoid hyperplasia are common in children, adenocarcinoma is a cause of intussusception in adults, not a complication of the intussusception itself."
+  },
+  {
+   "q": "A 2-year-old with intussusception presents with lethargy and pallor. What underlying mechanism is most likely?",
+   "o": [
+    "Anaemia from chronic blood loss",
+    "Hypovolemia due to fluid sequestration",
+    "Metabolic acidosis from sepsis",
+    "Reflex bradycardia from pain",
+    "Psychological conversion"
+   ],
+   "a": 1,
+   "e": "Fluid sequestration into the obstructed bowel loop leads to hypovolemia, which can manifest as lethargy and pallor in the early stages. While blood loss can occur (currant jelly stools), the acute presentation with lethargy is more typically due to hypovolemic shock. Metabolic acidosis and sepsis are later features if perforation occurs. Reflex bradycardia (Cushing's reflex) is associated with increased ICP, not abdominal pathology."
+  },
+  {
+   "q": "A 3-year-old presents with intermittent abdominal pain, vomiting, and a palpable right upper quadrant mass. What is the most likely diagnosis?",
+   "o": [
+    "Acute appendicitis",
+    "Intussusception",
+    "Henoch-Schonlein purpura",
+    "Pyloric stenosis",
+    "Wilms tumour"
+   ],
+   "a": 1,
+   "e": "Intussusception classically presents with paroxysmal abdominal pain, vomiting, and a sausage-shaped mass in the right upper quadrant. The other options do not match this triad."
+  },
+  {
+   "q": "Which finding on abdominal examination is most characteristic of intussusception in a child?",
+   "o": [
+    "Generalised rigidity",
+    "A sausage-shaped mass in the right upper quadrant",
+    "Guarding in the left iliac fossa",
+    "Shifting dullness",
+    "Periumbilical bruising"
+   ],
+   "a": 1,
+   "e": "A sausage-shaped mass, often described as a 'palpable sausage', is the hallmark abdominal finding. Generalised rigidity suggests peritonitis from a different cause."
+  },
+  {
+   "q": "A 2-year-old with intussusception is brought to a district hospital. What is the recommended first-line management?",
+   "o": [
+    "Immediate laparotomy",
+    "Barium enema reduction",
+    "IV fluids and observation",
+    "Nasogastric tube insertion",
+    "CT scan of the abdomen"
+   ],
+   "a": 1,
+   "e": "Barium or air enema is both diagnostic and therapeutic for intussusception when there are no signs of perforation. Surgery is reserved for failed reduction or peritonitis."
+  },
+  {
+   "q": "Which of the following is a recognised complication of intussusception if left untreated?",
+   "o": [
+    "Rectal prolapse",
+    "Gastro-oesophageal reflux",
+    "Biliary atresia",
+    "Nephrotic syndrome",
+    "Pancreatitis"
+   ],
+   "a": 0,
+   "e": "Prolonged intussusception can lead to bowel ischaemia, perforation, and peritonitis. Rectal prolapse is not a typical complication of the condition itself."
+  },
+  {
+   "q": "In which age group is intussusception most commonly seen, and what is the primary concern in older patients?",
+   "o": [
+    "Peak incidence 3-12 months; pathological lead point in adults",
+    "Peak incidence 1-3 years; idiopathic cause in adults",
+    "Peak incidence 6-24 months; viral etiology in adults",
+    "Peak incidence 1-5 years; intussuscipiens in children",
+    "Peak incidence 2-6 years; metastatic disease in adults"
+   ],
+   "a": 0,
+   "e": "Intussusception peaks between 3 and 12 months of age. In adults, a pathological lead point (such as a tumour) is the most common cause, unlike the idiopathic form seen in infants."
+  },
+  {
+   "q": "A previously healthy 18-month-old develops acute onset of vomiting and 'redcurrant jelly' stool. What is the immediate next step in management?",
+   "o": [
+    "Administer oral rehydration salts",
+    "Order an upper GI series",
+    "Perform a barium enema",
+    "Start broad-spectrum antibiotics",
+    "Schedule elective appendicectomy"
+   ],
+   "a": 2,
+   "e": "A barium or air enema is the standard next step to confirm the diagnosis and attempt non-operative reduction. Antibiotics are not indicated unless perforation is suspected."
+  }
  ],
+ "saqs": [
+  {
+   "q": "Describe the typical clinical features of intussusception in a child.",
+   "marks": 5,
+   "answer": "The classic triad is intermittent colicky abdominal pain, vomiting, and a palpable sausage-shaped mass. Currant jelly stools indicate bowel ischaemia. A history of preceding viral illness is common."
+  },
+  {
+   "q": "What is the most common pathological lead point for intussusception in adults?",
+   "marks": 5,
+   "answer": "In adults, a pathological lead point is present in most cases. The most common is a benign or malignant tumour, such as an adenocarcinoma or lymphoid hyperplasia."
+  },
+  {
+   "q": "Outline the initial imaging investigation of choice for suspected intussusception in a child.",
+   "marks": 5,
+   "answer": "Ultrasound is the first-line investigation. It typically shows a target or 'pseudokidney' sign representing the intussusceptum and intussuscipiens within the bowel wall."
+  },
+  {
+   "q": "Describe the non-operative reduction method using a barium or enema and its success rate.",
+   "marks": 5,
+   "answer": "Contrast or air enema under fluoroscopy is both diagnostic and therapeutic. It reduces intussusception in approximately 70-90% of cases, with higher success in idiopathic (children) than lead-point cases."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, and management of intussusception.",
+   "marks": 20,
+   "answer": "Pathophysiology (10 marks): Intussusception occurs when a segment of bowel (intussusceptum) telescopes into an adjacent segment (intussuscipiens), causing obstruction, venous compression, and eventual arterial ischaemia. In children, it is often idiopathic, frequently following viral infection. In adults, a pathological lead point, such as a tumour, is the presumed cause. Clinical Presentation (5 marks): The classic presentation in children is the triad of intermittent colicky abdominal pain, vomiting, and a palpable sausage-shaped right upper quadrant mass. Currant jelly stools indicate mucosal ischaemia and are a late sign. Presentation may be atypical in infants or the elderly. Management (5 marks): Initial management is resuscitation and analgesia. The gold standard investigation is ultrasound. Non-operative reduction with a contrast or air enema under fluoroscopy is first-line therapy, successful in the majority of paediatric cases. If reduction fails, perforation is suspected, or the patient is unstable, emergency laparotomy is required. In adults, surgery is more often indicated due to the high likelihood of a pathological lead point. Complications (0 marks as per instruction to cover causes/mechanism/features/investigations/management, complications are part of management discussion but not a separate mandatory heading if structure is strict, however standard teaching includes perforation and peritonitis as risks of delayed treatment)."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

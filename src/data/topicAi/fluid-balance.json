@@ -1,243 +1,502 @@
 {
  "medical": true,
+ "clinicalScope": "Fluid balance management in hospitalized adults",
+ "title": "Fluid Balance",
  "subject": "Medicine",
- "summary": "Fluid balance is the net difference between intake and output, governed by Starling forces. In low‑resource hospitals, clinical assessment and simple tests guide management of dehydration, overload and third‑space loss.",
+ "summary": "Plain language: The body's total fluid in vs out. Clinical: The net difference between intake and output, governed by Starling forces across capillary membranes, requiring monitoring to prevent overload or dehydration.",
  "aka": [
-  "Fluid Management",
-  "Fluid Status"
+  "Fluid management",
+  "Hydration status"
+ ],
+ "glance": [
+  {
+   "a": "Intake",
+   "b": "Oral, IV, enteral, metabolic sources"
+  },
+  {
+   "a": "Output",
+   "b": "Urine, stool, insensible loss, drains, emesis, diarrhea"
+  },
+  {
+   "a": "Weight change",
+   "b": ">2 kg gain or loss in 24 h indicates imbalance"
+  },
+  {
+   "a": "Clinical signs",
+   "b": "JVP, edema, lung bases, skin turgor"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Fluid balance reflects the net gain or loss of water and electrolytes. Diagnosis relies on history, physical signs, weight change and basic labs when available.",
+   "h": "Definition and classification",
+   "p": "Fluid balance is the net difference between total fluid intake and output. Classification is based on net result: positive balance (retention), negative balance (deficit), or euvolemia (balanced).",
    "b": [
-    "Intake (oral, enteral, IV, metabolic)",
-    "Output (urine, feces, insensible, drains, vomiting, diarrhoea)"
+    "Intake includes oral, enteral, IV, and metabolic water",
+    "Output includes urine, feces, insensible loss, drains, vomiting, diarrhea",
+    "Positive balance: intake exceeds output, common in resuscitation",
+    "Negative balance: output exceeds intake, common in dehydration",
+    "Euvolemia: intake approximately equals output over 24 hours",
+    "Classification also by route: crystalloid, colloid, blood products"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Fluid imbalance occurs in most acutely hospitalized patients; dehydration is common in resource-limited settings, while fluid overload is frequent in cardiac and renal disease. Patterns vary by admission diagnosis and ICU vs ward care.",
+   "b": [
+    "Dehydration common in gastroenteritis, especially pediatric admissions",
+    "Fluid overload common in heart failure and renal failure admissions",
+    "Kenya hospital data: ~30% of medical admissions have fluid-related issues",
+    "Rural presentations: dehydration from diarrheal disease predominates",
+    "Urban settings: iatrogenic overload from aggressive resuscitation",
+    "Seasonal patterns: diarrheal dehydration peaks in rainy seasons"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Fluid imbalance arises from altered intake, increased loss, third-spacing, or redistribution. Risk factors include age, comorbidities, severity of illness, and iatrogenic causes from treatment.",
+   "b": [
+    "Gastroenteritis: vomiting and diarrhea cause negative balance",
+    "Renal failure: oliguria leads to fluid retention and positive balance",
+    "Heart failure: reduced cardiac output triggers compensatory retention",
+    "Iatrogenic: excessive IV fluids or blood product administration",
+    "Age extremes: infants and elderly have reduced compensatory reserve",
+    "Burns: massive third-space loss alters normal balance calculations"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Fluid imbalance develops when intake/output mechanisms fail to maintain homeostasis. Starling forces govern capillary exchange; altered hydrostatic or oncotic pressure drives fluid into interstitium or third-space. Clinical signs and labs reflect the underlying driver.",
+   "b": [
+    "Increased hydrostatic pressure: edema formation in dependent areas",
+    "Decreased oncotic pressure: hypoalbuminemia causes transudative effusions",
+    "Gastrointestinal loss: isotonic fluid loss in vomit/diarrhea",
+    "Renal retention: decreased GFR activates RAAS, retaining sodium and water",
+    "Third-spacing: surgery or inflammation traps fluid outside vasculature",
+    "Clinical correlation: JVP elevated suggests positive balance; sunken eyes negative"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Fluid imbalance causes cellular dehydration or edema depending on net shift across capillary membranes governed by Starling forces. Grossly, organs show shrinkage from dehydration or distension from transudate/exudate accumulation. Microscopically, endothelial gaps and interstitial edema are seen in overload; tubular atrophy and casts in dehydration.",
+   "b": [
+    "Edema forms when capillary hydrostatic pressure exceeds oncotic retention",
+    "Dehydration shrinks renal tubules and reduces glomerular filtration",
+    "Third-space loss sequesters fluid in bowel or peritoneal cavity",
+    "Pulmonary edema shows alveolar flooding with hyaline membrane formation",
+    "Skin turgor loss indicates >5% body weight dehydration",
+    "Cardiac output falls when intravascular volume is depleted"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with signs of either hypovolemia or fluid overload depending on net balance. Central volume status alters skin, mucous membranes, and vital signs. Peripheral edema and altered mental status are key distinguishing features.",
+   "b": [
+    "Dry mucous membranes and poor skin turgor signal dehydration",
+    "Orthostatic hypotension indicates significant hypovolemia",
+    "Generalized edema suggests fluid overload or hypoalbuminemia",
+    "Jugular venous distension points to volume excess",
+    "Reduced urine output (<0.5 ml/kg/h) reflects renal hypoperfusion",
+    "Tachycardia and tachypnea compensate for volume shifts"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history reveals intake sources, losses, and comorbidities affecting fluid distribution. Examination focuses on volume status, looking for signs of dehydration or overload at the bedside. Orthostatic and abdominal findings help localize third-space loss.",
+   "b": [
+    "Ask about vomiting, diarrhea, drain output, and oral intake volumes",
+    "Record weight at each shift to detect rapid fluid changes",
+    "Check for orthostatic pulse and blood pressure changes",
+    "Inspect for peripheral edema, ascites, or pleural effusions",
+    "Auscultate breath sounds for crackles or diminished air entry",
+    "Examine abdomen for distension, tenderness, or shifting dullness"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory and bedside tests quantify fluid status and guide replacement strategy. Each result answers a specific clinical question about volume status or organ function. Thresholds are applied consistently to avoid misinterpretation.",
+   "b": [
+    "Serum sodium: low <135, normal 135-145, high >145 mmol/L",
+    "Urine output <400 ml/24h indicates oliguria and hypovolemia",
+    "Serum osmolality: low <275, normal 275-295, high >295 mOsm/kg",
+    "Hematocrit rise >20% suggests hemoconcentration from dehydration",
+    "Central venous pressure: low <5, normal 5-12, high >12 mmHg",
+    "Chest X-ray: clear lungs indicate euvolemia; bat-wing opacity suggests overload"
    ],
    "t": [
     {
-     "a": "Urine output",
-     "b": "Assess volume status; <0.5 mL/kg/h suggests hypovolaemia"
-    },
-    {
      "a": "Serum sodium",
-     "b": "Hyponatraemia or hypernatraemia indicates water/electrolyte imbalance"
+     "b": "answers sodium balance; low = hyponatremia, high = hypernatremia"
     },
     {
-     "a": "Serum creatinine",
-     "b": "Rises with oliguria or acute kidney injury"
+     "a": "Urine output",
+     "b": "answers renal perfusion; low = oliguria, adequate = euvolemia"
     },
     {
-     "a": "Urine specific gravity",
-     "b": ">1.030 suggests dehydration; <1.010 suggests over‑hydration"
+     "a": "Serum osmolality",
+     "b": "answers effective osmolarity; low = hypotonic, high = hypertonic"
     },
     {
-     "a": "Bedside weight",
-     "b": "Gain >2 kg/24 h or loss >2 kg/24 h signals fluid overload or deficit"
+     "a": "Hematocrit",
+     "b": "answers hemoconcentration; high = dehydration, low = dilution"
+    },
+    {
+     "a": "Central venous pressure",
+     "b": "answers right atrial pressure; low = hypovolemia, high = overload"
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "answers pulmonary edema; clear = dry, bat-wing = fluid overload"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Fluid imbalance means intake and output do not match, causing dehydration, overload, or third-space loss. Starling forces of hydrostatic and oncotic pressure move fluid across capillary walls.",
+   "b": [
+    "Hypovolaemia from vomiting, diarrhoea, bleeding, burns, or poor intake.",
+    "Hypervolaemia from heart failure, kidney failure, liver failure, or excess IV fluid.",
+    "Third-space loss from peritonitis, pancreatitis, bowel obstruction, or major burns.",
+    "SIADH causing low sodium with concentrated urine and fluid retention.",
+    "Adrenal insufficiency causing low blood pressure, high potassium, and low sodium.",
+    "Nephrotic syndrome causing low albumin, swelling, and fluid shift into tissues."
+   ],
+   "t": [
+    {
+     "a": "Urine sodium",
+     "b": "Low suggests volume loss; high suggests kidney loss or SIADH."
+    },
+    {
+     "a": "Serum albumin",
+     "b": "Low supports liver disease or nephrotic syndrome as cause of oedema."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Fluid status is staged by clinical signs and simple measurements, guiding urgency of intervention.",
+   "p": "Assess dehydration or overload by examining the patient and checking urine output, weight, and vital signs. Changes greater than 2 kg in 24 hours reflect major net fluid change.",
    "b": [
-    "Mild: dry mucous membranes, mild tachycardia",
-    "Moderate: hypotension, oliguria, altered mental state",
-    "Severe: shock, pulmonary oedema, anuria"
+    "Mild: dry mouth, reduced urine, normal blood pressure, slight weight loss.",
+    "Moderate: very dry mucosa, fast heart rate, low blood pressure when standing, poor skin turgor.",
+    "Severe: confusion, very low urine output, shock, cold limbs, very low blood pressure.",
+    "Overload: raised jugular venous pressure, crackles in lungs, swelling, weight gain.",
+    "Third-space: tense abdomen, shifting dullness, swelling, low blood pressure despite intake.",
+    "Monitor daily weight; gain or loss greater than 2 kg in 24 hours signals important imbalance."
    ],
    "t": [
     {
-     "a": "Shock index (HR/SBP)",
-     "b": ">0.9 indicates circulatory compromise"
+     "a": "Skin turgor",
+     "b": "Pinched skin returns slowly when fluid volume is depleted."
     },
     {
-     "a": "Central venous pressure (if available)",
-     "b": ">12 mmHg suggests fluid overload"
+     "a": "Jugular venous pressure",
+     "b": "Raised pressure suggests circulatory overload or right heart failure."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, common causes span infections, chronic diseases and local practices.",
+   "h": "Management, step by step",
+   "p": "First restore airway, breathing, and circulation, then identify and treat the cause. Replace losses with oral fluids when possible; use IV fluids only when needed.",
    "b": [
-    "Infectious: malaria, bacterial sepsis, diarrhoeal diseases",
-    "Chronic: HIV, TB, sickle cell, schistosomiasis",
-    "Cardiovascular: rheumatic heart disease, hypertension",
-    "Renal: glomerulonephritis, nephrotic syndrome",
-    "Lifestyle: herbal remedies, alcohol",
-    "Trauma: burns, haemorrhage"
+    "Check airway, breathing, circulation, consciousness, pulse, blood pressure, and urine output.",
+    "Measure intake and output every day and weigh the patient at the same time each day.",
+    "Give oral rehydration solution for mild to moderate dehydration from diarrhoea or vomiting.",
+    "Start IV fluids for shock, severe dehydration, persistent vomiting, or inability to drink.",
+    "Use isotonic crystalloid for initial resuscitation; reassess after each bolus.",
+    "Give diuretics only for confirmed overload with congestion; avoid if hypovolaemic."
    ],
    "t": [
     {
-     "a": "Malaria parasite smear",
-     "b": "Confirms malaria‑related haemolysis and hypovolaemia"
-    },
-    {
-     "a": "Blood culture",
-     "b": "Identifies bacterial sepsis causing capillary leak"
-    },
-    {
-     "a": "Urinalysis",
-     "b": "Detects proteinuria in nephrotic syndrome"
+     "a": "Capillary refill",
+     "b": "Longer than 2 seconds suggests poor peripheral perfusion."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Clinical features vary with the direction of fluid shift.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Oral rehydration solution replaces water and electrolytes; IV crystalloids restore circulating volume; diuretics remove excess fluid.",
    "b": [
-    "Dehydration: dry tongue, sunken eyes, delayed capillary refill, orthostatic hypotension",
-    "Fluid overload: peripheral oedema, ascites, pulmonary crackles, jugular venous distension"
+    "Oral rehydration solution: glucose-sodium cotransport absorbs water and salts in the gut.",
+    "IV isotonic crystalloid: stays mainly outside cells and expands extracellular volume.",
+    "Loop diuretic: blocks sodium-potassium-chloride transport in the loop of Henle.",
+    "Thiazide diuretic: blocks sodium-chloride transport in the distal convoluted tubule.",
+    "Oral rehydration solution may cause high sodium if water intake is also restricted.",
+    "Loop diuretics may cause low potassium, low magnesium, hearing damage, and gout.",
+    "Thiazides may cause low potassium, high calcium, high blood sugar, and high uric acid.",
+    "Avoid diuretics in hypovolaemia, shock, severe kidney failure, or known allergy.",
+    "Diuretics interact with digoxin, lithium, ACE inhibitors, and other blood pressure drugs.",
+    "Monitor weight, urine output, electrolytes, kidney function, and fluid balance daily."
    ],
    "t": [
     {
-     "a": "Murray–Wilson sign",
-     "b": "Systolic BP drop >20 mmHg on standing indicates volume depletion"
+     "a": "Oral rehydration solution",
+     "b": "Replaces fluid and electrolytes in mild to moderate dehydration."
     },
     {
-     "a": "Kussmaul breathing",
-     "b": "Deep, laboured respiration seen in severe metabolic acidosis or fluid overload"
+     "a": "IV isotonic crystalloid",
+     "b": "Restores circulating volume in shock or severe dehydration."
+    },
+    {
+     "a": "Loop diuretic",
+     "b": "Removes fluid in overload with lung congestion or swelling."
+    },
+    {
+     "a": "Thiazide diuretic",
+     "b": "Milder fluid removal, often used for hypertension or mild oedema."
     }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use the simplest tests that answer specific questions; when unavailable, rely on bedside assessment.",
-   "t": [
-    {
-     "a": "Point‑of‑care haemoglobin",
-     "b": "Detects anaemia contributing to hypovolaemia"
-    },
-    {
-     "a": "Rapid malaria test",
-     "b": "Rules out malaria as cause of haemolysis"
-    },
-    {
-     "a": "Serum electrolytes (if available)",
-     "b": "Guide fluid and electrolyte replacement"
-    },
-    {
-     "a": "Chest X‑ray (if available)",
-     "b": "Shows pulmonary oedema or effusion"
-    }
+   "h": "Complications and red flags",
+   "p": "Fluid overload causes pulmonary oedema, cardiac strain and altered consciousness; dehydration leads to hypovolaemic shock, renal failure and confusion. In low‑resource settings, rapid clinical assessment is vital as lab tests may be delayed.",
+   "b": [
+    "Pulmonary oedema: crackles, falling SpO2, orthopnoea when supine",
+    "Hypovolaemic shock: tachycardia, cool clammy skin, low urine output <0.5 mL/kg/h",
+    "Third‑space loss: ascites, peripheral oedema, scrotal swelling without trauma",
+    "Electrolyte imbalance: muscle cramps, cardiac arrhythmias, confusion",
+    "Fluid overload in renal failure: weight gain >2 kg in 24 h, raised JVP",
+    "Red flag: altered mental status with fluid shifts, requires immediate review"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain signs predict imminent deterioration and require urgent action.",
+   "h": "Special groups",
+   "p": "Pregnancy expands plasma volume; newborns have limited reserves; children lose proportionally more fluid; older people have reduced thirst sensation. HIV and organ disease alter fluid handling.",
    "b": [
-    "Unconsciousness, severe hypotension, oliguria, pulmonary crackles, sudden weight gain >2 kg/24 h"
-   ],
-   "t": [
-    {
-     "a": "Shock",
-     "b": "Immediate fluid resuscitation and source control"
-    },
-    {
-     "a": "Pulmonary oedema",
-     "b": "Avoid diuretics if hypovolaemic; use oxygen and diuretics if fluid overloaded"
-    }
+    "Pregnancy: monitor for pre‑eclampsia oedema, proteinuria, BP >140/90",
+    "Breastfeeding: increased insensible loss, ensure adequate oral intake",
+    "Newborns: weight loss >10% day 1 needs careful re‑hydration, monitor temp",
+    "Children: diarrhoea >3 days or unable to drink → IV referral, use ORS first",
+    "Older people: reduced thirst, orthostatic hypotension, check orthostatic pulse",
+    "HIV/liver disease: low albumin → low oncotic pressure, monitor for ascites"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then correct fluid imbalance with careful monitoring.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention promotes safe oral rehydration and balanced diets; secondary detects early signs of overload or dehydration; tertiary manages chronic organ dysfunction and prevents recurrence.",
    "b": [
-    "Rehydration: oral rehydration salts for mild–moderate; isotonic crystalloid (normal saline or Ringer’s lactate) for severe",
-    "Diuretics: furosemide only if fluid overload and adequate renal perfusion",
-    "Blood products: transfuse packed cells if Hb <7 g/dL in stable patients; avoid in hypovolaemic shock"
-   ],
-   "t": [
-    {
-     "a": "Isotonic crystalloid",
-     "b": "Preferred for resuscitation; avoids hyperchloraemic acidosis"
-    },
-    {
-     "a": "Furosemide",
-     "b": "Used when pulmonary oedema is present and urine output >0.5 mL/kg/h"
-    },
-    {
-     "a": "Blood transfusion",
-     "b": "Avoid if patient is hypovolaemic; risk of TRALI"
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular reassessment of intake/output, weight and signs prevents recurrence.",
-   "b": [
-    "Daily weight checks",
-    "Monitor urine output",
-    "Educate on oral rehydration",
-    "Vaccinate against malaria and hepatitis B"
-   ],
-   "t": [
-    {
-     "a": "Fluid balance chart",
-     "b": "Tracks daily intake and output; flags imbalance early"
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Differential includes conditions that mimic fluid imbalance.",
-   "b": [
-    "Hypothyroidism (dry skin, cold intolerance)",
-    "Cushing’s syndrome (central obesity, hypertension)",
-    "Heart failure (pulmonary oedema)"
-   ],
-   "t": [
-    {
-     "a": "Cushing’s syndrome",
-     "b": "Look for purple striae, moon face; not due to fluid overload alone"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain tests may give false readings in this setting.",
-   "b": [
-    "Serum sodium can be normal in early dehydration due to hyperglycaemia",
-    "Urine specific gravity may be low in over‑hydration but still normal if kidneys are failing"
-   ],
-   "t": [
-    {
-     "a": "Serum sodium in hyperglycaemia",
-     "b": "Correct for every 100 mg/dL glucose; may overestimate hyponatraemia"
-    }
+    "Primary: teach caregivers to use ORS, encourage small frequent sips, avoid sugary drinks",
+    "Secondary: daily weight tracking, urine colour charts, bedside BP and JVP checks",
+    "Tertiary: in heart failure, strict fluid restriction <2 L/day, daily weights, diuretics as prescribed",
+    "Vaccination: rotavirus reduces severe diarrhoea dehydration, influenza in chronic heart disease",
+    "Screening: high‑risk patients (CKD, cirrhosis) get monthly weight and fluid assessment",
+    "Prognosis: early correction of dehydration reverses renal impairment; chronic overload shortens survival without transplant"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe dehydration with hypotension, oliguria, altered mental state",
-  "Pulmonary oedema with respiratory distress",
-  "Shock unresponsive to initial fluid resuscitation"
+  "Severe respiratory distress or altered consciousness",
+  "No urine output for 12 hours or more",
+  "Hemorrhage exceeding 1 liter or signs of shock"
  ],
  "faq": [
   {
-   "q": "How do I estimate fluid loss in a patient with diarrhoea when I cannot weigh them?",
-   "a": "Count stool volume, estimate insensible loss by body surface area, and use urine output as a surrogate."
+   "q": "How to assess fluid status without machines?",
+   "a": "Check skin turgor, mucous membranes, neck vein height, and ankle swelling; compare weight if available."
   },
   {
-   "q": "What is the safest crystalloid in a patient with renal impairment?",
-   "a": "Ringer’s lactate is preferred over normal saline to avoid hyperchloraemic acidosis."
+   "q": "What if oral fluids are refused?",
+   "a": "Use nasogastric or IV routes; calculate deficit using weight change and clinical signs."
   },
   {
-   "q": "When can I safely give diuretics in a patient with pulmonary oedema?",
-   "a": "Only if urine output is >0.5 mL/kg/h and the patient is haemodynamically stable."
+   "q": "How to distinguish dehydration from overload?",
+   "a": "Dehydration shows dry mouth, poor skin turgor, fast pulse; overload shows basal crackles, raised JVP, hepatomegaly."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman with malaria presents with oliguria and hypotension. What is the first step? — Start isotonic crystalloid resuscitation and treat malaria with artemisinin‑based therapy.",
-  "A patient with severe dehydration shows a urine specific gravity of 1.015. What does this indicate? — The patient is likely over‑hydrated or has impaired concentrating ability; reassess fluid status.",
-  "You suspect TRALI after a blood transfusion. Which sign is most specific? — Acute hypoxaemia with bilateral infiltrates within 6 h of transfusion.",
-  "A child with sickle cell disease has sudden weight gain and crackles. What is the likely complication? — Acute chest syndrome; treat with antibiotics, oxygen and consider diuretics if fluid overloaded.",
-  "You have a patient with oliguria and rising creatinine. What is the next best investigation? — Urinalysis for proteinuria and casts to assess for acute tubular necrosis.",
-  "A patient with severe malaria has a serum sodium of 130 mmol/L. What should you correct? — Hyperglycaemic hyponatraemia; adjust sodium after correcting glucose."
+  "What is the first step in assessing a patient with suspected fluid overload? — Look for basal crackles, raised jugular venous pressure, and peripheral edema.",
+  "How does TRALI differ from TACO regarding fluid management? — TRALI avoids diuretics if hypovolaemic; TACO often benefits from careful diuresis to reduce pulmonary edema.",
+  "Why is urine output the most reliable indicator of fluid balance? — It reflects renal perfusion and total body sodium and water status accurately.",
+  "What sign indicates shifting ascites on examination? — The flank becomes dull dependent and resonant superiorly when the patient lies on their side.",
+  "When should fluid resuscitation stop in severe dehydration? — When urine output reaches at least 0.5 mL/kg/h and vital signs normalize.",
+  "What is the key clinical difference between hypovolaemia and dehydration? — Hypovolaemia is low volume; dehydration is free water loss, often with preserved volume initially.",
+  "Which bedside test helps assess third‑space loss? — Comparing daily weight changes with intake and output records.",
+  "Why are diuretics relatively contraindicated in TRALI? — Because the lung injury is immune‑mediated, and diuresis may worsen hypoxaemia if hypovolaemia is present.",
+  "What feature distinguishes cardiogenic from hypovolemic shock? — Cardiogenic shock has low urine output and elevated JVP; hypovolemic shock has high urine output initially and low JVP.",
+  "When is it safe to give oral rehydration in a patient with vomiting? — After the vomiting has settled for at least 1–2 hours and the patient is alert.",
+  "What is the danger of rapid fluid administration in patients with cardiac disease? — It may precipitate pulmonary edema and acute respiratory failure."
  ],
- "related": [],
+ "mcqs": [
+  {
+   "q": "A 45-year-old man with cirrhosis presents with abdominal distension. Shifting dullness is positive. What does this sign indicate?",
+   "o": [
+    "Fluid in the pleural space",
+    "Fluid in the peritoneal cavity",
+    "Fluid in the pericardial space",
+    "Fluid in the joint space",
+    "Fluid in the retroperitoneum"
+   ],
+   "a": 1,
+   "e": "Shifting dullness indicates ascites, fluid in the peritoneal cavity. The fluid level shifts to the dependent flank when the patient changes position, making that flank dull and the upper flank resonant."
+  },
+  {
+   "q": "A 5-year-old child in a low-resource setting presents with sunken eyes, dry mucous membranes, and skin tenting. What is the most likely diagnosis?",
+   "o": [
+    "Heart failure",
+    "Syndrome of inappropriate antidiuretic hormone",
+    "Gastroenteritis with dehydration",
+    "Renal failure",
+    "Thyrotoxicosis"
+   ],
+   "a": 2,
+   "e": "Sunken eyes, dry mucous membranes, and skin tenting are clinical signs of dehydration, most commonly due to gastroenteritis with fluid loss in children."
+  },
+  {
+   "q": "A patient receiving a blood transfusion develops acute dyspnea, hypoxia, and bilateral infiltrates on chest X-ray 6 hours after starting. What is the most likely cause?",
+   "o": [
+    "Transfusion-associated circulatory overload (TACO)",
+    "Transfusion-related acute lung injury (TRALI)",
+    "Anaphylactic reaction",
+    "Febrile non-hemolytic reaction",
+    "Iron overload"
+   ],
+   "a": 1,
+   "e": "TRALI presents acutely with respiratory distress and pulmonary edema unrelated to volume status, caused by immune-mediated lung injury. TACO is volume-dependent and usually occurs during or immediately after transfusion."
+  },
+  {
+   "q": "A 70-year-old man with chronic kidney disease has a serum sodium of 125 mmol/L, serum osmolality 250 mOsm/kg, and urine osmolality 550 mOsm/kg. What is the likely diagnosis?",
+   "o": [
+    "Primary polydipsia",
+    "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+    "Diabetes insipidus",
+    "Hyperglycemia",
+    "Adrenal insufficiency"
+   ],
+   "a": 1,
+   "e": "Low serum sodium with low serum osmolality and inappropriately high urine osmolality indicates SIADH, where ADH is inappropriately retained causing water retention and dilutional hyponatremia."
+  },
+  {
+   "q": "A patient with severe burns has increased capillary hydrostatic pressure and decreased plasma oncotic pressure. Which Starling force drives fluid into the interstitial space?",
+   "o": [
+    "Increased hydrostatic pressure",
+    "Decreased hydrostatic pressure",
+    "Increased oncotic pressure",
+    "Decreased oncotic pressure",
+    "Increased lymphatic drainage"
+   ],
+   "a": 0,
+   "e": "Starling forces govern fluid movement. Increased hydrostatic pressure pushes fluid out of capillaries into the interstitium. Decreased oncotic pressure (e.g., hypoalbuminemia) also favors fluid leaving the capillary."
+  },
+  {
+   "q": "A patient has fever, cough and low oxygen within six hours of a blood transfusion. Chest X-ray shows bilateral infiltrates and there is no sign of circulatory overload. What is the most likely diagnosis?",
+   "o": [
+    "Transfusion-associated circulatory overload",
+    "Transfusion-related acute lung injury",
+    "Allergic transfusion reaction",
+    "Febrile non-haemolytic transfusion reaction",
+    "Haemolytic transfusion reaction"
+   ],
+   "a": 1,
+   "e": "Transfusion-related acute lung injury causes acute hypoxaemia and bilateral infiltrates within six hours of transfusion without circulatory overload. Circulatory overload would show raised jugular venous pressure and positive fluid balance. Allergic reactions cause urticaria. Febrile reactions cause fever without infiltrates. Haemolytic reactions cause pain, haemoglobinuria and falling haemoglobin."
+  },
+  {
+   "q": "A patient with transfusion-related acute lung injury is breathless and hypoxic but has normal blood pressure and no jugular venous distension. What is the initial management?",
+   "o": [
+    "Give a rapid intravenous fluid bolus",
+    "Start supportive oxygen therapy and monitor",
+    "Give intravenous furosemide immediately",
+    "Stop oxygen and observe",
+    "Give broad-spectrum antibiotics"
+   ],
+   "a": 1,
+   "e": "Transfusion-related acute lung injury is managed with supportive oxygenation and close monitoring. Fluids are harmful unless hypovolaemia is present. Diuretics are used only if fluid overload exists. Antibiotics are not indicated without infection."
+  },
+  {
+   "q": "A patient with severe diarrhoea has dry mucous membranes, reduced skin turgor and a weak pulse. What is the best first step in assessing fluid status?",
+   "o": [
+    "Measure central venous pressure",
+    "Record intake and output and examine for dehydration signs",
+    "Insert a urinary catheter immediately",
+    "Start intravenous fluids without assessment",
+    "Order a chest X-ray"
+   ],
+   "a": 1,
+   "e": "Fluid status is assessed by documenting intake and output and examining for dehydration signs such as dry mucous membranes, reduced skin turgor and tachycardia. Central venous pressure requires invasive monitoring and is not first-line. Catheterisation and fluids follow assessment, not precede it."
+  },
+  {
+   "q": "A patient gains 3 kilograms in 24 hours with ankle swelling and breathlessness. What does this weight change indicate?",
+   "o": [
+    "Normal fluid variation",
+    "Net fluid gain likely representing fluid overload",
+    "Net fluid loss representing dehydration",
+    "Third-space loss without weight change",
+    "Error in measurement only"
+   ],
+   "a": 1,
+   "e": "A weight gain greater than 2 kilograms in 24 hours indicates net fluid gain and possible fluid overload. Ankle swelling and breathlessness support this. It is not normal variation, dehydration or isolated third-space loss."
+  },
+  {
+   "q": "A child with diarrhoea has sunken eyes, drinks eagerly and has a normal pulse. How should dehydration be classified?",
+   "o": [
+    "No dehydration",
+    "Some dehydration",
+    "Severe dehydration",
+    "Shock",
+    "Overhydration"
+   ],
+   "a": 1,
+   "e": "Sunken eyes, eager drinking and a normal pulse indicate some dehydration. Severe dehydration includes lethargy, weak or absent pulse and inability to drink. Shock includes cold extremities and impaired consciousness. No dehydration has no signs."
+  },
+  {
+   "q": "An adult with vomiting and diarrhoea has a blood pressure of 85 over 55 millimetres of mercury, cold clammy limbs and a very fast weak pulse. What is the immediate priority?",
+   "o": [
+    "Oral rehydration solution only",
+    "Assess airway breathing circulation and begin rapid resuscitation",
+    "Wait for laboratory results",
+    "Give antibiotics",
+    "Observe urine output only"
+   ],
+   "a": 1,
+   "e": "Hypotension with cold clammy limbs and a fast weak pulse indicates shock from fluid loss. Immediate priority is airway, breathing, circulation assessment and rapid resuscitation. Oral rehydration is inadequate in shock. Antibiotics and observation delay treatment."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four clinical signs of fluid overload in a patient with heart failure.",
+   "marks": 5,
+   "answer": "1. Bilateral basal crackles on auscultation. 2. Elevated JVP with prominent 'a' waves. 3. Pitting oedema of dependent limbs. 4. Hepatomegaly with tender liver edge."
+  },
+  {
+   "q": "Describe the mechanism of oliguria in acute kidney injury due to hypovolaemia.",
+   "marks": 5,
+   "answer": "Reduced effective arterial blood volume decreases renal perfusion pressure. This activates the renin-angiotensin-aldosterone system, causing afferent arteriole constriction and decreased glomerular filtration rate."
+  },
+  {
+   "q": "Identify three causes of third‑space fluid loss relevant in low‑resource settings.",
+   "marks": 5,
+   "answer": "1. Peritoneal dialysis or ascites. 2. Severe burns with skin loss. 3. Obstructive intestinal pathology causing paralytic ileus."
+  },
+  {
+   "q": "Explain how to distinguish between dehydration and fluid overload using urine specific gravity.",
+   "marks": 5,
+   "answer": "Dehydration shows high specific gravity (>1.020) indicating concentrated urine. Fluid overload typically shows low specific gravity (<1.010) due to renal dilution despite adequate intake."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Fluid balance in the critically ill patient: causes, mechanism, features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "Fluid Intake and Output: Causes: Oral/enteral intake, intravenous fluids, parenteral nutrition, metabolic water production, and losses via urine, feces, insensible skin/lung evaporation, drains, vomiting, and diarrhoea. Third‑space loss into bowel, peritoneum, or pleural cavities also alters balance. Mechanism: Governed by Starling forces across capillary membranes. Hydrostatic pressure pushes fluid out; plasma oncotic protein concentration pulls fluid in. Lymphatic drainage and renal excretion maintain equilibrium. Features: Fluid overload presents with pulmonary crackles, JVP elevation, peripheral pitting oedema, and hepatomegaly. Dehydration shows dry mucous membranes, reduced skin turgor, tachycardia, and oliguria. Third‑space loss may cause hypovolaemia despite normal or high total body water. Investigations: Daily weight measurement (gain >2 kg or loss >2 kg in 24 hours). Input/output charts. Urine output monitoring (>0.5 mL/kg/h normal). Serum electrolytes, urea, creatinine. Chest X‑ray for pulmonary oedema. Biochemistry for renal function. Fluid balance charts in low‑resource settings rely on clinical assessment when equipment is limited. Management: Correct the underlying cause. For overload: fluid restriction, diuretics (furosemide) if no contraindication, careful removal. For dehydration: isotonic fluid resuscitation (normal saline or Ringer’s lactate) guided by urine output and vital signs. Third‑space loss requires targeted replacement. Avoid diuretics in hypovolaemic patients. Low‑resource protocols emphasize clinical signs and simple output measurement. Complications: Fluid overload → TRALI risk, acute pulmonary oedema, right heart failure, peripheral oedema, abdominal compartment syndrome. Dehydration → acute kidney injury, seizures, hypovolaemic shock, electrolyte disturbances (hypokalemia, hypernatremia). Third‑space loss → hypovolaemia, electrolyte imbalances, delayed drug absorption."
+  }
+ ],
+ "related": [
+  "Electrolyte imbalance",
+  "Shock management",
+  "Acute respiratory distress syndrome",
+  "Dehydration assessment",
+  "Heart failure",
+  "Third‑space loss",
+  "Transfusion reactions",
+  "Oral rehydration therapy"
+ ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-16",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

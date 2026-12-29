@@ -1,195 +1,501 @@
 {
  "medical": true,
+ "clinicalScope": "A disorder of water balance causing polyuria and polydipsia due to ADH deficiency or resistance, occurring in all populations but with distinct patterns in East Africa",
  "title": "Diabetes Insipidus",
  "subject": "Pathology",
- "summary": "Diabetes Insipidus (DI) is a disorder characterized by the kidneys' inability to conserve water, leading to excessive urination and thirst. It results from either insufficient antidiuretic hormone (ADH) production or the kidneys' failure to respond to ADH. Early diagnosis and appropriate management are crucial to prevent severe dehydration and electrolyte imbalances.",
- "aka": [],
+ "summary": "A patient presents with excessive dilute urine output and thirst. Technically, it is a disorder of water homeostasis caused by deficient antidiuretic hormone (ADH) action, either from inadequate production or renal resistance, leading to an inability to concentrate urine.",
+ "aka": [
+  "Water diabetes"
+ ],
+ "glance": [
+  {
+   "a": "Type",
+   "b": "Central or nephrogenic cause of polyuria"
+  },
+  {
+   "a": "Key test",
+   "b": "Water deprivation test with desmopressin response"
+  },
+  {
+   "a": "Urine",
+   "b": "Low osmolality (<200 mOsm/kg) in DI"
+  },
+  {
+   "a": "Serum Na⁺",
+   "b": "Hypernatraemia if water intake inadequate"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Diabetes Insipidus is a condition marked by polyuria (large volumes of dilute urine) and polydipsia (excessive thirst), caused by a deficiency in antidiuretic hormone (ADH) action. This deficiency can be due to either inadequate ADH production (central DI) or the kidneys' inability to respond to ADH (nephrogenic DI).",
+   "h": "Definition and classification",
+   "p": "Diabetes insipidus is a disorder of water balance characterised by polyuria and polydipsia due to deficient antidiuretic hormone (ADH) action. It is classified by site of defect into central and nephrogenic types.",
+   "b": [
+    "Central DI results from inadequate ADH production by the hypothalamus-posterior pituitary unit",
+    "Nephrogenic DI occurs when kidneys fail to respond to normal or elevated ADH levels",
+    "Primary polydipsia presents with polyuria from excessive fluid intake suppressing ADH",
+    "Gestational DI is a pregnancy-specific form caused by ADH degradation by placental enzymes",
+    "Dipsogenic DI is psychogenic polydipsia from hypothalamic dysfunction",
+    "Both central and nephrogenic DI produce isosthenuric urine (osmolality 300-600 mOsm/kg)"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Diabetes insipidus occurs worldwide but prevalence varies by aetiology and region. Central DI may follow neurosurgery or trauma; nephrogenic DI is linked to lithium use and genetic forms.",
+   "b": [
+    "Central DI incidence is low, estimated at 1 in 25,000, often iatrogenic from surgery",
+    "Nephrogenic DI from lithium affects up to 20% of long-term users, with genetic forms rare",
+    "In East Africa, endemic geopathic hypercalcaemia contributes to nephrogenic DI cases",
+    "Post-infectious or post-surgical central DI occurs after CNS infections or neurosurgical procedures",
+    "Dipsogenic polydipsia is common in psychiatric populations globally",
+    "No exact community prevalence figures are established for low-resource settings"
+   ]
+  },
+  {
+   "h": "Normal hormone and metabolic control",
+   "p": "Water balance is tightly regulated by osmoreceptors in the hypothalamus sensing plasma osmolality. ADH (vasopressin) is synthesized in the hypothalamus and released from the posterior pituitary in response to increased osmolality or decreased volume.",
+   "b": [
+    "Osmoreceptors detect rising plasma osmolality above 280 mOsm/kg and stimulate ADH release",
+    "ADH acts on V2 receptors in the collecting duct to insert aquaporin-2 water channels",
+    "Free water reabsorption concentrates urine and lowers plasma osmolality back to set-point",
+    "Negative feedback inhibits ADH release when plasma osmolality falls below 275 mOsm/kg",
+    "Baroreceptors also modulate ADH release in response to hypovolaemia or hypotension",
+    "In DI, this feedback loop is disrupted by deficiency or renal resistance to ADH"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The causes of diabetes insipidus are divided by whether the defect is in ADH production or renal response. Identifiable risk factors include trauma, drugs, and genetic conditions.",
+   "b": [
+    "Central DI aetiology: head trauma, neurosurgery, craniopharyngioma, Sheehan syndrome, lymphoma",
+    "Nephrogenic DI aetiology: lithium therapy, hypercalcaemia, hypokalaemia, autosomal dominant or recessive genes",
+    "Gestational DI: placental vasopressinase degrades ADH in third trimester pregnancies",
+    "Dipsogenic DI: psychiatric disorders, hypothalamic lesions, traumatic brain injury",
+    "Risk factors for nephrogenic DI include male sex for X-linked forms and chronic lithium use",
+    "Hypercalcaemia from endemic diseases in East Africa can induce acquired nephrogenic DI"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Diabetes insipidus arises when the body cannot maintain water balance due to deficient ADH action, leading to dilute urine output and dehydration. Each step links a physiological defect to a measurable clinical sign or lab finding.",
+   "b": [
+    "ADH deficiency or renal resistance prevents water reabsorption in collecting ducts",
+    "Urine remains dilute with low osmolality despite hyperosmolar plasma",
+    "Serum osmolality rises above 295 mOsm/kg, triggering intense thirst",
+    "Free water loss causes hypernatraemia and increased serum sodium",
+    "Dehydration signs appear: dry mucous membranes, reduced skin turgor",
+    "Polyuria exceeds 3 L/day, often >5 L/day in severe cases"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The pathology differs by type: central DI involves hypothalamic-pituitary lesions; nephrogenic DI shows renal tubular changes. Gross and microscopic findings reflect the underlying cause.",
+   "b": [
+    "Central DI: pituitary stalk or hypothalamus tumour, cyst, or trauma on imaging",
+    "Nephrogenic DI: kidneys may show medullary calcification or tubular atrophy",
+    "Microscopically: decreased collecting duct principal cell responsiveness",
+    "Vasopressin receptors remain present but uncoupled from intracellular pathways",
+    "Chronic polyuria may cause bladder distension and renal medullary damage",
+    "Electrolyte abnormalities reflect ongoing renal handling of sodium and water"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with the cardinal triad of polyuria, polydipsia, and dehydration. Symptom severity depends on ADH deficiency magnitude and access to water.",
+   "b": [
+    "Excessive urine output: >3 L/day, often pale and watery in appearance",
+    "Unquenchable thirst: polydipsia, drinking >3 L/day, may wake at night",
+    "Dehydration: dry axillae, poor skin turgor, tachycardia, orthostatic hypotension",
+    "Electrolyte imbalance: hypernatraemia (>145 mmol/L) with elevated serum osmolality",
+    "Growth retardation in children if untreated due to chronic fluid loss",
+    "Normal urine specific gravity (<1.005) distinguishes from other polyuria causes"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history differentiates central from nephrogenic causes and assesses hydration status. Examination reveals dehydration severity and guides investigation prioritisation.",
+   "b": [
+    "History: head trauma, neurosurgery, or pituitary disease suggests central DI",
+    "Drug history: lithium, tetracyclines, or amphotericin B risk nephrogenic DI",
+    "Family history: genetic forms present in infancy or childhood",
+    "Fluid intake: restricted access worsens hypernatraemia rapidly",
+    "Examination: measure weight change, orthostatic vital signs, skin turgor",
+    "Mucous membranes: dry or moist; capillary refill time >3 seconds indicates severity"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis relies on demonstrating the kidney's inability to concentrate urine and distinguishing the cause.",
+   "b": [
+    "Water deprivation test stops fluids; urine osmolality falls below 300 mOsm/kg in DI",
+    "Desmopressin challenge: urine osmolality rises >50% in central DI, no rise in nephrogenic DI",
+    "Serum osmolality high (>295 mOsm/kg) indicates free water loss from polyuria",
+    "Urine osmolality low (<200 mOsm/kg) confirms kidneys are not concentrating urine",
+    "Serum sodium high (>145 mmol/L) indicates hypernatraemia from water deficit",
+    "Plasma ADH measures ADH levels; low in central DI, normal or high in nephrogenic DI"
+   ],
    "t": [
     {
      "a": "Water deprivation test",
-     "b": "Answers whether the patient can concentrate urine. If urine osmolality remains low despite water deprivation, DI is suspected."
+     "b": "Stops fluids; urine osmolality <300 mOsm/kg confirms DI; <100 mOsm/kg suggests severe DI or adipsic thirst"
     },
     {
-     "a": "Desmopressin challenge test (after water deprivation)",
-     "b": "Answers whether the kidneys respond to ADH. If urine osmolality increases significantly after desmopressin, it suggests central DI. If it remains low, nephrogenic DI is likely."
+     "a": "Desmopressin response test",
+     "b": "Urine osmolality rise >50% localises lesion to pituitary (central DI); no rise localises to kidney (nephrogenic DI)"
+    },
+    {
+     "a": "Serum osmolality",
+     "b": ">295 mOsm/kg indicates hyperosmolar state from free water loss; normal <285 rules out DI"
+    },
+    {
+     "a": "Urine osmolality",
+     "b": "<200 mOsm/kg in DI; >500 mOsm/kg suggests renal disease or dehydration without DI"
+    },
+    {
+     "a": "Serum sodium",
+     "b": ">145 mmol/L indicates hypernatraemia; 135-145 mmol/L is normal; <135 suggests water excess"
+    },
+    {
+     "a": "Plasma ADH level",
+     "b": "Low supports central DI; normal/high supports nephrogenic DI; central DI often has low ADH inappropriately for osmolality"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Conditions causing polyuria and polydipsia must be separated from DI by urine concentration ability.",
+   "b": [
+    "Psychogenic polydipsia: excessive fluid intake; urine osmolality inappropriately high (>300 mOsm/kg)",
+    "Primary polydipsia: often psychiatric; distinguishes from DI by response to water deprivation",
+    "Osmotic diuresis: glucose or mannitol in urine; urine osmolality high (>300 mOsm/kg) with glycosuria",
+    "Acute kidney injury: oliguria; urine osmolality high, fractional excretion of sodium high",
+    "SIADH: euvolaemic hyponatraemia; urine osmolality inappropriately high (>300 mOsm/kg) with low serum osmolality",
+    "Diabetes mellitus: polyuria from glycosuria; urine osmolality high, urine glucose positive, blood glucose high"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The severity of diabetes insipidus is primarily assessed by the degree of polyuria and the resulting hypernatremia and dehydration. There is no formal staging system, but clinical assessment focuses on fluid balance and electrolyte status.",
+   "p": "Severity is defined by urine output volume, serum sodium, and presence of hypernatraemia complications.",
    "b": [
-    "Mild: Polyuria managed with adequate fluid intake, minimal electrolyte disturbance.",
-    "Moderate: Significant polyuria, requiring conscious effort to maintain hydration, potential for mild hypernatremia.",
-    "Severe: Profound polyuria leading to rapid dehydration, significant hypernatremia, and altered mental status, requiring urgent intervention."
+    "Mild: urine output 3-5 L/day; serum sodium 145-150 mmol/L; no neurological symptoms",
+    "Moderate: urine output 5-10 L/day; serum sodium 150-155 mmol/L; mild confusion possible",
+    "Severe: urine output >10 L/day; serum sodium >155 mmol/L; altered consciousness, seizures risk",
+    "Hypernatraemia severity: mild (150-155), moderate (155-165), severe (>165 mmol/L) with increasing mortality",
+    "Electrolyte imbalance: hypokalemia from volume depletion; hypercalcaemia from renal concentrating defect",
+    "Renal function: chronic polyuria may concentrate; monitor creatinine and eGFR for nephrogenic damage"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The causes of diabetes insipidus are categorized based on whether the problem lies with ADH production (central DI) or kidney response (nephrogenic DI).",
+   "h": "Management, step by step",
+   "p": "Central DI treated with desmopressin; nephrogenic DI requires reducing urine output and correcting causes.",
    "b": [
-    "Central Diabetes Insipidus (decreased ADH production):",
-    "Head trauma: Common cause, especially after severe injury.",
-    "Surgery: Particularly neurosurgery involving the pituitary or hypothalamus.",
-    "Tumors: Craniopharyngiomas, pituitary adenomas, or metastatic lesions affecting the hypothalamus or posterior pituitary.",
-    "Sheehan syndrome: Postpartum pituitary necrosis, though less common as a primary cause of DI.",
-    "Idiopathic: No identifiable cause, often autoimmune.",
-    "Infections: Meningitis, encephalitis (rarely).",
-    "Nephrogenic Diabetes Insipidus (kidneys do not respond to ADH):",
-    "Lithium toxicity: A common drug-induced cause, especially in psychiatric patients.",
-    "Hypercalcemia: High calcium levels impair ADH action in the kidneys.",
-    "Hypokalemia: Low potassium levels can also impair renal response to ADH.",
-    "Genetic factors: Inherited defects in ADH receptor or aquaporin-2 channels.",
-    "Chronic kidney disease: Impaired concentrating ability.",
-    "Sickle-cell vaso-occlusive crisis: Can cause renal medullary damage leading to nephrogenic DI.",
-    "HIV-related nephropathy: Can sometimes manifest with nephrogenic DI."
+    "Central DI: desmopressin 10-40 micrograms intranasal or oral; replace free water orally",
+    "Nephrogenic DI: thiazide diuretics reduce urine output even in resistant kidney; low-salt diet essential",
+    "Fluid replacement: give water equal to urine output plus insensible losses; avoid rapid correction of hypernatraemia",
+    "Address cause: stop lithium, treat hypercalcaemia/hypokalaemia; genetic forms require lifelong management",
+    "Monitor serum sodium every 4-6 hours during acute correction; target slow rise <0.5 mmol/L per hour",
+    "Education: patient carries desmopressin; restrict salt; avoid NSAIDs which worsen nephrogenic DI"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients typically present with symptoms related to excessive fluid loss and compensatory fluid intake.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Central diabetes insipidus results from ADH deficiency; nephrogenic diabetes insipidus results from renal ADH resistance. Treatment targets the underlying cause and symptom control with specific drug classes.",
    "b": [
-    "Polyuria: Passage of large volumes of dilute urine (often >3-5 liters/day in adults), leading to frequent urination, including nocturia.",
-    "Polydipsia: Intense thirst, often craving cold water.",
-    "Dehydration: Dry mucous membranes, decreased skin turgor, fatigue, dizziness.",
-    "Hypernatremia: May cause confusion, lethargy, irritability, and seizures in severe cases.",
-    "Weight loss: Due to fluid depletion.",
-    "Enuresis: Especially in children, due to inability to concentrate urine overnight."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm the diagnosis, differentiate between central and nephrogenic types, and identify the underlying cause.",
+    "Desmopressin is a synthetic long-acting ADH analogue acting on V2 receptors to increase water reabsorption",
+    "Desmopressin is well absorbed orally and intranasally, metabolized minimally, excreted renally with a half-life of 1.5-2 hours",
+    "Major adverse effect of desmopressin is hyponatraemia from water retention; monitor serum sodium closely",
+    "Thiazide diuretics reduce urine output in nephrogenic DI via prostaglandin-mediated vasoconstriction in the distal tubule",
+    "Thiazides are contraindicated in anuria, severe electrolyte disturbances, and gout; monitor potassium and uric acid",
+    "Low-salt diet and adequate water intake are first-line for nephrogenic DI; avoid excessive fluid restriction that worsens hypernatraemia"
+   ],
    "t": [
     {
-     "a": "Urine osmolality",
-     "b": "Answers whether urine is dilute. Low urine osmolality (<300 mOsm/kg) despite dehydration suggests DI. If unavailable, check urine specific gravity; consistently low (<1.005) is suggestive."
-    },
-    {
-     "a": "Serum osmolality",
-     "b": "Answers whether the blood is concentrated. High serum osmolality (>295 mOsm/kg) indicates dehydration and often accompanies DI."
+     "a": "Water deprivation test",
+     "b": "Confirms DI; if urine osmolality rises >50% after desmopressin, diagnosis is central DI; if no rise, nephrogenic DI"
     },
     {
      "a": "Serum sodium",
-     "b": "Answers if there is hypernatremia. High serum sodium (>145 mmol/L) is common due to water loss. If unavailable, clinical signs of dehydration are important."
-    },
-    {
-     "a": "Serum potassium and calcium",
-     "b": "Answers if electrolyte imbalances are contributing to nephrogenic DI. Hypokalemia or hypercalcemia can cause nephrogenic DI."
-    },
-    {
-     "a": "Random blood glucose",
-     "b": "Answers if polyuria is due to diabetes mellitus. Normal glucose rules out osmotic diuresis from hyperglycemia."
-    },
-    {
-     "a": "MRI of brain (pituitary/hypothalamus)",
-     "b": "Answers if there is a structural lesion causing central DI. Identifies tumors, inflammation, or trauma. If unavailable, consider clinical history for head trauma or surgery."
+     "b": "Hypernatraemia (>145 mmol/L) indicates water loss; hyponatraemia (<135 mmol/L) indicates over-desmopressin"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Untreated or poorly managed DI can lead to severe and life-threatening complications.",
+   "h": "Complications and red flags",
+   "p": "Uncontrolled diabetes insipidus leads to dehydration, electrolyte imbalances, and impaired consciousness; severe hypernatraemia is a medical emergency.",
    "b": [
-    "Severe dehydration: Can lead to hypovolemic shock.",
-    "Profound hypernatremia: Can cause neurological damage, seizures, coma, and death.",
-    "Electrolyte imbalances: Beyond sodium, other electrolytes can be affected.",
-    "Renal damage: Chronic polyuria can sometimes contribute to renal issues.",
-    "Cognitive impairment: Especially in children, due to chronic dehydration or hypernatremia."
+    "Severe hypernatraemia (>150 mmol/L) can cause confusion, seizures, and cerebral shrinkage with rapid correction",
+    "Persistent polyuria and polydipsia risk dehydration volume depletion and orthostatic hypotension",
+    "Nephrogenic DI may lead to chronic kidney disease if underlying lithium or hypercalcaemia is not addressed",
+    "Water intoxication from excessive desmopressin can cause cerebral oedema, especially in children",
+    "Electrolyte disturbances (hypokalaemia, hypocalcaemia) from thiazide use require regular monitoring",
+    "Undiagnosed central DI with head trauma may indicate pituitary apoplexy or structural lesion requiring urgent imaging"
+   ],
+   "t": [
+    {
+     "a": "Urine osmolality",
+     "b": "Low (<300 mOsm/kg) in DI; appropriate concentration (>500 mOsm/kg) rules out DI"
+    },
+    {
+     "a": "Serum osmolality",
+     "b": "High (>295 mOsm/kg) reflects water loss; low indicates euvolaemia or over-hydration"
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on replacing ADH or managing renal unresponsiveness, alongside ensuring adequate fluid intake.",
+   "h": "Special groups",
+   "p": "Management must be individualized; pregnancy, renal impairment and paediatric age groups require dose adjustments and close monitoring for safety.",
    "b": [
-    "Central Diabetes Insipidus:",
-    "Desmopressin (DDAVP): Synthetic ADH analogue. Administered orally, intranasally, or parenterally. Mimics normal pituitary output, reducing urine volume and thirst. Avoid over-replacement, which can cause fluid overload, hyponatremia, or hypertension.",
-    "Fluid replacement: Crucial to prevent dehydration, especially before diagnosis or during initial treatment.",
-    "Nephrogenic Diabetes Insipidus:",
-    "Treat underlying cause: Correct hypercalcemia or hypokalemia, discontinue lithium if possible.",
-    "Thiazide diuretics: Paradoxically reduce polyuria by inducing mild volume depletion, which increases proximal tubular reabsorption of sodium and water.",
-    "Low-salt diet: Reduces solute load to the kidneys, decreasing water excretion.",
-    "Adequate fluid intake: Essential to prevent dehydration, even with other treatments."
+    "Pregnancy: desmopressin is category B; fetal risk is low but monitor maternal fluid status and weight gain",
+    "Breastfeeding: desmopressin passes into breast milk in small amounts; nursing can continue with monitoring",
+    "Newborns and children: central DI may be congenital; desmopressin dosing based on weight; watch for hyponatraemia in hot climates",
+    "Older people: reduced renal concentrating ability; increased sensitivity to desmopressin; start low, monitor sodium frequently",
+    "Kidney disease: desmopressin half-life prolonged; dose reduction needed; avoid in anuria",
+    "HIV: nephrogenic DI can occur with antiretroviral therapy (especially tenofovir); review regimen if polyuria develops"
+   ],
+   "t": [
+    {
+     "a": "Urine specific gravity",
+     "b": "Low (<1.005) in DI; helps differentiate from renal disease causing polyuria"
+    },
+    {
+     "a": "Plasma ADH level",
+     "b": "Low in central DI; normal or elevated in nephrogenic DI"
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring and patient education are key to preventing complications and ensuring long-term well-being.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term management focuses on maintaining euvolaemia, preventing complications, and educating patients on fluid balance; prognosis depends on the underlying aetiology.",
    "b": [
-    "Regular electrolyte monitoring: Especially sodium, to prevent hypernatremia or iatrogenic hyponatremia.",
-    "Monitoring urine output and specific gravity: To assess treatment effectiveness.",
-    "Patient education: On recognizing symptoms of dehydration, hypernatremia, and the importance of medication adherence and fluid intake.",
-    "Adjusting desmopressin dose: Based on urine output and serum sodium levels to avoid over- or under-treatment.",
-    "Addressing underlying causes: Continued management of conditions like hypercalcemia or lithium toxicity."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several conditions can present with polyuria and polydipsia, making differentiation crucial.",
-   "b": [
-    "Diabetes Mellitus: Characterized by hyperglycemia and osmotic diuresis. Distinguished by high blood glucose and glycosuria. DI has normal blood glucose.",
-    "Primary Polydipsia (Psychogenic Polydipsia): Excessive fluid intake leading to polyuria. Distinguished by low serum osmolality and ability to concentrate urine during water deprivation (though sometimes impaired due to chronic suppression of ADH).",
-    "Osmotic Diuresis: Caused by high levels of solutes in the urine (e.g., glucose in DM, mannitol, urea). Distinguished by the presence of the osmotic agent in urine and often normal ADH function."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain clinical situations or test interpretations can lead to incorrect conclusions.",
-   "b": [
-    "Incomplete water deprivation test: If not prolonged enough, a patient with mild DI might appear to concentrate urine partially.",
-    "Chronic primary polydipsia: Can lead to 'washout' of the renal medulla, impairing maximal urine concentrating ability and mimicking DI during a water deprivation test.",
-    "Concurrent illness: Fever, vomiting, or diarrhea can complicate fluid balance assessment and electrolyte interpretation.",
-    "Medication interference: Some drugs can affect ADH secretion or action, confounding diagnosis.",
-    "Over-replacement with desmopressin: Can lead to hyponatremia, which might be mistaken for other conditions if not carefully monitored."
+    "Primary prevention of central DI is not possible; secondary prevention treats underlying causes (tumours, head injury prevention)",
+    "Secondary prevention of nephrogenic DI involves avoiding nephrotoxins (lithium, NSAIDs, tenofovir) and treating hypercalcaemia",
+    "Tertiary prevention includes structured education on sick-day rules, fluid intake targets, and recognizing early hypernatraemia",
+    "Vaccination: no specific vaccines for DI; ensure up-to-date routine immunizations, especially in resource-limited settings",
+    "Screening: regular serum sodium and urine osmolality checks every 3-6 months for stable patients on desmopressin",
+    "Prognosis: central DI often permanent but well-controlled with desmopressin; nephrogenic DI prognosis depends on reversible cause removal; chronic cases require lifelong management"
+   ],
+   "t": [
+    {
+     "a": "Water deprivation test with desmopressin",
+     "b": "Gold standard; central DI shows >5% urine osmolality rise, nephrogenic shows <5% rise"
+    },
+    {
+     "a": "Thirst and urine output diary",
+     "b": "Patient-reported; guides desmopressin dose adjustment and detects non-adherence or over-treatment"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden increase in thirst or urination despite treatment",
-  "Signs of severe dehydration (e.g., dizziness, confusion, decreased consciousness)",
-  "New onset of seizures or altered mental status",
-  "Persistent headache or visual disturbances",
-  "Significant swelling (edema) or rapid weight gain (suggesting fluid overload)"
+  "confusion or seizures",
+  "inability to take fluids orally",
+  "drop in blood pressure",
+  "fever with reduced urine output"
  ],
  "faq": [
   {
-   "q": "Can diabetes insipidus be cured?",
-   "a": "Central DI caused by reversible factors like head trauma or surgery may resolve. Nephrogenic DI can improve if the underlying cause (e.g., hypercalcemia, lithium) is treated. However, many cases require lifelong management."
+   "q": "What is the main test to distinguish central from nephrogenic diabetes insipidus?",
+   "a": "Water deprivation test with desmopressin response"
   },
   {
-   "q": "Is diabetes insipidus related to diabetes mellitus?",
-   "a": "No, despite the similar name, they are distinct conditions. Diabetes mellitus involves problems with insulin and blood sugar, while diabetes insipidus involves problems with ADH and water balance. The 'diabetes' part refers to the polyuria ('passing through')."
+   "q": "Why are thiazides used in nephrogenic diabetes insipidus?",
+   "a": "They reduce urine output despite kidney resistance to ADH"
   },
   {
-   "q": "What is the most common cause of nephrogenic DI in low-resource settings?",
-   "a": "While lithium is a common cause globally, in low-resource settings, chronic hypercalcemia (e.g., from tuberculosis or malignancy) and hypokalemia (e.g., from chronic diarrhea or malnutrition) should be considered, along with genetic factors and conditions like sickle cell disease."
+   "q": "Which medication must be avoided in all forms of diabetes insipidus?",
+   "a": "Desmopressin if urine output is already low"
   }
  ],
  "exam": [
-  "A 35-year-old male presents with polyuria and polydipsia for 2 weeks following a severe head injury. His serum sodium is 155 mmol/L. What is your immediate next step in management? — Immediate fluid resuscitation with hypotonic fluids (e.g., D5W or 0.45% saline) to correct hypernatremia slowly, followed by a desmopressin challenge test to confirm central DI.",
-  "You suspect nephrogenic diabetes insipidus in a patient on lithium. What investigations would you prioritize to confirm this and identify potential contributing factors? — Serum osmolality, urine osmolality, serum sodium, potassium, and calcium levels. These help confirm DI and rule out electrolyte disturbances as causes.",
-  "A patient with suspected DI undergoes a water deprivation test. After 8 hours, urine osmolality is 250 mOsm/kg, and serum osmolality is 305 mOsm/kg. After desmopressin, urine osmolality rises to 700 mOsm/kg. What is your diagnosis and why? — Central Diabetes Insipidus. The inability to concentrate urine during water deprivation (low urine osmolality despite high serum osmolality) indicates DI, and the significant response to desmopressin confirms that the kidneys can respond ",
-  "Discuss the paradoxical use of thiazide diuretics in nephrogenic DI. How do they work? — Thiazides induce mild volume depletion, which increases proximal tubular reabsorption of sodium and water. This reduces the amount of fluid delivered to the collecting ducts, thereby decreasing urine output despite the kidneys' unresponsiveness to ADH.",
-  "What are the key differences in managing central versus nephrogenic DI, particularly regarding pharmacotherapy? — Central DI is managed with desmopressin to replace deficient ADH. Nephrogenic DI is managed by treating the underlying cause, using thiazide diuretics and a low-salt diet to reduce urine output, as desmopressin is ineffective due to renal unresponsiveness.",
-  "A patient on desmopressin for central DI develops confusion and a serum sodium of 125 mmol/L. What is the most likely cause and your immediate action? — The most likely cause is iatrogenic hyponatremia due to over-replacement with desmopressin, leading to excessive water retention. Immediate action involves stopping desmopressin and restricting free water intake, with careful monitoring of serum sodium.",
-  "How would you differentiate DI from primary polydipsia in a patient presenting with polyuria and polydipsia, especially if a water deprivation test is inconclusive? — In primary polydipsia, serum osmolality is typically low or normal, and ADH levels are suppressed but the kidneys can still respond. A water deprivation test might show some urine concentration, but less than normal. In DI, serum osmolality is high, and ADH levels are either low (central) or high (nephrogenic) w"
+  "What is the hallmark laboratory finding in diabetes insipidus — low urine osmolality with high serum osmolality and hypernatremia?",
+  "How does central diabetes insipidus differ from nephrogenic — central is low ADH, nephrogenic is kidney resistance?",
+  "Why is desmopressin contraindicated if urine output is already low — it can cause water intoxication?",
+  "What causes nephrogenic diabetes insipidus in resource‑limited settings — lithium, hypercalcemia, hypokalemia?",
+  "Which eponym or sign indicates severe hypernatremia — altered consciousness, seizures?",
+  "How does hypercalcemia lead to polyuria — it induces nephrogenic diabetes insipidus via renal resistance?",
+  "What is the first‑line management for central diabetes insipidus — desmopressin replacement?",
+  "Why is a low‑salt diet combined with thiazides effective in nephrogenic diabetes insipidus — thiazides reduce glomerular filtration?",
+  "What head injury or tumor causes central diabetes insipidus — pituitary or hypothalamic damage?",
+  "How does water deprivation test confirm the diagnosis — urine osmolality fails to rise appropriately?",
+  "What electrolyte disturbance is most dangerous in diabetes insipidus — hypernatremia leading to neurological symptoms?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with head trauma presents with polyuria and polydipsia. Urine osmolality is 180 mOsm/kg, serum osmolality is 320 mOsm/kg. Which finding confirms central diabetes insipidus?",
+   "o": [
+    "Failure of urine osmolality to rise after desmopressin administration",
+    "Rise in urine osmolality after desmopressin administration",
+    "Low serum sodium with high urine sodium",
+    "Elevated urine sodium with low serum sodium",
+    "Presence of glycosuria on urinalysis"
+   ],
+   "a": 1,
+   "e": "The water deprivation test is diagnostic. In central DI, administration of desmopressin (synthetic ADH) causes a marked rise in urine osmolality because the kidneys are intact but ADH is deficient. In nephrogenic DI, the kidneys fail to respond, so urine osmolality remains low."
+  },
+  {
+   "q": "A 45-year-old woman on long-term lithium therapy for bipolar disorder develops polyuria and hypernatremia. Urine osmolality is 200 mOsm/kg. Which statement best explains the pathophysiology?",
+   "o": [
+    "Autoimmune destruction of ADH-producing neurons",
+    "Resistance of renal collecting ducts to ADH action",
+    "Excessive water intake suppressing ADH release",
+    "Tumor compression of the posterior pituitary",
+    "Renal tubular acidosis type 1 causing bicarbonate loss"
+   ],
+   "a": 1,
+   "e": "Nephrogenic diabetes insipidus results from renal insensitivity to ADH. Lithium accumulates in collecting duct principal cells and downregulates aquaporin-2 channels, preventing water reabsorption despite adequate ADH levels."
+  },
+  {
+   "q": "A 50-year-old man presents with polyuria, polydipsia, and hypercalcaemia (serum calcium 3.2 mmol/L). Urine osmolality is inappropriately low. Which condition best explains these findings?",
+   "o": [
+    "Primary polydipsia due to psychogenic polydipsia",
+    "Nephrogenic diabetes insipidus secondary to hypercalcaemia",
+    "Central diabetes insipidus due to hypoparathyroidism",
+    "SIADH causing euvolaemic hyponatraemia",
+    "Glucosuria-induced osmotic diuresis from undiagnosed diabetes mellitus"
+   ],
+   "a": 1,
+   "e": "Hypercalcaemia induces nephrogenic diabetes insipidus by increasing calcium reabsorption in the thick ascending limb, which impairs the countercurrent mechanism and reduces the kidney's ability to concentrate urine. Central DI is not caused by hypoparathyroidism in this setting."
+  },
+  {
+   "q": "A 60-year-old woman with a history of hysterectomy for menorrhagia presents with polyuria and confusion. Serum sodium is 152 mmol/L. Urine osmolality is 120 mOsm/kg. Which finding would suggest SIADH rather than diabetes insipidus?",
+   "o": [
+    "Urine osmolality greater than serum osmolality",
+    "Low urine sodium concentration (<20 mmol/L)",
+    "Elevated serum osmolality >295 mOsm/kg",
+    "Failure of urine osmolality to rise after desmopressin",
+    "History of head trauma with pituitary surgery"
+   ],
+   "a": 0,
+   "e": "SIADH is characterized by inappropriate secretion of ADH leading to water retention, dilutional hyponatraemia, and urine osmolality that is inappropriately high (greater than serum osmolality). Diabetes insipidus features hypernatraemia and low urine osmolality."
+  },
+  {
+   "q": "A 40-year-old man with sickle cell disease presents with polyuria, hypernatremia (Na+ 155 mmol/L), and low urine osmolality (100 mOsm/kg). Which statement regarding management is correct?",
+   "o": [
+    "Immediate administration of high-dose furosemide is indicated",
+    "Thiazide diuretics are first-line to reduce urine output",
+    "Fluid restriction alone will correct the hypernatraemia",
+    "Desmopressin should be given to replace missing ADH",
+    "Oral glucose is required to reverse osmotic diuresis"
+   ],
+   "a": 1,
+   "e": "Thiazide diuretics are used in nephrogenic diabetes insipidus to reduce urinary output, possibly by inducing mild volume depletion that enhances proximal tubule water reabsorption. They are not effective in central DI where desmopressin is required. Fluid restriction is supportive but thiazides address the underlying renal resistance."
+  },
+  {
+   "q": "A patient with central diabetes insipidus develops severe hyponatraemia after starting desmopressin. What is the most likely mechanism?",
+   "o": [
+    "Excess free water intake with reduced renal water excretion",
+    "Increased sodium loss in urine",
+    "Adrenal insufficiency",
+    "Excessive salt intake",
+    "Diuretic effect of desmopressin"
+   ],
+   "a": 0,
+   "e": "Desmopressin increases water retention; unrestricted water intake causes dilutional hyponatraemia. It does not cause natriuresis, adrenal failure, salt loading, or diuresis."
+  },
+  {
+   "q": "A patient on long-term lithium presents with polyuria, dilute urine and high serum osmolality that does not improve after desmopressin. What is the diagnosis?",
+   "o": [
+    "Nephrogenic diabetes insipidus",
+    "Central diabetes insipidus",
+    "Primary polydipsia",
+    "SIADH",
+    "Diabetes mellitus"
+   ],
+   "a": 0,
+   "e": "Lithium causes renal resistance to ADH, so urine remains dilute and desmopressin fails. Central DI responds to desmopressin; primary polydipsia has low serum osmolality."
+  },
+  {
+   "q": "A child with central diabetes insipidus is admitted with vomiting and cannot take oral desmopressin. What is the key management priority?",
+   "o": [
+    "Prevent dehydration and hypernatraemia with parenteral fluids",
+    "Start a thiazide diuretic",
+    "Restrict all fluids",
+    "Give oral salt tablets",
+    "Observe without treatment"
+   ],
+   "a": 0,
+   "e": "Without ADH effect and intake, water losses cause hypernatraemia; replacement fluids are essential. Thiazides are for nephrogenic DI, and fluid restriction is dangerous."
+  },
+  {
+   "q": "A patient with nephrogenic diabetes insipidus is being managed. Which measure reduces polyuria?",
+   "o": [
+    "Low-salt diet",
+    "High-protein diet",
+    "Fluid restriction only",
+    "Desmopressin alone",
+    "Potassium supplements"
+   ],
+   "a": 0,
+   "e": "Low salt intake lowers solute load and urine volume. Fluid restriction risks dehydration; desmopressin is ineffective when kidneys resist ADH."
+  },
+  {
+   "q": "A patient with diabetes insipidus has altered consciousness and serum sodium 165 mmol/L. What is the first step?",
+   "o": [
+    "Assess airway, breathing, circulation and check glucose",
+    "Give rapid hypertonic saline",
+    "Start oral desmopressin",
+    "Restrict water",
+    "Give a loop diuretic"
+   ],
+   "a": 0,
+   "e": "Severe hypernatraemia with altered consciousness is an emergency; initial assessment and glucose exclude hypoglycaemia before specific therapy."
+  },
+  {
+   "q": "A pregnant woman has central diabetes insipidus. Which agent is preferred for long-term treatment?",
+   "o": [
+    "Desmopressin",
+    "Thiazide diuretic",
+    "High fluid intake only",
+    "Lithium",
+    "Conivaptan"
+   ],
+   "a": 0,
+   "e": "Desmopressin is not degraded by placental vasopressinase and is standard in pregnancy. Thiazides are for nephrogenic DI; lithium and conivaptan are inappropriate."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of central diabetes insipidus.",
+   "marks": 5,
+   "answer": "Head trauma, pituitary surgery, craniopharyngioma, and Sheehan syndrome."
+  },
+  {
+   "q": "Describe the water deprivation test result confirming central diabetes insipidus.",
+   "marks": 5,
+   "answer": "Urine osmolality fails to rise above 300 mOsm/kg despite dehydration, and serum osmolality rises above 295 mOsm/kg."
+  },
+  {
+   "q": "Name two laboratory findings that distinguish nephrogenic from central diabetes insipidus during desmopressin testing.",
+   "marks": 5,
+   "answer": "In nephrogenic DI, urine osmolality remains low after desmopressin; in central DI, urine osmolality rises significantly."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology, clinical features, and management of diabetes insipidus.",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** Diabetes insipidus results from either insufficient antidiuretic hormone (ADH) production or renal resistance to ADH. In central DI, ADH deficiency permits uncontrolled water excretion. In nephrogenic DI, the kidneys fail to respond to ADH, leading to dilute urine despite adequate hormone levels. **Clinical Features (5 marks)** Patients present with polyuria, polydipsia, and dehydration. Urine is dilute with low osmolality. Serum sodium is elevated (hypernatraemia), and serum osmolality is high. Physical signs include dry mucous membranes and tachycardia if volume depleted. **Investigations (5 marks)** Diagnosis relies on the water deprivation test. Urine osmolality below 300 mOsm/kg and serum osmolality above 295 mOsm/kg suggest DI. Desmopressin administration differentiates central from nephrogenic causes: a rise in urine osmolality indicates central DI, while no response indicates nephrogenic DI. **Management (5 marks)** Central DI is treated with desmopressin, a synthetic ADH analogue. Nephrogenic DI requires thiazide diuretics and a low-salt diet to reduce urine output. Adequate fluid intake is essential to prevent hypernatraemia and dehydration. **Complications (5 marks)** Untreated diabetes insipidus causes hypernatraemia, dehydration, and electrolyte imbalances. Chronic water loss may lead to renal impairment. Severe hypernatraemia can result in neurological dysfunction, seizures, or coma if not corrected gradually."
+  }
  ],
  "related": [
-  "Syndrome of Inappropriate ADH (SIADH)",
-  "Hypernatremia",
-  "Hyponatremia",
-  "Hypercalcemia",
-  "Hypokalemia",
+  "Water deprivation test",
+  "Syndrome of inappropriate antidiuretic hormone",
+  "Hypernatremia management",
   "Pituitary disorders",
-  "Chronic kidney disease",
-  "Fluid and electrolyte balance"
+  "Renal handling of water",
+  "Electrolyte imbalance",
+  "Thiazide diuretics",
+  "Desmopressin therapy"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

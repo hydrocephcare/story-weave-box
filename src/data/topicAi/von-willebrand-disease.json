@@ -1,148 +1,468 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Von Willebrand disease is the most common inherited bleeding disorder, caused by quantitative or qualitative defects in vWF, leading to impaired platelet adhesion and reduced Factor VIII. It presents with mucocutaneous bleeding and can be severe in type 3. Early diagnosis guides targeted therapy.",
+ "clinicalScope": "Most common inherited bleeding disorder affecting platelet adhesion and Factor VIII stability",
+ "title": "Von Willebrand Disease",
+ "subject": "Medicine",
+ "summary": "Plain language: A common inherited condition where blood cannot clot properly due to a missing helper protein. Technical: A quantitative or qualitative defect in von Willebrand factor causing mucocutaneous bleeding and reduced Factor VIII levels.",
  "aka": [],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal dominant or recessive"
+  },
+  {
+   "a": "Defect",
+   "b": "Reduced or dysfunctional vWF protein"
+  },
+  {
+   "a": "Risk",
+   "b": "Blood group O increases susceptibility"
+  },
+  {
+   "a": "Care",
+   "b": "Desmopressin for mild type 1; avoid desmopressin type 3"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Von Willebrand disease (vWD) results from deficiency or dysfunction of von Willebrand factor (vWF), a multimeric glycoprotein that mediates platelet adhesion and protects Factor VIII. Diagnosis relies on a combination of clinical bleeding history, prolonged bleeding time, prolonged aPTT, normal PT, and specific vWF assays.",
+   "h": "Definition and classification",
+   "p": "Von Willebrand Disease is the most common inherited bleeding disorder, resulting from deficiency or dysfunction of von Willebrand factor (vWF), a protein essential for platelet adhesion and Factor VIII stability.",
    "b": [
-    "vWF antigen (vWF:Ag) measures quantity",
-    "vWF activity (ristocetin cofactor, VWF:RCo) measures function",
-    "Factor VIII level reflects vWF carrier function"
+    "Quantitative defect: low vWF antigen level",
+    "Qualitative defect: dysfunctional vWF despite normal levels",
+    "Type 1: mild quantitative reduction, autosomal dominant",
+    "Type 2: qualitative defects with four subtypes (2A, 2B, 2M, 2N)",
+    "Type 3: severe quantitative absence, autosomal recessive",
+    "Acquired vWF deficiency: associated with autoimmune disease or malignancy"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "VWD affects approximately 1% of the general population worldwide, with equal sex distribution. In Kenya and East Africa, prevalence data are limited but it is recognized as the most common inherited bleeding disorder.",
+   "b": [
+    "Global prevalence: ~1% of population",
+    "Type 1 is most common (~75% of cases)",
+    "Type 2 and Type 3 are rarer",
+    "No significant geographic variation in basic inheritance pattern",
+    "Underrecognition in low-resource settings due to limited testing"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "VWD is caused by genetic defects in the VWF gene on chromosome 12, leading to reduced production or abnormal structure of von Willebrand factor. Risk factors influence severity but do not cause the disease.",
+   "b": [
+    "Gene defect on chromosome 12",
+    "Autosomal dominant inheritance for Type 1 and Type 2",
+    "Autosomal recessive for Type 3",
+    "Blood group O associated with lower baseline vWF",
+    "Pregnancy and estrogen therapy can increase vWF levels",
+    "Factor VIII levels correlate with vWF levels"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The disease develops when deficient or dysfunctional vWF fails to mediate platelet adhesion at sites of vascular injury and cannot protect Factor VIII from degradation, leading to mucocutaneous bleeding and reduced Factor VIII activity.",
+   "b": [
+    "Vascular injury exposes collagen in vessel wall",
+    "Normal vWF binds platelet GPIb and collagen",
+    "Deficient vWF impairs platelet adhesion → prolonged bleeding time",
+    "Deficient vWF reduces Factor VIII levels → prolonged aPTT",
+    "PT remains normal as extrinsic pathway unaffected",
+    "Mucocutaneous bleeding: epistaxis, menorrhagia, gum bleeding"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Von Willebrand disease is an inherited bleeding disorder caused by reduced quantity or abnormal function of von Willebrand factor, a protein that helps platelets stick to damaged blood vessels and carries factor VIII. No organ is structurally damaged; bleeding comes from defective primary haemostasis and low factor VIII activity.",
+   "b": [
+    "vWF is made by endothelial cells stored in Weibel-Palade bodies and megakaryocytes stored in platelet alpha granules.",
+    "vWF binds platelet glycoprotein Ib to exposed collagen at sites of vessel injury.",
+    "vWF also stabilises and protects circulating factor VIII from rapid breakdown.",
+    "Defective vWF causes poor platelet adhesion and low factor VIII activity.",
+    "Bleeding occurs from skin and mucous membranes rather than deep joints or muscles.",
+    "Blood vessels and solid organs appear normal on gross and microscopic examination."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients bleed easily from surfaces lined by mucosa or after small cuts, with severity varying by type. Menstrual bleeding and nosebleeds are the most common presenting complaints.",
+   "b": [
+    "Easy bruising and prolonged bleeding from minor cuts or dental extraction.",
+    "Frequent epistaxis and gum bleeding, often starting in childhood.",
+    "Heavy or prolonged menstrual bleeding in women after menarche.",
+    "Postpartum bleeding may be excessive in affected women.",
+    "Bleeding after surgery or trauma is disproportionate to the wound.",
+    "Deep joint or muscle bleeding is uncommon unless another clotting defect coexists."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about lifetime bleeding pattern, family history, drug use and blood group because group O lowers baseline vWF. Examination looks for bleeding sites and signs of anaemia or liver disease.",
+   "b": [
+    "Document age of onset, bleeding sites, triggers and response to prior treatment.",
+    "Ask about maternal or paternal relatives with similar bleeding problems.",
+    "Record NSAID, aspirin and anticoagulant use that can worsen bleeding.",
+    "Inspect skin for bruises and petechiae and check mouth for gum bleeding.",
+    "Look for pallor suggesting iron deficiency from chronic blood loss.",
+    "Check for splenomegaly or signs of chronic liver disease as alternative causes."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Initial tests screen platelet number, clotting times and factor activity, followed by specific vWF assays. Mixing studies distinguish factor deficiency from inhibitors.",
+   "b": [
+    "Platelet count is usually normal in vWD.",
+    "PT is normal because the extrinsic pathway is unaffected.",
+    "aPTT may be prolonged from reduced factor VIII.",
+    "PFA-100 closure time is typically prolonged.",
+    "vWF antigen measures amount; vWF activity measures function.",
+    "Factor VIII activity is often reduced secondary to vWF loss."
    ],
    "t": [
     {
-     "a": "vWF:Ag",
-     "b": "Quantifies vWF amount; low levels suggest type 1 or 3"
+     "a": "Full blood count",
+     "b": "Answers whether platelet count is low. Normal platelet count supports vWD; low count suggests another cause."
     },
     {
-     "a": "VWF:RCo",
-     "b": "Assesses functional activity; low activity with normal antigen indicates type 2"
+     "a": "Prothrombin time",
+     "b": "Answers whether extrinsic pathway is intact. Normal PT is expected in vWD."
+    },
+    {
+     "a": "Activated partial thromboplastin time",
+     "b": "Answers whether intrinsic pathway is prolonged. Often prolonged in vWD due to low factor VIII."
+    },
+    {
+     "a": "Bleeding time or PFA-100",
+     "b": "Answers platelet plug formation. Prolounced in vWD due to defective platelet adhesion."
+    },
+    {
+     "a": "vWF antigen",
+     "b": "Answers quantity of vWF. Reduced in quantitative defects."
+    },
+    {
+     "a": "vWF activity (ristocetin cofactor)",
+     "b": "Answers function of vWF. Reduced in both quantitative and qualitative defects."
     },
     {
      "a": "Factor VIII activity",
-     "b": "Low levels support vWF deficiency; normal levels suggest isolated Factor VIII deficiency"
+     "b": "Answers whether carrier protein is low. Reduced because unprotected factor VIII breaks down faster."
     },
     {
-     "a": "Bleeding time",
-     "b": "Prolonged in vWD; normal in isolated platelet count disorders"
-    },
-    {
-     "a": "aPTT",
-     "b": "Prolonged due to low Factor VIII; normal in isolated platelet disorders"
+     "a": "Mixing study",
+     "b": "Answers whether prolongation corrects with normal plasma. Correction suggests factor deficiency rather than inhibitor."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Von Willebrand Disease (vWD) is the most common inherited bleeding disorder, caused by deficiency or dysfunction of von Willebrand factor (vWF). It presents with mucocutaneous bleeding. In low-resource settings, consider acquired vWD associated with autoimmune conditions or aortic stenosis, and other platelet disorders.",
+   "b": [
+    "Mucocutaneous bleeding: epistaxis, menorrhagia, easy bruising",
+    "Family history positive in autosomal dominant type 1 vWD",
+    "Differential: platelet dysfunction, severe hemophilia A",
+    "Acquired vWD: associated with aortic stenosis or autoimmune disease",
+    "Type 2 vWD: qualitative defect with variable bleeding severity",
+    "Type 3 vWD: severe deficiency, rare, presents with joint bleeding"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by vWF:Ag and activity levels and clinical bleeding score. Type 1 is mild/moderate, type 2 subtypes vary, and type 3 is severe with virtually no vWF.",
+   "p": "Severity is classified by vWF antigen (VWF:Ag) and functional activity (VWF:RCo) levels. Type 1 is mild-moderate; Type 2 shows qualitative defects; Type 3 is severe. Bleeding frequency and organ involvement determine clinical impact, not just laboratory numbers.",
    "b": [
-    "Type 1: vWF:Ag 30–50%",
-    "Type 2: qualitative defects",
-    "Type 3: vWF:Ag <5%"
+    "Type 1: vWF:Ag < 30% of normal, usually mild bleeding",
+    "Type 2: qualitative defect, VWF:Ag may be normal or low",
+    "Type 3: vWF:Ag < 5 IU/dL, severe bleeding risk",
+    "Bleeding score questionnaires aid severity assessment",
+    "Acquired vWD severity depends on underlying cause",
+    "Pregnancy and stress can temporarily raise vWF levels"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is inherited mutation in the VWF gene. Acquired causes include autoimmune antibodies, heparin therapy, and severe liver disease.",
+   "h": "Management, step by step",
+   "p": "Management depends on vWD type and clinical scenario. Desmopressin (DDAVP) is first-line for type 1. For types 2B/3 or major surgery, vWF/FVIII concentrates are required. Tranexamic acid aids mucosal healing. Avoid desmopressin in hyponatremia risk.",
    "b": [
-    "Inherited: autosomal dominant (type 1, 2) or recessive (type 3)"
+    "Desmopressin (DDAVP) releases stored vWF, first-line for type 1",
+    "vWF/FVIII concentrates for type 2B, type 3, or major surgery",
+    "Tranexamic acid antifibrinolytic for mucosal bleeding",
+    "Avoid desmopressin if severe hyponatremia present",
+    "Factor VIII replacement if vWF concentrate unavailable",
+    "Oral contraceptives for menorrhagia in women"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with mucocutaneous bleeding: epistaxis, easy bruising, menorrhagia, and in severe cases, joint or muscle hematomas.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management targets vWF replacement or release. Desmopressin stimulates vWF release from endothelial Weibel-Palade bodies. Concentrates provide exogenous vWF and FVIII. Antifibrinolytics prevent clot breakdown. Monitoring focuses on trough levels and adverse events.",
    "b": [
-    "Epistaxis",
-    "Easy bruising",
-    "Menorrhagia",
-    "Joint/muscle bleeding in type 3"
+    "Desmopressin: synthetic vasopressin analog, stimulates vWF release",
+    "Pharmacokinetics: rapid onset (30 min), short half-life (~20 min)",
+    "Adverse effects: hyponatremia, headache, flushing",
+    "Contraindications: severe heart disease, severe hyponatremia",
+    "Monitor: sodium levels, vWF antigen trough 30-60 min post-dose",
+    "Tranexamic acid: antifibrinolytic, inhibits plasminogen activation"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Confirmatory tests include vWF:Ag, VWF:RCo, Factor VIII, and platelet aggregation with ristocetin. In low‑resource settings, a prolonged bleeding time and aPTT with normal PT can raise suspicion.",
-   "t": [
-    {
-     "a": "Bleeding time",
-     "b": "Prolonged in vWD; normal in platelet count disorders"
-    },
-    {
-     "a": "aPTT",
-     "b": "Prolonged due to low Factor VIII; normal in isolated platelet disorders"
-    },
-    {
-     "a": "Platelet aggregation with ristocetin",
-     "b": "Abnormal in vWD; normal in Bernard‑Soulier syndrome"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Severe bleeding, intracranial hemorrhage, or uncontrolled menorrhagia require urgent care. Complications include anemia, joint damage, and thrombosis with desmopressin therapy.",
+   "h": "Complications and red flags",
+   "p": "Von Willebrand Disease (vWD) is the most common inherited bleeding disorder, ranging from mild to severe. Severe types carry risks of life-threatening bleeding, while even mild types can cause significant morbidity from menorrhagia or post-surgical bleeding.",
    "b": [
-    "Intracranial bleed",
-    "Uncontrolled menorrhagia",
-    "Anemia"
+    "Menorrhagia may require transfusion or hysterectomy in untreated women",
+    "Post-surgical or post-dental bleeding can be severe without prophylaxis",
+    "Intracranial haemorrhage is the most feared complication in severe type 3",
+    "Gastrointestinal bleeding may occur, especially with concomitant anticoagulant use",
+    "Easy bruising and mucosal bleeding impact quality of life significantly",
+    "Bleeding during childbirth is a major risk if undiagnosed or undertreated"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care, and use targeted therapy. Desmopressin releases stored vWF; antifibrinolytics control mucosal bleeding; plasma or cryoprecipitate supplies vWF and Factor VIII in severe cases.",
+   "h": "Special groups",
+   "p": "Management must be individualised for physiological states and comorbidities that alter vWF levels or bleeding risk.",
    "b": [
-    "Desmopressin (release vWF) – avoid in type 3"
+    "Pregnancy often increases vWF, reducing bleeding risk, but labour poses haemorrhage risk",
+    "Breastfeeding is safe; vWD does not contraindicate nursing",
+    "Newborns of affected mothers may exhibit prolonged clotting; monitor closely",
+    "Children typically present with epistaxis or menorrhagia at puberty onset",
+    "Older people may have increased bleeding with anticoagulant therapy for atrial fibrillation",
+    "Kidney or liver disease can lower vWF further, worsening bleeding tendency",
+    "HIV patients on antiretrovirals may have altered platelet function; assess bleeding risk"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of bleeding symptoms, vWF levels, and Factor VIII. Counsel on avoiding NSAIDs, antiplatelet drugs, and high‑dose aspirin. Vaccination against hepatitis B reduces acquired vWD risk.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "vWD is a lifelong condition requiring proactive management to prevent bleeding events and maintain quality of life.",
    "b": [
-    "Annual vWF testing"
+    "Primary prevention: genetic counselling for family planning; avoid desmopressin if anaphylactic risk",
+    "Secondary prevention: treat menorrhagia early with tranexamic acid or hormonal therapy; desmopressin for type 1",
+    "Tertiary prevention: prevent joint bleeding with factor replacement in severe types; avoid aspirin and NSAIDs",
+    "Vaccination: ensure up-to-date immunisations; no specific vWD vaccine required",
+    "Screening: family screening of first-degree relatives; antenatal counselling for affected pregnancies",
+    "Prognosis: near-normal life expectancy with appropriate treatment; severe types require lifelong specialist care"
    ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Platelet function disorders (Bernard‑Soulier), isolated Factor VIII deficiency, and von Willebrand disease type 2N."
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low vWF:Ag can be falsely normal in pregnancy or liver disease; Factor VIII may be normal in type 2B due to normal activity but abnormal aggregation."
   }
  ],
  "whenToSeekHelp": [
-  "Severe bleeding, intracranial hemorrhage, uncontrolled menorrhagia"
+  "uncontrolled bleeding from mucosa or surgical sites",
+  "heavy menorrhagia with clots",
+  "signs of anemia (pallor, tachycardia)"
  ],
  "faq": [
   {
-   "q": "Can vWD be inherited from one parent?",
-   "a": "Yes, type 1 and 2 are usually autosomal dominant; type 3 is recessive."
+   "q": "Is von Willebrand disease the most common inherited bleeding disorder?",
+   "a": "Yes, it affects 1–3% of the general population."
   },
   {
-   "q": "Does pregnancy worsen vWD?",
-   "a": "Pregnancy increases vWF levels, often improving bleeding, but some women may still bleed."
+   "q": "Why are both bleeding time and aPTT prolonged in vWD?",
+   "a": "Deficient vWF impairs platelet adhesion → prolonged bleeding time; deficient vWF reduces Factor VIII → prolonged aPTT."
   },
   {
-   "q": "Is there a cure for vWD?",
-   "a": "No cure, but effective management with desmopressin, antifibrinolytics, or vWF concentrates controls bleeding."
+   "q": "Why does blood group O increase vWD risk?",
+   "a": "Blood group O individuals have lower baseline vWF levels, increasing bleeding susceptibility."
   }
  ],
  "exam": [
-  "Explain why a prolonged bleeding time and aPTT with normal PT suggest vWD.",
-  "Differentiate type 1, 2, and 3 vWD based on vWF:Ag and activity levels.",
-  "Describe the first‑line treatment for a patient with severe bleeding due to type 3 vWD."
+  "What is the most common inherited bleeding disorder? — von Willebrand disease is the most common inherited bleeding disorder worldwide.",
+  "Why are both bleeding time and aPTT prolonged in vWD? — Deficient vWF impairs platelet adhesion to collagen → prolonged bleeding time; deficient vWF reduces Factor VIII levels → prolonged aPTT.",
+  "What is the PT result in vWD and why? — PT is normal because the extrinsic pathway is unaffected.",
+  "Why are blood group O individuals more susceptible to bleeding in vWD? — They have lower baseline vWF levels, increasing bleeding risk.",
+  "What are the two main types of vWD defect and their inheritance patterns? — Type 1 is quantitative, usually autosomal dominant; Type 2 is qualitative, with varied inheritance.",
+  "Why is chronic joint bleeding rare in vWD? — Unlike hemophilia, vWD primarily causes mucosal and skin bleeding; joint bleeding is uncommon.",
+  "Which drug class is relatively contraindicated in vWD and why? — Avoid desmopressin in severe type 2B vWD as it can paradoxically cause platelet aggregation and thrombocytopenia.",
+  "What is the role of vWF in hemostasis? — vWF mediates platelet adhesion to collagen at sites of endothelial injury and carries and protects Factor VIII from degradation.",
+  "How does von Willebrand factor deficiency differ from hemophilia A? — vWD involves deficient or dysfunctional vWF causing mucosal bleeding and prolonged bleeding time; hemophilia A is Factor VIII deficiency causing deep tissue/joint bleeding with normal bleeding time.",
+  "What laboratory finding distinguishes type 2B vWD from other types? — Platelet aggregation in the absence of added agonist due to gain-of-function mutation causing spontaneous vWF-platelet binding.",
+  "Describe the clinical approach to a patient with menorrhagia and suspected vWD. — History, examination, bleeding time, aPTT, vWF:Ag, vWF:RCo, and factor VIII levels; consider hormonal therapy or desmopressin if type 1."
+ ],
+ "mcqs": [
+  {
+   "q": "A 24-year-old woman with menorrhagia and easy bruising has blood group O. Which statement best explains her increased bleeding risk?",
+   "o": [
+    "vWF is an acute phase reactant elevated in inflammation",
+    "blood group O individuals have lower baseline vWF levels",
+    "Factor VIII is elevated in blood group O",
+    "vWF is synthesized exclusively by platelets",
+    "bleeding time is normal in blood group O individuals"
+   ],
+   "a": 1,
+   "e": "Blood group O individuals have lower baseline von Willebrand factor levels due to ABO gene interaction, increasing susceptibility to bleeding, particularly with qualitative defects."
+  },
+  {
+   "q": "A patient presents with mucocutaneous bleeding. Laboratory findings show prolonged bleeding time, prolonged aPTT, and normal PT. Which defect best explains these findings?",
+   "o": [
+    "Defective platelet aggregation due to GPIIb/IIIa deficiency",
+    "Deficiency of Factor VIII only",
+    "Deficiency or dysfunction of von Willebrand factor",
+    "Deficiency of Factor IX",
+    "Increased fibrinolysis due to plasminogen activator excess"
+   ],
+   "a": 2,
+   "e": "Prolonged bleeding time and aPTT with normal PT characteristically indicate von Willebrand factor deficiency/dysfunction, as vWF mediates platelet adhesion and carries Factor VIII."
+  },
+  {
+   "q": "Which investigation is most appropriate to initially screen for von Willebrand disease in a patient with mucocutaneous bleeding?",
+   "o": [
+    "Measurement of plasma D-dimer",
+    "Activated partial thromboplastin time (aPTT)",
+    "Prothrombin time (PT)",
+    "Ristocetin cofactor activity (vWF:RCo) assay",
+    "Antithrombin III activity"
+   ],
+   "a": 3,
+   "e": "Ristocetin cofactor assay measures vWF functional activity and is the recommended initial screening test; aPTT may be prolonged but is non-specific."
+  },
+  {
+   "q": "In a patient with suspected type 2B von Willebrand disease, which laboratory finding is most characteristic?",
+   "o": [
+    "Markedly decreased vWF antigen with increased vWF activity",
+    "Platelet aggregation in response to low-dose ristocetin",
+    "Absent platelet aggregation with high-dose ristocetin",
+    "Isolated Factor VIII deficiency without vWF abnormality",
+    "Prolonged PT with normal aPTT"
+   ],
+   "a": 1,
+   "e": "Type 2B is characterized by gain-of-function vWF mutations causing spontaneous platelet aggregation at low ristocetin doses and often show increased vWF activity despite low antigen."
+  },
+  {
+   "q": "A 10-year-old boy with recurrent epistaxis has a von Willebrand factor ristocetin cofactor activity of 30 IU/dL. Factor VIII level is 50 IU/dL. Which statement is correct?",
+   "o": [
+    "This confirms type 3 von Willebrand disease",
+    "The aPTT will be normal due to adequate Factor VIII",
+    "This is consistent with type 1 von Willebrand disease",
+    "Platelet transfusion is the first-line treatment",
+    "This pattern indicates acquired von Willebrand syndrome"
+   ],
+   "a": 2,
+   "e": "Type 1 VWD is quantitative, typically showing proportional reductions in both vWF:RCo and Factor VIII; 30-50% levels are characteristic."
+  },
+  {
+   "q": "Which clinical feature most reliably distinguishes von Willebrand disease from hemophilia A in a young child with bleeding history?",
+   "o": [
+    "Deep joint bleeding is more common in von Willebrand disease",
+    "Mucocutaneous bleeding is more common in hemophilia A",
+    "Mucocutaneous bleeding is more common in von Willebrand disease",
+    "Family history is negative in von Willebrand disease",
+    "Coagulation factor levels are normal in von Willebrand disease"
+   ],
+   "a": 2,
+   "e": "Von Willebrand disease typically presents with mucocutaneous bleeding (epistaxis, menorrhagia, easy bruising), whereas hemophilia A classically causes deep muscle or joint hemorrhages."
+  },
+  {
+   "q": "A 28-year-old woman with menorrhagia and easy bruising has type 1 von Willebrand disease. Which treatment is first-line for menorrhagia?",
+   "o": [
+    "Tranexamic acid alone",
+    "Desmopressin",
+    "Recombinant factor VIIa",
+    "Oral contraceptives",
+    "Factor VIII concentrate"
+   ],
+   "a": 1,
+   "e": "Desmopressin releases stored vWF from endothelial cells, raising vWF and factor VIII levels. Tranexamic acid is adjunctive. Oral contraceptives are effective but not first-line in all guidelines. Factor VIII is reserved for severe disease."
+  },
+  {
+   "q": "A 12-year-old boy with type 2B von Willebrand disease presents after dental extraction. Which finding confirms the diagnosis?",
+   "o": [
+    "Prolonged bleeding time with normal platelet count",
+    "Increased vWF multimers on electrophoresis",
+    "Ristocetin-induced platelet aggregation at low dose",
+    "Absent factor VIII activity",
+    "Prolonged prothrombin time"
+   ],
+   "a": 2,
+   "e": "Type 2B shows enhanced ristocetin-induced platelet aggregation at low vWF concentrations due to gain-of-function platelet receptor binding. Electrophoresis shows loss of high-molecular-weight multimers."
+  },
+  {
+   "q": "A 35-year-old man with type 3 von Willebrand disease requires major surgery. Which prophylactic measure is most appropriate?",
+   "o": [
+    "Tranexamic acid oral tablets",
+    "Desmopressin 0.3 µg/kg IV",
+    "Factor VIII concentrate with vWF",
+    "Platelet transfusion",
+    "Antifibrinolytics only"
+   ],
+   "a": 2,
+   "e": "Type 3 has severe vWF deficiency; desmopressin is often ineffective. Factor VIII concentrate containing vWF is required. Tranexamic acid alone is insufficient for major surgery."
+  },
+  {
+   "q": "A pregnant woman with known von Willebrand disease presents at 34 weeks gestation. Which complication carries the highest risk?",
+   "o": [
+    "Postpartum hemorrhage",
+    "Placenta previa",
+    "Fetal intracranial hemorrhage",
+    "Gestational hypertension",
+    "Ectopic pregnancy"
+   ],
+   "a": 0,
+   "e": "vWF levels naturally rise in pregnancy but drop sharply after delivery, making postpartum hemorrhage the greatest risk. Fetal intracranial hemorrhage is rare. Hypertension is unrelated."
+  },
+  {
+   "q": "A 45-year-old man with type 1 von Willebrand disease and blood group O presents with a spontaneous knee hemarthrosis. What is the most appropriate acute management?",
+   "o": [
+    "RICE regimen alone",
+    "Desmopressin 0.3 µg/kg IV",
+    "Factor VIII concentrate without vWF",
+    "Protamine sulfate",
+    "Fresh frozen plasma"
+   ],
+   "a": 1,
+   "e": "Desmopressin is effective in type 1 disease, even with blood group O, by releasing stored vWF. Fresh frozen plasma carries risk of volume overload. Factor VIII without vWF is inadequate."
+  },
+  {
+   "q": "A 16-year-old girl with von Willebrand disease type 1 is found to have iron deficiency anemia. Which investigation best guides ongoing management?",
+   "o": [
+    "Serum ferritin",
+    "Reticulocyte count",
+    "Peripheral blood smear",
+    "Hepatic function tests",
+    "Coagulation profile"
+   ],
+   "a": 0,
+   "e": "Iron deficiency anemia in menorrhagia is confirmed by low serum ferritin. This guides iron supplementation and reassessment of bleeding control strategies. Coagulation profile does not assess iron stores."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 14-year-old girl has recurrent nosebleeds and heavy menstrual bleeding. Her father had similar bleeding. Which inherited bleeding disorder is most likely and why do both bleeding time and activated partial thromboplastin time become prolonged while prothrombin time stays normal?",
+   "marks": 5,
+   "answer": "Von Willebrand disease. Deficient or dysfunctional von Willebrand factor impairs platelet adhesion to damaged vessel walls, prolonging bleeding time. It also fails to carry and protect factor VIII, lowering factor VIII activity and prolonging activated partial thromboplastin time. The extrinsic pathway is unaffected, so prothrombin time remains normal."
+  },
+  {
+   "q": "A patient with known von Willebrand disease needs urgent surgery. Name two non-transfusion treatments that can raise endogenous von Willebrand factor and factor VIII levels and state one situation in which they should be avoided.",
+   "marks": 5,
+   "answer": "Desmopressin and tranexamic acid. Desmopressin releases stored von Willebrand factor and factor VIII from endothelial cells. Tranexamic acid reduces clot breakdown. Avoid desmopressin in type 2B von Willebrand disease because it can worsen thrombocytopenia."
+  },
+  {
+   "q": "List four clinical features that should raise suspicion of von Willebrand disease in a child presenting to a low-resource outpatient clinic.",
+   "marks": 5,
+   "answer": "Recurrent epistaxis, easy bruising with minimal trauma, prolonged bleeding after dental extraction, and heavy menstrual bleeding in adolescent girls. Bleeding is usually mucosal rather than into deep joints."
+  },
+  {
+   "q": "Why is von Willebrand disease often missed in East African and other low-resource hospitals, and what simple bedside clue supports the diagnosis?",
+   "marks": 5,
+   "answer": "Coagulation assays and factor VIII or von Willebrand factor testing are often unavailable, and mild bleeding is attributed to malaria, infections or trauma. A family history of similar mucosal bleeding and prolonged bleeding after minor cuts or tooth extraction support the diagnosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss von Willebrand disease under the headings: causes and classification, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes and classification (4 marks)** Von Willebrand disease is the most common inherited bleeding disorder. It results from a quantitative or qualitative defect in von Willebrand factor, produced by endothelial cells and megakaryocytes. It is usually autosomal dominant, though severe forms may be autosomal recessive. Blood group O is associated with lower baseline von Willebrand factor. The main types are type 1 with partial quantitative deficiency, type 2 with qualitative dysfunction including subtypes such as 2A, 2B, 2M and 2N, and type 3 with severe or complete deficiency. **Pathophysiology (4 marks)** Von Willebrand factor mediates platelet adhesion to exposed collagen at sites of vessel injury and carries and protects factor VIII in circulation. Deficiency or dysfunction therefore impairs primary haemostasis and lowers factor VIII activity. Platelet count is usually normal unless type 2B causes platelet consumption. The extrinsic coagulation pathway is unaffected. **Clinical features (4 marks)** Bleeding is predominantly mucosal and cutaneous. Common features include recurrent epistaxis, easy bruising, bleeding gums, prolonged bleeding after dental extraction or minor surgery, and heavy menstrual bleeding. Severe type 3 disease can cause bleeding into joints and muscles, but chronic joint bleeding is uncommon in milder types. A family history of similar bleeding is often present. **Investigations (4 marks)** Initial tests show prolonged bleeding time or platelet function analyser closure time, prolonged activated partial thromboplastin time, and normal prothrombin time and platelet count in most types. Confirmatory testing measures von Willebrand factor antigen, von Willebrand factor activity such as ristocetin cofactor assay, factor VIII activity and platelet count. Mixing studies correct with normal plasma. Specific testing may be unavailable in low-resource settings. **Management (4 marks)** Mild bleeding may need only local measures and antifibrinolytic therapy such as tranexamic acid. Desmopressin can raise endogenous von Willebrand factor and factor VIII in selected type 1 and some type 2 patients, but is avoided in type 2B because it may lower platelet count. Severe disease or major surgery requires von Willebrand factor-containing concentrate where available; otherwise fresh frozen plasma or cryoprecipitate may be used. Treat bleeding episodes promptly and avoid aspirin and non-steroidal anti-inflammatory drugs. **Complications (4 marks)** Complications include iron-deficiency anaemia from chronic menorrhagia, excessive bleeding after surgery or dental extraction, and life-threatening haemorrhage after trauma. Type 2B desmopressin exposure can cause thrombocytopenia. Repeated transfusions carry infection and reaction risks where screening is limited. Undiagnosed disease leads to unnecessary investigations and avoidable morbidity."
+  }
  ],
  "related": [
   "Hemophilia A",
   "Hemophilia B",
-  "Platelet function disorders",
-  "Antifibrinolytic therapy",
-  "Desmopressin",
-  "Cryoprecipitate"
+  "Factor XI deficiency",
+  "Scurvy",
+  "Liver disease coagulopathy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

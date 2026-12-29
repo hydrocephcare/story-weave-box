@@ -1,152 +1,456 @@
 {
  "medical": true,
- "title": "Malignant Pleural Mesothelioma",
+ "clinicalScope": "Malignant tumour of the pleura linked to asbestos exposure, typically with long latency.",
+ "title": "Mesothelioma Pathology",
  "subject": "Pathology",
- "summary": "Malignant mesothelioma is a rare cancer arising from the mesothelial cells lining the pleura. Asbestos exposure is the primary risk factor, leading to chronic inflammation and malignant transformation. It often presents with pleural effusion and can be mistaken for other pleural diseases.",
+ "summary": "Mesothelioma is a rare but aggressive cancer starting in the pleural lining. It is strongly linked to asbestos exposure, often with a latency period of decades. The disease typically presents with pleural effusion, chest pain, and progressive weight loss.",
  "aka": [
-  "Mesothelioma",
-  "Malignant Mesothelioma"
+  "Asbestos-related mesothelioma",
+  "Pleural mesothelioma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Pleural mesothelial cells"
+  },
+  {
+   "a": "Red flag",
+   "b": "Asbestos exposure history"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Biopsy with immunohistochemistry"
+  },
+  {
+   "a": "First-line tx",
+   "b": "Palliative chemotherapy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Malignant mesothelioma is a primary tumour of the mesothelium, most commonly affecting the pleura. Diagnosis relies on characteristic imaging findings, pleural fluid cytology, and definitive pleural biopsy confirming mesothelial cell origin.",
+   "h": "Definition and classification",
+   "p": "Mesothelioma is a malignant tumour of the serous membranes, most commonly the pleura. It is classified by histology into epithelioid, sarcomatoid, and biphasic subtypes, with epithelioid being the most common and having the best prognosis.",
    "b": [
-    "Tumour arises from the pleura, not lung parenchyma.",
-    "Histology shows mesothelial cells, often with characteristic patterns."
+    "Arises from transformed pleural mesothelial cells",
+    "Epithelioid subtype is most common",
+    "Sarcomatoid subtype has worse outcome",
+    "Biphasic mixture of both cell types",
+    "Tumour invades chest wall and diaphragm",
+    "Localized or diffuse macroscopic growth"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Mesothelioma is rare globally but incidence is rising in regions with historical asbestos use. It predominantly affects older males with occupational exposure, though environmental exposure also occurs. In East Africa, cases are fewer but linked to artisanal asbestos use and building materials.",
+   "b": [
+    "Strong male predominance (3:1 ratio)",
+    "Peak incidence in 5th-7th decades",
+    "Latency period 20-40 years after exposure",
+    "Lower incidence in East Africa vs industrialized regions",
+    "Occupational exposure in construction and mining",
+    "Environmental exposure from domestic asbestos"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The primary cause is inhalation or ingestion of asbestos fibres, which provoke chronic pleural inflammation. Genetic factors and SV40 virus have been investigated but are not established as primary causes. Smoking synergistically increases lung cancer risk but not mesothelioma risk alone.",
+   "b": [
+    "Asbestos fibre inhalation is the main cause",
+    "Fibres migrate to pleural space",
+    "Chronic inflammation drives malignant change",
+    "Occupational exposure in mining/construction",
+    "Secondary exposure to family members",
+    "Simian virus 40 (SV40) not proven causative"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Asbestos fibres reach the pleural space and trigger chronic inflammation and fibroblast activation. This leads to pleural plaques and diffuse thickening. Over decades, mesothelial cells acquire genetic damage, resulting in uncontrolled proliferation and tumour formation. The process involves impaired apoptosis and altered cell signalling pathways.",
+   "b": [
+    "Asbestos fibres reach pleural interstitium",
+    "Chronic inflammation and fibroblast proliferation",
+    "Pleural plaques and diffuse thickening form",
+    "Mesothelial cell genetic damage accumulates",
+    "Loss of tumour suppressor gene function",
+    "Clinical signs: dyspnoea from effusion, chest pain from invasion"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Mesothelioma is a malignant tumour arising from mesothelial cells lining the pleura, most often linked to prior asbestos exposure after a long latency period. It primarily affects the pleura, causing pleural thickening and effusion, and can invade the lung, chest wall, diaphragm and mediastinum.",
+   "b": [
+    "Gross: diffuse irregular white tumour nodules coating the pleural surface, often encasing the lung and thickening the pleura.",
+    "Microscopy: malignant mesothelial cells forming tubules, papillae or solid sheets; epithelioid subtype is most common.",
+    "Organs affected: parietal and visceral pleura; later invasion of lung, chest wall, diaphragm and mediastinum.",
+    "Asbestos fibres reach the pleura, cause chronic inflammation and fibroblast activation, leading to plaques, thickening and malignant transformation.",
+    "Biphasic and sarcomatoid subtypes occur less often and tend to behave more aggressively."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients usually present with progressive breathlessness and one-sided chest pain, often with a pleural effusion and constitutional symptoms. Symptoms develop slowly and may be mistaken for tuberculosis or pneumonia in low-resource settings.",
+   "b": [
+    "Progressive dyspnoea due to pleural effusion and restrictive lung expansion from pleural thickening.",
+    "Unilateral pleuritic chest pain, often localized to the affected hemithorax.",
+    "Dry cough, weight loss, night sweats and fatigue in advanced disease.",
+    "Palpable chest wall mass or subcutaneous nodules if the tumour invades the chest wall.",
+    "Rarely, hoarseness from recurrent laryngeal nerve involvement or superior vena cava obstruction."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focus on occupational and environmental asbestos exposure, including indirect contact, and the timeline of respiratory symptoms. Examination looks for unilateral pleural signs and evidence of local invasion.",
+   "b": [
+    "Ask about mining, construction, shipyard, insulation work or washing asbestos-contaminated clothing.",
+    "Record symptom onset, duration, breathlessness grade, chest pain character and constitutional symptoms.",
+    "Inspect for asymmetric chest expansion and reduced movement on the affected side.",
+    "Percussion is dull over a pleural effusion; breath sounds are decreased or absent over the fluid.",
+    "Palpate for chest wall masses and check for superior vena cava obstruction signs such as facial swelling."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Initial testing includes chest imaging and pleural fluid analysis, but histological confirmation is required for diagnosis. Staging assesses local spread and distant metastases.",
+   "b": [
+    "Pleural fluid is typically an exudate by Light's criteria: protein ratio greater than 0.5 or LDH ratio greater than 0.6.",
+    "Cytology has low sensitivity; negative fluid cytology does not exclude mesothelioma.",
+    "Immunohistochemistry such as calretinin, WT-1 and mesothelin supports mesothelial origin.",
+    "Staging uses tumour size, pleural and chest wall invasion, nodal status and distant metastases.",
+    "EGFR, ALK and similar lung cancer markers are not relevant because mesothelioma arises from pleura, not lung parenchyma."
+   ],
+   "t": [
+    {
+     "a": "Chest X-ray",
+     "b": "Shows unilateral pleural effusion, pleural thickening or volume loss; effusion suggests but does not prove mesothelioma."
+    },
+    {
+     "a": "Contrast CT chest",
+     "b": "Defines pleural thickening, nodularity, chest wall invasion and nodal or distant spread."
+    },
+    {
+     "a": "Pleural fluid analysis",
+     "b": "Exudative fluid with high protein and LDH supports malignant or inflammatory effusion; cytology may be negative."
+    },
+    {
+     "a": "Pleural biopsy (image-guided or thoracoscopic)",
+     "b": "Required for definitive diagnosis; histology identifies malignant mesothelial cells and subtype."
+    },
+    {
+     "a": "PET-CT",
+     "b": "Helps assess metabolic activity, nodal involvement and distant metastases for staging."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Pleural disease causing pain, breathlessness and effusion must be separated from other common causes before confirming mesothelioma.",
+   "b": [
+    "Tuberculous pleurisy: chronic fever, night sweats, weight loss, unilateral exudative effusion, high lymphocytes.",
+    "Lung cancer: smoking history, cough, haemoptysis, mass or collapse on imaging, malignant cytology possible.",
+    "Metastatic carcinoma: known primary, multiple pleural nodules, cytology confirms adenocarcinoma markers.",
+    "Parapneumonic effusion: acute fever, productive cough, raised neutrophils, responds to antibiotics.",
+    "Rheumatoid pleurisy: joint disease, low glucose effusion, rheumatoid factor may be positive.",
+    "Asbestos pleural plaques: exposure history, calcified pleural thickening, usually asymptomatic and benign."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Staging is crucial for prognosis and treatment planning, typically using the TNM system. The extent of tumour invasion, lymph node involvement, and distant metastases determine the stage.",
-   "t": [
-    {
-     "a": "TNM staging system",
-     "b": "Describes the extent of the primary tumour (T), lymph node involvement (N), and distant metastasis (M). Higher stages indicate more advanced disease and poorer prognosis."
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "The overwhelming cause is asbestos exposure, leading to chronic inflammation and malignant transformation of mesothelial cells. Genetic factors, such as BAP1 gene mutations, increase susceptibility.",
+   "p": "Staging describes tumour extent and guides whether treatment aims to control disease or relieve symptoms.",
    "b": [
-    "Asbestos exposure: fibres migrate to the pleural space, provoking chronic inflammation.",
-    "Genetic predisposition: inherited BAP1 gene mutations increase vulnerability.",
-    "Other rare causes: radiation, simian virus 40 (SV40)."
+    "Stage I: tumour confined to ipsilateral pleura, potentially resectable if patient fit.",
+    "Stage II: invasion of lung or diaphragm, still ipsilateral, more extensive surgery needed.",
+    "Stage III: chest wall, mediastinum, lymph nodes or contralateral pleura involved.",
+    "Stage IV: distant metastases, treatment is symptom control and supportive care.",
+    "Performance status and lung function determine fitness for chemotherapy or surgery."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often present with insidious onset of symptoms, including progressive shortness of breath, chest pain, and cough. Pleural effusion is a common finding.",
+   "h": "Management, step by step",
+   "p": "Confirm histology, assess fitness, then choose disease-directed treatment or symptom control.",
    "b": [
-    "Dyspnea (shortness of breath)",
-    "Chest pain (often dull and pleuritic)",
-    "Weight loss",
-    "Pleural effusion (fluid around the lung)"
+    "Obtain pleural tissue by image-guided biopsy or thoracoscopy; cytology alone is often insufficient.",
+    "Drain symptomatic recurrent effusion and consider talc pleurodesis to prevent re-accumulation.",
+    "Offer platinum-based chemotherapy with an antifolate to fit patients with good performance status.",
+    "Refer selected early-stage patients to a thoracic surgeon for possible pleurectomy or extrapleural pneumonectomy.",
+    "Use opioids, neuropathic agents and physiotherapy for breathlessness and chest pain.",
+    "Arrange palliative care early and support oxygen, nutrition and family needs in low-resource settings."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "A combination of imaging, fluid analysis, and tissue biopsy is used for diagnosis. In low-resource settings, imaging and cytology may be limited.",
-   "t": [
-    {
-     "a": "Chest X-ray",
-     "b": "Detects pleural effusion, pleural thickening, and masses. Can suggest mesothelioma but is not diagnostic."
-    },
-    {
-     "a": "CT scan of the chest",
-     "b": "Provides detailed visualisation of pleural involvement, tumour extent, and helps guide biopsy. Essential for staging."
-    },
-    {
-     "a": "Pleural fluid cytology",
-     "b": "Identifies malignant cells in the pleural fluid. Sensitivity can be low; negative results do not exclude mesothelioma."
-    },
-    {
-     "a": "Pleural biopsy (thoracoscopy or image-guided)",
-     "b": "The definitive diagnostic test. Histopathology confirms mesothelial origin and subtype. If unavailable, clinical suspicion and imaging may guide initial management."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapidly increasing pleural effusion causing severe breathlessness, haemoptysis, and symptoms of malignant spread are critical red flags. Complications include respiratory failure, pain, and tumour spread."
-  },
-  {
-   "h": "Management",
-   "p": "Management is multidisciplinary and depends on stage and patient fitness. Options include surgery, chemotherapy, radiotherapy, and palliative care.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Systemic chemotherapy aims to slow tumour growth and improve symptoms, not usually to cure.",
    "b": [
-    "Symptomatic relief: pain control and management of breathlessness.",
-    "Pleural effusion management: therapeutic thoracentesis or indwelling pleural catheter.",
-    "Systemic chemotherapy: often platinum-based regimens, to control disease.",
-    "Surgery: potentially curative in early stages (e.g., extrapleural pneumonectomy or pleurectomy)."
+    "Cisplatin: platinum cross-links DNA, causing cell death; given intravenously.",
+    "Cisplatin: renal elimination, nephrotoxic, ototoxic, causes nausea and electrolyte disturbance.",
+    "Cisplatin: avoid in severe renal failure or hearing loss; monitor creatinine, electrolytes and hearing.",
+    "Pemetrexed: antifolate blocks thymidylate synthase and DNA synthesis; given intravenously.",
+    "Pemetrexed: renal elimination, causes myelosuppression, fatigue and mucositis.",
+    "Pemetrexed: avoid in severe renal impairment; give folic acid and vitamin B12 supplementation, monitor blood counts."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is essential to monitor for recurrence and manage complications. Prevention focuses on avoiding asbestos exposure.",
+   "h": "Complications and red flags",
+   "p": "Mesothelioma is a malignant pleural tumour with long latency after asbestos exposure, presenting with progressive dyspnoea, chest pain, weight loss and unilateral pleural effusion. Early recognition of complications is critical for symptomatic management and staging.",
    "b": [
-    "Regular clinical review and imaging.",
-    "Avoidance of asbestos exposure is the primary prevention strategy.",
-    "Education on occupational hazards."
+    "Pleural effusion may become massive, causing breathlessness and mediastinal shift",
+    "Local tumour invasion can erode ribs, causing chest wall pain and pathological fractures",
+    "Pericardial involvement may lead to cardiac tamponade with hypotension and muffled heart sounds",
+    "Haemoptysis indicates tumour necrosis or vascular invasion and requires urgent assessment",
+    "Superior vena cava obstruction presents with facial swelling, distended neck veins and distended upper limb veins",
+    "Metastatic spread to bone or brain may cause new neurological deficits or pathological fractures"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Mesothelioma can be mistaken for other pleural conditions, particularly metastatic cancer to the pleura, benign pleural effusions, and inflammatory pleural disease.",
+   "h": "Special groups",
+   "p": "Management considerations vary with patient physiology and comorbidities; asbestos exposure history remains the key diagnostic clue across all groups.",
    "b": [
-    "Metastatic carcinoma to the pleura (most common malignancy involving the pleura)",
-    "Benign asbestos-related pleural disease (plaques, thickening)",
-    "Pleural infection (empyema)",
-    "Tuberculosis (TB) pleural effusion"
+    "Pregnancy: imaging is limited to ultrasound; radiation and invasive procedures are avoided unless life-threatening",
+    "Breastfeeding: no specific contraindication to diagnostic procedures, but counselling about radiation risk is advised",
+    "Newborns and children: extremely rare; if diagnosed, multidisciplinary paediatric oncology referral is essential",
+    "Older people: comorbidities such as COPD or ischaemic heart disease may limit surgical options; focus on palliative symptom control",
+    "Kidney disease: contrast-enhanced CT carries nephrotoxicity risk; opt for non-contrast imaging or MRI when possible",
+    "Liver disease: coagulopathy and ascites may complicate pleural procedures; use ultrasound guidance and small-bore catheters"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Pleural fluid cytology can be falsely negative. Imaging may show thickening that is benign. Hypoalbuminaemia can be seen in nephrotic syndrome and malignancy.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention centres on asbestos avoidance; follow-up monitors treatment response and recurrence; prognosis is generally poor due to late presentation and aggressive disease behaviour.",
    "b": [
-    "Pleural fluid cytology: low sensitivity can lead to missed diagnosis.",
-    "Imaging: pleural thickening can be benign or reactive.",
-    "Biopsy: sampling error can miss tumour.",
-    "Generalised symptoms: weight loss and fatigue are non-specific."
+    "Primary prevention: eliminate asbestos exposure in occupational and community settings; use protective equipment and enforce regulations",
+    "Secondary prevention: early detection in exposed workers through serial chest imaging and occupational health surveillance",
+    "Tertiary prevention: palliative radiotherapy, pleural drainage and systemic therapy to maintain quality of life and symptom control",
+    "Vaccination: no vaccine available for mesothelioma; focus on preventing asbestos-related lung disease",
+    "Screening: low-dose CT may detect early disease in high-risk asbestos-exposed cohorts, but not yet standard in low-resource settings",
+    "Prognosis: median survival 12-24 months from diagnosis; epithelioid subtype has better survival than sarcomatoid or biphasic types",
+    "Follow-up: regular clinical review, chest imaging and tumour marker monitoring (if available) to detect recurrence or progression"
    ]
   }
  ],
- "whenToSeekHelp": [],
+ "whenToSeekHelp": [
+  "Worsening breathlessness or chest pain",
+  "New fever or signs of sepsis",
+  "Sudden increase in pleural fluid",
+  "Signs of bowel obstruction or spinal cord compression"
+ ],
  "faq": [
   {
-   "q": "What is the main risk factor for mesothelioma?",
-   "a": "The main risk factor is exposure to asbestos fibres, which cause chronic inflammation leading to malignant transformation."
+   "q": "What is the main cause of mesothelioma?",
+   "a": "Asbestos exposure, often with a long latency period of 20-40 years."
   },
   {
-   "q": "Can mesothelioma be cured?",
-   "a": "Cure is rare and typically only possible in very early-stage disease treated with aggressive surgery and multimodal therapy."
+   "q": "Can mesothelioma occur without known asbestos exposure?",
+   "a": "Yes, but asbestos is the strongest risk factor; some cases have no clear exposure history."
   },
   {
-   "q": "How is mesothelioma different from lung cancer?",
-   "a": "Mesothelioma arises from the pleura (lining of the lung), while lung cancer arises from the lung tissue itself. They have different causes and treatment approaches."
+   "q": "Is mesothelioma hereditary?",
+   "a": "No strong genetic inheritance, but family members may share environmental exposures."
   }
  ],
  "exam": [
-  "A 65-year-old man presents with progressive shortness of breath and a dry cough. He worked in construction for 30 years. What is your initial diagnostic approach? — Chest X-ray, followed by CT scan of the chest. If effusion is present, pleural fluid analysis and cytology. Definitive diagnosis requires pleural biopsy.",
-  "What are the key histological features that distinguish mesothelioma from adenocarcinoma metastatic to the pleura? — Mesothelioma shows cuboidal to flattened mesothelial cells with bland nuclei and prominent nucleoli; immunohistochemistry for calretinin, WT1, and D2-40 is typically positive. Adenocarcinoma shows glandular formation and is usually positive for CK7 and TTF-1.",
-  "A patient with known asbestos exposure has pleural plaques on chest X-ray. What is the risk of developing mesothelioma? — While pleural plaques indicate asbestos exposure, the absolute risk of developing mesothelioma is still low, but significantly higher than in unexposed individuals.",
-  "You are managing a patient with malignant pleural effusion due to mesothelioma. What are the options for managing the effusion symptomatically? — Therapeutic thoracentesis for temporary relief, or insertion of an indwelling pleural catheter for long-term drainage and symptom control.",
-  "Why is staging so important in mesothelioma? — Staging dictates treatment options. Early-stage disease may be amenable to curative-intent surgery, while advanced disease is managed palliatively with chemotherapy and symptom control.",
-  "What is the role of chemotherapy in mesothelioma? — Chemotherapy, typically platinum-based regimens (e.g., cisplatin and pemetrexed), is used to control disease progression, improve symptoms, and prolong survival, especially in unresectable or advanced disease.",
-  "A patient presents with unilateral pleural effusion and weight loss. How would you differentiate between mesothelioma and a metastatic lung cancer? — Clinical history (asbestos exposure strongly suggests mesothelioma), imaging characteristics (circumferential pleural thickening favours mesothelioma), and definitive pleural biopsy with immunohistochemistry are crucial."
+  "What is the hallmark symptom of pleural mesothelioma? — Progressive dyspnoea and chest pain, often with unilateral pleural effusion",
+  "Which histological subtype is most common in mesothelioma? — Epithelioid, accounting for the majority of cases",
+  "Why is smoking a dangerous combination with asbestos exposure? — It synergistically increases the risk of carcinoma, not mesothelioma specifically, but greatly raises lung cancer risk",
+  "What imaging finding is typical for diffuse malignant mesothelioma? — Diffuse pleural thickening with pleural effusion and nodularity",
+  "Which sign indicates fluid has accumulated in the pleural space? — Shifting dullness to percussion, with the dependent flank becoming dull",
+  "What is the typical latency period between asbestos exposure and mesothelioma onset? — Often 20 to 40 years",
+  "Which drug class is generally avoided or used with extreme caution in mesothelioma due to nephrotoxicity concerns? — Aminoglycosides, if infection is present, due to risk of renal damage in compromised patients",
+  "How does mesothelioma differ from lung cancer regarding the primary site? — Mesothelioma arises from pleural mesothelium, not lung parenchyma",
+  "What is the significance of unilateral pleural effusion in a patient with asbestos exposure history? — It is a red flag symptom requiring urgent exclusion of mesothelioma or TB",
+  "Which examination finding suggests restricted lung expansion on the affected side? — Reduced chest expansion and tactile fremitus on the side of pleural thickening"
+ ],
+ "mcqs": [
+  {
+   "q": "A 58-year-old man with prior asbestos exposure presents with progressive dyspnoea, right-sided chest pain, weight loss and a unilateral pleural effusion. Which tumour arises from the pleura?",
+   "o": [
+    "Bronchogenic carcinoma",
+    "Pulmonary carcinoid",
+    "Pulmonary metastasis",
+    "Malignant mesothelioma",
+    "Pleural lipoma"
+   ],
+   "a": 3,
+   "e": "Mesothelioma is a malignant tumour of pleural mesothelial cells strongly linked to asbestos. Bronchogenic carcinoma arises in lung parenchyma, carcinoid is a neuroendocrine lung tumour, metastasis spreads from elsewhere, and pleural lipoma is benign."
+  },
+  {
+   "q": "Which histological subtype is most common in malignant mesothelioma?",
+   "o": [
+    "Sarcomatoid",
+    "Biphasic",
+    "Epithelioid",
+    "Desmoplastic",
+    "Lymphohistiocytic"
+   ],
+   "a": 2,
+   "e": "Epithelioid mesothelioma is the commonest histological subtype. Sarcomatoid and biphasic are less frequent recognised patterns; desmoplastic and lymphohistiocytic are not the commonest subtype."
+  },
+  {
+   "q": "A pleural fluid sample from a suspected mesothelioma shows an exudate. Which finding best supports mesothelioma over a transudate?",
+   "o": [
+    "Low protein",
+    "High protein with high lactate dehydrogenase",
+    "Low lactate dehydrogenase",
+    "Normal protein",
+    "Low cell count"
+   ],
+   "a": 1,
+   "e": "An exudate has high protein and high lactate dehydrogenase, consistent with pleural inflammation or malignancy. Transudates have low protein and low lactate dehydrogenase and are typical of heart failure or cirrhosis."
+  },
+  {
+   "q": "Which investigation is required to confirm the diagnosis of mesothelioma?",
+   "o": [
+    "Chest X-ray alone",
+    "Pleural fluid cytology alone",
+    "CT scan alone",
+    "Histological pleural biopsy",
+    "Sputum cytology"
+   ],
+   "a": 3,
+   "e": "Definite diagnosis requires histological examination of pleural tissue showing malignant mesothelial cells. Imaging and cytology may suggest but do not confirm mesothelioma; sputum cytology is not appropriate for a pleural tumour."
+  },
+  {
+   "q": "Which mechanism explains pleural thickening after asbestos exposure?",
+   "o": [
+    "Direct bacterial infection of pleura",
+    "Fibre migration to pleural space causing chronic inflammation and fibroblast activation",
+    "Autoimmune pleural injury",
+    "Viral pleural infection",
+    "Toxic alveolar proteinosis"
+   ],
+   "a": 1,
+   "e": "Asbestos fibres reach the pleural space, cause chronic inflammation, activate fibroblasts and produce pleural plaques or diffuse thickening. The other options describe unrelated mechanisms."
+  },
+  {
+   "q": "A patient with mesothelioma has reduced lung expansion on the affected side. Which physiological pattern is expected?",
+   "o": [
+    "Obstructive defect with increased residual volume",
+    "Restrictive defect with reduced lung volumes",
+    "Mixed defect with normal diffusion",
+    "Isolated low diffusion capacity",
+    "Normal spirometry"
+   ],
+   "a": 1,
+   "e": "Pleural thickening and effusion restrict chest expansion, producing a restrictive defect with reduced lung volumes. Obstructive patterns are typical of airway disease, not pleural disease."
+  },
+  {
+   "q": "A 55-year-old man from rural Tanzania presents with progressive dyspnoea, chest pain, and unilateral pleural effusion. He reports occupational asbestos exposure 30 years ago. Which investigation is most definitive for diagnosis?",
+   "o": [
+    "Chest X-ray alone",
+    "CT scan of the chest with biopsy",
+    "Pleural fluid cytology",
+    "Serum mesothelin-related protein",
+    "Pulmonary function tests"
+   ],
+   "a": 1,
+   "e": "CT-guided core needle biopsy provides histological confirmation. Cytology has low sensitivity. Serum markers lack diagnostic certainty. X-ray and PFTs are supportive but not definitive."
+  },
+  {
+   "q": "Which histological subtype of malignant mesothelioma is most commonly encountered and carries the best prognosis?",
+   "o": [
+    "Sarcomatoid",
+    "Biphasic",
+    "Epithelioid",
+    "Desmoplastic",
+    "Small cell"
+   ],
+   "a": 2,
+   "e": "Epithelioid subtype is the most common (∼70%) and responds best to chemotherapy. Sarcomatoid is aggressive. Biphasic has mixed features. Desmoplastic and small cell are rare variants."
+  },
+  {
+   "q": "A patient with known mesothelioma develops acute shortness of breath and hypotension. Bedside ultrasound shows free fluid in the chest. What is the most likely immediate complication?",
+   "o": [
+    "Pulmonary embolism",
+    "Tension pneumothorax",
+    "Large pleural effusion with lung entrapment",
+    "Cardiac tamponade",
+    "Acute respiratory distress syndrome"
+   ],
+   "a": 2,
+   "e": "The tumour commonly causes exudative pleural effusion that can lung entrap. Tamponade is rare. PE and tension pneumothorax are less directly related to mesothelioma pathophysiology."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with suspected mesothelioma has limited access to CT biopsy. Which non-invasive test can support the diagnosis when combined with history and imaging?",
+   "o": [
+    "Serum CA-125 level",
+    "Peripheral blood smear",
+    "Urinalysis for asbestos bodies",
+    "Chest X-ray showing pleural thickening",
+    "ECG showing right heart strain"
+   ],
+   "a": 4,
+   "e": "Pleural thickening on chest X-ray, especially with asbestos exposure history, is a key supportive finding. CA-125 is non-specific. Blood smear and urinalysis are not standard diagnostic tools."
+  },
+  {
+   "q": "Which of the following best describes the typical pattern of pleural involvement in malignant mesothelioma?",
+   "o": [
+    "Localized unilateral nodule",
+    "Bilateral diffuse pleural thickening",
+    "Solitary subpleural mass",
+    "Centrilobular nodules",
+    "Cavitary lesion"
+   ],
+   "a": 1,
+   "e": "Mesothelioma typically presents with diffuse bilateral or unilateral pleural thickening and encasement of the lung. A solitary nodule suggests metastasis or solitary fibrous tumour."
+  },
+  {
+   "q": "A 60-year-old woman with asbestos exposure presents with weight loss and dyspnoea. She is a non-smoker. Which statement about her risk is correct?",
+   "o": [
+    "She has no increased risk because she never smoked",
+    "Smoking synergises with asbestos to greatly increase lung cancer risk but not mesothelioma risk",
+    "Asbestos exposure alone is sufficient to cause mesothelioma without co-factors",
+    "Her risk of mesothelioma is lower than if she had smoked",
+    "She must have genetic predisposition to develop disease"
+   ],
+   "a": 2,
+   "e": "Asbestos is the primary cause of mesothelioma. Smoking does not increase mesothelioma risk but synergistically increases lung cancer risk. Mesothelioma can occur in never-smokers with asbestos exposure."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four key clinical features of malignant pleural mesothelioma.",
+   "marks": 5,
+   "answer": "Progressive dyspnoea, chest pain, unilateral pleural effusion, and weight loss. Epithelioid histology is most common. Latency from asbestos exposure is typically 20-40 years."
+  },
+  {
+   "q": "Describe the pathological mechanism linking asbestos exposure to mesothelioma development.",
+   "marks": 5,
+   "answer": "Asbestos fibres migrate to the pleural space, causing chronic inflammation and fibroblast activation. This leads to pleural plaques and diffuse thickening. Genetic damage to mesothelial cells can result in malignant transformation after a long latency period."
+  },
+  {
+   "q": "Which histological subtype of mesothelioma is most common, and what does it look like microscopically?",
+   "marks": 5,
+   "answer": "Epithelioid is the commonest subtype. Microscopically, cells show uniform oval nuclei with moderate cytoplasm and may form gland-like structures or papillary patterns. Immunohistochemistry typically shows positivity for calretinin and WT-1."
+  },
+  {
+   "q": "Outline the initial investigation of choice for suspected mesothelioma and one key finding.",
+   "marks": 5,
+   "answer": "CT scan of the chest with contrast is the investigation of choice. It typically reveals pleural thickening, nodularity, and often unilateral pleural effusion with mediastinal involvement."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathological features, diagnostic approach, and management of malignant pleural mesothelioma.",
+   "marks": 20,
+   "answer": "Causes and Mechanism: Asbestos exposure is the primary cause, with fibres migrating to the pleura via lymphatic stomata, causing chronic inflammation, fibroblast activation, and pleural plaques. Malignant transformation occurs after a long latency period (20-40 years). Features include progressive dyspnoea, chest pain, weight loss, and unilateral pleural effusion. Mechanism involves chronic inflammation leading to fibroblast activation, pleural thickening, and genetic damage to mesothelial cells. Diagnostic approach: History of asbestos exposure is key. Imaging with CT chest shows pleural thickening and effusion. Definitive diagnosis requires biopsy (often thoracoscopic) showing malignant mesothelial cells. Immunohistochemistry calretinin and WT-1 support the diagnosis. Management: No curative surgery for advanced disease. Palliative chemotherapy (cisplatin/pearlmetrexed) may extend survival. Symptom relief includes pleural drainage for effusion. Radiation may be used for local symptom control. Complications: Progressive respiratory failure, cachexia, brachial plexus invasion, and spread to contralateral pleura. Prognosis is poor with median survival 12-21 months depending on subtype and stage."
+  }
  ],
  "related": [
-  "Asbestosis",
-  "Pleural Effusion",
-  "Lung Cancer",
-  "Pleural Plaques",
-  "Tuberculosis",
-  "Metastatic Cancer",
-  "Occupational Lung Diseases",
-  "Immunohistochemistry"
+  "Asbestos-related pleural disease",
+  "Pleural effusion assessment",
+  "Lung cancer (non-small cell)",
+  "Tuberculosis (pulmonary)",
+  "Palliative care principles",
+  "Occupational lung diseases"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-28",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

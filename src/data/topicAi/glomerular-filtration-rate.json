@@ -1,111 +1,423 @@
 {
  "medical": true,
+ "clinicalScope": "Physiology of renal filtration in adults and children, including low-resource settings",
+ "title": "Renal Physiology",
  "subject": "Physiology",
- "summary": "GFR measures how much plasma the kidneys filter each minute. It reflects overall kidney health and guides diagnosis, staging, and treatment of renal disease.",
+ "summary": "Plain language: The kidneys filter blood to remove waste and balance fluids. Technical: GFR measures plasma volume filtered per minute; it is the standard marker of kidney function and guides renal disease staging.",
  "aka": [
-  "glomerular filtration rate"
+  "Kidney filtration rate",
+  "Renal clearance"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "GFR = plasma filtered per minute"
+  },
+  {
+   "a": "Normal adult",
+   "b": "90-120 mL/min/1.73m2"
+  },
+  {
+   "a": "Low eGFR",
+   "b": "<60 indicates kidney damage"
+  },
+  {
+   "a": "Creatinine",
+   "b": "Rises when GFR falls"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "GFR is the volume of plasma cleared of waste per minute by the glomeruli. Normal adult GFR is ~90–120 mL/min/1.73 m²; it declines with age.",
+   "h": "Overview and homeostasis",
+   "p": "The kidneys maintain fluid and electrolyte balance by filtering plasma. Glomerular filtration is the first step in urine formation, setting the pace for subsequent tubular reabsorption and excretion.",
    "b": [
-    "Low GFR → accumulation of urea, creatinine, fluid overload",
-    "High GFR may be seen in early diabetes or pregnancy"
+    "GFR equals plasma volume filtered each minute",
+    "Filtration fraction is ~20% of renal plasma flow",
+    "Starling forces drive fluid across glomerular capillaries",
+    "Low GFR causes urea and creatinine retention",
+    "High GFR occurs in pregnancy or early diabetes",
+    "Renal autoregulation maintains flow despite pressure changes"
    ]
   },
   {
-   "h": "How it works",
-   "p": "Blood enters the glomerular capillaries under high pressure; filtration occurs across the fenestrated endothelium, basement membrane, and podocyte slit diaphragm into Bowman's space.",
+   "h": "Normal physiology step by step",
+   "p": "Filtration begins at the glomerulus, where blood pressure forces water and solutes into Bowman's space. This process is non-selective but size- and charge-dependent.",
    "b": [
-    "Filtration fraction ≈ 20 % of renal plasma flow",
-    "Starling forces (hydrostatic vs oncotic) drive filtration"
+    "Hydrostatic pressure pushes fluid outward",
+    "Oncotic pressure pulls fluid inward",
+    "Size barrier excludes large proteins",
+    "Charge barrier repels anionic molecules",
+    "Podocytes wrap capillaries to form slit diaphragms",
+    "Filtrate enters proximal tubule for processing"
    ]
   },
   {
-   "h": "Regulation",
-   "p": "Autoregulation keeps GFR stable despite blood pressure changes via afferent arteriolar tone (myogenic response) and tubuloglomerular feedback (macula densa).",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Specialized cells and molecules regulate glomerular permeability and filtration rate. The filtration barrier consists of three layers working together.",
    "b": [
-    "Angiotensin II constricts efferent arteriole → raises glomerular pressure",
-    "Prostaglandins dilate afferent arteriole → protect GFR"
+    "Endothelium has fenestrations with charge",
+    "Basement membrane contains collagen IV and laminin",
+    "Podocytes have foot processes with slit diaphragms",
+    "Nephrin and podocin are key slit diaphragm proteins",
+    "Angiotensin II constricts efferent arterioles",
+    "Afferent arteriole tone modulates filtration pressure"
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Reduced GFR signals kidney injury. Causes are grouped by location: pre‑renal (hypoperfusion), intrinsic (glomerular, tubular, interstitial), post‑renal (obstruction).",
+   "h": "Regulation and feedback",
+   "p": "The renin-angiotensin-aldosterone system and tubuloglomerular feedback tightly control GFR to match systemic needs. These mechanisms ensure adequate filtration without overworking the kidney.",
    "b": [
-    "Pre‑renal: dehydration, sepsis, heart failure, hepatorenal syndrome",
-    "Intrinsic glomerular: diabetic nephropathy, lupus, post‑infectious GN, HIV‑associated nephropathy, schistosomiasis",
-    "Intrinsic tubular: acute tubular necrosis from toxins, severe malaria, contrast, rhabdomyolysis",
-    "Post‑renal: obstructive stones, prostate hypertrophy, congenital anomalies"
+    "Renin released when renal perfusion falls",
+    "Angiotensin II constricts efferent arteriole",
+    "Tubuloglomerular feedback senses NaCl at macula densa",
+    "Afferent arteriole constricts when NaCl is high",
+    "Prostaglandins dilate afferent arterioles",
+    "Volume status alters renal blood flow set-point"
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "GFR guides staging of chronic kidney disease (CKD) and dosing of renally cleared drugs. Sudden falls define AKI (KDIGO criteria).",
+   "h": "Integration across organ systems",
+   "p": "GFR is the volume of plasma filtered by the glomeruli each minute and reflects overall kidney function. It links cardiovascular, endocrine, fluid-balance and drug-clearance systems.",
    "b": [
-    "CKD stages 1–5 based on eGFR thresholds",
-    "AKI: increase in serum creatinine ≥0.3 mg/dL in 48 h or ≥1.5× baseline in 7 d"
+    "Cardiovascular: renal perfusion pressure drives glomerular hydrostatic pressure and thus GFR.",
+    "Endocrine: renin-angiotensin-aldosterone system constricts efferent arteriole to maintain GFR when pressure falls.",
+    "Fluid balance: low GFR reduces sodium and water excretion, causing oedema and hypertension.",
+    "Drug clearance: low GFR prolongs half-life of renally cleared medicines and raises toxicity risk.",
+    "Acid-base: reduced filtration and secretion impair bicarbonate handling and acid excretion.",
+    "Example: a patient with heart failure may have low GFR from poor renal perfusion, not primary kidney disease."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "GFR depends on glomerular capillary pressure, plasma protein concentration, filtration coefficient and renal blood flow. Age, pregnancy and disease alter these determinants.",
+   "b": [
+    "Renal blood flow: hypotension or hypovolaemia lowers glomerular hydrostatic pressure and GFR.",
+    "Plasma oncotic pressure: hypoalbuminemia raises filtration fraction and can transiently increase GFR.",
+    "Filtration coefficient: glomerular scarring reduces surface area and permeability, lowering GFR.",
+    "Age: GFR falls with age as nephron number and renal blood flow decline.",
+    "Pregnancy: GFR rises due to increased plasma volume and renal blood flow.",
+    "Proteinuria: heavy protein loss lowers oncotic pressure and may alter tubular feedback."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "GFR falls when glomerular filtration pressure falls, the filtration surface is lost, or tubular obstruction reduces effective filtration. The process may be reversible or progressive.",
+   "b": [
+    "Pre-renal: reduced renal perfusion lowers glomerular hydrostatic pressure; reversible if perfusion is restored.",
+    "Intrinsic: glomerulonephritis or diabetic nephropathy damages the filtration barrier and reduces filtration area.",
+    "Post-renal: urinary obstruction raises tubular pressure and decreases net filtration pressure.",
+    "Tubuloglomerular feedback: macula densa senses high sodium delivery and constricts afferent arteriole, lowering GFR.",
+    "Chronic loss: nephron loss causes hyperfiltration in remaining glomeruli, accelerating further injury.",
+    "Example: severe dehydration from diarrhoea can cause reversible pre-renal low GFR in a child."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Low GFR causes retention of nitrogenous waste, fluid and electrolytes, with symptoms that worsen as filtration falls. Very high GFR is usually asymptomatic and found incidentally.",
+   "b": [
+    "Fatigue and nausea from accumulation of urea and creatinine.",
+    "Oedema from sodium and water retention, often periorbital or dependent.",
+    "Hypertension from volume expansion and renin-angiotensin activation.",
+    "Reduced urine output in acute or advanced kidney injury.",
+    "Electrolyte disturbance such as hyperkalaemia and metabolic acidosis.",
+    "Example: a patient with advanced kidney disease may present with breathlessness from pulmonary oedema."
    ],
    "t": [
     {
      "a": "Serum creatinine",
-     "b": "What is the current filtration capacity? Elevated creatinine suggests reduced GFR; use equations (eGFR) for estimation."
+     "b": "Rises when GFR falls; used with age, sex and race to estimate GFR."
     },
     {
-     "a": "Cystatin C",
-     "b": "When is creatinine unreliable? Provides GFR estimate independent of muscle mass; useful in malnutrition or extremes of age."
+     "a": "Estimated GFR (eGFR)",
+     "b": "Below 60 mL/min/1.73 m2 for three months or more indicates chronic kidney disease."
     },
     {
-     "a": "Urine output",
-     "b": "Is there acute renal failure? <0.5 mL/kg/h for >6 h signals AKI; monitor closely when labs unavailable."
+     "a": "Urinalysis",
+     "b": "Protein or blood suggests intrinsic glomerular disease rather than pre-renal cause."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Focus on how GFR is calculated, what changes each physiological or pathological state causes, and how to stage CKD/AKI.",
+   "h": "Investigations and interpretation",
+   "p": "GFR measures how much plasma the kidneys filter each minute. Low GFR means reduced kidney filtration capacity and possible accumulation of urea and creatinine.",
    "b": [
-    "Know the KDIGO AKI criteria",
-    "Remember eGFR equations (CKD‑EPI, MDRD) and their limitations",
-    "Identify reversible pre‑renal causes first"
+    "Serum creatinine estimates GFR but varies with age, sex, muscle mass and diet.",
+    "Creatinine clearance uses timed urine collection to estimate GFR directly.",
+    "Inulin clearance is the gold standard for measuring true GFR.",
+    "Iohexol or EDTA clearance gives accurate GFR where available.",
+    "Cystatin C estimates GFR independently of muscle mass.",
+    "Low eGFR indicates impaired kidney function; high GFR may occur in early diabetes or pregnancy."
+   ],
+   "t": [
+    {
+     "a": "Serum creatinine",
+     "b": "Answers: is kidney filtration reduced? Result: high creatinine suggests low GFR."
+    },
+    {
+     "a": "Timed urine creatinine clearance",
+     "b": "Answers: what is the measured GFR? Result: low clearance means reduced filtration."
+    },
+    {
+     "a": "Inulin clearance",
+     "b": "Answers: what is the true GFR? Result: gold standard; low value confirms reduced filtration."
+    },
+    {
+     "a": "Cystatin C",
+     "b": "Answers: is GFR low despite normal creatinine? Result: high cystatin C suggests low GFR."
+    }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "GFR guides diagnosis, staging and treatment of kidney disease. It also helps adjust drug doses when kidney clearance is reduced.",
+   "b": [
+    "Use GFR to stage chronic kidney disease and track progression over time.",
+    "Falling GFR with rising urea and creatinine signals advanced kidney disease.",
+    "Early raised GFR can occur in diabetes or pregnancy before damage appears.",
+    "Low GFR requires caution with drugs cleared by the kidneys.",
+    "Fluid overload and electrolyte disturbance may follow marked GFR reduction."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "A normal creatinine does not always mean normal GFR. GFR depends on body size and muscle mass, not only the blood result.",
+   "b": [
+    "Normal serum creatinine can hide reduced GFR in people with low muscle mass.",
+    "High GFR is not always healthy; it may be an early sign of diabetes.",
+    "GFR is not fixed; it changes with hydration, illness and pregnancy.",
+    "Creatinine clearance is an estimate, not a direct kidney measurement.",
+    "Low GFR does not diagnose the cause; further history and tests are needed."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Define GFR, list factors that alter it, and explain how results guide staging and management. Connect low GFR to urea and creatinine retention.",
+   "b": [
+    "Define GFR as plasma volume filtered by glomeruli per minute.",
+    "State normal filtration fraction is about 20 percent of renal plasma flow.",
+    "Explain Starling forces: glomerular hydrostatic pressure promotes filtration, oncotic pressure opposes it.",
+    "Describe how angiotensin II constricts efferent arterioles to maintain filtration pressure.",
+    "Interpret low eGFR with high creatinine as impaired kidney function.",
+    "Link reduced GFR to fluid overload, electrolyte disturbance and drug accumulation."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapid rise in serum creatinine with oliguria",
-  "Severe fluid overload causing pulmonary edema",
-  "Hyperkalemia with ECG changes"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why is creatinine not perfect for GFR?",
-   "a": "It varies with muscle mass, diet, and tubular secretion, so it can misrepresent true filtration."
+   "q": "What is glomerular filtration rate?",
+   "a": "The volume of plasma filtered by the glomeruli per minute."
   },
   {
-   "q": "Can GFR increase in disease?",
-   "a": "Yes, early diabetic nephropathy shows hyperfiltration, which later declines."
+   "q": "How is GFR estimated clinically?",
+   "a": "Using serum creatinine with age, sex and race in an estimating equation."
   },
   {
-   "q": "What if I cannot measure serum creatinine?",
-   "a": "Use urine output trends and clinical assessment; consider bedside ultrasound for kidney size and obstruction."
+   "q": "What does a low GFR indicate?",
+   "a": "Reduced kidney filtration and possible chronic kidney disease."
   }
  ],
  "exam": [
-  "Explain the three forces that determine glomerular filtration pressure.",
-  "List the KDIGO criteria for diagnosing AKI.",
-  "Describe how you would stage CKD using eGFR values."
+  "Define glomerular filtration rate — volume of plasma filtered by glomeruli per minute.",
+  "What determines GFR? — glomerular hydrostatic pressure, Bowman's capsule pressure, plasma oncotic pressure and filtration coefficient.",
+  "How is renal blood flow related to GFR? — filtration fraction is GFR divided by renal plasma flow.",
+  "Why is inulin clearance the reference standard? — freely filtered, neither secreted nor reabsorbed.",
+  "Why is creatinine clearance used instead? — creatinine is freely filtered and easy to measure.",
+  "What affects creatinine production? — muscle mass, age, sex and diet.",
+  "How does pregnancy affect GFR? — GFR increases.",
+  "How does ageing affect GFR? — GFR declines with nephron loss.",
+  "Why avoid nephrotoxic drugs in low GFR? — they can further reduce filtration and worsen injury.",
+  "What does eGFR guide? — staging of chronic kidney disease and drug safety.",
+  "How is GFR measured directly? — timed urine and plasma collection for an inert marker."
+ ],
+ "mcqs": [
+  {
+   "q": "A 5-year-old child with severe malnutrition presents with oliguria and rising creatinine. Which finding best characterises the expected GFR abnormality in this clinical entity?",
+   "o": [
+    "Markedly elevated GFR exceeding 150 mL/min/1.73m2",
+    "Moderately reduced GFR between 60-90 mL/min/1.73m2",
+    "Markedly reduced GFR that is reversible with corrected hepatic circulatory dysfunction",
+    "Permanently reduced GFR with irreversible tubular damage",
+    "GFR completely absent with anuria"
+   ],
+   "a": 2,
+   "e": "The correct answer is markedly reduced GFR reversible with corrected hepatic circulatory dysfunction. This describes acute kidney injury in severe malnutrition where GFR reduction is functional and reversible. Option 1 is incorrect as GFR is reduced, not elevated. Option 2 describes mild CKD, not the acute entity. Option 3 is incorrect as the reduction is typically reversible. Option 4 is incorrect as tubular damage is not the primary feature."
+  },
+  {
+   "q": "Which statement accurately describes the relationship between renal blood flow and GFR in the clinical entity characterised by reduced GFR due to hepatic circulatory dysfunction?",
+   "o": [
+    "Renal blood flow and GFR are higher than in healthy adults",
+    "Renal blood flow and GFR are lower than in healthy adults",
+    "Renal blood flow is normal but GFR is markedly elevated",
+    "GFR is normal but renal blood flow is reduced",
+    "Renal blood flow and GFR are unrelated in this condition"
+   ],
+   "a": 1,
+   "e": "The correct answer is that renal blood flow and GFR are lower than in healthy adults. In this clinical entity, both parameters are reduced. Option 2 is incorrect as both are lower, not higher. Option 3 is incorrect as GFR is reduced, not elevated. Option 4 is incorrect as GFR is also reduced. Option 5 is incorrect as the parameters are related through the pathophysiology."
+  },
+  {
+   "q": "A clinician notes oliguria in a patient with the clinical entity. Which pathophysiological mechanism best explains this finding?",
+   "o": [
+    "Excessive water intake overwhelming renal concentrating ability",
+    "Reduced renal blood flow and GFR leading to decreased urine output",
+    "Primary tubular necrosis from toxin exposure",
+    "Obstruction of the urinary tract distal to the kidneys",
+    "Diuretic use causing increased urine output"
+   ],
+   "a": 1,
+   "e": "The correct answer is reduced renal blood flow and GFR leading to decreased urine output. Oliguria results from the marked reduction in GFR characteristic of this condition. Option 2 is incorrect as excessive water intake would typically cause polyuria. Option 3 is incorrect as primary tubular necrosis is not the characteristic pathophysiology. Option 4 is incorrect as urinary tract obstruction is not the primary mechanism. Option 5 is incorrect as diuretics would increase, not decrease, urine output."
+  },
+  {
+   "q": "Which investigation is most appropriate to assess the degree of renal impairment in the clinical entity with reduced GFR?",
+   "o": [
+    "Urinalysis for glucose only",
+    "Serum creatinine and calculation of eGFR",
+    "Chest X-ray for lung infection",
+    "Blood glucose measurement alone",
+    "Stool examination for ova and parasites"
+   ],
+   "a": 1,
+   "e": "The correct answer is serum creatinine and calculation of eGFR. This directly measures renal filtration capacity and guides staging and management. Option 2 is the standard investigation for assessing GFR. Option 1 is insufficient as urinalysis for glucose only does not assess filtration function. Option 3 is for respiratory assessment, not renal. Option 4 alone is insufficient for renal assessment. Option 5 is for gastrointestinal investigation."
+  },
+  {
+   "q": "In the clinical entity characterised by reduced GFR, which finding would suggest progression to advanced-stage nephropathy?",
+   "o": [
+    "Isolated proteinuria without GFR decline",
+    "Progressive decline in renal function with elevation of serum urea and creatinine",
+    "Transient rise in GFR after hydration",
+    "Normal blood pressure with no proteinuria",
+    "Decreased serum creatinine with normal GFR"
+   ],
+   "a": 1,
+   "e": "The correct answer is progressive decline in renal function with elevation of serum urea and creatinine. This defines advanced-stage nephropathy. Option 2 matches the definition exactly. Option 1 is incorrect as advanced-stage requires GFR decline. Option 3 describes a transient improvement, not progression. Option 4 describes stable disease without advancement. Option 5 is incorrect as decreased creatinine would suggest improved function."
+  },
+  {
+   "q": "Which statement accurately describes the filtration fraction in the context of reduced GFR in this clinical entity?",
+   "o": [
+    "Filtration fraction is approximately 20% of renal plasma flow",
+    "Filtration fraction is less than 5% of renal plasma flow",
+    "Filtration fraction is exactly 50% of renal plasma flow",
+    "Filtration fraction is unrelated to GFR",
+    "Filtration fraction is increased to greater than 30%"
+   ],
+   "a": 0,
+   "e": "The correct answer is filtration fraction is approximately 20% of renal plasma flow. This is the standard physiological value. Option 2 is incorrect as the normal value is approximately 20%, not less than 5%. Option 3 is incorrect as 50% is not the physiological filtration fraction. Option 4 is incorrect as filtration fraction is related to GFR. Option 5 is incorrect as the standard value is approximately 20%, not increased to >30%."
+  },
+  {
+   "q": "A 55-year-old male with decompensated cirrhosis presents with oliguria and rising serum creatinine. Which finding best distinguishes hepatorenal syndrome from acute tubular necrosis?",
+   "o": [
+    "History of recent nephrotoxin exposure",
+    "Presence of proteinuria >500mg/day",
+    "Absence of structural kidney injury on ultrasound",
+    "Significant improvement in creatinine after fluid challenge",
+    "Persistent azotemia despite volume expansion"
+   ],
+   "a": 4,
+   "e": "Hepatorenal syndrome is functional azotemia unresponsive to volume expansion; ATN typically shows some recovery after fluid resuscitation."
+  },
+  {
+   "q": "In a patient with suspected hepatorenal syndrome type 1, which intervention is most appropriate as first-line management?",
+   "o": [
+    "Immediate renal replacement therapy",
+    "Terlipressin plus albumin",
+    "High-dose loop diuretics",
+    "Empiric broad-spectrum antibiotics",
+    "Dialysis catheter placement"
+   ],
+   "a": 1,
+   "e": "Terlipressin plus albumin is first-line to reverse renal vasoconstriction; antibiotics are adjunctive if SBP suspected."
+  },
+  {
+   "q": "A 62-year-old female with chronic kidney disease stage 3 (eGFR 45 mL/min/1.73m²) presents with hypertension. Which antihypertensive class is preferred for renoprotection?",
+   "o": [
+    "Non-dihydropyridine calcium channel blockers",
+    "Beta-blockers",
+    "ACE inhibitors or ARBs",
+    "Thiazide diuretics",
+    "Alpha-blockers"
+   ],
+   "a": 2,
+   "e": "ACEi/ARBs reduce intraglomerular pressure and proteinuria; preferred in CKD with proteinuria regardless of BP target."
+  },
+  {
+   "q": "Which clinical feature most strongly suggests intrinsic renal disease rather than prerenal azotemia in a hospitalized patient?",
+   "o": [
+    "Rapid rise in creatinine over 48 hours",
+    "Fractional excretion of sodium <1%",
+    "Response to fluid resuscitation within 24 hours",
+    "Urinalysis showing muddy brown casts",
+    "Blood urea nitrogen creatinine ratio <10:1"
+   ],
+   "a": 3,
+   "e": "Muddy brown casts on urinalysis are pathognomonic for acute tubular necrosis, indicating intrinsic renal damage."
+  },
+  {
+   "q": "A renal transplant recipient on tacrolimus develops rising serum creatinine and new-onset hypertension. Which complication should be excluded first?",
+   "o": [
+    "Calcineurin inhibitor toxicity",
+    "Acute rejection",
+    "Post-transplant lymphoproliferative disorder",
+    "Urinary tract infection",
+    "De novo glomerulonephritis"
+   ],
+   "a": 0,
+   "e": "Tacrolimus-induced afferent arteriole vasoconstriction elevates GFR; toxicity must be ruled out before treating rejection."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 45-year-old man presents with oedema and a serum creatinine of 350 µmol/L. His eGFR is 25 mL/min/1.73 m². What is the most likely diagnosis and its pathophysiology?",
+   "marks": 5,
+   "answer": "The diagnosis is Chronic Kidney Disease (CKD) stage 4. The pathophysiology involves a progressive decline in glomerular filtration rate (GFR), leading to the accumulation of urea and creatinine, and the retention of fluid and electrolytes. This results in the clinical features of oedema and a reduced eGFR."
+  },
+  {
+   "q": "Describe the mechanism by which the kidneys regulate glomerular filtration rate.",
+   "marks": 5,
+   "answer": "The kidneys regulate GFR through the myogenic mechanism and tubuloglomerular feedback. The myogenic mechanism involves afferent arteriole constriction in response to increased pressure, reducing GFR. Tubuloglomerular feedback detects high NaCl delivery to the macula densa, triggering afferent arteriole constriction to lower GFR."
+  },
+  {
+   "q": "A patient with a history of diabetes presents with a serum creatinine of 180 µmol/L. What is the next most appropriate investigation to assess the severity of renal impairment?",
+   "marks": 5,
+   "answer": "The next most appropriate investigation is an estimated glomerular filtration rate (eGFR) calculation using the serum creatinine value. This provides a standardized measure of kidney function, allowing for staging of the disease and guiding further management. A 24-hour urine collection for proteinuria would also be a key next step."
+  },
+  {
+   "q": "What are the key clinical features of a patient with a markedly reduced glomerular filtration rate?",
+   "marks": 5,
+   "answer": "Key clinical features include fatigue, pruritus, peripheral oedema, hypertension, and signs of fluid overload such as pulmonary oedema. There may also be signs of anaemia, nausea, and altered mental status. The presence of these features, along with a low eGFR, indicates significant renal impairment."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, investigations, and management of chronic kidney disease.",
+   "marks": 20,
+   "answer": "Chronic Kidney Disease (CKD) is defined as a progressive decline in renal function, characterized by a declining glomerular filtration rate (GFR), proteinuria, and hypertension. The pathophysiology involves structural damage to the glomeruli, tubules, or interstitium, leading to reduced filtration capacity and the accumulation of metabolic waste products. **Pathophysiology** The primary mechanism is the loss of functional nephrons. As nephrons are lost, the remaining ones undergo hyperfiltration, which further damages them, creating a vicious cycle. This results in a progressive decline in GFR, leading to the retention of urea, creatinine, and fluid. The loss of nephrons also impairs the kidney's ability to regulate electrolytes and acid-base balance. **Clinical Features** CKD is often asymptomatic in its early stages. As the disease progresses, patients may present with fatigue, pruritus, peripheral oedema, and hypertension. Advanced stages can manifest as fluid overload, pulmonary oedema, pericarditis, and uremic symptoms like nausea, vomiting, and altered mental status. The presence of proteinuria is a key marker of renal damage. **Investigations** The cornerstone of diagnosis is the measurement of serum creatinine and calculation of the eGFR. A 24-hour urine collection for proteinuria quantifies the amount of protein lost. A urinalysis may show haematuria or casts. Imaging, such as an ultrasound, assesses kidney size and structure. A renal biopsy may be considered to determine the underlying cause. **Management** Management focuses on slowing disease progression and treating complications. This includes blood pressure control, typically with an ACE inhibitor or ARB, and lifestyle modifications. Managing diabetes and dyslipidaemia is crucial. Treatment of complications includes anaemia management with erythropoiesis-stimulating agents, iron supplementation, and phosphate binders. In end-stage renal disease, dialysis or transplantation is required."
+  },
+  {
+   "q": "Explain the physiological mechanisms that regulate glomerular filtration rate and how they are affected in chronic kidney disease.",
+   "marks": 20,
+   "answer": "Glomerular filtration rate (GFR) is the volume of fluid filtered from the renal glomeruli into the Bowman's capsule per unit time. It is tightly regulated by several physiological mechanisms to maintain homeostasis. **Physiological Regulation** The primary regulators are the myogenic mechanism and tubuloglomerular feedback. The myogenic mechanism involves the afferent arteriole's intrinsic ability to constrict in response to increased pressure, thereby reducing GFR. Tubuloglomerular feedback detects high NaCl concentration in the macula densa, a region of the distal tubule. This signal triggers afferent arteriole constriction, lowering GFR. The renin-angiotensin-aldosterone system (RAAS) also plays a role, with angiotensin II causing vasoconstriction of the efferent arteriole, which can increase GFR under certain conditions. **Impact in Chronic Kidney Disease** In CKD, the regulatory mechanisms are overwhelmed and eventually fail. The initial loss of nephrons leads to compensatory hyperfiltration in the remaining nephrons, which is initially an attempt to maintain GFR. However, this hyperfiltration causes further damage, accelerating nephron loss. The myogenic mechanism and tubuloglomerular feedback become dysfunctional, and the RAAS is often activated, contributing to hypertension and further renal damage. The progressive decline in GFR is a direct result of this loss of functional nephrons and the failure of compensatory mechanisms."
+  }
  ],
  "related": [
-  "Renal plasma flow",
-  "Tubular reabsorption",
-  "Acute kidney injury",
   "Chronic kidney disease",
-  "Nephrotic syndrome",
-  "Diabetic nephropathy"
+  "Acute kidney injury",
+  "Creatinine clearance",
+  "Renal plasma flow",
+  "Filtration fraction",
+  "Nephron",
+  "Serum creatinine",
+  "Proteinuria"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

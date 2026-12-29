@@ -1,221 +1,473 @@
 {
  "medical": true,
+ "clinicalScope": "Mitral stenosis in adults in East African low-resource hospitals.",
+ "title": "Mitral Stenosis",
  "subject": "Medicine",
- "summary": "Mitral stenosis is a rheumatic valve disease that narrows the mitral orifice, impeding left‑ventricular filling and causing pulmonary hypertension and atrial fibrillation. It presents with exertional dyspnea, orthopnea, and a characteristic opening snap and mid‑diastolic rumble.",
+ "summary": "Mitral stenosis means the mitral valve between the left atrium and left ventricle is narrowed, so blood cannot flow easily into the ventricle. The left atrium enlarges and pressure rises in the lungs, causing breathlessness. Rheumatic heart disease is the usual cause in this region.",
  "aka": [
   "Rheumatic mitral stenosis"
  ],
+ "glance": [
+  {
+   "a": "Main cause",
+   "b": "Rheumatic heart disease after untreated streptococcal sore throat."
+  },
+  {
+   "a": "Key sign",
+   "b": "Mid-diastolic rumbling murmur at the apex with opening snap."
+  },
+  {
+   "a": "Key test",
+   "b": "Echocardiogram showing valve area and pressure gradient."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Percutaneous balloon mitral valvuloplasty for suitable severe cases."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Mitral stenosis is a fixed obstruction of the mitral valve opening, most often due to rheumatic fever. Diagnosis relies on auscultation, echocardiography, and clinical context.",
+   "h": "Definition and classification",
+   "p": "Mitral stenosis is narrowing of the mitral valve orifice that obstructs flow from the left atrium to the left ventricle during diastole. It is classified by valve area as mild, moderate or severe.",
    "b": [
-    "Fixed narrowing of mitral orifice"
+    "Mitral valve area of 1.5 cm² or more is normal; less than 1.0 cm² is severe.",
+    "Pure mitral stenosis protects the left ventricle from volume overload.",
+    "Rheumatic mitral stenosis is the common type in East Africa.",
+    "Non-rheumatic causes include congenital stenosis, severe calcification and carcinoid heart disease.",
+    "It is classified anatomically as commissural fusion, chordal thickening or leaflet calcification.",
+    "Functional class ranges from no symptoms to symptoms at rest."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Mitral stenosis mainly affects adults who had rheumatic fever in childhood. It is common where access to antibiotics and echocardiography is limited.",
+   "b": [
+    "Who gets it: young to middle-aged adults, more often women.",
+    "Risk factor: untreated group A streptococcal pharyngitis causing repeated rheumatic fever.",
+    "Where: low-resource settings with crowded housing and limited primary care.",
+    "Pattern in Kenya and East Africa: rheumatic heart disease remains a leading cause of mitral valve disease.",
+    "Figures are not stated because reliable local incidence data are unavailable.",
+    "Urban hospitals see more degenerative calcific mitral stenosis in older adults."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The dominant cause is rheumatic heart disease following repeated group A streptococcal infections. Rare causes are congenital malformation, calcification and carcinoid syndrome.",
+   "b": [
+    "Rheumatic fever causes antibody-mediated valve inflammation and scarring.",
+    "Repeated streptococcal sore throats increase the risk of valve damage.",
+    "Congenital mitral stenosis is present from birth and is rare.",
+    "Severe annular calcification can narrow the valve in older people.",
+    "Carcinoid heart disease deposits fibrous plaque on the valve.",
+    "Risk factors include poverty, overcrowding and lack of penicillin for sore throat."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Streptococcal infection triggers immune cross-reaction with valve tissue, causing chronic inflammation, fusion and thickening of the mitral leaflets. The orifice narrows, raising left atrial pressure.",
+   "b": [
+    "Group A streptococcal pharyngitis triggers rheumatic fever.",
+    "Immune reaction inflames and scars the mitral valve leaflets.",
+    "Leaflets fuse and thicken, reducing the mitral orifice area.",
+    "Left atrial pressure rises during diastole as flow is obstructed.",
+    "The left atrium enlarges and may develop atrial fibrillation.",
+    "Pulmonary venous pressure rises, causing breathlessness and pulmonary oedema."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Mitral stenosis is defined by narrowing of the mitral valve orifice, most commonly caused by rheumatic heart disease. The pathological process involves progressive fibrosis and commissural fusion of the valve leaflets, leading to fixed obstruction of left atrial emptying.",
+   "b": [
+    "Rheumatic fever triggers immune-mediated scarring of mitral valve leaflets",
+    "Fibrosis and commissural fusion cause progressive valve narrowing",
+    "Left atrium enlarges to overcome increased filling pressure",
+    "Left ventricular cavity remains protected from volume overload",
+    "Subvalvular apparatus may become redundant and redundant",
+    "Endocardial fibrosis can extend to involve chordae tendineae"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients typically present with symptoms of elevated left atrial pressure and reduced cardiac output. The clinical hallmark is a mid-diastolic rumble heard best at the apex, often accompanied by signs of pulmonary hypertension and atrial fibrillation.",
+   "b": [
+    "Mid-diastolic rumble at apex best heard with bell in left lateral position",
+    "Loud S1 and opening snap indicate significant valve disease",
+    "Atrial fibrillation with rapid ventricular response common",
+    "Dyspnea on exertion progresses to orthopnea and paroxysmal nocturnal dyspnea",
+    "Hepatomegaly and peripheral edema from elevated right-sided pressures",
+    "Hemoptysis may occur from ruptured bronchial varices"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A detailed rheumatic fever history is essential, though many patients in low-resource settings present without clear antecedent symptoms. Examination focuses on cardiac auscultation and signs of pulmonary hypertension.",
+   "b": [
+    "Ask about childhood sore throats or undiagnosed rheumatic fever",
+    "Symptom onset often insidious, worsening over decades",
+    "Examine for signs of right heart failure if present",
+    "JVP may be elevated with prominent a waves in atrial fibrillation",
+    "Peripheral edema and ascites suggest advanced disease",
+    "Tricuspid regurgitation murmur may accompany mitral stenosis"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Key investigations confirm the diagnosis, assess severity, and guide management. Echocardiography is the gold standard for valve morphology and hemodynamic assessment.",
+   "b": [
+    "TTE shows mitral valve area <1.5 cm² confirms diagnosis",
+    "Mean gradient >5 mmHg indicates severe stenosis",
+    "Pulmonary artery systolic pressure estimates pulmonary hypertension",
+    "ECG typically shows left atrial enlargement and AF if present",
+    "Chest X-ray reveals enlarged left atrium anderived pulmonary venous congestion",
+    "Cardiac catheterization reserved for intervention planning"
    ],
    "t": [
     {
-     "a": "Echocardiography",
-     "b": "Measures mitral valve area and pressure gradient; a valve area <1.5 cm² confirms stenosis and grades severity."
+     "a": "TTE mitral valve area",
+     "b": "Question: Is valve narrowed? <1.5 cm² = severe stenosis"
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Shows left atrial enlargement and pulmonary vascular congestion; useful when echo unavailable."
+     "a": "Mean gradient",
+     "b": "Question: Hemodynamic severity? >5 mmHg = severe"
+    },
+    {
+     "a": "PASP",
+     "b": "Question: Pulmonary hypertension? >35 mmHg on echo"
     },
     {
      "a": "ECG",
-     "b": "Detects atrial fibrillation or left atrial enlargement; not diagnostic alone."
+     "b": "Question: LA enlargement or AF? Q waves in V1"
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Question: LA enlargement ander congestion?"
+    },
+    {
+     "a": "BNP/NT-proBNP",
+     "b": "Question: Heart failure severity? Elevated in decompensation"
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Mitral stenosis is a rheumatic valve lesion causing left atrial enlargement and pulmonary hypertension. It must be distinguished from other causes of diastolic dysfunction and pulmonary hypertension.",
+   "b": [
+    "Differentiate from constrictive pericarditis by absent opening snap and Kussmaul's sign",
+    "Distinguish from cardiac tamponade by pulsus paradoxus and equalization of diastolic pressures",
+    "Rule out atrial septal defect with fixed split S2 and right heart volume overload",
+    "Exclude tricuspid stenosis by presence of jugular venous systolic wave and right ventricular hypertrophy",
+    "Differentiate from pulmonary hypertension due to lung disease by basal crackles and spirometry findings",
+    "Distinguish functional flow murmurs from true MS by absence of opening snap and rumble"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by valve area and mean gradient, guiding treatment urgency.",
+   "p": "Severity is determined by valve area, symptoms, and hemodynamic parameters. Asymptomatic patients may have severe anatomical stenosis.",
    "b": [
-    "Mild: >1.5 cm²",
-    "Moderate: 1.0–1.5 cm²",
-    "Severe: <1.0 cm²"
-   ],
-   "t": [
-    {
-     "a": "Mean trans‑mitral gradient",
-     "b": ">10 mmHg indicates severe stenosis; correlates with symptoms."
-    }
+    "Symptomatic severe MS: valve area less than 1.5 cm² with dyspnea on exertion",
+    "Critical severe MS: valve area less than 1.0 cm² with signs of low cardiac output",
+    "Moderate MS: valve area 1.5 to 2.0 cm² with minimal or no symptoms at rest",
+    "Mild MS: valve area greater than 2.0 cm² typically asymptomatic unless pregnancy or exertion",
+    "NYHA class I to IV used to grade symptom severity from minimal to incapacitating",
+    "Pulmonary hypertension severity correlates with mean pulmonary artery pressure on right heart catheter"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Rheumatic fever is the leading cause worldwide, especially in low‑resource settings. Other causes include congenital stenosis and calcific degeneration in the elderly.",
+   "h": "Management, step by step",
+   "p": "Management depends on symptom severity, valve anatomy, and patient suitability for intervention. Medical therapy controls symptoms while definitive therapy addresses the valve lesion.",
    "b": [
-    "Rheumatic heart disease",
-    "Congenital mitral stenosis",
-    "Calcific degeneration"
-   ],
-   "t": [
-    {
-     "a": "HLA‑DRB1*04",
-     "b": "Genetic susceptibility to rheumatic fever; explains regional prevalence."
-    }
+    "Diuretics for symptomatic relief of pulmonary congestion and right heart failure",
+    "Anticoagulation with warfarin for atrial fibrillation or history of thromboembolism",
+    "Rate control with beta-blockers or digoxin to maintain sinus rhythm when possible",
+    "Balloon mitral valvuloplasty for suitable patients with pliable valves and favorable anatomy",
+    "Surgical mitral valve replacement reserved for unsuitable valvuloplasty candidates or severe calcification",
+    "Endocarditis prophylaxis not routinely recommended but consider for prosthetic valves"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop exertional dyspnea, orthopnea, and cough. A loud first heart sound, opening snap, and mid‑diastolic rumble are classic auscultatory findings.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in mitral stenosis target symptom control, rhythm management, and prevention of thromboembolic events. Each class has specific actions and monitoring requirements.",
    "b": [
-    "Exertional dyspnea",
-    "Orthopnea"
-   ],
-   "t": [
-    {
-     "a": "Opening snap",
-     "b": "Occurs 150–200 ms after S1; indicates valve leaflet thickening."
-    },
-    {
-     "a": "Mid‑diastolic rumble",
-     "b": "Best heard at apex in left lateral decubitus; reflects turbulent flow."
-    }
+    "Diuretics: act on renal tubules to promote sodium and water excretion, reducing preload and pulmonary congestion",
+    "Loop diuretics: act on ascending loop of Henle; metabolism hepatic, elimination renal, half-life 2 hours",
+    "Thiazide diuretics: act on distal convoluted tubule; metabolism hepatic, elimination renal, half-life 6-15 hours",
+    "Adverse effects: electrolyte disturbances (hypokalemia, hyponatremia), dehydration, renal impairment",
+    "Contraindications: anuria, severe renal impairment, gout (thiazides)",
+    "Monitor: electrolytes, renal function, weight daily, blood pressure",
+    "Anticoagulants: warfarin inhibits vitamin K-dependent clotting factors II, VII, IX, X",
+    "Pharmacokinetics: absorption oral, metabolism hepatic via CYP2C9, elimination renal, half-life 36-48 hours",
+    "Adverse effects: bleeding, skin necrosis (rare), osteoporosis with long-term use",
+    "Contraindications: active bleeding, severe hypertension, pregnancy without specialist care",
+    "Monitor: INR weekly initially then monthly, liver function tests, clinical bleeding signs"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Echocardiography is the gold standard. When unavailable, chest X‑ray and ECG guide suspicion.",
-   "t": [
-    {
-     "a": "Echocardiography",
-     "b": "Assesses valve area, gradient, and left atrial size; confirms diagnosis."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows left atrial enlargement and pulmonary congestion; supports clinical suspicion."
-    },
-    {
-     "a": "ECG",
-     "b": "Detects atrial fibrillation or left atrial enlargement; prompts anticoagulation."
-    }
+   "h": "Complications and red flags",
+   "p": "Mitral stenosis blocks blood flow from the left atrium into the left ventricle. Pressure builds behind the valve, enlarging the left atrium and raising lung pressure.",
+   "b": [
+    "Left atrial enlargement and stasis can form clot, causing systemic emboli including stroke.",
+    "Atrial fibrillation raises clot risk and worsens symptoms; new irregular pulse is a red flag.",
+    "Raised left atrial pressure causes pulmonary congestion, orthopnoea, paroxysmal nocturnal dyspnoea and acute pulmonary oedema.",
+    "Chronic back pressure causes pulmonary hypertension, right ventricular strain and later right heart failure.",
+    "Ruptured bronchial veins from high pressure cause blood-streaked sputum or frank haemoptysis.",
+    "Severe disease may cause low cardiac output, fatigue, cool peripheries and syncope on exertion."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications include atrial fibrillation, pulmonary hypertension, hemoptysis, and systemic emboli. Red flags are sudden worsening dyspnea, hemoptysis, or new atrial fibrillation.",
+   "h": "Special groups",
+   "p": "Physiological changes alter risk and treatment in pregnancy, young patients and those with other illness.",
    "b": [
-    "Atrial fibrillation",
-    "Pulmonary hypertension",
-    "Hemoptysis",
-    "Systemic emboli"
-   ],
-   "t": [
-    {
-     "a": "New atrial fibrillation",
-     "b": "Requires anticoagulation to prevent emboli."
-    },
-    {
-     "a": "Sudden dyspnea",
-     "b": "May indicate pulmonary edema or tamponade; urgent evaluation needed."
-    }
+    "Pregnancy raises heart rate and blood volume, so previously mild mitral stenosis can become dangerous; any diastolic murmur needs investigation.",
+    "Anticoagulation decisions in pregnancy balance maternal clot risk against fetal drug safety and require specialist input.",
+    "Breastfeeding is generally compatible with standard cardiac medicines; discuss individual drugs with the treating team.",
+    "Children usually have rheumatic mitral stenosis after repeated untreated streptococcal throat infections.",
+    "Older people may have calcific mitral stenosis and often have atrial fibrillation, hypertension and other comorbidities.",
+    "Advanced kidney or liver disease worsens fluid overload and complicates diuretic and anticoagulant use.",
+    "HIV does not cause mitral stenosis directly but increases risk of infective endocarditis and other cardiac disease."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying rheumatic process, control symptoms, and prevent complications. Definitive therapy is percutaneous balloon valvotomy or surgery.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Preventing recurrent rheumatic fever stops valve damage from progressing. Regular review tracks severity and timing of intervention.",
    "b": [
-    "Anticoagulation in AF",
-    "Diuretics for pulmonary congestion",
-    "Balloon valvotomy for severe stenosis"
-   ],
-   "t": [
-    {
-     "a": "Anticoagulation",
-     "b": "Prevents systemic emboli in AF; warfarin is preferred in rheumatic disease."
-    },
-    {
-     "a": "Diuretics",
-     "b": "Reduce pulmonary congestion; avoid over‑diuresis that lowers preload."
-    },
-    {
-     "a": "Balloon valvotomy",
-     "b": "Relieves obstruction; chosen when valve area <1.5 cm² and patient is symptomatic."
-    }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular echocardiographic monitoring, vaccination against streptococcal infection, and early treatment of sore throats reduce recurrence.",
-   "b": [
-    "Annual echo in moderate/severe cases",
-    "Penicillin prophylaxis for rheumatic fever",
-    "Vaccination against influenza and pneumococcus"
-   ],
-   "t": [
-    {
-     "a": "Annual echo",
-     "b": "Tracks valve area and pulmonary pressures; guides timing of intervention."
-    },
-    {
-     "a": "Penicillin prophylaxis",
-     "b": "Prevents recurrent rheumatic fever; reduces progression of stenosis."
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Mitral regurgitation, pulmonary hypertension, and left ventricular failure can mimic mitral stenosis symptoms.",
-   "b": [
-    "Mitral regurgitation – holosystolic murmur, not opening snap",
-    "Pulmonary hypertension – loud S2, not mid‑diastolic rumble",
-    "LV failure – S3 gallop, not opening snap"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "A normal chest X‑ray can occur in early disease; a normal ECG may miss silent atrial fibrillation.",
-   "b": [
-    "Early disease may show normal imaging",
-    "Silent AF can be missed on ECG"
-   ],
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "May appear normal until significant left atrial enlargement; rely on echo if suspicion high."
-    },
-    {
-     "a": "ECG",
-     "b": "Paroxysmal AF may be missed; consider Holter monitoring in symptomatic patients."
-    }
+    "Primary prevention means prompt treatment of group A streptococcal pharyngitis to prevent acute rheumatic fever.",
+    "Secondary prevention is long-term antibiotics after rheumatic fever to prevent recurrent attacks and further valve scarring.",
+    "Tertiary prevention includes heart failure treatment, rhythm control, anticoagulation when indicated and valve intervention.",
+    "Vaccination against influenza and pneumococcus reduces respiratory infection risk in people with heart disease.",
+    "Screening includes regular clinical review and echocardiography to measure valve area and estimate pulmonary pressure.",
+    "Public health measures include sore-throat programmes, penicillin access and rheumatic heart disease registers in low-resource settings.",
+    "Prognosis depends on valve area, symptoms, pulmonary pressure and atrial fibrillation; untreated severe symptomatic disease has high morbidity and mortality."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe dyspnea",
-  "Hemoptysis",
-  "New atrial fibrillation",
-  "Unexplained syncope"
+  "Severe breathlessness at rest",
+  "Coughing up blood",
+  "Chest pain or fainting",
+  "Rapid irregular pulse with signs of stroke"
  ],
  "faq": [
   {
-   "q": "Why is the left ventricle protected in mitral stenosis?",
-   "a": "Because the obstruction limits preload, the left ventricle does not experience volume overload."
+   "q": "Can mitral stenosis occur in pregnancy?",
+   "a": "Yes, symptoms often worsen in the third trimester due to increased heart rate and blood volume; specialist review is required."
   },
   {
-   "q": "Can mitral stenosis be cured?",
-   "a": "The valve cannot be reversed, but percutaneous balloon valvotomy or surgery can relieve obstruction and improve symptoms."
+   "q": "Why is aspirin not enough for these patients?",
+   "a": "Because mitral stenosis causes stasis in the enlarged left atrium, which strongly predisposes to clot formation; warfarin is required for stroke prevention."
   },
   {
-   "q": "Is anticoagulation needed in all patients?",
-   "a": "Only in those with atrial fibrillation or left atrial thrombus; otherwise not routinely indicated."
+   "q": "Is the murmur heard best sitting or lying down?",
+   "a": "The patient should be rolled to the left lateral position, and the bell used during expiration to best hear the mid-diastolic rumble."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of pulmonary hypertension in mitral stenosis.",
-  "Describe the echocardiographic criteria for grading mitral stenosis severity.",
-  "Outline the management steps for a patient with severe mitral stenosis and atrial fibrillation."
+  "What is the single best bedside maneuver to hear the mitral stenosis rumble? — Roll the patient to the left lateral position and listen with the bell during expiration.",
+  "Which finding distinguishes rheumatic mitral stenosis from other causes of mitral stenosis? — A history of recurrent acute rheumatic fever or evidence of prior rheumatic heart disease.",
+  "Why is the first heart sound loud in mitral stenosis? — Because of the heavily calcified, immobile mitral valve leaflets that snap shut vigorously at the start of systole.",
+  "What is the mechanism behind hemoptysis in mitral stenosis? — Elevated pulmonary venous pressure ruptures bronchial veins, leading to bleeding into the airways.",
+  "Why is warfarin preferred over direct oral anticoagulants in rheumatic mitral stenosis? — Because vitamin K antagonists are the guideline-recommended therapy for mitral valve disease with atrial fibrillation.",
+  "What ECG finding suggests the development of atrial fibrillation in a patient with mitral stenosis? — Loss of P waves and the presence of an irregularly irregular rhythm.",
+  "Which sign indicates that pulmonary hypertension has developed? — A loud P2 component of the second heart sound heard at the left upper sternal edge.",
+  "Why is the left ventricle typically small or normal in size in pure mitral stenosis? — Because the obstructed mitral valve prevents volume overload, protecting the left ventricle from dilation.",
+  "What is the characteristic auscultatory finding best heard with the bell at the apex? — A mid-diastolic rumble, often preceded by an opening snap.",
+  "How does the opening snap relate to the severity of mitral stenosis? — A widely split opening snap heard early in diastole suggests more severe stenosis; a delayed snap suggests milder disease.",
+  "What is the most common systemic embolism in mitral stenosis, and why does it occur? — Systemic embolism, most commonly cerebral, due to thrombus formation in the stasis-prone enlarged left atrium."
+ ],
+ "mcqs": [
+  {
+   "q": "A 28-year-old woman with rheumatic mitral stenosis has a loud first heart sound and an opening snap followed by a mid-diastolic rumble at the apex. Which mechanism best explains why the left ventricle is usually not volume overloaded in pure mitral stenosis?",
+   "o": [
+    "Mitral stenosis reduces left atrial emptying into the left ventricle",
+    "Mitral stenosis increases left ventricular systolic function",
+    "Mitral stenosis causes right ventricular volume overload instead",
+    "Mitral stenosis prevents pulmonary hypertension",
+    "Mitral stenosis causes systemic hypertension"
+   ],
+   "a": 0,
+   "e": "The narrowed mitral valve limits flow from the left atrium into the left ventricle, so left ventricular preload is usually preserved or reduced rather than increased. The other options describe effects that are not the primary mechanism or are incorrect."
+  },
+  {
+   "q": "A patient with known mitral stenosis is best examined for the apical mid-diastolic rumble by placing the patient in which position and using which part of the stethoscope?",
+   "o": [
+    "Supine with diaphragm",
+    "Left lateral with bell",
+    "Right lateral with diaphragm",
+    "Sitting forward with diaphragm",
+    "Standing with bell"
+   ],
+   "a": 1,
+   "e": "The left lateral position brings the apex closer to the chest wall, and the bell is best for low-pitched diastolic sounds. The diaphragm and other positions are less suitable for this murmur."
+  },
+  {
+   "q": "A 32-year-old with mitral stenosis develops palpitations and an irregularly irregular pulse. Which complication most directly explains new-onset stroke in this setting?",
+   "o": [
+    "Left atrial thrombus from stasis in atrial fibrillation",
+    "Right ventricular failure",
+    "Pulmonary embolism",
+    "Aortic dissection",
+    "Infective endocarditis"
+   ],
+   "a": 0,
+   "e": "Atrial fibrillation causes left atrial stasis, thrombus formation, and systemic embolism, including stroke. The other options do not directly explain systemic embolic stroke in mitral stenosis."
+  },
+  {
+   "q": "A pregnant woman with a newly heard diastolic murmur should be investigated because diastolic murmurs are never normal in pregnancy. Which condition is a key concern?",
+   "o": [
+    "Rheumatic mitral stenosis",
+    "Physiological systolic murmur",
+    "Aortic sclerosis",
+    "Pericardial friction rub",
+    "Venous hum"
+   ],
+   "a": 0,
+   "e": "Pregnancy increases heart rate and circulating volume, unmasking or worsening rheumatic mitral stenosis and raising maternal risk. Diastolic murmurs are always abnormal and require assessment."
+  },
+  {
+   "q": "Echocardiography in severe mitral stenosis most directly supports which haemodynamic consequence?",
+   "o": [
+    "Left atrial enlargement with elevated left atrial pressure",
+    "Left ventricular dilation",
+    "Right ventricular systolic hypertrophy only",
+    "Normal pulmonary artery pressure",
+    "Decreased left atrial size"
+   ],
+   "a": 0,
+   "e": "Impaired mitral flow raises left atrial pressure and causes left atrial enlargement. Left ventricular dilation and normal pulmonary pressure are not typical direct consequences."
+  },
+  {
+   "q": "A patient with mitral stenosis and atrial fibrillation is being considered for long-term anticoagulation. What is the main reason for anticoagulation in this combination?",
+   "o": [
+    "To reduce systemic embolism from left atrial thrombus",
+    "To treat pulmonary hypertension",
+    "To prevent infective endocarditis",
+    "To restore sinus rhythm",
+    "To reduce left ventricular afterload"
+   ],
+   "a": 0,
+   "e": "Atrial fibrillation promotes left atrial stasis and thrombus, which can embolise systemically. Anticoagulation does not treat pulmonary hypertension, prevent endocarditis, restore rhythm, or reduce afterload."
+  },
+  {
+   "q": "A 30-year-old woman with rheumatic heart disease presents with dyspnea. Examination reveals a mid-diastolic rumble at the apex with an opening snap. What is the most likely diagnosis?",
+   "o": [
+    "Tricuspid stenosis",
+    "Aortic stenosis",
+    "Mitral stenosis",
+    "Pulmonary stenosis",
+    "Ventricular septal defect"
+   ],
+   "a": 2,
+   "e": "The mid-diastolic rumble at the apex with an opening snap is pathognomonic for mitral stenosis. Tricuspid stenosis produces a similar rumble at the left lower sternal border. Aortic stenosis is a systolic ejection murmur. Pulmonary stenosis is rare and systolic. VSD causes a pansystolic murmur."
+  },
+  {
+   "q": "Which finding on examination best supports a diagnosis of moderate mitral stenosis in a patient with known rheumatic heart disease?",
+   "o": [
+    "Loud S1 and opening snap",
+    "Pulmonary artery pulsation",
+    "Loud S2 and fixed split",
+    "Apical systolic thrill",
+    "Peripheral edema alone"
+   ],
+   "a": 0,
+   "e": "Loud S1 and opening snap are classic auscultatory findings of mitral stenosis due to increased LA pressure and valve calcification. Pulmonary artery pulsation is non-specific. Loud S2 suggests pulmonary hypertension but is not specific for MS severity. Apical thrill can occur in MR. Peripheral edema is a late sign of right heart failure."
+  },
+  {
+   "q": "A patient with severe mitral stenosis develops atrial fibrillation. What is the primary indication for anticoagulation?",
+   "o": [
+    "To prevent systemic embolism",
+    "To control ventricular rate",
+    "To reduce pulmonary hypertension",
+    "To prevent heart failure",
+    "To reduce LA size"
+   ],
+   "a": 0,
+   "e": "Atrial fibrillation in mitral stenosis causes turbulent blood flow in the enlarged, stasis-prone left atrium, strongly predisposing to thrombus formation and systemic embolism (especially stroke). Rate control is important but antithrombotic therapy is the primary indication for anticoagulation in AF with MS."
+  },
+  {
+   "q": "A pregnant woman with known rheumatic mitral stenosis is reviewed in the antenatal clinic. Which statement best guides management?",
+   "o": [
+    "Mitral stenosis is usually well-tolerated in pregnancy",
+    "Symptoms typically improve in the third trimester",
+    "Heart rate and volume load rise make rheumatic MS dangerous in pregnancy",
+    "Oral anticoagulation is contraindicated throughout pregnancy",
+    "Balloon valvuloplasty should be performed immediately"
+   ],
+   "a": 2,
+   "e": "Pregnancy increases cardiac output, heart rate, and blood volume, which significantly raises the workload on a stenotic mitral valve and can precipitate decompensation. Anticoagulation with warfarin is avoided in the first trimester but may be used with caution later. Balloon valvuloplasty is considered if symptoms develop or are severe."
+  },
+  {
+   "q": "Which complication of mitral stenosis is most directly responsible for the occurrence of hemoptysis?",
+   "o": [
+    "Pulmonary hypertension with rupture of bronchial veins",
+    "Left ventricular failure",
+    "Atrial fibrillation",
+    "Infective endocarditis",
+    "Pulmonary edema"
+   ],
+   "a": 0,
+   "e": "Severe pulmonary hypertension in mitral stenosis leads to increased pressure in the pulmonary circulation, which can cause rupture of thin-walled bronchial veins, resulting in hemoptysis. This is a classic complication of long-standing, severe MS. Left ventricular failure typically causes pink frothy sputum, not typically massive hemoptysis."
+  },
+  {
+   "q": "A patient with symptomatic severe mitral stenosis is being evaluated for intervention. Which procedure is most appropriate as first-line therapy?",
+   "o": [
+    "Mechanical aortic valve replacement",
+    "Mitral valve replacement with prosthetic ring",
+    "Mitral valve balloon valvuloplasty",
+    "Coronary artery bypass grafting",
+    "Tricuspid valve repair"
+   ],
+   "a": 2,
+   "e": "Balloon mitral valvuloplasty is the recommended first-line intervention for suitable patients with severe symptomatic mitral stenosis (mitral valve area <1.5 cm²) because it preserves the native valve and has excellent hemodynamic results. Valve replacement is reserved for unsuitable anatomy or failed percutaneous therapy."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four features of the apex beat in mitral stenosis.",
+   "marks": 5,
+   "answer": "1. Heaving and sustained due to left atrial enlargement. 2. Displaced laterally and downward. 3. Prolonged duration from delayed ventricular filling. 4. May have a tapping quality from the opening snap."
+  },
+  {
+   "q": "Describe the four components of the auscultatory findings in mitral stenosis.",
+   "marks": 5,
+   "answer": "1. Loud S1 from abrupt valve closure. 2. Opening snap from abrupt opening of the stenotic valve. 3. Mid-diastolic rumble at the apex, best heard with the bell in the left lateral position during expiration. 4. Presystolic accentuation if atrial fibrillation is absent."
+  },
+  {
+   "q": "Name four complications of mitral stenosis and one key management strategy for each.",
+   "marks": 5,
+   "answer": "1. Atrial fibrillation: anticoagulation with warfarin to prevent stroke. 2. Pulmonary hypertension: diuretics and rate control; specific pulmonary vasodilators are generally not indicated. 3. Hemoptysis: treat underlying pulmonary hypertension and consider anticoagulation review; bronchial artery embolization if severe. 4. Systemic embolism: lifelong anticoagulation is mandatory in atrial fibrillation."
+  },
+  {
+   "q": "Outline the indications for percutaneous mitral balloon valvotomy in a resource-limited setting.",
+   "marks": 5,
+   "answer": "1. Rheumatic mitral stenosis with a valve area of 1.5 cm² or less. 2. Mitral valve morphology showing pliable leaflets and no significant subvalvular calcification. 3. No left atrial thrombus on transesophageal echocardiography. 4. Patient symptomatic or has pulmonary hypertension despite medical therapy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the pathophysiology, clinical features, and management of mitral stenosis.",
+   "marks": 20,
+   "answer": "**Etiology and Pathophysiology** (6 marks) Mitral stenosis is predominantly caused by rheumatic heart disease, resulting from repeated episodes of acute rheumatic fever that scar and fuse the mitral valve leaflets. This causes progressive valvular narrowing, obstructing left ventricular filling. The left atrium enlarges to overcome the pressure gradient, leading to atrial fibrillation and thromboembolic risk. Pulmonary venous pressure rises, causing pulmonary hypertension and right heart failure. **Clinical Features** (8 marks) Patients typically present with dyspnea on exertion, orthopnea, and fatigue. On examination, a loud first heart sound and an opening snap are heard at the apex. A mid-diastolic rumble is best appreciated with the bell in the left lateral position during expiration. Signs of pulmonary hypertension include a loud P2 and peripheral edema. Atrial fibrillation is common and increases the risk of systemic embolism. **Investigations and Management** (6 marks) Diagnosis is confirmed by echocardiography showing a reduced mitral valve area (typically <1.5 cm²), elevated left atrial pressure, and pulmonary artery systolic pressure. Management is medical with diuretics for volume overload and rate control. Percutaneous mitral balloon valvotomy is indicated for suitable patients with pliable valves and a valve area <1.5 cm². Surgical valve replacement is reserved for unsuitable anatomy or failed percutaneous intervention. Anticoagulation with warfarin is essential in atrial fibrillation to prevent stroke."
+  }
  ],
  "related": [
   "Rheumatic heart disease",
   "Pulmonary hypertension",
   "Atrial fibrillation",
-  "Percutaneous balloon valvotomy"
+  "Infective endocarditis",
+  "Pregnancy and cardiac disease",
+  "Systemic embolism",
+  "Mitral regurgitation",
+  "Tricuspid stenosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

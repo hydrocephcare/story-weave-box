@@ -1,157 +1,479 @@
 {
  "medical": true,
+ "clinicalScope": "Hereditary microcytic anaemia common in East Africa, caused by defective globin chain synthesis.",
+ "title": "Thalassaemia Essentials",
  "subject": "Medicine",
- "summary": "Thalassaemia is a hereditary microcytic anaemia caused by defective globin chains, leading to ineffective erythropoiesis and chronic transfusion needs. It presents with fatigue, splenomegaly and bone changes, and requires lifelong monitoring for iron overload and cardiac complications.",
+ "summary": "Thalassaemia is a genetic blood disorder where the body makes less haemoglobin than normal. It leads to chronic anaemia, bone changes, and organ enlargement, requiring lifelong monitoring and occasional transfusions.",
  "aka": [
-  "β‑thalassaemia",
-  "α‑thalassaemia",
-  "thalassemia",
-  "thalassaemia"
+  "Mediterranean anaemia",
+  "Cooley's anaemia"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal recessive; both parents carriers"
+  },
+  {
+   "a": "Main risk",
+   "b": "Severe anaemia, organ damage"
+  },
+  {
+   "a": "Defect",
+   "b": "Reduced globin chain production"
+  },
+  {
+   "a": "Care",
+   "b": "Regular blood transfusions and iron chelation"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Thalassaemia is inherited loss or reduction of globin chain synthesis, causing microcytic anaemia with normal or low ferritin. Diagnosis combines CBC, red cell indices, haemoglobin electrophoresis, and DNA testing.",
+   "h": "Definition and classification",
+   "p": "Thalassaemia is a hereditary microcytic anaemia caused by defective synthesis of globin chains in adult haemoglobin (Hb A). It is classified by the chain affected: alpha-thalassaemia (α) and beta-thalassaemia (β), each with trait and major forms.",
    "b": [
-    "Microcytosis with normal/low MCV",
-    "Normal or low ferritin, not high"
+    "Reduced or absent globin chain synthesis causes anaemia",
+    "Alpha-thalassaemia common in East Africa and malaria zones",
+    "Beta-thalassaemia prevalent in Mediterranean, Middle East, and Asia",
+    "Trait carriers are usually asymptomatic with microcytosis",
+    "Major forms present in infancy with severe anaemia and organ enlargement",
+    "Classification depends on number of defective genes (α: 1-4, β: 1-2)"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Thalassaemia is a major public health problem in malaria-endemic regions, especially across sub-Saharan Africa. It affects millions globally, with high carrier rates in specific ethnic groups.",
+   "b": [
+    "Highest carrier rates in sub-Saharan Africa and Mediterranean regions",
+    "Kenya and Tanzania have significant thalassaemia burden",
+    "Alpha-thalassaemia trait frequency up to 25% in some Kenyan populations",
+    "Beta-thalassaemia major rare but presents in early childhood",
+    "Carrier screening reduces risk of severe disease in offspring"
+   ]
+  },
+  {
+   "h": "Genetics and inheritance",
+   "p": "Thalassaemia results from inherited mutations in the globin gene clusters on chromosomes 16 (alpha) and 11 (beta). Inheritance follows autosomal recessive patterns.",
+   "b": [
+    "Alpha genes: four per cell, two from each parent",
+    "Beta genes: two per cell, one from each parent",
+    "Carrier (trait) has one mutated gene, major has two",
+    "Genetic counselling essential for couples who are carriers",
+    "Prenatal diagnosis available via chorionic villus sampling",
+    "Consanguinity increases risk of homozygous affected offspring"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The disorder develops when genetic defects reduce or eliminate production of alpha or beta globin chains, leading to imbalanced globin synthesis, ineffective erythropoiesis, and haemolysis.",
+   "b": [
+    "Defective gene reduces globin chain production",
+    "Unpaired chains precipitate in red cell precursors",
+    "Precursor cells destroyed in bone marrow (ineffective erythropoiesis)",
+    "Reduced mature red cells cause chronic anaemia",
+    "Hemolysis releases iron, causing secondary overload",
+    "Bone marrow expansion causes characteristic facial and skeletal changes"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Thalassaemia is a hereditary microcytic anaemia caused by defective globin chain synthesis, leading to ineffective erythropoiesis and haemolysis. Bone marrow expands, causing characteristic bone changes and organ enlargement.",
+   "b": [
+    "Bone marrow expansion causes facial bone deformities and prominent maxilla",
+    "Splenomegaly develops from extramedullary haematopoiesis and red cell destruction",
+    "Hepatomegaly results from iron overload and extramedullary haematopoiesis",
+    "Bone thinning and osteoporosis occur due to expanded marrow spaces",
+    "Skin may show bronze or yellow discoloration from haemolysis and iron deposition",
+    "Cardiomyopathy develops from myocardial iron accumulation in later years"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with anaemia-related symptoms and features of organ involvement. Severity correlates with the degree of globin chain deficiency.",
+   "b": [
+    "Fatigue and shortness of breath on exertion from chronic anaemia",
+    "Jaundice may appear due to haemolysis, especially during crises",
+    "Bone pain and skeletal deformities result from marrow expansion",
+    "Delayed growth and puberty in severe untreated forms",
+    "Leg ulcers can develop from chronic tissue hypoxia and vascular changes",
+    "Cardiac failure signs emerge in thalassaemia major with iron overload"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A family history of anaemia or unexplained deaths suggests inherited disorder. Examination focuses on anaemia signs and organomegaly.",
+   "b": [
+    "Ask about consanguinity and sibling anaemia history",
+    "Palpate spleen and liver for size and consistency",
+    "Examine skin for pallor, jaundice, or bronze discoloration",
+    "Look for facial bone changes: prominent forehead and cheekbones",
+    "Check for cardiac murmurs suggesting flow lesions or cardiomyopathy",
+    "Assess growth parameters and pubertal development for age"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Haematology and iron studies differentiate thalassaemia from iron deficiency. Haemoglobin electrophoresis confirms diagnosis and subclass.",
+   "t": [
+    {
+     "a": "FBC and blood film",
+     "b": "Microcytosis (MCV <80 fL) with anisopoikilocytosis; target cells and nucleated RBCs suggest thalassaemia"
+    },
+    {
+     "a": "Serum ferritin",
+     "b": "Iron stores; normal rules out iron deficiency, raised indicates iron overload from transfusions"
+    },
+    {
+     "a": "Haemoglobin electrophoresis",
+     "b": "Identifies elevated HbA2 (>3.5%) in β‑trait or HbF in α‑trait; diagnostic in major disease"
+    },
+    {
+     "a": "HbA2 or HbF quantification",
+     "b": "Carrier detection; HbA2 elevated in β‑thalassaemia trait, HbF elevated in α‑thalassaemia trait"
+    },
+    {
+     "a": "Iron studies (serum iron, TIBC, transferrin saturation)",
+     "b": "Iron deficiency lowers ferritin; thalassaemia trait has normal or high ferritin"
+    },
+    {
+     "a": "Genetic testing",
+     "b": "Defines specific mutation; useful for prenatal counselling and carrier screening"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Thalassaemia is a hereditary microcytic anaemia caused by defective globin chain synthesis. It must be distinguished from other causes of microcytosis and anaemia in low-resource settings.",
+   "b": [
+    "Thalassaemia trait: asymptomatic, microcytosis with target cells",
+    "Iron deficiency anaemia: low ferritin, low transferrin saturation",
+    "Anaemia of chronic disease: normal/high ferritin, inflammation context",
+    "Sideroblastic anaemia: ringed sideroblasts on bone marrow",
+    "Lead poisoning: basophilic stippling, occupational exposure",
+    "Sickle cell disease: painful crises, haemolysis"
    ],
    "t": [
     {
-     "a": "Hemoglobin electrophoresis",
-     "b": "Shows elevated HbA2 (β‑thalassaemia) or HbF (α‑thalassaemia) – confirms type"
-    },
-    {
-     "a": "DNA mutation analysis",
-     "b": "Identifies specific globin gene deletions or point mutations – definitive diagnosis"
-    },
-    {
-     "a": "Peripheral smear",
-     "b": "Sickle‑shaped cells, target cells, basophilic stippling – supports diagnosis"
+     "a": "HbA2 or HbF electrophoresis",
+     "b": "Elevated HbA2 confirms beta-thalassaemia trait; elevated HbF suggests alpha-thalassaemia trait"
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is classified by transfusion requirement and organ damage. WHO stages: I (stable, no transfusion), II (intermittent transfusion), III (regular transfusion), IV (organ failure).",
+   "p": "Severity depends on the number of defective globin chains and ranges from silent carrier states to life-threatening transfusion-dependent disease. Staging correlates clinical features with transfusion requirements.",
    "b": [
-    "Stage I: asymptomatic, no transfusion"
-   ],
-   "t": [
-    {
-     "a": "Transfusion history",
-     "b": "Frequency of transfusions indicates disease severity"
-    },
-    {
-     "a": "Iron overload assessment (serum ferritin, MRI R2*)",
-     "b": "Guides chelation intensity"
-    }
+    "Silent carrier: one defective alpha gene, microcytosis only",
+    "Trait: heterozygous state, mild anaemia, no transfusion need",
+    "Intermediate: variable symptoms, occasional transfusions",
+    "Major: severe anaemia, hepatosplenomegaly, transfusion-dependent",
+    "Staging: based on transfusion frequency and organ involvement",
+    "Cardiovascular complications: heart failure, arrhythmias"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The most common causes are β‑thalassaemia major (HBB mutations) and α‑thalassaemia major (HBA deletions).",
+   "h": "Management, step by step",
+   "p": "Management aims to correct anaemia, prevent complications, and reduce transfusion burden. In low-resource settings, care is supportive with periodic monitoring and chelation where available.",
    "b": [
-    "Sickle cell disease – co‑occurs in some regions"
+    "Confirm diagnosis with haemoglobin electrophoresis",
+    "Iron studies to exclude co-existing iron deficiency",
+    "Folic acid supplementation for all patients",
+    "Regular transfusion for major disease",
+    "Chelation therapy if available to reduce iron overload",
+    "Hydroxycarbamide for selected intermediate cases"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with fatigue, pallor, growth delay, hepatosplenomegaly, skeletal deformities, and sometimes heart failure. Transfusion history is key.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in thalassaemia management address iron overload, chelation, and symptomatic anaemia. No drug corrects the underlying globin defect. All pharmacology applies to the supportive care context.",
    "b": [
-    "Cardiac murmurs from iron overload"
+    "Desferrioxamine: parenteral chelator, binds iron for excretion",
+    "Mechanism: forms non-toxic iron complex excreted in urine/feces",
+    "Adverse effects: local site reactions, ocular toxicity, growth suppression",
+    "Monitoring: serum ferritin, renal function, audiometry",
+    "Deferiprone: oral chelator, alternative when desferrioxamine unsuitable",
+    "Mechanism: mobilises labile iron pool, excreted in urine",
+    "Adverse effects: agrutocytosis, proteinuria, arthralgia",
+    "Monitoring: full blood count, liver enzymes, urine protein",
+    "Hydroxycarbamide: modulates fetal haemoglobin production",
+    "Mechanism: inhibits ribonucleotide reductase, increases HbF",
+    "Adverse effects: myelosuppression, mucositis, skin darkening",
+    "Monitoring: full blood count every cycle"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations confirm diagnosis, assess severity, and monitor complications. When tests are unavailable, clinical features and basic CBC guide management.",
+   "h": "Complications and red flags",
+   "p": "Thalassaemia is a hereditary microcytic anaemia caused by defective globin chain synthesis, leading to ineffective erythropoiesis, haemolysis, and iron overload. Severe disease presents in infancy with growth failure, bone deformities, and organ enlargement.",
    "b": [
-    "Echocardiography"
-   ],
-   "t": [
-    {
-     "a": "Serum ferritin",
-     "b": "Elevated ferritin indicates iron overload; normal ferritin suggests thalassaemia trait or anaemia of chronic disease"
-    },
-    {
-     "a": "Echocardiography",
-     "b": "Detects cardiomyopathy early; normal echo in early disease"
-    },
-    {
-     "a": "MRI R2*",
-     "b": "Quantifies liver iron; high values require chelation"
-    }
+    "Bone deformities from marrow expansion: prominent forehead, maxilla overgrowth",
+    "Leg ulcers from chronic leg skin changes and venous stasis",
+    "Priapism from chronic anaemia and tissue hypoxia",
+    "Legionella sepsis risk from functional asplenia and iron overload",
+    "Reduced exercise tolerance from severe chronic anaemia",
+    "Cardiac failure from iron overload cardiomyopathy"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Urgent complications include acute splenic sequestration, severe hypoxia, and cardiac failure. Chronic complications are iron overload, endocrine dysfunction, and infections.",
+   "h": "Special groups",
+   "p": "Management differs by age, reproductive status, and comorbidity. All groups require regular transfusion and chelation where indicated, adjusted for organ function.",
    "b": [
-    "Endocrine dysfunction – diabetes, hypothyroidism"
+    "Pregnancy: increased transfusion needs, fetal risk from anaemia, chelation contraindicated",
+    "Breastfeeding: deferoxamine safe, exchange chelation if required",
+    "Newborns and children: early detection by newborn screening, regular growth monitoring",
+    "Older people: increased cardiac iron sensitivity, stroke risk from hyperviscosity",
+    "Kidney disease: chelation drug accumulation, dose reduction required",
+    "Liver disease: impaired bilirubin conjugation, increased transfusion risk"
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on transfusion therapy, iron chelation, and monitoring for organ damage. Supportive care includes folic acid and infection prophylaxis.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention relies on carrier screening and prenatal diagnosis. Life expectancy has improved with chelation therapy and transfusion support. Regular monitoring detects complications early.",
    "b": [
-    "Avoid NSAIDs in iron overload due to renal risk"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Follow‑up includes quarterly CBC, ferritin, and annual cardiac assessment. Prevention in families uses genetic counselling and prenatal testing.",
-   "b": [
-    "Screening of newborns in endemic areas"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Thalassaemia trait, iron‑deficiency anaemia, sideroblastic anaemia, lead poisoning, and anaemia of chronic disease.",
-   "b": [
-    "Lead poisoning – basophilic stippling, abdominal pain"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Ferritin may be normal in early iron overload; HbA2 can be low in β‑thalassaemia minor; transfusion can mask anaemia severity.",
-   "b": [
-    "Transfusion masking – use pre‑transfusion labs"
+    "Primary prevention: genetic counselling for carrier couples, prenatal diagnosis by chorionic villus sampling",
+    "Secondary prevention: regular FBC, ferritin, liver iron every 3-12 months, cardiac MRI for iron",
+    "Tertiary prevention: chelation therapy (deferoxamine, deferasirox) to reduce organ damage",
+    "Vaccination: routine childhood vaccines plus pneumococcal and influenza annually",
+    "Screening: newborn heel-prick, family screening, antenatal carrier detection programmes",
+    "Prognosis: survival to adulthood with treatment; without chelation, median survival 10-20 years"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden drop in haemoglobin with abdominal pain (splenic sequestration)",
-  "Severe dyspnoea or chest pain (cardiac failure)",
-  "Unexplained fever with splenomegaly (infection)"
+  "Severe shortness of breath",
+  "Chest pain",
+  "Fainting or severe dizziness",
+  "Rapid or irregular heartbeat",
+  "New or worsening jaundice",
+  "Abdominal swelling or pain",
+  "Dark urine"
  ],
  "faq": [
   {
-   "q": "Can thalassaemia be cured?",
-   "a": "No, but transfusion and chelation control complications; gene therapy is experimental."
+   "q": "What is thalassaemia?",
+   "a": "An inherited disorder causing reduced or absent production of globin chains of adult haemoglobin, leading to microcytic anaemia."
   },
   {
-   "q": "Why is ferritin normal in some patients?",
-   "a": "Early iron overload may not raise ferritin; MRI is more sensitive."
+   "q": "How is thalassaemia trait different from thalassaemia major?",
+   "a": "Trait is usually mild or asymptomatic with microcytosis and normal ferritin; major presents in early childhood with severe anaemia, hepatosplenomegaly and need for regular transfusions."
   },
   {
-   "q": "Do all thalassaemia patients need transfusions?",
-   "a": "Only those with significant anaemia or complications; carriers usually do not."
+   "q": "Why is ferritin important?",
+   "a": "Normal or high ferritin with microcytosis supports thalassaemia rather than iron deficiency; iron studies and haemoglobin electrophoresis confirm the diagnosis."
   }
  ],
  "exam": [
-  "Explain the rationale for regular transfusions in β‑thalassaemia major and how iron overload is monitored.",
-  "Describe the diagnostic work‑up for a child with microcytic anaemia and splenomegaly.",
-  "Outline the management plan for a patient with thalassaemia major who develops cardiac failure."
+  "What is the underlying defect in thalassaemia? — Reduced or absent synthesis of one or more globin chains of adult haemoglobin, causing microcytic anaemia.",
+  "How does thalassaemia trait differ from iron deficiency anaemia? — Microcytosis with normal or high ferritin, target cells, family history, and characteristic electrophoresis pattern rather than low ferritin.",
+  "Which test confirms the diagnosis? — Haemoglobin electrophoresis showing the characteristic pattern, supported by iron studies and family history.",
+  "Why avoid routine iron supplementation? — Iron overload can occur, especially in transfused patients; iron is given only if iron deficiency is proven.",
+  "What complications follow repeated transfusions? — Iron overload affecting the heart, liver and endocrine organs, requiring monitoring and chelation when indicated.",
+  "What physical sign suggests thalassaemia major? — Hepatosplenomegaly with severe anaemia presenting in early childhood.",
+  "Which differential diagnoses should be considered? — Anaemia of chronic disease, sideroblastic anaemia, lead poisoning and iron deficiency anaemia.",
+  "How is MCV interpreted in this context? — Below 80 fL indicates microcytosis, seen in thalassaemia, iron deficiency, anaemia of chronic disease, sideroblastic anaemia and lead poisoning.",
+  "What is the role of family history? — Supports an inherited haemoglobinopathy and helps distinguish trait from acquired anaemias.",
+  "When should a patient be referred to haematology? — For interpretation of FBC and blood film, confirmation of diagnosis, transfusion planning and management of complications.",
+  "What monitoring is needed in thalassaemia major? — Regular assessment of growth, liver and spleen size, cardiac function, iron status and transfusion requirements.",
+  "How does thalassaemia differ from sickle cell disease? — Thalassaemia is a globin chain production defect causing microcytosis; sickle cell disease is a structural haemoglobin variant causing sickling and vaso-occlusion."
+ ],
+ "mcqs": [
+  {
+   "q": "A 12-year-old with microcytic anaemia, target cells and normal ferritin. Which finding confirms β‑thalassaemia trait?",
+   "o": [
+    "Low HbA₂",
+    "Low HbF",
+    "Elevated HbA₂",
+    "Elevated HbA",
+    "Absent HbA2"
+   ],
+   "a": 2,
+   "e": "Elevated HbA₂ (>3.5%) is the hallmark of β‑thalassaemia trait. HbF elevation suggests α‑trait. Normal HbA₂ excludes the trait."
+  },
+  {
+   "q": "A 9-month-old presents with severe anaemia, hepatosplenomegaly and failure to thrive. Blood film shows microcytosis and marked anisopoikilocytosis. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "β‑thalassaemia major",
+    "α‑thalassaemia trait",
+    "Sickle cell disease",
+    "Anaemia of chronic disease"
+   ],
+   "a": 1,
+   "e": "β‑thalassaemia major presents in infancy with severe anaemia, hepatosplenomegaly and characteristic blood film. Iron deficiency would not cause hepatosplenomegaly."
+  },
+  {
+   "q": "Which investigation is essential to differentiate thalassaemia trait from iron deficiency anaemia in a microcytic patient?",
+   "o": [
+    "Serum iron",
+    "Reticulocyte count",
+    "Haemoglobin electrophoresis",
+    "Bone marrow biopsy",
+    "Serum ferritin"
+   ],
+   "a": 2,
+   "e": "Haemoglobin electrophoresis characteristically shows elevated HbA₂ in β‑trait and elevated HbF in α‑trait, whereas iron deficiency shows low HbA₂ and no HbF elevation."
+  },
+  {
+   "q": "A young adult with microcytic anaemia has a blood film showing hypochromia, target cells and pencil cells. Ferritin is normal. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Thalassaemia trait",
+    "Sideroblastic anaemia",
+    "Lead poisoning",
+    "Anaemia of chronic disease"
+   ],
+   "a": 1,
+   "e": "Thalassaemia trait classically presents with microcytosis, hypochromia, target cells and pencil cells with normal or high ferritin. Iron deficiency would have low ferritin."
+  },
+  {
+   "q": "Which feature is typical of α‑thalassaemia trait but not β‑thalassaemia trait?",
+   "o": [
+    "Elevated HbF",
+    "Microcytosis with anisopoikilocytosis",
+    "Target cells",
+    "Normal HbA₂",
+    "Elevated HbA₂"
+   ],
+   "a": 0,
+   "e": "α‑thalassaemia trait is characterised by elevated HbF and often more severe microcytosis with anisopoikilocytosis, whereas β‑trait shows elevated HbA₂ and target cells."
+  },
+  {
+   "q": "A patient with known β‑thalassaemia trait presents with worsening anaemia after a gastrointestinal bleed. Which finding would most suggest concurrent iron deficiency?",
+   "o": [
+    "Increased HbA₂",
+    "Decreased MCV out of proportion to anaemia",
+    "Decreased ferritin",
+    "Reticulocytosis",
+    "Elevated HbF"
+   ],
+   "a": 2,
+   "e": "Decreased serum ferritin indicates depleted iron stores. In thalassaemia trait, HbA₂ remains elevated regardless of iron status; ferritin is the key differentiator."
+  },
+  {
+   "q": "A 6-year-old child presents with pallor, failure to thrive, and marked hepatosplenomegaly. His haemoglobin is 6.5 g/dL, MCV 65 fL, and ferritin is 1500 µg/L. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Beta-thalassaemia major",
+    "Sickle cell disease",
+    "Chronic kidney disease",
+    "Aplastic anaemia"
+   ],
+   "a": 1,
+   "e": "Beta-thalassaemia major presents in early childhood with severe microcytic anaemia, high ferritin, and marked hepatosplenomegaly due to ineffective erythropoiesis and extramedullary haematopoiesis. Iron deficiency is the most common cause of microcytic anaemia but does not cause such severe organomegaly or high ferritin."
+  },
+  {
+   "q": "A 15-year-old girl with beta-thalassaemia major is on regular transfusions. She presents with fever, new heart murmur, and embolic phenomena. What is the most likely diagnosis?",
+   "o": [
+    "Rheumatic fever",
+    "Infective endocarditis",
+    "Pulmonary embolism",
+    "Acute bacterial pneumonia",
+    "Myocarditis"
+   ],
+   "a": 1,
+   "e": "Infective endocarditis is a major complication in thalassaemia major due to chronic blood transfusions, iron overload, and the presence of indwelling lines. The combination of fever, a new murmur, and embolic phenomena strongly suggests this diagnosis. Rheumatic fever is a post-streptococcal condition not associated with these findings."
+  },
+  {
+   "q": "A 20-year-old man with beta-thalassaemia major has a serum ferritin of 2500 µg/L. What is the most appropriate next step in management?",
+   "o": [
+    "Start oral iron chelation",
+    "Start intravenous iron chelation",
+    "Increase transfusion frequency",
+    "Discontinue all transfusions",
+    "Perform bone marrow biopsy"
+   ],
+   "a": 1,
+   "e": "A serum ferritin of 2500 µg/L indicates significant iron overload, requiring the initiation of intravenous iron chelation therapy (e.g., deferasirox or deferoxamine). Oral chelation is less effective in this setting. Transfusions should continue as needed, and a bone marrow biopsy is not indicated for this indication."
+  },
+  {
+   "q": "A 10-year-old child is diagnosed with beta-thalassaemia trait. Which of the following findings is most characteristic of this condition?",
+   "o": [
+    "Marked hepatosplenomegaly",
+    "High serum ferritin",
+    "Elevated HbA2 level",
+    "Presence of target cells on blood film",
+    "Severe microcytosis"
+   ],
+   "a": 2,
+   "e": "Beta-thalassaemia trait is characterised by a mild microcytic anaemia, normal or high ferritin, and a characteristic elevation of HbA2 (typically 3.5% or more). Target cells are also common. It does not cause marked organomegaly, high ferritin, or severe microcytosis."
+  },
+  {
+   "q": "A 25-year-old pregnant woman with beta-thalassaemia major is on a transfusion programme. Which of the following is the most critical complication to monitor for during pregnancy?",
+   "o": [
+    "Pre-eclampsia",
+    "Iron overload",
+    "Thromboembolism",
+    "Infection",
+    "Fetal growth restriction"
+   ],
+   "a": 2,
+   "e": "Pregnancy in thalassaemia major increases the risk of thromboembolism due to hypercoagulability from iron overload and chronic anaemia. This is the most critical complication to monitor for. Pre-eclampsia, iron overload, infection, and fetal growth restriction are also risks but thromboembolism is the most immediate threat."
+  },
+  {
+   "q": "A 5-year-old child presents with pallor and a history of recurrent infections. His haemoglobin is 7.0 g/dL, MCV 70 fL, and HbA2 is 3.2%. What is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Beta-thalassaemia trait",
+    "Alpha-thalassaemia trait",
+    "Sickle cell trait",
+    "Chronic kidney disease"
+   ],
+   "a": 1,
+   "e": "A haemoglobin of 7.0 g/dL with microcytosis and an HbA2 of 3.2% is diagnostic of beta-thalassaemia trait. Iron deficiency would have a lower HbA2 (<2.5%). Alpha-thalassaemia trait is not diagnosed by HbA2 levels. Sickle cell trait would have a normal HbA2 and a sickle cell electrophoresis pattern."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the genetic defect underlying β‑thalassaemia and how it leads to microcytic anaemia",
+   "marks": 5,
+   "answer": "β‑thalassaemia results from mutations in the HBB gene on chromosome 11 that reduce or abolish β‑globin chain synthesis. The imbalance between α‑ and β‑chains causes excess α‑chains to precipitate in erythroid precursors, damaging the cell membrane and leading to ineffective erythropoiesis. Fewer mature red cells are released, and those that survive are small (microcytosis) and hypochromic, producing a microcytic anaemia."
+  },
+  {
+   "q": "List three laboratory features that differentiate β‑thalassaemia trait from iron‑deficiency anaemia",
+   "marks": 5,
+   "answer": "1. Red cell indices: MCV <80 fL in both, but ferritin is normal or high in β‑trait, low in iron deficiency. 2. Peripheral smear: target cells and basophilic stippling common in β‑trait, absent in iron deficiency. 3. Haemoglobin electrophoresis: HbA₂ ≥3.5 % and/or HbF mildly raised in β‑trait; normal in iron deficiency."
+  },
+  {
+   "q": "What are the main indications for regular blood transfusion in thalassaemia major?",
+   "marks": 5,
+   "answer": "Regular transfusion is indicated when the patient has symptomatic anaemia (fatigue, growth failure), haemoglobin <7 g/dL, or when severe skeletal deformities, cardiac enlargement, or pulmonary hypertension develop due to chronic anaemia."
+  },
+  {
+   "q": "Describe two complications of chronic transfusion therapy and their preventive measures",
+   "marks": 5,
+   "answer": "1. Iron overload: monitor serum ferritin; initiate chelation with deferasirox or deferoxamine when ferritin exceeds 1000 µg/L. 2. Allo‑immunisation: use extended phenotypically matched red cells and limit donor exposure to reduce antibody formation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical presentation, diagnostic work‑up and management of β‑thalassaemia major in a low‑resource East African setting",
+   "marks": 20,
+   "answer": "**Pathophysiology (5 marks)** β‑thalassaemia major arises from homozygous or compound heterozygous mutations that abolish β‑globin synthesis. Unpaired α‑chains precipitate within erythroid precursors, causing ineffective erythropoiesis, severe anaemia and marrow expansion. Chronic hypoxia stimulates erythropoietin, leading to extramedullary haematopoiesis and skeletal deformities. **Clinical Presentation (5 marks)** Infants present after 6 months with pallor, jaundice, hepatosplenomegaly and frontal bossing. Growth retardation, leg‑bowing and delayed puberty are common. In low‑resource settings, frequent infections and cardiac failure may appear early due to delayed diagnosis. **Diagnostic Work‑up (5 marks)** Full blood count shows microcytic, hypochromic anaemia with markedly low haemoglobin. Peripheral smear reveals target cells and nucleated red cells. Iron studies are normal; serum ferritin is not elevated. Haemoglobin electrophoresis demonstrates absent or markedly reduced HbA, markedly increased HbF (>90 %) and normal or slightly raised HbA₂. Genetic confirmation is rarely available; family history aids diagnosis. **Management (5 marks)** Transfusion: aim for haemoglobin 9‑10 g/dL using screened, phenotypically matched units; in low‑resource hospitals, simple cross‑match may be used. Chelation: deferasirox oral tablets are preferred if affordable; otherwise deferoxamine infusions are given, monitoring renal and auditory function. Splenectomy is reserved for hypersplenism when transfusion requirements become excessive. Vaccination against encapsulated organisms and prophylactic penicillin reduce infection risk. Nutritional support, physiotherapy for skeletal deformities and psychosocial counselling are essential adjuncts. Overall, early recognition, regular transfusion, and accessible chelation are the cornerstones of care, adapted to the constraints of East African hospitals."
+  },
+  {
+   "q": "Explain the differential diagnosis of microcytic anaemia in adults and outline an algorithmic approach to distinguish thalassaemia trait from other causes in a resource‑limited environment",
+   "marks": 20,
+   "answer": "**Common Causes (4 marks)** Microcytic anaemia in adults is most often due to iron‑deficiency, β‑thalassaemia trait, anaemia of chronic disease, sideroblastic anaemia and lead poisoning. **Initial Assessment (4 marks)** 1. History: dietary iron intake, menstrual losses, gastrointestinal bleeding, family history of thalassaemia, occupational lead exposure. 2. Physical exam: koilonychia, glossitis (iron deficiency); splenomegaly, skeletal changes (thalassaemia). 3. Basic labs: CBC with red cell indices, peripheral smear. **Algorithm (8 marks)** - Step 1: Confirm microcytosis (MCV < 80 fL). - Step 2: Measure serum ferritin and transferrin saturation. • Ferritin < 30 µg/L or saturation < 15 % → iron‑deficiency; treat with oral iron and re‑check. • Ferritin normal/high and saturation normal → proceed. - Step 3: Perform a simple iron panel if possible; if unavailable, rely on clinical clues. - Step 4: Conduct haemoglobin electrophoresis or high‑performance liquid chromatography (HPLC) when resources allow. • HbA₂ ≥ 3.5 % indicates β‑thalassaemia trait. • Elevated HbF without HbA₂ rise suggests α‑trait. - Step 5: If electrophoresis unavailable, use red cell indices ratios: Mentzer index (MCV/RBC) < 13 favors thalassaemia; >13 favors iron deficiency. RDW‑CV < 14 % supports thalassaemia. - Step 6: Exclude other causes: • Lead poisoning – check blood lead level if exposure suspected. • Sideroblastic – consider if ferritin markedly raised and ring sideroblasts on marrow (rare in low‑resource settings). **Distinguishing Features (4 marks)** Thalassaemia trait shows normal/high ferritin, target cells, mild anaemia (Hb 10‑12 g/dL), elevated HbA₂ or HbF, and a positive family history. Iron‑deficiency presents with low ferritin, high RDW, and response to iron therapy. Anaemia of chronic disease has normal/high ferritin, low transferrin saturation, and is associated with inflammatory conditions. By following this stepwise approach, clinicians in low‑resource hospitals can reliably differentiate thalassaemia trait from other microcytic anaemias without relying on expensive investigations."
+  }
  ],
  "related": [
-  "Iron overload",
-  "Sickle cell disease",
+  "Iron deficiency anaemia",
+  "Anaemia of chronic disease",
   "Sideroblastic anaemia",
-  "Hemoglobinopathies",
-  "Endocrine complications of chronic disease"
+  "Lead poisoning",
+  "Haemoglobin electrophoresis",
+  "Iron overload",
+  "Blood transfusion",
+  "Sickle cell disease"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

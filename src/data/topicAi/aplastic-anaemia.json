@@ -1,169 +1,466 @@
 {
  "medical": true,
+ "clinicalScope": "Aplastic anaemia in adults and children presenting to East African and low-resource hospitals",
+ "title": "Aplastic Anaemia",
  "subject": "Medicine",
- "summary": "Aplastic anaemia is a life‑threatening marrow failure syndrome with pancytopenia and a markedly hypocellular, fatty bone marrow. It is usually immune‑mediated but can be secondary to infections, drugs, or toxins.",
+ "summary": "Aplastic anaemia means the bone marrow stops making enough blood cells, causing tiredness, infections and bleeding. Technically it is pancytopenia with a hypocellular marrow and no abnormal blast cells.",
  "aka": [
-  "aplastic anemia"
+  "Acquired aplastic anaemia",
+  "Idiopathic aplastic anaemia",
+  "Bone marrow failure syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Pancytopenia with hypocellular fatty marrow and low reticulocytes"
+  },
+  {
+   "a": "Severe definition",
+   "b": "Absolute neutrophil count below 0.5 × 10⁹ per litre"
+  },
+  {
+   "a": "Key test",
+   "b": "Bone marrow biopsy showing empty hypocellular marrow"
+  },
+  {
+   "a": "Definitive treatment",
+   "b": "Immunosuppression or haematopoietic stem cell transplant"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Aplastic anaemia is defined by peripheral pancytopenia (Hb <10 g/dL, ANC <1.5 ×10⁹/L, platelets <150 ×10⁹/L) and a bone‑marrow biopsy showing <25 % cellularity with fatty infiltration.",
+   "h": "Definition and classification",
+   "p": "Aplastic anaemia is pancytopenia caused by failure of bone marrow production, with a hypocellular marrow and no increased blasts. It is classified as primary or secondary, and by severity.",
    "b": [
-    "Diagnosis requires exclusion of other causes of pancytopenia (e.g., megaloblastic anaemia, leukemia).",
-    "A normal or elevated serum erythropoietin supports marrow failure."
+    "Primary means the disease starts in the marrow itself; secondary means an outside cause damages the marrow.",
+    "Congenital primary types include Fanconi anaemia and dyskeratosis congenita.",
+    "Acquired primary aplastic anaemia is usually immune-mediated destruction of hematopoietic stem cells.",
+    "Secondary causes include hepatitis, certain drugs, toxins such as benzene, radiation and some infections.",
+    "Severe aplastic anaemia is defined by an absolute neutrophil count below 0.5 × 10⁹ per litre.",
+    "Very severe disease adds a platelet count below 20 × 10⁹ per litre."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Aplastic anaemia is uncommon worldwide and affects children and adults. Exact East African incidence is uncertain because diagnostic capacity is limited.",
+   "b": [
+    "Reported incidence is about two to six cases per million people per year in high-resource settings.",
+    "East African figures are not certain; under-diagnosis is likely where marrow biopsy is unavailable.",
+    "It affects both sexes and can present at any age, with peaks in childhood and older adulthood.",
+    "Risk is higher where exposure to benzene, some traditional medicines and untreated hepatitis occurs.",
+    "Limited laboratory access in Kenya and nearby countries delays diagnosis and increases severity at presentation.",
+    "No person-to-person spread occurs; it is not infectious."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most acquired cases are immune-mediated, while a clear cause is found in only some patients. Many cases remain idiopathic.",
+   "b": [
+    "Immune-mediated attack destroys hematopoietic stem cells, leaving marrow empty and fatty.",
+    "Drugs such as chloramphenicol and some antithyroid agents can cause marrow failure.",
+    "Benzene exposure from fuel, solvents and some industries is an important toxin in low-resource settings.",
+    "Hepatitis, especially non-A non-B hepatitis, can be followed by aplastic anaemia.",
+    "High-dose radiation damages marrow stem cells and may cause aplasia.",
+    "Inherited marrow failure syndromes such as Fanconi anaemia present in childhood with congenital anomalies."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Injury to hematopoietic stem cells reduces production of red cells, white cells and platelets. The marrow becomes hypocellular and fatty.",
+   "b": [
+    "An immune trigger activates T cells that release interferon-gamma and tumour necrosis factor.",
+    "These cytokines suppress stem-cell division and cause stem-cell death.",
+    "Fewer red cells are made, causing anaemia, pallor, exertional breathlessness and fatigue.",
+    "Neutrophil production falls below 0.5 × 10⁹ per litre in severe disease, causing fever and serious infections.",
+    "Platelet production falls, causing petechiae, bruising, gum bleeding and menorrhagia.",
+    "Reticulocyte count is low because the marrow is not releasing young red cells."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Aplastic anaemia is characterised by a hypocellular, fatty bone marrow with loss of hematopoietic elements. No splenomegaly is seen.",
+   "b": [
+    "Bone marrow shows 10–20% cellularity, predominantly fat.",
+    "Reticulin fibres are sparse, no fibrosis.",
+    "Peripheral smear shows pancytopenia with normal morphology.",
+    "No blasts or dysplasia are present.",
+    "Other organs are usually unaffected, except for mild liver enzyme elevation in some cases."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with symptoms of pancytopenia and a normal marrow texture. Early signs are often subtle.",
+   "b": [
+    "Fatigue and pallor from anaemia.",
+    "Bruising and mucosal bleeding due to thrombocytopenia.",
+    "Recurrent infections from neutropenia.",
+    "Occasional fever if infections develop.",
+    "No splenomegaly or lymphadenopathy is typical."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History focuses on potential exposures and infection history; examination looks for bleeding and infection signs.",
+   "b": [
+    "Ask about benzene, ionising radiation, drugs (chloramphenicol, NSAIDs).",
+    "Review recent infections, especially viral (HIV, hepatitis).",
+    "Check for recent chemotherapy or bone marrow transplant.",
+    "Examine for petechiae, ecchymoses, oral ulcers.",
+    "Assess for fever, cough, or signs of sepsis."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Key tests confirm pancytopenia, rule out other causes, and assess marrow cellularity.",
+   "b": [
+    "CBC – confirms pancytopenia; neutrophils <0.5×10⁹/L indicates severe disease.",
+    "Reticulocyte count – low (<20×10⁹/L) shows impaired production.",
+    "Peripheral smear – normal morphology rules out hemolysis.",
+    "Bone marrow biopsy – shows hypocellularity (<25% cellularity) and fatty marrow.",
+    "Serum ferritin – normal or low, excludes iron overload."
    ],
    "t": [
     {
-     "a": "Complete blood count",
-     "b": "Does the patient have pancytopenia? Low values across all three lineages confirm marrow failure."
+     "a": "CBC",
+     "b": "Measures blood cell counts; low neutrophils <0.5×10⁹/L signals severe aplastic anaemia."
     },
     {
      "a": "Reticulocyte count",
-     "b": "Is the marrow producing new red cells? Low retic (<1 %) indicates under‑production."
+     "b": "Low reticulocytes indicate reduced erythropoiesis."
     },
     {
-     "a": "Bone‑marrow aspirate/biopsy",
-     "b": "What is marrow cellularity? <10 % cellularity with fat confirms aplastic anaemia."
+     "a": "Bone marrow biopsy",
+     "b": "Shows hypocellular, fatty marrow; absence of blasts confirms aplastic anaemia."
     },
     {
-     "a": "Serum EPO",
-     "b": "Is there a compensatory rise? Elevated EPO suggests marrow, not peripheral loss."
-    },
-    {
-     "a": "Viral serology (HIV, hepatitis B/C)",
-     "b": "Is a secondary infection present? Positive results point to secondary aplasia."
+     "a": "Serum ferritin",
+     "b": "Normal or low ferritin excludes iron overload; high ferritin would suggest other marrow disorders."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Aplastic anaemia is pancytopenia with a hypocellular marrow and no blasts. It must be distinguished from other marrow failure and peripheral destruction causes.",
+   "b": [
+    "Iron, folate or vitamin B12 deficiency: low counts but marrow is usually hypercellular and vitamins are low.",
+    "HIV or tuberculosis: chronic infection suppresses marrow; test when exposure risk exists.",
+    "Megaloblastic anaemia: macrocytosis and hypersegmented neutrophils point away from aplastic anaemia.",
+    "Acute leukaemia: pancytopenia with blasts in blood or marrow, unlike aplastic anaemia.",
+    "Myelodysplastic syndrome: dysplastic cells and often blasts, usually in older people.",
+    "Peripheral destruction such as immune thrombocytopenia or haemolysis: marrow is not hypocellular."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by absolute neutrophil count (ANC) and platelet count, using the Camitta criteria.",
+   "p": "Severity is based on blood counts and marrow cellularity. Very severe disease has the highest early mortality.",
    "b": [
-    "Severe: ANC <0.5 ×10⁹/L or platelet <20 ×10⁹/L.",
-    "Very severe: ANC <0.2 ×10⁹/L."
+    "Severe aplastic anaemia: neutrophils below 0.5 × 10⁹/L.",
+    "Very severe aplastic anaemia: neutrophils below 0.2 × 10⁹/L.",
+    "Non-severe disease: neutrophils 0.5 × 10⁹/L or more with significant symptoms or transfusion need.",
+    "Marrow biopsy: markedly hypocellular, fatty marrow with absent haemopoietic cells.",
+    "Reticulocyte count: inappropriately low for the degree of anaemia.",
+    "No splenomegaly and no blasts help separate it from other pancytopenias."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most cases are idiopathic (immune‑mediated). When a cause is identified, infections common in low‑resource settings are frequent.",
+   "h": "Management, step by step",
+   "p": "Confirm diagnosis with marrow biopsy, then assess severity and eligibility for definitive therapy. Supportive care prevents infection and bleeding while definitive treatment is arranged.",
    "b": [
-    "Idiopathic (autoimmune T‑cell attack).",
-    "Viral: HIV, hepatitis B/C, parvovirus B19.",
-    "Bacterial/ TB: disseminated tuberculosis.",
-    "Drugs/toxins: chloramphenicol, benzene, herbal remedies.",
-    "Radiation or chemotherapy exposure."
+    "Check severity using neutrophil count and transfusion requirements.",
+    "Give irradiated, leucocyte-reduced blood products when available.",
+    "Use broad-spectrum antibiotics promptly for fever in neutropenia.",
+    "Offer immunosuppressive therapy with antithymocyte globulin and ciclosporin if transplant is not possible.",
+    "Refer suitable young patients for haematopoietic stem-cell transplantation.",
+    "Avoid known marrow toxins such as benzene and suspect drugs."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients develop symptoms of anaemia, infection, and bleeding due to loss of red cells, neutrophils, and platelets.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Antithymocyte globulin suppresses T-cell mediated marrow destruction. Ciclosporin inhibits T-cell activation and is used with or after immunoglobulin therapy.",
    "b": [
-    "Fatigue, dyspnoea, pallor.",
-    "Fever, sore throat, recurrent infections.",
-    "Petechiae, bruising, mucosal bleeding."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Beyond the core tests, additional studies help rule out mimics and assess organ involvement.",
-   "b": [
-    "Serum ferritin to exclude iron overload from transfusions.",
-    "Flow cytometry if leukemia is suspected."
+    "Antithymocyte globulin: polyclonal antibodies deplete T cells; given intravenously; monitor for cytokine release, serum sickness and infection.",
+    "Ciclosporin: calcineurin inhibitor reducing interleukin-2; absorbed variably orally, metabolised by liver, excreted in bile; monitor renal function and blood pressure.",
+    "Adverse effects: infusion reactions, infection, nephrotoxicity, hypertension and tremor.",
+    "Contraindications: uncontrolled active infection and known severe hypersensitivity to the product.",
+    "Interactions: drugs affecting CYP3A4 alter ciclosporin levels; live vaccines are avoided during immunosuppression."
    ],
    "t": [
     {
-     "a": "Serum ferritin",
-     "b": "Is iron overload present? High ferritin may indicate transfusion‑related siderosis."
-    },
-    {
-     "a": "Flow cytometry of marrow",
-     "b": "Is there clonal disease? Abnormal blasts suggest leukemia rather than aplasia."
+     "a": "Antithymocyte globulin versus ciclosporin",
+     "b": "Antithymocyte globulin provides initial immune depletion; ciclosporin maintains suppression and prevents relapse."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapidly falling neutrophils or severe bleeding can be fatal without urgent care.",
+   "h": "Complications and red flags",
+   "p": "Aplastic anaemia causes pancytopenia from marrow failure, leading to life-threatening infections, bleeding, and organ damage. Early recognition of severity and triggers is critical for timely intervention.",
    "b": [
-    "ANC <0.2 ×10⁹/L → high risk of sepsis.",
-    "Platelets <10 ×10⁹/L → intracranial or gastrointestinal hemorrhage.",
-    "Progressive liver dysfunction from transfusion iron overload."
+    "Severe infection risk from neutropenia below 0.5 x10⁹/L",
+    "Spontaneous mucosal bleeding from thrombocytopenia below 20 x10⁹/L",
+    "Cardiorespiratory failure from severe anaemia below 60 g/L",
+    "Drug-induced marrow suppression from antibiotics or antiepileptics",
+    "Paroxysmal nocturnal haemoglobinuria clone emergence",
+    "Evolution to myelodysplasia or acute leukaemia over time"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care, and consider definitive therapy (immunosuppression or stem‑cell transplant).",
+   "h": "Special groups",
+   "p": "Management must be tailored to patient-specific factors such as age, comorbidities, and infection status to balance efficacy and toxicity.",
    "b": [
-    "Remove offending drugs or treat infections first.",
-    "Immunosuppressive therapy: antithymocyte globulin + cyclosporine (targets autoimmune T‑cells).",
-    "Allogeneic hematopoietic stem‑cell transplant for young patients with HLA‑matched donor.",
-    "Supportive: transfuse packed RBCs for symptomatic anaemia, platelets for bleeding, and prophylactic antibiotics/antifungals for neutropenia."
+    "Pregnancy: treat with immunosuppression; avoid alkylating agents",
+    "Breastfeeding: limit exposure to cytotoxic drugs; monitor infant",
+    "Newborns and children: use lower drug doses; consider ATG over transplant if matched sibling unavailable",
+    "Older people: higher transplant-related mortality; favour immunosuppressive therapy",
+    "Kidney disease: adjust ATG and cyclosporine dosing; monitor renal function",
+    "Liver disease: reduce immunosuppressants; assess viral hepatitis reactivation risk",
+    "HIV: treat underlying HIV first; ART must continue alongside immunosuppression"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of blood counts, iron status, and transplant eligibility is essential.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Long-term care focuses on surveillance for clonal disorders, infection prevention, and supportive measures to maintain quality of life.",
    "b": [
-    "CBC every 2–4 weeks until stable, then monthly.",
-    "Serum ferritin every 3 months; start iron chelation if >1000 µg/L.",
-    "Vaccinate against encapsulated organisms before immunosuppression."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that also cause pancytopenia must be distinguished.",
-   "b": [
-    "Myelodysplastic syndromes – usually dysplastic cells on marrow, older age.",
-    "Acute leukemia – blasts >20 % on marrow.",
-    "Hypoplastic myelofibrosis – fibrosis on biopsy.",
-    "Nutritional anaemias – macrocytosis, low B12/folate."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain labs may appear normal early or be altered by treatment.",
-   "b": [
-    "Reticulocyte count can be falsely low after recent transfusion.",
-    "Serum EPO may be normal in early disease, rising later.",
-    "Peripheral smear may look normal despite severe marrow failure."
+    "Primary prevention: avoid benzene, radiation, and known marrow toxins",
+    "Secondary prevention: early treatment of triggering infections like hepatitis",
+    "Tertiary prevention: regular blood counts; transfuse to maintain Hb above 70 g/L",
+    "Vaccination: give inactivated vaccines; avoid live vaccines during immunosuppression",
+    "Screening: monitor for MDS with peripheral blood smears and cytogenetics annually",
+    "Prognosis: survival improved with ATT or transplant; relapse risk remains lifelong"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Fever >38 °C in a neutropenic patient",
-  "Uncontrolled bleeding or sudden bruising",
-  "Severe dyspnoea or chest pain suggesting anemia‑related cardiac strain"
+  "Fever above 38 degrees Celsius",
+  "Bleeding that does not stop with pressure",
+  "New bruising or petechiae",
+  "Shortness of breath at rest",
+  "Chest pain",
+  "Confusion or fainting",
+  "Severe headache"
  ],
  "faq": [
   {
-   "q": "Why is EPO elevated in aplastic anaemia?",
-   "a": "The kidneys sense low oxygen from anaemia and increase EPO, but the marrow cannot respond because stem cells are destroyed."
+   "q": "What is aplastic anaemia?",
+   "a": "Bone marrow failure causing low red cells, white cells and platelets with a hypocellular marrow."
   },
   {
-   "q": "Can aplastic anaemia resolve without transplant?",
-   "a": "Yes, about one‑third of patients respond to immunosuppressive therapy and achieve transfusion‑independent remission."
+   "q": "How is severe aplastic anaemia defined?",
+   "a": "Absolute neutrophil count below 0.5 × 10⁹/L."
   },
   {
-   "q": "Is bone‑marrow biopsy always required?",
-   "a": "It is essential to confirm hypocellularity and exclude leukemia or myelodysplasia."
+   "q": "Can it be cured?",
+   "a": "Some patients improve with immune suppression or stem cell transplant; supportive care treats symptoms."
   }
  ],
  "exam": [
-  "Describe the diagnostic criteria for aplastic anaemia and how you would differentiate it from myelodysplastic syndrome.",
-  "Explain the Camitta severity grading and its impact on treatment decisions.",
-  "Outline the first‑line immunosuppressive regimen and when stem‑cell transplantation is preferred."
+  "What is the definition of aplastic anaemia? — Pancytopenia from hypoplastic bone marrow with low reticulocytes and no splenomegaly.",
+  "How do you confirm the diagnosis? — Bone marrow biopsy showing hypocellular, fatty marrow and exclusion of other causes.",
+  "What defines severe aplastic anaemia? — Neutrophil count below 0.5 × 10⁹/L.",
+  "Why is a full blood count not enough? — It shows cytopenias but not marrow cellularity or cause.",
+  "What infections should be considered in this setting? — HIV, tuberculosis and malaria can cause marrow suppression.",
+  "Which drugs or toxins are important causes? — Chloramphenicol, some antiepileptics, benzene and radiation exposure.",
+  "Why avoid unnecessary blood transfusions? — Alloimmunisation can complicate later stem cell transplant.",
+  "What is the role of stem cell transplant? — Potential cure in suitable severe cases, especially young patients.",
+  "When is immunosuppressive therapy used? — For severe disease when transplant is not possible or no donor is available.",
+  "What are the main causes of death? — Infection and bleeding.",
+  "How do you distinguish it from iron deficiency? — Iron deficiency causes anaemia only, not pancytopenia with hypocellular marrow.",
+  "What follow-up is needed? — Regular blood counts, infection screening and monitoring for treatment complications."
+ ],
+ "mcqs": [
+  {
+   "q": "A 22-year-old presents with fatigue, petechiae and oral ulcers. Hb 7.2, Plt 18, ANC 0.3. Marrow biopsy shows empty marrow. Which is the most likely diagnosis?",
+   "o": [
+    "Iron deficiency anaemia",
+    "Thalassaemia trait",
+    "Aplastic anaemia",
+    "Acute leukaemia",
+    "Sickle cell crisis"
+   ],
+   "a": 2,
+   "e": "Aplastic anaemia presents with pancytopenia and empty marrow. Iron deficiency lacks thrombocytopenia and oral ulcers. Leukaemia would show blasts. Thalassaemia has microcytosis and normal counts."
+  },
+  {
+   "q": "Which finding confirms the diagnosis of aplastic anaemia?",
+   "o": [
+    "Peripheral blood film showing schistocytes",
+    "Bone marrow biopsy showing hypocellularity",
+    "Positive Coombs test",
+    "Elevated LDH with reticulocytosis",
+    "Splenomegaly on ultrasound"
+   ],
+   "a": 1,
+   "e": "Hypocellular marrow on biopsy is the gold standard. Schistocytes suggest microangiopathy. Reticulocytosis indicates haemolysis. Splenomegaly is absent in AA."
+  },
+  {
+   "q": "A patient with suspected severe aplastic anaemia has an ANC of 0.4 × 10⁹/L. What defines severe aplastic anaemia?",
+   "o": [
+    "Neutrophil count below 0.5 × 10⁹/L",
+    "Platelet count below 20 × 10⁹/L",
+    "Hb below 8 g/dL",
+    "Reticulocyte count below 1%",
+    "Absolute lymphocyte count below 1 × 10⁹/L"
+   ],
+   "a": 0,
+   "e": "Severe AA is defined by ANC < 0.5 × 10⁹/L. Thrombocytopenia defines very severe AA (Plt < 20). Hb threshold is not the defining criterion."
+  },
+  {
+   "q": "Which exposure is a recognised cause of secondary aplastic anaemia in this setting?",
+   "o": [
+    "Chronic malaria infection",
+    "Benzene exposure",
+    "Sickle cell trait",
+    "Vitamin B12 deficiency",
+    "Uncomplicated typhoid fever"
+   ],
+   "a": 1,
+   "e": "Benzene is a well‑known toxin causing marrow hypoplasia. Malaria and typhoid typically cause transient cytopenias, not permanent aplasia. B12 deficiency causes megaloblastic anaemia."
+  },
+  {
+   "q": "A patient with pancytopenia has a peripheral blood film showing macro‑ovalocytes and hypersegmented neutrophils. What is the most likely cause?",
+   "o": [
+    "Aplastic anaemia",
+    "Iron deficiency anaemia",
+    "Vitamin B12 or folate deficiency",
+    "Thalassaemia trait",
+    "Chronic myeloid leukaemia"
+   ],
+   "a": 2,
+   "e": "Macro‑ovalocytes and hypersegmented neutrophils are classic for B12/folate deficiency. AA shows normocytic cells and empty marrow. Iron deficiency causes microcytosis."
+  },
+  {
+   "q": "In a resource‑limited setting, a patient presents with pancytopenia, no splenomegaly and a history of possible benzene exposure. What is the most appropriate next step?",
+   "o": [
+    "Start empirical antibiotics",
+    "Request bone marrow biopsy",
+    "Give folic acid supplementation",
+    "Perform splenectomy",
+    "Check HIV serology only"
+   ],
+   "a": 1,
+   "e": "Bone marrow biopsy confirms hypocellularity and excludes infiltration. Antibiotics treat infection, not marrow failure. Splenectomy is not indicated. HIV testing is important but does not confirm AA."
+  },
+  {
+   "q": "A 28-year-old woman has fatigue, bruising and recurrent fever. Full blood count shows haemoglobin 78 g/L, platelets 18 × 10⁹/L, neutrophils 0.2 × 10⁹/L and reticulocytes 15 × 10⁹/L. Bone marrow biopsy is markedly hypocellular with no blasts. Which finding supports severe aplastic anaemia rather than non-severe disease?",
+   "o": [
+    "Neutrophil count below 0.5 × 10⁹/L",
+    "Platelet count below 20 × 10⁹/L",
+    "Haemoglobin below 80 g/L",
+    "Reticulocyte count below 20 × 10⁹/L",
+    "Absence of splenomegaly"
+   ],
+   "a": 0,
+   "e": "Severe aplastic anaemia is defined by a neutrophil count below 0.5 × 10⁹/L. Platelet and haemoglobin thresholds do not define severity, reticulocytopenia is expected in all aplastic anaemia, and absent splenomegaly supports aplastic anaemia generally but not severity."
+  },
+  {
+   "q": "A 16-year-old with severe aplastic anaemia has an HLA-matched sibling. Which definitive treatment is preferred?",
+   "o": [
+    "Immediate immunosuppressive therapy with antithymocyte globulin and ciclosporin",
+    "Allogeneic haematopoietic stem-cell transplantation from the matched sibling",
+    "Transfusion support only until age 18",
+    "Oral iron and folate supplementation",
+    "Empiric broad-spectrum antibiotics indefinitely"
+   ],
+   "a": 1,
+   "e": "Matched-sibling allogeneic haematopoietic stem-cell transplantation is preferred definitive treatment for young patients with severe aplastic anaemia. Immunosuppression is an alternative when no suitable donor exists. Iron, folate and antibiotics do not restore marrow production."
+  },
+  {
+   "q": "A 45-year-old with severe aplastic anaemia has no matched sibling donor and is starting horse antithymocyte globulin with ciclosporin. Which infection prophylaxis is most important during neutropenia?",
+   "o": [
+    "Protective isolation and avoidance of raw foods",
+    "Routine daily gram-stain of sputum",
+    "Monthly chest CT scans",
+    "Universal antifungal therapy for all patients",
+    "Serial blood cultures every 48 hours"
+   ],
+   "a": 0,
+   "e": "Neutropenic patients should avoid infectious exposures through protective isolation and safe food handling. Routine sputum gram-stains, monthly CTs, universal antifungals and scheduled blood cultures are not standard prophylaxis without specific indications."
+  },
+  {
+   "q": "A 30-year-old pregnant woman at 20 weeks has severe aplastic anaemia. Which management principle applies?",
+   "o": [
+    "Delay all treatment until after delivery regardless of severity",
+    "Use immunosuppressive therapy when maternal disease is life-threatening",
+    "Transfuse only platelets, never red cells",
+    "Terminate pregnancy immediately in all cases",
+    "Give high-dose corticosteroids as first-line therapy"
+   ],
+   "a": 1,
+   "e": "Treatment should individualise maternal and fetal risk; immunosuppressive therapy may be given when severe disease threatens the mother. Red-cell and platelet transfusions are both used as needed. Immediate termination and routine high-dose corticosteroids are not standard."
+  },
+  {
+   "q": "A patient on ciclosporin after immunosuppressive therapy develops tremor, giddiness and peripheral neuropathy. What is the most likely explanation?",
+   "o": [
+    "Ciclosporin adverse effects",
+    "Iron overload from transfusions",
+    "Underlying aplastic anaemia progression",
+    "Allergic reaction to antithymocyte globulin",
+    "Vitamin B12 deficiency"
+   ],
+   "a": 0,
+   "e": "Tremor, giddiness and peripheral neuropathy are recognised ciclosporin adverse effects. Iron overload develops over months to years, aplastic anaemia does not cause these neurologic features, antithymocyte globulin reactions occur around infusion, and B12 deficiency is not suggested by this pattern."
+  },
+  {
+   "q": "A 12-year-old with transfusion-dependent aplastic anaemia develops fever, dark urine and pallor one hour after starting a red-cell transfusion. Which immediate action is correct?",
+   "o": [
+    "Stop the transfusion, keep the line open with saline, check patient and bag identity, and notify the blood bank",
+    "Increase the infusion rate to finish the bag quickly",
+    "Give paracetamol and continue the transfusion",
+    "Switch to platelet transfusion instead",
+    "Administer a diuretic and continue observing"
+   ],
+   "a": 0,
+   "e": "This suggests an acute transfusion reaction. Stop the transfusion, maintain venous access with saline, verify identity and unit details, and notify the blood bank. Continuing, switching products or giving diuretics without assessment is unsafe."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define aplastic anaemia and state the neutrophil count threshold for severe disease.",
+   "marks": 5,
+   "answer": "Aplastic anaemia is pancytopenia from bone marrow hypoplasia. Severe disease is defined by an absolute neutrophil count below 0.5 × 10⁹/L."
+  },
+  {
+   "q": "List three common causes of secondary aplastic anaemia in low-resource settings.",
+   "marks": 5,
+   "answer": "Secondary causes include chronic infections (HIV, tuberculosis), parasitic infestations (malaria), and exposure to benzene or radiation."
+  },
+  {
+   "q": "Describe the key bone marrow finding that distinguishes aplastic anaemia from peripheral blood destruction.",
+   "marks": 5,
+   "answer": "Bone marrow biopsy shows an empty, hypocellular marrow with increased fat, whereas peripheral destruction shows a hypercellular marrow with erythroid hyperplasia."
+  },
+  {
+   "q": "Identify two red flags on peripheral smear that suggest aplastic anaemia rather than other causes of pancytopenia.",
+   "marks": 5,
+   "answer": "The peripheral smear is typically normocytic with no blasts, and absent clonal markers such as teardrop cells or nucleated red cells support the diagnosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Aplastic anaemia pathophysiology, presentation, and management.",
+   "marks": 20,
+   "answer": "Epidemiology and Causes: Aplastic anaemia is a life‑threatening marrow failure syndrome with pancytopenia and markedly hypocellular, fatty bone marrow. It is usually immune‑mediated but can be secondary to infections (HIV, TB, malaria), drugs, or toxins such as benzene. In low‑resource settings, chronic infections are common precipitants. Mechanism: The hallmark is bone marrow hypoplasia with reduced or absent haematopoietic precursors. Immune dysregulation, particularly T‑cell mediated destruction of stem cells, drives the failure of erythroid, myeloid, and megakaryocytic lineages. Clinical Features: Patients present with symptoms of pancytopenia: fatigue, pallor, recurrent infections, and bleeding tendencies. Physical examination may reveal pallor, petechiae, purpura, or signs of underlying infection. Features develop insidiously over weeks to months. Investigations: Full blood count shows pancytopenia with low reticulocyte count. Peripheral smear is normocytic without blasts. Bone marrow biopsy confirms hypocellularity (typically less than 25% cellularity) with increased fat. Ruling out other causes of under‑production (iron, folate, B12 deficiency, HIV, TB, malignancy) is essential. Management: First‑line therapy for severe aplastic anaemia (neutrophil count <0.5 × 10⁹/L) is immunosuppressive therapy with antithymocyte globulin and cyclosporine, or allogeneic haematopoietic stem cell transplantation in suitable donors. Supportive care includes transfusion support for symptomatic anaemia or bleeding. In resource‑limited settings, treatment decisions depend on availability of transplantation and supportive care. Complications: Major complications include haemorrhage, overwhelming infection, and transformation to myelodysplastic syndrome or acute myeloid leukaemia. Relapse after initial response occurs in a subset of patients, requiring retreatment or alternative therapies."
+  }
  ],
  "related": [
-  "Myelodysplastic syndromes",
-  "Acute leukemia",
-  "Fanconi anaemia",
-  "Paroxysmal nocturnal hemoglobinuria",
-  "Hemolytic anaemia",
-  "Severe neutropenia"
+  "Bone marrow failure",
+  "Pancytopenia",
+  "Neutropenia",
+  "Thrombocytopenia",
+  "Anaemia",
+  "Stem cell transplant",
+  "Immunosuppressive therapy",
+  "Tuberculosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

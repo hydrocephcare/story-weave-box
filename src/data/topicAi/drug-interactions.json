@@ -1,155 +1,410 @@
 {
  "medical": true,
+ "clinicalScope": "Pharmacokinetic drug interactions involving cytochrome P450 enzymes, primarily CYP3A4, in adult patients.",
+ "title": "Pharmacokinetic Drug Interactions",
  "subject": "Pharmacology",
- "summary": "Drug interactions can alter efficacy or cause toxicity, especially where polypharmacy, herbal remedies, and limited monitoring are common. Clinicians must identify high‑risk pairs, assess severity, and manage safely without relying on extensive lab support.",
+ "summary": "Some drugs change how the body processes other medicines, making them too strong or too weak. This happens when they affect enzymes that break down drugs or change how they are filtered by the kidneys. Clinically, this alters drug levels and can cause toxicity or treatment failure.",
  "aka": [
-  "DDIs",
-  "Drug‑Drug Interactions",
-  "Medication Interactions"
+  "Enzyme-mediated interactions",
+  "Absorption and distribution changes",
+  "Renal clearance alterations"
+ ],
+ "glance": [
+  {
+   "a": "Mechanism",
+   "b": "Enzyme induction or inhibition changes drug metabolism."
+  },
+  {
+   "a": "Key Enzyme",
+   "b": "CYP3A4 is the most clinically relevant for many drugs."
+  },
+  {
+   "a": "Clinical Risk",
+   "b": "Increased drug levels can cause toxicity; decreased levels cause treatment failure."
+  },
+  {
+   "a": "Example",
+   "b": "Rifampicin induces CYP3A4, reducing the effectiveness of oral contraceptives."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A drug interaction occurs when the effect of one medication is altered by another substance, including prescription drugs, over‑the‑counter agents, herbal products, or food. Diagnosis is clinical, based on temporal relationship, known pharmacology, and response to withdrawal or substitution.",
+   "h": "Drug class and classification",
+   "p": "Pharmacokinetic interactions occur when one drug alters the absorption, distribution, metabolism, or excretion of another. The primary mechanism involves changes to the activity of liver enzymes, specifically the cytochrome P450 system.",
    "b": [
-    "Pharmacokinetic: absorption, distribution, metabolism, excretion",
-    "Pharmacodynamic: additive, synergistic, antagonistic effects"
+    "Pharmacokinetic interactions affect how a drug is processed in the body.",
+    "They are distinct from pharmacodynamic interactions which affect the drug's target.",
+    "The cytochrome P450 system is a superfamily of enzymes in the liver.",
+    "CYP3A4 is the most abundant and clinically significant isoform for many drugs.",
+    "Enzyme induction increases the rate of metabolism, lowering drug levels.",
+    "Enzyme inhibition decreases the rate of metabolism, raising drug levels."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Interactions are graded by potential clinical impact:",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "The most common and clinically important interactions involve drugs that are substrates, inhibitors, or inducers of CYP3A4. The structural features of a drug determine its affinity for these enzymes.",
    "b": [
-    "Minor – unlikely to cause harm; monitor if convenient",
-    "Moderate – may require dose adjustment or alternative drug",
-    "Major – can be life‑threatening; avoid combination"
+    "Substrates are drugs that are metabolised by CYP3A4 (e.g., statins, calcium channel blockers).",
+    "Inhibitors bind to the enzyme and block its activity (e.g., azole antifungals).",
+    "Inducers upregulate the production of CYP3A4 enzymes (e.g., rifampicin).",
+    "A drug's chemical structure dictates its ability to inhibit or induce the enzyme.",
+    "Some drugs are both substrates and inhibitors (e.g., erythromycin).",
+    "The effect of an inhibitor can be competitive or mechanism-based (suicide inhibition)."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African hospitals the most frequent drivers are:",
+   "h": "Mechanism of action",
+   "p": "The primary mechanism is the alteration of hepatic drug metabolism. This can be through competitive inhibition, where a drug binds to the active site of the enzyme, or through non-competitive mechanisms that alter enzyme expression.",
    "b": [
-    "Enzyme induction by rifampicin, carbamazepine, phenobarbital",
-    "Enzyme inhibition by azoles, macrolides, protease inhibitors",
-    "Herbal remedies (e.g., St. John’s wort) inducing CYP3A4",
-    "Food‑drug issues (grapefruit, high‑fat meals)",
-    "Renal or hepatic impairment limiting clearance"
+    "Competitive inhibition occurs when two drugs compete for the same active site on the enzyme.",
+    "A high concentration of the inhibitor can completely block the metabolism of the substrate.",
+    "Mechanism-based inhibition involves the drug being metabolised into a toxic intermediate that permanently inactivates the enzyme.",
+    "Enzyme induction involves the drug binding to nuclear receptors, increasing the synthesis of CYP3A4 enzymes.",
+    "Increased enzyme levels accelerate the breakdown of the substrate drug.",
+    "This can lead to a rapid and significant drop in the substrate's plasma concentration."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may present with unexpected loss of therapeutic effect, toxicity, or new symptoms after a medication change.",
+   "h": "Pharmacokinetics",
+   "p": "The clinical consequences of these interactions are predictable changes in a drug's pharmacokinetic profile. This includes alterations in peak plasma concentration (Cmax), trough concentration (Cmin), and overall exposure (AUC).",
    "b": [
-    "Sub‑therapeutic antiretroviral levels after starting rifampicin",
-    "Bleeding with warfarin after adding fluconazole",
-    "Tremor or seizures when carbamazepine lowers phenytoin levels"
+    "Increased metabolism due to induction reduces the drug's half-life and AUC.",
+    "Decreased metabolism due to inhibition increases the drug's half-life and AUC.",
+    "AUC is the total area under the concentration-time curve, representing overall drug exposure.",
+    "Elevated AUC can lead to toxicity, while a reduced AUC can lead to therapeutic failure.",
+    "The effect is most pronounced for drugs with a narrow therapeutic index.",
+    "Monitoring drug levels is crucial when initiating or stopping interacting drugs."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pharmacodynamics",
+   "p": "Drug interactions occur when one medicine changes the effect of another. Changes may be pharmacokinetic, altering absorption, metabolism or excretion, or pharmacodynamic, altering the effect at the target organ.",
+   "b": [
+    "Enzyme induction speeds metabolism of co-prescribed drugs and can lower their effect below therapeutic levels.",
+    "Enzyme inhibition slows metabolism and can raise drug concentrations to toxic levels.",
+    "Additive effects occur when two drugs with similar actions produce a combined effect equal to the sum of each alone.",
+    "Synergistic effects produce a combined effect greater than the sum of individual effects.",
+    "Antagonistic effects occur when one drug reduces or blocks the effect of another.",
+    "Altered renal clearance can increase or decrease exposure to renally eliminated medicines."
+   ]
+  },
+  {
+   "h": "Indications and clinical selection",
+   "p": "Review interactions whenever a new medicine is added, especially in patients taking multiple long-term medicines. Selection aims to preserve efficacy while avoiding toxicity or treatment failure.",
+   "b": [
+    "Check interactions before combining statins with strong CYP3A4 inhibitors such as clarithromycin or certain azole antifungals.",
+    "Avoid gemfibrozil with statins because the combination substantially increases myopathy risk.",
+    "Use caution with carbamazepine because it induces enzymes and interacts with antiretrovirals and hormonal contraceptives.",
+    "Rifampicin is a potent inducer and can reduce concentrations of antiretrovirals, warfarin and oral contraceptives.",
+    "Prefer pravastatin or rosuvastatin when fewer CYP3A4 interactions are desired, while still checking renal dosing and other interactions.",
+    "Assess grapefruit intake in patients taking simvastatin or atorvastatin because it can increase statin exposure."
+   ]
+  },
+  {
+   "h": "Contraindications and precautions",
+   "p": "Some combinations should be avoided because harm outweighs benefit; others require closer monitoring or dose adjustment. Individual patient factors such as renal function and existing disease modify risk.",
+   "b": [
+    "Avoid statin-gemfibrozil combinations where possible because of substantially increased myopathy risk.",
+    "Use caution combining codeine or morphine in patients with biliary disease because opioids can cause sphincter of Oddi spasm.",
+    "Monitor liver function when glucocorticoids or oral contraceptives are used in patients with impaired liver clearance.",
+    "Check anticoagulant response when enzyme inducers or inhibitors are started or stopped with warfarin.",
+    "Confirm pregnancy status before relying on hormonal contraception during enzyme-inducing therapy.",
+    "Review all medicines, including herbal products, at every new prescription in patients with multiple comorbidities."
+   ]
+  },
+  {
+   "h": "Adverse effects and toxicity",
+   "p": "Interactions can unmask adverse effects or create new toxicity even when each medicine is safe alone. Early recognition prevents progression to serious organ injury.",
+   "b": [
+    "Statin interactions may cause myopathy, ranging from muscle pain to rare rhabdomyolysis with kidney injury.",
+    "Reduced contraceptive hormone levels from enzyme inducers can cause breakthrough bleeding and unintended pregnancy.",
+    "Subtherapeutic antiretroviral levels from interactions risk treatment failure and resistance.",
+    "Warfarin interactions can cause bleeding from over-anticoagulation or clotting from under-anticoagulation.",
+    "Opioid-induced sphincter of Oddi spasm presents as worsening right upper quadrant abdominal pain.",
+    "Transient pancreatitis and impaired liver clearance are recognised adverse effects related to sphincter of Oddi spasm and glucocorticoid use."
+   ],
    "t": [
     {
-     "a": "Therapeutic drug monitoring (if available)",
-     "b": "Is the drug level within the therapeutic window? – Low level suggests induction; high level suggests inhibition."
+     "a": "Creatine kinase",
+     "b": "Rises in statin-related muscle injury; marked rise suggests rhabdomyolysis."
     },
     {
-     "a": "Basic liver function tests",
-     "b": "Is there a rise in ALT/AST after adding a known hepatotoxic partner? – Indicates possible metabolic interaction."
+     "a": "International normalised ratio",
+     "b": "Measures warfarin effect; changes after interacting drugs signal need for dose adjustment."
     },
     {
-     "a": "INR for patients on warfarin",
-     "b": "Has the INR risen >3? – Signals interaction with CYP inhibitors or vitamin K antagonists."
-    },
-    {
-     "a": "Clinical observation when lab tests unavailable",
-     "b": "Does the patient develop new signs (e.g., bleeding, neurotoxicity) after a drug change? – Guides empirical management."
+     "a": "Liver function tests",
+     "b": "Detects drug-induced liver injury or impaired clearance affecting medicine handling."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Unrecognised major interactions can rapidly become fatal.",
+   "h": "Interactions",
+   "p": "Drug interactions occur when one medicine changes how another works, making it stronger, weaker, or more toxic. This can happen through enzyme induction or inhibition, altered kidney clearance, or additive effects on the body.",
    "b": [
-    "Severe bleeding or INR >5 in warfarin users",
-    "Acute liver failure after combining hepatotoxic TB drugs with ART",
-    "Life‑threatening arrhythmia with quinidine + macrolide",
-    "Status epilepticus after enzyme inducer reduces antiepileptic levels"
+    "Rifampicin induces liver enzymes and lowers levels of antiretrovirals, oral contraceptives, warfarin, and carbamazepine.",
+    "Strong CYP3A4 inhibitors such as clarithromycin and azole antifungals raise simvastatin and atorvastatin levels, increasing myopathy risk.",
+    "Gemfibrozil markedly increases statin-related myopathy risk; avoid combining where possible.",
+    "Cyclosporin raises statin concentrations and toxicity risk.",
+    "Grapefruit juice can increase simvastatin and atorvastatin exposure.",
+    "Carbamazepine interacts with antiretrovirals and oral contraceptives."
    ]
   },
   {
-   "h": "Management",
-   "p": "Prioritise stopping or substituting the offending agent, then treat the resulting condition.",
+   "h": "Monitoring and special populations",
+   "p": "Patients on interacting medicines need close clinical and laboratory review to detect toxicity or loss of effect early. Special groups include pregnant people, people with kidney or liver disease, and those taking multiple medicines.",
    "b": [
-    "Switch rifampicin‑based TB regimen to rifabutin when interacting with protease inhibitors",
-    "Replace warfarin with low‑molecular‑weight heparin if rapid reversal needed",
-    "Use non‑CYP‑metabolised antiretrovirals (e.g., integrase inhibitors) when strong inducers are required",
-    "Educate patients about herbal use and over‑the‑counter meds"
+    "Check liver enzymes and creatine kinase if muscle pain occurs with statins plus interacting drugs.",
+    "Monitor INR closely when warfarin interacts with enzyme inducers or inhibitors.",
+    "Assess pregnancy status before prescribing enzyme-inducing drugs that reduce contraceptive effectiveness.",
+    "Review renal function before adjusting statins or drugs cleared by the kidney.",
+    "Look for sedation, bleeding, or treatment failure when adding a new interacting medicine.",
+    "Reconcile all medicines at admission and discharge in low-resource settings."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Create a medication list at each encounter, review for new agents, and use simple interaction checklists.",
+   "h": "Resistance and stewardship",
+   "p": "Stewardship means choosing the right medicine, avoiding unnecessary combinations, and preserving effectiveness. Interactions can cause treatment failure that mimics resistance, especially with antibiotics and antiretrovirals.",
    "b": [
-    "Re‑check INR 2–3 days after any new CYP inhibitor",
-    "Monitor for TB symptom relapse when ART is altered",
-    "Document all herbal products in the chart"
+    "Do not confuse reduced drug levels from enzyme induction with true microbial resistance.",
+    "Avoid gemfibrozil with statins to prevent preventable muscle injury.",
+    "Prefer statins with fewer CYP3A4 interactions when multiple interacting drugs are needed.",
+    "Use bismuth-based quadruple therapy where clarithromycin resistance is common.",
+    "Check local guidelines before combining antiretrovirals with enzyme inducers or inhibitors.",
+    "Document all interactions in the patient record and discharge summary."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Adverse drug reactions (ADRs) are side effects unrelated to another drug, whereas interactions involve two or more agents modifying each other's effect.",
+   "h": "Exam approach",
+   "p": "Examiners expect a structured history of all prescribed, over-the-counter, and herbal medicines, followed by targeted examination for toxicity or treatment failure. Always state the interaction mechanism and the monitoring plan.",
    "b": [
-    "Drug toxicity vs. interaction‑induced toxicity"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "In low‑resource settings, normal liver enzymes do not exclude a harmful interaction; clinical judgement remains paramount.",
-   "b": [
-    "Normal INR does not rule out early warfarin‑inhibitor interaction",
-    "Absence of rash does not exclude hypersensitivity from a new combination"
+    "Ask about prescription medicines, herbal remedies, and doses taken by the patient.",
+    "Identify the enzyme pathway involved, such as CYP3A4, and whether it is induced or inhibited.",
+    "Explain the expected clinical effect, such as bleeding, myopathy, or contraceptive failure.",
+    "Propose a specific monitoring test, such as INR, creatine kinase, or viral load.",
+    "Suggest a safer alternative or dose adjustment with clear follow-up timing.",
+    "Mention low-resource constraints, such as limited laboratory monitoring and medicine stock-outs."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe bleeding, INR >5",
-  "Acute liver failure (jaundice, encephalopathy)",
-  "Life‑threatening arrhythmia or seizures"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does rifampicin reduce antiretroviral levels?",
-   "a": "Rifampicin strongly induces CYP3A4 and P‑gp, increasing metabolism and clearance of many ART drugs, lowering their plasma concentrations."
+   "q": "What is the first step when a patient reports a suspected drug interaction?",
+   "a": "Stop the interacting drug and assess for symptoms."
   },
   {
-   "q": "Can I give fluconazole with warfarin safely?",
-   "a": "Fluconazole inhibits CYP2C9, raising warfarin levels; the combination is high risk and requires dose reduction or close INR monitoring."
+   "q": "Which antiretroviral drugs are known to interact with carbamazepine?",
+   "a": "Many antiretrovirals, including protease inhibitors and non-nucleoside reverse transcriptase inhibitors, interact with carbamazepine."
   },
   {
-   "q": "What herbal product is most concerning for interactions?",
-   "a": "St. John’s wort induces CYP3A4 and can markedly reduce levels of ART, oral contraceptives, and many cardiovascular drugs."
+   "q": "Why should simvastatin and atorvastatin be used cautiously with clarithromycin?",
+   "a": "Clarithromycin is a strong CYP3A4 inhibitor that increases statin exposure and myopathy risk."
   }
  ],
  "exam": [
-  "A patient on efavirenz for HIV starts rifampicin for TB – what is the next step? — Switch to efavirenz‑based regimen with dose increase or use rifabutin; explain enzyme induction.",
-  "You notice a sudden rise in INR in a patient on warfarin after starting fluconazole – how do you manage? — Hold warfarin, give vitamin K if INR >5, and resume with reduced dose after INR normalises.",
-  "A malaria patient on quinine develops QT prolongation after receiving erythromycin – what does this indicate? — Pharmacodynamic interaction causing additive QT effect; stop one drug and monitor ECG.",
-  "How would you counsel a pregnant woman on antiepileptic therapy who wants to use herbal remedies? — Explain risk of enzyme induction (e.g., St. John’s wort) reducing seizure control; advise against use.",
-  "In a resource‑limited ward, a patient on carbamazepine develops breakthrough seizures after starting isoniazid – what is the likely mechanism? — Isoniazid inhibits CYP2C9, raising carbamazepine levels and paradoxically causing auto‑induction; consider dose adjustment or alternative drug.",
-  "What red‑flag symptom would make you suspect a dangerous drug interaction in a patient receiving digoxin and amiodarone? — New onset bradycardia or visual disturbances indicating digoxin toxicity from CYP inhibition.",
-  "A child on phenobarbital for epilepsy is started on antitubercular therapy – what interaction should you anticipate? — Phenobarbital induces metabolism of rifampicin and other TB drugs, possibly reducing their efficacy; monitor response.",
-  "Why is it important to document over‑the‑counter and traditional medicines in the chart? — They may contain CYP inducers or inhibitors that alter prescribed drug levels, leading to hidden interactions."
+  "What is the first action when a patient on warfarin reports new antibiotics? — Assess INR within 24–48 hours and adjust warfarin dose if INR is above therapeutic range.",
+  "Which statin has the fewest CYP3A4 interactions and is preferred in polypharmacy? — Pravastatin or rosuvastatin, as they have fewer CYP3A4 interactions but still require renal dose adjustment.",
+  "Why is the combination of gemfibrozil and a statin generally avoided? — Gemfibrozil substantially increases the risk of statin-associated myopathy.",
+  "What clinical sign suggests sphincter of Oddi spasm after opioid administration? — Biliary colic or right upper quadrant pain occurring shortly after opioid dose.",
+  "How do glucocorticoids interact with oral contraceptives to affect efficacy? — Glucocorticoids like dexamethasone induce hepatic enzymes that reduce oral contraceptive levels and increase breakthrough bleeding risk.",
+  "What is the recommended first-line treatment for H. pylori in regions with high clarithromycin resistance? — Bismuth‑based quadruple therapy (PPI + bismuth + metronidazole + tetracycline).",
+  "Which antiretroviral class is most likely to cause enzyme induction interactions with carbamazepine? — Protease inhibitors and non-nucleoside reverse transcriptase inhibitors.",
+  "Why is grapefruit juice cautioned with simvastatin and atorvastatin? — It inhibits CYP3A4, increasing statin exposure and the risk of myopathy.",
+  "What is the mechanism by which rifampicin causes therapeutic failure of oral contraceptives? — Rifampicin is a potent enzyme inducer that accelerates metabolism of contraceptive steroids.",
+  "How do NSAIDs interact with antihypertensive drugs to affect blood pressure control? — NSAIDs reduce prostaglandin-mediated vasodilation and sodium excretion, attenuating the blood pressure-lowering effect.",
+  "What monitoring is essential when a patient starts carbamazepine alongside an antiretroviral? — Monitor for reduced antiretroviral levels, treatment failure, and carbamazepine toxicity signs."
+ ],
+ "mcqs": [
+  {
+   "q": "A 30-year-old HIV-positive patient on efavirenz requires treatment for active tuberculosis. Rifampicin is started. Which drug interaction is the most clinically significant?",
+   "o": [
+    "Efavirenz levels decrease, risking virologic failure",
+    "Efavirenz levels increase, causing CNS toxicity",
+    "Rifampicin levels decrease, risking TB treatment failure",
+    "Rifampicin levels increase, causing hepatotoxicity",
+    "No interaction occurs between these two agents"
+   ],
+   "a": 0,
+   "e": "Rifampicin is a potent enzyme inducer that accelerates the metabolism of efavirenz, leading to subtherapeutic drug levels and a high risk of virologic failure."
+  },
+  {
+   "q": "A 45-year-old man on simvastatin develops severe myalgia and elevated creatine kinase. Which concomitant medication is the most likely cause?",
+   "o": [
+    "Grapefruit juice",
+    "Gemfibrozil",
+    "Ibuprofen",
+    "Amoxicillin",
+    "Metformin"
+   ],
+   "a": 1,
+   "e": "Gemfibrozil substantially increases the risk of statin-induced myopathy, likely through a non-CYP mechanism, whereas grapefruit juice, NSAIDs, and antibiotics have a lower risk."
+  },
+  {
+   "q": "A patient on chronic warfarin therapy develops severe gastrointestinal bleeding. Which antibiotic is the most probable cause of this interaction?",
+   "o": [
+    "Amoxicillin",
+    "Metronidazole",
+    "Clarithromycin",
+    "Azithromycin",
+    "Ciprofloxacin"
+   ],
+   "a": 2,
+   "e": "Clarithromycin is a strong CYP3A4 inhibitor that increases the metabolism of vitamin K antagonists, leading to a rapid rise in INR and bleeding risk."
+  },
+  {
+   "q": "A patient with a history of gallstones presents with right upper quadrant pain and fever. Which medication is the most likely cause?",
+   "o": [
+    "Codeine",
+    "Opioid analgesics",
+    "NSAIDs",
+    "Proton pump inhibitors",
+    "Antibiotics"
+   ],
+   "a": 0,
+   "e": "Codeine and other opioids cause spasm of the sphincter of Oddi, which can precipitate biliary colic and acute cholecystitis in susceptible individuals."
+  },
+  {
+   "q": "A patient on dexamethasone develops severe hyperglycemia. Which other medication is the most likely contributing factor?",
+   "o": [
+    "Metformin",
+    "Insulin",
+    "Oral contraceptives",
+    "Warfarin",
+    "Atorvastatin"
+   ],
+   "a": 2,
+   "e": "Oral contraceptives have a glucocorticoid-like effect that can induce insulin resistance and hyperglycemia, adding to the effect of dexamethasone."
+  },
+  {
+   "q": "A patient with acute pancreatitis has a serum amylase level of 800 U/L. Which mechanism is most consistent with this presentation?",
+   "o": [
+    "Mechanism 1: Transient pancreatitis",
+    "Mechanism 2: Impaired liver clearance",
+    "Mechanism 3: Pharmacodynamic synergy",
+    "Mechanism 4: Drug-induced cholestasis",
+    "Mechanism 5: Direct tissue toxicity"
+   ],
+   "a": 0,
+   "e": "Acute pancreatitis is a transient inflammatory condition of the pancreas, which is the most consistent explanation for a markedly elevated amylase level."
+  },
+  {
+   "q": "A patient on simvastatin starts clarithromycin for pneumonia. What is the main interaction risk?",
+   "o": [
+    "Reduced statin effect",
+    "Increased myopathy risk",
+    "Increased clarithromycin toxicity",
+    "Reduced clarithromycin effect",
+    "No interaction"
+   ],
+   "a": 1,
+   "e": "Clarithromycin inhibits CYP3A4, raising simvastatin levels and myopathy risk. Simvastatin does not meaningfully reduce clarithromycin effect or increase its toxicity."
+  },
+  {
+   "q": "A patient taking carbamazepine needs combined oral contraception. What is the key concern?",
+   "o": [
+    "Carbamazepine increases pill toxicity",
+    "Carbamazepine induces enzymes and may reduce pill effectiveness",
+    "The pill increases carbamazepine levels",
+    "No interaction",
+    "The pill causes carbamazepine-induced rash"
+   ],
+   "a": 1,
+   "e": "Carbamazepine is a potent enzyme inducer and can lower contraceptive hormone levels, risking contraceptive failure. It does not increase pill toxicity."
+  },
+  {
+   "q": "A patient on warfarin starts rifampicin for tuberculosis. What is the expected interaction?",
+   "o": [
+    "Warfarin effect increases",
+    "Warfarin effect decreases",
+    "No change",
+    "Rifampicin toxicity increases",
+    "Warfarin causes rifampicin resistance"
+   ],
+   "a": 1,
+   "e": "Rifampicin is a potent enzyme inducer and can reduce warfarin levels and anticoagulant effect, increasing thrombosis risk. It does not increase warfarin effect."
+  },
+  {
+   "q": "A patient on a statin develops muscle pain after starting gemfibrozil. What is the best management principle?",
+   "o": [
+    "Continue both drugs",
+    "Avoid the combination where possible because myopathy risk rises substantially",
+    "Reduce only the statin dose",
+    "Switch to a higher statin dose",
+    "Stop gemfibrozil only if creatinine rises"
+   ],
+   "a": 1,
+   "e": "Gemfibrozil substantially increases statin myopathy risk; avoid the combination where possible. Muscle symptoms may occur without creatinine changes."
+  },
+  {
+   "q": "A patient on cyclosporin needs a statin. What interaction matters most?",
+   "o": [
+    "Cyclosporin reduces statin effect",
+    "Cyclosporin can increase statin concentrations and myopathy risk",
+    "No interaction",
+    "Statin reduces cyclosporin effect",
+    "Cyclosporin causes statin-induced diabetes"
+   ],
+   "a": 1,
+   "e": "Cyclosporin can raise statin concentrations, increasing myopathy risk. It does not reduce statin effect, and statins do not meaningfully reduce cyclosporin effect."
+  },
+  {
+   "q": "A patient on morphine develops biliary colic. What is the likely mechanism?",
+   "o": [
+    "Morphine causes sphincter of Oddi spasm",
+    "Morphine increases gastric acid",
+    "Morphine causes gallbladder contraction",
+    "No biliary effect",
+    "Morphine relaxes the sphincter of Oddi"
+   ],
+   "a": 0,
+   "e": "Opioids such as morphine can cause sphincter of Oddi spasm, worsening biliary pain. They do not relax the sphincter or primarily increase gastric acid."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain the mechanism of enzyme induction by rifampicin and its clinical consequence on oral contraceptive efficacy.",
+   "marks": 5,
+   "answer": "Rifampicin activates the pregnane X receptor, upregulating CYP3A4 and other metabolising enzymes. This accelerates oestrogen and progestogen metabolism, reducing plasma concentrations and compromising contraceptive protection, increasing breakthrough bleeding and pregnancy risk."
+  },
+  {
+   "q": "Describe the pharmacokinetic interaction between clarithromycin and simvastatin.",
+   "marks": 5,
+   "answer": "Clarithromycin is a strong CYP3A4 inhibitor, reducing simvastatin hepatic clearance. This increases systemic statin exposure and AUC, substantially raising the risk of dose-related myopathy and rhabdomyolysis, necessitating dose reduction or avoidance."
+  },
+  {
+   "q": "Outline the clinical features of drug-induced hepatotoxicity.",
+   "marks": 5,
+   "answer": "Drug-induced liver injury typically presents with hepatocellular or mixed patterns. Features include jaundice, right upper quadrant tenderness, nausea, and fatigue. Onset varies from days to months. Discontinuation of the suspect agent usually leads to gradual recovery of liver enzymes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanisms, clinical features, investigations, management, and complications of drug interactions in a clinical setting.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Drug interactions arise from pharmacokinetic processes (enzyme induction, inhibition, altered absorption or renal clearance) and pharmacodynamic effects (additive, synergistic, or antagonistic drug actions). Polypharmacy, hepatic or renal impairment, and patient-specific factors (age, genetics) predispose to these events. In low-resource settings, limited formulary options and lack of interaction screening tools increase risk. **Mechanisms (4 marks)** Pharmacokinetic interactions involve cytochrome P450 enzyme modulation (e.g., rifampicin induction, clarithromycin inhibition of CYP3A4), transporter alterations, or changed protein binding. Pharmacodynamic interactions occur at receptor or post-receptor levels, such as NSAIDs attenuating antihypertensive efficacy or additive CNS depression. Drug‑drug, drug‑food, and drug‑disease interactions all contribute. **Clinical features (3 marks)** Presentation is variable and may be subtle. Common clues include unexplained treatment failure, new or worsening symptoms, laboratory abnormalities (e.g., raised transaminases, altered coagulation), or adverse effects (rash, hypotension, myopathy). The temporal relationship between drug initiation and symptom onset is often key. **Investigations (3 marks)** Diagnosis relies on a high index of suspicion. Relevant tests include liver function tests, renal function, drug levels where available, coagulation profiles, and electrocardiography for cardiac effects. A structured review of all medications, including traditional and herbal remedies, is essential. Exclusion of alternative causes is necessary. **Management (3 marks)** Management is multifactorial. It includes suspect drug withdrawal, dose adjustment, switching to alternative agents with fewer interactions, and supportive care. In severe cases, specific antidotes or enhanced elimination (e.g., haemodialysis) may be required. Patient education and medication reconciliation prevent recurrence. **Complications (3 marks)** Untreated or severe interactions can lead to organ failure (hepatotoxicity, renal injury), life‑threatening arrhythmias, respiratory depression, or therapeutic failure resulting in disease progression (e.g., treatment‑resistant infection, uncontrolled hypertension). Chronic polypharmacy interactions increase mortality risk, especially in vulnerable populations."
+  }
  ],
  "related": [
-  "Pharmacokinetics",
-  "Adverse Drug Reactions",
-  "Therapeutic Drug Monitoring",
-  "Antiretroviral Therapy",
-  "Tuberculosis Treatment",
-  "Herbal Medicine Interactions"
+  "Drug interactions antiretrovirals",
+  "Statin-associated muscle symptoms",
+  "Sphincter of Oddi dysfunction",
+  "Glucocorticoid drug interactions",
+  "H. pylori treatment resistance",
+  "CYP450 enzyme induction",
+  "Warfarin drug interactions",
+  "Oral contraceptive failure mechanisms"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-31",
+ "kind": "pharmacology",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

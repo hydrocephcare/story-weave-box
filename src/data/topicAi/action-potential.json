@@ -1,124 +1,435 @@
 {
  "medical": true,
+ "clinicalScope": "Action potentials in nerve and muscle cells of adult patients in East African and low-resource hospitals.",
+ "title": "Action Potential Physiology",
  "subject": "Physiology",
- "summary": "An action potential is a rapid, all‑or‑nothing change in membrane potential that propagates along excitable cells, enabling nerve impulses and muscle contraction. It is driven by voltage‑gated ion channels and is essential for coordinated cardiac and nervous function.",
+ "summary": "An action potential is a brief electrical signal that travels along nerves and muscle cells. It is an all-or-nothing change in membrane voltage driven by voltage-gated sodium and potassium channels.",
  "aka": [
-  "Electrical impulse"
+  "nerve impulse",
+  "spike",
+  "membrane potential wave"
+ ],
+ "glance": [
+  {
+   "a": "Resting potential",
+   "b": "About minus 70 millivolts inside the cell."
+  },
+  {
+   "a": "Depolarisation",
+   "b": "Sodium enters through voltage-gated sodium channels."
+  },
+  {
+   "a": "Repolarisation",
+   "b": "Potassium leaves through voltage-gated potassium channels."
+  },
+  {
+   "a": "All-or-none",
+   "b": "A threshold stimulus triggers a full action potential."
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "An action potential is a brief, large depolarization of a cell membrane that travels along the cell, allowing rapid communication between cells.",
+   "h": "Overview and homeostasis",
+   "p": "An action potential is a rapid, all-or-nothing change in membrane potential that propagates along excitable cells, enabling nerve impulses and muscle contraction. Resting ion gradients keep the inside of the cell negative relative to the outside.",
    "b": [
-    "All‑or‑nothing: either a full spike or none"
+    "Resting membrane potential is about minus 70 millivolts, maintained by ion concentration differences and selective membrane permeability.",
+    "The sodium-potassium pump moves three sodium ions out and two potassium ions in, preserving the resting gradient.",
+    "Threshold is the membrane voltage at which voltage-gated sodium channels open and an action potential is triggered.",
+    "Once threshold is reached, the action potential fires fully; weaker stimuli produce no action potential.",
+    "Action potentials propagate without losing strength along the axon membrane.",
+    "Refractory periods prevent backward propagation and limit how often a cell can fire."
    ]
   },
   {
-   "h": "How it works",
-   "p": "Depolarization opens voltage‑gated Na⁺ channels, causing Na⁺ influx. Repolarization follows with K⁺ efflux through voltage‑gated K⁺ channels. In cardiac cells, Ca²⁺ influx sustains the plateau.",
+   "h": "Normal physiology step by step",
+   "p": "The sequence begins at rest and ends with the membrane returning toward its resting state after firing. Each phase depends on specific voltage-gated ion channels opening and closing.",
    "b": [
-    "Phase 0: rapid Na⁺ influx",
-    "Phase 1: transient K⁺ efflux",
-    "Phase 2: Ca²⁺ plateau",
-    "Phase 3: K⁺ repolarization",
-    "Phase 4: resting potential"
-   ],
-   "t": [
-    {
-     "a": "Electrophysiology study",
-     "b": "Shows characteristic phases of cardiac AP; abnormal patterns suggest channelopathies."
-    }
+    "At rest, potassium leak channels keep the membrane near the potassium equilibrium potential.",
+    "Depolarisation occurs when voltage-gated sodium channels open and sodium rushes into the cell.",
+    "The rising phase makes the inside of the cell positive, peaking near plus 30 millivolts.",
+    "Sodium channels inactivate and voltage-gated potassium channels open to begin repolarisation.",
+    "Potassium leaves the cell, returning the membrane voltage toward negative values.",
+    "Hyperpolarisation briefly overshoots resting potential before ion pumps restore baseline conditions."
    ]
   },
   {
-   "h": "Regulation",
-   "p": "The refractory period, modulated by ion channel kinetics, prevents back‑propagation and ensures unidirectional conduction. Autonomic tone adjusts channel activity.",
+   "h": "Cellular and molecular mechanisms",
+   "p": "Voltage-gated sodium and potassium channels change shape in response to membrane voltage, controlling ion flow. Their timed opening and closing create the action potential waveform.",
    "b": [
-    "Sinoatrial node: spontaneous depolarization"
-   ],
-   "t": [
-    {
-     "a": "ECG",
-     "b": "Detects conduction delays or blocks; abnormal intervals indicate channel dysfunction."
-    }
+    "Voltage-gated sodium channels have activation and inactivation gates that open briefly during depolarisation.",
+    "Sodium influx during depolarisation is driven by both electrical and concentration gradients.",
+    "Voltage-gated potassium channels open more slowly and allow potassium efflux during repolarisation.",
+    "Leak channels continuously allow potassium to leave, helping maintain the negative resting potential.",
+    "The sodium-potassium pump uses ATP to restore ion gradients after repeated action potentials.",
+    "In myelinated axons, saltatory conduction regenerates the signal at nodes of Ranvier, increasing speed."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Mutations in ion channel genes, electrolyte imbalances, or drug effects can alter AP shape, leading to arrhythmias or muscle weakness.",
+   "h": "Regulation and feedback",
+   "p": "Ion channel states and ion gradients determine whether a cell can fire again. Feedback through refractory periods and ion pumps controls excitability.",
    "b": [
-    "Long QT syndrome: prolonged repolarization"
+    "Absolute refractory period occurs while sodium channels are inactivated, so no new action potential can start.",
+    "Relative refractory period requires a stronger stimulus because potassium channels are still open.",
+    "The sodium-potassium pump gradually restores sodium and potassium gradients after activity.",
+    "Intracellular calcium influx can trigger contraction in muscle through excitation-contraction coupling.",
+    "Temperature and electrolyte changes alter channel kinetics and can raise or lower excitability.",
+    "Gap junctions at intercalated discs allow action potentials to spread directly between cardiac muscle cells."
+   ]
+  },
+  {
+   "h": "Integration across organ systems",
+   "p": "An action potential is a rapid, all-or-nothing change in membrane potential that travels along excitable cells such as neurons and muscle fibres. It allows the nervous system to signal and muscles to contract.",
+   "b": [
+    "Nervous system: action potentials carry sensory input to the central nervous system and motor output to effectors.",
+    "Cardiovascular system: cardiac myocytes use action potentials to trigger coordinated heart contraction.",
+    "Muscular system: skeletal muscle action potentials cause calcium release and contraction via excitation-contraction coupling.",
+    "Endocrine system: action potentials in neuroendocrine cells can trigger hormone release.",
+    "Gastrointestinal system: slow waves and action potentials in gastric smooth muscle coordinate peristalsis.",
+    "Renal system: autonomic action potentials influence renal blood flow and hormone release."
+   ]
+  },
+  {
+   "h": "Factors affecting normal function",
+   "p": "Normal action potentials depend on ion gradients, channel function, membrane integrity, and temperature. Changes in these factors alter excitability and conduction.",
+   "b": [
+    "Sodium-potassium ATPase maintains resting ion gradients; failure reduces excitability.",
+    "Extracellular hypokalaemia hyperpolarises cells and raises threshold; hyperkalaemia depolarises and inactivates sodium channels.",
+    "Hypocalcaemia lowers threshold and increases excitability; hypercalcaemia raises threshold.",
+    "Acidosis and alkalosis alter channel gating and can precipitate arrhythmias or tetany.",
+    "Local anaesthetics block voltage-gated sodium channels and prevent action potential generation.",
+    "Myelin damage slows saltatory conduction at nodes of Ranvier."
+   ]
+  },
+  {
+   "h": "Pathophysiology: what goes wrong",
+   "p": "Abnormal ion channel function or ionic imbalance can cause excessive, insufficient, or misdirected action potentials. This produces arrhythmias, seizures, weakness, or sensory disturbance.",
+   "b": [
+    "Inherited sodium channel mutations can cause periodic paralysis or long QT syndrome.",
+    "Potassium channel dysfunction prolongs repolarisation and increases arrhythmia risk.",
+    "Calcium channel abnormalities impair excitation-contraction coupling in cardiac and skeletal muscle.",
+    "Demyelination slows conduction and causes weakness, sensory loss, or visual disturbance.",
+    "Ischaemia depolarises membranes, inactivates sodium channels, and blocks conduction.",
+    "Autoimmune antibodies against acetylcholine receptors reduce neuromuscular transmission and cause fatigue."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Clinical features depend on which excitable tissue is affected and whether conduction is increased, decreased, or blocked. Common presentations include arrhythmia, weakness, seizure, or sensory loss.",
+   "b": [
+    "Palpitations, dizziness, or syncope from abnormal cardiac action potentials and arrhythmias.",
+    "Muscle weakness or paralysis from impaired neuromuscular or muscle membrane excitability.",
+    "Seizures from excessive synchronous neuronal firing in the cerebral cortex.",
+    "Numbness, tingling, or burning from abnormal peripheral sensory nerve conduction.",
+    "Ptosis and fatigable weakness from defective neuromuscular transmission.",
+    "Delayed reflexes and slow conduction in demyelinating neuropathies."
    ],
    "t": [
     {
-     "a": "QT interval measurement",
-     "b": "Prolonged QT predicts torsades de pointes risk."
+     "a": "Electrocardiogram",
+     "b": "Shows cardiac action potential abnormalities; ST changes or QT prolongation suggest ischaemia or channelopathy."
     },
     {
-     "a": "Serum potassium",
-     "b": "Low K⁺ shortens AP, causing arrhythmias; high K⁺ prolongs AP."
-    }
-   ]
-  },
-  {
-   "h": "Clinical relevance",
-   "p": "AP abnormalities manifest as arrhythmias, syncope, or sudden death. Recognizing patterns guides drug choice and urgent interventions.",
-   "b": [
-    "Bradyarrhythmias: treat with pacing"
-   ],
-   "t": [
-    {
-     "a": "Holter monitor",
-     "b": "Identifies paroxysmal arrhythmias; informs antiarrhythmic selection."
+     "a": "Nerve conduction studies",
+     "b": "Measure latency and amplitude; reduced velocity indicates demyelination or axonal loss."
     },
     {
-     "a": "Lactate dehydrogenase",
-     "b": "Elevated LDH may indicate myocardial injury affecting AP."
+     "a": "Electromyography",
+     "b": "Assesses muscle membrane response; abnormal spontaneous activity suggests denervation or myopathy."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the all‑or‑nothing principle and the distinct phases of cardiac AP. Know how drugs like amiodarone prolong AP by blocking K⁺ channels.",
+   "h": "Investigations and interpretation",
+   "p": "An action potential is a rapid, all-or-nothing change in membrane potential that travels along excitable cells such as nerves and muscle. It is generated by voltage-gated ion channels and underlies nerve impulses and muscle contraction.",
    "b": [
-    "Amiodarone: class III antiarrhythmic"
+    "Resting membrane potential is about minus 70 millivolts, maintained by ion gradients and selective membrane permeability.",
+    "Voltage-gated sodium channels open to cause depolarisation as sodium enters the cell.",
+    "Voltage-gated potassium channels open to cause repolarisation as potassium leaves the cell.",
+    "The membrane then returns toward its resting state after an action potential.",
+    "In myelinated axons, saltatory conduction regenerates impulses at nodes of Ranvier to increase speed.",
+    "Gap junctions at intercalated discs allow action potentials to spread between cardiac muscle cells."
    ],
    "t": [
     {
-     "a": "Drug mechanism",
-     "b": "Blocks K⁺ channels, prolongs repolarization, increases refractory period."
+     "a": "Intracellular microelectrode recording",
+     "b": "Answers whether a cell can generate an action potential; a sharp negative spike followed by return to baseline indicates normal excitability."
+    },
+    {
+     "a": "Nerve conduction study",
+     "b": "Answers whether peripheral nerve impulse transmission is intact; reduced velocity suggests demyelination or axonal loss."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Answers whether cardiac depolarisation and repolarisation are coordinated; abnormal intervals or waveforms suggest conduction or repolarisation disorders."
     }
+   ]
+  },
+  {
+   "h": "Clinical applications",
+   "p": "Action potential physiology explains how nerves carry signals and how the heart contracts in a coordinated way. Disorders of ion channels or membrane excitability can cause paralysis, arrhythmias or seizures.",
+   "b": [
+    "Local anaesthetics block voltage-gated sodium channels to prevent action potential generation and produce regional analgesia.",
+    "Antiarrhythmic drugs may alter sodium, potassium or calcium channels to stabilise cardiac electrical activity.",
+    "Hypokalaemia changes potassium gradients and can impair repolarisation, increasing arrhythmia risk.",
+    "Hyperkalaemia makes the resting membrane potential less negative and can inactivate sodium channels, causing weakness or paralysis.",
+    "Myotonia and periodic paralysis are examples of muscle membrane excitability disorders linked to ion channel dysfunction.",
+    "Cardiac gap junctions coordinate ventricular contraction; disruption can predispose to re-entry arrhythmias."
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "p": "Students often think action potentials vary in size with stimulus strength or that potassium causes depolarisation. These ideas contradict the all-or-nothing principle and ionic mechanisms.",
+   "b": [
+    "Action potentials are all-or-nothing; stronger stimuli increase frequency, not spike amplitude.",
+    "Depolarisation is mainly caused by sodium influx, not potassium influx.",
+    "Repolarisation occurs mainly through potassium efflux, not sodium influx.",
+    "The refractory period prevents immediate re-firing and ensures one-way propagation along an axon.",
+    "Myelin does not eliminate action potentials; it regenerates them at nodes of Ranvier.",
+    "Resting potential depends on both ion concentration gradients and selective membrane permeability."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Explain the ionic sequence clearly, then link channel dysfunction to clinical effects such as local anaesthesia or arrhythmia. Use stepwise reasoning from resting potential to repolarisation.",
+   "b": [
+    "Define resting membrane potential and state the main ions maintaining it.",
+    "Describe depolarisation as voltage-gated sodium channel opening and sodium entry.",
+    "Describe repolarisation as voltage-gated potassium channel opening and potassium exit.",
+    "Explain the refractory period and its role in one-way impulse propagation.",
+    "Contrast continuous conduction in unmyelinated fibres with saltatory conduction in myelinated fibres.",
+    "Apply the mechanism to a clinical example such as local anaesthetic blockade or cardiac conduction disease."
    ]
   }
  ],
  "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What causes a prolonged QT interval?",
-   "a": "Electrolyte disturbances, certain drugs, congenital channelopathies, or structural heart disease."
+   "q": "What is an action potential?",
+   "a": "A rapid all-or-nothing change in membrane potential that propagates along excitable cells such as nerves and muscle."
   },
   {
-   "q": "Why does hypokalemia lead to arrhythmias?",
-   "a": "Low K⁺ shortens repolarization, increasing excitability and risk of early afterdepolarizations."
+   "q": "What causes depolarisation?",
+   "a": "Voltage-gated sodium channels open and sodium enters the cell."
   },
   {
-   "q": "How does amiodarone affect the action potential?",
-   "a": "It blocks K⁺ channels, prolonging phase 3, thereby increasing refractory period and reducing arrhythmia recurrence."
+   "q": "What causes repolarisation?",
+   "a": "Voltage-gated potassium channels open and potassium leaves the cell."
   }
  ],
  "exam": [
-  "Explain the phases of a cardiac action potential and how they differ from a neuronal AP.",
-  "Describe how hypokalemia alters the action potential and the clinical consequences.",
-  "Discuss the mechanism of action of amiodarone and its impact on the cardiac action potential."
+  "Describe the phases of an action potential — resting membrane potential maintained by ion gradients, depolarisation from sodium influx through voltage-gated sodium channels, repolarisation from potassium efflux through voltage-gated potassium channels, then return toward resting state.",
+  "Explain the all-or-nothing principle — once threshold is reached a full action potential occurs; subthreshold stimuli produce no propagated action potential.",
+  "How do voltage-gated sodium and potassium channels generate an action potential — sodium channels open first causing depolarisation, then potassium channels open causing repolarisation.",
+  "What is saltatory conduction and where does it occur — action potentials jump between nodes of Ranvier in myelinated axons, increasing conduction speed.",
+  "Describe excitation-contraction coupling in cardiac muscle — action potential causes calcium influx through L-type channels, triggering calcium-induced calcium release from the sarcoplasmic reticulum via ryanodine receptors.",
+  "Why are gap junctions important at intercalated discs — they allow action potentials to spread rapidly between cardiac muscle cells for coordinated contraction.",
+  "What is sensory adaptation — a decrease in action potential firing rate during a constant unchanging stimulus; phasic receptors adapt rapidly, tonic receptors adapt slowly.",
+  "How does an action potential propagate along an axon — local depolarisation opens adjacent voltage-gated channels, regenerating the impulse along the membrane.",
+  "Distinguish resting membrane potential from action potential — resting potential is the stable baseline maintained by ion gradients; an action potential is a brief rapid excursion away from and back toward that baseline.",
+  "What happens if voltage-gated sodium channels are blocked — depolarisation cannot occur, so action potentials and nerve impulse conduction fail.",
+  "Why is the action potential all-or-nothing rather than graded — voltage-gated channels show positive feedback once threshold is crossed, producing a fixed amplitude response.",
+  "How does membrane potential return to rest after an action potential — potassium efflux continues and sodium-potassium pumps restore ionic gradients over time."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man presents with sudden onset severe epigastric pain. Which ion channel opening initiates depolarisation of the gastric action potential?",
+   "o": [
+    "Voltage-gated sodium channels",
+    "Voltage-gated potassium channels",
+    "L-type calcium channels",
+    "Ryanodine receptors",
+    "Gap junctions"
+   ],
+   "a": 0,
+   "e": "Voltage-gated sodium channels open to allow sodium influx, initiating depolarisation. Potassium channels mediate repolarisation, calcium channels trigger contraction, and gap junctions spread impulses."
+  },
+  {
+   "q": "During gastric phase III migrating motor complex, which structure propagates the action potential rapidly along smooth muscle?",
+   "o": [
+    "Myelinated axons",
+    "Nodes of Ranvier",
+    "Intercalated discs",
+    "Sarcoplasmic reticulum",
+    "Voltage-gated sodium channels"
+   ],
+   "a": 2,
+   "e": "Smooth muscle lacks true myelin and nodes, but gap junctions at intercalated discs allow spread of action potentials between cells. Myelination and nodes are features of skeletal and cardiac muscle/neurons."
+  },
+  {
+   "q": "A patient with long-standing diabetes reports feeling full after small meals. Which mechanism best explains reduced gastric electrical activity?",
+   "o": [
+    "Decreased sodium channel sensitivity",
+    "Adaptation of pacemaker cells",
+    "Loss of interstitial cells of Cajal",
+    "Increased potassium conductance",
+    "Autoimmune destruction of enteric neurons"
+   ],
+   "a": 2,
+   "e": "Interstitial cells of Cajal act as pacemaker cells generating slow waves. Their loss or dysfunction reduces gastric electrical activity, causing early satiety, common in diabetic autonomic neuropathy."
+  },
+  {
+   "q": "Which finding on gastric electrogastrography indicates tachygastria?",
+   "o": [
+    "Dominant frequency < 3 cycles/min",
+    "Dominant frequency 3-5 cycles/min",
+    "Dominant frequency 5-8 cycles/min",
+    "Dominant frequency > 8 cycles/min",
+    "Absent slow waves"
+   ],
+   "a": 3,
+   "e": "Tachygastria is defined as dominant frequency > 8 cycles/min. Normal is 3-5 cycles/min. Bradygastria is < 3 cycles/min. These cut-offs are standard in gastrointestinal physiology."
+  },
+  {
+   "q": "A comatose patient has absent corneal reflexes. Which action potential pathway is primarily disrupted?",
+   "o": [
+    "Afferent trigeminal to facial motor",
+    "Afferent facial to trigeminal motor",
+    "Both afferent pathways",
+    "Efferent facial only",
+    "Efferent trigeminal only"
+   ],
+   "a": 1,
+   "e": "The corneal reflex requires afferent signal via ophthalmic division of trigeminal nerve and efferent via facial nerve. Absent reflex with intact efferent suggests afferent trigeminal pathway disruption."
+  },
+  {
+   "q": "During oral exam, a student notes jaw jerk hyperreflexia. Which ion channel dysfunction best explains this upper motor neuron sign?",
+   "o": [
+    "Sodium-potassium ATPase inhibition",
+    "Voltage-gated sodium channel downregulation",
+    "Enhanced potassium channel activity",
+    "Calcium channel blockade",
+    "Chloride channel mutation"
+   ],
+   "a": 1,
+   "e": "Upper motor neuron lesions feature hyperreflexia from increased excitability, often linked to sodium channel changes. Downregulation of voltage-gated sodium channels in surviving pathways can increase reflex gain."
+  },
+  {
+   "q": "A 25-year-old man presents with sudden severe epigastric pain and vomiting. He has a history of heavy alcohol use. On examination, there is epigastric tenderness and board-like rigidity. Which investigation is most likely to confirm the diagnosis?",
+   "o": [
+    "Abdominal X-ray upright",
+    "Serum amylase",
+    "Contrast upper GI series",
+    "Computed tomography abdomen",
+    "Diagnostic laparoscopy"
+   ],
+   "a": 3,
+   "e": "CT abdomen is the investigation of choice for suspected acute pancreatitis, showing pancreatic inflammation and necrosis. Upright X-ray may show sentinel loop but is non-specific. Serum amylase is supportive but not definitive. Upper GI series is relatively contraindicated in acute pancreatitis."
+  },
+  {
+   "q": "A 45-year-old woman with type 2 diabetes mellitus presents with palpitations and tremors. She is found to have atrial fibrillation with a rapid ventricular response. Which antiarrhythmic agent is most appropriate for rate control in this clinical setting?",
+   "o": [
+    "Digoxin alone",
+    "Amiodarone loading dose",
+    "Metoprolol",
+    "Flecainide",
+    "Verapamil"
+   ],
+   "a": 2,
+   "e": "Metoprolol, a beta-blocker, is first-line for rate control in atrial fibrillation, especially in patients with diabetes. Digoxin is less effective as monotherapy. Verapamil is an alternative but beta-blockers are preferred. Amiodarone is reserved for refractory cases. Flecainide is a Class Ic agent used for rhythm control, not rate control."
+  },
+  {
+   "q": "A 60-year-old man with a 40 pack-year smoking history presents with progressive dyspnea on exertion and a chronic productive cough. Spirometry shows FEV1/FVC ratio of 0.65. Which finding on examination would best support a diagnosis of COPD rather than asthma?",
+   "o": [
+    "Wheezing on expiration",
+    "Prolonged expiratory phase",
+    "Hyperinflation with use of accessory muscles",
+    "Reversibility of >12% in FEV1 after bronchodilator",
+    "History of childhood eczema"
+   ],
+   "a": 2,
+   "e": "Hyperinflation with use of accessory muscles is a sign of air trapping typical of COPD. Reversibility >12% suggests asthma. Wheezing can occur in both. History of atopy points to asthma."
+  },
+  {
+   "q": "A 28-year-old woman presents with a 2-day history of watery diarrhea, abdominal cramps, and low-grade fever. She recently returned from a trip to rural Kenya. Stool microscopy shows no leukocytes or blood. Which of the following is the most likely causative organism?",
+   "o": [
+    "Campylobacter jejuni",
+    "Enterotoxigenic Escherichia coli",
+    "Shigella species",
+    "Salmonella enterica serotype Typhi",
+    "Giardia lamblia"
+   ],
+   "a": 1,
+   "e": "Enterotoxigenic E. coli (ETEC) is a common cause of traveler's diarrhea characterized by watery stools without leukocytes. Campylobacter often has blood/mucus. Shigella causes dysentery. Salmonella Typhi causes systemic illness. Giardia causes steatorrhea and bloating."
+  },
+  {
+   "q": "A 70-year-old man with heart failure with reduced ejection fraction (HFrEF) is started on maximally tolerated doses of an ACE inhibitor and a beta-blocker. He remains symptomatic with NYHA class III symptoms. According to current guidelines, which drug class should be added next?",
+   "o": [
+    "Loop diuretic",
+    "Mineralocorticoid receptor antagonist",
+    "Ivabradine",
+    "Digoxin",
+    "Hydralazine"
+   ],
+   "a": 1,
+   "e": "Mineralocorticoid receptor antagonists (e.g., spironolactone) are recommended for HFrEF patients remaining symptomatic on ACE inhibitor and beta-blocker. Loop diuretics manage symptoms but not mortality. Ivabradine is for sinus rhythm. Digoxin is fourth-line. Hydralazine is used in specific populations."
+  },
+  {
+   "q": "A 35-year-old man presents with sudden onset of severe unilateral eye pain, redness, and blurred vision. He reports seeing halos around lights. Visual acuity shows elevated intraocular pressure. Which condition is most likely?",
+   "o": [
+    "Primary open-angle glaucoma",
+    "Angle-closure glaucoma",
+    "Uveitis",
+    "Scleritis",
+    "Corneal abrasion"
+   ],
+   "a": 1,
+   "e": "Angle-closure glaucoma presents with sudden severe pain, redness, blurred vision, and halos around lights due to rapid IOP rise. Open-angle glaucoma is typically asymptomatic early. Uveitis typically has pain, photophobia, and cells in the anterior chamber. Scleritis is painful but IOP is usually normal."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the sequence of ionic events during the rising and falling phases of a cardiac ventricular myocyte action potential.",
+   "marks": 5,
+   "answer": "Phase 0 rapid depolarisation is caused by opening of fast voltage-gated sodium channels, allowing sodium influx. Phase 1 early repolarisation results from transient outward potassium current. Phase 2 plateau is maintained by balance between L-type calcium influx and delayed rectifier potassium efflux. Phase 3 final repolarisation is driven by delayed rectifier potassium channels opening. Phase 4 diastolic depolarisation in pacemaker cells involves funny current and T-type calcium channels."
+  },
+  {
+   "q": "Explain the mechanism of excitation-contraction coupling in skeletal muscle.",
+   "marks": 5,
+   "answer": "An action potential travels along the sarcolemma and into T-tubules. This depolarisation triggers dihydropyridine receptors, which physically interact with ryanodine receptors on the sarcoplasmic reticulum. This interaction causes rapid release of calcium ions from the sarcoplasmic reticulum into the cytoplasm, initiating muscle contraction."
+  },
+  {
+   "q": "Define adaptation of sensory receptors and differentiate between phasic and tonic types.",
+   "marks": 5,
+   "answer": "Adaptation is the decrease in firing rate of a sensory receptor when exposed to a constant, unchanging stimulus. Phasic receptors adapt rapidly and respond primarily to the onset and offset of stimulus (e.g., touch receptors). Tonic receptors adapt slowly and maintain firing during sustained stimulus (e.g., muscle spindles, pain receptors)."
+  },
+  {
+   "q": "Describe the role of gap junctions in cardiac muscle electrical activity.",
+   "marks": 5,
+   "answer": "Gap junctions are abundant at intercalated discs and provide low-resistance pathways for ionic current flow between adjacent cardiac myocytes. This allows rapid spread of action potentials, ensuring synchronous contraction of the myocardium as a functional syncytium."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the generation, propagation, and termination of the cardiac action potential.",
+   "marks": 20,
+   "answer": "Phase 0: Rapid depolarisation is triggered when voltage-gated sodium channels open, allowing Na+ influx. Phase 1: Early repolarisation occurs due to transient outward K+ current. Phase 2: The plateau phase results from balance between L-type Ca2+ influx and delayed rectifier K+ efflux. Phase 3: Final repolarisation is driven by delayed rectifier K+ channels. Phase 4: Resting membrane potential is restored. Termination occurs via Na+/K+ ATPase restoring ion gradients. This electrical cycle enables coordinated myocardial contraction."
+  },
+  {
+   "q": "Explain the pathophysiology, clinical features, and management of hypokalemia-induced cardiac arrhythmias.",
+   "marks": 20,
+   "answer": "Aetiology: Deficit in intake, increased loss (GI, renal), or transcellular shifts. Mechanism: Low extracellular K+ depolarises resting membrane potential, inactivates sodium channels, and prolongs repolarisation, creating heterogeneity of refractoriness. Features: U-wave prominence on ECG, flattened T-waves, prolonged QT, risk of ventricular tachycardia or fibrillation. Management: Identify and correct cause; replace potassium orally or intravenously (continuous ECG monitoring); avoid rapid IV correction >20 mmol/hr; supplement with magnesium if deficient; monitor ECG and serum levels."
+  }
  ],
  "related": [
-  "Cardiac conduction system",
-  "Electrolyte disorders",
-  "Antiarrhythmic drugs",
-  "Channelopathies"
+  "Resting membrane potential",
+  "Voltage-gated ion channels",
+  "Saltatory conduction",
+  "Excitation-contraction coupling",
+  "Cardiac muscle physiology",
+  "Sensory adaptation",
+  "Nerve conduction",
+  "Sodium-potassium pump"
  ],
  "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

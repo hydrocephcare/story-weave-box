@@ -1,177 +1,515 @@
 {
  "medical": true,
+ "clinicalScope": "Malignant tumour of the urothelium in adults, common in East Africa",
+ "title": "Bladder Cancer: Pathology",
  "subject": "Pathology",
- "summary": "Bladder cancer is a malignant tumor of the urothelium, most often urothelial carcinoma. Diagnosis relies on urine cytology and cystoscopic biopsy, and staging follows depth of invasion.",
+ "summary": "Bladder cancer is a malignant growth of the bladder lining, often causing painless blood in the urine. In pathology, it is classified by how deep it invades the bladder wall and its microscopic appearance.",
  "aka": [
-  "Urothelial carcinoma",
-  "Transitional cell carcinoma of bladder"
+  "urothelial carcinoma",
+  "transitional cell carcinoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Urothelium (transitional epithelium) of the bladder"
+  },
+  {
+   "a": "Red flag",
+   "b": "Painless haematuria in an adult"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Cystoscopic biopsy and urine cytology"
+  },
+  {
+   "a": "Treatment",
+   "b": "Transurethral resection for NMIBC; radical cystectomy for MIBC"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Bladder cancer is a malignant proliferation of urothelial cells, diagnosed by visualizing a lesion on cystoscopy and confirming histology from a biopsy.",
+   "h": "Definition and classification",
+   "p": "Bladder cancer is a malignant tumour of the urothelium, most commonly urothelial carcinoma. It is classified by depth of invasion and histological grade.",
    "b": [
-    "Urine cytology detects high‑grade disease",
-    "Cystoscopy with biopsy is gold‑standard"
+    "It is a malignant tumour arising from the urothelium, the lining of the bladder, renal pelvis, ureter and urethra.",
+    "The most common type is urothelial carcinoma, also called transitional cell carcinoma.",
+    "It is classified by depth of invasion: non-muscle-invasive (Ta, T1) and muscle-invasive (T2 or deeper).",
+    "Grossly, it appears as a papillary or solid mass, often with a necrotic centre.",
+    "Microscopically, it shows atypical, pleomorphic urothelial cells with loss of polarity and nuclear atypia.",
+    "Rare variants include squamous cell carcinoma and adenocarcinoma, which have different prognoses and risk factors."
    ],
    "t": [
     {
      "a": "Urine cytology",
-     "b": "Does the urine contain malignant cells? Positive cytology suggests high‑grade carcinoma; negative does not rule out low‑grade disease."
+     "b": "Detects high-grade urothelial carcinoma; negative in low-grade disease."
     },
     {
      "a": "Cystoscopy with biopsy",
-     "b": "What is the visual appearance and histology? Direct visualization confirms tumor and biopsy provides grade and depth."
+     "b": "Gold standard for diagnosis and visual assessment of the tumour."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging uses the TNM system; the key clinical split is non‑muscle‑invasive (Ta, T1, CIS) versus muscle‑invasive (T2‑T4).",
+   "h": "Epidemiology and risk factors",
+   "p": "Bladder cancer incidence is higher in men and in older adults. In East Africa, it is a significant cause of urinary malignancy, with strong links to smoking and occupational exposures.",
    "b": [
-    "T1: lamina propria invasion",
-    "T2: detrusor muscle invasion",
-    "T3: perivesical fat",
-    "T4: adjacent organs"
+    "It is more common in men than women, with a male-to-female ratio of approximately 3:1.",
+    "The incidence increases with age, with the majority of cases occurring in individuals over 65 years old.",
+    "Smoking is the single most important risk factor, accounting for approximately 50% of cases in men and 35% in women.",
+    "Occupational exposure to aromatic amines, such as in the rubber, dye, and leather industries, is a major risk factor in East Africa.",
+    "Chronic bladder inflammation, such as from schistosomiasis, is a significant risk factor in endemic regions of East Africa.",
+    "Other risk factors include chronic bladder catheterisation, pelvic radiation, and a family history of bladder cancer."
    ],
    "t": [
     {
-     "a": "CT or MRI of pelvis",
-     "b": "Is the tumor beyond the bladder wall? Detects muscle invasion (T2) and extravesical spread (T3‑T4)."
-    },
-    {
-     "a": "Transurethral resection (TURBT) pathology",
-     "b": "What is the depth of invasion and grade? Determines stage and guides treatment."
+     "a": "Painless haematuria",
+     "b": "The classic presenting symptom; any painless haematuria in an adult is bladder cancer until proved otherwise."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The strongest risk is exposure to aromatic amines, especially from tobacco smoke; occupational exposure to dyes and chemicals follows.",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "The development of bladder cancer follows a multistep process involving genetic and epigenetic changes. Dysplasia and carcinoma in situ are recognized precursor lesions.",
    "b": [
-    "Smoking (aromatic amines)",
-    "Industrial dyes, rubber, leather",
-    "Chronic Schistosoma haematobium infection (especially in Africa)",
-    "Arsenic‑contaminated water"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients usually notice painless gross hematuria; irritative voiding symptoms appear later or with advanced disease.",
-   "b": [
-    "Painless gross hematuria",
-    "Frequency, urgency, dysuria (later)",
-    "Clots in urine (large tumors)"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Imaging and endoscopic assessment define extent; urine tests aid detection and surveillance.",
-   "b": [
-    "Ultrasound for initial assessment",
-    "CT urography for staging",
-    "Urine cytology for surveillance"
+    "The normal urothelium can undergo a metaplastic change to squamous epithelium, which is a precursor to squamous cell carcinoma.",
+    "Carcinoma in situ (CIS) is a flat, high-grade lesion where the urothelium shows full-thickness atypia without invasion.",
+    "Dysplasia is a pre-malignant change characterized by cellular atypia and loss of polarity, but without full invasion.",
+    "The progression from normal urothelium to dysplasia, then to carcinoma in situ, and finally to invasive cancer is a multistep process.",
+    "The presence of dysplasia or CIS in a patient with haematuria strongly suggests the presence of an underlying urothelial malignancy.",
+    "The steps to cancer involve accumulating genetic mutations in oncogenes and tumour suppressor genes, leading to uncontrolled cell growth."
    ],
    "t": [
     {
-     "a": "Ultrasound",
-     "b": "If unavailable, proceed directly to cystoscopy."
+     "a": "Carcinoma in situ (CIS)",
+     "b": "A flat, high-grade precursor lesion with full-thickness atypia, often associated with haematuria."
+    }
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "The molecular pathogenesis of bladder cancer involves the accumulation of genetic and epigenetic alterations that drive uncontrolled cell proliferation and survival.",
+   "b": [
+    "The most common genetic alteration is the loss of the tumour suppressor gene p53, which is found in over 90% of high-grade tumours.",
+    "The loss of the retinoblastoma (RB) gene pathway is another critical event, leading to uncontrolled cell cycle progression.",
+    "Activating mutations in the FGFR3 gene are frequently found in low-grade, non-muscle-invasive tumours, which tend to have a better prognosis.",
+    "Epigenetic changes, such as hypermethylation of tumour suppressor gene promoters, play a significant role in silencing these genes.",
+    "Chromosomal instability, including aneuploidy and loss of heterozygosity, is a hallmark of high-grade, muscle-invasive bladder cancer.",
+    "The TP53 and RB pathways are often disrupted in high-grade tumours, while FGFR3 mutations are more common in low-grade tumours."
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Bladder cancer is a malignant tumour of the urothelium, most commonly urothelial carcinoma. Grossly it appears as a polypoid or flat lesion on the bladder mucosa, varying in size and often ulcerated. Microscopically, the cells show atypical nuclei, loss of polarity, and increased mitotic activity within the urothelium.",
+   "b": [
+    "Arises from the urothelium lining the bladder",
+    "Grossly: polypoid or flat mucosal lesion, often ulcerated",
+    "Microscopically: atypical nuclei and loss of polarity",
+    "Most common type: urothelial carcinoma",
+    "Invasion depth determines muscle-invasive vs non-invasive",
+    "Associated with tobacco smoke and aromatic amines"
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "The hallmark presentation is painless haematuria, often intermittent and visible. Local symptoms include urinary frequency, dysuria, and bladder irritation. Advanced local disease may cause urinary obstruction or pelvic pain.",
+   "b": [
+    "Painless haematuria is the classic presenting sign",
+    "May present with urinary frequency and dysuria",
+    "Local spread can cause urinary obstruction",
+    "Pelvic pain suggests advanced local disease",
+    "General symptoms appear with advanced metastatic disease",
+    "Weight loss and fatigue indicate systemic spread"
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Bladder cancer spreads locally by invading the bladder wall layers. Lymphatic spread drains to pelvic and para-aortic nodes. Hematogenous spread typically reaches bone, liver, and lung, with bone being the most common site of distant metastasis.",
+   "b": [
+    "Direct spread invades bladder wall muscle layers",
+    "Lymphatic spread to pelvic and para-aortic nodes",
+    "Blood-borne spread to bone, liver, and lung",
+    "Bone is the most common site of distant metastasis",
+    "Liver and lung may also be involved secondarily",
+    "Staging assesses depth of invasion and nodal status"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Initial assessment relies on urine cytology and cystoscopy. Imaging and biopsy confirm diagnosis and stage disease. Results are interpreted alongside clinical findings and risk factors.",
+   "b": [
+    "Urine cytology: detects high-grade atypical cells",
+    "Cystoscopy with biopsy: gold-standard for diagnosis",
+    "CT urogram: evaluates upper tracts and local extent",
+    "MRI: superior for local muscle invasion assessment",
+    "Chest X-ray or CT: screens for pulmonary metastases",
+    "Bone scan: indicated for symptomatic bone pain or high risk"
+   ],
+   "t": [
+    {
+     "a": "Urine cytology",
+     "b": "Answers: presence of malignant cells; result positive if high-grade atypical cells seen"
     },
     {
-     "a": "CT urography",
-     "b": "If CT not available, MRI pelvis can substitute."
+     "a": "Cystoscopy with biopsy",
+     "b": "Answers: confirms tumour presence and histology; result positive if tumour visible and biopsy confirms carcinoma"
+    },
+    {
+     "a": "CT urogram",
+     "b": "Answers: evaluates upper urinary tract and local extent; result abnormal if filling defects or wall thickening seen"
+    },
+    {
+     "a": "Chest imaging",
+     "b": "Answers: screens for lung metastases; result abnormal if nodules or masses present"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Painless haematuria in an adult is bladder cancer until proven otherwise. Other causes of haematuria and irritative voiding must be excluded.",
+   "b": [
+    "Urinary tract infection causes dysuria, frequency and often fever with pyuria on urine dipstick.",
+    "Ureteric or bladder stones cause colicky loin-to-groin pain and haematuria.",
+    "Benign prostatic hyperplasia causes frequency, nocturia and weak stream without haematuria.",
+    "Prostate cancer may cause haematuria with urinary retention and a hard prostate on examination.",
+    "Schistosoma haematobium causes terminal haematuria in endemic areas and is linked to squamous cell carcinoma.",
+    "Renal cell carcinoma causes painless haematuria with a flank mass or systemic symptoms."
+   ],
+   "t": [
+    {
+     "a": "Urine dipstick and microscopy",
+     "b": "Confirms blood and infection; persistent blood without infection needs cystoscopy."
     },
     {
      "a": "Urine cytology",
-     "b": "Are malignant cells present? Positive suggests high‑grade disease; negative does not exclude low‑grade."
+     "b": "Detects high-grade urothelial cells; negative does not exclude cancer."
+    },
+    {
+     "a": "Cystoscopy with biopsy",
+     "b": "Gold standard; visualises tumour and confirms histology."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Rapidly growing tumors can cause obstructive uropathy, anemia from chronic bleeding, and metastasis to bone or lung.",
+   "h": "Grading and staging",
+   "p": "Bladder cancer is staged by depth of invasion into the bladder wall using TNM. Grade describes how abnormal the cells look under the microscope.",
    "b": [
-    "Sudden worsening hematuria",
-    "Flank pain from hydronephrosis",
-    "Unexplained weight loss",
-    "Bone pain"
+    "Ta is confined to the urothelium; T1 invades the lamina propria beneath the urothelium.",
+    "T2 invades muscle; T3 invades perivesical fat; T4 invades prostate, uterus, vagina or pelvic wall.",
+    "Low-grade cells look orderly and rarely invade; high-grade cells look disorganised and invade early.",
+    "Non-muscle-invasive disease is Ta, T1 or carcinoma in situ; muscle-invasive disease is T2 or higher.",
+    "Stage determines whether treatment is local bladder therapy or cystectomy and systemic therapy."
+   ],
+   "t": [
+    {
+     "a": "Cystoscopic biopsy with histology",
+     "b": "Gives grade and depth of invasion, which defines stage and treatment."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treatment follows stage: non‑muscle‑invasive disease gets intravesical therapy; muscle‑invasive disease requires radical cystectomy or chemoradiation.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment depends on whether tumour invades muscle. Low-resource settings may limit cystectomy and radiotherapy, so early referral matters.",
    "b": [
-    "Intravesical BCG for high‑grade Ta/T1/CIS – stimulates local immune response",
-    "Radical cystectomy with urinary diversion for T2‑T4",
-    "Neoadjuvant cisplatin‑based chemotherapy improves survival in muscle‑invasive disease",
-    "Avoid nephrotoxic agents in patients with renal impairment"
+    "Transurethral resection of bladder tumour removes visible tumour through the urethra without opening the abdomen.",
+    "Intravesical chemotherapy or immunotherapy is instilled into the bladder after resection for non-muscle-invasive disease.",
+    "Radical cystectomy removes the bladder and nearby lymph nodes for muscle-invasive or high-risk disease.",
+    "Radiotherapy with chemotherapy is an option when cystectomy is not possible or declined.",
+    "Systemic platinum-based chemotherapy is used for advanced or metastatic urothelial carcinoma.",
+    "Follow-up cystoscopy is repeated regularly because non-muscle-invasive tumours often recur."
+   ],
+   "t": [
+    {
+     "a": "Cystoscopy at set intervals",
+     "b": "Detects recurrence early; frequency depends on risk and stage."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Surveillance cystoscopy and urine cytology are essential because recurrence is common; smoking cessation dramatically lowers risk.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Drugs act inside the bladder or throughout the body. Toxicity and monitoring differ by route.",
    "b": [
-    "Cystoscopy every 3‑6 months for first 2 years",
-    "Urine cytology at each visit",
-    "Annual imaging for high‑risk patients",
-    "Counsel on smoking cessation and avoid occupational exposures"
+    "Mitomycin C is an intravesical alkylating agent that cross-links DNA and stops tumour cell division.",
+    "It remains mainly in the bladder with little systemic absorption when given intravesically.",
+    "Chemical cystitis causes bladder irritation, pain and frequency; hydration and short contact time reduce this.",
+    "Monitor for local bladder inflammation and systemic blood counts if absorption occurs.",
+    "Cisplatin is systemic platinum chemotherapy that cross-links DNA and is nephrotoxic and emetogenic.",
+    "Hydration and antiemetics reduce toxicity; monitor renal function, hearing and blood counts."
+   ],
+   "t": [
+    {
+     "a": "Renal function and blood count",
+     "b": "Checks cisplatin safety before and during systemic chemotherapy."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Other causes of hematuria can mimic bladder cancer.",
+   "h": "Complications and oncological emergencies",
+   "p": "Bladder cancer can invade the bladder wall, spread locally, or metastasize. Prompt recognition of complications is vital for safe ward care and exam success.",
    "b": [
-    "Urolithiasis",
-    "Urinary tract infection",
-    "Benign prostatic hyperplasia (in men)",
-    "Schistosomiasis‑related bladder lesions"
+    "Metastatic spread to bone causes back pain and pathological fractures",
+    "Lymph node enlargement (pelvis or retroperitoneum) signals advanced disease",
+    "Ureteric obstruction from tumour mass leads to hydronephrosis and renal impairment",
+    "Metastatic disease to liver or lungs causes failure of other organs",
+    "Superior vena cava obstruction is rare but fatal if tumour invades veins",
+    "Renal failure may develop from bilateral ureteric blockage or obstruction"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain tests may be falsely negative or positive.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "Early detection and regular surveillance improve outcomes. Staging guides treatment intensity and follow-up schedules.",
    "b": [
-    "Urine cytology often misses low‑grade tumors",
-    "Imaging may underestimate superficial disease",
-    "BCG therapy can cause sterile pyuria that mimics infection"
+    "Urine cytology is first test for recurrent or persistent haematuria",
+    "Cystoscopy with biopsy confirms diagnosis and grades tumour",
+    "CT urogram or MRI defines local extent and nodal involvement",
+    "Staging: Ta/T1 (non-muscle invasive) vs T2+ (muscle invasive)",
+    "5-year survival is high for non-muscle-invasive disease",
+    "Regular cystoscopy every 3-12 months detects recurrence early"
+   ],
+   "t": [
+    {
+     "a": "Urine cytology",
+     "b": "Finds abnormal cells; positive suggests high-grade tumour, negative does not rule out cancer"
+    },
+    {
+     "a": "Cystoscopy",
+     "b": "Direct visual inspection; biopsy confirms cancer and stage"
+    },
+    {
+     "a": "CT scan",
+     "b": "Shows tumour depth, nodal spread, and metastases; guides treatment planning"
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden massive hematuria",
-  "Severe flank pain suggesting obstruction",
-  "Rapid weight loss or bone pain",
-  "Signs of infection after intravesical therapy"
+  "Painless visible blood in urine",
+  "New trouble passing urine",
+  "Persistent lower urinary tract pain",
+  "Unexplained weight loss with urinary symptoms"
  ],
  "faq": [
   {
-   "q": "Why is smoking the biggest risk?",
-   "a": "Tobacco contains aromatic amines that are metabolized to DNA‑damaging compounds in the urothelium."
+   "q": "What is the most common type of bladder cancer?",
+   "a": "Urothelial carcinoma arising from the bladder lining."
   },
   {
-   "q": "Can bladder cancer be cured?",
-   "a": "Early non‑muscle‑invasive disease can be cured with intravesical therapy; muscle‑invasive disease often requires surgery and systemic therapy."
+   "q": "Is painless blood in the urine always cancer?",
+   "a": "No, but in an adult it is treated as bladder cancer until proven otherwise."
   },
   {
-   "q": "What is BCG therapy?",
-   "a": "An intravesical immunotherapy that triggers a local immune response to destroy residual tumor cells."
+   "q": "Which test confirms the diagnosis?",
+   "a": "Cystoscopy with biopsy of any lesion."
   }
  ],
  "exam": [
-  "Explain how the depth of invasion determines treatment choice in bladder cancer.",
-  "List the major modifiable risk factors and how they contribute to carcinogenesis.",
-  "Describe the surveillance schedule after a transurethral resection of a high‑grade T1 tumor."
+  "A 60-year-old man has painless visible haematuria — what is the working diagnosis and what is the next best test? — Treat as bladder cancer until proven otherwise; perform cystoscopy with biopsy; urine cytology supports high-grade disease but does not replace biopsy.",
+  "A cystoscopy shows a papillary bladder tumour — how is it staged? — Stage depends on depth of invasion into the lamina propria, detrusor muscle, perivesical fat, or beyond; biopsy determines this.",
+  "About three quarters of new bladder cancers are non-muscle-invasive — what does this mean and why does it matter? — Tumour is confined to the urothelium or lamina propria without detrusor invasion; it carries a better prognosis but requires long-term surveillance because of recurrence.",
+  "A patient received cyclophosphamide years ago and now has haematuria — what is the link? — Cyclophosphamide is associated with bladder cancer; long-term surveillance is required after exposure.",
+  "A smoker presents with haematuria — how does tobacco relate to bladder cancer? — Tobacco smoke contains polycyclic aromatic hydrocarbons and aromatic amines that require metabolic activation and are established bladder carcinogens.",
+  "A patient has haematuria and a family history of prostate, kidney, or bladder cancer — why ask about this? — Family history of these cancers is a risk factor and should be documented.",
+  "Urine cytology is positive — can this alone diagnose bladder cancer? — Cytology detects high-grade disease but cystoscopy with biopsy remains the gold standard for diagnosis.",
+  "A bladder tumour invades the detrusor muscle — how does this change management compared with non-muscle-invasive disease? — Muscle-invasive disease generally requires more definitive treatment such as radical cystectomy or radiotherapy, whereas non-muscle-invasive disease is managed with transurethral resection and intravesical therapy with surveillance.",
+  "A patient has painless haematuria and cervical cancer — what should be considered? — Advanced cervical cancer can invade the bladder; haematuria may reflect direct invasion rather than a primary bladder tumour.",
+  "A young adult has painless haematuria — should age lower the suspicion? — No; any painless haematuria in an adult is bladder cancer until proved otherwise regardless of age.",
+  "A patient has recurrent non-muscle-invasive bladder cancer — what is the long-term plan? — Long-term surveillance with repeated cystoscopy and urine cytology because recurrence is common.",
+  "A patient has haematuria and urinary obstruction — what are red-flag features needing urgent care? — Inability to pass urine, severe pain, clot retention, fever, or signs of sepsis require urgent assessment."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male presents with painless gross haematuria. Which investigation is the gold standard for diagnosis?",
+   "o": [
+    "Urine cytology",
+    "IVU",
+    "Cystoscopy with biopsy",
+    "CT urography",
+    "Ultrasound"
+   ],
+   "a": 2,
+   "e": "Cystoscopy with biopsy is the gold standard for definitive diagnosis. Urine cytology is supportive but not definitive. Imaging excludes upper tract disease but cannot confirm histology."
+  },
+  {
+   "q": "Which etiological factor is most strongly associated with bladder cancer in this setting?",
+   "o": [
+    "Schistosoma haematobium infection",
+    "Aflatoxin exposure",
+    "Asbestos inhalation",
+    "Cyclophosphamide therapy",
+    "Arsenic in drinking water"
+   ],
+   "a": 0,
+   "e": "Schistosoma haematobium is the strongest risk factor for squamous cell carcinoma of the bladder in endemic areas. Cyclophosphamide-associated risk requires long-term exposure."
+  },
+  {
+   "q": "A patient with suspected bladder cancer undergoes cystoscopy. Which finding would most strongly suggest muscle-invasive disease?",
+   "o": [
+    "Single small tumour <2cm",
+    "Tumour confined to urothelium",
+    "Tumour invading lamina propria",
+    "Tumour invading muscularis propria",
+    "Papillary morphology"
+   ],
+   "a": 3,
+   "e": "Depth of invasion into muscularis propria defines muscle-invasive disease. Tumours confined to lamina propria are classified as non-muscle-invasive."
+  },
+  {
+   "q": "Which urine finding is most characteristic of high-grade bladder cancer?",
+   "o": [
+    "Microscopic haematuria",
+    "Squamous cells",
+    "High-grade atypical cells",
+    "WBC casts",
+    "Mucus threads"
+   ],
+   "a": 2,
+   "e": "Urine cytology detecting high-grade atypical cells strongly suggests carcinoma. Microscopic haematuria is non-specific. Squamous cells indicate contamination."
+  },
+  {
+   "q": "A patient with bladder cancer presents with bilateral hydronephrosis. What is the most likely mechanism?",
+   "o": [
+    "Renal parenchymal disease",
+    "Ureteric obstruction by tumour",
+    "Neurogenic bladder",
+    "Prostatic hypertrophy",
+    "Glomerulonephritis"
+   ],
+   "a": 1,
+   "e": "Ureteric obstruction by tumour mass leads to bilateral hydronephrosis. This is a surgical emergency requiring urgent decompression."
+  },
+  {
+   "q": "Which staging classification best describes a tumour invading perivesical fat?",
+   "o": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "Cis"
+   ],
+   "a": 2,
+   "e": "T3 invasion of perivesical fat. T1 invades subepithelial connective tissue. T2 invades muscularis propria. Cis is carcinoma in situ (Tis)."
+  },
+  {
+   "q": "A 65-year-old man has painless gross haematuria. Urine cytology is negative. What is the next best step to confirm bladder cancer?",
+   "o": [
+    "Repeat urine cytology",
+    "Cystoscopy with biopsy",
+    "CT urogram alone",
+    "Urine culture",
+    "Renal ultrasound"
+   ],
+   "a": 1,
+   "e": "Cystoscopy with biopsy is the gold standard for diagnosis; cytology can miss low-grade disease and imaging cannot replace tissue confirmation."
+  },
+  {
+   "q": "A 70-year-old man has a 1.5 cm papillary bladder tumour confined to the mucosa on biopsy. What is the most likely category?",
+   "o": [
+    "Muscle-invasive bladder cancer",
+    "Non-muscle-invasive bladder cancer",
+    "Metastatic urothelial carcinoma",
+    "Squamous cell carcinoma of bladder",
+    "Prostatic adenocarcinoma"
+   ],
+   "a": 1,
+   "e": "Tumour confined to mucosa without detrusor invasion is non-muscle-invasive, which accounts for most new bladder cancers; muscle invasion defines a different stage."
+  },
+  {
+   "q": "A patient with non-muscle-invasive bladder cancer completes transurethral resection. Which intravesical agent reduces recurrence?",
+   "o": [
+    "Intravesical bacillus Calmette-Guerin",
+    "Oral cyclophosphamide",
+    "Intravenous cisplatin",
+    "Oral paracetamol",
+    "Topical lignocaine"
+   ],
+   "a": 0,
+   "e": "Intravesical BCG is standard adjuvant therapy after TURBT for suitable NMIBC; systemic chemotherapy and analgesics do not treat the bladder mucosa."
+  },
+  {
+   "q": "A woman treated with cyclophosphamide years ago now presents with haematuria. What complication should be suspected?",
+   "o": [
+    "Radiation cystitis",
+    "Bladder cancer",
+    "Urinary tract infection",
+    "Benign prostatic hyperplasia",
+    "Renal stones"
+   ],
+   "a": 1,
+   "e": "Cyclophosphamide is associated with later bladder malignancy; haematuria in an adult is bladder cancer until proved otherwise."
+  },
+  {
+   "q": "A 60-year-old man has haematuria and a biopsy shows urothelial carcinoma invading the detrusor muscle. What does this change?",
+   "o": [
+    "No change in management",
+    "Staging and need for more aggressive treatment",
+    "Diagnosis of prostate cancer",
+    "Indication for antibiotics only",
+    "Observation without treatment"
+   ],
+   "a": 1,
+   "e": "Detrusor invasion defines muscle-invasive disease, which alters staging and requires more definitive treatment than non-muscle-invasive disease."
+  },
+  {
+   "q": "In a low-resource setting, a man has painless haematuria but cystoscopy is unavailable. What is the most appropriate immediate action?",
+   "o": [
+    "Discharge and reassure",
+    "Refer to a centre with cystoscopy capacity",
+    "Treat empirically with antibiotics",
+    "Start chemotherapy",
+    "Perform only urine dipstick"
+   ],
+   "a": 1,
+   "e": "Painless haematuria requires exclusion of bladder cancer; without local cystoscopy, timely referral is essential rather than observation or empirical treatment."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 65-year-old man presents with painless haematuria. What is the most likely diagnosis and what is the gold-standard investigation?",
+   "marks": 5,
+   "answer": "Most likely diagnosis is urothelial carcinoma of the bladder. Painless haematuria in an adult is bladder cancer until proved otherwise. Gold-standard investigation is cystoscopy with biopsy. Urine cytology supports detection of high-grade disease."
+  },
+  {
+   "q": "Name two occupational chemical carcinogens associated with bladder cancer and explain how indirect-acting carcinogens cause malignancy.",
+   "marks": 5,
+   "answer": "Aromatic amines and polycyclic aromatic hydrocarbons from tobacco smoke. Indirect-acting carcinogens require metabolic activation, usually by cytochrome P450 enzymes, to form DNA-damaging metabolites that initiate carcinogenesis."
+  },
+  {
+   "q": "What proportion of new bladder cancers are non-muscle-invasive and how does depth of invasion guide staging?",
+   "marks": 5,
+   "answer": "About 75% of new cases are non-muscle-invasive bladder cancer. Staging follows depth of invasion into the bladder wall, distinguishing disease confined to the mucosa or lamina propria from muscle-invasive and beyond-bladder disease."
+  },
+  {
+   "q": "A patient treated with cyclophosphamide years ago now has haematuria. What is the association and what follow-up is required?",
+   "marks": 5,
+   "answer": "Cyclophosphamide is associated with bladder cancer years after exposure. Long-term surveillance is required because of delayed urothelial malignancy risk."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss bladder cancer under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Bladder cancer is a malignant tumour of the urothelium, most often urothelial carcinoma. Major causes include tobacco smoke containing polycyclic aromatic hydrocarbons and aromatic amines, occupational exposure to aromatic amines, prior cyclophosphamide treatment, chronic bladder irritation, stones, recurrent infection, schistosomiasis in endemic regions, and family history of prostate, kidney or bladder cancer. **Mechanism (5 marks)** Indirect-acting carcinogens require metabolic activation, usually by cytochrome P450, to form reactive metabolites that damage urothelial DNA. Accumulated mutations drive clonal expansion and malignant transformation. Tumours may remain confined to the mucosa or lamina propria as non-muscle-invasive disease, or invade the detrusor muscle and beyond as muscle-invasive cancer. **Clinical features (5 marks)** The classic feature is painless haematuria in an adult, which is bladder cancer until proved otherwise. Other features include frequency, urgency, dysuria, suprapubic pain, and, in advanced disease, pelvic pain, weight loss, anaemia, and signs of obstruction such as hydronephrosis. **Investigations (5 marks)** Urinalysis confirms haematuria. Urine cytology detects high-grade disease. Cystoscopy with biopsy is the gold-standard investigation and provides histology. Imaging such as ultrasound or CT urography assesses the upper tracts and tumour extent. Staging follows depth of invasion into the bladder wall. **Management (10 marks)** Non-muscle-invasive disease is managed by transurethral resection of bladder tumour, with intravesical therapy selected by risk and surveillance cystoscopy because recurrence is common. Muscle-invasive disease may be treated with radical cystectomy or bladder-preserving approaches combining transurethral resection, chemotherapy and radiotherapy in suitable patients. Systemic chemotherapy is used for advanced or metastatic disease. Long-term follow-up is essential, especially after cyclophosphamide exposure. **Complications (5 marks)** Complications include tumour recurrence and progression from non-muscle-invasive to muscle-invasive disease, urinary obstruction causing hydronephrosis and renal impairment, haemorrhage and anaemia, local invasion into pelvic organs, distant metastasis, and treatment-related morbidity such as urinary diversion issues, sexual dysfunction, and chemotherapy toxicity."
+  }
  ],
  "related": [
-  "Urothelial carcinoma of ureter",
   "Renal cell carcinoma",
-  "Prostate cancer",
-  "Schistosomiasis",
-  "Occupational lung cancer",
-  "Cystitis"
+  "Urothelial carcinoma",
+  "Cystoscopy",
+  "Urine cytology",
+  "Transurethral resection of bladder tumour",
+  "Radical cystectomy",
+  "Intravesical therapy",
+  "Haematuria"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

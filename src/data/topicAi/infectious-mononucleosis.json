@@ -1,109 +1,440 @@
 {
  "medical": true,
+ "clinicalScope": "EBV infection causing acute self-limited illness with fever, sore throat, and lymphadenopathy in adolescents and young adults",
+ "title": "Infectious Mononucleosis",
  "subject": "Microbiology & immunology",
- "summary": "Epstein‑Barr virus causes a self‑limited illness of adolescents with fever, sore throat, lymphadenopathy and atypical lymphocytosis. The disease is immune‑mediated, not directly cytopathic.",
+ "summary": "Infectious mononucleosis is an acute, self-limited disease primarily affecting adolescents and young adults, caused by Epstein-Barr virus (EBV) infection. It classically presents with fever, sore throat, generalized lymphadenopathy, and atypical lymphocytosis.",
  "aka": [
-  "EBV infection",
-  "Glandular fever",
-  "Kissing disease"
+  "Glandular fever"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Epstein-Barr virus (EBV), a herpesvirus"
+  },
+  {
+   "a": "Spread",
+   "b": "Direct oral contact, saliva, 'kissing disease'"
+  },
+  {
+   "a": "Key test",
+   "b": "Heterophile antibody test (Monospot), positive in acute EBV infection"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Symptomatic care, rest, fluids, NSAIDs for fever/pain"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Epstein‑Barr virus (EBV) is a ubiquitous herpesvirus that infects oropharyngeal epithelial cells and B lymphocytes. Primary infection in adolescents produces a classic self‑limited syndrome.",
+   "h": "Definition and classification",
+   "p": "Infectious mononucleosis is an acute, self-limited viral illness characterized by the tetrad of fever, pharyngitis, generalized lymphadenopathy, and atypical lymphocytosis, primarily affecting adolescents and young adults.",
    "b": [
-    "EBV is a double‑stranded DNA virus in the Herpesviridae family.",
-    "Primary infection usually occurs in late childhood in low‑resource settings, often asymptomatic."
+    "EBV is a human herpesvirus (HHV-4) that establishes lifelong latency in B cells",
+    "Classification is clinical; no formal subtypes exist for classic mononucleosis",
+    "Differential includes cytomegalovirus, Toxoplasma, and HIV seroconversion illness",
+    "Symptoms typically resolve in 2-4 weeks, though fatigue may persist",
+    "Splenomegaly occurs in approximately 50% of cases, requiring activity restriction"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "EBV is a large, enveloped virus with a linear DNA genome. It establishes lifelong latency in B cells.",
+   "h": "Epidemiology",
+   "p": "EBV is ubiquitous worldwide; in low-resource settings like East Africa, primary infection often occurs in early childhood and is frequently asymptomatic, while clinical mononucleosis peaks in adolescents and young adults.",
    "b": [
-    "Latency proteins LMP1 and EBNA‑2 drive B‑cell proliferation."
+    "Seroprevalence approaches 90-100% in adult populations in developing regions",
+    "In Kenya and East Africa, childhood exposure is common, delaying clinical disease to later life",
+    "Peak incidence occurs in students and young adults aged 15-24 years",
+    "Transmission is facilitated by overcrowding and close oral contact in communal settings",
+    "Clinical disease incidence is lower in endemic areas due to early asymptomatic infection"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Transmission is mainly via saliva; close contact or kissing spreads the virus. After epithelial entry, EBV infects B cells, leading to clonal expansion and a vigorous CD8+ T‑cell response.",
+   "h": "Aetiology and risk factors",
+   "p": "Infectious mononucleosis is caused by Epstein-Barr virus (EBV) infection, with host immune status and age at primary exposure determining clinical presentation; risk factors facilitate viral transmission.",
    "b": [
-    "Latent infection persists in memory B cells; reactivation is rare."
+    "Primary EBV infection occurs via oropharyngeal epithelial cell infection",
+    "Risk factors include young age in non-endemic areas, student populations, and close contact",
+    "Immunocompromised individuals (e.g., HIV, post-transplant) may develop severe or atypical disease",
+    "Socioeconomic factors influencing childhood exposure affect clinical presentation patterns",
+    "Genetic factors may modulate immune response and disease severity"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Infectious mononucleosis presents with fever, exudative pharyngitis, posterior cervical lymphadenopathy, splenomegaly and atypical lymphocytosis. Complications include splenic rupture and, rarely, hepatitis or encephalitis.",
+   "h": "Pathogenesis: how it develops",
+   "p": "EBV infection initiates in oropharyngeal epithelium, spreads to B lymphocytes, drives B cell proliferation, and elicits a vigorous CD8+ T cell response causing clinical symptoms and atypical lymphocytosis.",
    "b": [
-    "Immune‑mediated symptoms arise from cytotoxic T‑cell attack on infected B cells."
+    "EBV infects oropharyngeal epithelial cells via CD21 receptor",
+    "Virus spreads to B cells in tonsillar and lymphoid tissue",
+    "Infected B cells undergo clonal proliferation and immortalization",
+    "Aggressive CD8+ cytotoxic T cell response destroys infected B cells",
+    "Atypical lymphocytes (Downey cells) appear in peripheral blood film",
+    "Immune-mediated tissue damage causes pharyngitis, lymphadenopathy, and fever"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is confirmed by heterophile antibody (Monospot) test or EBV‑specific serology. Atypical lymphocytes on peripheral smear support the diagnosis.",
+   "h": "Pathology and organ changes",
+   "p": "Infectious mononucleosis is an acute, self-limited disease caused by Epstein-Barr virus (EBV), a herpesvirus. Gross pathology shows enlarged, congested lymph nodes with follicular hyperplasia and splenic enlargement with capsular petechiae. Microscopically, there is lymphocytic infiltration, proliferation of immunoblasts, and atypical mononuclear cells.",
    "b": [
-    "If tests are unavailable, rely on clinical picture and supportive care."
+    "Gross: enlarged lymph nodes with follicular hyperplasia",
+    "Gross: splenomegaly with capsular petechiae",
+    "Microscopic: lymphocytic infiltration in lymphoid tissue",
+    "Microscopic: proliferation of immunoblasts",
+    "Blood film: atypical mononuclear cells (Downey cells)",
+    "Pathology: immune-mediated tissue damage by T cells"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The classic presentation includes fever, sore throat, and generalized lymphadenopathy. A diffuse maculopapular rash may occur, especially if amoxicillin is given. Splenomegaly is common and carries a risk of rupture.",
+   "b": [
+    "Fever and sore throat as presenting symptoms",
+    "Generalized lymphadenopathy (cervical, axillary)",
+    "Splenomegaly present in majority of cases",
+    "Rash if amoxicillin prescribed (avoid antibiotics)",
+    "Conjunctival injection without exudate",
+    "Palatal petechiae may be present"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "History typically reveals subacute onset of symptoms over 1-2 weeks. Examination should focus on looking for lymphadenopathy, assessing spleen size, and checking for rash. Always ask about recent upper respiratory symptoms and contact with adolescents.",
+   "b": [
+    "Subacute onset over 1-2 weeks duration",
+    "Examine for generalized lymphadenopathy",
+    "Palpate spleen (if enlarged avoid abdominal trauma)",
+    "Inspect oropharynx for exudate or petechiae",
+    "Check for rash, especially if amoxicillin given",
+    "Ask about kissing contact or mononucleosis contact"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "The Monospot test detects heterophile antibodies and is positive in 70-80% of cases during the first 2-3 weeks. Blood film shows lymphocytosis with atypical lymphocytes. EBV serology confirms diagnosis with VCA IgM positive in acute infection.",
+   "b": [
+    "Monospot positive in 70-80% during first 2-3 weeks",
+    "EBV VCA IgM positive in acute infection",
+    "Blood film: lymphocytosis with atypical lymphocytes",
+    "Liver function tests may show mild transaminitis",
+    "Atypical lymphocytes are reactive T cells",
+    "Serology needed if Monospot negative early in illness"
    ],
    "t": [
     {
-     "a": "Monospot test",
-     "b": "Detects heterophile antibodies; positive indicates EBV infection. A negative result does not exclude disease in early phase or in children."
+     "a": "Monospot (heterophile antibody test)",
+     "b": "Screens for infectious mononucleosis; positive in 70-80% of cases during first 2-3 weeks of illness"
     },
     {
-     "a": "EBV IgM/IgG serology",
-     "b": "IgM indicates recent infection; IgG seroconversion confirms exposure. Useful when Monospot is negative."
+     "a": "EBV VCA IgM",
+     "b": "Confirms acute EBV infection; appears early in illness"
     },
     {
-     "a": "Peripheral blood smear",
-     "b": "Shows atypical lymphocytes (Downey cells); helps differentiate from other causes of lymphocytosis."
+     "a": "Blood film",
+     "b": "Shows lymphocytosis and atypical lymphocytes (Downey cells)"
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "No antiviral therapy is routinely indicated. Management focuses on supportive care: rest, hydration, antipyretics, and avoidance of contact sports until splenomegaly resolves.",
+   "h": "Differential diagnosis",
+   "p": "Infectious mononucleosis must be distinguished from other causes of fever, sore throat, and lymphadenopathy in young adults. Consider other viral exanthems, streptococcal pharyngitis, and malignancies.",
    "b": [
-    "Avoid NSAIDs that increase bleeding risk in splenic enlargement."
+    "Differentiate from streptococcal pharyngitis by absence of pus and presence of posterior cervical nodes",
+    "Rule out cytomegalovirus infection which causes similar syndrome but often lacks heterophile antibodies",
+    "Exclude acute HIV seroconversion illness with rash and low CD4 count",
+    "Distinguish from rubella with its characteristic postauricular lymphadenopathy and rash",
+    "Separate from Toxoplasma gondii infection in immunocompromised hosts",
+    "Consider lymphoma when lymphadenopathy is massive and persistent beyond 4 weeks"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember that EBV causes a self‑limited disease; heterophile antibodies are the key diagnostic tool. Splenic rupture is a life‑threatening complication; advise patients to avoid contact sports for 4–6 weeks.",
+   "h": "Severity and staging",
+   "p": "Infectious mononucleosis is generally a self-limited illness but can range from mild to severe. Complications arise from organ involvement or secondary issues.",
    "b": [
-    "EBV is associated with Burkitt lymphoma and nasopharyngeal carcinoma in endemic areas."
+    "Mild disease: fever and sore throat resolving in 1-2 weeks without complications",
+    "Moderate: significant lymphadenopathy, splenomegaly, and fatigue lasting 2-6 weeks",
+    "Severe: prolonged fever > 10 days, severe splenomegaly, or airway compromise",
+    "Monitor for splenic rupture especially with contact sports within 4 weeks of onset",
+    "Watch for airway obstruction from massive tonsillar hypertrophy",
+    "Recovery typically complete with lifelong immunity to EBV reinfection"
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management is primarily supportive as infectious mononucleosis is self-limited. Antivirals and steroids are reserved for specific complications.",
+   "b": [
+    "Advise rest and hydration; activity modification if splenomegaly present",
+    "Symptomatic relief with analgesics and antipyretics as needed",
+    "Avoid amoxicillin if rash present as it often causes morbilliform drug eruption",
+    "Corticosteroids considered for severe airway compromise or thrombocytopenia",
+    "Antivirals not routinely recommended; ganciclovir only in severe immunocompromised cases",
+    "Counsel on avoiding contact sports while splenomegaly persists to prevent rupture"
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "No specific antiviral is first-line for typical infectious mononucleosis. Pharmacotherapy addresses symptoms or specific complications rather than the viral infection itself.",
+   "b": [
+    "Acetaminophen or ibuprofen for fever and pain; monitor liver function if hepatomegaly present",
+    "Corticosteroids like prednisone reduce inflammation but not viral replication",
+    "Avoid amoxicillin due to high rate of rash development in EBV infection",
+    "Rash with amoxicillin is morbilliform and resolves upon discontinuation",
+    "Supportive care remains mainstay; no drug shortens illness duration",
+    "Antivirals reserved for severe EBV disease in transplant or HIV patients"
+   ],
+   "t": [
+    {
+     "a": "Heterophile antibody test (Monospot)",
+     "b": "Positive in 70-80% of typical cases; negative in early disease (first week) and in young children; cross-reacts with other infections"
+    },
+    {
+     "a": "EBV-specific serology",
+     "b": "Detects VCA IgM (acute infection), VCA IgG (past infection), and EBNA IgG (remote infection, appears 2-3 months after onset)"
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Infectious mononucleosis is usually self-limited but can cause serious complications requiring urgent care. Awareness of red flags prevents delayed treatment in resource-limited settings.",
+   "b": [
+    "Splenic rupture risk: avoid contact sports while spleen is enlarged",
+    "Airway compromise: severe tonsillar hypertrophy may obstruct breathing",
+    "Hepatitis: jaundice or markedly elevated transaminases indicate liver involvement",
+    "Secondary bacterial infection: watch for purulent tonsillitis or sinusitis",
+    "Neurological: encephalitis presents with altered consciousness or seizures",
+    "Haemolytic anaemia: look for spherocytes or positive Coombs test"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Clinical presentation and severity vary across populations. Special attention is needed in pregnancy, infancy, immunodeficiency and endemic regions.",
+   "b": [
+    "Pregnancy: generally safe but monitor for hepatitis; vertical transmission rare",
+    "Breastfeeding: safe; no need to discontinue feeding",
+    "Newborns and children: infection often asymptomatic; atypical presentation common",
+    "Older people: higher risk of severe hepatitis and complications",
+    "Kidney disease: monitor renal function; EBV can cause interstitial nephritis",
+    "HIV: increased risk of chronic active EBV disease; specialist referral needed"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "No specific vaccine exists; management is supportive. Good hygiene and activity modification reduce transmission and complications. Most patients recover fully.",
+   "b": [
+    "Primary prevention: avoid kissing and sharing utensils during acute phase",
+    "Secondary prevention: symptomatic relief with analgesics and antipyretics",
+    "Tertiary prevention: gradual return to activity after splenic enlargement resolves",
+    "Follow-up: reassess if symptoms persist beyond 4-6 weeks",
+    "Prognosis: excellent; symptoms resolve in 2-4 weeks, fatigue may linger",
+    "No vaccination available; public health education is key strategy"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain (possible splenic rupture), high‑grade fever >7 days, jaundice, confusion, or signs of severe dehydration."
+  "difficulty breathing or swallowing",
+  "severe abdominal pain",
+  "high fever unresponsive to antipyretics",
+  "neck stiffness or confusion"
  ],
  "faq": [
   {
-   "q": "Can EBV be transmitted by sharing utensils?",
-   "a": "Yes, saliva is the main route; sharing utensils can spread the virus, especially in crowded settings."
+   "q": "Is infectious mononucleosis the same as glandular fever?",
+   "a": "Yes, it is the same clinical entity caused by Epstein-Barr virus."
   },
   {
-   "q": "Is there a vaccine for EBV?",
-   "a": "No licensed vaccine is available yet; prevention relies on hygiene and avoiding close contact during outbreaks."
+   "q": "Why is amoxicillin avoided in glandular fever?",
+   "a": "It frequently causes a morbilliform rash, especially if heterophile test is positive."
   },
   {
-   "q": "Why is the Monospot test negative in some cases?",
-   "a": "Early in infection or in young children the heterophile antibodies may not yet be produced; EBV‑specific serology is then required."
+   "q": "Can EBV infection lead to cancer?",
+   "a": "Chronic EBV infection is associated with Burkitt lymphoma and nasopharyngeal carcinoma, especially in immunocompromised patients."
   }
  ],
  "exam": [
-  "A 17‑year‑old presents with fever, sore throat, posterior cervical lymphadenopathy and atypical lymphocytes on smear. Which test would confirm the diagnosis?",
-  "Explain why splenic rupture is a risk in infectious mononucleosis and how you would counsel a patient about activity restrictions.",
-  "Describe the pathogenesis of EBV infection and why the disease is mainly immune‑mediated rather than cytopathic."
+  "What distinguishes infectious mononucleosis from streptococcal pharyngitis — presence of posterior cervical lymphadenopathy, palatal petechiae, and atypical lymphocytes on blood film",
+  "Why is corticosteroid use generally reserved for specific complications — reserved for airway obstruction, severe thrombocytopenia, or hemolytic anemia",
+  "What is the significance of the heterophile antibody test — positive in 70-80% of adolescent cases, negative in young children, confirmatory EBV serology if negative but clinical suspicion high",
+  "How does EBV transmit — direct oral contact via saliva, the reason it is called the 'kissing disease'",
+  "Which splenic complication requires immediate exclusion — splenic rupture, especially with left upper quadrant pain or Kehr's sign",
+  "What oral lesions may be seen — exudative tonsillitis, palatal petechiae, and rarely pseudomembrane formation",
+  "Why is amoxicillin avoided if glandular fever is suspected — high incidence of morbilliform rash when amoxicillin is given during EBV infection",
+  "What laboratory finding suggests EBV infection — lymphocytosis with greater than 10% atypical lymphocytes on peripheral blood smear",
+  "Which abdominal symptom may indicate splenic enlargement — left upper quadrant fullness or pain, often worse with deep inspiration",
+  "What is Kehr's sign and why does it occur — left shoulder pain from diaphragmatic irritation due to splenic capsule distension",
+  "When should a patient with suspected mononucleosis avoid contact sports — until splenomegaly resolves to prevent rupture risk"
  ],
- "related": [
-  "Epstein‑Barr virus",
-  "Herpesviridae",
-  "Lymphadenitis",
-  "Splenic rupture",
-  "Burkitt lymphoma"
+ "mcqs": [
+  {
+   "q": "A 19-year-old presents with fever, sore throat, and generalized lymphadenopathy. Blood film shows >10% atypical lymphocytes. Which single best finding confirms infectious mononucleosis?",
+   "o": [
+    "Positive heterophile antibody test",
+    "Positive EBV-specific IgM",
+    "Positive blood culture for Streptococcus",
+    "Elevated liver enzymes >500 U/L",
+    "Positive throat culture for EBV"
+   ],
+   "a": 0,
+   "e": "The heterophile antibody test (Monospot) is the rapid screening test for EBV-induced mononucleosis. EBV-specific IgM confirms acute infection but is not the standard rapid screen. Blood culture is for bacteria. Liver enzymes may be elevated but are not diagnostic. Throat culture identifies streptococci, not EBV."
+  },
+  {
+   "q": "Which clinical feature most reliably distinguishes infectious mononucleosis from streptococcal pharyngitis in a young adult?",
+   "o": [
+    "Cough and coryza",
+    "Petechial palate without exudate",
+    "Posterior cervical lymphadenopathy",
+    "Splenomegaly on palpation",
+    "Scarlatiniform rash"
+   ],
+   "a": 3,
+   "e": "Splenomegaly is a hallmark physical finding in infectious mononucleosis, present in up to 50% of cases. Cough/coryza suggests viral URI. Petechial palate can occur in both. Posterior cervical nodes are non-specific. Scarlatiniform rash suggests streptococcal infection, not EBV."
+  },
+  {
+   "q": "A student with suspected infectious mononucleosis undergoes liver function testing. Which pattern is most characteristic?",
+   "o": [
+    "Isolated ALT elevation >500 U/L",
+    "AST:ALT ratio >2:1",
+    "Markedly elevated alkaline phosphatase",
+    "Mild to moderate transaminase elevation",
+    "Complete normalization of LFTs"
+   ],
+   "a": 4,
+   "e": "EBV infection commonly causes mild to moderate transaminase elevations due to hepatitis. Isolated >500 U/L or AST:ALT >2:1 suggests other etiologies like viral hepatitis. Alkaline phosphatase is typically normal or mildly elevated in EBV hepatitis."
+  },
+  {
+   "q": "In a resource-limited setting, a patient with fever and lymphadenopathy has a negative Monospot test. What is the most appropriate next step?",
+   "o": [
+    "Empiric antibiotics for 7 days",
+    "EBV-specific serology",
+    "Malaria rapid test",
+    "HIV testing",
+    "Corticosteroid therapy"
+   ],
+   "a": 2,
+   "e": "In low-resource settings, infectious mononucleosis may present heterophil-negatively. Malaria is a common cause of fever and lymphadenopathy and must be excluded. Empiric antibiotics are not indicated without bacterial evidence. HIV testing is important but not the immediate next step."
+  },
+  {
+   "q": "Which investigation finding is most specific for diagnosing EBV-associated hemophagocytic lymphohistiocytosis (HLH) in infectious mononucleosis?",
+   "o": [
+    "Peripheral blood smear showing blasts",
+    "Ferritin >10,000 µg/L",
+    "Peripheral blood smear showing atypical lymphocytes",
+    "Mild thrombocytopenia",
+    "Elevated C-reactive protein"
+   ],
+   "a": 1,
+   "e": "Ferritin >10,000 µg/L is a very high level strongly associated with HLH, a life-threatening complication of EBV infection. Atypical lymphocytes are seen in typical mononucleosis. Peripheral blasts are not typical. Thrombocytopenia and CRP are non-specific."
+  },
+  {
+   "q": "A patient with confirmed infectious mononucleosis develops sudden severe left upper quadrant pain. What is the most likely complication?",
+   "o": [
+    "Splenic rupture",
+    "Myocarditis",
+    "Airway obstruction",
+    "Autoimmune hemolytic anemia",
+    "Hepatic failure"
+   ],
+   "a": 0,
+   "e": "Splenic rupture is the most feared complication of infectious mononucleosis, occurring most commonly with splenomegaly and contact sports. Myocarditis and autoimmune hemolytic anemia are rare. Airway obstruction is uncommon. Hepatic failure is rarely the presenting acute complication."
+  },
+  {
+   "q": "A 19-year-old presents with fever, sore throat, and generalized lymphadenopathy. Which finding is most characteristic of infectious mononucleosis?",
+   "o": [
+    "Presence of >10% atypical lymphocytes on blood film",
+    "Positive heterophile antibody test in first week of illness",
+    "Marked thrombocytopenia",
+    "Purulent exudative tonsillitis with foul breath",
+    "Generalized maculopapular rash sparing the face"
+   ],
+   "a": 0,
+   "e": "Atypical lymphocytes are the hallmark finding on peripheral blood smear in infectious mononucleosis, reflecting the CD8+ T-cell response to EBV-infected B cells. Heterophile antibody is often negative in the first week. Purulent exudate suggests streptococcal pharyngitis. Foul breath suggests anaerobic infection. Facial sparing rash suggests drug reaction."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm infectious mononucleosis in a resource-limited setting where heterophile testing is unavailable?",
+   "o": [
+    "EBV viral capsid IgM serology",
+    "Blood culture for Streptococcus pneumoniae",
+    "Chest X-ray",
+    "Urinalysis for pyuria",
+    "Stool microscopy for ova"
+   ],
+   "a": 0,
+   "e": "EBV-specific IgM anti-viral capsid antibody is the gold standard for diagnosis when heterophile testing is negative or unavailable. Blood culture is for bacteremia. Chest X-ray may show lymphadenopathy but is not diagnostic. Urinalysis and stool microscopy are not relevant to EBV diagnosis."
+  },
+  {
+   "q": "A student with confirmed infectious mononucleosis develops sudden severe left upper quadrant abdominal pain. What is the most likely complication?",
+   "o": [
+    "Spontaneous splenic rupture",
+    "Acute pancreatitis",
+    "Myocarditis",
+    "Interstitial pneumonitis",
+    "Hepatic failure"
+   ],
+   "a": 0,
+   "e": "Splenic rupture is the most feared complication of infectious mononucleosis, occurring most commonly in the second or third week of illness. The spleen is enlarged and fragile. While myocarditis and hepatitis can occur, acute abdominal pain warrants urgent exclusion of rupture."
+  },
+  {
+   "q": "In a patient with infectious mononucleosis, which antiviral agent is recommended for routine use?",
+   "o": [
+    "Acyclovir",
+    "Valganciclovir",
+    "Oseltamivir",
+    "Amantadine",
+    "No antiviral is routinely recommended"
+   ],
+   "a": 4,
+   "e": "No antiviral agent is routinely recommended for infectious mononucleosis. Corticosteroids are reserved for severe complications such as airway obstruction or severe thrombocytopenia. Acyclovir has limited activity against EBV in vivo. Treatment is supportive with rest, hydration, and analgesia."
+  },
+  {
+   "q": "A young adult with infectious mononucleosis is found to have significant hepatomegaly. Which advice regarding activity is most appropriate?",
+   "o": [
+    "Avoid contact sports and heavy lifting for 4 weeks",
+    "Resume normal exercise immediately as symptoms resolve",
+    "Complete bed rest for 14 days",
+    "Avoid all physical activity for 6 months",
+    "Swimming is permitted but running is prohibited"
+   ],
+   "a": 0,
+   "e": "Patients with splenomegaly should avoid contact sports and heavy lifting for approximately 4 weeks to reduce the risk of splenic rupture. The spleen typically regresses over this period. There is no need for complete bed rest or activity restriction beyond 6 weeks in the absence of complications."
+  }
  ],
- "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "saqs": [
+  {
+   "q": "What is the primary cell type that proliferates in response to EBV infection and causes the characteristic blood film findings?",
+   "marks": 5,
+   "answer": "The CD8+ cytotoxic T lymphocytes expand dramatically to destroy EBV‑infected B cells. Their large, irregular nuclei produce the atypical or Downey cells seen on peripheral smear."
+  },
+  {
+   "q": "Describe the typical route of transmission for Epstein‑Barr virus leading to infectious mononucleosis.",
+   "marks": 5,
+   "answer": "EBV is transmitted through saliva; direct oral contact such as sharing utensils, drinking from the same cup, or kissing introduces virus‑laden epithelial cells into the oropharynx, where infection begins."
+  },
+  {
+   "q": "List three common clinical features of infectious mononucleosis in adolescents and young adults.",
+   "marks": 5,
+   "answer": "Fever lasting 5‑10 days, sore throat with tonsillar exudates, and generalized cervical lymphadenopathy are the classic triad; fatigue often persists for weeks."
+  },
+  {
+   "q": "Which laboratory test provides rapid bedside support for the diagnosis of infectious mononucleosis, and what does it detect?",
+   "marks": 5,
+   "answer": "The heterophile antibody (Monospot) test detects IgM antibodies that agglutinate horse or sheep red cells; a positive result supports acute EBV infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathogenesis, clinical presentation, investigations and management of infectious mononucleosis, and discuss its major complications relevant to low‑resource settings.",
+   "marks": 20,
+   "answer": "**Pathogenesis (5 marks)** Epstein‑Barr virus, a gamma‑herpesvirus, infects oropharyngeal epithelial cells then spreads to naïve B lymphocytes in tonsillar tissue. Infected B cells become immortalised and proliferate. A vigorous CD8+ T‑cell response generates atypical lymphocytes and systemic inflammation, producing fever and lymphadenopathy. **Clinical presentation (5 marks)** Adolescents present with fever, sore throat, tonsillar exudates, posterior cervical lymphadenopathy and marked fatigue. Hepatomegaly and splenomegaly occur in up to 50 %; rash may follow amoxicillin. Symptoms are self‑limited over 2‑4 weeks. **Investigations (5 marks)** Full blood count shows lymphocytosis with >10 % atypical lymphocytes. The heterophile antibody (Monospot) test is positive in most adolescents; EBV‑specific VCA‑IgM confirms early infection when Monospot is negative. Liver enzymes may be mildly raised; ultrasound can assess splenic size if rupture is suspected. **Management (3 marks)** Treatment is supportive: adequate hydration, analgesics/antipyretics (paracetamol), and avoidance of contact sports for at least 3‑4 weeks to reduce splenic rupture risk. Counsel patients about prolonged fatigue. **Complications (2 marks)** Splenic rupture is the most serious, requiring urgent surgical assessment. Airway obstruction from tonsillar hypertrophy may need steroids. Rare complications include hemolytic anemia, Guillain‑Barré syndrome and EBV‑associated lymphomas, which are uncommon in low‑resource settings but warrant referral if suspected."
+  }
+ ],
+ "related": [],
+ "kind": "disease",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

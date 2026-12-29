@@ -1,167 +1,453 @@
 {
  "medical": true,
+ "clinicalScope": "Tension pneumothorax is a life-threatening emergency where air accumulates under pressure in the pleural space, shifting mediastinum and compromising circulation.",
  "title": "Tension Pneumothorax",
- "subject": "Medicine",
- "summary": "Tension pneumothorax is a life‑threatening accumulation of air under pressure in the pleural space that shifts mediastinal structures and impairs cardiac output. Diagnosis is clinical; immediate needle decompression saves lives before imaging. In low‑resource settings, rapid bedside assessment and simple equipment are essential.",
+ "subject": "Surgery",
+ "summary": "In plain language: a lung leak creates a one-way valve, trapping air in the chest and pushing the heart and great vessels to the opposite side. Technically: progressive intrapleural pressure rise from a valvular air leak, impairing venous return and causing obstructive shock. This is a clinical diagnosis requiring immediate decompression before imaging.",
  "aka": [
-  "Tension PTX",
-  "Tension pneumothorax"
+  "Tension pneumothorax",
+  "Trapped air emergency"
+ ],
+ "glance": [
+  {
+   "a": "Key sign 1",
+   "b": "Tracheal deviation away from the affected side"
+  },
+  {
+   "a": "Key sign 2",
+   "b": "Distended neck veins (may be absent if patient is hypovolaemic)"
+  },
+  {
+   "a": "Key sign 3",
+   "b": "Hyper-resonant (stony) hemithorax with absent breath sounds"
+  },
+  {
+   "a": "Key sign 4",
+   "b": "Hypotension and tachycardia indicating shock"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A tension pneumothorax occurs when air enters the pleural cavity and cannot escape, creating positive intrathoracic pressure that pushes the mediastinum away and compromises venous return.",
+   "h": "Definition and classification",
+   "p": "Tension pneumothorax is a life-threatening emergency where air accumulates under pressure in the pleural space, shifting mediastinal structures and compromising cardiovascular function. It is a clinical diagnosis; imaging confirms but must not delay treatment.",
    "b": [
-    "Clinical diagnosis: sudden unilateral chest pain, severe dyspnoea, tachycardia, hypotension, distended neck veins, tracheal deviation away from the affected side, hyper‑resonant hemithorax, absent breath sounds."
+    "Air leak acts as a one-way valve, trapping gas in the pleural space",
+    "Progressive rise in intrapleural pressure exceeds atmospheric pressure",
+    "Mediastinum shifts away from the affected side",
+    "Tracheal deviation is a late sign, indicating severe pressure",
+    "Hypotension and tachycardia reflect obstructive shock physiology",
+    "Absent breath sounds over the affected lung zone"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Tension pneumothorax occurs worldwide but is more common in settings involving positive pressure ventilation, trauma, and severe lung disease. In East Africa, trauma and iatrogenic causes from mechanical ventilation are frequent contributors.",
+   "b": [
+    "More common in patients receiving mechanical ventilation",
+    "Trauma (blunt or penetrating) is a frequent precipitating cause",
+    "Higher incidence in resource-poor settings due to delayed presentation",
+    "Peak incidence in young males following thoracic injury",
+    "No reliable population-based data from East Africa",
+    "Can occur spontaneously in patients with underlying lung disease"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The underlying mechanism is a valvular air leak into the pleural space, which may result from lung injury, medical procedures, or underlying pathology. Risk factors include positive pressure ventilation and thoracic trauma.",
+   "b": [
+    "Iatrogenic cause: positive pressure ventilation or central line insertion",
+    "Trauma: rib fractures or penetrating chest injury can create a one-way leak",
+    "Underlying lung disease: COPD, asthma, or cystic fibrosis weaken bronchial walls",
+    "Previous ipsilateral pneumothorax increases recurrence risk",
+    "Smoking is a major risk factor for primary spontaneous cases",
+    "No clear genetic predisposition established for typical cases"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A breach in the visceral pleura allows air to escape from the lung parenchyma into the pleural space. Because the leak acts as a one-way valve, air enters during inspiration but cannot exit, progressively increasing intrapleural pressure. This pressure compresses the lung, shifts the mediastinum, and impairs venous return to the right heart, leading to obstructive shock and cardiovascular collapse if untreated.",
+   "b": [
+    "Visceral pleural breach allows air entry into the pleural cavity",
+    "Valvular mechanism: air enters on inspiration, trapped on expiration",
+    "Progressive intrapleural pressure rise exceeds atmospheric pressure",
+    "Mediastinal shift away from the affected side occurs late",
+    "Reduced ventricular filling causes hypotension and tachycardia",
+    "Cardiovascular collapse ensues if decompression is delayed"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Air enters the pleural space but cannot leave, creating a one-way valve. Pressure rises and collapses the lung on that side.",
+   "b": [
+    "Air enters through a chest wall or lung tear and is trapped during expiration.",
+    "Pleural pressure rises above atmospheric pressure on the affected side.",
+    "The ipsilateral lung collapses and the mediastinum shifts away.",
+    "Venous return to the heart falls, causing obstructive shock.",
+    "The affected lung, pleura, heart and great vessels are involved.",
+    "Microscopy shows pleural inflammation and possible fibrin deposition."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "This is a life-threatening emergency causing severe breathing difficulty and circulatory collapse.",
+   "b": [
+    "Severe shortness of breath with rapid breathing and low oxygen levels.",
+    "Fast heart rate, low blood pressure, sweating and altered consciousness.",
+    "Distended neck veins may be present unless the patient is dehydrated.",
+    "Trachea shifts away from the affected side, usually a late sign.",
+    "Affected chest wall is hyper-resonant with absent breath sounds.",
+    "Cyanosis and chest pain may occur as pressure rises."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about trauma, chest procedures or ventilation. Examine quickly and do not delay treatment.",
+   "b": [
+    "Look for recent chest trauma, rib fracture, central line or positive-pressure ventilation.",
+    "Inspect for respiratory distress, sweating, cyanosis and chest asymmetry.",
+    "Palpate for reduced chest movement and subcutaneous air under the skin.",
+    "Percussion is hyper-resonant on the affected side.",
+    "Auscultation reveals absent or markedly reduced breath sounds.",
+    "Check pulse, blood pressure, oxygen saturation and neck vein filling."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tension pneumothorax is diagnosed clinically; treatment must not wait for tests.",
+   "b": [
+    "Do not delay decompression while waiting for imaging in an unstable patient.",
+    "Imaging confirms the diagnosis after the patient is stabilized.",
+    "A chest X-ray may be normal early or in supine trauma patients.",
+    "Ultrasound is rapid and useful when X-ray is unavailable.",
+    "Document vital signs before and after needle decompression.",
+    "Insert a chest drain after immediate needle decompression."
    ],
    "t": [
     {
-     "a": "Physical examination",
-     "b": "Confirms tension physiology; presence of tracheal deviation, hypotension, and absent breath sounds indicates immediate decompression needed."
+     "a": "Chest X-ray",
+     "b": "Shows collapsed lung, absent lung markings, mediastinal shift and flattened diaphragm. Supine films may show a deep sulcus sign."
     },
     {
-     "a": "Chest X‑ray (if available)",
-     "b": "Shows collapsed lung, mediastinal shift, flattened diaphragm; not required before treatment."
+     "a": "Bedside ultrasound",
+     "b": "Shows absent lung sliding and absent lung pulse; may show a lung point in simple pneumothorax."
     },
     {
-     "a": "Point‑of‑care ultrasound",
-     "b": "Demonstrates absent lung sliding and ‘lung point’; useful when X‑ray unavailable but does not delay decompression."
+     "a": "Pulse oximetry",
+     "b": "Shows low oxygen saturation that worsens as the tension increases."
+    },
+    {
+     "a": "ECG",
+     "b": "May show tachycardia and electrical axis shift from mediastinal displacement."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Tension pneumothorax must be distinguished from other causes of sudden breathlessness, chest pain, hypoxia and shock. The key discriminator is tracheal deviation away from the affected side with absent breath sounds and cardiovascular collapse.",
+   "b": [
+    "Massive haemothorax: dull percussion, reduced breath sounds, hypotension; no hyper-resonance or tracheal deviation away from the lesion.",
+    "Cardiac tamponade: muffled heart sounds, raised jugular venous pressure, pulsus paradoxus; lung fields remain clear.",
+    "Severe acute asthma: bilateral wheeze, hyper-resonance, tachycardia; no unilateral absent breath sounds or tracheal shift.",
+    "Pulmonary embolism: sudden pleuritic pain, hypoxia, tachycardia; examination usually lacks unilateral absent breath sounds.",
+    "Myocardial infarction: chest pain with ECG changes and cardiac enzyme rise; no hyper-resonant hemithorax.",
+    "Spontaneous pneumothorax without tension: breathlessness and absent breath sounds, but no hypotension or tracheal deviation."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Tension pneumothorax is binary: present or absent. The severity is judged by hemodynamic impact (stable vs. unstable).",
+   "p": "Tension pneumothorax is a life-threatening emergency because rising pleural pressure impairs venous return and causes obstructive shock. It is staged clinically by the presence of haemodynamic compromise rather than by size alone.",
    "b": [
-    "Unstable: systolic BP <90 mmHg, mental status change, severe tachycardia.",
-    "Stable: normal BP, but severe respiratory distress."
+    "Suspected tension: severe respiratory distress, tachycardia, hypotension, distended neck veins, tracheal deviation away from affected side.",
+    "Immediate decompression is required; do not wait for chest X-ray confirmation.",
+    "Simple pneumothorax: breathlessness and absent breath sounds without shock or tracheal deviation.",
+    "Tension physiology: one-way valve air entry raises intrapleural pressure, collapses the lung and shifts the mediastinum.",
+    "Distended neck veins may be absent if the patient is hypovolaemic from trauma or dehydration.",
+    "Positive pressure ventilation can convert a simple pneumothorax into tension physiology rapidly."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource hospitals the common precipitants are trauma, iatrogenic positive‑pressure ventilation, and spontaneous rupture of blebs in tall young men. Tuberculosis and HIV‑related lung disease can predispose to spontaneous rupture.",
+   "h": "Management, step by step",
+   "p": "Treat tension pneumothorax immediately on clinical suspicion; imaging must not delay decompression. Definitive treatment is insertion of a chest drain after initial needle decompression.",
    "b": [
-    "Blunt or penetrating chest trauma.",
-    "Positive‑pressure ventilation (e.g., CPAP, bag‑mask).",
-    "Spontaneous rupture of subpleural blebs (primary).",
-    "Secondary rupture in diseased lung (TB, necrotising pneumonia, COPD)."
+    "Call for urgent help and give high-flow oxygen while preparing decompression.",
+    "Perform immediate needle decompression with a large-bore cannula in the second intercostal space mid-clavicular line or fourth to fifth intercostal space anterior axillary line.",
+    "A rush of air and clinical improvement confirm correct placement; leave the cannula in place until a drain is inserted.",
+    "Insert a chest drain into the pleural space as definitive treatment and connect to underwater seal drainage.",
+    "Monitor pulse, blood pressure, oxygen saturation, breath sounds and tracheal position after decompression.",
+    "Obtain a chest X-ray after stabilisation to confirm lung re-expansion and drain position."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The onset is hyper‑acute, often within minutes. Patients describe sharp unilateral pleuritic pain and rapidly worsening breathlessness.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug treats the underlying mechanical problem; medicines support oxygenation and circulation while decompression and drainage are arranged. Oxygen is the main supportive drug.",
    "b": [
-    "Sudden unilateral chest pain, often pleuritic.",
-    "Rapidly progressive dyspnoea.",
-    "Tachycardia >100 bpm, hypotension <90 mmHg.",
-    "Distended neck veins, cyanosis, sweating.",
-    "Hyper‑resonant percussion, absent breath sounds on the affected side."
+    "Oxygen: increases alveolar oxygen partial pressure and improves tissue oxygen delivery; absorbed across the alveoli, eliminated by exhalation.",
+    "Adverse effects: oxygen toxicity with prolonged high concentrations; absorption atelectasis possible.",
+    "Contraindications: none in acute life-threatening hypoxia; use target saturation in chronic carbon dioxide retention.",
+    "Interactions: none major in emergency use; monitor saturation continuously.",
+    "Monitoring: pulse oximetry, respiratory rate, level of consciousness and haemodynamic status."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations are adjuncts; treatment must not wait for them.",
-   "t": [
-    {
-     "a": "Needle decompression (2nd intercostal, mid‑clavicular)",
-     "b": "Answers: Is there a tension physiology? Immediate relief confirms diagnosis; air rushes out."
-    },
-    {
-     "a": "Chest drain insertion (tube thoracostomy)",
-     "b": "Answers: Will continued evacuation prevent re‑accumulation? Correct placement restores lung expansion."
-    },
-    {
-     "a": "Portable ultrasound (if device present)",
-     "b": "Answers: Does lung sliding exist? Absence supports pneumothorax; ‘lung point’ confirms."
-    }
+   "h": "Complications and red flags",
+   "p": "Tension pneumothorax is a rapidly fatal clinical emergency caused by a one-way valve effect trapping air in the pleural space, shifting the mediastinum and compromising venous return. Immediate recognition and decompression are required before definitive chest drain insertion.",
+   "b": [
+    "Tracheal deviation away from the affected side indicates large air volume and mediastinal shift.",
+    "Hypotension with tachycardia signals obstructive shock from impaired venous return.",
+    "Distended neck veins may be absent if the patient is hypovolaemic or in cardiac failure.",
+    "Absent breath sounds on the affected side confirm air entry disruption.",
+    "Cyanosis indicates severe hypoxia from ventilation-perfusion mismatch.",
+    "Cardiac arrest can occur rapidly if decompression is delayed."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "If untreated, mediastinal shift leads to cardiac tamponade‑like physiology and arrest.",
+   "h": "Special groups",
+   "p": "Special populations require modified assessment and management to address baseline physiological differences and risk factors.",
    "b": [
-    "Progressive hypotension despite fluids.",
-    "Cardiac arrest.",
-    "Re‑expansion pulmonary oedema after rapid drainage."
+    "Pregnancy: Uterine pressure elevates diaphragms, reducing functional residual capacity and increasing hypoxia risk.",
+    "Breastfeeding: No contraindication to emergency needle decompression or chest drain; mask the infant if possible.",
+    "Newborns and children: Smaller chest size makes tension physiology develop faster; use age-appropriate cannula size.",
+    "Older people: Reduced chest wall compliance and comorbidities like COPD increase baseline risk and mask typical signs.",
+    "Kidney disease: Fluid overload may coexist, making neck vein distension a less reliable sign of tension.",
+    "HIV: Immunosuppression increases risk of opportunistic lung infections that can mimic or complicate pneumothorax."
    ]
   },
   {
-   "h": "Management",
-   "p": "Immediate needle decompression followed by chest tube placement; supportive measures address hypoxia and hypotension.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention focuses on reducing iatrogenic triggers and managing underlying lung disease; prognosis is excellent if treated before cardiac arrest.",
    "b": [
-    "Needle thoracostomy: large‑bore (14‑16 G) cannula, 2nd intercostal space mid‑clavicular line or 4th–5th intercostal space anterior axillary line.",
-    "Chest tube (28–32 Fr) inserted in 5th intercostal space mid‑axillary line, connected to underwater seal.",
-    "High‑flow oxygen to improve alveolar oxygenation.",
-    "IV crystalloid bolus for hypotension; consider vasopressor if unresponsive.",
-    "Treat underlying cause: stop positive‑pressure ventilation, manage TB or infection after stabilization."
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "After chest‑tube removal, monitor for recurrent air leak and ensure lung re‑expansion on repeat exam or ultrasound.",
-   "b": [
-    "Chest‑tube removal when air leak stops and lung fully expands.",
-    "Observe for at least 24 h for recurrence.",
-    "Educate patients on avoiding high‑altitude diving or barotrauma after recovery."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Conditions that also cause unilateral hyper‑resonance and absent breath sounds.",
-   "b": [
-    "Large pleural effusion (produces dullness, not hyper‑resonance).",
-    "Simple pneumothorax (no mediastinal shift, hemodynamics stable).",
-    "Pulmonary embolism (dyspnoea but no unilateral chest findings)."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain bedside signs may be absent early, leading to false reassurance.",
-   "b": [
-    "Tracheal deviation may be late; absence does not exclude tension.",
-    "Chest X‑ray may be unavailable or delayed; reliance on clinical picture is essential."
+    "Primary prevention: Avoid unnecessary positive pressure ventilation in at-risk patients and use prophylactic chest sealing after trauma.",
+    "Secondary prevention: Early recognition of breathlessness and hypoxia in high-risk groups (COPD, trauma) to intervene before tension develops.",
+    "Tertiary prevention: Smoking cessation and pulmonary rehabilitation reduce recurrence risk in chronic lung disease.",
+    "Vaccination: Influenza and pneumococcal vaccines prevent infections that may lead to spontaneous pneumothorax.",
+    "Follow-up: Outpatient chest X-ray after drain removal confirms lung re-expansion and rules in/out persistent air leak.",
+    "Prognosis: Full lung re-expansion expected with treatment; recurrence risk is 10-50% without addressing the underlying bleb or disease."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden collapse, loss of consciousness, or cardiac arrest.",
-  "Persistent hypotension despite fluids.",
-  "Failure of needle decompression to improve signs."
+  "Severe breathlessness with cyanosis",
+  "Hypotension not responding to fluids",
+  "Trachea pulled away from the affected side",
+  "Distended neck veins with absent breath sounds"
  ],
  "faq": [
   {
-   "q": "Why can I wait for an X‑ray?",
-   "a": "Because tension pneumothorax kills within minutes; clinical signs alone justify immediate decompression."
+   "q": "What is the immediate action for suspected tension pneumothorax?",
+   "a": "Perform immediate needle decompression followed by chest drain insertion."
   },
   {
-   "q": "What if I cannot find the 2nd intercostal space?",
-   "a": "The 4th–5th intercostal space at the anterior axillary line is an acceptable alternative."
+   "q": "Can tension pneumothorax occur without tracheal deviation?",
+   "a": "Yes, tracheal deviation is a late sign; hypotension and hypoxia may precede it."
   },
   {
-   "q": "Can a chest tube be placed without imaging?",
-   "a": "Yes, after successful needle decompression; use anatomical landmarks and confirm placement clinically."
+   "q": "Why is high-flow oxygen given?",
+   "a": "To correct hypoxia while preparing for definitive decompression."
   }
  ],
  "exam": [
-  "What is the first life‑saving step in a patient with sudden unilateral chest pain, hypotension and absent breath sounds? — Immediate needle thoracostomy before any imaging.",
-  "How does tension pneumothorax differ from a simple pneumothorax on examination? — Tension shows mediastinal shift, hypotension, distended neck veins; simple does not cause hemodynamic compromise.",
-  "Why is tracheal deviation considered a late sign? — The pressure must be sufficient to move the mediastinum; early tension may already be fatal without deviation.",
-  "Which anatomical landmark is preferred for needle decompression in a resource‑limited setting and why? — 2nd intercostal space mid‑clavicular line; it is easily palpable and avoids major vessels.",
-  "A patient on bag‑mask ventilation becomes hypotensive and tachycardic; what should you suspect and do? — Suspect iatrogenic tension pneumothorax; perform immediate needle decompression.",
-  "What complications should you monitor for after chest‑tube insertion? — Re‑expansion pulmonary oedema, infection at insertion site, persistent air leak.",
-  "Why is a large‑bore cannula recommended over a small‑gauge needle? — Larger bore allows rapid escape of pressurised air, preventing ongoing tension.",
-  "In a patient with known pulmonary TB who develops sudden dyspnoea, what extra cause should you consider? — Secondary spontaneous tension pneumothorax from cavitary rupture."
+  "What is the immediate management — needle decompression then chest drain?",
+  "How does tension pneumothorax differ from simple pneumothorax — clinical signs and rapid deterioration?",
+  "Why is chest drain avoided in massive hemothorax — risk of exsanguination?",
+  "What sign indicates tracheal deviation away from the affected side — tension pneumothorax?",
+  "Why is positive pressure ventilation a risk factor — one-way valve mechanism?",
+  "What is the anatomical site for needle decompression — 2nd intercostal space mid-clavicular line?",
+  "How does obstructive shock manifest — tachycardia, hypotension, distended neck veins?",
+  "What chest X-ray finding suggests tension — mediastinal shift and lung collapse?",
+  "Why are neck veins distended — impaired venous return from increased intrapleural pressure?",
+  "What is the definitive treatment after needle decompression — chest drain insertion?",
+  "When should urgent surgical review occur — failure to improve after initial decompression"
+ ],
+ "mcqs": [
+  {
+   "q": "A trauma patient on positive pressure ventilation develops severe breathlessness, tachycardia, hypotension, sweating, absent breath sounds on the right, hyper-resonance on the right, and tracheal deviation to the left. What is the mechanism of this condition?",
+   "o": [
+    "Air enters the pleural space but cannot leave, causing progressive intrapleural pressure",
+    "Pleural fluid accumulates and compresses the lung",
+    "A pulmonary embolus blocks right ventricular outflow",
+    "The diaphragm flattens from chronic hyperinflation",
+    "A rib fracture causes pain and splinting"
+   ],
+   "a": 0,
+   "e": "Correct: air enters on inspiration and is trapped on expiration, creating a one-way valve that raises intrapleural pressure, impairs venous return, and causes obstructive shock. Distractors describe pleural effusion, pulmonary embolism, chronic hyperinflation, and rib fracture pain, none of which explain the one-way valve physiology."
+  },
+  {
+   "q": "A patient with suspected tension pneumothorax has severe respiratory distress and hypotension. What is the most appropriate immediate action?",
+   "o": [
+    "Perform immediate needle decompression without waiting for imaging",
+    "Obtain a chest X-ray to confirm the diagnosis",
+    "Insert a central venous line for fluid resuscitation",
+    "Administer high-dose bronchodilators by nebuliser",
+    "Request an urgent CT scan of the chest"
+   ],
+   "a": 0,
+   "e": "Correct: tension pneumothorax is a clinical diagnosis and treatment must not be delayed for imaging. Chest X-ray, central line, bronchodilators, and CT all delay life-saving decompression."
+  },
+  {
+   "q": "Which examination finding is most characteristic of tension pneumothorax?",
+   "o": [
+    "Absent breath sounds with hyper-resonance on the affected side",
+    "Bronchial breath sounds with crackles over the affected side",
+    "A pleural friction rub over the affected side",
+    "Widespread wheeze with prolonged expiration",
+    "Reduced chest expansion with normal breath sounds"
+   ],
+   "a": 0,
+   "e": "Correct: air in the pleural space collapses the lung, so breath sounds are absent and the hyperinflated hemithorax is hyper-resonant. Bronchial breath sounds suggest consolidation, crackles suggest fluid or infection, a friction rub suggests pleurisy, and wheeze suggests airway obstruction."
+  },
+  {
+   "q": "A patient has tachycardia, hypotension, distended neck veins, and tracheal deviation away from the injured side after chest trauma. What does this combination indicate?",
+   "o": [
+    "Tension pneumothorax causing obstructive shock",
+    "Simple pneumothorax without haemodynamic compromise",
+    "Massive haemothorax with mediastinal shift to the same side",
+    "Cardiac tamponade with equal neck vein distension",
+    "Pulmonary contusion with hypoxia only"
+   ],
+   "a": 0,
+   "e": "Correct: tracheal deviation away from the affected side with hypotension and raised venous pressure indicates tension pneumothorax. Simple pneumothorax lacks shock, haemothorax shifts mediastinum toward the affected side, tamponade does not cause unilateral tracheal deviation, and contusion does not explain the full picture."
+  },
+  {
+   "q": "Which chest X-ray finding supports tension pneumothorax?",
+   "o": [
+    "Mediastinal shift away from the affected side with lung collapse",
+    "Mediastinal shift toward the affected side with lung collapse",
+    "Blunting of the costophrenic angle with a meniscus",
+    "Diffuse bilateral infiltrates with air bronchograms",
+    "Normal chest X-ray despite clinical findings"
+   ],
+   "a": 0,
+   "e": "Correct: rising intrapleural pressure pushes the mediastinum away from the affected side and collapses the ipsilateral lung. Shift toward the affected side suggests volume loss, blunting suggests pleural effusion, infiltrates suggest pneumonia or oedema, and a normal film does not exclude tension clinically."
+  },
+  {
+   "q": "Why is distended neck veins sometimes absent in tension pneumothorax?",
+   "o": [
+    "Concurrent hypovolaemia can mask venous distension",
+    "Neck veins are always distended in tension pneumothorax",
+    "Distended neck veins occur only in cardiac tamponade",
+    "Hypotension prevents jugular venous pressure from rising",
+    "Dehydration lowers intrathoracic pressure directly"
+   ],
+   "a": 0,
+   "e": "Correct: tension pneumothorax impedes venous return, but if the patient is also hypovolaemic from trauma, neck veins may not appear distended. The other options are incorrect because neck veins are not always visible, tamponade is not the only cause, hypotension does not prevent raised pressure, and dehydration does not directly lower intrathoracic pressure."
+  },
+  {
+   "q": "A 28‑year‑old man on mechanical ventilation develops sudden hypotension, tachycardia, and a loud, hyper‑resonant left chest. What is the first definitive treatment?",
+   "o": [
+    "Insert a 14‑G chest tube on the left side",
+    "Give intravenous crystalloids",
+    "Perform a bedside ultrasound",
+    "Insert a large‑bore needle in the left 2nd intercostal space",
+    "Administer a beta‑blocker"
+   ],
+   "a": 3,
+   "e": "Immediate needle decompression in the 2nd intercostal space is required to relieve the one‑way valve and restore venous return. Chest tube insertion is definitive but follows decompression. The other options do not address the life‑threatening pressure build‑up."
+  },
+  {
+   "q": "Which of the following is NOT a typical sign of tension pneumothorax?",
+   "o": [
+    "Tracheal deviation away from the affected side",
+    "Distended neck veins",
+    "Hyper‑resonance on percussion",
+    "Absent breath sounds on the affected side",
+    "Low‑volume, high‑frequency breath sounds"
+   ],
+   "a": 4,
+   "e": "Low‑volume, high‑frequency breath sounds are not characteristic; the other findings are classic for tension pneumothorax."
+  },
+  {
+   "q": "A trauma patient with a suspected tension pneumothorax is in a low‑resource setting. After needle decompression, what is the next step if a chest drain cannot be inserted immediately?",
+   "o": [
+    "Re‑insert the needle in the opposite hemithorax",
+    "Apply a tight chest bandage",
+    "Continue ventilatory support and monitor",
+    "Insert a small‑bore catheter",
+    "Administer high‑dose steroids"
+   ],
+   "a": 2,
+   "e": "After decompression, the patient must be closely monitored while arranging definitive drainage. The other options are inappropriate or ineffective."
+  },
+  {
+   "q": "Which complication is most likely if a tension pneumothorax is left untreated?",
+   "o": [
+    "Pulmonary embolism",
+    "Cardiac tamponade",
+    "Obstructive shock",
+    "Septic shock",
+    "Pulmonary hypertension"
+   ],
+   "a": 2,
+   "e": "Untreated tension pneumothorax causes obstructive shock due to impaired venous return. The other conditions are unrelated to the pressure build‑up."
+  },
+  {
+   "q": "In a pregnant woman with a tension pneumothorax, the needle decompression should be performed at which intercostal space?",
+   "o": [
+    "4th intercostal space, mid‑axillary line",
+    "2nd intercostal space, mid‑clavicular line",
+    "5th intercostal space, anterior axillary line",
+    "1st intercostal space, mid‑clavicular line",
+    "3rd intercostal space, mid‑clavicular line"
+   ],
+   "a": 1,
+   "e": "The standard site is the 2nd intercostal space, mid‑clavicular line, which is safe in pregnancy. The other sites are less effective or risk injury."
+  },
+  {
+   "q": "After needle decompression of a tension pneumothorax, which of the following is the most appropriate next step in a resource‑limited setting?",
+   "o": [
+    "Insert a 12‑G chest tube in the 4th intercostal space",
+    "Apply a suction drain",
+    "Perform a CT scan",
+    "Give intravenous antibiotics",
+    "Insert a small‑bore catheter"
+   ],
+   "a": 0,
+   "e": "A 12‑G chest tube in the 4th intercostal space is the definitive drainage method when available. The other options do not provide definitive decompression."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four immediate clinical features of tension pneumothorax.",
+   "marks": 5,
+   "answer": "Severe respiratory distress, tachycardia, hypotension, and tracheal deviation away from the affected side."
+  },
+  {
+   "q": "Describe the mechanism causing obstructive shock in tension pneumothorax.",
+   "marks": 5,
+   "answer": "A one-way valve effect creates progressive intrapleural pressure, compressing the lung and mediastinum, which impairs venous return to the heart."
+  },
+  {
+   "q": "Identify the anatomical site for immediate needle decompression in tension pneumothorax.",
+   "marks": 5,
+   "answer": "Second intercostal space at the mid-clavicular line or the fourth/fifth intercostal space at the anterior axillary line."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Pathophysiology, clinical features, and emergency management of tension pneumothorax.",
+   "marks": 20,
+   "answer": "Pathophysiology: Tension pneumothorax occurs when a one-way valve mechanism allows air to enter the pleural space during inspiration but prevents its exit during expiration. Progressive air accumulation increases intrapleural pressure, causing lung collapse and mediastinal shift. This compresses the vena cava and right atrium, impairing venous return and leading to obstructive shock. Clinical features: Patients present with severe respiratory distress, tachycardia, and hypotension. Distended neck veins may be present but can be absent if the patient is hypovolaemic. Tracheal deviation is a late sign, shifting away from the affected side. Hyper-resonance and absent breath sounds are typically found on the affected side. Investigations and management: Diagnosis is primarily clinical; do not delay treatment for imaging. Immediate needle decompression using a large-bore cannula at the 2nd intercostal space mid-clavicular line or 4th-5th intercostal space anterior axillary line relieves pressure. This is followed by insertion of a chest drain with underwater seal. X-ray confirms resolution but treatment must not wait for results. Complications: If untreated, tension pneumothorax progresses to cardiac arrest. Recurrence is common without definitive management such as surgical repair or pleurodesis."
+  }
  ],
  "related": [
-  "Simple (spontaneous) pneumothorax",
-  "Pleural effusion",
-  "Pulmonary embolism",
-  "Acute respiratory distress syndrome",
-  "Chest trauma",
-  "Positive‑pressure ventilation complications"
+  "Pneumothorax",
+  "Trauma",
+  "Mechanical ventilation",
+  "Chest drain insertion",
+  "Obstructive shock",
+  "Resuscitation",
+  "Airway management",
+  "Critical care"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-01",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

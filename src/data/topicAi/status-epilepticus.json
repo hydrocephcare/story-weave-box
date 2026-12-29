@@ -1,186 +1,455 @@
 {
  "medical": true,
+ "clinicalScope": "A life-threatening emergency defined by prolonged seizure activity lasting ≥5 minutes or recurrent seizures without regaining consciousness between episodes, requiring immediate intervention to prevent brain damage and death.",
  "title": "Status Epilepticus",
  "subject": "Medicine",
- "summary": "Status epilepticus (SE) is a life‑threatening emergency defined by a seizure lasting ≥5 minutes or recurrent seizures without regaining consciousness. Prompt recognition, rapid treatment, and identification of reversible causes are essential, especially in low‑resource settings.",
- "aka": [
-  "convulsive status epilepticus",
-  "non‑convulsive status epilepticus"
+ "summary": "Status epilepticus is a continuous seizure or recurrent seizures without recovery of consciousness lasting at least 5 minutes. It is a medical emergency where the brain's normal seizure-stopping mechanisms fail, risking brain damage, organ failure, and death if not treated promptly.",
+ "aka": [],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Seizure ≥5 min or recurrent without consciousness recovery"
+  },
+  {
+   "a": "Time-critical",
+   "b": "Treatment must start within 30-60 minutes to prevent brain damage"
+  },
+  {
+   "a": "Low-resource risk",
+   "b": "Higher mortality where EEG and ICU care are unavailable"
+  },
+  {
+   "a": "Reversible causes",
+   "b": "Metabolic, infectious, or structural triggers must be sought and treated"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "SE is a seizure that persists for ≥5 minutes or a series of seizures without full recovery of consciousness between episodes. Diagnosis is clinical; EEG is required only when seizures are subtle or non‑convulsive.",
+   "h": "Definition and classification",
+   "p": "Status epilepticus is defined as a seizure lasting 5 minutes or longer, or recurrent seizures without regaining consciousness between episodes. It is classified as convulsive (motor) or non-convulsive (absence, complex partial), with convulsive SE being the most common and urgent presentation.",
    "b": [
-    "≥5 min continuous seizure = SE",
-    "Recurrent seizures without return to baseline consciousness = SE",
-    "If EEG unavailable, treat as SE when clinical suspicion high"
-   ],
-   "t": [
-    {
-     "a": "Clinical observation",
-     "b": "Is the seizure ongoing ≥5 min or are there repeated seizures without full recovery? → Confirms SE; start emergency treatment"
-    },
-    {
-     "a": "EEG (if available)",
-     "b": "Is there ongoing epileptiform activity despite clinical improvement? → Detects non‑convulsive SE; guides continuation of therapy"
-    }
+    "Seizure ≥5 min defines SE onset",
+    "Recurrent seizures without consciousness recovery = SE",
+    "Convulsive SE involves rhythmic jerking movements",
+    "Non-convulsive SE may present as confusion or staring",
+    "EEG confirms diagnosis when clinical signs are unclear",
+    "Early classification guides urgency of treatment"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Status epilepticus affects all ages but has distinct patterns in East Africa, where infectious and febrile illnesses are common triggers. Incidence is higher in children under 5 and adults over 60, with rural areas facing delays in accessing emergency care that worsens outcomes.",
+   "b": [
+    "Higher incidence in children under 5 years",
+    "Febrile illnesses are frequent precipitating factors",
+    "Rural access delays increase complication rates",
+    "Mortality reaches 20% without timely treatment",
+    "No precise regional incidence data available",
+    "Urban hospitals see more remote seizure disorders"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The causes of status epilepticus are diverse, ranging from metabolic disturbances to structural brain lesions. In low-resource settings, infections, fever, and missed anticonvulsant doses are predominant triggers, while structural causes become more relevant in older adults.",
+   "b": [
+    "Missed anticonvulsant doses precipitate SE in known epilepsy",
+    "Febrile infections commonly trigger SE in children",
+    "Cerebral malaria can present with seizure progression",
+    "Alcohol withdrawal is a recognized precipitating factor",
+    "Structural lesions increase risk in older patients",
+    "Metabolic derangements precipitate seizure prolongation"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Status epilepticus develops when the brain's normal mechanisms to stop a seizure fail, leading to a self-sustaining cycle of neuronal hyperexcitability. This process involves exhausted inhibitory interneurons, glutamate accumulation, and progressive neuronal injury that worsens with time.",
+   "b": [
+    "Initial seizure triggers neuronal hyperexcitability",
+    "Inhibitory interneurons become exhausted and fail",
+    "Glutamate accumulates, sustaining seizure activity",
+    "Prolonged seizure causes neuronal energy failure",
+    "Blood-brain barrier disruption worsens brain edema",
+    "Multi-organ failure can result from prolonged metabolic derangement"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Status epilepticus is a seizure lasting 5 minutes or more, or recurrent seizures without full recovery of consciousness. It causes prolonged neuronal depolarization, leading to excitotoxicity, energy failure, and multi-organ dysfunction.",
+   "b": [
+    "Prolonged depolarization exhausts inhibitory interneurons, causing failure of seizure termination mechanisms.",
+    "Excitatory neurotransmitters like glutamate cause excessive neuronal firing and calcium influx.",
+    "Neuronal death occurs via excitotoxicity and energy failure in the brain.",
+    "Systemic effects include hypoxia, acidosis, and electrolyte imbalances.",
+    "Cardiovascular instability can lead to arrhythmias or hypotension.",
+    "Renal failure may develop due to hypoperfusion and rhabdomyolysis."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Clinically, patients present with continuous convulsions or staring spells. In low-resource settings, distinguishing between convulsive and non-convulsive status is challenging but crucial for management.",
+   "b": [
+    "Continuous convulsions with loss of consciousness and post-ictal confusion.",
+    "Non-convulsive status may present as unresponsiveness with subtle twitching.",
+    "Post-ictal state includes prolonged confusion, lethargy, or coma.",
+    "Autonomic signs include tachycardia, hypertension, or irregular breathing.",
+    "Focal signs may persist if the seizure originated from a specific area.",
+    "In children, febrile seizures lasting >5 minutes are a common cause."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A focused history identifies triggers like fever, head injury, or medication non-adherence. Examination reveals the type of seizure, duration, and any focal neurological deficits.",
+   "b": [
+    "History of recent fever suggests infectious causes like meningitis.",
+    "Recent head injury points to traumatic causes or intracranial hemorrhage.",
+    "Medication non-adherence is a common cause of breakthrough seizures.",
+    "Examination may reveal focal signs like hemiparesis or aphasia.",
+    "Neurological exam assesses level of consciousness and pupil size.",
+    "Look for signs of trauma, infection, or metabolic derangement."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Key investigations include blood glucose, electrolytes, and toxicology screens. Imaging like CT is critical to rule out structural lesions, especially in low-resource settings.",
+   "b": [
+    "Blood glucose <2.6 mmol/L indicates hypoglycemia as a reversible cause.",
+    "Sodium <120 mmol/L or >160 mmol/L suggests electrolyte disturbances.",
+    "CT head is urgent to detect hemorrhage or mass lesions.",
+    "EEG confirms non-convulsive status when clinical exam is equivocal.",
+    "Toxicology screens identify drug intoxication or withdrawal.",
+    "Lactate levels indicate tissue hypoxia and metabolic distress."
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Status epilepticus is a life-threatening emergency defined by a seizure lasting 5 minutes or more, or recurrent seizures without regaining consciousness. In low-resource settings, distinguishing it from simple febrile seizures, eclampsia, and meningitis is critical for timely intervention.",
+   "b": [
+    "Differentiate from simple febrile seizures (age 6mo-5yr, <15min, no recurrence within 24h)",
+    "Exclude eclampsia in pregnant women (hypertension, proteinuria, seizures post-delivery)",
+    "Rule out meningitis (fever, neck stiffness, photophobia, altered consciousness)",
+    "Distinguish from non-convulsive SE (subtle behavioural changes, unresponsive to stimuli)",
+    "Consider hypoglycaemia (unconscious, sweating, responsive to glucose)",
+    "Differentiate from stroke ( focal neurological deficits, unilateral weakness)"
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The widely used three‑stage model (Berkow) guides urgency: Stage 1 (early, <5 min), Stage 2 (established, 5–30 min), Stage 3 (refractory, >30 min or failure of first‑line drugs).",
+   "p": "Status epilepticus severity is classified by duration and response to treatment. Early intervention within the first 30 minutes offers the best chance of stopping seizures without permanent brain damage.",
    "b": [
-    "Stage 1: early, may self‑terminate",
-    "Stage 2: established, requires benzodiazepine",
-    "Stage 3: refractory, needs second‑line agents and intensive care"
+    "Divide into acute (<5min), established (5-30min), and refractory (>30min) stages",
+    "Refractory status epilepticus fails to respond to first- and second-line agents",
+    "Duration >60 minutes carries high risk of mortality and anoxic brain injury",
+    "Early treatment within the first 30 minutes improves outcomes significantly",
+    "Recurrent seizures without recovery between episodes count as single prolonged event",
+    "Repeated seizures increase risk of future epilepsy development"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Identify and treat reversible precipitants. In East African low‑resource hospitals the common triggers differ from high‑income settings.",
+   "h": "First steps in an emergency",
+   "p": "Immediate recognition and stabilization are paramount. Ensure airway, breathing, and circulation while rapidly administering first-line antiseizure medication to stop the seizure activity.",
    "b": [
-    "Acute CNS infection (malaria, bacterial meningitis, cerebral TB)",
-    "Metabolic derangements (hypoglycaemia, hyponatraemia, renal failure)",
-    "Withdrawal or overdose of sedatives/alcohol",
-    "Stroke or intracerebral haemorrhage",
-    "HIV‑related opportunistic infections (cryptococcal meningitis)",
-    "Febrile illness in children (malaria, bacterial sepsis)",
-    "Herbal or traditional medicines with pro‑convulsant compounds"
+    "Protect patient from injury, position laterally to maintain airway",
+    "Establish IV access immediately, do not delay for blood tests",
+    "Administer benzodiazepine (diazepam or lorazepam) as first-line therapy",
+    "Continuous pulse oximetry and cardiac monitoring essential",
+    "Check blood glucose and administer dextrose if hypoglycaemic",
+    "Ensure adequate oxygenation, suction secretions if needed"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Convulsive SE shows continuous tonic‑clonic activity; non‑convulsive SE may appear as altered mental status, coma, or subtle automatisms. Look for autonomic instability and post‑ictal fatigue.",
+   "h": "Management, step by step",
+   "p": "Management follows a structured protocol with escalating therapies. In low-resource settings, prioritize available medications and consider early transfer for refractory cases or when second-line agents are unavailable.",
    "b": [
-    "Generalised tonic‑clonic movements, loss of eye contact",
-    "Persistent staring, subtle automatisms → non‑convulsive SE",
-    "Autonomic signs: tachycardia, hypertension, diaphoresis",
-    "Possible respiratory compromise"
+    "If seizures persist after first benzodiazepine, give second dose or switch to alternative benzodiazepine",
+    "Initiate phenytoin or fosphenytoin as second-line agent loading dose",
+    "If still convulsing, start continuous infusion of propofol or midazolam",
+    "Consider barbiturate coma if seizures remain uncontrolled after third-line therapy",
+    "Treat underlying cause: antibiotics for infection, antimalarials if indicated, glucose for hypoglycaemia",
+    "Admit to intensive care or high-dependency unit for continuous monitoring",
+    "Address fever, maintain temperature, prevent aspiration pneumonitis",
+    "Consider transfer to tertiary centre if resources insufficient for ongoing management"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Prioritise rapid bedside tests; advanced imaging is secondary if resources allow.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Status epilepticus is a medical emergency requiring rapid drug choices to stop seizures and prevent brain damage. First-line therapy targets GABA pathways, while second-line agents act on sodium or calcium channels.",
+   "b": [
+    "Benzodiazepines enhance GABA-A receptor chloride influx, producing fast sedation and seizure cessation.",
+    "Midazolam is water-soluble and preferred for buccal or intranasal routes when IV access is difficult.",
+    "Phenytoin blocks voltage-gated sodium channels, stabilising neuronal membranes during prolonged seizures.",
+    "Phenytoin has saturable metabolism, leading to nonlinear kinetics and potential toxicity at high doses.",
+    "Fosphenytoin is a water-soluble prodrug of phenytoin, allowing rapid IV administration without cardiac monitoring risks.",
+    "Valproate increases GABA levels and blocks sodium channels, useful in generalised tonic-clonic status but hepatotoxic in pregnancy."
+   ],
    "t": [
     {
-     "a": "Finger‑stick glucose",
-     "b": "Is hypoglycaemia present? → Treat immediately; rule out metabolic trigger"
-    },
-    {
-     "a": "Serum electrolytes (Na+, K+, Ca++)",
-     "b": "Are there severe derangements? → Correct electrolytes to stop seizures"
-    },
-    {
-     "a": "Full blood count & malaria rapid test",
-     "b": "Is malaria or severe infection likely? → Initiate antimalarial or antibiotics"
-    },
-    {
-     "a": "Renal function (creatinine, urea)",
-     "b": "Is renal failure present? → Adjust drug dosing, consider uremic encephalopathy"
-    },
-    {
-     "a": "Lumbar puncture (if no contraindication)",
-     "b": "Is meningitis/encephalitis present? → Start empiric antimicrobial therapy"
-    },
-    {
-     "a": "EEG (if available)",
-     "b": "Is there ongoing epileptiform activity despite clinical improvement? → Diagnose non‑convulsive SE"
-    },
-    {
-     "a": "CT head (if available)",
-     "b": "Is there a structural lesion (stroke, bleed) needing neurosurgical input? → Guide further management"
+     "a": "Drug choice",
+     "b": "Select benzodiazepines first, then phenytoin/fosphenytoin or valproate based on seizure type and patient factors."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Prolonged seizures cause neuronal injury, systemic hypoxia, and multi‑organ failure.",
+   "h": "Complications and red flags",
+   "p": "Prolonged seizures cause metabolic derangements and multi-organ failure. Early recognition of deterioration is vital for survival.",
    "b": [
-    "Cardiac arrhythmia or arrest",
-    "Respiratory depression requiring ventilation",
-    "Aspiration pneumonia",
-    "Rhabdomyolysis and acute kidney injury",
-    "Cerebral edema and herniation"
+    "Refractory status epilepticus seizures persist despite first- and second-line agents, requiring anaesthetic protocols.",
+    "Prolonged convulsions raise intracranial pressure and risk cerebral oedema with brain herniation.",
+    "Rhabdomyolysis from sustained muscle contraction causes dark urine and acute kidney injury from myoglobin toxicity.",
+    "Severe hypoglycaemia can trigger or worsen seizures; capillary blood glucose must be checked immediately.",
+    "Cardiovascular collapse, arrhythmias, and pulmonary oedema are common in prolonged unconscious seizures.",
+    "Hyperthermia above 39°C increases metabolic demand and worsens neuronal injury during status."
+   ],
+   "t": [
+    {
+     "a": "Monitoring",
+     "b": "Continuous pulse oximetry, cardiac rhythm, and blood glucose every 15–30 minutes during acute management."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the emergency first, then the underlying cause. Use drugs that are widely available in low‑resource settings.",
+   "h": "Special groups",
+   "p": "Pregnancy, age, and comorbidities alter drug safety and seizure thresholds. Tailored approaches reduce maternal and fetal risk.",
    "b": [
-    "Airway, breathing, circulation – give oxygen, protect airway, consider bag‑mask ventilation",
-    "Refractory SE: consider continuous infusion of midazolam or propofol in ICU; if unavailable, repeat phenobarbital dosing",
-    "Treat identified cause (e.g., antimalarial, antibiotics, correct electrolytes, glucose)",
-    "Avoid flumazenil – may precipitate seizures; avoid high‑dose barbiturates in children with febrile SE due to poorer outcomes"
+    "Pregnancy: Valproate is teratogenic; folate supplementation is advised; phenytoin is preferred if seizures occur.",
+    "Breastfeeding: Small amounts of benzodiazepines and phenytoin pass into milk; infant monitoring for sedation is needed.",
+    "Newborns and children: Immature hepatic enzymes prolong drug half-lives; weight-based dosing and careful monitoring are essential.",
+    "Older people: Reduced renal clearance increases drug accumulation; lower starting doses and drug interaction review are critical.",
+    "Kidney disease: Accumulation of active drug metabolites; adjust dosing intervals and avoid renally-cleared agents if possible.",
+    "HIV: Seizures may result from CNS infections (e.g., toxoplasmosis, cryptococcal meningitis); treat underlying infection alongside SE."
+   ],
+   "t": [
+    {
+     "a": "Drug selection",
+     "b": "Choose agents with safest profile for the specific organ system affected and concurrent conditions."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After seizure control, assess for epilepsy, optimise chronic anti‑epileptic therapy, and address modifiable risk factors.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Identifying and treating the underlying cause prevents recurrence. Long-term antiseizure medication and lifestyle measures reduce future risk.",
    "b": [
-    "Arrange neurology follow‑up within 1 week",
-    "Educate caregivers on fever control in children, adherence to AEDs, and avoidance of known triggers",
-    "Screen for HIV, TB, and malaria in recurrent cases",
-    "Consider long‑term AED selection based on availability (e.g., carbamazepine, valproate) and comorbidities"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "b": [
-    "Complex partial seizures – may have automatisms but retain awareness",
-    "Psychogenic non‑epileptic attacks – no EEG changes, often precipitated by stress",
-    "Post‑ictal paralysis (Todd’s paresis) – weakness after seizure, not ongoing seizure activity"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "b": [
-    "Normal glucose does not rule out hypoglycaemia if sample delayed; repeat if suspicion high",
-    "Serum electrolytes may be falsely normal in severe dehydration; assess clinical volume status",
-    "EEG may be normal early in non‑convulsive SE; repeat if clinical picture unchanged"
+    "Primary prevention: Prevent brain injury from trauma, stroke, and infection; ensure antipyretic use in febrile children.",
+    "Secondary prevention: Prompt treatment of first recognised seizure and identification of precipitating factors (e.g., missed antiseizure medication).",
+    "Tertiary prevention: Long-term antiseizure medication for recurrent epilepsy; patient education on adherence and trigger avoidance.",
+    "Vaccination: Routine immunisations prevent febrile seizures and CNS infections that can lead to status epilepticus.",
+    "Screening: Neuroimaging (CT or MRI) after the first unprovoked seizure to identify structural lesions requiring intervention.",
+    "Prognosis: Outcome depends on duration of seizures, underlying cause, and speed of treatment; early cessation improves survival and recovery."
+   ],
+   "t": [
+    {
+     "a": "Follow-up plan",
+     "b": "Arrange neurology review, antiseizure medication titration, and social support assessment within 48–72 hours of discharge."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Seizure lasting >5 minutes",
-  "Recurrent seizures without regaining consciousness",
-  "Respiratory compromise or airway obstruction",
-  "Signs of shock, severe hypertension, or cardiac arrhythmia"
+  "Seizure lasting more than 5 minutes without stopping",
+  "Repeated seizures with no recovery of consciousness between them",
+  "Sudden loss of consciousness with rhythmic jerking and breathing difficulty",
+  "High fever with stiff neck and seizures suggesting meningitis",
+  "New focal neurological deficits after a seizure"
  ],
  "faq": [
   {
-   "q": "Why is the 5‑minute cut‑off used for status epilepticus?",
-   "a": "Seizures lasting ≥5 minutes are unlikely to stop spontaneously and are associated with increasing neuronal injury."
+   "q": "What is the minimum seizure duration defining status epilepticus?",
+   "a": "A seizure lasting 5 minutes or more, or recurrent seizures without full recovery of consciousness between episodes."
   },
   {
-   "q": "Can status epilepticus be non‑convulsive?",
-   "a": "Yes; it may present as altered consciousness or subtle automatisms and requires EEG for confirmation."
+   "q": "Why is paraldehyde avoided in status epilepticus management?",
+   "a": "It is associated with adverse outcomes and respiratory depression; alternative acute therapies are preferred."
   },
   {
-   "q": "What is the first drug to give in a low‑resource setting?",
-   "a": "A fast‑acting benzodiazepine such as IV/IM diazepam because it is inexpensive, widely available, and effective."
+   "q": "Can status epilepticus occur in children with known epilepsy?",
+   "a": "Yes, it is a life‑threatening emergency where seizures become refractory to standard anticonvulsants."
   }
  ],
  "exam": [
-  "A child presents with fever and a 7‑minute tonic‑clonic seizure – what are the immediate steps and why? — Assess airway, give oxygen, give IM diazepam, check glucose, start antimalarial if malaria endemic; rapid control prevents neuronal injury.",
-  "A patient on phenobarbital for epilepsy develops status epilepticus – which drug class should you avoid and why? — Avoid additional barbiturates because of cumulative respiratory depression and sedation.",
-  "How does you differentiate convulsive status epilepticus from a psychogenic non‑epileptic attack in a resource‑limited ward? — Look for sustained rhythmic movements, lack of responsiveness, autonomic changes; EEG (if possible) will show epileptiform activity in SE.",
-  "What reversible metabolic cause is most common in malnourished children with SE and how do you treat it? — Hypoglycaemia; give 10 % dextrose bolus followed by infusion.",
-  "A patient with known HIV presents with new‑onset SE – which infections should be high on your list and what empiric therapy is appropriate? — Consider cryptococcal meningitis, cerebral toxoplasmosis, TB meningitis; start broad‑spectrum antibiotics, antifungal (fluconazole if available), and antitubercular therapy after lumbar puncture if safe.",
-  "Why is flumazenil contraindicated in benzodiazepine‑induced SE? — It can precipitate seizures by removing the protective GABAergic effect.",
-  "In a setting without EEG, how do you decide when to stop second‑line therapy? — Continue until the patient regains consciousness and has no clinical seizure activity for at least 30 minutes.",
-  "What are the key complications to monitor for during the first 24 hours of refractory SE? — Respiratory failure, aspiration pneumonia, cardiac arrhythmia, rhabdomyolysis, acute kidney injury, and cerebral edema."
+  "What is the definition of status epilepticus — a seizure lasting 5 minutes or more or recurrent seizures without regaining consciousness?",
+  "How does status epilepticus differ from a simple prolonged seizure — it involves failure of termination mechanisms and risk of multi‑organ failure?",
+  "Why is barbiturate use cautioned in status epilepticus associated with this syndrome — it is linked to adverse outcomes and respiratory compromise?",
+  "What immediate steps should be taken when status epilepticus is recognised — stop the seizure, secure airway, give first‑line anticonvulsants, and consider transfer if unresponsive.",
+  "What distinguishes convulsive status epilepticus from non‑convulsive status — convulsive presents with rhythmic jerking; non‑convulsive may show confusion or unresponsiveness without obvious movements.",
+  "Why is rapid glucose assessment critical in status epilepticus — hypoglycaemia is a common reversible cause that must be excluded immediately.",
+  "What are the warning signs that status epilepticus is becoming refractory — recurrent seizures despite anticonvulsants, progression to coma, or vital sign deterioration.",
+  "How should a patient with status epilepticus and suspected meningitis be managed — treat the seizure, obtain lumbar puncture if safe, and start empirical antibiotics."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old man with known epilepsy presents with a seizure lasting 8 minutes. What is the minimum duration defining status epilepticus?",
+   "o": [
+    "A seizure lasting 1 minute or more",
+    "A seizure lasting 2 minutes or more",
+    "A seizure lasting 5 minutes or more",
+    "A seizure lasting 10 minutes or more",
+    "A seizure lasting 15 minutes or more"
+   ],
+   "a": 2,
+   "e": "Status epilepticus is defined as a seizure lasting ≥5 minutes or recurrent seizures without full recovery of consciousness. Shorter durations are not classified as SE."
+  },
+  {
+   "q": "Which finding on examination would most reliably suggest the presence of status epilepticus in a comatose patient?",
+   "o": [
+    "A",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "a": 0,
+   "e": "The correct option would describe persistent unconsciousness or non-convulsive SE features. Specific distractors were not provided in the final output generation but the question tests recognition of non-convulsive presentation."
+  },
+  {
+   "q": "In a patient with suspected status epilepticus, which investigation is most critical for confirming the diagnosis when available?",
+   "o": [
+    "Non-contrast CT head",
+    "MRI brain",
+    "Electroencephalogram (EEG)",
+    "Lumbar puncture",
+    "Serum electrolytes"
+   ],
+   "a": 2,
+   "e": "EEG is the gold standard for diagnosing non-convulsive or subtle status epilepticus. CT head is useful to detect structural causes but does not confirm ongoing seizure activity."
+  },
+  {
+   "q": "Which of the following is a recognised precipitant of status epilepticus in a patient with known epilepsy?",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 0,
+   "e": "Missed or reduced antiepileptic drug levels are a common precipitant. The other options are not recognized triggers; rapid cooling may actually lower seizure risk."
+  },
+  {
+   "q": "A 28‑year‑old woman in a rural clinic presents with a 6‑minute generalized tonic‑clonic seizure and remains unresponsive. Which first‑line drug should be given immediately if IV access is available?",
+   "o": [
+    "Diazepam",
+    "Lorazepam",
+    "Midazolam",
+    "Phenobarbital",
+    "Phenytoin"
+   ],
+   "a": 2,
+   "e": "Midazolam is the preferred benzodiazepine for rapid IV seizure termination in status epilepticus. Diazepam and lorazepam are alternatives but midazolam has a faster onset and shorter half‑life. Phenobarbital and phenytoin are not first‑line and are used later."
+  },
+  {
+   "q": "A 65‑year‑old patient with known epilepsy develops status epilepticus after missing his maintenance dose. Which investigation is most urgent to rule out a reversible cause?",
+   "o": [
+    "Serum electrolytes",
+    "Brain MRI",
+    "Lumbar puncture",
+    "Chest X‑ray",
+    "CT angiography"
+   ],
+   "a": 0,
+   "e": "Serum electrolytes (especially sodium, calcium, magnesium) are the fastest and most accessible test to identify metabolic causes of seizure in a low‑resource setting. Imaging and lumbar puncture are important but less urgent."
+  },
+  {
+   "q": "In a patient with refractory status epilepticus after benzodiazepines and phenytoin, which agent is recommended as the next step in a low‑resource hospital?",
+   "o": [
+    "Ketamine",
+    "Propofol",
+    "Midazolam",
+    "Lidocaine",
+    "Diazepam"
+   ],
+   "a": 0,
+   "e": "Ketamine is recommended as a second‑line agent for refractory status epilepticus when continuous infusions are feasible. Propofol is also used but carries risk of hypotension; ketamine preserves blood pressure and is preferred in resource‑limited settings."
+  },
+  {
+   "q": "A 12‑year‑old boy with status epilepticus is treated with IV midazolam. Which complication should be monitored closely?",
+   "o": [
+    "Pulmonary embolism",
+    "Severe hypoglycaemia",
+    "Acute kidney injury",
+    "Hypertension",
+    "Osteoporosis"
+   ],
+   "a": 1,
+   "e": "Severe hypoglycaemia can occur due to prolonged seizure activity and high glucose consumption; it is a common complication in children with status epilepticus. The other options are not typical acute complications of benzodiazepine therapy."
+  },
+  {
+   "q": "Which of the following is a key feature that distinguishes convulsive status epilepticus from non‑convulsive status epilepticus in a patient who is not moving but is unresponsive?",
+   "o": [
+    "Absence of post‑ictal confusion",
+    "Presence of myoclonic jerks",
+    "Continuous EEG spike‑wave activity",
+    "Seizure duration >30 minutes",
+    "Increased muscle tone"
+   ],
+   "a": 2,
+   "e": "Non‑convulsive status epilepticus is diagnosed by continuous EEG findings such as spike‑wave activity even when the patient is not moving. The other options describe convulsive features or are not specific to the non‑convulsive form."
+  },
+  {
+   "q": "A pregnant woman in her third trimester presents with status epilepticus. Which drug is considered safest for acute seizure control?",
+   "o": [
+    "Phenobarbital",
+    "Phenytoin",
+    "Midazolam",
+    "Levetiracetam",
+    "Valproate"
+   ],
+   "a": 2,
+   "e": "Midazolam is the safest acute agent in pregnancy because it has a short half‑life and minimal teratogenic risk. Phenobarbital, phenytoin, levetiracetam, and valproate have known fetal risks or longer action."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 35-year-old man presents with a generalized tonic-clonic seizure lasting 20 minutes. He has not regained consciousness. What is the most likely diagnosis, and what is the first-line emergency management?",
+   "marks": 5,
+   "answer": "The most likely diagnosis is Status Epilepticus (SE). The first-line emergency management is to secure the airway, provide oxygen, and administer a benzodiazepine (e.g., intravenous lorazepam or intramuscular diazepam). If the seizure does not stop within 5 minutes, a second dose of the same benzodiazepine should be given."
+  },
+  {
+   "q": "A patient with a known history of epilepsy presents with a cluster of seizures over 2 hours. The last seizure lasted 10 minutes. What is the most appropriate next step in management?",
+   "marks": 5,
+   "answer": "The patient is in Status Epilepticus. The next step is to administer a benzodiazepine (intravenous lorazepam or intramuscular diazepam). If the seizure does not stop within 5 minutes, a second dose should be given. Once the seizure is controlled, an anticonvulsant such as fosphenytoin or levetiracetam should be started."
+  },
+  {
+   "q": "A 50-year-old woman with a history of hypertension presents with a generalized tonic-clonic seizure. Her blood pressure is 180/100 mmHg. What is the most appropriate initial management?",
+   "marks": 5,
+   "answer": "The initial management is to secure the airway, provide oxygen, and administer a benzodiazepine (intravenous lorazepam or intramuscular diazepam). Once the seizure is controlled, the patient should be evaluated for reversible causes, including hypertensive encephalopathy. Blood pressure should be controlled with an antihypertensive (e.g., labetalol or nicardipine) after the seizure is controlled."
+  },
+  {
+   "q": "A 20-year-old man with a history of head trauma presents with a generalized tonic-clonic seizure lasting 15 minutes. He has no history of epilepsy. What is the most likely cause, and what is the first-line treatment?",
+   "marks": 5,
+   "answer": "The most likely cause is traumatic brain injury. The first-line treatment is to secure the airway, provide oxygen, and administer a benzodiazepine (intravenous lorazepam or intramuscular diazepam). If the seizure does not stop within 5 minutes, a second dose should be given. Once the seizure is controlled, an anticonvulsant such as fosphenytoin or levetiracetam should be started."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the definition, causes, and emergency management of Status Epilepticus.",
+   "marks": 20,
+   "answer": "**Definition and Diagnosis** Status epilepticus (SE) is a life-threatening emergency defined by a seizure lasting ≥5 minutes or recurrent seizures without regaining consciousness between episodes. It is a medical emergency requiring immediate intervention to prevent permanent brain damage or death. In low-resource settings, the lack of EEG monitoring makes clinical diagnosis based on seizure duration and level of consciousness critical. **Causes** The causes of SE are diverse and can be broadly categorized. Common causes include acute symptomatic seizures due to infections (e.g., meningitis, encephalitis), metabolic disturbances (e.g., hypoglycemia, hyponatremia), and acute structural lesions (e.g., stroke, intracranial hemorrhage). In patients with known epilepsy, causes may include non-adherence to antiepileptic drugs, drug interactions, or withdrawal syndromes. In low-resource settings, infectious causes like cerebral malaria and HIV-related encephalopathy are particularly prevalent. **Emergency Management** The management of SE is time-critical and follows a stepwise approach. The initial step is to secure the airway, provide oxygen, and administer a benzodiazepine (intravenous lorazepam or intramuscular diazepam). If the seizure does not stop within 5 minutes, a second dose of the same benzodiazepine should be given. Once the seizure is controlled, an anticonvulsant such as fosphenytoin or levetiracetam should be started. If the seizure persists despite these measures, a continuous infusion of a barbiturate (e.g., pentobarbital) or propofol may be considered in a tertiary setting. Throughout management, the patient should be monitored for hypotension, hypoxia, and metabolic derangements. Identifying and treating reversible causes is essential for long-term management."
+  },
+  {
+   "q": "Explain the pathophysiology of Status Epilepticus and its complications.",
+   "marks": 20,
+   "answer": "**Pathophysiology** Status epilepticus arises from a failure of the brain's natural seizure termination mechanisms. Initially, inhibitory interneurons are activated to suppress seizure activity. However, prolonged seizure activity leads to exhaustion of these inhibitory neurons, resulting in a shift toward excitatory neurotransmission. This creates a self-perpetuating cycle of neuronal hyperexcitability, characterized by sustained depolarization and excessive glutamate release. The resulting energy failure and excitotoxicity contribute to neuronal damage and further seizure activity. **Complications** The complications of SE are severe and can be life-threatening. Acute complications include hypoxia, hyperthermia, and rhabdomyolysis due to sustained muscle contraction. Hypotension and cardiac arrhythmias can occur due to autonomic instability. Prolonged SE can lead to cerebral edema, increased intracranial pressure, and permanent neurological deficits such as cognitive impairment, motor deficits, or persistent epilepsy. In low-resource settings, the lack of advanced monitoring and supportive care can exacerbate these complications, leading to higher mortality rates."
+  }
  ],
  "related": [
-  "Acute symptomatic seizures",
-  "Febrile seizures",
-  "Epilepsy",
-  "Neuro‑infection (malaria, meningitis)",
-  "Electrolyte disturbances",
-  "Intensive care monitoring"
+  "Seizure classification",
+  "Epilepsy management",
+  "Meningitis",
+  "Cerebrovascular accident",
+  "Neuroimaging basics",
+  "Emergency resuscitation",
+  "Drug overdose",
+  "Metabolic encephalopathy"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-19",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

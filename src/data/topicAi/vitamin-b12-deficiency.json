@@ -1,164 +1,482 @@
 {
  "medical": true,
+ "clinicalScope": "Vitamin B12 deficiency causing macrocytic anaemia and neurological damage in adults, especially low-resource settings",
  "title": "Vitamin B12 Deficiency",
- "subject": "Paediatrics",
- "summary": "Vitamin B12 deficiency causes macrocytic anaemia and reversible neurological dysfunction. In low‑resource settings it often follows malnutrition, malabsorption or chronic infection.",
+ "subject": "Medicine",
+ "summary": "Plain: Low B12 causes anaemia and nerve damage. Technical: Cobalamin deficiency leading to megaloblastic bone marrow, hypersegmented neutrophils, and subacute combined degeneration of the spinal cord.",
  "aka": [
   "Cobalamin deficiency",
-  "Pernicious anaemia (if autoimmune)"
+  "B12 deficiency anaemia"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Low serum B12 with macrocytosis and hypersegmented neutrophils"
+  },
+  {
+   "a": "Neuro signs",
+   "b": "Paraesthesia, gait ataxia, loss of vibration sense"
+  },
+  {
+   "a": "Key cause",
+   "b": "Poor diet or ileal disease without supplementation"
+  },
+  {
+   "a": "Test of choice",
+   "b": "Serum B12 < 200 pg/mL confirming deficiency"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A state of insufficient cobalamin for DNA synthesis and myelin formation, diagnosed by macrocytic anaemia with hypersegmented neutrophils and low serum B12.",
+   "h": "Definition and classification",
+   "p": "Vitamin B12 deficiency is a treatable metabolic disorder where low cobalamin causes impaired DNA synthesis, leading to macrocytic anaemia and potential neurological damage. It is classified as megaloblastic anaemia when haemopoiesis is affected, with or without neurological features.",
    "b": [
-    "Serum B12 <150 pmol/L confirms deficiency",
-    "If B12 unavailable, use elevated MCV (>100 fL) plus neurological signs"
+    "Serum B12 < 200 pg/mL defines biochemical deficiency",
+    "Megaloblastic marrow shows giant erythroblasts and hypersegmented neutrophils",
+    "Neurological deficiency occurs without anaemia in some patients",
+    "Anaemia presents with pallor, fatigue, and glossitis",
+    "Neuro features include subacute combined spinal cord degeneration",
+    "Folate deficiency mimics anaemia but spares significant neuro damage"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by haematological and neurological involvement.",
+   "h": "Epidemiology",
+   "p": "Worldwide prevalence is significant, but true figures are scarce in East Africa. Nutritional deficiency predominates in populations with limited animal-source food consumption. Vegetarianism and veganism without supplementation are key risk drivers in the region.",
    "b": [
-    "Mild: Macrocytosis only, no symptoms",
-    "Moderate: Anaemia with fatigue, mild neuropathy",
-    "Severe: Marked anaemia, gait ataxia, cognitive change"
+    "High burden in regions with predominantly plant-based diets",
+    "Vegans and vegetarians without supplements are especially at risk",
+    "Pernicious anaemia is a cause but less common than nutritional",
+    "Low-income groups have reduced access to B12-rich foods",
+    "Breastfeeding infants of deficient mothers develop early neurological damage",
+    "Urban migration may change dietary patterns and risk profiles"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Identify whether the problem is dietary, malabsorptive or drug‑related.",
+   "h": "Aetiology and risk factors",
+   "p": "Deficiency arises from inadequate intake, malabsorption, or increased physiological demand. In East Africa, dietary lack is common; surgical or pathological ileal loss is also important. HIV and tropical sprue add to the aetiology mix.",
    "b": [
-    "Strict vegan diet – most common in low‑resource families",
-    "Ileal disease (Crohn’s, TB enteritis) – bacterial overgrowth consumes B12",
-    "Chronic use of metformin or nitrous oxide exposure – rare but possible",
-    "Pernicious anaemia – autoimmune, less common in children"
+    "Strict vegan diet without supplementation is a major cause",
+    "Total or partial gastrectomy reduces intrinsic factor production",
+    "Ileal disease (Crohn's, resection) impairs absorption",
+    "HIV enteropathy and tropical sprue cause malabsorption",
+    "Pernicious anaemia from autoimmune intrinsic factor loss",
+    "Fish tapeworm infection can deplete host B12 stores"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children may present with a combination of haematological and neurological features.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Low serum B12 limits methylmalonyl-CoA mutase and methionine synthase activity, trapping folate and impairing DNA synthesis in rapidly dividing cells. This produces megaloblasts; spinal cord degeneration occurs from myelinopathy due to defective methylation.",
    "b": [
-    "Fatigue, pallor, tachycardia from anaemia",
-    "Glossitis, loss of appetite",
-    "Paresthesiae, loss of vibration sense, positive Romberg",
-    "Gait instability, clumsy movements, developmental regression"
+    "Low B12 reduces methylmalonyl-CoA mutase enzyme activity",
+    "Trapped folate causes megaloblastic erythropoiesis in bone marrow",
+    "Impaired myelin synthesis leads to subacute combined degeneration",
+    "Dorsal column dysfunction causes loss of vibration and position sense",
+    "Peripheral neuropathy presents as paraesthesia and gait ataxia",
+    "Neuro symptoms may precede anaemia by months or years"
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Vitamin B12 deficiency causes megaloblastic bone marrow failure with arrested erythropoiesis and intramedullary hemolysis. Microscopically, erythroblasts show nuclear-cytoplasmic asynchrony and abnormal nuclear segmentation.",
+   "b": [
+    "Bone marrow shows megaloblastic erythropoiesis with nuclear-cytoplasmic asynchrony",
+    "Large oval megakaryocytes with hyperlobulated nuclei",
+    "Atrophic gastric mucosa with intestinal metaplasia in pernicious anaemia",
+    "Smooth, glossy tongue (glossitis) with epithelial atrophy",
+    "Subacute degeneration of spinal cord posterior columns",
+    "Peripheral nerve demyelination with axonal loss"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients present with anaemia-related symptoms and specific neurological deficits due to subacute combined degeneration of the spinal cord and peripheral nerve involvement.",
+   "b": [
+    "Generalised pallor and fatigue from macrocytic anaemia",
+    "Glossitis with burning sensation and mucosal erythema",
+    "Subacute combined degeneration: paraesthesia and numbness in hands and feet",
+    "Impaired vibration and joint position sense (posterior column dysfunction)",
+    "Gait ataxia and difficulty with balance",
+    "Cognitive changes, memory loss, or mood disturbances"
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Elicit dietary history, risk factors for malabsorption, and past gastrointestinal surgery. Examination focuses on neurological and mucosal signs to differentiate from other causes of anaemia.",
+   "b": [
+    "History of strict vegan diet without supplementation",
+    "Past gastric surgery, Crohn disease, or ileal resection",
+    "Family history of pernicious anaemia or autoimmune conditions",
+    "Examination of tongue for glossitis or atrophy",
+    "Neurological assessment of vibration and position sense",
+    "Gait observation for ataxia and Romberg test positivity"
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Laboratory confirmation relies on blood indices and functional assays. Interpretation requires correlation with clinical picture and risk factors.",
+   "b": [
+    "Hb low; MCV >100 fL (macrocytosis) with hypersegmented neutrophils on film",
+    "Serum B12 <200 pg/mL confirms deficiency; 200-300 pg/mL is borderline",
+    "Serum methylmalonic acid raised in deficiency; homocysteine raised in B12 or folate deficiency",
+    "Reticulocyte count rises after B12 replacement (response within 3-5 days)",
+    "Schilling test (historical) assessed intrinsic factor antibody presence",
+    "Peripheral blood film shows macro-ovalocytes and hypersegmented neutrophils (>5 per film)"
+   ],
    "t": [
     {
-     "a": "Full blood count",
-     "b": "Detect macrocytosis and anaemia; MCV >100 fL supports diagnosis"
+     "a": "Serum B12",
+     "b": "Low <200 pg/mL confirms deficiency; 200-300 pg/mL borderline; clinical context required"
     },
     {
-     "a": "Peripheral smear",
-     "b": "Shows hypersegmented neutrophils and oval macro‑ovalocytes"
+     "a": "MCV",
+     "b": "Elevated >100 fL suggests megaloblastic process; supports diagnosis with low B12"
     },
     {
-     "a": "Serum B12 level",
-     "b": "Confirms deficiency; <150 pmol/L is diagnostic"
+     "a": "Methylmalonic acid",
+     "b": "Raised in B12 deficiency; normal helps exclude deficiency even if B12 borderline"
     },
     {
-     "a": "Serum methylmalonic acid (if available)",
-     "b": "Elevated in B12 deficiency but normal in folate deficiency"
-    },
-    {
-     "a": "Schilling test (rarely available)",
-     "b": "Distinguishes malabsorption from dietary lack"
-    },
-    {
-     "a": "If B12 assay unavailable",
-     "b": "Rely on MCV, neurological exam and response to trial therapy"
+     "a": "Peripheral blood film",
+     "b": "Hypersegmented neutrophils and macro-ovalocytes are characteristic; present in >90% of cases"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Untreated deficiency can lead to irreversible neurologic damage.",
+   "h": "Differential diagnosis",
+   "p": "A macrocytic anaemia with neurological signs requires distinguishing cobalamin deficiency from folate deficiency and other causes of megaloblastic anaemia. The key is to identify the specific cause, as the treatment for folate deficiency is different from that for vitamin B12 deficiency.",
    "b": [
-    "Progressive gait ataxia",
-    "Severe peripheral neuropathy",
-    "Cognitive decline or psychosis",
-    "Cardiac high‑output failure from severe anaemia"
+    "Folate deficiency presents with macrocytosis and glossitis but lacks the neurological features seen in B12 deficiency.",
+    "Pernicious anaemia is an autoimmune condition causing intrinsic factor deficiency and subsequent malabsorption of dietary B12.",
+    "Chronic atrophic gastritis, often in older adults, reduces gastric acid and intrinsic factor production.",
+    "Ileal disease or resection impairs the terminal ileum where B12 is absorbed with intrinsic factor.",
+    "Bacterial overgrowth in the small intestine can consume available B12 before it is absorbed.",
+    "HIV infection and certain medications like metformin can interfere with B12 absorption or utilisation."
+   ],
+   "t": [
+    {
+     "a": "Serum B12 level",
+     "b": "Confirms deficiency if less than 200 pg/mL; levels 200-400 pg/mL are borderline and require clinical correlation."
+    },
+    {
+     "a": "Methylmalonic acid (MMA)",
+     "b": "Elevated levels are specific for B12 deficiency and are not affected by folate intake."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Replace cobalamin, treat the underlying cause and monitor response.",
+   "h": "Severity and staging",
+   "p": "The severity of vitamin B12 deficiency is determined by the degree of anaemia and the presence of neurological complications. Early stages are characterised by mild anaemia and fatigue, while advanced stages can lead to severe megaloblastic anaemia and irreversible neurological damage.",
    "b": [
-    "Treat malabsorption (e.g., anti‑TB therapy for ileal TB) or dietary deficiency (nutrition counselling, fortified foods)",
-    "Avoid folic acid alone – it may mask haematologic signs while neurologic injury progresses"
+    "Mild anaemia is often asymptomatic and detected only on routine blood tests.",
+    "Moderate anaemia presents with fatigue, pallor and exertional dyspnoea.",
+    "Severe anaemia causes tachycardia, angina and signs of heart failure.",
+    "Neurological signs appear when the deficiency has been present for months to years.",
+    "Sub-acute combined degeneration of the spinal cord is a severe neurological complication.",
+    "Cognitive changes and depression are common in chronic, untreated deficiency."
+   ],
+   "t": [
+    {
+     "a": "Peripheral smear",
+     "b": "Shows macrocytosis, hypersegmented neutrophils and anisocytosis, which are hallmarks of megaloblastic anaemia."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Monitor haematologic recovery and neurological improvement.",
+   "h": "Management, step by step",
+   "p": "Management involves correcting the deficiency with parenteral vitamin B12, identifying and treating the underlying cause, and managing complications. In low-resource settings, oral high-dose B12 is an effective alternative to injections, provided there is no ileal disease.",
    "b": [
-    "Repeat CBC after 2‑4 weeks; expect rise in reticulocyte count",
-    "Re‑assess neurological exam monthly; document gait and sensation",
-    "Educate families on animal‑source foods or fortified cereals",
-    "Screen siblings in vegan households"
+    "Treat the underlying cause, such as stopping metformin or treating bacterial overgrowth.",
+    "Neurological symptoms may improve slowly and can take months to resolve.",
+    "Monitor haemoglobin and reticulocyte count to assess response to treatment."
+   ],
+   "t": [
+    {
+     "a": "Reticulocyte count",
+     "b": "Rises 7-10 days after starting treatment, indicating bone marrow response to corrected deficiency."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that also cause macrocytosis or neuropathy.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Hydroxocobalamin and cyanocobalamin are the two main forms of vitamin B12 used for replacement therapy. They differ in their chemical structure, stability and route of administration, but both are effective in correcting deficiency.",
    "b": [
-    "Folate deficiency – macrocytosis without neurological signs, normal methylmalonic acid",
-    "Hypothyroidism – macrocytosis, but accompanied by low TSH and other systemic signs",
-    "Alcoholic neuropathy – peripheral neuropathy without anaemia"
+    "Hydroxocobalamin is the preferred form for parenteral replacement due to its long half-life.",
+    "Cyanocobalamin is used for oral supplementation and is more stable in tablets.",
+    "Both forms are converted to the active form, methylcobalamin, in the body.",
+    "Hydroxocobalamin is excreted in bile and urine, with a half-life of several days.",
+    "Adverse effects are rare but can include mild allergic reactions to the injection.",
+    "Contraindications are rare, but patients with Leber's disease should avoid high-dose B12."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Laboratory values may be falsely normal in early disease.",
+   "h": "Complications and red flags",
+   "p": "Vitamin B12 deficiency causes macrocytic anaemia and subacute combined degeneration of the spinal cord. Untreated, it can lead to permanent neurological damage, neuropsychiatric decline, and increased cardiovascular risk from hyperhomocysteinaemia.",
    "b": [
-    "Serum B12 can be borderline normal in early deficiency; check MMA if doubt",
-    "MCV may remain normal in mixed iron‑deficiency and B12 deficiency"
+    "Permanent spinal cord damage if neurological symptoms persist beyond 6 months",
+    "Increased stroke risk from elevated homocysteine levels",
+    "Pregnancy complications: neural tube defects and preterm birth",
+    "Severe neuropsychiatric symptoms mimicking dementia or psychosis",
+    "Ileus or gastrointestinal obstruction from associated motility issues"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Requirements increase during pregnancy and lactation; deficiency in these groups can affect fetal neurodevelopment and infant growth.",
+   "b": [
+    "Pregnancy: increased maternal demand; deficiency linked to fetal neural tube defects",
+    "Breastfeeding: infant reliant on maternal stores; can cause failure to thrive",
+    "Newborns: maternal deficiency may present as hypotonia or developmental delay",
+    "Children: poor growth, developmental regression, or megaloblastic anaemia",
+    "Older people: malabsorption from atrophic gastritis; increased dementia risk",
+    "Kidney disease: dialysis patients have higher deficiency prevalence",
+    "Liver disease: impaired storage and metabolism; cirrhotic patients at risk"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early detection and treatment prevent irreversible neurological sequelae. Lifelong monitoring is required for at-risk groups, with response assessed by clinical improvement and haematological indices.",
+   "b": [
+    "Primary prevention: dietary diversification with animal-source foods",
+    "Secondary prevention: treat underlying cause (e.g., pernicious anaemia, ileal resection)",
+    "Tertiary prevention: physiotherapy for gait disturbance; cognitive support",
+    "Vaccination: not applicable; focus on dietary and supplementation strategies",
+    "Screening: high-risk groups (vegetarians, elderly, post-bariatric surgery)",
+    "Prognosis: full recovery if treated early; incomplete if neurological damage established >12 months"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapidly worsening gait or loss of consciousness",
-  "Severe anaemia with heart failure signs",
-  "New onset seizures or profound confusion"
+  "Worsening gait instability or falls",
+  "New or rapidly progressing numbness/tingling in hands or feet",
+  "Confusion, memory loss, or significant mood changes",
+  "Signs of severe anaemia: breathlessness at rest, chest pain, or pale skin"
  ],
  "faq": [
   {
-   "q": "Why give intramuscular B12 first?",
-   "a": "It ensures absorption when the gut is diseased or when oral intake is unreliable."
+   "q": "Can vitamin B12 deficiency occur in people eating a normal diet?",
+   "a": "Yes, due to malabsorption from pernicious anaemia, ileal disease, or bacterial overgrowth, even with adequate dietary intake."
   },
   {
-   "q": "Can folic acid hide B12 deficiency?",
-   "a": "Yes, folic acid corrects the anaemia but does not stop neurological damage."
+   "q": "Is the neurological damage from B12 deficiency reversible?",
+   "a": "Early treatment can reverse symptoms, but long-standing damage may be permanent, especially if treatment is delayed."
   },
   {
-   "q": "Is B12 deficiency common in children?",
-   "a": "Rare in well‑nutrioned children, but common where vegan diets, chronic gut disease or TB are prevalent."
+   "q": "Why is folic acid given alongside B12 in some treatment protocols?",
+   "a": "To correct the anaemia without masking the neurological progression of untreated B12 deficiency."
   }
  ],
  "exam": [
-  "What bedside tests would you perform to differentiate B12 deficiency from folate deficiency? — Check vibration sense, Romberg, and if possible methylmalonic acid; folate deficiency lacks neuro signs.",
-  "A child on a strict vegan diet presents with macrocytic anaemia. What is your next step? — Start parenteral B12 while arranging dietary counselling; do not wait for lab confirmation.",
-  "How does ileal TB cause B12 deficiency and what investigation would you request? — TB destroys the ileal terminal region where B12‑intrinsic factor complex is absorbed; request stool AFB and abdominal imaging.",
-  "Why is high‑dose oral B12 acceptable after initial parenteral therapy? — Passive diffusion allows sufficient absorption even without intrinsic factor.",
-  "What red‑flag symptom would prompt urgent referral to neurology? — New onset gait ataxia or progressive peripheral neuropathy.",
-  "Explain why giving folic acid alone to a B12‑deficient child is harmful. — It corrects the anaemia, masking the disease, while neurodegeneration continues unchecked.",
-  "In a low‑resource setting without serum B12 assay, how would you confirm the diagnosis? — Use macrocytosis, hypersegmented neutrophils, neurological signs, and a therapeutic trial of B12; improvement confirms diagnosis.",
-  "What are the long‑term complications if B12 deficiency is missed in a toddler? — Irreversible spinal cord demyelination, cognitive delay, and persistent gait disturbance."
+  "What are the key neurological features distinguishing B12 deficiency from folate deficiency? — Paresthesiae, loss of vibration and position sense, gait ataxia, and posterior column signs (Romberg test positive).",
+  "Describe the morphological features of blood film findings in B12 deficiency — Macrocytosis, hypersegmented neutrophils (3 or more lobes), and macro-ovalocytes.",
+  "What is the most common cause of B12 deficiency in low-resource settings and why? — Dietary deficiency due to no animal-derived foods combined with poor intake, particularly in vegans or refugees.",
+  "Why is intramuscular administration preferred over oral for severe neurological involvement? — Better bioavailability and bypassing potential absorption defects in the gut.",
+  "Identify the specific haematological feature that points to B12 deficiency rather than iron deficiency — Hypersegmented neutrophils and macro-ovalocytes on blood film.",
+  "What dietary and geographical factors increase risk of B12 deficiency in East African clinical practice? — Strict vegetarianism, refugee populations, malnutrition, and limited food fortification.",
+  "Describe the clinical significance of a positive Romberg test in the context of B12 deficiency — Indicates dorsal column dysfunction causing loss of proprioception and gait instability.",
+  "Which neurological symptom, if present, should prompt immediate investigation for B12 deficiency even in the absence of anaemia? — Subacute combined degeneration features: numbness, tingling, or weakness in the limbs.",
+  "Explain why folic acid supplementation alone can be dangerous in a patient with undiagnosed B12 deficiency — It corrects the megaloblastic anaemia but allows the underlying neuropathy to progress unchecked.",
+  "What is the recommended initial investigation to confirm the diagnosis of B12 deficiency? — Serum vitamin B12 level, with further testing (methylmalonic acid, homocysteine) if levels are borderline."
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old refugee from a low-resource setting presents with fatigue, glossitis and peripheral neuropathy. Which finding best differentiates B12 deficiency from folate deficiency?",
+   "o": [
+    "Macrocytosis with hypersegmented neutrophils",
+    "Jaundice with conjugated hyperbilirubinaemia",
+    "Reticulocytosis after folic acid supplementation",
+    "Neurological signs without anaemia",
+    "Platelet count > 450 x 10⁹/L"
+   ],
+   "a": 3,
+   "e": "Neurological manifestations (paraesthesia, gait ataxia) are specific to B12 deficiency and indicate subacute combined degeneration, whereas folate deficiency typically causes anaemia without significant neuropathy."
+  },
+  {
+   "q": "Which clinical sign localises the neurological lesion to the dorsal columns in a patient with suspected B12 deficiency?",
+   "o": [
+    "Kernig's sign",
+    "Romberg's sign",
+    "Hoffmann's sign",
+    "Babinski sign",
+    "Chvostek's sign"
+   ],
+   "a": 1,
+   "e": "Romberg's sign (instability with eyes closed) localises to dorsal column dysfunction due to impaired proprioception, a hallmark of B12 deficiency myeloneuropathy."
+  },
+  {
+   "q": "A patient with B12 deficiency and neurological symptoms has which vitamin B12 level consistent with the diagnosis?",
+   "o": [
+    "Less than 100 pg/mL",
+    "100 to 200 pg/mL",
+    "250 to 350 pg/mL",
+    "350 to 450 pg/mL",
+    "Greater than 500 pg/mL"
+   ],
+   "a": 0,
+   "e": "Levels below 100 pg/mL are diagnostic of deficiency. Levels 100–200 pg/mL are borderline and may be insufficient in the presence of neurological symptoms."
+  },
+  {
+   "q": "In a patient with B12 deficiency, which haematological feature is most characteristic on peripheral blood smear?",
+   "o": [
+    "Microcytic hypochromic red cells",
+    "Target cells with basophilic stippling",
+    "Hypersegmented neutrophils with macro-ovalocytes",
+    "Sickle-shaped erythrocytes",
+    "Schistocytes with fragmented platelets"
+   ],
+   "a": 2,
+   "e": "Hypersegmented neutrophils (>=5 lobes) and macro-ovalocytes are the hallmark peripheral blood film findings in B12 deficiency, reflecting defective DNA synthesis."
+  },
+  {
+   "q": "Which investigation is most appropriate to confirm B12 deficiency in a patient with normal dietary intake but neurological symptoms?",
+   "o": [
+    "Serum folate level",
+    "Reticulocyte count after iron therapy",
+    "Serum methylmalonic acid (MMA) level",
+    "Liver function tests",
+    "Coagulation profile"
+   ],
+   "a": 2,
+   "e": "Serum methylmalonic acid is elevated early in B12 deficiency and is more sensitive than serum B12, especially when levels are borderline. It helps confirm the diagnosis in ambiguous cases."
+  },
+  {
+   "q": "A patient with B12 deficiency due to ileal resection presents with subacute combined degeneration. Which feature best distinguishes this from spinal cord compression?",
+   "o": [
+    "Loss of deep tendon reflexes with preserved plantar response",
+    "Sensory level at the level of the lesion",
+    "Worsening symptoms with Valsalva maneuver",
+    "Positive straight leg raise test",
+    "Asymmetric motor weakness below the level of injury"
+   ],
+   "a": 0,
+   "e": "Subacute combined degeneration from B12 deficiency typically causes loss of proprioception and vibration sense with a positive Romberg sign, and the plantar response may be extensor (Babinski) due to dorsal column involvement, unlike the segmental sensory loss of cord compression."
+  },
+  {
+   "q": "A 55-year-old woman from a rural area presents with fatigue, glossitis and macrocytic anaemia. She reports no meat intake. Which investigation confirms the diagnosis?",
+   "o": [
+    "Serum ferritin",
+    "Reticulocyte count",
+    "Serum B12 level",
+    "Hb electrophoresis",
+    "Liver biopsy"
+   ],
+   "a": 2,
+   "e": "Serum B12 level is the primary diagnostic test. Low levels confirm deficiency. Ferritin assesses iron stores, not B12. Reticulocyte count evaluates response to treatment."
+  },
+  {
+   "q": "A patient with B12 deficiency presents with sensory ataxia and loss of vibration sense. Which neurological feature localises the lesion to the dorsal columns?",
+   "o": [
+    "Hoffmann's sign",
+    "Romberg's sign",
+    "Kernig's sign",
+    "Brudzinski's sign",
+    "Babinski's sign"
+   ],
+   "a": 1,
+   "e": "Romberg's sign (instability with eyes closed) localises dorsal column disease. The other signs relate to corticospinal tract or meningeal irritation."
+  },
+  {
+   "q": "Which complication of untreated B12 deficiency is potentially irreversible?",
+   "o": [
+    "Glossitis",
+    "Macrocytosis",
+    "Peripheral neuropathy",
+    "Pallor",
+    "Fatigue"
+   ],
+   "a": 2,
+   "e": "Established peripheral neuropathy may persist despite treatment. Glossitis, macrocytosis and fatigue typically resolve with replacement therapy."
+  },
+  {
+   "q": "A strict vegan patient asks about prevention. Which intervention is most effective?",
+   "o": [
+    "Increased leafy green intake",
+    "Sunlight exposure",
+    "B12-fortified foods or supplements",
+    "Iron tablets",
+    "Probiotic yogurt"
+   ],
+   "a": 2,
+   "e": "Plant foods do not contain active B12. Fortified foods or supplements are required. Leafy greens provide folate, not B12."
+  },
+  {
+   "q": "In a patient with B12 deficiency anaemia, which finding differentiates it from folate deficiency on blood film?",
+   "o": [
+    "Microcytosis",
+    "Anisopoikilocytosis",
+    "Hypersegmented neutrophils",
+    "Target cells",
+    "Spherocytes"
+   ],
+   "a": 2,
+   "e": "Hypersegmented neutrophils (6+ lobes) are characteristic of B12 deficiency. Folate deficiency may show macro-ovalocytes but neutrophil segmentation is less prominent."
+  },
+  {
+   "q": "A patient with B12 deficiency and neurological symptoms is started on treatment. Which route is preferred if oral absorption is impaired?",
+   "o": [
+    "Oral high-dose daily",
+    "Intramuscular injection",
+    "Subcutaneous injection",
+    "Intravenous infusion",
+    "Sublingual tablet"
+   ],
+   "a": 1,
+   "e": "Intramuscular injection bypasses absorption defects. Oral high-dose can be effective but injection is standard when absorption is compromised."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient with vitamin B12 deficiency has numbness in the feet, loss of vibration sense and unsteadiness that worsens with eyes closed. Name the spinal cord tracts affected and the likely diagnosis.",
+   "marks": 5,
+   "answer": "Posterior and lateral columns of the spinal cord are affected. The diagnosis is sub-acute combined degeneration. Loss of vibration and position sense indicates posterior column involvement. Spasticity and weakness indicate lateral corticospinal tract involvement. Romberg test is positive because balance worsens with eyes closed."
+  },
+  {
+   "q": "List four causes of vitamin B12 deficiency.",
+   "marks": 5,
+   "answer": "Pernicious anaemia due to intrinsic factor deficiency. Strict vegan diet without supplementation. Ileal disease or resection. Small intestinal bacterial overgrowth consuming vitamin B12."
+  },
+  {
+   "q": "A patient with macrocytic anaemia and glossitis has a serum vitamin B12 of 180 picomoles per litre. What is the interpretation and what confirmatory test supports deficiency?",
+   "marks": 5,
+   "answer": "This is low and supports vitamin B12 deficiency. Raised methylmalonic acid confirms tissue deficiency. Raised homocysteine may also support the diagnosis but is less specific. Clinical features and blood film findings should be assessed together."
+  },
+  {
+   "q": "Name two neurological features of vitamin B12 deficiency and one haematological feature.",
+   "marks": 5,
+   "answer": "Paraesthesia and impaired vibration sense. Gait ataxia or memory change may also occur. Macrocytic anaemia with macro-ovalocytosis and hypersegmented neutrophils is the haematological feature."
+  },
+  {
+   "q": "A patient with vitamin B12 deficiency and neurological symptoms is started on treatment. When should neurological reassessment occur and what indicates treatment failure?",
+   "marks": 5,
+   "answer": "Reassess neurological symptoms regularly during the first weeks of treatment. Persistent or worsening paraesthesia, ataxia or cognitive change despite normal vitamin B12 levels suggests inadequate treatment or an alternative diagnosis. Repeat blood tests to confirm response."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss vitamin B12 deficiency under the headings causes, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Vitamin B12 deficiency results from inadequate intake, impaired absorption or increased demand. Pernicious anaemia due to intrinsic factor deficiency is a common cause. Strict vegan diets without supplementation cause nutritional deficiency. Ileal disease or resection impairs absorption. Small intestinal bacterial overgrowth can consume vitamin B12. Gastric surgery reduces intrinsic factor production. **Pathophysiology (4 marks)** Vitamin B12 is a cofactor for methionine synthase and methylmalonyl-CoA mutase. Deficiency impairs DNA synthesis, causing ineffective erythropoiesis and macrocytic anaemia. It also disrupts myelin synthesis and neuronal metabolism, leading to sub-acute combined degeneration of the spinal cord. Hypersegmented neutrophils appear on blood film. **Clinical features (4 marks)** Patients present with pallor, fatigue, glossitis and macrocytosis. Neurological features include paraesthesia, impaired vibration and position sense, gait disturbance, ataxia and cognitive change. Romberg testing may be positive. Severe deficiency can cause visual disturbance and mood change. **Investigations (4 marks)** Full blood count shows macrocytic anaemia. Blood film shows macro-ovalocytosis and hypersegmented neutrophils. Serum vitamin B12 below 150 picomoles per litre indicates deficiency; 150 to 250 picomoles per litre is borderline. Raised methylmalonic acid confirms tissue deficiency. Raised homocysteine supports but is less specific. Intrinsic factor antibodies support pernicious anaemia. **Management (4 marks)** Replace vitamin B12 by parenteral or high-dose oral route according to local availability and severity. Treat the underlying cause where possible. Advise dietary inclusion of animal-derived foods or supplementation for vegans. Monitor full blood count and neurological symptoms during treatment. **Complications (4 marks)** Untreated deficiency causes progressive sub-acute combined degeneration with irreversible neurological damage. Severe anaemia can cause cardiovascular compromise. Folate supplementation may correct the anaemia while neurological damage progresses, so vitamin B12 status must be confirmed before treating macrocytosis with folate alone."
+  }
  ],
  "related": [
-  "Folate deficiency",
   "Pernicious anaemia",
-  "Sub‑acute combined degeneration",
-  "Macrocytic anaemia",
-  "Ileal disease (Crohn’s, TB)",
-  "Neuropathy in HIV"
+  "Folate deficiency",
+  "Iron deficiency anaemia",
+  "Neuropathy",
+  "Malabsorption syndromes",
+  "Neurological complications of malnutrition",
+  "Subacute combined degeneration",
+  "Macrocytosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

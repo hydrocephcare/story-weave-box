@@ -1,124 +1,415 @@
 {
  "medical": true,
- "subject": "Anatomy",
- "summary": "The axilla is a key anatomical space that houses neurovascular bundles, lymphatics, and fat, acting as a conduit between the arm and thorax. Clinically, it is a hub for infection, trauma, and malignancy assessment.",
+ "clinicalScope": "Infection of the axillary lymph nodes and soft tissues, common in tropical settings and often secondary to upper limb infections.",
+ "title": "Clinical Anatomy",
+ "subject": "Surgery",
+ "summary": "Plain language: The axilla is a triangular armpit space containing lymph nodes, nerves, and vessels that can become infected, especially when an arm wound spreads upward. Technical: Suppurative lymphadenitis or cellulitis of the axillary region, frequently secondary to upper limb infections, requiring clinical assessment and possible drainage.",
  "aka": [
-  "armpit"
+  "Axillary abscess",
+  "Lymphadenitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Commonly Staphylococcus aureus or Streptococcus species"
+  },
+  {
+   "a": "Spread",
+   "b": "Ascending from limb wounds or insect bites"
+  },
+  {
+   "a": "Key test",
+   "b": "Clinical examination; ultrasound if fluctuance suspected"
+  },
+  {
+   "a": "First-line",
+   "b": "Co-amoxiclav or doxycycline if MRSA suspected"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The axilla is the triangular space between the upper arm and the thorax, bounded by the clavicle, scapula, and humerus. It serves as a passage for nerves, vessels, and lymphatics, and contains fatty tissue that cushions these structures.",
+   "h": "Definition and anatomical overview",
+   "p": "The axilla is a pyramidal soft tissue space beneath the upper limb, serving as a conduit for neurovascular structures, lymphatics, and fat. It is a common site for infection and lymph node assessment.",
    "b": [
-    "Triangular shape",
-    "Contains fat, nerves, vessels, lymph nodes"
+    "Triangular space bounded by superior, medial, and lateral walls",
+    "Contains 20-30 lymph nodes draining the upper limb and breast",
+    "Fat pad contains loose areolar tissue prone to spread",
+    "Axillary tail of Spence connects to breast tissue",
+    "Skin overlying may show erythema or swelling",
+    "Clinical examination often unreliable (30% false positive/negative)"
    ]
   },
   {
-   "h": "Location and structure",
-   "p": "It lies inferior to the clavicle, medial to the pectoralis major, and lateral to the latissimus dorsi. The axillary fossa is divided into anterior, middle, and posterior compartments by the axillary fascia.",
+   "h": "Embryological development",
+   "p": "The axilla develops from the somatic mesoderm of the limb bud and somatic layer of lateral plate mesoderm during fourth to eighth weeks of gestation. Lymphatic precursors invade the region concurrently.",
    "b": [
-    "Anterior: pectoralis major, latissimus dorsi"
+    "Limb bud formation establishes axillary region by week 5",
+    "Lymphatic sacs invade the developing axillary mesenchyme",
+    "Axillary lymph node primordia arise from mesonephric lymph sacs",
+    "Nerve roots C5-T1 contribute to brachial plexus formation",
+    "Connective tissue planes differentiate from somatic mesoderm",
+    "Abnormal development may cause accessory axillary breast tissue"
    ]
   },
   {
-   "h": "Relations",
-   "p": "Medially, the pectoralis major; laterally, the latissimus dorsi; posteriorly, the subscapularis and teres major. The axillary vein and artery lie in the middle compartment, while the brachial plexus roots are in the posterior.",
+   "h": "Gross anatomy and relations",
+   "p": "The axilla is a fat-filled pyramidal space with its apex at the superior thoracic inlet and base at the skin. It contains the axillary vessels, brachial plexus, and lymph nodes, relating anteriorly to the pectoralis muscles and posteriorly to the subscapularis.",
    "b": [
-    "Clavicle superiorly"
+    "Apex: superior thoracic inlet; Base: axillary skin fold",
+    "Anterior wall: pectoralis major and minor",
+    "Posterior wall: latissimus dorsi and subscapularis",
+    "Medial wall: serratus anterior and ribs",
+    "Lateral wall: humerus and intertubercular groove",
+    "Contains 5-6 named axillary lymph node groups"
    ]
   },
   {
    "h": "Blood supply",
-   "p": "The axillary artery, a continuation of the subclavian, gives off the thoracoacromial, lateral thoracic, and subscapular arteries. The axillary vein drains into the subclavian.",
+   "p": "The axilla receives arterial supply from the axillary artery and its branches, with venous drainage via the axillary vein. Lymphatic drainage flows to the apical axillary and internal mammary nodes.",
    "b": [
-    "Axillary artery supplies upper limb"
-   ],
-   "t": [
-    {
-     "a": "Ultrasound Doppler",
-     "b": "Assesses arterial flow; abnormal flow suggests thrombosis or aneurysm."
-    }
+    "Axillary artery: continuation of subclavian artery distal to lateral border of first rib",
+    "Branches: superior thoracic, thoracodorsal, lateral thoracic, subscapular",
+    "Axillary vein: accompanies artery, drains into subclavian vein",
+    "Lymphatic drainage: apical nodes to subclavian trunk",
+    "Deep veins: accompany arterial branches",
+    "Venous thrombosis rare but may occur with intravenous lines"
    ]
   },
   {
-   "h": "Nerve supply",
-   "p": "The brachial plexus passes through the axilla, giving rise to the axillary, radial, median, and ulnar nerves. The thoracodorsal nerve supplies the latissimus dorsi.",
+   "h": "Nerve supply and lymphatic drainage",
+   "p": "The axilla contains a rich neurovascular bundle and extensive lymph node groups. Understanding this anatomy is vital for localising pathology and planning safe surgical access in low-resource settings.",
    "b": [
-    "Axillary nerve injury causes deltoid weakness"
-   ],
-   "t": [
-    {
-     "a": "Nerve conduction study",
-     "b": "Detects conduction block in radial or axillary nerves."
-    }
+    "Lateral pectoral nerve supplies pectoralis major and minor",
+    "Medial pectoral nerve innervates pectoralis minor",
+    "Thoracodorsal nerve supplies latissimus dorsi",
+    "Long thoracic nerve supplies serratus anterior",
+    "Lymphatic drainage flows to apical and infraclavicular nodes",
+    "Axillary lymph nodes are the primary drainage site for the breast and upper limb"
    ]
   },
   {
-   "h": "Function",
-   "p": "Provides a passage for neurovascular structures and lymphatics, and allows shoulder movement by accommodating the humeral head and scapular motion.",
+   "h": "Histology and microanatomy",
+   "p": "The axillary region contains specialised skin, deep fascia, and adipose tissue organised around neurovascular structures. Microscopic architecture varies between the skin surface and the deep compartment.",
    "b": [
-    "Facilitates arm elevation"
+    "Skin contains hair follicles, sweat glands, and sebaceous units",
+    "Deep fascia separates superficial and axillary compartments",
+    "Adipose tissue provides cushioning and energy reserve",
+    "Loose areolar tissue permits movement of neurovascular bundles",
+    "Lymph nodes are encapsulated with cortex and medulla",
+    "Apical nodes are fixed to clavipectoral fascia"
    ]
   },
   {
-   "h": "Clinical relevance and injuries",
-   "p": "Axillary lymphadenopathy indicates infection or malignancy; trauma can injure the axillary vessels or brachial plexus; infections like candidiasis thrive in moist axillary folds.",
+   "h": "Functions and biomechanics",
+   "p": "The axilla serves as a conduit for neurovascular structures and allows upper limb movement. Its anatomical spaces transmit forces during shoulder and arm activity.",
    "b": [
-    "Axillary lymph node enlargement"
+    "Axillary artery pulses guide upper limb perfusion assessment",
+    "Brachial plexus provides motor and sensory innervation",
+    "Axilla accommodates arm abduction and rotation",
+    "Lymphatic channels drain interstitial fluid from the arm",
+    "Fat pad allows neurovascular structures to slide smoothly",
+    "Sweat glands regulate temperature during exertion"
+   ]
+  },
+  {
+   "h": "Applied anatomy and clinical correlations",
+   "p": "Clinical examination of the axilla is notoriously unreliable, with up to 30% false positive and false negative rates. Structured assessment is essential for detecting infection, lymphadenopathy, or malignancy in any setting.",
+   "b": [
+    "Axillary lymphadenopathy is the key sign of breast cancer spread",
+    "Warmth and erythema suggest acute bacterial infection",
+    "Fluctuance indicates abscess formation requiring drainage",
+    "Pulsatile mass raises concern for arterial aneurysm",
+    "Fixed, hard nodes suggest metastatic disease",
+    "Transillumination helps distinguish cystic from solid lesions"
+   ]
+  },
+  {
+   "h": "Common injuries and pathology",
+   "p": "The axilla is the armpit space between the upper chest wall and arm. It carries nerves, vessels, lymph nodes and fat and is a site for infection, injury and cancer spread.",
+   "b": [
+    "Axillary lymphadenopathy means enlarged nodes from infection, cancer or systemic disease.",
+    "Brachial plexus injury can cause arm weakness or numbness after traction or dislocation.",
+    "Axillary vein thrombosis causes arm swelling and pain after central line use or injury.",
+    "Breast cancer often spreads first to axillary lymph nodes.",
+    "Hidradenitis suppurativa causes painful recurrent axillary abscesses and scarring.",
+    "Axillary nerve injury causes deltoid weakness and loss of sensation over the shoulder."
+   ]
+  },
+  {
+   "h": "Imaging and examination",
+   "p": "Examine the axilla with the arm supported to relax muscles. Ultrasound is first-line for nodes or abscess; CT or MRI defines deeper spread.",
+   "b": [
+    "Inspect and palpate both axillae with the patient seated and arm slightly abducted.",
+    "Note node size, tenderness, fixation, matting and overlying skin changes.",
+    "Ultrasound distinguishes solid nodes from cystic abscesses and guides drainage.",
+    "CT or MRI assesses nodal spread in breast cancer or deep infection.",
+    "Compare both sides; asymmetry suggests local pathology.",
+    "Document any cord-like structure suggesting axillary web syndrome after node surgery."
    ],
    "t": [
     {
-     "a": "Fine‑needle aspiration",
-     "b": "Differentiates reactive from malignant nodes."
+     "a": "Axillary ultrasound",
+     "b": "Shows node architecture, abscess fluid and guides biopsy or drainage."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Detects axillary lymphadenopathy secondary to lung cancer."
+     "a": "CT or MRI chest/axilla",
+     "b": "Defines extent of nodal disease, vascular involvement or deep infection."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "On inspection, look for skin changes, swelling, or erythema. Palpate for lymph nodes and assess shoulder abduction for axillary nerve function.",
+   "h": "Variations and congenital anomalies",
+   "p": "Most people have a consistent axillary content, but accessory tissue and extra nodes can occur. These may mimic disease on examination or imaging.",
    "b": [
-    "Check for axillary lymph nodes"
+    "Accessory axillary breast tissue may swell or become painful before menstruation.",
+    "Supernumerary axillary lymph nodes can be normal and should not be mistaken for disease.",
+    "Absence of the axillary artery is rare and may alter surgical planning.",
+    "Persistent axillary arch muscle can compress neurovascular structures.",
+    "Poland syndrome may lack pectoralis muscle and affect axillary contours.",
+    "Congenital lymphangioma presents as a painless axillary mass in children."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Inspect, palpate and compare both axillae systematically. Check arm movement and sensation to detect nerve injury.",
+   "b": [
+    "Support the arm and palpate central, pectoral, subscapular, lateral and apical node groups.",
+    "Test shoulder abduction and rotation to assess axillary nerve and deltoid function.",
+    "Check sensation over the regimental badge area for axillary nerve injury.",
+    "Look for skin changes, scars, sinuses or lymphoedema of the arm.",
+    "Assess for cording or restricted shoulder movement after axillary surgery.",
+    "Examine the breast when axillary nodes are abnormal."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Axillary mass that grows rapidly or is hard and fixed",
-  "Severe pain with swelling suggesting abscess or vascular injury",
-  "Sudden loss of shoulder abduction indicating brachial plexus injury"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What causes axillary candidiasis?",
-   "a": "Moist, warm skin folds with poor hygiene, especially in diabetics or immunocompromised patients."
+   "q": "What are the key lymph node stations in the axilla?",
+   "a": "Level I (lateral), Level II (central), Level III (medial) nodes drain arm, breast, and chest wall."
   },
   {
-   "q": "How to differentiate axillary lymphadenitis from lymphoma?",
-   "a": "Reactive nodes are usually tender and fluctuate; lymphoma nodes are often firm, non‑tender, and may be fixed."
+   "q": "How is axillary web syndrome (cording) managed?",
+   "a": "Physical therapy with gentle stretching and manual release; avoid forceful manipulation."
   },
   {
-   "q": "Why is the axillary vein important in central line placement?",
-   "a": "It is a common site for central venous access; injury can lead to massive bleeding or air embolism."
+   "q": "What axillary sign suggests mitral regurgitation on cardiac exam?",
+   "a": "A pansystolic murmur at the apex that radiates to the axilla."
   }
  ],
  "exam": [
-  "Describe the anatomical boundaries of the axilla and the structures contained within.",
-  "Explain how axillary lymphadenopathy can be a sign of breast cancer.",
-  "Outline the management of a traumatic axillary artery injury in a low‑resource setting."
+  "How do you examine the axilla for lymphadenopathy — key points of a good answer?",
+  "What distinguishes axillary web syndrome from lymphoedema — key points of a good answer?",
+  "Why is the axilla a preferred site for axillary lymph node biopsy in breast cancer — key points of a good answer?",
+  "How does axillary temperature compare to core temperature in fever assessment — key points of a good answer?",
+  "What axillary sign localises mitral regurgitation — key points of a good answer?",
+  "Why should you avoid routine shaving of the axilla before surgery — key points of a good answer?",
+  "What is the anatomical reason for the axilla's vulnerability to cold injury — key points of a good answer?",
+  "How does axillary sweat pattern differentiate primary from secondary hyperhidrosis — key points of a good answer?",
+  "What axillary finding suggests Paget's disease of the breast — key points of a good answer?",
+  "How do you document axillary lymph node size on ultrasound — key points of a good answer?",
+  "What is the danger of deep axillary vein thrombosis — key points of a good answer?"
+ ],
+ "mcqs": [
+  {
+   "q": "A 55-year-old male presents with sudden onset dyspnea and a holosystolic murmur at the apex radiating to the axilla. What is the most likely diagnosis?",
+   "o": [
+    "Tricuspid regurgitation",
+    "Pulmonary stenosis",
+    "Mitral regurgitation",
+    "Aortic stenosis",
+    "Ventricular septal defect"
+   ],
+   "a": 2,
+   "e": "Holosystolic murmur at the apex radiating to the axilla is characteristic of mitral regurgitation. Tricuspid regurgitation is heard at the left lower sternal edge. Pulmonary stenosis produces a systolic ejection murmur. Aortic stenosis radiates to the carotids. VSD murmur is at the left sternal edge."
+  },
+  {
+   "q": "During inspection of the right axilla, a bulge is noted that reduces on lying down. What is the most likely diagnosis?",
+   "o": [
+    "Lymphadenopathy",
+    "Sebaceous cyst",
+    "Axillary hernia",
+    "Axillary web syndrome",
+    "Lipoma"
+   ],
+   "a": 2,
+   "e": "An axillary hernia presents as a reducible bulge in the axilla due to protrusion of abdominal contents through the axillary fascia. Lymphadenopathy typically feels as discrete nodules. Sebaceous cysts are subcutaneous nodules. Lipomas are soft, mobile masses."
+  },
+  {
+   "q": "A student feels a cord-like structure extending from the axilla down the medial arm when asking a patient to abduct and externally rotate the shoulder. What sign is positive?",
+   "o": [
+    "Claw hand",
+    "Wartenberg sign",
+    "Axillary web syndrome",
+    "Pope sign",
+    "Sterno-clavicular joint swelling"
+   ],
+   "a": 2,
+   "e": "Axillary web syndrome (cording) presents as palpable cord-like structures extending from the axilla into the arm, often after breast surgery or lymph node dissection. Abduction and external rotation tightens these cords. Pope sign relates to sternoclavicular joint. Claw hand is a ulnar nerve palsy deformity."
+  },
+  {
+   "q": "A patient with suspected mitral regurgitation has a murmur best heard at the apex. Where does the radiation of this murmur typically go?",
+   "o": [
+    "To the right clavicle",
+    "To the axilla",
+    "To the carotids",
+    "To the back",
+    "To the epigastrium"
+   ],
+   "a": 1,
+   "e": "The holosystolic (pansystolic) murmur of mitral regurgitation characteristically radiates to the axilla. Radiation to the carotids suggests aortic stenosis. Radiation to the back is atypical for valvular lesions. Radiation to the epigastrium or right clavicle is not typical."
+  },
+  {
+   "q": "Inspection of the axilla reveals significant asymmetry with the patient's arm lowered. Which finding is most suggestive of an underlying structural lesion?",
+   "o": [
+    "Prominent axillary hair",
+    "Skin dimpling or retraction",
+    "Visible veins",
+    "Brachial plexus variation",
+    "Normal asymmetry due to arm position"
+   ],
+   "a": 1,
+   "e": "Skin dimpling or retraction of the axilla is a red flag sign for underlying breast cancer or inflammatory breast disease. Prominent hair or visible veins are often normal variants. Brachial plexus variations are anatomical. Asymmetry due to arm position is physiological."
+  },
+  {
+   "q": "A patient presents with fever, axillary swelling, and pointing. What is the most likely diagnosis?",
+   "o": [
+    "Axillary lymphadenitis",
+    "Axillary abscess",
+    "Hidradenitis suppurativa",
+    "Lipoma",
+    "Axillary web syndrome"
+   ],
+   "a": 1,
+   "e": "Axillary abscess presents with fever, tender swelling, and pointing (visible pus). Lymphadenitis may cause swelling but pointing indicates suppuration requiring incision and drainage. Hidradenitis suppurativa is chronic recurrent nodules. Lipoma is non-tender and non-fluctuant."
+  },
+  {
+   "q": "A 55-year-old male presents with sudden onset dyspnea and a holosystolic murmur at the apex radiating to the axilla. ECG shows new atrial fibrillation. What is the most likely diagnosis?",
+   "o": [
+    "Acute mitral regurgitation due to papillary muscle rupture",
+    "Chronic mitral stenosis",
+    "Atrial septal defect",
+    "Aortic stenosis",
+    "Ventricular septal defect"
+   ],
+   "a": 0,
+   "e": "The presentation of acute dyspnea, new holosystolic murmur radiating to the axilla, and new atrial fibrillation is classic for acute mitral regurgitation, commonly from papillary muscle ischaemia in the setting of acute myocardial infarction. The other options do not typically present with this acute combination."
+  },
+  {
+   "q": "During examination of a patient with suspected mitral regurgitation, the clinician notes a pansystolic murmur best heard at the apex. Where does the murmur typically radiate to?",
+   "o": [
+    "The axilla",
+    "The carotids",
+    "The base of the heart",
+    "The back",
+    "The epigastrium"
+   ],
+   "a": 0,
+   "e": "The holosystolic (pansystolic) murmur of mitral regurgitation characteristically radiates to the axilla. Radiation to the carotids suggests aortic stenosis; radiation to the base is not typical for mitral regurgitation."
+  },
+  {
+   "q": "A patient with known severe mitral regurgitation develops acute pulmonary edema. Which finding on cardiac examination is most likely?",
+   "o": [
+    "A loud holosystolic murmur at the apex radiating to the axilla",
+    "A diastolic rumble at the apex",
+    "A machinery-like continuous murmur",
+    "A soft systolic murmur at the left sternal edge",
+    "A continuous 'mach' murmur at the root of the neck"
+   ],
+   "a": 0,
+   "e": "In severe mitral regurgitation, the murmur is holosystolic and heard at the apex, often radiating to the axilla. The other options describe murmurs of different lesions: a diastolic rumble is mitral stenosis; a machinery murmur is patent ductus arteriosus."
+  },
+  {
+   "q": "A 30-year-old female presents with fever and axillary lymphadenopathy. Which of the following is the most common cause of axillary lymph node enlargement in this setting?",
+   "o": [
+    "Breast cancer",
+    "Lymphoma",
+    "Tuberculosis",
+    "Staphylococcal infection",
+    "Viral upper respiratory infection"
+   ],
+   "a": 2,
+   "e": "In many low-resource settings, tuberculosis is a leading cause of persistent axillary lymphadenopathy. While breast cancer and lymphoma are important considerations, TB lymphadenitis is endemic in East Africa and commonly presents with matted, firm nodes. Viral causes are usually generalized and self-limiting."
+  },
+  {
+   "q": "A surgeon is examining the axilla for lymph node metastasis in a patient with known breast cancer. Which anatomical structure forms the posterior wall of the axilla?",
+   "o": [
+    "Latissimus dorsi muscle",
+    "Pectoralis major muscle",
+    "Scapula",
+    "Intercostal muscles",
+    "Serratus anterior muscle"
+   ],
+   "a": 0,
+   "e": "The posterior wall of the axilla is formed by the latissimus dorsi muscle superiorly and the serratus anterior muscle inferiorly. The pectoralis major forms the anterior wall. Knowledge of these boundaries is essential for safe surgical dissection."
+  },
+  {
+   "q": "A patient with long-standing mitral regurgitation develops right heart failure. Which clinical sign would you expect to find?",
+   "o": [
+    "Elevated jugular venous pressure with prominent 'a' waves",
+    "Paradoxical pulse",
+    "Capillary refill > 3 seconds",
+    "Cool clammy skin",
+    "Early diastolic murmur at the apex"
+   ],
+   "a": 0,
+   "e": "In mitral regurgitation, the left atrium and pulmonary vasculature are subjected to volume overload. Eventually, pulmonary hypertension develops, leading to right ventricular hypertrophy and failure. This manifests as elevated JVP with prominent 'a' waves (due to increased atrial contractility against a stiff/pulmonary hypertensive ventricle). The other options are not typical for this specific pathophysiology."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the anatomical boundaries and contents of the axilla.",
+   "marks": 5,
+   "answer": "The axilla is a pyramidal space bounded by the upper arm medially, the lateral chest wall, the superior border formed by the clavicle, and the axillary tail of the breast inferiorly. It contains axillary vessels, brachial plexus cords, lymph nodes, and fat."
+  },
+  {
+   "q": "List the lymph node stations clinically palpable in the axilla.",
+   "marks": 5,
+   "answer": "The clinically palpable axillary lymph node stations are the central, apical, and pectoral groups. Enlargement in any station warrants exclusion of breast, lymphoma, or metastatic disease."
+  },
+  {
+   "q": "What are the key clinical features of acute mitral regurgitation radiating to the axilla?",
+   "marks": 5,
+   "answer": "Acute mitral regurgitation presents with a new holosystolic murmur at the apex that radiates to the left axilla. Signs include pulmonary oedema, hypotension, and a loud S1. The murmur intensity does not change with respiration."
+  },
+  {
+   "q": "Describe the examination finding of shifting dullness in ascites.",
+   "marks": 5,
+   "answer": "Shifting dullness is detected by percussing the flanks. The dependent flank becomes dull as fluid shifts gravitationally, while the upper flank becomes resonant. The fluid level moves with position change."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Mitral regurgitation: pathophysiology, clinical features, and management.",
+   "marks": 20,
+   "answer": "Pathophysiology (6 marks): Mitral regurgitation is systolic ejection of blood from the left ventricle into the left atrium during ventricular systole. It may be primary due to valve prolapse or chordae rupture, or secondary to annular dilatation and papillary muscle displacement in dilated cardiomyopathy. The regurgitant jet causes volume overload, atrial fibrillation, and eventual heart failure. Clinical features (6 marks): Patients may be asymptomatic or present with dyspnoea, orthopnoea, and fatigue. Examination reveals a pansystolic murmur at the apex radiating to the left axilla, collapsing pulse, and a third heart sound. Severe cases show signs of pulmonary oedema and systemic congestion. Investigations (4 marks): Echocardiography confirms the diagnosis, showing regurgitant jet size, left ventricular ejection fraction, and left atrial size. Chest X-ray may show cardiomegaly anderived pulmonary venous congestion. Cardiac catheterization is reserved for surgical planning. Management (4 marks): Asymptomatic severe MR requires regular echocardiography surveillance. Symptomatic medical management includes diuretics for fluid overload and afterload reduction with ACE inhibitors or beta-blockers. Surgical intervention, either valve repair or replacement, is indicated for severe symptomatic MR or LV dysfunction despite medical therapy."
+  },
+  {
+   "q": "Axillary lymphadenopathy: causes, assessment, and red flags.",
+   "marks": 20,
+   "answer": "Causes (6 marks): Axillary lymphadenopathy is commonly due to breast malignancy, lymphoma, or metastatic disease from primary sites such as the lung or gastrointestinal tract. Infectious causes include bacterial lymphadenitis (staphylococcal or streptococcal) and tuberculosis. Benign reactive nodes may occur with viral illnesses or local skin infections. Assessment (6 marks): Clinical assessment includes node size, consistency, tenderness, and fixation to skin or deep structures. Ultrasonography differentiates solid from cystic lesions and assesses hilum preservation. Fine-needle aspiration cytology or core biopsy provides histopathological diagnosis. Mammography or CT staging is performed if malignancy is suspected. Red flags and complications (8 marks): Rapidly enlarging, fixed, or hard nodes are red flags for malignancy. Complications include lymphoedema following node dissection or radiation, chronic infection, and sepsis. Early diagnosis improves outcomes, particularly for breast cancer and lymphoma."
+  }
  ],
  "related": [
-  "Lymphatic system",
-  "Brachial plexus",
-  "Axillary lymph nodes",
-  "Breast cancer",
-  "Central venous access"
+  "Axillary lymphadenopathy",
+  "Axillary web syndrome",
+  "Mitral regurgitation",
+  "Breast cancer staging",
+  "Lymphoedema",
+  "Axillary nerve injury",
+  "Hidradenitis suppurativa",
+  "Axillary abscess"
  ],
  "kind": "anatomy",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

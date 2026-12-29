@@ -1,145 +1,385 @@
 {
  "medical": true,
+ "clinicalScope": "Infectious disease of major salivary glands in low-resource settings",
+ "title": "Salivary Gland Infections",
  "subject": "Microbiology & immunology",
- "summary": "Salivary glands produce secretions that protect the oral cavity and act as a mucosal immune site (MALT). In low‑resource settings, clinicians must recognise infectious, autoimmune and obstructive diseases, use limited investigations, and manage complications promptly.",
+ "summary": "Plain language: Infections of the parotid, submandibular, or sublingual glands, often causing painful swelling. Technical: Inflammatory or suppurative conditions of major salivary glands, commonly bacterial or viral, requiring differentiation for appropriate management.",
  "aka": [
-  "Parotid gland",
-  "Submandibular gland",
-  "Sublingual gland",
-  "Mucosal associated lymphoid tissue (MALT) of the mouth"
+  "Sialadenitis",
+  "Parotitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Staphylococcus aureus, Streptococcus species, or mumps virus"
+  },
+  {
+   "a": "Spread",
+   "b": "Ascending duct obstruction, droplet inhalation, or hematogenous"
+  },
+  {
+   "a": "Key test",
+   "b": "Glandular swelling with tenderness and fever"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Empiric antibiotics covering oral flora, hydration, sialogogues"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Three paired major glands (parotid, submandibular, sublingual) plus numerous minor glands line the oral mucosa. They secrete water, electrolytes, mucins, amylase, lysozyme and secretory IgA, forming the first line of defence against oral pathogens.",
+   "h": "Classification and overview",
+   "p": "Infections of the major salivary glands (parotid, submandibular, sublingual) present with swelling, pain, and sometimes fever. In low-resource settings, bacterial sialadenitis often complicates dehydration or duct obstruction, while viral causes include mumps. Distinguishing acute bacterial from chronic or viral etiologies guides investigation and treatment.",
    "b": [
-    "Parasympathetic stimulation → watery, enzyme‑rich saliva",
-    "Sympathetic stimulation → protein‑rich, viscous saliva"
+    "Commonly affects parotid gland in children and submandibular in adults",
+    "Bacterial infection often secondary to ductal stasis or dehydration",
+    "Mumps virus causes bilateral parotid swelling with respiratory symptoms",
+    "Recurrent episodes suggest chronic sialadenitis or ductal strictures",
+    "Consider tuberculosis in endemic areas with persistent unilateral swelling",
+    "Imaging reserved for suspected abscess or calculi"
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The glandular epithelium houses organized lymphoid aggregates (MALT). Secretory IgA is produced locally and neutralises bacteria and viruses before they colonise teeth or the pharynx.",
+   "h": "Morphology and structure",
+   "p": "Salivary glands are compound tubuloacinar structures draining into the oral cavity via named ducts. The parotid lies anterior to the ear, submandibular under the jaw, and sublingual beneath the tongue. Obstruction or infection alters acinar architecture and ductal patency, leading to swelling and altered saliva flow.",
    "b": [
-    "IgA deficiency predisposes to recurrent oral candidiasis and dental caries",
-    "Lysozyme and lactoferrin provide bactericidal activity"
+    "Parotid gland is largest and most superficial of the major glands",
+    "Stensen's duct opens opposite the upper second molar in the cheek",
+    "Wharton's duct opens at the floor of the mouth sublingually",
+    "Sublingual glands have multiple small ducts within the floor of mouth",
+    "Inflammation causes acinar dilation and serous or mucoid exudate",
+    "Obstruction leads to saliva retention and glandular enlargement"
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Pathogens reach the glands by retrograde ductal spread (e.g., viruses, bacteria) or haematogenous seeding (e.g., HIV, TB). No vector‑borne life cycle is involved.",
+   "h": "Virulence factors",
+   "p": "Pathogens exploit salivary flow and composition to establish infection. Reduced saliva production, ductal obstruction, and mucosal breaches facilitate bacterial colonisation. Virulence factors include enzyme production, biofilm formation, and resistance to salivary antimicrobial proteins like lysozyme.",
    "b": [
-    "Mumps virus → parotid inflammation after respiratory spread",
-    "Staphylococcus aureus → acute suppurative sialadenitis after oral flora ascent"
+    "Staphylococcus aureus produces coagulase and biofilm on ductal epithelium",
+    "Streptococcus species utilise salivary amylase for adherence",
+    "Mumps virus hemagglutinin-neuraminidase mediates epithelial entry",
+    "Biofilm formation on stones or stents increases treatment resistance",
+    "Lysozyme in saliva normally degrades bacterial cell walls",
+    "Reduced IgA production impairs mucosal bacterial clearance"
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Clinically important conditions include infectious sialadenitis, obstructive sialolithiasis, autoimmune Sjögren syndrome, and neoplastic lesions. In East African hospitals, HIV‑related salivary gland disease and tuberculous involvement are notable.",
+   "h": "Transmission and epidemiology",
+   "p": "Bacterial sialadenitis spreads via ascending ductal colonisation, often linked to local factors like dehydration or poor oral hygiene. Mumps spreads via respiratory droplets and has incubation period of 16-18 days. In low-resource settings, tuberculosis of the salivary gland presents insidiously and may mimic neoplasm.",
    "b": [
-    "Acute bacterial sialadenitis – painful swelling, fever, purulent discharge",
-    "Chronic sialadenitis – recurrent swelling, often after meals",
-    "Sjögren syndrome – dry mouth, xerostomia, anti‑SSA/SSB antibodies",
-    "Mumps – bilateral parotid enlargement, especially in unvaccinated children",
-    "Tuberculous parotitis – firm mass, systemic TB signs, often misdiagnosed as tumour"
+    "Bacterial ascent occurs with stasis, calculi, or foreign bodies",
+    "Mumps transmitted by droplet inhalation or fomites contaminated with saliva",
+    "Incubation period for mumps is 16 to 18 days before parotid swelling",
+    "Salivary gland tuberculosis spreads via hematogenous or lymphatic routes",
+    "Endemic areas see higher incidence of tuberculous sialadenitis",
+    "Risk factors include HIV infection and malnutrition"
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "History, focused examination and targeted investigations differentiate infection, obstruction and autoimmune disease.",
-   "t": [
-    {
-     "a": "Clinical exam (inspection, palpation, sialography if available)",
-     "b": "Identifies swelling pattern, tenderness, ductal discharge; distinguishes obstructive stones from inflammatory mass"
-    },
-    {
-     "a": "Ultrasound of the gland",
-     "b": "Detects stones, abscesses, cystic changes; portable and affordable in low‑resource settings"
-    },
-    {
-     "a": "Serum anti‑SSA/SSB antibodies",
-     "b": "Confirms Sjögren syndrome when clinical xerostomia present; not required for acute infection"
-    },
-    {
-     "a": "Fine‑needle aspiration cytology (FNAC)",
-     "b": "Helps rule out malignancy when a firm mass persists; if unavailable, refer for surgical biopsy"
-    },
-    {
-     "a": "HIV test",
-     "b": "Detects HIV‑associated salivary gland disease; essential in patients with unexplained bilateral enlargement"
-    }
+   "h": "Pathogenesis and host response",
+   "p": "Infection of salivary gland tissue triggers inflammation, causing ductal obstruction and gland swelling. The immune response involves neutrophil infiltration and cytokine release, leading to pain and fever. Autoimmune destruction targets glandular acini, causing progressive fibrosis and dry mouth.",
+   "b": [
+    "Obstruction of duct by inspissated secretions initiates gland swelling",
+    "Bacterial ascent through ductal system causes acute suppurative inflammation",
+    "Neutrophil infiltration produces tender, erythematous overlying skin",
+    "Cytokine storm induces systemic symptoms like fever and malaise",
+    "Autoimmune lymphocytic infiltration destroys acini, leading to glandular atrophy",
+    "Fibrosis replaces functional parenchyma, causing permanent gland enlargement"
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Management follows a stepwise approach: treat the underlying cause, relieve obstruction, and support gland function.",
+   "h": "Clinical manifestations",
+   "p": "Patients present with unilateral or bilateral gland swelling, pain, and trismus. Acute bacterial sialadenitis features sudden onset fever and purulent discharge. Chronic recurrent sialadenitis causes intermittent swelling meals. Sjogren's syndrome presents with dry eyes and mouth.",
    "b": [
-    "Acute bacterial sialadenitis – IV/IV‑to‑oral ampicillin‑sulbactam or clindamycin (covers Staph and anaerobes); hydrate, massage gland, warm compresses",
-    "Obstructive sialolithiasis – encourage hydration, sour candy to stimulate flow; if stone >5 mm, refer for sialendoscopy or surgical removal",
-    "Sjögren syndrome – topical saliva substitutes, pilocarpine (muscarinic agonist) if available; monitor for dental caries",
-    "Mumps – supportive care, analgesia, isolation to prevent spread; vaccinate eligible contacts",
-    "TB parotitis – standard anti‑TB regimen (rifampicin, isoniazid, pyrazinamide, ethambutol) for 6 months"
-   ],
-   "t": [
-    {
-     "a": "Hydration and gland massage",
-     "b": "Improves saliva flow, reduces stasis; essential when imaging unavailable"
-    },
-    {
-     "a": "Botulinum toxin injection",
-     "b": "Reduces drooling in neurologic patients; consider only where toxin is stocked"
-    }
+    "Unilateral painful swelling worsens with eating due to increased secretions",
+    "Fever and chills indicate bacterial infection with systemic involvement",
+    "Trismus suggests deep involvement or involvement of masticator muscles",
+    "Purulent discharge from Stensen's duct signals acute bacterial sialadenitis",
+    "Bilateral swelling with dry eyes suggests Sjogren's syndrome",
+    "Palpable, firm, non-tender masses raise suspicion for neoplasm"
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points examiners love: differentiate infectious vs obstructive swelling, recognise Sjögren’s oral findings, and know the limited investigations feasible in a district hospital.",
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Laboratory findings support diagnosis and assess severity. Blood cultures guide antibiotic therapy in severe cases. Imaging delineates obstruction versus neoplasm. Biopsy confirms autoimmune etiology.",
    "b": [
-    "Water‑brash (reflex salivation) signals gastro‑oesophageal reflux, not gland disease",
-    "Parotid pain worsens on chewing → sialolithiasis; pain at rest → infection",
-    "Bilateral painless enlargement in a young adult with HIV → consider HIV‑associated salivary gland disease"
+    "Elevated WBC with left shift indicates bacterial infection severity",
+    "Ultrasound shows glandular heterogeneity and ductal calculi",
+    "Sialography visualises ductal obstruction and strictures",
+    "Biopsy reveals lymphocytic infiltration in Sjogren's syndrome",
+    "Fine needle aspiration distinguishes benign from malignant masses"
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Management targets the underlying cause: antibiotics for bacterial infection, sialogogues for obstruction, immunosuppressants for autoimmune disease. Analgesics control pain. Surgical intervention addresses complications.",
+   "b": [
+    "Amoxicillin-clavulanase is first-line for acute bacterial sialadenitis",
+    "Analgesics and sialogogues relieve symptoms in obstructive cases",
+    "Corticosteroids treat severe autoimmune orchitis with gland swelling",
+    "Sialendoscopy removes ductal calculi and relieves obstruction",
+    "Surgical excision indicated for recurrent abscess or neoplasm",
+    "Supportive care includes hydration and warm compresses"
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Salivary gland infections often involve mixed oral flora; antimicrobial resistance patterns vary by region and prior antibiotic exposure. Understanding local resistance is crucial for effective treatment in low-resource settings.",
+   "b": [
+    "Staphylococcus aureus may produce beta-lactamase enzymes",
+    "Escherichia coli resistance to co-trimoxazole common in tropics",
+    "Pseudomonas aeruginosa intrinsic resistance to many agents",
+    "Fungal resistance to azoles in immunocompromised hosts",
+    "Viridans streptococci often penicillin-susceptible",
+    "Empiric therapy must cover local resistance patterns"
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Preventing salivary gland disease requires addressing infection control, oral hygiene, and environmental factors. In low-resource settings, simple measures reduce morbidity significantly.",
+   "b": [
+    "Primary: improve water quality and sanitation",
+    "Secondary: early treatment of infections to prevent abscess",
+    "Tertiary: reconstructive surgery for chronic sequelae",
+    "Vaccination: mumps vaccine prevents glandular swelling",
+    "Screening: oral exams detect early pathology",
+    "Public health: health education on hydration and hygiene"
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Salivary gland pathology can lead to local and systemic complications. Prompt recognition and management prevent long-term morbidity, especially where surgical resources are limited.",
+   "b": [
+    "Abscess formation requiring incision and drainage",
+    "Fistula development between gland and skin",
+    "Airway compromise from severe swelling",
+    "Permanent facial nerve damage iatrogenic",
+    "Recurrent infections causing glandular fibrosis",
+    "Dehydration from impaired salivary flow"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners expect students to localise swelling, identify the gland involved, and formulate a differential based on tenderness, fluctuation, and systemic signs. A structured approach ensures no critical diagnosis is missed.",
+   "b": [
+    "Inspect for asymmetry and skin changes",
+    "Palpate for tenderness and fluctuance",
+    "Transilluminate to assess fluid content",
+    "Check trismus and floor of mouth involvement",
+    "Examine lymph nodes for metastasis or infection",
+    "Differentiate viral from bacterial aetiology"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Rapidly expanding neck swelling with airway compromise",
-  "High fever, neck rigidity, or signs of sepsis",
-  "Sudden loss of saliva with severe dehydration"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does xerostomia increase dental caries?",
-   "a": "Saliva buffers acid, provides calcium and antimicrobial IgA; loss of these defenses allows plaque bacteria to demineralise teeth."
+   "q": "What are the main functions of salivary glands?",
+   "a": "Produce 1-1.5 L saliva daily; provide buffering, antimicrobial proteins, and remineralisation ions (Ca2+, PO4 3-)."
   },
   {
-   "q": "Can a stone be seen on plain X‑ray?",
-   "a": "Only if it contains calcium; most submandibular stones are radiolucent, so ultrasound is preferred."
+   "q": "Which immunoglobulins and enzymes are found in normal saliva?",
+   "a": "Lysozyme, IgA, lingual lipase, bicarbonate, and mucus for mucosal protection."
   },
   {
-   "q": "Is Sjögren syndrome curable?",
-   "a": "No; treatment is symptomatic and aims to prevent complications such as dental decay and oral infections."
+   "q": "How does IgA deficiency affect oral health?",
+   "a": "Predisposes to recurrent oral candidiasis and dental caries."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with HIV presents with bilateral painless parotid swelling – what investigations would you order and why? — Order ultrasound to look for cystic change, HIV viral load, and anti‑SSA/SSB to exclude Sjögren; results guide whether to treat infection, refer for biopsy, or manage as HIV‑related disease.",
-  "A child with fever, unilateral parotid pain that worsens on chewing – what is the most likely diagnosis and immediate management? — Acute bacterial sialadenitis; start broad‑spectrum antibiotics, hydrate, apply warm compresses, and massage the gland.",
-  "You suspect sialolithiasis but ultrasound is unavailable – how do you proceed? — Encourage high‑fluid intake, sour candy, gland massage; if pain persists, arrange referral for sialendoscopy or surgical removal.",
-  "A patient with dry mouth, positive anti‑SSA antibodies, and normal salivary gland ultrasound – what is the diagnosis and long‑term care? — Primary Sjögren syndrome; provide saliva substitutes, pilocarpine if available, and schedule regular dental reviews.",
-  "How does secretory IgA protect the oral cavity and why is its deficiency clinically important? — IgA neutralises microbes and prevents adherence to mucosa; deficiency predisposes to recurrent oral candidiasis and severe caries.",
-  "What features distinguish tuberculous parotitis from a malignant parotid tumour on examination? — TB often has systemic symptoms (weight loss, night sweats), a softer, fluctuant mass, and may respond to anti‑TB therapy; malignancy is usually firm, fixed, and progressive.",
-  "Why is ampicillin‑sulbactam preferred for acute bacterial sialadenitis in a low‑resource setting? — It covers the common pathogens (Staph aureus, anaerobes) in a single IV/PO regimen, reducing need for multiple drugs.",
-  "When is botulinum toxin indicated for salivary gland disease and what are its risks? — Used for refractory drooling in neurologic patients; risks include dry mouth, dysphagia, and transient weakness of nearby muscles."
+  "What is the most common bacterial cause of acute parotitis in low-resource settings and how is it differentiated from viral mumps — Bacterial typically presents with unilateral painful swelling, fever, and trismus; viral mumps is bilateral, often with parotid tenderness without fever, and orchitis may occur in post-pubertal males.",
+  "A patient presents with a painful, tender, warm swelling of the parotid gland; what sign on examination confirms the diagnosis — fluctuance or pus pointing indicates abscess formation requiring incision and drainage.",
+  "Why is corticosteroids generally avoided in the management of acute bacterial parotitis — they may mask infection signs, impair leukocyte function, and worsen outcomes; antibiotics and supportive care are mainstay.",
+  "A patient with suspected Sjogren’s syndrome reports dry mouth and dry eyes; what confirmatory test is key — labial salivary gland biopsy showing focal lymphocytic sialadenitis with focus score ≥1 is diagnostic.",
+  "What oral manifestation is strongly associated with HIV in low-resource settings and how does it relate to salivary flow — candidiasis is common due to reduced antimicrobial factors from hyposalivation.",
+  "A malnourished child presents with diffuse mucosal swelling and fissured lips; which nutritional deficiency should be considered — riboflavin (B2) deficiency causes angular stomatitis and glossitis.",
+  "In a patient with recurrent parotid swelling triggered by eating, which condition is suspected and what confirms the diagnosis — sialectasis or ductal calculi on sialography or ultrasound confirms chronic sialadenitis.",
+  "A patient with painful swelling of one parotid gland, fever, and elevated inflammatory markers; which viral infection must be excluded — mumps virus; diagnosis is clinical with parotid swelling and orchitis in post-pubertal males.",
+  "Why is botulinum toxin injection considered for severe refractory sialorrhea — it reduces salivary output by blocking cholinergic stimulation; traditionally anticholinergics caused systemic side effects.",
+  "A renal transplant patient on immunosuppressants presents with a painful, indurated parotid swelling; what is the most likely diagnosis — recurrent bacterial sialadenitis due to stasis and flora; manage with antibiotics and hydration.",
+  "What is the role of sialography in salivary gland disease — it visualises ductal anatomy and sialectasis; however, ultrasound is preferred first-line in low-resource settings for stones and abscess."
+ ],
+ "mcqs": [
+  {
+   "q": "A 5-year-old child presents with acute unilateral facial swelling, fever, and trismus. Examination reveals a tender, indurated mass over the angle of the jaw with purulent drainage from the Stensen's duct orifice. Which salivary gland is most commonly affected in this condition?",
+   "o": [
+    "Parotid gland",
+    "Submandibular gland",
+    "Sublingual gland",
+    "Minor salivary glands",
+    "Accessory salivary tissue"
+   ],
+   "a": 1,
+   "e": "The submandibular gland is the most common site of acute bacterial sialadenitis, particularly in children, due to its longer, tortuous duct and saliva stasis. The parotid gland is more commonly affected by viral infections like mumps. The described purulent drainage from Stensen's duct (parotid duct) would point to parotid disease, but the clinical scenario of acute onset with trismus and submandibular location is classic for submandibular sialadenitis."
+  },
+  {
+   "q": "A 30-year-old presents with a painless, slow-growing, firm mass in the floor of the mouth discovered 3 months ago. Ultrasound shows a well-circumscribed 2 cm lesion. Which investigation is most appropriate next?",
+   "o": [
+    "Fine needle aspiration cytology",
+    "Sialography",
+    "CT scan with contrast",
+    "MRI",
+    "Blood cultures"
+   ],
+   "a": 0,
+   "e": "Fine needle aspiration cytology (FNAC) is the investigation of choice for a palpable salivary gland mass to establish diagnosis before planning excision. Sialography is invasive and generally reserved for sialectasis or ductal pathology. Imaging (CT/MRI) is for assessing extent or suspected malignancy invasion, not initial diagnosis."
+  },
+  {
+   "q": "A 40-year-old presents with a 6-month history of dry mouth and dry eyes. Laboratory investigations show a positive rheumatoid factor and anti-SSA (Ro) antibodies. Which score/system is used to diagnose the underlying sicca syndrome?",
+   "o": [
+    "ACR/EULAR classification criteria for primary Sjögren's syndrome",
+    "Lund-Mackay scoring system",
+    "Staging system for HIV-associated salivary disease",
+    "Salivary gland ultrasound grading",
+    "Stones Grading System"
+   ],
+   "a": 0,
+   "e": "The ACR/EULAR classification criteria are the standard system for diagnosing primary Sjögren's syndrome. They incorporate objective measures of ocular involvement (Schirmer's test, ocular staining), oral involvement (unstimulated whole saliva flow rate), and serology (anti-SSA/Ro positivity). A score of 4 or more classifies the patient."
+  },
+  {
+   "q": "A 60-year-old presents with a painful, swollen, warm right parotid gland. Intraoral examination reveals a 5 mm calculus in the Stensen's duct. What is the most appropriate initial management?",
+   "o": [
+    "Immediate surgical excision",
+    "Antibiotics alone",
+    "Warm compresses, massage, and sialagogues",
+    "Radiotherapy",
+    "Observation only"
+   ],
+   "a": 2,
+   "e": "Initial management of a small, symptomatic sialolith includes conservative measures: warm compresses, gentle gland massage, and sialagogues (such as sour candies or lemon juice) to stimulate saliva flow and express the stone. Antibiotics are added if there is evidence of acute infection/abscess. Definitive treatment (surgery or lithotripsy) is reserved for recurrent or large stones."
+  },
+  {
+   "q": "A 5-year-old child presents with acute unilateral parotid swelling, fever, and trismus. Which complication is most likely if the infection spreads along the parotid duct?",
+   "o": [
+    "Stridor and airway obstruction",
+    "Fistula formation into the oral cavity",
+    "Permanent facial nerve paralysis",
+    "Ductal calculi causing recurrent swelling",
+    "Metastatic lymphadenopathy in the neck"
+   ],
+   "a": 3,
+   "e": "The parotid duct (Stensen's duct) runs across the masseter muscle; calculi or strictures cause recurrent obstructive swelling. Airway obstruction is rare. Facial nerve involvement suggests deep lobe parotiditis, not simple ductal spread."
+  },
+  {
+   "q": "A 30-year-old HIV-positive patient presents with a painful, tender submandibular swelling that fluctuates with meals. Which diagnosis best fits this presentation?",
+   "o": [
+    "Sjögren's syndrome",
+    "Ranula",
+    "Submandibular gland calculus",
+    "Lymphoepithelial cyst",
+    "Salivary gland tuberculosis"
+   ],
+   "a": 2,
+   "e": "Intermittent swelling related to eating suggests a ductal calculus (sialolithiasis). Ranula is usually painless and fluctuant. Tuberculosis is uncommon and typically presents with chronic matted lymphadenopathy."
+  },
+  {
+   "q": "In a resource-limited setting, a patient presents with diffuse, painless bilateral parotid enlargement. Which investigation is most appropriate as an initial step?",
+   "o": [
+    "CT scan of the neck with contrast",
+    "Fine needle aspiration cytology",
+    "Serum IgG4 levels",
+    "Ultrasound with colour Doppler",
+    "Sialography"
+   ],
+   "a": 3,
+   "e": "Ultrasound is non-invasive, widely available, and can assess glandular architecture, ductal dilation, and vascularity. CT is reserved for suspected masses or deep lobe disease. Sialography is invasive and rarely needed."
+  },
+  {
+   "q": "A 25-year-old presents with recurrent episodes of painful unilateral parotid swelling triggered by eating, but imaging shows no calculi. Which condition is most likely?",
+   "o": [
+    "Recurrent sialadenitis due to ductal stenosis",
+    "Mumps infection",
+    "Parotid gland tumour",
+    "Sjögren's syndrome",
+    "Acute viral parotitis"
+   ],
+   "a": 0,
+   "e": "Recurrent post-prandial swelling without calculi suggests ductal stenosis or functional obstruction, often idiopathic or due to prior inflammation. Mumps typically causes bilateral diffuse swelling and is self-limited."
+  },
+  {
+   "q": "Which clinical feature reliably distinguishes acute bacterial sialadenitis from viral parotitis (e.g., mumps) in a low-resource setting?",
+   "o": [
+    "Bilateral symmetric swelling",
+    "High-grade fever and rigors",
+    "Unilateral swelling with marked tenderness and overlying erythema",
+    "Watery salivary discharge",
+    "Presence of anti-SSA antibodies"
+   ],
+   "a": 2,
+   "e": "Acute bacterial infection characteristically presents with unilateral pain, tenderness, erythema, and often fever. Viral parotitis is often bilateral, softer, and may lack marked local erythema."
+  },
+  {
+   "q": "A patient with suspected autoimmune pancreatitis presents with painless jaundice and a diffusely enlarged 'sausage-shaped' pancreas. Which salivary gland finding would support a diagnosis of IgG4-related disease?",
+   "o": [
+    "Hard, stony calculi in the submandibular ducts",
+    "Bilateral painless parotid swelling with lymphocytic infiltration on biopsy",
+    "Unilateral tender swelling with pus expression",
+    "Atrophic glands with fatty replacement",
+    "Multiple microcysts on ultrasound"
+   ],
+   "a": 1,
+   "e": "IgG4-related disease frequently involves the salivary glands, causing bilateral painless swelling and lymphocytic (lymphoepithelial) infiltration. Hard calculi are typical of chronic sclerosing sialadenitis, not IgG4 disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the typical clinical presentation of acute bacterial parotitis in a low-resource setting.",
+   "marks": 5,
+   "answer": "Sudden onset unilateral facial pain, swelling, and tenderness over the parotid gland, often with fever and trismus. Mouth opening may be limited. Purulent discharge from Stensen's duct may be expressed. Systemic symptoms may be present if sepsis develops."
+  },
+  {
+   "q": "List three risk factors for developing sialolithiasis (salivary gland stones).",
+   "marks": 5,
+   "answer": "Dehydration, local trauma or injury to the duct, and chronic infection or inflammation causing ductal narrowing. Dietary factors and certain medications reducing saliva flow also contribute."
+  },
+  {
+   "q": "Explain the mechanism of sicca symptoms in Sjögren's syndrome.",
+   "marks": 5,
+   "answer": "Autoimmune destruction of salivary gland acini by T-lymphocytes and autoantibodies (anti-Ro/SSA, anti-La/SSB). This lymphocytic infiltration leads to fibrosis and loss of secretory function, resulting in dry mouth and dry eyes."
+  },
+  {
+   "q": "Describe the clinical features and diagnostic approach for acute viral parotitis (mumps).",
+   "marks": 5,
+   "answer": "Parotid swelling, tenderness, and fever, typically bilateral and self-limiting. Diagnosis is clinical; confirm by rising anti-mumps IgG/IgM or PCR from urine/saliva. Orchitis may occur post-pubertally. Isolation and notification are required."
+  },
+  {
+   "q": "Outline the indications for sialography in salivary gland disease.",
+   "marks": 5,
+   "answer": "Sialography is indicated for suspected sialolithiasis when ultrasound is inconclusive, for chronic recurrent sialadenitis of unknown cause, or to evaluate ductal strictures and neoplasms. It visualises ductal anatomy and filling defects."
+  },
+  {
+   "q": "Describe the management of an acute exacerbation of chronic sialadenitis.",
+   "marks": 5,
+   "answer": "Analgesics, hydration, and gentle massage to promote drainage. Antibiotics if signs of acute bacterial infection (purulent discharge, high fever). Treat underlying cause such as stones or stricture. Refer for surgical intervention if conservative measures fail."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathophysiology, clinical features, investigations, and management of chronic sialadenitis.",
+   "marks": 20,
+   "answer": "Chronic Sialadenitis: Causes and Pathophysiology (2 marks) Chronic sialadenitis results from recurrent or persistent inflammation of a major salivary gland, most commonly the parotid or submandibular gland. It may be due to recurrent obstructive causes like sialolithiasis (stones) causing ductal stasis, or chronic infection. Autoimmune conditions such as Sjögren's syndrome also cause chronic lymphocytic infiltration and glandular destruction. Clinical Features (3 marks) Patients typically present with recurrent episodes of gland swelling and pain, often triggered by meals (sialorrhoea or eating stimulates secretion but obstruction prevents drainage). Between episodes, the gland may be firm, enlarged, and mildly tender. Chronic cases may show glandular fibrosis and ductal ectasia. Systemic symptoms are usually absent unless an acute flare occurs. Investigations (3 marks) Initial assessment includes clinical examination and sialometry to assess salivary flow. Ultrasound is the first-line imaging modality to detect stones, ductal dilation, or abscess. Sialography may be used to visualise ductal anatomy and strictures when ultrasound is inconclusive. Fine needle aspiration cytology (FNAC) is indicated if a mass is suspected to exclude neoplasm. Blood tests may look for autoimmune markers if Sjögren's is suspected. Management (6 marks) Acute exacerbations are managed with analgesia, aggressive hydration, and gland massage to promote drainage. Antibiotics are reserved for confirmed acute bacterial infection (purulent discharge, high fever). Addressing the underlying cause is essential: sialoliths may be managed with conservative measures, extracorporeal shock wave lithotripsy, or surgical removal. For strictures, dilation or stenting may be performed. In chronic refractory cases or suspected neoplasm, surgical excision of the affected gland is indicated. Supportive care includes good oral hygiene and sialogogues to maintain flow. Complications (6 marks) Complications of chronic sialadenitis include recurrent acute infections, formation of abscesses requiring incision and drainage, and persistent glandular dysfunction. Long-standing inflammation and fibrosis can lead to permanent loss of glandular function. In cases associated with Sjögren's syndrome, there is an increased risk of lymphoma development within the affected gland. Recurrent obstruction can lead to ductal dilatation and mucocoele formation."
+  }
  ],
  "related": [
-  "Oral Mucosal Immunity",
-  "Sjögren Syndrome",
-  "Mumps Virus Infection",
-  "Salivary Gland Tumours",
-  "Dental Caries Pathogenesis",
-  "HIV‑Associated Salivary Gland Disease"
+  "Mumps",
+  "Sjogren’s syndrome",
+  "Sialadenitis",
+  "Xerostomia",
+  "Oral candidiasis",
+  "MALT lymphoma",
+  "Riboflavin deficiency",
+  "HIV oral manifestations"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-30",
+ "model": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,163 +1,423 @@
 {
  "medical": true,
+ "clinicalScope": "Diabetes mellitus in adults in East African and other low-resource hospitals",
+ "title": "Chemical Pathology of Diabetes Mellitus",
  "subject": "Pathology",
- "summary": "Chemical pathology studies the biochemical changes in disease. It links clinical signs to laboratory tests, guiding diagnosis and management. Clinicians use these tests to confirm, stage, and monitor conditions.",
+ "summary": "Diabetes mellitus means the blood glucose stays too high because insulin is lacking or does not work properly. Technically, it is a group of metabolic disorders defined by chronic hyperglycaemia from defects in insulin secretion, insulin action, or both. Persistent high glucose damages small and large blood vessels and nerves over time.",
  "aka": [
-  "Clinical Chemistry",
-  "Laboratory Medicine"
+  "Diabetes",
+  "Sugar disease"
+ ],
+ "glance": [
+  {
+   "a": "Types",
+   "b": "Type 1, type 2, gestational, and other specific types."
+  },
+  {
+   "a": "Key tests",
+   "b": "Fasting plasma glucose, random glucose, HbA1c, oral glucose tolerance test."
+  },
+  {
+   "a": "Diagnosis cut-offs",
+   "b": "Fasting 7.0 or more, random 11.1 or more with symptoms, HbA1c 6.5 percent or more, 2-hour OGTT 11.1 or more."
+  },
+  {
+   "a": "Classic triad",
+   "b": "Polyuria, polydipsia, weight loss; may present with ketoacidosis."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Chemical pathology is the analysis of body fluids and tissues for metabolic, hormonal, and toxic substances. Diagnosis relies on quantitative tests that reflect organ function or disease activity.",
+   "h": "Definition and classification",
+   "p": "Diabetes mellitus is a group of metabolic diseases characterised by chronic hyperglycaemia resulting from defects in insulin secretion, insulin action, or both. It is classified by cause and clinical features rather than by blood glucose alone.",
    "b": [
-    "Measures enzymes, electrolytes, hormones, toxins"
-   ],
+    "Type 1 diabetes: absolute insulin deficiency from autoimmune beta-cell destruction, often presents in childhood or young adulthood.",
+    "Type 2 diabetes: insulin resistance with relative insulin deficiency, common in adults and linked to excess body weight.",
+    "Gestational diabetes: glucose intolerance first recognised during pregnancy, usually resolves after delivery.",
+    "Other specific types: genetic defects of beta-cell function, pancreatic disease, endocrinopathies, drug- or chemical-induced diabetes.",
+    "Hyperglycaemia is confirmed by plasma glucose or HbA1c above standard diagnostic cut-offs on repeat testing.",
+    "Symptomatic hyperglycaemia with random glucose 11.1 or more can diagnose without fasting."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Type 1 diabetes results from autoimmune destruction of pancreatic beta cells, often with genetic susceptibility. Type 2 diabetes arises from insulin resistance combined with inadequate compensatory insulin secretion.",
+   "b": [
+    "Family history of diabetes increases risk for both type 1 and type 2 diabetes.",
+    "Excess body weight, especially central adiposity, drives insulin resistance in type 2 diabetes.",
+    "Physical inactivity and diets high in refined carbohydrates raise type 2 diabetes risk.",
+    "Autoimmune markers such as GAD or islet cell antibodies support type 1 diabetes.",
+    "Age over 35 years, prior gestational diabetes, and polycystic ovary syndrome increase type 2 diabetes risk.",
+    "Pancreatitis, pancreatectomy, glucocorticoids, and thiazides can cause secondary diabetes."
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "The sequence runs from insulin deficiency or resistance to hyperglycaemia, then to osmotic symptoms and vascular damage. Each step produces measurable clinical or laboratory changes.",
+   "b": [
+    "Insulin deficiency or resistance reduces glucose uptake by muscle and adipose tissue, raising blood glucose.",
+    "Hepatic glucose output increases because insulin cannot suppress gluconeogenesis and glycogenolysis.",
+    "Plasma glucose rises above the renal threshold, causing glucosuria and osmotic diuresis.",
+    "Water loss produces polyuria, thirst, polydipsia, dehydration, and weight loss.",
+    "Lipolysis increases, free fatty acids form ketone bodies, and metabolic acidosis may develop in type 1 diabetes.",
+    "Chronic hyperglycaemia causes non-enzymatic glycosylation of proteins, injuring small and large vessels and nerves."
+   ]
+  },
+  {
+   "h": "Gross morphology",
+   "p": "Organs show the effects of long-term hyperglycaemia and microvascular and macrovascular disease. Changes are often diffuse rather than forming a single mass.",
+   "b": [
+    "Pancreas may be normal in type 2 diabetes or show reduced beta-cell mass in long-standing type 1 diabetes.",
+    "Kidneys show diffuse glomerular and tubular basement membrane thickening with nodular glomerulosclerosis.",
+    "Eyes show retinal microaneurysms, haemorrhages, exudates, and possible retinal detachment.",
+    "Heart and aorta show accelerated atherosclerosis with plaque formation in coronary and carotid arteries.",
+    "Peripheral nerves show segmental demyelination and axonal loss, especially in the lower limbs.",
+    "Feet may show ulceration, gangrene, and Charcot joint changes from neuropathy and vascular disease."
+   ]
+  },
+  {
+   "h": "Microscopic morphology",
+   "p": "Diabetes mellitus is a disorder of blood glucose regulation caused by insulin deficiency or insulin resistance. Histology shows changes in pancreatic islets and target organs.",
+   "b": [
+    "Pancreatic islets show beta cell depletion with relative alpha cell preservation in type 1 diabetes.",
+    "Islet amyloid deposition from amylin is common in longstanding type 2 diabetes.",
+    "Capillary basement membrane thickening occurs in kidney glomeruli and small vessels.",
+    "Mesangial expansion and nodular sclerosis (Kimmelstiel-Wilson nodules) occur in diabetic nephropathy.",
+    "Retinal microaneurysms, dot-blot haemorrhages, and hard exudates are seen in diabetic retinopathy.",
+    "Peripheral nerve shows axonal degeneration and segmental demyelination in diabetic neuropathy."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Hyperglycaemia causes osmotic diuresis, thirst, and weight loss. Chronic hyperglycaemia damages small and large blood vessels and nerves.",
+   "b": [
+    "Polyuria: increased urine volume from glucose-induced osmotic diuresis.",
+    "Polydipsia: increased thirst from dehydration and hyperosmolality.",
+    "Polyphagia: increased hunger from inability to use glucose for energy.",
+    "Weight loss despite increased intake from catabolism and fluid loss.",
+    "Fatigue and blurred vision from hyperglycaemia and lenticular swelling.",
+    "Recurrent infections and poor wound healing from impaired immunity and microangiopathy."
+   ]
+  },
+  {
+   "h": "Investigations and diagnostic criteria",
+   "p": "Plasma glucose and HbA1c confirm diabetes and distinguish it from stress hyperglycaemia. Repeat testing on another day is required unless symptoms are unequivocal.",
    "t": [
     {
-     "a": "Serum creatinine",
-     "b": "Renal function; high indicates impaired filtration"
+     "a": "Fasting plasma glucose",
+     "b": "Diagnoses diabetes if 7.0 mmol/L or more after 8 hours of fasting; normal is below 6.1 mmol/L."
     },
     {
-     "a": "AST/ALT",
-     "b": "Liver injury; high suggests hepatocellular damage"
-    },
-    {
-     "a": "Troponin I/T",
-     "b": "Cardiac muscle injury; high confirms myocardial infarction"
+     "a": "Random plasma glucose",
+     "b": "Diagnoses diabetes if 11.1 mmol/L or more with classic symptoms of hyperglycaemia."
     },
     {
      "a": "HbA1c",
-     "b": "Glycaemic control over 3 months; high indicates diabetes"
+     "b": "Diagnoses diabetes if 6.5 percent or more; reflects average glucose over 2 to 3 months."
     },
     {
-     "a": "Prothrombin time/INR",
-     "b": "Coagulation status; prolonged indicates clotting factor deficiency or anticoagulant effect"
+     "a": "Urine dipstick glucose",
+     "b": "Suggests hyperglycaemia but is not diagnostic; positive when renal threshold is exceeded."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by laboratory thresholds and clinical context. Staging uses established systems such as the Child‑Pugh score for liver disease or the Ranson criteria for pancreatitis.",
+   "h": "Grading and staging",
+   "p": "Diabetes is classified by aetiology rather than staged by tumour spread. Complications are graded by organ-specific severity systems.",
    "b": [
-    "Use lab values to classify mild, moderate, severe"
+    "Type 1 diabetes: autoimmune beta cell destruction, usually absolute insulin deficiency.",
+    "Type 2 diabetes: insulin resistance with relative insulin deficiency, most common form.",
+    "Gestational diabetes: glucose intolerance first identified in pregnancy.",
+    "Diabetic retinopathy: mild non-proliferative to severe non-proliferative to proliferative disease.",
+    "Diabetic nephropathy: staged by urine albumin-creatinine ratio and estimated glomerular filtration rate.",
+    "Diabetic foot: graded by ulcer depth, infection, and ischaemia using the University of Texas system."
+   ]
+  },
+  {
+   "h": "Complications and prognosis",
+   "p": "Diabetes mellitus causes high blood glucose that damages small and large blood vessels over time. Good control lowers risk of serious complications.",
+   "b": [
+    "Diabetic ketoacidosis presents with vomiting, deep fast breathing, fruity breath, dehydration and high ketones.",
+    "Hyperosmolar hyperglycaemic state causes severe dehydration, very high glucose and altered consciousness without major ketoacidosis.",
+    "Retinopathy damages retinal vessels and can cause progressive vision loss or blindness.",
+    "Nephropathy damages glomeruli, causing proteinuria, declining kidney function and possible kidney failure.",
+    "Peripheral and autonomic neuropathy causes numbness, pain, foot ulcers and gastrointestinal or bladder problems.",
+    "Macrovascular disease raises risk of heart attack, stroke and peripheral arterial disease."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Treatment aims to keep blood glucose near normal while avoiding hypoglycaemia. Lifestyle change is the foundation for all patients.",
+   "b": [
+    "Type 1 diabetes requires lifelong insulin because pancreatic beta cells produce little or no insulin.",
+    "Type 2 diabetes starts with diet, weight loss and exercise; add metformin if targets are not met.",
+    "Sulfonylureas increase insulin release and can cause hypoglycaemia and weight gain.",
+    "Insulin is used in type 2 diabetes when oral agents fail or during severe illness or surgery.",
+    "Treat blood pressure and lipids to reduce macrovascular complications.",
+    "Screen eyes, kidneys and feet regularly to detect complications early."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "Chronic hyperglycaemia injures tissues through glucose toxicity, advanced glycosylation and sorbitol accumulation. These mechanisms explain both microvascular and macrovascular disease.",
+   "b": [
+    "Persistent high glucose causes islet amyloid deposition and progressive beta cell loss in type 2 diabetes.",
+    "Autoimmune destruction of pancreatic beta cells causes absolute insulin deficiency in type 1 diabetes.",
+    "Glomerular basement membrane thickening and mesangial expansion cause diabetic nephropathy and proteinuria.",
+    "Microangiopathy and nerve ischaemia cause reduced sensation and poor wound healing in the foot.",
+    "Accelerated atherosclerosis in large vessels increases myocardial infarction and stroke risk.",
+    "Cataract formation occurs when lens sorbitol accumulation causes osmotic swelling and opacity."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about the classic symptoms, risk factors, medication adherence and complications. Examine weight, blood pressure, feet and pulses.",
+   "b": [
+    "Polyuria, polydipsia, polyphagia and weight loss suggest new or poorly controlled diabetes.",
+    "Check fasting plasma glucose, random glucose and HbA1c to confirm diagnosis and control.",
+    "HbA1c below 7 percent is a common general target; individualise based on age and comorbidities.",
+    "Inspect feet for ulcers, calluses and reduced sensation using a monofilament where available.",
+    "Look for acanthosis nigricans as a skin marker of insulin resistance in type 2 diabetes.",
+    "Distinguish diabetic ketoacidosis from hyperosmolar state by ketone level and degree of dehydration."
    ],
    "t": [
     {
-     "a": "Ranson criteria",
-     "b": "Predicts mortality in acute pancreatitis; >3 points = high risk"
+     "a": "Fasting plasma glucose",
+     "b": "7.0 mmol/L or more on two occasions confirms diabetes; below 6.1 is normal."
     },
     {
-     "a": "Child‑Pugh",
-     "b": "Assesses cirrhosis severity; higher points = worse prognosis"
+     "a": "HbA1c",
+     "b": "6.5 percent or more confirms diabetes; reflects average glucose over about three months."
+    },
+    {
+     "a": "Oral glucose tolerance test",
+     "b": "11.1 mmol/L or more at two hours confirms diabetes; useful when fasting glucose is uncertain."
     }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Common causes vary by setting. In low‑resource areas, infections (HIV, TB, malaria, hepatitis B), nutritional deficiencies, and herbal toxins are frequent culprits.",
-   "b": [
-    "Autoimmune: lupus, rheumatoid arthritis"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often show nonspecific symptoms: fatigue, jaundice, abdominal pain, or altered mental status. Lab abnormalities guide the differential.",
-   "b": [
-    "Abdominal pain with lipase >3× ULN points to pancreatitis"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Tests answer specific pathophysiological questions. When unavailable, clinical judgment and alternative markers are used.",
-   "b": [
-    "Use bedside tests when lab access is limited"
-   ],
-   "t": [
-    {
-     "a": "Point‑of‑care glucose",
-     "b": "Detects hypoglycaemia; low glucose = urgent treatment"
-    },
-    {
-     "a": "Rapid malaria test",
-     "b": "Confirms parasitemia; positive = treat with antimalarial"
-    },
-    {
-     "a": "Urine dipstick",
-     "b": "Detects proteinuria; high protein suggests nephrotic syndrome"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Certain lab patterns predict imminent danger. Prompt recognition prevents mortality.",
-   "b": [
-    "Markedly low platelets with bleeding → consumptive coagulopathy"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause, then support organ function. Drug choice considers efficacy, safety, and local availability.",
-   "b": [
-    "Anticoagulants for thrombotic events, avoiding bleeding risks"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring of key biomarkers assesses treatment response. Prevention focuses on vaccination, safe practices, and education.",
-   "b": [
-    "Vaccinate against hepatitis B and influenza"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Some conditions mimic biochemical patterns; clinical context distinguishes them.",
-   "b": [
-    "Thyrotoxicosis vs pheochromocytoma"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain factors can distort lab values, leading to misdiagnosis.",
-   "b": [
-    "Severe dehydration concentrates electrolytes"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Acute renal failure with rising creatinine and oliguria",
-  "Severe hyperkalaemia with ECG changes",
-  "High troponin with chest pain",
-  "Markedly elevated liver enzymes with jaundice"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the most common cause of acute kidney injury in low‑resource settings?",
-   "a": "Severe dehydration from diarrhoea or malaria, and infections like leptospirosis."
+   "q": "What is chemical pathology?",
+   "a": "Clinical biochemistry studies chemical and biochemical changes in disease by analysing body fluids such as blood and urine."
   },
   {
-   "q": "Why is HbA1c useful in diabetes management?",
-   "a": "It reflects average glucose over 2–3 months, guiding long‑term control."
+   "q": "How do laboratory results guide care?",
+   "a": "They confirm diagnosis, classify severity, stage disease, and monitor treatment response."
   },
   {
-   "q": "When should I order a liver function panel?",
-   "a": "Any patient with jaundice, abdominal pain, or unexplained fatigue."
+   "q": "What samples are commonly analysed?",
+   "a": "Blood, urine, and other body fluids are used to measure enzymes, electrolytes, hormones, and metabolites."
   }
  ],
  "exam": [
-  "Explain how serum creatinine reflects glomerular filtration rate and its limitations in malnourished patients.",
-  "Describe the Ranson criteria for acute pancreatitis and how they guide treatment decisions.",
-  "Discuss the differential diagnosis of elevated AST/ALT and the role of viral serology."
+  "Define chemical pathology — Study of biochemical changes in disease through analysis of body fluids such as blood and urine.",
+  "Name analytes measured — Enzymes, electrolytes, hormones, toxins, and metabolites.",
+  "Why measure lipase in abdominal pain — A value three times or more the upper limit of normal supports acute pancreatitis.",
+  "Why low calcium matters in pancreatitis — Fat saponification consumes calcium and marks a poor prognostic sign.",
+  "How tests stage disease — Laboratory values classify conditions as mild, moderate, or severe.",
+  "When to use bedside tests — When laboratory access is limited, bedside tests give rapid information.",
+  "How chemical pathology links to clinical signs — It connects abnormal biochemistry with patient presentation and examination findings.",
+  "Why confirm diagnosis with tests — Clinical suspicion must be supported by objective laboratory evidence.",
+  "How tests monitor management — Repeat measurements show whether treatment is improving or worsening the abnormality.",
+  "What body fluids are analysed — Blood and urine are the main specimens, with other fluids used when indicated."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with polyuria, polydipsia, weight loss and fatigue has a random plasma glucose of 12 mmol/L. Which single result confirms diabetes mellitus on a separate day?",
+   "o": [
+    "Fasting plasma glucose 5.5 mmol/L",
+    "Fasting plasma glucose 7.0 mmol/L or more",
+    "HbA1c 5.8%",
+    "Random glucose 10.0 mmol/L with symptoms",
+    "Oral glucose tolerance test 2-hour value 7.5 mmol/L"
+   ],
+   "a": 1,
+   "e": "Diabetes is confirmed by fasting plasma glucose 7.0 mmol/L or more on a separate day. Fasting 5.5 is normal, HbA1c 5.8% is below the diagnostic threshold, random 10.0 without repeat confirmation is insufficient, and 2-hour 7.5 is below the diabetes threshold of 11.1 mmol/L or more."
+  },
+  {
+   "q": "Which investigation best reflects average glycaemia over the previous 2 to 3 months?",
+   "o": [
+    "Fasting plasma glucose",
+    "Random plasma glucose",
+    "Urine dipstick glucose",
+    "Glycated haemoglobin",
+    "C-peptide"
+   ],
+   "a": 3,
+   "e": "Glycated haemoglobin reflects mean blood glucose over the lifespan of red cells, about 2 to 3 months. Fasting and random glucose show current values only, urine glucose is insensitive and variable, and C-peptide assesses insulin secretion, not glycaemia."
+  },
+  {
+   "q": "A patient with diabetes has persistent hyperglycaemia, vomiting, deep rapid breathing and acetone breath. Which complication is most likely?",
+   "o": [
+    "Hyperosmolar hyperglycaemic state",
+    "Diabetic ketoacidosis",
+    "Hypoglycaemia",
+    "Lactic acidosis",
+    "Hyperglycaemic hyperosmolar non-ketotic coma"
+   ],
+   "a": 1,
+   "e": "Deep rapid breathing (Kussmaul respiration) and acetone breath indicate ketoacidosis from insulin deficiency. Hyperosmolar states usually lack marked ketosis and acidosis, hypoglycaemia causes sweating and confusion, and lactic acidosis does not typically give acetone breath."
+  },
+  {
+   "q": "Which chronic complication of diabetes results from damage to small blood vessels in the retina?",
+   "o": [
+    "Diabetic retinopathy",
+    "Diabetic nephropathy",
+    "Diabetic neuropathy",
+    "Coronary artery disease",
+    "Peripheral arterial disease"
+   ],
+   "a": 0,
+   "e": "Diabetic retinopathy is a microvascular complication affecting retinal capillaries. Nephropathy affects the glomeruli, neuropathy affects nerves, and coronary artery disease and peripheral arterial disease are macrovascular complications."
+  },
+  {
+   "q": "A patient with long-standing diabetes has reduced sensation in a stocking-glove distribution. Which complication is this?",
+   "o": [
+    "Autonomic neuropathy",
+    "Peripheral sensory neuropathy",
+    "Mononeuropathy",
+    "Radiculopathy",
+    "Myopathy"
+   ],
+   "a": 1,
+   "e": "Distal symmetric sensory loss in a stocking-glove pattern is classic diabetic peripheral sensory neuropathy. Autonomic neuropathy affects bladder, gut or cardiovascular function, mononeuropathy involves a single nerve, radiculopathy follows a nerve root, and myopathy causes proximal weakness."
+  },
+  {
+   "q": "Which finding supports a diagnosis of diabetic nephropathy?",
+   "o": [
+    "Hyperglycaemia only",
+    "Increased urinary albumin excretion",
+    "Elevated serum amylase",
+    "Low serum calcium",
+    "Raised serum creatine kinase"
+   ],
+   "a": 1,
+   "e": "Diabetic nephropathy is identified by increased urinary albumin excretion, often starting as microalbuminuria. Serum amylase relates to pancreatitis, low calcium can occur in acute pancreatitis, and creatine kinase indicates muscle injury."
+  },
+  {
+   "q": "A 45-year-old male presents with polyuria, polydipsia, and weight loss. Random blood glucose is 14.2 mmol/L. Which investigation is the single best confirmatory test for diagnosis?",
+   "o": [
+    "Random blood glucose alone",
+    "Fasting plasma glucose",
+    "HbA1c",
+    "Urinalysis for ketones",
+    "Oral glucose tolerance test"
+   ],
+   "a": 2,
+   "e": "HbA1c reflects average glycaemia over 2-3 months and is the WHO-recommended diagnostic threshold (≥6.5%). Random glucose confirms hyperglycaemia but HbA1c confirms the chronic diagnosis. Fasting glucose requires strict fasting which is often impractical in resource-limited settings."
+  },
+  {
+   "q": "A previously diagnosed Type 2 diabetes patient presents with Kussmaul breathing. Which metabolic derangement is the most likely cause?",
+   "o": [
+    "Hypoglycaemia",
+    "Metabolic acidosis",
+    "Hyperkalaemia",
+    "Respiratory alkalosis",
+    "Hyponatraemia"
+   ],
+   "a": 1,
+   "e": "Kussmaul breathing is a compensatory mechanism for diabetic ketoacidosis (DKA), which presents with metabolic acidosis. The deep, rapid respirations attempt to blow off CO2 to correct the low pH. Hypoglycaemia causes tachycardia and sweating, not Kussmaul breathing."
+  },
+  {
+   "q": "A 60-year-old male with Type 2 diabetes presents with sudden painless vision loss. Fundoscopy reveals dot-and-blot hemorrhages and exudates. Which complication is most likely?",
+   "o": [
+    "Cataract",
+    "Glaucoma",
+    "Proliferative diabetic retinopathy",
+    "Diabetic macular oedema",
+    "Retinal detachment"
+   ],
+   "a": 3,
+   "e": "Diabetic macular oedema (DMO) is the most common cause of visual impairment in diabetes. It results from leakage of fluid and exudates into the macula. While proliferative retinopathy causes neovascularisation, DMO specifically causes the described haemorrhages and exudates with vision loss."
+  },
+  {
+   "q": "A young female with Type 1 diabetes presents with vomiting, abdominal pain, and blood glucose 22 mmol/L. Which electrolyte abnormality is most characteristic of the acute complication?",
+   "o": [
+    "Hyperkalaemia",
+    "Hypokalaemia",
+    "Hyponatraemia",
+    "Hypocalcaemia",
+    "Hyperphosphataemia"
+   ],
+   "a": 1,
+   "e": "In diabetic ketoacidosis, total body potassium is depleted despite often-normal or high initial serum K+ due to acidosis-driven shift. As treatment begins and acidosis corrects, potassium shifts back into cells, risking hypokalaemia. Monitoring and replacing potassium is critical in management."
+  },
+  {
+   "q": "A 55-year-year male with Type 2 diabetes presents with a foot ulcer and pale, cool foot. Pedal pulses are present. Which complication is most likely?",
+   "o": [
+    "Charcot joint",
+    "Diabetic neuropathy",
+    "Peripheral arterial disease",
+    "Gangrene",
+    "Cellulitis"
+   ],
+   "a": 2,
+   "e": "The presence of pulses argues against significant peripheral arterial disease. The description of a painless ulcer in a diabetic with present pulses suggests neuropathy as the primary driver, though ischaemia may coexist. Neuropathy leads to loss of sensation and unnoticed trauma."
+  },
+  {
+   "q": "A patient with known diabetes is being started on antihypertensive therapy. Which class of drugs is contraindicated or requires extreme caution due to effects on glucose metabolism?",
+   "o": [
+    "ACE inhibitors",
+    "ARBs",
+    "Beta-blockers",
+    "Calcium channel blockers",
+    "Diuretics"
+   ],
+   "a": 3,
+   "e": "Some beta-blockers, particularly non-selective ones, can mask hypoglycaemia symptoms (tachycardia, tremor) and may worsen insulin resistance. However, they are not absolutely contraindicated. Thiazide diuretics can raise blood glucose, but beta-blockers pose a greater risk in acute settings regarding symptom recognition."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 35-year-old patient presents with polyuria, polydipsia, and unexplained weight loss. Fasting plasma glucose is 9.5 mmol/L. What is the most likely diagnosis, and what is the next best investigation to confirm it?",
+   "marks": 5,
+   "answer": "The most likely diagnosis is diabetes mellitus. The next best investigation is an HbA1c test, which measures average blood glucose over the past 2-3 months and is used for diagnosis and monitoring. An oral glucose tolerance test (OGTT) is also a valid confirmatory test."
+  },
+  {
+   "q": "A patient with known diabetes presents with fruity breath, Kussmaul respirations, and a blood glucose of 25 mmol/L. What is the most likely diagnosis, and what are the key biochemical abnormalities?",
+   "marks": 5,
+   "answer": "The most likely diagnosis is Diabetic Ketoacidosis (DKA). The key biochemical abnormalities are hyperglycaemia (25 mmol/L or more), ketonemia, and metabolic acidosis with a low bicarbonate level and high anion gap. Arterial blood gas will show a low pH and high ketones."
+  },
+  {
+   "q": "A patient with diabetes presents with blurred vision and a fundoscopy shows microaneurysms and dot-blot haemorrhages. What is the most likely diagnosis, and what is the stage of the disease?",
+   "marks": 5,
+   "answer": "The most likely diagnosis is diabetic retinopathy. The described findings are typical of non-proliferative diabetic retinopathy (NPDR), which is the earliest stage. The presence of microaneurysms and dot-blot haemorrhages confirms this stage. The patient requires referral to an ophthalmologist for laser photocoagulation if severe."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the pathophysiology, clinical features, diagnosis, and management of Diabetic Ketoacidosis (DKA).",
+   "marks": 20,
+   "answer": "Diabetic Ketoacidosis (DKA) is a life-threatening acute complication of diabetes mellitus, characterised by hyperglycaemia, ketosis, and metabolic acidosis. It results from a severe insulin deficiency relative to counter-regulatory hormones (glucagon, catecholamines, cortisol, growth hormone). Insulin deficiency impairs glucose uptake in muscle and adipose tissue, leading to hyperglycaemia. The liver increases gluconeogenesis and glycogenolysis, further raising blood glucose. Simultaneously, lipolysis is unopposed, releasing free fatty acids (FFAs) into the liver. FFAs are oxidised to ketone bodies (acetoacetate, beta-hydroxybutyrate, and acetone). The kidneys excrete the excess glucose as osmotic diuresis, causing severe dehydration and electrolyte loss. Ketone bodies are acidic, overwhelming the body's buffering capacity and causing metabolic acidosis. The clinical features are a triad of polyuria, polydipsia, and polyphagia (polyuria and polydipsia may be new or worsening), accompanied by nausea, vomiting, abdominal pain, Kussmaul respirations, and altered mental status. Diagnosis is based on hyperglycaemia (11.1 mmol/L or more), ketonemia, and metabolic acidosis (venous bicarbonate <15 mmol/L or arterial pH <7.3). Management involves fluid resuscitation to correct dehydration, insulin therapy to suppress lipolysis and ketogenesis, and potassium replacement to prevent hypokalaemia. The primary complication is cerebral oedema, particularly in children, and can lead to permanent neurological damage or death."
+  },
+  {
+   "q": "Explain the pathogenesis of diabetic nephropathy and describe its clinical and laboratory features, including staging.",
+   "marks": 20,
+   "answer": "Diabetic nephropathy is a microvascular complication of diabetes mellitus, leading to progressive kidney damage. Its pathogenesis is multifactorial, involving hyperglycaemia-induced glomerular hyperfiltration, increased intraglomerular pressure, and activation of the renin-angiotensin-aldosterone system (RAAS). Hyperglycaemia promotes the formation of advanced glycation end-products (AGEs), which cause inflammation and fibrosis. It also increases the expression of transforming growth factor-beta (TGF-beta), a key mediator of glomerular scarring. The initial stage is glomerular hyperfiltration, followed by mesangial expansion and thickening of the glomerular basement membrane. This leads to microalbuminuria, which is the hallmark of early nephropathy. The clinical features include proteinuria, hypertension, and progressive renal insufficiency. Management includes tight glycaemic control, blood pressure control (target <130/80 mmHg), and the use of ACE inhibitors or ARBs to slow progression."
+  }
  ],
  "related": [
-  "Hematology",
-  "Endocrinology",
-  "Infectious diseases",
-  "Renal medicine",
-  "Critical care"
+  "Clinical biochemistry",
+  "Electrolyte disorders",
+  "Liver function tests",
+  "Renal function tests",
+  "Cardiac enzymes",
+  "Diabetes mellitus",
+  "Acute pancreatitis",
+  "Acid-base balance"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

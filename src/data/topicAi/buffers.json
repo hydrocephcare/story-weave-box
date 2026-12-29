@@ -1,104 +1,442 @@
 {
  "medical": true,
+ "clinicalScope": "Acid-base buffering systems in patients in East African and other low-resource hospitals",
+ "title": "Buffers in acid-base balance",
  "subject": "Biochemistry & genetics",
- "summary": "Buffers maintain pH by balancing weak acids and bases, crucial for enzyme activity and cellular function. Clinicians use buffer status to assess metabolic and respiratory disorders.",
+ "summary": "Buffers are substances that mop up or release hydrogen ions to keep blood pH steady. Technically, a buffer is a weak acid and its conjugate base that resist pH change when acid or base is added, protecting enzyme activity and cell function.",
  "aka": [
-  "pH stabilizers",
-  "acid–base buffers"
+  "Buffer system",
+  "Acid-base buffer"
+ ],
+ "glance": [
+  {
+   "a": "Main buffer",
+   "b": "Bicarbonate-carbonic acid system in extracellular fluid"
+  },
+  {
+   "a": "Key equation",
+   "b": "Henderson-Hasselbalch: pH equals pKa plus log base over acid"
+  },
+  {
+   "a": "Lung role",
+   "b": "Controls carbon dioxide by altering ventilation"
+  },
+  {
+   "a": "Kidney role",
+   "b": "Reabsorbs bicarbonate and excretes hydrogen ions"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Buffers are systems of a weak acid and its conjugate base (or weak base and conjugate acid) that resist pH change when acids or bases are added.",
+   "h": "Overview and biological role",
+   "p": "Buffers keep body fluid pH within a narrow range so enzymes and cells work normally. They neutralise added acid or base without large pH changes.",
    "b": [
-    "Examples: bicarbonate–CO₂, phosphate, hemoglobin"
+    "Buffers minimise pH change when hydrogen ions enter or leave body fluids.",
+    "Major buffers include bicarbonate, phosphate, proteins and haemoglobin.",
+    "Intracellular proteins and haemoglobin buffer acids inside cells and red cells.",
+    "Bicarbonate is the main extracellular buffer and links to lung and kidney control.",
+    "The lungs regulate pH by changing carbon dioxide removal through ventilation.",
+    "The kidneys regulate pH by reabsorbing bicarbonate and excreting hydrogen ions."
    ]
   },
   {
-   "h": "How it works",
-   "p": "The Henderson–Hasselbalch equation relates pH to the ratio of conjugate base to acid. Small changes in H⁺ are absorbed by the buffer components.",
+   "h": "Structure and key components",
+   "p": "A buffer consists of a weak acid and its conjugate base in comparable amounts. The bicarbonate system uses carbonic acid and bicarbonate ion.",
    "b": [
-    "pH = pKa + log([A⁻]/[HA])"
+    "Weak acid donates hydrogen ions; conjugate base accepts hydrogen ions.",
+    "Bicarbonate-carbonic acid pair is the principal extracellular fluid buffer.",
+    "Phosphate pair buffers urine and intracellular fluid effectively.",
+    "Haemoglobin binds hydrogen ions within red blood cells during oxygen exchange.",
+    "Plasma proteins, especially albumin, contribute to extracellular buffering.",
+    "Buffer capacity is greatest when pH equals the weak acid pKa."
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Added hydrogen ions combine with the conjugate base to form the weak acid. Added base combines with the weak acid to form water and the conjugate base.",
+   "b": [
+    "Hydrogen ions added to blood bind bicarbonate to form carbonic acid.",
+    "Carbonic acid dissociates into water and carbon dioxide.",
+    "Carbon dioxide is removed by the lungs through increased ventilation.",
+    "Base added to blood converts carbonic acid to bicarbonate and water.",
+    "The kidneys reclaim filtered bicarbonate in the proximal tubule.",
+    "Hydrogen ions are secreted in urine in exchange for sodium or ammonium."
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Carbonic anhydrase speeds the interconversion of carbon dioxide, water and bicarbonate. No vitamin cofactor is central to this reaction.",
+   "b": [
+    "Carbonic anhydrase catalyses carbon dioxide plus water to carbonic acid.",
+    "The same enzyme reverses carbonic acid to carbon dioxide and water.",
+    "Carbonic anhydrase is abundant in red blood cells and renal tubule cells.",
+    "Bicarbonate reabsorption in the kidney depends on this enzyme activity.",
+    "Haemoglobin buffering depends on its histidine residues, not an enzyme cofactor.",
+    "Phosphate buffering is a chemical equilibrium without enzyme catalysis."
    ],
    "t": [
     {
-     "a": "Blood gas analysis",
-     "b": "Determines pH, PaCO₂, HCO₃⁻ to identify respiratory vs metabolic disturbances; abnormal values indicate inadequate buffering."
+     "a": "Arterial blood gas",
+     "b": "Shows pH, PaCO2 and calculated bicarbonate to classify acid-base disturbance"
+    },
+    {
+     "a": "Serum bicarbonate",
+     "b": "Low values support metabolic acidosis; high values support metabolic alkalosis"
+    },
+    {
+     "a": "Anion gap",
+     "b": "High gap suggests unmeasured acids such as ketoacids or lactic acid"
     }
    ]
   },
   {
    "h": "Regulation",
-   "p": "Homeostatic organs (lungs, kidneys, blood proteins) adjust buffer components. Respiratory compensation changes CO₂; renal compensation adjusts bicarbonate.",
+   "p": "Buffers are chemical systems that resist changes in pH by binding or releasing hydrogen ions. In the body they work with the lungs and kidneys to keep blood pH within a narrow range needed for enzyme and cell function.",
    "b": [
-    "Acute respiratory acidosis: ↓PaCO₂; chronic: ↑HCO₃⁻"
+    "Bicarbonate buffer pairs carbonic acid with bicarbonate to neutralise added acid or base in extracellular fluid.",
+    "Hemoglobin binds hydrogen ions inside red cells and helps carry carbon dioxide as bicarbonate in plasma.",
+    "Phosphate and intracellular proteins buffer hydrogen ions within cells and in urine.",
+    "The lungs remove volatile acid by exhaling carbon dioxide within seconds to minutes.",
+    "The kidneys conserve or generate bicarbonate and excrete fixed acid over hours to days.",
+    "The Henderson-Hasselbalch equation relates pH to bicarbonate concentration and carbon dioxide partial pressure."
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Impaired buffering leads to acid–base disorders. Causes include renal failure, severe diarrhea, sepsis, or toxin ingestion.",
+   "h": "Integration and energy balance",
+   "p": "Acid production rises during metabolism, especially when oxygen delivery is low and cells switch to anaerobic pathways. Buffer systems integrate with ventilation and renal acid handling to preserve cellular enzyme activity.",
    "b": [
-    "Metabolic acidosis: low HCO₃⁻, high anion gap; respiratory alkalosis: low PaCO₂"
+    "Anaerobic glycolysis generates lactic acid, increasing the fixed acid load that buffers must absorb.",
+    "Ketoacids from fat breakdown consume bicarbonate and widen the anion gap in metabolic acidosis.",
+    "Rising carbon dioxide from increased metabolism stimulates peripheral and central chemoreceptors to increase ventilation.",
+    "Renal tubular cells reclaim filtered bicarbonate and secrete hydrogen ions to regenerate buffer capacity.",
+    "Protein metabolism produces fixed acids such as sulfuric and phosphoric acid that require daily renal excretion.",
+    "Buffer consumption shifts the bicarbonate-carbon dioxide ratio and changes measured pH."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Buffer status guides treatment: bicarbonate therapy, ventilation adjustments, or dialysis. Recognizing buffer failure prevents organ damage.",
+   "h": "Clinical and disease correlations",
+   "p": "Buffer failure appears as acidaemia or alkalaemia and can impair cardiac contractility, vascular tone and drug metabolism. Low-resource settings often present late with severe diarrhoea, sepsis or renal impairment.",
    "b": [
-    "Severe acidosis can depress myocardial contractility and cause arrhythmias"
+    "Severe diarrhoea causes bicarbonate loss and normal anion gap metabolic acidosis with dehydration and weakness.",
+    "Diabetic ketoacidosis causes high anion gap metabolic acidosis with nausea, deep breathing and altered consciousness.",
+    "Severe pneumonia or asthma can cause respiratory acidosis from carbon dioxide retention and drowsiness.",
+    "Hyperventilation from pain, anxiety or hypoxia causes respiratory alkalosis with tingling and cramps.",
+    "Renal failure reduces acid excretion and bicarbonate regeneration, causing chronic metabolic acidosis.",
+    "Liver failure impairs lactate metabolism and urea cycle function, contributing to acid-base disturbance."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Arterial blood gas and serum electrolytes identify the primary disorder and whether compensation is present. The anion gap helps separate bicarbonate loss from acid accumulation.",
+   "b": [
+    "Measure pH, partial pressure of carbon dioxide and bicarbonate to classify acidosis or alkalosis as respiratory or metabolic.",
+    "Calculate anion gap as sodium minus chloride plus bicarbonate; high gap suggests unmeasured acids.",
+    "Low bicarbonate with low carbon dioxide indicates metabolic acidosis with respiratory compensation.",
+    "High bicarbonate with high carbon dioxide indicates metabolic alkalosis with hypoventilation compensation.",
+    "Repeat testing after treatment guides fluid and ventilation decisions in unstable patients.",
+    "Use bedside clinical context because single values cannot distinguish acute from chronic disorders."
    ],
    "t": [
     {
-     "a": "Serum bicarbonate",
-     "b": "Low indicates metabolic acidosis; high suggests metabolic alkalosis."
+     "a": "Arterial blood gas",
+     "b": "Shows pH, PaCO2 and bicarbonate to identify primary disorder and compensation."
     },
     {
-     "a": "PaCO₂",
-     "b": "High suggests respiratory acidosis; low indicates respiratory alkalosis."
+     "a": "Serum electrolytes",
+     "b": "Provides sodium, chloride, potassium and bicarbonate for anion gap calculation."
+    },
+    {
+     "a": "Anion gap",
+     "b": "High gap indicates acid accumulation; normal gap suggests bicarbonate loss."
     }
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Remember the three main buffer systems: bicarbonate, phosphate, hemoglobin. Use Henderson–Hasselbalch to calculate expected pH changes.",
+   "h": "Disorders and consequences",
+   "p": "Buffers resist pH change by binding hydrogen ions; critical systems include bicarbonate, phosphate, and hemoglobin. In low-resource settings, diarrhoea and ketoacidosis rapidly deplete buffers, causing life-threatening metabolic acidosis in children and adults.",
    "b": [
-    "Bicarbonate buffer dominates in plasma; phosphate in intracellular fluids; hemoglobin in red cells."
+    "Bicarbonate buffer system uses carbonic acid and dissolved CO2 to maintain blood pH 7.35-7.45",
+    "Hemoglobin acts as intracellular buffer, carrying H+ when oxygen releases from red cells",
+    "Phosphate buffer system works inside cells, especially renal tubular cells and erythrocytes",
+    "Metabolic acidosis from diarrhoea depletes bicarbonate, common in children with cholera or persistent diarrhea",
+    "Ketoacidosis in diabetes overwhelms buffers; urine becomes acidic, blood pH falls below 7.20",
+    "Respiratory compensation increases breathing rate to blow off CO2 and raise pH"
+   ]
+  },
+  {
+   "h": "Therapeutic implications",
+   "p": "Replacing bicarbonate or using buffers stabilises pH, but correcting the underlying cause is essential. In resource-limited hospitals, oral rehydration solution (ORS) with citrate works as a buffer; severe acidosis may need IV sodium bicarbonate under monitoring.",
+   "b": [
+    "ORS contains citrate which gets converted to bicarbonate in the body, buffering acidosis orally",
+    "IV sodium bicarbonate reserved for severe symptomatic acidosis pH < 7.10 or potassium > 6.5 mmol/L",
+    "Chloride-rich fluids may worsen hyperchloremic metabolic acidosis; balanced solutions preferred",
+    "Insulin and glucose drive potassium into cells, indirectly buffering acidosis in DKA",
+    "Buffer status guides severity: low HCO3- < 15 mmol/L indicates severe metabolic acidosis",
+    "Monitor arterial blood gas every 2-4 hours during buffer replacement to avoid over-correction"
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Mistaking compensation for treatment, or giving chloride-rich fluids that dilute bicarbonate. Assuming all acidosis needs bicarbonate ignores the anion gap and renal function. In tropical settings, missing infectious causes of acidosis delays correct therapy.",
+   "b": [
+    "Giving 0.9% saline for acidosis may worsen hyperchloremic metabolic acidosis; use Ringer's lactate instead",
+    "Treating pH alone without checking anion gap misses lactic acidosis from sepsis or hypoxia",
+    "Assuming diarrhoea always causes simple bicarbonate loss; check for renal loss or ketoacidosis",
+    "Over-aggressive bicarbonate can cause alkalosis, tetany, and paradoxical CNS acidosis",
+    "Ignoring respiratory compensation; PaCO2 should rise 1.5 mmHg for every 1 mEq/L HCO3- drop",
+    "Using bicarbonate without insulin in DKA risks potassium depletion and cerebral oedema"
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examiners ask you to interpret ABG, calculate anion gap, and choose fluid based on acidosis type. A classic vignette: a child with cholera and low HCO3-; you must identify the buffer defect and recommend ORS or IV fluids accordingly.",
+   "b": [
+    "Calculate anion gap: Na - (Cl + HCO3-); high gap > 12 suggests lactic, ketoacid, or toxin ingestion",
+    "Low gap metabolic acidosis suggests diarrhoea or renal tubular acidosis; high gap suggests DKA or sepsis",
+    "For ABG interpretation, check pH, PaCO2, and HCO3- together; compensation shifts values predictably",
+    "Oral bicarbonate (citrate in ORS) first-line for mild-moderate acidosis; IV only if pH < 7.1 or unstable",
+    "Always assess volume status before buffer therapy; dehydrated children need rehydration before acidosis correction",
+    "Examiners may present a DKA case; expect you to calculate insulin dose, potassium, and buffer needs together"
+   ],
+   "t": [
+    {
+     "a": "Arterial blood gas (ABG)",
+     "b": "Measures pH, PaCO2, and HCO3-; low pH with low HCO3- indicates metabolic acidosis; low pH with high PaCO2 indicates respiratory acidosis"
+    },
+    {
+     "a": "Anion gap calculation",
+     "b": "Normal 8-12 mmol/L; high gap > 12 indicates unmeasured anions (lactate, ketones); low gap < 6 suggests hypoalbuminaemia or diarrhoea"
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe metabolic acidosis (pH <7.0)",
-  "Respiratory failure with CO₂ retention",
-  "Unexplained arrhythmias in acid–base disorders"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the most important buffer in blood?",
-   "a": "The bicarbonate–CO₂ system, because it accounts for ~70% of plasma buffering capacity."
+   "q": "What are the main buffer systems in the body?",
+   "a": "Intracellular proteins, hemoglobin, phosphate, and bicarbonate maintain pH balance."
   },
   {
-   "q": "How does hemoglobin act as a buffer?",
-   "a": "Deoxygenated hemoglobin binds H⁺ released from CO₂ hydration, reducing pH change during tissue oxygen extraction (Haldane effect)."
+   "q": "How do buffers resist pH changes?",
+   "a": "Buffers neutralise added acids or bases, minimising shifts in hydrogen ion concentration."
   },
   {
-   "q": "Can diet affect buffering?",
-   "a": "Yes, high intake of acidic foods can lower plasma bicarbonate, but the body compensates via renal excretion and respiratory adjustments."
+   "q": "Why is buffer status important clinically?",
+   "a": "It assesses metabolic and respiratory disorders, guiding fluid and acid-base therapy."
   }
  ],
  "exam": [
-  "Explain how the bicarbonate buffer system compensates for a sudden drop in blood pH.",
-  "Describe the laboratory findings in a patient with chronic renal failure leading to metabolic acidosis.",
-  "Differentiate between respiratory and metabolic causes of a low arterial pH using blood gas values."
+  "What is the primary role of buffers in acid-base balance — key points of a good answer explaining how bicarbonate and hemoglobin resist pH changes?",
+  "Describe the Henderson-Hasselbalch equation components — key points of a good answer defining pKa, [A⁻] and [HA] in clinical context?",
+  "How does metabolic acidosis alter buffer status — key points of a good answer listing low HCO₃⁻ and high anion gap features?",
+  "What causes respiratory alkalosis regarding buffer compensation — key points of a good answer describing low PaCO₂ and compensatory shifts?",
+  "Why is calcium gluconate used in hyperkalaemia — key points of a good answer explaining membrane stabilisation against arrhythmia?",
+  "How does hepatic sinusoidal endothelium contribute to buffering — key points of a good answer mentioning Kupffer cells and arterial buffer response?",
+  "What is the clinical significance of the anion gap in acidosis — key points of a good answer differentiating high and normal gap causes?",
+  "Explain the role of bicarbonate in buffering CO₂ — key points of a good answer linking respiratory and metabolic components?",
+  "How do buffers protect enzyme function — key points of a good answer describing pH dependence of active site conformation?",
+  "What buffer abnormalities occur in ketoacidosis — key points of a good answer explaining depletion from acid accumulation?"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with diarrhoea has low serum bicarbonate and a normal anion gap. Which buffer system is primarily depleted?",
+   "o": [
+    "Bicarbonate",
+    "Phosphate",
+    "Hemoglobin",
+    "Proteins",
+    "Lactate"
+   ],
+   "a": 0,
+   "e": "Bicarbonate is the main extracellular buffer lost in diarrhoea, causing normal anion gap metabolic acidosis. Phosphate, hemoglobin and proteins are intracellular buffers and are not the primary loss."
+  },
+  {
+   "q": "In acute respiratory acidosis, what is the expected immediate buffer response?",
+   "o": [
+    "Renal bicarbonate retention",
+    "Intracellular buffering of H+ by proteins and hemoglobin",
+    "Increased bicarbonate excretion",
+    "Hyperventilation to raise PaCO2",
+    "Decreased chloride shift"
+   ],
+   "a": 1,
+   "e": "Intracellular proteins and hemoglobin immediately bind excess H+. Renal compensation takes days. Hyperventilation lowers PaCO2 and is not possible when hypoventilation causes the acidosis."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has deep rapid breathing. Which buffer system is consumed by ketoacids?",
+   "o": [
+    "Bicarbonate",
+    "Phosphate",
+    "Hemoglobin",
+    "Proteins",
+    "Carbonic acid"
+   ],
+   "a": 0,
+   "e": "Ketoacids release H+, which is buffered by bicarbonate, lowering serum bicarbonate. The deep breathing is respiratory compensation by blowing off CO2, not a buffer."
+  },
+  {
+   "q": "Which equation describes the bicarbonate buffer system?",
+   "o": [
+    "pH = pKa + log([A-]/[HA])",
+    "pH = pKa - log([A-]/[HA])",
+    "pH = pKa + log([HA]/[A-])",
+    "pH = pKa - log([HA]/[A-])",
+    "pH = pKa + [A-]/[HA]"
+   ],
+   "a": 0,
+   "e": "The Henderson-Hasselbalch equation relates pH to pKa and the log ratio of conjugate base to acid. The other options invert the ratio, sign or omit the logarithm."
+  },
+  {
+   "q": "A patient has low PaCO2 and low bicarbonate. What is the primary disorder?",
+   "o": [
+    "Respiratory alkalosis with renal compensation",
+    "Metabolic acidosis with respiratory compensation",
+    "Mixed disorder",
+    "Respiratory acidosis",
+    "Metabolic alkalosis"
+   ],
+   "a": 1,
+   "e": "Low bicarbonate indicates metabolic acidosis; low PaCO2 is appropriate respiratory compensation. Primary respiratory alkalosis would cause secondary bicarbonate fall over days, not an acute primary pattern."
+  },
+  {
+   "q": "Which molecule is the major intracellular buffer in red blood cells?",
+   "o": [
+    "Hemoglobin",
+    "Bicarbonate",
+    "Phosphate",
+    "Proteins",
+    "Chloride"
+   ],
+   "a": 0,
+   "e": "Hemoglobin binds H+ and CO2 within red blood cells and is the principal intracellular buffer there. Bicarbonate is mainly extracellular, while phosphate and proteins are minor intracellular buffers."
+  },
+  {
+   "q": "A patient with diabetic ketoacidosis has low bicarbonate and a high anion gap. Which buffer system is primarily depleted as ketoacids accumulate?",
+   "o": [
+    "Bicarbonate–carbon dioxide",
+    "Phosphate",
+    "Hemoglobin",
+    "Plasma proteins",
+    "Bone mineral"
+   ],
+   "a": 0,
+   "e": "Ketoacids consume bicarbonate, lowering HCO3 and widening the anion gap. Phosphate, hemoglobin and proteins buffer intracellularly but are not the primary extracellular buffer depleted here. Bone mineral is not the main acute buffer."
+  },
+  {
+   "q": "A patient with severe diarrhoea develops metabolic acidosis with normal anion gap. What is the main mechanism?",
+   "o": [
+    "Loss of bicarbonate in stool",
+    "Increased acid production",
+    "Renal bicarbonate wasting",
+    "Respiratory compensation failure",
+    "Lactic acid accumulation"
+   ],
+   "a": 0,
+   "e": "Diarrhoea causes loss of bicarbonate-rich fluid, producing normal anion gap metabolic acidosis. Increased acid production or lactic acidosis raises the anion gap. Renal wasting is not the diarrhoeal mechanism."
+  },
+  {
+   "q": "A patient with hyperkalaemia has peaked T waves. Which immediate therapy stabilises the cardiac membrane without shifting potassium into cells?",
+   "o": [
+    "Intravenous calcium",
+    "Sodium bicarbonate",
+    "Insulin with glucose",
+    "Salbutamol",
+    "Calcium resonium"
+   ],
+   "a": 0,
+   "e": "Calcium stabilises the myocardium immediately against arrhythmia but does not lower serum potassium. Bicarbonate, insulin and salbutamol shift potassium intracellularly. Calcium resonium removes potassium slowly."
+  },
+  {
+   "q": "Which patient group is at highest risk of severe metabolic acidosis from severe diarrhoea in a low-resource setting?",
+   "o": [
+    "Young children",
+    "Elderly men",
+    "Pregnant women",
+    "Adolescents",
+    "Middle-aged men"
+   ],
+   "a": 0,
+   "e": "Young children have high fluid turnover, limited reserves and rapid dehydration, so diarrhoea quickly causes acidosis and shock. Other groups are less likely to deteriorate this rapidly from fluid loss alone."
+  },
+  {
+   "q": "A patient has chronic respiratory acidosis. What is the expected renal compensation?",
+   "o": [
+    "Increased bicarbonate reabsorption",
+    "Decreased bicarbonate reabsorption",
+    "Increased acid excretion only",
+    "Decreased chloride reabsorption",
+    "Increased potassium excretion"
+   ],
+   "a": 0,
+   "e": "The kidneys retain and generate bicarbonate over days to raise HCO3 and normalise pH in chronic respiratory acidosis. Decreased retention would worsen acidosis. The other options are not the principal compensation."
+  },
+  {
+   "q": "A patient receives large-volume normal saline for resuscitation and develops hyperchloraemic normal anion gap metabolic acidosis. What is the mechanism?",
+   "o": [
+    "Dilution of bicarbonate and high chloride load",
+    "Renal tubular acidosis",
+    "Lactic acidosis",
+    "Ketoacidosis",
+    "Respiratory alkalosis"
+   ],
+   "a": 0,
+   "e": "Normal saline has high chloride and no bicarbonate; large volumes dilute bicarbonate and raise strong ion difference acidosis. This is iatrogenic, not renal, ketoacid, lactic or respiratory."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how the bicarbonate‑CO₂ buffer system maintains arterial pH during acute respiratory acidosis",
+   "marks": 5,
+   "answer": "The reaction CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3‑ shifts left when PaCO2 rises. Increased H2CO3 produces more H+ but also more HCO3‑, which buffers the H+. Renal compensation is minimal acutely, so the rise in HCO3‑ is limited;"
+  },
+  {
+   "q": "Describe the laboratory findings that differentiate metabolic acidosis with a high anion gap from a normal‑anion‑gap (hyperchloraemic) metabolic acidosis",
+   "marks": 5,
+   "answer": "High‑anion‑gap metabolic acidosis shows low HCO3‑, low pH, and an anion gap >12 mmol/L (Na‑[Cl+HCO3] >12). Normal‑anion‑gap acidosis has low HCO3‑, low pH, but an anion gap ≤12 mmol/L with a compensatory rise in Cl‑ (hyperchloraemia)."
+  },
+  {
+   "q": "List three clinical situations in low‑resource settings where buffer depletion contributes to patient deterioration and state one immediate management step for each",
+   "marks": 5,
+   "answer": "1. Severe diarrhoea causing bicarbonate loss – give oral rehydration solution with sodium bicarbonate. 2. Diabetic ketoacidosis – give intravenous isotonic saline and start insulin; monitor bicarbonate trend. 3. Acute severe asthma with hypercapnia – assist ventilation to lower PaCO2 and allow bicarbonate buffer to re‑equilibrate."
+  },
+  {
+   "q": "What bedside sign indicates a shift in the bicarbonate buffer system during rapid correction of metabolic acidosis?",
+   "marks": 5,
+   "answer": "A transient rise in serum pH with a brief increase in PaCO2 (respiratory compensation) may produce a ‘paradoxical’ respiratory alkalosis; clinically the patient may develop tingling of fingertips as CO2 falls."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the role of physiological buffers in acid‑base homeostasis, including their composition, mechanisms, clinical assessment and common disturbances in low‑resource hospitals",
+   "marks": 20,
+   "answer": "**Composition and Principle (5 marks)** Buffers consist of weak acids and their conjugate bases: bicarbonate–carbonic acid, phosphate, intracellular proteins and haemoglobin. They obey Henderson‑Hasselbalch: pH = pKa + log([A‑]/[HA]). **Mechanisms of Regulation (5 marks)** The bicarbonate system is the dominant extracellular buffer; lungs regulate CO2 (respiratory component) and kidneys regulate HCO3‑ (metabolic component). Phosphate buffers intracellular fluid; haemoglobin buffers H+ in blood, especially during oxygen release. **Clinical Assessment (5 marks)** Arterial blood gas provides pH, PaCO2 and HCO3‑. Anion gap calculation identifies unmeasured acids. Serum electrolytes reveal hyperchloraemia in normal‑anion‑gap acidosis. Urine pH helps differentiate renal versus extrarenal causes. **Common Disturbances in Low‑Resource Settings (5 marks)** 1. Diarrhoeal loss of bicarbonate → normal‑anion‑gap metabolic acidosis. 2. Diabetic ketoacidosis → high‑anion‑gap metabolic acidosis, buffer depletion. 3. Severe malaria or sepsis → lactic acidosis, high anion gap. 4. Chronic obstructive pulmonary disease exacerbation → respiratory acidosis with renal bicarbonate retention. Management focuses on correcting the underlying cause, restoring volume, and, when needed, providing bicarbonate‑containing fluids while monitoring for over‑correction."
+  },
+  {
+   "q": "Outline the investigation and management pathway for a patient presenting with unexplained metabolic acidosis in a district hospital, emphasizing the use of buffer concepts",
+   "marks": 20,
+   "answer": "**Initial Assessment (4 marks)** Obtain history (vomiting, diarrhoea, diabetes, toxin exposure). Perform focused exam for dehydration, Kussmaul breathing, shock. **Laboratory Investigation (5 marks)** 1. Arterial blood gas – pH, PaCO2, HCO3‑. 2. Serum electrolytes – Na, K, Cl, calculate anion gap. 3. Blood glucose – rule out DKA. 4. Serum lactate if available – detect lactic acidosis. 5. Urine ketones – confirm ketoacidosis. **Interpretation Using Buffers (4 marks)** High anion gap → accumulation of unmeasured acids (lactate, ketoacids, toxins). Normal gap → loss of HCO3‑ (diarrhoea) or Cl‑ gain (IV saline). **Management Steps (5 marks)** 1. Stabilise airway, breathing, circulation. 2. Replace volume with isotonic saline; if chloride load risks hyperchloraemia, use balanced crystalloid (Ringer’s lactate). 3. Treat underlying cause: insulin for DKA, antibiotics for sepsis, anti‑malaria for severe malaria. 4. Consider bicarbonate infusion only if pH <7.1, severe hyper‑K+, or haemodynamic collapse; monitor pH and PaCO2. 5. Correct electrolytes, especially potassium, after acid correction. **Monitoring and Complications (2 marks)** Repeat ABG every 2‑4 h. Watch for over‑correction causing metabolic alkalosis, hypokalaemia, and cerebral oedema in rapid DKA treatment. **Disposition (1 mark)** Transfer to higher‑level care if refractory acidosis, organ failure, or need for renal replacement therapy."
+  }
  ],
  "related": [
-  "Acid–base balance",
-  "Renal compensation",
-  "Respiratory compensation",
+  "Acid-base physiology",
+  "Electrolyte disorders",
+  "Fluid resuscitation",
   "Metabolic acidosis",
-  "Respiratory alkalosis"
+  "Respiratory disorders",
+  "Hepatic function",
+  "Critical care monitoring",
+  "Pharmacology of buffers"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
