@@ -452,5 +452,585 @@
   "fixRounds": 1,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A patient with a red blood cell problem may feel tired, look pale, or pass dark urine. The history looks for bleeding, diet, infections, medicines, and family illness. The examination checks pallor, jaundice, organ size, and signs of bleeding or heart strain.",
+    "b": [
+     "Ask about fatigue, breathlessness on exertion, dizziness, chest pain, or fainting.",
+     "Ask about visible blood loss: nosebleeds, heavy periods, blood in stool or urine, or easy bruising.",
+     "Ask about diet: meat, eggs, green vegetables, milk intake in children, and food security.",
+     "Ask about medicines: traditional remedies, antimalarials, sulfonamides, antibiotics, and chemotherapy.",
+     "Ask about infections: malaria, HIV, tuberculosis, and recent diarrhoea or dysentery.",
+     "Ask about family history of anaemia, jaundice, gallstones, or early death from bleeding.",
+     "Inspect the face, conjunctivae, palms, and nail beds for pallor.",
+     "Look for jaundice in the sclera and under the tongue.",
+     "Feel for an enlarged spleen in the left upper quadrant and an enlarged liver in the right upper quadrant.",
+     "Check pulse and blood pressure for tachycardia or postural drop from blood loss.",
+     "Look for bleeding sites: gums, injection sites, stool, urine, and heavy menstrual flow.",
+     "A bedside examination cannot tell you the haemoglobin value, the cause of anaemia, or whether haemolysis is present."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Tests confirm whether red cell production, destruction, or loss is the problem. In low-resource settings, a haemoglobinometer or colour scale may be the only available tool; when a full blood count is unavailable, clinical signs and a peripheral film guide treatment.",
+    "t": [
+     {
+      "a": "Haemoglobin concentration",
+      "b": "Answers whether anaemia is present. Anaemia is haemoglobin below 130 g/L in adult men, below 120 g/L in adult women, and below 110 g/L in pregnant women and children under five years."
+     },
+     {
+      "a": "Packed cell volume or haematocrit",
+      "b": "Shows the proportion of blood that is red cells. It is roughly three times the haemoglobin value in g/dL."
+     },
+     {
+      "a": "Red cell count",
+      "b": "Counts red cells per litre. Normal adult ranges are about 4.5 to 5.9 trillion per litre in men and 4.0 to 5.2 trillion per litre in women."
+     },
+     {
+      "a": "Mean corpuscular volume",
+      "b": "Shows average red cell size. Microcytic is below 80 fL, normocytic is 80 to 99 fL, and macrocytic is 100 fL or more."
+     },
+     {
+      "a": "Mean corpuscular haemoglobin",
+      "b": "Shows average haemoglobin per red cell. Low values support hypochromic anaemia."
+     },
+     {
+      "a": "Red cell distribution width",
+      "b": "Shows variation in red cell size. A high value suggests mixed populations, as in iron deficiency or early treatment response."
+     },
+     {
+      "a": "Peripheral blood film",
+      "b": "Shows red cell shape, inclusions, parasites, and white cells. Sickle cells suggest sickle disease; spherocytes suggest immune haemolysis; malaria parasites confirm malaria."
+     },
+     {
+      "a": "Reticulocyte count",
+      "b": "Shows bone marrow response. A high count means the marrow is producing new red cells; a low count suggests marrow failure or nutrient deficiency."
+     },
+     {
+      "a": "Serum iron, transferrin saturation, ferritin",
+      "b": "Ferritin below about 15 micrograms per litre indicates iron deficiency; inflammation can raise ferritin and mask deficiency."
+     },
+     {
+      "a": "Vitamin B12 and folate",
+      "b": "Low levels cause macrocytic anaemia. B12 deficiency may also cause neurological symptoms."
+     },
+     {
+      "a": "Direct antiglobulin test",
+      "b": "Positive means antibodies or complement are coating red cells, supporting immune haemolysis."
+     },
+     {
+      "a": "Bilirubin and lactate dehydrogenase",
+      "b": "Raised unconjugated bilirubin and lactate dehydrogenase support red cell destruction."
+     },
+     {
+      "a": "Urine dipstick and microscopy",
+      "b": "Blood without red cells suggests haemoglobinuria; red cell casts suggest glomerular bleeding."
+     },
+     {
+      "a": "When a full blood count is unavailable",
+      "b": "Use a haemoglobinometer, colour scale, or clinical pallor. Treat severe symptomatic anaemia empirically while arranging referral."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "Anaemia is classified by red cell size and by haemoglobin level. Severity guides urgency of treatment and transfusion decisions.",
+    "b": [
+     "Mild anaemia: haemoglobin above the lower normal limit minus 20 g/L but below the normal lower limit.",
+     "Moderate anaemia: haemoglobin 80 to 109 g/L in non-pregnant adults and children.",
+     "Severe anaemia: haemoglobin below 80 g/L.",
+     "Very severe anaemia: haemoglobin below 50 g/L or any haemoglobin with shock or heart failure.",
+     "Microcytic anaemia: mean corpuscular volume below 80 fL, commonly iron deficiency.",
+     "Normocytic anaemia: mean corpuscular volume 80 to 99 fL, commonly acute blood loss, haemolysis, or chronic disease.",
+     "Macrocytic anaemia: mean corpuscular volume 100 fL or more, commonly vitamin B12 or folate deficiency.",
+     "Haemolytic anaemia: raised reticulocytes, raised unconjugated bilirubin, raised lactate dehydrogenase, low haptoglobin if available."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several conditions cause pallor, fatigue, or jaundice and must be distinguished from primary red cell disorders.",
+    "t": [
+     {
+      "a": "Iron deficiency anaemia",
+      "b": "Microcytic, hypochromic red cells, low ferritin, often from chronic blood loss or poor diet. Separate from anaemia of chronic inflammation by iron studies and clinical context."
+     },
+     {
+      "a": "Anaemia of chronic inflammation",
+      "b": "Normocytic or mildly microcytic, normal or high ferritin, raised inflammatory markers. Separate from iron deficiency by ferritin and response to treating the underlying illness."
+     },
+     {
+      "a": "Vitamin B12 or folate deficiency",
+      "b": "Macrocytic anaemia, sometimes with neurological symptoms in B12 deficiency. Separate by vitamin levels and blood film showing macro-ovalocytes."
+     },
+     {
+      "a": "Acute blood loss",
+      "b": "Normocytic initially, with tachycardia and low blood pressure. Separate by history of trauma, bleeding, or surgery and by falling haemoglobin over hours."
+     },
+     {
+      "a": "Haemolysis",
+      "b": "Jaundice, dark urine, raised reticulocytes. Separate by direct antiglobulin test, film, and bilirubin."
+     },
+     {
+      "a": "Aplastic anaemia",
+      "b": "Pancytopenia with low reticulocytes. Separate by bone marrow examination when available."
+     },
+     {
+      "a": "Sickle cell disease",
+      "b": "Chronic haemolysis with painful crises. Separate by electrophoresis or solubility test where available."
+     },
+     {
+      "a": "Malaria",
+      "b": "Fever with anaemia and parasites on film. Separate by travel history, fever pattern, and blood film."
+     }
+    ]
+   },
+   {
+    "h": "Exam-style clinical reasoning questions",
+    "p": "These questions test interpretation and management rather than definitions only.",
+    "b": [
+     "A child has red cell casts, many red cells, white cells, and bacteria in urine. What is the most likely diagnosis and why does proteinuria argue against simple urinary tract infection?",
+     "A 28-year-old woman has fatigue, pallor, microcytic hypochromic red cells, and low ferritin. What is the diagnosis, what is the likely cause in this setting, and what should be checked before starting iron?",
+     "A patient receives incompatible packed red cells and develops fever, back pain, and dark urine. How is this reaction classified and what immediate steps are required?",
+     "A trauma patient receives multiple units of packed red cells without plasma and develops prolonged clotting times. What is the mechanism and what component should be considered?",
+     "One unit of packed red cells is transfused to a stable patient with haemoglobin 7.5 g/dL. What is the most direct physiological effect, and when should transfusion be reconsidered?",
+     "A newborn has jaundice and a positive direct antiglobulin test. What does the test demonstrate on the red cells, and what condition does this suggest?",
+     "How long can citrate-phosphate-dextrose-adenine-1 packed red cells usually be stored, and why is storage duration relevant in low-resource blood banks?",
+     "A patient with severe anaemia is transfused. Which component of the packed red cell product raises oxygen-carrying capacity, and what must be monitored during transfusion?"
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "Treating red blood cell disorders requires a stepwise approach: first stabilise the patient, then treat the underlying cause, and finally monitor for complications. In low-resource settings, this often means prioritising simple interventions like oral iron and managing infections over expensive tests.",
+    "b": [
+     "First things first: Assess and stabilise the patient. Check vital signs, especially oxygen saturation and blood pressure. For severe anaemia with symptoms like chest pain or altered consciousness, give high-flow oxygen and prepare for urgent blood transfusion if available.",
+     "Definitive treatment: Treat the specific cause. For iron deficiency, give oral ferrous sulfate or ferrous fumarate. For B12 deficiency, give intramuscular cyanocobalamin. For anaemia of chronic disease, treat the underlying infection or inflammation. In malaria, use effective antimalarials.",
+     "Monitoring: Track the patient's response. Check haemoglobin levels after 2 to 4 weeks of treatment. Monitor for signs of improvement, such as increased energy and reduced pallor. In severe cases, monitor for transfusion reactions and fluid overload.",
+     "When to escalate or refer: Refer to a hospital if the patient is severely anaemic (haemoglobin less than 7 g/dL), has signs of heart failure, or does not improve with initial treatment. In low-resource settings, refer if you cannot manage the underlying cause.",
+     "Drug classes and rationale: Use oral iron for most iron deficiency. Use parenteral iron for severe deficiency or malabsorption. Use corticosteroids for autoimmune hemolytic anaemia. Use folate for megaloblastic anaemia. Avoid unnecessary blood transfusions.",
+     "What to avoid and why: Avoid giving iron to patients with haemochromatosis or chronic liver disease. Avoid giving blood transfusions to patients with a history of severe transfusion reactions. Avoid using non-steroidal anti-inflammatory drugs (NSAIDs) in patients with severe anaemia and risk of bleeding."
+    ],
+    "t": [
+     {
+      "a": "Severe anaemia with symptoms",
+      "b": "Requires urgent assessment, oxygen, and likely blood transfusion."
+     },
+     {
+      "a": "Iron deficiency",
+      "b": "Treat with oral ferrous salts; parenteral iron for severe cases."
+     },
+     {
+      "a": "Megaloblastic anaemia",
+      "b": "Treat with folate or vitamin B12 depending on the cause."
+     },
+     {
+      "a": "Autoimmune haemolytic anaemia",
+      "b": "Treat with corticosteroids; consider splenectomy for refractory cases."
+     }
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Drugs used for red blood cell disorders have specific effects and potential side effects. Understanding these helps you manage patients safely and recognise adverse reactions early. Always check for drug interactions, especially in patients with multiple conditions.",
+    "b": [
+     "Iron supplements: Can cause constipation, nausea, and black stools. Give with food to reduce stomach upset. Warn patients that stool may turn dark. In severe iron overload, monitor ferritin and liver function tests.",
+     "Corticosteroids: Can cause weight gain, mood changes, and increased risk of infection. Use the lowest effective dose for the shortest time. Monitor blood sugar and blood pressure. Do not stop abruptly to avoid adrenal crisis.",
+     "Vitamin B12: Intramuscular injections can cause pain and soreness at the injection site. Oral B12 is effective for pernicious anaemia. Monitor for signs of neurological improvement, such as improved sensation and balance.",
+     "Antimalarials: Can cause gastrointestinal upset, headache, and rash. Some, like chloroquine, can cause visual disturbances. Monitor for signs of hypersensitivity, such as fever and skin rash. In severe malaria, monitor for organ dysfunction.",
+     "Blood transfusions: Can cause fever, chills, allergic reactions, and transfusion-related acute lung injury (TRALI). Monitor vital signs during and after transfusion. Have emergency equipment and medications ready."
+    ],
+    "t": [
+     {
+      "a": "Iron toxicity",
+      "b": "Monitor ferritin and liver function; avoid in haemochromatosis."
+     },
+     {
+      "a": "Corticosteroid side effects",
+      "b": "Monitor weight, blood sugar, blood pressure, and infection risk."
+     },
+     {
+      "a": "Blood transfusion reactions",
+      "b": "Stop transfusion immediately and treat symptoms; have emergency plan."
+     },
+     {
+      "a": "Vitamin B12 deficiency",
+      "b": "Oral B12 is effective; monitor neurological improvement."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Complications of red blood cell disorders can be life-threatening. Early recognition and escalation are crucial. In low-resource settings, complications like heart failure and severe anaemia can be rapidly fatal if not managed promptly.",
+    "b": [
+     "Heart failure: Can develop from high-output failure due to severe anaemia or from fluid overload from multiple blood transfusions. Signs include shortness of breath, crackles, and swollen legs. Escalate to specialist care and consider diuretics.",
+     "Severe anaemia: Can lead to tissue hypoxia, chest pain, and altered mental status. Escalate by giving oxygen and preparing for blood transfusion. In low-resource settings, consider transfusion if haemoglobin is less than 7 g/dL with symptoms.",
+     "Transfusion reactions: Can be mild (fever, chills) or severe (anaphylaxis, TRALI). Escalate by stopping the transfusion, giving supportive care, and investigating the cause. Have emergency medications ready.",
+     "Infection: Patients with anaemia are more susceptible to infections. In low-resource settings, anaemia is often associated with malaria, HIV, or tuberculosis. Escalate by treating the underlying infection and monitoring for complications.",
+     "Bleeding: Severe anaemia can increase the risk of bleeding. Patients with haemolytic anaemia may have a shortened lifespan of platelets. Escalate by giving platelets if bleeding occurs and treating the underlying cause."
+    ],
+    "t": [
+     {
+      "a": "Heart failure from anaemia",
+      "b": "Give oxygen, diuretics, and treat the underlying anaemia."
+     },
+     {
+      "a": "Severe anaemia with symptoms",
+      "b": "Give oxygen and prepare for urgent blood transfusion."
+     },
+     {
+      "a": "Severe transfusion reaction",
+      "b": "Stop transfusion immediately and provide emergency care."
+     },
+     {
+      "a": "Infection in anaemic patient",
+      "b": "Treat the specific infection and monitor for worsening."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Many factors can complicate the picture of a red blood cell disorder. These include other medical conditions, medications, and environmental factors. In low-resource settings, malnutrition, infections, and limited access to care are common confounders.",
+    "b": [
+     "HIV: Can cause anaemia through bone marrow suppression, opportunistic infections, or drug toxicity. In low-resource settings, HIV is a major cause of anaemia. Treat the HIV and manage the anaemia accordingly.",
+     "Tuberculosis: Can cause anaemia through chronic inflammation, bone marrow suppression, or drug toxicity. In low-resource settings, TB is a common cause of anaemia of chronic disease. Treat the TB and monitor haemoglobin levels.",
+     "Malnutrition: Deficiencies in iron, vitamin B12, and folate are common causes of anaemia. In low-resource settings, malnutrition is a major public health issue. Provide nutritional support and treat specific deficiencies.",
+     "Pregnancy: Increases the risk of iron deficiency anaemia due to increased iron requirements. In low-resource settings, prenatal care is often limited. Screen pregnant women for anaemia and provide iron supplementation.",
+     "Diabetes: Can cause anaemia through chronic kidney disease or drug toxicity. In low-resource settings, diabetes is often poorly controlled. Monitor kidney function and adjust medications as needed."
+    ],
+    "t": [
+     {
+      "a": "Anaemia in HIV patient",
+      "b": "Treat HIV and manage anaemia with iron or transfusion."
+     },
+     {
+      "a": "Anaemia in TB patient",
+      "b": "Treat TB and monitor for worsening anaemia."
+     },
+     {
+      "a": "Anaemia in pregnancy",
+      "b": "Screen and provide iron supplementation to prevent deficiency."
+     },
+     {
+      "a": "Anaemia in diabetes",
+      "b": "Monitor kidney function and adjust medications."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Special groups require tailored management. Children, pregnant women, the elderly, and people with HIV have different physiological needs and risks. In low-resource settings, these groups often face additional challenges like limited access to care.",
+    "b": [
+     "Children: Have higher oxygen demands and are more susceptible to severe anaemia. In low-resource settings, malnutrition and infections are common causes. Monitor growth and development and treat the underlying cause.",
+     "Pregnant women: Have increased iron requirements and are at higher risk of iron deficiency anaemia. In low-resource settings, prenatal care is often limited. Screen for anaemia and provide iron supplementation.",
+     "The elderly: Have reduced physiological reserve and are more susceptible to complications from anaemia and blood transfusions. In low-resource settings, access to care may be limited. Monitor for heart failure and cognitive decline.",
+     "People with HIV: Have a higher risk of anaemia due to bone marrow suppression, opportunistic infections, or drug toxicity. In low-resource settings, HIV is a major cause of anaemia. Treat the HIV and manage the anaemia.",
+     "Low-resource settings: Anaemia is a major public health issue. Common causes include malnutrition, malaria, HIV, and tuberculosis. Management focuses on prevention, treatment of underlying infections, and simple interventions like oral iron."
+    ],
+    "t": [
+     {
+      "a": "Anaemia in children",
+      "b": "Monitor growth and treat underlying malnutrition or infection."
+     },
+     {
+      "a": "Anaemia in pregnancy",
+      "b": "Screen and provide iron supplementation to prevent deficiency."
+     },
+     {
+      "a": "Anaemia in the elderly",
+      "b": "Monitor for heart failure and cognitive decline."
+     },
+     {
+      "a": "Anaemia in low-resource settings",
+      "b": "Focus on prevention, treating infections, and simple interventions."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "Normal adult red cell count: men 4.5 to 5.9 million per microlitre; women 4.0 to 5.2 million per microlitre",
+   "Normal haemoglobin: men about 13 to 17 grams per decilitre; women about 12 to 16 grams per decilitre",
+   "Normal haematocrit: men about 40 to 52 percent; women about 36 to 48 percent",
+   "Mean corpuscular volume normal range: 80 to 100 femtolitres",
+   "Red cell lifespan: about 120 days",
+   "Reticulocyte count normal: about 0.5 to 2.5 percent of red cells",
+   "Iron deficiency anaemia: microcytic, hypochromic, low ferritin, high total iron-binding capacity",
+   "Vitamin B12 or folate deficiency: macrocytic anaemia, high mean corpuscular volume, hypersegmented neutrophils",
+   "Transfusion reaction: stop transfusion, keep vein open with normal saline, notify doctor and blood bank",
+   "Universal red cell donor: group O negative"
+  ],
+  "mnemonics": [
+   {
+    "n": "MALARIA",
+    "t": "Malaria causes anaemia through red cell destruction, bone marrow suppression, and splenic sequestration; important in East Africa."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define anaemia in practical clinical terms.",
+    "a": "Anaemia is a reduction in red cell mass below normal for age and sex, measured by low haemoglobin or haematocrit, resulting in reduced oxygen-carrying capacity.",
+    "hot": true
+   },
+   {
+    "q": "State the normal adult red cell count and haemoglobin ranges.",
+    "a": "Red cell count: men 4.5 to 5.9 million per microlitre, women 4.0 to 5.2 million per microlitre. Haemoglobin: men about 13 to 17 grams per decilitre, women about 12 to 16 grams per decilitre.",
+    "hot": true
+   },
+   {
+    "q": "How do you classify anaemia by mean corpuscular volume, and give one example of each type?",
+    "a": "Microcytic is mean corpuscular volume below 80 femtolitres, as in iron deficiency. Normocytic is 80 to 100 femtolitres, as in acute blood loss. Macrocytic is above 100 femtolitres, as in vitamin B12 deficiency.",
+    "hot": true
+   },
+   {
+    "q": "Describe the peripheral film findings in iron deficiency anaemia.",
+    "a": "Microcytic, hypochromic red cells with central pallor, pencil cells, and reduced red cell size variation may be present early.",
+    "hot": true
+   },
+   {
+    "q": "A 28-year-old woman has fatigue, pallor, microcytic hypochromic red cells. What is the likely diagnosis and next step?",
+    "a": "Likely iron deficiency anaemia. Check serum ferritin, total iron-binding capacity, and investigate for blood loss such as menstruation or gastrointestinal bleeding.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What are red cell casts in urine and what do they indicate?",
+    "a": "Red cell casts are red cells trapped within renal tubular casts. They indicate glomerular bleeding, as in glomerulonephritis, rather than lower urinary tract bleeding.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 5-year-old has haematuria, proteinuria, pyuria, and red cell casts. What is the likely diagnosis?",
+    "a": "Acute glomerulonephritis, most commonly post-streptococcal glomerulonephritis in this age group.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A child has red cell casts, many red and white cells, and numerous bacteria. What is correct?",
+    "a": "This is most consistent with urinary tract infection; red cell casts can occur with severe renal involvement but bacteria and pyuria point to infection.",
+    "past": true
+   },
+   {
+    "q": "How does the spleen normally remove red cells?",
+    "a": "The spleen filters rigid or senescent red cells through narrow red pulp sinuses, where macrophages phagocytose them."
+   },
+   {
+    "q": "What is the role of erythropoietin in red cell production?",
+    "a": "Kidney peritubular cells release erythropoietin in response to low tissue oxygen, stimulating bone marrow erythroid precursors to increase red cell production."
+   },
+   {
+    "q": "What is the universal donor blood group for red cell transfusion and why?",
+    "a": "Group O negative red cells lack A, B, and Rh D antigens, so they are least likely to cause an immediate haemolytic reaction in an emergency.",
+    "past": true
+   },
+   {
+    "q": "How long can citrate-phosphate-dextrose-adenine-1 packed red cells usually be stored?",
+    "a": "Typically up to 35 to 42 days at 2 to 6 degrees Celsius, depending on the anticoagulant-preservative system and local regulations.",
+    "past": true
+   },
+   {
+    "q": "A patient develops fever, back pain, and dark urine during transfusion. What should you do?",
+    "a": "Stop the transfusion immediately, keep the vein open with normal saline, check patient and bag details, notify the doctor and blood bank, and send post-transfusion samples."
+   },
+   {
+    "q": "What does a positive Direct Antiglobulin Test indicate on red cells?",
+    "a": "It indicates that immunoglobulin or complement is bound to the red cell membrane, as in autoimmune haemolytic anaemia or haemolytic disease of the newborn.",
+    "past": true
+   },
+   {
+    "q": "How does severe malaria cause red cell pathology?",
+    "a": "Plasmodium falciparum invades and destroys red cells, causes cytoadherence and sequestration, and can lead to severe anaemia and reduced oxygen delivery.",
+    "past": true
+   },
+   {
+    "q": "What is the main component of packed red cells responsible for increasing oxygen-carrying capacity?",
+    "a": "Haemoglobin contained within the transfused red cells binds oxygen in the lungs and releases it to tissues.",
+    "past": true
+   },
+   {
+    "q": "Why should packed red cells not be given through the same line as calcium-containing fluids without flushing?",
+    "a": "Citrate in the anticoagulant can bind calcium and form precipitates with calcium-containing solutions, risking line blockage and metabolic disturbance."
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 5-year-old child presents with haematuria and proteinuria. Urine microscopy shows red blood cell casts, 2+ protein, pyuria, and numerous red blood cells. Which is the most likely diagnosis?",
+    "o": [
+     "IgA nephropathy",
+     "Urinary tract infection",
+     "Nephrotic syndrome",
+     "Acute post-streptococcal glomerulonephritis"
+    ],
+    "a": 3,
+    "e": "Red blood cell casts indicate glomerular bleeding, and the combination with proteinuria and pyuria in a child fits acute post-streptococcal glomerulonephritis.",
+    "past": true
+   },
+   {
+    "q": "A child has red blood cell casts, 50 RBC/HPF, 59 WBC/HPF and many bacteria on urine microscopy. Which statement is correct?",
+    "o": [
+     "The casts indicate glomerular bleeding despite infection",
+     "The casts prove a urinary tract infection",
+     "Casts are formed from white blood cells",
+     "Casts exclude significant bacteriuria"
+    ],
+    "a": 0,
+    "e": "Red blood cell casts form in the renal tubules from glomerular bleeding and can coexist with urinary infection.",
+    "past": true
+   },
+   {
+    "q": "A 28-year-old woman presents with fatigue and pallor. Her haemoglobin is low and the film shows microcytic, hypochromic red cells. What is the most likely diagnosis?",
+    "o": [
+     "Folate deficiency",
+     "Vitamin B12 deficiency",
+     "Iron deficiency anaemia",
+     "Haemolytic anaemia"
+    ],
+    "a": 2,
+    "e": "Microcytic hypochromic red cells in a young woman most commonly indicate iron deficiency anaemia.",
+    "past": true
+   },
+   {
+    "q": "What is the universal donor blood group for red cell transfusion?",
+    "o": [
+     "O negative",
+     "AB positive",
+     "A negative",
+     "B positive"
+    ],
+    "a": 0,
+    "e": "Group O negative red cells lack A, B and Rh D antigens and are used as universal donor red cells in emergencies.",
+    "past": true
+   },
+   {
+    "q": "How long after collection can citrate-phosphate-dextrose-adenine-1 packed red cells typically be stored before transfusion?",
+    "o": [
+     "Up to 42 days",
+     "Up to 7 days",
+     "Up to 14 days",
+     "Up to 35 days"
+    ],
+    "a": 3,
+    "e": "CPDA-1 anticoagulant-preservative solution allows packed red cell storage for up to 35 days under standard blood bank conditions.",
+    "past": true
+   },
+   {
+    "q": "A 3-year-old boy presents with fever, dysuria and gross haematuria. Suprapubic percussion is dull. Urine shows red cells but no proteinuria. Which is the most likely diagnosis?",
+    "o": [
+     "Renal stone",
+     "Acute glomerulonephritis",
+     "Acute cystitis",
+     "Posterior urethral valves"
+    ],
+    "a": 2,
+    "e": "Fever, dysuria, gross haematuria without proteinuria and a dull suprapubic area suggest acute cystitis with bladder distension.",
+    "past": true
+   },
+   {
+    "q": "Transfusion of one unit of packed red cells to a stable patient with haemoglobin 7.5 g/dL most directly:",
+    "o": [
+     "Corrects coagulopathy",
+     "Increases oxygen-carrying capacity",
+     "Raises platelet count",
+     "Treats hypovolaemia"
+    ],
+    "a": 1,
+    "e": "Packed red cells contain haemoglobin and primarily increase the blood's oxygen-carrying capacity.",
+    "past": true
+   },
+   {
+    "q": "A trauma patient receives multiple units of packed red cells without concurrent plasma. Tests show prolonged prothrombin time and activated partial thromboplastin time. What caused this?",
+    "o": [
+     "Packed red cells contain heparin",
+     "Dilution of clotting factors",
+     "Vitamin K deficiency",
+     "Liver failure"
+    ],
+    "a": 1,
+    "e": "Large-volume red cell transfusion without plasma dilutes circulating clotting factors and can prolong coagulation tests.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 6-year-old child presents with cola-coloured urine two weeks after a sore throat. Blood pressure is raised, there is mild periorbital oedema, urine shows red blood cell casts and proteinuria, and serum complement is low.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Acute post-streptococcal glomerulonephritis, an immune-complex glomerulonephritis following streptococcal infection."
+     },
+     {
+      "q": "What do red blood cell casts indicate about the source of haematuria?",
+      "a": "They indicate glomerular bleeding because casts form in renal tubules from red cells that have crossed the glomerular filter."
+     },
+     {
+      "q": "Name two key supportive management steps in a low-resource setting.",
+      "a": "Restrict salt and fluid if there is oedema or hypertension, and treat hypertension; monitor urine output and renal function."
+     }
+    ]
+   },
+   {
+    "v": "A 28-year-old pregnant woman at 28 weeks has pallor and fatigue. Haemoglobin is 9.8 g/dL, mean corpuscular volume is 72 fL, and the film shows microcytic hypochromic red cells.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Iron deficiency anaemia in pregnancy, suggested by microcytosis, hypochromia and haemoglobin below the pregnancy cut-off."
+     },
+     {
+      "q": "Why is iron deficiency important to identify and treat in pregnancy?",
+      "a": "It reduces maternal oxygen-carrying capacity and is associated with increased risks of preterm delivery, low birth weight and maternal morbidity."
+     },
+     {
+      "q": "What is a key point about oral iron counselling in this setting?",
+      "a": "Take iron between meals or with vitamin C when possible, expect dark stools, and continue for several months after haemoglobin normalises to replenish stores."
+     }
+    ]
+   },
+   {
+    "v": "A 4-year-old child in a malaria-endemic area presents with fever, lethargy, pallor and dark urine. Haemoglobin is 6.0 g/dL and the blood film shows Plasmodium falciparum parasites.",
+    "qs": [
+     {
+      "q": "What mechanism explains the anaemia in severe falciparum malaria?",
+      "a": "Parasites invade and destroy red cells, and infected and uninfected red cells are removed by the spleen, causing haemolytic anaemia."
+     },
+     {
+      "q": "Why might blood transfusion be considered urgently in this child?",
+      "a": "Severe anaemia reduces oxygen delivery and can cause heart failure or death; transfusion is considered when haemoglobin is very low or there are signs of decompensation."
+     },
+     {
+      "q": "What is an essential preventive measure in this setting?",
+      "a": "Use of insecticide-treated bed nets and prompt treatment of febrile illness to reduce malaria exposure and severe disease."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Calling all haematuria glomerular; red blood cell casts are required to suggest a glomerular source.",
+   "Assuming pyuria and bacteria exclude glomerulonephritis; infection and glomerular bleeding can coexist.",
+   "Using haemoglobin alone to diagnose anaemia in pregnancy without adjusting for gestational age and plasma expansion.",
+   "Transfusing solely to reach a normal haemoglobin in a stable patient; transfusion is guided by symptoms, cardiovascular status and thresholds.",
+   "Giving group O red cells to all emergencies without checking Rh status when the patient is a woman of childbearing potential.",
+   "Missing iron deficiency because the patient is not obviously pale; pallor is insensitive and must be confirmed with blood count and indices.",
+   "Describing red cell casts as white cell casts or pus casts; casts take the shape and composition of the material forming them in the tubule.",
+   "Thinking packed red cells correct clotting or platelet problems; they mainly restore oxygen-carrying capacity and can dilute clotting factors."
+  ],
+  "exam": [
+   "Define anaemia in practical clinical terms. — Anaemia is a reduction in red cell mass below normal for age and sex, measured by low haemoglobin or haematocrit, resulting in reduced oxygen-carrying capacity.",
+   "State the normal adult red cell count and haemoglobin ranges. — Red cell count: men 4.5 to 5.9 million per microlitre, women 4.0 to 5.2 million per microlitre. Haemoglobin: men about 13 to 17 grams per decilitre, women about 12 to 16 grams per decilitre.",
+   "How do you classify anaemia by mean corpuscular volume, and give one example of each type? — Microcytic is mean corpuscular volume below 80 femtolitres, as in iron deficiency. Normocytic is 80 to 100 femtolitres, as in acute blood loss. Macrocytic is above 100 femtolitres, as in vitamin B12 deficiency.",
+   "Describe the peripheral film findings in iron deficiency anaemia. — Microcytic, hypochromic red cells with central pallor, pencil cells, and reduced red cell size variation may be present early.",
+   "A 28-year-old woman has fatigue, pallor, microcytic hypochromic red cells. What is the likely diagnosis and next step? — Likely iron deficiency anaemia. Check serum ferritin, total iron-binding capacity, and investigate for blood loss such as menstruation or gastrointestinal bleeding.",
+   "What are red cell casts in urine and what do they indicate? — Red cell casts are red cells trapped within renal tubular casts. They indicate glomerular bleeding, as in glomerulonephritis, rather than lower urinary tract bleeding.",
+   "A 5-year-old has haematuria, proteinuria, pyuria, and red cell casts. What is the likely diagnosis? — Acute glomerulonephritis, most commonly post-streptococcal glomerulonephritis in this age group.",
+   "A child has red cell casts, many red and white cells, and numerous bacteria. What is correct? — This is most consistent with urinary tract infection; red cell casts can occur with severe renal involvement but bacteria and pyuria point to infection.",
+   "How does the spleen normally remove red cells? — The spleen filters rigid or senescent red cells through narrow red pulp sinuses, where macrophages phagocytose them.",
+   "What is the role of erythropoietin in red cell production? — Kidney peritubular cells release erythropoietin in response to low tissue oxygen, stimulating bone marrow erythroid precursors to increase red cell production.",
+   "What is the universal donor blood group for red cell transfusion and why? — Group O negative red cells lack A, B, and Rh D antigens, so they are least likely to cause an immediate haemolytic reaction in an emergency.",
+   "How long can citrate-phosphate-dextrose-adenine-1 packed red cells usually be stored? — Typically up to 35 to 42 days at 2 to 6 degrees Celsius, depending on the anticoagulant-preservative system and local regulations.",
+   "A patient develops fever, back pain, and dark urine during transfusion. What should you do? — Stop the transfusion immediately, keep the vein open with normal saline, check patient and bag details, notify the doctor and blood bank, and send post-transfusion samples.",
+   "What does a positive Direct Antiglobulin Test indicate on red cells? — It indicates that immunoglobulin or complement is bound to the red cell membrane, as in autoimmune haemolytic anaemia or haemolytic disease of the newborn."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-29",
+  "checked": "2026-12-29"
+ }
 }

@@ -497,5 +497,533 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "For the public: this section explains how a clinician finds out whether liver symptoms may be due to hepatitis B by asking about risks and checking the body for signs of liver disease. For the student: take a focused history covering transmission risks, symptom duration, and features of chronic liver disease, then examine systematically for stigmata of chronic liver disease and acute liver failure.",
+    "b": [
+     "Ask about blood exposure: unsterile injections, transfusions, traditional scarification, needle-stick injury, or sharing sharp objects.",
+     "Ask about sexual exposure: unprotected sex, multiple partners, or a partner known to have hepatitis B.",
+     "Ask about birth and early childhood: mother with hepatitis B surface antigen, or infection acquired before age five in a high-burden area.",
+     "Ask about symptoms: fatigue, nausea, right upper quadrant pain, dark urine, pale stools, jaundice, abdominal swelling, or confusion.",
+     "Ask about duration: illness under six months suggests acute infection; surface antigen positive for six months or more defines chronic infection.",
+     "Ask about previous hepatitis B vaccination, testing, or treatment, and any family history of liver disease or liver cancer.",
+     "Examine for jaundice: look at the sclera in natural light, then the skin and inside the mouth; jaundice means bilirubin is raised but does not identify the cause.",
+     "Examine for spider naevi: press the central arteriole; it blanches and the surrounding legs refill from the centre; multiple naevi suggest chronic liver disease but are not specific.",
+     "Examine for palmar erythema: redness of the thenar and hypothenar eminences; it may occur in chronic liver disease but also in pregnancy and thyrotoxicosis.",
+     "Examine for bruising and bleeding: look for petechiae, purpura, or bleeding gums; suggests reduced clotting factor production or thrombocytopenia.",
+     "Examine for ascites: inspect for abdominal distension and flank fullness, then test shifting dullness; dullness that moves with position indicates free fluid, but the test cannot tell you the cause.",
+     "Examine for encephalopathy: check alertness, orientation, asterixis by asking the patient to hold arms outstretched with wrists extended; a positive flap suggests impaired brain function from liver failure or another cause.",
+     "Look for signs of chronic liver disease: muscle wasting, clubbing, gynaecomastia, testicular atrophy, and caput medusae; these support advanced disease but are not diagnostic alone."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "For the public: blood tests show whether hepatitis B virus is present, whether the body has fought it off, and whether the liver is inflamed or damaged. For the student: interpret serology together with liver tests, viral load, and imaging; know which pattern indicates acute, chronic, resolved, or vaccinated status, and what to do when tests are unavailable.",
+    "b": [
+     "Hepatitis B surface antigen: positive means current infection; negative with anti-HBs positive usually means recovery or vaccination.",
+     "Hepatitis B core antibody total: positive means exposure at some point; IgM anti-HBc indicates acute or recent infection.",
+     "Hepatitis B e antigen: positive suggests high viral replication; negative with anti-HBe positive often indicates lower replication, but not always.",
+     "Hepatitis B surface antibody: positive indicates immunity from recovery or vaccination; it does not distinguish the two without core antibody.",
+     "Alanine aminotransferase and aspartate aminotransferase: raised levels indicate hepatocellular injury; the absolute value does not predict fibrosis or prognosis.",
+     "Bilirubin, albumin, INR: raised bilirubin and INR with low albumin suggest impaired synthetic function and possible advanced liver disease.",
+     "HBV DNA by PCR: measures viral load; high levels support active replication and may guide treatment decisions.",
+     "Abdominal ultrasound: assesses liver size, surface nodularity, ascites, and portal vein flow; cannot diagnose hepatitis B or exclude early cirrhosis.",
+     "Liver biopsy: shows inflammation and fibrosis; reserved for uncertain diagnosis or when staging changes management.",
+     "When serology is unavailable: treat based on clinical syndrome, liver tests, and exposure history; repeat testing when available and refer for confirmation."
+    ],
+    "t": [
+     {
+      "a": "HBsAg",
+      "b": "Answers: is there current hepatitis B infection? Positive means current infection; negative means no current infection unless occult disease is suspected."
+     },
+     {
+      "a": "Anti-HBc total",
+      "b": "Answers: has the person ever been exposed? Positive means past or current infection; negative makes current or past infection unlikely."
+     },
+     {
+      "a": "IgM anti-HBc",
+      "b": "Answers: is this acute infection? Positive supports acute or recent infection; negative does not exclude chronic infection."
+     },
+     {
+      "a": "HBeAg",
+      "b": "Answers: is there high viral replication? Positive is associated with high replication; negative does not exclude infectivity."
+     },
+     {
+      "a": "Anti-HBs",
+      "b": "Answers: is there immunity? Positive means immunity from vaccination or recovery; interpret with anti-HBc to distinguish them."
+     },
+     {
+      "a": "HBV DNA",
+      "b": "Answers: how much virus is present? Results are reported in international units per millilitre; higher levels indicate greater replication."
+     },
+     {
+      "a": "ALT/AST",
+      "b": "Answers: is there liver cell injury? Raised enzymes indicate hepatocellular damage; thresholds vary by local laboratory."
+     },
+     {
+      "a": "INR",
+      "b": "Answers: is clotting protein production reduced? Raised INR suggests impaired liver synthetic function."
+     },
+     {
+      "a": "Albumin",
+      "b": "Answers: is chronic liver synthetic function reduced? Low albumin supports chronic liver disease but has many other causes."
+     },
+     {
+      "a": "Abdominal ultrasound",
+      "b": "Answers: is there cirrhosis, ascites, or a liver mass? It supports complications but cannot diagnose hepatitis B."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "For the public: doctors group hepatitis B by how long the virus has been present and whether the liver is inflamed or failing. For the student: use duration of surface antigen positivity, serology, liver enzymes, viral load, and clinical features to classify disease and identify severe presentations requiring urgent care.",
+    "b": [
+     "Acute hepatitis B: illness within six months of exposure, often self-limited; IgM anti-HBc positive with HBsAg positive.",
+     "Chronic hepatitis B: hepatitis B surface antigen positive for six months or more.",
+     "Inactive carrier: HBsAg positive with low or undetectable HBV DNA, normal ALT, and no significant liver inflammation.",
+     "Active chronic hepatitis B: HBsAg positive with ongoing viral replication, raised ALT, and liver inflammation.",
+     "Occult hepatitis B: HBV DNA detectable despite negative HBsAg; may be found in immunosuppressed patients or blood donors.",
+     "Fulminant hepatitis: acute liver failure with encephalopathy within weeks of onset; a medical emergency.",
+     "Compensated cirrhosis: chronic liver disease with portal hypertension or synthetic dysfunction but no decompensating event.",
+     "Decompensated cirrhosis: ascites, variceal bleeding, encephalopathy, or jaundice due to liver failure.",
+     "Severity is assessed clinically by encephalopathy grade, INR, bilirubin, albumin, ascites, and presence of complications."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "For the public: several illnesses cause jaundice, abdominal pain, or abnormal liver tests, so doctors must distinguish hepatitis B from other causes. For the student: compare hepatitis B with other viral hepatitides, biliary obstruction, alcohol-related liver disease, and drug-induced liver injury using history, risk factors, serology, and imaging.",
+    "t": [
+     {
+      "a": "Hepatitis A or E",
+      "b": "Presents with acute jaundice and raised ALT; separated by negative hepatitis B serology and positive hepatitis A or E serology; usually food- or water-borne."
+     },
+     {
+      "a": "Hepatitis C",
+      "b": "Often chronic with mild symptoms; separated by negative hepatitis B markers and positive hepatitis C antibody or RNA."
+     },
+     {
+      "a": "Biliary obstruction",
+      "b": "Jaundice with pale stools, dark urine, and raised alkaline phosphatase; ultrasound shows dilated bile ducts; hepatitis B serology negative."
+     },
+     {
+      "a": "Alcohol-related liver disease",
+      "b": "History of heavy alcohol use; AST often higher than ALT; hepatitis B markers negative unless co-infection exists."
+     },
+     {
+      "a": "Drug-induced liver injury",
+      "b": "Temporal relation to a new medicine or herbal product; improves after stopping; hepatitis B serology negative."
+     },
+     {
+      "a": "Autoimmune hepatitis",
+      "b": "More common in young women; raised globulins and autoantibodies; hepatitis B serology negative."
+     },
+     {
+      "a": "Wilson disease",
+      "b": "Young patient with liver disease and neurological or psychiatric symptoms; low ceruloplasmin and Kayser-Fleischer rings; hepatitis B serology negative."
+     },
+     {
+      "a": "Infectious mononucleosis",
+      "b": "Fever, sore throat, lymphadenopathy, and mild hepatitis; positive Epstein-Barr virus testing; hepatitis B serology negative."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "For acute hepatitis B, the main goal is supportive care, as most cases resolve without specific treatment. For chronic hepatitis B, the goal is to suppress viral replication, prevent liver damage, and reduce the risk of cirrhosis and liver cancer. The choice of therapy depends on the patient's phase of infection and liver disease status.",
+    "b": [
+     "First things first: For all patients, ensure adequate rest, hydration, and a balanced diet. Avoid alcohol and hepatotoxic drugs.",
+     "Definitive treatment: For chronic hepatitis B, antiviral therapy is required. The first-line regimen is tenofovir alafenamide or tenofovir disoproxil fumarate.",
+     "Definitive treatment: The second-line regimen is entecavir. These drugs are nucleos(t)ide analogues that block viral DNA polymerase.",
+     "Definitive treatment: Pegylated interferon alfa is an alternative, used for patients who prefer a finite course of treatment.",
+     "Monitoring: Monitor liver enzymes and viral load every 3 to 6 months. The goal is to achieve and maintain undetectable viral DNA.",
+     "When to escalate: If a patient develops acute liver failure (fulminant hepatitis), they require urgent referral for liver transplantation.",
+     "What to avoid: Avoid using lamivudine as first-line therapy due to a high rate of resistance development.",
+     "What to avoid: Avoid using adefovir dipivoxil as first-line therapy due to its nephrotoxicity."
+    ],
+    "t": [
+     {
+      "a": "Phase of infection",
+      "b": "Acute: No antivirals needed, supportive care. Chronic: Antivirals required to suppress virus."
+     },
+     {
+      "a": "First-line drugs",
+      "b": "Tenofovir or Entecavir are preferred due to high efficacy and low resistance."
+     },
+     {
+      "a": "Monitoring",
+      "b": "Check viral load and liver enzymes every 3-6 months to assess treatment response."
+     }
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antiviral drugs for hepatitis B are generally well-tolerated, but they can cause side effects. It is important to recognize these effects and manage them appropriately to ensure patient adherence to therapy.",
+    "b": [
+     "Tenofovir: Can cause mild gastrointestinal upset and weight gain. Monitor kidney function and phosphate levels.",
+     "Tenofovir: Rarely causes renal tubular dysfunction. If creatinine rises, check urine for protein and glucose.",
+     "Entecavir: Can cause mild headache, fatigue, and nausea. It is generally safe for patients with kidney disease.",
+     "Entecavir: Rarely causes lactic acidosis. Watch for unexplained shortness of breath, muscle pain, and abdominal pain.",
+     "Pegylated interferon: Common side effects include flu-like symptoms, fatigue, depression, and hair loss.",
+     "Pegylated interferon: Can cause thyroid dysfunction. Monitor thyroid function tests periodically.",
+     "Drug interactions: Tenofovir and entecavir have few drug interactions. Be cautious with other nephrotoxic drugs.",
+     "Drug interactions: Pegylated interferon can interact with many medications. Always check a drug interaction list."
+    ],
+    "t": [
+     {
+      "a": "Renal monitoring",
+      "b": "Check serum creatinine and phosphate before starting and periodically during treatment with tenofovir."
+     },
+     {
+      "a": "Mental health",
+      "b": "Pegylated interferon can cause depression. Screen patients for mood changes and provide support."
+     },
+     {
+      "a": "Adherence",
+      "b": "Side effects are often temporary. Educate patients that symptoms usually improve after a few weeks."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "The most serious complication of chronic hepatitis B is cirrhosis, which can lead to liver failure and liver cancer. Early recognition of these complications is crucial for timely intervention and improving patient outcomes.",
+    "b": [
+     "Cirrhosis: This is the end-stage of chronic liver disease. It is characterized by fibrosis and nodular regeneration.",
+     "Cirrhosis: Patients may develop ascites, variceal bleeding, hepatic encephalopathy, and jaundice.",
+     "Liver cancer: Hepatocellular carcinoma is a common complication of chronic hepatitis B and cirrhosis.",
+     "Liver cancer: Screening for liver cancer with ultrasound and alpha-fetoprotein is recommended for all cirrhotic patients.",
+     "Acute liver failure: This is a medical emergency. It is characterized by encephalopathy and coagulopathy.",
+     "Acute liver failure: The INR is typically greater than 1.5 or 1.6. This requires urgent hospitalization.",
+     "When to escalate: If a patient develops hepatic encephalopathy, they need urgent management to prevent coma.",
+     "When to escalate: If a patient has variceal bleeding, they require endoscopic intervention and intensive care."
+    ],
+    "t": [
+     {
+      "a": "Screening for cancer",
+      "b": "All patients with cirrhosis should have ultrasound and AFP every 6 months to detect liver cancer."
+     },
+     {
+      "a": "Encephalopathy",
+      "b": "Grade II or higher encephalopathy is a sign of decompensated liver disease and requires escalation."
+     },
+     {
+      "a": "Coagulopathy",
+      "b": "An INR greater than 1.5 or 1.6 indicates significant liver dysfunction and a need for escalation."
+     }
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Several factors can complicate the management of hepatitis B. These include other infections, metabolic conditions, and lifestyle choices. Understanding how these factors interact with hepatitis B is essential for providing comprehensive care.",
+    "b": [
+     "HIV co-infection: Patients with HIV and hepatitis B require combination antiretroviral therapy that includes drugs active against both viruses.",
+     "HIV co-infection: Tenofovir is a preferred drug for both HIV and hepatitis B. Avoid drugs like lamivudine or emtricitabine alone.",
+     "Tuberculosis (TB): TB treatment can reactivate hepatitis B. Monitor liver enzymes closely during TB therapy.",
+     "Pregnancy: Tenofovir and entecavir are considered safe for use in pregnancy. Interferon is generally avoided.",
+     "Pregnancy: All pregnant women should be screened for hepatitis B. Infants of positive mothers need prophylaxis.",
+     "Alcohol: Alcohol accelerates liver damage in hepatitis B. Abstinence is strongly recommended for all patients.",
+     "Alcohol: Heavy alcohol use increases the risk of cirrhosis and liver cancer in patients with hepatitis B.",
+     "Malnutrition: Poor nutrition can worsen liver disease. A balanced diet is an important part of management."
+    ],
+    "t": [
+     {
+      "a": "HIV co-infection",
+      "b": "Use a regimen that includes tenofovir and a drug active against HBV, such as emtricitabine or lamivudine."
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Tenofovir and entecavir are safe. Interferon should be avoided due to potential fetal harm."
+     },
+     {
+      "a": "Alcohol",
+      "b": "Alcohol use is a major risk factor for progression to cirrhosis and liver cancer in hepatitis B patients."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Special populations, such as children, the elderly, and those in low-resource settings, require tailored management approaches. These groups may have different disease presentations, risk factors, and access to care.",
+    "b": [
+     "Children: Perinatal transmission is a major route of infection. All infants should receive the hepatitis B vaccine within 24 hours of birth.",
+     "Children: Chronic infection is more common in children than adults. Early diagnosis and treatment are crucial.",
+     "The elderly: Older patients may have more advanced liver disease at diagnosis. They are also more susceptible to drug toxicity.",
+     "The elderly: Start antiviral therapy cautiously, monitoring for side effects and drug interactions.",
+     "Low-resource settings: The main challenge is access to diagnosis and treatment. Point-of-care testing can help.",
+     "Low-resource settings: Tenofovir is a preferred drug because it is available as a generic and is effective.",
+     "Low-resource settings: Safe injection practices and blood screening are critical for prevention.",
+     "Low-resource settings: Community education about transmission and prevention is essential to reduce the burden."
+    ],
+    "t": [
+     {
+      "a": "Perinatal prophylaxis",
+      "b": "Newborns of HBsAg-positive mothers must receive hepatitis B immunoglobulin and the first vaccine dose within 12 hours."
+     },
+     {
+      "a": "Low-resource access",
+      "b": "Tenofovir is the drug of choice in low-resource settings due to its efficacy, low cost, and safety profile."
+     },
+     {
+      "a": "Older patients",
+      "b": "Elderly patients often have more advanced fibrosis. Use a conservative approach to starting antivirals."
+     }
+    ]
+   }
+  ],
+  "facts": [
+   "HBsAg positive for 6+ months defines chronic HBV infection",
+   "Anti-HBs indicates immunity (from vaccine or resolved infection)",
+   "HBeAg positive = high viral replication and infectivity",
+   "Anti-HBc IgM positive = acute infection (within last 6 months)",
+   "ALT >200 U/L in men or >150 U/L in women suggests significant hepatitis",
+   "Tenofovir or Entecavir are first-line antivirals for chronic HBV",
+   "Lamivudine resistance develops rapidly and is avoided as first-line",
+   "HBV DNA quantitation monitors treatment response and viral load"
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen for tuberculosis, a common differential for chronic liver disease."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "Define acute hepatitis B and state the time cutoff for diagnosing chronic infection.",
+    "a": "Acute hepatitis B is infection within six months of exposure; it is often self-limited. Chronic hepatitis B is defined by hepatitis B surface antigen (HBsAg) positivity for six months or more.",
+    "hot": true
+   },
+   {
+    "q": "A 30-year-old patient presents with jaundice and right upper quadrant pain for one week. What is the first test to request to diagnose acute hepatitis B?",
+    "a": "Request hepatitis B surface antigen (HBsAg). If positive, request hepatitis B core antibody IgM (anti-HBc IgM) to confirm acute infection.",
+    "hot": true
+   },
+   {
+    "q": "A patient has HBsAg positive for 8 months, elevated ALT, and detectable HBV DNA. How do you classify their disease?",
+    "a": "This is chronic active hepatitis B infection, defined by ongoing viral replication with liver inflammation.",
+    "hot": true
+   },
+   {
+    "q": "What does a positive anti-HBs indicate, and how is it different from anti-HBc IgG?",
+    "a": "Anti-HBs indicates immunity, either from resolved natural infection or successful vaccination. Anti-HBc IgG indicates past or ongoing infection but does not guarantee immunity.",
+    "hot": true
+   },
+   {
+    "q": "Which antiviral agent is generally avoided as first-line treatment for chronic hepatitis B and why?",
+    "a": "Lamivudine is generally avoided as first-line due to a high rate of viral resistance developing with long-term use.",
+    "hot": true
+   },
+   {
+    "q": "A 45-year-old man with known chronic HBV presents with confusion, jaundice, and coagulopathy (INR 1.5). What is the most likely diagnosis and immediate next step?",
+    "a": "The most likely diagnosis is fulminant hepatitis B. Immediate next step is urgent transfer to a facility capable of liver support and antiviral therapy, as this is a medical emergency.",
+    "hot": true
+   },
+   {
+    "q": "Which blood product or body fluid carries the highest concentration of hepatitis B virus?",
+    "a": "Hepatitis B virus is present in highest concentration in blood, particularly during the acute phase and in HBeAg-positive patients.",
+    "hot": true
+   },
+   {
+    "q": "A newborn is delivered to a mother who is HBsAg positive. What is the recommended immediate prophylaxis?",
+    "a": "The newborn should receive hepatitis B immunoglobulin (HBIG) and the first dose of hepatitis B vaccine within 24 hours of birth.",
+    "hot": true
+   },
+   {
+    "q": "List two extra-hepatic manifestations of hepatitis B infection.",
+    "a": "Extra-hepatic manifestations include polyarteritis nodosa and glomerulonephritis.",
+    "hot": true
+   },
+   {
+    "q": "A patient with chronic HBV has an ALT of 900 U/L, bilirubin 3 mg/dL, INR 1.6, and grade II encephalopathy. Which antiviral regimen is indicated emergently?",
+    "a": "Emergent antiviral therapy with a potent nucleoside analogue such as tenofovir or entecavir is indicated, alongside supportive care for liver failure.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which statement is true regarding hepatitis B virus structure?",
+    "a": "Hepatitis B virus is a partially double-stranded circular DNA virus with an outer lipid envelope containing the surface antigen.",
+    "hot": true
+   },
+   {
+    "q": "Which statement is characteristic of acute hepatitis B infection?",
+    "a": "Acute hepatitis B infection is often asymptomatic in adults; when symptomatic, it presents with jaundice, fatigue, and right upper quadrant discomfort, and is diagnosed by the presence of anti-HBc IgM.",
+    "hot": true
+   },
+   {
+    "q": "Which of the following is NOT an extra-hepatic manifestation of hepatitis B infection?",
+    "a": "Diabetes mellitus is not typically classified as an extra-hepatic manifestation of hepatitis B, though HBV can cause vasculitis and glomerulonephritis.",
+    "hot": true
+   },
+   {
+    "q": "A 25-year-old woman with chronic HBV infection is planning pregnancy. What counselling should she receive regarding antiviral therapy?",
+    "a": "She should be counselled that antiviral therapy is generally not required during pregnancy unless viral load is very high, and that tenofovir is the preferred agent if treatment is needed due to its safety profile.",
+    "hot": true
+   },
+   {
+    "q": "Describe the window period in hepatitis B serology.",
+    "a": "The window period is the time between loss of HBsAg and development of anti-HBs; during this period, HBV DNA may be detectable and anti-HBc IgM may be present, but HBsAg is negative.",
+    "hot": true
+   },
+   {
+    "q": "A patient with chronic HBV has a viral load of 2000 IU/mL and ALT within normal limits. What is the clinical status?",
+    "a": "This patient is likely an inactive carrier, defined by HBsAg positivity with low viral replication and normal liver enzymes, requiring monitoring but not immediate treatment.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 32-year-old man presents with jaundice, fatigue, and dark urine 6 weeks after a needlestick injury. He is HBsAg positive, HBeAg positive, and anti-HBc IgM positive. What is the most likely diagnosis?",
+    "o": [
+     "B Chronic hepatitis B",
+     "A Acute hepatitis B",
+     "C Hepatitis C co-infection",
+     "D Fulminant hepatitis B"
+    ],
+    "a": 1,
+    "e": "Anti-HBc IgM positivity indicates recent/acute infection, whereas chronic infection is defined by HBsAg persistence for >6 months."
+   },
+   {
+    "q": "Which serological marker indicates that a patient is immune to hepatitis B and is the primary goal of the vaccination programme?",
+    "o": [
+     "A HBsAg",
+     "D HBeAg",
+     "C Anti-HBc",
+     "B Anti-HBs"
+    ],
+    "a": 3,
+    "e": "Anti-HBs (antibody to surface antigen) is the protective antibody; its presence indicates immunity, either from vaccination or resolved natural infection."
+   },
+   {
+    "q": "A 45-year-old woman with chronic HBV on tenofovir presents with worsening jaundice and an ALT of 500 U/L. Which of the following is the most appropriate next step?",
+    "o": [
+     "C Assess for hepatic decompensation and consider HBV flare",
+     "B Switch to peginterferon alfa-2a",
+     "A Stop tenofovir immediately",
+     "D Initiate corticosteroids"
+    ],
+    "a": 0,
+    "e": "Acute worsening of liver enzymes in a chronic HBV patient may indicate a viral flare; stopping antivirals abruptly can cause rebound hepatitis, so clinical assessment is required first."
+   },
+   {
+    "q": "A newborn baby is born to a mother who is HBsAg positive. What is the recommended immediate prophylaxis?",
+    "o": [
+     "C Hepatitis B immunoglobulin and vaccine within 24 hours",
+     "B Hepatitis B vaccine only",
+     "A Hepatitis B immunoglobulin only",
+     "D Antiviral therapy for the mother"
+    ],
+    "a": 0,
+    "e": "Both HBIG and the first dose of hepatitis B vaccine within 24 hours of birth provide >90% efficacy in preventing perinatal transmission."
+   },
+   {
+    "q": "Which of the following statements about hepatitis B virus is true?",
+    "o": [
+     "A HBV is a single-stranded RNA virus",
+     "C HBV core antigen (HBcAg) is secreted into the blood",
+     "B HBV replicates in the nucleus of hepatocytes",
+     "D HBV envelope contains hepatitis B e antigen (HBeAg) only"
+    ],
+    "a": 2,
+    "e": "HBV is a partially double-stranded DNA virus that converts its genome into covalently closed circular DNA (cccDNA) inside the hepatocyte nucleus to persist."
+   },
+   {
+    "q": "A patient with chronic HBV infection has an HBV DNA level of 200,000 IU/mL, ALT 80 U/L, and HBeAg negative. According to current guidelines, which antiviral is preferred?",
+    "o": [
+     "A Lamivudine",
+     "B Adefovir",
+     "D Interferon alfa",
+     "C Entecavir"
+    ],
+    "a": 3,
+    "e": "Entecavir is preferred for HBeAg-negative chronic HBV due to higher potency and higher barrier to resistance compared to lamivudine or adefovir."
+   },
+   {
+    "q": "Which extra-hepatic manifestation is associated with hepatitis B virus infection?",
+    "o": [
+     "A Palmar erythema",
+     "B Polyarteritis nodosa",
+     "C Spider angiomas",
+     "D Dupuytren's contracture"
+    ],
+    "a": 1,
+    "e": "Polyarteritis nodosa is a necrotizing vasculitis strongly associated with hepatitis B infection, affecting medium-sized arteries."
+   },
+   {
+    "q": "In which body fluid is hepatitis B virus present in the highest concentration?",
+    "o": [
+     "A Saliva",
+     "C Urine",
+     "B Semen",
+     "D Faeces"
+    ],
+    "a": 2,
+    "e": "Semen contains very high concentrations of HBV, making sexual contact an efficient route of transmission, especially when HBsAg positive and HBeAg positive."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 28-year-old male truck driver presents with one week of malaise, poor appetite, and dark urine. He admits to a traditional circumcision procedure three weeks ago. He looks jaundiced. Vital signs are stable. Examination reveals hepatomegaly and right upper quadrant discomfort. No ascites or encephalopathy.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis and what serology would you request to confirm it?",
+      "a": "Acute hepatitis B infection. Request HBsAg, anti-HBc IgM, and anti-HBs to confirm acute infection and immunity status."
+     },
+     {
+      "q": "What are the two main routes of transmission likely responsible in this patient?",
+      "a": "Perinatal transmission (if HBsAg positive carrier) and unsafe traditional injections/procedures; in this case, the traditional circumcision is the likely iatrogenic route."
+     },
+     {
+      "q": "Should this patient be treated with antivirals now? Why or why not?",
+      "a": "No, acute hepatitis B is typically self-limited; treatment is reserved for chronic infection or fulminant hepatitis with evidence of liver failure."
+     }
+    ]
+   },
+   {
+    "v": "A 6-month-old infant born to a mother who is HBsAg positive and HBeAg positive. The infant is exclusively breastfed and appears well.",
+    "qs": [
+     {
+      "q": "What prophylaxis must this infant receive and when?",
+      "a": "The infant should receive hepatitis B immunoglobulin (HBIG) and the first dose of hepatitis B vaccine within 24 hours of birth, followed by completion of the vaccine schedule."
+     },
+     {
+      "q": "If the mother had been on antiviral therapy during pregnancy, would the infant still need HBIG?",
+      "a": "Yes, HBIG is still recommended in addition to vaccine, regardless of maternal antiviral therapy, to ensure maximum efficacy."
+     },
+     {
+      "q": "What is the long-term goal for this infant regarding hepatitis B?",
+      "a": "To complete the vaccine series and be monitored; if the infant becomes HBsAg negative and anti-HBs positive, they are considered immune and protected from chronic infection."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Confusing anti-HBc IgM (acute) with total anti-HBc (past/ongoing infection)",
+   "Assuming HBsAg positivity always means chronic infection without checking duration",
+   "Stopping antiviral therapy abruptly, risking viral rebound and resistance",
+   "Using lamivudine as first-line chronic therapy due to rapid resistance development",
+   "Ignoring the need for HBIG in newborns of HBsAg-positive mothers if vaccine alone is given",
+   "Misinterpreting isolated anti-HBc positivity as current infection when it may indicate resolved infection",
+   "Not checking ALT and HBV DNA baseline before starting treatment for chronic HBV",
+   "Assuming hepatitis B cannot be sexually transmitted in monogamous, long-term relationships"
+  ],
+  "exam": [
+   "Define acute hepatitis B and state the time cutoff for diagnosing chronic infection. — Acute hepatitis B is infection within six months of exposure; it is often self-limited. Chronic hepatitis B is defined by hepatitis B surface antigen (HBsAg) positivity for six months or more.",
+   "A 30-year-old patient presents with jaundice and right upper quadrant pain for one week. What is the first test to request to diagnose acute hepatitis B? — Request hepatitis B surface antigen (HBsAg). If positive, request hepatitis B core antibody IgM (anti-HBc IgM) to confirm acute infection.",
+   "A patient has HBsAg positive for 8 months, elevated ALT, and detectable HBV DNA. How do you classify their disease? — This is chronic active hepatitis B infection, defined by ongoing viral replication with liver inflammation.",
+   "What does a positive anti-HBs indicate, and how is it different from anti-HBc IgG? — Anti-HBs indicates immunity, either from resolved natural infection or successful vaccination. Anti-HBc IgG indicates past or ongoing infection but does not guarantee immunity.",
+   "Which antiviral agent is generally avoided as first-line treatment for chronic hepatitis B and why? — Lamivudine is generally avoided as first-line due to a high rate of viral resistance developing with long-term use.",
+   "A 45-year-old man with known chronic HBV presents with confusion, jaundice, and coagulopathy (INR 1.5). What is the most likely diagnosis and immediate next step? — The most likely diagnosis is fulminant hepatitis B. Immediate next step is urgent transfer to a facility capable of liver support and antiviral therapy, as this is a medical emergency.",
+   "Which blood product or body fluid carries the highest concentration of hepatitis B virus? — Hepatitis B virus is present in highest concentration in blood, particularly during the acute phase and in HBeAg-positive patients.",
+   "A newborn is delivered to a mother who is HBsAg positive. What is the recommended immediate prophylaxis? — The newborn should receive hepatitis B immunoglobulin (HBIG) and the first dose of hepatitis B vaccine within 24 hours of birth.",
+   "List two extra-hepatic manifestations of hepatitis B infection. — Extra-hepatic manifestations include polyarteritis nodosa and glomerulonephritis.",
+   "A patient with chronic HBV has an ALT of 900 U/L, bilirubin 3 mg/dL, INR 1.6, and grade II encephalopathy. Which antiviral regimen is indicated emergently? — Emergent antiviral therapy with a potent nucleoside analogue such as tenofovir or entecavir is indicated, alongside supportive care for liver failure.",
+   "Which statement is true regarding hepatitis B virus structure? — Hepatitis B virus is a partially double-stranded circular DNA virus with an outer lipid envelope containing the surface antigen.",
+   "Which statement is characteristic of acute hepatitis B infection? — Acute hepatitis B infection is often asymptomatic in adults; when symptomatic, it presents with jaundice, fatigue, and right upper quadrant discomfort, and is diagnosed by the presence of anti-HBc IgM.",
+   "Which of the following is NOT an extra-hepatic manifestation of hepatitis B infection? — Diabetes mellitus is not typically classified as an extra-hepatic manifestation of hepatitis B, though HBV can cause vasculitis and glomerulonephritis.",
+   "A 25-year-old woman with chronic HBV infection is planning pregnancy. What counselling should she receive regarding antiviral therapy? — She should be counselled that antiviral therapy is generally not required during pregnancy unless viral load is very high, and that tenofovir is the preferred agent if treatment is needed due to its safety profile."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-29",
+  "checked": "2026-12-29"
+ }
 }

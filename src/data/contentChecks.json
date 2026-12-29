@@ -1322,16 +1322,16 @@
    "issues": [
     {
      "severity": "high",
-     "where": "- **3**: Somnolence, confusion, inability to perform simple tasks — IV lactulose, aggressive infection control",
-     "problem": "Intravenous lactulose does not exist and is not used clinically; lactulose is administered orally or via nasogastric tube or enema.",
-     "fix": "Oral or nasogastric lactulose, aggressive infection control"
+     "where": "IV lactulose, aggressive infection control",
+     "problem": "Lactulose is a non-absorbable disaccharide and must never be administered intravenously.",
+     "fix": "Lactulose is strictly for oral or enteral (nasogastric/enema) administration; intravenous use causes severe electrolyte shifts and is fatal."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 65,
-   "lastAttempt": "2026-12-29T18:46:30.181Z"
+   "repairAttempts": 66,
+   "lastAttempt": "2026-12-29T22:42:16.948Z"
   },
   "ibd": {
    "hash": "e988b70c4e2b",
@@ -1675,15 +1675,15 @@
     {
      "severity": "high",
      "where": "Question 2 answer",
-     "problem": "Autonomic lability in GBS is called autonomic instability, not autonomic dysreflexia, which is a specific spinal cord injury phenomenon.",
-     "fix": "Change the answer to Autonomic instability or autonomic dysfunction."
+     "problem": "Autonomic lability in GBS is termed autonomic instability or dysfunction, not autonomic dysreflexia which specifically refers to spinal cord injuries above T6.",
+     "fix": "Change the answer to autonomic dysfunction."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 65,
-   "lastAttempt": "2026-12-29T18:44:17.858Z"
+   "repairAttempts": 66,
+   "lastAttempt": "2026-12-29T22:40:18.155Z"
   },
   "myasthenia": {
    "hash": "05a11ef6cb17",
@@ -1724,21 +1724,27 @@
   "headache": {
    "hash": "22407a99b2c3",
    "validated": false,
-   "high": 1,
+   "high": 2,
    "medium": 0,
    "issues": [
     {
      "severity": "high",
      "where": "HIV‑related opportunistic infection (e.g., cryptococcal meningitis): HIV+, CD4 <100, chronic headache, papilledema — CSF India‑ink positive,",
-     "problem": "Cryptococcal meningitis is characterized by high, not low, cerebrospinal fluid (CSF) opening pressure.",
-     "fix": "Cryptococcal meningitis presents with elevated CSF opening pressure."
+     "problem": "Cryptococcal meningitis characteristically presents with high, not low, cerebrospinal fluid opening pressure.",
+     "fix": "Cryptococcal meningitis characteristically presents with high cerebrospinal fluid opening pressure."
+    },
+    {
+     "severity": "high",
+     "where": "Red‑flag checklist “SNOOP”",
+     "problem": "The SNOOP mnemonic incorrectly states Onset < 50 y or > 70 y instead of Onset age > 50 years.",
+     "fix": "The SNOOP mnemonic for red-flag headaches includes Onset age > 50 years (or age > 40 in some adaptations), not < 50 years."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 63,
-   "lastAttempt": "2026-12-29T18:45:26.337Z"
+   "repairAttempts": 64,
+   "lastAttempt": "2026-12-29T22:41:17.238Z"
   },
   "cord-compression": {
    "hash": "69f39fe3972d",
@@ -1863,46 +1869,27 @@
     {
      "severity": "high",
      "where": "How will you modify his ART during TB treatment?",
-     "problem": "Switching efavirenz to a protease inhibitor is incorrect; current guidelines recommend dolutegravir-based ART with a double-dose of dolutegravir or separate booster when co-prescribed with rifampicin.",
-     "fix": "Switch efavirenz to an optimized ART regimen such as dolutegravir with dose-adjusted or additional dolutegravir, or an alternative like an NNRTI/PI with appropriate adjustments, to manage rifampicin interactions."
+     "problem": "Switching efavirenz to a protease inhibitor during TB treatment is incorrect because rifampicin drastically reduces protease inhibitor levels; instead, efavirenz is continued or replaced with dolutegravir with a dose double.",
+     "fix": "Continue efavirenz at standard dose or adjust dolutegravir if applicable, rather than switching to a protease-inhibitor which is reduced by rifampicin."
     }
    ],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29",
    "repairStatus": "held",
-   "repairAttempts": 65,
-   "lastAttempt": "2026-12-29T18:48:48.895Z"
+   "repairAttempts": 66,
+   "lastAttempt": "2026-12-29T22:44:14.922Z"
   },
   "geriatrics": {
-   "hash": "6448b046795e",
-   "validated": false,
-   "high": 3,
+   "hash": "21aa8aa855fa",
+   "validated": true,
+   "high": 0,
    "medium": 0,
-   "issues": [
-    {
-     "severity": "high",
-     "where": "Renal – eGFR >60 mL/min/1.73 m² (stage 1), 30‑59 (stage 2), <30 (stage 3).",
-     "problem": "KDIGO CKD stages are defined incorrectly: stage 2 is 60-89 mL/min/1.73 m², stage 3a is 45-59, stage 3b is 30-44, and stage 3 spans <60.",
-     "fix": "Renal – eGFR ≥90 mL/min/1.73 m² (stage 1), 60‑89 (stage 2), 45‑59 (stage 3a), 30‑44 (stage 3b), <30 (stages 4-5)."
-    },
-    {
-     "severity": "high",
-     "where": "Clinical case, Question 2 answer",
-     "problem": "Nitrofurantoin is contraindicated in patients with significant renal impairment or UTI complicated by systemic symptoms like fever and confusion.",
-     "fix": "Use a systemic antibiotic appropriate for pyelonephritis and local guidelines, avoiding nitrofurantoin."
-    },
-    {
-     "severity": "high",
-     "where": "Practice Question 1, Answer D",
-     "problem": "Starting LMWH is not the definitive next step for a hip fracture; urgent surgical fixation is the priority alongside VTE prophylaxis.",
-     "fix": "Urgent surgical evaluation and fixation within 48 hours, along with appropriate venous thromboembolism prophylaxis."
-    }
-   ],
+   "issues": [],
    "model": "gemini-3.5-flash-lite",
    "at": "2026-12-29",
-   "repairStatus": "held",
-   "repairAttempts": 63,
-   "lastAttempt": "2026-12-29T18:47:39.002Z"
+   "repairStatus": "auto-repaired",
+   "repairAttempts": 64,
+   "lastAttempt": "2026-12-29T22:43:08.109Z"
   },
   "poisoning": {
    "hash": "ebd3a8346b71",
