@@ -1,3 +1,5 @@
+import { supabase } from "@/integrations/supabase/client";
+
 export const SITE_URL = "https://listings.kenyaadverts.co.ke";
 export const SITE_NAME = "Escorts Hot";
 export const TITLE_SUFFIX = " | Escorts Hot";
@@ -229,29 +231,29 @@ export function examSummary(content: string | undefined | null): string {
   return count + " multiple-choice questions" + (hasAnswers ? " with answers" : "") + " for exam practice.";
 }
 
-export function readableSummary(
-  description: string | undefined | null,
-  content: string | undefined | null,
-  maxLength = 140,
-): string {
-  const messy = (value: string) => /#{2,}|\s[-–—]\s[-–—]\s|^\d+[.)]\s|\*\*|\|/.test(value);
-  const cleanDescription = stripRichText(description || "");
-  if (cleanDescription.length >= 40 && !messy(description || "")) return cleanDescription.slice(0, maxLength);
+export function readableSummary(description: string | undefined | null, content: string | undefined | null, maxLength = 140): string {
+  const messy = (t: string) => /#{2,}|\s[-–—]\s[-–—]\s|^\d+[.)]\s|\*\*|\|/.test(t);
+  const d = stripRichText(description || "");
+  if (d.length >= 40 && !messy(description || "")) return d.slice(0, maxLength);
   const exam = examSummary(content);
-  if (exam) return exam.slice(0, maxLength);
+  if (exam) return exam;
   const lines = (content || "").replace(/\r\n/g, "\n").split("\n");
   for (let i = 0; i < lines.length; i++) {
-    const raw = lines[i].trim();
-    const plain = stripRichText(raw.replace(/^([-*•]|\d+[.)])\s+/, ""));
-    if (!plain || plain.length < 50 || !/[.!?]$/.test(plain)) continue;
-    if (/^(#|!\[|\||-{3,}|>)/.test(raw) || raw.startsWith(String.fromCharCode(96).repeat(3))) continue;
+    const t = lines[i].trim().replace(/^([-*•]|\d+[.)])\s+/, "");
+    if (!t || /^(#|!\[|\||-{3,}|>|\x60{3})/.test(t)) continue;
+    let plain = stripRichText(t);
+    if (plain.length < 50 || !/[.!?]$/.test(plain)) continue;
     if (/^(school of|department of|university of|section [a-d]\b|instructions|answer all|time:|date:|note:|explanation|rationale|remember|clinical significance|answer|correct answer|question|q\d+|\d+[.)]|attempt all)/i.test(plain)) continue;
-    if (/\?$/.test(plain) || /source pages?|transcription|original paper|scanned|scan\b/i.test(plain) || plain === plain.toUpperCase()) continue;
+    if (/\?$/.test(plain) || /source pages?|transcription|original paper|scanned|scan\b/i.test(plain)) continue;
+    if (plain === plain.toUpperCase()) continue;
+    if (plain.length < 90) {
+      const nxt = stripRichText((lines[i + 1] || "").trim().replace(/^([-*•]|\d+[.)])\s+/, ""));
+      if (nxt && /^[A-Z]/.test(nxt) && !/^#/.test((lines[i + 1] || "").trim())) plain = plain + " " + nxt;
+    }
     return plain.slice(0, maxLength);
   }
-  return cleanDescription.slice(0, maxLength) || "";
+  return d && !messy(description || "") ? d.slice(0, maxLength) : examSummary(content);
 }
-
 export function buildStaticNoteMeta(note: {
   title: string;
   year: number;
@@ -314,17 +316,27 @@ export function extractStoryIdFromParam(value?: string): string | null {
   return value.match(/^([0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12})(?:-|$)/i)?.[1] || null;
 }
 
+const BASE_KEYWORDS = [
+  "medical school notes", "free MCQs with answers", "past papers", "flashcards", "MBBS", "MBChB", "medical students worldwide",
+];
+
 export function buildKeywords(topic: string, extra: string[] = []): string {
   const terms = new Set<string>();
   if (topic) terms.add(topic.toLowerCase());
-  extra.forEach((term) => { if (term) terms.add(term); });
+  [...BASE_KEYWORDS, ...extra].forEach((term) => { if (term) terms.add(term); });
   return Array.from(terms).slice(0, 25).join(", ");
 }
 
-export const shareCard = (title: string, kind = "Ompath Study") => {
-  const origin = typeof window !== "undefined" ? window.location.origin : SITE_URL;
-  return origin + "/api/note-card?title=" + encodeURIComponent(title.split(/ [|–] /)[0].slice(0, 110)) + "&kind=" + encodeURIComponent(kind);
-};
+export const shareCard = (title: string, kind = "Ompath Study") =>
+  SITE_URL + "/api/note-card?title=" + encodeURIComponent(title.split(/ [|–] /)[0].slice(0, 110)) + "&kind=" + encodeURIComponent(kind);
+
+/** Submit newly published URLs for Google indexing. Failures remain non-blocking. */
+export function autoIndexUrls(urls: string[]) {
+  if (!urls.length) return;
+  supabase.functions.invoke("google-indexing", {
+    body: { action: "auto_index", urls },
+  }).catch(() => { /* silent */ });
+}
 
 type DynamicMetaConfig = {
   title: string;
@@ -349,7 +361,7 @@ export function updateMetaTags({
   document.title = title;
   const picture = image && !/og-default/.test(image) ? image : shareCard(title);
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
-  const canonicalUrl = url || window.location.origin + path;
+  const canonicalUrl = url || SITE_URL + path;
   const keywordContent = metaKeywords && metaKeywords.length ? metaKeywords.join(", ") : buildKeywords(title);
   const tags = [
     { name: "description", content: description },
