@@ -321,8 +321,10 @@ export function buildKeywords(topic: string, extra: string[] = []): string {
   return Array.from(terms).slice(0, 25).join(", ");
 }
 
-export const shareCard = (title: string, kind = "Ompath Study") =>
-  SITE_URL + "/api/note-card?title=" + encodeURIComponent(title.split(/ [|–] /)[0].slice(0, 110)) + "&kind=" + encodeURIComponent(kind);
+export const shareCard = (title: string, kind = "Ompath Study") => {
+  const origin = typeof window !== "undefined" ? window.location.origin : SITE_URL;
+  return origin + "/api/note-card?title=" + encodeURIComponent(title.split(/ [|–] /)[0].slice(0, 110)) + "&kind=" + encodeURIComponent(kind);
+};
 
 type DynamicMetaConfig = {
   title: string;
@@ -347,7 +349,7 @@ export function updateMetaTags({
   document.title = title;
   const picture = image && !/og-default/.test(image) ? image : shareCard(title);
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
-  const canonicalUrl = url || SITE_URL + path;
+  const canonicalUrl = url || window.location.origin + path;
   const keywordContent = metaKeywords && metaKeywords.length ? metaKeywords.join(", ") : buildKeywords(title);
   const tags = [
     { name: "description", content: description },
