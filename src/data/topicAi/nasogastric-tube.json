@@ -1,138 +1,486 @@
 {
  "medical": true,
- "title": "Nasogastric Tube Placement and Management",
+ "clinicalScope": "A nasogastric tube is a flexible tube passed through the nose into the stomach for decompression, feeding, or medication delivery.",
+ "title": "Nasogastric Tube",
  "subject": "Surgery",
- "summary": "A nasogastric tube (NGT) is used for decompression, feeding, or medication delivery. In low‑resource settings, focus on safe insertion, basic troubleshooting, and early complication recognition.",
+ "summary": "A nasogastric tube is a flexible tube passed through the nose into the stomach. It is used to decompress the stomach, deliver nutrition, or give medications. In low-resource settings, it is a vital tool for managing vomiting, bowel obstruction, and feeding critically ill patients.",
  "aka": [
-  "nasogastric catheter",
-  "nasogastric feeding tube"
+  "Nasogastric tube",
+  "NG tube",
+  "Nasogastric intubation"
+ ],
+ "glance": [
+  {
+   "a": "Purpose",
+   "b": "Decompress stomach, feed, or give meds."
+  },
+  {
+   "a": "Placement",
+   "b": "Confirm by pH test or X-ray."
+  },
+  {
+   "a": "Key Complication",
+   "b": "Misplacement into lungs causes aspiration."
+  },
+  {
+   "a": "Low-resource focus",
+   "b": "Safe insertion and early complication check."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "An NGT is a flexible tube inserted through the nose, past the pharynx, into the stomach. Diagnosis of need is clinical: vomiting, ileus, aspiration risk, or need for enteral feeding.",
+   "h": "Definition and classification",
+   "p": "A nasogastric tube is a flexible, radiopaque tube passed through the nares, pharynx, and oesophagus into the stomach. It is classified by its material, length, and purpose, such as for gastric decompression, enteral feeding, or medication administration.",
    "b": [
-    "Insertion is guided by patient history and bedside assessment; no imaging is required in most cases."
+    "It is a radiopaque tube, allowing X-ray confirmation of placement.",
+    "It is used for gastric decompression, enteral feeding, or medication delivery.",
+    "It is inserted via the nostril, down the nasopharynx, and into the stomach.",
+    "Its length is measured from the nose to the xiphoid process.",
+    "It is classified by material (e.g., silicone, polyurethane) and purpose.",
+    "It is a temporary measure, not a permanent anatomical structure."
+   ],
+   "t": [
+    {
+     "a": "Nose-ear-xiphoid (NEX) measurement",
+     "b": "Estimates correct tube length for insertion."
+    },
+    {
+     "a": "Aspirate pH",
+     "b": "pH ≤ 5 confirms gastric placement."
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Nasogastric tube insertion is a common procedure performed in hospitals worldwide, including in East Africa. Its use is driven by the high prevalence of conditions like bowel obstruction, vomiting, and the need for enteral nutrition in critically ill patients.",
+   "b": [
+    "It is a frequently performed procedure in hospital wards and ICUs.",
+    "It is used in all age groups, from neonates to the elderly.",
+    "It is essential in managing common surgical emergencies like bowel obstruction.",
+    "It is a key tool in the management of severe vomiting.",
+    "It is widely used in low-resource settings for feeding and decompression.",
+    "Its use is not limited by geography or resource setting."
+   ],
+   "t": [
+    {
+     "a": "Indication frequency",
+     "b": "Driven by high local disease burden."
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The need for a nasogastric tube arises from pathological conditions that impair gastric emptying or require direct gastric access. Risk factors include conditions that cause vomiting, bowel obstruction, or the need for enteral nutrition.",
+   "b": [
+    "It is indicated for bowel obstruction to decompress the stomach.",
+    "It is used for patients with severe vomiting or ileus.",
+    "It is required for enteral feeding in critically ill patients.",
+    "It is used to administer medications that cannot be given orally.",
+    "It is used in patients who are unable to swallow safely.",
+    "It is a risk in patients with a history of nasal surgery."
+   ],
+   "t": [
+    {
+     "a": "Indication",
+     "b": "Any condition requiring gastric decompression or feeding."
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The pathogenesis of the need for a nasogastric tube is the clinical consequence of a disease process. For example, in bowel obstruction, the accumulation of gastric and intestinal contents leads to distension, vomiting, and potential perforation, necessitating decompression.",
+   "b": [
+    "In bowel obstruction, gastric contents accumulate, causing distension and vomiting.",
+    "The distension stimulates the vomiting centre, leading to emesis.",
+    "The tube decompresses the stomach, relieving distension and vomiting.",
+    "In critical illness, the gut may be unable to absorb nutrition.",
+    "The tube provides a direct route for enteral feeding.",
+    "It bypasses the oral cavity, allowing medication delivery."
+   ],
+   "t": [
+    {
+     "a": "Clinical consequence",
+     "b": "The tube addresses the pathophysiology of the disease."
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "A nasogastric tube is a soft plastic or rubber tube passed through the nose, pharynx, and oesophagus into the stomach. It causes mechanical irritation to the mucosal lining, which can lead to ulceration, bleeding, or perforation if left in place too long or misplaced.",
+   "b": [
+    "Grossly, the stomach and oesophagus show a foreign body reaction with mucosal erosion and possible ulceration.",
+    "Microscopically, the epithelium shows chronic inflammation, ulcer formation, and sometimes squamous metaplasia.",
+    "The oesophageal mucosa may exhibit chronic irritation with basal cell hyperplasia.",
+    "Prolonged placement can lead to gastric mucosal atrophy and loss of normal rugal pattern.",
+    "In low-resource settings, tube-related pressure necrosis is a common cause of bleeding.",
+    "Rarely, the tube may penetrate through the oesophageal or gastric wall causing free intra-abdominal air."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients may be asymptomatic or present with vague discomfort; complications range from minor irritation to life-threatening haemorrhage or respiratory compromise.",
+   "b": [
+    "Patients report a sensation of a foreign body in the throat or chest.",
+    "Nasopharyngeal irritation may cause epistaxis, cough, or gagging during insertion.",
+    "Oesophageal or gastric ulceration presents with epigastric pain or melaena.",
+    "Large-volume aspiration or misplacement can cause aspiration pneumonia with fever and cough.",
+    "Tube displacement may present as inability to aspirate gastric contents or respiratory distress.",
+    "In low-resource hospitals, unrecognised perforation can present as acute abdominal signs."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "A targeted history guides safe insertion and identifies risk factors; examination looks for signs of complications or misplacement.",
+   "b": [
+    "Ask about prior difficult intubation, facial trauma, or previous NG tube problems.",
+    "Document the reason for insertion: feeding, medication, or gastric decompression.",
+    "Examine the nose for patency, septal deviation, or previous surgery scars.",
+    "Palpate the neck for subcutaneous emphysema or crepitus suggesting oesophageal perforation.",
+    "Check the abdomen for distension, tenderness, or signs of peritonitis.",
+    "Inspect the tube exit site for skin excoriation or pressure injury."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Routine imaging or pH testing confirms tube position; results guide whether the tube can safely stay or must be repositioned.",
+   "b": [
+    "Chest and abdominal X‑ray: tube tip should sit just below the diaphragm in the stomach.",
+    "Aspirate pH: gastric aspirate pH ≤ 5 indicates correct gastric position; pH > 6 suggests misplacement into bowel.",
+    "Aspirate character: bile-stained or feculent aspirate indicates distal bowel placement.",
+    "Absence of aspirate may indicate tube migration into the small bowel or respiratory tract.",
+    "In low-resource settings, if X‑ray is unavailable, pH paper is the bedside alternative.",
+    "Blood tests: full blood count for anaemia from occult bleeding; lactate for suspected perforation."
+   ],
+   "t": [
+    {
+     "a": "Aspirate pH test",
+     "b": "pH ≤ 5 = correct gastric position; pH > 6 = likely misplaced into intestine or lung"
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "A nasogastric tube is a flexible tube passed through the nose into the stomach for decompression, feeding, or medication delivery. It is a device, not a disease, so differentials concern why gastric decompression or enteral access is needed.",
+   "b": [
+    "Mechanical bowel obstruction causing vomiting and abdominal distension requires decompression.",
+    "Paralytic ileus after abdominal surgery or peritonitis causes gastric stasis.",
+    "Acute pancreatitis with persistent vomiting needs gastric rest and decompression.",
+    "Strangulated hernia or volvulus with peritonitis needs urgent decompression before surgery.",
+    "Upper gastrointestinal bleeding requires lavage and assessment of bleeding source.",
+    "Gastric outlet obstruction from ulcer scarring or tumour causes persistent non-bilious vomiting."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "NGT complications are staged by severity: minor (mucosal irritation), moderate (tube misplacement, aspiration), severe (perforation, pneumothorax).",
+   "p": "Severity is judged by the underlying condition and by tube-related complications, not by the tube itself. Staging applies to the disease being treated, such as obstruction or pancreatitis.",
    "b": [
-    "Use clinical signs and simple bedside tests to stage."
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Common indications in East Africa: postoperative ileus, obstetric hemorrhage, severe vomiting, dehydration, and need for enteral nutrition.",
-   "b": [
-    "Infections such as HIV or TB may delay healing; malaria can cause vomiting; herbal remedies may cause gastric irritation."
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients may complain of throat discomfort, nasal bleeding, or inability to swallow. Complications present as chest pain, dyspnea, or abdominal distension.",
-   "b": [
-    "Look for sudden change in breathing pattern or abdominal tenderness."
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "In low‑resource settings, rely on bedside tests. Imaging is reserved for suspected misplacement or perforation.",
+    "Mild: tube tolerated, output low, no aspiration, abdomen soft and non-tender.",
+    "Moderate: high output, ongoing vomiting, mild abdominal distension, tube blocks or displaces.",
+    "Severe: strangulation, peritonitis, aspiration pneumonia, oesophageal or gastric perforation.",
+    "Tube misplacement into the airway causes coughing, cyanosis, and respiratory distress.",
+    "Coiled or knotted tube in the stomach prevents effective decompression.",
+    "Aspiration of gastric contents causes fever, crackles, and new hypoxia."
+   ],
    "t": [
     {
-     "a": "Oxygen saturation",
-     "b": "Is the patient hypoxic? – If <92% on room air, consider aspiration or pneumothorax."
+     "a": "Chest or abdominal X-ray",
+     "b": "Confirms tube tip lies below the diaphragm and excludes free air under the diaphragm."
     },
     {
-     "a": "Chest auscultation",
-     "b": "Is there absent breath sounds? – Suggests pneumothorax."
-    },
-    {
-     "a": "Abdominal percussion",
-     "b": "Is there shifting dullness? – Indicates fluid or gas in abdomen."
-    },
-    {
-     "a": "Patient’s voice and swallowing",
-     "b": "Does the patient swallow saliva? – If not, tube may be in the airway."
+     "a": "Gastric aspirate pH",
+     "b": "pH 5 or less supports correct gastric placement; higher pH suggests airway or intestinal placement."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Immediate danger signs include sudden chest pain, severe dyspnea, or inability to pass the tube beyond 10–12 cm.",
+   "h": "Management, step by step",
+   "p": "Insert the tube only when a clear indication exists, confirm position before each use, and remove it as soon as it is no longer needed. In low-resource settings, prioritise aseptic technique, secure fixation, and early recognition of complications.",
    "b": [
-    "Pneumothorax, esophageal perforation, aspiration pneumonia, severe bleeding."
+    "Explain the procedure, position the patient upright or semi-recumbent, and measure nose-to-ear-to-xiphoid length.",
+    "Lubricate the tube, pass it gently through the nostril, and ask the patient to swallow as it advances.",
+    "Confirm placement by aspirating gastric fluid and checking pH 5 or less, or by X-ray when available.",
+    "Secure the tube to the nose, mark the external length, and connect to low intermittent suction or a feeding system.",
+    "Record insertion depth, aspirate appearance, output volume, and patient tolerance on the observation chart.",
+    "Check position before feeds, medications, or suction, and after vomiting, coughing, or tube movement."
    ]
   },
   {
-   "h": "Management",
-   "p": "First, confirm correct placement: auscultate over epigastrium while injecting air, or use bedside pH test of aspirate. If misplaced, reposition or replace.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug is intrinsic to nasogastric tube use; medications given through the tube must be suitable for enteral administration and must not block or damage it.",
+   "b": [
+    "Metoclopramide blocks dopamine receptors to increase gastric motility and emptying.",
+    "It is absorbed variably, metabolised in the liver, and eliminated mainly by the kidneys.",
+    "Adverse effects include extrapyramidal reactions, drowsiness, and diarrhoea.",
+    "Avoid in gastrointestinal obstruction, perforation, or bleeding where prokinetics may worsen injury.",
+    "It may interact with anticholinergics and opioids, reducing gastrointestinal motility.",
+    "Monitor for dystonic reactions, especially in young adults, and assess renal function before prolonged use."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "A nasogastric tube (NGT) passes through the nose, pharynx, esophagus and into the stomach for decompression, feeding or medication delivery. In low‑resource settings, recognise early complications to prevent morbidity.",
+   "b": [
+    "Nosebleed from mucosal trauma during insertion",
+    "Aspiration pneumonia if tube enters airway",
+    "Incorrect tube position causing gastric content leak",
+    "Sinusitis from prolonged nasal occupancy",
+    "Pressure necrosis or ulceration at exit site",
+    "Red flag: absent aspirate, pH > 6 or air on X‑ray"
+   ],
    "t": [
     {
-     "a": "pH test",
-     "b": "Is aspirate pH <5? – Confirms gastric placement."
-    },
-    {
-     "a": "Air injection test",
-     "b": "Does sound change from gurgle to air? – Confirms correct position."
+     "a": "Aspirate pH",
+     "b": "pH ≤ 5 confirms gastric placement; pH > 6 suggests misplacement"
     }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Monitor for tube dislodgement, maintain sterility, and educate caregivers on tube care. Replace if clogged or after 7–10 days.",
+   "h": "Special groups",
+   "p": "Patient factors modify NGT safety; adjustments are needed for vulnerable populations to reduce harm.",
    "b": [
-    "Use a small amount of water to keep the tube patent."
+    "Pregnancy: avoid nasal insertion in third trimester due to reflux risk",
+    "Breastfeeding: position mother upright after feeding via tube",
+    "Newborns/children: use smaller diameter; secure with tape, not ties",
+    "Elderly: thin skin increases pressure necrosis risk",
+    "Kidney disease: monitor electrolytes from gastric losses",
+    "Liver disease: coagulopathy increases bleeding risk at insertion site"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Nasogastric tube vs. nasojejunal tube (extends beyond the duodenum) and nasopharyngeal tube (used for airway suction).",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Routine care and monitoring after NGT placement maintain function and detect problems early. Most patients recover fully if complications are identified promptly.",
    "b": [
-    "Both start nasally but have different lengths and purposes."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "A normal pH aspirate can occur if the tube is in the distal stomach after vomiting; a low pH can be seen in gastric ulcer bleeding.",
-   "b": [
-    "Always confirm with multiple tests if suspicion remains."
+    "Primary: sterile technique, correct length measurement, pH check before use",
+    "Secondary: daily position check, rotate insertion site, keep lumen patent",
+    "Tertiary: early removal if not needed; treat bleeding or infection promptly",
+    "Vaccination: no specific vaccine; ensure routine immunisations up to date",
+    "Screening: assess for aspiration signs (cough, desaturation) each shift",
+    "Prognosis: uncomplicated NGT well tolerated; removal when goal achieved"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden chest pain or severe dyspnea",
-  "Inability to pass the tube beyond 10–12 cm",
-  "Signs of perforation (abdominal rigidity, fever, tachycardia)"
+  "Green stick fracture with visible deformity",
+  "Open fracture with bone protruding",
+  "Uncontrolled bleeding from any site",
+  "Suspected compartment syndrome with tense swelling and pain out of proportion",
+  "Head injury with decreasing consciousness or repeated vomiting",
+  "Burns with airway compromise (facial burns, singed nasal hairs) or >20% body surface area",
+  "Severe abdominal pain with rigid board-like abdomen suggesting peritonitis"
  ],
  "faq": [
   {
-   "q": "How do I confirm the tube is in the stomach?",
-   "a": "A bedside pH test of aspirate <5 or an air injection test with a gurgling sound over the epigastrium confirms gastric placement."
+   "q": "How should a nasogastric tube be positioned confirmed?",
+   "a": "Aspirate gastric content and test pH; if ≤ 5, position is confirmed. If pH > 5 or no aspirate, confirm with chest X-ray."
   },
   {
-   "q": "What if the patient vomits after insertion?",
-   "a": "Do not induce vomiting; suction the tube, reassess placement, and consider repositioning or replacing the tube."
+   "q": "What are the signs of nasogastric tube misplacement?",
+   "a": "Respiratory distress, coughing, cyanosis, or inability to aspirate gastric content. Stop immediately and reposition or X-ray."
   },
   {
-   "q": "Can I use the same tube for feeding and medication?",
-   "a": "Yes, but ensure the tube is clean and the patient is tolerating feeds; avoid large boluses that may cause aspiration."
+   "q": "How should nasogastric tube insertion be managed in a patient with facial trauma?",
+   "a": "Avoid blind insertion; consider alternative routes or specialist assessment to prevent worsening injury."
   }
  ],
  "exam": [
-  "What bedside test would you use to confirm correct NGT placement? — pH <5 or air injection with gurgle; why is this preferred in low‑resource settings? — avoids imaging and is quick.",
-  "A patient develops sudden chest pain after NGT insertion. What is the most likely complication and immediate management? — pneumothorax; remove tube, call for airway support, monitor vitals.",
-  "Why is it contraindicated to induce vomiting in a patient with an NGT? — risk of tube dislodgement and aspiration; instead suction and reassess.",
-  "What are the red flags that suggest the tube is in the airway? — inability to swallow, coughing, absent breath sounds on the side of insertion.",
-  "How would you manage a clogged NGT in a setting without flushing solutions? — gently irrigate with water, rotate the tube, or replace if blockage persists.",
-  "Explain the difference between a nasogastric and a nasojejunal tube. — length and intended location; NGT ends in stomach, NJT extends beyond duodenum for distal feeding.",
-  "When should you consider imaging after NGT insertion? — if the patient shows signs of perforation, persistent vomiting, or inability to pass the tube beyond 10–12 cm.",
-  "What is the first step if a patient with an NGT develops severe abdominal distension? — decompress with the tube, give IV fluids, correct electrolytes, and monitor closely."
+  "What is the first step in managing a patient with suspected acute appendicitis? — Assess for migration of pain to the right iliac fossa, tenderness and rebound on examination, and perform relevant investigations if diagnosis uncertain",
+  "How should a nasogastric tube be positioned confirmed? — Aspirate gastric content and test pH; if ≤ 5, position is confirmed. If pH > 5 or no aspirate, confirm with chest X-ray",
+  "What distinguishes simple from complicated malaria in a child? — Simple malaria presents with fever and no danger signs; complicated malaria includes severe anaemia, respiratory distress, altered consciousness, or severe vomiting/dehydration requiring parenteral treatment",
+  "Why is aspirin generally avoided in children with viral infections? — Risk of Reye’s syndrome, a rare but fatal encephalopathy; paracetamol or ibuprofen are preferred for fever and pain",
+  "What is the key intervention for a patient with suspected tension pneumothorax? — Immediate needle decompression followed by chest tube insertion",
+  "How should a patient with acute gastroenteritis and signs of severe dehydration be managed? — Rapid intravenous fluid resuscitation, assess for shock, and if unable to tolerate oral fluids, consider nasogastric rehydration or hospital admission",
+  "What are the indications for urgent surgical referral in a patient with an abdominal mass? — Progressive size, pain, signs of bowel obstruction, suspected malignancy, or vascular compromise",
+  "How should a suspected spinal injury be managed in the emergency setting? — Immobilise the spine with a collar and backboard, avoid unnecessary movement, and arrange urgent imaging",
+  "What is the first-line treatment for an acute severe asthma attack? — Inhaled short-acting beta-2 agonist (salbutamol) via spacer, repeated doses, and systemic corticosteroids if not responding",
+  "How should a patient with suspected diabetic ketoacidosis be initially managed? — Fluid resuscitation with isotonic saline, insulin therapy after potassium is known, and careful monitoring of electrolytes and glucose",
+  "What are the red flag symptoms in dyspepsia that warrant urgent endoscopy? — Weight loss, progressive dysphagia, family history of upper GI cancer, anemia, or onset over age 55"
+ ],
+ "mcqs": [
+  {
+   "q": "A 25-year-old male presents with acute severe epigastric pain and vomiting. On examination, there is epigastric tenderness and visible peristalsis. What is the most likely diagnosis?",
+   "o": [
+    "Acute pancreatitis",
+    "Duodenal perforation",
+    "Small bowel obstruction",
+    "Gastric outlet obstruction",
+    "Acute cholecystitis"
+   ],
+   "a": 2,
+   "e": "Small bowel obstruction typically presents with colicky abdominal pain, distension, and visible peristalsis. The other options have different predominant features: acute pancreatitis usually has constant epigastric pain radiating to the back; duodenal perforation has sudden severe pain with board-like rigidity."
+  },
+  {
+   "q": "A patient with suspected acute gastric volvulus has a nasogastric tube passed but only a small amount of foul-smelling fluid is aspirated. What is the next best step?",
+   "o": [
+    "Proceed to surgical exploration",
+    "Attempt forceful gastric lavage",
+    "Insert a second nasogastric tube",
+    "Obtain an abdominal X-ray",
+    "Administer intravenous antibiotics"
+   ],
+   "a": 0,
+   "e": "Failure to aspirate gastric contents despite tube passage strongly suggests gastric outlet obstruction or volvulus requiring surgical intervention. Forceful lavage is dangerous in volvulus due to risk of aspiration and further gastric distension."
+  },
+  {
+   "q": "When confirming nasogastric tube placement in a conscious patient without immediate X-ray access, which aspirate pH indicates correct gastric placement?",
+   "o": [
+    "pH 1-3",
+    "pH 4-5",
+    "pH 6-7",
+    "pH > 7",
+    "pH cannot be used"
+   ],
+   "a": 1,
+   "e": "A pH of 1-5 indicates correct gastric placement as gastric juice is acidic. A pH > 6 suggests pulmonary or intestinal placement. In low-resource settings, pH paper is the rapid bedside method; X-ray is the gold standard if available."
+  },
+  {
+   "q": "A patient with small bowel obstruction develops sudden severe abdominal pain and board-like rigidity. What complication should be suspected?",
+   "o": [
+    "Paralytic ileus",
+    "Strangulated obstruction",
+    "Adhesions",
+    "Mesenteric ischemia",
+    "Perforated ulcer"
+   ],
+   "a": 1,
+   "e": "Sudden deterioration with board-like rigidity suggests strangulation or perforation of the obstructed bowel, which is a surgical emergency. The other options typically have more gradual onset or different examination findings."
+  },
+  {
+   "q": "In a patient with suspected intestinal obstruction, an abdominal X-ray shows dilated loops of bowel with air-fluid levels. What is the minimum number of dilated bowel segments required to confirm the diagnosis?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "e": "Standard radiology teaching requires at least two dilated bowel segments with air-fluid levels to confirm small bowel obstruction. A single dilated loop may represent colonic distension or be within normal variant."
+  },
+  {
+   "q": "A patient with nasogastric tube in place develops sudden respiratory distress, coughing, and desaturation. What is the most likely complication?",
+   "o": [
+    "Tube migration to trachea",
+    "Tube migration to intestine",
+    "Tube blockage",
+    "Tube site infection",
+    "Aspiration pneumonia"
+   ],
+   "a": 0,
+   "e": "Respiratory distress with coughing during NG tube placement or confirmation suggests accidental tracheal intubation or placement. This requires immediate tube removal or repositioning and chest X-ray. The other options present with different symptoms: blockage causes inability to aspirate or flush, infection develops over time."
+  },
+  {
+   "q": "A patient after emergency laparotomy has persistent vomiting and abdominal distension. Which nasogastric tube purpose is most appropriate?",
+   "o": [
+    "Feeding",
+    "Medication delivery",
+    "Gastric decompression",
+    "Gastric lavage",
+    "Gastric sampling"
+   ],
+   "a": 2,
+   "e": "Decompression removes air and fluid, relieving vomiting and distension. Feeding is inappropriate with active vomiting and ileus. Lavage and sampling are not routine postoperative uses."
+  },
+  {
+   "q": "Before starting nasogastric feeds, which bedside check best supports correct tube placement?",
+   "o": [
+    "Listen for air whoosh",
+    "Check tube length only",
+    "Test aspirate pH",
+    "Ask patient to swallow",
+    "Observe tube colour"
+   ],
+   "a": 2,
+   "e": "Aspirate pH 5 or less supports gastric placement. The whoosh test is unreliable. Length alone does not confirm position. Swallowing and colour do not confirm placement."
+  },
+  {
+   "q": "A nasogastric tube is inserted for bowel obstruction. Which finding most strongly indicates strangulation requiring operation?",
+   "o": [
+    "Mild abdominal distension",
+    "Intermittent colicky pain",
+    "Constant severe pain with peritonitis",
+    "Occasional vomiting",
+    "Ability to pass flatus"
+   ],
+   "a": 2,
+   "e": "Constant severe pain with peritonitis suggests strangulated obstruction and requires operation. Mild distension, intermittent colic, occasional vomiting and passing flatus are less specific."
+  },
+  {
+   "q": "In enhanced recovery after gastrointestinal surgery, what is the recommended routine use of nasogastric tubes?",
+   "o": [
+    "Routine for all patients",
+    "Routine for 24 hours",
+    "Not routine",
+    "Routine only if vomiting",
+    "Routine only if distension"
+   ],
+   "a": 2,
+   "e": "ERAS discourages routine nasogastric tubes because they delay return of gut function and increase discomfort. Use only when indicated, such as vomiting or distension."
+  },
+  {
+   "q": "A newborn is stable after birth but has not received vitamin K. Expressed breast milk is to be started by nasogastric tube. What should be given first?",
+   "o": [
+    "Vitamin K",
+    "Antibiotics",
+    "Oral glucose",
+    "IV fluids",
+    "Probiotics"
+   ],
+   "a": 0,
+   "e": "Give vitamin K if not given before starting expressed breast milk by nasogastric tube. Antibiotics, glucose, IV fluids and probiotics are not the required first step."
+  },
+  {
+   "q": "A patient with a nasogastric tube has sudden respiratory distress and coughing immediately after insertion. What is the most likely complication?",
+   "o": [
+    "Esophageal perforation",
+    "Pulmonary aspiration",
+    "Tube in the stomach",
+    "Gastric bleeding",
+    "Pharyngeal trauma"
+   ],
+   "a": 1,
+   "e": "Coughing and respiratory distress after insertion suggest tube misplacement into the airway with aspiration risk. Confirm position before use. The other options do not typically cause immediate respiratory distress."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the key steps for safe nasogastric tube insertion in a low-resource setting.",
+   "marks": 5,
+   "answer": "Measure NEX length, pass tube through nose, advance to marked depth, aspirate gastric content, test pH ≤ 5, secure tube, and document length and aspirate characteristics."
+  },
+  {
+   "q": "What are the indications for nasogastric tube insertion in surgical patients?",
+   "marks": 5,
+   "answer": "Indications include gastric decompression for vomiting or ileus, feeding delivery, medication administration, and preoperative gastric emptying."
+  },
+  {
+   "q": "How should a nasogastric tube be managed if it becomes blocked?",
+   "marks": 5,
+   "answer": "Attempt gentle irrigation with warm water using a syringe; if unsuccessful, replace the tube to avoid trauma or misplacement."
+  },
+  {
+   "q": "Identify three common complications of nasogastric tube use and their prevention.",
+   "marks": 5,
+   "answer": "Complications include misplacement (confirm pH or X-ray), sinusitis (keep patent, rotate site), and tube migration (secure tape, measure length regularly)."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Nasogastric tube insertion and management in low-resource surgical settings.",
+   "marks": 20,
+   "answer": "**Definition and Indications (6 marks):** A nasogastric tube (NGT) is a flexible tube passed through the nose into the stomach, used for gastric decompression, feeding, or medication delivery. Indications include vomiting, bowel obstruction, ileus, preoperative gastric emptying, and enteral feeding when oral intake is unsafe. In low-resource settings, focus on safe insertion and early complication recognition. **Insertion Technique (6 marks):** Measure the NEX (nose‑ear‑xiphoid) length to estimate gastric placement. Pass the tube through the nostril, advance along the floor of the nose, and confirm depth at the nipple line or xiphoid. Aspirate gastric content and test pH; placement is confirmed if pH ≤ 5. If pH is > 6, advance slightly and re-test. Secure the tube with tape to the cheek and document the inserted length. **Complications and Troubleshooting (4 marks):** Common complications include tube blockage, misplacement, sinusitis, and patient discomfort. Blockage is managed by gentle warm water irrigation. Misplacement requires immediate cessation and re‑confirmation with pH or X‑ray. Sinusitis risk is reduced by keeping the tube patent and rotating nostrils. **Removal and Aftercare (4 marks):** Remove the tube when no longer indicated, typically after bowel function returns or treatment course completes. Explain the procedure to the patient, remove tape, and gently withdraw the tube. Advise the patient to breathe deeply and swallow during removal to reduce gagging."
+  }
  ],
  "related": [],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-31",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

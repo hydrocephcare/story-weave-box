@@ -1,181 +1,493 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Acute abdomen is a sudden, severe abdominal pain requiring prompt evaluation. Clinicians must rapidly identify life‑threatening causes, differentiate surgical from medical conditions, and initiate appropriate treatment.",
+ "clinicalScope": "Acute abdomen in adults presenting to East African low-resource hospitals.",
+ "title": "Acute Abdomen Overview",
+ "subject": "Surgery",
+ "summary": "Acute abdomen means sudden severe abdominal pain from a serious problem inside the belly that may need urgent surgery. It is a clinical syndrome, not one disease, and requires rapid assessment to decide whether an operation is needed.",
  "aka": [
-  "Acute abdominal pain",
-  "Surgical abdomen"
+  "surgical abdomen",
+  "acute surgical abdomen"
+ ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Sudden abdominal symptoms suggesting serious intra-abdominal disease."
+  },
+  {
+   "a": "Key danger",
+   "b": "Peritonitis, sepsis, shock, or bowel death without treatment."
+  },
+  {
+   "a": "First step",
+   "b": "Assess airway, breathing, circulation, then examine the abdomen."
+  },
+  {
+   "a": "Decision",
+   "b": "Identify conditions needing emergency surgery versus medical care."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Acute abdomen refers to sudden onset abdominal pain lasting less than 72 hours that may indicate a surgical emergency. Diagnosis combines history, physical exam, and targeted investigations.",
+   "h": "Definition and classification",
+   "p": "Acute abdomen is sudden onset abdominal pain indicating serious intra-abdominal disease requiring urgent assessment and sometimes emergency surgery. Surgical abdomen means an intra-abdominal condition that may need operative intervention.",
    "b": [
-    "Pain >24h, severe, sudden onset",
-    "Peritoneal signs, guarding, rebound"
-   ],
+    "Pain starts suddenly and may be severe, constant, or colicky.",
+    "Associated symptoms include nausea, vomiting, distension, and change in bowel habit.",
+    "Surgical causes include perforation, obstruction, strangulation, ischemia, and rupture.",
+    "Medical causes include pancreatitis, hepatitis, and some infections.",
+    "Not every acute abdomen needs surgery; some respond to medical treatment.",
+    "Classification is by likely cause: inflammatory, obstructive, vascular, perforative, or traumatic."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Adults of all ages can develop acute abdomen; risk rises with age, prior abdominal surgery, and certain infections common in the region.",
+   "b": [
+    "Common in East African hospitals due to trauma, infections, and delayed presentation.",
+    "Intestinal obstruction is frequent from hernias, adhesions, and volvulus.",
+    "Perforation often follows typhoid ulceration or peptic disease.",
+    "Children and pregnant women have different causes and higher risk.",
+    "Urban and rural patients both present, but rural patients often arrive later.",
+    "No exact regional incidence figure is provided in the source."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Causes include perforation, obstruction, ischemia, inflammation, infection, trauma, and ruptured abdominal organs.",
+   "b": [
+    "Peptic ulcer perforation releases gastric contents into the peritoneal cavity.",
+    "Typhoid ileal perforation is important in East Africa.",
+    "Hernia obstruction can progress to strangulation and gangrene.",
+    "Intestinal volvulus causes closed-loop obstruction and ischemia.",
+    "Intra-abdominal sepsis leads to peritonitis and shock.",
+    "Prior abdominal surgery increases adhesion-related obstruction risk."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A local insult such as perforation or obstruction triggers inflammation, fluid shifts, bacterial contamination, and possibly systemic sepsis.",
+   "b": [
+    "Perforation spills contents, causing chemical peritonitis then bacterial infection.",
+    "Obstruction increases luminal pressure, distends bowel, and causes vomiting.",
+    "Strangulation cuts blood supply, leading to ischemia, necrosis, and perforation.",
+    "Ischemia releases toxins and fluids, causing dehydration and shock.",
+    "Peritoneal irritation produces guarding, rigidity, and rebound tenderness.",
+    "Systemic infection causes fever, tachycardia, hypotension, and organ failure."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "An acute abdomen is sudden abdominal pain from a serious intra-abdominal problem that may need urgent surgery. It can affect hollow organs such as bowel, solid organs such as liver or spleen, or the peritoneal cavity.",
+   "b": [
+    "Perforation lets bowel contents leak into the peritoneal cavity and causes chemical then bacterial peritonitis.",
+    "Strangulated bowel loses blood supply, becomes gangrenous, and may perforate.",
+    "Appendicitis begins as mucosal ulceration, then transmural inflammation with neutrophilic infiltration.",
+    "Torsion of ovary or testis causes venous congestion, haemorrhage, infarction and organ necrosis.",
+    "Intestinal obstruction causes proximal dilatation, fluid accumulation, mucosal ischaemia and possible perforation.",
+    "Peritonitis shows fibrinopurulent exudate on the peritoneum with neutrophils and later adhesions."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The patient usually has sudden abdominal pain, often with nausea, vomiting and inability to eat or pass stool. Signs may be localised or generalised depending on the cause.",
+   "b": [
+    "Pain may be sudden and severe, constant or colicky, and may radiate to the back, shoulder or groin.",
+    "Peritonitis causes generalised tenderness, guarding and rigidity, worse with movement or coughing.",
+    "Obstruction causes distension, visible peristalsis, high-pitched tinkling bowel sounds and absent flatus.",
+    "Strangulation causes fever, tachycardia, severe tenderness and signs of sepsis or shock.",
+    "Biliary pain is often right upper quadrant, after meals, and may radiate to the right shoulder.",
+    "Renal colic is severe loin-to-groin pain with restlessness and sometimes haematuria."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about onset, site, radiation, associated symptoms and previous abdominal surgery. Examine for stability, localisation and peritoneal signs.",
+   "b": [
+    "Note sudden onset, migration of pain, vomiting before pain, trauma, pregnancy risk and drug use.",
+    "Check pulse, blood pressure, respiratory rate, temperature and oxygen saturation repeatedly.",
+    "Inspect for distension, scars, hernias, visible pulsation and abnormal movements.",
+    "Palpate lightly then deeply for tenderness, masses, guarding, rigidity and rebound tenderness.",
+    "Percuss for shifting dullness: dependent flank dull, upper flank resonant as fluid moves with position.",
+    "Auscultate bowel sounds; absent sounds suggest peritonitis or ileus, high-pitched sounds suggest obstruction."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Bedside tests assess stability and organ function; imaging identifies the cause and guides urgent referral.",
    "t": [
     {
-     "a": "CBC",
-     "b": "Assess for infection or anemia; high WBC suggests infection, low Hb may indicate bleeding."
+     "a": "Urine dipstick and pregnancy test",
+     "b": "Positive pregnancy test in a woman of childbearing age raises ectopic pregnancy until proven otherwise."
     },
     {
-     "a": "Serum lactate",
-     "b": "Elevated lactate (>2 mmol/L) indicates tissue hypoxia; causes include mesenteric ischemia, sepsis, or massive hemorrhage."
+     "a": "Blood glucose and malaria test",
+     "b": "Identifies treatable causes of abdominal pain and sepsis common in low-resource settings."
     },
     {
-     "a": "Abdominal X‑ray",
-     "b": "Detect free air (pneumoperitoneum) or obstruction; normal in early perforation."
+     "a": "Abdominal ultrasound",
+     "b": "Shows free fluid, gallstones, hydronephrosis or ectopic pregnancy depending on probe and operator."
     },
     {
-     "a": "Ultrasound",
-     "b": "Rapid bedside tool for gallstones, appendicitis, gynecologic pathology; limited for bowel perforation."
+     "a": "Erect chest X-ray",
+     "b": "Free air under the diaphragm indicates hollow viscus perforation."
     },
     {
      "a": "CT abdomen with contrast",
-     "b": "Gold standard for most causes; shows perforation, obstruction, ischemia, abscess."
+     "b": "Best test for appendicitis, obstruction, perforation, torsion and vascular causes when available."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Acute abdomen means sudden abdominal pain from a serious intra-abdominal problem that may need surgery. Some causes are treated with medicines alone; others need an operation.",
+   "b": [
+    "Appendicitis: pain starts near the umbilicus then moves to the right lower abdomen with fever and tenderness.",
+    "Perforated peptic ulcer: sudden severe upper abdominal pain with a rigid board-like abdomen.",
+    "Intestinal obstruction: colicky pain, vomiting, abdominal swelling and no passage of stool or gas.",
+    "Ectopic pregnancy: lower abdominal pain in a woman of childbearing age, possibly with vaginal bleeding or shock.",
+    "Biliary disease: right upper abdominal pain, fever and jaundice from gallstones or infection.",
+    "Intestinal ischemia: severe pain out of proportion to examination, common in older patients with vascular disease."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the presence of peritonitis, shock, or organ failure. The Ranson criteria for pancreatitis or the Mannheim Peritonitis Index for peritonitis help predict outcomes.",
+   "p": "Stability comes before diagnosis. A patient with shock, peritonitis or sepsis needs immediate resuscitation and senior help.",
    "b": [
-    "Mild: localized pain, no systemic signs",
-    "Severe: peritonitis, hypotension, organ dysfunction"
+    "Stable: alert, normal pulse and blood pressure, able to talk and localise pain.",
+    "Unstable: low blood pressure, fast pulse, confusion, cold limbs or reduced urine output.",
+    "Peritonitis: pain worsens with movement, abdomen rigid and tender all over.",
+    "Sepsis: fever or low temperature, fast breathing, fast heart rate and possible organ failure.",
+    "Surgical abdomen: signs that an operation may be needed, such as perforation or obstruction."
+   ]
+  },
+  {
+   "h": "First steps in an emergency",
+   "p": "Assess airway, breathing and circulation first. Give oxygen if needed, insert two large cannulae and start fluids while calling for senior help.",
+   "b": [
+    "Check airway, breathing, circulation, disability and exposure using a primary survey.",
+    "Monitor pulse, blood pressure, respiratory rate, oxygen saturation and urine output.",
+    "Insert two large-bore intravenous cannulae and take blood for tests before fluids.",
+    "Give oxygen if saturation is low or the patient is shocked.",
+    "Start intravenous fluids for hypotension or signs of poor perfusion.",
+    "Keep the patient nil by mouth and pass a nasogastric tube if vomiting or distension is present."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Resuscitate, investigate, then decide between medical treatment and emergency surgery. Follow local protocols and escalate early.",
+   "b": [
+    "Examine the abdomen for tenderness, guarding, rigidity, masses and organ enlargement.",
+    "Check pregnancy status in women of childbearing age using urine or blood testing.",
+    "Request plain abdominal X-ray and ultrasound where available; use CT if accessible and the patient is stable.",
+    "Give broad-spectrum intravenous antibiotics for suspected perforation, peritonitis or sepsis.",
+    "Provide analgesia after assessment; do not withhold pain relief solely to preserve examination findings.",
+    "Consult surgery early for peritonitis, obstruction, perforation, ischemia or unstable patients."
    ],
    "t": [
     {
-     "a": "APACHE II",
-     "b": "Score >15 predicts high mortality in peritonitis."
+     "a": "Upright chest X-ray",
+     "b": "Shows free air under the diaphragm, indicating a perforated hollow viscus."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Detects gallstones, free fluid, ectopic pregnancy and hydronephrosis without radiation."
+    },
+    {
+     "a": "Contrast CT abdomen and pelvis",
+     "b": "Best test for appendicitis, obstruction, ischemia and other causes when available and safe."
+    },
+    {
+     "a": "Full blood count and creatinine",
+     "b": "Raised white cells suggest infection; raised creatinine suggests dehydration or kidney injury."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In low‑resource settings, the top causes are appendicitis, perforated peptic ulcer, typhoid perforation, and intestinal obstruction. Tropical infections such as malaria, schistosomiasis, and HIV‑associated enteropathy also contribute.",
+   "h": "Pharmacology of the drugs used",
+   "p": "The mainstay of acute abdomen management is source control and symptom relief; antibiotics target likely pathogens while analgesia addresses pain. Treatment always follows local protocols and patient stability.",
    "b": [
-    "Appendicitis",
-    "Peptic ulcer perforation",
-    "Typhoid perforation",
-    "Intestinal obstruction",
-    "Malaria with splenic rupture",
-    "Schistosomiasis",
-    "HIV enteropathy"
-   ],
-   "t": [
-    {
-     "a": "Stool occult blood",
-     "b": "Positive suggests GI bleeding; negative does not rule out ulcer."
-    },
-    {
-     "a": "Malaria smear",
-     "b": "Detects parasitemia; negative does not exclude severe malaria."
-    }
+    "Beta-lactam antibiotics: inhibit cell wall synthesis; good Gram-positive and some Gram-negative coverage; monitor renal function and allergy",
+    "Metronidazole: anaerobic coverage; achieves high tissue concentrations; avoid alcohol due to disulfiram-like reaction",
+    "Fluid resuscitation: crystalloids expand intravascular volume; monitor urine output and vital signs for response",
+    "Analgesia: opioids act on mu-receptors for pain relief; non-opioids like paracetamol as adjunct; monitor sedation and respiratory rate",
+    "Antispasmodics (e.g. hyoscine): reduce gastrointestinal smooth muscle tone; used selectively to avoid masking signs",
+    "Antiemetics (e.g. ondansetron): 5-HT3 receptor blockade; effective for chemotherapy-induced or postoperative nausea"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often report sudden, worsening pain, nausea, vomiting, and inability to pass stool or flatus. Physical findings may include guarding, rebound tenderness, or absent bowel sounds.",
+   "h": "Complications and red flags",
+   "p": "An acute abdomen can rapidly progress to sepsis, peritonitis, or multi-organ failure; early recognition of deterioration is critical for survival.",
    "b": [
-    "Sudden severe pain",
-    "Nausea/vomiting",
-    "Guarding/rebound",
-    "Absent bowel sounds"
-   ],
-   "t": [
-    {
-     "a": "Vital signs",
-     "b": "Hypotension and tachycardia indicate shock; fever suggests infection."
-    }
+    "Peritonitis: widespread abdominal inflammation; signs include rigidity, guarding, and rebound tenderness",
+    "Bowel perforation: free air under diaphragm on imaging; requires urgent surgical assessment",
+    "Sepsis: systemic inflammatory response; fever, tachycardia, hypotension, and altered consciousness",
+    "Ischemic bowel: pain out of proportion to examination; high mortality if not reperfused promptly",
+    "Renal failure: acute from dehydration or sepsis; monitor urine output and creatinine closely",
+    "Vascular compromise: mesenteric ischemia or ruptured aneurysm; requires immediate intervention"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Start with basic labs and imaging; if unavailable, rely on clinical judgment and bedside tests. Prioritize tests that change management.",
-   "t": [
-    {
-     "a": "CBC",
-     "b": "Detects infection or anemia."
-    },
-    {
-     "a": "Serum electrolytes",
-     "b": "Identify dehydration or metabolic derangements."
-    },
-    {
-     "a": "Serum lactate",
-     "b": "High levels point to hypoperfusion or sepsis."
-    },
-    {
-     "a": "Abdominal X‑ray",
-     "b": "Quickly shows free air or obstruction."
-    },
-    {
-     "a": "Ultrasound",
-     "b": "Useful for gallstones, appendicitis, gynecologic causes."
-    },
-    {
-     "a": "CT abdomen",
-     "b": "Best for perforation, ischemia, abscess."
-    }
+   "h": "Special groups",
+   "p": "Pregnancy, extremes of age, and comorbid conditions alter presentation and management; a high index of suspicion is needed to avoid missed diagnoses.",
+   "b": [
+    "Pregnancy: ectopic pregnancy and placental abruption must be excluded; imaging with radiation protection as available",
+    "Breastfeeding: most antibiotics compatible; consult local guidelines for drug transfer into milk",
+    "Children: faster dehydration; use age-appropriate fluid calculations and weight-based drug dosing",
+    "Older people: atypical presentation; abdominal pain may be masked by confusion or reduced mobility",
+    "Kidney disease: reduced drug clearance; adjust antibiotic doses and avoid nephrotoxins when possible",
+    "HIV: increased infection risk; consider atypical pathogens and drug interactions with ART"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Signs of peritonitis, shock, or organ failure require immediate surgical consultation. Complications include sepsis, multi‑organ failure, and death.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Early recognition and source control improve outcomes; secondary prevention targets recurrence and complications through lifestyle and screening.",
    "b": [
-    "Peritonitis",
-    "Hypotension",
-    "Altered mental status",
-    "High lactate"
-   ],
-   "t": [
-    {
-     "a": "Lactate >4 mmol/L",
-     "b": "Suggests severe hypoperfusion; urgent resuscitation needed."
-    },
-    {
-     "a": "Free air on X‑ray",
-     "b": "Indicates perforation; requires emergency surgery."
-    }
+    "Primary prevention: treat underlying conditions (e.g. gallstones, appendicitis early); safe food handling and hygiene",
+    "Secondary prevention: early surgical intervention for progressive disease; regular follow-up after discharge",
+    "Tertiary prevention: rehabilitation; address chronic pain or post-surgical adhesions if present",
+    "Vaccination: routine immunisations reduce infectious causes of abdominal presentation",
+    "Screening: abdominal ultrasound for high-risk groups (e.g. family history of colorectal cancer)",
+    "Prognosis: early uncomplicated cases excellent; delayed presentation or sepsis significantly increases mortality"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Peritonitis",
-  "Hypotension",
-  "Altered mental status",
-  "High lactate (>4 mmol/L)",
-  "Free air on imaging"
+  "Sudden severe abdominal pain",
+  "Pain with fever or repeated vomiting",
+  "Rigid or board-like abdomen",
+  "Inability to pass stool or gas",
+  "Blood in stool or black tarry stools",
+  "Pregnant with abdominal pain or vaginal bleeding",
+  "Pain after abdominal trauma"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of acute abdomen in children?",
-   "a": "Acute appendicitis is the most frequent cause in pediatric patients."
+   "q": "What is an acute abdomen?",
+   "a": "Sudden onset of abdominal symptoms, mainly pain, from a serious intra-abdominal condition needing urgent assessment and sometimes emergency surgery."
   },
   {
-   "q": "Can malaria cause an acute abdomen?",
-   "a": "Yes, splenic rupture or severe intestinal involvement can present as acute abdomen."
+   "q": "Does every acute abdomen need surgery?",
+   "a": "No. Some conditions are managed medically; others require immediate operative intervention."
   },
   {
-   "q": "When is surgery absolutely required?",
-   "a": "Perforation, obstruction, or ischemia mandates emergency surgery."
+   "q": "What is the first priority in assessment?",
+   "a": "Determine patient stability before attempting to localise the specific organ pathology."
   }
  ],
  "exam": [
-  "Explain the clinical approach to a patient with sudden severe abdominal pain.",
-  "Identify the key investigations that change management in an acute abdomen scenario.",
-  "Describe the management steps for a perforated peptic ulcer in a low‑resource setting."
+  "What is the definition of an acute abdomen? — Sudden onset of abdominal symptoms, primarily pain, indicating a potentially serious intra-abdominal condition requiring urgent assessment and sometimes emergency surgery.",
+  "How do you distinguish a surgical abdomen from a medical abdomen? — A surgical abdomen is an intra-abdominal condition that may require operative intervention; not all acute abdominal pain needs surgery.",
+  "What is the first priority when assessing a patient with acute abdominal pain? — Determine patient stability before attempting to localise the specific organ pathology.",
+  "Which imaging is the workhorse for acute abdomen? — CT abdomen and pelvis with IV contrast, and oral contrast when appropriate.",
+  "Why is careful examination important in acute abdomen? — It guides escalation, follows local protocols, and helps identify conditions needing urgent surgery.",
+  "What does acute mean in this context? — Recent or sudden onset of symptoms.",
+  "Which organs are contained in the abdomen? — Stomach, intestines, liver, gallbladder, pancreas, spleen, kidneys, and reproductive organs.",
+  "When should a patient with acute abdomen be escalated? — When acute abdomen is suspected, examine carefully and escalate according to local protocols.",
+  "What is the role of oral contrast in CT for acute abdomen? — Used when appropriate, alongside IV contrast, for abdominal and pelvic assessment.",
+  "Why should you not assume every abdominal pain is surgical? — Some acute abdominal conditions are managed medically rather than operatively.",
+  "What should you do if acute abdomen is suspected? — Examine carefully, escalate, and follow local protocols.",
+  "Which body regions are included in the abdomen? — The area containing the stomach, intestines, liver, gallbladder, pancreas, spleen, kidneys, and reproductive organs."
+ ],
+ "mcqs": [
+  {
+   "q": "A 25-year-old man presents with sudden severe epigastric pain, vomiting, and abdominal distension. He has no fever. What is the most likely diagnosis?",
+   "o": [
+    "Acute appendicitis",
+    "Acute pancreatitis",
+    "Perforated peptic ulcer",
+    "Small bowel obstruction",
+    "Mesenteric ischemia"
+   ],
+   "a": 3,
+   "e": "The history of acute onset with distension and no fever points to mechanical small bowel obstruction. Acute appendicitis typically starts periumbilical and localizes. Perforated ulcer usually has board-like rigidity and free air. Pancreatitis pain radiates to the back. Mesenteric ischemia is rare in young healthy adults."
+  },
+  {
+   "q": "A 45-year-old woman presents with acute right lower quadrant pain, nausea, and a low-grade fever. On examination, there is tenderness and guarding in the right iliac fossa. What is the most appropriate initial investigation?",
+   "o": [
+    "Plain abdominal X-ray",
+    "Ultrasound abdomen",
+    "CT abdomen with IV contrast",
+    "Diagnostic laparoscopy",
+    "Serum amylase"
+   ],
+   "a": 2,
+   "e": "Ultrasound is the recommended first-line imaging for suspected acute appendicitis, especially in young women to avoid radiation. CT is reserved for uncertain cases or complications. Plain X-ray has low sensitivity. Amylase is for pancreatitis."
+  },
+  {
+   "q": "A 60-year-old man presents with sudden onset severe abdominal pain out of proportion to physical examination findings. He has a history of atrial fibrillation. What sign suggests mesenteric ischemia?",
+   "o": [
+    "Generalized peritonitis",
+    "Fixed rigid abdomen",
+    "Pain out of proportion to examination",
+    "Rebound tenderness",
+    "Psoas sign"
+   ],
+   "a": 2,
+   "e": "Mesenteric ischemia classically presents with severe pain but relatively soft abdomen early on. Fixed rigid abdomen suggests perforation. Rebound tenderness and peritonitis indicate late bowel infarction. Psoas sign is associated with retrocecal appendicitis."
+  },
+  {
+   "q": "A 30-year-old woman presents with acute abdominal pain and vaginal bleeding. A pregnancy test is positive. What is the most likely diagnosis?",
+   "o": [
+    "Ectopic pregnancy",
+    "Spontaneous abortion",
+    "Ovarian torsion",
+    "Acute PID",
+    "Uterine fibroid degeneration"
+   ],
+   "a": 0,
+   "e": "Ectopic pregnancy is the leading cause of maternal mortality in early pregnancy. It classically presents with abdominal pain and vaginal bleeding in a missed or late period. Ovarian torsion typically has nausea and a adnexal mass. PID usually has cervical motion tenderness and discharge."
+  },
+  {
+   "q": "A 55-year-old man with known diverticulitis presents with acute worsening of left lower quadrant pain, fever, and nausea. What is the most appropriate initial management?",
+   "o": [
+    "IV antibiotics and bowel rest",
+    "Emergency laparotomy",
+    "CT scan only if unstable",
+    "Observation alone",
+    "Barium enema"
+   ],
+   "a": 0,
+   "e": "Uncomplicated acute diverticulitis is managed with IV antibiotics, analgesia, and bowel rest. Emergency surgery is reserved for perforation, abscess >5cm, or failure of medical management. Barium enema is contraindicated in acute setting."
+  },
+  {
+   "q": "A 20-year-old man presents with acute central abdominal pain that started around the umbilicus and localizes to the right iliac fossa over 24 hours. There is nausea but no vomiting. What is the most likely diagnosis?",
+   "o": [
+    "Gastroenteritis",
+    "Acute appendicitis",
+    "Cholecystitis",
+    "Nephrolithiasis",
+    "Mesenteric lymphadenitis"
+   ],
+   "a": 1,
+   "e": "The migratory pain from the umbilicus to the right iliac fossa is the classic presentation of acute appendicitis. Gastroenteritis usually has diarrhea and viral symptoms. Cholecystitis has right upper quadrant pain. Nephrolithiasis has flank pain and hematuria."
+  },
+  {
+   "q": "A 35-year-old woman presents with sudden severe epigastric pain, vomiting, and abdominal distension. She has no fever. What is the most appropriate initial investigation?",
+   "o": [
+    "Plain abdominal X-ray",
+    "Ultrasound abdomen",
+    "CT abdomen with IV contrast",
+    "Diagnostic laparoscopy",
+    "Upper GI endoscopy"
+   ],
+   "a": 2,
+   "e": "CT abdomen with IV contrast is the workhorse investigation for acute abdomen to identify the underlying cause. Plain X-ray has low sensitivity. Ultrasound is operator-dependent and limited for bowel pathology. Endoscopy is not indicated for acute abdominal pain without upper GI bleeding."
+  },
+  {
+   "q": "A 28-year-old man from a rural area presents with 6 hours of periumbilical pain migrating to the right iliac fossa, anorexia, and low-grade fever. What is the most likely diagnosis?",
+   "o": [
+    "Acute gastroenteritis",
+    "Acute appendicitis",
+    "Mesenteric lymphadenitis",
+    "Crohn's disease flare",
+    "Pyelonephritis"
+   ],
+   "a": 1,
+   "e": "Migration of pain from periumbilical to right iliac fossa with anorexia is classic for acute appendicitis. Gastroenteritis typically has diarrhea. Pyelonephritis has urinary symptoms. Mesenteric lymphadenitis often follows viral illness."
+  },
+  {
+   "q": "A 45-year-old man presents with generalized abdominal distension, shifting dullness, and no surgical history. What is the most likely cause?",
+   "o": [
+    "Ovarian tumor",
+    "Tuberculous peritonitis",
+    "Heart failure",
+    "Nephrotic syndrome",
+    "Liver cirrhosis"
+   ],
+   "a": 4,
+   "e": "Shifting dullness indicates ascites. In low-resource settings, liver cirrhosis with ascites is the most common cause. Ovarian tumor is possible in women. Tuberculous peritonitis typically has fever and weight loss. Heart failure causes dependent edema, not typically shifting ascites."
+  },
+  {
+   "q": "A 60-year-old woman with known diabetes presents with severe epigastric pain, vomiting, and blood-stained vomit. What is the most likely diagnosis?",
+   "o": [
+    "Acute pancreatitis",
+    "Peptic ulcer disease",
+    "Gastric cancer",
+    "Mesenteric ischemia",
+    "Acute cholecystitis"
+   ],
+   "a": 0,
+   "e": "Severe epigastric pain with vomiting and hematemesis in a diabetic suggests acute pancreatitis, which can present with hemorrhagic vomiting. Peptic ulcer disease typically has burning dyspepsia. Gastric cancer is insidious. Mesenteric ischemia has pain out of proportion to exam."
+  },
+  {
+   "q": "A 25-year-old woman presents with lower abdominal pain, vaginal bleeding, and a positive pregnancy test. What is the most appropriate immediate action?",
+   "o": [
+    "Administer misoprostol",
+    "Perform bedside ultrasound",
+    "Start IV fluids and observe",
+    "Prescribe oral analgesics",
+    "Schedule laparoscopy"
+   ],
+   "a": 1,
+   "e": "Bedside ultrasound is the immediate action to determine ectopic pregnancy versus miscarriage. Misoprostol is contraindicated without diagnosis. Analgesics mask symptoms. Laparoscopy is not first-line without imaging."
+  },
+  {
+   "q": "A 50-year-old man presents with acute severe abdominal pain, rigid abdomen, and absent bowel sounds. What is the most likely diagnosis?",
+   "o": [
+    "Acute gastroenteritis",
+    "Paralytic ileus",
+    "Perforated peptic ulcer",
+    "Irritable bowel syndrome",
+    "Constipation"
+   ],
+   "a": 2,
+   "e": "Acute severe pain with rigidity and absent bowel sounds suggests perforated peptic ulcer with peritonitis. Ileus typically has a history and gradual onset. Gastroenteritis has diarrhea. IBS and constipation do not cause acute rigidity."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four causes of acute abdomen requiring emergency surgery in a low-resource setting.",
+   "marks": 5,
+   "answer": "1. Perforated peptic ulcer: sudden severe epigastric pain, board-like rigidity. 2. Ruptured ectopic pregnancy: lower abdominal pain, vaginal bleeding, adnexal mass. 3. Acute appendicitis: periumbilical pain localising to right iliac fossa, guarding. 4. Small bowel obstruction: colicky pain, distension, high-pitched bowel sounds."
+  },
+  {
+   "q": "Describe the clinical features and diagnostic approach to suspected acute appendicitis.",
+   "marks": 5,
+   "answer": "Features: periumbilical pain migrating to right iliac fossa, nausea, loss of appetite, low-grade fever. Examination may show right iliac fossa tenderness, rebound, and guarding. Diagnosis: clinical assessment; ultrasound or CT if diagnosis uncertain. Elevated white cell count supports but does not confirm diagnosis."
+  },
+  {
+   "q": "Outline the immediate management steps for a patient with suspected perforated peptic ulcer.",
+   "marks": 5,
+   "answer": "1. Resuscitate with IV fluids and oxygen. 2. Analgesia as prescribed. 3. Urgent abdominal X-ray showing free subdiaphragmatic air. 4. Broad-spectrum IV antibiotics. 5. Surgical review for possible laparotomy and peritoneal toilet; avoid nasogastric tube unless safe."
+  },
+  {
+   "q": "Describe the presentation and initial investigation of a patient with suspected acute pancreatitis.",
+   "marks": 5,
+   "answer": "Presentation: severe epigastric pain radiating to back, nausea, vomiting. Risk factors: gallstones, alcohol. Initial investigation: serum amylase and lipase three times upper limit of normal. Abdominal ultrasound to look for gallstones. CT if diagnosis unclear or severity high."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Acute Abdomen: Causes, Mechanism, Features, Investigations, Management and Complications.",
+   "marks": 20,
+   "answer": "Introduction (2 marks): The acute abdomen is a surgical emergency defined by sudden onset of severe abdominal symptoms requiring urgent assessment. The priority is to assess airway, breathing, and circulation before localising the cause. Causes (4 marks): Surgical causes include perforated peptic ulcer, ruptured abdominal aortic aneurysm, acute cholecystitis with perforation, acute appendicitis with perforation, and intestinal obstruction. Medical causes include diabetic ketoacidosis, porphyria, and mesenteric ischaemia. Mechanism (3 marks): Pathology ranges from luminal distension (obstruction), mucosal breach with leakage (perforation), vascular compromise (ischaemia), to inflammatory processes (appendicitis, cholecystitis). Features (3 marks): Pain character varies: colicky suggests obstruction; constant severe suggests perforation or vascular event. Examination may reveal guarding, rigidity, rebound tenderness, or distension. Features depend on the underlying cause but always include abdominal tenderness. Investigations (4 marks): Bedside ultrasound is first-line for gallbladder, appendix, and obstetric causes. Plain X-ray looks for free air (perforation) or obstruction. CT abdomen with IV contrast is the gold standard for diagnosis and localisation. ECG and basic labs (CBC, amylase, lipase) are routine. Management (4 marks): Initial resuscitation with IV fluids, analgesia, and antiemetics. Nil by mouth. Urgent surgical referral for conditions requiring operation (perforation, obstruction, rupture). Medical management for others (e.g., fluids and analgesia for pancreatitis; antibiotics and supportive care for mild diverticulitis). Complications (4 marks): Untreated perforation leads to generalised peritonitis, sepsis, and multi-organ failure. Obstruction can progress to bowel ischemia and necrosis. Ruptured aneurysm has high mortality. Pancreatitis can cause local necrosis and systemic complications like pleural effusion or pseudocyst formation."
+  },
+  {
+   "q": "The Surgical Abdomen: Differentiating Surgical from Medical Management.",
+   "marks": 20,
+   "answer": "Definition (2 marks): A surgical abdomen refers to an intra-abdominal condition where the primary treatment required is operative intervention, either urgently or electively. Not all acute abdominal pain represents a surgical abdomen; many conditions are managed medically. Differentiation (4 marks): Key differentiating factors include the acuity and severity of symptoms, presence of peritonitis signs (rigidity, rebound), and imaging findings. Conditions almost always requiring surgery: perforated viscus with free air, ruptured abdominal aortic aneurysm, strangulated hernia with bowel ischemia, and acute cholecystitis with gangrene. Conditions often managed medically: uncomplicated acute gastroenteritis, mild pancreatitis without necrosis, early appendicitis without perforation, and some cases of acute diverticulitis. Clinical decision-making (4 marks): The clinician must assess patient stability, perform a focused abdominal examination, and request appropriate investigations. The decision to operate hinges on the likelihood of a life-threatening condition, the response to initial conservative management, and local surgical availability. In low-resource settings, the threshold for surgery may be lower due to limited intensive care support. Post-operative care (4 marks): Includes pain control, wound care, early mobilization, and monitoring for complications such as infection or anastomotic leak. Discharge planning involves ensuring follow-up and recognition of red flags requiring re-presentation."
+  }
  ],
  "related": [
-  "Appendicitis",
-  "Peptic ulcer disease",
-  "Intestinal obstruction",
-  "Sepsis",
-  "Peritonitis"
+  "appendicitis",
+  "cholecystitis",
+  "perforated peptic ulcer",
+  "intestinal obstruction",
+  "ectopic pregnancy",
+  "peritonitis",
+  "mesenteric ischemia",
+  "diverticulitis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,228 +1,501 @@
 {
  "medical": true,
+ "clinicalScope": "Marfan syndrome in adolescents and adults presenting to East African and low-resource hospitals",
  "title": "Marfan Syndrome",
  "subject": "Pathology",
- "summary": "Marfan syndrome is a connective‑tissue disorder caused by FBN1 mutations, leading to cystic medial necrosis of the aorta and systemic features such as tall stature and lens dislocation.",
+ "summary": "Marfan syndrome is an inherited connective tissue disorder causing tall stature, long fingers, lens dislocation and aortic root enlargement. It results from FBN1 gene mutations that weaken fibrillin-1 microfibrils and allow unchecked TGF-beta activity, damaging the aortic wall and other tissues.",
  "aka": [
-  "Fibrillin‑1 syndrome"
+  "Marfan's syndrome"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Autosomal dominant FBN1 mutation"
+  },
+  {
+   "a": "Defect",
+   "b": "Fibrillin-1 microfibril weakness with excess TGF-beta signaling"
+  },
+  {
+   "a": "Main risk",
+   "b": "Aortic root dilation leading to aortic dissection"
+  },
+  {
+   "a": "Care",
+   "b": "Lifelong aortic surveillance and activity restriction"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A heritable disorder of connective tissue with aortic root dilatation, ectopia lentis, and skeletal features. Diagnosis uses the Ghent‑Nosology criteria, combining major and minor systemic signs with imaging.",
+   "h": "Definition and classification",
+   "p": "Marfan syndrome is a systemic connective tissue disorder caused by pathogenic FBN1 variants. It is classified clinically using the Ghent nosology, with aortic root dilation or ectopia lentis as cardinal features.",
    "b": [
-    "Tall stature, arm span > height",
-    "Arachnodactyly",
-    "Ectopia lentis",
-    "Aortic root dilation > 2 SD for age"
+    "Autosomal dominant connective tissue disorder affecting heart, eyes, skeleton and lungs",
+    "Major criteria include aortic root dilation and bilateral ectopia lentis",
+    "Minor criteria include pectus deformity, scoliosis and dural ectasia",
+    "Diagnosis uses systemic score plus family history and genetic testing",
+    "Distinct from homocystinuria, which also causes lens dislocation and marfanoid habitus",
+    "Lifelong condition with variable expression even within families"
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Marfan syndrome occurs worldwide in all populations and affects males and females equally. About one quarter of cases arise from new mutations with no family history.",
+   "b": [
+    "Estimated prevalence about 1 in 5000 people globally",
+    "No certain Kenya or East Africa figure available; underdiagnosis likely in low-resource settings",
+    "Presents at any age, often noticed in adolescence during rapid growth",
+    "Risk is highest where a parent has Marfan syndrome or unexplained early aortic dissection",
+    "Not infectious; it does not spread between people",
+    "Consanguinity does not increase risk because inheritance is autosomal dominant"
+   ]
+  },
+  {
+   "h": "Genetics and inheritance",
+   "p": "Marfan syndrome is caused by heterozygous pathogenic variants in FBN1 on chromosome 15. The gene encodes fibrillin-1, a structural component of extracellular microfibrils.",
+   "b": [
+    "FBN1 mutation follows autosomal dominant inheritance",
+    "Each child of an affected parent has a 50 percent risk of inheriting the variant",
+    "De novo mutations explain many isolated cases",
+    "Variable expressivity means severity differs between family members",
+    "Most mutations reduce functional fibrillin-1 or disrupt microfibril assembly",
+    "Genetic testing confirms diagnosis when clinical criteria are uncertain"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Defective fibrillin-1 weakens microfibrils and releases excess active TGF-beta, causing matrix degradation and tissue fragility. This sequence produces aortic wall weakening, lens subluxation and skeletal overgrowth.",
+   "b": [
+    "FBN1 mutation produces abnormal fibrillin-1 in extracellular matrix",
+    "Reduced microfibrils fail to sequester latent TGF-beta complexes",
+    "Increased TGF-beta signaling degrades aortic wall extracellular matrix",
+    "Medial smooth muscle loss and elastic fiber fragmentation create cystic medial necrosis",
+    "Aortic wall weakens and dilates, especially at the sinus of Valsalva",
+    "Progressive dilation can lead to aortic regurgitation, dissection or rupture"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Marfan syndrome is an inherited connective tissue disorder caused by FBN1 gene changes. Fibrillin-1 normally supports the aortic wall and holds TGF-beta in check; without it, tissues weaken and TGF-beta signalling rises.",
+   "b": [
+    "FBN1 mutation reduces fibrillin-1 microfibrils in connective tissue throughout the body.",
+    "Aortic media shows cystic medial necrosis: elastic fibre loss and mucoid change in smooth muscle cells.",
+    "Aortic root and ascending aorta dilate, then may tear or dissect.",
+    "Mitral valve leaflets become floppy and billow into the left atrium.",
+    "Lens ligaments weaken, causing lens dislocation, usually upward and outward.",
+    "Long bones grow excessively, giving tall stature, long limbs and arachnodactyly."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Features vary widely even within families. Serious problems usually come from the heart and aorta, while eyes and skeleton cause the visible signs.",
+   "b": [
+    "Tall stature with arm span greater than height and long, thin fingers called arachnodactyly.",
+    "Joint hypermobility, pectus excavatum or carinatum, scoliosis and flat feet.",
+    "Lens dislocation, often upward and outward, causing severe short-sight.",
+    "Floppy mitral valve may cause a murmur and mitral regurgitation.",
+    "Aortic root dilatation can progress to aortic dissection, a life-threatening tear.",
+    "Spontaneous lung collapse may occur from weak lung tissue."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about sudden tearing chest or back pain, vision changes and family history of early aortic events. Check height, arm span, joints and heart sounds carefully.",
+   "b": [
+    "Measure height and arm span; arm span exceeding height supports the diagnosis.",
+    "Look for long tapering fingers, wrist sign and high-arched palate.",
+    "Check for pectus deformity, scoliosis and flat feet.",
+    "Listen for a mid-systolic click and late systolic murmur from mitral valve prolapse.",
+    "Aortic regurgitation gives an early diastolic murmur at the left sternal edge.",
+    "Ask about sudden severe chest or back pain suggesting aortic dissection."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Echocardiography measures the aorta and valves; genetic testing confirms FBN1. Eye examination looks for lens dislocation.",
+   "b": [
+    "Echocardiography is the first-line test for aortic root size and valve function.",
+    "Aortic root Z-score of 2 or more indicates dilatation needing follow-up.",
+    "Slit-lamp examination detects upward and outward lens dislocation.",
+    "FBN1 testing confirms the diagnosis when clinical features are uncertain.",
+    "CT or MRI defines aortic dissection and guides urgent management.",
+    "Repeat imaging monitors aortic growth over time."
    ],
    "t": [
     {
      "a": "Echocardiography",
-     "b": "Measures aortic root diameter; a value >2 SD for body surface area indicates dilation and warrants surveillance"
+     "b": "Answers whether the aortic root is dilated and whether the mitral valve is floppy or leaking. Aortic root Z-score of 2 or more is abnormal; dissection shows an intimal flap."
     },
     {
-     "a": "Genetic testing (FBN1 sequencing)",
-     "b": "Confirms pathogenic mutation; useful when clinical criteria are equivocal"
+     "a": "Slit-lamp eye examination",
+     "b": "Answers whether the lens is displaced, typically upward and outward, supporting Marfan syndrome."
     },
     {
-     "a": "Ophthalmology exam",
-     "b": "Detects lens subluxation; absence of cataract or glaucoma differentiates from homocystinuria"
+     "a": "FBN1 genetic testing",
+     "b": "Answers whether a disease-causing fibrillin-1 mutation is present; a positive result confirms the diagnosis."
+    },
+    {
+     "a": "CT or MRI aorta",
+     "b": "Answers whether aortic dissection is present and shows the extent of the tear."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Marfan syndrome is an inherited connective tissue disorder caused by FBN1 gene changes. It weakens the aortic wall and can cause lens dislocation, long limbs and tall stature.",
+   "b": [
+    "Homocystinuria: intellectual disability, marfanoid habitus, lens dislocation and clotting problems.",
+    "Ehlers-Danlos syndrome: very stretchy skin, easy bruising and joint hypermobility.",
+    "Loeys-Dietz syndrome: arterial tortuosity, bifid uvula and cleft palate.",
+    "Shprintzen-Goldberg syndrome: craniosynostosis, marfanoid habitus and developmental delay.",
+    "Beals syndrome: fixed joint contractures and crumpled ears without aortic risk.",
+    "Familial thoracic aortic aneurysm: aortic dilation without skeletal or eye features."
+   ],
+   "t": [
+    {
+     "a": "Echocardiography",
+     "b": "Shows aortic root dilation and mitral valve prolapse."
+    },
+    {
+     "a": "Slit-lamp examination",
+     "b": "Confirms upward and temporal lens dislocation."
+    },
+    {
+     "a": "FBN1 genetic testing",
+     "b": "Supports diagnosis when clinical criteria are unclear."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by aortic root size and rate of growth, using the modified Ghent criteria. Staging guides timing of prophylactic surgery.",
+   "p": "Severity is judged by aortic root size and complications such as dissection or mitral regurgitation. There is no universal numeric staging system.",
    "b": [
-    "Stage I: Root <4.5 cm, stable growth",
-    "Stage II: Root 4.5–5.5 cm or >0.5 cm/year",
-    "Stage III: Root >5.5 cm or rapid expansion"
+    "Mild: aortic root below surgical threshold with no dissection.",
+    "Moderate: progressive aortic root dilation without acute symptoms.",
+    "Severe: aortic dissection, rupture or significant mitral regurgitation.",
+    "High risk: family history of early aortic dissection or very tall marfanoid habitus.",
+    "Pregnancy raises risk of aortic dissection and needs specialist care."
    ],
    "t": [
     {
-     "a": "Serial echocardiograms",
-     "b": "Track growth rate; a rise >0.5 cm/year signals need for surgical review"
-    }
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Primary cause is autosomal dominant FBN1 mutation. Modifier genes and environmental factors (e.g., hypertension) influence phenotype.",
-   "b": [
-    "FBN1 missense or nonsense mutations",
-    "Hypertension",
-    "Smoking"
-   ],
-   "t": [
-    {
-     "a": "Blood pressure monitoring",
-     "b": "Elevated BP accelerates aortic dilation; control reduces risk"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients often present with skeletal abnormalities first, followed by cardiovascular symptoms. In low‑resource settings, chest pain or syncope may be the first clue.",
-   "b": [
-    "Tall, long limbs, pectus excavatum",
-    "Ectopia lentis on eye exam",
-    "Aortic regurgitation murmurs",
-    "Chest pain from dissection"
-   ],
-   "t": [
-    {
-     "a": "Cardiac auscultation",
-     "b": "Systolic murmur of aortic regurgitation; diastolic murmur of pulmonary stenosis may coexist"
-    }
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Investigations focus on aortic size, valve function, and genetic confirmation. When tests are limited, clinical criteria guide management.",
-   "b": [
-    "Echocardiography",
-    "Ophthalmology exam",
-    "Blood pressure",
-    "Genetic testing"
-   ],
-   "t": [
-    {
-     "a": "Echocardiography",
-     "b": "Aortic root >2 SD for BSA or >4.5 cm warrants surveillance"
+     "a": "Aortic root diameter on echocardiography",
+     "b": "Guides timing of surgery and follow-up intervals."
     },
     {
-     "a": "Ophthalmology exam",
-     "b": "Lens dislocation confirms systemic involvement"
+     "a": "Systemic feature score",
+     "b": "Counts skeletal, skin and eye signs to support clinical diagnosis."
+    }
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Management aims to slow aortic dilation, prevent dissection and treat valve or eye complications. Beta blockers are first-line unless contraindicated.",
+   "b": [
+    "Confirm diagnosis with clinical criteria, echocardiography and genetic testing.",
+    "Start beta blocker to reduce aortic wall stress and dilation rate.",
+    "Repeat echocardiography at diagnosis and then at regular intervals.",
+    "Refer to cardiothoracic surgery when aortic root reaches surgical threshold.",
+    "Repair or replace severely regurgitant mitral valve if heart failure develops.",
+    "Refer to ophthalmology for lens dislocation and retinal detachment risk."
+   ],
+   "t": [
+    {
+     "a": "Beta blocker",
+     "b": "Lowers heart rate and blood pressure to protect the aortic wall."
     },
     {
-     "a": "Blood pressure",
-     "b": "BP >140/90 mmHg needs treatment"
+     "a": "Aortic root replacement",
+     "b": "Prevents dissection when dilation reaches defined surgical size."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Acute aortic dissection, sudden cardiac death, severe aortic regurgitation, and lens dislocation complications are life‑threatening.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Beta blockers reduce cardiac contractility and heart rate, decreasing shear stress on the aortic wall. Use with caution in asthma and heart block.",
    "b": [
-    "Chest pain radiating to back",
-    "Syncope",
-    "Rapid heart rate",
-    "New aortic regurgitation murmur"
-   ],
-   "t": [
-    {
-     "a": "Emergency CT angiography",
-     "b": "Dissection confirmed by intimal flap"
-    }
+    "Mechanism: blocks beta-1 receptors in the heart, reducing heart rate and contractility.",
+    "Absorption: oral absorption varies by drug and may be reduced by food.",
+    "Metabolism: mainly hepatic, with some drugs undergoing extensive first-pass metabolism.",
+    "Elimination: renal or biliary excretion depending on the specific agent.",
+    "Adverse effects: fatigue, cold extremities, bradycardia, wheezing and sleep disturbance.",
+    "Contraindications: severe bradycardia, high-grade heart block and decompensated heart failure.",
+    "Interactions: verapamil or diltiazem may cause severe bradycardia or heart block.",
+    "Monitor: heart rate, blood pressure, symptoms and echocardiographic aortic size."
    ]
   },
   {
-   "h": "Management",
-   "p": "Management is multidisciplinary: beta‑blockers or ARBs to reduce shear stress, surgical repair of the aorta when indicated, and regular surveillance.",
+   "h": "Complications and red flags",
+   "p": "Marfan syndrome is an inherited connective tissue disorder caused by FBN1 gene changes. It weakens the aortic wall and can cause sudden aortic dissection, which is life-threatening.",
    "b": [
-    "Beta‑blockers (e.g., propranolol)",
-    "Angiotensin receptor blockers (losartan)",
-    "Prophylactic aortic root replacement"
+    "Aortic root dilation can progress to aortic dissection, causing severe tearing chest or back pain.",
+    "Mitral valve prolapse may lead to mitral regurgitation and heart failure symptoms.",
+    "Lens dislocation causes severe visual loss and needs urgent ophthalmology review.",
+    "Spontaneous pneumothorax presents with sudden one-sided chest pain and breathlessness.",
+    "Dural ectasia may cause lower back pain, leg pain or bladder problems.",
+    "Red flag: sudden severe chest or back pain with pulse difference between arms means possible dissection."
    ],
    "t": [
     {
-     "a": "Beta‑blocker therapy",
-     "b": "Avoids tachycardia that worsens shear stress"
+     "a": "Echocardiogram",
+     "b": "Measures aortic root diameter and detects dissection or valve regurgitation."
     },
     {
-     "a": "Losartan",
-     "b": "Preferred when beta‑blocker intolerance"
-    },
-    {
-     "a": "Surgical repair",
-     "b": "Avoids emergency surgery"
+     "a": "CT aortography",
+     "b": "Confirms aortic dissection and shows the extent of aortic involvement."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular echocardiograms every 6–12 months, blood pressure control, and lifestyle modifications are essential.",
+   "h": "Special groups",
+   "p": "Pregnancy greatly increases aortic stress and dissection risk in Marfan syndrome. Children need early cardiac and eye checks because features may progress with growth.",
    "b": [
-    "Echocardiogram every 6–12 months",
-    "Blood pressure <140/90 mmHg",
-    "Avoid strenuous activity"
-   ],
-   "t": [
-    {
-     "a": "Echocardiogram schedule",
-     "b": "Adjusts surveillance interval"
-    }
+    "Pregnancy: aortic dissection risk rises; aortic root must be measured before conception and each trimester.",
+    "Breastfeeding: beta-blockers may be continued if already prescribed; check infant for slow heart rate.",
+    "Newborns: severe neonatal Marfan can cause early aortic and valve problems needing urgent care.",
+    "Children: serial echocardiograms and eye exams monitor aortic growth and lens position.",
+    "Older people: long-standing valve disease may cause heart failure or atrial fibrillation.",
+    "HIV: no specific interaction with Marfan syndrome; manage cardiovascular disease as usual."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Homocystinuria, Ehlers‑Danlos, and Klinefelter syndrome share overlapping features but differ in genetics and management.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "There is no way to prevent the genetic defect, but regular imaging can detect aortic enlargement before dissection. Lifelong follow-up improves survival and quality of life.",
    "b": [
-    "Homocystinuria – lens subluxation, marfanoid habitus, but with thrombosis and intellectual disability"
-   ],
-   "t": [
-    {
-     "a": "Homocystinuria screening",
-     "b": "Treatable with vitamin B6"
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Normal aortic root size in early childhood can delay diagnosis; lens subluxation may be missed if not examined carefully.",
-   "b": [
-    "Aortic root <4.5 cm in children may be normal; repeat imaging as growth occurs"
-   ],
-   "t": [
-    {
-     "a": "Serial echocardiograms",
-     "b": "Ensures timely intervention"
-    }
+    "Primary prevention: genetic counselling helps families understand inheritance and recurrence risk.",
+    "Secondary prevention: echocardiogram at diagnosis and at least yearly to track aortic root size.",
+    "Tertiary prevention: blood pressure control and activity restriction reduce dissection risk after dilation is found.",
+    "Vaccination: routine childhood and adult vaccines; no Marfan-specific vaccine exists.",
+    "Screening: first-degree relatives of an affected person should have clinical and echocardiographic assessment.",
+    "Prognosis: with regular surveillance and timely aortic surgery, life expectancy approaches normal."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Acute chest pain radiating to back",
-  "Sudden syncope",
-  "Rapid heart rate with new murmur",
-  "Severe aortic regurgitation"
+  "Sudden severe chest or back pain suggesting dissection",
+  "Rapidly increasing aortic diameter on imaging",
+  "New onset dyspnea with orthopnea",
+  "Syncope with exertion",
+  "Acute vision loss from lens subluxation"
  ],
  "faq": [
   {
-   "q": "Why is losartan used in Marfan syndrome?",
-   "a": "It blocks TGF‑β signalling, slowing aortic dilation and reducing dissection risk."
+   "q": "What gene is mutated in Marfan syndrome?",
+   "a": "FBN1 encoding fibrillin‑1"
   },
   {
-   "q": "Can Marfan patients have normal blood pressure?",
-   "a": "Yes, but uncontrolled hypertension accelerates aortic wall stress and should be treated."
+   "q": "Which ocular finding is classic?",
+   "a": "Ectopia lentis, usually upward"
   },
   {
-   "q": "What is the most common cause of death in Marfan syndrome?",
-   "a": "Aortic dissection is the leading cause of mortality."
+   "q": "What is the primary cause of aortic pathology?",
+   "a": "Cystic medial necrosis weakening the aortic wall"
   }
  ],
  "exam": [
-  "A 24‑year‑old man with aortic root dilation presents with chest pain radiating to the back – what is the next step? — Immediate CT angiography to rule out dissection; if positive, emergency surgical referral.",
-  "A patient with Marfan syndrome develops sudden syncope – what red flag should prompt urgent evaluation? — New aortic regurgitation murmur or rapid heart rate; suspect dissection.",
-  "Why is beta‑blocker therapy preferred over calcium channel blockers in Marfan syndrome? — Beta‑blockers reduce heart rate and shear stress; calcium channel blockers can increase pulse pressure and worsen aortic dilation.",
-  "A 30‑year‑old woman with Marfan syndrome has a lens subluxation – which other condition must be ruled out? — Homocystinuria, as it also causes lens subluxation but has different treatment.",
-  "What is the threshold aortic root diameter that usually triggers prophylactic surgery in Marfan syndrome? — >5.5 cm or rapid growth >0.5 cm/year.",
-  "In a low‑resource setting, which test is most useful to monitor aortic size if echocardiography is unavailable? — Serial chest X‑ray with aortic root measurement, though less sensitive; use when echo cannot be done.",
-  "Why should patients with Marfan syndrome avoid strenuous activity? — It increases blood pressure and shear stress on the aortic wall, raising dissection risk."
+  "What is the most important investigation to monitor aortic risk in Marfan patients? — Serial echocardiography measuring aortic root diameter, ideally at the sinuses of Valsalva",
+  "How does the aortic root measurement guide management? — Diameter ≥45 mm in adults prompts beta‑blocker therapy; ≥50 mm or rapid growth ≥5 mm/year suggests surgical referral",
+  "Which physical sign distinguishes Marfan from homocystinuria? — Positive wrist and thumb sign (Steinberg) with arachnodactyly; homocystinuria often has downward lens subluxation and thromboembolic events",
+  "Why are high‑dose ACE inhibitors avoided as first‑line for aortic protection? — They do not reduce shear stress as effectively as beta‑blockers or ARBs and lack evidence for slowing root dilation",
+  "What medication class is recommended to reduce aortic wall stress? — Beta‑blockers (e.g., propranolol) to lower heart rate and dP/dt",
+  "What alternative drug targets the TGF‑β pathway? — Angiotensin‑II receptor blockers (e.g., losartan) shown to slow aortic growth in some studies",
+  "What feature on chest examination suggests aortic root dilation? — A diastolic murmur at the left sternal border indicating aortic regurgitation",
+  "How does pregnancy affect Marfan patients? — Increases blood volume and wall stress, accelerating aortic growth; close monitoring and early delivery if aortic diameter >45 mm",
+  "What is the role of genetic counseling? — Confirm FBN1 mutation, assess family members, discuss inheritance (autosomal dominant) and reproductive options",
+  "What distinguishes a floppy mitral valve from rheumatic mitral disease? — Mitral prolapse with midsystolic click and late systolic murmur, without rheumatic thickening or commissural fusion"
+ ],
+ "mcqs": [
+  {
+   "q": "A 16-year-old boy has tall stature, arm span greater than height, long tapering fingers, and bilateral superior lens dislocation. Which gene mutation underlies this syndrome?",
+   "o": [
+    "FBN1",
+    "COL1A1",
+    "COL3A1",
+    "TNXB",
+    "ACTA2"
+   ],
+   "a": 0,
+   "e": "FBN1 encodes fibrillin-1, whose defect causes Marfan syndrome. COL1A1 causes osteogenesis imperfecta, COL3A1 vascular Ehlers-Danlos, TNXB classical-like Ehlers-Danlos, and ACTA2 familial thoracic aortic disease."
+  },
+  {
+   "q": "A patient with Marfan syndrome is found to have aortic root dilatation. What is the primary histologic change in the aortic wall responsible?",
+   "o": [
+    "Cystic medial necrosis",
+    "Atherosclerotic plaque",
+    "Granulomatous inflammation",
+    "Amyloid deposition",
+    "Hypertensive arteriopathy"
+   ],
+   "a": 0,
+   "e": "Marfan syndrome causes cystic medial necrosis of the aortic media, weakening the wall and predisposing to dilatation and dissection. The other options are not the defining Marfan lesion."
+  },
+  {
+   "q": "Which clinical feature is part of the classic Marfan syndrome phenotype?",
+   "o": [
+    "Ectopia lentis",
+    "Kayser-Fleischer rings",
+    "Cherry-red spot",
+    "Café-au-lait spots",
+    "Malar rash"
+   ],
+   "a": 0,
+   "e": "Ectopia lentis, typically superior and bilateral, is a classic ocular feature. Kayser-Fleischer rings occur in Wilson disease, cherry-red spot in retinal artery occlusion, café-au-lait spots in neurofibromatosis, and malar rash in lupus."
+  },
+  {
+   "q": "A tall patient with Marfan syndrome has a mid-systolic click followed by a late systolic murmur at the apex. What valvular lesion is suggested?",
+   "o": [
+    "Mitral valve prolapse",
+    "Aortic stenosis",
+    "Mitral stenosis",
+    "Tricuspid regurgitation",
+    "Aortic regurgitation"
+   ],
+   "a": 0,
+   "e": "A mid-systolic click with late systolic murmur indicates mitral valve prolapse, common in Marfan syndrome. Aortic stenosis causes ejection systolic murmur, mitral stenosis a diastolic murmur, and the others do not match this timing."
+  },
+  {
+   "q": "Which investigation is best for initial assessment of aortic root diameter in suspected Marfan syndrome?",
+   "o": [
+    "Transthoracic echocardiography",
+    "Chest X-ray",
+    "Electrocardiogram",
+    "Cardiac MRI",
+    "Coronary angiography"
+   ],
+   "a": 0,
+   "e": "Transthoracic echocardiography visualises the aortic root and measures its diameter without radiation. Chest X-ray and ECG do not measure the root reliably; MRI and angiography are not first-line."
+  },
+  {
+   "q": "A patient with Marfan syndrome presents with sudden severe tearing chest pain radiating to the back and unequal limb blood pressures. What is the most likely complication?",
+   "o": [
+    "Aortic dissection",
+    "Pulmonary embolism",
+    "Myocardial infarction",
+    "Pericarditis",
+    "Pneumothorax"
+   ],
+   "a": 0,
+   "e": "Tearing chest pain radiating to the back with pulse or blood-pressure differential suggests aortic dissection, a major Marfan complication due to cystic medial necrosis. The other options do not typically cause this pain pattern."
+  },
+  {
+   "q": "A 19-year-old man with Marfan syndrome has an aortic root diameter of 45 mm and no prior dissection. What is the most appropriate initial management to reduce aortic wall stress?",
+   "o": [
+    "Beta-blocker",
+    "ACE inhibitor",
+    "Calcium-channel blocker",
+    "Anticoagulation",
+    "Urgent aortic root replacement"
+   ],
+   "a": 0,
+   "e": "Beta-blockers reduce aortic wall stress and are first-line in Marfan syndrome. ACE inhibitors and calcium-channel blockers are not first-line for this purpose. Anticoagulation does not prevent dissection. Surgery is generally considered when the aortic root reaches 50 mm or more in low-risk patients."
+  },
+  {
+   "q": "A pregnant woman with Marfan syndrome and an aortic root of 42 mm asks about delivery risk. Which factor most increases the risk of aortic dissection during pregnancy?",
+   "o": [
+    "Rapid aortic root growth",
+    "Vaginal delivery",
+    "Maternal age over 30",
+    "FBN1 mutation type",
+    "Foetal sex"
+   ],
+   "a": 0,
+   "e": "Rapid aortic root growth during pregnancy substantially increases dissection risk. Vaginal delivery is not inherently contraindicated. Maternal age, mutation type and foetal sex are not the principal determinants of acute risk."
+  },
+  {
+   "q": "A patient with Marfan syndrome presents with sudden tearing chest pain radiating to the back and unequal limb blood pressures. What is the most likely complication?",
+   "o": [
+    "Aortic dissection",
+    "Mitral valve prolapse",
+    "Pneumothorax",
+    "Lens dislocation",
+    "Aortic regurgitation"
+   ],
+   "a": 0,
+   "e": "Tearing chest pain radiating to the back with pulse or blood-pressure differences indicates aortic dissection, a major Marfan complication. Mitral valve prolapse and lens dislocation are chronic features. Pneumothorax causes unilateral pleuritic pain and breathlessness, not this pain pattern."
+  },
+  {
+   "q": "A 14-year-old boy with Marfan syndrome is being counselled about physical activity. Which activity should be avoided?",
+   "o": [
+    "Competitive isometric sports",
+    "Brisk walking",
+    "Swimming",
+    "School attendance",
+    "Gentle cycling"
+   ],
+   "a": 0,
+   "e": "Competitive isometric sports cause sudden blood-pressure surges and increase aortic dissection risk. Moderate aerobic activities are generally safer, but individual advice should come from the cardiology team."
+  },
+  {
+   "q": "A patient with Marfan syndrome has severe mitral regurgitation with dyspnoea at rest. What is the main indication for mitral valve surgery?",
+   "o": [
+    "Severe symptomatic mitral regurgitation",
+    "Mild mitral regurgitation",
+    "Mitral valve prolapse without regurgitation",
+    "Palpitations alone",
+    "Aortic root diameter 40 mm"
+   ],
+   "a": 0,
+   "e": "Severe symptomatic mitral regurgitation is an accepted indication for valve surgery. Prolapse without significant regurgitation, palpitations alone or an aortic root of 40 mm do not by themselves indicate mitral surgery."
+  },
+  {
+   "q": "A 25-year-old with Marfan syndrome and an aortic root of 48 mm asks when prophylactic aortic root replacement is usually considered. What threshold is commonly used in patients without additional risk factors?",
+   "o": [
+    "50 mm or more",
+    "40 mm or more",
+    "45 mm or more",
+    "55 mm or more",
+    "60 mm or more"
+   ],
+   "a": 0,
+   "e": "In Marfan syndrome without additional risk factors, prophylactic aortic root replacement is commonly considered at 50 mm or more. Lower thresholds apply with risk factors such as family dissection history or rapid growth."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Which gene mutation causes Marfan syndrome and what protein is affected?",
+   "marks": 5,
+   "answer": "FBN1 gene mutation. It affects fibrillin-1, a structural protein in microfibrils. Defective fibrillin-1 weakens connective tissue and allows excess TGF-beta activity, causing aortic wall fragility and systemic features."
+  },
+  {
+   "q": "Name three major clinical features of Marfan syndrome.",
+   "marks": 5,
+   "answer": "Tall stature with arm span greater than height; arachnodactyly; ectopia lentis. Other features include pectus deformity, scoliosis, joint hypermobility, aortic root dilatation and mitral valve prolapse."
+  },
+  {
+   "q": "Which cardiovascular complication is most dangerous in Marfan syndrome?",
+   "marks": 5,
+   "answer": "Aortic root dilatation progressing to aortic dissection. Cystic medial necrosis weakens the aortic wall at a young age, making rupture and death likely without surveillance and treatment."
+  },
+  {
+   "q": "How is the diagnosis of Marfan syndrome supported clinically?",
+   "marks": 5,
+   "answer": "Using the revised Ghent criteria. Major features include aortic root dilatation or dissection and ectopia lentis. Systemic scoring, family history and FBN1 genetic testing support the diagnosis when criteria are not fully met."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, pathophysiology, clinical features, investigations, management and complications of Marfan syndrome.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Marfan syndrome is an autosomal dominant connective tissue disorder caused by mutations in the FBN1 gene. The gene encodes fibrillin-1, a major component of extracellular microfibrils. Most cases are inherited, but de novo mutations occur. **Pathophysiology (4 marks)** Defective fibrillin-1 weakens microfibrils in connective tissue and increases transforming growth factor-beta activity. This disrupts elastic fibre formation and causes cystic medial necrosis of the aortic media, reducing aortic wall strength and predisposing to dilatation and dissection. **Features (6 marks)** Skeletal features include tall stature, arm span greater than height, arachnodactyly, pectus excavatum or carinatum, scoliosis and joint hypermobility. Ocular features include ectopia lentis and myopia. Cardiovascular features include aortic root dilatation, aortic regurgitation, mitral valve prolapse and risk of aortic dissection. **Investigations (4 marks)** Echocardiography measures aortic root diameter and assesses valve function. Slit-lamp examination detects lens dislocation. Genetic testing for FBN1 supports diagnosis. The revised Ghent criteria combine aortic disease, ectopia lentis, systemic features, family history and genetics. **Management (4 marks)** Beta-blockers reduce aortic wall stress and slow dilatation. Angiotensin receptor blockers may be added. Regular aortic imaging monitors root size. Surgical aortic root replacement is indicated when diameter reaches guideline thresholds or dissection occurs. Endocarditis prophylaxis is not routinely needed unless indicated by valve disease. **Complications (4 marks)** Major complications are aortic dissection, aortic rupture, severe aortic or mitral regurgitation and heart failure. Ocular complications include retinal detachment and early cataract. Pregnancy increases aortic risk and requires specialist care and imaging surveillance."
+  }
  ],
  "related": [
   "Aortic dissection",
   "Ectopia lentis",
-  "Beta‑blocker therapy",
-  "Angiotensin receptor blockers",
-  "Homocystinuria",
-  "Ehlers‑Danlos syndrome",
-  "Klinefelter syndrome",
-  "Aortic root replacement"
+  "Mitral valve prolapse",
+  "Beta‑blocker therapy in connective tissue disease",
+  "Genetic counseling for autosomal dominant disorders",
+  "Ehlers‑Danlos vascular type"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-01",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
