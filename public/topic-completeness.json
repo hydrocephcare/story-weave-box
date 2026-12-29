@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T21:27:50.546Z",
+  "generatedAt": "2026-12-29T00:53:02.865Z",
   "standard": "ompath-comprehensive-topic-v1",
   "rule": "Only substantive summary and teaching sections count towards 700 teaching words. Images, references, related links and question banks do not count. A page also needs independent clinical review and complete applied learning material.",
   "staticTopics": {
     "total": 3125,
-    "complete": 431,
-    "incomplete": 2694,
-    "completenessPercent": 13.8,
+    "complete": 486,
+    "incomplete": 2639,
+    "completenessPercent": 15.6,
     "incompleteExamples": [
       {
         "slug": "colon",
@@ -1590,9 +1590,9 @@
   },
   "localGeneratedSources": {
     "total": 3125,
-    "complete": 373,
-    "incomplete": 2752,
-    "completenessPercent": 11.9,
+    "complete": 423,
+    "incomplete": 2702,
+    "completenessPercent": 13.5,
     "incompleteExamples": [
       {
         "slug": "colon",
@@ -3144,86 +3144,11 @@
     ]
   },
   "neonPublishedTopics": {
-    "total": 1169,
-    "complete": 434,
-    "incomplete": 735,
-    "completenessPercent": 37.1,
+    "total": 1219,
+    "complete": 489,
+    "incomplete": 730,
+    "completenessPercent": 40.1,
     "incompleteExamples": [
-      {
-        "slug": "enhanced-recovery-after-surgery",
-        "name": "Enhanced Recovery After Surgery",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:2",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 415,
-          "sections": 7,
-          "weakSections": 2,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "mania-in-bipolar-disorder",
-        "name": "Mania in Bipolar Disorder",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:1",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 529,
-          "sections": 8,
-          "weakSections": 1,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
-      {
-        "slug": "aldehyde-dehydrogenase-aldh-in-metabolism",
-        "name": "Aldehyde Dehydrogenase (ALDH) in Metabolism",
-        "complete": false,
-        "issues": [
-          "independent_clinical_review_not_passed",
-          "missing_clinical_scope",
-          "fewer_than_9_teaching_sections",
-          "thin_or_unstructured_sections:4",
-          "fewer_than_700_teaching_words",
-          "fewer_than_8_valid_mcqs",
-          "fewer_than_3_model_answer_saqs",
-          "missing_model_answer_essay"
-        ],
-        "metrics": {
-          "teachingWords": 363,
-          "sections": 6,
-          "weakSections": 4,
-          "examPrompts": 8,
-          "faqs": 3,
-          "mcqs": 0,
-          "saqs": 0,
-          "essays": 0
-        }
-      },
       {
         "slug": "actinomycosis",
         "name": "Actinomycosis",
@@ -4389,12 +4314,87 @@
           "saqs": 0,
           "essays": 0
         }
+      },
+      {
+        "slug": "essential-clinical-anatomy-for-ward-rounds",
+        "name": "Essential Clinical Anatomy for Ward Rounds",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:5",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 397,
+          "sections": 8,
+          "weakSections": 5,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "fungal-infections-overview",
+        "name": "Fungal Infections Overview",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "fewer_than_9_teaching_sections",
+          "thin_or_unstructured_sections:2",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 470,
+          "sections": 7,
+          "weakSections": 2,
+          "examPrompts": 8,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
+      },
+      {
+        "slug": "psoas-major-anatomy-and-clinical-relevance",
+        "name": "Psoas Major Anatomy and Clinical Relevance",
+        "complete": false,
+        "issues": [
+          "independent_clinical_review_not_passed",
+          "missing_clinical_scope",
+          "thin_or_unstructured_sections:9",
+          "fewer_than_700_teaching_words",
+          "fewer_than_8_answered_exam_prompts",
+          "fewer_than_8_valid_mcqs",
+          "fewer_than_3_model_answer_saqs",
+          "missing_model_answer_essay"
+        ],
+        "metrics": {
+          "teachingWords": 410,
+          "sections": 10,
+          "weakSections": 9,
+          "examPrompts": 1,
+          "faqs": 3,
+          "mcqs": 0,
+          "saqs": 0,
+          "essays": 0
+        }
       }
     ]
   },
   "overall": {
-    "publishedTopicRecords": 4294,
-    "completeRecords": 865,
-    "incompleteRecords": 3429
+    "publishedTopicRecords": 4344,
+    "completeRecords": 975,
+    "incompleteRecords": 3369
   }
 }
