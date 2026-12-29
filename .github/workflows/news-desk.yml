@@ -21,7 +21,7 @@ permissions:
   contents: read
   id-token: write
 concurrency:
-  group: news-desk
+  group: news-desk${{ inputs.what == 'look' && '-look' || '' }}
   cancel-in-progress: false
 jobs:
   desk:
