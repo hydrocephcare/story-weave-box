@@ -1,34 +1,37 @@
 import { describe, expect, it } from "vitest";
 import handler from "../../api/og-meta";
-import { ANKI_FAQ } from "@/lib/ankiFaq";
+import { PAGE_META } from "@/lib/pageMeta";
+
+const ORIGIN = "https://listings.kenyaadverts.co.ke";
 
 const page = async (path: string) => {
-  const response = await handler(new Request(`https://www.ompathstudy.com/api/og-meta?path=${encodeURIComponent(path)}`, {
-    headers: { "user-agent": "Googlebot/2.1", host: "www.ompathstudy.com" },
+  const response = await handler(new Request(`${ORIGIN}/api/og-meta?path=${encodeURIComponent(path)}`, {
+    headers: { "user-agent": "Googlebot/2.1", host: "listings.kenyaadverts.co.ke" },
   }));
   return { status: response.status, html: await response.text() };
 };
 
-describe("crawler pages for the Anki app", () => {
-  it.each([
-    ["/anki-card-maker", "Anki Card Maker | Create flashcards from lecture materials"],
-    ["/anki-for-medical-students", "Anki for medical students: using flashcards for revision"],
-    ["/anki-card-maker/blog", "OmpathStudy Anki Card Maker: creating cards from lecture materials"],
-    ["/exam-revision", "Exam revision by CAT: past papers, MCQs and essays in one place"],
-    ["/contribute", "Add a past paper: share exam papers, unlock premium free"],
-  ])("gives %s its own title and canonical", async (path, title) => {
-    const { status, html } = await page(path);
-    expect(status).toBe(200);
-    expect(html).toContain(`<title>${title}</title>`);
-    expect(html).toContain(`<link rel="canonical" href="https://www.ompathstudy.com${path}" />`);
-    expect(html).not.toContain("noindex");
-    const schema = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
-    expect(() => JSON.parse(schema![1])).not.toThrow();
-  });
+describe("crawler pages for the directory", () => {
+  it.each(["/about", "/contact", "/privacy", "/terms"])(
+    "renders the existing metadata, canonical and structured data for %s",
+    async (path) => {
+      const { status, html } = await page(path);
+      expect(status).toBe(200);
+      expect(html).toContain(`<title>${PAGE_META[path].title}</title>`);
+      expect(html).toContain(`<link rel="canonical" href="${ORIGIN}${path}" />`);
+      expect(html).not.toContain("noindex");
+      const schema = html.match(/<script type="application\\/ld\\+json">([\\s\\S]*?)<\\/script>/);
+      expect(schema).not.toBeNull();
+      expect(() => JSON.parse(schema![1])).not.toThrow();
+    },
+  );
 
-  it("sends the app details and questions", async () => {
-    const { html } = await page("/anki-card-maker");
-    expect(html).toContain("SoftwareApplication");
-    expect(html).toContain(ANKI_FAQ[0].q);
+  it("renders the existing directory homepage title and canonical", async () => {
+    const { status, html } = await page("/");
+    expect(status).toBe(200);
+    expect(html).toContain(`<title>${PAGE_META["/"].title}</title>`);
+    expect(html).toContain(`<link rel="canonical" href="${ORIGIN}/" />`);
+    expect(html).toContain("CollectionPage");
+    expect(html).not.toContain("noindex");
   });
 });
