@@ -20,7 +20,7 @@ describe("crawler pages for the directory", () => {
       expect(html).toContain(`<title>${PAGE_META[path as keyof typeof PAGE_META].title}</title>`);
       expect(html).toContain(`<link rel="canonical" href="${ORIGIN}${path}" />`);
       expect(html).not.toContain("noindex");
-      const schema = html.match(/<script type="application\\/ld\\+json">([\\s\\S]*?)<\\/script>/);
+      const schema = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
       expect(schema).not.toBeNull();
       expect(() => JSON.parse(schema![1])).not.toThrow();
     },
