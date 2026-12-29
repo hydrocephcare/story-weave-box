@@ -2,7 +2,7 @@
 // steps here are separate requests, so each stays inside the time a request may take.
 import { askGroqDraft, askGeminiReview, extractJson } from "../../supabase/functions/_shared/topicAi.js";
 import { NEWS_CATEGORY, SECTIONS, headingId, readNewsTags, toStoryRow } from "./newsHtml.js";
-import { MIN_WORDS, closeSentences, missingParts, problemsWith, reorderLists, repair, swapSentences, wordCount } from "./newsRules.js";
+import { closeSentences, missingParts, problemsWith, reorderLists, repair, swapSentences, wordCount, wordsNeeded } from "./newsRules.js";
 
 const clip = (v, n) => String(v ?? "").replace(/\s+\n/g, "\n").trim().slice(0, n);
 export function cleanSources(list) {
@@ -19,12 +19,13 @@ const VOICE = `HOW TO WRITE
 
 export function draftPrompt({ kind = "news", title, sources, date }) {
   const guide = kind === "guide", health = kind === "health";
+  const needed = wordsNeeded(sources, guide ? "training" : health ? "health" : "");
   return `You write for a medical education site read by health students and the public in Kenya. Today is ${date}.
 ${guide ? `Write a practical, complete guide on: ${title}.` : health ? `Write a complete, practical explainer for the public and for students in Kenya: ${title}.` : `Write a full news explainer about this event: ${title}.`}
 
 ${VOICE}
 
-LENGTH: ${MIN_WORDS + 150} to 1500 words in "body". A short article will be refused.
+LENGTH: ${needed + 100} to ${needed + 600} words in "body". Reach it with clear explanation and teaching, never with events, reactions or plans that the sources do not report.
 
 SHAPE OF "body" (use "## " for headings, "- " for lists, "1. " for steps, "| a | b |" lines for tables, "**bold**" sparingly):
 ${guide ? `- Two opening paragraphs that answer the reader's question at once.
@@ -38,7 +39,7 @@ ${guide ? `- Two opening paragraphs that answer the reader's question at once.
 - "## For medical students" with 250 to 350 words of accurate exam-level teaching: mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.`
   : `- Two opening paragraphs with the facts that matter most.
 - A headed section with the key figures in a table.
-- Headed sections on what is happening, why it is happening, the response so far, and what is still unknown.
+- Headed sections on what is happening and why. Write about the response, or about what is unknown, only if the sources do. Never say that a ministry, society, hospital or official did, said, plans or is expected to do something unless a source says so.
 - "## What this means for Kenya" with practical advice. If the event is far away, say honestly how small the risk is.
 - "## For medical students" with 250 to 350 words of accurate exam-level teaching on the condition or issue: cause, spread, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.
 Choose the wording of the other headings to fit this story, so that no two articles look the same.`}
@@ -51,7 +52,7 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}${s.date ? `, ${s.date}` : ""}\n${s
 }
 
 export function fixPrompt({ report, issues, sources, date }) {
-  return `Correct this article. Today is ${date}. Keep everything that is right, keep it at ${MIN_WORDS + 100} words or more, and change only what the list asks for.
+  return `Correct this article. Today is ${date}. Keep everything that is right, keep it at ${wordsNeeded(sources, report.section) + 50} words or more, and change only what the list asks for.
 
 PROBLEMS
 ${issues.map((p, i) => `${i + 1}. ${p}`).join("\n")}
@@ -70,10 +71,10 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.text.slice(0, 3200)}`).join("
 export function cleanReport(raw) {
   const tidy = (v) => String(v ?? "").replace(/\s*\u2014\s*/g, ", ").replace(/\r/g, "").trim();
   return {
-    title: tidy(raw?.title).replace(/^[-*•–]\s+/, "").replace(/\s+/g, " ").replace(/\.$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
+    title: tidy(raw?.title).replace(/^[-*•–]\s+/, "").replace(/\s+/g, " ").replace(/[\s.–:,-]+$/, "").slice(0, 120), summary: tidy(raw?.summary).replace(/\s+/g, " ").slice(0, 300),
     section: SECTIONS[raw?.section] ? raw.section : "", key: (Array.isArray(raw?.key) ? raw.key : []).map((k) => tidy(k).replace(/^[-*•–]\s+/, "").slice(0, 220)).filter(Boolean).slice(0, 5),
     // a bullet standing alone is an ordinary paragraph that was given a dash
-    body: tidy(raw?.body).replace(/^# .+\n+/, "").replace(/(^|\n\n)[-*•] +([^\n]+)(?=\n\n(?![-*•] )|$)/g, (all, before, line, at, whole) => (/(?:^|\n)[-*•] [^\n]*$/.test(whole.slice(0, at)) ? all : before + line)).slice(0, 16000),
+    body: tidy(raw?.body).replace(/^# .+\n+/, "").replace(/^#{2,3} *(?:two |the )?(?:opening|introductory) paragraphs?\b.*\n+/gim, "").replace(/^(#{2,3} .*?) *\((?:≈|~|about |approx\.? )?\d+[^)]*words?\)/gim, "$1").replace(/(^|\n\n)[-*•] +([^\n]+)(?=\n\n(?![-*•] )|$)/g, (all, before, line, at, whole) => (/(?:^|\n)[-*•] [^\n]*$/.test(whole.slice(0, at)) ? all : before + line)).slice(0, 16000),
   };
 }
 
@@ -114,11 +115,11 @@ ${list.map((c, i) => `${i + 1}. ${c.text}`).join("\n")}`, { env, timeoutMs: 6000
 export async function growReport(body, env, ask = askGroqDraft) {
   const sources = cleanSources(body.sources), report = cleanReport(body.report);
   if (!sources.length || !report.body) return { status: 400, data: { error: "Nothing to add to." } };
-  const parts = missingParts(report);
+  const parts = missingParts(report, sources);
   if (!parts.length) return { status: 200, data: { report, problems: problemsWith(report, sources) } };
   const wants = parts.map((p) => p.kind === "students"
     ? `- One section with the heading "For medical students", ${p.words} to 400 words: accurate exam-level teaching on the condition or issue in this article: cause, spread or mechanism, features, diagnosis, treatment, prevention, and one common mistake. Follow WHO or Kenya Ministry of Health practice.`
-    : `- ${p.count} new section${p.count > 1 ? "s" : ""}, each ${p.words} to 300 words, on useful things the article does not cover yet, such as the background, who is most affected, how the response works, what readers in Kenya should do, or what is not known yet. Give each its own specific heading.`).join("\n");
+    : `- ${p.count} new section${p.count > 1 ? "s" : ""}, each ${p.words} to 300 words, on useful things the article does not cover yet, such as general medical background, who is most at risk, how the condition is prevented, or what readers in Kenya can do for themselves. Never add what a ministry, society, hospital or official did, said or plans. Give each its own specific heading.`).join("\n");
   const answer = await ask(`An article for a medical education site in Kenya needs more parts. Write only these parts:
 ${wants}
 
@@ -148,7 +149,7 @@ export async function checkReport(body, env, ask = askGeminiReview) {
   const sources = cleanSources(body.sources), report = cleanReport(body.report);
   const prompt = `You are the medical editor of a health education site in Kenya. Check this article against its sources and against accepted medical knowledge (WHO, Kenya Ministry of Health).
 Today is ${new Date().toISOString().slice(0, 10)}. Dates up to today are in the past, and recent events may be newer than what you know: judge them by the sources. The year and every point named in the title must be the ones the sources give, and a list the article says it reports must be the list in the sources.
-Flag only real errors: a statement about the event that the sources do not support or that contradicts them; a wrong date, place or figure; wrong or unsafe medical teaching; advice that could harm; alarm that the facts do not justify; a claim about a named person or organisation that the sources do not make.
+Flag only real errors: a statement about the event that the sources do not support or that contradicts them; a wrong date, place or figure; wrong or unsafe medical teaching; advice that could harm; alarm that the facts do not justify; a claim about a person, organisation, programme or official response that the sources do not make, even a likely one.
 Do not comment on style. Reply with ONLY one JSON object: {"important": true or false (is it worth reading for the public, patients or health students: health news, a research finding, or sound health teaching? false for business, party politics and trivia), "issues": [{"problem": "one sentence", "fix": "one sentence"}]}
 
 ARTICLE

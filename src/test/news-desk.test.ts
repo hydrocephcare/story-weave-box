@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { countDay, eventKey, feedOnPage, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
+import { countDay, eventKey, feedOnPage, isAbout, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
 import { SOURCES } from "../../scripts/news/sources.mjs";
 import { findPictures, readPictures } from "../../scripts/news/pictures.mjs";
 import { addressOf } from "../../api/_lib/newsDesk.js";
@@ -61,7 +61,7 @@ const sources = [{ name: "Ministry of Health, Kenya", url: "https://www.health.g
 
 describe("what a report must pass", () => {
   it("accepts a full report in our own words", () => expect(problemsWith(good(), sources)).toEqual([]));
-  it("refuses short articles", () => expect(problemsWith({ ...good(), body: "## For medical students\n\nShort." }, sources).join()).toMatch(/at least 850/));
+  it("refuses short articles", () => expect(problemsWith({ ...good(), body: "## For medical students\n\nShort." }, sources).join()).toMatch(/at least 480/));
   it("refuses a figure that no source has", () => {
     expect(unsupportedNumbers({ ...good(), summary: "", key: [], body: "There were 57 cases and 13,392 tests." }, "13 392 tests")).toEqual(["57"]);
     expect(numbersIn("13 392 and 13,392 and KSh 1,200,000")).toEqual(["13392", "1200000"]);
@@ -286,5 +286,26 @@ describe("news keeps coming by itself", () => {
   it("does not hold a story for naming the year we are in", () => {
     const report = good();
     expect(problemsWith({ ...report, body: `${report.body}\n\nThis is the position in ${new Date().getFullYear()}.` }, sources.map((s) => ({ ...s, date: "" }))).join()).not.toMatch(/in no source/);
+  });
+});
+
+describe("nothing is invented", () => {
+  const story = `<p>${"Eye care teams crossed the river in the Zambezi Region to screen families for trachoma, and the World Health Organization validated Namibia this month. ".repeat(6)}</p>`;
+  const page = `<main><article><h3>Kenya completes 42 days with no Ebola</h3></article><div>${story}</div><article><h3>Zero leprosy in Angola</h3></article></main>`;
+  it("reads the story and not the box of other stories", () => {
+    expect(pageText(page)).toContain("Zambezi Region");
+    expect(isAbout(pageText(page), "How Namibia eliminated trachoma in the Zambezi Region")).toBe(true);
+    expect(isAbout("Kenya completes 42 days with no Ebola\nZero leprosy in Angola", "How Namibia eliminated trachoma")).toBe(false);
+  });
+  it("holds a report with a body, a place or an amount that no source has", () => {
+    const report = { ...good(), body: `The Kenya Obstetric Society (KOGS) has called for a review in Kavango. About 1.2 million people were treated.\n\n${good().body}` };
+    const found = problemsWith(report, sources).join(" ");
+    expect(found).toMatch(/Obstetric/); expect(found).toMatch(/KOGS/); expect(found).toMatch(/Kavango/); expect(found).toMatch(/1\.2 million/);
+    expect(problemsWith(good(), sources)).toEqual([]);
+  });
+  it("takes writing instructions out of headings and titles", () => {
+    const r = cleanReport({ title: "Kenya medicines linked to irregular heartbeat –", body: "## Two opening paragraphs\n\nText.\n\n## For medical students (≈300 words)\n\nMore." });
+    expect(r.title).toBe("Kenya medicines linked to irregular heartbeat");
+    expect(r.body).toBe("Text.\n\n## For medical students\n\nMore.");
   });
 });
