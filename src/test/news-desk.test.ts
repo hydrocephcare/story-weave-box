@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
-import { countDay, eventKey, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
+import { countDay, eventKey, feedOnPage, pageText, pickEvents, readFeed } from "../../scripts/news/pick.mjs";
 import { SOURCES } from "../../scripts/news/sources.mjs";
 import { findPictures, readPictures } from "../../scripts/news/pictures.mjs";
 import { addressOf } from "../../api/_lib/newsDesk.js";
@@ -255,4 +255,27 @@ it("never takes sport or general news for health news", () => {
   const titles = pickEvents([...list("one"), ...list("two")], { now, max: 12, least: 0, days: 7 }).map((e: { title: string }) => e.title);
   expect(titles).toHaveLength(1);
   expect(titles[0]).toMatch(/Cholera/);
+});
+
+describe("news keeps coming by itself", () => {
+  const now = Date.now();
+  const rss = (title: string, link: string) => `<rss><item><title>${title}</title><link>${link}</link><pubDate>${new Date(now - 3_600_000).toUTCString()}</pubDate><description>Health news from Kenya.</description></item></rss>`;
+  it("takes one health newsroom alone, but never for deaths or an outbreak", () => {
+    const pick = (t: string) => pickEvents(readFeed(src("willow"), rss(t, "https://willowhealthmedia.org/a")), { now, least: 20 });
+    expect(pick("Kenya hospitals get new cancer machines for early treatment")).toHaveLength(1);
+    expect(pick("Cholera outbreak confirmed in Kitui hospital")).toHaveLength(0);
+  });
+  it("finds where a feed has moved, on the same site only", () => {
+    const page = `<link rel="alternate" type="application/rss+xml" href="https://other.example/rss"><link rel="alternate" type="application/rss+xml" title="Health" href="/health/feed.xml">`;
+    expect(feedOnPage(page, "https://www.paper.co.ke/")).toBe("https://www.paper.co.ke/health/feed.xml");
+    expect(feedOnPage("<p>nothing</p>", "https://www.paper.co.ke/")).toBe("");
+  });
+  it("reads a list of addresses", () => {
+    const got = readFeed({ id: "x", name: "X", region: "kenya", kind: "sitemap" }, `<urlset><url><loc>https://x.co.ke/health/article/2001/new-cancer-centre-opens-in-kisumu</loc><lastmod>2026-12-28</lastmod></url></urlset>`);
+    expect(got[0]).toMatchObject({ title: "New cancer centre opens in kisumu", region: "kenya" });
+  });
+  it("does not hold a story for naming the year we are in", () => {
+    const report = good();
+    expect(problemsWith({ ...report, body: `${report.body}\n\nThis is the position in ${new Date().getFullYear()}.` }, sources.map((s) => ({ ...s, date: "" }))).join()).not.toMatch(/in no source/);
+  });
 });

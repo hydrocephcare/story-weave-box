@@ -143,6 +143,8 @@ export function missingParts(report) {
   return out;
 }
 
+/** Newsrooms with their own health editors. One of them is enough for a story that is not about an outbreak or deaths; those still need an official or a second source. */
+export const HEALTH_NEWSROOMS = new Set(["willowhealthmedia.org", "healthpolicy-watch.news", "theconversation.com", "statnews.com", "bbc.com", "bbc.co.uk"]);
 /** A list of reasons a report may not be published. Empty means it may. */
 export function problemsWith(report, sources) {
   const out = [];
@@ -160,8 +162,10 @@ export function problemsWith(report, sources) {
   if (sources) {
     const official = sources.some((s) => s.official);
     const hosts = new Set(sources.map((s) => { try { return new URL(s.url).hostname.replace(/^www\./, ""); } catch { return ""; } }).filter(Boolean));
-    if (!official && hosts.size < 2) out.push("One official source or two separate sources are needed.");
-    const missing = unsupportedNumbers(report, sources.map((s) => `${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n"));
+    if (!official && hosts.size < 2 && ![...hosts].some((h) => HEALTH_NEWSROOMS.has(h))) out.push("One official source or two separate sources are needed.");
+    // the year we are in is not a claim
+    const thisYear = String(new Date().getFullYear());
+    const missing = unsupportedNumbers(report, sources.map((s) => `${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n")).filter((n) => n !== thisYear);
     if (missing.length) out.push(`These figures are in no source: ${missing.slice(0, 12).join(", ")}. Remove them or use the figure in the source.`);
     for (const s of sources) {
       const run = sharedRun(`${report.title}\n${report.summary}\n${report.key.join("\n")}\n${body}`, s.text || "");

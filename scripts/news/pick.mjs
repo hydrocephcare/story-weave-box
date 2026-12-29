@@ -3,12 +3,31 @@ const decode = (s) => String(s || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1
 const tag = (xml, ...names) => { for (const n of names) { const m = new RegExp(`<${n}(?:\\s[^>]*)?>([\\s\\S]*?)</${n}>`, "i").exec(xml); if (m && decode(m[1])) return decode(m[1]); } return ""; };
 
 /** RSS, RDF, Atom and the WHO list, all turned into { title, url, text, date }. */
+import { HEALTH_NEWSROOMS } from "../../api/_lib/newsRules.js";
+const hostOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
+const SERIOUS = /\b(outbreak|epidemic|pandemic|emergency|killed|deaths?|died|dead|fatal|recall\w*|poison\w*)\b/i;
+/** One health newsroom may carry a story alone, unless it is about an outbreak or deaths. */
+export const aloneIsEnough = (i) => HEALTH_NEWSROOMS.has(hostOf(i.url)) && !SERIOUS.test(i.title);
+
+/** The address of a site's feed as its own front page gives it, for when the saved one has moved. */
+export function feedOnPage(html, base) {
+  const links = [...String(html).matchAll(/<link\b[^>]*>/gi)].map((m) => m[0]).filter((l) => /application\/(?:rss|atom)\+xml/i.test(l) && !/comments/i.test(l));
+  const hrefs = links.map((l) => /href=["']([^"']+)["']/i.exec(l)?.[1]).filter(Boolean).map((h) => { try { return new URL(h.replace(/&amp;/g, "&"), base).href; } catch { return ""; } }).filter((h) => h && hostOf(h) === hostOf(base));
+  return hrefs.find((h) => /health/i.test(h)) || hrefs[0] || "";
+}
+
 export function readFeed(source, raw) {
   const items = [];
   if (source.kind === "who") {
     // the list sometimes has raw line breaks inside its texts, which strict JSON does not allow
     const data = JSON.parse(String(raw).replace(/[\u0000-\u001f]+/g, " "));
     for (const v of data.value || []) items.push({ title: decode(v.OverrideTitle || v.Title), url: `https://www.who.int/emergencies/disease-outbreak-news/item/${String(v.UrlName || v.ItemDefaultUrl || "").replace(/^\//, "")}`, text: decode(v.Summary || v.Overview || ""), date: v.PublicationDateAndTime || v.PublicationDate });
+  } else if (source.kind === "sitemap") {
+    // a list of addresses: the title is given, or is read from the address itself
+    for (const [, x] of String(raw).matchAll(/<url(?:\s[^>]*)?>([\s\S]*?)<\/url>/gi)) {
+      const url = tag(x, "loc"), slug = url.split(/[?#]/)[0].split("/").filter(Boolean).pop() || "";
+      items.push({ title: tag(x, "news:title") || (/^[a-z0-9]+(?:-[a-z0-9]+){3,}$/i.test(slug) ? slug.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase()) : ""), url: decode(url), text: "", date: tag(x, "news:publication_date", "lastmod") });
+    }
   } else {
     for (const m of String(raw).matchAll(/<(item|entry)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)) {
       const x = m[2];
@@ -106,7 +125,7 @@ export function pickEvents(items, { now = Date.now(), days = 4, known = [], max 
     // general papers mention a hospital or a virus in passing: a headline has to be about health, or an official body has to name the illness
     .filter((e) => e.items.some((i) => HEALTH.test(i.title) || (i.official && i.diseases.length > 0)))
     .filter((e) => e.score >= least)
-    .filter((e) => e.items.some((i) => i.official) || new Set(e.items.map((i) => i.source)).size >= 2)
+    .filter((e) => e.items.some((i) => i.official || aloneIsEnough(i)) || new Set(e.items.map((i) => hostOf(i.url))).size >= 2)
     .filter((e) => !old.some((k) => now - k.time < again * 86_400_000 && (k.event === e.event || [...e.items[0].bag].filter((w) => k.bag.has(w)).length >= 4)))
     .filter((e) => !covered(e))
     .sort((a, b) => b.score - a.score)
