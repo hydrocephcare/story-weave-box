@@ -1,159 +1,492 @@
 {
  "medical": true,
- "title": "Systolic Blood Pressure in Clinical Assessment",
+ "clinicalScope": "Systolic blood pressure (SBP), the pressure in arteries when the heart beats, for adult patients.",
+ "title": "Systolic Blood Pressure",
  "subject": "Medicine",
- "summary": "Systolic blood pressure (SBP) is the key bedside vital for assessing perfusion, shock, and cardiovascular risk. Understanding its measurement, interpretation, and limits is essential for acute and chronic care, especially where resources are limited.",
+ "summary": "Systolic blood pressure is the peak pressure in arteries during a heartbeat. High levels indicate a risk for heart disease and stroke. Low levels can signal shock and poor circulation.",
  "aka": [
-  "systolic BP"
+  "Top number",
+  "Peak pressure"
+ ],
+ "glance": [
+  {
+   "a": "Key vital",
+   "b": "Peak pressure during a heartbeat"
+  },
+  {
+   "a": "High risk",
+   "b": "Linked to heart attack and stroke"
+  },
+  {
+   "a": "Low risk",
+   "b": "Can signal shock and poor perfusion"
+  },
+  {
+   "a": "Measurement",
+   "b": "First number on a blood pressure reading"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "SBP is the peak arterial pressure during left‑ventricular systole, measured with a cuff or invasive line. Normal adult range is 90–120 mmHg; values <90 mmHg define hypotension.",
+   "h": "Definition and classification",
+   "p": "Systolic blood pressure is the maximum pressure in the arteries when the heart contracts. It is the first and higher number in a blood pressure reading.",
    "b": [
-    "Measured at the brachial artery with a calibrated cuff",
-    "Invasive arterial line gives continuous SBP in critically ill patients"
-   ]
-  },
-  {
-   "h": "Severity and staging",
-   "p": "SBP guides shock staging and hypertension grading. In shock, SBP <90 mmHg signals decompensation; in hypertension, SBP 140–159 mmHg is Stage 1, 160–179 mmHg Stage 2, ≥180 mmHg Stage 3.",
-   "b": [
-    "Hypotension: SBP <90 mmHg or MAP <65 mmHg",
-    "Hypertension stages follow WHO/ISH thresholds"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Low SBP results from reduced stroke volume, vasodilation, or impaired cardiac output. In low‑resource settings, common precipitants include severe malaria, septicemia (often from typhoid or TB), hemorrhage (e.g., obstetric), and cardiac disease (rheumatic heart disease, pericardial tamponade).",
-   "b": [
-    "Hypovolemia – diarrhoea, vomiting, obstetric bleed",
-    "Septic shock – malaria, bacterial sepsis, TB meningitis",
-    "Cardiogenic shock – rheumatic valve disease, myocardial infarction",
-    "Distributive shock – anaphylaxis, neurogenic injury"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients with low SBP appear pale, cold, and diaphoretic; mental status may be altered. A narrow pulse pressure (<30 mmHg) suggests low stroke volume, while a wide pulse pressure (>60 mmHg) can indicate aortic regurgitation or sepsis.",
-   "b": [
-    "Cold extremities, delayed capillary refill",
-    "Altered mentation (confusion, lethargy)",
-    "Tachycardia compensates until decompensation"
-   ]
-  },
-  {
-   "h": "Investigations",
+    "It represents the force exerted on artery walls during ventricular contraction.",
+    "A normal adult reading is 90 or more and 120 or less.",
+    "Hypertension is defined as a systolic blood pressure of 140 or more.",
+    "Hypotension is defined as a systolic blood pressure of 90 or less.",
+    "A normal blood pressure does not rule out shock.",
+    "Pulse pressure is the difference between systolic and diastolic blood pressure."
+   ],
    "t": [
     {
-     "a": "Manual cuff measurement",
-     "b": "What is the current SBP? – Determines need for urgent resuscitation"
-    },
-    {
-     "a": "Point‑of‑care ultrasound (FAST)",
-     "b": "Is there intra‑abdominal bleeding? – Guides fluid vs. surgical intervention"
-    },
-    {
-     "a": "Serum lactate",
-     "b": "Is tissue hypoperfusion present? – Elevated >2 mmol/L supports shock"
-    },
-    {
-     "a": "Basic metabolic panel",
-     "b": "Are electrolytes and renal function stable? – Guides fluid choice"
-    },
-    {
-     "a": "If cuff unavailable, palpation of radial pulse and capillary refill",
-     "b": "Is perfusion adequate? – Provides crude assessment when equipment lacking"
+     "a": "qSOFA score",
+     "b": "Two or more of: RR 22 or more, altered mentation, SBP 100 or less."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Sustained SBP <90 mmHg leads to organ ischemia, acute kidney injury, myocardial infarction, and death. In hypertensive emergencies, SBP ≥180 mmHg with end‑organ damage (e.g., encephalopathy) requires rapid control.",
+   "h": "Epidemiology",
+   "p": "Hypertension is a major global health burden. In East Africa, prevalence is rising due to urbanization and lifestyle changes. Hypotension is less common but critical in acute settings.",
    "b": [
-    "Altered consciousness",
-    "Chest pain or ECG changes",
-    "Oliguria <0.5 mL/kg/h",
-    "Cool, mottled skin despite fluids"
+    "Hypertension is a leading risk factor for cardiovascular disease globally.",
+    "Prevalence in East Africa is increasing, driven by urbanization and diet.",
+    "Hypertension is more common in men than women in many regions.",
+    "Hypotension is a late sign of shock and vascular decompensation.",
+    "Hypotension is a critical finding in acute medical emergencies.",
+    "Hypotension is a key component of the qSOFA score for sepsis."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then restore perfusion. Fluid resuscitation (crystalloids 20 mL/kg) is first‑line for hypovolemic shock; vasopressors (e.g., norepinephrine) are added if SBP remains <90 mmHg after fluids. In distributive shock, early antibiotics for sepsis are critical. Avoid excessive nitroglycerin in hypotension; use only when SBP >100 mmHg and pulmonary edema is present.",
+   "h": "Aetiology and risk factors",
+   "p": "Hypertension has multiple causes, including lifestyle factors and genetics. Hypotension is primarily a result of severe illness, dehydration, or medication side effects.",
    "b": [
-    "IV crystalloids 20 mL/kg bolus",
-    "Norepinephrine infusion if SBP <90 mmHg after fluids",
-    "Treat infection: broad‑spectrum antibiotics, malaria antimalarials",
-    "Control bleeding surgically or with uterotonics",
-    "Monitor urine output, mental status, and repeat SBP"
+    "Common risk factors for hypertension include high salt intake and obesity.",
+    "Family history and age are significant risk factors for hypertension.",
+    "Chronic kidney disease and diabetes are major risk factors for hypertension.",
+    "Hypotension can be caused by severe dehydration or sepsis.",
+    "Hypotension is a side effect of certain medications like vasodilators.",
+    "Hypotension can be caused by severe bleeding or heart failure."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After stabilization, identify and modify precipitating factors: treat chronic infections (TB, HIV), ensure safe obstetric care, educate on malaria prophylaxis, and manage chronic hypertension to avoid future crises.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Hypertension develops from a complex interplay of genetic, environmental, and physiological factors. Hypotension results from a failure of compensatory mechanisms to maintain adequate blood flow.",
    "b": [
-    "Schedule repeat vitals every 15 min until stable",
-    "Arrange definitive source control (e.g., surgery, antibiotics)",
-    "Counsel on fluid intake, malaria nets, and antenatal care"
+    "Hypertension develops from increased peripheral vascular resistance and cardiac output.",
+    "Hypertension causes structural changes in the heart and blood vessels.",
+    "Hypertension leads to left ventricular hypertrophy and arterial stiffening.",
+    "Hypotension develops when stroke volume or vascular tone is insufficient.",
+    "Hypotension is a late manifestation of vascular decompensation.",
+    "Hypotension is corrected by restoring volume and improving perfusion."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Pulse pressure abnormalities can be mistaken for SBP problems. A low pulse pressure may be misread as isolated hypotension, but it actually reflects low stroke volume.",
+   "h": "Pathology and organ changes",
+   "p": "Systolic blood pressure is the pressure in the arteries during ventricular contraction. It reflects cardiac output and arterial stiffness and rises when vessels narrow or lose compliance.",
    "b": [
-    "Pulse pressure vs. SBP alone",
-    "Mean arterial pressure (MAP) – MAP = DBP + 1/3 pulse pressure"
+    "Gross: arteries may show wall thickening, atherosclerosis, or medial calcification.",
+    "Microscopic: intimal hyperplasia, smooth muscle proliferation, and fibrosis.",
+    "Organs affected: heart, brain, kidneys, retina, and large arteries.",
+    "High systolic pressure causes left ventricular hypertrophy and aortic wall stress.",
+    "Low systolic pressure reduces organ perfusion and can cause shock.",
+    "Pulse pressure is systolic minus diastolic and widens with aortic regurgitation or stiff arteries."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "In severe anemia, SBP may appear normal despite poor oxygen delivery. Conversely, a high SBP in early septic shock can mask underlying tissue hypoperfusion.",
+   "h": "Clinical features",
+   "p": "High systolic pressure often causes no symptoms until organ damage occurs. Very low systolic pressure causes poor perfusion and shock.",
    "b": [
-    "Normal SBP with high lactate → occult shock",
-    "White‑coat hypertension → over‑treatment"
+    "Headache, blurred vision, chest pain, or breathlessness may occur with severe elevation.",
+    "Dizziness, cold clammy skin, confusion, or fainting suggest low systolic pressure.",
+    "Persistent systolic pressure below 90 mmHg indicates hypotension and possible shock.",
+    "Systolic pressure 100 mmHg or less is one qSOFA criterion for possible sepsis.",
+    "A drop in systolic pressure greater than 10 mmHg on inspiration is pulsus paradoxus.",
+    "Wide pulse pressure may cause bounding pulses and visible carotid pulsation."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about symptoms of end-organ damage and measure blood pressure correctly in a rested patient. Examine the heart, vessels, and perfusion.",
+   "b": [
+    "Use a correctly sized cuff, support the arm at heart level, and take two readings.",
+    "Record smoking, alcohol, salt intake, kidney disease, diabetes, and family history.",
+    "Palpate radial and femoral pulses; delayed femoral pulse suggests aortic coarctation.",
+    "Check for jugular venous pressure, apex beat displacement, and heart sounds.",
+    "Inspect the retina for arteriolar narrowing, haemorrhages, or papilloedema.",
+    "Assess capillary refill, limb temperature, and urine output as signs of perfusion."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "t": [
+    {
+     "a": "Repeated clinic blood pressure measurement",
+     "b": "Answers whether hypertension is present; diagnose when systolic is 140 mmHg or more on multiple occasions."
+    },
+    {
+     "a": "Home or ambulatory blood pressure monitoring",
+     "b": "Answers whether clinic readings are falsely high; average systolic 135 mmHg or more supports hypertension."
+    },
+    {
+     "a": "Urine dipstick and serum creatinine",
+     "b": "Answers kidney involvement; protein or raised creatinine suggests hypertensive kidney disease."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Answers heart strain; left ventricular hypertrophy indicates chronic pressure overload."
+    },
+    {
+     "a": "Blood glucose and lipid profile",
+     "b": "Answers cardiovascular risk; diabetes and dyslipidaemia worsen prognosis."
+    },
+    {
+     "a": "Echocardiogram if available",
+     "b": "Answers structural heart disease; assesses left ventricular size and valve function."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Systolic blood pressure is the pressure in arteries when the heart contracts. It reflects cardiac output and arterial stiffness and helps identify shock or hypertension.",
+   "b": [
+    "Hypovolaemia from bleeding, dehydration, burns or sepsis causes low systolic pressure with tachycardia.",
+    "Cardiogenic shock from myocardial infarction or severe heart failure lowers systolic pressure despite high filling pressures.",
+    "Obstructive shock such as massive pulmonary embolism or tension pneumothorax reduces systolic output acutely.",
+    "Distributive shock from sepsis, anaphylaxis or spinal injury causes vasodilation and low systolic pressure.",
+    "Primary hypertension raises systolic pressure without an identifiable secondary cause.",
+    "Secondary hypertension from renal disease, endocrine disorders, drugs or aortic coarctation must be considered."
+   ]
+  },
+  {
+   "h": "Severity and staging",
+   "p": "Normal adult systolic pressure is below 120 mmHg. Elevated readings require confirmation on separate occasions before diagnosing hypertension.",
+   "b": [
+    "Normal: systolic below 120 mmHg.",
+    "Elevated: systolic 120 to 129 mmHg with diastolic below 80 mmHg.",
+    "Stage 1 hypertension: systolic 130 to 139 mmHg or diastolic 80 to 89 mmHg.",
+    "Stage 2 hypertension: systolic 140 mmHg or more or diastolic 90 mmHg or more.",
+    "Hypotension: systolic below 90 mmHg or mean arterial pressure below 65 mmHg.",
+    "Hypertensive emergency: severe systolic elevation with acute organ damage such as encephalopathy, pulmonary oedema or myocardial ischaemia."
+   ]
+  },
+  {
+   "h": "Management, step by step",
+   "p": "Measure systolic pressure correctly with the patient rested and supported. Treat the underlying cause rather than the number alone.",
+   "b": [
+    "Check cuff size, arm position and repeat measurement after rest to avoid false readings.",
+    "Assess pulse, consciousness, urine output and perfusion to decide whether low systolic pressure is shock.",
+    "Give intravenous fluids for hypovolaemic shock while searching for bleeding or fluid loss.",
+    "Use vasopressors only after adequate volume in distributive shock and when systolic pressure remains below target.",
+    "Start antihypertensive treatment based on cardiovascular risk, comorbidities and target-organ damage.",
+    "Refer severe hypertension with acute organ damage for emergency care and continuous monitoring."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Antihypertensives lower systolic pressure by reducing cardiac output, vascular resistance or fluid volume. Choice depends on comorbidities and adverse-effect profile.",
+   "b": [
+    "Thiazide-like diuretics reduce sodium reabsorption in the distal tubule, lowering plasma volume and vascular resistance.",
+    "ACE inhibitors block angiotensin-converting enzyme, reducing angiotensin II and aldosterone-mediated vasoconstriction and sodium retention.",
+    "Calcium-channel blockers inhibit calcium influx in vascular smooth muscle, causing arterial dilation and lower systolic pressure.",
+    "Beta-blockers reduce heart rate and cardiac output, especially useful after myocardial infarction or with angina.",
+    "Important adverse effects include hypotension, electrolyte disturbance, cough, angioedema, ankle oedema, fatigue and bronchospasm.",
+    "Monitor blood pressure, renal function, electrolytes, heart rate and symptoms after every dose change."
+   ],
+   "t": [
+    {
+     "a": "Office blood pressure measurement",
+     "b": "Confirms hypertension when repeated readings are above threshold; home or ambulatory readings exclude white-coat effect."
+    },
+    {
+     "a": "Urinalysis and serum creatinine",
+     "b": "Detects renal causes or target-organ damage and guides safe antihypertensive choice."
+    },
+    {
+     "a": "Electrocardiogram",
+     "b": "Shows left ventricular hypertrophy, ischaemia or arrhythmia related to chronic pressure load."
+    }
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Systolic blood pressure is the pressure in arteries when the heart contracts. Very high or very low systolic pressure can damage organs and signals serious illness.",
+   "b": [
+    "Systolic pressure below 90 mmHg or mean arterial pressure below 65 mmHg indicates hypotension and possible shock; normal pressure does not exclude shock.",
+    "Sustained systolic pressure 140 mmHg or higher raises risk of stroke, heart attack, heart failure, kidney damage and retinopathy.",
+    "A systolic drop greater than 10 mmHg on inspiration is pulsus paradoxus and suggests cardiac tamponade or severe asthma.",
+    "Widening pulse pressure may indicate aortic regurgitation; narrowing pulse pressure may indicate shock or heart failure.",
+    "Red flags: chest pain, confusion, fainting, breathlessness, reduced urine output, visual loss, or one-sided weakness with abnormal systolic pressure.",
+    "Repeated systolic pressure 180 mmHg or higher with acute organ damage is a hypertensive emergency requiring immediate escalation."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Systolic pressure targets and risks change with age, pregnancy, organ disease and immune status. Measurements must be interpreted in context.",
+   "b": [
+    "Pregnancy: systolic pressure 140 mmHg or higher, or rise of 30 mmHg or more from baseline, with proteinuria or symptoms suggests pre-eclampsia.",
+    "Breastfeeding: antihypertensive choice must be compatible with infant safety; avoid agents not studied in lactation.",
+    "Newborns and children: use age, height and sex-specific centiles; systolic pressure below age-specific lower limit may indicate shock or sepsis.",
+    "Older people: isolated systolic hypertension is common; orthostatic systolic drop of 20 mmHg or more within three minutes suggests postural hypotension.",
+    "Kidney disease: systolic pressure 140 mmHg or higher accelerates kidney decline; urine protein and creatinine guide target and follow-up.",
+    "Liver disease: low systolic pressure with wide pulse pressure may occur in decompensated cirrhosis; avoid over-diuresis.",
+    "HIV: systolic hypertension may arise from infection, kidney disease or antiretroviral therapy; check adherence and interactions."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets modifiable risks before pressure rises, while follow-up detects complications early and adjusts treatment.",
+   "b": [
+    "Primary prevention: reduce salt intake, maintain healthy weight, regular physical activity, avoid tobacco and harmful alcohol use.",
+    "Secondary prevention: check systolic pressure at every clinical visit; treat confirmed hypertension and review target organ damage annually.",
+    "Tertiary prevention: manage stroke, heart failure, kidney disease and retinopathy with multidisciplinary care and regular medication review.",
+    "Vaccination: influenza and pneumococcal vaccines reduce cardiovascular and respiratory stress in people with hypertension.",
+    "Screening: opportunistic systolic pressure screening in adults over 40 and in younger adults with obesity, diabetes or kidney disease.",
+    "Public health: salt reduction policies, tobacco control, accessible primary care and community blood pressure checks lower population risk.",
+    "Prognosis: sustained systolic pressure 140 mmHg or higher shortens life expectancy; control reduces stroke, heart attack and kidney failure risk."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "SBP <90 mmHg with altered mental status",
-  "Chest pain or new ECG changes",
-  "Oliguria despite fluids"
+  "Systolic blood pressure below 90 mmHg",
+  "Chest pain with high systolic blood pressure",
+  "Sudden severe headache with high systolic blood pressure",
+  "New weakness or speech difficulty with high systolic blood pressure",
+  "Visual loss with high systolic blood pressure",
+  "Fainting with low systolic blood pressure",
+  "Confusion with low systolic blood pressure"
  ],
  "faq": [
   {
-   "q": "Why can a patient have normal SBP but still be in shock?",
-   "a": "Compensated shock maintains SBP via tachycardia and vasoconstriction; tissue hypoxia is revealed by lactate or mental changes."
+   "q": "What is systolic blood pressure?",
+   "a": "The pressure in the arteries when the heart contracts."
   },
   {
-   "q": "What is the significance of a pulse pressure >60 mmHg?",
-   "a": "It suggests high stroke volume or vasodilation, common in sepsis or aortic regurgitation."
+   "q": "What is hypotension?",
+   "a": "Systolic blood pressure below 90 mmHg or mean arterial pressure below 65 mmHg."
   },
   {
-   "q": "When should I start a vasopressor?",
-   "a": "If SBP remains <90 mmHg after 1–2 fluid boluses and signs of poor perfusion persist."
+   "q": "Can shock exist with normal systolic blood pressure?",
+   "a": "Yes, hypotension is a late sign of shock."
+  },
+  {
+   "q": "What is pulse pressure?",
+   "a": "Systolic blood pressure minus diastolic blood pressure."
+  },
+  {
+   "q": "What is pulsus paradoxus?",
+   "a": "An inspiratory drop in systolic blood pressure greater than 10 mmHg."
   }
  ],
  "exam": [
-  "A 28‑year‑old woman in labour suddenly collapses with SBP 78 mmHg – what immediate steps and why? — Assess airway, give 20 mL/kg crystalloid, consider uterine massage and oxytocin, prepare for blood transfusion; SBP <90 mmHg signals hypovolemic shock.",
-  "A patient with severe malaria has SBP 95 mmHg but lactate 4 mmol/L – how do you interpret? — Normal SBP may mask early septic shock; elevated lactate indicates tissue hypoxia, prompting aggressive fluids and antimalarials.",
-  "Why is norepinephrine preferred over dopamine in septic shock in low‑resource settings? — Norepinephrine reliably raises SBP with fewer arrhythmias; dopamine’s dose‑dependent effects increase risk of tachyarrhythmia and renal vasoconstriction.",
-  "How does pulsus paradoxus help differentiate cardiac tamponade from hypovolemia? — An inspiratory SBP drop >10 mmHg suggests tamponade; hypovolemia lacks this exaggerated drop.",
-  "A hypertensive patient presents with SBP 190 mmHg and headache – what urgent management is needed? — Identify end‑organ damage; if present, start IV labetalol or nicardipine, aiming for SBP <160 mmHg within 1 hour.",
-  "What are the limitations of using qSOFA in a malaria‑endemic clinic? — qSOFA relies on SBP ≤100 mmHg, which may be normal early in malaria; missing early shock leads to delayed treatment.",
-  "Explain why a wide pulse pressure can be misleading in a septic patient with SBP 120 mmHg. — High SBP may hide low systemic vascular resistance; pulse pressure >60 mmHg indicates vasodilation despite apparently normal SBP.",
-  "When is it unsafe to give nitroglycerin to a patient with acute pulmonary edema? — If SBP <100 mmHg, nitroglycerin can precipitate hypotension and worsen organ perfusion."
+  "How do you measure systolic blood pressure manually? — Use the correct cuff size, support the arm at heart level, palpate the radial artery, inflate until the pulse disappears, inflate 20 to 30 mmHg higher, then deflate slowly and record the first Korotkoff sound.",
+  "What is hypotension? — Systolic blood pressure below 90 mmHg or mean arterial pressure below 65 mmHg.",
+  "Does normal systolic blood pressure exclude shock? — No, hypotension is a late manifestation of vascular decompensation.",
+  "What are qSOFA criteria? — Two or more of respiratory rate 22 or more, altered mentation, systolic blood pressure 100 or less.",
+  "How do you calculate pulse pressure? — Systolic blood pressure minus diastolic blood pressure.",
+  "What is pulsus paradoxus? — An exaggerated inspiratory drop in systolic blood pressure greater than 10 mmHg.",
+  "When is an intravenous nitrate infusion considered? — If systolic blood pressure remains adequate to reduce preload and afterload.",
+  "Why avoid vasodilators in hypotension? — They can worsen inadequate perfusion when systolic blood pressure is below 90 mmHg.",
+  "What does persistent tachycardia with hypotension suggest? — Compensated shock progressing to decompensation.",
+  "Why is systolic blood pressure a key bedside vital? — It assesses perfusion, shock, and cardiovascular risk.",
+  "What should you do if systolic blood pressure is below 90 mmHg? — Seek urgent help, assess airway breathing circulation, look for cause, and start resuscitation.",
+  "How does cuff size affect reading? — A cuff too small overestimates systolic blood pressure; a cuff too large underestimates it."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient has systolic blood pressure 88 mmHg and mean arterial pressure 62 mmHg. Which statement is correct?",
+   "o": [
+    "This is normal and excludes shock",
+    "This meets hypotension criteria and shock may still be present despite a normal pressure",
+    "This meets hypotension criteria only if diastolic pressure is below 60 mmHg",
+    "This requires immediate intravenous nitrate infusion",
+    "This is diagnostic of pulsus paradoxus"
+   ],
+   "a": 1,
+   "e": "Systolic blood pressure below 90 mmHg or mean arterial pressure below 65 mmHg meets hypotension criteria. A normal pressure does not exclude shock because hypotension is a late sign. Nitrates are not given when pressure is inadequate, and pulsus paradoxus is an exaggerated inspiratory systolic drop, not a single low value."
+  },
+  {
+   "q": "Which bedside qSOFA criterion uses systolic blood pressure?",
+   "o": [
+    "Systolic blood pressure above 100 mmHg",
+    "Systolic blood pressure 100 mmHg or less",
+    "Systolic blood pressure below 90 mmHg",
+    "Mean arterial pressure above 65 mmHg",
+    "Respiratory rate below 22 per minute"
+   ],
+   "a": 1,
+   "e": "qSOFA includes systolic blood pressure 100 mmHg or less as one criterion, along with respiratory rate 22 or more and altered mentation. Two or more criteria suggest higher risk. Hypotension for shock is defined separately as systolic below 90 mmHg or mean arterial pressure below 65 mmHg."
+  },
+  {
+   "q": "A patient’s blood pressure is 150/90 mmHg. What is the pulse pressure?",
+   "o": [
+    "40 mmHg",
+    "50 mmHg",
+    "60 mmHg",
+    "90 mmHg",
+    "150 mmHg"
+   ],
+   "a": 1,
+   "e": "Pulse pressure equals systolic minus diastolic: 150 minus 90 equals 60 mmHg. The other values do not match this calculation."
+  },
+  {
+   "q": "Which finding defines pulsus paradoxus?",
+   "o": [
+    "Systolic pressure falls by more than 10 mmHg during inspiration",
+    "Systolic pressure rises by more than 10 mmHg during inspiration",
+    "Systolic pressure below 90 mmHg at rest",
+    "Mean arterial pressure below 65 mmHg",
+    "A difference of more than 10 mmHg between arms"
+   ],
+   "a": 0,
+   "e": "Pulsus paradoxus is an exaggerated inspiratory drop in systolic blood pressure greater than 10 mmHg. It is not defined by a resting low pressure, mean arterial pressure, or inter-arm difference."
+  },
+  {
+   "q": "In a patient with acute left ventricular failure, when is an intravenous nitrate infusion appropriate?",
+   "o": [
+    "Only when systolic blood pressure is below 90 mmHg",
+    "Only when mean arterial pressure is below 65 mmHg",
+    "When systolic blood pressure remains adequate",
+    "Only after giving a fluid bolus",
+    "Only when pulse pressure is below 40 mmHg"
+   ],
+   "a": 2,
+   "e": "Intravenous nitrates reduce preload and afterload and are used when systolic blood pressure remains adequate. They are avoided in significant hypotension. Fluid boluses and pulse pressure are not the deciding criteria from the source."
+  },
+  {
+   "q": "Why should clinicians not rely on a normal systolic blood pressure to exclude shock?",
+   "o": [
+    "Shock always causes systolic blood pressure below 90 mmHg",
+    "Hypotension is a late manifestation of vascular decompensation",
+    "Normal systolic pressure means adequate organ perfusion",
+    "Shock is diagnosed only by pulse pressure",
+    "Systolic pressure below 100 mmHg is the earliest sign of shock"
+   ],
+   "a": 1,
+   "e": "Compensatory mechanisms can maintain systolic blood pressure early in shock, so hypotension is a late sign. A normal reading does not exclude inadequate tissue perfusion. Pulse pressure and qSOFA thresholds are not substitutes for clinical assessment."
+  },
+  {
+   "q": "A patient has fever, altered mentation, respiratory rate 24 breaths per minute, and systolic blood pressure 98 mmHg. How many qSOFA criteria are met?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Zero"
+   ],
+   "a": 1,
+   "e": "Altered mentation and systolic blood pressure 100 or less are present; respiratory rate 22 or more is also present, giving three criteria. Respiratory rate alone and blood pressure alone are not enough."
+  },
+  {
+   "q": "A patient with acute heart failure has systolic blood pressure 110 mmHg and pulmonary congestion. Which intravenous vasodilator reduces preload and afterload when systolic blood pressure remains adequate?",
+   "o": [
+    "Glyceryl trinitrate",
+    "Furosemide",
+    "Adrenaline",
+    "Atenolol",
+    "Hydralazine"
+   ],
+   "a": 0,
+   "e": "Glyceryl trinitrate reduces systemic vascular resistance and pulmonary capillary wedge pressure. Furosemide is a diuretic, adrenaline raises pressure, atenolol is oral beta blockade, hydralazine is mainly an arteriolar dilator."
+  },
+  {
+   "q": "Which finding defines pulsus paradoxus?",
+   "o": [
+    "Inspiratory fall in systolic blood pressure greater than 10 mmHg",
+    "Expiratory rise in systolic blood pressure greater than 10 mmHg",
+    "Difference between arms greater than 20 mmHg",
+    "Systolic blood pressure below 90 mmHg",
+    "Diastolic blood pressure above 110 mmHg"
+   ],
+   "a": 0,
+   "e": "Pulsus paradoxus is an exaggerated inspiratory drop in systolic blood pressure greater than 10 mmHg. It is not an arm difference, hypotension, or isolated diastolic elevation."
+  },
+  {
+   "q": "A pregnant patient at 32 weeks has blood pressure 160/110 mmHg on two occasions four hours apart, with headache and visual symptoms. What is the diagnosis?",
+   "o": [
+    "Severe pre-eclampsia",
+    "Gestational hypertension",
+    "Chronic hypertension",
+    "Eclampsia",
+    "Hypovolaemic shock"
+   ],
+   "a": 0,
+   "e": "Severe pre-eclampsia is severe hypertension in pregnancy with symptoms. Eclampsia requires seizures. Gestational hypertension lacks severe range or organ symptoms. Chronic hypertension predates pregnancy. Shock causes hypotension."
+  },
+  {
+   "q": "An adult with sepsis has systolic blood pressure 88 mmHg despite fluids. What does this indicate?",
+   "o": [
+    "Late vascular decompensation",
+    "Early compensated shock",
+    "Normal perfusion",
+    "Pulsus paradoxus",
+    "Hypertensive emergency"
+   ],
+   "a": 0,
+   "e": "Systolic blood pressure below 90 mmHg or mean arterial pressure below 65 mmHg is a late sign of vascular decompensation. A normal pressure does not exclude shock."
+  },
+  {
+   "q": "Which calculation gives pulse pressure?",
+   "o": [
+    "Systolic blood pressure minus diastolic blood pressure",
+    "Systolic blood pressure plus diastolic blood pressure",
+    "Systolic blood pressure divided by diastolic blood pressure",
+    "Mean arterial pressure minus systolic blood pressure",
+    "Diastolic blood pressure minus systolic blood pressure"
+   ],
+   "a": 0,
+   "e": "Pulse pressure equals systolic blood pressure minus diastolic blood pressure. It reflects stroke volume and arterial compliance. The other operations do not define pulse pressure."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define systolic blood pressure and state the bedside threshold that suggests hypotension in an adult.",
+   "marks": 5,
+   "answer": "Systolic blood pressure is the highest arterial pressure during ventricular systole. Hypotension is suggested when systolic blood pressure is less than 90 mmHg or mean arterial pressure is less than 65 mmHg. A normal systolic blood pressure does not exclude shock because hypotension is a late sign of vascular decompensation."
+  },
+  {
+   "q": "List three causes of a low systolic blood pressure in an acutely ill patient.",
+   "marks": 5,
+   "answer": "Hypovolaemia from bleeding or dehydration, distributive shock from sepsis or anaphylaxis, and cardiogenic shock from acute myocardial infarction or severe heart failure. Obstructive causes include massive pulmonary embolism and cardiac tamponade."
+  },
+  {
+   "q": "State the qSOFA bedside screen and explain why systolic blood pressure 100 or less is included.",
+   "marks": 5,
+   "answer": "qSOFA is positive when two or more of respiratory rate 22 or more, altered mentation, or systolic blood pressure 100 or less are present. A low systolic blood pressure suggests inadequate perfusion and identifies patients at higher risk of deterioration outside intensive care."
+  },
+  {
+   "q": "Define pulse pressure and pulsus paradoxus.",
+   "marks": 5,
+   "answer": "Pulse pressure is systolic blood pressure minus diastolic blood pressure. Pulsus paradoxus is an exaggerated inspiratory drop in systolic blood pressure of more than 10 mmHg and may occur in cardiac tamponade or severe asthma."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the measurement, interpretation, and clinical importance of systolic blood pressure in an adult patient in a low-resource hospital.",
+   "marks": 20,
+   "answer": "**Definition and normal range (4 marks)** Systolic blood pressure is the peak arterial pressure during ventricular contraction. It is expressed in millimetres of mercury and reflects cardiac output and arterial stiffness. There is no single universal normal value, but sustained elevation increases cardiovascular risk, while a systolic blood pressure less than 90 mmHg or mean arterial pressure less than 65 mmHg indicates hypotension. **Measurement technique (4 marks)** Use a correctly sized cuff placed on a bare upper arm at heart level. The patient should rest, avoid talking, and have the back and feet supported. Palpate the radial pulse, inflate above the point where the pulse disappears, then deflate slowly and record the pressure at which the pulse returns. Repeat on both arms if the first reading is abnormal and use the higher value. **Interpretation and limits (4 marks)** Systolic blood pressure is a key bedside marker of perfusion and cardiovascular risk. A normal value does not exclude shock because hypotension is a late manifestation of vascular decompensation. Trends are more informative than isolated readings, especially in sepsis, bleeding, or heart failure. **Causes of abnormality (4 marks)** Low systolic blood pressure may result from hypovolaemia, sepsis, anaphylaxis, acute myocardial infarction, heart failure, pulmonary embolism, or cardiac tamponade. Persistent elevation may result from essential hypertension, kidney disease, endocrine disorders, or medication effects. **Associated signs and investigations (4 marks)** Assess pulse, capillary refill, consciousness, urine output, and signs of fluid overload or dehydration. Measure blood pressure in both limbs, perform electrocardiography, check blood glucose, and test urine for protein when available. Chest imaging and echocardiography may identify cardiac or pulmonary causes. **Management and complications (4 marks)** Treat the underlying cause. Give fluids cautiously for hypovolaemia, use vasopressors for persistent shock, and consider intravenous nitrate infusion only when systolic blood pressure remains adequate. Complications of untreated hypotension include organ failure and cardiac arrest; complications of persistent hypertension include stroke, heart failure, kidney disease, and retinal damage."
+  }
  ],
  "related": [
-  "Mean Arterial Pressure",
-  "Pulse Pressure",
-  "Shock Types",
-  "Hypertensive Emergency",
-  "Fluid Resuscitation",
-  "Vasopressor Therapy",
-  "Sepsis Management"
+  "Mean arterial pressure",
+  "Shock",
+  "Sepsis",
+  "Hypertension",
+  "Hypotension",
+  "Pulse pressure",
+  "qSOFA",
+  "Cardiovascular examination"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-10",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

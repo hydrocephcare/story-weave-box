@@ -1,145 +1,473 @@
 {
  "medical": true,
+ "clinicalScope": "Enteric Gram-negative bacillus causing urinary, bloodstream and neonatal infections in low-resource settings",
+ "title": "Escherichia coli",
  "subject": "Microbiology & immunology",
- "summary": "Escherichia coli is a Gram‑negative rod that lives in the gut but can cause infections when it escapes its niche. Clinicians must identify the strain, its resistance pattern, and the site of infection to guide therapy.",
+ "summary": "E. coli is a common gut bacterium that can cause severe infections like urinary tract infections and neonatal sepsis when it leaves the intestines. In clinical practice, it is the most frequent cause of community-acquired urinary tract infections and a leading cause of neonatal sepsis in low-resource settings.",
  "aka": [
-  "E. coli"
+  "E. coli",
+  "Echerichia coli"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Gram-negative rod, normal gut commensal"
+  },
+  {
+   "a": "Spread",
+   "b": "Faecal-oral route, contaminated water or hands"
+  },
+  {
+   "a": "Key test",
+   "b": "Urine culture, blood culture, Gram stain"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Oral nitrofurantoin or ciprofloxacin; IV ceftriaxone for severe cases"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "E. coli is a common commensal of the intestinal tract, but pathogenic strains can cause urinary, gastrointestinal, neonatal, and bloodstream infections.",
+   "h": "Classification and overview",
+   "p": "Escherichia coli is a facultative anaerobic, Gram-negative bacillus belonging to the Enterobacteriaceae family. It is the most abundant facultative anaerobe in the human colon and a leading cause of community-acquired urinary tract infections and neonatal sepsis in low-resource hospitals.",
    "b": [
-    "Gram‑negative rod, facultative anaerobe",
-    "Encodes lipopolysaccharide (LPS) endotoxin"
-   ]
-  },
-  {
-   "h": "Features of the organism",
-   "p": "Pathogenic E. coli strains are classified by virulence factors: enterotoxins, adhesins, siderophores, and LPS. They are usually susceptible to beta‑lactams but resistance is rising.",
-   "b": [
-    "LPS triggers sepsis",
-    "Enterotoxins cause watery diarrhea"
-   ]
-  },
-  {
-   "h": "Transmission and life cycle",
-   "p": "Transmission is fecal‑oral, via contaminated food or water, or vertical from mother to infant. In the gut, the bacteria colonise the ileum and colon, then can translocate into sterile sites.",
-   "b": [
-    "Foodborne outbreaks",
-    "Maternal colonisation"
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "E. coli causes urinary tract infections (most common), neonatal sepsis/meningitis, travel‑related diarrhoea, and intra‑abdominal infections.",
-   "b": [
-    "UTI: cystitis, pyelonephritis",
-    "Neonatal sepsis: early‑onset"
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Clinical suspicion is confirmed by culture and susceptibility testing. In low‑resource settings, rapid urine dipstick and bedside microscopy can guide empiric therapy.",
-   "t": [
-    {
-     "a": "Urine culture",
-     "b": "Detects colony forming units; >10^5 CFU/mL indicates infection; guides antibiotic choice."
-    },
-    {
-     "a": "Blood culture",
-     "b": "Positive in septicemia; identifies strain and resistance."
-    },
-    {
-     "a": "Dipstick leukocyte esterase",
-     "b": "Positive suggests pyuria; supports UTI diagnosis."
-    }
-   ]
-  },
-  {
-   "h": "Treatment and control",
-   "p": "Treat the source: antibiotics based on local resistance patterns, supportive care, and source control. Avoid nephrotoxic agents in renal failure.",
-   "t": [
-    {
-     "a": "Ceftriaxone",
-     "b": "Treats most E. coli UTIs; avoids aminoglycoside toxicity."
-    },
-    {
-     "a": "Ampicillin‑sulbactam",
-     "b": "Alternative if beta‑lactam allergy; covers many Enterobacteriaceae."
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember that neonatal early‑onset sepsis is often caused by E. coli; empiric therapy must cover it. In low‑resource settings, use a single‑dose ceftriaxone if culture is unavailable.",
-   "b": [
-    "Early‑onset neonatal sepsis: E. coli 80‑85%"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other Gram‑negative rods such as Klebsiella and Pseudomonas can mimic E. coli in culture, but differ in capsule and resistance patterns.",
-   "b": [
-    "Klebsiella: polysaccharide capsule"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Low bacterial load may give false‑negative cultures; LPS can cause endotoxin shock even with few organisms.",
-   "b": [
-    "False‑negative urine culture in early UTI"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "First treat the infection, then provide supportive care. Monitor renal function, electrolytes, and signs of sepsis.",
-   "b": [
-    "Source control: catheter removal"
+    "Gram-negative rod, facultative anaerobe, Enterobacteriaceae family",
+    "Most abundant facultative anaerobe in the human colon",
+    "Leading cause of community-acquired urinary tract infections",
+    "Major cause of neonatal sepsis in low-resource settings",
+    "Common cause of nosocomial bloodstream infections in ICUs",
+    "Can exist as commensal in the gut or pathogen outside it"
    ],
    "t": [
     {
-     "a": "Renal function tests",
-     "b": "Monitor for nephrotoxicity of antibiotics."
+     "a": "Family",
+     "b": "Enterobacteriaceae, includes Klebsiella and Proteus"
     },
     {
-     "a": "CRP/ESR",
-     "b": "Track inflammation; rising levels suggest treatment failure."
+     "a": "Respiratory metabolism",
+     "b": "Facultative anaerobe, can grow with or without oxygen"
+    }
+   ]
+  },
+  {
+   "h": "Morphology and structure",
+   "p": "E. coli appears as straight, non-spore-forming rods under the microscope. It is Gram-negative with a thin peptidoglycan layer and an outer membrane containing lipopolysaccharide, which contributes to its virulence and endotoxic properties.",
+   "b": [
+    "Straight, non-spore-forming Gram-negative rods",
+    "Thin peptidoglycan layer with outer membrane",
+    "Lipopolysaccharide in outer membrane, endotoxin source",
+    "Motile with peritrichous flagella, except some strains",
+    "No capsule in most laboratory strains, some have O-antigen",
+    "Simple staining: purple with Gram stain, pink with acid-fast"
+   ],
+   "t": [
+    {
+     "a": "Gram reaction",
+     "b": "Negative, appears purple under Gram stain"
+    },
+    {
+     "a": "Motility",
+     "b": "Motile with peritrichous flagella, aids in spread"
+    }
+   ]
+  },
+  {
+   "h": "Virulence factors",
+   "p": "E. coli expresses various virulence factors that enable it to colonise the urinary tract, invade tissues, and evade host defenses. These include adhesins, toxins, and iron acquisition systems that are critical for its pathogenicity.",
+   "b": [
+    "Pili and fimbriae mediate adhesion to uroepithelial cells",
+    "Enterotoxins cause watery diarrhoea in gastrointestinal infections",
+    "Haemolysins lyse red blood cells and host cells",
+    "Iron acquisition systems (siderophores) support growth in host",
+    "Type III secretion systems inject effectors to invade cells",
+    "Capsular polysaccharide protects against phagocytosis"
+   ],
+   "t": [
+    {
+     "a": "Adhesins",
+     "b": "Pili mediate attachment to urinary tract epithelium"
+    },
+    {
+     "a": "Endotoxin",
+     "b": "Lipopolysaccharide triggers systemic inflammatory response"
+    }
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "Transmission occurs primarily via the faecal-oral route, often through contaminated water, food, or hands. In hospitals, it spreads via contaminated hands, medical devices, and surfaces. It is a leading cause of neonatal sepsis when colonised mothers pass it to newborns.",
+   "b": [
+    "Faecal-oral route is the main transmission pathway",
+    "Contaminated water and food are common sources",
+    "Person-to-person spread via contaminated hands in hospitals",
+    "Vertical transmission from colonised mother to newborn",
+    "Nosocomial spread via contaminated hands and devices",
+    "High prevalence in low-resource settings due to poor sanitation"
+   ],
+   "t": [
+    {
+     "a": "Primary route",
+     "b": "Faecal-oral, often via contaminated water or food"
+    },
+    {
+     "a": "Hospital spread",
+     "b": "Contaminated hands, medical devices, and surfaces"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Escherichia coli is a Gram-negative rod that normally lives in the intestine. It causes disease when it leaves the gut or when a diarrhoeal strain produces toxins.",
+   "b": [
+    "Ingested enterotoxigenic E coli colonises the small bowel and releases heat-labile or heat-stable enterotoxin, causing watery diarrhoea without blood.",
+    "Enteropathogenic E coli adheres to intestinal cells and causes attaching-and-effacing lesions, leading to watery diarrhoea, especially in infants.",
+    "Enteroaggregative E coli forms stacked-brick aggregates on mucosa and releases toxins, producing persistent watery diarrhoea.",
+    "Enteroinvasive E coli invades colonic epithelium, causing mucosal ulceration, fever and bloody diarrhoea resembling shigellosis.",
+    "Enterohemorrhagic E coli produces Shiga toxin that damages vascular endothelium, causing bloody diarrhoea and haemolytic uraemic syndrome.",
+    "Uropathogenic E coli uses P fimbriae to attach to urothelial cells, ascends the urethra, and triggers neutrophil influx, causing dysuria and pyuria."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Most E coli infections cause diarrhoea or urinary symptoms; invasive strains can cause dysentery or sepsis.",
+   "b": [
+    "Enterotoxigenic E coli causes profuse watery diarrhoea, abdominal cramps and vomiting, usually without fever or blood.",
+    "Enterohemorrhagic E coli begins with watery diarrhoea, then progresses to bloody diarrhoea and severe abdominal pain.",
+    "Haemolytic uraemic syndrome follows Shiga toxin infection and presents with pallor, reduced urine output and bruising.",
+    "Uncomplicated urinary tract infection causes dysuria, frequency, urgency and suprapubic tenderness without fever.",
+    "Pyelonephritis causes fever, flank pain, costovertebral angle tenderness and sometimes vomiting.",
+    "Neonatal sepsis presents with poor feeding, lethargy, temperature instability and respiratory distress."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis depends on the site: stool for diarrhoeal disease and urine or blood cultures for invasive infection.",
+   "b": [
+    "Stool culture identifies E coli; Shiga toxin testing or PCR confirms enterohemorrhagic strains.",
+    "Stool microscopy showing many white blood cells and red blood cells supports invasive or enterohemorrhagic infection.",
+    "Clean-catch midstream urine culture with significant bacterial growth confirms urinary tract infection.",
+    "Urine dipstick positive for leukocyte esterase and nitrites supports but does not prove infection.",
+    "Blood culture is positive in invasive disease or urosepsis and guides antibiotic choice.",
+    "In haemolytic uraemic syndrome, haemoglobin falls, platelet count falls, serum creatinine rises and schistocytes appear on blood film."
+   ],
+   "t": [
+    {
+     "a": "Stool culture and Shiga toxin assay",
+     "b": "Confirms diarrhoeal E coli strain and identifies toxin-producing organisms."
+    },
+    {
+     "a": "Urine culture and sensitivity",
+     "b": "Confirms urinary infection and shows which antibiotics will work."
+    },
+    {
+     "a": "Full blood count, creatinine and blood film",
+     "b": "Detects anaemia, thrombocytopenia, kidney injury and schistocytes in haemolytic uraemic syndrome."
+    }
+   ]
+  },
+  {
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Most diarrhoeal E coli illness needs oral rehydration; antibiotics are reserved for severe or invasive disease.",
+   "b": [
+    "Oral rehydration solution replaces water and salts lost in diarrhoea and prevents dehydration.",
+    "Zinc supplementation reduces duration and severity of diarrhoea in children in low-resource settings.",
+    "Antibiotics are generally avoided in enterohemorrhagic E coli because they may increase Shiga toxin release.",
+    "Ciprofloxacin is a fluoroquinolone that inhibits bacterial DNA gyrase and is used for severe travellers' diarrhoea when local susceptibility permits.",
+    "Cephalosporins such as ceftriaxone inhibit cell-wall synthesis and treat invasive or urinary infections.",
+    "Carbapenems such as meropenem are reserved for extended-spectrum beta-lactamase-producing E coli when susceptibility testing supports use."
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "Escherichia coli is a Gram-negative rod that normally lives in the gut and can cause infection when it reaches other body sites. Resistance genes can spread between bacteria through plasmids, making treatment harder in low-resource hospitals.",
+   "b": [
+    "Extended-spectrum beta-lactamases destroy many penicillins and cephalosporins, leaving few oral options.",
+    "Carbapenemase-producing E. coli resists carbapenems and is often linked to healthcare exposure.",
+    "Fluoroquinolone resistance is common and may leave no reliable oral drug.",
+    "Trimethoprim-sulfamethoxazole resistance limits use for urinary tract infection.",
+    "Colistin resistance signals near-total drug resistance and high mortality risk.",
+    "Always check local antibiograms before choosing empiric therapy."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention stops E. coli entering sterile sites, limits spread between patients, and reduces severe outcomes. No vaccine is currently available for routine use.",
+   "b": [
+    "Primary: hand hygiene, safe water, food hygiene, and toilet sanitation reduce faecal-oral spread.",
+    "Secondary: early culture and rapid isolation of resistant strains prevent outbreaks.",
+    "Tertiary: prompt treatment and follow-up prevent sepsis, kidney failure, and death.",
+    "Vaccination: no licensed E. coli vaccine for general clinical use.",
+    "Screening: test contacts in outbreaks and high-risk newborns when indicated.",
+    "Public health: report clusters, monitor antibiotic resistance, and improve hospital cleaning."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Infection can remain local or spread to blood and organs, especially in neonates and older adults. Some strains damage the kidney and blood vessels.",
+   "b": [
+    "Urosepsis causes fever, low blood pressure, and organ failure from urinary infection.",
+    "Meningitis in neonates presents with poor feeding, fever, seizures, or a bulging fontanelle.",
+    "Enterohemorrhagic strains can cause bloody diarrhoea followed by kidney failure.",
+    "Septic shock requires urgent fluids, oxygen, and escalation to senior care.",
+    "Recurrent urinary infection may damage the kidneys over time.",
+    "Death is more likely with delayed treatment or extensive resistance."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about urinary symptoms, diarrhoea, newborn illness, recent antibiotics, and hospital exposure. Examine for fever, dehydration, abdominal tenderness, meningism, and shock.",
+   "b": [
+    "Send urine, blood, stool, or cerebrospinal fluid for culture before antibiotics when possible.",
+    "Use local antibiograms to guide empiric choice until sensitivities return.",
+    "Look for signs of shock such as fast pulse, low blood pressure, and poor perfusion.",
+    "Check neonates for temperature instability, lethargy, and poor feeding.",
+    "Explain isolation and hand hygiene clearly to patients and relatives.",
+    "Escalate early if the patient deteriorates or resists first-line therapy."
+   ],
+   "t": [
+    {
+     "a": "Urine culture",
+     "b": "Confirms urinary infection and guides antibiotic choice."
+    },
+    {
+     "a": "Blood culture",
+     "b": "Detects bacteraemia and identifies the resistant strain."
+    },
+    {
+     "a": "Stool culture",
+     "b": "Identifies enteropathogenic or enterohemorrhagic E. coli."
+    },
+    {
+     "a": "CSF analysis and culture",
+     "b": "Confirms neonatal meningitis and its causative organism."
     }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe abdominal pain with fever, signs of peritonitis, persistent high fever after 48 hours of antibiotics, sudden worsening of mental status, or shock"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can E. coli cause food poisoning?",
-   "a": "Yes, enterotoxigenic strains produce heat‑labile or heat‑stable toxins that cause watery diarrhoea."
+   "q": "What is Escherichia coli?",
+   "a": "A Gram-negative rod that normally lives in the human gut and can cause infection when it enters sterile sites."
   },
   {
-   "q": "Is E. coli always harmful?",
-   "a": "Most strains are harmless commensals; only specific virulence factors make them pathogenic."
+   "q": "Which infections does Escherichia coli commonly cause?",
+   "a": "Urinary tract infection, neonatal sepsis and meningitis, diarrhoea, intra-abdominal infection, and bloodstream infection."
   },
   {
-   "q": "What is the best empiric antibiotic for neonatal sepsis?",
-   "a": "Ceftriaxone or ampicillin‑sulbactam, covering E. coli and group B streptococcus."
+   "q": "Why is strain and resistance testing important?",
+   "a": "Different strains cause different disease, and resistance guides safe antibiotic choice."
   }
  ],
  "exam": [
-  "Explain why early‑onset neonatal sepsis is most often caused by E. coli and how you would empirically treat it.",
-  "Describe the diagnostic criteria for a urinary tract infection caused by E. coli and the significance of colony count thresholds.",
-  "Outline the steps you would take if a patient with suspected E. coli sepsis has a negative blood culture but remains febrile."
+  "Describe Escherichia coli — Gram-negative rod, normal gut flora, opportunistic pathogen when it leaves the gut.",
+  "List common infections caused by Escherichia coli — urinary tract infection, neonatal sepsis and meningitis, diarrhoea, intra-abdominal sepsis, bloodstream infection.",
+  "Why identify the strain — strain determines disease pattern, such as diarrhoea versus urinary infection.",
+  "Why check resistance pattern — resistance varies and guides appropriate treatment.",
+  "How does Escherichia coli cause neonatal sepsis — acquired around birth, enters bloodstream and can reach the meninges.",
+  "What is enterohaemorrhagic Escherichia coli — strain causing bloody diarrhoea, sometimes with kidney complications.",
+  "Why avoid certain drugs in severe infection — local resistance may make them ineffective.",
+  "How is urinary tract infection distinguished from asymptomatic bacteriuria — symptoms plus significant growth on culture.",
+  "What specimen is needed for diagnosis — urine, blood, cerebrospinal fluid, or stool depending on site.",
+  "Why source control matters in intra-abdominal infection — infected material must be drained or removed.",
+  "How does Escherichia coli spread in hospital — via contaminated hands, devices, and the patient's own gut flora.",
+  "What increases risk of invasive disease — urinary catheter, recent surgery, immunosuppression, extremes of age."
+ ],
+ "mcqs": [
+  {
+   "q": "A 2-day-old newborn born at home in a rural hospital has fever, poor feeding and lethargy. Blood culture grows Escherichia coli. Which statement best describes this organism in early neonatal sepsis?",
+   "o": [
+    "It is Gram-positive coccus in chains",
+    "It is a leading cause of early neonatal sepsis and meningitis",
+    "It is transmitted mainly by respiratory droplets",
+    "It is acid-fast on Ziehl-Neelsen stain",
+    "It is a leading cause of late-onset sepsis only"
+   ],
+   "a": 1,
+   "e": "Escherichia coli is a Gram-negative rod and a leading cause of early neonatal sepsis and meningitis; it is not Gram-positive, acid-fast, droplet-spread, or exclusively late-onset."
+  },
+  {
+   "q": "A febrile woman has dysuria, frequency and suprapubic pain. Urine culture grows Escherichia coli. Which feature best supports uncomplicated lower urinary tract infection?",
+   "o": [
+    "Flank pain and costovertebral angle tenderness",
+    "Suprapubic tenderness without flank pain",
+    "Rigors and hypotension",
+    "Pyuria with nitrites only in catheter urine",
+    "Costovertebral angle tenderness with nausea"
+   ],
+   "a": 1,
+   "e": "Lower urinary tract infection causes dysuria, frequency and suprapubic pain; flank pain or costovertebral angle tenderness suggests upper tract infection, while rigors and hypotension suggest severe systemic infection."
+  },
+  {
+   "q": "A child has bloody diarrhoea after eating undercooked beef. Stool culture grows Shiga toxin-producing Escherichia coli. Which complication is most important to monitor?",
+   "o": [
+    "Otitis media",
+    "Haemolytic uraemic syndrome",
+    "Rheumatic fever",
+    "Bronchiolitis",
+    "Meningococcal meningitis"
+   ],
+   "a": 1,
+   "e": "Shiga toxin-producing Escherichia coli can cause haemolytic uraemic syndrome with anaemia, thrombocytopenia and kidney injury; the other conditions are not typical complications."
+  },
+  {
+   "q": "A patient with suspected intra-abdominal sepsis after perforated ulcer grows Escherichia coli from peritoneal fluid. Which statement about Escherichia coli in this setting is correct?",
+   "o": [
+    "It is an obligate anaerobe only",
+    "It is a Gram-negative rod from the gut that can cause infection when it enters the peritoneal cavity",
+    "It is acid-fast",
+    "It is a virus",
+    "It is a Gram-positive coccus"
+   ],
+   "a": 1,
+   "e": "Escherichia coli is a Gram-negative rod normally in the gut; perforation allows it to enter the peritoneal cavity and cause infection. It is not acid-fast, viral, or Gram-positive."
+  },
+  {
+   "q": "A urine culture from a catheterised patient grows Escherichia coli with resistance to many oral agents. Which principle guides management?",
+   "o": [
+    "Treat based only on symptoms without culture",
+    "Choose antibiotics guided by local resistance patterns and culture results",
+    "Always use the broadest available antibiotic",
+    "Never treat asymptomatic bacteriuria in catheterised patients",
+    "Repeat culture only if fever persists"
+   ],
+   "a": 1,
+   "e": "Management should use culture and susceptibility results with local resistance patterns; treatment is not based only on symptoms, and broadest antibiotics are not always indicated."
+  },
+  {
+   "q": "A newborn has seizures, bulging fontanelle and cerebrospinal fluid growing Escherichia coli. Which statement about neonatal meningitis is correct?",
+   "o": [
+    "Escherichia coli is a rare cause unrelated to Group B streptococcus",
+    "Group B streptococcus and Escherichia coli are leading causes of early neonatal sepsis and meningitis",
+    "Meningitis in neonates is usually caused by respiratory viruses only",
+    "Lumbar puncture is contraindicated in all neonates",
+    "Escherichia coli meningitis is diagnosed by throat swab"
+   ],
+   "a": 1,
+   "e": "Group B streptococcus and Escherichia coli are leading causes of early neonatal sepsis and meningitis; diagnosis uses cerebrospinal fluid culture, not throat swab, and lumbar puncture is not contraindicated in all neonates."
+  },
+  {
+   "q": "A 2-day-old newborn in a low-resource nursery has poor feeding, lethargy, fever and respiratory distress. Blood culture grows Escherichia coli. Which organism group is a leading cause of early neonatal sepsis alongside Escherichia coli?",
+   "o": [
+    "Group B streptococcus",
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa",
+    "Candida albicans",
+    "Listeria monocytogenes"
+   ],
+   "a": 0,
+   "e": "Group B streptococcus and Escherichia coli are leading causes of early neonatal sepsis. Staphylococcus aureus, Pseudomonas and Candida are more typical of late-onset sepsis. Listeria is less common."
+  },
+  {
+   "q": "A 24-year-old woman has dysuria, frequency and suprapubic pain with no fever or flank pain. Urine culture grows Escherichia coli. Which is the most likely clinical entity?",
+   "o": [
+    "Uncomplicated cystitis",
+    "Pyelonephritis",
+    "Asymptomatic bacteriuria",
+    "Urethritis",
+    "Prostatitis"
+   ],
+   "a": 0,
+   "e": "Lower urinary tract symptoms without fever or flank pain indicate uncomplicated cystitis. Escherichia coli is the most common cause. Pyelonephritis causes fever and flank pain."
+  },
+  {
+   "q": "A child with bloody diarrhoea after eating undercooked beef develops pallor, oliguria and bruising. Stool culture grows enterohaemorrhagic Escherichia coli. Which complication is suggested?",
+   "o": [
+    "Haemolytic uraemic syndrome",
+    "Intussusception",
+    "Toxic megacolon",
+    "Appendicitis",
+    "Dehydration only"
+   ],
+   "a": 0,
+   "e": "Enterohaemorrhagic Escherichia coli can cause haemolytic uraemic syndrome with anaemia, thrombocytopenia and kidney injury. The other options do not match this triad."
+  },
+  {
+   "q": "A 68-year-old man has fever, rigors, flank pain and costovertebral angle tenderness. Urine culture grows Escherichia coli resistant to first-line oral agents. Which infection is most likely?",
+   "o": [
+    "Acute pyelonephritis",
+    "Uncomplicated cystitis",
+    "Prostatitis",
+    "Urethritis",
+    "Asymptomatic bacteriuria"
+   ],
+   "a": 0,
+   "e": "Fever, rigors, flank pain and costovertebral angle tenderness indicate acute pyelonephritis. Cystitis lacks systemic features and flank tenderness."
+  },
+  {
+   "q": "A patient undergoing colorectal surgery develops fever and purulent peritoneal fluid. Culture grows Escherichia coli. What is the likely source?",
+   "o": [
+    "Enteric gram-negative flora from the bowel",
+    "Skin flora",
+    "Urinary tract",
+    "Respiratory tract",
+    "Catheter insertion site"
+   ],
+   "a": 0,
+   "e": "Escherichia coli is an enteric gram-negative organism from the gut and can contaminate the peritoneal field during gastrointestinal surgery."
+  },
+  {
+   "q": "A 30-year-old pregnant woman has asymptomatic bacteriuria with Escherichia coli on routine urine culture. Why should it be treated?",
+   "o": [
+    "To reduce risk of pyelonephritis and preterm labour",
+    "Because it always causes cystitis",
+    "To prevent neonatal meningitis",
+    "To prevent surgical wound infection",
+    "It does not require treatment"
+   ],
+   "a": 0,
+   "e": "Asymptomatic bacteriuria in pregnancy can progress to pyelonephritis and is associated with preterm labour, so treatment is indicated."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the key microbiological features of Escherichia coli relevant to clinical infection.",
+   "marks": 5,
+   "answer": "Escherichia coli is a Gram-negative, facultatively anaerobic, non-spore-forming rod. It is a normal commensal of the human large intestine. It can cause infection when it leaves the gut and enters sterile sites. Some strains produce toxins or adhesins that increase virulence. Identification depends on culture and antimicrobial susceptibility testing."
+  },
+  {
+   "q": "List four clinical syndromes caused by Escherichia coli and one typical source for each.",
+   "marks": 5,
+   "answer": "Urinary tract infection from ascending spread from the perineum. Neonatal sepsis or meningitis from vertical transmission during birth. Gastroenteritis from ingestion of contaminated food or water. Intra-abdominal sepsis from bowel perforation or anastomotic leak. Bacteraemia from any of these sources."
+  },
+  {
+   "q": "Outline the initial management of a patient with suspected Escherichia coli bacteraemia in a low-resource setting.",
+   "marks": 5,
+   "answer": "Obtain blood cultures before starting antibiotics if this does not delay treatment. Start broad-spectrum intravenous empiric therapy covering Gram-negative bacilli. Review therapy when culture and susceptibility results are available. Give intravenous fluids and oxygen as needed. Monitor urine output, blood pressure and mental status."
+  },
+  {
+   "q": "Explain how Escherichia coli causes travellers' diarrhoea and how it is managed.",
+   "marks": 5,
+   "answer": "Enterotoxigenic strains colonise the small intestine and produce toxins that increase fluid secretion. Infection follows ingestion of contaminated food or water. Patients develop watery diarrhoea without blood or fever. Management is oral rehydration and continued feeding. Antibiotics are reserved for severe or persistent disease."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss Escherichia coli urinary tract infection: causes, pathogenesis, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Escherichia coli is the most common cause of community-acquired and hospital-acquired urinary tract infection. It usually ascends from the perineum into the bladder. Risk factors include female sex, urinary catheterisation, urinary obstruction, diabetes and recent instrumentation. Hospital-acquired infection may follow catheter use or urological procedures. **Mechanism (4 marks)** Escherichia coli uses fimbriae to attach to urothelial cells and resists urinary flow. It can invade bladder epithelium and form intracellular communities. In pyelonephritis, bacteria ascend from the bladder to the kidney through the ureters, causing parenchymal inflammation. **Features (4 marks)** Cystitis causes dysuria, frequency, urgency and suprapubic discomfort. Pyelonephritis causes fever, flank pain, costovertebral angle tenderness and sometimes vomiting. Severe infection may cause hypotension or confusion, particularly in older patients. **Investigations (4 marks)** Perform urinalysis and urine culture. Significant bacteriuria supports infection. Dipstick leukocyte esterase and nitrite may be positive. In pyelonephritis or sepsis, send blood cultures and measure creatinine and urea. Imaging is not routine unless obstruction or recurrent infection is suspected. **Management (4 marks)** Treat uncomplicated cystitis with a short course of an appropriate oral antibiotic guided by local susceptibility patterns. Treat pyelonephritis with a longer course, often intravenous initially. Encourage oral fluids. Review antibiotics when culture results are available. Remove or change indwelling catheters if present. **Complications (4 marks)** Complications include recurrent infection, pyonephrosis, renal abscess and sepsis. Repeated pyelonephritis may cause renal scarring. In pregnancy, infection increases the risk of preterm labour and low birth weight. Septicaemia can progress to multi-organ failure and death."
+  }
  ],
  "related": [
   "Urinary tract infection",
   "Neonatal sepsis",
-  "Enterotoxigenic E. coli",
+  "Neonatal meningitis",
+  "Gastroenteritis",
+  "Intra-abdominal sepsis",
+  "Gram-negative bacteremia",
   "Antimicrobial resistance",
-  "LPS endotoxin"
+  "Sepsis"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

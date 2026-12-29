@@ -1,165 +1,438 @@
 {
  "medical": true,
+ "clinicalScope": "Cell injury in adult patients in East African and low-resource hospitals.",
+ "title": "Robbins Basic Pathology",
  "subject": "Pathology",
- "summary": "Cell injury is the loss of homeostasis and function of a cell, ranging from reversible changes to irreversible necrosis. Clinicians assess severity, cause, and organ impact to guide timely intervention.",
+ "summary": "Cell injury means a cell loses normal function because stress overwhelms its ability to adapt. It may be reversible, such as cell swelling, or irreversible, such as necrosis with membrane breakdown.",
  "aka": [
   "Cellular injury",
   "Cellular damage"
  ],
+ "glance": [
+  {
+   "a": "Definition",
+   "b": "Loss of cell homeostasis and function from stress."
+  },
+  {
+   "a": "Types",
+   "b": "Reversible injury and irreversible necrosis."
+  },
+  {
+   "a": "Causes",
+   "b": "Hypoxia, toxins, immune complexes, and infection."
+  },
+  {
+   "a": "Key result",
+   "b": "Organ dysfunction from inflammation and cell death."
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cell injury is any deviation from normal cellular function that can be reversible or irreversible. Diagnosis relies on clinical context, laboratory markers, imaging, and, when possible, histology.",
+   "h": "Definition and classification",
+   "p": "Cell injury is loss of homeostasis and function when stress exceeds adaptive capacity. It ranges from reversible changes to irreversible necrosis.",
    "b": [
-    "Reversible injury: cell swelling, early metabolic changes; irreversible injury: necrosis, loss of membrane integrity"
+    "Reversible injury: cell swelling, fatty change, and early metabolic changes with intact membrane.",
+    "Irreversible injury: severe membrane damage, organelle swelling, and nuclear changes such as pyknosis.",
+    "Necrosis: cell death with loss of membrane integrity and release of intracellular contents.",
+    "Apoptosis: programmed cell death without inflammation, unlike necrosis.",
+    "Gangrene: necrosis with putrefaction or ischaemia, often in a limb.",
+    "Classification by cause: hypoxic, toxic, immune, infectious, genetic, nutritional, and physical."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Common causes include reduced oxygen supply, toxins, immune reactions, infections, and physical agents. Low-resource settings increase exposure to hypoxia and infection.",
+   "b": [
+    "Hypoxia from severe anaemia, shock, or respiratory failure reduces ATP production.",
+    "Toxins such as carbon monoxide, alcohol, or carbon tetrachloride damage cell membranes.",
+    "Immune complexes deposit in kidney, brain, or skin and trigger inflammation.",
+    "Severe infections release bacterial toxins and cytokines that injure cells.",
+    "Physical agents include extreme heat, cold, radiation, and electric current.",
+    "Risk factors: malnutrition, advanced age, sepsis, and delayed access to care."
+   ]
+  },
+  {
+   "h": "Pathogenesis step by step",
+   "p": "Injury begins with ATP depletion and ends with membrane failure or controlled cell death. Each step can produce a measurable clinical or laboratory abnormality.",
+   "b": [
+    "Stress reduces ATP, so sodium-potassium pumps fail and sodium and water enter the cell.",
+    "Cell swelling appears clinically as organ enlargement, such as a tender liver.",
+    "Mitochondrial damage raises calcium and activates enzymes that digest cell proteins.",
+    "Membrane rupture releases enzymes such as ALT and AST into the blood.",
+    "Dead cells trigger cytokines and neutrophils, causing fever, pain, and swelling.",
+    "Organ function falls as viable cell mass is lost, producing organ-specific failure."
    ],
    "t": [
     {
-     "a": "Serum lactate dehydrogenase (LDH)",
-     "b": "Elevated LDH indicates cell membrane rupture and necrosis; high levels suggest extensive tissue damage."
+     "a": "Serum ALT and AST",
+     "b": "Rise when hepatocyte membranes rupture and enzymes leak."
     },
     {
-     "a": "Serum creatine kinase (CK)",
-     "b": "CK rise points to muscle cell injury; peak timing helps estimate injury onset."
+     "a": "Serum creatinine",
+     "b": "Rises when tubular necrosis reduces glomerular filtration rate."
     },
     {
-     "a": "Imaging (e.g., ultrasound, CT)",
-     "b": "Detects organ enlargement, edema, or focal necrosis; guides biopsy decisions."
-    },
-    {
-     "a": "Biopsy",
-     "b": "Confirms necrosis vs. apoptosis; shows cell morphology and inflammatory infiltrate."
+     "a": "Urine output",
+     "b": "Falls in acute kidney injury from tubular obstruction and back-leak."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by extent of necrosis, organ dysfunction, and systemic response. Staging systems (e.g., RIFLE for kidney injury) help predict outcomes.",
+   "h": "Gross morphology",
+   "p": "Gross changes depend on the organ, duration, and type of necrosis. They range from subtle swelling to obvious tissue loss.",
    "b": [
-    "Stage 1: mild injury, reversible; Stage 3: extensive necrosis, high mortality risk"
+    "Reversible injury: pale, swollen organ with increased weight, such as fatty liver.",
+    "Coagulative necrosis: firm, pale tissue preserving outline, common in ischaemic kidney.",
+    "Liquefactive necrosis: soft, liquid centre, typical of brain ischaemia or abscess.",
+    "Caseous necrosis: soft white cheese-like material, classically in tuberculosis.",
+    "Fat necrosis: chalky white deposits from saponification, often in pancreas or breast.",
+    "Gangrene: black dry tissue in ischaemia or green moist tissue with infection."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped into toxic, ischemic, infectious, metabolic, and mechanical. In low‑resource settings, infections (malaria, TB, HIV), toxins (herbal remedies), and nutritional deficiencies are common.",
+   "h": "Microscopic morphology",
+   "p": "Cell injury is loss of normal cell function, ranging from reversible swelling to irreversible death with membrane breakdown. Necrosis triggers inflammation, while apoptosis is programmed cell death without inflammation.",
    "b": [
-    "Ischemia (e.g., shock, hypovolemia)",
-    "Toxins (e.g., snake venom, herbal preparations)",
-    "Infections (malaria, TB, HIV)",
-    "Metabolic (hypoxia, hyperthermia)",
-    "Mechanical (trauma, pressure ulcers)"
+    "Reversible injury shows cell swelling, fatty change, and intact plasma membrane under light microscopy.",
+    "Irreversible injury shows nuclear pyknosis, karyorrhexis, karyolysis, and eosinophilic cytoplasm.",
+    "Coagulative necrosis preserves cell outlines with ghost cells and intact tissue architecture.",
+    "Liquefactive necrosis digests tissue into liquid viscous mass, common in brain and abscesses.",
+    "Caseous necrosis appears cheese-like with granular amorphous debris, typical of tuberculosis.",
+    "Fat necrosis shows shadow outlines of dead fat cells with calcium soaps, often in pancreas or breast."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Presentation depends on organ involved. Common signs include pain, swelling, dysfunction, and systemic inflammation. Look for organ‑specific symptoms such as jaundice for liver injury or hematuria for kidney injury.",
+   "h": "Clinical manifestations",
+   "p": "Cell injury may cause no symptoms if mild, or organ failure when many cells die. The pattern depends on the organ affected and the speed of injury.",
    "b": [
-    "Pain and tenderness",
-    "Functional decline (e.g., oliguria)",
-    "Systemic signs (fever, tachycardia)"
+    "Hypoxic kidney injury causes acute kidney injury with reduced urine output and rising creatinine.",
+    "Myocardial ischaemia causes chest pain, sweating, and possible heart failure or arrhythmia.",
+    "Liver cell injury causes jaundice, right upper quadrant pain, and coagulopathy.",
+    "Brain cell injury causes focal weakness, speech disturbance, or reduced consciousness.",
+    "Skin injury causes blisters, ulceration, or necrosis depending on depth and cause.",
+    "Systemic inflammatory response follows widespread necrosis with fever and tachycardia."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests based on suspected organ and resource availability. When tests are unavailable, rely on clinical judgment and basic labs.",
-   "b": [
-    "CBC for anemia or infection"
-   ],
+   "h": "Investigations and diagnostic criteria",
+   "p": "Tests identify the injured organ, the cause, and whether injury is reversible or irreversible. Results guide urgent treatment and prognosis.",
    "t": [
     {
-     "a": "Serum electrolytes",
-     "b": "Detects hyperkalemia or hypocalcemia indicating cell membrane leakage."
+     "a": "Serum creatinine and urea",
+     "b": "Answers whether kidney is injured; rising creatinine with low urine output confirms acute kidney injury."
     },
     {
-     "a": "Basic metabolic panel",
-     "b": "Shows renal dysfunction or metabolic acidosis from cell injury."
+     "a": "Troponin I or T",
+     "b": "Answers whether heart muscle is injured; rising troponin indicates myocardial necrosis."
     },
     {
-     "a": "Liver enzymes (AST/ALT)",
-     "b": "Elevated levels suggest hepatocellular injury."
+     "a": "Alanine transaminase and aspartate transaminase",
+     "b": "Answers whether liver cells are injured; markedly raised enzymes indicate hepatocellular necrosis."
+    },
+    {
+     "a": "CT or MRI brain",
+     "b": "Answers whether brain tissue is injured; new hypodense or restricted diffusion area shows infarction."
+    },
+    {
+     "a": "Full blood count and C-reactive protein",
+     "b": "Answers whether inflammation follows necrosis; raised white cells and CRP support tissue death."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Red flags include rapid organ failure, uncontrolled bleeding, or systemic inflammatory response syndrome (SIRS). Complications may be shock, multi‑organ failure, or irreversible organ loss.",
+   "h": "Grading and staging",
+   "p": "Cell injury is graded by reversibility and extent, not by a tumour staging system. Higher grades imply greater organ dysfunction and mortality risk.",
    "b": [
-    "Sudden drop in urine output",
-    "Unexplained hypotension",
-    "Rapidly rising inflammatory markers"
+    "Stage 1: mild reversible injury with cell swelling and intact membrane function.",
+    "Stage 2: moderate injury with early membrane damage but potential recovery if cause removed.",
+    "Stage 3: extensive irreversible necrosis with loss of membrane integrity and organ failure.",
+    "Stage 3 carries high mortality and requires intensive organ support and treatment of cause.",
+    "Reversible stages improve with oxygen, fluids, and removal of the injurious agent.",
+    "Irreversible stages need organ replacement such as dialysis or supportive critical care."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive care. Drug choices aim to restore perfusion, limit further injury, and prevent complications.",
+   "h": "Complications and prognosis",
+   "p": "Cell injury means a cell loses normal function and control of its internal environment. It may recover if the insult stops, or progress to irreversible death and organ failure.",
    "b": [
-    "Rehydration and vasopressors for ischemia"
+    "Reversible injury shows cell swelling and fatty change; function returns when the cause is removed.",
+    "Irreversible injury shows membrane rupture, nuclear breakdown and cell death called necrosis.",
+    "Necrosis releases contents that trigger local inflammation and can damage nearby tissue.",
+    "Widespread necrosis can cause organ failure and death, especially if the cause continues.",
+    "Healing replaces dead cells with scar tissue made mainly of collagen III by fibroblasts.",
+    "Scar tissue may permanently reduce organ function, such as reduced filtration after kidney injury."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Treatment aims to remove the cause, restore oxygen and nutrient supply, and support the organ while cells recover. Early action can stop injury becoming irreversible.",
+   "b": [
+    "Restore airway, breathing and circulation and treat shock to improve tissue oxygen delivery.",
+    "Treat the underlying cause, such as infection, toxin, ischaemia or immune complex deposition.",
+    "Give oxygen and intravenous fluids when indicated, guided by clinical examination and available monitoring.",
+    "Use antioxidants such as glutathione peroxidase support conceptually; no specific drug reverses established necrosis.",
+    "Support failing organs, for example dialysis for severe acute kidney injury from tubular necrosis.",
+    "Monitor urine output, consciousness, electrolytes and organ function to detect progression early."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "Gross and microscopic changes reflect whether injury is reversible or irreversible and which mechanism predominates. Immune complex deposition can injure kidney, brain and skin.",
+   "b": [
+    "Reversible injury appears as pale, swollen cells with clear nuclei under the microscope.",
+    "Irreversible injury shows eosinophilic cytoplasm, nuclear fragmentation and loss of cell membrane integrity.",
+    "Coagulative necrosis preserves tissue outline and is common in ischaemia of solid organs.",
+    "Liquefactive necrosis turns tissue into liquid and is typical of brain ischaemia or abscess.",
+    "Immune complexes deposit in vessel walls and activate complement, causing inflammation and tissue damage.",
+    "Severe hypoperfusion injures renal tubular cells, causing back-leak of filtrate, tubular obstruction and reduced glomerular filtration rate."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about the onset, duration, toxins, drugs, infections and underlying diseases that may injure cells. Examine for signs of organ failure and shock.",
+   "b": [
+    "Identify the likely cause from history, exposure and timing of symptoms.",
+    "Examine pulse, blood pressure, consciousness, breathing and urine output to gauge severity.",
+    "Distinguish reversible from irreversible injury by clinical course and organ function tests.",
+    "Request blood glucose, electrolytes, kidney and liver tests, full blood count and urinalysis.",
+    "Use urine output and creatinine trends to stage acute kidney injury from tubular cell injury.",
+    "Escalate early when organ failure, shock or worsening consciousness is present."
    ],
    "t": [
     {
-     "a": "Antimalarial therapy",
-     "b": "Treats malaria‑induced cell injury; delays prevent organ failure."
+     "a": "Blood glucose",
+     "b": "Confirms hypoglycaemia as a reversible cause of cell injury and altered consciousness."
     },
     {
-     "a": "Antibiotics",
-     "b": "Address bacterial infections causing sepsis and secondary necrosis."
+     "a": "Electrolytes and creatinine",
+     "b": "Shows kidney dysfunction; rising creatinine and falling urine output indicate acute kidney injury."
     },
     {
-     "a": "Antivenom",
-     "b": "Neutralizes snake venom toxins; early administration reduces cell death."
-    },
-    {
-     "a": "Dialysis",
-     "b": "Supports kidney function when acute tubular necrosis occurs."
+     "a": "Urinalysis",
+     "b": "Detects casts, protein or blood suggesting glomerular or tubular injury from immune complexes or ischaemia."
     }
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Monitor organ function, repeat labs, and adjust therapy. Prevention focuses on early recognition, infection control, and safe use of herbal medicines.",
-   "b": [
-    "Serial creatinine checks for kidney recovery"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Cell injury is distinct from apoptosis (programmed cell death) and from reversible cellular stress without necrosis.",
-   "b": [
-    "Apoptosis: caspase‑mediated, no inflammation"
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe hypotension, oliguria, sudden loss of consciousness, or signs of multi‑organ failure"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "What is the difference between reversible and irreversible cell injury?",
-   "a": "Reversible injury involves functional changes that can return to normal if the insult is removed; irreversible injury leads to necrosis and permanent loss of cell function."
+   "q": "What is the primary mechanism of cell injury in acute tubular necrosis?",
+   "a": "Ischemia or nephrotoxins cause tubular epithelial cell death, loss of membrane integrity, and sloughing into lumen."
   },
   {
-   "q": "Can cell injury be diagnosed without a biopsy?",
-   "a": "Yes, clinical signs, basic labs, and imaging often provide sufficient evidence, especially in resource‑limited settings."
+   "q": "How does the glutathione peroxidase system protect cells?",
+   "a": "It reduces hydrogen peroxide to water, limiting oxidative damage from free radicals."
   },
   {
-   "q": "Why is lactate dehydrogenase a useful marker?",
-   "a": "LDH is released when cell membranes rupture, making it a sensitive indicator of necrosis across many tissues."
+   "q": "What is the hallmark of irreversible cell injury?",
+   "a": "Loss of plasma membrane integrity, cell swelling, and necrosis."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of ischemic cell injury and its clinical consequences.",
-  "Describe how you would differentiate reversible from irreversible cell injury in a patient with acute liver failure.",
-  "Outline the first‑line management steps for a patient with suspected snake‑bite induced cell injury in a low‑resource setting."
+  "What is the first step in managing a patient with suspected acute tubular necrosis? — Ensure adequate perfusion, remove nephrotoxins, and monitor urine output.",
+  "How does ischemia lead to tubular epithelial cell necrosis? — Hypoxia impairs ATP production, disrupting ion pumps, causing cell swelling and membrane rupture.",
+  "What distinguishes reversible from irreversible cell injury? — Reversible: cell swelling, early metabolic changes; irreversible: loss of membrane integrity and necrosis.",
+  "Why is the glutathione peroxidase system important in low-resource settings? — It scavenges free radicals, reducing oxidative stress when antioxidant therapy is limited.",
+  "What is the significance of back‑leak of filtrate in AKI? — It causes tubular obstruction, further reducing GFR and worsening kidney injury.",
+  "Which organ is most vulnerable to immune complex deposition leading to cell injury? — The kidney, especially glomeruli and tubules.",
+  "How does hypoperfusion contribute to tubular obstruction? — Necrotic debris blocks tubules, impeding filtrate flow.",
+  "What is the role of collagen III in granulation tissue? — It provides a scaffold for fibroblasts during early wound repair after cell injury.",
+  "Why is early detection of cell injury critical in low‑resource hospitals? — It allows timely interventions to prevent irreversible damage and reduce mortality.",
+  "What laboratory finding suggests severe tubular injury? — Elevated serum creatinine and oliguria with low GFR."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with severe diarrhoea develops oliguria. Which mechanism best explains acute kidney injury from severe hypoperfusion?",
+   "o": [
+    "Immune complex deposition in glomeruli",
+    "Tubular epithelial cell necrosis causing back-leak and obstruction",
+    "Primary glomerular immune complex disease",
+    "Direct tubular toxin effect",
+    "Increased glomerular filtration rate"
+   ],
+   "a": 1,
+   "e": "Severe hypoperfusion causes tubular epithelial necrosis, loss of integrity, back-leak of filtrate, tubular obstruction by debris, and reduced GFR. Immune complex deposition is a different mechanism."
+  },
+  {
+   "q": "Which finding indicates irreversible cell injury rather than reversible injury?",
+   "o": [
+    "Cell swelling",
+    "Loss of plasma membrane integrity",
+    "Early metabolic change",
+    "Reduced ATP production",
+    "Mild fatty change"
+   ],
+   "a": 1,
+   "e": "Loss of membrane integrity marks necrosis and irreversible injury. Cell swelling and early metabolic changes may be reversible."
+  },
+  {
+   "q": "A patient with systemic immune complex deposition has kidney, brain, and skin injury. What is the primary mechanism?",
+   "o": [
+    "Formation and deposition of immune complexes in organs",
+    "Direct free radical injury only",
+    "Isolated tubular epithelial necrosis",
+    "Granulation tissue formation",
+    "Primary apoptosis"
+   ],
+   "a": 0,
+   "e": "Immune complexes form and deposit in kidney, brain, and skin, causing cell injury and tissue damage. The other options describe different processes."
+  },
+  {
+   "q": "Which antioxidant system helps break down free radicals generated during cell injury?",
+   "o": [
+    "Glutathione peroxidase system",
+    "Renin-angiotensin system",
+    "Immune complex system",
+    "Granulation tissue system",
+    "Coagulation cascade"
+   ],
+   "a": 0,
+   "e": "Glutathione peroxidase breaks down free radicals. The other systems are not primarily antioxidant defences."
+  },
+  {
+   "q": "Which cell type mainly produces collagen III in granulation tissue after cell injury?",
+   "o": [
+    "Fibroblasts",
+    "Neutrophils",
+    "Endothelial cells",
+    "Podocytes",
+    "Hepatocytes"
+   ],
+   "a": 0,
+   "e": "Fibroblasts produce collagen III during repair. The other cells are not the main source."
+  },
+  {
+   "q": "Which feature best supports necrosis rather than apoptosis?",
+   "o": [
+    "Cell shrinkage with intact membrane",
+    "Cell swelling with membrane rupture and inflammation",
+    "No inflammatory response",
+    "Programmed cell death",
+    "Formation of apoptotic bodies"
+   ],
+   "a": 1,
+   "e": "Necrosis causes cell swelling, membrane rupture, and inflammation. Apoptosis causes shrinkage, intact membrane, apoptotic bodies, and little inflammation."
+  },
+  {
+   "q": "A patient has acute kidney injury after severe diarrhoea and hypotension. Which mechanism best explains reduced glomerular filtration rate in ischaemic acute tubular necrosis?",
+   "o": [
+    "Back-leak of filtrate and tubular obstruction by debris",
+    "Immune complex deposition in glomeruli",
+    "Primary glomerular immune complex injury",
+    "Increased renal blood flow from vasodilation",
+    "Direct tubular regeneration without obstruction"
+   ],
+   "a": 0,
+   "e": "Ischaemia causes tubular epithelial necrosis, loss of integrity, back-leak of filtrate, and tubular obstruction by debris, reducing GFR. Immune complex deposition is not the primary mechanism in hypoperfusion injury."
+  },
+  {
+   "q": "Which feature indicates irreversible cell injury rather than reversible injury?",
+   "o": [
+    "Loss of plasma membrane integrity",
+    "Cell swelling",
+    "Early metabolic changes",
+    "Mild mitochondrial swelling",
+    "Reversible ATP depletion"
+   ],
+   "a": 0,
+   "e": "Loss of plasma membrane integrity marks irreversible injury and necrosis. Cell swelling and early metabolic changes are reversible."
+  },
+  {
+   "q": "A patient with systemic lupus erythematosus develops kidney injury. Which mechanism primarily causes cell injury in this setting?",
+   "o": [
+    "Formation and deposition of immune complexes in organs such as the kidney",
+    "Direct tubular obstruction by calcium crystals",
+    "Primary mitochondrial DNA mutation",
+    "Isolated glutathione peroxidase deficiency",
+    "Pure vasoconstriction without immune deposition"
+   ],
+   "a": 0,
+   "e": "Immune complexes form and deposit in organs including kidney, brain, and skin, causing cell injury and tissue damage. The other options are not the primary lupus mechanism."
+  },
+  {
+   "q": "Which antioxidant enzyme system helps break down free radicals generated during cell injury?",
+   "o": [
+    "Glutathione peroxidase system",
+    "Creatine kinase system",
+    "Lactate dehydrogenase system",
+    "Alkaline phosphatase system",
+    "Amylase system"
+   ],
+   "a": 0,
+   "e": "Glutathione peroxidase breaks down free radicals produced by cell injury. The other enzymes are not primary antioxidant systems for this role."
+  },
+  {
+   "q": "Which tissue is composed mainly of collagen III produced by fibroblasts during repair after cell injury?",
+   "o": [
+    "Granulation tissue",
+    "Dense regular tendon tissue",
+    "Hyaline cartilage",
+    "Compact bone",
+    "Stratified squamous epithelium"
+   ],
+   "a": 0,
+   "e": "Granulation tissue contains mainly collagen III made by fibroblasts during repair. The other tissues have different dominant composition or structure."
+  },
+  {
+   "q": "A patient has severe hypoperfusion leading to acute tubular necrosis. Which complication results from loss of tubular integrity?",
+   "o": [
+    "Back-leak of filtrate",
+    "Increased glomerular filtration rate",
+    "Tubular over-reabsorption of sodium",
+    "Immune complex deposition",
+    "Primary glomerular proliferation"
+   ],
+   "a": 0,
+   "e": "Loss of tubular integrity permits filtrate to back-leak into the interstitium, reducing effective filtration. The other options do not follow tubular necrosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define cell injury and list two reversible changes with one example of each.",
+   "marks": 5,
+   "answer": "Cell injury is loss of cellular homeostasis and function, ranging from reversible changes to irreversible necrosis. Reversible changes include cell swelling due to ion pump failure, seen in hypoxic myocardial cells, and fatty change from lipid accumulation, seen in hypoxic hepatocytes."
+  },
+  {
+   "q": "State two causes of cell injury common in East African low-resource hospitals.",
+   "marks": 5,
+   "answer": "Severe hypoxia from anaemia or sepsis, and ischaemia from hypovolaemia or shock. Toxins such as carbon monoxide or snake venom, and infections such as malaria or bacterial toxins also injure cells."
+  },
+  {
+   "q": "Describe the mechanism of necrosis and name one morphologic type.",
+   "marks": 5,
+   "answer": "Severe injury causes loss of membrane integrity, enzyme release, cell swelling and rupture with inflammation. Coagulative necrosis preserves tissue architecture and is common in ischaemic kidney or heart injury."
+  },
+  {
+   "q": "Explain how immune complexes cause cell injury in one organ.",
+   "marks": 5,
+   "answer": "Antigen-antibody complexes deposit in tissues such as the glomerular basement membrane. Complement activation attracts neutrophils, which release enzymes and reactive oxygen species, causing inflammation and tissue damage."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss cell injury under the headings: causes, mechanisms, clinical and pathologic features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Cell injury results from hypoxia, ischaemia, toxins, infections, immune reactions, physical agents and nutritional deficits. In East African low-resource hospitals common causes include severe anaemia, sepsis, malaria, dehydration, snake envenoming and drug or toxin exposure. **Mechanisms (4 marks)** Injury depletes ATP, fails ion pumps, causes cell swelling and membrane damage. Free radicals overwhelm glutathione peroxidase. Severe injury ruptures membranes, releasing enzymes and triggering inflammation; apoptosis is programmed and non-inflammatory. **Features (4 marks)** Reversible injury shows swelling and fatty change. Irreversible injury shows necrosis with loss of membrane integrity, inflammation and possible organ failure. Clinical features depend on the organ, such as reduced urine output in kidney injury. **Investigations (4 marks)** Tests include full blood count, blood smear, renal and liver function, blood gases, cultures and urine analysis. Imaging may show organ damage. Histology confirms necrosis, inflammation or deposition such as immune complexes. **Management (4 marks)** Treat the cause, restore oxygenation and perfusion, correct fluids and electrolytes, give antibiotics for sepsis and antimalarials for malaria. Avoid toxins and provide supportive care including monitoring and nutrition. **Complications (4 marks)** Necrosis causes inflammation, fibrosis, organ dysfunction and multi-organ failure. Immune complex deposition can damage kidney, brain or skin. Severe injury carries high mortality if untreated."
+  }
  ],
  "related": [
-  "Acute kidney injury",
-  "Acute liver failure",
-  "Sepsis",
-  "Hypoxic injury",
-  "Toxicology"
+  "Acute tubular necrosis",
+  "Ischemic injury",
+  "Oxidative stress",
+  "Granulation tissue",
+  "Glomerulonephritis"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

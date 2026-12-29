@@ -1,240 +1,477 @@
 {
  "medical": true,
+ "clinicalScope": "Hirschsprung disease in newborns and infants in East African hospitals",
  "title": "Hirschsprung Disease",
  "subject": "Surgery",
- "summary": "A congenital absence of enteric ganglion cells causing functional obstruction of the distal colon. Presents early with failure to pass meconium and abdominal distension, requiring prompt diagnosis and surgical resection.",
+ "summary": "A newborn cannot pass stool because nerve cells are missing from the end of the bowel. This causes a blockage that can become dangerous. Hirschsprung disease means congenital absence of ganglion cells in the distal bowel, leading to failure of relaxation and functional obstruction.",
  "aka": [
-  "Congenital Aganglionic Megacolon"
+  "Congenital aganglionic megacolon",
+  "Congenital intestinal aganglionosis"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "Mostly sporadic; familial cases occur"
+  },
+  {
+   "a": "Defect",
+   "b": "Absent ganglion cells in Meissner and Auerbach plexuses"
+  },
+  {
+   "a": "Main risk",
+   "b": "Hirschsprung-associated enterocolitis"
+  },
+  {
+   "a": "Care",
+   "b": "Surgical pull-through after stabilisation"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hirschsprung disease (HD) is a congenital aganglionosis of the submucosal and myenteric plexuses, usually involving the rectum and extending proximally. Diagnosis is confirmed by rectal biopsy showing absence of ganglion cells and a positive acetylcholinesterase stain.",
+   "h": "Definition and classification",
+   "p": "Hirschsprung disease is a congenital condition in which ganglion cells are missing from the wall of the distal bowel. The affected segment cannot relax, causing a functional obstruction.",
    "b": [
-    "Incidence ~1/5000 live births",
-    "Male:female 4:1",
-    "Often associated with Down syndrome (30%)"
+    "Congenital absence of ganglion cells in Meissner and Auerbach plexuses of the distal bowel.",
+    "Classic type affects the rectum and sigmoid colon; long-segment disease can involve more of the colon.",
+    "Short-segment disease is limited to the rectosigmoid region.",
+    "Total colonic aganglionosis involves the entire colon and sometimes the small intestine.",
+    "Classified by the length of aganglionic bowel: short segment, long segment, or total colonic.",
+    "Associated with Down syndrome and other congenital anomalies in some cases."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Hirschsprung disease occurs in newborns and young infants, more often in males. It is present from birth and is not transmitted from person to person.",
+   "b": [
+    "Occurs in approximately 1 in 5000 live births.",
+    "More common in males than females.",
+    "Tends to be more severe when it occurs in females.",
+    "Siblings of an affected child have an increased risk.",
+    "Seen in East African and low-resource hospitals as a neonatal surgical emergency.",
+    "No person-to-person spread; it is a developmental disorder."
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The aganglionic segment usually starts at the internal anal sphincter and extends proximally for a variable length. Normal bowel proximal to the dilated segment contains ganglion cells.",
+   "b": [
+    "Aganglionosis begins at the internal anal sphincter and extends proximally.",
+    "The proximal dilated bowel has normal ganglion cells and is hypertrophied.",
+    "The distal narrow segment lacks ganglion cells in both Meissner and Auerbach plexuses.",
+    "Key landmark is the transition zone between narrow aganglionic and dilated ganglionic bowel.",
+    "Blood supply comes from the superior and inferior mesenteric arteries via marginal arteries.",
+    "Pelvic autonomic nerves run near the rectum and must be preserved during pull-through surgery."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The disease results from failure of neural crest cells to migrate into the distal bowel during fetal development. Most cases occur without a family history.",
+   "b": [
+    "Failure of neural crest cell migration into the bowel wall during embryogenesis.",
+    "Absence of ganglion cells prevents coordinated peristalsis and relaxation.",
+    "Most cases are sporadic with no identifiable family history.",
+    "Family history increases risk, especially in siblings of affected children.",
+    "Associated with Down syndrome and other congenital anomalies.",
+    "No known maternal infection or medication cause has been established."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Neural crest cells fail to migrate into the distal bowel during fetal development, leaving ganglion cells absent from Meissner and Auerbach plexuses. The affected segment cannot relax, causing functional obstruction proximal to it.",
+   "b": [
+    "Neural crest cells fail to migrate into the distal bowel during fetal development.",
+    "Ganglion cells are absent from Meissner and Auerbach plexuses in the affected segment.",
+    "The aganglionic segment cannot relax, producing continuous tonic contraction.",
+    "Proximal bowel dilates because contents cannot pass the narrowed segment.",
+    "Stool accumulates proximally, causing abdominal distension and delayed meconium passage.",
+    "Enterocolitis may develop from stasis and bacterial overgrowth in the dilated bowel."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The rectum and distal colon lack intrinsic ganglion cells, while proximal bowel is usually normal. The transition zone shows hypertrophied nerve trunks and dilated, thick-walled proximal bowel.",
+   "b": [
+    "Affected rectum and sigmoid colon appear narrow and empty on gross inspection.",
+    "Proximal colon is dilated with thickened walls from chronic obstruction.",
+    "Microscopy shows absent ganglion cells in Meissner and Auerbach plexuses.",
+    "Acetylcholinesterase staining is increased in the aganglionic mucosa and submucosa.",
+    "Hypertrophied nerve bundles are visible in the submucosa at the transition zone.",
+    "Serosa and muscle layers are otherwise structurally normal."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most infants present in the newborn period with failure to pass meconium and progressive abdominal distension. Older children may present with chronic constipation, poor growth, or life-threatening enterocolitis.",
+   "b": [
+    "Failure to pass meconium within 24 to 48 hours after birth in most affected neonates.",
+    "Progressive abdominal distension with visible bowel loops in the newborn.",
+    "Bilious vomiting indicates high or complete intestinal obstruction.",
+    "Explosive passage of stool and gas follows rectal examination or suppository.",
+    "Chronic constipation from infancy with ribbon-like stools in older children.",
+    "Hirschsprung-associated enterocolitis causes fever, explosive diarrhoea, distension and shock."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about meconium passage, stool pattern, vomiting, feeding and family history. Examine for distension, visible peristalsis, palpable faecal masses and an empty rectum.",
+   "b": [
+    "Birth history: delayed meconium passage beyond 24 to 48 hours is a key clue.",
+    "Feeding history: poor feeding and vomiting suggest obstruction and dehydration.",
+    "Stool history: chronic constipation from infancy or explosive diarrhoea in enterocolitis.",
+    "Family history: siblings of affected children have increased risk.",
+    "Abdominal examination: distension, visible peristalsis and palpable faecal masses may be felt.",
+    "Digital rectal examination: rectal vault is empty and withdrawal triggers explosive stool and gas."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Plain language: tests show whether the bowel is blocked and confirm missing nerve cells. Medical framing: Hirschsprung disease is congenital absence of ganglion cells in the myenteric and submucosal plexuses of the distal bowel, causing failure of relaxation and functional obstruction.",
+   "b": [
+    "Plain abdominal radiograph answers whether there is obstruction; dilated bowel loops and air-fluid levels support it.",
+    "Contrast enema answers where the narrow segment begins; a transition zone between dilated proximal and narrow distal bowel suggests Hirschsprung disease.",
+    "Rectal suction biopsy answers whether ganglion cells are absent; absent ganglion cells with hypertrophied nerve fibres is definitive.",
+    "Full blood count and electrolytes answer dehydration and sepsis risk; abnormal results guide resuscitation before surgery."
    ],
    "t": [
     {
-     "a": "Rectal suction biopsy",
-     "b": "Detects absence of ganglion cells; a positive result confirms HD."
-    },
-    {
-     "a": "Acetylcholinesterase staining",
-     "b": "Highlights increased enzyme activity in aganglionic segments; a positive stain supports diagnosis."
-    },
-    {
-     "a": "Plain abdominal X‑ray",
-     "b": "Shows dilated colon with transition zone; a sudden change in caliber suggests HD."
+     "a": "Abdominal radiograph",
+     "b": "Answers whether obstruction is present; dilated loops and air-fluid levels support obstruction."
     },
     {
      "a": "Contrast enema",
-     "b": "Defines transition zone and rule out other causes of obstruction."
+     "b": "Answers location of the transition zone; dilated proximal colon tapering to a narrow aganglionic distal segment supports Hirschsprung disease."
     },
     {
-     "a": "Neonatal stool passage",
-     "b": "Failure to pass meconium within 48–72 h is a key clinical clue."
+     "a": "Rectal suction biopsy",
+     "b": "Answers whether ganglion cells are absent; absent ganglion cells with hypertrophied nerve fibres confirms Hirschsprung disease."
+    },
+    {
+     "a": "Full blood count and electrolytes",
+     "b": "Answers dehydration, anaemia and electrolyte imbalance; guides resuscitation and timing of surgery."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Plain language: other newborn problems can also cause delayed stool and a swollen tummy. Medical framing: distinguish Hirschsprung disease from other causes of neonatal intestinal obstruction and constipation.",
+   "b": [
+    "Meconium ileus: thick meconium blocks the ileum, often with cystic fibrosis; contrast enema shows a microcolon and filled small bowel.",
+    "Imperforate anus: no anal opening or an abnormal opening; examination of the perineum makes the diagnosis.",
+    "Anorectal malformation: abnormal position or size of the anal opening; inspect the perineum and look for a fistula.",
+    "Neonatal sepsis: poor feeding, lethargy, temperature instability and distension; blood cultures and clinical picture guide diagnosis.",
+    "Functional constipation: passage of meconium within the first 48 hours and normal rectal biopsy distinguish it from Hirschsprung disease."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by the length of aganglionic segment and presence of enterocolitis. The Krickenbeck classification (distal, long segment, total colonic) guides surgical planning.",
+   "p": "Plain language: some babies are stable, while others develop a dangerous bowel infection. Medical framing: severity depends on presence of enterocolitis, perforation, peritonitis and degree of obstruction.",
    "b": [
-    "Distal (rectosigmoid) – most common",
-    "Long segment – extends into sigmoid/descending colon",
-    "Total colonic – involves entire colon"
+    "Uncomplicated: delayed meconium, distension and constipation without systemic illness; plan elective definitive surgery.",
+    "Hirschsprung-associated enterocolitis: fever, explosive diarrhoea, distension and lethargy; a life-threatening emergency requiring urgent treatment.",
+    "Perforation and peritonitis: severe abdominal tenderness, guarding and systemic sepsis; requires urgent laparotomy and drainage.",
+    "Short-segment disease: aganglionosis limited to the rectum and sigmoid; usually treated with pull-through surgery.",
+    "Long-segment disease: aganglionosis extends beyond the sigmoid; more complex surgery and higher risk of ongoing constipation and enterocolitis."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary cause is a failure of neural crest cell migration during embryogenesis. Genetic mutations (RET, EDNRB, EDN3) and chromosomal anomalies (trisomy 21) are common.",
+   "h": "Management, step by step",
+   "p": "Plain language: first make the baby safe, then remove the abnormal bowel section and join healthy bowel to the anus. Medical framing: resuscitation, decompression, treatment of enterocolitis and definitive surgical pull-through.",
    "b": [
-    "RET proto‑oncogene mutations – autosomal dominant",
-    "EDNRB/EDN3 – recessive",
-    "Down syndrome – 30% of cases"
-   ],
-   "t": [
-    {
-     "a": "Karyotype",
-     "b": "Detects trisomy 21 or other chromosomal abnormalities associated with HD."
-    },
-    {
-     "a": "RET mutation analysis",
-     "b": "Identifies familial risk and guides genetic counseling."
-    }
+    "Step 1: Stabilise the newborn with intravenous fluids and correct electrolyte abnormalities before any operation.",
+    "Step 2: Decompress the bowel with a rectal tube or nasogastric tube if vomiting or marked distension is present.",
+    "Step 3: Treat Hirschsprung-associated enterocolitis urgently with bowel rest, intravenous fluids and broad-spectrum antibiotics.",
+    "Step 4: Perform definitive pull-through surgery to remove the aganglionic segment and bring ganglionated bowel to the anus.",
+    "Step 5: Follow up for constipation, enterocolitis, soiling and continence; involve parents and surgical team in long-term care."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Neonates present with failure to pass meconium, abdominal distension, bilious vomiting, and sometimes bilious stool. Older children may have chronic constipation, abdominal pain, and failure to thrive.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgical pull-through removes the aganglionic segment and pulls healthy bowel down to the anus. It is indicated for all symptomatic infants after stabilisation. The procedure restores normal continence and eliminates obstruction.",
    "b": [
-    "Failure to pass meconium >48 h",
-    "Abdominal distension",
-    "Bilious vomiting",
-    "Failure to thrive"
-   ],
-   "t": [
-    {
-     "a": "Physical exam",
-     "b": "Empty rectum on digital rectal exam; a gush of stool on withdrawal is classic."
-    },
-    {
-     "a": "Growth charts",
-     "b": "Delayed weight gain indicates chronic obstruction."
-    }
+    "Indication: failure to pass meconium within 48 hours with abdominal distension",
+    "Option: laparoscopic or open pull-through depending on surgeon skill and anatomy",
+    "Step 1: intraoperative rectal biopsy confirms absence of ganglion cells",
+    "Step 2: dissection of the aganglionic segment from healthy bowel",
+    "Step 3: anastomosis of healthy distal colon to the anal canal or pull-through",
+    "Structure at risk: sphincter complex and pelvic nerves during dissection"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations focus on confirming aganglionosis and ruling out other causes of obstruction. In low‑resource settings, a plain X‑ray and contrast enema are often the first steps.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pre- and post-operative management uses bowel preparation, antibiotics for enterocolitis, and laxatives. No drugs cure the aganglionic segment; all support surgery or treat complications.",
    "b": [
-    "Plain X‑ray",
-    "Contrast enema",
-    "Rectal biopsy"
-   ],
-   "t": [
-    {
-     "a": "Plain X‑ray",
-     "b": "Shows dilated colon with transition zone; absence of gas in rectum suggests obstruction."
-    },
-    {
-     "a": "Contrast enema",
-     "b": "Defines transition zone; a sudden change in caliber supports HD."
-    },
-    {
-     "a": "Rectal biopsy",
-     "b": "Gold standard; absence of ganglion cells confirms diagnosis."
-    },
-    {
-     "a": "Acetylcholinesterase stain",
-     "b": "Positive in aganglionic segments; used when biopsy is equivocal."
-    }
+    "Bowel prep: polyethylene glycol given orally to clear stool before surgery",
+    "Antibiotics (enterocolitis): IV ampicillin and gentamicin cover gram-positive and gram-negative flora",
+    "Mechanism: ampicillin inhibits cell wall synthesis; gentamicin inhibits protein synthesis",
+    "Adverse effects: ampicillin rash, anaphylaxis; gentamicin nephrotoxicity and ototoxicity",
+    "Monitoring: renal function, audiometry, and stool output during antibiotic course",
+    "Laxatives: oral sodium phosphate or bisacodyl for post-operative constipation"
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Enterocolitis, perforation, electrolyte imbalance, and sepsis are life‑threatening complications. Early recognition and treatment are essential.",
+   "h": "Complications and red flags",
+   "p": "Enterocolitis is the most feared complication and a leading cause of mortality. Any fever, vomiting or distension in a known Hirschsprung patient requires urgent assessment.",
    "b": [
-    "Enterocolitis – fever, abdominal pain, bloody stool"
-   ],
-   "t": [
-    {
-     "a": "Temperature >38°C",
-     "b": "Suggests enterocolitis; requires urgent antibiotics and bowel rest."
-    },
-    {
-     "a": "Abdominal tenderness",
-     "b": "May indicate perforation; look for free air on X‑ray."
-    },
-    {
-     "a": "Electrolyte disturbance",
-     "b": "Hyponatremia, hypokalemia common; correct before surgery."
-    }
+    "Enterocolitis: fever, bilious vomiting, abdominal distension, and explosive diarrhoea",
+    "Red flag: failure to improve after rectal biopsy or contrast enema suggests total colonic Hirschsprung",
+    "Bleeding: rare but may occur from mucosal tears during rectal biopsy or surgery",
+    "Perforation: bowel wall rupture presenting with peritonitis and free air on X-ray",
+    "Stricture: narrowing at the anastomosis site causing recurrent obstruction",
+    "Malnutrition: weight loss and failure to thrive if surgery delayed"
    ]
   },
   {
-   "h": "Management",
-   "p": "Initial management includes bowel rest, nasogastric suction, and broad‑spectrum antibiotics for enterocolitis. Definitive treatment is surgical resection of the aganglionic segment with pull‑through anastomosis.",
+   "h": "Special groups",
+   "p": "Management differs slightly in neonates, children and those with other conditions. Timing of surgery and postoperative care must be individualised.",
    "b": [
-    "Bowel rest and NG suction"
-   ],
-   "t": [
-    {
-     "a": "Broad‑spectrum antibiotics",
-     "b": "Treat enterocolitis; avoid metronidazole if renal impairment."
-    },
-    {
-     "a": "Surgical pull‑through",
-     "b": "Resects aganglionic segment; options include Duhamel, Soave, or Swenson techniques."
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Post‑operative care includes monitoring for anastomotic leak, constipation, and enterocolitis. Long‑term follow‑up focuses on bowel function and growth.",
-   "b": [
-    "Regular stool diaries"
-   ],
-   "t": [
-    {
-     "a": "Stool frequency",
-     "b": "Normalizes to 1–3 stools/day; fewer stools suggest obstruction."
-    },
-    {
-     "a": "Growth monitoring",
-     "b": "Weight and height should catch up within 6–12 months post‑surgery."
-    }
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Functional constipation, colonic atresia, and meconium ileus can mimic HD. Distinguishing features include the transition zone on imaging and biopsy findings.",
-   "b": [
-    "Functional constipation – normal biopsy"
-   ],
-   "t": [
-    {
-     "a": "Contrast enema",
-     "b": "Absence of transition zone suggests functional constipation."
-    },
-    {
-     "a": "Rectal biopsy",
-     "b": "Presence of ganglion cells rules out HD."
-    }
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "A normal X‑ray may occur in early disease; a negative biopsy can be due to sampling error. Clinical correlation is essential.",
-   "b": [
-    "Sampling error in biopsy"
-   ],
-   "t": [
-    {
-     "a": "Biopsy depth",
-     "b": "Superficial samples may miss ganglion cells; ensure full thickness."
-    }
+    "Newborns: stabilise with rectal washouts, IV fluids and antibiotics before elective pull-through",
+    "Children: older infants may have longer aganglionic segment; pull-through may be staged",
+    "Pregnancy: no direct effect on fetus; maternal enterocolitis requires urgent treatment",
+    "Breastfeeding: continue during preoperative stabilisation; avoid opioid analgesics that reduce gut motility",
+    "Kidney disease: gentamicin dose reduction; monitor drug levels and renal function closely",
+    "HIV: no contraindication to surgery; ensure CD4 count and ART regimen are optimised"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Enterocolitis with fever >38°C",
-  "Abdominal perforation signs (free air on X‑ray)",
-  "Severe electrolyte imbalance (Na <125 mEq/L)"
+  "bilious vomiting",
+  "marked abdominal distension",
+  "fever with lethargy",
+  "explosive bloody diarrhoea",
+  "failure to pass meconium within 48 hours",
+  "signs of shock or peritonitis"
  ],
  "faq": [
   {
-   "q": "Why is Hirschsprung disease more common in males?",
-   "a": "The exact reason is unclear, but genetic and hormonal factors may influence neural crest migration differently in males."
+   "q": "What is Hirschsprung disease?",
+   "a": "Congenital absence of ganglion cells in the distal bowel wall, causing failure of relaxation and functional obstruction."
   },
   {
-   "q": "Can Hirschsprung disease be diagnosed after the first year of life?",
-   "a": "Yes, especially in short‑segment disease; chronic constipation and abdominal distension may prompt investigation later."
+   "q": "How is it diagnosed?",
+   "a": "Rectal suction biopsy showing absent ganglion cells is definitive; contrast enema may show a transition zone."
   },
   {
-   "q": "What is the role of the RET gene in Hirschsprung disease?",
-   "a": "RET mutations impair neural crest cell migration, leading to aganglionosis; they are found in about 30% of familial cases."
+   "q": "What is the definitive treatment?",
+   "a": "Surgical pull-through after stabilisation and treatment of any enterocolitis."
   }
  ],
  "exam": [
-  "What is the most specific test to confirm Hirschsprung disease? — Rectal suction biopsy showing absence of ganglion cells and positive acetylcholinesterase stain.",
-  "Which complication requires immediate surgical intervention? — Perforation with free air on abdominal X‑ray.",
-  "Why is metronidazole avoided in patients with renal impairment? — It is renally excreted and can accumulate, causing toxicity.",
-  "What is the first step in managing a neonate with suspected Hirschsprung disease? — Bowel rest, NG suction, and broad‑spectrum antibiotics for enterocolitis.",
-  "How does a contrast enema help differentiate Hirschsprung disease from functional constipation? — It shows a transition zone in HD, absent in functional constipation.",
-  "What is the most common associated chromosomal abnormality in Hirschsprung disease? — Trisomy 21 (Down syndrome)."
+  "What are the typical presenting features? — delayed meconium beyond 48 hours, abdominal distension, bilious vomiting, constipation from early life, explosive stool after rectal examination",
+  "What does the rectal examination classically show? — empty rectal vault with a gush of stool on withdrawal",
+  "Which investigation is definitive? — rectal suction biopsy demonstrating absent ganglion cells in Meissner and Auerbach plexuses",
+  "What may contrast enema show? — a transition zone between narrowed aganglionic segment and dilated proximal bowel",
+  "Why is Hirschsprung-associated enterocolitis dangerous? — can cause sepsis, perforation, peritonitis and death if not treated urgently",
+  "What initial management is needed before surgery? — bowel rest, intravenous fluids, decompression and antibiotics for enterocolitis",
+  "What is the definitive operation? — pull-through surgery to remove the aganglionic segment",
+  "What long-term problems require follow-up? — constipation, recurrent enterocolitis and faecal incontinence",
+  "What distinguishes it from ordinary neonatal constipation? — onset from birth, delayed meconium, empty rectum and transition zone on imaging",
+  "When should urgent help be sought? — bilious vomiting, marked distension, fever, bloody diarrhoea or signs of shock"
+ ],
+ "mcqs": [
+  {
+   "q": "A term newborn has not passed meconium by 48 hours of life, has abdominal distension and bilious vomiting. Digital rectal examination releases an empty rectum followed by a gush of stool. Which embryologic abnormality explains this presentation?",
+   "o": [
+    "Absence of ganglion cells in the distal bowel wall",
+    "Hypertrophy of the pyloric muscle",
+    "Malrotation with midgut volvulus",
+    "Imperforate anus",
+    "Meconium plug syndrome"
+   ],
+   "a": 0,
+   "e": "Hirschsprung disease is congenital absence of ganglion cells in Meissner and Auerbach plexuses, causing failure of relaxation and functional obstruction. Pyloric hypertrophy causes non-bilious vomiting. Malrotation causes bilious vomiting but not delayed meconium with an empty rectum. Imperforate anus is an anatomic outlet obstruction. Meconium plug does not show absent ganglion cells."
+  },
+  {
+   "q": "Which investigation is definitive for diagnosing Hirschsprung disease?",
+   "o": [
+    "Abdominal radiograph",
+    "Contrast enema showing transition zone",
+    "Rectal suction biopsy demonstrating absent ganglion cells",
+    "Full-thickness rectal biopsy",
+    "Serum electrolyte measurement"
+   ],
+   "a": 2,
+   "e": "Rectal suction biopsy showing absent ganglion cells is the definitive diagnostic test. Radiographs and contrast enema support the diagnosis but are not definitive. Full-thickness biopsy is not the standard first-line diagnostic biopsy. Electrolytes assess complications, not the diagnosis."
+  },
+  {
+   "q": "A child with known Hirschsprung disease presents with fever, abdominal distension, explosive diarrhoea and lethargy. What is the most important immediate concern?",
+   "o": [
+    "Hirschsprung-associated enterocolitis",
+    "Simple constipation",
+    "Anal fissure",
+    "Gastroenteritis from rotavirus",
+    "Intussusception"
+   ],
+   "a": 0,
+   "e": "Fever, distension and explosive diarrhoea in Hirschsprung disease suggest Hirschsprung-associated enterocolitis, a life-threatening complication requiring urgent treatment. Simple constipation does not cause fever or systemic illness. Rotavirus gastroenteritis is less likely in this context. Intussusception typically causes colicky pain and bloody stools."
+  },
+  {
+   "q": "Which feature is most characteristic of Hirschsprung disease on contrast enema?",
+   "o": [
+    "Microcolon with a transition zone",
+    "Target sign",
+    "Coffee bean sign",
+    "String sign",
+    "Thumbprinting"
+   ],
+   "a": 0,
+   "e": "Contrast enema may show a narrow aganglionic segment, a transition zone and proximal dilated bowel. Target sign is seen in intussusception. Coffee bean sign suggests volvulus. String sign is associated with Crohn disease. Thumbprinting suggests bowel wall oedema."
+  },
+  {
+   "q": "A neonate with Hirschsprung disease develops abdominal distension, vomiting and shock. Which complication is most likely?",
+   "o": [
+    "Hirschsprung-associated enterocolitis with perforation and peritonitis",
+    "Physiological jaundice",
+    "Neonatal hypoglycaemia",
+    "Urinary tract infection",
+    "Bronchiolitis"
+   ],
+   "a": 0,
+   "e": "Distension, vomiting and shock in Hirschsprung disease suggest enterocolitis with possible perforation and peritonitis. Jaundice, hypoglycaemia, urinary infection and bronchiolitis do not explain this surgical picture."
+  },
+  {
+   "q": "What is the definitive treatment for Hirschsprung disease?",
+   "o": [
+    "Surgical pull-through procedure",
+    "Permanent colostomy alone",
+    "Antibiotic therapy alone",
+    "Dietary fibre supplementation",
+    "Rectal enemas indefinitely"
+   ],
+   "a": 0,
+   "e": "Definitive treatment is surgical removal of the aganglionic segment with pull-through. Antibiotics treat enterocolitis but do not correct the aganglionosis. Colostomy may be temporary in severe cases. Fibre and enemas are not definitive."
+  },
+  {
+   "q": "A term newborn has not passed meconium by 48 hours of life, has abdominal distension and bilious vomiting. Rectal examination shows an empty rectal vault followed by explosive stool. What is the most likely diagnosis?",
+   "o": [
+    "Hirschsprung disease",
+    "Meconium ileus",
+    "Imperforate anus",
+    "Necrotising enterocolitis",
+    "Intestinal malrotation"
+   ],
+   "a": 0,
+   "e": "Delayed meconium beyond 48 hours, distension, bilious vomiting and an empty rectum with explosive stool after rectal examination fit Hirschsprung disease. Meconium ileus usually presents with meconium peritonitis or small-bowel obstruction. Imperforate anus is seen on inspection. Necrotising enterocolitis and malrotation have different presentations."
+  },
+  {
+   "q": "A baby with suspected Hirschsprung disease has fever, explosive diarrhoea and marked abdominal distension. What is the most important immediate management?",
+   "o": [
+    "Start oral laxatives",
+    "Admit for bowel rest, intravenous fluids and antibiotics",
+    "Perform a contrast enema",
+    "Give rectal enemas",
+    "Discharge with follow-up"
+   ],
+   "a": 1,
+   "e": "This suggests Hirschsprung-associated enterocolitis, a surgical emergency requiring admission, bowel rest, intravenous fluids and broad-spectrum antibiotics. Oral laxatives and rectal enemas can worsen perforation risk. Contrast enema is not the immediate priority."
+  },
+  {
+   "q": "Which investigation definitively confirms Hirschsprung disease?",
+   "o": [
+    "Abdominal radiograph",
+    "Contrast enema",
+    "Rectal suction biopsy",
+    "Full blood count",
+    "Abdominal ultrasound"
+   ],
+   "a": 2,
+   "e": "Rectal suction biopsy showing absent ganglion cells in the bowel wall is definitive. Radiographs and contrast enema may suggest a transition zone but are not confirmatory."
+  },
+  {
+   "q": "A child after pull-through surgery develops recurrent constipation and abdominal distension. What should be assessed first?",
+   "o": [
+    "Stop all feeds",
+    "Assess for Hirschsprung-associated enterocolitis",
+    "Start antibiotics without review",
+    "Repeat pull-through immediately",
+    "Insert a rectal tube routinely"
+   ],
+   "a": 1,
+   "e": "Postoperative distension and constipation may signal enterocolitis or obstruction and require urgent clinical assessment. Antibiotics are not given without review, and repeat surgery or rectal tubes are not first steps."
+  },
+  {
+   "q": "A newborn with Hirschsprung disease develops abdominal distension, vomiting and bloody stools. What complication is most likely?",
+   "o": [
+    "Enterocolitis",
+    "Intussusception",
+    "Appendicitis",
+    "Volvulus",
+    "Gastroenteritis"
+   ],
+   "a": 0,
+   "e": "Hirschsprung-associated enterocolitis presents with fever, distension, vomiting and bloody or explosive diarrhoea and can be life-threatening. The other diagnoses do not fit this context as well."
+  },
+  {
+   "q": "An infant with Hirschsprung disease is being prepared for definitive surgery. What is the definitive treatment?",
+   "o": [
+    "Long-term laxatives",
+    "Serial rectal washouts",
+    "Surgical pull-through procedure",
+    "Antibiotic therapy alone",
+    "Dietary modification"
+   ],
+   "a": 2,
+   "e": "Definitive treatment is surgical removal of the aganglionic segment with pull-through of normal bowel. Washouts are temporary decompression, not definitive."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A newborn has not passed meconium within 48 hours of birth and has abdominal distension. Name the likely diagnosis and the embryological defect.",
+   "marks": 5,
+   "answer": "Hirschsprung disease. Congenital absence of ganglion cells in the myenteric and submucosal plexuses of the distal bowel."
+  },
+  {
+   "q": "A child with Hirschsprung disease develops fever, abdominal distension and explosive diarrhoea. Name this complication and state two initial management steps.",
+   "marks": 5,
+   "answer": "Hirschsprung-associated enterocolitis. Admit, keep the child nil by mouth, pass a rectal tube for decompression, start intravenous fluids and give broad-spectrum antibiotics."
+  },
+  {
+   "q": "Which investigation is definitive for Hirschsprung disease and what does it show?",
+   "marks": 5,
+   "answer": "Rectal suction biopsy. It shows absent ganglion cells in the bowel wall, often with thickened nerve fibres."
+  },
+  {
+   "q": "A baby passes meconium at 36 hours, then develops progressive constipation and abdominal distension. What is the definitive surgical treatment?",
+   "marks": 5,
+   "answer": "Pull-through surgery, in which the aganglionic segment is removed and normal bowel is brought down to the anus."
+  },
+  {
+   "q": "List four clinical features of Hirschsprung disease.",
+   "marks": 5,
+   "answer": "Delayed passage of meconium beyond 48 hours, chronic constipation from infancy, abdominal distension, bilious vomiting, and explosive stool after rectal examination."
+  },
+  {
+   "q": "Why does the rectum feel empty on digital examination in Hirschsprung disease?",
+   "marks": 5,
+   "answer": "The aganglionic distal bowel cannot relax, so stool accumulates proximally while the examined rectum remains empty; withdrawal of the finger may release a gush of stool."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe Hirschsprung disease under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Hirschsprung disease is a congenital condition in which ganglion cells are absent from the distal bowel. It occurs more often in males and may run in families; siblings of an affected child have an increased risk. Associated conditions include Down syndrome. **Mechanism (4 marks)** The missing ganglion cells lie in the Auerbach and Meissner plexuses. Without them the affected segment cannot relax, producing a functional obstruction while proximal bowel dilates with stool and gas. **Features (4 marks)** Presentation is usually in the newborn period with failure to pass meconium within 48 hours, abdominal distension and bilious vomiting. Older infants show chronic constipation and distension. Digital rectal examination may feel empty, with explosive stool on withdrawal. **Investigations (4 marks)** An abdominal radiograph may show dilated bowel loops. A contrast enema can suggest a transition zone between narrow aganglionic bowel and dilated normal bowel. Rectal suction biopsy demonstrating absent ganglion cells is definitive. **Management (4 marks)** Stabilise the baby, decompress the bowel and correct fluid and electrolyte abnormalities. Treat enterocolitis urgently with bowel rest, intravenous fluids and antibiotics. Definitive treatment is surgical pull-through, removing the aganglionic segment and anastomosing normal bowel to the anus. **Complications (4 marks)** Hirschsprung-associated enterocolitis is life-threatening and may cause sepsis, perforation and peritonitis. Other problems include persistent constipation, faecal incontinence and long-term bowel dysfunction requiring follow-up."
+  }
  ],
  "related": [
-  "Congenital megacolon",
-  "Neonatal enterocolitis",
-  "Neural crest migration disorders",
-  "Down syndrome",
-  "Bowel obstruction in neonates"
+  "Anorectal malformation",
+  "Neonatal intestinal obstruction",
+  "Meconium ileus",
+  "Hirschsprung-associated enterocolitis",
+  "Constipation in children",
+  "Rectal suction biopsy",
+  "Pull-through surgery",
+  "Neonatal bilious vomiting"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

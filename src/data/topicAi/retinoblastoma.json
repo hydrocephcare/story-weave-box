@@ -1,191 +1,466 @@
 {
  "medical": true,
- "title": "Retinoblastoma",
+ "clinicalScope": "A malignant retinal tumour of childhood, arising from the retina, with a high hereditary component.",
+ "title": "Retinoblastoma: Pathology",
  "subject": "Pathology",
- "summary": "A malignant retinal tumour in children, usually unilateral, caused by loss of the Rb tumour suppressor. It presents with leukocoria and can metastasise if untreated.",
+ "summary": "Retinoblastoma is a malignant tumour of the retina in children, often presenting as a white pupil reflex. It is caused by the loss of the retinoblastoma tumour suppressor gene, with a significant hereditary component.",
  "aka": [
-  "Retinal tumour"
+  "Retinoblastoma tumour"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Retinal neuroblasts (inner nuclear layer)"
+  },
+  {
+   "a": "Red flag",
+   "b": "Leukocoria (white pupil reflex) in a child"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Histopathology showing rosettes and calcification"
+  },
+  {
+   "a": "Treatment",
+   "b": "Enucleation, chemotherapy, radiotherapy, or cryotherapy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Retinoblastoma is a primary intraocular malignancy of the retina, most common in children under five. Diagnosis is clinical, supported by imaging and, if possible, cytogenetics.",
+   "h": "Definition and classification",
+   "p": "Retinoblastoma is a malignant tumour of the retina that arises from the neuroblastic cells of the retina. It is the most common primary intraocular malignancy of childhood.",
    "b": [
-    "Leukocoria (white pupil)",
-    "Strabismus",
-    "Early onset (≤2 years)"
+    "It is a malignant tumour of the retina in children.",
+    "It is the most common primary intraocular malignancy of childhood.",
+    "It can be hereditary (germline mutation) or sporadic (somatic mutation).",
+    "It is classified by the Reese-Ellsworth system for prognosis.",
+    "The Reese-Ellsworth system groups tumours by size and location.",
+    "The International Classification of Intraocular Retinoblastoma (ICIR) is the modern standard."
    ],
    "t": [
     {
-     "a": "B-scan ultrasonography",
-     "b": "Detects intraocular mass, calcifications, and extraocular extension. A mass with speckled echoes suggests retinoblastoma."
+     "a": "Reese-Ellsworth Group A",
+     "b": "Small, solitary tumour <5mm, no subretinal fluid. Best prognosis."
     },
     {
-     "a": "MRI of the orbit",
-     "b": "Assesses extraocular spread and optic nerve invasion. A tumour extending beyond the globe is a red flag."
-    },
-    {
-     "a": "Fundus photography",
-     "b": "Documents tumour location and size; useful for monitoring."
-    },
-    {
-     "a": "Genetic testing (RB1 mutation)",
-     "b": "Identifies hereditary cases; informs family counselling."
+     "a": "Reese-Ellsworth Group D",
+     "b": "Large, multiple tumours or extensive subretinal fluid. Poor prognosis."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The International Intraocular Retinoblastoma Classification (IIRC) stages A–E based on tumour size, location, and extraocular spread.",
+   "h": "Epidemiology and risk factors",
+   "p": "Retinoblastoma occurs in approximately 1 in 15,000 to 20,000 live births. It has no racial or gender predilection. In East Africa, the incidence is higher than in Western countries.",
    "b": [
-    "A: Small tumour <5mm, no subretinal fluid",
-    "B: Tumour >5mm or subretinal fluid",
-    "C: Tumour >10mm or optic nerve invasion",
-    "D: Extraocular extension",
-    "E: Metastasis"
+    "The global incidence is approximately 1 in 15,000 to 20,000 live births.",
+    "There is no racial or gender predilection for the disease.",
+    "The incidence in East Africa is higher than in Western countries.",
+    "Hereditary retinoblastoma accounts for about 30-40% of all cases.",
+    "Sporadic retinoblastoma accounts for about 60-70% of all cases.",
+    "The hereditary form is often bilateral and associated with a germline mutation."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The classic two‑hit hypothesis: one germline RB1 mutation (familial) and one somatic hit (sporadic).",
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "Retinoblastoma arises from the retinal neuroblasts. The classic precursor is a dysplastic retina, and the tumour develops through the accumulation of genetic mutations.",
    "b": [
-    "Germline mutation – hereditary, 30% of cases",
-    "Somatic mutation – sporadic, 70%"
+    "The tumour arises from retinal neuroblasts (inner nuclear layer).",
+    "The precursor lesion is a dysplastic retina.",
+    "The tumour develops through the accumulation of genetic mutations.",
+    "The first hit is a germline mutation in the RB1 gene.",
+    "The second hit is a somatic mutation in the RB1 gene.",
+    "The loss of the retinoblastoma protein leads to uncontrolled cell division."
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "The molecular pathogenesis of retinoblastoma is best explained by Knudson's two-hit hypothesis. This hypothesis states that both copies of the RB1 gene must be inactivated for tumour formation.",
+   "b": [
+    "Knudson's two-hit hypothesis explains the genetic basis of retinoblastoma.",
+    "The first hit is a germline mutation, present in all cells.",
+    "The second hit is a somatic mutation, occurring in a retinal cell.",
+    "Loss of the retinoblastoma protein (Rb) leads to cell cycle deregulation.",
+    "The Rb protein normally inhibits the cell cycle at the G1/S checkpoint.",
+    "Inactivation of Rb allows uncontrolled proliferation of retinal neuroblasts."
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Retinoblastoma is a malignant tumour of the retina arising from immature retinal cells called retinoblasts. It affects the eye, usually one eye, and rarely both eyes in hereditary disease.",
+   "b": [
+    "Gross: grey-white retinal mass, often with vitreous seeding and subretinal fluid.",
+    "Microscopic: small blue cells forming Flexner-Wintersteiner rosettes around lumens.",
+    "Microscopic: Homer-Wright rosettes may also be seen.",
+    "Affected organ: retina of one or both eyes.",
+    "Bilateral disease suggests germline RB1 mutation.",
+    "Unilateral disease is more often sporadic."
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "The classic first sign is a white pupil reflex, often noticed in flash photographs. A squint may be the first noticed problem in older infants.",
+   "b": [
+    "Leukocoria: white reflex instead of red reflex on direct ophthalmoscopy.",
+    "Strabismus: eyes not aligned because vision is poor in the affected eye.",
+    "Poor vision or failure to track objects in infants.",
+    "Painless growing eye mass in advanced local disease.",
+    "Orbital proptosis and red eye when tumour spreads outside the globe.",
+    "General failure to thrive only in very late metastatic disease."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Retinoblastoma spreads within the eye first, then out of the eye, and can reach distant organs through the blood.",
+   "b": [
+    "Direct spread: invasion of choroid, sclera and orbit through the eye wall.",
+    "Direct spread: optic nerve invasion allows entry into the central nervous system.",
+    "Lymphatic spread: uncommon because the eye has limited lymphatic drainage.",
+    "Blood spread: haematogenous metastasis usually to bones, bone marrow and liver.",
+    "Usual metastatic sites: bone, bone marrow, liver and less often lung.",
+    "CNS spread via optic nerve is an important route in advanced disease."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis is mainly clinical and by examination under anaesthesia; imaging confirms extent and guides treatment.",
+   "b": [
+    "Red reflex test: absent or white reflex suggests retinoblastoma until proven otherwise.",
+    "Examination under anaesthesia: documents tumour size, number and vitreous seeding.",
+    "Ultrasound B-scan: shows a solid intraocular mass with high reflectivity.",
+    "CT orbit: calcification within the globe strongly supports retinoblastoma.",
+    "MRI orbit: better defines optic nerve and extraocular extension without radiation.",
+    "Bone marrow aspirate and biopsy: positive tumour cells confirm haematogenous spread."
    ],
    "t": [
     {
-     "a": "HIV infection",
-     "b": "Can predispose to aggressive tumour behaviour due to immunosuppression."
+     "a": "Red reflex test",
+     "b": "Answers whether the pupil reflex is abnormal; white reflex means possible retinoblastoma."
     },
     {
-     "a": "Malnutrition",
-     "b": "May delay presentation and worsen prognosis."
+     "a": "Examination under anaesthesia",
+     "b": "Answers tumour location, size and seeding; direct view guides staging."
+    },
+    {
+     "a": "Ultrasound B-scan",
+     "b": "Answers intraocular mass presence; high reflectivity supports retinoblastoma."
+    },
+    {
+     "a": "CT orbit",
+     "b": "Answers calcification; bright calcification in the eye is characteristic."
+    },
+    {
+     "a": "MRI orbit",
+     "b": "Answers optic nerve and extraocular spread; avoids radiation in children."
+    },
+    {
+     "a": "Bone marrow aspirate and biopsy",
+     "b": "Answers blood spread; tumour cells confirm metastatic disease."
     }
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children present with a white pupil, sometimes with eye misalignment. Vision loss may be subtle early on.",
+   "h": "Differential diagnosis",
+   "p": "Leukocoria in a child needs urgent eye assessment because several serious conditions can look similar. Retinoblastoma is the key malignant cause to exclude first.",
    "b": [
-    "Leukocoria",
-    "Strabismus",
-    "Pupil dilation",
-    "Delayed visual milestones"
+    "Congenital cataract causes a white reflex but the lens is opaque and the red reflex is absent bilaterally or unilaterally.",
+    "Coats disease shows telangiectatic retinal vessels and exudation without a solid retinal mass.",
+    "Persistent hyperplastic primary vitreous gives a white reflex with microphthalmia and a retrolental fibrous mass.",
+    "Toxocara endophthalmitis causes unilateral leukocoria with vitritis and a history of exposure to puppies or soil.",
+    "Retinal detachment in prematurity or trauma can mimic leukocoria but lacks a retinal tumour on ultrasound.",
+    "Ocular toxoplasmosis produces a focal retinochoroidal lesion, usually with symptoms and no white pupillary reflex."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use bedside and imaging tests that are available locally; if advanced imaging is unavailable, rely on clinical exam and ultrasound.",
-   "t": [
-    {
-     "a": "B-scan ultrasonography",
-     "b": "Detects tumour and calcification; absence of calcification may suggest other lesions."
-    },
-    {
-     "a": "Plain X‑ray orbit",
-     "b": "Shows calcifications if ultrasound unavailable."
-    },
-    {
-     "a": "CBC and liver function",
-     "b": "Baseline for chemotherapy; abnormal values may delay treatment."
-    }
+   "h": "Grading and staging",
+   "p": "The International Classification of Retinoblastoma groups eyes by tumour extent to guide eye-salvage versus enucleation. Higher groups need more intensive treatment and have worse prognosis.",
+   "b": [
+    "Group A: small tumours 3 mm or less, confined to retina, away from fovea and optic disc.",
+    "Group B: tumours larger than 3 mm or with subretinal fluid, still confined to the retina.",
+    "Group C: discrete tumour with vitreous or subretinal seeding.",
+    "Group D: diffuse vitreous or subretinal seeding, or massive tumour involving more than half the retina.",
+    "Group E: eye not salvageable due to tumour near the front, bleeding, glaucoma, or extraocular spread.",
+    "Extraocular disease means tumour has spread beyond the eye to orbit, brain, bone marrow or distant sites."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Extraocular spread, optic nerve invasion, and metastasis to bone or liver are life‑threatening.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Treatment depends on whether one or both eyes are affected and whether the tumour is confined to the eye. The goal is cure, then vision preservation where safe.",
    "b": [
-    "Rapid tumour growth",
-    "Painful eye",
-    "Loss of vision",
-    "Systemic symptoms (fever, weight loss)"
+    "Enucleation is standard for unilateral Group E disease or when the eye is blind and painful.",
+    "Systemic chemotherapy is used for bilateral disease, to shrink tumours before focal therapy, or for extraocular spread.",
+    "Intravenous carboplatin, etoposide and vincristine are common systemic agents; periocular or intravitreal chemotherapy may be added in selected centres.",
+    "Focal therapies include laser photocoagulation, cryotherapy and plaque brachytherapy for small posterior tumours.",
+    "External beam radiotherapy is avoided when possible in young children because of second tumour risk and facial bone growth effects.",
+    "Enucleated eyes with high-risk histology need adjuvant chemotherapy to reduce metastatic risk."
    ]
   },
   {
-   "h": "Management",
-   "p": "Multidisciplinary approach: local therapy for small tumours, systemic chemotherapy for advanced disease, and surgery if needed.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "These drugs kill dividing cells but also damage normal rapidly dividing tissues, causing predictable toxicities. Monitoring aims to limit organ damage while maintaining antitumour effect.",
    "b": [
-    "External beam radiotherapy – avoided in children due to secondary malignancy risk",
-    "Intravitreal chemotherapy – for vitreous seeds",
-    "Enucleation – definitive for advanced intraocular disease"
+    "Carboplatin forms DNA crosslinks that block replication; renal excretion means kidney function must be checked before each cycle.",
+    "Etoposide inhibits topoisomerase II, causing DNA strand breaks; it is given intravenously and can lower blood counts.",
+    "Vincristine binds tubulin and stops mitosis; it is given intravenously and must never be given intrathecally.",
+    "Characteristic toxicities include myelosuppression, hearing loss with platinum drugs, and neuropathy or constipation with vincristine.",
+    "Hydration and antiemetics reduce kidney and stomach toxicity; blood counts and hearing are monitored during treatment.",
+    "Dose adjustments are needed for renal impairment or significant toxicity, using hospital protocols."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Retinoblastoma is a malignant retinal tumour of early childhood. Untreated disease invades the optic nerve, orbit, brain and distant organs, causing death.",
+   "b": [
+    "Optic nerve invasion allows spread to the brain and meninges, a major cause of death.",
+    "Orbital invasion causes proptosis, pain and loss of eye movement.",
+    "Metastasis may occur to bone, bone marrow, liver and lungs.",
+    "Enucleation removes the eye but does not treat microscopic systemic disease.",
+    "Heritable disease carries a lifelong risk of second primary tumours, especially osteosarcoma and soft tissue sarcoma.",
+    "Late effects after radiotherapy include cataract, dry socket and facial bone growth problems."
    ],
    "t": [
     {
-     "a": "Carboplatin",
-     "b": "First‑line systemic agent; chosen for efficacy and lower neurotoxicity compared to others."
+     "a": "Orbit CT or MRI",
+     "b": "Shows optic nerve or choroidal invasion and extraocular extension; guides staging and need for systemic therapy."
     },
     {
-     "a": "Ifosfamide",
-     "b": "Added in multi‑agent regimens; monitor renal function."
-    },
-    {
-     "a": "Topotecan",
-     "b": "Used when resistance develops; watch for myelosuppression."
+     "a": "Bone marrow aspirate and trephine",
+     "b": "Detects metastatic tumour cells; positive findings upstage disease and indicate systemic chemotherapy."
     }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular ophthalmic exams, genetic counselling for families, and early detection programmes reduce morbidity.",
-   "b": [
-    "Annual eye check for siblings",
-    "Screening at birth in high‑risk families",
-    "Education on early signs for parents"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Other causes of leukocoria should be ruled out.",
-   "b": [
-    "Coats disease – telangiectatic vessels",
-    "Persistent hyperplastic primary vitreous – fibrovascular stalk",
-    "Congenital cataract – dense opacity"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Calcifications may be absent in early tumours; normal B‑scan does not exclude small lesions.",
-   "b": [
-    "Early tumour may show no calcification",
-    "Low‑resolution ultrasound may miss small masses"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Rapid eye pain or vision loss",
-  "Sudden onset of leukocoria in a child",
-  "Signs of systemic spread (fever, weight loss)"
+  "White pupil reflex",
+  "Squint",
+  "Red or painful eye",
+  "Poor vision",
+  "Proptosis",
+  "Eye swelling",
+  "Bulging eye"
  ],
  "faq": [
   {
-   "q": "What is the most common presentation of retinoblastoma?",
-   "a": "Leukocoria, often noticed by parents when the child looks at a bright light."
+   "q": "What is retinoblastoma?",
+   "a": "A malignant tumour of the retina in young children caused by loss of the Rb tumour suppressor gene."
   },
   {
-   "q": "Why is enucleation sometimes necessary?",
-   "a": "When the tumour is large, involves the optic nerve, or has spread beyond the eye, removal prevents metastasis."
+   "q": "What is the classic first sign?",
+   "a": "Leukocoria, a white reflex in the pupil, often noticed in photographs."
   },
   {
-   "q": "Can retinoblastoma be hereditary?",
-   "a": "Yes, about 30% are familial due to germline RB1 mutations; these children need genetic counselling."
+   "q": "Is it always inherited?",
+   "a": "No. Most cases are sporadic; about one third are hereditary due to a germline mutation."
   }
  ],
  "exam": [
-  "A 3‑year‑old presents with a white pupil. What is the first investigation? — B‑scan ultrasonography to detect tumour and calcification.",
-  "You suspect retinoblastoma but the B‑scan is normal. What next? — Consider MRI or repeat exam; early tumours may lack calcification.",
-  "A child with retinoblastoma is scheduled for chemotherapy. Which drug is avoided in children and why? — Radiotherapy is avoided due to risk of secondary malignancy.",
-  "You find optic nerve invasion on MRI. What is the management? — Enucleation to prevent extraocular spread.",
-  "A sibling of a child with retinoblastoma is 2 years old. What screening is recommended? — Annual ophthalmic examination and genetic counselling.",
-  "You observe leukocoria in a 6‑month‑old. What differential should be considered? — Coats disease, persistent hyperplastic primary vitreous, congenital cataract."
+  "What is the most likely diagnosis in a toddler with a white pupil reflex? — Retinoblastoma; leukocoria in a child is retinoblastoma until proven otherwise.",
+  "What distinguishes retinoblastoma from congenital cataract? — Retinoblastoma is a malignant retinal tumour; cataract is lens opacity and both cause leukocoria but need urgent ophthalmology assessment.",
+  "What does Knudson two-hit hypothesis explain? — Two mutations in the RB1 gene are needed; hereditary cases inherit one hit and often have bilateral disease, sporadic cases acquire both hits and are usually unilateral.",
+  "Why is RB1 testing important in bilateral disease? — It confirms hereditary retinoblastoma, guides screening of siblings and identifies risk of second primary cancers.",
+  "Why avoid delayed referral in a child with leukocoria? — Untreated retinoblastoma can invade the optic nerve, orbit, brain and metastasise, causing death.",
+  "What examination finding supports retinoblastoma? — A white pupillary reflex on direct ophthalmoscopy, sometimes with strabismus or a red painful eye.",
+  "What is the typical age at presentation? — Usually under two years, often detected by parents or in photographs.",
+  "What does extraocular extension mean? — Tumour has spread beyond the globe into the orbit or surrounding tissues, indicating advanced disease.",
+  "Why is early treatment essential? — It can save the eye and vision and prevent spread to the central nervous system and distant organs.",
+  "What should be done for siblings of a child with hereditary retinoblastoma? — Regular ophthalmology screening from birth or as advised by the specialist team.",
+  "What is the role of enucleation? — Removal of the eye is considered for advanced unilateral tumours when vision cannot be saved and to stop spread.",
+  "What is a key complication of untreated disease? — Optic nerve invasion, orbital extension, intracranial spread and metastasis."
+ ],
+ "mcqs": [
+  {
+   "q": "A 14-month-old child has a white pupillary reflex noticed in flash photographs. Which finding makes retinoblastoma the leading diagnosis?",
+   "o": [
+    "Congenital cataract",
+    "Retinoblastoma",
+    "Retinal detachment",
+    "Vitreous haemorrhage",
+    "Coats disease"
+   ],
+   "a": 1,
+   "e": "Leukocoria in a toddler is retinoblastoma until proven otherwise. Cataract causes white reflex but is usually present from birth and lacks a retinal mass. Retinal detachment, vitreous haemorrhage and Coats disease can mimic leukocoria but are less likely in this age group."
+  },
+  {
+   "q": "A child has retinoblastoma in both eyes with a family history. Which genetic mechanism best explains this presentation?",
+   "o": [
+    "One somatic RB1 mutation",
+    "Two somatic RB1 mutations in one retinoblast",
+    "One germline RB1 mutation plus one somatic RB1 mutation",
+    "Two germline RB1 mutations",
+    "RB1 amplification"
+   ],
+   "a": 2,
+   "e": "Hereditary retinoblastoma follows Knudson's two-hit hypothesis: one inherited germline RB1 mutation plus a second somatic hit in a retinal cell. Sporadic disease usually requires two somatic mutations in the same cell. Two germline mutations are not the usual mechanism."
+  },
+  {
+   "q": "Which examination finding is most characteristic of advanced retinoblastoma?",
+   "o": [
+    "White pupillary reflex",
+    "Red eye with discharge",
+    "Ptosis",
+    "Proptosis",
+    "Corneal clouding"
+   ],
+   "a": 0,
+   "e": "Leukocoria is the classic presenting sign of retinoblastoma. Proptosis may occur with advanced orbital extension but is not the characteristic early sign. Red eye, discharge, ptosis and corneal clouding point to other ocular conditions."
+  },
+  {
+   "q": "A 2-year-old has unilateral leukocoria and strabismus. Which investigation is most appropriate to confirm intraocular retinoblastoma?",
+   "o": [
+    "Slit-lamp examination under anaesthesia",
+    "CT scan of the brain",
+    "Skull X-ray",
+    "Blood culture",
+    "Skin biopsy"
+   ],
+   "a": 0,
+   "e": "Examination under anaesthesia allows direct retinal visualisation and staging without radiation. CT is avoided when possible because of radiation and second malignancy risk in hereditary disease. Skull X-ray, blood culture and skin biopsy do not diagnose retinoblastoma."
+  },
+  {
+   "q": "A tumour measures 6 mm with subretinal fluid but no optic nerve invasion. Which clinical stage group does this best fit?",
+   "o": [
+    "Group A",
+    "Group B",
+    "Group C",
+    "Group D",
+    "Group E"
+   ],
+   "a": 1,
+   "e": "Group B includes tumours greater than 5 mm or tumours with subretinal fluid. Group A is smaller than 5 mm without subretinal fluid. Group C requires tumour greater than 10 mm or optic nerve invasion. Groups D and E indicate extraocular extension or metastasis."
+  },
+  {
+   "q": "A child with treated retinoblastoma has a germline RB1 mutation. What is the most important long-term consideration?",
+   "o": [
+    "No further follow-up",
+    "Monitor for second primary malignancies",
+    "Annual chest X-ray only",
+    "Antibiotic prophylaxis",
+    "Routine vaccination only"
+   ],
+   "a": 1,
+   "e": "Germline RB1 carriers have lifelong risk of second primary malignancies, especially after radiation, so long-term surveillance is needed. Chest X-ray alone is insufficient. Antibiotics and vaccination do not address tumour surveillance."
+  },
+  {
+   "q": "A 2‑year‑old boy presents with leukocoria and strabismus. Which imaging modality is first line to assess tumour extent?",
+   "o": [
+    "Ultrasound B-scan",
+    "CT scan",
+    "MRI",
+    "PET scan",
+    "X‑ray"
+   ],
+   "a": 0,
+   "e": "Ultrasound B‑scan is the initial, non‑ionising test to evaluate tumour size and intraocular extension. CT and MRI are used later for extraocular spread. PET is not routine. X‑ray is irrelevant."
+  },
+  {
+   "q": "A child with unilateral retinoblastoma has a tumour >10 mm with optic nerve invasion. According to the International Intraocular Retinoblastoma Classification, what stage is this?",
+   "o": [
+    "Stage A",
+    "Stage B",
+    "Stage C",
+    "Stage D",
+    "Stage E"
+   ],
+   "a": 4,
+   "e": "Stage E involves tumour >10 mm or optic nerve invasion, indicating high risk of metastasis. Stages A–C are smaller tumours without optic nerve involvement; Stage D is extraocular extension."
+  },
+  {
+   "q": "Which of the following is the preferred systemic chemotherapy agent for advanced retinoblastoma in a low‑resource setting?",
+   "o": [
+    "Carboplatin",
+    "Cisplatin",
+    "Ifosfamide",
+    "Topotecan",
+    "Vincristine"
+   ],
+   "a": 0,
+   "e": "Carboplatin is the standard first‑line systemic agent for retinoblastoma. Cisplatin is less effective and more toxic. Ifosfamide, topotecan and vincristine are not first‑line."
+  },
+  {
+   "q": "A 4‑year‑old girl with bilateral retinoblastoma has a germline RB1 mutation. What is the recommended surveillance strategy for her future offspring?",
+   "o": [
+    "No screening needed",
+    "Annual ophthalmic exam from birth",
+    "Ophthalmic exam every 6 months until age 5",
+    "Ophthalmic exam every 2 years until age 10",
+    "Ophthalmic exam only if symptoms appear"
+   ],
+   "a": 1,
+   "e": "Children of germline carriers should have ophthalmic examinations from birth, as tumours can appear early. Annual exams are standard; more frequent or delayed schedules are not evidence‑based."
+  },
+  {
+   "q": "Which complication is most likely after enucleation of a large retinoblastoma tumour?",
+   "o": [
+    "Infection",
+    "Orbital cellulitis",
+    "Extraocular spread",
+    "Optic nerve damage",
+    "Retinal detachment"
+   ],
+   "a": 2,
+   "e": "Extraocular spread is the most feared post‑enucleation complication if tumour cells are seeded. Infection and cellulitis are possible but less common. Optic nerve damage and retinal detachment are not relevant after enucleation."
+  },
+  {
+   "q": "A 3‑year‑old with unilateral retinoblastoma is treated with external beam radiotherapy. Which late effect is most concerning in a low‑resource setting?",
+   "o": [
+    "Leukemia",
+    "Secondary skin cancers",
+    "Growth retardation",
+    "Cataract",
+    "Osteoporosis"
+   ],
+   "a": 0,
+   "e": "Radiation‑induced leukemia is the most serious late effect of external beam therapy, especially in children. Secondary skin cancers, cataract and osteoporosis are also risks but less immediately life‑threatening."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the two-hit hypothesis in retinoblastoma.",
+   "marks": 5,
+   "answer": "Knudson's hypothesis states that retinoblastoma requires inactivation of both copies of the retinoblastoma (Rb) gene. In hereditary cases, one germ-line mutation is present from birth. A somatic mutation in the remaining normal Rb gene in a retinal cell leads to tumour development. In sporadic cases, both somatic mutations occur in the same cell."
+  },
+  {
+   "q": "What is the most common presenting sign of retinoblastoma?",
+   "marks": 5,
+   "answer": "Leukocoria, or a white reflex in the pupil, is the hallmark presentation. This sign must be assumed to be retinoblastoma in a child until proven otherwise."
+  },
+  {
+   "q": "List the key features of the Reese-Ellsworth staging system.",
+   "marks": 5,
+   "answer": "The system classifies tumour severity and prognosis. Group A: small tumour <5mm, no subretinal fluid. Group B: tumour >5mm or subretinal fluid. Group C: tumour >10mm or optic nerve invasion. Group D: extraocular extension. Group E: metastasis."
+  },
+  {
+   "q": "What is the primary management goal for a child with retinoblastoma?",
+   "marks": 5,
+   "answer": "The primary goal is to preserve the eye and vision while curing the tumour. This requires a multidisciplinary approach involving ophthalmology, oncology, and radiology."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the aetiology, clinical features, investigation, and management of retinoblastoma.",
+   "marks": 20,
+   "answer": "### Aetiology and Pathogenesis Retinoblastoma is a malignant retinal tumour of childhood caused by the loss of the retinoblastoma (Rb) tumour suppressor gene. It can be hereditary (30%) due to a germ-line mutation, or sporadic (70%) due to somatic mutations. The two-hit hypothesis explains that inactivation of both Rb gene copies is required for tumour development. ### Clinical Features The most common presentation is leukocoria, a white reflex in the pupil, which is the classic sign. Other features include strabismus (squint), a red eye, and delayed visual milestones. In advanced or untreated cases, secondary effects like glaucoma or endophthalmitis may occur. Intraocular extension is common, and extraocular extension or metastasis can occur if the disease is not treated. ### Investigations The primary investigation is a dilated fundus examination by an ophthalmologist. Ultrasound of the eye can help differentiate a retinoblastoma from other causes of leukocoria, such as a cataract. Computed tomography (CT) or magnetic resonance imaging (MRI) of the orbits and brain is essential to assess for extraocular extension and metastasis to the brain or spinal cord. ### Management Management is complex and aims to preserve life and, if possible, the eye. Treatment options include enucleation (removal of the eye) for large, advanced, or uncontrolled tumours. For smaller, intraocular tumours, options include cryotherapy, photocoagulation, and plaque radiotherapy. Chemotherapy may be used to shrink tumours before local therapy. Regular follow-up is critical for monitoring recurrence and late effects."
+  }
  ],
  "related": [
-  "Ocular oncology",
-  "Pediatric oncology",
-  "Genetic counselling",
-  "Coats disease"
+  "RB1 gene",
+  "Knudson two-hit hypothesis",
+  "Leukocoria",
+  "Strabismus",
+  "Ophthalmoscopy",
+  "Orbital metastasis",
+  "Second primary malignancy",
+  "Family cancer screening"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-30",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

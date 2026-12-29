@@ -1,182 +1,489 @@
 {
  "medical": true,
+ "clinicalScope": "Meckel diverticulum in children and adults presenting to East African surgical wards.",
  "title": "Meckel Diverticulum",
  "subject": "Surgery",
- "summary": "Meckel diverticulum is the most common congenital anomaly of the gastrointestinal tract, a remnant of the vitelline duct. It can present with bleeding, inflammation, or obstruction, often mimicking appendicitis. Clinical suspicion is key, especially in low-resource settings where advanced diagnostics may be limited.",
+ "summary": "A Meckel diverticulum is a blind pouch that sticks out from the small intestine near where it joins the large bowel. It is a leftover piece of the vitelline duct from fetal development and may bleed, become inflamed, or block the intestine.",
  "aka": [
   "Meckel's diverticulum",
-  "Ileal diverticulum"
+  "vitelline duct remnant"
+ ],
+ "glance": [
+  {
+   "a": "Origin",
+   "b": "Persistent omphalomesenteric duct remnant."
+  },
+  {
+   "a": "Location",
+   "b": "Antimesenteric border of distal ileum."
+  },
+  {
+   "a": "Key risks",
+   "b": "Bleeding, inflammation, obstruction."
+  },
+  {
+   "a": "Definitive care",
+   "b": "Surgical excision when symptomatic."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Meckel diverticulum is a true diverticulum, meaning it contains all layers of the intestinal wall. It arises from incomplete obliteration of the vitelline duct (omphalomesenteric duct) during fetal development. It is typically located on the antimesenteric border of the ileum, usually within 100 cm (often 45-90 cm) of the ileocecal valve. It is often asymptomatic, but complications arise from ectopic gastric or pancreatic tissue within the diverticulum.",
+   "h": "Definition and classification",
+   "p": "Meckel diverticulum is a true congenital diverticulum containing all layers of the bowel wall. It is the most common congenital anomaly of the gastrointestinal tract.",
    "b": [
-    "True diverticulum: contains all layers of the bowel wall.",
-    "Remnant of the vitelline duct.",
-    "Located on the antimesenteric border of the ileum, typically 45-90 cm from the ileocecal valve.",
-    "Often contains ectopic gastric mucosa (most common) or pancreatic tissue."
+    "A true diverticulum includes mucosa, submucosa, and muscularis propria.",
+    "It arises from failure of the vitelline duct to obliterate during embryogenesis.",
+    "It sits on the antimesenteric border of the ileum.",
+    "It is usually within 60 to 100 centimetres proximal to the ileocaecal valve.",
+    "It may contain ectopic gastric or pancreatic mucosa.",
+    "Most are asymptomatic and found incidentally."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Meckel diverticulum itself is a structural anomaly and not staged in terms of severity. However, its complications are staged based on their clinical presentation and impact. For example, Meckel's diverticulitis is staged similarly to appendicitis (e.g., simple, gangrenous, perforated), and bleeding is classified by its severity (e.g., mild, moderate, severe, requiring transfusion).",
+   "h": "Epidemiology",
+   "p": "It occurs in about 2 percent of the population and affects males and females equally. Symptomatic disease is more common in children than adults.",
    "b": [
-    "Asymptomatic: no clinical impact.",
-    "Symptomatic: classified by the complication (e.g., diverticulitis, bleeding, obstruction).",
-    "Complications range from mild discomfort to life-threatening peritonitis or severe anemia."
+    "About 2 percent of people have a Meckel diverticulum.",
+    "Males and females are affected equally.",
+    "Symptomatic presentation is more frequent in children.",
+    "Bleeding is the commonest presentation in young children.",
+    "Obstruction and inflammation are more common in older children and adults.",
+    "No reliable published figure is available for Kenya or East Africa."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Meckel diverticulum is a congenital anomaly, meaning it is present from birth. It results from the failure of the vitelline duct to completely regress during the 5th to 7th week of gestation. There are no known modifiable causes or specific risk factors beyond this developmental failure.",
+   "h": "Surgical anatomy",
+   "p": "The diverticulum is a blind-ended outpouching of the ileum opposite the mesenteric attachment. Its blood supply comes from a branch of the superior mesenteric artery.",
    "b": [
-    "Incomplete obliteration of the vitelline (omphalomesenteric) duct during fetal development.",
-    "Genetic factors are not clearly established, but familial cases have been reported.",
-    "Not associated with environmental or lifestyle factors."
+    "It lies on the antimesenteric border of the distal ileum.",
+    "It is usually within 60 to 100 centimetres proximal to the ileocaecal valve.",
+    "A vitelline artery branch from the superior mesenteric artery supplies it.",
+    "It may connect to the umbilicus through a vitelline duct remnant.",
+    "Ectopic gastric mucosa can secrete acid and ulcerate adjacent ileum.",
+    "The landmark for finding it is the ileocaecal valve followed proximally along the taenia."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "While most Meckel diverticula remain asymptomatic throughout life, about 2-4% become symptomatic, often before the age of two years. The presentation depends on the complication. Painless rectal bleeding is the most common symptom in children, due to ulceration of ileal mucosa adjacent to ectopic gastric tissue. Inflammation can mimic appendicitis, and obstruction can occur from intussusception, volvulus, or incarceration in a hernia.",
+   "h": "Aetiology and risk factors",
+   "p": "The cause is incomplete regression of the omphalomesenteric vitelline duct between the fifth and seventh weeks of gestation. No environmental or lifestyle risk factors are established.",
    "b": [
-    "Painless rectal bleeding (most common in children): often bright red or maroon, due to ulceration from ectopic gastric mucosa.",
-    "Abdominal pain: often periumbilical or right lower quadrant, mimicking appendicitis (Meckel's diverticulitis).",
-    "Intestinal obstruction: due to intussusception (diverticulum acts as lead point), volvulus around a fibrous band, or incarceration in a hernia (Littre's hernia).",
-    "Chronic iron-deficiency anemia from occult bleeding.",
-    "Perforation and peritonitis (rare but serious)."
+    "Failure of vitelline duct obliteration leaves a persistent ileal outpouching.",
+    "Ectopic gastric mucosa may cause acid secretion and local ulceration.",
+    "Ectopic pancreatic mucosa may occur but less often causes symptoms.",
+    "A fibrous band from the diverticulum to the umbilicus can cause volvulus.",
+    "A diverticulum can act as a lead point for intussusception.",
+    "No inherited pattern or maternal risk factor is established."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Diagnosing Meckel diverticulum can be challenging, especially in low-resource settings where advanced imaging may not be available. Clinical suspicion based on presentation is paramount. Investigations aim to identify the complication and, if possible, the diverticulum itself.",
+   "h": "Pathogenesis: how it develops",
+   "p": "A Meckel diverticulum is a blind pouch on the ileum left over from the vitelline duct, the most common congenital anomaly of the gastrointestinal tract. It may contain gastric or pancreatic mucosa that secretes acid, causing ulceration and bleeding in nearby ileal mucosa.",
+   "b": [
+    "Vitelline duct fails to obliterate during fetal development, leaving a persistent ileal diverticulum.",
+    "Ectopic gastric mucosa secretes acid, ulcerating adjacent ileal mucosa and causing painless rectal bleeding.",
+    "Diverticulitis causes inflammation and pain, often mimicking appendicitis on examination.",
+    "A diverticulum can act as a lead point, causing intussusception and intestinal obstruction.",
+    "Ladd bands from the diverticulum can twist around the ileum, producing volvulus and obstruction.",
+    "Diverticulum may perforate, causing peritonitis with generalized abdominal tenderness and guarding."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The diverticulum is a true diverticulum containing all layers of the bowel wall and is usually located on the antimesenteric border of the ileum within two feet of the ileocaecal valve. Microscopy may show normal ileal mucosa or ectopic gastric and pancreatic mucosa.",
+   "b": [
+    "Gross: blind-ended sac on the antimesenteric border of the distal ileum, typically near the ileocaecal valve.",
+    "Microscopy: ileal mucosa lined diverticulum, often with patches of ectopic gastric or pancreatic mucosa.",
+    "Organs affected: distal ileum; nearby ileum may ulcerate from acid secreted by ectopic gastric mucosa.",
+    "Complications: diverticulitis, perforation, peritonitis, intussusception, obstruction, and chronic blood loss anemia."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most patients are asymptomatic and the diverticulum is found incidentally. Symptomatic disease commonly presents with painless lower gastrointestinal bleeding, inflammation mimicking appendicitis, or acute intestinal obstruction.",
+   "b": [
+    "Painless rectal bleeding in a child, often bright red or maroon, from acid ulceration of adjacent ileum.",
+    "Right lower quadrant pain and tenderness that mimics appendicitis when diverticulitis is present.",
+    "Vomiting, abdominal distension, and absent bowel sounds suggest obstruction from intussusception or volvulus.",
+    "Perforation causes generalized peritonitis with board-like rigidity, rebound tenderness, and guarding.",
+    "Chric occult bleeding may cause iron-deficiency anemia with pallor and fatigue.",
+    "Many patients have no symptoms and are discovered during surgery or imaging for another problem."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about painless rectal bleeding, recurrent right iliac fossa pain, vomiting, and previous episodes mistaken for appendicitis. Examine for abdominal tenderness, distension, masses, and signs of peritonitis or blood loss.",
+   "b": [
+    "History: painless rectal bleeding is the classic pediatric presentation; adults more often present with obstruction or inflammation.",
+    "Examination: right iliac quadrant tenderness and guarding may mimic appendicitis.",
+    "Look for pallor, tachycardia, and hypotension indicating significant blood loss or anemia.",
+    "Palpate for a sausage-shaped mass suggesting intussusception in a child with obstruction.",
+    "Check for generalized rigidity and rebound tenderness if perforation and peritonitis are suspected.",
+    "Document prior misdiagnosed appendicitis, as diverticulitis commonly mimics appendicitis clinically."
+   ],
    "t": [
     {
-     "a": "Full Blood Count (FBC)",
-     "b": "To assess for anemia (especially microcytic hypochromic anemia in chronic bleeding) and leukocytosis (in inflammation/infection). — Anemia suggests chronic blood loss; elevated white cells suggest inflammation or infection."
+     "a": "Urgent surgical review",
+     "b": "Confirms diagnosis and decides whether exploratory laparotomy or diverticulectomy is needed."
     },
     {
-     "a": "Stool for occult blood",
-     "b": "To confirm gastrointestinal bleeding, especially if not grossly visible. — Positive result indicates GI bleeding, supporting Meckel's as a cause."
+     "a": "Full blood count",
+     "b": "Shows anemia from chronic bleeding or raised white cell count in inflammation."
     },
     {
-     "a": "Abdominal X-ray (AXR)",
-     "b": "To look for signs of intestinal obstruction (dilated loops, air-fluid levels) or perforation (free air under diaphragm). — Useful for obstruction or perforation, but does not visualize the diverticulum itself."
+     "a": "Technetium-99m pertechnetate scan",
+     "b": "Detects ectopic gastric mucosa; increased uptake localizes the bleeding diverticulum."
     },
     {
-     "a": "Abdominal Ultrasound (USS)",
-     "b": "To rule out other causes of abdominal pain (e.g., appendicitis, intussusception) or identify a mass. — Can sometimes visualize an inflamed Meckel's or intussusception, but often non-diagnostic for Meckel's itself. More accessible than CT in many settings."
-    },
-    {
-     "a": "Technetium-99m Pertechnetate Scan (Meckel Scan)",
-     "b": "To detect ectopic gastric mucosa within the diverticulum, which takes up the radioisotope. — 'Hot spot' in the right lower quadrant, separate from the stomach, indicates ectopic gastric mucosa. This is the most specific non-invasive test for Meckel's with ectopic gastric tissue. Often unavailable in low-resource settin"
-    },
-    {
-     "a": "CT Abdomen with contrast",
-     "b": "To identify inflammation, obstruction, or a diverticulum, and rule out other pathologies. — Can sometimes visualize an inflamed or complicated Meckel's, and is good for ruling out other causes of abdominal pain. Less specific than a Meckel scan for ectopic gastric mucosa."
-    },
-    {
-     "a": "Diagnostic Laparoscopy/Laparotomy",
-     "b": "When diagnosis is uncertain, especially in acute abdomen, or when other investigations are unavailable. Allows direct visualization and potential resection. — Gold standard for diagnosis and treatment, especially in emergencies. Often the first definitive diagnostic step in low-resource settings for acute presentations"
+     "a": "Abdominal ultrasound",
+     "b": "May show diverticulitis, intussusception, or free fluid when available in low-resource settings."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications of Meckel diverticulum can be life-threatening and require urgent surgical intervention. Clinicians must be vigilant for signs of acute abdomen, severe bleeding, or obstruction.",
+   "h": "Investigations and how to read them",
+   "p": "A plain-language summary: tests look for hidden bleeding, inflammation, or blockage caused by the pouch. For students: choose tests based on the child's presentation and local availability; results guide whether surgery is needed.",
    "b": [
-    "Painless rectal bleeding, especially if recurrent or severe, leading to anemia or hypovolemic shock.",
-    "Acute abdominal pain with guarding, rigidity, or rebound tenderness, suggesting diverticulitis or perforation.",
-    "Signs of intestinal obstruction: persistent vomiting, abdominal distension, failure to pass stool or flatus.",
-    "Peritonitis: diffuse abdominal pain, fever, tachycardia, hypotension.",
-    "Severe iron deficiency anemia from chronic occult blood loss."
+    "Plain language: tests check whether the pouch is bleeding, infected, or blocking the bowel.",
+    "Technical: Meckel diverticulum is a vitelline duct remnant that may contain gastric or pancreatic mucosa.",
+    "Plain language: a history of painless rectal bleeding in a child raises suspicion.",
+    "Technical: ectopic gastric mucosa secretes acid and causes ulceration and bleeding.",
+    "Plain language: imaging may be normal even when the diverticulum is the cause.",
+    "Technical: diagnosis is often confirmed at laparotomy when imaging is negative."
+   ],
+   "t": [
+    {
+     "a": "Technetium-99m pertechnetate scan",
+     "b": "Answers: is there ectopic gastric mucosa? Result: uptake in the right lower quadrant supports Meckel diverticulum; false negatives occur."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Answers: is there inflammation or obstruction? Result: may show a fluid-filled pouch or thickened bowel; operator dependent."
+    },
+    {
+     "a": "Haemoglobin and blood smear",
+     "b": "Answers: is there chronic blood loss? Result: low haemoglobin with microcytic red cells suggests occult gastrointestinal bleeding."
+    },
+    {
+     "a": "Plain abdominal X-ray",
+     "b": "Answers: is there obstruction or perforation? Result: dilated loops or air under the diaphragm suggest complications; often normal in uncomplicated cases."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Asymptomatic Meckel diverticula are generally not removed incidentally unless found during another abdominal surgery in a patient with risk factors for future complications (e.g., long diverticulum, narrow neck, presence of ectopic tissue). Symptomatic Meckel diverticula require surgical resection.",
+   "h": "Differential diagnosis",
+   "p": "Plain-language: several childhood problems cause similar pain or bleeding, so the pouch must be distinguished from them. For students: compare age, bleeding pattern, and examination findings to avoid mistaking it for appendicitis.",
    "b": [
-    "Resuscitation: For bleeding or obstruction, stabilize the patient with IV fluids, blood transfusions if needed, and pain control.",
-    "Surgical resection (diverticulectomy): The definitive treatment for symptomatic Meckel diverticulum.",
-    "Wedge resection: If the base is narrow and there's no inflammation or ulceration extending into the ileum.",
-    "Ileal resection with anastomosis: If the base is broad, inflamed, perforated, or if there's significant ulceration of the adjacent ileum.",
-    "Antibiotics: For Meckel's diverticulitis or perforation, broad-spectrum antibiotics covering gut flora are essential (e.g., metronidazole plus a cephalosporin or gentamicin).",
-    "Supportive care: Nasogastric tube for obstruction, close monitoring of vital signs and urine output."
+    "Plain language: appendicitis causes pain that starts near the navel and moves to the right lower abdomen.",
+    "Technical: appendicitis usually presents with migratory pain, anorexia, and localised tenderness at McBurney point.",
+    "Plain language: intussusception causes severe colicky pain, vomiting, and redcurrant jelly stools.",
+    "Technical: intussusception typically affects infants aged 6 to 36 months and shows a sausage-shaped mass.",
+    "Plain language: Meckel diverticulum bleeding is usually painless, unlike appendicitis.",
+    "Technical: gastrointestinal duplication cysts and polyps can also cause painless lower gastrointestinal bleeding in children."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Once a symptomatic Meckel diverticulum is resected, the prognosis is excellent, and recurrence is not an issue. There are no specific preventive measures for Meckel diverticulum as it is a congenital anomaly. Follow-up typically involves ensuring wound healing and resolution of symptoms. For patients with chronic anemia, iron supplementation may be needed post-operatively.",
+   "h": "Severity and staging",
+   "p": "Plain-language: severity depends on whether the pouch is silent, bleeding, inflamed, or causing blockage. For students: complicated cases need urgent surgery, while uncomplicated ones may be watched.",
    "b": [
-    "Post-operative wound care and pain management.",
-    "Monitoring for complications like anastomotic leak (if ileal resection performed) or surgical site infection.",
-    "Iron supplementation for resolved chronic anemia.",
-    "No specific prevention as it's a congenital anomaly."
+    "Plain language: many people never know they have a diverticulum unless it causes problems.",
+    "Technical: asymptomatic diverticula are often found incidentally during surgery or imaging.",
+    "Plain language: bleeding is the commonest presentation in children under two years.",
+    "Technical: bleeding results from acid secretion by ectopic gastric mucosa ulcerating adjacent ileum.",
+    "Plain language: inflammation can mimic appendicitis and may lead to perforation.",
+    "Technical: obstruction may arise from intussusception, volvulus, or a band around the diverticulum."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Meckel diverticulum is known as 'the great masquerader' because its symptoms often mimic other common abdominal conditions, leading to diagnostic challenges.",
+   "h": "Management, step by step",
+   "p": "Plain-language: a child with heavy bleeding needs fluids and urgent surgical review; stable cases are assessed first. For students: remove the diverticulum when it is symptomatic or found during surgery for another reason.",
    "b": [
-    "Acute appendicitis: Both cause right lower quadrant pain, fever, and leukocytosis. Meckel's diverticulitis is often indistinguishable clinically.",
-    "Gastroenteritis: Mild bleeding and abdominal pain can be mistaken for infectious diarrhea.",
-    "Inflammatory bowel disease (e.g., Crohn's disease): Chronic abdominal pain and bleeding can overlap.",
-    "Peptic ulcer disease: Upper GI bleeding can sometimes be confused with Meckel's bleeding, especially if the source is not clearly identified.",
-    "Intussusception: Meckel's can be a lead point for intussusception, but intussusception can also occur without a diverticulum.",
-    "Other causes of lower GI bleeding: Polyps, angiodysplasia, infectious colitis."
+    "Plain language: give intravenous fluids and blood if the child is pale, shocked, or bleeding heavily.",
+    "Technical: resuscitate with intravenous fluids; check haemoglobin and crossmatch before transfusion.",
+    "Plain language: keep the child nil by mouth and pass a nasogastric tube if vomiting or blockage is present.",
+    "Technical: perform diverticulectomy with wedge resection of the ileum for symptomatic diverticula.",
+    "Plain language: if the diverticulum is found during appendectomy for suspected appendicitis, remove it.",
+    "Technical: asymptomatic incidentally found diverticula may be removed, especially in children or if the base is wide."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting diagnostic tests for Meckel diverticulum requires careful clinical correlation, as some results can be non-specific or falsely negative.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "A Meckel diverticulum is a blind pouch from the ileum caused by a persistent vitelline duct. Operate when it bleeds, is inflamed, causes obstruction, or is found incidentally and is symptomatic.",
    "b": [
-    "Normal appendix on exploration: If a patient has symptoms suggestive of appendicitis but the appendix is normal, always consider Meckel's diverticulum and explore the terminal ileum.",
-    "Negative Meckel scan: Ectopic gastric mucosa may not be present, or the amount may be too small to detect, leading to a false negative.",
-    "Non-specific ultrasound/CT findings: Imaging may show inflammation or obstruction but not definitively identify the diverticulum itself, requiring further investigation or surgical exploration.",
-    "Occult blood in stool: While indicating GI bleeding, it does not localize the source, requiring further workup."
+    "Indications: significant lower gastrointestinal bleeding, diverticulitis, intestinal obstruction, or a symptomatic incidental diverticulum.",
+    "Main options: diverticulectomy alone or segmental ileal resection with primary anastomosis.",
+    "Key steps: identify the diverticulum on the antimesenteric border, excise it or resect the involved ileum, then restore bowel continuity.",
+    "Structures at risk: ileal mesentery and its vessels, adjacent small bowel loops, and the ureter in the pelvis.",
+    "Postoperative care: monitor for bleeding, wound infection, anastomotic leak, ileus, and return of bowel function before diet.",
+    "Low-resource care: keep the patient nil by mouth until bowel sounds return, use nasogastric decompression if vomiting or distension is present."
+   ]
+  },
+  {
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs support surgery by treating infection and pain; none removes a Meckel diverticulum. Choose agents based on local sensitivity and organ function.",
+   "b": [
+    "Broad-spectrum antibiotics cover aerobic and anaerobic bowel flora for diverticulitis, perforation, or contaminated surgery.",
+    "Mechanism: inhibitors of cell-wall synthesis, DNA gyrase, or folate metabolism stop bacterial growth or kill bacteria.",
+    "Pharmacokinetics: oral drugs are absorbed in the gut, many are metabolised in the liver and renally eliminated; parenteral drugs bypass absorption.",
+    "Important adverse effects: rash, diarrhoea, Clostridioides difficile colitis, kidney injury, and bone-marrow suppression.",
+    "Contraindications: known severe allergy to the class, and specific drug restrictions in pregnancy or organ failure.",
+    "Interactions: anticoagulants, methotrexate, and other nephrotoxic drugs may increase toxicity.",
+    "Monitor: temperature, white-cell count, renal function, urine output, and signs of allergy or diarrhoea."
+   ]
+  },
+  {
+   "h": "Complications and red flags",
+   "p": "Bleeding, inflammation, and obstruction are the main problems; a perforated diverticulum causes peritonitis and can kill without urgent surgery.",
+   "b": [
+    "Painless rectal bleeding from ectopic gastric mucosa is the classic presentation in children.",
+    "Diverticulitis mimics appendicitis with right lower-quarter pain, tenderness, and fever.",
+    "Obstruction may occur from intussusception, volvulus around a band, or a foreign body lodged in the pouch.",
+    "Perforation causes generalised peritonitis with a rigid, tender abdomen and absent bowel sounds.",
+    "Red flags: hypotension, tachycardia, persistent vomiting, abdominal distension, and blood in the stool.",
+    "Urgent review is needed for sepsis, peritonitis, or ongoing gastrointestinal bleeding."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older people, and people with kidney, liver, or HIV disease need tailored assessment and drug choices.",
+   "b": [
+    "Pregnancy: right-sided pain may be mistaken for obstetric problems; protect the fetus and involve obstetricians early.",
+    "Newborns and children: obstruction and bleeding are common; neonatal presentation may mimic necrotising enterocolitis.",
+    "Older people: symptoms are often atypical and perforation is diagnosed late.",
+    "Kidney disease: adjust or avoid renally cleared antibiotics and nephrotoxic analgesics.",
+    "Liver disease: watch for coagulopathy, encephalopathy, and altered drug metabolism.",
+    "HIV: immune suppression may mask fever and worsen outcomes from perforation or sepsis."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe, sudden onset abdominal pain",
-  "Painless bright red or maroon rectal bleeding, especially if profuse",
-  "Persistent vomiting and inability to pass stool or flatus",
-  "Signs of shock (e.g., rapid heart rate, low blood pressure, confusion)",
-  "Fever with severe abdominal tenderness"
+  "Severe abdominal pain",
+  "Vomiting with inability to keep fluids down",
+  "Blood in stool or black tarry stool",
+  "High fever with abdominal tenderness",
+  "Signs of shock such as cold clammy skin and rapid weak pulse",
+  "Inability to pass stool or gas with abdominal distension"
  ],
  "faq": [
   {
-   "q": "What is the 'rule of 2s' for Meckel diverticulum?",
-   "a": "The 'rule of 2s' is a mnemonic: affects 2% of the population, is about 2 inches long, located within 2 feet of the ileocecal valve, symptomatic in 2% of cases, and contains 2 types of ectopic tissue (gastric and pancreatic)."
+   "q": "What is Meckel diverticulum?",
+   "a": "A congenital blind pouch arising from the ileum, caused by a remnant of the vitelline duct."
   },
   {
-   "q": "Why is Meckel diverticulum often called 'the great masquerader'?",
-   "a": "It's called 'the great masquerader' because its symptoms frequently mimic other common abdominal conditions, particularly appendicitis, making diagnosis challenging without high clinical suspicion."
+   "q": "What are the common presentations?",
+   "a": "Painless lower gastrointestinal bleeding, inflammation mimicking appendicitis, or intestinal obstruction."
   },
   {
-   "q": "Should an asymptomatic Meckel diverticulum be removed?",
-   "a": "Generally, no. Incidental removal during other abdominal surgery is controversial and typically only considered if there are risk factors for future complications, such as a long diverticulum, narrow neck, or palpable ectopic tissue."
+   "q": "How is it treated?",
+   "a": "Surgical removal of the diverticulum; resection of involved bowel if there is obstruction or perforation."
   }
  ],
  "exam": [
-  "A 3-year-old child presents with recurrent painless bright red rectal bleeding. What is your top differential diagnosis and what is the most appropriate initial investigation in a low-resource setting? — Meckel diverticulum with ectopic gastric mucosa; initial investigation would be FBC (for anemia), stool for occult blood, and if available, an abdominal ultrasound to rule out other causes. Definitive diagnosis often requires a Meckel scan (if available) or diagnostic laparos",
-  "You are performing an appendectomy for suspected appendicitis, but find a normal-looking appendix. What is your next step, and why? — Explore the terminal ileum for a Meckel diverticulum, as Meckel's diverticulitis can mimic appendicitis. If found, resect the diverticulum. Consider removing the normal appendix if no other cause is found (controversial).",
-  "A patient presents with signs of intestinal obstruction. During laparotomy, you identify an intussusception with a Meckel diverticulum as the lead point. How would you manage this surgically? — Attempt gentle manual reduction of the intussusception. If successful, resect the Meckel diverticulum. If reduction is not possible or the bowel is ischemic, perform an ileal resection including the diverticulum and the intussuscepted segment, followed by an anastomosis.",
-  "What are the key differences in presentation between Meckel's diverticulitis and acute appendicitis that might help you distinguish them pre-operatively? — Clinically, they are often indistinguishable. Meckel's diverticulitis pain might be more periumbilical initially before localizing, and it can occur at any age but is more common in younger children than appendicitis. However, definitive differentiation often requires imaging or surgical exploration.",
-  "A patient with known HIV presents with chronic iron-deficiency anemia and occult GI bleeding. Besides common causes like peptic ulcer disease, what other GI pathology should you consider, especially in the context of a congenital anomaly? — Meckel diverticulum with ectopic gastric mucosa causing chronic blood loss. Other considerations in HIV could include Kaposi's sarcoma, CMV colitis, or lymphoma, but Meckel's remains a significant cause of occult GI bleeding.",
-  "You suspect a bleeding Meckel diverticulum in a child, but a Meckel scan is unavailable. What is your diagnostic and management approach? — Resuscitate the child (IV fluids, blood transfusion if needed). Consider upper and lower endoscopy to rule out other bleeding sources. If bleeding is significant and other sources are excluded, diagnostic laparoscopy or angiography (if available) may be necessary to locate and treat the bleeding Meckel diverticulum.",
-  "What are the potential complications of leaving an asymptomatic Meckel diverticulum in situ if it contains ectopic gastric mucosa? — Potential complications include painless rectal bleeding (due to ulceration), Meckel's diverticulitis, intestinal obstruction (e.g., intussusception, volvulus), and perforation leading to peritonitis."
+  "What is the embryological origin of Meckel diverticulum? — Remnant of the vitelline duct",
+  "What is the rule of twos? — Occurs in about 2 percent of the population, within 2 feet of the ileocaecal valve, about 2 inches long, and often symptomatic before age 2",
+  "What are the three main complications? — Bleeding, inflammation, and obstruction",
+  "Why can it mimic appendicitis? — It can cause right lower quadrant pain and tenderness",
+  "Which tissue may cause bleeding? — Gastric mucosa secreting acid",
+  "What imaging test may detect ectopic gastric mucosa? — Technetium-99m pertechnetate scan",
+  "What is the treatment for a bleeding diverticulum? — Surgical excision",
+  "What is the treatment for obstruction? — Surgical resection of the diverticulum and involved bowel if needed",
+  "What should be done if a normal appendix is found during surgery for suspected appendicitis? — Look for another cause such as Meckel diverticulum and treat it; appendectomy if no cause is found is controversial",
+  "Why is clinical suspicion important in low-resource settings? — Advanced diagnostics may be limited and presentation may mimic common surgical emergencies"
+ ],
+ "mcqs": [
+  {
+   "q": "A 2-year-old child passes painless bright red blood per rectum and is otherwise well. Which congenital lesion is the most likely cause?",
+   "o": [
+    "Intussusception",
+    "Appendicitis",
+    "Meckel diverticulum",
+    "Malrotation with volvulus",
+    "Hirschsprung disease"
+   ],
+   "a": 2,
+   "e": "Painless rectal bleeding in a young child is classic for Meckel diverticulum due to ectopic gastric mucosa. Intussusception causes colicky pain and currant-jelly stools; appendicitis causes pain; malrotation causes bilious vomiting; Hirschsprung causes constipation."
+  },
+  {
+   "q": "A blind pouch arising from the antimesenteric border of the ileum is a remnant of which embryonic structure?",
+   "o": [
+    "Vitelline duct",
+    "Omphalomesenteric vein",
+    "Allantois",
+    "Yolk sac",
+    "Urorectal septum"
+   ],
+   "a": 0,
+   "e": "Meckel diverticulum is a remnant of the vitelline (omphalomesenteric) duct. The other structures do not form an ileal diverticulum."
+  },
+  {
+   "q": "Which complication of Meckel diverticulum most commonly causes chronic iron-deficiency anemia?",
+   "o": [
+    "Diverticulitis",
+    "Intussusception",
+    "Obstruction",
+    "Occult bleeding from ectopic gastric mucosa",
+    "Perforation"
+   ],
+   "a": 3,
+   "e": "Ectopic gastric mucosa secretes acid, causing ulceration and chronic blood loss leading to iron-deficiency anemia. Inflammation, obstruction and perforation present acutely rather than as chronic occult loss."
+  },
+  {
+   "q": "A child with suspected Meckel diverticulum has a technetium-99m pertechnetate scan showing focal uptake in the right lower quadrant. What does this indicate?",
+   "o": [
+    "Normal appendix",
+    "Ectopic gastric mucosa",
+    "Intussusception",
+    "Appendicitis",
+    "Mesenteric adenitis"
+   ],
+   "a": 1,
+   "e": "Technetium-99m pertechnetate is taken up by gastric mucosa; focal uptake supports Meckel diverticulum. It does not diagnose appendicitis, intussusception or mesenteric adenitis."
+  },
+  {
+   "q": "Which finding makes acute Meckel diverticulitis difficult to distinguish from acute appendicitis before operation?",
+   "o": [
+    "Right iliac fossa pain and tenderness",
+    "Painless rectal bleeding",
+    "Bilious vomiting",
+    "Currant-jelly stool",
+    "Umbilical discharge"
+   ],
+   "a": 0,
+   "e": "Inflamed Meckel diverticulum mimics appendicitis with right iliac fossa pain and tenderness. Bleeding, bilious vomiting and currant-jelly stool point to other complications or diagnoses."
+  },
+  {
+   "q": "During laparotomy for suspected appendicitis, the appendix appears normal and a Meckel diverticulum is found. What should be done?",
+   "o": [
+    "Remove only the appendix",
+    "Remove only the diverticulum",
+    "Remove both",
+    "Close and observe",
+    "Remove the diverticulum and leave the appendix"
+   ],
+   "a": 2,
+   "e": "Treat the identified pathology (diverticulectomy) and remove the normal appendix when no other cause is found, per local practice. Leaving pathology untreated risks ongoing symptoms."
+  },
+  {
+   "q": "A 7‑year‑old boy presents with painless bright red stool and a hemoglobin of 9 g/dL. In a district hospital without endoscopy, which investigation is most appropriate to confirm Meckel diverticulum as the bleeding source?",
+   "o": [
+    "Abdominal ultrasound",
+    "Technetium‑99m pertechnetate scan",
+    "CT abdomen with contrast",
+    "Plain abdominal X‑ray",
+    "Stool occult blood test"
+   ],
+   "a": 1,
+   "e": "The pertechnetate scan detects ectopic gastric mucosa, the most sensitive test for Meckel bleeding. Ultrasound and CT are not reliable for mucosal detection; plain X‑ray and stool test do not locate the source."
+  },
+  {
+   "q": "During an emergency laparotomy for presumed appendicitis, a normal appendix is found and a 3 cm inflamed Meckel diverticulum 45 cm proximal to the ileocecal valve. What is the recommended surgical management in this setting?",
+   "o": [
+    "Appendectomy only",
+    "Diverticulectomy alone",
+    "Segmental ileal resection with primary anastomosis",
+    "Leave diverticulum untouched and close abdomen",
+    "Create a diverting ileostomy"
+   ],
+   "a": 2,
+   "e": "Inflamed Meckel diverticulum warrants segmental ileal resection to remove ulcerated tissue and ensure adequate blood supply. Simple diverticulectomy may leave diseased base; appendectomy alone does not treat the source."
+  },
+  {
+   "q": "A 30‑week pregnant woman presents with right lower quadrant pain, fever, and leukocytosis. Imaging is limited. Which operative approach balances maternal and fetal safety if Meckel diverticulitis is suspected?",
+   "o": [
+    "Open midline laparotomy with diverticulectomy",
+    "Laparoscopic exploration with possible diverticulectomy",
+    "Delay surgery until postpartum",
+    "Only give broad‑spectrum antibiotics",
+    "Perform cesarean section first"
+   ],
+   "a": 1,
+   "e": "Laparoscopy reduces wound complications and allows targeted diverticulectomy while preserving pregnancy; it is safe in the second‑third trimester. Open laparotomy increases morbidity; delaying risks perforation; antibiotics alone do not address obstruction."
+  },
+  {
+   "q": "Which of the following is the most common cause of intestinal obstruction related to Meckel diverticulum in children?",
+   "o": [
+    "Volvulus around a fibrous band",
+    "Intussusception with the diverticulum as lead point",
+    "Littre’s hernia",
+    "Stricture from chronic ulceration",
+    "Adhesive obstruction from prior surgery"
+   ],
+   "a": 1,
+   "e": "Intussusception with the diverticulum acting as a lead point is the frequent obstructive mechanism in children. Volvulus and Littre’s hernia are less common; strictures and adhesions are rare in this age group."
+  },
+  {
+   "q": "A 55‑year‑old man undergoing elective hernia repair is incidentally found to have a 2 cm asymptomatic Meckel diverticulum. Which factor most strongly supports leaving it in situ?",
+   "o": [
+    "Patient age over 50",
+    "Diverticulum length under 3 cm",
+    "Absence of ectopic mucosa on palpation",
+    "Location more than 100 cm from ileocecal valve",
+    "Presence of comorbid cardiac disease"
+   ],
+   "a": 0,
+   "e": "Older age (>50) reduces lifetime risk of complications, making observation reasonable. Length, ectopic mucosa, distance, or cardiac disease are less decisive without symptoms."
+  },
+  {
+   "q": "In a resource‑limited hospital, a child with suspected Meckel diverticulitis is unstable and imaging is unavailable. Which empirical antibiotic regimen is appropriate before surgery?",
+   "o": [
+    "Ampicillin‑sulbactam alone",
+    "Ceftriaxone plus metronidazole",
+    "Piperacillin‑tazobactam alone",
+    "Clindamycin alone",
+    "Gentamicin plus ampicillin"
+   ],
+   "a": 1,
+   "e": "Ceftriaxone covers gram‑negative rods and streptococci; metronidazole adds anaerobic coverage, matching the flora of the ileum. Single‑agent regimens lack anaerobic coverage; gentamicin lacks gram‑positive coverage."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the embryological origin of a Meckel diverticulum, and what is its usual location relative to the ileocaecal valve?",
+   "marks": 5,
+   "answer": "It is a remnant of the omphalomesenteric (vitelline) duct that failed to obliterate. It is a true diverticulum containing all layers of the bowel wall. It is usually found on the antimesenteric border of the ileum, within about 60 centimetres proximal to the ileocaecal valve."
+  },
+  {
+   "q": "List three classic complications of a Meckel diverticulum.",
+   "marks": 5,
+   "answer": "Painless lower gastrointestinal bleeding from ectopic gastric mucosa; diverticulitis mimicking acute appendicitis; intestinal obstruction from intussusception, volvulus, or a band. Other complications include perforation and Littre hernia."
+  },
+  {
+   "q": "A child presents with painless rectal bleeding. What is the most likely cause in a Meckel diverticulum, and which scan may identify it?",
+   "marks": 5,
+   "answer": "Bleeding is usually caused by ectopic gastric mucosa within the diverticulum secreting acid and ulcerating adjacent ileal mucosa. A technetium-99m pertechnetate scan may identify functioning gastric mucosa."
+  },
+  {
+   "q": "How should a normal appendix found at laparotomy for suspected appendicitis be managed if a Meckel diverticulum is found as the cause?",
+   "marks": 5,
+   "answer": "Treat the diverticulum by diverticulectomy or segmental resection with anastomosis. Remove the normal appendix only if no other cause is found; this practice is controversial."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, mechanism, clinical features, investigations, management and complications of Meckel diverticulum.",
+   "marks": 20,
+   "answer": "**Causes and mechanism (5 marks)** Meckel diverticulum is the commonest congenital anomaly of the gastrointestinal tract. It results from failure of the omphalomesenteric (vitelline) duct to obliterate during embryogenesis, leaving a blind pouch on the antimesenteric border of the ileum. It is a true diverticulum because it contains all layers of the bowel wall. Ectopic gastric or pancreatic mucosa may be present within it. **Clinical features (5 marks)** Many patients are asymptomatic. It may present with painless lower gastrointestinal bleeding from ulceration adjacent to ectopic gastric mucosa, diverticulitis causing right iliac fossa pain that mimics appendicitis, or intestinal obstruction from intussusception, volvulus, or a fibrous band. Chronic occult bleeding can cause iron-deficiency anaemia. **Investigations (5 marks)** Diagnosis is often clinical. A technetium-99m pertechnetate scan can detect ectopic gastric mucosa. Plain abdominal X-ray may show obstruction. Ultrasound may suggest diverticulitis. Haemoglobin and blood tests assess anaemia and infection. Definitive diagnosis is frequently made at laparotomy. **Management (5 marks)** Asymptomatic incidental diverticula are usually left alone. Symptomatic diverticula require diverticulectomy or segmental bowel resection with anastomosis. If diverticulitis is present, resect the affected segment. Resuscitate and correct anaemia before surgery when possible. **Complications (5 marks)** Complications include gastrointestinal bleeding, perforation with peritonitis, intestinal obstruction, intussusception, volvulus, and Littre hernia containing the diverticulum. Diverticulitis may mimic appendicitis and lead to delayed treatment."
+  }
  ],
  "related": [
-  "Acute Appendicitis",
-  "Intestinal Obstruction",
-  "Gastrointestinal Bleeding",
+  "Vitelline duct",
+  "Acute appendicitis",
+  "Intestinal obstruction",
+  "Lower gastrointestinal bleeding",
   "Intussusception",
-  "Congenital Anomalies of the GI Tract",
-  "Iron Deficiency Anemia"
+  "Malrotation with volvulus",
+  "Neonatal surgical emergencies",
+  "Abdominal ultrasound"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-11-03",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

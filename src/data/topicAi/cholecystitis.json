@@ -1,176 +1,461 @@
 {
  "medical": true,
- "subject": "Medicine",
- "summary": "Cholecystitis is gallbladder inflammation, usually due to gallstones blocking the cystic duct. It causes severe right upper quadrant pain, fever, and nausea. Diagnosis involves imaging and clinical signs, with management often requiring surgery.",
+ "clinicalScope": "Acute cholecystitis in adult patients presenting to East African hospitals",
+ "title": "Cholecystitis",
+ "subject": "Surgery",
+ "summary": "Cholecystitis means inflammation of the gallbladder, usually because a gallstone blocks the cystic duct. Technically, it is acute or chronic gallbladder inflammation, most often calculous, causing right upper quadrant pain, fever, and a positive Murphy sign.",
  "aka": [
-  "Gallbladder inflammation"
+  "Acute calculous cholecystitis",
+  "Acalculous cholecystitis",
+  "Chronic cholecystitis"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Usually sterile initially; later E. coli or Klebsiella"
+  },
+  {
+   "a": "Spread",
+   "b": "Not person-to-person; arises from cystic duct obstruction"
+  },
+  {
+   "a": "Key test",
+   "b": "Right upper quadrant ultrasound showing stones or wall thickening"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Nil by mouth, IV fluids, analgesia, antibiotics, early cholecystectomy"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Cholecystitis is inflammation of the gallbladder, most commonly caused by a gallstone obstructing the cystic duct. Diagnosis relies on clinical presentation, laboratory tests, and imaging, particularly ultrasound.",
+   "h": "Definition and classification",
+   "p": "Cholecystitis is inflammation of the gallbladder wall, most often from cystic duct obstruction by a gallstone. It is classified as acute calculous, acute acalculous, chronic, or combined acute-on-chronic disease.",
    "b": [
-    "Almost always associated with gallstones.",
-    "A common surgical indication."
+    "Acute calculous cholecystitis: gallstone blocks the cystic duct, causing gallbladder inflammation.",
+    "Acute acalculous cholecystitis: inflammation without stones, seen in severe illness or major trauma.",
+    "Chronic cholecystitis: repeated mild attacks causing fibrosis and a thickened gallbladder wall.",
+    "Empyema: pus collects inside the gallbladder lumen.",
+    "Mucocele: mucus distends the gallbladder after cystic duct blockage."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Adults, especially women and people with obesity or rapid weight loss, are most affected. Gallstone disease is common worldwide, including Kenya and East Africa.",
+   "b": [
+    "Risk rises with age, female sex, obesity, pregnancy, and rapid weight loss.",
+    "Sickle cell disease increases pigment stone and cholecystitis risk.",
+    "Diabetes and immunosuppression raise risk of acalculous and gangrenous disease.",
+    "In East Africa, presentation is often delayed because of distance to surgical care.",
+    "No reliable local incidence figures are available; do not quote uncertain statistics."
+   ]
+  },
+  {
+   "h": "Surgical anatomy",
+   "p": "The gallbladder lies under the liver in the right upper quadrant and connects to the biliary tree through the cystic duct. Its blood supply comes from the cystic artery, usually a branch of the right hepatic artery.",
+   "b": [
+    "Fundus projects at the tip of the right ninth costal cartilage, near the midclavicular line.",
+    "Cystic duct joins the common hepatic duct to form the common bile duct.",
+    "Calot's triangle is bounded by the cystic duct, common hepatic duct, and liver edge.",
+    "Cystic artery runs within Calot's triangle and is at risk during cholecystectomy.",
+    "Right phrenic nerve irritation causes referred pain to the right shoulder."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Most cases begin when a gallstone impacts in the cystic duct, raising gallbladder pressure and causing mucosal injury. Bacterial infection may follow, but obstruction is the primary trigger.",
+   "b": [
+    "Cholesterol stones form from bile supersaturated with cholesterol.",
+    "Pigment stones are common in haemolysis, such as sickle cell disease.",
+    "Obstruction causes mucosal ischaemia, then bacterial overgrowth and inflammation.",
+    "Diabetes increases risk of emphysematous or gangrenous cholecystitis.",
+    "Prolonged fasting and total parenteral nutrition predispose to acalculous cholecystitis."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A gallstone blocks the cystic duct, trapping bile in the gallbladder. Pressure rises, bile stasis allows bacterial overgrowth, and the wall becomes inflamed.",
+   "b": [
+    "Gallstone lodges in cystic duct, causing bile stasis and rising intraluminal pressure.",
+    "Wall oedema and congestion develop, producing right upper quadrant pain.",
+    "Bacterial infection of stagnant bile leads to fever and leucocytosis.",
+    "Persistent obstruction causes wall necrosis, gangrene, or perforation.",
+    "Empyema forms when pus collects within the gallbladder lumen.",
+    "Chronic repeated attacks produce fibrosis and a shrunken thick-walled gallbladder."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "The gallbladder is the main organ affected; severe disease can spread to the liver and peritoneum.",
+   "b": [
+    "Gross: gallbladder is enlarged, tense, red, with a thickened oedematous wall.",
+    "Gross: lumen contains impacted stone, purulent bile, or mucoid inspissated mucus.",
+    "Microscopic: neutrophilic infiltration of mucosa, muscularis, and serosa.",
+    "Microscopic: necrosis and gangrene may involve the full wall thickness.",
+    "Pericholecystic adhesions may form between gallbladder and liver or omentum.",
+    "Liver may show reactive inflammation adjacent to the gallbladder fossa."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients typically present with severe right upper quadrant pain, fever, and nausea after a fatty meal.",
+   "b": [
+    "Constant severe right upper quadrant pain, often radiating to the right shoulder or back.",
+    "Fever and rigors suggest acute bacterial cholecystitis or empyema.",
+    "Nausea and vomiting are common, with anorexia in established inflammation.",
+    "Murphy sign: inspiration stops on deep palpation of the right upper quadrant.",
+    "Right upper quadrant tenderness and guarding may be present on examination.",
+    "Jaundice occurs if a stone also obstructs the common bile duct."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Focus on biliary pain pattern, fever, fatty-food triggers, and prior similar episodes.",
+   "b": [
+    "Ask about recurrent postprandial right upper quadrant pain and radiation to the back.",
+    "Note fever, chills, nausea, vomiting, and any previous gallstone diagnosis.",
+    "Inspect for right upper quadrant guarding and visible distension in severe cases.",
+    "Palpate for Murphy sign and a tender enlarged gallbladder if present.",
+    "Assess for jaundice, scleral icterus, and signs of peritonitis.",
+    "Check pulse, blood pressure, and temperature for sepsis or shock."
    ],
    "t": [
     {
-     "a": "History and Physical Exam",
-     "b": "Assesses for characteristic symptoms like RUQ pain, fever, and nausea. Murphy's sign (inspiratory arrest on RUQ palpation) is suggestive of cholecystitis."
+     "a": "Bedside Murphy sign",
+     "b": "Inspiratory arrest during right upper quadrant palpation supports acute cholecystitis."
     },
     {
-     "a": "Abdominal Ultrasound",
-     "b": "Visualizes gallstones, gallbladder wall thickening, pericholecystic fluid, and ductal dilation."
+     "a": "Temperature and pulse",
+     "b": "Fever and tachycardia suggest infection or early sepsis."
+    },
+    {
+     "a": "Abdominal examination",
+     "b": "Localizes peritonism, guarding, or a palpable gallbladder to guide urgency."
     }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Ultrasound is the first test for suspected cholecystitis. It shows stones, wall thickening, fluid around the gallbladder, and whether the cystic duct is blocked.",
+   "b": [
+    "Ultrasound: answers whether gallstones or gallbladder inflammation are present; stones, wall thickening over 3 millimetres, pericholecystic fluid, or a positive sonographic Murphy sign support acute cholecystitis.",
+    "Liver function tests: answer whether bile flow is blocked; raised alkaline phosphatase, gamma-glutamyl transferase, or bilirubin suggest common bile duct stones or cholangitis.",
+    "White cell count: answers whether infection is present; raised neutrophils support acute inflammation but are not specific.",
+    "C-reactive protein: answers the degree of inflammation; higher levels correlate with more severe disease.",
+    "Amylase and lipase: answer whether the pancreas is also inflamed; a rise suggests gallstone pancreatitis rather than isolated cholecystitis."
+   ],
+   "t": [
+    {
+     "a": "Abdominal ultrasound",
+     "b": "First-line imaging; answers whether gallstones and acute cholecystitis are present; gallstones, wall thickening over 3 millimetres, pericholecystic fluid, or sonographic Murphy sign mean acute cholecystitis is likely."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Answer whether bile duct obstruction exists; raised alkaline phosphatase, gamma-glutamyl transferase, or bilirubin suggest common bile duct stones or cholangitis."
+    },
+    {
+     "a": "White cell count and C-reactive protein",
+     "b": "Answer whether infection and inflammation are present; raised neutrophils and C-reactive protein support acute cholecystitis but are not specific."
+    },
+    {
+     "a": "Amylase and lipase",
+     "b": "Answer whether pancreatitis coexists; raised levels suggest gallstone pancreatitis."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Right upper quadrant pain with fever has several causes. Distinguish cholecystitis from other biliary, gastrointestinal, cardiac, and pancreatic emergencies.",
+   "b": [
+    "Biliary colic: answers pain without inflammation; right upper quadrant pain after fatty food, no fever, normal white cell count, and no gallbladder wall thickening.",
+    "Acute pancreatitis: answers pancreatic inflammation; severe epigastric pain radiating to the back, raised amylase or lipase, usually no gallbladder wall thickening.",
+    "Peptic ulcer perforation: answers sudden severe upper abdominal pain; board-like rigidity, free air under the diaphragm on upright chest X-ray, no gallstones.",
+    "Acute appendicitis: answers right lower quadrant pain; pain starts near the umbilicus then moves to the right iliac fossa, with tenderness at McBurney point.",
+    "Inferior myocardial infarction: answers cardiac chest pain; sweating, shortness of breath, ECG changes, and cardiac enzyme rise, often without abdominal tenderness.",
+    "Right-sided pyelonephritis: answers kidney infection; fever, flank pain, costovertebral angle tenderness, and white cells or bacteria on urine dipstick."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Acute cholecystitis can be classified by severity. Mild cases involve localized inflammation, while severe cases can lead to gangrene, perforation, or systemic inflammatory response syndrome (SIRS).",
+   "p": "Severity guides timing of surgery and need for intensive care. It is based on organ dysfunction, local complications, and response to initial treatment.",
    "b": [
-    "Mild (Stage I): Acute cholecystitis without organ dysfunction.",
-    "Moderate (Stage II): Acute cholecystitis with organ dysfunction.",
-    "Severe (Stage III): Acute cholecystitis with SIRS or organ failure."
+    "Mild: no organ dysfunction, no gallbladder perforation or gangrene, and early response to antibiotics and fluids.",
+    "Moderate: local complications such as pericholecystic abscess, empyema, or gallbladder wall gangrene without systemic organ failure.",
+    "Severe: organ dysfunction such as low blood pressure requiring fluids, kidney injury, altered consciousness, or respiratory failure.",
+    "Gangrenous cholecystitis: gallbladder wall necrosis, high risk of perforation and peritonitis, needs urgent surgery.",
+    "Empyema: pus in the gallbladder lumen, often from bacterial infection, requires drainage and antibiotics.",
+    "Perforation: gallbladder wall rupture causing bile peritonitis or a local abscess, a surgical emergency."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The vast majority of cases are due to gallstones. Less common causes include infections, parasites, or ischemia, particularly in critically ill patients.",
+   "h": "Management, step by step",
+   "p": "Initial care stabilises the patient, then definitive treatment removes the gallbladder. In low-resource settings, timing depends on surgical availability and patient fitness.",
    "b": [
-    "Gallstones (calculous cholecystitis): Obstruction of the cystic duct.",
-    "Acalculous cholecystitis: Often seen in critically ill, post-operative, or trauma patients, possibly due to gallbladder stasis or ischemia.",
-    "Infections: Bacterial, viral (e.g., CMV in immunocompromised), or parasitic (e.g., Ascaris)."
+    "Nil by mouth and intravenous fluids: maintain hydration and rest the gut; monitor urine output and blood pressure regularly.",
+    "Analgesia: give pain relief to improve comfort and allow examination; reassess pain after each dose.",
+    "Intravenous antibiotics: start when fever, raised white cell count, or local infection is present; cover common bowel organisms according to local policy.",
+    "Early laparoscopic cholecystectomy: remove the gallbladder within a few days of diagnosis when the patient is stable and surgery is available.",
+    "Delayed or interval cholecystectomy: if the patient is unwell or surgery is delayed, treat first and operate after inflammation settles.",
+    "Percutaneous cholecystostomy: drain the gallbladder through the skin when surgery is too risky because of severe illness or poor fitness."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients typically present with persistent, severe pain in the right upper quadrant (RUQ) of the abdomen, often radiating to the right shoulder or back. Associated symptoms include fever, nausea, and vomiting.",
+   "h": "Operation: indications, steps and care afterwards",
+   "p": "Surgery removes the inflamed gallbladder to stop infection and prevent recurrence. Laparoscopic cholecystectomy is preferred when the patient is fit; open surgery is used if anatomy is unsafe or laparoscopic facilities are unavailable.",
    "b": [
-    "RUQ pain, constant and severe.",
-    "Fever.",
-    "Nausea and vomiting.",
-    "Anorexia."
+    "Indications: acute cholecystitis confirmed by ultrasound, failure of initial treatment, gangrene, perforation or empyema.",
+    "Options: early laparoscopic cholecystectomy within days, delayed interval surgery after inflammation settles, or open cholecystectomy.",
+    "Main steps: secure airway and anaesthesia, inspect abdomen, identify Calot's triangle, clip and divide cystic duct and artery, remove gallbladder, check for bleeding and bile leak.",
+    "Structures at risk: common bile duct, common hepatic duct, right hepatic artery, duodenum and bowel.",
+    "Care afterwards: monitor vital signs, wound and drains, encourage early mobilisation, give analgesia and fluids, advance diet as tolerated.",
+    "Watch for fever, jaundice, worsening pain, bile leak or wound infection and escalate care promptly."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "A combination of laboratory tests and imaging is used to confirm the diagnosis, assess for complications, and guide management.",
-   "t": [
-    {
-     "a": "Complete Blood Count (CBC)",
-     "b": "Checks for elevated white blood cell count (leukocytosis), indicating infection or inflammation."
-    },
-    {
-     "a": "Liver Function Tests (LFTs)",
-     "b": "Assesses for elevated bilirubin and alkaline phosphatase, suggesting biliary obstruction or inflammation."
-    },
-    {
-     "a": "Amylase/Lipase",
-     "b": "Rules out concurrent pancreatitis, which can be caused by gallstones."
-    },
-    {
-     "a": "Abdominal Ultrasound",
-     "b": "Primary imaging modality to detect gallstones, gallbladder wall thickening, pericholecystic fluid, and bile duct dilation."
-    },
-    {
-     "a": "Hepatobiliary Iminodiacetic Acid (HIDA) Scan",
-     "b": "Assesses gallbladder function and cystic duct patency when ultrasound is equivocal."
-    }
+   "h": "Pharmacology of the drugs used",
+   "p": "Antibiotics treat infection and analgesics control pain while surgery is arranged. Choice depends on local resistance patterns, allergy and organ function.",
+   "b": [
+    "Broad-spectrum antibiotic covering enteric gram-negative rods and anaerobes: mechanism inhibits bacterial cell-wall synthesis or protein production.",
+    "Absorption variable by route, metabolism mainly hepatic, elimination renal or biliary; monitor renal and liver function.",
+    "Important adverse effects: rash, diarrhoea, nausea, vomiting, allergic reactions and rarely anaphylaxis or Clostridioides difficile colitis.",
+    "Contraindications: known severe allergy to the class, previous severe reaction, and specific organ failure where drug accumulates.",
+    "Interactions: may alter anticoagulant effect, oral contraceptive reliability and other renally cleared medicines; review all current drugs.",
+    "Monitor temperature, white-cell count, renal function, liver enzymes, urine output and signs of allergy or diarrhoea."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications arise from prolonged inflammation, ischemia, or infection, leading to serious conditions requiring urgent intervention.",
+   "h": "Complications and red flags",
+   "p": "Untreated cholecystitis can progress to tissue death, perforation and systemic infection. Early recognition reduces mortality.",
    "b": [
-    "Gangrene and perforation of the gallbladder.",
-    "Peritonitis.",
-    "Cholecystoenteric fistula.",
-    "Gallstone ileus.",
-    "Cholangitis (infection of bile ducts).",
-    "Pancreatitis.",
-    "Sepsis."
+    "Gangrene: gallbladder wall dies, causing severe constant pain, high fever and risk of perforation.",
+    "Empyema: pus collects inside the gallbladder, with persistent fever, sepsis and tender right upper quadrant mass.",
+    "Perforation: bile or pus leaks into the peritoneal cavity, causing peritonitis, rigid abdomen and shock.",
+    "Bowel obstruction: a large stone erodes into the duodenum or bowel, causing vomiting, distension and absent bowel sounds.",
+    "Red flags: high fever, rigors, hypotension, confusion, jaundice, dark urine, pale stools or a rigid tender abdomen.",
+    "Escalate immediately for sepsis, organ failure, suspected perforation or failure to improve with treatment."
    ]
   },
   {
-   "h": "Management",
-   "p": "Initial management focuses on supportive care and antibiotics, followed by definitive treatment, usually cholecystectomy.",
+   "h": "Special groups",
+   "p": "Pregnancy, extremes of age, organ disease and HIV change risk, presentation and safe management. Individualise timing of surgery and drug choice.",
    "b": [
-    "Fluid resuscitation and electrolyte correction.",
-    "Analgesia for pain control.",
-    "Antibiotics: Broad-spectrum coverage targeting common biliary pathogens (e.g., gram-negatives and anaerobes).",
-    "Cholecystectomy: Laparoscopic or open surgery to remove the gallbladder, typically performed within 24-72 hours of admission for acute cholecystitis.",
-    "Percutaneous cholecystostomy: Drainage of the gallbladder for patients too unstable for surgery."
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "After cholecystectomy, most patients recover fully. Prevention focuses on managing risk factors for gallstone formation.",
-   "b": [
-    "Dietary modifications: Low-fat diet may help reduce symptoms.",
-    "Weight management.",
-    "Ursodeoxycholic acid: May be used for gallstone dissolution in select cases, though less common for acute cholecystitis."
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several conditions can mimic the symptoms of cholecystitis, requiring careful differentiation.",
-   "b": [
-    "Peptic ulcer disease.",
-    "Acute pancreatitis.",
-    "Appendicitis (especially if pain is atypical).",
-    "Hepatitis.",
-    "Biliary colic (uncomplicated gallstones).",
-    "Pyelonephritis.",
-    "Right lower lobe pneumonia."
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Certain findings can be misleading, necessitating a comprehensive clinical assessment.",
-   "b": [
-    "Normal LFTs: Can occur in uncomplicated cholecystitis, especially early on.",
-    "Normal WBC count: Does not rule out cholecystitis, particularly in elderly or immunocompromised patients.",
-    "Ultrasound findings: Wall thickening can be seen in other conditions like ascites or hypoalbuminemia."
+    "Pregnancy: cholecystitis is more common; operate in second trimester if possible, otherwise treat and delay until after delivery.",
+    "Breastfeeding: choose antibiotics compatible with infant feeding and observe baby for rash, diarrhoea or poor feeding.",
+    "Newborns and children: rare; consider congenital or immune causes, use weight-based dosing and paediatric surgical care.",
+    "Older people: fever and pain may be absent; confusion or sepsis may be the first sign and deterioration is rapid.",
+    "Kidney disease: adjust or avoid renally cleared antibiotics and analgesics; monitor urine output and electrolytes.",
+    "Liver disease: avoid hepatotoxic drugs, assess coagulation and watch for hepatic decompensation or variceal bleeding risk."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe, worsening abdominal pain.",
-  "High fever.",
-  "Jaundice (yellowing of skin or eyes).",
-  "Signs of sepsis (rapid heart rate, low blood pressure, confusion)."
+  "Severe right upper quadrant pain with fever >38°C",
+  "Worsening pain despite analgesia",
+  "Signs of sepsis (tachycardia >100, hypotension <90/60)",
+  "Peritonitis or rebound tenderness",
+  "Increasing leukocytosis >15,000",
+  "Evidence of gallbladder perforation (free fluid on US)"
  ],
  "faq": [
   {
-   "q": "What is the most common cause of cholecystitis?",
-   "a": "The most common cause is a gallstone blocking the cystic duct, leading to inflammation of the gallbladder."
+   "q": "What is the most common cause of acute cholecystitis?",
+   "a": "Gallstone obstruction of the cystic duct"
   },
   {
-   "q": "What is Murphy's sign?",
-   "a": "Murphy's sign is the cessation of inspiration by the patient when the examiner palpates the right upper quadrant of the abdomen, suggestive of cholecystitis."
+   "q": "Which imaging modality is first‑line for diagnosis?",
+   "a": "Ultrasound of the right upper quadrant"
   },
   {
-   "q": "Can cholecystitis occur without gallstones?",
-   "a": "Yes, this is called acalculous cholecystitis and is less common, often occurring in critically ill patients."
+   "q": "What is Murphy’s sign?",
+   "a": "Pain on inspiration when the examiner presses on the gallbladder area"
   }
  ],
  "exam": [
-  "How would you differentiate between acute cholecystitis and biliary colic?",
-  "What are the key investigations to confirm a diagnosis of acute cholecystitis, and what does each test tell you?",
-  "Describe the potential complications of untreated acute cholecystitis and why they are dangerous."
+  "What is the first step in management of suspected acute calculous cholecystitis? — Obtain an urgent ultrasound to confirm gallstones and gallbladder wall thickening; start IV fluids and broad‑spectrum antibiotics if sepsis suspected",
+  "How does acute cholecystitis differ from biliary colic? — Acute cholecystitis has fever, leukocytosis, and a positive Murphy’s sign; biliary colic is episodic pain without systemic signs",
+  "Why is early surgery preferred over conservative treatment in acute calculous cholecystitis? — Reduces risk of perforation, gangrene, and recurrent attacks; laparoscopic cholecystectomy is standard",
+  "What clinical sign indicates gallbladder perforation? — Peritoneal signs such as rebound tenderness and guarding, often with free fluid on ultrasound",
+  "Which laboratory value is not useful in diagnosing acute cholecystitis? — Serum amylase; it remains normal unless pancreatitis is present",
+  "What is the significance of a thickened gallbladder wall (>3 mm) on ultrasound? — Suggests inflammation; correlates with acute cholecystitis",
+  "When is laparoscopic cholecystectomy contraindicated in acute cholecystitis? — Severe sepsis, uncontrolled shock, or extensive peritonitis requiring open surgery",
+  "What is the role of antibiotics in acute cholecystitis? — Cover gram‑negative rods and anaerobes; start empirically until culture results",
+  "How does acute acalculous cholecystitis present differently? — Often in critically ill patients without gallstones; may have subtle RUQ pain and higher mortality",
+  "What is the typical duration of pain before presentation in acute cholecystitis? — Usually 24–48 hours of worsening RUQ pain"
  ],
- "related": [
-  "Gallstones (Cholelithiasis)",
-  "Biliary Colic",
-  "Choledocholithiasis",
-  "Cholangitis",
-  "Pancreatitis",
-  "Gallbladder polyps",
-  "Hepatitis",
-  "Peptic Ulcer Disease"
+ "mcqs": [
+  {
+   "q": "A 45‑year‑old woman presents with sudden right upper quadrant pain, fever, and a positive Murphy’s sign. Ultrasound shows a thickened gallbladder wall and a stone in the cystic duct. Which is the most likely diagnosis?",
+   "o": [
+    "Acute calculous cholecystitis",
+    "Acute acalculous cholecystitis",
+    "Chronic cholecystitis",
+    "Gallbladder carcinoma",
+    "Biliary colic"
+   ],
+   "a": 0,
+   "e": "The presence of a stone, wall thickening and a positive Murphy’s sign is classic for acute calculous cholecystitis. Acalculus, chronic, carcinoma and biliary colic lack one or more of these features."
+  },
+  {
+   "q": "Which investigation is the first‑line test for suspected cholecystitis in a low‑resource setting?",
+   "o": [
+    "Serum amylase",
+    "CT abdomen",
+    "HIDA scan",
+    "Ultrasound",
+    "MRI"
+   ],
+   "a": 3,
+   "e": "Ultrasound is the initial imaging modality for suspected gallbladder disease, providing wall thickness, stones and pericholecystic fluid. Other tests are secondary."
+  },
+  {
+   "q": "A patient with acute cholecystitis has a gallbladder wall thickness of 6 mm on ultrasound. What is the significance of this finding?",
+   "o": [
+    "Normal wall thickness",
+    "Suggests chronic cholecystitis",
+    "Indicates acute inflammation",
+    "Shows gallbladder perforation",
+    "Is irrelevant"
+   ],
+   "a": 2,
+   "e": "A wall thickness >5 mm is a sonographic criterion for acute cholecystitis. Normal is <3 mm; chronic disease may show >5 mm but with different context."
+  },
+  {
+   "q": "Which of the following is NOT a typical feature of acute calculous cholecystitis?",
+   "o": [
+    "Right upper quadrant pain that worsens on leaning forward",
+    "Fever and leukocytosis",
+    "Elevated serum amylase",
+    "Positive Murphy’s sign",
+    "Pericholecystic fluid on ultrasound"
+   ],
+   "a": 2,
+   "e": "Serum amylase is usually normal; it is not a feature of gallbladder inflammation. The other options are classic signs."
+  },
+  {
+   "q": "A 60‑year‑old man with suspected cholecystitis has a normal white cell count but a markedly thickened gallbladder wall on ultrasound. Which diagnosis remains most likely?",
+   "o": [
+    "Acute acalculous cholecystitis",
+    "Acute calculous cholecystitis",
+    "Chronic cholecystitis",
+    "Gallstone ileus",
+    "Biliary pancreatitis"
+   ],
+   "a": 0,
+   "e": "Acute acalculous cholecystitis can present with normal leukocytes but sonographic evidence of inflammation. Calculous disease usually shows a stone."
+  },
+  {
+   "q": "Which sign best describes the physical finding when a patient has a positive Murphy’s sign?",
+   "o": [
+    "Pain on deep palpation of the left lower quadrant",
+    "Pain when the patient takes a deep breath",
+    "Pain on palpation of the right upper quadrant with inspiration",
+    "Pain on palpation of the right upper quadrant with expiration",
+    "Pain on palpation of the epigastrium with coughing"
+   ],
+   "a": 2,
+   "e": "A positive Murphy’s sign is pain on palpation of the RUQ during inspiration, indicating gallbladder inflammation. The other options describe different maneuvers."
+  },
+  {
+   "q": "A 28‑year‑old woman presents with sudden right upper quadrant pain, fever, and a positive Murphy’s sign. Ultrasound shows gallbladder wall thickening and a stone in the cystic duct. What is the first‑line management?",
+   "o": [
+    "Immediate laparoscopic cholecystectomy",
+    "Percutaneous cholecystostomy",
+    "Intravenous antibiotics only",
+    "Endoscopic retrograde cholangiopancreatography",
+    "Observation and analgesia"
+   ],
+   "a": 0,
+   "e": "Acute calculous cholecystitis is treated surgically; laparoscopic cholecystectomy is first‑line. Percutaneous drainage is reserved for high‑risk patients. Antibiotics alone are insufficient. ERCP is for biliary obstruction, not uncomplicated cholecystitis. Observation is inappropriate."
+  },
+  {
+   "q": "A 65‑year‑old diabetic patient with acute cholecystitis is deemed high surgical risk. Which intervention is most appropriate to control infection?",
+   "o": [
+    "Percutaneous cholecystostomy",
+    "Early laparoscopic cholecystectomy",
+    "Open cholecystectomy",
+    "Intravenous broad‑spectrum antibiotics only",
+    "Endoscopic sphincterotomy"
+   ],
+   "a": 0,
+   "e": "Percutaneous cholecystostomy provides drainage and infection control in high‑risk surgical patients. Early surgery is not suitable. Open surgery offers no advantage over laparoscopy. Antibiotics alone do not drain the gallbladder. ERCP is irrelevant unless bile duct obstruction."
+  },
+  {
+   "q": "Which of the following is a classic complication of acute cholecystitis that requires urgent surgical intervention?",
+   "o": [
+    "Gallstone ileus",
+    "Acute pancreatitis",
+    "Biliary peritonitis",
+    "Choledocholithiasis",
+    "Cholecystocutaneous fistula"
+   ],
+   "a": 2,
+   "e": "Biliary peritonitis (bile peritonitis) from gallbladder perforation is an emergency. Gallstone ileus and choledocholithiasis are complications but not immediate surgical emergencies. Acute pancreatitis may coexist but is not a direct complication of cholecystitis. Choledocholithiasis requires ERCP, not urgent surgery."
+  },
+  {
+   "q": "A 45‑year‑old man with acute cholecystitis has a WBC count of 18,000/µL and a temperature of 39.0°C. According to the Tokyo Guidelines, what severity grade does he fall into?",
+   "o": [
+    "Grade I",
+    "Grade II",
+    "Grade III",
+    "Grade IV",
+    "Grade V"
+   ],
+   "a": 1,
+   "e": "Grade II acute cholecystitis is defined by systemic inflammation (fever >38°C, WBC >10,000/µL) and local inflammation. Grade I is mild without systemic signs. Grade III involves organ dysfunction; not present here."
+  },
+  {
+   "q": "Which of the following is NOT a typical ultrasound finding in acute calculous cholecystitis?",
+   "o": [
+    "Gallbladder wall thickening >3 mm",
+    "Pericholecystic fluid",
+    "Sonographic Murphy’s sign",
+    "Dilated common bile duct >6 mm",
+    "Positive sonographic gallbladder sonogram"
+   ],
+   "a": 4,
+   "e": "A positive sonographic gallbladder sonogram is not a recognized term. The other findings are classic ultrasound features of acute cholecystitis. Dilated CBD may occur but is not specific."
+  }
  ],
+ "saqs": [
+  {
+   "q": "A patient has right upper quadrant pain, fever and a positive Murphy’s sign. What is the likely diagnosis and what is the first-line investigation?",
+   "marks": 5,
+   "answer": "Likely diagnosis is acute calculous cholecystitis. First-line investigation is right upper quadrant ultrasound. Expected findings include gallstones, gallbladder wall thickening, pericholecystic fluid and a positive sonographic Murphy’s sign."
+  },
+  {
+   "q": "Name two serious complications of acute cholecystitis.",
+   "marks": 5,
+   "answer": "Gallbladder empyema and gallbladder perforation with peritonitis. Other complications include gangrene and biliary fistula formation."
+  },
+  {
+   "q": "Which patients are at higher risk of acute acalculous cholecystitis?",
+   "marks": 5,
+   "answer": "Critically ill patients, those with major trauma or burns, prolonged total parenteral nutrition, severe sepsis, diabetes mellitus and prolonged fasting or immobility."
+  },
+  {
+   "q": "How does chronic cholecystitis differ from acute cholecystitis in clinical course?",
+   "marks": 5,
+   "answer": "Chronic cholecystitis causes repeated episodes of biliary colic with a thickened, fibrotic gallbladder. Acute cholecystitis presents with persistent right upper quadrant pain, fever and local peritonitis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss acute cholecystitis under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Acute cholecystitis is almost always caused by gallstones impacted in the cystic duct or neck of the gallbladder. Acalculous cholecystitis occurs without stones and is seen in critically ill patients, after major trauma or burns, with prolonged fasting, total parenteral nutrition, severe sepsis, diabetes or prolonged immobility. **Mechanism (4 marks)** Cystic duct obstruction raises intraluminal pressure, causing gallbladder distension, mucosal ischaemia and inflammation. Bile stasis promotes bacterial overgrowth, commonly enteric organisms, which may progress to gangrene, empyema or perforation. **Clinical features (4 marks)** Constant right upper quadrant pain, often radiating to the right shoulder or back, with nausea, vomiting and fever. Murphy’s sign is present when inspiration is arrested during deep palpation of the right upper quadrant. Local guarding or rebound tenderness may occur. **Investigations (4 marks)** Right upper quadrant ultrasound is first-line and shows gallstones, gallbladder wall thickening, pericholecystic fluid and a sonographic Murphy’s sign. Liver function tests, white cell count and C-reactive protein support the diagnosis and assess severity. **Management (4 marks)** Admit, keep nil by mouth, give intravenous fluids and analgesia. Start intravenous antibiotics for acute cholecystitis. Definitive treatment is laparoscopic cholecystectomy, preferably within a few days of presentation; open surgery is used when laparoscopy is unsafe. **Complications (4 marks)** Empyema, gangrene, perforation with peritonitis, biliary fistula, bowel obstruction from a gallstone and sepsis. Delayed surgery increases the risk of conversion to open operation and postoperative complications."
+  }
+ ],
+ "related": [],
  "kind": "disease",
- "model": "gemini-2.5-flash-lite",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

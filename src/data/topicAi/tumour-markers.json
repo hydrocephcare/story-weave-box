@@ -1,165 +1,478 @@
 {
  "medical": true,
+ "clinicalScope": "Tumour markers in adult patients in East African hospitals",
+ "title": "Tumour Markers in Pathology",
  "subject": "Pathology",
- "summary": "Tumour markers are blood‑based proteins or hormones released by cancer cells or by the body in response to cancer. They aid diagnosis, staging, monitoring response and detecting recurrence, but are never used alone for screening.",
+ "summary": "Tumour markers are substances made by cancer cells or by the body in response to cancer. Doctors use them to track treatment and watch for return, not to diagnose cancer by themselves.",
  "aka": [
-  "tumour markers",
-  "tumor markers",
-  "biomarkers"
+  "Cancer markers",
+  "Serum tumour markers"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Cancer cells or host response to cancer"
+  },
+  {
+   "a": "Red flag",
+   "b": "Rising trend on repeat testing"
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Tissue biopsy and imaging"
+  },
+  {
+   "a": "Treatment",
+   "b": "Depends on the underlying cancer type"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A tumour marker is a measurable substance, usually a protein, that is produced by malignant cells or by normal cells in reaction to a tumour. Diagnosis relies on a combination of clinical context, imaging and histology; markers support but do not replace tissue confirmation.",
+   "h": "Definition and classification",
+   "p": "Tumour markers are blood-based proteins or hormones released by cancer cells or by the body in response to cancer. They aid diagnosis, staging, monitoring response and surveillance, but are not diagnostic alone.",
    "b": [
-    "Serum assay (immuno‑assay) is the common method",
-    "Elevated levels must be interpreted with pre‑test probability"
+    "Examples include PSA, CEA, CA-125, AFP, beta-hCG and LDH.",
+    "Markers may be specific to one tumour type or raised in several cancers.",
+    "Tissue markers such as HER2 guide targeted treatment choices.",
+    "A single raised value does not prove cancer; trends over time matter more.",
+    "Benign disease and normal tissue can also raise some markers.",
+    "Markers complement imaging and biopsy but never replace histology."
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "Marker use depends on the underlying cancer, which varies by region and exposure. In Kenya and East Africa, cervical, oesophageal, Kaposi sarcoma and prostate cancers are common.",
+   "b": [
+    "Cervical cancer risk rises with HPV infection and limited screening access.",
+    "Oesophageal cancer is common in parts of East Africa with hot drink and tobacco use.",
+    "Kaposi sarcoma risk is high where HIV prevalence is high.",
+    "Prostate cancer risk increases with age and family history.",
+    "Liver cancer risk follows chronic hepatitis B and aflatoxin exposure.",
+    "Marker testing availability is limited in many low-resource hospitals."
+   ]
+  },
+  {
+   "h": "Precursor lesions and the steps to cancer",
+   "p": "This section describes tumour markers generally; precursor lesions belong to each specific cancer. Markers reflect malignant transformation rather than a single precursor.",
+   "b": [
+    "Markers are not precursor lesions; they are products of established tumours.",
+    "Cervical intraepithelial neoplasia precedes cervical cancer and may raise SCC antigen.",
+    "Barrett oesophagus can precede oesophageal adenocarcinoma and may raise CEA.",
+    "Chronic hepatitis B cirrhosis precedes hepatocellular carcinoma and may raise AFP.",
+    "Prostatic intraepithelial neoplasia may precede prostate cancer and may raise PSA.",
+    "Each cancer has its own named precursor and molecular pathway."
+   ]
+  },
+  {
+   "h": "Molecular pathogenesis",
+   "p": "Tumour markers arise from genes overexpressed by cancer cells or from host proteins responding to tumour presence. Their release reflects tumour burden and cell turnover.",
+   "b": [
+    "PSA is made by prostate epithelial cells and rises with prostate cancer.",
+    "CEA is a glycoprotein raised in colorectal and other gastrointestinal cancers.",
+    "CA-125 is a glycoprotein often raised in ovarian cancer and peritoneal disease.",
+    "AFP is a fetal protein raised in hepatocellular carcinoma and germ cell tumours.",
+    "Beta-hCG is raised in trophoblastic tumours and some germ cell tumours.",
+    "LDH is a nonspecific enzyme raised by high tumour cell turnover."
+   ]
+  },
+  {
+   "h": "Pathology: gross and microscopic appearance",
+   "p": "Tumour markers are substances made by cancer cells or by normal cells in response to cancer. They are measured in blood, urine or tissue and help track disease rather than establish a diagnosis by themselves.",
+   "b": [
+    "Gross: no tumour-specific appearance; markers are biochemical, not a visible mass.",
+    "Microscopic: no marker-specific histology; the underlying tumour shows malignant cells.",
+    "Organs affected: any organ can produce markers depending on tumour type.",
+    "PSA arises from prostate gland epithelial cells.",
+    "CEA arises from gastrointestinal tract epithelial cells.",
+    "CA-125 arises from coelomic epithelium lining the peritoneum and fallopian tubes."
+   ]
+  },
+  {
+   "h": "Clinical features: local, spread and general",
+   "p": "An elevated tumour marker may reflect cancer, benign disease or normal physiology. Symptoms depend on the underlying tumour, not the marker itself.",
+   "b": [
+    "Local: symptoms relate to the primary tumour site, such as urinary difficulty with prostate cancer.",
+    "Spread: markers may rise as tumour invades nearby tissues or nodes.",
+    "Blood spread: distant metastases can cause further marker elevation.",
+    "General: weight loss, fatigue and anaemia may accompany advanced cancer.",
+    "Marker elevation can occur without cancer, such as PSA in prostatitis.",
+    "A single raised value is not enough to diagnose malignancy."
+   ]
+  },
+  {
+   "h": "How it spreads: direct, lymphatic and blood",
+   "p": "Tumour markers themselves do not spread; they reflect the behaviour of the tumour that produces them.",
+   "b": [
+    "Direct spread: tumour grows into adjacent organs and may raise local marker levels.",
+    "Lymphatic spread: tumour cells enter regional lymph nodes; markers may rise.",
+    "Blood spread: tumour cells enter the circulation and seed distant organs.",
+    "Usual metastatic sites vary by tumour: prostate to bone, bowel to liver, ovary to peritoneum.",
+    "Marker trends help detect recurrence after treatment.",
+    "Falling markers suggest response; rising markers suggest progression or relapse."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Measure the relevant marker in blood and interpret it with imaging, histology and clinical context.",
+   "b": [
+    "Use trends over time rather than single values to assess response.",
+    "Combine markers with imaging and biopsy for diagnosis.",
+    "Normal marker levels do not exclude cancer.",
+    "Benign disease can raise markers and cause false positives.",
+    "Serial testing guides surveillance after treatment.",
+    "Always correlate results with symptoms and examination findings."
    ],
    "t": [
     {
-     "a": "Serum CA‑125",
-     "b": "Is ovarian epithelial cancer likely? – Markedly raised (>35 U/mL) supports diagnosis, but can be raised in menstruation, endometriosis, pregnancy"
+     "a": "PSA",
+     "b": "Answers whether prostate disease is present; rising trend suggests cancer, prostatitis or benign prostatic hyperplasia."
     },
     {
-     "a": "Serum AFP",
-     "b": "Is a germ‑cell tumour or hepatocellular carcinoma present? – High AFP (>500 ng/mL) suggests yolk‑sac tumour or HCC; low levels do not exclude disease"
+     "a": "CEA",
+     "b": "Answers whether colorectal cancer is present or recurring; elevated levels support but do not prove diagnosis."
     },
     {
-     "a": "Serum β‑hCG",
-     "b": "Is choriocarcinoma or trophoblastic disease present? – Elevated β‑hCG (>100 IU/L) is diagnostic; normal levels rule out most trophoblastic tumours"
+     "a": "CA-125",
+     "b": "Answers whether ovarian cancer is likely; also raised in endometriosis, pregnancy and other cancers."
     },
     {
-     "a": "Serum CEA",
-     "b": "Is colorectal or other adenocarcinoma present? – Rising CEA (>5 ng/mL) helps monitor known disease; normal CEA does not exclude early cancer"
+     "a": "AFP",
+     "b": "Answers whether hepatocellular carcinoma or germ cell tumour is present; also raised in hepatitis."
+    },
+    {
+     "a": "hCG",
+     "b": "Answers whether gestational trophoblastic disease or germ cell tumour is present."
+    },
+    {
+     "a": "LDH",
+     "b": "Answers tumour burden in lymphoma; non-specific and raised in many conditions."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Markers are incorporated into staging systems (e.g., FIGO for ovarian cancer uses CA‑125). Rising levels often indicate advanced stage or residual disease after surgery.",
+   "h": "Differential diagnosis",
+   "p": "Tumour markers are substances made by cancer cells or by the body in response to cancer. They support diagnosis, monitor treatment and detect recurrence but are not diagnostic on their own.",
    "b": [
-    "Stage I–IV correlates with increasing marker levels",
-    "Serial trends are more informative than a single value"
+    "Elevated PSA may come from prostate cancer, benign prostatic hyperplasia or prostatitis.",
+    "Raised CEA occurs in colorectal cancer but also in smoking, inflammation and other gut cancers.",
+    "CA-125 rises in ovarian cancer and also in endometriosis, pelvic infection and menstruation.",
+    "AFP is high in hepatocellular carcinoma and germ cell tumours, and in chronic liver disease.",
+    "hCG and LDH are markers for gestational trophoblastic disease and germ cell tumours.",
+    "Benign disease can raise markers, so trends matter more than a single value."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Most elevations are due to malignancy, but benign conditions are common, especially in low‑resource settings where infections and inflammatory diseases are prevalent.",
+   "h": "Grading and staging",
+   "p": "Tumour markers do not stage cancer by themselves; staging uses tumour size, nodal spread and distant metastasis. Marker trends help assess response and recurrence after treatment.",
    "b": [
-    "Epithelial ovarian cancer → CA‑125",
-    "Hepatocellular carcinoma, yolk‑sac tumour → AFP",
-    "Choriocarcinoma, gestational trophoblastic disease → β‑hCG",
-    "Colorectal, pancreatic, gastric adenocarcinoma → CEA",
-    "Benign ovarian cysts, endometriosis, pelvic infection → CA‑125",
-    "Viral hepatitis, malaria, schistosomiasis → AFP elevation"
+    "TNM staging describes tumour size, lymph node involvement and distant metastases.",
+    "Stage I means localised disease; stage IV means distant metastases.",
+    "Marker levels are recorded at baseline before treatment starts.",
+    "Falling markers after treatment suggest response; rising markers suggest recurrence.",
+    "Markers are interpreted together with imaging and histology, not alone.",
+    "Normal reference ranges vary by laboratory and marker."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often present with nonspecific symptoms (abdominal pain, weight loss, jaundice). Tumour markers may be ordered after imaging suggests a mass or when a known cancer is being followed.",
+   "h": "Management by stage: surgery, radiotherapy and drugs",
+   "p": "Early localised tumours are often treated with surgery or radiotherapy. Advanced disease may need systemic anticancer drugs, with marker monitoring to guide response.",
    "b": [
-    "Unexplained ascites → consider CA‑125",
-    "Persistent jaundice with pancreatic mass → check CA‑19‑9/CEA"
+    "Localised disease may be cured by surgical removal or radiotherapy.",
+    "Locally advanced disease may combine surgery, radiotherapy and systemic drugs.",
+    "Metastatic disease is treated mainly with systemic anticancer therapy.",
+    "Tumour markers are measured before and after treatment to assess response.",
+    "A rising marker during treatment may prompt change of therapy.",
+    "Palliative care is offered when cure is not possible."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Markers complement imaging and histology. Choose a test that answers a specific clinical question; if unavailable, rely on imaging and tissue biopsy.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Anticancer drugs kill rapidly dividing cells or block growth signals. They affect normal dividing tissues too, causing characteristic toxicities that require monitoring.",
+   "b": [
+    "Alkylating agents damage DNA and prevent cell division.",
+    "Platinum compounds form DNA cross-links and can cause kidney toxicity.",
+    "Antimetabolites block DNA synthesis and may cause marrow suppression.",
+    "Targeted therapies block specific cancer pathways and have different toxicity profiles.",
+    "Toxicity is prevented with hydration, supportive care and dose adjustment.",
+    "Monitor blood counts, kidney and liver function during treatment."
+   ]
+  },
+  {
+   "h": "Complications and oncological emergencies",
+   "p": "Tumour markers themselves do not cause emergencies, but the cancers they track can. A student must recognise when a rising marker signals a life-threatening complication requiring urgent care.",
+   "b": [
+    "Spinal cord compression from metastatic cancer causes back pain, leg weakness, and loss of bladder or bowel control; treat as an emergency.",
+    "Superior vena cava obstruction causes facial and arm swelling with distended neck veins from blocked venous return to the heart.",
+    "Hypercalcaemia of malignancy causes nausea, thirst, polyuria, confusion, and constipation from calcium released by bone destruction.",
+    "Tumour lysis syndrome causes acute kidney injury, high potassium, high phosphate, and low calcium after rapid cancer cell breakdown.",
+    "Disseminated intravascular coagulation causes widespread clotting and bleeding, especially in acute promyelocytic leukaemia.",
+    "Raised intracranial pressure from brain metastases causes morning headache, vomiting, and papilloedema."
+   ]
+  },
+  {
+   "h": "Screening, follow-up and prognosis",
+   "p": "Tumour markers are proteins or hormones made by cancer cells or by the body in response to cancer. They help monitor treatment and detect recurrence, but a single raised value is not enough to diagnose cancer.",
+   "b": [
+    "Use markers for baseline measurement, monitoring treatment response, and surveillance after treatment; trends matter more than one value.",
+    "Never use a tumour marker alone to screen or diagnose; combine with history, examination, imaging, and biopsy.",
+    "Prostate-specific antigen tracks prostate cancer; rising levels after treatment may indicate recurrence.",
+    "Carcinoembryonic antigen tracks colorectal cancer; falling levels suggest response, rising levels suggest progression.",
+    "CA-125 tracks ovarian cancer; it can also rise in endometriosis, pregnancy, and other non-cancer conditions.",
+    "Alpha-fetoprotein and beta-human chorionic gonadotrophin track germ-cell tumours and gestational trophoblastic disease.",
+    "LDH is non-specific but helps assess tumour burden and prognosis in lymphoma and germ-cell tumours.",
+    "Follow-up plans individualise imaging and marker checks based on cancer type, stage, and treatment received."
+   ],
    "t": [
     {
-     "a": "Serum CA‑19‑9",
-     "b": "Is pancreatic/biliary cancer likely? – High (>37 U/mL) supports diagnosis; normal does not exclude early disease"
+     "a": "Prostate-specific antigen",
+     "b": "Tracks prostate cancer; trends guide treatment response and recurrence."
     },
     {
-     "a": "Serum LDH",
-     "b": "Is a germ‑cell tumour or lymphoma present? – Elevated LDH suggests high tumour burden or rapid cell turnover"
+     "a": "Carcinoembryonic antigen",
+     "b": "Tracks colorectal cancer; rising levels suggest progression or recurrence."
     },
     {
-     "a": "Serum inhibin",
-     "b": "Is a granulosa‑cell tumour suspected? – Raised inhibin B is specific; if assay unavailable, use ultrasound and histology"
+     "a": "CA-125",
+     "b": "Tracks ovarian cancer; can rise in benign conditions, so interpret with imaging."
+    },
+    {
+     "a": "Alpha-fetoprotein",
+     "b": "Tracks liver and germ-cell tumours; falling levels indicate treatment response."
+    },
+    {
+     "a": "Beta-human chorionic gonadotrophin",
+     "b": "Tracks gestational trophoblastic disease and germ-cell tumours."
+    },
+    {
+     "a": "Lactate dehydrogenase",
+     "b": "Non-specific marker of tumour burden and prognosis in lymphoma."
     }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapidly rising markers may signal tumour progression, metastasis, or treatment failure. Very high levels can cause paraneoplastic syndromes (e.g., hypercoagulability).",
-   "b": [
-    "Doubling of CA‑125 within weeks → consider recurrence",
-    "Sudden AFP rise after resection → possible residual disease"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying tumour (surgery, chemotherapy, radiotherapy). Marker trends guide response; supportive care includes managing paraneoplastic effects.",
-   "b": [
-    "Surgery removes primary source, often normalising markers",
-    "Platinum‑based chemotherapy for ovarian cancer reduces CA‑125",
-    "Anti‑emetics and anticoagulation for paraneoplastic symptoms"
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Serial measurement after treatment detects early recurrence. Lifestyle measures (smoking cessation, hepatitis B vaccination) lower risk of marker‑positive cancers.",
-   "b": [
-    "CA‑125 every 3‑6 months for 2 years post‑ovarian cancer",
-    "AFP every 6 months after HCC treatment"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Benign conditions that raise the same markers can mimic cancer.",
-   "b": [
-    "Endometriosis vs ovarian cancer (CA‑125)",
-    "Pregnancy vs choriocarcinoma (β‑hCG)",
-    "Acute hepatitis vs HCC (AFP)"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "False‑positive and false‑negative results are common; always interpret in clinical context.",
-   "b": [
-    "CA‑125 normal in early ovarian cancer",
-    "CEA normal in early colorectal cancer",
-    "AFP can be raised by liver regeneration after malaria"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe abdominal pain with rising CA‑125 (possible tumour rupture)",
-  "Rapid increase in β‑hCG in a pregnant woman (possible trophoblastic disease)",
-  "New jaundice with high AFP (possible hepatocellular carcinoma)"
+  "Rapidly enlarging lump",
+  "Unexplained weight loss",
+  "Persistent bone pain",
+  "Abnormal vaginal bleeding",
+  "Blood in urine",
+  "Jaundice",
+  "Neurological symptoms"
  ],
  "faq": [
   {
-   "q": "Can tumour markers be used for cancer screening?",
-   "a": "No, because of low specificity; they are used for monitoring known disease."
+   "q": "What is a tumour marker?",
+   "a": "A substance made by cancer cells or by the body in response to cancer, measured in blood or tissue."
   },
   {
-   "q": "What is the most useful marker for ovarian cancer?",
-   "a": "CA‑125, mainly for monitoring response and recurrence, not for initial screening."
+   "q": "Can a tumour marker diagnose cancer by itself?",
+   "a": "No. It supports diagnosis and monitoring but must be combined with history, examination, imaging and biopsy."
   },
   {
-   "q": "Why might AFP be high in a patient without cancer?",
-   "a": "Acute viral hepatitis, malaria, or liver regeneration can raise AFP transiently."
+   "q": "Why track trends rather than one value?",
+   "a": "A single result can be falsely high or normal; rising or falling serial values better show response or recurrence."
   }
  ],
  "exam": [
-  "Explain how CA‑125 is used in the staging and follow‑up of epithelial ovarian cancer.",
-  "List three tumour markers and the malignancies they are most associated with, including one benign condition that can raise each marker.",
-  "Interpret a rising AFP level after resection of a liver lesion: what does it suggest and what next steps are indicated?"
+  "List common tumour markers and their associated cancers — PSA for prostate cancer, CEA for colorectal cancer, CA-125 for ovarian cancer, AFP for hepatocellular carcinoma and germ cell tumours, hCG for gestational trophoblastic disease and germ cell tumours, LDH for lymphoma and germ cell tumours.",
+  "How are tumour markers used in clinical practice — To establish a baseline, monitor treatment response, and detect recurrence; trends over time are more useful than a single value.",
+  "Why are tumour markers not used alone for diagnosis — They can be raised in benign conditions and normal in early cancer, so imaging and histology are required.",
+  "What does a rising PSA after treatment suggest — Possible prostate cancer recurrence; confirm with repeat testing, imaging and clinical review before further treatment.",
+  "What does a rising CEA after colorectal cancer treatment suggest — Possible recurrence; assess with imaging and clinical examination before deciding management.",
+  "When is CA-125 most useful in ovarian cancer — Monitoring response to treatment and surveillance for recurrence; not a standalone screening test in average-risk women.",
+  "Which tumour markers guide germ cell tumour management — AFP and hCG, often with LDH, to diagnose, stage, monitor chemotherapy response and detect relapse.",
+  "Why avoid biopsy of a suspected hepatocellular carcinoma — Risk of tumour seeding along the needle track; diagnosis is often made with imaging and AFP in the appropriate context.",
+  "What investigations follow an elevated tumour marker — Targeted imaging such as ultrasound, CT or MRI, clinical assessment, and histology when indicated.",
+  "How should tumour marker results be interpreted in low-resource settings — Use trends, correlate with available imaging and pathology, and avoid treatment decisions based on a single abnormal value."
+ ],
+ "mcqs": [
+  {
+   "q": "A 62-year-old man has rising urinary symptoms. Which tumour marker is used for baseline and monitoring in prostate cancer?",
+   "o": [
+    "CA-125",
+    "CEA",
+    "AFP",
+    "PSA",
+    "hCG"
+   ],
+   "a": 3,
+   "e": "PSA is the accepted marker for prostate cancer baseline, response monitoring and surveillance. CA-125 is mainly ovarian, CEA mainly colorectal, AFP mainly hepatocellular or germ cell, hCG mainly gestational trophoblastic or germ cell."
+  },
+  {
+   "q": "A 55-year-old woman has an adnexal mass and elevated CA-125. What is the correct use of CA-125?",
+   "o": [
+    "Diagnostic alone",
+    "Screening all women",
+    "Monitoring response and surveillance",
+    "Definite proof of cancer",
+    "Replaces biopsy"
+   ],
+   "a": 2,
+   "e": "CA-125 aids monitoring response and surveillance but is not diagnostic alone and does not replace histology. It is not recommended for screening all women, and no single marker proves cancer."
+  },
+  {
+   "q": "A 60-year-old man with colorectal cancer has CEA measured before treatment. What is the best use of serial CEA?",
+   "o": [
+    "Establish initial diagnosis",
+    "Monitor treatment response and detect recurrence",
+    "Stage the tumour without imaging",
+    "Replace colonoscopy",
+    "Determine tumour grade"
+   ],
+   "a": 1,
+   "e": "Serial CEA trends are more useful than single values for monitoring response and surveillance after treatment. It is not diagnostic alone and does not replace colonoscopy or imaging for staging."
+  },
+  {
+   "q": "A 28-year-old man has a testicular mass and raised AFP and hCG. What do these markers indicate?",
+   "o": [
+    "Prostate cancer",
+    "Germ cell tumour",
+    "Hepatocellular carcinoma",
+    "Ovarian cancer",
+    "Breast cancer"
+   ],
+   "a": 1,
+   "e": "Raised AFP and hCG together are typical of testicular germ cell tumours and help select management. They are not markers of prostate, hepatocellular, ovarian or breast cancer."
+  },
+  {
+   "q": "A 50-year-old woman with ovarian cancer is completing primary treatment. How should CA-125 be used in follow-up?",
+   "o": [
+    "Single value decides cure",
+    "Trend over time guides surveillance",
+    "Replace CT imaging",
+    "Diagnose early cancer in asymptomatic women",
+    "Determine chemotherapy dose"
+   ],
+   "a": 1,
+   "e": "CA-125 trends over time are more useful than single values for surveillance after treatment. It does not replace imaging, is not used to diagnose cancer in asymptomatic women, and does not set chemotherapy dose."
+  },
+  {
+   "q": "A 45-year-old man has a liver mass and raised AFP. Which tumour is most likely?",
+   "o": [
+    "Hepatocellular carcinoma",
+    "Colorectal metastasis",
+    "Breast metastasis",
+    "Prostate metastasis",
+    "Renal cell carcinoma"
+   ],
+   "a": 0,
+   "e": "Raised AFP with a liver mass is most consistent with hepatocellular carcinoma. Colorectal, breast, prostate and renal metastases are not typically associated with isolated AFP elevation."
+  },
+  {
+   "q": "A 55-year-old male presents with painless jaundice and weight loss. CA19-9 is 450 U/mL. What is the most appropriate next step?",
+   "o": [
+    "Empiric antibiotics",
+    "CT abdomen with contrast",
+    "ERCP with stenting",
+    "PET-CT scan",
+    "Biopsy of the pancreas"
+   ],
+   "a": 2,
+   "e": "CA19-9 is elevated, suggesting pancreatic cancer. CT abdomen confirms diagnosis and local staging. ERCP is therapeutic for obstructive jaundice but not first-line diagnosis. Biopsy is reserved for unclear cases."
+  },
+  {
+   "q": "A 40-year-old female with a known ovarian mass has CA125 200 U/mL. Which statement is correct?",
+   "o": [
+    "CA125 confirms ovarian cancer",
+    "CA125 is diagnostic alone",
+    "Rising CA125 indicates disease progression",
+    "CA125 is normal in early stage",
+    "CA125 is elevated in all subtypes"
+   ],
+   "a": 2,
+   "e": "Rising CA125 is used to monitor response and detect recurrence. It is not diagnostic alone and can be normal in early-stage disease. It is not elevated in all ovarian cancer subtypes."
+  },
+  {
+   "q": "A 60-year-old male with prostate cancer has a rising PSA from 2 to 4 ng/mL over 6 months. What does this indicate?",
+   "o": [
+    "Prostate cancer recurrence",
+    "Benign prostatic hyperplasia",
+    "Prostatitis",
+    "Metastatic disease",
+    "Castration-resistant prostate cancer"
+   ],
+   "a": 0,
+   "e": "A rising PSA velocity or doubling time is the earliest sign of recurrence or progression. It does not automatically mean metastatic disease or castration-resistance without further assessment."
+  },
+  {
+   "q": "A patient with suspected Burkitt lymphoma has which tumour marker most useful for monitoring treatment response?",
+   "o": [
+    "LDH",
+    "AFP",
+    "CEA",
+    "CA19-9",
+    "PSA"
+   ],
+   "a": 0,
+   "e": "LDH is a non-specific but important tumour marker in aggressive lymphomas like Burkitt. It correlates with tumour burden and treatment response. Other markers are not relevant for lymphoma."
+  },
+  {
+   "q": "A 30-year-old female presents with lower abdominal pain and a pelvic mass. AFP is elevated. What is the most likely diagnosis?",
+   "o": [
+    "Endometriosis",
+    "Ovarian germ cell tumour",
+    "Cervical cancer",
+    "Uterine fibroid",
+    "Pelvic inflammatory disease"
+   ],
+   "a": 1,
+   "e": "Elevated AFP in a young female with an adnexal mass strongly suggests an ovarian yolk sac tumour, a germ cell tumour. Other options do not raise AFP."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain why tumour markers are not used alone for cancer diagnosis and how trends improve their utility.",
+   "marks": 5,
+   "answer": "Tumour markers can be elevated in benign conditions and normal in early cancer, so a single value lacks specificity. Serial measurements show rising or falling patterns that correlate with tumour burden, treatment response, or recurrence, providing clinical context and increasing diagnostic confidence."
+  },
+  {
+   "q": "List three common tumour markers and the primary malignancies they are associated with.",
+   "marks": 5,
+   "answer": "Prostate‑specific antigen (PSA) – prostate cancer; carcinoembryonic antigen (CEA) – colorectal, pancreatic, breast cancers; cancer antigen‑125 (CA‑125) – epithelial ovarian cancer."
+  },
+  {
+   "q": "Describe how CA‑125 is used in the management of ovarian cancer in low‑resource settings.",
+   "marks": 5,
+   "answer": "Baseline CA‑125 is measured at diagnosis, then repeated after surgery and during chemotherapy cycles. A falling level indicates response; a rise after completion suggests recurrence, prompting imaging or referral for further treatment."
+  },
+  {
+   "q": "What is the role of AFP and β‑hCG in the work‑up of a young adult with a testicular mass?",
+   "marks": 5,
+   "answer": "AFP is elevated in non‑seminomatous germ‑cell tumours (yolk‑sac, embryonal); β‑hCG rises in choriocarcinoma and some seminomas. Their levels help classify tumour type, guide staging, and monitor post‑orchiectomy response."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the principles of using tumour markers in the diagnosis, staging, and follow‑up of common solid tumours, including their limitations.",
+   "marks": 20,
+   "answer": "**Diagnosis (5 marks)** Tumour markers are measured when a malignancy is suspected; they may support a diagnosis but are not definitive because benign diseases and normal states can raise levels. For example, PSA may be high in prostatitis, and CA‑125 can rise in endometriosis. **Staging (5 marks)** Certain markers correlate with tumour burden and spread. Elevated CEA often indicates advanced colorectal disease; high AFP suggests metastatic germ‑cell tumours. Marker levels are combined with imaging to assign stage. **Monitoring Treatment Response (5 marks)** Serial measurements before each chemotherapy cycle or after surgery allow assessment of tumour regression. A consistent decline signals effective therapy; a plateau or rise may prompt regimen change. **Surveillance (5 marks)** After curative treatment, markers are checked at regular intervals (e.g., CA‑125 every 3 months for ovarian cancer). Early detection of recurrence enables timely intervention. In low‑resource hospitals, marker assays are inexpensive and can reduce reliance on costly imaging. **Limitations (throughout)** Sensitivity and specificity vary; false‑positives cause anxiety, false‑negatives miss disease. Biological variability and laboratory differences affect cut‑offs. Markers should always be interpreted with clinical findings and imaging."
+  },
+  {
+   "q": "Outline the investigative pathway for a woman presenting with a pelvic mass in a low‑resource East African hospital, emphasizing the role of tumour markers and appropriate imaging.",
+   "marks": 20,
+   "answer": "**Initial Clinical Assessment (4 marks)** History (age, menopausal status, bleeding, family cancer), physical exam, and basic labs are obtained. Pelvic examination determines mass size and mobility. **First‑Line Imaging (4 marks)** Trans‑abdominal ultrasound is performed; it identifies cystic versus solid components and assesses ascites. In resource‑limited settings, it is the primary imaging tool. **Tumour‑Marker Panel (4 marks)** Serum CA‑125 is measured for suspected epithelial ovarian cancer; AFP and β‑hCG are added if the patient is pre‑menopausal to detect germ‑cell tumours. Normal markers with benign‑appearing ultrasound may allow observation. **Referral Imaging (4 marks)** If ultrasound shows solid, multilocular, or vascularised mass, or markers are markedly elevated, a referral for CT chest‑abdomen‑pelvis (or MRI if available) is made to stage disease and look for metastases. **Multidisciplinary Decision (4 marks)** Results are discussed in a tumour board or with senior surgeon. High CA‑125 with suspicious imaging leads to planned laparotomy or minimally invasive surgery; normal markers and benign imaging may lead to watchful waiting. Throughout, patient counseling and consent respect cultural context and resource constraints."
+  }
  ],
  "related": [
-  "Cancer staging",
-  "Paraneoplastic syndromes",
-  "Serum biochemistry",
-  "Oncologic imaging",
-  "Chemotherapy monitoring",
+  "Prostate cancer",
+  "Colorectal cancer",
+  "Ovarian cancer",
   "Hepatocellular carcinoma",
-  "Germ‑cell tumours",
-  "Pancreatic cancer"
+  "Germ cell tumour",
+  "Gestational trophoblastic disease",
+  "Lymphoma",
+  "Breast cancer"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

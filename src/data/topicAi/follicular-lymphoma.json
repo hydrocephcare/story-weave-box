@@ -1,196 +1,484 @@
 {
  "medical": true,
- "title": "Follicular Lymphoma",
+ "clinicalScope": "Follicular lymphoma in adults presenting to East African and low-resource hospitals.",
+ "title": "Follicular Lymphoma Pathology",
  "subject": "Pathology",
- "summary": "Follicular lymphoma is an indolent B‑cell non‑Hodgkin lymphoma characterized by nodular growth and BCL2 over‑expression due to t(14;18). It presents with painless lymphadenopathy and may transform to aggressive disease.",
+ "summary": "Follicular lymphoma is a slow-growing cancer of B lymphocytes that forms painless lumps in the neck, armpits or groin. Technically it is a low-grade non-Hodgkin lymphoma arising from germinal centre B cells, usually driven by the t(14;18) translocation that overproduces BCL2 and stops cells dying normally.",
  "aka": [
-  "Follicular NHL"
+  "nodular lymphoma"
+ ],
+ "glance": [
+  {
+   "a": "Arises from",
+   "b": "Germinal centre B lymphocytes."
+  },
+  {
+   "a": "Red flag",
+   "b": "Painless enlarged lymph nodes that persist."
+  },
+  {
+   "a": "Confirmed by",
+   "b": "Excision biopsy showing follicular B-cell pattern and BCL2 positivity."
+  },
+  {
+   "a": "Treatment",
+   "b": "Watch and wait early; chemo-immunotherapy when symptomatic."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Follicular lymphoma (FL) is a germinal‑centre B‑cell neoplasm with a nodular architecture. Diagnosis requires histology showing a mixture of centrocytes and centroblasts and confirmation of the t(14;18) translocation or BCL2 over‑expression.",
+   "h": "Definition and classification",
+   "p": "Follicular lymphoma is a low-grade non-Hodgkin lymphoma made of neoplastic germinal centre B cells forming follicular patterns in lymph nodes. It is classified by grade 1 to 3 based on the number of large centroblast cells seen.",
    "b": [
-    "Nodular pattern on excisional lymph node biopsy",
-    "Centrocytes (small cleaved cells) dominate; ≤5 centroblasts/HPF = grade 1, 6‑15 = grade 2, >15 = grade 3",
-    "Immunophenotype: CD20+, CD10+, BCL2+, BCL6+, Ki‑67 low"
+    "A low-grade B-cell non-Hodgkin lymphoma with nodular growth pattern.",
+    "Grade 1 to 3A are indolent; grade 3B behaves like diffuse large B-cell lymphoma.",
+    "Neoplastic cells resemble normal germinal centre centrocytes and centroblasts.",
+    "Can involve lymph nodes, bone marrow, spleen and sometimes extranodal sites.",
+    "May transform into a more aggressive diffuse large B-cell lymphoma over time.",
+    "Distinct from Burkitt lymphoma, which is high-grade and driven by MYC."
+   ]
+  },
+  {
+   "h": "Epidemiology and risk factors",
+   "p": "Follicular lymphoma mainly affects adults, with risk rising with age, and is more common in high-income regions than in parts of Africa and Asia. Exact Kenyan incidence figures are not reliably available.",
+   "b": [
+    "Most common in adults over 60 years; rare in children.",
+    "More frequent in North America and Europe; less common in Asian and African populations.",
+    "Seen in adult medical wards in Kenya and East Africa, usually with painless lymphadenopathy.",
+    "No clear infectious cause established in East Africa; HIV association is weaker than for other lymphomas.",
+    "Family history and autoimmune disease may slightly increase risk.",
+    "No proven occupational or environmental cause in low-resource settings."
+   ]
+  },
+  {
+   "h": "Cell of origin, markers and cytogenetics",
+   "p": "The tumour arises from germinal centre B cells in lymphoid follicles and typically expresses B-cell markers with BCL2 overexpression. The defining genetic event is the t(14;18) translocation.",
+   "b": [
+    "Cell of origin: germinal centre B lymphocyte.",
+    "Markers: CD19, CD20, CD22, CD10 and BCL2 positive; CD5 and cyclin D1 negative.",
+    "BCL2 is absent in normal germinal centre cells but overexpressed in follicular lymphoma.",
+    "About 85 percent carry t(14;18) joining BCL2 on chromosome 18 to IGH on chromosome 14.",
+    "This translocation prevents normal programmed cell death, allowing cell accumulation.",
+    "Additional mutations in epigenetic regulators such as KMT2D and EZH2 may occur."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The t(14;18) translocation places BCL2 under immunoglobulin control, causing prolonged B-cell survival and follicular expansion. Over years this produces painless lymphadenopathy and may later transform to aggressive disease.",
+   "b": [
+    "t(14;18) fuses BCL2 to the immunoglobulin heavy chain locus.",
+    "BCL2 overexpression blocks apoptosis in germinal centre B cells.",
+    "Surplus B cells form neoplastic follicles in lymph nodes.",
+    "Painless, rubbery lymph node enlargement appears in neck, armpit or groin.",
+    "Bone marrow involvement can cause anaemia or low blood counts.",
+    "Transformation to diffuse large B-cell lymphoma causes rapid node growth and systemic symptoms."
+   ]
+  },
+  {
+   "h": "Pathology: blood film, marrow and node",
+   "p": "Follicular lymphoma is a slow-growing B-cell lymphoma that forms nodules in lymph nodes and can involve marrow and blood.",
+   "b": [
+    "Nodes show follicular nodules of small cleaved cells with angular nuclei and some larger centroblasts.",
+    "Neoplastic cells overexpress BCL2, normally absent from germinal centre B cells.",
+    "About 85% carry t(14;18), fusing BCL2 on chromosome 18 to the immunoglobulin heavy chain gene on chromosome 14.",
+    "Marrow may show paratrabecular lymphoid aggregates; blood film may show atypical lymphoid cells.",
+    "Common sites include lymph nodes, spleen, bone marrow and Waldeyer ring.",
+    "Affected organs can enlarge without causing pain."
+   ]
+  },
+  {
+   "h": "Clinical features: marrow failure and infiltration",
+   "p": "Patients often present with painless lymphadenopathy; marrow involvement can reduce blood cell production.",
+   "b": [
+    "Painless, slowly enlarging lymph nodes in neck, armpits or groin are the usual first sign.",
+    "Splenomegaly may cause early fullness or discomfort in the left upper abdomen.",
+    "Marrow infiltration can cause anaemia, tiredness, pallor and breathlessness on exertion.",
+    "Low platelets may cause easy bruising, nosebleeds or gum bleeding.",
+    "Low neutrophils increase risk of bacterial infections.",
+    "B symptoms include unexplained fever, drenching night sweats and weight loss."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Diagnosis rests on node biopsy and immunophenotyping; staging assesses disease spread and marrow function.",
+   "b": [
+    "Ann Arbor stage I means one nodal region; stage IV means extranodal disease beyond lymph nodes.",
+    "FLIPI uses age, stage, haemoglobin, LDH and nodal count to estimate prognosis.",
+    "Transformation to diffuse large B-cell lymphoma may cause rapid nodal growth and rising LDH.",
+    "HIV testing is relevant in settings where immunosuppression is common.",
+    "Lymphocyte count is part of FLIPI, not the general IPI used for aggressive lymphomas."
    ],
    "t": [
     {
      "a": "Excisional lymph node biopsy",
-     "b": "Confirms histologic grade and architecture; essential for definitive diagnosis"
+     "b": "Confirms follicular architecture and B-cell immunophenotype; CD10 and BCL2 positive, CD5 negative."
     },
     {
-     "a": "FISH for t(14;18) or PCR for IGH‑BCL2",
-     "b": "Detects the hallmark translocation; if unavailable, rely on immunohistochemistry for BCL2"
+     "a": "Bone marrow aspirate and trephine biopsy",
+     "b": "Shows paratrabecular lymphoid aggregates; supports staging and detects marrow failure."
     },
     {
-     "a": "Flow cytometry of fine‑needle aspirate (if biopsy not feasible)",
-     "b": "Shows clonal CD19+/CD20+ B‑cells with light‑chain restriction; supports diagnosis when tissue not accessible"
+     "a": "Full blood count",
+     "b": "Detects anaemia, thrombocytopenia or lymphopenia caused by marrow infiltration."
+    },
+    {
+     "a": "LDH and beta-2 microglobulin",
+     "b": "Raised values indicate higher tumour burden and worse prognosis."
+    },
+    {
+     "a": "CT chest, abdomen and pelvis",
+     "b": "Maps nodal and extranodal disease for staging."
+    },
+    {
+     "a": "FISH or PCR for t(14;18)",
+     "b": "Detects BCL2-IgH fusion; supports diagnosis but is not required in every case."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging follows the Ann Ann Arbor system (I–IV) and the FL International Prognostic Index (FLIPI) predicts outcome.",
+   "h": "Differential diagnosis",
+   "p": "Other causes of painless lymphadenopathy and marrow lymphoid aggregates must be distinguished.",
    "b": [
-    "Ann Ann Arbor stage based on nodal/extranodal sites and systemic symptoms",
-    "FLIPI factors: age > 60, hemoglobin < 12 g/dL, LDH ↑, >4 nodal sites, stage III/IV"
+    "Reactive lymphadenopathy from infection shows preserved architecture without BCL2 monoclonal expansion.",
+    "Chronic lymphocytic leukaemia shows CD5-positive small lymphocytes and peripheral blood lymphocytosis.",
+    "Mantle cell lymphoma carries t(11;14) and cyclin D1, usually more aggressive.",
+    "Burkitt lymphoma carries t(8;14) and MYC, with starry-sky histology and rapid growth.",
+    "Tuberculous lymphadenitis is common in East Africa and may cause caseating necrosis.",
+    "Metastatic carcinoma can enlarge nodes but lacks follicular B-cell immunophenotype."
+   ]
+  },
+  {
+   "h": "Staging and risk groups",
+   "p": "Follicular lymphoma is staged by the Ann Arbor system and risk stratified by the Follicular Lymphoma International Prognostic Index (FLIPI).",
+   "b": [
+    "Stage I: single lymph node region, treatment may be observation or local radiotherapy.",
+    "Stage II: two or more nodal regions on same side of diaphragm, often managed with systemic therapy.",
+    "Stage III/IV: nodal disease across diaphragm or extranodal involvement, requires combination chemotherapy.",
+    "FLIPI score 0–1: low risk, 2–3: intermediate, 4–5: high risk, influencing choice of therapy."
    ],
    "t": [
     {
-     "a": "CT chest/abdomen/pelvis (or ultrasound where CT unavailable)",
-     "b": "Assigns Ann Ann Arbor stage; if imaging not possible, clinical exam and chest X‑ray give approximate stage"
-    },
-    {
-     "a": "Baseline labs (CBC, LDH, β2‑microglobulin, hepatitis B/C serology)",
-     "b": "Provides FLIPI variables; guides risk‑adapted therapy"
+     "a": "FLIPI",
+     "b": "Assesses age, Ann Arbor stage, serum LDH, hemoglobin, and number of nodal sites; predicts 5‑year survival."
     }
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "FL arises from acquired genetic events; the dominant cause is the t(14;18)(q32;q21) translocation leading to BCL2 over‑expression. In low‑resource settings, co‑existing infections (HIV, hepatitis B) can accelerate disease or affect treatment choices.",
+   "h": "Management by risk group",
+   "p": "Treatment is tailored to stage and FLIPI risk, balancing efficacy with toxicity in low‑resource settings.",
    "b": [
-    "t(14;18) translocation → BCL2 over‑expression (apoptosis resistance)",
-    "Chronic immune stimulation (e.g., HIV infection)",
-    "Environmental factors: pesticide exposure, chronic antigenic drive"
-   ],
-   "t": [
-    {
-     "a": "HIV testing",
-     "b": "Identifies co‑infection that may alter prognosis and dictate antiretroviral therapy before chemotherapy"
-    }
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Patients usually have painless, generalized lymphadenopathy. B symptoms (fever, night sweats, weight loss) are less common early but may appear with higher grade or transformation.",
-   "b": [
-    "Enlarged, non‑tender peripheral nodes",
-    "Occasional splenomegaly",
-    "Rarely, extranodal masses (e.g., gastrointestinal polyps)"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "A stepwise approach balances diagnostic certainty with resource constraints.",
-   "b": [
-    "Physical exam for nodal distribution and organomegaly",
-    "Basic labs: CBC, LDH, liver/renal function"
-   ],
-   "t": [
-    {
-     "a": "Ultrasound of abdomen",
-     "b": "Detects splenomegaly or intra‑abdominal nodes when CT unavailable"
-    },
-    {
-     "a": "Bone marrow aspirate/biopsy",
-     "b": "Assesses marrow involvement; required for staging if peripheral blood shows cytopenias"
-    },
-    {
-     "a": "PET‑CT (if accessible)",
-     "b": "Defines metabolic activity, helps detect transformation; if not available, rely on CT and clinical assessment"
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Rapid nodal growth, new B symptoms, or laboratory evidence of transformation demand urgent reassessment.",
-   "b": [
-    "Transformation to diffuse large B‑cell lymphoma (DLBCL)",
-    "Hyperviscosity from high tumor burden",
-    "Severe cytopenias from marrow infiltration"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Therapy is risk‑adapted. Low‑grade, asymptomatic disease may be observed; symptomatic or high‑risk disease requires immunochemotherapy.",
-   "b": [
-    "Watch‑and‑wait for stage I–II, grade 1–2, no B symptoms",
-    "R‑CHOP (rituximab + cyclophosphamide, doxorubicin, vincristine, prednisone) for symptomatic or high‑grade disease",
-    "R‑CVP (rituximab + cyclophosphamide, vincristine, prednisone) when anthracycline toxicity is a concern"
+    "Low‑risk: watchful waiting until symptomatic or progressive disease.",
+    "Intermediate‑risk: rituximab plus chlorambucil or bendamustine, with dose adjustments for renal function.",
+    "High‑risk: rituximab‑based combination chemotherapy, considering local availability of drugs.",
+    "Maintenance rituximab every 6–12 weeks for up to 2 years in responders.",
+    "Palliative radiotherapy for localized bulky disease or symptomatic sites."
    ],
    "t": [
     {
      "a": "Rituximab",
-     "b": "Targets CD20 on B‑cells; essential for all chemo‑regimens; avoid in active hepatitis B without prophylaxis"
-    },
-    {
-     "a": "Cyclophosphamide",
-     "b": "Alkylating agent; preferred over doxorubicin if cardiac disease or limited monitoring of cardiac function"
-    },
-    {
-     "a": "Supportive care – growth factor (G‑CSF) if neutropenia risk high, prophylactic antibiotics in HIV",
-     "b": "Reduces infection risk; G‑CSF use guided by ANC < 500 µL"
+     "b": "Anti‑CD20 monoclonal antibody; depletes B cells, used in all risk groups."
     }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term surveillance detects relapse or transformation.",
+   "h": "Pharmacology of the anticancer drugs used",
+   "p": "Key agents include rituximab, chlorambucil, bendamustine, and rituximab‑based combinations; understanding their mechanisms and toxicities is essential.",
    "b": [
-    "Clinical review every 3–6 months for the first 2 years, then 6–12 months",
-    "CBC, LDH, and physical exam at each visit",
-    "Repeat imaging (ultrasound or CT) if new symptoms or rising LDH"
+    "Rituximab: binds CD20, induces complement‑mediated cytotoxicity; monitor for infusion reactions and hepatitis B reactivation.",
+    "Chlorambucil: alkylating agent, metabolised by CYP2B6; monitor CBC, avoid in pregnancy, prevent alopecia with scalp cooling.",
+    "Bendamustine: alkylating‑purine analog, hepatically cleared; monitor for myelosuppression, prevent infections with prophylactic antibiotics.",
+    "Rituximab‑CHOP: combines rituximab with cyclophosphamide, doxorubicin, vincristine, prednisone; monitor cardiac function, neuropathy, and neutropenia.",
+    "Supportive care: growth factors, anti‑emetics, and infection prophylaxis tailored to local drug availability."
+   ],
+   "t": [
+    {
+     "a": "CBC",
+     "b": "Baseline and weekly monitoring for neutropenia, thrombocytopenia, and anemia."
+    },
+    {
+     "a": "Liver function tests",
+     "b": "Baseline and periodic monitoring for hepatotoxicity, especially with bendamustine."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Several indolent lymphomas share nodular patterns.",
+   "h": "Complications and oncological emergencies",
+   "p": "Follicular lymphoma can lead to rapid transformation, tumor lysis, and organ infiltration, requiring prompt recognition.",
    "b": [
-    "Mantle‑cell lymphoma – cyclin D1 positivity, t(11;14)",
-    "Nodular lymphocyte‑predominant Hodgkin lymphoma – CD20+, CD15‑, CD30‑",
-    "Chronic lymphocytic leukemia – diffuse pattern, CD5+"
+    "Transformation to diffuse large B‑cell lymphoma: rapid enlarging nodes, systemic symptoms, requires aggressive chemotherapy.",
+    "Tumor lysis syndrome: hyperuricemia, hyperphosphatemia, hypocalcemia; prevent with hydration and allopurinol.",
+    "Massive splenomegaly: risk of rupture, treat with splenectomy or radiation.",
+    "Bacterial sepsis from neutropenia: early antibiotics and G‑CSF support.",
+    "Immune‑mediated cytopenias: monitor blood counts, treat with steroids or rituximab."
+   ],
+   "t": [
+    {
+     "a": "LDH",
+     "b": "Elevated levels suggest high tumour burden or transformation."
+    },
+    {
+     "a": "CT/MRI",
+     "b": "Assess extranodal disease and organ involvement."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Certain findings may appear normal despite active disease.",
+   "h": "Screening, follow-up and prognosis",
+   "p": "Follicular lymphoma is a slow-growing B-cell lymphoma that often recurs after treatment and may transform into a faster-growing lymphoma. Long-term follow-up is needed to detect relapse and transformation early.",
    "b": [
-    "LDH can be normal in low‑grade FL; do not rely on it alone for staging",
-    "Peripheral blood may lack circulating lymphoma cells; marrow biopsy still required if suspicion high"
+    "No routine screening exists; disease is usually found after painless lymph node enlargement is reported or detected.",
+    "Use FLIPI at diagnosis to estimate prognosis; it uses age, stage, haemoglobin, lactate dehydrogenase and number of nodal areas.",
+    "Follow-up typically includes history, examination, blood tests and imaging at regular intervals after treatment.",
+    "Watch for rapid node growth, new systemic symptoms or rising lactate dehydrogenase, which may suggest transformation to diffuse large B-cell lymphoma.",
+    "Transformation requires biopsy and usually changes treatment to more intensive chemotherapy or immunotherapy.",
+    "Many patients have long survival, but relapse is common and repeated treatment may be needed over years."
+   ],
+   "t": [
+    {
+     "a": "FLIPI score",
+     "b": "Estimates prognosis using five factors: age over 60, stage III-IV, haemoglobin below 120 g/L, lactate dehydrogenase above normal, and four or more nodal areas."
+    },
+    {
+     "a": "Lymph node biopsy",
+     "b": "Confirms transformation if histology shows diffuse large B-cell morphology instead of the original follicular pattern."
+    },
+    {
+     "a": "Computed tomography scan",
+     "b": "Detects nodal or organ relapse during follow-up by showing new or enlarging masses."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden increase in node size, new B symptoms, or rapid rise in LDH – possible transformation",
-  "Severe cytopenias causing infection or bleeding"
+  "Rapidly enlarging lymph nodes",
+  "Persistent unexplained fever",
+  "Drenching night sweats",
+  "Unintentional weight loss",
+  "New abdominal swelling or pain",
+  "Severe fatigue or shortness of breath",
+  "Easy bleeding or bruising"
  ],
  "faq": [
   {
-   "q": "Why is rituximab used in all regimens?",
-   "a": "It binds CD20, depleting malignant B‑cells and improves response rates without adding significant organ toxicity."
+   "q": "What is follicular lymphoma?",
+   "a": "A slow-growing B-cell non-Hodgkin lymphoma that forms nodules in lymph nodes and often involves bone marrow and spleen."
   },
   {
-   "q": "Can follicular lymphoma be cured?",
-   "a": "It is generally incurable but highly controllable; long‑term remission is common with appropriate therapy."
+   "q": "What genetic change is typical?",
+   "a": "The t(14;18) translocation moves the BCL2 gene next to the immunoglobulin heavy chain locus, causing BCL2 overexpression and prolonged cell survival."
   },
   {
-   "q": "When is watch‑and‑wait appropriate?",
-   "a": "In asymptomatic, low‑grade disease without bulky nodes or organ compromise, observation avoids unnecessary toxicity."
+   "q": "Can it become more aggressive?",
+   "a": "Yes, it can transform into diffuse large B-cell lymphoma, usually suggested by rapid node growth and new systemic symptoms."
   }
  ],
  "exam": [
-  "A 45‑year‑old with painless cervical nodes and no B symptoms – what is the next diagnostic step and why? — Excisional node biopsy to obtain histology and grade; fine‑needle aspirate is insufficient.",
-  "How does the t(14;18) translocation drive follicular lymphoma pathogenesis? — It places BCL2 under the IGH enhancer, causing over‑expression of an anti‑apoptotic protein.",
-  "A patient on R‑CHOP develops rising transaminases – which drug is most likely responsible and what should you do? — Doxorubicin is hepatotoxic; consider dose reduction or switch to R‑CVP.",
-  "What features on histology distinguish grade 3 follicular lymphoma from transformed DLBCL? — Grade 3 has >15 centroblasts/HPF but retains follicular architecture; DLBCL shows diffuse sheets of large cells.",
-  "In a low‑resource clinic without PET‑CT, how would you assess for transformation? — Rely on rapid clinical deterioration, new B symptoms, rising LDH, and repeat CT or ultrasound plus repeat biopsy of the most suspicious node.",
-  "Why is anthracycline (doxorubicin) avoided in patients with limited cardiac monitoring? — It can cause irreversible cardiomyopathy; without echocardiography you should use anthracycline‑free regimens.",
-  "How does HIV infection modify the management of follicular lymphoma? — Requires antiretroviral therapy, prophylaxis for hepatitis B reactivation, and may favor less intensive chemo due to immunosuppression.",
-  "What red‑flag laboratory change suggests transformation to aggressive lymphoma? — Sudden LDH rise > 2 × upper limit of normal or new cytopenias."
+  "What is the typical morphology? — Nodular proliferation of small cleaved centrocytes with variable larger centroblasts; follicular pattern rather than diffuse.",
+  "Which translocation is characteristic? — t(14;18) fusing BCL2 on chromosome 18 to the immunoglobulin heavy chain locus on chromosome 14.",
+  "How does it differ from Burkitt lymphoma? — Burkitt has t(8;14) involving MYC, a diffuse starry-sky pattern, and very aggressive growth; follicular lymphoma has t(14;18), nodular pattern, and indolent course.",
+  "How does it differ from mantle cell lymphoma? — Mantle cell has t(11;14) with cyclin D1 overexpression and usually a more aggressive course.",
+  "What does transformation mean? — Conversion to diffuse large B-cell lymphoma, suspected with rapid lymph node enlargement and new B symptoms.",
+  "Which sites are commonly involved? — Lymph nodes, bone marrow, and spleen; extranodal disease is less frequent at presentation.",
+  "Why is lymphocyte count not part of IPI? — IPI uses age, stage, LDH, performance status, and number of extranodal sites; lymphocyte count is part of FLIPI instead.",
+  "What are common systemic symptoms? — Painless lymphadenopathy, fatigue, night sweats, fever, and weight loss.",
+  "How is splenomegaly relevant? — Lymphoid infiltration of the spleen is common and may cause abdominal fullness or early satiety.",
+  "What should prompt urgent review? — Rapid node growth, high fever, drenching sweats, weight loss, bleeding, or breathing difficulty."
+ ],
+ "mcqs": [
+  {
+   "q": "A 58-year-old has painless enlarged cervical lymph nodes for 8 months. Biopsy shows nodular proliferation of small cleaved cells with angular nuclei. Which translocation is most characteristic?",
+   "o": [
+    "t(8;14)",
+    "t(11;14)",
+    "t(14;18)",
+    "t(2;5)",
+    "t(9;22)"
+   ],
+   "a": 2,
+   "e": "Follicular lymphoma characteristically carries t(14;18), placing BCL2 next to the immunoglobulin heavy chain locus. t(8;14) is Burkitt lymphoma, t(11;14) is mantle cell lymphoma, t(2;5) is anaplastic large cell lymphoma, and t(9;22) is chronic myeloid leukaemia."
+  },
+  {
+   "q": "Which mechanism explains BCL2 overexpression in follicular lymphoma?",
+   "o": [
+    "Increased germinal centre apoptosis",
+    "Constitutive anti-apoptotic signalling",
+    "MYC-driven proliferation",
+    "Cyclin D1 cell-cycle activation",
+    "ALK kinase activation"
+   ],
+   "a": 1,
+   "e": "BCL2 blocks apoptosis, allowing prolonged survival of germinal centre B cells. MYC drives Burkitt lymphoma, cyclin D1 drives mantle cell lymphoma, and ALK drives anaplastic large cell lymphoma."
+  },
+  {
+   "q": "A lymph node biopsy from a patient with follicular lymphoma shows large centroblasts mixed with centrocytes. Which feature most strongly suggests transformation to diffuse large B-cell lymphoma?",
+   "o": [
+    "Nodular architecture",
+    "Small cleaved cells only",
+    "Diffuse sheets of large cells",
+    "Reactive germinal centres",
+    "Sin histiocytes"
+   ],
+   "a": 2,
+   "e": "Transformation is indicated by diffuse sheets of large centroblasts replacing the follicular pattern. Nodular architecture and small cleaved cells support low-grade follicular lymphoma; reactive germinal centres and sinus histiocytes are not diagnostic of transformation."
+  },
+  {
+   "q": "Which investigation is most useful to confirm the t(14;18) translocation in follicular lymphoma?",
+   "o": [
+    "Serum lactate dehydrogenase",
+    "Flow cytometry for CD10 and BCL2",
+    "Fluorescence in situ hybridisation",
+    "Bone marrow aspirate",
+    "Lymph node excisional biopsy"
+   ],
+   "a": 2,
+   "e": "Fluorescence in situ hybridisation directly detects the BCL2-IGH fusion from t(14;18). Flow cytometry supports B-cell phenotype but does not prove the translocation; LDH is prognostic; bone marrow assesses stage; biopsy establishes morphology."
+  },
+  {
+   "q": "A patient with follicular lymphoma has enlarged lymph nodes, fever, night sweats, and weight loss. Which stage grouping includes these systemic symptoms?",
+   "o": [
+    "Stage I",
+    "Stage II",
+    "Stage III",
+    "Stage IV",
+    "B symptoms"
+   ],
+   "a": 4,
+   "e": "Fever, night sweats, and weight loss are B symptoms and are added to the Ann Arbor stage. They are not themselves a numeric stage and can occur with stage I through IV disease."
+  },
+  {
+   "q": "Which feature is part of the Follicular Lymphoma International Prognostic Index but not the standard International Prognostic Index?",
+   "o": [
+    "Age over 60 years",
+    "Lymphocyte count",
+    "Lactate dehydrogenase level",
+    "Extranodal sites",
+    "Performance status"
+   ],
+   "a": 1,
+   "e": "FLIPI includes haemoglobin, number of nodal areas, stage, lactate dehydrogenase, and lymphocyte count. The standard IPI does not include lymphocyte count."
+  },
+  {
+   "q": "A 55-year-old male presents with painless lymphadenopathy in East Africa. Biopsy shows nodular proliferation of small cleaved cells. Which translocation is characteristic?",
+   "o": [
+    "t(8;14)",
+    "t(11;14)",
+    "t(14;18)",
+    "t(15;17)",
+    "t(9;22)"
+   ],
+   "a": 2,
+   "e": "The t(14;18) translocation fuses BCL2 to IgH, defining follicular lymphoma. t(8;14) defines Burkitt lymphoma. t(11;14) defines mantle cell lymphoma."
+  },
+  {
+   "q": "A patient with follicular lymphoma is found to have splenomegaly. What is the most likely explanation?",
+   "o": [
+    "Hepatic congestion",
+    "Lymphoid infiltration",
+    "Malaria co-infection",
+    "Tuberculosis",
+    "Metastatic carcinoma"
+   ],
+   "a": 1,
+   "e": "Splenomegaly in follicular lymphoma is due to lymphoid infiltration of the spleen, a common feature. Hepatic congestion and TB cause different patterns."
+  },
+  {
+   "q": "A patient with follicular lymphoma on observation develops transformation to aggressive lymphoma. Which histology is most likely?",
+   "o": [
+    "Small cleaved cells",
+    "Starry sky pattern",
+    "Diffuse large B-cell",
+    "Lymphocytoid",
+    "Small non-cleaved"
+   ],
+   "a": 2,
+   "e": "Transformation of follicular lymphoma most commonly transforms into diffuse large B-cell lymphoma (DLBCL). The starry sky pattern is typical of Burkitt lymphoma."
+  },
+  {
+   "q": "In resource-limited settings, which factor most influences treatment decisions for follicular lymphoma?",
+   "o": [
+    "Age under 60",
+    "Performance status",
+    "Availability of rituximab",
+    "Genetic testing",
+    "Family history"
+   ],
+   "a": 2,
+   "e": "In low-resource settings, availability of targeted agents like rituximab often dictates treatment choice, as standard chemoimmunotherapy may be inaccessible."
+  },
+  {
+   "q": "A 60-year-old male with follicular lymphoma presents with B symptoms. Which scoring system guides prognosis?",
+   "o": [
+    "AJCC TNM only",
+    "FLIPI",
+    "Ann Arbor",
+    "Cotswold",
+    "Rai"
+   ],
+   "a": 1,
+   "e": "The Follicular Lymphoma International Prognostic Index (FLIPI) is the validated scoring system for prognosis in follicular lymphoma, incorporating age, stage, LDH, hemoglobin, and performance status."
+  },
+  {
+   "q": "A patient with follicular lymphoma is found to have anemia. What is the most common cause?",
+   "o": [
+    "Iron deficiency",
+    "Autoimmune hemolysis",
+    "Bone marrow infiltration",
+    "Gastrointestinal bleeding",
+    "Chronic disease alone"
+   ],
+   "a": 2,
+   "e": "Anemia in follicular lymphoma is most commonly due to bone marrow infiltration by neoplastic cells, though chronic disease and GI involvement can contribute."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathogenesis of follicular lymphoma.",
+   "marks": 5,
+   "answer": "Follicular lymphoma arises from germinal centre B cells. About 85% carry t(14;18), placing BCL2 next to the immunoglobulin heavy chain gene. This causes BCL2 overexpression, blocking apoptosis and allowing abnormal B cells to accumulate. Neoplastic cells form nodular follicles in lymph nodes."
+  },
+  {
+   "q": "List the five FLIPI adverse prognostic factors.",
+   "marks": 5,
+   "answer": "Age 60 years or more, Ann Arbor stage III or IV, haemoglobin below 120 grams per litre, more than four nodal areas involved, and serum lactate dehydrogenase above the upper limit of normal."
+  },
+  {
+   "q": "How is follicular lymphoma confirmed and staged?",
+   "marks": 5,
+   "answer": "Excisional lymph node biopsy with histology and immunohistochemistry showing CD10, BCL6 and BCL2 positivity. Staging uses CT of chest, abdomen and pelvis, bone marrow biopsy, lactate dehydrogenase and beta-2 microglobulin. PET-CT may be added."
+  },
+  {
+   "q": "Describe the clinical features of follicular lymphoma.",
+   "marks": 5,
+   "answer": "Painless, slowly enlarging peripheral lymphadenopathy, often cervical, axillary or inguinal. Splenomegaly may occur. B symptoms such as fever, night sweats or weight loss are less common than in aggressive lymphomas. Disease is often widespread at presentation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, pathogenesis, clinical features, investigations, management and complications of follicular lymphoma.",
+   "marks": 20,
+   "answer": "**Causes and pathogenesis (4 marks)** Follicular lymphoma is a B-cell non-Hodgkin lymphoma arising from germinal centre B cells. In about 85% of cases the t(14;18) translocation fuses BCL2 on chromosome 18 to the immunoglobulin heavy chain locus on chromosome 14, causing BCL2 overexpression and defective apoptosis. The exact initiating cause is unknown; immune suppression may increase risk. **Clinical features (4 marks)** Patients present with painless, slowly progressive peripheral lymphadenopathy, commonly in the neck, axillae or groin. Splenomegaly may be found. B symptoms of fever, drenching night sweats or weight loss occur in a minority. Nodes are typically mobile and rubbery. **Investigations (4 marks)** Diagnosis requires excisional lymph node biopsy showing nodular proliferation of small cleaved cells, positive for CD10, BCL6 and BCL2. Staging includes CT of chest, abdomen and pelvis, bone marrow biopsy, lactate dehydrogenase and beta-2 microglobulin. PET-CT may be used to assess disease extent. **Management (4 marks)** Asymptomatic limited disease may be observed. Symptomatic or advanced disease is treated with chemo-immunotherapy followed by maintenance in selected patients. Radiotherapy is used for localised disease. Relapsed disease may be re-treated or considered for autologous stem cell transplant in fit patients. **Complications (4 marks)** The disease can transform into diffuse large B-cell lymphoma, causing faster nodal growth and systemic symptoms. Bone marrow involvement may cause cytopenias. Treatment can cause immunosuppression, infection and secondary malignancies. Disease may relapse after initial response."
+  }
  ],
  "related": [
-  "Diffuse Large B‑Cell Lymphoma",
-  "Mantle Cell Lymphoma",
-  "Chronic Lymphocytic Leukemia",
-  "Hodgkin Lymphoma",
-  "Non‑Hodgkin Lymphoma Staging",
-  "Immunotherapy in B‑cell Malignancies"
+  "Diffuse large B-cell lymphoma",
+  "Burkitt lymphoma",
+  "Mantle cell lymphoma",
+  "Chronic lymphocytic leukemia",
+  "International Prognostic Index",
+  "Follicular Lymphoma International Prognostic Index",
+  "Lymph node biopsy",
+  "Immunohistochemistry"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-29",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

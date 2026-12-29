@@ -1,175 +1,462 @@
 {
  "medical": true,
- "title": "Pediatric Hearing Loss",
+ "clinicalScope": "Hearing loss in children in East African and low-resource hospitals",
+ "title": "Paediatric Hearing Loss",
  "subject": "Paediatrics",
- "summary": "Hearing loss in children is a common sensory disorder that can impair language development and academic performance. In low‑resource settings, recurrent otitis media with effusion is the leading cause, but congenital and acquired factors must also be considered.",
+ "summary": "Hearing loss means a child cannot hear sounds at normal levels, which can delay speech and learning. It is conductive when sound is blocked in the outer or middle ear, and sensorineural when the inner ear or hearing nerve is damaged. Early detection protects language development.",
  "aka": [
-  "sensorineural hearing loss",
-  "conductive hearing loss",
-  "mixed hearing loss"
+  "deafness",
+  "hearing impairment"
+ ],
+ "glance": [
+  {
+   "a": "Main cause",
+   "b": "Recurrent otitis media with effusion in low-resource settings"
+  },
+  {
+   "a": "Types",
+   "b": "Conductive, sensorineural, or mixed"
+  },
+  {
+   "a": "Key test",
+   "b": "Age-appropriate hearing assessment"
+  },
+  {
+   "a": "Risk",
+   "b": "Language delay if untreated"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hearing loss is a reduction in the ability to detect sound across frequencies, classified as conductive, sensorineural, or mixed. Diagnosis relies on age‑appropriate history, otoscopic examination, and audiometry when available.",
+   "h": "Definition and classification",
+   "p": "Hearing loss is reduced ability to detect sounds. It is classified by site and severity.",
    "b": [
-    "Conductive loss: problem in outer or middle ear, improves with bone conduction.",
-    "Sensorineural loss: inner ear or auditory nerve pathology, bone and air conduction both reduced.",
-    "Mixed loss: features of both."
+    "Conductive loss: sound blocked in outer or middle ear, bone conduction better than air conduction",
+    "Sensorineural loss: inner ear or auditory nerve damage, air and bone conduction both reduced",
+    "Mixed loss: conductive and sensorineural components together",
+    "Congenital: present at birth, acquired: develops after birth",
+    "Pre-lingual: before speech develops, post-lingual: after speech develops",
+    "Severity graded as mild, moderate, severe, or profound based on hearing thresholds"
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Severity is graded by pure‑tone average (PTA) in the better ear, when audiometry can be performed. In low‑resource settings, behavioral audiometry or the Whisper Test can approximate severity.",
+   "h": "Epidemiology",
+   "p": "Hearing loss is common in children and affects language and schooling. Low-resource settings carry a high burden.",
    "b": [
-    "Mild: PTA 26‑40 dB – difficulty hearing soft speech.",
-    "Moderate: PTA 41‑55 dB – need louder speech, may miss classroom instruction.",
-    "Moderately‑severe: PTA 56‑70 dB – requires amplification for most communication.",
-    "Severe: PTA 71‑90 dB – only loud sounds heard, speech perception poor.",
-    "Profound: PTA >90 dB – little or no functional hearing."
+    "Recurrent otitis media with effusion is the leading cause in East African low-resource hospitals",
+    "Congenital causes are important where newborn screening is unavailable",
+    "Chronic suppurative otitis media is common after untreated acute ear infections",
+    "Meningitis, measles, and mumps contribute to sensorineural loss",
+    "Ototoxic medicines such as aminoglycosides and cisplatin add to acquired burden",
+    "Kenya and East Africa face limited audiology services and delayed presentation"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Causes are grouped by site of lesion and by epidemiology in East African settings.",
+   "h": "Aetiology and risk factors",
+   "p": "Causes differ between congenital and acquired hearing loss. Recurrent ear infection is central in this setting.",
    "b": [
-    "Conductive: Recurrent otitis media with effusion (most common), chronic suppurative otitis media, tympanic membrane perforation, foreign body.",
-    "Sensorineural: Congenital cytomegalovirus, meningitis, neonatal hypoxia, ototoxic drugs (e.g., aminoglycosides, cisplatin), malaria‑related cerebral involvement, HIV‑related neuropathy.",
-    "Mixed: Chronic middle‑ear disease with inner‑ear damage, severe malaria with both middle‑ear effusion and inner‑ear toxicity."
+    "Congenital: genetic syndromes, maternal rubella, cytomegalovirus, birth asphyxia, low birth weight",
+    "Acquired: recurrent otitis media with effusion and chronic suppurative otitis media",
+    "Infections: meningitis, measles, mumps, chronic ear discharge",
+    "Ototoxic drugs: aminoglycosides, cisplatin, loop diuretics at high exposure",
+    "Trauma, loud noise, and impacted wax can cause conductive loss",
+    "Family history, consanguinity, and poor antenatal care increase congenital risk"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Children may not verbalise loss; look for language delay, poor speech articulation, inattentiveness, and social withdrawal.",
+   "h": "Pathogenesis: how it develops",
    "b": [
-    "Delayed babbling or speech milestones.",
-    "Failure to respond to name or loud sounds.",
-    "Frequent requests to repeat information.",
-    "Ear rubbing, clumsiness, or balance problems (if vestibular involvement)."
+    "Eustachian tube dysfunction causes negative middle-ear pressure and fluid collection",
+    "Fluid dampens eardrum and ossicle movement, reducing sound conduction to cochlea",
+    "Recurrent infection damages tympanic membrane and ossicles, producing conductive loss",
+    "Cochlear hair-cell damage from infection or toxins reduces sound-to-nerve conversion",
+    "Auditory nerve injury prevents signals reaching the brain, causing sensorineural loss",
+    "Conductive loss improves with bone conduction; sensorineural loss reduces both air and bone conduction"
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Select tests that answer specific clinical questions; adapt when equipment is lacking.",
+   "h": "Pathology and organ changes",
+   "p": "Hearing loss means reduced ability to detect sound. It may arise from the outer ear, middle ear, inner ear, or auditory nerve.",
+   "b": [
+    "Outer ear: wax or infection blocks sound passage to the eardrum.",
+    "Middle ear: fluid behind an intact eardrum dampens ossicular movement.",
+    "Inner ear: cochlear hair cells or supporting structures are damaged or absent.",
+    "Auditory nerve: signal transmission from cochlea to brainstem is impaired.",
+    "Chronic otitis media can erode ossicles and cause tympanic membrane perforation.",
+    "Congenital malformation may affect the pinna, canal, middle ear, or cochlea."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Children may not respond to sounds or may speak later than expected. Parents often report the child ignores instructions or turns up volume.",
+   "b": [
+    "Does not turn toward a voice or sound source in infancy.",
+    "Speech and language milestones are delayed or unclear.",
+    "Frequently asks for repetition or watches speakers’ lips closely.",
+    "Turns up television or radio volume higher than others need.",
+    "Poor school performance or inattentiveness in class.",
+    "Ear pain, discharge, or a feeling of blockage may accompany conductive loss."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about birth history, infections, ear discharge, noise exposure, family deafness, and medicines that can damage hearing. Examine both ears and test hearing at the bedside.",
+   "b": [
+    "Note maternal infections in pregnancy, birth asphyxia, jaundice, and NICU stay.",
+    "Ask when parents first suspected poor hearing and whether loss is steady or fluctuating.",
+    "Inspect pinna and canal for deformity, wax, discharge, or perforation.",
+    "Use an otoscope to assess tympanic membrane colour, position, and mobility.",
+    "Whisper test: stand behind the child and whisper words while masking the other ear.",
+    "Rinne and Weber tuning fork tests help separate conductive from sensorineural loss."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Bedside tests give a quick clue; formal audiometry confirms type and degree. Tympanometry assesses middle-ear function.",
    "t": [
     {
-     "a": "Otoscopic examination",
-     "b": "Is there middle‑ear pathology? – Finds effusion, perforation, or foreign body; guides immediate treatment."
+     "a": "Whisper test",
+     "b": "Screens hearing at the bedside; failure to repeat words suggests significant loss."
     },
     {
-     "a": "Tympanometry (if available)",
-     "b": "Is the middle ear pressure abnormal? – Type B curve suggests effusion; Type C suggests eustachian tube dysfunction."
+     "a": "Rinne test",
+     "b": "Air conduction longer than bone conduction is normal; bone conduction longer suggests conductive loss."
     },
     {
-     "a": "Behavioral audiometry / Whisper test",
-     "b": "What is the functional hearing level? – Determines severity; if unavailable, use parental report and speech‑language assessment."
+     "a": "Weber test",
+     "b": "Sound lateralises to the affected ear in conductive loss and to the better ear in sensorineural loss."
     },
     {
-     "a": "Otoacoustic emissions (OAEs)",
-     "b": "Is outer‑hair‑cell function intact? – Absent OAEs indicate sensorineural loss; useful in newborn screening."
+     "a": "Pure-tone audiometry",
+     "b": "Measures hearing thresholds by frequency and ear; defines conductive, sensorineural, or mixed loss."
     },
     {
-     "a": "Serology for CMV, HIV testing",
-     "b": "Is an infectious cause present? – Positive CMV IgM suggests congenital infection; HIV guides antiretroviral therapy."
+     "a": "Tympanometry",
+     "b": "A flat type B curve suggests middle-ear fluid; a normal type A curve suggests intact middle-ear function."
     },
     {
-     "a": "Imaging (CT temporal bone or MRI) – if referral possible",
-     "b": "Is there structural abnormality? – Detects cholesteatoma, inner‑ear malformations; otherwise refer to tertiary centre."
+     "a": "Otoacoustic emissions",
+     "b": "Absent responses in a newborn suggest cochlear dysfunction and need formal auditory brainstem testing."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Identify children at risk of irreversible loss or systemic disease.",
+   "h": "Differential diagnosis",
+   "p": "In low-resource settings, conductive hearing loss from recurrent otitis media with effusion is the most common cause of hearing impairment in children. Sensorineural loss must be excluded, especially if associated with meningitis or congenital rubella. Mixed loss can occur with chronic suppurative otitis media. Always assess for syndromic features or noise exposure history.",
    "b": [
-    "Persistent otorrhea >2 weeks despite antibiotics.",
-    "Sudden unilateral loss.",
-    "Associated fever, meningismus, or neurologic deficit.",
-    "Failure to achieve speech milestones by 12 months.",
-    "Signs of systemic infection (e.g., HIV, TB)."
+    "Conductive loss from otitis media with effusion due to eustachian tube dysfunction",
+    "Sensorineural loss from congenital cytomegalovirus or rubella infection",
+    "Mixed loss from chronic suppurative otitis media with tympanic membrane perforation",
+    "Noise-induced loss from occupational or environmental exposure",
+    "Genetic causes such as Usher syndrome or connexin 26 mutations",
+    "Acute otitis media with perforation causing transient conductive deafness"
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then address hearing rehabilitation.",
+   "h": "Severity and staging",
+   "p": "Hearing loss severity is classified by average pure-tone average at 0.5, 1, 2, and 4 kHz; mild is 21-40 dB, moderate 41-60 dB, severe 61-80 dB, profound over 81 dB. In children, any loss affecting speech perception warrants intervention. Staging considers duration, laterality, and impact on language milestones.",
    "b": [
-    "Acute otitis media with effusion: nasal saline, decongestants, short‑course oral antibiotics if bacterial infection suspected.",
-    "Chronic suppurative otitis media: topical antibiotic ear drops, ear cleaning, possible myringotomy.",
-    "Ototoxic drug avoidance: stop aminoglycosides or cisplatin when feasible; substitute with less ototoxic agents.",
-    "Hearing amplification: low‑cost bone‑conduction devices or behind‑the‑ear hearing aids; fit after audiometry.",
-    "Speech‑language therapy: early referral to therapist to prevent language delay.",
-    "Vaccination: pneumococcal and Haemophilus influenzae type b vaccines to reduce middle‑ear infections."
+    "Mild loss (21-40 dB) may miss soft speech but allows normal conversation",
+    "Moderate loss (41-60 dB) requires speaker to raise voice",
+    "Severe loss (61-80 dB) limits understanding to loud speech",
+    "Profound loss (>81 dB) prevents speech perception without amplification",
+    "Unilateral loss affects sound localisation and noisy environment function",
+    "Bilateral symmetric loss more significantly impairs language development"
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring ensures timely intervention and tracks progression.",
+   "h": "Management, step by step",
+   "p": "Management begins with identifying and treating the underlying cause, followed by hearing rehabilitation. In low-resource settings, watchful waiting is appropriate for uncomplicated effusion. Referral for audiology assessment and consideration of bone conduction hearing aids or surgical options if speech delay occurs.",
    "b": [
-    "Re‑evaluate hearing every 6 months in children with chronic middle‑ear disease.",
-    "Educate caregivers on ear hygiene and avoiding insertion of objects.",
-    "Promote exclusive breastfeeding and nutrition to support immune function.",
-    "Implement school‑based hearing screening programs."
+    "Treat acute otitis media with appropriate antibiotics if purulent discharge present",
+    "Myringotomy and grommet insertion for persistent effusion with hearing loss",
+    "Address nasopharyngeal pathology causing eustachian tube dysfunction",
+    "Fitting of bone conduction hearing aids for unilateral or bilateral conductive loss",
+    "Speech and language therapy to mitigate developmental delay",
+    "Cochlear implant referral for severe-profound sensorineural loss not aided by hearing aids"
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic hearing loss but have different pathophysiology.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs used in hearing loss management target infection, inflammation, or underlie the aetiology. Antibiotics address suppurative infection; corticosteroids reduce cochlear inflammation; specific antivirals treat congenital viral causes. No drug reverses established sensorineural loss.",
    "b": [
-    "Auditory processing disorder – normal audiogram but difficulty interpreting sounds.",
-    "Speech‑language disorder – language deficits without true auditory deficit.",
-    "Vertigo or vestibular dysfunction – balance symptoms without hearing loss."
+    "Amoxicillin: bactericidal, inhibits cell wall synthesis, good streptococcal coverage",
+    "Azithromycin: macrolide, protein synthesis inhibitor, alternative for penicillin-allergic",
+    "Dexamethasone: corticosteroid, potent anti-inflammatory, given with first antibiotic dose",
+    "Furosemide: loop diuretic, ototoxic risk with sudden hearing loss, avoid in ototoxicity",
+    "Intravenous immunoglobulin: used in immune-mediated sudden sensorineural hearing loss",
+    "Antiviral agents (e.g., ganciclovir) for congenital cytomegalovirus in selected cases"
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpretation pitfalls in low‑resource settings.",
+   "h": "Complications and red flags",
+   "p": "Hearing loss can delay speech and learning and may signal serious ear or brain disease. Red flags need urgent assessment to prevent permanent damage.",
    "b": [
-    "Normal tympanogram in early effusion – may be missed without careful otoscopy.",
-    "Absent OAEs in noisy environment – false‑positive sensorineural loss.",
-    "Parent‑reported hearing may underestimate mild loss."
+    "Language delay and poor school progress if hearing loss is missed in early childhood.",
+    "Recurrent otitis media with effusion can cause fluctuating hearing and tympanic membrane retraction.",
+    "Chronic suppurative otitis media may erode ossicles and cause permanent conductive hearing loss.",
+    "Sudden sensorineural hearing loss needs same-day review to maximise recovery chance.",
+    "Fever, severe ear pain, swelling behind the ear, or facial weakness suggest mastoiditis or meningitis.",
+    "Head trauma, meningitis, ototoxic medicines, or family history of early deafness are high-risk clues."
+   ]
+  },
+  {
+   "h": "Mother, baby and child",
+   "p": "Maternal infections and newborn health shape lifelong hearing. Children need prompt assessment because hearing drives language development.",
+   "b": [
+    "Rubella, cytomegalovirus, syphilis, or toxoplasmosis in pregnancy can cause congenital sensorineural hearing loss.",
+    "Breastfeeding protects against infections that may lead to otitis media and hearing loss.",
+    "Newborns with jaundice needing exchange transfusion, prematurity, low birth weight, or birth asphyxia are at risk.",
+    "Babies who do not startle to loud sound or turn to voices by six months need hearing assessment.",
+    "Older children with recurrent ear discharge, ear pain, or poor speech should be examined for otitis media.",
+    "HIV-exposed infants face higher risk of congenital and acquired hearing loss from infection or ototoxic treatment."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most childhood hearing loss from otitis media is preventable and treatable. Early detection improves language and school outcomes.",
+   "b": [
+    "Primary prevention: maternal rubella immunisation, good antenatal care, and avoiding smoke exposure reduce risk.",
+    "Secondary prevention: newborn hearing screening where available and prompt treatment of otitis media with effusion.",
+    "Tertiary prevention: hearing aids, cochlear implant referral, and speech therapy limit disability from permanent loss.",
+    "Vaccination against measles, mumps, rubella, and Haemophilus influenzae prevents infection-related hearing loss.",
+    "Follow-up after otitis media confirms hearing recovery and checks for persistent effusion or membrane damage.",
+    "Prognosis is good for conductive loss treated early; untreated sensorineural loss causes lasting language and learning delay."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden unilateral deafness",
-  "Persistent otorrhea with fever",
-  "Failure to speak by 12 months",
-  "Neurologic signs (seizures, facial palsy)"
+  "Sudden hearing loss in one ear",
+  "Hearing loss with severe ear pain",
+  "Hearing loss with fever or headache",
+  "Hearing loss with vertigo or tinnitus",
+  "Hearing loss with facial weakness",
+  "Hearing loss with recent head trauma",
+  "Hearing loss with recent upper respiratory infection"
  ],
  "faq": [
   {
-   "q": "Why is otitis media with effusion the leading cause of hearing loss in this region?",
-   "a": "Frequent upper‑respiratory infections, crowded living conditions, and limited access to timely antibiotics impair eustachian tube function, leading to fluid accumulation."
+   "q": "What is the most common cause of hearing loss in children in low-resource settings?",
+   "a": "Recurrent otitis media with effusion (serous otitis media) due to poor eustachian tube function."
   },
   {
-   "q": "Can hearing improve after treating chronic otitis media?",
-   "a": "Yes, removal of middle‑ear effusion and infection often restores conductive hearing; persistent loss may need amplification."
+   "q": "How does conductive hearing loss differ from sensorineural hearing loss?",
+   "a": "Conductive loss is from the outer or middle ear and improves with bone conduction; sensorineural loss is from the inner ear or nerve and affects both air and bone conduction."
   },
   {
-   "q": "When should a child be referred for specialist audiology?",
-   "a": "If hearing loss is moderate or greater, if language delay persists after infection treatment, or if there are red‑flag symptoms."
+   "q": "Why is dexamethasone given with the first dose of antibiotics in suspected pneumococcal meningitis?",
+   "a": "To reduce inflammation and prevent associated sensorineural hearing loss."
   }
  ],
  "exam": [
-  "A 3‑year‑old with recurrent ear discharge presents with speech delay – what is your next step? — Perform otoscopic exam, assess for effusion, and start appropriate topical antibiotics; arrange audiometry.",
-  "How does conductive hearing loss differ from sensorineural loss on tuning‑fork tests? — Conductive loss shows louder bone‑conduction (Weber to affected ear), sensorineural loss shows louder air‑conduction (Weber to normal ear).",
-  "A child on cisplatin chemotherapy develops high‑frequency hearing loss – which drug class is responsible and what alternative could be considered? — Platinum agents cause ototoxicity; consider non‑platinum regimens if oncologically appropriate.",
-  "What red‑flag symptom would prompt urgent referral for possible central cause? — Sudden unilateral loss with neurologic signs (e.g., facial palsy, seizures).",
-  "Explain why the Whisper test is useful in a rural clinic. — It requires no equipment, assesses functional hearing, and helps grade severity for referral.",
-  "A child with HIV presents with chronic otitis media – how does HIV alter management? — Higher risk of atypical pathogens; use broader‑spectrum topical antibiotics and monitor for systemic infection.",
-  "Why is early speech‑language therapy critical after treating otitis media with effusion? — Prevents irreversible language delay and supports academic development.",
-  "What vaccination strategy reduces the incidence of pediatric hearing loss in low‑resource settings? — Routine pneumococcal and Hib vaccination lowers middle‑ear infection rates."
+  "A 2-year-old child presents with delayed speech. What is the most likely cause? — Recurrent otitis media with effusion (serous otitis media) is the leading cause of conductive hearing loss and language delay in this age group.",
+  "A child with a history of recurrent ear infections has a hearing test showing air conduction thresholds of 30 dB and bone conduction thresholds of 10 dB. What does this indicate? — This pattern indicates a conductive hearing loss, as the bone conduction is better than air conduction.",
+  "A child with suspected pneumococcal meningitis is started on ceftriaxone and dexamethasone. What is the purpose of the dexamethasone? — To reduce inflammation and prevent sensorineural hearing loss associated with the meningitis.",
+  "A child with a history of meningitis has a new-onset sensorineural hearing loss. What is the most likely cause? — Pneumococcal meningitis is a common cause of sensorineural hearing loss in children.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 20 dB and bone conduction thresholds of 5 dB. What is the next step? — The next step is to manage the otitis media with effusion, which may involve a trial of antibiotics or referral for myringotomy with grommet insertion.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 40 dB and bone conduction thresholds of 35 dB. What is the most likely cause? — This pattern indicates a mixed hearing loss, which can occur in chronic otitis media.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 10 dB and bone conduction thresholds of 10 dB. What does this indicate? — This pattern indicates normal hearing, as air and bone conduction are equal.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 50 dB and bone conduction thresholds of 50 dB. What does this indicate? — This pattern indicates a sensorineural hearing loss, as both air and bone conduction are reduced.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 30 dB and bone conduction thresholds of 25 dB. What does this indicate? — This pattern indicates a mild conductive hearing loss, as the bone conduction is better than air conduction.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 20 dB and bone conduction thresholds of 15 dB. What does this indicate? — This pattern indicates a mild conductive hearing loss, as the bone conduction is better than air conduction.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 40 dB and bone conduction thresholds of 35 dB. What does this indicate? — This pattern indicates a mild mixed hearing loss, which can occur in chronic otitis media.",
+  "A child with a history of recurrent otitis media has a hearing test showing air conduction thresholds of 50 dB and bone conduction thresholds of 45 dB. What does this indicate? — This pattern indicates a mild mixed hearing loss, which can occur in chronic otitis media."
+ ],
+ "mcqs": [
+  {
+   "q": "A 3-year-old has recurrent ear discharge and fluctuating hearing loss after frequent upper respiratory infections. Which mechanism best explains the hearing loss?",
+   "o": [
+    "Poor eustachian tube function causing middle ear fluid",
+    "Sensorineural cochlear damage from infection",
+    "Auditory nerve degeneration",
+    "Outer ear canal blockage by wax",
+    "Central auditory processing disorder"
+   ],
+   "a": 0,
+   "e": "Recurrent otitis media with effusion results from poor eustachian tube function, producing middle ear fluid and conductive hearing loss. Sensorineural loss, nerve degeneration, wax blockage, and central processing disorder do not fit this pattern."
+  },
+  {
+   "q": "A 6-month-old fails newborn hearing screening and does not startle to loud sounds. Which test best confirms the diagnosis?",
+   "o": [
+    "Pure tone audiometry",
+    "Otoacoustic emissions",
+    "Tympanometry",
+    "Whispered voice test",
+    "Tuning fork test"
+   ],
+   "a": 1,
+   "e": "Otoacoustic emissions objectively assess cochlear function in infants who cannot cooperate. Pure tone audiometry, whispered voice, and tuning fork tests require behavioural responses, and tympanometry assesses middle ear pressure rather than hearing."
+  },
+  {
+   "q": "A child with otitis media with effusion has a type B tympanogram. What does this indicate?",
+   "o": [
+    "Normal middle ear pressure",
+    "Middle ear fluid",
+    "Eustachian tube patency",
+    "Otosclerosis",
+    "Cerumen impaction"
+   ],
+   "a": 1,
+   "e": "A type B tympanogram is flat and indicates middle ear fluid. Normal pressure is type A, eustachian tube patency is not shown by tympanometry, otosclerosis may show type As, and cerumen impaction can prevent a valid reading."
+  },
+  {
+   "q": "A 4-year-old with recurrent otitis media with effusion has delayed single-word speech. What is the most likely consequence of untreated persistent hearing loss?",
+   "o": [
+    "Language delay",
+    "Psychosocial disorder only",
+    "Visual impairment",
+    "Motor delay",
+    "Seizure disorder"
+   ],
+   "a": 0,
+   "e": "Hearing loss is a sensory disorder that impairs language development. It is not primarily psychosocial, and it does not directly cause visual impairment, motor delay, or seizures."
+  },
+  {
+   "q": "A child receiving cisplatin develops bilateral hearing loss. Which part of the auditory pathway is most likely affected?",
+   "o": [
+    "Outer ear",
+    "Middle ear ossicles",
+    "Cochlea",
+    "External auditory canal",
+    "Eustachian tube"
+   ],
+   "a": 2,
+   "e": "Cisplatin causes sensorineural hearing loss through cochlear toxicity. Outer ear, ossicles, ear canal, and eustachian tube problems cause conductive rather than sensorineural loss."
+  },
+  {
+   "q": "A child with bacterial meningitis receives dexamethasone before antibiotics. What is the main reason?",
+   "o": [
+    "To kill bacteria directly",
+    "To reduce inflammation and hearing loss",
+    "To prevent seizures only",
+    "To replace antibiotics",
+    "To lower fever only"
+   ],
+   "a": 1,
+   "e": "Dexamethasone given with or before antibiotics reduces inflammatory injury and the risk of sensorineural hearing loss, especially in pneumococcal meningitis. It is not antibacterial, not a seizure-only treatment, not a replacement for antibiotics, and not solely antipyretic."
+  },
+  {
+   "q": "A 3-year-old has recurrent ear discharge, poor response to sound, and delayed speech. Otoscopy shows a dull tympanic membrane with fluid behind it. What is the most likely diagnosis?",
+   "o": [
+    "Sensorineural hearing loss",
+    "Otitis media with effusion",
+    "Cerumen impaction",
+    "Acute otitis externa",
+    "Meningitis-related deafness"
+   ],
+   "a": 1,
+   "e": "Fluid behind an intact tympanic membrane with recurrent episodes and language delay fits otitis media with effusion. Sensorineural loss would not show middle-ear fluid, cerumen causes blockage not recurrent discharge, otitis externa affects the canal, and meningitis is not suggested by this picture."
+  },
+  {
+   "q": "A 6-month-old fails newborn hearing screening and does not startle to loud sounds. Which bedside test best assesses hearing in this age group?",
+   "o": [
+    "Pure-tone audiometry",
+    "Tympanometry",
+    "Otoacoustic emissions",
+    "Weber test",
+    "Rinne test"
+   ],
+   "a": 2,
+   "e": "Otoacoustic emissions are objective and suitable for infants who cannot cooperate. Pure-tone audiometry requires reliable responses, tympanometry assesses middle-ear function not hearing, and Weber and Rinne are for older cooperative children."
+  },
+  {
+   "q": "A child with bacterial meningitis is started on antibiotics. Which adjunct given early may reduce inflammation and hearing loss?",
+   "o": [
+    "Dexamethasone",
+    "Furosemide",
+    "Vitamin A",
+    "Paracetamol",
+    "Dextran"
+   ],
+   "a": 0,
+   "e": "Dexamethasone given before or with the first antibiotic dose reduces inflammatory injury and hearing loss, especially in pneumococcal meningitis. The others are not standard adjuncts for this purpose."
+  },
+  {
+   "q": "A child receiving cisplatin develops high-frequency hearing loss. What type of hearing loss is this?",
+   "o": [
+    "Conductive",
+    "Sensorineural",
+    "Mixed",
+    "Central",
+    "Functional"
+   ],
+   "a": 1,
+   "e": "Cisplatin damages the cochlea, causing sensorineural hearing loss, often beginning at high frequencies. It is not a middle-ear conduction problem."
+  },
+  {
+   "q": "A 4-year-old with recurrent otitis media with effusion has persistent hearing loss and language delay. What is the next management step?",
+   "o": [
+    "Immediate cochlear implant",
+    "Long-term azithromycin prophylaxis",
+    "Refer for hearing assessment and ENT evaluation",
+    "Topical ear drops only",
+    "Watchful waiting for two years"
+   ],
+   "a": 2,
+   "e": "Persistent effusion with language impact warrants formal hearing assessment and ENT referral for possible grommet insertion. Cochlear implants are not first-line, antibiotics are not routine prophylaxis, drops do not clear middle-ear fluid, and two years of waiting risks language harm."
+  },
+  {
+   "q": "A newborn in a low-resource hospital has no risk factors for hearing loss. When should universal newborn hearing screening ideally be completed?",
+   "o": [
+    "Before discharge or within the first month",
+    "At 6 months",
+    "At 1 year",
+    "Only if speech delay appears",
+    "Never without family history"
+   ],
+   "a": 0,
+   "e": "Screening should occur before discharge or within the first month so intervention starts early. Waiting for symptoms allows avoidable language delay, and family history is not required to screen."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 3-year-old child has recurrent ear discharge and fluctuating hearing loss with delayed speech. What is the most likely diagnosis and how does poor Eustachian tube function cause it?",
+   "marks": 5,
+   "answer": "Recurrent otitis media with effusion. Poor Eustachian tube function causes negative middle-ear pressure, fluid accumulation, impaired sound conduction, fluctuating conductive hearing loss, and language delay."
+  },
+  {
+   "q": "List four causes of childhood hearing loss in low-resource settings.",
+   "marks": 5,
+   "answer": "Recurrent otitis media with effusion; congenital causes; meningitis; ototoxic medicines such as cisplatin; severe untreated otitis media."
+  },
+  {
+   "q": "How do you distinguish conductive from sensorineural hearing loss at the bedside?",
+   "marks": 5,
+   "answer": "Conductive loss: air conduction reduced, bone conduction relatively preserved. Sensorineural loss: both air and bone conduction reduced. Test by comparing air and bone conduction."
+  },
+  {
+   "q": "Name two complications of untreated childhood hearing loss.",
+   "marks": 5,
+   "answer": "Delayed speech and language development; poor school performance and social isolation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe childhood hearing loss in a low-resource hospital: causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Recurrent otitis media with effusion is the leading cause in low-resource settings. Other causes include congenital hearing loss, meningitis, severe acute otitis media, trauma, and ototoxic medicines such as cisplatin. **Mechanism (5 marks)** Conductive loss occurs when sound cannot pass through the outer or middle ear, often from fluid behind the eardrum. Sensorineural loss occurs from damage to the cochlea or auditory nerve, reducing both air and bone conduction. **Features (5 marks)** Features include not responding to sound, delayed speech and language, poor school performance, frequent ear discharge, and parents reporting the child ignores them or turns up volume. **Investigations (5 marks)** Examine the ears, test hearing by age-appropriate methods, use tuning-fork tests when possible, and refer for audiometry. Exclude meningitis and review ototoxic drug exposure. **Management (5 marks)** Treat acute otitis media and recurrent effusions, avoid unnecessary ototoxic medicines, give dexamethasone before or with first antibiotic dose in suspected pneumococcal meningitis, provide hearing aids when available, and start early speech and educational support. **Complications (5 marks)** Permanent language delay, learning difficulties, poor academic progress, social isolation, and, if meningitis-related, lasting sensorineural hearing loss."
+  }
  ],
  "related": [
   "Otitis Media",
-  "Congenital Cytomegalovirus Infection",
-  "Ototoxicity",
-  "Speech and Language Development",
-  "Audiology Screening",
-  "Vertigo and Balance Disorders"
+  "Otitis Media with Effusion",
+  "Meningitis",
+  "Cisplatin Toxicity",
+  "Azithromycin",
+  "Dexamethasone",
+  "Eustachian Tube Dysfunction",
+  "Sensorineural Hearing Loss"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-11-01",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

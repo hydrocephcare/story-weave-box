@@ -1,185 +1,421 @@
 {
  "medical": true,
+ "clinicalScope": "Lung biopsy in adults and children undergoing tissue diagnosis of lung disease in East African and low-resource hospitals.",
+ "title": "Lung Biopsy Pathology Study Page",
  "subject": "Pathology",
- "summary": "Lung biopsy is a key diagnostic tool for interstitial lung disease, infections, and malignancy when imaging is inconclusive. In resource‑limited hospitals, clinical judgment and simple tests guide the choice of biopsy method.",
+ "summary": "A lung biopsy removes a small piece of lung tissue so a pathologist can examine it under a microscope. It helps diagnose interstitial lung disease, infection, or cancer when scans and simpler tests are inconclusive.",
  "aka": [
-  "VATS lung biopsy",
   "Transbronchial lung biopsy",
-  "Surgical lung biopsy"
+  "Video-assisted thoracoscopic lung biopsy",
+  "Open lung biopsy",
+  "Percutaneous lung biopsy"
+ ],
+ "glance": [
+  {
+   "a": "Purpose",
+   "b": "Obtains lung tissue for histopathology when imaging is inconclusive."
+  },
+  {
+   "a": "Methods",
+   "b": "Bronchoscopic transbronchial, percutaneous needle, VATS, or open biopsy."
+  },
+  {
+   "a": "Key risks",
+   "b": "Pneumothorax, bleeding, and infection require monitoring and possible chest drain."
+  },
+  {
+   "a": "Low-resource care",
+   "b": "Choose method based on available imaging, personnel, and emergency backup."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A lung biopsy obtains lung tissue for histopathology. It is indicated when imaging, bronchoalveolar lavage, and non‑invasive tests fail to establish a diagnosis.",
+   "h": "What it is and why it is done",
+   "p": "A lung biopsy takes a small sample of lung tissue for microscopic examination by a pathologist. It establishes a definitive diagnosis when imaging and non-invasive tests cannot explain the lung disease.",
    "b": [
-    "Transbronchial biopsy via bronchoscope",
-    "Video‑assisted thoracoscopic (VATS) surgical biopsy",
-    "Open surgical biopsy"
+    "Defines the exact cause of interstitial lung disease, infection, or malignancy when HRCT is not diagnostic.",
+    "Guides treatment choices such as antifibrotic therapy, antimicrobials, or chemotherapy.",
+    "Transbronchial biopsy samples peripheral lung through a bronchoscope without chest wall incision.",
+    "Percutaneous biopsy uses imaging guidance to place a needle through the chest wall into the lesion.",
+    "VATS or open biopsy provides larger samples when transbronchial or percutaneous tissue is inadequate.",
+    "Histopathology can show non-caseating granulomas, silicotic nodules, asbestos bodies, or malignant cells."
+   ]
+  },
+  {
+   "h": "Indications",
+   "p": "Biopsy is considered when a diffuse or focal lung abnormality remains unexplained after history, examination, imaging, and basic laboratory tests.",
+   "b": [
+    "Unexplained interstitial lung disease with restrictive physiology and abnormal chest imaging.",
+    "Suspected sarcoidosis when non-caseating granulomas are needed to confirm diagnosis.",
+    "Suspected hypersensitivity pneumonitis supported by lymphocytosis on bronchoalveolar lavage.",
+    "Solitary pulmonary nodule or mass where malignancy must be excluded or confirmed.",
+    "Suspected pulmonary infection not identified by sputum, culture, or serology in an immunocompromised patient.",
+    "Unexplained persistent pleural or parenchymal disease despite specialist review and empirical treatment."
+   ]
+  },
+  {
+   "h": "Contraindications and risks to weigh",
+   "p": "Biopsy should be avoided or delayed when the risk of bleeding, respiratory failure, or anaesthetic complications outweighs the diagnostic benefit.",
+   "b": [
+    "Uncorrected coagulopathy or severe thrombocytopenia increases risk of fatal pulmonary haemorrhage.",
+    "Severe pulmonary hypertension raises danger of bleeding from biopsied vascular lung tissue.",
+    "Uncontrolled cough or inability to hold breath makes safe needle or bronchoscopic sampling difficult.",
+    "Hypoxaemia or severe respiratory failure may worsen after pneumothorax or bleeding.",
+    "Pneumothorax is common and may require observation, oxygen, or intercostal chest drain.",
+    "Bleeding ranges from blood-streaked sputum to life-threatening haemoptysis needing urgent intervention.",
+    "Infection, air embolism, and tumour seeding along the needle track are rare but serious complications."
+   ]
+  },
+  {
+   "h": "Anatomy you must know first",
+   "p": "The lung lies in the thoracic cavity, covered by visceral pleura, with the parietal pleura lining the chest wall, diaphragm, and mediastinum.",
+   "b": [
+    "The right lung has three lobes separated by oblique and horizontal fissures; the left has two lobes.",
+    "Bronchopulmonary segments are the smallest independently resectable units supplied by segmental bronchi and arteries.",
+    "Pulmonary arteries carry deoxygenated blood from the right ventricle; pulmonary veins return oxygenated blood to the left atrium.",
+    "Bronchial arteries supply oxygenated blood to the bronchi and supporting lung tissues.",
+    "The phrenic nerve innervates the mediastinal pleura; intercostal nerves innervate the parietal pleura and chest wall.",
+    "The hilum contains bronchi, pulmonary vessels, lymphatics, and nerves entering and leaving each lung."
+   ]
+  },
+  {
+   "h": "Preparing the patient and consent",
+   "p": "A lung biopsy removes a small piece of lung tissue for microscopic diagnosis when imaging cannot explain an interstitial lung disease, infection, or tumour. Explain the procedure, risks, and alternatives in plain language before obtaining written informed consent.",
+   "b": [
+    "Confirm the clinical question and that less invasive tests such as sputum culture or HRCT are insufficient.",
+    "Check coagulation status, platelet count, and current anticoagulant or antiplatelet therapy.",
+    "Assess baseline oxygen saturation and respiratory function before the procedure.",
+    "Explain possible complications including pneumothorax, bleeding, and infection.",
+    "Obtain written consent after discussing benefits, risks, and alternatives.",
+    "Ensure fasting as required for the chosen anaesthetic method."
+   ]
+  },
+  {
+   "h": "Equipment and anaesthesia",
+   "p": "Bronchoscopic transbronchial biopsy uses a flexible bronchoscope and biopsy forceps; percutaneous or VATS biopsy needs needles, chest drain set, or thoracoscopic instruments. Local anaesthesia with sedation suits many transbronchial procedures, while general anaesthesia is usual for VATS.",
+   "b": [
+    "Flexible bronchoscope, biopsy forceps, suction, and oxygen source for transbronchial biopsy.",
+    "Coaxial cutting needle or core needle with image guidance for percutaneous biopsy.",
+    "VATS ports, camera, graspers, stapler, and intercostal chest drain for surgical biopsy.",
+    "Local anaesthetic such as lignocaine with sedation for airway procedures.",
+    "General anaesthesia with double-lumen tube or bronchial blocker for VATS.",
+    "Emergency resuscitation equipment and chest drain insertion set immediately available."
+   ]
+  },
+  {
+   "h": "Steps in order",
+   "p": "Position the patient, monitor vital signs, and give appropriate anaesthesia before obtaining tissue under direct or image guidance. Send fresh or formalin-fixed samples promptly to pathology for histology and, if infection is suspected, microbiology.",
+   "b": [
+    "Verify patient identity, procedure site, consent, and pre-procedure checklist.",
+    "Attach cardiac, blood pressure, and pulse oximetry monitoring throughout.",
+    "For transbronchial biopsy, pass the bronchoscope to the target segment under fluoroscopic guidance.",
+    "Advance biopsy forceps through the bronchoscope and take several samples from the abnormal area.",
+    "For percutaneous biopsy, clean and drape the chest, anaesthetise the pleura, and advance the needle under ultrasound or CT guidance.",
+    "For VATS, insert ports, inspect the pleural cavity, wedge-resect the target lung, and place a chest drain."
+   ]
+  },
+  {
+   "h": "Care afterwards",
+   "p": "Observe the patient for complications, especially pneumothorax and bleeding, and act promptly if oxygen saturation falls or chest pain develops. Discharge only when stable, with clear instructions to return for worsening breathlessness, chest pain, or haemoptysis.",
+   "b": [
+    "Monitor pulse, blood pressure, respiratory rate, and oxygen saturation regularly after the procedure.",
+    "Obtain a post-procedure chest radiograph to exclude pneumothorax or haemothorax.",
+    "Keep the patient nil by mouth until the gag reflex returns after sedation or anaesthesia.",
+    "Encourage early mobilisation and effective coughing once stable.",
+    "Check the biopsy site and chest drain output if a drain was inserted.",
+    "Arrange follow-up to discuss histology results and further management."
    ],
    "t": [
     {
-     "a": "High‑resolution CT",
-     "b": "Does the CT show a pattern that is diagnostic? If not, biopsy is needed."
+     "a": "Chest radiograph after biopsy",
+     "b": "Shows pneumothorax as air without lung markings beyond the visceral pleural line; treat if large or symptomatic."
     },
     {
-     "a": "Bronchoalveolar lavage (BAL)",
-     "b": "Lymphocytosis suggests sarcoidosis or hypersensitivity pneumonitis; neutrophilia points to infection."
+     "a": "Histopathology",
+     "b": "Provides definitive tissue diagnosis such as non-caseating granuloma in sarcoidosis or malignant cells in tumour."
     },
     {
-     "a": "Sputum culture",
-     "b": "Rule out TB or bacterial pneumonia before biopsy."
+     "a": "Microbiology on biopsy sample",
+     "b": "Identifies organisms such as acid-fast bacilli in tuberculosis or fungi when culture and staining are positive."
     }
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Staging is disease‑specific: for sarcoidosis (Stage I–IV), for interstitial lung disease (ILD) using GAP score, and for malignancy using TNM.",
+   "h": "Complications and what to do",
+   "p": "Lung biopsy can cause bleeding, pneumothorax, infection, and rarely air embolism. Early recognition and prompt management are essential.",
    "b": [
-    "GAP score: Age, Physiology, Gender"
+    "Bleeding: monitor oxygen saturation, keep patient supine, apply local pressure, consider embolisation if severe.",
+    "Pneumothorax: check chest X-ray, insert chest drain if tension or >2 cm air gap.",
+    "Infection: give prophylactic antibiotics, watch for fever, purulent sputum, treat with broad‑spectrum if needed.",
+    "Air embolism: position patient in left lateral decubitus, give 100% oxygen, call cardiothoracic team.",
+    "Delayed haemorrhage: repeat imaging if haemoglobin falls, manage with transfusion or surgical control.",
+    "Re‑biopsy: avoid if initial sample adequate, repeat only if diagnosis remains uncertain."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East Africa, the leading causes of unexplained lung infiltrates are tuberculosis, fungal infections, and parasitic infestations. Non‑infectious causes include sarcoidosis, hypersensitivity pneumonitis, and malignancy.",
+   "h": "Reading the result",
+   "p": "Histology is the gold standard; look for granulomas, fibrosis, malignancy, or infectious organisms. Correlate with clinical context.",
    "b": [
-    "Pulmonary TB",
-    "Histoplasmosis",
-    "Paragonimiasis",
-    "Sarcoidosis",
-    "Asbestosis"
+    "Non‑caseating granulomas: suggest sarcoidosis or hypersensitivity pneumonitis.",
+    "Caseating granulomas: indicate tuberculosis or fungal infection.",
+    "Silica bodies: birefringent under polarized light, seen in silicosis.",
+    "Asbestos bodies: ferruginous coating, seen in asbestosis.",
+    "Malignant cells: atypia, mitoses, invasion of alveolar walls.",
+    "Infectious organisms: stain for acid‑fast bacilli, fungal elements, viral inclusions."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often have chronic cough, dyspnoea, weight loss, and night sweats. Physical exam may reveal crackles, clubbing, or pleural rub.",
+   "h": "Alternatives",
+   "p": "When biopsy is contraindicated, use less invasive tests such as bronchoalveolar lavage or high‑resolution CT patterns.",
    "b": [
-    "Diffuse bilateral crackles",
-    "Digital clubbing",
-    "Pleural friction rub"
+    "Bronchoalveolar lavage: yields lymphocytosis in sarcoidosis and hypersensitivity pneumonitis.",
+    "High‑resolution CT: shows ground‑glass opacities, honeycombing, or nodules suggestive of specific diseases.",
+    "Serology: ACE levels, ANA, RF for autoimmune causes.",
+    "Pulmonary function tests: reveal restrictive or obstructive patterns.",
+    "Non‑invasive imaging: PET‑CT for malignancy staging.",
+    "Repeat imaging: monitor progression if diagnosis remains unclear."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use the simplest tests first; if unavailable, rely on clinical features and basic imaging.",
-   "t": [
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows infiltrates, nodules, or masses; guides biopsy site."
-    },
-    {
-     "a": "Mantoux or IGRA",
-     "b": "Positive suggests TB exposure; negative does not exclude active disease."
-    },
-    {
-     "a": "CBC with differential",
-     "b": "Leukocytosis with neutrophils indicates bacterial infection; eosinophilia suggests parasitic or allergic disease."
-    },
-    {
-     "a": "CRP/ESR",
-     "b": "Elevated in infection or inflammation; normal in early sarcoidosis."
-    },
-    {
-     "a": "Pulmonary function tests",
-     "b": "Restrictive pattern supports interstitial disease; obstructive suggests COPD."
-    },
-    {
-     "a": "Bronchoscopy with BAL",
-     "b": "Obtains fluid for cytology, cultures, and cell counts."
-    },
-    {
-     "a": "Ultrasound of the chest",
-     "b": "Detects pleural effusion; guides thoracentesis."
-    }
-   ]
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Complications include pneumothorax, bleeding, infection, and air leak. Red flags are haemoptysis, sudden drop in oxygen saturation, or hemodynamic instability.",
+   "h": "Exam approach",
+   "p": "Assess procedural risks, obtain informed consent, and prepare for immediate complications. Discuss indications and alternatives with the team.",
    "b": [
-    "Pneumothorax",
-    "Hemorrhage",
-    "Infection"
-   ]
-  },
-  {
-   "h": "Management",
-   "p": "Treat the underlying cause first: anti‑TB therapy, antifungals, or chemotherapy. Supportive care includes oxygen, bronchodilators, and corticosteroids for inflammatory conditions.",
-   "b": [
-    "Isoniazid, Rifampicin, Pyrazinamide, Ethambutol for TB"
-   ],
-   "t": [
-    {
-     "a": "Corticosteroids",
-     "b": "Used in sarcoidosis or hypersensitivity pneumonitis; avoid if active infection."
-    },
-    {
-     "a": "Antifungals",
-     "b": "Itraconazole for histoplasmosis; avoid in hepatic failure."
-    }
-   ]
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Regular clinical review, repeat imaging, and monitoring of treatment response. Prevention focuses on TB control, safe handling of animal products, and avoidance of occupational dust.",
-   "b": [
-    "BCG vaccination",
-    "Screening of contacts"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Pulmonary TB, pneumonia, and lung cancer can mimic interstitial lung disease on imaging.",
-   "b": [
-    "Pneumonia",
-    "Pulmonary TB",
-    "Lung cancer"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "BAL lymphocytosis can be normal in early sarcoidosis; sputum AFB may be negative in TB due to paucibacillary disease.",
-   "b": [
-    "False‑negative AFB"
+    "Explain risks: bleeding, pneumothorax, infection, air embolism, and possible need for re‑intervention.",
+    "Obtain written consent after discussing benefits and alternatives.",
+    "Ensure availability of chest drain kit and blood products.",
+    "Plan for post‑procedure monitoring: vital signs, oxygen saturation, chest X‑ray within 6 hours.",
+    "Prepare for emergency: have cardiothoracic team on standby.",
+    "Document procedure details: site, depth, number of cores, and any adverse events."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden haemoptysis",
-  "Rapid desaturation",
-  "Uncontrolled bleeding after biopsy"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "When is a transbronchial biopsy preferred over VATS?",
-   "a": "When the lesion is peripheral and accessible via bronchoscope, and the patient cannot tolerate surgery."
+   "q": "What is a lung biopsy?",
+   "a": "Removal of lung tissue for microscopic examination to diagnose interstitial lung disease, infection, or malignancy when imaging is inconclusive."
   },
   {
-   "q": "Can a lung biopsy be done in a patient with HIV?",
-   "a": "Yes, but ensure CD4 >200 and treat opportunistic infections first."
+   "q": "What are the main biopsy methods?",
+   "a": "Transbronchial biopsy via bronchoscope and surgical lung biopsy such as VATS; choice depends on clinical setting and available resources."
   },
   {
-   "q": "What is the safest needle size for a percutaneous lung biopsy?",
-   "a": "A 16‑18 gauge core needle balances tissue yield and bleeding risk."
+   "q": "When is lung biopsy indicated?",
+   "a": "When HRCT and simpler tests do not establish a diagnosis and specialist assessment supports tissue sampling."
   }
  ],
  "exam": [
-  "A 35‑year‑old farmer presents with chronic cough and dyspnoea; HRCT shows diffuse ground‑glass opacities. What is the next best diagnostic step? — BAL with lymphocyte count; if inconclusive, transbronchial biopsy.",
-  "A patient with suspected TB has a negative sputum AFB but a positive Mantoux. What should you do next? — Perform a chest X‑ray and consider a lung biopsy if imaging is non‑diagnostic.",
-  "Why are corticosteroids avoided in a patient with active pulmonary TB? — They suppress immunity and worsen infection.",
-  "What complication is most common after a transbronchial lung biopsy? — Pneumothorax.",
-  "In a low‑resource setting, a patient has a pleural effusion and a normal chest X‑ray. What is the likely diagnosis and next step? — Empyema; perform thoracentesis and send fluid for Gram stain and culture.",
-  "A patient with suspected hypersensitivity pneumonitis has a BAL lymphocytosis of 45%. What does this indicate? — Supports the diagnosis; proceed to biopsy if clinical picture is unclear.",
-  "What is the main reason for choosing VATS over open lung biopsy? — Less morbidity, quicker recovery, and adequate tissue for diagnosis."
+  "What is the next step after transbronchial biopsy if histology is nondiagnostic — consider surgical lung biopsy such as VATS after specialist assessment.",
+  "What distinguishes sarcoidosis on lung biopsy — noncaseating granulomas without organisms on special stains.",
+  "What distinguishes hypersensitivity pneumonitis on lung biopsy — lymphocytic interstitial infiltrates with noncaseating granulomas.",
+  "Why avoid transbronchial biopsy in severe pulmonary hypertension — high risk of hazardous bleeding.",
+  "What finding supports silicosis on lung biopsy — silicotic nodules with birefringent silica particles under polarised light.",
+  "What finding supports asbestosis on lung biopsy — asbestos bodies in lung tissue.",
+  "What is a major complication of lung biopsy — pneumothorax, sometimes requiring chest drain.",
+  "What does bronchoalveolar lavage show in sarcoid and hypersensitivity pneumonitis — lymphocytosis.",
+  "When should biopsy be avoided in low-resource settings — when clinical judgment and simple tests already support a safe diagnosis or when specialist care is unavailable.",
+  "What should be excluded on biopsy stains before diagnosing sarcoid — acid fast bacilli, fungi, and atypical cells."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with suspected sarcoidosis undergoes transbronchial lung biopsy. Which histologic finding is expected?",
+   "o": [
+    "Caseating granulomas",
+    "Noncaseating granulomas",
+    "Neutrophilic abscesses",
+    "Fungal hyphae",
+    "Viral inclusions"
+   ],
+   "a": 1,
+   "e": "Sarcoidosis shows noncaseating granulomas. Caseating granulomas suggest tuberculosis. Abscesses, fungi, and viral inclusions are not typical of sarcoidosis."
+  },
+  {
+   "q": "A patient with occupational silica exposure has lung biopsy showing nodules with birefringent particles under polarized light. What does this confirm?",
+   "o": [
+    "Silicosis",
+    "Asbestosis",
+    "Sarcoidosis",
+    "Tuberculosis",
+    "Lung cancer"
+   ],
+   "a": 0,
+   "e": "Birefringent silica particles in silicotic nodules confirm silicosis. Asbestos bodies indicate asbestosis. Granulomas without silica suggest sarcoidosis."
+  },
+  {
+   "q": "Which finding in bronchoalveolar lavage supports hypersensitivity pneumonitis?",
+   "o": [
+    "Lymphocytosis",
+    "Neutrophilia only",
+    "Eosinophilia only",
+    "Acid-fast bacilli",
+    "Malignant cells"
+   ],
+   "a": 0,
+   "e": "Hypersensitivity pneumonitis typically shows BAL lymphocytosis. Acid-fast bacilli indicate tuberculosis. Malignant cells indicate cancer."
+  },
+  {
+   "q": "Which complication is specifically associated with lung biopsy?",
+   "o": [
+    "Pneumothorax",
+    "Myocardial infarction",
+    "Stroke",
+    "Renal failure",
+    "Hepatitis"
+   ],
+   "a": 0,
+   "e": "Lung biopsy can cause air leak and pneumothorax. The other options are not direct complications of lung biopsy."
+  },
+  {
+   "q": "A transbronchial biopsy shows interstitial lymphocytic infiltrates with few neutrophils and eosinophils and no organisms. What pattern does this suggest?",
+   "o": [
+    "Extrinsic allergic alveolitis",
+    "Usual interstitial pneumonia",
+    "Squamous cell carcinoma",
+    "Pulmonary edema",
+    "Lobar pneumonia"
+   ],
+   "a": 0,
+   "e": "This pattern is consistent with extrinsic allergic alveolitis/hypersensitivity pneumonitis. The other entities have different histology or clinical context."
+  },
+  {
+   "q": "In a low-resource hospital, when should lung biopsy be considered for interstitial lung disease?",
+   "o": [
+    "When HRCT and simpler tests are inconclusive and specialist assessment indicates",
+    "Routinely for all cough",
+    "Only after death",
+    "Only for tuberculosis",
+    "Only for lung cancer"
+   ],
+   "a": 0,
+   "e": "Biopsy is reserved for cases where imaging and simpler tests do not establish the diagnosis and a specialist advises it. It is not routine."
+  },
+  {
+   "q": "A patient with diffuse interstitial lung disease needs tissue diagnosis. Which biopsy method is preferred when bronchoscopy is unavailable and the patient is stable?",
+   "o": [
+    "Open thoracotomy",
+    "Video-assisted thoracoscopic surgery",
+    "Fine needle aspiration of liver",
+    "Sputum culture",
+    "Pleural fluid cytology"
+   ],
+   "a": 1,
+   "e": "VATS provides adequate lung tissue for histopathology in interstitial lung disease when bronchoscopy is not available. Thoracotomy is more invasive. Liver aspiration, sputum culture, and pleural cytology do not diagnose parenchymal lung disease."
+  },
+  {
+   "q": "Which histopathologic finding is characteristic of sarcoidosis on lung biopsy?",
+   "o": [
+    "Non-caseating granulomas",
+    "Caseating granulomas",
+    "Silicotic nodules",
+    "Asbestos bodies",
+    "Viral inclusions"
+   ],
+   "a": 0,
+   "e": "Sarcoidosis shows non-caseating granulomas. Caseation suggests tuberculosis. Silicotic nodules and asbestos bodies indicate pneumoconiosis. Viral inclusions indicate viral infection."
+  },
+  {
+   "q": "A patient develops sudden dyspnea and chest pain immediately after transbronchial lung biopsy. What is the most likely complication?",
+   "o": [
+    "Pneumothorax",
+    "Pulmonary embolism",
+    "Myocardial infarction",
+    "Stroke",
+    "Anaphylaxis"
+   ],
+   "a": 0,
+   "e": "Lung biopsy can cause air leak leading to pneumothorax, presenting with sudden dyspnea and pleuritic chest pain. The other options are not typical immediate biopsy complications."
+  },
+  {
+   "q": "Which patient group has increased risk of bleeding after lung biopsy?",
+   "o": [
+    "Patients with coagulopathy",
+    "Patients with hypertension",
+    "Patients with diabetes",
+    "Patients with obesity",
+    "Patients with asthma"
+   ],
+   "a": 0,
+   "e": "Coagulopathy increases bleeding risk after lung biopsy. Hypertension, diabetes, obesity, and asthma do not inherently increase procedural bleeding risk."
+  },
+  {
+   "q": "A patient with suspected hypersensitivity pneumonitis has lymphocytosis on bronchoalveolar lavage. When is lung biopsy indicated?",
+   "o": [
+    "Only when HRCT and BAL are not diagnostic",
+    "Always before treatment",
+    "Only in children",
+    "Only in pregnancy",
+    "Never"
+   ],
+   "a": 0,
+   "e": "Biopsy is reserved for cases where imaging and bronchoalveolar lavage do not establish the diagnosis. It is not required routinely and is not restricted by age or pregnancy."
+  },
+  {
+   "q": "A patient with known silicosis undergoes lung biopsy. Which finding supports the diagnosis?",
+   "o": [
+    "Silicotic nodules with birefringent particles",
+    "Non-caseating granulomas",
+    "Asbestos bodies",
+    "Caseating granulomas",
+    "Viral inclusions"
+   ],
+   "a": 0,
+   "e": "Silicosis is confirmed by silicotic nodules containing birefringent silica particles. Asbestos bodies indicate asbestosis. Non-caseating granulomas suggest sarcoidosis or hypersensitivity pneumonitis. Caseation suggests tuberculosis."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name two indications for lung biopsy in interstitial lung disease and one contraindication in low-resource settings.",
+   "marks": 5,
+   "answer": "1. HRCT pattern is not diagnostic. 2. Need tissue confirmation of sarcoidosis, hypersensitivity pneumonitis, infection or malignancy. Contraindication: severe hypoxaemia or unstable cardiorespiratory status where safe anaesthesia and monitoring are unavailable."
+  },
+  {
+   "q": "List three histologic patterns seen on lung biopsy and the condition each suggests.",
+   "marks": 5,
+   "answer": "Non-caseating granulomas suggest sarcoidosis. Silicotic nodules with birefringent silica suggest silicosis. Ferruginous asbestos bodies suggest asbestosis. Lymphocytic interstitial infiltrates suggest hypersensitivity pneumonitis."
+  },
+  {
+   "q": "Compare transbronchial biopsy with surgical lung biopsy (VATS) for tissue yield.",
+   "marks": 5,
+   "answer": "Transbronchial biopsy is less invasive, samples smaller tissue fragments and is suitable for bronchoscopically accessible lesions. VATS provides larger samples, better architectural detail and higher diagnostic yield for diffuse interstitial lung disease."
+  },
+  {
+   "q": "Name two immediate complications of lung biopsy and how to recognise each.",
+   "marks": 5,
+   "answer": "Pneumothorax: air in pleural space causing sudden breathlessness, reduced air entry and possible tachycardia. Bleeding: haemoptysis or falling haemoglobin with hypotension. Both require urgent assessment and chest drainage or resuscitation as available."
+  },
+  {
+   "q": "Describe the role of bronchoalveolar lavage before deciding on lung biopsy.",
+   "marks": 5,
+   "answer": "BAL fluid cellular analysis can show lymphocytosis in sarcoidosis or hypersensitivity pneumonitis. It may support a diagnosis without biopsy. Biopsy is reserved for cases where BAL and HRCT remain non-diagnostic and specialist assessment indicates tissue is needed."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss lung biopsy as a diagnostic tool in interstitial lung disease in an East African low-resource hospital.",
+   "marks": 20,
+   "answer": "**Indications and clinical setting (5 marks)** Lung biopsy is indicated when high-resolution CT does not establish a diagnosis and tissue confirmation would change management. Common indications include suspected sarcoidosis, hypersensitivity pneumonitis, occupational lung disease, unexplained infection or malignancy. In low-resource East African hospitals, the decision depends on clinical judgment, availability of oxygen, suction, resuscitation drugs and a clinician able to manage complications. Simple tests such as pulse oximetry, chest radiograph and sputum studies should precede biopsy when possible. **Biopsy methods and tissue yield (5 marks)** Transbronchial biopsy is performed through a bronchoscope and obtains small samples from airways accessible to the scope. It is less invasive and useful for peribronchial disease. Surgical lung biopsy, usually video-assisted thoracoscopic surgery, provides larger samples and better preservation of lung architecture. VATS has higher diagnostic yield in diffuse interstitial lung disease but requires anaesthesia, operating theatre capacity and postoperative monitoring that may be unavailable. **Expected histologic findings (5 marks)** Non-caseating granulomas support sarcoidosis. Lymphocytic interstitial infiltrates with occasional neutrophils and eosinophils support hypersensitivity pneumonitis. Silicotic nodules containing birefringent silica particles indicate silicosis. Ferruginous bodies in tissue indicate asbestos exposure. Absence of viral inclusions, fungi, acid-fast bacilli and atypical cells argues against infection or malignancy but does not exclude all disease. **Pre-procedure assessment and preparation (5 marks)** Assess oxygen saturation, respiratory rate, heart rate, blood pressure and coagulation status where possible. Correct correctable anaemia and ensure intravenous access. Explain the procedure, obtain consent and arrange for post-procedure chest radiograph. In facilities without intensive care, limit biopsy to clinically stable patients and arrange transfer if deterioration occurs. **Complications and management (5 marks)** Pneumothorax presents with sudden breathlessness, pleuritic pain, reduced air entry and tachycardia; manage with oxygen and chest tube if large or symptomatic. Bleeding presents as haemoptysis, falling oxygen saturation or hypotension; manage with positioning, suction, resuscitation and urgent review. Rarely, air embolism or respiratory failure occurs. Early recognition and escalation reduce mortality."
+  }
  ],
  "related": [
-  "Pulmonary tuberculosis",
+  "Bronchoscopy",
   "Interstitial lung disease",
-  "Bronchoalveolar lavage",
-  "Video‑assisted thoracoscopic surgery",
-  "Hypersensitivity pneumonitis"
+  "Sarcoidosis",
+  "Hypersensitivity pneumonitis",
+  "Pneumothorax",
+  "Silicosis",
+  "Asbestosis",
+  "Lung cancer"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-16",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

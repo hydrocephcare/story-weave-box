@@ -1,126 +1,398 @@
 {
  "medical": true,
+ "clinicalScope": "Amoxicillin use in adults and children in East African and other low-resource hospitals.",
+ "title": "Amoxicillin pharmacology",
  "subject": "Pharmacology",
- "summary": "Amoxicillin is a first‑line β‑lactam for common infections in East Africa. Clinicians must recognise its spectrum, resistance patterns, dosing schedules, and avoid misuse that leads to treatment failure.",
+ "summary": "Amoxicillin is an antibiotic that kills many common bacteria causing chest, ear, throat, urine and skin infections. It is a broad-spectrum penicillin that stops bacteria building their cell walls.",
  "aka": [
-  "Amox",
-  "Amox-Clav",
-  "Amoxicillin‑clavulanate"
+  "Amoxycillin"
+ ],
+ "glance": [
+  {
+   "a": "Drug class",
+   "b": "Broad-spectrum aminopenicillin beta-lactam antibiotic."
+  },
+  {
+   "a": "Key targets",
+   "b": "Streptococcus pneumoniae, Haemophilus influenzae, Escherichia coli, Proteus mirabilis."
+  },
+  {
+   "a": "Resistance risk",
+   "b": "Beta-lactamase enzymes destroy it unless combined with clavulanate."
+  },
+  {
+   "a": "First-line role",
+   "b": "Common respiratory, ear, urinary and skin infections in low-resource settings."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Amoxicillin is a broad‑spectrum penicillin derivative that inhibits bacterial cell wall synthesis. It is used empirically for respiratory, urinary, skin, and dental infections.",
+   "h": "Drug class and classification",
+   "p": "Amoxicillin is a broad-spectrum beta-lactam antibiotic of the penicillin family. It is an aminopenicillin with activity against many gram-positive and gram-negative bacteria.",
    "b": [
-    "Broad spectrum against gram‑positive and many gram‑negative organisms",
-    "Requires no renal dose adjustment in most cases"
+    "Belongs to the beta-lactam antibiotic class because it contains a beta-lactam ring.",
+    "Classified as an aminopenicillin within the natural and semisynthetic penicillin group.",
+    "Broader gram-negative coverage than benzylpenicillin or ampicillin.",
+    "Often grouped with ampicillin as a first-line oral penicillin in low-resource guidelines.",
+    "Not effective against organisms that produce beta-lactamase enzymes unless combined with clavulanate.",
+    "Distinct from fluoroquinolones, macrolides and tetracyclines in spectrum and resistance patterns."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "Infections treated with amoxicillin are staged by clinical severity: mild (e.g., uncomplicated sore throat), moderate (e.g., community‑acquired pneumonia), severe (e.g., sepsis)."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Common pathogens in East Africa that respond to amoxicillin include Streptococcus pneumoniae, Haemophilus influenzae, Staphylococcus aureus (non‑MRSA), and many enteric bacteria.",
+   "h": "Prototypes and structure-activity relationships",
+   "p": "Benzylpenicillin is the structural prototype of penicillins. Amoxicillin differs by an amino side chain that improves oral absorption and gram-negative activity.",
    "b": [
-    "S. pneumoniae – pneumonia, otitis media",
-    "H. influenzae – sinusitis, bronchitis",
-    "S. aureus – skin abscesses"
+    "Benzylpenicillin established the beta-lactam core shared by all penicillins.",
+    "Ampicillin is the closest prototype and shares the aminopenicillin structure.",
+    "The amino group on the side chain increases stability in gastric acid.",
+    "This structural change allows useful oral dosing compared with benzylpenicillin.",
+    "It expands activity against Escherichia coli and Proteus species.",
+    "The beta-lactam ring remains the target-binding structure for penicillin-binding proteins."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients present with typical infection signs: fever, localized pain, purulent drainage, or respiratory distress. In low‑resource settings, delayed presentation is common.",
+   "h": "Mechanism of action",
+   "p": "Amoxicillin kills bacteria by blocking cell-wall synthesis during growth. It binds penicillin-binding proteins and prevents cross-linking of peptidoglycan.",
    "b": [
-    "Fever >38°C",
-    "Purulent sputum or pus",
-    "Localized swelling or erythema"
+    "Binds to penicillin-binding proteins involved in bacterial cell-wall formation.",
+    "Blocks transpeptidation, the cross-linking step that strengthens peptidoglycan.",
+    "Weakens the cell wall so bacteria burst during division.",
+    "Most effective against actively multiplying bacteria.",
+    "Bactericidal rather than merely stopping bacterial growth.",
+    "Beta-lactamase enzymes can hydrolyse the beta-lactam ring and cause resistance."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Lab and imaging confirm diagnosis and guide therapy. In many rural hospitals, basic tests are limited; clinical judgment is paramount.",
-   "t": [
-    {
-     "a": "Rapid strep test",
-     "b": "Positive = treat; negative = consider viral"
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Infiltrate = treat; normal = consider other causes"
-    },
-    {
-     "a": "Urine dipstick",
-     "b": "Positive = treat; negative = reassess"
-    },
-    {
-     "a": "CRP or ESR",
-     "b": "High = treat; low = consider non‑bacterial"
-    }
+   "h": "Pharmacokinetics",
+   "p": "Amoxicillin is well absorbed after oral dosing and reaches many body tissues. It is mainly removed unchanged by the kidneys.",
+   "b": [
+    "Absorbed well from the stomach and small intestine after oral intake.",
+    "Food does not materially reduce oral absorption.",
+    "Distributed into respiratory tract, ear, urine and many soft tissues.",
+    "Crosses the inflamed meninges only poorly.",
+    "Eliminated primarily by glomerular filtration and tubular secretion in the kidney.",
+    "No routine renal dose adjustment is needed in most patients with normal kidney function."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Watch for signs of treatment failure or severe disease: persistent fever, hypotension, altered mental status, or worsening pain.",
+   "h": "Pharmacodynamics",
+   "p": "Amoxicillin is a broad-spectrum penicillin antibiotic that kills bacteria by blocking cell-wall synthesis. It works best against actively multiplying bacteria.",
    "b": [
-    "Severe sepsis – immediate IV antibiotics and fluids",
-    "Allergic reaction – rash, urticaria, anaphylaxis"
+    "Binds penicillin-binding proteins and stops bacterial cell-wall formation, causing cell lysis.",
+    "Active against many gram-positive organisms such as Streptococcus pneumoniae.",
+    "Active against many gram-negative organisms such as Haemophilus influenzae.",
+    "Does not cover beta-lactamase-producing organisms unless combined with clavulanate.",
+    "Poor activity against MRSA and most anaerobic bacteria.",
+    "Bactericidal effect requires adequate time above the minimum inhibitory concentration."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the infection with amoxicillin, adjusting dose for weight and renal function. Monitor for efficacy and adverse effects."
-  },
-  {
-   "h": "Follow‑up and prevention",
-   "p": "Re‑evaluate after 48–72 hours; ensure adherence. Prevent resistance by limiting unnecessary prescriptions and ensuring full courses.",
+   "h": "Indications and clinical selection",
+   "p": "Amoxicillin treats common susceptible bacterial infections including respiratory, ear, skin and urinary tract infections. It is a first-line choice in many East African treatment guidelines.",
    "b": [
-    "Educate patients on completing the course",
-    "Avoid over‑prescribing for viral illnesses"
+    "Community-acquired pneumonia when local guidelines recommend amoxicillin as first-line therapy.",
+    "Acute otitis media in children with fever and ear pain.",
+    "Bacterial sinusitis with purulent nasal discharge and facial pain.",
+    "Uncomplicated skin and soft-tissue infections caused by susceptible organisms.",
+    "Lower urinary tract infection in non-pregnant patients without risk factors.",
+    "Chest infection exacerbations with purulent sputum where antibiotics are indicated."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Amoxicillin is often mistaken for amoxicillin‑clavulanate; the latter adds β‑lactamase inhibition and broader coverage.",
+   "h": "Contraindications and precautions",
+   "p": "Do not give amoxicillin to patients with a known severe penicillin allergy. Use caution in patients with severe renal impairment or mononucleosis.",
    "b": [
-    "Amoxicillin alone – no clavulanate"
+    "Anaphylaxis or severe hypersensitivity to penicillin is an absolute contraindication.",
+    "Previous angioedema, urticaria or wheeze after penicillin requires avoidance.",
+    "Infectious mononucleosis increases risk of a widespread non-allergic rash.",
+    "Severe renal impairment may require dose adjustment or avoidance.",
+    "History of penicillin-associated cholestatic jaundice or liver injury warrants caution.",
+    "Gastrointestinal disease such as colitis may be worsened by antibiotic use."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Low sensitivity of rapid strep tests in some settings can give false negatives; clinical judgment remains essential.",
+   "h": "Adverse effects and toxicity",
+   "p": "Most adverse effects are mild and gastrointestinal, but serious immune reactions can occur. Rash in mononucleosis is usually non-allergic.",
    "b": [
-    "False negative rapid strep – still treat if high clinical suspicion"
+    "Diarrhoea, nausea and vomiting are common and usually self-limiting.",
+    "Widespread maculopapular rash often occurs in Epstein-Barr virus infection.",
+    "Immediate hypersensitivity reactions include urticaria, wheeze and anaphylaxis.",
+    "Rare severe skin reactions include Stevens-Johnson syndrome and toxic epidermal necrolysis.",
+    "Antibiotic-associated diarrhoea may progress to Clostridioides difficile colitis.",
+    "Rare liver injury can present with jaundice and raised liver enzymes."
+   ]
+  },
+  {
+   "h": "Interactions",
+   "p": "Amoxicillin is a penicillin-class beta-lactam antibiotic that kills susceptible bacteria by blocking cell-wall synthesis. It is generally safe but can interact with other medicines and affect laboratory tests.",
+   "b": [
+    "Probenecid reduces renal tubular secretion, raising amoxicillin blood levels and prolonging its effect.",
+    "Oral contraceptive reliability may theoretically fall; advise backup contraception during illness and antibiotic use.",
+    "Allopurinol together with amoxicillin increases the chance of a widespread maculopapular skin rash.",
+    "Methotrexate clearance may fall, raising toxicity risk; monitor blood counts and renal function if co-prescribed.",
+    "Amoxicillin can cause false-positive urine glucose with copper-reduction dipsticks; use glucose oxidase testing instead.",
+    "Anticoagulant effect may increase rarely; watch for bruising or bleeding if warfarin is co-prescribed."
+   ]
+  },
+  {
+   "h": "Monitoring and special populations",
+   "p": "Most patients need no routine blood monitoring while taking oral amoxicillin. Clinical review should confirm symptom improvement and detect adverse effects early.",
+   "b": [
+    "Check for rash, itching, facial swelling or wheeze as signs of immediate penicillin hypersensitivity.",
+    "Review diarrhoea; watery or bloody stools may signal Clostridioides difficile colitis and require urgent review.",
+    "No routine renal dose adjustment is needed for standard courses in patients with normal kidney function.",
+    "Use caution and possible dose adjustment in severe renal impairment because the drug is renally cleared.",
+    "Amoxicillin is generally considered safe in pregnancy and breastfeeding when clinically indicated.",
+    "In infectious mononucleosis, amoxicillin commonly causes a non-allergic morbilliform rash; avoid unless clearly needed."
+   ]
+  },
+  {
+   "h": "Resistance and stewardship",
+   "p": "Resistance occurs when bacteria produce beta-lactamase enzymes or alter penicillin-binding proteins, preventing amoxicillin from working. Stewardship means using it only for likely susceptible infections and reviewing therapy as results return.",
+   "b": [
+    "Do not use for suspected MRSA; amoxicillin has no reliable activity against methicillin-resistant staphylococci.",
+    "Beta-lactamase-producing organisms such as some H. influenzae and S. aureus may require amoxicillin-clavulanate instead.",
+    "Avoid routine use for viral upper respiratory infections; antibiotics do not treat viruses and drive resistance.",
+    "Take cultures before starting therapy when severe infection is suspected, then narrow or stop based on results.",
+    "Review at 48 to 72 hours; switch or stop if the patient is improving and cultures show no susceptible pathogen.",
+    "Do not extend courses beyond guideline duration without clear evidence of ongoing bacterial infection."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "A candidate should state the class, mechanism, spectrum, key cautions and stewardship principles clearly. Examiners often ask about allergy cross-reactivity and when to choose broader cover.",
+   "b": [
+    "State that amoxicillin is a broad-spectrum penicillin active against many gram-positive and some gram-negative bacteria.",
+    "Describe immediate hypersensitivity as urticaria, angioedema, bronchospasm or anaphylaxis after a dose.",
+    "Explain that a previous anaphylactic reaction to penicillin is a contraindication to all beta-lactams unless specialist advice is obtained.",
+    "Distinguish common non-allergic amoxicillin rash in EBV infection from true penicillin allergy.",
+    "Name amoxicillin-clavulanate as the option when beta-lactamase production is suspected.",
+    "Emphasise culture-guided review, allergy documentation and avoidance of unnecessary antibiotic courses."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe sepsis",
-  "Anaphylaxis",
-  "Persistent fever after 48 hours"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can amoxicillin be used in pregnancy?",
-   "a": "Yes, it is safe in all trimesters and preferred over tetracyclines."
+   "q": "What is amoxicillin?",
+   "a": "A broad-spectrum penicillin antibiotic active against many gram-positive and gram-negative bacteria."
   },
   {
-   "q": "What if a patient has a penicillin allergy?",
-   "a": "Use a non‑penicillin β‑lactam such as cephalexin or a macrolide if no cross‑reactivity."
+   "q": "Which common infections does it treat?",
+   "a": "Pneumonia, otitis media, sinusitis, bronchitis, skin infections, and urinary tract infections."
+  },
+  {
+   "q": "What is a key limitation?",
+   "a": "It does not cover MRSA and resistance can limit effectiveness."
   }
  ],
  "exam": [
-  "A 7‑year‑old boy with sore throat and fever: what is the first test and why? — Rapid strep test to confirm bacterial etiology before starting amoxicillin.",
-  "A 45‑year‑old woman with pneumonia and purulent sputum: why choose amoxicillin over doxycycline? — Amoxicillin covers common CAP pathogens; doxycycline is reserved for atypical organisms.",
-  "A patient develops a rash after 2 days of amoxicillin: what is the next step? — Stop the drug, assess for anaphylaxis, and consider alternative antibiotics.",
-  "A child with a urinary tract infection has a negative urine dipstick but high CRP: what should you do? — Repeat urine culture or consider non‑urinary source; high CRP suggests bacterial infection.",
-  "A pregnant woman in her first trimester needs antibiotics for dental abscess: which drug is safest? — Amoxicillin is safe; avoid tetracyclines and fluoroquinolones.",
-  "A patient with suspected meningitis is started on amoxicillin: why is this inadequate? — Amoxicillin does not penetrate the CSF; use ceftriaxone or vancomycin instead."
+  "What is the spectrum of amoxicillin? — Broad spectrum against gram-positive and many gram-negative organisms.",
+  "Which pathogens does it commonly cover? — S. pneumoniae, H. influenzae, and S. aureus.",
+  "When is amoxicillin used in COPD exacerbation? — When sputum is purulent.",
+  "When is it used in community-acquired pneumonia? — As first-line therapy for mild to moderate disease.",
+  "What is used for aspiration pneumonia? — Amoxicillin-clavulanate or ceftriaxone plus metronidazole.",
+  "What is used for lung abscess? — Amoxicillin-clavulanate or clindamycin.",
+  "Does amoxicillin cover MRSA? — No.",
+  "Is renal dose adjustment usually needed? — No in most cases.",
+  "Why avoid amoxicillin in penicillin allergy? — Risk of hypersensitivity reactions including anaphylaxis.",
+  "What is a common adverse effect? — Rash, diarrhoea, and nausea."
  ],
- "related": [],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-29",
+ "mcqs": [
+  {
+   "q": "A patient with acute otitis media has fever and ear pain. Amoxicillin is chosen because it covers which organism most commonly responsible?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Mycoplasma pneumoniae",
+    "Legionella pneumophila",
+    "Clostridioides difficile"
+   ],
+   "a": 0,
+   "e": "Streptococcus pneumoniae is the commonest cause of acute otitis media and is covered by amoxicillin. Pseudomonas is not typical, Mycoplasma and Legionella are atypical and not covered, and Clostridioides difficile is not an otitis pathogen."
+  },
+  {
+   "q": "A patient with community-acquired pneumonia is given amoxicillin plus a macrolide. Which organism does amoxicillin primarily target in this regimen?",
+   "o": [
+    "Streptococcus pneumoniae",
+    "Mycoplasma pneumoniae",
+    "Legionella species",
+    "Pseudomonas aeruginosa",
+    "MRSA"
+   ],
+   "a": 0,
+   "e": "Amoxicillin targets Streptococcus pneumoniae, the commonest typical bacterial cause. The macrolide covers atypical organisms such as Mycoplasma and Legionella. Pseudomonas and MRSA are not covered by amoxicillin."
+  },
+  {
+   "q": "A patient with purulent sputum exacerbation of chronic bronchitis is prescribed amoxicillin. Which feature supports bacterial infection?",
+   "o": [
+    "Purulent sputum",
+    "Clear sputum",
+    "Wheeze alone",
+    "Fever below 37°C",
+    "Dry cough"
+   ],
+   "a": 0,
+   "e": "Purulent sputum suggests bacterial infection and supports antibiotic use. Clear sputum, wheeze alone, low temperature, and dry cough do not establish a bacterial indication."
+  },
+  {
+   "q": "A patient develops a widespread itchy rash with facial swelling and wheezing shortly after amoxicillin. What is the mechanism?",
+   "o": [
+    "IgE-mediated hypersensitivity",
+    "Direct toxic effect",
+    "Idiosyncratic liver injury",
+    "Delayed cellular reaction",
+    "Non-allergic irritation"
+   ],
+   "a": 0,
+   "e": "This is an immediate IgE-mediated penicillin hypersensitivity reaction causing urticaria, angio-oedema and bronchospasm. It is not direct toxicity, liver injury, delayed cellular reaction, or simple irritation."
+  },
+  {
+   "q": "A patient with a skin abscess is prescribed amoxicillin. Which organism is a key target?",
+   "o": [
+    "Staphylococcus aureus",
+    "Pseudomonas aeruginosa",
+    "Mycobacterium tuberculosis",
+    "Clostridioides difficile",
+    "Candida albicans"
+   ],
+   "a": 0,
+   "e": "Staphylococcus aureus is a key cause of skin abscesses and is covered when susceptible. Pseudomonas, tuberculosis, Clostridioides difficile and Candida are not primary targets for simple abscesses."
+  },
+  {
+   "q": "A patient with sinusitis is treated with amoxicillin. Which organism is commonly covered?",
+   "o": [
+    "Haemophilus influenzae",
+    "Pseudomonas aeruginosa",
+    "Mycoplasma pneumoniae",
+    "Legionella pneumophila",
+    "MRSA"
+   ],
+   "a": 0,
+   "e": "Haemophilus influenzae is a common cause of sinusitis and is covered by amoxicillin when susceptible. Pseudomonas, Mycoplasma, Legionella and MRSA are not typical targets."
+  },
+  {
+   "q": "A 35-year-old HIV-positive patient presents with fever, cough and purulent sputum. Which antibiotic is most appropriate as first-line treatment in this low-resource setting?",
+   "o": [
+    "Amoxicillin alone",
+    "Amoxicillin-clavulanate",
+    "Ciprofloxacin",
+    "Doxycycline",
+    "Co-trimoxazole"
+   ],
+   "a": 1,
+   "e": "Amoxicillin-clavulanate provides broader coverage against Haemophilus influenzae and beta-lactamase producing organisms common in HIV patients. Amoxicillin alone lacks beta-lactamase inhibition. Ciprofloxacin and doxycycline have specific contraindications. Co-trimoxazole is a folate antagonist and avoided in certain settings."
+  },
+  {
+   "q": "A patient with suspected community-acquired pneumonia has a CURB-65 score of 2. Which management step is most appropriate?",
+   "o": [
+    "Discharge home with oral amoxicillin",
+    "Admit to hospital for IV antibiotics",
+    "Prescribe a single dose of IM penicillin",
+    "Treat with oral macrolide only",
+    "No antibiotics required"
+   ],
+   "a": 1,
+   "e": "A CURB-65 score of 2 indicates moderate severity requiring hospital admission. Outpatient treatment is generally for scores 0-1. Intravenous antibiotics are indicated in hospital setting. Single dose IM therapy is insufficient."
+  },
+  {
+   "q": "A bedridden patient with a right lower-lobe cavity and foul-smelling sputum is suspected to have lung abscess. Which antibiotic regimen is most appropriate?",
+   "o": [
+    "Amoxicillin alone",
+    "Amoxicillin-clavulanate",
+    "Ceftriaxone alone",
+    "Doxycycline alone",
+    "Azithromycin alone"
+   ],
+   "a": 1,
+   "e": "Lung abscess with anaerobic involvement requires beta-lactam/beta-lactamase inhibitor combination. Amoxicillin-clavulanate covers anaerobes effectively. Amoxicillin alone lacks anaerobic coverage. Ceftriaxone alone does not cover anaerobes adequately."
+  },
+  {
+   "q": "A pregnant woman in her first trimester presents with group A streptococcal infection. Which antibiotic should be avoided?",
+   "o": [
+    "Amoxicillin",
+    "Penicillin V",
+    "Co-trimoxazole",
+    "Erythromycin",
+    "Clindamycin"
+   ],
+   "a": 2,
+   "e": "Co-trimoxazole is a folate antagonist and is avoided in the first trimester due to risk of neural tube defects. Amoxicillin and penicillin are safe in pregnancy. Erythromycin and clindamycin are alternatives for penicillin-allergic patients."
+  },
+  {
+   "q": "A clinician is reviewing amoxicillin prescribing patterns in a district hospital. Which statement regarding its spectrum is correct?",
+   "o": [
+    "Covers MRSA reliably",
+    "No activity against gram-negative organisms",
+    "Effective against Streptococcus pneumoniae",
+    "Requires renal dose adjustment in all cases",
+    "Contraindicated in HIV patients"
+   ],
+   "a": 2,
+   "e": "Amoxicillin is a first-line beta-lactam effective against Streptococcus pneumoniae and other gram-positive organisms. It has activity against many gram-negative organisms. It does not reliably cover MRSA. Renal adjustment is not required in most cases. It is used in HIV patients when appropriate."
+  },
+  {
+   "q": "A patient presents with fever, productive cough and bronchial breathing sounds at the base. Which clinical finding would support a diagnosis of consolidation rather than pleural effusion?",
+   "o": [
+    "Dullness to percussion at the base",
+    "Hyperresonance to percussion at the base",
+    "Absent breath sounds at the base",
+    "Tracheal deviation to the affected side",
+    "Unilateral finger clubbing"
+   ],
+   "a": 0,
+   "e": "Consolidation causes dullness to percussion due to fluid-filled alveoli. Pleural effusion also causes dullness but egophony and vocal resonance typically differ. The other options describe features of pneumothorax, tension physiology, or chronic conditions not typical of acute pneumonia presentation."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Name three common bacterial pathogens treated with amoxicillin and one infection each causes.",
+   "marks": 5,
+   "answer": "Streptococcus pneumoniae causes community-acquired pneumonia. Haemophilus influenzae causes acute bacterial sinusitis. Staphylococcus aureus causes skin and soft-tissue infection."
+  },
+  {
+   "q": "State two clinical features that suggest a patient has an amoxicillin hypersensitivity reaction.",
+   "marks": 5,
+   "answer": "Itchy raised skin rash within hours of a dose. Swelling of the lips, face or tongue with wheeze or difficulty breathing."
+  },
+  {
+   "q": "Explain why amoxicillin is unsuitable for treating a confirmed MRSA infection.",
+   "marks": 5,
+   "answer": "MRSA produces altered penicillin-binding proteins with low affinity for beta-lactams. Amoxicillin cannot bind these proteins, so cell-wall synthesis is not inhibited and the organism survives."
+  },
+  {
+   "q": "List three stewardship reasons to avoid unnecessary amoxicillin use in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Unnecessary use drives bacterial resistance. It exposes patients to avoidable adverse effects. It wastes limited pharmacy stock needed for confirmed bacterial infections."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss amoxicillin as a first-line beta-lactam antibiotic in an East African low-resource hospital: spectrum, clinical uses, resistance, safety and prescribing cautions.",
+   "marks": 20,
+   "answer": "**Spectrum and mechanism (5 marks)** Amoxicillin is an aminopenicillin beta-lactam. It inhibits bacterial cell-wall synthesis by binding penicillin-binding proteins. It is active against many gram-positive organisms such as Streptococcus pneumoniae and some gram-negative organisms such as Haemophilus influenzae. It does not cover organisms that produce beta-lactamase unless combined with a beta-lactamase inhibitor, and it has no reliable activity against MRSA. **Common clinical uses (5 marks)** It is used for community-acquired pneumonia, acute otitis media, bacterial sinusitis, exacerbations of chronic lung disease with purulent sputum, and selected skin and soft-tissue infections. It may also be part of regimens for aspiration infection and some urinary or abdominal infections when local guidelines support it. **Resistance patterns (5 marks)** Resistance arises through beta-lactamase production, altered penicillin-binding proteins, or reduced drug entry. Widespread use has reduced effectiveness against many respiratory and skin pathogens. Local antibiogram data should guide empiric choice, and therapy should be narrowed once culture results are available. **Safety and adverse effects (5 marks)** Common problems include nausea, diarrhoea and rash. Important reactions include immediate hypersensitivity with urticaria, angioedema, wheeze or anaphylaxis, and a non-itchy maculopapular rash that can occur during viral illness. Severe cutaneous reactions are rare. A prior immediate reaction to amoxicillin or another penicillin is a reason to avoid re-exposure. **Prescribing cautions in low-resource settings (5 marks)** Confirm a likely bacterial indication before starting, especially when supplies are limited. Avoid using it for viral upper respiratory infections. Check for penicillin allergy and clarify the reaction type. Ensure treatment completion when indicated, monitor for clinical improvement, and escalate or broaden therapy only if the patient fails to respond or culture results demand it."
+  }
+ ],
+ "related": [
+  "Community-acquired pneumonia",
+  "Otitis media",
+  "Sinusitis",
+  "Urinary tract infection",
+  "Skin and soft tissue infection",
+  "COPD exacerbation",
+  "Aspiration pneumonia",
+  "Lung abscess"
+ ],
+ "kind": "pharmacology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

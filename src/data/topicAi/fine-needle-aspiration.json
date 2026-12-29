@@ -1,104 +1,419 @@
 {
  "medical": true,
+ "clinicalScope": "Fine needle aspiration cytology of palpable masses in adult patients in East African and low-resource hospitals.",
+ "title": "Fine Needle Aspiration Cytology",
  "subject": "Pathology",
- "summary": "Fine Needle Aspiration (FNA) is a quick, low‑risk way to sample cells from a mass for cytology. It guides diagnosis, staging, and treatment, especially when core biopsy is impractical.",
+ "summary": "Fine needle aspiration uses a thin needle to withdraw cells from a lump for microscopic examination. It is a quick, low-cost outpatient test that helps distinguish benign from malignant lesions without removing tissue.",
  "aka": [
+  "Fine needle aspiration biopsy",
   "FNAC",
-  "Fine Needle Aspiration Cytology"
+  "Aspiration cytology"
+ ],
+ "glance": [
+  {
+   "a": "Technique",
+   "b": "Thin needle withdraws cells from a mass for smear preparation."
+  },
+  {
+   "a": "Best guide",
+   "b": "Ultrasound or endoscopic ultrasound improves accuracy for deep lesions."
+  },
+  {
+   "a": "Main limit",
+   "b": "Small cell sample lacks tissue architecture compared with core biopsy."
+  },
+  {
+   "a": "Key caution",
+   "b": "Avoid in clearly resectable tumours due to possible tumour seeding."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "FNA uses a 22–25 gauge needle to withdraw cells from a lesion under palpation or imaging guidance. The material is smeared on slides for cytologic review.",
+   "h": "Definition and classification",
+   "p": "Fine needle aspiration is a minimally invasive procedure that uses a thin needle, usually 22 to 25 gauge, to aspirate cells from a mass or lesion. It yields cytology, not histology, because it provides cells without preserved tissue architecture.",
    "b": [
-    "Minimally invasive",
-    "Outpatient"
+    "Uses a fine needle of 22 to 25 gauge to withdraw cells from a lump.",
+    "Performed percutaneously or under ultrasound or endoscopic ultrasound guidance.",
+    "Produces cytology smears rather than histological tissue sections.",
+    "Classified as aspiration cytology when cells are collected by suction.",
+    "Distinct from core needle biopsy, which removes a tissue core for histology.",
+    "Used for thyroid nodules, lymph nodes, breast lumps and soft tissue masses."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "FNA itself has no staging; it provides cytologic categories (Benign, Atypia, Suspicious, Malignant) that inform further management."
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "FNA is performed for any palpable or imaging‑identified mass where malignancy is suspected. Common indications include thyroid nodules, breast lumps, lymphadenopathy, and soft‑tissue masses.",
+   "h": "Aetiology and risk factors",
+   "p": "Fine needle aspiration is a diagnostic technique rather than a disease, so it has no aetiology. Patient factors that affect sampling include lesion depth, size, vascularity and overlying skin condition.",
    "b": [
-    "Thyroid nodules",
-    "Breast lumps",
-    "Lymph nodes",
-    "Soft‑tissue masses"
+    "Not a disease, so it has no causative organism or genetic defect.",
+    "Deep or small lesions are harder to sample without imaging guidance.",
+    "Highly vascular lesions increase the risk of bleeding after aspiration.",
+    "Overlying infection or broken skin raises the risk of introducing infection.",
+    "Coagulopathy or anticoagulant use increases bleeding risk at the puncture site.",
+    "Patient cooperation and ability to remain still affect sample quality."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "The patient may have a painless lump, or a painful, rapidly enlarging mass. FNA is often done when imaging shows suspicious features but the patient prefers a quick, low‑risk test."
-  },
-  {
-   "h": "Investigations",
-   "p": "Cytology is the primary test. Additional tests depend on the site and cytology result."
-  },
-  {
-   "h": "Red flags and complications",
-   "p": "Bleeding, infection, pneumothorax (rare), or inadequate sample. Red flags for urgent care include sudden pain, rapid growth, or signs of systemic illness.",
+   "h": "Pathogenesis step by step",
+   "p": "This section describes the procedural sequence from needle insertion to smear interpretation rather than disease pathogenesis.",
    "b": [
-    "Bleeding",
-    "Infection",
-    "Pneumothorax"
+    "Needle is inserted into the target mass under palpation or imaging guidance.",
+    "Negative pressure is applied through the syringe to draw cells into the needle.",
+    "Cells are expelled onto glass slides and immediately fixed or air-dried.",
+    "Stained slides are examined microscopically for cellular morphology and atypia.",
+    "A benign result shows mature cells with uniform size and regular nuclei.",
+    "A malignant result shows pleomorphic cells, high nuclear-to-cytoplasmic ratio and abnormal chromatin."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying lesion: benign lesions may be observed; malignant lesions require surgery or oncology referral. Supportive care includes pain control and monitoring for complications.",
+   "h": "Gross morphology",
+   "p": "Fine needle aspiration does not produce a gross specimen because no tissue fragment is removed for naked-eye examination. The visible product is the aspirated material on slides or in fixative.",
    "b": [
-    "Observation for benign"
+    "No tissue block is obtained, so there is no gross specimen to measure or describe.",
+    "Aspirated material may be clear fluid, blood, pus, thick mucoid material or cellular sediment.",
+    "Bloody aspirate may indicate a vascular lesion or needle trauma rather than malignancy.",
+    "Purulent aspirate suggests infection and should be sent for culture and smear.",
+    "Clear or straw-colored fluid often comes from a simple cyst.",
+    "Slides show cellular smears rather than preserved tissue architecture."
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Repeat FNA if cytology is indeterminate or if the lesion changes. Prevention of complications involves proper technique and sterile conditions."
+   "h": "Microscopic morphology",
+   "p": "Fine needle aspiration removes cells through a thin needle for microscopic study. A pathologist assesses cell size, shape, arrangement and nuclear features to decide if a lesion is benign or malignant.",
+   "b": [
+    "Aspirated material is spread on glass slides and stained, commonly with Romanowsky or Papanicolaou stain.",
+    "Cytology examines individual cells and small clusters, not preserved tissue architecture.",
+    "Benign cells are uniform with small nuclei and little cytoplasm variation.",
+    "Malignant cells show pleomorphism, hyperchromasia, increased nuclear-cytoplasmic ratio and prominent nucleoli.",
+    "Inflammatory smears contain neutrophils, lymphocytes, macrophages or granulomas depending on cause.",
+    "FNA cannot reliably distinguish in situ from invasive cancer because architecture is absent."
+   ]
   },
   {
-   "h": "Often confused with",
-   "p": "Core needle biopsy (provides tissue architecture) and excisional biopsy (complete removal)."
+   "h": "Clinical manifestations",
+   "p": "FNA is performed on a palpable or imaging-detected lump, not a disease with its own symptoms. The patient may notice a mass, swelling, pain, pressure or a change over time.",
+   "b": [
+    "Thyroid nodule presents as a neck swelling that moves with swallowing.",
+    "Breast lump may be painless, fixed, associated with skin dimpling or nipple discharge.",
+    "Enlarged lymph node may be tender, hard, matted or fixed in infection or malignancy.",
+    "Soft tissue mass may grow rapidly, be deep, fixed or cause nerve compression.",
+    "Pancreatic or upper GI lesion may cause weight loss, jaundice, abdominal pain or vomiting.",
+    "Document duration, growth rate, pain, systemic symptoms and prior treatment before aspiration."
+   ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Small or necrotic samples may give false negatives. Cytology cannot assess stromal invasion or margins."
+   "h": "Investigations and diagnostic criteria",
+   "p": "FNA is chosen based on lesion location, safety and whether a tissue diagnosis will change management. Results guide surgery, chemotherapy, radiotherapy or observation.",
+   "b": [
+    "Use 22 to 25 gauge needle; apply negative pressure and expel material onto slides immediately.",
+    "Do not perform FNA if the tumour is clearly resectable and surgery is planned, because of seeding risk.",
+    "Perform FNA before chemotherapy or when diagnosis will change treatment.",
+    "A non-diagnostic or bloody sample requires repeat aspiration or core biopsy.",
+    "Correlate cytology with imaging, clinical findings and tumour markers before final diagnosis."
+   ],
+   "t": [
+    {
+     "a": "Fine needle aspiration cytology",
+     "b": "Answers whether cells are benign, suspicious or malignant. Malignant cells show atypia, pleomorphism and high nuclear-cytoplasmic ratio."
+    },
+    {
+     "a": "Ultrasound or CT guidance",
+     "b": "Answers exact needle path for deep or non-palpable lesions and reduces injury to nearby vessels or organs."
+    },
+    {
+     "a": "Core needle biopsy",
+     "b": "Preferred when architecture, invasion or receptor status is needed; gives histology rather than cytology."
+    },
+    {
+     "a": "Endoscopic ultrasound-guided FNA",
+     "b": "Best for pancreatic and submucosal GI lesions; assesses depth and nodes, with aspiration raising accuracy above 90 percent."
+    }
+   ]
+  },
+  {
+   "h": "Grading and staging",
+   "p": "FNA itself does not stage cancer; it provides cytology that supports diagnosis. Staging uses tumour size, nodal spread and distant metastasis, often with the TNM system.",
+   "b": [
+    "T describes primary tumour size and local invasion; N describes regional lymph node involvement; M describes distant metastasis.",
+    "Stage I means small localised tumour without nodes or metastasis; treatment is usually local excision.",
+    "Stage II or III means larger tumour or regional nodes; treatment may combine surgery with chemotherapy or radiotherapy.",
+    "Stage IV means distant metastases; treatment is usually systemic and palliative rather than curative.",
+    "FNA of nodes can confirm nodal spread and upstage disease before treatment planning."
+   ]
+  },
+  {
+   "h": "Complications and prognosis",
+   "p": "Fine needle aspiration is safe but can cause minor complications; prognosis depends on underlying lesion.",
+   "b": [
+    "Minor bleeding at puncture site, usually self‑limited.",
+    "Rare infection, treat with local care.",
+    "Rare hematoma, monitor for pain or swelling.",
+    "Seeding of tumour cells possible if needle passes through malignant mass.",
+    "Prognosis linked to pathology: benign lesions have excellent outcomes; malignant lesions require further treatment."
+   ]
+  },
+  {
+   "h": "Treatment principles",
+   "p": "Management follows cytology results; benign findings often need no further action, malignant findings require definitive therapy.",
+   "b": [
+    "Benign cytology: reassure, routine follow‑up or repeat if clinically indicated.",
+    "Suspicious or malignant cytology: refer for surgical or oncologic evaluation.",
+    "Core biopsy preferred when receptor status or histology needed for therapy decisions.",
+    "Avoid unnecessary surgery if FNA confirms benign pathology.",
+    "In resource‑limited settings, prioritize imaging and clinical judgment when FNA is unavailable."
+   ]
+  },
+  {
+   "h": "Clinical-pathological correlations",
+   "p": "Cytological features correlate with specific diagnoses; recognising patterns guides treatment.",
+   "b": [
+    "Papillary thyroid carcinoma: Orphan Annie eye nuclei, psammoma bodies.",
+    "Lymphoma: Monomorphic lymphoid population, high nucleus-to-cytoplasm ratio.",
+    "Breast carcinoma: Irregular nuclei, prominent nucleoli, background necrosis.",
+    "Metastatic melanoma: Pigmented cells, dendritic processes.",
+    "Benign cystic lesions: Clear fluid, few epithelial cells, no atypia."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Examination focuses on identifying suspicious masses and guiding FNA indications.",
+   "b": [
+    "Palpate lymph nodes: size >1 cm, hard, fixed, or skin‑attached raises suspicion.",
+    "Assess thyroid nodules: firm, irregular, or compressive symptoms warrant FNA.",
+    "Breast lumps: irregular, fixed, or associated with skin changes need FNA.",
+    "Use ultrasound guidance when available to target deep or small lesions.",
+    "Document size, consistency, and vascularity before aspiration to aid interpretation."
+   ]
   }
  ],
- "whenToSeekHelp": [
-  "Sudden severe pain or rapid enlargement of the mass",
-  "Signs of systemic infection (fever, chills)",
-  "Bleeding that does not stop"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can FNA replace a surgical biopsy?",
-   "a": "Only if cytology is definitive. Indeterminate results usually need a core or excisional biopsy."
+   "q": "What is fine needle aspiration?",
+   "a": "A minimally invasive procedure using a fine needle to aspirate cells from a mass or lesion."
   },
   {
-   "q": "Is FNA safe in pregnant patients?",
-   "a": "Yes, it is considered safe; no ionising radiation is used."
+   "q": "What are common indications for FNA?",
+   "a": "Thyroid nodules, lymph nodes, breast lumps, and soft tissue masses."
   },
   {
-   "q": "What if the sample is inadequate?",
-   "a": "Repeat the procedure, often with ultrasound guidance, or proceed to core biopsy."
+   "q": "What is a key limitation of FNA?",
+   "a": "It provides a small sample with no tissue architecture and is operator dependent."
   }
  ],
  "exam": [
-  "Explain why FNA is preferred over core biopsy for thyroid nodules in a resource‑limited setting.",
-  "Describe the cytologic categories of FNA and their clinical implications.",
-  "List the potential complications of FNA and how to manage them."
+  "What is fine needle aspiration? — Minimally invasive aspiration of cells from a mass using a fine needle.",
+  "What needle gauge is typically used? — 22 to 25 gauge.",
+  "What is applied after needle insertion? — Negative pressure to aspirate cells.",
+  "Where are aspirated cells placed? — Onto a slide.",
+  "Name three common indications. — Thyroid nodules, lymph nodes, breast lumps.",
+  "Name one advantage. — Rapid, inexpensive, minimal trauma, or outpatient procedure.",
+  "Name one limitation. — Small sample, no tissue architecture, or operator dependent.",
+  "How does FNA differ from core biopsy? — FNA gives cytology without architecture; core biopsy gives histology.",
+  "When is ultrasound guidance used? — For percutaneous or endoscopic FNA to improve accuracy.",
+  "When is FNA not needed before surgery? — When the tumour is clearly resectable due to seeding risk.",
+  "When is FNA needed before chemotherapy? — To obtain tissue diagnosis before systemic treatment.",
+  "What is EUS best for? — Assessing depth of invasion and regional nodes."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old woman has a 2 cm thyroid nodule. Which feature best supports fine needle aspiration as the first diagnostic step?",
+   "o": [
+    "It provides tissue architecture for receptor testing",
+    "It uses a fine needle to aspirate cells from the nodule",
+    "It requires general anaesthesia in all cases",
+    "It is preferred when the tumour is clearly resectable",
+    "It replaces core biopsy for invasive carcinoma"
+   ],
+   "a": 1,
+   "e": "FNA aspirates cells using a fine needle and is minimally invasive. It does not provide tissue architecture; core biopsy does. FNA is not required when the tumour is clearly resectable because of seeding risk."
+  },
+  {
+   "q": "A 60-year-old man has a pancreatic mass. Which statement about endoscopic ultrasound-guided fine needle aspiration is correct?",
+   "o": [
+    "It is unnecessary if the tumour is clearly resectable",
+    "It is the best test for depth of invasion and regional nodes",
+    "It always requires general anaesthesia",
+    "It gives histology and receptor status",
+    "It is contraindicated before chemotherapy"
+   ],
+   "a": 1,
+   "e": "EUS gives high-resolution images of depth of invasion and regional nodes; FNA increases accuracy. FNA is omitted only when the tumour is clearly resectable due to seeding risk. Core biopsy, not FNA, gives histology and receptor status."
+  },
+  {
+   "q": "A 35-year-old woman has a breast lump. What is the main limitation of fine needle aspiration cytology compared with core biopsy?",
+   "o": [
+    "It is more expensive",
+    "It requires inpatient admission",
+    "It provides no tissue architecture",
+    "It cannot be ultrasound-guided",
+    "It always gives receptor status"
+   ],
+   "a": 2,
+   "e": "FNA yields cells only and lacks tissue architecture, unlike core biopsy. It is inexpensive, outpatient, and can be ultrasound-guided. Receptor status requires histology from core biopsy."
+  },
+  {
+   "q": "A 50-year-old man has a cervical lymph node. Which is an accepted indication for fine needle aspiration?",
+   "o": [
+    "Only nodes larger than 5 cm",
+    "Lymph node assessment",
+    "Only nodes fixed to skin",
+    "Only after core biopsy fails",
+    "Only in children"
+   ],
+   "a": 1,
+   "e": "Lymph nodes are a standard FNA indication, along with thyroid nodules, breast lumps, and soft tissue masses. Size, fixation, or age are not sole criteria, and core biopsy is not required first."
+  },
+  {
+   "q": "A 40-year-old woman has a soft tissue mass. Which feature makes fine needle aspiration operator-dependent?",
+   "o": [
+    "Needle size is fixed at 25 gauge",
+    "Accuracy depends on sampler technique",
+    "It always needs CT guidance",
+    "It cannot be done as an outpatient",
+    "It gives a large tissue block"
+   ],
+   "a": 1,
+   "e": "FNA accuracy depends on the operator's needle placement and aspiration technique. It uses 22–25 gauge needles, can be outpatient, and yields cells rather than a large tissue block."
+  },
+  {
+   "q": "A 55-year-old man has a lung mass. CT-guided fine needle aspiration is useful to",
+   "o": [
+    "Establish a tissue diagnosis",
+    "Measure tumour blood flow",
+    "Replace endoscopic ultrasound for staging",
+    "Always avoid pneumothorax",
+    "Give receptor status"
+   ],
+   "a": 0,
+   "e": "CT-guided FNA or biopsy helps establish a diagnosis in deep masses. It does not measure blood flow, does not replace EUS for staging, carries pneumothorax risk, and cytology does not give receptor status."
+  },
+  {
+   "q": "A 55-year-old male presents with a palpable neck mass. FNAC shows malignant cells with nuclear grooves and pseudoinclusions. What is the most likely diagnosis?",
+   "o": [
+    "Papillary thyroid carcinoma",
+    "Follicular thyroid carcinoma",
+    "Medullary thyroid carcinoma",
+    "Anaplastic thyroid carcinoma",
+    "Metastatic squamous cell carcinoma"
+   ],
+   "a": 0,
+   "e": "Nuclear grooves and pseudoinclusions are classic cytological features of papillary thyroid carcinoma. Follicular carcinoma shows nuclear pseudoinvasions but not grooves. Anaplastic shows high-grade pleomorphism."
+  },
+  {
+   "q": "A 45-year-old female with a 3 cm breast lump undergoes FNAC. The smear shows cohesive clusters of cells with peripheral palisading and intracytoplasmic lumina. What is the most likely diagnosis?",
+   "o": [
+    "Invasive ductal carcinoma",
+    "Invasive lobular carcinoma",
+    "Phyllodes tumour",
+    "Fibroadenoma",
+    "Papillary carcinoma"
+   ],
+   "a": 2,
+   "e": "Phyllodes tumour shows leaf-like stromal fronds and cellular clusters with peripheral palisading. Fibroadenoma shows benign epithelial and stromal elements. IDC shows single cells and ductal fragments."
+  },
+  {
+   "q": "A patient with suspected pancreatic head cancer undergoes EUS-FNA. Which statement regarding FNAC accuracy is correct?",
+   "o": [
+    "Accuracy exceeds 90% for diagnosing adenocarcinoma",
+    "Accuracy is less than 50% without core biopsy",
+    "FNAC alone suffices for full staging",
+    "Cytology cannot differentiate invasive from in situ disease",
+    "Sampling error is negligible in experienced hands"
+   ],
+   "a": 0,
+   "e": "EUS-FNA has reported diagnostic accuracy >90% for pancreatic adenocarcinoma. Core biopsy is preferred for receptor status but FNA is often adequate for initial diagnosis. Sampling error decreases with experienced operators."
+  },
+  {
+   "q": "A 30-year-old HIV-positive male presents with generalized lymphadenopathy. FNAC shows monotonous small round blue cells with scant cytoplasm. Which special stain would best confirm the diagnosis?",
+   "o": [
+    "CD20",
+    "CD3",
+    "CD68",
+    "EMA",
+    "S100"
+   ],
+   "a": 1,
+   "e": "Monotonous small round blue cells suggest lymphoma. CD3 highlights T-cells, CD20 highlights B-cells. CD68 is a macrophage marker. EMA and S100 are not typical initial lymphoma markers."
+  },
+  {
+   "q": "A 60-year-old male with a 2 cm thyroid nodule undergoes FNAC. The smear shows hypercellularity with cellular sheets and nuclear enlargement but no grooves or pseudoinclusions. What is the most appropriate next step?",
+   "o": [
+    "Diagnose as follicular neoplasm and perform core biopsy",
+    "Diagnose as benign and discharge",
+    "Diagnose as papillary carcinoma",
+    "Order thyroglobulin level",
+    "Repeat FNA in 6 months"
+   ],
+   "a": 0,
+   "e": "Cellular sheets without nuclear grooves/pseudoinclusions raise suspicion for follicular neoplasm. Core biopsy is needed to assess capsular/vascular invasion and provide histology, as FNA cannot definitively diagnose follicular carcinoma."
+  },
+  {
+   "q": "A patient with a deep soft tissue mass in the thigh undergoes FNAC. The smear shows pleomorphic spindle cells with atypical nuclei. Which of the following is the most common pitfall in interpretation?",
+   "o": [
+    "Overcalling as carcinoma without immunohistochemistry",
+    "Underestimating benign fibrous histiocytoma",
+    "Missing lymph node metastasis",
+    "Confusing with metastatic melanoma",
+    "Ignoring necrosis as a feature"
+   ],
+   "a": 0,
+   "e": "FNA lacks tissue architecture, so spindle cell lesions are frequently overcalled as carcinoma. Immunohistochemistry (e.g., desmin, S100, CD34) is essential to differentiate sarcoma from carcinoma and benign mimics."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Define fine needle aspiration and state two advantages and two limitations.",
+   "marks": 5,
+   "answer": "Fine needle aspiration is a minimally invasive procedure using a 22–25 gauge needle to aspirate cells from a mass or lesion. Advantages: rapid, inexpensive, minimal trauma, outpatient procedure. Limitations: small sample, no tissue architecture unlike core biopsy, operator-dependent."
+  },
+  {
+   "q": "Name three indications for fine needle aspiration.",
+   "marks": 5,
+   "answer": "Thyroid nodules, lymph nodes, breast lumps, soft tissue masses."
+  },
+  {
+   "q": "When is fine needle aspiration not needed before treatment of a tumour?",
+   "marks": 5,
+   "answer": "When the tumour is clearly resectable, because of the risk of seeding."
+  },
+  {
+   "q": "Describe the technique of fine needle aspiration.",
+   "marks": 5,
+   "answer": "Insert the needle into the mass, apply negative pressure, aspirate cells, and place them onto a slide."
+  },
+  {
+   "q": "Which imaging guidance is best for assessing depth of invasion and regional nodes?",
+   "marks": 5,
+   "answer": "Endoscopic ultrasound is the best test for depth of invasion and regional nodes; fine needle aspiration increases accuracy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss fine needle aspiration in pathology under the headings: definition and technique, indications, advantages, limitations, and role in tumour diagnosis and staging.",
+   "marks": 20,
+   "answer": "**Definition and technique (4 marks)** Fine needle aspiration is a minimally invasive procedure using a fine needle, usually 22–25 gauge, to aspirate cells from a mass or lesion. The needle is inserted into the target, negative pressure is applied, and the aspirated cells are placed onto a slide for cytology. It may be performed percutaneously or with endoscopic ultrasound guidance. **Indications (4 marks)** Common indications include thyroid nodules, lymph nodes, breast lumps, and soft tissue masses. It is also used for masses where fluid is obtained and for establishing a diagnosis with CT guidance. **Advantages (4 marks)** The procedure is rapid, inexpensive, causes minimal trauma, and can be done as an outpatient procedure. **Limitations (4 marks)** The sample is small, it does not show tissue architecture unlike core biopsy, and results are operator-dependent. Core biopsy is preferred when histology, receptor status, or assessment of invasion is required. **Role in tumour diagnosis and staging (4 marks)** Fine needle aspiration is not needed if the tumour is clearly resectable because of the risk of seeding, but it is needed before chemotherapy. Endoscopic ultrasound is the best test for depth of invasion and regional nodes, and fine needle aspiration increases accuracy. CT guided biopsy or fine needle aspiration is often useful to establish a diagnosis."
+  }
  ],
  "related": [
-  "Thyroid nodule evaluation",
-  "Breast lump assessment",
-  "Lymph node cytology",
   "Core needle biopsy",
-  "Imaging guidance for biopsy"
+  "Cytology",
+  "Histology",
+  "Ultrasound guidance",
+  "Endoscopic ultrasound",
+  "Seeding",
+  "Thyroid nodule",
+  "Lymph node"
  ],
- "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "kind": "pathology",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

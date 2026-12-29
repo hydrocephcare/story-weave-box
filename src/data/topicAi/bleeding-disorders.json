@@ -1,147 +1,496 @@
 {
  "medical": true,
- "subject": "Pathology",
- "summary": "Bleeding disorders are conditions where normal hemostasis fails, leading to excessive or prolonged bleeding. They arise from platelet defects, coagulation factor deficiencies, or vascular abnormalities. Clinicians must identify the underlying cause to guide targeted therapy.",
+ "clinicalScope": "Hemophilia A in males and carrier females in East African hospitals",
+ "title": "Hemophilia A clinical reasoning",
+ "subject": "Medicine",
+ "summary": "Bleeding that does not stop well because factor VIII is missing. It is an X-linked recessive disorder caused by factor VIII deficiency, leading to prolonged bleeding into joints and muscles.",
  "aka": [
-  "Hemorrhagic disorders",
-  "Bleeding diatheses"
+  "Factor VIII deficiency",
+  "Classic hemophilia"
+ ],
+ "glance": [
+  {
+   "a": "Inheritance",
+   "b": "X-linked recessive; males affected, females usually carriers"
+  },
+  {
+   "a": "Defect",
+   "b": "Factor VIII deficiency in the intrinsic coagulation pathway"
+  },
+  {
+   "a": "Main risk",
+   "b": "Recurrent joint bleeding causing chronic arthropathy"
+  },
+  {
+   "a": "Care",
+   "b": "Factor replacement and bleed prevention"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Bleeding disorders are characterized by spontaneous or trauma‑induced bleeding that is disproportionate to the injury. Diagnosis requires a clinical history, physical exam, and a focused laboratory workup to locate the defect.",
+   "h": "Definition and classification",
+   "p": "Hemophilia A is an inherited bleeding disorder caused by deficient factor VIII activity. It mainly causes deep tissue and joint bleeding rather than superficial oozing.",
    "b": [
-    "History of mucosal bleeding, easy bruising, prolonged bleeding after procedures"
+    "X-linked recessive disorder due to factor VIII gene mutation on the X chromosome",
+    "Males are usually affected; females are usually carriers and rarely symptomatic",
+    "Classified as severe, moderate or mild by factor VIII activity level",
+    "Severe disease has less than 1 percent factor VIII activity",
+    "Moderate disease has 1 to 5 percent factor VIII activity",
+    "Mild disease has 5 to 40 percent factor VIII activity"
    ],
    "t": [
     {
-     "a": "Bleeding time",
-     "b": "Assesses platelet adhesion; prolonged time suggests platelet function defect or vWF deficiency."
-    },
-    {
-     "a": "Prothrombin time (PT)",
-     "b": "Evaluates extrinsic pathway; prolonged PT indicates factor VII, X, or common pathway defects."
-    },
-    {
-     "a": "Activated partial thromboplastin time (aPTT)",
-     "b": "Assesses intrinsic pathway; prolonged aPTT points to factors VIII, IX, XI, XII or lupus anticoagulant."
-    },
-    {
-     "a": "Platelet count",
-     "b": "Detects thrombocytopenia; low count explains bleeding but does not explain qualitative defects."
-    },
-    {
-     "a": "Von Willebrand factor antigen and activity",
-     "b": "Low levels or activity confirm von Willebrand disease; distinguishes type 1 from type 2."
-    },
-    {
-     "a": "Factor assays (VIII, IX, XI, etc.)",
-     "b": "Quantify specific factor levels; <5% is severe, 5‑40% moderate, >40% mild."
-    },
-    {
-     "a": "Mixing study",
-     "b": "Determines if prolonged aPTT corrects with normal plasma (factor deficiency) or not (inhibitor)."
+     "a": "Factor VIII assay",
+     "b": "Measures factor VIII activity and classifies disease severity"
     }
    ]
   },
   {
+   "h": "Epidemiology",
+   "p": "Hemophilia A occurs worldwide and is more commonly recognized in males. Carrier mothers can pass the altered gene to sons.",
+   "b": [
+    "Affects about 1 in 5,000 male births globally",
+    "Most patients present in childhood after circumcision, falls or tooth extraction",
+    "Seen in Kenyan and East African referral hospitals with coagulation testing capacity",
+    "Underdiagnosis is likely where factor assays are unavailable",
+    "Family history of bleeding in maternal uncles or brothers raises suspicion",
+    "No person-to-person spread; it is inherited, not infectious"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The cause is a pathogenic variant in the F8 gene reducing factor VIII production or function. Risk is greatest in boys with a family history.",
+   "b": [
+    "Inherited F8 gene mutation passed from carrier mother to son",
+    "New mutations can occur without any family history",
+    "Male sex is the main risk factor for clinically significant disease",
+    "Carrier females may have low factor VIII and bleed after surgery or trauma",
+    "Consanguinity increases risk of rare autosomal bleeding disorders, not hemophilia A",
+    "Severe disease often presents early; mild disease may appear only after surgery"
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Factor VIII normally works with factor IX to activate factor X in the coagulation cascade. Without enough factor VIII, fibrin formation is delayed and bleeding continues.",
+   "b": [
+    "Injury exposes tissue factor and starts the extrinsic pathway",
+    "Factor VIII deficiency impairs intrinsic tenase complex formation",
+    "Factor X activation and thrombin generation are reduced",
+    "Fibrin clot formation is weak and unstable",
+    "Bleeding recurs into joints, muscles and soft tissues",
+    "Repeated hemarthrosis causes synovial inflammation and joint damage"
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Haemophilia A is an X-linked recessive disorder caused by factor VIII deficiency, affecting mainly males and carried by females. Factor VIII is needed for normal fibrin clot formation; without it, bleeding is prolonged and recurrent.",
+   "b": [
+    "Gross: repeated blood collections in joints, muscles and soft tissues; chronic joint swelling and deformity."
+   ],
+   "t": [
+    {
+     "a": "Factor VIII assay",
+     "b": "Answers whether factor VIII activity is low; result below normal confirms haemophilia A and helps grade severity."
+    },
+    {
+     "a": "Activated partial thromboplastin time",
+     "b": "Answers whether the intrinsic coagulation pathway is prolonged; typically prolonged in haemophilia A, while prothrombin time and platelet count remain normal."
+    }
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Bleeding tends to be deep rather than superficial, often into joints and muscles, and may begin in early childhood in severe cases. Mucosal bleeding is less prominent than in platelet disorders.",
+   "b": [
+    "Recurrent haemarthrosis, especially knees, elbows and ankles, causing pain, swelling and limited movement."
+   ],
+   "t": [
+    {
+     "a": "Joint examination",
+     "b": "Answers whether a swollen joint is due to blood; a tense, warm, painful joint with reduced range suggests haemarthrosis."
+    },
+    {
+     "a": "Muscle examination",
+     "b": "Answers whether swelling is a haematoma; firm, tender swelling with possible nerve or vessel compression suggests deep bleeding."
+    }
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about bleeding after minor injury, dental extraction, surgery or circumcision, and about affected male relatives through the mother. Examine joints for swelling, warmth, tenderness and reduced movement, and look for bruises or haematomas.",
+   "b": [
+    "Bleeding after circumcision or dental extraction in a boy suggests severe haemophilia A."
+   ],
+   "t": [
+    {
+     "a": "Family history",
+     "b": "Answers whether the pattern fits X-linked inheritance; affected males with carrier mothers support haemophilia A."
+    },
+    {
+     "a": "Joint count and range of motion",
+     "b": "Answers the degree of chronic arthropathy; repeated haemarthrosis causes permanent joint damage and deformity."
+    }
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Initial screening uses a full blood count, prothrombin time, activated partial thromboplastin time and mixing study, followed by factor VIII assay. A prolonged activated partial thromboplastin time that corrects with mixing indicates a factor deficiency rather than an inhibitor.",
+   "b": [
+    "Platelet count and bleeding time are usually normal, helping separate haemophilia A from platelet or vessel-wall disorders."
+   ],
+   "t": [
+    {
+     "a": "Full blood count",
+     "b": "Answers whether anaemia or thrombocytopenia is present; haemophilia A usually has normal platelets and haemoglobin unless recent bleeding."
+    },
+    {
+     "a": "Prothrombin time",
+     "b": "Answers whether the extrinsic pathway is abnormal; normal in haemophilia A, prolonged in liver disease or warfarin effect."
+    },
+    {
+     "a": "Activated partial thromboplastin time",
+     "b": "Answers whether intrinsic pathway factors are deficient; prolonged in haemophilia A and corrects on mixing with normal plasma."
+    },
+    {
+     "a": "Factor VIII assay",
+     "b": "Answers the exact factor VIII activity; severe disease is below 1 percent, moderate 1 to 5 percent, mild 5 to 40 percent."
+    },
+    {
+     "a": "Mixing study",
+     "b": "Answers whether a prolonged clotting time is due to deficiency or inhibitor; correction with normal plasma supports factor VIII deficiency."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Hemophilia A is an X-linked recessive disorder causing deficiency of clotting factor VIII, leading to prolonged bleeding after injury or surgery. It primarily affects males, while carrier females may have mild symptoms. This condition must be distinguished from other bleeding disorders and causes of hemarthrosis.",
+   "b": [
+    "X-linked recessive inheritance pattern affecting primarily males",
+    "Deficiency of clotting factor VIII with normal platelet count",
+    "Spontaneous joint bleeding (hemarthrosis) without trauma in severe cases",
+    "Family history of bleeding in male relatives is common",
+    "Easy bruising and prolonged bleeding from minor cuts or dental work",
+    "Differentiate from von Willebrand disease and platelet disorders"
+   ]
+  },
+  {
    "h": "Severity and staging",
-   "p": "Severity is graded by factor level and clinical bleeding frequency. The ISTH scale classifies von Willebrand disease into types 1, 2 (subtypes), and 3 based on antigen and activity.",
+   "p": "Hemophilia A severity is classified by residual factor VIII activity levels, ranging from severe to mild, which determines bleeding frequency and clinical presentation. Severity does not correlate with inhibitor development risk.",
    "b": [
-    "Mild: >40% or vWF >40%; usually asymptomatic or minor bleeding"
+    "Severe: factor VIII activity less than 1% of normal",
+    "Moderate: factor VIII activity 1-5% of normal",
+    "Mild: factor VIII activity 5-40% of normal",
+    "Severe form presents with spontaneous bleeding episodes",
+    "Mild form may only bleed with significant trauma or surgery",
+    "Bleeding frequency correlates with severity classification"
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Inherited defects predominate, but acquired causes are common in low‑resource settings. Prioritize the most frequent etiologies first.",
+   "h": "Management, step by step",
+   "p": "Management of hemophilia A involves replacing the missing factor VIII, either on-demand for bleeding episodes or prophylactically to prevent joint damage. Treatment approach depends on severity and clinical context.",
    "b": [
-    "Disseminated intravascular coagulation (sepsis, TB)"
+    "Factor VIII replacement for acute bleeding episodes",
+    "Prophylaxis recommended for severe hemophilia to prevent joint disease",
+    "Desmopressin (DDAVP) for mild hemophilia A patients",
+    "Immune tolerance induction for patients with factor VIII inhibitors",
+    "Physical therapy to maintain joint function after bleeds",
+    "Screening for hepatitis C and HIV due to historical transfusion risks"
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Bleeding patterns vary with the underlying defect. Recognizing the pattern guides the diagnostic pathway.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Pharmacological management of hemophilia A focuses on factor VIII replacement therapy, with different products having distinct pharmacokinetic profiles and usage patterns. The choice depends on patient factors and inhibitor status.",
    "b": [
-    "Intracranial hemorrhage (severe factor deficiency)"
+    "Recombinant factor VIII has longer half-life than plasma-derived products",
+    "Half-life varies by product type and patient characteristics",
+    "Clearance occurs primarily through reticuloendothelial system",
+    "Important adverse effect: thrombotic events with high trough levels",
+    "Contraindicated in patients with severe factor VIII inhibitors",
+    "Monitor trough levels and inhibitor development regularly"
+   ],
+   "t": [
+    {
+     "a": "Factor VIII activity assay",
+     "b": "Measures replacement efficacy; target 50-100% for surgery, 80-100% for major bleeding"
+    },
+    {
+     "a": "Inhibitor assay (Bethesda unit)",
+     "b": "Detects neutralizing antibodies; >5 BU indicates high responder requiring tolerance induction"
+    }
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Use a stepwise approach, starting with basic tests and moving to specific assays. Adjust the plan if resources are limited.",
+   "h": "Complications and red flags",
+   "p": "Bleeding inside joints can damage cartilage and bone. Bleeding into the brain or airway can be fatal.",
    "b": [
-    "If liver disease suspected, check albumin, bilirubin, INR, and imaging"
+    "Repeated joint bleeds cause chronic swelling, pain and loss of movement.",
+    "Joint bleeding may lead to permanent joint destruction and disability.",
+    "Sudden severe headache, vomiting or reduced consciousness suggests intracranial bleeding.",
+    "Bleeding in the throat or tongue can block the airway.",
+    "Bleeding after minor injury or dental extraction needs urgent review.",
+    "Unexplained bruising with fever or petechiae requires urgent assessment."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain findings signal imminent danger and require urgent intervention.",
+   "h": "Special groups",
+   "p": "Pregnancy raises bleeding risk at delivery and needs a delivery plan. Newborn boys from carrier mothers may bleed after circumcision.",
    "b": [
-    "Infections from repeated blood product exposure"
+    "Pregnant carriers need factor level testing before delivery to plan safe care.",
+    "Postpartum haemorrhage risk is higher in carriers and affected women.",
+    "Breastfeeding is safe; factor replacement passes minimally into milk.",
+    "Newborn boys should avoid circumcision until factor VIII status is known.",
+    "Children need prompt treatment of joint bleeds to prevent long-term damage.",
+    "Older people bleed more easily and may have comorbid liver or kidney disease.",
+    "Liver disease lowers clotting factor production and worsens bleeding.",
+    "HIV infection can cause acquired factor VIII deficiency or immune thrombocytopenia."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause first, then provide supportive care and monitor for complications. Drug choices depend on the defect and resource availability.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Primary prevention avoids trauma and treats bleeds early. Secondary prevention detects bleeds before joint damage. Tertiary prevention limits disability after joint disease.",
    "b": [
-    "Monitor for inhibitor development in hemophilia patients"
-   ]
-  },
-  {
-   "h": "Follow-up and prevention",
-   "p": "Regular monitoring, patient education, and prophylaxis reduce morbidity. Prevention focuses on avoiding triggers and ensuring safe procedures.",
-   "b": [
-    "Education on recognizing early bleeding signs"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Several conditions mimic bleeding disorders; distinguishing them prevents mismanagement.",
-   "b": [
-    "Acquired von Willebrand disease vs. type 2 von Willebrand disease"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "Some laboratory values may appear normal despite significant bleeding risk, especially in resource‑limited settings.",
-   "b": [
-    "Factor assays may be unavailable, leading to reliance on clinical scoring"
+    "Primary prevention: avoid contact sports and use protective gear during activity.",
+    "Secondary prevention: treat joint bleeds within hours to protect cartilage.",
+    "Tertiary prevention: physiotherapy after joint bleeding preserves movement.",
+    "Routine follow-up monitors joint range and factor inhibitor development.",
+    "Screen carrier sisters and sons of affected men for factor VIII levels.",
+    "Vaccination against hepatitis B is recommended for people receiving blood products.",
+    "Public health: train staff and keep factor concentrate available in low-resource hospitals."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Uncontrolled bleeding, especially intracranial or intra‑abdominal; severe anemia with active bleeding; sudden swelling of a joint; signs of DIC such as petechiae and low fibrinogen"
+  "Joint swelling with pain and limited movement",
+  "Bleeding that does not stop with pressure",
+  "Blood in urine or stool",
+  "Vomiting blood or coughing blood",
+  "Severe headache with vomiting or confusion",
+  "Bleeding after tooth extraction or surgery",
+  "Heavy menstrual bleeding with dizziness or fainting"
  ],
  "faq": [
   {
-   "q": "What is the most common inherited bleeding disorder?",
-   "a": "Von Willebrand disease, caused by deficient or defective vWF leading to impaired platelet adhesion and low factor VIII."
+   "q": "What is hemophilia A?",
+   "a": "An X-linked recessive bleeding disorder caused by deficiency of clotting factor VIII, mainly affecting males and carried by mothers."
   },
   {
-   "q": "How do I differentiate hemophilia from von Willebrand disease?",
-   "a": "Hemophilia shows isolated prolonged aPTT with normal vWF; von Willebrand disease shows prolonged bleeding time, prolonged aPTT, and low vWF antigen/activity."
+   "q": "What is the most common joint problem in hemophilia?",
+   "a": "Repeated bleeding into joints, especially knees, elbows and ankles, causing pain, swelling and long-term damage."
   },
   {
-   "q": "Can malaria cause bleeding?",
-   "a": "Yes, malaria can cause thrombocytopenia and consumptive coagulopathy, leading to spontaneous bleeding."
+   "q": "How is a bleeding joint confirmed?",
+   "a": "Joint fluid is bloody without high white cell count and cultures are negative."
   }
  ],
  "exam": [
-  "Explain the diagnostic workup for a patient with prolonged bleeding after dental extraction.",
-  "Describe the management plan for a child with hemophilia A presenting with a hemarthrosis.",
-  "Compare the clinical features that help distinguish von Willebrand disease from platelet function disorders."
+  "A boy has repeated knee swelling after minor injury — ask about early childhood bleeding, family history of affected males, and check factor VIII activity.",
+  "A swollen joint is warm and tender — joint aspirate is bloody with no leukocytosis and negative cultures, supporting hemarthrosis rather than infection.",
+  "A patient bleeds after dental extraction — distinguish platelet disorder from coagulation factor deficiency using history and coagulation tests.",
+  "Factor VIII concentrate is avoided if the patient has developed inhibitors — use bypassing agents under specialist care.",
+  "A male with maternal uncle who bled excessively — suspect X-linked inheritance and test the mother as a possible carrier.",
+  "Prolonged activated partial thromboplastin time with normal prothrombin time — suggests intrinsic pathway factor deficiency such as factor VIII.",
+  "Bleeding into muscles with swelling and tightness — check for compartment syndrome and manage urgently.",
+  "A carrier mother is pregnant — offer genetic counselling and fetal testing where available.",
+  "A patient has joint damage from repeated bleeds — refer for physiotherapy and long-term joint protection planning.",
+  "A child has unexplained bruising and bleeding — perform a full bleeding history, examine for petechiae and joint swelling, then order factor assays.",
+  "A patient needs surgery with known hemophilia — arrange preoperative factor level correction and specialist haematology input.",
+  "A patient with hemophilia has fever and a hot swollen joint — treat as possible septic arthritis until proven otherwise."
+ ],
+ "mcqs": [
+  {
+   "q": "A 12-year-old boy has recurrent painful swollen knees after minor trauma. His mother’s brother had similar bleeding. Which factor is deficient?",
+   "o": [
+    "Factor VIII",
+    "Factor IX",
+    "Factor XI",
+    "Von Willebrand factor",
+    "Fibrinogen"
+   ],
+   "a": 0,
+   "e": "Factor VIII deficiency causes X-linked recessive hemophilia A, affecting males and carried by mothers. Factor IX deficiency is hemophilia B, also X-linked but less common. Factor XI deficiency is usually autosomal. Von Willebrand factor deficiency affects both sexes and causes mucocutaneous bleeding. Fibrinogen deficiency causes rare congenital afibrinogenemia."
+  },
+  {
+   "q": "A patient with severe hemophilia A bleeds mainly into which site?",
+   "o": [
+    "Joints",
+    "Skin",
+    "Brain",
+    "Lungs",
+    "Gut"
+   ],
+   "a": 0,
+   "e": "Hemophilia A characteristically causes deep tissue and joint bleeding, especially hemarthrosis. Skin and mucosal bleeding is more typical of platelet or von Willebrand disorders. Intracranial, pulmonary and gut bleeding can occur but are not the main pattern."
+  },
+  {
+   "q": "Which joint finding supports hemarthrosis rather than septic arthritis?",
+   "o": [
+    "Swollen joint without warmth",
+    "Warm tender joint with fever",
+    "Joint effusion with leukocytosis",
+    "Positive blood culture",
+    "Erythema over the joint"
+   ],
+   "a": 0,
+   "e": "Hemarthrosis presents as a swollen, tense joint without warmth, redness or systemic infection. Septic arthritis causes warmth, tenderness, fever, synovial leukocytosis and positive cultures. Bloody aspirate with negative cultures supports bleeding into the joint."
+  },
+  {
+   "q": "A boy with prolonged bleeding after dental extraction has a normal platelet count and prolonged activated partial thromboplastin time. Which test is most likely abnormal?",
+   "o": [
+    "Factor VIII activity",
+    "Prothrombin time",
+    "Bleeding time",
+    "D-dimer",
+    "Fibrinogen"
+   ],
+   "a": 0,
+   "e": "A prolonged activated partial thromboplastin time with normal platelet count suggests intrinsic pathway factor deficiency, such as factor VIII in hemophilia A. Prothrombin time assesses the extrinsic pathway. Bleeding time assesses platelet function. D-dimer and fibrinogen are not specific for isolated factor VIII deficiency."
+  },
+  {
+   "q": "Which inheritance pattern fits hemophilia A?",
+   "o": [
+    "X-linked recessive",
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "Mitochondrial",
+    "X-linked dominant"
+   ],
+   "a": 0,
+   "e": "Hemophilia A is X-linked recessive, so males are affected and carrier mothers transmit the gene. Autosomal dominant and recessive patterns do not match the sex-linked pedigree. Mitochondrial inheritance is maternal but not X-linked. X-linked dominant would affect females more often."
+  },
+  {
+   "q": "A carrier mother has a son. What is the chance he inherits the mutant X chromosome?",
+   "o": [
+    "50 percent",
+    "25 percent",
+    "75 percent",
+    "100 percent",
+    "0 percent"
+   ],
+   "a": 0,
+   "e": "A carrier mother has one normal and one mutant X chromosome. Each son has a 50 percent chance of receiving the mutant X and being affected. Daughters have a 50 percent chance of being carriers. The risk is not 25, 75, 100 or 0 percent."
+  },
+  {
+   "q": "A 12-year-old boy has recurrent knee and elbow bleeds after minor trauma. His maternal uncle had similar bleeding. Platelet count and prothrombin time are normal. Which inherited factor deficiency is most likely?",
+   "o": [
+    "Factor VIII",
+    "Factor IX",
+    "Factor XI",
+    "Von Willebrand factor",
+    "Factor XIII"
+   ],
+   "a": 0,
+   "e": "Recurrent joint bleeds in a male with affected maternal uncle fit X-linked factor VIII deficiency (hemophilia A). Factor IX is also X-linked but less common; von Willebrand disease usually causes mucosal bleeding and abnormal platelet function tests."
+  },
+  {
+   "q": "A patient with severe factor VIII deficiency presents with a swollen, painful knee after a fall. Joint aspirate is blood-stained with no cells and negative cultures. Which diagnosis is best supported?",
+   "o": [
+    "Septic arthritis",
+    "Hemarthrosis",
+    "Gout",
+    "Rheumatoid arthritis",
+    "Tuberculous arthritis"
+   ],
+   "a": 1,
+   "e": "A bloody aspirate without leukocytosis or organisms supports hemarthrosis from bleeding into the joint. Septic arthritis would show pus and organisms; gout shows crystals."
+  },
+  {
+   "q": "A woman with known von Willebrand disease has heavy menstrual bleeding interfering with daily life. Which feature defines menorrhagia in this context?",
+   "o": [
+    "Regular cycles with excessive loss",
+    "Bleeding between periods",
+    "Bleeding after intercourse",
+    "Postmenopausal bleeding",
+    "Painful periods only"
+   ],
+   "a": 0,
+   "e": "Menorrhagia is regular cyclic bleeding that is excessive or interferes with daily life. Intermenstrual, postcoital, or postmenopausal bleeding are different patterns and need separate assessment."
+  },
+  {
+   "q": "A child with hemophilia develops fever, swelling, and marked pain in a previously bleeding knee. Aspirate shows many white cells and organisms on Gram stain. What is the most important complication to exclude?",
+   "o": [
+    "Joint infection",
+    "Muscle hematoma",
+    "Synovitis",
+    "Bone infarct",
+    "Ligament tear"
+   ],
+   "a": 0,
+   "e": "Fever with a hot, painful joint and infected aspirate indicates septic arthritis, a serious complication after joint bleeding. Muscle hematoma and synovitis do not typically cause fever or positive cultures."
+  },
+  {
+   "q": "A pregnant woman who is a known carrier of hemophilia A is planning delivery. Which issue is most important in management?",
+   "o": [
+    "Avoid all vaginal delivery",
+    "Plan delivery with hematology and know fetal sex if possible",
+    "Give factor VIII to all carriers routinely",
+    "Delay delivery until after 40 weeks",
+    "Use only general anesthesia"
+   ],
+   "a": 1,
+   "e": "Carrier mothers may have affected male sons; delivery planning with hematology and knowledge of fetal sex helps prevent neonatal bleeding. Routine factor VIII is not given to all carriers, and mode of delivery is individualized."
+  },
+  {
+   "q": "A patient with severe bleeding disorder needs urgent surgery at a district hospital without factor concentrates. Which principle should guide management?",
+   "o": [
+    "Proceed without special planning",
+    "Delay elective surgery and arrange specialist care",
+    "Use fresh frozen plasma only if available and with specialist advice",
+    "Give aspirin before surgery",
+    "Use herbal hemostatics"
+   ],
+   "a": 2,
+   "e": "Major surgery in severe bleeding disorders requires specialist coordination and replacement therapy when available. Fresh frozen plasma may be considered only with expert advice; aspirin worsens bleeding and herbal products are unproven."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A 12-year-old boy has recurrent painful swollen knees after minor trauma. His maternal uncle had similar bleeding. What is the most likely diagnosis and inheritance pattern?",
+   "marks": 5,
+   "answer": "Hemophilia A, an X-linked recessive disorder caused by factor VIII deficiency. Males are affected; carrier mothers transmit the gene. Recurrent hemarthrosis after minor trauma and a maternal family history support the diagnosis."
+  },
+  {
+   "q": "List four clinical features of hemophilia A.",
+   "marks": 5,
+   "answer": "Recurrent hemarthrosis, especially knees, elbows and ankles; deep muscle hematomas; prolonged bleeding after dental extraction, surgery or circumcision; easy bruising and prolonged nosebleeds."
+  },
+  {
+   "q": "Which screening and specific tests confirm hemophilia A?",
+   "marks": 5,
+   "answer": "Prolonged activated partial thromboplastin time with normal prothrombin time and normal platelet count. Confirmation by low factor VIII activity assay. Mixing study corrects with normal plasma."
+  },
+  {
+   "q": "Describe the immediate management of an acute hemarthrosis in hemophilia A.",
+   "marks": 5,
+   "answer": "Treat early with factor VIII concentrate to raise factor levels. Rest, immobilize, ice and elevate the joint. Give analgesia; avoid aspirin and non-steroidal anti-inflammatory drugs. Arrange physiotherapy after bleeding settles."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss hemophilia A under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Hemophilia A is an X-linked recessive disorder caused by deficiency of clotting factor VIII. It mainly affects males. Carrier mothers can pass the affected X chromosome to sons. Sporadic cases occur from new mutations. **Mechanism (4 marks)** Factor VIII is a cofactor in the intrinsic coagulation pathway. Its deficiency impairs formation of stable fibrin, so the initial platelet plug is not reinforced. Bleeding is therefore delayed and tends to recur, particularly into joints and soft tissues. **Clinical features (4 marks)** Recurrent hemarthrosis, most often in the knees, elbows and ankles, causing pain, swelling and loss of movement. Deep muscle hematomas, easy bruising, prolonged bleeding after circumcision, dental extraction or surgery, and prolonged nosebleeds. Intracranial hemorrhage may occur after head injury. **Investigations (4 marks)** Prolonged activated partial thromboplastin time, normal prothrombin time and normal platelet count. Mixing study with normal plasma corrects the clotting time. Confirmation is by factor VIII activity assay, which classifies disease severity as severe, moderate or mild. **Management (4 marks)** Treat bleeds promptly with factor VIII replacement to raise factor levels. Use desmopressin in selected mild cases. Give tranexamic acid for mucosal bleeding. Manage hemarthrosis with rest, immobilization, ice and elevation, followed by physiotherapy. Avoid aspirin and non-steroidal anti-inflammatory drugs. Provide genetic counseling and carrier testing for families. **Complications (4 marks)** Chronic arthropathy from repeated joint bleeding, leading to pain and deformity. Inhibitor antibodies against factor VIII may develop, making replacement less effective. Transfusion-transmitted infections are now rare with screened products. Intracranial hemorrhage can cause death or permanent neurologic disability."
+  }
  ],
  "related": [
-  "Hemostasis",
-  "Coagulation cascade",
-  "Platelet disorders",
-  "Liver disease and coagulopathy",
+  "Hemophilia B",
+  "Von Willebrand disease",
   "Disseminated intravascular coagulation",
-  "Antifibrinolytic therapy",
-  "Hemophilia prophylaxis",
-  "Low‑resource diagnostics"
+  "Thrombocytopenia",
+  "Liver disease and coagulation",
+  "Vitamin K deficiency",
+  "Joint aspiration",
+  "Septic arthritis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

@@ -1,144 +1,455 @@
 {
  "medical": true,
+ "clinicalScope": "Helicobacter pylori infection causing gastritis, ulcer disease and gastric cancer in adults and children in low‑resource East African settings",
+ "title": "Helicobacter pylori Infection",
  "subject": "Microbiology & immunology",
- "summary": "Helicobacter pylori is a spiral, urease‑producing bacterium that colonises the gastric mucosa, causing chronic gastritis, peptic ulcer disease and increasing gastric cancer risk. Its survival depends on urease‑mediated neutralisation of acid and adhesins that bind to epithelial cells.",
+ "summary": "Helicobacter pylori is a spiral, urease‑producing Gram‑negative bacterium that lives in the stomach lining. It causes chronic gastritis, peptic ulcer disease and increases risk of gastric carcinoma through mucosal injury and inflammation.",
  "aka": [
   "H. pylori"
  ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Spiral Gram‑negative urease‑positive bacillus"
+  },
+  {
+   "a": "Spread",
+   "b": "Oral‑fecal route, contaminated water or food"
+  },
+  {
+   "a": "Key test",
+   "b": "Urease rapid test on gastric biopsy"
+  },
+  {
+   "a": "First‑line",
+   "b": "Clarithromycin‑based triple therapy"
+  }
+ ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "H. pylori is a microaerophilic, spiral bacterium that colonises the human stomach. It is the most common cause of chronic gastritis and peptic ulcer disease worldwide.",
+   "h": "Classification and overview",
+   "p": "Helicobacter pylori belongs to the family Helicobacteraceae and is the most common cause of chronic gastritis worldwide. It is a Class I carcinogen linked to ulcer disease and gastric cancer.",
    "b": [
-    "Spiral shape, microaerophilic, urease positive"
+    "It is a Gram‑negative, microaerophilic organism that colonises the gastric mucosa after birth.",
+    "Prevalence exceeds 70 % in many low‑resource communities, especially where sanitation is poor.",
+    "Infection is usually acquired in childhood and persists lifelong without treatment.",
+    "It is the primary bacterial cause of duodenal and gastric ulcers, accounting for >80 % of cases.",
+    "Chronic infection increases gastric adenocarcinoma risk by inducing atrophic gastritis and intestinal metaplasia."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "The bacterium uses urease to hydrolyse urea, producing ammonia that neutralises gastric acid, allowing it to survive in the acidic environment. Adhesins such as BabA and SabA bind to gastric epithelial cells, promoting colonisation.",
+   "h": "Morphology and structure",
+   "p": "The bacterium is a thin, helical rod 2–4 µm long with multiple polar flagella that enable motility through mucus.",
    "b": [
-    "Urease activity",
-    "Adhesins BabA/SabA"
+    "Cell wall contains lipopolysaccharide with low endotoxin activity, reducing host detection.",
+    "Urease enzyme is located in the cytoplasm and released extracellularly to neutralise acid.",
+    "Flagella are bundled at each pole, providing corkscrew motion in viscous gastric mucus.",
+    "The organism lacks a capsule but produces outer membrane proteins that mediate adhesion.",
+    "It survives in a narrow pH range (5–8) by creating a localized alkaline microenvironment."
+   ]
+  },
+  {
+   "h": "Virulence factors",
+   "p": "Pathogenicity depends on several bacterial products that disrupt the gastric barrier and modulate host immunity.",
+   "b": [
+    "Urease hydrolyses urea to ammonia, raising pH and allowing bacterial colonisation.",
+    "CagA protein injected into epithelial cells via type IV secretion system causes inflammation and cellular changes.",
+    "VacA cytotoxin forms pores in host membranes, leading to cell injury and immune evasion.",
+    "BabA and SabA adhesins bind Lewis b antigens on gastric epithelium, securing attachment.",
+    "Lipopolysaccharide O‑antigen mimics host blood group antigens, reducing antibody‑mediated clearance."
+   ]
+  },
+  {
+   "h": "Transmission and epidemiology",
+   "p": "In low‑resource settings, infection spreads mainly through contaminated water, food and close household contact, with high endemicity.",
+   "b": [
+    "Oral‑fecal transmission is facilitated by poor hand hygiene and shared utensils.",
+    "Crowded living conditions increase child‑to‑child spread, leading to early acquisition.",
+    "In East Africa, prevalence ranges from 50 % to 80 % in rural populations.",
+    "Re‑infection rates are high after successful therapy if sanitation does not improve.",
+    "Screening of household members is recommended when a family member presents with ulcer disease."
+   ]
+  },
+  {
+   "h": "Pathogenesis and host response",
+   "p": "Helicobacter pylori is a spiral, flagellated, urease-producing Gram-negative bacterium that colonises gastric mucus. Urease converts urea to ammonia, neutralising acid locally so the organism can survive and injure the mucosa.",
+   "b": [
+    "Spiral shape and flagella let H. pylori move through gastric mucus to reach the epithelial surface.",
+    "Urease splits urea into ammonia and carbon dioxide, creating a protective alkaline microenvironment.",
+    "Ammonia and bacterial toxins damage epithelial cells and trigger acute and chronic inflammation.",
+    "Antral-predominant gastritis lowers somatostatin, raises gastrin, increases acid output and can cause duodenal ulcer.",
+    "Corpus-predominant gastritis causes glandular atrophy, reduced acid secretion, gastric ulcer and increased gastric cancer risk.",
+    "Host immune response fails to clear infection but contributes to ongoing mucosal injury."
    ],
    "t": [
     {
-     "a": "Urease test",
-     "b": "Detects active infection by measuring ammonia production; a positive result indicates urease‑producing organisms in the biopsy."
+     "a": "Urease activity",
+     "b": "Rapid urease test on gastric biopsy turns positive as urease splits urea, indicating H. pylori presence."
     }
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Transmission is primarily fecal‑oral, often via contaminated food or water. The bacterium persists in the gastric mucosa, forming microcolonies that evade immune clearance.",
+   "h": "Clinical manifestations",
+   "p": "Most people with H. pylori infection have no symptoms. When disease develops, it presents as dyspepsia, peptic ulcer disease or complications of chronic gastritis.",
    "b": [
-    "Fecal‑oral route",
-    "Microcolonies in mucosa"
+    "Epigastric burning pain often relates to meals and may wake the patient at night.",
+    "Nausea, bloating, early satiety and belching are common in non-ulcer dyspepsia.",
+    "Peptic ulcer may cause haematemesis, melena or iron-deficiency anaemia from chronic blood loss.",
+    "Perforation presents with sudden severe abdominal pain, board-like rigidity and peritonism.",
+    "Gastric outlet obstruction causes recurrent non-bilious vomiting and a visible gastric splash succussion splash.",
+    "Long-standing infection raises risk of gastric adenocarcinoma and MALT lymphoma."
    ],
    "t": [
+    {
+     "a": "Succussion splash",
+     "b": "A splashing sound heard when shaking the stomach suggests delayed gastric emptying from outlet obstruction."
+    }
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Testing depends on whether endoscopy is available and whether the patient has taken acid suppression or antibiotics recently. Both invasive and non-invasive methods are used.",
+   "b": [
+    "Urea breath test detects labelled carbon dioxide in exhaled breath after swallowing labelled urea; positive means active infection.",
+    "Stool antigen test detects H. pylori proteins in faeces; useful in low-resource settings and for checking cure.",
+    "Serology detects antibodies only and cannot distinguish current from past infection.",
+    "Gastric biopsy rapid urease test gives same-day results during endoscopy.",
+    "Biopsy histology shows curved organisms in mucus and chronic inflammation with neutrophils and lymphocytes.",
+    "Stop proton pump inhibitors and antibiotics for at least two weeks before urea breath or stool antigen testing to avoid false negatives."
+   ],
+   "t": [
+    {
+     "a": "Urea breath test",
+     "b": "Positive result confirms active H. pylori infection; negative after treatment supports eradication."
+    },
     {
      "a": "Stool antigen test",
-     "b": "Detects H. pylori antigens in stool; positive indicates active infection, useful when endoscopy is unavailable."
-    }
-   ]
-  },
-  {
-   "h": "Disease it causes",
-   "p": "H. pylori infection leads to chronic gastritis, peptic ulcer disease, gastric carcinoma and MALT lymphoma. Symptoms range from epigastric pain to dyspepsia and, in severe cases, bleeding.",
-   "b": [
-    "Chronic gastritis",
-    "Peptic ulcer",
-    "Gastric cancer"
-   ],
-   "t": [
-    {
-     "a": "Endoscopic biopsy with histology",
-     "b": "Confirms gastritis and visualises organisms; guides diagnosis when non‑invasive tests are inconclusive."
-    }
-   ]
-  },
-  {
-   "h": "Diagnosis",
-   "p": "Diagnosis combines non‑invasive tests (urea breath, stool antigen) and invasive tests (biopsy for histology, rapid urease, culture).",
-   "b": [
-    "Urea breath test",
-    "Stool antigen",
-    "Rapid urease"
-   ],
-   "t": [
-    {
-     "a": "Rapid urease test",
-     "b": "Answers whether urease‑producing organisms are present in biopsy; a positive result confirms infection."
+     "b": "Positive indicates current infection; used to confirm eradication at least four weeks after therapy."
     },
     {
-     "a": "Histology",
-     "b": "Answers presence of inflammation and organisms; helps stage gastritis severity."
+     "a": "Serology",
+     "b": "Positive shows exposure but not whether infection is active or already treated."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "First‑line therapy is a triple or quadruple regimen that includes a proton pump inhibitor and two antibiotics. The choice of antibiotics depends on local resistance patterns.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Eradication therapy combines a proton pump inhibitor with two antibiotics to suppress acid and kill the organism. Regimens are chosen using local resistance patterns and prior treatment history.",
    "b": [
-    "PPI + clarithromycin + amoxicillin/metronidazole",
-    "Quadruple therapy (bismuth) if resistance high"
+    "Proton pump inhibitor raises gastric pH, improves antibiotic stability and enhances bacterial killing.",
+    "Amoxicillin inhibits bacterial cell-wall synthesis and is used when penicillin allergy is absent.",
+    "Clarithromycin inhibits bacterial protein synthesis by binding the 50S ribosomal subunit.",
+    "Metronidazole damages bacterial DNA after reduction by bacterial nitroreductase enzymes.",
+    "Tetracycline blocks protein synthesis by binding the 30S ribosomal subunit and is used in bismuth-based regimens.",
+    "Bismuth subsalicylate coats ulcers and has direct antibacterial activity, often combined with metronidazole and tetracycline."
    ],
    "t": [
     {
-     "a": "Antibiotic susceptibility testing",
-     "b": "Determines resistance to clarithromycin or metronidazole; guides choice of regimen when available."
-    }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Remember that H. pylori is urease positive, adheres via BabA/SabA, and is the main cause of peptic ulcer relapse. In low‑resource settings, stool antigen or rapid urease are practical diagnostics.",
-   "b": [
-    "Urease activity is key diagnostic feature",
-    "Adhesins explain mucosal colonisation"
-   ],
-   "t": [
-    {
-     "a": "Why use a PPI in treatment?",
-     "b": "PPI raises gastric pH, improving antibiotic efficacy and reducing bacterial load."
+     "a": "Proton pump inhibitor",
+     "b": "Reduces acid secretion, relieves symptoms and creates conditions for antibiotic effectiveness."
     },
     {
-     "a": "What is the most common cause of peptic ulcer relapse?",
-     "b": "H. pylori infection."
+     "a": "Amoxicillin",
+     "b": "Bactericidal against actively growing H. pylori; avoid in penicillin allergy."
+    },
+    {
+     "a": "Clarithromycin",
+     "b": "Avoid if prior macrolide exposure or high local resistance is suspected."
+    },
+    {
+     "a": "Metronidazole",
+     "b": "Useful where clarithromycin resistance is common; avoid alcohol during treatment."
+    },
+    {
+     "a": "Bismuth-based regimen",
+     "b": "Effective salvage option after first-line treatment failure."
+    }
+   ]
+  },
+  {
+   "h": "Resistance",
+   "p": "H. pylori can survive standard first-line antibiotic combinations, especially where clarithromycin, metronidazole, levofloxacin or amoxicillin are widely used. Resistance is detected by culture and susceptibility testing or molecular assays when available.",
+   "b": [
+    "Clarithromycin resistance commonly follows prior macrolide use and undermines clarithromycin-based triple therapy.",
+    "Metronidazole resistance is frequent in low-resource settings and reduces eradication with metronidazole-containing regimens.",
+    "Levofloxacin resistance may develop after fluoroquinolone exposure for other infections.",
+    "Amoxicillin resistance remains uncommon but should be suspected after repeated treatment failure.",
+    "Multidrug resistance limits options and supports culture-guided therapy after second-line failure.",
+    "Local resistance patterns should guide empirical regimen choice where surveillance data exist."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Primary prevention means blocking acquisition through safe water, sanitation and hand hygiene. Secondary prevention uses testing and eradication in people with peptic ulcer disease or gastric MALT lymphoma. Tertiary prevention involves surveillance and treatment of complications such as bleeding ulcer or gastric cancer. No vaccine is currently available. Population measures include clean water supply, improved sanitation and food hygiene education.",
+   "b": [
+    "Primary: provide safe drinking water and improved sanitation to reduce faecal-oral and oral-oral transmission.",
+    "Primary: promote handwashing with soap, especially before food handling and after toilet use.",
+    "Secondary: test and treat H. pylori in peptic ulcer disease and gastric MALT lymphoma.",
+    "Secondary: use urea breath test or stool antigen after eradication to confirm cure at least four weeks after antibiotics.",
+    "Tertiary: manage bleeding ulcers, gastric outlet obstruction and gastric cancer with endoscopy and oncology care.",
+    "Public health: integrate H. pylori testing into dyspepsia and ulcer guidelines where resources allow."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "H. pylori causes chronic gastritis and peptic ulcer disease, which may bleed, perforate or obstruct the gastric outlet. Long-standing infection, especially corpus-predominant gastritis with atrophy, raises gastric adenocarcinoma risk. It is also linked to gastric MALT lymphoma.",
+   "b": [
+    "Chronic active gastritis with neutrophilic and lymphocytic infiltration of the gastric mucosa.",
+    "Gastric or duodenal ulceration from acid-peptic injury after mucosal defence is disrupted.",
+    "Bleeding ulcer presenting with haematemesis, melena or hypotension from blood loss.",
+    "Perforation causing sudden severe abdominal pain, peritonism and free air under the diaphragm.",
+    "Gastric outlet obstruction from scarring, causing early satiety, vomiting and weight loss.",
+    "Gastric adenocarcinoma and gastric MALT lymphoma after prolonged infection."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about epigastric pain, hunger pain, relief with food or antacids, NSAID use, weight loss, vomiting and black stools. Examine for epigastric tenderness, pallor and signs of bleeding or perforation. Test for H. pylori using urea breath test or stool antigen; stop proton pump inhibitors and antibiotics before testing. Endoscopy with biopsy and rapid urease testing is used when alarm features or endoscopy is indicated.",
+   "b": [
+    "Characterise pain site, radiation, timing, relation to meals and response to antacids.",
+    "Ask for NSAID, aspirin, steroid use and previous ulcer or eradication therapy.",
+    "Look for pallor, epigastric tenderness, distension, guarding or rebound tenderness.",
+    "Check pulse and blood pressure for tachycardia or hypotension suggesting bleeding.",
+    "Use urea breath test or stool antigen in non-endoscopic diagnosis; confirm eradication after treatment.",
+    "Refer urgently for endoscopy with alarm features such as weight loss, anaemia, vomiting or bleeding."
+   ],
+   "t": [
+    {
+     "a": "Endoscopy with biopsy",
+     "b": "Allows direct ulcer visualisation, histology and rapid urease testing; required for alarm features."
     }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Upper GI bleeding (hematemesis, melena), severe abdominal pain, persistent vomiting, weight loss, or anemia in a patient with known H. pylori infection."
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Can H. pylori be cured?",
-   "a": "Yes, with appropriate antibiotic therapy and a proton pump inhibitor, most infections are eradicated."
+   "q": "What is Helicobacter pylori?",
+   "a": "A spiral, flagellated, urease-producing Gram-negative bacterium that colonises gastric mucus."
   },
   {
-   "q": "Is H. pylori contagious?",
-   "a": "It spreads via fecal‑oral transmission, so good hygiene reduces risk."
+   "q": "How does urease help it survive?",
+   "a": "Urease converts urea to ammonia, neutralising acid around the bacterium."
   },
   {
-   "q": "Why is a biopsy needed if a stool test is positive?",
-   "a": "Biopsy confirms gastritis severity, rules out other causes, and allows histological staging."
+   "q": "Does everyone with infection develop disease?",
+   "a": "No; host, bacterial and environmental factors determine whether ulcer or cancer develops."
   }
  ],
  "exam": [
-  "Explain how urease activity helps H. pylori survive in the stomach.",
-  "Describe the diagnostic algorithm for a patient with dyspepsia in a low‑resource setting.",
-  "Outline the first‑line treatment regimen for H. pylori infection and justify the choice of each drug."
+  "How is H. pylori transmitted? — Likely person-to-person via oral-oral or faecal-oral routes, common in childhood in low-resource settings.",
+  "What virulence factors aid colonisation? — Flagella move it through mucus; urease creates local ammonia; adhesins bind gastric epithelium.",
+  "How does antral-predominant gastritis cause duodenal ulcer? — Reduced somatostatin raises gastrin, increasing acid delivery to the duodenum.",
+  "How does corpus-predominant gastritis increase gastric cancer risk? — Glandular atrophy and reduced acid cause chronic inflammation and intestinal metaplasia.",
+  "Which non-invasive test detects active infection? — Urea breath test or stool antigen test.",
+  "Which test requires endoscopy biopsy? — Rapid urease test, histology, or culture from gastric biopsy.",
+  "Why avoid serology alone after treatment? — Antibodies persist, so it cannot distinguish active from past infection.",
+  "What is a key reason to test and treat in peptic ulcer disease? — Eradication reduces ulcer relapse and bleeding risk.",
+  "Which complication is linked to long-standing infection? — Gastric adenocarcinoma and gastric MALT lymphoma.",
+  "When is test-of-treatment recommended? — After eradication therapy to confirm clearance, especially after ulcer or MALT lymphoma.",
+  "Why is biopsy urease testing useful in the endoscopy room? — Colour change from ammonia production gives rapid same-day evidence of active infection.",
+  "How does H. pylori contribute to vitamin B12 deficiency? — Chronic gastritis can reduce intrinsic factor and parietal cell function, impairing B12 absorption."
+ ],
+ "mcqs": [
+  {
+   "q": "A 35-year-old with recurrent epigastric pain has a biopsy showing spiral flagellated organisms in gastric mucus. Which feature best explains survival in gastric acid?",
+   "o": [
+    "Urease converts urea to ammonia",
+    "Flagella destroy gastric acid",
+    "Capsule neutralises acid",
+    "Spore formation resists acid",
+    "Toxin kills parietal cells"
+   ],
+   "a": 0,
+   "e": "Urease produces ammonia, which locally neutralises acid. Flagella aid mucus penetration but do not destroy acid. H. pylori does not form spores or produce an acid-neutralising capsule, and it does not kill parietal cells as its main survival mechanism."
+  },
+  {
+   "q": "Which test detects H. pylori urease activity directly in the endoscopy room?",
+   "o": [
+    "Rapid urease test on gastric biopsy",
+    "Stool antigen test",
+    "Urea breath test",
+    "Serum IgG assay",
+    "Gastric pH measurement"
+   ],
+   "a": 0,
+   "e": "The rapid urease test uses a biopsy and detects ammonia production from urea. Stool antigen and urea breath tests are non-invasive but are not performed on biopsy in the endoscopy room. Serology shows exposure, not current urease activity, and gastric pH does not identify the organism."
+  },
+  {
+   "q": "A patient has antral-predominant H. pylori gastritis. What is the expected effect on acid output?",
+   "o": [
+    "Increased acid output",
+    "Decreased acid output",
+    "No change in acid output",
+    "Acid output only at night",
+    "Variable acid output unrelated to gastritis pattern"
+   ],
+   "a": 0,
+   "e": "Antral-predominant gastritis can reduce somatostatin, increase gastrin and increase acid output. Corpus-predominant gastritis is more associated with atrophy and reduced acid. Acid output is not restricted to night and the pattern matters."
+  },
+  {
+   "q": "Which complication is most strongly linked to corpus-predominant H. pylori gastritis?",
+   "o": [
+    "Gastric atrophy and gastric cancer risk",
+    "Duodenal ulcer from acid hypersecretion",
+    "Reflux oesophagitis",
+    "Gastric outlet obstruction from oedema",
+    "Acute pancreatitis"
+   ],
+   "a": 0,
+   "e": "Corpus-predominant gastritis may cause glandular atrophy and reduced acid, increasing gastric cancer risk. Antral-predominant disease is more linked to duodenal ulceration. Reflux oesophagitis, acute oedematous obstruction and pancreatitis are not characteristic direct complications."
+  },
+  {
+   "q": "A patient with peptic ulcer disease is successfully treated and H. pylori eradicated. What is the expected effect on ulcer relapse?",
+   "o": [
+    "Reduced relapse risk",
+    "Increased relapse risk",
+    "No effect on relapse",
+    "Relapse only if smoking continues",
+    "Relapse only if NSAIDs are restarted"
+   ],
+   "a": 0,
+   "e": "H. pylori is associated with peptic ulcer relapse, so eradication reduces relapse risk. Smoking and NSAIDs can contribute but are not the only determinants, and eradication does not increase or leave relapse unchanged."
+  },
+  {
+   "q": "Which statement about H. pylori in healthy people is correct?",
+   "o": [
+    "It can be present without symptoms",
+    "It is never found in healthy people",
+    "It always causes peptic ulcer",
+    "It always causes gastric cancer",
+    "It is found only in hospital inpatients"
+   ],
+   "a": 0,
+   "e": "Not every infected person develops ulcer disease; colonisation can be asymptomatic. It is not never seen in healthy people, nor does infection always cause ulcer or cancer, and it is not restricted to inpatients."
+  },
+  {
+   "q": "A 45-year-old with dyspepsia tests positive for H. pylori stool antigen. Which test result best confirms active infection in an endoscopy room?",
+   "o": [
+    "Serum IgG antibody",
+    "Urease test on gastric biopsy",
+    "Gastric pH measurement",
+    "Stool culture",
+    "Blood culture"
+   ],
+   "a": 1,
+   "e": "Urease activity on biopsy detects active infection. Serum IgG shows past or current infection but cannot distinguish them. pH, stool culture and blood culture do not confirm H. pylori."
+  },
+  {
+   "q": "A patient with a duodenal ulcer and confirmed H. pylori infection is being treated. Which outcome is expected if eradication is achieved?",
+   "o": [
+    "Higher relapse rate",
+    "Lower relapse rate",
+    "No change in relapse",
+    "Gastric cancer risk increases",
+    "Acid secretion permanently stops"
+   ],
+   "a": 1,
+   "e": "Eradication reduces peptic ulcer relapse. It does not increase cancer risk or permanently stop acid secretion."
+  },
+  {
+   "q": "A patient with H. pylori-associated corpus-predominant gastritis is most likely to develop which complication?",
+   "o": [
+    "Duodenal ulcer",
+    "Gastric ulcer and gastric cancer",
+    "Reflux oesophagitis",
+    "Acute pancreatitis",
+    "Appendicitis"
+   ],
+   "a": 1,
+   "e": "Corpus-predominant gastritis causes atrophy and reduced acid, linked to gastric ulcer and cancer. Antral-predominant disease is more linked to duodenal ulcer."
+  },
+  {
+   "q": "A pregnant woman has iron-deficiency anaemia and H. pylori infection. Which statement is correct?",
+   "o": [
+    "H. pylori is a recognised cause of maternal iron deficiency",
+    "H. pylori never causes anaemia",
+    "Treatment should always be deferred until after delivery",
+    "Iron deficiency is only due to dietary lack",
+    "H. pylori protects against anaemia"
+   ],
+   "a": 0,
+   "e": "H. pylori can contribute to maternal iron deficiency. It is not the only cause, and treatment decisions are individualised."
+  },
+  {
+   "q": "A patient with peptic ulcer disease has completed H. pylori eradication therapy. When is a urea breath test best performed to confirm eradication?",
+   "o": [
+    "Immediately after the last dose",
+    "At least four weeks after therapy",
+    "Six months after therapy",
+    "Only if symptoms return",
+    "Never repeat testing"
+   ],
+   "a": 1,
+   "e": "Testing at least four weeks after therapy avoids false-negative results from recent antibiotics or acid suppression."
+  },
+  {
+   "q": "A patient with H. pylori gastritis has epigastric pain that improves after eating. Which ulcer site is most consistent?",
+   "o": [
+    "Duodenal ulcer",
+    "Gastric ulcer",
+    "Oesophageal ulcer",
+    "Jejunal ulcer",
+    "No ulcer"
+   ],
+   "a": 0,
+   "e": "Pain relieved by food is typical of duodenal ulcer. Gastric ulcer pain often worsens after eating."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What is the primary mechanism by which Helicobacter pylori survives the acidic gastric environment?",
+   "marks": 5,
+   "answer": "Helicobacter pylori produces urease, which hydrolyses urea to ammonia and carbon dioxide. The ammonia neutralises gastric acid locally, creating a micro‑alkaline niche that allows bacterial colonisation of the mucus layer."
+  },
+  {
+   "q": "Which histological pattern of gastritis is most strongly associated with gastric ulceration and gastric cancer?",
+   "marks": 5,
+   "answer": "Corpus‑predominant gastritis or pangastritis. This pattern leads to glandular atrophy, reduced acid secretion, and chronic inflammation, increasing the risk of gastric ulcer and malignancy."
+  },
+  {
+   "q": "Describe the typical endoscopic appearance of an H. pylori–associated duodenal ulcer.",
+   "marks": 5,
+   "answer": "A punched‑out ulcer with a clean base, often located on the medial wall of the duodenal bulb. The surrounding mucosa may appear erythematous and edematous."
+  },
+  {
+   "q": "What non‑invasive test is recommended first for diagnosing H. pylori infection in low‑resource settings?",
+   "marks": 5,
+   "answer": "The stool antigen test. It is inexpensive, does not require fasting, and has high sensitivity and specificity for detecting active infection."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the pathogenesis of Helicobacter pylori infection, including bacterial factors, host responses, and environmental influences.",
+   "marks": 20,
+   "answer": "**Bacterial factors (5 marks)** Helicobacter pylori is a spiral, flagellated, Gram‑negative bacterium that colonises gastric mucus. Flagella enable penetration of the mucous layer, while urease activity hydrolyses urea to ammonia, neutralising acid and creating a local alkaline microenvironment. Virulence genes such as cagA and vacA modulate host cell signalling and promote inflammation. **Host responses (5 marks)** The bacterial presence triggers innate immunity, with neutrophil infiltration and cytokine release. Adaptive immunity develops, but H. pylori evades clearance through antigenic variation and immune modulation. Chronic gastritis results, with either antral‑predominant or corpus‑predominant patterns. Antral gastritis increases gastrin, raising acid output and predisposing to duodenal ulcers; corpus gastritis causes atrophy and hypochlorhydria, raising gastric cancer risk. **Environmental influences (5 marks)** Diet high in salt and smoked foods, smoking, and socioeconomic factors increase bacterial load and virulence expression. Low hygiene and overcrowding facilitate transmission. These factors interact with host genetics to determine disease severity. **Integration (5 marks)** The interplay of bacterial urease activity, virulence factors, host immune response, and environmental exposures culminates in chronic gastritis, ulcer formation, and potential malignant transformation. Understanding these mechanisms guides targeted therapy and prevention strategies."
+  },
+  {
+   "q": "Outline the diagnostic work‑up, management, and potential complications of Helicobacter pylori infection in a low‑resource East African hospital.",
+   "marks": 20,
+   "answer": "**Diagnostic work‑up (6 marks)** First, perform a stool antigen test for active infection; if unavailable, use a rapid urease test during endoscopy. Confirm with histology if endoscopy is performed. Serology is less useful due to persistent antibodies. **Management (8 marks)** Treat with a triple‑regimen: a proton‑pump inhibitor plus amoxicillin and clarithromycin for 10–14 days. In areas with high clarithromycin resistance, replace clarithromycin with metronidazole or use a bismuth quadruple regimen if resources allow. Ensure patient adherence and follow-up. **Follow‑up (3 marks)** Repeat stool antigen testing 4–6 weeks after therapy to confirm eradication. If negative, no further treatment; if positive, consider alternative regimens. **Potential complications (3 marks)** Untreated infection can lead to peptic ulcer disease, gastric bleeding, perforation, gastric cancer, and MALT lymphoma. Complications may also include iron‑deficiency anaemia and vitamin B12 deficiency due to atrophic gastritis. **Public health considerations (0 marks)** Promote hand hygiene, safe food handling, and education on risk factors to reduce transmission in community settings."
+  }
  ],
  "related": [
+  "Chronic gastritis",
   "Peptic ulcer disease",
-  "Gastric carcinoma",
-  "MALT lymphoma",
-  "Proton pump inhibitors",
-  "Antibiotic resistance"
+  "Gastric adenocarcinoma",
+  "Gastric MALT lymphoma",
+  "Urea breath test",
+  "Stool antigen test",
+  "Endoscopic biopsy",
+  "Vitamin B12 deficiency"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "openai/gpt-oss-120b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

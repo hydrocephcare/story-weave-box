@@ -1,130 +1,446 @@
 {
  "medical": true,
+ "clinicalScope": "Gluconeogenesis in fasting adults and children in low-resource hospitals",
+ "title": "Gluconeogenesis Biochemistry",
  "subject": "Biochemistry & genetics",
- "summary": "Gluconeogenesis creates glucose from non‑carbohydrate precursors, crucial during fasting or stress. It shares most steps with glycolysis but uses distinct enzymes at key regulatory points.",
+ "summary": "Gluconeogenesis makes new glucose from non-carbohydrate sources such as lactate, amino acids and glycerol. It keeps blood glucose available for the brain and red blood cells during fasting or illness.",
  "aka": [
-  "hepatic glucose output"
+  "Endogenous glucose production"
+ ],
+ "glance": [
+  {
+   "a": "Main site",
+   "b": "Liver, with kidney important in prolonged fasting"
+  },
+  {
+   "a": "Key precursors",
+   "b": "Lactate, glucogenic amino acids, glycerol"
+  },
+  {
+   "a": "Rate-limiting enzyme",
+   "b": "Fructose-1,6-bisphosphatase"
+  },
+  {
+   "a": "Clinical link",
+   "b": "Defects cause fasting hypoglycaemia"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "The liver (and to a lesser extent kidney) synthesises glucose when dietary supply is low, using lactate, glycerol, alanine and other substrates.",
+   "h": "Overview and biological role",
+   "p": "Gluconeogenesis synthesises glucose from non-carbohydrate precursors during fasting, starvation or stress. It maintains blood glucose for the brain and red blood cells when dietary glucose is absent.",
    "b": [
-    "Provides blood glucose for brain and red cells during prolonged fasting.",
-    "Requires ATP and NAD⁺, making it energy‑intensive."
+    "Produces glucose from lactate, amino acids and glycerol when liver glycogen falls",
+    "Maintains blood glucose for the brain and red blood cells during prolonged fasting",
+    "Occurs mainly in the liver; kidney contributes during prolonged fasting",
+    "Requires ATP and GTP and is stimulated by glucagon and cortisol",
+    "Insulin suppresses gluconeogenesis after feeding",
+    "Defects can cause fasting hypoglycaemia and lactic acidosis"
    ]
   },
   {
-   "h": "How it works",
-   "p": "Seven of the ten steps are identical to glycolysis; three are bypass reactions catalysed by fructose‑1,6‑bisphosphatase, phosphoenolpyruvate carboxykinase (PEPCK) and glucose‑6‑phosphatase.",
+   "h": "Structure and key components",
+   "p": "The pathway uses cytosolic and mitochondrial enzymes and specific transporters to move intermediates between compartments. Key substrates enter at pyruvate, oxaloacetate or later glycolytic points.",
    "b": [
-    "Lactate → pyruvate (LDH) → oxaloacetate (pyruvate carboxylase) → PEP (PEPCK).",
-    "Alanine → pyruvate (ALT) enters same route.",
-    "Glycerol → DHAP (glycerol kinase, GPDH) enters glycolytic middle."
-   ],
-   "t": [
-    {
-     "a": "Serum lactate",
-     "b": "Is lactate being used as a substrate? High lactate with low glucose suggests impaired gluconeogenesis."
-    },
-    {
-     "a": "Urine organic acids",
-     "b": "Detect accumulation of intermediates (e.g., pyruvate) that indicate enzyme block."
-    }
+    "Pyruvate carboxylase is mitochondrial and needs biotin and acetyl-CoA",
+    "Phosphoenolpyruvate carboxykinase converts oxaloacetate to phosphoenolpyruvate",
+    "Fructose-1,6-bisphosphatase bypasses phosphofructokinase-1",
+    "Glucose-6-phosphatase releases free glucose into blood in liver and kidney",
+    "Malate shuttle moves reducing equivalents from mitochondria to cytosol",
+    "Glycerol enters after phosphorylation and oxidation to dihydroxyacetone phosphate"
+   ]
+  },
+  {
+   "h": "Pathway or mechanism step by step",
+   "p": "Pyruvate is carboxylated to oxaloacetate in mitochondria, then converted to phosphoenolpyruvate. The sequence reverses most glycolytic steps using bypass enzymes at irreversible points.",
+   "b": [
+    "Pyruvate carboxylase converts pyruvate to oxaloacetate using ATP and biotin",
+    "Oxaloacetate is converted to phosphoenolpyruvate by phosphoenolpyruvate carboxykinase using GTP",
+    "Phosphoenolpyruvate is converted through reversible glycolytic enzymes to fructose-1,6-bisphosphate",
+    "Fructose-1,6-bisphosphatase removes phosphate to form fructose-6-phosphate",
+    "Glucose-6-phosphatase hydrolyses glucose-6-phosphate to free glucose",
+    "Free glucose leaves hepatocytes and enters blood to maintain euglycaemia"
+   ]
+  },
+  {
+   "h": "Enzymes and cofactors",
+   "p": "Four bypass enzymes replace irreversible glycolytic steps and are the main regulatory points. Cofactors include biotin, ATP, GTP and NADH.",
+   "b": [
+    "Pyruvate carboxylase requires biotin, ATP and acetyl-CoA as activator",
+    "Phosphoenolpyruvate carboxykinase uses GTP and magnesium",
+    "Fructose-1,6-bisphosphatase is inhibited by AMP and fructose-2,6-bisphosphate",
+    "Glucose-6-phosphatase is present in liver and kidney but not muscle",
+    "Lactate dehydrogenase interconverts lactate and pyruvate using NADH",
+    "Pyruvate kinase is bypassed, preventing futile cycling with glycolysis"
    ]
   },
   {
    "h": "Regulation",
-   "p": "Hormones and energy status control the three bypass enzymes. Glucagon, cortisol and catecholamines stimulate; insulin suppresses.",
+   "p": "Gluconeogenesis makes glucose from non-carbohydrate sources such as lactate, glycerol and glucogenic amino acids. It keeps blood glucose stable for the brain and red cells during fasting or illness.",
    "b": [
-    "Fructose‑1,6‑bisphosphatase is inhibited by AMP and activated by citrate.",
-    "PEPCK transcription is up‑regulated by glucagon‑cAMP‑CREB pathway.",
-    "Alcohol raises NADH/NAD⁺, blocking conversion of lactate to pyruvate."
+    "Insulin suppresses gluconeogenesis by inhibiting key hepatic enzymes and reducing substrate delivery from adipose tissue.",
+    "Glucagon and cortisol activate gluconeogenesis during fasting, stress and critical illness.",
+    "Fructose-2,6-bisphosphate inhibits fructose-1,6-bisphosphatase, slowing gluconeogenesis when insulin is high.",
+    "Acetyl-CoA activates pyruvate carboxylase, the first mitochondrial step that forms oxaloacetate.",
+    "High ATP and citrate signal energy abundance and suppress pathway activity.",
+    "Low energy charge, low insulin and high glucagon relieve inhibition and increase glucose output."
+   ]
+  },
+  {
+   "h": "Integration and energy balance",
+   "p": "The liver is the main gluconeogenic organ; the kidney becomes important during prolonged fasting and acidosis. The pathway links carbohydrate, protein and fat metabolism to maintain fuel supply.",
+   "b": [
+    "Lactate from muscle and red cells returns to the liver in the Cori cycle and is converted back to glucose.",
+    "Glycerol released from adipose tissue lipolysis enters gluconeogenesis after phosphorylation to glycerol-3-phosphate.",
+    "Glucogenic amino acids from muscle protein breakdown supply carbon skeletons such as alanine and glutamine.",
+    "Kidney gluconeogenesis consumes glutamine and generates bicarbonate, helping correct metabolic acidosis.",
+    "During starvation, gluconeogenesis preserves glucose for obligate glucose users while tissues shift to fatty acids and ketone bodies.",
+    "In prolonged fasting, renal contribution rises as hepatic glycogen falls and acidosis stimulates ammoniagenesis."
+   ]
+  },
+  {
+   "h": "Clinical and disease correlations",
+   "p": "Excess gluconeogenesis causes fasting hyperglycaemia in diabetes and stress illness. Defects cause hypoglycaemia, lactic acidosis and metabolic derangement in children and critically ill patients.",
+   "b": [
+    "Type 1 diabetes: insulin deficiency removes suppression, causing increased hepatic glucose output despite high blood glucose.",
+    "Type 2 diabetes: hepatic insulin resistance fails to suppress gluconeogenesis, contributing to fasting hyperglycaemia.",
+    "Critical illness and sepsis: cortisol and catecholamines increase gluconeogenesis, causing stress hyperglycaemia and poor outcomes.",
+    "Fructose-1,6-bisphosphatase deficiency causes fasting hypoglycaemia, lactic acidosis and hepatomegaly after illness or fasting.",
+    "Pyruvate carboxylase deficiency causes lactic acidosis, developmental delay and neurological impairment from impaired oxaloacetate formation.",
+    "Glycogen storage disease type I causes fasting hypoglycaemia, lactic acidosis, hyperlipidaemia and hepatomegaly from blocked glucose release."
+   ]
+  },
+  {
+   "h": "Laboratory assessment and interpretation",
+   "p": "Blood glucose, lactate, pH, bicarbonate and ketones distinguish increased pathway activity from enzyme defects. Urine ketones and plasma amino acids support diagnosis in children with fasting hypoglycaemia.",
+   "b": [
+    "Fasting plasma glucose 7.0 mmol/L or more on two occasions indicates diabetes mellitus.",
+    "Random plasma glucose 11.1 mmol/L or more with symptoms indicates diabetes mellitus.",
+    "Elevated lactate with hypoglycaemia suggests impaired gluconeogenesis or mitochondrial dysfunction.",
+    "Low bicarbonate with high anion gap indicates metabolic acidosis, seen in lactic acidosis and some enzyme defects.",
+    "Positive urine ketones with hypoglycaemia suggest limited glycogen stores or impaired fasting adaptation.",
+    "Plasma alanine and glutamine are low when gluconeogenic substrate use is increased or amino acid metabolism is defective."
    ],
    "t": [
     {
-     "a": "Serum cortisol",
-     "b": "Is cortisol excess driving gluconeogenesis? Elevated cortisol explains hyperglycaemia in Cushing's."
+     "a": "Fasting plasma glucose",
+     "b": "Confirms diabetes at 7.0 mmol/L or more; impaired fasting glucose is 6.1 to 6.9 mmol/L."
     },
     {
-     "a": "Blood NADH/NAD⁺ ratio (indirect via lactate/pyruvate)",
-     "b": "High ratio indicates alcohol‑induced inhibition of gluconeogenesis."
+     "a": "Random plasma glucose",
+     "b": "Diabetes is suggested at 11.1 mmol/L or more with classic symptoms of hyperglycaemia."
+    },
+    {
+     "a": "Blood lactate",
+     "b": "High lactate with hypoglycaemia points to impaired gluconeogenesis or tissue hypoxia."
+    },
+    {
+     "a": "Arterial or venous pH and bicarbonate",
+     "b": "Low pH and bicarbonate with high anion gap indicate metabolic acidosis from lactate accumulation."
+    },
+    {
+     "a": "Urine ketones",
+     "b": "Presence with hypoglycaemia supports inadequate fasting adaptation or glycogen storage disease."
+    },
+    {
+     "a": "Plasma amino acids",
+     "b": "Abnormal alanine or glutamine suggests disrupted gluconeogenic substrate supply or inborn error."
     }
    ]
   },
   {
-   "h": "What goes wrong",
-   "p": "Defects in key enzymes or overwhelming substrate depletion cause hypoglycaemia, especially in newborns or critically ill patients.",
+   "h": "Disorders and consequences",
+   "p": "Gluconeogenesis makes glucose from non-carbohydrate sources such as lactate, amino acids and glycerol. It keeps blood glucose stable during fasting, especially for the brain and red blood cells.",
    "b": [
-    "Fructose‑1,6‑bisphosphatase deficiency → fasting hypoglycaemia, lactic acidosis.",
-    "Severe liver failure → loss of all gluconeogenic capacity.",
-    "Alcoholic binge → NADH excess blocks lactate utilisation."
+    "Impaired hepatic gluconeogenesis causes fasting hypoglycaemia with low ketones and high lactate.",
+    "Glycogen storage disease type I blocks glucose-6-phosphatase, causing severe fasting hypoglycaemia and hepatomegaly.",
+    "Fructose-1,6-bisphosphatase deficiency causes fasting hypoglycaemia, lactic acidosis and hyperuricaemia.",
+    "Pyruvate carboxylase deficiency causes lactic acidosis, hypoglycaemia and neurological impairment.",
+    "Increased gluconeogenesis from excess cortisol or glucagon contributes to hyperglycaemia.",
+    "Renal gluconeogenesis becomes important during prolonged fasting when liver output falls."
    ]
   },
   {
-   "h": "Clinical relevance",
-   "p": "Understanding gluconeogenesis guides management of hypoglycaemia, diabetes, and critical illness.",
+   "h": "Therapeutic implications",
+   "p": "Treatment targets the underlying enzyme defect and prevents hypoglycaemia during fasting or illness. Frequent feeds and uncooked cornstarch provide slow glucose release.",
    "b": [
-    "In sepsis, high cortisol and catecholamines drive gluconeogenesis, raising glucose and insulin resistance.",
-    "In Cushing's or pheochromocytoma, excess hormones increase glucose production, worsening diabetes.",
-    "In malnutrition, preserving gluconeogenic substrates (protein) is vital."
+    "Give frequent complex-carbohydrate feeds to infants and children with gluconeogenesis defects.",
+    "Use uncooked cornstarch at bedtime to prolong overnight glucose availability.",
+    "Avoid prolonged fasting; treat intercurrent illness early with intravenous glucose.",
+    "Correct acidosis with bicarbonate only when severe and under specialist guidance.",
+    "Limit fructose and sucrose in fructose-1,6-bisphosphatase deficiency.",
+    "Genetic counselling is appropriate for autosomal recessive gluconeogenesis disorders."
+   ]
+  },
+  {
+   "h": "Common errors",
+   "p": "Students often confuse gluconeogenesis with glycogenolysis or assume all hypoglycaemia is due to insulin excess. Distinguishing the pathways guides correct diagnosis.",
+   "b": [
+    "Do not label gluconeogenesis as glycogen breakdown; it synthesises new glucose from precursors.",
+    "Not all hypoglycaemia is insulin-mediated; enzyme defects can cause low glucose with low insulin.",
+    "Lactic acidosis with hypoglycaemia suggests a gluconeogenesis block, not sepsis alone.",
+    "Do not give fructose to a patient with suspected fructose-1,6-bisphosphatase deficiency.",
+    "Remember cortisol and glucagon increase gluconeogenesis, while insulin suppresses it."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Ask about age of onset, fasting tolerance, feeding pattern, consanguinity and symptoms during illness. Examine for hepatomegaly, growth failure and neurological signs.",
+   "b": [
+    "Measure bedside glucose during a supervised fast only with senior supervision and monitoring.",
+    "Check blood glucose, lactate, ketones, uric acid and liver function during symptoms.",
+    "A low glucose with inappropriately low ketones suggests impaired hepatic glucose output.",
+    "Elevated lactate with hypoglycaemia points to a gluconeogenesis pathway block.",
+    "Confirm diagnosis with enzyme assay or targeted genetic testing after metabolic team input.",
+    "Refer to a metabolic specialist before prolonged fasting tests in a child."
    ],
    "t": [
     {
-     "a": "Serum glucose trend",
-     "b": "Rising glucose despite fasting suggests hormonal excess; falling glucose signals inadequate gluconeogenesis."
+     "a": "Blood glucose during symptoms",
+     "b": "Confirms hypoglycaemia and guides urgent treatment."
     },
     {
-     "a": "Liver function tests",
-     "b": "Low albumin, elevated transaminases indicate hepatic inability to perform gluconeogenesis."
+     "a": "Blood lactate and ketones",
+     "b": "High lactate with low ketones suggests a gluconeogenesis defect."
+    },
+    {
+     "a": "Uric acid and liver enzymes",
+     "b": "May be raised in glycogen storage disease type I."
+    },
+    {
+     "a": "Enzyme assay or genetic testing",
+     "b": "Confirms the specific inherited disorder."
     }
-   ]
-  },
-  {
-   "h": "Exam pearls",
-   "p": "Key points frequently tested in exams.",
-   "b": [
-    "Name the three enzymes unique to gluconeogenesis.",
-    "Explain why alcohol causes hypoglycaemia.",
-    "Differentiate regulation by insulin vs glucagon."
    ]
   }
  ],
- "whenToSeekHelp": [
-  "Severe fasting hypoglycaemia (<40 mg/dL) with seizures or loss of consciousness",
-  "Acute liver failure with rising ammonia and encephalopathy",
-  "Unexplained lactic acidosis in an alcoholic patient"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why does gluconeogenesis require more ATP than glycolysis?",
-   "a": "Two ATP are used to convert pyruvate to oxaloacetate and PEP, plus GTP for PEPCK, making it energetically costly."
+   "q": "What is gluconeogenesis?",
+   "a": "The production of glucose from non-carbohydrate precursors such as lactate, glycerol and glucogenic amino acids."
   },
   {
-   "q": "Can the kidney perform gluconeogenesis?",
-   "a": "Yes, especially during prolonged fasting; renal cortex uses glutamine and lactate."
+   "q": "Where does gluconeogenesis mainly occur?",
+   "a": "Primarily in the liver, with significant contribution from the kidneys during prolonged fasting."
   },
   {
-   "q": "How does cortisol affect blood glucose?",
-   "a": "Cortisol up‑regulates PEPCK and other enzymes, increasing glucose output and causing insulin resistance."
+   "q": "Why is gluconeogenesis clinically important?",
+   "a": "It maintains blood glucose for the brain and red blood cells during fasting and prevents hypoglycaemia."
   }
  ],
  "exam": [
-  "Describe the three bypass steps of gluconeogenesis and why they are necessary.",
-  "A patient with chronic alcoholism presents with hypoglycaemia. Explain the metabolic block.",
-  "Compare the hormonal regulation of gluconeogenesis versus glycolysis."
+  "What are the main substrates for gluconeogenesis? — Lactate, glycerol and glucogenic amino acids such as alanine and glutamine.",
+  "Which organ produces most glucose during fasting? — The liver; the kidneys contribute more during prolonged fasting.",
+  "Name three irreversible steps of glycolysis bypassed in gluconeogenesis. — Pyruvate kinase, phosphofructokinase-1 and hexokinase/glucokinase steps.",
+  "Which enzyme converts pyruvate to oxaloacetate? — Pyruvate carboxylase, requiring biotin and ATP.",
+  "How does cortisol increase blood glucose? — It stimulates gluconeogenesis, protein breakdown and lipolysis while reducing peripheral glucose uptake.",
+  "What is the effect of insulin on hepatic gluconeogenesis? — Insulin suppresses gluconeogenesis and glycogenolysis in the liver.",
+  "What is the effect of glucagon on hepatic gluconeogenesis? — Glucagon stimulates hepatic gluconeogenesis and glycogenolysis to raise blood glucose.",
+  "Why does prolonged fasting increase renal gluconeogenesis? — Kidney gluconeogenesis rises when liver capacity is exhausted to maintain glucose homeostasis.",
+  "Which cofactor is required by pyruvate carboxylase? — Biotin.",
+  "How does mitochondrial toxicity from some drugs affect glucose metabolism? — It can impair insulin signalling and reduce gluconeogenesis, increasing hypoglycaemia risk."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with prolonged starvation develops hypoglycaemia after hepatic glycogen stores are depleted. Which organ becomes the major source of endogenous glucose production?",
+   "o": [
+    "Skeletal muscle",
+    "Adipose tissue",
+    "Kidney",
+    "Small intestine",
+    "Pancreas"
+   ],
+   "a": 2,
+   "e": "The kidney increases gluconeogenesis during prolonged fasting when liver glycogen is exhausted. Muscle cannot release free glucose because it lacks glucose-6-phosphatase. Adipose tissue releases glycerol but does not perform net gluconeogenesis. The intestine and pancreas are not major sources."
+  },
+  {
+   "q": "Which substrate cannot contribute net carbon to gluconeogenesis in humans?",
+   "o": [
+    "Lactate",
+    "Glycerol",
+    "Glucogenic amino acids",
+    "Propionate",
+    "Acetyl-CoA"
+   ],
+   "a": 4,
+   "e": "Acetyl-CoA cannot be converted to glucose in humans because the pyruvate dehydrogenase reaction is irreversible and the TCA cycle loses two carbons as CO2. Lactate, glycerol, glucogenic amino acids and propionate can all feed gluconeogenesis."
+  },
+  {
+   "q": "Which enzyme is unique to gluconeogenesis and bypasses the pyruvate kinase step of glycolysis?",
+   "o": [
+    "Hexokinase",
+    "Phosphofructokinase-1",
+    "Pyruvate kinase",
+    "Pyruvate carboxylase",
+    "Glucose-6-phosphate dehydrogenase"
+   ],
+   "a": 3,
+   "e": "Pyruvate carboxylase converts pyruvate to oxaloacetate, the first bypass of the irreversible pyruvate kinase step. Hexokinase, phosphofructokinase-1 and pyruvate kinase are glycolytic enzymes. Glucose-6-phosphate dehydrogenase is the first enzyme of the pentose phosphate pathway."
+  },
+  {
+   "q": "A patient has fasting hypoglycaemia with hepatomegaly and lactic acidosis. Which enzyme deficiency most likely impairs conversion of lactate to glucose?",
+   "o": [
+    "Glucose-6-phosphatase",
+    "Fructose-1,6-bisphosphatase",
+    "Pyruvate carboxylase",
+    "Lactate dehydrogenase",
+    "Glycogen synthase"
+   ],
+   "a": 2,
+   "e": "Pyruvate carboxylase deficiency blocks conversion of pyruvate to oxaloacetate, impairing lactate and alanine entry into gluconeogenesis and causing lactic acidosis. Glucose-6-phosphatase and fructose-1,6-bisphosphatase deficiencies cause hypoglycaemia but are not the primary block for lactate entry. Lactate dehydrogenase is not a gluconeogenic enzyme."
+  },
+  {
+   "q": "Which hormone increases hepatic gluconeogenesis during fasting?",
+   "o": [
+    "Insulin",
+    "Glucagon",
+    "Amylin",
+    "Somatostatin",
+    "GLP-1"
+   ],
+   "a": 1,
+   "e": "Glucagon from pancreatic alpha cells stimulates hepatic glycogenolysis and gluconeogenesis during fasting. Insulin suppresses hepatic glucose production. Amylin, somatostatin and GLP-1 do not primarily increase hepatic gluconeogenesis."
+  },
+  {
+   "q": "Which feature best distinguishes gluconeogenesis from glycolysis?",
+   "o": [
+    "Occurs in the cytoplasm",
+    "Produces ATP",
+    "Uses glucose as substrate",
+    "Uses non-carbohydrate precursors",
+    "Is inhibited by insulin"
+   ],
+   "a": 3,
+   "e": "Gluconeogenesis synthesises glucose from non-carbohydrate precursors such as lactate, glycerol and glucogenic amino acids. Both pathways occur in the cytoplasm. Glycolysis uses glucose and produces ATP. Insulin inhibits gluconeogenesis but stimulates glycolysis, so this is not the best distinction."
+  },
+  {
+   "q": "A 24-year-old man with type 1 diabetes has not eaten for 24 hours and develops nausea, vomiting, abdominal pain and deep rapid breathing. Which hormonal change best explains the increased hepatic glucose production in this state?",
+   "o": [
+    "Insulin deficiency with relative glucagon excess",
+    "Cortisol deficiency",
+    "Insulin excess with glucagon deficiency",
+    "Thyroid hormone excess",
+    "Parathyroid hormone excess"
+   ],
+   "a": 0,
+   "e": "Insulin deficiency removes suppression of hepatic gluconeogenesis and glycogenolysis while relative glucagon excess stimulates both, raising blood glucose. Cortisol deficiency would reduce gluconeogenesis, not increase it. Insulin excess lowers glucose. Thyroid and parathyroid hormones are not the primary drivers of fasting hepatic glucose output."
+  },
+  {
+   "q": "A patient with severe malaria and prolonged starvation has exhausted hepatic glycogen stores. Which organ becomes increasingly important for maintaining blood glucose through gluconeogenesis?",
+   "o": [
+    "Kidney",
+    "Spleen",
+    "Pancreas",
+    "Skeletal muscle",
+    "Adipose tissue"
+   ],
+   "a": 0,
+   "e": "During prolonged fasting the kidney contributes substantially to gluconeogenesis when hepatic capacity is limited. The spleen does not perform significant gluconeogenesis. The pancreas secretes hormones but is not a major glucose-producing organ. Skeletal muscle supplies precursors but cannot release glucose into blood. Adipose tissue supplies glycerol but is not a major gluconeogenic organ."
+  },
+  {
+   "q": "A child with severe acute malnutrition presents with hypoglycaemia. Which substrate is most directly used for hepatic gluconeogenesis during fasting?",
+   "o": [
+    "Alanine",
+    "Free fatty acids",
+    "Glucose",
+    "Glycogen",
+    "Ketone bodies"
+   ],
+   "a": 0,
+   "e": "Alanine is a key glucogenic amino acid delivered to the liver for conversion to glucose during fasting. Free fatty acids cannot be converted to glucose in humans. Glucose is the product, not the substrate. Glycogen is broken down by glycogenolysis, not gluconeogenesis. Ketone bodies are alternative fuels, not gluconeogenic substrates."
+  },
+  {
+   "q": "A patient receiving long-term protease inhibitor therapy develops hyperglycaemia. Which mechanism best explains drug-induced impairment of glucose homeostasis?",
+   "o": [
+    "Mitochondrial toxicity causing impaired insulin signalling",
+    "Direct pancreatic beta-cell destruction",
+    "Increased renal glucose reabsorption",
+    "Enhanced hepatic glycogen synthesis",
+    "Increased intestinal glucose absorption"
+   ],
+   "a": 0,
+   "e": "Protease inhibitors can cause mitochondrial toxicity and insulin resistance, reducing insulin-mediated suppression of hepatic gluconeogenesis. They do not primarily destroy beta cells. Renal glucose reabsorption is not the main mechanism. Glycogen synthesis would lower, not raise, glucose. Intestinal absorption is not the principal effect."
+  },
+  {
+   "q": "A patient with pheochromocytoma has episodic hypertension, sweating and hyperglycaemia. Which hormone excess primarily increases hepatic gluconeogenesis and glycogenolysis?",
+   "o": [
+    "Catecholamines",
+    "Insulin",
+    "Thyroxine",
+    "Parathyroid hormone",
+    "Aldosterone"
+   ],
+   "a": 0,
+   "e": "Catecholamines stimulate hepatic glycogenolysis and gluconeogenesis, raising blood glucose during stress. Insulin lowers glucose. Thyroxine increases metabolic rate but is not the primary acute driver. Parathyroid hormone regulates calcium. Aldosterone regulates sodium and potassium."
+  },
+  {
+   "q": "A patient with uncontrolled diabetes mellitus develops hyperglycaemia despite fasting. Which process in the liver contributes most to the elevated blood glucose?",
+   "o": [
+    "Increased gluconeogenesis and glycogenolysis due to insulin deficiency and glucagon excess",
+    "Decreased hepatic glucose uptake",
+    "Increased glycogen synthesis",
+    "Decreased ketogenesis",
+    "Increased glycolysis"
+   ],
+   "a": 0,
+   "e": "Insulin deficiency with relative glucagon excess increases hepatic gluconeogenesis and glycogenolysis, causing fasting hyperglycaemia. Decreased uptake is not the main hepatic contributor. Increased glycogen synthesis would lower glucose. Decreased ketogenesis does not raise glucose. Increased glycolysis consumes glucose."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Explain how cortisol influences gluconeogenesis during prolonged fasting",
+   "marks": 5,
+   "answer": "Cortisol binds intracellular receptors, increasing transcription of phosphoenolpyruvate carboxykinase and glucose‑6‑phosphatase. It promotes protein catabolism, providing amino acids as substrates, and enhances lipolysis, supplying glycerol. The net effect is increased hepatic gluconeogenesis, maintaining blood glucose for brain and red cells."
+  },
+  {
+   "q": "What laboratory findings differentiate hepatic from renal gluconeogenesis in a fasting patient?",
+   "marks": 5,
+   "answer": "Elevated plasma lactate and alanine suggest hepatic activity; increased urinary citrate and glutamine indicate renal contribution. A rise in blood urea nitrogen with stable lactate points to renal gluconeogenesis from glutamine."
+  },
+  {
+   "q": "Describe the key regulatory enzymes that differ between glycolysis and gluconeogenesis and their hormonal control",
+   "marks": 5,
+   "answer": "Phosphofructokinase‑1 (glycolysis) is activated by fructose‑2,6‑bisphosphate, inhibited by ATP. Fructose‑1,6‑bisphosphatase (gluconeogenesis) is inhibited by AMP and activated by citrate. Pyruvate kinase (glycolysis) is activated by insulin; pyruvate carboxylase (gluconeogenesis) is stimulated by acetyl‑CoA and glucagon."
+  },
+  {
+   "q": "A patient with uncontrolled type 1 diabetes presents with ketoacidosis. How does excess gluconeogenesis contribute to the acid‑base disturbance?",
+   "marks": 5,
+   "answer": "Insulin deficiency raises glucagon, driving hepatic gluconeogenesis from amino acids and glycerol. Excess glucose is shunted to glycolysis, producing pyruvate that is converted to acetyl‑CoA, overwhelming the TCA cycle and generating ketone bodies. Accumulated β‑hydroxybutyrate and acetoacetate lower plasma pH, causing metabolic acidosis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the physiological role of renal gluconeogenesis in prolonged fasting, including its regulation, substrates, and clinical relevance in low‑resource settings",
+   "marks": 20,
+   "answer": "**Regulation (5 marks)** Renal gluconeogenesis is up‑regulated by catecholamines, glucagon and cortisol during prolonged fasting. Low insulin removes inhibition of phosphoenolpyruvate carboxykinase and glucose‑6‑phosphatase in proximal tubule cells. Acetyl‑CoA generated from fatty‑acid β‑oxidation allosterically activates pyruvate carboxylase, the first committed step. **Substrate Utilisation (5 marks)** The kidney primarily uses glutamine, lactate and glycerol. Glutamine is de‑amidated to glutamate, releasing ammonia for acid‑base balance and providing α‑ketoglutarate for the TCA cycle; the carbon skeleton is converted to oxaloacetate and then glucose. Lactate from peripheral anaerobic metabolism enters via lactate dehydrogenase. Glycerol from adipose lipolysis is phosphorylated to glycerol‑3‑phosphate and then to dihydroxyacetone‑phosphate. **Contribution to Whole‑Body Glucose Homeostasis (5 marks)** During the first 12 h of fasting, hepatic glycogenolysis dominates. After 24‑48 h, hepatic glycogen stores are depleted; hepatic gluconeogenesis supplies ~80 % of glucose, while renal gluconeogenesis contributes 20‑30 % of total endogenous glucose production, preventing hypoglycaemia, especially in patients with liver dysfunction. **Clinical Relevance in Low‑Resource Hospitals (5 marks)** In settings where advanced monitoring is limited, recognising that renal gluconeogenesis can sustain glucose in severe malnutrition or chronic liver disease guides nutritional support. Administration of protein‑rich feeds supplies glutamine, enhancing renal glucose output. Conversely, excessive protein may increase nitrogen load and precipitate uremia in patients with renal impairment. Understanding this pathway helps clinicians avoid unnecessary glucose infusion, reducing risk of hyperglycaemia and osmotic diuresis in resource‑constrained environments."
+  },
+  {
+   "q": "Outline the pathophysiological mechanisms linking insulin deficiency, hepatic gluconeogenesis, and the development of diabetic ketoacidosis, and propose a step‑wise management plan suitable for a district hospital",
+   "marks": 20,
+   "answer": "**Insulin Deficiency and Hormonal Imbalance (4 marks)** Lack of insulin removes inhibition of hormone‑sensitive lipase, causing adipose lipolysis and free‑fatty‑acid release. Glucagon, catecholamines and cortisol rise, stimulating hepatic phosphoenolpyruvate carboxykinase and glucose‑6‑phosphatase, markedly increasing gluconeogenesis. **Substrate Overflow and Ketogenesis (4 marks)** Elevated free fatty acids are converted to acetyl‑CoA in the liver. Excess acetyl‑CoA exceeds the capacity of the citric‑acid cycle, diverting to HMG‑CoA and then to β‑hydroxybutyrate and acetoacetate. Simultaneously, high gluconeogenic flux raises blood glucose, exceeding renal reabsorption thresholds and causing osmotic diuresis. **Acid‑Base Derangement (4 marks)** Accumulated ketone bodies are strong acids; plasma bicarbonate falls, producing a high anion‑gap metabolic acidosis. Dehydration worsens renal clearance of acids, perpetuating the cycle. **Step‑wise Management in a District Hospital (8 marks)** 1. **Assessment** – Measure capillary glucose, venous pH, bicarbonate, electrolytes, and ketones (urine dipstick). Identify dehydration clinically (dry mucosa, tachycardia, low BP). 2. **Fluid Resuscitation** – Start isotonic saline 10‑20 mL/kg over the first hour; repeat as needed to restore perfusion, monitoring for pulmonary oedema. 3. **Insulin Therapy** – Begin regular insulin infusion at 0.1 U/kg/h after the initial fluid bolus. Continue until glucose falls below 14 mmol/L, then add dextrose 5 % to prevent hypoglycaemia while maintaining insulin. 4. **Electrolyte Correction** – Replace potassium once serum K⁺ > 3.3 mmol/L; Monitor sodium and chloride. 5. **Monitoring** – Re‑check glucose and pH every 2‑4 h. Adjust insulin rate to achieve a glucose decline of 1‑2 mmol/L per hour. 6. **Transition to Subcutaneous Insulin** – When acidosis resolves (pH > 7.3, bicarbonate > 15 mmol/L) and patient can tolerate oral intake, switch to basal‑bolus regimen and educate on sick‑day rules. 7. **Education and Follow‑up** – Emphasise early glucose monitoring, hydration, and prompt medical review to prevent recurrence. This algorithm balances the need for rapid correction of metabolic derangements with the limited resources typical of district hospitals, ensuring safe and effective treatment of diabetic ketoacidosis."
+  }
  ],
  "related": [
   "Glycolysis",
   "Glycogenolysis",
-  "Glycogenesis",
-  "Lactate metabolism",
-  "Cortisol excess (Cushing's syndrome)",
-  "Pheochromocytoma",
-  "Alcoholic hypoglycaemia"
+  "Pentose phosphate pathway",
+  "Cori cycle",
+  "Glucose-alanine cycle",
+  "Diabetes mellitus",
+  "Hypoglycaemia",
+  "Fasting metabolism"
  ],
- "kind": "physiology",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "kind": "biochemistry",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

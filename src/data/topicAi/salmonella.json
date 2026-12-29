@@ -1,124 +1,446 @@
 {
  "medical": true,
+ "clinicalScope": "Enteric fever caused by Salmonella enterica serovars Typhi and Paratyphi in patients presenting to East African and low-resource hospitals.",
+ "title": "Salmonella enteric fever",
  "subject": "Microbiology & immunology",
- "summary": "Salmonella are gram‑negative rods that invade the intestinal mucosa and can cause a spectrum from self‑limited gastroenteritis to life‑threatening typhoid fever. Host factors such as gastric acidity and immune status determine severity.",
+ "summary": "Enteric fever is a serious infection spread through contaminated food or water that causes prolonged fever and abdominal symptoms. It is caused by Salmonella enterica serovar Typhi or Paratyphi, bacteria that invade the intestine and spread inside immune cells throughout the body.",
  "aka": [
-  "Salmonella spp.",
-  "Salmonella enterica",
-  "Typhoid bacillus"
+  "Typhoid fever",
+  "Paratyphoid fever",
+  "Enteric fever"
+ ],
+ "glance": [
+  {
+   "a": "Organism",
+   "b": "Salmonella enterica serovars Typhi and Paratyphi A, B, C"
+  },
+  {
+   "a": "Spread",
+   "b": "Faecal-oral route via contaminated food or water"
+  },
+  {
+   "a": "Key test",
+   "b": "Blood culture is the main diagnostic test"
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Ceftriaxone or azithromycin guided by local susceptibility patterns"
+  }
  ],
  "sections": [
   {
-   "h": "Overview",
-   "p": "Salmonella are facultative intracellular, motile, gram‑negative bacilli transmitted via contaminated food, water, or animal contact. They belong to the Enterobacteriaceae family and have many serovars, the most important being Typhi (typhoid fever) and non‑typhoidal serovars (food‑borne gastroenteritis).",
+   "h": "Classification and overview",
+   "p": "Salmonella enteric fever is a systemic infection caused by host-restricted Salmonella enterica serovars Typhi and Paratyphi A, B, and C. It ranges from mild illness to life-threatening sepsis with intestinal complications.",
    "b": [
-    "Facultative intracellular → survives in macrophages",
-    "Motile via peritrichous flagella",
-    "Acid‑labile; gastric acid is key defense"
+    "Salmonella enterica serovar Typhi causes typhoid fever; Paratyphi A, B, and C cause paratyphoid fever.",
+    "These serovars are human-restricted pathogens with no animal reservoir.",
+    "Non-typhoidal Salmonella causes self-limited gastroenteritis and is a different clinical entity.",
+    "Enteric fever is invasive and can lead to intestinal perforation and haemorrhage.",
+    "Chronic carriage can occur in the gallbladder and perpetuate transmission.",
+    "Infants are generally not susceptible to non-typhoidal Salmonella enteritis, a separate condition."
    ]
   },
   {
-   "h": "Features of the organism",
-   "p": "Salmonella possess lipopolysaccharide (LPS) with O‑antigen, H‑antigen flagellar protein, and Vi capsule (Typhi). They use type III secretion systems to invade M cells and replicate within phagocytes.",
+   "h": "Morphology and structure",
+   "p": "Salmonella are Gram-negative, facultatively anaerobic bacilli belonging to the family Enterobacteriaceae. They are motile and possess peritrichous flagella.",
    "b": [
-    "Vi capsule protects Typhi from opsonisation",
-    "Type III secretion injects effectors into host cells",
-    "Non‑typhoidal strains lack Vi capsule"
+    "They are straight Gram-negative rods, not curved like Vibrio species.",
+    "Peritrichous flagella provide motility in liquid environments.",
+    "They are facultative intracellular organisms that survive within macrophages.",
+    "The Vi polysaccharide capsule surrounds Salmonella Typhi and Paratyphi C.",
+    "The capsule reduces opsonisation and phagocytosis by host immune cells.",
+    "They are acid-labile, so normal gastric acidity is an important host defence."
    ]
   },
   {
-   "h": "Transmission and life cycle",
-   "p": "Ingestion of contaminated food/water leads to gastric passage, invasion of ileal Peyer’s patches, and systemic spread via lymphatics. Typhoid can become chronic carrier state in gallbladder.",
+   "h": "Virulence factors",
+   "p": "Salmonella Typhi uses several factors to invade the intestinal mucosa, evade immunity, and disseminate through the reticuloendothelial system. These mechanisms distinguish enteric fever from simple gastroenteritis.",
    "b": [
-    "Incubation: 6–72 h (non‑typhoidal), 6–30 days (Typhi)",
-    "Carrier state common after Typhi infection"
+    "The Vi capsule protects Salmonella Typhi from complement-mediated opsonisation.",
+    "Type III secretion systems inject bacterial effector proteins into host intestinal cells.",
+    "Effectors induce bacterial uptake by M cells and macrophages in Peyer patches.",
+    "Intracellular survival in macrophages allows spread to liver, spleen, and bone marrow.",
+    "Lipopolysaccharide endotoxin contributes to fever and inflammatory responses.",
+    "Absence of the Vi capsule in most non-typhoidal strains limits invasive potential."
    ]
   },
   {
-   "h": "Disease it causes",
-   "p": "Non‑typhoidal Salmonella (NTS) usually cause self‑limited watery or bloody diarrhea; severe disease occurs in immunocompromised, sickle‑cell, or HIV patients. Salmonella Typhi causes systemic febrile illness with rose spots, abdominal pain, and possible intestinal perforation.",
+   "h": "Transmission and epidemiology",
+   "p": "Enteric fever spreads by the faecal-oral route, especially where water and sanitation infrastructure are limited. Humans are the only reservoir for Salmonella Typhi and Paratyphi.",
    "b": [
-    "NTS: mild gastroenteritis, may cause bacteremia in high‑risk hosts",
-    "Typhoid: stepwise fever, hepatosplenomegaly, intestinal ulceration",
-    "Complications: septic arthritis (sickle cell), osteomyelitis, meningitis"
+    "Ingestion of food or water contaminated with faeces or urine from infected people or carriers transmits the bacteria.",
+    "Flies can mechanically carry organisms from faeces to food.",
+    "Low-resource settings with unsafe water and poor sanitation have higher incidence.",
+    "Children and young adults are commonly affected in endemic areas.",
+    "The incubation period for enteric fever is typically 10 to 14 days.",
+    "Chronic gallbladder carriers shed bacteria intermittently and can source outbreaks."
    ]
   },
   {
-   "h": "Diagnosis",
-   "p": "Diagnosis relies on stool culture for NTS and blood culture for Typhi; serology (Widal) is unreliable. In low‑resource settings, stool microscopy and clinical criteria are used.",
+   "h": "Pathogenesis and host response",
+   "p": "Swallowed Salmonella survives stomach acid, invades the small bowel mucosa, and is taken up by macrophages. In enteric fever it spreads through lymphatics and blood to the liver, spleen, bone marrow and gallbladder, where it multiplies intracellularly and causes sustained fever.",
    "b": [
-    "Culture: gold standard, 48‑72 h for growth",
-    "PCR: rapid but often unavailable"
+    "Ingested organisms pass through the stomach; gastric acid normally kills most, so low acidity increases risk.",
+    "Bacteria invade Peyer patches in the ileum and are carried by macrophages to mesenteric lymph nodes.",
+    "Bacteraemia seeds the reticuloendothelial system: liver, spleen, bone marrow and gallbladder.",
+    "Intracellular survival inside macrophages avoids antibody-mediated killing and causes relapses.",
+    "Vi capsule on S. Typhi resists opsonisation and phagocytosis, making infection more invasive.",
+    "Host cell-mediated immunity controls infection; HIV, malnutrition and extremes of age worsen disease."
+   ]
+  },
+  {
+   "h": "Clinical manifestations",
+   "p": "Enteric fever begins after one to three weeks with stepwise-rising fever, headache and malaise. Abdominal pain, constipation or diarrhoea, rose spots, hepatosplenomegaly and relative bradycardia may follow; complications include intestinal bleeding, perforation, encephalopathy and relapse.",
+   "b": [
+    "Incubation is usually 7 to 14 days for enteric fever, unlike 6 to 72 hours for non-typhoidal gastroenteritis.",
+    "Fever rises in a stepwise pattern over several days and may reach high grades.",
+    "Relative bradycardia means pulse is slower than expected for the degree of fever.",
+    "Rose spots are faint salmon-pink blanching macules on the trunk that fade within days.",
+    "Hepatosplenomegaly is felt as a firm liver edge and enlarged spleen on abdominal palpation.",
+    "Constipation is more common than diarrhoea in adults; diarrhoea may occur in children.",
+    "Intestinal perforation causes sudden severe abdominal pain, board-like rigidity and peritonitis."
+   ]
+  },
+  {
+   "h": "Laboratory diagnosis and interpretation",
+   "p": "Diagnosis rests on isolating Salmonella from blood, bone marrow, stool or urine, supported by serology. Blood cultures are most positive early, bone marrow cultures remain positive despite antibiotics, and Widal titres must be interpreted against local baseline values.",
+   "b": [
+    "Blood culture is positive in 40 to 80 percent of untreated patients, highest in the first week.",
+    "Bone marrow culture has higher yield than blood and stays positive after antibiotics begin.",
+    "Stool culture often becomes positive in the second and third weeks of illness.",
+    "Urine culture may be positive in the third and fourth weeks.",
+    "Widal test measures O and H antibodies; a fourfold rise between paired sera supports diagnosis.",
+    "A single Widal titre is unreliable in endemic areas because background titres are high.",
+    "Leucopenia with relative lymphocytosis and elevated transaminases are common nonspecific findings."
    ],
    "t": [
     {
-     "a": "Stool culture",
-     "b": "Identifies non‑typhoidal infection; positive growth confirms diagnosis"
+     "a": "Blood culture",
+     "b": "Confirms bacteraemia; positive early in enteric fever."
     },
     {
-     "a": "Blood culture",
-     "b": "Detects Salmonella Typhi bacteremia; positive result guides systemic therapy"
+     "a": "Bone marrow culture",
+     "b": "Highest sensitivity; remains positive during antibiotic therapy."
+    },
+    {
+     "a": "Stool culture",
+     "b": "Detects intestinal shedding; useful from week two."
     },
     {
      "a": "Widal test",
-     "b": "Detects anti‑O/anti‑H antibodies; positive may suggest Typhi but many false‑positives, use only when culture unavailable"
+     "b": "Fourfold rise in O or H titre supports enteric fever; single titre is weak."
     }
    ]
   },
   {
-   "h": "Treatment and control",
-   "p": "Mild NTS gastroenteritis needs only rehydration; antibiotics reserved for high‑risk patients. Typhoid requires systemic antibiotics. Public health measures focus on safe water, food hygiene, and vaccination.",
+   "h": "Treatment and antimicrobial pharmacology",
+   "p": "Enteric fever requires prompt effective antibiotics to reduce mortality and complications. Choice depends on local susceptibility because resistance to fluoroquinolones, third-generation cephalosporins and azithromycin is increasingly reported; treat for 10 to 14 days and screen for chronic carriage after recovery.",
    "b": [
-    "Rehydration: oral rehydration salts or IV fluids",
-    "Antibiotics for NTS: fluoroquinolones or third‑gen cephalosporins in severe cases",
-    "Typhoid: ceftriaxone or azithromycin; avoid fluoroquinolones where resistance high",
-    "Vaccines: oral Ty21a, injectable Vi polysaccharide"
+    "Ciprofloxacin is first-line only where local isolates remain susceptible.",
+    "Ceftriaxone is used for severe disease or when fluoroquinolone resistance is suspected.",
+    "Azithromycin is an option for uncomplicated enteric fever, including some resistant strains.",
+    "Co-trimoxazole or amoxicillin may be used if the isolate is known to be susceptible.",
+    "Chloramphenicol is largely historical because of widespread resistance and bone marrow toxicity.",
+    "Fluoroquinolones inhibit DNA gyrase; resistance arises from chromosomal mutations and plasmid genes.",
+    "Third-generation cephalosporins are bactericidal and achieve good tissue penetration.",
+    "Carriers require prolonged antibiotics plus gallbladder assessment because Salmonella can persist in bile."
    ]
   },
   {
-   "h": "Exam pearls",
-   "p": "Key points to remember for exams.",
+   "h": "Resistance",
+   "p": "Antimicrobial resistance means medicines no longer kill the bacteria reliably. In enteric fever this limits treatment choices and raises mortality risk.",
    "b": [
-    "Acid suppression (PPIs) increases risk of Salmonella infection",
-    "Sickle‑cell patients with Salmonella septic arthritis need joint aspiration",
-    "Typhoid fever incubation is longer than most food‑borne diarrheas"
+    "Resistance to first-line agents such as ampicillin, chloramphenicol and co-trimoxazole is common in many regions.",
+    "Fluoroquinolone resistance is widespread and may require alternative agents.",
+    "Extended-spectrum cephalosporin resistance is emerging and threatens severe disease treatment.",
+    "Resistance genes may be carried on plasmids and spread between bacteria.",
+    "Always check local antibiograms before choosing empirical therapy.",
+    "Susceptibility testing guides definitive treatment once isolates are available."
+   ]
+  },
+  {
+   "h": "Prevention and public health",
+   "p": "Prevention stops Salmonella entering food and water and protects people at risk. Public health measures limit outbreaks and identify carriers.",
+   "b": [
+    "Primary prevention: safe water, hand hygiene, safe food handling and proper sanitation.",
+    "Secondary prevention: early diagnosis, prompt treatment and contact tracing to stop spread.",
+    "Tertiary prevention: treat complications, prevent relapse and manage chronic carriers.",
+    "Typhoid vaccines are available for high-risk groups and outbreak settings.",
+    "Screen food handlers and close contacts of enteric fever cases when resources allow.",
+    "Notify public health authorities of suspected enteric fever and investigate water sources."
+   ]
+  },
+  {
+   "h": "Complications",
+   "p": "Complications occur when infection spreads beyond the gut or damages organs. They can be fatal without urgent care.",
+   "b": [
+    "Intestinal perforation causes peritonitis and is a surgical emergency.",
+    "Intestinal bleeding may lead to hypovolaemic shock and requires resuscitation.",
+    "Encephalopathy presents with confusion, delirium or reduced consciousness.",
+    "Myocarditis can cause heart failure and arrhythmias.",
+    "Osteomyelitis is common in people with sickle cell disease.",
+    "Relapse or chronic carriage may follow inadequately treated infection."
+   ]
+  },
+  {
+   "h": "Exam approach",
+   "p": "Focus on travel history, fever pattern and abdominal signs. Distinguish enteric fever from uncomplicated gastroenteritis.",
+   "b": [
+    "Ask about recent travel, unsafe water, raw foods and similar illnesses in contacts.",
+    "Look for sustained fever, relative bradycardia, rose spots and hepatosplenomegaly.",
+    "Examine the abdomen for tenderness, distension and signs of perforation.",
+    "Send blood culture early; bone marrow culture has higher yield if antibiotics started.",
+    "Stool and urine cultures may support diagnosis in later illness.",
+    "Start empirical therapy guided by local resistance patterns and adjust by sensitivity results."
+   ],
+   "t": [
+    {
+     "a": "Blood culture",
+     "b": "Confirms enteric fever; positivity falls after the first week of illness."
+    },
+    {
+     "a": "Bone marrow culture",
+     "b": "Remains positive despite prior antibiotics; useful in severe or partially treated cases."
+    },
+    {
+     "a": "Widal test",
+     "b": "Detects antibodies to O and H antigens; interpret cautiously due to cross-reactivity."
+    }
    ]
   }
  ],
- "whenToSeekHelp": [
-  "High fever >39 °C with abdominal pain and vomiting",
-  "Signs of dehydration or shock",
-  "Persistent diarrhea >7 days, blood in stool, or fever in immunocompromised"
- ],
+ "whenToSeekHelp": [],
  "faq": [
   {
-   "q": "Why are infants less susceptible to non‑typhoidal Salmonella enteritis?",
-   "a": "Maternal antibodies and limited exposure to contaminated foods protect infants."
+   "q": "What is enteric fever?",
+   "a": "A systemic, life-threatening infection caused by host-restricted Salmonella enterica serovars Typhi, Paratyphi A, B, and C."
   },
   {
-   "q": "What is the most important host defense against Salmonella dysentery?",
-   "a": "Stomach acid; low pH kills most organisms before they reach the intestine."
+   "q": "How is Salmonella transmitted?",
+   "a": "Faecal-oral route via contaminated food or water, often linked to poor sanitation."
   },
   {
-   "q": "How long after exposure does Salmonella Typhi typically cause symptoms?",
-   "a": "Usually 6–30 days (average 2 weeks) after ingestion."
+   "q": "What is the incubation period for enteric fever?",
+   "a": "Usually 6 to 30 days."
+  },
+  {
+   "q": "Which Salmonella causes gastroenteritis?",
+   "a": "Non-typhoidal Salmonella species cause self-limiting gastroenteritis."
+  },
+  {
+   "q": "What is a key virulence feature of S. Typhi?",
+   "a": "The Vi capsule protects it from opsonisation."
   }
  ],
  "exam": [
-  "Describe the pathogenesis of Salmonella Typhi and why it can become a chronic carrier.",
-  "List the first‑line antibiotics for severe non‑typhoidal Salmonella infection in a patient with sickle‑cell disease and justify your choice.",
-  "Explain how gastric acid suppression predisposes to Salmonella infection and how this influences clinical management."
+  "What distinguishes enteric fever from non-typhoidal gastroenteritis? — Enteric fever is systemic and life-threatening, caused by host-restricted Typhi and Paratyphi serovars; non-typhoidal gastroenteritis is usually mild and self-limiting.",
+  "What is the incubation period for enteric fever? — Usually 6 to 30 days.",
+  "How is Salmonella transmitted? — Faecal-oral route through contaminated food or water.",
+  "What is the Gram stain appearance? — Straight gram-negative bacilli.",
+  "What is the role of the Vi capsule? — Protects S. Typhi from opsonisation.",
+  "How does Salmonella survive inside host cells? — It is facultative intracellular and survives in macrophages.",
+  "What is a key host defence against Salmonella? — Gastric acidity kills acid-labile organisms.",
+  "Why are infants not susceptible to non-typhoidal enteritis? — Age-related host factors protect against non-typhoidal Salmonella enteritis.",
+  "What complications can arise from Salmonella carriage? — Chronic carriage and relapse, sometimes associated with helminth tissue harbouring bacteria.",
+  "Which joint infection is associated with Salmonella in sickle cell disease? — Septic arthritis.",
+  "What is the typical course of non-typhoidal gastroenteritis in children? — Usually mild and self-limiting.",
+  "How does Salmonella invade the intestinal mucosa? — Type III secretion system injects effector proteins into host cells."
+ ],
+ "mcqs": [
+  {
+   "q": "A 22-year-old in an East African hospital has fever for 10 days, relative bradycardia, rose spots, and abdominal pain. Blood culture grows a gram-negative straight bacillus. Which feature best explains systemic spread beyond the gut?",
+   "o": [
+    "Peritrichous flagella aid intestinal invasion",
+    "Vi capsule protects against opsonisation",
+    "Type III secretion injects effectors into host cells",
+    "Facultative intracellular survival in macrophages",
+    "Acid-labile nature limits gastric survival"
+   ],
+   "a": 3,
+   "e": "Typhi survives and multiplies inside macrophages, enabling dissemination to liver, spleen, bone marrow and blood. Flagella aid motility but not systemic spread. The Vi capsule aids immune evasion but is not the main mechanism of intracellular survival. Type III secretion helps invasion but does not by itself explain systemic dissemination. Acid-lability is a vulnerability, not a virulence mechanism."
+  },
+  {
+   "q": "A child with acute watery diarrhoea after eating undercooked poultry has stool culture growing non-typhoidal Salmonella. Which statement about this infection is correct?",
+   "o": [
+    "It is usually severe and requires routine antibiotics",
+    "It is typically mild and self-limiting in children",
+    "Incubation is 2 to 5 days",
+    "It is host-restricted to humans",
+    "It causes rose spots and relative bradycardia"
+   ],
+   "a": 1,
+   "e": "Non-typhoidal Salmonella enteritis is usually mild and self-limiting in children. Antibiotics are reserved for severe or invasive disease. Incubation is 6 to 72 hours, not 2 to 5 days. It is not host-restricted. Rose spots and relative bradycardia suggest enteric fever, not uncomplicated enteritis."
+  },
+  {
+   "q": "A patient with suspected enteric fever has a negative blood culture after starting antibiotics. Which specimen gives the highest yield in the second week of illness?",
+   "o": [
+    "Stool culture",
+    "Urine culture",
+    "Bone marrow culture",
+    "Rectal swab",
+    "Repeat blood culture"
+   ],
+   "a": 2,
+   "e": "Bone marrow culture remains positive longer and is less affected by prior antibiotics than blood culture. Stool and urine cultures are more useful later in illness. Rectal swabs are not standard. Repeat blood culture has lower yield after antibiotics."
+  },
+  {
+   "q": "A 5-year-old with sickle cell disease presents with a hot, swollen, painful knee and fever. Joint aspiration grows Salmonella. Which organism is classically associated with septic arthritis in sickle cell disease?",
+   "o": [
+    "Staphylococcus aureus",
+    "Salmonella species",
+    "Streptococcus pneumoniae",
+    "Escherichia coli",
+    "Kingella kingae"
+   ],
+   "a": 1,
+   "e": "Salmonella, especially non-typhoidal strains, is classically associated with septic arthritis in sickle cell disease. Staphylococcus aureus is the most common overall cause but not the classic association in sickle cell disease. The others are not classic for this setting."
+  },
+  {
+   "q": "A returned traveller has fever, headache and constipation for 7 days. Widal test shows rising O and H antibody titres. Which diagnosis is most consistent?",
+   "o": [
+    "Non-typhoidal Salmonella gastroenteritis",
+    "Enteric fever due to Salmonella Typhi",
+    "Cholera",
+    "Campylobacter enteritis",
+    "Shigella dysentery"
+   ],
+   "a": 1,
+   "e": "Sustained fever, headache, constipation and rising Widal titres support enteric fever. Non-typhoidal Salmonella causes acute diarrhoea with short incubation. Cholera causes profuse watery diarrhoea. Campylobacter and Shigella cause diarrhoeal illness, often bloody."
+  },
+  {
+   "q": "A patient with chronic Salmonella carriage is found to have biliary tract abnormalities. Which site is the most common reservoir for chronic carriage?",
+   "o": [
+    "Appendix",
+    "Gallbladder",
+    "Small intestine",
+    "Colon",
+    "Kidney"
+   ],
+   "a": 1,
+   "e": "The gallbladder is the most common site of chronic Salmonella carriage, especially with gallstones or biliary abnormalities. The appendix, small intestine, colon and kidney are not the principal reservoirs."
+  },
+  {
+   "q": "A 25-year-old man presents with a 3-week history of high-grade fever, headache, and constipation alternating with diarrhea. He has no cough. Physical exam reveals rose spots on his trunk. What is the most likely diagnosis?",
+   "o": [
+    "Malaria",
+    "Typhoid fever",
+    "Infectious mononucleosis",
+    "Tuberculosis",
+    "Acute gastroenteritis"
+   ],
+   "a": 1,
+   "e": "The clinical presentation of prolonged fever, headache, and rose spots is classic for typhoid fever caused by Salmonella Typhi. Malaria presents with cyclical fevers, infectious mononucleosis with pharyngitis and lymphadenopathy, and tuberculosis with constitutional symptoms and a cough."
+  },
+  {
+   "q": "A 40-year-old man with sickle cell disease presents with fever, abdominal pain, and joint pain. He has no diarrhea. What is the most likely causative organism?",
+   "o": [
+    "Salmonella Typhi",
+    "Salmonella Paratyphi",
+    "Non-typhoidal Salmonella",
+    "Shigella",
+    "Campylobacter"
+   ],
+   "a": 2,
+   "e": "Non-typhoidal Salmonella (NTS) is the most common cause of septicemia in patients with sickle cell disease. Typhoid and Paratyphi are invasive but do not typically cause septic arthritis in this population."
+  },
+  {
+   "q": "A 12-year-old child presents with 24 hours of watery diarrhea, vomiting, and mild abdominal pain. He has no fever. What is the most appropriate management?",
+   "o": [
+    "Oral rehydration therapy",
+    "Antibiotics",
+    "Intravenous fluids",
+    "Bismuth subsalicylate",
+    "Endoscopy"
+   ],
+   "a": 0,
+   "e": "Non-typhoidal Salmonella gastroenteritis is usually mild and self-limiting. Oral rehydration therapy is the mainstay of management to prevent dehydration. Antibiotics are not routinely recommended for uncomplicated cases."
+  },
+  {
+   "q": "A 30-year-old woman from a typhoid-endemic region is a food handler. She is an asymptomatic carrier of Salmonella Typhi. What is the most appropriate intervention?",
+   "o": [
+    "Prescribe a 7-day course of ciprofloxacin",
+    "Prescribe a 14-day course of amoxicillin",
+    "Prescribe a 14-day course of ceftriaxone",
+    "Prescribe a 14-day course of azithromycin",
+    "No intervention is needed"
+   ],
+   "a": 3,
+   "e": "Chronic carriage is treated with a 14-day course of an oral fluoroquinolone (e.g., ciprofloxacin) or azithromycin. Amoxicillin is not recommended due to widespread resistance. Ceftriaxone is an IV drug."
+  },
+  {
+   "q": "A 7-year-old child presents with fever and right lower quadrant pain. A diagnostic paracentesis is performed. The fluid shows >250 white blood cells/mm³ with >75% neutrophils. What is the most likely diagnosis?",
+   "o": [
+    "Acute appendicitis",
+    "Typhoid fever",
+    "Typhlitis",
+    "Gastroenteritis",
+    "Mesenteric adenitis"
+   ],
+   "a": 2,
+   "e": "Typhlitis, or neutropenic enterocolitis, is an acute inflammation of the cecum and ileocecal region. It presents with fever, right lower quadrant pain, and an inflammatory ascitic fluid with >250 WBCs and >75% neutrophils."
+  },
+  {
+   "q": "A 50-year-old man with HIV and a CD4 count of 150 cells/mm³ presents with fever, abdominal pain, and bloody diarrhea. What is the most likely causative organism?",
+   "o": [
+    "Salmonella Typhi",
+    "Salmonella Paratyphi",
+    "Non-typhoidal Salmonella",
+    "Shigella",
+    "Campylobacter"
+   ],
+   "a": 2,
+   "e": "Non-typhoidal Salmonella is a common cause of invasive disease, including bacteremia and enteritis, in patients with advanced HIV. Typhoid fever is rare in HIV patients due to their impaired cell-mediated immunity."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the microbiology of Salmonella enterica serovar Typhi and how it causes enteric fever.",
+   "marks": 5,
+   "answer": "Salmonella Typhi is a straight gram-negative bacillus, motile by peritrichous flagella, facultative intracellular, and acid-labile. Its Vi capsule protects it from opsonisation. Type III secretion injects effectors into host cells. It invades intestinal mucosa, survives in macrophages, spreads via lymph and blood to reticuloendothelial organs, and causes systemic infection."
+  },
+  {
+   "q": "List the clinical features of enteric fever in the first and second weeks.",
+   "marks": 5,
+   "answer": "First week: stepwise rising fever, headache, malaise, abdominal pain, constipation or diarrhoea, dry cough, relative bradycardia. Second week: sustained high fever, marked abdominal distension, tender enlarged spleen and liver, rose spots on trunk, delirium, possible intestinal bleeding or perforation."
+  },
+  {
+   "q": "How is enteric fever confirmed and what are the main complications?",
+   "marks": 5,
+   "answer": "Confirm by blood culture early, stool or urine culture later, and bone marrow culture if prior antibiotics. Serology supports but is less definitive. Complications include intestinal perforation with peritonitis, intestinal bleeding, encephalopathy, myocarditis, pneumonia, relapse, and chronic gallbladder carriage."
+  },
+  {
+   "q": "Outline management of uncomplicated enteric fever in a low-resource hospital.",
+   "marks": 5,
+   "answer": "Admit and isolate with enteric precautions. Start effective intravenous antibiotics guided by local susceptibility, then oral therapy to complete a full course. Give intravenous fluids for dehydration, antipyretics for fever, and nutritional support. Manage perforation surgically. Trace and treat carriers."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss enteric fever caused by Salmonella Typhi under causes, mechanism, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Enteric fever is caused by Salmonella enterica serovar Typhi, a host-restricted human pathogen. Paratyphi A, B and C cause similar but usually milder disease. Transmission is faecal-oral through contaminated water or food, often linked to poor sanitation and carriers shedding organisms in stool or urine. **Mechanism (4 marks)** The straight gram-negative bacillus is acid-labile, so gastric acid is a key defence. The Vi capsule protects it from opsonisation. It invades intestinal mucosa, is taken up by macrophages, survives intracellularly, spreads through lymph and blood to the liver, spleen and bone marrow, then seeds the gallbladder and intestine, causing relapse and shedding. **Features (4 marks)** Incubation is one to three weeks. Illness begins with stepwise rising fever, headache, malaise, abdominal pain, constipation or diarrhoea, dry cough and relative bradycardia. Later there is sustained high fever, abdominal distension, tender hepatosplenomegaly, rose spots, delirium, and possible intestinal bleeding or perforation. **Investigations (4 marks)** Blood culture is most useful in the first week. Stool and urine cultures become positive later. Bone marrow culture remains positive despite antibiotics. Widal serology supports diagnosis but has limitations. A full blood count may show leukopenia and anaemia; liver tests may be abnormal. **Management (4 marks)** Admit and use enteric isolation. Give effective intravenous antibiotics according to local susceptibility, then oral therapy to complete treatment. Correct dehydration with fluids, control fever, and provide nutrition. Intestinal perforation requires urgent surgery. Identify and treat chronic carriers to prevent spread. **Complications (4 marks)** Major complications are intestinal perforation causing peritonitis, intestinal bleeding, encephalopathy, myocarditis, pneumonia, relapse after apparent recovery, and chronic gallbladder carriage with continued transmission."
+  }
  ],
  "related": [
-  "Shigella",
-  "Campylobacter jejuni",
-  "Escherichia coli (EHEC)",
-  "Typhoid vaccine",
-  "Food‑borne outbreaks",
-  "Septic arthritis in sickle‑cell disease"
+  "Typhoid fever",
+  "Paratyphoid fever",
+  "Non-typhoidal Salmonella gastroenteritis",
+  "Septicaemia",
+  "Osteomyelitis",
+  "Septic arthritis",
+  "Reactive arthritis",
+  "Chronic bacterial carriage"
  ],
  "kind": "microbe",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

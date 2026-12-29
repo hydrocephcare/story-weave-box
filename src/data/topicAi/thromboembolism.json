@@ -1,184 +1,494 @@
 {
  "medical": true,
- "title": "Thromboembolism",
+ "clinicalScope": "Venous thromboembolism, including deep vein thrombosis and pulmonary embolism, in adult patients in East African low-resource hospitals.",
+ "title": "Thromboembolism Study Page",
  "subject": "Medicine",
- "summary": "A hypercoagulable state causing venous clots that can travel to the lungs. In low‑resource settings, focus on clinical clues, basic tests and early anticoagulation.",
+ "summary": "Blood clots can form in deep veins, usually in the leg, and travel to the lungs. This is called venous thromboembolism and includes deep vein thrombosis and pulmonary embolism.",
  "aka": [
-  "DVT and PE"
+  "Venous thromboembolism",
+  "Deep vein thrombosis",
+  "Pulmonary embolism"
+ ],
+ "glance": [
+  {
+   "a": "Entity",
+   "b": "Clot in deep veins that may travel to the lungs."
+  },
+  {
+   "a": "Key test",
+   "b": "Compression ultrasound for DVT; CT pulmonary angiography for PE."
+  },
+  {
+   "a": "First-line treatment",
+   "b": "Anticoagulation with heparin or low-molecular-weight heparin."
+  },
+  {
+   "a": "Prevention",
+   "b": "Early mobilisation and compression stockings."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Thromboembolism is the formation of a clot (thrombus) that dislodges (embolises) and lodges in a distant vessel, most commonly a pulmonary artery.",
+   "h": "Definition and classification",
+   "p": "Venous thromboembolism is a clot forming in a deep vein. It is classified as deep vein thrombosis or pulmonary embolism.",
    "b": [
-    "Venous thromboembolism (VTE) = DVT + PE",
-    "DVT: deep leg veins; PE: pulmonary arteries"
+    "Deep vein thrombosis is a thrombus in a deep vein, most often in the calf or thigh.",
+    "Pulmonary embolism occurs when a clot travels to and blocks a pulmonary artery.",
+    "Provoked thrombosis follows a clear risk factor such as surgery or immobility.",
+    "Unprovoked thrombosis occurs without an identifiable trigger.",
+    "Recurrent thrombosis is a repeat episode after stopping treatment.",
+    "Chronic thromboembolic pulmonary hypertension is long-term raised lung pressure from unresolved clots."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Adults admitted to hospital, especially after surgery or with cancer, are at highest risk. It occurs worldwide, including Kenya and East Africa.",
+   "b": [
+    "Hospitalised medical and surgical patients have increased risk.",
+    "Pregnancy and the postpartum period raise risk in East African women.",
+    "Cancer is a common underlying cause in the region.",
+    "Long-distance travel and prolonged immobility contribute to cases.",
+    "Critical care deaths may be linked to undiagnosed venous thromboembolism.",
+    "Limited diagnostic access can delay recognition in low-resource hospitals."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Risk arises from Virchow's triad: stasis, endothelial injury, and hypercoagulability. These factors often act together.",
+   "b": [
+    "Prolonged bed rest or immobilisation causes venous stasis in the legs.",
+    "Major surgery, especially orthopaedic or abdominal, injures vessel walls.",
+    "Cancer increases clotting factor activity and reduces fibrinolysis.",
+    "Oestrogen-containing contraceptives or hormone therapy raise risk.",
+    "Obesity and older age are associated with higher incidence.",
+    "Dehydration and acute infection can promote a hypercoagulable state."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "A thrombus forms when blood flow slows, the vessel wall is damaged, or clotting balance shifts. The clot may grow or break off and travel.",
+   "b": [
+    "Venous stasis allows clotting factors and platelets to collect in valve pockets.",
+    "Endothelial injury exposes tissue factor and starts the coagulation cascade.",
+    "Hypercoagulability increases thrombin generation and fibrin formation.",
+    "A calf vein thrombus can extend upward into the femoral or iliac vein.",
+    "A detached embolus travels through the right heart to the pulmonary arteries.",
+    "Pulmonary artery blockage causes sudden breathlessness, chest pain, and low oxygen."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "A thrombus is a clot that forms inside a blood vessel. An embolus is a clot or other material that travels through the bloodstream and blocks a distant vessel.",
+   "b": [
+    "Venous thromboembolism includes deep vein thrombosis and pulmonary embolism; they are different stages of the same disease process.",
+    "Deep vein thrombosis usually starts in the deep calf veins and may extend into the popliteal or femoral vein.",
+    "Grossly an acute thrombus is dark red, firm and attached to the vein wall; organisation turns it pale and fibrous.",
+    "Microscopically it shows platelets, fibrin and trapped red cells; recanalisation channels may form over weeks.",
+    "Pulmonary embolism blocks pulmonary arterial branches, causing lung infarction, raised pulmonary pressure and right heart strain.",
+    "Organs affected: deep leg veins, pulmonary arteries, lungs and right side of the heart."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Deep vein thrombosis causes pain and swelling in one leg. Pulmonary embolism causes sudden breathlessness and chest pain and can be fatal.",
+   "b": [
+    "Deep vein thrombosis: unilateral calf or thigh pain, swelling, tenderness, warmth and pain on dorsiflexion of the foot.",
+    "Pulmonary embolism: sudden dyspnoea, pleuritic chest pain, tachycardia, haemoptysis, hypotension or collapse.",
+    "Massive pulmonary embolism may cause syncope, shock and acute right ventricular failure.",
+    "Small peripheral emboli may cause pleuritic pain without major hypoxia.",
+    "Chronic thromboembolic disease can cause progressive breathlessness and right heart failure months later.",
+    "Signs are non-specific; a high index of suspicion is needed in immobile or post-operative patients."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about immobility, surgery, cancer, pregnancy, oestrogen use, previous clot and family history. Examine both legs, chest, heart and circulation.",
+   "b": [
+    "Compare calf circumference at a fixed point below the tibial tuberosity on both sides.",
+    "Look for unilateral leg swelling, redness, warmth and palpable cord-like veins.",
+    "Check heart rate, blood pressure, oxygen saturation and respiratory rate in every suspected case.",
+    "Jugular venous pressure may be raised and a loud second heart sound may suggest pulmonary hypertension.",
+    "Risk factors include surgery, trauma, paralysis, long travel, pregnancy, obesity, cancer and dehydration.",
+    "A previous venous thromboembolism or thrombophilia increases the pre-test probability."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm the clot, locate it and assess heart and lung strain. Results must be interpreted with the clinical probability.",
+   "b": [
+    "Use a validated clinical probability score to decide whether to test or treat first.",
+    "D-dimer is raised in infection, pregnancy, cancer and after surgery, so it is less useful in high-risk or hospitalised patients.",
+    "Ultrasound may miss isolated calf vein thrombi; repeat imaging if symptoms persist and suspicion remains high.",
+    "CT pulmonary angiography requires contrast and may be unavailable in low-resource settings; ventilation-perfusion scanning is an alternative.",
+    "Arterial blood gas often shows hypoxaemia and hypocapnia but is neither sensitive nor specific for pulmonary embolism."
    ],
    "t": [
     {
      "a": "D-dimer",
-     "b": "Rule out VTE when negative; a positive test does not confirm but raises suspicion"
+     "b": "Answers whether clot breakdown is likely. A negative result makes venous thromboembolism unlikely in low-probability patients; a positive result is non-specific and requires imaging."
     },
     {
-     "a": "Compression duplex ultrasound",
-     "b": "Detects thrombus in calf or thigh veins; best first test for suspected DVT"
+     "a": "Lower-limb Doppler ultrasound",
+     "b": "Answers whether a deep vein thrombus is present. Non-compressibility of a vein segment confirms deep vein thrombosis."
     },
     {
-     "a": "Chest X‑ray",
-     "b": "Excludes other causes of chest pain; may show pleural effusion or atelectasis"
+     "a": "CT pulmonary angiography",
+     "b": "Answers whether pulmonary embolism is present. A filling defect in a pulmonary artery confirms the diagnosis."
     },
     {
-     "a": "Portable ECG",
-     "b": "Assesses right‑heart strain; S1Q3T3 pattern suggests PE but is non‑specific"
+     "a": "Electrocardiogram",
+     "b": "Answers whether there is right heart strain. Sinus tachycardia is common; S1Q3T3 pattern or right bundle branch block may occur but are not diagnostic."
+    },
+    {
+     "a": "Echocardiogram",
+     "b": "Answers whether there is right ventricular dysfunction. Dilated right ventricle or septal flattening suggests severe pulmonary embolism."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Consider other causes of leg pain and shortness of breath before attributing them to thromboembolism.",
+   "b": [
+    "Deep vein thrombosis: calf swelling, tenderness, warmth",
+    "Pulmonary embolism: sudden dyspnoea, pleuritic chest pain, tachycardia",
+    "Leg cellulitis: erythema, warmth, fever",
+    "Muscle strain: pain on movement, no swelling",
+    "Arterial embolism: cold limb, absent pulses"
+   ],
+   "t": [
+    {
+     "a": "D-dimer",
+     "b": "Elevated in thromboembolism; normal rules out acute DVT/PE when low pretest probability"
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is graded by the extent of clot burden and haemodynamic compromise.",
+   "p": "Classify thromboembolism by organ involvement and haemodynamic impact to guide urgency of treatment.",
    "b": [
-    "Class I: isolated DVT, no PE",
-    "Class II: PE without shock",
-    "Class III: massive PE with shock or hypotension"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Virchow’s triad explains most cases; in East Africa, infectious and haemorrhagic conditions add risk.",
-   "b": [
-    "Stasis: prolonged bed rest, pregnancy, surgery, immobility",
-    "Endothelial injury: trauma, catheterisation, surgery",
-    "Hypercoagulability: HIV, TB, malaria, sickle cell, nephrotic syndrome, pregnancy, dehydration"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Clinical features differ by site; look for red flags that need urgent action.",
-   "b": [
-    "DVT: calf pain, swelling, warmth, tenderness, low‑grade fever",
-    "PE: sudden dyspnoea, pleuritic chest pain, tachycardia, haemoptysis, syncope"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Use tests that are available; if not, rely on clinical probability.",
+    "DVT: isolated leg symptoms, no organ failure",
+    "PE: haemodynamically unstable if hypotension or shock",
+    "Massive PE: sustained systolic BP <90 mmHg or MAP <65 mmHg",
+    "Submassive PE: right ventricular dysfunction without hypotension",
+    "Chronic thromboembolic pulmonary hypertension: progressive dyspnoea, right heart strain"
+   ],
    "t": [
     {
-     "a": "Clinical prediction rules (Wells score)",
-     "b": "Estimate pre‑test probability of DVT or PE; guides need for imaging"
-    },
+     "a": "PERC score",
+     "b": "Rule out PE in low-risk patients; score 0 means no imaging needed"
+    }
+   ]
+  },
+  {
+   "h": "First steps in an emergency",
+   "p": "Rapid assessment and stabilization are essential to prevent mortality from pulmonary embolism.",
+   "b": [
+    "Check airway, breathing, circulation; give oxygen if SpO2 <90%",
+    "Measure pulse, BP, respiratory rate; look for hypotension",
+    "Obtain ECG: look for S1Q3T3, right axis deviation",
+    "Draw blood for D-dimer and troponin",
+    "Apply compression stockings if DVT suspected"
+   ],
+   "t": [
     {
      "a": "Bedside ultrasound",
-     "b": "If portable, can identify deep vein thrombosis quickly"
-    },
-    {
-     "a": "Pulse oximetry",
-     "b": "Detects hypoxaemia in PE; a SpO2 <90% is concerning"
-    },
-    {
-     "a": "CBC",
-     "b": "Leucocytosis may suggest infection; anaemia can worsen hypoxaemia"
+     "b": "Detects right ventricular dilation indicating massive PE"
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Early recognition of life‑threatening PE and chronic complications is vital.",
+   "h": "Management, step by step",
+   "p": "Treat thromboembolism with anticoagulation, supportive care, and consider advanced therapies for high-risk cases.",
    "b": [
-    "Hypotension, shock, cardiac arrest – massive PE"
+    "Transition to oral warfarin once stable; target INR 2-3",
+    "If contraindicated, use IVC filter placement",
+    "Reassess with repeat Doppler or CT angiography after 3-6 months"
    ],
    "t": [
     {
-     "a": "Right‑heart strain on ECG",
-     "b": "Suggests significant PE; warrants urgent anticoagulation"
-    },
-    {
-     "a": "Elevated troponin",
-     "b": "Indicates myocardial strain; increases mortality risk"
+     "a": "INR monitoring",
+     "b": "Maintain 2-3 for warfarin therapy; adjust dose based on clotting time"
     }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the underlying cause, provide supportive care and start anticoagulation promptly.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Anticoagulants stop clot extension and allow natural fibrinolysis to dissolve the thrombus. In low-resource settings, choice depends on availability, renal function, bleeding risk and ability to monitor.",
    "b": [
-    "Early mobilisation and compression stockings",
-    "Low‑molecular‑weight heparin (enoxaparin) or unfractionated heparin if renal failure",
-    "Switch to warfarin or DOAC once stable",
-    "Avoid antiplatelet drugs alone – they do not prevent VTE"
+    "Unfractionated heparin binds antithrombin III to inhibit thrombin and factor Xa; given parenterally, short half-life, reversed by protamine sulfate; monitor with aPTT or anti-Xa where available.",
+    "Low-molecular-weight heparin inhibits factor Xa more than thrombin; subcutaneous once or twice daily, renal elimination, longer half-life than unfractionated heparin; monitor anti-Xa or renal function where possible.",
+    "Warfarin inhibits vitamin K epoxide reductase, reducing factors II, VII, IX and X; oral, slow onset and offset, highly protein-bound, metabolised by liver; monitor INR.",
+    "Direct oral anticoagulants directly inhibit factor Xa or thrombin; oral, predictable pharmacokinetics, renal or mixed elimination, no routine monitoring; avoid in severe renal impairment or mechanical heart valves.",
+    "Major adverse effect is bleeding; heparin can cause heparin-induced thrombocytopenia with thrombosis; warfarin interacts with many foods and medicines and needs consistent dietary vitamin K.",
+    "Contraindications include active major bleeding, recent intracranial or spinal surgery, severe thrombocytopenia and known hypersensitivity."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Long‑term anticoagulation depends on recurrence risk; educate on mobility and hydration.",
+   "h": "Complications and red flags",
+   "p": "The main danger is pulmonary embolism from a dislodged deep vein clot; bleeding is the main treatment hazard. Early recognition of deterioration determines survival.",
    "b": [
-    "Continue anticoagulation 3–6 months for provoked DVT",
-    "Longer if unprovoked or high risk (e.g., cancer, thrombophilia)"
+    "Pulmonary embolism: sudden dyspnoea, pleuritic chest pain, tachycardia, haemoptysis, hypotension or collapse; treat as an emergency.",
+    "Post-thrombotic syndrome: chronic leg pain, swelling, pigmentation and ulceration after recurrent or inadequately treated DVT.",
+    "Chronic thromboembolic pulmonary hypertension: progressive exertional dyspnoea and right heart failure months after emboli.",
+    "Major bleeding: intracranial haemorrhage, gastrointestinal bleeding, retroperitoneal bleeding or falling haemoglobin with shock.",
+    "Heparin-induced thrombocytopenia: falling platelets with new thrombosis; stop all heparin and use a non-heparin anticoagulant.",
+    "Red flags: coughing blood, fainting, chest pain, leg swelling with warmth and tenderness, or bleeding that will not stop."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic DVT or PE.",
+   "h": "Special groups",
+   "p": "Physiological and disease-related changes alter clotting, bleeding risk and drug handling. Individualise prevention and treatment in these groups.",
    "b": [
-    "Cellulitis – painful, red, swollen leg but usually unilateral and without calf tenderness",
-    "Pneumonia – cough, fever, chest pain but normal leg exam",
-    "Pulmonary embolism vs. acute coronary syndrome – both cause chest pain but ECG and troponin differ"
+    "Pregnancy: physiological hypercoagulability raises VTE risk, especially after caesarean or with immobility; use heparin, not warfarin, because warfarin crosses the placenta.",
+    "Breastfeeding: heparin and low-molecular-weight heparin are compatible; avoid warfarin unless clearly indicated and monitored.",
+    "Newborns and children: immature clotting factors and weight-based dosing require specialist input; central lines and immobility are key risks.",
+    "Older people: reduced renal clearance, frailty, falls and polypharmacy increase bleeding and recurrence risk.",
+    "Kidney disease: low-molecular-weight heparin accumulates; use unfractionated heparin or dose-adjust and monitor anti-Xa where available.",
+    "Liver disease: reduced clotting factor synthesis complicates anticoagulation; warfarin and direct oral anticoagulants need specialist advice; HIV and antiretrovirals may interact with warfarin and direct oral anticoagulants."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Some tests may be falsely normal or abnormal in low‑resource settings.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most fatal pulmonary emboli occur before DVT is diagnosed, so prevention and early treatment save lives. Long-term follow-up reduces recurrence and post-thrombotic complications.",
    "b": [
-    "D-dimer can be elevated in malaria, TB, HIV – reduces specificity"
-   ],
-   "t": [
-    {
-     "a": "D-dimer",
-     "b": "A normal result rules out VTE; an elevated result needs clinical correlation"
-    }
+    "Primary prevention: early mobilisation after surgery or illness, adequate hydration, leg exercises and avoidance of prolonged immobility.",
+    "Mechanical prevention: graduated compression stockings or intermittent pneumatic compression when anticoagulation is contraindicated.",
+    "Secondary prevention: therapeutic anticoagulation for at least three months after provoked VTE and longer for unprovoked or recurrent events.",
+    "Tertiary prevention: compression stockings, leg elevation, exercise and prompt treatment of recurrent symptoms to limit post-thrombotic syndrome.",
+    "Follow-up: clinical review for bleeding, leg symptoms and breathlessness; INR monitoring for warfarin; assess need for extended anticoagulation.",
+    "Prognosis: untreated proximal DVT has a high risk of pulmonary embolism; early anticoagulation reduces death and recurrence, while delayed treatment raises mortality."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden severe shortness of breath with chest pain and haemoptysis",
-  "Hypotension or shock",
-  "Unexplained calf swelling with pain after prolonged immobility"
+  "Sudden shortness of breath",
+  "Chest pain that worsens on breathing",
+  "Coughing up blood",
+  "Rapid heartbeat",
+  "Fainting or collapse",
+  "One leg becoming swollen, painful, warm or tender"
  ],
  "faq": [
   {
-   "q": "Why is D-dimer not useful in malaria patients?",
-   "a": "Malaria causes a pro‑inflammatory state that raises D‑dimer, giving false positives."
+   "q": "What is venous thromboembolism?",
+   "a": "A blood clot in a deep vein, usually in the leg, that can travel to the lungs and block a pulmonary artery."
   },
   {
-   "q": "Can I use aspirin for VTE prevention?",
-   "a": "No – aspirin is antiplatelet, not anticoagulant; it does not prevent venous clots."
+   "q": "What are the main warning signs of a pulmonary embolism?",
+   "a": "Sudden breathlessness, sharp chest pain when breathing in, fast heartbeat, coughing blood, or sudden collapse."
   },
   {
-   "q": "What if I cannot get a CT angiogram?",
-   "a": "Use a portable chest X‑ray and clinical probability; start anticoagulation if PE is likely."
+   "q": "How is a deep vein thrombosis suspected?",
+   "a": "By a painful, swollen, warm, tender calf or thigh, often after immobility, surgery or illness."
   }
  ],
  "exam": [
-  "A 65‑year‑old woman with sudden dyspnoea and chest pain – what is the first step? — Check SpO2, ECG, start anticoagulation if PE suspected; do not wait for CT if unstable.",
-  "A 30‑year‑old man with calf pain after a long flight – what is the most likely diagnosis? — DVT; use Wells score and compression ultrasound.",
-  "A patient on warfarin develops a sudden haemoptysis – what is the next move? — Stop warfarin, give vitamin K, check INR; consider reversal if >10.",
-  "A 45‑year‑old HIV patient with fever and leg swelling – what complication should you consider? — DVT; malaria can raise D‑dimer, so use ultrasound.",
-  "Why is low‑molecular‑weight heparin preferred over unfractionated heparin in most VTE cases? — LMWH has predictable pharmacokinetics, no need for aPTT monitoring, lower HIT risk.",
-  "A patient with nephrotic syndrome has a sudden drop in urine output and leg swelling – what is the likely cause? — Pulmonary embolism; nephrotic syndrome causes loss of antithrombin III, increasing clot risk.",
-  "What is the main difference between a pulmonary embolism and a pulmonary infarction? — PE is the clot; infarction is tissue death from blocked blood flow; infarction may show pleuritic pain but not haemoptysis."
+  "What is Virchow's triad? — Stasis, endothelial injury and hypercoagulability",
+  "Which patients are at highest risk in hospital? — Those having major surgery, with cancer, immobilised, dehydrated, obese or receiving oestrogens",
+  "What are the typical signs of deep vein thrombosis? — Calf tenderness, swelling, warmth, pain on movement and sometimes low-grade fever",
+  "What are the typical signs of pulmonary embolism? — Sudden dyspnoea, pleuritic chest pain, tachycardia, haemoptysis and collapse",
+  "Which bedside test is first for suspected deep vein thrombosis? — Doppler duplex ultrasound of the leg veins",
+  "Which scan is used to confirm pulmonary embolism? — CT pulmonary angiography",
+  "Why is D-dimer not used alone to diagnose? — It is raised in many conditions and lacks specificity",
+  "How is venous thromboembolism prevented in hospital? — Early mobilisation, hydration, compression stockings, intermittent pneumatic compression and anticoagulation when appropriate",
+  "Why is early treatment important? — Most fatal pulmonary emboli occur before deep vein thrombosis is diagnosed",
+  "What should be avoided in a patient with suspected pulmonary embolism and unstable blood pressure? — Delay in seeking urgent senior help and thrombolysis decisions without specialist input"
+ ],
+ "mcqs": [
+  {
+   "q": "A patient after major abdominal surgery develops unilateral calf swelling, tenderness and warmth. Which component of Virchow's triad best explains blood pooling in the deep calf veins during prolonged immobility?",
+   "o": [
+    "Endothelial injury",
+    "Hypercoagulability",
+    "Stasis",
+    "Fibrinolysis",
+    "Platelet activation"
+   ],
+   "a": 2,
+   "e": "Stasis describes reduced venous flow and pooling in dependent veins during immobility. Hypercoagulability and endothelial injury are separate triad components; fibrinolysis and platelet activation are not part of Virchow's triad."
+  },
+  {
+   "q": "A patient with suspected deep vein thrombosis has a negative D-dimer and low pre-test probability. What is the most appropriate next step?",
+   "o": [
+    "Start anticoagulation",
+    "Request CT pulmonary angiography",
+    "Request Doppler ultrasound",
+    "No further testing for DVT",
+    "Perform venography"
+   ],
+   "a": 3,
+   "e": "A negative D-dimer in a low-probability patient makes DVT unlikely, so no further DVT testing is needed. Anticoagulation and imaging are not indicated without objective evidence."
+  },
+  {
+   "q": "Which investigation is the preferred initial test for suspected deep vein thrombosis of the leg?",
+   "o": [
+    "Chest X-ray",
+    "D-dimer alone",
+    "Doppler duplex ultrasound",
+    "Venography",
+    "CT pulmonary angiography"
+   ],
+   "a": 2,
+   "e": "Doppler duplex ultrasound is non-invasive and is the standard first-line test for leg DVT. Venography is invasive and rarely first-line; CT pulmonary angiography assesses pulmonary embolism, not leg veins."
+  },
+  {
+   "q": "A patient with acute pulmonary embolism is most likely to present with which combination?",
+   "o": [
+    "Gradual leg swelling over weeks",
+    "Sudden dyspnoea, pleuritic chest pain and tachycardia",
+    "Chronic cough and weight gain",
+    "Painless jaundice and pruritus",
+    "Isolated unilateral leg warmth without respiratory symptoms"
+   ],
+   "a": 1,
+   "e": "Pulmonary embolism classically causes sudden dyspnoea, pleuritic chest pain and tachycardia. Gradual leg swelling suggests DVT; chronic cough and jaundice are unrelated."
+  },
+  {
+   "q": "Which finding supports a diagnosis of deep vein thrombosis rather than a simple muscle strain?",
+   "o": [
+    "Pain only during active muscle contraction",
+    "Unilateral calf swelling with tenderness and warmth",
+    "Bilateral symmetrical ankle swelling",
+    "Pain relieved completely by rest",
+    "Bruising without swelling"
+   ],
+   "a": 1,
+   "e": "Unilateral calf swelling, tenderness and warmth are typical of DVT. Muscle strain pain is usually activity-related and lacks persistent swelling and warmth."
+  },
+  {
+   "q": "A patient has a high clinical probability of pulmonary embolism but a negative D-dimer. What should be done next?",
+   "o": [
+    "Discharge without further testing",
+    "Start anticoagulation empirically",
+    "Proceed to CT pulmonary angiography",
+    "Repeat D-dimer only",
+    "Treat with antibiotics"
+   ],
+   "a": 2,
+   "e": "In high-probability patients, a negative D-dimer does not exclude pulmonary embolism; imaging with CT pulmonary angiography is required. Discharge or empirical treatment is unsafe."
+  },
+  {
+   "q": "A 62-year-old post-operative patient has unilateral calf swelling, tenderness and warmth. Which investigation is the first-line diagnostic test for suspected deep vein thrombosis?",
+   "o": [
+    "D-dimer",
+    "Venography",
+    "CT pulmonary angiography",
+    "Doppler duplex ultrasound",
+    "Ventilation-perfusion scan"
+   ],
+   "a": 3,
+   "e": "Doppler duplex ultrasound is the first-line test for suspected DVT. D-dimer is a rule-out test in low-probability cases, venography is invasive, CT pulmonary angiography diagnoses pulmonary embolism, and ventilation-perfusion scanning is for pulmonary embolism when CT is unavailable."
+  },
+  {
+   "q": "A patient with acute pulmonary embolism is haemodynamically unstable with systolic blood pressure below 90 mmHg. Which management is indicated?",
+   "o": [
+    "Anticoagulation alone",
+    "Systemic thrombolysis",
+    "Compression stockings",
+    "Oral anticoagulant only",
+    "Observation"
+   ],
+   "a": 1,
+   "e": "Systemic thrombolysis is indicated for haemodynamically unstable pulmonary embolism. Anticoagulation alone is for stable patients, compression stockings are for DVT prevention, oral anticoagulants require bridging, and observation is inappropriate in shock."
+  },
+  {
+   "q": "Which complication of deep vein thrombosis may present months later with chronic leg swelling, pigmentation and ulceration?",
+   "o": [
+    "Pulmonary embolism",
+    "Post-thrombotic syndrome",
+    "Heparin-induced thrombocytopenia",
+    "Warfarin necrosis",
+    "Superficial thrombophlebitis"
+   ],
+   "a": 1,
+   "e": "Post-thrombotic syndrome results from venous valve damage after DVT and causes chronic swelling, pigmentation and ulceration. Pulmonary embolism is acute, heparin-induced thrombocytopenia is drug-related, warfarin necrosis is rare and early, and superficial thrombophlebitis affects superficial veins."
+  },
+  {
+   "q": "A pregnant woman at 28 weeks has suspected DVT. Which anticoagulant class is preferred?",
+   "o": [
+    "Warfarin",
+    "Low-molecular-weight heparin",
+    "Unfractionated heparin only",
+    "Direct oral anticoagulant",
+    "Aspirin"
+   ],
+   "a": 1,
+   "e": "Low-molecular-weight heparin is preferred in pregnancy because it does not cross the placenta. Warfarin is teratogenic, direct oral anticoagulants are not recommended, aspirin is not treatment for DVT, and unfractionated heparin is reserved for specific situations."
+  },
+  {
+   "q": "A patient with cancer and proximal DVT is started on anticoagulation. Which agent is preferred for the first three to six months?",
+   "o": [
+    "Warfarin",
+    "Low-molecular-weight heparin",
+    "Aspirin",
+    "Direct oral anticoagulant only",
+    "Unfractionated heparin indefinitely"
+   ],
+   "a": 1,
+   "e": "Low-molecular-weight heparin is preferred for cancer-associated thrombosis for the first three to six months. Warfarin has more interactions and instability, aspirin is not treatment, direct oral anticoagulants are not universally preferred, and indefinite unfractionated heparin is impractical."
+  },
+  {
+   "q": "Which finding in a patient with suspected pulmonary embolism suggests massive pulmonary embolism rather than a small peripheral embolus?",
+   "o": [
+    "Pleuritic chest pain",
+    "Haemoptysis",
+    "Syncope with hypotension",
+    "Mild tachycardia",
+    "Low-grade fever"
+   ],
+   "a": 2,
+   "e": "Syncope with hypotension indicates right ventricular failure and massive pulmonary embolism. Pleuritic pain and haemoptysis occur with smaller emboli, mild tachycardia is non-specific, and low-grade fever is not a severity marker."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the key clinical features that raise suspicion of deep vein thrombosis in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Calf tenderness, swelling, pain on movement, warmth, and low‑grade fever. These signs should prompt urgent investigation for DVT."
+  },
+  {
+   "q": "Which imaging modality is the first line for diagnosing pulmonary embolism when CT angiography is unavailable?",
+   "marks": 5,
+   "answer": "A bedside transthoracic echocardiogram can detect right ventricular strain and McConnell sign, supporting a diagnosis of pulmonary embolism when CT is not available."
+  },
+  {
+   "q": "Name the two main pharmacologic strategies for thromboprophylaxis in postoperative patients in East African hospitals.",
+   "marks": 5,
+   "answer": "Early mobilisation and mechanical compression (compression stockings or intermittent pneumatic compression). Pharmacologic options include low‑molecular‑weight heparin or low‑dose unfractionated heparin."
+  },
+  {
+   "q": "Describe the pathophysiological basis of Virchow's triad in the context of venous thromboembolism.",
+   "marks": 5,
+   "answer": "Stasis (e.g., prolonged immobility), endothelial injury (surgery, trauma), and hypercoagulability (cancer, obesity, dehydration) combine to promote clot formation."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Explain the clinical approach to a patient with suspected venous thromboembolism, covering causes, mechanism, features, investigations, management, and complications.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)**: Prolonged immobility, surgery, cancer, obesity, dehydration, hormonal therapy, and inherited thrombophilias. These factors create stasis, endothelial injury, and a hypercoagulable state. **Mechanism (5 marks)**: Virchow's triad leads to platelet aggregation, fibrin deposition, and clot propagation. **Clinical features (5 marks)**: DVT presents with calf tenderness, swelling, warmth, and low‑grade fever; pulmonary embolism with sudden dyspnoea, pleuritic chest pain, tachycardia, haemoptysis, and hypoxia. **Investigations (3 marks)**: Duplex ultrasound for DVT; bedside echocardiography for PE; D‑dimer if low pre‑test probability; venography or CT pulmonary angiography when available. **Management (3 marks)**: Early mobilisation, mechanical compression, anticoagulation with low‑molecular‑weight heparin or low‑dose unfractionated heparin, and monitoring for bleeding. **Complications (3 marks)**: Recurrent thromboembolism, post‑thrombotic syndrome, chronic thromboembolic pulmonary hypertension, and bleeding from anticoagulation. This structured approach ensures timely diagnosis and effective treatment in resource‑limited settings."
+  }
  ],
  "related": [
-  "Deep Vein Thrombosis",
-  "Pulmonary Embolism",
-  "Anticoagulation Therapy",
-  "Virchow’s Triad",
-  "Thrombophilia",
-  "Nephrotic Syndrome",
-  "Sickle Cell Disease",
-  "HIV‑Associated Coagulopathy"
+  "Deep vein thrombosis",
+  "Pulmonary embolism",
+  "Virchow's triad",
+  "D-dimer",
+  "Doppler ultrasound",
+  "CT pulmonary angiography",
+  "Heparin",
+  "Compression stockings"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-29",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

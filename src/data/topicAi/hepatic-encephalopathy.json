@@ -1,134 +1,456 @@
 {
  "medical": true,
+ "clinicalScope": "Hepatic encephalopathy in adults with liver disease or portosystemic shunting in East African hospitals",
+ "title": "Hepatic Encephalopathy",
  "subject": "Medicine",
- "summary": "Hepatic encephalopathy is a neuropsychiatric syndrome caused by severe liver dysfunction and portosystemic shunting, leading to ammonia‑mediated astrocyte swelling and cerebral edema. It presents with a spectrum from subtle confusion to coma, often triggered by precipitating factors such as infection, GI bleeding, or sedatives.",
+ "summary": "Hepatic encephalopathy means brain dysfunction caused by liver failure or blood bypassing the liver. Toxins such as ammonia reach the brain and disturb consciousness, behaviour and movement. It is usually reversible if the trigger is treated.",
  "aka": [
-  "hepatic encephalopathy",
-  "brain dysfunction in cirrhosis"
+  "Portosystemic encephalopathy",
+  "Hepatic coma",
+  "Liver-related brain dysfunction"
+ ],
+ "glance": [
+  {
+   "a": "Core problem",
+   "b": "Liver failure or shunting lets toxins reach the brain"
+  },
+  {
+   "a": "Classic sign",
+   "b": "Asterixis, a flapping tremor when the wrist is held out"
+  },
+  {
+   "a": "Key test",
+   "b": "Blood ammonia level and liver function tests"
+  },
+  {
+   "a": "First step",
+   "b": "Find and treat the trigger such as infection or gut bleeding"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "A metabolic encephalopathy due to liver failure and portosystemic shunting. Diagnosis is clinical, supported by elevated serum ammonia and exclusion of other causes.",
+   "h": "Definition and classification",
+   "p": "Hepatic encephalopathy is a reversible spectrum of neuropsychiatric dysfunction caused by liver insufficiency or portosystemic shunting. It ranges from subtle changes to coma.",
    "b": [
-    "Clinical features: confusion, asterixis, altered consciousness"
-   ],
+    "Covert encephalopathy has mild confusion with normal daily function.",
+    "Overt encephalopathy shows clear confusion, drowsiness or coma.",
+    "Type A follows acute liver failure.",
+    "Type B follows portosystemic shunting without primary liver failure.",
+    "Type C follows cirrhosis with portal hypertension.",
+    "Minimal encephalopathy is detected only by psychometric testing."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "It occurs in people with cirrhosis, acute liver failure or large portosystemic shunts. It is common where viral hepatitis and limited critical care increase liver disease burden.",
+   "b": [
+    "Most patients have cirrhosis or a large portosystemic shunt.",
+    "It is frequent after upper gastrointestinal bleeding.",
+    "It is common in settings with high hepatitis B and C burden.",
+    "Kenya and East Africa see many cases from viral hepatitis and alcohol.",
+    "Limited intensive care raises the risk of progression to coma.",
+    "Exact regional incidence figures are not reliably available."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The underlying problem is severe hepatocellular dysfunction or portosystemic shunting. Specific events can precipitate an episode.",
+   "b": [
+    "Cirrhosis from hepatitis B, hepatitis C or alcohol is the main cause.",
+    "Acute liver failure can cause encephalopathy without cirrhosis.",
+    "A transjugular intrahepatic portosystemic shunt allows blood to bypass the liver.",
+    "Gut bleeding increases nitrogen load from digested blood.",
+    "Constipation lets gut bacteria produce more ammonia.",
+    "Sedatives, opioids, dehydration, low potassium and infection can trigger episodes."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "Liver failure or shunting lets gut-derived toxins, especially ammonia, enter the systemic circulation and reach the brain. Astrocyte swelling and altered neurotransmission then cause cerebral dysfunction.",
+   "b": [
+    "Ammonia is produced by gut bacteria from protein and urea.",
+    "The failing liver cannot convert ammonia to urea efficiently.",
+    "Portal shunting lets ammonia bypass the liver and reach the brain.",
+    "Ammonia enters astrocytes and is converted to glutamine.",
+    "Glutamine causes osmotic stress and astrocyte swelling.",
+    "Brain swelling and neurotransmitter changes cause confusion and coma."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Hepatic encephalopathy is a reversible brain disorder caused by liver failure or portosystemic shunting. Toxins, especially ammonia, bypass the liver and injure brain cells.",
+   "b": [
+    "Liver: shrunken, nodular surface in cirrhosis; acute failure may show yellow, swollen liver.",
+    "Brain: cerebral edema with swollen astrocytes, especially in cortex and basal ganglia.",
+    "Microscopy: Alzheimer type II astrocytes have enlarged pale nuclei and scant cytoplasm.",
+    "Portosystemic shunts let gut-derived ammonia reach systemic circulation without hepatic clearance.",
+    "Organs affected: liver, brain, gut, and portal circulation.",
+    "Reversible neuropsychiatric and neuromuscular dysfunction from metabolic and inflammatory injury."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Patients show a spectrum from subtle personality change to deep coma. The classic motor sign is a flapping tremor when the wrists are held extended.",
+   "b": [
+    "Sleep reversal: awake at night, drowsy during the day.",
+    "Poor concentration, confusion, disorientation, and personality change.",
+    "Asterixis: brief loss of posture causing a flapping movement of outstretched hands.",
+    "Slurred speech, impaired handwriting, and asterixis may be the earliest clues.",
+    "Grades range from mild confusion to stupor and coma.",
+    "Precipitants include infection, gut bleeding, constipation, dehydration, low potassium, sedatives, and alcohol."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about liver disease, alcohol, sedatives, recent illness, bleeding, constipation, and diet. Look for chronic liver disease signs and test for asterixis.",
+   "b": [
+    "History: cirrhosis, jaundice, ascites, haematemesis, melena, sedative use, and constipation.",
+    "Examination: jaundice, spider naevi, parotid enlargement, gynaecomastia, testicular atrophy, and ascites.",
+    "Asterixis test: hold wrists extended and dorsiflexed; a flapping drop indicates encephalopathy.",
+    "Assess orientation, speech, concentration, and level of consciousness using a grading scale.",
+    "Check for infection, dehydration, electrolyte disturbance, and gastrointestinal blood loss.",
+    "Distinguish from hypoglycaemia, meningitis, stroke, alcohol withdrawal, and drug overdose."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "No single test confirms hepatic encephalopathy; diagnosis is clinical and supported by excluding other causes. Ammonia supports but does not prove the diagnosis.",
    "t": [
     {
-     "a": "Serum ammonia",
-     "b": "Elevated (> 80 µmol/L) supports the diagnosis but is not specific; normal levels do not exclude encephalopathy."
+     "a": "Blood ammonia",
+     "b": "Raised ammonia supports the diagnosis but normal levels do not exclude it; correlate with clinical grade."
     },
     {
      "a": "Liver function tests",
-     "b": "Markedly abnormal values indicate advanced liver dysfunction."
+     "b": "Deranged bilirubin, INR, albumin, and transaminases indicate hepatocellular dysfunction or failure."
     },
     {
-     "a": "CT/MRI brain",
-     "b": "Normal imaging supports metabolic cause; abnormal findings require alternative diagnosis."
+     "a": "Blood glucose",
+     "b": "Low glucose can mimic encephalopathy and must be excluded in altered consciousness."
+    },
+    {
+     "a": "Electrolytes and renal function",
+     "b": "Low potassium, sodium disturbance, or renal impairment are common precipitants to correct."
+    },
+    {
+     "a": "Blood cultures and infection screen",
+     "b": "Identifies sepsis, a frequent trigger of encephalopathy in cirrhosis."
+    },
+    {
+     "a": "Abdominal ultrasound",
+     "b": "Shows cirrhosis, ascites, portal vein flow, and excludes biliary obstruction or masses."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Hepatic encephalopathy means reversible brain dysfunction from liver failure or portosystemic shunting, with toxins such as ammonia reaching the brain. It must be distinguished from other causes of altered consciousness common in low-resource hospitals.",
+   "b": [
+    "Hypoglycaemia: check bedside glucose because low sugar causes confusion and coma.",
+    "Uraemic encephalopathy: kidney failure gives confusion, asterixis and seizures.",
+    "Meningitis or cerebral malaria: fever, neck stiffness or malaria exposure suggest infection.",
+    "Alcohol withdrawal: tremor, agitation and hallucinations after stopping alcohol.",
+    "Intracranial bleed or stroke: focal neurology or head trauma points to structural cause.",
+    "Sepsis: infection can precipitate encephalopathy and must be treated urgently."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "The West Haven criteria classify encephalopathy from Grade 0 (minimal) to Grade 4 (coma).",
+   "p": "The West Haven scale grades encephalopathy from no signs to coma using mental status and asterixis. Higher grades predict worse outcome and guide escalation.",
    "b": [
-    "Grade 0: no obvious change; Grade 1: trivial lack of awareness; Grade 2: lethargy, disorientation; Grade 3: somnolence, agitation; Grade 4: coma"
+    "Grade 0: no detectable changes on standard examination.",
+    "Grade 1: mild confusion, euphoria or anxiety, slowed thinking, mild asterixis.",
+    "Grade 2: lethargy, disorientation, inappropriate behaviour, clear asterixis.",
+    "Grade 3: somnolence but arousable, marked confusion, gross asterixis.",
+    "Grade 4: coma, unresponsive to verbal or painful stimuli.",
+    "Grade 3-4 needs airway protection and intensive monitoring where available."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "The primary driver is hyperammonemia from impaired hepatic detoxification and portosystemic shunting. Precipitating factors often occur in low‑resource settings.",
+   "h": "Management, step by step",
+   "p": "Treat the trigger, lower gut ammonia production and absorption, and support the patient while the liver recovers. Avoid sedatives and opioids.",
    "b": [
-    "Infections (sepsis, urinary tract infection, pneumonia)",
-    "GI bleeding (variceal hemorrhage)",
-    "Electrolyte disturbances (hyponatremia, hypoglycemia)",
-    "Sedatives or opioids",
-    "Malnutrition",
-    "Alcohol binge"
+    "Check and treat infection, gastrointestinal bleeding, constipation, dehydration and electrolyte disturbance.",
+    "Stop sedatives, alcohol and opioids that worsen brain dysfunction.",
+    "Give lactulose to soften stools and produce two to three soft motions daily.",
+    "Add rifaximin if symptoms persist despite lactulose.",
+    "Correct low potassium and avoid hypovolaemia.",
+    "Monitor consciousness, asterixis and ammonia trend; escalate for grade 3-4."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Symptoms evolve from subtle cognitive changes to overt coma, often accompanied by asterixis and asterixis‑related tremor.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Lactulose and rifaximin are the main drugs; neither reverses liver failure alone. Both act mainly in the gut to reduce ammonia absorption.",
    "b": [
-    "Confusion, disorientation, impaired attention",
-    "Asterixis (flapping tremor)",
-    "Somnolence or agitation",
-    "Coma (Grade 4)"
+    "Lactulose: osmotic laxose, poorly absorbed, fermented by colonic bacteria to acid, traps ammonia as ammonium, excreted in stool.",
+    "Rifaximin: poorly absorbed rifamycin antibiotic, reduces ammonia-producing gut bacteria, minimal systemic exposure.",
+    "Lactulose adverse effects: abdominal cramps, bloating, diarrhoea, electrolyte disturbance.",
+    "Rifaximin adverse effects: nausea, abdominal pain, rare Clostridioides difficile colitis.",
+    "Lactulose contraindicated in galactosaemia and bowel obstruction; rifaximin avoided in rifamycin hypersensitivity.",
+    "Monitor stool frequency, consciousness, electrolytes and renal function."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Tests confirm liver dysfunction, rule out other causes, and guide treatment.",
-   "t": [
-    {
-     "a": "Serum ammonia",
-     "b": "Supports diagnosis; normal does not exclude."
-    },
-    {
-     "a": "CBC, electrolytes, glucose",
-     "b": "Abnormalities point to precipitating factors."
-    },
-    {
-     "a": "Coagulation profile",
-     "b": "Indicates synthetic liver failure."
-    },
-    {
-     "a": "Liver imaging (US or CT)",
-     "b": "Confirms underlying liver disease."
-    },
-    {
-     "a": "Lumbar puncture (if infection suspected)",
-     "b": "Positive cultures change management."
-    }
+   "h": "Complications and red flags",
+   "p": "Hepatic encephalopathy is a reversible brain disturbance caused by liver failure or portosystemic shunting, most often from ammonia and other toxins reaching the brain. It can progress to coma and death if untreated.",
+   "b": [
+    "Deepening coma with loss of airway reflexes risks aspiration pneumonia and respiratory failure.",
+    "Persistent asterixis, marked confusion or stupor signals grade 3 or higher encephalopathy.",
+    "Gastrointestinal bleeding, sepsis, constipation, dehydration, low potassium, sedatives or alcohol can precipitate relapse.",
+    "Rising ammonia with worsening consciousness suggests acute liver failure rather than stable cirrhosis.",
+    "Seizures, focal neurology or fever suggest an alternative diagnosis such as meningitis or stroke."
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Certain features signal imminent deterioration or life‑threatening complications.",
+   "h": "Special groups",
+   "p": "Physiology and drug handling differ across ages and comorbidities, altering risk and management of encephalopathy.",
    "b": [
-    "Severe encephalopathy (Grade 3–4)",
-    "Rapid neurological decline",
-    "Uncontrolled GI bleeding",
-    "Severe hyponatremia (<125 mEq/L)",
-    "Hypoglycemia (<50 mg/dL)"
+    "Pregnancy: acute fatty liver of pregnancy or viral hepatitis can cause encephalopathy; avoid hepatotoxic drugs.",
+    "Breastfeeding: assess whether maternal sedatives or lactulose pass into milk and affect the infant.",
+    "Newborns and children: neonatal hepatitis or metabolic liver disease may present with poor feeding and altered consciousness.",
+    "Older people: baseline dementia or sedative use can mask early encephalopathy.",
+    "Kidney disease: hepatorenal syndrome worsens toxin retention and encephalopathy.",
+    "Liver disease: cirrhosis and prior TIPS shunt are the main risk factors.",
+    "HIV: opportunistic infections and antiretroviral toxicity can precipitate encephalopathy."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention targets precipitants and ammonia load; follow-up detects early recurrence before coma develops.",
+   "b": [
+    "Primary prevention: treat cirrhosis, avoid alcohol and sedatives, prevent constipation and dehydration.",
+    "Secondary prevention: non-absorbable disaccharide and rifaximin after a first episode to prevent recurrence.",
+    "Tertiary prevention: regular clinic review, medication adherence and early treatment of infection or bleeding.",
+    "Vaccination: hepatitis A and B vaccines protect against viral liver injury that can trigger encephalopathy.",
+    "Screening: check for asterixis, sleep reversal and confusion at every visit in known cirrhosis.",
+    "Public health: safe water, food hygiene and sterile injections reduce hepatitis transmission in low-resource settings."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe confusion or coma (Grade 3–4), uncontrolled bleeding, severe hyponatremia or hypoglycemia, sudden neurological decline"
+  "Sudden confusion or coma in a patient with liver disease",
+  "New inability to follow commands or stay awake",
+  "Seizures or focal neurological deficits"
  ],
  "faq": [
   {
-   "q": "Why does ammonia cause brain swelling?",
-   "a": "Ammonia is taken up by astrocytes, forming glutamine, which draws water into cells and causes cerebral edema."
+   "q": "What triggers hepatic encephalopathy in cirrhosis?",
+   "a": "Precipitants include infection, gastrointestinal bleeding, constipation, dehydration, electrolyte imbalances, sedatives, alcohol, and portosystemic shunts."
   },
   {
-   "q": "Can a normal ammonia level rule out encephalopathy?",
-   "a": "No; ammonia can be normal early or due to rapid clearance, so clinical assessment remains key."
+   "q": "What is asterixis and what does it indicate?",
+   "a": "Asterixis is a flapping tremor on wrist extension; it indicates impaired motor control from hepatic encephalopathy."
   },
   {
-   "q": "What is asterixis?",
-   "a": "A flapping tremor seen when the patient extends the wrist; it is a classic sign of hepatic encephalopathy."
+   "q": "Can hepatic encephalopathy be reversed?",
+   "a": "Yes, it is often reversible if the precipitant is identified and treated promptly."
   }
  ],
  "exam": [
-  "Explain the pathophysiology of hepatic encephalopathy and why lactulose is effective.",
-  "Describe the West Haven grading system and its clinical relevance.",
-  "Identify common precipitating factors in a low‑resource setting and outline initial management steps."
+  "What are the key features of hepatic encephalopathy? — Sleep reversal, confusion, drowsiness, and flapping tremor (asterixis).",
+  "How does hepatic encephalopathy differ from stroke in a patient with liver disease? — Encephalopathy has gradual onset, global symptoms, and reverses with treatment; stroke has sudden focal deficits.",
+  "Why are sedatives avoided in patients with suspected hepatic encephalopathy? — Sedatives depress the CNS and can precipitate or worsen encephalopathy.",
+  "What is the role of ammonia in the pathogenesis of hepatic encephalopathy? — Ammonia, a neurotoxin, bypasses the failing liver and contributes to cerebral dysfunction and astrocyte swelling.",
+  "How is hepatic encephalopathy graded clinically? — Using the West Haven grade: Grade 1 (mild confusion, tremor), Grade 2 (disorientation, lethargy), Grade 3 (stupor, incomprehensible speech), Grade 4 (coma).",
+  "What precipitating factors must be excluded or treated in a patient presenting with new confusion and liver disease? — Infection, GI bleeding, constipation, dehydration, electrolyte disturbances, and sedative use.",
+  "How does a TIPS shunt contribute to the development of hepatic encephalopathy? — A TIPS shunt shunts portal blood away from the liver, increasing the delivery of toxins like ammonia to the systemic circulation.",
+  "What laboratory finding supports the diagnosis of hepatic encephalopathy? — Elevated blood ammonia levels, although ammonia levels do not always correlate with symptom severity.",
+  "Why is constipation a common precipitant of hepatic encephalopathy? — Fecal retention increases bacterial production of ammonia in the gut, raising blood ammonia levels.",
+  "What non-hepatic conditions can mimic hepatic encephalopathy in a patient with liver disease? — Stroke, metabolic encephalopathies (e.g., hypoglycemia, uremia), and drug toxicity must be excluded."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with cirrhosis develops confusion, sleep reversal and a flapping tremor after a gastrointestinal bleed. Which mechanism best explains this neuropsychiatric syndrome?",
+   "o": [
+    "Direct bacterial invasion of the brain",
+    "Ammonia and other neurotoxins crossing the blood-brain barrier",
+    "Primary neuronal loss from chronic alcohol use",
+    "Vitamin B1 deficiency causing Wernicke encephalopathy",
+    "Hypertensive encephalopathy from renal failure"
+   ],
+   "a": 1,
+   "e": "Portal blood containing ammonia bypasses the failing liver and reaches the brain, causing reversible cerebral dysfunction. The other options describe different entities and do not fit the portosystemic mechanism."
+  },
+  {
+   "q": "Which clinical sign is described as a brief loss of posture when the arms are outstretched and the wrists are extended?",
+   "o": [
+    "Asterixis",
+    "Choreoathetosis",
+    "Cogwheel rigidity",
+    "Myoclonus",
+    "Tremor at rest"
+   ],
+   "a": 0,
+   "e": "This describes asterixis, also called flapping tremor, a classic feature of hepatic encephalopathy. The other options are different movement disorders not characteristic of this condition."
+  },
+  {
+   "q": "A patient with known cirrhosis has poor concentration, personality change and disorientation. Which investigation result best supports the diagnosis of hepatic encephalopathy?",
+   "o": [
+    "Elevated blood ammonia with compatible clinical features",
+    "Normal blood ammonia",
+    "Elevated blood glucose",
+    "Low serum sodium",
+    "Elevated white cell count"
+   ],
+   "a": 0,
+   "e": "Ammonia is the principal neurotoxin implicated, and elevation supports the diagnosis in the right clinical context. The other results are nonspecific and do not establish hepatic encephalopathy."
+  },
+  {
+   "q": "Which finding on liver histology is characteristic of chronic hepatic encephalopathy?",
+   "o": [
+    "Alzheimer type II astrocytes with enlarged nuclei and minimal cytoplasm",
+    "Caseating granulomas",
+    "Microvesicular steatosis",
+    "Bridging fibrosis",
+    "Nodular regeneration"
+   ],
+   "a": 0,
+   "e": "Alzheimer type II cells are astrocytes seen in the cerebral cortex, basal ganglia and subcortical grey matter in hepatic encephalopathy. The other options are features of different liver or brain pathologies."
+  },
+  {
+   "q": "A patient with cirrhosis and hepatic encephalopathy has constipation. Which factor category does constipation belong to?",
+   "o": [
+    "Precipitant of encephalopathy",
+    "Primary cause of liver failure",
+    "Definitive diagnostic criterion",
+    "Treatment for ascites",
+    "Sign of hepatocellular carcinoma"
+   ],
+   "a": 0,
+   "e": "Constipation is a recognised precipitant because retained gut contents increase ammonia absorption and production. It is not a diagnostic criterion, treatment for ascites, or sign of cancer."
+  },
+  {
+   "q": "Besides cirrhosis, in which two clinical settings can hepatic encephalopathy occur?",
+   "o": [
+    "Acute liver failure and after a TIPS shunt",
+    "Chronic kidney disease and diabetic ketoacidosis",
+    "Stroke and brain tumour",
+    "Hypertension and epilepsy",
+    "Pulmonary embolism and pneumonia"
+   ],
+   "a": 0,
+   "e": "The syndrome occurs with liver insufficiency or portosystemic shunting, including acute liver failure and after transjugular intrahepatic portosystemic shunt placement. The other options are unrelated settings."
+  },
+  {
+   "q": "A 58‑year‑old man with decompensated cirrhosis presents with confusion and a flapping tremor after a recent antibiotic course. Which first‑line therapy should be started?",
+   "o": [
+    "Lactulose",
+    "Rifaximin",
+    "Diazepam",
+    "Phenobarbital",
+    "Metronidazole"
+   ],
+   "a": 0,
+   "e": "Lactulose is the first‑line treatment for hepatic encephalopathy; it acidifies colonic contents and traps ammonia. Rifaximin is adjunctive, not first‑line. Diazepam, phenobarbital, and metronidazole are sedatives that worsen encephalopathy."
+  },
+  {
+   "q": "A patient with hepatic encephalopathy develops a sudden worsening of mental status. Which complication is most likely?",
+   "o": [
+    "Acute liver failure",
+    "Spontaneous bacterial peritonitis",
+    "Portal vein thrombosis",
+    "Hepatorenal syndrome",
+    "Hepatic encephalopathy relapse"
+   ],
+   "a": 1,
+   "e": "Spontaneous bacterial peritonitis is a common precipitant of encephalopathy exacerbation. Acute liver failure would present with coagulopathy and jaundice. Portal vein thrombosis and hepatorenal syndrome are less likely to cause acute neuropsychiatric decline. Relapse is a possibility but the vignette implies a new precipitant."
+  },
+  {
+   "q": "In a cirrhotic patient with grade II hepatic encephalopathy, which of the following is an appropriate non‑pharmacologic intervention?",
+   "o": [
+    "Early mobilization",
+    "Strict bed rest",
+    "High‑protein diet",
+    "Avoidance of all fluids",
+    "Immediate paracentesis"
+   ],
+   "a": 0,
+   "e": "Early mobilization reduces catabolism and ammonia production. Strict bed rest, high‑protein diet, and fluid restriction can worsen encephalopathy. Paracentesis is indicated for tense ascites, not directly for encephalopathy."
+  },
+  {
+   "q": "A 45‑year‑old woman with cirrhosis and a history of TIPS placement presents with confusion. Which factor most likely contributed to her encephalopathy?",
+   "o": [
+    "Increased portal pressure",
+    "Reduced hepatic blood flow",
+    "Shunting of portal blood through the TIPS",
+    "Portal vein thrombosis",
+    "Alcohol relapse"
+   ],
+   "a": 2,
+   "e": "A TIPS creates a portosystemic shunt, allowing portal blood to bypass the liver and raise ammonia levels, precipitating encephalopathy. The other options are less directly related to the shunt."
+  },
+  {
+   "q": "Which of the following laboratory findings is most characteristic of hepatic encephalopathy?",
+   "o": [
+    "Serum sodium 140 mmol/L",
+    "Serum ammonia 80 µmol/L",
+    "Serum bilirubin 1.5 mg/dL",
+    "Serum creatinine 1.0 mg/dL",
+    "Serum albumin 3.5 g/dL"
+   ],
+   "a": 1,
+   "e": "Elevated serum ammonia is the hallmark laboratory abnormality in hepatic encephalopathy. The other values are within normal limits or not specific to encephalopathy."
+  },
+  {
+   "q": "A 60‑year‑old man with cirrhosis and hepatic encephalopathy is admitted for a urinary tract infection. Which medication should be avoided to prevent worsening of his neurological status?",
+   "o": [
+    "Ceftriaxone",
+    "Metronidazole",
+    "Amoxicillin",
+    "Azithromycin",
+    "Gentamicin"
+   ],
+   "a": 1,
+   "e": "Metronidazole is a sedative that can precipitate or worsen hepatic encephalopathy. The other antibiotics are not known to have significant CNS depressant effects in this setting."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "List four precipitating factors for hepatic encephalopathy in a patient with cirrhosis.",
+   "marks": 5,
+   "answer": "Infection, gastrointestinal bleeding, constipation, and dehydration are common precipitants. Electrolyte imbalances (low potassium), sedatives, alcohol, and portosystemic shunts also trigger episodes."
+  },
+  {
+   "q": "Describe the mechanism by which ammonia contributes to the neurological features of hepatic encephalopathy.",
+   "marks": 5,
+   "answer": "Ammonia, a neurotoxin, bypasses the failing liver via portosystemic shunting. It crosses the blood-brain barrier, inducing astrocyte swelling (type II cells) and cerebral edema. This disrupts neurotransmission and energy metabolism, leading to confusion and coma."
+  },
+  {
+   "q": "Explain the significance of asterixis in the clinical examination of hepatic encephalopathy.",
+   "marks": 5,
+   "answer": "Asterixis, or flapping tremor, is demonstrated by the patient holding wrists extended and dorsiflexing fingers. It represents a lapse in postural tone due to impaired cortical function, characteristically seen in hepatic encephalopathy and uremia."
+  },
+  {
+   "q": "Outline the initial investigation and diagnostic approach for a patient presenting with confusion and known liver disease.",
+   "marks": 5,
+   "answer": "Blood ammonia level confirms the metabolic derailment. Liver function tests assess synthetic function. Electrolytes, renal function, and a full blood count identify precipitants. Neurological assessment grades severity. Imaging may exclude other causes."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the causes, mechanism, clinical features, investigations, and management of hepatic encephalopathy.",
+   "marks": 20,
+   "answer": "**Causes and Epidemiology** (5 marks) Hepatic encephalopathy occurs in patients with liver failure or portosystemic shunting. It is precipitated by factors that increase ammonia production or decrease its clearance, including gastrointestinal bleeding, infection, constipation, dehydration, electrolyte disturbances (hypokalemia), sedatives, alcohol, and portosystemic shunts. **Mechanism** (5 marks) The pathogenesis involves ammonia and proinflammatory cytokines. Ammonia, generated from protein metabolism in the gut, escapes hepatic detoxification via shunting. It crosses the blood-brain barrier, inducing astrocyte swelling (type II cells) and cerebral edema. This disrupts neurotransmission and energy metabolism, contributing to cognitive dysfunction. **Clinical Features** (5 marks) Features range from mild to severe. Early signs include subtle personality changes, poor concentration, and reversed sleep patterns. Progression features confusion, disorientation, and asterixis (flapping tremor). In severe cases, patients become stuporous or comatose. The tremor is elicited by asking the patient to dorsiflex the wrists and extend the fingers. **Investigations** (5 marks) Diagnosis is clinical but supported by laboratory findings. Blood ammonia levels are supportive but not always correlative with severity. Liver function tests, electrolytes (especially potassium), renal function, and a full blood count identify precipitants. Neuroimaging excludes structural brain pathology. EEG may show characteristic slowing. **Management** (5 marks) Management targets the precipitant and reduces blood ammonia. Lactulose is the first-line agent; it acidifies the colon, trapping ammonia for fecal excretion. Rifaximin, a non-absorbable antibiotic, is often added. Precipitants such as constipation, infection, or electrolyte imbalances must be aggressively treated. In refractory cases, dialysis or charcoal hemoperfusion may be considered."
+  }
  ],
  "related": [
   "Cirrhosis",
-  "Portal hypertension",
-  "Variceal bleeding",
-  "Liver failure",
-  "Sepsis",
-  "Alcoholic liver disease",
-  "Hypoglycemia",
-  "Hyponatremia"
+  "Ascites",
+  "Gastrointestinal bleeding",
+  "TIPS shunt",
+  "Renal failure in cirrhosis",
+  "Electrolyte imbalances"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

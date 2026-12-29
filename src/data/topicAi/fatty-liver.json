@@ -1,196 +1,515 @@
 {
  "medical": true,
+ "clinicalScope": "Fatty liver disease in adults in East African low-resource hospitals.",
  "title": "Fatty Liver Disease",
  "subject": "Medicine",
- "summary": "Fatty liver disease, or hepatic steatosis, is the accumulation of excess fat in liver cells. It can range from simple steatosis to severe inflammation and fibrosis. Early recognition and management are crucial to prevent progression to cirrhosis and liver failure.",
+ "summary": "Fatty liver means too much fat builds up inside liver cells. It can be simple fat storage or inflamed steatohepatitis, which may progress to fibrosis and cirrhosis.",
  "aka": [
   "Hepatic steatosis",
-  "NAFLD",
-  "NASH",
-  "Alcoholic fatty liver disease",
-  "AFLD"
+  "Non-alcoholic fatty liver disease",
+  "Non-alcoholic steatohepatitis"
+ ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Obesity, diabetes, alcohol, or metabolic syndrome."
+  },
+  {
+   "a": "Key test",
+   "b": "Ultrasound shows bright liver; ALT and AST are modestly raised."
+  },
+  {
+   "a": "Pattern",
+   "b": "Simple steatosis is reversible; steatohepatitis can scar the liver."
+  },
+  {
+   "a": "Care",
+   "b": "Weight loss, control diabetes, stop alcohol, treat metabolic risks."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Fatty liver disease is defined by the presence of steatosis (fat accumulation) in more than 5% of hepatocytes. It is broadly categorised into alcoholic fatty liver disease (AFLD) and non-alcoholic fatty liver disease (NAFLD). Diagnosis often involves imaging and exclusion of other liver diseases.",
+   "h": "Definition and classification",
+   "p": "Fatty liver is excess triglyceride within hepatocytes. It ranges from simple steatosis to steatohepatitis with inflammation and possible fibrosis.",
    "b": [
-    "AFLD: Caused by significant alcohol consumption.",
-    "NAFLD: Occurs in individuals with minimal or no alcohol intake, often associated with metabolic risk factors.",
-    "NASH (Non-alcoholic steatohepatitis): A more severe form of NAFLD with inflammation and liver cell damage, carrying a higher risk of progression to cirrhosis."
+    "Simple steatosis is fat in hepatocytes without significant inflammation or fibrosis.",
+    "Steatohepatitis adds hepatocyte injury, inflammation and possible ballooning cells.",
+    "Alcoholic fatty liver results from heavy alcohol intake.",
+    "Non-alcoholic fatty liver disease occurs without significant alcohol use.",
+    "Non-alcoholic steatohepatitis is the inflamed form that may progress to cirrhosis.",
+    "NAFLD is part of metabolic syndrome and strongly linked to insulin resistance."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "The severity of fatty liver disease is assessed by the degree of steatosis, inflammation, and fibrosis. This staging helps predict prognosis and guide management.",
+   "h": "Epidemiology",
+   "p": "Fatty liver is common worldwide and increasingly seen in East African adults with obesity and diabetes.",
    "b": [
-    "Simple steatosis: Fat accumulation without significant inflammation or liver cell damage.",
-    "Steatohepatitis: Fat accumulation with inflammation and hepatocyte injury (e.g., ballooning degeneration).",
-    "Fibrosis: Scarring of the liver, which can progress to cirrhosis.",
-    "Cirrhosis: Advanced scarring leading to impaired liver function and portal hypertension."
+    "It affects adults more than children and is common in obesity and type 2 diabetes.",
+    "Urban populations in Kenya show rising rates with changing diets and sedentary life.",
+    "Alcohol-related disease is common where heavy drinking is prevalent.",
+    "HIV and hepatitis C can coexist and worsen liver fat accumulation.",
+    "Exact prevalence figures for Kenya are not reliably available.",
+    "Low-resource settings often detect it late because ultrasound access is limited."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "Understanding the causes is key to targeted management. Metabolic syndrome is the most common driver of NAFLD, while alcohol is the primary cause of AFLD.",
+   "h": "Aetiology and risk factors",
+   "p": "Major drivers are excess energy intake, insulin resistance, alcohol and certain drugs or infections.",
    "b": [
-    "Metabolic syndrome: Obesity, type 2 diabetes mellitus, dyslipidaemia (high triglycerides, low HDL), hypertension (most common cause of NAFLD).",
-    "Alcohol abuse: Direct hepatotoxicity leading to AFLD.",
-    "Hepatitis C: Can be associated with hepatic steatosis.",
-    "Certain medications: Amiodarone, methotrexate, tamoxifen, corticosteroids.",
-    "Rapid weight loss or starvation: Can paradoxically induce fatty liver.",
-    "HIV: Antiretroviral therapy (especially older regimens) can contribute to lipodystrophy and fatty liver.",
-    "Malnutrition: Kwashiorkor can cause fatty liver.",
-    "Genetic factors: Specific gene polymorphisms (e.g., PNPLA3) increase susceptibility."
+    "Central obesity increases delivery of free fatty acids to the liver.",
+    "Type 2 diabetes and insulin resistance promote hepatic fat storage.",
+    "Regular heavy alcohol intake directly injures hepatocytes.",
+    "Rapid weight loss or severe malnutrition can cause fatty liver.",
+    "Some medicines, including corticosteroids, may induce steatosis.",
+    "Hepatitis C and metabolic syndrome are important coexisting risks."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Fatty liver is often asymptomatic, especially in its early stages, and may be discovered incidentally during investigations for other conditions. Symptoms, when present, are usually non-specific.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Fat accumulates when intake exceeds export and oxidation, causing hepatocyte stress and injury.",
    "b": [
-    "Asymptomatic: Most common presentation, detected on imaging or elevated liver enzymes.",
-    "Fatigue and malaise: Non-specific symptoms.",
-    "Dull right upper quadrant abdominal pain or discomfort: Due to liver capsule stretching.",
-    "Hepatomegaly: Enlarged liver, palpable on examination.",
-    "Signs of advanced liver disease (cirrhosis): Jaundice, ascites, peripheral oedema, spider angiomas, palmar erythema, encephalopathy (in later stages)."
+    "Insulin resistance raises free fatty acid delivery to the liver.",
+    "Hepatocytes convert excess fatty acids into triglyceride droplets.",
+    "Fat-filled cells swell and may show mild ALT and AST elevation.",
+    "In steatohepatitis, injury triggers inflammation and stellate cell activation.",
+    "Fibrosis replaces healthy tissue and can progress to cirrhosis.",
+    "Advanced disease causes hepatomegaly and possible signs of chronic liver failure."
    ]
   },
   {
-   "h": "Investigations",
-   "p": "Investigations aim to confirm steatosis, assess severity, rule out other liver diseases, and identify underlying causes. Availability of tests varies in low-resource settings.",
+   "h": "Pathology and organ changes",
+   "p": "Fatty liver means excess fat stored inside liver cells. It can stay harmless or progress to inflammation and scarring.",
+   "b": [
+    "Gross: liver enlarged, yellow, soft, with a greasy cut surface.",
+    "Microscopy: fat droplets inside hepatocytes; large droplet pushes nucleus to the cell edge.",
+    "Simple steatosis: fat without significant inflammation or fibrosis.",
+    "Steatohepatitis: fat with hepatocyte injury, inflammation and possible fibrosis.",
+    "Organs affected: mainly liver; severe disease can affect the whole body through liver failure."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Most people with fatty liver feel well and are found by chance on tests. Symptoms appear only if inflammation or advanced liver disease develops.",
+   "b": [
+    "Often no symptoms in early simple steatosis.",
+    "Possible fatigue or vague discomfort in the right upper abdomen.",
+    "Enlarged liver felt below the right rib edge on examination.",
+    "If steatohepatitis progresses: jaundice, itching, abdominal swelling.",
+    "Advanced disease: signs of cirrhosis such as spider naevi, ascites or bleeding."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about weight, diabetes, alcohol, medicines and family liver disease. Examine the abdomen for liver size and signs of chronic liver disease.",
+   "b": [
+    "Ask about alcohol use; even modest regular intake can worsen fatty liver.",
+    "Ask about diabetes, high blood pressure, raised lipids and central weight gain.",
+    "Ask about medicines known to cause hepatic steatosis.",
+    "Palpate the liver edge; note size, smoothness and tenderness.",
+    "Look for spider naevi, gynaecomastia, ascites and signs of portal hypertension."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Tests confirm fat in the liver, assess inflammation and exclude other causes such as viral hepatitis.",
    "t": [
     {
-     "a": "Liver function tests (LFTs)",
-     "b": "To assess liver cell integrity and function. ALT and AST may be mildly to moderately elevated (often ALT > AST in NAFLD, AST > ALT in AFLD). ALP may be normal or mildly elevated. Albumin and bilirubin are usually normal until advanced disease. If unavailable, clinical assessment for jaundice, ascites, and encephalopath"
+     "a": "Liver enzymes",
+     "b": "ALT and AST often mildly raised; ALT usually higher than AST in fatty liver."
     },
     {
-     "a": "Full blood count (FBC)",
-     "b": "To check for anaemia, thrombocytopenia (suggesting portal hypertension), or leukocytosis (suggesting inflammation). If unavailable, clinical signs of anaemia (pallor) or bleeding tendencies should be noted."
+     "a": "Ultrasound",
+     "b": "Bright liver texture supports fatty liver; cannot distinguish simple steatosis from steatohepatitis."
     },
     {
-     "a": "Blood glucose, HbA1c, lipid profile",
-     "b": "To screen for metabolic syndrome components (diabetes, dyslipidaemia) as common causes of NAFLD. If unavailable, clinical assessment for obesity, hypertension, and family history of diabetes is important."
+     "a": "Hepatitis B surface antigen and hepatitis C antibody",
+     "b": "Negative results help exclude viral hepatitis as the cause of raised enzymes."
     },
     {
-     "a": "Viral hepatitis markers (HBsAg, anti-HCV)",
-     "b": "To exclude viral hepatitis as a cause of liver disease or co-factor. If unavailable, a detailed history of risk factors for viral hepatitis is essential."
-    },
-    {
-     "a": "Abdominal ultrasound",
-     "b": "To detect hepatic steatosis (bright liver), hepatomegaly, and rule out other pathologies. It can also show signs of cirrhosis and portal hypertension. This is often the first-line imaging in low-resource settings due to availability and cost-effectiveness."
+     "a": "Blood glucose and lipid profile",
+     "b": "Diabetes or dyslipidaemia supports metabolic fatty liver disease."
     },
     {
      "a": "Liver biopsy",
-     "b": "Gold standard for diagnosing NASH and staging fibrosis, especially when diagnosis is uncertain or to guide prognosis. Often not readily available in low-resource settings; clinical suspicion and non-invasive markers are relied upon."
-    },
-    {
-     "a": "Fibroscan (Transient Elastography)",
-     "b": "Non-invasive assessment of liver stiffness (fibrosis) and steatosis. May not be widely available in low-resource settings."
+     "b": "Gold standard; shows fat, inflammation, ballooning and fibrosis if diagnosis is uncertain."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "While often benign, fatty liver can progress to severe complications, particularly cirrhosis and its sequelae. Recognizing red flags is vital for timely intervention.",
+   "h": "Differential diagnosis",
+   "p": "Fatty liver means excess fat inside liver cells. It may be simple steatosis or inflamed steatohepatitis, and must be separated from other causes of liver injury.",
    "b": [
-    "Progressive fatigue, weakness, unexplained weight loss: May indicate worsening liver function.",
-    "Jaundice: Yellowing of skin/eyes, a sign of significant liver dysfunction.",
-    "Ascites: Fluid accumulation in the abdomen, indicating portal hypertension and decompensated liver disease.",
-    "Peripheral oedema: Swelling in legs/ankles, also a sign of decompensation.",
-    "Gastrointestinal bleeding (e.g., haematemesis, melaena): Suggests variceal bleeding from portal hypertension.",
-    "Encephalopathy: Confusion, disorientation, altered mental status due to liver failure.",
-    "Hepatocellular carcinoma (HCC): Increased risk in cirrhotic patients; monitor with alpha-fetoprotein and ultrasound."
+    "Alcoholic liver disease: heavy alcohol use, similar ultrasound and enzyme pattern.",
+    "Viral hepatitis B or C: positive serology, often higher transaminases.",
+    "Drug-induced liver injury: recent hepatotoxic drug, improves after stopping.",
+    "Autoimmune hepatitis: positive autoantibodies, raised globulins.",
+    "Wilson disease: young patient, low ceruloplasmin, Kayser-Fleischer rings.",
+    "Hepatic amyloidosis: systemic disease, alkaline phosphatase disproportionately high."
+   ],
+   "t": [
+    {
+     "a": "Liver ultrasound",
+     "b": "Shows bright liver in steatosis; does not distinguish simple fat from inflammation."
+    },
+    {
+     "a": "Hepatitis B surface antigen and hepatitis C antibody",
+     "b": "Negative in non-alcoholic fatty liver disease; positive in viral hepatitis."
+    },
+    {
+     "a": "Alanine aminotransferase and aspartate aminotransferase",
+     "b": "Usually modestly raised in fatty liver; markedly high suggests viral or drug injury."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Management focuses on treating the underlying cause, lifestyle modifications, and managing complications. There is no specific drug for simple fatty liver; treatment is largely supportive and preventative.",
+   "h": "Severity and staging",
+   "p": "Simple steatosis is fat without significant inflammation. Steatohepatitis adds inflammation and balloon cell injury and can progress to fibrosis and cirrhosis.",
    "b": [
-    "Alcohol cessation: Complete abstinence for AFLD is paramount.",
-    "Weight loss: Gradual and sustained weight loss (7-10% of body weight) through diet and exercise is the cornerstone for NAFLD.",
-    "Dietary changes: Reduce intake of refined carbohydrates, sugary drinks, and saturated/trans fats.",
-    "Regular physical activity: At least 150 minutes of moderate-intensity exercise per week.",
-    "Control of metabolic risk factors: Strict management of diabetes, hypertension, and dyslipidaemia.",
-    "Avoidance of hepatotoxic drugs: Review all medications and herbal remedies.",
-    "Vaccinations: Hepatitis A and B vaccinations are recommended for all patients with chronic liver disease.",
-    "Management of complications: Treat ascites with diuretics, varices with beta-blockers or banding, and encephalopathy with lactulose/rifaximin."
+    "Simple steatosis: fat in hepatocytes, usually normal liver enzymes, low risk of cirrhosis.",
+    "Non-alcoholic steatohepatitis: inflammation and hepatocyte injury, higher fibrosis risk.",
+    "Advanced fibrosis: bridging scar tissue on biopsy or elastography, portal hypertension possible.",
+    "Cirrhosis: nodular liver, synthetic failure, varices, ascites, encephalopathy.",
+    "NAS score: grades steatosis, lobular inflammation and ballooning on biopsy.",
+    "Fibrosis stage zero to four: stage four is cirrhosis."
+   ],
+   "t": [
+    {
+     "a": "Transient elastography",
+     "b": "Measures liver stiffness; higher kilopascals mean more fibrosis."
+    },
+    {
+     "a": "Liver biopsy",
+     "b": "Confirms steatohepatitis and gives fibrosis stage; reserved for uncertain cases."
+    }
    ]
   },
   {
-   "h": "Follow-up and prevention",
-   "p": "Regular follow-up is essential to monitor disease progression, manage risk factors, and screen for complications, especially in those with NASH or advanced fibrosis.",
+   "h": "Management, step by step",
+   "p": "Treat the metabolic cause and avoid further liver injury. No drug reverses established steatosis as first-line care.",
    "b": [
-    "Regular clinical review: Monitor symptoms, physical examination findings (hepatomegaly, signs of decompensation).",
-    "Repeat LFTs and metabolic parameters: To assess response to interventions and disease activity.",
-    "Imaging: Periodic ultrasound to monitor for changes in steatosis, fibrosis, or development of HCC (in cirrhotic patients).",
-    "Screening for HCC: Alpha-fetoprotein and ultrasound every 6 months for patients with cirrhosis.",
-    "Patient education: Emphasize sustained lifestyle changes and adherence to treatment for co-morbidities."
+    "Confirm alcohol history and counsel complete abstinence if alcohol-related.",
+    "Target gradual weight loss through diet and physical activity in obesity.",
+    "Control diabetes with glucose-lowering therapy when present.",
+    "Treat dyslipidaemia and hypertension to reduce cardiovascular risk.",
+    "Stop or substitute suspected hepatotoxic medicines after specialist review.",
+    "Vaccinate against hepatitis A and B if non-immune.",
+    "Surveillance ultrasound and alpha-fetoprotein only once cirrhosis develops."
+   ],
+   "t": [
+    {
+     "a": "Body mass index and waist circumference",
+     "b": "Tracks response to weight-loss intervention."
+    },
+    {
+     "a": "Fasting glucose and glycated haemoglobin",
+     "b": "Shows diabetes control and metabolic risk."
+    },
+    {
+     "a": "Lipid profile",
+     "b": "Guides cardiovascular risk management in fatty liver."
+    }
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Fatty liver can mimic or co-exist with other liver conditions, making accurate differentiation important for appropriate management.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No medicine is approved specifically to reverse simple fatty liver. Drugs below treat associated metabolic conditions or advanced disease.",
    "b": [
-    "Viral hepatitis (B or C): Can cause elevated liver enzymes and sometimes steatosis; distinguished by viral markers.",
-    "Drug-induced liver injury: History of medication use is key; often resolves with drug withdrawal.",
-    "Autoimmune hepatitis: Presents with elevated transaminases and often autoantibodies; liver biopsy is usually diagnostic.",
-    "Haemochromatosis: Iron overload, diagnosed by elevated ferritin and transferrin saturation, confirmed by genetic testing.",
-    "Wilson's disease: Copper overload, rare but important to consider in younger patients with liver disease; diagnosed by ceruloplasmin, urinary copper, and genetic testing."
+    "Metformin: reduces hepatic glucose output and improves insulin sensitivity.",
+    "Pioglitazone: increases peripheral insulin sensitivity; may improve steatohepatitis histology.",
+    "Vitamin E: antioxidant; considered in selected non-diabetic steatohepatitis.",
+    "Statins: lower cholesterol and cardiovascular risk; safe in stable fatty liver.",
+    "Obeticholic acid: farnesoid X receptor agonist; used in trials for fibrosis."
+   ],
+   "t": [
+    {
+     "a": "Metformin",
+     "b": "Mechanism: reduces hepatic gluconeogenesis. Absorption: oral, incomplete. Metabolism: minimal. Elimination: renal. Adverse effects: gastrointestinal upset, rare lactic acidosis. Contraindications: severe renal impairment, acute illness. Interactions: cationic drugs compete for renal secretion. Monitor: renal function, "
+    },
+    {
+     "a": "Pioglitazone",
+     "b": "Mechanism: peroxisome proliferator-activated receptor gamma agonist. Absorption: oral, extensive. Metabolism: hepatic. Elimination: faecal and urinary. Half-life: about sixteen to seventeen hours. Adverse effects: fluid retention, weight gain, fracture risk. Contraindications: heart failure, bladder cancer. Interaction"
+    },
+    {
+     "a": "Vitamin E",
+     "b": "Mechanism: lipid-soluble antioxidant. Absorption: oral, needs fat. Metabolism: hepatic. Elimination: biliary. Adverse effects: bleeding risk at high intake. Contraindications: none absolute. Interactions: warfarin effect may increase. Monitor: clinical response."
+    },
+    {
+     "a": "Statins",
+     "b": "Mechanism: inhibit HMG-CoA reductase, lowering cholesterol synthesis. Absorption: oral, variable. Metabolism: hepatic cytochrome P450. Elimination: biliary. Adverse effects: muscle symptoms, liver enzyme rise. Contraindications: active liver disease, pregnancy. Interactions: clarithromycin, some antivirals raise levels"
+    },
+    {
+     "a": "Obeticholic acid",
+     "b": "Mechanism: farnesoid X receptor agonist reducing bile acid synthesis. Absorption: oral. Metabolism: hepatic. Elimination: faecal. Adverse effects: pruritus, lipid changes. Contraindications: complete biliary obstruction. Interactions: bile acid binders reduce absorption. Monitor: liver tests, itching, lipids."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Interpreting results requires clinical context, as some findings can be misleading or non-specific.",
+   "h": "Complications and red flags",
+   "p": "Fatty liver often silently progresses; metabolic dysfunction can drive inflammation and fibrosis. Watch for signs of decompensation in at-risk patients.",
    "b": [
-    "Normal LFTs: Do not rule out significant fatty liver or even advanced fibrosis; many patients with NAFLD have normal liver enzymes.",
-    "Elevated ALT/AST: Can be seen in many liver conditions, not specific to fatty liver; requires further investigation to determine the cause.",
-    "Ultrasound findings: While good for detecting steatosis, it is less accurate for quantifying fat or assessing fibrosis severity compared to biopsy or Fibroscan.",
-    "Alpha-fetoprotein (AFP): Can be elevated in conditions other than HCC (e.g., inflammation), so it's not a definitive diagnostic marker on its own."
+    "Hepatic steatosis may progress to steatohepatitis with ballooning degeneration",
+    "Fibrosis stage correlates with risk of cirrhosis and end-stage liver disease",
+    "Hepatomegaly often palpable; edge may be smooth or irregular",
+    "Right upper quadrant discomfort or fullness common on exam",
+    "Jaundice signals significant hepatic dysfunction or hemolysis",
+    "Spider angiomas and palmar erythema suggest chronic liver disease"
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Management must be tailored across the lifespan and in the context of concurrent illness. Pregnancy, infection and aging alter risk and treatment options.",
+   "b": [
+    "Pregnancy: physiological steatosis worsens; monitor liver tests for HELLP syndrome",
+    "Breastfeeding: safe to continue; weight loss mobilises stored fat",
+    "Newborns and children: often physiological; exclude Wilson disease or alpha-1 antitrypsin deficiency",
+    "Older people: higher prevalence of metabolic syndrome and fibrosis progression",
+    "Kidney disease: shared risk factors; assess for metabolic syndrome components",
+    "HIV: increased steatosis risk on antiretroviral therapy; monitor liver enzymes regularly"
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Lifestyle modification is cornerstone; ongoing surveillance detects progression early. Outcomes vary with aetiology and metabolic control.",
+   "b": [
+    "Primary prevention: maintain healthy weight; balanced diet; regular physical activity",
+    "Secondary prevention: weight loss of 5-10% can reverse early fibrosis; repeat ultrasound annually",
+    "Tertiary prevention: manage comorbidities; avoid hepatotoxic agents; counsel on alcohol abstinence",
+    "Vaccination: hepatitis A and B if susceptible; influenza and pneumococcal as indicated",
+    "Screening: risk-based ultrasound and FibroScan or APRI/AST-to-platelet ratio in high-metabolic-risk groups",
+    "Prognosis: simple steatosis has excellent prognosis; NASH fibrosis carries risk of cirrhosis and HCC"
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden onset or worsening jaundice",
-  "New or worsening abdominal swelling (ascites)",
-  "Confusion or disorientation (encephalopathy)",
-  "Vomiting blood or passing black, tarry stools (gastrointestinal bleeding)",
-  "Severe, persistent abdominal pain",
-  "Unexplained fever with worsening liver symptoms"
+  "Persistent right upper abdominal pain",
+  "Yellow skin or eyes",
+  "Swollen abdomen",
+  "Confusion or excessive sleepiness",
+  "Vomiting blood or black stools",
+  "Shortness of breath",
+  "Rapid unexplained weight loss"
  ],
  "faq": [
   {
-   "q": "Can fatty liver be reversed?",
-   "a": "Yes, simple fatty liver can often be reversed with significant lifestyle changes, such as weight loss, healthy diet, and regular exercise. NASH can also improve, but fibrosis may be irreversible once advanced."
+   "q": "What is fatty liver?",
+   "a": "Build-up of fat inside liver cells, ranging from simple fat to inflammation and scarring."
   },
   {
-   "q": "Is fatty liver always caused by alcohol?",
-   "a": "No, non-alcoholic fatty liver disease (NAFLD) is very common and is not caused by alcohol. It is strongly associated with obesity, diabetes, and metabolic syndrome."
+   "q": "What are common causes?",
+   "a": "Obesity, diabetes, high lipids, alcohol, certain medicines, hepatitis C, rapid weight loss and malnutrition."
   },
   {
-   "q": "What is the main risk of fatty liver?",
-   "a": "The main risk is progression to non-alcoholic steatohepatitis (NASH), which can lead to liver fibrosis, cirrhosis, liver failure, and an increased risk of hepatocellular carcinoma."
+   "q": "Can it be reversed?",
+   "a": "Early simple steatosis often improves with weight loss, exercise, diabetes control and avoiding alcohol."
   }
  ],
  "exam": [
-  "A 45-year-old obese woman with type 2 diabetes presents with mild fatigue and incidentally elevated ALT. What is your initial diagnostic approach, considering a low-resource setting? — Focus on history for alcohol, medications, and viral risk factors. Physical exam for hepatomegaly, stigmata of chronic liver disease. Initial investigations: abdominal ultrasound, LFTs, blood glucose, HbA1c, lipid profile, HBsAg, anti-HCV. If ultrasound shows fatty liver, advise lifestyle modif",
-  "You diagnose a patient with NAFLD. What are the key lifestyle interventions you would recommend, and why are they crucial? — Gradual weight loss (7-10% body weight) through calorie restriction and exercise to reduce hepatic fat and inflammation. Dietary changes (reduce refined carbs, sugary drinks, saturated fats) to improve insulin sensitivity and reduce de novo lipogenesis. These are crucial as there's no specific drug for NAFLD, and they target the underlying metabolic dri",
-  "A patient with known fatty liver develops ascites and confusion. What is the most likely underlying pathology, and what immediate steps would you take? — Most likely progression to decompensated cirrhosis with portal hypertension and hepatic encephalopathy. Immediate steps: assess airway, breathing, circulation; rule out precipitating factors (e.g., infection, GI bleed, electrolyte imbalance); administer lactulose for encephalopathy; consider diuretics for ascites; refer for ",
-  "How would you differentiate between alcoholic fatty liver disease (AFLD) and non-alcoholic fatty liver disease (NAFLD) in a patient with elevated liver enzymes and steatosis on ultrasound? — Key is a detailed alcohol history (quantity and duration). LFT patterns can sometimes differ (AST:ALT ratio >2 in AFLD, <1 in NAFLD). Exclusion of other causes of liver disease is also important. In low-resource settings, clinical history is paramount.",
-  "What are the limitations of abdominal ultrasound in assessing fatty liver disease, and what alternative investigations might be considered if available? — Ultrasound is good for detecting steatosis but less accurate for quantifying fat severity or assessing fibrosis. It's operator-dependent. If available, Fibroscan (transient elastography) can non-invasively assess liver stiffness (fibrosis) and steatosis. Liver biopsy remains the gold standard for definitive diagnosis of NAS",
-  "A patient with NAFLD is found to have cirrhosis. What specific long-term surveillance is now necessary? — Regular screening for hepatocellular carcinoma (HCC) with abdominal ultrasound and alpha-fetoprotein (AFP) every 6 months. Management of portal hypertension complications (e.g., variceal screening with endoscopy, beta-blockers). Monitoring for other complications like ascites and encephalopathy, and continued aggressive management of metabolic risk factors."
+  "What is the definition of fatty liver? — Excess fat in liver cells, from simple steatosis to inflammation and fibrosis.",
+  "How do you clinically suspect fatty liver? — Right upper abdominal discomfort, hepatomegaly, often found incidentally with raised ALT or AST.",
+  "Which imaging first? — Ultrasound shows bright liver; absence of other causes supports the diagnosis.",
+  "How do you distinguish alcoholic from non-alcoholic fatty liver? — History of alcohol intake; non-alcoholic occurs with metabolic risk factors and little or no alcohol.",
+  "What is non-alcoholic steatohepatitis? — Fatty liver with inflammation and hepatocyte injury, risking progression to cirrhosis.",
+  "Which conditions must be excluded? — Hepatitis B and C, Wilson disease, haemochromatosis, autoimmune hepatitis and drug-induced liver injury.",
+  "Why avoid valproate in fatty liver? — It can cause or worsen hepatic steatosis and liver injury.",
+  "What are complications of advanced disease? — Cirrhosis, portal hypertension, variceal bleeding, ascites and hepatocellular carcinoma.",
+  "How is simple steatosis managed? — Weight reduction, regular exercise, control of diabetes and lipids, avoid alcohol and hepatotoxins.",
+  "When should a patient be referred urgently? — Jaundice, encephalopathy, ascites, variceal bleeding or signs of liver failure."
+ ],
+ "mcqs": [
+  {
+   "q": "A 45-year-old with obesity and type 2 diabetes has an ultrasound showing hepatic steatosis and mildly raised ALT. Viral markers are absent. What is the most likely diagnosis?",
+   "o": [
+    "Alcoholic liver disease",
+    "Non-alcoholic fatty liver disease",
+    "Autoimmune hepatitis",
+    "Wilson disease",
+    "Acute viral hepatitis"
+   ],
+   "a": 1,
+   "e": "Steatosis with metabolic risk factors and absent viral markers fits non-alcoholic fatty liver disease; alcohol history is absent and autoimmune or Wilson disease would show different patterns."
+  },
+  {
+   "q": "Which mechanism best explains simple hepatic steatosis?",
+   "o": [
+    "Excess triglyceride accumulation in hepatocytes",
+    "Primary bile duct destruction",
+    "Massive hepatocellular necrosis",
+    "Diffuse granulomatous infiltration",
+    "Portal vein thrombosis"
+   ],
+   "a": 0,
+   "e": "Steatosis means fat, mainly triglyceride, builds inside liver cells; the other options describe inflammation, necrosis, granulomas or vascular obstruction."
+  },
+  {
+   "q": "A patient with known cirrhosis develops a firm enlarged liver and weight loss. Which investigation best assesses for hepatocellular carcinoma?",
+   "o": [
+    "Ultrasound liver",
+    "Chest X-ray",
+    "Stool occult blood",
+    "Thyroid function tests",
+    "Electrocardiogram"
+   ],
+   "a": 0,
+   "e": "Ultrasound is the first-line imaging to detect liver tumours in cirrhosis; the other tests do not image the liver."
+  },
+  {
+   "q": "Which finding supports non-alcoholic steatohepatitis rather than simple steatosis?",
+   "o": [
+    "Hepatocyte injury with inflammation on biopsy",
+    "Isolated raised alkaline phosphatase",
+    "Painless jaundice",
+    "Ascites with shifting dullness",
+    "Isolated conjugated hyperbilirubinemia"
+   ],
+   "a": 0,
+   "e": "Steatohepatitis requires steatosis plus hepatocyte injury and inflammation, best shown on biopsy; the other findings suggest cholestasis, jaundice or portal hypertension."
+  },
+  {
+   "q": "Which pattern of liver enzymes is expected in uncomplicated fatty liver?",
+   "o": [
+    "Mildly raised ALT with normal bilirubin",
+    "Markedly raised ALT and AST above 1000",
+    "Isolated bilirubin rise with normal transaminases",
+    "Raised gamma-glutamyl transferase with normal ALT",
+    "Raised alkaline phosphatase with normal transaminases"
+   ],
+   "a": 0,
+   "e": "Uncomplicated fatty liver often causes mild ALT elevation; very high transaminases suggest acute hepatitis, and isolated bilirubin or alkaline phosphatase patterns suggest other pathology."
+  },
+  {
+   "q": "A 50-year-old with hypertension, central obesity and dyslipidaemia has hepatic steatosis on ultrasound. Which condition is most strongly associated?",
+   "o": [
+    "Metabolic syndrome",
+    "Chronic hepatitis B",
+    "Autoimmune hepatitis",
+    "Primary biliary cholangitis",
+    "Wilson disease"
+   ],
+   "a": 0,
+   "e": "Central obesity, hypertension and dyslipidaemia are components of metabolic syndrome, strongly linked to fatty liver; the others are distinct liver diseases."
+  },
+  {
+   "q": "A 45-year-old with obesity and type 2 diabetes has ultrasound-proven hepatic steatosis, ALT modestly raised, negative hepatitis B and C serology, and no significant alcohol intake. What is the most likely diagnosis?",
+   "o": [
+    "Alcoholic liver disease",
+    "Non-alcoholic fatty liver disease",
+    "Autoimmune hepatitis",
+    "Wilson disease",
+    "Acute hepatitis B"
+   ],
+   "a": 1,
+   "e": "NAFLD fits metabolic risk, ultrasound steatosis, modest ALT rise, absent viral markers and minimal alcohol. Alcoholic liver disease requires significant alcohol intake; autoimmune hepatitis and Wilson disease need specific antibodies or copper studies; acute hepatitis B would show positive serology."
+  },
+  {
+   "q": "A patient with biopsy-proven non-alcoholic steatohepatitis has hypertension, central obesity and dyslipidaemia. Which underlying condition is most strongly associated?",
+   "o": [
+    "Metabolic syndrome",
+    "Primary biliary cholangitis",
+    "Alpha-1 antitrypsin deficiency",
+    "Hereditary haemochromatosis",
+    "Autoimmune hepatitis"
+   ],
+   "a": 0,
+   "e": "NASH is a hepatic component of metabolic syndrome. The other liver diseases have distinct autoantibody, genetic or enzyme abnormalities not suggested by the vignette."
+  },
+  {
+   "q": "Which imaging test is the first-line investigation to detect hepatic steatosis?",
+   "o": [
+    "Ultrasound",
+    "Contrast CT",
+    "MRI",
+    "Liver biopsy",
+    "Endoscopic retrograde cholangiopancreatography"
+   ],
+   "a": 0,
+   "e": "Ultrasound is the recommended first-line test for fatty liver. CT and MRI are not first-line; biopsy is reserved for uncertain cases or assessing fibrosis; ERCP images bile ducts, not steatosis."
+  },
+  {
+   "q": "A patient with cirrhosis from non-alcoholic fatty liver disease develops abdominal distension and shifting dullness. What complication is indicated?",
+   "o": [
+    "Ascites",
+    "Spontaneous bacterial peritonitis",
+    "Hepatic encephalopathy",
+    "Oesophageal variceal bleed",
+    "Hepatorenal syndrome"
+   ],
+   "a": 0,
+   "e": "Shifting dullness occurs because fluid moves to the dependent flank, making it dull while the upper flank remains resonant, indicating ascites. The other complications do not produce this sign."
+  },
+  {
+   "q": "A pregnant patient in the third trimester has nausea, vomiting, malaise and raised transaminases. Which condition should be considered?",
+   "o": [
+    "Acute fatty liver of pregnancy",
+    "Hyperemesis gravidarum",
+    "Intrahepatic cholestasis of pregnancy",
+    "HELLP syndrome",
+    "Viral hepatitis"
+   ],
+   "a": 0,
+   "e": "Acute fatty liver of pregnancy presents in the third trimester with malaise, nausea, vomiting and transaminase elevation. Cholestasis mainly causes itching; HELLP includes hypertension, haemolysis and low platelets; hyperemesis lacks this liver-test pattern."
+  },
+  {
+   "q": "A patient with non-alcoholic fatty liver disease asks which management is most important. Which is correct?",
+   "o": [
+    "Gradual weight loss and control of diabetes and lipids",
+    "High-dose vitamin E for all patients",
+    "Ursodeoxycholic acid as first-line treatment",
+    "Antiviral therapy",
+    "Immediate liver transplantation"
+   ],
+   "a": 0,
+   "e": "Weight reduction with management of metabolic risk factors is the cornerstone of NAFLD care. Vitamin E is not universal, ursodeoxycholic acid is not first-line, antivirals do not treat NAFLD, and transplantation is only for end-stage disease."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "What are the main risk factors for non‑alcoholic fatty liver disease in East African patients?",
+   "marks": 5,
+   "answer": "Obesity, central adiposity, type 2 diabetes mellitus, dyslipidaemia, hypertension, sedentary lifestyle, and diets high in refined carbohydrates. Additional contributors include HIV infection with antiretroviral therapy, chronic hepatitis B co‑infection, and low socioeconomic status that limits access to healthy food."
+  },
+  {
+   "q": "Explain the pathophysiological mechanism that leads from simple steatosis to non‑alcoholic steatohepatitis (NASH).",
+   "marks": 5,
+   "answer": "Excess caloric intake and insulin resistance cause triglyceride accumulation in hepatocytes (steatosis). Lipotoxic intermediates generate oxidative stress, mitochondrial dysfunction, and cytokine release (TNF‑α, IL‑6). This triggers hepatocellular injury, inflammation, and ballooning degeneration, which together define NASH and may progress to fibrosis."
+  },
+  {
+   "q": "Which non‑invasive investigations are recommended to diagnose fatty liver and assess fibrosis in a low‑resource setting?",
+   "marks": 5,
+   "answer": "Abdominal ultrasound to detect hepatic echogenicity consistent with steatosis. Simple fibrosis scores such as the NAFLD Fibrosis Score or Fibrosis‑4 index, using age, BMI, glucose, AST, ALT, platelets and albumin, provide risk stratification without expensive elastography."
+  },
+  {
+   "q": "List three potential complications of untreated NAFLD and a brief preventive measure for each.",
+   "marks": 5,
+   "answer": "Cirrhosis – control weight, blood pressure and glucose; Hepatocellular carcinoma – regular ultrasound surveillance in patients with advanced fibrosis; Cardiovascular disease – aggressive lipid‑lowering and antiplatelet therapy."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the epidemiology, aetiology, pathogenesis, clinical features, investigations, management and complications of non‑alcoholic fatty liver disease (NAFLD) in low‑resource East African hospitals.",
+   "marks": 20,
+   "answer": "**Epidemiology (4 marks)** NAFLD prevalence is rising in East Africa, mirroring global trends; estimates suggest 15‑25 % of adults are affected, especially in urban centres where obesity and diabetes are increasing. **Aetiology (3 marks)** Primary drivers are metabolic syndrome components: obesity, type 2 diabetes, dyslipidaemia and hypertension. Secondary contributors include HIV infection with protease‑inhibitor therapy, chronic hepatitis B co‑infection, and excessive intake of refined carbohydrates. **Pathogenesis (4 marks)** Insulin resistance promotes lipolysis and free‑fatty‑acid influx into the liver, leading to triglyceride accumulation (steatosis). Lipotoxic species cause oxidative stress, mitochondrial injury and cytokine release (TNF‑α, IL‑6), producing inflammation, hepatocyte ballooning and fibrosis – the spectrum of NASH. **Clinical Features (2 marks)** Most patients are asymptomatic; occasional right‑upper‑quadrant discomfort or fatigue. Physical exam may reveal hepatomegaly with a soft, non‑tender liver edge; no stigmata of chronic liver disease in early disease. **Investigations (4 marks)** First‑line ultrasound identifies increased hepatic echogenicity consistent with steatosis. Laboratory tests show normal or mildly elevated ALT/AST (ALT > AST), normal bilirubin, and possible low‑grade hypertriglyceridaemia. Non‑invasive fibrosis scores (NAFLD Fibrosis Score, Fib‑4) use readily available parameters to stratify risk. In selected cases, transient elastography is useful if available. **Management (3 marks)** Lifestyle modification is cornerstone: caloric restriction (5‑10 % weight loss), increased physical activity (≥150 min/week), and dietary shift to whole grains, fruits, vegetables and reduced saturated fat. Optimize glycaemic control, treat hypertension and dyslipidaemia (statins are safe). Counsel on alcohol avoidance. In patients with advanced fibrosis, consider referral for specialist care and enrolment in surveillance programmes. **Complications (2 marks)** Progressive fibrosis can lead to cirrhosis, portal hypertension and hepatocellular carcinoma. Cardiovascular disease remains the leading cause of mortality; thus, aggressive cardiovascular risk reduction is essential. **Summary (2 marks)** NAFLD in low‑resource East African settings is driven by metabolic risk factors and HIV‑related therapy. Diagnosis relies on ultrasound and simple fibrosis scores. Management focuses on lifestyle change and control of metabolic comorbidities, with surveillance for fibrosis progression and cardiovascular complications."
+  }
  ],
  "related": [
-  "Metabolic Syndrome",
-  "Cirrhosis",
+  "Non-alcoholic fatty liver disease",
+  "Alcoholic liver disease",
   "Hepatitis B",
   "Hepatitis C",
-  "Portal Hypertension",
-  "Liver Function Tests",
-  "Obesity",
-  "Type 2 Diabetes Mellitus"
+  "Cirrhosis",
+  "Portal hypertension",
+  "Metabolic syndrome",
+  "Hepatocellular carcinoma"
  ],
  "kind": "disease",
- "model": "gemini-2.5-flash",
- "generatedAt": "2026-10-31",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

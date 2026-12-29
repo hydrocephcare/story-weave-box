@@ -1,187 +1,509 @@
 {
  "medical": true,
- "title": "Hypocalcaemia",
+ "clinicalScope": "Hypocalcaemia in children and adults presenting to low‑resource hospitals in Kenya and East Africa",
  "subject": "Medicine",
- "summary": "Low serum calcium causes neuromuscular irritability and can be life‑threatening. Diagnosis relies on corrected calcium, ionised calcium and assessment of vitamin D, PTH and magnesium. Management prioritises urgent calcium replacement, correction of underlying causes and monitoring for complications.",
+ "summary": "Low calcium in the blood can cause muscle cramps, seizures and cardiac changes. In East Africa it often follows vitamin‑D deficiency, renal disease or acute pancreatitis, requiring prompt recognition and safe calcium replacement.",
  "aka": [
-  "Low calcium",
-  "Hypocalcemia"
+  "Low serum calcium"
+ ],
+ "glance": [
+  {
+   "a": "Key electrolyte",
+   "b": "Low ionised calcium"
+  },
+  {
+   "a": "Common cause",
+   "b": "Vitamin‑D deficiency"
+  },
+  {
+   "a": "Critical sign",
+   "b": "Tetany or seizures"
+  },
+  {
+   "a": "First step",
+   "b": "IV calcium gluconate under ECG"
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Hypocalcaemia is a total serum calcium < 2.1 mmol/L (8.4 mg/dL) or ionised calcium < 1.12 mmol/L. Correct for albumin (Ca_corr = Ca_measured + 0.02 × (40 – albumin g/L)).",
+   "h": "Definition and classification",
+   "p": "Hypocalcaemia is a serum calcium concentration below the laboratory‑specific reference range, usually <2.1 mmol/L total or <1.1 mmol/L ionised. It is classified as acute (hours‑days) or chronic (weeks‑months) and as symptomatic or asymptomatic.",
    "b": [
-    "Total calcium < 2.1 mmol/L",
-    "Ionised calcium < 1.12 mmol/L",
-    "Corrected calcium accounts for hypoalbuminaemia"
+    "Acute hypocalcaemia often follows rapid shifts such as massive transfusion or severe alkalosis.",
+    "Chronic hypocalcaemia reflects ongoing loss or inadequate intake of calcium or vitamin D.",
+    "Symptomatic disease presents with neuromuscular irritability, cardiac conduction delay, or seizures.",
+    "Asymptomatic disease is detected by routine laboratory testing in at‑risk patients.",
+    "Ionised calcium measurement best reflects physiologically active calcium, especially when albumin is abnormal."
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "In East Africa, hypocalcaemia is most common among children with severe malnutrition, neonates with prematurity, and adults with chronic kidney disease.",
+   "b": [
+    "Neonatal hypocalcaemia prevalence in Kenyan NICUs ranges 5‑10 % in preterm infants.",
+    "Vitamin‑D deficiency affects up to 30 % of rural Kenyan adults, predisposing to hypocalcaemia.",
+    "Chronic kidney disease prevalence in Kenya is ~12 % in adults over 40, often with secondary hyperparathyroidism.",
+    "Acute pancreatitis patients in regional hospitals develop hypocalcaemia in 20‑30 % of cases.",
+    "Rifampicin‑based TB therapy contributes to low calcium in up to 15 % of treated patients."
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "Multiple mechanisms lower serum calcium; understanding local risk factors guides prevention and early treatment.",
+   "b": [
+    "Vitamin‑D deficiency due to limited sunlight, dark skin, indoor occupations, and low dietary intake.",
+    "Chronic kidney disease causing reduced 1‑α‑hydroxylase activity and phosphate retention.",
+    "Acute pancreatitis leading to saponification of calcium in necrotic fat.",
+    "Magnesium deficiency from diarrhoea, malabsorption or chronic alcoholism, which impairs PTH secretion.",
+    "Medications such as phenytoin, rifampicin and bisphosphonates increase calcium loss.",
+    "High phosphate intake from fortified foods or antacids binds calcium, lowering free levels."
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The cascade from cause to clinical manifestation links biochemical changes to observable signs and laboratory findings.",
+   "b": [
+    "Vitamin‑D deficiency reduces intestinal calcium absorption, lowering total and ionised calcium, producing prolonged QT on ECG.",
+    "Renal failure decreases conversion of 25‑OH vitamin D to active 1,25‑OH₂ vitamin D, causing hypocalcaemia and secondary hyperparathyroidism.",
+    "Acute pancreatitis releases lipases that bind calcium, forming calcium soaps; serum calcium falls, leading to muscle twitching.",
+    "Magnesium deficiency blunts parathyroid hormone release, further reducing calcium reabsorption and causing tetany.",
+    "Phenytoin induces hepatic enzymes that accelerate vitamin D catabolism, lowering calcium and producing paresthesiae."
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Hypocalcaemia means the blood calcium concentration is below the normal range. Calcium is needed for nerve excitability, muscle contraction, blood clotting and bone strength.",
+   "b": [
+    "Gross: parathyroid glands may be enlarged in secondary hyperparathyroidism from chronic kidney disease.",
+    "bones may show osteomalacia or renal osteodystrophy with soft, deformed bone.",
+    "Microscopic: parathyroid chief-cell hyperplasia in chronic hypocalcaemia; bone shows widened osteoid seams and reduced mineralisation.",
+    "Organs affected: parathyroid glands, bones, kidneys, neuromuscular junction and heart.",
+    "Low ionised calcium lowers the threshold for nerve and muscle firing, causing tingling, cramps and spasms.",
+    "Chronic deficiency can cause cataracts and abnormal tooth enamel development."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms depend on how low the ionised calcium falls and how quickly it develops. Acute falls cause neuromuscular irritability; chronic hypocalcaemia may be mild or asymptomatic.",
+   "b": [
+    "Perioral and acral tingling or numbness is an early feature.",
+    "Muscle cramps, carpopedal spasm and tetany may occur.",
+    "Chvostek sign: tapping the facial nerve causes ipsilateral facial muscle twitching.",
+    "Trousseau sign: inflating a blood pressure cuff above systolic pressure causes carpal spasm.",
+    "Severe cases can cause seizures, laryngeal spasm, prolonged QT interval and heart failure.",
+    "Chronic hypocalcaemia may cause dry skin, brittle nails, coarse hair and cataracts."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about symptoms, diet, sunlight exposure, kidney disease, pancreatitis, diarrhoea and medicines such as anticonvulsants. Examine for neuromuscular irritability and signs of the underlying cause.",
+   "b": [
+    "Ask about tingling around the mouth, cramps, spasms, seizures or wheeze from laryngeal spasm.",
+    "Ask about chronic kidney disease, pancreatitis, malabsorption, bariatric surgery and vitamin D deficiency.",
+    "Review anticonvulsants, rifampicin, bisphosphonates and massive blood transfusion history.",
+    "Check for Chvostek and Trousseau signs by facial nerve tapping and blood pressure cuff inflation.",
+    "Examine for tetany, carpopedal spasm, cataracts, dry skin and signs of chronic kidney disease.",
+    "Assess airway, breathing, circulation and cardiac rhythm if severe hypocalcaemia is suspected."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Measure total calcium corrected for albumin or ionised calcium, with magnesium, phosphate, renal function and parathyroid hormone. An ECG is needed when symptoms or severe biochemical abnormality are present.",
+   "t": [
+    {
+     "a": "Total calcium corrected for albumin",
+     "b": "Answers whether calcium is truly low after correcting for low albumin. Corrected calcium below the local reference range supports hypocalcaemia."
+    },
+    {
+     "a": "Ionised calcium",
+     "b": "Answers the biologically active calcium level. A low result confirms hypocalcaemia independent of albumin."
+    },
+    {
+     "a": "Magnesium",
+     "b": "Answers whether hypomagnesaemia is present. Low magnesium impairs parathyroid hormone secretion and action and must be corrected."
+    },
+    {
+     "a": "Phosphate",
+     "b": "Answers the likely cause. High phosphate suggests chronic kidney disease; low phosphate may suggest vitamin D deficiency or refeeding."
+    },
+    {
+     "a": "Parathyroid hormone",
+     "b": "Answers whether the parathyroid glands are responding. Low or inappropriately normal PTH suggests hypoparathyroidism; high PTH suggests secondary hyperparathyroidism."
+    },
+    {
+     "a": "ECG",
+     "b": "Answers whether the heart is affected. Prolonged QT interval indicates significant hypocalcaemia and warrants urgent treatment."
+    }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Hypocalcaemia means a low blood calcium concentration. It can arise from vitamin D problems, parathyroid failure, kidney disease, low magnesium, pancreatitis, certain medicines or massive transfusion.",
+   "b": [
+    "Vitamin D deficiency from poor sunlight, malnutrition, dark skin or HIV/TB therapy causes low calcium absorption.",
+    "Chronic kidney disease causes secondary hyperparathyroidism, phosphate retention and low calcium.",
+    "Hypoparathyroidism after neck surgery or autoimmune disease lowers parathyroid hormone and calcium.",
+    "Acute pancreatitis binds calcium through fat saponification and causes low calcium.",
+    "Hypomagnesaemia from diarrhoea, malabsorption or alcoholism impairs parathyroid hormone secretion and action.",
+    "Phenytoin, rifampicin and bisphosphonates can lower serum calcium."
    ],
    "t": [
     {
-     "a": "Serum ionised calcium",
-     "b": "Confirms true calcium status; low result confirms hypocalcaemia even if total calcium appears normal"
+     "a": "Total and ionised calcium with albumin",
+     "b": "Confirms hypocalcaemia and corrects total calcium for low albumin."
     },
     {
-     "a": "Serum magnesium",
-     "b": "Detects concurrent hypomagnesaemia which must be corrected before calcium normalises"
+     "a": "Parathyroid hormone, phosphate, magnesium, renal function",
+     "b": "Separates parathyroid, kidney, vitamin D and magnesium causes."
     },
     {
-     "a": "Parathyroid hormone (PTH)",
-     "b": "Distinguishes hypoparathyroidism (low/normal PTH) from secondary hyperparathyroidism (high PTH)"
-    },
-    {
-     "a": "25‑hydroxy vitamin D",
-     "b": "Identifies vitamin D deficiency, the commonest cause in low‑resource settings"
-    },
-    {
-     "a": "Renal function (creatinine, eGFR)",
-     "b": "Evaluates chronic kidney disease as a cause of secondary hyperparathyroidism"
-    },
-    {
-     "a": "Serum phosphate",
-     "b": "High phosphate suggests renal failure or vitamin D deficiency; low phosphate points to malabsorption"
+     "a": "ECG",
+     "b": "Detects QT prolongation in severe hypocalcaemia."
     }
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Clinical severity guides urgency of treatment more than the exact calcium number.",
+   "p": "Severity depends on the ionised calcium level, symptoms and ECG changes. Asymptomatic biochemical hypocalcaemia is less urgent than symptomatic or ECG-abnormal disease.",
    "b": [
-    "Mild: asymptomatic, calcium 1.9–2.0 mmol/L",
-    "Moderate: symptoms (paresthesia, cramps) 1.5–1.9 mmol/L",
-    "Severe: tetany, seizures, cardiac arrhythmia < 1.5 mmol/L"
-   ]
-  },
-  {
-   "h": "Causes, most likely first",
-   "p": "Group causes by organ system; in East Africa, nutritional and infectious factors dominate.",
-   "b": [
-    "Vitamin D deficiency – limited sunlight, dark skin, malnutrition, HIV/TB therapy",
-    "Secondary hyperparathyroidism from chronic kidney disease",
-    "Acute pancreatitis – calcium saponification",
-    "Magnesium deficiency – diarrhoea, malabsorption, alcoholism",
-    "Medications – phenytoin, rifampicin, bisphosphonates",
-    "Hypoparathyroidism – post‑surgical, autoimmune"
-   ]
-  },
-  {
-   "h": "How it presents",
-   "p": "Low calcium increases neuronal excitability.",
-   "b": [
-    "Perioral tingling, numbness of fingertips",
-    "Carpopedal spasm (Trousseau’s sign)",
-    "Facial muscle spasm (Chvostek’s sign)",
-    "Muscle cramps, seizures",
-    "Prolonged QT interval, ventricular arrhythmias"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Prioritise bedside tests when labs are limited.",
+    "Mild: ionised calcium below normal with no symptoms and normal ECG.",
+    "Moderate: tingling around the mouth, fingers or toes with muscle cramps.",
+    "Severe: carpal spasm when the wrist is flexed, foot spasm, seizures, laryngeal spasm or QT prolongation.",
+    "Life-threatening: tetany, airway spasm, heart failure or dangerous arrhythmia.",
+    "Symptoms may appear even with modest falls if calcium drops rapidly."
+   ],
    "t": [
     {
-     "a": "ECG",
-     "b": "Detects prolonged QT; if unavailable, monitor pulse and watch for syncope"
+     "a": "Chvostek sign",
+     "b": "Tapping the facial nerve causes twitching of the mouth or nose, suggesting nerve irritability."
     },
     {
-     "a": "Bedside ion‑selective electrode (if present)",
-     "b": "Gives rapid ionised calcium; if not, use corrected total calcium"
-    },
-    {
-     "a": "Urine calcium excretion (if possible)",
-     "b": "Helps differentiate hyperparathyroidism (high) from deficiency states (low)"
+     "a": "Trousseau sign",
+     "b": "Inflating a blood pressure cuff above systolic pressure causes carpal spasm within minutes."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncorrected severe hypocalcaemia can be fatal.",
+   "h": "Management, step by step",
+   "p": "First assess airway, breathing, circulation and ECG. Treat symptomatic or severe hypocalcaemia with intravenous calcium under continuous monitoring, then find and treat the cause.",
    "b": [
-    "Tetany or seizures",
-    "Cardiac arrhythmia or sudden cardiac arrest",
-    "Respiratory muscle failure",
-    "Laryngeal spasm causing airway obstruction"
+    "Check airway, breathing, circulation and attach ECG monitoring before giving calcium.",
+    "Give intravenous calcium gluconate slowly through a secure line with heart-rate monitoring.",
+    "Avoid extravasation because calcium irritates tissue and can cause local injury.",
+    "Correct low magnesium before or with calcium, since magnesium deficiency makes hypocalcaemia hard to treat.",
+    "Treat the underlying cause such as vitamin D deficiency, kidney disease or hypoparathyroidism.",
+    "Repeat calcium and ECG after treatment and watch for rebound or recurrence."
+   ],
+   "t": [
+    {
+     "a": "Intravenous calcium gluconate",
+     "b": "Raises ionised calcium quickly; must be given slowly with ECG monitoring."
+    },
+    {
+     "a": "Oral calcium and vitamin D analogues",
+     "b": "Maintain calcium after the acute phase and treat chronic deficiency."
+    }
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat emergently, then address the underlying cause.",
+   "h": "Pharmacology of the drugs used",
+   "p": "Calcium gluconate supplies calcium ions for rapid correction. Vitamin D analogues increase intestinal calcium absorption and are used for chronic deficiency.",
    "b": [
-    "Continuous calcium infusion if symptoms persist",
-    "Correct magnesium first if <0.7 mmol/L",
-    "High‑dose oral vitamin D3 (cholecalciferol) or active vitamin D (calcitriol) for deficiency",
-    "Treat underlying disease: TB, HIV, renal failure, pancreatitis",
-    "Avoid loop diuretics that increase calcium loss"
+    "Calcium gluconate mechanism: provides extracellular calcium ions to restore membrane stability and cardiac excitability.",
+    "Calcium gluconate pharmacokinetics: given intravenously, acts within minutes, eliminated mainly by renal excretion and bone uptake.",
+    "Calcium gluconate adverse effects: bradycardia, hypotension, tissue necrosis if extravasated and rare arrhythmia with rapid injection.",
+    "Calcium gluconate contraindications: severe hypercalcaemia, digoxin toxicity and caution with severe kidney disease.",
+    "Calcium gluconate interactions: digoxin increases arrhythmia risk; thiazides raise calcium; vitamin D increases absorption.",
+    "Calcium gluconate monitoring: continuous ECG, heart rate, blood pressure and repeat ionised calcium.",
+    "Vitamin D analogues mechanism: increase intestinal calcium and phosphate absorption and promote bone mineralisation.",
+    "Vitamin D analogues pharmacokinetics: absorbed from the gut, hydroxylated in liver and kidney, stored in fat and eliminated slowly.",
+    "Vitamin D analogues adverse effects: hypercalcaemia, hypercalciuria, kidney stones and nausea.",
+    "Vitamin D analogues contraindications: hypercalcaemia, vitamin D toxicity and severe kidney disease without specialist care.",
+    "Vitamin D analogues interactions: thiazides and calcium supplements raise calcium; phenytoin and rifampicin may reduce effect.",
+    "Vitamin D analogues monitoring: serum calcium, phosphate, renal function and urinary calcium."
+   ],
+   "t": [
+    {
+     "a": "Calcium gluconate",
+     "b": "Rapid intravenous calcium source for symptomatic hypocalcaemia."
+    },
+    {
+     "a": "Vitamin D analogues",
+     "b": "Chronic treatment to improve calcium absorption and prevent recurrence."
+    }
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Monitor calcium, magnesium and vitamin D; educate on nutrition and safe medication use.",
+   "h": "Complications and red flags",
+   "p": "Low calcium can make nerves and muscles over-excite, causing cramps, spasms or fits. Severe cases can disturb the heart rhythm and need urgent care.",
    "b": [
-    "Re‑check ionised calcium 6–12 h after IV therapy",
-    "Weekly calcium and magnesium until stable",
-    "Sun exposure 15–30 min daily, calcium‑rich diet (dairy, leafy greens)",
-    "Screen chronic kidney disease patients for secondary hyperparathyroidism"
+    "Tetany causes carpal spasm when the wrist is held flexed and foot spasm when the ankle is plantar-flexed.",
+    "Chvostek sign is facial twitching when the cheek is tapped near the ear.",
+    "QT prolongation on ECG raises risk of dangerous ventricular arrhythmia.",
+    "Laryngeal spasm can cause stridor and airway obstruction.",
+    "Correcting metabolic acidosis in asymptomatic hypocalcaemia may trigger tetany.",
+    "Seizures, prolonged QT or airway symptoms are red flags needing urgent IV calcium."
    ]
   },
   {
-   "h": "Often confused with",
-   "p": "Conditions that mimic neuromuscular irritability.",
+   "h": "Special groups",
+   "p": "Calcium needs change across life and with organ disease. Some groups need closer monitoring and different thresholds for treatment.",
    "b": [
-    "Hypomagnesaemia – also causes tetany; correct magnesium before calcium",
-    "Alkalosis – lowers ionised calcium transiently",
-    "Hyperventilation‑induced respiratory alkalosis"
+    "Pregnancy: fetal skeletal growth increases calcium demand; check levels if symptomatic or at high risk.",
+    "Breastfeeding: calcium passes to milk; monitor mother if intake is poor or vitamin D is low.",
+    "Newborns: jitteriness, poor feeding, apnoea or seizures in first days; risk higher with prematurity, asphyxia or maternal diabetes.",
+    "Children: rickets, poor growth and seizures; check vitamin D, phosphate and albumin.",
+    "Older people: falls, fractures and confusion; malnutrition and reduced sunlight raise risk.",
+    "Kidney disease: secondary hyperparathyroidism and phosphate retention lower calcium; avoid phosphate overload.",
+    "Liver disease: poor vitamin D activation reduces calcium absorption.",
+    "HIV: antiretrovirals such as efavirenz and opportunistic infections can lower vitamin D or calcium."
    ]
   },
   {
-   "h": "Where results can mislead",
-   "p": "Lab artefacts that hide true calcium status.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Most nutritional hypocalcaemia is preventable with diet, sunlight and treatment of the cause. Repeat testing guides safe correction.",
    "b": [
-    "Low albumin falsely lowers total calcium; always correct",
-    "Hemolysis raises measured calcium",
-    "Point‑of‑care ion‑selective electrodes may be inaccurate in severe acidosis"
+    "Primary prevention: adequate dietary calcium and safe sunlight exposure to prevent vitamin D deficiency.",
+    "Secondary prevention: treat chronic kidney disease, hypomagnesaemia and malabsorption early.",
+    "Tertiary prevention: monitor calcium after acute pancreatitis, sepsis or major surgery to prevent recurrence.",
+    "Vaccination: no vaccine prevents hypocalcaemia itself.",
+    "Screening: check calcium in high-risk groups such as chronic kidney disease, malnutrition and critical illness.",
+    "Public health: food fortification, nutrition programmes and safe sunlight advice reduce community burden.",
+    "Follow-up: repeat total and ionised calcium, magnesium and phosphate until stable.",
+    "Prognosis: good when the cause is treated; poor if severe or associated with kidney failure or sepsis."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Severe tetany or seizures",
-  "New onset arrhythmia or syncope",
-  "Respiratory distress from muscle weakness"
+  "Tetany or carpopedal spasm",
+  "Seizures",
+  "Stridor or breathing difficulty",
+  "Prolonged QT or abnormal heart rhythm",
+  "Numbness around the mouth with muscle cramps"
  ],
  "faq": [
   {
-   "q": "Why does correcting metabolic acidosis precipitate tetany?",
-   "a": "Acidosis raises ionised calcium; correcting it shifts calcium back to protein binding, lowering ionised calcium and unmasking hypocalcaemia."
+   "q": "What is hypocalcaemia?",
+   "a": "A low blood calcium level that can cause tingling, muscle cramps, spasms, seizures or heart rhythm problems."
   },
   {
-   "q": "Can a normal total calcium rule out hypocalcaemia?",
-   "a": "No; low albumin can mask low ionised calcium, so corrected calcium or ionised measurement is required."
+   "q": "What are common causes in this setting?",
+   "a": "Vitamin D deficiency, chronic kidney disease, diarrhoea or malnutrition causing magnesium loss, pancreatitis, and medicines such as phenytoin, rifampicin or bisphosphonates."
   },
   {
-   "q": "Is oral calcium sufficient in an acute seizure?",
-   "a": "No; IV calcium is needed for rapid correction, then oral supplementation for maintenance."
+   "q": "How is severe symptomatic hypocalcaemia treated?",
+   "a": "Slow intravenous calcium through a secure line with heart monitoring, while checking and correcting magnesium and repeating calcium levels."
   }
  ],
  "exam": [
-  "A patient with TB on rifampicin presents with perioral tingling – what is the most likely electrolyte disturbance and why does rifampicin contribute? — Look for hypocalcaemia secondary to vitamin D catabolism by rifampicin; check calcium, vitamin D and magnesium.",
-  "You see a prolonged QT on ECG in a malnourished child – what immediate step should you take? — Give IV calcium gluconate while arranging labs; QT prolongation signals life‑threatening hypocalcaemia.",
-  "A postoperative patient develops carpopedal spasm; PTH is low. What is the diagnosis and next management? — Acute hypoparathyroidism; start IV calcium, give active vitamin D, monitor magnesium.",
-  "How does chronic kidney disease cause hypocalcaemia and what long‑term therapy is indicated? — Reduced 1‑α‑hydroxylation and phosphate retention lower calcium; treat with active vitamin D and phosphate binders.",
-  "Why must magnesium be corrected before calcium in refractory hypocalcaemia? — Magnesium is required for PTH secretion and target‑organ response; low magnesium prevents calcium rise.",
-  "A patient on phenytoate has low calcium but normal vitamin D – what is the mechanism? — Phenytoate induces hepatic enzymes that increase vitamin D catabolism, leading to functional deficiency.",
-  "Distinguish between hypocalcaemia caused by acute pancreatitis and that caused by vitamin D deficiency on exam. — Pancreatitis gives sudden drop with high phosphate; deficiency shows chronic low calcium, low vitamin D, often with high PTH.",
-  "What bedside sign is most sensitive for early hypocalcaemia and how is it performed? — Chvostek’s sign: tap facial nerve anterior to ear; twitching of facial muscles indicates neuromuscular excitability."
+  "A patient has tingling around the mouth and carpopedal spasm — check albumin-corrected or ionised calcium, magnesium, phosphate, renal function and an ECG if severe",
+  "A patient has a low total calcium but normal albumin — the result may be falsely low; measure ionised calcium to confirm true hypocalcaemia",
+  "A patient with chronic kidney disease has low calcium and high phosphate — suspect secondary hyperparathyroidism from renal bone disease",
+  "A patient develops tingling after treatment for diabetic ketoacidosis — correcting acidosis can unmask or worsen tetany in asymptomatic hypocalcaemia",
+  "A patient has low calcium, low magnesium and diarrhoea — replace magnesium as well as calcium because hypomagnesaemia prevents effective treatment",
+  "A patient needs intravenous calcium for severe symptoms — use a secure line, give slowly with heart monitoring, and watch for tissue injury if the fluid leaks",
+  "A patient has low calcium after pancreatitis — expect calcium binding by fat saponification and look for complications such as necrosis, pseudocyst, abscess, lung injury or kidney failure",
+  "A newborn is jittery, irritable, feeding poorly and having seizures in the first three days — consider neonatal hypocalcaemia from prematurity, birth asphyxia, maternal diabetes, sepsis or high phosphate intake",
+  "A patient is taking phenytoin or rifampicin and has muscle cramps — these medicines can lower calcium and should be reviewed as a possible cause",
+  "A patient has low calcium with a prolonged QT interval — treat as severe because of the risk of dangerous heart rhythm",
+  "A patient has low calcium and high phosphate after kidney injury — avoid giving phosphate and treat the underlying renal cause while correcting calcium safely",
+  "A patient has low calcium and is hyperventilating from anxiety — alkalosis from rapid breathing can lower ionised calcium and produce tingling or carpopedal spasm"
+ ],
+ "mcqs": [
+  {
+   "q": "A 3‑day-old preterm infant presents with jitteriness and poor feeding. Which laboratory value is most likely to be abnormal?",
+   "o": [
+    "Low serum magnesium",
+    "Low serum phosphate",
+    "Low serum potassium",
+    "Low serum sodium",
+    "Low serum calcium"
+   ],
+   "a": 4,
+   "e": "Preterm infants often develop hypocalcaemia early; serum calcium is the most likely abnormal value. Magnesium, phosphate, potassium and sodium are usually normal."
+  },
+  {
+   "q": "A 28‑year‑old HIV patient on rifampicin develops muscle cramps. Which electrolyte disturbance is most likely responsible?",
+   "o": [
+    "Hypophosphatemia",
+    "Hypocalcaemia",
+    "Hypermagnesemia",
+    "Hypercalcaemia",
+    "Hyponatraemia"
+   ],
+   "a": 1,
+   "e": "Rifampicin induces hepatic metabolism of vitamin D, leading to hypocalcaemia. The other options are not typical consequences of rifampicin."
+  },
+  {
+   "q": "Which investigation is essential before starting intravenous calcium in a patient with suspected hypocalcaemia?",
+   "o": [
+    "Serum albumin",
+    "Serum phosphate",
+    "Serum magnesium",
+    "Serum creatinine",
+    "Serum ionised calcium"
+   ],
+   "a": 4,
+   "e": "Serum ionised calcium is the most accurate measure of physiologically active calcium and is required before IV calcium therapy. Albumin, phosphate, magnesium and creatinine are supportive but not essential for immediate decision."
+  },
+  {
+   "q": "A child with acute pancreatitis develops hypocalcaemia. What pathophysiological process explains this?",
+   "o": [
+    "Increased renal excretion of calcium",
+    "Sequestration of calcium in pancreatic necrosis",
+    "Increased intestinal absorption of calcium",
+    "Decreased bone resorption",
+    "Increased vitamin D activation"
+   ],
+   "a": 1,
+   "e": "Pancreatitis causes saponification of calcium with released fatty acids, trapping calcium in pancreatic tissue. The other options do not explain hypocalcaemia in pancreatitis."
+  },
+  {
+   "q": "Which of the following is a classic sign of hypocalcaemia on physical examination?",
+   "o": [
+    "Trousseau's sign",
+    "Trousseau's sign of hyperthyroidism",
+    "Trousseau's sign of hypoglycaemia",
+    "Trousseau's sign of hyperkalaemia",
+    "Trousseau's sign of hypermagnesemia"
+   ],
+   "a": 0,
+   "e": "Trousseau's sign (carpopedal spasm induced by a blood pressure cuff) is classic for hypocalcaemia. The other options are incorrect associations."
+  },
+  {
+   "q": "A patient with chronic kidney disease has hypocalcaemia and hyperphosphataemia. Which hormone is most likely elevated?",
+   "o": [
+    "Calcitonin",
+    "Parathyroid hormone",
+    "Vitamin D",
+    "Fibroblast growth factor 23",
+    "Insulin"
+   ],
+   "a": 1,
+   "e": "Secondary hyperparathyroidism in CKD leads to elevated parathyroid hormone, causing hypocalcaemia and hyperphosphataemia. The other hormones are not responsible for this pattern."
+  },
+  {
+   "q": "A patient with chronic kidney disease and secondary hyperparathyroidism has persistent hypocalcaemia. Which finding best supports secondary hyperparathyroidism rather than primary hypoparathyroidism?",
+   "o": [
+    "High parathyroid hormone",
+    "Low parathyroid hormone",
+    "High ionised calcium",
+    "Low phosphate",
+    "Normal alkaline phosphatase"
+   ],
+   "a": 0,
+   "e": "Secondary hyperparathyroidism from chronic kidney disease raises parathyroid hormone as glands compensate for low calcium; primary hypoparathyroidism gives low hormone. High ionised calcium suggests hypercalcaemia, low phosphate is not typical, and alkaline phosphatase is not the key discriminator."
+  },
+  {
+   "q": "A patient with acute pancreatitis develops hypocalcaemia. What is the main mechanism?",
+   "o": [
+    "Calcium bound by saponification in fat necrosis",
+    "Renal calcium wasting",
+    "Increased parathyroid hormone",
+    "Vitamin D excess",
+    "Bone resorption"
+   ],
+   "a": 0,
+   "e": "In acute pancreatitis, released lipases saponify fat and bind calcium, lowering serum calcium. Renal wasting, increased parathyroid hormone, vitamin D excess and bone resorption are not the principal mechanism."
+  },
+  {
+   "q": "A patient with severe symptomatic hypocalcaemia is receiving intravenous calcium. Which monitoring is essential during administration?",
+   "o": [
+    "Continuous ECG or heart-rate monitoring",
+    "Hourly urine output",
+    "Daily weight",
+    "Capillary glucose",
+    "Central venous pressure"
+   ],
+   "a": 0,
+   "e": "IV calcium can cause bradycardia or arrhythmia, so ECG or heart-rate monitoring is required. Urine output, weight, glucose and central venous pressure do not detect calcium-induced cardiac effects directly."
+  },
+  {
+   "q": "A patient with hypocalcaemia and metabolic acidosis is asymptomatic. Why should acidosis not be corrected urgently before calcium?",
+   "o": [
+    "Rapid correction can unmask tetany by increasing calcium binding to albumin",
+    "Acidosis raises ionised calcium and protects against tetany",
+    "Calcium is contraindicated in acidosis",
+    "Bicarbonate lowers phosphate dangerously",
+    "Acidosis improves cardiac contractility"
+   ],
+   "a": 0,
+   "e": "Correcting acidosis increases albumin binding of calcium, lowering ionised calcium and can precipitate tetany in asymptomatic hypocalcaemia. Acidosis does not protect by raising ionised calcium, calcium is not contraindicated, and the other options are incorrect."
+  },
+  {
+   "q": "A patient with hypocalcaemia has a positive Chvostek sign. What does this sign show?",
+   "o": [
+    "Facial muscle twitching after tapping the facial nerve",
+    "Carpopedal spasm after cuff inflation",
+    "Trousseau sign of latent tetany",
+    "QT prolongation on ECG",
+    "Hyperreflexia in the lower limbs"
+   ],
+   "a": 0,
+   "e": "Chvostek sign is facial twitching elicited by tapping the facial nerve, indicating neuromuscular irritability from low ionised calcium. Carpopedal spasm after cuff inflation is Trousseau sign, and QT prolongation is an ECG finding."
+  },
+  {
+   "q": "A neonate born to a mother with diabetes develops jitteriness and poor feeding at 36 hours. Which investigation is most important first?",
+   "o": [
+    "Serum total and ionised calcium",
+    "Blood culture",
+    "Thyroid function tests",
+    "Liver function tests",
+    "Cranial ultrasound"
+   ],
+   "a": 0,
+   "e": "Early neonatal hypocalcaemia commonly occurs in infants of diabetic mothers and causes jitteriness and poor feeding; calcium measurement confirms the diagnosis. Culture, thyroid, liver tests and cranial ultrasound are not the first priority."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient with chronic kidney disease develops hypocalcaemia. Explain the mechanism.",
+   "marks": 5,
+   "answer": "Reduced kidney function lowers active vitamin D production, decreasing intestinal calcium absorption. Phosphate retention stimulates parathyroid hormone secretion, causing secondary hyperparathyroidism. Sustained hormone excess can lead to parathyroid hyperplasia and bone resorption. Eventually calcium remains low despite high parathyroid hormone."
+  },
+  {
+   "q": "List four clinical features of hypocalcaemia.",
+   "marks": 5,
+   "answer": "Perioral numbness or tingling; tingling in the fingers and toes; muscle cramps or spasms; carpal spasm when a blood pressure cuff is inflated; foot spasm when the ankle is dorsiflexed; seizures; prolonged QT interval on ECG."
+  },
+  {
+   "q": "Name two causes of hypocalcaemia relevant to low-resource settings.",
+   "marks": 5,
+   "answer": "Vitamin D deficiency from limited sunlight, malnutrition or dark skin; magnesium deficiency from diarrhoea, malabsorption or alcoholism; acute pancreatitis causing calcium saponification; medicines such as phenytoin, rifampicin or bisphosphonates."
+  },
+  {
+   "q": "Why should metabolic acidosis be corrected cautiously in a patient with asymptomatic hypocalcaemia?",
+   "marks": 5,
+   "answer": "Correcting acidosis increases calcium binding to albumin, lowering ionised calcium further. This can unmask tetany or seizures. Check ionised calcium and treat the underlying cause before aggressive acidosis correction."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Describe the causes, clinical features, investigations, initial management and complications of hypocalcaemia in an adult.",
+   "marks": 20,
+   "answer": "**Causes (5 marks)** Vitamin D deficiency from limited sunlight, malnutrition, dark skin or HIV/TB therapy; chronic kidney disease causing secondary hyperparathyroidism; acute pancreatitis causing calcium saponification; magnesium deficiency from diarrhoea, malabsorption or alcoholism; medicines including phenytoin, rifampicin and bisphosphonates; hypoparathyroidism after neck surgery; massive blood transfusion; tumour lysis syndrome. **Clinical features (5 marks)** Perioral or acral tingling; muscle cramps; carpal spasm when a blood pressure cuff is inflated; foot spasm when the ankle is dorsiflexed; tetany; seizures; prolonged QT interval; heart failure or low blood pressure in severe disease; cataracts, dry skin and brittle nails in chronic disease. **Investigations (5 measures)** Measure total calcium and albumin to calculate corrected calcium, or measure ionised calcium directly. Check magnesium, phosphate, creatinine, parathyroid hormone and vitamin D. Perform an ECG when symptoms are severe or the QT interval may be prolonged. **Management (5 marks)** Give slow intravenous calcium gluconate through a secure line with continuous heart-rate monitoring for symptomatic or severe hypocalcaemia. Avoid extravasation because it causes tissue injury. Correct hypomagnesaemia. Treat the underlying cause and repeat calcium measurements after treatment. **Complications (5 marks)** Seizures, laryngeal spasm, airway obstruction, cardiac arrhythmias, heart failure, hypotension, chronic cataracts, skin and nail changes, and neuropsychiatric effects."
+  }
  ],
  "related": [
-  "Hyperparathyroidism",
   "Vitamin D deficiency",
-  "Hypomagnesaemia",
-  "Acute pancreatitis",
   "Chronic kidney disease",
-  "Rifampicin‑induced vitamin D deficiency"
+  "Secondary hyperparathyroidism",
+  "Acute pancreatitis",
+  "Hypomagnesaemia",
+  "Neonatal hypocalcaemia",
+  "Drug-induced hypocalcaemia",
+  "ECG changes in electrolyte disorders"
  ],
  "kind": "disease",
  "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-31",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }

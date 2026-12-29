@@ -1,154 +1,498 @@
 {
  "medical": true,
- "title": "Complications and Prognosis in Acute Kidney Injury",
+ "clinicalScope": "Acute kidney injury complications and prognosis in adults in East African low-resource hospitals.",
+ "title": "Complications and Prognosis of Acute Kidney Injury",
  "subject": "Medicine",
- "summary": "Acute kidney injury (AKI) can progress to volume overload, electrolyte derangements, uraemic encephalopathy, infection and chronic kidney disease. Recognising these complications early guides urgent management and informs prognosis, especially in low‑resource settings.",
+ "summary": "Acute kidney injury means the kidneys suddenly lose the ability to clear waste and balance fluid and salts. This can cause fluid overload, dangerous potassium levels, acid buildup, brain effects, and infection risk. Recovery depends on the cause and how quickly treatment starts.",
  "aka": [
-  "AKI complications",
-  "AKI prognosis"
+  "Acute renal failure"
+ ],
+ "glance": [
+  {
+   "a": "Main risks",
+   "b": "Fluid overload, high potassium, acidosis, infection, progression to chronic kidney disease."
+  },
+  {
+   "a": "Key warning",
+   "b": "Rising potassium or reduced urine output needs urgent senior review."
+  },
+  {
+   "a": "First test",
+   "b": "Serum creatinine, potassium, and urine output."
+  },
+  {
+   "a": "Prognosis",
+   "b": "Better if the cause is reversed early; worse with sepsis or delayed care."
+  }
  ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "AKI is a sudden decline in kidney function defined by KDIGO: increase in serum creatinine ≥0.3 mg/dL within 48 h or ≥1.5‑fold from baseline within 7 days, or urine output <0.5 mL/kg/h for ≥6 h.",
+   "h": "Definition and classification",
+   "p": "Acute kidney injury is a sudden fall in kidney function over hours to days, detected by rising creatinine or falling urine output. It is classified by where the problem starts: prerenal, intrinsic renal, or postrenal.",
    "b": [
-    "KDIGO criteria allow staging even when baseline labs are missing.",
-    "In low‑resource hospitals, urine output and bedside assessment of fluid balance are often the first clues."
+    "Prerenal AKI results from reduced blood flow to the kidneys, such as from dehydration or sepsis.",
+    "Intrinsic AKI involves direct injury to kidney tissue, for example from toxins or acute tubular necrosis.",
+    "Postrenal AKI occurs when urine outflow is blocked, such as by stones or prostate enlargement.",
+    "KDIGO staging uses creatinine rise and urine output to grade severity from stage 1 to stage 3.",
+    "Oliguria means urine output below 0.5 millilitres per kilogram per hour.",
+    "Non-oliguric AKI can still be severe despite normal urine volume."
    ]
   },
   {
-   "h": "Severity and staging",
-   "p": "KDIGO stages I‑III use creatinine rise and urine output. Stage III (creatinine ≥3 × baseline or ≥4 mg/dL, or anuria >12 h) carries the highest mortality.",
+   "h": "Epidemiology",
+   "p": "AKI is common in hospitalised adults, especially those with severe infections, dehydration, or toxin exposure. In East Africa it often follows malaria, sepsis, obstetric complications, or snakebite.",
    "b": [
-    "Stage III predicts need for renal replacement therapy (RRT).",
-    "Stage I may still progress if underlying cause not addressed."
+    "Who gets it: adults with severe illness, dehydration, obstructed labour, or nephrotoxic exposures.",
+    "How it spreads: it is not infectious, but infections such as sepsis can trigger it.",
+    "Where: common in medical and surgical wards and intensive care units.",
+    "Pattern in Kenya and East Africa: high burden from malaria, sepsis, perinatal events, and limited dialysis access.",
+    "Risk increases where intravenous fluids and kidney monitoring are unavailable.",
+    "Community-acquired AKI often presents late because of distance to hospital."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In East African hospitals the common precipitants are:",
+   "h": "Aetiology and risk factors",
+   "p": "Causes are divided by mechanism into reduced perfusion, direct kidney injury, and urinary obstruction. Risk is greatest in older adults and those with existing kidney disease.",
    "b": [
-    "Sepsis from malaria, typhoid, or catheter‑related infections.",
-    "Volume depletion from diarrhoea, vomiting, or diuretic over‑use.",
-    "Nephrotoxins: aminoglycosides, traditional herbal remedies, NSAIDs.",
-    "Obstructive uropathy from stones or prostatic enlargement."
+    "Prerenal causes include vomiting, diarrhoea, haemorrhage, sepsis, and heart failure.",
+    "Intrinsic causes include acute tubular necrosis, glomerulonephritis, and drugs such as aminoglycosides.",
+    "Postrenal causes include urinary stones, tumours, and prostate enlargement.",
+    "Risk factors include diabetes, hypertension, chronic kidney disease, older age, and hypovolaemia.",
+    "Contrast agents and some traditional medicines can injure the kidneys.",
+    "Urinary catheter blockage is an important preventable cause in wards."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients may have oliguria, peripheral oedema, rising weight, and symptoms of uremia such as nausea, asterixis, or confusion.",
+   "h": "Pathogenesis: how it develops",
+   "p": "Reduced perfusion lowers glomerular filtration, causing sodium and water retention and rising creatinine. Direct tubular injury impairs reabsorption and secretion, while obstruction raises back pressure and reduces filtration.",
    "b": [
-    "New crackles at lung bases suggest volume overload.",
-    "Peripheral edema with raised jugular venous pressure points to fluid retention."
+    "Reduced renal perfusion causes sodium and water retention, producing weight gain and peripheral oedema.",
+    "Impaired potassium excretion leads to hyperkalaemia, which can cause dangerous heart rhythm changes.",
+    "Reduced acid excretion causes metabolic acidosis, seen as low bicarbonate and deep rapid breathing.",
+    "Rising urea and creatinine reflect falling glomerular filtration rate.",
+    "Obstruction causes back pressure, tubular injury, and falling urine output.",
+    "Incomplete recovery after seven days is called acute kidney disease and predicts chronic kidney disease."
    ]
   },
   {
-   "h": "Investigations",
+   "h": "Pathology and organ changes",
+   "p": "Acute kidney injury means sudden loss of kidney function over hours to days, causing waste products and fluid to build up in the body. The kidneys show tubular injury, reduced filtration, and impaired salt and water handling.",
+   "b": [
+    "Gross: kidneys may be normal-sized or swollen, with pale cortex and dark medulla on cut section.",
+    "Microscope: proximal tubular epithelial cell necrosis, tubular dilation, casts, and flattened or denuded tubules.",
+    "Organs affected: kidneys primarily; lungs, heart, brain, and pericardium secondarily from fluid and toxins.",
+    "Tubular back-leak of filtrate and intratubular obstruction lower glomerular filtration rate.",
+    "Reduced renal blood flow causes ischaemic acute tubular necrosis in low-resource settings after sepsis or dehydration.",
+    "Obstructive uropathy causes back-pressure injury to tubules and collecting system."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "The patient may pass little or no urine and feel breathless, nauseated, or confused as fluid and waste products accumulate. Severe cases can progress to seizures, coma, or death without treatment.",
+   "b": [
+    "Rising weight, bibasal crackles, and peripheral oedema from sodium and water retention.",
+    "Pleural effusion may be seen on chest X-ray and causes breathlessness.",
+    "Hyperkalaemia can cause muscle weakness and fatal heart rhythm changes.",
+    "Uraemic encephalopathy causes confusion, drowsiness, asterixis, or seizures."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about recent diarrhoea, vomiting, sepsis, snakebite, malaria, new medications, or urinary blockage. Examine for fluid overload, dehydration, infection, and signs of uraemia.",
+   "b": [
+    "Check weight gain, jugular venous pressure, lung crackles, and pitting oedema for volume overload.",
+    "Look for dry mucous membranes, poor skin turgor, and low blood pressure if hypovolaemic.",
+    "Inspect catheter sites, wounds, and chest for infection that may trigger or worsen kidney injury.",
+    "Ask about reduced urine passage, nocturia, flank pain, or complete inability to pass urine.",
+    "Perform bladder scan or catheterisation to measure residual urine if obstruction is suspected.",
+    "Check for asterixis by asking the patient to hold arms outstretched and wrists extended; a flapping tremor suggests uraemia."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Bedside and laboratory tests confirm kidney injury, identify the cause, and detect dangerous complications such as high potassium. Results guide whether urgent dialysis is needed.",
    "t": [
     {
-     "a": "Serum creatinine and eGFR",
-     "b": "Is kidney function falling? A rise ≥0.3 mg/dL in 48 h confirms AKI."
+     "a": "Serum creatinine",
+     "b": "Answers whether kidney filtration is reduced. A rising creatinine confirms acute kidney injury; compare with baseline if available."
     },
     {
-     "a": "Urine output chart",
-     "b": "Is the patient oliguric? <0.5 mL/kg/h for ≥6 h indicates stage II‑III."
+     "a": "Serum potassium",
+     "b": "Answers whether hyperkalaemia is present. Six mmol/L or more is dangerous and may need urgent treatment."
     },
     {
-     "a": "Serum electrolytes (K⁺, Na⁺, HCO₃⁻)",
-     "b": "Are dangerous derangements present? K⁺ ≥6 mmol/L or HCO₃⁻ <15 mmol/L signals need for urgent correction."
+     "a": "Arterial or venous pH and bicarbonate",
+     "b": "Answers whether metabolic acidosis exists. pH below 7.2 indicates severe acidosis."
     },
     {
-     "a": "Point‑of‑care ultrasound (if available)",
-     "b": "Is there renal cortical thickening or obstruction? Absence of flow suggests post‑renal cause."
+     "a": "Serum sodium",
+     "b": "Answers whether hyponatraemia is present. Below 130 mmol/L is significant."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "Answers whether pulmonary oedema or pleural effusion is present. Bibasal shadowing or blunted costophrenic angles support fluid overload."
+    },
+    {
+     "a": "Ultrasound of kidneys and bladder",
+     "b": "Answers whether obstruction is present. Dilated collecting system or full bladder suggests post-renal cause."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Complications drive mortality and dictate escalation of care.",
+   "h": "Differential diagnosis",
+   "p": "Acute kidney injury must be separated from chronic kidney disease and other causes of acute renal failure before treatment is chosen.",
    "b": [
-    "Volume overload → pulmonary oedema, pleural effusion, worsening hypoxia.",
-    "Hyperkalaemia ≥6 mmol/L → ventricular arrhythmia risk.",
-    "Metabolic acidosis (pH <7.2) → respiratory compromise.",
-    "Uraemic encephalopathy → altered mental status, asterixis.",
-    "Catheter‑related sepsis → new fever, leukocytosis, purulent drainage."
+    "Prerenal AKI: low perfusion from dehydration, sepsis or heart failure; urine sodium low, creatinine rises quickly after fluid challenge.",
+    "Intrinsic AKI: acute tubular necrosis from sepsis, hypotension or nephrotoxins; muddy brown casts and rising creatinine despite fluids.",
+    "Postrenal AKI: urinary obstruction from stones, prostate enlargement or tumours; palpable bladder, hydronephrosis on ultrasound.",
+    "Chronic kidney disease: small kidneys on ultrasound, long-standing anaemia, prior creatinine elevation and gradual symptom onset.",
+    "Glomerulonephritis: haematuria, red cell casts, hypertension and low complement suggest immune kidney injury rather than simple AKI."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat the precipitant, control fluid/electrolyte balance, and consider renal replacement when indicated.",
+   "h": "Severity and staging",
+   "p": "KDIGO staging uses creatinine rise and urine output to predict need for dialysis and risk of death.",
    "b": [
-    "Stop nephrotoxins; switch aminoglycosides to safer alternatives.",
-    "Give isotonic saline cautiously if hypovolaemic; avoid fluid overload in stage II‑III.",
-    "Use calcium gluconate, insulin‑glucose, or sodium bicarbonate for hyperkalaemia; avoid diuretics if volume depleted.",
-    "Dialysis (peritoneal or intermittent haemodialysis) is preferred when K⁺ ≥6 mmol/L, pH <7.2, or refractory fluid overload.",
-    "Treat infection promptly with empiric antibiotics covering local pathogens (e.g., ceftriaxone for typhoid, artesunate for severe malaria)."
+    "Stage 1: creatinine 1.5 to 1.9 times baseline or urine output less than 0.5 mL/kg/h for 6 to 12 hours.",
+    "Stage 2: creatinine 2 to 2.9 times baseline or urine output less than 0.5 mL/kg/h for 12 or more hours.",
+    "Stage 3: creatinine 3 times baseline or more, creatinine 4 mg/dL or more, or urine output less than 0.5 mL/kg/h for 24 hours or more.",
+    "Volume overload shows rising weight, bibasal crackles, peripheral oedema and pleural effusion on chest X-ray.",
+    "Hyperkalaemia is serum potassium 6 mmol/L or more; metabolic acidosis is arterial pH below 7.20."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "After AKI resolution, monitor for chronic kidney disease (CKD) and educate on avoidance of repeat insults.",
+   "h": "Management, step by step",
+   "p": "Treat reversible causes first, restrict fluids and electrolytes, and start dialysis when medical therapy fails or life-threatening complications appear.",
    "b": [
-    "Re‑measure creatinine at 7 days and 3 months; a persistent rise predicts CKD.",
-    "Educate on safe use of herbal medicines and NSAIDs.",
-    "Vaccinate against hepatitis B and pneumococcus to reduce future infections."
+    "Assess airway, breathing and circulation; insert urinary catheter to measure hourly urine output and relieve possible retention.",
+    "Stop nephrotoxic drugs such as aminoglycosides, NSAIDs and contrast agents; review all medicines daily.",
+    "Give intravenous fluids only after confirming hypovolaemia; stop if crackles or rising jugular venous pressure appear.",
+    "Restrict potassium-rich foods and sodium; treat hyperkalaemia with calcium gluconate, insulin with glucose and bicarbonate if acidotic.",
+    "Treat sepsis with broad-spectrum antibiotics after cultures; remove infected central lines promptly.",
+    "Indications for urgent dialysis: potassium 6.5 mmol/L or more, pH below 7.15, refractory pulmonary oedema, uraemic pericarditis or encephalopathy."
    ]
   },
   {
-   "h": "Often confused with",
+   "h": "Pharmacology of the drugs used",
+   "p": "Drugs in AKI support circulation, correct potassium and acid-base disturbances, and treat infection without worsening kidney injury.",
    "b": [
-    "Acute decompensated heart failure – both cause pulmonary crackles, but heart failure shows elevated JVP and peripheral edema without rising creatinine.",
-    "Severe malaria‑induced hemolysis – may cause AKI but also shows high bilirubin and parasite smear."
+    "Calcium gluconate stabilises cardiac membrane in hyperkalaemia; given intravenously, acts within minutes, causes bradycardia or hypotension if given too fast.",
+    "Insulin drives potassium into cells with glucose; monitor blood glucose closely to avoid hypoglycaemia.",
+    "Sodium bicarbonate corrects severe metabolic acidosis; watch for sodium overload and worsening volume status.",
+    "Loop diuretics increase urine output but do not change kidney recovery; avoid in established oliguria unless volume overload persists.",
+    "Broad-spectrum antibiotics cover likely sepsis pathogens; adjust doses by renal function and monitor for ototoxicity and rash."
+   ],
+   "t": [
+    {
+     "a": "Serum potassium",
+     "b": "6 mmol/L or more defines hyperkalaemia; ECG shows peaked T waves and widened QRS before arrhythmia."
+    },
+    {
+     "a": "Arterial pH",
+     "b": "Below 7.20 indicates severe metabolic acidosis and may require dialysis."
+    },
+    {
+     "a": "Urine output",
+     "b": "Below 0.5 mL/kg/h for 12 hours or more defines stage 2 AKI; below 400 mL/day is oliguria."
+    }
    ]
   },
   {
-   "h": "Where results can mislead",
+   "h": "Complications and red flags",
+   "p": "Acute kidney injury means the kidneys suddenly lose the ability to remove waste and excess fluid. Complications can be life-threatening and require urgent escalation.",
    "b": [
-    "Serum creatinine may be normal in early AKI if muscle mass is low; rely on urine output.",
-    "Potassium can be falsely low if the sample is hemolysed; repeat if clinical picture suggests hyperkalaemia."
+    "Volume overload causes rising weight, bibasal crackles, peripheral oedema and pleural effusion, increasing risk of pulmonary oedema.",
+    "Hyperkalaemia may cause muscle weakness, paralysis or fatal arrhythmia; treat as an emergency.",
+    "Metabolic acidosis with arterial pH below 7.20 causes deep rapid breathing and confusion.",
+    "Uraemic encephalopathy causes reduced consciousness and asterixis; pericarditis causes a pericardial rub.",
+    "Catheter-related sepsis presents with new fever, purulent drainage or leukocytosis and can worsen kidney injury.",
+    "Red flags: potassium 6 mmol/L or more, pH below 7.20, oxygen saturation below 90%, new confusion or coma."
+   ]
+  },
+  {
+   "h": "Special groups",
+   "p": "Pregnancy, newborns, children, older adults and people with HIV, kidney or liver disease need tailored assessment and thresholds.",
+   "b": [
+    "Pregnancy: oliguria, hypertension or seizures suggest obstetric AKI; early obstetric and renal review is essential.",
+    "Breastfeeding: avoid nephrotoxic drugs when possible and monitor infant feeding and maternal output.",
+    "Newborns and children: use weight-based urine output below 0.5 mL/kg/hour and age-adjusted creatinine.",
+    "Older people: baseline creatinine may be low despite reduced reserve; small creatinine rises matter.",
+    "Chronic kidney disease: even modest creatinine increases can precipitate complications and dialysis need.",
+    "Liver disease: hepatorenal syndrome presents with rising creatinine, oliguria and often no oedema.",
+    "HIV: sepsis and nephrotoxic antiretrovirals or opportunistic infections can trigger AKI."
+   ]
+  },
+  {
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Prevention aims to avoid kidney injury, detect it early and limit progression to chronic disease. Public health measures focus on safe water, infection control and access to care.",
+   "b": [
+    "Primary prevention: treat dehydration and sepsis early, avoid nephrotoxins and ensure safe obstetric care.",
+    "Secondary prevention: monitor urine output and creatinine in high-risk patients and stop insults promptly.",
+    "Tertiary prevention: manage complications, avoid recurrent AKI and prepare for dialysis if kidney function does not recover.",
+    "Vaccination: influenza and pneumococcal vaccines reduce infections that can precipitate AKI.",
+    "Screening: check creatinine and urine output after sepsis, surgery, hypotension or nephrotoxin exposure.",
+    "Public health: clean water, sanitation, immunisation and essential medicines reduce community-acquired AKI.",
+    "Prognosis: incomplete recovery within 7 days predicts chronic kidney disease; dialysis dependence raises mortality."
+   ],
+   "t": [
+    {
+     "a": "Urine output",
+     "b": "Below 0.5 mL/kg/hour defines oliguria in AKI."
+    }
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Sudden loss of urine >12 h (anuria)",
-  "New confusion, seizures, or asterixis",
-  "Chest pain with new pulmonary crackles and oxygen saturation <90 %",
-  "K⁺ ≥6 mmol/L or pH <7.2 despite treatment"
+  "Chest pain or pressure",
+  "Shortness of breath",
+  "Confusion or altered consciousness",
+  "Reduced urine output",
+  "Swelling of legs or face",
+  "Nausea with vomiting",
+  "Palpitations or irregular heartbeat"
  ],
  "faq": [
   {
-   "q": "Why does AKI cause pulmonary oedema?",
-   "a": "Reduced GFR leads to sodium and water retention, raising hydrostatic pressure in pulmonary capillaries and causing fluid leak into alveoli."
+   "q": "What are the main complications of acute kidney injury?",
+   "a": "Volume overload, hyperkalaemia, metabolic acidosis, hyponatraemia, uraemic encephalopathy, pericarditis, infection, and progression to acute kidney disease or chronic kidney disease."
   },
   {
-   "q": "Can AKI resolve without dialysis?",
-   "a": "Yes, if the underlying cause is removed and fluid/electrolyte derangements are corrected, many patients recover, especially in stage I‑II."
+   "q": "When is urgent dialysis indicated?",
+   "a": "Severe hyperkalaemia with ECG changes, refractory volume overload with pulmonary oedema, severe metabolic acidosis, uraemic encephalopathy, or pericarditis."
   },
   {
-   "q": "What is the difference between AKI and AKD?",
-   "a": "AKI is the initial injury (≤7 days); AKD describes incomplete recovery between day 3 and day 7, signalling higher risk of chronic kidney disease."
+   "q": "What affects prognosis after acute kidney injury?",
+   "a": "Cause and severity of kidney injury, speed of treatment, presence of sepsis or multi-organ failure, and whether kidney function recovers within seven days."
   }
  ],
  "exam": [
-  "A 45‑year‑old man with malaria presents with oliguria and K⁺ 6.5 mmol/L – what is your immediate management and why? — Give calcium gluconate, insulin‑glucose, consider dialysis; explain each step prevents arrhythmia.",
-  "How does volume overload in AKI differ from heart‑failure‑related overload on examination? — Highlight JVP, peripheral edema pattern, and lack of S3 in pure AKI.",
-  "A patient on traditional herbal medicine develops AKI; which toxin is most likely and how would you counsel? — Discuss aristolochic acid risk, advise cessation and safe alternatives.",
-  "Why is urine output more reliable than creatinine in early AKI in a malnourished patient? — Explain low muscle mass blunts creatinine rise; oliguria signals reduced filtration.",
-  "What red‑flag laboratory value mandates urgent dialysis in AKI? — K⁺ ≥6 mmol/L, pH <7.2, or refractory fluid overload; justify based on mortality data.",
-  "Distinguish AKI caused by sepsis from that caused by hypovolaemia on bedside assessment. — Look for fever, warm extremities, capillary refill, versus dry mucous membranes, tachycardia, low CVP.",
-  "Explain how AKI predisposes to catheter‑related sepsis. — Uraemia impairs neutrophil function and barrier integrity, increasing infection risk.",
-  "What follow‑up plan would you give a patient discharged after stage II AKI? — Repeat creatinine at 7 days and 3 months, advise hydration, avoid nephrotoxins, and schedule CKD screening."
+  "A patient with acute kidney injury has rising weight, bibasal crackles and peripheral oedema — what complication does this suggest and what is the next step? — Volume overload; assess for pulmonary oedema, restrict fluids, and consider urgent dialysis if severe.",
+  "A patient has serum potassium 6 mmol/L with peaked T waves — what is the immediate concern and initial management? — Hyperkalaemia risking cardiac arrhythmia; give calcium gluconate, shift potassium intracellularly, and arrange dialysis if refractory.",
+  "A patient has arterial pH below 7.2 with acute kidney injury — what complication is present and how does it affect management? — Severe metabolic acidosis; consider urgent dialysis especially with haemodynamic instability.",
+  "A patient develops new confusion and asterixis during acute kidney injury — what does this indicate? — Uraemic encephalopathy from accumulating nitrogenous waste; indicates progression to stage 3 AKI and need for urgent dialysis assessment.",
+  "A patient has a pericardial rub and diffuse ST-segment changes with acute kidney injury — what is the diagnosis and implication? — Uraemic pericarditis; marks advanced uraemia and is an indication for urgent dialysis.",
+  "A patient has serum sodium below 130 mmol/L with acute kidney injury — what complication is this and what are the risks? — Hyponatraemia from impaired free water clearance; risk of seizures and cerebral oedema if severe or rapidly corrected.",
+  "A patient has fever, leukocytosis and purulent drainage from a central catheter during acute kidney injury — what is the likely complication? — Catheter-related sepsis; remove the line, obtain cultures, and start broad-spectrum antibiotics.",
+  "How does acute kidney disease differ from acute kidney injury? — Acute kidney disease is incomplete recovery within seven days but 48 hours after the insult; it predicts progression to chronic kidney disease.",
+  "What finding suggests progression from acute kidney injury to chronic kidney disease? — Persistently rising creatinine beyond day three with urine output below 0.5 mL/kg/hour.",
+  "Why is non-steroidal anti-inflammatory drug use avoided in acute kidney injury? — It reduces renal perfusion and can worsen kidney injury or prevent recovery.",
+  "Why is contrast avoided unless essential in acute kidney injury? — It can cause further tubular injury and delay recovery of kidney function."
+ ],
+ "mcqs": [
+  {
+   "q": "A patient with acute kidney injury has rising weight, bibasal crackles and peripheral oedema. What is the main mechanism?",
+   "o": [
+    "Decreased GFR causing sodium and water retention",
+    "Excessive oral salt intake",
+    "Primary adrenal insufficiency",
+    "Increased capillary oncotic pressure",
+    "Renal tubular sodium wasting"
+   ],
+   "a": 0,
+   "e": "Reduced GFR impairs sodium and water excretion, causing volume overload. The distractors describe other causes of oedema or electrolyte loss, not AKI-related volume overload."
+  },
+  {
+   "q": "Which finding best indicates hyperkalaemia in AKI?",
+   "o": [
+    "Serum potassium 6 mmol/L or more",
+    "Serum potassium 3.5 mmol/L",
+    "Serum sodium below 130 mmol/L",
+    "Arterial pH above 7.45",
+    "Urine output above 1 mL/kg/hour"
+   ],
+   "a": 0,
+   "e": "Hyperkalaemia is defined by serum potassium 6 mmol/L or more in this context. The other options describe hyponatraemia, alkalemia or adequate urine output."
+  },
+  {
+   "q": "A patient with AKI has serum potassium 6.5 mmol/L and ECG shows peaked T waves. What is the priority?",
+   "o": [
+    "Urgent dialysis or hyperkalaemia treatment",
+    "Oral potassium supplements",
+    "Intravenous sodium bicarbonate alone",
+    "Observation and repeat potassium in 24 hours",
+    "Fluid restriction only"
+   ],
+   "a": 0,
+   "e": "Potassium 6.5 mmol/L with ECG changes is life-threatening and requires urgent treatment or dialysis. The other options are unsafe or insufficient."
+  },
+  {
+   "q": "Which feature supports uraemic encephalopathy in AKI?",
+   "o": [
+    "Altered mental status with asterixis",
+    "Isolated peripheral oedema",
+    "Localized chest wall tenderness",
+    "New unilateral limb weakness",
+    "Painless haematuria"
+   ],
+   "a": 0,
+   "e": "Uraemic encephalopathy presents with altered consciousness and asterixis due to toxin accumulation. The distractors suggest structural, musculoskeletal or urinary causes."
+  },
+  {
+   "q": "Which finding suggests catheter-related sepsis in a patient on dialysis?",
+   "o": [
+    "Purulent drainage from the catheter site with fever",
+    "Bibasal crackles and rising weight",
+    "Pericardial rub with diffuse ST changes",
+    "Serum sodium below 130 mmol/L",
+    "Isolated hypertension"
+   ],
+   "a": 0,
+   "e": "Purulent drainage with fever indicates line infection. The other options reflect volume overload, uraemic pericarditis, hyponatraemia or hypertension."
+  },
+  {
+   "q": "What defines acute kidney disease after an AKI insult?",
+   "o": [
+    "Incomplete kidney recovery within 7 days after the insult",
+    "Full recovery within 48 hours",
+    "Persistent urine output above 1 mL/kg/hour",
+    "Rapid fall in creatinine within 24 hours",
+    "Normal creatinine by day 2"
+   ],
+   "a": 0,
+   "e": "Acute kidney disease is incomplete recovery within 7 days after the insult and predicts progression to chronic kidney disease. The other options describe early recovery or normal function."
+  },
+  {
+   "q": "A patient with acute kidney injury has rising weight, bibasal crackles and peripheral oedema. Which complication is most directly indicated?",
+   "o": [
+    "Hyperkalaemia",
+    "Volume overload",
+    "Uraemic pericarditis",
+    "Metabolic alkalosis",
+    "Catheter-related sepsis"
+   ],
+   "a": 1,
+   "e": "Rising weight with bibasal crackles and oedema indicates sodium and water retention from reduced GFR, i.e. volume overload. Hyperkalaemia causes ECG changes, pericarditis causes a rub, alkalosis is not typical, and sepsis requires fever or purulent drainage."
+  },
+  {
+   "q": "Which serum potassium value in acute kidney injury is most concerning for fatal arrhythmia?",
+   "o": [
+    "5.0 mmol/L",
+    "5.5 mmol/L",
+    "6.0 mmol/L",
+    "6.5 mmol/L",
+    "7.0 mmol/L"
+   ],
+   "a": 4,
+   "e": "A potassium of 7.0 mmol/L or more carries the highest risk of fatal arrhythmia and needs urgent treatment. Lower values are less immediately dangerous, though 6.0 mmol/L or more is already abnormal."
+  },
+  {
+   "q": "A patient with acute kidney injury has arterial pH below 7.2. Which acid-base disorder does this indicate?",
+   "o": [
+    "Respiratory alkalosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Mixed disorder"
+   ],
+   "a": 3,
+   "e": "Reduced renal secretion of hydrogen ions causes metabolic acidaemia, defined here as arterial pH below 7.2. Respiratory disorders are lung-driven, and metabolic alkalosis would raise pH."
+  },
+  {
+   "q": "Which finding best suggests uraemic pericarditis in acute kidney injury?",
+   "o": [
+    "Bibasal crackles",
+    "Pericardial rub",
+    "Purulent catheter drainage",
+    "Rising serum sodium",
+    "Diffuse ST elevation only"
+   ],
+   "a": 1,
+   "e": "A pericardial rub indicates pericardial inflammation from uraemia. Crackles suggest volume overload, purulent drainage suggests line infection, sodium rises are not typical, and ST changes alone are nonspecific."
+  },
+  {
+   "q": "Which patient with acute kidney injury has the strongest indication for urgent dialysis?",
+   "o": [
+    "Serum potassium 5.2 mmol/L with no ECG changes",
+    "Serum potassium 6.8 mmol/L with peaked T waves",
+    "Serum sodium 132 mmol/L",
+    "Serum creatinine 200 micromol/L",
+    "Urine output 0.6 mL/kg/hour"
+   ],
+   "a": 1,
+   "e": "Severe hyperkalaemia at 6.8 mmol/L with ECG changes is a life-threatening indication for urgent dialysis. The other values are either mild or not independently urgent."
+  },
+  {
+   "q": "Which feature best predicts progression from acute kidney disease to chronic kidney disease?",
+   "o": [
+    "Creatinine normal by day 2",
+    "Urine output above 0.5 mL/kg/hour",
+    "Persistently rising creatinine beyond day 3",
+    "Single episode of fever",
+    "Transient hyponatraemia corrected quickly"
+   ],
+   "a": 2,
+   "e": "Acute kidney disease is incomplete recovery within 7 days after 48 hours from insult; persistently rising creatinine beyond day 3 predicts progression to chronic kidney disease. The other features suggest recovery or are nonspecific."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "A patient with acute kidney injury has rising weight, bibasal crackles and peripheral oedema. What is the mechanism and what serious complication may follow?",
+   "marks": 5,
+   "answer": "Decreased glomerular filtration causes sodium and water retention with impaired natriuresis, producing volume overload. This raises the risk of pulmonary oedema and prolongs intensive care stay."
+  },
+  {
+   "q": "List three electrolyte disturbances in acute kidney injury and the laboratory thresholds that indicate severe derangement.",
+   "marks": 5,
+   "answer": "Hyperkalaemia at serum potassium 6 mmol/L or more, metabolic acidosis with arterial pH below 7.2, and hyponatraemia with serum sodium below 130 mmol/L."
+  },
+  {
+   "q": "What clinical features suggest uraemic encephalopathy and pericarditis in acute kidney injury?",
+   "marks": 5,
+   "answer": "Altered mental status and asterixis suggest uraemic encephalopathy. A pericardial rub with diffuse ST-segment changes suggests pericarditis. Both indicate progression to stage 3 acute kidney injury."
+  },
+  {
+   "q": "Why does acute kidney injury increase the risk of catheter-related sepsis and pneumonia, and what is a consequence of sepsis?",
+   "marks": 5,
+   "answer": "Uraemia causes immunomodulation and loss of barrier function, while invasive lines provide entry for organisms. New fever, leukocytosis or purulent catheter drainage suggest infection. Sepsis can cause a second hit to the kidney and worsen injury."
+  },
+  {
+   "q": "Define acute kidney disease and state its prognostic significance.",
+   "marks": 5,
+   "answer": "Acute kidney disease is incomplete recovery within 7 days but 48 hours or more after the insult, with persistently rising creatinine beyond day 3 or urine output below 0.5 mL/kg/hour. It strongly predicts progression to chronic kidney disease."
+  },
+  {
+   "q": "A patient with acute kidney injury and hyperkalaemia has peaked T waves. What immediate non-drug measures should be considered while awaiting definitive treatment?",
+   "marks": 5,
+   "answer": "Continuous cardiac monitoring, urgent repeat potassium measurement, and preparation for urgent dialysis if potassium remains severe or ECG changes progress. Calcium is given for ECG changes under senior guidance."
+  },
+  {
+   "q": "What is the prognosis of acute kidney injury in low-resource East African hospitals, and which factors worsen outcome?",
+   "marks": 5,
+   "answer": "Mortality rises with stage 3 acute kidney injury, uraemic complications, sepsis and delayed dialysis. Volume overload, hyperkalaemia and progression to chronic kidney disease also worsen survival and prolong hospital stay."
+  },
+  {
+   "q": "Name two complications of acute kidney injury that are indications for urgent dialysis.",
+   "marks": 5,
+   "answer": "Refractory hyperkalaemia with ECG changes and symptomatic volume overload with pulmonary oedema. Severe metabolic acidosis and uraemic pericarditis may also require urgent dialysis."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss the complications and prognosis of acute kidney injury in a low-resource East African hospital, including mechanisms, clinical features, investigations, management and prevention of progression.",
+   "marks": 20,
+   "answer": "**Causes and mechanisms (4 marks)** Acute kidney injury results from reduced glomerular filtration, causing sodium and water retention, impaired potassium and hydrogen secretion, and impaired free water clearance. Uraemic toxins and inflammatory mediators accumulate. Invasive lines and impaired immunity increase infection risk. **Clinical features (4 marks)** Volume overload causes rising weight, bibasal crackles, peripheral oedema and pleural effusion. Hyperkalaemia may cause muscle weakness and cardiac arrhythmia. Uraemic encephalopathy causes altered mental status and asterixis. Pericarditis causes a pericardial rub and diffuse ST-segment changes. Infection causes fever, leukocytosis or purulent catheter drainage. **Investigations (4 marks)** Measure serum potassium, sodium, bicarbonate, creatinine and urea. Check arterial pH. Perform electrocardiography for peaked T waves or diffuse ST changes. Chest radiography shows pleural effusion or pulmonary oedema. Urine output below 0.5 mL/kg/hour supports ongoing injury. **Management (4 marks)** Treat hyperkalaemia with calcium for ECG changes, then shift potassium intracellularly and remove it by dialysis if severe. Correct metabolic acidosis and manage volume overload with diuretics or dialysis. Give antibiotics for sepsis and remove infected catheters. Start urgent dialysis for refractory hyperkalaemia, symptomatic volume overload, severe acidosis or uraemic pericarditis. **Complications and prognosis (4 marks)** Complications include pulmonary oedema, arrhythmia from hyperkalaemia, uraemic encephalopathy, pericarditis, sepsis and progression to acute kidney disease. Acute kidney disease is incomplete recovery within 7 days but 48 hours or more after the insult and predicts chronic kidney disease. Mortality rises at stage 3 acute kidney injury, especially with sepsis and delayed dialysis."
+  }
  ],
  "related": [
-  "Acute Kidney Injury",
-  "Chronic Kidney Disease",
-  "Fluid Overload Management",
-  "Electrolyte Disorders",
-  "Renal Replacement Therapy",
-  "Sepsis in Low‑Resource Settings"
+  "Hyperkalaemia",
+  "Metabolic acidosis",
+  "Pulmonary oedema",
+  "Uraemic pericarditis",
+  "Catheter-related sepsis",
+  "Chronic kidney disease",
+  "Renal replacement therapy",
+  "Fluid management in AKI"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-120b",
- "generatedAt": "2026-10-16",
+ "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 1,
+  "issues": []
+ },
  "reviewed": false
 }

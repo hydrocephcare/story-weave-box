@@ -1,140 +1,509 @@
 {
  "medical": true,
+ "clinicalScope": "Calcific or rheumatic obstruction of the aortic valve in adults and the elderly",
+ "title": "Aortic Stenosis",
  "subject": "Medicine",
- "summary": "Aortic stenosis is a progressive narrowing of the aortic valve that limits blood flow from the left ventricle, causing symptoms of angina, syncope, and heart failure. It is most common in the elderly due to calcific degeneration, but can also arise from bicuspid valves or rheumatic disease.",
+ "summary": "Aortic stenosis is a narrowing of the aortic valve that forces the heart to work harder to pump blood. It is the most common valvular heart disease in older adults, often caused by calcium buildup or rheumatic fever. It can lead to chest pain, fainting, and heart failure.",
  "aka": [
   "Aortic valve stenosis"
  ],
+ "glance": [
+  {
+   "a": "Cause",
+   "b": "Calcific degeneration or rheumatic fever"
+  },
+  {
+   "a": "Classic triad",
+   "b": "Syncope, angina, dyspnoea"
+  },
+  {
+   "a": "Key sign",
+   "b": "Harsh systolic ejection murmur"
+  },
+  {
+   "a": "Prognosis",
+   "b": "2-3 years after symptoms start"
+  }
+ ],
  "sections": [
   {
-   "h": "Definition and diagnosis",
-   "p": "Aortic stenosis (AS) is defined by a valve area <1.0 cm² or a mean gradient >40 mmHg on echocardiography. The classic murmur is a harsh systolic ejection sound at the right upper sternal border radiating to the carotids.",
+   "h": "Definition and classification",
+   "p": "Aortic stenosis is a valvular heart disease characterised by a fixed obstruction to left ventricular outflow. It is classified by severity, aetiology, and haemodynamic impact.",
    "b": [
-    "Valve area <1.0 cm² or mean gradient >40 mmHg"
+    "Fixed obstruction to LV outflow caused by a narrowed aortic valve orifice.",
+    "Severity is graded by the aortic valve area, calculated from Doppler echocardiography.",
+    "Aortic stenosis is classified as congenital (bicuspid valve) or acquired (calcific or rheumatic).",
+    "It is also classified as mild, moderate, or severe based on valve area and gradients.",
+    "The haemodynamic severity is determined by the pressure gradient across the valve."
+   ],
+   "t": [
+    {
+     "a": "Aortic valve area",
+     "b": "Normal >1.0 cm2, severe <1.0 cm2"
+    },
+    {
+     "a": "Peak gradient",
+     "b": "Normal <25 mmHg, severe >40 mmHg"
+    }
+   ]
+  },
+  {
+   "h": "Epidemiology",
+   "p": "Aortic stenosis is the most common valvular heart disease in developed countries, with a high prevalence in the elderly. In East Africa, rheumatic heart disease remains a significant cause, while degenerative calcific stenosis is increasingly seen with rising life expectancy.",
+   "b": [
+    "Most common valvular disease in developed countries, affecting the elderly.",
+    "Prevalence increases with age, affecting over 50% of people over 75 years.",
+    "In East Africa, rheumatic fever is a major aetiological cause in younger adults.",
+    "The incidence of rheumatic heart disease in East Africa is higher than in the West.",
+    "Degenerative calcific stenosis is becoming more common as life expectancy rises."
+   ],
+   "t": [
+    {
+     "a": "Age of onset",
+     "b": "Calcific AS typically presents >65 years"
+    },
+    {
+     "a": "Rheumatic AS",
+     "b": "Most common in young adults in East Africa"
+    }
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "p": "The aetiology of aortic stenosis is diverse, ranging from congenital anomalies to acquired degenerative and inflammatory processes. Risk factors are strongly linked to the underlying cause.",
+   "b": [
+    "Calcific degeneration is the most common cause in developed countries and the elderly.",
+    "Congenital bicuspid aortic valve is the most common cause in young adults.",
+    "Rheumatic fever and chronic rheumatic heart disease are major causes in East Africa.",
+    "Risk factors for calcific stenosis include age, hypertension, hyperlipidaemia, and smoking.",
+    "Risk factors for rheumatic stenosis include poor living conditions, overcrowding, and delayed treatment of streptococcal infections."
+   ],
+   "t": [
+    {
+     "a": "Bicuspid valve",
+     "b": "Most common cause of AS in young adults"
+    },
+    {
+     "a": "Rheumatic fever",
+     "b": "Major cause of AS in East Africa"
+    }
+   ]
+  },
+  {
+   "h": "Pathogenesis: how it develops",
+   "p": "The pathogenesis of aortic stenosis involves a progressive process of valve thickening, calcification, and fusion of leaflets, leading to a fixed obstruction. This triggers compensatory left ventricular hypertrophy and eventually failure.",
+   "b": [
+    "Valve leaflets thicken and fuse, progressively narrowing the valve orifice.",
+    "Calcification deposits on the leaflets, further reducing the effective opening area.",
+    "The narrowed valve creates a pressure gradient across the aortic valve.",
+    "The left ventricle undergoes concentric hypertrophy to overcome the increased afterload.",
+    "Chronic pressure overload eventually leads to left ventricular systolic dysfunction and failure."
+   ],
+   "t": [
+    {
+     "a": "Valve calcification",
+     "b": "Progressively reduces the valve orifice area"
+    },
+    {
+     "a": "LV hypertrophy",
+     "b": "Compensatory mechanism to maintain cardiac output"
+    }
+   ]
+  },
+  {
+   "h": "Pathology and organ changes",
+   "p": "Aortic stenosis means the aortic valve opening is narrowed, so blood leaving the left ventricle is obstructed. The left ventricle thickens to pump against the higher pressure.",
+   "b": [
+    "Gross: thickened, stiff aortic valve leaflets with fused commissures and a narrowed circular orifice.",
+    "Microscopic: fibrosis, calcification, inflammatory cells and lipid deposits in valve leaflets.",
+    "Organs affected: aortic valve, left ventricle, aorta and systemic circulation.",
+    "Left ventricular concentric hypertrophy develops as pressure overload increases.",
+    "Late left ventricular dilation and failure occur when compensation fails.",
+    "Reduced cardiac output lowers perfusion to brain, heart and kidneys."
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "p": "Symptoms appear when the narrowed valve can no longer meet the body's needs during exertion. The classic triad is angina, syncope and exertional dyspnoea.",
+   "b": [
+    "Exertional dyspnoea from raised left ventricular filling pressures and pulmonary congestion.",
+    "Angina from increased myocardial oxygen demand with reduced coronary perfusion.",
+    "Syncope on exertion from fixed cardiac output and inadequate cerebral perfusion.",
+    "Slow-rising, low-volume carotid pulse with narrow pulse pressure.",
+    "Palpitations may occur if atrial fibrillation develops.",
+    "Late features include orthopnoea, paroxysmal nocturnal dyspnoea and ankle swelling."
+   ]
+  },
+  {
+   "h": "History and examination",
+   "p": "Ask about exertional symptoms, fainting, chest pain and prior rheumatic fever. Examine the pulse, heart sounds and murmurs systematically.",
+   "b": [
+    "Palpate a slow-rising, low-volume carotid pulse and narrow pulse pressure.",
+    "Auscultate a harsh ejection systolic murmur at the right upper sternal border radiating to the carotids.",
+    "Murmur intensity may be soft in severe stenosis because of low cardiac output.",
+    "Auscultate a soft or absent second heart sound and a fourth heart sound at the apex.",
+    "Palpate a sustained apex beat with a palpable fourth heart sound in severe disease.",
+    "Look for signs of heart failure: raised jugular venous pressure, basal crackles and peripheral oedema."
+   ]
+  },
+  {
+   "h": "Investigations and how to read them",
+   "p": "Echocardiography confirms the diagnosis and grades severity. ECG and chest X-ray support the assessment.",
+   "b": [
+    "Echocardiography measures valve area, gradient and left ventricular function.",
+    "Severe stenosis: mean gradient 40 mmHg or more and valve area 1.0 cm squared or less.",
+    "Indexed valve area 0.6 cm squared per metre squared or less supports severe disease in small patients.",
+    "ECG shows left ventricular hypertrophy and strain from pressure overload.",
+    "Chest X-ray may reveal post-stenotic dilatation and pulmonary venous congestion.",
+    "Exercise testing is used only in selected asymptomatic patients with severe stenosis."
    ],
    "t": [
     {
      "a": "Echocardiography",
-     "b": "Measures valve area, gradients, and ventricular function; confirms AS severity."
-    },
-    {
-     "a": "Chest X‑ray",
-     "b": "Shows left ventricular hypertrophy and aortic root enlargement; suggests chronic pressure overload."
+     "b": "Answers whether stenosis is severe. Mean gradient 40 mmHg or more, aortic valve area 1.0 cm squared or less, or indexed area 0.6 cm squared per metre squared or less indicates severe stenosis."
     },
     {
      "a": "ECG",
-     "b": "Detects LV hypertrophy, conduction delays, and arrhythmias that may accompany AS."
+     "b": "Shows left ventricular hypertrophy with strain pattern and possible atrial fibrillation."
+    },
+    {
+     "a": "Chest X-ray",
+     "b": "May show post-stenotic aortic dilatation, left ventricular enlargement and pulmonary congestion."
+    },
+    {
+     "a": "Exercise testing",
+     "b": "Answers symptom status in asymptomatic severe stenosis; a fall in blood pressure or symptoms suggests high risk."
     }
+   ]
+  },
+  {
+   "h": "Differential diagnosis",
+   "p": "Aortic stenosis causes a harsh systolic ejection murmur at the right upper sternal border radiating to the carotids. Other causes of systolic murmurs, breathlessness, angina or syncope must be excluded before confirming the diagnosis.",
+   "b": [
+    "Hypertrophic obstructive cardiomyopathy: systolic murmur that increases with standing or Valsalva and decreases with squatting.",
+    "Aortic sclerosis: aortic valve calcification with murmur but no significant pressure gradient or symptoms.",
+    "Mitral regurgitation: pansystolic murmur at the apex radiating to the axilla, not the carotids.",
+    "Pulmonary stenosis: systolic ejection murmur at the left upper sternal border with a loud pulmonary second sound.",
+    "Anaemia or thyrotoxicosis: high-output flow murmur without fixed valve obstruction.",
+    "Pericardial effusion: distant heart sounds and pulsus paradoxus, not a carotid-radiating ejection murmur."
    ]
   },
   {
    "h": "Severity and staging",
-   "p": "Severity is staged by valve area and mean gradient: mild (1.0–1.5 cm², 20–39 mmHg), moderate (0.75–1.0 cm², 40–59 mmHg), severe (<0.75 cm², ≥60 mmHg).",
+   "p": "Severity is based on valve area, mean pressure gradient and peak jet velocity measured by echocardiography. Symptoms determine whether the disease is asymptomatic or symptomatic and guide timing of intervention.",
    "b": [
-    "Severe: <0.75 cm², ≥60 mmHg"
+    "Mild: valve area greater than 1.5 cm², mean gradient less than 25 mmHg, peak velocity less than 3 m/s.",
+    "Moderate: valve area 1.0 to 1.5 cm², mean gradient 25 to 40 mmHg, peak velocity 3 to 4 m/s.",
+    "Severe: valve area 1.0 cm² or less, mean gradient 40 mmHg or more, peak velocity 4 m/s or more.",
+    "Very severe: valve area less than 0.7 cm² or mean gradient 60 mmHg or more.",
+    "Asymptomatic severe: severe valve findings without syncope, angina or heart failure.",
+    "Symptomatic severe: severe stenosis with syncope, angina or dyspnoea from heart failure."
    ]
   },
   {
-   "h": "Causes, most likely first",
-   "p": "In developed settings, age‑related calcific degeneration is first. In younger patients, bicuspid aortic valve is common. Rheumatic fever remains a major cause in low‑resource areas.",
+   "h": "Management, step by step",
+   "p": "Confirm severity with echocardiography and assess symptoms, exercise tolerance and operative risk. In low-resource settings, prioritise echocardiography where available and refer early for valve intervention when symptoms develop.",
    "b": [
-    "Infective endocarditis (rare)"
+    "Asymptomatic severe stenosis: clinical review every 6 to 12 months and repeat echocardiography if symptoms appear.",
+    "Symptomatic severe stenosis: refer for aortic valve replacement or transcatheter aortic valve implantation when suitable.",
+    "Balloon valvuloplasty: temporary bridge in selected patients when definitive valve replacement is not immediately available.",
+    "Treat heart failure symptoms cautiously; avoid vasodilators that cause hypotension in severe fixed obstruction.",
+    "Treat infective endocarditis promptly with appropriate antibiotics after blood cultures.",
+    "Preventive care: manage hypertension, diabetes and lipids; encourage regular supervised exercise in asymptomatic patients."
    ]
   },
   {
-   "h": "How it presents",
-   "p": "Patients often report exertional chest pain, fainting spells, and shortness of breath. Physical exam reveals a crescendo‑decrescendo systolic murmur, a delayed carotid upstroke, and a narrow pulse pressure.",
+   "h": "Pharmacology of the drugs used",
+   "p": "No drug reverses aortic valve narrowing. Medicines are used only for symptoms, complications or coexisting conditions, with caution because fixed outflow obstruction limits cardiac reserve.",
    "b": [
-    "Dyspnea with minimal exertion"
-   ]
-  },
-  {
-   "h": "Investigations",
-   "p": "Echocardiography is the gold standard. When unavailable, a focused cardiac exam and ECG can suggest AS, but confirmatory imaging is essential.",
+    "Loop diuretic: blocks sodium-potassium-chloride cotransport in the thick ascending limb, increasing urine output.",
+    "Oral absorption variable, metabolised minimally, eliminated mainly by kidney.",
+    "Adverse effects: hypokalaemia, hyponatraemia, volume depletion, gout and renal impairment.",
+    "Contraindicated in anuria and severe electrolyte disturbance; caution with hypotension.",
+    "Interacts with lithium, digoxin, NSAIDs and other antihypertensives.",
+    "Monitor weight, electrolytes, renal function and blood pressure during treatment."
+   ],
    "t": [
     {
-     "a": "Echocardiography",
-     "b": "Quantifies valve area, gradients, and LV function; defines severity."
-    },
-    {
-     "a": "Cardiac MRI",
-     "b": "Provides detailed valve morphology when echo is suboptimal."
-    },
-    {
-     "a": "CT calcium scoring",
-     "b": "Assesses aortic valve calcification burden; useful when echo is equivocal."
+     "a": "Loop diuretic versus ACE inhibitor in aortic stenosis",
+     "b": "Diuretic relieves congestion but must be used cautiously; ACE inhibitor may cause hypotension and is not a treatment for the valve lesion itself."
     }
    ]
   },
   {
-   "h": "Red flags and complications",
-   "p": "Uncontrolled hypertension, new arrhythmias, or worsening dyspnea signal impending heart failure or sudden death. Syncope, especially on exertion, is an urgent red flag.",
+   "h": "Complications and red flags",
+   "p": "Aortic stenosis narrows the aortic valve opening, so the left ventricle must pump harder. Over time this causes heart failure, fainting, chest pain, stroke risk from clot formation, infective endocarditis, and sudden cardiac death.",
    "b": [
-    "Rapidly worsening dyspnea"
+    "Heart failure: breathlessness, leg swelling, and fatigue from pressure overload of the left ventricle.",
+    "Syncope on exertion: reduced cardiac output during activity, a warning of severe disease.",
+    "Angina: chest pain on exertion from increased myocardial oxygen demand and reduced coronary perfusion.",
+    "Sudden cardiac death: can occur without warning, especially in symptomatic severe stenosis.",
+    "Infective endocarditis: fever and new murmur indicate infection on the abnormal valve.",
+    "Stroke: emboli from the diseased valve or left atrial clot can block brain vessels."
    ]
   },
   {
-   "h": "Management",
-   "p": "Treat reversible causes first. Long‑term, beta‑blockers or calcium‑channel blockers relieve angina but avoid excessive vasodilation. Definitive therapy is valve replacement (surgical or transcatheter).",
+   "h": "Special groups",
+   "p": "Physiological changes alter risk and treatment in pregnancy, young patients, older adults, organ disease, and HIV. Decisions must balance maternal and fetal safety or limited resources.",
    "b": [
-    "Transcatheter aortic valve replacement (TAVR) for high‑risk patients"
+    "Pregnancy: increased blood volume can worsen breathlessness and heart failure; specialist care is essential.",
+    "Breastfeeding: usually compatible with maternal treatment; review each medicine with a clinician.",
+    "Newborns and children: severe congenital stenosis may cause poor feeding, failure to thrive, or sudden collapse.",
+    "Older people: calcific degeneration is common; symptoms may be mistaken for normal ageing.",
+    "Kidney disease: contrast and diuretics need care; fluid status and electrolytes require monitoring.",
+    "Liver disease: right-sided heart failure can worsen congestion and clotting problems.",
+    "HIV: infective endocarditis risk is higher; valve surgery decisions need multidisciplinary input."
    ]
   },
   {
-   "h": "Follow‑up and prevention",
-   "p": "Regular echocardiographic surveillance every 1–2 years in asymptomatic severe AS. Prevent rheumatic fever with prompt streptococcal treatment and secondary prophylaxis.",
+   "h": "Prevention, follow-up and prognosis",
+   "p": "Rheumatic valve disease can be prevented, while established stenosis needs regular echocardiography and timely referral for valve treatment. Symptomatic severe disease has poor prognosis without intervention.",
    "b": [
-    "Vaccination against influenza and pneumococcus to reduce infection risk"
-   ]
-  },
-  {
-   "h": "Often confused with",
-   "p": "Hypertrophic cardiomyopathy, aortic regurgitation, and pulmonary hypertension can mimic AS symptoms but have different murmurs and hemodynamics.",
-   "b": [
-    "Pulmonary hypertension – right‑sided murmur, elevated JVP"
-   ]
-  },
-  {
-   "h": "Where results can mislead",
-   "p": "A normal ECG does not exclude AS; LV hypertrophy may be subtle. A low‑grade murmur can be missed in early disease. Echo may underestimate severity if loading conditions are altered.",
-   "b": [
-    "Echo underestimation during high preload"
+    "Primary prevention: treat sore throat with penicillin where available to prevent rheumatic fever and valve damage.",
+    "Secondary prevention: long-term penicillin after rheumatic fever prevents recurrent streptococcal infection and worsening valve disease.",
+    "Tertiary prevention: treat heart failure, control blood pressure, and refer for valve replacement before irreversible heart damage.",
+    "Vaccination: routine childhood and influenza vaccines prevent infections that can trigger endocarditis or worsen heart failure.",
+    "Screening: echocardiography confirms severity; repeat scans track valve area, gradient, and left ventricular function.",
+    "Public health: access to echocardiography and valve surgery is limited in low-resource settings; early referral improves outcomes.",
+    "Prognosis: without valve treatment after symptoms begin, survival is poor and sudden death risk is high."
    ]
   }
  ],
  "whenToSeekHelp": [
-  "Exertional syncope",
-  "New atrial fibrillation",
-  "Rapidly worsening dyspnea"
+  "Chest pain at rest",
+  "Fainting or near-fainting",
+  "Severe shortness of breath",
+  "Coughing up pink frothy sputum",
+  "Sudden palpitations with dizziness",
+  "New leg swelling with breathlessness"
  ],
  "faq": [
   {
-   "q": "What is the classic murmur of aortic stenosis?",
-   "a": "A harsh crescendo‑decrescendo systolic ejection murmur at the right upper sternal border radiating to the carotids."
+   "q": "What is aortic stenosis?",
+   "a": "Narrowing of the aortic valve opening, making it harder for blood to leave the left ventricle."
   },
   {
-   "q": "Can aortic stenosis be asymptomatic?",
-   "a": "Yes, many patients remain asymptomatic until severe, but they may still have a murmur and LV hypertrophy."
+   "q": "What are the classic symptoms?",
+   "a": "Chest pain on exertion, fainting on exertion, and breathlessness on exertion."
   },
   {
-   "q": "Why is beta‑blocker therapy used in AS?",
-   "a": "It reduces heart rate, prolongs diastole, and improves coronary perfusion, relieving angina without causing severe hypotension."
+   "q": "What murmur is typical?",
+   "a": "A harsh ejection systolic murmur at the right upper sternal border radiating to the carotid arteries."
   }
  ],
  "exam": [
-  "Explain the diagnostic criteria for severe aortic stenosis and why a valve area <0.75 cm² is critical.",
-  "Describe the clinical triad of aortic stenosis and how each symptom reflects underlying pathophysiology.",
-  "Outline the management pathway for a 70‑year‑old patient with severe AS and new atrial fibrillation in a low‑resource setting."
+  "What does a slow-rising pulse suggest? — Reduced stroke volume from severe aortic valve narrowing",
+  "Why does angina occur? — Thickened left ventricle increases oxygen demand while coronary perfusion falls",
+  "Why does syncope occur? — Fixed cardiac output cannot rise with exercise, causing cerebral under-perfusion",
+  "Why does dyspnoea occur? — Left ventricular failure raises left atrial and pulmonary pressures",
+  "What distinguishes the murmur from mitral regurgitation? — Aortic stenosis radiates to carotids; mitral regurgitation radiates to the axilla",
+  "Why avoid nitrates? — Fixed stroke volume and preload dependence can cause severe hypotension",
+  "Why avoid ACE inhibitors? — Afterload reduction may precipitate hypotension in severe fixed obstruction",
+  "What does a soft second heart sound mean? — The aortic valve closes late or weakly because it is stiff and calcified",
+  "What does a fourth heart sound indicate? — A stiff, hypertrophied left ventricle resisting filling",
+  "When is valve replacement indicated? — Severe stenosis with symptoms, or severe stenosis with reduced left ventricular function",
+  "What is the prognosis after symptoms begin without treatment? — Poor survival, often around two to three years"
+ ],
+ "mcqs": [
+  {
+   "q": "A 72-year-old man has exertional syncope, angina and breathlessness. Examination shows a slow-rising carotid pulse and a harsh ejection systolic murmur at the right upper sternal border radiating to the carotids. Which lesion best explains these findings?",
+   "o": [
+    "Mitral stenosis",
+    "Aortic stenosis",
+    "Aortic regurgitation",
+    "Mitral regurgitation",
+    "Tricuspid stenosis"
+   ],
+   "a": 1,
+   "e": "The classic triad of angina, syncope and breathlessness with a slow-rising pulse and carotid-radiating ejection systolic murmur indicates aortic stenosis. Mitral stenosis causes a diastolic murmur at the apex; aortic regurgitation causes an early diastolic murmur and wide pulse pressure; mitral regurgitation causes a pansystolic murmur at the apex radiating to the axilla; tricuspid stenosis causes a diastolic murmur at the lower left sternal edge."
+  },
+  {
+   "q": "Which finding is part of the classic symptomatic triad of aortic stenosis?",
+   "o": [
+    "Orthopnoea",
+    "Syncope",
+    "Haemoptysis",
+    "Pleuritic chest pain",
+    "Intermittent claudication"
+   ],
+   "a": 1,
+   "e": "Syncope is one of the classic triad symptoms of aortic stenosis, along with angina and breathlessness. Orthopnoea and haemoptysis are not part of the classic triad; pleuritic chest pain suggests pleural or pericardial disease; intermittent claudication suggests peripheral arterial disease."
+  },
+  {
+   "q": "A patient with severe aortic stenosis has a murmur that is loudest at the right upper sternal border. Where does this murmur typically radiate?",
+   "o": [
+    "To the axilla",
+    "To the carotid arteries",
+    "To the left shoulder",
+    "To the epigastrium",
+    "To the back between the scapulae"
+   ],
+   "a": 1,
+   "e": "Aortic stenosis murmur typically radiates to the carotid arteries. Radiation to the axilla suggests mitral regurgitation; to the left shoulder suggests pericarditis; to the epigastrium or back is not typical for aortic stenosis."
+  },
+  {
+   "q": "Which investigation is the definitive test to confirm the severity of aortic stenosis?",
+   "o": [
+    "Chest X-ray",
+    "Electrocardiogram",
+    "Transthoracic echocardiography",
+    "Cardiac catheterisation",
+    "Exercise treadmill test"
+   ],
+   "a": 2,
+   "e": "Transthoracic echocardiography is the definitive non-invasive test to assess valve area, gradient and severity of aortic stenosis. Chest X-ray may show calcification but cannot quantify severity; ECG shows left ventricular hypertrophy but is not definitive; cardiac catheterisation is invasive and reserved for selected cases; exercise testing is not used to define severity."
+  },
+  {
+   "q": "A 68-year-old with known aortic stenosis develops sudden exertional syncope. What is the most important immediate management principle?",
+   "o": [
+    "Start intravenous fluids",
+    "Avoid strenuous exertion and arrange urgent specialist review",
+    "Give sublingual nitrates",
+    "Perform immediate cardioversion",
+    "Discharge with routine outpatient follow-up"
+   ],
+   "a": 1,
+   "e": "Symptomatic aortic stenosis carries a poor prognosis without treatment; exertional syncope is a high-risk feature requiring avoidance of exertion and urgent specialist assessment. Intravenous fluids and nitrates can worsen hypotension; cardioversion is not indicated; routine discharge is unsafe."
+  },
+  {
+   "q": "Which statement about the natural history of aortic stenosis is correct?",
+   "o": [
+    "Symptoms usually resolve spontaneously within months",
+    "Once symptoms develop, untreated severe disease has a poor prognosis",
+    "It is always associated with cyanosis",
+    "It progresses rapidly in all patients within weeks",
+    "Antibiotics alone cure calcific aortic stenosis"
+   ],
+   "a": 1,
+   "e": "Once symptoms develop in severe aortic stenosis, untreated disease has a poor prognosis, often around two to three years. Symptoms do not resolve spontaneously; aortic stenosis is acyanotic; progression is variable, not always within weeks; antibiotics do not cure calcific valve disease."
+  },
+  {
+   "q": "A 70-year-old man presents with progressive dyspnea on exertion and chest pain on exertion. On examination, he has a harsh systolic ejection murmur at the right upper sternal border that radiates to his carotids. His pulse is slow-rising and his blood pressure is 110/70 mmHg. What is the most likely diagnosis?",
+   "o": [
+    "Aortic Stenosis",
+    "Hypertrophic Cardiomyopathy",
+    "Mitral Regurgitation",
+    "Aortic Regurgitation",
+    "Hypertension"
+   ],
+   "a": 0,
+   "e": "The classic triad of symptoms (angina, syncope, dyspnea) and the harsh systolic ejection murmur radiating to the carotids with a slow-rising pulse are diagnostic for aortic stenosis. Hypertrophic cardiomyopathy presents with a different murmur and symptoms. Mitral and aortic regurgitation have different murmur characteristics."
+  },
+  {
+   "q": "A 55-year-old man with a known bicuspid aortic valve presents with exertional dyspnea. His jugular venous pressure is elevated, and he has a 3/6 systolic ejection murmur at the right upper sternal border radiating to the carotids. What is the most appropriate next step in management?",
+   "o": [
+    "Start a beta-blocker",
+    "Refer for echocardiography",
+    "Start a diuretic",
+    "Refer for cardiac catheterization",
+    "Start an ACE inhibitor"
+   ],
+   "a": 1,
+   "e": "Echocardiography is the gold standard for diagnosing and quantifying aortic stenosis severity. Beta-blockers, diuretics, and ACE inhibitors do not treat the valve obstruction. Cardiac catheterization is for intervention planning, not initial diagnosis."
+  },
+  {
+   "q": "A 65-year-old woman with severe aortic stenosis is scheduled for aortic valve replacement. She develops a fever of 38.5°C and a new holosystolic murmur at the left lower sternal border. What is the most likely diagnosis?",
+   "o": [
+    "Aortic Stenosis Worsening",
+    "Mitral Regurgitation",
+    "Pneumonia",
+    "Endocarditis",
+    "Pericarditis"
+   ],
+   "a": 3,
+   "e": "The new holosystolic murmur and fever are classic for infective endocarditis, which can occur on a prosthetic or native valve. Aortic stenosis worsening would not cause a new holosystolic murmur. Mitral regurgitation is a complication, but the fever points to infection."
+  },
+  {
+   "q": "A 40-year-old man with severe aortic stenosis is found to have a bicuspid aortic valve on echocardiography. What is the most important long-term complication associated with this condition?",
+   "o": [
+    "Aortic Root Aneurysm",
+    "Heart Failure",
+    "Arrhythmias",
+    "Myocardial Infarction",
+    "Pulmonary Embolism"
+   ],
+   "a": 0,
+   "e": "Bicuspid aortic valves are strongly associated with progressive aortic root dilation and aneurysm formation, which increases the risk of aortic dissection. This is a distinct and critical complication compared to the general complications of aortic stenosis."
+  },
+  {
+   "q": "A 75-year-old man with severe aortic stenosis is found to have a left ventricular ejection fraction of 55% on echocardiography. What is the most appropriate management strategy?",
+   "o": [
+    "Medical therapy alone",
+    "Medical therapy with a diuretic",
+    "Surgical aortic valve replacement",
+    "Balloon valvuloplasty",
+    "Watchful waiting"
+   ],
+   "a": 2,
+   "e": "Surgical aortic valve replacement is the definitive treatment for symptomatic severe aortic stenosis, regardless of the LVEF. Medical therapy does not treat the obstruction and is palliative. Balloon valvuloplasty is a temporary measure with high restenosis rates in older patients."
+  },
+  {
+   "q": "A 25-year-old woman with severe aortic stenosis is planning to become pregnant. What is the most critical risk she faces during pregnancy?",
+   "o": [
+    "Sudden Cardiac Death",
+    "Heart Failure",
+    "Arrhythmias",
+    "Stroke",
+    "Renal Failure"
+   ],
+   "a": 0,
+   "e": "Pregnancy in severe aortic stenosis carries a high risk of sudden cardiac death, often due to hemodynamic compromise. Close monitoring and early intervention (often delivery) are essential to prevent this catastrophic outcome."
+  }
+ ],
+ "saqs": [
+  {
+   "q": "Describe the pathophysiology of symptomatic aortic stenosis and explain why angina occurs despite normal coronary arteries.",
+   "marks": 5,
+   "answer": "Aortic stenosis narrows the valve orifice, increasing left ventricular afterload. The ventricle generates higher pressure to eject blood, causing concentric hypertrophy and increased myocardial oxygen demand. Reduced coronary perfusion reserve and subendocardial ischaemia produce angina even when epicardial coronary arteries are normal."
+  },
+  {
+   "q": "List the classic symptomatic triad of aortic stenosis and two key examination findings.",
+   "marks": 5,
+   "answer": "The triad is angina, syncope and exertional dyspnoea. Examination shows a slow-rising, low-volume carotid pulse with narrow pulse pressure and a harsh ejection systolic murmur at the right upper sternal border radiating to the carotids."
+  },
+  {
+   "q": "Outline the echocardiographic criteria used to define severe aortic stenosis in an adult.",
+   "marks": 5,
+   "answer": "Severe aortic stenosis is defined by an aortic valve area of 1.0 cm² or less, an indexed valve area of 0.6 cm²/m² or less, a mean pressure gradient of 40 mmHg or more, or a peak jet velocity of 4.0 m/s or more."
+  },
+  {
+   "q": "A 68-year-old with severe symptomatic aortic stenosis is listed for valve replacement. Name two indications for intervention and one major complication if untreated.",
+   "marks": 5,
+   "answer": "Indications include symptoms such as angina, syncope or heart failure, and severe stenosis on echocardiography. Without treatment after symptom onset, prognosis is poor, with risks of progressive heart failure and sudden cardiac death."
+  },
+  {
+   "q": "Compare the typical causes of aortic stenosis in a young adult versus an elderly patient in a low-resource setting.",
+   "marks": 5,
+   "answer": "In young adults, aortic stenosis commonly results from a congenital bicuspid aortic valve or rheumatic valve disease. In elderly patients, it is usually due to age-related degenerative calcification of a previously normal tricuspid valve."
+  }
+ ],
+ "essays": [
+  {
+   "q": "Discuss aortic stenosis under the headings: causes, pathophysiology, clinical features, investigations, management and complications.",
+   "marks": 20,
+   "answer": "**Causes (4 marks)** Aortic stenosis results from narrowing of the aortic valve orifice. In elderly patients the commonest cause is age-related degenerative calcification of a tricuspid valve. In younger patients a congenital bicuspid aortic valve is common. Rheumatic fever can cause fused, thickened valve leaflets and remains important in low-resource settings. Rare causes include congenital valve disease and calcification associated with chronic kidney disease. **Pathophysiology (4 marks)** The narrowed valve increases left ventricular afterload. The ventricle responds with concentric hypertrophy to maintain cardiac output. Over time the ventricle cannot generate enough pressure to maintain stroke volume, leading to reduced cardiac output, exertional symptoms, pulmonary congestion and eventually left ventricular failure. **Clinical features (4 marks)** Patients are often asymptomatic until stenosis is severe. The classic triad is exertional angina, exertional syncope and exertional dyspnoea. Examination reveals a slow-rising, low-volume pulse, narrow pulse pressure, delayed aortic component of the second heart sound, a sustained apex beat and a harsh ejection systolic murmur at the right upper sternal border radiating to the carotids. A soft or absent second heart sound and a fourth heart sound may be present. **Investigations (4 marks)** A chest X-ray may show post-stenotic dilatation of the aorta and left ventricular enlargement. Electrocardiography shows left ventricular hypertrophy and strain. Echocardiography is the key test, confirming valve morphology, measuring valve area, mean pressure gradient and peak jet velocity, and assessing left ventricular function. Cardiac catheterisation is reserved for cases where non-invasive results are discordant. **Management (4 marks)** Asymptomatic patients require regular clinical review and echocardiography. Symptomatic severe aortic stenosis is treated by aortic valve replacement, either surgical or transcatheter, based on patient risk and anatomy. Balloon valvuloplasty may be used as a bridge in selected patients. Treat heart failure symptoms cautiously and manage comorbidities such as hypertension and atrial fibrillation. **Complications (4 marks)** Complications include progressive heart failure, atrial fibrillation, infective endocarditis, syncope-related injury and sudden cardiac death. Once symptoms develop, untreated severe aortic stenosis carries a poor prognosis, with median survival often around two to three years."
+  }
  ],
  "related": [
   "Bicuspid aortic valve",
   "Rheumatic heart disease",
-  "Hypertrophic cardiomyopathy",
-  "Transcatheter aortic valve replacement",
-  "Left ventricular hypertrophy"
+  "Infective endocarditis",
+  "Heart failure with preserved ejection fraction",
+  "Left ventricular hypertrophy",
+  "Transcatheter aortic valve implantation",
+  "Surgical aortic valve replacement",
+  "Aortic sclerosis"
  ],
  "kind": "disease",
- "model": "openai/gpt-oss-20b",
- "generatedAt": "2026-10-13",
+ "model": "zai/glm-4.7-flash",
+ "generatedAt": "2026-12-29",
+ "aiReview": {
+  "status": "passed",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "reviewedAt": "2026-12-29",
+  "fixRounds": 0,
+  "issues": []
+ },
  "reviewed": false
 }
