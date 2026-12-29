@@ -3,9 +3,8 @@ const decode = (s) => String(s || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1
 const tag = (xml, ...names) => { for (const n of names) { const m = new RegExp(`<${n}(?:\\s[^>]*)?>([\\s\\S]*?)</${n}>`, "i").exec(xml); if (m && decode(m[1])) return decode(m[1]); } return ""; };
 
 /** RSS, RDF, Atom and the WHO list, all turned into { title, url, text, date }. */
-import { HEALTH_NEWSROOMS } from "../../api/_lib/newsRules.js";
+import { HEALTH_NEWSROOMS, SERIOUS } from "../../api/_lib/newsRules.js";
 const hostOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
-const SERIOUS = /\b(outbreak|epidemic|pandemic|emergency|killed|deaths?|died|dead|fatal|poison\w*|arrest\w*|accus\w*|alleg\w*|charged|court|probe|scandal|fraud\w*|corrupt\w*|traffick\w*|seiz\w*|lawsuit|detain\w*|sued)\b/i;
 /** One health newsroom may carry a story alone, unless it is about an outbreak, deaths or an accusation. */
 export const aloneIsEnough = (i) => HEALTH_NEWSROOMS.has(hostOf(i.url)) && !SERIOUS.test(i.title);
 

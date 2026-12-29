@@ -147,8 +147,9 @@ ${sources.map((s, i) => `[${i + 1}] ${s.name}\n${s.title}\n${s.text}`).join("\n\
 export async function checkReport(body, env, ask = askGeminiReview) {
   const sources = cleanSources(body.sources), report = cleanReport(body.report);
   const prompt = `You are the medical editor of a health education site in Kenya. Check this article against its sources and against accepted medical knowledge (WHO, Kenya Ministry of Health).
+Today is ${new Date().toISOString().slice(0, 10)}. Dates up to today are in the past, and recent events may be newer than what you know: judge them by the sources.
 Flag only real errors: a statement about the event that the sources do not support or that contradicts them; a wrong date, place or figure; wrong or unsafe medical teaching; advice that could harm; alarm that the facts do not justify; a claim about a named person or organisation that the sources do not make.
-Do not comment on style. Reply with ONLY one JSON object: {"important": true or false (is this event of real significance to public health, patients or health students?), "issues": [{"problem": "one sentence", "fix": "one sentence"}]}
+Do not comment on style. Reply with ONLY one JSON object: {"important": true or false (is it worth reading for the public, patients or health students: health news, a research finding, or sound health teaching? false for business, party politics and trivia), "issues": [{"problem": "one sentence", "fix": "one sentence"}]}
 
 ARTICLE
 ${JSON.stringify(report)}

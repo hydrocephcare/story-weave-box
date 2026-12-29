@@ -131,7 +131,7 @@ if (guideRun) {
   // Spare stories are kept ready, because some are held back by the checks.
   const events = pickEvents(items, { known: known.filter((k) => !guideEvents.has(k.event)), max: look ? 12 : room * 3, ...(behind ? { least: 14, days: 7 } : {}), dropped });
   note(`Left out: ${[...lost].map(([why, l]) => `${l.length} ${why}`).join(", ") || "none"}.`);
-  if (look) for (const [why, l] of lost) for (const e of l.sort((a, b) => b.score - a.score).slice(0, 45)) note(`  x ${why} | ${e.score} | ${e.items.map((i) => i.source).join("+")} | ${e.title.slice(0, 110)}`);
+  if (look) for (const [why, l] of lost) for (const e of l.sort((a, b) => b.score - a.score).slice(0, 45)) note(`  x ${why} | ${e.score} | ${e.items.map((i) => i.source).join("+")} | ${new URL(e.items[0].url).hostname} | ${e.title.slice(0, 110)}`);
   for (const e of events) {
     note(`- ${e.score} ${e.event}: ${e.title} (${e.items.map((i) => i.name).join(", ")})`);
     if (look) continue;
