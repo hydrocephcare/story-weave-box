@@ -211,22 +211,22 @@ export function cleanPublicSlug(rawSlug: string | null | undefined, fallback = "
 export function stripRichText(input: string, maxLength?: number): string {
   const normalized = String(input || "")
     .replace(/<[^>]*>/g, " ")
-    .replace(/!\\[[^\\]]*\\]\\((.*?)\\)/g, " ")
-    .replace(/\\[([^\\]]+)\\]\\((.*?)\\)/g, "$1")
-    .replace(/^#+\\s+/gm, "")
-    .replace(/[\\*_\\`>|]/g, " ")
-    .replace(/#\\w+/g, "")
-    .replace(/\\s+/g, " ")
+    .replace(/!\[[^\]]*\]\((.*?)\)/g, " ")
+    .replace(/\[([^\]]+)\]\((.*?)\)/g, "$1")
+    .replace(/^#+\s+/gm, "")
+    .replace(/[*_\x60>|]/g, " ")
+    .replace(/#\w+/g, "")
+    .replace(/\s+/g, " ")
     .trim();
   return typeof maxLength === "number" && maxLength > 0 ? normalized.slice(0, maxLength) : normalized;
 }
 
 export function examSummary(content: string | undefined | null): string {
   const source = content || "";
-  const count = (source.match(/^\\s*(?:[-*]\\s*)?\\(?A[.)]\\s/gm) || []).length;
+  const count = (source.match(/^\s*(?:[-*]\s*)?\(?A[.)]\s/gm) || []).length;
   if (count < 5) return "";
-  const hasAnswers = (source.match(/^\\W*(?:\\*\\*)?\\s*(?:correct )?answer\\b/gim) || []).length >= count / 2;
-  return `${count} multiple-choice questions${hasAnswers ? " with answers" : ""} for exam practice.`;
+  const hasAnswers = (source.match(/^\W*(?:\*\*)?\s*(?:correct )?answer\b/gim) || []).length >= count / 2;
+  return count + " multiple-choice questions" + (hasAnswers ? " with answers" : "") + " for exam practice.";
 }
 
 export function readableSummary(
@@ -234,19 +234,19 @@ export function readableSummary(
   content: string | undefined | null,
   maxLength = 140,
 ): string {
-  const messy = (value: string) => /#{2,}|\\s[-–—]\\s[-–—]\\s|^\\d+[.)]\\s|\\*\\*|\\|/.test(value);
+  const messy = (value: string) => /#{2,}|\s[-–—]\s[-–—]\s|^\d+[.)]\s|\*\*|\|/.test(value);
   const cleanDescription = stripRichText(description || "");
   if (cleanDescription.length >= 40 && !messy(description || "")) return cleanDescription.slice(0, maxLength);
   const exam = examSummary(content);
   if (exam) return exam.slice(0, maxLength);
-  const lines = (content || "").replace(/\\r\\n/g, "\\n").split("\\n");
+  const lines = (content || "").replace(/\r\n/g, "\n").split("\n");
   for (let i = 0; i < lines.length; i++) {
     const raw = lines[i].trim();
-    const plain = stripRichText(raw.replace(/^([-*•]|\\d+[.)])\\s+/, ""));
+    const plain = stripRichText(raw.replace(/^([-*•]|\d+[.)])\s+/, ""));
     if (!plain || plain.length < 50 || !/[.!?]$/.test(plain)) continue;
-    if (/^(#|!\\[|\\||-{3,}|>|\`\`\`)/.test(raw)) continue;
-    if (/^(school of|department of|university of|section [a-d]\\b|instructions|answer all|time:|date:|note:|explanation|rationale|remember|clinical significance|answer|correct answer|question|q\\d+|\\d+[.)]|attempt all)/i.test(plain)) continue;
-    if (/\\?$/.test(plain) || /source pages?|transcription|original paper|scanned|scan\\b/i.test(plain) || plain === plain.toUpperCase()) continue;
+    if (/^(#|!\[|\||-{3,}|>)/.test(raw) || raw.startsWith(String.fromCharCode(96).repeat(3))) continue;
+    if (/^(school of|department of|university of|section [a-d]\b|instructions|answer all|time:|date:|note:|explanation|rationale|remember|clinical significance|answer|correct answer|question|q\d+|\d+[.)]|attempt all)/i.test(plain)) continue;
+    if (/\?$/.test(plain) || /source pages?|transcription|original paper|scanned|scan\b/i.test(plain) || plain === plain.toUpperCase()) continue;
     return plain.slice(0, maxLength);
   }
   return cleanDescription.slice(0, maxLength) || "";
@@ -258,31 +258,31 @@ export function buildStaticNoteMeta(note: {
   unit: string;
   description?: string | null;
 }): { title: string; description: string } {
-  const unit = /obstetrics\\s*&\\s*gynaecology/i.test(note.unit) ? "O&G" : note.unit;
+  const unit = /obstetrics\s*&\s*gynaecology/i.test(note.unit) ? "O&G" : note.unit;
   const candidates = [
-    `${note.title} | Year ${note.year} ${unit} Notes`,
-    `${note.title} | Year ${note.year} Notes`,
+    note.title + " | Year " + note.year + " " + unit + " Notes",
+    note.title + " | Year " + note.year + " Notes",
     note.title,
   ];
   let title = candidates.find((candidate) => candidate.length <= 60) || note.title;
   if (title.length > 60) {
     const shortened = title.slice(0, 59);
     const boundary = shortened.lastIndexOf(" ");
-    title = `${shortened.slice(0, boundary > 40 ? boundary : 59).trimEnd()}…`;
+    title = shortened.slice(0, boundary > 40 ? boundary : 59).trimEnd() + "…";
   }
   const plain = stripRichText(note.description || "");
   let description = plain;
   if (plain.length > 160) {
     const cut = plain.slice(0, 159);
     const boundary = cut.lastIndexOf(" ");
-    description = `${cut.slice(0, boundary > 120 ? boundary : 159).replace(/[,:;—-]+$/, "").trimEnd()}…`;
+    description = cut.slice(0, boundary > 120 ? boundary : 159).replace(/[,:;—-]+$/, "").trimEnd() + "…";
   }
   return { title, description };
 }
 
 export function extractFirstImageFromContent(content: string): string | null {
   if (!content) return null;
-  const markdown = content.match(/!\\[[^\\]]*\\]\\((https?:\\/\\/[^\\s)]+)\\)/i)?.[1];
+  const markdown = content.match(/!\[[^\]]*\]\((https?:\/\/[^\s)]+)\)/i)?.[1];
   if (markdown) return markdown;
   const html = content.match(/<img[^>]+src=["']([^"']+)["'][^>]*>/i)?.[1];
   return html && !html.startsWith("data:image/") ? html : null;
@@ -291,15 +291,15 @@ export function extractFirstImageFromContent(content: string): string | null {
 export function slugifyText(value: string): string {
   return String(value || "").toLowerCase().trim()
     .replace(/&/g, " and ")
-    .replace(/[^a-z0-9\\s-]/g, "")
-    .replace(/\\s+/g, "-")
+    .replace(/[^a-z0-9\s-]/g, "")
+    .replace(/\s+/g, "-")
     .replace(/-+/g, "-")
     .replace(/^-|-$/g, "");
 }
 
 export function buildStoryPath(story: { id: string; title: string; slug?: string | null }): string {
-  if (story.slug) return `/stories/${story.slug}`;
-  return `/stories/${story.id}-${slugifyText(story.title) || "story"}`;
+  if (story.slug) return "/stories/" + story.slug;
+  return "/stories/" + story.id + "-" + (slugifyText(story.title) || "story");
 }
 
 export function storySlugBase(title: string): string {
@@ -322,7 +322,7 @@ export function buildKeywords(topic: string, extra: string[] = []): string {
 }
 
 export const shareCard = (title: string, kind = "Ompath Study") =>
-  `${SITE_URL}/api/note-card?title=${encodeURIComponent(title.split(/ [|–] /)[0].slice(0, 110))}&kind=${encodeURIComponent(kind)}`;
+  SITE_URL + "/api/note-card?title=" + encodeURIComponent(title.split(/ [|–] /)[0].slice(0, 110)) + "&kind=" + encodeURIComponent(kind);
 
 type DynamicMetaConfig = {
   title: string;
@@ -346,9 +346,9 @@ export function updateMetaTags({
   if (typeof document === "undefined") return;
   document.title = title;
   const picture = image && !/og-default/.test(image) ? image : shareCard(title);
-  const path = window.location.pathname.replace(/\\/+$/, "") || "/";
-  const canonicalUrl = url || `${SITE_URL}${path}`;
-  const keywordContent = metaKeywords?.length ? metaKeywords.join(", ") : buildKeywords(title);
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+  const canonicalUrl = url || SITE_URL + path;
+  const keywordContent = metaKeywords && metaKeywords.length ? metaKeywords.join(", ") : buildKeywords(title);
   const tags = [
     { name: "description", content: description },
     { name: "keywords", content: keywordContent },
@@ -364,7 +364,7 @@ export function updateMetaTags({
   ];
   for (const tag of tags) {
     if (!tag.content) continue;
-    const selector = tag.name ? `meta[name="${tag.name}"]` : `meta[property="${tag.property}"]`;
+    const selector = tag.name ? 'meta[name="' + tag.name + '"]' : 'meta[property="' + tag.property + '"]';
     let element = document.querySelector(selector);
     if (!element) {
       element = document.createElement("meta");
