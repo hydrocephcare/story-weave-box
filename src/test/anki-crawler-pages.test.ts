@@ -17,7 +17,7 @@ describe("crawler pages for the directory", () => {
     async (path) => {
       const { status, html } = await page(path);
       expect(status).toBe(200);
-      expect(html).toContain(`<title>${PAGE_META[path].title}</title>`);
+      expect(html).toContain(`<title>${PAGE_META[path as keyof typeof PAGE_META].title}</title>`);
       expect(html).toContain(`<link rel="canonical" href="${ORIGIN}${path}" />`);
       expect(html).not.toContain("noindex");
       const schema = html.match(/<script type="application\\/ld\\+json">([\\s\\S]*?)<\\/script>/);
