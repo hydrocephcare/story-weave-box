@@ -464,5 +464,439 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "A lung abscess is a pocket of pus inside the lung, often caused by inhaling mouth or stomach contents. Patients may feel very unwell with fever and cough. Ask about events that could let material enter the lungs, such as reduced consciousness, alcohol use, seizures, stroke, or poor swallowing. Then examine carefully for fever, rapid breathing, and chest signs. A focused exam can suggest an abscess but cannot confirm it or identify the organism.",
+    "b": [
+     "Ask about fever, chills, night sweats, weight loss, and appetite loss over days to weeks.",
+     "Ask about cough, sputum amount and colour, and whether sputum smells foul or contains blood.",
+     "Ask about reduced consciousness, sedation, alcohol misuse, seizures, stroke, or difficulty swallowing.",
+     "Ask about recent pneumonia, chest infection, tuberculosis, HIV risk, or recent intubation.",
+     "Ask about smoking, poor oral health, dental disease, and recent general anaesthesia.",
+     "Measure temperature, pulse, respiratory rate, blood pressure, and oxygen saturation.",
+     "Inspect for fever, dehydration, clubbing, and signs of poor oral hygiene or dental sepsis.",
+     "Palpate the chest for reduced chest expansion and tenderness.",
+     "Percuss the chest; dullness may suggest consolidation or a nearby fluid collection.",
+     "Auscultate for bronchial breathing over consolidation, crackles, or reduced air entry.",
+     "Look for signs of pleural effusion or empyema, such as reduced movement and dullness to percussion.",
+     "Bedside examination cannot confirm an abscess, measure its size, or identify the causative organism."
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "Tests help confirm the presence of a lung cavity, assess severity, identify likely organisms, and exclude mimics such as tuberculosis or cancer. In low-resource settings, chest X-ray is often the first available test, while ultrasound and CT may be limited. Sputum and blood cultures guide antibiotics when obtainable. Always interpret results together with the clinical picture.",
+    "b": [
+     "Chest X-ray: look for a cavity with an air–fluid level, often with surrounding consolidation.",
+     "Chest ultrasound: detects pleural fluid, empyema, and guides safe drainage if needed.",
+     "CT chest: best test to define cavity size, wall thickness, and complications.",
+     "Sputum Gram stain and culture: may show mixed organisms or anaerobes; anaerobes are hard to culture.",
+     "Blood culture: positive in some cases, especially with sepsis or secondary spread.",
+     "Full blood count: raised white cell count supports infection but is not specific.",
+     "C-reactive protein or erythrocyte sedimentation rate: raised in infection and inflammation.",
+     "HIV testing: important in East Africa because HIV increases risk of lung abscess and tuberculosis.",
+     "Sputum AFB smear and culture or GeneXpert: excludes tuberculosis, a key mimic.",
+     "If CT is unavailable, rely on chest X-ray and clinical response; repeat imaging if no improvement."
+    ],
+    "t": [
+     {
+      "a": "Chest X-ray",
+      "b": "Answers whether a cavity with air–fluid level is present. A thick-walled cavity with an air–fluid level supports lung abscess."
+     },
+     {
+      "a": "CT chest",
+      "b": "Answers cavity size, wall thickness, and complications. CT is more sensitive than X-ray for small or deep lesions."
+     },
+     {
+      "a": "Sputum culture",
+      "b": "Answers likely organism. Anaerobes may not grow on routine culture; negative culture does not exclude anaerobic infection."
+     },
+     {
+      "a": "Blood culture",
+      "b": "Answers whether bacteria are in the bloodstream. Positive results support severe or secondary infection."
+     },
+     {
+      "a": "Full blood count",
+      "b": "Answers whether infection is likely. Raised white cell count supports infection but is not diagnostic."
+     },
+     {
+      "a": "HIV test",
+      "b": "Answers whether immunosuppression is present. Positive HIV increases risk of abscess and tuberculosis."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "A lung abscess is diagnosed clinically and radiologically as a localised collection of pus within lung tissue, usually forming a cavity of 2 cm or more. Acute abscess develops within 4 to 6 weeks; chronic abscess persists beyond that. Severity is judged by sepsis signs, cavity size, response to antibiotics, and complications such as empyema or rupture into the pleural space.",
+    "b": [
+     "Primary abscess follows aspiration of infected oropharyngeal secretions.",
+     "Secondary abscess arises from pneumonia, sepsis, infected emboli, or nearby infection.",
+     "Acute lung abscess develops within 4 to 6 weeks.",
+     "Chronic lung abscess persists beyond 4 to 6 weeks.",
+     "Cavity usually measures 2 cm or more and contains pus or necrotic debris.",
+     "Putrid or foul sputum suggests anaerobic infection.",
+     "Multiple cavities suggest septic emboli or staphylococcal infection.",
+     "Severe disease is suggested by sepsis, hypotension, hypoxia, empyema, or failure to improve on antibiotics."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "Several chest conditions can resemble lung abscess, including pneumonia with cavitation, tuberculosis, lung cancer, bronchiectasis, empyema, and infected lung cysts or bullae. Distinguishing them matters because treatment differs, especially for tuberculosis and malignancy. Imaging, sputum tests, and sometimes biopsy are needed to separate them.",
+    "b": [
+     "Community-acquired pneumonia: consolidation without a defined cavity; responds to standard antibiotics.",
+     "Tuberculosis: chronic cough, weight loss, night sweats; upper lobe cavitation; confirm with sputum AFB tests.",
+     "Lung cancer: older smoker, weight loss, thick irregular cavity wall; consider biopsy if not improving.",
+     "Bronchiectasis: chronic productive cough with repeated infections; dilated airways on CT.",
+     "Empyema: pus in the pleural space, not within lung parenchyma; ultrasound shows pleural fluid.",
+     "Infected cyst or bulla: thin-walled cavity with air–fluid level; history of underlying lung disease."
+    ],
+    "t": [
+     {
+      "a": "Pneumonia",
+      "b": "Consolidation without a well-defined cavity; usually responds to standard antibiotics."
+     },
+     {
+      "a": "Tuberculosis",
+      "b": "Chronic symptoms, upper lobe cavitation, positive AFB smear or molecular test."
+     },
+     {
+      "a": "Lung cancer",
+      "b": "Thick irregular cavity wall, weight loss, older age; biopsy may be needed."
+     },
+     {
+      "a": "Bronchiectasis",
+      "b": "Chronic sputum and recurrent infection; CT shows dilated bronchi."
+     },
+     {
+      "a": "Empyema",
+      "b": "Pleural fluid collection outside the lung; ultrasound-guided drainage may be required."
+     },
+     {
+      "a": "Infected cyst or bulla",
+      "b": "Thin-walled cavity; underlying lung disease and sudden onset may be present."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "A lung abscess is a pocket of pus inside the lung, usually caused by inhaling infected mouth or stomach contents. Most patients improve with antibiotics and support; drainage or surgery is reserved for failure or complications.",
+    "b": [
+     "Assess airway, breathing and circulation; give oxygen if saturation is low and start fluids if the patient is dehydrated or septic.",
+     "Obtain sputum and blood cultures before antibiotics when possible, but do not delay treatment to collect them.",
+     "Start empiric antibiotics covering anaerobes and common aerobes; amoxicillin-clavulanate is a common first choice where available.",
+     "Add metronidazole only if anaerobic coverage is thought inadequate; do not add it to co-amoxiclav because clavulanate already provides anaerobic activity.",
+     "Review response after 48 to 72 hours: fever, cough, sputum volume and oxygen need should improve.",
+     "Continue antibiotics until the cavity shrinks and symptoms resolve, often several weeks; stop only when clinical and radiographic improvement is clear.",
+     "Consider image-guided drainage or surgery for large abscesses, empyema, bronchopleural fistula, failure to improve, or suspected tumour or foreign body.",
+     "Refer early when safe drainage, bronchoscopy, or thoracic surgery is not available locally."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "Antibiotics can cause side effects and interact with other medicines. Knowing the main problems lets you act quickly and keep treatment safe.",
+    "b": [
+     "Amoxicillin-clavulanate may cause diarrhoea, rash or liver irritation; stop and review if severe diarrhoea, jaundice or a widespread rash develops.",
+     "Metronidazole can cause metallic taste, nausea, dark urine and rarely nerve tingling with long use; avoid alcohol during treatment and for at least 48 hours after because of a disulfiram-like reaction.",
+     "Clindamycin may cause diarrhoea, including severe Clostridioides difficile colitis; stop and assess if watery or bloody diarrhoea occurs.",
+     "Aminoglycosides, if used, can damage hearing and kidneys; check hearing and urine output and avoid when kidney function is poor.",
+     "Warfarin effect may increase with metronidazole or some antibiotics; check the INR and adjust the anticoagulant dose.",
+     "Avoid fluoroquinolones in pregnancy and in children unless clearly indicated and no safer option exists."
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "An abscess can spread into the pleural space, bleed into the airway, or track through the chest wall. Early recognition prevents death and reduces the need for surgery.",
+    "b": [
+     "Rupture into the pleural space causes empyema: new pleuritic pain, worsening breathlessness, fever and a dull percussion note with reduced breath sounds.",
+     "Bronchopleural fistula may cause a persistent air leak after drainage and sudden worsening of sepsis.",
+     "Massive haemoptysis is bleeding from the abscess cavity; position the patient on the bleeding side and call for urgent help.",
+     "Septic emboli from right-sided infection can seed other organs and cause new fever or focal signs.",
+     "Escalate when there is sepsis, respiratory failure, large pleural collection, failure to improve after 72 hours of correct antibiotics, or haemodynamic instability.",
+     "Urgent referral is needed for chest tube insertion, bronchoscopy, or cardiothoracic surgery when available."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Other illnesses and habits change how an abscess presents, how it responds to treatment, and what complications are likely.",
+    "b": [
+     "HIV increases risk of atypical organisms, tuberculosis, Kaposi sarcoma and lymphoma that can mimic an abscess; sputum culture and TB testing are important.",
+     "Tuberculosis can cause cavitary lung disease that looks like an abscess; consider TB when response to antibiotics is poor, especially with weight loss or night sweats.",
+     "Malnutrition delays healing and worsens outcomes; assess nutrition and support feeding where possible.",
+     "Pregnancy changes antibiotic choice; avoid tetracyclines and use fluoroquinolones only when essential.",
+     "Diabetes impairs immune control and increases staphylococcal and mixed infections; check glucose and treat hyperglycaemia.",
+     "Alcohol misuse raises aspiration risk and is linked to poor oral hygiene and anaerobic infection.",
+     "Herbal remedies may interact with antibiotics or delay care; ask about them and document use.",
+     "Kidney or liver failure alters drug clearance and toxicity risk; choose drugs carefully and monitor closely.",
+     "Very young and very old patients may not show classic fever or cough; look for drowsiness, poor feeding, or new confusion."
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Children, pregnant people, older adults, people with HIV, and patients in low-resource hospitals need adapted assessment and treatment plans.",
+    "b": [
+     "Children may aspirate foreign bodies or develop abscess after severe pneumonia; consider bronchoscopy if one-sided symptoms persist.",
+     "Pregnant patients need fetal-safe antibiotics and early obstetric input if sepsis develops.",
+     "Older adults often have stroke, sedation or swallowing problems; aspiration prevention and careful feeding matter.",
+     "People with HIV need CD4 count, TB testing and broader microbiological evaluation; immune suppression changes likely pathogens.",
+     "In low-resource settings, delayed presentation, limited imaging and antibiotic stock-outs are common; use clinical judgement, oral step-down when safe, and refer early for drainage.",
+     "Prevention includes treating dental disease, reducing alcohol misuse, positioning unconscious patients, and good oral hygiene."
+    ]
+   }
+  ],
+  "facts": [
+   "Abscess cavity size is 2 cm or more.",
+   "Acute abscess forms within 4 to 6 weeks.",
+   "Chronic abscess persists beyond 6 weeks.",
+   "Right lower lobe is the most common site.",
+   "Foul-smelling sputum suggests anaerobic infection.",
+   "Multiple cavities suggest septic emboli.",
+   "Cavity wall is thick and irregular.",
+   "Putrid sputum is a hallmark of anaerobes."
+  ],
+  "mnemonics": [
+   {
+    "n": "RIPE",
+    "t": "First-line TB drugs: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol. Used to remember the core regimen for tuberculosis treatment."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "What is the typical chest X-ray finding in a lung abscess?",
+    "a": "A cavity 2 cm or more in diameter, often with an air-fluid level, surrounded by consolidation.",
+    "hot": true
+   },
+   {
+    "q": "How does a lung abscess differ from empyema?",
+    "a": "Lung abscess is a cavity within the lung parenchyma containing pus; empyema is pus in the pleural space between the lung and chest wall.",
+    "hot": true
+   },
+   {
+    "q": "Which antibiotic is avoided in suspected Klebsiella lung abscess and why?",
+    "a": "Co-amoxiclav is often avoided or used with caution in Klebsiella because of rising resistance and beta-lactamase production; alternative coverage is required.",
+    "hot": true
+   },
+   {
+    "q": "What is the recommended duration of antibiotic treatment for a lung abscess?",
+    "a": "Typically 3 to 6 weeks, guided by clinical improvement and repeat imaging; chronic cases may require longer therapy.",
+    "hot": true
+   },
+   {
+    "q": "When is surgical intervention indicated for a lung abscess?",
+    "a": "Surgery is indicated for large abscesses (>6 cm), failure of medical management after 4-6 weeks, haemoptysis, or suspected malignancy.",
+    "hot": true
+   },
+   {
+    "q": "How does aspiration pneumonia lead to lung abscess formation?",
+    "a": "Aspiration introduces oropharyngeal bacteria into the lung parenchyma, causing tissue necrosis and liquefaction that forms a pus-filled cavity.",
+    "hot": true
+   },
+   {
+    "q": "What warning sign suggests a lung abscess has ruptured into the pleural space?",
+    "a": "Sudden onset of pleuritic chest pain and dyspnoea, with new pleural effusion or empyema on imaging.",
+    "hot": true
+   },
+   {
+    "q": "Which patient group is at highest risk for lung abscess and why?",
+    "a": "Adults with poor oral hygiene, alcohol misuse, or impaired consciousness are at highest risk due to increased aspiration risk.",
+    "hot": true
+   },
+   {
+    "q": "What is the commonest site of aspiration lung abscess in an upright patient?",
+    "a": "The right lower lobe.",
+    "hot": true
+   },
+   {
+    "q": "Most common microbial cause of primary lung abscess?",
+    "a": "Anaerobic mouth organisms, particularly Prevotella and Fusobacterium species.",
+    "hot": true
+   },
+   {
+    "q": "Lung abscess persisting beyond 6 weeks despite treatment. First consider?",
+    "a": "Resistant organisms, structural issues (bronchial obstruction), or underlying malignancy.",
+    "hot": true
+   },
+   {
+    "q": "A traveller has a single right-lobe liver abscess with 'anchovy-paste' pus. Treatment?",
+    "a": "Antibiotics (e.g., co-amoxiclav or doxycycline) are the mainstay; drainage is reserved for large or complicated abscesses.",
+    "past": true
+   },
+   {
+    "q": "A stable patient on day 5 has a right iliac fossa appendix mass without abscess. Best approach?",
+    "a": "Continue conservative management with antibiotics; interval imaging in 6-8 weeks to confirm resolution.",
+    "past": true
+   },
+   {
+    "q": "Which imaging investigation is useful when a tubo-ovarian abscess or another pelvic diagnosis is suspected?",
+    "a": "Ultrasound is the first-line investigation; CT may be used for complex cases.",
+    "past": true
+   },
+   {
+    "q": "A tubo-ovarian abscess is best described as?",
+    "a": "A complex adnexal mass containing fluid, pus, and inflammatory tissue, usually complicating pelvic inflammatory disease.",
+    "past": true
+   },
+   {
+    "q": "A 29-year-old woman with pelvic inflammatory disease develops a tubo-ovarian abscess. She is septic. What is the immediate management priority?",
+    "a": "Emergency surgical consultation and possible drainage, alongside broad-spectrum intravenous antibiotics.",
+    "past": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 55-year-old man with alcoholism presents with fever, rigors, and a cough productive of large amounts of foul-smelling, blood-stained sputum. A chest X-ray shows a large, air-fluid level in the right lower lobe. What is the most likely causative organism?",
+    "o": [
+     "Staphylococcus aureus",
+     "Streptococcus pneumoniae",
+     "Bacteroides fragilis",
+     "Klebsiella pneumoniae"
+    ],
+    "a": 2,
+    "e": "Foul-smelling sputum and a right lower lobe cavity are classic for anaerobic infection, most commonly Bacteroides fragilis."
+   },
+   {
+    "q": "A 70-year-old man with a history of chronic obstructive pulmonary disease (COPD) is admitted with a 5-day history of productive cough and fever. A chest X-ray reveals a cavitary lesion in the right upper lobe. Which of the following is the most appropriate initial management?",
+    "o": [
+     "Empiric antibiotic therapy with amoxicillin-clavulanate",
+     "Immediate surgical drainage",
+     "Empiric antibiotic therapy with ceftriaxone",
+     "Bronchoscopy with lavage"
+    ],
+    "a": 0,
+    "e": "Most lung abscesses are managed initially with a course of antibiotics, as surgical drainage is reserved for complications or failure of medical therapy."
+   },
+   {
+    "q": "A 30-year-old woman with a history of intravenous drug use presents with fever, pleuritic chest pain, and a cough. A chest X-ray shows multiple cavitary lesions in the upper lobes. What is the most likely diagnosis?",
+    "o": [
+     "Tuberculosis",
+     "Lung abscess",
+     "Lung cancer",
+     "Septic emboli"
+    ],
+    "a": 0,
+    "e": "Multiple upper lobe cavities with surrounding infiltrates are a classic radiographic presentation of pulmonary tuberculosis."
+   },
+   {
+    "q": "A patient with a lung abscess is being treated with amoxicillin-clavulanate. After 2 weeks of therapy, there is no clinical improvement. Which of the following is the most appropriate next step?",
+    "o": [
+     "Add metronidazole to the regimen",
+     "Perform a CT scan to evaluate for complications",
+     "Switch to a different antibiotic class",
+     "Discontinue antibiotics and consider surgery"
+    ],
+    "a": 1,
+    "e": "Amoxicillin-clavulanate provides robust anaerobic coverage; adding metronidazole is redundant. The lack of response suggests a resistant organism or a structural issue, necessitating a change in antibiotics."
+   },
+   {
+    "q": "A 40-year-old man with a large lung abscess is being managed medically. Which of the following is a red flag that suggests the abscess may have ruptured into the pleural space?",
+    "o": [
+     "Development of a pleural rub",
+     "Worsening fever and productive cough",
+     "Sudden onset of severe pleuritic chest pain",
+     "Appearance of a new air-fluid level on X-ray"
+    ],
+    "a": 2,
+    "e": "A sudden, severe pleuritic chest pain is a hallmark sign of a lung abscess rupturing into the pleural space, causing a pneumothorax or empyema."
+   },
+   {
+    "q": "A 25-year-old woman with a history of pelvic inflammatory disease presents with fever, lower abdominal pain, and a palpable adnexal mass. A transvaginal ultrasound confirms a complex adnexal mass with internal echoes. What is the most likely diagnosis?",
+    "o": [
+     "Appendicitis",
+     "Ovarian cyst",
+     "Ectopic pregnancy",
+     "Tubo-ovarian abscess"
+    ],
+    "a": 3,
+    "e": "A complex adnexal mass with internal echoes in a patient with PID is the classic presentation of a tubo-ovarian abscess."
+   },
+   {
+    "q": "A patient with a lung abscess is being treated with antibiotics. Which of the following is the most important nursing intervention to prevent aspiration?",
+    "o": [
+     "Encourage a high-protein diet",
+     "Elevate the head of the bed and provide oral care",
+     "Position the patient in the supine position",
+     "Administer prophylactic steroids"
+    ],
+    "a": 1,
+    "e": "Elevating the head of the bed and providing oral care are crucial to reduce the risk of aspiration, especially in patients with impaired consciousness."
+   },
+   {
+    "q": "A 60-year-old man with a lung abscess is being treated with a combination of antibiotics. Which of the following is the most common complication of this condition?",
+    "o": [
+     "Pulmonary fibrosis",
+     "Chronic bronchitis",
+     "Pneumothorax",
+     "Empyema"
+    ],
+    "a": 3,
+    "e": "Rupture of the abscess into the pleural space is a serious complication that can lead to empyema."
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 65-year-old man with a history of heavy alcohol use presents with a 5-day history of fever, productive cough, and pleuritic chest pain. On examination, he is tachycardic and has a fever of 38.5°C. His breath sounds are diminished in the right lower lung field, and he has a pleural rub. A chest X-ray shows a large, air-fluid level in the right lower lobe.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Lung abscess, likely secondary to aspiration pneumonia."
+     },
+     {
+      "q": "What is the most appropriate initial management?",
+      "a": "Start empiric antibiotic therapy targeting anaerobes (e.g., amoxicillin-clavulanate) and provide supportive care."
+     },
+     {
+      "q": "What is the most critical complication to monitor for?",
+      "a": "Rupture into the pleural space, which can cause empyema or pneumothorax."
+     }
+    ]
+   },
+   {
+    "v": "A 28-year-old woman with a history of pelvic inflammatory disease presents with fever, severe lower abdominal pain, and a palpable tender mass in the right adnexal region. A transvaginal ultrasound confirms a complex, multiloculated mass with internal echoes.",
+    "qs": [
+     {
+      "q": "What is the most likely diagnosis?",
+      "a": "Tubo-ovarian abscess."
+     },
+     {
+      "q": "What is the most important initial management step?",
+      "a": "Administer broad-spectrum intravenous antibiotics to treat the infection."
+     },
+     {
+      "q": "When is surgical intervention indicated?",
+      "a": "Surgery is indicated if the abscess is unresponsive to antibiotics, is large (>5 cm), or if there is a complication like rupture."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming a single cavitary lesion is always a lung abscess without considering tuberculosis.",
+   "Adding metronidazole to amoxicillin-clavulanate for a non-responsive lung abscess, as the latter already provides excellent anaerobic coverage.",
+   "Focusing only on the chest X-ray and not considering the patient's risk factors (e.g., alcoholism, aspiration) when making a diagnosis.",
+   "Delaying antibiotic therapy in a patient with a suspected lung abscess, which can worsen the outcome.",
+   "Treating a lung abscess with a single antibiotic, which is insufficient for the polymicrobial nature of the infection.",
+   "Disregarding the need for surgical drainage in a patient with a large abscess that is not responding to antibiotics.",
+   "Failing to monitor for complications like empyema or pneumothorax in a patient with a lung abscess.",
+   "Not providing adequate oral care and positioning to prevent aspiration in high-risk patients."
+  ],
+  "exam": [
+   "What is the typical chest X-ray finding in a lung abscess? — A cavity 2 cm or more in diameter, often with an air-fluid level, surrounded by consolidation.",
+   "How does a lung abscess differ from empyema? — Lung abscess is a cavity within the lung parenchyma containing pus; empyema is pus in the pleural space between the lung and chest wall.",
+   "Which antibiotic is avoided in suspected Klebsiella lung abscess and why? — Co-amoxiclav is often avoided or used with caution in Klebsiella because of rising resistance and beta-lactamase production; alternative coverage is required.",
+   "What is the recommended duration of antibiotic treatment for a lung abscess? — Typically 3 to 6 weeks, guided by clinical improvement and repeat imaging; chronic cases may require longer therapy.",
+   "When is surgical intervention indicated for a lung abscess? — Surgery is indicated for large abscesses (>6 cm), failure of medical management after 4-6 weeks, haemoptysis, or suspected malignancy.",
+   "How does aspiration pneumonia lead to lung abscess formation? — Aspiration introduces oropharyngeal bacteria into the lung parenchyma, causing tissue necrosis and liquefaction that forms a pus-filled cavity.",
+   "What warning sign suggests a lung abscess has ruptured into the pleural space? — Sudden onset of pleuritic chest pain and dyspnoea, with new pleural effusion or empyema on imaging.",
+   "Which patient group is at highest risk for lung abscess and why? — Adults with poor oral hygiene, alcohol misuse, or impaired consciousness are at highest risk due to increased aspiration risk.",
+   "What is the commonest site of aspiration lung abscess in an upright patient? — The right lower lobe.",
+   "Most common microbial cause of primary lung abscess? — Anaerobic mouth organisms, particularly Prevotella and Fusobacterium species.",
+   "Lung abscess persisting beyond 6 weeks despite treatment. First consider? — Resistant organisms, structural issues (bronchial obstruction), or underlying malignancy.",
+   "A traveller has a single right-lobe liver abscess with 'anchovy-paste' pus. Treatment? — Antibiotics (e.g., co-amoxiclav or doxycycline) are the mainstay; drainage is reserved for large or complicated abscesses.",
+   "A stable patient on day 5 has a right iliac fossa appendix mass without abscess. Best approach? — Continue conservative management with antibiotics; interval imaging in 6-8 weeks to confirm resolution.",
+   "Which imaging investigation is useful when a tubo-ovarian abscess or another pelvic diagnosis is suspected? — Ultrasound is the first-line investigation; CT may be used for complex cases."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-29",
+  "checked": "2026-12-29"
+ }
 }

@@ -395,5 +395,516 @@
   "fixRounds": 0,
   "issues": []
  },
- "reviewed": false
+ "reviewed": false,
+ "deep": {
+  "sections": [
+   {
+    "h": "Bedside: history and how to examine",
+    "p": "In plain words: when a patient taking an NSAID feels unwell, the clinician asks about stomach pain, black stools, breathing difficulty, swelling, and urine changes, then examines the abdomen, blood pressure, pulse, and legs for fluid. For the medical student: this focuses on detecting gastrointestinal bleeding, renal impairment, fluid retention, bronchospasm, and hypersensitivity before deciding whether to continue, adjust, or stop the drug.",
+    "b": [
+     "Ask about upper abdominal pain, heartburn, nausea, vomiting, or vomiting blood.",
+     "Ask about black tarry stools or fresh blood passed per rectum.",
+     "Ask about wheeze, chest tightness, or breathlessness after taking an NSAID, especially in asthma.",
+     "Ask about ankle swelling, reduced urine output, or rapid weight gain suggesting fluid retention.",
+     "Ask about rash, facial swelling, or itching after a dose suggesting hypersensitivity.",
+     "Measure blood pressure and pulse; compare with baseline if available.",
+     "Examine the abdomen for tenderness, distension, or palpable masses.",
+     "Inspect legs and sacrum for pitting oedema; examine lung bases for crepitations."
+    ],
+    "t": [
+     {
+      "a": "Abdominal examination",
+      "b": "Look for epigastric tenderness or guarding. It cannot tell whether an ulcer is present or whether bleeding is active."
+     },
+     {
+      "a": "Blood pressure and pulse",
+      "b": "Detects hypertension or hypovolaemia from bleeding. It cannot identify the cause of abdominal pain."
+     },
+     {
+      "a": "Respiratory examination",
+      "b": "Listen for wheeze or reduced air entry. It cannot distinguish NSAID-induced bronchospasm from an asthma attack due to another trigger."
+     }
+    ]
+   },
+   {
+    "h": "Investigations and how to read them",
+    "p": "In plain words: blood and urine tests check whether the kidneys are working and whether there is anaemia from bleeding; a stool test can show hidden blood; endoscopy looks directly at the stomach lining. For the student: these tests confirm organ injury, quantify blood loss, and identify mucosal lesions when the history and examination are unclear.",
+    "b": [
+     "Full blood count: haemoglobin below the local reference range suggests blood loss or chronic disease.",
+     "Serum creatinine and urea: rising creatinine suggests NSAID-related reduced kidney perfusion or acute kidney injury.",
+     "Urine dipstick: protein or blood may indicate renal irritation or glomerular involvement.",
+     "Stool occult blood: positive result supports gastrointestinal blood loss when melena is not obvious.",
+     "Upper gastrointestinal endoscopy: directly visualises ulcers, erosions, or gastritis and allows biopsy or haemostasis."
+    ],
+    "t": [
+     {
+      "a": "Full blood count",
+      "b": "Answers whether anaemia is present. Low haemoglobin with low MCV suggests chronic blood loss; normal MCV may suggest acute blood loss or another cause."
+     },
+     {
+      "a": "Serum creatinine",
+      "b": "Answers whether kidney function has worsened. A rise from baseline suggests reduced renal perfusion; compare with previous values because the absolute normal range varies by laboratory."
+     },
+     {
+      "a": "Upper gastrointestinal endoscopy",
+      "b": "Answers whether a gastric or duodenal ulcer is present. It cannot show whether bleeding has stopped unless active bleeding or a visible vessel is seen at the time."
+     },
+     {
+      "a": "Stool occult blood",
+      "b": "Answers whether hidden gastrointestinal blood loss is occurring. A negative test does not exclude a significant upper gastrointestinal lesion."
+     }
+    ]
+   },
+   {
+    "h": "Diagnosis, staging and severity",
+    "p": "In plain words: NSAID harm is described by which organ is affected—stomach bleeding, kidney injury, asthma attack, or allergic reaction—and by how sick the patient is, such as stable with mild pain versus unstable with bleeding or shock. For the student: there is no universal NSAID toxicity staging system; severity is assessed clinically using signs of bleeding, kidney function, respiratory compromise, and haemodynamic stability.",
+    "b": [
+     "Mild: dyspepsia or mild abdominal pain without bleeding, anaemia, or kidney dysfunction.",
+     "Moderate: gastric or duodenal ulcer, anaemia from blood loss, or mild reduction in kidney function without shock.",
+     "Severe: haemodynamic instability, melena with hypotension, acute kidney injury, or life-threatening bronchospasm or anaphylaxis.",
+     "GI bleeding severity is estimated by pulse, blood pressure, haemoglobin, and presence of shock rather than by ulcer size alone.",
+     "Renal severity is assessed by creatinine rise, urine output, and electrolyte disturbance, especially hyperkalaemia.",
+     "Respiratory severity is assessed by oxygen saturation, respiratory rate, and ability to speak in full sentences."
+    ]
+   },
+   {
+    "h": "Look-alike conditions",
+    "p": "In plain words: several problems can mimic NSAID side effects, such as ulcer pain from infection, kidney injury from dehydration, or wheeze from asthma. For the student: distinguishing the true cause prevents wrongly blaming an NSAID or missing another serious diagnosis.",
+    "b": [
+     "Helicobacter pylori infection can cause dyspepsia and ulcer pain similar to NSAID-induced gastritis.",
+     "Peptic ulcer disease from causes other than NSAIDs may present with epigastric pain and melena.",
+     "Dehydration or sepsis can cause acute kidney injury with a creatinine rise resembling NSAID nephrotoxicity.",
+     "Asthma exacerbation from infection or allergen can cause wheeze after NSAID ingestion without true NSAID hypersensitivity.",
+     "Other analgesics, such as opioids, can cause nausea, constipation, or sedation that may be confused with NSAEC adverse effects."
+    ],
+    "t": [
+     {
+      "a": "Helicobacter pylori testing",
+      "b": "Urea breath test, stool antigen, or biopsy-based testing answers whether infection is present. A positive test supports H. pylori as a cause or contributor to ulcer disease."
+     },
+     {
+      "a": "Abdominal ultrasound",
+      "b": "Answers whether gallstones, liver disease, or another abdominal cause explains pain. It cannot diagnose gastric ulcer or gastritis."
+     },
+     {
+      "a": "Peak flow or spirometry",
+      "b": "Answers whether airflow obstruction is present and its severity. It cannot prove that an NSAID triggered the bronchospasm."
+     }
+    ]
+   },
+   {
+    "h": "Management step by step",
+    "p": "NSAID management means choosing the right drug for the patient, using the lowest effective dose for the shortest time, and stopping or changing treatment when harm appears. In low-resource hospitals, paracetamol is often the safest first analgesic, while NSAIDs are reserved for inflammatory pain where benefit outweighs risk.",
+    "b": [
+     "First assess pain, fever, or inflammation and check for kidney disease, heart failure, ulcer history, asthma, pregnancy, and current interacting medicines before starting an NSAID.",
+     "Start with paracetamol for mild pain or fever; add or switch to an NSAID only when inflammatory pain is present and there is no clear contraindication.",
+     "Choose non-selective NSAIDs such as ibuprofen or naproxen for general inflammatory pain; use diclofenac when stronger anti-inflammatory effect is needed but accept higher gastrointestinal and cardiovascular risk.",
+     "Use COX-2 selective agents such as celecoxib or etoricoxib when gastrointestinal risk is high and cardiovascular risk is low; avoid them in established ischaemic heart disease, stroke, or peripheral arterial disease.",
+     "Add a proton pump inhibitor such as omeprazole for long-term NSAID use in older patients, those with prior ulcer, or those taking anticoagulants, corticosteroids, or antiplatelet medicines.",
+     "Avoid NSAIDs in decompensated heart failure, advanced chronic kidney disease, active peptic ulcer, third trimester of pregnancy, and aspirin-sensitive asthma.",
+     "Monitor blood pressure, serum creatinine, urine output, and symptoms of bleeding or fluid retention at regular intervals during long-term therapy.",
+     "Escalate or refer for gastrointestinal bleeding, acute kidney injury, worsening heart failure, severe hypertension, or suspected serious skin reaction."
+    ]
+   },
+   {
+    "h": "Drug effects and what to do",
+    "p": "NSAIDs cause harm mainly through reduced prostaglandin protection of the stomach, kidneys, and cardiovascular system. Recognising each effect early allows dose reduction, withdrawal, or protective treatment before serious complications develop.",
+    "t": [
+     {
+      "a": "Dyspepsia, abdominal pain, or peptic ulcer",
+      "b": "Stop the NSAID, start acid suppression, test for Helicobacter pylori and treat if positive; avoid restarting unless essential with gastroprotection."
+     },
+     {
+      "a": "Upper gastrointestinal bleeding or melena",
+      "b": "Stop the NSAID immediately, resuscitate, arrange urgent endoscopy, and do not restart without specialist advice."
+     },
+     {
+      "a": "Raised serum creatinine or reduced urine output",
+      "b": "Stop or reduce the NSAID, review fluid status and other nephrotoxic medicines, recheck renal function, and seek nephrology input if injury persists."
+     },
+     {
+      "a": "Fluid retention, ankle swelling, or worsening heart failure",
+      "b": "Stop the NSAID, review diuretic and heart failure treatment, and avoid future NSAID use in decompensated heart failure."
+     },
+     {
+      "a": "New or worsening hypertension",
+      "b": "Stop or reduce the NSAID, recheck blood pressure, and consider an alternative analgesic."
+     },
+     {
+      "a": "Bronchospasm in aspirin-sensitive asthma",
+      "b": "Avoid all NSAIDs; use paracetamol instead and manage acute bronchospasm with bronchodilators and steroids."
+     },
+     {
+      "a": "Easy bruising or bleeding with anticoagulants or antiplatelets",
+      "b": "Avoid the combination where possible; if essential, use gastroprotection and monitor closely for bleeding."
+     },
+     {
+      "a": "Serious skin reactions such as blistering rash or mucosal ulcers",
+      "b": "Stop the NSAID immediately and refer urgently; these may indicate Stevens-Johnson syndrome or toxic epidermal necrolysis."
+     }
+    ]
+   },
+   {
+    "h": "Complications and when to escalate",
+    "p": "Serious NSAID complications are usually gastrointestinal bleeding, acute kidney injury, cardiovascular events, or severe hypersensitivity. Early escalation prevents death or permanent organ damage.",
+    "b": [
+     "Suspect gastrointestinal bleeding in a patient on NSAIDs who presents with melena, haematemesis, dizziness, pallor, or hypotension; arrange urgent endoscopy after resuscitation.",
+     "Suspect acute kidney injury when urine output falls or serum creatinine rises after starting an NSAID, especially with dehydration, heart failure, liver failure, or other nephrotoxic drugs.",
+     "Escalate immediately for chest pain, stroke symptoms, or new peripheral ischaemia in a patient on long-term NSAIDs, particularly COX-2 selective agents.",
+     "Refer urgently for widespread blistering rash, mucosal involvement, or skin detachment after NSAID exposure.",
+     "Admit patients with gastrointestinal bleeding and shock, acute kidney injury with electrolyte disturbance, or severe hypersensitivity for inpatient care.",
+     "Do not restart an NSAID after a serious complication unless the benefit clearly outweighs the risk and specialist advice has been obtained."
+    ]
+   },
+   {
+    "h": "Complicating and confounding factors",
+    "p": "Many conditions and co-taken substances change how NSAIDs work or how dangerous they are. In East African and low-resource hospitals, HIV, tuberculosis, malnutrition, pregnancy, and limited laboratory access are especially important.",
+    "t": [
+     {
+      "a": "HIV",
+      "b": "Increases risk of kidney injury, especially with advanced disease or concomitant tenofovir; check renal function before and during NSAID use."
+     },
+     {
+      "a": "Tuberculosis",
+      "b": "Hepatic injury from anti-tuberculosis medicines may add to NSAID-related liver risk; avoid routine NSAID use if liver disease is present."
+     },
+     {
+      "a": "Malnutrition",
+      "b": "Depletion of volume and reserves increases susceptibility to gastrointestinal injury and acute kidney injury; use caution and monitor closely."
+     },
+     {
+      "a": "Pregnancy",
+      "b": "Avoid NSAIDs in the third trimester because of premature closure of the fetal ductus arteriosus and reduced amniotic fluid; use paracetamol as first-line analgesia when needed."
+     },
+     {
+      "a": "Diabetes",
+      "b": "Often accompanied by kidney disease and hypertension; NSAIDs may worsen both and interact with some glucose-lowering medicines."
+     },
+     {
+      "a": "Drugs and herbal remedies",
+      "b": "Anticoagulants, antiplatelet medicines, corticosteroids, selective serotonin reuptake inhibitors, and some herbal products increase bleeding risk with NSAIDs."
+     },
+     {
+      "a": "Alcohol",
+      "b": "Regular heavy drinking increases the risk of gastritis, ulcer, and gastrointestinal bleeding when combined with NSAIDs."
+     },
+     {
+      "a": "Kidney failure",
+      "b": "NSAIDs reduce renal blood flow and can precipitate or worsen acute and chronic kidney injury; avoid or use only with specialist supervision."
+     },
+     {
+      "a": "Liver failure",
+      "b": "Reduced protein binding and impaired metabolism may increase toxicity; avoid high-dose or long-term NSAID use."
+     },
+     {
+      "a": "Age extremes",
+      "b": "Very young and very old patients have higher gastrointestinal, renal, and cardiovascular risk; use the lowest effective dose for the shortest time."
+     }
+    ]
+   },
+   {
+    "h": "Special groups",
+    "p": "Children, pregnant people, older adults, people with HIV, and patients in low-resource settings need tailored NSAID decisions because benefits and harms are not the same as in the average adult.",
+    "b": [
+     "Children: avoid aspirin because of Reye syndrome; use ibuprofen or paracetamol for fever or inflammatory pain, with careful weight-based dosing and avoidance in dehydration.",
+     "Pregnancy: avoid NSAIDs in the third trimester; paracetamol is preferred for analgesia when needed; discuss any NSAID use in the first and second trimesters with the prescriber.",
+     "Elderly: higher risk of gastrointestinal bleeding, kidney injury, fluid retention, and hypertension; use gastroprotection if an NSAID is essential and monitor renal function and blood pressure.",
+     "People with HIV: check for kidney disease and interacting antiretroviral or tuberculosis medicines before starting NSAIDs; monitor creatinine and urine output.",
+     "Low-resource settings: where endoscopy, creatinine testing, or proton pump inhibitors are unavailable, prefer paracetamol, use NSAIDs only for clear indications, and counsel patients on warning symptoms such as black stools, reduced urine, or severe rash."
+    ]
+   }
+  ],
+  "facts": [
+   "Aspirin irreversibly acetylates COX-1, inhibiting platelet aggregation for its lifespan (~7-10 days).",
+   "Selective COX-2 inhibitors (e.g., celecoxib) spare platelets but increase cardiovascular risk.",
+   "Non-selective NSAIDs inhibit COX-1, reducing protective gastric prostaglandins and increasing ulcer risk.",
+   "All NSAIDs can cause acute kidney injury by reducing renal prostaglandins that maintain blood flow.",
+   "Naproxen has the longest half-life (~12-17 hours) among common NSAIDs, allowing twice-daily dosing.",
+   "Diclofenac is the most potent non-selective NSAID, often used in higher doses for pain.",
+   "Topical NSAIDs (e.g., diclofenac gel) have significantly lower systemic absorption than oral forms.",
+   "Renal prostaglandins are crucial for maintaining glomerular filtration rate in states of reduced perfusion.",
+   "NSAIDs are relatively contraindicated in patients with active peptic ulcer disease.",
+   "NSAIDs can precipitate asthma in patients with aspirin-exacerbated respiratory disease (AERD)."
+  ],
+  "mnemonics": [
+   {
+    "n": "COX-1 vs COX-2",
+    "t": "COX-1 is constitutive (protects stomach, platelets); COX-2 is inducible (inflammation). NSAIDs block both, causing GI and renal side effects, but selective COX-2 drugs spare the stomach."
+   }
+  ],
+  "vivas": [
+   {
+    "q": "A 58-year-old man with chronic back pain on long-term NSAIDs develops new-onset dyspepsia; endoscopy shows a 1-cm gastric ulcer. Which regimen best promotes healing while minimizing cardiovascular risk?",
+    "a": "Switch to a COX-2 selective inhibitor (e.g., celecoxib) and add a proton pump inhibitor (PPI). This reduces gastric damage while maintaining analgesia and minimizing cardiovascular risk compared to non-selective NSAIDs.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 22-year-old woman reports severe cramping pain that begins 2 hours before menstruation and improves with NSAIDs. She has no other symptoms. Which of the following is the most likely diagnosis?",
+    "a": "Primary dysmenorrhea. The pain is uterine in origin, caused by prostaglandin-mediated uterine contractions, and is effectively treated with NSAIDs.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 29-year-old woman presents with heavy menstrual bleeding unresponsive to NSAIDs. Which medication is most appropriate for reducing blood loss?",
+    "a": "Tranexamic acid. This antifibrinolytic agent is the first-line treatment for menorrhagia and works by stabilizing fibrin clots in the uterine cavity.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Which of the following is a contraindication to using NSAIDs for postoperative analgesia after an orthopaedic procedure?",
+    "a": "Active peptic ulcer disease. NSAIDs can precipitate bleeding or perforation in this setting, and postoperative patients are already at risk for gastrointestinal complications.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 19-year-old student presents with painful menses (dysmenorrhoea) that are effectively treated with NSAIDs and whose pelvic examination is completely normal. What is the most likely underlying pathophysiological mechanism?",
+    "a": "Increased prostaglandin production. The mechanism is prostaglandin-mediated uterine hypercontractility, which is the primary cause of primary dysmenorrhea.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 68-year-old man on chronic NSAIDs presents with melena and a gastric ulcer on endoscopy. After achieving haemostasis, what is the next best step?",
+    "a": "Discontinue the NSAID and start a proton pump inhibitor (PPI) for healing. The NSAID is the primary cause and must be stopped to allow ulcer healing.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 70-year-old woman requires ongoing NSAID therapy for arthritis and has epigastric pain but no alarm features. Which prophylactic measure should be added?",
+    "a": "A proton pump inhibitor (PPI). This is the most effective strategy to reduce the risk of NSAID-induced gastric ulcers and bleeding.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 70-year-old on NSAIDs presents with melena and hypotension. After initial resuscitation, which investigation should be performed urgently?",
+    "a": "Upper gastrointestinal endoscopy. This is the definitive investigation to identify the source of bleeding and assess the need for intervention.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A 26-year-old woman with primary dysmenorrhea takes NSAIDs. She asks why they help. What is the primary mechanism of action?",
+    "a": "They inhibit cyclooxygenase (COX) enzymes, reducing the synthesis of prostaglandins. This decreases uterine contractions and the associated pain.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "When should non-steroidal anti-inflammatory drugs (NSAIDs) be incorporated into a postoperative multimodal analgesic regimen?",
+    "a": "As soon as feasible after surgery, typically within 24 hours. They are effective for both acute and chronic pain management.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "A woman describes menstrual pain that starts before bleeding and is relieved by NSAIDs. Which type of dysmenorrhoea does this most likely represent?",
+    "a": "Primary dysmenorrhoea. The pain is uterine in origin and is relieved by NSAIDs, distinguishing it from secondary dysmenorrhoea caused by an underlying pathology.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "What is the primary mechanism by which NSAIDs relieve renal colic pain?",
+    "a": "They inhibit prostaglandin synthesis, which reduces the production of vasoconstrictors that maintain renal blood flow. This helps dilate the ureter and relieve the pain.",
+    "hot": true,
+    "past": true
+   },
+   {
+    "q": "Why are NSAIDs relatively contraindicated in patients with heart failure?",
+    "a": "They can cause sodium and water retention, leading to increased preload and worsening heart failure. They also inhibit renal prostaglandins, which can further reduce cardiac output.",
+    "hot": true
+   },
+   {
+    "q": "How do you tell the difference between primary and secondary dysmenorrhea?",
+    "a": "Primary dysmenorrhea has no underlying pathology, begins with the onset of menses, and is relieved by NSAIDs. Secondary dysmenorrhea has an identifiable cause (e.g., endometriosis, fibroids), often begins earlier in the cycle, and is not fully relieved by NSAIDs.",
+    "hot": true
+   },
+   {
+    "q": "What is the most common cause of acute kidney injury in a patient taking an NSAID?",
+    "a": "Acute interstitial nephritis or acute tubular necrosis due to reduced renal perfusion. NSAIDs inhibit prostaglandins, which are crucial for maintaining glomerular filtration in states of reduced renal blood flow.",
+    "hot": true
+   },
+   {
+    "q": "A patient presents with severe abdominal pain, fever, and a history of NSAID use. What is the most likely diagnosis?",
+    "a": "Acute abdomen, possibly perforated peptic ulcer or acute pancreatitis. NSAIDs are a major risk factor for both conditions.",
+    "hot": true
+   }
+  ],
+  "mcqs": [
+   {
+    "q": "A 58-year-old man with chronic back pain on long-term NSAIDs develops new-onset dyspepsia; endoscopy shows a 1-cm gastric ulcer. Which regimen best promotes healing while minimizing cardiovascular risk?",
+    "o": [
+     "Stop the NSAID and start a proton pump inhibitor",
+     "Continue current NSAID and add an antacid",
+     "Switch to a selective COX-2 inhibitor without stopping the current NSAID",
+     "Continue the NSAID and add misoprostol only"
+    ],
+    "a": 0,
+    "e": "Stopping the NSAID removes the cause of the ulcer, and a proton pump inhibitor promotes healing while avoiding the added cardiovascular risk of combining NSAIDs.",
+    "past": true
+   },
+   {
+    "q": "A 22-year-old woman reports severe cramping pain that begins 2 hours before menstruation and improves with NSAIDs. She has no other symptoms. Which of the following is the most likely diagnosis?",
+    "o": [
+     "Endometriosis",
+     "Primary dysmenorrhoea",
+     "Pelvic inflammatory disease",
+     "Adenomyosis"
+    ],
+    "a": 1,
+    "e": "Pain starting just before menses, responding to NSAIDs, with a normal examination is typical of primary dysmenorrhoea.",
+    "past": true
+   },
+   {
+    "q": "A 29-year-old woman presents with heavy menstrual bleeding unresponsive to NSAIDs. Which medication is most appropriate for reducing blood loss?",
+    "o": [
+     "Combined oral contraceptive pill",
+     "Mefenamic acid",
+     "Tranexamic acid",
+     "Iron supplementation alone"
+    ],
+    "a": 2,
+    "e": "Tranexamic acid reduces menstrual blood loss by inhibiting fibrinolysis and is appropriate when NSAIDs fail.",
+    "past": true
+   },
+   {
+    "q": "Which of the following is a contraindication to using NSAIDs for postoperative analgesia after an orthopaedic procedure?",
+    "o": [
+     "Mild hypertension",
+     "History of seasonal allergy",
+     "Active peptic ulcer disease",
+     "Mild osteoarthritis"
+    ],
+    "a": 2,
+    "e": "Active peptic ulcer disease is a contraindication because NSAIDs further damage the gastric mucosa and increase bleeding risk.",
+    "past": true
+   },
+   {
+    "q": "A 19-year-old student presents with painful menses effectively treated with NSAIDs and whose pelvic examination is completely normal. What is the most likely underlying pathophysiological mechanism?",
+    "o": [
+     "Pelvic adhesions from prior infection",
+     "Endometrial implants outside the uterus",
+     "Uterine fibroids distorting the cavity",
+     "Excess prostaglandin production causing uterine contractions"
+    ],
+    "a": 3,
+    "e": "Primary dysmenorrhoea is driven by increased prostaglandins causing strong uterine contractions and ischaemia.",
+    "past": true
+   },
+   {
+    "q": "A 68-year-old man on chronic NSAIDs presents with melena and a gastric ulcer on endoscopy. After achieving haemostasis, what is the next best step?",
+    "o": [
+     "Restart the NSAID with an antacid",
+     "Observe without medication",
+     "Switch to aspirin for cardioprotection",
+     "Stop the NSAID and start a proton pump inhibitor"
+    ],
+    "a": 3,
+    "e": "The NSAID should be stopped and a proton pump inhibitor started to heal the ulcer and prevent rebleeding.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old woman requires ongoing NSAID therapy for arthritis and has epigastric pain but no alarm features. Which prophylactic measure should be added?",
+    "o": [
+     "Antacid as needed",
+     "Proton pump inhibitor",
+     "Misoprostol only if ulcer develops",
+     "H2 receptor blocker once daily"
+    ],
+    "a": 1,
+    "e": "A proton pump inhibitor is recommended to reduce the risk of NSAID-induced gastric ulcer in older patients.",
+    "past": true
+   },
+   {
+    "q": "A 70-year-old on NSAIDs presents with melena and hypotension. After initial resuscitation, which investigation should be performed urgently?",
+    "o": [
+     "Upper gastrointestinal endoscopy",
+     "Abdominal ultrasound",
+     "Barium swallow",
+     "CT abdomen without contrast"
+    ],
+    "a": 0,
+    "e": "Urgent upper gastrointestinal endoscopy identifies the bleeding source and allows treatment in a haemodynamically unstable patient.",
+    "past": true
+   }
+  ],
+  "cases": [
+   {
+    "v": "A 45-year-old farmer with osteoarthritis of the knees takes ibuprofen regularly. He presents with tiredness, pallor, and black stools for one week. He has no fever or abdominal pain.",
+    "qs": [
+     {
+      "q": "What is the most likely cause of his presentation?",
+      "a": "Chronic gastrointestinal blood loss from an NSAID-induced gastric or duodenal ulcer causing iron-deficiency anaemia."
+     },
+     {
+      "q": "Which two immediate steps should be taken?",
+      "a": "Stop the NSAID and start a proton pump inhibitor; check haemoglobin and arrange urgent upper gastrointestinal endoscopy."
+     },
+     {
+      "q": "Why should a selective COX-2 inhibitor not simply replace ibuprofen in this patient?",
+      "a": "Selective COX-2 inhibitors still carry gastrointestinal and cardiovascular risk and do not remove the need to stop NSAID therapy after bleeding."
+     }
+    ]
+   },
+   {
+    "v": "A 60-year-old woman with hypertension and stage 3 chronic kidney disease takes diclofenac for back pain. She now has ankle swelling and reduced urine output.",
+    "qs": [
+     {
+      "q": "How can NSAIDs worsen kidney function in this setting?",
+      "a": "NSAIDs reduce prostaglandin-mediated renal blood flow, which can precipitate acute kidney injury or worsen chronic kidney disease, especially when volume is low."
+     },
+     {
+      "q": "What should be done with the NSAID and what should be checked?",
+      "a": "Stop the NSAID and check serum creatinine, electrolytes, and urine output; avoid restarting unless clearly needed and monitored."
+     },
+     {
+      "q": "Name one safer analgesic option for short-term use in this patient.",
+      "a": "Paracetamol at the recommended dose is generally safer for the kidneys and stomach than an NSAID."
+     }
+    ]
+   },
+   {
+    "v": "A 28-year-old woman with asthma develops wheezing and nasal congestion within one hour of taking aspirin for headache.",
+    "qs": [
+     {
+      "q": "What is this reaction called and why does it occur?",
+      "a": "Aspirin-exacerbated respiratory disease; inhibition of COX-1 shifts arachidonic acid metabolism toward leukotrienes, causing bronchoconstriction."
+     },
+     {
+      "q": "Which class of analgesics should be avoided in this patient?",
+      "a": "All non-selective NSAIDs and aspirin should be avoided because cross-reactivity can trigger severe bronchospasm."
+     },
+     {
+      "q": "What immediate treatment is needed if she develops marked wheezing after an NSAID?",
+      "a": "Stop the drug, give inhaled bronchodilator therapy, and seek urgent medical care if symptoms do not rapidly improve."
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   "Assuming all NSAIDs are equally safe for the stomach; non-selective agents carry higher ulcer risk than selective COX-2 inhibitors.",
+   "Forgetting that aspirin irreversibly inhibits platelets for the life of the platelet, unlike other NSAIDs whose effect is reversible.",
+   "Recommending NSAIDs in a patient with decompensated heart failure without recognizing sodium and water retention can worsen oedema.",
+   "Using NSAIDs in a dehydrated patient with chronic kidney disease without checking renal function first.",
+   "Confusing primary dysmenorrhoea with endometriosis when pain starts before menses, responds to NSAIDs, and examination is normal.",
+   "Restarting an NSAID after a bleeding ulcer without a proton pump inhibitor and without reassessing whether it is still necessary.",
+   "Prescribing NSAIDs in the third trimester of pregnancy because they can cause premature closure of the fetal ductus arteriosus.",
+   "Overlooking that paracetamol is not an NSAID and lacks significant anti-inflammatory activity despite being an analgesic and antipyretic."
+  ],
+  "exam": [
+   "A 58-year-old man with chronic back pain on long-term NSAIDs develops new-onset dyspepsia; endoscopy shows a 1-cm gastric ulcer. Which regimen best promotes healing while minimizing cardiovascular risk? — Switch to a COX-2 selective inhibitor (e.g., celecoxib) and add a proton pump inhibitor (PPI). This reduces gastric damage while maintaining analgesia and minimizing cardiovascular risk compared to non-selective NSAIDs.",
+   "A 22-year-old woman reports severe cramping pain that begins 2 hours before menstruation and improves with NSAIDs. She has no other symptoms. Which of the following is the most likely diagnosis? — Primary dysmenorrhea. The pain is uterine in origin, caused by prostaglandin-mediated uterine contractions, and is effectively treated with NSAIDs.",
+   "A 29-year-old woman presents with heavy menstrual bleeding unresponsive to NSAIDs. Which medication is most appropriate for reducing blood loss? — Tranexamic acid. This antifibrinolytic agent is the first-line treatment for menorrhagia and works by stabilizing fibrin clots in the uterine cavity.",
+   "Which of the following is a contraindication to using NSAIDs for postoperative analgesia after an orthopaedic procedure? — Active peptic ulcer disease. NSAIDs can precipitate bleeding or perforation in this setting, and postoperative patients are already at risk for gastrointestinal complications.",
+   "A 19-year-old student presents with painful menses (dysmenorrhoea) that are effectively treated with NSAIDs and whose pelvic examination is completely normal. What is the most likely underlying pathophysiological mechanism? — Increased prostaglandin production. The mechanism is prostaglandin-mediated uterine hypercontractility, which is the primary cause of primary dysmenorrhea.",
+   "A 68-year-old man on chronic NSAIDs presents with melena and a gastric ulcer on endoscopy. After achieving haemostasis, what is the next best step? — Discontinue the NSAID and start a proton pump inhibitor (PPI) for healing. The NSAID is the primary cause and must be stopped to allow ulcer healing.",
+   "A 70-year-old woman requires ongoing NSAID therapy for arthritis and has epigastric pain but no alarm features. Which prophylactic measure should be added? — A proton pump inhibitor (PPI). This is the most effective strategy to reduce the risk of NSAID-induced gastric ulcers and bleeding.",
+   "A 70-year-old on NSAIDs presents with melena and hypotension. After initial resuscitation, which investigation should be performed urgently? — Upper gastrointestinal endoscopy. This is the definitive investigation to identify the source of bleeding and assess the need for intervention.",
+   "A 26-year-old woman with primary dysmenorrhea takes NSAIDs. She asks why they help. What is the primary mechanism of action? — They inhibit cyclooxygenase (COX) enzymes, reducing the synthesis of prostaglandins. This decreases uterine contractions and the associated pain.",
+   "When should non-steroidal anti-inflammatory drugs (NSAIDs) be incorporated into a postoperative multimodal analgesic regimen? — As soon as feasible after surgery, typically within 24 hours. They are effective for both acute and chronic pain management.",
+   "A woman describes menstrual pain that starts before bleeding and is relieved by NSAIDs. Which type of dysmenorrhoea does this most likely represent? — Primary dysmenorrhoea. The pain is uterine in origin and is relieved by NSAIDs, distinguishing it from secondary dysmenorrhoea caused by an underlying pathology.",
+   "What is the primary mechanism by which NSAIDs relieve renal colic pain? — They inhibit prostaglandin synthesis, which reduces the production of vasoconstrictors that maintain renal blood flow. This helps dilate the ureter and relieve the pain.",
+   "Why are NSAIDs relatively contraindicated in patients with heart failure? — They can cause sodium and water retention, leading to increased preload and worsening heart failure. They also inhibit renal prostaglandins, which can further reduce cardiac output.",
+   "How do you tell the difference between primary and secondary dysmenorrhea? — Primary dysmenorrhea has no underlying pathology, begins with the onset of menses, and is relieved by NSAIDs. Secondary dysmenorrhea has an identifiable cause (e.g., endometriosis, fibroids), often begins earlier in the cycle, and is not fully relieved by NSAIDs."
+  ],
+  "model": "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "generatedAt": "2026-12-29",
+  "checked": "2026-12-29"
+ }
 }
