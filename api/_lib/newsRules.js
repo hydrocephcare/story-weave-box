@@ -10,6 +10,11 @@ export function numbersIn(text) {
   return [...new Set((plain.match(/\d+(?:\.\d+)?/g) || []).map((n) => String(Number(n))))];
 }
 const WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
+/** How long a report has to be. A short source gives a short report: a writer who has to fill 850 words from 300 makes things up. */
+export function wordsNeeded(sources, section) {
+  if (!sources?.length || section === "training" || section === "health") return MIN_WORDS;
+  return Math.max(480, Math.min(MIN_WORDS, Math.round(sources.reduce((n, s) => n + wordCount(s.text || ""), 0) * 0.7) + 300));
+}
 /** Figures in the news part of a report that none of the sources contains. */
 export function unsupportedNumbers(report, sourceText) {
   const known = new Set(numbersIn(sourceText));
@@ -17,6 +22,34 @@ export function unsupportedNumbers(report, sourceText) {
   // the teaching part is textbook knowledge and is checked by the second reader instead
   const news = String(report.body).split(/^## For medical students/m)[0].replace(/^\d+\. /gm, "");
   return numbersIn([report.title, report.summary, ...report.key, news].join("\n")).filter((n) => Number(n) > 12 && !known.has(n));
+}
+
+/** Small figures that still state a fact: "1.2 million", "0.6 percent". */
+export function unsupportedSmallFigures(report, sourceText) {
+  const known = new Set(numbersIn(sourceText)), plain = `${report.title}\n${report.summary}\n${report.key.join("\n")}\n${newsPart(report)}`;
+  return [...new Set([...plain.matchAll(/(?<![\d.,])(\d{1,2}(?:\.\d+)?)\s?(%|per ?cent|million|billion|thousand)/gi)].filter((m) => !known.has(String(Number(m[1])))).map((m) => m[0]))];
+}
+export const newsPart = (report) => String(report.body).split(/^## [^\n]*medical students/im)[0];
+
+// Names that need no source: everyday places, dates and bodies, and the words of a heading or a sentence start are never looked at.
+const PLAIN_NAMES = new Set("kenya kenyan kenyans africa african east who world health organization ministry moh sha shif january february march april may june july august september october november december monday tuesday wednesday thursday friday saturday sunday english kiswahili swahili i covid hiv aids tb dna rna icu ecg mri ct bmi ph uti ors level".split(" "));
+/** Names of people, places, bodies and medicines in the news part that no source has: the mark of an invented detail. */
+export function unsupportedNames(report, sourceText) {
+  const plain = (t) => String(t).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[\u2018\u2019]/g, "'").replace(/[\u2010-\u2015]/g, "-");
+  const known = new Set((plain(sourceText).toLowerCase().match(/[a-z]+/g) || []));
+  const initials = plain(sourceText).replace(/\b(?:of|the|and|for|in|on)\b/gi, " ").split(/\s+/).map((w) => w[0] || "").join("").toLowerCase();
+  const text = plain([report.summary, ...report.key, newsPart(report)].join("\n")).split("\n").filter((l) => !/^#|^\|/.test(l.trim())).map((l) => l.replace(/\*\*[^*]{1,70}\*\*:?/g, ". ").replace(/^\s*(?:[-*]|\d+\.)\s+/, "")).join("\n");
+  const out = new Set();
+  for (const sentence of text.split(/(?<=[.!?:])\s+|\n+/)) {
+    const words = sentence.match(/[A-Za-z][A-Za-z']*/g) || [];
+    words.forEach((raw, at) => {
+      const w = raw.replace(/'s$/i, ""), low = w.toLowerCase(), short = /^[A-Z]{2,}s?$/.test(w);
+      if (!/^[A-Z]/.test(w) || w.length < 2 || (at === 0 && !short) || PLAIN_NAMES.has(low) || known.has(low) || known.has(low.replace(/s$/, "")) || known.has(`${low}s`)) return;
+      if (short && initials.includes(low.replace(/s$/, ""))) return;
+      out.add(w);
+    });
+  }
+  return [...out];
 }
 
 /** The longest run of words that a report shares with a source. */
@@ -133,9 +166,9 @@ export function swapSentences(report, list, words, drop, sources) {
 }
 
 /** Whole parts that are missing, so that they can be written on their own and added. */
-export function missingParts(report) {
+export function missingParts(report, sources) {
   const out = [], body = String(report.body || ""), students = /^## For medical students/m.test(body) || report.section === "training";
-  let short = MIN_WORDS + 60 - wordCount(body) - (students ? 0 : 280);
+  let short = wordsNeeded(sources, report.section) + 60 - wordCount(body) - (students ? 0 : 280);
   const heads = (body.match(/^## /gm) || []).length + (students ? 0 : 1);
   const n = Math.max(Math.ceil(short / 200), 5 - heads, 0);
   if (n) out.push({ kind: "more", count: Math.min(n, 4), words: 230 });
@@ -155,7 +188,8 @@ export function problemsWith(report, sources) {
   if (!report.title || report.title.length < 25 || report.title.length > 110) out.push("The title must be 25 to 110 characters long.");
   if (!report.summary || report.summary.length < 90 || report.summary.length > 260) out.push("The summary must be 90 to 260 characters long.");
   if (!SECTIONS[report.section]) out.push("The section is missing.");
-  if (n < MIN_WORDS) out.push(`The article has ${n} words; at least ${MIN_WORDS} are needed.`);
+  const least = wordsNeeded(sources, report.section);
+  if (n < least) out.push(`The article has ${n} words; at least ${least} are needed.`);
   if ((body.match(/^## /gm) || []).length < 5) out.push("At least five headed sections are needed.");
   if (!/^## For medical students/m.test(body) && report.section !== "training") out.push('A section headed "For medical students" is needed.');
   if (!Array.isArray(report.key) || report.key.length < 3 || report.key.length > 5) out.push("Three to five key points are needed.");
@@ -169,6 +203,12 @@ export function problemsWith(report, sources) {
     const thisYear = String(new Date().getFullYear());
     const missing = unsupportedNumbers(report, sources.map((s) => `${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n")).filter((n) => n !== thisYear);
     if (missing.length) out.push(`These figures are in no source: ${missing.slice(0, 12).join(", ")}. Remove them or use the figure in the source.`);
+    if (report.section !== "training" && report.section !== "health") {
+      const text = sources.map((s) => `${s.name || ""}\n${s.title || ""}\n${s.text || ""}\n${s.date || ""}`).join("\n");
+      const names = unsupportedNames(report, text), small = unsupportedSmallFigures(report, text);
+      if (names.length) out.push(`No source has these names: ${names.slice(0, 15).join(", ")}. Take out every statement that depends on them.`);
+      if (small.length) out.push(`No source has these amounts: ${small.slice(0, 10).join(", ")}. Take them out.`);
+    }
     for (const s of sources) {
       const run = sharedRun(`${report.title}\n${report.summary}\n${report.key.join("\n")}\n${body}`, s.text || "");
       if (run.length >= 9) out.push(`Too close to ${s.name}: "${run.words}". Say it in your own words.`);

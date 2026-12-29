@@ -2,7 +2,7 @@
 // and publishes our own full explainer on each. "--look" only lists what it would write.
 import fs from "node:fs";
 import { SOURCES } from "./sources.mjs";
-import { pageText, countDay, feedOnPage, pickEvents, readFeed } from "./pick.mjs";
+import { pageText, countDay, feedOnPage, isAbout, pickEvents, readFeed } from "./pick.mjs";
 import { findPictures } from "./pictures.mjs";
 import { maintenanceRequest } from "../topics/maintenance-client.mjs";
 import { stage } from "../workflows/outcome.mjs";
@@ -37,11 +37,11 @@ async function readSource(s) {
   }
 }
 
-async function withText(items) {
+async function withText(items, news = false) {
   const out = [];
   for (const i of items) {
     let text = i.text || "";
-    try { const page = pageText(await get(i.url)); if (page.length > text.length) text = page; } catch { /* the feed's own summary is used */ }
+    try { const page = pageText(await get(i.url)); if (page.length > text.length && (!news || isAbout(page, i.title))) text = page; } catch { /* the feed's own summary is used */ }
     if (text.length > 200) out.push({ name: i.name, url: i.url.replace(/^http:/, "https:"), title: i.title, date: i.date, text, official: i.official });
   }
   return out;
@@ -135,12 +135,12 @@ if (guideRun) {
   for (const e of events) {
     note(`- ${e.score} ${e.event}: ${e.title} (${e.items.map((i) => i.name).join(", ")})`);
     if (look) continue;
-    const sources = await withText(e.items.slice(0, 4));
+    const sources = await withText(e.items.slice(0, 4), true);
     const lead = e.items[0], illness = lead.diseases[0] || "";
     const where = lead.counties[0] || lead.places[0] || (e.kenya ? "Kenya" : "");
     const alone = !e.items.some((i) => i.official) && new Set(e.items.map((i) => new URL(i.url).hostname.replace(/^www\./, ""))).size < 2;
-    // a story from one site is only as good as what could be read of it: a short summary makes a writer guess
-    if (alone && sources.reduce((n, s) => n + s.text.length, 0) < 2500) { note(`- Too little to read for "${e.title.slice(0, 90)}"`); continue; }
+    // a story is only as good as what could be read of it: a short summary makes a writer guess
+    if (sources.reduce((n, s) => n + s.text.length, 0) < (alone ? 2500 : 1500)) { note(`- Too little to read for "${e.title.slice(0, 90)}"`); continue; }
     jobs.push({ title: e.title, event: e.event, alone, section: e.kenya ? "kenya" : AFRICA.test(`${e.title} ${e.items.map((i) => i.places.join(" ")).join(" ")}`) ? "africa" : "world", sources, topics: topicsFor(lead.diseases), pictures: [illness && `${illness} micrograph`, illness && `${illness} ${where}`, illness, `health workers ${where || "Africa"}`, `hospital ${where || "Africa"}`].filter(Boolean) });
   }
 }

@@ -137,7 +137,18 @@ export function pickEvents(items, { now = Date.now(), days = 4, known = [], max 
 
 /** The readable text of an article page, for checking facts. It is never shown or stored. */
 export function pageText(html) {
-  const clean = String(html).replace(/<(script|style|nav|header|footer|aside|form|noscript|svg)[\s\S]*?<\/\1>/gi, " ");
-  const main = /<article[\s\S]*<\/article>/i.exec(clean)?.[0] || /<main[\s\S]*<\/main>/i.exec(clean)?.[0] || clean;
-  return [...main.matchAll(/<(p|li|h1|h2|h3|td|th)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)].map((m) => decode(m[2])).filter((t) => t.length > 1).join("\n").slice(0, 14000);
+  const bare = String(html).replace(/<(script|style|noscript|svg)\b[\s\S]*?<\/\1>/gi, " ");
+  const clean = bare.replace(/<(nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, " ");
+  const lines = (part) => [...part.matchAll(/<(p|li|h1|h2|h3|td|th)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)].map((m) => decode(m[2])).filter((t) => t.length > 1);
+  // sentences, not menus or lists of other stories
+  const prose = (list) => list.filter((t) => t.length > 80 && /[.!?]/.test(t)).join(" ").length;
+  // some sites put only their "read also" boxes in <article>: the first part that holds most of the page's sentences is the story
+  const parts = [/<article\b[\s\S]*?<\/article>/i, /<article\b[\s\S]*<\/article>/i, /<main\b[\s\S]*<\/main>/i].map((r) => r.exec(clean)?.[0]).filter(Boolean).concat(clean, bare).map(lines);
+  const most = Math.max(...parts.map(prose));
+  return (parts.find((p) => prose(p) >= most * 0.6) || []).join("\n").slice(0, 14000);
+}
+/** Whether a page's text is about the story: a list of links or a cookie notice is not a source. */
+export function isAbout(text, title) {
+  const want = [...bag(title)], got = bag(text);
+  return text.length >= 600 && want.length > 0 && want.filter((w) => got.has(w)).length >= Math.max(2, Math.ceil(want.length * 0.5));
 }
