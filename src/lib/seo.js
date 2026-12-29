@@ -1,2 +1,2 @@
-// Keep legacy JavaScript imports resolving to the TypeScript SEO implementation.
+// JavaScript compatibility entry for existing imports; all SEO logic remains in seo.ts.
 export * from "./seo.ts";
