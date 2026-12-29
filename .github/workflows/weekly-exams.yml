@@ -2,11 +2,11 @@ name: Weekly medical exam generation
 
 on:
   schedule:
-    # Monday 08:00 East Africa Time (05:00 UTC), after daily games.
-    - cron: "0 5 * * 1"
+    # Monday 11:15 East Africa Time (08:15 UTC), just after the free AI allowance is refilled.
+    - cron: "15 8 * * 1"
     # Wednesday and Friday: write only the papers a busy AI provider left out on Monday.
-    - cron: "0 5 * * 3"
-    - cron: "0 5 * * 5"
+    - cron: "15 8 * * 3"
+    - cron: "15 8 * * 5"
   workflow_dispatch:
     inputs:
       units:
@@ -55,8 +55,8 @@ jobs:
           UNITS: ${{ github.event.inputs.units || '1' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.dry_run || 'true') || 'false' }}
-          CATCH_UP: ${{ (github.event.schedule == '0 5 * * 3' || github.event.schedule == '0 5 * * 5') && 'true' || 'false' }}
-          LAST_CHANCE: ${{ github.event.schedule == '0 5 * * 5' && 'true' || 'false' }}
+          CATCH_UP: ${{ (github.event.schedule == '15 8 * * 3' || github.event.schedule == '15 8 * * 5') && 'true' || 'false' }}
+          LAST_CHANCE: ${{ github.event.schedule == '15 8 * * 5' && 'true' || 'false' }}
           YEAR: ${{ github.event.inputs.year || '' }}
           UNIT_ID: ${{ github.event.inputs.unit_id || '' }}
           REPLACE_EXAM_ID: ${{ github.event.inputs.replace_exam_id || '' }}
